@@ -1,0 +1,96 @@
+
+## 2026-12-26 (vs HEAD)
+- **Qwen3.8-27B and Qwen4-35B-A3B:** both Apache 2.0. Qwen reports 61.7 on SWE-bench Pro for Qwen3.8-27B (18 GB Ollama download); Qwen4-35B-A3B (37 GB) has no SWE-bench score on its card.
+- 35B / 3B active + 20B embeddings
+- [Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) -- IDE tools such as Cline for connecting a local model to VS Code or JetBrains
+- [Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Licence, size and the SWE-bench Pro score quoted here (retrieved 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).
+- [Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Licence and parameter counts (retrieved 2026-12-26). [Ollama](https://ollama.com/library/qwen4).
+- Install Ollama and download a model
+- Install Ollama (ollama.com/download) (latest release v0.40.22) and download a model with ollama pull devstral-small-2.
+- Stage your change and run the script
+- Use it as an advisory step first
+- 27B, Apache 2.0, 18 GB Ollama download.
+- 35B / 3B active + 20B embeddings, Apache 2.0, 37 GB Ollama download.
+- **Qwen3.8-27B y Qwen4-35B-A3B:** ambos Apache 2.0. Qwen publica 61.7 en SWE-bench Pro para Qwen3.8-27B (descarga de 18 GB en Ollama); la ficha de Qwen4-35B-A3B (37 GB) no muestra ninguna puntuación SWE-bench.
+- 35B / 3B active + 20B embeddings
+- [Mejor asistente de código con IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) -- herramientas de IDE como Cline para conectar un modelo local a VS Code o JetBrains
+- [Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Licencia, tamaño y la puntuación SWE-bench Pro citada aquí (consultado el 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).
+- [Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Licencia y número de parámetros (consultado el 2026-12-26). [Ollama](https://ollama.com/library/qwen4).
+- Instala Ollama y descarga un modelo
+- Instala Ollama (ollama.com/download) (última versión v0.40.22) y descarga un modelo con ollama pull devstral-small-2.
+- Guarda el script de revisión
+- Prepara tu cambio y ejecuta el script
+- Úsalo primero como paso consultivo
+- 27B, Apache 2.0, descarga de 18 GB en Ollama.
+- 35B / 3B active + 20B embeddings, Apache 2.0, descarga de 37 GB en Ollama.
+- **Qwen3.8-27B وQwen4-35B-A3B:** كلاهما بترخيص Apache 2.0. تعلن Qwen القيمة 61.7 في SWE-bench Pro للنموذج Qwen3.8-27B (تنزيل Ollama بحجم 18 GB)، أما بطاقة Qwen4-35B-A3B (37 GB) فلا تعرض أي درجة SWE-bench.
+- 35B / 3B active + 20B embeddings
+- [أفضل مساعد برمجة بالذكاء الاصطناعي لنماذج LLM المحلية](/ar/local-llms/best-ai-coding-assistant-local-llm) -- أدوات IDE مثل Cline لربط نموذج محلي بـ VS Code أو JetBrains
+- [Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- الترخيص والحجم ودرجة SWE-bench Pro المذكورة هنا (تم الاطلاع في 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).
+- [Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- الترخيص وعدد المعاملات (تم الاطلاع في 2026-12-26). [Ollama](https://ollama.com/library/qwen4).
+- ثبّت Ollama ونزّل نموذجًا
+- ثبّت Ollama (ollama.com/download) (أحدث إصدار v0.40.22) ونزّل نموذجًا بالأمر ollama pull devstral-small-2.
+- أضف تغييرك إلى المرحلة وشغّل السكربت
+- استخدمه أولًا كخطوة استشارية
+- 27B، Apache 2.0، تنزيل Ollama بحجم 18 GB.
+- 35B / 3B active + 20B embeddings، Apache 2.0، تنزيل Ollama بحجم 37 GB.
+- **Qwen3.8-27B und Qwen4-35B-A3B:** beide Apache 2.0. Qwen meldet für Qwen3.8-27B 61,7 auf SWE-bench Pro (18 GB Ollama-Download); die Model Card von Qwen4-35B-A3B (37 GB) nennt keinen SWE-bench-Wert.
+- 35B / 3B active + 20B embeddings
+- [Bester KI-Coding-Assistent für lokale LLMs](/de/local-llms/best-ai-coding-assistant-local-llm) -- IDE-Werkzeuge wie Cline, um ein lokales Modell mit VS Code oder JetBrains zu verbinden
+- [Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Lizenz, Größe und der hier zitierte SWE-bench-Pro-Wert (abgerufen am 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).
+- [Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Lizenz und Parameterzahlen (abgerufen am 2026-12-26). [Ollama](https://ollama.com/library/qwen4).
+- Ollama installieren und ein Modell laden
+- Installieren Sie Ollama (ollama.com/download) (aktuelle Version v0.40.22) und laden Sie ein Modell mit ollama pull devstral-small-2.
+- Das Review-Skript speichern
+- Änderung stagen und das Skript ausführen
+- Zunächst nur beratend einsetzen
+- 27B, Apache 2.0, 18 GB Ollama-Download.
+- 35B / 3B active + 20B embeddings, Apache 2.0, 37 GB Ollama-Download.
+- **Qwen3.8-27B et Qwen4-35B-A3B :** tous deux sous Apache 2.0. Qwen annonce 61.7 sur SWE-bench Pro pour Qwen3.8-27B (téléchargement Ollama de 18 GB) ; la fiche de Qwen4-35B-A3B (37 GB) n’affiche aucun score SWE-bench.
+- 35B / 3B active + 20B embeddings
+- [Meilleur assistant de code IA pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) -- outils IDE comme Cline pour relier un modèle local à VS Code ou JetBrains
+- [Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Licence, taille et score SWE-bench Pro cité ici (consulté le 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).
+- [Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Licence et nombre de paramètres (consulté le 2026-12-26). [Ollama](https://ollama.com/library/qwen4).
+- Installer Ollama et télécharger un modèle
+- Installez Ollama (ollama.com/download) (dernière version v0.40.22) et téléchargez un modèle avec ollama pull devstral-small-2.
+- Enregistrer le script de revue
+- Indexer votre modification et lancer le script
+- L’utiliser d’abord à titre consultatif
+- 27B, Apache 2.0, téléchargement Ollama de 18 GB.
+- 35B / 3B active + 20B embeddings, Apache 2.0, téléchargement Ollama de 37 GB.
+- **Qwen3.8-27BとQwen4-35B-A3B：** いずれもApache 2.0。QwenはQwen3.8-27BのSWE-bench Proを61.7と公表しています（Ollamaのダウンロードは18 GB）。Qwen4-35B-A3B（37 GB）のカードにはSWE-benchのスコアがありません。
+- 35B / 3B active + 20B embeddings
+- [ローカルLLM向けベストAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) -- Clineなど、ローカルモデルをVS CodeやJetBrainsにつなぐIDEツール
+- [Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- ライセンス、サイズ、本文で引用したSWE-bench Proスコア（2026-12-26閲覧）。 [Ollama](https://ollama.com/library/qwen3.8).
+- [Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- ライセンスとパラメータ数（2026-12-26閲覧）。 [Ollama](https://ollama.com/library/qwen4).
+- Ollama (ollama.com/download)（最新リリースはv0.40.22）をインストールし、ollama pull devstral-small-2でモデルを取得します。
+- 27B、Apache 2.0、Ollamaのダウンロード容量18 GB。
+- 35B / 3B active + 20B embeddings、Apache 2.0、Ollamaのダウンロード容量37 GB。
+- **Qwen3.8-27B与Qwen4-35B-A3B：** 均为Apache 2.0。Qwen公布Qwen3.8-27B的SWE-bench Pro为61.7（Ollama下载18 GB）；Qwen4-35B-A3B（37 GB）的模型卡未列出SWE-bench得分。
+- 35B / 3B active + 20B embeddings
+- [本地LLM的最佳AI编程助手](/zh/local-llms/best-ai-coding-assistant-local-llm) -- Cline等IDE工具，用于把本地模型接入VS Code或JetBrains
+- [Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- 许可证、大小以及此处引用的SWE-bench Pro得分（2026-12-26查阅）。 [Ollama](https://ollama.com/library/qwen3.8).
+- [Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- 许可证与参数量（2026-12-26查阅）。 [Ollama](https://ollama.com/library/qwen4).
+- 安装Ollama (ollama.com/download)（最新版本v0.40.22），并用ollama pull devstral-small-2下载模型。
+- 27B，Apache 2.0，Ollama下载18 GB。
+- 35B / 3B active + 20B embeddings，Apache 2.0，Ollama下载37 GB。
+- **Qwen3.8-27B e Qwen4-35B-A3B:** ambos Apache 2.0. A Qwen divulga 61.7 no SWE-bench Pro para o Qwen3.8-27B (download de 18 GB no Ollama); o card do Qwen4-35B-A3B (37 GB) não mostra pontuação SWE-bench.
+- 35B / 3B active + 20B embeddings
+- [Melhor assistente de código com IA para LLM local](/pt/local-llms/best-ai-coding-assistant-local-llm) -- ferramentas de IDE como Cline para conectar um modelo local ao VS Code ou JetBrains
+- [Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Licença, tamanho e a pontuação SWE-bench Pro citada aqui (consultado em 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).
+- [Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Licença e número de parâmetros (consultado em 2026-12-26). [Ollama](https://ollama.com/library/qwen4).
+- Instale o Ollama e baixe um modelo
+- Instale o Ollama (ollama.com/download) (versão mais recente v0.40.22) e baixe um modelo com ollama pull devstral-small-2.
+- Salve o script de revisão
+- Adicione sua mudança ao stage e rode o script
+- Use primeiro como etapa consultiva
+- 27B, Apache 2.0, download de 18 GB no Ollama.
+- 35B / 3B active + 20B embeddings, Apache 2.0, download de 37 GB no Ollama.
+- **Qwen3.8-27B와 Qwen4-35B-A3B:** 둘 다 Apache 2.0입니다. Qwen은 Qwen3.8-27B의 SWE-bench Pro를 61.7로 공개했고(Ollama 다운로드 18 GB), Qwen4-35B-A3B(37 GB) 카드에는 SWE-bench 점수가 없습니다.
+- 35B / 3B active + 20B embeddings
+- [로컬 LLM용 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) -- Cline처럼 로컬 모델을 VS Code나 JetBrains에 연결하는 IDE 도구
+- [Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- 라이선스, 크기, 여기에 인용한 SWE-bench Pro 점수 (2026-12-26 확인). [Ollama](https://ollama.com/library/qwen3.8).
+- [Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- 라이선스와 파라미터 수 (2026-12-26 확인). [Ollama](https://ollama.com/library/qwen4).
+- Ollama (ollama.com/download)(최신 릴리스 v0.40.22)를 설치하고 ollama pull devstral-small-2로 모델을 내려받습니다.
+- 27B, Apache 2.0, Ollama 다운로드 18 GB.
+- 35B / 3B active + 20B embeddings, Apache 2.0, Ollama 다운로드 37 GB.

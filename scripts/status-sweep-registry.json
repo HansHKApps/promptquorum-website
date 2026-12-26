@@ -119,6 +119,12 @@
   ],
   "allow": [
     {
+      "file": "tonfotos-review.ts",
+      "id": "cody-eol-and-price",
+      "re": "US\\$ ?59",
+      "reason": "False positive: US$59 here is the Tonfotos Personal licence price, not a Sourcegraph Cody price."
+    },
+    {
       "file": "best-ai-coding-assistant-local-llm.ts",
       "id": "continue-dev-discontinued",
       "re": "seoTitle",

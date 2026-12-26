@@ -1,6 +1,10 @@
 {
   "_comment": "Articles exempt from scripts/validate-local-currency.mjs. Key = article file path, value = { reason, date }. Allowed ONLY when every US-dollar price in the EN block is billed by the vendor in USD only (SaaS plans, API prices) so R1 keeps it in USD. The reason (25+ characters) names the prices and who bills them. Never use it for hardware, shop or retail prices, and never for pages where a local price exists. Each entry is reported as 'currency: n/a (allowlisted)' in the run report.",
   "entries": {
+    "src/lib/power-local-llm/articles/backyard-ai-review-local-roleplay-2026.ts": {
+      "reason": "All dollar amounts are the former monthly subscription prices of the discontinued Backyard AI cloud service, billed by the vendor in US dollars; historical list, nothing on sale, no hardware or retail prices.",
+      "date": "2026-12-26"
+    },
     "src/lib/power-local-llm/articles/browser-use-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD prices from Browser Use, Inc.: cloud browser per browser hour, web-agent price per task, hosted bu-4.0 token prices and the one-time sign-up credit, stated in US dollars on its pricing page and docs; no hardware or retail prices.",
       "date": "2026-12-23"

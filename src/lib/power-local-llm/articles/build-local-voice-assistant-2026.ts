@@ -62,7 +62,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'How do you build a fully offline voice assistant in 2026?',
         answer:
-          'Stack three components: whisper.cpp (speech-to-text), a local LLM via Ollama (reasoning), and Piper TTS (text-to-speech). A Python orchestrator connects the three: microphone audio → Whisper → text → Ollama LLM → response text → Piper → speaker. Add a wake word detector to avoid running Whisper continuously. Plan for 8–16 GB RAM (desktop) or at least 6 GB of GPU VRAM. Hardware prices on 13 December 2026: Raspberry Pi 5 8 GB $175 (board only), 16 GB mini PC $439, used RTX 3060 12 GB $310–350 (card only, US sold prices 17–26 November 2026), Mac mini M6 16 GB $899.',
+          'Stack three components: whisper.cpp (speech-to-text), a local LLM via Ollama (reasoning), and Piper TTS (text-to-speech). A Python orchestrator connects the three: microphone audio → Whisper → text → Ollama LLM → response text → Piper → speaker. Add a wake word detector to avoid running Whisper continuously. Plan for 8–16 GB RAM (desktop) or at least 8 GB of GPU VRAM. Hardware prices on 13 December 2026: Raspberry Pi 5 8 GB $175 (board only), 16 GB mini PC $439, used RTX 3060 12 GB $310–350 (card only, US sold prices 17–26 November 2026), Mac mini M6 16 GB $899.',
         bullets: [
           'Layer 1 — STT: whisper.cpp (cross-platform, Metal on Mac) or faster-whisper (NVIDIA GPU).',
           'Layer 2 — LLM: Ollama + Llama 3.1 8B (desktop), Phi-4-mini (Pi/laptop), or Ministral 3 8B (GPU).',
@@ -184,7 +184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Setup': 'Desktop (RTX 3060 12 GB)',
-            'STT Model': 'Whisper large-v3 (GPU)',
+            'STT Model': 'Whisper small (GPU)',
             'LLM Model': 'Llama 3.1 8B Q4 (GPU)',
             'TTS': 'Piper or Coqui (CPU/GPU)',
             'Hardware Price': '$310–350 (used GPU only)',
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Setup': 'Mac mini M6 (16 GB)',
-            'STT Model': 'Whisper large-v3 (Metal)',
+            'STT Model': 'Whisper small (Metal)',
             'LLM Model': 'Llama 3.1 8B (Metal)',
             'TTS': 'Piper (CPU)',
             'Hardware Price': '$899 (16 GB)',
@@ -253,7 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step4-pipeline',
         title: 'Step 4: Connect the Pipeline',
         content:
-          'A Python orchestrator connects STT → LLM → TTS. The script captures audio from the microphone, transcribes it with Whisper, sends the transcript to Ollama, converts the response to speech with Piper, and plays it back.',
+          'A Python orchestrator connects STT → LLM → TTS. The script captures audio from the microphone, transcribes it with Whisper, sends the transcript to Ollama, converts the response to speech with Piper, and plays it back. Install the Python packages the script imports first: `pip install sounddevice soundfile numpy requests`.',
         codeBlock: `#!/usr/bin/env python3
 """Minimal offline voice assistant: Whisper STT + Ollama LLM + Piper TTS."""
 
@@ -269,6 +269,7 @@ import requests
 SAMPLE_RATE = 16000
 RECORD_SECONDS = 5
 OLLAMA_URL = "http://localhost:11434/api/chat"
+# Windows (Visual Studio build): usually ./whisper.cpp/build/bin/Release/whisper-cli.exe
 WHISPER_BIN = "./whisper.cpp/build/bin/whisper-cli"
 WHISPER_MODEL = "./whisper.cpp/models/ggml-small.bin"
 PIPER_VOICE = "voices/en_US-lessac-medium.onnx"
@@ -287,12 +288,14 @@ def record_audio(seconds: int = RECORD_SECONDS) -> np.ndarray:
 
 def transcribe(audio: np.ndarray) -> str:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
-        result = subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", f.name, "--no-timestamps", "--no-prints"],
-            capture_output=True, text=True, check=True
-        )
-    os.remove(f.name)
+        path = f.name
+    # Use the file only after it is closed (required on Windows)
+    sf.write(path, audio, SAMPLE_RATE)
+    result = subprocess.run(
+        [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", path, "--no-timestamps", "--no-prints"],
+        capture_output=True, encoding="utf-8", check=True
+    )
+    os.remove(path)
     return result.stdout.strip()
 
 def ask_llm(text: str) -> str:
@@ -311,14 +314,15 @@ def ask_llm(text: str) -> str:
 
 def speak(text: str) -> None:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name, "--", text],
-            check=True
-        )
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
-    os.remove(f.name)
+        path = f.name
+    subprocess.run(
+        [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", path, "--", text],
+        check=True
+    )
+    data, sr = sf.read(path)
+    sd.play(data, sr)
+    sd.wait()
+    os.remove(path)
 
 def main():
     print("Voice assistant ready. Press Ctrl+C to stop.")
@@ -413,7 +417,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Does the Whisper + LLM + Piper pipeline work on Windows?',
-            a: 'Yes. whisper.cpp builds with CMake and Visual Studio, Ollama runs natively on Windows 10/11, and Piper installs with pip. The Python orchestrator uses sounddevice for audio capture. If you prefer not to compile anything and have an NVIDIA GPU, use faster-whisper (pip install).',
+            a: 'Yes. whisper.cpp builds with CMake and Visual Studio, Ollama runs natively on Windows 10/11, and Piper installs with pip. The Python orchestrator uses sounddevice for audio capture. If you prefer not to compile anything and have an NVIDIA GPU, use faster-whisper (pip install). In the script, point WHISPER_BIN to whisper-cli.exe; a Visual Studio build usually puts it in build\\bin\\Release.',
           },
           {
             q: 'How do I add web search capability to the local voice assistant?',
@@ -495,7 +499,7 @@ if __name__ == "__main__":
       de: {
         question: 'Wie baut man 2026 einen vollständig offline arbeitenden Sprachassistenten?',
         answer:
-          'Drei Komponenten kombinieren: whisper.cpp (Spracherkennung), ein lokales LLM über Ollama (Verarbeitung) und Piper TTS (Sprachausgabe). Ein Python-Orchestrator verbindet sie: Mikrofon → Whisper → Text → Ollama-LLM → Antworttext → Piper → Lautsprecher. Ein Wake-Word-Detektor verhindert, dass Whisper durchgehend läuft. Planen Sie 8–16 GB RAM (Desktop) oder mindestens 6 GB GPU-VRAM ein. Hardwarepreise am 13. Dezember 2026: Raspberry Pi 5 8 GB 189 € (nur Platine), Mini-PC 16 GB 439 $ (US-Listenpreis), gebrauchte RTX 3060 12 GB 310–350 $ (nur Karte, US-Verkaufspreise vom 17.–26. November 2026), Mac mini M6 16 GB 1.049 €.',
+          'Drei Komponenten kombinieren: whisper.cpp (Spracherkennung), ein lokales LLM über Ollama (Verarbeitung) und Piper TTS (Sprachausgabe). Ein Python-Orchestrator verbindet sie: Mikrofon → Whisper → Text → Ollama-LLM → Antworttext → Piper → Lautsprecher. Ein Wake-Word-Detektor verhindert, dass Whisper durchgehend läuft. Planen Sie 8–16 GB RAM (Desktop) oder mindestens 8 GB GPU-VRAM ein. Hardwarepreise am 13. Dezember 2026: Raspberry Pi 5 8 GB 189 € (nur Platine), Mini-PC 16 GB 439 $ (US-Listenpreis), gebrauchte RTX 3060 12 GB 310–350 $ (nur Karte, US-Verkaufspreise vom 17.–26. November 2026), Mac mini M6 16 GB 1.049 €.',
         bullets: [
           'Schicht 1 — STT: whisper.cpp (plattformübergreifend, Metal auf Mac) oder faster-whisper (NVIDIA GPU).',
           'Schicht 2 — LLM: Ollama + Llama 3.1 8B (Desktop), Phi-4-mini (Pi/Laptop) oder Ministral 3 8B (GPU).',
@@ -618,7 +622,7 @@ if __name__ == "__main__":
           },
           {
             'Konfiguration': 'Desktop (RTX 3060 12 GB)',
-            'STT-Modell': 'Whisper large-v3 (GPU)',
+            'STT-Modell': 'Whisper small (GPU)',
             'LLM-Modell': 'Llama 3.1 8B Q4 (GPU)',
             'TTS': 'Piper oder Coqui (CPU/GPU)',
             'Hardwarepreis': '310–350 $ (nur GPU, gebraucht)',
@@ -626,7 +630,7 @@ if __name__ == "__main__":
           },
           {
             'Konfiguration': 'Mac mini M6 (16 GB)',
-            'STT-Modell': 'Whisper large-v3 (Metal)',
+            'STT-Modell': 'Whisper small (Metal)',
             'LLM-Modell': 'Llama 3.1 8B (Metal)',
             'TTS': 'Piper (CPU)',
             'Hardwarepreis': '1.049 € (16 GB)',
@@ -687,7 +691,7 @@ if __name__ == "__main__":
         id: 'step4-pipeline',
         title: 'Schritt 4: Pipeline verbinden',
         content:
-          'Ein Python-Orchestrator verbindet STT → LLM → TTS. Das Skript nimmt Audio vom Mikrofon auf, transkribiert es mit Whisper, sendet das Transkript an Ollama, konvertiert die Antwort mit Piper in Sprache und spielt sie ab.',
+          'Ein Python-Orchestrator verbindet STT → LLM → TTS. Das Skript nimmt Audio vom Mikrofon auf, transkribiert es mit Whisper, sendet das Transkript an Ollama, konvertiert die Antwort mit Piper in Sprache und spielt sie ab. Installieren Sie zuerst die Python-Pakete, die das Skript importiert: `pip install sounddevice soundfile numpy requests`.',
         codeBlock: `#!/usr/bin/env python3
 """Minimal offline voice assistant: Whisper STT + Ollama LLM + Piper TTS."""
 
@@ -703,6 +707,7 @@ import requests
 SAMPLE_RATE = 16000
 RECORD_SECONDS = 5
 OLLAMA_URL = "http://localhost:11434/api/chat"
+# Windows (Visual Studio build): usually ./whisper.cpp/build/bin/Release/whisper-cli.exe
 WHISPER_BIN = "./whisper.cpp/build/bin/whisper-cli"
 WHISPER_MODEL = "./whisper.cpp/models/ggml-small.bin"
 PIPER_VOICE = "voices/en_US-lessac-medium.onnx"
@@ -721,12 +726,14 @@ def record_audio(seconds: int = RECORD_SECONDS) -> np.ndarray:
 
 def transcribe(audio: np.ndarray) -> str:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
-        result = subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", f.name, "--no-timestamps", "--no-prints"],
-            capture_output=True, text=True, check=True
-        )
-    os.remove(f.name)
+        path = f.name
+    # Use the file only after it is closed (required on Windows)
+    sf.write(path, audio, SAMPLE_RATE)
+    result = subprocess.run(
+        [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", path, "--no-timestamps", "--no-prints"],
+        capture_output=True, encoding="utf-8", check=True
+    )
+    os.remove(path)
     return result.stdout.strip()
 
 def ask_llm(text: str) -> str:
@@ -745,14 +752,15 @@ def ask_llm(text: str) -> str:
 
 def speak(text: str) -> None:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name, "--", text],
-            check=True
-        )
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
-    os.remove(f.name)
+        path = f.name
+    subprocess.run(
+        [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", path, "--", text],
+        check=True
+    )
+    data, sr = sf.read(path)
+    sd.play(data, sr)
+    sd.wait()
+    os.remove(path)
 
 def main():
     print("Voice assistant ready. Press Ctrl+C to stop.")
@@ -847,7 +855,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Funktioniert die Whisper + LLM + Piper Pipeline unter Windows?',
-            a: 'Ja. whisper.cpp lässt sich mit CMake und Visual Studio bauen, Ollama läuft nativ unter Windows 10/11, und Piper wird mit pip installiert. Der Python-Orchestrator nutzt sounddevice für die Aufnahme. Wer nichts kompilieren möchte und eine NVIDIA-GPU hat, nimmt faster-whisper (pip install).',
+            a: 'Ja. whisper.cpp lässt sich mit CMake und Visual Studio bauen, Ollama läuft nativ unter Windows 10/11, und Piper wird mit pip installiert. Der Python-Orchestrator nutzt sounddevice für die Aufnahme. Wer nichts kompilieren möchte und eine NVIDIA-GPU hat, nimmt faster-whisper (pip install). Im Skript muss WHISPER_BIN auf whisper-cli.exe zeigen; ein Visual-Studio-Build legt die Datei meist in build\\bin\\Release ab.',
           },
           {
             q: 'Wie füge ich dem lokalen Sprachassistenten Websuche hinzu?',
@@ -929,7 +937,7 @@ if __name__ == "__main__":
       fr: {
         question: 'Comment construire un assistant vocal entièrement hors ligne en 2026 ?',
         answer:
-          'Assemblez trois composants : whisper.cpp (reconnaissance vocale), un LLM local via Ollama (raisonnement) et Piper TTS (synthèse vocale). Un orchestrateur Python les relie : micro → Whisper → texte → LLM Ollama → réponse → Piper → haut-parleur. Un détecteur de mot d\'activation évite de faire tourner Whisper en continu. Prévoyez 8 à 16 Go de RAM (PC) ou au moins 6 Go de VRAM. Prix au 13 décembre 2026 : Raspberry Pi 5 8 Go 175 $ (carte seule, prix officiel US), mini PC 16 Go 439 $ (prix US), RTX 3060 12 Go d\'occasion 310–350 $ (carte seule, ventes aux États-Unis du 17 au 26 novembre 2026), Mac mini M6 16 Go 1 049 €.',
+          'Assemblez trois composants : whisper.cpp (reconnaissance vocale), un LLM local via Ollama (raisonnement) et Piper TTS (synthèse vocale). Un orchestrateur Python les relie : micro → Whisper → texte → LLM Ollama → réponse → Piper → haut-parleur. Un détecteur de mot d\'activation évite de faire tourner Whisper en continu. Prévoyez 8 à 16 Go de RAM (PC) ou au moins 8 Go de VRAM. Prix au 13 décembre 2026 : Raspberry Pi 5 8 Go 175 $ (carte seule, prix officiel US), mini PC 16 Go 439 $ (prix US), RTX 3060 12 Go d\'occasion 310–350 $ (carte seule, ventes aux États-Unis du 17 au 26 novembre 2026), Mac mini M6 16 Go 1 049 €.',
         bullets: [
           'Couche 1 — STT : whisper.cpp (multiplateforme, Metal sur Mac) ou faster-whisper (GPU NVIDIA).',
           'Couche 2 — LLM : Ollama + Llama 3.1 8B (PC de bureau), Phi-4-mini (Pi/portable) ou Ministral 3 8B (GPU).',
@@ -1052,7 +1060,7 @@ if __name__ == "__main__":
           },
           {
             'Configuration': 'PC de bureau (RTX 3060 12 Go)',
-            'Modèle STT': 'Whisper large-v3 (GPU)',
+            'Modèle STT': 'Whisper small (GPU)',
             'Modèle LLM': 'Llama 3.1 8B Q4 (GPU)',
             'TTS': 'Piper ou Coqui (CPU/GPU)',
             'Prix du matériel': '310–350 $ (GPU d\'occasion)',
@@ -1060,7 +1068,7 @@ if __name__ == "__main__":
           },
           {
             'Configuration': 'Mac mini M6 (16 Go)',
-            'Modèle STT': 'Whisper large-v3 (Metal)',
+            'Modèle STT': 'Whisper small (Metal)',
             'Modèle LLM': 'Llama 3.1 8B (Metal)',
             'TTS': 'Piper (CPU)',
             'Prix du matériel': '1 049 € (16 Go)',
@@ -1121,7 +1129,7 @@ if __name__ == "__main__":
         id: 'step4-pipeline',
         title: 'Étape 4 : Connecter le pipeline',
         content:
-          'Un orchestrateur Python connecte STT → LLM → TTS. Le script capture l\'audio du microphone, le transcrit avec Whisper, envoie la transcription à Ollama, convertit la réponse en parole avec Piper et la diffuse.',
+          'Un orchestrateur Python connecte STT → LLM → TTS. Le script capture l\'audio du microphone, le transcrit avec Whisper, envoie la transcription à Ollama, convertit la réponse en parole avec Piper et la diffuse. Installez d’abord les paquets Python importés par le script : `pip install sounddevice soundfile numpy requests`.',
         codeBlock: `#!/usr/bin/env python3
 """Minimal offline voice assistant: Whisper STT + Ollama LLM + Piper TTS."""
 
@@ -1137,6 +1145,7 @@ import requests
 SAMPLE_RATE = 16000
 RECORD_SECONDS = 5
 OLLAMA_URL = "http://localhost:11434/api/chat"
+# Windows (Visual Studio build): usually ./whisper.cpp/build/bin/Release/whisper-cli.exe
 WHISPER_BIN = "./whisper.cpp/build/bin/whisper-cli"
 WHISPER_MODEL = "./whisper.cpp/models/ggml-small.bin"
 PIPER_VOICE = "voices/en_US-lessac-medium.onnx"
@@ -1155,12 +1164,14 @@ def record_audio(seconds: int = RECORD_SECONDS) -> np.ndarray:
 
 def transcribe(audio: np.ndarray) -> str:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
-        result = subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", f.name, "--no-timestamps", "--no-prints"],
-            capture_output=True, text=True, check=True
-        )
-    os.remove(f.name)
+        path = f.name
+    # Use the file only after it is closed (required on Windows)
+    sf.write(path, audio, SAMPLE_RATE)
+    result = subprocess.run(
+        [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", path, "--no-timestamps", "--no-prints"],
+        capture_output=True, encoding="utf-8", check=True
+    )
+    os.remove(path)
     return result.stdout.strip()
 
 def ask_llm(text: str) -> str:
@@ -1179,14 +1190,15 @@ def ask_llm(text: str) -> str:
 
 def speak(text: str) -> None:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name, "--", text],
-            check=True
-        )
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
-    os.remove(f.name)
+        path = f.name
+    subprocess.run(
+        [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", path, "--", text],
+        check=True
+    )
+    data, sr = sf.read(path)
+    sd.play(data, sr)
+    sd.wait()
+    os.remove(path)
 
 def main():
     print("Voice assistant ready. Press Ctrl+C to stop.")
@@ -1281,7 +1293,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Le pipeline Whisper + LLM + Piper fonctionne-t-il sous Windows ?',
-            a: 'Oui. whisper.cpp se compile avec CMake et Visual Studio, Ollama fonctionne nativement sous Windows 10/11 et Piper s\'installe avec pip. L\'orchestrateur Python utilise sounddevice pour l\'audio. Pour ne rien compiler avec un GPU NVIDIA, utilisez faster-whisper (pip install).',
+            a: 'Oui. whisper.cpp se compile avec CMake et Visual Studio, Ollama fonctionne nativement sous Windows 10/11 et Piper s\'installe avec pip. L\'orchestrateur Python utilise sounddevice pour l\'audio. Pour ne rien compiler avec un GPU NVIDIA, utilisez faster-whisper (pip install). Dans le script, faites pointer WHISPER_BIN vers whisper-cli.exe ; une compilation Visual Studio le place en général dans build\\bin\\Release.',
           },
           {
             q: 'Comment ajouter la recherche web à l\'assistant vocal local ?',
@@ -1363,7 +1375,7 @@ if __name__ == "__main__":
       ja: {
         question: '2026年に完全オフライン音声アシスタントを構築するには？',
         answer:
-          'whisper.cpp（音声認識）、Ollama上のローカルLLM（推論）、Piper TTS（音声合成）の3つを組み合わせます。Pythonの制御スクリプトが、マイク → Whisper → テキスト → Ollama LLM → 返答 → Piper → スピーカーとつなぎます。ウェイクワード検出を使えば、Whisperを常時実行する必要はありません。デスクトップは8〜16GBのRAM、またはGPU VRAM 6GB以上を目安にします。2026年12月13日時点の価格：Raspberry Pi 5 8GB ¥36,300（本体のみ、スイッチサイエンス）、16GBミニPC 439ドル（米国価格）、中古RTX 3060 12GB 310〜350ドル（カードのみ、米国の2026年11月17〜26日の成約価格）、Mac mini M6 16GB ¥149,800。',
+          'whisper.cpp（音声認識）、Ollama上のローカルLLM（推論）、Piper TTS（音声合成）の3つを組み合わせます。Pythonの制御スクリプトが、マイク → Whisper → テキスト → Ollama LLM → 返答 → Piper → スピーカーとつなぎます。ウェイクワード検出を使えば、Whisperを常時実行する必要はありません。デスクトップは8〜16GBのRAM、またはGPU VRAM 8GB以上を目安にします。2026年12月13日時点の価格：Raspberry Pi 5 8GB ¥36,300（本体のみ、スイッチサイエンス）、16GBミニPC 439ドル（米国価格）、中古RTX 3060 12GB 310〜350ドル（カードのみ、米国の2026年11月17〜26日の成約価格）、Mac mini M6 16GB ¥149,800。',
         bullets: [
           'レイヤー1 — STT：whisper.cpp（クロスプラットフォーム、MacではMetal）またはfaster-whisper（NVIDIA GPU）。',
           'レイヤー2 — LLM：Ollama + Llama 3.1 8B（デスクトップ）、Phi-4-mini（Pi／ノート）、Ministral 3 8B（GPU）。',
@@ -1485,7 +1497,7 @@ if __name__ == "__main__":
           },
           {
             '構成': 'デスクトップ（RTX 3060 12 GB）',
-            'STTモデル': 'Whisper large-v3（GPU）',
+            'STTモデル': 'Whisper small（GPU）',
             'LLMモデル': 'Llama 3.1 8B Q4（GPU）',
             'TTS': 'Piper または Coqui（CPU/GPU）',
             'ハードウェア価格': '310〜350ドル（中古GPUのみ）',
@@ -1493,7 +1505,7 @@ if __name__ == "__main__":
           },
           {
             '構成': 'Mac mini M6（16 GB）',
-            'STTモデル': 'Whisper large-v3（Metal）',
+            'STTモデル': 'Whisper small（Metal）',
             'LLMモデル': 'Llama 3.1 8B（Metal）',
             'TTS': 'Piper（CPU）',
             'ハードウェア価格': '¥149,800（16GB）',
@@ -1554,7 +1566,7 @@ if __name__ == "__main__":
         id: 'step4-pipeline',
         title: 'ステップ4：パイプラインの接続',
         content:
-          'PythonオーケストレーターがSTT → LLM → TTSを接続します。スクリプトはマイクから音声をキャプチャし、Whisperで転写し、Ollamaにテキストを送信し、Piperで応答を音声に変換して再生します。',
+          'PythonオーケストレーターがSTT → LLM → TTSを接続します。スクリプトはマイクから音声をキャプチャし、Whisperで転写し、Ollamaにテキストを送信し、Piperで応答を音声に変換して再生します。まず、スクリプトがインポートするPythonパッケージをインストールします：`pip install sounddevice soundfile numpy requests`。',
         codeBlock: `#!/usr/bin/env python3
 """Minimal offline voice assistant: Whisper STT + Ollama LLM + Piper TTS."""
 
@@ -1570,6 +1582,7 @@ import requests
 SAMPLE_RATE = 16000
 RECORD_SECONDS = 5
 OLLAMA_URL = "http://localhost:11434/api/chat"
+# Windows (Visual Studio build): usually ./whisper.cpp/build/bin/Release/whisper-cli.exe
 WHISPER_BIN = "./whisper.cpp/build/bin/whisper-cli"
 WHISPER_MODEL = "./whisper.cpp/models/ggml-small.bin"
 PIPER_VOICE = "voices/en_US-lessac-medium.onnx"
@@ -1588,12 +1601,14 @@ def record_audio(seconds: int = RECORD_SECONDS) -> np.ndarray:
 
 def transcribe(audio: np.ndarray) -> str:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
-        result = subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", f.name, "--no-timestamps", "--no-prints"],
-            capture_output=True, text=True, check=True
-        )
-    os.remove(f.name)
+        path = f.name
+    # Use the file only after it is closed (required on Windows)
+    sf.write(path, audio, SAMPLE_RATE)
+    result = subprocess.run(
+        [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", path, "--no-timestamps", "--no-prints"],
+        capture_output=True, encoding="utf-8", check=True
+    )
+    os.remove(path)
     return result.stdout.strip()
 
 def ask_llm(text: str) -> str:
@@ -1612,14 +1627,15 @@ def ask_llm(text: str) -> str:
 
 def speak(text: str) -> None:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name, "--", text],
-            check=True
-        )
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
-    os.remove(f.name)
+        path = f.name
+    subprocess.run(
+        [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", path, "--", text],
+        check=True
+    )
+    data, sr = sf.read(path)
+    sd.play(data, sr)
+    sd.wait()
+    os.remove(path)
 
 def main():
     print("Voice assistant ready. Press Ctrl+C to stop.")
@@ -1714,7 +1730,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Whisper + LLM + PiperパイプラインはWindowsで動作しますか？',
-            a: 'はい。whisper.cppはCMakeとVisual Studioでビルドでき、OllamaはWindows 10/11でネイティブに動き、Piperはpipで入ります。録音はsounddeviceを使います。コンパイルを避けたくてNVIDIA GPUがある場合は、faster-whisper（pip install）を使います。',
+            a: 'はい。whisper.cppはCMakeとVisual Studioでビルドでき、OllamaはWindows 10/11でネイティブに動き、Piperはpipで入ります。録音はsounddeviceを使います。コンパイルを避けたくてNVIDIA GPUがある場合は、faster-whisper（pip install）を使います。スクリプトでは WHISPER_BIN にwhisper-cli.exeを指定します。Visual Studioでビルドした場合は通常 build\\bin\\Release にあります。',
           },
           {
             q: 'ローカル音声アシスタントにウェブ検索機能を追加するには？',
@@ -1796,7 +1812,7 @@ if __name__ == "__main__":
       zh: {
         question: '2026年如何构建完全离线的语音助手？',
         answer:
-          '组合三个组件：whisper.cpp（语音转文字）、通过Ollama运行的本地LLM（推理）和Piper TTS（文字转语音）。Python编排脚本把它们串起来：麦克风 → Whisper → 文字 → Ollama LLM → 回复 → Piper → 扬声器。加唤醒词检测可避免Whisper持续运行。建议台式机配8–16 GB内存，或至少6 GB显存。2026年12月13日价格：Raspberry Pi 5 8 GB $175（仅主板，美国官方价）、16 GB迷你主机$439、二手RTX 3060 12 GB $310–350（仅显卡，2026年11月17–26日美国成交价）、Mac mini M6 16 GB $899。',
+          '组合三个组件：whisper.cpp（语音转文字）、通过Ollama运行的本地LLM（推理）和Piper TTS（文字转语音）。Python编排脚本把它们串起来：麦克风 → Whisper → 文字 → Ollama LLM → 回复 → Piper → 扬声器。加唤醒词检测可避免Whisper持续运行。建议台式机配8–16 GB内存，或至少8 GB显存。2026年12月13日价格：Raspberry Pi 5 8 GB $175（仅主板，美国官方价）、16 GB迷你主机$439、二手RTX 3060 12 GB $310–350（仅显卡，2026年11月17–26日美国成交价）、Mac mini M6 16 GB $899。',
         bullets: [
           '第1层 — STT：whisper.cpp（跨平台，Mac使用Metal）或faster-whisper（NVIDIA GPU）。',
           '第2层 — LLM：Ollama + Llama 3.1 8B（台式机）、Phi-4-mini（树莓派/笔记本）或Ministral 3 8B（GPU）。',
@@ -1918,7 +1934,7 @@ if __name__ == "__main__":
           },
           {
             '配置': '台式机（RTX 3060 12 GB）',
-            'STT模型': 'Whisper large-v3（GPU）',
+            'STT模型': 'Whisper small（GPU）',
             'LLM模型': 'Llama 3.1 8B Q4（GPU）',
             'TTS': 'Piper或Coqui（CPU/GPU）',
             '硬件价格': '$310–350（仅二手显卡）',
@@ -1926,7 +1942,7 @@ if __name__ == "__main__":
           },
           {
             '配置': 'Mac mini M6（16 GB）',
-            'STT模型': 'Whisper large-v3（Metal）',
+            'STT模型': 'Whisper small（Metal）',
             'LLM模型': 'Llama 3.1 8B（Metal）',
             'TTS': 'Piper（CPU）',
             '硬件价格': '$899（16 GB）',
@@ -1987,7 +2003,7 @@ if __name__ == "__main__":
         id: 'step4-pipeline',
         title: '步骤4：连接流水线',
         content:
-          'Python编排器连接STT → LLM → TTS。脚本从麦克风采集音频，用Whisper转写，将文本发送给Ollama，用Piper将响应转换为语音并播放。',
+          'Python编排器连接STT → LLM → TTS。脚本从麦克风采集音频，用Whisper转写，将文本发送给Ollama，用Piper将响应转换为语音并播放。请先安装脚本导入的Python包：`pip install sounddevice soundfile numpy requests`。',
         codeBlock: `#!/usr/bin/env python3
 """Minimal offline voice assistant: Whisper STT + Ollama LLM + Piper TTS."""
 
@@ -2003,6 +2019,7 @@ import requests
 SAMPLE_RATE = 16000
 RECORD_SECONDS = 5
 OLLAMA_URL = "http://localhost:11434/api/chat"
+# Windows (Visual Studio build): usually ./whisper.cpp/build/bin/Release/whisper-cli.exe
 WHISPER_BIN = "./whisper.cpp/build/bin/whisper-cli"
 WHISPER_MODEL = "./whisper.cpp/models/ggml-small.bin"
 PIPER_VOICE = "voices/en_US-lessac-medium.onnx"
@@ -2021,12 +2038,14 @@ def record_audio(seconds: int = RECORD_SECONDS) -> np.ndarray:
 
 def transcribe(audio: np.ndarray) -> str:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
-        result = subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", f.name, "--no-timestamps", "--no-prints"],
-            capture_output=True, text=True, check=True
-        )
-    os.remove(f.name)
+        path = f.name
+    # Use the file only after it is closed (required on Windows)
+    sf.write(path, audio, SAMPLE_RATE)
+    result = subprocess.run(
+        [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", path, "--no-timestamps", "--no-prints"],
+        capture_output=True, encoding="utf-8", check=True
+    )
+    os.remove(path)
     return result.stdout.strip()
 
 def ask_llm(text: str) -> str:
@@ -2045,14 +2064,15 @@ def ask_llm(text: str) -> str:
 
 def speak(text: str) -> None:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name, "--", text],
-            check=True
-        )
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
-    os.remove(f.name)
+        path = f.name
+    subprocess.run(
+        [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", path, "--", text],
+        check=True
+    )
+    data, sr = sf.read(path)
+    sd.play(data, sr)
+    sd.wait()
+    os.remove(path)
 
 def main():
     print("Voice assistant ready. Press Ctrl+C to stop.")
@@ -2147,7 +2167,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Whisper + LLM + Piper流水线在Windows上能运行吗？',
-            a: '可以。whisper.cpp用CMake和Visual Studio编译，Ollama在Windows 10/11上原生运行，Piper用pip安装。Python编排脚本用sounddevice录音。如果不想编译且有NVIDIA GPU，可用faster-whisper（pip install）。',
+            a: '可以。whisper.cpp用CMake和Visual Studio编译，Ollama在Windows 10/11上原生运行，Piper用pip安装。Python编排脚本用sounddevice录音。如果不想编译且有NVIDIA GPU，可用faster-whisper（pip install）。脚本中的 WHISPER_BIN 要指向whisper-cli.exe；用Visual Studio编译时它通常位于 build\\bin\\Release。',
           },
           {
             q: '如何为本地语音助手添加网络搜索功能？',
@@ -2260,7 +2280,7 @@ if __name__ == "__main__":
       es: {
         question: '¿Cómo se construye un asistente de voz completamente offline en 2026?',
         answer:
-          'Combina tres componentes: whisper.cpp (voz a texto), un LLM local con Ollama (razonamiento) y Piper TTS (texto a voz). Un orquestador en Python los conecta: micrófono → Whisper → texto → LLM de Ollama → respuesta → Piper → altavoz. Un detector de palabra de activación evita ejecutar Whisper de forma continua. Cuenta con 8–16 GB de RAM (PC) o al menos 6 GB de VRAM. Precios a 13 de diciembre de 2026: Raspberry Pi 5 8 GB 175 $ (solo placa, precio oficial en EE. UU.), mini PC 16 GB 439 $ (precio de EE. UU.), RTX 3060 12 GB usada 310–350 $ (solo tarjeta, ventas en EE. UU. del 17 al 26 de noviembre de 2026), Mac mini M6 16 GB 1.069 €.',
+          'Combina tres componentes: whisper.cpp (voz a texto), un LLM local con Ollama (razonamiento) y Piper TTS (texto a voz). Un orquestador en Python los conecta: micrófono → Whisper → texto → LLM de Ollama → respuesta → Piper → altavoz. Un detector de palabra de activación evita ejecutar Whisper de forma continua. Cuenta con 8–16 GB de RAM (PC) o al menos 8 GB de VRAM. Precios a 13 de diciembre de 2026: Raspberry Pi 5 8 GB 175 $ (solo placa, precio oficial en EE. UU.), mini PC 16 GB 439 $ (precio de EE. UU.), RTX 3060 12 GB usada 310–350 $ (solo tarjeta, ventas en EE. UU. del 17 al 26 de noviembre de 2026), Mac mini M6 16 GB 1.069 €.',
         bullets: [
           'Capa 1 — STT: whisper.cpp (multiplataforma, Metal en Mac) o faster-whisper (GPU NVIDIA).',
           'Capa 2 — LLM: Ollama + Llama 3.1 8B (PC), Phi-4-mini (Pi/portátil) o Ministral 3 8B (GPU).',
@@ -2383,7 +2403,7 @@ if __name__ == "__main__":
           },
           {
             'Configuración': 'Escritorio (RTX 3060 12 GB)',
-            'Modelo STT': 'Whisper large-v3 (GPU)',
+            'Modelo STT': 'Whisper small (GPU)',
             'Modelo LLM': 'Llama 3.1 8B Q4 (GPU)',
             'TTS': 'Piper o Coqui (CPU/GPU)',
             'Precio del hardware': '310–350 $ (GPU usada)',
@@ -2391,7 +2411,7 @@ if __name__ == "__main__":
           },
           {
             'Configuración': 'Mac mini M6 (16 GB)',
-            'Modelo STT': 'Whisper large-v3 (Metal)',
+            'Modelo STT': 'Whisper small (Metal)',
             'Modelo LLM': 'Llama 3.1 8B (Metal)',
             'TTS': 'Piper (CPU)',
             'Precio del hardware': '1.069 € (16 GB)',
@@ -2452,7 +2472,7 @@ if __name__ == "__main__":
         id: 'step4-pipeline',
         title: 'Paso 4: Conectar el pipeline',
         content:
-          'Un orquestador Python conecta STT → LLM → TTS. El script captura el audio del micrófono, lo transcribe con Whisper, envía la transcripción a Ollama, convierte la respuesta en voz con Piper y la reproduce.',
+          'Un orquestador Python conecta STT → LLM → TTS. El script captura el audio del micrófono, lo transcribe con Whisper, envía la transcripción a Ollama, convierte la respuesta en voz con Piper y la reproduce. Instala primero los paquetes de Python que importa el script: `pip install sounddevice soundfile numpy requests`.',
         codeBlock: `#!/usr/bin/env python3
 """Minimal offline voice assistant: Whisper STT + Ollama LLM + Piper TTS."""
 
@@ -2468,6 +2488,7 @@ import requests
 SAMPLE_RATE = 16000
 RECORD_SECONDS = 5
 OLLAMA_URL = "http://localhost:11434/api/chat"
+# Windows (Visual Studio build): usually ./whisper.cpp/build/bin/Release/whisper-cli.exe
 WHISPER_BIN = "./whisper.cpp/build/bin/whisper-cli"
 WHISPER_MODEL = "./whisper.cpp/models/ggml-small.bin"
 PIPER_VOICE = "voices/en_US-lessac-medium.onnx"
@@ -2486,12 +2507,14 @@ def record_audio(seconds: int = RECORD_SECONDS) -> np.ndarray:
 
 def transcribe(audio: np.ndarray) -> str:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
-        result = subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", f.name, "--no-timestamps", "--no-prints"],
-            capture_output=True, text=True, check=True
-        )
-    os.remove(f.name)
+        path = f.name
+    # Use the file only after it is closed (required on Windows)
+    sf.write(path, audio, SAMPLE_RATE)
+    result = subprocess.run(
+        [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", path, "--no-timestamps", "--no-prints"],
+        capture_output=True, encoding="utf-8", check=True
+    )
+    os.remove(path)
     return result.stdout.strip()
 
 def ask_llm(text: str) -> str:
@@ -2510,14 +2533,15 @@ def ask_llm(text: str) -> str:
 
 def speak(text: str) -> None:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name, "--", text],
-            check=True
-        )
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
-    os.remove(f.name)
+        path = f.name
+    subprocess.run(
+        [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", path, "--", text],
+        check=True
+    )
+    data, sr = sf.read(path)
+    sd.play(data, sr)
+    sd.wait()
+    os.remove(path)
 
 def main():
     print("Voice assistant ready. Press Ctrl+C to stop.")
@@ -2612,7 +2636,7 @@ if __name__ == "__main__":
           },
           {
             q: '¿Funciona el pipeline Whisper + LLM + Piper en Windows?',
-            a: 'Sí. whisper.cpp se compila con CMake y Visual Studio, Ollama funciona de forma nativa en Windows 10/11 y Piper se instala con pip. El orquestador en Python usa sounddevice para el audio. Si no quieres compilar y tienes GPU NVIDIA, usa faster-whisper (pip install).',
+            a: 'Sí. whisper.cpp se compila con CMake y Visual Studio, Ollama funciona de forma nativa en Windows 10/11 y Piper se instala con pip. El orquestador en Python usa sounddevice para el audio. Si no quieres compilar y tienes GPU NVIDIA, usa faster-whisper (pip install). En el script, apunta WHISPER_BIN a whisper-cli.exe; una compilación con Visual Studio suele dejarlo en build\\bin\\Release.',
           },
           {
             q: '¿Cómo añado la búsqueda web al asistente de voz local?',
@@ -2731,7 +2755,7 @@ if __name__ == "__main__":
     quickAnswerTop: {
       ko: {
         question: '2026년 완전 오프라인 음성 어시스턴트를 어떻게 만듭니까?',
-        answer: '세 가지를 조합합니다. whisper.cpp(음성 인식), Ollama의 로컬 LLM(추론), Piper TTS(음성 합성)입니다. Python 오케스트레이터가 마이크 → Whisper → 텍스트 → Ollama LLM → 답변 → Piper → 스피커로 연결합니다. 호출어 감지기를 쓰면 Whisper를 계속 실행할 필요가 없습니다. 데스크톱은 RAM 8–16 GB 또는 GPU VRAM 6 GB 이상을 준비하십시오. 2026년 12월 13일 기준 가격: Raspberry Pi 5 8 GB $175(보드만, 미국 공식가), 16 GB 미니 PC $439, 중고 RTX 3060 12 GB $310–350(카드만, 2026년 11월 17–26일 미국 거래가), Mac mini M6 16 GB ₩1,499,000.',
+        answer: '세 가지를 조합합니다. whisper.cpp(음성 인식), Ollama의 로컬 LLM(추론), Piper TTS(음성 합성)입니다. Python 오케스트레이터가 마이크 → Whisper → 텍스트 → Ollama LLM → 답변 → Piper → 스피커로 연결합니다. 호출어 감지기를 쓰면 Whisper를 계속 실행할 필요가 없습니다. 데스크톱은 RAM 8–16 GB 또는 GPU VRAM 8 GB 이상을 준비하십시오. 2026년 12월 13일 기준 가격: Raspberry Pi 5 8 GB $175(보드만, 미국 공식가), 16 GB 미니 PC $439, 중고 RTX 3060 12 GB $310–350(카드만, 2026년 11월 17–26일 미국 거래가), Mac mini M6 16 GB ₩1,499,000.',
         bullets: [
           '레이어 1 — STT: whisper.cpp(크로스 플랫폼, Mac에서 Metal) 또는 faster-whisper(NVIDIA GPU).',
           '레이어 2 — LLM: Ollama + Llama 3.1 8B(데스크톱), Phi-4-mini(Pi/노트북) 또는 Ministral 3 8B(GPU).',
@@ -2851,7 +2875,7 @@ if __name__ == "__main__":
           },
           {
             '구성': '데스크톱 (RTX 3060 12 GB)',
-            'STT 모델': 'Whisper large-v3 (GPU)',
+            'STT 모델': 'Whisper small (GPU)',
             'LLM 모델': 'Llama 3.1 8B Q4 (GPU)',
             'TTS': 'Piper 또는 Coqui (CPU/GPU)',
             '하드웨어 가격': '$310–350(중고 GPU만)',
@@ -2859,7 +2883,7 @@ if __name__ == "__main__":
           },
           {
             '구성': 'Mac mini M6 (16 GB)',
-            'STT 모델': 'Whisper large-v3 (Metal)',
+            'STT 모델': 'Whisper small (Metal)',
             'LLM 모델': 'Llama 3.1 8B (Metal)',
             'TTS': 'Piper (CPU)',
             '하드웨어 가격': '₩1,499,000(16 GB)',
@@ -2916,7 +2940,7 @@ if __name__ == "__main__":
       step4Pipeline: {
         id: 'step4-pipeline',
         title: '4단계: 파이프라인 연결',
-        content: 'Python 오케스트레이터가 STT → LLM → TTS를 연결합니다. 스크립트는 마이크 오디오를 캡처하고, Whisper로 전사하고, 전사본을 Ollama에 보내고, Piper로 응답을 음성으로 변환하고, 재생합니다.',
+        content: 'Python 오케스트레이터가 STT → LLM → TTS를 연결합니다. 스크립트는 마이크 오디오를 캡처하고, Whisper로 전사하고, 전사본을 Ollama에 보내고, Piper로 응답을 음성으로 변환하고, 재생합니다. 먼저 스크립트가 가져오는 Python 패키지를 설치하십시오: `pip install sounddevice soundfile numpy requests`.',
         codeBlock: `#!/usr/bin/env python3
 """Minimal offline voice assistant: Whisper STT + Ollama LLM + Piper TTS."""
 
@@ -2932,6 +2956,7 @@ import requests
 SAMPLE_RATE = 16000
 RECORD_SECONDS = 5
 OLLAMA_URL = "http://localhost:11434/api/chat"
+# Windows (Visual Studio build): usually ./whisper.cpp/build/bin/Release/whisper-cli.exe
 WHISPER_BIN = "./whisper.cpp/build/bin/whisper-cli"
 WHISPER_MODEL = "./whisper.cpp/models/ggml-small.bin"
 PIPER_VOICE = "voices/en_US-lessac-medium.onnx"
@@ -2950,12 +2975,14 @@ def record_audio(seconds: int = RECORD_SECONDS) -> np.ndarray:
 
 def transcribe(audio: np.ndarray) -> str:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
-        result = subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", f.name, "--no-timestamps", "--no-prints"],
-            capture_output=True, text=True, check=True
-        )
-    os.remove(f.name)
+        path = f.name
+    # Use the file only after it is closed (required on Windows)
+    sf.write(path, audio, SAMPLE_RATE)
+    result = subprocess.run(
+        [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", path, "--no-timestamps", "--no-prints"],
+        capture_output=True, encoding="utf-8", check=True
+    )
+    os.remove(path)
     return result.stdout.strip()
 
 def ask_llm(text: str) -> str:
@@ -2974,14 +3001,15 @@ def ask_llm(text: str) -> str:
 
 def speak(text: str) -> None:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name, "--", text],
-            check=True
-        )
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
-    os.remove(f.name)
+        path = f.name
+    subprocess.run(
+        [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", path, "--", text],
+        check=True
+    )
+    data, sr = sf.read(path)
+    sd.play(data, sr)
+    sd.wait()
+    os.remove(path)
 
 def main():
     print("Voice assistant ready. Press Ctrl+C to stop.")
@@ -3073,7 +3101,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Whisper + LLM + Piper 파이프라인이 Windows에서 작동합니까?',
-            a: '그렇습니다. whisper.cpp는 CMake와 Visual Studio로 빌드하고, Ollama는 Windows 10/11에서 네이티브로 실행되며, Piper는 pip으로 설치합니다. 녹음에는 sounddevice를 씁니다. 컴파일 없이 쓰려면 NVIDIA GPU에서 faster-whisper(pip install)를 사용하십시오.',
+            a: '그렇습니다. whisper.cpp는 CMake와 Visual Studio로 빌드하고, Ollama는 Windows 10/11에서 네이티브로 실행되며, Piper는 pip으로 설치합니다. 녹음에는 sounddevice를 씁니다. 컴파일 없이 쓰려면 NVIDIA GPU에서 faster-whisper(pip install)를 사용하십시오. 스크립트의 WHISPER_BIN은 whisper-cli.exe를 가리켜야 합니다. Visual Studio로 빌드하면 보통 build\\bin\\Release에 생깁니다.',
           },
           {
             q: '로컬 음성 어시스턴트에 웹 검색을 추가하는 방법은 무엇입니까?',
@@ -3198,7 +3226,7 @@ if __name__ == "__main__":
       pt: {
         question: 'Como se constrói um assistente de voz totalmente offline em 2026?',
         answer:
-          'Junte três componentes: whisper.cpp (fala para texto), um LLM local via Ollama (raciocínio) e Piper TTS (texto para fala). Um orquestrador em Python liga tudo: microfone → Whisper → texto → LLM no Ollama → resposta → Piper → alto-falante. Um detector de palavra de ativação evita rodar o Whisper continuamente. Reserve 8–16 GB de RAM (PC) ou pelo menos 6 GB de VRAM. Preços em 13 de dezembro de 2026: Raspberry Pi 5 8 GB US$ 175 (só a placa, preço oficial nos EUA), mini PC 16 GB US$ 439 (preço nos EUA), RTX 3060 12 GB usada US$ 310–350 (só a placa de vídeo, vendas nos EUA de 17 a 26 de novembro de 2026), Mac mini M6 16 GB R$ 10.799.',
+          'Junte três componentes: whisper.cpp (fala para texto), um LLM local via Ollama (raciocínio) e Piper TTS (texto para fala). Um orquestrador em Python liga tudo: microfone → Whisper → texto → LLM no Ollama → resposta → Piper → alto-falante. Um detector de palavra de ativação evita rodar o Whisper continuamente. Reserve 8–16 GB de RAM (PC) ou pelo menos 8 GB de VRAM. Preços em 13 de dezembro de 2026: Raspberry Pi 5 8 GB US$ 175 (só a placa, preço oficial nos EUA), mini PC 16 GB US$ 439 (preço nos EUA), RTX 3060 12 GB usada US$ 310–350 (só a placa de vídeo, vendas nos EUA de 17 a 26 de novembro de 2026), Mac mini M6 16 GB R$ 10.799.',
         bullets: [
           'Camada 1 — STT: whisper.cpp (multiplataforma, Metal no Mac) ou faster-whisper (GPU NVIDIA).',
           'Camada 2 — LLM: Ollama + Llama 3.1 8B (PC), Phi-4-mini (Pi/notebook) ou Ministral 3 8B (GPU).',
@@ -3321,7 +3349,7 @@ if __name__ == "__main__":
           },
           {
             'Configuração': 'Desktop (RTX 3060 12 GB)',
-            'Modelo STT': 'Whisper large-v3 (GPU)',
+            'Modelo STT': 'Whisper small (GPU)',
             'Modelo LLM': 'Llama 3.1 8B Q4 (GPU)',
             'TTS': 'Piper ou Coqui (CPU/GPU)',
             'Preço do hardware': 'US$ 310–350 (GPU usada)',
@@ -3329,7 +3357,7 @@ if __name__ == "__main__":
           },
           {
             'Configuração': 'Mac mini M6 (16 GB)',
-            'Modelo STT': 'Whisper large-v3 (Metal)',
+            'Modelo STT': 'Whisper small (Metal)',
             'Modelo LLM': 'Llama 3.1 8B (Metal)',
             'TTS': 'Piper (CPU)',
             'Preço do hardware': 'R$ 10.799 (16 GB)',
@@ -3390,7 +3418,7 @@ if __name__ == "__main__":
         id: 'step4-pipeline',
         title: 'Passo 4: Conectar o pipeline',
         content:
-          'Um orquestrador Python conecta STT → LLM → TTS. O script captura o áudio do microfone, transcreve com o Whisper, envia a transcrição ao Ollama, converte a resposta em voz com o Piper e a reproduz.',
+          'Um orquestrador Python conecta STT → LLM → TTS. O script captura o áudio do microfone, transcreve com o Whisper, envia a transcrição ao Ollama, converte a resposta em voz com o Piper e a reproduz. Primeiro instale os pacotes Python que o script importa: `pip install sounddevice soundfile numpy requests`.',
         codeBlock: `#!/usr/bin/env python3
 """Minimal offline voice assistant: Whisper STT + Ollama LLM + Piper TTS."""
 
@@ -3406,6 +3434,7 @@ import requests
 SAMPLE_RATE = 16000
 RECORD_SECONDS = 5
 OLLAMA_URL = "http://localhost:11434/api/chat"
+# Windows (Visual Studio build): usually ./whisper.cpp/build/bin/Release/whisper-cli.exe
 WHISPER_BIN = "./whisper.cpp/build/bin/whisper-cli"
 WHISPER_MODEL = "./whisper.cpp/models/ggml-small.bin"
 PIPER_VOICE = "voices/en_US-lessac-medium.onnx"
@@ -3424,12 +3453,14 @@ def record_audio(seconds: int = RECORD_SECONDS) -> np.ndarray:
 
 def transcribe(audio: np.ndarray) -> str:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
-        result = subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", f.name, "--no-timestamps", "--no-prints"],
-            capture_output=True, text=True, check=True
-        )
-    os.remove(f.name)
+        path = f.name
+    # Use the file only after it is closed (required on Windows)
+    sf.write(path, audio, SAMPLE_RATE)
+    result = subprocess.run(
+        [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", path, "--no-timestamps", "--no-prints"],
+        capture_output=True, encoding="utf-8", check=True
+    )
+    os.remove(path)
     return result.stdout.strip()
 
 def ask_llm(text: str) -> str:
@@ -3448,14 +3479,15 @@ def ask_llm(text: str) -> str:
 
 def speak(text: str) -> None:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name, "--", text],
-            check=True
-        )
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
-    os.remove(f.name)
+        path = f.name
+    subprocess.run(
+        [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", path, "--", text],
+        check=True
+    )
+    data, sr = sf.read(path)
+    sd.play(data, sr)
+    sd.wait()
+    os.remove(path)
 
 def main():
     print("Voice assistant ready. Press Ctrl+C to stop.")
@@ -3550,7 +3582,7 @@ if __name__ == "__main__":
           },
           {
             q: 'O pipeline Whisper + LLM + Piper funciona no Windows?',
-            a: 'Sim. O whisper.cpp compila com CMake e Visual Studio, o Ollama roda nativamente no Windows 10/11 e o Piper é instalado com pip. O orquestrador em Python usa sounddevice para o áudio. Se não quiser compilar e tiver GPU NVIDIA, use o faster-whisper (pip install).',
+            a: 'Sim. O whisper.cpp compila com CMake e Visual Studio, o Ollama roda nativamente no Windows 10/11 e o Piper é instalado com pip. O orquestrador em Python usa sounddevice para o áudio. Se não quiser compilar e tiver GPU NVIDIA, use o faster-whisper (pip install). No script, aponte WHISPER_BIN para o whisper-cli.exe; uma compilação com Visual Studio costuma colocá-lo em build\\bin\\Release.',
           },
           {
             q: 'Como adiciono a busca web ao assistente de voz local?',
@@ -3676,7 +3708,7 @@ if __name__ == "__main__":
       ar: {
         question: 'كيف تبني مساعداً صوتياً يعمل بالكامل دون اتصال في 2026؟',
         answer:
-          'اجمع ثلاثة مكوّنات: whisper.cpp (تحويل الكلام إلى نص)، ونموذج محلي عبر Ollama (الاستدلال)، وPiper TTS (تحويل النص إلى كلام). يربطها سكربت Python: الميكروفون → Whisper → النص → نموذج Ollama → الرد → Piper → السماعة. يغنيك كاشف كلمة التنبيه عن تشغيل Whisper باستمرار. خصص 8–16 GB من الذاكرة (حاسوب مكتبي) أو 6 GB على الأقل من ذاكرة المعالج الرسومي. الأسعار في 13 ديسمبر 2026: Raspberry Pi 5 بسعة 8 GB بـ 175$ (اللوحة فقط، السعر الرسمي في الولايات المتحدة)، حاسوب مصغر 16 GB بـ 439$، بطاقة RTX 3060 مستعملة 12 GB بـ 310–350$ (البطاقة فقط، أسعار بيع أمريكية من 17 إلى 26 نوفمبر 2026)، وMac mini M6 بسعة 16 GB بـ 899$.',
+          'اجمع ثلاثة مكوّنات: whisper.cpp (تحويل الكلام إلى نص)، ونموذج محلي عبر Ollama (الاستدلال)، وPiper TTS (تحويل النص إلى كلام). يربطها سكربت Python: الميكروفون → Whisper → النص → نموذج Ollama → الرد → Piper → السماعة. يغنيك كاشف كلمة التنبيه عن تشغيل Whisper باستمرار. خصص 8–16 GB من الذاكرة (حاسوب مكتبي) أو 8 GB على الأقل من ذاكرة المعالج الرسومي. الأسعار في 13 ديسمبر 2026: Raspberry Pi 5 بسعة 8 GB بـ 175$ (اللوحة فقط، السعر الرسمي في الولايات المتحدة)، حاسوب مصغر 16 GB بـ 439$، بطاقة RTX 3060 مستعملة 12 GB بـ 310–350$ (البطاقة فقط، أسعار بيع أمريكية من 17 إلى 26 نوفمبر 2026)، وMac mini M6 بسعة 16 GB بـ 899$.',
         bullets: [
           'الطبقة 1 — STT: whisper.cpp (متعدد المنصات، Metal على Mac) أو faster-whisper (GPU من NVIDIA).',
           'الطبقة 2 — LLM: Ollama مع Llama 3.1 8B (مكتبي) أو Phi-4-mini (Pi/محمول) أو Ministral 3 8B (GPU).',
@@ -3799,7 +3831,7 @@ if __name__ == "__main__":
           },
           {
             'الإعداد': 'حاسوب مكتبي (RTX 3060 بـ 12 GB)',
-            'نموذج STT': 'Whisper large-v3 (GPU)',
+            'نموذج STT': 'Whisper small (GPU)',
             'نموذج اللغة': 'Llama 3.1 8B Q4 (GPU)',
             'TTS': 'Piper أو Coqui (CPU/GPU)',
             'سعر العتاد': '310–350$ (البطاقة المستعملة فقط)',
@@ -3807,7 +3839,7 @@ if __name__ == "__main__":
           },
           {
             'الإعداد': 'Mac mini M6 (16 GB)',
-            'نموذج STT': 'Whisper large-v3 (Metal)',
+            'نموذج STT': 'Whisper small (Metal)',
             'نموذج اللغة': 'Llama 3.1 8B (Metal)',
             'TTS': 'Piper (CPU)',
             'سعر العتاد': '899$ (16 GB)',
@@ -3868,7 +3900,7 @@ if __name__ == "__main__":
         id: 'step4-pipeline',
         title: 'الخطوة 4: ربط المسار',
         content:
-          'يربط منسّق Python المكونات STT ← نموذج اللغة ← TTS. السكريبت يلتقط صوت الميكروفون، يُحوّله مع Whisper، يُرسل النص لـ Ollama، يحوّل الرد إلى كلام مع Piper ويُشغّله.',
+          'يربط منسّق Python المكونات STT ← نموذج اللغة ← TTS. السكريبت يلتقط صوت الميكروفون، يُحوّله مع Whisper، يُرسل النص لـ Ollama، يحوّل الرد إلى كلام مع Piper ويُشغّله. ثبّت أولاً حزم Python التي يستوردها السكريبت: `pip install sounddevice soundfile numpy requests`.',
         codeBlock: `#!/usr/bin/env python3
 """Minimal offline voice assistant: Whisper STT + Ollama LLM + Piper TTS."""
 
@@ -3884,6 +3916,7 @@ import requests
 SAMPLE_RATE = 16000
 RECORD_SECONDS = 5
 OLLAMA_URL = "http://localhost:11434/api/chat"
+# Windows (Visual Studio build): usually ./whisper.cpp/build/bin/Release/whisper-cli.exe
 WHISPER_BIN = "./whisper.cpp/build/bin/whisper-cli"
 WHISPER_MODEL = "./whisper.cpp/models/ggml-small.bin"
 PIPER_VOICE = "voices/en_US-lessac-medium.onnx"
@@ -3902,12 +3935,14 @@ def record_audio(seconds: int = RECORD_SECONDS) -> np.ndarray:
 
 def transcribe(audio: np.ndarray) -> str:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
-        result = subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", f.name, "--no-timestamps", "--no-prints"],
-            capture_output=True, text=True, check=True
-        )
-    os.remove(f.name)
+        path = f.name
+    # Use the file only after it is closed (required on Windows)
+    sf.write(path, audio, SAMPLE_RATE)
+    result = subprocess.run(
+        [WHISPER_BIN, "-m", WHISPER_MODEL, "-f", path, "--no-timestamps", "--no-prints"],
+        capture_output=True, encoding="utf-8", check=True
+    )
+    os.remove(path)
     return result.stdout.strip()
 
 def ask_llm(text: str) -> str:
@@ -3926,14 +3961,15 @@ def ask_llm(text: str) -> str:
 
 def speak(text: str) -> None:
     with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name, "--", text],
-            check=True
-        )
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
-    os.remove(f.name)
+        path = f.name
+    subprocess.run(
+        [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", path, "--", text],
+        check=True
+    )
+    data, sr = sf.read(path)
+    sd.play(data, sr)
+    sd.wait()
+    os.remove(path)
 
 def main():
     print("Voice assistant ready. Press Ctrl+C to stop.")
@@ -4028,7 +4064,7 @@ if __name__ == "__main__":
           },
           {
             q: 'هل يعمل مسار Whisper + نموذج اللغة + Piper على Windows؟',
-            a: 'نعم. يُبنى whisper.cpp بـ CMake وVisual Studio، ويعمل Ollama أصلياً على Windows 10/11، ويُثبت Piper بـ pip. يستخدم السكربت مكتبة sounddevice للتسجيل. وإن أردت تجنب الترجمة ولديك GPU من NVIDIA فاستخدم faster-whisper (pip install).',
+            a: 'نعم. يُبنى whisper.cpp بـ CMake وVisual Studio، ويعمل Ollama أصلياً على Windows 10/11، ويُثبت Piper بـ pip. يستخدم السكربت مكتبة sounddevice للتسجيل. وإن أردت تجنب الترجمة ولديك GPU من NVIDIA فاستخدم faster-whisper (pip install). وفي السكريبت وجّه WHISPER_BIN إلى whisper-cli.exe، وعادةً ما يضعه البناء بـ Visual Studio في build\\bin\\Release.',
           },
           {
             q: 'كيف أضيف البحث على الويب لمساعد الصوت المحلي؟',

@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'You use a Mac and want a point-and-click app for transcribing files, meetings, and live dictation without installing Python or a terminal tool',
               'You would rather pay once (€64, Pro, via Gumroad) than assemble and maintain a free open-source pipeline yourself',
               'You want built-in extras beyond raw transcription — automatic meeting recording, speaker recognition, and system-wide dictation',
-              'You are comfortable with a Apple-only tool and do not need to run the same workflow on Windows or Linux',
+              'You are comfortable with an Apple-only tool and do not need to run the same workflow on Windows or Linux',
             ],
           },
           {
@@ -174,7 +174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: 'Competitors and Alternatives',
-        content: "MacWhisper's closest comparisons are the two other local speech-to-text tools this site has reviewed. All three run speech recognition on your own hardware, but they target very different users: MacWhisper is a polished, paid, Apple-only consumer app, while whisper.cpp and faster-whisper are free, open-source, developer-facing tools you run from a command line or embed in your own code.",
+        content: "MacWhisper's closest comparisons are the two other local speech-to-text tools this site has reviewed. All three local tools run speech recognition on your own hardware, but they target very different users: MacWhisper is a polished, paid, Apple-only consumer app, while whisper.cpp and faster-whisper are free, open-source, developer-facing tools you run from a command line or embed in your own code.",
         columns: ['Tool', 'Interface', 'Platforms', 'Price', 'Best For'],
         rows: [
           { 'Tool': 'MacWhisper', 'Interface': 'Packaged GUI app', 'Platforms': 'macOS; App Store edition also iPhone/iPad', 'Price': 'Free tier / €64 Pro one-time', 'Best For': 'Mac users who want a point-and-click app' },
@@ -182,7 +182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[faster-whisper](/power-local-llm/faster-whisper-review)', 'Interface': 'Python library', 'Platforms': 'Mac/Win/Linux', 'Price': 'Free, MIT license', 'Best For': 'Developers wanting CTranslate2-accelerated Whisper in Python' },
           { 'Tool': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Interface': "Cloud dictation app", 'Platforms': "macOS/Windows/iOS/Android", 'Price': "Free tier / from $8 per month", 'Best For': "Dictating prompts into any app" },
         ],
-        note: "MacWhisper is the only one of the three built as a consumer-facing, no-setup graphical app — whisper.cpp and faster-whisper both require some comfort with a terminal or Python environment, but are free, cross-platform, and designed to be scripted or embedded into other software, which MacWhisper's GUI is not built for.",
+        note: "MacWhisper is the only one of the three local tools built as a consumer-facing, no-setup graphical app — whisper.cpp and faster-whisper both require some comfort with a terminal or Python environment, but are free, cross-platform, and designed to be scripted or embedded into other software, which MacWhisper's GUI is not built for.",
       },
       aquaVoice: {
         id: 'aquavoice-cloud-dictation',
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: 'Wettbewerber und Alternativen',
-        content: "MacWhisper lässt sich am direktesten mit den zwei anderen, auf dieser Seite bewerteten lokalen Sprache-zu-Text-Tools vergleichen. Alle drei führen Spracherkennung auf eigener Hardware aus, richten sich aber an sehr unterschiedliche Nutzergruppen: MacWhisper ist eine aufgeräumte, kostenpflichtige, nur für macOS verfügbare Consumer-App, während whisper.cpp und faster-whisper kostenlose, quelloffene, entwicklerorientierte Tools sind, die per Kommandozeile ausgeführt oder in eigenen Code eingebettet werden.",
+        content: "MacWhisper lässt sich am direktesten mit den zwei anderen, auf dieser Seite bewerteten lokalen Sprache-zu-Text-Tools vergleichen. Alle drei lokalen Tools führen Spracherkennung auf eigener Hardware aus, richten sich aber an sehr unterschiedliche Nutzergruppen: MacWhisper ist eine aufgeräumte, kostenpflichtige, nur für macOS verfügbare Consumer-App, während whisper.cpp und faster-whisper kostenlose, quelloffene, entwicklerorientierte Tools sind, die per Kommandozeile ausgeführt oder in eigenen Code eingebettet werden.",
         columns: ['Tool', 'Oberfläche', 'Plattformen', 'Preis', 'Am besten für'],
         rows: [
           { 'Tool': 'MacWhisper', 'Oberfläche': 'Verpackte GUI-App', 'Plattformen': 'macOS; App-Store-Ausgabe auch iPhone/iPad', 'Preis': 'Kostenlose Stufe / €64 Pro einmalig', 'Am besten für': 'Mac-Nutzer, die eine klickbare App wollen' },
@@ -420,7 +420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[faster-whisper](/de/power-local-llm/faster-whisper-review)', 'Oberfläche': 'Python-Bibliothek', 'Plattformen': 'Mac/Win/Linux', 'Preis': 'Kostenlos, MIT-Lizenz', 'Am besten für': 'Entwickler, die CTranslate2-beschleunigtes Whisper in Python wollen' },
           { 'Tool': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Oberfläche': "Cloud-Diktier-App", 'Plattformen': "macOS/Windows/iOS/Android", 'Preis': "Gratis-Stufe / ab $8 pro Monat", 'Am besten für': "Prompts in beliebige Apps diktieren" },
         ],
-        note: "MacWhisper ist das einzige der drei Tools, das als verbraucherorientierte, setup-freie grafische App gebaut ist — whisper.cpp und faster-whisper erfordern etwas Vertrautheit mit Terminal oder Python-Umgebung, sind dafür aber kostenlos, plattformübergreifend und dafür gebaut, skriptbar oder in andere Software eingebettet zu werden, wofür die GUI von MacWhisper nicht ausgelegt ist.",
+        note: "MacWhisper ist das einzige der drei lokalen Tools, das als verbraucherorientierte, setup-freie grafische App gebaut ist — whisper.cpp und faster-whisper erfordern etwas Vertrautheit mit Terminal oder Python-Umgebung, sind dafür aber kostenlos, plattformübergreifend und dafür gebaut, skriptbar oder in andere Software eingebettet zu werden, wofür die GUI von MacWhisper nicht ausgelegt ist.",
       },
       aquaVoice: {
         id: 'aquavoice-cloud-dictation',
@@ -650,7 +650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: 'Concurrents et alternatives',
-        content: "Les comparaisons les plus directes pour MacWhisper sont les deux autres outils de transcription vocale locale évalués sur ce site. Les trois exécutent la reconnaissance vocale sur votre propre matériel, mais visent des utilisateurs très différents : MacWhisper est une application grand public soignée, payante, exclusivement macOS, tandis que whisper.cpp et faster-whisper sont des outils gratuits, open source, destinés aux développeurs, exécutés en ligne de commande ou intégrés dans votre propre code.",
+        content: "Les comparaisons les plus directes pour MacWhisper sont les deux autres outils de transcription vocale locale évalués sur ce site. Les trois outils locaux exécutent la reconnaissance vocale sur votre propre matériel, mais visent des utilisateurs très différents : MacWhisper est une application grand public soignée, payante, exclusivement macOS, tandis que whisper.cpp et faster-whisper sont des outils gratuits, open source, destinés aux développeurs, exécutés en ligne de commande ou intégrés dans votre propre code.",
         columns: ['Outil', 'Interface', 'Plateformes', 'Prix', 'Idéal pour'],
         rows: [
           { 'Outil': 'MacWhisper', 'Interface': 'Application GUI packagée', 'Plateformes': 'macOS ; édition App Store aussi sur iPhone/iPad', 'Prix': 'Niveau gratuit / Pro 64 € en achat unique', 'Idéal pour': 'Utilisateurs Mac voulant une application cliquable' },
@@ -658,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Outil': '[faster-whisper](/fr/power-local-llm/faster-whisper-review)', 'Interface': 'Bibliothèque Python', 'Plateformes': 'Mac/Win/Linux', 'Prix': 'Gratuit, licence MIT', 'Idéal pour': 'Développeurs voulant Whisper accéléré par CTranslate2 en Python' },
           { 'Outil': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Interface': "Application de dictée cloud", 'Plateformes': "macOS/Windows/iOS/Android", 'Prix': "Offre gratuite / dès $8 par mois", 'Idéal pour': "Dicter des prompts dans toute application" },
         ],
-        note: "MacWhisper est le seul des trois conçu comme une application graphique grand public sans configuration — whisper.cpp et faster-whisper demandent tous deux une certaine aisance avec le terminal ou un environnement Python, mais sont gratuits, multiplateformes et conçus pour être scriptés ou intégrés dans d'autres logiciels, ce pour quoi l'interface graphique de MacWhisper n'est pas conçue.",
+        note: "MacWhisper est le seul des trois outils locaux conçu comme une application graphique grand public sans configuration — whisper.cpp et faster-whisper demandent tous deux une certaine aisance avec le terminal ou un environnement Python, mais sont gratuits, multiplateformes et conçus pour être scriptés ou intégrés dans d'autres logiciels, ce pour quoi l'interface graphique de MacWhisper n'est pas conçue.",
       },
       aquaVoice: {
         id: 'aquavoice-cloud-dictation',
@@ -888,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: 'Competidores y alternativas',
-        content: "Las comparaciones más directas de MacWhisper son las otras dos herramientas de transcripción de voz local que este sitio ha reseñado. Las tres ejecutan reconocimiento de voz en tu propio hardware, pero apuntan a usuarios muy distintos: MacWhisper es una app de consumo cuidada, de pago y exclusiva de macOS, mientras que whisper.cpp y faster-whisper son herramientas gratuitas, de código abierto y orientadas a desarrolladores, que se ejecutan desde la línea de comandos o se integran en tu propio código.",
+        content: "Las comparaciones más directas de MacWhisper son las otras dos herramientas de transcripción de voz local que este sitio ha reseñado. Las tres herramientas locales ejecutan reconocimiento de voz en tu propio hardware, pero apuntan a usuarios muy distintos: MacWhisper es una app de consumo cuidada, de pago y exclusiva de macOS, mientras que whisper.cpp y faster-whisper son herramientas gratuitas, de código abierto y orientadas a desarrolladores, que se ejecutan desde la línea de comandos o se integran en tu propio código.",
         columns: ['Herramienta', 'Interfaz', 'Plataformas', 'Precio', 'Ideal para'],
         rows: [
           { 'Herramienta': 'MacWhisper', 'Interfaz': 'App GUI empaquetada', 'Plataformas': 'macOS; edición App Store también iPhone/iPad', 'Precio': 'Nivel gratuito / Pro 64 € de pago único', 'Ideal para': 'Usuarios de Mac que quieren una app de apuntar y hacer clic' },
@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Herramienta': '[faster-whisper](/es/power-local-llm/faster-whisper-review)', 'Interfaz': 'Biblioteca Python', 'Plataformas': 'Mac/Win/Linux', 'Precio': 'Gratis, licencia MIT', 'Ideal para': 'Desarrolladores que quieren Whisper acelerado con CTranslate2 en Python' },
           { 'Herramienta': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Interfaz': "App de dictado en la nube", 'Plataformas': "macOS/Windows/iOS/Android", 'Precio': "Nivel gratis / desde $8 al mes", 'Ideal para': "Dictar prompts en cualquier app" },
         ],
-        note: "MacWhisper es la única de las tres construida como una app gráfica de consumo sin configuración — whisper.cpp y faster-whisper requieren cierta soltura con el terminal o un entorno Python, pero son gratuitas, multiplataforma y están diseñadas para programarse o integrarse en otro software, algo para lo que la interfaz gráfica de MacWhisper no está pensada.",
+        note: "MacWhisper es la única de las tres herramientas locales construida como una app gráfica de consumo sin configuración — whisper.cpp y faster-whisper requieren cierta soltura con el terminal o un entorno Python, pero son gratuitas, multiplataforma y están diseñadas para programarse o integrarse en otro software, algo para lo que la interfaz gráfica de MacWhisper no está pensada.",
       },
       aquaVoice: {
         id: 'aquavoice-cloud-dictation',
@@ -1126,7 +1126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: 'Concorrentes e alternativas',
-        content: "As comparações mais diretas do MacWhisper são as outras duas ferramentas de transcrição de voz local que este site já analisou. As três executam reconhecimento de voz no seu próprio hardware, mas visam usuários bem diferentes: o MacWhisper é um app de consumo bem-acabado, pago e exclusivo de macOS, enquanto whisper.cpp e faster-whisper são ferramentas gratuitas, de código aberto e voltadas a desenvolvedores, executadas por linha de comando ou incorporadas ao seu próprio código.",
+        content: "As comparações mais diretas do MacWhisper são as outras duas ferramentas de transcrição de voz local que este site já analisou. As três ferramentas locais executam reconhecimento de voz no seu próprio hardware, mas visam usuários bem diferentes: o MacWhisper é um app de consumo bem-acabado, pago e exclusivo de macOS, enquanto whisper.cpp e faster-whisper são ferramentas gratuitas, de código aberto e voltadas a desenvolvedores, executadas por linha de comando ou incorporadas ao seu próprio código.",
         columns: ['Ferramenta', 'Interface', 'Plataformas', 'Preço', 'Melhor para'],
         rows: [
           { 'Ferramenta': 'MacWhisper', 'Interface': 'App GUI empacotado', 'Plataformas': 'macOS; edição da App Store também iPhone/iPad', 'Preço': 'Nível gratuito / Pro €64 compra única', 'Melhor para': 'Usuários de Mac que querem um app de apontar e clicar' },
@@ -1134,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ferramenta': '[faster-whisper](/pt/power-local-llm/faster-whisper-review)', 'Interface': 'Biblioteca Python', 'Plataformas': 'Mac/Win/Linux', 'Preço': 'Gratuito, licença MIT', 'Melhor para': 'Desenvolvedores que querem Whisper acelerado por CTranslate2 em Python' },
           { 'Ferramenta': "[AquaVoice](/power-local-llm/aquavoice-review)", 'Interface': "App de ditado na nuvem", 'Plataformas': "macOS/Windows/iOS/Android", 'Preço': "Nível grátis / a partir de $8 por mês", 'Melhor para': "Ditar prompts em qualquer app" },
         ],
-        note: "O MacWhisper é o único dos três construído como um app gráfico de consumo sem configuração — whisper.cpp e faster-whisper exigem alguma familiaridade com terminal ou ambiente Python, mas são gratuitos, multiplataforma e projetados para serem programados ou incorporados a outro software, algo para o qual a interface gráfica do MacWhisper não foi feita.",
+        note: "O MacWhisper é o único dos três apps locais construído como um app gráfico de consumo sem configuração — whisper.cpp e faster-whisper exigem alguma familiaridade com terminal ou ambiente Python, mas são gratuitos, multiplataforma e projetados para serem programados ou incorporados a outro software, algo para o qual a interface gráfica do MacWhisper não foi feita.",
       },
       aquaVoice: {
         id: 'aquavoice-cloud-dictation',
@@ -1364,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: '競合とその代替',
-        content: "MacWhisperの最も直接的な比較対象は、本サイトがレビュー済みの他の2つのローカル音声文字起こしツールである。3つとも自分のハードウェア上で音声認識を実行するが、対象ユーザーは大きく異なる。MacWhisperは洗練された有料の、macOS専用のコンシューマー向けアプリであるのに対し、whisper.cppとfaster-whisperは無料でオープンソースの、開発者向けツールであり、コマンドラインから実行するか自分のコードに組み込む。",
+        content: "MacWhisperの最も直接的な比較対象は、本サイトがレビュー済みの他の2つのローカル音声文字起こしツールである。3つのローカルツールはいずれも自分のハードウェア上で音声認識を実行するが、対象ユーザーは大きく異なる。MacWhisperは洗練された有料の、macOS専用のコンシューマー向けアプリであるのに対し、whisper.cppとfaster-whisperは無料でオープンソースの、開発者向けツールであり、コマンドラインから実行するか自分のコードに組み込む。",
         columns: ['ツール', 'インターフェース', 'プラットフォーム', '価格', '最適な用途'],
         rows: [
           { 'ツール': 'MacWhisper', 'インターフェース': 'パッケージ化されたGUIアプリ', 'プラットフォーム': 'macOS（App Store版はiPhone/iPadも対応）', '価格': '無料プラン / Pro買い切り64ユーロ', '最適な用途': 'クリック操作のアプリが欲しいMacユーザー' },
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ツール': '[faster-whisper](/ja/power-local-llm/faster-whisper-review)', 'インターフェース': 'Pythonライブラリ', 'プラットフォーム': 'Mac/Win/Linux', '価格': '無料、MITライセンス', '最適な用途': 'PythonでCTranslate2高速化Whisperを使いたい開発者' },
           { 'ツール': "[AquaVoice](/power-local-llm/aquavoice-review)", 'インターフェース': "クラウド型音声入力アプリ", 'プラットフォーム': "macOS/Windows/iOS/Android", '価格': "無料プラン / 月額$8から", '最適な用途': "あらゆるアプリへのプロンプト音声入力" },
         ],
-        note: "MacWhisperは3つの中で唯一、セットアップ不要のコンシューマー向けグラフィカルアプリとして作られている——whisper.cppとfaster-whisperはどちらもターミナルまたはPython環境にある程度慣れている必要があるが、無料でクロスプラットフォームであり、他のソフトウェアにスクリプト化・組み込みできるよう設計されている。この点はMacWhisperのGUIが想定していない用途である。",
+        note: "MacWhisperは3つのローカルツールの中で唯一、セットアップ不要のコンシューマー向けグラフィカルアプリとして作られている——whisper.cppとfaster-whisperはどちらもターミナルまたはPython環境にある程度慣れている必要があるが、無料でクロスプラットフォームであり、他のソフトウェアにスクリプト化・組み込みできるよう設計されている。この点はMacWhisperのGUIが想定していない用途である。",
       },
       aquaVoice: {
         id: 'aquavoice-cloud-dictation',
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: '竞品与替代方案',
-        content: "与MacWhisper最直接可比的是本站已评测过的另外两款本地语音转文字工具。三者都在你自己的硬件上运行语音识别,但面向截然不同的用户群体:MacWhisper是一款精美、收费、仅限苹果平台的消费级应用,而whisper.cpp和faster-whisper是免费、开源、面向开发者的工具,通过命令行运行或嵌入你自己的代码中。",
+        content: "与MacWhisper最直接可比的是本站已评测过的另外两款本地语音转文字工具。这三款本地工具都在你自己的硬件上运行语音识别,但面向截然不同的用户群体:MacWhisper是一款精美、收费、仅限苹果平台的消费级应用,而whisper.cpp和faster-whisper是免费、开源、面向开发者的工具,通过命令行运行或嵌入你自己的代码中。",
         columns: ['工具', '界面', '平台', '价格', '最适合'],
         rows: [
           { '工具': 'MacWhisper', '界面': '打包式GUI应用', '平台': 'macOS；App Store 版也支持 iPhone/iPad', '价格': '免费版 / Pro一次性64欧元', '最适合': '想要点击即用应用的Mac用户' },
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '工具': '[faster-whisper](/zh/power-local-llm/faster-whisper-review)', '界面': 'Python库', '平台': 'Mac/Win/Linux', '价格': '免费,MIT许可证', '最适合': '想在Python中使用CTranslate2加速版Whisper的开发者' },
           { '工具': "[AquaVoice](/power-local-llm/aquavoice-review)", '界面': "云端听写应用", '平台': "macOS/Windows/iOS/Android", '价格': "免费版 / 每月 $8 起", '最适合': "向任意应用听写提示词" },
         ],
-        note: "MacWhisper是三者中唯一一款以消费级、免配置图形应用形式构建的工具——whisper.cpp和faster-whisper都需要一定程度熟悉终端或Python环境,但它们免费、跨平台,并且设计上支持脚本化或嵌入其他软件,而这正是MacWhisper的GUI所不具备的用途。",
+        note: "MacWhisper是这三款本地工具中唯一一款以消费级、免配置图形应用形式构建的工具——whisper.cpp和faster-whisper都需要一定程度熟悉终端或Python环境,但它们免费、跨平台,并且设计上支持脚本化或嵌入其他软件,而这正是MacWhisper的GUI所不具备的用途。",
       },
       aquaVoice: {
         id: 'aquavoice-cloud-dictation',
@@ -1840,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: 'المنافسون والبدائل',
-        content: "أقرب مقارنة لـ MacWhisper هي الأداتان الأخريان لتحويل الكلام إلى نص محليًا اللتان راجعهما هذا الموقع. تنفّذ الأدوات الثلاث التعرف على الكلام على جهازك الخاص، لكنها تستهدف مستخدمين مختلفين تمامًا: MacWhisper تطبيق استهلاكي أنيق ومدفوع وحصري لـ macOS، بينما whisper.cpp وfaster-whisper أداتان مجانيتان مفتوحتا المصدر وموجهتان للمطورين، تُشغَّلان من سطر الأوامر أو تُدمجان في الكود الخاص بك.",
+        content: "أقرب مقارنة لـ MacWhisper هي الأداتان الأخريان لتحويل الكلام إلى نص محليًا اللتان راجعهما هذا الموقع. تنفّذ الأدوات المحلية الثلاث التعرف على الكلام على جهازك الخاص، لكنها تستهدف مستخدمين مختلفين تمامًا: MacWhisper تطبيق استهلاكي أنيق ومدفوع وحصري لـ macOS، بينما whisper.cpp وfaster-whisper أداتان مجانيتان مفتوحتا المصدر وموجهتان للمطورين، تُشغَّلان من سطر الأوامر أو تُدمجان في الكود الخاص بك.",
         columns: ['الأداة', 'الواجهة', 'المنصات', 'السعر', 'الأفضل لـ'],
         rows: [
           { 'الأداة': 'MacWhisper', 'الواجهة': 'تطبيق رسومي جاهز', 'المنصات': 'macOS؛ ونسخة App Store تدعم iPhone/iPad أيضًا', 'السعر': 'مستوى مجاني / Pro 64 يورو لمرة واحدة', 'الأفضل لـ': 'مستخدمو Mac الذين يريدون تطبيقًا سهل الاستخدام بالنقر' },
@@ -1848,7 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الأداة': '[faster-whisper](/ar/power-local-llm/faster-whisper-review)', 'الواجهة': 'مكتبة Python', 'المنصات': 'Mac/Win/Linux', 'السعر': 'مجاني، ترخيص MIT', 'الأفضل لـ': 'مطورون يريدون Whisper مسرَّعًا عبر CTranslate2 بلغة Python' },
           { 'الأداة': "[AquaVoice](/power-local-llm/aquavoice-review)", 'الواجهة': "تطبيق إملاء سحابي", 'المنصات': "macOS/Windows/iOS/Android", 'السعر': "مستوى مجاني / من $8 شهرياً", 'الأفضل لـ': "إملاء الـ prompts داخل أي تطبيق" },
         ],
-        note: "MacWhisper هو الأداة الوحيدة بين الثلاث المصممة كتطبيق رسومي استهلاكي دون أي إعداد — بينما تتطلب whisper.cpp وfaster-whisper قدرًا من الارتياح للطرفية أو بيئة Python، إلا أنهما مجانيتان وعابرتان للمنصات ومصمَّمتان للبرمجة النصية أو الدمج في برامج أخرى، وهو استخدام لم يُصمَّم من أجله واجهة MacWhisper الرسومية.",
+        note: "MacWhisper هو الأداة الوحيدة بين الأدوات المحلية الثلاث المصممة كتطبيق رسومي استهلاكي دون أي إعداد — بينما تتطلب whisper.cpp وfaster-whisper قدرًا من الارتياح للطرفية أو بيئة Python، إلا أنهما مجانيتان وعابرتان للمنصات ومصمَّمتان للبرمجة النصية أو الدمج في برامج أخرى، وهو استخدام لم يُصمَّم من أجله واجهة MacWhisper الرسومية.",
       },
       aquaVoice: {
         id: 'aquavoice-cloud-dictation',
@@ -2078,7 +2078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitorsAndAlternatives: {
         id: 'competitors-and-alternatives',
         title: '경쟁 제품 및 대안',
-        content: "MacWhisper와 가장 직접적으로 비교되는 것은 본 사이트가 리뷰한 다른 두 개의 로컬 음성-텍스트 변환 도구다. 셋 모두 사용자 자신의 하드웨어에서 음성 인식을 실행하지만, 대상 사용자는 매우 다르다: MacWhisper는 세련되고 유료이며 Apple 플랫폼 전용인 소비자 앱인 반면, whisper.cpp와 faster-whisper는 무료 오픈소스이며 개발자 대상 도구로, 명령줄에서 실행하거나 자신의 코드에 내장한다.",
+        content: "MacWhisper와 가장 직접적으로 비교되는 것은 본 사이트가 리뷰한 다른 두 개의 로컬 음성-텍스트 변환 도구다. 세 로컬 도구 모두 사용자 자신의 하드웨어에서 음성 인식을 실행하지만, 대상 사용자는 매우 다르다: MacWhisper는 세련되고 유료이며 Apple 플랫폼 전용인 소비자 앱인 반면, whisper.cpp와 faster-whisper는 무료 오픈소스이며 개발자 대상 도구로, 명령줄에서 실행하거나 자신의 코드에 내장한다.",
         columns: ['도구', '인터페이스', '플랫폼', '가격', '최적 대상'],
         rows: [
           { '도구': 'MacWhisper', '인터페이스': '패키징된 GUI 앱', '플랫폼': 'macOS, App Store 버전은 iPhone/iPad도 지원', '가격': '무료 등급 / Pro 일회성 64유로', '최적 대상': '클릭형 앱을 원하는 Mac 사용자' },
@@ -2086,7 +2086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '도구': '[faster-whisper](/ko/power-local-llm/faster-whisper-review)', '인터페이스': 'Python 라이브러리', '플랫폼': 'Mac/Win/Linux', '가격': '무료, MIT 라이선스', '최적 대상': 'Python에서 CTranslate2로 가속된 Whisper를 원하는 개발자' },
           { '도구': "[AquaVoice](/power-local-llm/aquavoice-review)", '인터페이스': "클라우드 받아쓰기 앱", '플랫폼': "macOS/Windows/iOS/Android", '가격': "무료 플랜 / 월 $8부터", '최적 대상': "모든 앱에 프롬프트 받아쓰기" },
         ],
-        note: "MacWhisper는 셋 중 유일하게 설정이 필요 없는 소비자용 그래픽 앱으로 만들어졌다 — whisper.cpp와 faster-whisper는 모두 터미널이나 Python 환경에 어느 정도 익숙해야 하지만, 무료이고 크로스플랫폼이며 다른 소프트웨어에 스크립트화하거나 내장할 수 있도록 설계되어 있다. 이는 MacWhisper의 GUI가 지원하지 않는 용도다.",
+        note: "MacWhisper는 세 로컬 도구 중 유일하게 설정이 필요 없는 소비자용 그래픽 앱으로 만들어졌다 — whisper.cpp와 faster-whisper는 모두 터미널이나 Python 환경에 어느 정도 익숙해야 하지만, 무료이고 크로스플랫폼이며 다른 소프트웨어에 스크립트화하거나 내장할 수 있도록 설계되어 있다. 이는 MacWhisper의 GUI가 지원하지 않는 용도다.",
       },
       aquaVoice: {
         id: 'aquavoice-cloud-dictation',

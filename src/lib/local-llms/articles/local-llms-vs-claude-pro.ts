@@ -28,7 +28,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: 'Quick Facts', anchor: '#quick-facts' },
         { label: 'Claude Pro vs Local LLM Pricing', anchor: '#pricing' },
         { label: 'Privacy: Anthropic vs Self-Hosted', anchor: '#privacy' },
-        { label: 'Model Quality: Claude Sonnet 5.5 vs Llama 3.3 70B', anchor: '#quality' },
+        { label: 'Model Quality: Claude Sonnet 5.6 vs Llama 3.3 70B', anchor: '#quality' },
         { label: 'Long-Context Performance', anchor: '#context' },
         { label: 'Total Cost Over 5 Years', anchor: '#five-year' },
         { label: 'Cost & Privacy FAQ', anchor: '#faq' },
@@ -89,9 +89,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: 'How Do Claude Sonnet 5.5 and Llama 3.3 70B Compare in Quality?',
+          title: 'How Do Claude Sonnet 5.6 and Llama 3.3 70B Compare in Quality?',
           content: [
-            '**Claude Sonnet 5.5 (Anthropic) is a proprietary cloud model that Anthropic positions for everyday coding, agent and knowledge-work tasks, with native image input.** It has no local fine-tuning and no offline use, and plan rate limits apply. Anthropic publishes its own benchmark results; PromptQuorum did not run independent tests for this page.',
+            '**Claude Sonnet 5.6 (Anthropic) is a proprietary cloud model that Anthropic positions for everyday coding, agent and knowledge-work tasks, with native image input.** It has no local fine-tuning and no offline use, and plan rate limits apply. Anthropic publishes its own benchmark results; PromptQuorum did not run independent tests for this page.',
             '**Llama 3.3 70B (Meta, released December 6, 2024) is an open-weights model under the [Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) with a 128K-token context.** It is text-only, supports fine-tuning (LoRA or full), runs offline and has no provider rate limits. Image input needs a separate vision model or adapter. Output quality varies by task, quantization and prompt, and Q4 trades some quality for memory.',
             'On everyday tasks such as summarization, Q&A, data extraction and coding, 70B-class open-weights models can come close to cloud assistants, depending on the prompts, while nuanced analysis, creative writing and ambiguous multi-step reasoning may still favor the proprietary model. Test both on your own prompts. [How Much VRAM Do You Need for Local LLMs?](/local-llms/how-much-vram-local-llm) covers memory needs: a 70B model needs about 43 GB at Q4, and a 32B-class model roughly 20 GB (check each model\'s Ollama page).',
           ],
@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'Llama 3.3 70B can run offline on your own hardware with about 43 GB of memory at Q4, while Claude Sonnet 5.5 is a cloud model; which one is better depends on your tasks, so test both.',
+              text: 'Llama 3.3 70B can run offline on your own hardware with about 43 GB of memory at Q4, while Claude Sonnet 5.6 is a cloud model; which one is better depends on your tasks, so test both.',
             },
           ],
         },
@@ -167,7 +167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Is Claude Pro better than Llama 3.3 at any specific task?',
-              a: 'Possibly. Claude Sonnet 5.5 may be stronger at nuanced narrative analysis, multi-step reasoning with ambiguous context and creative writing, and it accepts images natively. Results depend on the task, so compare both on your own prompts.',
+              a: 'Possibly. Claude Sonnet 5.6 may be stronger at nuanced narrative analysis, multi-step reasoning with ambiguous context and creative writing, and it accepts images natively. Results depend on the task, so compare both on your own prompts.',
             },
             {
               q: 'Can I switch from Claude Pro to a local LLM without losing my workflows?',
@@ -205,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Anthropic: Updates to consumer terms and privacy policy](https://www.anthropic.com/news/updates-to-our-consumer-terms) — Anthropic',
             '[Claude pricing](https://claude.com/pricing) — Anthropic',
-            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, read 28 November 2026',
+            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, read 26 December 2026',
             '[Meta Llama 3.3 70B Instruct model card](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Meta, December 2024',
             '[InsiderLLM: NVIDIA GPU price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) — InsiderLLM, read 27 November 2026',
             '[InsiderLLM: Used GPU Buying Guide for Local AI](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — InsiderLLM, used RTX 3090 sold listings 13-23 November 2026, read 27 November 2026',
@@ -247,7 +247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': 'Can I fine-tune Claude Pro or local Llama differently?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro: no fine-tuning available. Local Llama 3.3: fine-tuning is possible (LoRA, or full-parameter tuning with far more VRAM). Local offers more customization.' } },
           { '@type': 'Question', 'name': 'What if my local GPU fails?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'You lose compute until it is replaced (about $1,500-1,725 for a used RTX 3090 or $2,575-3,010 for a used RTX 4090, in US sold listings, per InsiderLLM). With Claude Pro there is no GPU on your side to fail, although outages and plan usage limits can still interrupt it. Local setups need redundancy planning (backup GPU, cloud failover).' } },
           { '@type': 'Question', 'name': 'Can Llama 3.3 handle images like Claude Pro?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Llama 3.3 is text-only. You can add separate vision models (such as LLaVA, under its own license) as a workaround, but it is not as seamless as Claude.' } },
-          { '@type': 'Question', 'name': 'Is Claude Pro better than Llama 3.3 at any specific task?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Possibly. Claude Sonnet 5.5 may be stronger at nuanced narrative analysis, multi-step reasoning with ambiguous context and creative writing, and it accepts images natively. Results depend on the task, so compare both on your own prompts.' } },
+          { '@type': 'Question', 'name': 'Is Claude Pro better than Llama 3.3 at any specific task?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Possibly. Claude Sonnet 5.6 may be stronger at nuanced narrative analysis, multi-step reasoning with ambiguous context and creative writing, and it accepts images natively. Results depend on the task, so compare both on your own prompts.' } },
           { '@type': 'Question', 'name': 'Can I switch from Claude Pro to a local LLM without losing my workflows?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Often yes for Q&A, summarization and coding. Install Ollama and pick a model that fits your memory: llama3.3:70b needs about 43 GB (two 24 GB GPUs), while a single 24 GB card suits a 32B-class model. Then point API integrations from the Anthropic API to localhost:11434.' } },
         ],
       },
@@ -283,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: 'Datos rápidos', anchor: '#quick-facts' },
         { label: 'Precio: Claude Pro vs LLMs locales', anchor: '#pricing' },
         { label: 'Privacidad: Anthropic vs autoalojado', anchor: '#privacy' },
-        { label: 'Calidad del modelo: Claude Sonnet 5.5 vs Llama 3.3 70B', anchor: '#quality' },
+        { label: 'Calidad del modelo: Claude Sonnet 5.6 vs Llama 3.3 70B', anchor: '#quality' },
         { label: 'Rendimiento en contexto largo', anchor: '#context' },
         { label: 'Costo total a 5 años', anchor: '#five-year' },
         { label: 'FAQ de costo y privacidad', anchor: '#faq' },
@@ -344,9 +344,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: '¿Cómo se comparan en calidad Claude Sonnet 5.5 y Llama 3.3 70B?',
+          title: '¿Cómo se comparan en calidad Claude Sonnet 5.6 y Llama 3.3 70B?',
           content: [
-            '**Claude Sonnet 5.5 (Anthropic) es un modelo propietario en la nube que Anthropic orienta a tareas cotidianas de programación, agentes y trabajo del conocimiento, con entrada de imágenes nativa.** No ofrece fine-tuning local ni uso sin conexión, y se aplican los límites de uso del plan. Anthropic publica sus propios resultados de benchmarks; PromptQuorum no realizó pruebas independientes para esta página.',
+            '**Claude Sonnet 5.6 (Anthropic) es un modelo propietario en la nube que Anthropic orienta a tareas cotidianas de programación, agentes y trabajo del conocimiento, con entrada de imágenes nativa.** No ofrece fine-tuning local ni uso sin conexión, y se aplican los límites de uso del plan. Anthropic publica sus propios resultados de benchmarks; PromptQuorum no realizó pruebas independientes para esta página.',
             '**Llama 3.3 70B (Meta, publicado el 6 de diciembre de 2024) es un modelo de pesos abiertos bajo la [Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) con contexto de 128K tokens.** Solo procesa texto, admite fine-tuning (LoRA o completo), funciona sin conexión y no tiene límites de uso de un proveedor. La entrada de imágenes requiere un modelo de visión o un adaptador aparte. La calidad de la salida varía según la tarea, la cuantización y el prompt, y Q4 sacrifica algo de calidad por memoria.',
             'En tareas cotidianas como resumen, preguntas y respuestas, extracción de datos y programación, los modelos de pesos abiertos de clase 70B pueden acercarse a los asistentes en la nube según los prompts, mientras que el análisis matizado, la escritura creativa y el razonamiento de varios pasos con contexto ambiguo pueden seguir favoreciendo al modelo propietario. Prueba ambos con tus propios prompts. [¿Cuánta VRAM necesitas para LLMs locales?](/es/local-llms/how-much-vram-local-llm) cubre los requisitos de memoria: un modelo de 70B necesita unos 43 GB en Q4 y uno de clase ~32B unos 20 GB (consulta la página de Ollama de cada modelo).',
           ],
@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'Llama 3.3 70B puede ejecutarse sin conexión en tu propio hardware con unos 43 GB de memoria en Q4, mientras que Claude Sonnet 5.5 es un modelo en la nube; cuál es mejor depende de tus tareas, así que prueba ambos.',
+              text: 'Llama 3.3 70B puede ejecutarse sin conexión en tu propio hardware con unos 43 GB de memoria en Q4, mientras que Claude Sonnet 5.6 es un modelo en la nube; cuál es mejor depende de tus tareas, así que prueba ambos.',
             },
           ],
         },
@@ -422,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '¿Es Claude Pro mejor que Llama 3.3 en alguna tarea específica?',
-              a: 'Posiblemente. Claude Sonnet 5.5 puede ser más fuerte en análisis narrativo matizado, razonamiento de varios pasos con contexto ambiguo y escritura creativa, y acepta imágenes de forma nativa. Los resultados dependen de la tarea, así que compara ambos con tus propios prompts.',
+              a: 'Posiblemente. Claude Sonnet 5.6 puede ser más fuerte en análisis narrativo matizado, razonamiento de varios pasos con contexto ambiguo y escritura creativa, y acepta imágenes de forma nativa. Los resultados dependen de la tarea, así que compara ambos con tus propios prompts.',
             },
             {
               q: '¿Puedo cambiar de Claude Pro a un LLM local sin perder mis flujos de trabajo?',
@@ -460,7 +460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Anthropic: actualización de términos para consumidores y política de privacidad](https://www.anthropic.com/news/updates-to-our-consumer-terms) — Anthropic',
             '[Precios de Claude](https://claude.com/pricing) — Anthropic',
-            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, consultado el 28 de noviembre de 2026',
+            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, consultado el 26 de diciembre de 2026',
             '[Ficha del modelo Meta Llama 3.3 70B Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Meta, diciembre de 2024',
             '[InsiderLLM: rastreador de precios de GPUs NVIDIA](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) — InsiderLLM, consultado el 27 de noviembre de 2026',
             '[InsiderLLM: Used GPU Buying Guide for Local AI](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — InsiderLLM, ventas de RTX 3090 usadas del 13 al 23 de noviembre de 2026, consultado el 27 de noviembre de 2026',
@@ -502,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': '¿Puedo hacer fine-tuning de Claude Pro o Llama local de forma diferente?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro: no hay fine-tuning disponible. Llama 3.3 local: el fine-tuning es posible (LoRA o ajuste de todos los parámetros con mucha más VRAM). Lo local ofrece más personalización.' } },
           { '@type': 'Question', 'name': '¿Qué pasa si mi GPU local falla?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Pierdes capacidad de cómputo hasta reemplazarla (según las ventas en EE. UU. que recoge InsiderLLM, unos $1,500-1,725 por una RTX 3090 usada o $2,575-3,010 por una RTX 4090 usada). Con Claude Pro no hay una GPU tuya que pueda fallar, aunque las caídas del servicio y los límites de uso del plan pueden interrumpirlo. Las configuraciones locales requieren planificar redundancia (GPU de respaldo, conmutación a la nube).' } },
           { '@type': 'Question', 'name': '¿Puede Llama 3.3 manejar imágenes como Claude Pro?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Llama 3.3 solo procesa texto. Puedes añadir modelos de visión aparte (como LLaVA, con su propia licencia) como solución alternativa, pero no es tan fluido como Claude.' } },
-          { '@type': 'Question', 'name': '¿Es Claude Pro mejor que Llama 3.3 en alguna tarea específica?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Posiblemente. Claude Sonnet 5.5 puede ser más fuerte en análisis narrativo matizado, razonamiento de varios pasos con contexto ambiguo y escritura creativa, y acepta imágenes de forma nativa. Los resultados dependen de la tarea, así que compara ambos con tus propios prompts.' } },
+          { '@type': 'Question', 'name': '¿Es Claude Pro mejor que Llama 3.3 en alguna tarea específica?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Posiblemente. Claude Sonnet 5.6 puede ser más fuerte en análisis narrativo matizado, razonamiento de varios pasos con contexto ambiguo y escritura creativa, y acepta imágenes de forma nativa. Los resultados dependen de la tarea, así que compara ambos con tus propios prompts.' } },
           { '@type': 'Question', 'name': '¿Puedo cambiar de Claude Pro a un LLM local sin perder mis flujos de trabajo?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'A menudo sí para preguntas y respuestas, resúmenes y programación. Instala Ollama y elige un modelo que quepa en tu memoria: llama3.3:70b necesita unos 43 GB (dos GPUs de 24 GB), mientras que una sola tarjeta de 24 GB sirve para un modelo de clase ~32B. Luego apunta las integraciones que usan la API de Anthropic a localhost:11434.' } },
         ],
       },
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: 'حقائق سريعة', anchor: '#quick-facts' },
         { label: 'السعر: Claude Pro مقابل نماذج LLM المحلية', anchor: '#pricing' },
         { label: 'الخصوصية: Anthropic مقابل الاستضافة الذاتية', anchor: '#privacy' },
-        { label: 'جودة النموذج: Claude Sonnet 5.5 مقابل Llama 3.3 70B', anchor: '#quality' },
+        { label: 'جودة النموذج: Claude Sonnet 5.6 مقابل Llama 3.3 70B', anchor: '#quality' },
         { label: 'الأداء في السياق الطويل', anchor: '#context' },
         { label: 'التكلفة الإجمالية لـ5 سنوات', anchor: '#five-year' },
         { label: 'أسئلة شائعة حول التكلفة والخصوصية', anchor: '#faq' },
@@ -599,9 +599,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: 'كيف يُقارَن Claude Sonnet 5.5 وLlama 3.3 70B في الجودة؟',
+          title: 'كيف يُقارَن Claude Sonnet 5.6 وLlama 3.3 70B في الجودة؟',
           content: [
-            '**Claude Sonnet 5.5 (من Anthropic) نموذج سحابي مملوك توجّهه Anthropic إلى المهام اليومية في البرمجة والوكلاء والعمل المعرفي، مع إدخال صور أصلي.** لا يوفّر ضبطاً دقيقاً محلياً ولا عملاً دون اتصال، وتنطبق حدود الاستخدام الخاصة بالخطة. تنشر Anthropic نتائج اختباراتها الخاصة؛ ولم تُجرِ PromptQuorum اختبارات مستقلة لهذه الصفحة.',
+            '**Claude Sonnet 5.6 (من Anthropic) نموذج سحابي مملوك توجّهه Anthropic إلى المهام اليومية في البرمجة والوكلاء والعمل المعرفي، مع إدخال صور أصلي.** لا يوفّر ضبطاً دقيقاً محلياً ولا عملاً دون اتصال، وتنطبق حدود الاستخدام الخاصة بالخطة. تنشر Anthropic نتائج اختباراتها الخاصة؛ ولم تُجرِ PromptQuorum اختبارات مستقلة لهذه الصفحة.',
             '**Llama 3.3 70B (من Meta، صدر في 6 ديسمبر 2024) نموذج مفتوح الأوزان بموجب [Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) بسياق 128K رمز.** يعالج النص فقط، ويدعم الضبط الدقيق (LoRA أو كاملاً)، ويعمل دون اتصال، ولا توجد عليه حدود استخدام من مزوّد. يتطلب إدخال الصور نموذج رؤية أو محوّلاً منفصلاً. تختلف جودة المخرجات حسب المهمة والتكميم والمطالبة، ويضحّي Q4 ببعض الجودة مقابل الذاكرة.',
             'في المهام اليومية مثل التلخيص والأسئلة والأجوبة واستخراج البيانات والبرمجة، قد تقترب النماذج مفتوحة الأوزان من فئة 70B من المساعدات السحابية بحسب المطالبات، بينما قد يظل النموذج المملوك أفضل في التحليل الدقيق والكتابة الإبداعية والاستدلال متعدد الخطوات في سياق غامض. جرّب كليهما على مطالباتك الخاصة. [كم VRAM تحتاج لنماذج LLM المحلية؟](/ar/local-llms/how-much-vram-local-llm) يشرح احتياجات الذاكرة: نموذج 70B يحتاج نحو 43 GB بصيغة Q4، ونموذج من فئة ~32B نحو 20 GB (راجع صفحة Ollama لكل نموذج).',
           ],
@@ -611,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'يمكن تشغيل Llama 3.3 70B دون اتصال على عتادك الخاص بنحو 43 GB من الذاكرة بصيغة Q4، بينما Claude Sonnet 5.5 نموذج سحابي؛ والأفضل منهما يعتمد على مهامك، لذا جرّب كليهما.',
+              text: 'يمكن تشغيل Llama 3.3 70B دون اتصال على عتادك الخاص بنحو 43 GB من الذاكرة بصيغة Q4، بينما Claude Sonnet 5.6 نموذج سحابي؛ والأفضل منهما يعتمد على مهامك، لذا جرّب كليهما.',
             },
           ],
         },
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'هل Claude Pro أفضل من Llama 3.3 في أي مهمة محددة؟',
-              a: 'ربما. قد يكون Claude Sonnet 5.5 أقوى في التحليل السردي الدقيق والاستدلال متعدد الخطوات في سياق غامض والكتابة الإبداعية، ويقبل الصور بشكل أصلي. تعتمد النتائج على المهمة، لذا قارن بين الاثنين على مطالباتك الخاصة.',
+              a: 'ربما. قد يكون Claude Sonnet 5.6 أقوى في التحليل السردي الدقيق والاستدلال متعدد الخطوات في سياق غامض والكتابة الإبداعية، ويقبل الصور بشكل أصلي. تعتمد النتائج على المهمة، لذا قارن بين الاثنين على مطالباتك الخاصة.',
             },
             {
               q: 'هل يمكنني الانتقال من Claude Pro إلى نموذج LLM محلي دون فقدان سير عملي؟',
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Anthropic: تحديث شروط المستهلك وسياسة الخصوصية](https://www.anthropic.com/news/updates-to-our-consumer-terms) — Anthropic',
             '[أسعار Claude](https://claude.com/pricing) — Anthropic',
-            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic، اطُّلع عليه في 28 نوفمبر 2026',
+            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic، اطُّلع عليه في 26 ديسمبر 2026',
             '[بطاقة نموذج Meta Llama 3.3 70B Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Meta، ديسمبر 2024',
             '[InsiderLLM: متتبّع أسعار بطاقات NVIDIA](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) — InsiderLLM، اطُّلع عليه في 27 نوفمبر 2026',
             '[InsiderLLM: Used GPU Buying Guide for Local AI](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — InsiderLLM، مبيعات RTX 3090 المستعملة من 13 إلى 23 نوفمبر 2026، اطُّلع عليه في 27 نوفمبر 2026',
@@ -757,7 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': 'هل يمكنني إجراء ضبط دقيق لـClaude Pro أو Llama المحلي بشكل مختلف؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro: لا يتوفر ضبط دقيق. Llama 3.3 المحلي: الضبط الدقيق ممكن (LoRA أو ضبط كامل المعاملات بذاكرة VRAM أكبر بكثير). يوفّر المحلي تخصيصاً أكبر.' } },
           { '@type': 'Question', 'name': 'ماذا يحدث إذا تعطّلت GPU المحلية الخاصة بي؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'تفقد قدرة المعالجة حتى الاستبدال (وفق المبيعات الأمريكية لدى InsiderLLM، نحو 1,500–1,725$ لبطاقة RTX 3090 مستعملة أو 2,575–3,010$ لبطاقة RTX 4090 مستعملة). مع Claude Pro لا توجد GPU لديك يمكن أن تتعطّل، وإن كان انقطاع الخدمة وحدود الاستخدام في الخطة قد توقف عملك. تتطلب الإعدادات المحلية تخطيطاً للتكرار الاحتياطي (GPU احتياطية، تحويل احتياطي إلى السحابة).' } },
           { '@type': 'Question', 'name': 'هل يستطيع Llama 3.3 التعامل مع الصور مثل Claude Pro؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'يعالج Llama 3.3 النص فقط. يمكنك إضافة نماذج رؤية منفصلة (مثل LLaVA، ولها ترخيصها الخاص) كحل بديل، لكنه ليس بسلاسة Claude.' } },
-          { '@type': 'Question', 'name': 'هل Claude Pro أفضل من Llama 3.3 في أي مهمة محددة؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'ربما. قد يكون Claude Sonnet 5.5 أقوى في التحليل السردي الدقيق والاستدلال متعدد الخطوات في سياق غامض والكتابة الإبداعية، ويقبل الصور بشكل أصلي. تعتمد النتائج على المهمة، لذا قارن بين الاثنين على مطالباتك الخاصة.' } },
+          { '@type': 'Question', 'name': 'هل Claude Pro أفضل من Llama 3.3 في أي مهمة محددة؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'ربما. قد يكون Claude Sonnet 5.6 أقوى في التحليل السردي الدقيق والاستدلال متعدد الخطوات في سياق غامض والكتابة الإبداعية، ويقبل الصور بشكل أصلي. تعتمد النتائج على المهمة، لذا قارن بين الاثنين على مطالباتك الخاصة.' } },
           { '@type': 'Question', 'name': 'هل يمكنني الانتقال من Claude Pro إلى نموذج LLM محلي دون فقدان سير عملي؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'غالباً نعم للأسئلة والأجوبة والتلخيص والبرمجة. ثبّت Ollama واختر نموذجاً يناسب ذاكرتك: يحتاج llama3.3:70b نحو 43 GB (بطاقتا GPU بسعة 24 GB)، بينما تناسب بطاقة واحدة بسعة 24 GB نموذجاً من فئة ~32B. ثم وجّه تكاملات API من Anthropic API إلى localhost:11434.' } },
         ],
       },
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: 'Dados rápidos', anchor: '#quick-facts' },
         { label: 'Preço: Claude Pro vs LLMs locais', anchor: '#pricing' },
         { label: 'Privacidade: Anthropic vs autoalojado', anchor: '#privacy' },
-        { label: 'Qualidade do modelo: Claude Sonnet 5.5 vs Llama 3.3 70B', anchor: '#quality' },
+        { label: 'Qualidade do modelo: Claude Sonnet 5.6 vs Llama 3.3 70B', anchor: '#quality' },
         { label: 'Desempenho em contexto longo', anchor: '#context' },
         { label: 'Custo total em 5 anos', anchor: '#five-year' },
         { label: 'FAQ de custo e privacidade', anchor: '#faq' },
@@ -854,9 +854,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: 'Como se comparam em qualidade o Claude Sonnet 5.5 e o Llama 3.3 70B?',
+          title: 'Como se comparam em qualidade o Claude Sonnet 5.6 e o Llama 3.3 70B?',
           content: [
-            '**O Claude Sonnet 5.5 (Anthropic) é um modelo proprietário em nuvem que a Anthropic posiciona para tarefas diárias de programação, agentes e trabalho de conhecimento, com entrada de imagens nativa.** Não oferece fine-tuning local nem uso offline, e os limites de uso do plano se aplicam. A Anthropic publica seus próprios resultados de benchmarks; a PromptQuorum não realizou testes independentes para esta página.',
+            '**O Claude Sonnet 5.6 (Anthropic) é um modelo proprietário em nuvem que a Anthropic posiciona para tarefas diárias de programação, agentes e trabalho de conhecimento, com entrada de imagens nativa.** Não oferece fine-tuning local nem uso offline, e os limites de uso do plano se aplicam. A Anthropic publica seus próprios resultados de benchmarks; a PromptQuorum não realizou testes independentes para esta página.',
             '**O Llama 3.3 70B (Meta, lançado em 6 de dezembro de 2024) é um modelo de pesos abertos sob a [Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) com contexto de 128K tokens.** Processa apenas texto, suporta fine-tuning (LoRA ou completo), roda offline e não tem limites de uso de um provedor. A entrada de imagens exige um modelo de visão ou adaptador à parte. A qualidade da saída varia conforme a tarefa, a quantização e o prompt, e o Q4 troca um pouco de qualidade por memória.',
             'Em tarefas do dia a dia, como resumo, perguntas e respostas, extração de dados e programação, os modelos de pesos abertos de classe 70B podem chegar perto dos assistentes em nuvem, dependendo dos prompts, enquanto análise sutil, escrita criativa e raciocínio em várias etapas com contexto ambíguo ainda podem favorecer o modelo proprietário. Teste os dois com seus próprios prompts. [Quanta VRAM você precisa para LLMs locais?](/pt/local-llms/how-much-vram-local-llm) cobre os requisitos de memória: um modelo de 70B precisa de cerca de 43 GB em Q4 e um de classe ~32B de uns 20 GB (confira a página do Ollama de cada modelo).',
           ],
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'O Llama 3.3 70B pode rodar offline no seu próprio hardware com cerca de 43 GB de memória em Q4, enquanto o Claude Sonnet 5.5 é um modelo em nuvem; qual é melhor depende das suas tarefas, então teste os dois.',
+              text: 'O Llama 3.3 70B pode rodar offline no seu próprio hardware com cerca de 43 GB de memória em Q4, enquanto o Claude Sonnet 5.6 é um modelo em nuvem; qual é melhor depende das suas tarefas, então teste os dois.',
             },
           ],
         },
@@ -932,7 +932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'O Claude Pro é melhor que o Llama 3.3 em alguma tarefa específica?',
-              a: 'Possivelmente. O Claude Sonnet 5.5 pode ser mais forte em análise narrativa sutil, raciocínio em várias etapas com contexto ambíguo e escrita criativa, e aceita imagens nativamente. Os resultados dependem da tarefa, então compare os dois com seus próprios prompts.',
+              a: 'Possivelmente. O Claude Sonnet 5.6 pode ser mais forte em análise narrativa sutil, raciocínio em várias etapas com contexto ambíguo e escrita criativa, e aceita imagens nativamente. Os resultados dependem da tarefa, então compare os dois com seus próprios prompts.',
             },
             {
               q: 'Posso migrar do Claude Pro para um LLM local sem perder meus fluxos de trabalho?',
@@ -970,7 +970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Anthropic: atualização dos termos para consumidores e da política de privacidade](https://www.anthropic.com/news/updates-to-our-consumer-terms) — Anthropic',
             '[Preços do Claude](https://claude.com/pricing) — Anthropic',
-            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, consultado em 28 de novembro de 2026',
+            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, consultado em 26 de dezembro de 2026',
             '[Cartão do modelo Meta Llama 3.3 70B Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Meta, dezembro de 2024',
             '[InsiderLLM: monitor de preços de GPUs NVIDIA](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) — InsiderLLM, consultado em 27 de novembro de 2026',
             '[InsiderLLM: Used GPU Buying Guide for Local AI](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — InsiderLLM, vendas de RTX 3090 usadas de 13 a 23 de novembro de 2026, consultado em 27 de novembro de 2026',
@@ -1008,7 +1008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': 'Posso fazer fine-tuning do Claude Pro ou do Llama local de forma diferente?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro: não há fine-tuning disponível. Llama 3.3 local: o fine-tuning é possível (LoRA ou ajuste de todos os parâmetros com muito mais VRAM). O local oferece mais personalização.' } },
           { '@type': 'Question', 'name': 'O que acontece se minha GPU local falhar?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Você perde capacidade de processamento até a substituição (segundo as vendas nos EUA reunidas pela InsiderLLM, cerca de $1.500-1.725 por uma RTX 3090 usada ou $2.575-3.010 por uma RTX 4090 usada). Com o Claude Pro não há uma GPU sua que possa falhar, embora quedas do serviço e os limites de uso do plano possam interromper o trabalho. Configurações locais exigem planejamento de redundância (GPU reserva, failover para a nuvem).' } },
           { '@type': 'Question', 'name': 'O Llama 3.3 consegue processar imagens como o Claude Pro?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'O Llama 3.3 processa apenas texto. Você pode adicionar modelos de visão à parte (como o LLaVA, com sua própria licença) como alternativa, mas não é tão fluido quanto o Claude.' } },
-          { '@type': 'Question', 'name': 'O Claude Pro é melhor que o Llama 3.3 em alguma tarefa específica?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Possivelmente. O Claude Sonnet 5.5 pode ser mais forte em análise narrativa sutil, raciocínio em várias etapas com contexto ambíguo e escrita criativa, e aceita imagens nativamente. Os resultados dependem da tarefa, então compare os dois com seus próprios prompts.' } },
+          { '@type': 'Question', 'name': 'O Claude Pro é melhor que o Llama 3.3 em alguma tarefa específica?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Possivelmente. O Claude Sonnet 5.6 pode ser mais forte em análise narrativa sutil, raciocínio em várias etapas com contexto ambíguo e escrita criativa, e aceita imagens nativamente. Os resultados dependem da tarefa, então compare os dois com seus próprios prompts.' } },
           { '@type': 'Question', 'name': 'Posso migrar do Claude Pro para um LLM local sem perder meus fluxos de trabalho?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Muitas vezes sim, para perguntas e respostas, resumos e programação. Instale o Ollama e escolha um modelo que caiba na sua memória: o llama3.3:70b precisa de cerca de 43 GB (duas GPUs de 24 GB), enquanto uma única placa de 24 GB serve para um modelo de classe ~32B. Depois aponte as integrações que usam a API da Anthropic para localhost:11434.' } },
         ],
       },
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: 'Schnelle Fakten', anchor: '#quick-facts' },
         { label: 'Claude Pro vs Lokale LLM-Preisgestaltung', anchor: '#pricing' },
         { label: 'Datenschutz: Anthropic vs Selbstgehostet', anchor: '#privacy' },
-        { label: 'Modellqualität: Claude Sonnet 5.5 vs Llama 3.3 70B', anchor: '#quality' },
+        { label: 'Modellqualität: Claude Sonnet 5.6 vs Llama 3.3 70B', anchor: '#quality' },
         { label: 'Langkontext-Performance', anchor: '#context' },
         { label: 'Gesamtkosten über 5 Jahre', anchor: '#five-year' },
         { label: 'Kosten & Datenschutz FAQ', anchor: '#faq' },
@@ -1105,9 +1105,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: 'Wie vergleichen sich Claude Sonnet 5.5 und Llama 3.3 70B in der Qualität?',
+          title: 'Wie vergleichen sich Claude Sonnet 5.6 und Llama 3.3 70B in der Qualität?',
           content: [
-            '**Claude Sonnet 5.5 (Anthropic) ist ein proprietäres Cloud-Modell, das Anthropic für alltägliche Aufgaben in Programmierung, Agenten und Wissensarbeit positioniert, mit nativer Bildeingabe.** Es bietet kein lokales Fine-Tuning und keine Offline-Nutzung, und Ratenbegrenzungen des Tarifs gelten. Anthropic veröffentlicht eigene Benchmark-Ergebnisse; PromptQuorum hat für diese Seite keine unabhängigen Tests durchgeführt.',
+            '**Claude Sonnet 5.6 (Anthropic) ist ein proprietäres Cloud-Modell, das Anthropic für alltägliche Aufgaben in Programmierung, Agenten und Wissensarbeit positioniert, mit nativer Bildeingabe.** Es bietet kein lokales Fine-Tuning und keine Offline-Nutzung, und Ratenbegrenzungen des Tarifs gelten. Anthropic veröffentlicht eigene Benchmark-Ergebnisse; PromptQuorum hat für diese Seite keine unabhängigen Tests durchgeführt.',
             '**Llama 3.3 70B (Meta, veröffentlicht am 6. Dezember 2024) ist ein Modell mit offenen Gewichten unter der [Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) mit 128K Tokens Kontext.** Es verarbeitet nur Text, unterstützt Fine-Tuning (LoRA oder vollständig), läuft offline und hat keine Ratenbegrenzungen eines Anbieters. Bildeingabe erfordert ein separates Vision-Modell oder einen Adapter. Die Ausgabequalität variiert je nach Aufgabe, Quantisierung und Prompt, und Q4 tauscht etwas Qualität gegen Speicher.',
             'Bei Alltagsaufgaben wie Zusammenfassung, Q&A, Datenextraktion und Coding können offene 70B-Modelle je nach Prompt nah an Cloud-Assistenten herankommen, während nuancierte Analyse, kreatives Schreiben und mehrdeutiges mehrstufiges Reasoning weiterhin für das proprietäre Modell sprechen können. Testen Sie beide mit Ihren eigenen Prompts. [Wie viel VRAM brauchen Sie für lokale LLMs?](/de/local-llms/how-much-vram-local-llm) behandelt den Speicherbedarf: Ein 70B-Modell braucht in Q4 rund 43 GB, ein 32B-Modell etwa 20 GB (prüfen Sie die Ollama-Seite des jeweiligen Modells).',
           ],
@@ -1117,7 +1117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'Llama 3.3 70B kann in Q4 mit rund 43 GB Speicher offline auf eigener Hardware laufen, während Claude Sonnet 5.5 ein Cloud-Modell ist; welches besser ist, hängt von Ihren Aufgaben ab, testen Sie daher beide.',
+              text: 'Llama 3.3 70B kann in Q4 mit rund 43 GB Speicher offline auf eigener Hardware laufen, während Claude Sonnet 5.6 ein Cloud-Modell ist; welches besser ist, hängt von Ihren Aufgaben ab, testen Sie daher beide.',
             },
           ],
         },
@@ -1183,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Ist Claude Pro besser als Llama 3.3 bei irgendeiner spezifischen Aufgabe?',
-              a: 'Möglicherweise. Claude Sonnet 5.5 kann bei nuancierter narrativer Analyse, mehrstufigem Reasoning mit mehrdeutigem Kontext und kreativem Schreiben stärker sein und nimmt Bilder nativ entgegen. Die Ergebnisse hängen von der Aufgabe ab, vergleichen Sie daher beide mit eigenen Prompts.',
+              a: 'Möglicherweise. Claude Sonnet 5.6 kann bei nuancierter narrativer Analyse, mehrstufigem Reasoning mit mehrdeutigem Kontext und kreativem Schreiben stärker sein und nimmt Bilder nativ entgegen. Die Ergebnisse hängen von der Aufgabe ab, vergleichen Sie daher beide mit eigenen Prompts.',
             },
             {
               q: 'Kann ich von Claude Pro zu lokales LLM ohne Verlust meiner Workflows wechseln?',
@@ -1229,7 +1229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Anthropic: Updates der Verbraucherbedingungen und Datenschutzrichtlinie](https://www.anthropic.com/news/updates-to-our-consumer-terms) — Anthropic',
             '[Claude-Preise](https://claude.com/pricing) — Anthropic',
-            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, abgerufen am 28. November 2026',
+            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, abgerufen am 26. Dezember 2026',
             '[Meta Llama 3.3 70B Instruct Modellkarte](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Meta, Dezember 2024',
             '[InsiderLLM: NVIDIA-GPU-Preistracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) — InsiderLLM, abgerufen am 27. November 2026',
             '[InsiderLLM: Used GPU Buying Guide for Local AI](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — InsiderLLM, Verkäufe gebrauchter RTX 3090 vom 13. bis 23. November 2026, abgerufen am 27. November 2026',
@@ -1271,7 +1271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': 'Kann ich Claude Pro oder lokales Llama unterschiedlich fine-tunen?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro: kein Fine-Tuning verfügbar. Lokales Llama 3.3: Fine-Tuning ist möglich (LoRA oder Vollparameter-Tuning mit deutlich mehr VRAM). Lokal bietet mehr Anpassungsmöglichkeiten.' } },
           { '@type': 'Question', 'name': 'Was wenn meine lokale GPU ausfällt?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sie verlieren Rechenleistung, bis die Karte ersetzt ist (laut den von InsiderLLM erfassten US-Verkäufen etwa 1.500–1.725 $ für eine gebrauchte RTX 3090 oder 2.575–3.010 $ für eine gebrauchte RTX 4090). Bei Claude Pro kann keine eigene GPU ausfallen; Störungen des Dienstes und Nutzungslimits des Tarifs können die Arbeit dennoch unterbrechen. Lokale Setups erfordern Redundanzplanung (Ersatz-GPU, Cloud-Failover).' } },
           { '@type': 'Question', 'name': 'Kann Llama 3.3 Bilder wie Claude Pro verarbeiten?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Llama 3.3 verarbeitet nur Text. Sie können separate Vision-Modelle (etwa LLaVA, mit eigener Lizenz) als Workaround ergänzen, aber das ist nicht so nahtlos wie bei Claude.' } },
-          { '@type': 'Question', 'name': 'Ist Claude Pro besser als Llama 3.3 bei irgendeiner spezifischen Aufgabe?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Möglicherweise. Claude Sonnet 5.5 kann bei nuancierter narrativer Analyse, mehrstufigem Reasoning mit mehrdeutigem Kontext und kreativem Schreiben stärker sein und nimmt Bilder nativ entgegen. Die Ergebnisse hängen von der Aufgabe ab, vergleichen Sie daher beide mit eigenen Prompts.' } },
+          { '@type': 'Question', 'name': 'Ist Claude Pro besser als Llama 3.3 bei irgendeiner spezifischen Aufgabe?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Möglicherweise. Claude Sonnet 5.6 kann bei nuancierter narrativer Analyse, mehrstufigem Reasoning mit mehrdeutigem Kontext und kreativem Schreiben stärker sein und nimmt Bilder nativ entgegen. Die Ergebnisse hängen von der Aufgabe ab, vergleichen Sie daher beide mit eigenen Prompts.' } },
           { '@type': 'Question', 'name': 'Kann ich von Claude Pro zu lokales LLM ohne Verlust meiner Workflows wechseln?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Häufig ja bei Q&A, Zusammenfassung und Coding. Installieren Sie Ollama und wählen Sie ein Modell, das in Ihren Speicher passt: llama3.3:70b braucht rund 43 GB (zwei 24-GB-GPUs), eine einzelne 24-GB-Karte eignet sich für ein 32B-Modell. Stellen Sie API-Integrationen dann von der Anthropic-API auf localhost:11434 um.' } },
           { '@type': 'Question', 'name': 'Muss ich als deutsches Unternehmen die DSGVO bei lokalen LLMs beachten?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Lokale LLMs übermitteln keine Inferenzdaten an externe KI-Anbieter, was die Frage der Drittlandübermittlung (Art. 44 DSGVO) für die KI-Schicht vereinfachen kann. Ob der Einsatz DSGVO-konform ist, hängt zusätzlich von einer Rechtsgrundlage (Art. 6), ggf. einer Datenschutz-Folgenabschätzung (Art. 35) und dokumentierten technisch-organisatorischen Maßnahmen (Art. 32) ab. Dies ist keine Rechtsberatung; bei Zweifeln wenden Sie sich an Ihre Datenschutzbeauftragte oder Ihren Datenschutzbeauftragten oder an eine Rechtsberatung.' } },
           { '@type': 'Question', 'name': 'Sind lokale LLMs für deutsche Finanzunternehmen geeignet?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Das lässt sich nicht pauschal beantworten. Banken und Finanzdienstleister können lokale Modelle auf eigener Hardware prüfen, um die Abhängigkeit von Cloud-Anbietern zu verringern. Ob ein konkreter Einsatz zulässig ist, hängt von den jeweiligen aufsichtsrechtlichen Anforderungen ab, etwa BaFin-Vorgaben (z. B. MaRisk), DORA, DSGVO und BDSG, sowie von Verträgen, Auslagerungsregeln und Sicherheitskonzept. Dies ist keine Rechts-, Compliance- oder Finanzberatung; klären Sie den Einsatz mit Compliance und Rechtsberatung.' } },
@@ -1309,7 +1309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: 'Faits rapides', anchor: '#quick-facts' },
         { label: 'Différence de prix: Claude Pro vs LLMs locaux', anchor: '#pricing' },
         { label: 'Confidentialité: Anthropic vs Auto-hébergé', anchor: '#privacy' },
-        { label: 'Qualité des modèles: Claude Sonnet 5.5 vs Llama 3.3 70B', anchor: '#quality' },
+        { label: 'Qualité des modèles: Claude Sonnet 5.6 vs Llama 3.3 70B', anchor: '#quality' },
         { label: 'Performance en long contexte', anchor: '#context' },
         { label: 'Coût total de propriété sur 5 ans', anchor: '#five-year' },
         { label: 'FAQ Coûts & Confidentialité', anchor: '#faq' },
@@ -1370,9 +1370,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: 'Comment Claude Sonnet 5.5 et Llama 3.3 70B se comparent-ils en qualité?',
+          title: 'Comment Claude Sonnet 5.6 et Llama 3.3 70B se comparent-ils en qualité?',
           content: [
-            '**Claude Sonnet 5.5 (Anthropic) est un modèle cloud propriétaire qu\'Anthropic destine aux tâches courantes de code, d\'agents et de travail intellectuel, avec entrée d\'images native.** Il n\'offre ni fine-tuning local ni usage hors ligne, et les limites d\'usage de l\'offre s\'appliquent. Anthropic publie ses propres résultats de benchmarks ; PromptQuorum n\'a pas mené de tests indépendants pour cette page.',
+            '**Claude Sonnet 5.6 (Anthropic) est un modèle cloud propriétaire qu\'Anthropic destine aux tâches courantes de code, d\'agents et de travail intellectuel, avec entrée d\'images native.** Il n\'offre ni fine-tuning local ni usage hors ligne, et les limites d\'usage de l\'offre s\'appliquent. Anthropic publie ses propres résultats de benchmarks ; PromptQuorum n\'a pas mené de tests indépendants pour cette page.',
             '**Llama 3.3 70B (Meta, publié le 6 décembre 2024) est un modèle à poids ouverts sous la [Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) avec un contexte de 128K tokens.** Il ne traite que le texte, permet le fine-tuning (LoRA ou complet), fonctionne hors ligne et n\'a pas de limites d\'usage imposées par un fournisseur. L\'entrée d\'images exige un modèle de vision ou un adaptateur séparé. La qualité de sortie varie selon la tâche, la quantification et le prompt, et Q4 sacrifie un peu de qualité pour gagner de la mémoire.',
             'Sur les tâches courantes comme le résumé, les questions-réponses, l\'extraction de données et le code, les modèles à poids ouverts de classe 70B peuvent se rapprocher des assistants cloud selon les prompts, tandis que l\'analyse nuancée, l\'écriture créative et le raisonnement multi-étapes en contexte ambigu peuvent encore favoriser le modèle propriétaire. Testez les deux avec vos propres prompts. [De combien de VRAM avez-vous besoin pour les LLMs locaux ?](/fr/local-llms/how-much-vram-local-llm) traite des besoins en mémoire : un modèle 70B demande environ 43 Go en Q4 et un modèle de classe ~32B environ 20 Go (consultez la page Ollama de chaque modèle).',
           ],
@@ -1382,7 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'Llama 3.3 70B peut fonctionner hors ligne sur votre propre matériel avec environ 43 Go de mémoire en Q4, alors que Claude Sonnet 5.5 est un modèle cloud ; le meilleur dépend de vos tâches, testez donc les deux.',
+              text: 'Llama 3.3 70B peut fonctionner hors ligne sur votre propre matériel avec environ 43 Go de mémoire en Q4, alors que Claude Sonnet 5.6 est un modèle cloud ; le meilleur dépend de vos tâches, testez donc les deux.',
             },
           ],
         },
@@ -1448,7 +1448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Claude Pro est-il meilleur que Llama 3.3 à une tâche spécifique?',
-              a: 'Peut-être. Claude Sonnet 5.5 peut être plus fort en analyse narrative nuancée, en raisonnement multi-étapes en contexte ambigu et en écriture créative, et il accepte les images nativement. Les résultats dépendent de la tâche, comparez donc les deux avec vos propres prompts.',
+              a: 'Peut-être. Claude Sonnet 5.6 peut être plus fort en analyse narrative nuancée, en raisonnement multi-étapes en contexte ambigu et en écriture créative, et il accepte les images nativement. Les résultats dépendent de la tâche, comparez donc les deux avec vos propres prompts.',
             },
             {
               q: 'Puis-je passer de Claude Pro à un LLM local sans perdre workflows?',
@@ -1486,7 +1486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Anthropic : mise à jour des conditions grand public et de la politique de confidentialité](https://www.anthropic.com/news/updates-to-our-consumer-terms) — Anthropic',
             '[Tarifs de Claude](https://claude.com/pricing) — Anthropic',
-            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, consulté le 28 novembre 2026',
+            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, consulté le 26 décembre 2026',
             '[Fiche du modèle Meta Llama 3.3 70B Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Meta, décembre 2024',
             '[InsiderLLM : suivi des prix des GPU NVIDIA](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) — InsiderLLM, consulté le 27 novembre 2026',
             '[InsiderLLM: Used GPU Buying Guide for Local AI](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — InsiderLLM, ventes de RTX 3090 d\'occasion du 13 au 23 novembre 2026, consulté le 27 novembre 2026',
@@ -1528,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': 'Puis-je fine-tuner Claude Pro ou Llama 3.3 différemment?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro : aucun fine-tuning disponible. Llama 3.3 local : le fine-tuning est possible (LoRA ou réglage de tous les paramètres avec bien plus de VRAM). Le local offre plus de personnalisation.' } },
           { '@type': 'Question', 'name': 'Que si mon GPU local tombe en panne?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Vous perdez de la puissance de calcul jusqu\'au remplacement (d\'après les ventes américaines relevées par InsiderLLM, environ 1 500–1 725 $ pour une RTX 3090 d\'occasion ou 2 575–3 010 $ pour une RTX 4090 d\'occasion). Avec Claude Pro, aucun GPU de votre côté ne peut tomber en panne, mais des pannes du service et les limites d\'usage de l\'offre peuvent tout de même vous interrompre. Les configurations locales exigent une planification de la redondance (GPU de secours, bascule vers le cloud).' } },
           { '@type': 'Question', 'name': 'Llama 3.3 peut-il gérer images comme Claude Pro?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Llama 3.3 ne traite que le texte. Vous pouvez ajouter des modèles de vision séparés (comme LLaVA, avec sa propre licence) comme solution de contournement, mais c\'est moins fluide qu\'avec Claude.' } },
-          { '@type': 'Question', 'name': 'Claude Pro est-il meilleur que Llama 3.3 à une tâche spécifique?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Peut-être. Claude Sonnet 5.5 peut être plus fort en analyse narrative nuancée, en raisonnement multi-étapes en contexte ambigu et en écriture créative, et il accepte les images nativement. Les résultats dépendent de la tâche, comparez donc les deux avec vos propres prompts.' } },
+          { '@type': 'Question', 'name': 'Claude Pro est-il meilleur que Llama 3.3 à une tâche spécifique?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Peut-être. Claude Sonnet 5.6 peut être plus fort en analyse narrative nuancée, en raisonnement multi-étapes en contexte ambigu et en écriture créative, et il accepte les images nativement. Les résultats dépendent de la tâche, comparez donc les deux avec vos propres prompts.' } },
           { '@type': 'Question', 'name': 'Puis-je passer de Claude Pro à un LLM local sans perdre workflows?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Souvent oui pour les questions-réponses, le résumé et le code. Installez Ollama et choisissez un modèle qui tient dans votre mémoire : llama3.3:70b demande environ 43 Go (deux GPU de 24 Go), tandis qu\'une seule carte de 24 Go convient à un modèle de classe ~32B. Pointez ensuite vos intégrations qui utilisent l\'API d\'Anthropic vers localhost:11434.' } },
         ],
       },
@@ -1564,7 +1564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: '重要な事実', anchor: '#quick-facts' },
         { label: 'Claude ProとローカルLLMの価格差', anchor: '#pricing' },
         { label: 'プライバシー: Anthropic対自己ホスト', anchor: '#privacy' },
-        { label: 'モデル品質: Claude Sonnet 5.5とLlama 3.3 70Bの比較', anchor: '#quality' },
+        { label: 'モデル品質: Claude Sonnet 5.6とLlama 3.3 70Bの比較', anchor: '#quality' },
         { label: '長文脈の処理性能', anchor: '#context' },
         { label: '5年間の総所有コスト', anchor: '#five-year' },
         { label: 'コスト・プライバシーFAQ', anchor: '#faq' },
@@ -1625,9 +1625,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: 'Claude Sonnet 5.5とLlama 3.3 70Bの品質はどう比較される?',
+          title: 'Claude Sonnet 5.6とLlama 3.3 70Bの品質はどう比較される?',
           content: [
-            '**Claude Sonnet 5.5（Anthropic）は、Anthropicがコーディング、エージェント、ナレッジワークの日常的なタスク向けと位置づけるプロプライエタリのクラウドモデルで、画像入力にネイティブ対応しています。** ローカルでのファインチューニングやオフライン利用はできず、プランの利用制限が適用されます。Anthropicは独自のベンチマーク結果を公開しており、PromptQuorumはこのページのために独自のテストは実施していません。',
+            '**Claude Sonnet 5.6（Anthropic）は、Anthropicがコーディング、エージェント、ナレッジワークの日常的なタスク向けと位置づけるプロプライエタリのクラウドモデルで、画像入力にネイティブ対応しています。** ローカルでのファインチューニングやオフライン利用はできず、プランの利用制限が適用されます。Anthropicは独自のベンチマーク結果を公開しており、PromptQuorumはこのページのために独自のテストは実施していません。',
             '**Llama 3.3 70B（Meta、2024年12月6日公開）は、128Kトークンのコンテキストを持つ、[Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)のオープンウェイトモデルです。** テキストのみを扱い、ファインチューニング（LoRAまたはフル）に対応し、オフラインで動作し、提供元による利用制限はありません。画像入力には別のビジョンモデルまたはアダプターが必要です。出力品質はタスク、量子化、プロンプトによって異なり、Q4はメモリと引き換えに品質をいくらか犠牲にします。',
             '要約、Q&A、データ抽出、コーディングといった日常的なタスクでは、70Bクラスのオープンウェイトモデルはプロンプト次第でクラウドのアシスタントに近づく場合がある一方、微妙なニュアンスの分析、創作、曖昧な文脈での多段階の推論ではプロプライエタリモデルが有利な場合があります。自分のプロンプトで両方を試してください。[ローカルLLMに必要なVRAMはどれくらい？](/ja/local-llms/how-much-vram-local-llm)でメモリ要件を解説しています。70BモデルはQ4で約43 GB、32Bクラスのモデルは約20 GBが目安です（各モデルのOllamaページで確認してください）。',
           ],
@@ -1637,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'Llama 3.3 70BはQ4で約43 GBのメモリがあれば自分のハードウェア上でオフライン実行でき、Claude Sonnet 5.5はクラウドモデルです。どちらが優れているかはタスク次第なので、両方を試してください。',
+              text: 'Llama 3.3 70BはQ4で約43 GBのメモリがあれば自分のハードウェア上でオフライン実行でき、Claude Sonnet 5.6はクラウドモデルです。どちらが優れているかはタスク次第なので、両方を試してください。',
             },
           ],
         },
@@ -1703,7 +1703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Claude ProはLlama 3.3より特定のタスクで優れていますか?',
-              a: '場合によってはあります。Claude Sonnet 5.5は、繊細な物語分析、曖昧な文脈での多段階の推論、創作に強い可能性があり、画像もネイティブに扱えます。結果はタスクによって異なるため、自分のプロンプトで両方を比較してください。',
+              a: '場合によってはあります。Claude Sonnet 5.6は、繊細な物語分析、曖昧な文脈での多段階の推論、創作に強い可能性があり、画像もネイティブに扱えます。結果はタスクによって異なるため、自分のプロンプトで両方を比較してください。',
             },
             {
               q: 'Claude ProからローカルLLMへワークフロー喪失せず移行できますか?',
@@ -1741,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Anthropic：消費者向け規約とプライバシーポリシーの更新](https://www.anthropic.com/news/updates-to-our-consumer-terms) — Anthropic',
             '[Claudeの料金](https://claude.com/pricing) — Anthropic',
-            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic、2026年11月28日確認',
+            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic、2026年12月26日確認',
             '[Meta Llama 3.3 70B Instruct モデルカード](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Meta、2024年12月',
             '[InsiderLLM：NVIDIA GPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) — InsiderLLM、2026年11月27日確認',
             '[InsiderLLM: Used GPU Buying Guide for Local AI](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — InsiderLLM、中古RTX 3090の売却実績（2026年11月13〜23日）、2026年11月27日確認',
@@ -1783,7 +1783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': 'Claude ProとローカルLlamaを異なるようにファインチューニングできますか?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro：ファインチューニングは利用できません。ローカルのLlama 3.3：ファインチューニングが可能です（LoRA、またはVRAMをはるかに多く必要とする全パラメータの調整）。カスタマイズ性はローカルのほうが高くなります。' } },
           { '@type': 'Question', 'name': 'ローカルGPUが故障したら?', 'acceptedAnswer': { '@type': 'Answer', 'text': '交換するまで計算能力を失います（InsiderLLMが集計した米国の売却実績では、中古RTX 3090で約$1,500-1,725、中古RTX 4090で約$2,575-3,010）。Claude Proでは自分側のGPUが故障することはありませんが、サービス障害やプランの利用制限で作業が止まることはあります。ローカル構成では冗長化の計画（予備GPU、クラウドへのフェイルオーバー）が必要です。' } },
           { '@type': 'Question', 'name': 'Llama 3.3はClaude Proのような画像を処理できますか?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Llama 3.3はテキストのみを扱います。回避策として別のビジョンモデル（LLaVAなど、独自のライセンス）を追加できますが、Claudeほどシームレスではありません。' } },
-          { '@type': 'Question', 'name': 'Claude ProはLlama 3.3より特定のタスクで優れていますか?', 'acceptedAnswer': { '@type': 'Answer', 'text': '場合によってはあります。Claude Sonnet 5.5は、繊細な物語分析、曖昧な文脈での多段階の推論、創作に強い可能性があり、画像もネイティブに扱えます。結果はタスクによって異なるため、自分のプロンプトで両方を比較してください。' } },
+          { '@type': 'Question', 'name': 'Claude ProはLlama 3.3より特定のタスクで優れていますか?', 'acceptedAnswer': { '@type': 'Answer', 'text': '場合によってはあります。Claude Sonnet 5.6は、繊細な物語分析、曖昧な文脈での多段階の推論、創作に強い可能性があり、画像もネイティブに扱えます。結果はタスクによって異なるため、自分のプロンプトで両方を比較してください。' } },
           { '@type': 'Question', 'name': 'Claude ProからローカルLLMへワークフロー喪失せず移行できますか?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q&A、要約、コーディングなら多くの場合可能です。Ollamaをインストールし、メモリに収まるモデルを選んでください。llama3.3:70bは約43 GB（24 GBのGPU2枚）が必要で、24 GBのカード1枚なら32Bクラスのモデルが適しています。その後、APIの接続先をAnthropic APIからlocalhost:11434に変更します。' } },
         ],
       },
@@ -1819,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: '重要事实', anchor: '#quick-facts' },
         { label: 'Claude Pro与本地LLM价格差异', anchor: '#pricing' },
         { label: '隐私: Anthropic vs 自建部署', anchor: '#privacy' },
-        { label: '模型质量: Claude Sonnet 5.5 vs Llama 3.3 70B', anchor: '#quality' },
+        { label: '模型质量: Claude Sonnet 5.6 vs Llama 3.3 70B', anchor: '#quality' },
         { label: '长上下文性能', anchor: '#context' },
         { label: '5年总拥有成本', anchor: '#five-year' },
         { label: '成本与隐私常见问题', anchor: '#faq' },
@@ -1880,9 +1880,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: 'Claude Sonnet 5.5和Llama 3.3 70B的质量如何比较?',
+          title: 'Claude Sonnet 5.6和Llama 3.3 70B的质量如何比较?',
           content: [
-            '**Claude Sonnet 5.5（Anthropic）是专有云模型，Anthropic 将其定位于编程、智能体和知识工作中的日常任务，原生支持图像输入。** 它不支持本地微调和离线使用，并受套餐用量限制。Anthropic 发布自己的基准测试结果；PromptQuorum 未为本页做独立测试。',
+            '**Claude Sonnet 5.6（Anthropic）是专有云模型，Anthropic 将其定位于编程、智能体和知识工作中的日常任务，原生支持图像输入。** 它不支持本地微调和离线使用，并受套餐用量限制。Anthropic 发布自己的基准测试结果；PromptQuorum 未为本页做独立测试。',
             '**Llama 3.3 70B（Meta，2024 年 12 月 6 日发布）是开放权重模型，采用 [Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)，上下文为 128K 令牌。** 它只处理文本，支持微调（LoRA 或完整微调），可离线运行，也没有服务商的用量限制。图像输入需要另配视觉模型或适配器。输出质量因任务、量化方式和提示词而异，Q4 以少许质量换取内存。',
             '在摘要、问答、数据提取和编程等日常任务上，70B 级开放权重模型视提示词而定可能接近云端助手，而在细腻分析、创意写作和上下文含糊的多步推理上，专有模型可能仍更有优势。请用自己的提示词测试两者。[本地 LLM 需要多少 VRAM？](/zh/local-llms/how-much-vram-local-llm)介绍了内存需求：70B 模型在 Q4 下约需 43 GB，32B 级模型约 20 GB（请查看各模型的 Ollama 页面）。',
           ],
@@ -1892,7 +1892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'Llama 3.3 70B 在 Q4 下约需 43 GB 内存，可在自己的硬件上离线运行，而 Claude Sonnet 5.5 是云端模型；哪个更好取决于您的任务，请两者都测试。',
+              text: 'Llama 3.3 70B 在 Q4 下约需 43 GB 内存，可在自己的硬件上离线运行，而 Claude Sonnet 5.6 是云端模型；哪个更好取决于您的任务，请两者都测试。',
             },
           ],
         },
@@ -1958,7 +1958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Claude Pro在任何特定任务上比Llama 3.3更好吗?',
-              a: '可能有。Claude Sonnet 5.5 在细腻的叙事分析、上下文含糊的多步推理和创意写作上可能更强，并且原生支持图像。结果取决于任务，请用自己的提示词比较两者。',
+              a: '可能有。Claude Sonnet 5.6 在细腻的叙事分析、上下文含糊的多步推理和创意写作上可能更强，并且原生支持图像。结果取决于任务，请用自己的提示词比较两者。',
             },
             {
               q: '我能不失工作流地从Claude Pro迁移到本地LLM吗?',
@@ -1996,7 +1996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Anthropic：消费者条款和隐私政策更新](https://www.anthropic.com/news/updates-to-our-consumer-terms) — Anthropic',
             '[Claude 定价](https://claude.com/pricing) — Anthropic',
-            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic，2026 年 11 月 28 日读取',
+            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic，2026 年 12 月 26 日读取',
             '[Meta Llama 3.3 70B Instruct 模型卡](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Meta，2024 年 12 月',
             '[InsiderLLM：NVIDIA GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) — InsiderLLM，2026 年 11 月 27 日读取',
             '[InsiderLLM: Used GPU Buying Guide for Local AI](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — InsiderLLM，二手 RTX 3090 成交记录（2026 年 11 月 13-23 日），2026 年 11 月 27 日读取',
@@ -2038,7 +2038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': '我能以不同方式微调Claude Pro或本地Llama吗?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro：不提供微调。本地 Llama 3.3：可以微调（LoRA，或需要多得多 VRAM 的全参数微调）。本地方案的定制空间更大。' } },
           { '@type': 'Question', 'name': '如果我的本地GPU出故障了怎么办?', 'acceptedAnswer': { '@type': 'Answer', 'text': '在更换之前您将失去算力（根据 InsiderLLM 汇总的美国成交记录，二手 RTX 3090 约 $1,500-1,725，二手 RTX 4090 约 $2,575-3,010）。使用 Claude Pro 时不存在您自己的 GPU 故障问题，但服务中断和套餐用量限制仍可能让工作停下。本地方案需要规划冗余（备用 GPU、云端故障切换）。' } },
           { '@type': 'Question', 'name': 'Llama 3.3能像Claude Pro那样处理图像吗?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Llama 3.3 只处理文本。您可以另外加入视觉模型（如 LLaVA，有其自己的许可）作为变通办法，但不如 Claude 那样顺畅。' } },
-          { '@type': 'Question', 'name': 'Claude Pro在任何特定任务上比Llama 3.3更好吗?', 'acceptedAnswer': { '@type': 'Answer', 'text': '可能有。Claude Sonnet 5.5 在细腻的叙事分析、上下文含糊的多步推理和创意写作上可能更强，并且原生支持图像。结果取决于任务，请用自己的提示词比较两者。' } },
+          { '@type': 'Question', 'name': 'Claude Pro在任何特定任务上比Llama 3.3更好吗?', 'acceptedAnswer': { '@type': 'Answer', 'text': '可能有。Claude Sonnet 5.6 在细腻的叙事分析、上下文含糊的多步推理和创意写作上可能更强，并且原生支持图像。结果取决于任务，请用自己的提示词比较两者。' } },
           { '@type': 'Question', 'name': '我能不失工作流地从Claude Pro迁移到本地LLM吗?', 'acceptedAnswer': { '@type': 'Answer', 'text': '问答、摘要和编程通常可以。安装 Ollama，并选择能放进您内存的模型：llama3.3:70b 约需 43 GB（两张 24 GB GPU），单张 24 GB 显卡适合 32B 级模型。然后把 API 集成从 Anthropic API 改为指向 localhost:11434。' } },
         ],
       },
@@ -2074,7 +2074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: '빠른 요약', anchor: '#quick-facts' },
         { label: 'Claude Pro vs 로컬 LLM 가격', anchor: '#pricing' },
         { label: '프라이버시: Anthropic vs 자체 호스팅', anchor: '#privacy' },
-        { label: '모델 품질: Claude Sonnet 5.5 vs Llama 3.3 70B', anchor: '#quality' },
+        { label: '모델 품질: Claude Sonnet 5.6 vs Llama 3.3 70B', anchor: '#quality' },
         { label: '장문 맥락 성능', anchor: '#context' },
         { label: '5년 총 소유 비용', anchor: '#five-year' },
         { label: '비용 및 프라이버시 FAQ', anchor: '#faq' },
@@ -2135,9 +2135,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: 'Claude Sonnet 5.5와 Llama 3.3 70B의 품질 비교는 어떻습니까?',
+          title: 'Claude Sonnet 5.6과 Llama 3.3 70B의 품질 비교는 어떻습니까?',
           content: [
-            '**Claude Sonnet 5.5(Anthropic)는 Anthropic이 코딩, 에이전트, 지식 업무의 일상 작업용으로 제시하는 독점 클라우드 모델이며 이미지 입력을 기본 지원합니다.** 로컬 파인튜닝과 오프라인 사용은 불가능하고 플랜별 사용 제한이 적용됩니다. Anthropic은 자체 벤치마크 결과를 공개하며, PromptQuorum은 이 페이지를 위해 독립적인 테스트를 수행하지 않았습니다.',
+            '**Claude Sonnet 5.6(Anthropic)는 Anthropic이 코딩, 에이전트, 지식 업무의 일상 작업용으로 제시하는 독점 클라우드 모델이며 이미지 입력을 기본 지원합니다.** 로컬 파인튜닝과 오프라인 사용은 불가능하고 플랜별 사용 제한이 적용됩니다. Anthropic은 자체 벤치마크 결과를 공개하며, PromptQuorum은 이 페이지를 위해 독립적인 테스트를 수행하지 않았습니다.',
             '**Llama 3.3 70B(Meta, 2024년 12월 6일 공개)는 128K 토큰 컨텍스트를 갖춘 [Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) 기반의 오픈 웨이트 모델입니다.** 텍스트만 처리하고, 파인튜닝(LoRA 또는 전체)을 지원하며, 오프라인에서 실행되고, 제공자의 사용 제한이 없습니다. 이미지 입력에는 별도의 비전 모델이나 어댑터가 필요합니다. 출력 품질은 작업, 양자화, 프롬프트에 따라 다르며, Q4는 메모리를 위해 품질을 다소 희생합니다.',
             '요약, Q&A, 데이터 추출, 코딩 같은 일상 작업에서는 70B급 오픈 웨이트 모델이 프롬프트에 따라 클라우드 어시스턴트에 가까워질 수 있지만, 미묘한 분석, 창작, 모호한 맥락의 다단계 추론에서는 독점 모델이 여전히 유리할 수 있습니다. 자신의 프롬프트로 둘 다 테스트하십시오. [로컬 LLM에 필요한 VRAM 용량](/ko/local-llms/how-much-vram-local-llm)에서 메모리 요구 사항을 다룹니다. 70B 모델은 Q4에서 약 43 GB, 32B급 모델은 약 20 GB가 필요합니다(각 모델의 Ollama 페이지에서 확인하십시오).',
           ],
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'Llama 3.3 70B는 Q4에서 약 43 GB 메모리가 있으면 자신의 하드웨어에서 오프라인으로 실행할 수 있고, Claude Sonnet 5.5는 클라우드 모델입니다. 어느 쪽이 나은지는 작업에 따라 다르므로 둘 다 테스트하십시오.',
+              text: 'Llama 3.3 70B는 Q4에서 약 43 GB 메모리가 있으면 자신의 하드웨어에서 오프라인으로 실행할 수 있고, Claude Sonnet 5.6은 클라우드 모델입니다. 어느 쪽이 나은지는 작업에 따라 다르므로 둘 다 테스트하십시오.',
             },
           ],
         },
@@ -2213,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Claude Pro가 Llama 3.3보다 특별히 우수한 작업이 있습니까?',
-              a: '그럴 수 있습니다. Claude Sonnet 5.5는 미묘한 서사 분석, 모호한 맥락의 다단계 추론, 창작에서 더 강할 수 있으며 이미지를 기본 지원합니다. 결과는 작업에 따라 다르므로 자신의 프롬프트로 둘을 비교하십시오.',
+              a: '그럴 수 있습니다. Claude Sonnet 5.6은 미묘한 서사 분석, 모호한 맥락의 다단계 추론, 창작에서 더 강할 수 있으며 이미지를 기본 지원합니다. 결과는 작업에 따라 다르므로 자신의 프롬프트로 둘을 비교하십시오.',
             },
             {
               q: 'Claude Pro에서 로컬 LLM으로 전환해도 기존 워크플로를 유지할 수 있습니까?',
@@ -2251,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Anthropic: 소비자 약관 및 개인정보 처리방침 업데이트](https://www.anthropic.com/news/updates-to-our-consumer-terms) — Anthropic',
             '[Claude 요금](https://claude.com/pricing) — Anthropic',
-            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, 2026년 11월 28일 확인',
+            '[Claude Sonnet](https://www.anthropic.com/claude/sonnet) — Anthropic, 2026년 12월 26일 확인',
             '[Meta Llama 3.3 70B Instruct 모델 카드](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Meta, 2024년 12월',
             '[InsiderLLM: NVIDIA GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) — InsiderLLM, 2026년 11월 27일 확인',
             '[InsiderLLM: Used GPU Buying Guide for Local AI](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — InsiderLLM, 중고 RTX 3090 판매 기록(2026년 11월 13~23일), 2026년 11월 27일 확인',
@@ -2294,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': 'Claude Pro와 로컬 Llama의 파인튜닝 방식은 다릅니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro: 파인튜닝을 사용할 수 없습니다. 로컬 Llama 3.3: 파인튜닝이 가능합니다(LoRA 또는 훨씬 더 많은 VRAM이 필요한 전체 파라미터 튜닝). 맞춤 설정은 로컬이 더 유연합니다.' } },
           { '@type': 'Question', 'name': '로컬 GPU가 고장나면 어떻게 됩니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '교체할 때까지 연산 능력을 잃습니다(InsiderLLM이 집계한 미국 판매 기록 기준 중고 RTX 3090은 약 $1,500-1,725, 중고 RTX 4090은 약 $2,575-3,010). Claude Pro는 사용자 쪽 GPU가 고장 날 일이 없지만, 서비스 장애나 플랜 사용 한도로 작업이 중단될 수는 있습니다. 로컬 구성은 이중화 계획(예비 GPU, 클라우드 장애 조치)이 필요합니다.' } },
           { '@type': 'Question', 'name': 'Llama 3.3은 Claude Pro처럼 이미지를 처리할 수 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Llama 3.3은 텍스트만 처리합니다. 우회 방법으로 별도의 비전 모델(LLaVA 등, 자체 라이선스 적용)을 추가할 수 있지만 Claude만큼 매끄럽지는 않습니다.' } },
-          { '@type': 'Question', 'name': 'Claude Pro가 Llama 3.3보다 특별히 우수한 작업이 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '그럴 수 있습니다. Claude Sonnet 5.5는 미묘한 서사 분석, 모호한 맥락의 다단계 추론, 창작에서 더 강할 수 있으며 이미지를 기본 지원합니다. 결과는 작업에 따라 다르므로 자신의 프롬프트로 둘을 비교하십시오.' } },
+          { '@type': 'Question', 'name': 'Claude Pro가 Llama 3.3보다 특별히 우수한 작업이 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '그럴 수 있습니다. Claude Sonnet 5.6은 미묘한 서사 분석, 모호한 맥락의 다단계 추론, 창작에서 더 강할 수 있으며 이미지를 기본 지원합니다. 결과는 작업에 따라 다르므로 자신의 프롬프트로 둘을 비교하십시오.' } },
           { '@type': 'Question', 'name': 'Claude Pro에서 로컬 LLM으로 전환해도 기존 워크플로를 유지할 수 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q&A, 요약, 코딩은 대체로 가능합니다. Ollama를 설치하고 메모리에 맞는 모델을 고르십시오. llama3.3:70b는 약 43 GB(24 GB GPU 2장)가 필요하고, 24 GB 카드 1장에는 32B급 모델이 적합합니다. 그런 다음 API 연동 대상을 Anthropic API에서 localhost:11434로 바꾸십시오.' } },
         ],
       },

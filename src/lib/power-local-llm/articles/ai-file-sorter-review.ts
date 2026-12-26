@@ -24,7 +24,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI File Sorter Review: Local AI That Renames and Sorts Files',
     seoTitle: 'AI File Sorter Review: Local AI Renames and Sorts Files',
     intro:
-      'AI File Sorter is a free, open-source desktop app for Windows, macOS and Linux that proposes folders and cleaner file names for messy files, using a built-in local model by default or your own OpenAI or Gemini account. Nothing is moved or renamed until you approve the suggestions. This review reflects its website, README, FAQ, release notes and Microsoft Store listing as checked on 28 October 2026.',
+      'AI File Sorter is a free, open-source desktop app for Windows, macOS and Linux that proposes folders and cleaner file names for messy files, using a built-in local model by default or your own OpenAI or Gemini account. Nothing is moved or renamed until you approve the suggestions. This review reflects its website, README, FAQ, release notes and Microsoft Store listing as checked on 28 October 2026. Release details were checked again in December 2026.',
     metaDescription:
       'AI File Sorter review: free AGPL desktop app that suggests folders and file names with local models or your own API key. Install, privacy, undo and limits.',
     twitterDescription:
@@ -43,10 +43,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'organize downloads folder with ai',
       'ai file sorter privacy undo',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (v1.9.2, released 14 August 2026) is a free, AGPL-3.0 desktop app for Windows, macOS and Linux that suggests folders and new names for messy files, using a local language model by default or, if you choose, your own OpenAI or Gemini account.** It changes nothing until you confirm in a review window, and the README documents a dry run and an undo. PromptQuorum has not run it.',
+      '**AI File Sorter (v2.1.2, released 8 December 2026) is a free, AGPL-3.0 desktop app for Windows, macOS and Linux that suggests folders and new names for messy files, using a local language model by default or, if you choose, your own OpenAI or Gemini account.** It changes nothing until you confirm in a review window, and the README documents a dry run and an undo. PromptQuorum has not run it.',
     quickAnswerTop: {
       en: {
         question: 'Does AI File Sorter work offline without uploading files?',
@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Per its README and FAQ, yes when you pick a built-in or custom local model: files, file names, images and metadata stay on your computer and no telemetry is sent. Choosing ChatGPT, Gemini or a custom endpoint needs the internet and your own API account. PromptQuorum has not inspected network traffic.',
         bullets: [
           'Free, AGPL-3.0; installers for Windows 10 or later, macOS and Linux on [filesorter.app](https://filesorter.app/download/).',
-          'Local models: Gemma 3 4B IT, Gemma 1.1 7B and Mistral 7B, or your own GGUF file.',
+          'Local models: Qwen3.5 4B by default and Gemma models, or your own GGUF file.',
           'Nothing moves until you click Confirm & Sort; a dry run and Edit > Undo last run exist.',
           'Reads PDF, Office and text files, and pictures with a visual model; audio and video are renamed from embedded tags.',
           'No RAM figure is documented for the local models; the FAQ says about 6 GB of video memory speeds up image scanning.',
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: the latest release, v1.9.2, came out on 14 August 2026 and the GitHub repository received a push on 19 October 2026, so no stale-project warning applies.',
+          'Maintenance: the latest release, v2.1.2, came out on 8 December 2026 and the GitHub repository received a push on 25 December 2026, so no stale-project warning applies.',
           'Maker: the website credits HF Studio; the source is on GitHub under the user hyperfield.',
           'Cost: the core app is free; a separate Windows right-click extension is a paid Microsoft Store add-on, and donations are optional.',
           'Scope: it sorts and renames files; it is not a chat app, and the project lists duplicate detection and OCR for scanned PDFs as planned, not available.',
@@ -126,13 +126,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Option': 'Windows', 'How to get it': 'Installer or portable build for Windows 10 or later on the [download page](https://filesorter.app/download/)' },
           { 'Option': 'Windows (Store)', 'How to get it': '[Microsoft Store](https://apps.microsoft.com/detail/9npk4dzd6r6s); per the download page, no CUDA support, Vulkan acceleration works' },
-          { 'Option': 'macOS', 'How to get it': 'Disk images for Apple Silicon (M2 to M5, and M1) and Intel on the [download page](https://filesorter.app/download/); not signed with an Apple certificate, so [approve it once](https://filesorter.app/download/macos-open/)' },
+          { 'Option': 'macOS', 'How to get it': 'Disk image for Apple Silicon, macOS 26 or later, on the [download page](https://filesorter.app/download/); not signed with an Apple certificate, so [approve it once](https://filesorter.app/download/macos-open/)' },
           { 'Option': 'Linux', 'How to get it': 'Packages for Debian, Ubuntu, Fedora, Rocky and Arch on the [download page](https://filesorter.app/download/)' },
           { 'Option': 'Website', 'How to get it': '[filesorter.app](https://filesorter.app/)' },
           { 'Option': 'Privacy policy', 'How to get it': 'No page on the website; a [one-sentence statement](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) is linked from the Microsoft Store listing' },
           { 'Option': 'Source code', 'How to get it': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Version reviewed: v1.9.2, published on 14 August 2026 per the GitHub release; the Microsoft Store listing shows the same update date. The GitHub release lists no downloadable files, so installers come from the website, the Store and SourceForge. No terminal is needed; building from source requires a C++ toolchain and Qt 6.',
+        note: 'Latest version: v2.1.2, published on 8 December 2026 per the GitHub release. The smaller Light edition, which connects to your own AI setup, arrived with 2.1.0. The GitHub release lists no downloadable files, so installers come from the website, the Store and SourceForge. No terminal is needed; building from source requires a C++ toolchain and Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -143,7 +143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Item', 'What the sources say'],
         rows: [
-          { 'Item': 'Operating system', 'What the sources say': 'Windows 10 version 1809 or later per the Microsoft Store listing; macOS and Linux builds on the download page. The README says macOS source builds target Apple Silicon on macOS 15 or later, while the download page also lists M1 and Intel disk images' },
+          { 'Item': 'Operating system', 'What the sources say': 'Windows 10 version 1809 or later per the Microsoft Store listing; macOS 26 or later on Apple Silicon since version 2.0.0; Linux packages on the download page' },
           { 'Item': 'Memory', 'What the sources say': 'The Store listing gives 750 MB minimum and 1 GB recommended for the app itself; no figure is given for running the language models' },
           { 'Item': 'GPU', 'What the sources say': 'Optional. CUDA 12.x for NVIDIA or Vulkan 1.2 or later, plus Metal on Apple hardware; the app falls back to the CPU. The README says 8 GB or more of VRAM gives a smoother experience, while 4 GB often means partial offload or CPU fallback' },
           { 'Item': 'Image analysis', 'What the sources say': 'The FAQ says a discrete GPU with about 6 GB or more of video memory makes image scanning much faster, and that it can be much slower on the CPU' },
@@ -201,9 +201,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A language model reads file names, folder context and, where supported, file contents, and proposes the category and the new name; the model can be local or remote.**',
         ],
         items: [
-          '**Local text models.** Gemma 3 4B IT, Gemma 1.1 7B and Mistral 7B are built-in choices, and you can register your own GGUF file; they run on an embedded llama.cpp runtime.',
+          '**Local text models.** Qwen3.5 4B is the default since version 2.0.0 and Gemma models remain available; new Mistral downloads are no longer offered, though existing Mistral 7B setups keep working. You can also register your own GGUF file; models run on an embedded llama.cpp runtime.',
           '**Documents.** PDF, Word, Excel, PowerPoint, OpenDocument and plain-text formats are read and passed to the selected model; legacy .doc, .xls and .ppt files are not supported.',
-          '**Pictures.** Two built-in visual backends, Gemma 3 4B IT as the default and LLaVA 1.6 Mistral 7B, each needing a model file and a matching mmproj file; custom visual models work the same way.',
+          '**Pictures.** Since version 2.0.0, Qwen3.5 4B is the default for image analysis; a visual model needs a model file and a matching mmproj file, and custom visual models work the same way.',
           '**Audio and video.** Only embedded metadata is used; the FAQ says whole videos are not sent to a vision model.',
           '**Remote options.** ChatGPT with your own OpenAI key, Gemini with your own key, or a custom OpenAI-compatible endpoint such as LM Studio, Ollama or a gateway; the README says keys are stored in the app\'s local config.ini.',
           '**Learning.** Approved decisions are reused as hints in later runs; the README says this does not train or change the model.',
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Hardware needs.** No RAM minimum for the local models and no model download sizes appear in the pages read.',
           '**Undo.** The README describes Undo last run as best-effort, skipping conflicts and files that changed; it was not tried.',
           '**Privacy.** Only a one-sentence statement exists; see Data Flow and Privacy.',
-          '**macOS.** The builds are not Apple-signed, and the supported macOS versions differ between the README and the download page.',
+          '**macOS.** The builds are not Apple-signed, and they need Apple Silicon with macOS 26 or later.',
           '**Model licences.** The licences of the downloadable models were not reviewed.',
         ],
       },
@@ -250,7 +250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competitors and Alternatives',
         content: [
-          'The directory has two other local file and image tools with a review, neither of which renames and moves files the same way.',
+          'The directory has three other local file and image tools with a review, none of which renames and moves files the same way.',
         ],
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI-File-Sorter-Rezension: lokale KI zum Umbenennen und Sortieren',
     seoTitle: 'AI-File-Sorter-Rezension: lokale KI sortiert Dateien',
     intro:
-      'AI File Sorter ist eine kostenlose, quelloffene Desktop-App für Windows, macOS und Linux, die für unordentliche Dateien Ordner und sauberere Dateinamen vorschlägt, standardmäßig mit einem eingebauten lokalen Modell oder mit Ihrem eigenen OpenAI- oder Gemini-Konto. Es wird nichts verschoben oder umbenannt, bevor Sie die Vorschläge bestätigen. Diese Rezension stützt sich auf Website, README, FAQ, Versionshinweise und Microsoft-Store-Eintrag, geprüft am 28. Oktober 2026.',
+      'AI File Sorter ist eine kostenlose, quelloffene Desktop-App für Windows, macOS und Linux, die für unordentliche Dateien Ordner und sauberere Dateinamen vorschlägt, standardmäßig mit einem eingebauten lokalen Modell oder mit Ihrem eigenen OpenAI- oder Gemini-Konto. Es wird nichts verschoben oder umbenannt, bevor Sie die Vorschläge bestätigen. Diese Rezension stützt sich auf Website, README, FAQ, Versionshinweise und Microsoft-Store-Eintrag, geprüft am 28. Oktober 2026. Die Angaben zum Release wurden im Dezember 2026 erneut geprüft.',
     metaDescription:
       'AI-File-Sorter-Rezension: kostenlose AGPL-Desktop-App, die Ordner und Dateinamen mit lokalen Modellen oder eigenem API-Schlüssel vorschlägt. Datenschutz.',
     twitterDescription:
@@ -377,10 +377,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'download-ordner mit ki aufräumen',
       'ai file sorter datenschutz rückgängig',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (v1.9.2, veröffentlicht am 14. August 2026) ist eine kostenlose Desktop-App unter AGPL-3.0 für Windows, macOS und Linux, die für unordentliche Dateien Ordner und neue Namen vorschlägt, standardmäßig mit einem lokalen Sprachmodell oder, wenn Sie es wählen, mit Ihrem eigenen OpenAI- oder Gemini-Konto.** Sie ändert nichts, bevor Sie in einem Prüffenster bestätigen, und die README beschreibt einen Probelauf und eine Rückgängig-Funktion. PromptQuorum hat die App nicht ausgeführt.',
+      '**AI File Sorter (v2.1.2, veröffentlicht am 8. Dezember 2026) ist eine kostenlose Desktop-App unter AGPL-3.0 für Windows, macOS und Linux, die für unordentliche Dateien Ordner und neue Namen vorschlägt, standardmäßig mit einem lokalen Sprachmodell oder, wenn Sie es wählen, mit Ihrem eigenen OpenAI- oder Gemini-Konto.** Sie ändert nichts, bevor Sie in einem Prüffenster bestätigen, und die README beschreibt einen Probelauf und eine Rückgängig-Funktion. PromptQuorum hat die App nicht ausgeführt.',
     quickAnswerTop: {
       de: {
         question: 'Läuft AI File Sorter offline, ohne Dateien hochzuladen?',
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Laut README und FAQ ja, wenn Sie ein eingebautes oder eigenes lokales Modell wählen: Dateien, Dateinamen, Bilder und Metadaten bleiben auf Ihrem Computer, und es wird keine Telemetrie gesendet. ChatGPT, Gemini oder ein eigener Endpunkt benötigen Internet und Ihr eigenes API-Konto. PromptQuorum hat den Netzwerkverkehr nicht untersucht.',
         bullets: [
           'Kostenlos, AGPL-3.0; Installer für Windows 10 oder neuer, macOS und Linux auf [filesorter.app](https://filesorter.app/download/).',
-          'Lokale Modelle: Gemma 3 4B IT, Gemma 1.1 7B und Mistral 7B oder Ihre eigene GGUF-Datei.',
+          'Lokale Modelle: standardmäßig Qwen3.5 4B sowie Gemma-Modelle, oder Ihre eigene GGUF-Datei.',
           'Nichts wird verschoben, bevor Sie auf Confirm & Sort klicken; ein Probelauf und Edit > Undo last run sind vorhanden.',
           'Liest PDF-, Office- und Textdateien sowie Bilder mit einem visuellen Modell; Audio und Video werden anhand eingebetteter Tags umbenannt.',
           'Für die lokalen Modelle ist kein RAM-Wert dokumentiert; laut FAQ beschleunigen etwa 6 GB Grafikspeicher das Scannen von Bildern.',
@@ -429,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Das neueste Release, v1.9.2, erschien am 14. August 2026, und das GitHub-Repository erhielt am 19. Oktober 2026 einen Push; eine Warnung vor einem veralteten Projekt entfällt daher.',
+          'Pflege: Das neueste Release, v2.1.2, erschien am 8. Dezember 2026, und das GitHub-Repository erhielt am 25. Dezember 2026 einen Push; eine Warnung vor einem veralteten Projekt entfällt daher.',
           'Hersteller: Die Website nennt HF Studio; der Quellcode liegt auf GitHub beim Nutzer hyperfield.',
           'Kosten: Die Kern-App ist kostenlos; eine separate Windows-Erweiterung für das Kontextmenü ist ein kostenpflichtiges Zusatzangebot im Microsoft Store, Spenden sind freiwillig.',
           'Umfang: Sie sortiert und benennt Dateien um; sie ist keine Chat-App, und das Projekt führt Duplikaterkennung und OCR für gescannte PDFs als geplant, nicht als verfügbar auf.',
@@ -460,13 +460,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Option': 'Windows', 'Bezug': 'Installer oder portable Version für Windows 10 oder neuer auf der [Download-Seite](https://filesorter.app/download/)' },
           { 'Option': 'Windows (Store)', 'Bezug': '[Microsoft Store](https://apps.microsoft.com/detail/9npk4dzd6r6s); laut Download-Seite ohne CUDA-Unterstützung, Vulkan-Beschleunigung funktioniert' },
-          { 'Option': 'macOS', 'Bezug': 'Disk-Images für Apple Silicon (M2 bis M5 sowie M1) und Intel auf der [Download-Seite](https://filesorter.app/download/); nicht mit einem Apple-Zertifikat signiert, daher [einmalig freigeben](https://filesorter.app/download/macos-open/)' },
+          { 'Option': 'macOS', 'Bezug': 'Disk-Image für Apple Silicon, macOS 26 oder neuer, auf der [Download-Seite](https://filesorter.app/download/); nicht mit einem Apple-Zertifikat signiert, daher [einmalig freigeben](https://filesorter.app/download/macos-open/)' },
           { 'Option': 'Linux', 'Bezug': 'Pakete für Debian, Ubuntu, Fedora, Rocky und Arch auf der [Download-Seite](https://filesorter.app/download/)' },
           { 'Option': 'Website', 'Bezug': '[filesorter.app](https://filesorter.app/)' },
           { 'Option': 'Datenschutzerklärung', 'Bezug': 'Keine Seite auf der Website; eine [Erklärung aus einem Satz](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) ist im Microsoft-Store-Eintrag verlinkt' },
           { 'Option': 'Quellcode', 'Bezug': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Geprüfte Version: v1.9.2, laut GitHub-Release am 14. August 2026 veröffentlicht; der Microsoft-Store-Eintrag zeigt dasselbe Aktualisierungsdatum. Das GitHub-Release enthält keine herunterladbaren Dateien, die Installer stammen daher von der Website, aus dem Store und von SourceForge. Ein Terminal ist nicht nötig; der Bau aus dem Quellcode erfordert eine C++-Toolchain und Qt 6.',
+        note: 'Neueste Version: v2.1.2, laut GitHub-Release am 8. Dezember 2026 veröffentlicht. Die kleinere Light-Edition, die sich mit Ihrem eigenen KI-Setup verbindet, kam mit 2.1.0. Das GitHub-Release enthält keine herunterladbaren Dateien, die Installer stammen daher von der Website, aus dem Store und von SourceForge. Ein Terminal ist nicht nötig; der Bau aus dem Quellcode erfordert eine C++-Toolchain und Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -477,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Punkt', 'Angaben der Quellen'],
         rows: [
-          { 'Punkt': 'Betriebssystem', 'Angaben der Quellen': 'Windows 10 Version 1809 oder neuer laut Microsoft-Store-Eintrag; macOS- und Linux-Builds auf der Download-Seite. Die README sagt, macOS-Quellcode-Builds zielten auf Apple Silicon mit macOS 15 oder neuer, während die Download-Seite auch Disk-Images für M1 und Intel aufführt' },
+          { 'Punkt': 'Betriebssystem', 'Angaben der Quellen': 'Windows 10 Version 1809 oder neuer laut Microsoft-Store-Eintrag; seit Version 2.0.0 macOS 26 oder neuer auf Apple Silicon; Linux-Pakete auf der Download-Seite' },
           { 'Punkt': 'Arbeitsspeicher', 'Angaben der Quellen': 'Der Store-Eintrag nennt 750 MB Minimum und 1 GB empfohlen für die App selbst; für den Betrieb der Sprachmodelle wird kein Wert genannt' },
           { 'Punkt': 'GPU', 'Angaben der Quellen': 'Optional. CUDA 12.x für NVIDIA oder Vulkan 1.2 oder neuer, dazu Metal auf Apple-Hardware; die App weicht auf die CPU aus. Laut README bietet 8 GB VRAM oder mehr ein flüssigeres Erlebnis, während 4 GB oft ein teilweises Auslagern oder einen Rückfall auf die CPU bedeuten' },
           { 'Punkt': 'Bildanalyse', 'Angaben der Quellen': 'Laut FAQ macht eine dedizierte GPU mit etwa 6 GB Grafikspeicher oder mehr das Scannen von Bildern deutlich schneller; auf der CPU kann es viel langsamer sein' },
@@ -535,9 +535,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ein Sprachmodell liest Dateinamen, Ordnerkontext und, wo unterstützt, Dateiinhalte und schlägt Kategorie und neuen Namen vor; das Modell kann lokal oder entfernt laufen.**',
         ],
         items: [
-          '**Lokale Textmodelle.** Gemma 3 4B IT, Gemma 1.1 7B und Mistral 7B sind eingebaute Auswahlmöglichkeiten, und Sie können eine eigene GGUF-Datei registrieren; sie laufen auf einer eingebetteten llama.cpp-Laufzeit.',
+          '**Lokale Textmodelle.** Seit Version 2.0.0 ist Qwen3.5 4B der Standard, Gemma-Modelle bleiben verfügbar; neue Mistral-Downloads werden nicht mehr angeboten, bestehende Mistral-7B-Setups laufen weiter. Sie können auch eine eigene GGUF-Datei registrieren; die Modelle laufen auf einer eingebetteten llama.cpp-Laufzeit.',
           '**Dokumente.** PDF-, Word-, Excel-, PowerPoint-, OpenDocument- und Klartextformate werden gelesen und an das gewählte Modell übergeben; ältere .doc-, .xls- und .ppt-Dateien werden nicht unterstützt.',
-          '**Bilder.** Zwei eingebaute visuelle Backends, Gemma 3 4B IT als Standard und LLaVA 1.6 Mistral 7B, die jeweils eine Modelldatei und eine passende mmproj-Datei benötigen; eigene visuelle Modelle funktionieren genauso.',
+          '**Bilder.** Seit Version 2.0.0 ist Qwen3.5 4B der Standard für die Bildanalyse; ein visuelles Modell benötigt eine Modelldatei und eine passende mmproj-Datei, eigene visuelle Modelle funktionieren genauso.',
           '**Audio und Video.** Es werden nur eingebettete Metadaten verwendet; laut FAQ werden ganze Videos nicht an ein Bildmodell gesendet.',
           '**Entfernte Optionen.** ChatGPT mit Ihrem eigenen OpenAI-Schlüssel, Gemini mit Ihrem eigenen Schlüssel oder ein eigener OpenAI-kompatibler Endpunkt wie LM Studio, Ollama oder ein Gateway; laut README werden Schlüssel in der lokalen config.ini der App gespeichert.',
           '**Lernen.** Bestätigte Entscheidungen werden in späteren Läufen als Hinweise wiederverwendet; laut README trainiert oder verändert das das Modell nicht.',
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Hardwarebedarf.** In den gelesenen Seiten stehen weder ein RAM-Minimum für die lokalen Modelle noch Größen der Modell-Downloads.',
           '**Rückgängig machen.** Die README beschreibt „Undo last run“ als Bestmöglich-Verfahren, das Konflikte und geänderte Dateien überspringt; es wurde nicht ausprobiert.',
           '**Datenschutz.** Es gibt nur eine Erklärung aus einem Satz; siehe Datenfluss und Datenschutz.',
-          '**macOS.** Die Builds sind nicht von Apple signiert, und die unterstützten macOS-Versionen unterscheiden sich zwischen README und Download-Seite.',
+          '**macOS.** Die Builds sind nicht von Apple signiert und benötigen Apple Silicon mit macOS 26 oder neuer.',
           '**Modelllizenzen.** Die Lizenzen der herunterladbaren Modelle wurden nicht geprüft.',
         ],
       },
@@ -584,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Wettbewerber und Alternativen',
         content: [
-          'Das Verzeichnis enthält zwei weitere lokale Datei- und Bildwerkzeuge mit Rezension, von denen keines Dateien auf dieselbe Weise umbenennt und verschiebt.',
+          'Das Verzeichnis enthält drei weitere lokale Datei- und Bildwerkzeuge mit Rezension, von denen keines Dateien auf dieselbe Weise umbenennt und verschiebt.',
         ],
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Wichtigster Unterschied'],
         rows: [
@@ -660,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de AI File Sorter: IA local para renombrar y ordenar archivos',
     seoTitle: 'Reseña de AI File Sorter: IA local que ordena archivos',
     intro:
-      'AI File Sorter es una aplicación de escritorio gratuita y de código abierto para Windows, macOS y Linux que propone carpetas y nombres de archivo más claros para archivos desordenados, por defecto con un modelo local integrado o con tu propia cuenta de OpenAI o Gemini. No se mueve ni se renombra nada hasta que apruebas las sugerencias. Esta reseña se basa en su sitio web, su README, sus preguntas frecuentes, sus notas de versión y su ficha de Microsoft Store, comprobados el 28 de octubre de 2026.',
+      'AI File Sorter es una aplicación de escritorio gratuita y de código abierto para Windows, macOS y Linux que propone carpetas y nombres de archivo más claros para archivos desordenados, por defecto con un modelo local integrado o con tu propia cuenta de OpenAI o Gemini. No se mueve ni se renombra nada hasta que apruebas las sugerencias. Esta reseña se basa en su sitio web, su README, sus preguntas frecuentes, sus notas de versión y su ficha de Microsoft Store, comprobados el 28 de octubre de 2026. Los datos de la versión se volvieron a comprobar en diciembre de 2026.',
     metaDescription:
       'Reseña de AI File Sorter: app de escritorio gratuita AGPL que propone carpetas y nombres con modelos locales o tu clave API. Privacidad y deshacer.',
     twitterDescription:
@@ -679,10 +679,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ordenar la carpeta de descargas con ia',
       'ai file sorter privacidad deshacer',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (v1.9.2, publicada el 14 de agosto de 2026) es una aplicación de escritorio gratuita con licencia AGPL-3.0 para Windows, macOS y Linux que sugiere carpetas y nombres nuevos para archivos desordenados, por defecto con un modelo de lenguaje local o, si lo eliges, con tu propia cuenta de OpenAI o Gemini.** No cambia nada hasta que confirmas en una ventana de revisión, y el README documenta una simulación y una función de deshacer. PromptQuorum no la ha ejecutado.',
+      '**AI File Sorter (v2.1.2, publicada el 8 de diciembre de 2026) es una aplicación de escritorio gratuita con licencia AGPL-3.0 para Windows, macOS y Linux que sugiere carpetas y nombres nuevos para archivos desordenados, por defecto con un modelo de lenguaje local o, si lo eliges, con tu propia cuenta de OpenAI o Gemini.** No cambia nada hasta que confirmas en una ventana de revisión, y el README documenta una simulación y una función de deshacer. PromptQuorum no la ha ejecutado.',
     quickAnswerTop: {
       es: {
         question: '¿AI File Sorter funciona sin conexión y sin subir archivos?',
@@ -690,7 +690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Según su README y sus preguntas frecuentes, sí cuando eliges un modelo local integrado o propio: archivos, nombres, imágenes y metadatos se quedan en tu equipo y no se envía telemetría. ChatGPT, Gemini o un endpoint personalizado requieren internet y tu propia cuenta de API. PromptQuorum no ha inspeccionado el tráfico de red.',
         bullets: [
           'Gratuita, AGPL-3.0; instaladores para Windows 10 o posterior, macOS y Linux en [filesorter.app](https://filesorter.app/download/).',
-          'Modelos locales: Gemma 3 4B IT, Gemma 1.1 7B y Mistral 7B, o tu propio archivo GGUF.',
+          'Modelos locales: Qwen3.5 4B por defecto y modelos Gemma, o tu propio archivo GGUF.',
           'Nada se mueve hasta que pulsas Confirm & Sort; existen una simulación y Edit > Undo last run.',
           'Lee archivos PDF, de Office y de texto, e imágenes con un modelo visual; el audio y el vídeo se renombran con las etiquetas incrustadas.',
           'No hay una cifra de RAM documentada para los modelos locales; las preguntas frecuentes dicen que unos 6 GB de memoria de vídeo aceleran el análisis de imágenes.',
@@ -731,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: la última versión, v1.9.2, salió el 14 de agosto de 2026 y el repositorio de GitHub recibió un push el 19 de octubre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Mantenimiento: la última versión, v2.1.2, salió el 8 de diciembre de 2026 y el repositorio de GitHub recibió un push el 25 de diciembre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado.',
           'Responsable: el sitio web menciona a HF Studio; el código fuente está en GitHub bajo el usuario hyperfield.',
           'Coste: la aplicación base es gratuita; una extensión de Windows para el menú contextual es un complemento de pago de Microsoft Store, y las donaciones son opcionales.',
           'Alcance: ordena y renombra archivos; no es una aplicación de chat, y el proyecto indica que la detección de duplicados y el OCR de PDF escaneados están previstos, no disponibles.',
@@ -762,13 +762,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Opción': 'Windows', 'Cómo conseguirlo': 'Instalador o versión portátil para Windows 10 o posterior en la [página de descargas](https://filesorter.app/download/)' },
           { 'Opción': 'Windows (Store)', 'Cómo conseguirlo': '[Microsoft Store](https://apps.microsoft.com/detail/9npk4dzd6r6s); según la página de descargas, sin soporte de CUDA, la aceleración con Vulkan funciona' },
-          { 'Opción': 'macOS', 'Cómo conseguirlo': 'Imágenes de disco para Apple Silicon (M2 a M5, y M1) e Intel en la [página de descargas](https://filesorter.app/download/); no están firmadas con un certificado de Apple, así que [apruébala una vez](https://filesorter.app/download/macos-open/)' },
+          { 'Opción': 'macOS', 'Cómo conseguirlo': 'Imagen de disco para Apple Silicon, macOS 26 o posterior, en la [página de descargas](https://filesorter.app/download/); no está firmada con un certificado de Apple, así que [apruébala una vez](https://filesorter.app/download/macos-open/)' },
           { 'Opción': 'Linux', 'Cómo conseguirlo': 'Paquetes para Debian, Ubuntu, Fedora, Rocky y Arch en la [página de descargas](https://filesorter.app/download/)' },
           { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[filesorter.app](https://filesorter.app/)' },
           { 'Opción': 'Política de privacidad', 'Cómo conseguirlo': 'No hay página en el sitio web; una [declaración de una frase](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) está enlazada desde la ficha de Microsoft Store' },
           { 'Opción': 'Código fuente', 'Cómo conseguirlo': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Versión revisada: v1.9.2, publicada el 14 de agosto de 2026 según la versión de GitHub; la ficha de Microsoft Store muestra la misma fecha de actualización. La versión de GitHub no incluye archivos descargables, así que los instaladores vienen del sitio web, de la Store y de SourceForge. No hace falta terminal; compilar desde el código fuente requiere una cadena de herramientas de C++ y Qt 6.',
+        note: 'Última versión: v2.1.2, publicada el 8 de diciembre de 2026 según la versión de GitHub. La edición Light, más pequeña y conectada a tu propia configuración de IA, llegó con la 2.1.0. La versión de GitHub no incluye archivos descargables, así que los instaladores vienen del sitio web, de la Store y de SourceForge. No hace falta terminal; compilar desde el código fuente requiere una cadena de herramientas de C++ y Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -779,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Elemento', 'Qué dicen las fuentes'],
         rows: [
-          { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'Windows 10 versión 1809 o posterior según la ficha de Microsoft Store; compilaciones de macOS y Linux en la página de descargas. El README dice que las compilaciones de macOS desde el código fuente apuntan a Apple Silicon con macOS 15 o posterior, mientras que la página de descargas también ofrece imágenes de disco para M1 e Intel' },
+          { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'Windows 10 versión 1809 o posterior según la ficha de Microsoft Store; desde la versión 2.0.0, macOS 26 o posterior en Apple Silicon; paquetes de Linux en la página de descargas' },
           { 'Elemento': 'Memoria', 'Qué dicen las fuentes': 'La ficha de la Store indica 750 MB como mínimo y 1 GB recomendado para la aplicación en sí; no se da ninguna cifra para ejecutar los modelos de lenguaje' },
           { 'Elemento': 'GPU', 'Qué dicen las fuentes': 'Opcional. CUDA 12.x para NVIDIA o Vulkan 1.2 o posterior, más Metal en hardware de Apple; la aplicación recurre a la CPU. Según el README, 8 GB o más de VRAM dan una experiencia más fluida, mientras que 4 GB suelen implicar una descarga parcial o recurrir a la CPU' },
           { 'Elemento': 'Análisis de imágenes', 'Qué dicen las fuentes': 'Según las preguntas frecuentes, una GPU dedicada con unos 6 GB o más de memoria de vídeo acelera mucho el escaneo de imágenes, y en la CPU puede ser mucho más lento' },
@@ -837,9 +837,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Un modelo de lenguaje lee los nombres de archivo, el contexto de las carpetas y, cuando es compatible, el contenido de los archivos, y propone la categoría y el nombre nuevo; el modelo puede ser local o remoto.**',
         ],
         items: [
-          '**Modelos de texto locales.** Gemma 3 4B IT, Gemma 1.1 7B y Mistral 7B son opciones integradas, y puedes registrar tu propio archivo GGUF; se ejecutan en un runtime llama.cpp incorporado.',
+          '**Modelos de texto locales.** Desde la versión 2.0.0, Qwen3.5 4B es el predeterminado y los modelos Gemma siguen disponibles; ya no se ofrecen nuevas descargas de Mistral, aunque las instalaciones existentes de Mistral 7B siguen funcionando. También puedes registrar tu propio archivo GGUF; los modelos se ejecutan en un runtime llama.cpp incorporado.',
           '**Documentos.** Los formatos PDF, Word, Excel, PowerPoint, OpenDocument y texto plano se leen y se pasan al modelo seleccionado; los archivos antiguos .doc, .xls y .ppt no son compatibles.',
-          '**Imágenes.** Dos backends visuales integrados, Gemma 3 4B IT por defecto y LLaVA 1.6 Mistral 7B, que necesitan cada uno un archivo de modelo y un archivo mmproj correspondiente; los modelos visuales personalizados funcionan igual.',
+          '**Imágenes.** Desde la versión 2.0.0, Qwen3.5 4B es el predeterminado para analizar imágenes; un modelo visual necesita un archivo de modelo y un mmproj correspondiente, y los modelos visuales personalizados funcionan igual.',
           '**Audio y vídeo.** Solo se usan los metadatos incrustados; las preguntas frecuentes dicen que los vídeos completos no se envían a un modelo de visión.',
           '**Opciones remotas.** ChatGPT con tu propia clave de OpenAI, Gemini con tu propia clave, o un endpoint personalizado compatible con OpenAI como LM Studio, Ollama o una pasarela; según el README, las claves se guardan en el config.ini local de la aplicación.',
           '**Aprendizaje.** Las decisiones aprobadas se reutilizan como pistas en ejecuciones posteriores; según el README, esto no entrena ni modifica el modelo.',
@@ -877,7 +877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Necesidades de hardware.** Las páginas leídas no dan un mínimo de RAM para los modelos locales ni los tamaños de descarga de los modelos.',
           '**Deshacer.** El README describe «Undo last run» como un esfuerzo razonable que omite conflictos y archivos modificados; no se probó.',
           '**Privacidad.** Solo existe una declaración de una frase; consulta Flujo de datos y privacidad.',
-          '**macOS.** Las compilaciones no están firmadas por Apple, y las versiones de macOS admitidas difieren entre el README y la página de descargas.',
+          '**macOS.** Las compilaciones no están firmadas por Apple y requieren Apple Silicon con macOS 26 o posterior.',
           '**Licencias de los modelos.** No se revisaron las licencias de los modelos descargables.',
         ],
       },
@@ -886,7 +886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competidores y alternativas',
         content: [
-          'El directorio incluye otras dos herramientas locales de archivos e imágenes con reseña, y ninguna renombra ni mueve archivos del mismo modo.',
+          'El directorio incluye otras tres herramientas locales de archivos e imágenes con reseña, y ninguna renombra ni mueve archivos del mismo modo.',
         ],
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test d’AI File Sorter : une IA locale qui renomme et trie les fichiers',
     seoTitle: 'Test d’AI File Sorter : IA locale pour trier les fichiers',
     intro:
-      'AI File Sorter est une application de bureau gratuite et open source pour Windows, macOS et Linux qui propose des dossiers et des noms de fichiers plus clairs pour des fichiers en désordre, par défaut avec un modèle local intégré ou avec votre propre compte OpenAI ou Gemini. Rien n’est déplacé ni renommé tant que vous n’avez pas validé les suggestions. Ce test s’appuie sur son site, son README, sa FAQ, ses notes de version et sa fiche Microsoft Store, vérifiés le 28 octobre 2026.',
+      'AI File Sorter est une application de bureau gratuite et open source pour Windows, macOS et Linux qui propose des dossiers et des noms de fichiers plus clairs pour des fichiers en désordre, par défaut avec un modèle local intégré ou avec votre propre compte OpenAI ou Gemini. Rien n’est déplacé ni renommé tant que vous n’avez pas validé les suggestions. Ce test s’appuie sur son site, son README, sa FAQ, ses notes de version et sa fiche Microsoft Store, vérifiés le 28 octobre 2026. Les informations sur la version ont été revérifiées en décembre 2026.',
     metaDescription:
       'Test d’AI File Sorter : appli gratuite AGPL qui propose dossiers et noms de fichiers avec un modèle local ou votre clé API. Confidentialité, annulation.',
     twitterDescription:
@@ -981,10 +981,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ranger le dossier téléchargements avec ia',
       'ai file sorter confidentialité annuler',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (v1.9.2, publiée le 14 août 2026) est une application de bureau gratuite sous licence AGPL-3.0, pour Windows, macOS et Linux, qui propose des dossiers et de nouveaux noms pour des fichiers en désordre, par défaut avec un modèle de langage local ou, si vous le choisissez, avec votre propre compte OpenAI ou Gemini.** Elle ne modifie rien avant votre confirmation dans une fenêtre de relecture, et le README décrit un essai à blanc et une annulation. PromptQuorum ne l’a pas exécutée.',
+      '**AI File Sorter (v2.1.2, publiée le 8 décembre 2026) est une application de bureau gratuite sous licence AGPL-3.0, pour Windows, macOS et Linux, qui propose des dossiers et de nouveaux noms pour des fichiers en désordre, par défaut avec un modèle de langage local ou, si vous le choisissez, avec votre propre compte OpenAI ou Gemini.** Elle ne modifie rien avant votre confirmation dans une fenêtre de relecture, et le README décrit un essai à blanc et une annulation. PromptQuorum ne l’a pas exécutée.',
     quickAnswerTop: {
       fr: {
         question: 'AI File Sorter fonctionne-t-il hors ligne, sans envoyer de fichiers ?',
@@ -992,7 +992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Selon son README et sa FAQ, oui avec un modèle local intégré ou personnalisé : fichiers, noms, images et métadonnées restent sur votre ordinateur et aucune télémétrie n’est envoyée. ChatGPT, Gemini ou un point d’accès personnalisé exigent Internet et votre propre compte API. PromptQuorum n’a pas inspecté le trafic réseau.',
         bullets: [
           'Gratuit, AGPL-3.0 ; installateurs pour Windows 10 ou plus récent, macOS et Linux sur [filesorter.app](https://filesorter.app/download/).',
-          'Modèles locaux : Gemma 3 4B IT, Gemma 1.1 7B et Mistral 7B, ou votre propre fichier GGUF.',
+          'Modèles locaux : Qwen3.5 4B par défaut et modèles Gemma, ou votre propre fichier GGUF.',
           'Rien ne bouge avant le clic sur Confirm & Sort ; un essai à blanc et Edit > Undo last run existent.',
           'Lit les PDF, fichiers Office et textes, et les images avec un modèle visuel ; l’audio et la vidéo sont renommés d’après les balises intégrées.',
           'Aucune valeur de RAM n’est documentée pour les modèles locaux ; la FAQ indique qu’environ 6 Go de mémoire vidéo accélèrent l’analyse des images.',
@@ -1033,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : la dernière version, v1.9.2, est sortie le 14 août 2026 et le dépôt GitHub a reçu un push le 19 octobre 2026 ; aucun avertissement de projet abandonné ne s’applique.',
+          'Maintenance : la dernière version, v2.1.2, est sortie le 8 décembre 2026 et le dépôt GitHub a reçu un push le 25 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.',
           'Éditeur : le site mentionne HF Studio ; le code source est sur GitHub chez l’utilisateur hyperfield.',
           'Coût : l’application de base est gratuite ; une extension Windows pour le menu contextuel est un module payant du Microsoft Store, et les dons sont facultatifs.',
           'Périmètre : elle trie et renomme des fichiers ; ce n’est pas une application de chat, et le projet classe la détection de doublons et l’OCR des PDF numérisés comme prévus, pas disponibles.',
@@ -1064,13 +1064,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Option': 'Windows', 'Comment l’obtenir': 'Installateur ou version portable pour Windows 10 ou plus récent sur la [page de téléchargement](https://filesorter.app/download/)' },
           { 'Option': 'Windows (Store)', 'Comment l’obtenir': '[Microsoft Store](https://apps.microsoft.com/detail/9npk4dzd6r6s) ; selon la page de téléchargement, sans prise en charge de CUDA, l’accélération Vulkan fonctionne' },
-          { 'Option': 'macOS', 'Comment l’obtenir': 'Images disque pour Apple Silicon (M2 à M5, et M1) et Intel sur la [page de téléchargement](https://filesorter.app/download/) ; non signées avec un certificat Apple, donc [à autoriser une fois](https://filesorter.app/download/macos-open/)' },
+          { 'Option': 'macOS', 'Comment l’obtenir': 'Image disque pour Apple Silicon, macOS 26 ou plus récent, sur la [page de téléchargement](https://filesorter.app/download/) ; non signée avec un certificat Apple, donc [à autoriser une fois](https://filesorter.app/download/macos-open/)' },
           { 'Option': 'Linux', 'Comment l’obtenir': 'Paquets pour Debian, Ubuntu, Fedora, Rocky et Arch sur la [page de téléchargement](https://filesorter.app/download/)' },
           { 'Option': 'Site web', 'Comment l’obtenir': '[filesorter.app](https://filesorter.app/)' },
           { 'Option': 'Politique de confidentialité', 'Comment l’obtenir': 'Aucune page sur le site ; une [déclaration d’une phrase](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) est liée depuis la fiche Microsoft Store' },
           { 'Option': 'Code source', 'Comment l’obtenir': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Version testée : v1.9.2, publiée le 14 août 2026 selon la version GitHub ; la fiche Microsoft Store affiche la même date de mise à jour. La version GitHub ne propose aucun fichier à télécharger : les installateurs viennent du site, du Store et de SourceForge. Aucun terminal n’est nécessaire ; la compilation depuis le code source exige une chaîne d’outils C++ et Qt 6.',
+        note: 'Dernière version : v2.1.2, publiée le 8 décembre 2026 selon la version GitHub. L’édition Light, plus petite et connectée à votre propre installation d’IA, est arrivée avec la 2.1.0. La version GitHub ne propose aucun fichier à télécharger : les installateurs viennent du site, du Store et de SourceForge. Aucun terminal n’est nécessaire ; la compilation depuis le code source exige une chaîne d’outils C++ et Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -1081,7 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Élément', 'Ce que disent les sources'],
         rows: [
-          { 'Élément': 'Système d’exploitation', 'Ce que disent les sources': 'Windows 10 version 1809 ou plus récente selon la fiche Microsoft Store ; versions macOS et Linux sur la page de téléchargement. Le README indique que les compilations macOS depuis le code source visent Apple Silicon sous macOS 15 ou plus récent, alors que la page de téléchargement propose aussi des images disque pour M1 et Intel' },
+          { 'Élément': 'Système d’exploitation', 'Ce que disent les sources': 'Windows 10 version 1809 ou plus récente selon la fiche Microsoft Store ; macOS 26 ou plus récent sur Apple Silicon depuis la version 2.0.0 ; paquets Linux sur la page de téléchargement' },
           { 'Élément': 'Mémoire', 'Ce que disent les sources': 'La fiche du Store indique 750 Mo minimum et 1 Go recommandé pour l’application elle-même ; aucun chiffre n’est donné pour faire tourner les modèles de langage' },
           { 'Élément': 'GPU', 'Ce que disent les sources': 'Facultatif. CUDA 12.x pour NVIDIA ou Vulkan 1.2 ou plus récent, plus Metal sur matériel Apple ; l’application se rabat sur le CPU. Selon le README, 8 Go de VRAM ou plus offrent une expérience plus fluide, tandis que 4 Go signifient souvent un déchargement partiel ou un repli sur le CPU' },
           { 'Élément': 'Analyse d’images', 'Ce que disent les sources': 'Selon la FAQ, un GPU dédié avec environ 6 Go de mémoire vidéo ou plus accélère nettement l’analyse des images, qui peut être bien plus lente sur le CPU' },
@@ -1139,9 +1139,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Un modèle de langage lit les noms de fichiers, le contexte des dossiers et, quand c’est pris en charge, le contenu des fichiers, puis propose la catégorie et le nouveau nom ; le modèle peut être local ou distant.**',
         ],
         items: [
-          '**Modèles de texte locaux.** Gemma 3 4B IT, Gemma 1.1 7B et Mistral 7B sont des choix intégrés, et vous pouvez enregistrer votre propre fichier GGUF ; ils s’exécutent sur un runtime llama.cpp embarqué.',
+          '**Modèles de texte locaux.** Depuis la version 2.0.0, Qwen3.5 4B est le modèle par défaut et les modèles Gemma restent disponibles ; Mistral n’est plus proposé en nouveau téléchargement, mais les installations Mistral 7B existantes continuent de fonctionner. Vous pouvez aussi enregistrer votre propre fichier GGUF ; les modèles s’exécutent sur un runtime llama.cpp embarqué.',
           '**Documents.** Les formats PDF, Word, Excel, PowerPoint, OpenDocument et texte brut sont lus et transmis au modèle sélectionné ; les anciens fichiers .doc, .xls et .ppt ne sont pas pris en charge.',
-          '**Images.** Deux moteurs visuels intégrés, Gemma 3 4B IT par défaut et LLaVA 1.6 Mistral 7B, qui exigent chacun un fichier de modèle et un fichier mmproj correspondant ; les modèles visuels personnalisés fonctionnent de la même façon.',
+          '**Images.** Depuis la version 2.0.0, Qwen3.5 4B est le modèle par défaut pour l’analyse d’images ; un modèle visuel exige un fichier de modèle et un fichier mmproj correspondant, et les modèles visuels personnalisés fonctionnent de la même façon.',
           '**Audio et vidéo.** Seules les métadonnées intégrées sont utilisées ; la FAQ indique que les vidéos entières ne sont pas envoyées à un modèle de vision.',
           '**Options distantes.** ChatGPT avec votre propre clé OpenAI, Gemini avec votre propre clé, ou un point d’accès personnalisé compatible OpenAI comme LM Studio, Ollama ou une passerelle ; selon le README, les clés sont stockées dans le fichier config.ini local de l’application.',
           '**Apprentissage.** Les décisions validées sont réutilisées comme indices lors des exécutions suivantes ; selon le README, cela n’entraîne ni ne modifie le modèle.',
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Besoins matériels.** Les pages lues ne donnent ni minimum de RAM pour les modèles locaux, ni tailles de téléchargement des modèles.',
           '**Annulation.** Le README décrit « Undo last run » comme un fonctionnement au mieux, qui ignore les conflits et les fichiers modifiés ; elle n’a pas été essayée.',
           '**Confidentialité.** Il n’existe qu’une déclaration d’une phrase ; voir Flux de données et confidentialité.',
-          '**macOS.** Les versions ne sont pas signées par Apple, et les versions de macOS prises en charge diffèrent entre le README et la page de téléchargement.',
+          '**macOS.** Les versions ne sont pas signées par Apple et exigent Apple Silicon sous macOS 26 ou plus récent.',
           '**Licences des modèles.** Les licences des modèles téléchargeables n’ont pas été examinées.',
         ],
       },
@@ -1188,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concurrents et alternatives',
         content: [
-          'Le répertoire compte deux autres outils locaux pour fichiers et images ayant un test, dont aucun ne renomme ni ne déplace les fichiers de la même façon.',
+          'Le répertoire compte trois autres outils locaux pour fichiers et images ayant un test, dont aucun ne renomme ni ne déplace les fichiers de la même façon.',
         ],
         columns: ['Application', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
@@ -1264,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI File Sorterレビュー：ローカルAIでファイルを整理・改名',
     seoTitle: 'AI File Sorterレビュー：ローカルAIでファイル整理',
     intro:
-      'AI File Sorterは、Windows・macOS・Linux向けの無料のオープンソースのデスクトップアプリです。散らかったファイルに対し、フォルダーとわかりやすいファイル名を提案します。標準では内蔵のローカルモデルを使い、自分のOpenAIまたはGeminiアカウントも選べます。提案を承認するまで、ファイルは移動も改名もされません。本レビューは、公式サイト、README、FAQ、リリースノート、Microsoft Storeの掲載内容を2026年10月28日に確認した結果に基づきます。',
+      'AI File Sorterは、Windows・macOS・Linux向けの無料のオープンソースのデスクトップアプリです。散らかったファイルに対し、フォルダーとわかりやすいファイル名を提案します。標準では内蔵のローカルモデルを使い、自分のOpenAIまたはGeminiアカウントも選べます。提案を承認するまで、ファイルは移動も改名もされません。本レビューは、公式サイト、README、FAQ、リリースノート、Microsoft Storeの掲載内容を2026年10月28日に確認した結果に基づきます。リリース情報は2026年12月に再確認しました。',
     metaDescription:
       'AI File Sorterのレビュー。ローカルモデルや自分のAPIキーでフォルダーとファイル名を提案する、無料のAGPLデスクトップアプリ。プライバシーと元に戻す機能。',
     twitterDescription:
@@ -1283,10 +1283,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ダウンロードフォルダー ai 整理',
       'ai file sorter プライバシー 元に戻す',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter（v1.9.2、2026年8月14日リリース）は、Windows・macOS・Linux向けの無料のAGPL-3.0デスクトップアプリで、散らかったファイルにフォルダーと新しい名前を提案します。標準ではローカルの言語モデルを使い、希望すれば自分のOpenAIまたはGeminiアカウントも使えます。** レビュー画面で確定するまで何も変更されず、READMEにはドライラン（試し実行）と元に戻す機能が記載されています。PromptQuorumは実行していません。',
+      '**AI File Sorter（v2.1.2、2026年12月8日リリース）は、Windows・macOS・Linux向けの無料のAGPL-3.0デスクトップアプリで、散らかったファイルにフォルダーと新しい名前を提案します。標準ではローカルの言語モデルを使い、希望すれば自分のOpenAIまたはGeminiアカウントも使えます。** レビュー画面で確定するまで何も変更されず、READMEにはドライラン（試し実行）と元に戻す機能が記載されています。PromptQuorumは実行していません。',
     quickAnswerTop: {
       ja: {
         question: 'AI File Sorterはファイルをアップロードせずオフラインで動きますか？',
@@ -1294,7 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'READMEとFAQによれば、内蔵または自作のローカルモデルを選んだ場合は動きます。ファイル、ファイル名、画像、メタデータはPC内にとどまり、テレメトリーも送信されません。ChatGPT、Gemini、カスタムエンドポイントを選ぶとインターネットと自分のAPIアカウントが必要です。PromptQuorumはネットワーク通信を調べていません。',
         bullets: [
           '無料でAGPL-3.0。Windows 10以降、macOS、Linux用のインストーラーを[filesorter.app](https://filesorter.app/download/)で提供。',
-          'ローカルモデルはGemma 3 4B IT、Gemma 1.1 7B、Mistral 7B、または自分のGGUFファイル。',
+          'ローカルモデルは標準のQwen3.5 4BとGemmaモデル、または自分のGGUFファイル。',
           'Confirm & Sortをクリックするまで何も移動せず、ドライランとEdit > Undo last runがあります。',
           'PDF、Office、テキストを読み、視覚モデルで画像も解析。音声と動画は埋め込みタグから改名します。',
           'ローカルモデル向けのRAMの目安は記載なし。FAQでは、約6 GBのビデオメモリで画像スキャンが速くなるとされています。',
@@ -1335,7 +1335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'メンテナンス：最新リリースv1.9.2は2026年8月14日に公開され、GitHubリポジトリには2026年10月19日にプッシュがあったため、放置プロジェクトの警告は該当しません。',
+          'メンテナンス：最新リリースv2.1.2は2026年12月8日に公開され、GitHubリポジトリには2026年12月25日にプッシュがあったため、放置プロジェクトの警告は該当しません。',
           '提供元：公式サイトにはHF Studioと記載されており、ソースコードはGitHubのユーザーhyperfieldにあります。',
           '費用：本体は無料です。Windowsの右クリック拡張はMicrosoft Storeの有料アドオンで、寄付は任意です。',
           '対象範囲：ファイルの整理と改名が目的でチャットアプリではありません。重複ファイルの検出とスキャンPDFのOCRは、プロジェクト側で「提供済み」ではなく「予定」とされています。',
@@ -1366,13 +1366,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '項目': 'Windows', '入手方法': 'Windows 10以降向けのインストーラーまたはポータブル版を[ダウンロードページ](https://filesorter.app/download/)で提供' },
           { '項目': 'Windows（ストア）', '入手方法': '[Microsoft Store](https://apps.microsoft.com/detail/9npk4dzd6r6s)。ダウンロードページによると、CUDAには非対応でVulkanによる高速化は動作' },
-          { '項目': 'macOS', '入手方法': 'Apple Silicon（M2〜M5、およびM1）とIntel向けのディスクイメージを[ダウンロードページ](https://filesorter.app/download/)で提供。Appleの証明書で署名されていないため、[初回に許可](https://filesorter.app/download/macos-open/)が必要' },
+          { '項目': 'macOS', '入手方法': 'Apple Silicon向け（macOS 26以降）のディスクイメージを[ダウンロードページ](https://filesorter.app/download/)で提供。Appleの証明書で署名されていないため、[初回に許可](https://filesorter.app/download/macos-open/)が必要' },
           { '項目': 'Linux', '入手方法': 'Debian、Ubuntu、Fedora、Rocky、Arch向けのパッケージを[ダウンロードページ](https://filesorter.app/download/)で提供' },
           { '項目': '公式サイト', '入手方法': '[filesorter.app](https://filesorter.app/)' },
           { '項目': 'プライバシーポリシー', '入手方法': '公式サイトにページはなく、Microsoft Storeの掲載ページから[1文だけの声明](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt)にリンクされている' },
           { '項目': 'ソースコード', '入手方法': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: '確認したバージョンはv1.9.2で、GitHubのリリースによると2026年8月14日の公開です。Microsoft Storeの掲載ページにも同じ更新日が表示されています。GitHubのリリースにはダウンロード用ファイルがなく、インストーラーは公式サイト、ストア、SourceForgeから入手します。ターミナルは不要ですが、ソースからビルドするにはC++のツールチェーンとQt 6が必要です。',
+        note: '最新版はv2.1.2で、GitHubのリリースによると2026年12月8日の公開です。自分のAI環境に接続する小型のLight版は、2.1.0で登場しました。GitHubのリリースにはダウンロード用ファイルがなく、インストーラーは公式サイト、ストア、SourceForgeから入手します。ターミナルは不要ですが、ソースからビルドするにはC++のツールチェーンとQt 6が必要です。',
       },
       requirements: {
         id: 'requirements',
@@ -1383,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['項目', '情報源の記載'],
         rows: [
-          { '項目': 'OS', '情報源の記載': 'Microsoft Storeの掲載ではWindows 10 バージョン1809以降。macOSとLinuxのビルドはダウンロードページにあります。READMEはmacOSのソースビルドをmacOS 15以降のApple Siliconが対象としていますが、ダウンロードページにはM1とIntel向けのディスクイメージもあります' },
+          { '項目': 'OS', '情報源の記載': 'Microsoft Storeの掲載ではWindows 10 バージョン1809以降。バージョン2.0.0以降はApple Silicon搭載のmacOS 26以降。Linuxのパッケージはダウンロードページで提供' },
           { '項目': 'メモリ', '情報源の記載': 'ストアの掲載ではアプリ本体について最小750 MB、推奨1 GB。言語モデルを動かす場合の数値は示されていません' },
           { '項目': 'GPU', '情報源の記載': '任意です。NVIDIAならCUDA 12.x、そうでなければVulkan 1.2以降、Apple製ハードウェアではMetalに対応し、使えない場合はCPUに切り替わります。READMEでは、8 GB以上のVRAMがあると快適で、4 GBでは一部のみGPUに載せるかCPUに切り替わることが多いとされています' },
           { '項目': '画像解析', '情報源の記載': 'FAQによると、約6 GB以上のビデオメモリを持つ単体GPUがあると画像スキャンが大幅に速くなり、CPUでは大幅に遅くなることがあります' },
@@ -1441,9 +1441,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**言語モデルがファイル名、フォルダーの文脈、対応する場合はファイルの内容を読み取り、カテゴリーと新しい名前を提案します。モデルはローカルでもリモートでも構いません。**',
         ],
         items: [
-          '**ローカルのテキストモデル。** Gemma 3 4B IT、Gemma 1.1 7B、Mistral 7Bが内蔵の選択肢で、自分のGGUFファイルも登録できます。これらは組み込みのllama.cppランタイム上で動作します。',
+          '**ローカルのテキストモデル。** バージョン2.0.0以降はQwen3.5 4Bが標準で、Gemmaモデルも引き続き使えます。Mistralの新規ダウンロードは提供されませんが、既存のMistral 7B環境はそのまま動きます。自分のGGUFファイルも登録でき、組み込みのllama.cppランタイム上で動作します。',
           '**文書。** PDF、Word、Excel、PowerPoint、OpenDocument、プレーンテキストを読み取って選択中のモデルに渡します。古い.doc、.xls、.pptは非対応です。',
-          '**画像。** 内蔵の視覚バックエンドは2つで、標準のGemma 3 4B ITとLLaVA 1.6 Mistral 7Bです。どちらもモデルファイルと対応するmmprojファイルが必要で、カスタムの視覚モデルも同じ仕組みで使えます。',
+          '**画像。** バージョン2.0.0以降、画像解析の標準はQwen3.5 4Bです。視覚モデルにはモデルファイルと対応するmmprojファイルが必要で、カスタムの視覚モデルも同じ仕組みで使えます。',
           '**音声と動画。** 使うのは埋め込みメタデータだけで、FAQによれば動画全体が視覚モデルに送られることはありません。',
           '**リモートの選択肢。** 自分のOpenAIキーでのChatGPT、自分のキーでのGemini、またはLM Studio、Ollama、ゲートウェイなどのOpenAI互換カスタムエンドポイントを使えます。READMEによれば、キーはアプリのローカルなconfig.iniに保存されます。',
           '**学習。** 承認した判断は、以後の実行でヒントとして再利用されます。READMEによれば、モデルの学習や変更は行いません。',
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ハードウェア要件。** 確認したページには、ローカルモデル向けのRAMの最小値もモデルのダウンロードサイズも記載がありません。',
           '**元に戻す機能。** READMEは「Undo last run」を、競合や変更されたファイルをスキップするベストエフォートの機能と説明しています。試していません。',
           '**プライバシー。** 存在するのは1文の声明のみです。データの流れとプライバシーを参照してください。',
-          '**macOS。** ビルドはAppleの署名がなく、対応するmacOSのバージョンがREADMEとダウンロードページで異なります。',
+          '**macOS。** ビルドはAppleの署名がなく、macOS 26以降を搭載したApple Siliconが必要です。',
           '**モデルのライセンス。** ダウンロードできるモデルのライセンスは確認していません。',
         ],
       },
@@ -1490,7 +1490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '競合と代替ツール',
         content: [
-          'ディレクトリには、レビュー済みのローカルのファイル・画像ツールがほかに2つありますが、どちらも同じ方法でファイルを改名・移動するわけではありません。',
+          'ディレクトリには、レビュー済みのローカルのファイル・画像ツールがほかに3つありますが、いずれも同じ方法でファイルを改名・移動するわけではありません。',
         ],
         columns: ['アプリ', '対応プラットフォーム', '価格／ライセンス', '主な違い'],
         rows: [
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do AI File Sorter: IA local para renomear e organizar arquivos',
     seoTitle: 'Análise do AI File Sorter: IA local que organiza arquivos',
     intro:
-      'O AI File Sorter é um aplicativo de desktop gratuito e de código aberto para Windows, macOS e Linux que sugere pastas e nomes de arquivo mais claros para arquivos bagunçados, por padrão com um modelo local integrado ou com a sua própria conta da OpenAI ou do Gemini. Nada é movido ou renomeado até você aprovar as sugestões. Esta análise se baseia no site, no README, nas perguntas frequentes, nas notas de versão e na página da Microsoft Store, verificados em 28 de outubro de 2026.',
+      'O AI File Sorter é um aplicativo de desktop gratuito e de código aberto para Windows, macOS e Linux que sugere pastas e nomes de arquivo mais claros para arquivos bagunçados, por padrão com um modelo local integrado ou com a sua própria conta da OpenAI ou do Gemini. Nada é movido ou renomeado até você aprovar as sugestões. Esta análise se baseia no site, no README, nas perguntas frequentes, nas notas de versão e na página da Microsoft Store, verificados em 28 de outubro de 2026. Os dados da versão foram verificados novamente em dezembro de 2026.',
     metaDescription:
       'Análise do AI File Sorter: app de desktop gratuito AGPL que sugere pastas e nomes com modelos locais ou sua chave de API. Privacidade, desfazer e limites.',
     twitterDescription:
@@ -1585,10 +1585,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'organizar a pasta de downloads com ia',
       'ai file sorter privacidade desfazer',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**O AI File Sorter (v1.9.2, lançada em 14 de agosto de 2026) é um aplicativo de desktop gratuito, com licença AGPL-3.0, para Windows, macOS e Linux que sugere pastas e novos nomes para arquivos bagunçados, por padrão com um modelo de linguagem local ou, se você escolher, com a sua própria conta da OpenAI ou do Gemini.** Ele não altera nada até você confirmar em uma janela de revisão, e o README documenta uma simulação e a função de desfazer. A PromptQuorum não o executou.',
+      '**O AI File Sorter (v2.1.2, lançada em 8 de dezembro de 2026) é um aplicativo de desktop gratuito, com licença AGPL-3.0, para Windows, macOS e Linux que sugere pastas e novos nomes para arquivos bagunçados, por padrão com um modelo de linguagem local ou, se você escolher, com a sua própria conta da OpenAI ou do Gemini.** Ele não altera nada até você confirmar em uma janela de revisão, e o README documenta uma simulação e a função de desfazer. A PromptQuorum não o executou.',
     quickAnswerTop: {
       pt: {
         question: 'O AI File Sorter funciona offline, sem enviar arquivos?',
@@ -1596,7 +1596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Segundo o README e as perguntas frequentes, sim, quando você escolhe um modelo local integrado ou próprio: arquivos, nomes, imagens e metadados ficam no seu computador e nenhuma telemetria é enviada. ChatGPT, Gemini ou um endpoint personalizado exigem internet e a sua própria conta de API. A PromptQuorum não inspecionou o tráfego de rede.',
         bullets: [
           'Gratuito, AGPL-3.0; instaladores para Windows 10 ou superior, macOS e Linux em [filesorter.app](https://filesorter.app/download/).',
-          'Modelos locais: Gemma 3 4B IT, Gemma 1.1 7B e Mistral 7B, ou o seu próprio arquivo GGUF.',
+          'Modelos locais: Qwen3.5 4B por padrão e modelos Gemma, ou o seu próprio arquivo GGUF.',
           'Nada é movido até você clicar em Confirm & Sort; existem uma simulação e Edit > Undo last run.',
           'Lê PDF, arquivos do Office e de texto, e imagens com um modelo visual; áudio e vídeo são renomeados pelas tags incorporadas.',
           'Não há valor de RAM documentado para os modelos locais; as perguntas frequentes dizem que cerca de 6 GB de memória de vídeo aceleram a análise de imagens.',
@@ -1637,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: a versão mais recente, v1.9.2, saiu em 14 de agosto de 2026 e o repositório do GitHub recebeu um push em 19 de outubro de 2026, portanto não se aplica nenhum aviso de projeto abandonado.',
+          'Manutenção: a versão mais recente, v2.1.2, saiu em 8 de dezembro de 2026 e o repositório do GitHub recebeu um push em 25 de dezembro de 2026, portanto não se aplica nenhum aviso de projeto abandonado.',
           'Responsável: o site cita a HF Studio; o código-fonte está no GitHub, no usuário hyperfield.',
           'Custo: o aplicativo principal é gratuito; uma extensão do Windows para o menu de contexto é um complemento pago da Microsoft Store, e as doações são opcionais.',
           'Escopo: ele organiza e renomeia arquivos; não é um aplicativo de chat, e o projeto lista a detecção de duplicatas e o OCR de PDFs digitalizados como planejados, não disponíveis.',
@@ -1668,13 +1668,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Opção': 'Windows', 'Onde obter': 'Instalador ou versão portátil para Windows 10 ou superior na [página de download](https://filesorter.app/download/)' },
           { 'Opção': 'Windows (Store)', 'Onde obter': '[Microsoft Store](https://apps.microsoft.com/detail/9npk4dzd6r6s); segundo a página de download, sem suporte a CUDA, a aceleração com Vulkan funciona' },
-          { 'Opção': 'macOS', 'Onde obter': 'Imagens de disco para Apple Silicon (M2 a M5, e M1) e Intel na [página de download](https://filesorter.app/download/); não são assinadas com um certificado da Apple, então [aprove uma vez](https://filesorter.app/download/macos-open/)' },
+          { 'Opção': 'macOS', 'Onde obter': 'Imagem de disco para Apple Silicon, macOS 26 ou superior, na [página de download](https://filesorter.app/download/); não é assinada com um certificado da Apple, então [aprove uma vez](https://filesorter.app/download/macos-open/)' },
           { 'Opção': 'Linux', 'Onde obter': 'Pacotes para Debian, Ubuntu, Fedora, Rocky e Arch na [página de download](https://filesorter.app/download/)' },
           { 'Opção': 'Site', 'Onde obter': '[filesorter.app](https://filesorter.app/)' },
           { 'Opção': 'Política de privacidade', 'Onde obter': 'Não há página no site; uma [declaração de uma frase](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) está vinculada na página da Microsoft Store' },
           { 'Opção': 'Código-fonte', 'Onde obter': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Versão analisada: v1.9.2, publicada em 14 de agosto de 2026 segundo a versão do GitHub; a página da Microsoft Store mostra a mesma data de atualização. A versão do GitHub não lista arquivos para baixar, então os instaladores vêm do site, da Store e do SourceForge. Não é preciso terminal; compilar a partir do código-fonte exige uma cadeia de ferramentas C++ e o Qt 6.',
+        note: 'Versão mais recente: v2.1.2, publicada em 8 de dezembro de 2026 segundo a versão do GitHub. A edição Light, menor e conectada à sua própria configuração de IA, chegou com a 2.1.0. A versão do GitHub não lista arquivos para baixar, então os instaladores vêm do site, da Store e do SourceForge. Não é preciso terminal; compilar a partir do código-fonte exige uma cadeia de ferramentas C++ e o Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -1685,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Item', 'O que dizem as fontes'],
         rows: [
-          { 'Item': 'Sistema operacional', 'O que dizem as fontes': 'Windows 10 versão 1809 ou superior segundo a página da Microsoft Store; versões para macOS e Linux na página de download. O README diz que as compilações do macOS a partir do código-fonte miram o Apple Silicon com macOS 15 ou superior, enquanto a página de download também oferece imagens de disco para M1 e Intel' },
+          { 'Item': 'Sistema operacional', 'O que dizem as fontes': 'Windows 10 versão 1809 ou superior segundo a página da Microsoft Store; desde a versão 2.0.0, macOS 26 ou superior em Apple Silicon; pacotes para Linux na página de download' },
           { 'Item': 'Memória', 'O que dizem as fontes': 'A página da Store informa 750 MB como mínimo e 1 GB recomendado para o próprio aplicativo; nenhum valor é dado para rodar os modelos de linguagem' },
           { 'Item': 'GPU', 'O que dizem as fontes': 'Opcional. CUDA 12.x para NVIDIA ou Vulkan 1.2 ou superior, mais Metal em hardware Apple; o aplicativo recorre à CPU. Segundo o README, 8 GB ou mais de VRAM dão uma experiência mais fluida, enquanto 4 GB costumam significar descarregamento parcial ou retorno à CPU' },
           { 'Item': 'Análise de imagens', 'O que dizem as fontes': 'Segundo as perguntas frequentes, uma GPU dedicada com cerca de 6 GB ou mais de memória de vídeo acelera bastante a leitura de imagens, e na CPU pode ser muito mais lento' },
@@ -1743,9 +1743,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Um modelo de linguagem lê os nomes dos arquivos, o contexto das pastas e, onde há suporte, o conteúdo dos arquivos, e propõe a categoria e o novo nome; o modelo pode ser local ou remoto.**',
         ],
         items: [
-          '**Modelos de texto locais.** Gemma 3 4B IT, Gemma 1.1 7B e Mistral 7B são opções integradas, e você pode registrar o seu próprio arquivo GGUF; eles rodam em um runtime llama.cpp incorporado.',
+          '**Modelos de texto locais.** Desde a versão 2.0.0, o Qwen3.5 4B é o padrão e os modelos Gemma continuam disponíveis; novos downloads do Mistral não são mais oferecidos, mas instalações existentes do Mistral 7B continuam funcionando. Você também pode registrar o seu próprio arquivo GGUF; os modelos rodam em um runtime llama.cpp incorporado.',
           '**Documentos.** Os formatos PDF, Word, Excel, PowerPoint, OpenDocument e texto simples são lidos e repassados ao modelo selecionado; os arquivos antigos .doc, .xls e .ppt não têm suporte.',
-          '**Imagens.** Dois backends visuais integrados, Gemma 3 4B IT como padrão e LLaVA 1.6 Mistral 7B, cada um exigindo um arquivo de modelo e um arquivo mmproj correspondente; modelos visuais personalizados funcionam da mesma forma.',
+          '**Imagens.** Desde a versão 2.0.0, o Qwen3.5 4B é o padrão para a análise de imagens; um modelo visual exige um arquivo de modelo e um mmproj correspondente, e modelos visuais personalizados funcionam da mesma forma.',
           '**Áudio e vídeo.** Só os metadados incorporados são usados; as perguntas frequentes dizem que vídeos inteiros não são enviados a um modelo de visão.',
           '**Opções remotas.** ChatGPT com a sua própria chave da OpenAI, Gemini com a sua própria chave, ou um endpoint personalizado compatível com a OpenAI, como LM Studio, Ollama ou um gateway; segundo o README, as chaves ficam no config.ini local do aplicativo.',
           '**Aprendizado.** As decisões aprovadas são reaproveitadas como dicas em execuções futuras; segundo o README, isso não treina nem altera o modelo.',
@@ -1783,7 +1783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Necessidades de hardware.** As páginas lidas não trazem um mínimo de RAM para os modelos locais nem os tamanhos de download dos modelos.',
           '**Desfazer.** O README descreve «Undo last run» como um esforço razoável que ignora conflitos e arquivos alterados; não foi testado.',
           '**Privacidade.** Existe apenas uma declaração de uma frase; veja Fluxo de dados e privacidade.',
-          '**macOS.** As compilações não são assinadas pela Apple, e as versões do macOS compatíveis diferem entre o README e a página de download.',
+          '**macOS.** As compilações não são assinadas pela Apple e exigem Apple Silicon com macOS 26 ou superior.',
           '**Licenças dos modelos.** As licenças dos modelos disponíveis para download não foram analisadas.',
         ],
       },
@@ -1792,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concorrentes e alternativas',
         content: [
-          'O diretório tem outras duas ferramentas locais de arquivos e imagens com análise, e nenhuma delas renomeia e move arquivos do mesmo jeito.',
+          'O diretório tem outras três ferramentas locais de arquivos e imagens com análise, e nenhuma delas renomeia e move arquivos do mesmo jeito.',
         ],
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
         rows: [
@@ -1868,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة AI File Sorter: ذكاء اصطناعي محلي لإعادة تسمية الملفات وفرزها',
     seoTitle: 'مراجعة AI File Sorter: ذكاء اصطناعي محلي لفرز الملفات',
     intro:
-      'AI File Sorter تطبيق سطح مكتب مجاني ومفتوح المصدر لأنظمة Windows وmacOS وLinux، يقترح مجلدات وأسماء ملفات أوضح للملفات غير المنظمة، افتراضيًا بنموذج محلي مدمج أو بحسابك الخاص في OpenAI أو Gemini. لا يُنقل أي ملف ولا يُعاد تسميته قبل أن توافق على الاقتراحات. تستند هذه المراجعة إلى موقع التطبيق وملف README والأسئلة الشائعة وملاحظات الإصدار وصفحته في Microsoft Store، وقد روجعت في 28 أكتوبر 2026.',
+      'AI File Sorter تطبيق سطح مكتب مجاني ومفتوح المصدر لأنظمة Windows وmacOS وLinux، يقترح مجلدات وأسماء ملفات أوضح للملفات غير المنظمة، افتراضيًا بنموذج محلي مدمج أو بحسابك الخاص في OpenAI أو Gemini. لا يُنقل أي ملف ولا يُعاد تسميته قبل أن توافق على الاقتراحات. تستند هذه المراجعة إلى موقع التطبيق وملف README والأسئلة الشائعة وملاحظات الإصدار وصفحته في Microsoft Store، وقد روجعت في 28 أكتوبر 2026. وأعيد التحقق من بيانات الإصدار في ديسمبر 2026.',
     metaDescription:
       'مراجعة AI File Sorter: تطبيق مجاني بترخيص AGPL يقترح المجلدات وأسماء الملفات بنماذج محلية أو بمفتاح API الخاص بك. الخصوصية والتراجع والحدود.',
     twitterDescription:
@@ -1887,10 +1887,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ترتيب مجلد التنزيلات بالذكاء الاصطناعي',
       'ai file sorter الخصوصية والتراجع',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (الإصدار v1.9.2، صدر في 14 أغسطس 2026) تطبيق سطح مكتب مجاني بترخيص AGPL-3.0 لأنظمة Windows وmacOS وLinux، يقترح مجلدات وأسماء جديدة للملفات غير المنظمة، افتراضيًا بنموذج لغوي محلي أو، إن اخترت ذلك، بحسابك الخاص في OpenAI أو Gemini.** لا يغيّر شيئًا قبل أن تؤكد في نافذة المراجعة، ويوثّق ملف README تشغيلًا تجريبيًا وخاصية للتراجع. لم تشغّله PromptQuorum.',
+      '**AI File Sorter (الإصدار v2.1.2، صدر في 8 ديسمبر 2026) تطبيق سطح مكتب مجاني بترخيص AGPL-3.0 لأنظمة Windows وmacOS وLinux، يقترح مجلدات وأسماء جديدة للملفات غير المنظمة، افتراضيًا بنموذج لغوي محلي أو، إن اخترت ذلك، بحسابك الخاص في OpenAI أو Gemini.** لا يغيّر شيئًا قبل أن تؤكد في نافذة المراجعة، ويوثّق ملف README تشغيلًا تجريبيًا وخاصية للتراجع. لم تشغّله PromptQuorum.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل AI File Sorter دون اتصال ودون رفع الملفات؟',
@@ -1898,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'وفق ملف README والأسئلة الشائعة، نعم عند اختيار نموذج محلي مدمج أو مخصص: تبقى الملفات وأسماؤها والصور والبيانات الوصفية على حاسوبك ولا تُرسل أي بيانات قياس. أما ChatGPT أو Gemini أو نقطة وصول مخصصة فتتطلب الإنترنت وحساب API خاصًا بك. لم تفحص PromptQuorum حركة الشبكة.',
         bullets: [
           'مجاني بترخيص AGPL-3.0؛ مثبّتات لنظام Windows 10 أو أحدث وmacOS وLinux على [filesorter.app](https://filesorter.app/download/).',
-          'نماذج محلية: Gemma 3 4B IT وGemma 1.1 7B وMistral 7B، أو ملف GGUF الخاص بك.',
+          'نماذج محلية: Qwen3.5 4B افتراضيًا ونماذج Gemma، أو ملف GGUF الخاص بك.',
           'لا يُنقل شيء حتى تنقر على Confirm & Sort؛ ويوجد تشغيل تجريبي وEdit > Undo last run.',
           'يقرأ ملفات PDF وOffice والنصوص، والصور عبر نموذج بصري؛ ويُعاد تسمية الصوت والفيديو من الوسوم المضمّنة.',
           'لا توجد قيمة موثّقة للذاكرة RAM للنماذج المحلية؛ وتقول الأسئلة الشائعة إن نحو 6 GB من ذاكرة الفيديو تسرّع فحص الصور.',
@@ -1939,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: صدر أحدث إصدار، v1.9.2، في 14 أغسطس 2026، وتلقّى مستودع GitHub عملية دفع في 19 أكتوبر 2026، لذلك لا ينطبق تحذير المشروع المهجور.',
+          'الصيانة: صدر أحدث إصدار، v2.1.2، في 8 ديسمبر 2026، وتلقّى مستودع GitHub عملية دفع في 25 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المهجور.',
           'الجهة المطوّرة: يذكر الموقع HF Studio؛ والمصدر البرمجي على GitHub لدى المستخدم hyperfield.',
           'التكلفة: التطبيق الأساسي مجاني؛ أما إضافة قائمة النقر بزر الفأرة الأيمن في Windows فهي إضافة مدفوعة في Microsoft Store، والتبرعات اختيارية.',
           'النطاق: يفرز الملفات ويعيد تسميتها؛ وهو ليس تطبيق محادثة، ويصنّف المشروع اكتشاف التكرارات وOCR لملفات PDF الممسوحة ضوئيًا على أنهما مخطَّطان وليسا متاحين.',
@@ -1970,13 +1970,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'الخيار': 'Windows', 'مصدر الحصول عليه': 'مثبّت أو نسخة محمولة لنظام Windows 10 أو أحدث في [صفحة التنزيل](https://filesorter.app/download/)' },
           { 'الخيار': 'Windows (المتجر)', 'مصدر الحصول عليه': '[Microsoft Store](https://apps.microsoft.com/detail/9npk4dzd6r6s)؛ وفق صفحة التنزيل لا يدعم CUDA، ويعمل التسريع عبر Vulkan' },
-          { 'الخيار': 'macOS', 'مصدر الحصول عليه': 'صور أقراص لمعالجات Apple Silicon (من M2 إلى M5، وكذلك M1) ولمعالجات Intel في [صفحة التنزيل](https://filesorter.app/download/)؛ وهي غير موقّعة بشهادة من Apple، لذا [وافق عليه مرة واحدة](https://filesorter.app/download/macos-open/)' },
+          { 'الخيار': 'macOS', 'مصدر الحصول عليه': 'صورة قرص لمعالجات Apple Silicon مع macOS 26 أو أحدث في [صفحة التنزيل](https://filesorter.app/download/)؛ وهي غير موقّعة بشهادة من Apple، لذا [وافق عليها مرة واحدة](https://filesorter.app/download/macos-open/)' },
           { 'الخيار': 'Linux', 'مصدر الحصول عليه': 'حزم لتوزيعات Debian وUbuntu وFedora وRocky وArch في [صفحة التنزيل](https://filesorter.app/download/)' },
           { 'الخيار': 'الموقع', 'مصدر الحصول عليه': '[filesorter.app](https://filesorter.app/)' },
           { 'الخيار': 'سياسة الخصوصية', 'مصدر الحصول عليه': 'لا توجد صفحة على الموقع؛ و[بيان من جملة واحدة](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) مرتبط من صفحة Microsoft Store' },
           { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'الإصدار المراجَع: v1.9.2، صدر في 14 أغسطس 2026 وفق إصدار GitHub؛ وتعرض صفحة Microsoft Store تاريخ التحديث نفسه. لا يتضمن إصدار GitHub ملفات للتنزيل، لذا تأتي المثبّتات من الموقع ومن المتجر ومن SourceForge. لا حاجة إلى طرفية؛ أما البناء من الشيفرة المصدرية فيتطلب أدوات C++ وQt 6.',
+        note: 'أحدث إصدار: v2.1.2، صدر في 8 ديسمبر 2026 وفق إصدار GitHub. أما نسخة Light الأصغر التي تتصل بإعداد الذكاء الاصطناعي الخاص بك فقد ظهرت مع الإصدار 2.1.0. لا يتضمن إصدار GitHub ملفات للتنزيل، لذا تأتي المثبّتات من الموقع ومن المتجر ومن SourceForge. لا حاجة إلى طرفية؛ أما البناء من الشيفرة المصدرية فيتطلب أدوات C++ وQt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -1987,7 +1987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['البند', 'ما تقوله المصادر'],
         rows: [
-          { 'البند': 'نظام التشغيل', 'ما تقوله المصادر': 'Windows 10 الإصدار 1809 أو أحدث وفق صفحة Microsoft Store؛ ونسخ macOS وLinux في صفحة التنزيل. يقول README إن بناء macOS من المصدر يستهدف Apple Silicon مع macOS 15 أو أحدث، بينما تعرض صفحة التنزيل أيضًا صور أقراص لمعالجي M1 وIntel' },
+          { 'البند': 'نظام التشغيل', 'ما تقوله المصادر': 'Windows 10 الإصدار 1809 أو أحدث وفق صفحة Microsoft Store؛ ومنذ الإصدار 2.0.0 يلزم macOS 26 أو أحدث على Apple Silicon؛ وحزم Linux في صفحة التنزيل' },
           { 'البند': 'الذاكرة', 'ما تقوله المصادر': 'تذكر صفحة المتجر 750 MB كحد أدنى و1 GB موصى به للتطبيق نفسه؛ ولا يُذكر رقم لتشغيل النماذج اللغوية' },
           { 'البند': 'وحدة GPU', 'ما تقوله المصادر': 'اختيارية. CUDA 12.x لبطاقات NVIDIA أو Vulkan 1.2 أو أحدث، إضافة إلى Metal على عتاد Apple؛ ويعود التطبيق إلى المعالج CPU. يقول README إن 8 GB أو أكثر من VRAM يمنحان تجربة أسلس، بينما تعني 4 GB غالبًا نقلًا جزئيًا إلى GPU أو الرجوع إلى CPU' },
           { 'البند': 'تحليل الصور', 'ما تقوله المصادر': 'تقول الأسئلة الشائعة إن وحدة GPU منفصلة بنحو 6 GB أو أكثر من ذاكرة الفيديو تسرّع فحص الصور كثيرًا، وإنه قد يكون أبطأ بكثير على CPU' },
@@ -2045,9 +2045,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**يقرأ نموذج لغوي أسماء الملفات وسياق المجلدات، وحيث يُدعم يقرأ محتوى الملفات، ثم يقترح الفئة والاسم الجديد؛ ويمكن أن يكون النموذج محليًا أو بعيدًا.**',
         ],
         items: [
-          '**نماذج النص المحلية.** Gemma 3 4B IT وGemma 1.1 7B وMistral 7B خيارات مدمجة، ويمكنك تسجيل ملف GGUF الخاص بك؛ وتعمل على بيئة تشغيل llama.cpp مضمّنة.',
+          '**نماذج النص المحلية.** منذ الإصدار 2.0.0 أصبح Qwen3.5 4B هو الافتراضي ولا تزال نماذج Gemma متاحة؛ ولم تعد تُقدَّم تنزيلات Mistral جديدة، لكن إعدادات Mistral 7B الحالية تستمر في العمل. ويمكنك تسجيل ملف GGUF الخاص بك؛ وتعمل النماذج على بيئة تشغيل llama.cpp مضمّنة.',
           '**المستندات.** تُقرأ صيغ PDF وWord وExcel وPowerPoint وOpenDocument والنص العادي وتُمرَّر إلى النموذج المحدد؛ أما ملفات .doc و.xls و.ppt القديمة فغير مدعومة.',
-          '**الصور.** واجهتان بصريتان مدمجتان، هما Gemma 3 4B IT افتراضيًا وLLaVA 1.6 Mistral 7B، وتحتاج كل منهما إلى ملف نموذج وملف mmproj مطابق؛ وتعمل النماذج البصرية المخصصة بالطريقة نفسها.',
+          '**الصور.** منذ الإصدار 2.0.0 أصبح Qwen3.5 4B الافتراضي لتحليل الصور؛ ويحتاج النموذج البصري إلى ملف نموذج وملف mmproj مطابق، وتعمل النماذج البصرية المخصصة بالطريقة نفسها.',
           '**الصوت والفيديو.** تُستخدم البيانات الوصفية المضمّنة فقط؛ وتقول الأسئلة الشائعة إن مقاطع الفيديو الكاملة لا تُرسل إلى نموذج رؤية.',
           '**الخيارات البعيدة.** ChatGPT بمفتاح OpenAI الخاص بك، أو Gemini بمفتاحك الخاص، أو نقطة وصول مخصصة متوافقة مع OpenAI مثل LM Studio أو Ollama أو بوابة؛ ويقول README إن المفاتيح تُخزَّن في ملف config.ini المحلي للتطبيق.',
           '**التعلّم.** تُعاد الاستفادة من القرارات المعتمدة كتلميحات في التشغيلات اللاحقة؛ ويقول README إن ذلك لا يدرّب النموذج ولا يغيّره.',
@@ -2085,7 +2085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**احتياجات العتاد.** لا تتضمن الصفحات المقروءة حدًا أدنى للذاكرة RAM للنماذج المحلية ولا أحجام تنزيل النماذج.',
           '**التراجع.** يصف README خاصية «Undo last run» بأنها بذل أقصى جهد، وتتخطى التعارضات والملفات التي تغيّرت؛ ولم تُجرَّب.',
           '**الخصوصية.** لا يوجد سوى بيان من جملة واحدة؛ راجع تدفق البيانات والخصوصية.',
-          '**macOS.** النسخ غير موقّعة من Apple، وتختلف إصدارات macOS المدعومة بين README وصفحة التنزيل.',
+          '**macOS.** النسخ غير موقّعة من Apple، وتتطلب Apple Silicon مع macOS 26 أو أحدث.',
           '**تراخيص النماذج.** لم تُراجَع تراخيص النماذج القابلة للتنزيل.',
         ],
       },
@@ -2094,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'المنافسون والبدائل',
         content: [
-          'يضم الدليل أداتين محليتين أخريين للملفات والصور لهما مراجعة، ولا تعيد أي منهما تسمية الملفات ونقلها بالطريقة نفسها.',
+          'يضم الدليل ثلاث أدوات محلية أخرى للملفات والصور لها مراجعة، ولا تعيد أي منها تسمية الملفات ونقلها بالطريقة نفسها.',
         ],
         columns: ['التطبيق', 'المنصات', 'السعر / الرخصة', 'الفرق الأبرز'],
         rows: [
@@ -2170,7 +2170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI File Sorter 评测：用本地 AI 重命名并整理文件',
     seoTitle: 'AI File Sorter 评测：本地 AI 整理文件',
     intro:
-      'AI File Sorter 是一款适用于 Windows、macOS 和 Linux 的免费开源桌面应用，可为杂乱的文件建议文件夹和更清晰的文件名，默认使用内置本地模型，也可以使用你自己的 OpenAI 或 Gemini 账号。在你确认建议之前，不会移动或重命名任何文件。本评测依据其官网、README、FAQ、版本说明和 Microsoft Store 页面，核查日期为 2026 年 10 月 28 日。',
+      'AI File Sorter 是一款适用于 Windows、macOS 和 Linux 的免费开源桌面应用，可为杂乱的文件建议文件夹和更清晰的文件名，默认使用内置本地模型，也可以使用你自己的 OpenAI 或 Gemini 账号。在你确认建议之前，不会移动或重命名任何文件。本评测依据其官网、README、FAQ、版本说明和 Microsoft Store 页面，核查日期为 2026 年 10 月 28 日。版本信息已于 2026 年 12 月再次核查。',
     metaDescription:
       'AI File Sorter 评测：免费的 AGPL 桌面应用，用本地模型或自己的 API 密钥建议文件夹和文件名。隐私、撤销与已知局限一览。',
     twitterDescription:
@@ -2189,10 +2189,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '用 ai 整理下载文件夹',
       'ai file sorter 隐私 撤销',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter（v1.9.2，2026 年 8 月 14 日发布）是一款适用于 Windows、macOS 和 Linux 的免费 AGPL-3.0 桌面应用，可为杂乱的文件建议文件夹和新名称，默认使用本地语言模型，也可按你的选择使用你自己的 OpenAI 或 Gemini 账号。** 在你于审核窗口中确认之前，它不会更改任何内容，README 记载了试运行和撤销功能。PromptQuorum 未运行过该应用。',
+      '**AI File Sorter（v2.1.2，2026 年 12 月 8 日发布）是一款适用于 Windows、macOS 和 Linux 的免费 AGPL-3.0 桌面应用，可为杂乱的文件建议文件夹和新名称，默认使用本地语言模型，也可按你的选择使用你自己的 OpenAI 或 Gemini 账号。** 在你于审核窗口中确认之前，它不会更改任何内容，README 记载了试运行和撤销功能。PromptQuorum 未运行过该应用。',
     quickAnswerTop: {
       zh: {
         question: 'AI File Sorter 能离线运行且不上传文件吗？',
@@ -2200,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '根据 README 和 FAQ，选择内置或自定义本地模型时可以：文件、文件名、图片和元数据都留在你的电脑上，也不会发送遥测数据。选择 ChatGPT、Gemini 或自定义端点则需要联网和你自己的 API 账号。PromptQuorum 未检查网络流量。',
         bullets: [
           '免费，AGPL-3.0；Windows 10 及更高版本、macOS 和 Linux 的安装包见 [filesorter.app](https://filesorter.app/download/)。',
-          '本地模型：Gemma 3 4B IT、Gemma 1.1 7B 和 Mistral 7B，或你自己的 GGUF 文件。',
+          '本地模型：默认 Qwen3.5 4B 及 Gemma 模型，或你自己的 GGUF 文件。',
           '点击 Confirm & Sort 之前不会移动任何文件；提供试运行和 Edit > Undo last run。',
           '可读取 PDF、Office 和文本文件，配合视觉模型还能分析图片；音频和视频根据内嵌标签重命名。',
           '本地模型没有文档化的内存（RAM）要求；FAQ 称约 6 GB 显存可加快图片扫描。',
@@ -2241,7 +2241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：最新版本 v1.9.2 于 2026 年 8 月 14 日发布，GitHub 仓库在 2026 年 10 月 19 日有推送，因此不适用“项目已停更”警告。',
+          '维护情况：最新版本 v2.1.2 于 2026 年 12 月 8 日发布，GitHub 仓库在 2026 年 12 月 25 日有推送，因此不适用“项目已停更”警告。',
           '开发方：官网署名 HF Studio；源代码位于 GitHub 用户 hyperfield 名下。',
           '费用：核心应用免费；Windows 右键菜单扩展是 Microsoft Store 中的付费附加组件，捐赠为自愿。',
           '范围：用于整理和重命名文件，不是聊天应用；项目将重复文件检测和扫描版 PDF 的 OCR 列为“计划中”，而非已提供。',
@@ -2272,13 +2272,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '选项': 'Windows', '获取方式': '适用于 Windows 10 及更高版本的安装包或便携版，见[下载页](https://filesorter.app/download/)' },
           { '选项': 'Windows（应用商店）', '获取方式': '[Microsoft Store](https://apps.microsoft.com/detail/9npk4dzd6r6s)；据下载页，不支持 CUDA，但 Vulkan 加速可用' },
-          { '选项': 'macOS', '获取方式': '适用于 Apple Silicon（M2 至 M5，以及 M1）和 Intel 的磁盘映像，见[下载页](https://filesorter.app/download/)；未使用 Apple 证书签名，需要[首次手动放行](https://filesorter.app/download/macos-open/)' },
+          { '选项': 'macOS', '获取方式': '适用于 Apple Silicon（macOS 26 或更高版本）的磁盘映像，见[下载页](https://filesorter.app/download/)；未使用 Apple 证书签名，需要[首次手动放行](https://filesorter.app/download/macos-open/)' },
           { '选项': 'Linux', '获取方式': '适用于 Debian、Ubuntu、Fedora、Rocky 和 Arch 的软件包，见[下载页](https://filesorter.app/download/)' },
           { '选项': '官网', '获取方式': '[filesorter.app](https://filesorter.app/)' },
           { '选项': '隐私政策', '获取方式': '官网没有专门页面；Microsoft Store 页面链接了一份[仅一句话的声明](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt)' },
           { '选项': '源代码', '获取方式': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: '评测版本：v1.9.2，据 GitHub 发布页于 2026 年 8 月 14 日发布；Microsoft Store 页面显示相同的更新日期。GitHub 发布页没有可下载文件，安装包来自官网、应用商店和 SourceForge。无需终端；从源代码构建则需要 C++ 工具链和 Qt 6。',
+        note: '最新版本为 v2.1.2，据 GitHub 发布页于 2026 年 12 月 8 日发布。体积更小、可连接你自己 AI 环境的 Light 版自 2.1.0 起提供。GitHub 发布页没有可下载文件，安装包来自官网、应用商店和 SourceForge。无需终端；从源代码构建则需要 C++ 工具链和 Qt 6。',
       },
       requirements: {
         id: 'requirements',
@@ -2289,7 +2289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['项目', '来源说明'],
         rows: [
-          { '项目': '操作系统', '来源说明': '据 Microsoft Store 页面为 Windows 10 版本 1809 或更高；macOS 和 Linux 版本见下载页。README 称 macOS 源码构建面向 macOS 15 或更高版本的 Apple Silicon，而下载页同时提供 M1 和 Intel 的磁盘映像' },
+          { '项目': '操作系统', '来源说明': '据 Microsoft Store 页面为 Windows 10 版本 1809 或更高；自 2.0.0 版起需要 Apple Silicon 上的 macOS 26 或更高版本；Linux 安装包见下载页' },
           { '项目': '内存', '来源说明': '商店页面给出应用本身最低 750 MB、推荐 1 GB；没有给出运行语言模型所需的数字' },
           { '项目': 'GPU', '来源说明': '可选。NVIDIA 使用 CUDA 12.x，其他使用 Vulkan 1.2 或更高版本，Apple 硬件使用 Metal；不可用时回退到 CPU。README 称 8 GB 或更多显存体验更流畅，而 4 GB 往往意味着只能部分卸载到 GPU 或回退到 CPU' },
           { '项目': '图片分析', '来源说明': '据 FAQ，约 6 GB 或更多显存的独立 GPU 能大幅加快图片扫描，在 CPU 上可能慢得多' },
@@ -2347,9 +2347,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**语言模型读取文件名、文件夹上下文，以及（在支持时）文件内容，然后建议类别和新名称；模型可以在本地运行，也可以在远程运行。**',
         ],
         items: [
-          '**本地文本模型。** Gemma 3 4B IT、Gemma 1.1 7B 和 Mistral 7B 是内置选项，你也可以注册自己的 GGUF 文件；它们运行在内嵌的 llama.cpp 运行时上。',
+          '**本地文本模型。** 自 2.0.0 版起默认使用 Qwen3.5 4B，Gemma 模型仍可用；不再提供新的 Mistral 下载，但已有的 Mistral 7B 环境仍可使用。你也可以注册自己的 GGUF 文件；模型运行在内嵌的 llama.cpp 运行时上。',
           '**文档。** 读取 PDF、Word、Excel、PowerPoint、OpenDocument 和纯文本格式并交给所选模型；旧版 .doc、.xls 和 .ppt 文件不受支持。',
-          '**图片。** 内置两个视觉后端：默认的 Gemma 3 4B IT 和 LLaVA 1.6 Mistral 7B，各自需要一个模型文件和对应的 mmproj 文件；自定义视觉模型的用法相同。',
+          '**图片。** 自 2.0.0 版起，图像分析默认使用 Qwen3.5 4B；视觉模型需要模型文件和对应的 mmproj 文件，自定义视觉模型用法相同。',
           '**音频和视频。** 只使用内嵌元数据；据 FAQ，整段视频不会发送给视觉模型。',
           '**远程选项。** 使用你自己 OpenAI 密钥的 ChatGPT、使用你自己密钥的 Gemini，或 LM Studio、Ollama、网关等兼容 OpenAI 的自定义端点；据 README，密钥保存在应用本地的 config.ini 中。',
           '**学习。** 已批准的决定会在之后的运行中作为提示被复用；据 README，这不会训练或改变模型。',
@@ -2387,7 +2387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**硬件需求。** 所读页面既没有本地模型的内存最低要求，也没有模型下载大小。',
           '**撤销。** README 将“Undo last run”描述为尽力而为，会跳过冲突和已更改的文件；我们未试用。',
           '**隐私。** 只有一句话的声明；见“数据流向与隐私”。',
-          '**macOS。** 构建未经 Apple 签名，README 与下载页所列的受支持 macOS 版本也不一致。',
+          '**macOS。** 构建未经 Apple 签名，且需要搭载 macOS 26 或更高版本的 Apple Silicon。',
           '**模型许可证。** 未审查可下载模型的许可证。',
         ],
       },
@@ -2396,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '竞品与替代方案',
         content: [
-          '目录中还有两款已有评测的本地文件和图片工具，但它们都不以同样的方式重命名和移动文件。',
+          '目录中还有三款已有评测的本地文件和图片工具，但它们都不以同样的方式重命名和移动文件。',
         ],
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
@@ -2472,7 +2472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI File Sorter 리뷰: 로컬 AI로 파일 이름 변경·정리',
     seoTitle: 'AI File Sorter 리뷰: 로컬 AI 파일 정리',
     intro:
-      'AI File Sorter는 Windows, macOS, Linux용 무료 오픈소스 데스크톱 앱으로, 흩어진 파일에 대해 폴더와 더 알아보기 쉬운 파일 이름을 제안합니다. 기본적으로 내장 로컬 모델을 사용하며, 본인의 OpenAI 또는 Gemini 계정도 선택할 수 있습니다. 제안을 승인하기 전에는 파일을 이동하거나 이름을 바꾸지 않습니다. 이 리뷰는 공식 웹사이트, README, FAQ, 릴리스 노트, Microsoft Store 등록 정보를 2026년 10월 28일에 확인한 내용을 바탕으로 합니다.',
+      'AI File Sorter는 Windows, macOS, Linux용 무료 오픈소스 데스크톱 앱으로, 흩어진 파일에 대해 폴더와 더 알아보기 쉬운 파일 이름을 제안합니다. 기본적으로 내장 로컬 모델을 사용하며, 본인의 OpenAI 또는 Gemini 계정도 선택할 수 있습니다. 제안을 승인하기 전에는 파일을 이동하거나 이름을 바꾸지 않습니다. 이 리뷰는 공식 웹사이트, README, FAQ, 릴리스 노트, Microsoft Store 등록 정보를 2026년 10월 28일에 확인한 내용을 바탕으로 합니다. 릴리스 정보는 2026년 12월에 다시 확인했습니다.',
     metaDescription:
       'AI File Sorter 리뷰: 로컬 모델이나 본인의 API 키로 폴더와 파일 이름을 제안하는 무료 AGPL 데스크톱 앱. 개인정보, 실행 취소, 한계를 정리했습니다.',
     twitterDescription:
@@ -2491,10 +2491,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '다운로드 폴더 ai 정리',
       'ai file sorter 개인정보 실행 취소',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter(v1.9.2, 2026년 8월 14일 출시)는 Windows, macOS, Linux용 무료 AGPL-3.0 데스크톱 앱으로, 흩어진 파일에 폴더와 새 이름을 제안하며 기본적으로 로컬 언어 모델을 사용하고 원하면 본인의 OpenAI 또는 Gemini 계정도 사용할 수 있습니다.** 검토 창에서 확인하기 전에는 아무것도 바꾸지 않으며, README에는 시험 실행과 실행 취소 기능이 기재되어 있습니다. PromptQuorum은 실행해 보지 않았습니다.',
+      '**AI File Sorter(v2.1.2, 2026년 12월 8일 출시)는 Windows, macOS, Linux용 무료 AGPL-3.0 데스크톱 앱으로, 흩어진 파일에 폴더와 새 이름을 제안하며 기본적으로 로컬 언어 모델을 사용하고 원하면 본인의 OpenAI 또는 Gemini 계정도 사용할 수 있습니다.** 검토 창에서 확인하기 전에는 아무것도 바꾸지 않으며, README에는 시험 실행과 실행 취소 기능이 기재되어 있습니다. PromptQuorum은 실행해 보지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'AI File Sorter는 파일을 올리지 않고 오프라인으로 동작하나요?',
@@ -2502,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'README와 FAQ에 따르면 내장 또는 사용자 지정 로컬 모델을 선택했을 때는 그렇습니다. 파일, 파일 이름, 이미지, 메타데이터가 컴퓨터에 남고 텔레메트리도 전송되지 않습니다. ChatGPT, Gemini, 사용자 지정 엔드포인트를 선택하면 인터넷과 본인의 API 계정이 필요합니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다.',
         bullets: [
           '무료이며 AGPL-3.0입니다. Windows 10 이상, macOS, Linux용 설치 파일은 [filesorter.app](https://filesorter.app/download/)에 있습니다.',
-          '로컬 모델은 Gemma 3 4B IT, Gemma 1.1 7B, Mistral 7B이며 본인의 GGUF 파일도 쓸 수 있습니다.',
+          '로컬 모델은 기본값 Qwen3.5 4B와 Gemma 모델이며, 본인의 GGUF 파일도 쓸 수 있습니다.',
           'Confirm & Sort를 누르기 전에는 아무것도 이동하지 않으며, 시험 실행과 Edit > Undo last run이 있습니다.',
           'PDF, Office, 텍스트 파일과 시각 모델을 쓴 이미지를 읽고, 오디오와 비디오는 내장 태그로 이름을 바꿉니다.',
           '로컬 모델의 RAM 요구량은 문서화되어 있지 않으며, FAQ는 약 6 GB의 비디오 메모리가 이미지 스캔을 빠르게 한다고 설명합니다.',
@@ -2543,7 +2543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지 관리: 최신 릴리스 v1.9.2는 2026년 8월 14일에 나왔고 GitHub 저장소에는 2026년 10월 19일에 푸시가 있었으므로, 방치된 프로젝트 경고는 해당하지 않습니다.',
+          '유지 관리: 최신 릴리스 v2.1.2는 2026년 12월 8일에 나왔고 GitHub 저장소에는 2026년 12월 25일에 푸시가 있었으므로, 방치된 프로젝트 경고는 해당하지 않습니다.',
           '개발사: 웹사이트에는 HF Studio가 표기되어 있으며, 소스 코드는 GitHub의 hyperfield 사용자 아래에 있습니다.',
           '비용: 핵심 앱은 무료입니다. Windows 우클릭 확장은 Microsoft Store의 유료 부가 기능이며 기부는 선택 사항입니다.',
           '범위: 파일을 정리하고 이름을 바꾸는 도구이며 채팅 앱이 아닙니다. 프로젝트는 중복 파일 감지와 스캔 PDF의 OCR을 제공 중이 아닌 계획 중으로 분류합니다.',
@@ -2574,13 +2574,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '옵션': 'Windows', '입수 방법': 'Windows 10 이상용 설치 파일 또는 포터블 버전을 [다운로드 페이지](https://filesorter.app/download/)에서 제공' },
           { '옵션': 'Windows(스토어)', '입수 방법': '[Microsoft Store](https://apps.microsoft.com/detail/9npk4dzd6r6s). 다운로드 페이지에 따르면 CUDA는 지원하지 않지만 Vulkan 가속은 동작' },
-          { '옵션': 'macOS', '입수 방법': 'Apple Silicon(M2~M5 및 M1)과 Intel용 디스크 이미지를 [다운로드 페이지](https://filesorter.app/download/)에서 제공. Apple 인증서로 서명되지 않아 [처음에 한 번 허용](https://filesorter.app/download/macos-open/)해야 함' },
+          { '옵션': 'macOS', '입수 방법': 'Apple Silicon(macOS 26 이상)용 디스크 이미지를 [다운로드 페이지](https://filesorter.app/download/)에서 제공. Apple 인증서로 서명되지 않아 [처음에 한 번 허용](https://filesorter.app/download/macos-open/)해야 함' },
           { '옵션': 'Linux', '입수 방법': 'Debian, Ubuntu, Fedora, Rocky, Arch용 패키지를 [다운로드 페이지](https://filesorter.app/download/)에서 제공' },
           { '옵션': '웹사이트', '입수 방법': '[filesorter.app](https://filesorter.app/)' },
           { '옵션': '개인정보 처리방침', '입수 방법': '웹사이트에는 페이지가 없고, Microsoft Store 등록 정보에서 [한 문장짜리 설명](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt)으로 연결됨' },
           { '옵션': '소스 코드', '입수 방법': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: '확인한 버전은 v1.9.2이며 GitHub 릴리스에 따르면 2026년 8월 14일에 공개되었고, Microsoft Store 등록 정보에도 같은 업데이트 날짜가 표시됩니다. GitHub 릴리스에는 내려받을 파일이 없어 설치 파일은 웹사이트, 스토어, SourceForge에서 받습니다. 터미널은 필요 없으며, 소스에서 빌드하려면 C++ 툴체인과 Qt 6가 필요합니다.',
+        note: '최신 버전은 v2.1.2이며 GitHub 릴리스에 따르면 2026년 12월 8일에 공개되었습니다. 본인의 AI 환경에 연결하는 더 작은 Light 에디션은 2.1.0에서 나왔습니다. GitHub 릴리스에는 내려받을 파일이 없어 설치 파일은 웹사이트, 스토어, SourceForge에서 받습니다. 터미널은 필요 없으며, 소스에서 빌드하려면 C++ 툴체인과 Qt 6가 필요합니다.',
       },
       requirements: {
         id: 'requirements',
@@ -2591,7 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['항목', '출처의 설명'],
         rows: [
-          { '항목': '운영체제', '출처의 설명': 'Microsoft Store 등록 정보에는 Windows 10 버전 1809 이상. macOS와 Linux 빌드는 다운로드 페이지에 있습니다. README는 macOS 소스 빌드가 macOS 15 이상의 Apple Silicon을 대상으로 한다고 하지만, 다운로드 페이지에는 M1과 Intel용 디스크 이미지도 있습니다' },
+          { '항목': '운영체제', '출처의 설명': 'Microsoft Store 등록 정보에는 Windows 10 버전 1809 이상. 버전 2.0.0부터는 Apple Silicon의 macOS 26 이상. Linux 패키지는 다운로드 페이지에서 제공' },
           { '항목': '메모리', '출처의 설명': '스토어 등록 정보는 앱 자체에 최소 750 MB, 권장 1 GB를 제시하며, 언어 모델을 실행하는 데 필요한 수치는 제시하지 않습니다' },
           { '항목': 'GPU', '출처의 설명': '선택 사항입니다. NVIDIA는 CUDA 12.x, 그 밖에는 Vulkan 1.2 이상, Apple 하드웨어는 Metal을 지원하며 쓸 수 없으면 CPU로 전환합니다. README는 VRAM 8 GB 이상이면 더 부드럽고, 4 GB에서는 일부만 GPU로 넘기거나 CPU로 전환되는 경우가 많다고 설명합니다' },
           { '항목': '이미지 분석', '출처의 설명': 'FAQ에 따르면 약 6 GB 이상의 비디오 메모리를 가진 외장 GPU가 있으면 이미지 스캔이 크게 빨라지며, CPU에서는 훨씬 느릴 수 있습니다' },
@@ -2649,9 +2649,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**언어 모델이 파일 이름, 폴더 맥락, 지원되는 경우 파일 내용을 읽고 카테고리와 새 이름을 제안하며, 모델은 로컬 또는 원격일 수 있습니다.**',
         ],
         items: [
-          '**로컬 텍스트 모델.** Gemma 3 4B IT, Gemma 1.1 7B, Mistral 7B가 내장 선택지이며 본인의 GGUF 파일도 등록할 수 있습니다. 내장된 llama.cpp 런타임에서 실행됩니다.',
+          '**로컬 텍스트 모델.** 2.0.0 버전부터 Qwen3.5 4B가 기본이며 Gemma 모델도 계속 쓸 수 있습니다. Mistral 신규 다운로드는 더 이상 제공되지 않지만 기존 Mistral 7B 환경은 계속 동작합니다. 본인의 GGUF 파일도 등록할 수 있으며 내장된 llama.cpp 런타임에서 실행됩니다.',
           '**문서.** PDF, Word, Excel, PowerPoint, OpenDocument, 일반 텍스트 형식을 읽어 선택한 모델에 전달하며, 오래된 .doc, .xls, .ppt 파일은 지원하지 않습니다.',
-          '**이미지.** 내장 시각 백엔드는 기본인 Gemma 3 4B IT와 LLaVA 1.6 Mistral 7B 두 가지이며, 각각 모델 파일과 짝이 되는 mmproj 파일이 필요합니다. 사용자 지정 시각 모델도 같은 방식으로 동작합니다.',
+          '**이미지.** 2.0.0 버전부터 이미지 분석의 기본 모델은 Qwen3.5 4B입니다. 시각 모델에는 모델 파일과 짝이 되는 mmproj 파일이 필요하며, 사용자 지정 시각 모델도 같은 방식으로 동작합니다.',
           '**오디오와 비디오.** 내장 메타데이터만 사용하며, FAQ에 따르면 비디오 전체를 비전 모델로 보내지 않습니다.',
           '**원격 선택지.** 본인의 OpenAI 키로 쓰는 ChatGPT, 본인의 키로 쓰는 Gemini, 또는 LM Studio, Ollama, 게이트웨이 같은 OpenAI 호환 사용자 지정 엔드포인트가 있습니다. README에 따르면 키는 앱의 로컬 config.ini에 저장됩니다.',
           '**학습.** 승인한 결정은 이후 실행에서 힌트로 재사용되며, README에 따르면 모델을 학습시키거나 바꾸지 않습니다.',
@@ -2689,7 +2689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**하드웨어 요구 사항.** 확인한 페이지에는 로컬 모델의 RAM 최소 사양도, 모델 내려받기 크기도 없습니다.',
           '**실행 취소.** README는 「Undo last run」을 충돌하거나 바뀐 파일을 건너뛰는 최선 노력 방식으로 설명하며, 직접 시험하지 않았습니다.',
           '**개인정보.** 한 문장짜리 설명만 있습니다. 데이터 흐름과 개인정보를 참고하세요.',
-          '**macOS.** 빌드는 Apple 서명이 없으며, 지원하는 macOS 버전이 README와 다운로드 페이지에서 서로 다릅니다.',
+          '**macOS.** 빌드는 Apple 서명이 없으며, macOS 26 이상의 Apple Silicon이 필요합니다.',
           '**모델 라이선스.** 내려받을 수 있는 모델의 라이선스는 검토하지 않았습니다.',
         ],
       },
@@ -2698,7 +2698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '경쟁 제품과 대안',
         content: [
-          '디렉터리에는 리뷰가 있는 다른 로컬 파일·이미지 도구가 두 가지 더 있지만, 어느 쪽도 같은 방식으로 파일 이름을 바꾸고 이동하지는 않습니다.',
+          '디렉터리에는 리뷰가 있는 다른 로컬 파일·이미지 도구가 세 가지 더 있지만, 어느 것도 같은 방식으로 파일 이름을 바꾸고 이동하지는 않습니다.',
         ],
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이점'],
         rows: [

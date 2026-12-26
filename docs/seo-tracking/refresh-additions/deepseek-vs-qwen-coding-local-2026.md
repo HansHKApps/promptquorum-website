@@ -36,3 +36,170 @@
 - Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B.
 - هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟
 - نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B.
+
+## 2026-12-26 (vs HEAD)
+- Developers choosing a local coding LLM — running Cline or Aider with a local model backend for code review and refactoring.
+- Context: DeepSeek published V4 as a preview on 2026-04-24 and later released V4-Flash-0731, V4-Pro-0813, V4.1-Flash and a minor update V4.1-Flash-1017; Qwen published Qwen3.6 in April 2026 and Qwen3.8 in August 2026. DeepSeek has since released V4.1-Flash-1214, which its API serves under the name de
+- Ollama 23 GB (Q4_K_M); tight on 24 GB
+- Qwen2.5-Coder 32B-Instruct
+- Qwen2.5-Coder 7B-Instruct
+- DeepSeek-Coder-V2-Instruct
+- DeepSeek-Coder-V2-Lite-Instruct
+- DeepSeek-R1-Distill-Qwen-32B
+- Sources: the [Qwen2.5-Coder Technical Report](https://arxiv.org/abs/2409.12186) (pass@1 as published by Qwen) and the [DeepSeek-R1-Distill-Qwen-32B model card](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57.2 under a different evaluation protocol, so the starred v
+- IDE Integration: Cline and Aider with a Local Model
+- **Both model families work with Cline and Aider through Ollama or an OpenAI-compatible endpoint.** Qwen3.8-27B runs locally through Ollama; DeepSeek V4 is normally reached through DeepSeek’s hosted API or an Ollama cloud tag. Continue.dev is discontinued (final release 2.0.0, June 2026). Cline has b
+- For Aider: set OLLAMA_API_BASE to http://127.0.0.1:11434 and start it with aider --model ollama_chat/qwen3.8:27b
+- Aider then sends your code to the local Ollama instance; give Ollama a larger context window than its default.
+- [Continue.dev vs Cline vs Aider comparison (Continue.dev is discontinued)](/power-local-llm/continue-dev-vs-cline-vs-aider-local)
+- No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1, Qwen3.8 and, since 4 December 2026, Qwen4 (Qwen4-35B-A3
+- Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B. Ollama lists it at 37 GB, more than one 24 GB
+- No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1, Qwen3.8 and, since 4 December 2026, Qwen4 (Qwen4-35B-A3
+- Qwen3.6-35B-A3B: 23 GB in Ollama (Q4_K_M)
+- Desarrolladores que eligen un LLM de coding local, usando Cline o Aider con un backend de modelo local para revisión de código y refactoring.
+- Contexto: DeepSeek publicó V4 como vista previa el 2026-04-24 y después lanzó V4-Flash-0731, V4-Pro-0813, V4.1-Flash y una actualización menor, V4.1-Flash-1017; Qwen publicó Qwen3.6 en abril de 2026 y Qwen3.8 en agosto de 2026. Después DeepSeek publicó V4.1-Flash-1214, que su API sirve con el nombre
+- Ollama 23 GB (Q4_K_M); justo en 24 GB
+- Queda cerca de 1 GB: muy justo
+- Qwen2.5-Coder 32B-Instruct
+- Qwen2.5-Coder 7B-Instruct
+- DeepSeek-Coder-V2-Instruct
+- DeepSeek-Coder-V2-Lite-Instruct
+- DeepSeek-R1-Distill-Qwen-32B
+- Ficha del modelo DeepSeek
+- Fuentes: el [informe técnico de Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 según lo publicado por Qwen) y la [ficha de DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57.2 con otro protocolo de evaluación, por lo que el valo
+- Integración en el IDE: Cline y Aider con un modelo local
+- **Ambas familias de modelos funcionan con Cline y Aider mediante Ollama o un endpoint compatible con OpenAI.** Qwen3.8-27B se ejecuta en local con Ollama; a DeepSeek V4 normalmente se accede mediante la API alojada de DeepSeek o una etiqueta cloud de Ollama. Continue.dev está descontinuado (última v
+- Para Aider: define OLLAMA_API_BASE como http://127.0.0.1:11434 e inícialo con aider --model ollama_chat/qwen3.8:27b
+- Así Aider envía tu código a la instancia local de Ollama; amplía la ventana de contexto de Ollama respecto al valor por defecto.
+- [Comparativa Continue.dev vs Cline vs Aider (Continue.dev está descontinuado)](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local)
+- No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1, Qwen3.8 y, desde el 4 de diciembre de 2
+- Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B. Ollama lo lista con 37 GB, más de 
+- No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1, Qwen3.8 y, desde el 4 de diciembre de 2
+- Qwen3.6-35B-A3B: 23 GB en Ollama (Q4_K_M)
+- Cline 또는 Aider를 로컬 모델 백엔드와 함께 사용해 코드 리뷰와 리팩터링을 하는 개발자 중 로컬 코딩 LLM을 선택하는 분.
+- 배경: DeepSeek은 2026-04-24에 V4를 프리뷰로 공개한 뒤 V4-Flash-0731, V4-Pro-0813, V4.1-Flash, 그리고 소규모 업데이트인 V4.1-Flash-1017을 내놓았습니다. Qwen은 2026년 4월에 Qwen3.6을, 2026년 8월에 Qwen3.8을 공개했습니다. 이후 DeepSeek은 V4.1-Flash-1214를 출시했으며, API에서는 deepseek-flash라는 이름으로 제공됩니다. 이 페이지의 표에는 해당 결과가 없습니다. DeepSeek-V4-Pro(Preview)는 1.6T
+- Ollama 23 GB(Q4_K_M), 24 GB에서 빠듯함
+- Qwen2.5-Coder 32B-Instruct
+- Qwen2.5-Coder 7B-Instruct
+- DeepSeek-Coder-V2-Instruct
+- DeepSeek-Coder-V2-Lite-Instruct
+- DeepSeek-R1-Distill-Qwen-32B
+- 출처: [Qwen2.5-Coder 기술 보고서](https://arxiv.org/abs/2409.12186)(Qwen이 공개한 pass@1)와 [DeepSeek-R1-Distill-Qwen-32B 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)(다른 평가 프로토콜의 LiveCodeBench 57.2이므로 별표 값은 다른 행과 비교할 수 없음). PromptQuorum은 이 벤치마크를 실행하지 않았습니다. Qwen 보고서에는 DeepSeek-V3 수치가 
+- IDE 통합: 로컬 모델과 함께 쓰는 Cline과 Aider
+- **두 모델 계열 모두 Ollama 또는 OpenAI 호환 엔드포인트를 통해 Cline, Aider와 함께 사용할 수 있습니다.** Qwen3.8-27B는 Ollama로 로컬에서 실행하며, DeepSeek V4는 보통 DeepSeek 호스팅 API 또는 Ollama 클라우드 태그로 이용합니다. Continue.dev는 개발이 중단되었습니다(마지막 버전 2.0.0, 2026년 6월). Cline은 Replit에 인수되었으며 Apache-2.0 코드는 계속 제공됩니다. Cursor는 Grok Build로 이름이 바뀌었으니, 로컬 모델을
+- Aider의 경우: OLLAMA_API_BASE를 http://127.0.0.1:11434로 설정하고 aider --model ollama_chat/qwen3.8:27b로 실행합니다
+- 이렇게 하면 Aider가 코드를 로컬 Ollama 인스턴스로 보냅니다. Ollama의 컨텍스트 창은 기본값보다 크게 설정하세요.
+- [Continue.dev vs Cline vs Aider 비교 (Continue.dev는 개발 중단)](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local)
+- 아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1, Qwen3.8, 그리고 2026년 12월 4일부터 Qwen4(Qwen4-35B-A3B)입니다. 이 비교는 Qwen4 이전에 작성되었으므로 35B-A3B MoE 크기에는 여전히 Qwen3.6-35B-A3B를 표시합니다.
+- 네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다. Ollama에는 37 GB로 올라 있어 24 GB 그래픽카드 한 장에는 들어가지 않습니다.
+- 아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1, Qwen3.8, 그리고 2026년 12월 4일부터 Qwen4(Qwen4-35B-A3B)입니다. 이 비교는 Qwen4 이전에 작성되었으므로 35B-A3B MoE 크기에는 여전히 Qwen3.6-35B-A3B를 표시합니다.
+- Qwen3.6-35B-A3B: Ollama 23 GB(Q4_K_M)
+- Entwickler, die ein lokales Coding-LLM für Cline oder Aider suchen.
+- **Qwen3.8-27B ist das einzige der hier geprüften aktuellen Modelle in Verbrauchergröße; jeder DeepSeek-V4-Build ist Server-Klasse.** Qwen3.8-27B: 27B dicht (28B mit Vision), Apache-2.0, 55,6 GB BF16 auf Hugging Face, 18 GB in Ollama (Q4_K_M, 256K Kontextfenster). Qwen3.6-35B-A3B (35B MoE, 3B aktiv, 
+- Vorgängergeneration: Qwen2.5-Coder vs DeepSeek-Coder-V2 (Historie)
+- Frühere Fassungen dieser Seite verglichen Qwen2.5-Coder 32B mit DeepSeek-Coder-V2, DeepSeek-V3 und DeepSeek-R1-Distill-Qwen-32B. Diese Modelle sind die Vorgängergeneration; die Werte stehen hier nur als Historie. HumanEval misst die Erzeugung einzelner Python-Funktionen und ist ein deutlich leichter
+- Qwen2.5-Coder 32B-Instruct
+- Technischer Bericht von Qwen
+- Qwen2.5-Coder 7B-Instruct
+- Technischer Bericht von Qwen
+- DeepSeek-Coder-V2-Instruct
+- Technischer Bericht von Qwen
+- DeepSeek-Coder-V2-Lite-Instruct
+- Technischer Bericht von Qwen
+- DeepSeek-R1-Distill-Qwen-32B
+- Quellen: der [technische Bericht zu Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 laut Veröffentlichung von Qwen) und die [Model Card von DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57,2 nach anderem Evaluationsprotokoll, d
+- [Continue.dev vs. Cline vs. Aider Vergleich (Continue.dev ist eingestellt)](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local)
+- Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Absch
+- Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet. Ollama führt es mit
+- Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Absch
+- Qwen3.8 oder DeepSeek V4 mit Cline oder Aider einrichten
+- Für Aider: OLLAMA_API_BASE auf http://127.0.0.1:11434 setzen und mit aider --model ollama_chat/qwen3.8:27b starten
+- Développeurs choisissant un LLM de coding local pour Cline ou Aider.
+- **Qwen3.8-27B est le seul des modèles actuels vérifiés ici de taille grand public ; tous les builds DeepSeek V4 sont de classe serveur.** Qwen3.8-27B : 27B dense (28B avec vision), Apache-2.0, 55.6 GB en BF16 sur Hugging Face, 18 GB dans Ollama (Q4_K_M, fenêtre de contexte de 256K). Qwen3.6-35B-A3B 
+- Génération précédente : Qwen2.5-Coder vs DeepSeek-Coder-V2 (historique)
+- Les versions antérieures de cette page comparaient Qwen2.5-Coder 32B à DeepSeek-Coder-V2, DeepSeek-V3 et DeepSeek-R1-Distill-Qwen-32B. Ces modèles forment la génération précédente ; les chiffres ne sont conservés ici qu’à titre historique. HumanEval mesure la génération de fonctions Python isolées e
+- Qwen2.5-Coder 32B-Instruct
+- Qwen2.5-Coder 7B-Instruct
+- DeepSeek-Coder-V2-Instruct
+- DeepSeek-Coder-V2-Lite-Instruct
+- DeepSeek-R1-Distill-Qwen-32B
+- Sources : le [rapport technique Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 tel que publié par Qwen) et la [fiche du modèle DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57,2 selon un autre protocole d’évaluation : la valeu
+- [Comparatif Continue.dev vs Cline vs Aider  (Continue.dev est abandonné)](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local)
+- Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-r
+- Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B. Ollama l’affiche à 37 GB, plus que ne peut cont
+- Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-r
+- Configurer Qwen3.8 ou DeepSeek V4 avec Cline ou Aider
+- Pour Aider : définir OLLAMA_API_BASE sur http://127.0.0.1:11434 et le lancer avec aider --model ollama_chat/qwen3.8:27b
+- ClineやAiderでローカルLLMを使用する開発者。
+- **確認した範囲では、一般消費者向けサイズの現行モデルはQwen3.8-27Bのみで、DeepSeek V4はどのビルドもサーバー級です。** Qwen3.8-27B：27B dense（ビジョン込みで28B）、Apache-2.0、Hugging FaceでBF16 55.6GB、Ollamaで18GB（Q4_K_M、コンテキストウィンドウ256K）。Qwen3.6-35B-A3B（35B MoE、アクティブ3B、Apache-2.0）：BF16 71.9GB、OllamaでQ4_K_M 23GBで、24GBカードでは余裕がほとんどありません。DeepSeek：V4-Flash（Previe
+- 前世代：Qwen2.5-Coder vs DeepSeek-Coder-V2（履歴）
+- このページの以前の版では、Qwen2.5-Coder 32BをDeepSeek-Coder-V2、DeepSeek-V3、DeepSeek-R1-Distill-Qwen-32Bと比較していました。これらは前世代のモデルで、数値は履歴としてのみ掲載しています。HumanEvalは単一のPython関数の生成を測るもので、上の表のベンチマークよりずっと易しいため、両者の数値を比較してはいけません。
+- Qwen2.5-Coder 32B-Instruct
+- Qwen2.5-Coder 7B-Instruct
+- DeepSeek-Coder-V2-Instruct
+- DeepSeek-Coder-V2-Lite-Instruct
+- DeepSeek-R1-Distill-Qwen-32B
+- 出典：[Qwen2.5-Coder技術レポート](https://arxiv.org/abs/2409.12186)（Qwen公表のpass@1）と、[DeepSeek-R1-Distill-Qwen-32Bのモデルカード](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)（LiveCodeBench 57.2。評価手順が異なるため、アスタリスク付きの値は他の行と比較できません）。PromptQuorumはこれらのベンチマークを実行していません。QwenのレポートにはDeepSeek-V3の数値はありません。
+- [Continue.dev vs Cline vs Aider 比較（Continue.devは開発終了）](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local)
+- いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1、Qwen3.8、そして2026年12月4日からのQwen4（Qwen4-35B-A3B）です。この比較はQwen4の公開前に書かれたため、
+- はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。Ollamaでは37GBと掲載されており、24GBカード1枚には収まりません。
+- いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1、Qwen3.8、そして2026年12月4日からのQwen4（Qwen4-35B-A3B）です。この比較はQwen4の公開前に書かれたため、
+- ClineまたはAiderでQwen3.8やDeepSeek V4を設定する
+- Aiderの場合：OLLAMA_API_BASEをhttp://127.0.0.1:11434に設定し、aider --model ollama_chat/qwen3.8:27bで起動する
+- 使用Cline或Aider、寻找最佳本地编程LLM的开发者。
+- **Qwen3.8-27B是本次核查范围内唯一的消费级大小现行模型；DeepSeek V4的所有构建都属于服务器级。** Qwen3.8-27B：27B稠密（含视觉模块为28B），Apache-2.0，Hugging Face上BF16为55.6GB，Ollama上为18GB（Q4_K_M，上下文窗口256K）。Qwen3.6-35B-A3B（35B MoE，激活3B，Apache-2.0）：BF16为71.9GB，Ollama Q4_K_M为23GB，在24GB显卡上余量很小。DeepSeek：V4-Flash（Preview）为284B MoE、激活13B，159.6GB；V4-Flash
+- 上一代：Qwen2.5-Coder vs DeepSeek-Coder-V2（历史数据）
+- 本页早期版本曾将Qwen2.5-Coder 32B与DeepSeek-Coder-V2、DeepSeek-V3和DeepSeek-R1-Distill-Qwen-32B进行对比。这些模型属于上一代，相关数据仅作历史保留。HumanEval衡量单个Python函数的生成，比上表中的基准测试容易得多，因此这些数字不能与上表比较。
+- Qwen2.5-Coder 32B-Instruct
+- Qwen2.5-Coder 7B-Instruct
+- DeepSeek-Coder-V2-Instruct
+- DeepSeek-Coder-V2-Lite-Instruct
+- DeepSeek-R1-Distill-Qwen-32B
+- 来源：[Qwen2.5-Coder技术报告](https://arxiv.org/abs/2409.12186)（Qwen公布的pass@1）以及[DeepSeek-R1-Distill-Qwen-32B模型卡](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)（LiveCodeBench 57.2，评测协议不同，因此带星号的数值不能与其他行直接比较）。PromptQuorum未运行这些基准测试。Qwen的报告没有给出DeepSeek-V3的数值。
+- [Continue.dev vs Cline vs Aider比较（Continue.dev已停止开发）](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local)
+- 不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1、Qwen3.8，以及自2026年12月4日起的Qwen4（Qwen4-35B-A3B）。本次对比写于Qwen4发布之前，因此35B-A3B（MoE）规格仍展示Qwen3.6-35
+- 有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。Ollama列出的大小为37GB，超出单张24GB显卡的容量。
+- 不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1、Qwen3.8，以及自2026年12月4日起的Qwen4（Qwen4-35B-A3B）。本次对比写于Qwen4发布之前，因此35B-A3B（MoE）规格仍展示Qwen3.6-35
+- 在Cline或Aider中配置Qwen3.8或DeepSeek V4
+- 使用Aider时：将OLLAMA_API_BASE设为http://127.0.0.1:11434，并用aider --model ollama_chat/qwen3.8:27b启动
+- Desenvolvedores escolhendo um LLM de codificação local, usando Cline ou Aider com um backend de modelo local para revisão de código e refatoração.
+- Contexto: a DeepSeek publicou o V4 como prévia em 2026-04-24 e depois lançou V4-Flash-0731, V4-Pro-0813, V4.1-Flash e uma atualização menor, V4.1-Flash-1017; a Qwen publicou o Qwen3.6 em abril de 2026 e o Qwen3.8 em agosto de 2026. Depois a DeepSeek lançou o V4.1-Flash-1214, que a API dela oferece c
+- Ollama 23 GB (Q4_K_M); no limite em 24 GB
+- Sobra cerca de 1 GB: apertado
+- Qwen2.5-Coder 32B-Instruct
+- Relatório técnico da Qwen
+- Qwen2.5-Coder 7B-Instruct
+- Relatório técnico da Qwen
+- DeepSeek-Coder-V2-Instruct
+- Relatório técnico da Qwen
+- DeepSeek-Coder-V2-Lite-Instruct
+- Relatório técnico da Qwen
+- DeepSeek-R1-Distill-Qwen-32B
+- Fontes: o [relatório técnico do Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 conforme publicado pela Qwen) e o [model card do DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57.2 com outro protocolo de avaliação, então o valor
+- Integração com IDE: Cline e Aider com um modelo local
+- **As duas famílias de modelos funcionam com Cline e Aider pelo Ollama ou por um endpoint compatível com OpenAI.** O Qwen3.8-27B roda localmente pelo Ollama; o DeepSeek V4 normalmente é acessado pela API hospedada da DeepSeek ou por uma tag cloud do Ollama. O Continue.dev foi descontinuado (última ve
+- Para o Aider: defina OLLAMA_API_BASE como http://127.0.0.1:11434 e inicie com aider --model ollama_chat/qwen3.8:27b
+- Assim o Aider envia seu código para a instância local do Ollama; use uma janela de contexto maior que a padrão do Ollama.
+- [Comparação Continue.dev vs Cline vs Aider (o Continue.dev foi descontinuado)](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local)
+- Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1, Qwen3.8 e, desde 4 de dezembro de 2026, Qwen4 (Qwe
+- Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B. O Ollama o lista com 37 GB, mais do q
+- Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1, Qwen3.8 e, desde 4 de dezembro de 2026, Qwen4 (Qwe
+- Qwen3.6-35B-A3B: 23 GB no Ollama (Q4_K_M)
+- المطورون الذين يختارون نموذجاً لغوياً محلياً للبرمجة باستخدام Cline أو Aider مع خلفية نموذج محلي لمراجعة الكود وإعادة الهيكلة.
+- السياق: نشرت DeepSeek الإصدار V4 كمعاينة في 2026-04-24، ثم أصدرت V4-Flash-0731 وV4-Pro-0813 وV4.1-Flash وتحديثاً طفيفاً هو V4.1-Flash-1017؛ ونشرت Qwen الإصدار Qwen3.6 في أبريل 2026 والإصدار Qwen3.8 في أغسطس 2026. وأصدرت DeepSeek بعد ذلك V4.1-Flash-1214 الذي تقدمه واجهتها البرمجية باسم deepseek-flash
+- Ollama 23 GB (Q4_K_M)؛ هامش ضيق في 24 GB
+- Qwen2.5-Coder 32B-Instruct
+- Qwen2.5-Coder 7B-Instruct
+- DeepSeek-Coder-V2-Instruct
+- DeepSeek-Coder-V2-Lite-Instruct
+- DeepSeek-R1-Distill-Qwen-32B
+- المصادر: [التقرير التقني لـ Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 كما نشرته Qwen) و[بطاقة نموذج DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (قيمة LiveCodeBench 57.2 ببروتوكول تقييم مختلف، فالقيمة ذات النجمة لا تقارن بالصفوف الأخرى
+- التكامل مع بيئة التطوير: Cline وAider مع نموذج محلي
+- **تعمل العائلتان مع Cline وAider عبر Ollama أو عبر واجهة متوافقة مع OpenAI.** يعمل Qwen3.8-27B محلياً عبر Ollama؛ أما DeepSeek V4 فيُستخدم عادةً عبر واجهة DeepSeek المستضافة أو عبر وسم سحابي في Ollama. توقف تطوير Continue.dev (الإصدار الأخير 2.0.0 في يونيو 2026). استحوذت Replit على Cline، وما زالت ش
+- بالنسبة إلى Aider: اضبط OLLAMA_API_BASE على http://127.0.0.1:11434 وشغّله بالأمر aider --model ollama_chat/qwen3.8:27b
+- بهذا يرسل Aider شيفرتك إلى نسخة Ollama المحلية؛ استخدم نافذة سياق أكبر من القيمة الافتراضية في Ollama.
+- [مقارنة Continue.dev مقابل Cline مقابل Aider (توقف تطوير Continue.dev)](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local)
+- لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8 ومنذ 4 ديسمبر 2026 أيضًا Qwen4 (Qwen4-35B-A3B). كُتبت هذه المقارنة قبل Qwen4، لذل
+- نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B. ويدرجه Ollama بحجم 37 GB، أي أكثر مما تتسع له بطاقة واحدة بسعة 24 GB.
+- لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8 ومنذ 4 ديسمبر 2026 أيضًا Qwen4 (Qwen4-35B-A3B). كُتبت هذه المقارنة قبل Qwen4، لذل
+- Qwen3.6-35B-A3B: ‏23 GB في Ollama (Q4_K_M)

@@ -61,7 +61,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             rank: 1,
             title: 'Minisforum UM890 Pro — Best Overall',
-            content: 'The Minisforum UM890 Pro runs the AMD Ryzen 9 8945HS (8-core, up to 5.2 GHz) and supports up to 96 GB DDR5-5600 dual-channel RAM — enough memory to load Llama 3.3 70B at Q4 (43 GB), but slowly: the 89.6 GB/s of memory bandwidth caps it at about 2 tok/s. For a 7B Q4 model the same ceiling is roughly 20 tok/s. These are theoretical limits, not measurements; expect less. The Radeon 780M iGPU is not on [Ollama\'s official ROCm GPU list](https://docs.ollama.com/gpu) (checked November 28, 2026); Ollama also has a Vulkan backend, but we have no verified speed for this chip. Estimated idle power: ~15 W; under load: ~35–45 W. Price: ~$500 (32 GB/1 TB) to $600 (64 GB).',
+            content: 'The Minisforum UM890 Pro runs the AMD Ryzen 9 8945HS (8-core, up to 5.2 GHz) and supports up to 96 GB DDR5-5600 dual-channel RAM — enough memory to load Llama 3.3 70B at Q4 (43 GB), but slowly: the 89.6 GB/s of memory bandwidth caps it at about 2 tok/s. For a 7B Q4 model the same ceiling is roughly 20 tok/s. These are theoretical limits, not measurements; expect less. The Radeon 780M iGPU is not on [Ollama\'s official ROCm GPU list](https://docs.ollama.com/gpu) (checked November 28, 2026); Ollama also has a Vulkan backend, but we have no verified speed for this chip. Estimated idle power: ~15 W; under load: ~25–45 W. Price: ~$500 (32 GB/1 TB) to $600 (64 GB).',
             affiliateLinks: [
               { label: 'Minisforum UM890 Pro on Amazon', url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro' },
               { label: 'Minisforum UM890 Pro on Minisforum.com', url: 'https://www.minisforum.com/products/minisforum-um890-pro' },
@@ -220,7 +220,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             rank: 1,
             title: 'Minisforum UM890 Pro — Bestes Gesamtpaket',
-            content: 'Der Minisforum UM890 Pro läuft mit dem AMD Ryzen 9 8945HS (8 Kerne, bis 5,2 GHz) und unterstützt bis zu 96 GB DDR5-5600 Dual-Channel-RAM — genug Speicher, um Llama 3.3 70B bei Q4 (43 GB) zu laden, allerdings langsam: Die Bandbreite von 89,6 GB/s begrenzt es auf etwa 2 Tok/s. Für ein 7B-Q4-Modell liegt dieselbe Obergrenze bei rund 20 Tok/s. Das sind theoretische Grenzen, keine Messungen; real ist es weniger. Die Radeon 780M iGPU steht nicht auf der [offiziellen ROCm-GPU-Liste von Ollama](https://docs.ollama.com/gpu) (geprüft am 28. November 2026); Ollama hat auch ein Vulkan-Backend, für diesen Chip liegt uns aber keine verifizierte Geschwindigkeit vor. Geschätzt: ~15 W im Leerlauf, ~35–45 W unter Last. Preis: ~470 € (32 GB/1 TB) bis 570 € (64 GB).',
+            content: 'Der Minisforum UM890 Pro läuft mit dem AMD Ryzen 9 8945HS (8 Kerne, bis 5,2 GHz) und unterstützt bis zu 96 GB DDR5-5600 Dual-Channel-RAM — genug Speicher, um Llama 3.3 70B bei Q4 (43 GB) zu laden, allerdings langsam: Die Bandbreite von 89,6 GB/s begrenzt es auf etwa 2 Tok/s. Für ein 7B-Q4-Modell liegt dieselbe Obergrenze bei rund 20 Tok/s. Das sind theoretische Grenzen, keine Messungen; real ist es weniger. Die Radeon 780M iGPU steht nicht auf der [offiziellen ROCm-GPU-Liste von Ollama](https://docs.ollama.com/gpu) (geprüft am 28. November 2026); Ollama hat auch ein Vulkan-Backend, für diesen Chip liegt uns aber keine verifizierte Geschwindigkeit vor. Geschätzt: ~15 W im Leerlauf, ~25–45 W unter Last. Preis: ~470 € (32 GB/1 TB) bis 570 € (64 GB).',
             affiliateLinks: [
               { label: 'Minisforum UM890 Pro bei Amazon.de', url: 'https://www.amazon.de/s?k=Minisforum+UM890+Pro' },
             ],
@@ -351,7 +351,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             rank: 1,
             title: 'Minisforum UM890 Pro — Meilleur choix global',
-            content: 'Le Minisforum UM890 Pro utilise l\'AMD Ryzen 9 8945HS (8 cœurs, jusqu\'à 5,2 GHz) et prend en charge jusqu\'à 96 Go de DDR5-5600 double canal — assez de mémoire pour charger Llama 3.3 70B en Q4 (43 Go), mais lentement : les 89,6 Go/s de bande passante le limitent à environ 2 tok/s. Pour un modèle 7B Q4, le même plafond est d\'environ 20 tok/s. Ce sont des limites théoriques, pas des mesures ; le réel est inférieur. L\'iGPU Radeon 780M ne figure pas sur la [liste officielle des GPU ROCm d\'Ollama](https://docs.ollama.com/gpu) (vérifié le 28 novembre 2026) ; Ollama dispose aussi d\'un backend Vulkan, mais nous n\'avons aucune vitesse vérifiée pour cette puce. Consommation estimée : ~15 W au repos, ~35–45 W en charge. Prix : ~470 € (32 Go/1 To) à 570 € (64 Go).',
+            content: 'Le Minisforum UM890 Pro utilise l\'AMD Ryzen 9 8945HS (8 cœurs, jusqu\'à 5,2 GHz) et prend en charge jusqu\'à 96 Go de DDR5-5600 double canal — assez de mémoire pour charger Llama 3.3 70B en Q4 (43 Go), mais lentement : les 89,6 Go/s de bande passante le limitent à environ 2 tok/s. Pour un modèle 7B Q4, le même plafond est d\'environ 20 tok/s. Ce sont des limites théoriques, pas des mesures ; le réel est inférieur. L\'iGPU Radeon 780M ne figure pas sur la [liste officielle des GPU ROCm d\'Ollama](https://docs.ollama.com/gpu) (vérifié le 28 novembre 2026) ; Ollama dispose aussi d\'un backend Vulkan, mais nous n\'avons aucune vitesse vérifiée pour cette puce. Consommation estimée : ~15 W au repos, ~25–45 W en charge. Prix : ~470 € (32 Go/1 To) à 570 € (64 Go).',
             affiliateLinks: [
               { label: 'Minisforum UM890 Pro sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Minisforum+UM890+Pro' },
             ],
@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             rank: 1,
             title: 'Minisforum UM890 Pro — 総合1位',
-            content: 'Minisforum UM890 ProはAMD Ryzen 9 8945HS（8コア、最大5.2GHz）を搭載し、最大96GBのDDR5-5600デュアルチャンネルRAMに対応します。Llama 3.3 70B Q4（43GB）を読み込める容量ですが低速で、89.6GB/sのメモリ帯域では約2トークン/秒が上限です。7B Q4では同じ上限が約20トークン/秒です。いずれも理論上の限界で実測ではなく、実際はこれより低くなります。内蔵GPUのRadeon 780Mは[Ollama公式のROCm対応GPU一覧](https://docs.ollama.com/gpu)にありません（2026年11月28日確認）。OllamaにはVulkanバックエンドもありますが、このチップの確認済み速度はありません。推定消費電力はアイドル約15W、負荷時約35〜45Wです。価格：約5万4000円（32GB/1TB）〜6万4000円（64GB）。',
+            content: 'Minisforum UM890 ProはAMD Ryzen 9 8945HS（8コア、最大5.2GHz）を搭載し、最大96GBのDDR5-5600デュアルチャンネルRAMに対応します。Llama 3.3 70B Q4（43GB）を読み込める容量ですが低速で、89.6GB/sのメモリ帯域では約2トークン/秒が上限です。7B Q4では同じ上限が約20トークン/秒です。いずれも理論上の限界で実測ではなく、実際はこれより低くなります。内蔵GPUのRadeon 780Mは[Ollama公式のROCm対応GPU一覧](https://docs.ollama.com/gpu)にありません（2026年11月28日確認）。OllamaにはVulkanバックエンドもありますが、このチップの確認済み速度はありません。推定消費電力はアイドル約15W、負荷時約25〜45Wです。価格：約5万4000円（32GB/1TB）〜6万4000円（64GB）。',
             affiliateLinks: [
               { label: 'Minisforum UM890 Pro をAmazonで確認', url: 'https://www.amazon.co.jp/s?k=Minisforum+UM890+Pro' },
             ],
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             rank: 1,
             title: '铭凡UM890 Pro — 综合最佳',
-            content: '铭凡UM890 Pro搭载AMD Ryzen 9 8945HS（8核、最高5.2GHz），支持最高96GB DDR5-5600双通道内存，容量足以加载Q4量化的Llama 3.3 70B（43GB），但速度很慢：89.6GB/s的内存带宽把上限限制在约2 tok/s。对7B Q4模型，同样的上限约为20 tok/s。这些是理论上限而非实测值，实际更低。Radeon 780M核显不在[Ollama官方ROCm支持GPU列表](https://docs.ollama.com/gpu)中（2026年11月28日核对）；Ollama另有Vulkan后端，但我们没有该芯片经过核实的速度数据。估计待机功耗约15W，负载约35–45W。价格：约3500元（32GB/1TB）至4200元（64GB）。',
+            content: '铭凡UM890 Pro搭载AMD Ryzen 9 8945HS（8核、最高5.2GHz），支持最高96GB DDR5-5600双通道内存，容量足以加载Q4量化的Llama 3.3 70B（43GB），但速度很慢：89.6GB/s的内存带宽把上限限制在约2 tok/s。对7B Q4模型，同样的上限约为20 tok/s。这些是理论上限而非实测值，实际更低。Radeon 780M核显不在[Ollama官方ROCm支持GPU列表](https://docs.ollama.com/gpu)中（2026年11月28日核对）；Ollama另有Vulkan后端，但我们没有该芯片经过核实的速度数据。估计待机功耗约15W，负载约25–45W。价格：约3500元（32GB/1TB）至4200元（64GB）。',
             affiliateLinks: [
               { label: '在京东查看铭凡UM890 Pro', url: 'https://search.jd.com/Search?keyword=Minisforum+UM890+Pro' },
               { label: '在铭凡官网查看UM890 Pro', url: 'https://minisforum.com.cn' },
@@ -1144,7 +1144,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             rank: 1,
             title: 'Minisforum UM890 Pro — 종합 최고',
-            content: 'Minisforum UM890 Pro는 AMD Ryzen 9 8945HS(8코어, 최대 5.2 GHz)를 탑재하고 최대 96 GB DDR5-5600 듀얼 채널 메모리를 지원합니다. Llama 3.3 70B Q4(43 GB)를 적재할 용량은 되지만 느립니다. 89.6 GB/s의 메모리 대역폭 때문에 약 2 tok/s가 한계입니다. 7B Q4 모델에서는 같은 한계가 약 20 tok/s입니다. 이는 실측이 아닌 이론적 한계이며 실제로는 더 낮습니다. Radeon 780M 내장 GPU는 [Ollama 공식 ROCm GPU 목록](https://docs.ollama.com/gpu)에 없습니다(2026년 11월 28일 확인). Ollama에는 Vulkan 백엔드도 있지만 이 칩의 검증된 속도는 없습니다. 추정 소비 전력은 대기 약 15 W, 부하 약 35–45 W입니다. 가격: 약 $500(32 GB/1 TB) ~ $620(64 GB).',
+            content: 'Minisforum UM890 Pro는 AMD Ryzen 9 8945HS(8코어, 최대 5.2 GHz)를 탑재하고 최대 96 GB DDR5-5600 듀얼 채널 메모리를 지원합니다. Llama 3.3 70B Q4(43 GB)를 적재할 용량은 되지만 느립니다. 89.6 GB/s의 메모리 대역폭 때문에 약 2 tok/s가 한계입니다. 7B Q4 모델에서는 같은 한계가 약 20 tok/s입니다. 이는 실측이 아닌 이론적 한계이며 실제로는 더 낮습니다. Radeon 780M 내장 GPU는 [Ollama 공식 ROCm GPU 목록](https://docs.ollama.com/gpu)에 없습니다(2026년 11월 28일 확인). Ollama에는 Vulkan 백엔드도 있지만 이 칩의 검증된 속도는 없습니다. 추정 소비 전력은 대기 약 15 W, 부하 약 25–45 W입니다. 가격: 약 $500(32 GB/1 TB) ~ $620(64 GB).',
             affiliateLinks: [
               { label: 'Amazon에서 Minisforum UM890 Pro 보기', url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro' },
               { label: 'Minisforum 공식 사이트에서 UM890 Pro 보기', url: 'https://www.minisforum.com' },

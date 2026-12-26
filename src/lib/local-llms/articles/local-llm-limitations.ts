@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "qualityGap": {
           "title": "Why Are Local LLMs Weaker Than Cloud Models on Complex Tasks?",
           "content": [
-            "**Quality on hard tasks is usually the biggest limit.** Flagship cloud models such as the OpenAI GPT-6 series and Anthropic Claude Opus 5.5 run on data-center hardware and are far larger than what fits on a desktop.",
+            "**Quality on hard tasks is usually the biggest limit.** Flagship cloud models such as the OpenAI GPT-6 series and Anthropic Claude Opus 5.6 run on data-center hardware and are far larger than what fits on a desktop.",
             "Model size matters within local models too. Meta's model card lists Llama 3.1 8B Instruct at 69.4 on MMLU, 72.6 on HumanEval and 51.9 on MATH. The 70B version scores 83.6, 80.5 and 68.0. These are developer-reported figures for a 2024 model family; newer open-weight models score differently.",
             "The gap depends on the task. Summaries, simple questions and translation often work well locally. Multi-step reasoning, advanced math and large coding jobs show the difference. General limits such as hallucinations apply to both, see [AI limitations: what LLMs can't do](/prompt-engineering/ai-limitations-what-llms-cant-do)."
           ],
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "qualityGap": {
           "title": "¿Por qué los LLM locales rinden peor en tareas complejas?",
           "content": [
-            "**La calidad en tareas difíciles suele ser el mayor límite.** Modelos como la serie GPT-6 de OpenAI y Claude Opus 5.5 de Anthropic funcionan en centros de datos y son mucho mayores que lo que cabe en un equipo de sobremesa.",
+            "**La calidad en tareas difíciles suele ser el mayor límite.** Modelos como la serie GPT-6 de OpenAI y Claude Opus 5.6 de Anthropic funcionan en centros de datos y son mucho mayores que lo que cabe en un equipo de sobremesa.",
             "El tamaño también pesa entre los modelos locales. La ficha de Meta da a Llama 3.1 8B Instruct 69,4 en MMLU, 72,6 en HumanEval y 51,9 en MATH. La versión 70B obtiene 83,6, 80,5 y 68,0. Son cifras del desarrollador para una familia de 2024; los modelos abiertos más nuevos difieren.",
             "La brecha depende de la tarea. Resúmenes, preguntas sencillas y traducción suelen ir bien en local. El razonamiento en varios pasos, las matemáticas avanzadas y los grandes trabajos de código muestran la diferencia. Las alucinaciones afectan a ambos, mira [Limitaciones de la IA: lo que los LLM no pueden hacer](/es/prompt-engineering/ai-limitations-what-llms-cant-do)."
           ],
@@ -1590,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "qualityGap": {
           "title": "لماذا تضعف النماذج المحلية في المهام المعقدة؟",
           "content": [
-            "**الجودة في المهام الصعبة هي غالبًا أكبر قيد.** تعمل نماذج مثل سلسلة GPT-6 من OpenAI وClaude Opus 5.5 من Anthropic في مراكز البيانات، وهي أكبر بكثير مما يتسع له حاسوب مكتبي.",
+            "**الجودة في المهام الصعبة هي غالبًا أكبر قيد.** تعمل نماذج مثل سلسلة GPT-6 من OpenAI وClaude Opus 5.6 من Anthropic في مراكز البيانات، وهي أكبر بكثير مما يتسع له حاسوب مكتبي.",
             "الحجم مهم بين النماذج المحلية أيضًا. تذكر بطاقة Meta أن Llama 3.1 8B Instruct يسجل 69.4 في MMLU و72.6 في HumanEval و51.9 في MATH، ونسخة 70B تسجل 83.6 و80.5 و68.0. هذه أرقام المطوّر لعائلة نماذج من 2024، والنماذج المفتوحة الأحدث تختلف.",
             "تعتمد الفجوة على المهمة. التلخيص والأسئلة البسيطة والترجمة تنجح محليًا في الغالب، بينما يظهر الفرق في الاستدلال متعدد الخطوات والرياضيات المتقدمة وأعمال البرمجة الكبيرة. والهلوسة تصيب الاثنين، راجع [حدود الذكاء الاصطناعي: ما لا تستطيع LLM فعله](/ar/prompt-engineering/ai-limitations-what-llms-cant-do)."
           ],
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "qualityGap": {
           "title": "Por que LLMs locais são mais fracos em tarefas complexas?",
           "content": [
-            "**A qualidade em tarefas difíceis costuma ser o maior limite.** Modelos como a série GPT-6 da OpenAI e o Claude Opus 5.5 da Anthropic rodam em data centers e são muito maiores do que cabe em um computador de mesa.",
+            "**A qualidade em tarefas difíceis costuma ser o maior limite.** Modelos como a série GPT-6 da OpenAI e o Claude Opus 5.6 da Anthropic rodam em data centers e são muito maiores do que cabe em um computador de mesa.",
             "O tamanho também pesa entre os modelos locais. A ficha da Meta dá ao Llama 3.1 8B Instruct 69,4 no MMLU, 72,6 no HumanEval e 51,9 no MATH. A versão 70B marca 83,6, 80,5 e 68,0. São números do desenvolvedor para uma família de 2024; modelos abertos mais novos diferem.",
             "A diferença depende da tarefa. Resumos, perguntas simples e tradução costumam ir bem localmente. Raciocínio em várias etapas, matemática avançada e grandes trabalhos de código mostram a distância. Alucinações afetam os dois, veja [Limitações da IA: o que os LLMs não conseguem fazer](/pt/prompt-engineering/ai-limitations-what-llms-cant-do)."
           ],
@@ -2951,7 +2951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "qualityGap": {
           "title": "Warum sind lokale LLMs bei komplexen Aufgaben schwächer als Cloud-Modelle?",
           "content": [
-            "**Die Qualität bei schweren Aufgaben ist meist die größte Grenze.** Flaggschiffe wie die GPT-6-Reihe von OpenAI und Claude Opus 5.5 von Anthropic laufen auf Rechenzentrums-Hardware und sind weit größer als alles, was auf einen Desktop passt.",
+            "**Die Qualität bei schweren Aufgaben ist meist die größte Grenze.** Flaggschiffe wie die GPT-6-Reihe von OpenAI und Claude Opus 5.6 von Anthropic laufen auf Rechenzentrums-Hardware und sind weit größer als alles, was auf einen Desktop passt.",
             "Auch unter lokalen Modellen zählt die Größe. Metas Modellkarte nennt für Llama 3.1 8B Instruct 69,4 bei MMLU, 72,6 bei HumanEval und 51,9 bei MATH. Die 70B-Version erreicht 83,6, 80,5 und 68,0. Das sind Herstellerangaben zu einer Modellfamilie von 2024; neuere offene Modelle schneiden anders ab.",
             "Der Abstand hängt von der Aufgabe ab. Zusammenfassungen, einfache Fragen und Übersetzungen gelingen lokal oft gut. Mehrstufiges Schließen, anspruchsvolle Mathematik und große Coding-Aufgaben zeigen den Unterschied. Allgemeine Grenzen wie Halluzinationen betreffen beide, siehe [Grenzen von KI: was LLMs nicht können](/de/prompt-engineering/ai-limitations-what-llms-cant-do)."
           ],
@@ -3640,7 +3640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "qualityGap": {
           "title": "Pourquoi les LLM locaux sont-ils plus faibles sur les tâches complexes ?",
           "content": [
-            "**La qualité sur les tâches difficiles est souvent la première limite.** Les modèles phares comme la série GPT-6 d'OpenAI et Claude Opus 5.5 d'Anthropic tournent en centre de données et sont bien plus grands que ce qui tient sur un ordinateur de bureau.",
+            "**La qualité sur les tâches difficiles est souvent la première limite.** Les modèles phares comme la série GPT-6 d'OpenAI et Claude Opus 5.6 d'Anthropic tournent en centre de données et sont bien plus grands que ce qui tient sur un ordinateur de bureau.",
             "La taille compte aussi parmi les modèles locaux. La fiche de Meta donne à Llama 3.1 8B Instruct 69,4 sur MMLU, 72,6 sur HumanEval et 51,9 sur MATH. La version 70B obtient 83,6, 80,5 et 68,0. Ce sont des chiffres de l'éditeur pour une famille de 2024 ; les modèles ouverts plus récents diffèrent.",
             "L'écart dépend de la tâche. Résumés, questions simples et traduction marchent souvent bien en local. Le raisonnement en plusieurs étapes, les maths avancées et les gros travaux de code montrent la différence. Les hallucinations touchent les deux, voir [Les limites de l'IA : ce que les LLM ne savent pas faire](/fr/prompt-engineering/ai-limitations-what-llms-cant-do)."
           ],
@@ -4329,7 +4329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "qualityGap": {
           "title": "ローカルLLMが複雑な作業に弱いのはなぜか",
           "content": [
-            "**難しい作業での品質が、多くの場合いちばんの限界です。** OpenAIのGPT-6シリーズやAnthropicのClaude Opus 5.5はデータセンターで動き、デスクトップに載るモデルよりはるかに大型です。",
+            "**難しい作業での品質が、多くの場合いちばんの限界です。** OpenAIのGPT-6シリーズやAnthropicのClaude Opus 5.6はデータセンターで動き、デスクトップに載るモデルよりはるかに大型です。",
             "ローカルモデル同士でも大きさが効きます。Metaのモデルカードでは、Llama 3.1 8B InstructはMMLU 69.4、HumanEval 72.6、MATH 51.9です。70B版は83.6、80.5、68.0です。これは2024年のモデル群に関する開発元の公表値で、新しいオープンモデルは異なります。",
             "差は作業によります。要約、簡単な質問、翻訳はローカルでも良好なことが多い一方、多段階の推論、高度な数学、大規模なコーディングでは差が出ます。ハルシネーションは両方に起こります。詳しくは[AIの限界：LLMにできないこと](/ja/prompt-engineering/ai-limitations-what-llms-cant-do)。"
           ],
@@ -5018,7 +5018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "qualityGap": {
           "title": "为什么本地LLM在复杂任务上更弱？",
           "content": [
-            "**难题上的质量通常是最大的限制。** OpenAI的GPT-6系列和Anthropic的Claude Opus 5.5运行在数据中心，规模远大于台式机能装下的模型。",
+            "**难题上的质量通常是最大的限制。** OpenAI的GPT-6系列和Anthropic的Claude Opus 5.6运行在数据中心，规模远大于台式机能装下的模型。",
             "本地模型之间，大小同样重要。Meta模型卡中，Llama 3.1 8B Instruct的MMLU为69.4、HumanEval为72.6、MATH为51.9；70B版本为83.6、80.5和68.0。这是开发方公布的2024年模型系列数据，更新的开源模型会有所不同。",
             "差距因任务而异。摘要、简单问答和翻译在本地往往表现不错；多步推理、高等数学和大型编程任务差距明显。幻觉问题两者都有，参见[AI的局限：LLM做不到什么](/zh/prompt-engineering/ai-limitations-what-llms-cant-do)。"
           ],
@@ -5699,7 +5699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "qualityGap": {
           "title": "로컬 LLM이 복잡한 작업에서 더 약한 이유는?",
           "content": [
-            "**어려운 작업의 품질이 대개 가장 큰 한계입니다.** OpenAI의 GPT-6 시리즈와 Anthropic의 Claude Opus 5.5는 데이터센터에서 실행되며, 데스크톱에 담을 수 있는 모델보다 훨씬 큽니다.",
+            "**어려운 작업의 품질이 대개 가장 큰 한계입니다.** OpenAI의 GPT-6 시리즈와 Anthropic의 Claude Opus 5.6는 데이터센터에서 실행되며, 데스크톱에 담을 수 있는 모델보다 훨씬 큽니다.",
             "로컬 모델 사이에서도 크기가 중요합니다. Meta 모델 카드에서 Llama 3.1 8B Instruct는 MMLU 69.4, HumanEval 72.6, MATH 51.9이며, 70B는 83.6, 80.5, 68.0입니다. 이는 2024년 모델군에 대한 개발사 발표 수치이며 최신 오픈 모델은 다릅니다.",
             "격차는 작업에 따라 다릅니다. 요약, 간단한 질문, 번역은 로컬에서도 잘 되는 경우가 많지만 다단계 추론, 고급 수학, 대규모 코딩에서는 차이가 납니다. 환각은 양쪽 모두에 발생합니다. [AI의 한계: LLM이 할 수 없는 것](/ko/prompt-engineering/ai-limitations-what-llms-cant-do)을 참고하십시오."
           ],

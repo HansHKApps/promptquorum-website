@@ -62,7 +62,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee and Z-Wave are mature low-power mesh radios, Thread is the modern IP-based mesh, and Matter is a standard that runs over them to unify devices.' },
+      { type: 'one-sentence', content: 'Zigbee and Z-Wave are mature low-power mesh radios, Thread is the modern IP-based mesh, and Matter is a standard that runs over Thread, Wi-Fi and Ethernet to unify devices; bridges can add Zigbee and Z-Wave devices.' },
       { type: 'plain-terms', content: 'Protocols are the languages smart home devices speak. Zigbee and Z-Wave are older, reliable wireless meshes. Thread is a newer mesh built on internet standards. Matter is not a radio at all — it is a shared standard that lets devices from different brands work together, and it can run without the cloud.' },
     ],
     sections: {
@@ -216,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Do I need Thread?', a: 'Only if you use Thread-based or Matter-over-Thread devices, which need a Thread border router. Many hubs and some speakers include one. Zigbee and Z-Wave devices do not use Thread and need their own coordinator instead.' },
           { q: 'Zigbee vs Z-Wave — which is better?', a: 'Zigbee offers a large, affordable device selection on the 2.4 GHz band; Z-Wave uses sub-GHz frequencies with less interference and good range. Choose Zigbee for device choice and Z-Wave for reliability in congested 2.4 GHz environments.' },
           { q: 'Are these protocols local or cloud?', a: 'Zigbee, Z-Wave, and Thread are local by default and work through a hub with no internet. Matter can run locally through a local controller, though some Matter devices may also offer cloud features.' },
-          { q: 'What are smart home protocols?', a: 'Smart home protocols are the communication standards devices use to talk to each other and to a hub. Zigbee, Z-Wave, and Thread are wireless radio protocols, while Matter is a standard layered on top that lets different brands work together. The protocol determines range, battery life, and whether a device works without the cloud.' },
+          { q: 'What are smart home protocols?', a: 'Smart home protocols are the communication standards devices use to talk to each other and to a hub. Zigbee, Z-Wave, and Thread are wireless radio protocols, while Matter is a standard that runs over Thread, Wi-Fi and Ethernet so that different brands work together. The protocol determines range, battery life, and whether a device works without the cloud.' },
           { q: 'What is the range of Matter?', a: 'Matter has no range of its own because it is not a radio. A Matter device reaches as far as the network it runs on: your Wi-Fi coverage, the Thread mesh, or a wired Ethernet connection. For long range, sub-GHz protocols such as Z-Wave are generally stronger.' },
           { q: 'Which hub supports the widest range of protocols?', a: 'A hub with Zigbee, Z-Wave, and Thread radios plus a local Matter controller covers the widest range. Open platforms like Home Assistant achieve this with USB radios, while many ecosystem hubs support only some protocols, so check the spec sheet before buying.' },
           { q: 'Is Zigbee, Z-Wave, or Thread better for smart home sensors?', a: 'None wins in every case. Zigbee offers a large choice of low-cost sensors, Z-Wave suits thick walls and longer distances, and Thread suits new Matter-over-Thread sensors. Start with the radio your hub already has.' },
@@ -316,7 +316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee وZ-Wave ترددات لاسلكية شبكية ناضجة منخفضة الطاقة، وThread الشبكة الشبكية الحديثة المبنية على IP، وMatter معيار يعمل عبرها لتوحيد الأجهزة.' },
+      { type: 'one-sentence', content: 'Zigbee وZ-Wave ترددات لاسلكية شبكية ناضجة منخفضة الطاقة، وThread الشبكة الشبكية الحديثة المبنية على IP، وMatter معيار يعمل عبر Thread وWi-Fi وEthernet لتوحيد الأجهزة؛ ويمكن للجسور إضافة أجهزة Zigbee وZ-Wave.' },
       { type: 'plain-terms', content: 'البروتوكولات هي اللغات التي تتحدثها أجهزة المنزل الذكي. Zigbee وZ-Wave شبكات لاسلكية قديمة وموثوقة. Thread شبكة شبكية أحدث مبنية على معايير الإنترنت. Matter ليس تردد لاسلكي على الإطلاق — بل معيار مشترك يجعل الأجهزة من علامات تجارية مختلفة تعمل معًا، ويمكنه العمل دون سحابة.' },
     ],
     sections: {
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل أحتاج إلى Thread؟', a: 'فقط إذا كنت تستخدم أجهزة مبنية على Thread أو Matter-over-Thread، التي تحتاج موجه حدودي Thread. كثير من المراكز وبعض السماعات تتضمنه. أجهزة Zigbee وZ-Wave لا تستخدم Thread وتحتاج منسقها الخاص.' },
           { q: 'Zigbee مقابل Z-Wave — أيهما أفضل؟', a: 'يوفر Zigbee تشكيلة كبيرة من الأجهزة الميسورة على نطاق 2.4 GHz؛ ويستخدم Z-Wave ترددات دون GHz بتداخل أقل ومدى جيد. اختر Zigbee لتنوع الأجهزة وZ-Wave للموثوقية في بيئات 2.4 GHz المزدحمة.' },
           { q: 'هل هذه البروتوكولات محلية أم سحابية؟', a: 'Zigbee وZ-Wave وThread محلية بشكل افتراضي وتعمل عبر مركز بلا إنترنت. Matter يمكنه العمل محليًا عبر متحكم محلي، وإن كانت بعض أجهزة Matter قد تقدم ميزات سحابية أيضًا.' },
-          { q: 'ما هي بروتوكولات المنزل الذكي؟', a: 'بروتوكولات المنزل الذكي هي معايير الاتصال التي تستخدمها الأجهزة للتخاطب فيما بينها ومع المحور. Zigbee وZ-Wave وThread بروتوكولات راديو لاسلكية، أما Matter فمعيار يعلوها ويتيح لعلامات تجارية مختلفة العمل معًا. ويحدد البروتوكول المدى وعمر البطارية وما إذا كان الجهاز يعمل دون السحابة.' },
+          { q: 'ما هي بروتوكولات المنزل الذكي؟', a: 'بروتوكولات المنزل الذكي هي معايير الاتصال التي تستخدمها الأجهزة للتخاطب فيما بينها ومع المحور. Zigbee وZ-Wave وThread بروتوكولات راديو لاسلكية، أما Matter فمعيار يعمل عبر Thread وWi-Fi وEthernet ويتيح لعلامات تجارية مختلفة العمل معًا. ويحدد البروتوكول المدى وعمر البطارية وما إذا كان الجهاز يعمل دون السحابة.' },
           { q: 'ما مدى Matter؟', a: 'لا مدى خاص بـ Matter لأنه ليس جهاز راديو. يصل جهاز Matter إلى حيث تصل الشبكة التي يعمل عليها: تغطية Wi-Fi لديك أو شبكة Thread المتداخلة أو اتصال Ethernet سلكي. وللمدى البعيد تكون بروتوكولات النطاق دون الجيجاهرتز مثل Z-Wave عادةً أقوى.' },
           { q: 'أي محور يدعم أوسع نطاق من البروتوكولات؟', a: 'المحور المزوّد بأجهزة راديو Zigbee وZ-Wave وThread مع متحكّم Matter محلي يغطي أوسع نطاق. تحقق المنصات المفتوحة مثل Home Assistant ذلك عبر راديوهات USB، بينما تدعم كثير من محاور المنظومات بعض البروتوكولات فقط، فراجع جدول المواصفات قبل الشراء.' },
           { q: 'أيهما أفضل لحساسات المنزل الذكي: Zigbee أم Z-Wave أم Thread؟', a: 'لا يتفوق أي منها في كل الحالات. يوفر Zigbee حساسات رخيصة كثيرة، ويناسب Z-Wave الجدران السميكة والمسافات الأطول، ويناسب Thread حساسات Matter-over-Thread الجديدة. ابدأ بالراديو الموجود في محورك.' },
@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee und Z-Wave sind ausgereifte stromsparende Mesh-Funks, Thread ist das moderne IP-basierte Mesh, und Matter ist ein Standard, der darüber läuft, um Geräte zu vereinheitlichen.' },
+      { type: 'one-sentence', content: 'Zigbee und Z-Wave sind ausgereifte stromsparende Mesh-Funks, Thread ist das moderne IP-basierte Mesh, und Matter ist ein Standard, der über Thread, WLAN und Ethernet läuft, um Geräte zu vereinheitlichen; Bridges können Zigbee- und Z-Wave-Geräte einbinden.' },
       { type: 'plain-terms', content: 'Protokolle sind die Sprachen, die Smart-Home-Geräte sprechen. Zigbee und Z-Wave sind ältere, zuverlässige drahtlose Meshes. Thread ist ein neueres Mesh auf Basis von Internet-Standards. Matter ist überhaupt kein Funk – es ist ein gemeinsamer Standard, der Geräte verschiedener Marken zusammenarbeiten lässt, und kann ohne Cloud laufen.' },
     ],
     sections: {
@@ -724,7 +724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Brauche ich Thread?', a: 'Nur wenn Sie Thread-basierte oder Matter-über-Thread-Geräte nutzen, die einen Thread-Border-Router benötigen. Viele Hubs und manche Lautsprecher enthalten einen. Zigbee- und Z-Wave-Geräte nutzen kein Thread und brauchen stattdessen ihren eigenen Koordinator.' },
           { q: 'Zigbee vs Z-Wave – was ist besser?', a: 'Zigbee bietet eine große, günstige Geräteauswahl im 2.4-GHz-Band; Z-Wave nutzt Sub-GHz-Frequenzen mit weniger Störungen und guter Reichweite. Wählen Sie Zigbee für die Geräteauswahl und Z-Wave für Zuverlässigkeit in überlasteten 2.4-GHz-Umgebungen.' },
           { q: 'Sind diese Protokolle lokal oder Cloud?', a: 'Zigbee, Z-Wave und Thread sind standardmäßig lokal und funktionieren über einen Hub ohne Internet. Matter kann über einen lokalen Controller lokal laufen, obwohl manche Matter-Geräte auch Cloud-Funktionen bieten können.' },
-          { q: 'Was sind Smart-Home-Protokolle?', a: 'Smart-Home-Protokolle sind die Kommunikationsstandards, mit denen Geräte untereinander und mit einem Hub sprechen. Zigbee, Z-Wave und Thread sind drahtlose Funkprotokolle, Matter ist ein darüberliegender Standard, der verschiedene Marken zusammenarbeiten lässt. Das Protokoll bestimmt Reichweite, Akkulaufzeit und ob ein Gerät ohne Cloud funktioniert.' },
+          { q: 'Was sind Smart-Home-Protokolle?', a: 'Smart-Home-Protokolle sind die Kommunikationsstandards, mit denen Geräte untereinander und mit einem Hub sprechen. Zigbee, Z-Wave und Thread sind drahtlose Funkprotokolle, Matter ist ein Standard, der über Thread, WLAN und Ethernet läuft und verschiedene Marken zusammenarbeiten lässt. Das Protokoll bestimmt Reichweite, Akkulaufzeit und ob ein Gerät ohne Cloud funktioniert.' },
           { q: 'Welche Reichweite hat Matter?', a: 'Matter hat keine eigene Reichweite, weil es kein Funk ist. Ein Matter-Gerät reicht so weit wie das Netzwerk, in dem es läuft: Ihre WLAN-Abdeckung, das Thread-Mesh oder eine kabelgebundene Ethernet-Verbindung. Für große Reichweiten sind Sub-GHz-Protokolle wie Z-Wave meist stärker.' },
           { q: 'Welcher Hub unterstützt die meisten Protokolle?', a: 'Ein Hub mit Zigbee-, Z-Wave- und Thread-Funk plus lokalem Matter-Controller deckt die größte Bandbreite ab. Offene Plattformen wie Home Assistant erreichen das mit USB-Funkmodulen, während viele Ökosystem-Hubs nur einen Teil der Protokolle unterstützen – prüfen Sie das Datenblatt vor dem Kauf.' },
           { q: 'Ist Zigbee, Z-Wave oder Thread besser für Smart-Home-Sensoren?', a: 'Keines gewinnt in jedem Fall. Zigbee bietet viele günstige Sensoren, Z-Wave eignet sich für dicke Wände und größere Entfernungen, Thread für neue Matter-über-Thread-Sensoren. Beginnen Sie mit dem Funk, den Ihr Hub schon hat.' },
@@ -824,7 +824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Preguntas frecuentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee y Z-Wave son radios mesh de bajo consumo maduras, Thread es el mesh moderno basado en IP, y Matter es un estándar que corre sobre ellos para unificar dispositivos.' },
+      { type: 'one-sentence', content: 'Zigbee y Z-Wave son radios mesh de bajo consumo maduras, Thread es el mesh moderno basado en IP, y Matter es un estándar que funciona sobre Thread, Wi-Fi y Ethernet para unificar dispositivos; los puentes pueden añadir dispositivos Zigbee y Z-Wave.' },
       { type: 'plain-terms', content: 'Los protocolos son los idiomas que hablan los dispositivos del smart home. Zigbee y Z-Wave son mesh inalámbricas más antiguas y fiables. Thread es un mesh más nuevo construido sobre estándares de internet. Matter no es una radio en absoluto: es un estándar común que permite que dispositivos de distintas marcas funcionen juntos, y puede correr sin la nube.' },
     ],
     sections: {
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Necesito Thread?', a: 'Solo si usas dispositivos basados en Thread o Matter-sobre-Thread, que necesitan un router de borde Thread. Muchos hubs y algunos altavoces incluyen uno. Los dispositivos Zigbee y Z-Wave no usan Thread y en su lugar necesitan su propio coordinador.' },
           { q: 'Zigbee vs Z-Wave, ¿cuál es mejor?', a: 'Zigbee ofrece una amplia selección de dispositivos asequibles en la banda de 2.4 GHz; Z-Wave usa frecuencias sub-GHz con menos interferencias y buen alcance. Elige Zigbee por variedad de dispositivos y Z-Wave por fiabilidad en entornos de 2.4 GHz congestionados.' },
           { q: '¿Estos protocolos son locales o nube?', a: 'Zigbee, Z-Wave y Thread son locales por defecto y funcionan mediante un hub sin internet. Matter puede correr localmente mediante un controlador local, aunque algunos dispositivos Matter también pueden ofrecer funciones en la nube.' },
-          { q: '¿Qué son los protocolos del hogar inteligente?', a: 'Los protocolos del hogar inteligente son los estándares de comunicación que usan los dispositivos para hablar entre sí y con un hub. Zigbee, Z-Wave y Thread son protocolos de radio inalámbricos, mientras que Matter es un estándar por encima que permite que distintas marcas funcionen juntas. El protocolo determina el alcance, la duración de la batería y si un dispositivo funciona sin la nube.' },
+          { q: '¿Qué son los protocolos del hogar inteligente?', a: 'Los protocolos del hogar inteligente son los estándares de comunicación que usan los dispositivos para hablar entre sí y con un hub. Zigbee, Z-Wave y Thread son protocolos de radio inalámbricos, mientras que Matter es un estándar que funciona sobre Thread, Wi-Fi y Ethernet y permite que distintas marcas funcionen juntas. El protocolo determina el alcance, la duración de la batería y si un dispositivo funciona sin la nube.' },
           { q: '¿Qué alcance tiene Matter?', a: 'Matter no tiene alcance propio porque no es una radio. Un dispositivo Matter llega tan lejos como la red en la que funciona: su cobertura Wi-Fi, la malla Thread o una conexión Ethernet por cable. Para largo alcance, los protocolos sub-GHz como Z-Wave suelen ser más fuertes.' },
           { q: '¿Qué hub admite la mayor variedad de protocolos?', a: 'Un hub con radios Zigbee, Z-Wave y Thread más un controlador Matter local cubre la mayor variedad. Plataformas abiertas como Home Assistant lo logran con radios USB, mientras que muchos hubs de ecosistema solo admiten algunos protocolos, así que revise la ficha técnica antes de comprar.' },
           { q: '¿Qué es mejor para sensores: Zigbee, Z-Wave o Thread?', a: 'Ninguno gana en todos los casos. Zigbee ofrece muchos sensores económicos, Z-Wave va bien con paredes gruesas y distancias largas, y Thread con sensores nuevos Matter-sobre-Thread. Empieza por la radio que tu hub ya tiene.' },
@@ -1078,7 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '자주 묻는 질문', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee와 Z-Wave는 성숙한 저전력 메시 무선 방식이고, Thread는 현대적인 IP 기반 메시이며, Matter는 그 위에서 실행되어 기기를 통합하는 표준입니다.' },
+      { type: 'one-sentence', content: 'Zigbee와 Z-Wave는 성숙한 저전력 메시 무선 방식이고, Thread는 현대적인 IP 기반 메시이며, Matter는 Thread, Wi-Fi, 이더넷 위에서 실행되어 기기를 통합하는 표준입니다. 브리지를 쓰면 Zigbee와 Z-Wave 기기도 추가할 수 있습니다.' },
       { type: 'plain-terms', content: '프로토콜은 스마트홈 기기가 사용하는 언어입니다. Zigbee와 Z-Wave는 오래되고 신뢰할 수 있는 무선 메시입니다. Thread는 인터넷 표준을 기반으로 한 최신 메시입니다. Matter는 무선 방식이 전혀 아닙니다. 서로 다른 브랜드 기기가 함께 작동하도록 하는 공통 표준이며 클라우드 없이 실행될 수 있습니다.' },
     ],
     sections: {
@@ -1232,7 +1232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Thread가 필요합니까?', a: 'Thread 보더 라우터가 필요한 Thread 기반 또는 Matter-over-Thread 기기를 사용할 경우에만 필요합니다. 많은 허브와 일부 스피커에 내장되어 있습니다. Zigbee 및 Z-Wave 기기는 Thread를 사용하지 않으며 별도의 코디네이터가 필요합니다.' },
           { q: 'Zigbee vs Z-Wave — 어느 것이 더 낫습니까?', a: 'Zigbee는 2.4 GHz 대역에서 저렴한 기기 선택지가 풍부합니다. Z-Wave는 간섭이 적고 범위가 좋은 서브 GHz 주파수를 사용합니다. 기기 선택지를 위해서는 Zigbee를, 2.4 GHz 혼잡 환경에서의 신뢰성을 위해서는 Z-Wave를 선택하십시오.' },
           { q: '이 프로토콜들은 로컬입니까, 클라우드입니까?', a: 'Zigbee, Z-Wave, Thread는 기본적으로 로컬이며 인터넷 없이 허브를 통해 작동합니다. Matter는 로컬 컨트롤러를 통해 로컬로 실행될 수 있지만 일부 Matter 기기는 클라우드 기능도 제공할 수 있습니다.' },
-          { q: '스마트홈 프로토콜이란 무엇인가요?', a: '스마트홈 프로토콜은 기기끼리, 그리고 허브와 통신하는 데 쓰는 통신 표준입니다. Zigbee, Z-Wave, Thread는 무선 프로토콜이고, Matter는 그 위에 얹혀 서로 다른 브랜드를 함께 작동하게 하는 표준입니다. 프로토콜에 따라 통신 거리, 배터리 수명, 클라우드 없이 작동하는지가 달라집니다.' },
+          { q: '스마트홈 프로토콜이란 무엇인가요?', a: '스마트홈 프로토콜은 기기끼리, 그리고 허브와 통신하는 데 쓰는 통신 표준입니다. Zigbee, Z-Wave, Thread는 무선 프로토콜이고, Matter는 Thread, Wi-Fi, 이더넷 위에서 실행되어 서로 다른 브랜드를 함께 작동하게 하는 표준입니다. 프로토콜에 따라 통신 거리, 배터리 수명, 클라우드 없이 작동하는지가 달라집니다.' },
           { q: 'Matter의 통신 거리는 얼마인가요?', a: 'Matter는 무선 방식이 아니므로 자체 통신 거리가 없습니다. Matter 기기는 실행되는 네트워크(Wi-Fi 커버리지, Thread 메시, 유선 이더넷)가 닿는 만큼 도달합니다. 장거리에는 Z-Wave 같은 서브 GHz 프로토콜이 대체로 유리합니다.' },
           { q: '어떤 허브가 가장 다양한 프로토콜을 지원하나요?', a: 'Zigbee, Z-Wave, Thread 무선 모듈과 로컬 Matter 컨트롤러를 갖춘 허브가 가장 폭넓게 지원합니다. Home Assistant 같은 개방형 플랫폼은 USB 무선 모듈로 이를 구현하지만, 많은 생태계 허브는 일부 프로토콜만 지원하므로 구매 전 사양을 확인하세요.' },
           { q: '스마트홈 센서에는 Zigbee, Z-Wave, Thread 중 무엇이 더 좋습니까?', a: '모든 경우에 앞서는 것은 없습니다. Zigbee는 저렴한 센서가 많고, Z-Wave는 두꺼운 벽과 먼 거리에 적합하며, Thread는 새 Matter-over-Thread 센서에 적합합니다. 허브에 이미 있는 무선부터 시작하십시오.' },
@@ -1332,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee et Z-Wave sont des radios mesh basse consommation matures, Thread est le mesh moderne basé sur IP, et Matter est un standard qui tourne par-dessus pour unifier les appareils.' },
+      { type: 'one-sentence', content: 'Zigbee et Z-Wave sont des radios mesh basse consommation matures, Thread est le mesh moderne basé sur IP, et Matter est un standard qui fonctionne sur Thread, Wi-Fi et Ethernet pour unifier les appareils ; des ponts permettent d’ajouter des appareils Zigbee et Z-Wave.' },
       { type: 'plain-terms', content: 'Les protocoles sont les langages que parlent les appareils de la maison connectée. Zigbee et Z-Wave sont des meshes sans fil plus anciens et fiables. Thread est un mesh plus récent bâti sur des standards internet. Matter n\'est pas du tout une radio — c\'est un standard commun qui permet à des appareils de marques différentes de fonctionner ensemble, et il peut tourner sans le cloud.' },
     ],
     sections: {
@@ -1486,7 +1486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ai-je besoin de Thread ?', a: 'Seulement si vous utilisez des appareils basés sur Thread ou Matter-sur-Thread, qui nécessitent un routeur de bordure Thread. De nombreux hubs et certaines enceintes en intègrent un. Les appareils Zigbee et Z-Wave n\'utilisent pas Thread et nécessitent plutôt leur propre coordinateur.' },
           { q: 'Zigbee vs Z-Wave, lequel est meilleur ?', a: 'Zigbee offre un large choix d\'appareils abordables sur la bande 2.4 GHz ; Z-Wave utilise des fréquences sub-GHz avec moins d\'interférences et une bonne portée. Choisissez Zigbee pour le choix d\'appareils et Z-Wave pour la fiabilité dans des environnements 2.4 GHz encombrés.' },
           { q: 'Ces protocoles sont-ils locaux ou cloud ?', a: 'Zigbee, Z-Wave et Thread sont locaux par défaut et fonctionnent via un hub sans internet. Matter peut tourner localement via un contrôleur local, même si certains appareils Matter peuvent aussi offrir des fonctions cloud.' },
-          { q: 'Que sont les protocoles de la maison connectée ?', a: 'Les protocoles de la maison connectée sont les standards de communication que les appareils utilisent pour dialoguer entre eux et avec un hub. Zigbee, Z-Wave et Thread sont des protocoles radio sans fil, tandis que Matter est un standard superposé qui permet à différentes marques de fonctionner ensemble. Le protocole détermine la portée, l\'autonomie et si un appareil fonctionne sans le cloud.' },
+          { q: 'Que sont les protocoles de la maison connectée ?', a: 'Les protocoles de la maison connectée sont les standards de communication que les appareils utilisent pour dialoguer entre eux et avec un hub. Zigbee, Z-Wave et Thread sont des protocoles radio sans fil, tandis que Matter est un standard qui fonctionne sur Thread, Wi-Fi et Ethernet et permet à différentes marques de fonctionner ensemble. Le protocole détermine la portée, l\'autonomie et si un appareil fonctionne sans le cloud.' },
           { q: 'Quelle est la portée de Matter ?', a: 'Matter n\'a pas de portée propre, car ce n\'est pas une radio. Un appareil Matter porte aussi loin que le réseau sur lequel il fonctionne : votre couverture Wi-Fi, le maillage Thread ou une connexion Ethernet filaire. Pour une longue portée, les protocoles sub-GHz comme Z-Wave sont généralement plus performants.' },
           { q: 'Quel hub prend en charge le plus de protocoles ?', a: 'Un hub avec des radios Zigbee, Z-Wave et Thread plus un contrôleur Matter local couvre la plus grande variété. Les plateformes ouvertes comme Home Assistant y parviennent avec des radios USB, alors que de nombreux hubs d\'écosystème ne gèrent qu\'une partie des protocoles ; vérifiez la fiche technique avant d\'acheter.' },
           { q: 'Zigbee, Z-Wave ou Thread : que choisir pour des capteurs ?', a: 'Aucun ne l\'emporte dans tous les cas. Zigbee propose beaucoup de capteurs abordables, Z-Wave convient aux murs épais et aux grandes distances, Thread aux nouveaux capteurs Matter-sur-Thread. Commencez par la radio que votre hub possède déjà.' },
@@ -1586,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'よくある質問', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee と Z-Wave は成熟した低消費電力メッシュ無線、Thread は現代的な IP ベースのメッシュ、Matter はその上で動いて機器を統一する規格です。' },
+      { type: 'one-sentence', content: 'Zigbee と Z-Wave は成熟した低消費電力メッシュ無線、Thread は現代的な IP ベースのメッシュ、Matter は Thread・Wi-Fi・イーサネット上で動いて機器を統一する規格です。ブリッジを使えば Zigbee や Z-Wave の機器も追加できます。' },
       { type: 'plain-terms', content: 'プロトコルはスマートホーム機器が話す言語です。Zigbee と Z-Wave は古くからの信頼できる無線メッシュ。Thread はインターネット標準の上に作られた新しいメッシュ。Matter は無線ではなく、異なるブランドの機器を協調させる共通規格で、クラウドなしで動作できます。' },
     ],
     sections: {
@@ -1740,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Thread は必要ですか？', a: 'Thread ボーダールーターを必要とする Thread ベースまたは Matter-over-Thread 機器を使う場合だけです。多くのハブや一部のスピーカーに内蔵されています。Zigbee と Z-Wave の機器は Thread を使わず、代わりに専用のコーディネーターが必要です。' },
           { q: 'Zigbee と Z-Wave、どちらが良いですか？', a: 'Zigbee は 2.4 GHz 帯で手頃な機器が豊富です。Z-Wave はサブ GHz の周波数を使い、干渉が少なく到達距離が良好です。機器の選択肢なら Zigbee、混雑した 2.4 GHz 環境での信頼性なら Z-Wave を選びましょう。' },
           { q: 'これらのプロトコルはローカルですか、クラウドですか？', a: 'Zigbee・Z-Wave・Thread は標準でローカルで、インターネットなしにハブ経由で動きます。Matter はローカルコントローラー経由でローカル動作できますが、一部の Matter 機器はクラウド機能も提供する場合があります。' },
-          { q: 'スマートホームのプロトコルとは？', a: 'スマートホームのプロトコルとは、デバイス同士やハブと通信するための通信規格です。Zigbee、Z-Wave、Threadは無線プロトコルで、Matterはその上に重なり異なるブランドを連携させる規格です。プロトコルによって通信距離、電池寿命、クラウドなしで動作するかが決まります。' },
+          { q: 'スマートホームのプロトコルとは？', a: 'スマートホームのプロトコルとは、デバイス同士やハブと通信するための通信規格です。Zigbee、Z-Wave、Threadは無線プロトコルで、MatterはThread・Wi-Fi・イーサネット上で動き、異なるブランドを連携させる規格です。プロトコルによって通信距離、電池寿命、クラウドなしで動作するかが決まります。' },
           { q: 'Matterの通信距離は？', a: 'Matterは無線ではないため、独自の通信距離はありません。Matterデバイスは、動作するネットワーク（Wi-Fiの電波範囲、Threadメッシュ、有線Ethernet）の範囲まで届きます。長距離にはZ-WaveなどのSub-GHzプロトコルが一般に有利です。' },
           { q: '最も多くのプロトコルに対応するハブは？', a: 'Zigbee、Z-Wave、Threadの無線とローカルMatterコントローラーを備えたハブが最も幅広くカバーします。Home Assistantのようなオープンなプラットフォームは、USB無線でこれを実現します。エコシステムのハブは一部のプロトコルのみ対応の場合が多いので、購入前にスペックを確認してください。' },
           { q: 'スマートホームのセンサーには Zigbee、Z-Wave、Thread のどれが良いですか？', a: 'どれか一つが常に優れているわけではありません。Zigbee は安価なセンサーが豊富で、Z-Wave は厚い壁や長い距離に向き、Thread は新しい Matter-over-Thread センサー向けです。まずはハブが持っている無線から始めましょう。' },
@@ -1840,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Perguntas frequentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee e Z-Wave são rádios mesh de baixo consumo maduros, Thread é o mesh moderno baseado em IP, e o Matter é um padrão que roda sobre eles para unificar dispositivos.' },
+      { type: 'one-sentence', content: 'Zigbee e Z-Wave são rádios mesh de baixo consumo maduros, Thread é o mesh moderno baseado em IP, e o Matter é um padrão que roda sobre Thread, Wi-Fi e Ethernet para unificar dispositivos; pontes permitem adicionar dispositivos Zigbee e Z-Wave.' },
       { type: 'plain-terms', content: 'Protocolos são os idiomas que os dispositivos da casa inteligente falam. Zigbee e Z-Wave são meshes sem fio mais antigos e confiáveis. Thread é um mesh mais novo construído sobre padrões da internet. O Matter não é um rádio: é um padrão comum que permite que dispositivos de marcas diferentes funcionem juntos, e pode rodar sem a nuvem.' },
     ],
     sections: {
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Preciso de Thread?', a: 'Apenas se você usa dispositivos baseados em Thread ou Matter-sobre-Thread, que precisam de um roteador de borda Thread. Muitos hubs e algumas caixas de som incluem um. Dispositivos Zigbee e Z-Wave não usam Thread e, em vez disso, precisam do próprio coordenador.' },
           { q: 'Zigbee vs Z-Wave, qual é melhor?', a: 'O Zigbee oferece grande variedade de dispositivos acessíveis na faixa de 2.4 GHz; o Z-Wave usa frequências sub-GHz com menos interferência e bom alcance. Escolha o Zigbee pela variedade de dispositivos e o Z-Wave pela confiabilidade em ambientes de 2.4 GHz congestionados.' },
           { q: 'Esses protocolos são locais ou nuvem?', a: 'Zigbee, Z-Wave e Thread são locais por padrão e funcionam por meio de um hub sem internet. O Matter pode rodar localmente por meio de um controlador local, embora alguns dispositivos Matter também possam oferecer recursos na nuvem.' },
-          { q: 'O que são protocolos de casa inteligente?', a: 'Protocolos de casa inteligente são os padrões de comunicação que os dispositivos usam para conversar entre si e com um hub. Zigbee, Z-Wave e Thread são protocolos de rádio sem fio, enquanto o Matter é um padrão em camada superior que permite que marcas diferentes funcionem juntas. O protocolo determina o alcance, a duração da bateria e se um dispositivo funciona sem a nuvem.' },
+          { q: 'O que são protocolos de casa inteligente?', a: 'Protocolos de casa inteligente são os padrões de comunicação que os dispositivos usam para conversar entre si e com um hub. Zigbee, Z-Wave e Thread são protocolos de rádio sem fio, enquanto o Matter é um padrão que roda sobre Thread, Wi-Fi e Ethernet e permite que marcas diferentes funcionem juntas. O protocolo determina o alcance, a duração da bateria e se um dispositivo funciona sem a nuvem.' },
           { q: 'Qual é o alcance do Matter?', a: 'O Matter não tem alcance próprio porque não é um rádio. Um dispositivo Matter chega tão longe quanto a rede em que funciona: sua cobertura Wi-Fi, a malha Thread ou uma conexão Ethernet com fio. Para longo alcance, protocolos sub-GHz como o Z-Wave costumam ser mais fortes.' },
           { q: 'Qual hub suporta a maior variedade de protocolos?', a: 'Um hub com rádios Zigbee, Z-Wave e Thread mais um controlador Matter local cobre a maior variedade. Plataformas abertas como o Home Assistant conseguem isso com rádios USB, enquanto muitos hubs de ecossistema suportam apenas alguns protocolos; confira a ficha técnica antes de comprar.' },
           { q: 'Zigbee, Z-Wave ou Thread: qual é melhor para sensores?', a: 'Nenhum vence em todos os casos. O Zigbee tem muitos sensores baratos, o Z-Wave serve para paredes grossas e distâncias maiores, e o Thread para sensores novos Matter-sobre-Thread. Comece pelo rádio que seu hub já tem.' },
@@ -2094,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '常见问题', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee 和 Z-Wave 是成熟的低功耗网状无线电，Thread 是现代基于 IP 的网状，Matter 是运行在它们之上、用于统一设备的标准。' },
+      { type: 'one-sentence', content: 'Zigbee 和 Z-Wave 是成熟的低功耗网状无线电，Thread 是现代基于 IP 的网状，Matter 是运行在 Thread、Wi-Fi 和以太网之上、用于统一设备的标准；借助网桥还可以接入 Zigbee 和 Z-Wave 设备。' },
       { type: 'plain-terms', content: '协议是智能家居设备所说的“语言”。Zigbee 和 Z-Wave 是较老且可靠的无线网状。Thread 是建立在互联网标准之上的较新网状。Matter 根本不是无线电——它是一个共同标准，让不同品牌的设备协同工作，并且可以不依赖云端运行。' },
     ],
     sections: {
@@ -2248,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '我需要 Thread 吗？', a: '只有当你使用需要 Thread 边界路由器的 Thread 设备或 Matter-over-Thread 设备时才需要。许多中枢和部分音箱内置了它。Zigbee 和 Z-Wave 设备不使用 Thread，而是需要各自的协调器。' },
           { q: 'Zigbee 与 Z-Wave 哪个更好？', a: 'Zigbee 在 2.4 GHz 频段提供丰富而实惠的设备选择；Z-Wave 使用亚 GHz 频率，干扰更少、覆盖更好。看重设备选择就选 Zigbee，看重在拥堵的 2.4 GHz 环境中的可靠性就选 Z-Wave。' },
           { q: '这些协议是本地还是云端？', a: 'Zigbee、Z-Wave 和 Thread 默认本地，经由中枢在无网络时工作。Matter 可经由本地控制器本地运行，尽管某些 Matter 设备也可能提供云端功能。' },
-          { q: '什么是智能家居协议？', a: '智能家居协议是设备之间以及设备与网关通信所用的标准。Zigbee、Z-Wave 和 Thread 是无线电协议，而 Matter 是叠加其上的标准，让不同品牌协同工作。协议决定覆盖范围、电池寿命，以及设备是否能脱离云运行。' },
+          { q: '什么是智能家居协议？', a: '智能家居协议是设备之间以及设备与网关通信所用的标准。Zigbee、Z-Wave 和 Thread 是无线电协议，而 Matter 是运行在 Thread、Wi-Fi 和以太网之上的标准，让不同品牌协同工作。协议决定覆盖范围、电池寿命，以及设备是否能脱离云运行。' },
           { q: 'Matter 的覆盖范围是多少？', a: 'Matter 不是无线电，因此没有自己的覆盖范围。Matter 设备能到多远，取决于它所运行的网络：您的 Wi-Fi 覆盖、Thread Mesh 或有线以太网。需要远距离时，Z-Wave 等 Sub-GHz 协议通常更强。' },
           { q: '哪种网关支持的协议最多？', a: '配备 Zigbee、Z-Wave、Thread 无线模块并带本地 Matter 控制器的网关覆盖最广。Home Assistant 等开放平台通过 USB 无线模块实现这一点，而许多生态网关只支持部分协议，购买前请查看规格表。' },
           { q: '智能家居传感器用 Zigbee、Z-Wave 还是 Thread 更好？', a: '没有哪一种在所有情况下都胜出。Zigbee 低价传感器很多，Z-Wave 适合厚墙和较远距离，Thread 适合新的 Matter-over-Thread 传感器。先从中枢已有的无线协议开始。' },

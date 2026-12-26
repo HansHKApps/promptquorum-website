@@ -262,3 +262,14 @@
 - [리미터 소스 코드](https://github.com/searxng/searxng/blob/master/searx/botdetection/ip_limit.py) — 봇 방어의 요청 한도.
 - [Docker Hub의 searxng/searxng](https://hub.docker.com/r/searxng/searxng/tags) — 날짜가 붙은 태그, 검토 빌드 2026.12.12-24d2ed53d.
 - [Open WebUI 웹 검색 가이드](https://docs.openwebui.com/features/web-search/) — searxng 엔진, 쿼리 URL, 채팅별 스위치.
+
+## 2026-12-26 (vs HEAD)
+- **Hardware and operating systems.** The documentation states no RAM or CPU requirement; on Windows and macOS, plan on running it in a container.
+- **Hardware und Betriebssysteme.** Die Dokumentation nennt keine RAM- oder CPU-Anforderung; unter Windows und macOS sollten Sie den Betrieb im Container einplanen.
+- **Hardware y sistemas operativos.** La documentación no indica requisitos de RAM ni de CPU; en Windows y macOS, prevé ejecutarlo en un contenedor.
+- **Matériel et systèmes d\'exploitation.** La documentation n\'indique aucun besoin en RAM ou en CPU ; sous Windows et macOS, prévoyez de l’exécuter dans un conteneur.
+- **ハードウェアとOS。** ドキュメントにRAMやCPUの要件はありません。WindowsとmacOSでは、コンテナで動かすことを想定してください。
+- **Hardware e sistemas operacionais.** A documentação não informa requisitos de RAM ou CPU; no Windows e no macOS, planeje executá-lo em um contêiner.
+- **العتاد وأنظمة التشغيل.** لا يذكر التوثيق متطلبات للذاكرة أو المعالج؛ وعلى Windows وmacOS خطّط لتشغيله داخل حاوية.
+- **硬件与操作系统。** 文档没有给出内存或 CPU 要求；在 Windows 和 macOS 上，请按在容器中运行来规划。
+- **하드웨어와 운영체제.** 문서에는 RAM이나 CPU 요구 사항이 없습니다. Windows와 macOS에서는 컨테이너로 실행하는 것을 전제로 하세요.

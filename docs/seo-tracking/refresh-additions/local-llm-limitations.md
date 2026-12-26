@@ -2959,3 +2959,14 @@
 - **메모리를 간과:** 다운로드 전에 [하드웨어 요구사항](/ko/local-llms/local-llm-hardware-guide)을 확인하십시오.
 - **컨텍스트를 기본값으로 방치:** 긴 문서가 잘립니다.
 - **유지관리를 잊음:** 업데이트와 드라이버도 비용입니다.
+
+## 2026-12-26 (vs 5d0e047e4)
+- **Quality on hard tasks is usually the biggest limit.** Flagship cloud models such as the OpenAI GPT-6 series and Anthropic Claude Opus 5.6 run on data-center hardware and are far larger than what fits on a desktop.
+- **La calidad en tareas difíciles suele ser el mayor límite.** Modelos como la serie GPT-6 de OpenAI y Claude Opus 5.6 de Anthropic funcionan en centros de datos y son mucho mayores que lo que cabe en un equipo de sobremesa.
+- **الجودة في المهام الصعبة هي غالبًا أكبر قيد.** تعمل نماذج مثل سلسلة GPT-6 من OpenAI وClaude Opus 5.6 من Anthropic في مراكز البيانات، وهي أكبر بكثير مما يتسع له حاسوب مكتبي.
+- **A qualidade em tarefas difíceis costuma ser o maior limite.** Modelos como a série GPT-6 da OpenAI e o Claude Opus 5.6 da Anthropic rodam em data centers e são muito maiores do que cabe em um computador de mesa.
+- **Die Qualität bei schweren Aufgaben ist meist die größte Grenze.** Flaggschiffe wie die GPT-6-Reihe von OpenAI und Claude Opus 5.6 von Anthropic laufen auf Rechenzentrums-Hardware und sind weit größer als alles, was auf einen Desktop passt.
+- **La qualité sur les tâches difficiles est souvent la première limite.** Les modèles phares comme la série GPT-6 d'OpenAI et Claude Opus 5.6 d'Anthropic tournent en centre de données et sont bien plus grands que ce qui tient sur un ordinateur de bureau.
+- **難しい作業での品質が、多くの場合いちばんの限界です。** OpenAIのGPT-6シリーズやAnthropicのClaude Opus 5.6はデータセンターで動き、デスクトップに載るモデルよりはるかに大型です。
+- **难题上的质量通常是最大的限制。** OpenAI的GPT-6系列和Anthropic的Claude Opus 5.6运行在数据中心，规模远大于台式机能装下的模型。
+- **어려운 작업의 품질이 대개 가장 큰 한계입니다.** OpenAI의 GPT-6 시리즈와 Anthropic의 Claude Opus 5.6는 데이터센터에서 실행되며, 데스크톱에 담을 수 있는 모델보다 훨씬 큽니다.

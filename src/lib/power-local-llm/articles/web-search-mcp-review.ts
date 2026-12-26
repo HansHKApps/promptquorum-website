@@ -69,7 +69,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'This is a self-hosted tool, not a private/offline one: it fetches live results from external search engines over the internet every time it runs',
           'Exposes three MCP tools to the connected model: full-web-search (search plus extracted page content), get-web-search-summaries (search results without full content), and get-single-web-page-content (content extraction from one given URL)',
           'Documented setup steps for LM Studio and LibreChat, including a Docker path for LibreChat; usable with any client that speaks MCP',
-          'This directory entry lists it as a companion tool for the [Local LLM Software Directory](/directory) under agent-frameworks / tool-use servers',
         ],
         callouts: [
           { type: 'note', text: 'This review is based on the project\'s own GitHub repository, its README, and its documentation for LM Studio/LibreChat setup. It does not claim PromptQuorum ran its own hands-on benchmark of search latency or accuracy, and it does not describe web-search-mcp as private or offline — its core function is fetching live results from public search engines over the internet.' },
@@ -85,9 +84,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'License: MIT, confirmed via the repository\'s LICENSE file',
           'Language/runtime: TypeScript, requiring Node.js 18.0.0+ and npm 8.0.0+ per the project\'s stated requirements',
           'Funding: no funding round, investor, or commercial backing was found for this review — treat it as an independently maintained, community open-source project',
-          'Scale: roughly 1,100+ GitHub stars as of this review (GitHub\'s UI shows the rounded "1.1k" badge rather than an exact count)',
         ],
-        note: 'Because the model name "web-search-mcp" is reused by several separate, unrelated GitHub projects (including entries under other usernames), verify you are looking at github.com/mrkrsl/web-search-mcp specifically before installing — other repos of the same name have different feature sets and setup steps.',
+        note: 'Because the project name "web-search-mcp" is reused by several separate, unrelated GitHub projects (including entries under other usernames), verify you are looking at github.com/mrkrsl/web-search-mcp specifically before installing — other repos of the same name have different feature sets and setup steps.',
       },
       whatItDoes: {
         id: 'what-it-does',
@@ -320,7 +318,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Dies ist ein selbst gehostetes Tool, kein privates/offline Tool: Es ruft bei jeder Ausführung Live-Ergebnisse von externen Suchmaschinen über das Internet ab',
           'Stellt dem verbundenen Modell drei MCP-Tools bereit: full-web-search (Suche plus extrahierter Seiteninhalt), get-web-search-summaries (Suchergebnisse ohne vollständigen Inhalt) und get-single-web-page-content (Inhaltsextraktion von einer gegebenen URL)',
           'Dokumentierte Einrichtungsschritte für LM Studio und LibreChat, einschließlich eines Docker-Wegs für LibreChat; nutzbar mit jedem MCP-fähigen Client',
-          'Dieser Verzeichniseintrag führt es als Begleit-Tool des [Local LLM Software Directory](/de/directory) unter Agent-Frameworks / Tool-Use-Servern',
         ],
         callouts: [
           { type: 'note', text: 'Dieser Review basiert auf dem eigenen GitHub-Repository des Projekts, dessen README und der Dokumentation zur Einrichtung mit LM Studio/LibreChat. Es wird nicht behauptet, dass PromptQuorum einen eigenen praktischen Benchmark zu Such-Latenz oder -Genauigkeit durchgeführt hat, und web-search-mcp wird nicht als privat oder offline beschrieben — seine Kernfunktion ist der Abruf von Live-Ergebnissen öffentlicher Suchmaschinen über das Internet.' },
@@ -336,9 +333,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lizenz: MIT, bestätigt über die LICENSE-Datei des Repositorys',
           'Sprache/Laufzeitumgebung: TypeScript, benötigt Node.js 18.0.0+ und npm 8.0.0+ gemäß den Angaben des Projekts',
           'Finanzierung: Für diesen Review wurde keine Finanzierungsrunde, kein Investor und keine kommerzielle Unterstützung gefunden — es handelt sich um ein unabhängig gepflegtes Open-Source-Projekt aus der Community',
-          'Umfang: rund 1.100+ GitHub-Sterne zum Zeitpunkt dieses Reviews (GitHub zeigt das gerundete Abzeichen "1.1k" statt einer exakten Zahl)',
         ],
-        note: 'Da der Modellname "web-search-mcp" von mehreren separaten, nicht verwandten GitHub-Projekten wiederverwendet wird (auch unter anderen Nutzernamen), prüfen Sie vor der Installation, ob Sie sich tatsächlich auf github.com/mrkrsl/web-search-mcp befinden — andere Repositorys mit demselben Namen haben andere Funktionsumfänge und Einrichtungsschritte.',
+        note: 'Da der Projektname "web-search-mcp" von mehreren separaten, nicht verwandten GitHub-Projekten wiederverwendet wird (auch unter anderen Nutzernamen), prüfen Sie vor der Installation, ob Sie sich tatsächlich auf github.com/mrkrsl/web-search-mcp befinden — andere Repositorys mit demselben Namen haben andere Funktionsumfänge und Einrichtungsschritte.',
       },
       whatItDoes: {
         id: 'what-it-does',
@@ -571,7 +567,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "C'est un outil auto-hébergé, pas un outil privé/hors ligne : il récupère des résultats en direct auprès de moteurs de recherche externes via Internet à chaque exécution",
           "Expose trois outils MCP au modèle connecté : full-web-search (recherche plus contenu de page extrait), get-web-search-summaries (résultats de recherche sans contenu complet) et get-single-web-page-content (extraction de contenu d'une URL donnée)",
           "Étapes d'installation documentées pour LM Studio et LibreChat, avec un chemin Docker pour LibreChat ; utilisable avec tout client parlant MCP",
-          "Cette entrée du répertoire le liste comme outil complémentaire au [Local LLM Software Directory](/fr/directory) dans la catégorie frameworks d'agents / serveurs d'utilisation d'outils",
         ],
         callouts: [
           { type: 'note', text: "Cet avis repose sur le dépôt GitHub du projet, son README et sa documentation d'installation pour LM Studio/LibreChat. Il n'est pas affirmé que PromptQuorum a réalisé son propre benchmark pratique de latence ou de précision de recherche, et web-search-mcp n'est pas présenté comme privé ou hors ligne — sa fonction principale est de récupérer des résultats en direct depuis des moteurs de recherche publics via Internet." },
@@ -587,9 +582,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licence : MIT, confirmée via le fichier LICENSE du dépôt",
           "Langage/environnement d'exécution : TypeScript, nécessitant Node.js 18.0.0+ et npm 8.0.0+ selon les exigences indiquées par le projet",
           "Financement : aucun tour de financement, investisseur ou soutien commercial n'a été trouvé pour cet avis — considérez-le comme un projet open source communautaire maintenu de façon indépendante",
-          'Ampleur : environ 1 100+ étoiles GitHub au moment de cet avis (l\'interface de GitHub affiche le badge arrondi "1.1k" plutôt qu\'un nombre exact)',
         ],
-        note: 'Le nom "web-search-mcp" étant réutilisé par plusieurs projets GitHub distincts et sans lien entre eux (y compris sous d\'autres identifiants), vérifiez que vous consultez bien github.com/mrkrsl/web-search-mcp avant toute installation — d\'autres dépôts portant le même nom ont des fonctionnalités et des étapes d\'installation différentes.',
+        note: 'Le nom de projet "web-search-mcp" étant réutilisé par plusieurs projets GitHub distincts et sans lien entre eux (y compris sous d\'autres identifiants), vérifiez que vous consultez bien github.com/mrkrsl/web-search-mcp avant toute installation — d\'autres dépôts portant le même nom ont des fonctionnalités et des étapes d\'installation différentes.',
       },
       whatItDoes: {
         id: 'what-it-does',
@@ -822,7 +816,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'これはセルフホストのツールであり、プライベート／オフラインのツールではありません：実行のたびにインターネット経由で外部の検索エンジンからライブ結果を取得します',
           '接続されたモデルに3つのMCPツールを公開：full-web-search（検索と抽出されたページ内容）、get-web-search-summaries（完全な内容なしの検索結果）、get-single-web-page-content（指定URLからの内容抽出）',
           'LM StudioとLibreChat向けのドキュメント化されたセットアップ手順（LibreChatにはDocker経路を含む）；MCPを話す任意のクライアントで利用可能',
-          'このディレクトリ項目では、エージェントフレームワーク／ツール使用サーバーの区分で、[Local LLM Software Directory](/ja/directory)の関連ツールとして掲載しています',
         ],
         callouts: [
           { type: 'note', text: 'このレビューは、プロジェクト自身のGitHubリポジトリ、README、LM Studio/LibreChatセットアップ用ドキュメントに基づいています。PromptQuorumが検索速度や精度について独自の実測ベンチマークを行ったとは主張しておらず、web-search-mcpをプライベートまたはオフラインとも説明していません — その中核機能は、インターネット経由で公開検索エンジンからライブ結果を取得することです。' },
@@ -838,9 +831,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ライセンス：MIT、リポジトリのLICENSEファイルで確認済み',
           '言語／実行環境：TypeScript。プロジェクトの記載要件によればNode.js 18.0.0以上とnpm 8.0.0以上が必要',
           '資金調達：本レビューでは資金調達ラウンド、投資家、商業的支援は確認されませんでした — 独立して維持されているコミュニティのオープンソースプロジェクトとして扱ってください',
-          '規模：本レビュー時点でGitHubスターは約1,100以上（GitHubのUIは正確な数ではなく丸められた「1.1k」バッジを表示）',
         ],
-        note: '「web-search-mcp」というモデル名は、他のユーザー名の下の項目を含め、複数の無関係な別のGitHubプロジェクトで再利用されているため、インストール前に自分が見ているのが具体的にgithub.com/mrkrsl/web-search-mcpであることを確認してください — 同名の他のリポジトリは異なる機能セットとセットアップ手順を持ちます。',
+        note: '「web-search-mcp」というプロジェクト名は、他のユーザー名の下の項目を含め、複数の無関係な別のGitHubプロジェクトで再利用されているため、インストール前に自分が見ているのが具体的にgithub.com/mrkrsl/web-search-mcpであることを確認してください — 同名の他のリポジトリは異なる機能セットとセットアップ手順を持ちます。',
       },
       whatItDoes: {
         id: 'what-it-does',
@@ -1073,7 +1065,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '这是一款自托管工具,而非私密/离线工具:每次运行都会通过互联网从外部搜索引擎获取实时结果',
           '为已连接的模型暴露三个 MCP 工具:full-web-search(搜索加提取的网页内容)、get-web-search-summaries(不含完整内容的搜索结果)以及 get-single-web-page-content(从指定 URL 提取内容)',
           '已提供 LM Studio 和 LibreChat 的文档化配置步骤,包括 LibreChat 的 Docker 方式;可与任何支持 MCP 的客户端配合使用',
-          '该目录条目将其列为[本地 LLM 软件目录](/zh/directory)中代理框架/工具调用服务器类别下的配套工具',
         ],
         callouts: [
           { type: 'note', text: '本评测基于该项目自身的 GitHub 仓库、README 以及 LM Studio/LibreChat 的配置文档撰写。本文并未声称 PromptQuorum 对搜索延迟或准确性进行了自有的实测基准测试,也未将 web-search-mcp 描述为私密或离线——其核心功能是通过互联网从公共搜索引擎获取实时结果。' },
@@ -1089,9 +1080,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '许可证:MIT,经仓库 LICENSE 文件确认',
           '语言/运行环境:TypeScript,根据项目声明的要求需要 Node.js 18.0.0+ 和 npm 8.0.0+',
           '资金:本评测未发现任何融资轮次、投资方或商业背景——应将其视为一个由社区独立维护的开源项目',
-          '规模:截至本评测撰写时约有 1,100+ GitHub 星标(GitHub 界面显示的是取整后的 "1.1k" 徽章,而非精确数字)',
         ],
-        note: '由于 "web-search-mcp" 这个名称被多个互不相关的独立 GitHub 项目重复使用(包括其他用户名下的项目),安装前请确认你查看的正是 github.com/mrkrsl/web-search-mcp——同名的其他仓库具有不同的功能集和配置步骤。',
+        note: '由于 "web-search-mcp" 这个项目名称被多个互不相关的独立 GitHub 项目重复使用(包括其他用户名下的项目),安装前请确认你查看的正是 github.com/mrkrsl/web-search-mcp——同名的其他仓库具有不同的功能集和配置步骤。',
       },
       whatItDoes: {
         id: 'what-it-does',
@@ -1324,7 +1314,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Es una herramienta autoalojada, no privada ni sin conexión: obtiene resultados en vivo de motores de búsqueda externos por internet cada vez que se ejecuta',
           'Expone tres herramientas MCP al modelo conectado: full-web-search (búsqueda más contenido de página extraído), get-web-search-summaries (resultados de búsqueda sin contenido completo) y get-single-web-page-content (extracción de contenido de una URL dada)',
           'Pasos de configuración documentados para LM Studio y LibreChat, incluida una vía Docker para LibreChat; utilizable con cualquier cliente que hable MCP',
-          'Esta entrada del directorio lo lista como herramienta complementaria del [Local LLM Software Directory](/es/directory) en la categoría de frameworks de agentes / servidores de uso de herramientas',
         ],
         callouts: [
           { type: 'note', text: 'Esta reseña se basa en el propio repositorio de GitHub del proyecto, su README y su documentación para la configuración con LM Studio/LibreChat. No se afirma que PromptQuorum haya realizado su propio benchmark práctico de latencia o precisión de búsqueda, ni se describe a web-search-mcp como privado o sin conexión — su función principal es obtener resultados en vivo de motores de búsqueda públicos por internet.' },
@@ -1340,9 +1329,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licencia: MIT, confirmada mediante el archivo LICENSE del repositorio',
           'Lenguaje/entorno de ejecución: TypeScript, requiere Node.js 18.0.0+ y npm 8.0.0+ según los requisitos indicados por el proyecto',
           'Financiación: no se encontró ninguna ronda de financiación, inversor ni respaldo comercial para esta reseña — trátalo como un proyecto de código abierto mantenido de forma independiente por la comunidad',
-          'Escala: aproximadamente 1.100+ estrellas en GitHub al momento de esta reseña (la interfaz de GitHub muestra la insignia redondeada "1.1k" en lugar de un número exacto)',
         ],
-        note: 'Dado que el nombre "web-search-mcp" es reutilizado por varios proyectos de GitHub separados y no relacionados (incluidos otros con distintos nombres de usuario), verifica que estás viendo específicamente github.com/mrkrsl/web-search-mcp antes de instalarlo — otros repositorios con el mismo nombre tienen conjuntos de funciones y pasos de configuración diferentes.',
+        note: 'Dado que el nombre de proyecto "web-search-mcp" es reutilizado por varios proyectos de GitHub separados y no relacionados (incluidos otros con distintos nombres de usuario), verifica que estás viendo específicamente github.com/mrkrsl/web-search-mcp antes de instalarlo — otros repositorios con el mismo nombre tienen conjuntos de funciones y pasos de configuración diferentes.',
       },
       whatItDoes: {
         id: 'what-it-does',
@@ -1575,7 +1563,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Esta é uma ferramenta auto-hospedada, não privada/offline: ela busca resultados ao vivo de mecanismos de busca externos pela internet toda vez que é executada',
           'Expõe três ferramentas MCP ao modelo conectado: full-web-search (busca mais conteúdo de página extraído), get-web-search-summaries (resultados de busca sem conteúdo completo) e get-single-web-page-content (extração de conteúdo de uma URL específica)',
           'Passos de configuração documentados para LM Studio e LibreChat, incluindo um caminho via Docker para o LibreChat; utilizável com qualquer cliente que fale MCP',
-          'Esta entrada do diretório o lista como ferramenta complementar do [Local LLM Software Directory](/pt/directory) na categoria de frameworks de agentes / servidores de uso de ferramentas',
         ],
         callouts: [
           { type: 'note', text: 'Esta avaliação é baseada no próprio repositório GitHub do projeto, seu README e sua documentação de configuração para LM Studio/LibreChat. Não se afirma que a PromptQuorum realizou seu próprio benchmark prático de latência ou precisão de busca, e o web-search-mcp não é descrito como privado ou offline — sua função principal é buscar resultados ao vivo de mecanismos de busca públicos pela internet.' },
@@ -1591,9 +1578,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licença: MIT, confirmada pelo arquivo LICENSE do repositório',
           'Linguagem/ambiente de execução: TypeScript, exigindo Node.js 18.0.0+ e npm 8.0.0+ conforme os requisitos declarados pelo projeto',
           'Financiamento: nenhuma rodada de financiamento, investidor ou apoio comercial foi encontrado para esta avaliação — trate-o como um projeto de código aberto mantido de forma independente pela comunidade',
-          'Escala: aproximadamente 1.100+ estrelas no GitHub no momento desta avaliação (a interface do GitHub mostra o selo arredondado "1.1k" em vez de um número exato)',
         ],
-        note: 'Como o nome "web-search-mcp" é reutilizado por vários projetos separados e não relacionados no GitHub (incluindo entradas sob outros nomes de usuário), verifique se você está vendo especificamente o github.com/mrkrsl/web-search-mcp antes de instalar — outros repositórios com o mesmo nome têm conjuntos de recursos e passos de configuração diferentes.',
+        note: 'Como o nome de projeto "web-search-mcp" é reutilizado por vários projetos separados e não relacionados no GitHub (incluindo entradas sob outros nomes de usuário), verifique se você está vendo especificamente o github.com/mrkrsl/web-search-mcp antes de instalar — outros repositórios com o mesmo nome têm conjuntos de recursos e passos de configuração diferentes.',
       },
       whatItDoes: {
         id: 'what-it-does',
@@ -1826,7 +1812,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'هذه أداة ذاتية الاستضافة، وليست خاصة أو غير متصلة بالإنترنت: فهي تجلب نتائج مباشرة من محركات بحث خارجية عبر الإنترنت في كل مرة تعمل فيها',
           'يوفّر للنموذج المتصل ثلاث أدوات MCP: full-web-search (بحث مع محتوى صفحة مستخرَج)، وget-web-search-summaries (نتائج بحث دون محتوى كامل)، وget-single-web-page-content (استخراج محتوى من رابط واحد محدد)',
           'خطوات إعداد موثّقة لـ LM Studio وLibreChat، بما في ذلك مسار عبر Docker لـ LibreChat؛ قابل للاستخدام مع أي عميل يتحدث MCP',
-          'يُدرَج هذا العنصر في الدليل كأداة مكمّلة لـ[Local LLM Software Directory](/ar/directory) ضمن فئة أطر عمل الوكلاء / خوادم استخدام الأدوات',
         ],
         callouts: [
           { type: 'note', text: 'تستند هذه المراجعة إلى مستودع GitHub الخاص بالمشروع نفسه، وملف README الخاص به، ووثائقه المتعلقة بإعداد LM Studio/LibreChat. لا تدّعي هذه المراجعة أن PromptQuorum أجرت اختباراً عملياً خاصاً بها لقياس زمن استجابة البحث أو دقته، ولا تصف web-search-mcp بأنه خاص أو غير متصل بالإنترنت — فوظيفته الأساسية هي جلب نتائج مباشرة من محركات بحث عامة عبر الإنترنت.' },
@@ -1842,9 +1827,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الترخيص: MIT، تم تأكيده عبر ملف LICENSE الخاص بالمستودع',
           'اللغة/بيئة التشغيل: TypeScript، يتطلب Node.js 18.0.0 أو أحدث وnpm 8.0.0 أو أحدث وفق المتطلبات المعلنة من المشروع',
           'التمويل: لم يُعثَر على أي جولة تمويل أو مستثمر أو دعم تجاري لهذه المراجعة — تعامل معه كمشروع مفتوح المصدر يديره المجتمع بشكل مستقل',
-          'الحجم: نحو 1,100 نجمة أو أكثر على GitHub وقت كتابة هذه المراجعة (تعرض واجهة GitHub شارة "1.1k" المقرَّبة بدلاً من عدد دقيق)',
         ],
-        note: 'نظراً لأن الاسم "web-search-mcp" يُعاد استخدامه في عدة مشاريع GitHub منفصلة وغير مرتبطة (بما في ذلك عناصر تحت أسماء مستخدمين أخرى)، تحقق من أنك تنظر تحديداً إلى github.com/mrkrsl/web-search-mcp قبل التثبيت — إذ إن المستودعات الأخرى التي تحمل الاسم نفسه لها مجموعات ميزات وخطوات إعداد مختلفة.',
+        note: 'نظراً لأن اسم المشروع "web-search-mcp" يُعاد استخدامه في عدة مشاريع GitHub منفصلة وغير مرتبطة (بما في ذلك عناصر تحت أسماء مستخدمين أخرى)، تحقق من أنك تنظر تحديداً إلى github.com/mrkrsl/web-search-mcp قبل التثبيت — إذ إن المستودعات الأخرى التي تحمل الاسم نفسه لها مجموعات ميزات وخطوات إعداد مختلفة.',
       },
       whatItDoes: {
         id: 'what-it-does',
@@ -2077,7 +2061,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이것은 자체 호스팅 도구이며 비공개/오프라인 도구가 아닙니다: 실행할 때마다 인터넷을 통해 외부 검색 엔진에서 실시간 결과를 가져옵니다',
           '연결된 모델에 3가지 MCP 도구를 제공합니다: full-web-search(검색 및 추출된 페이지 콘텐츠), get-web-search-summaries(전체 콘텐츠가 없는 검색 결과), get-single-web-page-content(지정된 URL에서 콘텐츠 추출)',
           'LM Studio 및 LibreChat용 문서화된 설정 단계 제공(LibreChat의 경우 Docker 경로 포함); MCP를 지원하는 모든 클라이언트에서 사용 가능',
-          '이 디렉터리 항목은 에이전트 프레임워크/도구 사용 서버 카테고리에서 [Local LLM Software Directory](/ko/directory)의 보조 도구로 나열됩니다',
         ],
         callouts: [
           { type: 'note', text: '이 리뷰는 해당 프로젝트 자체의 GitHub 저장소, README, LM Studio/LibreChat 설정 관련 문서를 기반으로 작성되었습니다. PromptQuorum이 검색 지연 시간이나 정확성에 대해 자체 실측 벤치마크를 수행했다고 주장하지 않으며, web-search-mcp를 비공개 또는 오프라인이라고 설명하지도 않습니다 — 이 도구의 핵심 기능은 인터넷을 통해 공개 검색 엔진에서 실시간 결과를 가져오는 것입니다.' },
@@ -2093,9 +2076,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '라이선스: MIT, 저장소의 LICENSE 파일을 통해 확인됨',
           '언어/런타임: TypeScript. 프로젝트가 명시한 요구 사항에 따라 Node.js 18.0.0 이상과 npm 8.0.0 이상이 필요',
           '자금 조달: 이 리뷰를 위해 조사한 결과 자금 조달 라운드, 투자자, 상업적 지원은 발견되지 않았습니다 — 커뮤니티가 독립적으로 유지 관리하는 오픈소스 프로젝트로 간주해야 합니다',
-          '규모: 이 리뷰 작성 시점 기준 약 1,100개 이상의 GitHub 스타(GitHub UI는 정확한 숫자 대신 반올림된 "1.1k" 배지를 표시)',
         ],
-        note: '"web-search-mcp"라는 모델명은 다른 사용자명으로 등록된 항목을 포함해 여러 개의 서로 무관한 별도 GitHub 프로젝트에서 재사용되고 있으므로, 설치 전 반드시 github.com/mrkrsl/web-search-mcp를 보고 있는지 구체적으로 확인하십시오 — 동일한 이름의 다른 저장소는 기능 구성과 설정 단계가 다릅니다.',
+        note: '"web-search-mcp"라는 프로젝트명은 다른 사용자명으로 등록된 항목을 포함해 여러 개의 서로 무관한 별도 GitHub 프로젝트에서 재사용되고 있으므로, 설치 전 반드시 github.com/mrkrsl/web-search-mcp를 보고 있는지 구체적으로 확인하십시오 — 동일한 이름의 다른 저장소는 기능 구성과 설정 단계가 다릅니다.',
       },
       whatItDoes: {
         id: 'what-it-does',

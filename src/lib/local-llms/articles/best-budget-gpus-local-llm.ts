@@ -78,7 +78,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Price bases differ:** the 3060 figure is sold listings; the other cards are asking or retail listings. We label each one.',
           '**RTX 3060 6GB**: Limited to 3B models (Phi-4 Mini, Llama 3.2 3B). Too tight for 7B.',
           '**Models for 12 GB, in our view:** Qwen3 14B (~9 GB) for general use, Qwen3 8B for coding, DeepSeek-R1 7B for reasoning.',
-          '**Skip if:** You want 70B models, Llama 4 Scout (needs ~55 GB), or 13B at Q8 — you need 24GB+ (RTX 4090).',
+          '**Skip if:** You want 13B at Q8 (plan 16 GB or more), or 70B models or Llama 4 Scout (~55 GB; plan 48–64 GB or more, via multiple GPUs or unified memory).',
         ],
       },
       'rtx-3060-12gb': {
@@ -86,7 +86,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Can You Run on RTX 3060 12GB?',
         snippetBlocks: [
           { type: 'one-sentence', text: 'In 12 GB, the RTX 3060 holds Qwen3 14B at Q4 (about 9 GB), Qwen3 8B (about 7 GB) and common 7B models.' },
-          { type: 'plain-terms', text: 'The RTX 3060 12 GB has 12 gigabytes of video memory — enough for AI models up to about 14 billion parameters. Larger models will not fit and will run slowly.' },
+          { type: 'plain-terms', text: 'The RTX 3060 12 GB has 12 gigabytes of video memory — enough for AI models up to about 14 billion parameters. Larger models will not fit fully and will run slowly with CPU offload.' },
         ],
         content: [
           '**In our assessment the RTX 3060 12GB is the most balanced used budget GPU for local LLMs, based on VRAM, CUDA support and sold prices.** 12GB VRAM fits every 7B model at Q4/Q5 quantization, and most 13B models at Q4. For detailed guidance on VRAM requirements across model sizes, see the [VRAM requirements guide →](/local-llms/how-much-vram-local-llm). Here are models that fit, with approximate VRAM use:',
@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bases de precio distintas:** el dato de la 3060 son ventas cerradas; los demás, precios pedidos o de tienda. Cada uno está señalado.',
           '**RTX 3060 6GB**: Limitada a modelos 3B (Phi-4 Mini, Llama 3.2 3B). Insuficiente para 7B.',
           '**Modelos para 12 GB, en nuestra opinión:** Qwen3 14B (~9 GB) para uso general, Qwen3 8B para código, DeepSeek-R1 7B para razonamiento.',
-          '**Descártalo si:** quieres modelos de 70B, Llama 4 Scout (necesita ~55 GB) o 13B en Q8 — necesitas 24GB+ (RTX 4090).',
+          '**Descártalo si:** quieres 13B en Q8 (calcula 16 GB o más), o modelos de 70B o Llama 4 Scout (~55 GB; calcula 48–64 GB o más, con varias GPU o memoria unificada).',
         ],
       },
       'rtx-3060-12gb': {
@@ -849,7 +849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**أسس أسعار مختلفة:** رقم 3060 من مبيعات مكتملة، والبقية أسعار طلب أو تجزئة، وكلها موضحة.',
           '**RTX 3060 6GB**: محدودة بنماذج 3B (Phi-4 Mini، Llama 3.2 3B). غير كافية لـ 7B.',
           '**نماذج لـ 12 GB في رأينا:** Qwen3 14B (~9 GB) للاستخدام العام، وQwen3 8B للبرمجة، وDeepSeek-R1 7B للاستدلال.',
-          '**تجاهلها إذا:** أردت نماذج 70B، أو Llama 4 Scout (يحتاج ~55 GB)، أو 13B بصيغة Q8 — تحتاج إلى 24GB+ (RTX 4090).',
+          '**تجاهلها إذا:** أردت 13B بصيغة Q8 (خطّط لـ16 GB أو أكثر)، أو نماذج 70B أو Llama 4 Scout (نحو 55 GB؛ خطّط لـ48–64 GB أو أكثر، عبر عدة معالجات رسومية أو ذاكرة موحدة).',
         ],
       },
       'rtx-3060-12gb': {
@@ -1234,7 +1234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bases de preço diferentes:** o número da 3060 são vendas concluídas; os demais, preços pedidos ou de loja. Cada um é identificado.',
           '**RTX 3060 6 GB**: Limitada a modelos 3B (Phi-4 Mini, Llama 3.2 3B). Insuficiente para 7B.',
           '**Modelos para 12 GB, na nossa opinião:** Qwen3 14B (~9 GB) no uso geral, Qwen3 8B para código, DeepSeek-R1 7B para raciocínio.',
-          '**Descarte se:** você quiser modelos de 70B, Llama 4 Scout (precisa de ~55 GB) ou 13B em Q8 — você precisa de 24 GB+ (RTX 4090).',
+          '**Descarte se:** você quiser 13B em Q8 (planeje 16 GB ou mais), ou modelos de 70B ou Llama 4 Scout (~55 GB; planeje 48–64 GB ou mais, com várias GPUs ou memória unificada).',
         ],
       },
       'rtx-3060-12gb': {
@@ -1244,7 +1244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'one-sentence', text: 'Em 12 GB, a RTX 3060 comporta o Qwen3 14B em Q4 (cerca de 9 GB), o Qwen3 8B (cerca de 7 GB) e os modelos 7B comuns.' },
           {
             type: 'plain-terms',
-            text: 'A RTX 3060 12 GB tem 12 gigabytes de memória de vídeo — suficiente para modelos de IA de até cerca de 14 bilhões de parâmetros. Modelos maiores não cabem e rodam devagar.',
+            text: 'A RTX 3060 12 GB tem 12 gigabytes de memória de vídeo — suficiente para modelos de IA de até cerca de 14 bilhões de parâmetros. Modelos maiores não cabem por inteiro e rodam devagar com descarregamento para a CPU.',
           },
         ],
         content: [
@@ -1653,7 +1653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Unterschiedliche Preisbasis:** Der Wert der 3060 stammt aus Verkäufen, die übrigen aus Angebots- oder Handelspreisen. Jeder ist gekennzeichnet.',
           '**RTX 3060 6GB**: Auf 3B-Modelle beschränkt (Phi-4 Mini, Llama 3.2 3B). Zu knapp für 7B.',
           '**Modelle für 12 GB, aus unserer Sicht:** Qwen3 14B (ca. 9 GB) allgemein, Qwen3 8B zum Programmieren, DeepSeek-R1 7B fürs Reasoning.',
-          '**Überspringen, wenn:** Sie 70B-Modelle, Llama 4 Scout (benötigt ca. 55 GB) oder 13B bei Q8 wollen — dann brauchen Sie 24 GB+ (RTX 4090).',
+          '**Überspringen, wenn:** Sie 13B bei Q8 wollen (dafür 16 GB oder mehr einplanen) oder 70B-Modelle bzw. Llama 4 Scout (ca. 55 GB; dafür 48–64 GB oder mehr einplanen, per Multi-GPU oder Unified Memory).',
         ],
       },
       'rtx-3060-12gb': {
@@ -2038,7 +2038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bases de prix différentes :** le chiffre de la 3060 vient de ventes conclues, les autres de prix demandés ou en magasin. Chacun est indiqué.',
           '**RTX 3060 6GB** : limitée aux modèles 3B (Phi-4 Mini, Llama 3.2 3B). Trop juste pour le 7B.',
           '**Modèles pour 12 Go, à notre avis :** Qwen3 14B (~9 Go) en usage général, Qwen3 8B pour le code, DeepSeek-R1 7B pour le raisonnement.',
-          '**À éviter si :** vous visez des modèles 70B, Llama 4 Scout (~55 GB) ou du 13B en Q8 — il vous faut 24GB+ (RTX 4090).',
+          '**À éviter si :** vous visez du 13B en Q8 (prévoyez 16 Go ou plus), ou des modèles 70B ou Llama 4 Scout (~55 Go ; prévoyez 48 à 64 Go ou plus, en multi-GPU ou mémoire unifiée).',
         ],
       },
       'rtx-3060-12gb': {
@@ -2434,7 +2434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**価格の基準は異なります：**3060は成約データ、ほかは提示価格や小売価格で、それぞれ明記しています。',
           '**RTX 3060 6GB**：3Bモデルのみ（Phi-4 Mini、Llama 3.2 3B）。7Bには不足。',
           '**12GB向けのモデル（当社の見解）：**汎用はQwen3 14B（約9GB）、コーディングはQwen3 8B、推論はDeepSeek-R1 7Bです。',
-          '**対象外：** 70Bモデル、Llama 4 Scout（~55GB必要）、13B Q8が必要な場合は24GB以上（RTX 4090）が必要。',
+          '**対象外：** 13BのQ8を使いたい場合（16GB以上が目安）、または70BモデルやLlama 4 Scout（約55GB）を使いたい場合（複数GPUかユニファイドメモリで48〜64GB以上が目安）。',
         ],
       },
       'rtx-3060-12gb': {
@@ -2442,7 +2442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX 3060 12GBで何が動く？',
         snippetBlocks: [
           { type: 'one-sentence', text: 'RTX 3060の12GBには、Q4のQwen3 14B（約9GB）、Qwen3 8B（約7GB）、一般的な7Bモデルが収まります。' },
-          { type: 'plain-terms', text: 'RTX 3060 12GBは12ギガバイトのビデオメモリを搭載しており、約140億パラメータまでのAIモデルに十分です。それより大きなモデルは収まらず、動作が遅くなります。' },
+          { type: 'plain-terms', text: 'RTX 3060 12GBは12ギガバイトのビデオメモリを搭載しており、約140億パラメータまでのAIモデルに十分です。それより大きなモデルはVRAMに収まりきらず、CPUオフロードになるため動作が遅くなります。' },
         ],
         content: [
           '**当社の評価では、VRAM、CUDA対応、成約価格の点でRTX 3060 12GBがローカルLLM向けの中古バジェットGPUとして最もバランスが取れています。**12GBのVRAMにはQ4/Q5の7Bモデルすべてと、Q4のほとんどの13Bモデルが収まります。詳しくは[VRAM要件ガイド →](/ja/local-llms/how-much-vram-local-llm)をご覧ください。収まるモデルとおおよそのVRAM使用量は次のとおりです。',
@@ -2856,7 +2856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**价格依据不同：**3060为成交数据，其他为挂牌价或零售价，均已标注。',
           '**RTX 3060 6GB**：仅限3B模型（Phi-4 Mini、Llama 3.2 3B）。7B不够用。',
           '**本站认为适合12GB的模型：**通用用Qwen3 14B（约9GB），编程用Qwen3 8B，推理用DeepSeek-R1 7B。',
-          '**不适合：** 需要70B模型、Llama 4 Scout（需~55GB）或13B Q8的用户——需要24GB+（RTX 4090）。',
+          '**不适合：** 需要13B Q8（建议16GB或以上），或需要70B模型、Llama 4 Scout（约55GB；建议通过多GPU或统一内存达到48–64GB或以上）的用户。',
         ],
       },
       'rtx-3060-12gb': {
@@ -2864,7 +2864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX 3060 12GB能运行什么？',
         snippetBlocks: [
           { type: 'one-sentence', text: 'RTX 3060的12GB可装下Q4的Qwen3 14B（约9GB）、Qwen3 8B（约7GB）和常见7B模型。' },
-          { type: 'plain-terms', text: 'RTX 3060 12GB拥有12GB显存——足以运行参数量约140亿以内的AI模型。更大的模型无法装入，运行速度会很慢。' },
+          { type: 'plain-terms', text: 'RTX 3060 12GB拥有12GB显存——足以运行参数量约140亿以内的AI模型。更大的模型无法完全装入显存，需要卸载到CPU，运行速度会很慢。' },
         ],
         content: [
           '**据我们评估，从显存、CUDA支持和成交价看，RTX 3060 12GB是本地LLM中最均衡的二手预算显卡。**12GB显存可装下所有7B模型的Q4/Q5和大多数13B模型的Q4。详见[显存需求指南 →](/zh/local-llms/how-much-vram-local-llm)。以下是能装下的模型及大致显存占用：',
@@ -3212,7 +3212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**가격 근거가 다릅니다:** 3060 수치는 체결 데이터, 나머지는 호가나 소매가이며 각각 표시했습니다.',
           '**RTX 3060 6GB**: 3B 모델(Phi-4 Mini, Llama 3.2 3B)만 지원합니다. 7B 모델에는 용량이 부족합니다.',
           '**저희가 보기에 12GB에 맞는 모델:** 범용은 Qwen3 14B(약 9GB), 코딩은 Qwen3 8B, 추론은 DeepSeek-R1 7B입니다.',
-          '**이 GPU가 적합하지 않은 경우:** 70B 모델, Llama 4 Scout(~55GB 필요), 또는 13B Q8 실행을 원하신다면 24GB 이상(RTX 4090)이 필요합니다.',
+          '**이 GPU가 적합하지 않은 경우:** 13B Q8을 실행하려는 경우(16GB 이상 권장), 또는 70B 모델이나 Llama 4 Scout(~55GB)를 원하는 경우(멀티 GPU 또는 통합 메모리로 48–64GB 이상 권장).',
         ],
       },
       'rtx-3060-12gb': {

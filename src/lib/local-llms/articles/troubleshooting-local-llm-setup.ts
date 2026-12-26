@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**\"Model not found\" means the name in your command does not match a downloaded model.** Ollama model names include tags, and the name must match what `ollama list` shows."
         ],
-        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" and \"llama3.2:3b\" are different entries",
+        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" means llama3.2:latest (currently the 3B model); other sizes need their own tag, e.g. llama3.2:1b",
         "codeLanguage": "bash"
       },
       "error6": {
@@ -222,7 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "error-9-port-already-in-use",
         "title": "Error 9: \"Address Already in Use\" -- Port Conflict",
         "content": "**\"Address already in use\" means another process holds port 11434 (Ollama) or 1234 (LM Studio).** Find the process, stop it, or run on another port. Bind to `127.0.0.1` rather than `0.0.0.0` unless you want other devices on the network to reach the API.",
-        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# Stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
+        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# macOS/Linux: stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Windows (cmd): stop it by process ID\ntaskkill /PID <PID> /F\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
         "codeLanguage": "bash"
       },
       "error10": {
@@ -328,7 +328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Confusing out-of-memory errors with hardware failure.** The error means the model does not fit; use a smaller model, a lower quantization or a shorter context.",
           "**Not checking where the model runs.** `ollama ps` shows whether a model is on the GPU, the CPU or split, before you change anything else.",
           "**Copying driver numbers from old guides.** Check the current Ollama or LM Studio documentation for your GPU, and `nvidia-smi` for your own driver.",
-          "**Using a wrong tag in Ollama.** `llama3.2` and `llama3.2:3b` are different tags. Run `ollama list` to see the exact names.",
+          "**Using a wrong tag in Ollama.** `llama3.2` means `llama3.2:latest`, currently the same model as `llama3.2:3b`; other sizes such as `llama3.2:1b` need their own tag. Run `ollama list` to see the exact names.",
           "**Not restarting Ollama after a driver update.** Ollama detects the GPU at startup, so restart it after updating the driver.",
           "**Exposing the API by accident.** Binding to `0.0.0.0` makes the API reachable from the network; use `127.0.0.1` for local use."
         ]
@@ -504,7 +504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**\"Model not found\" bedeutet, dass der Name in Ihrem Befehl keinem heruntergeladenen Modell entspricht.** Ollama-Modellnamen enthalten Tags, und der Name muss zu dem passen, was `ollama list` anzeigt."
         ],
-        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" and \"llama3.2:3b\" are different entries",
+        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" means llama3.2:latest (currently the 3B model); other sizes need their own tag, e.g. llama3.2:1b",
         "codeLanguage": "bash"
       },
       "error6": {
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "error-9-port-already-in-use",
         "title": "Fehler 9: \"Address already in use\" -- Portkonflikt",
         "content": "**\"Address already in use\" bedeutet, dass ein anderer Prozess Port 11434 (Ollama) oder 1234 (LM Studio) belegt.** Suchen Sie den Prozess, beenden Sie ihn oder starten Sie auf einem anderen Port. Binden Sie an `127.0.0.1` statt an `0.0.0.0`, außer andere Geräte im Netzwerk sollen die API erreichen.",
-        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# Stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
+        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# macOS/Linux: stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Windows (cmd): stop it by process ID\ntaskkill /PID <PID> /F\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
         "codeLanguage": "bash"
       },
       "error10": {
@@ -669,7 +669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**OOM-Fehler mit Hardwaredefekt verwechseln.** Der Fehler bedeutet, dass das Modell nicht passt; nehmen Sie ein kleineres Modell, eine niedrigere Quantisierung oder einen kürzeren Kontext.",
           "**Nicht prüfen, wo das Modell läuft.** `ollama ps` zeigt, ob ein Modell auf GPU, CPU oder geteilt läuft, bevor Sie etwas anderes ändern.",
           "**Treibernummern aus alten Anleitungen übernehmen.** Prüfen Sie die aktuelle Dokumentation von Ollama oder LM Studio für Ihre GPU und `nvidia-smi` für Ihren eigenen Treiber.",
-          "**Falschen Tag in Ollama verwenden.** `llama3.2` und `llama3.2:3b` sind verschiedene Tags. `ollama list` zeigt die genauen Namen.",
+          "**Falschen Tag in Ollama verwenden.** `llama3.2` steht für `llama3.2:latest`, derzeit dasselbe Modell wie `llama3.2:3b`; andere Größen wie `llama3.2:1b` brauchen ihren eigenen Tag. `ollama list` zeigt die genauen Namen.",
           "**Ollama nach einem Treiber-Update nicht neu starten.** Ollama erkennt die GPU beim Start; starten Sie es nach dem Treiber-Update neu.",
           "**Die API versehentlich freigeben.** Das Binden an `0.0.0.0` macht die API im Netzwerk erreichbar; nutzen Sie `127.0.0.1` für den lokalen Einsatz."
         ]
@@ -845,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**« Model not found » signifie que le nom dans votre commande ne correspond à aucun modèle téléchargé.** Les noms de modèles Ollama incluent des tags, et le nom doit correspondre à ce qu'affiche `ollama list`."
         ],
-        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" and \"llama3.2:3b\" are different entries",
+        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" means llama3.2:latest (currently the 3B model); other sizes need their own tag, e.g. llama3.2:1b",
         "codeLanguage": "bash"
       },
       "error6": {
@@ -904,7 +904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "error-9-port-already-in-use",
         "title": "Erreur 9 : « Address already in use » -- conflit de port",
         "content": "**« Address already in use » signifie qu'un autre processus occupe le port 11434 (Ollama) ou 1234 (LM Studio).** Trouvez le processus, arrêtez-le ou lancez sur un autre port. Liez-vous à `127.0.0.1` plutôt qu'à `0.0.0.0`, sauf si d'autres appareils du réseau doivent accéder à l'API.",
-        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# Stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
+        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# macOS/Linux: stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Windows (cmd): stop it by process ID\ntaskkill /PID <PID> /F\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
         "codeLanguage": "bash"
       },
       "error10": {
@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Confondre une erreur de mémoire avec une panne matérielle.** L'erreur signifie que le modèle ne tient pas ; utilisez un modèle plus petit, une quantification plus basse ou un contexte plus court.",
           "**Ne pas vérifier où le modèle s'exécute.** `ollama ps` indique si un modèle est sur le GPU, le CPU ou réparti, avant de changer autre chose.",
           "**Copier des numéros de pilote de vieux guides.** Consultez la documentation actuelle d'Ollama ou de LM Studio pour votre GPU, et `nvidia-smi` pour votre propre pilote.",
-          "**Utiliser un mauvais tag dans Ollama.** `llama3.2` et `llama3.2:3b` sont des tags différents. `ollama list` affiche les noms exacts.",
+          "**Utiliser un mauvais tag dans Ollama.** `llama3.2` désigne `llama3.2:latest`, actuellement le même modèle que `llama3.2:3b` ; les autres tailles, comme `llama3.2:1b`, exigent leur propre tag. `ollama list` affiche les noms exacts.",
           "**Ne pas redémarrer Ollama après une mise à jour du pilote.** Ollama détecte le GPU au démarrage ; redémarrez-le après la mise à jour.",
           "**Exposer l'API par accident.** Lier à `0.0.0.0` rend l'API accessible depuis le réseau ; utilisez `127.0.0.1` en usage local."
         ]
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**\"Model not found\" significa que el nombre de tu comando no coincide con un modelo descargado.** Los nombres de modelos de Ollama incluyen etiquetas, y el nombre debe coincidir con lo que muestra `ollama list`."
         ],
-        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" and \"llama3.2:3b\" are different entries",
+        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" means llama3.2:latest (currently the 3B model); other sizes need their own tag, e.g. llama3.2:1b",
         "codeLanguage": "bash"
       },
       "error6": {
@@ -1245,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "error-9-port-already-in-use",
         "title": "Error 9: \"Address already in use\" -- conflicto de puerto",
         "content": "**\"Address already in use\" significa que otro proceso ocupa el puerto 11434 (Ollama) o 1234 (LM Studio).** Encuentra el proceso, deténlo o ejecuta en otro puerto. Enlaza a `127.0.0.1` y no a `0.0.0.0`, salvo que otros dispositivos de la red deban acceder a la API.",
-        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# Stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
+        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# macOS/Linux: stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Windows (cmd): stop it by process ID\ntaskkill /PID <PID> /F\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
         "codeLanguage": "bash"
       },
       "error10": {
@@ -1351,7 +1351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Confundir un error de memoria con un fallo de hardware.** El error significa que el modelo no cabe; usa un modelo más pequeño, una cuantización menor o un contexto más corto.",
           "**No comprobar dónde se ejecuta el modelo.** `ollama ps` muestra si un modelo está en la GPU, la CPU o repartido, antes de cambiar nada más.",
           "**Copiar números de controlador de guías antiguas.** Consulta la documentación actual de Ollama o LM Studio para tu GPU y `nvidia-smi` para tu propio controlador.",
-          "**Usar una etiqueta equivocada en Ollama.** `llama3.2` y `llama3.2:3b` son etiquetas distintas. `ollama list` muestra los nombres exactos.",
+          "**Usar una etiqueta equivocada en Ollama.** `llama3.2` equivale a `llama3.2:latest`, actualmente el mismo modelo que `llama3.2:3b`; otros tamaños, como `llama3.2:1b`, necesitan su propia etiqueta. `ollama list` muestra los nombres exactos.",
           "**No reiniciar Ollama tras actualizar el controlador.** Ollama detecta la GPU al iniciar; reinícialo después de actualizar.",
           "**Exponer la API por accidente.** Enlazar a `0.0.0.0` hace la API accesible desde la red; usa `127.0.0.1` para uso local."
         ]
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**\"Model not found\" significa que o nome no seu comando não corresponde a um modelo baixado.** Os nomes de modelos do Ollama incluem tags, e o nome deve coincidir com o que `ollama list` mostra."
         ],
-        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" and \"llama3.2:3b\" are different entries",
+        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" means llama3.2:latest (currently the 3B model); other sizes need their own tag, e.g. llama3.2:1b",
         "codeLanguage": "bash"
       },
       "error6": {
@@ -1586,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "error-9-port-already-in-use",
         "title": "Erro 9: \"Address already in use\" -- conflito de porta",
         "content": "**\"Address already in use\" significa que outro processo ocupa a porta 11434 (Ollama) ou 1234 (LM Studio).** Encontre o processo, encerre-o ou rode em outra porta. Associe a `127.0.0.1` em vez de `0.0.0.0`, a menos que outros dispositivos da rede precisem acessar a API.",
-        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# Stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
+        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# macOS/Linux: stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Windows (cmd): stop it by process ID\ntaskkill /PID <PID> /F\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
         "codeLanguage": "bash"
       },
       "error10": {
@@ -1692,7 +1692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Confundir erro de memória com defeito de hardware.** O erro significa que o modelo não cabe; use um modelo menor, uma quantização mais baixa ou um contexto mais curto.",
           "**Não verificar onde o modelo roda.** `ollama ps` mostra se um modelo está na GPU, na CPU ou dividido, antes de você mudar qualquer outra coisa.",
           "**Copiar números de driver de guias antigos.** Consulte a documentação atual do Ollama ou do LM Studio para a sua GPU e `nvidia-smi` para o seu próprio driver.",
-          "**Usar a tag errada no Ollama.** `llama3.2` e `llama3.2:3b` são tags diferentes. `ollama list` mostra os nomes exatos.",
+          "**Usar a tag errada no Ollama.** `llama3.2` equivale a `llama3.2:latest`, atualmente o mesmo modelo que `llama3.2:3b`; outros tamanhos, como `llama3.2:1b`, precisam da própria tag. `ollama list` mostra os nomes exatos.",
           "**Não reiniciar o Ollama após atualizar o driver.** O Ollama detecta a GPU na inicialização; reinicie-o depois da atualização.",
           "**Expor a API sem querer.** Associar a `0.0.0.0` torna a API acessível pela rede; use `127.0.0.1` para uso local."
         ]
@@ -1868,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**「Model not found」は、コマンドのモデル名がダウンロード済みのモデルと一致しないという意味です。** Ollamaのモデル名にはタグが含まれ、`ollama list` の表示と一致する必要があります。"
         ],
-        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" and \"llama3.2:3b\" are different entries",
+        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" means llama3.2:latest (currently the 3B model); other sizes need their own tag, e.g. llama3.2:1b",
         "codeLanguage": "bash"
       },
       "error6": {
@@ -1927,7 +1927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "error-9-port-already-in-use",
         "title": "エラー9：「Address already in use」（ポート競合）",
         "content": "**「Address already in use」は、別のプロセスがポート11434（Ollama）または1234（LM Studio）を使っているという意味です。** プロセスを見つけて停止するか、別のポートで起動します。ネットワーク上の他の機器にAPIを公開したい場合を除き、`0.0.0.0` ではなく `127.0.0.1` にバインドしてください。",
-        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# Stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
+        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# macOS/Linux: stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Windows (cmd): stop it by process ID\ntaskkill /PID <PID> /F\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
         "codeLanguage": "bash"
       },
       "error10": {
@@ -2033,7 +2033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**メモリ不足エラーをハードウェア故障と取り違える。** モデルが収まらないという意味です。小さいモデル、低い量子化、短いコンテキストを使います。",
           "**モデルの動作場所を確認しない。** 他を変更する前に、`ollama ps` でGPU・CPU・分割のどれかを確認します。",
           "**古いガイドのドライバー番号をそのまま使う。** 自分のGPUについて現在のOllamaやLM Studioのドキュメントを確認し、自分のドライバーは `nvidia-smi` で確認します。",
-          "**Ollamaで誤ったタグを使う。** `llama3.2` と `llama3.2:3b` は別のタグです。`ollama list` で正確な名前を確認します。",
+          "**Ollamaで誤ったタグを使う。** `llama3.2` は `llama3.2:latest` を指し、現在は `llama3.2:3b` と同じモデルです。`llama3.2:1b` などほかのサイズには専用のタグが必要です。`ollama list` で正確な名前を確認します。",
           "**ドライバー更新後にOllamaを再起動しない。** OllamaはGPUを起動時に検出するため、更新後は再起動します。",
           "**APIを意図せず公開する。** `0.0.0.0` にバインドするとネットワークからAPIに届きます。ローカル利用では `127.0.0.1` を使います。"
         ]
@@ -2209,7 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**“Model not found”表示命令中的名称与已下载的模型不匹配。** Ollama的模型名称包含标签，必须与 `ollama list` 显示的一致。"
         ],
-        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" and \"llama3.2:3b\" are different entries",
+        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" means llama3.2:latest (currently the 3B model); other sizes need their own tag, e.g. llama3.2:1b",
         "codeLanguage": "bash"
       },
       "error6": {
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "error-9-port-already-in-use",
         "title": "错误9：“Address already in use”——端口冲突",
         "content": "**“Address already in use”表示另一个进程占用了端口11434（Ollama）或1234（LM Studio）。** 找到该进程并停止它，或改用其他端口运行。除非希望网络中的其他设备访问API，否则请绑定到 `127.0.0.1`，不要绑定到 `0.0.0.0`。",
-        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# Stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
+        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# macOS/Linux: stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Windows (cmd): stop it by process ID\ntaskkill /PID <PID> /F\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
         "codeLanguage": "bash"
       },
       "error10": {
@@ -2374,7 +2374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**把内存不足错误当成硬件故障。** 该错误表示模型放不下；请使用更小的模型、更低的量化或更短的上下文。",
           "**不检查模型在哪里运行。** 在改动其他设置前，先用 `ollama ps` 看模型在GPU、CPU还是拆分运行。",
           "**照抄旧指南里的驱动版本号。** 请查看Ollama或LM Studio针对你的GPU的最新文档，并用 `nvidia-smi` 查看自己的驱动。",
-          "**在Ollama中使用错误的标签。** `llama3.2` 和 `llama3.2:3b` 是不同的标签。用 `ollama list` 查看确切名称。",
+          "**在Ollama中使用错误的标签。** `llama3.2` 即 `llama3.2:latest`，目前与 `llama3.2:3b` 是同一个模型；`llama3.2:1b` 等其他大小需要使用各自的标签。用 `ollama list` 查看确切名称。",
           "**更新驱动后没有重启Ollama。** Ollama在启动时检测GPU，所以更新驱动后要重启它。",
           "**不小心暴露API。** 绑定到 `0.0.0.0` 会让网络中的设备访问到API；本地使用请用 `127.0.0.1`。"
         ]
@@ -2550,7 +2550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**يعني \"Model not found\" أن الاسم في الأمر لا يطابق النموذج الذي نزّلته.** تتضمن أسماء نماذج Ollama الوسم ويجب أن تطابق الاسم الذي يعرضه `ollama list`."
         ],
-        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" and \"llama3.2:3b\" are different entries",
+        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" means llama3.2:latest (currently the 3B model); other sizes need their own tag, e.g. llama3.2:1b",
         "codeLanguage": "bash"
       },
       "error6": {
@@ -2609,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "error-9-port-already-in-use",
         "title": "الخطأ 9: \"Address already in use\" -- تعارض المنفذ",
         "content": "**يعني \"Address already in use\" أن عملية أخرى تستخدم المنفذ 11434 (Ollama) أو 1234 (LM Studio).** ابحث عن العملية وأنهِها أو شغّل على منفذ آخر. اربط على `127.0.0.1` وليس `0.0.0.0` ما لم يكن لازمًا أن تصل أجهزة أخرى في الشبكة إلى API.",
-        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# Stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
+        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# macOS/Linux: stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Windows (cmd): stop it by process ID\ntaskkill /PID <PID> /F\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
         "codeLanguage": "bash"
       },
       "error10": {
@@ -2715,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**اعتبار خطأ نفاد الذاكرة عطلًا في العتاد.** يعني الخطأ أن النموذج لا يتسع. استخدم نموذجًا أصغر أو تكميمًا أقل أو سياقًا أقصر.",
           "**عدم التحقق من مكان تشغيل النموذج.** قبل تغيير أي شيء شغّل `ollama ps` لمعرفة هل يعمل على GPU أو CPU أو موزعًا.",
           "**اتباع أرقام برامج التشغيل من أدلة قديمة.** راجع أحدث وثائق Ollama أو LM Studio لبطاقتك، وتحقق من برنامج التشغيل لديك بـ `nvidia-smi`.",
-          "**استخدام وسم خاطئ في Ollama.** `llama3.2` و`llama3.2:3b` وسمان مختلفان. تحقق من الاسم الدقيق بـ `ollama list`.",
+          "**استخدام وسم خاطئ في Ollama.** `llama3.2` يعني `llama3.2:latest`، وهو حاليًا النموذج نفسه `llama3.2:3b`؛ أما الأحجام الأخرى مثل `llama3.2:1b` فتحتاج إلى وسمها الخاص. تحقق من الاسم الدقيق بـ `ollama list`.",
           "**عدم إعادة تشغيل Ollama بعد تحديث برنامج التشغيل.** يكتشف Ollama وحدات GPU عند بدء التشغيل، لذا أعد تشغيله بعد التحديث.",
           "**كشف API دون قصد.** الربط على `0.0.0.0` يجعل API متاحة على الشبكة. استخدم `127.0.0.1` للاستخدام المحلي."
         ]
@@ -2891,7 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**\"Model not found\"는 명령어의 이름이 다운로드한 모델과 일치하지 않는다는 뜻입니다.** Ollama 모델 이름에는 태그가 포함되며, `ollama list`가 보여 주는 이름과 일치해야 합니다."
         ],
-        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" and \"llama3.2:3b\" are different entries",
+        "codeBlock": "# List all downloaded models\nollama list\n\n# Pull a model if it is missing\nollama pull llama3.2\n\n# Tags matter: \"llama3.2\" means llama3.2:latest (currently the 3B model); other sizes need their own tag, e.g. llama3.2:1b",
         "codeLanguage": "bash"
       },
       "error6": {
@@ -2950,7 +2950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "error-9-port-already-in-use",
         "title": "오류 9: \"Address already in use\" -- 포트 충돌",
         "content": "**\"Address already in use\"는 다른 프로세스가 포트 11434(Ollama) 또는 1234(LM Studio)를 사용 중이라는 뜻입니다.** 프로세스를 찾아 종료하거나 다른 포트로 실행하십시오. 네트워크의 다른 기기가 API에 접근해야 하는 경우가 아니라면 `0.0.0.0`이 아니라 `127.0.0.1`에 바인딩하십시오.",
-        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# Stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
+        "codeBlock": "# macOS/Linux: find what is using port 11434\nlsof -i :11434\n\n# Windows (cmd): find the process ID\nnetstat -ano | findstr :11434\n\n# macOS/Linux: stop it by process ID (use kill -9 only as a last resort)\nkill <PID>\n\n# Windows (cmd): stop it by process ID\ntaskkill /PID <PID> /F\n\n# Or run Ollama on another local port\nOLLAMA_HOST=127.0.0.1:11435 ollama serve",
         "codeLanguage": "bash"
       },
       "error10": {
@@ -3056,7 +3056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**메모리 부족 오류를 하드웨어 고장으로 오해하기.** 이 오류는 모델이 들어가지 않는다는 뜻입니다. 더 작은 모델, 더 낮은 양자화, 더 짧은 컨텍스트를 사용하십시오.",
           "**모델이 어디에서 실행되는지 확인하지 않기.** 다른 것을 바꾸기 전에 `ollama ps`로 GPU, CPU, 분할 여부를 확인하십시오.",
           "**오래된 가이드의 드라이버 번호를 그대로 따르기.** 자신의 GPU에 대한 최신 Ollama 또는 LM Studio 문서를 확인하고, 자신의 드라이버는 `nvidia-smi`로 확인하십시오.",
-          "**Ollama에서 잘못된 태그 사용하기.** `llama3.2`와 `llama3.2:3b`는 다른 태그입니다. `ollama list`로 정확한 이름을 확인하십시오.",
+          "**Ollama에서 잘못된 태그 사용하기.** `llama3.2`는 `llama3.2:latest`를 뜻하며 현재 `llama3.2:3b`와 같은 모델입니다. `llama3.2:1b` 같은 다른 크기는 해당 태그를 지정해야 합니다. `ollama list`로 정확한 이름을 확인하십시오.",
           "**드라이버 업데이트 후 Ollama를 다시 시작하지 않기.** Ollama는 시작할 때 GPU를 검출하므로 업데이트 후 다시 시작하십시오.",
           "**실수로 API를 노출하기.** `0.0.0.0`에 바인딩하면 네트워크에서 API에 접근할 수 있습니다. 로컬 사용에는 `127.0.0.1`을 사용하십시오."
         ]

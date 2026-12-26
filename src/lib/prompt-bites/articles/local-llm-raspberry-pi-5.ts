@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Budget Setup: Raspberry Pi 5 Alone',
         content: [
           '<strong>A bare Raspberry Pi 5 (8GB) runs 1B-3B parameter models at Q4 quantization through Ollama or llama.cpp — models like Llama 3.2 1B, Llama 3.2 3B, or Qwen3 1.7B.</strong> Everything runs on the quad-core CPU: the Pi 5\'s integrated VideoCore GPU is not a practical llama.cpp accelerator, so there is no meaningful GPU speedup on the bare board.',
-          'In <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software\'s January 2026 test</a>, Ollama on the CPU produced about 9-12 tokens per second with 1.5B models and about 4.8 with Llama 3.2 3B — much slower than a desktop GPU, but usable for short queries and experiments.',
+          'In <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software\'s January 2026 test</a>, Ollama on the CPU of a Compute Module 5 produced about 9-12 tokens per second with 1.5B models and about 4.8 with Llama 3.2 3B — much slower than a desktop GPU, but usable for short queries and experiments.',
           'Best for: offline assistants for simple queries, Home Assistant experiments, automation scripts, and learning how local inference works. Buy the 8GB configuration — the 4GB model leaves too little headroom for a model plus Raspberry Pi OS.',
         ],
         affiliateLinks: [
@@ -123,13 +123,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Expect roughly 9-12 tokens per second with 1.5B models and under 5 with a 3B model on the CPU.</strong> These are third-party figures from <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a>, not our measurements: the CPU runs used a Compute Module 5 (same processor as the Pi 5), the NPU runs a Pi 5 2GB with AI HAT+ 2. The reviewer notes the NPU figures may include prompt processing, so they could be slightly low. <a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/">Jeff Geerling</a> also found the CPU of an 8GB Pi 5 faster in most of his tests.',
         ],
-        columns: ['Model', 'Pi CPU', 'AI HAT+ 2'],
+        columns: ['Model', 'Pi CPU (CM5)', 'AI HAT+ 2'],
         rows: [
-          { 'Model': 'DeepSeek-R1 1.5B', 'Pi CPU': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
-          { 'Model': 'Qwen2 1.5B', 'Pi CPU': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
-          { 'Model': 'Qwen2.5 1.5B', 'Pi CPU': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
-          { 'Model': 'Qwen2.5-Coder 1.5B', 'Pi CPU': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
-          { 'Model': 'Llama 3.2 3B', 'Pi CPU': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
+          { 'Model': 'DeepSeek-R1 1.5B', 'Pi CPU (CM5)': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
+          { 'Model': 'Qwen2 1.5B', 'Pi CPU (CM5)': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
+          { 'Model': 'Qwen2.5 1.5B', 'Pi CPU (CM5)': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
+          { 'Model': 'Qwen2.5-Coder 1.5B', 'Pi CPU (CM5)': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
+          { 'Model': 'Llama 3.2 3B', 'Pi CPU (CM5)': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
         ],
       },
       aiHat: {
@@ -235,11 +235,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What is the best LLM for a Raspberry Pi 5?',
-            a: 'Start with Llama 3.2 1B or Qwen3 1.7B if response speed matters, and try Llama 3.2 3B if you prefer a larger model and can wait: in CNX Software\'s CPU test it ran at about 4.8 tokens per second, against roughly 9-12 for 1.5B models.',
+            a: 'Start with Llama 3.2 1B or Qwen3 1.7B if response speed matters, and try Llama 3.2 3B if you prefer a larger model and can wait: in CNX Software\'s CPU test on a Compute Module 5 it ran at about 4.8 tokens per second, against roughly 9-12 for 1.5B models.',
           },
           {
             q: 'Is the AI HAT+ 2 faster than the Raspberry Pi 5 CPU for LLMs?',
-            a: 'Not in the independent tests cited here. CNX Software measured 6.7 tokens per second on the NPU against 9.0 on the CPU with DeepSeek-R1 1.5B, and Jeff Geerling reported the CPU ahead in most cases. Its benefit is offloading the CPU and RAM.',
+            a: 'Not in the independent tests cited here. CNX Software measured 6.7 tokens per second on the NPU against 9.0 on the CPU of a Compute Module 5 with DeepSeek-R1 1.5B, and Jeff Geerling reported the CPU ahead in most cases. Its benefit is offloading the CPU and RAM.',
           },
           {
             q: 'Is a 16GB Raspberry Pi 5 better for local LLMs?',
@@ -366,7 +366,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'إعداد اقتصادي: Raspberry Pi 5 وحده',
         content: [
           '<strong>يشغّل جهاز Raspberry Pi 5 العاري (8GB) نماذج بمعاملات 1B-3B بتكميم Q4 عبر Ollama أو llama.cpp — نماذج مثل Llama 3.2 1B وLlama 3.2 3B وQwen3 1.7B.</strong> كل شيء يعمل على المعالج رباعي النوى: وحدة الرسومات VideoCore المدمجة في Pi 5 ليست مسرّعًا عمليًا لـ llama.cpp، لذا لا توجد زيادة سرعة تُذكر من GPU على اللوح العاري.',
-          'في <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">اختبار CNX Software في يناير 2026</a> أنتج Ollama على المعالج نحو 9-12 رمزًا في الثانية مع نماذج 1.5B ونحو 4.8 مع Llama 3.2 3B، وهذا أبطأ بكثير من بطاقة GPU مكتبية لكنه صالح للأسئلة القصيرة والتجارب.',
+          'في <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">اختبار CNX Software في يناير 2026</a> أنتج Ollama على معالج وحدة Compute Module 5 نحو 9-12 رمزًا في الثانية مع نماذج 1.5B ونحو 4.8 مع Llama 3.2 3B، وهذا أبطأ بكثير من بطاقة GPU مكتبية لكنه صالح للأسئلة القصيرة والتجارب.',
           'الأفضل لـ: مساعدين غير متصلين بالإنترنت للاستعلامات البسيطة، تجارب Home Assistant، سكربتات الأتمتة، وتعلّم كيفية عمل الاستدلال المحلي. اشترِ التكوين بذاكرة 8GB — يترك طراز 4GB هامشًا ضئيلًا جدًا للنموذج بالإضافة إلى Raspberry Pi OS.',
         ],
         affiliateLinks: [
@@ -394,13 +394,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>على المعالج، توقّع نحو 9-12 رمزًا في الثانية مع نماذج 1.5B وأقل من 5 مع نموذج 3B.</strong> هذه أرقام من <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a> وليست قياساتنا: استخدمت اختبارات المعالج وحدة Compute Module 5 (المعالج نفسه في Pi 5)، واختبارات NPU جهاز Pi 5 بذاكرة 2GB مع AI HAT+ 2. ويشير الكاتب إلى أن أرقام NPU قد تشمل معالجة الطلب فتكون أقل قليلًا من الواقع. كما وجد <a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/">Jeff Geerling</a> أن معالج Pi 5 بذاكرة 8GB أسرع في معظم اختباراته.',
         ],
-        columns: ['النموذج', 'معالج Pi', 'AI HAT+ 2'],
+        columns: ['النموذج', 'معالج Pi (CM5)', 'AI HAT+ 2'],
         rows: [
-          { 'النموذج': 'DeepSeek-R1 1.5B', 'معالج Pi': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
-          { 'النموذج': 'Qwen2 1.5B', 'معالج Pi': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
-          { 'النموذج': 'Qwen2.5 1.5B', 'معالج Pi': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
-          { 'النموذج': 'Qwen2.5-Coder 1.5B', 'معالج Pi': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
-          { 'النموذج': 'Llama 3.2 3B', 'معالج Pi': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
+          { 'النموذج': 'DeepSeek-R1 1.5B', 'معالج Pi (CM5)': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
+          { 'النموذج': 'Qwen2 1.5B', 'معالج Pi (CM5)': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
+          { 'النموذج': 'Qwen2.5 1.5B', 'معالج Pi (CM5)': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
+          { 'النموذج': 'Qwen2.5-Coder 1.5B', 'معالج Pi (CM5)': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
+          { 'النموذج': 'Llama 3.2 3B', 'معالج Pi (CM5)': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
         ],
       },
       aiHat: {
@@ -506,11 +506,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما أفضل LLM لجهاز Raspberry Pi 5؟',
-            a: 'ابدأ بـ Llama 3.2 1B أو Qwen3 1.7B إذا كانت السرعة مهمة، وجرّب Llama 3.2 3B إذا فضّلت نموذجًا أكبر ويمكنك الانتظار: ففي اختبار المعالج لدى CNX Software بلغ نحو 4.8 رموز في الثانية، مقابل 9-12 تقريبًا لنماذج 1.5B.',
+            a: 'ابدأ بـ Llama 3.2 1B أو Qwen3 1.7B إذا كانت السرعة مهمة، وجرّب Llama 3.2 3B إذا فضّلت نموذجًا أكبر ويمكنك الانتظار: ففي اختبار المعالج لدى CNX Software على وحدة Compute Module 5 بلغ نحو 4.8 رموز في الثانية، مقابل 9-12 تقريبًا لنماذج 1.5B.',
           },
           {
             q: 'هل AI HAT+ 2 أسرع من معالج Raspberry Pi 5 مع LLM؟',
-            a: 'ليس في الاختبارات المستقلة المذكورة هنا. قاست CNX Software مع DeepSeek-R1 1.5B ‏6.7 رموز في الثانية على NPU مقابل 9.0 على المعالج، وذكر Jeff Geerling أن المعالج تقدّم في معظم الحالات. فائدتها هي تخفيف الحمل عن المعالج والذاكرة.',
+            a: 'ليس في الاختبارات المستقلة المذكورة هنا. قاست CNX Software مع DeepSeek-R1 1.5B ‏6.7 رموز في الثانية على NPU مقابل 9.0 على معالج وحدة Compute Module 5، وذكر Jeff Geerling أن المعالج تقدّم في معظم الحالات. فائدتها هي تخفيف الحمل عن المعالج والذاكرة.',
           },
           {
             q: 'هل Raspberry Pi 5 بذاكرة 16GB أفضل لنماذج LLM المحلية؟',
@@ -637,7 +637,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Budget-Setup: Nur der Raspberry Pi 5',
         content: [
           '<strong>Ein nackter Raspberry Pi 5 (8 GB) betreibt 1B-3B-Parameter-Modelle bei Q4-Quantisierung über Ollama oder llama.cpp — Modelle wie Llama 3.2 1B, Llama 3.2 3B oder Qwen3 1.7B.</strong> Alles läuft auf der Quad-Core-CPU: Die integrierte VideoCore-GPU des Pi 5 ist kein praxistauglicher llama.cpp-Beschleuniger, es gibt also keinen nennenswerten GPU-Vorteil auf dem nackten Board.',
-          'Im <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">Test von CNX Software vom Januar 2026</a> lieferte Ollama auf der CPU etwa 9-12 Tokens pro Sekunde mit 1,5B-Modellen und etwa 4,8 mit Llama 3.2 3B — deutlich langsamer als eine Desktop-GPU, aber nutzbar für kurze Anfragen und Experimente.',
+          'Im <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">Test von CNX Software vom Januar 2026</a> lieferte Ollama auf der CPU eines Compute Module 5 etwa 9-12 Tokens pro Sekunde mit 1,5B-Modellen und etwa 4,8 mit Llama 3.2 3B — deutlich langsamer als eine Desktop-GPU, aber nutzbar für kurze Anfragen und Experimente.',
           'Am besten für: Offline-Assistenten für einfache Anfragen, Home-Assistant-Experimente, Automatisierungsskripte und zum Lernen, wie lokale Inferenz funktioniert. Kaufen Sie die 8-GB-Konfiguration — die 4-GB-Variante lässt zu wenig Reserve für Modell plus Raspberry Pi OS.',
         ],
         affiliateLinks: [
@@ -665,13 +665,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Rechnen Sie auf der CPU mit etwa 9-12 Tokens pro Sekunde bei 1,5B-Modellen und unter 5 bei einem 3B-Modell.</strong> Die Werte stammen von <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a>, nicht aus eigenen Messungen: Die CPU-Läufe nutzten ein Compute Module 5 (gleicher Prozessor wie der Pi 5), die NPU-Läufe einen Pi 5 mit 2 GB und AI HAT+ 2. Laut Tester enthalten die NPU-Werte möglicherweise die Prompt-Verarbeitung und könnten daher etwas zu niedrig sein. Auch bei <a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/">Jeff Geerling</a> war die CPU eines 8-GB-Pi-5 in den meisten Tests schneller.',
         ],
-        columns: ['Modell', 'Pi-CPU', 'AI HAT+ 2'],
+        columns: ['Modell', 'Pi-CPU (CM5)', 'AI HAT+ 2'],
         rows: [
-          { 'Modell': 'DeepSeek-R1 1.5B', 'Pi-CPU': '9,04 tok/s', 'AI HAT+ 2': '6,72 tok/s' },
-          { 'Modell': 'Qwen2 1.5B', 'Pi-CPU': '11,29 tok/s', 'AI HAT+ 2': '5,89 tok/s' },
-          { 'Modell': 'Qwen2.5 1.5B', 'Pi-CPU': '11,73 tok/s', 'AI HAT+ 2': '6,74 tok/s' },
-          { 'Modell': 'Qwen2.5-Coder 1.5B', 'Pi-CPU': '10,26 tok/s', 'AI HAT+ 2': '8,06 tok/s' },
-          { 'Modell': 'Llama 3.2 3B', 'Pi-CPU': '4,78 tok/s', 'AI HAT+ 2': '2,60 tok/s' },
+          { 'Modell': 'DeepSeek-R1 1.5B', 'Pi-CPU (CM5)': '9,04 tok/s', 'AI HAT+ 2': '6,72 tok/s' },
+          { 'Modell': 'Qwen2 1.5B', 'Pi-CPU (CM5)': '11,29 tok/s', 'AI HAT+ 2': '5,89 tok/s' },
+          { 'Modell': 'Qwen2.5 1.5B', 'Pi-CPU (CM5)': '11,73 tok/s', 'AI HAT+ 2': '6,74 tok/s' },
+          { 'Modell': 'Qwen2.5-Coder 1.5B', 'Pi-CPU (CM5)': '10,26 tok/s', 'AI HAT+ 2': '8,06 tok/s' },
+          { 'Modell': 'Llama 3.2 3B', 'Pi-CPU (CM5)': '4,78 tok/s', 'AI HAT+ 2': '2,60 tok/s' },
         ],
       },
       aiHat: {
@@ -777,11 +777,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welches LLM eignet sich am besten für den Raspberry Pi 5?',
-            a: 'Beginnen Sie mit Llama 3.2 1B oder Qwen3 1.7B, wenn das Antworttempo zählt, und testen Sie Llama 3.2 3B, wenn Sie ein größeres Modell bevorzugen und warten können: Im CPU-Test von CNX Software lief es mit etwa 4,8 Tokens pro Sekunde, 1,5B-Modelle mit etwa 9-12.',
+            a: 'Beginnen Sie mit Llama 3.2 1B oder Qwen3 1.7B, wenn das Antworttempo zählt, und testen Sie Llama 3.2 3B, wenn Sie ein größeres Modell bevorzugen und warten können: Im CPU-Test von CNX Software auf einem Compute Module 5 lief es mit etwa 4,8 Tokens pro Sekunde, 1,5B-Modelle mit etwa 9-12.',
           },
           {
             q: 'Ist der AI HAT+ 2 bei LLMs schneller als die CPU des Raspberry Pi 5?',
-            a: 'Nicht in den hier zitierten unabhängigen Tests. CNX Software maß mit DeepSeek-R1 1.5B 6,7 Tokens pro Sekunde auf der NPU gegenüber 9,0 auf der CPU, und bei Jeff Geerling lag die CPU meist vorn. Sein Nutzen ist die Entlastung von CPU und RAM.',
+            a: 'Nicht in den hier zitierten unabhängigen Tests. CNX Software maß mit DeepSeek-R1 1.5B 6,7 Tokens pro Sekunde auf der NPU gegenüber 9,0 auf der CPU eines Compute Module 5, und bei Jeff Geerling lag die CPU meist vorn. Sein Nutzen ist die Entlastung von CPU und RAM.',
           },
           {
             q: 'Ist ein Raspberry Pi 5 mit 16 GB besser für lokale LLMs?',
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Configuración Económica: Solo la Raspberry Pi 5',
         content: [
           '<strong>Una Raspberry Pi 5 desnuda (8GB) ejecuta modelos de 1B-3B parámetros con cuantización Q4 a través de Ollama o llama.cpp — modelos como Llama 3.2 1B, Llama 3.2 3B o Qwen3 1.7B.</strong> Todo corre en la CPU de cuatro núcleos: la GPU VideoCore integrada de la Pi 5 no es un acelerador práctico para llama.cpp, así que no hay una aceleración de GPU significativa en la placa desnuda.',
-          'En la <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">prueba de CNX Software de enero de 2026</a>, Ollama en la CPU produjo unos 9-12 tokens por segundo con modelos de 1.5B y unos 4.8 con Llama 3.2 3B: mucho más lento que una GPU de escritorio, pero usable para consultas cortas y experimentos.',
+          'En la <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">prueba de CNX Software de enero de 2026</a>, Ollama en la CPU de un Compute Module 5 produjo unos 9-12 tokens por segundo con modelos de 1.5B y unos 4.8 con Llama 3.2 3B: mucho más lento que una GPU de escritorio, pero usable para consultas cortas y experimentos.',
           'Ideal para: asistentes sin conexión para consultas simples, experimentos con Home Assistant, scripts de automatización y aprender cómo funciona la inferencia local. Compra la configuración de 8GB — el modelo de 4GB deja muy poco margen para un modelo más Raspberry Pi OS.',
         ],
         affiliateLinks: [
@@ -936,13 +936,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Con la CPU, cuenta con unos 9-12 tokens por segundo en modelos de 1.5B y menos de 5 con un modelo de 3B.</strong> Son cifras de terceros, de <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a>, no mediciones nuestras: las pruebas de CPU usaron un Compute Module 5 (mismo procesador que la Pi 5) y las de NPU una Pi 5 de 2GB con AI HAT+ 2. El autor advierte que las cifras de la NPU pueden incluir el procesamiento del prompt y quedar algo bajas. <a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/">Jeff Geerling</a> también vio más rápida la CPU de una Pi 5 de 8GB en la mayoría de sus pruebas.',
         ],
-        columns: ['Modelo', 'CPU de la Pi', 'AI HAT+ 2'],
+        columns: ['Modelo', 'CPU de la Pi (CM5)', 'AI HAT+ 2'],
         rows: [
-          { 'Modelo': 'DeepSeek-R1 1.5B', 'CPU de la Pi': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
-          { 'Modelo': 'Qwen2 1.5B', 'CPU de la Pi': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
-          { 'Modelo': 'Qwen2.5 1.5B', 'CPU de la Pi': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
-          { 'Modelo': 'Qwen2.5-Coder 1.5B', 'CPU de la Pi': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
-          { 'Modelo': 'Llama 3.2 3B', 'CPU de la Pi': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
+          { 'Modelo': 'DeepSeek-R1 1.5B', 'CPU de la Pi (CM5)': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
+          { 'Modelo': 'Qwen2 1.5B', 'CPU de la Pi (CM5)': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
+          { 'Modelo': 'Qwen2.5 1.5B', 'CPU de la Pi (CM5)': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
+          { 'Modelo': 'Qwen2.5-Coder 1.5B', 'CPU de la Pi (CM5)': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
+          { 'Modelo': 'Llama 3.2 3B', 'CPU de la Pi (CM5)': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
         ],
       },
       aiHat: {
@@ -1048,11 +1048,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Cuál es el mejor LLM para una Raspberry Pi 5?',
-            a: 'Empieza con Llama 3.2 1B o Qwen3 1.7B si te importa la velocidad, y prueba Llama 3.2 3B si prefieres un modelo mayor y puedes esperar: en la prueba de CPU de CNX Software rindió unos 4.8 tokens por segundo, frente a unos 9-12 de los modelos de 1.5B.',
+            a: 'Empieza con Llama 3.2 1B o Qwen3 1.7B si te importa la velocidad, y prueba Llama 3.2 3B si prefieres un modelo mayor y puedes esperar: en la prueba de CPU de CNX Software en un Compute Module 5 rindió unos 4.8 tokens por segundo, frente a unos 9-12 de los modelos de 1.5B.',
           },
           {
             q: '¿Es la AI HAT+ 2 más rápida que la CPU de la Raspberry Pi 5 con LLM?',
-            a: 'No en las pruebas independientes citadas aquí. CNX Software midió 6.7 tokens por segundo en la NPU frente a 9.0 en la CPU con DeepSeek-R1 1.5B, y Jeff Geerling vio la CPU por delante en la mayoría de los casos. Su ventaja es liberar CPU y RAM.',
+            a: 'No en las pruebas independientes citadas aquí. CNX Software midió 6.7 tokens por segundo en la NPU frente a 9.0 en la CPU de un Compute Module 5 con DeepSeek-R1 1.5B, y Jeff Geerling vio la CPU por delante en la mayoría de los casos. Su ventaja es liberar CPU y RAM.',
           },
           {
             q: '¿Es mejor una Raspberry Pi 5 de 16GB para LLM locales?',
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Configuration économique : le Raspberry Pi 5 seul',
         content: [
           '<strong>Un Raspberry Pi 5 nu (8 Go) exécute des modèles de 1B-3B paramètres en quantification Q4 via Ollama ou llama.cpp — des modèles comme Llama 3.2 1B, Llama 3.2 3B ou Qwen3 1.7B.</strong> Tout tourne sur le CPU quadricœur : le GPU VideoCore intégré du Pi 5 n\'est pas un accélérateur llama.cpp utilisable en pratique, il n\'y a donc pas d\'accélération GPU notable sur la carte nue.',
-          'Dans le <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">test de CNX Software de janvier 2026</a>, Ollama sur le CPU a produit environ 9 à 12 tokens par seconde avec des modèles 1,5B et environ 4,8 avec Llama 3.2 3B : bien plus lent qu’un GPU de bureau, mais utilisable pour de courtes requêtes et des essais.',
+          'Dans le <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">test de CNX Software de janvier 2026</a>, Ollama sur le CPU d’un Compute Module 5 a produit environ 9 à 12 tokens par seconde avec des modèles 1,5B et environ 4,8 avec Llama 3.2 3B : bien plus lent qu’un GPU de bureau, mais utilisable pour de courtes requêtes et des essais.',
           'Idéal pour : des assistants hors ligne pour des requêtes simples, des expériences Home Assistant, des scripts d\'automatisation, et apprendre le fonctionnement de l\'inférence locale. Achetez la configuration 8 Go — la version 4 Go laisse trop peu de marge pour un modèle plus Raspberry Pi OS.',
         ],
         affiliateLinks: [
@@ -1207,13 +1207,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Comptez sur le CPU environ 9 à 12 tokens par seconde avec des modèles 1,5B et moins de 5 avec un modèle 3B.</strong> Ces chiffres viennent de <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a>, pas de nos mesures : les essais CPU utilisaient un Compute Module 5 (même processeur que le Pi 5), les essais NPU un Pi 5 2 Go avec AI HAT+ 2. L’auteur précise que les chiffres du NPU incluent peut-être le traitement du prompt et sont donc un peu bas. <a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/">Jeff Geerling</a> a lui aussi trouvé le CPU d’un Pi 5 8 Go plus rapide dans la plupart de ses tests.',
         ],
-        columns: ['Modèle', 'CPU du Pi', 'AI HAT+ 2'],
+        columns: ['Modèle', 'CPU du Pi (CM5)', 'AI HAT+ 2'],
         rows: [
-          { 'Modèle': 'DeepSeek-R1 1.5B', 'CPU du Pi': '9,04 tok/s', 'AI HAT+ 2': '6,72 tok/s' },
-          { 'Modèle': 'Qwen2 1.5B', 'CPU du Pi': '11,29 tok/s', 'AI HAT+ 2': '5,89 tok/s' },
-          { 'Modèle': 'Qwen2.5 1.5B', 'CPU du Pi': '11,73 tok/s', 'AI HAT+ 2': '6,74 tok/s' },
-          { 'Modèle': 'Qwen2.5-Coder 1.5B', 'CPU du Pi': '10,26 tok/s', 'AI HAT+ 2': '8,06 tok/s' },
-          { 'Modèle': 'Llama 3.2 3B', 'CPU du Pi': '4,78 tok/s', 'AI HAT+ 2': '2,60 tok/s' },
+          { 'Modèle': 'DeepSeek-R1 1.5B', 'CPU du Pi (CM5)': '9,04 tok/s', 'AI HAT+ 2': '6,72 tok/s' },
+          { 'Modèle': 'Qwen2 1.5B', 'CPU du Pi (CM5)': '11,29 tok/s', 'AI HAT+ 2': '5,89 tok/s' },
+          { 'Modèle': 'Qwen2.5 1.5B', 'CPU du Pi (CM5)': '11,73 tok/s', 'AI HAT+ 2': '6,74 tok/s' },
+          { 'Modèle': 'Qwen2.5-Coder 1.5B', 'CPU du Pi (CM5)': '10,26 tok/s', 'AI HAT+ 2': '8,06 tok/s' },
+          { 'Modèle': 'Llama 3.2 3B', 'CPU du Pi (CM5)': '4,78 tok/s', 'AI HAT+ 2': '2,60 tok/s' },
         ],
       },
       aiHat: {
@@ -1319,11 +1319,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quel est le meilleur LLM pour un Raspberry Pi 5 ?',
-            a: 'Commencez par Llama 3.2 1B ou Qwen3 1.7B si la vitesse compte, et essayez Llama 3.2 3B si vous préférez un modèle plus grand et pouvez patienter : dans le test CPU de CNX Software, il tournait à environ 4,8 tokens par seconde, contre 9 à 12 pour les modèles 1,5B.',
+            a: 'Commencez par Llama 3.2 1B ou Qwen3 1.7B si la vitesse compte, et essayez Llama 3.2 3B si vous préférez un modèle plus grand et pouvez patienter : dans le test CPU de CNX Software sur un Compute Module 5, il tournait à environ 4,8 tokens par seconde, contre 9 à 12 pour les modèles 1,5B.',
           },
           {
             q: 'L’AI HAT+ 2 est-il plus rapide que le CPU du Raspberry Pi 5 pour les LLM ?',
-            a: 'Pas dans les tests indépendants cités ici. CNX Software a mesuré 6,7 tokens par seconde sur le NPU contre 9,0 sur le CPU avec DeepSeek-R1 1.5B, et Jeff Geerling a trouvé le CPU devant dans la plupart des cas. Son intérêt est de soulager le CPU et la RAM.',
+            a: 'Pas dans les tests indépendants cités ici. CNX Software a mesuré 6,7 tokens par seconde sur le NPU contre 9,0 sur le CPU d’un Compute Module 5 avec DeepSeek-R1 1.5B, et Jeff Geerling a trouvé le CPU devant dans la plupart des cas. Son intérêt est de soulager le CPU et la RAM.',
           },
           {
             q: 'Un Raspberry Pi 5 16 Go est-il préférable pour les LLM locaux ?',
@@ -1450,7 +1450,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '予算重視の構成: Raspberry Pi 5単体',
         content: [
           '<strong>素のRaspberry Pi 5(8GB)は、Ollamaやllama.cpp経由でQ4量子化の1B-3Bパラメータモデル — Llama 3.2 1B、Llama 3.2 3B、Qwen3 1.7Bなど — を動かせます。</strong>すべてクアッドコアCPUで実行されます。Pi 5の統合VideoCore GPUは実用的なllama.cppアクセラレータではないため、素のボードでは意味のあるGPU高速化はありません。',
-          '<a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Softwareの2026年1月のテスト</a>では、CPU上のOllamaは1.5Bモデルで毎秒およそ9-12トークン、Llama 3.2 3Bで約4.8トークンでした。デスクトップGPUよりかなり遅いものの、短い質問や実験には使えます。',
+          '<a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Softwareの2026年1月のテスト</a>では、Compute Module 5のCPU上のOllamaは1.5Bモデルで毎秒およそ9-12トークン、Llama 3.2 3Bで約4.8トークンでした。デスクトップGPUよりかなり遅いものの、短い質問や実験には使えます。',
           '最適な用途: 簡単なクエリ向けオフラインアシスタント、Home Assistant実験、自動化スクリプト、ローカル推論の仕組みを学ぶこと。8GB構成を購入してください — 4GBモデルはモデル+Raspberry Pi OS用の余裕が不足します。',
         ],
         affiliateLinks: [
@@ -1478,13 +1478,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>CPUでは1.5Bモデルで毎秒およそ9-12トークン、3Bモデルでは5トークン未満が目安です。</strong>これは当サイトの測定ではなく<a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a>の数値です。CPUの測定はCompute Module 5(Pi 5と同じプロセッサ)、NPUの測定はAI HAT+ 2を載せたPi 5 2GBで行われました。NPUの数値はプロンプト処理を含み、やや低めの可能性があると筆者は述べています。<a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/">Jeff Geerling氏</a>のテストでも、多くの場合8GBのPi 5のCPUが上回りました。',
         ],
-        columns: ['モデル', 'PiのCPU', 'AI HAT+ 2'],
+        columns: ['モデル', 'PiのCPU（CM5）', 'AI HAT+ 2'],
         rows: [
-          { 'モデル': 'DeepSeek-R1 1.5B', 'PiのCPU': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
-          { 'モデル': 'Qwen2 1.5B', 'PiのCPU': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
-          { 'モデル': 'Qwen2.5 1.5B', 'PiのCPU': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
-          { 'モデル': 'Qwen2.5-Coder 1.5B', 'PiのCPU': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
-          { 'モデル': 'Llama 3.2 3B', 'PiのCPU': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
+          { 'モデル': 'DeepSeek-R1 1.5B', 'PiのCPU（CM5）': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
+          { 'モデル': 'Qwen2 1.5B', 'PiのCPU（CM5）': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
+          { 'モデル': 'Qwen2.5 1.5B', 'PiのCPU（CM5）': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
+          { 'モデル': 'Qwen2.5-Coder 1.5B', 'PiのCPU（CM5）': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
+          { 'モデル': 'Llama 3.2 3B', 'PiのCPU（CM5）': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
         ],
       },
       aiHat: {
@@ -1590,11 +1590,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Raspberry Pi 5に最適なLLMは?',
-            a: '速度重視ならLlama 3.2 1BかQwen3 1.7Bから始めてください。大きめのモデルを使いたく待てるならLlama 3.2 3Bです。CNX SoftwareのCPUテストでは、1.5Bモデルが毎秒約9-12トークンなのに対し約4.8トークンでした。',
+            a: '速度重視ならLlama 3.2 1BかQwen3 1.7Bから始めてください。大きめのモデルを使いたく待てるならLlama 3.2 3Bです。CNX SoftwareがCompute Module 5で行ったCPUテストでは、1.5Bモデルが毎秒約9-12トークンなのに対し約4.8トークンでした。',
           },
           {
             q: 'LLMではAI HAT+ 2はRaspberry Pi 5のCPUより速いですか?',
-            a: 'ここで引用した第三者テストでは速くありません。CNX Softwareの測定ではDeepSeek-R1 1.5BがNPUで毎秒6.7トークン、CPUで9.0トークンで、Jeff Geerling氏も多くの場合CPUが上と報告しています。利点はCPUとRAMの負荷を減らせることです。',
+            a: 'ここで引用した第三者テストでは速くありません。CNX Softwareの測定ではDeepSeek-R1 1.5BがNPUで毎秒6.7トークン、Compute Module 5のCPUで9.0トークンで、Jeff Geerling氏も多くの場合CPUが上と報告しています。利点はCPUとRAMの負荷を減らせることです。',
           },
           {
             q: 'ローカルLLMには16GBのRaspberry Pi 5のほうがよいですか?',
@@ -1721,7 +1721,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '예산형 구성: Raspberry Pi 5 단독',
         content: [
           '<strong>순정 Raspberry Pi 5(8GB)는 Ollama나 llama.cpp를 통해 Q4 양자화된 1B-3B 파라미터 모델 — Llama 3.2 1B, Llama 3.2 3B, Qwen3 1.7B 같은 모델 — 을 구동합니다.</strong> 모든 것이 쿼드코어 CPU에서 실행됩니다. Pi 5의 통합 VideoCore GPU는 실용적인 llama.cpp 가속기가 아니므로, 순정 보드에서는 의미 있는 GPU 속도 향상이 없습니다.',
-          '<a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software의 2026년 1월 테스트</a>에서 CPU의 Ollama는 1.5B 모델로 초당 약 9-12 토큰, Llama 3.2 3B로 약 4.8 토큰을 냈습니다. 데스크톱 GPU보다 훨씬 느리지만 짧은 질문과 실험에는 쓸 만합니다.',
+          '<a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software의 2026년 1월 테스트</a>에서 Compute Module 5 CPU의 Ollama는 1.5B 모델로 초당 약 9-12 토큰, Llama 3.2 3B로 약 4.8 토큰을 냈습니다. 데스크톱 GPU보다 훨씬 느리지만 짧은 질문과 실험에는 쓸 만합니다.',
           '최적의 용도: 간단한 질의를 위한 오프라인 비서, Home Assistant 실험, 자동화 스크립트, 로컬 추론의 작동 방식을 배우는 것. 8GB 구성을 구매하십시오 — 4GB 모델은 모델과 Raspberry Pi OS를 위한 여유가 너무 부족합니다.',
         ],
         affiliateLinks: [
@@ -1749,13 +1749,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>CPU 기준으로 1.5B 모델은 초당 약 9-12 토큰, 3B 모델은 5 토큰 미만입니다.</strong> 자체 측정이 아니라 <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a>의 수치입니다. CPU 측정에는 Compute Module 5(Pi 5와 같은 프로세서), NPU 측정에는 AI HAT+ 2를 장착한 Pi 5 2GB가 쓰였습니다. 작성자는 NPU 수치에 프롬프트 처리 시간이 포함되어 다소 낮을 수 있다고 밝혔습니다. <a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/">Jeff Geerling</a>의 테스트에서도 대부분 8GB Pi 5의 CPU가 더 빨랐습니다.',
         ],
-        columns: ['모델', 'Pi CPU', 'AI HAT+ 2'],
+        columns: ['모델', 'Pi CPU (CM5)', 'AI HAT+ 2'],
         rows: [
-          { '모델': 'DeepSeek-R1 1.5B', 'Pi CPU': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
-          { '모델': 'Qwen2 1.5B', 'Pi CPU': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
-          { '모델': 'Qwen2.5 1.5B', 'Pi CPU': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
-          { '모델': 'Qwen2.5-Coder 1.5B', 'Pi CPU': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
-          { '모델': 'Llama 3.2 3B', 'Pi CPU': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
+          { '모델': 'DeepSeek-R1 1.5B', 'Pi CPU (CM5)': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
+          { '모델': 'Qwen2 1.5B', 'Pi CPU (CM5)': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
+          { '모델': 'Qwen2.5 1.5B', 'Pi CPU (CM5)': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
+          { '모델': 'Qwen2.5-Coder 1.5B', 'Pi CPU (CM5)': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
+          { '모델': 'Llama 3.2 3B', 'Pi CPU (CM5)': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
         ],
       },
       aiHat: {
@@ -1861,11 +1861,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '라즈베리파이 5에 가장 적합한 LLM은 무엇입니까?',
-            a: '속도가 중요하면 Llama 3.2 1B나 Qwen3 1.7B로 시작하고, 더 큰 모델을 원하고 기다릴 수 있다면 Llama 3.2 3B를 써 보십시오. CNX Software의 CPU 테스트에서 1.5B 모델은 초당 약 9-12 토큰, 이 모델은 약 4.8 토큰이었습니다.',
+            a: '속도가 중요하면 Llama 3.2 1B나 Qwen3 1.7B로 시작하고, 더 큰 모델을 원하고 기다릴 수 있다면 Llama 3.2 3B를 써 보십시오. CNX Software가 Compute Module 5에서 한 CPU 테스트에서 1.5B 모델은 초당 약 9-12 토큰, 이 모델은 약 4.8 토큰이었습니다.',
           },
           {
             q: 'LLM에서 AI HAT+ 2가 라즈베리파이 5 CPU보다 빠릅니까?',
-            a: '여기에 인용한 외부 테스트에서는 그렇지 않았습니다. CNX Software의 DeepSeek-R1 1.5B 측정에서 NPU는 초당 6.7 토큰, CPU는 9.0 토큰이었고, Jeff Geerling도 대부분 CPU가 앞섰다고 보고했습니다. 장점은 CPU와 RAM의 부담을 덜어 주는 것입니다.',
+            a: '여기에 인용한 외부 테스트에서는 그렇지 않았습니다. CNX Software의 DeepSeek-R1 1.5B 측정에서 NPU는 초당 6.7 토큰, Compute Module 5의 CPU는 9.0 토큰이었고, Jeff Geerling도 대부분 CPU가 앞섰다고 보고했습니다. 장점은 CPU와 RAM의 부담을 덜어 주는 것입니다.',
           },
           {
             q: '로컬 LLM에는 16GB 라즈베리파이 5가 더 좋습니까?',
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Configuração Econômica: Raspberry Pi 5 Sozinho',
         content: [
           '<strong>Um Raspberry Pi 5 puro (8GB) roda modelos de 1B-3B parâmetros com quantização Q4 através do Ollama ou llama.cpp — modelos como Llama 3.2 1B, Llama 3.2 3B ou Qwen3 1.7B.</strong> Tudo roda na CPU quad-core: a GPU VideoCore integrada do Pi 5 não é um acelerador prático para o llama.cpp, então não há ganho relevante de GPU na placa pura.',
-          'No <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">teste da CNX Software de janeiro de 2026</a>, o Ollama na CPU gerou cerca de 9-12 tokens por segundo com modelos de 1.5B e cerca de 4.8 com o Llama 3.2 3B: muito mais lento que uma GPU de desktop, mas utilizável para perguntas curtas e experimentos.',
+          'No <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">teste da CNX Software de janeiro de 2026</a>, o Ollama na CPU de um Compute Module 5 gerou cerca de 9-12 tokens por segundo com modelos de 1.5B e cerca de 4.8 com o Llama 3.2 3B: muito mais lento que uma GPU de desktop, mas utilizável para perguntas curtas e experimentos.',
           'Melhor para: assistentes offline para consultas simples, experimentos com Home Assistant, scripts de automação e aprender como funciona a inferência local. Compre a configuração de 8GB — o modelo de 4GB deixa espaço demasiado pequeno para um modelo mais o Raspberry Pi OS.',
         ],
         affiliateLinks: [
@@ -2020,13 +2020,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Na CPU, espere cerca de 9-12 tokens por segundo com modelos de 1.5B e menos de 5 com um modelo de 3B.</strong> São números de terceiros, da <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a>, não medições nossas: os testes de CPU usaram um Compute Module 5 (mesmo processador do Pi 5) e os de NPU um Pi 5 de 2GB com AI HAT+ 2. O autor avisa que os números da NPU podem incluir o processamento do prompt e estar um pouco baixos. <a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/">Jeff Geerling</a> também viu a CPU de um Pi 5 de 8GB mais rápida na maioria dos testes.',
         ],
-        columns: ['Modelo', 'CPU do Pi', 'AI HAT+ 2'],
+        columns: ['Modelo', 'CPU do Pi (CM5)', 'AI HAT+ 2'],
         rows: [
-          { 'Modelo': 'DeepSeek-R1 1.5B', 'CPU do Pi': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
-          { 'Modelo': 'Qwen2 1.5B', 'CPU do Pi': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
-          { 'Modelo': 'Qwen2.5 1.5B', 'CPU do Pi': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
-          { 'Modelo': 'Qwen2.5-Coder 1.5B', 'CPU do Pi': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
-          { 'Modelo': 'Llama 3.2 3B', 'CPU do Pi': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
+          { 'Modelo': 'DeepSeek-R1 1.5B', 'CPU do Pi (CM5)': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
+          { 'Modelo': 'Qwen2 1.5B', 'CPU do Pi (CM5)': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
+          { 'Modelo': 'Qwen2.5 1.5B', 'CPU do Pi (CM5)': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
+          { 'Modelo': 'Qwen2.5-Coder 1.5B', 'CPU do Pi (CM5)': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
+          { 'Modelo': 'Llama 3.2 3B', 'CPU do Pi (CM5)': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
         ],
       },
       aiHat: {
@@ -2132,11 +2132,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual é o melhor LLM para o Raspberry Pi 5?',
-            a: 'Comece com Llama 3.2 1B ou Qwen3 1.7B se a velocidade importa, e experimente o Llama 3.2 3B se preferir um modelo maior e puder esperar: no teste de CPU da CNX Software ele ficou em cerca de 4.8 tokens por segundo, contra 9-12 dos modelos de 1.5B.',
+            a: 'Comece com Llama 3.2 1B ou Qwen3 1.7B se a velocidade importa, e experimente o Llama 3.2 3B se preferir um modelo maior e puder esperar: no teste de CPU da CNX Software em um Compute Module 5 ele ficou em cerca de 4.8 tokens por segundo, contra 9-12 dos modelos de 1.5B.',
           },
           {
             q: 'O AI HAT+ 2 é mais rápido que a CPU do Raspberry Pi 5 com LLMs?',
-            a: 'Não nos testes independentes citados aqui. A CNX Software mediu 6.7 tokens por segundo na NPU contra 9.0 na CPU com o DeepSeek-R1 1.5B, e Jeff Geerling viu a CPU na frente na maioria dos casos. A vantagem é aliviar a CPU e a RAM.',
+            a: 'Não nos testes independentes citados aqui. A CNX Software mediu 6.7 tokens por segundo na NPU contra 9.0 na CPU de um Compute Module 5 com o DeepSeek-R1 1.5B, e Jeff Geerling viu a CPU na frente na maioria dos casos. A vantagem é aliviar a CPU e a RAM.',
           },
           {
             q: 'Um Raspberry Pi 5 de 16GB é melhor para LLMs locais?',
@@ -2263,7 +2263,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '经济型方案：仅使用 Raspberry Pi 5',
         content: [
           '<strong>裸机 Raspberry Pi 5（8GB）可通过 Ollama 或 llama.cpp 运行 Q4 量化的 1B-3B 参数模型——如 Llama 3.2 1B、Llama 3.2 3B 或 Qwen3 1.7B。</strong>一切都在四核 CPU 上运行：Pi 5 集成的 VideoCore GPU 并非实用的 llama.cpp 加速器，因此裸机主板上没有明显的 GPU 加速效果。',
-          '在 <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software 2026 年 1 月的测试</a>中，Ollama 在 CPU 上运行 1.5B 模型约为每秒 9-12 个 token，Llama 3.2 3B 约为 4.8 个——远慢于台式机 GPU，但足以应付简短提问和实验。',
+          '在 <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software 2026 年 1 月的测试</a>中，Ollama 在 Compute Module 5 的 CPU 上运行 1.5B 模型约为每秒 9-12 个 token，Llama 3.2 3B 约为 4.8 个——远慢于台式机 GPU，但足以应付简短提问和实验。',
           '最适合：简单查询的离线助手、Home Assistant 实验、自动化脚本，以及学习本地推理的工作原理。请购买 8GB 配置——4GB 版本为模型加 Raspberry Pi OS 留出的余量太少。',
         ],
         affiliateLinks: [
@@ -2291,13 +2291,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>仅用 CPU 时，1.5B 模型大约每秒 9-12 个 token，3B 模型不到 5 个。</strong>这是 <a href="https://www.cnx-software.com/2026/01/20/raspberry-pi-ai-hat-2-review-a-40-tops-ai-accelerator-tested-with-computer-vision-llm-and-vlm-workloads/">CNX Software</a> 的第三方数据，并非本站实测：CPU 测试使用 Compute Module 5（与 Pi 5 处理器相同），NPU 测试使用装有 AI HAT+ 2 的 2GB 版 Pi 5。作者指出 NPU 数据可能包含提示词处理时间，因此可能略偏低。<a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2/">Jeff Geerling</a> 的测试同样发现，多数情况下 8GB 版 Pi 5 的 CPU 更快。',
         ],
-        columns: ['模型', '树莓派 CPU', 'AI HAT+ 2'],
+        columns: ['模型', '树莓派 CPU（CM5）', 'AI HAT+ 2'],
         rows: [
-          { '模型': 'DeepSeek-R1 1.5B', '树莓派 CPU': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
-          { '模型': 'Qwen2 1.5B', '树莓派 CPU': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
-          { '模型': 'Qwen2.5 1.5B', '树莓派 CPU': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
-          { '模型': 'Qwen2.5-Coder 1.5B', '树莓派 CPU': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
-          { '模型': 'Llama 3.2 3B', '树莓派 CPU': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
+          { '模型': 'DeepSeek-R1 1.5B', '树莓派 CPU（CM5）': '9.04 tok/s', 'AI HAT+ 2': '6.72 tok/s' },
+          { '模型': 'Qwen2 1.5B', '树莓派 CPU（CM5）': '11.29 tok/s', 'AI HAT+ 2': '5.89 tok/s' },
+          { '模型': 'Qwen2.5 1.5B', '树莓派 CPU（CM5）': '11.73 tok/s', 'AI HAT+ 2': '6.74 tok/s' },
+          { '模型': 'Qwen2.5-Coder 1.5B', '树莓派 CPU（CM5）': '10.26 tok/s', 'AI HAT+ 2': '8.06 tok/s' },
+          { '模型': 'Llama 3.2 3B', '树莓派 CPU（CM5）': '4.78 tok/s', 'AI HAT+ 2': '2.60 tok/s' },
         ],
       },
       aiHat: {
@@ -2403,11 +2403,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Raspberry Pi 5 上最适合运行哪个 LLM？',
-            a: '看重速度就从 Llama 3.2 1B 或 Qwen3 1.7B 开始；想用更大的模型且愿意等待，可以试 Llama 3.2 3B：在 CNX Software 的 CPU 测试中，它约为每秒 4.8 个 token，而 1.5B 模型约为 9-12 个。',
+            a: '看重速度就从 Llama 3.2 1B 或 Qwen3 1.7B 开始；想用更大的模型且愿意等待，可以试 Llama 3.2 3B：在 CNX Software 用 Compute Module 5 做的 CPU 测试中，它约为每秒 4.8 个 token，而 1.5B 模型约为 9-12 个。',
           },
           {
             q: '运行 LLM 时，AI HAT+ 2 比 Raspberry Pi 5 的 CPU 快吗？',
-            a: '在本文引用的第三方测试中并不快。CNX Software 用 DeepSeek-R1 1.5B 测得 NPU 每秒 6.7 个 token，CPU 为 9.0 个；Jeff Geerling 也发现多数情况下 CPU 领先。它的价值在于减轻 CPU 和内存负担。',
+            a: '在本文引用的第三方测试中并不快。CNX Software 用 DeepSeek-R1 1.5B 测得 NPU 每秒 6.7 个 token，Compute Module 5 的 CPU 为 9.0 个；Jeff Geerling 也发现多数情况下 CPU 领先。它的价值在于减轻 CPU 和内存负担。',
           },
           {
             q: '16GB 版 Raspberry Pi 5 更适合本地 LLM 吗？',

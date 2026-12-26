@@ -80,6 +80,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**No review benchmark:** the scores below measure agents resolving GitHub issues (SWE-bench), reported by the model makers. We did not run them.",
+          "**Qwen3.8-27B and Qwen4-35B-A3B:** both Apache 2.0. Qwen reports 61.7 on SWE-bench Pro for Qwen3.8-27B (18 GB Ollama download); Qwen4-35B-A3B (37 GB) has no SWE-bench score on its card.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 35B total / 3B active parameters, 73.4 on SWE-bench Verified per Qwen.",
           "**Devstral Small 2:** Apache 2.0, 24B parameters, 68.0 on SWE-bench Verified per Mistral; 15 GB Ollama download.",
           "**Scaffolds differ:** each vendor used its own agent setup, so 73.4, 70.6, 68.0 and 53.2 are not a head-to-head result.",
@@ -92,6 +93,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "model-comparison",
         "title": "Model Comparison Table",
         "rows": [
+          {
+            "Model": "Qwen3.8-27B",
+            "Parameters": "27B",
+            "Licence": "Apache 2.0",
+            "Ollama download": "18 GB",
+            "Reported score": "SWE-Pro 61.7 (Qwen)"
+          },
+          {
+            "Model": "Qwen4-35B-A3B",
+            "Parameters": "35B / 3B active + 20B embeddings",
+            "Licence": "Apache 2.0",
+            "Ollama download": "37 GB",
+            "Reported score": "—"
+          },
           {
             "Model": "Qwen3.6-35B-A3B",
             "Parameters": "35B / 3B active",
@@ -209,7 +224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Related Reading",
         "items": [
-          "[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) -- IDE tools such as Cursor and Continue.dev for connecting a local model to VS Code or JetBrains",
+          "[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) -- IDE tools such as Cline for connecting a local model to VS Code or JetBrains",
           "[Local AI Code Review vs. CodeRabbit](/local-llms/local-ai-code-review-vs-coderabbit) -- wiring local models into PR-Agent as a self-hosted alternative to a SaaS review bot, and its limits",
           "[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) -- coding models across size tiers",
           "[LLM Quantization Explained](/local-llms/llm-quantization-explained) -- what Q4_K_M and other levels mean for file size",
@@ -261,6 +276,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
+          "[Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Licence, size and the SWE-bench Pro score quoted here (retrieved 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).",
+          "[Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Licence and parameter counts (retrieved 2026-12-26). [Ollama](https://ollama.com/library/qwen4).",
           "[Qwen3.6-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) -- Licence, parameters, context length and the SWE-bench scores quoted here (retrieved 2026-12-11).",
           "[Devstral Small 2 model card (Hugging Face)](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) -- Licence, 24B size, 256k context and the 68.0% SWE-bench Verified score (retrieved 2026-12-11).",
           "[Qwen3-Coder-30B-A3B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) -- Licence, 30.5B total / 3.3B active parameters, native context (retrieved 2026-12-11).",
@@ -402,25 +419,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "Install [Ollama](https://ollama",
-          "text": "Install [Ollama](https://ollama.com/download) (latest release v0.40.22) and download a model with ollama pull devstral-small-2."
+          "name": "Install Ollama and download a model",
+          "text": "Install Ollama (ollama.com/download) (latest release v0.40.22) and download a model with ollama pull devstral-small-2."
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Save the Python script below as review",
+          "name": "Save the review script",
           "text": "Save the Python script below as review.py. It sends the staged git diff to the local Ollama API with an explicit num_ctx so a long diff is not cut off."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Run git add for your change, then python review",
+          "name": "Stage your change and run the script",
           "text": "Run git add for your change, then python review.py. Read each finding and check it against the code."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Start as an advisory step",
+          "name": "Use it as an advisory step first",
           "text": "Start as an advisory step. Add it to a pre-commit hook or CI only after you have compared its findings with human review on your own code."
         }
       ]
@@ -430,53 +447,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@type": "ItemList",
       "name": "Open-weights coding models for local code review",
       "inLanguage": "en",
-      "numberOfItems": 8,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "Qwen3.8-27B",
+          "description": "27B, Apache 2.0, 18 GB Ollama download."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Qwen4-35B-A3B",
+          "description": "35B / 3B active + 20B embeddings, Apache 2.0, 37 GB Ollama download."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Qwen3.6-35B-A3B",
           "description": "35B / 3B active, Apache 2.0, 23 GB Ollama download."
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "Devstral Small 2",
           "description": "24B, Apache 2.0, 15 GB Ollama download."
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 5,
           "name": "Qwen3-Coder-30B-A3B",
           "description": "30.5B / 3.3B active, Apache 2.0, 19 GB Ollama download."
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "name": "Qwen3-Coder-Next",
           "description": "80B / 3B active, Apache 2.0, 52 GB Ollama download."
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 7,
           "name": "gpt-oss-20b",
           "description": "21B / 3.6B active, Apache 2.0, 14 GB Ollama download."
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 8,
           "name": "gpt-oss-120b",
           "description": "117B / 5.1B active, Apache 2.0, 65 GB Ollama download."
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 9,
           "name": "Qwen2.5-Coder-32B",
           "description": "32.8B, Apache 2.0, 20 GB Ollama download."
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 10,
           "name": "Llama 3.3 70B",
           "description": "70B, Llama 3.3 Community, 43 GB Ollama download."
         }
@@ -551,6 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Sin benchmark de revisión:** las puntuaciones de abajo miden agentes que resuelven issues de GitHub (SWE-bench), publicadas por los fabricantes. No las hemos ejecutado.",
+          "**Qwen3.8-27B y Qwen4-35B-A3B:** ambos Apache 2.0. Qwen publica 61.7 en SWE-bench Pro para Qwen3.8-27B (descarga de 18 GB en Ollama); la ficha de Qwen4-35B-A3B (37 GB) no muestra ninguna puntuación SWE-bench.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 35B parámetros en total / 3B activos, 73.4 en SWE-bench Verified según Qwen.",
           "**Devstral Small 2:** Apache 2.0, 24B parámetros, 68.0 en SWE-bench Verified según Mistral; descarga de 15 GB en Ollama.",
           "**Entornos distintos:** cada fabricante usó su propio agente; 73.4, 70.6, 68.0 y 53.2 no son un resultado cara a cara.",
@@ -563,6 +593,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "model-comparison",
         "title": "Tabla comparativa de modelos",
         "rows": [
+          {
+            "Modelo": "Qwen3.8-27B",
+            "Parámetros": "27B",
+            "Licencia": "Apache 2.0",
+            "Descarga en Ollama": "18 GB",
+            "Puntuación publicada": "SWE-Pro 61.7 (Qwen)"
+          },
+          {
+            "Modelo": "Qwen4-35B-A3B",
+            "Parámetros": "35B / 3B active + 20B embeddings",
+            "Licencia": "Apache 2.0",
+            "Descarga en Ollama": "37 GB",
+            "Puntuación publicada": "—"
+          },
           {
             "Modelo": "Qwen3.6-35B-A3B",
             "Parámetros": "35B / 3B active",
@@ -680,7 +724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lecturas relacionadas",
         "items": [
-          "[Mejor asistente de código con IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) -- herramientas de IDE como Cursor y Continue.dev para conectar un modelo local a VS Code o JetBrains",
+          "[Mejor asistente de código con IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) -- herramientas de IDE como Cline para conectar un modelo local a VS Code o JetBrains",
           "[Revisión de código con IA local vs CodeRabbit](/es/local-llms/local-ai-code-review-vs-coderabbit) -- conectar modelos locales a PR-Agent como alternativa autoalojada a un bot SaaS, y sus límites",
           "[Mejores LLM locales para programar](/es/local-llms/best-local-llms-for-coding) -- modelos de código por tamaños",
           "[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) -- qué significan Q4_K_M y otros niveles para el tamaño de archivo",
@@ -732,6 +776,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
+          "[Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Licencia, tamaño y la puntuación SWE-bench Pro citada aquí (consultado el 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).",
+          "[Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Licencia y número de parámetros (consultado el 2026-12-26). [Ollama](https://ollama.com/library/qwen4).",
           "[Qwen3.6-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) -- Licencia, parámetros, longitud de contexto y puntuaciones SWE-bench citadas aquí (consultado el 2026-12-11).",
           "[Devstral Small 2 model card (Hugging Face)](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) -- Licencia, tamaño de 24B, contexto de 256k y puntuación SWE-bench Verified de 68.0 % (consultado el 2026-12-11).",
           "[Qwen3-Coder-30B-A3B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) -- Licencia, 30.5B parámetros en total / 3.3B activos, contexto nativo (consultado el 2026-12-11).",
@@ -873,25 +919,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "Instala [Ollama](https://ollama",
-          "text": "Instala [Ollama](https://ollama.com/download) (última versión v0.40.22) y descarga un modelo con ollama pull devstral-small-2."
+          "name": "Instala Ollama y descarga un modelo",
+          "text": "Instala Ollama (ollama.com/download) (última versión v0.40.22) y descarga un modelo con ollama pull devstral-small-2."
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Guarda el script de Python de abajo como review",
+          "name": "Guarda el script de revisión",
           "text": "Guarda el script de Python de abajo como review.py. Envía el diff de Git en staging a la API local de Ollama con un num_ctx explícito para que un diff largo no se corte."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Ejecuta git add con tu cambio y luego python review",
+          "name": "Prepara tu cambio y ejecuta el script",
           "text": "Ejecuta git add con tu cambio y luego python review.py. Lee cada hallazgo y compruébalo en el código."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Empieza como paso consultivo",
+          "name": "Úsalo primero como paso consultivo",
           "text": "Empieza como paso consultivo. Añádelo a un hook de pre-commit o a CI solo después de comparar sus hallazgos con una revisión humana sobre tu propio código."
         }
       ]
@@ -901,53 +947,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@type": "ItemList",
       "name": "Modelos de código de pesos abiertos para revisión de código local",
       "inLanguage": "es",
-      "numberOfItems": 8,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "Qwen3.8-27B",
+          "description": "27B, Apache 2.0, descarga de 18 GB en Ollama."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Qwen4-35B-A3B",
+          "description": "35B / 3B active + 20B embeddings, Apache 2.0, descarga de 37 GB en Ollama."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Qwen3.6-35B-A3B",
           "description": "35B / 3B active, Apache 2.0, descarga de 23 GB en Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "Devstral Small 2",
           "description": "24B, Apache 2.0, descarga de 15 GB en Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 5,
           "name": "Qwen3-Coder-30B-A3B",
           "description": "30.5B / 3.3B active, Apache 2.0, descarga de 19 GB en Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "name": "Qwen3-Coder-Next",
           "description": "80B / 3B active, Apache 2.0, descarga de 52 GB en Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 7,
           "name": "gpt-oss-20b",
           "description": "21B / 3.6B active, Apache 2.0, descarga de 14 GB en Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 8,
           "name": "gpt-oss-120b",
           "description": "117B / 5.1B active, Apache 2.0, descarga de 65 GB en Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 9,
           "name": "Qwen2.5-Coder-32B",
           "description": "32.8B, Apache 2.0, descarga de 20 GB en Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 10,
           "name": "Llama 3.3 70B",
           "description": "70B, Llama 3.3 Community, descarga de 43 GB en Ollama."
         }
@@ -1022,6 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**لا اختبار خاصًّا بالمراجعة:** الدرجات أدناه تقيس وكلاء يحلّون مشكلات GitHub (SWE-bench) وتعلنها الشركات المطورة. لم نشغّلها نحن.",
+          "**Qwen3.8-27B وQwen4-35B-A3B:** كلاهما بترخيص Apache 2.0. تعلن Qwen القيمة 61.7 في SWE-bench Pro للنموذج Qwen3.8-27B (تنزيل Ollama بحجم 18 GB)، أما بطاقة Qwen4-35B-A3B (37 GB) فلا تعرض أي درجة SWE-bench.",
           "**Qwen3.6-35B-A3B:** ترخيص Apache 2.0، ‏35B معامل إجمالًا / 3B نشطة، والقيمة 73.4 في SWE-bench Verified بحسب Qwen.",
           "**Devstral Small 2:** ترخيص Apache 2.0، ‏24B معامل، والقيمة 68.0 في SWE-bench Verified بحسب Mistral؛ تنزيل Ollama بحجم 15 GB.",
           "**إعدادات مختلفة:** استخدمت كل شركة إعداد وكيل خاصًا بها؛ فالقيم 73.4 و70.6 و68.0 و53.2 ليست مقارنة مباشرة.",
@@ -1034,6 +1093,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "model-comparison",
         "title": "جدول مقارنة النماذج",
         "rows": [
+          {
+            "النموذج": "Qwen3.8-27B",
+            "المعاملات": "27B",
+            "الترخيص": "Apache 2.0",
+            "تنزيل Ollama": "18 GB",
+            "الدرجة المعلنة": "SWE-Pro 61.7 (Qwen)"
+          },
+          {
+            "النموذج": "Qwen4-35B-A3B",
+            "المعاملات": "35B / 3B active + 20B embeddings",
+            "الترخيص": "Apache 2.0",
+            "تنزيل Ollama": "37 GB",
+            "الدرجة المعلنة": "—"
+          },
           {
             "النموذج": "Qwen3.6-35B-A3B",
             "المعاملات": "35B / 3B active",
@@ -1151,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "قراءات ذات صلة",
         "items": [
-          "[أفضل مساعد برمجة بالذكاء الاصطناعي لنماذج LLM المحلية](/ar/local-llms/best-ai-coding-assistant-local-llm) -- أدوات IDE مثل Cursor وContinue.dev لربط نموذج محلي بـ VS Code أو JetBrains",
+          "[أفضل مساعد برمجة بالذكاء الاصطناعي لنماذج LLM المحلية](/ar/local-llms/best-ai-coding-assistant-local-llm) -- أدوات IDE مثل Cline لربط نموذج محلي بـ VS Code أو JetBrains",
           "[مراجعة الشيفرة بذكاء اصطناعي محلي مقابل CodeRabbit](/ar/local-llms/local-ai-code-review-vs-coderabbit) -- ربط نماذج محلية بـ PR-Agent كبديل مستضاف ذاتيًّا لبوت SaaS، وحدود ذلك",
           "[أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) -- نماذج برمجة بفئات أحجام مختلفة",
           "[شرح تكميم نماذج LLM](/ar/local-llms/llm-quantization-explained) -- ما تعنيه Q4_K_M وغيرها من المستويات لحجم الملف",
@@ -1203,6 +1276,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
+          "[Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- الترخيص والحجم ودرجة SWE-bench Pro المذكورة هنا (تم الاطلاع في 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).",
+          "[Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- الترخيص وعدد المعاملات (تم الاطلاع في 2026-12-26). [Ollama](https://ollama.com/library/qwen4).",
           "[Qwen3.6-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) -- الترخيص والمعاملات وطول السياق ودرجات SWE-bench المذكورة هنا (تم الاطلاع في 2026-12-11).",
           "[Devstral Small 2 model card (Hugging Face)](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) -- الترخيص وحجم 24B وسياق 256k ودرجة SWE-bench Verified البالغة 68.0 % (تم الاطلاع في 2026-12-11).",
           "[Qwen3-Coder-30B-A3B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) -- الترخيص، ‏30.5B معامل إجمالًا / 3.3B نشطة، والسياق الأصلي (تم الاطلاع في 2026-12-11).",
@@ -1344,25 +1419,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "ثبّت [Ollama](https://ollama",
-          "text": "ثبّت [Ollama](https://ollama.com/download) (أحدث إصدار v0.40.22) ونزّل نموذجًا بالأمر ollama pull devstral-small-2."
+          "name": "ثبّت Ollama ونزّل نموذجًا",
+          "text": "ثبّت Ollama (ollama.com/download) (أحدث إصدار v0.40.22) ونزّل نموذجًا بالأمر ollama pull devstral-small-2."
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "احفظ سكربت Python أدناه باسم review",
+          "name": "احفظ سكربت المراجعة",
           "text": "احفظ سكربت Python أدناه باسم review.py. يرسل diff المرحَّل في Git إلى واجهة Ollama المحلية مع num_ctx صريح حتى لا يُقتطع diff طويل."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "نفّذ git add لتغييرك ثم python review",
+          "name": "أضف تغييرك إلى المرحلة وشغّل السكربت",
           "text": "نفّذ git add لتغييرك ثم python review.py. اقرأ كل ملاحظة وتحقق منها في الشيفرة."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "ابدأ بخطوة استشارية",
+          "name": "استخدمه أولًا كخطوة استشارية",
           "text": "ابدأ بخطوة استشارية. أضف السكربت إلى pre-commit hook أو إلى CI بعد أن تقارن ملاحظاته بمراجعة بشرية على شيفرتك."
         }
       ]
@@ -1372,53 +1447,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@type": "ItemList",
       "name": "نماذج برمجة مفتوحة الأوزان لمراجعة الشيفرة محليًّا",
       "inLanguage": "ar",
-      "numberOfItems": 8,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "Qwen3.8-27B",
+          "description": "27B، Apache 2.0، تنزيل Ollama بحجم 18 GB."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Qwen4-35B-A3B",
+          "description": "35B / 3B active + 20B embeddings، Apache 2.0، تنزيل Ollama بحجم 37 GB."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Qwen3.6-35B-A3B",
           "description": "35B / 3B active، Apache 2.0، تنزيل Ollama بحجم 23 GB."
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "Devstral Small 2",
           "description": "24B، Apache 2.0، تنزيل Ollama بحجم 15 GB."
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 5,
           "name": "Qwen3-Coder-30B-A3B",
           "description": "30.5B / 3.3B active، Apache 2.0، تنزيل Ollama بحجم 19 GB."
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "name": "Qwen3-Coder-Next",
           "description": "80B / 3B active، Apache 2.0، تنزيل Ollama بحجم 52 GB."
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 7,
           "name": "gpt-oss-20b",
           "description": "21B / 3.6B active، Apache 2.0، تنزيل Ollama بحجم 14 GB."
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 8,
           "name": "gpt-oss-120b",
           "description": "117B / 5.1B active، Apache 2.0، تنزيل Ollama بحجم 65 GB."
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 9,
           "name": "Qwen2.5-Coder-32B",
           "description": "32.8B، Apache 2.0، تنزيل Ollama بحجم 20 GB."
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 10,
           "name": "Llama 3.3 70B",
           "description": "70B، Llama 3.3 Community، تنزيل Ollama بحجم 43 GB."
         }
@@ -1493,6 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Kein Review-Benchmark:** Die Werte unten messen Agenten, die GitHub-Issues lösen (SWE-bench), gemeldet von den Modellherstellern. Wir haben sie nicht selbst gemessen.",
+          "**Qwen3.8-27B und Qwen4-35B-A3B:** beide Apache 2.0. Qwen meldet für Qwen3.8-27B 61,7 auf SWE-bench Pro (18 GB Ollama-Download); die Model Card von Qwen4-35B-A3B (37 GB) nennt keinen SWE-bench-Wert.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 35B Parameter gesamt / 3B aktiv, 73,4 auf SWE-bench Verified laut Qwen.",
           "**Devstral Small 2:** Apache 2.0, 24B Parameter, 68,0 auf SWE-bench Verified laut Mistral; 15 GB Ollama-Download.",
           "**Unterschiedliche Testaufbauten:** Jeder Hersteller nutzte sein eigenes Agenten-Setup; 73,4, 70,6, 68,0 und 53,2 sind kein direkter Vergleich.",
@@ -1505,6 +1593,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "model-comparison",
         "title": "Modellvergleich",
         "rows": [
+          {
+            "Modell": "Qwen3.8-27B",
+            "Parameter": "27B",
+            "Lizenz": "Apache 2.0",
+            "Ollama-Download": "18 GB",
+            "Gemeldeter Wert": "SWE-Pro 61.7 (Qwen)"
+          },
+          {
+            "Modell": "Qwen4-35B-A3B",
+            "Parameter": "35B / 3B active + 20B embeddings",
+            "Lizenz": "Apache 2.0",
+            "Ollama-Download": "37 GB",
+            "Gemeldeter Wert": "—"
+          },
           {
             "Modell": "Qwen3.6-35B-A3B",
             "Parameter": "35B / 3B active",
@@ -1622,7 +1724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[Bester KI-Coding-Assistent für lokale LLMs](/de/local-llms/best-ai-coding-assistant-local-llm) -- IDE-Werkzeuge wie Cursor und Continue.dev, um ein lokales Modell mit VS Code oder JetBrains zu verbinden",
+          "[Bester KI-Coding-Assistent für lokale LLMs](/de/local-llms/best-ai-coding-assistant-local-llm) -- IDE-Werkzeuge wie Cline, um ein lokales Modell mit VS Code oder JetBrains zu verbinden",
           "[Lokales KI-Code-Review vs. CodeRabbit](/de/local-llms/local-ai-code-review-vs-coderabbit) -- lokale Modelle in PR-Agent einbinden als selbst gehostete Alternative zu einem SaaS-Review-Bot, samt Grenzen",
           "[Beste lokale LLMs für Coding](/de/local-llms/best-local-llms-for-coding) -- Coding-Modelle über mehrere Größenstufen",
           "[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) -- was Q4_K_M und andere Stufen für die Dateigröße bedeuten",
@@ -1674,6 +1776,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
+          "[Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Lizenz, Größe und der hier zitierte SWE-bench-Pro-Wert (abgerufen am 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).",
+          "[Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Lizenz und Parameterzahlen (abgerufen am 2026-12-26). [Ollama](https://ollama.com/library/qwen4).",
           "[Qwen3.6-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) -- Lizenz, Parameter, Kontextlänge und die hier zitierten SWE-bench-Werte (abgerufen am 2026-12-11).",
           "[Devstral Small 2 model card (Hugging Face)](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) -- Lizenz, Größe von 24B, 256k Kontext und der SWE-bench-Verified-Wert von 68,0 % (abgerufen am 2026-12-11).",
           "[Qwen3-Coder-30B-A3B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) -- Lizenz, 30,5B gesamt / 3,3B aktive Parameter, native Kontextlänge (abgerufen am 2026-12-11).",
@@ -1815,25 +1919,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "Installieren Sie [Ollama](https://ollama",
-          "text": "Installieren Sie [Ollama](https://ollama.com/download) (aktuelle Version v0.40.22) und laden Sie ein Modell mit ollama pull devstral-small-2."
+          "name": "Ollama installieren und ein Modell laden",
+          "text": "Installieren Sie Ollama (ollama.com/download) (aktuelle Version v0.40.22) und laden Sie ein Modell mit ollama pull devstral-small-2."
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Speichern Sie das Python-Skript unten als review",
+          "name": "Das Review-Skript speichern",
           "text": "Speichern Sie das Python-Skript unten als review.py. Es sendet den gestagten Git-Diff mit ausdrücklichem num_ctx an die lokale Ollama-API, damit ein langer Diff nicht abgeschnitten wird."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Führen Sie git add für Ihre Änderung aus und dann python review",
+          "name": "Änderung stagen und das Skript ausführen",
           "text": "Führen Sie git add für Ihre Änderung aus und dann python review.py. Lesen Sie jeden Befund und prüfen Sie ihn am Code."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Beginnen Sie mit einem beratenden Schritt",
+          "name": "Zunächst nur beratend einsetzen",
           "text": "Beginnen Sie mit einem beratenden Schritt. Nehmen Sie das Skript erst in einen Pre-Commit-Hook oder in CI auf, nachdem Sie die Befunde an Ihrem Code mit menschlichem Review verglichen haben."
         }
       ]
@@ -1843,53 +1947,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@type": "ItemList",
       "name": "Open-Weights-Coding-Modelle für lokales Code Review",
       "inLanguage": "de",
-      "numberOfItems": 8,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "Qwen3.8-27B",
+          "description": "27B, Apache 2.0, 18 GB Ollama-Download."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Qwen4-35B-A3B",
+          "description": "35B / 3B active + 20B embeddings, Apache 2.0, 37 GB Ollama-Download."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Qwen3.6-35B-A3B",
           "description": "35B / 3B active, Apache 2.0, 23 GB Ollama-Download."
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "Devstral Small 2",
           "description": "24B, Apache 2.0, 15 GB Ollama-Download."
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 5,
           "name": "Qwen3-Coder-30B-A3B",
           "description": "30.5B / 3.3B active, Apache 2.0, 19 GB Ollama-Download."
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "name": "Qwen3-Coder-Next",
           "description": "80B / 3B active, Apache 2.0, 52 GB Ollama-Download."
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 7,
           "name": "gpt-oss-20b",
           "description": "21B / 3.6B active, Apache 2.0, 14 GB Ollama-Download."
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 8,
           "name": "gpt-oss-120b",
           "description": "117B / 5.1B active, Apache 2.0, 65 GB Ollama-Download."
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 9,
           "name": "Qwen2.5-Coder-32B",
           "description": "32.8B, Apache 2.0, 20 GB Ollama-Download."
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 10,
           "name": "Llama 3.3 70B",
           "description": "70B, Llama 3.3 Community, 43 GB Ollama-Download."
         }
@@ -1964,6 +2080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Pas de benchmark de revue :** les scores ci-dessous mesurent des agents qui résolvent des tickets GitHub (SWE-bench), publiés par les éditeurs. Nous ne les avons pas exécutés.",
+          "**Qwen3.8-27B et Qwen4-35B-A3B :** tous deux sous Apache 2.0. Qwen annonce 61.7 sur SWE-bench Pro pour Qwen3.8-27B (téléchargement Ollama de 18 GB) ; la fiche de Qwen4-35B-A3B (37 GB) n’affiche aucun score SWE-bench.",
           "**Qwen3.6-35B-A3B :** Apache 2.0, 35B de paramètres au total / 3B actifs, 73.4 sur SWE-bench Verified selon Qwen.",
           "**Devstral Small 2 :** Apache 2.0, 24B de paramètres, 68.0 sur SWE-bench Verified selon Mistral ; téléchargement Ollama de 15 GB.",
           "**Montages différents :** chaque éditeur a utilisé son propre agent ; 73.4, 70.6, 68.0 et 53.2 ne forment pas un duel direct.",
@@ -1976,6 +2093,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "model-comparison",
         "title": "Tableau comparatif des modèles",
         "rows": [
+          {
+            "Modèle": "Qwen3.8-27B",
+            "Paramètres": "27B",
+            "Licence": "Apache 2.0",
+            "Téléchargement Ollama": "18 GB",
+            "Score publié": "SWE-Pro 61.7 (Qwen)"
+          },
+          {
+            "Modèle": "Qwen4-35B-A3B",
+            "Paramètres": "35B / 3B active + 20B embeddings",
+            "Licence": "Apache 2.0",
+            "Téléchargement Ollama": "37 GB",
+            "Score publié": "—"
+          },
           {
             "Modèle": "Qwen3.6-35B-A3B",
             "Paramètres": "35B / 3B active",
@@ -2093,7 +2224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Meilleur assistant de code IA pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) -- outils IDE comme Cursor et Continue.dev pour relier un modèle local à VS Code ou JetBrains",
+          "[Meilleur assistant de code IA pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) -- outils IDE comme Cline pour relier un modèle local à VS Code ou JetBrains",
           "[Revue de code IA locale vs CodeRabbit](/fr/local-llms/local-ai-code-review-vs-coderabbit) -- brancher des modèles locaux sur PR-Agent comme alternative auto-hébergée à un bot SaaS, et ses limites",
           "[Meilleurs LLM locaux pour le code](/fr/local-llms/best-local-llms-for-coding) -- modèles de code par taille",
           "[La quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained) -- ce que Q4_K_M et les autres niveaux changent à la taille des fichiers",
@@ -2145,6 +2276,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
+          "[Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Licence, taille et score SWE-bench Pro cité ici (consulté le 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).",
+          "[Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Licence et nombre de paramètres (consulté le 2026-12-26). [Ollama](https://ollama.com/library/qwen4).",
           "[Qwen3.6-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) -- Licence, paramètres, longueur de contexte et scores SWE-bench cités ici (consulté le 2026-12-11).",
           "[Devstral Small 2 model card (Hugging Face)](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) -- Licence, taille de 24B, contexte de 256k et score SWE-bench Verified de 68.0 % (consulté le 2026-12-11).",
           "[Qwen3-Coder-30B-A3B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) -- Licence, 30.5B de paramètres au total / 3.3B actifs, contexte natif (consulté le 2026-12-11).",
@@ -2286,25 +2419,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "Installez [Ollama](https://ollama",
-          "text": "Installez [Ollama](https://ollama.com/download) (dernière version v0.40.22) et téléchargez un modèle avec ollama pull devstral-small-2."
+          "name": "Installer Ollama et télécharger un modèle",
+          "text": "Installez Ollama (ollama.com/download) (dernière version v0.40.22) et téléchargez un modèle avec ollama pull devstral-small-2."
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Enregistrez le script Python ci-dessous sous review",
+          "name": "Enregistrer le script de revue",
           "text": "Enregistrez le script Python ci-dessous sous review.py. Il envoie le diff Git indexé à l’API Ollama locale avec un num_ctx explicite pour qu’un long diff ne soit pas tronqué."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Lancez git add pour votre modification, puis python review",
+          "name": "Indexer votre modification et lancer le script",
           "text": "Lancez git add pour votre modification, puis python review.py. Lisez chaque remarque et vérifiez-la dans le code."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Commencez par une étape consultative",
+          "name": "L’utiliser d’abord à titre consultatif",
           "text": "Commencez par une étape consultative. N’ajoutez le script à un hook pre-commit ou à la CI qu’après avoir comparé ses remarques à une relecture humaine sur votre propre code."
         }
       ]
@@ -2314,53 +2447,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@type": "ItemList",
       "name": "Modèles de code à poids ouverts pour la revue de code locale",
       "inLanguage": "fr",
-      "numberOfItems": 8,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "Qwen3.8-27B",
+          "description": "27B, Apache 2.0, téléchargement Ollama de 18 GB."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Qwen4-35B-A3B",
+          "description": "35B / 3B active + 20B embeddings, Apache 2.0, téléchargement Ollama de 37 GB."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Qwen3.6-35B-A3B",
           "description": "35B / 3B active, Apache 2.0, téléchargement Ollama de 23 GB."
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "Devstral Small 2",
           "description": "24B, Apache 2.0, téléchargement Ollama de 15 GB."
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 5,
           "name": "Qwen3-Coder-30B-A3B",
           "description": "30.5B / 3.3B active, Apache 2.0, téléchargement Ollama de 19 GB."
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "name": "Qwen3-Coder-Next",
           "description": "80B / 3B active, Apache 2.0, téléchargement Ollama de 52 GB."
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 7,
           "name": "gpt-oss-20b",
           "description": "21B / 3.6B active, Apache 2.0, téléchargement Ollama de 14 GB."
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 8,
           "name": "gpt-oss-120b",
           "description": "117B / 5.1B active, Apache 2.0, téléchargement Ollama de 65 GB."
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 9,
           "name": "Qwen2.5-Coder-32B",
           "description": "32.8B, Apache 2.0, téléchargement Ollama de 20 GB."
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 10,
           "name": "Llama 3.3 70B",
           "description": "70B, Llama 3.3 Community, téléchargement Ollama de 43 GB."
         }
@@ -2435,6 +2580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**レビュー用ベンチマークはない：** 下のスコアはGitHub issueを解決するエージェントを測るもの（SWE-bench）で、モデル提供元が公表した値です。当サイトでは実行していません。",
+          "**Qwen3.8-27BとQwen4-35B-A3B：** いずれもApache 2.0。QwenはQwen3.8-27BのSWE-bench Proを61.7と公表しています（Ollamaのダウンロードは18 GB）。Qwen4-35B-A3B（37 GB）のカードにはSWE-benchのスコアがありません。",
           "**Qwen3.6-35B-A3B：** Apache 2.0、総パラメータ35B／アクティブ3B、Qwen公表でSWE-bench Verified 73.4。",
           "**Devstral Small 2：** Apache 2.0、24Bパラメータ、Mistral公表でSWE-bench Verified 68.0。Ollamaのダウンロードは15 GB。",
           "**構成が異なる：** 各社が独自のエージェント構成を使ったため、73.4、70.6、68.0、53.2は直接の比較結果ではありません。",
@@ -2447,6 +2593,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "model-comparison",
         "title": "モデル比較表",
         "rows": [
+          {
+            "モデル": "Qwen3.8-27B",
+            "パラメータ": "27B",
+            "ライセンス": "Apache 2.0",
+            "Ollamaの容量": "18 GB",
+            "公表スコア": "SWE-Pro 61.7 (Qwen)"
+          },
+          {
+            "モデル": "Qwen4-35B-A3B",
+            "パラメータ": "35B / 3B active + 20B embeddings",
+            "ライセンス": "Apache 2.0",
+            "Ollamaの容量": "37 GB",
+            "公表スコア": "—"
+          },
           {
             "モデル": "Qwen3.6-35B-A3B",
             "パラメータ": "35B / 3B active",
@@ -2564,7 +2724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "関連記事",
         "items": [
-          "[ローカルLLM向けベストAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) -- CursorやContinue.devなど、ローカルモデルをVS CodeやJetBrainsにつなぐIDEツール",
+          "[ローカルLLM向けベストAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) -- Clineなど、ローカルモデルをVS CodeやJetBrainsにつなぐIDEツール",
           "[ローカルAIコードレビューとCodeRabbitの比較](/ja/local-llms/local-ai-code-review-vs-coderabbit) -- ローカルモデルをPR-Agentにつなぎ、SaaSのレビューボットの自己ホスト代替とする方法と限界",
           "[コーディング向けベストローカルLLM](/ja/local-llms/best-local-llms-for-coding) -- サイズ帯別のコーディングモデル",
           "[LLM量子化の解説](/ja/local-llms/llm-quantization-explained) -- Q4_K_Mなどのレベルがファイルサイズに与える影響",
@@ -2616,6 +2776,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "出典",
         "items": [
+          "[Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- ライセンス、サイズ、本文で引用したSWE-bench Proスコア（2026-12-26閲覧）。 [Ollama](https://ollama.com/library/qwen3.8).",
+          "[Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- ライセンスとパラメータ数（2026-12-26閲覧）。 [Ollama](https://ollama.com/library/qwen4).",
           "[Qwen3.6-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) -- ライセンス、パラメータ、コンテキスト長、本文で引用したSWE-benchスコア（2026-12-11閲覧）。",
           "[Devstral Small 2 model card (Hugging Face)](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) -- ライセンス、24Bのサイズ、256kコンテキスト、SWE-bench Verified 68.0 %のスコア（2026-12-11閲覧）。",
           "[Qwen3-Coder-30B-A3B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) -- ライセンス、総30.5B／アクティブ3.3Bパラメータ、ネイティブのコンテキスト長（2026-12-11閲覧）。",
@@ -2757,25 +2919,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "[Ollama](https://ollama",
-          "text": "[Ollama](https://ollama.com/download)（最新リリースはv0.40.22）をインストールし、ollama pull devstral-small-2でモデルを取得します。"
+          "name": "Ollamaをインストールしてモデルを取得する",
+          "text": "Ollama (ollama.com/download)（最新リリースはv0.40.22）をインストールし、ollama pull devstral-small-2でモデルを取得します。"
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "下のPythonスクリプトをreview",
+          "name": "レビュー用スクリプトを保存する",
           "text": "下のPythonスクリプトをreview.pyとして保存します。ステージ済みのgit diffを、明示的なnum_ctx付きでローカルのOllama APIに送るため、長いdiffが途中で切れません。"
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "変更にgit addをしてからpython review",
+          "name": "変更をステージしてスクリプトを実行する",
           "text": "変更にgit addをしてからpython review.pyを実行します。各指摘を読み、コードで確認してください。"
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "まずは参考情報として使います",
+          "name": "まずは参考情報として使う",
           "text": "まずは参考情報として使います。自分のコードで人によるレビューと指摘を比べてから、pre-commitフックやCIに組み込んでください。"
         }
       ]
@@ -2785,53 +2947,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@type": "ItemList",
       "name": "ローカルコードレビュー向けオープンウェイトのコーディングモデル",
       "inLanguage": "ja",
-      "numberOfItems": 8,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "Qwen3.8-27B",
+          "description": "27B、Apache 2.0、Ollamaのダウンロード容量18 GB。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Qwen4-35B-A3B",
+          "description": "35B / 3B active + 20B embeddings、Apache 2.0、Ollamaのダウンロード容量37 GB。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Qwen3.6-35B-A3B",
           "description": "35B / 3B active、Apache 2.0、Ollamaのダウンロード容量23 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "Devstral Small 2",
           "description": "24B、Apache 2.0、Ollamaのダウンロード容量15 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 5,
           "name": "Qwen3-Coder-30B-A3B",
           "description": "30.5B / 3.3B active、Apache 2.0、Ollamaのダウンロード容量19 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "name": "Qwen3-Coder-Next",
           "description": "80B / 3B active、Apache 2.0、Ollamaのダウンロード容量52 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 7,
           "name": "gpt-oss-20b",
           "description": "21B / 3.6B active、Apache 2.0、Ollamaのダウンロード容量14 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 8,
           "name": "gpt-oss-120b",
           "description": "117B / 5.1B active、Apache 2.0、Ollamaのダウンロード容量65 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 9,
           "name": "Qwen2.5-Coder-32B",
           "description": "32.8B、Apache 2.0、Ollamaのダウンロード容量20 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 10,
           "name": "Llama 3.3 70B",
           "description": "70B、Llama 3.3 Community、Ollamaのダウンロード容量43 GB。"
         }
@@ -2906,6 +3080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**没有评审类基准：** 下列得分衡量的是智能体解决GitHub issue的能力（SWE-bench），由模型厂商公布。我们没有自行运行。",
+          "**Qwen3.8-27B与Qwen4-35B-A3B：** 均为Apache 2.0。Qwen公布Qwen3.8-27B的SWE-bench Pro为61.7（Ollama下载18 GB）；Qwen4-35B-A3B（37 GB）的模型卡未列出SWE-bench得分。",
           "**Qwen3.6-35B-A3B：** Apache 2.0，总参数35B／激活3B，Qwen公布SWE-bench Verified为73.4。",
           "**Devstral Small 2：** Apache 2.0，24B参数，Mistral公布SWE-bench Verified为68.0；Ollama下载15 GB。",
           "**配置不同：** 各厂商使用各自的智能体配置，因此73.4、70.6、68.0和53.2并非直接对比结果。",
@@ -2918,6 +3093,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "model-comparison",
         "title": "模型对比表",
         "rows": [
+          {
+            "模型": "Qwen3.8-27B",
+            "参数": "27B",
+            "许可证": "Apache 2.0",
+            "Ollama下载": "18 GB",
+            "公布得分": "SWE-Pro 61.7 (Qwen)"
+          },
+          {
+            "模型": "Qwen4-35B-A3B",
+            "参数": "35B / 3B active + 20B embeddings",
+            "许可证": "Apache 2.0",
+            "Ollama下载": "37 GB",
+            "公布得分": "—"
+          },
           {
             "模型": "Qwen3.6-35B-A3B",
             "参数": "35B / 3B active",
@@ -3035,7 +3224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "相关阅读",
         "items": [
-          "[本地LLM的最佳AI编程助手](/zh/local-llms/best-ai-coding-assistant-local-llm) -- Cursor、Continue.dev等IDE工具，用于把本地模型接入VS Code或JetBrains",
+          "[本地LLM的最佳AI编程助手](/zh/local-llms/best-ai-coding-assistant-local-llm) -- Cline等IDE工具，用于把本地模型接入VS Code或JetBrains",
           "[本地AI代码评审与CodeRabbit对比](/zh/local-llms/local-ai-code-review-vs-coderabbit) -- 把本地模型接入PR-Agent，作为SaaS评审机器人的自托管替代方案及其局限",
           "[编程用最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) -- 各体积档位的编程模型",
           "[LLM量化详解](/zh/local-llms/llm-quantization-explained) -- Q4_K_M等量化等级对文件大小的影响",
@@ -3087,6 +3276,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "来源",
         "items": [
+          "[Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- 许可证、大小以及此处引用的SWE-bench Pro得分（2026-12-26查阅）。 [Ollama](https://ollama.com/library/qwen3.8).",
+          "[Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- 许可证与参数量（2026-12-26查阅）。 [Ollama](https://ollama.com/library/qwen4).",
           "[Qwen3.6-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) -- 许可证、参数、上下文长度以及此处引用的SWE-bench得分（2026-12-11查阅）。",
           "[Devstral Small 2 model card (Hugging Face)](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) -- 许可证、24B体积、256k上下文和SWE-bench Verified 68.0 %的得分（2026-12-11查阅）。",
           "[Qwen3-Coder-30B-A3B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) -- 许可证、总参数30.5B／激活3.3B、原生上下文长度（2026-12-11查阅）。",
@@ -3228,25 +3419,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "安装[Ollama](https://ollama",
-          "text": "安装[Ollama](https://ollama.com/download)（最新版本v0.40.22），并用ollama pull devstral-small-2下载模型。"
+          "name": "安装Ollama并下载模型",
+          "text": "安装Ollama (ollama.com/download)（最新版本v0.40.22），并用ollama pull devstral-small-2下载模型。"
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "把下面的Python脚本保存为review",
+          "name": "保存评审脚本",
           "text": "把下面的Python脚本保存为review.py。它会把已暂存的git diff连同显式的num_ctx发送到本地Ollama API，避免长diff被截断。"
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "对你的改动执行git add，然后运行python review",
+          "name": "暂存改动并运行脚本",
           "text": "对你的改动执行git add，然后运行python review.py。逐条阅读发现的问题，并在代码中核实。"
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "先把它作为参考步骤",
+          "name": "先作为参考步骤使用",
           "text": "先把它作为参考步骤。只有在你的代码上对比过它的发现与人工评审之后，再把它加入pre-commit钩子或CI。"
         }
       ]
@@ -3256,53 +3447,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@type": "ItemList",
       "name": "适合本地代码评审的开放权重编程模型",
       "inLanguage": "zh",
-      "numberOfItems": 8,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "Qwen3.8-27B",
+          "description": "27B，Apache 2.0，Ollama下载18 GB。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Qwen4-35B-A3B",
+          "description": "35B / 3B active + 20B embeddings，Apache 2.0，Ollama下载37 GB。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Qwen3.6-35B-A3B",
           "description": "35B / 3B active，Apache 2.0，Ollama下载23 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "Devstral Small 2",
           "description": "24B，Apache 2.0，Ollama下载15 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 5,
           "name": "Qwen3-Coder-30B-A3B",
           "description": "30.5B / 3.3B active，Apache 2.0，Ollama下载19 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "name": "Qwen3-Coder-Next",
           "description": "80B / 3B active，Apache 2.0，Ollama下载52 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 7,
           "name": "gpt-oss-20b",
           "description": "21B / 3.6B active，Apache 2.0，Ollama下载14 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 8,
           "name": "gpt-oss-120b",
           "description": "117B / 5.1B active，Apache 2.0，Ollama下载65 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 9,
           "name": "Qwen2.5-Coder-32B",
           "description": "32.8B，Apache 2.0，Ollama下载20 GB。"
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 10,
           "name": "Llama 3.3 70B",
           "description": "70B，Llama 3.3 Community，Ollama下载43 GB。"
         }
@@ -3377,6 +3580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Sem benchmark de revisão:** as pontuações abaixo medem agentes que resolvem issues do GitHub (SWE-bench), divulgadas pelos fabricantes. Nós não as executamos.",
+          "**Qwen3.8-27B e Qwen4-35B-A3B:** ambos Apache 2.0. A Qwen divulga 61.7 no SWE-bench Pro para o Qwen3.8-27B (download de 18 GB no Ollama); o card do Qwen4-35B-A3B (37 GB) não mostra pontuação SWE-bench.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 35B parâmetros no total / 3B ativos, 73.4 no SWE-bench Verified segundo a Qwen.",
           "**Devstral Small 2:** Apache 2.0, 24B parâmetros, 68.0 no SWE-bench Verified segundo a Mistral; download de 15 GB no Ollama.",
           "**Ambientes diferentes:** cada fabricante usou seu próprio agente; 73.4, 70.6, 68.0 e 53.2 não são um confronto direto.",
@@ -3389,6 +3593,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "model-comparison",
         "title": "Tabela comparativa de modelos",
         "rows": [
+          {
+            "Modelo": "Qwen3.8-27B",
+            "Parâmetros": "27B",
+            "Licença": "Apache 2.0",
+            "Download no Ollama": "18 GB",
+            "Pontuação divulgada": "SWE-Pro 61.7 (Qwen)"
+          },
+          {
+            "Modelo": "Qwen4-35B-A3B",
+            "Parâmetros": "35B / 3B active + 20B embeddings",
+            "Licença": "Apache 2.0",
+            "Download no Ollama": "37 GB",
+            "Pontuação divulgada": "—"
+          },
           {
             "Modelo": "Qwen3.6-35B-A3B",
             "Parâmetros": "35B / 3B active",
@@ -3506,7 +3724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Leituras relacionadas",
         "items": [
-          "[Melhor assistente de código com IA para LLM local](/pt/local-llms/best-ai-coding-assistant-local-llm) -- ferramentas de IDE como Cursor e Continue.dev para conectar um modelo local ao VS Code ou JetBrains",
+          "[Melhor assistente de código com IA para LLM local](/pt/local-llms/best-ai-coding-assistant-local-llm) -- ferramentas de IDE como Cline para conectar um modelo local ao VS Code ou JetBrains",
           "[Revisão de código com IA local vs CodeRabbit](/pt/local-llms/local-ai-code-review-vs-coderabbit) -- ligar modelos locais ao PR-Agent como alternativa auto-hospedada a um bot SaaS, e seus limites",
           "[Melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding) -- modelos de código por faixa de tamanho",
           "[Quantização de LLMs explicada](/pt/local-llms/llm-quantization-explained) -- o que Q4_K_M e outros níveis significam para o tamanho do arquivo",
@@ -3558,6 +3776,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
+          "[Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- Licença, tamanho e a pontuação SWE-bench Pro citada aqui (consultado em 2026-12-26). [Ollama](https://ollama.com/library/qwen3.8).",
+          "[Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- Licença e número de parâmetros (consultado em 2026-12-26). [Ollama](https://ollama.com/library/qwen4).",
           "[Qwen3.6-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) -- Licença, parâmetros, tamanho de contexto e pontuações SWE-bench citadas aqui (consultado em 2026-12-11).",
           "[Devstral Small 2 model card (Hugging Face)](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) -- Licença, tamanho de 24B, contexto de 256k e pontuação SWE-bench Verified de 68.0 % (consultado em 2026-12-11).",
           "[Qwen3-Coder-30B-A3B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) -- Licença, 30.5B parâmetros no total / 3.3B ativos, contexto nativo (consultado em 2026-12-11).",
@@ -3699,25 +3919,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "Instale o [Ollama](https://ollama",
-          "text": "Instale o [Ollama](https://ollama.com/download) (versão mais recente v0.40.22) e baixe um modelo com ollama pull devstral-small-2."
+          "name": "Instale o Ollama e baixe um modelo",
+          "text": "Instale o Ollama (ollama.com/download) (versão mais recente v0.40.22) e baixe um modelo com ollama pull devstral-small-2."
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Salve o script Python abaixo como review",
+          "name": "Salve o script de revisão",
           "text": "Salve o script Python abaixo como review.py. Ele envia o diff do Git em staging para a API local do Ollama com num_ctx explícito, para que um diff longo não seja cortado."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Rode git add na sua mudança e depois python review",
+          "name": "Adicione sua mudança ao stage e rode o script",
           "text": "Rode git add na sua mudança e depois python review.py. Leia cada achado e confira no código."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Comece como etapa consultiva",
+          "name": "Use primeiro como etapa consultiva",
           "text": "Comece como etapa consultiva. Só inclua o script em um hook de pre-commit ou no CI depois de comparar os achados com a revisão humana no seu próprio código."
         }
       ]
@@ -3727,53 +3947,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@type": "ItemList",
       "name": "Modelos de código de pesos abertos para revisão de código local",
       "inLanguage": "pt-BR",
-      "numberOfItems": 8,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "Qwen3.8-27B",
+          "description": "27B, Apache 2.0, download de 18 GB no Ollama."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Qwen4-35B-A3B",
+          "description": "35B / 3B active + 20B embeddings, Apache 2.0, download de 37 GB no Ollama."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Qwen3.6-35B-A3B",
           "description": "35B / 3B active, Apache 2.0, download de 23 GB no Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "Devstral Small 2",
           "description": "24B, Apache 2.0, download de 15 GB no Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 5,
           "name": "Qwen3-Coder-30B-A3B",
           "description": "30.5B / 3.3B active, Apache 2.0, download de 19 GB no Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "name": "Qwen3-Coder-Next",
           "description": "80B / 3B active, Apache 2.0, download de 52 GB no Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 7,
           "name": "gpt-oss-20b",
           "description": "21B / 3.6B active, Apache 2.0, download de 14 GB no Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 8,
           "name": "gpt-oss-120b",
           "description": "117B / 5.1B active, Apache 2.0, download de 65 GB no Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 9,
           "name": "Qwen2.5-Coder-32B",
           "description": "32.8B, Apache 2.0, download de 20 GB no Ollama."
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 10,
           "name": "Llama 3.3 70B",
           "description": "70B, Llama 3.3 Community, download de 43 GB no Ollama."
         }
@@ -3848,6 +4080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**리뷰용 벤치마크 없음:** 아래 점수는 GitHub 이슈를 해결하는 에이전트를 재는 것(SWE-bench)이며 모델 제작사가 공개한 값입니다. 저희가 직접 실행하지 않았습니다.",
+          "**Qwen3.8-27B와 Qwen4-35B-A3B:** 둘 다 Apache 2.0입니다. Qwen은 Qwen3.8-27B의 SWE-bench Pro를 61.7로 공개했고(Ollama 다운로드 18 GB), Qwen4-35B-A3B(37 GB) 카드에는 SWE-bench 점수가 없습니다.",
           "**Qwen3.6-35B-A3B:** Apache 2.0, 전체 35B / 활성 3B 파라미터, Qwen 공개 SWE-bench Verified 73.4.",
           "**Devstral Small 2:** Apache 2.0, 24B 파라미터, Mistral 공개 SWE-bench Verified 68.0, Ollama 다운로드 15 GB.",
           "**구성이 다름:** 제작사마다 자체 에이전트 구성을 썼으므로 73.4, 70.6, 68.0, 53.2는 직접 비교 결과가 아닙니다.",
@@ -3860,6 +4093,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "model-comparison",
         "title": "모델 비교표",
         "rows": [
+          {
+            "모델": "Qwen3.8-27B",
+            "파라미터": "27B",
+            "라이선스": "Apache 2.0",
+            "Ollama 용량": "18 GB",
+            "공개 점수": "SWE-Pro 61.7 (Qwen)"
+          },
+          {
+            "모델": "Qwen4-35B-A3B",
+            "파라미터": "35B / 3B active + 20B embeddings",
+            "라이선스": "Apache 2.0",
+            "Ollama 용량": "37 GB",
+            "공개 점수": "—"
+          },
           {
             "모델": "Qwen3.6-35B-A3B",
             "파라미터": "35B / 3B active",
@@ -3977,7 +4224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "관련 글",
         "items": [
-          "[로컬 LLM용 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) -- Cursor, Continue.dev 등 로컬 모델을 VS Code나 JetBrains에 연결하는 IDE 도구",
+          "[로컬 LLM용 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) -- Cline처럼 로컬 모델을 VS Code나 JetBrains에 연결하는 IDE 도구",
           "[로컬 AI 코드 리뷰 vs CodeRabbit](/ko/local-llms/local-ai-code-review-vs-coderabbit) -- 로컬 모델을 PR-Agent에 연결해 SaaS 리뷰 봇의 자체 호스팅 대안으로 쓰는 방법과 한계",
           "[코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) -- 크기 구간별 코딩 모델",
           "[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) -- Q4_K_M 등 수준이 파일 크기에 미치는 영향",
@@ -4029,6 +4276,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
+          "[Qwen3.8-27B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.8-27B) -- 라이선스, 크기, 여기에 인용한 SWE-bench Pro 점수 (2026-12-26 확인). [Ollama](https://ollama.com/library/qwen3.8).",
+          "[Qwen4-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen4-35B-A3B) -- 라이선스와 파라미터 수 (2026-12-26 확인). [Ollama](https://ollama.com/library/qwen4).",
           "[Qwen3.6-35B-A3B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) -- 라이선스, 파라미터, 컨텍스트 길이, 여기에 인용한 SWE-bench 점수(2026-12-11 확인).",
           "[Devstral Small 2 model card (Hugging Face)](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) -- 라이선스, 24B 크기, 256k 컨텍스트, SWE-bench Verified 68.0 % 점수(2026-12-11 확인).",
           "[Qwen3-Coder-30B-A3B-Instruct model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) -- 라이선스, 전체 30.5B / 활성 3.3B 파라미터, 기본 컨텍스트 길이(2026-12-11 확인).",
@@ -4170,25 +4419,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "[Ollama](https://ollama",
-          "text": "[Ollama](https://ollama.com/download)(최신 릴리스 v0.40.22)를 설치하고 ollama pull devstral-small-2로 모델을 내려받습니다."
+          "name": "Ollama를 설치하고 모델 내려받기",
+          "text": "Ollama (ollama.com/download)(최신 릴리스 v0.40.22)를 설치하고 ollama pull devstral-small-2로 모델을 내려받습니다."
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "아래 Python 스크립트를 review",
+          "name": "리뷰 스크립트 저장하기",
           "text": "아래 Python 스크립트를 review.py로 저장합니다. 스테이징된 git diff를 명시적인 num_ctx와 함께 로컬 Ollama API로 보내므로 긴 diff가 잘리지 않습니다."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "변경 사항에 git add를 한 뒤 python review",
+          "name": "변경 사항을 스테이징하고 스크립트 실행하기",
           "text": "변경 사항에 git add를 한 뒤 python review.py를 실행합니다. 각 지적 사항을 읽고 코드에서 확인하십시오."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "먼저 참고용 단계로 사용합니다",
+          "name": "먼저 참고용 단계로 사용하기",
           "text": "먼저 참고용 단계로 사용합니다. 자신의 코드에서 사람의 리뷰와 지적 사항을 비교해 본 뒤에 pre-commit 훅이나 CI에 추가하십시오."
         }
       ]
@@ -4198,53 +4447,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@type": "ItemList",
       "name": "로컬 코드 리뷰용 오픈 웨이트 코딩 모델",
       "inLanguage": "ko",
-      "numberOfItems": 8,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "Qwen3.8-27B",
+          "description": "27B, Apache 2.0, Ollama 다운로드 18 GB."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Qwen4-35B-A3B",
+          "description": "35B / 3B active + 20B embeddings, Apache 2.0, Ollama 다운로드 37 GB."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Qwen3.6-35B-A3B",
           "description": "35B / 3B active, Apache 2.0, Ollama 다운로드 23 GB."
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "Devstral Small 2",
           "description": "24B, Apache 2.0, Ollama 다운로드 15 GB."
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 5,
           "name": "Qwen3-Coder-30B-A3B",
           "description": "30.5B / 3.3B active, Apache 2.0, Ollama 다운로드 19 GB."
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 6,
           "name": "Qwen3-Coder-Next",
           "description": "80B / 3B active, Apache 2.0, Ollama 다운로드 52 GB."
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 7,
           "name": "gpt-oss-20b",
           "description": "21B / 3.6B active, Apache 2.0, Ollama 다운로드 14 GB."
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 8,
           "name": "gpt-oss-120b",
           "description": "117B / 5.1B active, Apache 2.0, Ollama 다운로드 65 GB."
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 9,
           "name": "Qwen2.5-Coder-32B",
           "description": "32.8B, Apache 2.0, Ollama 다운로드 20 GB."
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 10,
           "name": "Llama 3.3 70B",
           "description": "70B, Llama 3.3 Community, Ollama 다운로드 43 GB."
         }
