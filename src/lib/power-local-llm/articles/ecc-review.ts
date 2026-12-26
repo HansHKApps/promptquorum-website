@@ -92,7 +92,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'According to the README for v2.2.3, ECC provides 71 agents, 311 skills and 97 legacy command shims, plus hooks, rules, memory and AgentShield. These are the README\'s own counts, not ones PromptQuorum checked.',
         items: [
           '**Agents and skills** — reusable roles and procedures for planning, code review, build repair, security review, test-driven development, research and documentation',
-          '**Hooks and memory** — runtime enforcement, session summaries, continuous learning that turns repeated work into reusable skills, and context controls',
+          '**Hooks and memory** — runtime enforcement, session summaries, continuous learning that turns repeated work into reusable skills, and context controls; the Memory Vault (“unified memory”) keeps Markdown files in `.ecc/memory/` for projects and `~/.ecc/memory/` for users, per the README',
           '**Rules** — always-loaded coding standards you pick per language or project; Claude Code plugins cannot distribute rules, so they are copied by hand',
           '**AgentShield** — a scanner for prompts, hooks, MCP configuration, permissions, secrets and agent files; the website calls a scan a review aid, not a guarantee of safety',
           '**Plan Canvas and Control Pane** — a browser view for annotating a plan and a local view of agent sessions and worktrees, shown on the website with demonstration data',
@@ -110,9 +110,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agent': 'Codex', 'Support level': 'Native plugin through the guided setup' },
           { 'Agent': 'Kimi Code', 'Support level': 'Managed project files; hooks, model settings and sign-in are not configured' },
           { 'Agent': 'Qoder', 'Support level': 'Native plugin path, per the README' },
-          { 'Agent': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Support level': 'Capability-limited adapters installed with ecc install --target' },
+          { 'Agent': 'Grok Build (formerly Cursor), OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Support level': 'Capability-limited adapters installed with ecc install --target' },
         ],
-        note: 'The website lists Claude Code, Codex, Cursor, OpenCode, Kimi Code and GitHub as platforms; the README names the longer adapter list above.',
+        note: 'The website lists Claude Code, Codex, Cursor (now Grok Build), OpenCode, Kimi Code and GitHub as platforms; the README names the longer adapter list above.',
       },
       downloads: {
         id: 'download-links',
@@ -171,7 +171,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Whether ECC works with a locally hosted model: ECC does not document this, and the answer depends on the agent you install it into',
           'The 71 agents, 311 skills and 97 command shims: these are README counts, not counted here',
           'Traffic and adoption figures, and the customer logos shown on the website: self-reported by the project',
-          'Where the Unified Memory feature stores its data: the website does not say',
         ],
       },
       whoShouldUse: {
@@ -204,7 +203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Best known for', 'Link'],
         itemHeadings: true,
         rows: [
-          { 'Tool': 'Cline', 'Best known for': 'Autonomous coding agent inside VS Code', 'Link': '[Cline Review](/power-local-llm/cline-review)' },
+          { 'Tool': 'Cline', 'Best known for': 'VS Code coding agent; team joined Replit in 2026', 'Link': '[Cline Review](/power-local-llm/cline-review)' },
           { 'Tool': 'OpenCode', 'Best known for': 'Open-source terminal coding agent', 'Link': '[OpenCode Review](/power-local-llm/opencode-review)' },
           { 'Tool': 'Aider', 'Best known for': 'Terminal pair programmer with git-native diffs', 'Link': '[Aider Review](/power-local-llm/aider-review)' },
         ],
@@ -238,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Cline Review](/power-local-llm/cline-review) — an autonomous coding agent that runs inside VS Code.',
+          '[Cline Review](/power-local-llm/cline-review) — an autonomous coding agent that runs inside VS Code. Its team [joined Replit](https://www.replit.com/news/replit-acquires-cline) on 16 December 2026; Cline stays open source (Apache 2.0).',
           '[OpenCode Review](/power-local-llm/opencode-review) — an open-source terminal coding agent that ECC lists as an adapter target.',
           '[Local LLM Software Directory](/directory) — the full catalog of local AI tools, including ECC\'s entry.',
         ],
@@ -328,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Laut README zu v2.2.3 liefert ECC 71 Agenten, 311 Skills und 97 ältere Befehls-Shims, dazu Hooks, Regeln, Memory und AgentShield. Das sind die Zahlen des READMEs, von PromptQuorum nicht nachgezählt.',
         items: [
           '**Agenten und Skills** — wiederverwendbare Rollen und Verfahren für Planung, Code-Review, Build-Reparatur, Sicherheitsprüfung, testgetriebene Entwicklung, Recherche und Dokumentation',
-          '**Hooks und Memory** — Durchsetzung zur Laufzeit, Sitzungszusammenfassungen, kontinuierliches Lernen, das wiederholte Arbeit in wiederverwendbare Skills verwandelt, und Kontextsteuerung',
+          '**Hooks und Memory** — Durchsetzung zur Laufzeit, Sitzungszusammenfassungen, kontinuierliches Lernen, das wiederholte Arbeit in wiederverwendbare Skills verwandelt, und Kontextsteuerung; der Memory Vault („Unified Memory“) legt laut README Markdown-Dateien unter `.ecc/memory/` (Projekt) und `~/.ecc/memory/` (Benutzer) ab',
           '**Regeln** — dauerhaft geladene Coding-Standards, die Sie je Sprache oder Projekt wählen; Claude-Code-Plugins können keine Regeln verteilen, daher werden sie von Hand kopiert',
           '**AgentShield** — ein Scanner für Prompts, Hooks, MCP-Konfiguration, Berechtigungen, Secrets und Agenten-Dateien; die Website nennt einen Scan eine Prüfhilfe, keine Sicherheitsgarantie',
           '**Plan Canvas und Control Pane** — eine Browseransicht zum Kommentieren eines Plans und eine lokale Ansicht von Agenten-Sitzungen und Worktrees, auf der Website mit Demodaten gezeigt',
@@ -346,9 +345,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agent': 'Codex', 'Unterstützungsgrad': 'Natives Plugin über das geführte Setup' },
           { 'Agent': 'Kimi Code', 'Unterstützungsgrad': 'Verwaltete Projektdateien; Hooks, Modelleinstellungen und Anmeldung werden nicht konfiguriert' },
           { 'Agent': 'Qoder', 'Unterstützungsgrad': 'Nativer Plugin-Weg laut README' },
-          { 'Agent': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Unterstützungsgrad': 'Adapter mit eingeschränktem Funktionsumfang, installiert mit ecc install --target' },
+          { 'Agent': 'Grok Build (früher Cursor), OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Unterstützungsgrad': 'Adapter mit eingeschränktem Funktionsumfang, installiert mit ecc install --target' },
         ],
-        note: 'Die Website nennt Claude Code, Codex, Cursor, OpenCode, Kimi Code und GitHub als Plattformen; das README führt die längere Adapterliste oben auf.',
+        note: 'Die Website nennt Claude Code, Codex, Cursor (jetzt Grok Build), OpenCode, Kimi Code und GitHub als Plattformen; das README führt die längere Adapterliste oben auf.',
       },
       downloads: {
         id: 'download-links',
@@ -407,7 +406,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ob ECC mit einem lokal gehosteten Modell funktioniert: ECC dokumentiert das nicht, und die Antwort hängt vom Agenten ab, in den Sie es installieren',
           'Die 71 Agenten, 311 Skills und 97 Befehls-Shims: Das sind README-Zahlen, hier nicht nachgezählt',
           'Verkehrs- und Verbreitungszahlen sowie die Kundenlogos auf der Website: vom Projekt selbst angegeben',
-          'Wo die Funktion Unified Memory ihre Daten speichert: Die Website sagt es nicht',
         ],
       },
       whoShouldUse: {
@@ -440,7 +438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Bekannt für', 'Link'],
         itemHeadings: true,
         rows: [
-          { 'Tool': 'Cline', 'Bekannt für': 'Autonomer Coding-Agent in VS Code', 'Link': '[Cline Review](/de/power-local-llm/cline-review)' },
+          { 'Tool': 'Cline', 'Bekannt für': 'Coding-Agent für VS Code; Team 2026 bei Replit', 'Link': '[Cline Review](/de/power-local-llm/cline-review)' },
           { 'Tool': 'OpenCode', 'Bekannt für': 'Quelloffener Coding-Agent fürs Terminal', 'Link': '[OpenCode Review](/de/power-local-llm/opencode-review)' },
           { 'Tool': 'Aider', 'Bekannt für': 'Pair Programmer im Terminal mit git-nativen Diffs', 'Link': '[Aider Review](/de/power-local-llm/aider-review)' },
         ],
@@ -474,7 +472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Cline Review](/de/power-local-llm/cline-review) — ein autonomer Coding-Agent, der in VS Code läuft.',
+          '[Cline Review](/de/power-local-llm/cline-review) — ein autonomer Coding-Agent, der in VS Code läuft. Das Team ist seit dem 16. Dezember 2026 [bei Replit](https://www.replit.com/news/replit-acquires-cline); Cline bleibt Open Source (Apache 2.0).',
           '[OpenCode Review](/de/power-local-llm/opencode-review) — ein quelloffener Coding-Agent fürs Terminal, den ECC als Adapter-Ziel führt.',
           '[Local LLM Software Directory](/de/directory) — der vollständige Katalog lokaler KI-Tools, einschließlich ECCs Eintrag.',
         ],
@@ -564,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Según el README de la v2.2.3, ECC ofrece 71 agentes, 311 skills y 97 atajos de comandos heredados, además de hooks, reglas, memoria y AgentShield. Son las cifras del propio README, no comprobadas por PromptQuorum.',
         items: [
           '**Agentes y skills** — roles y procedimientos reutilizables para planificación, revisión de código, reparación de compilaciones, revisión de seguridad, desarrollo guiado por pruebas, investigación y documentación',
-          '**Hooks y memoria** — aplicación de reglas en tiempo de ejecución, resúmenes de sesión, aprendizaje continuo que convierte el trabajo repetido en skills reutilizables y controles de contexto',
+          '**Hooks y memoria** — aplicación de reglas en tiempo de ejecución, resúmenes de sesión, aprendizaje continuo que convierte el trabajo repetido en skills reutilizables y controles de contexto; según el README, el Memory Vault («memoria unificada») guarda archivos Markdown en `.ecc/memory/` (proyecto) y `~/.ecc/memory/` (usuario)',
           '**Reglas** — estándares de código siempre cargados que eliges por lenguaje o proyecto; los plugins de Claude Code no pueden distribuir reglas, así que se copian a mano',
           '**AgentShield** — un escáner de prompts, hooks, configuración MCP, permisos, secretos y archivos de agentes; el sitio web describe un análisis como una ayuda de revisión, no como una garantía de seguridad',
           '**Plan Canvas y Control Pane** — una vista en el navegador para anotar un plan y una vista local de sesiones de agentes y worktrees, mostradas en el sitio web con datos de demostración',
@@ -582,9 +580,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agente': 'Codex', 'Nivel de compatibilidad': 'Plugin nativo mediante la configuración guiada' },
           { 'Agente': 'Kimi Code', 'Nivel de compatibilidad': 'Archivos de proyecto gestionados; hooks, ajustes de modelo e inicio de sesión no se configuran' },
           { 'Agente': 'Qoder', 'Nivel de compatibilidad': 'Vía de plugin nativa, según el README' },
-          { 'Agente': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Nivel de compatibilidad': 'Adaptadores con capacidades limitadas, instalados con ecc install --target' },
+          { 'Agente': 'Grok Build (antes Cursor), OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Nivel de compatibilidad': 'Adaptadores con capacidades limitadas, instalados con ecc install --target' },
         ],
-        note: 'El sitio web lista Claude Code, Codex, Cursor, OpenCode, Kimi Code y GitHub como plataformas; el README nombra la lista de adaptadores más larga de arriba.',
+        note: 'El sitio web lista Claude Code, Codex, Cursor (ahora Grok Build), OpenCode, Kimi Code y GitHub como plataformas; el README nombra la lista de adaptadores más larga de arriba.',
       },
       downloads: {
         id: 'download-links',
@@ -643,7 +641,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Si ECC funciona con un modelo alojado en local: ECC no lo documenta, y la respuesta depende del agente en el que lo instales',
           'Los 71 agentes, 311 skills y 97 atajos de comandos: son cifras del README, no contadas aquí',
           'Las cifras de tráfico y adopción, y los logotipos de clientes que muestra el sitio web: declarados por el propio proyecto',
-          'Dónde almacena sus datos la función Unified Memory: el sitio web no lo indica',
         ],
       },
       whoShouldUse: {
@@ -676,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Herramienta', 'Conocida por', 'Enlace'],
         itemHeadings: true,
         rows: [
-          { 'Herramienta': 'Cline', 'Conocida por': 'Agente de programación autónomo dentro de VS Code', 'Enlace': '[Reseña de Cline](/es/power-local-llm/cline-review)' },
+          { 'Herramienta': 'Cline', 'Conocida por': 'Agente para VS Code; equipo en Replit desde 2026', 'Enlace': '[Reseña de Cline](/es/power-local-llm/cline-review)' },
           { 'Herramienta': 'OpenCode', 'Conocida por': 'Agente de programación de código abierto para terminal', 'Enlace': '[Reseña de OpenCode](/es/power-local-llm/opencode-review)' },
           { 'Herramienta': 'Aider', 'Conocida por': 'Pair programmer en terminal con diffs nativos de git', 'Enlace': '[Reseña de Aider](/es/power-local-llm/aider-review)' },
         ],
@@ -710,7 +707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Reseña de Cline](/es/power-local-llm/cline-review) — un agente de programación autónomo que se ejecuta dentro de VS Code.',
+          '[Reseña de Cline](/es/power-local-llm/cline-review) — un agente de programación autónomo que se ejecuta dentro de VS Code. Su equipo [se unió a Replit](https://www.replit.com/news/replit-acquires-cline) el 16 de diciembre de 2026; Cline sigue siendo código abierto (Apache 2.0).',
           '[Reseña de OpenCode](/es/power-local-llm/opencode-review) — un agente de programación de código abierto para terminal que ECC lista como destino de adaptador.',
           '[Local LLM Software Directory](/es/directory) — el catálogo completo de herramientas de IA local, incluida la ficha de ECC.',
         ],
@@ -800,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Selon le README de la v2.2.3, ECC fournit 71 agents, 311 skills et 97 raccourcis de commandes hérités, ainsi que des hooks, des règles, de la mémoire et AgentShield. Ce sont les chiffres du README, non recomptés par PromptQuorum.',
         items: [
           '**Agents et skills** — rôles et procédures réutilisables pour la planification, la revue de code, la réparation de builds, la revue de sécurité, le développement piloté par les tests, la recherche et la documentation',
-          '**Hooks et mémoire** — application de règles à l\'exécution, résumés de session, apprentissage continu qui transforme le travail répété en skills réutilisables, et contrôles du contexte',
+          '**Hooks et mémoire** — application de règles à l\'exécution, résumés de session, apprentissage continu qui transforme le travail répété en skills réutilisables, et contrôles du contexte ; selon le README, le Memory Vault (« mémoire unifiée ») conserve des fichiers Markdown dans `.ecc/memory/` (projet) et `~/.ecc/memory/` (utilisateur)',
           '**Règles** — standards de code chargés en permanence que vous choisissez par langage ou par projet ; les plugins Claude Code ne peuvent pas distribuer de règles, elles se copient donc à la main',
           '**AgentShield** — un scanner pour les prompts, hooks, configurations MCP, permissions, secrets et fichiers d\'agents ; le site présente un scan comme une aide à la revue, pas comme une garantie de sécurité',
           '**Plan Canvas et Control Pane** — une vue dans le navigateur pour annoter un plan et une vue locale des sessions d\'agents et des worktrees, montrées sur le site avec des données de démonstration',
@@ -818,9 +815,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agent': 'Codex', 'Niveau de prise en charge': 'Plugin natif via l\'installation guidée' },
           { 'Agent': 'Kimi Code', 'Niveau de prise en charge': 'Fichiers de projet gérés ; hooks, réglages de modèle et connexion non configurés' },
           { 'Agent': 'Qoder', 'Niveau de prise en charge': 'Voie de plugin native, selon le README' },
-          { 'Agent': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Niveau de prise en charge': 'Adaptateurs aux capacités limitées, installés avec ecc install --target' },
+          { 'Agent': 'Grok Build (ex-Cursor), OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Niveau de prise en charge': 'Adaptateurs aux capacités limitées, installés avec ecc install --target' },
         ],
-        note: 'Le site cite Claude Code, Codex, Cursor, OpenCode, Kimi Code et GitHub comme plateformes ; le README nomme la liste d\'adaptateurs plus longue ci-dessus.',
+        note: 'Le site cite Claude Code, Codex, Cursor (désormais Grok Build), OpenCode, Kimi Code et GitHub comme plateformes ; le README nomme la liste d\'adaptateurs plus longue ci-dessus.',
       },
       downloads: {
         id: 'download-links',
@@ -879,7 +876,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Si ECC fonctionne avec un modèle hébergé en local : ECC ne le documente pas, et la réponse dépend de l\'agent dans lequel vous l\'installez',
           'Les 71 agents, 311 skills et 97 raccourcis de commandes : ce sont des chiffres du README, non recomptés ici',
           'Les chiffres de trafic et d\'adoption, ainsi que les logos de clients affichés sur le site : déclarés par le projet lui-même',
-          'Où la fonction Unified Memory stocke ses données : le site ne le précise pas',
         ],
       },
       whoShouldUse: {
@@ -912,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Outil', 'Connu pour', 'Lien'],
         itemHeadings: true,
         rows: [
-          { 'Outil': 'Cline', 'Connu pour': 'Agent de code autonome dans VS Code', 'Lien': '[Test de Cline](/fr/power-local-llm/cline-review)' },
+          { 'Outil': 'Cline', 'Connu pour': 'Agent de code VS Code ; équipe chez Replit (2026)', 'Lien': '[Test de Cline](/fr/power-local-llm/cline-review)' },
           { 'Outil': 'OpenCode', 'Connu pour': 'Agent de code open source pour le terminal', 'Lien': '[Test d\'OpenCode](/fr/power-local-llm/opencode-review)' },
           { 'Outil': 'Aider', 'Connu pour': 'Pair-programmeur en terminal avec diffs natifs git', 'Lien': '[Test d\'Aider](/fr/power-local-llm/aider-review)' },
         ],
@@ -946,7 +942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Test de Cline](/fr/power-local-llm/cline-review) — un agent de code autonome qui s\'exécute dans VS Code.',
+          '[Test de Cline](/fr/power-local-llm/cline-review) — un agent de code autonome qui s\'exécute dans VS Code. Son équipe a [rejoint Replit](https://www.replit.com/news/replit-acquires-cline) le 16 décembre 2026 ; Cline reste open source (Apache 2.0).',
           '[Test d\'OpenCode](/fr/power-local-llm/opencode-review) — un agent de code open source pour le terminal, que ECC liste comme cible d\'adaptateur.',
           '[Local LLM Software Directory](/fr/directory) — le catalogue complet des outils d\'IA locale, y compris la fiche d\'ECC.',
         ],
@@ -1036,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'v2.2.3のREADMEによると、ECCはエージェント71個、スキル311個、従来のコマンドショートカット97個に加え、フック、ルール、メモリ、AgentShieldを提供します。これらはREADME記載の数であり、PromptQuorumは数え直していません。',
         items: [
           '**エージェントとスキル** — 計画、コードレビュー、ビルド修復、セキュリティレビュー、テスト駆動開発、調査、ドキュメント作成のための再利用可能な役割と手順',
-          '**フックとメモリ** — 実行時の強制、セッション要約、繰り返しの作業を再利用可能なスキルにする継続学習、コンテキスト制御',
+          '**フックとメモリ** — 実行時の強制、セッション要約、繰り返しの作業を再利用可能なスキルにする継続学習、コンテキスト制御。READMEによると、Memory Vault（「統合メモリ」）はMarkdownファイルをプロジェクトでは`.ecc/memory/`、ユーザーでは`~/.ecc/memory/`に保存します',
           '**ルール** — 言語やプロジェクトごとに選ぶ、常時読み込まれるコーディング標準。Claude Codeのプラグインはルールを配布できないため、手動でコピーします',
           '**AgentShield** — プロンプト、フック、MCP設定、権限、シークレット、エージェントファイルのスキャナー。サイトはスキャンを安全性の保証ではなくレビューの補助と位置づけています',
           '**Plan CanvasとControl Pane** — 計画に注釈を付けるブラウザー画面と、エージェントのセッションやworktreeを確認するローカル画面。サイト上ではデモデータで表示されます',
@@ -1054,9 +1050,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'エージェント': 'Codex', '対応レベル': 'ガイド付きセットアップ経由のネイティブプラグイン' },
           { 'エージェント': 'Kimi Code', '対応レベル': '管理対象のプロジェクトファイル。フック、モデル設定、サインインは設定されません' },
           { 'エージェント': 'Qoder', '対応レベル': 'READMEによるとネイティブのプラグイン経路' },
-          { 'エージェント': 'Cursor、OpenCode、Gemini、Zed、GitHub Copilot、Antigravity、Qwen', '対応レベル': 'ecc install --targetでインストールする機能限定のアダプター' },
+          { 'エージェント': 'Grok Build（旧Cursor）、OpenCode、Gemini、Zed、GitHub Copilot、Antigravity、Qwen', '対応レベル': 'ecc install --targetでインストールする機能限定のアダプター' },
         ],
-        note: 'サイトはプラットフォームとしてClaude Code、Codex、Cursor、OpenCode、Kimi Code、GitHubを挙げています。上記のより長いアダプター一覧はREADMEに記載されています。',
+        note: 'サイトはプラットフォームとしてClaude Code、Codex、Cursor（現Grok Build）、OpenCode、Kimi Code、GitHubを挙げています。上記のより長いアダプター一覧はREADMEに記載されています。',
       },
       downloads: {
         id: 'download-links',
@@ -1115,7 +1111,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ローカルホストのモデルでECCが動作するか：ECCは文書化しておらず、組み込み先のエージェントによって答えが変わります',
           'エージェント71個、スキル311個、コマンドショートカット97個：READMEの数であり、ここでは数え直していません',
           'トラフィックや導入の数値、サイトに表示された顧客ロゴ：プロジェクト自身による申告です',
-          'Unified Memory機能がデータを保存する場所：サイトには記載がありません',
         ],
       },
       whoShouldUse: {
@@ -1148,7 +1143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['ツール', '主な特徴', 'リンク'],
         itemHeadings: true,
         rows: [
-          { 'ツール': 'Cline', '主な特徴': 'VS Code内で動く自律型コーディングエージェント', 'リンク': '[Clineレビュー](/ja/power-local-llm/cline-review)' },
+          { 'ツール': 'Cline', '主な特徴': 'VS Code用エージェント。開発チームは2026年にReplitへ', 'リンク': '[Clineレビュー](/ja/power-local-llm/cline-review)' },
           { 'ツール': 'OpenCode', '主な特徴': 'ターミナル向けのオープンソースのコーディングエージェント', 'リンク': '[OpenCodeレビュー](/ja/power-local-llm/opencode-review)' },
           { 'ツール': 'Aider', '主な特徴': 'gitネイティブなdiffを備えたターミナルのペアプログラマー', 'リンク': '[Aiderレビュー](/ja/power-local-llm/aider-review)' },
         ],
@@ -1182,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Clineレビュー](/ja/power-local-llm/cline-review) — VS Code内で動く自律型コーディングエージェント。',
+          '[Clineレビュー](/ja/power-local-llm/cline-review) — VS Code内で動く自律型コーディングエージェント。開発チームは2026年12月16日に[Replitに加わりました](https://www.replit.com/news/replit-acquires-cline)。Clineは引き続きオープンソース（Apache 2.0）です。',
           '[OpenCodeレビュー](/ja/power-local-llm/opencode-review) — ECCがアダプター対象として挙げる、ターミナル向けのオープンソースのコーディングエージェント。',
           '[Local LLM Software Directory](/ja/directory) — ECCのエントリーを含む、ローカルAIツールの全カタログ。',
         ],
@@ -1272,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '根据 v2.2.3 的 README，ECC 提供 71 个智能体、311 个技能和 97 个旧版命令快捷方式，另有钩子、规则、记忆和 AgentShield。这些是 README 给出的数字，PromptQuorum 未重新核对。',
         items: [
           '**智能体与技能** — 用于规划、代码审阅、构建修复、安全审查、测试驱动开发、调研和文档的可复用角色与流程',
-          '**钩子与记忆** — 运行时约束、会话摘要、把重复工作沉淀为可复用技能的持续学习，以及上下文控制',
+          '**钩子与记忆** — 运行时约束、会话摘要、把重复工作沉淀为可复用技能的持续学习，以及上下文控制；据 README，Memory Vault（“统一记忆”）把 Markdown 文件保存在项目的 `.ecc/memory/` 和用户的 `~/.ecc/memory/` 中',
           '**规则** — 按语言或项目选择、始终加载的编码规范；Claude Code 插件无法分发规则，因此需要手动复制',
           '**AgentShield** — 用于扫描提示词、钩子、MCP 配置、权限、密钥和智能体文件的扫描器；网站称扫描只是审阅辅助，不是安全保证',
           '**Plan Canvas 与 Control Pane** — 在浏览器中批注计划的视图，以及查看智能体会话和 worktree 的本地视图，网站上以演示数据展示',
@@ -1290,9 +1285,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '智能体': 'Codex', '支持程度': '通过引导式安装的原生插件' },
           { '智能体': 'Kimi Code', '支持程度': '托管的项目文件；不配置钩子、模型设置和登录' },
           { '智能体': 'Qoder', '支持程度': '原生插件路径（据 README）' },
-          { '智能体': 'Cursor、OpenCode、Gemini、Zed、GitHub Copilot、Antigravity、Qwen', '支持程度': '功能受限的适配器，用 ecc install --target 安装' },
+          { '智能体': 'Grok Build（原 Cursor）、OpenCode、Gemini、Zed、GitHub Copilot、Antigravity、Qwen', '支持程度': '功能受限的适配器，用 ecc install --target 安装' },
         ],
-        note: '网站将 Claude Code、Codex、Cursor、OpenCode、Kimi Code 和 GitHub 列为平台；上面更长的适配器清单出自 README。',
+        note: '网站将 Claude Code、Codex、Cursor（现名 Grok Build）、OpenCode、Kimi Code 和 GitHub 列为平台；上面更长的适配器清单出自 README。',
       },
       downloads: {
         id: 'download-links',
@@ -1351,7 +1346,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ECC 能否配合本地托管的模型使用：ECC 没有相关文档，答案取决于你安装它的智能体',
           '71 个智能体、311 个技能和 97 个命令快捷方式：均为 README 的数字，此处未重新统计',
           '网站上的流量与采用数据以及客户标志：由项目自行披露',
-          'Unified Memory 功能把数据存放在哪里：网站没有说明',
         ],
       },
       whoShouldUse: {
@@ -1384,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['工具', '主要特点', '链接'],
         itemHeadings: true,
         rows: [
-          { '工具': 'Cline', '主要特点': '在 VS Code 内运行的自主编码智能体', '链接': '[Cline评测](/zh/power-local-llm/cline-review)' },
+          { '工具': 'Cline', '主要特点': 'VS Code 编码智能体；团队 2026 年加入 Replit', '链接': '[Cline评测](/zh/power-local-llm/cline-review)' },
           { '工具': 'OpenCode', '主要特点': '面向终端的开源编码智能体', '链接': '[OpenCode评测](/zh/power-local-llm/opencode-review)' },
           { '工具': 'Aider', '主要特点': '终端结对编程，使用 git 原生 diff', '链接': '[Aider评测](/zh/power-local-llm/aider-review)' },
         ],
@@ -1418,7 +1412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Cline评测](/zh/power-local-llm/cline-review) — 在 VS Code 内运行的自主编码智能体。',
+          '[Cline评测](/zh/power-local-llm/cline-review) — 在 VS Code 内运行的自主编码智能体。其团队已于 2026 年 12 月 16 日[加入 Replit](https://www.replit.com/news/replit-acquires-cline)；Cline 仍保持开源（Apache 2.0）。',
           '[OpenCode评测](/zh/power-local-llm/opencode-review) — ECC 列为适配目标的开源终端编码智能体。',
           '[Local LLM Software Directory](/zh/directory) — 包含 ECC 条目的本地 AI 工具完整目录。',
         ],
@@ -1508,7 +1502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Segundo o README da v2.2.3, o ECC traz 71 agentes, 311 skills e 97 atalhos de comandos legados, além de hooks, regras, memória e AgentShield. Esses são os números do próprio README, não conferidos pela PromptQuorum.',
         items: [
           '**Agentes e skills** — papéis e procedimentos reutilizáveis para planejamento, revisão de código, correção de builds, revisão de segurança, desenvolvimento orientado a testes, pesquisa e documentação',
-          '**Hooks e memória** — aplicação de regras em tempo de execução, resumos de sessão, aprendizado contínuo que transforma trabalho repetido em skills reutilizáveis e controles de contexto',
+          '**Hooks e memória** — aplicação de regras em tempo de execução, resumos de sessão, aprendizado contínuo que transforma trabalho repetido em skills reutilizáveis e controles de contexto; segundo o README, o Memory Vault (“memória unificada”) guarda arquivos Markdown em `.ecc/memory/` (projeto) e `~/.ecc/memory/` (usuário)',
           '**Regras** — padrões de código sempre carregados que você escolhe por linguagem ou projeto; plugins do Claude Code não conseguem distribuir regras, por isso elas são copiadas manualmente',
           '**AgentShield** — um scanner de prompts, hooks, configuração de MCP, permissões, segredos e arquivos de agentes; o site descreve uma varredura como auxílio de revisão, não como garantia de segurança',
           '**Plan Canvas e Control Pane** — uma visualização no navegador para anotar um plano e uma visualização local de sessões de agentes e worktrees, exibidas no site com dados de demonstração',
@@ -1526,9 +1520,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agente': 'Codex', 'Nível de suporte': 'Plugin nativo pela configuração guiada' },
           { 'Agente': 'Kimi Code', 'Nível de suporte': 'Arquivos de projeto gerenciados; hooks, configurações de modelo e login não são configurados' },
           { 'Agente': 'Qoder', 'Nível de suporte': 'Caminho de plugin nativo, segundo o README' },
-          { 'Agente': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Nível de suporte': 'Adaptadores com recursos limitados, instalados com ecc install --target' },
+          { 'Agente': 'Grok Build (antigo Cursor), OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Nível de suporte': 'Adaptadores com recursos limitados, instalados com ecc install --target' },
         ],
-        note: 'O site lista Claude Code, Codex, Cursor, OpenCode, Kimi Code e GitHub como plataformas; o README nomeia a lista de adaptadores mais longa acima.',
+        note: 'O site lista Claude Code, Codex, Cursor (agora Grok Build), OpenCode, Kimi Code e GitHub como plataformas; o README nomeia a lista de adaptadores mais longa acima.',
       },
       downloads: {
         id: 'download-links',
@@ -1587,7 +1581,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Se o ECC funciona com um modelo hospedado localmente: o ECC não documenta isso, e a resposta depende do agente em que você o instala',
           'Os 71 agentes, 311 skills e 97 atalhos de comandos: são números do README, não conferidos aqui',
           'Números de tráfego e adoção, e os logotipos de clientes exibidos no site: declarados pelo próprio projeto',
-          'Onde o recurso Unified Memory armazena seus dados: o site não informa',
         ],
       },
       whoShouldUse: {
@@ -1620,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Ferramenta', 'Conhecida por', 'Link'],
         itemHeadings: true,
         rows: [
-          { 'Ferramenta': 'Cline', 'Conhecida por': 'Agente de programação autônomo dentro do VS Code', 'Link': '[Análise do Cline](/pt/power-local-llm/cline-review)' },
+          { 'Ferramenta': 'Cline', 'Conhecida por': 'Agente para VS Code; equipe na Replit desde 2026', 'Link': '[Análise do Cline](/pt/power-local-llm/cline-review)' },
           { 'Ferramenta': 'OpenCode', 'Conhecida por': 'Agente de programação de código aberto para terminal', 'Link': '[Análise do OpenCode](/pt/power-local-llm/opencode-review)' },
           { 'Ferramenta': 'Aider', 'Conhecida por': 'Pair programmer no terminal com diffs nativos do git', 'Link': '[Análise do Aider](/pt/power-local-llm/aider-review)' },
         ],
@@ -1654,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Análise do Cline](/pt/power-local-llm/cline-review) — um agente de programação autônomo que roda dentro do VS Code.',
+          '[Análise do Cline](/pt/power-local-llm/cline-review) — um agente de programação autônomo que roda dentro do VS Code. A equipe [passou para a Replit](https://www.replit.com/news/replit-acquires-cline) em 16 de dezembro de 2026; o Cline continua open source (Apache 2.0).',
           '[Análise do OpenCode](/pt/power-local-llm/opencode-review) — um agente de programação de código aberto para terminal que o ECC lista como destino de adaptador.',
           '[Local LLM Software Directory](/pt/directory) — o catálogo completo de ferramentas de IA local, incluindo a ficha do ECC.',
         ],
@@ -1744,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'بحسب README الخاص بالإصدار v2.2.3، يوفّر ECC ‏71 وكيلًا و311 مهارة و97 اختصار أوامر قديمًا، إضافة إلى الخطافات والقواعد والذاكرة وAgentShield. هذه أرقام README نفسه ولم تتحقق منها PromptQuorum.',
         items: [
           '**الوكلاء والمهارات** — أدوار وإجراءات قابلة لإعادة الاستخدام للتخطيط ومراجعة الشيفرة وإصلاح البناء والمراجعة الأمنية والتطوير القائم على الاختبارات والبحث والتوثيق',
-          '**الخطافات والذاكرة** — فرض القواعد أثناء التشغيل، وملخصات الجلسات، وتعلّم مستمر يحوّل العمل المتكرر إلى مهارات قابلة لإعادة الاستخدام، وضوابط للسياق',
+          '**الخطافات والذاكرة** — فرض القواعد أثناء التشغيل، وملخصات الجلسات، وتعلّم مستمر يحوّل العمل المتكرر إلى مهارات قابلة لإعادة الاستخدام، وضوابط للسياق؛ ووفق README يحفظ Memory Vault («الذاكرة الموحدة») ملفات Markdown في `.ecc/memory/` للمشروع و`~/.ecc/memory/` للمستخدم',
           '**القواعد** — معايير برمجة تُحمَّل دائمًا وتختارها حسب اللغة أو المشروع؛ ولا تستطيع إضافات Claude Code توزيع القواعد، لذا تُنسخ يدويًا',
           '**AgentShield** — ماسح للـ prompts والخطافات وإعدادات MCP والأذونات والأسرار وملفات الوكلاء؛ ويصف الموقع الفحص بأنه أداة مساعدة للمراجعة وليس ضمانًا للأمان',
           '**Plan Canvas وControl Pane** — عرض في المتصفح لإضافة ملاحظات على الخطة، وعرض محلي لجلسات الوكلاء وworktrees، يظهران على الموقع ببيانات تجريبية',
@@ -1762,9 +1755,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الوكيل': 'Codex', 'مستوى الدعم': 'إضافة أصلية عبر الإعداد الموجَّه' },
           { 'الوكيل': 'Kimi Code', 'مستوى الدعم': 'ملفات مشروع مُدارة؛ لا تُهيَّأ الخطافات وإعدادات النموذج وتسجيل الدخول' },
           { 'الوكيل': 'Qoder', 'مستوى الدعم': 'مسار إضافة أصلي بحسب README' },
-          { 'الوكيل': 'Cursor وOpenCode وGemini وZed وGitHub Copilot وAntigravity وQwen', 'مستوى الدعم': 'محوّلات محدودة الإمكانات تُثبَّت بالأمر ecc install --target' },
+          { 'الوكيل': 'Grok Build (Cursor سابقاً) وOpenCode وGemini وZed وGitHub Copilot وAntigravity وQwen', 'مستوى الدعم': 'محوّلات محدودة الإمكانات تُثبَّت بالأمر ecc install --target' },
         ],
-        note: 'يدرج الموقع Claude Code وCodex وCursor وOpenCode وKimi Code وGitHub منصات؛ أما قائمة المحوّلات الأطول أعلاه فمصدرها README.',
+        note: 'يدرج الموقع Claude Code وCodex وCursor (أصبح اسمه Grok Build) وOpenCode وKimi Code وGitHub منصات؛ أما قائمة المحوّلات الأطول أعلاه فمصدرها README.',
       },
       downloads: {
         id: 'download-links',
@@ -1823,7 +1816,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'هل يعمل ECC مع نموذج مستضاف محليًا: لا يوثّق ECC ذلك، ويتوقف الجواب على الوكيل الذي تثبّته فيه',
           'الوكلاء الـ71 والمهارات الـ311 واختصارات الأوامر الـ97: هذه أرقام README ولم نعدّها هنا',
           'أرقام الزيارات والانتشار وشعارات العملاء المعروضة على الموقع: يصرّح بها المشروع نفسه',
-          'أين تخزّن ميزة Unified Memory بياناتها: لا يذكر الموقع ذلك',
         ],
       },
       whoShouldUse: {
@@ -1856,7 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['الأداة', 'تُعرف بـ', 'الرابط'],
         itemHeadings: true,
         rows: [
-          { 'الأداة': 'Cline', 'تُعرف بـ': 'وكيل برمجة مستقل داخل VS Code', 'الرابط': '[مراجعة Cline](/ar/power-local-llm/cline-review)' },
+          { 'الأداة': 'Cline', 'تُعرف بـ': 'وكيل برمجة لـ VS Code؛ فريقه انضم إلى Replit في 2026', 'الرابط': '[مراجعة Cline](/ar/power-local-llm/cline-review)' },
           { 'الأداة': 'OpenCode', 'تُعرف بـ': 'وكيل برمجة مفتوح المصدر للطرفية', 'الرابط': '[مراجعة OpenCode](/ar/power-local-llm/opencode-review)' },
           { 'الأداة': 'Aider', 'تُعرف بـ': 'مبرمج مزدوج في الطرفية مع diffs أصلية لـ git', 'الرابط': '[مراجعة Aider](/ar/power-local-llm/aider-review)' },
         ],
@@ -1890,7 +1882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مراجعة Cline](/ar/power-local-llm/cline-review) — وكيل برمجة مستقل يعمل داخل VS Code.',
+          '[مراجعة Cline](/ar/power-local-llm/cline-review) — وكيل برمجة مستقل يعمل داخل VS Code. انضم فريقه [إلى Replit](https://www.replit.com/news/replit-acquires-cline) في 16 ديسمبر 2026، ويبقى Cline مفتوح المصدر (Apache 2.0).',
           '[مراجعة OpenCode](/ar/power-local-llm/opencode-review) — وكيل برمجة مفتوح المصدر للطرفية يدرجه ECC هدفًا للمحوّلات.',
           '[Local LLM Software Directory](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلي، بما في ذلك إدخال ECC.',
         ],
@@ -1980,7 +1972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'v2.2.3의 README에 따르면 ECC는 에이전트 71개, 스킬 311개, 기존 명령 단축 97개와 함께 훅, 규칙, 메모리, AgentShield를 제공합니다. 이는 README의 수치이며 PromptQuorum이 다시 세어 본 것이 아닙니다.',
         items: [
           '**에이전트와 스킬** — 계획, 코드 검토, 빌드 복구, 보안 검토, 테스트 주도 개발, 조사, 문서화를 위한 재사용 가능한 역할과 절차',
-          '**훅과 메모리** — 런타임 규칙 적용, 세션 요약, 반복 작업을 재사용 가능한 스킬로 바꾸는 지속 학습, 컨텍스트 제어',
+          '**훅과 메모리** — 런타임 규칙 적용, 세션 요약, 반복 작업을 재사용 가능한 스킬로 바꾸는 지속 학습, 컨텍스트 제어. README에 따르면 Memory Vault(“통합 메모리”)는 Markdown 파일을 프로젝트는 `.ecc/memory/`, 사용자는 `~/.ecc/memory/`에 저장합니다',
           '**규칙** — 언어나 프로젝트별로 고르는 상시 로드 코딩 표준. Claude Code 플러그인은 규칙을 배포할 수 없어 직접 복사해야 합니다',
           '**AgentShield** — 프롬프트, 훅, MCP 설정, 권한, 시크릿, 에이전트 파일을 점검하는 스캐너. 웹사이트는 스캔을 보안 보장이 아닌 검토 보조 수단으로 설명합니다',
           '**Plan Canvas와 Control Pane** — 계획에 주석을 달 수 있는 브라우저 화면과 에이전트 세션·worktree를 보는 로컬 화면. 웹사이트에서는 데모 데이터로 표시됩니다',
@@ -1998,9 +1990,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '에이전트': 'Codex', '지원 수준': '안내형 설정을 통한 네이티브 플러그인' },
           { '에이전트': 'Kimi Code', '지원 수준': '관리형 프로젝트 파일, 훅·모델 설정·로그인은 구성되지 않음' },
           { '에이전트': 'Qoder', '지원 수준': 'README에 따른 네이티브 플러그인 경로' },
-          { '에이전트': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', '지원 수준': 'ecc install --target으로 설치하는 기능 제한 어댑터' },
+          { '에이전트': 'Grok Build(이전 Cursor), OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', '지원 수준': 'ecc install --target으로 설치하는 기능 제한 어댑터' },
         ],
-        note: '웹사이트는 Claude Code, Codex, Cursor, OpenCode, Kimi Code, GitHub를 플랫폼으로 나열하며, 위의 더 긴 어댑터 목록은 README에 나와 있습니다.',
+        note: '웹사이트는 Claude Code, Codex, Cursor(현 Grok Build), OpenCode, Kimi Code, GitHub를 플랫폼으로 나열하며, 위의 더 긴 어댑터 목록은 README에 나와 있습니다.',
       },
       downloads: {
         id: 'download-links',
@@ -2059,7 +2051,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ECC가 로컬에 호스팅한 모델과 함께 동작하는지: ECC는 이를 문서화하지 않았으며, 답은 설치하는 에이전트에 따라 달라집니다',
           '에이전트 71개, 스킬 311개, 명령 단축 97개: README의 수치이며 여기서는 다시 세지 않았습니다',
           '웹사이트의 트래픽·도입 수치와 고객 로고: 프로젝트 측의 자체 표기입니다',
-          'Unified Memory 기능이 데이터를 어디에 저장하는지: 웹사이트에 나와 있지 않습니다',
         ],
       },
       whoShouldUse: {
@@ -2092,7 +2083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['도구', '대표 특징', '링크'],
         itemHeadings: true,
         rows: [
-          { '도구': 'Cline', '대표 특징': 'VS Code 안에서 동작하는 자율형 코딩 에이전트', '링크': '[Cline 리뷰](/ko/power-local-llm/cline-review)' },
+          { '도구': 'Cline', '대표 특징': 'VS Code 코딩 에이전트, 팀은 2026년 Replit 합류', '링크': '[Cline 리뷰](/ko/power-local-llm/cline-review)' },
           { '도구': 'OpenCode', '대표 특징': '터미널용 오픈소스 코딩 에이전트', '링크': '[OpenCode 리뷰](/ko/power-local-llm/opencode-review)' },
           { '도구': 'Aider', '대표 특징': 'git 네이티브 diff를 갖춘 터미널 페어 프로그래머', '링크': '[Aider 리뷰](/ko/power-local-llm/aider-review)' },
         ],
@@ -2126,7 +2117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
-          '[Cline 리뷰](/ko/power-local-llm/cline-review) — VS Code 안에서 동작하는 자율형 코딩 에이전트.',
+          '[Cline 리뷰](/ko/power-local-llm/cline-review) — VS Code 안에서 동작하는 자율형 코딩 에이전트. 개발팀은 2026년 12월 16일 [Replit에 합류](https://www.replit.com/news/replit-acquires-cline)했으며, Cline은 계속 오픈 소스(Apache 2.0)입니다.',
           '[OpenCode 리뷰](/ko/power-local-llm/opencode-review) — ECC가 어댑터 대상으로 꼽는 터미널용 오픈소스 코딩 에이전트.',
           '[Local LLM Software Directory](/ko/directory) — ECC 항목을 포함한 로컬 AI 도구의 전체 카탈로그.',
         ],

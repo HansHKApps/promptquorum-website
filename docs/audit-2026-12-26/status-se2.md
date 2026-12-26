@@ -31,3 +31,5 @@ geo-translation: APPLIED. No dateModified moved. No build, merge, push or deploy
 - Unused hero image files of the two de-heroed pages are still in public/images.
 - One commit (rtx-5090-vs-4090) and one or two follow-ups ran without core.hooksPath=/dev/null; the repo hook's type check
   only reported missing modules in scripts/test-mcp-spec.ts.
+
+Merge note: best-models-apple-silicon-2026 change dropped; packet 6 had already fixed the finding on main (Qwen3.6 27B). Qwen3.8 27B (Aug 2026) exists and could be taken at the next refresh.

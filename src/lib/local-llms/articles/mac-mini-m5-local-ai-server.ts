@@ -2964,6 +2964,22 @@ uptime`,
             a: 'Sim. Com 64 GB de memória unificada no M5 Pro, você pode executar dois modelos 8B simultaneamente ou um modelo 13B com um modelo de embedding (como nomic-embed-text para RAG) em paralelo. O M6 com 32 GB tem menos margem para isso.',
           },
           {
+            q: 'O novo Mac mini é mais silencioso que as alternativas?',
+            a: 'A Apple informa 5 dBA em repouso para o Mac mini e não publica um valor de ruído sob carga. A PromptQuorum não fez medições de ruído nem o comparou com PCs de mesa específicos, cujo ruído depende do gabinete, dos coolers e da configuração das ventoinhas.',
+          },
+          {
+            q: 'E se eu precisar de mais desempenho?',
+            a: 'Caminho de upgrade: consulte a linha Mac Studio atual da Apple para um limite de memória unificada maior e mais núcleos de GPU do que o Mac mini oferece. Para fazendas de servidores, coloque vários Mac minis em rack e faça balanceamento de carga com o Nginx.',
+          },
+          {
+            q: 'O que acontece se o Mac mini ficar sem energia?',
+            a: 'Quando a energia volta, o macOS liga automaticamente se você ativar "Iniciar automaticamente após uma falha de energia" em Ajustes do Sistema → Energia. O Ollama inicia como serviço do brew. Os modelos são recarregados na primeira solicitação (atraso de 5 a 15 segundos na primeira resposta após a reinicialização).',
+          },
+          {
+            q: 'Posso adicionar uma GPU externa ao Mac mini para acelerar a inferência?',
+            a: 'Não. O Apple Silicon não oferece suporte a GPUs externas para aceleração Metal/ML. A arquitetura de memória unificada faz parte do projeto: não é possível adicionar uma GPU dedicada. Para mais velocidade, consulte as opções atuais do Mac Studio da Apple.',
+          },
+          {
             q: 'Existe um Mac Mini com chip "M5" simples?',
             a: 'Não. O anúncio da Apple de 25 de agosto de 2026 usa o chip M6 para o Mac Mini básico e o chip M5 Pro para o nível superior — a Apple pulou completamente um "M5" simples para a linha Mac Mini.',
           },

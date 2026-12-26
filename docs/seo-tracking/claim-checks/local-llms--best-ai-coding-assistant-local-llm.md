@@ -1,7 +1,7 @@
 # Claim check: local-llms--best-ai-coding-assistant-local-llm
 
 Checked: 2026-12-26
-Owner approval: Hans 2026-12-26 (rows marked owner-reviewed are headings, advice, link titles, table labels and PromptQuorum disclosures with no product fact; no source is attached to them; this includes rows 66 "Not stated", 67 "Not for new projects" and 151 "Open its settings"; the row "Pricing verified from official sources" is owner-reviewed because it ends with the owner's own hands-on "tested with" lines, which are not changed or sourced)
+Owner approval: Hans 2026-12-26 (rows marked owner-reviewed are headings, advice, link titles, table labels and PromptQuorum disclosures with no product fact; no source is attached to them; this includes rows 66 "Not stated", 67 "Not for new projects", 151 "Open its settings" and 206 "PromptQuorum has not tested a fully offline coding setup"; the row "Pricing verified from official sources" is owner-reviewed because it ends with the owner's own hands-on "tested with" lines, which are not changed or sourced)
 Publisher: 
 
 Result per line: confirmed / changed (the line holds the new text) / removed / opinion (our own judgement, no facts in it).
@@ -158,7 +158,7 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 147 | Step 3: Pull a coding model. Run `ollama pull qwen2.5-coder:14b` (about 9 GB). | https://ollama.com/library/qwen2.5-coder | confirmed |
 | 148 | Step 4: Test the model. Run `ollama run qwen2.5-coder:14b "Write a Python hello world"`. | https://docs.cline.bot/provider-config/ollama ; https://ollama.com/library/qwen2.5-coder | confirmed |
 | 149 | Step 5: Check the server. Run `curl http://localhost:11434/api/tags`; your model should be listed. | https://docs.ollama.com/api/tags | confirmed |
-| 150 | Step 6: Install Cline in VS Code. Press Cmd+Shift+X or Ctrl+Shift+X, type "Cline" and click Install. |  | owner-reviewed |
+| 150 | Step 6: Install Cline in VS Code. Press Cmd+Shift+X or Ctrl+Shift+X, type "Cline" and click Install. | https://code.visualstudio.com/docs/configure/extensions/extension-marketplace | confirmed |
 | 151 | Step 7: Open Cline. Open its settings. |  | owner-reviewed |
 | 152 | Step 8: Select the provider. Choose Ollama, keep the base URL `http://localhost:11434` and select your model. | https://docs.cline.bot/running-models-locally/overview | confirmed |
 | 153 | Step 9: Turn on Compact Prompt. In Cline Settings → Features, enable "Use Compact Prompt". | https://docs.cline.bot/running-models-locally/overview | confirmed |
@@ -213,26 +213,27 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 202 | There is no single best one. qwen3-coder:30b (19 GB) fits a 24 GB GPU; qwen2.5-coder:14b (9 GB) is lighter. | https://ollama.com/library/qwen3-coder | confirmed |
 | 203 | PromptQuorum has not ranked them on its own tests. |  | owner-reviewed |
 | 204 | Run only one inline completion provider at a time. |  | opinion |
-| 205 | LM Studio can run fully offline ([docs](https://lmstudio.ai/docs/app/offline)). | https://lmstudio.ai/docs/app/offline | confirmed |
-| 206 | Cloud editors need a connection. |  | opinion |
-| 207 | Install Ollama, pull a coding model and add Cline with the Ollama provider, as in the 10-step guide above. |  | owner-reviewed |
-| 208 | Cline driving a local model through Ollama or LM Studio. |  | opinion |
-| 209 | It works as an agent in your editor without sending code to a model vendor when the model runs locally. |  | opinion |
-| 210 | Continue.dev can still do completion and chat but is read-only. | https://docs.continue.dev/ | confirmed |
-| 211 | "Local AI" and "local LLM" mean the same here: the model runs on your hardware. |  | owner-reviewed |
-| 212 | Qwen released the open weights of Qwen4-35B-A3B on December 4, 2026 ([official repository](https://github.com/QwenLM/Qwen4)). | https://github.com/QwenLM/Qwen4 | confirmed |
-| 213 | PromptQuorum has not tested it. |  | owner-reviewed |
-| 214 | Deepen your local LLM developer workflow. |  | owner-reviewed |
-| 215 | [How to Install Ollama](/local-llms/how-to-install-ollama) — Complete installation guide for all platforms |  | opinion |
-| 216 | [How to Install LM Studio](/local-llms/how-to-install-lm-studio) — Step-by-step GUI setup guide |  | opinion |
-| 217 | [VS Code and Grok Build (Cursor) with Local LLMs](/local-llms/local-llms-with-vscode-cursor) — Local models in VS Code |  | owner-reviewed |
-| 218 | [Local LLM Developer Stack 2026](/local-llms/local-llm-developer-stack) — Complete setup: IDE + models + backend + RAG |  | owner-reviewed |
-| 219 | [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) — Model selection guide (Qwen vs Mistral vs Deepseek) |  | opinion |
-| 220 | [Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) — Use Ollama as an OpenAI-compatible endpoint |  | owner-reviewed |
-| 221 | [Local LLMs for Coding Workflows](/local-llms/local-llms-for-coding-workflows) — Workflow patterns and best practices |  | opinion |
-| 222 | [Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) — Backend choice for local LLMs |  | opinion |
-| 223 | [Best Local LLM Frontends](/local-llms/best-local-llm-frontends) — GUI tools and interfaces for local models |  | opinion |
-| 224 | [Best Local LLMs for Code Review](/local-llms/best-local-llms-code-review) — Models specialized for code review |  | opinion |
-| 225 | [Troubleshooting Local LLM Setup](/local-llms/troubleshooting-local-llm-setup) — Fix common installation and runtime errors |  | opinion |
-| 226 | [Local LLM for Sensitive Data](/local-llms/private-local-llm-sensitive-data) — Privacy-first setup guide |  | owner-reviewed |
-| 227 | [Local vs ChatGPT Plus](/local-llms/local-llms-vs-chatgpt-plus) — Cost and capability comparison |  | opinion |
+| 205 | According to its [documentation](https://lmstudio.ai/docs/app/offline), LM Studio can run without an internet connection. | https://lmstudio.ai/docs/app/offline | confirmed |
+| 206 | PromptQuorum has not tested a fully offline coding setup. |  | owner-reviewed |
+| 207 | Cloud editors need a connection. |  | opinion |
+| 208 | Install Ollama, pull a coding model and add Cline with the Ollama provider, as in the 10-step guide above. |  | owner-reviewed |
+| 209 | Cline driving a local model through Ollama or LM Studio. |  | opinion |
+| 210 | It works as an agent in your editor without sending code to a model vendor when the model runs locally. |  | opinion |
+| 211 | Continue.dev can still do completion and chat but is read-only. | https://docs.continue.dev/ | confirmed |
+| 212 | "Local AI" and "local LLM" mean the same here: the model runs on your hardware. |  | owner-reviewed |
+| 213 | Qwen released the open weights of Qwen4-35B-A3B on December 4, 2026 ([official repository](https://github.com/QwenLM/Qwen4)). | https://github.com/QwenLM/Qwen4 | confirmed |
+| 214 | PromptQuorum has not tested it. |  | owner-reviewed |
+| 215 | Deepen your local LLM developer workflow. |  | owner-reviewed |
+| 216 | [How to Install Ollama](/local-llms/how-to-install-ollama) — Complete installation guide for all platforms |  | opinion |
+| 217 | [How to Install LM Studio](/local-llms/how-to-install-lm-studio) — Step-by-step GUI setup guide |  | opinion |
+| 218 | [VS Code and Grok Build (Cursor) with Local LLMs](/local-llms/local-llms-with-vscode-cursor) — Local models in VS Code |  | owner-reviewed |
+| 219 | [Local LLM Developer Stack 2026](/local-llms/local-llm-developer-stack) — Complete setup: IDE + models + backend + RAG |  | owner-reviewed |
+| 220 | [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) — Model selection guide (Qwen vs Mistral vs Deepseek) |  | opinion |
+| 221 | [Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) — Use Ollama as an OpenAI-compatible endpoint |  | owner-reviewed |
+| 222 | [Local LLMs for Coding Workflows](/local-llms/local-llms-for-coding-workflows) — Workflow patterns and best practices |  | opinion |
+| 223 | [Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) — Backend choice for local LLMs |  | opinion |
+| 224 | [Best Local LLM Frontends](/local-llms/best-local-llm-frontends) — GUI tools and interfaces for local models |  | opinion |
+| 225 | [Best Local LLMs for Code Review](/local-llms/best-local-llms-code-review) — Models specialized for code review |  | opinion |
+| 226 | [Troubleshooting Local LLM Setup](/local-llms/troubleshooting-local-llm-setup) — Fix common installation and runtime errors |  | opinion |
+| 227 | [Local LLM for Sensitive Data](/local-llms/private-local-llm-sensitive-data) — Privacy-first setup guide |  | owner-reviewed |
+| 228 | [Local vs ChatGPT Plus](/local-llms/local-llms-vs-chatgpt-plus) — Cost and capability comparison |  | opinion |

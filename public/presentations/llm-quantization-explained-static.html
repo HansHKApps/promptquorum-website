@@ -460,7 +460,7 @@
               'Quantization converts 16-bit model weights to 4-bit or 8-bit, reducing RAM by 50–75%.',
               '<strong>Q4_K_M</strong> is the standard recommendation — best balance of quality and RAM for consumer hardware.',
               'A 7B model at FP16 = ~14 GB RAM. At Q4_K_M = ~4.5 GB. At Q8_0 = ~7 GB.',
-              'Quality loss at Q4_K_M is 1–3% on MMLU benchmarks vs FP16 — imperceptible in most tasks.',
+              'Quality loss at Q4_K_M is roughly 1–3% vs FP16 (rule of thumb).',
               'GGUF is the file format for quantized models used by Ollama, LM Studio, and llama.cpp.'
             ]
           },
@@ -472,7 +472,7 @@
               '<strong>4-bit quantization:</strong> Each weight uses 0.5 bytes instead of 2 — cutting RAM by ~75%.',
               '<strong>Q4_K_M result:</strong> A 7B model goes from ~14 GB (FP16) to ~4.5 GB.',
               '<strong>Why it matters:</strong> Without quantization, a 7B model needs 16 GB RAM. Q4_K_M needs only 6 GB.',
-              '<strong>Quality trade-off:</strong> Q4_K_M loses 1–3% on benchmarks — imperceptible in practice.',
+              '<strong>Quality trade-off:</strong> Q4_K_M loses roughly 1–3% vs FP16 (rule of thumb).',
               'Consumer laptops with 8–16 GB RAM can run powerful 7B–13B models with quantization.'
             ]
           },
@@ -481,7 +481,7 @@
             h2: 'FP16 vs Q4_K_M: A 7B Model',
             line1: '🔴 FP16 (full precision): <strong>~14 GB RAM</strong> — requires 16+ GB machine',
             line2: '🟢 Q4_K_M (4-bit): <strong>~4.5 GB RAM</strong> — runs on 6 GB RAM',
-            tip: 'Same 7B model. Q4_K_M loses only 1–3% quality. Runs 4–8× faster on CPU.'
+            tip: 'Same 7B model. Q4_K_M loses only 1–3% quality. Usually runs faster too.'
           },
           {
             type: 'table',
@@ -505,7 +505,7 @@
               { 'Model Size': '7B', 'FP16': '~14 GB', 'Q8_0': '~7.7 GB', 'Q4_K_M': '~4.5 GB', 'Q3_K_S': '~3.3 GB' },
               { 'Model Size': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8.5 GB', 'Q3_K_S': '~6 GB' },
               { 'Model Size': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-              { 'Model Size': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' }
+              { 'Model Size': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' }
             ]
           },
           {
@@ -523,13 +523,13 @@
           {
             type: 'list',
             h2: 'Quality Loss by Quantization Level',
-            intro: 'Quality loss is measured by comparing MMLU benchmark scores between FP16 and quantized versions.',
+            intro: 'These ranges are rules of thumb, not a sourced benchmark; results vary by model and task.',
             items: [
-              '<strong>Q4_K_M vs FP16:</strong> 1–3% MMLU drop. 73% → 71–72% for a 7B model. Imperceptible in practice.',
+              '<strong>Q4_K_M vs FP16:</strong> roughly 1–3% loss.',
               '<strong>Q3_K_S vs FP16:</strong> 5–10% drop. Noticeable on math and reasoning tasks.',
               '<strong>Q2_K vs FP16:</strong> 15–25% drop. Significant. Use only under absolute RAM constraint.',
               '<strong>Q8_0 vs FP16:</strong> Under 0.5% — essentially identical for all practical purposes.',
-              '<strong>K_M variants are better:</strong> Always prefer Q4_K_M over Q4_0 — 5–8% better quality at same RAM.'
+              '<strong>K_M variants are better:</strong> Always prefer Q4_K_M over Q4_0 — better quality at a similar size.'
             ]
           },
           {
@@ -547,7 +547,7 @@
             type: 'numbered',
             h2: 'Common Mistakes with Quantization',
             items: [
-              '<strong>Downloading Q4_0 instead of Q4_K_M.</strong> Q4_0 is an older format — Q4_K_M is 5–8% better quality at the same RAM. Always choose Q4_K_M when both are available.',
+              '<strong>Downloading Q4_0 instead of Q4_K_M.</strong> Q4_0 is an older format — Q4_K_M gives better quality at a similar size. Always choose Q4_K_M when both are available.',
               '<strong>Thinking higher Q number = worse quality.</strong> It\'s the opposite: Q8_0 &gt; Q5_K_M &gt; Q4_K_M in quality. Higher bits = more precision = better quality.',
               '<strong>Not checking RAM headroom.</strong> Rule: model file size + 2 GB OS overhead + 1 GB buffer = minimum required RAM. A 4.5 GB model on 8 GB leaves only 2.5 GB for everything else.'
             ]
@@ -555,11 +555,11 @@
           {
             type: 'list',
             h2: 'Regional Compliance & Quantization',
-            intro: 'Local quantized LLMs are the primary compliance solution for data sovereignty requirements.',
+            intro: 'Local quantized models can keep prompts on your own hardware, which supports data-sovereignty goals; this alone does not meet any legal requirement.',
             items: [
-              '<strong>EU / GDPR:</strong> Run quantized models locally to avoid cross-border data transfer under GDPR Articles 5 and 44. The German BfDI recommends local inference for high-risk AI applications.',
+              '<strong>EU / GDPR:</strong> Running quantized models locally can avoid sending prompts to third-party providers; it does not by itself make processing GDPR-compliant.',
               '<strong>Japan / METI:</strong> METI promotes domestic AI sovereignty. Q4_K_M makes 13B+ models feasible on 16 GB corporate servers without third-party processing.',
-              '<strong>China / CAC:</strong> Local operation is legally required for most AI applications. Q4_K_M and Q5_K_M enable on-premises compliance with Chinese-native models (Qwen3, Baichuan2).'
+              '<strong>China / CAC:</strong> China\'s 2023 Generative AI Measures can impose filing or security-assessment duties on public-facing services; running a quantized model locally does not by itself establish compliance.'
             ]
           },
           {
@@ -568,7 +568,7 @@
             faqs: [
               { q: 'Does Ollama automatically use the best quantization?', a: 'Yes — ollama pull llama3.1:8b downloads Q4_K_M by default. To get a specific level, append a tag: ollama pull llama3.1:8b-instruct-q5_K_M.' },
               { q: 'Does quantization affect the context window?', a: 'No — quantization only affects weight precision, not context length. A 128K token model stays 128K. But longer contexts still need more RAM for the KV cache.' },
-              { q: 'What is imatrix quantization?', a: 'Imatrix quantization uses calibration data to assign higher precision to important weights. Result: 2–4% better quality than standard Q4_K_M at the same bit count. Look for "imat" in the filename.' }
+              { q: 'What is imatrix quantization?', a: 'Imatrix quantization uses calibration data to assign higher precision to important weights. Result: usually better quality than standard Q4_K_M at the same bit count. Look for "imat" in the filename.' }
             ]
           },
           {
@@ -609,7 +609,7 @@
               'Quantisierung konvertiert 16-Bit-Modellgewichte zu 4-Bit oder 8-Bit und reduziert RAM um 50–75%.',
               '<strong>Q4_K_M</strong> ist die Standard-Empfehlung — beste Balance zwischen Qualität und RAM für Consumer-Hardware.',
               '7B-Modell bei FP16 = ~14 GB RAM. Bei Q4_K_M = ~4,5 GB. Bei Q8_0 = ~7 GB.',
-              'Qualitätsverlust bei Q4_K_M liegt bei 1–3% auf MMLU-Benchmarks — in praktischen Aufgaben kaum wahrnehmbar.',
+              'Qualitätsverlust bei Q4_K_M: grob 1–3% gegenüber FP16 (Faustregel).',
               'GGUF ist das Dateiformat für quantisierte Modelle in Ollama, LM Studio und llama.cpp.'
             ]
           },
@@ -621,7 +621,7 @@
               '<strong>4-Bit-Quantisierung:</strong> Jedes Gewicht nutzt 0,5 statt 2 Bytes — RAM-Reduktion um ~75%.',
               '<strong>Q4_K_M-Ergebnis:</strong> Ein 7B-Modell sinkt von ~14 GB (FP16) auf ~4,5 GB.',
               '<strong>Warum wichtig:</strong> Ohne Quantisierung braucht ein 7B-Modell 16 GB RAM. Q4_K_M benötigt nur 6 GB.',
-              '<strong>Qualitäts-Kompromiss:</strong> Q4_K_M verliert 1–3% auf Benchmarks — in der Praxis kaum merklich.',
+              '<strong>Qualitäts-Kompromiss:</strong> Q4_K_M verliert grob 1–3% gegenüber FP16 (Faustregel).',
               'Consumer-Laptops mit 8–16 GB RAM können leistungsstarke 7B–13B-Modelle mit Quantisierung ausführen.'
             ]
           },
@@ -630,7 +630,7 @@
             h2: 'FP16 vs Q4_K_M: Ein 7B-Modell',
             line1: '🔴 FP16 (volle Präzision): <strong>~14 GB RAM</strong> — benötigt 16+ GB Maschine',
             line2: '🟢 Q4_K_M (4-Bit): <strong>~4,5 GB RAM</strong> — läuft auf 6 GB RAM',
-            tip: 'Gleiche Modell. Q4_K_M verliert nur 1–3% Qualität. Läuft 4–8× schneller auf der CPU.'
+            tip: 'Gleiche Modell. Q4_K_M verliert nur 1–3% Qualität. Läuft meist auch schneller.'
           },
           {
             type: 'table',
@@ -654,7 +654,7 @@
               { 'Modellgröße': '7B', 'FP16': '~14 GB', 'Q8_0': '~7,7 GB', 'Q4_K_M': '~4,5 GB', 'Q3_K_S': '~3,3 GB' },
               { 'Modellgröße': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8,5 GB', 'Q3_K_S': '~6 GB' },
               { 'Modellgröße': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-              { 'Modellgröße': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' }
+              { 'Modellgröße': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' }
             ]
           },
           {
@@ -672,13 +672,13 @@
           {
             type: 'list',
             h2: 'Qualitätsverlust nach Quantisierungsstufe',
-            intro: 'Qualitätsverlust wird durch Vergleich der MMLU-Benchmark-Scores zwischen FP16 und quantisierten Versionen gemessen.',
+            intro: 'Diese Bereiche sind Faustregeln, kein belegter Benchmark; die Ergebnisse schwanken je nach Modell und Aufgabe.',
             items: [
-              '<strong>Q4_K_M vs FP16:</strong> 1–3% MMLU-Verlust. 73% → 71–72% bei einem 7B-Modell. In der Praxis nicht wahrnehmbar.',
+              '<strong>Q4_K_M vs FP16:</strong> grob 1–3% Verlust.',
               '<strong>Q3_K_S vs FP16:</strong> 5–10% Verlust. Merklich bei Mathe- und Reasoning-Aufgaben.',
               '<strong>Q2_K vs FP16:</strong> 15–25% Verlust. Signifikant. Nur bei absoluter RAM-Beschränkung verwenden.',
               '<strong>Q8_0 vs FP16:</strong> Unter 0,5% — praktisch identisch für alle praktischen Zwecke.',
-              '<strong>K_M-Varianten sind besser:</strong> Immer Q4_K_M statt Q4_0 bevorzugen — 5–8% besser bei gleichem RAM.'
+              '<strong>K_M-Varianten sind besser:</strong> Immer Q4_K_M statt Q4_0 bevorzugen — bessere Qualität bei ähnlicher Größe.'
             ]
           },
           {
@@ -696,7 +696,7 @@
             type: 'numbered',
             h2: 'Häufige Fehler bei der Quantisierung',
             items: [
-              '<strong>Q4_0 statt Q4_K_M herunterladen.</strong> Q4_0 ist ein älteres Format — Q4_K_M ist 5–8% bessere Qualität bei gleichem RAM. Immer Q4_K_M wählen, wenn beide verfügbar.',
+              '<strong>Q4_0 statt Q4_K_M herunterladen.</strong> Q4_0 ist ein älteres Format — Q4_K_M liefert bessere Qualität bei ähnlicher Größe. Immer Q4_K_M wählen, wenn beide verfügbar.',
               '<strong>Denken, höhere Q-Zahl = schlechtere Qualität.</strong> Das Gegenteil ist wahr: Q8_0 &gt; Q5_K_M &gt; Q4_K_M in Qualität. Mehr Bits = mehr Präzision = bessere Qualität.',
               '<strong>RAM-Puffer nicht prüfen.</strong> Regel: Modell-Dateigröße + 2 GB OS-Overhead + 1 GB Puffer = erforderlicher RAM. Ein 4,5-GB-Modell auf 8 GB lässt nur 2,5 GB für alles andere.'
             ]
@@ -704,11 +704,11 @@
           {
             type: 'list',
             h2: 'Regionale Compliance und Quantisierung',
-            intro: 'Lokale quantisierte LLMs sind die primäre Compliance-Lösung für Datensouveränitätsanforderungen.',
+            intro: 'Lokale quantisierte Modelle können Prompts auf eigener Hardware halten und so Ziele der Datensouveränität unterstützen; allein erfüllt das keine rechtliche Anforderung.',
             items: [
-              '<strong>EU / DSGVO:</strong> Quantisierte Modelle lokal ausführen, um grenzüberschreitende Datenübertragung nach DSGVO Artikel 5 und 44 zu vermeiden. Die BfDI empfiehlt lokale Inference für risikoreiche KI-Anwendungen.',
+              '<strong>EU / DSGVO:</strong> Lokal ausgeführte quantisierte Modelle vermeiden die Übermittlung von Prompts an Drittanbieter; DSGVO-konform wird die Verarbeitung dadurch allein nicht.',
               '<strong>Japan / METI:</strong> METI fördert inländische KI-Souveränität. Q4_K_M macht 13B+-Modelle auf 16-GB-Unternehmensservern ohne Drittanbieter machbar.',
-              '<strong>China / CAC:</strong> Lokale Betriebsfähigkeit gesetzlich vorgeschrieben. Q4_K_M und Q5_K_M ermöglichen On-Premises-Compliance mit chinesischen Modellen (Qwen3, Baichuan2).'
+              '<strong>China / CAC:</strong> Chinas Maßnahmen zu generativer KI von 2023 können für öffentlich angebotene Dienste Registrierungs- oder Sicherheitsprüfungspflichten auslösen; ein lokal ausgeführtes quantisiertes Modell stellt allein keine Konformität her.'
             ]
           },
           {
@@ -717,7 +717,7 @@
             faqs: [
               { q: 'Verwendet Ollama automatisch die beste Quantisierung?', a: 'Ja — ollama pull llama3.1:8b lädt standardmäßig Q4_K_M herunter. Für ein spezifisches Level: ollama pull llama3.1:8b-instruct-q5_K_M.' },
               { q: 'Beeinflusst Quantisierung das Kontextfenster?', a: 'Nein — Quantisierung beeinflusst nur die Gewichtspräzision, nicht die Kontextlänge. Ein 128K-Token-Modell bleibt 128K. Längere Kontexte benötigen aber mehr RAM für den KV-Cache.' },
-              { q: 'Was ist imatrix-Quantisierung?', a: 'Imatrix nutzt Kalibrierungsdaten, um wichtigen Gewichten höhere Präzision zuzuweisen. Ergebnis: 2–4% bessere Qualität als Standard-Q4_K_M bei gleicher Bitanzahl. Im Dateinamen auf "imat" achten.' }
+              { q: 'Was ist imatrix-Quantisierung?', a: 'Imatrix nutzt Kalibrierungsdaten, um wichtigen Gewichten höhere Präzision zuzuweisen. Ergebnis: meist bessere Qualität als Standard-Q4_K_M bei gleicher Bitanzahl. Im Dateinamen auf "imat" achten.' }
             ]
           },
           {
@@ -758,7 +758,7 @@
               'La quantification convertit les poids 16 bits en 4 bits ou 8 bits, réduisant la RAM de 50–75%.',
               '<strong>Q4_K_M</strong> est le niveau standard recommandé — meilleur équilibre qualité/RAM pour le matériel grand public.',
               'Modèle 7B en FP16 = ~14 GB RAM. En Q4_K_M = ~4,5 GB. En Q8_0 = ~7 GB.',
-              'La perte de qualité en Q4_K_M est de 1–3% sur MMLU vs FP16 — imperceptible dans la plupart des tâches.',
+              'La perte de qualité en Q4_K_M est d\'environ 1–3% vs FP16 (règle empirique).',
               'GGUF est le format de fichier pour les modèles quantifiés utilisé par Ollama, LM Studio et llama.cpp.'
             ]
           },
@@ -770,7 +770,7 @@
               '<strong>Quantification 4 bits :</strong> Chaque poids utilise 0,5 octet au lieu de 2 — réduction RAM de ~75%.',
               '<strong>Résultat Q4_K_M :</strong> Un modèle 7B passe de ~14 GB (FP16) à ~4,5 GB.',
               '<strong>Pourquoi c\'est important :</strong> Sans quantification, un 7B nécessite 16 GB RAM. Q4_K_M ne nécessite que 6 GB.',
-              '<strong>Compromis qualité :</strong> Q4_K_M perd 1–3% sur les benchmarks — imperceptible en pratique.',
+              '<strong>Compromis qualité :</strong> Q4_K_M perd environ 1–3% vs FP16 (règle empirique).',
               'Les laptops grand public avec 8–16 GB RAM peuvent exécuter des modèles 7B–13B puissants avec quantification.'
             ]
           },
@@ -779,7 +779,7 @@
             h2: 'FP16 vs Q4_K_M : un modèle 7B',
             line1: '🔴 FP16 (pleine précision) : <strong>~14 GB RAM</strong> — nécessite 16+ GB de RAM',
             line2: '🟢 Q4_K_M (4 bits) : <strong>~4,5 GB RAM</strong> — fonctionne avec 6 GB de RAM',
-            tip: 'Même modèle. Q4_K_M perd seulement 1–3% de qualité. Fonctionne 4–8× plus vite sur CPU.'
+            tip: 'Même modèle. Q4_K_M perd seulement 1–3% de qualité. Fonctionne généralement aussi plus vite.'
           },
           {
             type: 'table',
@@ -803,7 +803,7 @@
               { 'Taille modèle': '7B', 'FP16': '~14 GB', 'Q8_0': '~7,7 GB', 'Q4_K_M': '~4,5 GB', 'Q3_K_S': '~3,3 GB' },
               { 'Taille modèle': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8,5 GB', 'Q3_K_S': '~6 GB' },
               { 'Taille modèle': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-              { 'Taille modèle': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' }
+              { 'Taille modèle': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' }
             ]
           },
           {
@@ -821,13 +821,13 @@
           {
             type: 'list',
             h2: 'Perte de qualité par niveau',
-            intro: 'La perte de qualité est mesurée en comparant les scores MMLU entre FP16 et les versions quantifiées.',
+            intro: 'Ces fourchettes sont des règles empiriques, pas un benchmark sourcé ; les résultats varient selon le modèle et la tâche.',
             items: [
-              '<strong>Q4_K_M vs FP16 :</strong> 1–3% de baisse MMLU. 73% → 71–72% pour un modèle 7B. Imperceptible en pratique.',
+              '<strong>Q4_K_M vs FP16 :</strong> environ 1–3% de perte.',
               '<strong>Q3_K_S vs FP16 :</strong> 5–10% de baisse. Visible sur les tâches de raisonnement et de maths.',
               '<strong>Q2_K vs FP16 :</strong> 15–25% de baisse. Significatif. À utiliser uniquement sous contrainte RAM absolue.',
               '<strong>Q8_0 vs FP16 :</strong> Moins de 0,5% — essentiellement identique pour tous les usages pratiques.',
-              '<strong>Les variantes K_M sont meilleures :</strong> Toujours préférer Q4_K_M à Q4_0 — 5–8% de meilleure qualité à RAM égale.'
+              '<strong>Les variantes K_M sont meilleures :</strong> Toujours préférer Q4_K_M à Q4_0 — meilleure qualité pour une taille comparable.'
             ]
           },
           {
@@ -845,7 +845,7 @@
             type: 'numbered',
             h2: 'Erreurs courantes avec la quantification',
             items: [
-              '<strong>Télécharger Q4_0 au lieu de Q4_K_M.</strong> Q4_0 est un format plus ancien — Q4_K_M est 5–8% meilleure qualité à RAM égale. Toujours choisir Q4_K_M si les deux sont disponibles.',
+              '<strong>Télécharger Q4_0 au lieu de Q4_K_M.</strong> Q4_0 est un format plus ancien — Q4_K_M offre une meilleure qualité pour une taille comparable. Toujours choisir Q4_K_M si les deux sont disponibles.',
               '<strong>Penser qu\'un Q plus élevé = moins bonne qualité.</strong> C\'est le contraire : Q8_0 &gt; Q5_K_M &gt; Q4_K_M en qualité. Plus de bits = plus de précision = meilleure qualité.',
               '<strong>Ne pas vérifier la marge RAM disponible.</strong> Règle : taille fichier modèle + 2 GB OS + 1 GB tampon = RAM minimum requise. Un modèle 4,5 GB sur 8 GB laisse seulement 2,5 GB pour tout le reste.'
             ]
@@ -853,11 +853,11 @@
           {
             type: 'list',
             h2: 'Conformité régionale et quantification',
-            intro: 'Les LLMs quantifiés locaux sont la solution principale pour les exigences de souveraineté des données.',
+            intro: 'Les modèles quantifiés locaux peuvent garder les prompts sur votre propre matériel, ce qui sert les objectifs de souveraineté des données ; cela ne suffit pas à satisfaire une obligation légale.',
             items: [
-              '<strong>UE / RGPD :</strong> Exécuter des modèles quantifiés localement pour éviter les transferts transfrontaliers sous RGPD articles 5 et 44. L\'autorité allemande BfDI recommande l\'inférence locale pour les applis IA à risque.',
+              '<strong>UE / RGPD :</strong> L\'exécution locale de modèles quantifiés évite d\'envoyer les prompts à des fournisseurs tiers ; elle ne rend pas à elle seule le traitement conforme au RGPD.',
               '<strong>Japon / METI :</strong> Le METI promeut la souveraineté IA domestique. Q4_K_M rend les modèles 13B+ faisables sur des serveurs d\'entreprise 16 GB sans traitement tiers.',
-              '<strong>Chine / CAC :</strong> L\'exploitation locale est légalement requise pour la plupart des applis IA. Q4_K_M et Q5_K_M permettent la conformité on-premises avec les modèles chinois (Qwen3, Baichuan2).'
+              '<strong>Chine / CAC :</strong> Les mesures chinoises de 2023 sur l\'IA générative peuvent imposer un enregistrement ou une évaluation de sécurité aux services destinés au public ; exécuter localement un modèle quantifié n\'établit pas à lui seul la conformité.'
             ]
           },
           {
@@ -866,7 +866,7 @@
             faqs: [
               { q: 'Ollama utilise-t-il automatiquement la meilleure quantification ?', a: 'Oui — ollama pull llama3.1:8b télécharge Q4_K_M par défaut. Pour un niveau spécifique : ollama pull llama3.1:8b-instruct-q5_K_M.' },
               { q: 'La quantification affecte-t-elle la fenêtre de contexte ?', a: 'Non — la quantification affecte uniquement la précision des poids, pas la longueur du contexte. Un modèle 128K tokens reste 128K. Mais les contextes longs nécessitent plus de RAM pour le cache KV.' },
-              { q: 'Qu\'est-ce que la quantification imatrix ?', a: 'Imatrix utilise des données de calibration pour assigner une précision plus élevée aux poids importants. Résultat : 2–4% de meilleure qualité que le Q4_K_M standard à même bit count. Cherchez "imat" dans le nom de fichier.' }
+              { q: 'Qu\'est-ce que la quantification imatrix ?', a: 'Imatrix utilise des données de calibration pour assigner une précision plus élevée aux poids importants. Résultat : généralement une meilleure qualité que le Q4_K_M standard à même bit count. Cherchez "imat" dans le nom de fichier.' }
             ]
           },
           {
@@ -907,7 +907,7 @@
               '量子化はモデルの重みを16ビットから4～8ビットに変換し、RAMを50～75%削減します。',
               '<strong>Q4_K_M</strong>は標準推奨レベル — コンシューマーハードウェアで最高の品質/RAMバランス。',
               '7Bモデル：FP16 = 約14GB RAM、Q4_K_M = 約4.5GB、Q8_0 = 約7GB。',
-              'Q4_K_MのMMUL品質損失はFP16比1～3% — 実際のタスクではほぼ無視できるレベル。',
+              'Q4_K_Mの品質低下はFP16比でおおよそ1～3%（経験則）。',
               'GGUFはOllama、LM Studio、llama.cppが使用する量子化モデルのファイル形式。'
             ]
           },
@@ -919,7 +919,7 @@
               '<strong>4ビット量子化：</strong>各重みが2バイトでなく0.5バイトを使用 — RAM約75%削減。',
               '<strong>Q4_K_Mの結果：</strong>7Bモデルが約14GB（FP16）から約4.5GBに。',
               '<strong>重要な理由：</strong>量子化なしで7Bモデルは16GB RAMが必要。Q4_K_Mは6GBで動作。',
-              '<strong>品質トレードオフ：</strong>Q4_K_Mはベンチマークで1～3%の損失 — 実際には感じられない。',
+              '<strong>品質トレードオフ：</strong>Q4_K_MはFP16比でおおよそ1～3%の低下（経験則）。',
               '8～16GB RAMのコンシューマーラップトップで強力な7B～13Bモデルが使用可能に。'
             ]
           },
@@ -928,7 +928,7 @@
             h2: 'FP16対Q4_K_M：7Bモデルの比較',
             line1: '🔴 FP16（完全精度）：<strong>約14GB RAM</strong> — 16GB以上のマシンが必要',
             line2: '🟢 Q4_K_M（4ビット）：<strong>約4.5GB RAM</strong> — 6GB RAMで動作',
-            tip: '同じ7Bモデル。Q4_K_Mの品質損失はわずか1～3%。CPU上で4～8倍高速に動作。'
+            tip: '同じ7Bモデル。Q4_K_Mの品質損失はわずか1～3%。通常は高速にも動作します。'
           },
           {
             type: 'table',
@@ -952,7 +952,7 @@
               { 'モデルサイズ': '7B', 'FP16': '約14GB', 'Q8_0': '約7.7GB', 'Q4_K_M': '約4.5GB', 'Q3_K_S': '約3.3GB' },
               { 'モデルサイズ': '13B', 'FP16': '約26GB', 'Q8_0': '約14GB', 'Q4_K_M': '約8.5GB', 'Q3_K_S': '約6GB' },
               { 'モデルサイズ': '34B', 'FP16': '約68GB', 'Q8_0': '約36GB', 'Q4_K_M': '約22GB', 'Q3_K_S': '約16GB' },
-              { 'モデルサイズ': '70B', 'FP16': '約140GB', 'Q8_0': '約70GB', 'Q4_K_M': '約40GB', 'Q3_K_S': '約30GB' }
+              { 'モデルサイズ': '70B', 'FP16': '約140GB', 'Q8_0': '約75GB', 'Q4_K_M': '約43GB', 'Q3_K_S': '約31GB' }
             ]
           },
           {
@@ -970,13 +970,13 @@
           {
             type: 'list',
             h2: '量子化レベル別の品質低下',
-            intro: '品質低下はFP16と量子化バージョンのMMULベンチマークスコアを比較して測定。',
+            intro: 'これらの範囲は経験則であり、出典のあるベンチマークではありません。結果はモデルやタスクによって異なります。',
             items: [
-              '<strong>Q4_K_M対FP16：</strong>MMUL 1～3%の低下。73% → 71～72%（7Bモデル）。実際には無視できる。',
+              '<strong>Q4_K_M対FP16：</strong>おおよそ1～3%の低下。',
               '<strong>Q3_K_S対FP16：</strong>5～10%の低下。数学や推論タスクで顕著。',
               '<strong>Q2_K対FP16：</strong>15～25%の低下。重大な損失。絶対的なRAM制約の場合のみ使用。',
               '<strong>Q8_0対FP16：</strong>0.5%未満 — 実際のすべての目的でほぼ同一。',
-              '<strong>K_Mバリアントの方が優秀：</strong>同じRAMで Q4_K_M はQ4_0より5～8%品質が高い。常にQ4_K_Mを優先。'
+              '<strong>K_Mバリアントの方が優秀：</strong>常にQ4_0よりQ4_K_Mを優先 — 同程度のサイズで品質が高い。'
             ]
           },
           {
@@ -994,7 +994,7 @@
             type: 'numbered',
             h2: '量子化でよくある間違い',
             items: [
-              '<strong>Q4_K_MでなくQ4_0をダウンロード。</strong>Q4_0は古い形式 — Q4_K_Mは同じRAMで5～8%品質が高い。両方ある場合は常にQ4_K_Mを選択。',
+              '<strong>Q4_K_MでなくQ4_0をダウンロード。</strong>Q4_0は古い形式 — Q4_K_Mは同程度のサイズで品質が高い。両方ある場合は常にQ4_K_Mを選択。',
               '<strong>Q番号が高い = 品質が低いと思い込む。</strong>逆：Q8_0 &gt; Q5_K_M &gt; Q4_K_M の順で品質が高い。ビット数が多い = 精度が高い = 品質が高い。',
               '<strong>RAMの余裕を確認しない。</strong>ルール：モデルファイルサイズ + 2GB（OS）+ 1GB バッファ = 必要RAM。8GBマシンで4.5GBモデルは他のアプリに2.5GBしか残らない。'
             ]
@@ -1002,11 +1002,11 @@
           {
             type: 'list',
             h2: '地域コンプライアンスと量子化',
-            intro: 'ローカル量子化LLMはデータ主権要件への主要なコンプライアンス解決策。',
+            intro: 'ローカルの量子化モデルは、プロンプトを自社のハードウェアに留められるためデータ主権の目標に役立ちますが、それだけで法的要件を満たすわけではありません。',
             items: [
-              '<strong>EU / GDPR：</strong>GDPR第5条・第44条の国境を越えたデータ転送を避けるためにローカルで実行。ドイツのBfDIは高リスクAIアプリにローカル推論を推奨。',
+              '<strong>EU / GDPR：</strong>量子化モデルをローカルで実行すると、プロンプトを第三者事業者に送らずに済みます。ただし、それだけで処理がGDPRに準拠するわけではありません。',
               '<strong>日本 / METI：</strong>METIは国内AI主権を推進。Q4_K_Mにより13B以上のモデルが16GBの企業サーバーで実行可能。サードパーティ処理不要。',
-              '<strong>中国 / CAC：</strong>ほとんどのAIアプリに法的にローカル運用が必要。Q4_K_MとQ5_K_Mで中国ネイティブモデル（Qwen3、百川2）のオンプレミスコンプライアンスを実現。'
+              '<strong>中国 / CAC：</strong>中国の2023年の生成AI弁法は、一般向けサービスに届出や安全評価の義務を課す場合があります。量子化モデルをローカルで実行するだけでは、準拠したことにはなりません。'
             ]
           },
           {
@@ -1015,7 +1015,7 @@
             faqs: [
               { q: 'OllamaはどのモデルにQ4_K_Mを自動的に使用しますか？', a: 'はい — ollama pull llama3.1:8bはデフォルトでQ4_K_Mをダウンロードします。特定のレベルを指定するには：ollama pull llama3.1:8b-instruct-q5_K_M。' },
               { q: '量子化はコンテキストウィンドウに影響しますか？', a: 'いいえ — 量子化は重みの精度のみに影響し、コンテキスト長には影響しません。128Kトークンモデルは128Kのまま。ただし長いコンテキストはKVキャッシュのために多くのRAMが必要。' },
-              { q: 'imatrix量子化とは何ですか？', a: 'imatrixはキャリブレーションデータを使用して重要な重みにより高い精度を割り当てます。結果：同じビット数で標準Q4_K_Mより2～4%品質が高い。ファイル名で「imat」を確認。' }
+              { q: 'imatrix量子化とは何ですか？', a: 'imatrixはキャリブレーションデータを使用して重要な重みにより高い精度を割り当てます。結果：同じビット数の標準Q4_K_Mより、通常は品質が高くなります。ファイル名で「imat」を確認。' }
             ]
           },
           {
@@ -1056,7 +1056,7 @@
               '量化将16位模型权重转换为4位或8位，RAM减少50～75%。',
               '<strong>Q4_K_M</strong>是标准推荐级别 — 消费级硬件的最佳质量/RAM平衡。',
               '7B模型：FP16 = 约14GB RAM、Q4_K_M = 约4.5GB、Q8_0 = 约7GB。',
-              'Q4_K_M的MMLU质量损失为1～3%（对比FP16）— 大多数实际任务中难以察觉。',
+              'Q4_K_M的质量损失相对FP16约为1～3%（经验法则）。',
               'GGUF是Ollama、LM Studio和llama.cpp使用的量化模型文件格式。'
             ]
           },
@@ -1068,7 +1068,7 @@
               '<strong>4位量化：</strong>每个权重使用0.5字节而不是2字节 — RAM减少约75%。',
               '<strong>Q4_K_M结果：</strong>7B模型从约14GB（FP16）降至约4.5GB。',
               '<strong>重要原因：</strong>不量化时7B模型需要16GB RAM。Q4_K_M只需6GB。',
-              '<strong>质量权衡：</strong>Q4_K_M在基准测试上损失1～3% — 实际中难以察觉。',
+              '<strong>质量权衡：</strong>Q4_K_M相对FP16损失约1～3%（经验法则）。',
               '8～16GB RAM的消费级笔记本可借助量化运行强大的7B～13B模型。'
             ]
           },
@@ -1077,7 +1077,7 @@
             h2: 'FP16 vs Q4_K_M：7B模型对比',
             line1: '🔴 FP16（全精度）：<strong>约14GB RAM</strong> — 需要16GB以上内存的机器',
             line2: '🟢 Q4_K_M（4位）：<strong>约4.5GB RAM</strong> — 6GB RAM即可运行',
-            tip: '相同的7B模型。Q4_K_M仅损失1～3%质量。在CPU上运行速度快4～8倍。'
+            tip: '相同的7B模型。Q4_K_M仅损失1～3%质量。通常运行速度也更快。'
           },
           {
             type: 'table',
@@ -1101,7 +1101,7 @@
               { '模型大小': '7B', 'FP16': '约14GB', 'Q8_0': '约7.7GB', 'Q4_K_M': '约4.5GB', 'Q3_K_S': '约3.3GB' },
               { '模型大小': '13B', 'FP16': '约26GB', 'Q8_0': '约14GB', 'Q4_K_M': '约8.5GB', 'Q3_K_S': '约6GB' },
               { '模型大小': '34B', 'FP16': '约68GB', 'Q8_0': '约36GB', 'Q4_K_M': '约22GB', 'Q3_K_S': '约16GB' },
-              { '模型大小': '70B', 'FP16': '约140GB', 'Q8_0': '约70GB', 'Q4_K_M': '约40GB', 'Q3_K_S': '约30GB' }
+              { '模型大小': '70B', 'FP16': '约140GB', 'Q8_0': '约75GB', 'Q4_K_M': '约43GB', 'Q3_K_S': '约31GB' }
             ]
           },
           {
@@ -1119,13 +1119,13 @@
           {
             type: 'list',
             h2: '各量化级别的质量损失',
-            intro: '质量损失通过比较FP16和量化版本的MMLU基准分数来衡量。',
+            intro: '这些区间是经验法则，并非有来源的基准测试；结果因模型和任务而异。',
             items: [
-              '<strong>Q4_K_M对FP16：</strong>MMLU下降1～3%。73% → 71～72%（7B模型）。实际中难以察觉。',
+              '<strong>Q4_K_M对FP16：</strong>损失约1～3%。',
               '<strong>Q3_K_S对FP16：</strong>5～10%下降。在数学和推理任务中明显。',
               '<strong>Q2_K对FP16：</strong>15～25%下降。显著损失。仅在绝对RAM约束下使用。',
               '<strong>Q8_0对FP16：</strong>不足0.5% — 实际上对所有实际目的而言相同。',
-              '<strong>K_M变体更优：</strong>相同RAM下Q4_K_M比Q4_0质量高5～8%。始终优选Q4_K_M。'
+              '<strong>K_M变体更优：</strong>始终优选Q4_K_M而非Q4_0 — 大小相近，质量更好。'
             ]
           },
           {
@@ -1143,7 +1143,7 @@
             type: 'numbered',
             h2: '量化中的常见错误',
             items: [
-              '<strong>下载Q4_0而不是Q4_K_M。</strong>Q4_0是较旧格式 — Q4_K_M在相同RAM下质量高5～8%。两者都有时始终选择Q4_K_M。',
+              '<strong>下载Q4_0而不是Q4_K_M。</strong>Q4_0是较旧格式 — Q4_K_M在大小相近时质量更好。两者都有时始终选择Q4_K_M。',
               '<strong>以为Q数字越高质量越差。</strong>恰恰相反：Q8_0 &gt; Q5_K_M &gt; Q4_K_M质量从高到低。更多位 = 更高精度 = 更好质量。',
               '<strong>不检查RAM余量。</strong>规则：模型文件大小 + 2GB（OS）+ 1GB缓冲 = 最低所需RAM。8GB机器上4.5GB模型只剩2.5GB给其他应用。'
             ]
@@ -1151,11 +1151,11 @@
           {
             type: 'list',
             h2: '地域合规与量化',
-            intro: '本地量化LLM是数据主权要求的主要合规解决方案。',
+            intro: '本地量化模型可以让提示词留在自有硬件上，有助于实现数据主权目标；但仅凭这一点并不能满足任何法律要求。',
             items: [
-              '<strong>中国（数据安全法）：</strong>中国法规要求大多数AI应用本地运行。Q4_K_M和Q5_K_M支持在国内硬件上运行Qwen3、百川2等模型，满足数据驻留要求。',
-              '<strong>EU / GDPR：</strong>本地运行量子化模型避免GDPR第5条和第44条的跨境数据传输。德国BfDI推荐对高风险AI应用使用本地推理。',
-              '<strong>企业部署（金融/医疗/法律）：</strong>Q4_K_M和Q5_K_M使组织能在本地服务器合规部署LLM，满足GDPR、HIPAA和本地数据保护法。'
+              '<strong>中国：</strong>中国2023年《生成式人工智能服务管理暂行办法》可能要求面向公众的服务履行备案或安全评估义务；仅在本地运行量化模型并不等于合规。',
+              '<strong>EU / GDPR：</strong>本地运行量化模型可避免把提示词发送给第三方服务商；但这本身并不使数据处理符合GDPR。',
+              '<strong>企业部署（金融/医疗/法律）：</strong>Q4_K_M和Q5_K_M让组织可以在本地服务器上部署LLM；是否符合GDPR、HIPAA和本地数据保护法取决于整体部署方式。'
             ]
           },
           {
@@ -1164,7 +1164,7 @@
             faqs: [
               { q: 'Ollama是否自动使用最佳量化？', a: '是 — ollama pull llama3.1:8b默认下载Q4_K_M。指定级别：ollama pull llama3.1:8b-instruct-q5_K_M。' },
               { q: '量化是否影响模型的上下文窗口？', a: '否 — 量化只影响权重精度，不影响上下文长度。128K令牌模型仍为128K。但更长的上下文仍需要更多RAM用于KV缓存。' },
-              { q: '什么是imatrix量化？', a: 'imatrix使用校准数据为重要权重分配更高精度。结果：同等位数下比标准Q4_K_M质量高2～4%。在文件名中寻找"imat"标识。' }
+              { q: '什么是imatrix量化？', a: 'imatrix使用校准数据为重要权重分配更高精度。结果：同等位数下质量通常优于标准Q4_K_M。在文件名中寻找"imat"标识。' }
             ]
           },
           {
@@ -1204,7 +1204,7 @@
               'يحوّل التكميم أوزان النموذج من 16 بت إلى 4 بت أو 8 بت، مما يقلّل استهلاك RAM بنسبة 50–75٪.',
               '<strong>Q4_K_M</strong> هو التوصية القياسية — أفضل توازن بين الجودة واستهلاك RAM على العتاد الاستهلاكي.',
               'نموذج 7B بدقة FP16 = نحو 14 GB من RAM. عند Q4_K_M = نحو 4.5 GB. عند Q8_0 = نحو 7 GB.',
-              'فقدان الجودة عند Q4_K_M يبلغ 1–3٪ في اختبارات MMLU مقارنة بـ FP16 — غير محسوس في معظم المهام.',
+              'فقدان الجودة عند Q4_K_M يبلغ تقريبًا 1–3٪ مقارنة بـ FP16 (قاعدة تقريبية).',
               'GGUF هي صيغة الملف للنماذج المكمّمة التي تستخدمها Ollama وLM Studio وllama.cpp.'
             ]
           },
@@ -1216,7 +1216,7 @@
               '<strong>التكميم إلى 4 بت:</strong> يستخدم كل وزن 0.5 بايت بدل 2 — مما يخفض RAM بنحو 75٪.',
               '<strong>نتيجة Q4_K_M:</strong> ينتقل نموذج 7B من نحو 14 GB (FP16) إلى نحو 4.5 GB.',
               '<strong>لماذا يهم ذلك:</strong> بدون تكميم، يحتاج نموذج 7B إلى 16 GB من RAM. أما Q4_K_M فيحتاج 6 GB فقط.',
-              '<strong>المقايضة في الجودة:</strong> يفقد Q4_K_M نسبة 1–3٪ في الاختبارات — غير محسوس عمليًا.',
+              '<strong>المقايضة في الجودة:</strong> يفقد Q4_K_M تقريبًا 1–3٪ مقارنة بـ FP16 (قاعدة تقريبية).',
               'تستطيع الحواسيب المحمولة الاستهلاكية بذاكرة 8–16 GB تشغيل نماذج 7B–13B قوية مع التكميم.'
             ]
           },
@@ -1225,7 +1225,7 @@
             h2: 'FP16 مقابل Q4_K_M: نموذج 7B',
             line1: '🔴 FP16 (دقة كاملة): <strong>نحو 14 GB من RAM</strong> — يتطلب جهازًا بذاكرة 16 GB أو أكثر',
             line2: '🟢 Q4_K_M (4 بت): <strong>نحو 4.5 GB من RAM</strong> — يعمل على 6 GB من RAM',
-            tip: 'النموذج 7B نفسه. يفقد Q4_K_M 1–3٪ فقط من الجودة، ويعمل أسرع بـ 4–8 أضعاف على وحدة المعالجة المركزية (CPU).'
+            tip: 'النموذج 7B نفسه. يفقد Q4_K_M 1–3٪ فقط من الجودة، ويعمل عادةً أسرع أيضاً.'
           },
           {
             type: 'table',
@@ -1249,7 +1249,7 @@
               { 'حجم النموذج': '7B', 'FP16': '~14 GB', 'Q8_0': '~7.7 GB', 'Q4_K_M': '~4.5 GB', 'Q3_K_S': '~3.3 GB' },
               { 'حجم النموذج': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8.5 GB', 'Q3_K_S': '~6 GB' },
               { 'حجم النموذج': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-              { 'حجم النموذج': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' }
+              { 'حجم النموذج': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' }
             ]
           },
           {
@@ -1267,13 +1267,13 @@
           {
             type: 'list',
             h2: 'فقدان الجودة حسب مستوى التكميم',
-            intro: 'يُقاس فقدان الجودة بمقارنة درجات اختبار MMLU بين نسخة FP16 والنسخ المكمّمة.',
+            intro: 'هذه النطاقات قواعد تقريبية وليست اختبارًا معياريًا موثّق المصدر؛ وتختلف النتائج حسب النموذج والمهمة.',
             items: [
-              '<strong>Q4_K_M مقابل FP16:</strong> انخفاض 1–3٪ في MMLU. من 73٪ إلى 71–72٪ لنموذج 7B. غير محسوس عمليًا.',
+              '<strong>Q4_K_M مقابل FP16:</strong> فقدان يبلغ تقريبًا 1–3٪.',
               '<strong>Q3_K_S مقابل FP16:</strong> انخفاض 5–10٪. محسوس في مهام الرياضيات والاستدلال.',
               '<strong>Q2_K مقابل FP16:</strong> انخفاض 15–25٪. كبير. استخدمه فقط عند قيود RAM القصوى.',
               '<strong>Q8_0 مقابل FP16:</strong> أقل من 0.5٪ — مطابق عمليًا لكل الأغراض.',
-              '<strong>متغيرات K_M أفضل:</strong> فضّل دائمًا Q4_K_M على Q4_0 — جودة أفضل بنسبة 5–8٪ بنفس استهلاك RAM.'
+              '<strong>متغيرات K_M أفضل:</strong> فضّل دائمًا Q4_K_M على Q4_0 — جودة أفضل بحجم مماثل.'
             ]
           },
           {
@@ -1291,7 +1291,7 @@
             type: 'numbered',
             h2: 'أخطاء شائعة في التكميم',
             items: [
-              '<strong>تنزيل Q4_0 بدل Q4_K_M.</strong> Q4_0 صيغة أقدم — وQ4_K_M أفضل جودة بنسبة 5–8٪ بنفس استهلاك RAM. اختر دائمًا Q4_K_M عند توفر الاثنين.',
+              '<strong>تنزيل Q4_0 بدل Q4_K_M.</strong> Q4_0 صيغة أقدم — وQ4_K_M أفضل جودة بحجم مماثل. اختر دائمًا Q4_K_M عند توفر الاثنين.',
               '<strong>الاعتقاد بأن رقم Q الأعلى = جودة أسوأ.</strong> العكس صحيح: Q8_0 &gt; Q5_K_M &gt; Q4_K_M في الجودة. بتات أكثر = دقة أعلى = جودة أفضل.',
               '<strong>عدم التحقق من هامش RAM.</strong> القاعدة: حجم ملف النموذج + 2 GB لنظام التشغيل + 1 GB احتياطي = الحد الأدنى المطلوب من RAM. نموذج بحجم 4.5 GB على 8 GB يترك 2.5 GB فقط لكل شيء آخر.'
             ]
@@ -1299,11 +1299,11 @@
           {
             type: 'list',
             h2: 'الامتثال الإقليمي والتكميم',
-            intro: 'النماذج المحلية المكمّمة هي الحل الأساسي للامتثال لمتطلبات سيادة البيانات.',
+            intro: 'يمكن للنماذج المحلية المكمّمة إبقاء المدخلات على أجهزتك، مما يدعم أهداف سيادة البيانات، لكن ذلك وحده لا يفي بأي متطلب قانوني.',
             items: [
-              '<strong>الاتحاد الأوروبي / GDPR:</strong> شغّل النماذج المكمّمة محليًا لتجنّب نقل البيانات عبر الحدود بموجب المادتين 5 و44 من GDPR. توصي الهيئة الألمانية BfDI بالاستدلال المحلي لتطبيقات الذكاء الاصطناعي عالية المخاطر.',
+              '<strong>الاتحاد الأوروبي / GDPR:</strong> تشغيل النماذج المكمّمة محليًا يغني عن إرسال المدخلات إلى مزوّدين خارجيين، لكنه لا يجعل المعالجة متوافقة مع GDPR بمجرد ذلك.',
               '<strong>اليابان / METI:</strong> تروّج METI للسيادة المحلية في الذكاء الاصطناعي. يجعل Q4_K_M نماذج 13B وأكبر ممكنة على خوادم الشركات بذاكرة 16 GB دون معالجة من طرف ثالث.',
-              '<strong>الصين / CAC:</strong> التشغيل المحلي مطلوب قانونًا لمعظم تطبيقات الذكاء الاصطناعي. يتيح Q4_K_M وQ5_K_M الامتثال داخل المؤسسات باستخدام نماذج صينية أصلية (Qwen3 وBaichuan2).'
+              '<strong>الصين / CAC:</strong> قد تفرض تدابير الصين لعام 2023 بشأن الذكاء الاصطناعي التوليدي التزامات تسجيل أو تقييم أمني على الخدمات الموجهة للجمهور، ولا يحقق تشغيل نموذج مكمّم محليًا الامتثال بحد ذاته.'
             ]
           },
           {
@@ -1312,7 +1312,7 @@
             faqs: [
               { q: 'هل تستخدم Ollama أفضل مستوى تكميم تلقائيًا؟', a: 'نعم — الأمر ollama pull llama3.1:8b ينزّل Q4_K_M افتراضيًا. للحصول على مستوى محدد، أضف وسمًا: ollama pull llama3.1:8b-instruct-q5_K_M.' },
               { q: 'هل يؤثر التكميم في نافذة السياق؟', a: 'لا — يؤثر التكميم في دقة الأوزان فقط، لا في طول السياق. يبقى نموذج بسعة 128K رمز عند 128K. لكن السياقات الأطول تظل تتطلب RAM أكثر لذاكرة KV المؤقتة.' },
-              { q: 'ما هو تكميم imatrix؟', a: 'يستخدم تكميم imatrix بيانات معايرة لتخصيص دقة أعلى للأوزان المهمة. النتيجة: جودة أفضل بنسبة 2–4٪ من Q4_K_M القياسي بنفس عدد البتات. ابحث عن "imat" في اسم الملف.' }
+              { q: 'ما هو تكميم imatrix؟', a: 'يستخدم تكميم imatrix بيانات معايرة لتخصيص دقة أعلى للأوزان المهمة. النتيجة: جودة أفضل عادةً من Q4_K_M القياسي بنفس عدد البتات. ابحث عن "imat" في اسم الملف.' }
             ]
           },
           {

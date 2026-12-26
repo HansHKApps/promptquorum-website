@@ -5,7 +5,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   en: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-qwen-model-for-coding-overview-hero-en.webp',
     title: 'Best Qwen Model for Coding?',
     seoTitle: 'Best Qwen Model for Coding 2026: Qwen3.8-27B (24 GB)',
     metaDescription: 'Which Qwen model is best for coding? Qwen3.8-27B on 24 GB, Qwen2.5-Coder 14B on 12 GB, 7B on 8 GB. Qwen coder models by VRAM, with Ollama tags.',
@@ -62,7 +61,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Model', 'Ollama download', 'Context', 'Best for'],
         rows: [
-            { 'Model': 'Qwen4-35B-A3B', 'Ollama download': '36–37 GB', 'Context': '1M', 'Best for': 'Above 24 GB: newest MoE, 3B active, not tested by PromptQuorum' },
+            { 'Model': 'Qwen4-35B-A3B', 'Ollama download': '36–37 GB', 'Context': '1M', 'Best for': '48 GB or more: newest MoE, 3B active, not tested by PromptQuorum' },
             { 'Model': 'Qwen3.8-27B', 'Ollama download': '18 GB', 'Context': '256K', 'Best for': '24 GB GPU or 32 GB Mac: newest, general' },
             { 'Model': 'Qwen3.6 35B-A3B', 'Ollama download': '23 GB', 'Context': '256K', 'Best for': '32 GB memory: MoE, 3B active' },
             { 'Model': 'Qwen3-Coder-30B-A3B', 'Ollama download': '19 GB', 'Context': '256K', 'Best for': '24 GB GPU: coder-tuned MoE' },
@@ -78,7 +77,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB (RTX 3090, RTX 4090) or a Mac with 32 GB or more (macOS reserves about 8 GB):</strong> Qwen3.8-27B (<code>qwen3.8:27b</code>, 18 GB). <a href="https://unsloth.ai/docs/models/qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Unsloth</a> lists 16–19 GB of memory for 4-bit, so leave room for context. Choose Qwen3-Coder-30B-A3B (19 GB) if you want a coder-tuned model: only 3.3B parameters are active per token, and its model card documents a tool-calling format for coding agents.',
           '<strong>12–16 GB (RTX 3060 12 GB, RTX 4070):</strong> Qwen2.5-Coder 14B (9.0 GB). It is a November 2024 model with a 32K context window on Ollama, but it is still the newest dedicated Qwen coder at this size.',
           '<strong>8 GB (RTX 3060 8 GB, RTX 4060):</strong> Qwen2.5-Coder 7B (4.7 GB) for autocomplete and short functions. Qwen3.5 9B (6.6–7.6 GB) is the alternative if you also want chat and image input.',
-          '<strong>More than 24 GB of memory (a Mac with 48 GB or more; macOS reserves about 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Only about 3B parameters are active per token, but all 35B weights must sit in memory, so it does not fit a single 24 GB card. PromptQuorum has not tested it; Qwen\'s own figures are on its <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a>.',
+          '<strong>48 GB of memory or more (for example a 48 GB Mac; macOS reserves about 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Only about 3B parameters are active per token, but all 35B weights must sit in memory, so it does not fit a single 24 GB card. PromptQuorum has not tested it; Qwen\'s own figures are on its <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a>.',
           '<strong>No GPU:</strong> a 7B or smaller model in system RAM works for occasional generation. Speed depends on memory bandwidth, so test it before you rely on it for live autocomplete.',
         ],
       },
@@ -95,13 +94,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Quick Answers About Qwen Coding Models',
         faqs: [
-          { q: 'Is there a Qwen3-Coder 14B?', a: 'No. Qwen3-Coder is published as a 30B-A3B mixture-of-experts model (30.5B total, 3.3B active) an 80B-A3B Coder-Next model (52 GB) and a 480B-A35B flagship. The 7B, 14B and 32B Coder sizes belong to Qwen2.5-Coder. The Ollama tag for the 30B model is <code>qwen3-coder:30b</code> (19 GB).' },
+          { q: 'Is there a Qwen3-Coder 14B?', a: 'No. Qwen3-Coder is published as a 30B-A3B mixture-of-experts model (30.5B total, 3.3B active), an 80B-A3B Coder-Next model (52 GB) and a 480B-A35B flagship. The 7B, 14B and 32B Coder sizes belong to Qwen2.5-Coder. The Ollama tag for the 30B model is <code>qwen3-coder:30b</code> (19 GB).' },
           { q: 'Best Qwen model for coding at 8 GB VRAM?', a: 'Qwen2.5-Coder 7B: a 4.7 GB download with 88.4 HumanEval in the technical report. <code>ollama pull qwen2.5-coder:7b</code>. Qwen3.5 9B (6.6–7.6 GB) is a general model with image input if you want one model for chat and code.' },
           { q: 'Best Qwen coding model at 12–16 GB VRAM?', a: 'Qwen2.5-Coder 14B: a 9.0 GB download with 89.6 HumanEval. <code>ollama pull qwen2.5-coder:14b</code>. We found no newer dedicated Qwen coder at this size.' },
           { q: 'Best Qwen model for coding at 24 GB VRAM?', a: 'Qwen3.8-27B (18 GB, <code>qwen3.8:27b</code>) is the newest option; Qwen3-Coder-30B-A3B (19 GB, <code>qwen3-coder:30b</code>) is the coder-tuned alternative with only 3.3B active parameters. Try both on your own repository.' },
           { q: 'Is Qwen2.5-Coder 32B still worth running?', a: 'It is a 20 GB download with a 32K context window on Ollama and 92.7 HumanEval. On a 24 GB card, Qwen3.8-27B (18 GB, 256K context) is newer, but Qwen has not benchmarked the two head to head. Test both, and keep the 32B if your tooling is already tuned to it.' },
           { q: 'What quantization level should I use?', a: 'Q4_K_M is a common default: about a third of the FP16 file size with a modest quality loss. Use Q8_0 only if you have spare VRAM and want maximum accuracy.' },
-          { q: 'Can I use these models with Continue.dev or Cline?', a: 'Yes. Both support Ollama backends. Set the model to <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> or the size you chose in the Continue.dev config or Cline settings.' },
+<<<<<<< HEAD
+          { q: 'Can I use these models with Cline?', a: 'Yes. Cline supports Ollama backends: set the model to <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> or the size you chose in the Cline settings. Cline\'s team <a href="https://www.replit.com/news/replit-acquires-cline">joined Replit</a> on 16 December 2026 and Cline stays open source. Continue.dev, another common choice, is <a href="https://thenewstack.io/cursor-acquires-continue-coding/">discontinued</a> (final release 2.0.0), so do not start a new setup on it.' },
+=======
+          { q: 'Can I use these models with Cline?', a: 'Yes. Cline supports Ollama as a provider: set the model in the Cline settings to <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> or the size you chose. Continue.dev is no longer developed.' },
+>>>>>>> origin/main
           { q: 'Qwen Coder or DeepSeek Coder?', a: 'Qwen has the newer local coding models. For the like-for-like comparison on a 12 GB GPU, read <a href="/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs DeepSeek Coder</a>.' },
           { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes, Qwen4-35B-A3B. According to the <a href=\"https://github.com/QwenLM/Qwen4\">official Qwen4 repository</a>, Qwen released its open weights on 4 December 2026. The <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">model card</a> lists 35B parameters with 3B activated, an Apache 2.0 license and a native context of 1,048,576 tokens. It is included in the table above. PromptQuorum has not tested Qwen4-35B-A3B." },
           { q: "How much memory does Qwen4-35B-A3B need?", a: "The Ollama tag <code>qwen4:35b-a3b</code> is a 36–37 GB download with a 1M-token context window, so it does not fit a 24 GB GPU. A mixture-of-experts model activates only about 3B parameters per token, but all weights must still be in memory, and long contexts add KV cache on top. PromptQuorum has not tested it." },
@@ -122,7 +125,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   de: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-qwen-model-for-coding-overview-hero-de.webp',
     title: 'Bestes Qwen-Modell für Coding?',
     seoTitle: 'Qwen Coder 2026: Welches Qwen-Modell zum Programmieren?',
     metaDescription: 'Qwen-Modelle im Vergleich: Qwen3.8-27B bei 24 GB, Qwen2.5-Coder 14B bei 12 GB, 7B bei 8 GB. Ein Qwen3-Coder 14B existiert nicht. Ollama-Tags und VRAM.',
@@ -175,7 +177,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Modell', 'Ollama-Download', 'Kontext', 'Geeignet für'],
         rows: [
-            { 'Modell': 'Qwen4-35B-A3B', 'Ollama-Download': '36–37 GB', 'Kontext': '1M', 'Geeignet für': 'Über 24 GB: neueste MoE, 3B aktiv, von PromptQuorum nicht getestet' },
+            { 'Modell': 'Qwen4-35B-A3B', 'Ollama-Download': '36–37 GB', 'Kontext': '1M', 'Geeignet für': 'Ab 48 GB: neueste MoE, 3B aktiv, von PromptQuorum nicht getestet' },
             { 'Modell': 'Qwen3.8-27B', 'Ollama-Download': '18 GB', 'Kontext': '256K', 'Geeignet für': '24-GB-GPU oder 32-GB-Mac: neu, allgemein' },
             { 'Modell': 'Qwen3.6 35B-A3B', 'Ollama-Download': '23 GB', 'Kontext': '256K', 'Geeignet für': '32 GB Speicher: MoE, 3B aktiv' },
             { 'Modell': 'Qwen3-Coder-30B-A3B', 'Ollama-Download': '19 GB', 'Kontext': '256K', 'Geeignet für': '24-GB-GPU: Coder-MoE' },
@@ -191,7 +193,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB (RTX 3090, RTX 4090) oder ein Mac mit 32 GB oder mehr (macOS belegt etwa 8 GB):</strong> Qwen3.8-27B (<code>qwen3.8:27b</code>, 18 GB). <a href="https://unsloth.ai/docs/models/qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Unsloth</a> nennt 16–19 GB Speicher für 4-Bit, lassen Sie also Platz für den Kontext. Wählen Sie Qwen3-Coder-30B-A3B (19 GB), wenn Sie ein auf Code abgestimmtes Modell wollen: Pro Token sind nur 3,3B Parameter aktiv, und die Model Card dokumentiert ein Tool-Calling-Format für Coding-Agenten.',
           '<strong>12–16 GB (RTX 3060 12 GB, RTX 4070):</strong> Qwen2.5-Coder 14B (9,0 GB). Es ist ein Modell von November 2024 mit 32K Kontextfenster auf Ollama, aber weiterhin der neueste dedizierte Qwen-Coder dieser Größe.',
           '<strong>8 GB (RTX 3060 8 GB, RTX 4060):</strong> Qwen2.5-Coder 7B (4,7 GB) für Autovervollständigung und kurze Funktionen. Qwen3.5 9B (6,6–7,6 GB) ist die Alternative, wenn Sie zusätzlich Chat und Bildeingabe wollen.',
-          '<strong>Mehr als 24 GB Speicher (Mac mit 48 GB oder mehr; macOS reserviert etwa 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Pro Token sind nur etwa 3B Parameter aktiv, aber alle 35B Gewichte müssen im Speicher liegen, daher passt es nicht auf eine einzelne 24-GB-Karte. PromptQuorum hat es nicht getestet; Qwens eigene Angaben stehen auf der <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Model Card</a>.',
+          '<strong>48 GB Speicher oder mehr (zum Beispiel ein Mac mit 48 GB; macOS reserviert etwa 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Pro Token sind nur etwa 3B Parameter aktiv, aber alle 35B Gewichte müssen im Speicher liegen, daher passt es nicht auf eine einzelne 24-GB-Karte. PromptQuorum hat es nicht getestet; Qwens eigene Angaben stehen auf der <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Model Card</a>.',
           '<strong>Ohne GPU:</strong> Ein Modell mit 7B oder weniger im Arbeitsspeicher genügt für gelegentliche Generierung. Die Geschwindigkeit hängt von der Speicherbandbreite ab, testen Sie also, bevor Sie sich für Live-Autovervollständigung darauf verlassen.',
         ],
       },
@@ -208,13 +210,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Schnelle Antworten zu Qwen-Coding-Modellen',
         faqs: [
-          { q: 'Gibt es ein Qwen3-Coder 14B?', a: 'Nein. Qwen3-Coder erscheint als 30B-A3B-Mixture-of-Experts-Modell (30,5B gesamt, 3,3B aktiv) als 80B-A3B-Modell Coder-Next (52 GB) und als 480B-A35B-Flaggschiff. Die Coder-Größen 7B, 14B und 32B gehören zu Qwen2.5-Coder. Der Ollama-Tag des 30B-Modells lautet <code>qwen3-coder:30b</code> (19 GB).' },
+          { q: 'Gibt es ein Qwen3-Coder 14B?', a: 'Nein. Qwen3-Coder erscheint als 30B-A3B-Mixture-of-Experts-Modell (30,5B gesamt, 3,3B aktiv), als 80B-A3B-Modell Coder-Next (52 GB) und als 480B-A35B-Flaggschiff. Die Coder-Größen 7B, 14B und 32B gehören zu Qwen2.5-Coder. Der Ollama-Tag des 30B-Modells lautet <code>qwen3-coder:30b</code> (19 GB).' },
           { q: 'Bestes Qwen-Modell für Coding bei 8 GB VRAM?', a: 'Qwen2.5-Coder 7B: 4,7 GB Download mit 88,4 HumanEval im technischen Bericht. <code>ollama pull qwen2.5-coder:7b</code>. Qwen3.5 9B (6,6–7,6 GB) ist ein Allzweckmodell mit Bildeingabe, falls Sie ein Modell für Chat und Code wollen.' },
           { q: 'Bestes Qwen-Coding-Modell bei 12–16 GB VRAM?', a: 'Qwen2.5-Coder 14B: 9,0 GB Download mit 89,6 HumanEval. <code>ollama pull qwen2.5-coder:14b</code>. Einen neueren dedizierten Qwen-Coder dieser Größe haben wir nicht gefunden.' },
           { q: 'Bestes Qwen-Modell für Coding bei 24 GB VRAM?', a: 'Qwen3.8-27B (18 GB, <code>qwen3.8:27b</code>) ist die neueste Option; Qwen3-Coder-30B-A3B (19 GB, <code>qwen3-coder:30b</code>) ist die auf Code abgestimmte Alternative mit nur 3,3B aktiven Parametern. Testen Sie beide an Ihrem eigenen Repository.' },
           { q: 'Lohnt sich Qwen2.5-Coder 32B noch?', a: 'Es sind 20 GB Download mit 32K Kontextfenster auf Ollama und 92,7 HumanEval. Auf einer 24-GB-Karte ist Qwen3.8-27B (18 GB, 256K Kontext) neuer, doch Qwen hat beide nicht direkt verglichen. Testen Sie beide. Behalten Sie das 32B, wenn Ihr Tooling bereits darauf abgestimmt ist.' },
           { q: 'Welches Quantisierungsniveau sollte ich verwenden?', a: 'Q4_K_M ist ein gängiger Standard: etwa ein Drittel der FP16-Dateigröße bei mäßigem Qualitätsverlust. Q8_0 nur, wenn Sie VRAM übrig haben und maximale Genauigkeit wollen.' },
-          { q: 'Kann ich diese Modelle mit Continue.dev oder Cline verwenden?', a: 'Ja. Beide unterstützen Ollama-Backends. Setzen Sie das Modell in der Continue.dev-Konfiguration oder den Cline-Einstellungen auf <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> oder die gewählte Größe.' },
+<<<<<<< HEAD
+          { q: 'Kann ich diese Modelle mit Cline verwenden?', a: 'Ja. Cline unterstützt Ollama-Backends: Setzen Sie das Modell in den Cline-Einstellungen auf <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> oder die gewählte Größe. Das Cline-Team ist seit dem 16. Dezember 2026 <a href="https://www.replit.com/news/replit-acquires-cline">bei Replit</a>, Cline bleibt Open Source. Continue.dev, eine weitere verbreitete Wahl, wurde <a href="https://thenewstack.io/cursor-acquires-continue-coding/">eingestellt</a> (letzte Version 2.0.0); richten Sie es nicht mehr neu ein.' },
+=======
+          { q: 'Kann ich diese Modelle mit Cline verwenden?', a: 'Ja. Cline unterstützt Ollama als Anbieter: Setzen Sie das Modell in den Cline-Einstellungen auf <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> oder die gewählte Größe. Continue.dev wird nicht mehr weiterentwickelt.' },
+>>>>>>> origin/main
           { q: 'Qwen Coder oder DeepSeek Coder?', a: 'Qwen hat die neueren lokalen Coding-Modelle. Den direkten Vergleich auf einer 12-GB-GPU finden Sie in <a href="/de/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs. DeepSeek Coder</a>.' },
           { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja, Qwen4-35B-A3B. Laut dem <a href=\"https://github.com/QwenLM/Qwen4\">offiziellen Qwen4-Repository</a> hat Qwen die offenen Gewichte am 4. Dezember 2026 veröffentlicht. Die <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Model Card</a> nennt 35B Parameter mit 3B aktiven, die Lizenz Apache 2.0 und einen nativen Kontext von 1.048.576 Tokens. Das Modell steht in der Tabelle oben. PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
           { q: "Wie viel Speicher braucht Qwen4-35B-A3B?", a: "Der Ollama-Tag <code>qwen4:35b-a3b</code> ist ein Download von 36–37 GB mit 1M-Token-Kontext und passt daher nicht auf eine 24-GB-GPU. Ein Mixture-of-Experts-Modell aktiviert pro Token nur etwa 3B Parameter, alle Gewichte müssen aber trotzdem im Speicher liegen, und bei langem Kontext kommt KV-Cache hinzu. PromptQuorum hat es nicht getestet." },
@@ -235,7 +241,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   fr: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-qwen-model-for-coding-overview-hero-fr.webp',
     title: 'Meilleur modèle Qwen pour le codage ?',
     seoTitle: 'Meilleur modèle Qwen pour coder (2026) : selon la VRAM',
     metaDescription: 'Meilleur modèle Qwen pour coder : Qwen3.8-27B à 24 Go, Qwen2.5-Coder 14B à 12 Go, 7B à 8 Go. Qwen3-Coder 14B n’existe pas. Tailles, tags Ollama, VRAM.',
@@ -288,7 +293,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Modèle', 'Téléchargement Ollama', 'Contexte', 'Idéal pour'],
         rows: [
-            { 'Modèle': 'Qwen4-35B-A3B', 'Téléchargement Ollama': '36–37 GB', 'Contexte': '1M', 'Idéal pour': 'Plus de 24 Go : MoE la plus récente, 3B actifs, non testé par PromptQuorum' },
+            { 'Modèle': 'Qwen4-35B-A3B', 'Téléchargement Ollama': '36–37 GB', 'Contexte': '1M', 'Idéal pour': '48 Go ou plus : MoE la plus récente, 3B actifs, non testé par PromptQuorum' },
             { 'Modèle': 'Qwen3.8-27B', 'Téléchargement Ollama': '18 GB', 'Contexte': '256K', 'Idéal pour': 'GPU 24 Go ou Mac 32 Go : récent, généraliste' },
             { 'Modèle': 'Qwen3.6 35B-A3B', 'Téléchargement Ollama': '23 GB', 'Contexte': '256K', 'Idéal pour': '32 Go de mémoire : MoE, 3B actifs' },
             { 'Modèle': 'Qwen3-Coder-30B-A3B', 'Téléchargement Ollama': '19 GB', 'Contexte': '256K', 'Idéal pour': 'GPU 24 Go : MoE orienté code' },
@@ -304,7 +309,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 Go (RTX 3090, RTX 4090) ou Mac avec 32 Go ou plus (macOS en réserve environ 8 Go) :</strong> Qwen3.8-27B (<code>qwen3.8:27b</code>, 18 Go). <a href="https://unsloth.ai/docs/models/qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Unsloth</a> indique 16–19 Go de mémoire en 4 bits, prévoyez donc de la place pour le contexte. Choisissez Qwen3-Coder-30B-A3B (19 Go) si vous voulez un modèle orienté code : seuls 3,3B paramètres sont actifs par token, et sa fiche modèle documente un format d’appel d’outils pour les agents de codage.',
           '<strong>12–16 Go (RTX 3060 12 Go, RTX 4070) :</strong> Qwen2.5-Coder 14B (9,0 Go). C’est un modèle de novembre 2024 avec une fenêtre de contexte de 32K sur Ollama, mais c’est toujours le modèle Qwen dédié au code le plus récent à cette taille.',
           '<strong>8 Go (RTX 3060 8 Go, RTX 4060) :</strong> Qwen2.5-Coder 7B (4,7 Go) pour l’autocomplétion et les fonctions courtes. Qwen3.5 9B (6,6–7,6 Go) est l’alternative si vous voulez aussi le chat et l’entrée image.',
-          '<strong>Plus de 24 Go de mémoire (Mac avec 48 Go ou plus ; macOS en réserve environ 8 Go) :</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 Go). Seuls environ 3B paramètres sont actifs par token, mais les 35B de poids doivent tous tenir en mémoire : il ne tient donc pas sur une seule carte de 24 Go. PromptQuorum ne l’a pas testé ; les chiffres de Qwen figurent sur sa <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">fiche du modèle</a>.',
+          '<strong>48 Go de mémoire ou plus (par exemple un Mac avec 48 Go ; macOS en réserve environ 8 Go) :</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 Go). Seuls environ 3B paramètres sont actifs par token, mais les 35B de poids doivent tous tenir en mémoire : il ne tient donc pas sur une seule carte de 24 Go. PromptQuorum ne l’a pas testé ; les chiffres de Qwen figurent sur sa <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">fiche du modèle</a>.',
           '<strong>Sans GPU :</strong> un modèle de 7B ou moins en RAM convient à une génération occasionnelle. La vitesse dépend de la bande passante mémoire ; testez avant de compter dessus pour l’autocomplétion en direct.',
         ],
       },
@@ -321,13 +326,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Réponses rapides sur les modèles Qwen pour coder',
         faqs: [
-          { q: 'Existe-t-il un Qwen3-Coder 14B ?', a: 'Non. Qwen3-Coder est publié en modèle à mélange d’experts 30B-A3B (30,5B au total, 3,3B actifs) en modèle Coder-Next 80B-A3B (52 Go) et en modèle phare 480B-A35B. Les tailles Coder 7B, 14B et 32B appartiennent à Qwen2.5-Coder. Le tag Ollama du modèle 30B est <code>qwen3-coder:30b</code> (19 Go).' },
+          { q: 'Existe-t-il un Qwen3-Coder 14B ?', a: 'Non. Qwen3-Coder est publié en modèle à mélange d’experts 30B-A3B (30,5B au total, 3,3B actifs), en modèle Coder-Next 80B-A3B (52 Go) et en modèle phare 480B-A35B. Les tailles Coder 7B, 14B et 32B appartiennent à Qwen2.5-Coder. Le tag Ollama du modèle 30B est <code>qwen3-coder:30b</code> (19 Go).' },
           { q: 'Meilleur modèle Qwen pour coder à 8 Go de VRAM ?', a: 'Qwen2.5-Coder 7B : 4,7 Go à télécharger, 88,4 HumanEval dans le rapport technique. <code>ollama pull qwen2.5-coder:7b</code>. Qwen3.5 9B (6,6–7,6 Go) est un modèle généraliste avec entrée image si vous voulez un seul modèle pour le chat et le code.' },
           { q: 'Meilleur modèle Qwen pour coder à 12–16 Go de VRAM ?', a: 'Qwen2.5-Coder 14B : 9,0 Go à télécharger, 89,6 HumanEval. <code>ollama pull qwen2.5-coder:14b</code>. Nous n’avons pas trouvé de modèle Qwen dédié au code plus récent à cette taille.' },
           { q: 'Meilleur modèle Qwen pour coder à 24 Go de VRAM ?', a: 'Qwen3.8-27B (18 Go, <code>qwen3.8:27b</code>) est l’option la plus récente ; Qwen3-Coder-30B-A3B (19 Go, <code>qwen3-coder:30b</code>) est l’alternative orientée code avec seulement 3,3B paramètres actifs. Essayez les deux sur votre propre dépôt.' },
           { q: 'Qwen2.5-Coder 32B vaut-il encore la peine ?', a: 'Il pèse 20 Go, offre une fenêtre de 32K sur Ollama et 92,7 HumanEval. Sur une carte de 24 Go, Qwen3.8-27B (18 Go, contexte 256K) est plus récent, mais Qwen ne les a pas comparés directement. Testez les deux. Gardez le 32B si vos outils sont déjà réglés dessus.' },
           { q: 'Quel niveau de quantification utiliser ?', a: 'Q4_K_M est un défaut courant : environ un tiers de la taille du fichier FP16 pour une perte de qualité modérée. N’utilisez Q8_0 que si vous avez de la VRAM en réserve et voulez une précision maximale.' },
-          { q: 'Puis-je utiliser ces modèles avec Continue.dev ou Cline ?', a: 'Oui. Les deux prennent en charge Ollama. Réglez le modèle sur <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> ou la taille choisie dans la configuration de Continue.dev ou les paramètres de Cline.' },
+<<<<<<< HEAD
+          { q: 'Puis-je utiliser ces modèles avec Cline ?', a: 'Oui. Cline prend en charge Ollama : réglez le modèle sur <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> ou la taille choisie dans les paramètres de Cline. L’équipe de Cline a <a href="https://www.replit.com/news/replit-acquires-cline">rejoint Replit</a> le 16 décembre 2026 et Cline reste open source. Continue.dev, autre choix courant, est <a href="https://thenewstack.io/cursor-acquires-continue-coding/">arrêté</a> (dernière version 2.0.0) ; ne démarrez pas une nouvelle installation avec lui.' },
+=======
+          { q: 'Puis-je utiliser ces modèles avec Cline ?', a: 'Oui. Cline prend en charge Ollama comme fournisseur : réglez le modèle dans les paramètres de Cline sur <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> ou la taille choisie. Continue.dev n’est plus développé.' },
+>>>>>>> origin/main
           { q: 'Qwen Coder ou DeepSeek Coder ?', a: 'Qwen propose les modèles de codage locaux les plus récents. Pour la comparaison directe sur un GPU de 12 Go, lisez <a href="/fr/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs DeepSeek Coder</a>.' },
           { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui, Qwen4-35B-A3B. Selon le <a href=\"https://github.com/QwenLM/Qwen4\">dépôt officiel Qwen4</a>, Qwen a publié les poids ouverts le 4 décembre 2026. La <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">fiche du modèle</a> indique 35B paramètres dont 3B actifs, une licence Apache 2.0 et un contexte natif de 1 048 576 tokens. Le modèle figure dans le tableau ci-dessus. PromptQuorum n’a pas testé Qwen4-35B-A3B." },
           { q: "De quelle mémoire Qwen4-35B-A3B a-t-il besoin ?", a: "Le tag Ollama <code>qwen4:35b-a3b</code> représente un téléchargement de 36–37 Go avec une fenêtre de contexte de 1M tokens ; il ne tient donc pas sur un GPU de 24 Go. Un modèle à mélange d’experts n’active qu’environ 3B paramètres par token, mais tous les poids doivent rester en mémoire, et un long contexte ajoute du cache KV. PromptQuorum ne l’a pas testé." },
@@ -348,7 +357,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ja: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-qwen-model-for-coding-overview-hero-ja.webp',
     title: 'コーディングに最適なQwenモデルは？',
     seoTitle: 'Qwen Coder最新2026：おすすめをVRAM別に選ぶ',
     metaDescription: 'Qwen Coderのおすすめ：24 GBはQwen3.8-27B、12 GBはQwen2.5-Coder 14B、8 GBは7B。Qwen3-Coder 14Bは存在しません。OllamaタグとVRAMを整理。',
@@ -401,7 +409,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['モデル', 'Ollama DLサイズ', 'コンテキスト', '向いている環境'],
         rows: [
-            { 'モデル': 'Qwen4-35B-A3B', 'Ollama DLサイズ': '36–37 GB', 'コンテキスト': '1M', '向いている環境': '24 GB超：最新MoE、3Bアクティブ、PromptQuorum未テスト' },
+            { 'モデル': 'Qwen4-35B-A3B', 'Ollama DLサイズ': '36–37 GB', 'コンテキスト': '1M', '向いている環境': '48 GB以上：最新MoE、3Bアクティブ、PromptQuorum未テスト' },
             { 'モデル': 'Qwen3.8-27B', 'Ollama DLサイズ': '18 GB', 'コンテキスト': '256K', '向いている環境': '24 GB GPUまたは32 GB Mac：最新・汎用' },
             { 'モデル': 'Qwen3.6 35B-A3B', 'Ollama DLサイズ': '23 GB', 'コンテキスト': '256K', '向いている環境': '32 GBメモリ：MoE、3Bアクティブ' },
             { 'モデル': 'Qwen3-Coder-30B-A3B', 'Ollama DLサイズ': '19 GB', 'コンテキスト': '256K', '向いている環境': '24 GB GPU：コード特化MoE' },
@@ -417,7 +425,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB（RTX 3090、RTX 4090）または32 GB以上のMac（macOSが約8 GBを使用）：</strong>Qwen3.8-27B（<code>qwen3.8:27b</code>、18 GB）。<a href="https://unsloth.ai/docs/models/qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Unsloth</a>は4ビットで16〜19 GBのメモリを挙げているため、コンテキスト用の余裕を残してください。コード特化モデルが欲しければQwen3-Coder-30B-A3B（19 GB）を選びます。トークンごとにアクティブなパラメータは3.3Bのみで、モデルカードにはコーディングエージェント向けのツール呼び出し形式が記載されています。',
           '<strong>12〜16 GB（RTX 3060 12 GB、RTX 4070）：</strong>Qwen2.5-Coder 14B（9.0 GB）。2024年11月のモデルでOllamaでは32Kコンテキストですが、このサイズでは最新のコード専用Qwenです。',
           '<strong>8 GB（RTX 3060 8 GB、RTX 4060）：</strong>オートコンプリートや短い関数にはQwen2.5-Coder 7B（4.7 GB）。チャットや画像入力も使いたい場合はQwen3.5 9B（6.6〜7.6 GB）が代替です。',
-          '<strong>24 GBを超えるメモリ（48 GB以上のMac。macOSが約8 GBを確保します）：</strong>Qwen4-35B-A3B（<code>qwen4:35b-a3b</code>、36–37 GB）。トークンごとにアクティブなのは約3Bパラメータだけですが、35B分の重みをすべてメモリに載せる必要があるため、24 GBのカード1枚には収まりません。PromptQuorumはテストしていません。Qwen自身の数値は<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">モデルカード</a>にあります。',
+          '<strong>48 GB以上のメモリ（たとえば48 GBのMac。macOSが約8 GBを確保します）：</strong>Qwen4-35B-A3B（<code>qwen4:35b-a3b</code>、36–37 GB）。トークンごとにアクティブなのは約3Bパラメータだけですが、35B分の重みをすべてメモリに載せる必要があるため、24 GBのカード1枚には収まりません。PromptQuorumはテストしていません。Qwen自身の数値は<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">モデルカード</a>にあります。',
           '<strong>GPUなし：</strong>7B以下のモデルをシステムRAMで動かせば、時々の生成には使えます。速度はメモリ帯域に左右されるため、リアルタイムの補完に使う前に試してください。',
         ],
       },
@@ -440,7 +448,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'VRAM 24 GBで最適なQwenコーディングモデルは？', a: 'Qwen3.8-27B（18 GB、<code>qwen3.8:27b</code>）が最新です。コード特化の代替はQwen3-Coder-30B-A3B（19 GB、<code>qwen3-coder:30b</code>）で、アクティブパラメータは3.3Bのみです。自分のリポジトリで両方試してください。' },
           { q: 'Qwen2.5-Coder 32Bは今も使う価値がありますか？', a: 'ダウンロード20 GB、Ollamaでは32Kコンテキスト、HumanEval 92.7です。24 GBカードではQwen3.8-27B（18 GB、256Kコンテキスト）の方が新しいものの、Qwenは両者を直接比較していません。両方試してください。ツールがすでに32Bに合わせてある場合は32Bを使い続けてください。' },
           { q: 'どの量子化レベルを使うべきですか？', a: 'Q4_K_Mが一般的な既定値で、FP16のファイルサイズの約3分の1に収まり、品質低下も小さめです。VRAMに余裕があり最大の精度が欲しい場合のみQ8_0を使います。' },
-          { q: 'Continue.devやClineで使えますか？', a: 'はい。どちらもOllamaバックエンドに対応しています。Continue.devの設定またはClineの設定でモデルを<code>qwen3-coder:30b</code>、<code>qwen2.5-coder:14b</code>、または選んだサイズに設定してください。' },
+<<<<<<< HEAD
+          { q: 'Clineで使えますか？', a: 'はい。ClineはOllamaバックエンドに対応しています。Clineの設定でモデルを<code>qwen3-coder:30b</code>、<code>qwen2.5-coder:14b</code>、または選んだサイズに設定してください。Clineの開発チームは2026年12月16日に<a href="https://www.replit.com/news/replit-acquires-cline">Replitに加わり</a>、Clineは引き続きオープンソースです。もう一つの定番だったContinue.devは<a href="https://thenewstack.io/cursor-acquires-continue-coding/">開発を終了</a>しており（最終版2.0.0）、新規導入はおすすめしません。' },
+=======
+          { q: 'これらのモデルはClineで使えますか？', a: 'はい。ClineはプロバイダーとしてOllamaに対応しています。Clineの設定でモデルを<code>qwen3-coder:30b</code>、<code>qwen2.5-coder:14b</code>、または選んだサイズに設定してください。Continue.devは開発が終了しています。' },
+>>>>>>> origin/main
           { q: 'Qwen CoderとDeepSeek Coderはどちらが良いですか？', a: 'Qwenの方が新しいローカルコーディングモデルを揃えています。12 GB GPUでの直接比較は<a href="/ja/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder対DeepSeek Coder</a>をご覧ください。' },
           { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい、Qwen4-35B-A3Bです。<a href=\"https://github.com/QwenLM/Qwen4\">Qwen4の公式リポジトリ</a>によると、Qwenは2026年12月4日にオープンウェイトを公開しました。<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">モデルカード</a>には、35Bパラメータ（アクティブ3B）、Apache 2.0ライセンス、ネイティブ1,048,576トークンのコンテキストと記載されています。上の表に掲載しています。PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
           { q: "Qwen4-35B-A3Bにはどれくらいのメモリが必要ですか？", a: "Ollamaタグ<code>qwen4:35b-a3b</code>はダウンロードサイズが36–37 GB、コンテキストは1Mトークンで、24 GBのGPUには収まりません。Mixture-of-Expertsモデルはトークンごとに約3Bパラメータしかアクティブにしませんが、重みはすべてメモリに載せる必要があり、長いコンテキストではKVキャッシュがさらに加わります。PromptQuorumはテストしていません。" },
@@ -461,7 +473,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   zh: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-qwen-model-for-coding-overview-hero-zh.webp',
     title: '编程最佳Qwen模型是哪个？',
     seoTitle: '编程最佳Qwen模型（2026）：按显存选择',
     metaDescription: '编程最佳Qwen模型：24 GB选Qwen3.8-27B，12 GB选Qwen2.5-Coder 14B，8 GB选7B。不存在Qwen3-Coder 14B。尺寸、Ollama标签与显存对照。',
@@ -514,7 +525,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['模型', 'Ollama下载大小', '上下文', '适用环境'],
         rows: [
-            { '模型': 'Qwen4-35B-A3B', 'Ollama下载大小': '36–37 GB', '上下文': '1M', '适用环境': '24 GB以上：最新MoE，激活3B，PromptQuorum未测试' },
+            { '模型': 'Qwen4-35B-A3B', 'Ollama下载大小': '36–37 GB', '上下文': '1M', '适用环境': '48 GB及以上：最新MoE，激活3B，PromptQuorum未测试' },
             { '模型': 'Qwen3.8-27B', 'Ollama下载大小': '18 GB', '上下文': '256K', '适用环境': '24 GB GPU或32 GB Mac：最新、通用' },
             { '模型': 'Qwen3.6 35B-A3B', 'Ollama下载大小': '23 GB', '上下文': '256K', '适用环境': '32 GB内存：MoE，激活3B' },
             { '模型': 'Qwen3-Coder-30B-A3B', 'Ollama下载大小': '19 GB', '上下文': '256K', '适用环境': '24 GB GPU：面向代码的MoE' },
@@ -530,7 +541,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB（RTX 3090、RTX 4090）或32 GB及以上的Mac（macOS约占用8 GB）：</strong>Qwen3.8-27B（<code>qwen3.8:27b</code>，18 GB）。<a href="https://unsloth.ai/docs/models/qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Unsloth</a>给出4位量化需要16–19 GB内存，请为上下文留出空间。如果想要面向代码的模型，选Qwen3-Coder-30B-A3B（19 GB）：每个token只激活3.3B参数，其模型卡记录了面向编程智能体的工具调用格式。',
           '<strong>12–16 GB（RTX 3060 12 GB、RTX 4070）：</strong>Qwen2.5-Coder 14B（9.0 GB）。它是2024年11月的模型，在Ollama上上下文为32K，但仍是该尺寸下最新的专用Qwen编程模型。',
           '<strong>8 GB（RTX 3060 8 GB、RTX 4060）：</strong>用Qwen2.5-Coder 7B（4.7 GB）做代码补全和短函数。若还想要聊天和图像输入，可选Qwen3.5 9B（6.6–7.6 GB）。',
-          '<strong>超过24 GB的内存（48 GB及以上的Mac；macOS约占用8 GB）：</strong>Qwen4-35B-A3B（<code>qwen4:35b-a3b</code>，36–37 GB）。每个token只激活约3B参数，但35B的全部权重都必须放入内存，因此单张24 GB显卡放不下。PromptQuorum未测试该模型；Qwen自己公布的数据见其<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">模型卡</a>。',
+          '<strong>48 GB及以上的内存（例如48 GB的Mac；macOS约占用8 GB）：</strong>Qwen4-35B-A3B（<code>qwen4:35b-a3b</code>，36–37 GB）。每个token只激活约3B参数，但35B的全部权重都必须放入内存，因此单张24 GB显卡放不下。PromptQuorum未测试该模型；Qwen自己公布的数据见其<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">模型卡</a>。',
           '<strong>无GPU：</strong>在系统内存中运行7B或更小的模型，适合偶尔生成。速度取决于内存带宽，用于实时补全之前请先测试。',
         ],
       },
@@ -553,7 +564,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: '24 GB显存下编程最佳的Qwen模型？', a: 'Qwen3.8-27B（18 GB，<code>qwen3.8:27b</code>）是最新选项；Qwen3-Coder-30B-A3B（19 GB，<code>qwen3-coder:30b</code>）是面向代码的替代方案，仅激活3.3B参数。请在自己的仓库上两个都试一试。' },
           { q: 'Qwen2.5-Coder 32B还值得运行吗？', a: '它下载20 GB，在Ollama上上下文为32K，HumanEval为92.7。在24 GB显卡上，Qwen3.8-27B（18 GB，256K上下文）更新，但Qwen没有对两者做直接对比。请两个都测试。如果你的工具链已针对32B调优，可继续使用32B。' },
           { q: '应该使用哪种量化级别？', a: 'Q4_K_M是常用默认值：文件约为FP16的三分之一，质量损失较小。只有显存充裕且追求最高精度时才用Q8_0。' },
-          { q: '可以在Continue.dev或Cline中使用这些模型吗？', a: '可以。两者都支持Ollama后端。在Continue.dev配置或Cline设置中，将模型设为<code>qwen3-coder:30b</code>、<code>qwen2.5-coder:14b</code>或你选择的尺寸。' },
+<<<<<<< HEAD
+          { q: '可以在Cline中使用这些模型吗？', a: '可以。Cline支持Ollama后端：在Cline设置中将模型设为<code>qwen3-coder:30b</code>、<code>qwen2.5-coder:14b</code>或你选择的尺寸。Cline团队已于2026年12月16日<a href="https://www.replit.com/news/replit-acquires-cline">加入Replit</a>，Cline仍保持开源。另一款常用工具Continue.dev已<a href="https://thenewstack.io/cursor-acquires-continue-coding/">停止开发</a>（最终版本2.0.0），不建议用它做新的配置。' },
+=======
+          { q: '可以在 Cline 中使用这些模型吗？', a: '可以。Cline 支持将 Ollama 作为提供方：在 Cline 设置中将模型设为<code>qwen3-coder:30b</code>、<code>qwen2.5-coder:14b</code>或你选择的尺寸。Continue.dev 已停止开发。' },
+>>>>>>> origin/main
           { q: '选Qwen Coder还是DeepSeek Coder？', a: 'Qwen拥有更新的本地编程模型。12 GB GPU上的直接对比请阅读<a href="/zh/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder与DeepSeek Coder对比</a>。' },
           { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有，即Qwen4-35B-A3B。据<a href=\"https://github.com/QwenLM/Qwen4\">Qwen4官方仓库</a>，Qwen于2026年12月4日发布了其开放权重。<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">模型卡</a>列出35B参数（激活3B）、Apache 2.0许可证和1,048,576 token的原生上下文。该模型已列入上方表格。PromptQuorum未测试Qwen4-35B-A3B。" },
           { q: "Qwen4-35B-A3B需要多少内存？", a: "Ollama标签<code>qwen4:35b-a3b</code>的下载大小为36–37 GB，上下文窗口为1M token，因此放不进24 GB显卡。混合专家模型每个token只激活约3B参数，但全部权重仍须放入内存，长上下文还会额外增加KV缓存。PromptQuorum未测试该模型。" },
@@ -574,7 +589,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   es: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-qwen-model-for-coding-overview-hero-es.webp',
     title: '¿Cuál es el mejor modelo Qwen para programar?',
     seoTitle: '¿Cuál es el mejor modelo Qwen para programar? (2026)',
     metaDescription: 'Qwen3.8-27B con 24 GB, Qwen2.5-Coder 14B con 12 GB, 7B con 8 GB: elige la versión de Qwen según tu VRAM. No existe Qwen3-Coder 14B. Con tags de Ollama.',
@@ -627,7 +641,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Modelo', 'Descarga Ollama', 'Contexto', 'Ideal para'],
         rows: [
-            { 'Modelo': 'Qwen4-35B-A3B', 'Descarga Ollama': '36–37 GB', 'Contexto': '1M', 'Ideal para': 'Más de 24 GB: MoE más reciente, 3B activos, sin probar en PromptQuorum' },
+            { 'Modelo': 'Qwen4-35B-A3B', 'Descarga Ollama': '36–37 GB', 'Contexto': '1M', 'Ideal para': '48 GB o más: MoE más reciente, 3B activos, sin probar en PromptQuorum' },
             { 'Modelo': 'Qwen3.8-27B', 'Descarga Ollama': '18 GB', 'Contexto': '256K', 'Ideal para': 'GPU de 24 GB o Mac de 32 GB: reciente, general' },
             { 'Modelo': 'Qwen3.6 35B-A3B', 'Descarga Ollama': '23 GB', 'Contexto': '256K', 'Ideal para': '32 GB de memoria: MoE, 3B activos' },
             { 'Modelo': 'Qwen3-Coder-30B-A3B', 'Descarga Ollama': '19 GB', 'Contexto': '256K', 'Ideal para': 'GPU de 24 GB: MoE para código' },
@@ -643,7 +657,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB (RTX 3090, RTX 4090) o Mac con 32 GB o más (macOS reserva unos 8 GB):</strong> Qwen3.8-27B (<code>qwen3.8:27b</code>, 18 GB). <a href="https://unsloth.ai/docs/models/qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Unsloth</a> indica 16–19 GB de memoria en 4 bits, así que deja espacio para el contexto. Elige Qwen3-Coder-30B-A3B (19 GB) si quieres un modelo orientado a código: solo 3,3B parámetros están activos por token y su ficha documenta un formato de llamada a herramientas para agentes de programación.',
           '<strong>12–16 GB (RTX 3060 12 GB, RTX 4070):</strong> Qwen2.5-Coder 14B (9,0 GB). Es un modelo de noviembre de 2024 con ventana de contexto de 32K en Ollama, pero sigue siendo el Qwen dedicado a código más reciente de este tamaño.',
           '<strong>8 GB (RTX 3060 8 GB, RTX 4060):</strong> Qwen2.5-Coder 7B (4,7 GB) para autocompletado y funciones cortas. Qwen3.5 9B (6,6–7,6 GB) es la alternativa si también quieres chat y entrada de imagen.',
-          '<strong>Más de 24 GB de memoria (Mac con 48 GB o más; macOS reserva unos 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Solo unos 3B parámetros están activos por token, pero los 35B de pesos deben caber en memoria, así que no entra en una sola tarjeta de 24 GB. PromptQuorum no lo ha probado; las cifras de Qwen están en su <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a>.',
+          '<strong>48 GB de memoria o más (por ejemplo, un Mac con 48 GB; macOS reserva unos 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Solo unos 3B parámetros están activos por token, pero los 35B de pesos deben caber en memoria, así que no entra en una sola tarjeta de 24 GB. PromptQuorum no lo ha probado; las cifras de Qwen están en su <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a>.',
           '<strong>Sin GPU:</strong> un modelo de 7B o menos en la RAM sirve para generación ocasional. La velocidad depende del ancho de banda de memoria, así que pruébalo antes de usarlo para autocompletado en vivo.',
         ],
       },
@@ -660,13 +674,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Respuestas rápidas sobre los modelos Qwen para programar',
         faqs: [
-          { q: '¿Existe Qwen3-Coder 14B?', a: 'No. Qwen3-Coder se publica como modelo de mezcla de expertos 30B-A3B (30,5B en total, 3,3B activos) como modelo Coder-Next 80B-A3B (52 GB) y como modelo insignia 480B-A35B. Los tamaños Coder 7B, 14B y 32B pertenecen a Qwen2.5-Coder. El tag de Ollama del modelo de 30B es <code>qwen3-coder:30b</code> (19 GB).' },
+          { q: '¿Existe Qwen3-Coder 14B?', a: 'No. Qwen3-Coder se publica como modelo de mezcla de expertos 30B-A3B (30,5B en total, 3,3B activos), como modelo Coder-Next 80B-A3B (52 GB) y como modelo insignia 480B-A35B. Los tamaños Coder 7B, 14B y 32B pertenecen a Qwen2.5-Coder. El tag de Ollama del modelo de 30B es <code>qwen3-coder:30b</code> (19 GB).' },
           { q: '¿Mejor modelo Qwen para programar con 8 GB de VRAM?', a: 'Qwen2.5-Coder 7B: descarga de 4,7 GB y 88,4 HumanEval en el informe técnico. <code>ollama pull qwen2.5-coder:7b</code>. Qwen3.5 9B (6,6–7,6 GB) es un modelo general con entrada de imagen si quieres un solo modelo para chat y código.' },
           { q: '¿Mejor modelo Qwen para programar con 12–16 GB de VRAM?', a: 'Qwen2.5-Coder 14B: descarga de 9,0 GB y 89,6 HumanEval. <code>ollama pull qwen2.5-coder:14b</code>. No hemos encontrado un Qwen dedicado a código más reciente de este tamaño.' },
           { q: '¿Mejor modelo Qwen para programar con 24 GB de VRAM?', a: 'Qwen3.8-27B (18 GB, <code>qwen3.8:27b</code>) es la opción más reciente; Qwen3-Coder-30B-A3B (19 GB, <code>qwen3-coder:30b</code>) es la alternativa orientada a código con solo 3,3B parámetros activos. Prueba ambos en tu propio repositorio.' },
           { q: '¿Sigue valiendo la pena Qwen2.5-Coder 32B?', a: 'Son 20 GB de descarga, ventana de 32K en Ollama y 92,7 HumanEval. En una tarjeta de 24 GB, Qwen3.8-27B (18 GB, contexto de 256K) es más reciente, pero Qwen no los ha comparado directamente. Prueba ambos. Conserva el 32B si tus herramientas ya están ajustadas a él.' },
           { q: '¿Qué nivel de cuantización debo usar?', a: 'Q4_K_M es un valor por defecto habitual: alrededor de un tercio del tamaño del archivo FP16 con una pérdida de calidad moderada. Usa Q8_0 solo si te sobra VRAM y quieres la máxima precisión.' },
-          { q: '¿Puedo usar estos modelos con Continue.dev o Cline?', a: 'Sí. Ambos admiten backends de Ollama. Configura el modelo como <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> o el tamaño elegido en la configuración de Continue.dev o en los ajustes de Cline.' },
+<<<<<<< HEAD
+          { q: '¿Puedo usar estos modelos con Cline?', a: 'Sí. Cline admite backends de Ollama: configura el modelo como <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> o el tamaño elegido en los ajustes de Cline. El equipo de Cline <a href="https://www.replit.com/news/replit-acquires-cline">se unió a Replit</a> el 16 de diciembre de 2026 y Cline sigue siendo código abierto. Continue.dev, otra opción habitual, está <a href="https://thenewstack.io/cursor-acquires-continue-coding/">descontinuado</a> (versión final 2.0.0); no empieces una instalación nueva con él.' },
+=======
+          { q: '¿Puedo usar estos modelos con Cline?', a: 'Sí. Cline admite Ollama como proveedor: configura el modelo en los ajustes de Cline como <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> o el tamaño elegido. Continue.dev ya no se desarrolla.' },
+>>>>>>> origin/main
           { q: '¿Qwen Coder o DeepSeek Coder?', a: 'Qwen tiene los modelos de programación locales más recientes. Para la comparación directa en una GPU de 12 GB, lee <a href="/es/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs DeepSeek Coder</a>.' },
           { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí, Qwen4-35B-A3B. Según el <a href=\"https://github.com/QwenLM/Qwen4\">repositorio oficial de Qwen4</a>, Qwen publicó los pesos abiertos el 4 de diciembre de 2026. La <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">model card</a> indica 35B parámetros con 3B activos, licencia Apache 2.0 y un contexto nativo de 1.048.576 tokens. Está incluido en la tabla de arriba. PromptQuorum no ha probado Qwen4-35B-A3B." },
           { q: "¿Cuánta memoria necesita Qwen4-35B-A3B?", a: "El tag de Ollama <code>qwen4:35b-a3b</code> es una descarga de 36–37 GB con una ventana de contexto de 1M de tokens, así que no cabe en una GPU de 24 GB. Un modelo de mezcla de expertos activa solo unos 3B parámetros por token, pero todos los pesos deben seguir en memoria, y un contexto largo añade caché KV. PromptQuorum no lo ha probado." },
@@ -687,7 +705,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   pt: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-qwen-model-for-coding-overview-hero-pt.webp',
     title: 'Qual é o melhor modelo Qwen para programar?',
     seoTitle: 'Melhor modelo Qwen para programar (2026): por VRAM',
     metaDescription: 'Melhor modelo Qwen para programar: Qwen3.8-27B com 24 GB, Qwen2.5-Coder 14B com 12 GB, 7B com 8 GB. Não existe Qwen3-Coder 14B. Tamanhos, tags do Ollama, VRAM.',
@@ -740,7 +757,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Modelo', 'Download no Ollama', 'Contexto', 'Ideal para'],
         rows: [
-            { 'Modelo': 'Qwen4-35B-A3B', 'Download no Ollama': '36–37 GB', 'Contexto': '1M', 'Ideal para': 'Acima de 24 GB: MoE mais recente, 3B ativos, não testado pelo PromptQuorum' },
+            { 'Modelo': 'Qwen4-35B-A3B', 'Download no Ollama': '36–37 GB', 'Contexto': '1M', 'Ideal para': '48 GB ou mais: MoE mais recente, 3B ativos, não testado pelo PromptQuorum' },
             { 'Modelo': 'Qwen3.8-27B', 'Download no Ollama': '18 GB', 'Contexto': '256K', 'Ideal para': 'GPU de 24 GB ou Mac de 32 GB: recente, geral' },
             { 'Modelo': 'Qwen3.6 35B-A3B', 'Download no Ollama': '23 GB', 'Contexto': '256K', 'Ideal para': '32 GB de memória: MoE, 3B ativos' },
             { 'Modelo': 'Qwen3-Coder-30B-A3B', 'Download no Ollama': '19 GB', 'Contexto': '256K', 'Ideal para': 'GPU de 24 GB: MoE para código' },
@@ -756,7 +773,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB (RTX 3090, RTX 4090) ou Mac com 32 GB ou mais (o macOS reserva cerca de 8 GB):</strong> Qwen3.8-27B (<code>qwen3.8:27b</code>, 18 GB). A <a href="https://unsloth.ai/docs/models/qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Unsloth</a> informa 16–19 GB de memória em 4 bits, então deixe espaço para o contexto. Escolha o Qwen3-Coder-30B-A3B (19 GB) se quiser um modelo voltado a código: apenas 3,3B parâmetros ficam ativos por token, e a ficha do modelo documenta um formato de chamada de ferramentas para agentes de programação.',
           '<strong>12–16 GB (RTX 3060 12 GB, RTX 4070):</strong> Qwen2.5-Coder 14B (9,0 GB). É um modelo de novembro de 2024 com janela de contexto de 32K no Ollama, mas continua sendo o Qwen dedicado a código mais recente nesse tamanho.',
           '<strong>8 GB (RTX 3060 8 GB, RTX 4060):</strong> Qwen2.5-Coder 7B (4,7 GB) para autocompletar e funções curtas. O Qwen3.5 9B (6,6–7,6 GB) é a alternativa se você também quiser chat e entrada de imagem.',
-          '<strong>Mais de 24 GB de memória (Mac com 48 GB ou mais; o macOS reserva cerca de 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Só cerca de 3B parâmetros ficam ativos por token, mas todos os 35B de pesos precisam caber na memória, então ele não cabe em uma única placa de 24 GB. O PromptQuorum não o testou; os números da própria Qwen estão no <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a>.',
+          '<strong>48 GB de memória ou mais (por exemplo, um Mac com 48 GB; o macOS reserva cerca de 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Só cerca de 3B parâmetros ficam ativos por token, mas todos os 35B de pesos precisam caber na memória, então ele não cabe em uma única placa de 24 GB. O PromptQuorum não o testou; os números da própria Qwen estão no <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a>.',
           '<strong>Sem GPU:</strong> um modelo de 7B ou menos na RAM serve para geração ocasional. A velocidade depende da largura de banda da memória, então teste antes de contar com ele para autocompletar ao vivo.',
         ],
       },
@@ -773,13 +790,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Respostas rápidas sobre modelos Qwen para programar',
         faqs: [
-          { q: 'Existe Qwen3-Coder 14B?', a: 'Não. O Qwen3-Coder é lançado como modelo de mistura de especialistas 30B-A3B (30,5B no total, 3,3B ativos) como modelo Coder-Next 80B-A3B (52 GB) e como modelo principal 480B-A35B. Os tamanhos Coder 7B, 14B e 32B pertencem ao Qwen2.5-Coder. A tag do Ollama do modelo de 30B é <code>qwen3-coder:30b</code> (19 GB).' },
+          { q: 'Existe Qwen3-Coder 14B?', a: 'Não. O Qwen3-Coder é lançado como modelo de mistura de especialistas 30B-A3B (30,5B no total, 3,3B ativos), como modelo Coder-Next 80B-A3B (52 GB) e como modelo principal 480B-A35B. Os tamanhos Coder 7B, 14B e 32B pertencem ao Qwen2.5-Coder. A tag do Ollama do modelo de 30B é <code>qwen3-coder:30b</code> (19 GB).' },
           { q: 'Melhor modelo Qwen para programar com 8 GB de VRAM?', a: 'Qwen2.5-Coder 7B: download de 4,7 GB e 88,4 HumanEval no relatório técnico. <code>ollama pull qwen2.5-coder:7b</code>. O Qwen3.5 9B (6,6–7,6 GB) é um modelo geral com entrada de imagem se você quiser um só modelo para chat e código.' },
           { q: 'Melhor modelo Qwen para programar com 12–16 GB de VRAM?', a: 'Qwen2.5-Coder 14B: download de 9,0 GB e 89,6 HumanEval. <code>ollama pull qwen2.5-coder:14b</code>. Não encontramos um Qwen dedicado a código mais recente nesse tamanho.' },
           { q: 'Melhor modelo Qwen para programar com 24 GB de VRAM?', a: 'O Qwen3.8-27B (18 GB, <code>qwen3.8:27b</code>) é a opção mais recente; o Qwen3-Coder-30B-A3B (19 GB, <code>qwen3-coder:30b</code>) é a alternativa voltada a código, com apenas 3,3B parâmetros ativos. Teste ambos no seu próprio repositório.' },
           { q: 'O Qwen2.5-Coder 32B ainda vale a pena?', a: 'São 20 GB de download, janela de 32K no Ollama e 92,7 HumanEval. Em uma placa de 24 GB, o Qwen3.8-27B (18 GB, contexto de 256K) é mais recente, mas a Qwen não os comparou diretamente. Teste ambos. Mantenha o 32B se suas ferramentas já estiverem ajustadas a ele.' },
           { q: 'Qual nível de quantização devo usar?', a: 'Q4_K_M é um padrão comum: cerca de um terço do tamanho do arquivo FP16, com perda de qualidade moderada. Use Q8_0 apenas se sobrar VRAM e você quiser a máxima precisão.' },
-          { q: 'Posso usar esses modelos com Continue.dev ou Cline?', a: 'Sim. Ambos aceitam backends do Ollama. Defina o modelo como <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> ou o tamanho escolhido na configuração do Continue.dev ou nas configurações do Cline.' },
+<<<<<<< HEAD
+          { q: 'Posso usar esses modelos com o Cline?', a: 'Sim. O Cline aceita backends do Ollama: defina o modelo como <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> ou o tamanho escolhido nas configurações do Cline. A equipe do Cline <a href="https://www.replit.com/news/replit-acquires-cline">passou para a Replit</a> em 16 de dezembro de 2026 e o Cline continua open source. O Continue.dev, outra opção comum, foi <a href="https://thenewstack.io/cursor-acquires-continue-coding/">descontinuado</a> (versão final 2.0.0); não comece uma configuração nova com ele.' },
+=======
+          { q: 'Posso usar esses modelos com o Cline?', a: 'Sim. O Cline aceita o Ollama como provedor: defina o modelo nas configurações do Cline como <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> ou o tamanho escolhido. O Continue.dev não é mais desenvolvido.' },
+>>>>>>> origin/main
           { q: 'Qwen Coder ou DeepSeek Coder?', a: 'A Qwen tem os modelos de programação locais mais recentes. Para a comparação direta em uma GPU de 12 GB, leia <a href="/pt/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs DeepSeek Coder</a>.' },
           { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim, o Qwen4-35B-A3B. Segundo o <a href=\"https://github.com/QwenLM/Qwen4\">repositório oficial do Qwen4</a>, a Qwen publicou os pesos abertos em 4 de dezembro de 2026. O <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">model card</a> lista 35B parâmetros com 3B ativos, licença Apache 2.0 e contexto nativo de 1.048.576 tokens. Ele está na tabela acima. O PromptQuorum não testou o Qwen4-35B-A3B." },
           { q: "De quanta memória o Qwen4-35B-A3B precisa?", a: "A tag do Ollama <code>qwen4:35b-a3b</code> é um download de 36–37 GB com janela de contexto de 1M de tokens, então não cabe em uma GPU de 24 GB. Um modelo de mistura de especialistas ativa só cerca de 3B parâmetros por token, mas todos os pesos continuam precisando estar na memória, e um contexto longo soma cache KV. O PromptQuorum não o testou." },
@@ -800,7 +821,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ar: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-qwen-model-for-coding-overview-hero-ar.webp',
     title: 'ما هو أفضل نموذج Qwen للبرمجة؟',
     seoTitle: 'أفضل نموذج Qwen للبرمجة (2026): حسب VRAM',
     metaDescription: 'أفضل نموذج Qwen للبرمجة: Qwen3.8-27B عند 24 GB، وQwen2.5-Coder 14B عند 12 GB، و7B عند 8 GB. لا يوجد Qwen3-Coder 14B. الأحجام ووسوم Ollama وVRAM.',
@@ -853,7 +873,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['النموذج', 'تنزيل Ollama', 'السياق', 'الأنسب لـ'],
         rows: [
-            { 'النموذج': 'Qwen4-35B-A3B', 'تنزيل Ollama': '36–37 GB', 'السياق': '1M', 'الأنسب لـ': 'أكثر من 24 GB: أحدث MoE، 3B نشطة، لم يختبره PromptQuorum' },
+            { 'النموذج': 'Qwen4-35B-A3B', 'تنزيل Ollama': '36–37 GB', 'السياق': '1M', 'الأنسب لـ': '48 GB أو أكثر: أحدث MoE، 3B نشطة، لم يختبره PromptQuorum' },
             { 'النموذج': 'Qwen3.8-27B', 'تنزيل Ollama': '18 GB', 'السياق': '256K', 'الأنسب لـ': 'GPU بـ24 GB أو Mac بـ32 GB: أحدث، عام' },
             { 'النموذج': 'Qwen3.6 35B-A3B', 'تنزيل Ollama': '23 GB', 'السياق': '256K', 'الأنسب لـ': 'ذاكرة 32 GB: MoE، 3B نشطة' },
             { 'النموذج': 'Qwen3-Coder-30B-A3B', 'تنزيل Ollama': '19 GB', 'السياق': '256K', 'الأنسب لـ': 'GPU بـ24 GB: MoE للبرمجة' },
@@ -869,7 +889,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB (RTX 3090 وRTX 4090) أو Mac بذاكرة 32 GB أو أكثر (يحتفظ macOS بنحو 8 GB):</strong> Qwen3.8-27B (<code>qwen3.8:27b</code>، 18 GB). تذكر <a href="https://unsloth.ai/docs/models/qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Unsloth</a> ما بين 16 و19 GB من الذاكرة لـ4 بت، فاترك مساحة للسياق. اختر Qwen3-Coder-30B-A3B (19 GB) إن أردت نموذجاً موجهاً للبرمجة: 3.3B معاملات فقط نشطة لكل رمز، وتوثق بطاقته صيغة استدعاء أدوات لوكلاء البرمجة.',
           '<strong>12–16 GB (RTX 3060 12 GB وRTX 4070):</strong> Qwen2.5-Coder 14B (9.0 GB). نموذج من نوفمبر 2024 بنافذة سياق 32K في Ollama، لكنه يظل أحدث نموذج Qwen مخصص للبرمجة بهذا الحجم.',
           '<strong>8 GB (RTX 3060 8 GB وRTX 4060):</strong> Qwen2.5-Coder 7B (4.7 GB) للإكمال التلقائي والدوال القصيرة. وQwen3.5 9B (6.6–7.6 GB) بديل إن أردت المحادثة وإدخال الصور أيضاً.',
-          '<strong>أكثر من 24 GB من الذاكرة (جهاز Mac بذاكرة 48 GB أو أكثر؛ يحجز macOS نحو 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>، 36–37 GB). يُفعَّل نحو 3B معامل فقط لكل رمز، لكن أوزانه الـ35B كلها يجب أن تكون في الذاكرة، فلا يتسع في بطاقة واحدة بسعة 24 GB. لم يختبره PromptQuorum؛ وأرقام Qwen نفسها في <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">بطاقة النموذج</a>.',
+          '<strong>48 GB من الذاكرة أو أكثر (مثل جهاز Mac بذاكرة 48 GB؛ يحجز macOS نحو 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>، 36–37 GB). يُفعَّل نحو 3B معامل فقط لكل رمز، لكن أوزانه الـ35B كلها يجب أن تكون في الذاكرة، فلا يتسع في بطاقة واحدة بسعة 24 GB. لم يختبره PromptQuorum؛ وأرقام Qwen نفسها في <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">بطاقة النموذج</a>.',
           '<strong>بلا GPU:</strong> نموذج بحجم 7B أو أقل في ذاكرة النظام يصلح للتوليد العرضي. تعتمد السرعة على عرض نطاق الذاكرة، فاختبره قبل الاعتماد عليه في الإكمال التلقائي الفوري.',
         ],
       },
@@ -892,7 +912,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'ما أفضل نموذج Qwen للبرمجة عند 24 GB VRAM؟', a: 'Qwen3.8-27B (18 GB، <code>qwen3.8:27b</code>) هو الخيار الأحدث؛ وQwen3-Coder-30B-A3B (19 GB، <code>qwen3-coder:30b</code>) البديل الموجه للبرمجة بمعاملات نشطة 3.3B فقط. جرّب كليهما على مستودعك الخاص.' },
           { q: 'هل ما زال Qwen2.5-Coder 32B يستحق التشغيل؟', a: 'تنزيله 20 GB ونافذة سياقه 32K في Ollama وHumanEval 92.7. على بطاقة 24 GB يكون Qwen3.8-27B (18 GB، سياق 256K) أحدث، لكن Qwen لم تقارن بينهما مباشرة. اختبر كليهما. احتفظ بنموذج 32B إذا كانت أدواتك مضبوطة عليه أصلاً.' },
           { q: 'ما مستوى التكميم الذي يجب استخدامه؟', a: 'Q4_K_M افتراضي شائع: نحو ثلث حجم ملف FP16 مع فقدان جودة متواضع. استخدم Q8_0 فقط إذا كان لديك VRAM فائضة وتريد أقصى دقة.' },
-          { q: 'هل يمكنني استخدام هذه النماذج مع Continue.dev أو Cline؟', a: 'نعم. كلاهما يدعم خلفيات Ollama. اضبط النموذج على <code>qwen3-coder:30b</code> أو <code>qwen2.5-coder:14b</code> أو الحجم الذي اخترته في إعدادات Continue.dev أو Cline.' },
+<<<<<<< HEAD
+          { q: 'هل يمكنني استخدام هذه النماذج مع Cline؟', a: 'نعم. يدعم Cline خلفيات Ollama: اضبط النموذج على <code>qwen3-coder:30b</code> أو <code>qwen2.5-coder:14b</code> أو الحجم الذي اخترته في إعدادات Cline. انضم فريق Cline <a href="https://www.replit.com/news/replit-acquires-cline">إلى Replit</a> في 16 ديسمبر 2026 ويبقى Cline مفتوح المصدر. أما Continue.dev، وهو خيار شائع آخر، فقد <a href="https://thenewstack.io/cursor-acquires-continue-coding/">توقّف تطويره</a> (الإصدار الأخير 2.0.0)، فلا تبدأ إعداداً جديداً عليه.' },
+=======
+          { q: 'هل يمكنني استخدام هذه النماذج مع Cline؟', a: 'نعم. يدعم Cline استخدام Ollama مزوّدًا: اضبط النموذج في إعدادات Cline على <code>qwen3-coder:30b</code> أو <code>qwen2.5-coder:14b</code> أو الحجم الذي اخترته. توقف تطوير Continue.dev.' },
+>>>>>>> origin/main
           { q: 'Qwen Coder أم DeepSeek Coder؟', a: 'لدى Qwen نماذج البرمجة المحلية الأحدث. للمقارنة المباشرة على بطاقة 12 GB اقرأ <a href="/ar/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder مقابل DeepSeek Coder</a>.' },
           { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم، Qwen4-35B-A3B. وفق <a href=\"https://github.com/QwenLM/Qwen4\">المستودع الرسمي لـ Qwen4</a>، نشرت Qwen الأوزان المفتوحة في 4 ديسمبر 2026. وتذكر <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">بطاقة النموذج</a> 35B معامل منها 3B نشطة، وترخيص Apache 2.0، وسياقًا أصليًا بطول 1,048,576 رمز. وهو مدرج في الجدول أعلاه. لم يختبر PromptQuorum نموذج Qwen4-35B-A3B." },
           { q: "كم من الذاكرة يحتاج Qwen4-35B-A3B؟", a: "وسم Ollama <code>qwen4:35b-a3b</code> حجم تنزيله 36–37 GB مع نافذة سياق بطول 1M رمز، لذا لا يتسع في وحدة معالجة رسومية بسعة 24 GB. نموذج مزيج الخبراء يُفعِّل نحو 3B معامل فقط لكل رمز، لكن كل الأوزان تظل في الذاكرة، ويضيف السياق الطويل ذاكرة KV إضافية. لم يختبره PromptQuorum." },
@@ -913,7 +937,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ko: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-qwen-model-for-coding-overview-hero-ko.webp',
     title: '코딩에 가장 좋은 Qwen 모델은?',
     seoTitle: '코딩용 최고의 Qwen 모델(2026): VRAM별 선택',
     metaDescription: '코딩용 최고의 Qwen 모델: 24 GB는 Qwen3.8-27B, 12 GB는 Qwen2.5-Coder 14B, 8 GB는 7B. Qwen3-Coder 14B는 없습니다. 크기, Ollama 태그, VRAM 정리.',
@@ -966,7 +989,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['모델', 'Ollama 다운로드', '컨텍스트', '적합한 환경'],
         rows: [
-            { '모델': 'Qwen4-35B-A3B', 'Ollama 다운로드': '36–37 GB', '컨텍스트': '1M', '적합한 환경': '24 GB 초과: 최신 MoE, 활성 3B, PromptQuorum 미테스트' },
+            { '모델': 'Qwen4-35B-A3B', 'Ollama 다운로드': '36–37 GB', '컨텍스트': '1M', '적합한 환경': '48 GB 이상: 최신 MoE, 활성 3B, PromptQuorum 미테스트' },
             { '모델': 'Qwen3.8-27B', 'Ollama 다운로드': '18 GB', '컨텍스트': '256K', '적합한 환경': '24 GB GPU 또는 32 GB Mac: 최신, 범용' },
             { '모델': 'Qwen3.6 35B-A3B', 'Ollama 다운로드': '23 GB', '컨텍스트': '256K', '적합한 환경': '32 GB 메모리: MoE, 활성 3B' },
             { '모델': 'Qwen3-Coder-30B-A3B', 'Ollama 다운로드': '19 GB', '컨텍스트': '256K', '적합한 환경': '24 GB GPU: 코드 특화 MoE' },
@@ -982,7 +1005,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB(RTX 3090, RTX 4090) 또는 32 GB 이상 Mac(macOS가 약 8 GB 사용):</strong> Qwen3.8-27B(<code>qwen3.8:27b</code>, 18 GB). <a href="https://unsloth.ai/docs/models/qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Unsloth</a>는 4비트에 16~19 GB 메모리를 제시하므로 컨텍스트 공간을 남겨 두십시오. 코드 특화 모델을 원하면 Qwen3-Coder-30B-A3B(19 GB)를 고르십시오. 토큰당 활성 파라미터는 3.3B뿐이며, 모델 카드에는 코딩 에이전트용 도구 호출 형식이 문서화되어 있습니다.',
           '<strong>12~16 GB(RTX 3060 12 GB, RTX 4070):</strong> Qwen2.5-Coder 14B(9.0 GB). 2024년 11월 모델로 Ollama에서는 32K 컨텍스트이지만, 이 크기에서는 여전히 가장 새로운 코딩 전용 Qwen입니다.',
           '<strong>8 GB(RTX 3060 8 GB, RTX 4060):</strong> 자동 완성과 짧은 함수에는 Qwen2.5-Coder 7B(4.7 GB). 채팅과 이미지 입력도 원하면 Qwen3.5 9B(6.6~7.6 GB)가 대안입니다.',
-          '<strong>24 GB를 넘는 메모리(48 GB 이상 Mac, macOS가 약 8 GB를 예약합니다):</strong> Qwen4-35B-A3B(<code>qwen4:35b-a3b</code>, 36–37 GB). 토큰당 활성화되는 파라미터는 약 3B뿐이지만 35B 가중치 전체가 메모리에 올라와야 하므로 24 GB 카드 한 장에는 들어가지 않습니다. PromptQuorum은 테스트하지 않았습니다. Qwen이 직접 공개한 수치는 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">모델 카드</a>에 있습니다.',
+          '<strong>48 GB 이상의 메모리(예: 48 GB Mac, macOS가 약 8 GB를 예약합니다):</strong> Qwen4-35B-A3B(<code>qwen4:35b-a3b</code>, 36–37 GB). 토큰당 활성화되는 파라미터는 약 3B뿐이지만 35B 가중치 전체가 메모리에 올라와야 하므로 24 GB 카드 한 장에는 들어가지 않습니다. PromptQuorum은 테스트하지 않았습니다. Qwen이 직접 공개한 수치는 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">모델 카드</a>에 있습니다.',
           '<strong>GPU 없음:</strong> 7B 이하 모델을 시스템 RAM에서 돌리면 가끔 생성하는 용도로는 충분합니다. 속도는 메모리 대역폭에 좌우되므로 실시간 자동 완성에 쓰기 전에 직접 테스트하십시오.',
         ],
       },
@@ -1005,7 +1028,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'VRAM 24 GB에서 코딩에 가장 좋은 Qwen 모델은?', a: 'Qwen3.8-27B(18 GB, <code>qwen3.8:27b</code>)가 가장 최신입니다. 코드 특화 대안은 Qwen3-Coder-30B-A3B(19 GB, <code>qwen3-coder:30b</code>)로 활성 파라미터가 3.3B뿐입니다. 자신의 저장소에서 둘 다 시험해 보십시오.' },
           { q: 'Qwen2.5-Coder 32B는 여전히 쓸 만한가요?', a: '다운로드 20 GB, Ollama에서 32K 컨텍스트, HumanEval 92.7입니다. 24 GB 카드에서는 Qwen3.8-27B(18 GB, 256K 컨텍스트)가 더 새롭지만 Qwen은 둘을 직접 비교하지 않았습니다. 둘 다 테스트하십시오. 도구가 이미 32B에 맞춰져 있다면 32B를 유지하십시오.' },
           { q: '어떤 양자화 수준을 써야 하나요?', a: 'Q4_K_M이 흔한 기본값으로, FP16 파일 크기의 약 3분의 1이며 품질 손실은 작은 편입니다. VRAM에 여유가 있고 최대 정확도를 원할 때만 Q8_0을 쓰십시오.' },
-          { q: 'Continue.dev나 Cline에서 사용할 수 있나요?', a: '예. 둘 다 Ollama 백엔드를 지원합니다. Continue.dev 설정이나 Cline 설정에서 모델을 <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> 또는 선택한 크기로 지정하십시오.' },
+<<<<<<< HEAD
+          { q: 'Cline에서 사용할 수 있나요?', a: '예. Cline은 Ollama 백엔드를 지원합니다. Cline 설정에서 모델을 <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> 또는 선택한 크기로 지정하십시오. Cline 개발팀은 2026년 12월 16일 <a href="https://www.replit.com/news/replit-acquires-cline">Replit에 합류</a>했으며 Cline은 계속 오픈 소스입니다. 또 다른 인기 도구였던 Continue.dev는 <a href="https://thenewstack.io/cursor-acquires-continue-coding/">개발이 종료</a>되었으므로(최종 버전 2.0.0) 새로 설정하지 마십시오.' },
+=======
+          { q: '이 모델들을 Cline에서 사용할 수 있나요?', a: '예. Cline은 Ollama를 제공자로 지원합니다. Cline 설정에서 모델을 <code>qwen3-coder:30b</code>, <code>qwen2.5-coder:14b</code> 또는 선택한 크기로 지정하십시오. Continue.dev는 더 이상 개발되지 않습니다.' },
+>>>>>>> origin/main
           { q: 'Qwen Coder와 DeepSeek Coder 중 무엇이 나은가요?', a: 'Qwen에 더 새로운 로컬 코딩 모델이 있습니다. 12 GB GPU에서의 직접 비교는 <a href="/ko/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder 대 DeepSeek Coder</a>를 읽어 보십시오.' },
           { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네, Qwen4-35B-A3B입니다. <a href=\"https://github.com/QwenLM/Qwen4\">Qwen4 공식 저장소</a>에 따르면 Qwen은 2026년 12월 4일 오픈 웨이트를 공개했습니다. <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">모델 카드</a>에는 35B 파라미터(활성 3B), Apache 2.0 라이선스, 기본 1,048,576 토큰 컨텍스트가 기재되어 있습니다. 위 표에 포함되어 있습니다. PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
           { q: "Qwen4-35B-A3B에는 메모리가 얼마나 필요한가요?", a: "Ollama 태그 <code>qwen4:35b-a3b</code>는 다운로드 크기가 36–37 GB이고 컨텍스트 창은 1M 토큰이라 24 GB GPU에는 들어가지 않습니다. 전문가 혼합(MoE) 모델은 토큰당 약 3B 파라미터만 활성화하지만 모든 가중치는 여전히 메모리에 있어야 하며, 긴 컨텍스트는 KV 캐시를 추가로 요구합니다. PromptQuorum은 테스트하지 않았습니다." },
