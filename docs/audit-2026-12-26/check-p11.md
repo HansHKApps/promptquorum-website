@@ -70,3 +70,21 @@ Pattern audit, not legal advice.
 - prompt-building-blocks.ts line 856: "Geschätsinhaber" should be "Geschäftsinhaber".
 - local-whisper-home-assistant.ts line 791: DE heading sentence is garbled ("Verbessern Sie ein gutes Mikrofon ...").
 - apps/openmausbot.ts header comment still names v0.1.155 as latest.
+
+---
+
+# Round 2 check (commit 94d115f67, 2026-12-26, final)
+
+## Verdict: PASS
+
+- Item 1 (F0463): CLOSED. zh metaDescription uses the proposed wording. The 9 title pictures are deleted; no reference remains in src, public or data files (only this report and the generator key in scripts/gen-pe-overview-heroes.mjs, harmless). Their captions were removed with them; no orphan caption or "see the picture" text found. The remaining quick-reference pictures and captions are intact.
+- Item 2 (F0481): CLOSED. ja and zh seoTitle use the proposed wording.
+- Item 3 (balcony UL 3700): CLOSED in all 9 languages (4 places each): Hoymiles statement attributed, dated, pv magazine USA cited, "certificate not seen" and "not a Bright Saver kit" stated, Bright Saver statement dated 2026-12-14. Same source URL as the sibling pages.
+- Minor fixes (DE "Nicht für", AR grammar, DE typo and heading, zh "来源", related-link labels, unused Cursor/Continue source removed in 9 languages, openmausbot comment): no new errors found.
+- Parse check of the 7 changed .ts files: 0 diagnostics. Net diff contains none of the held or control pages; check-protected-pages passes.
+
+## Risk checker (changed passages of the 6 changed articles)
+
+Risk gate: PASS. No CRITICAL, HIGH or MEDIUM finding in the changed passages; the round 1 MEDIUM (stale UL 3700 claim) is resolved.
+Refresh integrity (base d22e617aa): the script flags replaced lines in 5 files; each is justified (picture removal, round 1 items, grammar, wording, unused source). Copy overlap not checked (no competitor file).
+Pattern audit, not legal advice.
