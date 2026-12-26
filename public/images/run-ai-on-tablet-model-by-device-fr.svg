@@ -39,7 +39,7 @@
   <!-- Row 3: Android 8 GB -->
   <rect x="0" y="172" width="800" height="44" fill="#FFFFFF"/>
   <text x="93" y="191" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="middle">Android 8 Go</text>
-  <text x="93" y="206" font-size="10" fill="#49454F" text-anchor="middle">(Tab S10+, Pad 2)</text>
+  <text x="93" y="206" font-size="10" fill="#49454F" text-anchor="middle">(OnePlus Pad 2, Pad 2)</text>
   <text x="228" y="198" font-size="12" fill="#49454F" text-anchor="middle">8 Go</text>
   <text x="360" y="198" font-family="'SF Mono', Monaco, monospace" font-size="10" fill="#49454F" text-anchor="middle">Phi-4 Mini Q4</text>
   <rect x="460" y="187" width="110" height="22" rx="11" fill="#FEF7E0"/>
@@ -72,7 +72,7 @@
   <text x="228" y="330" font-size="12" fill="#49454F" text-anchor="middle">—</text>
   <text x="360" y="330" font-size="11" fill="#49454F" text-anchor="middle">N'importe quel modèle</text>
   <rect x="460" y="319" width="110" height="22" rx="11" fill="#E6F4EA"/>
-  <text x="515" y="334" font-size="11" font-weight="700" fill="#1E8E3E" text-anchor="middle">~20–40 tok/sec</text>
+  <text x="515" y="334" font-size="11" font-weight="700" fill="#1E8E3E" text-anchor="middle">selon le modèle</text>
   <text x="690" y="330" font-size="11" fill="#49454F" text-anchor="middle">Qualité, modèles 70B</text>
 
   <!-- Table outer border -->
