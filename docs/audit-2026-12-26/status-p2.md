@@ -114,3 +114,4 @@ F0168 FIXED (update block removed, 9 langs)
 F0169 FIXED
 F0170 FIXED
 F0171 FIXED
+Section F (hardware guide): Devstral updated (F0142); Gemma 3 4B no longer called current-generation (kept: Gemma 4 small downloads are 4.6-9.5 GB, no like-for-like for the 8 GB tier); DeepSeek-R1 distills kept (data/model-registry.json: distills not covered by the R1 supersession).
