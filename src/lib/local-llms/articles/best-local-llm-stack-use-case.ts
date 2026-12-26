@@ -316,7 +316,7 @@ for filename, review in reviews:
             { q: 'Do I need a vector DB for simple RAG?', a: 'For <100 documents: in-memory embeddings (np.ndarray) OK. For >100: use Qdrant or Weaviate to avoid memory bloat.' },
             { q: 'Is LangGraph overkill for simple chatbots?', a: 'Yes. Use Ollama or vLLM alone. LangGraph is for multi-step workflows (agent loops, planning).' },
             { q: 'Can I mix Ollama and vLLM backends?', a: 'Yes. E.g., Ollama for chat UI, vLLM for batch API. They can run on same machine (different ports).' },
-            { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
+            { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it." },
           ],
         },
         'relatedReading': {
@@ -601,7 +601,7 @@ for filename, review in reviews:
             { q: '¿Necesito una vector DB para RAG simple?', a: 'Para <100 documentos: embeddings en memoria (np.ndarray) son suficientes. Para >100: usa Qdrant o Weaviate para evitar el exceso de memoria.' },
             { q: '¿LangGraph es exagerado para chatbots simples?', a: 'Sí. Usa Ollama o vLLM directamente. LangGraph es para flujos de trabajo de múltiples pasos (bucles de agentes, planificación).' },
             { q: '¿Puedo combinar backends de Ollama y vLLM?', a: 'Sí. Por ejemplo, Ollama para la UI de chat, vLLM para la API por lotes. Pueden ejecutarse en la misma máquina en puertos diferentes.' },
-            { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
+            { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado." },
           ],
         },
         'relatedReading': {
@@ -895,7 +895,7 @@ for filename, review in reviews:
             { q: 'هل أحتاج إلى قاعدة بيانات متجهية لـ RAG بسيط؟', a: 'لـ <100 مستند: embeddings في الذاكرة (np.ndarray) كافية. لـ >100: استخدم Qdrant أو Weaviate لتجنّب فرط الذاكرة.' },
             { q: 'هل LangGraph مبالغ فيه لروبوتات الدردشة البسيطة؟', a: 'نعم. استخدم Ollama أو vLLM مباشرة. LangGraph لسير العمل متعدد الخطوات (حلقات الوكلاء، التخطيط).' },
             { q: 'هل يمكنني دمج خلفيتي Ollama وvLLM؟', a: 'نعم. مثلاً، Ollama لواجهة الدردشة، وvLLM لـ API الدفعات. يمكنهما العمل على الجهاز نفسه على منافذ مختلفة.' },
-            { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
+            { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum." },
           ],
         },
         'relatedReading': {
@@ -1093,7 +1093,7 @@ for filename, review in reviews:
             { q: 'Qual stack de LLM local é melhor para desenvolvimento em Python?', a: 'vLLM + Qwen3-Coder-14B + Continue.dev é o melhor stack para desenvolvimento Python em 2026. Qwen3-Coder obtém 82% no HumanEval, vLLM fornece inferência rápida com API compatível com OpenAI.' },
             { q: 'Como implementar RAG em português com LLMs locais?', a: 'Use LlamaIndex + Ollama + Qdrant. Para documentos em português, use um modelo de embedding multilíngue (ex: multilingual-e5-large) e Llama 3.3 ou Qwen3 como modelo de geração. Ambos têm bom suporte para português.' },
             { q: 'O stack local precisa de conexão à internet?', a: 'Não. Todos os componentes desta lista (Ollama, vLLM, LlamaIndex, Qdrant, Open WebUI) funcionam totalmente offline. Ideal para ambientes com requisitos de conformidade com LGPD.' },
-            { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
+            { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou." },
           ],
         },
       },
@@ -1335,7 +1335,7 @@ for filename, review in reviews:
             { q: 'Kann ich Ollama- und vLLM-Backends mischen?', a: 'Ja. Z. B. Ollama für Chat-UI, vLLM für Batch-API. Beide können auf derselben Maschine auf verschiedenen Ports betrieben werden.' },
             { q: 'Muss ich bei der Verwendung eines lokalen LLM-Stacks die DSGVO beachten?', a: 'Ja, wenn personenbezogene Daten verarbeitet werden. Lokale Inferenz mit Ollama oder vLLM hält alle Daten auf Ihrem eigenen Server – kein Datentransfer an externe Anbieter. Dies erfüllt die Anforderungen von DSGVO Art. 28 (Auftragsverarbeitung) und den BSI-IT-Grundschutz-Katalogen. Für den deutschen Mittelstand und DACH-Unternehmenseinsatz ist lokales LLM-Serving eine starke Wahl für datenschutzbewusste Teams: Inferenzdaten verlassen die eigene Infrastruktur nicht, was das Art.-44-DSGVO-Transferrisiko für die KI-Schicht eliminiert.' },
             { q: 'Ist ein lokaler LLM-Stack für den deutschen Mittelstand geeignet?', a: 'Ja. Der Einsatz von vLLM oder Ollama auf eigener Hardware entspricht den BSI-Grundschutz-Empfehlungen für IT-Sicherheit im Mittelstand. Für interne Prozesse (Dokumentenanalyse, Code-Review, RAG über Firmenwissen) bietet lokales LLM-Serving volle Datensouveränität ohne monatliche API-Kosten. Empfohlener Einstieg: Ollama auf einem dedizierten Server mit 24 GB VRAM (RTX 3090) – stabil, DSGVO-konform und skalierbar.' },
-            { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
+            { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet." },
           ],
         },
         'relatedReading': {
@@ -1622,7 +1622,7 @@ for filename, review in reviews:
             { q: 'Ai-je besoin d\'une base vectorielle pour un RAG simple ?', a: 'Pour <100 documents : embeddings en mémoire (np.ndarray) suffisants. Pour >100 : utilisez Qdrant ou Weaviate.' },
             { q: 'LangGraph est-il excessif pour de simples chatbots ?', a: 'Oui. Utilisez Ollama ou vLLM seuls. LangGraph est conçu pour les workflows multi-étapes (boucles d\'agents, planification).' },
             { q: 'Puis-je combiner les backends Ollama et vLLM ?', a: 'Oui. Par exemple, Ollama pour l\'interface chat, vLLM pour l\'API par lots. Ils peuvent tourner sur la même machine sur des ports différents.' },
-            { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
+            { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé." },
           ],
         },
         'relatedReading': {
@@ -1907,7 +1907,7 @@ for filename, review in reviews:
             { q: '簡単なRAGにベクトルDBは必要ですか？', a: '<100文書の場合はインメモリ埋め込み（np.ndarray）で十分。>100文書の場合はQdrantまたはWeaviateを推奨。' },
             { q: 'LangGraphはシンプルなチャットボットには过剰ですか？', a: 'はい。OllamaまたはvLLM単体で十分。LangGraphはマルチステップワークフロー（エージェントループ、計画）向け。' },
             { q: 'OllamaとvLLMのバックエンドを並行使用できますか？', a: 'できます。例：OllamaでチャットUI、vLLMでバッチAPI。同一マシンで別ポートで動作可能。' },
-            { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
+            { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。" },
           ],
         },
         'relatedReading': {
@@ -2192,7 +2192,7 @@ for filename, review in reviews:
             { q: '简单RAG是否需要向量数据库？', a: '<100个文档：内存Embedding（np.ndarray）即可。>100个文档：建议Qdrant或Weaviate避免内存溢出。' },
             { q: 'LangGraph对于简单聊天机器人是否过于复杂？', a: '是的。直接用Ollama或vLLM即可。LangGraph适合多步骤工作流（智能体循环、规划）场景。' },
             { q: '可以同时使用Ollama和vLLM吗？', a: '可以。例：Ollama负责聊天UI，vLLM负责批量 API。同一台机器不同端口并运。' },
-            { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
+            { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。" },
           ],
         },
         'relatedReading': {
@@ -2506,7 +2506,7 @@ for filename, review in reviews:
         { q: '간단한 RAG에 벡터 DB가 필요합니까?', a: '문서 100개 미만의 경우: 인메모리 임베딩(np.ndarray)으로 충분합니다. 100개 이상의 경우: 메모리 과부하를 방지하기 위해 Qdrant 또는 Weaviate를 사용하십시오.' },
         { q: 'LangGraph는 간단한 챗봇에 과도합니까?', a: '예. Ollama 또는 vLLM만 사용하십시오. LangGraph는 다단계 워크플로(에이전트 루프, 계획)를 위한 것입니다.' },
         { q: 'Ollama와 vLLM 백엔드를 혼합할 수 있습니까?', a: '예. 예를 들어, Ollama는 채팅 UI용, vLLM은 배치 API용으로 사용합니다. 같은 머신에서 서로 다른 포트로 실행할 수 있습니다.' },
-        { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+        { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 모델 카드에는 Apache 2.0 라이선스의 mixture-of-experts(MoE) 모델로 소개되어 있으며, PromptQuorum은 이 모델을 테스트하지 않았습니다." },
       ],
     },
     'relatedReading': {
