@@ -59,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Real-ESRGAN is a free, open-source (BSD 3-Clause) AI image upscaler that enlarges images and restores detail on local hardware, available as a Python tool, a no-install executable, or built into apps like Upscayl and AUTOMATIC1111 WebUI, with weight files that ComfyUI can load.' },
-          { type: 'plain-terms', text: 'Point Real-ESRGAN at a blurry or low-resolution photo and it outputs a larger, sharper version — the same kind of job as a paid upscaler like Topaz Gigapixel AI, except that it is free, open source and runs on your own GPU (or CPU).' },
+          { type: 'plain-terms', text: 'Point Real-ESRGAN at a blurry or low-resolution photo and it outputs a larger, sharper version — the same kind of job as a paid upscaler like Topaz Gigapixel AI, but free and open source. It runs on your own GPU (or CPU).' },
         ],
         items: [
           'BSD 3-Clause license — free for personal and commercial use, source code fully open',
@@ -299,7 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Bild-Upscaler, der Bilder auf lokaler Hardware vergrößert und Details wiederherstellt — verfügbar als Python-Tool, als installationsfreie ausführbare Datei oder eingebaut in Apps wie Upscayl und AUTOMATIC1111 WebUI, mit Gewichtsdateien, die ComfyUI laden kann.' },
-          { type: 'plain-terms', text: 'Real-ESRGAN auf ein unscharfes oder niedrig aufgelöstes Foto ansetzen, und es entsteht eine größere, schärfere Version — dieselbe Art von Aufgabe wie bei einem kostenpflichtigen Upscaler wie Topaz Gigapixel AI, nur ist es kostenlos, quelloffen und läuft auf der eigenen GPU (oder CPU).' },
+          { type: 'plain-terms', text: 'Real-ESRGAN auf ein unscharfes oder niedrig aufgelöstes Foto ansetzen, und es entsteht eine größere, schärfere Version — dieselbe Art von Aufgabe wie bei einem kostenpflichtigen Upscaler wie Topaz Gigapixel AI, nur kostenlos und quelloffen. Es läuft auf der eigenen GPU (oder CPU).' },
         ],
         items: [
           'BSD-3-Clause-Lizenz — kostenlos für private und kommerzielle Nutzung, Quellcode vollständig offen',
@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) qui agrandit les images et restaure les détails sur du matériel local, disponible en outil Python, en exécutable sans installation, ou intégré dans des applications comme Upscayl et AUTOMATIC1111 WebUI, avec des fichiers de poids que ComfyUI peut charger.' },
-          { type: 'plain-terms', text: 'Real-ESRGAN prend une photo floue ou basse résolution et produit une version plus grande et plus nette — le même type de travail qu\'un upscaler payant comme Topaz Gigapixel AI, sauf qu\'il est gratuit, open source et tourne sur votre propre GPU (ou CPU).' },
+          { type: 'plain-terms', text: 'Real-ESRGAN prend une photo floue ou basse résolution et produit une version plus grande et plus nette — le même type de travail qu\'un upscaler payant comme Topaz Gigapixel AI, mais gratuit et open source. Il tourne sur votre propre GPU (ou CPU).' },
         ],
         items: [
           'Licence BSD 3-Clause — gratuite pour usage personnel et commercial, code source entièrement ouvert',
@@ -779,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) que amplía imágenes y restaura detalles en hardware local, disponible como herramienta de Python, como ejecutable sin instalación, o integrado en apps como Upscayl y AUTOMATIC1111 WebUI, con archivos de pesos que ComfyUI puede cargar.' },
-          { type: 'plain-terms', text: 'Real-ESRGAN toma una foto borrosa o de baja resolución y genera una versión más grande y nítida — el mismo tipo de tarea que un upscaler de pago como Topaz Gigapixel AI, solo que es gratuito, de código abierto y corre en tu propia GPU (o CPU).' },
+          { type: 'plain-terms', text: 'Real-ESRGAN toma una foto borrosa o de baja resolución y genera una versión más grande y nítida — el mismo tipo de tarea que un upscaler de pago como Topaz Gigapixel AI, pero gratuito y de código abierto. Se ejecuta en tu propia GPU (o CPU).' },
         ],
         items: [
           'Licencia BSD 3-Clause — gratuita para uso personal y comercial, código fuente totalmente abierto',
@@ -1019,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) que amplia imagens e restaura detalhes em hardware local, disponível como ferramenta Python, como executável sem instalação, ou integrado em apps como Upscayl e AUTOMATIC1111 WebUI, com arquivos de pesos que o ComfyUI consegue carregar.' },
-          { type: 'plain-terms', text: 'O Real-ESRGAN recebe uma foto embaçada ou de baixa resolução e gera uma versão maior e mais nítida — o mesmo tipo de tarefa de um upscaler pago como o Topaz Gigapixel AI, só que é gratuito, de código aberto e roda na sua própria GPU (ou CPU).' },
+          { type: 'plain-terms', text: 'O Real-ESRGAN recebe uma foto embaçada ou de baixa resolução e gera uma versão maior e mais nítida — o mesmo tipo de tarefa de um upscaler pago como o Topaz Gigapixel AI, mas gratuito e de código aberto. Roda na sua própria GPU (ou CPU).' },
         ],
         items: [
           'Licença BSD 3-Clause — gratuita para uso pessoal e comercial, código-fonte totalmente aberto',
@@ -1259,7 +1259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Real-ESRGANは無料・オープンソース（BSD 3-Clause）のAI画像アップスケーラーで、ローカルハードウェア上で画像を拡大し詳細を復元します。Pythonツール、インストール不要の実行ファイル、またはUpscaylやAUTOMATIC1111 WebUIなどのアプリへの組み込みとして利用でき、重みファイルはComfyUIでも読み込めます。' },
-          { type: 'plain-terms', text: 'Real-ESRGANにぼやけた低解像度の写真を渡すと、より大きく鮮明なバージョンが出力されます。Topaz Gigapixel AIのような有料アップスケーラーと同じ種類の仕事ですが、こちらは無料のオープンソースで、自分のGPU（またはCPU）上で動作します。' },
+          { type: 'plain-terms', text: 'Real-ESRGANにぼやけた低解像度の写真を渡すと、より大きく鮮明なバージョンが出力されます。Topaz Gigapixel AIのような有料アップスケーラーと同じ種類の仕事ですが、こちらは無料のオープンソースです。自分のGPU（またはCPU）上で動作します。' },
         ],
         items: [
           'BSD 3-Clauseライセンス — 個人利用・商用利用ともに無料、ソースコードは完全に公開',
@@ -1499,7 +1499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Real-ESRGAN是一款免费开源（BSD 3-Clause）的AI图像放大工具，可在本地硬件上放大图像并修复细节，提供Python工具、无需安装的可执行文件，或集成在Upscayl、AUTOMATIC1111 WebUI等应用中，其权重文件还可由ComfyUI加载。' },
-          { type: 'plain-terms', text: '将一张模糊或低分辨率的照片交给Real-ESRGAN，它会输出一个更大、更清晰的版本——与Topaz Gigapixel AI等付费放大工具做的是同一类事情，区别在于它免费、开源，并运行在你自己的GPU（或CPU）上。' },
+          { type: 'plain-terms', text: '将一张模糊或低分辨率的照片交给Real-ESRGAN，它会输出一个更大、更清晰的版本——与Topaz Gigapixel AI等付费放大工具做的是同一类事情，区别在于它免费、开源。它运行在你自己的GPU（或CPU）上。' },
         ],
         items: [
           'BSD 3-Clause许可证 — 个人和商业使用均免费，源代码完全开放',
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) تُكبّر الصور وتستعيد التفاصيل على الجهاز المحلي، متوفرة كأداة Python، أو ملف تنفيذي دون تثبيت، أو مدمجة في تطبيقات مثل Upscayl و AUTOMATIC1111 WebUI، ويمكن لـ ComfyUI تحميل ملفات أوزانها.' },
-          { type: 'plain-terms', text: 'وجّه Real-ESRGAN نحو صورة ضبابية أو منخفضة الدقة، فينتج نسخة أكبر وأوضح — وهي المهمة نفسها التي تؤديها أداة تكبير مدفوعة مثل Topaz Gigapixel AI، إلا أنه مجاني ومفتوح المصدر ويعمل على معالج الرسوميات لديك (أو المعالج المركزي).' },
+          { type: 'plain-terms', text: 'وجّه Real-ESRGAN نحو صورة ضبابية أو منخفضة الدقة، فينتج نسخة أكبر وأوضح — وهي المهمة نفسها التي تؤديها أداة تكبير مدفوعة مثل Topaz Gigapixel AI، لكنه مجاني ومفتوح المصدر. وهو يعمل على معالج الرسوميات لديك (أو المعالج المركزي).' },
         ],
         items: [
           'ترخيص BSD 3-Clause — مجاني للاستخدام الشخصي والتجاري، والكود المصدري مفتوح بالكامل',
@@ -1979,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Real-ESRGAN은 무료 오픈소스(BSD 3-Clause) AI 이미지 업스케일러로, 로컬 하드웨어에서 이미지를 확대하고 디테일을 복원하며, Python 도구, 설치가 필요 없는 실행 파일, 또는 Upscayl, AUTOMATIC1111 WebUI 같은 앱에 통합된 형태로 사용할 수 있고, 가중치 파일은 ComfyUI에서도 불러올 수 있습니다.' },
-          { type: 'plain-terms', text: 'Real-ESRGAN에 흐릿하거나 저해상도인 사진을 넣으면 더 크고 선명한 버전을 출력합니다. Topaz Gigapixel AI 같은 유료 업스케일러와 같은 종류의 작업이지만, 무료 오픈소스이며 자신의 GPU(또는 CPU)에서 실행된다는 점이 다릅니다.' },
+          { type: 'plain-terms', text: 'Real-ESRGAN에 흐릿하거나 저해상도인 사진을 넣으면 더 크고 선명한 버전을 출력합니다. Topaz Gigapixel AI 같은 유료 업스케일러와 같은 종류의 작업이지만, 무료 오픈소스라는 점이 다릅니다. 자신의 GPU(또는 CPU)에서 실행됩니다.' },
         ],
         items: [
           'BSD 3-Clause 라이선스 — 개인 및 상업적 사용 모두 무료, 소스 코드 완전 공개',
