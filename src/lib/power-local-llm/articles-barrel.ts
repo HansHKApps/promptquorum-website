@@ -1320,6 +1320,38 @@ import { article as a_tuxtalk_review } from './articles/tuxtalk-review'
 import { article as a_voconly_review } from './articles/voconly-review'
 import { article as a_vocaphone_review } from './articles/vocaphone-review'
 import { article as a_fregata_review } from './articles/fregata-review'
+import { article as a_aigoodbye_review } from './articles/aigoodbye-review'
+import { article as a_askbotty_review } from './articles/askbotty-review'
+import { article as a_cabin_ai_review } from './articles/cabin-ai-review'
+import { article as a_clearminutes_review } from './articles/clearminutes-review'
+import { article as a_conjure_review } from './articles/conjure-review'
+import { article as a_dontkeep_review } from './articles/dontkeep-review'
+import { article as a_keysay_review } from './articles/keysay-review'
+import { article as a_lelau_review } from './articles/lelau-review'
+import { article as a_local_ai_notes_review } from './articles/local-ai-notes-review'
+import { article as a_localpix_review } from './articles/localpix-review'
+import { article as a_localmee_review } from './articles/localmee-review'
+import { article as a_metalmind_review } from './articles/metalmind-review'
+import { article as a_mollama_review } from './articles/mollama-review'
+import { article as a_mortise_review } from './articles/mortise-review'
+import { article as a_newton_review } from './articles/newton-review'
+import { article as a_nodal_review } from './articles/nodal-review'
+import { article as a_mura_review } from './articles/mura-review'
+import { article as a_ondia_review } from './articles/ondia-review'
+import { article as a_pastura_review } from './articles/pastura-review'
+import { article as a_privacy_ai_review } from './articles/privacy-ai-review'
+import { article as a_l3m_review } from './articles/l3m-review'
+import { article as a_basil_review } from './articles/basil-review'
+import { article as a_private_transcriber_review } from './articles/private-transcriber-review'
+import { article as a_radostllm_review } from './articles/radostllm-review'
+import { article as a_ragondin_review } from './articles/ragondin-review'
+import { article as a_resident_review } from './articles/resident-review'
+import { article as a_scribekit_review } from './articles/scribekit-review'
+import { article as a_thoth_ai_scribe_review } from './articles/thoth-ai-scribe-review'
+import { article as a_ultrajournal_review } from './articles/ultrajournal-review'
+import { article as a_viska_review } from './articles/viska-review'
+import { article as a_vocatim_review } from './articles/vocatim-review'
+import { article as a_ygor_review } from './articles/ygor-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2677,6 +2709,38 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'voconly-review': a_voconly_review,
   'vocaphone-review': a_vocaphone_review,
   'fregata-review': a_fregata_review,
+  'aigoodbye-review': a_aigoodbye_review,
+  'askbotty-review': a_askbotty_review,
+  'cabin-ai-review': a_cabin_ai_review,
+  'clearminutes-review': a_clearminutes_review,
+  'conjure-review': a_conjure_review,
+  'dontkeep-review': a_dontkeep_review,
+  'keysay-review': a_keysay_review,
+  'lelau-review': a_lelau_review,
+  'local-ai-notes-review': a_local_ai_notes_review,
+  'localpix-review': a_localpix_review,
+  'localmee-review': a_localmee_review,
+  'metalmind-review': a_metalmind_review,
+  'mollama-review': a_mollama_review,
+  'mortise-review': a_mortise_review,
+  'newton-review': a_newton_review,
+  'nodal-review': a_nodal_review,
+  'mura-review': a_mura_review,
+  'ondia-review': a_ondia_review,
+  'pastura-review': a_pastura_review,
+  'privacy-ai-review': a_privacy_ai_review,
+  'l3m-review': a_l3m_review,
+  'basil-review': a_basil_review,
+  'private-transcriber-review': a_private_transcriber_review,
+  'radostllm-review': a_radostllm_review,
+  'ragondin-review': a_ragondin_review,
+  'resident-review': a_resident_review,
+  'scribekit-review': a_scribekit_review,
+  'thoth-ai-scribe-review': a_thoth_ai_scribe_review,
+  'ultrajournal-review': a_ultrajournal_review,
+  'viska-review': a_viska_review,
+  'vocatim-review': a_vocatim_review,
+  'ygor-review': a_ygor_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
