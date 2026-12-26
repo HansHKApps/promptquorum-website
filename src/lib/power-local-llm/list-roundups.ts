@@ -42,4 +42,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-voice-cloning-apps': { cats: ['voice-cloning'] },
   'best-local-ai-security-camera-apps': { cats: ['security-cameras-nvr'], include: ['home-generative-agent', 'nuxiva'] },
   'best-local-ai-apps-for-windows': { cats: ['image-generation', 'runtimes-managers', 'one-click-installers', 'ocr-document-parsing'], plat: 'win', include: ['vibe-transcribe', 'anythingllm', 'inferpal', 'yogurt'] },
+  'best-local-ai-roleplay-companion-apps': { cats: ['roleplay-companions'] },
 }
