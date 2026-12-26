@@ -400,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Vault size': '1,000 notes', 'Initial index (earlier Copilot search)': '~2 min', 'Re-index per change': '<1 sec', 'Chat latency (Copilot)': '~1–2 sec first token', 'Notes': 'Comfortable on any modern hardware.' },
           { 'Vault size': '5,000 notes', 'Initial index (earlier Copilot search)': '~10 min', 'Re-index per change': '<1 sec', 'Chat latency (Copilot)': '~1–2 sec first token', 'Notes': 'Sweet spot for most knowledge workers.' },
           { 'Vault size': '10,000 notes', 'Initial index (earlier Copilot search)': '~25 min', 'Re-index per change': '~1–2 sec', 'Chat latency (Copilot)': '~2–3 sec first token', 'Notes': 'Still fully usable; consider splitting if you notice slowdowns.' },
-          { 'Vault size': '20,000 notes', 'Initial index (earlier Copilot search)': '~75 min', 'Re-index per change': '~2–4 sec', 'Chat latency (Copilot)': '~3–5 sec first token', 'Notes': 'Plan for an overnight initial index. Disk usage of `.smart-env/` ~800 MB–1.2 GB.' },
+          { 'Vault size': '20,000 notes', 'Initial index (earlier Copilot search)': '~75 min', 'Re-index per change': '~2–4 sec', 'Chat latency (Copilot)': '~3–5 sec first token', 'Notes': 'Plan for an overnight initial index. Index disk usage ~800 MB–1.2 GB (earlier Copilot search).' },
           { 'Vault size': '50,000+ notes', 'Initial index (earlier Copilot search)': '4–8 hours', 'Re-index per change': '~5–10 sec', 'Chat latency (Copilot)': '~5–10 sec first token', 'Notes': 'Edge of practical. Consider sub-vaults, or mxbai-embed-large if quality matters more than speed.' },
         ],
         callouts: [
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Vault-Größe': '1.000 Notizen', 'Erstindex (frühere Copilot-Suche)': 'ca. 2 Min.', 'Re-Indizierung pro Änderung': '<1 Sek.', 'Chat-Latenz (Copilot)': 'ca. 1–2 Sek. erstes Token', 'Hinweise': 'Auf jeder modernen Hardware komfortabel.' },
           { 'Vault-Größe': '5.000 Notizen', 'Erstindex (frühere Copilot-Suche)': 'ca. 10 Min.', 'Re-Indizierung pro Änderung': '<1 Sek.', 'Chat-Latenz (Copilot)': 'ca. 1–2 Sek. erstes Token', 'Hinweise': 'Idealbereich für die meisten Wissensarbeiter.' },
           { 'Vault-Größe': '10.000 Notizen', 'Erstindex (frühere Copilot-Suche)': 'ca. 25 Min.', 'Re-Indizierung pro Änderung': 'ca. 1–2 Sek.', 'Chat-Latenz (Copilot)': 'ca. 2–3 Sek. erstes Token', 'Hinweise': 'Weiterhin voll nutzbar; bei spürbaren Verzögerungen ein Splitten erwägen.' },
-          { 'Vault-Größe': '20.000 Notizen', 'Erstindex (frühere Copilot-Suche)': 'ca. 75 Min.', 'Re-Indizierung pro Änderung': 'ca. 2–4 Sek.', 'Chat-Latenz (Copilot)': 'ca. 3–5 Sek. erstes Token', 'Hinweise': 'Erstindex über Nacht einplanen. Plattenverbrauch von `.smart-env/` ca. 800 MB–1,2 GB.' },
+          { 'Vault-Größe': '20.000 Notizen', 'Erstindex (frühere Copilot-Suche)': 'ca. 75 Min.', 'Re-Indizierung pro Änderung': 'ca. 2–4 Sek.', 'Chat-Latenz (Copilot)': 'ca. 3–5 Sek. erstes Token', 'Hinweise': 'Erstindex über Nacht einplanen. Plattenverbrauch des Index ca. 800 MB–1,2 GB (frühere Copilot-Suche).' },
           { 'Vault-Größe': '50.000+ Notizen', 'Erstindex (frühere Copilot-Suche)': '4–8 Std.', 'Re-Indizierung pro Änderung': 'ca. 5–10 Sek.', 'Chat-Latenz (Copilot)': 'ca. 5–10 Sek. erstes Token', 'Hinweise': 'Praktische Grenze. Sub-Vaults oder mxbai-embed-large erwägen, wenn Qualität vor Tempo geht.' },
         ],
         callouts: [
@@ -1432,7 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Taille du vault': '1 000 notes', 'Index initial (ancienne recherche Copilot)': '~2 min', 'Réindexation par changement': '<1 sec', 'Latence de chat (Copilot)': '~1–2 sec premier token', 'Notes': 'Confortable sur n\'importe quel matériel moderne.' },
           { 'Taille du vault': '5 000 notes', 'Index initial (ancienne recherche Copilot)': '~10 min', 'Réindexation par changement': '<1 sec', 'Latence de chat (Copilot)': '~1–2 sec premier token', 'Notes': 'Cible idéale pour la plupart des travailleurs du savoir.' },
           { 'Taille du vault': '10 000 notes', 'Index initial (ancienne recherche Copilot)': '~25 min', 'Réindexation par changement': '~1–2 sec', 'Latence de chat (Copilot)': '~2–3 sec premier token', 'Notes': 'Toujours entièrement utilisable ; envisagez de diviser si vous remarquez des ralentissements.' },
-          { 'Taille du vault': '20 000 notes', 'Index initial (ancienne recherche Copilot)': '~75 min', 'Réindexation par changement': '~2–4 sec', 'Latence de chat (Copilot)': '~3–5 sec premier token', 'Notes': 'Planifiez l\'index initial pendant la nuit. Utilisation disque de `.smart-env/` ~800 MB–1,2 GB.' },
+          { 'Taille du vault': '20 000 notes', 'Index initial (ancienne recherche Copilot)': '~75 min', 'Réindexation par changement': '~2–4 sec', 'Latence de chat (Copilot)': '~3–5 sec premier token', 'Notes': 'Planifiez l\'index initial pendant la nuit. Utilisation disque de l\'index ~800 MB–1,2 GB (ancienne recherche Copilot).' },
           { 'Taille du vault': '50 000+ notes', 'Index initial (ancienne recherche Copilot)': '4–8 h', 'Réindexation par changement': '~5–10 sec', 'Latence de chat (Copilot)': '~5–10 sec premier token', 'Notes': 'Limite pratique. Envisagez des sous-vaults ou mxbai-embed-large si la qualité prime.' },
         ],
         callouts: [
@@ -1948,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ボルトサイズ': '1,000ノート', '初回インデックス（旧Copilot検索）': '~2分', '変更ごと再インデックス': '<1秒', 'チャットレイテンシ (Copilot)': '~1-2秒最初トークン', 'ノート': 'モダンハードウェアで快適。' },
           { 'ボルトサイズ': '5,000ノート', '初回インデックス（旧Copilot検索）': '~10分', '変更ごと再インデックス': '<1秒', 'チャットレイテンシ (Copilot)': '~1-2秒最初トークン', 'ノート': 'ほとんどのナレッジワーカーのスイートスポット。' },
           { 'ボルトサイズ': '10,000ノート', '初回インデックス（旧Copilot検索）': '~25分', '変更ごと再インデックス': '~1-2秒', 'チャットレイテンシ (Copilot)': '~2-3秒最初トークン', 'ノート': 'まだ完全に使用可能; 速度低下を気づいたら分割を考慮。' },
-          { 'ボルトサイズ': '20,000ノート', '初回インデックス（旧Copilot検索）': '~75分', '変更ごと再インデックス': '~2-4秒', 'チャットレイテンシ (Copilot)': '~3-5秒最初トークン', 'ノート': '初回インデックスを夜間に計画します。`.smart-env/` ディスク使用量 ~800MB-1.2GB。' },
+          { 'ボルトサイズ': '20,000ノート', '初回インデックス（旧Copilot検索）': '~75分', '変更ごと再インデックス': '~2-4秒', 'チャットレイテンシ (Copilot)': '~3-5秒最初トークン', 'ノート': '初回インデックスを夜間に計画します。インデックスのディスク使用量 ~800MB-1.2GB（旧Copilot検索）。' },
           { 'ボルトサイズ': '50,000+ノート', '初回インデックス（旧Copilot検索）': '4-8時間', '変更ごと再インデックス': '~5-10秒', 'チャットレイテンシ (Copilot)': '~5-10秒最初トークン', 'ノート': '実用的限界。品質が速度より重要な場合はサブボルトまたはmxbai-embed-largeへのアップグレードを考慮。' },
         ],
         callouts: [
@@ -2464,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '库大小': '1,000 笔记', '初始索引（旧版 Copilot 搜索）': '约 2 分钟', '每个更改重新索引': '<1 秒', '聊天延迟（Copilot）': '约 1–2 秒首个令牌', '笔记': '在任何现代硬件上舒适。' },
           { '库大小': '5,000 笔记', '初始索引（旧版 Copilot 搜索）': '约 10 分钟', '每个更改重新索引': '<1 秒', '聊天延迟（Copilot）': '约 1–2 秒首个令牌', '笔记': '大多数知识工作者的最佳点。' },
           { '库大小': '10,000 笔记', '初始索引（旧版 Copilot 搜索）': '约 25 分钟', '每个更改重新索引': '约 1–2 秒', '聊天延迟（Copilot）': '约 2–3 秒首个令牌', '笔记': '仍然完全可用；如果注意到放慢，考虑拆分。' },
-          { '库大小': '20,000 笔记', '初始索引（旧版 Copilot 搜索）': '约 75 分钟', '每个更改重新索引': '约 2–4 秒', '聊天延迟（Copilot）': '约 3–5 秒首个令牌', '笔记': '计划夜间初始索引。`.smart-env/` 的磁盘使用量约 800 MB–1.2 GB。' },
+          { '库大小': '20,000 笔记', '初始索引（旧版 Copilot 搜索）': '约 75 分钟', '每个更改重新索引': '约 2–4 秒', '聊天延迟（Copilot）': '约 3–5 秒首个令牌', '笔记': '计划夜间初始索引。索引磁盘使用量约 800 MB–1.2 GB（旧版 Copilot 搜索）。' },
           { '库大小': '50,000+ 笔记', '初始索引（旧版 Copilot 搜索）': '4–8 小时', '每个更改重新索引': '约 5–10 秒', '聊天延迟（Copilot）': '约 5–10 秒首个令牌', '笔记': '实用边缘。考虑子库或升级到 mxbai-embed-large 以获得准确性，如果质量重于速度。' },
         ],
         callouts: [
@@ -2980,7 +2980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tamaño del vault': '1.000 notas', 'Índice inicial (antigua búsqueda Copilot)': '~2 min', 'Reindexación por cambio': '<1 seg', 'Latencia de chat (Copilot)': '~1–2 seg primer token', 'Notas': 'Cómodo en cualquier hardware moderno.' },
           { 'Tamaño del vault': '5.000 notas', 'Índice inicial (antigua búsqueda Copilot)': '~10 min', 'Reindexación por cambio': '<1 seg', 'Latencia de chat (Copilot)': '~1–2 seg primer token', 'Notas': 'Punto óptimo para la mayoría de trabajadores del conocimiento.' },
           { 'Tamaño del vault': '10.000 notas', 'Índice inicial (antigua búsqueda Copilot)': '~25 min', 'Reindexación por cambio': '~1–2 seg', 'Latencia de chat (Copilot)': '~2–3 seg primer token', 'Notas': 'Aún completamente usable; considera dividir si notas ralentizaciones.' },
-          { 'Tamaño del vault': '20.000 notas', 'Índice inicial (antigua búsqueda Copilot)': '~75 min', 'Reindexación por cambio': '~2–4 seg', 'Latencia de chat (Copilot)': '~3–5 seg primer token', 'Notas': 'Planifica el índice inicial de noche. Uso de disco de `.smart-env/` ~800 MB–1,2 GB.' },
+          { 'Tamaño del vault': '20.000 notas', 'Índice inicial (antigua búsqueda Copilot)': '~75 min', 'Reindexación por cambio': '~2–4 seg', 'Latencia de chat (Copilot)': '~3–5 seg primer token', 'Notas': 'Planifica el índice inicial de noche. Uso de disco del índice ~800 MB–1,2 GB (antigua búsqueda de Copilot).' },
           { 'Tamaño del vault': '50.000+ notas', 'Índice inicial (antigua búsqueda Copilot)': '4–8 horas', 'Reindexación por cambio': '~5–10 seg', 'Latencia de chat (Copilot)': '~5–10 seg primer token', 'Notas': 'Al límite de lo práctico. Considera sub-vaults o mxbai-embed-large si priorizas la precisión.' },
         ],
         callouts: [
@@ -3527,7 +3527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tamanho do vault': '1.000 notas', 'Índice inicial (antiga busca do Copilot)': '~2 min', 'Reindexação por alteração': '<1 seg', 'Latência de chat (Copilot)': '~1–2 seg primeiro token', 'Notas': 'Confortável em qualquer hardware moderno.' },
           { 'Tamanho do vault': '5.000 notas', 'Índice inicial (antiga busca do Copilot)': '~10 min', 'Reindexação por alteração': '<1 seg', 'Latência de chat (Copilot)': '~1–2 seg primeiro token', 'Notas': 'Ponto ideal para a maioria dos trabalhadores do conhecimento.' },
           { 'Tamanho do vault': '10.000 notas', 'Índice inicial (antiga busca do Copilot)': '~25 min', 'Reindexação por alteração': '~1–2 seg', 'Latência de chat (Copilot)': '~2–3 seg primeiro token', 'Notas': 'Ainda totalmente utilizável; considere dividir se notar lentidões.' },
-          { 'Tamanho do vault': '20.000 notas', 'Índice inicial (antiga busca do Copilot)': '~75 min', 'Reindexação por alteração': '~2–4 seg', 'Latência de chat (Copilot)': '~3–5 seg primeiro token', 'Notas': 'Planeje o índice inicial durante a noite. Uso de disco de `.smart-env/` ~800 MB–1,2 GB.' },
+          { 'Tamanho do vault': '20.000 notas', 'Índice inicial (antiga busca do Copilot)': '~75 min', 'Reindexação por alteração': '~2–4 seg', 'Latência de chat (Copilot)': '~3–5 seg primeiro token', 'Notas': 'Planeje o índice inicial durante a noite. Uso de disco do índice ~800 MB–1,2 GB (antiga busca do Copilot).' },
           { 'Tamanho do vault': '50.000+ notas', 'Índice inicial (antiga busca do Copilot)': '4–8 horas', 'Reindexação por alteração': '~5–10 seg', 'Latência de chat (Copilot)': '~5–10 seg primeiro token', 'Notas': 'No limite do prático. Considere sub-vaults ou mxbai-embed-large se a precisão for prioridade.' },
         ],
         callouts: [
@@ -4056,7 +4056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'حجم المخزن': '1,000 ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '~2 دقيقة', 'إعادة الفهرسة بالتغيير': '<1 ثانية', 'زمن استجابة الدردشة (Copilot)': '~1–2 ثانية للرمز الأول', 'ملاحظات': 'مريح على أي جهاز حديث.' },
           { 'حجم المخزن': '5,000 ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '~10 دقائق', 'إعادة الفهرسة بالتغيير': '<1 ثانية', 'زمن استجابة الدردشة (Copilot)': '~1–2 ثانية للرمز الأول', 'ملاحظات': 'النقطة المثالية لمعظم العمال المعرفيين.' },
           { 'حجم المخزن': '10,000 ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '~25 دقيقة', 'إعادة الفهرسة بالتغيير': '~1–2 ثانية', 'زمن استجابة الدردشة (Copilot)': '~2–3 ثوانٍ للرمز الأول', 'ملاحظات': 'لا يزال قابلاً للاستخدام تماماً؛ فكّر في التقسيم إن لاحظت تباطؤاً.' },
-          { 'حجم المخزن': '20,000 ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '~75 دقيقة', 'إعادة الفهرسة بالتغيير': '~2–4 ثوانٍ', 'زمن استجابة الدردشة (Copilot)': '~3–5 ثوانٍ للرمز الأول', 'ملاحظات': 'خطّط للفهرس الأولي ليلاً. استخدام القرص لـ `.smart-env/` ~800 ميغابايت–1.2 غيغابايت.' },
+          { 'حجم المخزن': '20,000 ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '~75 دقيقة', 'إعادة الفهرسة بالتغيير': '~2–4 ثوانٍ', 'زمن استجابة الدردشة (Copilot)': '~3–5 ثوانٍ للرمز الأول', 'ملاحظات': 'خطّط للفهرس الأولي ليلاً. استخدام القرص للفهرس ~800 ميغابايت–1.2 غيغابايت (بحث Copilot القديم).' },
           { 'حجم المخزن': '50,000+ ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '4–8 ساعات', 'إعادة الفهرسة بالتغيير': '~5–10 ثوانٍ', 'زمن استجابة الدردشة (Copilot)': '~5–10 ثوانٍ للرمز الأول', 'ملاحظات': 'عند حدود العملي. فكّر في المخازن الفرعية أو ترقّ إلى mxbai-embed-large إن كانت الدقة أهم من السرعة.' },
         ],
         callouts: [
@@ -4585,7 +4585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '보관함 크기': '1,000 노트', '초기 인덱스(이전 Copilot 검색)': '약 2분', '변경당 재인덱싱': '1초 미만', '채팅 지연(Copilot)': '첫 번째 토큰 약 1~2초', '참고사항': '모든 최신 하드웨어에서 편안함.' },
           { '보관함 크기': '5,000 노트', '초기 인덱스(이전 Copilot 검색)': '약 10분', '변경당 재인덱싱': '1초 미만', '채팅 지연(Copilot)': '첫 번째 토큰 약 1~2초', '참고사항': '대부분의 지식 노동자에게 최적.' },
           { '보관함 크기': '10,000 노트', '초기 인덱스(이전 Copilot 검색)': '약 25분', '변경당 재인덱싱': '약 1~2초', '채팅 지연(Copilot)': '첫 번째 토큰 약 2~3초', '참고사항': '여전히 완전히 사용 가능; 느려짐이 느껴지면 분리 고려.' },
-          { '보관함 크기': '20,000 노트', '초기 인덱스(이전 Copilot 검색)': '약 75분', '변경당 재인덱싱': '약 2~4초', '채팅 지연(Copilot)': '첫 번째 토큰 약 3~5초', '참고사항': '초기 인덱스는 밤에 실행하십시오. `.smart-env/` 디스크 사용량 약 800MB~1.2GB.' },
+          { '보관함 크기': '20,000 노트', '초기 인덱스(이전 Copilot 검색)': '약 75분', '변경당 재인덱싱': '약 2~4초', '채팅 지연(Copilot)': '첫 번째 토큰 약 3~5초', '참고사항': '초기 인덱스는 밤에 실행하십시오. 인덱스 디스크 사용량 약 800MB~1.2GB(이전 Copilot 검색).' },
           { '보관함 크기': '50,000개 이상 노트', '초기 인덱스(이전 Copilot 검색)': '4~8시간', '변경당 재인덱싱': '약 5~10초', '채팅 지연(Copilot)': '첫 번째 토큰 약 5~10초', '참고사항': '실용적 한계. 하위 보관함 고려 또는 정확도가 속도보다 중요하면 mxbai-embed-large로 업그레이드.' },
         ],
         callouts: [
