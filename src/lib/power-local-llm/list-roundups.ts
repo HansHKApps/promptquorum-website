@@ -86,4 +86,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-chat-with-documents-apps-for-mac': { cats: ['document-pdf-chat'], plat: 'mac', exclude: ['presenton', 'genoffice', 'guaardvark', 'stratosort', 'rag-assistant-for-zotero', 'synthadoc', 'stella', 'return-editor', 'newelle', 'solomd', 'local-ai-notes', 'morphik-core', 'openrag', 'quivr'] },
   'best-local-chat-with-documents-apps-for-windows': { cats: ['document-pdf-chat'], plat: 'win', exclude: ['presenton', 'genoffice', 'guaardvark', 'stratosort', 'rag-assistant-for-zotero', 'synthadoc', 'stella', 'return-editor', 'solomd', 'morphik-core', 'openrag'] },
   'local-ai-speech-to-text-apps-compared': { cats: ['speech-to-text'], columns: ['interfaces'] },
+  'best-local-ai-chat-apps-for-linux': { cats: ['general-chat-clients'], plat: 'linux', exclude: ['panelize', 'conduit', 'nosignal-ai', 'capka', 'lumabrowser'] },
+  'best-local-ai-chat-apps-open-source': { cats: ['general-chat-clients'], openSource: true, include: ['jan'], exclude: ['panelize', 'lumabrowser', 'capka', 'fabric', 'open-science-desktop'] },
+  'best-local-ai-chat-apps-offline': { cats: ['general-chat-clients'], localOnly: true, exclude: ['anythingllm-mobile', 'arbiter', 'chapper', 'phantasm', 'tina', 'enchanted', 'radostllm', 'nosignal-ai', 'lumabrowser', 'page-assist', 'inferencer'] },
 }
