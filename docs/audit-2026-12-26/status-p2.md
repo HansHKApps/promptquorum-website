@@ -49,3 +49,9 @@ F0103 FIXED
 F0104 FIXED
 F0105 SKIPPED: merging or retitling the sibling page /local-llms/best-local-llms-for-creative-writing is an owner decision (brief keeps URL, title and structure)
 F0106 FIXED
+F0107 FIXED
+F0108 SKIPPED: no dated primary-source AMD tokens/sec figures confirmed in this run; no estimate invented
+F0109 FIXED
+F0110 FIXED
+F0111 FIXED
+F0112 FIXED
