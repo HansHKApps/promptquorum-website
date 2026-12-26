@@ -170,3 +170,7 @@ Risk gate (changed passages only):
 - apps/locally-uncensored.ts: Risk gate: PASS (version and check date only)
 
 Checks: tsc (changed files), article skin, image schema, app directory data, app activity, localized titles, month drift, deck script syntax: OK.
+
+## Final independent check: packet 1 last open line
+
+Result: **PASS.** public/presentations/fastest-local-llms-low-end-pcs-static.html:828 (ja) now reads "Llama 3.2 3B, 12-22 tok/s with the iGPU" (fixed in 9b6bfba88) and agrees with its neighbours (823-829) and the other Llama 3.2 3B lines; no old speed ranges are left in the deck and its script parses. The held Mac page is no longer in git diff origin/main...HEAD; no held or protected file in the diff, protected-pages check has no unrecorded change, merge with origin/main has no conflict. No other re-read.
