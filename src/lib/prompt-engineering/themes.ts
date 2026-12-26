@@ -114,7 +114,7 @@ export const themes: PETheme[] = [
     title: 'Tools & Platforms',
     description: 'Evaluate and compare the best prompt engineering tools, platforms, and IDEs for individual and team workflows.',
     articleKeys: [
-      'best-prompt-engineering-tools-2026',
+      'best-prompt-engineering-tools',
       'best-prompt-optimization-tools-for-teams',
       'best-prompt-testing-evaluation-tools',
       'best-prompt-management-platforms',
