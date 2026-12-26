@@ -139,4 +139,13 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-rag-frameworks-for-windows': { cats: ['rag-frameworks'], plat: 'win', include: ['privategpt', 'langchain'], exclude: ['longmemory', 'vane'] },
   'best-local-rag-frameworks-for-linux': { cats: ['rag-frameworks'], plat: 'linux', include: ['privategpt', 'langchain', 'ragflow'], exclude: ['longmemory', 'vane'] },
   'best-local-video-generation-apps-for-windows': { cats: ['video-generation'], plat: 'win', include: ['comfyui', 'friedrichai'], exclude: ['loci-ai', 'cozyclay'] },
+  'best-local-ai-video-editing-apps-for-mac': { cats: ['video-editing'], plat: 'mac', exclude: ['moneyprinterturbo', 'short-video-factory', 'hyperframes', 'orcah-studio', 'reelsaw'] },
+  'best-local-ai-video-editing-apps-for-windows': { cats: ['video-editing'], plat: 'win', exclude: ['moneyprinterturbo', 'short-video-factory', 'hyperframes', 'reelsaw'] },
+  'best-local-ai-video-editing-apps-open-source': { cats: ['video-editing'], openSource: true, include: ['frameshift', 'vapourkit', 'openchatcut'], exclude: ['moneyprinterturbo', 'short-video-factory'] },
+  'best-local-ai-music-audio-apps-for-mac': { cats: ['music-audio', 'stem-separation-cleanup'], plat: 'mac', exclude: ['minuspod', 'subwave'] },
+  'best-local-ai-music-audio-apps-for-windows': { cats: ['music-audio', 'stem-separation-cleanup'], plat: 'win', exclude: ['minuspod', 'subwave'] },
+  'best-local-ai-music-audio-apps-open-source': { cats: ['music-audio', 'stem-separation-cleanup'], openSource: true, include: ['audioghost-ai', 'mirli'], exclude: ['minuspod'] },
+  'best-local-subtitle-dubbing-apps-for-mac': { cats: ['subtitles-dubbing'], plat: 'mac', include: ['whisper-mate'], exclude: ['short-video-factory', 'autoclip', 'cutawan', 'moneyprinterturbo', 'openchatcut', 'baocut', 'audioscript', 'tomoru', 'sokuji', 'rescript', 'vidbee', 'transub'] },
+  'best-local-subtitle-dubbing-apps-for-windows': { cats: ['subtitles-dubbing'], plat: 'win', include: ['buzz-captions'], exclude: ['short-video-factory', 'autoclip', 'cutawan', 'moneyprinterturbo', 'openchatcut', 'baocut', 'audioscript', 'tomoru', 'sokuji', 'rescript', 'vidbee'] },
+  'best-local-subtitle-dubbing-apps-open-source': { cats: ['subtitles-dubbing'], openSource: true, include: ['opencreator', 'buzz-captions'], exclude: ['short-video-factory', 'autoclip', 'cutawan', 'moneyprinterturbo', 'audioscript', 'tomoru', 'sokuji'] },
 }
