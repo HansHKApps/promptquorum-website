@@ -62,7 +62,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee and Z-Wave are mature low-power mesh radios, Thread is the modern IP-based mesh, and Matter is a standard that runs over them to unify devices.' },
+      { type: 'one-sentence', content: 'Zigbee and Z-Wave are mature low-power mesh radios, Thread is the modern IP-based mesh, and Matter is a standard that runs over Thread, Wi-Fi and Ethernet to unify devices; bridges can add Zigbee and Z-Wave devices.' },
       { type: 'plain-terms', content: 'Protocols are the languages smart home devices speak. Zigbee and Z-Wave are older, reliable wireless meshes. Thread is a newer mesh built on internet standards. Matter is not a radio at all — it is a shared standard that lets devices from different brands work together, and it can run without the cloud.' },
     ],
     sections: {
@@ -316,7 +316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee وZ-Wave ترددات لاسلكية شبكية ناضجة منخفضة الطاقة، وThread الشبكة الشبكية الحديثة المبنية على IP، وMatter معيار يعمل عبرها لتوحيد الأجهزة.' },
+      { type: 'one-sentence', content: 'Zigbee وZ-Wave ترددات لاسلكية شبكية ناضجة منخفضة الطاقة، وThread الشبكة الشبكية الحديثة المبنية على IP، وMatter معيار يعمل عبر Thread وWi-Fi وEthernet لتوحيد الأجهزة؛ ويمكن للجسور إضافة أجهزة Zigbee وZ-Wave.' },
       { type: 'plain-terms', content: 'البروتوكولات هي اللغات التي تتحدثها أجهزة المنزل الذكي. Zigbee وZ-Wave شبكات لاسلكية قديمة وموثوقة. Thread شبكة شبكية أحدث مبنية على معايير الإنترنت. Matter ليس تردد لاسلكي على الإطلاق — بل معيار مشترك يجعل الأجهزة من علامات تجارية مختلفة تعمل معًا، ويمكنه العمل دون سحابة.' },
     ],
     sections: {
@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee und Z-Wave sind ausgereifte stromsparende Mesh-Funks, Thread ist das moderne IP-basierte Mesh, und Matter ist ein Standard, der darüber läuft, um Geräte zu vereinheitlichen.' },
+      { type: 'one-sentence', content: 'Zigbee und Z-Wave sind ausgereifte stromsparende Mesh-Funks, Thread ist das moderne IP-basierte Mesh, und Matter ist ein Standard, der über Thread, WLAN und Ethernet läuft, um Geräte zu vereinheitlichen; Bridges können Zigbee- und Z-Wave-Geräte einbinden.' },
       { type: 'plain-terms', content: 'Protokolle sind die Sprachen, die Smart-Home-Geräte sprechen. Zigbee und Z-Wave sind ältere, zuverlässige drahtlose Meshes. Thread ist ein neueres Mesh auf Basis von Internet-Standards. Matter ist überhaupt kein Funk – es ist ein gemeinsamer Standard, der Geräte verschiedener Marken zusammenarbeiten lässt, und kann ohne Cloud laufen.' },
     ],
     sections: {
@@ -824,7 +824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Preguntas frecuentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee y Z-Wave son radios mesh de bajo consumo maduras, Thread es el mesh moderno basado en IP, y Matter es un estándar que corre sobre ellos para unificar dispositivos.' },
+      { type: 'one-sentence', content: 'Zigbee y Z-Wave son radios mesh de bajo consumo maduras, Thread es el mesh moderno basado en IP, y Matter es un estándar que funciona sobre Thread, Wi-Fi y Ethernet para unificar dispositivos; los puentes pueden añadir dispositivos Zigbee y Z-Wave.' },
       { type: 'plain-terms', content: 'Los protocolos son los idiomas que hablan los dispositivos del smart home. Zigbee y Z-Wave son mesh inalámbricas más antiguas y fiables. Thread es un mesh más nuevo construido sobre estándares de internet. Matter no es una radio en absoluto: es un estándar común que permite que dispositivos de distintas marcas funcionen juntos, y puede correr sin la nube.' },
     ],
     sections: {
@@ -1078,7 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '자주 묻는 질문', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee와 Z-Wave는 성숙한 저전력 메시 무선 방식이고, Thread는 현대적인 IP 기반 메시이며, Matter는 그 위에서 실행되어 기기를 통합하는 표준입니다.' },
+      { type: 'one-sentence', content: 'Zigbee와 Z-Wave는 성숙한 저전력 메시 무선 방식이고, Thread는 현대적인 IP 기반 메시이며, Matter는 Thread, Wi-Fi, 이더넷 위에서 실행되어 기기를 통합하는 표준입니다. 브리지를 쓰면 Zigbee와 Z-Wave 기기도 추가할 수 있습니다.' },
       { type: 'plain-terms', content: '프로토콜은 스마트홈 기기가 사용하는 언어입니다. Zigbee와 Z-Wave는 오래되고 신뢰할 수 있는 무선 메시입니다. Thread는 인터넷 표준을 기반으로 한 최신 메시입니다. Matter는 무선 방식이 전혀 아닙니다. 서로 다른 브랜드 기기가 함께 작동하도록 하는 공통 표준이며 클라우드 없이 실행될 수 있습니다.' },
     ],
     sections: {
@@ -1332,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee et Z-Wave sont des radios mesh basse consommation matures, Thread est le mesh moderne basé sur IP, et Matter est un standard qui tourne par-dessus pour unifier les appareils.' },
+      { type: 'one-sentence', content: 'Zigbee et Z-Wave sont des radios mesh basse consommation matures, Thread est le mesh moderne basé sur IP, et Matter est un standard qui fonctionne sur Thread, Wi-Fi et Ethernet pour unifier les appareils ; des ponts permettent d’ajouter des appareils Zigbee et Z-Wave.' },
       { type: 'plain-terms', content: 'Les protocoles sont les langages que parlent les appareils de la maison connectée. Zigbee et Z-Wave sont des meshes sans fil plus anciens et fiables. Thread est un mesh plus récent bâti sur des standards internet. Matter n\'est pas du tout une radio — c\'est un standard commun qui permet à des appareils de marques différentes de fonctionner ensemble, et il peut tourner sans le cloud.' },
     ],
     sections: {
@@ -1586,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'よくある質問', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee と Z-Wave は成熟した低消費電力メッシュ無線、Thread は現代的な IP ベースのメッシュ、Matter はその上で動いて機器を統一する規格です。' },
+      { type: 'one-sentence', content: 'Zigbee と Z-Wave は成熟した低消費電力メッシュ無線、Thread は現代的な IP ベースのメッシュ、Matter は Thread・Wi-Fi・イーサネット上で動いて機器を統一する規格です。ブリッジを使えば Zigbee や Z-Wave の機器も追加できます。' },
       { type: 'plain-terms', content: 'プロトコルはスマートホーム機器が話す言語です。Zigbee と Z-Wave は古くからの信頼できる無線メッシュ。Thread はインターネット標準の上に作られた新しいメッシュ。Matter は無線ではなく、異なるブランドの機器を協調させる共通規格で、クラウドなしで動作できます。' },
     ],
     sections: {
@@ -1840,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Perguntas frequentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee e Z-Wave são rádios mesh de baixo consumo maduros, Thread é o mesh moderno baseado em IP, e o Matter é um padrão que roda sobre eles para unificar dispositivos.' },
+      { type: 'one-sentence', content: 'Zigbee e Z-Wave são rádios mesh de baixo consumo maduros, Thread é o mesh moderno baseado em IP, e o Matter é um padrão que roda sobre Thread, Wi-Fi e Ethernet para unificar dispositivos; pontes permitem adicionar dispositivos Zigbee e Z-Wave.' },
       { type: 'plain-terms', content: 'Protocolos são os idiomas que os dispositivos da casa inteligente falam. Zigbee e Z-Wave são meshes sem fio mais antigos e confiáveis. Thread é um mesh mais novo construído sobre padrões da internet. O Matter não é um rádio: é um padrão comum que permite que dispositivos de marcas diferentes funcionem juntos, e pode rodar sem a nuvem.' },
     ],
     sections: {
@@ -2094,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '常见问题', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Zigbee 和 Z-Wave 是成熟的低功耗网状无线电，Thread 是现代基于 IP 的网状，Matter 是运行在它们之上、用于统一设备的标准。' },
+      { type: 'one-sentence', content: 'Zigbee 和 Z-Wave 是成熟的低功耗网状无线电，Thread 是现代基于 IP 的网状，Matter 是运行在 Thread、Wi-Fi 和以太网之上、用于统一设备的标准；借助网桥还可以接入 Zigbee 和 Z-Wave 设备。' },
       { type: 'plain-terms', content: '协议是智能家居设备所说的“语言”。Zigbee 和 Z-Wave 是较老且可靠的无线网状。Thread 是建立在互联网标准之上的较新网状。Matter 根本不是无线电——它是一个共同标准，让不同品牌的设备协同工作，并且可以不依赖云端运行。' },
     ],
     sections: {

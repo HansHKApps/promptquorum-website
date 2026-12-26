@@ -142204,5 +142204,35 @@
     "reason": "Audit fix F0405-F0417: discontinued tool removed from H1 and body, product status updated",
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "aa80760f-c00c-4f51-866e-53e080470497",
+    "slug": "/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T12:58:14.667Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LM Studio on Apple Silicon: Easiest Local AI App 2026",
+        "new": "Easiest Local AI App: Windows, Mac, Linux (2026)"
+      }
+    ],
+    "reason": "audit F0567: seoTitle narrower than H1 and content (all 9 locales)",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "ea62ed9b-07f5-4472-83b6-4701c481dc0a",
+    "slug": "/prompt-bites/best-budget-ai-laptop-under-1000",
+    "date": "2026-12-26T12:58:14.798Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best Budget AI Laptop Under $1,000 in 2026 (Local LLM & ML)?",
+        "new": "Best Budget AI Laptop Under $1,000 in 2026 (Local LLM & ML)"
+      }
+    ],
+    "reason": "audit F0589: stray question mark in title",
+    "baseline": null,
+    "deployedAt": null
   }
 ]
