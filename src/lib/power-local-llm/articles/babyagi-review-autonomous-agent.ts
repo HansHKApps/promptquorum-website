@@ -314,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Hermes Agent Review: Self-Hosted AI Agent](/power-local-llm/hermes-agent-review) — PromptQuorum\'s review of a self-hosted autonomous agent with persistent memory and a skill loop, for readers who want an alternative to BabyAGI\'s historical architecture.',
-          '[Local AI Agents in 2026: What Actually Works (And What Still Fails)](/power-local-llm/autonomous-local-agents-actually-work) — a tested comparison of local agent stacks, for readers who need a working local-model setup rather than a historical reference like BabyAGI.',
+          '[Local AI Agents in 2026: What Actually Works (And What Still Fails)](/power-local-llm/autonomous-local-agents-actually-work) — a documentation-based comparison of local agent stacks, for readers who need a working local-model setup rather than a historical reference like BabyAGI.',
           '[Langflow Review: The IBM-Owned Alternative to Flowise](/power-local-llm/langflow-visual-ai-orchestration-review) — a visual agent/RAG builder for comparison.',
           '[Local LLM Software Directory](/directory) — the full catalog of local AI tools this article belongs to, including BabyAGI\'s entry in the specialized-tools table.',
         ],
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Hermes Agent Review: Selbst gehosteter KI-Agent](/de/power-local-llm/hermes-agent-review) — PromptQuorums Rezension eines selbst gehosteten autonomen Agenten mit persistentem Gedächtnis und Skill-Loop, für Leser, die eine Alternative zu BabyAGIs historischer Architektur suchen.',
-          '[Lokale KI-Agenten 2026: Was wirklich funktioniert (und was noch scheitert)](/de/power-local-llm/autonomous-local-agents-actually-work) — ein getesteter Vergleich lokaler Agenten-Stacks für Leser, die ein funktionierendes lokales Setup brauchen statt einer historischen Referenz wie BabyAGI.',
+          '[Lokale KI-Agenten 2026: Was wirklich funktioniert (und was noch scheitert)](/de/power-local-llm/autonomous-local-agents-actually-work) — ein dokumentationsbasierter Vergleich lokaler Agenten-Stacks für Leser, die ein funktionierendes lokales Setup brauchen statt einer historischen Referenz wie BabyAGI.',
           '[Langflow: Visueller LangChain-Builder unter IBM, MIT-Lizenz](/de/power-local-llm/langflow-visual-ai-orchestration-review) — ein visueller Agenten-/RAG-Builder zum Vergleich.',
           '[Local LLM Software-Verzeichnis](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich des BabyAGI-Eintrags in der Tabelle spezialisierter Tools.',
         ],
@@ -932,7 +932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Hermes Agent : agent IA auto-hébergé](/fr/power-local-llm/hermes-agent-review) — l\'avis de PromptQuorum sur un agent autonome auto-hébergé avec mémoire persistante et boucle de compétences, pour les lecteurs qui cherchent une alternative à l\'architecture historique de BabyAGI.',
-          '[Agents IA locaux en 2026 : ce qui fonctionne vraiment (et ce qui échoue encore)](/fr/power-local-llm/autonomous-local-agents-actually-work) — une comparaison testée de stacks d\'agents locaux, pour les lecteurs ayant besoin d\'une configuration locale fonctionnelle plutôt que d\'une référence historique comme BabyAGI.',
+          '[Agents IA locaux en 2026 : ce qui fonctionne vraiment (et ce qui échoue encore)](/fr/power-local-llm/autonomous-local-agents-actually-work) — une comparaison, fondée sur la documentation, de stacks d\'agents locaux, pour les lecteurs ayant besoin d\'une configuration locale fonctionnelle plutôt que d\'une référence historique comme BabyAGI.',
           '[Langflow : guide du constructeur visuel LangChain racheté par IBM](/fr/power-local-llm/langflow-visual-ai-orchestration-review) — un constructeur visuel d\'agents/RAG pour comparaison.',
           '[Répertoire de logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article, incluant l\'entrée BabyAGI dans le tableau des outils spécialisés.',
         ],
@@ -1241,7 +1241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[Hermes Agentレビュー：セルフホスト型AIエージェント](/ja/power-local-llm/hermes-agent-review) — 永続メモリとスキルループを備えたセルフホスト型の自律エージェントについてのPromptQuorumのレビュー。BabyAGIの歴史的なアーキテクチャに代わるものを探す読者向け。',
-          '[2026年のローカルAIエージェント：実際に機能するもの（と失敗し続けるもの）](/ja/power-local-llm/autonomous-local-agents-actually-work) — BabyAGIのような歴史的リファレンスではなく、実際に動くローカルセットアップが必要な読者向けの、検証済みローカルエージェントスタック比較。',
+          '[2026年のローカルAIエージェント：実際に機能するもの（と失敗し続けるもの）](/ja/power-local-llm/autonomous-local-agents-actually-work) — BabyAGIのような歴史的リファレンスではなく、実際に動くローカルセットアップが必要な読者向けの、公式ドキュメントに基づくローカルエージェントスタック比較。',
           '[Langflow：LangChain可視化ビルダー（MITライセンス・IBM傘下）](/ja/power-local-llm/langflow-visual-ai-orchestration-review) — 比較対象となるビジュアルエージェント/RAGビルダー。',
           '[ローカルLLMソフトウェアディレクトリ](/ja/directory) — 専門ツールの表にあるBabyAGIの項目を含む、この記事が属するローカルAIツールの完全カタログ。',
         ],
@@ -1550,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '延伸阅读',
         items: [
           '[Hermes Agent评测：自托管AI代理](/zh/power-local-llm/hermes-agent-review) — PromptQuorum对一个带持久记忆和技能循环的自托管自主智能体的评测，适合想要替代BabyAGI历史架构的读者。',
-          '[2026年本地AI智能体：哪些真正有效（哪些仍然失败）](/zh/power-local-llm/autonomous-local-agents-actually-work) — 经过实测的本地智能体方案对比，适合需要真正可用的本地方案、而非像BabyAGI这样历史参考的读者。',
+          '[2026年本地AI智能体：哪些真正有效（哪些仍然失败）](/zh/power-local-llm/autonomous-local-agents-actually-work) — 基于官方文档的本地智能体方案对比，适合需要真正可用的本地方案、而非像BabyAGI这样历史参考的读者。',
           '[Langflow：MIT许可开源可视化LangChain/RAG构建工具（IBM旗下）](/zh/power-local-llm/langflow-visual-ai-orchestration-review) — 供对比参考的可视化智能体/RAG构建工具。',
           '[本地LLM软件目录](/zh/directory) — 本文所属的完整本地AI工具目录，包含专业工具表格中的BabyAGI条目。',
         ],
@@ -1859,7 +1859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Hermes Agent: agente de IA autoalojado](/es/power-local-llm/hermes-agent-review) — la reseña de PromptQuorum de un agente autónomo autoalojado con memoria persistente y bucle de habilidades, para lectores que buscan una alternativa a la arquitectura histórica de BabyAGI.',
-          '[Agentes de IA locales en 2026: qué funciona de verdad (y qué sigue fallando)](/es/power-local-llm/autonomous-local-agents-actually-work) — una comparación probada de stacks de agentes locales, para lectores que necesitan una configuración local funcional en lugar de una referencia histórica como BabyAGI.',
+          '[Agentes de IA locales en 2026: qué funciona de verdad (y qué sigue fallando)](/es/power-local-llm/autonomous-local-agents-actually-work) — una comparación, basada en la documentación, de stacks de agentes locales, para lectores que necesitan una configuración local funcional en lugar de una referencia histórica como BabyAGI.',
           '[Langflow: constructor visual de LangChain con licencia MIT (ahora de IBM)](/es/power-local-llm/langflow-visual-ai-orchestration-review) — un constructor visual de agentes/RAG para comparar.',
           '[Directorio de software LLM local](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la entrada de BabyAGI en la tabla de herramientas especializadas.',
         ],
@@ -2168,7 +2168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Hermes Agent: agente de IA auto-hospedado](/pt/power-local-llm/hermes-agent-review) — a análise da PromptQuorum de um agente autônomo auto-hospedado com memória persistente e loop de habilidades, para leitores que buscam uma alternativa à arquitetura histórica do BabyAGI.',
-          '[Agentes de IA locais em 2026: o que realmente funciona (e o que ainda falha)](/pt/power-local-llm/autonomous-local-agents-actually-work) — uma comparação testada de stacks de agentes locais, para leitores que precisam de uma configuração local funcional em vez de uma referência histórica como o BabyAGI.',
+          '[Agentes de IA locais em 2026: o que realmente funciona (e o que ainda falha)](/pt/power-local-llm/autonomous-local-agents-actually-work) — uma comparação, baseada na documentação, de stacks de agentes locais, para leitores que precisam de uma configuração local funcional em vez de uma referência histórica como o BabyAGI.',
           '[Langflow: construtor visual de agentes de IA agora da IBM](/pt/power-local-llm/langflow-visual-ai-orchestration-review) — um construtor visual de agentes/RAG para comparação.',
           '[Diretório de software LLM local](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a entrada do BabyAGI na tabela de ferramentas especializadas.',
         ],
@@ -2477,7 +2477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[مراجعة Hermes Agent: وكيل ذكاء اصطناعي ذاتي الاستضافة](/ar/power-local-llm/hermes-agent-review) — مراجعة PromptQuorum لوكيل مستقل ذاتي الاستضافة بذاكرة دائمة وحلقة مهارات، للقراء الذين يبحثون عن بديل لمعمارية BabyAGI التاريخية.',
-          '[وكلاء الذكاء الاصطناعي المحليون في 2026: ما يعمل فعلاً (وما يستمر في الفشل)](/ar/power-local-llm/autonomous-local-agents-actually-work) — مقارنة مُختبرة لحزم الوكلاء المحليين، للقراء الذين يحتاجون إعدادًا محليًا فعّالًا بدلًا من مرجع تاريخي مثل BabyAGI.',
+          '[وكلاء الذكاء الاصطناعي المحليون في 2026: ما يعمل فعلاً (وما يستمر في الفشل)](/ar/power-local-llm/autonomous-local-agents-actually-work) — مقارنة لحزم الوكلاء المحليين تستند إلى الوثائق الرسمية، للقراء الذين يحتاجون إعدادًا محليًا فعّالًا بدلًا من مرجع تاريخي مثل BabyAGI.',
           '[Langflow: أداة بصرية مفتوحة المصدر أصبحت ملكًا لـ IBM](/ar/power-local-llm/langflow-visual-ai-orchestration-review) — أداة بناء مرئية للوكلاء/RAG للمقارنة.',
           '[دليل برمجيات LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك إدخال BabyAGI في جدول الأدوات المتخصصة.',
         ],
@@ -2786,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[Hermes Agent 리뷰: 셀프 호스팅 AI 에이전트](/ko/power-local-llm/hermes-agent-review) — 지속적 메모리와 스킬 루프를 갖춘 셀프 호스팅 자율 에이전트에 대한 PromptQuorum의 리뷰로, BabyAGI의 역사적 아키텍처를 대체할 것을 찾는 독자를 위한 글.',
-          '[2026년 로컬 AI 에이전트: 실제로 작동하는 것(그리고 여전히 실패하는 것)](/ko/power-local-llm/autonomous-local-agents-actually-work) — BabyAGI 같은 역사적 참고자료가 아니라 실제로 작동하는 로컬 설정이 필요한 독자를 위한, 검증된 로컬 에이전트 스택 비교.',
+          '[2026년 로컬 AI 에이전트: 실제로 작동하는 것(그리고 여전히 실패하는 것)](/ko/power-local-llm/autonomous-local-agents-actually-work) — BabyAGI 같은 역사적 참고자료가 아니라 실제로 작동하는 로컬 설정이 필요한 독자를 위한, 공식 문서를 바탕으로 한 로컬 에이전트 스택 비교.',
           '[Langflow 리뷰: MIT 라이선스 오픈소스, 이제는 IBM 소유](/ko/power-local-llm/langflow-visual-ai-orchestration-review) — 비교를 위한 비주얼 에이전트/RAG 빌더.',
           '[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 전문 도구 표의 BabyAGI 항목을 포함해, 이 기사가 속한 로컬 AI 도구의 전체 카탈로그.',
         ],

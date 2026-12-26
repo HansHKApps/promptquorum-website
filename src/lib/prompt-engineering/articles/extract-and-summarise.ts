@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       metaDescription: 'Extractive vs abstractive AI summarisation: which to use for legal, financial and research documents, how often models hallucinate, and prompt templates.',
       ogTitle: 'Extractive or Abstractive Summarisation: Which Should You Use?',
-      ogDescription: 'Which AI model hallucinates least when summarising documents? We tested 25 documents across GPT-5.6, Claude Sonnet 5, and Gemini 3.1 Pro. Results, prompt templates, and chunking strategies inside.',
+      ogDescription: 'Which AI model hallucinates least when summarising documents? Published leaderboard rates, prompt templates, and chunking strategies inside.',
       twitterTitle: 'AI Summarisation: Extractive vs Abstractive (2026 Guide)',
       twitterDescription: 'Extractive vs abstractive summarisation: hallucination rates from Vectara\'s leaderboard, model comparison, prompt templates and chunking methods.',
       readTime: '8 min read',
@@ -222,9 +222,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Best Use Case': 'Systematic literature reviews',
             },
           ],
-          content: [
-            '**Tested in PromptQuorum — 25 document summarisation prompts dispatched across three models:** Claude Sonnet 5 produced the most analytically complete summaries (identifying implications and connections between documents) in 20 of 25 cases. GPT-5.6 produced the most concise, immediately usable summaries in 18 of 25 cases. Gemini 3.1 Pro was the only model that could process all 25 documents in full without context truncation, as several exceeded 80,000 tokens.',
-          ],
         },
         modelComparison: {
           id: 'model-comparison',
@@ -315,7 +312,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'note',
               label: 'Pro Tip',
-              text: 'A key instruction to add to any summarisation prompt is: "Do not add external knowledge. Summarise only from the document provided." In PromptQuorum\'s testing, this single constraint reduced hallucination from ~5% to under 1% across all three models.',
+              text: 'A key instruction to add to any summarisation prompt is: "Do not add external knowledge. Summarise only from the document provided."',
             },
           ],
         },
@@ -579,7 +576,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       metaDescription: 'Extraktiv oder abstraktiv zusammenfassen? Was bei Rechts-, Finanz- und Forschungstexten passt, wie oft KI halluziniert, plus Prompt-Vorlagen.',
       ogTitle: 'Extraktive oder abstraktive Zusammenfassung: Was passt?',
-      ogDescription: 'Erfahren Sie, welche KI-Modelle bei der Dokumentenzusammenfassung am wenigsten halluzinieren. Tested across 25 documents with prompt templates for faithful extraction.',
+      ogDescription: 'Erfahren Sie, welche KI-Modelle bei der Dokumentenzusammenfassung am wenigsten halluzinieren. Mit Prompt-Vorlagen für eine quellentreue Extraktion.',
       twitterDescription: 'Extraktiv vs. abstraktiv: Halluzinationsraten aus dem Vectara-Leaderboard, Modellvergleich, Prompt-Vorlagen und Chunking-Methoden.',
       readTime: '8 min Lesezeit',
       educationalLevel: 'Intermediate',
@@ -772,9 +769,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Qualität der Quellenangaben': 'Strukturierte akademische Extraktion',
               'Bester Anwendungsfall': 'Systematische Literaturreviews',
             },
-          ],
-          content: [
-            '**In PromptQuorum getestet — 25 Dokumentenzusammenfassungs-Prompts über drei Modelle verteilt:** Claude Sonnet 5 lieferte in 20 von 25 Fällen die analytisch vollständigsten Zusammenfassungen (erkannte Implikationen und Verbindungen zwischen Dokumenten). GPT-5.6 lieferte in 18 von 25 Fällen die prägnantesten, sofort verwendbaren Zusammenfassungen. Gemini 3.1 Pro war das einzige Modell, das alle 25 Dokumente vollständig ohne Kontext-Kürzung verarbeiten konnte, da mehrere 80.000 Token überschritten.',
           ],
         },
         modelComparison: {
@@ -1108,7 +1102,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       metaDescription: 'Resumen extractivo o abstractivo con IA: cuál usar en documentos legales, financieros y de investigación, cuánto alucinan los modelos y plantillas.',
       ogTitle: 'Resumen extractivo o abstractivo: ¿cuál deberías usar?',
-      ogDescription: '¿Qué modelo de IA alucina menos al resumir documentos? Probamos 25 documentos con GPT-5.6, Claude Sonnet 5 y Gemini 3.1 Pro. Resultados, plantillas de prompts y estrategias de chunking.',
+      ogDescription: '¿Qué modelo de IA alucina menos al resumir documentos? Tasas de un ranking público, plantillas de prompts y estrategias de chunking.',
       twitterTitle: 'Resumen con IA: extractivo vs abstractivo (guía 2026)',
       twitterDescription: 'Extractivo frente a abstractivo: tasas de alucinación del ranking de Vectara, comparación de modelos, plantillas de prompts y métodos de chunking.',
       readTime: '8 min de lectura',
@@ -1309,9 +1303,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Mejor caso de uso': 'Revisiones sistemáticas de literatura',
             },
           ],
-          content: [
-            '**Probado en PromptQuorum — 25 prompts de resumen de documentos despachados a tres modelos:** Claude Sonnet 5 produjo los resúmenes analíticamente más completos en 20 de 25 casos. GPT-5.6 produjo los resúmenes más concisos e inmediatamente utilizables en 18 de 25 casos. Gemini 3.1 Pro fue el único modelo capaz de procesar todos los 25 documentos completos sin truncamiento de contexto.',
-          ],
         },
         modelComparison: {
           id: 'model-comparison',
@@ -1402,7 +1393,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'note',
               label: 'Consejo pro',
-              text: 'Una instrucción clave para cualquier prompt de resumen es: "No añadas conocimiento externo. Resume solo desde el documento proporcionado." En las pruebas de PromptQuorum, esta única constraint redujo la alucinación del ~5 % a menos del 1 % en todos los modelos.',
+              text: 'Una instrucción clave para cualquier prompt de resumen es: "No añadas conocimiento externo. Resume solo desde el documento proporcionado."',
             },
           ],
         },
@@ -1666,7 +1657,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       metaDescription: 'التلخيص الاستخراجي أم التجريدي بالذكاء الاصطناعي؟ أيهما يناسب الوثائق القانونية والمالية والبحثية، ومعدلات الهلوسة، مع نماذج موجّهات.',
       ogTitle: 'تلخيص استخراجي أم تجريدي: أيهما تستخدم؟',
-      ogDescription: 'أي نماذج الذكاء الاصطناعي تُهلوس أقل عند تلخيص الوثائق؟ اختبرنا 25 وثيقة مع GPT-5.6 وClaude Sonnet 5 وGemini 3.1 Pro. النتائج ونماذج الموجّهات واستراتيجيات التقطيع.',
+      ogDescription: 'أي نماذج الذكاء الاصطناعي تُهلوس أقل عند تلخيص الوثائق؟ معدلات من تصنيف منشور، ونماذج الموجّهات واستراتيجيات التقطيع.',
       twitterTitle: 'تلخيص بالذكاء الاصطناعي: استخراجي مقابل تجريدي (دليل 2026)',
       twitterDescription: 'الاستخراجي مقابل التجريدي: معدلات الهلوسة من جدول Vectara، ومقارنة النماذج، ونماذج الموجّهات، وطرق التقطيع.',
       readTime: '٨ دقائق للقراءة',
@@ -1867,9 +1858,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'أفضل حالة استخدام': 'المراجعات المنهجية للأدبيات',
             },
           ],
-          content: [
-            '**اختُبر في PromptQuorum — 25 موجّه تلخيص وثائق أُرسلت لثلاثة نماذج:** أنتج Claude Sonnet 5 أكثر الملخصات تكاملًا تحليليًا في 20 من أصل 25 حالة. أنتج GPT-5.6 الملخصات الأكثر إيجازًا وقابلية للاستخدام الفوري في 18 من أصل 25 حالة. كان Gemini 3.1 Pro النموذج الوحيد القادر على معالجة جميع الـ25 وثيقة كاملةً دون اقتطاع السياق.',
-          ],
         },
         modelComparison: {
           id: 'model-comparison',
@@ -1960,7 +1948,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'note',
               label: 'نصيحة احترافية',
-              text: 'من التعليمات الأساسية التي ينبغي إضافتها لأي موجّه تلخيص: "لا تُضف معرفة خارجية. لخّص فقط من الوثيقة المُقدَّمة." في اختبارات PromptQuorum، قلّلت هذه القيد الواحد الهلوسة من ~5٪ إلى أقل من 1٪ عبر جميع النماذج.',
+              text: 'من التعليمات الأساسية التي ينبغي إضافتها لأي موجّه تلخيص: "لا تُضف معرفة خارجية. لخّص فقط من الوثيقة المُقدَّمة."',
             },
           ],
         },
@@ -2224,7 +2212,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       metaDescription: 'Resumo extrativo ou abstrativo com IA: qual usar em documentos jurídicos, financeiros e de pesquisa, quanto os modelos alucinam e modelos de prompt.',
       ogTitle: 'Resumo extrativo ou abstrativo: qual você deve usar?',
-      ogDescription: 'Qual modelo de IA alucina menos ao resumir documentos? Testamos 25 documentos com GPT-5.6, Claude Sonnet 5 e Gemini 3.1 Pro. Resultados, modelos de prompts e estratégias de chunking.',
+      ogDescription: 'Qual modelo de IA alucina menos ao resumir documentos? Taxas de um ranking público, modelos de prompts e estratégias de chunking.',
       twitterTitle: 'Resumo com IA: extrativo vs abstrativo (guia 2026)',
       twitterDescription: 'Extrativo x abstrativo: taxas de alucinação do ranking da Vectara, comparação de modelos, modelos de prompt e métodos de chunking.',
       readTime: '8 min de leitura',
@@ -2425,9 +2413,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Melhor caso de uso': 'Revisões sistemáticas de literatura',
             },
           ],
-          content: [
-            '**Testado no PromptQuorum — 25 prompts de resumo de documentos despachados para três modelos:** Claude Sonnet 5 produziu os resumos analiticamente mais completos em 20 de 25 casos. GPT-5.6 produziu os resumos mais concisos e imediatamente utilizáveis em 18 de 25 casos. Gemini 3.1 Pro foi o único modelo capaz de processar todos os 25 documentos completos sem truncamento de contexto.',
-          ],
         },
         modelComparison: {
           id: 'model-comparison',
@@ -2518,7 +2503,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'note',
               label: 'Dica profissional',
-              text: 'Uma instrução essencial para qualquer prompt de resumo é: "Não adicione conhecimento externo. Resuma apenas a partir do documento fornecido." Nos testes do PromptQuorum, essa única restrição reduziu a alucinação de ~5% para menos de 1% em todos os modelos.',
+              text: 'Uma instrução essencial para qualquer prompt de resumo é: "Não adicione conhecimento externo. Resuma apenas a partir do documento fornecido."',
             },
           ],
         },
@@ -2976,9 +2961,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Qualité des citations': 'Extraction académique structurée',
               'Meilleur cas d\'usage': 'Revues de littérature systématiques',
             },
-          ],
-          content: [
-            '**Testé chez PromptQuorum — 25 prompts de résumé de documents distribués sur trois modèles :** Claude Sonnet 5 a produit les résumés analytiquement les plus complets dans 20 des 25 cas (identifiant implications et connexions entre documents). GPT-5.6 a produit les résumés les plus concis et immédiatement utilisables dans 18 des 25 cas. Gemini 3.1 Pro était le seul modèle pouvant traiter les 25 documents complets sans troncature de contexte, car plusieurs dépassaient 80 000 jetons.',
           ],
         },
         modelComparison: {
@@ -3506,9 +3488,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
               '引用品質': '構造化された学術データ抽出',
               '最適なユースケース': 'システマティックレビュー',
             },
-          ],
-          content: [
-            '**PromptQuorumでテスト — 25ドキュメント要約プロンプト、3モデルにわたる分配:** Claude Sonnet 5は25件中20件の最も分析的に完全な要約（文書間の含意と接続を識別）を生成。GPT-5.6は25件中18件で最も簡潔で直ちに使用可能な要約を生成。Gemini 3.1 Proは、複数が80,000トークンを超えたため、コンテキスト切り詰めなしで全25ドキュメントを処理できた唯一のモデル。',
           ],
         },
         modelComparison: {
@@ -4043,9 +4022,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
               '最佳用途': '系统性文献综述',
             },
           ],
-          content: [
-            '**在PromptQuorum测试——25个文档总结提示词分配到三个模型：** Claude Sonnet 5在20个案例中产生了分析最完整的总结（识别文档之间的含义和联系）。GPT-5.6在18个案例中产生了最简洁、立即可用的总结。Gemini 3.1 Pro是唯一能够处理所有25份文档的模型，无需上下文截断，因为其中一些超过80,000 tokens。',
-          ],
         },
         modelComparison: {
           id: 'model-comparison',
@@ -4378,7 +4354,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       metaDescription: '추출적 요약과 추상적 요약의 차이, 법률·금융·연구 문서에 맞는 선택, 모델별 환각률, 긴 문서의 청킹 방법, 바로 쓰는 프롬프트 템플릿을 정리했습니다.',
       ogTitle: '추출적 요약과 추상적 요약, 무엇을 써야 할까요?',
-      ogDescription: 'AI 모델 중 문서 요약 시 환각이 가장 적은 것은 무엇입니까? GPT-5.6, Claude Sonnet 5, Gemini 3.1 Pro로 25개 문서를 테스트하였습니다.',
+      ogDescription: 'AI 모델 중 문서 요약 시 환각이 가장 적은 것은 무엇입니까? 공개 리더보드 수치, 프롬프트 템플릿, 청킹 전략을 정리했습니다.',
       twitterTitle: 'AI 문서 요약: 추출적 vs 추상적 (2026년 가이드)',
       twitterDescription: '추출적 요약과 추상적 텍스트 요약 비교: Vectara 환각률, 모델 비교, 프롬프트 템플릿, 청킹 방법.',
       readTime: '8분 분량',
@@ -4579,9 +4555,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
               '최적 사용 사례': '체계적 문헌 고찰',
             },
           ],
-          content: [
-            '**PromptQuorum에서 테스트 — 세 모델에 발송된 25개 문서 요약 프롬프트:** Claude Sonnet 5은 25건 중 20건에서 분석적으로 가장 완전한 요약을 생성하였습니다. GPT-5.6는 25건 중 18건에서 가장 간결하고 즉시 활용 가능한 요약을 생성하였습니다. Gemini 3.1 Pro는 컨텍스트 잘림 없이 25개 문서 전체를 처리할 수 있는 유일한 모델이었습니다.',
-          ],
         },
         modelComparison: {
           id: 'model-comparison',
@@ -4672,7 +4645,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'note',
               label: '프로 팁',
-              text: '요약 프롬프트에 꼭 넣을 핵심 지시: "외부 지식을 추가하지 마십시오. 제공된 문서에서만 요약하십시오." PromptQuorum 테스트에서 이 단일 제약은 모든 모델에서 환각을 ~5%에서 1% 미만으로 줄였습니다.',
+              text: '요약 프롬프트에 꼭 넣을 핵심 지시: "외부 지식을 추가하지 마십시오. 제공된 문서에서만 요약하십시오."',
             },
           ],
         },

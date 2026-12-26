@@ -513,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[MCP 2026-07-28: What Changed and What It Means for Local AI Users](/power-local-llm/mcp-spec-changes-local-ai)',
-          '[Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling) — head-to-head benchmarks for the models recommended above (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
+          '[Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling) — context, download size and documented tool support for the models recommended above (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Autonomous Local Agents Actually Work](/power-local-llm/autonomous-local-agents-actually-work) — a reality check on what a local MCP agent can and cannot reliably do over a long-running task.',
           '[Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — adjacent agent context for coding-shaped work; Cline is also an MCP client; Continue.dev is no longer maintained.',
           '[Best Local LLMs in 2026](/local-llms/best-local-llms) — model authority for the broader open-weights landscape.',
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Literatur',
         items: [
           '[MCP 2026-07-28: Was sich ändert und was das für lokale KI bedeutet](/de/power-local-llm/mcp-spec-changes-local-ai)',
-          '[Beste lokale Modelle für Tool Calling 2026](/de/power-local-llm/best-local-models-tool-calling) — Head-to-Head-Benchmarks für die oben empfohlenen Modelle (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
+          '[Beste lokale Modelle für Tool Calling 2026](/de/power-local-llm/best-local-models-tool-calling) — Kontext, Downloadgröße und dokumentierter Tool-Support der oben empfohlenen Modelle (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Autonome lokale Agenten funktionieren wirklich](/de/power-local-llm/autonomous-local-agents-actually-work) — ein Realitätscheck, was ein lokaler MCP-Agent über eine langlaufende Aufgabe zuverlässig kann und was nicht.',
           '[Continue.dev vs. Cline vs. Aider: Bester lokaler Coding-Agent 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) — angrenzender Agent-Kontext für codeförmige Arbeit; Cline ist ebenfalls ein MCP-Client; Continue.dev wird nicht mehr gepflegt.',
           '[Beste lokale LLMs in 2026](/de/local-llms/best-local-llms) — Modell-Autorität für die breitere Open-Weights-Landschaft.',
@@ -1608,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[MCP 2026-07-28 : ce qui change pour l’IA locale](/fr/power-local-llm/mcp-spec-changes-local-ai)',
-          "[Meilleurs modèles locaux pour tool calling 2026](/fr/power-local-llm/best-local-models-tool-calling) — benchmarks tête-à-tête pour les modèles recommandés ci-dessus (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).",
+          "[Meilleurs modèles locaux pour tool calling 2026](/fr/power-local-llm/best-local-models-tool-calling) — contexte, taille de téléchargement et prise en charge documentée des outils pour les modèles recommandés ci-dessus (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).",
           "[Les agents locaux autonomes fonctionnent vraiment](/fr/power-local-llm/autonomous-local-agents-actually-work) — un retour terrain sur ce qu'un agent MCP local peut et ne peut pas faire de manière fiable sur une tâche longue.",
           "[Continue.dev vs Cline vs Aider : meilleur agent de code local 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexte agent adjacent pour le travail orienté code ; Cline est aussi un client MCP ; Continue.dev n’est plus maintenu.",
           '[Meilleurs LLMs locaux en 2026](/fr/local-llms/best-local-llms) — autorité modèle pour le paysage open-weights plus large.',
@@ -2160,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連資料',
         items: [
           '[MCP 2026-07-28：変更点とローカルAIユーザーへの影響](/ja/power-local-llm/mcp-spec-changes-local-ai)',
-          '[2026 年のローカル tool calling 最強モデル](/ja/power-local-llm/best-local-models-tool-calling) — 上記推奨モデル（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）の頭ごなしベンチマーク。',
+          '[2026 年のローカル tool calling 最強モデル](/ja/power-local-llm/best-local-models-tool-calling) — 上記推奨モデル（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）のコンテキスト長、ダウンロードサイズ、公式に記載されたツール対応。',
           '[自律ローカルエージェントは実際に動く](/ja/power-local-llm/autonomous-local-agents-actually-work) — 長時間タスクでローカル MCP エージェントが何を確実にこなし何ができないかの現実チェック。',
           '[Continue.dev vs Cline vs Aider：2026 年最強のローカルコーディングエージェント](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) — コード形態作業のための隣接エージェント文脈；Cline も MCP クライアントです。Continue.dev はメンテナンスが終了しています。',
           '[2026 年の最強ローカル LLM](/ja/local-llms/best-local-llms) — より広い open-weights ランドスケープのモデル権威。',
@@ -2707,7 +2707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '延伸阅读',
         items: [
           '[MCP 2026-07-28：有哪些变化，对本地 AI 用户意味着什么](/zh/power-local-llm/mcp-spec-changes-local-ai)',
-          '[2026 年最佳本地 tool calling 模型](/zh/power-local-llm/best-local-models-tool-calling) —— 上面推荐模型（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）的逐项对比基准。',
+          '[2026 年最佳本地 tool calling 模型](/zh/power-local-llm/best-local-models-tool-calling) —— 上面推荐模型（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）的上下文长度、下载大小和官方说明的工具支持。',
           '[自治本地智能体确实可用](/zh/power-local-llm/autonomous-local-agents-actually-work) —— 本地 MCP 智能体在长任务上能可靠完成什么、不能做什么的现实检查。',
           '[Continue.dev vs Cline vs Aider：2026 年最佳本地编码智能体](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) —— 代码形态工作的相邻智能体语境；Cline 也是 MCP 客户端；Continue.dev 已停止维护。',
           '[2026 年最佳本地 LLM](/zh/local-llms/best-local-llms) —— 更广 open-weights 生态的模型权威。',
@@ -3227,7 +3227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[MCP 2026-07-28: qué cambió y qué significa para la IA local](/es/power-local-llm/mcp-spec-changes-local-ai)',
-          '[Mejores modelos locales para tool calling en 2026](/es/power-local-llm/best-local-models-tool-calling) — benchmarks comparativos para los modelos recomendados arriba (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
+          '[Mejores modelos locales para tool calling en 2026](/es/power-local-llm/best-local-models-tool-calling) — contexto, tamaño de descarga y soporte de herramientas documentado de los modelos recomendados arriba (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Los agentes locales autónomos realmente funcionan](/es/power-local-llm/autonomous-local-agents-actually-work) — una verificación de la realidad sobre lo que un agente MCP local puede y no puede hacer de forma fiable en una tarea de larga duración.',
           '[Continue.dev vs Cline vs Aider: el mejor agente de código local en 2026](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexto de agente adyacente para trabajo orientado al código; Cline también es un cliente MCP; Continue.dev ya no se mantiene.',
           '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — referencia de modelos para el panorama más amplio de pesos abiertos.',
@@ -3760,7 +3760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[MCP 2026-07-28: o que mudou e o que isso significa para IA local](/pt/power-local-llm/mcp-spec-changes-local-ai)',
-          '[Melhores modelos locais para tool calling em 2026](/pt/power-local-llm/best-local-models-tool-calling) — benchmarks comparativos para os modelos recomendados acima (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
+          '[Melhores modelos locais para tool calling em 2026](/pt/power-local-llm/best-local-models-tool-calling) — contexto, tamanho do download e suporte documentado a ferramentas dos modelos recomendados acima (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Os agentes locais autônomos realmente funcionam](/pt/power-local-llm/autonomous-local-agents-actually-work) — uma verificação da realidade sobre o que um agente MCP local pode e não pode fazer de forma confiável em uma tarefa de longa duração.',
           '[Continue.dev vs Cline vs Aider: o melhor agente de código local em 2026](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexto de agente adjacente para trabalho orientado a código; Cline também é um cliente MCP; o Continue.dev não é mais mantido.',
           '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — referência de modelos para o panorama mais amplo de pesos abertos.',
@@ -4289,7 +4289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءة ذات صلة',
         items: [
           '[MCP 2026-07-28: ما الذي تغيّر وماذا يعني لمستخدمي الذكاء الاصطناعي المحلي](/ar/power-local-llm/mcp-spec-changes-local-ai)',
-          '[أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling) — معايير مقارنة مباشرة للنماذج الموصى بها أعلاه (Gemma 4 وGLM-4.7 وQwen3 وLlama 3.3).',
+          '[أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling) — طول السياق وحجم التنزيل ودعم الأدوات الموثّق للنماذج الموصى بها أعلاه (Gemma 4 وGLM-4.7 وQwen3 وLlama 3.3).',
           '[وكلاء الذكاء الاصطناعي المحلي الذاتيون يعملون فعلاً](/ar/power-local-llm/autonomous-local-agents-actually-work) — تحقق من الواقع حول ما يستطيع وكيل MCP المحلي وما لا يستطيع فعله بشكل موثوق في مهمة طويلة الأمد.',
           '[Continue.dev مقابل Cline مقابل Aider: أفضل وكيل برمجة محلي في 2026](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — سياق وكيل مجاور للعمل المرتكز على الكود؛ Cline عميل MCP أيضاً؛ أما Continue.dev فلم يعد يُصان.',
           '[أفضل نماذج لغوية محلية في 2026](/ar/local-llms/best-local-llms) — مرجع النماذج لمشهد الأوزان المفتوحة الأشمل.',
@@ -4820,7 +4820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽기',
         items: [
           '[MCP 2026-07-28: 변경 사항과 로컬 AI 사용자에게 미치는 영향](/ko/power-local-llm/mcp-spec-changes-local-ai)',
-          '[2026년 tool calling을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling) — 위에서 권장한 모델(Gemma 4, GLM-4.7, Qwen3, Llama 3.3)에 대한 비교 벤치마크.',
+          '[2026년 tool calling을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling) — 위에서 권장한 모델(Gemma 4, GLM-4.7, Qwen3, Llama 3.3)의 컨텍스트 길이, 다운로드 크기, 문서화된 도구 지원.',
           '[로컬 자율 에이전트가 실제로 작동합니다](/ko/power-local-llm/autonomous-local-agents-actually-work) — 장시간 작업에서 로컬 MCP 에이전트가 안정적으로 할 수 있는 것과 없는 것에 대한 현실 점검.',
           '[Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코드 에이전트](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 코드 중심 작업을 위한 인접 에이전트 맥락. Cline도 MCP 클라이언트입니다. Continue.dev는 더 이상 유지 관리되지 않습니다.',
           '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 더 넓은 오픈 웨이트 환경을 위한 모델 참조.',

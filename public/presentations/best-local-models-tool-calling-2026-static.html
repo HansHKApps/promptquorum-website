@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Best Local Models for Tool Calling in 2026: Benchmarks &amp; Comparison | PromptQuorum</title>
-  <meta name="description" content="Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B benchmarked on real MCP workflows. VRAM, reliability rates, and failure modes." />
-  <meta property="og:title" content="Best Local Tool-Calling Models 2026: Real MCP Benchmarks — PromptQuorum" />
-  <meta property="og:description" content="5 models, 4 MCP servers, 3,000 graded calls. Which local model tool-calls reliably — and which ones stall your agent loop." />
+  <title>Best Local Models for Tool Calling in 2026: Comparison | PromptQuorum</title>
+  <meta name="description" content="Gemma 4 26B, GLM-4.7-Flash, Qwen3 32B, Qwen3-Coder 30B and Llama 3.3 70B compared: download size, context window and published tests." />
+  <meta property="og:title" content="Best Local Models for Tool Calling in 2026: Comparison — PromptQuorum" />
+  <meta property="og:description" content="Five local models with documented tool calling, compared by size, context window and published third-party tests." />
   <meta property="og:type" content="website" />
   <link rel="canonical" href="https://www.promptquorum.com/power-local-llm/best-local-models-tool-calling-2026" />
   <style>
@@ -125,850 +125,873 @@
     var BASE_URL = 'https://www.promptquorum.com/power-local-llm/' + SLUG;
 
     const CONTENT = {
-      en: {
-        title: 'Best Local Models for Tool Calling in 2026: Benchmarks & Comparison',
-        slides: [
+      "en": {
+        "title": "Best Local Models for Tool Calling in 2026: Comparison",
+        "slides": [
           {
-            type: 'title',
-            h1: 'Best Local Models for Tool Calling in 2026',
-            subtitle: 'Tool-call reliability is the single biggest determinant of whether a local agent finishes a task or stalls. Here are the five models that pass — and why the others fail.',
-            link: BASE_URL
+            "type": "title",
+            "h1": "Best Local Models for Tool Calling in 2026: Comparison",
+            "subtitle": "<strong>Start with Gemma 4 26B on a 24 GB GPU: it documents native function calling and is a 16–19 GB download in Ollama. Qwen3-Coder 30B is our pick for code, GLM-4.7-Flash for long context, Qwen3 32B as an alternative, and Llama 3.3 70B only with 48 GB+ VRAM. These are editorial picks based on documented features.</strong>",
+            "link": BASE_URL
           },
           {
-            type: 'list',
-            h2: 'Key Takeaways',
-            items: [
-              '<strong>Five reliable tool-callers in 2026:</strong> Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B. All five emit well-formed function-calling JSON and survive strict MCP schema validation.',
-              '<strong>Llama 3.3 70B has the highest ceiling</strong> (~97% well-formed call rate) but needs 48 GB+ VRAM. Most teams pick one of the 27B–32B models.',
-              '<strong>Gemma 4 27B is the default 24 GB-rig pick.</strong> Best-in-class tool-call training for the size, reliable across filesystem, database, browser, and GitHub MCP servers.',
-              '<strong>GLM-4.7 32B wins long-context tasks.</strong> 128K context out of the box — the pick for compliance reporting and hour-long transcripts.'
+            "type": "list",
+            "h2": "Key Takeaways",
+            "items": [
+              "<strong>Five models with documented tool calling:</strong> Gemma 4 26B, GLM-4.7-Flash, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B.",
+              "<strong>Gemma 4 26B is our default for 24 GB rigs:</strong> native function calling, Apache 2.0, 16–19 GB in Ollama.",
+              "<strong>GLM-4.7-Flash is our long-context pick:</strong> 30B-class MoE, MIT license, 198K context in Ollama.",
+              "<strong>Qwen3-Coder 30B is our code pick:</strong> its model card describes agentic coding with platforms such as Cline.",
+              "<strong>Llama 3.3 70B needs large hardware:</strong> 43 GB at Q4_K_M in Ollama.",
+              "<strong>Test before you rely on one:</strong> run your own tools on the model and its documented template."
             ]
           },
           {
-            type: 'list',
-            h2: 'Key Takeaways (cont.)',
-            items: [
-              '<strong>Qwen3-Coder 30B is the best code-shaped tool-caller.</strong> ~96% on code MCP tools (replace_in_file, read_file); weaker on non-code servers.',
-              '<strong>Models below 7B emit malformed calls.</strong> General-purpose models without explicit tool-call training do the same regardless of size. The failure is the model, not the harness.',
-              '<strong>Q4_K_M is the production floor.</strong> Q3 and below degrade tool-call reliability before they degrade chat quality — do not drop below Q4 for agent work.',
-              '<strong>Reliability compounds across an agent loop.</strong> A 95% per-call rate over 8 steps succeeds ~66% of the time. Keep plan horizons short and use approval gates.'
+            "type": "list",
+            "h2": "How These Picks Were Made",
+            "intro": "<strong>These are editorial picks based on published documentation. PromptQuorum did not test or benchmark these models.</strong> The pages listed under Sources were the basis.",
+            "items": [
+              "<strong>Tool support:</strong> a model card statement or a <code>tools</code> tag in the Ollama library.",
+              "<strong>Size and context:</strong> download size and context window as listed in the Ollama library on 26 December 2026.",
+              "<strong>License and focus:</strong> as described by the maker, for example coding or long context.",
+              "<strong>Performance figures:</strong> only from third-party tests, named with their author and setup."
             ]
           },
           {
-            type: 'list',
-            h2: 'What Tool Calling Means for Local Models',
-            intro: 'Tool calling is the LLM emitting structured JSON that names a tool and supplies arguments matching its schema — the skill that turns a chat model into an agent.',
-            items: [
-              '<strong>The skill the model needs:</strong> read a tool schema, decide whether the request maps to a tool call, emit a structured response the harness can parse without heuristics.',
-              '<strong>The wire format varies; the skill does not.</strong> A model that tool-calls reliably on OpenAI JSON tools usually tool-calls reliably on Cline\'s XML and MCP JSON-RPC too.',
-              '<strong>Tool-call training is the cheapest highest-impact post-training pass.</strong> The Gemma 3→4, Qwen2.5→Qwen3, and Llama 3→3.3 step-changes all reflect explicit tool-call fine-tuning.',
-              '<strong>Compounding matters:</strong> eight steps at 95% per-call reliability = ~66% end-to-end success. Scoped harnesses with approval gates outperform autonomous agents on real tasks precisely because human approval recovers per-call failures.'
-            ]
-          },
-          {
-            type: 'table',
-            h2: 'Head-to-Head: Five Tool-Calling Models',
-            columns: ['Model', 'VRAM (Q4_K_M)', 'Well-formed rate', 'Best for', 'Failure mode'],
-            rows: [
-              { 'Model': 'Gemma 4 27B', 'VRAM (Q4_K_M)': '~16 GB', 'Well-formed rate': '~95%', 'Best for': 'General-purpose 24 GB rigs', 'Failure mode': 'Conservative on chained calls' },
-              { 'Model': 'GLM-4.7 32B', 'VRAM (Q4_K_M)': '~20 GB', 'Well-formed rate': '~94%', 'Best for': 'Long-context (128K native)', 'Failure mode': 'Argument truncation on long input' },
-              { 'Model': 'Qwen3 32B', 'VRAM (Q4_K_M)': '~20 GB', 'Well-formed rate': '~93%', 'Best for': 'Well-rounded general + code', 'Failure mode': 'Rare XML malform in Cline' },
-              { 'Model': 'Qwen3-Coder 30B', 'VRAM (Q4_K_M)': '~18 GB', 'Well-formed rate': '~96% code / ~91% other', 'Best for': 'Coding agents (Cline)', 'Failure mode': 'Weaker on non-code servers' },
-              { 'Model': 'Llama 3.3 70B', 'VRAM (Q4_K_M)': '~42 GB', 'Well-formed rate': '~97%', 'Best for': 'Highest ceiling when hardware fits', 'Failure mode': 'Slow — long loops are painful' }
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Gemma 4 27B — The Default Pick',
-            intro: 'Best-in-class tool-call training for the size. Most teams should install this first.',
-            items: [
-              '<strong>Strengths:</strong> strict schema adherence (low malformed-call rate), good tool-selection reasoning, fits 16 GB unified memory or 24 GB VRAM at Q4_K_M.',
-              '<strong>Failure mode:</strong> conservative on chained calls — sometimes asks a clarifying question where Llama 3.3 would chain the next tool. A feature when supervision is the goal.',
-              '<strong>Quantisation:</strong> Q4_K_M. Q5_K_M does not measurably improve tool-call reliability — the extra VRAM is better spent on a longer context budget.',
-              '<strong>Best harness pairing:</strong> Cline + Gemma 4 is a clean match because conservatism aligns with Cline\'s per-step approval UX.',
-              '<strong>Where to use it:</strong> document intake, email triage, filesystem and database MCP work. The default when you have no specific reason to pick another.'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B',
-            items: [
-              '<strong>GLM-4.7 32B — Long-Context Pick.</strong> 128K context natively (no rope-scaling artefacts). Pick for compliance reports, hour-long transcripts, full-codebase reads. Failure mode: occasional argument truncation on very long inputs.',
-              '<strong>Qwen3 32B — Well-Rounded Fallback.</strong> Consistent across all four MCP servers, good general reasoning, fast enough for long loops on 24 GB. Failure mode: rare XML malformation in Cline\'s strict format. The "one model for the team" pick.',
-              '<strong>Qwen3-Coder 30B — Code-Shaped Pick.</strong> Highest rate on code tools (~96%) — replace_in_file, read_file, code-aware browser, GitHub PRs. Drops to ~91% on sqlite and puppeteer. Pair with Gemma 4 if your agent also touches non-code servers.',
-              '<strong>All three</strong> fit comfortably on 24 GB VRAM at Q4_K_M and handle parallel tool calls reliably.'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Llama 3.3 70B — The Highest Ceiling',
-            intro: 'Most reliable tool-caller in the open-weights ecosystem in 2026. Use only when the hardware fits.',
-            items: [
-              '<strong>Strengths:</strong> ~97% well-formed call rate across all four MCP servers, strongest chained-call reliability, robust to messy input.',
-              '<strong>Failure mode:</strong> speed. ~10–15 tokens/s on a single L40S 48 GB at Q4_K_M. Long agent loops feel slow even when every call is reliable.',
-              '<strong>Hardware:</strong> ~42 GB VRAM at Q4_K_M. Fits a single L40S 48 GB or 2× RTX 3090 with split inference. Runs on Apple M-series with 64 GB+ unified memory.',
-              '<strong>Quantisation:</strong> Q4_K_M is the floor; Q5_K_M is preferred if VRAM permits (~52 GB). Quantises more gracefully than the smaller models.',
-              '<strong>Where to use it:</strong> compliance reporting, legal review, exception handling — workloads where reliability matters more than speed.'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Models That Do Not Work for Tool Calling',
-            intro: 'Three categories fail the same way regardless of harness. Switch model, not harness.',
-            items: [
-              '<strong>Sub-7B models</strong> (Llama 3.2 1B/3B, Phi-3 Mini, Gemma 2 2B): emit malformed calls past trivial single-step tasks. Fine for triage classification ("is this email customer support or spam"); not for multi-step plans.',
-              '<strong>General-purpose models without tool-call training:</strong> most 7B–13B chat models without explicit tool-call fine-tunes paraphrase tool calls into prose, mismatch schemas, or invent tools that do not exist.',
-              '<strong>Heavily quantised versions of the reliable models:</strong> Q3 and IQ-quants degrade tool-call reliability before chat quality. A Q3 Gemma 4 27B is a worse tool-caller than a Q4 Qwen3 32B even at comparable chat quality.',
-              '<strong>Symptoms when you try anyway:</strong> malformed XML in Cline, paraphrased SEARCH/REPLACE in Aider, fenced code that does not match the open file, stalled loops where the model calls the same tool twice. These are model failures surfaced differently per harness.'
-            ]
-          },
-          {
-            type: 'table',
-            h2: 'Tool-Call Format Comparison',
-            columns: ['Format', 'Where you see it', 'Strictness', 'Forgiveness'],
-            rows: [
-              { 'Format': 'OpenAI tools (JSON)', 'Where you see it': 'OpenAI API', 'Strictness': 'Schema-validated', 'Forgiveness': 'Error surfaced, model retries' },
-              { 'Format': 'Cline XML blocks', 'Where you see it': 'Cline VS Code extension', 'Strictness': 'Very strict', 'Forgiveness': 'Loop stalls; small models fail here first' },
-              { 'Format': 'MCP JSON-RPC 2.0', 'Where you see it': 'Goose, Cline, LM Studio', 'Strictness': 'Schema-validated', 'Forgiveness': 'Error surfaced, model retries; ecosystem standard' },
-              { 'Format': 'Aider SEARCH/REPLACE', 'Where you see it': 'Aider CLI', 'Strictness': 'Pattern-matched verbatim', 'Forgiveness': 'Reject and retry; small models paraphrase and fail' }
-            ]
-          },
-          {
-            type: 'comparison',
-            h2: 'Pick by VRAM Budget',
-            line1: '24 GB → Gemma 4 27B (general) · GLM-4.7 32B (long context) · Qwen3-Coder 30B (code)',
-            line2: '48 GB+ → Llama 3.3 70B (highest ceiling, slowest)',
-            tip: 'Q4_K_M is the production floor for all five. Drop to Q3 and tool-call reliability degrades before chat quality does. If VRAM is tight, choose a smaller model at Q4 over a larger model at Q3.'
-          },
-          {
-            type: 'numbered',
-            h2: 'Common Mistakes Picking a Tool-Calling Model',
-            items: [
-              '<strong>Blaming the harness for tool-call failures.</strong> Malformed XML, paraphrased SEARCH blocks, fenced code mismatches — all surface differently across harnesses, but the cause is usually the model. Switch model first.',
-              '<strong>Under-quantising to fit a smaller GPU.</strong> Q3 of a reliable 27B model is usually worse than Q4_K_M of the next size down. Pick the model and quantisation as a pair.',
-              '<strong>Using a small general-purpose model for "simple" tool calls.</strong> Simple in the prompt is not simple for a 7B without tool-call training — malformed-call rate is high enough that single-step tasks stall 5–10% of runs.',
-              '<strong>Ignoring chained-call compounding.</strong> A 95% per-call rate over 8 steps = ~66% end-to-end success. Keep agent plan horizons short; use approval gates.',
-              '<strong>Chasing leaderboard numbers instead of MCP reliability.</strong> BFCL and ToolBench are useful signal but do not translate one-to-one to MCP-server workloads. Your real workload is the right benchmark.'
-            ]
-          },
-          {
-            type: 'faq',
-            h2: 'FAQ',
-            faqs: [
+            "type": "table",
+            "h2": "Head-to-Head: Five Tool-Calling Models in 2026",
+            "columns": [
+              "Model",
+              "Download (Ollama)",
+              "Context (Ollama)",
+              "Our pick for"
+            ],
+            "rows": [
               {
-                q: 'Which local model has the highest tool-call success rate in 2026?',
-                a: 'Llama 3.3 70B (~97% well-formed call rate). Needs 48 GB+ VRAM. For 24 GB rigs: Gemma 4 27B (general), GLM-4.7 32B (long context), Qwen3-Coder 30B (code).'
+                "Model": "Gemma 4 26B",
+                "Download (Ollama)": "16–19 GB",
+                "Context (Ollama)": "256K",
+                "Our pick for": "General agents, 24 GB"
               },
               {
-                q: 'Does Gemma 4 27B work without special prompting tricks?',
-                a: 'Yes. Emits clean function-calling JSON and Cline XML directly from standard chat format — no JSON-mode wrapper or special system prompt incantation needed.'
+                "Model": "GLM-4.7-Flash",
+                "Download (Ollama)": "19 GB",
+                "Context (Ollama)": "198K",
+                "Our pick for": "Long inputs"
               },
               {
-                q: 'Do quantised versions perform worse on tool calling?',
-                a: 'Yes, and the degradation hits tool-call reliability before chat quality. Q4_K_M is the production floor. A Q3 Gemma 4 is a noticeably worse tool-caller even when chat benchmarks look comparable.'
+                "Model": "Qwen3 32B",
+                "Download (Ollama)": "20 GB",
+                "Context (Ollama)": "40K",
+                "Our pick for": "Alternative all-rounder"
+              },
+              {
+                "Model": "Qwen3-Coder 30B",
+                "Download (Ollama)": "19 GB",
+                "Context (Ollama)": "256K",
+                "Our pick for": "Coding agents"
+              },
+              {
+                "Model": "Llama 3.3 70B",
+                "Download (Ollama)": "43 GB",
+                "Context (Ollama)": "128K",
+                "Our pick for": "Large hardware, 48 GB+"
               }
             ]
           },
           {
-            type: 'faq',
-            h2: 'FAQ (cont.)',
-            faqs: [
+            "type": "list",
+            "h2": "Gemma 4 26B: The Default Pick for 24 GB Rigs",
+            "intro": "<strong>Gemma 4 26B is the model we suggest installing first.</strong> Google's model card describes native function-calling support, and the Ollama library lists it with a <code>tools</code> tag.",
+            "items": [
+              "<strong>Documented:</strong> 26B A4B (mixture of experts), 256K context, Apache 2.0.",
+              "<strong>Size:</strong> 16–19 GB download in Ollama, so a 24 GB GPU leaves limited room for context.",
+              "<strong>Where to use it:</strong> general agent work, document processing, email triage, filesystem and database tools.",
+              "<strong>Smaller machine:</strong> Gemma 4 12B is about 8 GB in Ollama."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "GLM-4.7-Flash: The Long-Context Pick",
+            "intro": "<strong>GLM-4.7-Flash is our pick when the input is long.</strong> It is a 30B-class mixture-of-experts model; the Ollama library lists a 198K context window and a <code>tools</code> tag.",
+            "items": [
+              "<strong>Documented:</strong> MIT license; the model card gives a <code>glm47</code> tool-call parser for vLLM.",
+              "<strong>Size:</strong> 19 GB at Q4_K_M in Ollama; long contexts need much more memory.",
+              "<strong>Third-party result:</strong> the jdhodges test (19 March 2026) reports 95% on 40 cases.",
+              "<strong>Where to use it:</strong> long documents and agent tasks over a large codebase."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3 32B: The General Alternative",
+            "intro": "<strong>Qwen3 32B is an alternative for mixed general and light code work.</strong> Its model card states that Qwen3 excels at tool calling.",
+            "items": [
+              "<strong>Documented:</strong> Apache 2.0; 32K context natively, up to 131K with YaRN according to the model card.",
+              "<strong>Size:</strong> 20 GB in Ollama.",
+              "<strong>Tooling:</strong> the model card recommends Qwen-Agent, which handles the tool-calling templates and parsers.",
+              "<strong>Where to use it:</strong> one model for mixed workloads."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3-Coder 30B: The Code Pick",
+            "intro": "<strong>Qwen3-Coder 30B is our pick for code-shaped agent work.</strong> Its model card describes agentic coding, support for platforms such as Cline, and a special function-call format.",
+            "items": [
+              "<strong>Documented:</strong> Apache 2.0, 256K context natively.",
+              "<strong>Size:</strong> 19 GB at Q4_K_M in Ollama.",
+              "<strong>Memory:</strong> the model card suggests a shorter context if you run out of memory.",
+              "<strong>Where to use it:</strong> coding agents, repository refactors, debugging."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Llama 3.3 70B: The Large Option",
+            "intro": "<strong>Llama 3.3 70B is the choice to try only when the hardware fits.</strong> The Ollama library lists it with a <code>tools</code> tag.",
+            "items": [
+              "<strong>Size:</strong> 43 GB at Q4_K_M in Ollama, 128K context.",
+              "<strong>Hardware:</strong> plan for 48 GB+ VRAM or a machine with 64 GB+ unified memory.",
+              "<strong>Third-party result:</strong> Docker (30 June 2025) scored it 0.607 F1 on tool selection, below Qwen3 14B at 0.971 in the same test.",
+              "<strong>Where to use it:</strong> large-hardware setups where you have checked it on your own tasks."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Models That Do Not Work for Tool Calling",
+            "intro": "<strong>Three situations often cause failed tool calls.</strong> Check them before you blame the harness.",
+            "items": [
+              "<strong>Very small models.</strong> Results vary widely between published tests, so check a sub-7B model on your own tools before using it for multi-step plans.",
+              "<strong>Models without documented tool support.</strong> Without a <code>tools</code> tag or a model card statement, expect tool calls written as plain text.",
+              "<strong>Heavy quantization.</strong> Our advice is to start at Q4_K_M. Docker reported no significant difference between quantized and non-quantized variants for the models where it tried both.",
+              "<strong>Wrong chat template or parser:</strong> calls arrive as plain text or are not parsed. See the runtime layer below."
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "Common Mistakes Picking a Tool-Calling Model",
+            "items": [
+              "<strong>Mistake 1: blaming the harness for tool-call failures.</strong> Symptoms (malformed XML, paraphrased SEARCH blocks, fenced code that does not match) show in different surface forms across harnesses; the cause is usually a model that lacks tool-call training. Switch model first; switch harness only if you confirmed the model tool-calls cleanly elsewhere.",
+              "<strong>Mistake 2: under-quantizing to fit a smaller GPU.</strong> Pick model and quantization as a pair, and compare a low-bit large model with a Q4_K_M smaller one on your own tasks.",
+              "<strong>Mistake 3: assuming a \"simple\" tool call is safe on any small model.</strong> Check even single-step tasks on the exact model and template you will run.",
+              "<strong>Mistake 4: ignoring the chained-call compounding.</strong> A 95% per-call rate compounds across agent loop steps. An eight-step task at 95% per-step lands ~66% of the time. Plan for compounding — keep plan horizons short, use approval gates, and prefer the smallest reliable model that handles your longest realistic horizon.",
+              "<strong>Mistake 5: chasing leaderboard numbers instead of MCP reliability.</strong> Public benchmarks (BFCL, ToolBench) are useful signal but do not translate one-to-one to MCP-server workloads. The right benchmark is your real workload."
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "FAQ",
+            "faqs": [
               {
-                q: 'Which model handles parallel function calls best?',
-                a: 'Llama 3.3 70B leads. Gemma 4 27B and Qwen3 32B are close behind. Qwen3-Coder 30B is weaker on parallel calls — code fine-tuning biases toward sequential edits. Parallel calls are rarer in practice than chained calls.'
+                "q": "Which local model has the highest tool-call success rate in 2026?",
+                "a": "We publish no success rates of our own. In published tests, jdhodges (19 March 2026) reports Qwen3.5 4B at 97.5% and GLM-4.7-Flash at 95% on 40 cases, and Docker (30 June 2025) reports Qwen3 14B at 0.971 F1. The two tests use different metrics, so test your shortlist on your own tools."
               },
               {
-                q: 'Can I fine-tune a smaller model for better tool calling?',
-                a: 'Possible but rarely worth it. The five reliable models have tool-call training from their original labs. A community LoRA on a smaller base usually does not match. Use one of the reliable models.'
-              },
-              {
-                q: 'Does tool calling work on CPU-only setups?',
-                a: 'Technically yes, practically painful. A 27B model on 32 GB CPU sustains ~1–3 tokens/s. Use CPU-only for evaluation; GPU or Apple Silicon is the practical floor for production agents.'
+                "q": "What is the best small local model for tool calling?",
+                "a": "Our editorial pick is Gemma 4 26B (16–19 GB in Ollama) for a 24 GB GPU, and Qwen3-Coder 30B (19 GB) for code-shaped tools. On a 16 GB machine, try a smaller model such as Gemma 4 12B (about 8 GB in Ollama). Llama 3.2 3B (2 GB) can handle simple classification; check it before using it for tool calls."
               }
             ]
           },
           {
-            type: 'cta',
-            h2: 'Start With Gemma 4 27B',
-            body: 'Pull the model, wire it to a filesystem MCP server, and run a real task. If the agent loop stalls, check the model first — not the harness. PromptQuorum helps you route prompts across models, including local Ollama endpoints, so you can compare reliability across your own workloads.',
-            cta: 'Try PromptQuorum Free',
-            href: 'https://www.promptquorum.com'
+            "type": "cta",
+            "h2": "Start With Gemma 4 26B",
+            "body": "Pull the model, connect it to a filesystem MCP server and run a real task from your own workload. If the agent loop stalls, check model, template and parser.",
+            "cta": "Try PromptQuorum Free",
+            "href": "https://www.promptquorum.com"
           }
         ]
       },
-      de: {
-        title: 'Beste lokale Modelle für Tool Calling in 2026: Benchmarks und Vergleich',
-        slides: [
+      "de": {
+        "title": "Beste lokale Modelle für Tool Calling 2026: Vergleich",
+        "slides": [
           {
-            type: 'title',
-            h1: 'Beste lokale Modelle für Tool Calling in 2026',
-            subtitle: 'Tool-Call-Zuverlässigkeit ist der wichtigste Faktor, ob ein lokaler Agent eine Aufgabe abschließt oder stecken bleibt. Fünf Modelle bestehen — und hier ist der Grund, warum andere scheitern.',
-            link: BASE_URL + '?lang=de'
+            "type": "title",
+            "h1": "Beste lokale Modelle für Tool Calling 2026: Vergleich",
+            "subtitle": "<strong>Starten Sie auf einer 24-GB-GPU mit Gemma 4 26B: natives Function Calling ist dokumentiert, der Download in Ollama ist 16–19 GB groß. Qwen3-Coder 30B ist unsere Wahl für Code, GLM-4.7-Flash für langen Kontext, Qwen3 32B eine Alternative und Llama 3.3 70B nur mit 48 GB+ VRAM. Das ist eine redaktionelle Auswahl nach dokumentierten Eigenschaften.</strong>",
+            "link": BASE_URL
           },
           {
-            type: 'list',
-            h2: 'Zusammenfassung',
-            items: [
-              '<strong>Fünf zuverlässige Tool-Caller in 2026:</strong> Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B. Alle fünf erzeugen wohlgeformtes Function-Calling-JSON.',
-              '<strong>Llama 3.3 70B hat die höchste Zuverlässigkeit</strong> (~97% wohlgeformte Aufrufe), benötigt aber 48 GB+ VRAM. Die meisten Teams wählen eines der 27B–32B-Modelle.',
-              '<strong>Gemma 4 27B ist die Standard-Wahl für 24-GB-Rigs.</strong> Beste Tool-Call-Schulung in dieser Größenklasse, zuverlässig auf Filesystem-, Datenbank-, Browser- und GitHub-MCP-Servern.',
-              '<strong>GLM-4.7 32B gewinnt bei Long-Context-Aufgaben.</strong> 128K Kontext out of the box — die Wahl für Compliance-Reports und stundenlange Transkripte.'
+            "type": "list",
+            "h2": "Zusammenfassung",
+            "items": [
+              "<strong>Fünf Modelle mit dokumentiertem Tool Calling:</strong> Gemma 4 26B, GLM-4.7-Flash, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B.",
+              "<strong>Gemma 4 26B ist unser Standard für 24-GB-Systeme:</strong> natives Function Calling, Apache 2.0, 16–19 GB in Ollama.",
+              "<strong>GLM-4.7-Flash ist unsere Wahl für langen Kontext:</strong> MoE-Modell der 30B-Klasse, MIT-Lizenz, 198K Kontext in Ollama.",
+              "<strong>Qwen3-Coder 30B ist unsere Code-Wahl:</strong> Die Model Card beschreibt agentisches Coding mit Plattformen wie Cline.",
+              "<strong>Llama 3.3 70B braucht große Hardware:</strong> 43 GB bei Q4_K_M in Ollama.",
+              "<strong>Erst testen, dann verlassen:</strong> Lassen Sie Ihre eigenen Tools mit dem Modell und seinem dokumentierten Template laufen."
             ]
           },
           {
-            type: 'list',
-            h2: 'Zusammenfassung (Forts.)',
-            items: [
-              '<strong>Qwen3-Coder 30B ist der beste Code-Tool-Caller.</strong> ~96% bei Code-MCP-Tools (replace_in_file, read_file); schwächer bei Nicht-Code-Servern.',
-              '<strong>Modelle unter 7B erzeugen fehlerhafte Aufrufe.</strong> Allgemeine Modelle ohne explizites Tool-Call-Training tun dasselbe unabhängig von der Größe. Das Problem liegt am Modell, nicht am Harness.',
-              '<strong>Q4_K_M ist der Mindeststandard für die Produktion.</strong> Q3 und darunter verschlechtern die Tool-Call-Zuverlässigkeit, bevor sie die Chat-Qualität verschlechtern.',
-              '<strong>Zuverlässigkeit kumuliert im Agent-Loop.</strong> Eine 95%-pro-Call-Rate über 8 Schritte ergibt ~66% Ende-zu-Ende-Erfolg. Plan-Horizonte kurz halten und Freigabe-Gates nutzen.'
+            "type": "list",
+            "h2": "So ist die Auswahl entstanden",
+            "intro": "<strong>Dies ist eine redaktionelle Auswahl auf Basis veröffentlichter Dokumentation. PromptQuorum hat diese Modelle nicht getestet oder gebenchmarkt.</strong> Grundlage sind die unter Quellen genannten Seiten.",
+            "items": [
+              "<strong>Tool-Unterstützung:</strong> eine Aussage in der Model Card oder ein <code>tools</code>-Tag in der Ollama-Bibliothek.",
+              "<strong>Größe und Kontext:</strong> Downloadgröße und Kontextfenster laut Ollama-Bibliothek am 26. Dezember 2026.",
+              "<strong>Lizenz und Schwerpunkt:</strong> wie vom Hersteller beschrieben, etwa Code oder langer Kontext.",
+              "<strong>Leistungswerte:</strong> nur aus Tests Dritter, mit Autor und Aufbau genannt."
             ]
           },
           {
-            type: 'list',
-            h2: 'Was Tool Calling für lokale Modelle bedeutet',
-            intro: 'Tool Calling ist das LLM, das strukturiertes JSON ausgibt, das ein Tool und seine Argumente benennt — die Fähigkeit, die ein Chat-Modell zum Agenten macht.',
-            items: [
-              '<strong>Die benötigte Fähigkeit:</strong> ein Tool-Schema lesen, entscheiden ob die Anfrage zu einem Tool-Aufruf passt, eine strukturierte Antwort ausgeben, die der Harness ohne Heuristiken parsen kann.',
-              '<strong>Das Wire-Format variiert; die Fähigkeit nicht.</strong> Ein Modell, das bei OpenAI-JSON-Tools zuverlässig ist, funktioniert in der Regel auch bei Cline-XML und MCP-JSON-RPC.',
-              '<strong>Tool-Call-Training ist der günstigste und wirkungsvollste Post-Training-Schritt.</strong> Die Sprünge Gemma 3→4, Qwen2.5→Qwen3 und Llama 3→3.3 spiegeln alle explizites Tool-Call-Fine-Tuning wider.',
-              '<strong>Kumulierung ist entscheidend:</strong> 8 Schritte bei 95% pro Aufruf = ~66% Ende-zu-Ende. Harnesses mit Freigabe-Gates schlagen autonome Agenten bei echten Aufgaben.'
-            ]
-          },
-          {
-            type: 'table',
-            h2: 'Direktvergleich: Fünf Tool-Calling-Modelle',
-            columns: ['Modell', 'VRAM (Q4_K_M)', 'Wohlgeformt-Rate', 'Einsatzgebiet', 'Fehlermodus'],
-            rows: [
-              { 'Modell': 'Gemma 4 27B', 'VRAM (Q4_K_M)': '~16 GB', 'Wohlgeformt-Rate': '~95%', 'Einsatzgebiet': 'Allgemein, 24-GB-Rigs', 'Fehlermodus': 'Konservativ bei verketteten Aufrufen' },
-              { 'Modell': 'GLM-4.7 32B', 'VRAM (Q4_K_M)': '~20 GB', 'Wohlgeformt-Rate': '~94%', 'Einsatzgebiet': 'Long-Context (128K nativ)', 'Fehlermodus': 'Argument-Abschneidung bei langen Inputs' },
-              { 'Modell': 'Qwen3 32B', 'VRAM (Q4_K_M)': '~20 GB', 'Wohlgeformt-Rate': '~93%', 'Einsatzgebiet': 'Vielseitig: Allgemein + leichter Code', 'Fehlermodus': 'Seltene XML-Fehlformung in Cline' },
-              { 'Modell': 'Qwen3-Coder 30B', 'VRAM (Q4_K_M)': '~18 GB', 'Wohlgeformt-Rate': '~96% Code / ~91% andere', 'Einsatzgebiet': 'Code-Agenten (Cline)', 'Fehlermodus': 'Schwächer bei Nicht-Code-Servern' },
-              { 'Modell': 'Llama 3.3 70B', 'VRAM (Q4_K_M)': '~42 GB', 'Wohlgeformt-Rate': '~97%', 'Einsatzgebiet': 'Höchste Zuverlässigkeit, wenn Hardware passt', 'Fehlermodus': 'Langsam — lange Loops sind mühsam' }
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Gemma 4 27B — Die Standard-Wahl',
-            intro: 'Beste Tool-Call-Schulung in dieser Größenklasse. Die meisten Teams sollten dieses Modell zuerst installieren.',
-            items: [
-              '<strong>Stärken:</strong> strikte Schema-Einhaltung, gutes Tool-Auswahlvermögen, passt in 16 GB Unified Memory oder 24 GB VRAM bei Q4_K_M.',
-              '<strong>Fehlermodus:</strong> konservativ bei verketteten Tool-Aufrufen — fragt manchmal nach Klärung, wo Llama 3.3 das nächste Tool gekettet hätte.',
-              '<strong>Quantisierung:</strong> Q4_K_M. Q5_K_M verbessert die Tool-Call-Zuverlässigkeit nicht messbar — das zusätzliche VRAM ist besser für mehr Kontext.',
-              '<strong>Wo einsetzen:</strong> Dokumentenverarbeitung, E-Mail-Triage, Filesystem- und Datenbankarbeit. Die Standardwahl ohne spezifischen Grund für ein anderes Modell.'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B',
-            items: [
-              '<strong>GLM-4.7 32B — Long-Context-Wahl.</strong> 128K Kontext nativ (keine Rope-Scaling-Artefakte). Wahl für Compliance-Reports, stundenlange Transkripte, vollständige Codebase-Lesungen. Fehlermodus: gelegentliche Argument-Abschneidung bei sehr langen Inputs.',
-              '<strong>Qwen3 32B — Vielseitiger Fallback.</strong> Konsistent über alle vier MCP-Server, gutes allgemeines Denkvermögen, schnell genug für lange Loops bei 24 GB. Das "Ein Modell für das Team"-Pick.',
-              '<strong>Qwen3-Coder 30B — Code-Wahl.</strong> Höchste Rate bei Code-Tools (~96%) — replace_in_file, read_file, Code-bewusste Browser-Aktionen, GitHub-PRs. Fällt bei Sqlite und Puppeteer auf ~91%. Mit Gemma 4 kombinieren, wenn der Agent auch Nicht-Code-Server berührt.',
-              '<strong>Alle drei</strong> passen bei Q4_K_M auf 24 GB VRAM und verarbeiten parallele Tool-Aufrufe zuverlässig.'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Llama 3.3 70B — Die Höchste Zuverlässigkeit',
-            intro: 'Zuverlässigster Tool-Caller im Open-Weights-Ökosystem in 2026. Nur verwenden, wenn die Hardware passt.',
-            items: [
-              '<strong>Stärken:</strong> ~97% wohlgeformte Aufruf-Rate über alle vier MCP-Server, stärkste Verkettungs-Zuverlässigkeit, robust gegenüber unordentlichem Input.',
-              '<strong>Fehlermodus:</strong> Geschwindigkeit. ~10–15 Tokens/s auf einem L40S 48 GB bei Q4_K_M. Lange Agent-Loops fühlen sich langsam an.',
-              '<strong>Hardware:</strong> ~42 GB VRAM bei Q4_K_M. Passt auf einen L40S 48 GB oder 2× RTX 3090 mit Split-Inference. Läuft auf Apple M-Series mit 64 GB+ Unified Memory.',
-              '<strong>Wo einsetzen:</strong> Compliance-Reporting, rechtliche Überprüfung, Ausnahmebehandlung — Workflows, bei denen Zuverlässigkeit wichtiger ist als Geschwindigkeit.'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Modelle, die für Tool Calling nicht funktionieren',
-            intro: 'Drei Kategorien scheitern auf die gleiche Weise, unabhängig vom Harness. Modell wechseln, nicht Harness.',
-            items: [
-              '<strong>Sub-7B-Modelle</strong> (Llama 3.2 1B/3B, Phi-3 Mini, Gemma 2 2B): erzeugen fehlerhafte Aufrufe jenseits trivialer Einzelschritt-Aufgaben.',
-              '<strong>Allgemeine Modelle ohne Tool-Call-Training:</strong> 7B–13B Chat-Modelle ohne explizites Tool-Call-Fine-Tuning paraphrasieren Aufrufe in Fließtext oder erfinden Tools.',
-              '<strong>Stark quantisierte Versionen zuverlässiger Modelle:</strong> Q3 und IQ-Quants verschlechtern die Tool-Call-Zuverlässigkeit vor der Chat-Qualität.',
-              '<strong>Symptome:</strong> fehlerhafte XML in Cline, paraphrasierte SEARCH/REPLACE-Blöcke in Aider, stecken gebliebene Loops. Das sind Modell-Fehler, die sich je nach Harness anders zeigen.'
-            ]
-          },
-          {
-            type: 'table',
-            h2: 'Tool-Call-Format-Vergleich',
-            columns: ['Format', 'Wo verwendet', 'Strenge', 'Fehlertoleranz'],
-            rows: [
-              { 'Format': 'OpenAI Tools (JSON)', 'Wo verwendet': 'OpenAI API', 'Strenge': 'Schema-validiert', 'Fehlertoleranz': 'Fehler sichtbar, Modell versucht neu' },
-              { 'Format': 'Cline XML-Blöcke', 'Wo verwendet': 'Cline VS Code Extension', 'Strenge': 'Sehr streng', 'Fehlertoleranz': 'Loop blockiert; kleine Modelle scheitern hier zuerst' },
-              { 'Format': 'MCP JSON-RPC 2.0', 'Wo verwendet': 'Goose, Cline, LM Studio', 'Strenge': 'Schema-validiert', 'Fehlertoleranz': 'Fehler sichtbar; Ökosystem-Standard' },
-              { 'Format': 'Aider SEARCH/REPLACE', 'Wo verwendet': 'Aider CLI', 'Strenge': 'Exakte Mustererkennung', 'Fehlertoleranz': 'Ablehnung und Wiederholung; kleine Modelle paraphrasieren' }
-            ]
-          },
-          {
-            type: 'comparison',
-            h2: 'Auswahl nach VRAM-Budget',
-            line1: '24 GB → Gemma 4 27B (allgemein) · GLM-4.7 32B (Long-Context) · Qwen3-Coder 30B (Code)',
-            line2: '48 GB+ → Llama 3.3 70B (höchste Zuverlässigkeit, langsamster)',
-            tip: 'Q4_K_M ist der Mindeststandard. Wenn VRAM knapp ist: lieber kleineres Modell bei Q4 als größeres bei Q3 — Tool-Call-Zuverlässigkeit sinkt vor Chat-Qualität.'
-          },
-          {
-            type: 'numbered',
-            h2: 'Häufige Fehler bei der Modellauswahl',
-            items: [
-              '<strong>Den Harness für Tool-Call-Fehler verantwortlich machen.</strong> Fehlerhafte XML, paraphrasierte SEARCH-Blöcke — dasselbe Problem, verschiedene Harness-Oberflächen. Zuerst das Modell wechseln.',
-              '<strong>Zu starke Quantisierung für kleinere GPUs.</strong> Q3 eines 27B-Modells ist schlechter als Q4_K_M des nächst kleineren. Modell und Quantisierung als Paar wählen.',
-              '<strong>Kleines Allgemeinmodell für "einfache" Tool-Aufrufe.</strong> "Einfach" im Prompt bedeutet nicht "einfach" für ein 7B ohne Tool-Call-Training.',
-              '<strong>Kumulation bei verketteten Aufrufen ignorieren.</strong> 95% pro Aufruf über 8 Schritte = ~66% Ende-zu-Ende. Plan-Horizonte kurz halten, Freigabe-Gates nutzen.',
-              '<strong>Leaderboard-Zahlen statt MCP-Zuverlässigkeit verfolgen.</strong> BFCL und ToolBench sind nützlich, aber nicht 1:1 auf MCP-Server-Workloads übertragbar.'
-            ]
-          },
-          {
-            type: 'faq',
-            h2: 'FAQ',
-            faqs: [
+            "type": "table",
+            "h2": "Direkter Vergleich: Fünf Tool-Calling-Modelle in 2026",
+            "columns": [
+              "Modell",
+              "Download (Ollama)",
+              "Kontext (Ollama)",
+              "Unsere Wahl für"
+            ],
+            "rows": [
               {
-                q: 'Welches lokale Modell hat die höchste Tool-Call-Erfolgsrate in 2026?',
-                a: 'Llama 3.3 70B (~97%). Benötigt 48 GB+ VRAM. Für 24-GB-Rigs: Gemma 4 27B (allgemein), GLM-4.7 32B (Long-Context), Qwen3-Coder 30B (Code).'
+                "Modell": "Gemma 4 26B",
+                "Download (Ollama)": "16–19 GB",
+                "Kontext (Ollama)": "256K",
+                "Unsere Wahl für": "Allgemeine Agenten, 24 GB"
               },
               {
-                q: 'Funktioniert Gemma 4 27B ohne spezielle Prompting-Tricks?',
-                a: 'Ja. Erzeugt direkt wohlgeformtes Function-Calling-JSON und Cline-XML aus dem Standard-Chat-Format — kein JSON-Mode-Wrapper oder spezielle System-Prompt-Formel nötig.'
+                "Modell": "GLM-4.7-Flash",
+                "Download (Ollama)": "19 GB",
+                "Kontext (Ollama)": "198K",
+                "Unsere Wahl für": "Lange Eingaben"
               },
               {
-                q: 'Verschlechtern quantisierte Versionen die Tool-Call-Leistung?',
-                a: 'Ja, und die Verschlechterung trifft die Tool-Call-Zuverlässigkeit vor der Chat-Qualität. Q4_K_M ist der Mindeststandard. Ein Q3-Gemma-4 ist ein deutlich schlechterer Tool-Caller, selbst wenn Chat-Benchmarks vergleichbar wirken.'
+                "Modell": "Qwen3 32B",
+                "Download (Ollama)": "20 GB",
+                "Kontext (Ollama)": "40K",
+                "Unsere Wahl für": "Alternativer Allrounder"
+              },
+              {
+                "Modell": "Qwen3-Coder 30B",
+                "Download (Ollama)": "19 GB",
+                "Kontext (Ollama)": "256K",
+                "Unsere Wahl für": "Coding-Agenten"
+              },
+              {
+                "Modell": "Llama 3.3 70B",
+                "Download (Ollama)": "43 GB",
+                "Kontext (Ollama)": "128K",
+                "Unsere Wahl für": "Große Hardware, 48 GB+"
               }
             ]
           },
           {
-            type: 'faq',
-            h2: 'FAQ (Forts.)',
-            faqs: [
+            "type": "list",
+            "h2": "Gemma 4 26B: Die Standardwahl für 24-GB-Systeme",
+            "intro": "<strong>Gemma 4 26B ist das Modell, das wir zuerst zur Installation vorschlagen.</strong> Die Model Card von Google beschreibt natives Function Calling, und die Ollama-Bibliothek führt es mit <code>tools</code>-Tag.",
+            "items": [
+              "<strong>Dokumentiert:</strong> 26B A4B (Mixture of Experts), 256K Kontext, Apache 2.0.",
+              "<strong>Größe:</strong> 16–19 GB Download in Ollama; eine 24-GB-GPU lässt also nur begrenzt Platz für Kontext.",
+              "<strong>Einsatz:</strong> allgemeine Agentenarbeit, Dokumentenverarbeitung, E-Mail-Triage, Dateisystem- und Datenbank-Tools.",
+              "<strong>Kleinerer Rechner:</strong> Gemma 4 12B ist in Ollama etwa 8 GB groß."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "GLM-4.7-Flash: Die Wahl für langen Kontext",
+            "intro": "<strong>GLM-4.7-Flash ist unsere Wahl bei langen Eingaben.</strong> Es ist ein Mixture-of-Experts-Modell der 30B-Klasse; die Ollama-Bibliothek nennt 198K Kontext und ein <code>tools</code>-Tag.",
+            "items": [
+              "<strong>Dokumentiert:</strong> MIT-Lizenz; die Model Card nennt für vLLM den Tool-Call-Parser <code>glm47</code>.",
+              "<strong>Größe:</strong> 19 GB bei Q4_K_M in Ollama; lange Kontexte brauchen deutlich mehr Speicher.",
+              "<strong>Ergebnis Dritter:</strong> Der Test von jdhodges (19. März 2026) meldet 95 % bei 40 Fällen.",
+              "<strong>Einsatz:</strong> lange Dokumente und Agentenaufgaben über große Codebasen."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3 32B: Die allgemeine Alternative",
+            "intro": "<strong>Qwen3 32B ist eine Alternative für gemischte allgemeine und leichte Code-Arbeit.</strong> Laut Model Card ist Qwen3 stark beim Tool Calling.",
+            "items": [
+              "<strong>Dokumentiert:</strong> Apache 2.0; nativ 32K Kontext, laut Model Card bis 131K mit YaRN.",
+              "<strong>Größe:</strong> 20 GB in Ollama.",
+              "<strong>Werkzeuge:</strong> Die Model Card empfiehlt Qwen-Agent, das Tool-Calling-Templates und Parser übernimmt.",
+              "<strong>Einsatz:</strong> ein Modell für gemischte Aufgaben."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3-Coder 30B: Die Code-Wahl",
+            "intro": "<strong>Qwen3-Coder 30B ist unsere Wahl für codenahe Agentenarbeit.</strong> Die Model Card beschreibt agentisches Coding, Unterstützung für Plattformen wie Cline und ein eigenes Function-Call-Format.",
+            "items": [
+              "<strong>Dokumentiert:</strong> Apache 2.0, nativ 256K Kontext.",
+              "<strong>Größe:</strong> 19 GB bei Q4_K_M in Ollama.",
+              "<strong>Speicher:</strong> Die Model Card rät bei Speichermangel zu kürzerem Kontext.",
+              "<strong>Einsatz:</strong> Coding-Agenten, Repository-Refactorings, Debugging."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Llama 3.3 70B: Die große Option",
+            "intro": "<strong>Llama 3.3 70B lohnt den Versuch nur, wenn die Hardware passt.</strong> Die Ollama-Bibliothek führt es mit <code>tools</code>-Tag.",
+            "items": [
+              "<strong>Größe:</strong> 43 GB bei Q4_K_M in Ollama, 128K Kontext.",
+              "<strong>Hardware:</strong> Planen Sie 48 GB+ VRAM oder einen Rechner mit 64 GB+ Unified Memory ein.",
+              "<strong>Ergebnis Dritter:</strong> Docker (30. Juni 2025) gab ihm bei der Tool-Auswahl 0,607 F1, unter Qwen3 14B mit 0,971 im selben Test.",
+              "<strong>Einsatz:</strong> große Systeme, auf denen Sie es mit eigenen Aufgaben geprüft haben."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Modelle, die nicht für Tool Calling funktionieren",
+            "intro": "<strong>Drei Situationen führen oft zu fehlgeschlagenen Tool Calls.</strong> Prüfen Sie sie, bevor Sie das Harness verantwortlich machen.",
+            "items": [
+              "<strong>Sehr kleine Modelle.</strong> Veröffentlichte Tests kommen zu sehr unterschiedlichen Ergebnissen; prüfen Sie ein Modell unter 7B an eigenen Tools, bevor Sie es für mehrstufige Pläne einsetzen.",
+              "<strong>Modelle ohne dokumentierte Tool-Unterstützung.</strong> Ohne <code>tools</code>-Tag oder Aussage in der Model Card sollten Sie mit Tool Calls als Klartext rechnen.",
+              "<strong>Starke Quantisierung.</strong> Unser Rat: mit Q4_K_M beginnen. Docker fand bei den Modellen, die es in beiden Varianten prüfte, keinen signifikanten Unterschied zwischen quantisiert und nicht quantisiert.",
+              "<strong>Falsches Chat-Template oder falscher Parser:</strong> Aufrufe kommen als Klartext an oder werden nicht geparst. Siehe die Laufzeitschicht unten."
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "Häufige Fehler beim Auswahl eines Tool-Calling-Modells",
+            "items": [
+              "<strong>Fehler 1: das Harness für Tool-Call-Fehler beschuldigen.</strong> Symptome (Malformed XML, paraphrasierte SEARCH-Blöcke, gefenzter Code, der nicht passt) zeigen sich in verschiedenen Oberflächenformen über Harnesse hinweg; die Ursache ist normalerweise ein Modell, das Tool-Call-Training fehlt. Modell zuerst wechseln; Harness nur wechseln, wenn Sie bestätigt haben, dass das Modell Tool-Calls anderswo sauber durchführt.",
+              "<strong>Fehler 2: zu stark quantisieren, damit es auf eine kleinere GPU passt.</strong> Wählen Sie Modell und Quantisierung als Paar und vergleichen Sie ein großes Low-Bit-Modell mit einem kleineren Q4_K_M-Modell an eigenen Aufgaben.",
+              "<strong>Fehler 3: annehmen, ein „einfacher“ Tool Call gelinge jedem kleinen Modell.</strong> Prüfen Sie auch einstufige Aufgaben mit genau dem Modell und Template, das Sie einsetzen.",
+              "<strong>Fehler 4: die verkettete Call-Zusammensetzung ignorieren.</strong> Eine 95 %ige Pro-Call-Rate schreibt sich über Agent-Loop-Schritte zusammen. Eine achtstufige Aufgabe bei 95 % pro Schritt landet ~66 % der Zeit erfolgreich. Planen Sie für Zusammensetzung — halten Sie Plan-Horizonte kurz, verwenden Sie Genehmigungstore und bevorzugen Sie das kleinste zuverlässige Modell, das Ihren längsten realistischen Horizont verarbeitet.",
+              "<strong>Fehler 5: Leaderboard-Werten statt MCP-Zuverlässigkeit folgen.</strong> Öffentliche Benchmarks (BFCL, ToolBench) sind nützliche Signale, lassen sich aber nicht eins zu eins auf MCP-Server-Workloads übertragen. Der richtige Benchmark ist Ihre echte Arbeit."
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "FAQ",
+            "faqs": [
               {
-                q: 'Welches Modell verarbeitet parallele Funktionsaufrufe am besten?',
-                a: 'Llama 3.3 70B führt. Gemma 4 27B und Qwen3 32B sind nah dahinter. Qwen3-Coder 30B ist bei parallelen Aufrufen schwächer, da Code-Training sequentielle Bearbeitungen bevorzugt.'
+                "q": "Welches lokale Modell hat die höchste Tool-Call-Erfolgsquote in 2026?",
+                "a": "Wir veröffentlichen keine eigenen Erfolgsquoten. In veröffentlichten Tests meldet jdhodges (19. März 2026) für Qwen3.5 4B 97,5 % und für GLM-4.7-Flash 95 % bei 40 Fällen, Docker (30. Juni 2025) für Qwen3 14B 0,971 F1. Die Tests nutzen unterschiedliche Metriken; prüfen Sie Ihre Kandidaten an eigenen Tools."
               },
               {
-                q: 'Kann ich ein kleineres Modell für besseres Tool Calling feinabstimmen?',
-                a: 'Technisch möglich, selten lohnenswert. Die fünf zuverlässigen Modelle haben herstellerseitiges Tool-Call-Training. Ein Community-LoRA auf einem kleineren Basismodell erreicht das meist nicht.'
-              },
-              {
-                q: 'Funktioniert Tool Calling auf reinen CPU-Setups?',
-                a: 'Technisch ja, praktisch schmerzhaft. Ein 27B-Modell auf 32 GB CPU läuft mit ~1–3 Tokens/s. CPU-only für Evaluation; GPU oder Apple Silicon für Produktions-Agenten.'
+                "q": "Was ist das beste kleine lokale Modell für Tool Calling?",
+                "a": "Unsere redaktionelle Wahl ist Gemma 4 26B (16–19 GB in Ollama) für eine 24-GB-GPU und Qwen3-Coder 30B (19 GB) für codenahe Tools. Auf einem 16-GB-Rechner probieren Sie ein kleineres Modell wie Gemma 4 12B (etwa 8 GB in Ollama). Llama 3.2 3B (2 GB) eignet sich für einfache Klassifikation; prüfen Sie es, bevor Sie es für Tool Calls einsetzen."
               }
             ]
           },
           {
-            type: 'cta',
-            h2: 'Mit Gemma 4 27B beginnen',
-            body: 'Modell pullen, mit einem Filesystem-MCP-Server verbinden und eine echte Aufgabe ausführen. Wenn der Agent-Loop stecken bleibt, zuerst das Modell prüfen — nicht den Harness.',
-            cta: 'PromptQuorum kostenlos testen',
-            href: 'https://www.promptquorum.com'
+            "type": "cta",
+            "h2": "Starten Sie mit Gemma 4 26B",
+            "body": "Laden Sie das Modell, verbinden Sie es mit einem Filesystem-MCP-Server und führen Sie eine echte Aufgabe aus. Stockt die Schleife, prüfen Sie Modell, Template und Parser.",
+            "cta": "PromptQuorum kostenlos testen",
+            "href": "https://www.promptquorum.com"
           }
         ]
       },
-      fr: {
-        title: 'Meilleurs modèles locaux pour Tool Calling en 2026 : Benchmarks et comparaison',
-        slides: [
+      "fr": {
+        "title": "Meilleurs modèles locaux pour le tool calling en 2026 : comparatif",
+        "slides": [
           {
-            type: 'title',
-            h1: 'Meilleurs modèles locaux pour Tool Calling en 2026',
-            subtitle: 'La fiabilité des appels d\'outils est le facteur déterminant pour qu\'un agent local termine une tâche ou reste bloqué. Cinq modèles passent le test — voici pourquoi les autres échouent.',
-            link: BASE_URL + '?lang=fr'
+            "type": "title",
+            "h1": "Meilleurs modèles locaux pour le tool calling en 2026 : comparatif",
+            "subtitle": "<strong>Sur un GPU de 24 Go, commencez par Gemma 4 26B : l’appel de fonctions natif est documenté et le téléchargement Ollama pèse 16 à 19 Go. Qwen3-Coder 30B est notre choix pour le code, GLM-4.7-Flash pour les longs contextes, Qwen3 32B une alternative et Llama 3.3 70B seulement avec 48 Go de VRAM ou plus. Ce sont des choix éditoriaux fondés sur les caractéristiques documentées.</strong>",
+            "link": BASE_URL
           },
           {
-            type: 'list',
-            h2: 'Points clés',
-            items: [
-              '<strong>Cinq modèles fiables en 2026 :</strong> Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B. Tous cinq émettent du JSON d\'appel de fonction bien formé.',
-              '<strong>Llama 3.3 70B a le plafond le plus élevé</strong> (~97% d\'appels bien formés) mais nécessite 48 Go+ de VRAM. La plupart des équipes choisissent un modèle 27B–32B.',
-              '<strong>Gemma 4 27B est le choix par défaut pour les rigs 24 Go.</strong> Meilleure formation tool-call de sa catégorie, fiable sur les serveurs MCP filesystem, base de données, navigateur et GitHub.',
-              '<strong>GLM-4.7 32B domine les tâches longue-contexte.</strong> Fenêtre de 128K nativement — le choix pour les rapports de conformité et les transcriptions longues.'
+            "type": "list",
+            "h2": "Points clés",
+            "items": [
+              "<strong>Cinq modèles au tool calling documenté :</strong> Gemma 4 26B, GLM-4.7-Flash, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B.",
+              "<strong>Gemma 4 26B est notre choix par défaut sur 24 Go :</strong> appel de fonctions natif, Apache 2.0, 16 à 19 Go dans Ollama.",
+              "<strong>GLM-4.7-Flash est notre choix pour les longs contextes :</strong> modèle MoE de classe 30B, licence MIT, 198K de contexte dans Ollama.",
+              "<strong>Qwen3-Coder 30B est notre choix pour le code :</strong> sa model card décrit le codage agentique avec des plateformes comme Cline.",
+              "<strong>Llama 3.3 70B demande du gros matériel :</strong> 43 Go en Q4_K_M dans Ollama.",
+              "<strong>Testez avant de vous fier à un modèle :</strong> lancez vos propres outils avec son template documenté."
             ]
           },
           {
-            type: 'list',
-            h2: 'Points clés (suite)',
-            items: [
-              '<strong>Qwen3-Coder 30B est le meilleur tool-caller pour le code.</strong> ~96% sur les outils MCP de code (replace_in_file, read_file) ; plus faible sur les serveurs non-code.',
-              '<strong>Les modèles sous 7B émettent des appels malformés.</strong> Les modèles généraux sans formation tool-call explicite font de même quelle que soit la taille. L\'échec vient du modèle, pas du harness.',
-              '<strong>Q4_K_M est le plancher de production.</strong> Q3 et en dessous dégradent la fiabilité des appels avant la qualité du chat.',
-              '<strong>La fiabilité se cumule dans la boucle d\'agent.</strong> Un taux de 95% par appel sur 8 étapes = ~66% de succès de bout en bout. Gardez les horizons de plan courts et utilisez des gates d\'approbation.'
+            "type": "list",
+            "h2": "Comment ces choix ont été faits",
+            "intro": "<strong>Ce sont des choix éditoriaux fondés sur la documentation publiée. PromptQuorum n’a ni testé ni benchmarké ces modèles.</strong> La base est constituée des pages listées dans les sources.",
+            "items": [
+              "<strong>Prise en charge des outils :</strong> une mention dans la model card ou un tag <code>tools</code> dans la bibliothèque Ollama.",
+              "<strong>Taille et contexte :</strong> valeurs affichées dans la bibliothèque Ollama le 26 décembre 2026.",
+              "<strong>Licence et orientation :</strong> telles que décrites par l’éditeur, par exemple code ou long contexte.",
+              "<strong>Chiffres de performance :</strong> uniquement issus de tests de tiers, avec auteur et configuration."
             ]
           },
           {
-            type: 'list',
-            h2: 'Ce que signifie le Tool Calling pour les modèles locaux',
-            intro: 'Le tool calling, c\'est le LLM émettant du JSON structuré nommant un outil et ses arguments — la compétence qui transforme un modèle de chat en agent.',
-            items: [
-              '<strong>La compétence requise :</strong> lire un schéma d\'outil, décider si la demande correspond à un appel d\'outil, émettre une réponse structurée que le harness peut analyser sans heuristiques.',
-              '<strong>Le format wire varie ; la compétence non.</strong> Un modèle fiable sur les outils JSON OpenAI l\'est généralement aussi sur le XML de Cline et MCP JSON-RPC.',
-              '<strong>La formation tool-call est le post-training le moins cher et le plus impactant.</strong> Les sauts Gemma 3→4, Qwen2.5→Qwen3 et Llama 3→3.3 reflètent tous un fine-tuning tool-call explicite.',
-              '<strong>La composition compte :</strong> 8 étapes à 95% par appel = ~66% de succès de bout en bout. Les harnesses avec gates d\'approbation surpassent les agents autonomes sur de vraies tâches.'
-            ]
-          },
-          {
-            type: 'table',
-            h2: 'Comparaison directe : cinq modèles tool-calling',
-            columns: ['Modèle', 'VRAM (Q4_K_M)', 'Taux bien formé', 'Idéal pour', 'Mode d\'échec'],
-            rows: [
-              { 'Modèle': 'Gemma 4 27B', 'VRAM (Q4_K_M)': '~16 Go', 'Taux bien formé': '~95%', 'Idéal pour': 'Usage général, rigs 24 Go', 'Mode d\'échec': 'Conservateur sur les appels chaînés' },
-              { 'Modèle': 'GLM-4.7 32B', 'VRAM (Q4_K_M)': '~20 Go', 'Taux bien formé': '~94%', 'Idéal pour': 'Longue contexte (128K natif)', 'Mode d\'échec': 'Troncature d\'arguments sur entrées longues' },
-              { 'Modèle': 'Qwen3 32B', 'VRAM (Q4_K_M)': '~20 Go', 'Taux bien formé': '~93%', 'Idéal pour': 'Polyvalent : général + code léger', 'Mode d\'échec': 'Rare malformation XML dans Cline' },
-              { 'Modèle': 'Qwen3-Coder 30B', 'VRAM (Q4_K_M)': '~18 Go', 'Taux bien formé': '~96% code / ~91% autres', 'Idéal pour': 'Agents de code (Cline)', 'Mode d\'échec': 'Plus faible sur serveurs non-code' },
-              { 'Modèle': 'Llama 3.3 70B', 'VRAM (Q4_K_M)': '~42 Go', 'Taux bien formé': '~97%', 'Idéal pour': 'Fiabilité maximale si hardware disponible', 'Mode d\'échec': 'Lent — longues boucles pénibles' }
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Gemma 4 27B — Le choix par défaut',
-            intro: 'Meilleure formation tool-call de sa catégorie. La plupart des équipes devraient l\'installer en premier.',
-            items: [
-              '<strong>Points forts :</strong> adhérence stricte aux schémas, bon raisonnement de sélection d\'outil, tient en 16 Go mémoire unifiée ou 24 Go VRAM en Q4_K_M.',
-              '<strong>Mode d\'échec :</strong> conservateur sur les appels chaînés — pose parfois une question de clarification là où Llama 3.3 enchaînerait l\'outil suivant.',
-              '<strong>Quantification :</strong> Q4_K_M. Q5_K_M n\'améliore pas sensiblement la fiabilité tool-call — la VRAM supplémentaire est mieux utilisée pour un contexte plus long.',
-              '<strong>Où l\'utiliser :</strong> traitement documentaire, triage e-mail, travail MCP filesystem et base de données. Le choix par défaut sans raison spécifique d\'en choisir un autre.'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B',
-            items: [
-              '<strong>GLM-4.7 32B — Choix longue-contexte.</strong> 128K natif (sans artefacts rope scaling). Pour les rapports de conformité, transcriptions longues, lectures de codebase complet. Mode d\'échec : troncature d\'arguments sur entrées très longues.',
-              '<strong>Qwen3 32B — Choix polyvalent.</strong> Cohérent sur les 4 serveurs MCP, bon raisonnement général, assez rapide pour les longues boucles sur 24 Go. Le pick "un modèle pour toute l\'équipe".',
-              '<strong>Qwen3-Coder 30B — Choix code.</strong> Taux le plus élevé sur les outils de code (~96%) — replace_in_file, read_file, actions navigateur code-aware, PRs GitHub. Tombe à ~91% sur sqlite et puppeteer.',
-              '<strong>Les trois</strong> tiennent confortablement sur 24 Go VRAM en Q4_K_M et gèrent les appels d\'outils parallèles de manière fiable.'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Llama 3.3 70B — Le plafond le plus élevé',
-            intro: 'Le tool-caller le plus fiable dans l\'écosystème open-weights en 2026. À utiliser uniquement si le hardware le permet.',
-            items: [
-              '<strong>Points forts :</strong> ~97% d\'appels bien formés sur tous les serveurs MCP, meilleure fiabilité des appels chaînés, robuste aux entrées désordonnées.',
-              '<strong>Mode d\'échec :</strong> vitesse. ~10–15 tokens/s sur un L40S 48 Go en Q4_K_M. Les longues boucles d\'agent semblent lentes même quand chaque appel est fiable.',
-              '<strong>Hardware :</strong> ~42 Go VRAM en Q4_K_M. Tient sur un L40S 48 Go ou 2× RTX 3090 en split inference. Fonctionne sur Apple M-series avec 64 Go+ de mémoire unifiée.',
-              '<strong>Où l\'utiliser :</strong> reporting de conformité, révision juridique, gestion des exceptions — workflows où la fiabilité prime sur la vitesse.'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Modèles qui ne fonctionnent pas pour le Tool Calling',
-            intro: 'Trois catégories échouent de la même façon quel que soit le harness. Changer le modèle, pas le harness.',
-            items: [
-              '<strong>Modèles sous 7B</strong> (Llama 3.2 1B/3B, Phi-3 Mini, Gemma 2 2B) : émettent des appels malformés dès les tâches multi-étapes triviales.',
-              '<strong>Modèles généraux sans formation tool-call :</strong> la plupart des chat 7B–13B sans fine-tuning explicite paraphrasent les appels en prose ou inventent des outils.',
-              '<strong>Versions fortement quantifiées des modèles fiables :</strong> Q3 et IQ-quants dégradent la fiabilité tool-call avant la qualité chat.',
-              '<strong>Symptômes :</strong> XML malformé dans Cline, blocs SEARCH/REPLACE paraphrasés dans Aider, boucles bloquées. Ce sont des échecs de modèle, pas de harness.'
-            ]
-          },
-          {
-            type: 'table',
-            h2: 'Comparaison des formats d\'appels d\'outils',
-            columns: ['Format', 'Où on le trouve', 'Rigueur', 'Tolérance aux erreurs'],
-            rows: [
-              { 'Format': 'OpenAI Tools (JSON)', 'Où on le trouve': 'API OpenAI', 'Rigueur': 'Validé par schéma', 'Tolérance aux erreurs': 'Erreur visible, modèle relance' },
-              { 'Format': 'Blocs XML Cline', 'Où on le trouve': 'Extension VS Code Cline', 'Rigueur': 'Très stricte', 'Tolérance aux erreurs': 'Boucle bloquée ; petits modèles échouent ici en premier' },
-              { 'Format': 'MCP JSON-RPC 2.0', 'Où on le trouve': 'Goose, Cline, LM Studio', 'Rigueur': 'Validé par schéma', 'Tolérance aux erreurs': 'Erreur visible, relance ; standard de l\'écosystème' },
-              { 'Format': 'Aider SEARCH/REPLACE', 'Où on le trouve': 'Aider CLI', 'Rigueur': 'Correspondance verbatim', 'Tolérance aux erreurs': 'Rejet et relance ; petits modèles paraphrasent' }
-            ]
-          },
-          {
-            type: 'comparison',
-            h2: 'Choisir par budget VRAM',
-            line1: '24 Go → Gemma 4 27B (général) · GLM-4.7 32B (longue-contexte) · Qwen3-Coder 30B (code)',
-            line2: '48 Go+ → Llama 3.3 70B (fiabilité maximale, le plus lent)',
-            tip: 'Q4_K_M est le plancher de production. Si la VRAM est limitée : préférez un modèle plus petit en Q4 à un modèle plus grand en Q3 — la fiabilité tool-call chute avant la qualité chat.'
-          },
-          {
-            type: 'numbered',
-            h2: 'Erreurs courantes lors du choix d\'un modèle',
-            items: [
-              '<strong>Blâmer le harness pour les échecs d\'appels d\'outils.</strong> XML malformé, blocs SEARCH paraphrasés — même problème, surface différente par harness. Changer le modèle en premier.',
-              '<strong>Sous-quantifier pour un GPU plus petit.</strong> Q3 d\'un 27B est souvent pire que Q4_K_M de la taille inférieure. Choisir le modèle et la quantification comme une paire.',
-              '<strong>Utiliser un petit modèle général pour des appels "simples".</strong> Simple dans le prompt ne signifie pas simple pour un 7B sans formation tool-call.',
-              '<strong>Ignorer le cumul des appels chaînés.</strong> 95% par appel sur 8 étapes = ~66% de succès global. Plans courts, gates d\'approbation.',
-              '<strong>Poursuivre les scores de leaderboard plutôt que la fiabilité MCP.</strong> BFCL et ToolBench ne se traduisent pas 1:1 en performances sur vos workloads MCP réels.'
-            ]
-          },
-          {
-            type: 'faq',
-            h2: 'FAQ',
-            faqs: [
+            "type": "table",
+            "h2": "Comparaison directe : Cinq modèles Tool Calling en 2026",
+            "columns": [
+              "Modèle",
+              "Taille (Ollama)",
+              "Contexte (Ollama)",
+              "Notre choix pour"
+            ],
+            "rows": [
               {
-                q: 'Quel modèle local a le taux de succès tool-call le plus élevé en 2026 ?',
-                a: 'Llama 3.3 70B (~97%). Nécessite 48 Go+ VRAM. Pour 24 Go : Gemma 4 27B (général), GLM-4.7 32B (longue-contexte), Qwen3-Coder 30B (code).'
+                "Modèle": "Gemma 4 26B",
+                "Taille (Ollama)": "16–19 Go",
+                "Contexte (Ollama)": "256K",
+                "Notre choix pour": "Agents généralistes, 24 Go"
               },
               {
-                q: 'Gemma 4 27B fonctionne-t-il sans astuces de prompting spéciales ?',
-                a: 'Oui. Émet du JSON d\'appel de fonction propre et du XML Cline directement depuis le format chat standard — pas de wrapper JSON-mode ni d\'incantation system-prompt nécessaires.'
+                "Modèle": "GLM-4.7-Flash",
+                "Taille (Ollama)": "19 Go",
+                "Contexte (Ollama)": "198K",
+                "Notre choix pour": "Longues entrées"
               },
               {
-                q: 'Les versions quantifiées sont-elles moins performantes pour le tool calling ?',
-                a: 'Oui, et la dégradation touche la fiabilité tool-call avant la qualité chat. Q4_K_M est le plancher. Un Gemma 4 en Q3 est un tool-caller nettement moins bon même si les benchmarks chat semblent comparables.'
+                "Modèle": "Qwen3 32B",
+                "Taille (Ollama)": "20 Go",
+                "Contexte (Ollama)": "40K",
+                "Notre choix pour": "Alternative polyvalente"
+              },
+              {
+                "Modèle": "Qwen3-Coder 30B",
+                "Taille (Ollama)": "19 Go",
+                "Contexte (Ollama)": "256K",
+                "Notre choix pour": "Agents de code"
+              },
+              {
+                "Modèle": "Llama 3.3 70B",
+                "Taille (Ollama)": "43 Go",
+                "Contexte (Ollama)": "128K",
+                "Notre choix pour": "Gros matériel, 48 Go+"
               }
             ]
           },
           {
-            type: 'faq',
-            h2: 'FAQ (suite)',
-            faqs: [
+            "type": "list",
+            "h2": "Gemma 4 26B : le choix par défaut sur 24 Go",
+            "intro": "<strong>Gemma 4 26B est le modèle que nous proposons d’installer en premier.</strong> La model card de Google décrit l’appel de fonctions natif et la bibliothèque Ollama l’affiche avec un tag <code>tools</code>.",
+            "items": [
+              "<strong>Documenté :</strong> 26B A4B (mixture of experts), 256K de contexte, Apache 2.0.",
+              "<strong>Taille :</strong> 16 à 19 Go dans Ollama ; un GPU de 24 Go laisse donc une place limitée au contexte.",
+              "<strong>Usages :</strong> agents généralistes, traitement de documents, tri d’e-mails, outils fichiers et bases de données.",
+              "<strong>Machine plus petite :</strong> Gemma 4 12B pèse environ 8 Go dans Ollama."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "GLM-4.7-Flash : le choix pour les longs contextes",
+            "intro": "<strong>GLM-4.7-Flash est notre choix quand l’entrée est longue.</strong> C’est un modèle MoE de classe 30B ; la bibliothèque Ollama indique 198K de contexte et un tag <code>tools</code>.",
+            "items": [
+              "<strong>Documenté :</strong> licence MIT ; la model card donne le parser <code>glm47</code> pour vLLM.",
+              "<strong>Taille :</strong> 19 Go en Q4_K_M dans Ollama ; les longs contextes exigent bien plus de mémoire.",
+              "<strong>Résultat d’un tiers :</strong> le test de jdhodges (19 mars 2026) rapporte 95 % sur 40 cas.",
+              "<strong>Usages :</strong> longs documents et tâches d’agent sur de grosses bases de code."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3 32B : l’alternative généraliste",
+            "intro": "<strong>Qwen3 32B est une alternative pour un travail général mêlé d’un peu de code.</strong> Sa model card indique que Qwen3 excelle en tool calling.",
+            "items": [
+              "<strong>Documenté :</strong> Apache 2.0 ; 32K de contexte natif, jusqu’à 131K avec YaRN selon la model card.",
+              "<strong>Taille :</strong> 20 Go dans Ollama.",
+              "<strong>Outillage :</strong> la model card recommande Qwen-Agent, qui gère les templates et parsers d’appel d’outils.",
+              "<strong>Usages :</strong> un seul modèle pour des charges mixtes."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3-Coder 30B : le choix pour le code",
+            "intro": "<strong>Qwen3-Coder 30B est notre choix pour le travail d’agent centré sur le code.</strong> Sa model card décrit le codage agentique, la prise en charge de plateformes comme Cline et un format d’appel de fonctions spécifique.",
+            "items": [
+              "<strong>Documenté :</strong> Apache 2.0, 256K de contexte natif.",
+              "<strong>Taille :</strong> 19 Go en Q4_K_M dans Ollama.",
+              "<strong>Mémoire :</strong> la model card conseille un contexte plus court en cas de manque de mémoire.",
+              "<strong>Usages :</strong> agents de code, refactorisation de dépôts, débogage."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Llama 3.3 70B : la grande option",
+            "intro": "<strong>Llama 3.3 70B ne vaut l’essai que si le matériel suit.</strong> La bibliothèque Ollama l’affiche avec un tag <code>tools</code>.",
+            "items": [
+              "<strong>Taille :</strong> 43 Go en Q4_K_M dans Ollama, 128K de contexte.",
+              "<strong>Matériel :</strong> prévoyez 48 Go de VRAM ou plus, ou 64 Go de mémoire unifiée.",
+              "<strong>Résultat d’un tiers :</strong> Docker (30 juin 2025) lui attribue 0,607 de F1 en sélection d’outils, sous Qwen3 14B à 0,971 dans le même test.",
+              "<strong>Usages :</strong> grosses configurations où vous l’avez vérifié sur vos tâches."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Modèles qui ne fonctionnent pas pour Tool Calling",
+            "intro": "<strong>Trois situations provoquent souvent des appels d’outils ratés.</strong> Vérifiez-les avant d’accuser le harness.",
+            "items": [
+              "<strong>Très petits modèles.</strong> Les tests publiés divergent fortement ; vérifiez un modèle de moins de 7B sur vos outils avant de l’utiliser pour des plans en plusieurs étapes.",
+              "<strong>Modèles sans prise en charge documentée.</strong> Sans tag <code>tools</code> ni mention dans la model card, attendez-vous à des appels écrits en texte brut.",
+              "<strong>Quantification forte.</strong> Nous conseillons de commencer en Q4_K_M. Docker n’a relevé aucune différence significative entre variantes quantifiées et non quantifiées pour les modèles testés dans les deux formes.",
+              "<strong>Mauvais template de chat ou parser :</strong> les appels arrivent en texte brut ou ne sont pas analysés. Voir la couche runtime ci-dessous."
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "Erreurs courantes dans sélection de modèle Tool Calling",
+            "items": [
+              "<strong>Erreur 1 : blâmer le harness pour défaillances Tool Call.</strong> Les symptômes (XML mal formé, blocs SEARCH paraphrasés, code clôturé qui ne match pas) se montrent dans différentes formes de surface sur harnesse ; la cause est généralement un modèle manquant entraînement Tool Call. Basculez modèle en premier ; basculez harness seulement si vous avez confirmé le modèle exécute fiablement Tool Call ailleurs.",
+              "<strong>Erreur 2 : sous-quantifier pour tenir sur un petit GPU.</strong> Choisissez modèle et quantification ensemble et comparez un grand modèle très quantifié à un plus petit en Q4_K_M sur vos tâches.",
+              "<strong>Erreur 3 : croire qu’un appel « simple » réussit avec n’importe quel petit modèle.</strong> Vérifiez même les tâches à une étape avec le modèle et le template exacts que vous utiliserez.",
+              "<strong>Erreur 4 : ignorer la composition d'appel chaîné.</strong> Un taux par appel 95 % se compose sur étapes boucle agent. Tâche huit-étape à 95 % par étape atterrit ~66 % du temps. Planifiez pour composition — gardez horizons plan courts, utilisez portes approbation, préférez plus petit modèle fiable gérant votre horizon le plus long réaliste.",
+              "<strong>Erreur 5 : courir après les classements au lieu de la fiabilité MCP.</strong> Les benchmarks publics (BFCL, ToolBench) sont utiles mais ne se transposent pas tels quels aux serveurs MCP. Le bon benchmark est votre travail réel."
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "FAQ",
+            "faqs": [
               {
-                q: 'Quel modèle gère le mieux les appels de fonctions parallèles ?',
-                a: 'Llama 3.3 70B en tête. Gemma 4 27B et Qwen3 32B sont proches. Qwen3-Coder 30B est plus faible sur les appels parallèles — le fine-tuning code favorise les éditions séquentielles.'
+                "q": "Quel modèle local a le plus haut taux de réussite du Tool Calling en 2026 ?",
+                "a": "Nous ne publions aucun taux de réussite propre. Parmi les tests publiés, jdhodges (19 mars 2026) rapporte 97,5 % pour Qwen3.5 4B et 95 % pour GLM-4.7-Flash sur 40 cas, et Docker (30 juin 2025) 0,971 de F1 pour Qwen3 14B. Les métriques diffèrent : testez vos candidats sur vos propres outils."
               },
               {
-                q: 'Puis-je fine-tuner un modèle plus petit pour améliorer le tool calling ?',
-                a: 'Techniquement possible, rarement utile. Les cinq modèles fiables ont un training tool-call de leur lab d\'origine. Un LoRA communautaire sur une base plus petite n\'atteint généralement pas ce niveau.'
-              },
-              {
-                q: 'Le tool calling fonctionne-t-il sur des setups CPU uniquement ?',
-                a: 'Techniquement oui, pratiquement douloureux. Un 27B sur 32 Go CPU tourne à ~1–3 tokens/s. CPU uniquement pour l\'évaluation ; GPU ou Apple Silicon pour les agents de production.'
+                "q": "Quel est le meilleur petit modèle local pour le tool calling ?",
+                "a": "Notre choix éditorial est Gemma 4 26B (16 à 19 Go dans Ollama) pour un GPU de 24 Go et Qwen3-Coder 30B (19 Go) pour les outils centrés sur le code. Sur une machine de 16 Go, essayez un modèle plus petit comme Gemma 4 12B (environ 8 Go dans Ollama). Llama 3.2 3B (2 Go) peut faire de la classification simple ; vérifiez-le avant de lui confier des appels d’outils."
               }
             ]
           },
           {
-            type: 'cta',
-            h2: 'Commencer avec Gemma 4 27B',
-            body: 'Récupérez le modèle, connectez-le à un serveur MCP filesystem et exécutez une vraie tâche. Si la boucle d\'agent se bloque, vérifiez d\'abord le modèle — pas le harness.',
-            cta: 'Essayer PromptQuorum gratuitement',
-            href: 'https://www.promptquorum.com'
+            "type": "cta",
+            "h2": "Commencez avec Gemma 4 26B",
+            "body": "Téléchargez le modèle, reliez-le à un serveur MCP filesystem et lancez une vraie tâche. Si la boucle bloque, vérifiez le modèle, le template et le parser.",
+            "cta": "Essayer PromptQuorum gratuitement",
+            "href": "https://www.promptquorum.com"
           }
         ]
       },
-      ja: {
-        title: '2026年のベストローカルツール呼び出しモデル：ベンチマークと比較',
-        slides: [
+      "ja": {
+        "title": "2026年版ツール呼び出し向けローカルモデル比較",
+        "slides": [
           {
-            type: 'title',
-            h1: '2026年ベストローカルツール呼び出しモデル',
-            subtitle: 'ツール呼び出しの信頼性が、ローカルエージェントがタスクを完了するか止まるかを決定する最大の要因です。5つのモデルが合格し、その他は失敗します。',
-            link: BASE_URL + '?lang=ja'
+            "type": "title",
+            "h1": "2026年版ツール呼び出し向けローカルモデル比較",
+            "subtitle": "<strong>24GBのGPUならまずGemma 4 26Bを試してください。ネイティブの関数呼び出しが文書化されており、Ollamaのダウンロードは16〜19GBです。コードにはQwen3-Coder 30B、長いコンテキストにはGLM-4.7-Flash、代替にはQwen3 32B、Llama 3.3 70BはVRAM 48GB以上の場合に限ります。いずれも文書化された機能に基づく編集部の選定です。</strong>",
+            "link": BASE_URL
           },
           {
-            type: 'list',
-            h2: '主なポイント',
-            items: [
-              '<strong>2026年の5つの信頼できるツール呼び出しモデル：</strong>Gemma 4 27B・GLM-4.7 32B・Qwen3 32B・Qwen3-Coder 30B・Llama 3.3 70B。すべて適切なFunction-calling JSONを出力します。',
-              '<strong>Llama 3.3 70Bが最高の信頼性（~97%）</strong>ですが48 GB以上のVRAMが必要です。ほとんどのチームは27B〜32Bモデルを選択します。',
-              '<strong>Gemma 4 27Bは24 GBリグのデフォルト選択です。</strong>この規模でのクラス最高のツール呼び出しトレーニング、ファイルシステム・データベース・ブラウザ・GitHub MCP全サーバーで信頼性があります。',
-              '<strong>GLM-4.7 32Bはロングコンテキストタスクで優勝。</strong>標準128Kコンテキスト——コンプライアンスレポートと長時間文字起こしの選択肢。'
+            "type": "list",
+            "h2": "主なポイント",
+            "items": [
+              "<strong>ツール呼び出しが文書化された5モデル:</strong> Gemma 4 26B、GLM-4.7-Flash、Qwen3 32B、Qwen3-Coder 30B、Llama 3.3 70B。",
+              "<strong>24GB環境の標準はGemma 4 26B:</strong> ネイティブ関数呼び出し、Apache 2.0、Ollamaで16〜19GB。",
+              "<strong>長いコンテキストにはGLM-4.7-Flash:</strong> 30BクラスのMoE、MITライセンス、Ollamaで198K。",
+              "<strong>コードにはQwen3-Coder 30B:</strong> モデルカードがClineなどでのエージェント型コーディングを説明しています。",
+              "<strong>Llama 3.3 70Bは大型ハードウェア向け:</strong> OllamaのQ4_K_Mで43GB。",
+              "<strong>頼る前にテストを:</strong> 文書化されたテンプレートで自分のツールを実行してください。"
             ]
           },
           {
-            type: 'list',
-            h2: '主なポイント（続き）',
-            items: [
-              '<strong>Qwen3-Coder 30Bはコード向けの最良ツール呼び出しモデル。</strong>コードMCPツール（replace_in_file・read_file）で~96%；非コードサーバーでは弱い。',
-              '<strong>7B未満のモデルは不正なツール呼び出しを出力します。</strong>ツール呼び出しトレーニングなしの汎用モデルもサイズに関係なく同様です。失敗はモデルにあり、ハーネスではありません。',
-              '<strong>Q4_K_Mは本番環境の最低基準です。</strong>Q3以下はチャット品質よりもツール呼び出し信頼性を先に低下させます。',
-              '<strong>信頼性はエージェントループで累積します。</strong>8ステップ×95%/呼び出し = エンドツーエンド~66%の成功。プラン範囲を短く保ち承認ゲートを使用してください。'
+            "type": "list",
+            "h2": "選定の方法",
+            "intro": "<strong>公開されている文書に基づく編集部の選定です。PromptQuorumはこれらのモデルのテストやベンチマークをしていません。</strong> 根拠は「出典」に挙げたページです。",
+            "items": [
+              "<strong>ツール対応:</strong> モデルカードの記載、またはOllamaライブラリの<code>tools</code>タグ。",
+              "<strong>サイズとコンテキスト:</strong> 2026年12月26日時点のOllamaライブラリの表示値。",
+              "<strong>ライセンスと用途:</strong> コードや長いコンテキストなど、開発元の説明に基づきます。",
+              "<strong>性能の数値:</strong> 第三者テストのみを、著者と構成を明記して引用します。"
             ]
           },
           {
-            type: 'list',
-            h2: 'ローカルモデルにとってのツール呼び出しとは',
-            intro: 'ツール呼び出しとは、LLMがツール名と引数を含む構造化JSONを出力すること——チャットモデルをエージェントに変える能力です。',
-            items: [
-              '<strong>モデルに必要な能力：</strong>ツールスキーマを読み、リクエストがツール呼び出しに対応するか判断し、ハーネスがヒューリスティックなしで解析できる構造化レスポンスを出力する。',
-              '<strong>ワイヤフォーマットは変わる；能力は変わらない。</strong>OpenAI JSONツールで信頼性があるモデルは通常、ClineのXMLとMCP JSON-RPCでも信頼性があります。',
-              '<strong>ツール呼び出しトレーニングは最も費用対効果の高いポストトレーニング。</strong>Gemma 3→4・Qwen2.5→Qwen3・Llama 3→3.3のジャンプはすべて明示的なツール呼び出しファインチューニングを反映。',
-              '<strong>累積が重要：</strong>8ステップ×95% = ~66%エンドツーエンド成功。承認ゲート付きのハーネスが自律エージェントを実タスクで上回る理由です。'
-            ]
-          },
-          {
-            type: 'table',
-            h2: '5モデル直接比較',
-            columns: ['モデル', 'VRAM (Q4_K_M)', '適形率', '最適用途', '失敗モード'],
-            rows: [
-              { 'モデル': 'Gemma 4 27B', 'VRAM (Q4_K_M)': '~16 GB', '適形率': '~95%', '最適用途': '汎用・24 GBリグ', '失敗モード': '連鎖呼び出しで保守的' },
-              { 'モデル': 'GLM-4.7 32B', 'VRAM (Q4_K_M)': '~20 GB', '適形率': '~94%', '最適用途': 'ロングコンテキスト（128K標準）', '失敗モード': '長い入力で引数の切り詰め' },
-              { 'モデル': 'Qwen3 32B', 'VRAM (Q4_K_M)': '~20 GB', '適形率': '~93%', '最適用途': '汎用+軽量コード', '失敗モード': 'ClineでまれなXML不正形' },
-              { 'モデル': 'Qwen3-Coder 30B', 'VRAM (Q4_K_M)': '~18 GB', '適形率': '~96% コード/~91% 他', '最適用途': 'コーディングエージェント', '失敗モード': '非コードサーバーで弱い' },
-              { 'モデル': 'Llama 3.3 70B', 'VRAM (Q4_K_M)': '~42 GB', '適形率': '~97%', '最適用途': 'ハードウェアがあれば最高の信頼性', '失敗モード': '低速——長いループが辛い' }
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Gemma 4 27B — デフォルト選択',
-            intro: 'この規模でのクラス最高のツール呼び出しトレーニング。ほとんどのチームはまずこれをインストールすべきです。',
-            items: [
-              '<strong>強み：</strong>厳格なスキーマ準拠（低い不正呼び出し率）、良好なツール選択推論、Q4_K_Mで16 GB統合メモリまたは24 GB VRAMに収まる。',
-              '<strong>失敗モード：</strong>連鎖ツール呼び出しで保守的——Llama 3.3が次のツールを連鎖するところで確認を求めることがある。監視が目標の場合は特徴。',
-              '<strong>量子化：</strong>Q4_K_M。Q5_K_Mはツール呼び出し信頼性を測定可能に改善しない——追加VRAMはより長いコンテキストに使う方が良い。',
-              '<strong>使用場所：</strong>文書取り込み・メールトリアージ・ファイルシステムとデータベースのMCP作業。特定の理由がない場合のデフォルト選択。'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'GLM-4.7 32B・Qwen3 32B・Qwen3-Coder 30B',
-            items: [
-              '<strong>GLM-4.7 32B — ロングコンテキスト選択。</strong>128Kコンテキスト標準（Rope-Scalingアーティファクトなし）。コンプライアンスレポート・長時間文字起こし・完全コードベース読み取り向け。失敗モード：非常に長い入力での引数切り詰め。',
-              '<strong>Qwen3 32B — 汎用フォールバック。</strong>4つすべてのMCPサーバーで一貫した信頼性、良好な汎用推論、24 GBで長いループに十分な速度。「チームの1モデル」選択。',
-              '<strong>Qwen3-Coder 30B — コード選択。</strong>コードツール最高率（~96%）——replace_in_file・read_file・コード認識ブラウザアクション・GitHub PR。SQLiteとPuppeteerでは~91%に低下。',
-              '<strong>3つすべて</strong>Q4_K_Mで24 GB VRAMに快適に収まり、並列ツール呼び出しを信頼性高く処理します。'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Llama 3.3 70B — 最高の信頼性',
-            intro: '2026年のオープンウェイツエコシステムで最も信頼性の高いツール呼び出しモデル。ハードウェアが合う場合のみ使用。',
-            items: [
-              '<strong>強み：</strong>全4 MCPサーバーで~97%の適形呼び出し率、最強の連鎖呼び出し信頼性、乱雑な入力に対して堅牢。',
-              '<strong>失敗モード：</strong>速度。Q4_K_MでL40S 48 GB単体で~10〜15 tokens/s。各呼び出しが信頼できても長いエージェントループは遅く感じる。',
-              '<strong>ハードウェア：</strong>Q4_K_Mで~42 GB VRAM。L40S 48 GB単体またはRTX 3090×2（スプリット推論）に収まる。64 GB以上の統合メモリのApple M-Seriesでも動作。',
-              '<strong>使用場所：</strong>コンプライアンスレポート・法的レビュー・例外処理——速度より信頼性が重要なワークフロー。'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'ツール呼び出しに機能しないモデル',
-            intro: '3つのカテゴリがハーネスに関係なく同じように失敗します。モデルを変えてください、ハーネスではなく。',
-            items: [
-              '<strong>7B未満のモデル</strong>（Llama 3.2 1B/3B・Phi-3 Mini・Gemma 2 2B）：些細な単一ステップタスクを超えると不正な呼び出しを出力。',
-              '<strong>ツール呼び出しトレーニングなしの汎用モデル：</strong>明示的なファインチューニングなしのほとんどの7B〜13Bチャットモデルはツール呼び出しを散文に言い換えたり存在しないツールを発明したりする。',
-              '<strong>信頼できるモデルの過度な量子化版：</strong>Q3とIQクォンツはチャット品質よりツール呼び出し信頼性を先に低下させる。',
-              '<strong>試したときの症状：</strong>ClineでXML不正形・AiderでSEARCH/REPLACEを言い換え・同じツールを2回呼び出すループ停止。これらはモデル失敗がハーネスごとに異なる形で表れたもの。'
-            ]
-          },
-          {
-            type: 'table',
-            h2: 'ツール呼び出しフォーマット比較',
-            columns: ['フォーマット', '使用場所', '厳格さ', 'エラー許容度'],
-            rows: [
-              { 'フォーマット': 'OpenAI Tools (JSON)', '使用場所': 'OpenAI API', '厳格さ': 'スキーマ検証', 'エラー許容度': 'エラー表示、モデルが再試行' },
-              { 'フォーマット': 'Cline XML ブロック', '使用場所': 'Cline VS Code拡張', '厳格さ': '非常に厳格', 'エラー許容度': 'ループ停止；小モデルが最初に失敗' },
-              { 'フォーマット': 'MCP JSON-RPC 2.0', '使用場所': 'Goose・Cline・LM Studio', '厳格さ': 'スキーマ検証', 'エラー許容度': 'エラー表示・再試行；エコシステム標準' },
-              { 'フォーマット': 'Aider SEARCH/REPLACE', '使用場所': 'Aider CLI', '厳格さ': '完全一致パターン', 'エラー許容度': '拒否と再試行；小モデルが言い換え' }
-            ]
-          },
-          {
-            type: 'comparison',
-            h2: 'VRAMバジェット別選択',
-            line1: '24 GB → Gemma 4 27B（汎用）· GLM-4.7 32B（ロングコンテキスト）· Qwen3-Coder 30B（コード）',
-            line2: '48 GB以上 → Llama 3.3 70B（最高の信頼性、最も低速）',
-            tip: 'Q4_K_Mが本番の最低基準です。VRAMが限られている場合：Q3の大きいモデルよりQ4の小さいモデルを選択——ツール呼び出し信頼性はチャット品質より先に低下します。'
-          },
-          {
-            type: 'numbered',
-            h2: 'ツール呼び出しモデル選択の一般的な間違い',
-            items: [
-              '<strong>ツール呼び出し失敗のせいをハーネスに押しつける。</strong>不正なXML・言い換えられたSEARCHブロック——同じ問題が異なるハーネス表面で現れる。まずモデルを変えてください。',
-              '<strong>小さいGPUに合わせて過度に量子化する。</strong>27Bのq3は通常、次に小さいモデルのQ4_K_Mより悪い。モデルと量子化をセットで選択してください。',
-              '<strong>「簡単な」ツール呼び出しに小さな汎用モデルを使う。</strong>プロンプトで簡単でも、ツール呼び出しトレーニングなしの7Bには簡単ではない。',
-              '<strong>連鎖呼び出しの累積を無視する。</strong>8ステップ×95% = ~66%エンドツーエンド。プランを短く保ち、承認ゲートを使用。',
-              '<strong>リーダーボードスコアではなくMCP信頼性を追求する。</strong>BFCLとToolBenchは有用な指標だが、実際のMCPサーバーワークロードとは1対1で対応しない。'
-            ]
-          },
-          {
-            type: 'faq',
-            h2: 'よくある質問',
-            faqs: [
+            "type": "table",
+            "h2": "直接比較: 2026年の5つのツール呼び出しモデル",
+            "columns": [
+              "モデル",
+              "ダウンロード(Ollama)",
+              "コンテキスト(Ollama)",
+              "編集部の用途"
+            ],
+            "rows": [
               {
-                q: '2026年でツール呼び出し成功率が最も高いローカルモデルは？',
-                a: 'Llama 3.3 70B（~97%）。48 GB以上のVRAMが必要。24 GBリグには：Gemma 4 27B（汎用）・GLM-4.7 32B（ロングコンテキスト）・Qwen3-Coder 30B（コード）。'
+                "モデル": "Gemma 4 26B",
+                "ダウンロード(Ollama)": "16–19 GB",
+                "コンテキスト(Ollama)": "256K",
+                "編集部の用途": "汎用エージェント、24GB"
               },
               {
-                q: 'Gemma 4 27Bは特別なプロンプティングなしで機能しますか？',
-                a: 'はい。標準チャット形式から直接、適切なFunction-calling JSONとCline XMLを出力します——JSON-modeラッパーや特別なシステムプロンプトは不要です。'
+                "モデル": "GLM-4.7-Flash",
+                "ダウンロード(Ollama)": "19 GB",
+                "コンテキスト(Ollama)": "198K",
+                "編集部の用途": "長い入力"
               },
               {
-                q: '量子化版はツール呼び出しで性能が低下しますか？',
-                a: 'はい、チャット品質よりツール呼び出し信頼性が先に低下します。Q4_K_Mが最低基準です。Q3のGemma 4はチャットベンチマークが同程度でも明らかに劣るツール呼び出しモデルです。'
+                "モデル": "Qwen3 32B",
+                "ダウンロード(Ollama)": "20 GB",
+                "コンテキスト(Ollama)": "40K",
+                "編集部の用途": "汎用の代替"
+              },
+              {
+                "モデル": "Qwen3-Coder 30B",
+                "ダウンロード(Ollama)": "19 GB",
+                "コンテキスト(Ollama)": "256K",
+                "編集部の用途": "コーディングエージェント"
+              },
+              {
+                "モデル": "Llama 3.3 70B",
+                "ダウンロード(Ollama)": "43 GB",
+                "コンテキスト(Ollama)": "128K",
+                "編集部の用途": "大型環境、48GB以上"
               }
             ]
           },
           {
-            type: 'faq',
-            h2: 'よくある質問（続き）',
-            faqs: [
+            "type": "list",
+            "h2": "Gemma 4 26B:24GB環境の標準",
+            "intro": "<strong>最初の導入にはGemma 4 26Bを勧めます。</strong> Googleのモデルカードはネイティブの関数呼び出しを説明しており、Ollamaライブラリには<code>tools</code>タグがあります。",
+            "items": [
+              "<strong>文書化された仕様:</strong> 26B A4B(MoE)、256Kコンテキスト、Apache 2.0。",
+              "<strong>サイズ:</strong> Ollamaで16〜19GB。24GB GPUではコンテキスト用の余裕は限られます。",
+              "<strong>用途:</strong> 汎用エージェント、文書処理、メール仕分け、ファイルやデータベースのツール。",
+              "<strong>小さめのマシン:</strong> Gemma 4 12BはOllamaで約8GBです。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "GLM-4.7-Flash:長いコンテキスト向け",
+            "intro": "<strong>入力が長い場合はGLM-4.7-Flashを選びます。</strong> 30BクラスのMoEモデルで、Ollamaライブラリには198Kコンテキストと<code>tools</code>タグが示されています。",
+            "items": [
+              "<strong>文書化された仕様:</strong> MITライセンス。モデルカードはvLLM向けに<code>glm47</code>パーサーを示しています。",
+              "<strong>サイズ:</strong> OllamaのQ4_K_Mで19GB。長いコンテキストにはさらに多くのメモリが必要です。",
+              "<strong>第三者の結果:</strong> jdhodgesのテスト(2026年3月19日)は40件で95%と報告しています。",
+              "<strong>用途:</strong> 長い文書や大きなコードベースを扱うエージェント作業。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3 32B:汎用の代替",
+            "intro": "<strong>Qwen3 32Bは一般作業と軽いコード作業を兼ねる代替候補です。</strong> モデルカードはQwen3がツール呼び出しに優れると記しています。",
+            "items": [
+              "<strong>文書化された仕様:</strong> Apache 2.0。モデルカードによるとネイティブ32K、YaRNで最大131K。",
+              "<strong>サイズ:</strong> Ollamaで20GB。",
+              "<strong>ツール:</strong> モデルカードは、呼び出しテンプレートとパーサーを処理するQwen-Agentを推奨しています。",
+              "<strong>用途:</strong> 混在する作業を1つのモデルで。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3-Coder 30B:コード向け",
+            "intro": "<strong>コード中心のエージェント作業にはQwen3-Coder 30Bを選びます。</strong> モデルカードはエージェント型コーディング、Clineなどへの対応、専用の関数呼び出し形式を説明しています。",
+            "items": [
+              "<strong>文書化された仕様:</strong> Apache 2.0、ネイティブ256K。",
+              "<strong>サイズ:</strong> OllamaのQ4_K_Mで19GB。",
+              "<strong>メモリ:</strong> モデルカードはメモリ不足時にコンテキストを短くするよう勧めています。",
+              "<strong>用途:</strong> コーディングエージェント、リポジトリのリファクタリング、デバッグ。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Llama 3.3 70B:大型の選択肢",
+            "intro": "<strong>Llama 3.3 70Bはハードウェアが足りる場合にのみ試す価値があります。</strong> Ollamaライブラリには<code>tools</code>タグがあります。",
+            "items": [
+              "<strong>サイズ:</strong> OllamaのQ4_K_Mで43GB、128Kコンテキスト。",
+              "<strong>ハードウェア:</strong> VRAM 48GB以上、またはユニファイドメモリ64GB以上を想定してください。",
+              "<strong>第三者の結果:</strong> Docker(2025年6月30日)のツール選択F1は0.607で、同じテストのQwen3 14B(0.971)を下回りました。",
+              "<strong>用途:</strong> 自分のタスクで確認済みの大型環境。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "ツール呼び出しが機能しないモデル",
+            "intro": "<strong>呼び出し失敗の原因になりやすい状況は3つあります。</strong> ハーネスを疑う前に確認してください。",
+            "items": [
+              "<strong>非常に小さいモデル。</strong> 公開テストの結果は大きく分かれます。7B未満を複数ステップの計画に使う前に、自分のツールで確認してください。",
+              "<strong>ツール対応が文書化されていないモデル。</strong> <code>tools</code>タグもモデルカードの記載もない場合、呼び出しが本文テキストになる可能性があります。",
+              "<strong>強い量子化。</strong> Q4_K_Mから始めることを勧めます。Dockerは、両方を試したモデルで量子化版と非量子化版に有意差はなかったと報告しています。",
+              "<strong>チャットテンプレートやパーサーの不一致:</strong> 呼び出しがテキストになるか解析されません。下のランタイム層を参照してください。"
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "ツール呼び出しモデルの選択でよくある誤り",
+            "items": [
+              "<strong>誤り1: ツール呼び出しの失敗についてハーネスを非難します。</strong> 症状(不正XML、言い換えられたSEARCHブロック、開かれたファイルと一致しないフェンシングコード)はハーネスを横切って異なる表面形式に表示されます; 原因は通常、ツール呼び出しトレーニングを欠いているモデルです。最初にモデルを切り替える; ハーネスのみを切り替える場合は、モデルがツール呼び出しを他の場所で確認したことを確認してください。",
+              "<strong>失敗2:小さいGPUに収めるために量子化しすぎる。</strong> モデルと量子化は組で選び、大型の低ビット版と小型のQ4_K_M版を自分のタスクで比較してください。",
+              "<strong>失敗3:「単純な」呼び出しならどの小型モデルでも大丈夫と考える。</strong> 1ステップのタスクでも、実際に使うモデルとテンプレートで確認してください。",
+              "<strong>誤り4: チェーンされたツール呼び出し構成を無視します。</strong> 95%の構成レートをエージェントループのステップ全体で構成します。8ステップのタスクは95%で~66%の時間ランドします。構成を計画 — プランの地平線を短く保つ、承認ゲートを使用し、最長の現実的な地平線を処理する最小の信頼できるモデルを選択します。",
+              "<strong>失敗5:MCPでの信頼性よりリーダーボードの数値を追う。</strong> 公開ベンチマーク(BFCL、ToolBench)は参考になりますが、MCPサーバーの作業にそのまま当てはまりません。最適な指標は実際の作業です。"
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "よくある質問",
+            "faqs": [
               {
-                q: '並列関数呼び出しを最もうまく処理するモデルは？',
-                a: 'Llama 3.3 70Bがトップ。Gemma 4 27BとQwen3 32Bが僅差で続く。Qwen3-Coder 30Bはコードファインチューニングが順次編集を優先するため並列呼び出しで弱い。'
+                "q": "2026年にローカルでツール呼び出しの成功率が最も高いモデルは何ですか?",
+                "a": "当サイト独自の成功率は公表していません。公開テストでは、jdhodges(2026年3月19日)が40件でQwen3.5 4Bは97.5%、GLM-4.7-Flashは95%、Docker(2025年6月30日)がQwen3 14Bを0.971 F1と報告しています。指標が異なるため、候補は自分のツールで試してください。"
               },
               {
-                q: 'より良いツール呼び出しのために小さいモデルをファインチューニングできますか？',
-                a: '技術的には可能ですが、ほとんどの場合、価値がありません。5つの信頼できるモデルはオリジナルのラボからのツール呼び出しトレーニングを持っています。'
-              },
-              {
-                q: 'ツール呼び出しはCPUのみのセットアップで機能しますか？',
-                a: '技術的にはい、実用的には辛い。32 GB CPUの27Bモデルは~1〜3 tokens/s。評価にはCPU-onlyで可；本番エージェントにはGPUまたはApple Siliconが実用的な最低基準です。'
+                "q": "ツール呼び出しに最適な小型ローカルモデルはどれですか？",
+                "a": "編集部の選定は、24GB GPUならGemma 4 26B(Ollamaで16〜19GB)、コード系ツールならQwen3-Coder 30B(19GB)です。16GBのマシンではGemma 4 12B(Ollamaで約8GB)などの小型モデルを試してください。Llama 3.2 3B(2GB)は単純な分類向けで、呼び出しに使う前に確認が必要です。"
               }
             ]
           },
           {
-            type: 'cta',
-            h2: 'Gemma 4 27Bから始める',
-            body: 'モデルをプルし、ファイルシステムMCPサーバーに接続して実際のタスクを実行してください。エージェントループが停止したら、まずモデルを確認——ハーネスではありません。',
-            cta: 'PromptQuorumを無料で試す',
-            href: 'https://www.promptquorum.com'
+            "type": "cta",
+            "h2": "まずはGemma 4 26Bから",
+            "body": "モデルを取得してファイルシステムのMCPサーバーに接続し、実際のタスクを実行してください。ループが止まる場合は、モデル、テンプレート、パーサーを確認します。",
+            "cta": "PromptQuorumを無料で試す",
+            "href": "https://www.promptquorum.com"
           }
         ]
       },
-      zh: {
-        title: '2026年最佳本地工具调用模型：基准和比较',
-        slides: [
+      "zh": {
+        "title": "2026年工具调用本地模型对比",
+        "slides": [
           {
-            type: 'title',
-            h1: '2026年最佳本地工具调用模型',
-            subtitle: '工具调用可靠性是决定本地智能体能否完成任务还是卡住的最大因素。五个模型通过测试——以下是其他模型失败的原因。',
-            link: BASE_URL + '?lang=zh'
+            "type": "title",
+            "h1": "2026年工具调用本地模型对比",
+            "subtitle": "<strong>24GB显卡可以先试Gemma 4 26B:官方文档说明支持原生函数调用,在Ollama中下载大小为16–19GB。代码任务我们选Qwen3-Coder 30B,长上下文选GLM-4.7-Flash,Qwen3 32B为备选,Llama 3.3 70B仅适合48GB以上显存。以上为依据公开功能说明的编辑推荐。</strong>",
+            "link": BASE_URL
           },
           {
-            type: 'list',
-            h2: '核心要点',
-            items: [
-              '<strong>2026年五个可靠的工具调用模型：</strong>Gemma 4 27B、GLM-4.7 32B、Qwen3 32B、Qwen3-Coder 30B、Llama 3.3 70B。五个模型均能输出格式正确的函数调用JSON。',
-              '<strong>Llama 3.3 70B可靠性最高</strong>（~97%格式正确调用率），但需要48 GB以上VRAM。大多数团队选择27B–32B的模型。',
-              '<strong>Gemma 4 27B是24 GB显卡的默认选择。</strong>同尺寸中最佳的工具调用训练，在文件系统、数据库、浏览器和GitHub MCP服务器上均表现可靠。',
-              '<strong>GLM-4.7 32B在长上下文任务中领先。</strong>原生128K上下文——合规报告和长时间转录的首选。'
+            "type": "list",
+            "h2": "核心要点",
+            "items": [
+              "<strong>五个文档说明支持工具调用的模型:</strong> Gemma 4 26B、GLM-4.7-Flash、Qwen3 32B、Qwen3-Coder 30B、Llama 3.3 70B。",
+              "<strong>24GB设备的默认选择是Gemma 4 26B:</strong> 原生函数调用,Apache 2.0,Ollama中16–19GB。",
+              "<strong>长上下文选GLM-4.7-Flash:</strong> 30B级MoE模型,MIT许可,Ollama中198K上下文。",
+              "<strong>代码任务选Qwen3-Coder 30B:</strong> 模型卡介绍了配合Cline等平台的智能体编程。",
+              "<strong>Llama 3.3 70B需要大型硬件:</strong> Ollama中Q4_K_M为43GB。",
+              "<strong>依赖之前先测试:</strong> 用模型文档给出的模板运行您自己的工具。"
             ]
           },
           {
-            type: 'list',
-            h2: '核心要点（续）',
-            items: [
-              '<strong>Qwen3-Coder 30B是最佳代码工具调用模型。</strong>代码MCP工具（replace_in_file、read_file）约96%；非代码服务器上较弱。',
-              '<strong>7B以下的模型输出格式错误的调用。</strong>没有显式工具调用训练的通用模型也不例外，无论大小。失败在于模型，不在于框架。',
-              '<strong>Q4_K_M是生产环境的最低标准。</strong>Q3及以下在聊天质量之前先降低工具调用可靠性。',
-              '<strong>可靠性在智能体循环中累积。</strong>8步×95%/调用 ≈ 66%端到端成功率。保持计划范围短，使用审批门控。'
+            "type": "list",
+            "h2": "推荐是如何得出的",
+            "intro": "<strong>这些是依据公开文档的编辑推荐。PromptQuorum没有对这些模型做过测试或基准评测。</strong> 依据见“来源”所列页面。",
+            "items": [
+              "<strong>工具支持:</strong> 模型卡中的说明,或Ollama模型库中的<code>tools</code>标签。",
+              "<strong>大小与上下文:</strong> 2026年12月26日Ollama模型库所列数值。",
+              "<strong>许可与侧重:</strong> 按开发方描述,例如代码或长上下文。",
+              "<strong>性能数字:</strong> 仅来自第三方测试,并注明作者和配置。"
             ]
           },
           {
-            type: 'list',
-            h2: '工具调用对本地模型意味着什么',
-            intro: '工具调用是LLM输出结构化JSON，包含工具名称和匹配其模式的参数——将聊天模型转变为智能体的能力。',
-            items: [
-              '<strong>模型需要的能力：</strong>读取工具模式，判断请求是否映射到工具调用，输出框架无需启发式即可解析的结构化响应。',
-              '<strong>线路格式变化；能力不变。</strong>在OpenAI JSON工具上可靠的模型通常在Cline XML和MCP JSON-RPC上也可靠。',
-              '<strong>工具调用训练是成本最低、影响最高的后训练步骤。</strong>Gemma 3→4、Qwen2.5→Qwen3、Llama 3→3.3的跨越都反映了显式工具调用微调。',
-              '<strong>累积很重要：</strong>8步×95%每步 = ~66%端到端成功。有审批门控的框架在真实任务上优于自主智能体。'
-            ]
-          },
-          {
-            type: 'table',
-            h2: '五个工具调用模型直接比较',
-            columns: ['模型', 'VRAM (Q4_K_M)', '格式正确率', '最适合', '失败模式'],
-            rows: [
-              { '模型': 'Gemma 4 27B', 'VRAM (Q4_K_M)': '~16 GB', '格式正确率': '~95%', '最适合': '通用用途，24 GB显卡', '失败模式': '链式调用时保守' },
-              { '模型': 'GLM-4.7 32B', 'VRAM (Q4_K_M)': '~20 GB', '格式正确率': '~94%', '最适合': '长上下文（原生128K）', '失败模式': '长输入时参数截断' },
-              { '模型': 'Qwen3 32B', 'VRAM (Q4_K_M)': '~20 GB', '格式正确率': '~93%', '最适合': '全能：通用+轻量代码', '失败模式': 'Cline中偶发XML格式错误' },
-              { '模型': 'Qwen3-Coder 30B', 'VRAM (Q4_K_M)': '~18 GB', '格式正确率': '~96%代码/~91%其他', '最适合': '编码智能体（Cline）', '失败模式': '非代码服务器上较弱' },
-              { '模型': 'Llama 3.3 70B', 'VRAM (Q4_K_M)': '~42 GB', '格式正确率': '~97%', '最适合': '硬件充足时可靠性最高', '失败模式': '速度慢——长循环痛苦' }
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Gemma 4 27B — 默认选择',
-            intro: '同尺寸中最佳的工具调用训练。大多数团队应该先安装这个。',
-            items: [
-              '<strong>优势：</strong>严格遵守模式（低格式错误率），良好的工具选择推理，Q4_K_M下适合16 GB统一内存或24 GB VRAM。',
-              '<strong>失败模式：</strong>链式工具调用时保守——有时在Llama 3.3会链式下一个工具的地方请求澄清。监督是目标时是特点。',
-              '<strong>量化：</strong>Q4_K_M。Q5_K_M不会显著改善工具调用可靠性——额外VRAM用于更长上下文更好。',
-              '<strong>使用场景：</strong>文档处理、邮件分类、文件系统和数据库MCP工作。没有特定原因时的默认选择。'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'GLM-4.7 32B、Qwen3 32B、Qwen3-Coder 30B',
-            items: [
-              '<strong>GLM-4.7 32B — 长上下文选择。</strong>原生128K上下文（无绳索缩放伪影）。适合合规报告、长时间转录、完整代码库读取。失败模式：非常长输入时偶发参数截断。',
-              '<strong>Qwen3 32B — 全能备选。</strong>在全部四个MCP服务器上表现一致，推理能力良好，24 GB下长循环速度足够。"团队统一模型"的选择。',
-              '<strong>Qwen3-Coder 30B — 代码选择。</strong>代码工具最高比率（~96%）——replace_in_file、read_file、代码感知浏览器操作、GitHub PR。在sqlite和puppeteer上降至~91%。',
-              '<strong>三个模型</strong>均能在Q4_K_M下舒适地运行于24 GB VRAM，并可靠地处理并行工具调用。'
-            ]
-          },
-          {
-            type: 'list',
-            h2: 'Llama 3.3 70B — 可靠性最高',
-            intro: '2026年开源权重生态系统中最可靠的工具调用模型。仅在硬件匹配时使用。',
-            items: [
-              '<strong>优势：</strong>在所有四个MCP服务器上~97%格式正确调用率，最强的链式调用可靠性，对混乱输入具有鲁棒性。',
-              '<strong>失败模式：</strong>速度。Q4_K_M下单个L40S 48 GB约10–15 tokens/s。即使每次调用可靠，长智能体循环也感觉很慢。',
-              '<strong>硬件：</strong>Q4_K_M下约42 GB VRAM。适合单个L40S 48 GB或双RTX 3090分布式推理。运行于64 GB以上统一内存的Apple M系列。',
-              '<strong>使用场景：</strong>合规报告、法律审查、异常处理——可靠性比速度更重要的工作流。'
-            ]
-          },
-          {
-            type: 'list',
-            h2: '工具调用不适合的模型',
-            intro: '三类模型无论框架如何都以同样方式失败。换模型，不要换框架。',
-            items: [
-              '<strong>7B以下的模型</strong>（Llama 3.2 1B/3B、Phi-3 Mini、Gemma 2 2B）：超过简单单步任务就输出格式错误的调用。',
-              '<strong>没有工具调用训练的通用模型：</strong>大多数7B–13B聊天模型没有显式工具调用微调，会将调用转述为散文或发明不存在的工具。',
-              '<strong>可靠模型的过度量化版本：</strong>Q3和IQ量化在聊天质量之前先降低工具调用可靠性。',
-              '<strong>症状：</strong>Cline中XML格式错误、Aider中SEARCH/REPLACE被改写、循环停滞。这些是模型失败以不同框架形式呈现的结果。'
-            ]
-          },
-          {
-            type: 'table',
-            h2: '工具调用格式比较',
-            columns: ['格式', '使用场景', '严格程度', '容错性'],
-            rows: [
-              { '格式': 'OpenAI Tools (JSON)', '使用场景': 'OpenAI API', '严格程度': '模式验证', '容错性': '显示错误，模型重试' },
-              { '格式': 'Cline XML块', '使用场景': 'Cline VS Code扩展', '严格程度': '非常严格', '容错性': '循环卡住；小模型最先在此失败' },
-              { '格式': 'MCP JSON-RPC 2.0', '使用场景': 'Goose、Cline、LM Studio', '严格程度': '模式验证', '容错性': '显示错误，重试；生态系统标准' },
-              { '格式': 'Aider SEARCH/REPLACE', '使用场景': 'Aider CLI', '严格程度': '逐字模式匹配', '容错性': '拒绝并重试；小模型改写后失败' }
-            ]
-          },
-          {
-            type: 'comparison',
-            h2: '按VRAM预算选择',
-            line1: '24 GB → Gemma 4 27B（通用）· GLM-4.7 32B（长上下文）· Qwen3-Coder 30B（代码）',
-            line2: '48 GB以上 → Llama 3.3 70B（可靠性最高，速度最慢）',
-            tip: 'Q4_K_M是生产环境的最低标准。VRAM紧张时：选择Q4的小模型优于Q3的大模型——工具调用可靠性在聊天质量之前下降。'
-          },
-          {
-            type: 'numbered',
-            h2: '选择工具调用模型的常见错误',
-            items: [
-              '<strong>将工具调用失败归咎于框架。</strong>格式错误的XML、改写的SEARCH块——相同问题以不同框架形式呈现。先换模型。',
-              '<strong>为小显卡过度量化。</strong>27B的Q3通常比下一尺寸的Q4_K_M更差。将模型和量化作为一对选择。',
-              '<strong>为"简单"工具调用使用小型通用模型。</strong>提示中简单对没有工具调用训练的7B来说并不简单。',
-              '<strong>忽视链式调用的累积效应。</strong>8步×95%每步 = ~66%端到端成功。计划范围保持短，使用审批门控。',
-              '<strong>追求排行榜分数而非MCP可靠性。</strong>BFCL和ToolBench是有用的信号，但与实际MCP服务器工作负载不是1:1的关系。'
-            ]
-          },
-          {
-            type: 'faq',
-            h2: '常见问题',
-            faqs: [
+            "type": "table",
+            "h2": "直接比较：2026年5个工具调用模型",
+            "columns": [
+              "模型",
+              "下载大小(Ollama)",
+              "上下文(Ollama)",
+              "编辑推荐用途"
+            ],
+            "rows": [
               {
-                q: '2026年哪个本地模型的工具调用成功率最高？',
-                a: 'Llama 3.3 70B（~97%）。需要48 GB以上VRAM。24 GB显卡：Gemma 4 27B（通用）、GLM-4.7 32B（长上下文）、Qwen3-Coder 30B（代码）。'
+                "模型": "Gemma 4 26B",
+                "下载大小(Ollama)": "16–19 GB",
+                "上下文(Ollama)": "256K",
+                "编辑推荐用途": "通用智能体,24GB"
               },
               {
-                q: 'Gemma 4 27B无需特殊提示技巧即可工作吗？',
-                a: '是的。直接从标准聊天格式输出干净的函数调用JSON和Cline XML——无需JSON-mode包装器或特殊系统提示咒语。'
+                "模型": "GLM-4.7-Flash",
+                "下载大小(Ollama)": "19 GB",
+                "上下文(Ollama)": "198K",
+                "编辑推荐用途": "长输入"
               },
               {
-                q: '量化版本在工具调用上性能更差吗？',
-                a: '是的，工具调用可靠性在聊天质量之前先降低。Q4_K_M是最低标准。Q3的Gemma 4是明显更差的工具调用模型，即使聊天基准看起来相当。'
+                "模型": "Qwen3 32B",
+                "下载大小(Ollama)": "20 GB",
+                "上下文(Ollama)": "40K",
+                "编辑推荐用途": "通用备选"
+              },
+              {
+                "模型": "Qwen3-Coder 30B",
+                "下载大小(Ollama)": "19 GB",
+                "上下文(Ollama)": "256K",
+                "编辑推荐用途": "编程智能体"
+              },
+              {
+                "模型": "Llama 3.3 70B",
+                "下载大小(Ollama)": "43 GB",
+                "上下文(Ollama)": "128K",
+                "编辑推荐用途": "大型硬件,48GB+"
               }
             ]
           },
           {
-            type: 'faq',
-            h2: '常见问题（续）',
-            faqs: [
+            "type": "list",
+            "h2": "Gemma 4 26B:24GB设备的默认选择",
+            "intro": "<strong>我们建议首先安装Gemma 4 26B。</strong> Google的模型卡说明支持原生函数调用,Ollama模型库标有<code>tools</code>标签。",
+            "items": [
+              "<strong>文档参数:</strong> 26B A4B(混合专家),256K上下文,Apache 2.0。",
+              "<strong>大小:</strong> Ollama中16–19GB,因此24GB显卡留给上下文的空间有限。",
+              "<strong>适用场景:</strong> 通用智能体、文档处理、邮件分类、文件与数据库工具。",
+              "<strong>配置较低的机器:</strong> Gemma 4 12B在Ollama中约8GB。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "GLM-4.7-Flash:长上下文之选",
+            "intro": "<strong>输入很长时,我们选GLM-4.7-Flash。</strong> 它是30B级混合专家模型;Ollama模型库列出198K上下文和<code>tools</code>标签。",
+            "items": [
+              "<strong>文档参数:</strong> MIT许可;模型卡给出vLLM使用的<code>glm47</code>解析器。",
+              "<strong>大小:</strong> Ollama中Q4_K_M为19GB;长上下文需要多得多的内存。",
+              "<strong>第三方结果:</strong> jdhodges的测试(2026年3月19日)报告40个用例通过95%。",
+              "<strong>适用场景:</strong> 长文档和大型代码库上的智能体任务。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3 32B:通用备选",
+            "intro": "<strong>Qwen3 32B适合兼顾通用工作与少量代码的场景。</strong> 其模型卡称Qwen3擅长工具调用。",
+            "items": [
+              "<strong>文档参数:</strong> Apache 2.0;模型卡称原生32K上下文,使用YaRN可达131K。",
+              "<strong>大小:</strong> Ollama中20GB。",
+              "<strong>工具链:</strong> 模型卡推荐Qwen-Agent,它负责工具调用模板和解析器。",
+              "<strong>适用场景:</strong> 用一个模型处理混合任务。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Qwen3-Coder 30B:代码之选",
+            "intro": "<strong>面向代码的智能体工作,我们选Qwen3-Coder 30B。</strong> 模型卡介绍了智能体编程、对Cline等平台的支持以及专门的函数调用格式。",
+            "items": [
+              "<strong>文档参数:</strong> Apache 2.0,原生256K上下文。",
+              "<strong>大小:</strong> Ollama中Q4_K_M为19GB。",
+              "<strong>内存:</strong> 模型卡建议内存不足时缩短上下文。",
+              "<strong>适用场景:</strong> 编程智能体、仓库重构、调试。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Llama 3.3 70B:大型选项",
+            "intro": "<strong>只有硬件足够时才值得尝试Llama 3.3 70B。</strong> Ollama模型库标有<code>tools</code>标签。",
+            "items": [
+              "<strong>大小:</strong> Ollama中Q4_K_M为43GB,128K上下文。",
+              "<strong>硬件:</strong> 需准备48GB以上显存,或64GB以上统一内存。",
+              "<strong>第三方结果:</strong> Docker(2025年6月30日)给出的工具选择F1为0.607,低于同一测试中Qwen3 14B的0.971。",
+              "<strong>适用场景:</strong> 已用自身任务验证过的大型配置。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "工具调用不工作的模型",
+            "intro": "<strong>三种情况常导致工具调用失败。</strong> 在归咎于框架之前先检查它们。",
+            "items": [
+              "<strong>很小的模型。</strong> 公开测试结果差异很大;把7B以下模型用于多步计划前,请先用自己的工具验证。",
+              "<strong>没有文档支持的模型。</strong> 若无<code>tools</code>标签或模型卡说明,调用可能以纯文本输出。",
+              "<strong>过度量化。</strong> 建议从Q4_K_M开始。Docker称,在两种版本都测过的模型上,量化与未量化版本没有显著差异。",
+              "<strong>聊天模板或解析器错误:</strong> 调用以纯文本返回或无法解析。见下文运行时层。"
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "工具调用模型选择中常见错误",
+            "items": [
+              "<strong>错误1: 因工具调用故障责怪工具框架。</strong> 症状（格式错误XML、转述SEARCH块、不匹配开放文件的围栏代码）在工具框架间以不同表面形式显示；原因通常是缺少工具调用训练的模型。首先切换模型；仅在确认模型在其他地方可靠工具调用时切换工具框架。",
+              "<strong>错误2:为塞进小显卡而过度量化。</strong> 应把模型与量化级别一起选择,并用自己的任务比较低位大模型与Q4_K_M小模型。",
+              "<strong>错误3:以为“简单”的工具调用任何小模型都能完成。</strong> 即使单步任务,也要用实际使用的模型和模板验证。",
+              "<strong>错误4: 忽略链式工具调用复合。</strong> 95%复合跨代理循环步骤。8步任务在95%处成功~66%的时间。为复合计划——保持计划地平线短、使用批准网关并倾向于最小可靠模型处理最长现实地平线。",
+              "<strong>错误5:追逐排行榜数字而忽视MCP可靠性。</strong> 公开基准(BFCL、ToolBench)有参考价值,但不能直接套用到MCP服务器任务。真正的基准是您的实际工作。"
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "常见问题",
+            "faqs": [
               {
-                q: '哪个模型最好地处理并行函数调用？',
-                a: 'Llama 3.3 70B领先。Gemma 4 27B和Qwen3 32B紧随其后。Qwen3-Coder 30B在并行调用上较弱——代码微调偏向顺序编辑。实践中链式调用比并行调用更常见。'
+                "q": "2026年本地工具调用中最高成功率的模型是什么？",
+                "a": "我们不发布自有成功率。公开测试中,jdhodges(2026年3月19日)报告在40个用例上Qwen3.5 4B为97.5%、GLM-4.7-Flash为95%,Docker(2025年6月30日)报告Qwen3 14B的F1为0.971。两者指标不同,请用自己的工具测试候选模型。"
               },
               {
-                q: '能否微调较小的模型以改善工具调用？',
-                a: '技术上可能，但很少值得。五个可靠模型具有来自原始实验室的工具调用训练。社区LoRA在较小基础模型上通常无法达到相同水平。'
-              },
-              {
-                q: '工具调用能在纯CPU设置上工作吗？',
-                a: '技术上可以，实际上很痛苦。32 GB CPU上的27B模型约1–3 tokens/s。CPU-only用于评估；生产智能体需要GPU或Apple Silicon。'
+                "q": "工具调用最佳的小型本地模型是哪个？",
+                "a": "编辑推荐:24GB显卡用Gemma 4 26B(Ollama中16–19GB),代码类工具用Qwen3-Coder 30B(19GB)。16GB机器可试Gemma 4 12B(Ollama中约8GB)等更小模型。Llama 3.2 3B(2GB)可做简单分类,用于工具调用前请先验证。"
               }
             ]
           },
           {
-            type: 'cta',
-            h2: '从Gemma 4 27B开始',
-            body: '拉取模型，连接到文件系统MCP服务器，运行真实任务。如果智能体循环卡住，先检查模型——不是框架。',
-            cta: '免费试用 PromptQuorum',
-            href: 'https://www.promptquorum.com'
+            "type": "cta",
+            "h2": "从Gemma 4 26B开始",
+            "body": "拉取模型,连接文件系统MCP服务器,运行一个真实任务。若循环停滞,检查模型、模板和解析器。",
+            "cta": "免费试用PromptQuorum",
+            "href": "https://www.promptquorum.com"
           }
         ]
       }
