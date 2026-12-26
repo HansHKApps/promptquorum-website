@@ -28,7 +28,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             'No internet access for the model process',
             'Model files verified via SHA-256 before loading',
-            'API endpoints bound to localhost only, and the tool kept current (Ollama 0.17.1 or later fixes CVE-2026-7482; no fix for the two Windows updater flaws had been confirmed at disclosure)',
+            'API endpoints bound to localhost only, and the tool kept current (Ollama 0.17.1 or later fixes CVE-2026-7482; on Windows use 0.23.3 or later, which hardens the update flow)',
             'Prompt logs stored encrypted or disabled entirely',
             'No third-party plugins without source review',
           ],
@@ -168,7 +168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**CVE-2026-7482 ("Bleeding Llama"):** a heap out-of-bounds read in Ollama\'s GGUF model loader, fixed in Ollama 0.17.1; [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) reports a CVSS score of 9.1. An unauthenticated attacker who can reach the API can upload a crafted GGUF file and read process memory, which can include environment variables, API keys and conversation data. An install bound to localhost is not reachable from the network; exposed instances are.',
-            '**CVE-2026-42248 and CVE-2026-42249 (CVSS 4.0 7.7 from CERT Polska; NVD rates both 9.8 under CVSS 3.1):** the Ollama for Windows updater does not verify the update binary and builds its staging path from HTTP response headers. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) lists versions 0.12.10 through 0.17.5 and named no patched release at disclosure; other reports give a higher upper bound. An attacker needs control of the update server the client contacts. Until a fix is confirmed in the Ollama release notes, Windows users can turn off automatic updates and install new versions manually from the official download.',
+            '**CVE-2026-42248 and CVE-2026-42249 (CVSS 4.0 7.7 from CERT Polska; NVD rates both 9.8 under CVSS 3.1):** the Ollama for Windows updater does not verify the update binary and builds its staging path from HTTP response headers. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) lists versions 0.12.10 through 0.17.5 and named no patched release at disclosure; other reports give a higher upper bound. An attacker needs control of the update server the client contacts. Ollama 0.23.3 (12 May 2026) includes a change that hardens the Windows update flow ([PR #16100](https://github.com/ollama/ollama/pull/16100)); its release notes do not name the two CVE numbers. Windows users should run 0.23.3 or later, or turn off automatic updates and install new versions manually from the official download.',
             '**How to check your setup:** run `ollama --version` and update if it is below 0.17.1. Confirm `OLLAMA_HOST` is not set to 0.0.0.0, then try to reach port 11434 from another device on your network; the connection should be refused.',
           ],
         },
@@ -179,7 +179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Many local tools share one inference engine, so a bug in that engine can matter beyond a single app.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) describes llama.cpp as a backend or integration layer for Ollama, LM Studio, Jan and GPT4All, and reports 10 llama.cpp vulnerabilities from Cyera research presented in connection with DEF CON 34.',
           ],
           items: [
-            '**CVE-2026-43631 and CVE-2026-43632:** two use-after-free flaws in llama-server, each scored CVSS 4.0 9.2 in the [NVD entry](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, high attack complexity). The NVD text lists llama.cpp builds b7492 through b9060 and says they are triggered when llama-server runs with `--sleep-idle-seconds`; an attacker who can reach such a server could crash it or potentially run code. Cyera says both CVSS 9.2 flaws were among the five still unpatched at its most recent check.',
+            '**CVE-2026-43631 and CVE-2026-43632:** two use-after-free flaws in llama-server, each scored CVSS 4.0 9.2 in the [NVD entry](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, high attack complexity). The NVD text lists llama.cpp builds b7492 through b9060 and says they are triggered when llama-server runs with `--sleep-idle-seconds`; an attacker who can reach such a server could crash it or potentially run code. Cyera says both CVSS 9.2 flaws were among the five still unpatched at its most recent check. That [check of 1 June 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) used build b9445, newer than the NVD range, so the sources disagree on whether updating alone fixes them.',
             '**How far it reaches:** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) lists the ten findings across the Android JNI wrapper, the llama-server HTTP lifecycle and GGUF metadata handling, and eSecurity Planet reports that five were still unpatched in a June 2026 assessment. Whether a desktop app is affected depends on whether it bundles an affected build and exposes llama-server, so check the vendor\'s release notes and the [llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases) instead of relying on this snapshot.',
             '**What to do:** if you run llama-server yourself, leave `--sleep-idle-seconds` off on any server that untrusted clients can reach, put authentication in front of it instead of binding it to 0.0.0.0, and do not restore saved state or KV-cache files from sources you do not trust. These mitigations come from eSecurity Planet; for desktop apps, keep them on a current release and keep the API port closed to other devices.',
           ],
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**Application telemetry**: LM Studio states in its privacy policy that it includes no telemetry or user-specific tracking, but update checks send app version, build, OS and IP address, and model search queries are anonymized. GPT4All telemetry is opt-in. Other tools may collect usage analytics, so verify with a firewall.',
-            '**Model download sources**: malicious GGUF files can contain code that executes during model loading in vulnerable inference engines. An unverified model file is a supply chain risk.',
+            '**Model download sources**: malicious GGUF files can exploit parser bugs in vulnerable inference engines. An unverified model file is a supply chain risk.',
             '**Network exposure**: Ollama\'s API server is accessible to any process on your machine. If misconfigured with `OLLAMA_HOST=0.0.0.0`, it becomes accessible to your entire network without authentication.',
           ],
         },
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'Can a local LLM access my files or the internet?',
-              a: 'Not by itself -- the model itself is a static file that generates text. A model file by itself only produces text; a vulnerable loader, or tools you give the model, can read files or use the network. However, the inference tool running the model (Ollama, LM Studio) has normal OS-level access. Some tools include features that do read files -- such as GPT4All\'s LocalDocs or LM Studio\'s file attachment feature. These features are opt-in and explicitly documented.',
+              a: 'Not by itself. A model file by itself only produces text; a vulnerable loader, or tools you give the model, can read files or use the network. However, the inference tool running the model (Ollama, LM Studio) has normal OS-level access. Some tools include features that do read files -- such as GPT4All\'s LocalDocs or LM Studio\'s file attachment feature. These features are opt-in and explicitly documented.',
             },
             {
               q: 'Is it safe to use a local LLM with HIPAA-covered data?',
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Is Ollama safe to use?',
-              a: 'Yes for local prompts, if you keep it updated and off the network. Ollama states it does not see your prompts or data when you run locally, and it binds to 127.0.0.1 by default. Vulnerabilities are the main risk: CVE-2026-7482 affected versions before 0.17.1 and was exploitable through a reachable API, and two Windows updater flaws (CVE-2026-42248 and CVE-2026-42249) were reported in 2026. Update, keep port 11434 closed to other devices and check the release notes for updater fixes.',
+              a: 'Yes for local prompts, if you keep it updated and off the network. Ollama states it does not see your prompts or data when you run locally, and it binds to 127.0.0.1 by default. Vulnerabilities are the main risk: CVE-2026-7482 affected versions before 0.17.1 and was exploitable through a reachable API, and two Windows updater flaws (CVE-2026-42248 and CVE-2026-42249) were reported in 2026. Update (on Windows to 0.23.3 or later, which hardens the update flow) and keep port 11434 closed to other devices.',
             },
             {
               q: 'How do I prevent Ollama from being accessed by other devices on my network?',
@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Do the llama.cpp vulnerabilities make LM Studio, Ollama, Jan or GPT4All unsafe?',
-              a: 'Not automatically. The two CVSS 9.2 flaws (CVE-2026-43631 and CVE-2026-43632) are in llama-server and, per the NVD, apply to builds b7492 through b9060 when `--sleep-idle-seconds` is enabled and an attacker can reach the server. Whether a desktop app is affected depends on the llama.cpp build it bundles and whether it exposes a server. Keep the app on a current release, keep API ports closed to other devices and read the vendor release notes. This is general information, not a security audit. Cyera says both CVSS 9.2 flaws were among the five still unpatched at its most recent check.',
+              a: 'Not automatically. The two CVSS 9.2 flaws (CVE-2026-43631 and CVE-2026-43632) are in llama-server and, per the NVD, apply to builds b7492 through b9060 when `--sleep-idle-seconds` is enabled and an attacker can reach the server. Whether a desktop app is affected depends on the llama.cpp build it bundles and whether it exposes a server. Keep the app on a current release, keep API ports closed to other devices and read the vendor release notes. This is general information, not a security audit. Cyera says both CVSS 9.2 flaws were among the five still unpatched at its most recent check. That [check of 1 June 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) used build b9445, newer than the NVD range, so the sources disagree on whether updating alone fixes them.',
             },
           ],
         },
@@ -485,7 +485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         description: '12-step checklist for local LLM privacy in 2026: model provenance, telemetry opt-out, network isolation, disk encryption, and access controls.',
         url: 'https://www.promptquorum.com/local-llms/local-llm-security-privacy-checklist',
         datePublished: '2026-04-04',
-        dateModified: '2026-12-18',
+        dateModified: '2026-12-24',
         author: {
           '@type': 'Person',
           name: 'Hans Kuepper',
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Can a local LLM access my files or the internet?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Not by itself -- the model itself is a static file that generates text. A model file by itself only produces text; a vulnerable loader, or tools you give the model, can read files or use the network. However, the inference tool running the model (Ollama, LM Studio) has normal OS-level access. Some tools include features that do read files -- such as GPT4All\'s LocalDocs or LM Studio\'s file attachment feature. These features are opt-in and explicitly documented.',
+              text: 'Not by itself. A model file by itself only produces text; a vulnerable loader, or tools you give the model, can read files or use the network. However, the inference tool running the model (Ollama, LM Studio) has normal OS-level access. Some tools include features that do read files -- such as GPT4All\'s LocalDocs or LM Studio\'s file attachment feature. These features are opt-in and explicitly documented.',
             },
           },
           {
@@ -610,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Is Ollama safe to use?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes for local prompts, if you keep it updated and off the network. Ollama states it does not see your prompts or data when you run locally, and it binds to 127.0.0.1 by default. Vulnerabilities are the main risk: CVE-2026-7482 affected versions before 0.17.1 and was exploitable through a reachable API, and two Windows updater flaws (CVE-2026-42248 and CVE-2026-42249) were reported in 2026. Update, keep port 11434 closed to other devices and check the release notes for updater fixes.',
+              text: 'Yes for local prompts, if you keep it updated and off the network. Ollama states it does not see your prompts or data when you run locally, and it binds to 127.0.0.1 by default. Vulnerabilities are the main risk: CVE-2026-7482 affected versions before 0.17.1 and was exploitable through a reachable API, and two Windows updater flaws (CVE-2026-42248 and CVE-2026-42249) were reported in 2026. Update (on Windows to 0.23.3 or later, which hardens the update flow) and keep port 11434 closed to other devices.',
             },
           },
           {
@@ -642,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Do the llama.cpp vulnerabilities make LM Studio, Ollama, Jan or GPT4All unsafe?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Not automatically. The two CVSS 9.2 flaws (CVE-2026-43631 and CVE-2026-43632) are in llama-server and, per the NVD, apply to builds b7492 through b9060 when `--sleep-idle-seconds` is enabled and an attacker can reach the server. Whether a desktop app is affected depends on the llama.cpp build it bundles and whether it exposes a server. Keep the app on a current release, keep API ports closed to other devices and read the vendor release notes. This is general information, not a security audit. Cyera says both CVSS 9.2 flaws were among the five still unpatched at its most recent check.',
+              text: 'Not automatically. The two CVSS 9.2 flaws (CVE-2026-43631 and CVE-2026-43632) are in llama-server and, per the NVD, apply to builds b7492 through b9060 when `--sleep-idle-seconds` is enabled and an attacker can reach the server. Whether a desktop app is affected depends on the llama.cpp build it bundles and whether it exposes a server. Keep the app on a current release, keep API ports closed to other devices and read the vendor release notes. This is general information, not a security audit. Cyera says both CVSS 9.2 flaws were among the five still unpatched at its most recent check. That [check of 1 June 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) used build b9445, newer than the NVD range, so the sources disagree on whether updating alone fixes them.',
             },
           },
         ],
@@ -794,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 ("Bleeding Llama"):** una lectura fuera de límites en el heap del cargador de modelos GGUF de Ollama, corregida en Ollama 0.17.1; [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) informa de una puntuación CVSS de 9.1. Un atacante sin autenticación que pueda alcanzar la API puede subir un archivo GGUF manipulado y leer la memoria del proceso, que puede incluir variables de entorno, claves de API y datos de conversaciones. Una instalación enlazada a localhost no es accesible desde la red; las instancias expuestas sí.',
-          '**CVE-2026-42248 y CVE-2026-42249 (CVSS 4.0 7.7 según CERT Polska; NVD puntúa ambas con 9.8 en CVSS 3.1):** el actualizador de Ollama para Windows no verifica el binario de actualización y construye su ruta de preparación a partir de las cabeceras de la respuesta HTTP. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) enumera las versiones 0.12.10 a 0.17.5 y no indicó ninguna versión corregida en el momento de la divulgación; otros informes dan un límite superior mayor. El atacante necesita controlar el servidor de actualizaciones con el que contacta el cliente. Hasta que se confirme una corrección en las notas de versión de Ollama, los usuarios de Windows pueden desactivar las actualizaciones automáticas e instalar las nuevas versiones manualmente desde la descarga oficial.',
+          '**CVE-2026-42248 y CVE-2026-42249 (CVSS 4.0 7.7 según CERT Polska; NVD puntúa ambas con 9.8 en CVSS 3.1):** el actualizador de Ollama para Windows no verifica el binario de actualización y construye su ruta de preparación a partir de las cabeceras de la respuesta HTTP. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) enumera las versiones 0.12.10 a 0.17.5 y no indicó ninguna versión corregida en el momento de la divulgación; otros informes dan un límite superior mayor. El atacante necesita controlar el servidor de actualizaciones con el que contacta el cliente. Ollama 0.23.3 (12 de mayo de 2026) incluye un cambio que refuerza el proceso de actualización en Windows ([PR #16100](https://github.com/ollama/ollama/pull/16100)); sus notas de versión no mencionan los dos números CVE. Los usuarios de Windows deben usar la 0.23.3 o posterior, o desactivar las actualizaciones automáticas e instalar las nuevas versiones manualmente desde la descarga oficial.',
           '**Cómo comprobar tu configuración:** ejecuta `ollama --version` y actualiza si es inferior a 0.17.1. Confirma que `OLLAMA_HOST` no esté establecido en 0.0.0.0 e intenta acceder al puerto 11434 desde otro dispositivo de tu red; la conexión debería ser rechazada.',
         ],
       },
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Muchas herramientas locales comparten el mismo motor de inferencia, así que un error en ese motor puede importar más allá de una sola aplicación.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) describe llama.cpp como un backend o capa de integración de Ollama, LM Studio, Jan y GPT4All, e informa de 10 vulnerabilidades de llama.cpp procedentes de una investigación de Cyera presentada en relación con DEF CON 34.',
         ],
         items: [
-          '**CVE-2026-43631 y CVE-2026-43632:** dos fallos use-after-free en llama-server, cada uno puntuado con CVSS 4.0 9.2 en la [ficha del NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, complejidad de ataque alta). El texto del NVD indica los builds de llama.cpp b7492 a b9060 y que se activan cuando llama-server se ejecuta con `--sleep-idle-seconds`; un atacante que alcance ese servidor podría bloquearlo o, potencialmente, ejecutar código. Cyera indica que los dos fallos con CVSS 9.2 estaban entre los cinco aún sin parche en su última comprobación.',
+          '**CVE-2026-43631 y CVE-2026-43632:** dos fallos use-after-free en llama-server, cada uno puntuado con CVSS 4.0 9.2 en la [ficha del NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, complejidad de ataque alta). El texto del NVD indica los builds de llama.cpp b7492 a b9060 y que se activan cuando llama-server se ejecuta con `--sleep-idle-seconds`; un atacante que alcance ese servidor podría bloquearlo o, potencialmente, ejecutar código. Cyera indica que los dos fallos con CVSS 9.2 estaban entre los cinco aún sin parche en su última comprobación. Esa [comprobación del 1 de junio de 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) usó el build b9445, posterior al rango del NVD, por lo que las fuentes no coinciden sobre si basta con actualizar.',
           '**Hasta dónde llega:** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) reparte los diez hallazgos entre el wrapper JNI de Android, el ciclo de vida HTTP de llama-server y el tratamiento de metadatos GGUF, y eSecurity Planet informa de que cinco seguían sin parchear en una evaluación de junio de 2026. Que una aplicación de escritorio esté afectada depende de si incluye un build afectado y expone llama-server, así que consulta las notas de versión del fabricante y las [versiones de llama.cpp](https://github.com/ggml-org/llama.cpp/releases) en lugar de fiarte de esta instantánea.',
           '**Qué hacer:** si ejecutas llama-server tú mismo, deja `--sleep-idle-seconds` desactivado en cualquier servidor al que puedan llegar clientes no confiables, pon autenticación delante en lugar de enlazarlo a 0.0.0.0 y no restaures estados guardados ni archivos de caché KV de fuentes en las que no confíes. Estas mitigaciones proceden de eSecurity Planet; en las aplicaciones de escritorio, mantenlas en una versión actual y el puerto de la API cerrado a otros dispositivos.',
         ],
@@ -818,7 +818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Telemetría de aplicaciones**: LM Studio indica en su política de privacidad que no incluye telemetría ni seguimiento de usuarios, pero las comprobaciones de actualización envían versión de la app, build, sistema operativo y dirección IP, y las búsquedas de modelos van anonimizadas. La telemetría de GPT4All es opt-in. Otras herramientas pueden recopilar análisis de uso; verifica con un firewall.',
-          '**Fuentes de descarga de modelos**: los archivos GGUF maliciosos pueden contener código que se ejecuta durante la carga del modelo en motores de inferencia vulnerables. Un archivo de modelo no verificado es un riesgo de cadena de suministro.',
+          '**Fuentes de descarga de modelos**: los archivos GGUF maliciosos pueden explotar errores del parser en motores de inferencia vulnerables. Un archivo de modelo no verificado es un riesgo de cadena de suministro.',
           '**Exposición de red**: el servidor API de Ollama es accesible para cualquier proceso en tu máquina. Si se configura incorrectamente con `OLLAMA_HOST=0.0.0.0`, se vuelve accesible a toda tu red sin autenticación.',
         ],
       },
@@ -985,7 +985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Puede un LLM local acceder a mis archivos o a internet?',
-            a: 'No por sí solo -- el modelo en sí es un archivo estático que genera texto. Un archivo de modelo por sí solo únicamente genera texto; un cargador vulnerable, o las herramientas que das al modelo, pueden leer archivos o usar la red. Sin embargo, la herramienta de inferencia que ejecuta el modelo (Ollama, LM Studio) tiene acceso normal a nivel de sistema operativo. Algunas herramientas incluyen funciones que sí leen archivos -- como LocalDocs de GPT4All o la función de adjuntar archivos de LM Studio. Estas funciones son opt-in y están explícitamente documentadas.',
+            a: 'No por sí solo. Un archivo de modelo por sí solo únicamente genera texto; un cargador vulnerable, o las herramientas que das al modelo, pueden leer archivos o usar la red. Sin embargo, la herramienta de inferencia que ejecuta el modelo (Ollama, LM Studio) tiene acceso normal a nivel de sistema operativo. Algunas herramientas incluyen funciones que sí leen archivos -- como LocalDocs de GPT4All o la función de adjuntar archivos de LM Studio. Estas funciones son opt-in y están explícitamente documentadas.',
           },
           {
             q: '¿Es seguro usar un LLM local con datos cubiertos por HIPAA?',
@@ -1021,7 +1021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es seguro usar Ollama?',
-            a: 'Sí para prompts locales, si lo mantienes actualizado y fuera de la red. Ollama indica que no ve tus prompts ni tus datos cuando lo ejecutas en local y que se enlaza por defecto a 127.0.0.1. Las vulnerabilidades son el principal riesgo: CVE-2026-7482 afectaba a las versiones anteriores a 0.17.1 y era explotable a través de una API accesible, y en 2026 se informó de dos fallos del actualizador de Windows (CVE-2026-42248 y CVE-2026-42249). Actualiza, mantén el puerto 11434 cerrado a otros dispositivos y consulta las notas de versión por si hay correcciones del actualizador.',
+            a: 'Sí para prompts locales, si lo mantienes actualizado y fuera de la red. Ollama indica que no ve tus prompts ni tus datos cuando lo ejecutas en local y que se enlaza por defecto a 127.0.0.1. Las vulnerabilidades son el principal riesgo: CVE-2026-7482 afectaba a las versiones anteriores a 0.17.1 y era explotable a través de una API accesible, y en 2026 se informó de dos fallos del actualizador de Windows (CVE-2026-42248 y CVE-2026-42249). Actualiza (en Windows a la 0.23.3 o posterior, que refuerza el proceso de actualización) y mantén el puerto 11434 cerrado a otros dispositivos.',
           },
           {
             q: '¿Cómo evito que otros dispositivos en mi red accedan a Ollama?',
@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Hacen las vulnerabilidades de llama.cpp que LM Studio, Ollama, Jan o GPT4All sean inseguros?',
-            a: 'No automáticamente. Los dos fallos con CVSS 9.2 (CVE-2026-43631 y CVE-2026-43632) están en llama-server y, según el NVD, afectan a los builds b7492 a b9060 cuando `--sleep-idle-seconds` está activado y un atacante alcanza el servidor. Que una aplicación de escritorio esté afectada depende del build de llama.cpp que incluya y de si expone un servidor. Mantén la aplicación actualizada, los puertos de API cerrados a otros dispositivos y lee las notas de versión del fabricante. Es información general, no una auditoría de seguridad. Cyera indica que los dos fallos con CVSS 9.2 estaban entre los cinco aún sin parche en su última comprobación.',
+            a: 'No automáticamente. Los dos fallos con CVSS 9.2 (CVE-2026-43631 y CVE-2026-43632) están en llama-server y, según el NVD, afectan a los builds b7492 a b9060 cuando `--sleep-idle-seconds` está activado y un atacante alcanza el servidor. Que una aplicación de escritorio esté afectada depende del build de llama.cpp que incluya y de si expone un servidor. Mantén la aplicación actualizada, los puertos de API cerrados a otros dispositivos y lee las notas de versión del fabricante. Es información general, no una auditoría de seguridad. Cyera indica que los dos fallos con CVSS 9.2 estaban entre los cinco aún sin parche en su última comprobación. Esa [comprobación del 1 de junio de 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) usó el build b9445, posterior al rango del NVD, por lo que las fuentes no coinciden sobre si basta con actualizar.',
           },
         ],
       },
@@ -1111,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Lista de 12 pasos para la privacidad de LLMs locales en 2026: procedencia del modelo, opt-out de telemetría, aislamiento de red, cifrado de disco y controles de acceso.',
       url: 'https://www.promptquorum.com/es/local-llms/local-llm-security-privacy-checklist',
       datePublished: '2026-04-04',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -1164,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Puede un LLM local acceder a mis archivos o a internet?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No por sí solo -- el modelo en sí es un archivo estático que genera texto. Un archivo de modelo por sí solo únicamente genera texto; un cargador vulnerable, o las herramientas que das al modelo, pueden leer archivos o usar la red. Sin embargo, la herramienta de inferencia que ejecuta el modelo (Ollama, LM Studio) tiene acceso normal a nivel de sistema operativo. Algunas herramientas incluyen funciones que sí leen archivos -- como LocalDocs de GPT4All o la función de adjuntar archivos de LM Studio. Estas funciones son opt-in y están explícitamente documentadas.',
+            text: 'No por sí solo. Un archivo de modelo por sí solo únicamente genera texto; un cargador vulnerable, o las herramientas que das al modelo, pueden leer archivos o usar la red. Sin embargo, la herramienta de inferencia que ejecuta el modelo (Ollama, LM Studio) tiene acceso normal a nivel de sistema operativo. Algunas herramientas incluyen funciones que sí leen archivos -- como LocalDocs de GPT4All o la función de adjuntar archivos de LM Studio. Estas funciones son opt-in y están explícitamente documentadas.',
           },
         },
         {
@@ -1236,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Es seguro usar Ollama?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Sí para prompts locales, si lo mantienes actualizado y fuera de la red. Ollama indica que no ve tus prompts ni tus datos cuando lo ejecutas en local y que se enlaza por defecto a 127.0.0.1. Las vulnerabilidades son el principal riesgo: CVE-2026-7482 afectaba a las versiones anteriores a 0.17.1 y era explotable a través de una API accesible, y en 2026 se informó de dos fallos del actualizador de Windows (CVE-2026-42248 y CVE-2026-42249). Actualiza, mantén el puerto 11434 cerrado a otros dispositivos y consulta las notas de versión por si hay correcciones del actualizador.',
+            text: 'Sí para prompts locales, si lo mantienes actualizado y fuera de la red. Ollama indica que no ve tus prompts ni tus datos cuando lo ejecutas en local y que se enlaza por defecto a 127.0.0.1. Las vulnerabilidades son el principal riesgo: CVE-2026-7482 afectaba a las versiones anteriores a 0.17.1 y era explotable a través de una API accesible, y en 2026 se informó de dos fallos del actualizador de Windows (CVE-2026-42248 y CVE-2026-42249). Actualiza (en Windows a la 0.23.3 o posterior, que refuerza el proceso de actualización) y mantén el puerto 11434 cerrado a otros dispositivos.',
           },
         },
         {
@@ -1268,7 +1268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Hacen las vulnerabilidades de llama.cpp que LM Studio, Ollama, Jan o GPT4All sean inseguros?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No automáticamente. Los dos fallos con CVSS 9.2 (CVE-2026-43631 y CVE-2026-43632) están en llama-server y, según el NVD, afectan a los builds b7492 a b9060 cuando `--sleep-idle-seconds` está activado y un atacante alcanza el servidor. Que una aplicación de escritorio esté afectada depende del build de llama.cpp que incluya y de si expone un servidor. Mantén la aplicación actualizada, los puertos de API cerrados a otros dispositivos y lee las notas de versión del fabricante. Es información general, no una auditoría de seguridad. Cyera indica que los dos fallos con CVSS 9.2 estaban entre los cinco aún sin parche en su última comprobación.',
+            text: 'No automáticamente. Los dos fallos con CVSS 9.2 (CVE-2026-43631 y CVE-2026-43632) están en llama-server y, según el NVD, afectan a los builds b7492 a b9060 cuando `--sleep-idle-seconds` está activado y un atacante alcanza el servidor. Que una aplicación de escritorio esté afectada depende del build de llama.cpp que incluya y de si expone un servidor. Mantén la aplicación actualizada, los puertos de API cerrados a otros dispositivos y lee las notas de versión del fabricante. Es información general, no una auditoría de seguridad. Cyera indica que los dos fallos con CVSS 9.2 estaban entre los cinco aún sin parche en su última comprobación. Esa [comprobación del 1 de junio de 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) usó el build b9445, posterior al rango del NVD, por lo que las fuentes no coinciden sobre si basta con actualizar.',
           },
         },
       ],
@@ -1420,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 ("Bleeding Llama"):** قراءة خارج الحدود في الكومة (heap) داخل محمِّل نماذج GGUF في Ollama، أُصلحت في Ollama 0.17.1؛ يذكر موقع [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) درجة CVSS قدرها 9.1. يمكن لمهاجم غير مصادَق يصل إلى واجهة API رفع ملف GGUF مُعدّ خصيصًا وقراءة ذاكرة العملية، وقد تتضمن متغيرات البيئة ومفاتيح API وبيانات المحادثات. التثبيت المرتبط بـlocalhost لا يمكن الوصول إليه من الشبكة؛ أما النسخ المكشوفة فيمكن الوصول إليها.',
-          '**CVE-2026-42248 وCVE-2026-42249 (درجة CVSS 4.0 تبلغ 7.7 بحسب CERT Polska؛ ويمنحهما NVD درجة 9.8 وفق CVSS 3.1):** لا يتحقق مُحدِّث Ollama لنظام Windows من الملف التنفيذي للتحديث، ويبني مسار التجهيز المؤقت من ترويسات استجابة HTTP. يدرج [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) الإصدارات من 0.12.10 إلى 0.17.5 ولم يذكر إصدارًا مُصلَحًا وقت الإفصاح؛ وتعطي تقارير أخرى حدًا أعلى أكبر. يحتاج المهاجم إلى التحكم في خادم التحديثات الذي يتصل به العميل. إلى أن يُؤكَّد إصلاح في ملاحظات إصدار Ollama، يمكن لمستخدمي Windows تعطيل التحديث التلقائي وتثبيت الإصدارات الجديدة يدويًا من صفحة التنزيل الرسمية.',
+          '**CVE-2026-42248 وCVE-2026-42249 (درجة CVSS 4.0 تبلغ 7.7 بحسب CERT Polska؛ ويمنحهما NVD درجة 9.8 وفق CVSS 3.1):** لا يتحقق مُحدِّث Ollama لنظام Windows من الملف التنفيذي للتحديث، ويبني مسار التجهيز المؤقت من ترويسات استجابة HTTP. يدرج [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) الإصدارات من 0.12.10 إلى 0.17.5 ولم يذكر إصدارًا مُصلَحًا وقت الإفصاح؛ وتعطي تقارير أخرى حدًا أعلى أكبر. يحتاج المهاجم إلى التحكم في خادم التحديثات الذي يتصل به العميل. يتضمن Ollama 0.23.3 (12 مايو 2026) تغييرًا يقوّي آلية التحديث على Windows ([PR #16100](https://github.com/ollama/ollama/pull/16100))، لكن ملاحظات الإصدار لا تذكر رقمي CVE. على مستخدمي Windows تشغيل 0.23.3 أو أحدث، أو تعطيل التحديث التلقائي وتثبيت الإصدارات الجديدة يدويًا من صفحة التنزيل الرسمية.',
           '**كيف تتحقق من إعدادك:** شغّل `ollama --version` وحدّث إذا كان الإصدار أقل من 0.17.1. تأكد من أن `OLLAMA_HOST` غير مضبوط على 0.0.0.0، ثم حاول الوصول إلى المنفذ 11434 من جهاز آخر على شبكتك؛ يجب أن يُرفض الاتصال.',
         ],
       },
@@ -1431,7 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تشترك أدوات محلية كثيرة في محرك استدلال واحد، لذا قد يتجاوز أثر خلل في هذا المحرك تطبيقًا بعينه.** تصف [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) مكتبة llama.cpp بأنها واجهة خلفية أو طبقة تكامل لأدوات Ollama وLM Studio وJan وGPT4All، وتورد 10 ثغرات في llama.cpp من بحث لشركة Cyera عُرض بالتزامن مع مؤتمر DEF CON 34.',
         ],
         items: [
-          '**CVE-2026-43631 وCVE-2026-43632:** ثغرتان من نوع use-after-free في llama-server، تحمل كل منهما درجة CVSS 4.0 تبلغ 9.2 في [سجل NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (درجة CVSS 3.1 تبلغ 8.1 مع تعقيد هجوم مرتفع). يذكر نص NVD إصدارات البناء b7492 إلى b9060 من llama.cpp ويقول إنهما تُفعَّلان عند تشغيل llama-server بالخيار `--sleep-idle-seconds`؛ وقد يتمكن مهاجم يصل إلى خادم كهذا من إيقافه عن العمل أو ربما تنفيذ شيفرة. وتقول Cyera إن الثغرتين بدرجة 9.2 كانتا ضمن الثغرات الخمس التي لم تُرقَّع حتى آخر تحقق لها.',
+          '**CVE-2026-43631 وCVE-2026-43632:** ثغرتان من نوع use-after-free في llama-server، تحمل كل منهما درجة CVSS 4.0 تبلغ 9.2 في [سجل NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (درجة CVSS 3.1 تبلغ 8.1 مع تعقيد هجوم مرتفع). يذكر نص NVD إصدارات البناء b7492 إلى b9060 من llama.cpp ويقول إنهما تُفعَّلان عند تشغيل llama-server بالخيار `--sleep-idle-seconds`؛ وقد يتمكن مهاجم يصل إلى خادم كهذا من إيقافه عن العمل أو ربما تنفيذ شيفرة. وتقول Cyera إن الثغرتين بدرجة 9.2 كانتا ضمن الثغرات الخمس التي لم تُرقَّع حتى آخر تحقق لها. وقد جرى ذلك [التحقق في 1 يونيو 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) على البناء b9445، وهو أحدث من نطاق NVD، ولذا تختلف المصادر بشأن ما إذا كان التحديث وحده يكفي.',
           '**مدى الأثر:** توزّع [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) النتائج العشر على غلاف Android JNI ودورة حياة HTTP في llama-server ومعالجة بيانات GGUF الوصفية، وتفيد eSecurity Planet بأن خمسًا منها كانت لا تزال دون إصلاح في تقييم يونيو 2026. يعتمد تأثر تطبيق سطح المكتب على ما إذا كان يضم بناءً متأثرًا ويكشف llama-server، فراجع ملاحظات إصدار الجهة المطوّرة و[إصدارات llama.cpp](https://github.com/ggml-org/llama.cpp/releases) بدل الاعتماد على هذه اللقطة.',
           '**ما العمل:** إذا كنت تشغّل llama-server بنفسك، فأبقِ الخيار `--sleep-idle-seconds` معطّلًا على أي خادم يمكن لعملاء غير موثوقين الوصول إليه، وضع مصادقة أمامه بدلًا من ربطه بالعنوان 0.0.0.0، ولا تستعد حالات محفوظة أو ملفات ذاكرة KV من مصادر لا تثق بها. هذه التدابير مصدرها eSecurity Planet؛ وفي تطبيقات سطح المكتب أبقِها على إصدار حديث وأبقِ منفذ API مغلقًا أمام الأجهزة الأخرى.',
         ],
@@ -1444,7 +1444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**القياس عن بُعد للتطبيقات**: تنص سياسة خصوصية LM Studio على أنه لا يتضمن قياسًا عن بُعد ولا تتبعًا خاصًا بالمستخدم، لكن فحوصات التحديث ترسل إصدار التطبيق ورقم البناء ونظام التشغيل وعنوان IP، أما استعلامات البحث عن النماذج فمجهولة الهوية. القياس عن بُعد في GPT4All اختياري. قد تجمع أدوات أخرى تحليلات استخدام، فتحقق بجدار حماية.',
-          '**مصادر تنزيل النماذج**: قد تحتوي ملفات GGUF الضارة على شيفرة تُنفَّذ أثناء تحميل النموذج في محركات استدلال ضعيفة. ملف نموذج غير مُتحقق منه يمثّل خطر سلسلة توريد.',
+          '**مصادر تنزيل النماذج**: قد تستغل ملفات GGUF الضارة أخطاء في المحلّل (parser) داخل محركات استدلال ضعيفة. ملف نموذج غير مُتحقق منه يمثّل خطر سلسلة توريد.',
           '**التعرّض للشبكة**: خادم API لـOllama قابل للوصول لأي عملية على جهازك. إذا أُعِدّ بشكل خاطئ بـ`OLLAMA_HOST=0.0.0.0`، يصبح قابلًا للوصول من شبكتك بالكامل دون مصادقة.',
         ],
       },
@@ -1574,27 +1574,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيف تعطّل القياس عن بُعد في أدوات نماذج LLM المحلية؟',
         rows: [
           {
-            Herramienta: '[Ollama](https://ollama.com)',
-            'Telemetría por defecto': 'لا شيء محليًا؛ السحابة اختيارية',
-            'Cómo confirmar/deshabilitar': 'OLLAMA_NO_CLOUD=1 يعطّل ميزات السحابة',
+            'الأداة': '[Ollama](https://ollama.com)',
+            'القياس عن بُعد الافتراضي': 'لا شيء محليًا؛ السحابة اختيارية',
+            'كيفية التأكيد/التعطيل': 'OLLAMA_NO_CLOUD=1 يعطّل ميزات السحابة',
           },
           {
-            Herramienta: '[LM Studio](https://lmstudio.ai)',
-            'Telemetría por defecto': 'لا شيء (السياسة)؛ فحص التحديث يرسل IP',
-            'Cómo confirmar/deshabilitar': 'لا شيء لتعطيله؛ تحقق بجدار حماية',
+            'الأداة': '[LM Studio](https://lmstudio.ai)',
+            'القياس عن بُعد الافتراضي': 'لا شيء (السياسة)؛ فحص التحديث يرسل IP',
+            'كيفية التأكيد/التعطيل': 'لا شيء لتعطيله؛ تحقق بجدار حماية',
           },
           {
-            Herramienta: '[Jan AI](https://jan.ai)',
-            'Telemetría por defecto': 'تحليلات اختيارية، تُحدَّد عند أول تشغيل',
-            'Cómo confirmar/deshabilitar': 'ارفضها عند أول تشغيل؛ مفتوح المصدر',
+            'الأداة': '[Jan AI](https://jan.ai)',
+            'القياس عن بُعد الافتراضي': 'تحليلات اختيارية، تُحدَّد عند أول تشغيل',
+            'كيفية التأكيد/التعطيل': 'ارفضها عند أول تشغيل؛ مفتوح المصدر',
           },
           {
-            Herramienta: '[GPT4All](https://nomic.ai/gpt4all)',
-            'Telemetría por defecto': 'اشتراك اختياري فقط عند الإطلاق الأول',
-            'Cómo confirmar/deshabilitar': 'ارفضه عند أول تشغيل؛ تحقق بجدار حماية',
+            'الأداة': '[GPT4All](https://nomic.ai/gpt4all)',
+            'القياس عن بُعد الافتراضي': 'اشتراك اختياري فقط عند الإطلاق الأول',
+            'كيفية التأكيد/التعطيل': 'ارفضه عند أول تشغيل؛ تحقق بجدار حماية',
           },
         ],
-        columns: ['Herramienta', 'Telemetría por defecto', 'Cómo confirmar/deshabilitar'],
+        columns: ['الأداة', 'القياس عن بُعد الافتراضي', 'كيفية التأكيد/التعطيل'],
       },
       threatModel: {
         id: 'threat-model',
@@ -1611,7 +1611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يمكن لنموذج LLM محلي الوصول إلى ملفاتي أو الإنترنت؟',
-            a: 'ليس من تلقاء نفسه — النموذج نفسه ملف ثابت يولّد نصًا. ملف النموذج وحده لا يُنتج سوى النص؛ لكن أداة تحميل معرّضة للثغرات، أو الأدوات التي تمنحها للنموذج، قد تقرأ الملفات أو تستخدم الشبكة. ومع ذلك، فإن أداة الاستدلال التي تُشغّل النموذج (Ollama، LM Studio) تملك وصولًا عاديًا على مستوى نظام التشغيل. تتضمن بعض الأدوات ميزات تقرأ الملفات فعلاً — مثل LocalDocs في GPT4All أو ميزة إرفاق الملفات في LM Studio. هذه الميزات اختيارية وموثّقة صراحةً.',
+            a: 'ليس من تلقاء نفسه — ملف النموذج وحده لا يُنتج سوى النص؛ لكن أداة تحميل معرّضة للثغرات، أو الأدوات التي تمنحها للنموذج، قد تقرأ الملفات أو تستخدم الشبكة. ومع ذلك، فإن أداة الاستدلال التي تُشغّل النموذج (Ollama، LM Studio) تملك وصولًا عاديًا على مستوى نظام التشغيل. تتضمن بعض الأدوات ميزات تقرأ الملفات فعلاً — مثل LocalDocs في GPT4All أو ميزة إرفاق الملفات في LM Studio. هذه الميزات اختيارية وموثّقة صراحةً.',
           },
           {
             q: 'هل من الآمن استخدام نموذج LLM محلي مع بيانات مشمولة بـHIPAA؟',
@@ -1647,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Ollama آمن للاستخدام؟',
-            a: 'نعم للمطالبات المحلية، إذا أبقيته محدَّثًا وخارج الشبكة. يذكر Ollama أنه لا يرى مطالباتك ولا بياناتك عند التشغيل محليًا، وأنه يرتبط افتراضيًا بالعنوان 127.0.0.1. الثغرات هي الخطر الرئيسي: أثّرت CVE-2026-7482 في الإصدارات الأقدم من 0.17.1 وكانت قابلة للاستغلال عبر واجهة API يمكن الوصول إليها، وأُبلغ في 2026 عن ثغرتين في مُحدِّث Windows (CVE-2026-42248 وCVE-2026-42249). حدّث، وأبقِ المنفذ 11434 مغلقًا أمام الأجهزة الأخرى، وراجع ملاحظات الإصدار بحثًا عن إصلاحات المُحدِّث.',
+            a: 'نعم للمطالبات المحلية، إذا أبقيته محدَّثًا وخارج الشبكة. يذكر Ollama أنه لا يرى مطالباتك ولا بياناتك عند التشغيل محليًا، وأنه يرتبط افتراضيًا بالعنوان 127.0.0.1. الثغرات هي الخطر الرئيسي: أثّرت CVE-2026-7482 في الإصدارات الأقدم من 0.17.1 وكانت قابلة للاستغلال عبر واجهة API يمكن الوصول إليها، وأُبلغ في 2026 عن ثغرتين في مُحدِّث Windows (CVE-2026-42248 وCVE-2026-42249). حدّث (على Windows إلى 0.23.3 أو أحدث، إذ يقوّي آلية التحديث)، وأبقِ المنفذ 11434 مغلقًا أمام الأجهزة الأخرى.',
           },
           {
             q: 'كيف أمنع الأجهزة الأخرى على شبكتي من الوصول إلى Ollama؟',
@@ -1663,7 +1663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تجعل ثغرات llama.cpp أدوات LM Studio وOllama وJan وGPT4All غير آمنة؟',
-            a: 'ليس تلقائيًا. الثغرتان بدرجة CVSS تبلغ 9.2 (CVE-2026-43631 وCVE-2026-43632) في llama-server، وبحسب NVD تنطبقان على إصدارات البناء b7492 إلى b9060 عند تفعيل `--sleep-idle-seconds` ووصول مهاجم إلى الخادم. يعتمد تأثر تطبيق سطح المكتب على بناء llama.cpp الذي يضمه وعلى كشفه لخادم. أبقِ التطبيق على إصدار حديث، ومنافذ API مغلقة أمام الأجهزة الأخرى، واقرأ ملاحظات إصدار الجهة المطوّرة. هذه معلومات عامة وليست تدقيقًا أمنيًا. وتقول Cyera إن الثغرتين بدرجة 9.2 كانتا ضمن الثغرات الخمس التي لم تُرقَّع حتى آخر تحقق لها.',
+            a: 'ليس تلقائيًا. الثغرتان بدرجة CVSS تبلغ 9.2 (CVE-2026-43631 وCVE-2026-43632) في llama-server، وبحسب NVD تنطبقان على إصدارات البناء b7492 إلى b9060 عند تفعيل `--sleep-idle-seconds` ووصول مهاجم إلى الخادم. يعتمد تأثر تطبيق سطح المكتب على بناء llama.cpp الذي يضمه وعلى كشفه لخادم. أبقِ التطبيق على إصدار حديث، ومنافذ API مغلقة أمام الأجهزة الأخرى، واقرأ ملاحظات إصدار الجهة المطوّرة. هذه معلومات عامة وليست تدقيقًا أمنيًا. وتقول Cyera إن الثغرتين بدرجة 9.2 كانتا ضمن الثغرات الخمس التي لم تُرقَّع حتى آخر تحقق لها. وقد جرى ذلك [التحقق في 1 يونيو 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) على البناء b9445، وهو أحدث من نطاق NVD، ولذا تختلف المصادر بشأن ما إذا كان التحديث وحده يكفي.',
           },
         ],
       },
@@ -1737,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'قائمة من 12 خطوة لخصوصية نماذج LLM المحلية في 2026: مصدر النموذج، وإلغاء الاشتراك في القياس عن بُعد، وعزل الشبكة، وتشفير القرص، وضوابط الوصول.',
       url: 'https://www.promptquorum.com/ar/local-llms/local-llm-security-privacy-checklist',
       datePublished: '2026-04-04',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -1790,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل يمكن لنموذج LLM محلي الوصول إلى ملفاتي أو الإنترنت؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'ليس من تلقاء نفسه — النموذج نفسه ملف ثابت يولّد نصًا. ملف النموذج وحده لا يُنتج سوى النص؛ لكن أداة تحميل معرّضة للثغرات، أو الأدوات التي تمنحها للنموذج، قد تقرأ الملفات أو تستخدم الشبكة. ومع ذلك، فإن أداة الاستدلال التي تُشغّل النموذج (Ollama، LM Studio) تملك وصولًا عاديًا على مستوى نظام التشغيل. تتضمن بعض الأدوات ميزات تقرأ الملفات فعلاً — مثل LocalDocs في GPT4All أو ميزة إرفاق الملفات في LM Studio. هذه الميزات اختيارية وموثّقة صراحةً.',
+            text: 'ليس من تلقاء نفسه — ملف النموذج وحده لا يُنتج سوى النص؛ لكن أداة تحميل معرّضة للثغرات، أو الأدوات التي تمنحها للنموذج، قد تقرأ الملفات أو تستخدم الشبكة. ومع ذلك، فإن أداة الاستدلال التي تُشغّل النموذج (Ollama، LM Studio) تملك وصولًا عاديًا على مستوى نظام التشغيل. تتضمن بعض الأدوات ميزات تقرأ الملفات فعلاً — مثل LocalDocs في GPT4All أو ميزة إرفاق الملفات في LM Studio. هذه الميزات اختيارية وموثّقة صراحةً.',
           },
         },
         {
@@ -1862,7 +1862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل Ollama آمن للاستخدام؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'نعم للمطالبات المحلية، إذا أبقيته محدَّثًا وخارج الشبكة. يذكر Ollama أنه لا يرى مطالباتك ولا بياناتك عند التشغيل محليًا، وأنه يرتبط افتراضيًا بالعنوان 127.0.0.1. الثغرات هي الخطر الرئيسي: أثّرت CVE-2026-7482 في الإصدارات الأقدم من 0.17.1 وكانت قابلة للاستغلال عبر واجهة API يمكن الوصول إليها، وأُبلغ في 2026 عن ثغرتين في مُحدِّث Windows (CVE-2026-42248 وCVE-2026-42249). حدّث، وأبقِ المنفذ 11434 مغلقًا أمام الأجهزة الأخرى، وراجع ملاحظات الإصدار بحثًا عن إصلاحات المُحدِّث.',
+            text: 'نعم للمطالبات المحلية، إذا أبقيته محدَّثًا وخارج الشبكة. يذكر Ollama أنه لا يرى مطالباتك ولا بياناتك عند التشغيل محليًا، وأنه يرتبط افتراضيًا بالعنوان 127.0.0.1. الثغرات هي الخطر الرئيسي: أثّرت CVE-2026-7482 في الإصدارات الأقدم من 0.17.1 وكانت قابلة للاستغلال عبر واجهة API يمكن الوصول إليها، وأُبلغ في 2026 عن ثغرتين في مُحدِّث Windows (CVE-2026-42248 وCVE-2026-42249). حدّث (على Windows إلى 0.23.3 أو أحدث، إذ يقوّي آلية التحديث)، وأبقِ المنفذ 11434 مغلقًا أمام الأجهزة الأخرى.',
           },
         },
         {
@@ -1894,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل تجعل ثغرات llama.cpp أدوات LM Studio وOllama وJan وGPT4All غير آمنة؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'ليس تلقائيًا. الثغرتان بدرجة CVSS تبلغ 9.2 (CVE-2026-43631 وCVE-2026-43632) في llama-server، وبحسب NVD تنطبقان على إصدارات البناء b7492 إلى b9060 عند تفعيل `--sleep-idle-seconds` ووصول مهاجم إلى الخادم. يعتمد تأثر تطبيق سطح المكتب على بناء llama.cpp الذي يضمه وعلى كشفه لخادم. أبقِ التطبيق على إصدار حديث، ومنافذ API مغلقة أمام الأجهزة الأخرى، واقرأ ملاحظات إصدار الجهة المطوّرة. هذه معلومات عامة وليست تدقيقًا أمنيًا. وتقول Cyera إن الثغرتين بدرجة 9.2 كانتا ضمن الثغرات الخمس التي لم تُرقَّع حتى آخر تحقق لها.',
+            text: 'ليس تلقائيًا. الثغرتان بدرجة CVSS تبلغ 9.2 (CVE-2026-43631 وCVE-2026-43632) في llama-server، وبحسب NVD تنطبقان على إصدارات البناء b7492 إلى b9060 عند تفعيل `--sleep-idle-seconds` ووصول مهاجم إلى الخادم. يعتمد تأثر تطبيق سطح المكتب على بناء llama.cpp الذي يضمه وعلى كشفه لخادم. أبقِ التطبيق على إصدار حديث، ومنافذ API مغلقة أمام الأجهزة الأخرى، واقرأ ملاحظات إصدار الجهة المطوّرة. هذه معلومات عامة وليست تدقيقًا أمنيًا. وتقول Cyera إن الثغرتين بدرجة 9.2 كانتا ضمن الثغرات الخمس التي لم تُرقَّع حتى آخر تحقق لها. وقد جرى ذلك [التحقق في 1 يونيو 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) على البناء b9445، وهو أحدث من نطاق NVD، ولذا تختلف المصادر بشأن ما إذا كان التحديث وحده يكفي.',
           },
         },
       ],
@@ -1974,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/local-llms/local-llm-security-privacy-checklist',
       inLanguage: 'pt-BR',
       datePublished: '2026-04-04',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -2076,7 +2076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 ("Bleeding Llama"):** uma leitura fora dos limites do heap no carregador de modelos GGUF do Ollama, corrigida na versão 0.17.1; o [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) relata uma pontuação CVSS de 9.1. Um invasor não autenticado que consiga alcançar a API pode enviar um arquivo GGUF manipulado e ler a memória do processo, o que pode incluir variáveis de ambiente, chaves de API e dados de conversas. Uma instalação vinculada ao localhost não é alcançável pela rede; instâncias expostas são.',
-          '**CVE-2026-42248 e CVE-2026-42249 (CVSS 4.0 7.7 segundo o CERT Polska; o NVD atribui 9.8 a ambas no CVSS 3.1):** o atualizador do Ollama para Windows não verifica o binário de atualização e monta o caminho de staging a partir de cabeçalhos de resposta HTTP. O [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) lista as versões de 0.12.10 a 0.17.5 e não citou nenhuma versão corrigida na divulgação; outros relatos indicam um limite superior mais alto. O invasor precisa controlar o servidor de atualização que o cliente contata. Até que uma correção seja confirmada nas notas de versão do Ollama, usuários do Windows podem desativar as atualizações automáticas e instalar novas versões manualmente a partir do download oficial.',
+          '**CVE-2026-42248 e CVE-2026-42249 (CVSS 4.0 7.7 segundo o CERT Polska; o NVD atribui 9.8 a ambas no CVSS 3.1):** o atualizador do Ollama para Windows não verifica o binário de atualização e monta o caminho de staging a partir de cabeçalhos de resposta HTTP. O [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) lista as versões de 0.12.10 a 0.17.5 e não citou nenhuma versão corrigida na divulgação; outros relatos indicam um limite superior mais alto. O invasor precisa controlar o servidor de atualização que o cliente contata. O Ollama 0.23.3 (12 de maio de 2026) inclui uma alteração que reforça o processo de atualização no Windows ([PR #16100](https://github.com/ollama/ollama/pull/16100)); as notas de versão não citam os dois números CVE. Usuários do Windows devem usar a 0.23.3 ou posterior, ou desativar as atualizações automáticas e instalar novas versões manualmente a partir do download oficial.',
           '**Como verificar sua configuração:** execute `ollama --version` e atualize se a versão for inferior à 0.17.1. Confirme que `OLLAMA_HOST` não está definido como 0.0.0.0 e tente alcançar a porta 11434 a partir de outro dispositivo da sua rede; a conexão deve ser recusada.',
         ],
       },
@@ -2087,7 +2087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Muitas ferramentas locais compartilham o mesmo motor de inferência, então um bug nesse motor pode importar além de um único app.** A [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) descreve o llama.cpp como um backend ou camada de integração de Ollama, LM Studio, Jan e GPT4All e relata 10 vulnerabilidades do llama.cpp numa pesquisa da Cyera apresentada em conexão com a DEF CON 34.',
         ],
         items: [
-          '**CVE-2026-43631 e CVE-2026-43632:** duas falhas use-after-free no llama-server, cada uma com CVSS 4.0 9.2 na [entrada do NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, alta complexidade de ataque). O texto do NVD lista os builds do llama.cpp b7492 a b9060 e diz que elas são acionadas quando o llama-server roda com `--sleep-idle-seconds`; um atacante que alcance esse servidor poderia derrubá-lo ou, potencialmente, executar código. A Cyera afirma que as duas falhas CVSS 9.2 estavam entre as cinco ainda sem correção em sua última verificação.',
+          '**CVE-2026-43631 e CVE-2026-43632:** duas falhas use-after-free no llama-server, cada uma com CVSS 4.0 9.2 na [entrada do NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, alta complexidade de ataque). O texto do NVD lista os builds do llama.cpp b7492 a b9060 e diz que elas são acionadas quando o llama-server roda com `--sleep-idle-seconds`; um atacante que alcance esse servidor poderia derrubá-lo ou, potencialmente, executar código. A Cyera afirma que as duas falhas CVSS 9.2 estavam entre as cinco ainda sem correção em sua última verificação. Essa [verificação de 1º de junho de 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) usou o build b9445, mais novo que o intervalo do NVD, portanto as fontes divergem sobre se basta atualizar.',
           '**Até onde vai:** a [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) distribui as dez descobertas entre o wrapper JNI do Android, o ciclo de vida HTTP do llama-server e o tratamento de metadados GGUF, e a eSecurity Planet relata que cinco ainda estavam sem correção numa avaliação de junho de 2026. Se um app de desktop é afetado depende de ele incluir um build afetado e expor o llama-server; consulte as notas de versão do fabricante e as [versões do llama.cpp](https://github.com/ggml-org/llama.cpp/releases) em vez de confiar neste retrato.',
           '**O que fazer:** se você executa o llama-server por conta própria, deixe `--sleep-idle-seconds` desativado em qualquer servidor que clientes não confiáveis alcancem, coloque autenticação na frente em vez de vinculá-lo a 0.0.0.0 e não restaure estados salvos nem arquivos de cache KV de fontes em que você não confia. Essas mitigações vêm da eSecurity Planet; em apps de desktop, mantenha uma versão atual e a porta da API fechada para outros dispositivos.',
         ],
@@ -2100,7 +2100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Telemetria do aplicativo**: o LM Studio afirma em sua política de privacidade que não inclui telemetria nem rastreamento específico de usuários, mas as verificações de atualização enviam versão do app, build, sistema operacional e endereço IP, e as buscas de modelos são anonimizadas. A telemetria do GPT4All é opt-in. Outras ferramentas podem coletar analytics de uso, por isso verifique com um firewall.',
-          '**Fontes de download de modelos**: arquivos GGUF maliciosos podem conter código que é executado durante o carregamento do modelo em motores de inferência vulneráveis. Um arquivo de modelo não verificado é um risco de cadeia de suprimentos.',
+          '**Fontes de download de modelos**: arquivos GGUF maliciosos podem explorar falhas do parser em motores de inferência vulneráveis. Um arquivo de modelo não verificado é um risco de cadeia de suprimentos.',
           '**Exposição à rede**: o servidor de API do Ollama é acessível a qualquer processo da sua máquina. Se for configurado incorretamente com `OLLAMA_HOST=0.0.0.0`, ele passa a ficar acessível a toda a sua rede sem autenticação.',
         ],
       },
@@ -2277,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Um LLM local pode acessar meus arquivos ou a internet?',
-            a: 'Não por si só -- o modelo em si é um arquivo estático que gera texto. Um arquivo de modelo sozinho só produz texto; um carregador vulnerável, ou ferramentas que você dá ao modelo, podem ler arquivos ou usar a rede. No entanto, a ferramenta de inferência que executa o modelo (Ollama, LM Studio) tem acesso normal em nível de sistema operacional. Algumas ferramentas incluem funções que realmente leem arquivos -- como o LocalDocs do GPT4All ou o recurso de anexar arquivos do LM Studio. Esses recursos são opt-in e explicitamente documentados.',
+            a: 'Não por si só. Um arquivo de modelo sozinho só produz texto; um carregador vulnerável, ou ferramentas que você dá ao modelo, podem ler arquivos ou usar a rede. No entanto, a ferramenta de inferência que executa o modelo (Ollama, LM Studio) tem acesso normal em nível de sistema operacional. Algumas ferramentas incluem funções que realmente leem arquivos -- como o LocalDocs do GPT4All ou o recurso de anexar arquivos do LM Studio. Esses recursos são opt-in e explicitamente documentados.',
           },
           {
             q: 'É seguro usar um LLM local com dados cobertos pela HIPAA?',
@@ -2313,7 +2313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Ollama é seguro de usar?',
-            a: 'Sim para prompts locais, se você o mantiver atualizado e fora da rede. O Ollama afirma que não vê seus prompts nem seus dados quando você executa localmente, e ele escuta em 127.0.0.1 por padrão. As vulnerabilidades são o principal risco: o CVE-2026-7482 afetou versões anteriores à 0.17.1 e podia ser explorado por meio de uma API acessível, e duas falhas do atualizador do Windows (CVE-2026-42248 e CVE-2026-42249) foram relatadas em 2026. Atualize, mantenha a porta 11434 fechada para outros dispositivos e confira as notas de versão para correções do atualizador.',
+            a: 'Sim para prompts locais, se você o mantiver atualizado e fora da rede. O Ollama afirma que não vê seus prompts nem seus dados quando você executa localmente, e ele escuta em 127.0.0.1 por padrão. As vulnerabilidades são o principal risco: o CVE-2026-7482 afetou versões anteriores à 0.17.1 e podia ser explorado por meio de uma API acessível, e duas falhas do atualizador do Windows (CVE-2026-42248 e CVE-2026-42249) foram relatadas em 2026. Atualize (no Windows para a 0.23.3 ou posterior, que reforça o processo de atualização) e mantenha a porta 11434 fechada para outros dispositivos.',
           },
           {
             q: 'Como impeço que o Ollama seja acessado por outros dispositivos da minha rede?',
@@ -2329,7 +2329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'As vulnerabilidades do llama.cpp tornam LM Studio, Ollama, Jan ou GPT4All inseguros?',
-            a: 'Não automaticamente. As duas falhas com CVSS 9.2 (CVE-2026-43631 e CVE-2026-43632) estão no llama-server e, segundo o NVD, valem para os builds b7492 a b9060 quando `--sleep-idle-seconds` está ativado e um atacante alcança o servidor. Se um app de desktop é afetado depende do build do llama.cpp que ele inclui e de ele expor ou não um servidor. Mantenha o app atualizado, as portas de API fechadas para outros dispositivos e leia as notas de versão do fabricante. São informações gerais, não uma auditoria de segurança. A Cyera afirma que as duas falhas CVSS 9.2 estavam entre as cinco ainda sem correção em sua última verificação.',
+            a: 'Não automaticamente. As duas falhas com CVSS 9.2 (CVE-2026-43631 e CVE-2026-43632) estão no llama-server e, segundo o NVD, valem para os builds b7492 a b9060 quando `--sleep-idle-seconds` está ativado e um atacante alcança o servidor. Se um app de desktop é afetado depende do build do llama.cpp que ele inclui e de ele expor ou não um servidor. Mantenha o app atualizado, as portas de API fechadas para outros dispositivos e leia as notas de versão do fabricante. São informações gerais, não uma auditoria de segurança. A Cyera afirma que as duas falhas CVSS 9.2 estavam entre as cinco ainda sem correção em sua última verificação. Essa [verificação de 1º de junho de 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) usou o build b9445, mais novo que o intervalo do NVD, portanto as fontes divergem sobre se basta atualizar.',
           },
         ],
       },
@@ -2544,7 +2544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 („Bleeding Llama“):** ein Heap-Out-of-Bounds-Read im GGUF-Modell-Loader von Ollama, behoben in Ollama 0.17.1; [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) nennt einen CVSS-Wert von 9,1. Ein nicht authentifizierter Angreifer, der die API erreichen kann, kann eine manipulierte GGUF-Datei hochladen und Prozessspeicher auslesen, der Umgebungsvariablen, API-Schlüssel und Gesprächsdaten enthalten kann. Eine an localhost gebundene Installation ist aus dem Netzwerk nicht erreichbar; exponierte Instanzen sind es.',
-          '**CVE-2026-42248 und CVE-2026-42249 (CVSS 4.0: 7,7 laut CERT Polska; die NVD bewertet beide unter CVSS 3.1 mit 9,8):** Der Updater von Ollama für Windows prüft die Update-Binärdatei nicht und bildet seinen Staging-Pfad aus HTTP-Antwort-Headern. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) nennt die Versionen 0.12.10 bis 0.17.5 und führte bei der Veröffentlichung keine gepatchte Version auf; andere Berichte geben eine höhere Obergrenze an. Ein Angreifer braucht die Kontrolle über den Update-Server, den der Client kontaktiert. Bis eine Korrektur in den Ollama-Release-Notes bestätigt ist, können Windows-Nutzer automatische Updates abschalten und neue Versionen manuell vom offiziellen Download installieren.',
+          '**CVE-2026-42248 und CVE-2026-42249 (CVSS 4.0: 7,7 laut CERT Polska; die NVD bewertet beide unter CVSS 3.1 mit 9,8):** Der Updater von Ollama für Windows prüft die Update-Binärdatei nicht und bildet seinen Staging-Pfad aus HTTP-Antwort-Headern. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) nennt die Versionen 0.12.10 bis 0.17.5 und führte bei der Veröffentlichung keine gepatchte Version auf; andere Berichte geben eine höhere Obergrenze an. Ein Angreifer braucht die Kontrolle über den Update-Server, den der Client kontaktiert. Ollama 0.23.3 (12. Mai 2026) enthält eine Änderung, die den Update-Ablauf unter Windows absichert ([PR #16100](https://github.com/ollama/ollama/pull/16100)); die Release Notes nennen die beiden CVE-Nummern nicht. Windows-Nutzer sollten 0.23.3 oder neuer verwenden oder automatische Updates abschalten und neue Versionen manuell vom offiziellen Download installieren.',
           '**So prüfen Sie Ihr Setup:** Führen Sie `ollama --version` aus und aktualisieren Sie, wenn die Version unter 0.17.1 liegt. Vergewissern Sie sich, dass `OLLAMA_HOST` nicht auf 0.0.0.0 gesetzt ist, und versuchen Sie dann, Port 11434 von einem anderen Gerät in Ihrem Netzwerk zu erreichen; die Verbindung sollte abgelehnt werden.',
         ],
       },
@@ -2555,7 +2555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Viele lokale Tools nutzen dieselbe Inferenz-Engine, daher kann ein Fehler in dieser Engine über eine einzelne App hinaus relevant sein.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) beschreibt llama.cpp als Backend bzw. Integrationsschicht für Ollama, LM Studio, Jan und GPT4All und berichtet über 10 Schwachstellen in llama.cpp aus einer Untersuchung von Cyera, die im Umfeld der DEF CON 34 vorgestellt wurde.',
         ],
         items: [
-          '**CVE-2026-43631 und CVE-2026-43632:** zwei Use-after-free-Fehler in llama-server, die im [NVD-Eintrag](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) jeweils mit CVSS 4.0 9,2 bewertet sind (CVSS 3.1: 8,1, hohe Angriffskomplexität). Der NVD-Text nennt die llama.cpp-Builds b7492 bis b9060 und besagt, dass sie ausgelöst werden, wenn llama-server mit `--sleep-idle-seconds` läuft; ein Angreifer, der einen solchen Server erreicht, könnte ihn zum Absturz bringen oder möglicherweise Code ausführen. Laut Cyera gehörten beide Lücken mit CVSS 9,2 bei der letzten Prüfung zu den fünf noch ungepatchten.',
+          '**CVE-2026-43631 und CVE-2026-43632:** zwei Use-after-free-Fehler in llama-server, die im [NVD-Eintrag](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) jeweils mit CVSS 4.0 9,2 bewertet sind (CVSS 3.1: 8,1, hohe Angriffskomplexität). Der NVD-Text nennt die llama.cpp-Builds b7492 bis b9060 und besagt, dass sie ausgelöst werden, wenn llama-server mit `--sleep-idle-seconds` läuft; ein Angreifer, der einen solchen Server erreicht, könnte ihn zum Absturz bringen oder möglicherweise Code ausführen. Laut Cyera gehörten beide Lücken mit CVSS 9,2 bei der letzten Prüfung zu den fünf noch ungepatchten. Diese [Prüfung vom 1. Juni 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) nutzte Build b9445, neuer als der NVD-Bereich. Die Quellen widersprechen sich also darin, ob ein Update allein genügt.',
           '**Wie weit das reicht:** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) ordnet die zehn Funde dem Android-JNI-Wrapper, dem HTTP-Lebenszyklus von llama-server und der GGUF-Metadatenverarbeitung zu, und eSecurity Planet berichtet, dass in einer Bewertung vom Juni 2026 fünf noch ungepatcht waren. Ob eine Desktop-App betroffen ist, hängt davon ab, ob sie einen betroffenen Build mitbringt und llama-server bereitstellt. Prüfen Sie deshalb die Release Notes des Herstellers und die [llama.cpp-Releases](https://github.com/ggml-org/llama.cpp/releases), statt sich auf diese Momentaufnahme zu verlassen.',
           '**Was Sie tun können:** Wenn Sie llama-server selbst betreiben, lassen Sie `--sleep-idle-seconds` auf jedem Server aus, den nicht vertrauenswürdige Clients erreichen, setzen Sie eine Authentifizierung davor, statt ihn an 0.0.0.0 zu binden, und stellen Sie keinen gespeicherten Zustand und keine KV-Cache-Dateien aus nicht vertrauenswürdigen Quellen wieder her. Diese Maßnahmen stammen von eSecurity Planet; halten Sie Desktop-Apps auf einem aktuellen Release und den API-Port für andere Geräte geschlossen.',
         ],
@@ -2568,7 +2568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Anwendungs-Telemetrie**: LM Studio gibt in seiner Datenschutzerklärung an, keine Telemetrie und kein nutzerbezogenes Tracking zu enthalten, aber Update-Prüfungen senden App-Version, Build, Betriebssystem und IP-Adresse; die Suchanfragen der Modellsuche sind anonymisiert. Die GPT4All-Telemetrie ist Opt-in. Andere Tools erfassen eventuell Nutzungsanalysen, prüfen Sie daher mit einer Firewall.',
-          '**Modell-Download-Quellen**: Bösartige GGUF-Dateien können Code enthalten, der sich beim Laden von Modellen in anfälligen Inferenz-Engines ausführt. Eine ungeprüfte Modelldatei ist ein Supply-Chain-Risiko.',
+          '**Modell-Download-Quellen**: Bösartige GGUF-Dateien können Parser-Fehler in anfälligen Inferenz-Engines ausnutzen. Eine ungeprüfte Modelldatei ist ein Supply-Chain-Risiko.',
           '**Netzwerk-Exposition**: Die Ollama-API ist für jeden Prozess auf Ihrem Computer zugänglich. Bei Fehlkonfiguration mit `OLLAMA_HOST=0.0.0.0` wird sie für Ihr gesamtes Netzwerk ohne Authentifizierung erreichbar.',
         ],
       },
@@ -2744,7 +2744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Kann ein lokales LLM auf meine Dateien oder das Internet zugreifen?',
-            a: 'Nicht von sich aus -- das Modell selbst ist eine statische Datei, die Text generiert. Eine Modelldatei allein erzeugt nur Text; ein verwundbarer Loader oder Werkzeuge, die Sie dem Modell geben, können jedoch Dateien lesen oder das Netzwerk nutzen. Das Inferenz-Tool, das das Modell ausführt (Ollama, LM Studio), hat jedoch normalen Betriebssystem-Zugriff. Einige Tools haben Funktionen, die Dateien lesen -- wie GPT4Alls LocalDocs oder LM Studios Datei-Anhang-Funktion. Diese Funktionen sind optional und ausdrücklich dokumentiert.',
+            a: 'Nicht von sich aus. Eine Modelldatei allein erzeugt nur Text; ein verwundbarer Loader oder Werkzeuge, die Sie dem Modell geben, können jedoch Dateien lesen oder das Netzwerk nutzen. Das Inferenz-Tool, das das Modell ausführt (Ollama, LM Studio), hat jedoch normalen Betriebssystem-Zugriff. Einige Tools haben Funktionen, die Dateien lesen -- wie GPT4Alls LocalDocs oder LM Studios Datei-Anhang-Funktion. Diese Funktionen sind optional und ausdrücklich dokumentiert.',
           },
           {
             q: 'Ist es sicher, ein lokales LLM mit HIPAA-geschützten Daten zu verwenden?',
@@ -2780,7 +2780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Ollama sicher?',
-            a: 'Ja für lokale Prompts, wenn Sie es aktuell halten und aus dem Netzwerk heraushalten. Ollama gibt an, Ihre Prompts und Daten bei lokaler Ausführung nicht zu sehen, und bindet sich standardmäßig an 127.0.0.1. Das Hauptrisiko sind Sicherheitslücken: CVE-2026-7482 betraf Versionen vor 0.17.1 und war über eine erreichbare API ausnutzbar, und 2026 wurden zwei Schwachstellen im Windows-Updater (CVE-2026-42248 und CVE-2026-42249) gemeldet. Aktualisieren Sie, halten Sie Port 11434 für andere Geräte geschlossen und prüfen Sie die Release Notes auf Updater-Korrekturen.',
+            a: 'Ja für lokale Prompts, wenn Sie es aktuell halten und aus dem Netzwerk heraushalten. Ollama gibt an, Ihre Prompts und Daten bei lokaler Ausführung nicht zu sehen, und bindet sich standardmäßig an 127.0.0.1. Das Hauptrisiko sind Sicherheitslücken: CVE-2026-7482 betraf Versionen vor 0.17.1 und war über eine erreichbare API ausnutzbar, und 2026 wurden zwei Schwachstellen im Windows-Updater (CVE-2026-42248 und CVE-2026-42249) gemeldet. Aktualisieren Sie (unter Windows auf 0.23.3 oder neuer, das den Update-Ablauf absichert) und halten Sie Port 11434 für andere Geräte geschlossen.',
           },
           {
             q: 'Wie verhindere ich, dass andere Geräte in meinem Netzwerk auf Ollama zugreifen?',
@@ -2808,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Machen die Sicherheitslücken in llama.cpp LM Studio, Ollama, Jan oder GPT4All unsicher?',
-            a: 'Nicht automatisch. Die beiden Schwachstellen mit CVSS 9,2 (CVE-2026-43631 und CVE-2026-43632) liegen in llama-server und gelten laut NVD für die Builds b7492 bis b9060, wenn `--sleep-idle-seconds` aktiviert ist und ein Angreifer den Server erreicht. Ob eine Desktop-App betroffen ist, hängt vom mitgelieferten llama.cpp-Build ab und davon, ob sie einen Server bereitstellt. Halten Sie die App aktuell, die API-Ports für andere Geräte geschlossen und lesen Sie die Release Notes des Herstellers. Dies sind allgemeine Informationen, kein Sicherheitsaudit. Laut Cyera gehörten beide Lücken mit CVSS 9,2 bei der letzten Prüfung zu den fünf noch ungepatchten.',
+            a: 'Nicht automatisch. Die beiden Schwachstellen mit CVSS 9,2 (CVE-2026-43631 und CVE-2026-43632) liegen in llama-server und gelten laut NVD für die Builds b7492 bis b9060, wenn `--sleep-idle-seconds` aktiviert ist und ein Angreifer den Server erreicht. Ob eine Desktop-App betroffen ist, hängt vom mitgelieferten llama.cpp-Build ab und davon, ob sie einen Server bereitstellt. Halten Sie die App aktuell, die API-Ports für andere Geräte geschlossen und lesen Sie die Release Notes des Herstellers. Dies sind allgemeine Informationen, kein Sicherheitsaudit. Laut Cyera gehörten beide Lücken mit CVSS 9,2 bei der letzten Prüfung zu den fünf noch ungepatchten. Diese [Prüfung vom 1. Juni 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) nutzte Build b9445, neuer als der NVD-Bereich. Die Quellen widersprechen sich also darin, ob ein Update allein genügt.',
           },
           {
             q: 'Sind MCP-Server und Agenten-Werkzeuge bei lokaler KI ein Sicherheitsrisiko?',
@@ -2886,7 +2886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Checkliste für Sicherheit und Datenschutz bei lokalen LLMs: 12 Schritte zu einem sicheren Setup',
       description: 'Ist LM Studio sicher? LLM lokal absichern: Was Tools senden, llama.cpp-Lücke CVE-2026-43632, Ollama-Fix CVE-2026-7482, Checkliste mit 12 Schritten.',
       datePublished: '2026-04-04',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -3051,7 +3051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 (« Bleeding Llama ») :** une lecture hors limites du tas dans le chargeur de modèles GGUF d\'Ollama, corrigée dans Ollama 0.17.1 ; [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) rapporte un score CVSS de 9.1. Un attaquant non authentifié pouvant atteindre l\'API peut téléverser un fichier GGUF forgé et lire la mémoire du processus, qui peut contenir des variables d\'environnement, des clés API et des données de conversation. Une installation liée à localhost n\'est pas joignable depuis le réseau ; les instances exposées le sont.',
-          '**CVE-2026-42248 et CVE-2026-42249 (CVSS 4.0 7,7 selon CERT Polska ; la NVD attribue 9,8 aux deux en CVSS 3.1) :** le programme de mise à jour d\'Ollama pour Windows ne vérifie pas le binaire de mise à jour et construit son chemin de préparation à partir d\'en-têtes de réponse HTTP. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) indique les versions 0.12.10 à 0.17.5 et ne nommait aucune version corrigée lors de la divulgation ; d\'autres rapports donnent une borne supérieure plus élevée. Un attaquant doit contrôler le serveur de mise à jour que contacte le client. Tant qu\'un correctif n\'est pas confirmé dans les notes de version d\'Ollama, les utilisateurs de Windows peuvent désactiver les mises à jour automatiques et installer les nouvelles versions manuellement depuis le téléchargement officiel.',
+          '**CVE-2026-42248 et CVE-2026-42249 (CVSS 4.0 7,7 selon CERT Polska ; la NVD attribue 9,8 aux deux en CVSS 3.1) :** le programme de mise à jour d\'Ollama pour Windows ne vérifie pas le binaire de mise à jour et construit son chemin de préparation à partir d\'en-têtes de réponse HTTP. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) indique les versions 0.12.10 à 0.17.5 et ne nommait aucune version corrigée lors de la divulgation ; d\'autres rapports donnent une borne supérieure plus élevée. Un attaquant doit contrôler le serveur de mise à jour que contacte le client. Ollama 0.23.3 (12 mai 2026) intègre une modification qui renforce le processus de mise à jour sous Windows ([PR #16100](https://github.com/ollama/ollama/pull/16100)) ; les notes de version ne citent pas les deux numéros CVE. Sous Windows, utilisez la version 0.23.3 ou ultérieure, ou désactivez les mises à jour automatiques et installez les nouvelles versions manuellement depuis le téléchargement officiel.',
           '**Comment vérifier votre configuration :** exécutez `ollama --version` et mettez à jour si la version est inférieure à 0.17.1. Confirmez que `OLLAMA_HOST` n\'est pas défini sur 0.0.0.0, puis tentez d\'atteindre le port 11434 depuis un autre appareil de votre réseau ; la connexion doit être refusée.',
         ],
       },
@@ -3062,7 +3062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**De nombreux outils locaux partagent le même moteur d\'inférence : un bogue de ce moteur peut donc dépasser le cadre d\'une seule application.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) décrit llama.cpp comme un backend ou une couche d\'intégration pour Ollama, LM Studio, Jan et GPT4All, et rapporte 10 vulnérabilités de llama.cpp issues d\'une recherche de Cyera présentée en lien avec la DEF CON 34.',
         ],
         items: [
-          '**CVE-2026-43631 et CVE-2026-43632 :** deux failles use-after-free dans llama-server, chacune notée CVSS 4.0 9.2 dans la [fiche NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1 : 8.1, complexité d\'attaque élevée). Le texte NVD cite les builds llama.cpp b7492 à b9060 et indique qu\'elles se déclenchent lorsque llama-server tourne avec `--sleep-idle-seconds` ; un attaquant qui atteint un tel serveur pourrait le faire planter ou, potentiellement, exécuter du code. Cyera indique que les deux failles CVSS 9.2 faisaient partie des cinq encore non corrigées lors de sa dernière vérification.',
+          '**CVE-2026-43631 et CVE-2026-43632 :** deux failles use-after-free dans llama-server, chacune notée CVSS 4.0 9.2 dans la [fiche NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1 : 8.1, complexité d\'attaque élevée). Le texte NVD cite les builds llama.cpp b7492 à b9060 et indique qu\'elles se déclenchent lorsque llama-server tourne avec `--sleep-idle-seconds` ; un attaquant qui atteint un tel serveur pourrait le faire planter ou, potentiellement, exécuter du code. Cyera indique que les deux failles CVSS 9.2 faisaient partie des cinq encore non corrigées lors de sa dernière vérification. Cette [vérification du 1er juin 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) portait sur le build b9445, plus récent que la plage de la NVD ; les sources divergent donc sur le fait qu\'une mise à jour suffise.',
           '**Jusqu\'où cela va :** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) répartit les dix constats entre le wrapper Android JNI, le cycle de vie HTTP de llama-server et le traitement des métadonnées GGUF, et eSecurity Planet indique que cinq n\'étaient pas encore corrigés lors d\'une évaluation de juin 2026. Qu\'une application de bureau soit touchée dépend de la présence d\'un build concerné et de l\'exposition de llama-server : consultez les notes de version de l\'éditeur et les [versions de llama.cpp](https://github.com/ggml-org/llama.cpp/releases) plutôt que de vous fier à cet instantané.',
           '**Que faire :** si vous exploitez llama-server vous-même, laissez `--sleep-idle-seconds` désactivé sur tout serveur accessible à des clients non fiables, placez une authentification devant au lieu de le lier à 0.0.0.0, et ne restaurez pas d\'état sauvegardé ni de fichiers de cache KV provenant de sources non fiables. Ces mesures viennent d\'eSecurity Planet ; pour les applications de bureau, gardez-les à jour et le port de l\'API fermé aux autres appareils.',
         ],
@@ -3075,7 +3075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Télémétrie applicative** : LM Studio indique dans sa politique de confidentialité n\'inclure ni télémétrie ni suivi par utilisateur, mais les vérifications de mise à jour envoient la version de l\'application, le build, le système d\'exploitation et l\'adresse IP, et les recherches de modèles sont anonymisées. La télémétrie de GPT4All est en opt-in. D\'autres outils peuvent collecter des analyses d\'usage ; vérifiez avec un pare-feu.',
-          '**Sources de téléchargement** : des fichiers GGUF malveillants peuvent contenir du code qui s\'exécute au chargement dans des moteurs d\'inférence vulnérables. Un fichier non vérifié est un risque pour la chaîne d\'approvisionnement.',
+          '**Sources de téléchargement** : des fichiers GGUF malveillants peuvent exploiter des bogues d\'analyse dans des moteurs d\'inférence vulnérables. Un fichier non vérifié est un risque pour la chaîne d\'approvisionnement.',
           '**Exposition réseau** : serveur Ollama accessible à tout processus. Mal configuré avec `OLLAMA_HOST=0.0.0.0`, il devient accessible à tout le réseau sans authentification.',
         ],
       },
@@ -3242,7 +3242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Un LLM local peut-il accéder à mes fichiers ou à Internet ?',
-            a: 'Pas à lui seul -- le modèle lui-même est un fichier statique qui génère du texte. Un fichier de modèle seul ne produit que du texte ; un chargeur vulnérable, ou des outils que vous donnez au modèle, peuvent lire des fichiers ou utiliser le réseau. En revanche, l\'outil d\'inférence qui exécute le modèle (Ollama, LM Studio) dispose d\'un accès normal au niveau du système d\'exploitation. Certains outils proposent des fonctions qui lisent des fichiers -- comme LocalDocs de GPT4All ou la pièce jointe de LM Studio. Ces fonctions sont optionnelles et explicitement documentées.',
+            a: 'Pas à lui seul. Un fichier de modèle seul ne produit que du texte ; un chargeur vulnérable, ou des outils que vous donnez au modèle, peuvent lire des fichiers ou utiliser le réseau. En revanche, l\'outil d\'inférence qui exécute le modèle (Ollama, LM Studio) dispose d\'un accès normal au niveau du système d\'exploitation. Certains outils proposent des fonctions qui lisent des fichiers -- comme LocalDocs de GPT4All ou la pièce jointe de LM Studio. Ces fonctions sont optionnelles et explicitement documentées.',
           },
           {
             q: 'Est-il sûr d\'utiliser un LLM local avec des données couvertes par HIPAA ?',
@@ -3278,7 +3278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ollama est-il sûr à utiliser ?',
-            a: 'Oui pour les invites locales, si vous le gardez à jour et hors du réseau. Ollama indique ne pas voir vos invites ni vos données lors d\'une exécution locale, et se lie par défaut à 127.0.0.1. Les vulnérabilités sont le principal risque : CVE-2026-7482 touchait les versions antérieures à 0.17.1 et était exploitable via une API accessible, et deux failles du programme de mise à jour Windows (CVE-2026-42248 et CVE-2026-42249) ont été signalées en 2026. Mettez à jour, gardez le port 11434 fermé aux autres appareils et consultez les notes de version pour les correctifs du programme de mise à jour.',
+            a: 'Oui pour les invites locales, si vous le gardez à jour et hors du réseau. Ollama indique ne pas voir vos invites ni vos données lors d\'une exécution locale, et se lie par défaut à 127.0.0.1. Les vulnérabilités sont le principal risque : CVE-2026-7482 touchait les versions antérieures à 0.17.1 et était exploitable via une API accessible, et deux failles du programme de mise à jour Windows (CVE-2026-42248 et CVE-2026-42249) ont été signalées en 2026. Mettez à jour (sous Windows vers la 0.23.3 ou ultérieure, qui renforce le processus de mise à jour) et gardez le port 11434 fermé aux autres appareils.',
           },
           {
             q: 'Comment empêcher l\'accès à Ollama depuis d\'autres appareils de mon réseau ?',
@@ -3294,7 +3294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Les vulnérabilités de llama.cpp rendent-elles LM Studio, Ollama, Jan ou GPT4All dangereux ?',
-            a: 'Pas automatiquement. Les deux failles CVSS 9.2 (CVE-2026-43631 et CVE-2026-43632) se trouvent dans llama-server et, selon la NVD, concernent les builds b7492 à b9060 lorsque `--sleep-idle-seconds` est activé et qu\'un attaquant atteint le serveur. Qu\'une application de bureau soit touchée dépend du build llama.cpp qu\'elle embarque et de l\'exposition éventuelle d\'un serveur. Gardez l\'application à jour, les ports d\'API fermés aux autres appareils et lisez les notes de version de l\'éditeur. Ce sont des informations générales, pas un audit de sécurité. Cyera indique que les deux failles CVSS 9.2 faisaient partie des cinq encore non corrigées lors de sa dernière vérification.',
+            a: 'Pas automatiquement. Les deux failles CVSS 9.2 (CVE-2026-43631 et CVE-2026-43632) se trouvent dans llama-server et, selon la NVD, concernent les builds b7492 à b9060 lorsque `--sleep-idle-seconds` est activé et qu\'un attaquant atteint le serveur. Qu\'une application de bureau soit touchée dépend du build llama.cpp qu\'elle embarque et de l\'exposition éventuelle d\'un serveur. Gardez l\'application à jour, les ports d\'API fermés aux autres appareils et lisez les notes de version de l\'éditeur. Ce sont des informations générales, pas un audit de sécurité. Cyera indique que les deux failles CVSS 9.2 faisaient partie des cinq encore non corrigées lors de sa dernière vérification. Cette [vérification du 1er juin 2026](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models) portait sur le build b9445, plus récent que la plage de la NVD ; les sources divergent donc sur le fait qu\'une mise à jour suffise.',
           },
         ],
       },
@@ -3368,7 +3368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Liste de Contrôle Sécurité et Confidentialité des LLM Locaux : 12 Étapes pour une Configuration Sûre',
       description: 'LM Studio est-il sûr ? Et Ollama ? Checklist en 12 étapes : ce que chaque outil envoie, correctif Ollama CVE-2026-7482, télémétrie et port 11434.',
       datePublished: '2026-04-04',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -3533,7 +3533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482（「Bleeding Llama」）：** OllamaのGGUFモデルローダーにおけるヒープ領域外読み取りで、Ollama 0.17.1で修正されました。[The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html)はCVSSスコア9.1と報じています。APIに到達できる認証なしの攻撃者が、細工したGGUFファイルをアップロードしてプロセスメモリを読み取れ、環境変数、APIキー、会話データが含まれる可能性があります。localhostにバインドされたインストールはネットワークから到達できませんが、公開されたインスタンスは到達可能です。',
-          '**CVE-2026-42248とCVE-2026-42249（CERT PolskaのCVSS 4.0は7.7、NVDのCVSS 3.1は両方9.8）：** Windows版Ollamaのアップデーターは、更新用バイナリを検証せず、HTTPレスポンスヘッダーからステージング用パスを組み立てます。[CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)は影響を受けるバージョンを0.12.10から0.17.5までとし、公表時点では修正済みリリースを挙げていません。他の報告ではより新しいバージョンまでを上限としています。攻撃者には、クライアントが接続する更新サーバーの制御が必要です。修正がOllamaのリリースノートで確認できるまでは、Windowsユーザーは自動更新をオフにし、公式ダウンロードから新バージョンを手動でインストールできます。',
+          '**CVE-2026-42248とCVE-2026-42249（CERT PolskaのCVSS 4.0は7.7、NVDのCVSS 3.1は両方9.8）：** Windows版Ollamaのアップデーターは、更新用バイナリを検証せず、HTTPレスポンスヘッダーからステージング用パスを組み立てます。[CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)は影響を受けるバージョンを0.12.10から0.17.5までとし、公表時点では修正済みリリースを挙げていません。他の報告ではより新しいバージョンまでを上限としています。攻撃者には、クライアントが接続する更新サーバーの制御が必要です。Ollama 0.23.3（2026年5月12日）には、Windowsの更新処理を強化する変更（[PR #16100](https://github.com/ollama/ollama/pull/16100)）が含まれます。リリースノートに2つのCVE番号の記載はありません。Windowsユーザーは0.23.3以降を使用するか、自動更新をオフにして公式ダウンロードから新バージョンを手動でインストールしてください。',
           '**環境の確認方法：** `ollama --version`を実行し、0.17.1未満なら更新します。`OLLAMA_HOST`が0.0.0.0に設定されていないことを確認し、ネットワーク上の別のデバイスからポート11434に接続を試みてください。接続は拒否されるはずです。',
         ],
       },
@@ -3544,7 +3544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**多くのローカルツールは同じ推論エンジンを共有しているため、そのエンジンのバグは1つのアプリにとどまらない場合があります。** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/)は、llama.cppをOllama、LM Studio、Jan、GPT4Allのバックエンドまたは統合レイヤーと説明し、DEF CON 34に関連して発表されたCyeraの調査によるllama.cppの10件の脆弱性を報告しています。',
         ],
         items: [
-          '**CVE-2026-43631とCVE-2026-43632：**llama-serverの2件のuse-after-freeで、[NVDのエントリ](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)ではそれぞれCVSS 4.0で9.2と評価されています（CVSS 3.1は8.1、攻撃の複雑さは高）。NVDの記載ではllama.cppのビルドb7492からb9060が対象で、llama-serverを`--sleep-idle-seconds`付きで実行したときに発生します。そのようなサーバーに到達できる攻撃者は、サーバーをクラッシュさせるか、場合によってはコードを実行できる可能性があります。Cyeraによると、直近の確認時点で未修正だった5件にはCVSS 9.2の2件がどちらも含まれていました。',
+          '**CVE-2026-43631とCVE-2026-43632：**llama-serverの2件のuse-after-freeで、[NVDのエントリ](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)ではそれぞれCVSS 4.0で9.2と評価されています（CVSS 3.1は8.1、攻撃の複雑さは高）。NVDの記載ではllama.cppのビルドb7492からb9060が対象で、llama-serverを`--sleep-idle-seconds`付きで実行したときに発生します。そのようなサーバーに到達できる攻撃者は、サーバーをクラッシュさせるか、場合によってはコードを実行できる可能性があります。Cyeraによると、直近の確認時点で未修正だった5件にはCVSS 9.2の2件がどちらも含まれていました。この[2026年6月1日の確認](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models)はNVDの範囲より新しいビルドb9445を対象としており、更新だけで直るかどうかは情報源の間で一致していません。',
           '**影響の範囲：**[Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models)は10件をAndroid JNIラッパー、llama-serverのHTTPライフサイクル、GGUFメタデータ処理に分類しており、eSecurity Planetは2026年6月の評価で5件が未修正だったと報じています。デスクトップアプリが影響を受けるかどうかは、影響を受けるビルドを同梱し、llama-serverを公開しているかに左右されます。このスナップショットに頼らず、ベンダーのリリースノートと[llama.cppのリリース](https://github.com/ggml-org/llama.cpp/releases)を確認してください。',
           '**対策：**llama-serverを自分で運用する場合は、信頼できないクライアントが到達できるサーバーでは`--sleep-idle-seconds`をオフにし、0.0.0.0にバインドする代わりに前段で認証を設け、信頼できない出所の保存状態やKVキャッシュファイルを復元しないでください。これらの緩和策はeSecurity Planetによるものです。デスクトップアプリは最新リリースに保ち、APIポートを他のデバイスに対して閉じておいてください。',
         ],
@@ -3557,7 +3557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**アプリケーションテレメトリ**：LM Studioはプライバシーポリシーでテレメトリやユーザー固有のトラッキングを含まないと明記していますが、更新確認はアプリのバージョン、ビルド、OS、IPアドレスを送信し、モデル検索のクエリは匿名化されます。GPT4Allのテレメトリはオプトインです。他のツールは使用分析を収集する場合があるため、ファイアウォールで確認してください。',
-          '**モデルダウンロード出所**：悪意のあるGGUFファイルは、脆弱な推論エンジンでモデル読み込み時に実行されるコードを含む可能性があります。未検証のモデルファイルはサプライチェーンリスクです。',
+          '**モデルダウンロード出所**：悪意のあるGGUFファイルは、脆弱な推論エンジンのパーサーのバグを悪用する可能性があります。未検証のモデルファイルはサプライチェーンリスクです。',
           '**ネットワーク公開**：OllamaのAPIサーバーはマシン上のすべてのプロセスからアクセス可能です。`OLLAMA_HOST=0.0.0.0`で不適切に設定されると、認証なしにネットワーク全体からアクセス可能になります。',
         ],
       },
@@ -3735,7 +3735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ローカルLLMはファイルやインターネットにアクセスできますか？',
-            a: 'モデル単体ではできません。モデル自体はテキストを生成する静的ファイルです。モデルファイル単体はテキストを生成するだけですが、脆弱なローダーやモデルに与えたツールは、ファイルを読んだりネットワークを使ったりできます。ただし、モデルを実行する推論ツール（Ollama、LM Studio）は通常のOS レベルアクセスを持ちます。GPT4AllのLocalDocsやLM Studioのファイル添付機能など、ファイルを読み込む機能を含むツールもあります。これらの機能はオプトインで、明示的に文書化されています。',
+            a: 'モデル単体ではできません。モデルファイル単体はテキストを生成するだけですが、脆弱なローダーやモデルに与えたツールは、ファイルを読んだりネットワークを使ったりできます。ただし、モデルを実行する推論ツール（Ollama、LM Studio）は通常のOS レベルアクセスを持ちます。GPT4AllのLocalDocsやLM Studioのファイル添付機能など、ファイルを読み込む機能を含むツールもあります。これらの機能はオプトインで、明示的に文書化されています。',
           },
           {
             q: 'HIPAA対象データでローカルLLMを使用しても安全ですか？',
@@ -3771,7 +3771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ollamaは安全に使えますか？',
-            a: 'ローカルのプロンプトについては、最新の状態に保ち、ネットワークに公開しなければ安全です。Ollamaは、ローカルで実行する場合プロンプトやデータは見えないとしており、デフォルトで127.0.0.1にバインドされます。主なリスクは脆弱性です。CVE-2026-7482は0.17.1より前のバージョンに影響し、到達可能なAPIから悪用できました。また、Windows版アップデーターの2つの欠陥（CVE-2026-42248とCVE-2026-42249）が2026年に報告されました。更新を適用し、ポート11434を他のデバイスに対して閉じ、アップデーターの修正についてはリリースノートを確認してください。',
+            a: 'ローカルのプロンプトについては、最新の状態に保ち、ネットワークに公開しなければ安全です。Ollamaは、ローカルで実行する場合プロンプトやデータは見えないとしており、デフォルトで127.0.0.1にバインドされます。主なリスクは脆弱性です。CVE-2026-7482は0.17.1より前のバージョンに影響し、到達可能なAPIから悪用できました。また、Windows版アップデーターの2つの欠陥（CVE-2026-42248とCVE-2026-42249）が2026年に報告されました。更新を適用し（Windowsでは更新処理が強化された0.23.3以降へ）、ポート11434を他のデバイスに対して閉じてください。',
           },
           {
             q: 'ネットワーク上の他のデバイスからOllamaにアクセスされるのを防ぐには？',
@@ -3787,7 +3787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'llama.cppの脆弱性により、LM Studio、Ollama、Jan、GPT4Allは危険になりますか？',
-            a: '自動的にそうなるわけではありません。CVSS 9.2の2件（CVE-2026-43631とCVE-2026-43632）はllama-serverにあり、NVDによれば`--sleep-idle-seconds`が有効で攻撃者がサーバーに到達できる場合に、ビルドb7492からb9060が対象です。デスクトップアプリが影響を受けるかどうかは、同梱するllama.cppのビルドと、サーバーを公開しているかによります。アプリを最新に保ち、APIポートを他のデバイスに対して閉じ、ベンダーのリリースノートを確認してください。これは一般的な情報であり、セキュリティ監査ではありません。Cyeraによると、直近の確認時点で未修正だった5件にはCVSS 9.2の2件がどちらも含まれていました。',
+            a: '自動的にそうなるわけではありません。CVSS 9.2の2件（CVE-2026-43631とCVE-2026-43632）はllama-serverにあり、NVDによれば`--sleep-idle-seconds`が有効で攻撃者がサーバーに到達できる場合に、ビルドb7492からb9060が対象です。デスクトップアプリが影響を受けるかどうかは、同梱するllama.cppのビルドと、サーバーを公開しているかによります。アプリを最新に保ち、APIポートを他のデバイスに対して閉じ、ベンダーのリリースノートを確認してください。これは一般的な情報であり、セキュリティ監査ではありません。Cyeraによると、直近の確認時点で未修正だった5件にはCVSS 9.2の2件がどちらも含まれていました。この[2026年6月1日の確認](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models)はNVDの範囲より新しいビルドb9445を対象としており、更新だけで直るかどうかは情報源の間で一致していません。',
           },
           {
             q: 'MCPサーバーやエージェント用ツールは、ローカルLLMの安全性に影響しますか？',
@@ -3865,7 +3865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'ローカルLLMセキュリティ&プライバシーチェックリスト：12ステップで安全なセットアップを実現',
       description: 'LM Studioは安全？ローカルLLMのセキュリティ対策と危険性を12項目で解説。各ツールの通信内容、llama.cppとOllamaの脆弱性、ポート11434の保護を確認できます。',
       datePublished: '2026-04-04',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -4030,7 +4030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482（“Bleeding Llama”）：** Ollama的GGUF模型加载器中的堆越界读取，已在Ollama 0.17.1中修复；[The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html)报道其CVSS评分为9.1。能够访问API的未经身份验证的攻击者可以上传精心构造的GGUF文件并读取进程内存，其中可能包含环境变量、API密钥和对话数据。绑定到localhost的安装无法从网络访问，而暴露的实例可以。',
-          '**CVE-2026-42248和CVE-2026-42249（CERT Polska给出的CVSS 4.0为7.7；NVD按CVSS 3.1将两者均评为9.8）：** Windows版Ollama的更新程序不验证更新二进制文件，并根据HTTP响应头构造暂存路径。[CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)列出受影响版本为0.12.10至0.17.5，披露时未给出已修补的版本；其他报道给出了更高的上限。攻击者需要控制客户端所连接的更新服务器。在Ollama发布说明确认修复之前，Windows用户可以关闭自动更新，并从官方下载页面手动安装新版本。',
+          '**CVE-2026-42248和CVE-2026-42249（CERT Polska给出的CVSS 4.0为7.7；NVD按CVSS 3.1将两者均评为9.8）：** Windows版Ollama的更新程序不验证更新二进制文件，并根据HTTP响应头构造暂存路径。[CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)列出受影响版本为0.12.10至0.17.5，披露时未给出已修补的版本；其他报道给出了更高的上限。攻击者需要控制客户端所连接的更新服务器。Ollama 0.23.3（2026年5月12日）包含一项加固Windows更新流程的改动（[PR #16100](https://github.com/ollama/ollama/pull/16100)），但发布说明未提及这两个CVE编号。Windows用户应使用0.23.3或更高版本，或关闭自动更新并从官方下载页面手动安装新版本。',
           '**如何检查您的设置：** 运行`ollama --version`，如果低于0.17.1就请更新。确认`OLLAMA_HOST`没有设置为0.0.0.0，然后尝试从网络中的另一台设备访问端口11434，连接应被拒绝。',
         ],
       },
@@ -4041,7 +4041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**许多本地工具共用同一个推理引擎，因此该引擎中的缺陷可能影响不止一个应用。** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/)称llama.cpp是Ollama、LM Studio、Jan和GPT4All的后端或集成层，并报道了Cyera在DEF CON 34期间发布的研究中发现的10个llama.cpp漏洞。',
         ],
         items: [
-          '**CVE-2026-43631和CVE-2026-43632：**llama-server中的两个use-after-free漏洞，在[NVD条目](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)中各获CVSS 4.0的9.2分（CVSS 3.1为8.1，攻击复杂度高）。NVD文本列出的llama.cpp构建为b7492至b9060，并称在llama-server以`--sleep-idle-seconds`运行时触发；能访问此类服务器的攻击者可能使其崩溃，或有可能执行代码。Cyera表示，在其最近一次核查时，这两个CVSS 9.2漏洞都属于仍未修补的五个漏洞之列。',
+          '**CVE-2026-43631和CVE-2026-43632：**llama-server中的两个use-after-free漏洞，在[NVD条目](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)中各获CVSS 4.0的9.2分（CVSS 3.1为8.1，攻击复杂度高）。NVD文本列出的llama.cpp构建为b7492至b9060，并称在llama-server以`--sleep-idle-seconds`运行时触发；能访问此类服务器的攻击者可能使其崩溃，或有可能执行代码。Cyera表示，在其最近一次核查时，这两个CVSS 9.2漏洞都属于仍未修补的五个漏洞之列。该[2026年6月1日的核查](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models)使用的是比NVD范围更新的构建b9445，因此仅靠更新能否解决，各来源说法不一。',
           '**影响范围：**[Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models)将这十项发现归入Android JNI封装、llama-server的HTTP生命周期和GGUF元数据处理，eSecurity Planet则报道在2026年6月的评估中仍有五项未修复。桌面应用是否受影响，取决于它是否捆绑了受影响的构建并对外提供llama-server，请查看厂商的发行说明和[llama.cpp发布页](https://github.com/ggml-org/llama.cpp/releases)，不要只依赖这份快照。',
           '**怎么做：**如果您自己运行llama-server，请在不可信客户端能访问的服务器上关闭`--sleep-idle-seconds`，在前面加上认证而不是绑定到0.0.0.0，并且不要从不信任的来源恢复已保存的状态或KV缓存文件。这些缓解措施来自eSecurity Planet；对桌面应用，请保持当前版本，并让API端口对其他设备关闭。',
         ],
@@ -4054,7 +4054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**应用程序遥测**：LM Studio的隐私政策称其不含遥测或用户级跟踪，但更新检查会发送应用版本、构建号、操作系统和IP地址，模型搜索查询是匿名化的。GPT4All的遥测为选择性加入。其他一些工具可能收集使用分析，请用防火墙验证。',
-          '**模型下载来源**：恶意GGUF文件可能包含在易受攻击的推理引擎中加载模型时执行的代码。未验证的模型文件是供应链风险。',
+          '**模型下载来源**：恶意GGUF文件可能利用易受攻击的推理引擎中的解析器漏洞。未验证的模型文件是供应链风险。',
           '**网络暴露**：Ollama的API服务器可被您机器上的任何进程访问。如果使用`OLLAMA_HOST=0.0.0.0`错误配置，整个网络都可以在没有认证的情况下访问它。',
         ],
       },
@@ -4228,7 +4228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '本地LLM可以访问我的文件或互联网吗？',
-            a: '单靠模型本身不能。模型本身是生成文本的静态文件。模型文件本身只会生成文本；但有漏洞的加载器，或您交给模型的工具，可能读取文件或使用网络。但是，运行模型的推理工具（Ollama、LM Studio）拥有正常的操作系统级访问。一些工具包含读取文件的功能――例如GPT4All的LocalDocs或LM Studio的文件附加功能。这些功能是可选的并且明确记录。',
+            a: '单靠模型本身不能。模型文件本身只会生成文本；但有漏洞的加载器，或您交给模型的工具，可能读取文件或使用网络。但是，运行模型的推理工具（Ollama、LM Studio）拥有正常的操作系统级访问。一些工具包含读取文件的功能――例如GPT4All的LocalDocs或LM Studio的文件附加功能。这些功能是可选的并且明确记录。',
           },
           {
             q: '使用本地LLM处理HIPAA数据安全吗？',
@@ -4264,7 +4264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ollama使用安全吗？',
-            a: '对于本地提示是安全的，前提是保持更新并且不暴露到网络。Ollama表示在本地运行时看不到您的提示或数据，并且默认绑定到127.0.0.1。漏洞是主要风险：CVE-2026-7482影响0.17.1之前的版本，可通过可访问的API利用；2026年还报告了两个Windows更新程序缺陷（CVE-2026-42248和CVE-2026-42249）。请更新，保持端口11434不对其他设备开放，并查看发布说明了解更新程序的修复情况。',
+            a: '对于本地提示是安全的，前提是保持更新并且不暴露到网络。Ollama表示在本地运行时看不到您的提示或数据，并且默认绑定到127.0.0.1。漏洞是主要风险：CVE-2026-7482影响0.17.1之前的版本，可通过可访问的API利用；2026年还报告了两个Windows更新程序缺陷（CVE-2026-42248和CVE-2026-42249）。请更新（Windows上更新到加固了更新流程的0.23.3或更高版本），并保持端口11434不对其他设备开放。',
           },
           {
             q: '如何防止网络中的其他设备访问Ollama？',
@@ -4280,7 +4280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'llama.cpp的漏洞会让LM Studio、Ollama、Jan或GPT4All变得不安全吗？',
-            a: '不会自动如此。两个CVSS 9.2的漏洞（CVE-2026-43631和CVE-2026-43632）位于llama-server，据NVD，在启用`--sleep-idle-seconds`且攻击者能访问服务器时，影响构建b7492至b9060。桌面应用是否受影响，取决于它捆绑的llama.cpp构建以及是否对外提供服务器。请保持应用为最新版本，让API端口对其他设备关闭，并阅读厂商的发行说明。这是一般性信息，不是安全审计。Cyera表示，在其最近一次核查时，这两个CVSS 9.2漏洞都属于仍未修补的五个漏洞之列。',
+            a: '不会自动如此。两个CVSS 9.2的漏洞（CVE-2026-43631和CVE-2026-43632）位于llama-server，据NVD，在启用`--sleep-idle-seconds`且攻击者能访问服务器时，影响构建b7492至b9060。桌面应用是否受影响，取决于它捆绑的llama.cpp构建以及是否对外提供服务器。请保持应用为最新版本，让API端口对其他设备关闭，并阅读厂商的发行说明。这是一般性信息，不是安全审计。Cyera表示，在其最近一次核查时，这两个CVSS 9.2漏洞都属于仍未修补的五个漏洞之列。该[2026年6月1日的核查](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models)使用的是比NVD范围更新的构建b9445，因此仅靠更新能否解决，各来源说法不一。',
           },
         ],
       },
@@ -4352,7 +4352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '本地LLM安全与隐私检查清单：12个步骤实现安全设置',
       description: '本地LLM安全设置12步清单：禁用遥测、验证校验和、隔离端口11434、启用磁盘加密。涵盖GDPR与HIPAA注意事项。',
       datePublished: '2026-04-04',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -4370,31 +4370,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         audienceType: 'Developers and IT professionals running local LLMs',
       },
       keywords: '本地LLM安全、隐私、数据安全法、加密、Ollama',
-    },
-    itemListSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'ItemList',
-      name: 'Local LLM Security & Privacy Steps',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Isolate Your Network',
-          description: 'Block outbound internet access from your local LLM machine. Use firewall rules or an isolated VLAN.',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Enable Full Disk Encryption',
-          description: 'Use FileVault on macOS, BitLocker on Windows, or LUKS on Linux to encrypt all data at rest.',
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
-          name: 'Restrict API Access',
-          description: 'Bind Ollama to localhost only (OLLAMA_HOST=127.0.0.1:11434) to prevent unauthorized network access.',
-        },
-      ],
     },
   },
   ko: {
@@ -4543,7 +4518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482(“Bleeding Llama”):** Ollama의 GGUF 모델 로더에서 발생하는 힙 범위 밖 읽기 취약점으로, Ollama 0.17.1에서 수정되었습니다. [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html)는 CVSS 점수 9.1로 보도했습니다. API에 접근할 수 있는 인증되지 않은 공격자는 조작된 GGUF 파일을 업로드하여 프로세스 메모리를 읽을 수 있으며, 여기에는 환경 변수, API 키, 대화 데이터가 포함될 수 있습니다. localhost에 바인딩된 설치는 네트워크에서 접근할 수 없지만, 노출된 인스턴스는 접근할 수 있습니다.',
-          '**CVE-2026-42248 및 CVE-2026-42249(CERT Polska의 CVSS 4.0은 7.7, NVD는 CVSS 3.1에서 둘 다 9.8):** Windows용 Ollama 업데이터는 업데이트 바이너리를 검증하지 않으며 HTTP 응답 헤더로 스테이징 경로를 구성합니다. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)는 영향받는 버전을 0.12.10부터 0.17.5까지로 나열했으며, 공개 시점에는 패치된 릴리스를 명시하지 않았습니다. 다른 보도에서는 더 높은 상한을 제시합니다. 공격자는 클라이언트가 접속하는 업데이트 서버를 제어해야 합니다. Ollama 릴리스 노트에서 수정이 확인될 때까지 Windows 사용자는 자동 업데이트를 끄고 공식 다운로드에서 새 버전을 수동으로 설치할 수 있습니다.',
+          '**CVE-2026-42248 및 CVE-2026-42249(CERT Polska의 CVSS 4.0은 7.7, NVD는 CVSS 3.1에서 둘 다 9.8):** Windows용 Ollama 업데이터는 업데이트 바이너리를 검증하지 않으며 HTTP 응답 헤더로 스테이징 경로를 구성합니다. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)는 영향받는 버전을 0.12.10부터 0.17.5까지로 나열했으며, 공개 시점에는 패치된 릴리스를 명시하지 않았습니다. 다른 보도에서는 더 높은 상한을 제시합니다. 공격자는 클라이언트가 접속하는 업데이트 서버를 제어해야 합니다. Ollama 0.23.3(2026년 5월 12일)에는 Windows 업데이트 과정을 강화하는 변경([PR #16100](https://github.com/ollama/ollama/pull/16100))이 포함되어 있지만, 릴리스 노트에 두 CVE 번호는 언급되지 않습니다. Windows 사용자는 0.23.3 이상을 사용하거나 자동 업데이트를 끄고 공식 다운로드에서 새 버전을 수동으로 설치하십시오.',
           '**설정 확인 방법:** `ollama --version`을 실행하고 0.17.1 미만이면 업데이트하십시오. `OLLAMA_HOST`가 0.0.0.0으로 설정되어 있지 않은지 확인한 다음, 네트워크의 다른 장치에서 포트 11434에 접속을 시도하십시오. 연결이 거부되어야 합니다.',
         ],
       },
@@ -4554,7 +4529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**많은 로컬 도구가 같은 추론 엔진을 공유하므로 그 엔진의 버그는 앱 하나에 그치지 않을 수 있습니다.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/)은 llama.cpp를 Ollama, LM Studio, Jan, GPT4All의 백엔드 또는 통합 계층으로 설명하며, DEF CON 34와 관련해 발표된 Cyera 연구의 llama.cpp 취약점 10건을 보도했습니다.',
         ],
         items: [
-          '**CVE-2026-43631과 CVE-2026-43632:** llama-server의 use-after-free 결함 2건으로, [NVD 항목](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)에서 각각 CVSS 4.0 9.2점입니다(CVSS 3.1은 8.1, 공격 복잡도 높음). NVD 설명은 llama.cpp 빌드 b7492부터 b9060까지를 언급하며 llama-server를 `--sleep-idle-seconds`로 실행할 때 발생한다고 합니다. 이런 서버에 접근할 수 있는 공격자는 서버를 중단시키거나 코드를 실행할 가능성이 있습니다. Cyera는 가장 최근 확인 시점에 아직 패치되지 않은 5건에 CVSS 9.2 결함 2건이 모두 포함됐다고 밝혔습니다.',
+          '**CVE-2026-43631과 CVE-2026-43632:** llama-server의 use-after-free 결함 2건으로, [NVD 항목](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)에서 각각 CVSS 4.0 9.2점입니다(CVSS 3.1은 8.1, 공격 복잡도 높음). NVD 설명은 llama.cpp 빌드 b7492부터 b9060까지를 언급하며 llama-server를 `--sleep-idle-seconds`로 실행할 때 발생한다고 합니다. 이런 서버에 접근할 수 있는 공격자는 서버를 중단시키거나 코드를 실행할 가능성이 있습니다. Cyera는 가장 최근 확인 시점에 아직 패치되지 않은 5건에 CVSS 9.2 결함 2건이 모두 포함됐다고 밝혔습니다. 이 [2026년 6월 1일 확인](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models)은 NVD 범위보다 새로운 빌드 b9445를 대상으로 했으므로, 업데이트만으로 해결되는지는 출처마다 다릅니다.',
           '**영향 범위:** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models)는 10건을 Android JNI 래퍼, llama-server의 HTTP 수명주기, GGUF 메타데이터 처리로 나누어 제시하며, eSecurity Planet은 2026년 6월 평가에서 5건이 아직 패치되지 않았다고 보도했습니다. 데스크톱 앱이 영향을 받는지는 영향받는 빌드를 포함하고 llama-server를 노출하는지에 달려 있으므로, 이 스냅샷에 의존하지 말고 공급업체 릴리스 노트와 [llama.cpp 릴리스](https://github.com/ggml-org/llama.cpp/releases)를 확인하십시오.',
           '**대응 방법:** llama-server를 직접 운영한다면 신뢰할 수 없는 클라이언트가 접근할 수 있는 서버에서는 `--sleep-idle-seconds`를 끄고, 0.0.0.0에 바인딩하는 대신 앞단에 인증을 두며, 신뢰할 수 없는 출처의 저장 상태나 KV 캐시 파일을 복원하지 마십시오. 이 완화책은 eSecurity Planet이 제시한 것입니다. 데스크톱 앱은 최신 릴리스를 유지하고 API 포트를 다른 기기에 닫아 두십시오.',
         ],
@@ -4567,7 +4542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**애플리케이션 텔레메트리**: LM Studio는 개인정보 처리방침에서 텔레메트리와 사용자별 추적이 없다고 밝히지만, 업데이트 확인은 앱 버전, 빌드, OS, IP 주소를 전송하며 모델 검색어는 익명화됩니다. GPT4All 텔레메트리는 옵트인입니다. 다른 도구는 사용 분석을 수집할 수 있으므로 방화벽으로 확인하십시오.',
-          '**모델 다운로드 출처**: 악성 GGUF 파일은 취약한 추론 엔진에서 모델 로딩 중에 실행되는 코드를 포함할 수 있습니다. 검증되지 않은 모델 파일은 공급망 위험입니다.',
+          '**모델 다운로드 출처**: 악성 GGUF 파일은 취약한 추론 엔진의 파서 버그를 악용할 수 있습니다. 검증되지 않은 모델 파일은 공급망 위험입니다.',
           '**네트워크 노출**: Ollama의 API 서버는 장치의 모든 프로세스에서 접근할 수 있습니다. `OLLAMA_HOST=0.0.0.0`으로 잘못 구성되면 인증 없이 전체 네트워크에서 접근 가능해집니다.',
         ],
       },
@@ -4697,27 +4672,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '로컬 LLM 도구에서 텔레메트리를 어떻게 비활성화합니까?',
         rows: [
           {
-            Tool: '[Ollama](https://ollama.com)',
-            'Telemetry Default': '로컬 사용 시 없음; 클라우드는 선택',
-            'How to Confirm/Disable': 'OLLAMA_NO_CLOUD=1로 클라우드 기능 끄기',
+            '도구': '[Ollama](https://ollama.com)',
+            '텔레메트리 기본값': '로컬 사용 시 없음; 클라우드는 선택',
+            '확인/비활성화 방법': 'OLLAMA_NO_CLOUD=1로 클라우드 기능 끄기',
           },
           {
-            Tool: '[LM Studio](https://lmstudio.ai)',
-            'Telemetry Default': '정책상 없음; 업데이트 확인은 IP 전송',
-            'How to Confirm/Disable': '끌 설정 없음; 방화벽으로 확인',
+            '도구': '[LM Studio](https://lmstudio.ai)',
+            '텔레메트리 기본값': '정책상 없음; 업데이트 확인은 IP 전송',
+            '확인/비활성화 방법': '끌 설정 없음; 방화벽으로 확인',
           },
           {
-            Tool: '[Jan AI](https://jan.ai)',
-            'Telemetry Default': '분석은 옵트인, 첫 실행 시 선택',
-            'How to Confirm/Disable': '첫 실행 시 거부; 오픈 소스',
+            '도구': '[Jan AI](https://jan.ai)',
+            '텔레메트리 기본값': '분석은 옵트인, 첫 실행 시 선택',
+            '확인/비활성화 방법': '첫 실행 시 거부; 오픈 소스',
           },
           {
-            Tool: '[GPT4All](https://nomic.ai/gpt4all)',
-            'Telemetry Default': '첫 실행 시 옵트인만',
-            'How to Confirm/Disable': '첫 실행 시 거부; 방화벽으로 확인',
+            '도구': '[GPT4All](https://nomic.ai/gpt4all)',
+            '텔레메트리 기본값': '첫 실행 시 옵트인만',
+            '확인/비활성화 방법': '첫 실행 시 거부; 방화벽으로 확인',
           },
         ],
-        columns: ['Tool', 'Telemetry Default', 'How to Confirm/Disable'],
+        columns: ['도구', '텔레메트리 기본값', '확인/비활성화 방법'],
       },
       threatModel: {
         id: 'threat-model',
@@ -4734,7 +4709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '로컬 LLM이 내 파일이나 인터넷에 접근할 수 있습니까?',
-            a: '모델 자체만으로는 불가능합니다. 모델 자체는 텍스트를 생성하는 정적 파일입니다. 모델 파일 자체는 텍스트만 생성하지만, 취약한 로더나 모델에 부여한 도구는 파일을 읽거나 네트워크를 사용할 수 있습니다. 그러나 모델을 실행하는 추론 도구(Ollama, LM Studio)는 일반적인 OS 수준의 접근 권한을 갖습니다. 일부 도구에는 파일을 읽는 기능이 포함되어 있습니다. 예를 들어 GPT4All의 LocalDocs 또는 LM Studio의 파일 첨부 기능이 있습니다. 이러한 기능은 옵트인이며 명시적으로 문서화되어 있습니다.',
+            a: '모델 자체만으로는 불가능합니다. 모델 파일 자체는 텍스트만 생성하지만, 취약한 로더나 모델에 부여한 도구는 파일을 읽거나 네트워크를 사용할 수 있습니다. 그러나 모델을 실행하는 추론 도구(Ollama, LM Studio)는 일반적인 OS 수준의 접근 권한을 갖습니다. 일부 도구에는 파일을 읽는 기능이 포함되어 있습니다. 예를 들어 GPT4All의 LocalDocs 또는 LM Studio의 파일 첨부 기능이 있습니다. 이러한 기능은 옵트인이며 명시적으로 문서화되어 있습니다.',
           },
           {
             q: 'HIPAA 적용 데이터에 로컬 LLM을 사용하는 것이 안전합니까?',
@@ -4770,7 +4745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ollama는 안전하게 사용할 수 있습니까?',
-            a: '로컬 프롬프트의 경우 최신 상태로 유지하고 네트워크에 노출하지 않는다면 안전합니다. Ollama는 로컬에서 실행할 때 프롬프트나 데이터를 볼 수 없다고 밝히며, 기본적으로 127.0.0.1에 바인딩됩니다. 주된 위험은 취약점입니다. CVE-2026-7482는 0.17.1 이전 버전에 영향을 주었고 접근 가능한 API를 통해 악용될 수 있었으며, 2026년에는 두 건의 Windows 업데이터 결함(CVE-2026-42248 및 CVE-2026-42249)도 보고되었습니다. 업데이트하고, 포트 11434를 다른 장치에 닫아 두며, 업데이터 수정 여부는 릴리스 노트에서 확인하십시오.',
+            a: '로컬 프롬프트의 경우 최신 상태로 유지하고 네트워크에 노출하지 않는다면 안전합니다. Ollama는 로컬에서 실행할 때 프롬프트나 데이터를 볼 수 없다고 밝히며, 기본적으로 127.0.0.1에 바인딩됩니다. 주된 위험은 취약점입니다. CVE-2026-7482는 0.17.1 이전 버전에 영향을 주었고 접근 가능한 API를 통해 악용될 수 있었으며, 2026년에는 두 건의 Windows 업데이터 결함(CVE-2026-42248 및 CVE-2026-42249)도 보고되었습니다. 업데이트하고(Windows에서는 업데이트 과정이 강화된 0.23.3 이상으로) 포트 11434를 다른 장치에 닫아 두십시오.',
           },
           {
             q: '네트워크의 다른 장치에서 Ollama에 접근하지 못하게 하려면 어떻게 해야 합니까?',
@@ -4786,7 +4761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'llama.cpp 취약점 때문에 LM Studio, Ollama, Jan, GPT4All이 안전하지 않게 됩니까?',
-            a: '자동으로 그렇게 되지는 않습니다. CVSS 9.2의 두 결함(CVE-2026-43631, CVE-2026-43632)은 llama-server에 있으며, NVD에 따르면 `--sleep-idle-seconds`가 켜져 있고 공격자가 서버에 접근할 수 있을 때 빌드 b7492부터 b9060까지에 해당합니다. 데스크톱 앱이 영향을 받는지는 포함된 llama.cpp 빌드와 서버 노출 여부에 달려 있습니다. 앱을 최신으로 유지하고 API 포트를 다른 기기에 닫아 두며 공급업체 릴리스 노트를 확인하십시오. 이는 일반 정보이며 보안 감사가 아닙니다. Cyera는 가장 최근 확인 시점에 아직 패치되지 않은 5건에 CVSS 9.2 결함 2건이 모두 포함됐다고 밝혔습니다.',
+            a: '자동으로 그렇게 되지는 않습니다. CVSS 9.2의 두 결함(CVE-2026-43631, CVE-2026-43632)은 llama-server에 있으며, NVD에 따르면 `--sleep-idle-seconds`가 켜져 있고 공격자가 서버에 접근할 수 있을 때 빌드 b7492부터 b9060까지에 해당합니다. 데스크톱 앱이 영향을 받는지는 포함된 llama.cpp 빌드와 서버 노출 여부에 달려 있습니다. 앱을 최신으로 유지하고 API 포트를 다른 기기에 닫아 두며 공급업체 릴리스 노트를 확인하십시오. 이는 일반 정보이며 보안 감사가 아닙니다. Cyera는 가장 최근 확인 시점에 아직 패치되지 않은 5건에 CVSS 9.2 결함 2건이 모두 포함됐다고 밝혔습니다. 이 [2026년 6월 1일 확인](https://www.cyera.com/research/breaking-local-ai-runtimes-10-vulnerabilities-in-the-engine-behind-your-open-source-models)은 NVD 범위보다 새로운 빌드 b9445를 대상으로 했으므로, 업데이트만으로 해결되는지는 출처마다 다릅니다.',
           },
           {
             q: 'MCP 서버나 에이전트 도구를 연결하면 로컬 LLM의 보안이 달라집니까?',
