@@ -20,3 +20,5 @@ F0459 FIXED
 F0460 FIXED
 F0461 FIXED
 F0462 FIXED
+
+best-local-models-tool-calling (article + deck): all packet changes taken out before merge, waiting for the owner (which models were really run as "Gemma 4 27B" / "GLM-4.7 32B"). The work is in branch top200-p10-toolcalling.
