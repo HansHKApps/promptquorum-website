@@ -75,3 +75,39 @@ Refresh integrity: N/A (audit fixes, not a refresh run; `check:refresh-integrity
 
 - galaxy line 210 and the same sentence in other locales: "3B-8B" now introduces Gemma 4 E2B (about 2B). Write "2B-8B" (also the RAM sentences, lines 62 and 258).
 - best-japanese-language-models-local.ts lines 924 and 927 (KO, JSON-LD): "로친" should be "로컬" (pre-existing).
+
+# Independent check, packet 7 (round 2, final), 2026-12-26
+
+Checked e42cd7aab, 8a21d28bf, 3f1ca5994. No article file was edited by the checker.
+
+## Verdict: PASS
+
+All three open items are closed. No open HIGH or CRITICAL finding.
+
+| Item | Result |
+|---|---|
+| 1a which-app picture | Closed. `heroImage`, the gpt4all `image` and `imageCaption` removed in 9 locales; 9 files, 9 dimension entries and the metadata entry removed. No reference left outside this report's round 1 text. |
+| 1b ranking | Closed. Jan #1 and GPT4All #2 in section order, toc, headings, ItemList (positions, names, descriptions, URLs) and name lists in 9 locales. Deck (en, de, fr, ja, zh): slides, lists and comparison table reordered; ja/zh table keys now match the columns. |
+| 2 attribution of on-device claims | Closed. No unattributed "without uploading" wording left on the Galaxy page. "2B-8B" and DE "kein wahrnehmbarer Qualitätsverlust" also done. |
+| 3 top-position claim | Closed. ELYZA wording changed in 9 locales (items and ja/zh meta); 3f1ca5994 also removes "best multilingual choice" in 9 locales. KO typo fixed. |
+
+## Risk gate (risk-checker skill: EN+DE in full, other languages on changed passages; testing claims not assessed)
+
+| File | Gate line | Score | Open HIGH | Remaining MEDIUM (pre-existing, not from round 2) |
+|---|---|---|---|---|
+| local-ai-app-non-technical-users.ts | Risk gate: PASS | 9/10 | 0 | privacy-comparison picture, see below |
+| galaxy-s26-local-ai-on-device-2026.ts | Risk gate: PASS | 9/10 | 0 | EN/DE: Knox Vault isolates data "from even Samsung's own software" is stated without attribution |
+| best-japanese-language-models-local.ts | Risk gate: PASS | 9/10 | 0 | "Q3 and below show measurable quality degradation" has no source |
+| local-ai-app-non-technical-users-static.html | Risk gate: PASS | 10/10 | 0 | none |
+
+Refresh integrity: N/A (audit fixes, not a refresh run). Pattern audit, not legal advice.
+
+## Privacy-comparison picture (the fixer's note)
+
+The note is correct (EN and DE pictures viewed). The column is headed "Telemetry"; GPT4All reads "Off by default", Jan "Opt-in analytics", Atomic Chat "Offline after download". The last cell does not answer the column and reads as "sends no usage data", while the page text says Atomic Chat's privacy policy describes anonymous usage statistics. MEDIUM, pre-existing, does not change this verdict. It should not stay: remove the section `image` and `imageCaption` that use `local-ai-app-non-technical-users-privacy-comparison-hero-*.webp` in 9 locales, with the files, dimension entries and metadata entry (no new picture). The caption also describes only Jan, not the three-app table.
+
+## Checks
+
+- Held and control pages (68 slugs): no changed or deleted path matches, both since af9471f71 and since origin/main 756790c14.
+- The three changed `.ts` files transpile without diagnostics; `tsc --noEmit` shows no errors; the deck script parses.
+- validate-translations (1391), validate-localized-titles, test:article-skin, check:protected-pages, validate-month-drift: PASS.
