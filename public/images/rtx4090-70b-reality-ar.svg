@@ -15,14 +15,14 @@
 <text x="235" y="215" font-size="13" font-weight="700" fill="#1C1B1F">~21 GB ✅</text>
 <text x="785" y="215" font-size="12" fill="#49454F" direction="rtl">جودة أعلى</text>
 <text x="20" y="271" font-size="13" font-weight="700" fill="#1C1B1F">Llama 3.3 70B · Q2_K</text>
-<rect x="225" y="248" width="228" height="36" rx="4" fill="#FFF3CD" stroke="#B88600" stroke-width="2"/>
-<text x="235" y="271" font-size="13" font-weight="700" fill="#1C1B1F">~24 GB ⚠️</text>
-<text x="785" y="271" font-size="12" fill="#49454F" direction="rtl">انخفاض ملحوظ في الجودة</text>
+<rect x="225" y="248" width="247" height="36" rx="4" fill="#F8D7DA" stroke="#DC3545" stroke-width="2"/>
+<text x="235" y="271" font-size="13" font-weight="700" fill="#1C1B1F">~26 GB ❌</text>
+<text x="785" y="271" font-size="12" fill="#49454F" direction="rtl">يتطلب إزاحة إلى المعالج</text>
 <text x="20" y="327" font-size="13" font-weight="700" fill="#1C1B1F">Llama 3.3 70B · Q4_K_M</text>
 <rect x="225" y="304" width="370.5" height="36" rx="4" fill="#F8D7DA" stroke="#DC3545" stroke-width="2"/>
 <text x="235" y="327" font-size="13" font-weight="700" fill="#1C1B1F">~39 GB ❌</text>
 <text x="785" y="327" font-size="12" fill="#49454F" direction="rtl">لا يتسع</text>
 <line x1="453" y1="72" x2="453" y2="350" stroke="#6750A4" stroke-width="2" stroke-dasharray="4,4"/>
-<text x="400" y="384" font-size="12" fill="#49454F" text-anchor="middle" direction="rtl">النقطة العملية لبطاقة ⁦24 GB⁩ هي 27-32B عند Q4-Q5. أما 70B عند Q4_K_M فيحتاج نحو ⁦48 GB⁩.</text>
+<text x="400" y="384" font-size="12" fill="#49454F" text-anchor="middle" direction="rtl">النقطة العملية لبطاقة ⁦24 GB⁩ هي 27-32B عند Q4-Q5. أما 70B عند Q4_K_M فيحتاج نحو ⁦40 GB⁩.</text>
 <text x="788" y="410" font-size="9" fill="#999999" text-anchor="end">promptquorum.com</text>
 </svg>
