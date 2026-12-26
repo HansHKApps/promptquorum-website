@@ -142219,5 +142219,50 @@
     "reason": "audit F0562: meta description promised best cameras the page does not name",
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "270c2cf0-b598-47a5-bde7-82a555bfb770",
+    "slug": "/prompt-engineering/5-building-blocks-every-prompt-needs",
+    "date": "2026-12-26T13:02:39.679Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Role, Task, Input, Constraints, Output Format — the 5 prompt building blocks that work on every LLM. Miss one and quality drops. Template included.",
+        "new": "Role, Task, Input, Constraints, Output Format — the 5 building blocks of a complete prompt for any LLM. Simple tasks need fewer. Template included."
+      }
+    ],
+    "reason": "audit fix 2026-12-26: wording corrected (packet 11)",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "4fadc233-56ac-4aa1-82da-d851f2901ac8",
+    "slug": "/local-llms/local-llms-with-vscode-cursor",
+    "date": "2026-12-26T13:02:39.753Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Local LLMs With VS Code and Cursor: Setup and Best Practices",
+        "new": "Local LLMs With VS Code and Cursor (Now Grok Build): Setup Guide"
+      }
+    ],
+    "reason": "audit fix 2026-12-26: wording corrected (packet 11)",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "c902adfa-b3c5-43ba-a089-45bbda9d9782",
+    "slug": "/local-llms/local-llms-with-vscode-cursor",
+    "date": "2026-12-26T13:02:39.809Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Use Ollama with VS Code via Continue.dev for local code completions -- no API key needed. Best models, VRAM requirements, and Cursor integration for 2026.",
+        "new": "Run a local LLM in VS Code with Cline and llama.vscode: setup, model sizes, hardware, and what Grok Build (formerly Cursor) can and cannot do locally."
+      }
+    ],
+    "reason": "audit fix 2026-12-26: wording corrected (packet 11)",
+    "baseline": null,
+    "deployedAt": null
   }
 ]
