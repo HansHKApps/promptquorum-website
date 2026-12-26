@@ -14,6 +14,7 @@ export const app: ToolRecord = {
   interfaces: ['mobile'],
   locality: 'local', // Whisper Large V3 Turbo runs on the device after a one-time download from Hugging Face; per the policy no server receives recordings
   platforms: ['ios'],
+  stars: null,
   worksWith: ['Whisper', 'Hugging Face', 'Apple Intelligence', 'Apple Watch'],
   engine: 'builtin', // own on-device runtime with the downloaded Whisper model; summaries use Apple Intelligence on supported devices
   license: 'Proprietary (closed source; no source repository found)',

@@ -16,6 +16,7 @@ export const app: ToolRecord = {
   interfaces: ['desktop', 'mobile'],
   locality: 'hybrid', // on-device model (any GGUF) or cloud models via ownAI Credits or own Anthropic/OpenAI/Ollama keys
   platforms: ['mac', 'win', 'linux', 'android', 'ios'], // iOS via App Store per README (store listing not opened)
+  stars: null,
   worksWith: ['Ollama', 'Anthropic', 'OpenAI'],
   engine: 'both',
   license: 'MPL-2.0', // README: "Licensed under the Mozilla Public License 2.0"

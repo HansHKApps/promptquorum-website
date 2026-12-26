@@ -15,6 +15,7 @@ export const app: ToolRecord = {
   interfaces: ['desktop'],
   locality: 'local',
   platforms: ['mac'],
+  stars: null,
   worksWith: ['NVIDIA Parakeet', 'Apple Neural Engine', 'iCloud'],
   engine: 'builtin',
   license: 'Proprietary (closed source)',
