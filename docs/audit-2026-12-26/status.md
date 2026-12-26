@@ -30,3 +30,6 @@ F0416 FIXED
 F0417 FIXED
 Unit 0 note: dateModified NOT moved (stays 2026-12-20): 232-line claim-check (Step 0.6) not completed line by line.
 Unit 0 round 2: Cody end of life 2027-01-31 applied, related-link locale prefixes restored, Cline JetBrains plugin marked not open source. check:claims init gives 236 lines, not completed; dateModified unchanged.
+Unit 0 (coding assistant page, section 0 + F0405-F0417): PASS round 2, merged bfcc3c839. F0408 skipped (owner testing rule).
+  Open for owner: Cody past-tense wording (9 lines); "Ollama 0.30.8 (latest stable)" in restored testing list; June 2026 timing block removed per F0413.
+Packet 1: started (fixers in two halves: pages ranked 1-5, then 6-10).

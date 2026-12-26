@@ -1,0 +1,1 @@
+{'input_tokens': 630, 'cache_creation_input_tokens': 2041656, 'cache_read_input_tokens': 53129804, 'output_tokens': 389819} total 55561909
