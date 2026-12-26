@@ -788,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tuning',
         title: 'Genauigkeit abstimmen',
         content:
-          '**Verbessern Sie ein gutes Mikrofon und das richtige Modell, bevor Sie zum größten Whisper greifen.** Die Audioqualität zählt bei Heimbefehlen oft mehr als die Modellgröße.',
+          '**Sorgen Sie erst für ein gutes Mikrofon und das richtige Modell, bevor Sie zum größten Whisper greifen.** Die Audioqualität zählt bei Heimbefehlen oft mehr als die Modellgröße.',
         items: [
           'Nutzen Sie ein hochwertiges Mikrofon oder Sprach-Satelliten-Hardware nahe am Sprecher.',
           'Reduzieren Sie Hintergrundgeräusche dort, wo das Mikrofon sitzt.',

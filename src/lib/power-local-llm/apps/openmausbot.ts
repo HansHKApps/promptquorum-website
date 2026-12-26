@@ -1,7 +1,7 @@
 // Local AI App Directory — OpenMausBot (also MausBot, formerly OpenGrokBot): open-source desktop chat app that runs a team of AI bots on agent CLIs (layer: desktop app, multi-agent orchestration)
 // Added 2026-11-14. Facts verified 2026-11-14 against github.com/milind-soni/OpenMausBot (README, LICENSE line, docs/custom-engines.md, apps/docs providers/model-providers.mdx,
 // server/drivers/local-inject.ts, GitHub Releases API) and mausbot.com (openmausbot.com redirects there: home, /download, /pricing, /privacy, /terms).
-// Latest release v0.1.155, published 2026-11-13 (repo pushed 2026-11-14), so the 3-month stale warning is OFF. Repo: 22.4k stars, 3.1k forks, created 2026-08-11.
+// Latest release v0.1.220, published 2026-12-26 (review describes v0.1.155), so the 3-month stale warning is OFF. Repo: 22.4k stars, 3.1k forks, created 2026-08-11.
 // LOCAL CLAIM (not "local AI" by itself): OpenMausBot is the chat/orchestration layer. Bots run on the claude, codex and grok CLIs the user has installed and signed in to (README "Bring your own agents"),
 // which are cloud models. Harness server on 127.0.0.1, transcripts/keys/events in ~/.openmausbot. Local models ARE possible: the source probes oMLX, Ollama, EXO, LM Studio and Unsloth on 127.0.0.1
 // (server/drivers/local-inject.ts) and the docs describe a built-in "OpenAI-compatible" chat engine plus OpenCode for any OpenAI-compatible address. PromptQuorum did NOT run a local model through it.

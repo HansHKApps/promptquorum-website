@@ -33,6 +33,6 @@ F0491 FIXED
 Notes
 - dateModified not moved on any page: no full claim re-check was run.
 - Risk gate (risk-checker), after fixes: PASS for all 9 changed article files. EN read in full; other locales checked by targeted search and by parity of edited lines, not read in full.
-- Open: the 5-building-blocks title pictures still carry the subtitle "Miss one and quality drops" (not changed).
+- Round 2 (check-p11.md): F0463 zh meta fixed and the 9 title pictures removed; F0481 ja/zh seoTitle fixed; balcony UL 3700 updated in 9 languages; certain minor notes fixed. Risk gate re-run on the 6 changed articles (changed passages): PASS.
 - Open: check:page-updater exits 1 on the currency check for gmktec-evo-x2 and openmausbot-review (USD without local currency or fallback note; already so before this packet).
 - seo:log entries added without --deployed.

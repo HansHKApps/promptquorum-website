@@ -17,7 +17,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: '5 Prompt Building Blocks You Need (2026 Template)',
       intro: '**A complete AI prompt uses five building blocks: Role & Context, Task / Instruction, Input & Examples, Constraints, and Output Format. Simple tasks need fewer, but leaving out one the task depends on can make outputs inconsistent, off-format, or made up.**',
       metaDescription: 'Role, Task, Input, Constraints, Output Format — the 5 building blocks of a complete prompt for any LLM. Simple tasks need fewer. Template included.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-en.webp',
       ogTitle: 'The 5 Prompt Blocks That Help Keep AI Output on Track',
       ogDescription: 'Role, Task, Input, Constraints, Output Format. One template to adapt to your model. Copy-paste ready.',
       twitterTitle: '5 Building Blocks Every AI Prompt Needs',
@@ -153,8 +152,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**A complete prompt uses five building blocks: Role & Context, Task / Instruction, Input & Examples, Constraints, and Output Format.** Simple tasks often need only some of them; the more a task depends on domain, data or format, the more of the five it needs.',
             'Each block solves a different failure mode. Role & Context tells the model who it is and what situation it is in. Task / Instruction tells it exactly what to do. Input & Examples give it the raw material and teaching signal. Constraints set the rules. Output Format specifies the shape of the answer. Together, they leave the model much less to guess.',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-en.webp',
-          imageCaption: 'The 5 Building Blocks of a Prompt -- What each block does',
         },
 
         badVsGood: {
@@ -475,7 +472,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: '5 Bausteine für jeden KI-Prompt mit Vorlage',
       intro: '**Ein vollständiger KI-Prompt nutzt fünf Bausteine: Rolle & Kontext, Aufgabe / Anweisung, Eingabe & Beispiele, Einschränkungen und Ausgabeformat. Einfache Aufgaben kommen mit weniger aus, doch fehlt ein für die Aufgabe nötiger Baustein, können Ergebnisse inkonsistent, falsch formatiert oder erfunden sein.**',
       metaDescription: 'Ein vollständiger KI-Prompt hat 5 Teile: Rolle, Aufgabe, Input, Einschränkungen, Ausgabeformat. Einfache Aufgaben brauchen weniger. Mit Vorlage.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-de.webp',
       ogTitle: 'Die 5 Prompt-Bausteine für verlässlichere KI-Antworten',
       ogDescription: 'Rolle, Aufgabe, Input, Einschränkungen, Ausgabeformat. Eine Vorlage zum Anpassen an Ihr Modell. Sofort einsetzbar.',
       twitterTitle: '5 Bausteine für jeden KI-Prompt',
@@ -611,8 +607,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Ein vollständiger Prompt nutzt fünf Bausteine: Rolle & Kontext, Aufgabe / Anweisung, Eingabe & Beispiele, Einschränkungen und Ausgabeformat.** Einfache Aufgaben brauchen oft nur einige davon; je stärker eine Aufgabe von Fachgebiet, Daten oder Format abhängt, desto mehr der fünf sind nötig.',
             'Jeder Baustein löst einen anderen Fehlertyp. Rolle & Kontext sagt dem Modell, wer es ist und in welcher Situation es sich befindet. Aufgabe / Anweisung sagt ihm genau, was zu tun ist. Eingabe & Beispiele geben ihm das Rohmaterial und das Lernmuster. Einschränkungen setzen die Regeln. Ausgabeformat legt die Form der Antwort fest. Zusammen lassen sie dem Modell deutlich weniger zum Raten übrig.',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-de.webp',
-          imageCaption: 'Die 5 Bausteine eines Prompts -- Was jeder Baustein bewirkt',
         },
 
         badVsGood: {
@@ -853,7 +847,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-to-build-a-prompt',
           title: 'Wie man einen Prompt erstellt (Schritt für Schritt)',
           numberedItems: [
-            '**Rolle & Kontext setzen:** Öffnen Sie mit wer das Modell ist und die Domäne, in der es tätig ist. Beispiel: „Du bist ein erfahrener Steuerberater, der einen kleinen Geschätsinhaber in Deutschland unterstützt." Ohne dies antwortet das Modell aus einer generischen Perspektive.',
+            '**Rolle & Kontext setzen:** Öffnen Sie mit wer das Modell ist und die Domäne, in der es tätig ist. Beispiel: „Du bist ein erfahrener Steuerberater, der einen kleinen Geschäftsinhaber in Deutschland unterstützt." Ohne dies antwortet das Modell aus einer generischen Perspektive.',
             '**Schreiben Sie die Aufgabe / Anweisung:** Sagen Sie genau, was produziert werden soll — spezifisch und überprüfbar. „Fasse die wichtigsten Umsatzsteuerpflichten in 200 Wörtern zusammen" ist besser als „erzähle mir von Umsatzsteuer."',
             '**Fügen Sie Eingabe & Beispiele hinzu:** Geben Sie die Rohdaten an und mindestens ein Beispiel des korrekten Ausgabeformats. Ein gut gewähltes Beispiel kann Inkonsistenz spürbar verringern.',
             '**Definieren Sie Einschränkungen:** Listen Sie auf, was das Modell nicht tun darf, die Längenbegrenzung und die Tonregeln. Beispiel: „Geben Sie keinen Rat für Jurisdiktionen außerhalb Deutschlands. Maximum 200 Wörter. Formaler Ton."',
@@ -932,7 +926,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: '5 bloques de construcción para cada prompt de IA',
       intro: '**Un prompt de IA completo usa cinco bloques de construcción: rol y contexto, tarea/instrucción, input y ejemplos, restricciones y formato de output. Las tareas simples necesitan menos, pero si falta uno del que depende la tarea, los resultados pueden ser inconsistentes, mal formateados o inventados.**',
       metaDescription: 'Un prompt de IA completo tiene 5 partes: rol, tarea, input, restricciones y formato. Las tareas simples necesitan menos. Plantilla lista para copiar.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-es.webp',
       publishDate: '2026-03-01',
       readTime: '8 min de lectura',
       educationalLevel: 'Beginner',
@@ -1282,7 +1275,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: '⁨5⁩ مكونات البرومبت الأساسية لكل نموذج ⁨LLM⁩',
       intro: '**يستخدم البرومبت المكتمل خمسة مكونات: الدور والسياق، والمهمة/التعليمات، والمدخلات والأمثلة، والقيود، وتنسيق المخرجات. المهام البسيطة تحتاج إلى أقل، لكن غياب مكوّن تعتمد عليه المهمة قد يجعل النتائج غير متسقة أو سيئة التنسيق أو مختلقة.**',
       metaDescription: 'للبرومبت المكتمل ⁨5⁩ أجزاء: الدور، المهمة، المدخلات، القيود، وتنسيق المخرجات. المهام البسيطة تحتاج إلى أقل. قالب جاهز للنسخ على أي ⁨LLM⁩.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-ar.webp',
       publishDate: '2026-03-01',
       readTime: '٨ دقائق للقراءة',
       educationalLevel: 'مبتدئ',
@@ -1630,7 +1622,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: '5 blocos de construção para cada prompt de IA',
       intro: '**Um prompt de IA completo usa cinco blocos de construção: papel e contexto, tarefa/instrução, entrada e exemplos, restrições e formato de saída. Tarefas simples precisam de menos, mas se faltar um do qual a tarefa depende, os resultados podem sair inconsistentes, mal formatados ou inventados.**',
       metaDescription: 'Um prompt de IA completo tem 5 partes: papel, tarefa, entrada, restrições e formato. Tarefas simples precisam de menos. Modelo pronto para copiar.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-pt.webp',
       publishDate: '2026-03-01',
       readTime: '8 min de leitura',
       educationalLevel: 'Beginner',
@@ -1959,7 +1950,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: '5 éléments essentiels de tout prompt IA',
       intro: '**Un prompt IA complet utilise cinq éléments : Rôle & Contexte, Tâche / Instruction, Entrée & Exemples, Contraintes et Format de sortie. Les tâches simples en demandent moins, mais s\'il en manque un dont la tâche dépend, les résultats peuvent être incohérents, mal formatés ou inventés.**',
       metaDescription: 'Un prompt IA complet compte 5 parties : Rôle, Tâche, Input, Contraintes, Format de sortie. Les tâches simples en demandent moins. Modèle prêt à copier.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-fr.webp',
       ogTitle: 'Les 5 blocs de prompt pour des réponses IA plus fiables',
       ogDescription: 'Rôle, Tâche, Input, Contraintes, Format de sortie. Un gabarit à adapter à votre modèle, prêt à copier-coller.',
       twitterTitle: '5 éléments essentiels de tout prompt IA',
@@ -2105,8 +2095,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Un prompt complet utilise cinq éléments : Rôle & Contexte, Tâche / Instruction, Entrée & Exemples, Contraintes et Format de sortie.** Les tâches simples n\'en demandent souvent que quelques-uns ; plus une tâche dépend du domaine, des données ou du format, plus il en faut.',
             'Chaque élément résout un type d\'erreur différent. Rôle & Contexte dit au modèle qui il est et dans quelle situation il se trouve. Tâche / Instruction lui dit exactement ce qu\'il faut faire. Entrée & Exemples lui donnent la matière première et le motif d\'apprentissage. Contraintes fixent les règles. Format de sortie définit la forme de la réponse. Ensemble, ils laissent bien moins de place au hasard.',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-fr.webp',
-          imageCaption: 'Les 5 Blocs d\'un Prompt -- Ce que fait chaque bloc',
         },
 
         badVsGood: {
@@ -2388,7 +2376,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'AIプロンプトに必要な5つの基本要素と実装テンプレート',
       intro: '**完全なAIプロンプトは5つの構成要素で成り立ちます：役割とコンテキスト、タスク/指示、入力と例、制約、出力形式。簡単なタスクはより少ない要素で足りますが、タスクに必要な要素を欠くと、出力が不安定になったり、形式が崩れたり、事実でない内容が含まれたりすることがあります。**',
       metaDescription: '完全なAIプロンプトは5つの要素で成り立ちます：役割、タスク、入力、制約、出力形式。簡単なタスクはより少ない要素で足ります。コピーして使えるテンプレート付き。',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-ja.webp',
       ogTitle: 'AIの出力を安定させやすくする5つの要素',
       ogDescription: '役割、タスク、入力、制約、出力形式。使うモデルに合わせて調整できるテンプレート。すぐにコピペで使える。',
       twitterTitle: 'AIプロンプトに必要な5つの構成要素',
@@ -2582,8 +2569,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**完全なプロンプトを構成する5つの要素は、役割とコンテキスト、タスク/指示、入力と例、制約、出力形式です。** 簡単なタスクはその一部だけで足りることが多く、専門領域・データ・形式への依存が大きいほど、5つの多くが必要になります。',
             '各要素は異なる障害モードを解決します。役割とコンテキストはモデルに自分が何であるか、どんな状況にあるかを伝えます。タスク/指示は正確に何をすべきかを伝えます。入力と例は素材と学習シグナルを提供します。制約はルールを設定します。出力形式は答えの形を指定します。合わせることで、モデルが推測すべきことが大幅に減ります。',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-ja.webp',
-          imageCaption: 'プロンプトの5つの構成要素 -- 各要素の役割',
         },
 
         badVsGood: {
@@ -2827,8 +2812,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: '每个提示词必需的5个构建模块',
       seoTitle: '每个AI提示词需要的5个构建模块（附模板）',
       intro: '完整的提示词由5个构建模块组成：角色与上下文、任务、输入与示例、约束条件和输出格式。简单任务只需其中一部分。',
-      metaDescription: '高效的AI提示词需要5个部分：角色、任务、输入、约束条件和输出格式。了解每个部分如何提升输出结果质量，并获取适用于不同AI模型的可复制模板。',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-zh.webp',
+      metaDescription: '完整的AI提示词包含5个部分：角色、任务、输入、约束条件和输出格式。简单任务只需其中一部分。了解每个部分如何提升输出结果质量，并获取适用于不同AI模型的可复制模板。',
       ogTitle: '让AI输出更稳定的5个提示词构建块',
       ogDescription: '角色、任务、输入、约束、输出格式。一套可按模型调整的模板。直接复制使用。',
       twitterTitle: '每个AI提示词必备的5个构建块',
@@ -3092,7 +3076,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'AI 프롬프트의 5가지 핵심 구성 요소 (템플릿 포함)',
       intro: '**완전한 AI 프롬프트는 다섯 가지 구성 요소를 사용합니다: 역할 및 맥락, 작업/지시, 입력 및 예시, 제약 조건, 출력 형식. 간단한 작업은 더 적은 요소로도 충분하지만, 작업에 필요한 요소가 빠지면 결과가 일관성을 잃거나 형식에서 벗어나거나 지어낸 내용이 나올 수 있습니다.**',
       metaDescription: '역할, 작업, 입력, 제약 조건, 출력 형식 — 모든 LLM에서 쓰는 완전한 프롬프트의 5가지 구성 요소. 간단한 작업은 더 적어도 됩니다. 복사·붙여넣기용 템플릿 포함.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-ko.webp',
       ogTitle: 'AI 결과를 더 안정적으로 만드는 5가지 프롬프트 블록',
       ogDescription: '역할, 작업, 입력, 제약 조건, 출력 형식. 사용하는 모델에 맞게 조정할 수 있는 템플릿. 바로 사용할 수 있습니다.',
       twitterTitle: 'AI 프롬프트에 필요한 5가지 구성 요소',
@@ -3229,8 +3212,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**완전한 프롬프트의 5가지 구성 요소는 역할 및 맥락, 작업/지시, 입력 및 예시, 제약 조건, 출력 형식입니다.** 간단한 작업은 일부만으로 충분한 경우가 많고, 작업이 분야·데이터·형식에 크게 의존할수록 더 많은 요소가 필요합니다.',
             '각 블록은 서로 다른 실패 원인을 해결합니다. 역할 및 맥락은 모델에게 자신이 누구이고 어떤 상황에 있는지를 알립니다. 작업/지시는 정확히 무엇을 해야 하는지를 알립니다. 입력 및 예시는 원자재와 학습 신호를 제공합니다. 제약 조건은 규칙을 설정합니다. 출력 형식은 답변의 형태를 지정합니다. 이 다섯 가지를 함께 사용하면 모델이 추측해야 할 것이 크게 줄어듭니다.',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-ko.webp',
-          imageCaption: '프롬프트의 5가지 구성 요소 -- 각 요소가 하는 일',
         },
 
         badVsGood: {

@@ -369,9 +369,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Passt:** Käufer, die den Ryzen AI Max+ 395 und 128 GB in einem kleinen Windows- oder Ubuntu-Gerät wollen und erst kaufen, wenn der aktuelle Preis stimmt.',
           '**Passt:** Nutzer, die die von GMKtec genannten Konditionen (1+2 Jahre Garantie) gegen einen möglicherweise niedrigeren Preis in Kauf nehmen.',
-          '**Nichts:** Teams, die 192 GB oder einen Geschäftskunden-Vertriebskanal brauchen; vergleichen Sie den Framework Desktop und den HP Z2 Mini G1a.',
-          '**Nichts:** wer ein Cluster aus mehreren Geräten plant; dieses Gerät nennt 2.5G-Ethernet und USB4, keinen 10GbE- oder 200-Gbit/s-Anschluss.',
-          '**Nichts:** Käufer, die vor der Zahlung einen unabhängig gemessenen Wert in Token pro Sekunde für genau dieses Gerät brauchen, denn wir haben keinen gefunden.',
+          '**Nicht für:** Teams, die 192 GB oder einen Geschäftskunden-Vertriebskanal brauchen; vergleichen Sie den Framework Desktop und den HP Z2 Mini G1a.',
+          '**Nicht für:** wer ein Cluster aus mehreren Geräten plant; dieses Gerät nennt 2.5G-Ethernet und USB4, keinen 10GbE- oder 200-Gbit/s-Anschluss.',
+          '**Nicht für:** Käufer, die vor der Zahlung einen unabhängig gemessenen Wert in Token pro Sekunde für genau dieses Gerät brauchen, denn wir haben keinen gefunden.',
         ],
       },
       alternatives: {
