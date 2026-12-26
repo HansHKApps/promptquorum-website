@@ -119,10 +119,6 @@
         {
           "url": "/images/how-to-install-ollama-linux-systemd-flow-hero-en.webp",
           "title": "Four-step flow for running Ollama as a systemd service on Linux: install with `curl -fsSL https://ollama.com/install.sh | sh`, check status with `systemctl status ollama`, control it with `start`/`stop`/`restart`, and tail logs with `journalctl -u ollama -f`."
-        },
-        {
-          "url": "/images/how-to-install-ollama-troubleshooting-table-hero-en.webp",
-          "title": "Reference table of 5 common Ollama installation errors -- service not running, stalled 2-47 GB downloads, out-of-memory errors, undetected GPUs, and prompts truncated at 4096 tokens -- each mapped to its fix command."
         }
       ]
     },
@@ -299,12 +295,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-llm-security-privacy-checklist-checklist-overview-hero-en.webp",
-          "title": "Verify every item before working with sensitive or regulated data."
-        }
-      ]
+      "images": []
     },
     "local-llm-limitations": {
       "dateModified": "2026-12-13",
@@ -627,16 +618,8 @@
       ],
       "images": [
         {
-          "url": "/images/top-open-source-models-ollama-use-case-picks-hero-en.webp",
-          "title": "Ollama model selection by use case: pick qwen3.8:27b (best overall, 61.7 SWE-bench Pro) for chat and coding, kimi-k2.6 for frontier coding, gpt-oss:20b on 16 GB, deepseek-r1:7b for math."
-        },
-        {
           "url": "/images/ollama-vision-models-comparison-en.svg",
-          "title": "5 Ollama vision models for image input. Gemma 4 E4B (6 GB) now includes tool calling. Llama 3.2 Vision 11B (8 GB) for dedicated vision. All run locally."
-        },
-        {
-          "url": "/images/top-open-source-models-ollama-top-models-hero-en.webp",
-          "title": "Top Ollama models 2026: Qwen3.8-27B (best overall, 24 GB Q4), Kimi K2.6, Laguna XS 2.1 (agentic coding), gpt-oss:20b. Llama 4 Scout for 10M-token context (~55 GB)."
+          "title": "5 Ollama vision models for image input. Gemma 4 E4B (10–12 GB) now includes tool calling. Llama 3.2 Vision 11B (8 GB) for dedicated vision. All run locally."
         }
       ]
     },
@@ -2097,7 +2080,7 @@
       "images": []
     },
     "best-ai-coding-assistant-local-llm": {
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-05-17",
       "hasSections": true,
