@@ -368,7 +368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1. What is the largest model you want to run?** 7B-13B: budget build. 14B-33B: mid build. 70B: enthusiast build.',
           '**2. What is your hard budget ceiling?** Budget build for the lowest cost, mid build for the middle, enthusiast build for the highest — the RTX 5090 alone lists at around $6,999 new ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), US market, fetched 2026-12-21).',
-          '**3. New or used GPU?** Compare both — per the [InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (US market, fetched 2026-11-27), used RTX 5090 sold listings sit above new retail, and used RTX 4090 sold listings overlap the new listing range, so a used card makes sense only when it is clearly cheaper.',
+          '**3. New or used GPU?** Compare both. The October 2026 used RTX 5090 and RTX 4090 sold listings ([InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), US market) are below the best US new prices that [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) listed on 21 December 2026, so a used card can save money if it is verified working.',
           '**4. Does your power and space plan hold?** Confirm the PSU matches the tier (650 W / 850 W / 1000 W) and the case fits the GPU and cooler before ordering parts.',
         ],
         snippetBlocks: [
@@ -869,7 +869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1. Was ist das größte Modell, das Sie ausführen möchten?** 7B-13B: Budget-Build. 14B-33B: Mittelklasse-Build. 70B: Enthusiasten-Build.',
           '**2. Was ist Ihre harte Budget-Obergrenze?** Budget-Build für die niedrigsten Kosten, Mittelklasse-Build für die Mitte, Enthusiasten-Build für die höchsten — allein die RTX 5090 wird im Neuhandel bei rund $6.999 gelistet ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), US-Markt, abgerufen am 2026-12-21).',
-          '**3. Neue oder gebrauchte GPU?** Vergleichen Sie beides — laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (US-Markt, abgerufen am 2026-11-27) liegen verkaufte gebrauchte RTX 5090 über dem Neuhandel und verkaufte gebrauchte RTX 4090 überschneiden sich mit der Spanne der Neuangebote; eine Gebrauchtkarte lohnt also nur, wenn sie deutlich günstiger ist.',
+          '**3. Neue oder gebrauchte GPU?** Vergleichen Sie beides. Die im Oktober 2026 gebraucht verkauften RTX 5090 und RTX 4090 ([InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), US-Markt) lagen unter den besten US-Neupreisen, die [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) am 21. Dezember 2026 auflistete. Eine geprüft funktionierende Gebrauchtkarte kann also Geld sparen.',
           '**4. Halten Ihr Strom- und Platzplan stand?** Prüfen Sie, dass das Netzteil zur Stufe passt (650 W / 850 W / 1000 W) und das Gehäuse GPU und Kühler aufnimmt, bevor Sie Teile bestellen.',
         ],
         snippetBlocks: [
@@ -1369,7 +1369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1. Quel est le plus grand modèle que vous voulez exécuter ?** 7B-13B : configuration budget. 14B-33B : configuration intermédiaire. 70B : configuration enthousiaste.',
           '**2. Quel est votre plafond de budget ferme ?** Configuration budget pour le coût le plus bas, intermédiaire pour le milieu, enthousiaste pour le plus élevé — la RTX 5090 seule est affichée neuve autour de $6,999 (Tom’s Hardware, marché américain, consulté le 2026-12-21).',
-          '**3. GPU neuf ou d\'occasion ?** Comparez les deux — d\'après le [suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (marché américain, consulté le 2026-11-27), les RTX 5090 vendues d\'occasion dépassent le prix neuf et les ventes d\'occasion de RTX 4090 chevauchent la fourchette des annonces neuves ; l\'occasion n\'a donc de sens que si elle est nettement moins chère.',
+          '**3. GPU neuve ou d’occasion ?** Comparez les deux. Les RTX 5090 et RTX 4090 vendues d’occasion en octobre 2026 ([suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), marché US) sont sous les meilleurs prix neufs US relevés par [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) le 21 décembre 2026 ; une carte d’occasion vérifiée peut donc faire économiser.',
           '**4. Votre plan d\'alimentation et d\'espace tient-il ?** Vérifiez que l\'alimentation correspond au niveau (650 W / 850 W / 1000 W) et que le boîtier accueille le GPU et le refroidisseur avant de commander les pièces.',
         ],
         snippetBlocks: [
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1. 実行したい最大のモデルは何ですか？** 7B〜13B：エントリー構成。14B〜33B：ミドル構成。70B：ハイエンド構成。',
           '**2. 譲れない予算の上限は？** 最も安いのはエントリー構成、中間はミドル構成、最も高いのはハイエンド構成です——RTX 5090だけで新品販売価格は約$6,999です（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、米国市場、2026-12-21に確認）。',
-          '**3. GPUは新品か中古か？** 両方を比較してください。[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（米国市場、2026-11-27に確認）では、中古RTX 5090の成約価格は新品販売価格を上回り、中古RTX 4090の成約価格は新品の出品価格帯と重なります。中古は明らかに安い場合にのみ意味があります。',
+          '**3. GPUは新品か中古か？** 両方を比較してください。2026年10月のRTX 5090とRTX 4090の中古成約価格（[InsiderLLMのトラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、米国市場）は、[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)が2026年12月21日に掲載した米国の新品最安値を下回るため、動作確認できた中古カードなら費用を抑えられます。',
           '**4. 電力とスペースの計画は成り立ちますか？** パーツを注文する前に、電源がティアに合っているか（650 W／850 W／1000 W）、ケースがGPUとクーラーを収められるかを確認してください。',
         ],
         snippetBlocks: [
@@ -2369,7 +2369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1. 你想运行的最大模型是多大？** 7B-13B:入门配置。14B-33B:中端配置。70B:发烧配置。',
           '**2. 你的硬性预算上限是多少？** 入门配置成本最低，中端配置居中，发烧配置最高——仅 RTX 5090 的新品零售价就约 $6,999（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)，美国市场，2026-12-21 查阅）。',
-          '**3. 买全新还是二手 GPU？** 两者都要对比——据 [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（美国市场，2026-11-27 查阅）,二手 RTX 5090 成交价高于全新零售价,二手 RTX 4090 成交价与全新挂牌区间重叠;只有明显更便宜时,二手卡才有意义。',
+          '**3. GPU买全新还是二手？** 两者都要比较。2026年10月RTX 5090和RTX 4090的二手成交价（[InsiderLLM追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，美国市场）低于[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)在2026年12月21日列出的美国全新最低价，因此经过验证可正常工作的二手卡可以省钱。',
           '**4. 你的电力和空间计划站得住脚吗？** 在订购部件之前,确认电源与档位匹配（650 W／850 W／1000 W）、机箱能容纳 GPU 和散热器。',
         ],
         snippetBlocks: [
@@ -2869,7 +2869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1. ¿Cuál es el modelo más grande que quieres ejecutar?** 7B-13B: configuración económica. 14B-33B: configuración media. 70B: configuración entusiasta.',
           '**2. ¿Cuál es tu techo de presupuesto estricto?** Configuración económica para el costo más bajo, media para el intermedio, entusiasta para el más alto — solo la RTX 5090 se lista nueva en unos $6.999 ([rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), mercado de EE. UU., consultado el 2026-12-21).',
-          '**3. ¿GPU nueva o usada?** Compara ambas: según el [rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mercado de EE. UU., consultado el 2026-11-27), las RTX 5090 vendidas de segunda mano superan el precio nuevo y las ventas usadas de RTX 4090 se solapan con el rango de listados nuevos, así que una usada solo tiene sentido si es claramente más barata.',
+          '**3. ¿GPU nueva o usada?** Compara ambas. Las RTX 5090 y RTX 4090 vendidas usadas en octubre de 2026 ([rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), mercado de EE. UU.) están por debajo de los mejores precios nuevos que [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) listó el 21 de diciembre de 2026, así que una tarjeta usada y verificada puede ahorrar dinero.',
           '**4. ¿Tu plan de energía y espacio se sostiene?** Confirma que la fuente de alimentación coincide con el nivel (650 W / 850 W / 1000 W) y que el gabinete cabe la GPU y el enfriador antes de pedir las piezas.',
         ],
         snippetBlocks: [
@@ -3369,7 +3369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1. Qual é o maior modelo que você quer executar?** 7B–13B: configuração econômica. 14B–33B: configuração intermediária. 70B: configuração entusiasta.',
           '**2. Qual é o seu teto de orçamento estrito?** Configuração econômica para o menor custo, intermediária para o meio, entusiasta para o mais alto — só a RTX 5090 é anunciada nova por cerca de $6.999 ([rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), mercado dos EUA, consultado em 2026-12-21).',
-          '**3. GPU nova ou usada?** Compare as duas — segundo o [rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mercado dos EUA, consultado em 2026-11-27), as RTX 5090 vendidas como usadas ficam acima do preço das novas, e as vendas de RTX 4090 usadas se sobrepõem à faixa de anúncios de novas; uma usada só faz sentido se for claramente mais barata.',
+          '**3. GPU nova ou usada?** Compare as duas. As RTX 5090 e RTX 4090 vendidas usadas em outubro de 2026 ([rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), mercado dos EUA) estão abaixo dos melhores preços novos que a [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) listou em 21 de dezembro de 2026, então uma placa usada e verificada pode economizar dinheiro.',
           '**4. Seu plano de energia e espaço se sustenta?** Confirme que a fonte de alimentação coincide com o nível (650 W / 850 W / 1000 W) e que o gabinete cabe a GPU e o cooler antes de pedir as peças.',
         ],
         snippetBlocks: [
@@ -3869,7 +3869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1. ما أكبر نموذج تريد تشغيله؟** 7B–13B: الاقتصادي. 14B–33B: المتوسط. 70B: المتحمس.',
           '**2. ما سقف ميزانيتك الصارم؟** الإعداد الاقتصادي لأقل تكلفة، والمتوسط للمستوى الوسط، والمتحمس للأعلى — تُعرض RTX 5090 وحدها جديدة بنحو $6,999 ([متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، السوق الأمريكية، تاريخ الاطلاع 2026-12-21).',
-          '**3. GPU جديدة أم مستعملة؟** قارن بينهما — وفق [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (السوق الأمريكية، تاريخ الاطلاع 2026-11-27) تتجاوز مبيعات RTX 5090 المستعملة سعر الجديدة، وتتداخل مبيعات RTX 4090 المستعملة مع نطاق إعلانات الجديدة، فلا معنى للمستعملة إلا إذا كانت أرخص بوضوح.',
+          '**3. بطاقة GPU جديدة أم مستعملة؟** قارن بينهما. أسعار بيع RTX 5090 وRTX 4090 المستعملتين في أكتوبر 2026 ([متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، السوق الأمريكية) أدنى من أفضل أسعار الجديد الأمريكية التي أدرجها [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) في 21 ديسمبر 2026، لذا قد توفر بطاقة مستعملة تم التحقق من عملها المال.',
           '**4. هل تتحمل خطتك في الطاقة والمساحة؟** تأكد من أن المزوّد يتطابق مع المستوى (650 / 850 / 1000 واط) وأن الهيكل يستوعب الـGPU والمبرّد قبل طلب القطع.',
         ],
         snippetBlocks: [
@@ -4369,7 +4369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1. 실행하려는 가장 큰 모델은 무엇입니까?** 7B–13B: 보급형 구성. 14B–33B: 중급형 구성. 70B: 고급형 구성.',
           '**2. 엄격한 예산 상한은 얼마입니까?** 보급형 구성이 비용이 가장 낮고, 중급형이 중간, 고급형이 가장 높습니다. RTX 5090 한 장만으로도 신품 소매가가 약 $6,999입니다([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 미국 시장, 2026-12-21 확인).',
-          '**3. 신품 GPU입니까, 중고 GPU입니까?** 둘 다 비교하십시오. [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(미국 시장, 2026-11-27 확인)에 따르면 중고 RTX 5090 체결가는 신품 소매가보다 높고, 중고 RTX 4090 체결가는 신품 매물 가격대와 겹칩니다. 중고는 분명히 더 저렴할 때만 의미가 있습니다.',
+          '**3. 신품과 중고 GPU 중 무엇을 살까요?** 둘 다 비교하십시오. 2026년 10월 RTX 5090과 RTX 4090의 중고 낙찰가([InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 미국 시장)는 [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)가 2026년 12월 21일에 게시한 미국 신품 최저가보다 낮으므로, 작동이 확인된 중고 카드는 비용을 줄일 수 있습니다.',
           '**4. 전원 공급 및 공간 계획이 성립합니까?** 부품을 주문하기 전에 파워 서플라이가 단계에 맞는지(650 W / 850 W / 1000 W) 확인하고, 케이스가 GPU와 쿨러를 수용하는지 확인하십시오.',
         ],
         snippetBlocks: [
