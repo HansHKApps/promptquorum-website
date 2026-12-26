@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**Lire et rédiger dans une messagerie Mac :** {app:inboxly}.',
       '**Modifier des fichiers Markdown avec des changements IA que vous validez :** {app:markra}.',
       '**Un téléphone ou un assistant de messagerie web :** les huit choix tournent sur un ordinateur ; consultez la colonne « Plateformes » du tableau pour {app:local-ai-mail} et {app:inbox-zero}.',
+      '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-writing-apps-for-mac) et [Windows](/power-local-llm/best-local-ai-writing-apps-for-windows).',
     ],
   },
   picks: [
@@ -173,6 +174,8 @@ export const copy: ListCopy = {
       '[Meilleurs LLM locaux pour écrire des e-mails et des documents professionnels](/local-llms/best-local-llms-business-writing) : quels modèles faire tourner pour l’écriture professionnelle.',
       '[Meilleures applications de chat avec IA locale](/power-local-llm/best-local-ai-chat-apps) : la liste pour le chat généraliste avec un modèle local.',
       '[Meilleures applications et extensions de notes avec IA locale](/power-local-llm/best-local-ai-notes-apps) : la liste pour les applications de notes et les extensions Obsidian.',
+      '[Meilleures applications d’écriture avec IA locale pour Mac](/power-local-llm/best-local-ai-writing-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications d’écriture avec IA locale pour Windows](/power-local-llm/best-local-ai-writing-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

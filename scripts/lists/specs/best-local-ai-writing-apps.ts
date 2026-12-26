@@ -58,6 +58,7 @@ export const en: ListCopy = {
       '**Read and draft in a Mac mail app:** {app:inboxly}.',
       '**Edit Markdown files with AI changes you approve:** {app:markra}.',
       '**A phone or a web mail assistant:** the eight picks run on a computer, so check the Platforms column in the table for {app:local-ai-mail} and {app:inbox-zero}.',
+      '**One device only:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-writing-apps-for-mac) and [Windows](/power-local-llm/best-local-ai-writing-apps-for-windows).',
     ],
   },
   picks: [
@@ -185,6 +186,8 @@ export const en: ListCopy = {
       '[Best Local LLMs for Writing Emails and Business Documents](/local-llms/best-local-llms-business-writing): which models to run for business writing.',
       '[Best Local AI Chat Apps](/power-local-llm/best-local-ai-chat-apps): the list for general chat with a local model.',
       '[Best Local AI Notes Apps and Plugins](/power-local-llm/best-local-ai-notes-apps): the list for notes apps and Obsidian plugins.',
+      '[Best Local AI Writing Apps for Mac](/power-local-llm/best-local-ai-writing-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local AI Writing Apps for Windows](/power-local-llm/best-local-ai-writing-apps-for-windows): a separate list for Windows with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

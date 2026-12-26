@@ -120,6 +120,8 @@ export const copy: GuideCopy = {
     items: [
       '[本地终端编程智能体推荐](/power-local-llm/best-local-terminal-coding-agents)：带八项推荐和理由的列表；本指南按类型比较，没有推荐。',
       '[Mac 本地终端编程智能体推荐](/power-local-llm/best-local-terminal-coding-agents-for-mac)：面向 Mac 的推荐列表；本指南按类型比较，没有推荐。',
+      '[Windows 本地终端编程智能体推荐](/power-local-llm/best-local-terminal-coding-agents-for-windows)：面向 Windows 的推荐列表；本指南按类型比较，没有推荐。',
+      '[最佳开源终端编程智能体](/power-local-llm/best-local-terminal-coding-agents-open-source)：面向开源工具的推荐列表；本指南按类型比较，没有推荐。',
       '[本地AI智能体对比](/power-local-llm/local-ai-agents-compared)：针对所有自主智能体的同类对比，终端编程智能体是其中七种类型之一。',
       '[本地AI多智能体编排对比](/power-local-llm/local-ai-multi-agent-orchestration-compared)：针对智能体团队及运行它们的控制平面的同类对比。',
       '[本地MCP服务器对比](/power-local-llm/local-mcp-servers-compared)：针对智能体可调用的 MCP 服务器和技能的同类对比。',

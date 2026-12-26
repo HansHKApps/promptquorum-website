@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**In einer Mail-App für den Mac lesen und Antworten entwerfen:** {app:inboxly}.',
       '**Markdown-Dateien mit KI-Änderungen bearbeiten, die Sie freigeben:** {app:markra}.',
       '**Ein Smartphone oder ein Web-Mail-Assistent:** Die acht Empfehlungen laufen auf einem Computer; prüfen Sie in der Tabelle die Spalte „Plattformen“ für {app:local-ai-mail} und {app:inbox-zero}.',
+      '**Nur ein bestimmtes Gerät:** Für den [Mac](/power-local-llm/best-local-ai-writing-apps-for-mac) und für [Windows](/power-local-llm/best-local-ai-writing-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -173,6 +174,8 @@ export const copy: ListCopy = {
       '[Beste lokale LLMs für E-Mails und Geschäftsdokumente](/local-llms/best-local-llms-business-writing): welche Modelle Sie für Geschäftstexte laufen lassen können.',
       '[Beste lokale KI-Chat-Apps](/power-local-llm/best-local-ai-chat-apps): die Liste für allgemeinen Chat mit einem lokalen Modell.',
       '[Beste lokale KI-Notiz-Apps und -Plugins](/power-local-llm/best-local-ai-notes-apps): die Liste für Notiz-Apps und Obsidian-Plugins.',
+      '[Beste lokale KI-Schreib-Apps für den Mac](/power-local-llm/best-local-ai-writing-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale KI-Schreib-Apps für Windows](/power-local-llm/best-local-ai-writing-apps-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

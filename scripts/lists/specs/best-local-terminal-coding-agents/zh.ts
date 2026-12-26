@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**带项目级模式的终端应用：**{app:crush}。**自己扩展的极简智能体：**{app:pi-coding-agent}。',
       '**为 Claude Code 或 Codex 提供本地模型：**{app:openjet}。**内置 llama.cpp 引擎、无需账号：**{app:mercury-cli}。',
       '**一个智能体搞定代码、Shell 命令和浏览器：**{app:gptme}。',
+      '**更细分的清单：**[Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac)、[Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows)和[开源工具](/power-local-llm/best-local-terminal-coding-agents-open-source)各有一份单独的清单，附有各自的推荐。',
     ],
   },
   picks: [
@@ -166,10 +167,14 @@ export const copy: ListCopy = {
     items: [
       '[本地 AI 应用目录](/directory)：浏览全部本地 AI 应用，并按类别筛选。',
       '[本地编程助手、智能体与工作流工具对比](/power-local-llm/local-llm-code-development-compared)：并排对比编程助手、智能体框架和工作流工具的指南。',
+      '[本地AI终端编程智能体对比](/power-local-llm/local-ai-terminal-coding-agents-compared)：按平台和许可证比较各类终端编程智能体的指南；推荐在本清单中。',
       '[最佳本地 AI 代码助手](/power-local-llm/best-local-ai-code-assistants)：面向 VS Code、JetBrains、Neovim 等编辑器插件的清单。',
       '[最佳本地 AI 智能体](/power-local-llm/best-local-ai-agents)：面向编程之外的通用智能体的清单。',
       '[Continue.dev、Cline 与 Aider 对比](/power-local-llm/continue-dev-vs-cline-vs-aider-local)：两款编辑器智能体与一款终端工具的三方对比。',
       '[claude-code-local 点评](/power-local-llm/claude-code-local-review)：让 Claude Code 在开放模型上运行的本地服务器。',
+      '[最佳 Mac 本地终端编程智能体](/power-local-llm/best-local-terminal-coding-agents-for-mac)：面向 Mac 的单独清单，附有自己的推荐。',
+      '[Windows 本地终端编程智能体推荐](/power-local-llm/best-local-terminal-coding-agents-for-windows)：面向 Windows 的单独清单，附有自己的推荐。',
+      '[最佳开源终端编程智能体](/power-local-llm/best-local-terminal-coding-agents-open-source)：面向开源工具的单独清单，附有自己的推荐。',
     ],
   },
   breadcrumbHome: '首页',

@@ -120,6 +120,8 @@ export const copy: GuideCopy = {
     items: [
       '[로컬 터미널 코딩 에이전트 추천](/power-local-llm/best-local-terminal-coding-agents): 이유가 붙은 여덟 가지 추천이 있는 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.',
       '[Mac용 로컬 터미널 코딩 에이전트 추천](/power-local-llm/best-local-terminal-coding-agents-for-mac): Mac용 추천이 담긴 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.',
+      '[Windows용 로컬 터미널 코딩 에이전트 추천](/power-local-llm/best-local-terminal-coding-agents-for-windows): Windows용 추천이 담긴 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.',
+      '[오픈소스 터미널 코딩 에이전트 추천](/power-local-llm/best-local-terminal-coding-agents-open-source): 오픈소스 도구용 추천이 담긴 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.',
       '[로컬 AI 에이전트 비교](/power-local-llm/local-ai-agents-compared): 모든 자율 에이전트를 대상으로 한 같은 형식의 비교이며, 터미널 코딩 에이전트는 일곱 가지 종류 중 하나입니다.',
       '[로컬 AI 멀티 에이전트 오케스트레이션 비교](/power-local-llm/local-ai-multi-agent-orchestration-compared): 에이전트 팀과 이를 운영하는 컨트롤 플레인을 대상으로 한 같은 형식의 비교입니다.',
       '[로컬 MCP 서버 비교](/power-local-llm/local-mcp-servers-compared): 에이전트가 호출할 수 있는 MCP 서버와 스킬을 대상으로 한 같은 형식의 비교입니다.',

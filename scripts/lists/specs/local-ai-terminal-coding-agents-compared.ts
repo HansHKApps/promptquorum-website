@@ -134,6 +134,8 @@ export const en: GuideCopy = {
     items: [
       '[Best Local Terminal Coding Agents](/power-local-llm/best-local-terminal-coding-agents): the list with eight picks and reasons; this guide compares kinds and has no picks.',
       '[Best Local Terminal Coding Agents for Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac): the list of picks for the Mac; this guide compares kinds and has no picks.',
+      '[Best Local Terminal Coding Agents for Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows): the list of picks for Windows; this guide compares kinds and has no picks.',
+      '[Best Open-Source Terminal Coding Agents](/power-local-llm/best-local-terminal-coding-agents-open-source): the list of picks for open-source tools; this guide compares kinds and has no picks.',
       '[Local AI Agents Compared](/power-local-llm/local-ai-agents-compared): the same kind of comparison for all autonomous agents, where terminal coding agents are one of seven kinds.',
       '[Local AI Multi-Agent Orchestration Compared](/power-local-llm/local-ai-multi-agent-orchestration-compared): the same kind of comparison for teams of agents and the control planes that run them.',
       '[Local MCP Servers Compared](/power-local-llm/local-mcp-servers-compared): the same kind of comparison for the MCP servers and skills that agents can call.',

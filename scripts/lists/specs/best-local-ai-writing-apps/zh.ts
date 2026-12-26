@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**在 Mac 邮件应用里阅读并起草回复：**{app:inboxly}。',
       '**编辑 Markdown 文件，AI 的修改由你确认后才生效：**{app:markra}。',
       '**手机或网页邮件助手：**这 8 款推荐都在电脑上运行；{app:local-ai-mail} 和 {app:inbox-zero} 请查看表格中的“平台”一列。',
+      '**只看某一种设备：**[Mac](/power-local-llm/best-local-ai-writing-apps-for-mac) 和 [Windows](/power-local-llm/best-local-ai-writing-apps-for-windows) 各有一份单独的清单，附有各自的推荐。',
     ],
   },
   picks: [
@@ -173,6 +174,8 @@ export const copy: ListCopy = {
       '[适合写邮件和商务文档的本地 LLM 推荐](/local-llms/best-local-llms-business-writing)：商务写作可以运行哪些模型。',
       '[本地 AI 聊天应用推荐](/power-local-llm/best-local-ai-chat-apps)：与本地模型进行通用聊天的清单。',
       '[本地 AI 笔记应用与插件推荐](/power-local-llm/best-local-ai-notes-apps)：笔记应用和 Obsidian 插件的清单。',
+      '[Mac 本地 AI 写作应用推荐](/power-local-llm/best-local-ai-writing-apps-for-mac)：面向 Mac 的单独清单，附有自己的推荐。',
+      '[Windows 本地 AI 写作应用推荐](/power-local-llm/best-local-ai-writing-apps-for-windows)：面向 Windows 的单独清单，附有自己的推荐。',
     ],
   },
   breadcrumbHome: '首页',

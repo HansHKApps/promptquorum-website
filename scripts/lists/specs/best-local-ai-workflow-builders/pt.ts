@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Um app de desktop para Mac, Windows ou Linux:** {app:nodetool}.',
       '**Um stack local pronto para usar, com n8n, Ollama e um banco vetorial no Docker:** {app:self-hosted-ai-starter-kit}.',
       '**Um agente que decide as próprias etapas:** veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). **Servidores que dão ferramentas a um modelo:** veja a [lista de servidores MCP](/power-local-llm/best-local-mcp-servers).',
+      '**Uma lista mais específica:** existe uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac), [Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) e as [ferramentas de código aberto](/power-local-llm/best-local-ai-workflow-builders-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[Melhores agentes de IA local](/power-local-llm/best-local-ai-agents): a lista de agentes que fazem tarefas de várias etapas e decidem as próprias etapas.',
       '[Melhores servidores MCP locais](/power-local-llm/best-local-mcp-servers): a lista de servidores que dão a um modelo local acesso a arquivos, e-mail, código e um navegador.',
       '[Substituir o Zapier por agentes de IA local](/power-local-llm/replace-zapier-with-local-ai-agents): um tutorial que reconstrói cinco workflows comuns do Zapier com n8n e um modelo local.',
+      '[Melhores ferramentas de workflow com IA local para Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac): uma lista separada para Mac, com opções próprias.',
+      '[Melhores ferramentas de workflow com IA local para Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows): uma lista separada para Windows, com opções próprias.',
+      '[Melhores ferramentas de workflow com IA local de código aberto](/power-local-llm/best-local-ai-workflow-builders-open-source): uma lista separada para ferramentas de código aberto, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

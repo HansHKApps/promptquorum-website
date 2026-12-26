@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**تطبيق طرفية بأوضاع على مستوى المشروع:** {app:crush}. **وكيل بسيط توسّعه بنفسك:** {app:pi-coding-agent}.',
       '**نموذج محلي لـ Claude Code أو Codex:** {app:openjet}. **محرك llama.cpp مدمج دون حساب:** {app:mercury-cli}.',
       '**وكيل واحد للشيفرة وأوامر الصدفة والمتصفح:** {app:gptme}.',
+      '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac) و[Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) و[الأدوات مفتوحة المصدر](/power-local-llm/best-local-terminal-coding-agents-open-source).',
     ],
   },
   picks: [
@@ -166,10 +167,14 @@ export const copy: ListCopy = {
     items: [
       '[دليل تطبيقات الذكاء الاصطناعي المحلي](/directory): تصفح جميع تطبيقات الذكاء الاصطناعي المحلي وصفِّها حسب الفئة.',
       '[مقارنة مساعدات البرمجة المحلية والوكلاء وأدوات سير العمل](/power-local-llm/local-llm-code-development-compared): الدليل الذي يقارن جنباً إلى جنب مساعدات البرمجة وأطر الوكلاء وأدوات سير العمل.',
+      '[مقارنة وكلاء البرمجة في الطرفية بالذكاء الاصطناعي المحلي](/power-local-llm/local-ai-terminal-coding-agents-compared): الدليل الذي يقارن أنواع وكلاء البرمجة في الطرفية بحسب المنصات والتراخيص؛ أما الخيارات فتجدها في هذه القائمة.',
       '[أفضل مساعدات الشيفرة المحلية بالذكاء الاصطناعي](/power-local-llm/best-local-ai-code-assistants): قائمة إضافات المحررات في VS Code وJetBrains وNeovim وغيرها.',
       '[أفضل وكلاء الذكاء الاصطناعي المحليين](/power-local-llm/best-local-ai-agents): قائمة الوكلاء العامين خارج نطاق البرمجة.',
       '[Continue.dev وCline وAider](/power-local-llm/continue-dev-vs-cline-vs-aider-local): مقارنة ثلاثية بين وكيلين للمحررات وأداة طرفية واحدة.',
       '[مراجعة claude-code-local](/power-local-llm/claude-code-local-review): خادم محلي يتيح تشغيل Claude Code على نماذج مفتوحة.',
+      '[أفضل وكلاء البرمجة المحليين في الطرفية لجهاز Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل وكلاء البرمجة المحليين في الطرفية لنظام Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل وكلاء البرمجة مفتوحة المصدر في الطرفية](/power-local-llm/best-local-terminal-coding-agents-open-source): قائمة منفصلة للأدوات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

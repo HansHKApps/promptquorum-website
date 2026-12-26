@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**프로젝트 단위 모드가 있는 터미널 앱:** {app:crush}. **직접 확장하는 최소 구성 에이전트:** {app:pi-coding-agent}.',
       '**Claude Code나 Codex에 제공할 로컬 모델:** {app:openjet}. **llama.cpp 엔진 내장, 계정 불필요:** {app:mercury-cli}.',
       '**코드, 셸 명령, 브라우저를 하나로:** {app:gptme}.',
+      '**더 좁힌 목록:** [Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac), [Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows), [오픈소스 도구](/power-local-llm/best-local-terminal-coding-agents-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -166,10 +167,14 @@ export const copy: ListCopy = {
     items: [
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 보십시오.',
       '[로컬 코딩 어시스턴트, 에이전트, 워크플로 도구 비교](/power-local-llm/local-llm-code-development-compared): 코딩 어시스턴트, 에이전트 프레임워크, 워크플로 도구를 나란히 비교한 가이드입니다.',
+      '[로컬 AI 터미널 코딩 에이전트 비교](/power-local-llm/local-ai-terminal-coding-agents-compared): 터미널 코딩 에이전트의 종류를 플랫폼과 라이선스별로 비교한 가이드입니다. 추천은 이 목록에 담겨 있습니다.',
       '[최고의 로컬 AI 코드 어시스턴트](/power-local-llm/best-local-ai-code-assistants): VS Code, JetBrains, Neovim 등의 에디터 플러그인 목록입니다.',
       '[최고의 로컬 AI 에이전트](/power-local-llm/best-local-ai-agents): 코딩 외 작업까지 다루는 범용 에이전트 목록입니다.',
       '[Continue.dev, Cline, Aider 비교](/power-local-llm/continue-dev-vs-cline-vs-aider-local): 에디터 에이전트 둘과 터미널 도구 하나를 견주는 3자 비교입니다.',
       '[claude-code-local 리뷰](/power-local-llm/claude-code-local-review): Claude Code를 오픈 모델로 실행하게 해 주는 로컬 서버입니다.',
+      '[맥용 로컬 터미널 코딩 에이전트 추천](/power-local-llm/best-local-terminal-coding-agents-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 터미널 코딩 에이전트 추천](/power-local-llm/best-local-terminal-coding-agents-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 터미널 코딩 에이전트 추천](/power-local-llm/best-local-terminal-coding-agents-open-source): 오픈소스 도구용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

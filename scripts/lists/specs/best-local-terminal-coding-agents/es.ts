@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Una app de terminal con modos por proyecto:** {app:crush}. **Un agente mínimo que ampliarás tú:** {app:pi-coding-agent}.',
       '**Un modelo local para Claude Code o Codex:** {app:openjet}. **Un motor llama.cpp integrado y sin cuenta:** {app:mercury-cli}.',
       '**Un agente para código, comandos de shell y navegador:** {app:gptme}.',
+      '**Una lista más acotada:** existe una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac), [Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) y las [herramientas de código abierto](/power-local-llm/best-local-terminal-coding-agents-open-source).',
     ],
   },
   picks: [
@@ -166,10 +167,14 @@ export const copy: ListCopy = {
     items: [
       '[Directorio de apps de IA local](/directory): explora todas las apps de IA local y filtra por categoría.',
       '[Asistentes de código, agentes y herramientas de flujo de trabajo locales comparados](/power-local-llm/local-llm-code-development-compared): la guía que compara asistentes de código, frameworks de agentes y herramientas de flujo de trabajo.',
+      '[Agentes de código en terminal con IA local comparados](/power-local-llm/local-ai-terminal-coding-agents-compared): la guía que compara los tipos de agentes de código en terminal por plataformas y licencias; esta lista incluye las opciones.',
       '[Mejores asistentes de código con IA local](/power-local-llm/best-local-ai-code-assistants): la lista de plugins de editor para VS Code, JetBrains, Neovim y más.',
       '[Mejores agentes de IA locales](/power-local-llm/best-local-ai-agents): la lista de agentes de uso general más allá de programar.',
       '[Continue.dev, Cline y Aider](/power-local-llm/continue-dev-vs-cline-vs-aider-local): una comparación a tres entre dos agentes de editor y una herramienta de terminal.',
       '[Reseña de claude-code-local](/power-local-llm/claude-code-local-review): un servidor local que permite ejecutar Claude Code con modelos abiertos.',
+      '[Mejores agentes de programación locales para la terminal en Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac): una lista aparte para Mac, con sus propias opciones.',
+      '[Mejores agentes de programación locales para la terminal en Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows): una lista aparte para Windows, con sus propias opciones.',
+      '[Mejores agentes de programación de código abierto para la terminal](/power-local-llm/best-local-terminal-coding-agents-open-source): una lista aparte para herramientas de código abierto, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

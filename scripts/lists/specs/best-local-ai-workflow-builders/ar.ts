@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**تطبيق سطح مكتب لأنظمة Mac أو Windows أو Linux:** {app:nodetool}.',
       '**بيئة محلية جاهزة مع n8n وOllama وقاعدة بيانات متجهية في Docker:** {app:self-hosted-ai-starter-kit}.',
       '**وكيل يقرر خطواته بنفسه:** راجع [قائمة وكلاء الذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-agents). **خوادم تمنح النموذج أدوات:** راجع [قائمة خوادم MCP](/power-local-llm/best-local-mcp-servers).',
+      '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac) و[Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) و[الأدوات مفتوحة المصدر](/power-local-llm/best-local-ai-workflow-builders-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[أفضل وكلاء الذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-agents): قائمة الوكلاء الذين ينفّذون مهام متعددة الخطوات ويقررون خطواتهم بأنفسهم.',
       '[أفضل خوادم MCP المحلية](/power-local-llm/best-local-mcp-servers): قائمة الخوادم التي تمنح نموذجًا محليًا وصولًا إلى الملفات والبريد والشيفرة والمتصفح.',
       '[استبدال Zapier بوكلاء ذكاء اصطناعي محلي](/power-local-llm/replace-zapier-with-local-ai-agents): شرح يعيد بناء خمسة من سير عمل Zapier الشائعة باستخدام n8n ونموذج محلي.',
+      '[أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لجهاز Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لنظام Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي مفتوحة المصدر](/power-local-llm/best-local-ai-workflow-builders-open-source): قائمة منفصلة للأدوات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

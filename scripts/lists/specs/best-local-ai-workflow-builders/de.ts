@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Eine Desktop-App für Mac, Windows oder Linux:** {app:nodetool}.',
       '**Ein startklarer lokaler Stack mit n8n, Ollama und einer Vektordatenbank in Docker:** {app:self-hosted-ai-starter-kit}.',
       '**Ein Agent, der seine Schritte selbst bestimmt:** siehe die [Liste der lokalen KI-Agenten](/power-local-llm/best-local-ai-agents). **Server, die einem Modell Werkzeuge geben:** siehe die [Liste der MCP-Server](/power-local-llm/best-local-mcp-servers).',
+      '**Eine engere Liste:** Für den [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac), für [Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) und für [Open-Source-Werkzeuge](/power-local-llm/best-local-ai-workflow-builders-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[Beste lokale KI-Agenten](/power-local-llm/best-local-ai-agents): die Liste für Agenten, die mehrstufige Aufgaben erledigen und ihre Schritte selbst bestimmen.',
       '[Beste lokale MCP-Server](/power-local-llm/best-local-mcp-servers): die Liste für Server, die einem lokalen Modell Zugriff auf Dateien, Mail, Code und einen Browser geben.',
       '[Zapier durch lokale KI-Agenten ersetzen](/power-local-llm/replace-zapier-with-local-ai-agents): eine Anleitung, die fünf gängige Zapier-Workflows mit n8n und einem lokalen Modell nachbaut.',
+      '[Beste lokale KI-Workflow-Builder für den Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale KI-Workflow-Builder für Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
+      '[Beste Open-Source-Workflow-Builder für lokale KI](/power-local-llm/best-local-ai-workflow-builders-open-source): eine eigene Liste für Open-Source-Werkzeuge mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

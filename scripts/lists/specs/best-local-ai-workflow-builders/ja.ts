@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Mac、Windows、Linux向けのデスクトップアプリ：**{app:nodetool}。',
       '**n8n、Ollama、ベクトルデータベースをDockerでまとめた構成済みのローカル環境：**{app:self-hosted-ai-starter-kit}。',
       '**手順を自分で決めるエージェント：**[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)を参照してください。**モデルにツールを渡すサーバー：**[MCPサーバーのリスト](/power-local-llm/best-local-mcp-servers)を参照してください。',
+      '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac)、[Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows)、[オープンソースのツール](/power-local-llm/best-local-ai-workflow-builders-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[ローカルAIエージェントおすすめ](/power-local-llm/best-local-ai-agents)：複数ステップのタスクをこなし、手順を自分で決めるエージェントのリスト。',
       '[ローカルMCPサーバーおすすめ](/power-local-llm/best-local-mcp-servers)：ローカルモデルにファイル、メール、コード、ブラウザへのアクセスを与えるサーバーのリスト。',
       '[ZapierをローカルAIエージェントで置き換える](/power-local-llm/replace-zapier-with-local-ai-agents)：よくあるZapierのワークフロー5つを、n8nとローカルモデルで作り直す手順。',
+      '[Mac向けローカルAIワークフロー作成ツールおすすめ](/power-local-llm/best-local-ai-workflow-builders-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルAIワークフロー作成ツールおすすめ](/power-local-llm/best-local-ai-workflow-builders-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
+      '[オープンソースのローカルAIワークフロー作成ツールおすすめ](/power-local-llm/best-local-ai-workflow-builders-open-source)：オープンソースのツール向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

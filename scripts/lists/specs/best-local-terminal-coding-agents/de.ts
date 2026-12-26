@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Eine Terminal-App mit Projektmodi:** {app:crush}. **Ein schlanker Agent zum Selbst-Erweitern:** {app:pi-coding-agent}.',
       '**Ein lokales Modell für Claude Code oder Codex:** {app:openjet}. **Eine eingebaute llama.cpp-Engine und kein Konto:** {app:mercury-cli}.',
       '**Ein Agent für Code, Shell-Befehle und Browser:** {app:gptme}.',
+      '**Eine engere Liste:** Für den [Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac), für [Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) und für [Open-Source-Werkzeuge](/power-local-llm/best-local-terminal-coding-agents-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -166,10 +167,14 @@ export const copy: ListCopy = {
     items: [
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale Coding-Assistenten, Agents und Workflow-Tools im Vergleich](/power-local-llm/local-llm-code-development-compared): der Leitfaden, der Coding-Assistenten, Agent-Frameworks und Workflow-Tools nebeneinanderstellt.',
+      '[Lokale Terminal-Coding-Agenten im Vergleich](/power-local-llm/local-ai-terminal-coding-agents-compared): der Leitfaden, der die Arten von Terminal-Coding-Agenten nach Plattform und Lizenz vergleicht; diese Liste enthält die Empfehlungen.',
       '[Beste lokale KI-Code-Assistenten](/power-local-llm/best-local-ai-code-assistants): die Liste für Editor-Plugins in VS Code, JetBrains, Neovim und mehr.',
       '[Beste lokale KI-Agenten](/power-local-llm/best-local-ai-agents): die Liste für Allzweck-Agenten über das Programmieren hinaus.',
       '[Continue.dev vs. Cline vs. Aider](/power-local-llm/continue-dev-vs-cline-vs-aider-local): ein Dreier-Vergleich aus zwei Editor-Agenten und einem Terminal-Werkzeug.',
       '[Rezension zu claude-code-local](/power-local-llm/claude-code-local-review): ein lokaler Server, mit dem Claude Code auf offenen Modellen läuft.',
+      '[Beste lokale Coding-Agents fürs Terminal auf dem Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale Coding-Agents fürs Terminal unter Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
+      '[Beste Open-Source-Coding-Agents fürs Terminal](/power-local-llm/best-local-terminal-coding-agents-open-source): eine eigene Liste für Open-Source-Werkzeuge mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

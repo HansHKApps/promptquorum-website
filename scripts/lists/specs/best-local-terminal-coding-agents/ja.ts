@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**プロジェクト単位のモードがあるターミナルアプリ：**{app:crush}。**自分で拡張する最小構成のエージェント：**{app:pi-coding-agent}。',
       '**Claude CodeやCodexに提供するローカルモデル：**{app:openjet}。**llama.cppエンジン内蔵でアカウント不要：**{app:mercury-cli}。',
       '**コード、シェルコマンド、ブラウザ操作を1つで：**{app:gptme}。',
+      '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac)、[Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows)、[オープンソースのツール](/power-local-llm/best-local-terminal-coding-agents-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -166,10 +167,14 @@ export const copy: ListCopy = {
     items: [
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリで絞り込めます。',
       '[ローカルコーディングアシスタント、エージェント、ワークフローツール比較](/power-local-llm/local-llm-code-development-compared)：コーディングアシスタント、エージェントフレームワーク、ワークフローツールを並べて比較するガイドです。',
+      '[ローカルAIのターミナル型コーディングエージェント比較](/power-local-llm/local-ai-terminal-coding-agents-compared)：ターミナル型コーディングエージェントの種類を対応環境とライセンスで比較するガイドです。おすすめはこのリストに載せています。',
       '[ローカルAIコードアシスタントおすすめ](/power-local-llm/best-local-ai-code-assistants)：VS Code、JetBrains、Neovimなどのエディタ用プラグインのリストです。',
       '[ローカルAIエージェントおすすめ](/power-local-llm/best-local-ai-agents)：コーディング以外も扱う汎用エージェントのリストです。',
       '[Continue.dev、Cline、Aiderの比較](/power-local-llm/continue-dev-vs-cline-vs-aider-local)：エディタ用エージェント2つとターミナルツール1つの3者比較です。',
       '[claude-code-localのレビュー](/power-local-llm/claude-code-local-review)：Claude Codeをオープンなモデルで動かすローカルサーバーです。',
+      '[Mac向けターミナル型コーディングエージェントおすすめ](/power-local-llm/best-local-terminal-coding-agents-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルターミナル型コーディングエージェントのおすすめ](/power-local-llm/best-local-terminal-coding-agents-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
+      '[オープンソースのターミナル型コーディングエージェントおすすめ](/power-local-llm/best-local-terminal-coding-agents-open-source)：オープンソースのツール向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

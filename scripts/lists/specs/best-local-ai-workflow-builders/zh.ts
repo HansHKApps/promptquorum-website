@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**适用于 Mac、Windows 或 Linux 的桌面应用：**{app:nodetool}。',
       '**用 Docker 一次搭起 n8n、Ollama 和向量数据库的现成本地环境：**{app:self-hosted-ai-starter-kit}。',
       '**自己决定步骤的智能体：**见[本地 AI 智能体榜单](/power-local-llm/best-local-ai-agents)。**为模型提供工具的服务器：**见 [MCP 服务器榜单](/power-local-llm/best-local-mcp-servers)。',
+      '**更细分的清单：**[Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac)、[Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows)和[开源工具](/power-local-llm/best-local-ai-workflow-builders-open-source)各有一份单独的清单，附有各自的推荐。',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[最佳本地 AI 智能体](/power-local-llm/best-local-ai-agents)：适合执行多步骤任务并自己决定步骤的智能体榜单。',
       '[最佳本地 MCP 服务器](/power-local-llm/best-local-mcp-servers)：让本地模型访问文件、邮件、代码和浏览器的服务器榜单。',
       '[用本地 AI 智能体替代 Zapier](/power-local-llm/replace-zapier-with-local-ai-agents)：用 n8n 和本地模型重建五个常见 Zapier 工作流的教程。',
+      '[Mac 本地 AI 工作流构建工具推荐](/power-local-llm/best-local-ai-workflow-builders-for-mac)：面向 Mac 的单独清单，附有自己的推荐。',
+      '[Windows 本地 AI 工作流构建工具推荐](/power-local-llm/best-local-ai-workflow-builders-for-windows)：面向 Windows 的单独清单，附有自己的推荐。',
+      '[开源本地 AI 工作流构建工具推荐](/power-local-llm/best-local-ai-workflow-builders-open-source)：面向开源工具的单独清单，附有自己的推荐。',
     ],
   },
   breadcrumbHome: '首页',

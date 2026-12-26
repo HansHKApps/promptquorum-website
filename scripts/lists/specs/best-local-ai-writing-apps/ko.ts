@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**Mac 메일 앱에서 읽고 답장 초안 쓰기:** {app:inboxly}.',
       '**AI의 수정 사항을 확인하고 승인하며 Markdown 파일 편집하기:** {app:markra}.',
       '**스마트폰이나 웹 메일 어시스턴트:** 8개 추천은 컴퓨터에서 동작합니다. {app:local-ai-mail}과 {app:inbox-zero}는 표의 “플랫폼” 열을 확인하십시오.',
+      '**한 가지 기기만 쓸 때:** [Mac](/power-local-llm/best-local-ai-writing-apps-for-mac)과 [Windows](/power-local-llm/best-local-ai-writing-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -173,6 +174,8 @@ export const copy: ListCopy = {
       '[이메일과 업무 문서 작성에 좋은 로컬 LLM 추천](/local-llms/best-local-llms-business-writing): 업무용 글쓰기에 어떤 모델을 실행할지 다룹니다.',
       '[로컬 AI 채팅 앱 추천](/power-local-llm/best-local-ai-chat-apps): 로컬 모델과의 일반 대화용 목록입니다.',
       '[로컬 AI 노트 앱과 플러그인 추천](/power-local-llm/best-local-ai-notes-apps): 노트 앱과 Obsidian 플러그인 목록입니다.',
+      '[Mac용 로컬 AI 글쓰기 앱 추천](/power-local-llm/best-local-ai-writing-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 AI 글쓰기 앱 추천](/power-local-llm/best-local-ai-writing-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

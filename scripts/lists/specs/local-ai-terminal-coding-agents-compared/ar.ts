@@ -120,6 +120,8 @@ export const copy: GuideCopy = {
     items: [
       '[أفضل وكلاء البرمجة المحليين في الطرفية](/power-local-llm/best-local-terminal-coding-agents): القائمة التي تضم ثماني توصيات مع الأسباب؛ وهذا الدليل يقارن الأنواع ولا يتضمن توصيات.',
       '[أفضل وكلاء البرمجة المحليين في الطرفية على Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac): قائمة التوصيات الخاصة بجهاز Mac؛ وهذا الدليل يقارن الأنواع ولا يتضمن توصيات.',
+      '[أفضل وكلاء البرمجة المحليين في الطرفية لنظام Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows): قائمة التوصيات الخاصة بنظام Windows؛ وهذا الدليل يقارن الأنواع ولا يتضمن توصيات.',
+      '[أفضل وكلاء البرمجة مفتوحة المصدر في الطرفية](/power-local-llm/best-local-terminal-coding-agents-open-source): قائمة التوصيات الخاصة بالأدوات مفتوحة المصدر؛ وهذا الدليل يقارن الأنواع ولا يتضمن توصيات.',
       '[مقارنة وكلاء الذكاء الاصطناعي المحليين](/power-local-llm/local-ai-agents-compared): المقارنة نفسها لجميع الوكلاء المستقلين، حيث تمثل وكلاء البرمجة في الطرفية نوعًا واحدًا من سبعة.',
       '[مقارنة تنسيق الوكلاء المتعددين محليًا](/power-local-llm/local-ai-multi-agent-orchestration-compared): المقارنة نفسها لفرق الوكلاء ولوحات التحكم التي تشغّلها.',
       '[مقارنة خوادم MCP المحلية](/power-local-llm/local-mcp-servers-compared): المقارنة نفسها لخوادم MCP والمهارات التي يمكن للوكلاء استدعاؤها.',

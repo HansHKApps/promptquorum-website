@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Une application de bureau pour Mac, Windows ou Linux :** {app:nodetool}.',
       '**Un stack local prêt à l’emploi, avec n8n, Ollama et une base vectorielle dans Docker :** {app:self-hosted-ai-starter-kit}.',
       '**Un agent qui choisit ses propres étapes :** voir la [liste des agents d’IA locale](/power-local-llm/best-local-ai-agents). **Des serveurs qui donnent des outils à un modèle :** voir la [liste des serveurs MCP](/power-local-llm/best-local-mcp-servers).',
+      '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac), [Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) et les [outils open source](/power-local-llm/best-local-ai-workflow-builders-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[Meilleurs agents d’IA locale](/power-local-llm/best-local-ai-agents) : la liste des agents qui mènent des tâches en plusieurs étapes et choisissent leurs propres étapes.',
       '[Meilleurs serveurs MCP locaux](/power-local-llm/best-local-mcp-servers) : la liste des serveurs qui donnent à un modèle local accès aux fichiers, au courrier, au code et à un navigateur.',
       '[Remplacer Zapier par des agents d’IA locale](/power-local-llm/replace-zapier-with-local-ai-agents) : un tutoriel qui reconstruit cinq workflows Zapier courants avec n8n et un modèle local.',
+      '[Meilleurs outils de workflow IA locale pour Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleurs outils de workflow IA locale pour Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
+      '[Meilleurs outils de workflow IA locale open source](/power-local-llm/best-local-ai-workflow-builders-open-source) : une liste distincte pour les outils open source, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

@@ -54,6 +54,7 @@ export const en: ListCopy = {
       '**A desktop app for Mac, Windows or Linux:** {app:nodetool}.',
       '**A ready-to-run local stack, with n8n, Ollama and a vector database in Docker:** {app:self-hosted-ai-starter-kit}.',
       '**An agent that decides its own steps:** see the [local AI agents list](/power-local-llm/best-local-ai-agents). **Servers that give a model tools:** see the [MCP servers list](/power-local-llm/best-local-mcp-servers).',
+      '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac), [Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) and [open-source tools](/power-local-llm/best-local-ai-workflow-builders-open-source).',
     ],
   },
   picks: [
@@ -180,6 +181,9 @@ export const en: ListCopy = {
       '[Best Local AI Agents](/power-local-llm/best-local-ai-agents): the list for agents that carry out multi-step tasks and decide their own steps.',
       '[Best Local MCP Servers](/power-local-llm/best-local-mcp-servers): the list for servers that give a local model access to files, mail, code and a browser.',
       '[Replace Zapier With Local AI Agents](/power-local-llm/replace-zapier-with-local-ai-agents): a how-to that rebuilds five common Zapier workflows with n8n and a local model.',
+      '[Best Local AI Workflow Builders for Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local AI Workflow Builders for Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows): a separate list for Windows with its own picks.',
+      '[Best Open-Source Local AI Workflow Builders](/power-local-llm/best-local-ai-workflow-builders-open-source): a separate list for open-source tools with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

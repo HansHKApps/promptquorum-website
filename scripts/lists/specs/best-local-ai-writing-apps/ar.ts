@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**القراءة وصياغة الردود في تطبيق بريد لـ Mac:** {app:inboxly}.',
       '**تحرير ملفات Markdown مع تعديلات ذكاء اصطناعي توافق عليها:** {app:markra}.',
       '**هاتف أو مساعد بريد على الويب:** الخيارات الثمانية تعمل على الحاسوب؛ راجع عمود «المنصات» في الجدول لـ {app:local-ai-mail} و{app:inbox-zero}.',
+      '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-ai-writing-apps-for-mac) و[Windows](/power-local-llm/best-local-ai-writing-apps-for-windows).',
     ],
   },
   picks: [
@@ -173,6 +174,8 @@ export const copy: ListCopy = {
       '[أفضل النماذج اللغوية المحلية لكتابة البريد والمستندات المهنية](/local-llms/best-local-llms-business-writing): أي النماذج تشغّل للكتابة المهنية.',
       '[أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-chat-apps): قائمة الدردشة العامة مع نموذج محلي.',
       '[أفضل تطبيقات الملاحظات وإضافاتها بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-notes-apps): قائمة تطبيقات الملاحظات وإضافات Obsidian.',
+      '[أفضل تطبيقات الكتابة بالذكاء الاصطناعي المحلي لجهاز Mac](/power-local-llm/best-local-ai-writing-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات الكتابة بالذكاء الاصطناعي المحلي لنظام Windows](/power-local-llm/best-local-ai-writing-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

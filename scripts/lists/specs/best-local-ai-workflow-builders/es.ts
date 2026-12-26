@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Una app de escritorio para Mac, Windows o Linux:** {app:nodetool}.',
       '**Un stack local listo para usar, con n8n, Ollama y una base de datos vectorial en Docker:** {app:self-hosted-ai-starter-kit}.',
       '**Un agente que decide sus propios pasos:** mira la [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). **Servidores que dan herramientas a un modelo:** mira la [lista de servidores MCP](/power-local-llm/best-local-mcp-servers).',
+      '**Una lista más acotada:** existe una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac), [Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) y las [herramientas de código abierto](/power-local-llm/best-local-ai-workflow-builders-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[Mejores agentes de IA local](/power-local-llm/best-local-ai-agents): la lista de agentes que hacen tareas de varios pasos y deciden sus propios pasos.',
       '[Mejores servidores MCP locales](/power-local-llm/best-local-mcp-servers): la lista de servidores que dan a un modelo local acceso a archivos, correo, código y un navegador.',
       '[Sustituir Zapier por agentes de IA local](/power-local-llm/replace-zapier-with-local-ai-agents): un tutorial que reconstruye cinco workflows habituales de Zapier con n8n y un modelo local.',
+      '[Mejores herramientas de flujos de trabajo con IA local para Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac): una lista aparte para Mac, con sus propias opciones.',
+      '[Mejores herramientas de flujos de trabajo con IA local para Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows): una lista aparte para Windows, con sus propias opciones.',
+      '[Mejores herramientas de flujos de trabajo con IA local de código abierto](/power-local-llm/best-local-ai-workflow-builders-open-source): una lista aparte para herramientas de código abierto, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

@@ -120,6 +120,8 @@ export const copy: GuideCopy = {
     items: [
       '[Meilleurs agents de code IA locaux en terminal](/power-local-llm/best-local-terminal-coding-agents) : la liste avec huit choix argumentés ; ce comparatif classe par types et n’a pas de choix.',
       '[Meilleurs agents de code IA locaux en terminal pour Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac) : la liste de choix pour le Mac ; ce comparatif classe par types et n’a pas de choix.',
+      '[Meilleurs agents de codage en terminal locaux pour Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) : la liste de choix pour Windows ; ce comparatif classe par types et n’a pas de choix.',
+      '[Meilleurs agents de codage open source en terminal](/power-local-llm/best-local-terminal-coding-agents-open-source) : la liste de choix pour les outils open source ; ce comparatif classe par types et n’a pas de choix.',
       '[Agents IA locaux comparés](/power-local-llm/local-ai-agents-compared) : le même comparatif pour tous les agents autonomes, où les agents de code en terminal forment un des sept types.',
       '[Orchestration multi-agents locale comparée](/power-local-llm/local-ai-multi-agent-orchestration-compared) : le même comparatif pour les équipes d’agents et les plans de contrôle qui les exécutent.',
       '[Serveurs MCP locaux comparés](/power-local-llm/local-mcp-servers-compared) : le même comparatif pour les serveurs MCP et les skills que les agents peuvent appeler.',

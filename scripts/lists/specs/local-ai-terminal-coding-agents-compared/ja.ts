@@ -120,6 +120,8 @@ export const copy: GuideCopy = {
     items: [
       '[ローカルAIターミナル型コーディングエージェントのおすすめ](/power-local-llm/best-local-terminal-coding-agents)：理由付きの8つのおすすめを載せた一覧です。このガイドは種類を比べるもので、おすすめはありません。',
       '[ローカルAIターミナル型コーディングエージェントのおすすめ（Mac向け）](/power-local-llm/best-local-terminal-coding-agents-for-mac)：Mac向けのおすすめを載せた一覧です。このガイドは種類を比べるもので、おすすめはありません。',
+      '[Windows向けローカルターミナル型コーディングエージェントのおすすめ](/power-local-llm/best-local-terminal-coding-agents-for-windows)：Windows向けのおすすめを載せた一覧です。このガイドは種類を比べるもので、おすすめはありません。',
+      '[オープンソースのターミナル型コーディングエージェントおすすめ](/power-local-llm/best-local-terminal-coding-agents-open-source)：オープンソースのツール向けのおすすめを載せた一覧です。このガイドは種類を比べるもので、おすすめはありません。',
       '[ローカルAIエージェント比較](/power-local-llm/local-ai-agents-compared)：すべての自律型エージェントを対象にした同じ形式の比較で、ターミナル型コーディングエージェントは7つの種類の1つです。',
       '[ローカルAIマルチエージェント・オーケストレーション比較](/power-local-llm/local-ai-multi-agent-orchestration-compared)：エージェントのチームと、それを動かすコントロールプレーンを対象にした同じ形式の比較です。',
       '[ローカルMCPサーバー比較](/power-local-llm/local-mcp-servers-compared)：エージェントが呼び出せるMCPサーバーとスキルを対象にした同じ形式の比較です。',

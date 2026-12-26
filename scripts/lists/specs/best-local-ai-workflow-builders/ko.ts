@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Mac, Windows, Linux용 데스크톱 앱:** {app:nodetool}.',
       '**n8n, Ollama, 벡터 데이터베이스를 Docker로 묶은 바로 쓸 수 있는 로컬 구성:** {app:self-hosted-ai-starter-kit}.',
       '**단계를 스스로 정하는 에이전트:** [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)을 보십시오. **모델에 도구를 주는 서버:** [MCP 서버 목록](/power-local-llm/best-local-mcp-servers)을 보십시오.',
+      '**더 좁힌 목록:** [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac), [Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows), [오픈소스 도구](/power-local-llm/best-local-ai-workflow-builders-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[로컬 AI 에이전트 추천](/power-local-llm/best-local-ai-agents): 여러 단계의 작업을 수행하고 단계를 스스로 정하는 에이전트 목록.',
       '[로컬 MCP 서버 추천](/power-local-llm/best-local-mcp-servers): 로컬 모델에 파일, 메일, 코드, 브라우저 접근을 주는 서버 목록.',
       '[Zapier를 로컬 AI 에이전트로 대체하기](/power-local-llm/replace-zapier-with-local-ai-agents): 흔한 Zapier 워크플로 다섯 개를 n8n과 로컬 모델로 다시 만드는 안내.',
+      '[Mac용 로컬 AI 워크플로 빌더 추천](/power-local-llm/best-local-ai-workflow-builders-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 AI 워크플로 빌더 추천](/power-local-llm/best-local-ai-workflow-builders-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 로컬 AI 워크플로 빌더 추천](/power-local-llm/best-local-ai-workflow-builders-open-source): 오픈소스 도구용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

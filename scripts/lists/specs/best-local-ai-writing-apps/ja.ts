@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**Mac用メールアプリで読み、返信を下書きする：**{app:inboxly}。',
       '**AIの変更を確認して承認しながらMarkdownファイルを編集：**{app:markra}。',
       '**スマートフォンやWebのメールアシスタント：**8つの候補はパソコンで動きます。{app:local-ai-mail}と{app:inbox-zero}については、表の「プラットフォーム」列を確認してください。',
+      '**特定の端末だけ：**[Mac](/power-local-llm/best-local-ai-writing-apps-for-mac)と[Windows](/power-local-llm/best-local-ai-writing-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -173,6 +174,8 @@ export const copy: ListCopy = {
       '[メールとビジネス文書向けのおすすめローカルLLM](/local-llms/best-local-llms-business-writing)：ビジネス文書で動かすモデルの選び方です。',
       '[ローカルAIチャットアプリのおすすめ](/power-local-llm/best-local-ai-chat-apps)：ローカルモデルとの一般的なチャット向けのリストです。',
       '[ローカルAIノートアプリとプラグインのおすすめ](/power-local-llm/best-local-ai-notes-apps)：ノートアプリとObsidianプラグインのリストです。',
+      '[Mac向けローカルAI文章作成アプリおすすめ](/power-local-llm/best-local-ai-writing-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルAI文章作成アプリおすすめ](/power-local-llm/best-local-ai-writing-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

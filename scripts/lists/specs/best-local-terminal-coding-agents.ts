@@ -53,6 +53,7 @@ export const en: ListCopy = {
       '**A terminal app with project-wide modes:** {app:crush}. **A minimal agent you extend yourself:** {app:pi-coding-agent}.',
       '**A local model served to Claude Code or Codex:** {app:openjet}. **A built-in llama.cpp engine and no account:** {app:mercury-cli}.',
       '**One agent for code, shell commands and browsing:** {app:gptme}.',
+      '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac), [Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) and [open-source tools](/power-local-llm/best-local-terminal-coding-agents-open-source).',
     ],
   },
   picks: [
@@ -176,10 +177,14 @@ export const en: ListCopy = {
     items: [
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local Coding Assistants, Agents & Workflow Tools Compared](/power-local-llm/local-llm-code-development-compared): the guide that compares coding assistants, agent frameworks and workflow tools.',
+      '[Local AI Terminal Coding Agents Compared](/power-local-llm/local-ai-terminal-coding-agents-compared): the guide that compares the kinds of terminal coding agents by platform and licence; this list has the picks.',
       '[Best Local AI Code Assistants](/power-local-llm/best-local-ai-code-assistants): the list for editor plugins in VS Code, JetBrains, Neovim and more.',
       '[Best Local AI Agents](/power-local-llm/best-local-ai-agents): the list for general-purpose agents beyond coding.',
       '[Continue.dev vs Cline vs Aider](/power-local-llm/continue-dev-vs-cline-vs-aider-local): a three-way comparison of two editor agents and one terminal tool.',
       '[claude-code-local review](/power-local-llm/claude-code-local-review): a local server that lets Claude Code run on open models.',
+      '[Best Local Terminal Coding Agents for Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local Terminal Coding Agents for Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows): a separate list for Windows with its own picks.',
+      '[Best Open-Source Terminal Coding Agents](/power-local-llm/best-local-terminal-coding-agents-open-source): a separate list for open-source tools with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',
