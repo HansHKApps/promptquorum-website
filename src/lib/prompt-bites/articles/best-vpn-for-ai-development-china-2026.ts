@@ -223,14 +223,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '0': 'Restricted-network feature',
             '1': 'Obfuscated Servers (NordWhisper)',
-            '2': 'Lightway protocol',
+            '2': 'None documented here',
             '3': 'NoBorders mode',
           },
           {
             '0': 'Platform support',
             '1': 'Desktop, mobile, Linux, routers',
             '2': 'Desktop, mobile, Linux, routers',
-            '3': 'Desktop, mobile',
+            '3': 'Desktop, mobile, Linux',
           },
           {
             '0': 'Device connections',
@@ -543,14 +543,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '0': 'Für eingeschränkte Netze',
             '1': 'Obfuscated Servers (NordWhisper)',
-            '2': 'Lightway-Protokoll',
+            '2': 'Hier keine dokumentiert',
             '3': 'NoBorders-Modus',
           },
           {
             '0': 'Plattformen',
             '1': 'Desktop, mobil, Linux, Router',
             '2': 'Desktop, mobil, Linux, Router',
-            '3': 'Desktop, mobil',
+            '3': 'Desktop, mobil, Linux',
           },
           {
             '0': 'Geräteverbindungen',
@@ -863,14 +863,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '0': 'Pour réseaux restreints',
             '1': 'Serveurs obfusqués (NordWhisper)',
-            '2': 'Protocole Lightway',
+            '2': 'Aucune documentée ici',
             '3': 'Mode NoBorders',
           },
           {
             '0': 'Plateformes',
             '1': 'Bureau, mobile, Linux, routeurs',
             '2': 'Bureau, mobile, Linux, routeurs',
-            '3': 'Bureau, mobile',
+            '3': 'Bureau, mobile, Linux',
           },
           {
             '0': 'Appareils connectés',
@@ -1183,14 +1183,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '0': '制限ネットワーク向け',
             '1': '難読化サーバー（NordWhisper）',
-            '2': 'Lightwayプロトコル',
+            '2': 'ここで確認できる記載なし',
             '3': 'NoBordersモード',
           },
           {
             '0': '対応環境',
             '1': 'PC、モバイル、Linux、ルーター',
             '2': 'PC、モバイル、Linux、ルーター',
-            '3': 'PC、モバイル',
+            '3': 'PC、モバイル、Linux',
           },
           {
             '0': '接続台数',
@@ -1502,14 +1502,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '0': '受限网络功能',
             '1': '混淆服务器（NordWhisper）',
-            '2': 'Lightway协议',
+            '2': '本文未见相关公开说明',
             '3': 'NoBorders模式',
           },
           {
             '0': '平台支持',
             '1': '桌面、移动、Linux、路由器',
             '2': '桌面、移动、Linux、路由器',
-            '3': '桌面、移动',
+            '3': '桌面、移动、Linux',
           },
           {
             '0': '设备连接数',
@@ -1822,14 +1822,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '0': 'Para redes restritas',
             '1': 'Servidores ofuscados (NordWhisper)',
-            '2': 'Protocolo Lightway',
+            '2': 'Nenhum documentado aqui',
             '3': 'Modo NoBorders',
           },
           {
             '0': 'Plataformas',
             '1': 'Desktop, celular, Linux, roteador',
             '2': 'Desktop, celular, Linux, roteador',
-            '3': 'Desktop, celular',
+            '3': 'Desktop, celular, Linux',
           },
           {
             '0': 'Dispositivos',
@@ -2142,14 +2142,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '0': 'Para redes restringidas',
             '1': 'Servidores ofuscados (NordWhisper)',
-            '2': 'Protocolo Lightway',
+            '2': 'Ninguna documentada aquí',
             '3': 'Modo NoBorders',
           },
           {
             '0': 'Plataformas',
             '1': 'Escritorio, móvil, Linux, router',
             '2': 'Escritorio, móvil, Linux, router',
-            '3': 'Escritorio, móvil',
+            '3': 'Escritorio, móvil, Linux',
           },
           {
             '0': 'Dispositivos',
@@ -2462,14 +2462,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '0': 'للشبكات المقيّدة',
             '1': 'خوادم مموّهة (NordWhisper)',
-            '2': 'بروتوكول Lightway',
+            '2': 'لا توجد ميزة موثقة هنا',
             '3': 'وضع NoBorders',
           },
           {
             '0': 'المنصات',
             '1': 'حاسوب، جوال، Linux، موجّهات',
             '2': 'حاسوب، جوال، Linux، موجّهات',
-            '3': 'حاسوب، جوال',
+            '3': 'حاسوب، جوال، Linux',
           },
           {
             '0': 'عدد الأجهزة',
@@ -2789,14 +2789,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             '0': '제한된 네트워크용',
             '1': '난독화 서버(NordWhisper)',
-            '2': 'Lightway 프로토콜',
+            '2': '여기서 확인된 기능 없음',
             '3': 'NoBorders 모드',
           },
           {
             '0': '지원 플랫폼',
             '1': '데스크톱, 모바일, Linux, 라우터',
             '2': '데스크톱, 모바일, Linux, 라우터',
-            '3': '데스크톱, 모바일',
+            '3': '데스크톱, 모바일, Linux',
           },
           {
             '0': '동시 연결',

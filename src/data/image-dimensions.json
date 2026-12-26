@@ -8139,51 +8139,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/best-korean-language-models-local-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/best-laptops-local-llm-2026-comparison-table-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -24250,51 +24205,6 @@
     "height": 675
   },
   "/images/fluidvoice-review-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -56189,51 +56099,6 @@
     "width": 800,
     "height": 360
   },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-ja.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -56294,47 +56159,12 @@
     "width": 800,
     "height": 310
   },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/qwen-vs-llama-vs-mistral-overview-hero-fr.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
   },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/qwen-vs-llama-vs-mistral-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
