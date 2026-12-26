@@ -91,8 +91,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Choose VRAM first:** 12 GB suits models up to about 14B, 16 GB suits mid-size models such as gpt-oss-20b, 24 GB suits dense ~32B models, and 48 GB (two 24 GB cards) suits 70B-class models (estimates, Q4-class quantization).",
           "**The speed gap is small for 7B models:** developer-reported llama.cpp results give 176.9 tok/s (RTX 5070 Ti, 16 GB) versus 186.2 tok/s (RTX 4090, 24 GB); prompt processing differs more (6,952 versus 11,993 tok/s).",
-          "**US new-card prices are volatile:** the lowest new asking prices on 11 October 2026 were $4,920.99 for the RTX 5090 (MSRP $1,999), $1,450 for the RTX 5080 ($999) and $2,083.48 for the RTX 4090 ($1,599), per [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/). On 7 November, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) saw far higher Amazon US listings: $7,799.98, $2,395 and $4,799.99.",
-          "**Lowest-priced 24 GB NVIDIA route in the tracked data:** a used RTX 3090 at about $1,500–1,725 (median $1,650; 225 US eBay sold listings, 13–23 November 2026, same tracker) reaches 158.2 tok/s, about 85% of an RTX 4090 on the 7B test. AMD's 24 GB RX 7900 XTX had a $1,499 median used asking price on eBay US (29 listings) and cost $2,099 new on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); asking prices are not directly comparable with sold prices.",
+          "**US new-card prices are volatile:** the lowest new asking prices on 21 December 2026 were $6,999 for the RTX 5090 (MSRP $1,999), $1,999 for the RTX 5080 ($999) and $4,799 for the RTX 4090 ($1,599), per [Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices). On 7 November, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) saw these Amazon US listings: $7,799.98, $2,395 and $4,799.99.",
+          "**Lowest-priced 24 GB NVIDIA route in the tracked data:** a used RTX 3090 at about $1,500–1,725 (median $1,650; 225 US eBay sold listings, 13–23 November 2026, InsiderLLM tracker) reaches 158.2 tok/s, about 85% of an RTX 4090 on the 7B test. AMD's 24 GB RX 7900 XTX had a $1,499 median used asking price on eBay US (29 listings) and cost $2,099 new on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); asking prices are not directly comparable with sold prices.",
           "**NVIDIA with CUDA is the default path.** An AMD RX 7900 XTX matches RTX 4090 generation speed on the Vulkan 7B test (182.6 versus 188.0 tok/s, same scoreboard) but processes prompts about 2.5 times slower.",
         ],
       },
@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "GPU Tiers by VRAM, Speed and Observed Price",
         content: [
           "The table lists each GPU with its VRAM, its developer-reported llama.cpp generation speed on a 7B Q4_0 model, and the US price range seen in the sources named below. Speeds are not PromptQuorum measurements, and larger models or longer context run slower.",
-          "Speed is token generation (tg128) for Llama 2 7B Q4_0 with `llama-bench -ngl 99` and no flash attention, taken from the user-submitted [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013); the RX 7900 XTX figure comes from the [llama.cpp Vulkan scoreboard](https://github.com/ggml-org/llama.cpp/discussions/10879). US prices carry their basis. \"Sold\" means US eBay sold listings reported by InsiderLLM ([used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17–26 November 2026; RTX 3090, 13–23 November; [price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, October; RTX 5090, 6–25 November). \"From\" means the lowest new asking price on 11 October 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). \"Amazon\" means the Amazon US new price, and the RX 7900 XTX used median an eBay US asking figure, both from 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Asking and sold prices are not like for like, and none is an offer or guarantee; check live listings.",
+          "Speed is token generation (tg128) for Llama 2 7B Q4_0 with `llama-bench -ngl 99` and no flash attention, taken from the user-submitted [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013); the RX 7900 XTX figure comes from the [llama.cpp Vulkan scoreboard](https://github.com/ggml-org/llama.cpp/discussions/10879). US prices carry their basis. \"Sold\" means US eBay sold listings reported by InsiderLLM ([used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17–26 November 2026; RTX 3090, 13–23 November; [price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, October; RTX 5090, 6–25 November). \"From\" means the lowest new asking price on 21 December 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)). \"Amazon\" means the Amazon US new price, and the RX 7900 XTX used median an eBay US asking figure, both from 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Asking and sold prices are not like for like, and none is an offer or guarantee; check live listings.",
         ],
         rows: [
           {
@@ -115,19 +115,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5060 Ti",
             VRAM: "16 GB",
             "Speed (7B Q4_0)": "90.9 tok/s",
-            "Observed US price": "From $617.99 / Amazon $769.99",
+            "Observed US price": "From $829 / Amazon $769.99",
           },
           {
             GPU: "RTX 5070 Ti",
             VRAM: "16 GB",
             "Speed (7B Q4_0)": "176.9 tok/s",
-            "Observed US price": "From $1,007.98 / Amazon $1,777.16",
+            "Observed US price": "From $1,399 / Amazon $1,777.16",
           },
           {
             GPU: "RTX 5080",
             VRAM: "16 GB",
             "Speed (7B Q4_0)": "182.0 tok/s",
-            "Observed US price": "From $1,450 / Amazon $2,395",
+            "Observed US price": "From $1,999 / Amazon $2,395",
           },
           {
             GPU: "RTX 3090 (used)",
@@ -139,14 +139,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 4090",
             VRAM: "24 GB",
             "Speed (7B Q4_0)": "186.2 tok/s",
-            "Observed US price": "From $2,083.48 / used $2,575–3,010 sold",
+            "Observed US price": "From $4,799 / used $2,575–3,010 sold",
           },
           { GPU: "RX 7900 XTX", VRAM: "24 GB", "Speed (7B Q4_0)": "182.6 tok/s (Vulkan)", "Observed US price": "Amazon $2,099 / used median $1,499 asking" },
           {
             GPU: "RTX 5090",
             VRAM: "32 GB",
             "Speed (7B Q4_0)": "290.0 tok/s",
-            "Observed US price": "From $4,920.99 / used $5,660–6,200 sold",
+            "Observed US price": "From $6,999 / used $5,660–6,200 sold",
           },
         ],
         columns: ["GPU","VRAM","Speed (7B Q4_0)","Observed US price"],
@@ -164,9 +164,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "mid",
         title: "16 GB Tier: Mid-Size Models",
         content: [
-          "**RTX 5060 Ti (16 GB):** 90.9 tok/s on the 7B test, slower generation than the 12 GB RTX 5070 but 4 GB more capacity. The lowest new asking price was $617.99 on 11 October 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), and the Amazon US price was $769.99 on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
-          "**RTX 5070 Ti (16 GB):** 176.9 tok/s. [heise](https://heise.de/-11142989) reported on 2026-01-15 that card makers expect Nvidia to discontinue it, and NVIDIA answered that it would continue to ship all GeForce SKUs ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). The lowest new asking price was $1,007.98 on 11 October 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), and the Amazon US price was $1,777.16 on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA lists a 300 W total graphics power.",
-          "**RTX 5080 (16 GB):** 182.0 tok/s, new from $1,450 asking on 11 October and $2,395 on Amazon US on 7 November, versus a $999 MSRP (sources above). It has the same 16 GB as the RTX 5070 Ti and about 3% higher 7B generation speed in these results; the larger difference is prompt processing (8,297 versus 6,952 tok/s).",
+          "**RTX 5060 Ti (16 GB):** 90.9 tok/s on the 7B test, slower generation than the 12 GB RTX 5070 but 4 GB more capacity. The lowest new asking price was $829 on 21 December 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), and the Amazon US price was $769.99 on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
+          "**RTX 5070 Ti (16 GB):** 176.9 tok/s. [heise](https://heise.de/-11142989) reported on 2026-01-15 that card makers expect Nvidia to discontinue it, and NVIDIA answered that it would continue to ship all GeForce SKUs ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). The lowest new asking price was $1,399 on 21 December 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), and the Amazon US price was $1,777.16 on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA lists a 300 W total graphics power.",
+          "**RTX 5080 (16 GB):** 182.0 tok/s, new from $1,999 asking on 21 December and $2,395 on Amazon US on 7 November, versus a $999 MSRP (sources above). It has the same 16 GB as the RTX 5070 Ti and about 3% higher 7B generation speed in these results; the larger difference is prompt processing (8,297 versus 6,952 tok/s).",
           "**gpt-oss-20b fits in 16 GB:** [OpenAI states](https://github.com/openai/gpt-oss) it runs within 16 GB of memory (21B total, 3.6B active parameters).",
         ],
       },
@@ -174,9 +174,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "high",
         title: "24 GB and Larger: 30B-Class and 70B-Class Models",
         content: [
-          "**RTX 4090 (24 GB):** 186.2 tok/s and 11,993 tok/s prompt processing, the fastest 24 GB card in these results. The lowest new asking price was $2,083.48 on 11 October ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), which says this figure may not be current), and Amazon US showed $4,799.99 on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP. Used sold listings were $2,575–3,010 (median $2,860; 216 sold listings, October 2026) per the [InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
+          "**RTX 4090 (24 GB):** 186.2 tok/s and 11,993 tok/s prompt processing, the fastest 24 GB card in these results. The lowest new asking price was $4,799 on 21 December ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), and Amazon US showed $4,799.99 on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP. Used sold listings were $2,575–3,010 (median $2,860; 216 sold listings, October 2026) per the [InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
           "**RTX 3090 (24 GB), used:** 158.2 tok/s, about 85% of the RTX 4090, but prompt processing is less than half (5,175 versus 11,993 tok/s). Used sold listings were $1,500–1,725 (median $1,650; 225 US eBay sales, 13–23 November 2026) per the same tracker.",
-          "**RTX 5090 (32 GB):** 290.0 tok/s, the fastest card in the table. New cards were asked from $4,920.99 on 11 October ($7,799.98 on Amazon US on 7 November) versus a $1,999 MSRP, and used sold listings were $5,660–6,200 (median $6,000; 111 US eBay sales, 6–25 November 2026). NVIDIA lists a [575 W total graphics power and 1,000 W required system power](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) for the reference configuration.",
+          "**RTX 5090 (32 GB):** 290.0 tok/s, the fastest card in the table. New cards were asked from $6,999 on 21 December ($7,799.98 on Amazon US on 7 November) versus a $1,999 MSRP, and used sold listings were $5,660–6,200 (median $6,000; 111 US eBay sales, 6–25 November 2026). NVIDIA lists a [575 W total graphics power and 1,000 W required system power](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) for the reference configuration.",
           "**48 GB and above:** 70B-class models at Q4 need about 43 GB for weights ([Ollama](https://ollama.com/library/llama3.3) lists the llama3.3:70b download at 43 GB), so they need two 24 GB cards or one workstation card with 48 GB or more. See [Multi-GPU Local LLMs](/local-llms/multi-gpu-local-llms).",
           "**Power safety:** high-wattage GPUs draw large, sustained current. Follow the card maker's power-supply and cable instructions, seat power connectors fully, and ask a qualified electrician about circuit capacity. This guide is not electrical-safety advice.",
         ],
@@ -284,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Is the RTX 4090 still worth buying for local LLMs?",
-            a: "It depends on the price you can get. The RTX 4090 offers 24 GB and 186.2 tok/s in the 7B test, but new cards were asked from $2,083.48 on 11 October 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), which says this figure may not be current) and listed at $4,799.99 on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP; used cards sold for $2,575–3,010 in October ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). A used RTX 3090 (about $1,500–1,725, 158.2 tok/s) gives the same 24 GB for less, with slower prompt processing. The RTX 4090 makes sense mainly if you need that faster prompt processing.",
+            a: "It depends on the price you can get. The RTX 4090 offers 24 GB and 186.2 tok/s in the 7B test, but new cards were asked from $4,799 on 21 December 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) and listed at $4,799.99 on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP; used cards sold for $2,575–3,010 in October ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). A used RTX 3090 (about $1,500–1,725, 158.2 tok/s) gives the same 24 GB for less, with slower prompt processing. The RTX 4090 makes sense mainly if you need that faster prompt processing.",
           },
           {
             q: "Is a used RTX 3090 still a good choice for local LLMs?",
@@ -304,7 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "What GPU has 32 GB VRAM for local LLMs?",
-            a: "The RTX 5090 (32 GB GDDR7) is the GeForce card with the largest VRAM in these sources; it generates 290.0 tok/s on the 7B test. NVIDIA lists 575 W total graphics power and 1,000 W required system power for it, and the lowest new asking price tracked on 11 October 2026 was $4,920.99, against a $1,999 MSRP. The extra 8 GB over 24 GB mainly buys higher-fidelity quantization or longer context on ~32B models (estimate); 70B-class models still need about 43 GB.",
+            a: "The RTX 5090 (32 GB GDDR7) is the GeForce card with the largest VRAM in these sources; it generates 290.0 tok/s on the 7B test. NVIDIA lists 575 W total graphics power and 1,000 W required system power for it, and the lowest new asking price tracked on 21 December 2026 was $6,999, against a $1,999 MSRP. The extra 8 GB over 24 GB mainly buys higher-fidelity quantization or longer context on ~32B models (estimate); 70B-class models still need about 43 GB.",
           },
         ],
       },
@@ -334,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp discussion #10879: Performance on Vulkan](https://github.com/ggml-org/llama.cpp/discussions/10879) -- user-submitted results for AMD, Intel and NVIDIA.",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- MSRP figures and eBay sold-listing prices (updated 2026-11-27; used RTX 3090: 13–23 November 2026; used RTX 5090: 6–25 November 2026).",
           "[heise: Graphics card prices skyrocket, GeForce RTX 5070 Ti disappears](https://heise.de/-11142989) -- availability report (2026-01-15).",
-          "[BuySellRAM: NVIDIA consumer GPU market update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- lowest US asking prices (11 October 2026).",
+          "[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) -- lowest US asking prices (21 December 2026).",
           "[GeekyInc: Best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/) -- Amazon US new prices and eBay US used asking medians (7 November 2026).",
           "[InsiderLLM: Used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) -- eBay US sold listings for used RTX 3060 and RTX 3090.",
           "[Notebookcheck: Nvidia says RTX 50 series shipments continue](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html) -- NVIDIA statement (2026-01-16).",
@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "Is the RTX 4090 still worth buying for local LLMs?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It depends on the price you can get. The RTX 4090 offers 24 GB and 186.2 tok/s in the 7B test, but new cards were asked from $2,083.48 on 11 October 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), which says this figure may not be current) and listed at $4,799.99 on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP; used cards sold for $2,575–3,010 in October ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). A used RTX 3090 (about $1,500–1,725, 158.2 tok/s) gives the same 24 GB for less, with slower prompt processing. The RTX 4090 makes sense mainly if you need that faster prompt processing.",
+            text: "It depends on the price you can get. The RTX 4090 offers 24 GB and 186.2 tok/s in the 7B test, but new cards were asked from $4,799 on 21 December 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) and listed at $4,799.99 on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP; used cards sold for $2,575–3,010 in October ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). A used RTX 3090 (about $1,500–1,725, 158.2 tok/s) gives the same 24 GB for less, with slower prompt processing. The RTX 4090 makes sense mainly if you need that faster prompt processing.",
           },
         },
         {
@@ -437,7 +437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "What GPU has 32 GB VRAM for local LLMs?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The RTX 5090 (32 GB GDDR7) is the GeForce card with the largest VRAM in these sources; it generates 290.0 tok/s on the 7B test. NVIDIA lists 575 W total graphics power and 1,000 W required system power for it, and the lowest new asking price tracked on 11 October 2026 was $4,920.99, against a $1,999 MSRP. The extra 8 GB over 24 GB mainly buys higher-fidelity quantization or longer context on ~32B models (estimate); 70B-class models still need about 43 GB.",
+            text: "The RTX 5090 (32 GB GDDR7) is the GeForce card with the largest VRAM in these sources; it generates 290.0 tok/s on the 7B test. NVIDIA lists 575 W total graphics power and 1,000 W required system power for it, and the lowest new asking price tracked on 21 December 2026 was $6,999, against a $1,999 MSRP. The extra 8 GB over 24 GB mainly buys higher-fidelity quantization or longer context on ~32B models (estimate); 70B-class models still need about 43 GB.",
           },
         },
       ],
@@ -453,7 +453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 1,
           name: "RTX 5070 Ti — 16 GB tier",
-          description: "176.9 tok/s on the 7B test; new from $1,007.98 asking (US, 11 October 2026).",
+          description: "176.9 tok/s on the 7B test; new from $1,399 asking (US, 21 December 2026).",
         },
         {
           "@type": "ListItem",
@@ -465,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 3,
           name: "RTX 5090 — 32 GB tier",
-          description: "290.0 tok/s on the 7B test; new from $4,920.99 asking (US, 11 October 2026) versus a $1,999 MSRP.",
+          description: "290.0 tok/s on the 7B test; new from $6,999 asking (US, 21 December 2026) versus a $1,999 MSRP.",
         },
         {
           "@type": "ListItem",
@@ -550,8 +550,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Elige primero la VRAM:** 12 GB sirven para modelos de hasta unos 14B, 16 GB para modelos medianos como gpt-oss-20b, 24 GB para modelos densos de ~32B y 48 GB (dos tarjetas de 24 GB) para modelos de clase 70B (estimaciones, cuantización de clase Q4).",
           "**La diferencia de velocidad es pequeña con modelos 7B:** los resultados de llama.cpp reportados por desarrolladores dan 176.9 tok/s (RTX 5070 Ti, 16 GB) frente a 186.2 tok/s (RTX 4090, 24 GB); el procesamiento del prompt difiere más (6,952 frente a 11,993 tok/s).",
-          "**Los precios de las tarjetas nuevas en EE. UU. son volátiles:** los precios de oferta más bajos el 11 de octubre de 2026 eran $4,920.99 para la RTX 5090 (MSRP $1,999), $1,450 para la RTX 5080 ($999) y $2,083.48 para la RTX 4090 ($1,599), según [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/). El 7 de noviembre, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) vio en Amazon EE. UU. precios muy superiores: $7,799.98, $2,395 y $4,799.99. Los precios en tu país pueden variar según impuestos locales.",
-          "**La vía NVIDIA de 24 GB más barata en los datos rastreados:** una RTX 3090 usada a $1,500–1,725 (mediana $1,650; 225 ventas completadas en eBay EE. UU., 13–23 de noviembre de 2026, mismo rastreador) alcanza 158.2 tok/s, cerca del 85% de una RTX 4090 en la prueba 7B. La AMD RX 7900 XTX de 24 GB tenía en eBay EE. UU. una mediana de precio pedido de $1,499 para unidades usadas (29 anuncios) y costaba $2,099 nueva en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); los precios pedidos no son directamente comparables con ventas completadas.",
+          "**Los precios de las tarjetas nuevas en EE. UU. son volátiles:** los precios de oferta más bajos el 21 de diciembre de 2026 eran $6,999 para la RTX 5090 (MSRP $1,999), $1,999 para la RTX 5080 ($999) y $4,799 para la RTX 4090 ($1,599), según [Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices). El 7 de noviembre, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) vio en Amazon EE. UU. estos precios: $7,799.98, $2,395 y $4,799.99. Los precios en tu país pueden variar según impuestos locales.",
+          "**La vía NVIDIA de 24 GB más barata en los datos rastreados:** una RTX 3090 usada a $1,500–1,725 (mediana $1,650; 225 ventas completadas en eBay EE. UU., 13–23 de noviembre de 2026, rastreador de InsiderLLM) alcanza 158.2 tok/s, cerca del 85% de una RTX 4090 en la prueba 7B. La AMD RX 7900 XTX de 24 GB tenía en eBay EE. UU. una mediana de precio pedido de $1,499 para unidades usadas (29 anuncios) y costaba $2,099 nueva en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); los precios pedidos no son directamente comparables con ventas completadas.",
           "**NVIDIA con CUDA es el camino por defecto.** Una AMD RX 7900 XTX iguala la velocidad de generación de la RTX 4090 en la prueba 7B con Vulkan (182.6 frente a 188.0 tok/s, mismo marcador), pero procesa prompts unas 2.5 veces más lento.",
         ],
       },
@@ -560,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Niveles de GPU por VRAM, velocidad y precio observado",
         content: [
           "La tabla muestra cada GPU con su VRAM, su velocidad de generación de llama.cpp reportada por desarrolladores con un modelo 7B Q4_0 y el rango de precios en EE. UU. de las fuentes indicadas abajo. Las velocidades no son mediciones de PromptQuorum, y los modelos más grandes o el contexto más largo van más lento.",
-          "La velocidad es la generación de tokens (tg128) de Llama 2 7B Q4_0 con `llama-bench -ngl 99` y sin flash attention, tomada del [marcador CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) enviado por usuarios; la cifra de la RX 7900 XTX proviene del [marcador Vulkan de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/10879). Cada precio de EE. UU. indica su base. «Vendida» son ventas completadas en eBay EE. UU. publicadas por InsiderLLM ([guía de GPU usadas](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17–26 de noviembre de 2026; RTX 3090, 13–23 de noviembre; [rastreador](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, octubre; RTX 5090, 6–25 de noviembre). «Desde» es el precio de oferta más bajo de una tarjeta nueva el 11 de octubre de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). «Amazon» es el precio de la tarjeta nueva en Amazon EE. UU., y la mediana usada de la RX 7900 XTX es un precio pedido en eBay EE. UU., ambos del 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Precios pedidos y ventas completadas no son equivalentes, y ninguno es una oferta ni una garantía; consulta los listados actuales.",
+          "La velocidad es la generación de tokens (tg128) de Llama 2 7B Q4_0 con `llama-bench -ngl 99` y sin flash attention, tomada del [marcador CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) enviado por usuarios; la cifra de la RX 7900 XTX proviene del [marcador Vulkan de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/10879). Cada precio de EE. UU. indica su base. «Vendida» son ventas completadas en eBay EE. UU. publicadas por InsiderLLM ([guía de GPU usadas](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17–26 de noviembre de 2026; RTX 3090, 13–23 de noviembre; [rastreador](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, octubre; RTX 5090, 6–25 de noviembre). «Desde» es el precio de oferta más bajo de una tarjeta nueva el 21 de diciembre de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)). «Amazon» es el precio de la tarjeta nueva en Amazon EE. UU., y la mediana usada de la RX 7900 XTX es un precio pedido en eBay EE. UU., ambos del 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Precios pedidos y ventas completadas no son equivalentes, y ninguno es una oferta ni una garantía; consulta los listados actuales.",
         ],
         rows: [
           {
@@ -579,19 +579,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5060 Ti",
             VRAM: "16 GB",
             "Velocidad (7B Q4_0)": "90.9 tok/s",
-            "Precio observado (EE. UU.)": "Desde $617.99 / Amazon $769.99",
+            "Precio observado (EE. UU.)": "Desde $829 / Amazon $769.99",
           },
           {
             GPU: "RTX 5070 Ti",
             VRAM: "16 GB",
             "Velocidad (7B Q4_0)": "176.9 tok/s",
-            "Precio observado (EE. UU.)": "Desde $1,007.98 / Amazon $1,777.16",
+            "Precio observado (EE. UU.)": "Desde $1,399 / Amazon $1,777.16",
           },
           {
             GPU: "RTX 5080",
             VRAM: "16 GB",
             "Velocidad (7B Q4_0)": "182.0 tok/s",
-            "Precio observado (EE. UU.)": "Desde $1,450 / Amazon $2,395",
+            "Precio observado (EE. UU.)": "Desde $1,999 / Amazon $2,395",
           },
           {
             GPU: "RTX 3090 (usada)",
@@ -603,7 +603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 4090",
             VRAM: "24 GB",
             "Velocidad (7B Q4_0)": "186.2 tok/s",
-            "Precio observado (EE. UU.)": "Desde $2,083.48 / usada $2,575–3,010 vendida",
+            "Precio observado (EE. UU.)": "Desde $4,799 / usada $2,575–3,010 vendida",
           },
           {
             GPU: "RX 7900 XTX",
@@ -615,7 +615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5090",
             VRAM: "32 GB",
             "Velocidad (7B Q4_0)": "290.0 tok/s",
-            "Precio observado (EE. UU.)": "Desde $4,920.99 / usada $5,660–6,200 vendida",
+            "Precio observado (EE. UU.)": "Desde $6,999 / usada $5,660–6,200 vendida",
           },
         ],
         columns: ["GPU","VRAM","Velocidad (7B Q4_0)","Precio observado (EE. UU.)"],
@@ -633,9 +633,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "mid",
         title: "Nivel de 16 GB: modelos medianos",
         content: [
-          "**RTX 5060 Ti (16 GB):** 90.9 tok/s en la prueba 7B, generación más lenta que la RTX 5070 de 12 GB pero con 4 GB más de capacidad. El precio de oferta más bajo de una nueva era $617.99 el 11 de octubre de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), y en Amazon EE. UU. costaba $769.99 el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
-          "**RTX 5070 Ti (16 GB):** 176.9 tok/s. [heise](https://heise.de/-11142989) informó el 2026-01-15 de que los fabricantes de tarjetas esperan que Nvidia la descontinúe, y NVIDIA respondió que seguiría suministrando todos los modelos GeForce ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). El precio de oferta más bajo de una nueva era $1,007.98 el 11 de octubre de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), y en Amazon EE. UU. costaba $1,777.16 el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA indica una potencia gráfica total de 300 W.",
-          "**RTX 5080 (16 GB):** 182.0 tok/s, nueva desde $1,450 de precio pedido el 11 de octubre y a $2,395 en Amazon EE. UU. el 7 de noviembre, frente a un MSRP de $999 (fuentes anteriores). Tiene los mismos 16 GB que la RTX 5070 Ti y cerca de un 3% más de velocidad de generación 7B en estos resultados; la diferencia mayor está en el procesamiento del prompt (8,297 frente a 6,952 tok/s).",
+          "**RTX 5060 Ti (16 GB):** 90.9 tok/s en la prueba 7B, generación más lenta que la RTX 5070 de 12 GB pero con 4 GB más de capacidad. El precio de oferta más bajo de una nueva era $829 el 21 de diciembre de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), y en Amazon EE. UU. costaba $769.99 el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
+          "**RTX 5070 Ti (16 GB):** 176.9 tok/s. [heise](https://heise.de/-11142989) informó el 2026-01-15 de que los fabricantes de tarjetas esperan que Nvidia la descontinúe, y NVIDIA respondió que seguiría suministrando todos los modelos GeForce ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). El precio de oferta más bajo de una nueva era $1,399 el 21 de diciembre de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), y en Amazon EE. UU. costaba $1,777.16 el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA indica una potencia gráfica total de 300 W.",
+          "**RTX 5080 (16 GB):** 182.0 tok/s, nueva desde $1,999 de precio pedido el 21 de diciembre y a $2,395 en Amazon EE. UU. el 7 de noviembre, frente a un MSRP de $999 (fuentes anteriores). Tiene los mismos 16 GB que la RTX 5070 Ti y cerca de un 3% más de velocidad de generación 7B en estos resultados; la diferencia mayor está en el procesamiento del prompt (8,297 frente a 6,952 tok/s).",
           "**gpt-oss-20b cabe en 16 GB:** [OpenAI indica](https://github.com/openai/gpt-oss) que funciona con 16 GB de memoria (21B de parámetros totales, 3.6B activos).",
         ],
       },
@@ -643,9 +643,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "high",
         title: "24 GB o más: modelos de clase 30B y 70B",
         content: [
-          "**RTX 4090 (24 GB):** 186.2 tok/s y 11,993 tok/s de procesamiento del prompt, la tarjeta de 24 GB más rápida en estos resultados. El precio de oferta más bajo de una nueva era $2,083.48 el 11 de octubre ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que advierte que la cifra puede no estar actualizada), y Amazon EE. UU. mostraba $4,799.99 el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599. Las ventas usadas completadas fueron de $2,575–3,010 (mediana $2,860; 216 ventas, octubre de 2026), según el [rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
+          "**RTX 4090 (24 GB):** 186.2 tok/s y 11,993 tok/s de procesamiento del prompt, la tarjeta de 24 GB más rápida en estos resultados. El precio de oferta más bajo de una nueva era $4,799 el 21 de diciembre ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), y Amazon EE. UU. mostraba $4,799.99 el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599. Las ventas usadas completadas fueron de $2,575–3,010 (mediana $2,860; 216 ventas, octubre de 2026), según el [rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
           "**RTX 3090 (24 GB), usada:** 158.2 tok/s, cerca del 85% de la RTX 4090, pero el procesamiento del prompt es menos de la mitad (5,175 frente a 11,993 tok/s). Las ventas usadas completadas estaban en $1,500–1,725 (mediana $1,650; 225 ventas en eBay EE. UU., 13–23 de noviembre de 2026) según el mismo rastreador.",
-          "**RTX 5090 (32 GB):** 290.0 tok/s, la tarjeta más rápida de la tabla. Las nuevas se ofrecían desde $4,920.99 el 11 de octubre ($7,799.98 en Amazon EE. UU. el 7 de noviembre) frente a un MSRP de $1,999, y las ventas usadas completadas fueron de $5,660–6,200 (mediana $6,000; 111 ventas en eBay EE. UU., 6–25 de noviembre de 2026). NVIDIA indica [575 W de potencia gráfica total y 1,000 W de potencia de sistema requerida](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) para la configuración de referencia.",
+          "**RTX 5090 (32 GB):** 290.0 tok/s, la tarjeta más rápida de la tabla. Las nuevas se ofrecían desde $6,999 el 21 de diciembre ($7,799.98 en Amazon EE. UU. el 7 de noviembre) frente a un MSRP de $1,999, y las ventas usadas completadas fueron de $5,660–6,200 (mediana $6,000; 111 ventas en eBay EE. UU., 6–25 de noviembre de 2026). NVIDIA indica [575 W de potencia gráfica total y 1,000 W de potencia de sistema requerida](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) para la configuración de referencia.",
           "**48 GB o más:** los modelos de clase 70B en Q4 necesitan unos 43 GB solo para los pesos ([Ollama](https://ollama.com/library/llama3.3) indica una descarga de 43 GB para llama3.3:70b), por lo que requieren dos tarjetas de 24 GB o una tarjeta profesional de 48 GB o más. Consulta [LLMs locales con varias GPUs](/es/local-llms/multi-gpu-local-llms).",
           "**Seguridad eléctrica:** las GPUs de alto consumo demandan mucha corriente de forma sostenida. Sigue las instrucciones de fuente de alimentación y cables del fabricante, conecta bien los conectores de alimentación y consulta a un electricista cualificado sobre la capacidad del circuito. Esta guía no es asesoramiento de seguridad eléctrica.",
         ],
@@ -753,7 +753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Sigue valiendo la pena comprar la RTX 4090 para LLMs locales?",
-            a: "Depende del precio que consigas. La RTX 4090 ofrece 24 GB y 186.2 tok/s en la prueba 7B, pero las nuevas se ofrecían desde $2,083.48 el 11 de octubre de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que advierte que la cifra puede no estar actualizada) y a $4,799.99 en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599; las usadas se vendieron a $2,575–3,010 en octubre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Una RTX 3090 usada (unos $1,500–1,725, 158.2 tok/s) da los mismos 24 GB por menos, con un procesamiento del prompt más lento. La RTX 4090 tiene sentido sobre todo si necesitas ese procesamiento del prompt más rápido.",
+            a: "Depende del precio que consigas. La RTX 4090 ofrece 24 GB y 186.2 tok/s en la prueba 7B, pero las nuevas se ofrecían desde $4,799 el 21 de diciembre de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) y a $4,799.99 en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599; las usadas se vendieron a $2,575–3,010 en octubre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Una RTX 3090 usada (unos $1,500–1,725, 158.2 tok/s) da los mismos 24 GB por menos, con un procesamiento del prompt más lento. La RTX 4090 tiene sentido sobre todo si necesitas ese procesamiento del prompt más rápido.",
           },
           {
             q: "¿Sigue siendo buena opción una RTX 3090 usada para LLMs locales?",
@@ -773,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Qué GPU tiene 32 GB de VRAM para LLMs locales?",
-            a: "La RTX 5090 (32 GB GDDR7) es la tarjeta GeForce con más VRAM en estas fuentes; genera 290.0 tok/s en la prueba 7B. NVIDIA indica 575 W de potencia gráfica total y 1,000 W de potencia de sistema requerida, y el precio de oferta más bajo registrado para una nueva el 11 de octubre de 2026 fue $4,920.99, frente a un MSRP de $1,999. Los 8 GB extra sobre 24 GB sirven sobre todo para una cuantización más fiel o más contexto en modelos de ~32B (estimación); los modelos de clase 70B siguen necesitando unos 43 GB.",
+            a: "La RTX 5090 (32 GB GDDR7) es la tarjeta GeForce con más VRAM en estas fuentes; genera 290.0 tok/s en la prueba 7B. NVIDIA indica 575 W de potencia gráfica total y 1,000 W de potencia de sistema requerida, y el precio de oferta más bajo registrado para una nueva el 21 de diciembre de 2026 fue $6,999, frente a un MSRP de $1,999. Los 8 GB extra sobre 24 GB sirven sobre todo para una cuantización más fiel o más contexto en modelos de ~32B (estimación); los modelos de clase 70B siguen necesitando unos 43 GB.",
           },
         ],
       },
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp discussion #10879: rendimiento con Vulkan](https://github.com/ggml-org/llama.cpp/discussions/10879) -- resultados enviados por usuarios para AMD, Intel y NVIDIA.",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- cifras de MSRP y ventas completadas en eBay (actualizado el 2026-11-27; RTX 3090 usada: 13–23 de noviembre de 2026; RTX 5090 usada: 6–25 de noviembre de 2026).",
           "[heise: Graphics card prices skyrocket, GeForce RTX 5070 Ti disappears](https://heise.de/-11142989) -- informe de disponibilidad (2026-01-15).",
-          "[BuySellRAM: NVIDIA consumer GPU market update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- precios pedidos más bajos en EE. UU. (11 de octubre de 2026).",
+          "[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) -- precios pedidos más bajos en EE. UU. (21 de diciembre de 2026).",
           "[GeekyInc: Best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/) -- precios de tarjetas nuevas en Amazon EE. UU. y medianas de precios pedidos de usadas en eBay EE. UU. (7 de noviembre de 2026).",
           "[InsiderLLM: Used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) -- ventas completadas en eBay EE. UU. de RTX 3060 y RTX 3090 usadas.",
           "[Notebookcheck: Nvidia says RTX 50 series shipments continue](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html) -- declaración de NVIDIA (2026-01-16).",
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "¿Sigue valiendo la pena comprar la RTX 4090 para LLMs locales?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Depende del precio que consigas. La RTX 4090 ofrece 24 GB y 186.2 tok/s en la prueba 7B, pero las nuevas se ofrecían desde $2,083.48 el 11 de octubre de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que advierte que la cifra puede no estar actualizada) y a $4,799.99 en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599; las usadas se vendieron a $2,575–3,010 en octubre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Una RTX 3090 usada (unos $1,500–1,725, 158.2 tok/s) da los mismos 24 GB por menos, con un procesamiento del prompt más lento. La RTX 4090 tiene sentido sobre todo si necesitas ese procesamiento del prompt más rápido.",
+            text: "Depende del precio que consigas. La RTX 4090 ofrece 24 GB y 186.2 tok/s en la prueba 7B, pero las nuevas se ofrecían desde $4,799 el 21 de diciembre de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) y a $4,799.99 en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599; las usadas se vendieron a $2,575–3,010 en octubre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Una RTX 3090 usada (unos $1,500–1,725, 158.2 tok/s) da los mismos 24 GB por menos, con un procesamiento del prompt más lento. La RTX 4090 tiene sentido sobre todo si necesitas ese procesamiento del prompt más rápido.",
           },
         },
         {
@@ -906,7 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "¿Qué GPU tiene 32 GB de VRAM para LLMs locales?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "La RTX 5090 (32 GB GDDR7) es la tarjeta GeForce con más VRAM en estas fuentes; genera 290.0 tok/s en la prueba 7B. NVIDIA indica 575 W de potencia gráfica total y 1,000 W de potencia de sistema requerida, y el precio de oferta más bajo registrado para una nueva el 11 de octubre de 2026 fue $4,920.99, frente a un MSRP de $1,999. Los 8 GB extra sobre 24 GB sirven sobre todo para una cuantización más fiel o más contexto en modelos de ~32B (estimación); los modelos de clase 70B siguen necesitando unos 43 GB.",
+            text: "La RTX 5090 (32 GB GDDR7) es la tarjeta GeForce con más VRAM en estas fuentes; genera 290.0 tok/s en la prueba 7B. NVIDIA indica 575 W de potencia gráfica total y 1,000 W de potencia de sistema requerida, y el precio de oferta más bajo registrado para una nueva el 21 de diciembre de 2026 fue $6,999, frente a un MSRP de $1,999. Los 8 GB extra sobre 24 GB sirven sobre todo para una cuantización más fiel o más contexto en modelos de ~32B (estimación); los modelos de clase 70B siguen necesitando unos 43 GB.",
           },
         },
       ],
@@ -922,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 1,
           name: "RTX 5070 Ti — nivel de 16 GB",
-          description: "176.9 tok/s en la prueba 7B; nueva desde $1,007.98 de precio pedido (EE. UU., 11 de octubre de 2026).",
+          description: "176.9 tok/s en la prueba 7B; nueva desde $1,399 de precio pedido (EE. UU., 21 de diciembre de 2026).",
         },
         {
           "@type": "ListItem",
@@ -934,7 +934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 3,
           name: "RTX 5090 — nivel de 32 GB",
-          description: "290.0 tok/s en la prueba 7B; nueva desde $4,920.99 de precio pedido (EE. UU., 11 de octubre de 2026) frente a un MSRP de $1,999.",
+          description: "290.0 tok/s en la prueba 7B; nueva desde $6,999 de precio pedido (EE. UU., 21 de diciembre de 2026) frente a un MSRP de $1,999.",
         },
         {
           "@type": "ListItem",
@@ -1019,8 +1019,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**اختر VRAM أولًا:** تناسب 12 GB نماذج حتى نحو 14B، وتناسب 16 GB نماذج متوسطة مثل gpt-oss-20b، وتناسب 24 GB نماذج كثيفة بحجم نحو 32B، وتناسب 48 GB (بطاقتان بسعة 24 GB) نماذج فئة 70B (تقديرات، تكميم من فئة Q4).",
           "**فرق السرعة صغير مع نماذج 7B:** تعطي نتائج llama.cpp التي أبلغ عنها مطورون 176.9 tok/s (RTX 5070 Ti، 16 GB) مقابل 186.2 tok/s (RTX 4090، 24 GB)؛ أما معالجة الـ prompt فالفرق فيها أكبر (6,952 مقابل 11,993 tok/s).",
-          "**أسعار البطاقات الجديدة في أمريكا متقلبة:** بحسب [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)، كانت أدنى الأسعار المعروضة للبطاقات الجديدة في 11 أكتوبر 2026: $4,920.99 لبطاقة RTX 5090 (السعر الموصى به $1,999)، و$1,450 لبطاقة RTX 5080 ‏($999)، و$2,083.48 لبطاقة RTX 4090 ‏($1,599). وفي 7 نوفمبر رصدت [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) على Amazon الأمريكي أسعارًا أعلى بكثير: $7,799.98 و$2,395 و$4,799.99. الأسعار للسوق الأمريكية وتختلف من بلد إلى آخر بحسب الرسوم والضرائب.",
-          "**أرخص مسار من NVIDIA بسعة 24 GB في البيانات المرصودة:** بطاقة RTX 3090 مستعملة بسعر $1,500–1,725 (الوسيط $1,650؛ 225 عملية بيع مكتملة على eBay الأمريكي، 13–23 نوفمبر 2026، المتتبع نفسه) تصل إلى 158.2 tok/s، أي نحو 85% من RTX 4090 في اختبار 7B. أما AMD RX 7900 XTX بسعة 24 GB فبلغ في 7 نوفمبر وسيط السعر المطلوب للمستعملة على eBay الأمريكي $1,499 (29 إعلانًا)، وبلغ سعر الجديدة على Amazon الأمريكي $2,099 ‏([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))؛ ولا يقارَن السعر المطلوب مباشرة بسعر البيع المكتمل.",
+          "**أسعار البطاقات الجديدة في أمريكا متقلبة:** بحسب [Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)، كانت أدنى الأسعار المعروضة للبطاقات الجديدة في 21 ديسمبر 2026: $6,999 لبطاقة RTX 5090 (السعر الموصى به $1,999)، و$1,999 لبطاقة RTX 5080 ‏($999)، و$4,799 لبطاقة RTX 4090 ‏($1,599). وفي 7 نوفمبر رصدت [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) على Amazon الأمريكي الأسعار التالية: $7,799.98 و$2,395 و$4,799.99. الأسعار للسوق الأمريكية وتختلف من بلد إلى آخر بحسب الرسوم والضرائب.",
+          "**أرخص مسار من NVIDIA بسعة 24 GB في البيانات المرصودة:** بطاقة RTX 3090 مستعملة بسعر $1,500–1,725 (الوسيط $1,650؛ 225 عملية بيع مكتملة على eBay الأمريكي، 13–23 نوفمبر 2026، متتبع InsiderLLM) تصل إلى 158.2 tok/s، أي نحو 85% من RTX 4090 في اختبار 7B. أما AMD RX 7900 XTX بسعة 24 GB فبلغ في 7 نوفمبر وسيط السعر المطلوب للمستعملة على eBay الأمريكي $1,499 (29 إعلانًا)، وبلغ سعر الجديدة على Amazon الأمريكي $2,099 ‏([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))؛ ولا يقارَن السعر المطلوب مباشرة بسعر البيع المكتمل.",
           "**NVIDIA مع CUDA هو المسار الافتراضي.** تقارب AMD RX 7900 XTX سرعة توليد RTX 4090 في اختبار 7B على Vulkan (182.6 مقابل 188.0 tok/s، في الجدول نفسه)، لكنها تعالج الـ prompt أبطأ بنحو 2.5 مرة.",
         ],
       },
@@ -1029,7 +1029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "فئات GPU بحسب VRAM والسرعة والسعر المرصود",
         content: [
           "يعرض الجدول كل GPU مع VRAM وسرعة التوليد في llama.cpp التي أبلغ عنها مطورون لنموذج 7B بصيغة Q4_0، ونطاق السعر في الولايات المتحدة من المصادر المذكورة أدناه. السرعات ليست قياسات من PromptQuorum، وتتباطأ النماذج الأكبر أو السياق الأطول.",
-          "السرعة هي توليد الرموز (tg128) لنموذج Llama 2 7B Q4_0 باستخدام `llama-bench -ngl 99` ودون flash attention، مأخوذة من [لوحة نتائج CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) التي يرسلها المستخدمون؛ وقيمة RX 7900 XTX مأخوذة من [لوحة نتائج Vulkan في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/10879). لكل سعر أمريكي أساس مذكور. «بيعت» تعني المبيعات المكتملة على eBay الأمريكي كما تنشرها InsiderLLM ‏([دليل GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): ‏RTX 3060 من 17 إلى 26 نوفمبر 2026، وRTX 3090 من 13 إلى 23 نوفمبر؛ و[متتبع الأسعار](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): ‏RTX 4090 في أكتوبر، وRTX 5090 من 6 إلى 25 نوفمبر). «جديدة من» تعني أدنى سعر معروض لبطاقة جديدة في 11 أكتوبر 2026 ‏([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). و«Amazon» هو سعر الجديدة على Amazon الأمريكي، ووسيط المستعملة لبطاقة RX 7900 XTX سعر مطلوب على eBay الأمريكي، وكلاهما بتاريخ 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). الأسعار المطلوبة والمبيعات المكتملة ليست متكافئة، وليس أي منها عرضًا ولا ضمانًا؛ تحقق من الإعلانات الحالية.",
+          "السرعة هي توليد الرموز (tg128) لنموذج Llama 2 7B Q4_0 باستخدام `llama-bench -ngl 99` ودون flash attention، مأخوذة من [لوحة نتائج CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) التي يرسلها المستخدمون؛ وقيمة RX 7900 XTX مأخوذة من [لوحة نتائج Vulkan في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/10879). لكل سعر أمريكي أساس مذكور. «بيعت» تعني المبيعات المكتملة على eBay الأمريكي كما تنشرها InsiderLLM ‏([دليل GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): ‏RTX 3060 من 17 إلى 26 نوفمبر 2026، وRTX 3090 من 13 إلى 23 نوفمبر؛ و[متتبع الأسعار](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): ‏RTX 4090 في أكتوبر، وRTX 5090 من 6 إلى 25 نوفمبر). «جديدة من» تعني أدنى سعر معروض لبطاقة جديدة في 21 ديسمبر 2026 ‏([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)). و«Amazon» هو سعر الجديدة على Amazon الأمريكي، ووسيط المستعملة لبطاقة RX 7900 XTX سعر مطلوب على eBay الأمريكي، وكلاهما بتاريخ 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). الأسعار المطلوبة والمبيعات المكتملة ليست متكافئة، وليس أي منها عرضًا ولا ضمانًا؛ تحقق من الإعلانات الحالية.",
         ],
         rows: [
           {
@@ -1043,19 +1043,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5060 Ti",
             VRAM: "16 GB",
             "السرعة (7B Q4_0)": "90.9 tok/s",
-            "السعر المرصود (أمريكا)": "جديدة من $617.99 / Amazon $769.99",
+            "السعر المرصود (أمريكا)": "جديدة من $829 / Amazon $769.99",
           },
           {
             GPU: "RTX 5070 Ti",
             VRAM: "16 GB",
             "السرعة (7B Q4_0)": "176.9 tok/s",
-            "السعر المرصود (أمريكا)": "جديدة من $1,007.98 / Amazon $1,777.16",
+            "السعر المرصود (أمريكا)": "جديدة من $1,399 / Amazon $1,777.16",
           },
           {
             GPU: "RTX 5080",
             VRAM: "16 GB",
             "السرعة (7B Q4_0)": "182.0 tok/s",
-            "السعر المرصود (أمريكا)": "جديدة من $1,450 / Amazon $2,395",
+            "السعر المرصود (أمريكا)": "جديدة من $1,999 / Amazon $2,395",
           },
           {
             GPU: "RTX 3090 (مستعملة)",
@@ -1067,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 4090",
             VRAM: "24 GB",
             "السرعة (7B Q4_0)": "186.2 tok/s",
-            "السعر المرصود (أمريكا)": "جديدة من $2,083.48 / مستعملة بيعت $2,575–3,010",
+            "السعر المرصود (أمريكا)": "جديدة من $4,799 / مستعملة بيعت $2,575–3,010",
           },
           {
             GPU: "RX 7900 XTX",
@@ -1079,7 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5090",
             VRAM: "32 GB",
             "السرعة (7B Q4_0)": "290.0 tok/s",
-            "السعر المرصود (أمريكا)": "جديدة من $4,920.99 / مستعملة بيعت $5,660–6,200",
+            "السعر المرصود (أمريكا)": "جديدة من $6,999 / مستعملة بيعت $5,660–6,200",
           },
         ],
         columns: ["GPU","VRAM","السرعة (7B Q4_0)","السعر المرصود (أمريكا)"],
@@ -1097,9 +1097,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "mid",
         title: "فئة 16 GB: النماذج المتوسطة",
         content: [
-          "**RTX 5060 Ti (16 GB):** 90.9 tok/s في اختبار 7B، توليد أبطأ من RTX 5070 بسعة 12 GB لكن بسعة أكبر بمقدار 4 GB. كان أدنى سعر معروض لبطاقة جديدة $617.99 في 11 أكتوبر 2026 ‏([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/))، وبلغ سعرها على Amazon الأمريكي $769.99 في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
-          "**RTX 5070 Ti (16 GB):** 176.9 tok/s. أفادت [heise](https://heise.de/-11142989) في 2026-01-15 بأن مصنّعي البطاقات يتوقعون أن توقف Nvidia إنتاجها، وردّت NVIDIA بأنها ستواصل شحن جميع طُرز GeForce ‏([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html)، 2026-01-16). كان أدنى سعر معروض لبطاقة جديدة $1,007.98 في 11 أكتوبر 2026 ‏([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/))، وبلغ سعرها على Amazon الأمريكي $1,777.16 في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). تذكر NVIDIA أن إجمالي قدرة الرسوميات هو 300 W.",
-          "**RTX 5080 (16 GB):** 182.0 tok/s، وتُعرض جديدة من $1,450 في 11 أكتوبر وبسعر $2,395 على Amazon الأمريكي في 7 نوفمبر، مقابل سعر موصى به $999 (المصادر أعلاه). لها سعة RTX 5070 Ti نفسها (16 GB) وسرعة توليد 7B أعلى بنحو 3% في هذه النتائج؛ والفرق الأكبر في معالجة الـ prompt (8,297 مقابل 6,952 tok/s).",
+          "**RTX 5060 Ti (16 GB):** 90.9 tok/s في اختبار 7B، توليد أبطأ من RTX 5070 بسعة 12 GB لكن بسعة أكبر بمقدار 4 GB. كان أدنى سعر معروض لبطاقة جديدة $829 في 21 ديسمبر 2026 ‏([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices))، وبلغ سعرها على Amazon الأمريكي $769.99 في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
+          "**RTX 5070 Ti (16 GB):** 176.9 tok/s. أفادت [heise](https://heise.de/-11142989) في 2026-01-15 بأن مصنّعي البطاقات يتوقعون أن توقف Nvidia إنتاجها، وردّت NVIDIA بأنها ستواصل شحن جميع طُرز GeForce ‏([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html)، 2026-01-16). كان أدنى سعر معروض لبطاقة جديدة $1,399 في 21 ديسمبر 2026 ‏([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices))، وبلغ سعرها على Amazon الأمريكي $1,777.16 في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). تذكر NVIDIA أن إجمالي قدرة الرسوميات هو 300 W.",
+          "**RTX 5080 (16 GB):** 182.0 tok/s، وتُعرض جديدة من $1,999 في 21 ديسمبر وبسعر $2,395 على Amazon الأمريكي في 7 نوفمبر، مقابل سعر موصى به $999 (المصادر أعلاه). لها سعة RTX 5070 Ti نفسها (16 GB) وسرعة توليد 7B أعلى بنحو 3% في هذه النتائج؛ والفرق الأكبر في معالجة الـ prompt (8,297 مقابل 6,952 tok/s).",
           "**gpt-oss-20b يتسع في 16 GB:** [تذكر OpenAI](https://github.com/openai/gpt-oss) أنه يعمل ضمن ذاكرة بسعة 16 GB (21B معاملًا إجمالًا، و3.6B نشطة).",
         ],
       },
@@ -1107,9 +1107,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "high",
         title: "24 GB فأكثر: نماذج فئة 30B و70B",
         content: [
-          "**RTX 4090 (24 GB):** 186.2 tok/s و11,993 tok/s في معالجة الـ prompt، وهي أسرع بطاقة بسعة 24 GB في هذه النتائج. كان أدنى سعر معروض لبطاقة جديدة $2,083.48 في 11 أكتوبر ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)، ويشير التقرير إلى أن الرقم قد لا يكون حديثًا)، وأظهر Amazon الأمريكي $4,799.99 في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599. وبحسب [متتبع InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) كانت المبيعات المستعملة المكتملة بين $2,575–3,010 (الوسيط $2,860؛ 216 عملية بيع، أكتوبر 2026).",
+          "**RTX 4090 (24 GB):** 186.2 tok/s و11,993 tok/s في معالجة الـ prompt، وهي أسرع بطاقة بسعة 24 GB في هذه النتائج. كان أدنى سعر معروض لبطاقة جديدة $4,799 في 21 ديسمبر ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices))، وأظهر Amazon الأمريكي $4,799.99 في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599. وبحسب [متتبع InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) كانت المبيعات المستعملة المكتملة بين $2,575–3,010 (الوسيط $2,860؛ 216 عملية بيع، أكتوبر 2026).",
           "**RTX 3090 (24 GB)، مستعملة:** 158.2 tok/s، أي نحو 85% من RTX 4090، لكن معالجة الـ prompt أقل من النصف (5,175 مقابل 11,993 tok/s). وكانت المبيعات المستعملة المكتملة بين $1,500–1,725 (الوسيط $1,650؛ 225 عملية بيع على eBay الأمريكي، 13–23 نوفمبر 2026) بحسب المتتبع نفسه.",
-          "**RTX 5090 (32 GB):** 290.0 tok/s، وهي الأسرع في الجدول. عُرضت الجديدة من $4,920.99 في 11 أكتوبر ($7,799.98 على Amazon الأمريكي في 7 نوفمبر) مقابل سعر موصى به $1,999، وكانت المبيعات المستعملة المكتملة بين $5,660–6,200 (الوسيط $6,000؛ 111 عملية بيع على eBay الأمريكي، 6–25 نوفمبر 2026). تذكر NVIDIA للتهيئة المرجعية [إجمالي قدرة رسوميات 575 W وقدرة نظام مطلوبة 1,000 W](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/).",
+          "**RTX 5090 (32 GB):** 290.0 tok/s، وهي الأسرع في الجدول. عُرضت الجديدة من $6,999 في 21 ديسمبر ($7,799.98 على Amazon الأمريكي في 7 نوفمبر) مقابل سعر موصى به $1,999، وكانت المبيعات المستعملة المكتملة بين $5,660–6,200 (الوسيط $6,000؛ 111 عملية بيع على eBay الأمريكي، 6–25 نوفمبر 2026). تذكر NVIDIA للتهيئة المرجعية [إجمالي قدرة رسوميات 575 W وقدرة نظام مطلوبة 1,000 W](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/).",
           "**48 GB فأكثر:** تحتاج نماذج فئة 70B بصيغة Q4 إلى نحو 43 GB للأوزان وحدها (تذكر [Ollama](https://ollama.com/library/llama3.3) أن تنزيل llama3.3:70b يبلغ 43 GB)، لذا تتطلب بطاقتين بسعة 24 GB أو بطاقة محطات عمل واحدة بسعة 48 GB أو أكثر. راجع [نماذج LLM المحلية على عدة GPU](/ar/local-llms/multi-gpu-local-llms).",
           "**السلامة الكهربائية:** تسحب بطاقات GPU عالية القدرة تيارًا كبيرًا ومستمرًا. اتبع تعليمات مصنّع البطاقة بشأن مزود الطاقة والكابلات، وأحكم تثبيت موصلات الطاقة، واسأل كهربائيًا مؤهلًا عن سعة الدائرة الكهربائية. هذا الدليل ليس نصيحة في السلامة الكهربائية.",
         ],
@@ -1217,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "هل ما زالت RTX 4090 تستحق الشراء لنماذج LLM المحلية؟",
-            a: "يعتمد ذلك على السعر الذي تحصل عليه. توفر RTX 4090 سعة 24 GB وسرعة 186.2 tok/s في اختبار 7B، لكن الجديدة عُرضت من $2,083.48 في 11 أكتوبر 2026 ‏([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)، ويشير التقرير إلى أن الرقم قد لا يكون حديثًا) وبسعر $4,799.99 على Amazon الأمريكي في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599؛ وبيعت المستعملة بين $2,575–3,010 في أكتوبر ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). وتوفر RTX 3090 المستعملة (نحو $1,500–1,725، و158.2 tok/s) السعة نفسها 24 GB بسعر أقل، مع معالجة prompt أبطأ. تكون RTX 4090 منطقية خصوصًا إذا احتجت إلى معالجة الـ prompt الأسرع.",
+            a: "يعتمد ذلك على السعر الذي تحصل عليه. توفر RTX 4090 سعة 24 GB وسرعة 186.2 tok/s في اختبار 7B، لكن الجديدة عُرضت من $4,799 في 21 ديسمبر 2026 ‏([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) وبسعر $4,799.99 على Amazon الأمريكي في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599؛ وبيعت المستعملة بين $2,575–3,010 في أكتوبر ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). وتوفر RTX 3090 المستعملة (نحو $1,500–1,725، و158.2 tok/s) السعة نفسها 24 GB بسعر أقل، مع معالجة prompt أبطأ. تكون RTX 4090 منطقية خصوصًا إذا احتجت إلى معالجة الـ prompt الأسرع.",
           },
           {
             q: "هل ما زالت RTX 3090 المستعملة خيارًا جيدًا لنماذج LLM المحلية؟",
@@ -1237,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "أي GPU يملك 32 GB من VRAM لنماذج LLM المحلية؟",
-            a: "تُعد RTX 5090 (32 GB من نوع GDDR7) بطاقة GeForce ذات أكبر VRAM في هذه المصادر؛ وتولّد 290.0 tok/s في اختبار 7B. تذكر NVIDIA لها إجمالي قدرة رسوميات 575 W وقدرة نظام مطلوبة 1,000 W، وكان أدنى سعر معروض مرصود لبطاقة جديدة في 11 أكتوبر 2026 هو $4,920.99، مقابل سعر موصى به $1,999. تفيد الـ 8 GB الإضافية فوق 24 GB خصوصًا في تكميم أدق أو سياق أطول مع نماذج بحجم نحو 32B (تقدير)؛ أما نماذج فئة 70B فما زالت تحتاج إلى نحو 43 GB.",
+            a: "تُعد RTX 5090 (32 GB من نوع GDDR7) بطاقة GeForce ذات أكبر VRAM في هذه المصادر؛ وتولّد 290.0 tok/s في اختبار 7B. تذكر NVIDIA لها إجمالي قدرة رسوميات 575 W وقدرة نظام مطلوبة 1,000 W، وكان أدنى سعر معروض مرصود لبطاقة جديدة في 21 ديسمبر 2026 هو $6,999، مقابل سعر موصى به $1,999. تفيد الـ 8 GB الإضافية فوق 24 GB خصوصًا في تكميم أدق أو سياق أطول مع نماذج بحجم نحو 32B (تقدير)؛ أما نماذج فئة 70B فما زالت تحتاج إلى نحو 43 GB.",
           },
         ],
       },
@@ -1267,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp discussion #10879: الأداء على Vulkan](https://github.com/ggml-org/llama.cpp/discussions/10879) -- نتائج أرسلها المستخدمون لبطاقات AMD وIntel وNVIDIA.",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- الأسعار الموصى بها وأسعار المبيعات المكتملة على eBay (تحديث 2026-11-27؛ RTX 3090 المستعملة: 13–23 نوفمبر 2026؛ RTX 5090 المستعملة: 6–25 نوفمبر 2026).",
           "[heise: Graphics card prices skyrocket, GeForce RTX 5070 Ti disappears](https://heise.de/-11142989) -- تقرير عن التوفر (2026-01-15).",
-          "[BuySellRAM: NVIDIA consumer GPU market update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- أدنى الأسعار المعروضة في أمريكا (11 أكتوبر 2026).",
+          "[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) -- أدنى الأسعار المعروضة في أمريكا (21 ديسمبر 2026).",
           "[GeekyInc: Best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/) -- أسعار الجديدة على Amazon الأمريكي ووسيط أسعار المستعملة المطلوبة على eBay الأمريكي (7 نوفمبر 2026).",
           "[InsiderLLM: Used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) -- المبيعات المكتملة على eBay الأمريكي لبطاقتي RTX 3060 وRTX 3090 المستعملتين.",
           "[Notebookcheck: Nvidia says RTX 50 series shipments continue](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html) -- بيان NVIDIA ‏(2026-01-16).",
@@ -1330,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "هل ما زالت RTX 4090 تستحق الشراء لنماذج LLM المحلية؟",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "يعتمد ذلك على السعر الذي تحصل عليه. توفر RTX 4090 سعة 24 GB وسرعة 186.2 tok/s في اختبار 7B، لكن الجديدة عُرضت من $2,083.48 في 11 أكتوبر 2026 ‏([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)، ويشير التقرير إلى أن الرقم قد لا يكون حديثًا) وبسعر $4,799.99 على Amazon الأمريكي في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599؛ وبيعت المستعملة بين $2,575–3,010 في أكتوبر ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). وتوفر RTX 3090 المستعملة (نحو $1,500–1,725، و158.2 tok/s) السعة نفسها 24 GB بسعر أقل، مع معالجة prompt أبطأ. تكون RTX 4090 منطقية خصوصًا إذا احتجت إلى معالجة الـ prompt الأسرع.",
+            text: "يعتمد ذلك على السعر الذي تحصل عليه. توفر RTX 4090 سعة 24 GB وسرعة 186.2 tok/s في اختبار 7B، لكن الجديدة عُرضت من $4,799 في 21 ديسمبر 2026 ‏([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) وبسعر $4,799.99 على Amazon الأمريكي في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599؛ وبيعت المستعملة بين $2,575–3,010 في أكتوبر ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). وتوفر RTX 3090 المستعملة (نحو $1,500–1,725، و158.2 tok/s) السعة نفسها 24 GB بسعر أقل، مع معالجة prompt أبطأ. تكون RTX 4090 منطقية خصوصًا إذا احتجت إلى معالجة الـ prompt الأسرع.",
           },
         },
         {
@@ -1370,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "أي GPU يملك 32 GB من VRAM لنماذج LLM المحلية؟",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "تُعد RTX 5090 (32 GB من نوع GDDR7) بطاقة GeForce ذات أكبر VRAM في هذه المصادر؛ وتولّد 290.0 tok/s في اختبار 7B. تذكر NVIDIA لها إجمالي قدرة رسوميات 575 W وقدرة نظام مطلوبة 1,000 W، وكان أدنى سعر معروض مرصود لبطاقة جديدة في 11 أكتوبر 2026 هو $4,920.99، مقابل سعر موصى به $1,999. تفيد الـ 8 GB الإضافية فوق 24 GB خصوصًا في تكميم أدق أو سياق أطول مع نماذج بحجم نحو 32B (تقدير)؛ أما نماذج فئة 70B فما زالت تحتاج إلى نحو 43 GB.",
+            text: "تُعد RTX 5090 (32 GB من نوع GDDR7) بطاقة GeForce ذات أكبر VRAM في هذه المصادر؛ وتولّد 290.0 tok/s في اختبار 7B. تذكر NVIDIA لها إجمالي قدرة رسوميات 575 W وقدرة نظام مطلوبة 1,000 W، وكان أدنى سعر معروض مرصود لبطاقة جديدة في 21 ديسمبر 2026 هو $6,999، مقابل سعر موصى به $1,999. تفيد الـ 8 GB الإضافية فوق 24 GB خصوصًا في تكميم أدق أو سياق أطول مع نماذج بحجم نحو 32B (تقدير)؛ أما نماذج فئة 70B فما زالت تحتاج إلى نحو 43 GB.",
           },
         },
       ],
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 1,
           name: "RTX 5070 Ti — فئة 16 GB",
-          description: "176.9 tok/s في اختبار 7B؛ جديدة من $1,007.98 سعرًا معروضًا (أمريكا، 11 أكتوبر 2026).",
+          description: "176.9 tok/s في اختبار 7B؛ جديدة من $1,399 سعرًا معروضًا (أمريكا، 21 ديسمبر 2026).",
         },
         {
           "@type": "ListItem",
@@ -1398,7 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 3,
           name: "RTX 5090 — فئة 32 GB",
-          description: "290.0 tok/s في اختبار 7B؛ جديدة من $4,920.99 سعرًا معروضًا (أمريكا، 11 أكتوبر 2026) مقابل سعر موصى به $1,999.",
+          description: "290.0 tok/s في اختبار 7B؛ جديدة من $6,999 سعرًا معروضًا (أمريكا، 21 ديسمبر 2026) مقابل سعر موصى به $1,999.",
         },
         {
           "@type": "ListItem",
@@ -1483,8 +1483,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Escolha a VRAM primeiro:** 12 GB servem para modelos de até cerca de 14B, 16 GB para modelos médios como o gpt-oss-20b, 24 GB para modelos densos de ~32B e 48 GB (duas placas de 24 GB) para modelos da classe 70B (estimativas, quantização da classe Q4).",
           "**A diferença de velocidade é pequena com modelos 7B:** os resultados do llama.cpp reportados por desenvolvedores dão 176.9 tok/s (RTX 5070 Ti, 16 GB) contra 186.2 tok/s (RTX 4090, 24 GB); o processamento do prompt difere mais (6,952 contra 11,993 tok/s).",
-          "**Os preços de placas novas nos EUA são voláteis:** os menores preços pedidos por placas novas em 11 de outubro de 2026 eram $4,920.99 para a RTX 5090 (MSRP $1,999), $1,450 para a RTX 5080 ($999) e $2,083.48 para a RTX 4090 ($1,599), segundo a [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/). Em 7 de novembro, a [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) viu na Amazon EUA preços bem maiores: $7,799.98, $2,395 e $4,799.99. Os preços no Brasil podem variar bastante devido a impostos de importação.",
-          "**O caminho NVIDIA mais barato de 24 GB nos dados acompanhados:** uma RTX 3090 usada por $1,500–1,725 (mediana $1,650; 225 vendas concluídas no eBay EUA, 13 a 23 de novembro de 2026, mesmo rastreador) alcança 158.2 tok/s, cerca de 85% de uma RTX 4090 no teste 7B. A AMD RX 7900 XTX de 24 GB tinha no eBay EUA, em 7 de novembro, mediana de preço pedido de $1,499 por unidades usadas (29 anúncios) e custava $2,099 nova na Amazon EUA ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); preço pedido não se compara diretamente com venda concluída.",
+          "**Os preços de placas novas nos EUA são voláteis:** os menores preços pedidos por placas novas em 21 de dezembro de 2026 eram $6,999 para a RTX 5090 (MSRP $1,999), $1,999 para a RTX 5080 ($999) e $4,799 para a RTX 4090 ($1,599), segundo a [Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices). Em 7 de novembro, a [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) viu na Amazon EUA estes preços: $7,799.98, $2,395 e $4,799.99. Os preços no Brasil podem variar bastante devido a impostos de importação.",
+          "**O caminho NVIDIA mais barato de 24 GB nos dados acompanhados:** uma RTX 3090 usada por $1,500–1,725 (mediana $1,650; 225 vendas concluídas no eBay EUA, 13 a 23 de novembro de 2026, rastreador InsiderLLM) alcança 158.2 tok/s, cerca de 85% de uma RTX 4090 no teste 7B. A AMD RX 7900 XTX de 24 GB tinha no eBay EUA, em 7 de novembro, mediana de preço pedido de $1,499 por unidades usadas (29 anúncios) e custava $2,099 nova na Amazon EUA ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); preço pedido não se compara diretamente com venda concluída.",
           "**NVIDIA com CUDA é o caminho padrão.** Uma AMD RX 7900 XTX iguala a velocidade de geração da RTX 4090 no teste 7B com Vulkan (182.6 contra 188.0 tok/s, mesmo placar), mas processa prompts cerca de 2.5 vezes mais devagar.",
         ],
       },
@@ -1493,7 +1493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Faixas de GPU por VRAM, velocidade e preço observado",
         content: [
           "A tabela lista cada GPU com sua VRAM, sua velocidade de geração do llama.cpp reportada por desenvolvedores em um modelo 7B Q4_0 e a faixa de preço nos EUA vista nas fontes indicadas abaixo. As velocidades não são medições da PromptQuorum, e modelos maiores ou contexto mais longo rodam mais devagar.",
-          "A velocidade é a geração de tokens (tg128) do Llama 2 7B Q4_0 com `llama-bench -ngl 99` e sem flash attention, retirada do [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) enviado por usuários; o valor da RX 7900 XTX vem do [placar Vulkan do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/10879). Cada preço dos EUA informa sua base. \"Vendida\" são vendas concluídas no eBay EUA publicadas pela InsiderLLM ([guia de GPUs usadas](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17 a 26 de novembro de 2026; RTX 3090, 13 a 23 de novembro; [rastreador](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, outubro; RTX 5090, 6 a 25 de novembro). \"A partir de\" é o menor preço pedido por uma placa nova em 11 de outubro de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). \"Amazon\" é o preço da placa nova na Amazon EUA, e a mediana de usadas da RX 7900 XTX é um preço pedido no eBay EUA, ambos de 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Preços pedidos e vendas concluídas não são equivalentes, e nenhum é oferta nem garantia; confira os anúncios atuais.",
+          "A velocidade é a geração de tokens (tg128) do Llama 2 7B Q4_0 com `llama-bench -ngl 99` e sem flash attention, retirada do [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) enviado por usuários; o valor da RX 7900 XTX vem do [placar Vulkan do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/10879). Cada preço dos EUA informa sua base. \"Vendida\" são vendas concluídas no eBay EUA publicadas pela InsiderLLM ([guia de GPUs usadas](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17 a 26 de novembro de 2026; RTX 3090, 13 a 23 de novembro; [rastreador](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, outubro; RTX 5090, 6 a 25 de novembro). \"A partir de\" é o menor preço pedido por uma placa nova em 21 de dezembro de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)). \"Amazon\" é o preço da placa nova na Amazon EUA, e a mediana de usadas da RX 7900 XTX é um preço pedido no eBay EUA, ambos de 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Preços pedidos e vendas concluídas não são equivalentes, e nenhum é oferta nem garantia; confira os anúncios atuais.",
         ],
         rows: [
           {
@@ -1512,19 +1512,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5060 Ti",
             VRAM: "16 GB",
             "Velocidade (7B Q4_0)": "90.9 tok/s",
-            "Preço observado (EUA)": "A partir de $617.99 / Amazon $769.99",
+            "Preço observado (EUA)": "A partir de $829 / Amazon $769.99",
           },
           {
             GPU: "RTX 5070 Ti",
             VRAM: "16 GB",
             "Velocidade (7B Q4_0)": "176.9 tok/s",
-            "Preço observado (EUA)": "A partir de $1,007.98 / Amazon $1,777.16",
+            "Preço observado (EUA)": "A partir de $1,399 / Amazon $1,777.16",
           },
           {
             GPU: "RTX 5080",
             VRAM: "16 GB",
             "Velocidade (7B Q4_0)": "182.0 tok/s",
-            "Preço observado (EUA)": "A partir de $1,450 / Amazon $2,395",
+            "Preço observado (EUA)": "A partir de $1,999 / Amazon $2,395",
           },
           {
             GPU: "RTX 3090 (usada)",
@@ -1536,7 +1536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 4090",
             VRAM: "24 GB",
             "Velocidade (7B Q4_0)": "186.2 tok/s",
-            "Preço observado (EUA)": "Nova de $2,083.48 / usada vendida $2,575–3,010",
+            "Preço observado (EUA)": "Nova de $4,799 / usada vendida $2,575–3,010",
           },
           {
             GPU: "RX 7900 XTX",
@@ -1548,7 +1548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5090",
             VRAM: "32 GB",
             "Velocidade (7B Q4_0)": "290.0 tok/s",
-            "Preço observado (EUA)": "Nova de $4,920.99 / usada vendida $5,660–6,200",
+            "Preço observado (EUA)": "Nova de $6,999 / usada vendida $5,660–6,200",
           },
         ],
         columns: ["GPU","VRAM","Velocidade (7B Q4_0)","Preço observado (EUA)"],
@@ -1566,9 +1566,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "mid",
         title: "Faixa de 16 GB: modelos médios",
         content: [
-          "**RTX 5060 Ti (16 GB):** 90.9 tok/s no teste 7B, geração mais lenta que a RTX 5070 de 12 GB, mas com 4 GB a mais de capacidade. O menor preço pedido por uma placa nova era $617.99 em 11 de outubro de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), e na Amazon EUA ela custava $769.99 em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
-          "**RTX 5070 Ti (16 GB):** 176.9 tok/s. A [heise](https://heise.de/-11142989) informou em 2026-01-15 que os fabricantes de placas esperam que a Nvidia a descontinue, e a NVIDIA respondeu que continuaria enviando todos os modelos GeForce ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). O menor preço pedido por uma placa nova era $1,007.98 em 11 de outubro de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), e na Amazon EUA ela custava $1,777.16 em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). A NVIDIA indica potência gráfica total de 300 W.",
-          "**RTX 5080 (16 GB):** 182.0 tok/s, nova a partir de $1,450 de preço pedido em 11 de outubro e a $2,395 na Amazon EUA em 7 de novembro, contra um MSRP de $999 (fontes acima). Tem os mesmos 16 GB da RTX 5070 Ti e cerca de 3% mais de velocidade de geração 7B nesses resultados; a diferença maior está no processamento do prompt (8,297 contra 6,952 tok/s).",
+          "**RTX 5060 Ti (16 GB):** 90.9 tok/s no teste 7B, geração mais lenta que a RTX 5070 de 12 GB, mas com 4 GB a mais de capacidade. O menor preço pedido por uma placa nova era $829 em 21 de dezembro de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), e na Amazon EUA ela custava $769.99 em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
+          "**RTX 5070 Ti (16 GB):** 176.9 tok/s. A [heise](https://heise.de/-11142989) informou em 2026-01-15 que os fabricantes de placas esperam que a Nvidia a descontinue, e a NVIDIA respondeu que continuaria enviando todos os modelos GeForce ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). O menor preço pedido por uma placa nova era $1,399 em 21 de dezembro de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), e na Amazon EUA ela custava $1,777.16 em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). A NVIDIA indica potência gráfica total de 300 W.",
+          "**RTX 5080 (16 GB):** 182.0 tok/s, nova a partir de $1,999 de preço pedido em 21 de dezembro e a $2,395 na Amazon EUA em 7 de novembro, contra um MSRP de $999 (fontes acima). Tem os mesmos 16 GB da RTX 5070 Ti e cerca de 3% mais de velocidade de geração 7B nesses resultados; a diferença maior está no processamento do prompt (8,297 contra 6,952 tok/s).",
           "**O gpt-oss-20b cabe em 16 GB:** a [OpenAI informa](https://github.com/openai/gpt-oss) que ele roda com 16 GB de memória (21B de parâmetros totais, 3.6B ativos).",
         ],
       },
@@ -1576,9 +1576,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "high",
         title: "24 GB ou mais: modelos da classe 30B e 70B",
         content: [
-          "**RTX 4090 (24 GB):** 186.2 tok/s e 11,993 tok/s de processamento do prompt, a placa de 24 GB mais rápida nesses resultados. O menor preço pedido por uma placa nova era $2,083.48 em 11 de outubro ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que avisa que o valor pode não estar atualizado), e a Amazon EUA mostrava $4,799.99 em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599. As vendas usadas concluídas ficaram em $2,575–3,010 (mediana $2,860; 216 vendas, outubro de 2026), segundo o [rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
+          "**RTX 4090 (24 GB):** 186.2 tok/s e 11,993 tok/s de processamento do prompt, a placa de 24 GB mais rápida nesses resultados. O menor preço pedido por uma placa nova era $4,799 em 21 de dezembro ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), e a Amazon EUA mostrava $4,799.99 em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599. As vendas usadas concluídas ficaram em $2,575–3,010 (mediana $2,860; 216 vendas, outubro de 2026), segundo o [rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
           "**RTX 3090 (24 GB), usada:** 158.2 tok/s, cerca de 85% da RTX 4090, mas o processamento do prompt é menos da metade (5,175 contra 11,993 tok/s). As vendas usadas concluídas ficaram em $1,500–1,725 (mediana $1,650; 225 vendas no eBay EUA, 13 a 23 de novembro de 2026) segundo o mesmo rastreador.",
-          "**RTX 5090 (32 GB):** 290.0 tok/s, a placa mais rápida da tabela. Novas, eram oferecidas a partir de $4,920.99 em 11 de outubro ($7,799.98 na Amazon EUA em 7 de novembro) contra um MSRP de $1,999, e as vendas usadas concluídas ficaram em $5,660–6,200 (mediana $6,000; 111 vendas no eBay EUA, 6 a 25 de novembro de 2026). A NVIDIA indica [575 W de potência gráfica total e 1,000 W de potência de sistema necessária](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) para a configuração de referência.",
+          "**RTX 5090 (32 GB):** 290.0 tok/s, a placa mais rápida da tabela. Novas, eram oferecidas a partir de $6,999 em 21 de dezembro ($7,799.98 na Amazon EUA em 7 de novembro) contra um MSRP de $1,999, e as vendas usadas concluídas ficaram em $5,660–6,200 (mediana $6,000; 111 vendas no eBay EUA, 6 a 25 de novembro de 2026). A NVIDIA indica [575 W de potência gráfica total e 1,000 W de potência de sistema necessária](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) para a configuração de referência.",
           "**48 GB ou mais:** modelos da classe 70B em Q4 precisam de cerca de 43 GB só para os pesos ([Ollama](https://ollama.com/library/llama3.3) informa um download de 43 GB para llama3.3:70b), então exigem duas placas de 24 GB ou uma placa profissional de 48 GB ou mais. Veja [LLMs locais com várias GPUs](/pt/local-llms/multi-gpu-local-llms).",
           "**Segurança elétrica:** GPUs de alta potência consomem muita corrente de forma contínua. Siga as instruções do fabricante da placa sobre fonte e cabos, encaixe totalmente os conectores de energia e consulte um eletricista qualificado sobre a capacidade do circuito. Este guia não é orientação de segurança elétrica.",
         ],
@@ -1686,7 +1686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "A RTX 4090 ainda vale a pena para LLMs locais?",
-            a: "Depende do preço que você consegue. A RTX 4090 oferece 24 GB e 186.2 tok/s no teste 7B, mas as novas eram oferecidas a partir de $2,083.48 em 11 de outubro de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que avisa que o valor pode não estar atualizado) e a $4,799.99 na Amazon EUA em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599; usadas foram vendidas por $2,575–3,010 em outubro ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Uma RTX 3090 usada (cerca de $1,500–1,725, 158.2 tok/s) dá os mesmos 24 GB por menos, com processamento de prompt mais lento. A RTX 4090 faz sentido principalmente se você precisa desse processamento de prompt mais rápido.",
+            a: "Depende do preço que você consegue. A RTX 4090 oferece 24 GB e 186.2 tok/s no teste 7B, mas as novas eram oferecidas a partir de $4,799 em 21 de dezembro de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) e a $4,799.99 na Amazon EUA em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599; usadas foram vendidas por $2,575–3,010 em outubro ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Uma RTX 3090 usada (cerca de $1,500–1,725, 158.2 tok/s) dá os mesmos 24 GB por menos, com processamento de prompt mais lento. A RTX 4090 faz sentido principalmente se você precisa desse processamento de prompt mais rápido.",
           },
           {
             q: "Uma RTX 3090 usada ainda é uma boa escolha para LLMs locais?",
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Qual GPU tem 32 GB de VRAM para LLMs locais?",
-            a: "A RTX 5090 (32 GB GDDR7) é a placa GeForce com mais VRAM nessas fontes; ela gera 290.0 tok/s no teste 7B. A NVIDIA indica 575 W de potência gráfica total e 1,000 W de potência de sistema necessária, e o menor preço pedido acompanhado por uma placa nova em 11 de outubro de 2026 foi $4,920.99, contra um MSRP de $1,999. Os 8 GB extras sobre 24 GB servem principalmente para quantização mais fiel ou mais contexto em modelos de ~32B (estimativa); modelos da classe 70B ainda precisam de cerca de 43 GB.",
+            a: "A RTX 5090 (32 GB GDDR7) é a placa GeForce com mais VRAM nessas fontes; ela gera 290.0 tok/s no teste 7B. A NVIDIA indica 575 W de potência gráfica total e 1,000 W de potência de sistema necessária, e o menor preço pedido acompanhado por uma placa nova em 21 de dezembro de 2026 foi $6,999, contra um MSRP de $1,999. Os 8 GB extras sobre 24 GB servem principalmente para quantização mais fiel ou mais contexto em modelos de ~32B (estimativa); modelos da classe 70B ainda precisam de cerca de 43 GB.",
           },
         ],
       },
@@ -1736,7 +1736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp discussion #10879: desempenho com Vulkan](https://github.com/ggml-org/llama.cpp/discussions/10879) -- resultados enviados por usuários para AMD, Intel e NVIDIA.",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- valores de MSRP e vendas concluídas no eBay (atualizado em 2026-11-27; RTX 3090 usada: 13 a 23 de novembro de 2026; RTX 5090 usada: 6 a 25 de novembro de 2026).",
           "[heise: Graphics card prices skyrocket, GeForce RTX 5070 Ti disappears](https://heise.de/-11142989) -- relato de disponibilidade (2026-01-15).",
-          "[BuySellRAM: NVIDIA consumer GPU market update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- menores preços pedidos nos EUA (11 de outubro de 2026).",
+          "[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) -- menores preços pedidos nos EUA (21 de dezembro de 2026).",
           "[GeekyInc: Best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/) -- preços de placas novas na Amazon EUA e medianas de preços pedidos de usadas no eBay EUA (7 de novembro de 2026).",
           "[InsiderLLM: Used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) -- vendas concluídas no eBay EUA de RTX 3060 e RTX 3090 usadas.",
           "[Notebookcheck: Nvidia says RTX 50 series shipments continue](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html) -- declaração da NVIDIA (2026-01-16).",
@@ -1799,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "A RTX 4090 ainda vale a pena para LLMs locais?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Depende do preço que você consegue. A RTX 4090 oferece 24 GB e 186.2 tok/s no teste 7B, mas as novas eram oferecidas a partir de $2,083.48 em 11 de outubro de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que avisa que o valor pode não estar atualizado) e a $4,799.99 na Amazon EUA em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599; usadas foram vendidas por $2,575–3,010 em outubro ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Uma RTX 3090 usada (cerca de $1,500–1,725, 158.2 tok/s) dá os mesmos 24 GB por menos, com processamento de prompt mais lento. A RTX 4090 faz sentido principalmente se você precisa desse processamento de prompt mais rápido.",
+            text: "Depende do preço que você consegue. A RTX 4090 oferece 24 GB e 186.2 tok/s no teste 7B, mas as novas eram oferecidas a partir de $4,799 em 21 de dezembro de 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) e a $4,799.99 na Amazon EUA em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599; usadas foram vendidas por $2,575–3,010 em outubro ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Uma RTX 3090 usada (cerca de $1,500–1,725, 158.2 tok/s) dá os mesmos 24 GB por menos, com processamento de prompt mais lento. A RTX 4090 faz sentido principalmente se você precisa desse processamento de prompt mais rápido.",
           },
         },
         {
@@ -1839,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "Qual GPU tem 32 GB de VRAM para LLMs locais?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "A RTX 5090 (32 GB GDDR7) é a placa GeForce com mais VRAM nessas fontes; ela gera 290.0 tok/s no teste 7B. A NVIDIA indica 575 W de potência gráfica total e 1,000 W de potência de sistema necessária, e o menor preço pedido acompanhado por uma placa nova em 11 de outubro de 2026 foi $4,920.99, contra um MSRP de $1,999. Os 8 GB extras sobre 24 GB servem principalmente para quantização mais fiel ou mais contexto em modelos de ~32B (estimativa); modelos da classe 70B ainda precisam de cerca de 43 GB.",
+            text: "A RTX 5090 (32 GB GDDR7) é a placa GeForce com mais VRAM nessas fontes; ela gera 290.0 tok/s no teste 7B. A NVIDIA indica 575 W de potência gráfica total e 1,000 W de potência de sistema necessária, e o menor preço pedido acompanhado por uma placa nova em 21 de dezembro de 2026 foi $6,999, contra um MSRP de $1,999. Os 8 GB extras sobre 24 GB servem principalmente para quantização mais fiel ou mais contexto em modelos de ~32B (estimativa); modelos da classe 70B ainda precisam de cerca de 43 GB.",
           },
         },
       ],
@@ -1855,7 +1855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 1,
           name: "RTX 5070 Ti — faixa de 16 GB",
-          description: "176.9 tok/s no teste 7B; nova a partir de $1,007.98 de preço pedido (EUA, 11 de outubro de 2026).",
+          description: "176.9 tok/s no teste 7B; nova a partir de $1,399 de preço pedido (EUA, 21 de dezembro de 2026).",
         },
         {
           "@type": "ListItem",
@@ -1867,7 +1867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 3,
           name: "RTX 5090 — faixa de 32 GB",
-          description: "290.0 tok/s no teste 7B; nova a partir de $4,920.99 de preço pedido (EUA, 11 de outubro de 2026), contra um MSRP de $1,999.",
+          description: "290.0 tok/s no teste 7B; nova a partir de $6,999 de preço pedido (EUA, 21 de dezembro de 2026), contra um MSRP de $1,999.",
         },
         {
           "@type": "ListItem",
@@ -1952,8 +1952,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**VRAM zuerst wählen:** 12 GB genügen für Modelle bis etwa 14B, 16 GB für mittelgroße Modelle wie gpt-oss-20b, 24 GB für dichte Modelle um 32B und 48 GB (zwei 24-GB-Karten) für Modelle der 70B-Klasse (Schätzungen, Quantisierung der Q4-Klasse).",
           "**Der Geschwindigkeitsunterschied ist bei 7B-Modellen klein:** Die gemeldeten llama.cpp-Ergebnisse liefern 176,9 Token/s (RTX 5070 Ti, 16 GB) gegenüber 186,2 Token/s (RTX 4090, 24 GB); bei der Prompt-Verarbeitung ist der Abstand größer (6.952 gegenüber 11.993 Token/s).",
-          "**Die US-Preise für Neukarten schwanken stark:** Die niedrigsten Angebotspreise für neue Karten lagen am 11. Oktober 2026 laut [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) bei 4.920,99 US-$ für die RTX 5090 (UVP 1.999 US-$), 1.450 US-$ für die RTX 5080 (999 US-$) und 2.083,48 US-$ für die RTX 4090 (1.599 US-$). Am 7. November sah [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) bei Amazon US deutlich höhere Preise: 7.799,98, 2.395 und 4.799,99 US-$. In Deutschland weichen die Preise ab.",
-          "**Günstigster 24-GB-NVIDIA-Weg in den erfassten Daten:** Eine gebrauchte RTX 3090 für 1.500–1.725 US-$ (Median 1.650 US-$; 225 abgeschlossene US-eBay-Verkäufe, 13.–23. November 2026, gleicher Tracker) erreicht 158,2 Token/s, rund 85 % einer RTX 4090 im 7B-Test. Für die AMD RX 7900 XTX mit 24 GB lag am 7. November der Median der Angebotspreise gebrauchter Karten bei eBay US bei 1.499 US-$ (29 Angebote), neu kostete sie bei Amazon US 2.099 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); Angebotspreise sind nicht direkt mit Verkaufspreisen vergleichbar.",
+          "**Die US-Preise für Neukarten schwanken stark:** Die niedrigsten Angebotspreise für neue Karten lagen am 21. Dezember 2026 laut [Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) bei 6.999 US-$ für die RTX 5090 (UVP 1.999 US-$), 1.999 US-$ für die RTX 5080 (999 US-$) und 4.799 US-$ für die RTX 4090 (1.599 US-$). Am 7. November sah [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) bei Amazon US folgende Preise: 7.799,98, 2.395 und 4.799,99 US-$. In Deutschland weichen die Preise ab.",
+          "**Günstigster 24-GB-NVIDIA-Weg in den erfassten Daten:** Eine gebrauchte RTX 3090 für 1.500–1.725 US-$ (Median 1.650 US-$; 225 abgeschlossene US-eBay-Verkäufe, 13.–23. November 2026, InsiderLLM-Tracker) erreicht 158,2 Token/s, rund 85 % einer RTX 4090 im 7B-Test. Für die AMD RX 7900 XTX mit 24 GB lag am 7. November der Median der Angebotspreise gebrauchter Karten bei eBay US bei 1.499 US-$ (29 Angebote), neu kostete sie bei Amazon US 2.099 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); Angebotspreise sind nicht direkt mit Verkaufspreisen vergleichbar.",
           "**NVIDIA mit CUDA ist der Standardweg.** Eine AMD RX 7900 XTX erreicht im Vulkan-7B-Test die Generierungsgeschwindigkeit der RTX 4090 (182,6 gegenüber 188,0 Token/s, gleiche Tabelle), verarbeitet Prompts aber etwa 2,5-mal langsamer.",
         ],
       },
@@ -1962,7 +1962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "GPU-Stufen nach VRAM, Geschwindigkeit und beobachtetem Preis",
         content: [
           "Die Tabelle zeigt jede GPU mit VRAM, der von Entwicklern gemeldeten llama.cpp-Generierungsgeschwindigkeit bei einem 7B-Modell mit Q4_0 und der US-Preisspanne aus den unten genannten Quellen. Die Geschwindigkeiten sind keine Messungen von PromptQuorum; größere Modelle oder längerer Kontext laufen langsamer.",
-          "Die Geschwindigkeit ist die Token-Generierung (tg128) für Llama 2 7B Q4_0 mit `llama-bench -ngl 99` und ohne Flash Attention, entnommen der von Nutzern eingereichten [llama.cpp-CUDA-Tabelle](https://github.com/ggml-org/llama.cpp/discussions/15013); der Wert der RX 7900 XTX stammt aus der [llama.cpp-Vulkan-Tabelle](https://github.com/ggml-org/llama.cpp/discussions/10879). Jeder US-Preis nennt seine Grundlage. „Verkauft“ sind abgeschlossene US-eBay-Verkäufe laut InsiderLLM ([Gebraucht-GPU-Ratgeber](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17.–26. November 2026; RTX 3090, 13.–23. November; [Preistracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, Oktober; RTX 5090, 6.–25. November). „Ab“ ist der niedrigste Angebotspreis einer neuen Karte am 11. Oktober 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). „Amazon“ ist der Neupreis bei Amazon US, der Gebraucht-Median der RX 7900 XTX ein Angebotspreis bei eBay US, beides Stand 7. November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Angebots- und Verkaufspreise sind nicht gleichwertig, und keiner ist ein Angebot oder eine Zusage; prüfen Sie die aktuellen Listings.",
+          "Die Geschwindigkeit ist die Token-Generierung (tg128) für Llama 2 7B Q4_0 mit `llama-bench -ngl 99` und ohne Flash Attention, entnommen der von Nutzern eingereichten [llama.cpp-CUDA-Tabelle](https://github.com/ggml-org/llama.cpp/discussions/15013); der Wert der RX 7900 XTX stammt aus der [llama.cpp-Vulkan-Tabelle](https://github.com/ggml-org/llama.cpp/discussions/10879). Jeder US-Preis nennt seine Grundlage. „Verkauft“ sind abgeschlossene US-eBay-Verkäufe laut InsiderLLM ([Gebraucht-GPU-Ratgeber](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17.–26. November 2026; RTX 3090, 13.–23. November; [Preistracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, Oktober; RTX 5090, 6.–25. November). „Ab“ ist der niedrigste Angebotspreis einer neuen Karte am 21. Dezember 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)). „Amazon“ ist der Neupreis bei Amazon US, der Gebraucht-Median der RX 7900 XTX ein Angebotspreis bei eBay US, beides Stand 7. November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Angebots- und Verkaufspreise sind nicht gleichwertig, und keiner ist ein Angebot oder eine Zusage; prüfen Sie die aktuellen Listings.",
         ],
         rows: [
           {
@@ -1981,19 +1981,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5060 Ti",
             VRAM: "16 GB",
             "Tempo (7B Q4_0)": "90,9 Token/s",
-            "Beobachteter US-Preis": "Ab 617,99 $ / Amazon 769,99 $",
+            "Beobachteter US-Preis": "Ab 829 $ / Amazon 769,99 $",
           },
           {
             GPU: "RTX 5070 Ti",
             VRAM: "16 GB",
             "Tempo (7B Q4_0)": "176,9 Token/s",
-            "Beobachteter US-Preis": "Ab 1.007,98 $ / Amazon 1.777,16 $",
+            "Beobachteter US-Preis": "Ab 1.399 $ / Amazon 1.777,16 $",
           },
           {
             GPU: "RTX 5080",
             VRAM: "16 GB",
             "Tempo (7B Q4_0)": "182,0 Token/s",
-            "Beobachteter US-Preis": "Ab 1.450 $ / Amazon 2.395 $",
+            "Beobachteter US-Preis": "Ab 1.999 $ / Amazon 2.395 $",
           },
           {
             GPU: "RTX 3090 (gebraucht)",
@@ -2005,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 4090",
             VRAM: "24 GB",
             "Tempo (7B Q4_0)": "186,2 Token/s",
-            "Beobachteter US-Preis": "Ab 2.083,48 $ / gebr. 2.575–3.010 $ verkauft",
+            "Beobachteter US-Preis": "Ab 4.799 $ / gebr. 2.575–3.010 $ verkauft",
           },
           {
             GPU: "RX 7900 XTX",
@@ -2017,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5090",
             VRAM: "32 GB",
             "Tempo (7B Q4_0)": "290,0 Token/s",
-            "Beobachteter US-Preis": "Ab 4.920,99 $ / gebr. 5.660–6.200 $ verkauft",
+            "Beobachteter US-Preis": "Ab 6.999 $ / gebr. 5.660–6.200 $ verkauft",
           },
         ],
         columns: ["GPU","VRAM","Tempo (7B Q4_0)","Beobachteter US-Preis"],
@@ -2035,9 +2035,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "mid",
         title: "16-GB-Stufe: mittelgroße Modelle",
         content: [
-          "**RTX 5060 Ti (16 GB):** 90,9 Token/s im 7B-Test, langsamere Generierung als die RTX 5070 mit 12 GB, aber 4 GB mehr Kapazität. Der niedrigste Angebotspreis für eine neue Karte lag am 11. Oktober 2026 bei 617,99 US-$ ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), bei Amazon US kostete sie am 7. November 769,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
-          "**RTX 5070 Ti (16 GB):** 176,9 Token/s. [heise](https://heise.de/-11142989) berichtete am 2026-01-15, Kartenhersteller erwarteten, dass Nvidia sie auslaufen lässt; NVIDIA erklärte daraufhin, weiterhin alle GeForce-Modelle zu liefern ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). Der niedrigste Angebotspreis für eine neue Karte lag am 11. Oktober 2026 bei 1.007,98 US-$ ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), bei Amazon US kostete sie am 7. November 1.777,16 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA nennt eine Total Graphics Power von 300 W.",
-          "**RTX 5080 (16 GB):** 182,0 Token/s, neu ab 1.450 US-$ Angebotspreis am 11. Oktober und 2.395 US-$ bei Amazon US am 7. November, bei einer UVP von 999 US-$ (Quellen oben). Sie hat dieselben 16 GB wie die RTX 5070 Ti und in diesen Ergebnissen etwa 3 % höhere 7B-Generierungsgeschwindigkeit; der größere Unterschied liegt bei der Prompt-Verarbeitung (8.297 gegenüber 6.952 Token/s).",
+          "**RTX 5060 Ti (16 GB):** 90,9 Token/s im 7B-Test, langsamere Generierung als die RTX 5070 mit 12 GB, aber 4 GB mehr Kapazität. Der niedrigste Angebotspreis für eine neue Karte lag am 21. Dezember 2026 bei 829 US-$ ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), bei Amazon US kostete sie am 7. November 769,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
+          "**RTX 5070 Ti (16 GB):** 176,9 Token/s. [heise](https://heise.de/-11142989) berichtete am 2026-01-15, Kartenhersteller erwarteten, dass Nvidia sie auslaufen lässt; NVIDIA erklärte daraufhin, weiterhin alle GeForce-Modelle zu liefern ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). Der niedrigste Angebotspreis für eine neue Karte lag am 21. Dezember 2026 bei 1.399 US-$ ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), bei Amazon US kostete sie am 7. November 1.777,16 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA nennt eine Total Graphics Power von 300 W.",
+          "**RTX 5080 (16 GB):** 182,0 Token/s, neu ab 1.999 US-$ Angebotspreis am 21. Dezember und 2.395 US-$ bei Amazon US am 7. November, bei einer UVP von 999 US-$ (Quellen oben). Sie hat dieselben 16 GB wie die RTX 5070 Ti und in diesen Ergebnissen etwa 3 % höhere 7B-Generierungsgeschwindigkeit; der größere Unterschied liegt bei der Prompt-Verarbeitung (8.297 gegenüber 6.952 Token/s).",
           "**gpt-oss-20b passt in 16 GB:** [OpenAI gibt an](https://github.com/openai/gpt-oss), dass es mit 16 GB Speicher läuft (21B Parameter gesamt, 3,6B aktiv).",
         ],
       },
@@ -2045,9 +2045,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "high",
         title: "24 GB und mehr: Modelle der 30B- und 70B-Klasse",
         content: [
-          "**RTX 4090 (24 GB):** 186,2 Token/s und 11.993 Token/s bei der Prompt-Verarbeitung, die schnellste 24-GB-Karte in diesen Ergebnissen. Der niedrigste Angebotspreis für eine neue Karte lag am 11. Oktober bei 2.083,48 US-$ ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/); laut Bericht womöglich nicht mehr aktuell), Amazon US zeigte am 7. November 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$. Abgeschlossene Gebrauchtverkäufe lagen bei 2.575–3.010 US-$ (Median 2.860 US-$; 216 Verkäufe, Oktober 2026), laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
+          "**RTX 4090 (24 GB):** 186,2 Token/s und 11.993 Token/s bei der Prompt-Verarbeitung, die schnellste 24-GB-Karte in diesen Ergebnissen. Der niedrigste Angebotspreis für eine neue Karte lag am 21. Dezember bei 4.799 US-$ ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), Amazon US zeigte am 7. November 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$. Abgeschlossene Gebrauchtverkäufe lagen bei 2.575–3.010 US-$ (Median 2.860 US-$; 216 Verkäufe, Oktober 2026), laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
           "**RTX 3090 (24 GB), gebraucht:** 158,2 Token/s, rund 85 % der RTX 4090, aber die Prompt-Verarbeitung liegt bei weniger als der Hälfte (5.175 gegenüber 11.993 Token/s). Abgeschlossene Gebrauchtverkäufe lagen laut demselben Tracker bei 1.500–1.725 US-$ (Median 1.650 US-$; 225 US-eBay-Verkäufe, 13.–23. November 2026).",
-          "**RTX 5090 (32 GB):** 290,0 Token/s, die schnellste Karte der Tabelle. Neu wurde sie am 11. Oktober ab 4.920,99 US-$ angeboten (7.799,98 US-$ bei Amazon US am 7. November), bei einer UVP von 1.999 US-$; abgeschlossene Gebrauchtverkäufe lagen bei 5.660–6.200 US-$ (Median 6.000 US-$; 111 US-eBay-Verkäufe, 6.–25. November 2026). NVIDIA nennt für die Referenzkonfiguration [575 W Total Graphics Power und 1.000 W erforderliche Systemleistung](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/).",
+          "**RTX 5090 (32 GB):** 290,0 Token/s, die schnellste Karte der Tabelle. Neu wurde sie am 21. Dezember ab 6.999 US-$ angeboten (7.799,98 US-$ bei Amazon US am 7. November), bei einer UVP von 1.999 US-$; abgeschlossene Gebrauchtverkäufe lagen bei 5.660–6.200 US-$ (Median 6.000 US-$; 111 US-eBay-Verkäufe, 6.–25. November 2026). NVIDIA nennt für die Referenzkonfiguration [575 W Total Graphics Power und 1.000 W erforderliche Systemleistung](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/).",
           "**48 GB und mehr:** Modelle der 70B-Klasse benötigen bei Q4 allein für die Gewichte etwa 43 GB ([Ollama](https://ollama.com/library/llama3.3) nennt für llama3.3:70b einen Download von 43 GB), also zwei 24-GB-Karten oder eine Workstation-Karte mit 48 GB oder mehr. Siehe [Multi-GPU für lokale LLMs](/de/local-llms/multi-gpu-local-llms).",
           "**Elektrische Sicherheit:** Leistungsstarke GPUs ziehen dauerhaft hohe Ströme. Befolgen Sie die Netzteil- und Kabelhinweise des Kartenherstellers, stecken Sie Stromstecker vollständig ein und fragen Sie bei der Kapazität des Stromkreises eine Elektrofachkraft. Dieser Leitfaden ist keine Beratung zur elektrischen Sicherheit.",
         ],
@@ -2155,7 +2155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Lohnt sich die RTX 4090 für lokale LLMs noch?",
-            a: "Das hängt vom erzielbaren Preis ab. Die RTX 4090 bietet 24 GB und 186,2 Token/s im 7B-Test, doch neu wurde sie am 11. Oktober 2026 ab 2.083,48 US-$ angeboten ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/); laut Bericht womöglich nicht mehr aktuell) und stand am 7. November bei Amazon US für 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$; gebraucht wurde sie im Oktober für 2.575–3.010 US-$ verkauft ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Eine gebrauchte RTX 3090 (etwa 1.500–1.725 US-$, 158,2 Token/s) bietet dieselben 24 GB günstiger, bei langsamerer Prompt-Verarbeitung. Die RTX 4090 lohnt sich vor allem, wenn Sie diese schnellere Prompt-Verarbeitung brauchen.",
+            a: "Das hängt vom erzielbaren Preis ab. Die RTX 4090 bietet 24 GB und 186,2 Token/s im 7B-Test, doch neu wurde sie am 21. Dezember 2026 ab 4.799 US-$ angeboten ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) und stand am 7. November bei Amazon US für 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$; gebraucht wurde sie im Oktober für 2.575–3.010 US-$ verkauft ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Eine gebrauchte RTX 3090 (etwa 1.500–1.725 US-$, 158,2 Token/s) bietet dieselben 24 GB günstiger, bei langsamerer Prompt-Verarbeitung. Die RTX 4090 lohnt sich vor allem, wenn Sie diese schnellere Prompt-Verarbeitung brauchen.",
           },
           {
             q: "Ist eine gebrauchte RTX 3090 für lokale LLMs noch eine gute Wahl?",
@@ -2175,7 +2175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Welche GPU hat 32 GB VRAM für lokale LLMs?",
-            a: "Die RTX 5090 (32 GB GDDR7) ist in diesen Quellen die GeForce-Karte mit dem größten VRAM; sie erzeugt im 7B-Test 290,0 Token/s. NVIDIA nennt dafür 575 W Total Graphics Power und 1.000 W erforderliche Systemleistung; der niedrigste am 11. Oktober 2026 erfasste Neu-Angebotspreis lag bei 4.920,99 US-$, bei einer UVP von 1.999 US-$. Die zusätzlichen 8 GB gegenüber 24 GB bringen vor allem genauere Quantisierung oder mehr Kontext bei ~32B-Modellen (Schätzung); Modelle der 70B-Klasse brauchen weiterhin etwa 43 GB.",
+            a: "Die RTX 5090 (32 GB GDDR7) ist in diesen Quellen die GeForce-Karte mit dem größten VRAM; sie erzeugt im 7B-Test 290,0 Token/s. NVIDIA nennt dafür 575 W Total Graphics Power und 1.000 W erforderliche Systemleistung; der niedrigste am 21. Dezember 2026 erfasste Neu-Angebotspreis lag bei 6.999 US-$, bei einer UVP von 1.999 US-$. Die zusätzlichen 8 GB gegenüber 24 GB bringen vor allem genauere Quantisierung oder mehr Kontext bei ~32B-Modellen (Schätzung); Modelle der 70B-Klasse brauchen weiterhin etwa 43 GB.",
           },
         ],
       },
@@ -2205,7 +2205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp-Diskussion #10879: Leistung mit Vulkan](https://github.com/ggml-org/llama.cpp/discussions/10879) -- von Nutzern eingereichte Ergebnisse für AMD, Intel und NVIDIA.",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- UVP-Angaben und eBay-Verkaufspreise (aktualisiert am 2026-11-27; gebrauchte RTX 3090: 13.–23. November 2026; gebrauchte RTX 5090: 6.–25. November 2026).",
           "[heise: Graphics card prices skyrocket, GeForce RTX 5070 Ti disappears](https://heise.de/-11142989) -- Bericht zur Verfügbarkeit (2026-01-15).",
-          "[BuySellRAM: NVIDIA consumer GPU market update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- niedrigste US-Angebotspreise (11. Oktober 2026).",
+          "[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) -- niedrigste US-Angebotspreise (21. Dezember 2026).",
           "[GeekyInc: Best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/) -- Neupreise bei Amazon US und Mediane der Gebraucht-Angebotspreise bei eBay US (7. November 2026).",
           "[InsiderLLM: Used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) -- abgeschlossene US-eBay-Verkäufe gebrauchter RTX 3060 und RTX 3090.",
           "[Notebookcheck: Nvidia says RTX 50 series shipments continue](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html) -- Stellungnahme von NVIDIA (2026-01-16).",
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "Lohnt sich die RTX 4090 für lokale LLMs noch?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Das hängt vom erzielbaren Preis ab. Die RTX 4090 bietet 24 GB und 186,2 Token/s im 7B-Test, doch neu wurde sie am 11. Oktober 2026 ab 2.083,48 US-$ angeboten ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/); laut Bericht womöglich nicht mehr aktuell) und stand am 7. November bei Amazon US für 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$; gebraucht wurde sie im Oktober für 2.575–3.010 US-$ verkauft ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Eine gebrauchte RTX 3090 (etwa 1.500–1.725 US-$, 158,2 Token/s) bietet dieselben 24 GB günstiger, bei langsamerer Prompt-Verarbeitung. Die RTX 4090 lohnt sich vor allem, wenn Sie diese schnellere Prompt-Verarbeitung brauchen.",
+            text: "Das hängt vom erzielbaren Preis ab. Die RTX 4090 bietet 24 GB und 186,2 Token/s im 7B-Test, doch neu wurde sie am 21. Dezember 2026 ab 4.799 US-$ angeboten ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) und stand am 7. November bei Amazon US für 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$; gebraucht wurde sie im Oktober für 2.575–3.010 US-$ verkauft ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Eine gebrauchte RTX 3090 (etwa 1.500–1.725 US-$, 158,2 Token/s) bietet dieselben 24 GB günstiger, bei langsamerer Prompt-Verarbeitung. Die RTX 4090 lohnt sich vor allem, wenn Sie diese schnellere Prompt-Verarbeitung brauchen.",
           },
         },
         {
@@ -2308,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "Welche GPU hat 32 GB VRAM für lokale LLMs?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Die RTX 5090 (32 GB GDDR7) ist in diesen Quellen die GeForce-Karte mit dem größten VRAM; sie erzeugt im 7B-Test 290,0 Token/s. NVIDIA nennt dafür 575 W Total Graphics Power und 1.000 W erforderliche Systemleistung; der niedrigste am 11. Oktober 2026 erfasste Neu-Angebotspreis lag bei 4.920,99 US-$, bei einer UVP von 1.999 US-$. Die zusätzlichen 8 GB gegenüber 24 GB bringen vor allem genauere Quantisierung oder mehr Kontext bei ~32B-Modellen (Schätzung); Modelle der 70B-Klasse brauchen weiterhin etwa 43 GB.",
+            text: "Die RTX 5090 (32 GB GDDR7) ist in diesen Quellen die GeForce-Karte mit dem größten VRAM; sie erzeugt im 7B-Test 290,0 Token/s. NVIDIA nennt dafür 575 W Total Graphics Power und 1.000 W erforderliche Systemleistung; der niedrigste am 21. Dezember 2026 erfasste Neu-Angebotspreis lag bei 6.999 US-$, bei einer UVP von 1.999 US-$. Die zusätzlichen 8 GB gegenüber 24 GB bringen vor allem genauere Quantisierung oder mehr Kontext bei ~32B-Modellen (Schätzung); Modelle der 70B-Klasse brauchen weiterhin etwa 43 GB.",
           },
         },
       ],
@@ -2324,7 +2324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 1,
           name: "RTX 5070 Ti — 16-GB-Stufe",
-          description: "176,9 Token/s im 7B-Test; neu ab 1.007,98 US-$ Angebotspreis (USA, 11. Oktober 2026).",
+          description: "176,9 Token/s im 7B-Test; neu ab 1.399 US-$ Angebotspreis (USA, 21. Dezember 2026).",
         },
         {
           "@type": "ListItem",
@@ -2336,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 3,
           name: "RTX 5090 — 32-GB-Stufe",
-          description: "290,0 Token/s im 7B-Test; neu ab 4.920,99 US-$ Angebotspreis (USA, 11. Oktober 2026) bei einer UVP von 1.999 US-$.",
+          description: "290,0 Token/s im 7B-Test; neu ab 6.999 US-$ Angebotspreis (USA, 21. Dezember 2026) bei einer UVP von 1.999 US-$.",
         },
         {
           "@type": "ListItem",
@@ -2421,8 +2421,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Choisissez d’abord la VRAM :** 12 Go conviennent aux modèles jusqu’à environ 14B, 16 Go aux modèles moyens comme gpt-oss-20b, 24 Go aux modèles denses d’environ 32B et 48 Go (deux cartes de 24 Go) aux modèles de classe 70B (estimations, quantification de classe Q4).",
           "**L’écart de vitesse est faible sur les modèles 7B :** les résultats llama.cpp rapportés par des développeurs donnent 176.9 tok/s (RTX 5070 Ti, 16 Go) contre 186.2 tok/s (RTX 4090, 24 Go) ; le traitement du prompt diffère davantage (6 952 contre 11 993 tok/s).",
-          "**Les prix américains du neuf sont volatils :** le 11 octobre 2026, les prix demandés les plus bas pour une carte neuve étaient de 4 920,99 $ US pour la RTX 5090 (prix conseillé 1 999 $ US), 1 450 $ US pour la RTX 5080 (999 $ US) et 2 083,48 $ US pour la RTX 4090 (1 599 $ US), selon [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/). Le 7 novembre, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) relevait sur Amazon États-Unis des prix bien plus élevés : 7 799,98, 2 395 et 4 799,99 $ US. Les prix diffèrent en France.",
-          "**La voie NVIDIA la moins chère en 24 Go dans les données relevées :** une RTX 3090 d’occasion à 1 500–1 725 $ US (médiane 1 650 $ US ; 225 ventes conclues sur eBay États-Unis, 13-23 novembre 2026, même suivi) atteint 158.2 tok/s, soit environ 85 % d’une RTX 4090 sur le test 7B. Pour l’AMD RX 7900 XTX de 24 Go, le 7 novembre, le prix demandé médian d’occasion sur eBay États-Unis était de 1 499 $ US (29 annonces) et le neuf coûtait 2 099 $ US sur Amazon États-Unis ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)) ; un prix demandé n’est pas directement comparable à un prix de vente conclu.",
+          "**Les prix américains du neuf sont volatils :** le 21 décembre 2026, les prix demandés les plus bas pour une carte neuve étaient de 6 999 $ US pour la RTX 5090 (prix conseillé 1 999 $ US), 1 999 $ US pour la RTX 5080 (999 $ US) et 4 799 $ US pour la RTX 4090 (1 599 $ US), selon [Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices). Le 7 novembre, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) relevait sur Amazon États-Unis les prix suivants : 7 799,98, 2 395 et 4 799,99 $ US. Les prix diffèrent en France.",
+          "**La voie NVIDIA la moins chère en 24 Go dans les données relevées :** une RTX 3090 d’occasion à 1 500–1 725 $ US (médiane 1 650 $ US ; 225 ventes conclues sur eBay États-Unis, 13-23 novembre 2026, suivi InsiderLLM) atteint 158.2 tok/s, soit environ 85 % d’une RTX 4090 sur le test 7B. Pour l’AMD RX 7900 XTX de 24 Go, le 7 novembre, le prix demandé médian d’occasion sur eBay États-Unis était de 1 499 $ US (29 annonces) et le neuf coûtait 2 099 $ US sur Amazon États-Unis ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)) ; un prix demandé n’est pas directement comparable à un prix de vente conclu.",
           "**NVIDIA avec CUDA est la voie par défaut.** Une AMD RX 7900 XTX égale la vitesse de génération de la RTX 4090 sur le test 7B Vulkan (182.6 contre 188.0 tok/s, même tableau), mais traite les prompts environ 2.5 fois plus lentement.",
         ],
       },
@@ -2431,7 +2431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Paliers de GPU selon la VRAM, la vitesse et le prix observé",
         content: [
           "Le tableau liste chaque GPU avec sa VRAM, sa vitesse de génération llama.cpp rapportée par des développeurs sur un modèle 7B Q4_0 et la fourchette de prix américaine relevée dans les sources ci-dessous. Les vitesses ne sont pas des mesures de PromptQuorum ; les modèles plus grands ou un contexte plus long vont plus lentement.",
-          "La vitesse correspond à la génération de tokens (tg128) de Llama 2 7B Q4_0 avec `llama-bench -ngl 99` et sans flash attention, tirée du [tableau CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) alimenté par les utilisateurs ; la valeur de la RX 7900 XTX provient du [tableau Vulkan de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/10879). Chaque prix américain précise sa base. « Vendue » désigne les ventes conclues sur eBay États-Unis rapportées par InsiderLLM ([guide des GPU d’occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) : RTX 3060, 17-26 novembre 2026 ; RTX 3090, 13-23 novembre ; [suivi des prix](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) : RTX 4090, octobre ; RTX 5090, 6-25 novembre). « Dès » désigne le prix demandé le plus bas pour une carte neuve le 11 octobre 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). « Amazon » désigne le prix du neuf sur Amazon États-Unis, et la médiane d’occasion de la RX 7900 XTX est un prix demandé sur eBay États-Unis, tous deux au 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Prix demandés et ventes conclues ne sont pas équivalents, et aucun n’est une offre ou une garantie ; vérifiez les annonces actuelles.",
+          "La vitesse correspond à la génération de tokens (tg128) de Llama 2 7B Q4_0 avec `llama-bench -ngl 99` et sans flash attention, tirée du [tableau CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) alimenté par les utilisateurs ; la valeur de la RX 7900 XTX provient du [tableau Vulkan de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/10879). Chaque prix américain précise sa base. « Vendue » désigne les ventes conclues sur eBay États-Unis rapportées par InsiderLLM ([guide des GPU d’occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) : RTX 3060, 17-26 novembre 2026 ; RTX 3090, 13-23 novembre ; [suivi des prix](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) : RTX 4090, octobre ; RTX 5090, 6-25 novembre). « Dès » désigne le prix demandé le plus bas pour une carte neuve le 21 décembre 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)). « Amazon » désigne le prix du neuf sur Amazon États-Unis, et la médiane d’occasion de la RX 7900 XTX est un prix demandé sur eBay États-Unis, tous deux au 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Prix demandés et ventes conclues ne sont pas équivalents, et aucun n’est une offre ou une garantie ; vérifiez les annonces actuelles.",
         ],
         rows: [
           {
@@ -2445,19 +2445,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5060 Ti",
             VRAM: "16 Go",
             "Vitesse (7B Q4_0)": "90.9 tok/s",
-            "Prix observé (É.-U.)": "Dès 617,99 $ / Amazon 769,99 $",
+            "Prix observé (É.-U.)": "Dès 829 $ / Amazon 769,99 $",
           },
           {
             GPU: "RTX 5070 Ti",
             VRAM: "16 Go",
             "Vitesse (7B Q4_0)": "176.9 tok/s",
-            "Prix observé (É.-U.)": "Dès 1 007,98 $ / Amazon 1 777,16 $",
+            "Prix observé (É.-U.)": "Dès 1 399 $ / Amazon 1 777,16 $",
           },
           {
             GPU: "RTX 5080",
             VRAM: "16 Go",
             "Vitesse (7B Q4_0)": "182.0 tok/s",
-            "Prix observé (É.-U.)": "Dès 1 450 $ / Amazon 2 395 $",
+            "Prix observé (É.-U.)": "Dès 1 999 $ / Amazon 2 395 $",
           },
           {
             GPU: "RTX 3090 (occasion)",
@@ -2469,14 +2469,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 4090",
             VRAM: "24 Go",
             "Vitesse (7B Q4_0)": "186.2 tok/s",
-            "Prix observé (É.-U.)": "Dès 2 083,48 $ / occ. vendue 2 575–3 010 $",
+            "Prix observé (É.-U.)": "Dès 4 799 $ / occ. vendue 2 575–3 010 $",
           },
           { GPU: "RX 7900 XTX", VRAM: "24 Go", "Vitesse (7B Q4_0)": "182.6 tok/s (Vulkan)", "Prix observé (É.-U.)": "Amazon 2 099 $ / occ. médiane demandée 1 499 $" },
           {
             GPU: "RTX 5090",
             VRAM: "32 Go",
             "Vitesse (7B Q4_0)": "290.0 tok/s",
-            "Prix observé (É.-U.)": "Dès 4 920,99 $ / occ. vendue 5 660–6 200 $",
+            "Prix observé (É.-U.)": "Dès 6 999 $ / occ. vendue 5 660–6 200 $",
           },
         ],
         columns: ["GPU","VRAM","Vitesse (7B Q4_0)","Prix observé (É.-U.)"],
@@ -2494,9 +2494,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "mid",
         title: "Palier 16 Go : modèles de taille moyenne",
         content: [
-          "**RTX 5060 Ti (16 Go) :** 90.9 tok/s sur le test 7B, génération plus lente que la RTX 5070 de 12 Go mais avec 4 Go de capacité en plus. Le prix demandé le plus bas pour une carte neuve était de 617,99 $ US le 11 octobre 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), et elle coûtait 769,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
-          "**RTX 5070 Ti (16 Go) :** 176.9 tok/s. [heise](https://heise.de/-11142989) a rapporté le 2026-01-15 que les fabricants de cartes s’attendaient à ce que Nvidia l’arrête ; NVIDIA a répondu qu’il continuerait à livrer toutes les références GeForce ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). Le prix demandé le plus bas pour une carte neuve était de 1 007,98 $ US le 11 octobre 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), et elle coûtait 1 777,16 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA indique une puissance graphique totale de 300 W.",
-          "**RTX 5080 (16 Go) :** 182.0 tok/s, neuve dès 1 450 $ US en prix demandé le 11 octobre et 2 395 $ US sur Amazon États-Unis le 7 novembre, contre un prix conseillé de 999 $ US (sources ci-dessus). Elle offre les mêmes 16 Go que la RTX 5070 Ti et environ 3 % de vitesse de génération 7B en plus dans ces résultats ; l’écart principal porte sur le traitement du prompt (8 297 contre 6 952 tok/s).",
+          "**RTX 5060 Ti (16 Go) :** 90.9 tok/s sur le test 7B, génération plus lente que la RTX 5070 de 12 Go mais avec 4 Go de capacité en plus. Le prix demandé le plus bas pour une carte neuve était de 829 $ US le 21 décembre 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), et elle coûtait 769,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
+          "**RTX 5070 Ti (16 Go) :** 176.9 tok/s. [heise](https://heise.de/-11142989) a rapporté le 2026-01-15 que les fabricants de cartes s’attendaient à ce que Nvidia l’arrête ; NVIDIA a répondu qu’il continuerait à livrer toutes les références GeForce ([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). Le prix demandé le plus bas pour une carte neuve était de 1 399 $ US le 21 décembre 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), et elle coûtait 1 777,16 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA indique une puissance graphique totale de 300 W.",
+          "**RTX 5080 (16 Go) :** 182.0 tok/s, neuve dès 1 999 $ US en prix demandé le 21 décembre et 2 395 $ US sur Amazon États-Unis le 7 novembre, contre un prix conseillé de 999 $ US (sources ci-dessus). Elle offre les mêmes 16 Go que la RTX 5070 Ti et environ 3 % de vitesse de génération 7B en plus dans ces résultats ; l’écart principal porte sur le traitement du prompt (8 297 contre 6 952 tok/s).",
           "**gpt-oss-20b tient en 16 Go :** [OpenAI indique](https://github.com/openai/gpt-oss) qu’il fonctionne avec 16 Go de mémoire (21B de paramètres au total, 3.6B actifs).",
         ],
       },
@@ -2504,9 +2504,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "high",
         title: "24 Go et plus : modèles de classe 30B et 70B",
         content: [
-          "**RTX 4090 (24 Go) :** 186.2 tok/s et 11 993 tok/s de traitement du prompt, la carte de 24 Go la plus rapide de ces résultats. Le prix demandé le plus bas pour une carte neuve était de 2 083,48 $ US le 11 octobre ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), qui précise que ce chiffre n’est peut-être plus à jour), et Amazon États-Unis affichait 4 799,99 $ US le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US. Les ventes d’occasion conclues allaient de 2 575 à 3 010 $ US (médiane 2 860 $ US ; 216 ventes, octobre 2026), selon le [suivi d’InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
+          "**RTX 4090 (24 Go) :** 186.2 tok/s et 11 993 tok/s de traitement du prompt, la carte de 24 Go la plus rapide de ces résultats. Le prix demandé le plus bas pour une carte neuve était de 4 799 $ US le 21 décembre ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), et Amazon États-Unis affichait 4 799,99 $ US le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US. Les ventes d’occasion conclues allaient de 2 575 à 3 010 $ US (médiane 2 860 $ US ; 216 ventes, octobre 2026), selon le [suivi d’InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/).",
           "**RTX 3090 (24 Go), d’occasion :** 158.2 tok/s, environ 85 % de la RTX 4090, mais le traitement du prompt est inférieur de plus de moitié (5 175 contre 11 993 tok/s). Les ventes d’occasion conclues se situaient à 1 500–1 725 $ US (médiane 1 650 $ US ; 225 ventes sur eBay États-Unis, 13-23 novembre 2026) selon le même suivi.",
-          "**RTX 5090 (32 Go) :** 290.0 tok/s, la carte la plus rapide du tableau. Neuve, elle était proposée dès 4 920,99 $ US le 11 octobre (7 799,98 $ US sur Amazon États-Unis le 7 novembre), pour un prix conseillé de 1 999 $ US ; les ventes d’occasion conclues se situaient à 5 660–6 200 $ US (médiane 6 000 $ US ; 111 ventes sur eBay États-Unis, 6-25 novembre 2026). NVIDIA indique [575 W de puissance graphique totale et 1 000 W de puissance système requise](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) pour la configuration de référence.",
+          "**RTX 5090 (32 Go) :** 290.0 tok/s, la carte la plus rapide du tableau. Neuve, elle était proposée dès 6 999 $ US le 21 décembre (7 799,98 $ US sur Amazon États-Unis le 7 novembre), pour un prix conseillé de 1 999 $ US ; les ventes d’occasion conclues se situaient à 5 660–6 200 $ US (médiane 6 000 $ US ; 111 ventes sur eBay États-Unis, 6-25 novembre 2026). NVIDIA indique [575 W de puissance graphique totale et 1 000 W de puissance système requise](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) pour la configuration de référence.",
           "**48 Go et plus :** les modèles de classe 70B en Q4 exigent environ 43 Go rien que pour les poids ([Ollama](https://ollama.com/library/llama3.3) indique 43 Go de téléchargement pour llama3.3:70b) ; il faut donc deux cartes de 24 Go ou une carte professionnelle de 48 Go ou plus. Voir [LLM locaux multi-GPU](/fr/local-llms/multi-gpu-local-llms).",
           "**Sécurité électrique :** les GPU de forte puissance appellent un courant élevé et soutenu. Suivez les consignes d’alimentation et de câblage du fabricant de la carte, enfoncez complètement les connecteurs d’alimentation et demandez à un électricien qualifié ce que supporte votre circuit. Ce guide ne constitue pas un conseil de sécurité électrique.",
         ],
@@ -2614,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "La RTX 4090 vaut-elle encore l’achat pour les LLM locaux ?",
-            a: "Cela dépend du prix obtenu. La RTX 4090 offre 24 Go et 186.2 tok/s sur le test 7B, mais neuve elle était proposée dès 2 083,48 $ US le 11 octobre 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), qui précise que ce chiffre n’est peut-être plus à jour) et affichée 4 799,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US ; d’occasion, elle s’est vendue 2 575–3 010 $ US en octobre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Une RTX 3090 d’occasion (environ 1 500–1 725 $ US, 158.2 tok/s) offre les mêmes 24 Go pour moins cher, avec un traitement du prompt plus lent. La RTX 4090 se justifie surtout si vous avez besoin de ce traitement du prompt plus rapide.",
+            a: "Cela dépend du prix obtenu. La RTX 4090 offre 24 Go et 186.2 tok/s sur le test 7B, mais neuve elle était proposée dès 4 799 $ US le 21 décembre 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) et affichée 4 799,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US ; d’occasion, elle s’est vendue 2 575–3 010 $ US en octobre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Une RTX 3090 d’occasion (environ 1 500–1 725 $ US, 158.2 tok/s) offre les mêmes 24 Go pour moins cher, avec un traitement du prompt plus lent. La RTX 4090 se justifie surtout si vous avez besoin de ce traitement du prompt plus rapide.",
           },
           {
             q: "Une RTX 3090 d’occasion reste-t-elle un bon choix pour les LLM locaux ?",
@@ -2634,7 +2634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Quel GPU offre 32 Go de VRAM pour les LLM locaux ?",
-            a: "La RTX 5090 (32 Go GDDR7) est la carte GeForce dotée de la plus grande VRAM dans ces sources ; elle génère 290.0 tok/s sur le test 7B. NVIDIA indique 575 W de puissance graphique totale et 1 000 W de puissance système requise, et le prix demandé le plus bas relevé pour une carte neuve le 11 octobre 2026 était de 4 920,99 $ US, pour un prix conseillé de 1 999 $ US. Les 8 Go de plus par rapport à 24 Go servent surtout à une quantification plus fidèle ou à plus de contexte sur des modèles d’environ 32B (estimation) ; les modèles de classe 70B demandent toujours environ 43 Go.",
+            a: "La RTX 5090 (32 Go GDDR7) est la carte GeForce dotée de la plus grande VRAM dans ces sources ; elle génère 290.0 tok/s sur le test 7B. NVIDIA indique 575 W de puissance graphique totale et 1 000 W de puissance système requise, et le prix demandé le plus bas relevé pour une carte neuve le 21 décembre 2026 était de 6 999 $ US, pour un prix conseillé de 1 999 $ US. Les 8 Go de plus par rapport à 24 Go servent surtout à une quantification plus fidèle ou à plus de contexte sur des modèles d’environ 32B (estimation) ; les modèles de classe 70B demandent toujours environ 43 Go.",
           },
         ],
       },
@@ -2664,7 +2664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp discussion #10879 : performances avec Vulkan](https://github.com/ggml-org/llama.cpp/discussions/10879) -- résultats soumis par les utilisateurs pour AMD, Intel et NVIDIA.",
           "[InsiderLLM : NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- prix conseillés et ventes conclues sur eBay (mis à jour le 2026-11-27 ; RTX 3090 d’occasion : 13-23 novembre 2026 ; RTX 5090 d’occasion : 6-25 novembre 2026).",
           "[heise : Graphics card prices skyrocket, GeForce RTX 5070 Ti disappears](https://heise.de/-11142989) -- rapport sur la disponibilité (2026-01-15).",
-          "[BuySellRAM : NVIDIA consumer GPU market update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- prix demandés les plus bas aux États-Unis (11 octobre 2026).",
+          "[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) -- prix demandés les plus bas aux États-Unis (21 décembre 2026).",
           "[GeekyInc : Best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/) -- prix du neuf sur Amazon États-Unis et médianes des prix demandés d’occasion sur eBay États-Unis (7 novembre 2026).",
           "[InsiderLLM : Used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) -- ventes conclues sur eBay États-Unis pour les RTX 3060 et RTX 3090 d’occasion.",
           "[Notebookcheck : Nvidia says RTX 50 series shipments continue](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html) -- déclaration de NVIDIA (2026-01-16).",
@@ -2727,7 +2727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "La RTX 4090 vaut-elle encore l’achat pour les LLM locaux ?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Cela dépend du prix obtenu. La RTX 4090 offre 24 Go et 186.2 tok/s sur le test 7B, mais neuve elle était proposée dès 2 083,48 $ US le 11 octobre 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), qui précise que ce chiffre n’est peut-être plus à jour) et affichée 4 799,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US ; d’occasion, elle s’est vendue 2 575–3 010 $ US en octobre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Une RTX 3090 d’occasion (environ 1 500–1 725 $ US, 158.2 tok/s) offre les mêmes 24 Go pour moins cher, avec un traitement du prompt plus lent. La RTX 4090 se justifie surtout si vous avez besoin de ce traitement du prompt plus rapide.",
+            text: "Cela dépend du prix obtenu. La RTX 4090 offre 24 Go et 186.2 tok/s sur le test 7B, mais neuve elle était proposée dès 4 799 $ US le 21 décembre 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)) et affichée 4 799,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US ; d’occasion, elle s’est vendue 2 575–3 010 $ US en octobre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Une RTX 3090 d’occasion (environ 1 500–1 725 $ US, 158.2 tok/s) offre les mêmes 24 Go pour moins cher, avec un traitement du prompt plus lent. La RTX 4090 se justifie surtout si vous avez besoin de ce traitement du prompt plus rapide.",
           },
         },
         {
@@ -2767,7 +2767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "Quel GPU offre 32 Go de VRAM pour les LLM locaux ?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "La RTX 5090 (32 Go GDDR7) est la carte GeForce dotée de la plus grande VRAM dans ces sources ; elle génère 290.0 tok/s sur le test 7B. NVIDIA indique 575 W de puissance graphique totale et 1 000 W de puissance système requise, et le prix demandé le plus bas relevé pour une carte neuve le 11 octobre 2026 était de 4 920,99 $ US, pour un prix conseillé de 1 999 $ US. Les 8 Go de plus par rapport à 24 Go servent surtout à une quantification plus fidèle ou à plus de contexte sur des modèles d’environ 32B (estimation) ; les modèles de classe 70B demandent toujours environ 43 Go.",
+            text: "La RTX 5090 (32 Go GDDR7) est la carte GeForce dotée de la plus grande VRAM dans ces sources ; elle génère 290.0 tok/s sur le test 7B. NVIDIA indique 575 W de puissance graphique totale et 1 000 W de puissance système requise, et le prix demandé le plus bas relevé pour une carte neuve le 21 décembre 2026 était de 6 999 $ US, pour un prix conseillé de 1 999 $ US. Les 8 Go de plus par rapport à 24 Go servent surtout à une quantification plus fidèle ou à plus de contexte sur des modèles d’environ 32B (estimation) ; les modèles de classe 70B demandent toujours environ 43 Go.",
           },
         },
       ],
@@ -2783,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 1,
           name: "RTX 5070 Ti — palier 16 Go",
-          description: "176.9 tok/s sur le test 7B ; neuve dès 1 007,98 $ US en prix demandé (États-Unis, 11 octobre 2026).",
+          description: "176.9 tok/s sur le test 7B ; neuve dès 1 399 $ US en prix demandé (États-Unis, 21 décembre 2026).",
         },
         {
           "@type": "ListItem",
@@ -2795,7 +2795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 3,
           name: "RTX 5090 — palier 32 Go",
-          description: "290.0 tok/s sur le test 7B ; neuve dès 4 920,99 $ US en prix demandé (États-Unis, 11 octobre 2026), pour un prix conseillé de 1 999 $ US.",
+          description: "290.0 tok/s sur le test 7B ; neuve dès 6 999 $ US en prix demandé (États-Unis, 21 décembre 2026), pour un prix conseillé de 1 999 $ US.",
         },
         {
           "@type": "ListItem",
@@ -2874,8 +2874,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**まずVRAMで選ぶ：** 12 GBは約14Bまで、16 GBはgpt-oss-20bなどの中型、24 GBは約32Bの密モデル、48 GB（24 GBカード2枚）は70B級が目安です（推定、Q4級の量子化）。",
           "**7Bモデルでは速度差が小さい：** 開発者報告のllama.cpp結果は、RTX 5070 Ti（16 GB）が176.9 tok/s、RTX 4090（24 GB）が186.2 tok/sです。プロンプト処理の差は大きく、6,952 tok/sと11,993 tok/sです。",
-          "**米国の新品価格は変動が大きい：** [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)によると、2026年10月11日の新品の最安提示価格は、RTX 5090が$4,920.99（希望小売価格$1,999）、RTX 5080が$1,450（$999）、RTX 4090が$2,083.48（$1,599）です。11月7日に[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)が確認した米Amazonの価格はさらに高く、順に$7,799.98、$2,395、$4,799.99でした。価格は米国市場のもので、日本では異なります。",
-          "**追跡データで最も安い24 GBのNVIDIAの選択肢：** 中古のRTX 3090は$1,500–1,725（中央値$1,650、eBay米国の成約225件、2026年11月13～23日、同じトラッカー）で、7Bテストは158.2 tok/s、RTX 4090の約85%です。AMDの24 GBカードRX 7900 XTXは、11月7日時点でeBay米国の中古の提示価格中央値が$1,499（29件）、米Amazonの新品が$2,099でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。提示価格は成約価格とそのまま比較できません。",
+          "**米国の新品価格は変動が大きい：** [Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)によると、2026年12月21日の新品の最安提示価格は、RTX 5090が$6,999（希望小売価格$1,999）、RTX 5080が$1,999（$999）、RTX 4090が$4,799（$1,599）です。11月7日に[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)が確認した米Amazonの価格は順に$7,799.98、$2,395、$4,799.99でした。価格は米国市場のもので、日本では異なります。",
+          "**追跡データで最も安い24 GBのNVIDIAの選択肢：** 中古のRTX 3090は$1,500–1,725（中央値$1,650、eBay米国の成約225件、2026年11月13～23日、InsiderLLMのトラッカー）で、7Bテストは158.2 tok/s、RTX 4090の約85%です。AMDの24 GBカードRX 7900 XTXは、11月7日時点でeBay米国の中古の提示価格中央値が$1,499（29件）、米Amazonの新品が$2,099でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。提示価格は成約価格とそのまま比較できません。",
           "**NVIDIAとCUDAが標準的な選択です。** AMD RX 7900 XTXはVulkanの7Bテストで生成速度がRTX 4090並み（182.6対188.0 tok/s、同じ表）ですが、プロンプト処理は約2.5倍遅くなります。",
         ],
       },
@@ -2884,18 +2884,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "VRAM・速度・観測価格によるGPU区分",
         content: [
           "表は各GPUについて、VRAM、開発者が報告した7B Q4_0モデルでのllama.cpp生成速度、下記の出典で確認した米国の価格帯を示します。速度はPromptQuorumの計測値ではありません。大きなモデルや長いコンテキストでは遅くなります。",
-          "速度は、Llama 2 7B Q4_0の生成（tg128）で、`llama-bench -ngl 99`・Flash Attentionなしの結果です。ユーザー投稿の[llama.cpp CUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)から取得しました。RX 7900 XTXの値は[llama.cpp Vulkanスコアボード](https://github.com/ggml-org/llama.cpp/discussions/10879)によります。米国の価格には基準を示しています。「成約」はInsiderLLMが掲載するeBay米国の成約です（[中古GPUガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)：RTX 3060は2026年11月17～26日、RTX 3090は11月13～23日。[価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)：RTX 4090は10月、RTX 5090は11月6～25日）。「新品最安」は2026年10月11日の新品の最安提示価格です（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。「Amazon」は米Amazonの新品価格、RX 7900 XTXの中古中央値はeBay米国の提示価格で、いずれも11月7日時点です（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。提示価格と成約価格は同じ基準ではなく、販売の申し出や保証でもありません。最新の掲載を確認してください。",
+          "速度は、Llama 2 7B Q4_0の生成（tg128）で、`llama-bench -ngl 99`・Flash Attentionなしの結果です。ユーザー投稿の[llama.cpp CUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)から取得しました。RX 7900 XTXの値は[llama.cpp Vulkanスコアボード](https://github.com/ggml-org/llama.cpp/discussions/10879)によります。米国の価格には基準を示しています。「成約」はInsiderLLMが掲載するeBay米国の成約です（[中古GPUガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)：RTX 3060は2026年11月17～26日、RTX 3090は11月13～23日。[価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)：RTX 4090は10月、RTX 5090は11月6～25日）。「新品最安」は2026年12月21日の新品の最安提示価格です（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)）。「Amazon」は米Amazonの新品価格、RX 7900 XTXの中古中央値はeBay米国の提示価格で、いずれも11月7日時点です（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。提示価格と成約価格は同じ基準ではなく、販売の申し出や保証でもありません。最新の掲載を確認してください。",
         ],
         rows: [
           { GPU: "RTX 3060", VRAM: "12 GB", "速度（7B Q4_0）": "75.6 tok/s", "観測価格（米国）": "中古成約 $310–350" },
           { GPU: "RTX 5070", VRAM: "12 GB", "速度（7B Q4_0）": "127.5 tok/s", "観測価格（米国）": "新品最安$725／Amazon $990" },
-          { GPU: "RTX 5060 Ti", VRAM: "16 GB", "速度（7B Q4_0）": "90.9 tok/s", "観測価格（米国）": "新品最安$617.99／Amazon $769.99" },
-          { GPU: "RTX 5070 Ti", VRAM: "16 GB", "速度（7B Q4_0）": "176.9 tok/s", "観測価格（米国）": "新品最安$1,007.98／Amazon $1,777.16" },
-          { GPU: "RTX 5080", VRAM: "16 GB", "速度（7B Q4_0）": "182.0 tok/s", "観測価格（米国）": "新品最安$1,450／Amazon $2,395" },
+          { GPU: "RTX 5060 Ti", VRAM: "16 GB", "速度（7B Q4_0）": "90.9 tok/s", "観測価格（米国）": "新品最安$829／Amazon $769.99" },
+          { GPU: "RTX 5070 Ti", VRAM: "16 GB", "速度（7B Q4_0）": "176.9 tok/s", "観測価格（米国）": "新品最安$1,399／Amazon $1,777.16" },
+          { GPU: "RTX 5080", VRAM: "16 GB", "速度（7B Q4_0）": "182.0 tok/s", "観測価格（米国）": "新品最安$1,999／Amazon $2,395" },
           { GPU: "RTX 3090（中古）", VRAM: "24 GB", "速度（7B Q4_0）": "158.2 tok/s", "観測価格（米国）": "中古成約 $1,500–1,725" },
-          { GPU: "RTX 4090", VRAM: "24 GB", "速度（7B Q4_0）": "186.2 tok/s", "観測価格（米国）": "新品最安$2,083.48／中古成約$2,575–3,010" },
+          { GPU: "RTX 4090", VRAM: "24 GB", "速度（7B Q4_0）": "186.2 tok/s", "観測価格（米国）": "新品最安$4,799／中古成約$2,575–3,010" },
           { GPU: "RX 7900 XTX", VRAM: "24 GB", "速度（7B Q4_0）": "182.6 tok/s (Vulkan)", "観測価格（米国）": "Amazon $2,099／中古提示中央値$1,499" },
-          { GPU: "RTX 5090", VRAM: "32 GB", "速度（7B Q4_0）": "290.0 tok/s", "観測価格（米国）": "新品最安$4,920.99／中古成約$5,660–6,200" },
+          { GPU: "RTX 5090", VRAM: "32 GB", "速度（7B Q4_0）": "290.0 tok/s", "観測価格（米国）": "新品最安$6,999／中古成約$5,660–6,200" },
         ],
         columns: ["GPU","VRAM","速度（7B Q4_0）","観測価格（米国）"],
       },
@@ -2912,9 +2912,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "mid",
         title: "16 GB区分：中型モデル",
         content: [
-          "**RTX 5060 Ti（16 GB）：** 7Bテストで90.9 tok/s。12 GBのRTX 5070より生成は遅いものの、容量は4 GB多くなります。新品の最安提示価格は2026年10月11日時点で$617.99（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）、米Amazonでは11月7日に$769.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。",
-          "**RTX 5070 Ti（16 GB）：** 176.9 tok/s。[heise](https://heise.de/-11142989)は2026-01-15に、カードメーカーがNvidiaによる生産終了を見込んでいると報じました。これに対しNVIDIAは、すべてのGeForce製品の出荷を続けると説明しました（[Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html)、2026-01-16）。新品の最安提示価格は2026年10月11日時点で$1,007.98（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）、米Amazonでは11月7日に$1,777.16でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。NVIDIAは総グラフィックス電力を300 Wとしています。",
-          "**RTX 5080（16 GB）：** 182.0 tok/s。新品の最安提示価格は10月11日に$1,450、米Amazonでは11月7日に$2,395でした（希望小売価格$999、出典は上記）。RTX 5070 Tiと同じ16 GBで、この結果では7B生成速度は約3%高い程度です。差が大きいのはプロンプト処理です（8,297対6,952 tok/s）。",
+          "**RTX 5060 Ti（16 GB）：** 7Bテストで90.9 tok/s。12 GBのRTX 5070より生成は遅いものの、容量は4 GB多くなります。新品の最安提示価格は2026年12月21日時点で$829（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)）、米Amazonでは11月7日に$769.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。",
+          "**RTX 5070 Ti（16 GB）：** 176.9 tok/s。[heise](https://heise.de/-11142989)は2026-01-15に、カードメーカーがNvidiaによる生産終了を見込んでいると報じました。これに対しNVIDIAは、すべてのGeForce製品の出荷を続けると説明しました（[Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html)、2026-01-16）。新品の最安提示価格は2026年12月21日時点で$1,399（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)）、米Amazonでは11月7日に$1,777.16でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。NVIDIAは総グラフィックス電力を300 Wとしています。",
+          "**RTX 5080（16 GB）：** 182.0 tok/s。新品の最安提示価格は12月21日に$1,999、米Amazonでは11月7日に$2,395でした（希望小売価格$999、出典は上記）。RTX 5070 Tiと同じ16 GBで、この結果では7B生成速度は約3%高い程度です。差が大きいのはプロンプト処理です（8,297対6,952 tok/s）。",
           "**gpt-oss-20bは16 GBに収まります：** [OpenAI](https://github.com/openai/gpt-oss)は、16 GBのメモリで動作すると説明しています（総パラメータ21B、アクティブ3.6B）。",
         ],
       },
@@ -2922,9 +2922,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "high",
         title: "24 GB以上：30B級・70B級モデル",
         content: [
-          "**RTX 4090（24 GB）：** 186.2 tok/s、プロンプト処理11,993 tok/s。この結果では最速の24 GBカードです。新品の最安提示価格は10月11日に$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)。同レポートは最新でない可能性があるとしています）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。[InsiderLLMのトラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)では、中古の成約は$2,575–3,010です（中央値$2,860、216件、2026年10月）。",
+          "**RTX 4090（24 GB）：** 186.2 tok/s、プロンプト処理11,993 tok/s。この結果では最速の24 GBカードです。新品の最安提示価格は12月21日に$4,799（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。[InsiderLLMのトラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)では、中古の成約は$2,575–3,010です（中央値$2,860、216件、2026年10月）。",
           "**RTX 3090（24 GB）、中古：** 158.2 tok/sで、RTX 4090の約85%です。ただしプロンプト処理は半分未満です（5,175対11,993 tok/s）。同じトラッカーでは、中古の成約は$1,500–1,725でした（中央値$1,650、eBay米国225件、2026年11月13～23日）。",
-          "**RTX 5090（32 GB）：** 290.0 tok/sで、表の中で最速です。新品の最安提示価格は10月11日に$4,920.99（米Amazonでは11月7日に$7,799.98、希望小売価格$1,999）、中古の成約は$5,660–6,200でした（中央値$6,000、eBay米国111件、2026年11月6～25日）。NVIDIAは基準構成について[総グラフィックス電力575 W、必要システム電力1,000 W](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)としています。",
+          "**RTX 5090（32 GB）：** 290.0 tok/sで、表の中で最速です。新品の最安提示価格は12月21日に$6,999（米Amazonでは11月7日に$7,799.98、希望小売価格$1,999）、中古の成約は$5,660–6,200でした（中央値$6,000、eBay米国111件、2026年11月6～25日）。NVIDIAは基準構成について[総グラフィックス電力575 W、必要システム電力1,000 W](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)としています。",
           "**48 GB以上：** Q4の70B級モデルは重みだけで約43 GB必要です（[Ollama](https://ollama.com/library/llama3.3)はllama3.3:70bのダウンロードを43 GBとしています）。24 GBカード2枚、または48 GB以上のワークステーション用カード1枚が必要です。[ローカルLLMのマルチGPU](/ja/local-llms/multi-gpu-local-llms)も参照してください。",
           "**電気的な安全：** 高出力GPUは大きな電流を長時間流します。カードメーカーの電源・ケーブルの指示に従い、電源コネクタを奥まで差し込み、回路の容量は有資格の電気技術者に相談してください。本ガイドは電気安全に関する助言ではありません。",
         ],
@@ -3032,7 +3032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "ローカルLLM用にRTX 4090は今も買う価値がありますか？",
-            a: "入手できる価格次第です。RTX 4090は24 GBで、7Bテストは186.2 tok/sですが、新品の最安提示価格は2026年10月11日に$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)。同レポートは最新でない可能性があるとしています）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。中古は10月に$2,575–3,010で成約しています（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。中古のRTX 3090（約$1,500–1,725、158.2 tok/s）は同じ24 GBをより安く得られますが、プロンプト処理は遅くなります。RTX 4090が向くのは、主にプロンプト処理の速さが必要な場合です。",
+            a: "入手できる価格次第です。RTX 4090は24 GBで、7Bテストは186.2 tok/sですが、新品の最安提示価格は2026年12月21日に$4,799（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。中古は10月に$2,575–3,010で成約しています（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。中古のRTX 3090（約$1,500–1,725、158.2 tok/s）は同じ24 GBをより安く得られますが、プロンプト処理は遅くなります。RTX 4090が向くのは、主にプロンプト処理の速さが必要な場合です。",
           },
           {
             q: "中古のRTX 3090は今もローカルLLMに向いていますか？",
@@ -3052,7 +3052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "ローカルLLM向けでVRAM 32 GBのGPUは？",
-            a: "RTX 5090（32 GB GDDR7）は、これらの出典の中でVRAMが最大のGeForceカードで、7Bテストは290.0 tok/sです。NVIDIAは総グラフィックス電力575 W、必要システム電力1,000 Wとしており、2026年10月11日に確認された新品の最安提示価格は$4,920.99でした（希望小売価格$1,999）。24 GBからの追加8 GBは、主に約32Bモデルでの高精度の量子化や長いコンテキストに使えます（推定）。70B級は依然として約43 GB必要です。",
+            a: "RTX 5090（32 GB GDDR7）は、これらの出典の中でVRAMが最大のGeForceカードで、7Bテストは290.0 tok/sです。NVIDIAは総グラフィックス電力575 W、必要システム電力1,000 Wとしており、2026年12月21日に確認された新品の最安提示価格は$6,999でした（希望小売価格$1,999）。24 GBからの追加8 GBは、主に約32Bモデルでの高精度の量子化や長いコンテキストに使えます（推定）。70B級は依然として約43 GB必要です。",
           },
         ],
       },
@@ -3082,7 +3082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp discussion #10879：Vulkanでの性能](https://github.com/ggml-org/llama.cpp/discussions/10879) -- AMD、Intel、NVIDIAのユーザー投稿結果。",
           "[InsiderLLM：NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- 希望小売価格とeBay成約価格（更新日2026-11-27。中古RTX 3090：2026年11月13～23日、中古RTX 5090：2026年11月6～25日）。",
           "[heise：Graphics card prices skyrocket, GeForce RTX 5070 Ti disappears](https://heise.de/-11142989) -- 入手性に関する報道（2026-01-15）。",
-          "[BuySellRAM：NVIDIA consumer GPU market update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- 米国の最安提示価格（2026年10月11日）。",
+          "[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) -- 米国の最安提示価格（2026年12月21日）。",
           "[GeekyInc：Best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/) -- 米Amazonの新品価格とeBay米国の中古提示価格中央値（2026年11月7日）。",
           "[InsiderLLM：Used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) -- 中古RTX 3060とRTX 3090のeBay米国成約データ。",
           "[Notebookcheck：Nvidia says RTX 50 series shipments continue](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html) -- NVIDIAの声明（2026-01-16）。",
@@ -3145,7 +3145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "ローカルLLM用にRTX 4090は今も買う価値がありますか？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "入手できる価格次第です。RTX 4090は24 GBで、7Bテストは186.2 tok/sですが、新品の最安提示価格は2026年10月11日に$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)。同レポートは最新でない可能性があるとしています）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。中古は10月に$2,575–3,010で成約しています（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。中古のRTX 3090（約$1,500–1,725、158.2 tok/s）は同じ24 GBをより安く得られますが、プロンプト処理は遅くなります。RTX 4090が向くのは、主にプロンプト処理の速さが必要な場合です。",
+            text: "入手できる価格次第です。RTX 4090は24 GBで、7Bテストは186.2 tok/sですが、新品の最安提示価格は2026年12月21日に$4,799（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。中古は10月に$2,575–3,010で成約しています（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。中古のRTX 3090（約$1,500–1,725、158.2 tok/s）は同じ24 GBをより安く得られますが、プロンプト処理は遅くなります。RTX 4090が向くのは、主にプロンプト処理の速さが必要な場合です。",
           },
         },
         {
@@ -3185,7 +3185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "ローカルLLM向けでVRAM 32 GBのGPUは？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "RTX 5090（32 GB GDDR7）は、これらの出典の中でVRAMが最大のGeForceカードで、7Bテストは290.0 tok/sです。NVIDIAは総グラフィックス電力575 W、必要システム電力1,000 Wとしており、2026年10月11日に確認された新品の最安提示価格は$4,920.99でした（希望小売価格$1,999）。24 GBからの追加8 GBは、主に約32Bモデルでの高精度の量子化や長いコンテキストに使えます（推定）。70B級は依然として約43 GB必要です。",
+            text: "RTX 5090（32 GB GDDR7）は、これらの出典の中でVRAMが最大のGeForceカードで、7Bテストは290.0 tok/sです。NVIDIAは総グラフィックス電力575 W、必要システム電力1,000 Wとしており、2026年12月21日に確認された新品の最安提示価格は$6,999でした（希望小売価格$1,999）。24 GBからの追加8 GBは、主に約32Bモデルでの高精度の量子化や長いコンテキストに使えます（推定）。70B級は依然として約43 GB必要です。",
           },
         },
       ],
@@ -3201,7 +3201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 1,
           name: "RTX 5070 Ti — 16 GB区分",
-          description: "7Bテストで176.9 tok/s。新品の最安提示価格は$1,007.98（米国、2026年10月11日）。",
+          description: "7Bテストで176.9 tok/s。新品の最安提示価格は$1,399（米国、2026年12月21日）。",
         },
         {
           "@type": "ListItem",
@@ -3213,7 +3213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 3,
           name: "RTX 5090 — 32 GB区分",
-          description: "7Bテストで290.0 tok/s。新品の最安提示価格は$4,920.99（米国、2026年10月11日、希望小売価格$1,999）。",
+          description: "7Bテストで290.0 tok/s。新品の最安提示価格は$6,999（米国、2026年12月21日、希望小売価格$1,999）。",
         },
         {
           "@type": "ListItem",
@@ -3292,8 +3292,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**先选显存：** 12 GB适合约14B以内的模型，16 GB适合gpt-oss-20b这类中型模型，24 GB适合约32B的稠密模型，48 GB（两张24 GB显卡）适合70B级模型（估算，Q4级量化）。",
           "**7B模型上速度差距很小：** 开发者报告的llama.cpp结果为176.9 tok/s（RTX 5070 Ti，16 GB）对186.2 tok/s（RTX 4090，24 GB）；提示词处理的差距更大（6,952对11,993 tok/s）。",
-          "**美国全新卡价格波动大：** 据[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)，2026年10月11日全新卡最低要价为：RTX 5090 $4,920.99（建议零售价$1,999），RTX 5080 $1,450（$999），RTX 4090 $2,083.48（$1,599）。11月7日[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)看到的美国亚马逊价格高得多：分别为$7,799.98、$2,395和$4,799.99。以上为美国市场价格，其他地区会有差异。",
-          "**追踪数据中最便宜的24 GB NVIDIA方案：** 二手RTX 3090为$1,500–1,725（中位数$1,650；225笔eBay美国成交，2026年11月13日至23日，同一追踪），7B测试为158.2 tok/s，约为RTX 4090的85%。24 GB的AMD RX 7900 XTX在11月7日的eBay美国二手要价中位数为$1,499（29条挂牌），美国亚马逊全新价为$2,099（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）；要价与成交价不能直接比较。",
+          "**美国全新卡价格波动大：** 据[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)，2026年12月21日全新卡最低要价为：RTX 5090 $6,999（建议零售价$1,999），RTX 5080 $1,999（$999），RTX 4090 $4,799（$1,599）。11月7日[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)看到的美国亚马逊价格分别为$7,799.98、$2,395和$4,799.99。以上为美国市场价格，其他地区会有差异。",
+          "**追踪数据中最便宜的24 GB NVIDIA方案：** 二手RTX 3090为$1,500–1,725（中位数$1,650；225笔eBay美国成交，2026年11月13日至23日，InsiderLLM追踪），7B测试为158.2 tok/s，约为RTX 4090的85%。24 GB的AMD RX 7900 XTX在11月7日的eBay美国二手要价中位数为$1,499（29条挂牌），美国亚马逊全新价为$2,099（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）；要价与成交价不能直接比较。",
           "**NVIDIA加CUDA是默认路径。** AMD RX 7900 XTX在Vulkan的7B测试中生成速度与RTX 4090接近（182.6对188.0 tok/s，同一榜单），但提示词处理慢约2.5倍。",
         ],
       },
@@ -3302,18 +3302,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "按显存、速度和观测价格划分的显卡档位",
         content: [
           "表中列出每张显卡的显存、开发者报告的7B Q4_0模型llama.cpp生成速度，以及下列来源中的美国价格区间。速度并非PromptQuorum的实测值；更大的模型或更长的上下文会更慢。",
-          "速度为Llama 2 7B Q4_0的令牌生成（tg128），使用`llama-bench -ngl 99`且不启用flash attention，取自用户提交的[llama.cpp CUDA榜单](https://github.com/ggml-org/llama.cpp/discussions/15013)；RX 7900 XTX的数值取自[llama.cpp Vulkan榜单](https://github.com/ggml-org/llama.cpp/discussions/10879)。每个美国价格都注明依据。“成交”指InsiderLLM公布的eBay美国成交记录（[二手显卡指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)：RTX 3060为2026年11月17日至26日，RTX 3090为11月13日至23日；[价格追踪页](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)：RTX 4090为10月，RTX 5090为11月6日至25日）。“全新起”指2026年10月11日全新卡的最低要价（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。“亚马逊”指美国亚马逊全新价，RX 7900 XTX的二手中位数为eBay美国要价，两者均为11月7日数据（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。要价与成交价口径不同，也都不是报价或保证，请查看实时挂牌。",
+          "速度为Llama 2 7B Q4_0的令牌生成（tg128），使用`llama-bench -ngl 99`且不启用flash attention，取自用户提交的[llama.cpp CUDA榜单](https://github.com/ggml-org/llama.cpp/discussions/15013)；RX 7900 XTX的数值取自[llama.cpp Vulkan榜单](https://github.com/ggml-org/llama.cpp/discussions/10879)。每个美国价格都注明依据。“成交”指InsiderLLM公布的eBay美国成交记录（[二手显卡指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)：RTX 3060为2026年11月17日至26日，RTX 3090为11月13日至23日；[价格追踪页](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)：RTX 4090为10月，RTX 5090为11月6日至25日）。“全新起”指2026年12月21日全新卡的最低要价（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)）。“亚马逊”指美国亚马逊全新价，RX 7900 XTX的二手中位数为eBay美国要价，两者均为11月7日数据（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。要价与成交价口径不同，也都不是报价或保证，请查看实时挂牌。",
         ],
         rows: [
           { GPU: "RTX 3060", "显存": "12 GB", "速度（7B Q4_0）": "75.6 tok/s", "观测美国价格": "二手成交$310–350" },
           { GPU: "RTX 5070", "显存": "12 GB", "速度（7B Q4_0）": "127.5 tok/s", "观测美国价格": "全新起$725／亚马逊$990" },
-          { GPU: "RTX 5060 Ti", "显存": "16 GB", "速度（7B Q4_0）": "90.9 tok/s", "观测美国价格": "全新起$617.99／亚马逊$769.99" },
-          { GPU: "RTX 5070 Ti", "显存": "16 GB", "速度（7B Q4_0）": "176.9 tok/s", "观测美国价格": "全新起$1,007.98／亚马逊$1,777.16" },
-          { GPU: "RTX 5080", "显存": "16 GB", "速度（7B Q4_0）": "182.0 tok/s", "观测美国价格": "全新起$1,450／亚马逊$2,395" },
+          { GPU: "RTX 5060 Ti", "显存": "16 GB", "速度（7B Q4_0）": "90.9 tok/s", "观测美国价格": "全新起$829／亚马逊$769.99" },
+          { GPU: "RTX 5070 Ti", "显存": "16 GB", "速度（7B Q4_0）": "176.9 tok/s", "观测美国价格": "全新起$1,399／亚马逊$1,777.16" },
+          { GPU: "RTX 5080", "显存": "16 GB", "速度（7B Q4_0）": "182.0 tok/s", "观测美国价格": "全新起$1,999／亚马逊$2,395" },
           { GPU: "RTX 3090（二手）", "显存": "24 GB", "速度（7B Q4_0）": "158.2 tok/s", "观测美国价格": "二手成交$1,500–1,725" },
-          { GPU: "RTX 4090", "显存": "24 GB", "速度（7B Q4_0）": "186.2 tok/s", "观测美国价格": "全新起$2,083.48／二手成交$2,575–3,010" },
+          { GPU: "RTX 4090", "显存": "24 GB", "速度（7B Q4_0）": "186.2 tok/s", "观测美国价格": "全新起$4,799／二手成交$2,575–3,010" },
           { GPU: "RX 7900 XTX", "显存": "24 GB", "速度（7B Q4_0）": "182.6 tok/s (Vulkan)", "观测美国价格": "亚马逊$2,099／二手要价中位数$1,499" },
-          { GPU: "RTX 5090", "显存": "32 GB", "速度（7B Q4_0）": "290.0 tok/s", "观测美国价格": "全新起$4,920.99／二手成交$5,660–6,200" },
+          { GPU: "RTX 5090", "显存": "32 GB", "速度（7B Q4_0）": "290.0 tok/s", "观测美国价格": "全新起$6,999／二手成交$5,660–6,200" },
         ],
         columns: ["GPU","显存","速度（7B Q4_0）","观测美国价格"],
       },
@@ -3330,9 +3330,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "mid",
         title: "16 GB档：中型模型",
         content: [
-          "**RTX 5060 Ti（16 GB）：** 7B测试为90.9 tok/s，生成速度低于12 GB的RTX 5070，但容量多4 GB。2026年10月11日全新卡最低要价为$617.99（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)），11月7日美国亚马逊价格为$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。",
-          "**RTX 5070 Ti（16 GB）：** 176.9 tok/s。[heise](https://heise.de/-11142989)于2026-01-15报道，显卡厂商预计Nvidia将停产该型号，NVIDIA则回应称将继续供应所有GeForce型号（[Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html)，2026-01-16）。2026年10月11日全新卡最低要价为$1,007.98（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)），11月7日美国亚马逊价格为$1,777.16（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。NVIDIA给出的总显卡功耗为300 W。",
-          "**RTX 5080（16 GB）：** 182.0 tok/s，10月11日全新卡最低要价$1,450，11月7日美国亚马逊$2,395，建议零售价为$999（来源见上）。它与RTX 5070 Ti同为16 GB，在这些结果中7B生成速度仅高约3%；差距更大的是提示词处理（8,297对6,952 tok/s）。",
+          "**RTX 5060 Ti（16 GB）：** 7B测试为90.9 tok/s，生成速度低于12 GB的RTX 5070，但容量多4 GB。2026年12月21日全新卡最低要价为$829（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)），11月7日美国亚马逊价格为$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。",
+          "**RTX 5070 Ti（16 GB）：** 176.9 tok/s。[heise](https://heise.de/-11142989)于2026-01-15报道，显卡厂商预计Nvidia将停产该型号，NVIDIA则回应称将继续供应所有GeForce型号（[Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html)，2026-01-16）。2026年12月21日全新卡最低要价为$1,399（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)），11月7日美国亚马逊价格为$1,777.16（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。NVIDIA给出的总显卡功耗为300 W。",
+          "**RTX 5080（16 GB）：** 182.0 tok/s，12月21日全新卡最低要价$1,999，11月7日美国亚马逊$2,395，建议零售价为$999（来源见上）。它与RTX 5070 Ti同为16 GB，在这些结果中7B生成速度仅高约3%；差距更大的是提示词处理（8,297对6,952 tok/s）。",
           "**gpt-oss-20b可放入16 GB：** [OpenAI表示](https://github.com/openai/gpt-oss)它可在16 GB内存内运行（总参数21B，激活参数3.6B）。",
         ],
       },
@@ -3340,9 +3340,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "high",
         title: "24 GB及以上：30B级与70B级模型",
         content: [
-          "**RTX 4090（24 GB）：** 186.2 tok/s，提示词处理11,993 tok/s，是这些结果中最快的24 GB显卡。10月11日全新卡最低要价为$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)，该报告称此数字可能并非最新），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599。据[InsiderLLM价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，二手成交为$2,575–3,010（中位数$2,860；216笔，2026年10月）。",
+          "**RTX 4090（24 GB）：** 186.2 tok/s，提示词处理11,993 tok/s，是这些结果中最快的24 GB显卡。12月21日全新卡最低要价为$4,799（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599。据[InsiderLLM价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，二手成交为$2,575–3,010（中位数$2,860；216笔，2026年10月）。",
           "**RTX 3090（24 GB），二手：** 158.2 tok/s，约为RTX 4090的85%，但提示词处理不到一半（5,175对11,993 tok/s）。同一追踪显示二手成交为$1,500–1,725（中位数$1,650；225笔eBay美国成交，2026年11月13日至23日）。",
-          "**RTX 5090（32 GB）：** 290.0 tok/s，表中最快。10月11日全新卡最低要价$4,920.99（11月7日美国亚马逊$7,799.98），建议零售价$1,999；二手成交$5,660–6,200（中位数$6,000；111笔eBay美国成交，2026年11月6日至25日）。NVIDIA对参考配置给出[575 W总显卡功耗和1,000 W所需系统功率](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)。",
+          "**RTX 5090（32 GB）：** 290.0 tok/s，表中最快。12月21日全新卡最低要价$6,999（11月7日美国亚马逊$7,799.98），建议零售价$1,999；二手成交$5,660–6,200（中位数$6,000；111笔eBay美国成交，2026年11月6日至25日）。NVIDIA对参考配置给出[575 W总显卡功耗和1,000 W所需系统功率](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)。",
           "**48 GB及以上：** Q4下70B级模型仅权重就需约43 GB（[Ollama](https://ollama.com/library/llama3.3)列出llama3.3:70b下载为43 GB），因此需要两张24 GB显卡或一张48 GB以上的工作站显卡。参见[本地LLM多显卡方案](/zh/local-llms/multi-gpu-local-llms)。",
           "**用电安全：** 高功耗显卡会持续吸取较大电流。请遵循显卡厂商的电源和线缆说明，插紧供电接口，并就线路容量咨询有资质的电工。本指南不构成用电安全建议。",
         ],
@@ -3445,7 +3445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "本地LLM现在还值得买RTX 4090吗？",
-            a: "取决于你能拿到的价格。RTX 4090有24 GB，7B测试为186.2 tok/s，但2026年10月11日全新卡最低要价为$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)，该报告称此数字可能并非最新），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599；二手卡10月成交价为$2,575–3,010（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。二手RTX 3090（约$1,500–1,725，158.2 tok/s）以更低价格提供同样24 GB，但提示词处理更慢。RTX 4090主要适合需要更快提示词处理的情况。",
+            a: "取决于你能拿到的价格。RTX 4090有24 GB，7B测试为186.2 tok/s，但2026年12月21日全新卡最低要价为$4,799（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599；二手卡10月成交价为$2,575–3,010（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。二手RTX 3090（约$1,500–1,725，158.2 tok/s）以更低价格提供同样24 GB，但提示词处理更慢。RTX 4090主要适合需要更快提示词处理的情况。",
           },
           {
             q: "二手RTX 3090现在还适合本地LLM吗？",
@@ -3465,7 +3465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "哪款显卡有32 GB显存可用于本地LLM？",
-            a: "RTX 5090（32 GB GDDR7）是这些来源中显存最大的GeForce显卡，7B测试为290.0 tok/s。NVIDIA给出其总显卡功耗575 W、所需系统功率1,000 W；2026年10月11日追踪到的全新卡最低要价为$4,920.99，建议零售价为$1,999。比24 GB多出的8 GB主要用于约32B模型的更高精度量化或更长上下文（估算）；70B级模型仍需约43 GB。",
+            a: "RTX 5090（32 GB GDDR7）是这些来源中显存最大的GeForce显卡，7B测试为290.0 tok/s。NVIDIA给出其总显卡功耗575 W、所需系统功率1,000 W；2026年12月21日追踪到的全新卡最低要价为$6,999，建议零售价为$1,999。比24 GB多出的8 GB主要用于约32B模型的更高精度量化或更长上下文（估算）；70B级模型仍需约43 GB。",
           },
         ],
       },
@@ -3495,7 +3495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp discussion #10879：Vulkan性能](https://github.com/ggml-org/llama.cpp/discussions/10879) -- 用户提交的AMD、Intel和NVIDIA结果。",
           "[InsiderLLM：NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- 建议零售价和eBay成交价（更新于2026-11-27；二手RTX 3090：2026年11月13日至23日；二手RTX 5090：2026年11月6日至25日）。",
           "[heise：Graphics card prices skyrocket, GeForce RTX 5070 Ti disappears](https://heise.de/-11142989) -- 供货报道（2026-01-15）。",
-          "[BuySellRAM：NVIDIA consumer GPU market update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- 美国最低要价（2026年10月11日）。",
+          "[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) -- 美国最低要价（2026年12月21日）。",
           "[GeekyInc：Best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/) -- 美国亚马逊全新价与eBay美国二手要价中位数（2026年11月7日）。",
           "[InsiderLLM：Used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) -- 二手RTX 3060和RTX 3090的eBay美国成交数据。",
           "[Notebookcheck：Nvidia says RTX 50 series shipments continue](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html) -- NVIDIA声明（2026-01-16）。",
@@ -3558,7 +3558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "本地LLM现在还值得买RTX 4090吗？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "取决于你能拿到的价格。RTX 4090有24 GB，7B测试为186.2 tok/s，但2026年10月11日全新卡最低要价为$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)，该报告称此数字可能并非最新），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599；二手卡10月成交价为$2,575–3,010（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。二手RTX 3090（约$1,500–1,725，158.2 tok/s）以更低价格提供同样24 GB，但提示词处理更慢。RTX 4090主要适合需要更快提示词处理的情况。",
+            text: "取决于你能拿到的价格。RTX 4090有24 GB，7B测试为186.2 tok/s，但2026年12月21日全新卡最低要价为$4,799（[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599；二手卡10月成交价为$2,575–3,010（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。二手RTX 3090（约$1,500–1,725，158.2 tok/s）以更低价格提供同样24 GB，但提示词处理更慢。RTX 4090主要适合需要更快提示词处理的情况。",
           },
         },
         {
@@ -3598,7 +3598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "哪款显卡有32 GB显存可用于本地LLM？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "RTX 5090（32 GB GDDR7）是这些来源中显存最大的GeForce显卡，7B测试为290.0 tok/s。NVIDIA给出其总显卡功耗575 W、所需系统功率1,000 W；2026年10月11日追踪到的全新卡最低要价为$4,920.99，建议零售价为$1,999。比24 GB多出的8 GB主要用于约32B模型的更高精度量化或更长上下文（估算）；70B级模型仍需约43 GB。",
+            text: "RTX 5090（32 GB GDDR7）是这些来源中显存最大的GeForce显卡，7B测试为290.0 tok/s。NVIDIA给出其总显卡功耗575 W、所需系统功率1,000 W；2026年12月21日追踪到的全新卡最低要价为$6,999，建议零售价为$1,999。比24 GB多出的8 GB主要用于约32B模型的更高精度量化或更长上下文（估算）；70B级模型仍需约43 GB。",
           },
         },
       ],
@@ -3614,7 +3614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 1,
           name: "RTX 5070 Ti — 16 GB档",
-          description: "7B测试176.9 tok/s；全新卡最低要价$1,007.98（美国，2026年10月11日）。",
+          description: "7B测试176.9 tok/s；全新卡最低要价$1,399（美国，2026年12月21日）。",
         },
         {
           "@type": "ListItem",
@@ -3626,7 +3626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 3,
           name: "RTX 5090 — 32 GB档",
-          description: "7B测试290.0 tok/s；全新卡最低要价$4,920.99（美国，2026年10月11日），建议零售价$1,999。",
+          description: "7B测试290.0 tok/s；全新卡最低要价$6,999（美国，2026年12月21日），建议零售价$1,999。",
         },
         {
           "@type": "ListItem",
@@ -3705,8 +3705,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**VRAM을 먼저 고르십시오.** 12 GB는 약 14B까지, 16 GB는 gpt-oss-20b 같은 중형 모델, 24 GB는 약 32B 밀집 모델, 48 GB(24 GB 카드 2장)는 70B급 모델에 적합합니다(추정, Q4급 양자화).",
           "**7B 모델에서는 속도 차이가 작습니다.** 개발자가 보고한 llama.cpp 결과는 176.9 tok/s(RTX 5070 Ti, 16 GB) 대 186.2 tok/s(RTX 4090, 24 GB)입니다. 프롬프트 처리 차이는 더 큽니다(6,952 대 11,993 tok/s).",
-          "**미국 신품 가격은 변동이 큽니다.** [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)에 따르면 2026년 10월 11일 신품 최저 호가는 RTX 5090 $4,920.99(권장가 $1,999), RTX 5080 $1,450($999), RTX 4090 $2,083.48($1,599)였습니다. 11월 7일 [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)가 확인한 미국 Amazon 가격은 훨씬 높아 각각 $7,799.98, $2,395, $4,799.99였습니다. 미국 시장 기준이며 국내 가격은 다릅니다.",
-          "**추적 데이터에서 가장 저렴한 24 GB NVIDIA 선택지:** 중고 RTX 3090은 $1,500–1,725(중앙값 $1,650, eBay 미국 낙찰 225건, 2026년 11월 13~23일, 같은 추적)이고 7B 테스트에서 158.2 tok/s로 RTX 4090의 약 85%입니다. 24 GB AMD RX 7900 XTX는 11월 7일 기준 eBay 미국 중고 호가 중앙값이 $1,499(29건)였고 미국 Amazon 신품은 $2,099였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). 호가는 낙찰가와 직접 비교할 수 없습니다.",
+          "**미국 신품 가격은 변동이 큽니다.** [Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)에 따르면 2026년 12월 21일 신품 최저 호가는 RTX 5090 $6,999(권장가 $1,999), RTX 5080 $1,999($999), RTX 4090 $4,799($1,599)였습니다. 11월 7일 [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)가 확인한 미국 Amazon 가격은 각각 $7,799.98, $2,395, $4,799.99였습니다. 미국 시장 기준이며 국내 가격은 다릅니다.",
+          "**추적 데이터에서 가장 저렴한 24 GB NVIDIA 선택지:** 중고 RTX 3090은 $1,500–1,725(중앙값 $1,650, eBay 미국 낙찰 225건, 2026년 11월 13~23일, InsiderLLM 추적)이고 7B 테스트에서 158.2 tok/s로 RTX 4090의 약 85%입니다. 24 GB AMD RX 7900 XTX는 11월 7일 기준 eBay 미국 중고 호가 중앙값이 $1,499(29건)였고 미국 Amazon 신품은 $2,099였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). 호가는 낙찰가와 직접 비교할 수 없습니다.",
           "**NVIDIA와 CUDA가 기본 선택입니다.** AMD RX 7900 XTX는 Vulkan 7B 테스트에서 생성 속도가 RTX 4090과 비슷하지만(182.6 대 188.0 tok/s, 같은 표) 프롬프트 처리는 약 2.5배 느립니다.",
         ],
       },
@@ -3715,23 +3715,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "VRAM, 속도, 관측 가격별 GPU 구간",
         content: [
           "표는 각 GPU의 VRAM, 개발자가 보고한 7B Q4_0 모델의 llama.cpp 생성 속도, 아래 출처에서 확인한 미국 가격대를 보여 줍니다. 속도는 PromptQuorum이 측정한 값이 아니며, 더 큰 모델이나 더 긴 컨텍스트에서는 느려집니다.",
-          "속도는 Llama 2 7B Q4_0의 토큰 생성(tg128)이며 `llama-bench -ngl 99`, Flash Attention 미사용 조건입니다. 사용자가 제출한 [llama.cpp CUDA 점수표](https://github.com/ggml-org/llama.cpp/discussions/15013)에서 가져왔고, RX 7900 XTX 수치는 [llama.cpp Vulkan 점수표](https://github.com/ggml-org/llama.cpp/discussions/10879)에서 가져왔습니다. 미국 가격에는 산정 기준을 표시했습니다. '낙찰'은 InsiderLLM이 공개한 eBay 미국 낙찰 기록입니다([중고 GPU 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060은 2026년 11월 17~26일, RTX 3090은 11월 13~23일. [가격 추적](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090은 10월, RTX 5090은 11월 6~25일). '신품 최저'는 2026년 10월 11일 신품 최저 호가입니다([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). 'Amazon'은 미국 Amazon 신품 가격이고, RX 7900 XTX의 중고 중앙값은 eBay 미국 호가이며 둘 다 11월 7일 기준입니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). 호가와 낙찰가는 같은 기준이 아니며 판매 제안이나 보증도 아닙니다. 실시간 등록 가격을 확인하십시오.",
+          "속도는 Llama 2 7B Q4_0의 토큰 생성(tg128)이며 `llama-bench -ngl 99`, Flash Attention 미사용 조건입니다. 사용자가 제출한 [llama.cpp CUDA 점수표](https://github.com/ggml-org/llama.cpp/discussions/15013)에서 가져왔고, RX 7900 XTX 수치는 [llama.cpp Vulkan 점수표](https://github.com/ggml-org/llama.cpp/discussions/10879)에서 가져왔습니다. 미국 가격에는 산정 기준을 표시했습니다. '낙찰'은 InsiderLLM이 공개한 eBay 미국 낙찰 기록입니다([중고 GPU 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060은 2026년 11월 17~26일, RTX 3090은 11월 13~23일. [가격 추적](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090은 10월, RTX 5090은 11월 6~25일). '신품 최저'는 2026년 12월 21일 신품 최저 호가입니다([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)). 'Amazon'은 미국 Amazon 신품 가격이고, RX 7900 XTX의 중고 중앙값은 eBay 미국 호가이며 둘 다 11월 7일 기준입니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). 호가와 낙찰가는 같은 기준이 아니며 판매 제안이나 보증도 아닙니다. 실시간 등록 가격을 확인하십시오.",
         ],
         rows: [
           { GPU: "RTX 3060", VRAM: "12 GB", "속도(7B Q4_0)": "75.6 tok/s", "관측 가격(미국)": "중고 낙찰 $310–350" },
           { GPU: "RTX 5070", VRAM: "12 GB", "속도(7B Q4_0)": "127.5 tok/s", "관측 가격(미국)": "신품 최저 $725 / Amazon $990" },
-          { GPU: "RTX 5060 Ti", VRAM: "16 GB", "속도(7B Q4_0)": "90.9 tok/s", "관측 가격(미국)": "신품 최저 $617.99 / Amazon $769.99" },
-          { GPU: "RTX 5070 Ti", VRAM: "16 GB", "속도(7B Q4_0)": "176.9 tok/s", "관측 가격(미국)": "신품 최저 $1,007.98 / Amazon $1,777.16" },
-          { GPU: "RTX 5080", VRAM: "16 GB", "속도(7B Q4_0)": "182.0 tok/s", "관측 가격(미국)": "신품 최저 $1,450 / Amazon $2,395" },
+          { GPU: "RTX 5060 Ti", VRAM: "16 GB", "속도(7B Q4_0)": "90.9 tok/s", "관측 가격(미국)": "신품 최저 $829 / Amazon $769.99" },
+          { GPU: "RTX 5070 Ti", VRAM: "16 GB", "속도(7B Q4_0)": "176.9 tok/s", "관측 가격(미국)": "신품 최저 $1,399 / Amazon $1,777.16" },
+          { GPU: "RTX 5080", VRAM: "16 GB", "속도(7B Q4_0)": "182.0 tok/s", "관측 가격(미국)": "신품 최저 $1,999 / Amazon $2,395" },
           { GPU: "RTX 3090(중고)", VRAM: "24 GB", "속도(7B Q4_0)": "158.2 tok/s", "관측 가격(미국)": "중고 낙찰 $1,500–1,725" },
           {
             GPU: "RTX 4090",
             VRAM: "24 GB",
             "속도(7B Q4_0)": "186.2 tok/s",
-            "관측 가격(미국)": "신품 최저 $2,083.48 / 중고 낙찰 $2,575–3,010",
+            "관측 가격(미국)": "신품 최저 $4,799 / 중고 낙찰 $2,575–3,010",
           },
           { GPU: "RX 7900 XTX", VRAM: "24 GB", "속도(7B Q4_0)": "182.6 tok/s (Vulkan)", "관측 가격(미국)": "Amazon $2,099 / 중고 호가 중앙값 $1,499" },
-          { GPU: "RTX 5090", VRAM: "32 GB", "속도(7B Q4_0)": "290.0 tok/s", "관측 가격(미국)": "신품 최저 $4,920.99 / 중고 낙찰 $5,660–6,200" },
+          { GPU: "RTX 5090", VRAM: "32 GB", "속도(7B Q4_0)": "290.0 tok/s", "관측 가격(미국)": "신품 최저 $6,999 / 중고 낙찰 $5,660–6,200" },
         ],
         columns: ["GPU","VRAM","속도(7B Q4_0)","관측 가격(미국)"],
       },
@@ -3748,9 +3748,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "mid",
         title: "16 GB 구간: 중형 모델",
         content: [
-          "**RTX 5060 Ti(16 GB):** 7B 테스트에서 90.9 tok/s로, 12 GB RTX 5070보다 생성은 느리지만 용량이 4 GB 더 큽니다. 신품 최저 호가는 2026년 10월 11일 $617.99였고([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), 11월 7일 미국 Amazon 가격은 $769.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
-          "**RTX 5070 Ti(16 GB):** 176.9 tok/s. [heise](https://heise.de/-11142989)는 2026-01-15에 카드 제조사들이 Nvidia의 단종을 예상한다고 보도했으며, NVIDIA는 모든 GeForce 제품을 계속 출하하겠다고 답했습니다([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). 신품 최저 호가는 2026년 10월 11일 $1,007.98였고([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), 11월 7일 미국 Amazon 가격은 $1,777.16였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA는 총 그래픽 전력을 300 W로 표기합니다.",
-          "**RTX 5080(16 GB):** 182.0 tok/s이며 신품 최저 호가는 10월 11일 $1,450, 11월 7일 미국 Amazon 가격은 $2,395였습니다(권장가 $999, 출처는 위와 같음). RTX 5070 Ti와 같은 16 GB이고 이 결과에서 7B 생성 속도는 약 3% 높을 뿐이며, 차이가 큰 쪽은 프롬프트 처리입니다(8,297 대 6,952 tok/s).",
+          "**RTX 5060 Ti(16 GB):** 7B 테스트에서 90.9 tok/s로, 12 GB RTX 5070보다 생성은 느리지만 용량이 4 GB 더 큽니다. 신품 최저 호가는 2026년 12월 21일 $829였고([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), 11월 7일 미국 Amazon 가격은 $769.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)).",
+          "**RTX 5070 Ti(16 GB):** 176.9 tok/s. [heise](https://heise.de/-11142989)는 2026-01-15에 카드 제조사들이 Nvidia의 단종을 예상한다고 보도했으며, NVIDIA는 모든 GeForce 제품을 계속 출하하겠다고 답했습니다([Notebookcheck](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html), 2026-01-16). 신품 최저 호가는 2026년 12월 21일 $1,399였고([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), 11월 7일 미국 Amazon 가격은 $1,777.16였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). NVIDIA는 총 그래픽 전력을 300 W로 표기합니다.",
+          "**RTX 5080(16 GB):** 182.0 tok/s이며 신품 최저 호가는 12월 21일 $1,999, 11월 7일 미국 Amazon 가격은 $2,395였습니다(권장가 $999, 출처는 위와 같음). RTX 5070 Ti와 같은 16 GB이고 이 결과에서 7B 생성 속도는 약 3% 높을 뿐이며, 차이가 큰 쪽은 프롬프트 처리입니다(8,297 대 6,952 tok/s).",
           "**gpt-oss-20b는 16 GB에 들어갑니다.** [OpenAI](https://github.com/openai/gpt-oss)는 16 GB 메모리 안에서 실행된다고 밝힙니다(총 파라미터 21B, 활성 3.6B).",
         ],
       },
@@ -3758,9 +3758,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "high",
         title: "24 GB 이상: 30B급과 70B급 모델",
         content: [
-          "**RTX 4090(24 GB):** 186.2 tok/s, 프롬프트 처리 11,993 tok/s로 이 결과에서 가장 빠른 24 GB 카드입니다. 신품 최저 호가는 10월 11일 $2,083.48였고([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 해당 보고서는 최신 값이 아닐 수 있다고 밝힘), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). [InsiderLLM 추적](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)에 따르면 중고 낙찰은 $2,575–3,010입니다(중앙값 $2,860, 216건, 2026년 10월).",
+          "**RTX 4090(24 GB):** 186.2 tok/s, 프롬프트 처리 11,993 tok/s로 이 결과에서 가장 빠른 24 GB 카드입니다. 신품 최저 호가는 12월 21일 $4,799였고([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). [InsiderLLM 추적](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)에 따르면 중고 낙찰은 $2,575–3,010입니다(중앙값 $2,860, 216건, 2026년 10월).",
           "**RTX 3090(24 GB), 중고:** 158.2 tok/s로 RTX 4090의 약 85%이지만, 프롬프트 처리는 절반에 못 미칩니다(5,175 대 11,993 tok/s). 같은 추적에서 중고 낙찰은 $1,500–1,725였습니다(중앙값 $1,650, eBay 미국 225건, 2026년 11월 13~23일).",
-          "**RTX 5090(32 GB):** 290.0 tok/s로 표에서 가장 빠릅니다. 신품 최저 호가는 10월 11일 $4,920.99(11월 7일 미국 Amazon $7,799.98, 권장가 $1,999)였고, 중고 낙찰은 $5,660–6,200이었습니다(중앙값 $6,000, eBay 미국 111건, 2026년 11월 6~25일). NVIDIA는 기준 구성에 [총 그래픽 전력 575 W, 필요 시스템 전력 1,000 W](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)를 표기합니다.",
+          "**RTX 5090(32 GB):** 290.0 tok/s로 표에서 가장 빠릅니다. 신품 최저 호가는 12월 21일 $6,999(11월 7일 미국 Amazon $7,799.98, 권장가 $1,999)였고, 중고 낙찰은 $5,660–6,200이었습니다(중앙값 $6,000, eBay 미국 111건, 2026년 11월 6~25일). NVIDIA는 기준 구성에 [총 그래픽 전력 575 W, 필요 시스템 전력 1,000 W](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)를 표기합니다.",
           "**48 GB 이상:** Q4의 70B급 모델은 가중치만 약 43 GB가 필요합니다([Ollama](https://ollama.com/library/llama3.3)는 llama3.3:70b 다운로드를 43 GB로 표기). 따라서 24 GB 카드 2장 또는 48 GB 이상의 워크스테이션 카드 1장이 필요합니다. [로컬 LLM 멀티 GPU](/ko/local-llms/multi-gpu-local-llms)를 참고하십시오.",
           "**전기 안전:** 고전력 GPU는 큰 전류를 지속적으로 사용합니다. 카드 제조사의 전원 장치와 케이블 지침을 따르고, 전원 커넥터를 끝까지 꽂으며, 회로 용량은 자격을 갖춘 전기 기술자에게 문의하십시오. 이 가이드는 전기 안전에 대한 조언이 아닙니다.",
         ],
@@ -3868,7 +3868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "로컬 LLM용으로 RTX 4090은 지금도 살 만합니까?",
-            a: "구할 수 있는 가격에 달려 있습니다. RTX 4090은 24 GB이고 7B 테스트에서 186.2 tok/s이지만, 신품 최저 호가는 2026년 10월 11일 $2,083.48였고([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 해당 보고서는 최신 값이 아닐 수 있다고 밝힘), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). 중고는 10월에 $2,575–3,010에 낙찰되었습니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). 중고 RTX 3090(약 $1,500–1,725, 158.2 tok/s)은 같은 24 GB를 더 싸게 제공하지만 프롬프트 처리는 느립니다. RTX 4090은 주로 더 빠른 프롬프트 처리가 필요할 때 의미가 있습니다.",
+            a: "구할 수 있는 가격에 달려 있습니다. RTX 4090은 24 GB이고 7B 테스트에서 186.2 tok/s이지만, 신품 최저 호가는 2026년 12월 21일 $4,799였고([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). 중고는 10월에 $2,575–3,010에 낙찰되었습니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). 중고 RTX 3090(약 $1,500–1,725, 158.2 tok/s)은 같은 24 GB를 더 싸게 제공하지만 프롬프트 처리는 느립니다. RTX 4090은 주로 더 빠른 프롬프트 처리가 필요할 때 의미가 있습니다.",
           },
           {
             q: "중고 RTX 3090은 지금도 로컬 LLM에 좋은 선택입니까?",
@@ -3888,7 +3888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "로컬 LLM용으로 VRAM 32 GB인 GPU는 무엇입니까?",
-            a: "RTX 5090(32 GB GDDR7)은 이들 출처에서 VRAM이 가장 큰 GeForce 카드이며 7B 테스트에서 290.0 tok/s를 생성합니다. NVIDIA는 총 그래픽 전력 575 W와 필요 시스템 전력 1,000 W를 표기하며, 2026년 10월 11일에 확인된 신품 최저 호가는 $4,920.99였습니다(권장가 $1,999). 24 GB 대비 추가 8 GB는 주로 약 32B 모델에서 더 정밀한 양자화나 긴 컨텍스트에 쓰입니다(추정). 70B급 모델은 여전히 약 43 GB가 필요합니다.",
+            a: "RTX 5090(32 GB GDDR7)은 이들 출처에서 VRAM이 가장 큰 GeForce 카드이며 7B 테스트에서 290.0 tok/s를 생성합니다. NVIDIA는 총 그래픽 전력 575 W와 필요 시스템 전력 1,000 W를 표기하며, 2026년 12월 21일에 확인된 신품 최저 호가는 $6,999였습니다(권장가 $1,999). 24 GB 대비 추가 8 GB는 주로 약 32B 모델에서 더 정밀한 양자화나 긴 컨텍스트에 쓰입니다(추정). 70B급 모델은 여전히 약 43 GB가 필요합니다.",
           },
         ],
       },
@@ -3918,7 +3918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[llama.cpp discussion #10879: Vulkan 성능](https://github.com/ggml-org/llama.cpp/discussions/10879) -- AMD, Intel, NVIDIA의 사용자 제출 결과.",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- 권장가와 eBay 낙찰가(갱신일 2026-11-27, 중고 RTX 3090: 2026년 11월 13~23일, 중고 RTX 5090: 2026년 11월 6~25일).",
           "[heise: Graphics card prices skyrocket, GeForce RTX 5070 Ti disappears](https://heise.de/-11142989) -- 입고 관련 보도(2026-01-15).",
-          "[BuySellRAM: NVIDIA consumer GPU market update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- 미국 최저 호가(2026년 10월 11일).",
+          "[Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) -- 미국 최저 호가(2026년 12월 21일).",
           "[GeekyInc: Best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/) -- 미국 Amazon 신품 가격과 eBay 미국 중고 호가 중앙값(2026년 11월 7일).",
           "[InsiderLLM: Used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) -- 중고 RTX 3060과 RTX 3090의 eBay 미국 낙찰 데이터.",
           "[Notebookcheck: Nvidia says RTX 50 series shipments continue](https://www.notebookcheck.net/Nvidia-says-RTX-50-Series-GPU-shipments-continue-while-reportedly-taking-losses-during-memory-shortage.1206098.0.html) -- NVIDIA 입장(2026-01-16).",
@@ -3981,7 +3981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "로컬 LLM용으로 RTX 4090은 지금도 살 만합니까?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "구할 수 있는 가격에 달려 있습니다. RTX 4090은 24 GB이고 7B 테스트에서 186.2 tok/s이지만, 신품 최저 호가는 2026년 10월 11일 $2,083.48였고([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 해당 보고서는 최신 값이 아닐 수 있다고 밝힘), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). 중고는 10월에 $2,575–3,010에 낙찰되었습니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). 중고 RTX 3090(약 $1,500–1,725, 158.2 tok/s)은 같은 24 GB를 더 싸게 제공하지만 프롬프트 처리는 느립니다. RTX 4090은 주로 더 빠른 프롬프트 처리가 필요할 때 의미가 있습니다.",
+            text: "구할 수 있는 가격에 달려 있습니다. RTX 4090은 24 GB이고 7B 테스트에서 186.2 tok/s이지만, 신품 최저 호가는 2026년 12월 21일 $4,799였고([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). 중고는 10월에 $2,575–3,010에 낙찰되었습니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). 중고 RTX 3090(약 $1,500–1,725, 158.2 tok/s)은 같은 24 GB를 더 싸게 제공하지만 프롬프트 처리는 느립니다. RTX 4090은 주로 더 빠른 프롬프트 처리가 필요할 때 의미가 있습니다.",
           },
         },
         {
@@ -4021,7 +4021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "로컬 LLM용으로 VRAM 32 GB인 GPU는 무엇입니까?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "RTX 5090(32 GB GDDR7)은 이들 출처에서 VRAM이 가장 큰 GeForce 카드이며 7B 테스트에서 290.0 tok/s를 생성합니다. NVIDIA는 총 그래픽 전력 575 W와 필요 시스템 전력 1,000 W를 표기하며, 2026년 10월 11일에 확인된 신품 최저 호가는 $4,920.99였습니다(권장가 $1,999). 24 GB 대비 추가 8 GB는 주로 약 32B 모델에서 더 정밀한 양자화나 긴 컨텍스트에 쓰입니다(추정). 70B급 모델은 여전히 약 43 GB가 필요합니다.",
+            text: "RTX 5090(32 GB GDDR7)은 이들 출처에서 VRAM이 가장 큰 GeForce 카드이며 7B 테스트에서 290.0 tok/s를 생성합니다. NVIDIA는 총 그래픽 전력 575 W와 필요 시스템 전력 1,000 W를 표기하며, 2026년 12월 21일에 확인된 신품 최저 호가는 $6,999였습니다(권장가 $1,999). 24 GB 대비 추가 8 GB는 주로 약 32B 모델에서 더 정밀한 양자화나 긴 컨텍스트에 쓰입니다(추정). 70B급 모델은 여전히 약 43 GB가 필요합니다.",
           },
         },
       ],
@@ -4037,7 +4037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 1,
           name: "RTX 5070 Ti — 16 GB 구간",
-          description: "7B 테스트 176.9 tok/s, 신품 최저 호가 $1,007.98(미국, 2026년 10월 11일).",
+          description: "7B 테스트 176.9 tok/s, 신품 최저 호가 $1,399(미국, 2026년 12월 21일).",
         },
         {
           "@type": "ListItem",
@@ -4049,7 +4049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           position: 3,
           name: "RTX 5090 — 32 GB 구간",
-          description: "7B 테스트 290.0 tok/s, 신품 최저 호가 $4,920.99(미국, 2026년 10월 11일, 권장가 $1,999).",
+          description: "7B 테스트 290.0 tok/s, 신품 최저 호가 $6,999(미국, 2026년 12월 21일, 권장가 $1,999).",
         },
         {
           "@type": "ListItem",
