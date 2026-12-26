@@ -29,3 +29,5 @@ Checklist, answer one line per item in your final report (done + evidence, or no
     'we tested / measured' statement is SKIPPED (reason: owner rule), unless the page itself shows it cannot be a PromptQuorum test
     (e.g. it cites another source's numbers); in that case report it for the owner instead of changing it.
 Final report: at most 40 lines: per F-number verdict, files changed, what you could not verify.
+
+Commit messages: no AI attribution lines (CLAUDE.md "Do NOT").
