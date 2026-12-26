@@ -1617,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'macOS: use um hipervisor como o VirtualBox (Apple silicon usa a opção ARM de 64 bits) com a mesma configuração de rede em modo bridge.',
           'Linux: rode o HAOS em uma VM (por exemplo, KVM) ou use a instalação Container com Docker Compose. O Container não inclui apps (antes add-ons), então Thread e Z-Wave exigem configuração separada.',
           'Quando a VM iniciar, abra homeassistant.local em qualquer navegador (se falhar, acrescente a porta :8123 ou use o IP da VM); como o controle é feito pelo navegador, funciona em qualquer sistema operacional de desktop.',
-          'Para uso contínuo, escolha um dispositivo dedicado — Home Assistant Green (preço recomendado US$ 199; no Brasil, os preços podem variar bastante devido a impostos de importação; 4 GB de RAM, 32 GB de armazenamento) ou um Raspberry Pi 4 ou 5 com pelo menos 2 GB de RAM — para que o hub continue funcionando quando seu PC entrar em suspensão. Veja [o guia oficial de instalação](https://www.home-assistant.io/installation/). Preços em dólares; os preços no Brasil podem variar.',
+          'Para uso contínuo, escolha um dispositivo dedicado — Home Assistant Green (preço recomendado US$ 199; no Brasil, os preços podem variar bastante devido a impostos de importação; 4 GB de RAM, 32 GB de armazenamento) ou um Raspberry Pi 4 ou 5 com pelo menos 2 GB de RAM — para que o hub continue funcionando quando seu PC entrar em suspensão. Veja [o guia oficial de instalação](https://www.home-assistant.io/installation/).',
         ],
       },
       firstStart: {

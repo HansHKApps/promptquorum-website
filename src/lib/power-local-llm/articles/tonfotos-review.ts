@@ -404,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Hersteller: Andrey Isaev, laut Datenschutzerklärung als Einzelunternehmer in Eriwan, Armenien, registriert.',
-          'Kosten: eine kostenlose Lizenz ohne Zeitlimit für höchstens 12 getaggte Personen, dazu zwei unbefristete Bezahllizenzen (Personal 59 US-Dollar, Family 159 US-Dollar).',
+          'Kosten: eine kostenlose Lizenz ohne Zeitlimit für höchstens 12 getaggte Personen, dazu zwei unbefristete Bezahllizenzen (Personal 59 US-Dollar, Family 159 US-Dollar). Preise in US-Dollar; die Preise in Deutschland können abweichen.',
           'Einrichtung: gewöhnliche Installationsprogramme für jedes Betriebssystem; ein Terminal ist nicht nötig.',
           'Umfang: Verwaltung von Foto- und Videoarchiven mit Gesichtserkennung; ein Chat-Assistent oder Sprachmodell wird nicht beschrieben.',
           'Pflege: Der Entwickler hat am 9. Dezember 2026 Version 1.17.3 angekündigt; die Download-Seite selbst zeigt weiterhin eine Platzhalter-Versionsnummer.',

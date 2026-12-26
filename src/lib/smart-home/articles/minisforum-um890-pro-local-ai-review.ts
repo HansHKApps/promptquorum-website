@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whichConfig: {
         id: 'which-config',
         title: 'Quelle configuration choisir ?',
-        content: 'Le UM890 Pro est vendu en plusieurs variantes. Voici comment choisir en fonction de votre charge de travail. **Les prix ci-dessous sont des prix catalogue du magasin officiel en USD ( ; les prix en France diffèrent)** — consultez le revendeur pour les tarifs actuels. Prix en dollars US ; les prix en France peuvent varier.',
+        content: 'Le UM890 Pro est vendu en plusieurs variantes. Voici comment choisir en fonction de votre charge de travail. **Les prix ci-dessous sont des prix catalogue du magasin officiel en USD ; les prix en France diffèrent)** — consultez le revendeur pour les tarifs actuels.',
         columns: ['Configuration', 'Utilisation type', 'Prix catalogue', 'Modèle max recommandé'],
         rows: [
           {
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whichConfig: {
         id: 'which-config',
         title: 'どの構成を選ぶ?',
-        content: 'UM890 Proはいくつかのバリエーションで販売されています。ワークロードに応じて選ぶ方法を以下に示します。**以下の価格は公式ストアの米国USD定価です（、日本での価格は異なります）** — 現在の価格についてはリテーラーに確認してください。価格は米ドル表記です。価格は地域や販売店により異なります。',
+        content: 'UM890 Proはいくつかのバリエーションで販売されています。ワークロードに応じて選ぶ方法を以下に示します。**以下の価格は公式ストアの米国USD定価です（日本での価格は異なります）** — 現在の価格についてはリテーラーに確認してください。',
         columns: ['構成', '理想的', '公式定価', '最大推奨モデル'],
         rows: [
           {
@@ -2800,7 +2800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whichConfig: {
         id: 'which-config',
         title: 'Qual configuração escolher?',
-        content: 'O UM890 Pro é vendido em várias variantes. Aqui está como escolher com base na sua carga de trabalho. **Os preços abaixo são preços de tabela da loja oficial nos EUA, em USD (no Brasil os preços variam bastante por causa dos impostos de importação)** — verifique com o varejista os preços atuais. Preços em dólares; os preços no Brasil podem variar.',
+        content: 'O UM890 Pro é vendido em várias variantes. Aqui está como escolher com base na sua carga de trabalho. **Os preços abaixo são preços de tabela da loja oficial nos EUA, em USD (no Brasil os preços variam bastante por causa dos impostos de importação)** — verifique com o varejista os preços atuais.',
         columns: ['Configuração', 'Ideal para', 'Preço de tabela', 'Modelo máx recomendado'],
         rows: [
           {

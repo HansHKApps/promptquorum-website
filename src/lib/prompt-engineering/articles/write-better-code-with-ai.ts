@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**The output of any AI coding session is only as good as the instruction you give — a vague prompt produces vague code, a structured prompt gives the model far more to work with.** Large Language Models (LLMs) — the class of neural networks behind GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon — do not "understand" your project; they predict the next most likely token based on patterns learned from billions of lines of code.',
             'This means your prompt is an architectural contract, not a casual question. When you specify the programming language, expected inputs/outputs, and edge cases to handle, you consistently receive code closer to production-ready.',
-            'These prompting techniques apply identically to local coding stacks. To replace a cloud assistant with an open-source pairing of Cline + Ollama + Qwen3-Coder, see [Replace GitHub Copilot With a Local LLM](/power-local-llm/replace-github-copilot-with-local-llm).',
+            'These prompting techniques apply identically to local coding stacks. To replace a cloud assistant with an open-source pairing of Ollama + Qwen3-Coder, see [Replace GitHub Copilot With a Local LLM](/power-local-llm/replace-github-copilot-with-local-llm).',
           ],
         },
         modelComparison: {
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Der Output jeder KI-Programmier-Session ist nur so gut wie die Anweisung, die du gibst — ein vager Prompt erzeugt vagen Code, ein strukturierter Prompt gibt dem Modell deutlich mehr Anhaltspunkte.** Large Language Models (LLMs) — die Klasse neuronaler Netzwerke hinter GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon — "verstehen" Ihr Projekt nicht; sie sagen das nächste wahrscheinlichste Token basierend auf Mustern vorher, die sie aus Milliarden Codezeilen gelernt haben.',
             'Das bedeutet, Ihr Prompt ist ein Architektur-Vertrag, keine beiläufige Frage. Wenn Sie die Programmiersprache, erwartete Eingaben/Ausgaben und Edge Cases spezifizieren, die Sie handhaben wollen, erhalten Sie durchgehend Code, der näher an Production-Ready ist.',
             'In einem Satz: Die Aufgabe des Entwicklers hat sich verschoben von "jede Zeile schreiben" zu "Anweisungen schreiben, die eine KI ausführt" — die Fähigkeit ist Prompt Engineering, nicht Schreibgeschwindigkeit.',
-            'Diese Prompting-Techniken gelten genauso für lokale Coding-Stacks. Um einen Cloud-Assistenten durch das Open-Source-Trio Cline + Ollama + Qwen3-Coder zu ersetzen, siehe [GitHub Copilot durch ein lokales LLM ersetzen](/de/power-local-llm/replace-github-copilot-with-local-llm).',
+            'Diese Prompting-Techniken gelten genauso für lokale Coding-Stacks. Um einen Cloud-Assistenten durch das Open-Source-Trio Ollama + Qwen3-Coder zu ersetzen, siehe [GitHub Copilot durch ein lokales LLM ersetzen](/de/power-local-llm/replace-github-copilot-with-local-llm).',
           ],
         },
         modelComparison: {
@@ -2508,7 +2508,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**La sortie de toute session de codage IA est aussi bonne que l\'instruction que vous donnez — un prompt vague produit du code vague, un prompt structuré donne au modèle bien plus d\'éléments pour travailler.** Les modèles de langage de grande taille (LLM) — la classe de réseaux de neurones derrière GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon — ne « comprennent » pas votre projet ; ils prédisent le token le plus probable basé sur les patterns appris de milliards de lignes de code.',
             'Cela signifie que votre prompt est un contrat architectural, pas une question improvisée. Quand vous précisez le langage de programmation, les entrées/sorties attendues et les cas limites à gérer, vous recevez systématiquement du code plus proche d\'être prêt pour la production.',
             'En une phrase : Le rôle du développeur s\'est déplacé de l\'écriture de chaque ligne à l\'écriture d\'instructions qu\'une IA exécute — la compétence est l\'ingénierie des prompts, pas la vitesse de frappe.',
-            'Ces techniques de prompting s\'appliquent à l\'identique aux stacks de code locales. Pour remplacer un assistant cloud par le couple open-source Cline + Ollama + Qwen3-Coder, voir [Remplacer GitHub Copilot par un LLM local](/fr/power-local-llm/replace-github-copilot-with-local-llm).',
+            'Ces techniques de prompting s\'appliquent à l\'identique aux stacks de code locales. Pour remplacer un assistant cloud par le couple open-source Ollama + Qwen3-Coder, voir [Remplacer GitHub Copilot par un LLM local](/fr/power-local-llm/replace-github-copilot-with-local-llm).',
           ],
         },
         modelComparison: {
@@ -3039,7 +3039,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**AI コーディングセッションの出力は、提供する指示と同等です。曖昧なプロンプトは曖昧なコード、構造化されたプロンプトはモデルにはるかに多くの手がかりを与えます。** 大規模言語モデル（LLM）はプロジェクトを「理解」しません。代わりに、数十億行のコードから学んだパターンに基づいて、次の最も可能性の高いトークンを予測します。',
             'つまり、プロンプトは気軽な質問ではなく、アーキテクチャ契約です。プログラミング言語、期待される入力/出力、処理するエッジケースを指定すると、本番環境対応に近いコードが一貫して得られます。',
             '一文で言うと：開発者のジョブは「すべての行を書く」から「AI が実行する指示を書く」にシフトしました。スキルはプロンプトエンジニアリング、キーボード速度ではありません。',
-            'これらのプロンプト技法はローカルのコーディングスタックにもそのまま当てはまります。クラウドアシスタントをオープンソースの Cline + Ollama + Qwen3-Coder で置き換える方法は、[GitHub Copilot をローカル LLM で置き換える](/ja/power-local-llm/replace-github-copilot-with-local-llm)を参照してください。',
+            'これらのプロンプト技法はローカルのコーディングスタックにもそのまま当てはまります。クラウドアシスタントをオープンソースの Ollama + Qwen3-Coder で置き換える方法は、[GitHub Copilot をローカル LLM で置き換える](/ja/power-local-llm/replace-github-copilot-with-local-llm)を参照してください。',
           ],
         },
         modelComparison: {
@@ -3532,7 +3532,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**任何AI编码会话的输出质量只取决于你给出的指令 — 模糊的提示词会产生模糊的代码，结构化的提示词则能给模型提供多得多的依据。** 大语言模型（LLM） — GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon等神经网络类别 — 不"理解"你的项目；它们根据从数十亿行代码学习到的模式预测下一个最可能的token。',
             '这意味着你的提示词是一个架构合约，而不是随意的问题。当你指定编程语言、预期的输入/输出和要处理的边界情况时，你始终会收到更接近生产就绪的代码。',
             '一句话：开发人员的工作已经从编写每一行代码转变为编写AI执行的指令 — 这种技能是提示工程，而不是打字速度。',
-            '这些提示技巧同样适用于本地编码栈。要用 Cline + Ollama + Qwen3-Coder 这套开源组合替代云端助手，请参阅[用本地 LLM 替代 GitHub Copilot](/zh/power-local-llm/replace-github-copilot-with-local-llm)。',
+            '这些提示技巧同样适用于本地编码栈。要用 Ollama + Qwen3-Coder 这套开源组合替代云端助手，请参阅[用本地 LLM 替代 GitHub Copilot](/zh/power-local-llm/replace-github-copilot-with-local-llm)。',
           ],
         },
         modelComparison: {
@@ -4043,7 +4043,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**AI 코딩 세션의 출력은 제공하는 지시만큼만 좋습니다 — 모호한 프롬프트는 모호한 코드를 생성하고, 구조화된 프롬프트는 모델에 훨씬 많은 단서를 줍니다.** 대형 언어 모델(LLM) — GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon를 뒷받침하는 신경망 계열 — 은 사용자의 프로젝트를 "이해"하지 않습니다. 수십억 줄의 코드에서 학습한 패턴을 기반으로 다음으로 가장 가능성 있는 토큰을 예측합니다.',
             '이는 프롬프트가 단순한 질문이 아닌 아키텍처 계약임을 의미합니다. 프로그래밍 언어, 예상 입출력, 처리할 엣지 케이스를 명시하면 프로덕션에 더 가까운 코드를 일관되게 받을 수 있습니다.',
             '한 문장으로: 개발자의 역할은 모든 줄을 직접 작성하는 것에서 AI가 실행하는 지시를 작성하는 것으로 전환되었습니다 — 필요한 기술은 키보딩 속도가 아닌 프롬프트 엔지니어링입니다.',
-            '이러한 프롬프팅 기법은 로컬 코딩 스택에도 동일하게 적용됩니다. Cline + Ollama + Qwen3-Coder의 오픈 소스 조합으로 클라우드 보조 도구를 대체하려면 [GitHub Copilot을 로컬 LLM으로 교체하기](/ko/power-local-llm/replace-github-copilot-with-local-llm)를 참조하십시오.',
+            '이러한 프롬프팅 기법은 로컬 코딩 스택에도 동일하게 적용됩니다. Ollama + Qwen3-Coder의 오픈 소스 조합으로 클라우드 보조 도구를 대체하려면 [GitHub Copilot을 로컬 LLM으로 교체하기](/ko/power-local-llm/replace-github-copilot-with-local-llm)를 참조하십시오.',
           ],
         },
         modelComparison: {

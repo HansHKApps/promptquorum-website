@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Wie schneiden LM Studio, Jan und GPT4All 2026 im Vergleich ab?',
-        content: 'Funktionsvergleich von LM Studio, Jan und GPT4All.',
+        content: 'Funktionsvergleich von LM Studio, Jan und GPT4All. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         rows: [
           { 'Kriterium': 'Ideal für', 'LM Studio': 'Power-User', 'Jan': 'Datenschutz-Nutzer', 'GPT4All': 'Einsteiger' },
           { 'Kriterium': 'Chat mit lokalen Dateien', 'LM Studio': 'Ja (im Chat anhängen)', 'Jan': 'Ja (im Chat anhängen)', 'GPT4All': 'Ja (LocalDocs)' },
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'LM Studio、Jan、GPT4Allの2026年時点の比較',
-        content: 'LM Studio、Jan、GPT4Allの機能比較です。',
+        content: 'LM Studio、Jan、GPT4Allの機能比較です。価格は米ドル表記です。価格は地域や販売店により異なります。',
         rows: [
           { '基準': '最適な用途', 'LM Studio': 'パワーユーザー', 'Jan': 'プライバシー重視', 'GPT4All': '初心者' },
           { '基準': 'ローカルファイルとのチャット', 'LM Studio': 'あり（チャットに添付）', 'Jan': 'あり（チャットに添付）', 'GPT4All': 'あり（LocalDocs）' },
@@ -1680,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: '¿Cómo se comparan LM Studio, Jan y GPT4All en 2026?',
-        content: 'Comparación de funciones de LM Studio, Jan y GPT4All.',
+        content: 'Comparación de funciones de LM Studio, Jan y GPT4All. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         rows: [
           { 'Criterio': 'Ideal para', 'LM Studio': 'Usuarios avanzados', 'Jan': 'Usuarios de privacidad', 'GPT4All': 'Principiantes' },
           { 'Criterio': 'Chat con archivos locales', 'LM Studio': 'Sí (adjuntar en el chat)', 'Jan': 'Sí (adjuntar en el chat)', 'GPT4All': 'Sí (LocalDocs)' },
@@ -1974,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: '2026년 LM Studio, Jan, GPT4All 비교',
-        content: 'LM Studio, Jan, GPT4All의 기능 비교입니다.',
+        content: 'LM Studio, Jan, GPT4All의 기능 비교입니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         rows: [
           { '기준': '최적 대상', 'LM Studio': '고급 사용자', 'Jan': '개인정보 중시 사용자', 'GPT4All': '초보자' },
           { '기준': '로컬 파일과 채팅', 'LM Studio': '예(채팅에 첨부)', 'Jan': '예(채팅에 첨부)', 'GPT4All': '예(LocalDocs)' },
