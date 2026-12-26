@@ -59,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Privacy toggle: Enable "Process data only on device" in Settings > Galaxy AI to prevent cloud fallback. Knox Vault hardware security enclave protects sensitive data; Knox Matrix synchronizes settings across devices.',
           'On-device image generation: Samsung partnered with Nota AI on EdgeFusion, which generates 512×512 images in under one second on the Exynos 2600 NPU using LCM-based Stable Diffusion optimization. Creative Studio (the user-facing app) requires network + Samsung account.',
           'Running your own LLMs: LPDDR5X memory (~85 GB/s) limits decode throughput. A quantized 7B model at Q4 (4-bit, ~3.5 GB) reaches ~24 tokens/sec theoretical max. Use MLC Chat or Ollama for Android to test.',
-          'RAM: the S26 and S26+ ship with 12 GB; the S26 Ultra with 12 GB or 16 GB. Memory size sets which models fit, and bandwidth sets decode speed, so a 12 GB base S26 is enough for 3B–8B Q4 models and the 16 GB Ultra adds headroom for larger ones.'
+          'RAM: the S26 and S26+ ship with 12 GB; the S26 Ultra with 12 GB or 16 GB. Memory size sets which models fit, and bandwidth sets decode speed, so a 12 GB base S26 is enough for 2B–8B Q4 models and the 16 GB Ultra adds headroom for larger ones.'
         ]
       },
       'what-is-galaxy-ai': {
@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The Galaxy S26\'s memory bandwidth is the limiting factor. LPDDR5X at ~85 GB/s means token generation (the "decode phase" of LLM inference) maxes out at roughly memory_bandwidth / model_size_in_bytes tokens per second.',
           'Math: A 7B parameter model in FP16 (16-bit floats) weighs ~14 GB. At ~85 GB/s ÷ 14 GB ≈ 6 tokens/sec theoretical maximum. But quantization changes this dramatically.',
           'Quantized at Q4 (4-bit, storing 2 parameters per byte), the same 7B model shrinks to ~3.5 GB. Throughput scales: ~85 GB/s ÷ 3.5 GB ≈ 24 tokens/sec theoretical max. Real-world is lower due to compute overhead; a rough, unverified estimate for a quantized 7B model on the Galaxy S26 is 8–15 tokens/sec.',
-          'Best tools: MLC Chat (cross-platform, community models), Google AI Edge Gallery, and Ollama running inside Termux. All support quantized models. Start with a 3B–8B model (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) at Q4 or Q5; a 7B–8B model fits in 12 GB RAM but leaves less room for Android itself.'
+          'Best tools: MLC Chat (cross-platform, community models), Google AI Edge Gallery, and Ollama running inside Termux. All support quantized models. Start with a 2B–8B model (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) at Q4 or Q5; a 7B–8B model fits in 12 GB RAM but leaves less room for Android itself.'
         ],
         items: [
           'Use Q4 (4-bit) quantization for 7B models; Q3 (3-bit) fits larger models but loses quality',
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is the base Galaxy S26 enough for on-device AI, or do I need the Ultra?',
-            a: 'For Galaxy AI features, the base S26 is enough: Samsung gives all three models the same Galaxy AI suite. For running your own models, RAM matters most: the S26 and S26+ have 12 GB, the Ultra 12 GB or 16 GB. A 12 GB phone handles 3B–8B models at Q4; choose the 16 GB Ultra only for larger models. Independent AI tests show the Exynos 2600 and Snapdragon 8 Elite Gen 5 roughly level.'
+            a: 'For Galaxy AI features, the base S26 is enough: Samsung gives all three models the same Galaxy AI suite. For running your own models, RAM matters most: the S26 and S26+ have 12 GB, the Ultra 12 GB or 16 GB. A 12 GB phone handles 2B–8B models at Q4; choose the 16 GB Ultra only for larger models. Independent AI tests show the Exynos 2600 and Snapdragon 8 Elite Gen 5 roughly level.'
           },
           {
             q: 'What\'s the difference between Exynos 2600 and Snapdragon 8 Elite Gen 5?',
@@ -415,7 +415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '프라이버시 토글: 설정 > Galaxy AI에서 "디바이스에서만 데이터 처리"를 활성화하면 클라우드 폴백을 방지합니다. Knox Vault 하드웨어 보안은 민감한 데이터를 보호하고, Knox Matrix는 디바이스 간 설정을 동기화합니다.',
           '온디바이스 이미지 생성: 삼성이 Nota AI와 파트너십을 통해 EdgeFusion을 개발했으며, Exynos 2600 NPU에서 1초 미만에 512×512 이미지를 생성합니다. Creative Studio(사용자 대면 앱)는 네트워크 + 삼성 계정이 필요합니다.',
           '자신의 LLM 실행: LPDDR5X 메모리(~85 GB/s)가 디코드 처리량을 제한합니다. Q4(4비트)로 양자화된 7B 모델은 이론적으로 최대 ~24 tokens/sec에 도달합니다. MLC Chat 또는 Android용 Ollama를 사용하여 테스트하세요.',
-          'RAM: S26과 S26+는 12 GB, S26 Ultra는 12 GB 또는 16 GB입니다. 메모리 용량이 들어가는 모델을 정하고 대역폭이 디코드 속도를 정하므로, 12 GB 기본 S26으로 3B–8B Q4 모델은 충분하고 16 GB Ultra는 더 큰 모델을 위한 여유를 줍니다.'
+          'RAM: S26과 S26+는 12 GB, S26 Ultra는 12 GB 또는 16 GB입니다. 메모리 용량이 들어가는 모델을 정하고 대역폭이 디코드 속도를 정하므로, 12 GB 기본 S26으로 2B–8B Q4 모델은 충분하고 16 GB Ultra는 더 큰 모델을 위한 여유를 줍니다.'
         ]
       },
       'what-is-galaxy-ai': {
@@ -429,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Galaxy AI는 Personal Data Engine(PDE)을 통해 온디바이스 기능을 실행하고 필요에 따라 클라우드 기능을 제공하며, 단일 토글로 디바이스 전용 처리를 강제합니다.' },
-          { type: 'plain-terms', text: 'Knox Vault = 암호 용 하드웨어 잠금장치; PDE = 데이터를 업로드하지 않고 학습; 토글 = 클라우드 기능 활성화 여부를 선택합니다.' }
+          { type: 'plain-terms', text: 'Knox Vault = 암호 용 하드웨어 잠금장치; PDE = 휴대폰에서 학습(삼성에 따르면 기기 내 처리); 토글 = 클라우드 기능 활성화 여부를 선택합니다.' }
         ]
       },
       'on-device-vs-cloud': {
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '갤럭시 S26의 메모리 대역폭은 제한 요소입니다. LPDDR5X ~85 GB/s는 토큰 생성("디코드 단계")을 대략 memory_bandwidth / model_size_in_bytes tokens/sec로 제한합니다.',
           '계산: 7B 매개변수 모델(FP16, 16비트 부동소수점)은 ~14 GB입니다. ~85 GB/s ÷ 14 GB ≈ 6 tokens/sec 이론적 최대치. 하지만 양자화는 이를 급격하게 변경합니다.',
           'Q4(4비트, 바이트당 2개 매개변수)로 양자화하면 동일한 7B 모델은 ~3.5 GB로 축소됩니다. 처리량은 다음과 같이 확장됩니다: ~85 GB/s ÷ 3.5 GB ≈ 24 tokens/sec 이론적 최대치. 실제 세계는 계산 오버헤드로 인해 더 낮지만, 갤럭시 S26의 양자화된 7B 모델에 대한 대략적 추정치는 8–15 tokens/sec이며 검증된 값이 아닙니다.',
-          '최적 도구: MLC Chat(크로스 플랫폼, 커뮤니티 모델), Google AI Edge Gallery, Termux에서 실행하는 Ollama. 모두 양자화 모델을 지원합니다. 3B–8B 모델(Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini)을 Q4 또는 Q5 양자화로 시작하세요. 7B–8B 모델은 12 GB RAM에 들어가지만 Android 자체를 위한 여유가 줄어듭니다.'
+          '최적 도구: MLC Chat(크로스 플랫폼, 커뮤니티 모델), Google AI Edge Gallery, Termux에서 실행하는 Ollama. 모두 양자화 모델을 지원합니다. 2B–8B 모델(Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini)을 Q4 또는 Q5 양자화로 시작하세요. 7B–8B 모델은 12 GB RAM에 들어가지만 Android 자체를 위한 여유가 줄어듭니다.'
         ],
         items: [
           '7B 모델의 경우 Q4(4비트) 양자화 사용; Q3(3비트)은 더 큰 모델에 맞지만 품질 손실',
@@ -586,7 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Knox Vault = 삼성이 설명하는 비밀용 격리 하드웨어 저장소',
-          'PDE = 로컬 학습 엔진; 업로드하지 않고 데이터에서 학습',
+          'PDE = 사용자 데이터에서 학습하는 엔진; 삼성에 따르면 기기 내 처리',
           '"디바이스에서만 데이터 처리" 토글 = 지원 기능의 모든 클라우드 폴백 차단',
           'Creative Studio = 클라우드 의존; 비활성화하면 이미지 생성 데이터 전송 방지',
           'Gemini 에이전트 = Google 지원; 다단계 작업을 위해 Google 계정 사용',
@@ -611,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
           q: '기본 갤럭시 S26만으로 온디바이스 AI에 충분한가요, 아니면 Ultra가 필요한가요?',
-          a: 'Galaxy AI 기능에는 기본 S26으로 충분합니다. 삼성은 세 모델 모두에 같은 Galaxy AI 제품군을 제공합니다. 자신의 모델을 실행할 때는 RAM이 가장 중요합니다. S26과 S26+는 12 GB, Ultra는 12 GB 또는 16 GB입니다. 12 GB 휴대폰은 Q4의 3B–8B 모델을 처리하며, 더 큰 모델이 필요할 때만 16 GB Ultra를 고르세요. 독립 AI 테스트에서 Exynos 2600과 Snapdragon 8 Elite Gen 5는 대체로 비슷합니다.'
+          a: 'Galaxy AI 기능에는 기본 S26으로 충분합니다. 삼성은 세 모델 모두에 같은 Galaxy AI 제품군을 제공합니다. 자신의 모델을 실행할 때는 RAM이 가장 중요합니다. S26과 S26+는 12 GB, Ultra는 12 GB 또는 16 GB입니다. 12 GB 휴대폰은 Q4의 2B–8B 모델을 처리하며, 더 큰 모델이 필요할 때만 16 GB Ultra를 고르세요. 독립 AI 테스트에서 Exynos 2600과 Snapdragon 8 Elite Gen 5는 대체로 비슷합니다.'
           },
           {
             q: 'Exynos 2600과 Snapdragon 8 Elite Gen 5의 차이점은 무엇인가요?',
@@ -762,7 +762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Datenschutz-Toggle: Aktivieren Sie "Daten nur auf dem Gerät verarbeiten" in Einstellungen > Galaxy AI, um Cloud-Fallbacks zu verhindern. Knox Vault bietet Hardwaresicherheit; Knox Matrix synchronisiert Einstellungen zwischen Geräten.',
           'Lokale Bildgenerierung: Samsung partnerte mit Nota AI an EdgeFusion, das 512×512 Bilder in unter einer Sekunde auf Exynos 2600 NPU generiert. Creative Studio (die Benutzer-App) benötigt Netzwerk + Samsung-Konto.',
           'Ihre eigenen LLMs: LPDDR5X-Speicher (~85 GB/s) begrenzt Decodedurchsatz. Ein 7B-Modell bei Q4 (4-Bit) erreicht ~24 tokens/sec theoretisches Maximum. Verwenden Sie MLC Chat oder Ollama für Android zum Testen.',
-          'RAM: S26 und S26+ haben 12 GB, das S26 Ultra 12 GB oder 16 GB. Die Speichergröße bestimmt, welche Modelle passen, die Bandbreite die Dekodiergeschwindigkeit: Ein S26 mit 12 GB reicht für 3B–8B-Modelle bei Q4, das Ultra mit 16 GB bietet Reserven für größere.'
+          'RAM: S26 und S26+ haben 12 GB, das S26 Ultra 12 GB oder 16 GB. Die Speichergröße bestimmt, welche Modelle passen, die Bandbreite die Dekodiergeschwindigkeit: Ein S26 mit 12 GB reicht für 2B–8B-Modelle bei Q4, das Ultra mit 16 GB bietet Reserven für größere.'
         ]
       },
       'what-is-galaxy-ai': {
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Galaxy AI führt lokale Funktionen via Personal Data Engine (PDE) aus und Cloud-Funktionen bei Bedarf, mit einem einzelnen Toggle zur Erzwingung von reiner Geräte-Verarbeitung.' },
-          { type: 'plain-terms', text: 'Knox Vault = Hardware-Sperr für Geheimnisse; PDE = Lernt aus Ihrem Telefon ohne Hochladen; Toggle = Ihre Entscheidung, ob Cloud-Funktionen an sind.' }
+          { type: 'plain-terms', text: 'Knox Vault = Hardware-Sperr für Geheimnisse; PDE = lernt aus Ihrem Telefon, laut Samsung auf dem Gerät; Toggle = Ihre Entscheidung, ob Cloud-Funktionen an sind.' }
         ]
       },
       'on-device-vs-cloud': {
@@ -846,7 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'LCM Scheduler: 2-Schritt-Denoising ersetzt 50-Schritt Standard, 96% weniger Rechnung',
           'Model-Level Tiling: reduziert Cross-Attention Speicher-Zugriffe, ~73% Latenz-Verbesserung',
-          'W8A16 Quantisierung: 8-Bit Gewichte, 16-Bit Aktivierungen, kein Qualitätsverlust',
+          'W8A16 Quantisierung: 8-Bit Gewichte, 16-Bit Aktivierungen, kein wahrnehmbarer Qualitätsverlust',
           'Ziel-Auflösung: 512×512 Pixel, fotorealistische Ausgabe',
           'NPU-optimiert: Exynos 2600 Tensor-Kerne handhaben die meisten Rechnungen; minimale CPU-Overhead',
           'Offline-fähig: null Netzwerk-Abhängigkeit wenn EdgeFusion aktiv'
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die Speicherbandbreite des Galaxy S26 ist der begrenzende Faktor. LPDDR5X bei ~85 GB/s bedeutet Token-Generierung (die "Dekodier-Phase" der LLM-Inferenz) maxes rund memory_bandwidth / model_size_in_bytes tokens pro Sekunde aus.',
           'Mathematik: Ein 7B-Parameter-Modell in FP16 (16-Bit Floats) wiegt ~14 GB. Bei ~85 GB/s ÷ 14 GB ≈ 6 tokens/sec theoretisches Maximum. Aber Quantisierung ändert das dramatisch.',
           'Bei Q4 (4-Bit, 2 Parameter pro Byte gespeichert), das gleiche 7B-Modell schrumpft auf ~3,5 GB. Durchsatz skaliert: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/sec theoretisches Max. Real-world ist niedriger wegen Rechnung-Overhead; eine grobe, ungeprüfte Schätzung für quantisiertes 7B auf dem Galaxy S26 sind 8–15 tokens/sec.',
-          'Beste Tools: MLC Chat (plattformübergreifend, Community-Modelle), Google AI Edge Gallery und Ollama in Termux. Alle unterstützen quantisierte Modelle. Beginnen Sie mit einem 3B–8B-Modell (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) bei Q4 oder Q5; ein 7B–8B-Modell passt in 12 GB RAM, lässt aber weniger Platz für Android selbst.'
+          'Beste Tools: MLC Chat (plattformübergreifend, Community-Modelle), Google AI Edge Gallery und Ollama in Termux. Alle unterstützen quantisierte Modelle. Beginnen Sie mit einem 2B–8B-Modell (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) bei Q4 oder Q5; ein 7B–8B-Modell passt in 12 GB RAM, lässt aber weniger Platz für Android selbst.'
         ],
         items: [
           'Q4 (4-Bit) Quantisierung für 7B-Modelle verwenden; Q3 passt größere aber mit Qualitätsverlust',
@@ -958,7 +958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Reicht das Basis-Galaxy-S26 für On-Device-KI oder brauche ich das Ultra?',
-            a: 'Für die Galaxy-AI-Funktionen reicht das Basis-S26: Samsung gibt allen drei Modellen dieselbe Galaxy-AI-Suite. Beim Ausführen eigener Modelle zählt vor allem der RAM: S26 und S26+ haben 12 GB, das Ultra 12 GB oder 16 GB. Ein Telefon mit 12 GB schafft 3B–8B-Modelle bei Q4; das Ultra mit 16 GB lohnt sich nur für größere Modelle. Unabhängige KI-Tests sehen den Exynos 2600 und den Snapdragon 8 Elite Gen 5 ungefähr gleichauf.'
+            a: 'Für die Galaxy-AI-Funktionen reicht das Basis-S26: Samsung gibt allen drei Modellen dieselbe Galaxy-AI-Suite. Beim Ausführen eigener Modelle zählt vor allem der RAM: S26 und S26+ haben 12 GB, das Ultra 12 GB oder 16 GB. Ein Telefon mit 12 GB schafft 2B–8B-Modelle bei Q4; das Ultra mit 16 GB lohnt sich nur für größere Modelle. Unabhängige KI-Tests sehen den Exynos 2600 und den Snapdragon 8 Elite Gen 5 ungefähr gleichauf.'
           },
           {
             q: 'Was ist der Unterschied zwischen Exynos 2600 und Snapdragon 8 Elite Gen 5?',
@@ -1102,7 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Toggle de confidentialité: Activez "Traiter les données uniquement sur l\'appareil" dans Paramètres > Galaxy AI pour empêcher les retours au cloud. Knox Vault fournit la sécurité matérielle; Knox Matrix synchronise les paramètres entre appareils.',
           'Génération d\'images locale: Samsung a associé avec Nota AI sur EdgeFusion, qui génère des images 512×512 en moins d\'une seconde sur Exynos 2600 NPU. Creative Studio (l\'app utilisateur) nécessite réseau + compte Samsung.',
           'Vos propres LLM: la mémoire LPDDR5X (~85 GB/s) limite le débit de décodage. Un modèle 7B à Q4 (4-bit) atteint ~24 tokens/sec maximum théorique. Utilisez MLC Chat, Google AI Edge Gallery ou Ollama dans Termux pour tester.',
-          'RAM: les S26 et S26+ sont livrés avec 12 Go; le S26 Ultra avec 12 ou 16 Go. La taille de la mémoire détermine quels modèles tiennent et la bande passante la vitesse de décodage: un S26 de base à 12 Go suffit pour des modèles 3B–8B en Q4, et l\'Ultra à 16 Go laisse plus de marge pour les plus grands.'
+          'RAM: les S26 et S26+ sont livrés avec 12 Go; le S26 Ultra avec 12 ou 16 Go. La taille de la mémoire détermine quels modèles tiennent et la bande passante la vitesse de décodage: un S26 de base à 12 Go suffit pour des modèles 2B–8B en Q4, et l\'Ultra à 16 Go laisse plus de marge pour les plus grands.'
         ]
       },
       'what-is-galaxy-ai': {
@@ -1250,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La bande passante mémoire du Galaxy S26 est le facteur limitant. LPDDR5X à ~85 GB/s signifie génération de tokens (la "phase de décodage" de l\'inférence LLM) plafonne à environ memory_bandwidth / model_size_in_bytes tokens par seconde.',
           'Mathématiques: Un modèle 7B paramètres en FP16 (floats 16-bit) pèse ~14 GB. À ~85 GB/s ÷ 14 GB ≈ 6 tokens/sec maximum théorique. Mais la quantification change cela drastiquement.',
           'Quantifiée à Q4 (4-bit, 2 paramètres par byte stockés), le même modèle 7B rétrécit à ~3,5 GB. Le débit s\'adapte: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/sec max théorique. Le monde réel est inférieur en raison de surcharge calcul; une estimation grossière, non vérifiée, pour un 7B quantifié sur Galaxy S26 est de 8–15 tokens/sec.',
-          'Meilleurs outils: MLC Chat (multi-plateforme, modèles communautaires), Google AI Edge Gallery et Ollama dans Termux. Tous supportent les modèles quantifiés. Débutez avec un modèle 3B–8B (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) en Q4 ou Q5; un modèle 7B–8B tient dans 12 Go de RAM mais laisse moins de place à Android lui-même.'
+          'Meilleurs outils: MLC Chat (multi-plateforme, modèles communautaires), Google AI Edge Gallery et Ollama dans Termux. Tous supportent les modèles quantifiés. Débutez avec un modèle 2B–8B (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) en Q4 ou Q5; un modèle 7B–8B tient dans 12 Go de RAM mais laisse moins de place à Android lui-même.'
         ],
         items: [
           'Utiliser quantification Q4 (4-bit) pour modèles 7B; Q3 (3-bit) s\'ajuste plus grandes mais perte qualité',
@@ -1298,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Le Galaxy S26 de base suffit-il pour l\'IA sur l\'appareil, ou faut-il l\'Ultra?',
-            a: 'Pour les fonctions Galaxy AI, le S26 de base suffit: Samsung offre la même suite Galaxy AI aux trois modèles. Pour exécuter vos propres modèles, la RAM compte le plus: les S26 et S26+ ont 12 Go, l\'Ultra 12 ou 16 Go. Un téléphone à 12 Go gère des modèles 3B–8B en Q4; ne choisissez l\'Ultra à 16 Go que pour des modèles plus grands. Les tests IA indépendants montrent l\'Exynos 2600 et le Snapdragon 8 Elite Gen 5 à peu près au même niveau.'
+            a: 'Pour les fonctions Galaxy AI, le S26 de base suffit: Samsung offre la même suite Galaxy AI aux trois modèles. Pour exécuter vos propres modèles, la RAM compte le plus: les S26 et S26+ ont 12 Go, l\'Ultra 12 ou 16 Go. Un téléphone à 12 Go gère des modèles 2B–8B en Q4; ne choisissez l\'Ultra à 16 Go que pour des modèles plus grands. Les tests IA indépendants montrent l\'Exynos 2600 et le Snapdragon 8 Elite Gen 5 à peu près au même niveau.'
           },
           {
             q: 'Quelle est la différence entre Exynos 2600 et Snapdragon 8 Elite Gen 5?',
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Toggle de privacidad: activa "Procesar datos solo en el dispositivo" en Ajustes > Galaxy AI para evitar el fallback en cloud. Knox Vault (enclave de seguridad por hardware) protege los datos sensibles; Knox Matrix sincroniza ajustes entre dispositivos.',
           'Generación de imágenes en el dispositivo: Samsung se asoció con Nota AI en EdgeFusion, que genera imágenes de 512×512 en menos de un segundo en el NPU del Exynos 2600 usando una optimización de Stable Diffusion basada en LCM. Creative Studio (la app de cara al usuario) requiere red + cuenta Samsung.',
           'Ejecutar tus propios LLM: la memoria LPDDR5X (~85 GB/s) limita el rendimiento de decodificación. Un modelo 7B cuantificado a Q4 (4-bit, ~3,5 GB) alcanza un máximo teórico de ~24 tokens/seg. Usa MLC Chat, Google AI Edge Gallery u Ollama en Termux para probarlo.',
-          'RAM: el S26 y el S26+ incluyen 12 GB; el S26 Ultra, 12 GB o 16 GB. El tamaño de la memoria define qué modelos caben y el ancho de banda define la velocidad de decodificación; un S26 base de 12 GB basta para modelos de 3B-8B en Q4 y el Ultra de 16 GB da margen para modelos mayores.'
+          'RAM: el S26 y el S26+ incluyen 12 GB; el S26 Ultra, 12 GB o 16 GB. El tamaño de la memoria define qué modelos caben y el ancho de banda define la velocidad de decodificación; un S26 base de 12 GB basta para modelos de 2B-8B en Q4 y el Ultra de 16 GB da margen para modelos mayores.'
         ]
       },
       'what-is-galaxy-ai': {
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El ancho de banda de memoria del Galaxy S26 es el factor limitante. LPDDR5X a ~85 GB/s significa que la generación de tokens (la "fase de decodificación" de la inferencia LLM) se limita aproximadamente a ancho_de_banda_de_memoria / tamaño_del_modelo_en_bytes tokens por segundo.',
           'Matemática: un modelo de 7B parámetros en FP16 (floats de 16-bit) pesa ~14 GB. A ~85 GB/s ÷ 14 GB ≈ 6 tokens/seg como máximo teórico. Pero la cuantificación cambia esto drásticamente.',
           'Cuantificado a Q4 (4-bit, almacenando 2 parámetros por byte), el mismo modelo de 7B se reduce a ~3,5 GB. El rendimiento escala: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/seg como máximo teórico. En el mundo real es menor por la sobrecarga de cómputo; una estimación aproximada y sin verificar para un 7B cuantificado en el Galaxy S26 es de 8-15 tokens/seg.',
-          'Mejores herramientas: MLC Chat (multiplataforma, modelos de la comunidad), Google AI Edge Gallery y Ollama dentro de Termux. Todas soportan modelos cuantificados. Empieza con un modelo de 3B-8B (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) en Q4 o Q5; un modelo de 7B-8B cabe en 12 GB de RAM, pero deja menos margen para Android.'
+          'Mejores herramientas: MLC Chat (multiplataforma, modelos de la comunidad), Google AI Edge Gallery y Ollama dentro de Termux. Todas soportan modelos cuantificados. Empieza con un modelo de 2B-8B (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) en Q4 o Q5; un modelo de 7B-8B cabe en 12 GB de RAM, pero deja menos margen para Android.'
         ],
         items: [
           'Usa cuantificación Q4 (4-bit) para modelos 7B; Q3 (3-bit) cabe en modelos más grandes pero pierde calidad',
@@ -1561,7 +1561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Galaxy AI es completamente local o usa la nube?', a: 'Híbrido. Samsung afirma que el Personal Data Engine funciona en el dispositivo, pero no publica dónde se procesan Filtrado de Llamadas, Now Nudge, Now Brief y Detección de Fraude. La generación de imágenes (Creative Studio), los agentes Gemini y Circle to Search requieren servidores cloud. Activa "Procesar datos solo en el dispositivo" en ajustes para forzar el procesamiento exclusivamente local en las funciones compatibles.' },
           { q: '¿Qué es el Personal Data Engine del Galaxy S26?', a: 'Samsung describe el Personal Data Engine (PDE) como el componente en el dispositivo que habilita experiencias de Galaxy AI personalizadas y sensibles al contexto. El material de lanzamiento de Samsung afirma que el PDE funciona en el dispositivo, pero no publica su arquitectura, el modelo que lo sustenta ni una lista de las funciones que dependen de él.' },
 { q: '¿Es seguro usar IA en el Galaxy S26?', a: 'Más seguro cuando el procesamiento se queda en el teléfono, pero no de forma uniforme. Creative Studio necesita conexión de red e inicio de sesión con cuenta Samsung, y Circle to Search necesita internet, así que esas funciones envían datos fuera del dispositivo. El ajuste "Procesar datos solo en el dispositivo" limita Galaxy AI al procesamiento local; las guías de versiones anteriores de One UI lo describen como un ajuste que activas tú mismo y señalan que las ediciones de fotos en la nube dejan de funcionar. Su ubicación en el menú varía según el firmware, así que confírmalo en tu teléfono y lee el aviso de privacidad de Samsung.' },
-{ q: '¿Basta el Galaxy S26 base para la IA en el dispositivo o necesito el Ultra?', a: 'Para las funciones de Galaxy AI basta el S26 base: Samsung ofrece la misma suite Galaxy AI en los tres modelos. Para ejecutar tus propios modelos, lo que más importa es la RAM: el S26 y el S26+ tienen 12 GB, el Ultra 12 GB o 16 GB. Un teléfono de 12 GB maneja modelos de 3B-8B en Q4; elige el Ultra de 16 GB solo para modelos mayores. Las pruebas independientes de IA muestran al Exynos 2600 y al Snapdragon 8 Elite Gen 5 más o menos igualados.' },
+{ q: '¿Basta el Galaxy S26 base para la IA en el dispositivo o necesito el Ultra?', a: 'Para las funciones de Galaxy AI basta el S26 base: Samsung ofrece la misma suite Galaxy AI en los tres modelos. Para ejecutar tus propios modelos, lo que más importa es la RAM: el S26 y el S26+ tienen 12 GB, el Ultra 12 GB o 16 GB. Un teléfono de 12 GB maneja modelos de 2B-8B en Q4; elige el Ultra de 16 GB solo para modelos mayores. Las pruebas independientes de IA muestran al Exynos 2600 y al Snapdragon 8 Elite Gen 5 más o menos igualados.' },
 { q: '¿Cuál es la diferencia entre el Exynos 2600 y el Snapdragon 8 Elite Gen 5?', a: 'Samsung afirma que el Exynos 2600 (2nm, Samsung Foundry) es +113% más rápido en IA que el Exynos 2500. El Snapdragon 8 Elite Gen 5 for Galaxy da al S26 Ultra +39% de NPU sobre el S25 Ultra (cifra de Samsung). En los resultados de MLPerf Mobile, el Exynos gana en clasificación, detección y lenguaje, y el Snapdragon gana en segmentación, superresolución y Stable Diffusion, así que ninguno es un ganador claro para la IA local.' },
           { q: '¿Puedo ejecutar un modelo de lenguaje grande en el Galaxy S26?', a: 'Sí, pero con límites. El ancho de banda LPDDR5X (~85 GB/s) limita el rendimiento de decodificación. Un modelo 7B cuantificado a Q4 alcanza ~24 tokens/seg como máximo teórico (menos en la práctica; 8-15 es una estimación sin verificar). Usa MLC Chat, Google AI Edge Gallery u Ollama en Termux. Los modelos más grandes (13B, 70B) son poco prácticos por las limitaciones de memoria y ancho de banda.' },
           { q: '¿Galaxy AI funciona sin conexión?', a: 'Parcialmente. Los LLM locales que ejecutas tú mismo (por ejemplo Ollama en Termux) funcionan completamente sin conexión una vez descargado el modelo. Creative Studio, los agentes Gemini y Circle to Search requieren internet. Samsung no indica dónde se ejecutan Filtrado de Llamadas, Now Nudge, Now Brief y Detección de Fraude; pruébalos en modo avión. Activa "Procesar datos solo en el dispositivo" para asegurarte de que las funciones compatibles no intenten el fallback en cloud.' },
@@ -1647,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'プライバシートグル：「デバイスのみでデータを処理」を設定 > Galaxy AIで有効にすると、クラウドフォールバックを防止できます。Knox Vaultのハードウェアセキュリティエンクレーブが機密データを保護し、Knox Matrixがデバイス間で設定を同期します。',
           'オンデバイス画像生成：SamsungはNota AIと提携してEdgeFusionを開発し、LCMベースのStable Diffusion最適化を用いてExynos 2600のNPU上で512×512画像を1秒未満で生成します。Creative Studio（ユーザー向けアプリ）はネットワークとSamsungアカウントを必要とします。',
           '独自のLLMを実行する：LPDDR5Xメモリ（~85 GB/s）がデコードスループットを制限します。Q4（4ビット、約3.5 GB）で量子化された7Bモデルは理論上最大約24トークン/秒に達します。MLC ChatまたはOllama（Termux）でテストしてください。',
-          'RAM：S26とS26+は12 GB、S26 Ultraは12 GBまたは16 GBです。メモリ容量が載せられるモデルを、帯域幅がデコード速度を決めます。12 GBの標準S26でも3B〜8BのQ4モデルには十分で、16 GBのUltraはより大きなモデルに余裕を与えます。'
+          'RAM：S26とS26+は12 GB、S26 Ultraは12 GBまたは16 GBです。メモリ容量が載せられるモデルを、帯域幅がデコード速度を決めます。12 GBの標準S26でも2B〜8BのQ4モデルには十分で、16 GBのUltraはより大きなモデルに余裕を与えます。'
         ]
       },
       'what-is-galaxy-ai': {
@@ -1661,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Galaxy AIはPersonal Data Engine（PDE）を介してオンデバイス機能を実行し、要求に応じてクラウド機能を実行します。デバイスのみの処理を強制する単一のトグルがあります。' },
-          { type: 'plain-terms', text: 'Knox Vault = 秘密情報のハードウェアロック。PDE = データをアップロードせずに端末から学習。トグル = クラウド機能をオンにするかどうかの選択。' }
+          { type: 'plain-terms', text: 'Knox Vault = 秘密情報のハードウェアロック。PDE = 端末から学習（Samsungによれば端末上で処理）。トグル = クラウド機能をオンにするかどうかの選択。' }
         ]
       },
       'on-device-vs-cloud': {
@@ -1725,7 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Galaxy S26のメモリ帯域幅が制限要因です。LPDDR5X ~85 GB/sでは、トークン生成（LLM推論の「デコードフェーズ」）はおよそメモリ帯域幅÷モデルサイズ（バイト）トークン/秒で頭打ちになります。',
           '計算：FP16（16ビット浮動小数点）の7Bパラメータモデルは約14 GBです。~85 GB/s ÷ 14 GB ≈ 理論上最大6トークン/秒です。しかし量子化がこれを劇的に変えます。',
           'Q4（4ビット、1バイトあたり2パラメータを格納）で量子化すると、同じ7Bモデルは約3.5 GBに縮小します。スループットはスケールします：~85 GB/s ÷ 3.5 GB ≈ 理論上最大24トークン/秒。実際には計算オーバーヘッドのためこれより低くなりますが、Galaxy S26で量子化された7Bモデルの大まかな推定は8-15トークン/秒で、検証した値ではありません。',
-          '推奨ツール：MLC Chat（クロスプラットフォーム、コミュニティモデル）、Google AI Edge Gallery、Termux上で動かすOllama。いずれも量子化モデルをサポートします。Q4またはQ5量子化の3B〜8Bモデル（Gemma 4 E2B/E4B、Qwen3.5 4B、Llama 3.2 3B、Phi-4-mini）から始めてください。7B〜8Bモデルは12 GB RAMに収まりますが、Android本体の余裕は少なくなります。'
+          '推奨ツール：MLC Chat（クロスプラットフォーム、コミュニティモデル）、Google AI Edge Gallery、Termux上で動かすOllama。いずれも量子化モデルをサポートします。Q4またはQ5量子化の2B〜8Bモデル（Gemma 4 E2B/E4B、Qwen3.5 4B、Llama 3.2 3B、Phi-4-mini）から始めてください。7B〜8Bモデルは12 GB RAMに収まりますが、Android本体の余裕は少なくなります。'
         ],
         items: [
           '7BモデルにはQ4（4ビット）量子化を使用。Q3（3ビット）はより大きなモデルに対応できますが品質が低下します',
@@ -1748,7 +1748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Knox Vault = Samsungの説明では、機密情報のためのハードウェア隔離ストレージ',
-          'PDE = ローカル学習エンジン。データをアップロードせずにあなたのデータから学習',
+          'PDE = あなたのデータから学習するエンジン。Samsungによれば端末上で処理',
           '「デバイスのみでデータを処理」トグル = 対応機能のすべてのクラウドフォールバックをブロック',
           'Creative Studio = クラウド依存。無効にすると画像生成データの送信を防止',
           'Geminiエージェント = Google駆動。複数ステップのタスクにGoogleアカウントを使用',
@@ -1762,7 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Galaxy AIは完全にオンデバイスですか、それともクラウドを使用しますか？', a: 'ハイブリッドです。通話フィルタリング、Now Nudge、Now Brief、詐欺検出はPersonal Data Engineを使用してオンデバイスで実行されるとされていますが、Samsungは機能ごとの処理場所を明示していません。画像生成（Creative Studio）、Geminiエージェント、Circle to Searchはクラウドサーバーを必要とします。対応機能でローカルのみの処理を強制するには、設定で「デバイスのみでデータを処理」を有効にしてください。' },
           { q: 'Galaxy S26のPersonal Data Engineとは何ですか？', a: 'Samsungは、Personal Data Engine（PDE）を、状況に応じたパーソナライズされたGalaxy AI体験を可能にするオンデバイスのコンポーネントと説明しています。Samsungの発表資料ではPDEがオンデバイスであると述べられていますが、そのアーキテクチャ、基盤モデル、依存する機能の一覧は公表されていません。' },
           { q: 'Galaxy S26でAIを使うのは安全ですか？', a: '処理が端末内に留まる場合はより安全ですが、一律ではありません。Creative StudioにはネットワークとSamsungアカウントのログインが、Circle to Searchにはインターネットが必要で、これらはデータを端末外に送信します。「デバイスのみでデータを処理」設定はGalaxy AIをローカル処理に制限します。以前のOne UI向けのガイドでは、自分でオンにする設定であり、有効にするとクラウドベースの写真編集が使えなくなると説明されています。メニューの場所はファームウェアにより異なるため、端末で確認し、Samsungのプライバシー通知をお読みください。' },
-          { q: '標準のGalaxy S26でオンデバイスAIには十分ですか、それともUltraが必要ですか？', a: 'Galaxy AI機能であれば標準のS26で十分です。Samsungは3機種に同じGalaxy AIスイートを提供しています。独自のモデルを動かす場合はRAMが最も重要で、S26とS26+は12 GB、Ultraは12 GBまたは16 GBです。12 GBの端末でも3B〜8BのQ4モデルは動作し、より大きなモデルを使う場合のみ16 GBのUltraを選んでください。独立したAIベンチマークでは、Exynos 2600とSnapdragon 8 Elite Gen 5はほぼ互角です。' },
+          { q: '標準のGalaxy S26でオンデバイスAIには十分ですか、それともUltraが必要ですか？', a: 'Galaxy AI機能であれば標準のS26で十分です。Samsungは3機種に同じGalaxy AIスイートを提供しています。独自のモデルを動かす場合はRAMが最も重要で、S26とS26+は12 GB、Ultraは12 GBまたは16 GBです。12 GBの端末でも2B〜8BのQ4モデルは動作し、より大きなモデルを使う場合のみ16 GBのUltraを選んでください。独立したAIベンチマークでは、Exynos 2600とSnapdragon 8 Elite Gen 5はほぼ互角です。' },
           { q: 'Exynos 2600とSnapdragon 8 Elite Gen 5の違いは何ですか？', a: 'Exynos 2600（2nm、Samsung Foundry）は、SamsungによるとExynos 2500よりAI性能が+113%高速です。Snapdragon 8 Elite Gen 5 for Galaxyは、S26 UltraにS25 Ultra比でNPU +39%をもたらします（Samsungの数値）。MLPerf Mobileの結果では、Exynosが分類・検出・言語テストで、Snapdragonがセグメンテーション・超解像・Stable Diffusionで優位であり、ローカルAIで明確な勝者はありません。' },
           { q: 'Galaxy S26で大規模言語モデルを実行できますか？', a: 'はい、ただし制限があります。LPDDR5X帯域幅（~85 GB/s）がデコードスループットの上限となります。Q4で量子化された7Bモデルは理論上最大約24トークン/秒（実際はより低く、約8-15トークン/秒は未検証の推定）に達します。MLC Chat、Google AI Edge Gallery、またはTermux上のOllamaを使用してください。13Bや70Bなどの大規模モデルは、メモリと帯域幅の制約により実用的ではありません。' },
           { q: 'Galaxy AIはオフラインで動作しますか？', a: '部分的に動作します。自分で実行するオンデバイスLLM（例：TermuxのOllama）は、モデルをダウンロードした後は完全にオフラインで動作します。Creative Studio、Geminiエージェント、Circle to Searchはインターネットを必要とします。Samsungは通話フィルタリング、Now Nudge、Now Brief、詐欺検出の処理場所を明示していないため、機内モードで試してください。対応機能がクラウドフォールバックを試みないようにするには、「デバイスのみでデータを処理」を有効にしてください。' },
@@ -1848,7 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '隐私开关：在设置 > Galaxy AI中启用"仅在设备上处理数据"以阻止云端回退。Knox Vault提供硬件级安全；Knox Matrix在设备间同步设置。',
           '本地设备图像生成：三星与Nota AI合作推出EdgeFusion，使用基于LCM的Stable Diffusion优化，在Exynos 2600 NPU上不到一秒即可生成512×512图像。Creative Studio（面向用户的应用）需要网络和三星账户。',
           '运行你自己的LLM：LPDDR5X内存（~85 GB/s）限制了解码吞吐量。经Q4（4位）量化的7B模型（约3.5 GB）理论最大速度约为24 tokens/秒。使用MLC Chat或Termux中的Ollama进行测试。',
-          '内存：S26和S26+为12 GB，S26 Ultra为12 GB或16 GB。内存容量决定能装下哪些模型，带宽决定解码速度：12 GB的S26可运行Q4量化的3B–8B模型，16 GB的Ultra则为更大的模型留出余量。'
+          '内存：S26和S26+为12 GB，S26 Ultra为12 GB或16 GB。内存容量决定能装下哪些模型，带宽决定解码速度：12 GB的S26可运行Q4量化的2B–8B模型，16 GB的Ultra则为更大的模型留出余量。'
         ]
       },
       'what-is-galaxy-ai': {
@@ -1926,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Galaxy S26的内存带宽是限制因素。LPDDR5X为~85 GB/s，意味着token生成（LLM推理的"解码阶段"）的速度大致以内存带宽÷模型字节大小（tokens/秒）为上限。',
           '计算方式：一个7B参数模型在FP16（16位浮点数）下约为14 GB。~85 GB/s ÷ 14 GB ≈ 理论最大值6 tokens/秒。但量化会极大改变这一情况。',
           '经Q4（4位，每字节存储2个参数）量化后，同一个7B模型缩小到约3.5 GB。吞吐量随之提升：~85 GB/s ÷ 3.5 GB ≈ 理论最大值24 tokens/秒。由于计算开销，实际数值会更低，但在Galaxy S26上，量化后的7B模型的粗略估计为8-15 tokens/秒，未经验证。',
-          '最佳工具：MLC Chat（跨平台，社区模型）、Google AI Edge Gallery和Termux中的Ollama。它们都支持量化模型。建议从3B–8B模型（Gemma 4 E2B/E4B、Qwen3.5 4B、Llama 3.2 3B、Phi-4-mini）以Q4或Q5量化开始；7B–8B模型可装入12 GB内存，但会给Android本身留下较少空间。'
+          '最佳工具：MLC Chat（跨平台，社区模型）、Google AI Edge Gallery和Termux中的Ollama。它们都支持量化模型。建议从2B–8B模型（Gemma 4 E2B/E4B、Qwen3.5 4B、Llama 3.2 3B、Phi-4-mini）以Q4或Q5量化开始；7B–8B模型可装入12 GB内存，但会给Android本身留下较少空间。'
         ],
         items: [
           '7B模型使用Q4（4位）量化；Q3（3位）可容纳更大模型但会损失质量',
@@ -1963,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Galaxy AI是完全本地的还是使用云端？', a: '混合模式。三星表示Personal Data Engine在设备上运行，并为通话过滤、Now Nudge和Now Brief等上下文功能提供支持，但没有公布每项功能的处理位置。图像生成（Creative Studio）需要网络连接和三星账户，Circle to Search需要联网。在设置中启用"仅在设备上处理数据"，可将支持的功能限制为本地处理。' },
 { q: 'Galaxy S26上的Personal Data Engine是什么？', a: '三星将Personal Data Engine（PDE）描述为设备端组件，用于实现情境化、个性化的Galaxy AI体验。根据三星的发布资料，PDE在设备上运行，但三星既没有公布其架构或底层模型，也没有列出依赖它的功能清单。' },
 { q: '在Galaxy S26上使用AI安全吗？', a: '处理留在手机上时更安全，但并非处处如此。Creative Studio需要网络连接和三星账户登录，Circle to Search需要联网；这两者会让数据离开设备。"仅在设备上处理数据"设置将Galaxy AI限制为本地处理；针对早期One UI版本的指南称这是需要你自己开启的设置，并称开启后云端照片编辑将无法使用。菜单位置因固件而异，请在你的手机上确认，并阅读三星的隐私声明。' },
-{ q: '基础版Galaxy S26够用于设备端AI，还是需要Ultra？', a: '对于Galaxy AI功能，基础版S26就够了：三星为三款机型提供同一套Galaxy AI功能。运行自己的模型时，关键是内存：S26和S26+为12 GB，Ultra为12 GB或16 GB。12 GB的手机可运行Q4量化的3B–8B模型；16 GB的Ultra只有在需要更大模型时才值得。独立AI测试显示Exynos 2600与Snapdragon 8 Elite Gen 5大致持平。' },
+{ q: '基础版Galaxy S26够用于设备端AI，还是需要Ultra？', a: '对于Galaxy AI功能，基础版S26就够了：三星为三款机型提供同一套Galaxy AI功能。运行自己的模型时，关键是内存：S26和S26+为12 GB，Ultra为12 GB或16 GB。12 GB的手机可运行Q4量化的2B–8B模型；16 GB的Ultra只有在需要更大模型时才值得。独立AI测试显示Exynos 2600与Snapdragon 8 Elite Gen 5大致持平。' },
           { q: 'Exynos 2600和Snapdragon 8 Elite Gen 5有什么区别？', a: '三星称Exynos 2600（2nm，三星代工）的AI性能比Exynos 2500提升+113%。用于S26 Ultra的Snapdragon 8 Elite Gen 5 for Galaxy，据三星称NPU比S25 Ultra提升+39%。在MLPerf Mobile结果中，Exynos赢得分类、检测和语言测试，Snapdragon赢得分割、超分辨率和Stable Diffusion测试；因此没有哪款是本地AI的明确赢家。' },
           { q: '我能在Galaxy S26上运行大语言模型吗？', a: '可以，但有限制。LPDDR5X带宽（~85 GB/s）限制了解码吞吐量。经Q4量化的7B模型理论最大速度约为24 tokens/秒（实际更低；8-15为未经验证的估计）。使用MLC Chat、Google AI Edge Gallery或Termux中的Ollama。更大的模型（13B、70B）由于内存和带宽限制并不实用。' },
           { q: 'Galaxy AI能离线使用吗？', a: '部分可以。你自己运行的本地LLM（例如通过Termux中的Ollama）可在下载模型后完全离线工作。Creative Studio、Gemini智能体和Circle to Search需要联网；三星没有说明通话过滤、Now Nudge、Now Brief和欺诈检测是否离线可用。启用"仅在设备上处理数据"旨在限制支持的功能使用云端回退。' },
@@ -2049,7 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Toggle de privacidade: ative "Processar dados apenas no dispositivo" em Configurações > Galaxy AI para evitar o fallback para a nuvem. O Knox Vault (enclave de segurança em hardware) protege dados sensíveis; o Knox Matrix sincroniza configurações entre dispositivos.',
           'Geração de imagens no dispositivo: a Samsung fez parceria com a Nota AI no EdgeFusion, que gera imagens de 512×512 em menos de um segundo no NPU do Exynos 2600 usando otimização de Stable Diffusion baseada em LCM. O Creative Studio (o app voltado ao usuário) exige rede + conta Samsung.',
           'Executando seus próprios LLMs: a memória LPDDR5X (~85 GB/s) limita o throughput de decodificação. Um modelo 7B quantizado em Q4 (4-bit, ~3,5 GB) atinge um máximo teórico de ~24 tokens/seg. Use o MLC Chat, o Google AI Edge Gallery ou o Ollama no Termux para testar.',
-          'RAM: o S26 e o S26+ vêm com 12 GB; o S26 Ultra com 12 GB ou 16 GB. O tamanho da memória define quais modelos cabem e a largura de banda define a velocidade de decodificação, então um S26 base de 12 GB basta para modelos de 3B a 8B em Q4 e o Ultra de 16 GB dá mais folga para modelos maiores.'
+          'RAM: o S26 e o S26+ vêm com 12 GB; o S26 Ultra com 12 GB ou 16 GB. O tamanho da memória define quais modelos cabem e a largura de banda define a velocidade de decodificação, então um S26 base de 12 GB basta para modelos de 2B a 8B em Q4 e o Ultra de 16 GB dá mais folga para modelos maiores.'
         ]
       },
       'what-is-galaxy-ai': {
@@ -2063,7 +2063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'O Galaxy AI executa recursos no dispositivo via Personal Data Engine (PDE) e recursos em nuvem sob demanda, com um único toggle para forçar o processamento apenas no dispositivo.' },
-          { type: 'plain-terms', text: 'Knox Vault = trava de hardware para segredos; PDE = aprende com seu telefone sem enviar dados; toggle = sua escolha se os recursos em nuvem estão ativados.' }
+          { type: 'plain-terms', text: 'Knox Vault = trava de hardware para segredos; PDE = aprende com seu telefone, no próprio aparelho segundo a Samsung; toggle = sua escolha se os recursos em nuvem estão ativados.' }
         ]
       },
       'on-device-vs-cloud': {
@@ -2127,7 +2127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A banda de memória do Galaxy S26 é o fator limitante. LPDDR5X a ~85 GB/s significa que a geração de tokens (a "fase de decodificação" da inferência de LLM) tem um teto de aproximadamente banda_de_memória / tamanho_do_modelo_em_bytes tokens por segundo.',
           'Matemática: um modelo de 7B parâmetros em FP16 (floats de 16 bits) pesa ~14 GB. A ~85 GB/s ÷ 14 GB ≈ 6 tokens/seg como máximo teórico. Mas a quantização muda isso drasticamente.',
           'Quantizado em Q4 (4-bit, armazenando 2 parâmetros por byte), o mesmo modelo 7B reduz para ~3,5 GB. O throughput escala: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/seg como máximo teórico. No mundo real é menor devido à sobrecarga computacional; uma estimativa aproximada e não verificada para um 7B quantizado no Galaxy S26 é de 8-15 tokens/seg.',
-          'Melhores ferramentas: o MLC Chat (multiplataforma, modelos da comunidade), o Google AI Edge Gallery e o Ollama rodando dentro do Termux. Todos suportam modelos quantizados. Comece com um modelo de 3B a 8B (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) em Q4 ou Q5; um modelo de 7B a 8B cabe em 12 GB de RAM, mas deixa menos espaço para o próprio Android.'
+          'Melhores ferramentas: o MLC Chat (multiplataforma, modelos da comunidade), o Google AI Edge Gallery e o Ollama rodando dentro do Termux. Todos suportam modelos quantizados. Comece com um modelo de 2B a 8B (Gemma 4 E2B/E4B, Qwen3.5 4B, Llama 3.2 3B, Phi-4-mini) em Q4 ou Q5; um modelo de 7B a 8B cabe em 12 GB de RAM, mas deixa menos espaço para o próprio Android.'
         ],
         items: [
           'Use quantização Q4 (4-bit) para modelos 7B; Q3 (3-bit) comporta modelos maiores, mas perde qualidade',
@@ -2150,7 +2150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Knox Vault = segundo a Samsung, um armazenamento de hardware isolado para segredos',
-          'PDE = mecanismo de aprendizado local; treina com seus dados sem fazer upload',
+          'PDE = mecanismo que aprende com seus dados, no próprio aparelho segundo a Samsung',
           'Toggle "Processar dados apenas no dispositivo" = bloqueia todo fallback para a nuvem em recursos compatíveis',
           'Creative Studio = depende da nuvem; desativá-lo impede a transmissão de dados de geração de imagens',
           'Agentes Gemini = movidos pelo Google; usam sua conta Google para tarefas de múltiplas etapas',
@@ -2164,7 +2164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O Galaxy AI é totalmente no dispositivo ou usa a nuvem?', a: 'Híbrido. A Samsung afirma que o Personal Data Engine roda no dispositivo, mas não publica onde Bloqueio de Chamadas, Now Nudge, Now Brief e Detecção de Fraude são processados. A geração de imagens (Creative Studio), agentes Gemini e Circle to Search exigem servidores em nuvem. Ative "Processar dados apenas no dispositivo" nas configurações para forçar o processamento exclusivamente local em recursos compatíveis.' },
           { q: 'O que é o Personal Data Engine no Galaxy S26?', a: 'A Samsung descreve o Personal Data Engine (PDE) como o componente no dispositivo que viabiliza experiências do Galaxy AI contextuais e personalizadas. O material de lançamento da Samsung afirma que o PDE roda no dispositivo, mas não publica sua arquitetura, o modelo por trás dele nem a lista de recursos que dependem dele.' },
 { q: 'É seguro usar IA no Galaxy S26?', a: 'Mais seguro quando o processamento fica no celular, mas não de forma uniforme. O Creative Studio exige conexão de rede e login em uma conta Samsung, e o Circle to Search exige internet, então esses recursos enviam dados para fora do aparelho. A configuração "Processar dados apenas no dispositivo" limita o Galaxy AI ao processamento local; guias de versões anteriores do One UI a descrevem como uma configuração que você mesmo ativa e relatam que as edições de foto baseadas em nuvem deixam de funcionar. O local do menu varia conforme o firmware, então confirme no seu celular e leia o aviso de privacidade da Samsung.' },
-{ q: 'O Galaxy S26 base basta para IA no dispositivo ou preciso do Ultra?', a: 'Para os recursos do Galaxy AI, o S26 base basta: a Samsung oferece o mesmo conjunto do Galaxy AI nos três modelos. Para rodar seus próprios modelos, a RAM é o que mais importa: o S26 e o S26+ têm 12 GB, o Ultra 12 GB ou 16 GB. Um celular de 12 GB lida com modelos de 3B a 8B em Q4; escolha o Ultra de 16 GB apenas para modelos maiores. Testes independentes de IA mostram o Exynos 2600 e o Snapdragon 8 Elite Gen 5 praticamente empatados.' },
+{ q: 'O Galaxy S26 base basta para IA no dispositivo ou preciso do Ultra?', a: 'Para os recursos do Galaxy AI, o S26 base basta: a Samsung oferece o mesmo conjunto do Galaxy AI nos três modelos. Para rodar seus próprios modelos, a RAM é o que mais importa: o S26 e o S26+ têm 12 GB, o Ultra 12 GB ou 16 GB. Um celular de 12 GB lida com modelos de 2B a 8B em Q4; escolha o Ultra de 16 GB apenas para modelos maiores. Testes independentes de IA mostram o Exynos 2600 e o Snapdragon 8 Elite Gen 5 praticamente empatados.' },
 { q: 'Qual é a diferença entre o Exynos 2600 e o Snapdragon 8 Elite Gen 5?', a: 'A Samsung afirma que o Exynos 2600 (2nm, Samsung Foundry) é +113% mais rápido em IA do que o Exynos 2500. O Snapdragon 8 Elite Gen 5 for Galaxy dá ao S26 Ultra +39% de NPU sobre o S25 Ultra (número da Samsung). Nos resultados do MLPerf Mobile, o Exynos vence os testes de classificação, detecção e linguagem, e o Snapdragon vence segmentação, super-resolução e Stable Diffusion, então nenhum é vencedor claro para IA local.' },
           { q: 'Posso rodar um modelo de linguagem grande no Galaxy S26?', a: 'Sim, mas com limites. A banda LPDDR5X (~85 GB/s) limita o throughput de decodificação. Um modelo 7B quantizado em Q4 atinge ~24 tokens/seg como máximo teórico (menos na prática; 8-15 é uma estimativa não verificada). Use o MLC Chat, o Google AI Edge Gallery ou o Ollama no Termux. Modelos maiores (13B, 70B) são impraticáveis devido às restrições de memória e banda.' },
           { q: 'O Galaxy AI funciona offline?', a: 'Parcialmente. LLMs que você mesmo roda (por exemplo via Ollama) funcionam offline; a Samsung não informa onde Bloqueio de Chamadas, Now Nudge, Now Brief e Detecção de Fraude são processados. Creative Studio, agentes Gemini e Circle to Search exigem internet. Ative "Processar dados apenas no dispositivo" para garantir que os recursos compatíveis não tentem fallback para a nuvem.' },
@@ -2250,7 +2250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تبديل الخصوصية: فعّل "معالجة البيانات على الجهاز فقط" في الإعدادات > Galaxy AI لمنع الرجوع إلى السحابة. يحمي Knox Vault (حاوية أمان بالأجهزة) البيانات الحساسة؛ ويزامن Knox Matrix الإعدادات عبر الأجهزة.',
           'توليد الصور على الجهاز: تشاركت Samsung مع Nota AI في EdgeFusion، الذي يولّد صورًا بدقة 512×512 في أقل من ثانية على NPU الخاص بـ Exynos 2600 باستخدام تحسين Stable Diffusion القائم على LCM. يتطلب Creative Studio (التطبيق الموجّه للمستخدم) شبكة وحساب Samsung.',
           'تشغيل نماذج LLM الخاصة بك: تحدّ ذاكرة LPDDR5X (~85 GB/s) من إنتاجية فك الترميز. يصل نموذج 7B مكمَّم عند Q4 (4-بت، ~3.5 GB) إلى حد أقصى نظري يبلغ ~24 رمزًا/ثانية. استخدم MLC Chat أو Ollama for Android للاختبار.',
-          'الذاكرة: يأتي S26 وS26+ بذاكرة 12 GB، وS26 Ultra بذاكرة 12 GB أو 16 GB. تحدد سعة الذاكرة النماذج التي تتسع، ويحدد عرض النطاق سرعة فك الترميز؛ لذا فإن S26 الأساسي بذاكرة 12 GB يكفي لنماذج 3B–8B بتكميم Q4، ويمنح Ultra بذاكرة 16 GB مجالًا أكبر للنماذج الأكبر.'
+          'الذاكرة: يأتي S26 وS26+ بذاكرة 12 GB، وS26 Ultra بذاكرة 12 GB أو 16 GB. تحدد سعة الذاكرة النماذج التي تتسع، ويحدد عرض النطاق سرعة فك الترميز؛ لذا فإن S26 الأساسي بذاكرة 12 GB يكفي لنماذج 2B–8B بتكميم Q4، ويمنح Ultra بذاكرة 16 GB مجالًا أكبر للنماذج الأكبر.'
         ]
       },
       'what-is-galaxy-ai': {
@@ -2264,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'يشغّل Galaxy AI ميزات على الجهاز عبر Personal Data Engine (PDE) وميزات سحابية عند الطلب، مع مفتاح واحد لفرض المعالجة على الجهاز فقط.' },
-          { type: 'plain-terms', text: 'Knox Vault = قفل بالأجهزة للأسرار؛ PDE = يتعلّم من هاتفك دون رفع البيانات؛ المفتاح = اختيارك بشأن تفعيل الميزات السحابية.' }
+          { type: 'plain-terms', text: 'Knox Vault = قفل بالأجهزة للأسرار؛ PDE = يتعلّم من هاتفك، على الجهاز بحسب Samsung؛ المفتاح = اختيارك بشأن تفعيل الميزات السحابية.' }
         ]
       },
       'on-device-vs-cloud': {
@@ -2328,7 +2328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يمثّل عرض نطاق ذاكرة Galaxy S26 العامل المحدِّد. يعني LPDDR5X عند ~85 GB/s أن توليد الرموز (مرحلة "فك الترميز" في استدلال LLM) يبلغ حده الأقصى تقريبًا عند عرض_نطاق_الذاكرة / حجم_النموذج_بالبايت رمزًا في الثانية.',
           'الحساب: يزن نموذج بحجم 7B معلمة بصيغة FP16 (أرقام عائمة 16-بت) نحو 14 GB. عند ~85 GB/s ÷ 14 GB ≈ 6 رموز/ثانية كحد أقصى نظري. لكن التكميم يغيّر هذا بشكل كبير.',
           'عند التكميم بـ Q4 (4-بت، بتخزين معلمتين لكل بايت)، يتقلّص نفس نموذج 7B إلى نحو 3.5 GB. تتوسع الإنتاجية: ~85 GB/s ÷ 3.5 GB ≈ 24 رمزًا/ثانية كحد أقصى نظري. يكون الرقم الفعلي أقل بسبب عبء الحوسبة، والتقدير التقريبي غير المتحقق منه لنموذج 7B مكمَّم على Galaxy S26 هو 8-15 رمزًا/ثانية.',
-          'أفضل الأدوات: MLC Chat (متعدد المنصات، نماذج المجتمع) وGoogle AI Edge Gallery وOllama داخل Termux. تدعم جميعها النماذج المكمَّمة. ابدأ بنموذج 3B–8B (Gemma 4 E2B/E4B، Qwen3.5 4B، Llama 3.2 3B، Phi-4-mini) بتكميم Q4 أو Q5؛ يتسع نموذج 7B–8B في ذاكرة 12 GB لكنه يترك مساحة أقل لنظام Android نفسه.'
+          'أفضل الأدوات: MLC Chat (متعدد المنصات، نماذج المجتمع) وGoogle AI Edge Gallery وOllama داخل Termux. تدعم جميعها النماذج المكمَّمة. ابدأ بنموذج 2B–8B (Gemma 4 E2B/E4B، Qwen3.5 4B، Llama 3.2 3B، Phi-4-mini) بتكميم Q4 أو Q5؛ يتسع نموذج 7B–8B في ذاكرة 12 GB لكنه يترك مساحة أقل لنظام Android نفسه.'
         ],
         items: [
           'استخدم تكميم Q4 (4-بت) لنماذج 7B؛ يستوعب Q3 (3-بت) نماذج أكبر لكن مع فقدان الجودة',
@@ -2351,7 +2351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Knox Vault = بحسب Samsung، مخزن أجهزة معزول للأسرار',
-          'PDE = محرك تعلّم محلي؛ يتدرّب على بياناتك دون رفعها',
+          'PDE = محرك تعلّم يتدرّب على بياناتك، على الجهاز بحسب Samsung',
           'مفتاح "معالجة البيانات على الجهاز فقط" = يحظر كل رجوع إلى السحابة للميزات المتوافقة',
           'Creative Studio = يعتمد على السحابة؛ تعطيله يمنع نقل بيانات توليد الصور',
           'عملاء Gemini = مدعومون من Google؛ يستخدمون حساب Google الخاص بك للمهام متعددة الخطوات',
@@ -2365,7 +2365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل Galaxy AI يعمل بالكامل على الجهاز أم يستخدم السحابة؟', a: 'هجين. تذكر Samsung أن Personal Data Engine يعمل على الجهاز، لكنها لا تنشر مكان معالجة تصفية المكالمات وNow Nudge وNow Brief وكشف الاحتيال. يتطلب توليد الصور (Creative Studio) وعملاء Gemini وCircle to Search خوادم سحابية. فعّل "معالجة البيانات على الجهاز فقط" في الإعدادات لفرض المعالجة المحلية فقط للميزات المتوافقة.' },
           { q: 'ما هو Personal Data Engine على Galaxy S26؟', a: 'تصف Samsung محرك Personal Data Engine (PDE) بأنه المكوّن على الجهاز الذي يتيح تجارب Galaxy AI شخصية ومدركة للسياق. تذكر مواد إطلاق Samsung أن PDE يعمل على الجهاز، لكنها لا تنشر بنيته ولا النموذج الذي يقف خلفه ولا قائمة بالميزات التي تعتمد عليه.' },
           { q: 'هل استخدام الذكاء الاصطناعي على Galaxy S26 آمن؟', a: 'أكثر أمانًا عندما تبقى المعالجة على الهاتف، لكن ليس بشكل موحّد. يتطلب Creative Studio اتصال شبكة وتسجيل الدخول بحساب Samsung، ويتطلب Circle to Search الإنترنت، لذا ترسل هاتان الميزتان بيانات خارج الجهاز. يحدّ إعداد "معالجة البيانات على الجهاز فقط" من Galaxy AI إلى المعالجة المحلية؛ وتصفه أدلة إصدارات One UI السابقة بأنه إعداد تفعّله بنفسك وتذكر أن تعديلات الصور السحابية تتوقف عندئذٍ. يختلف موقعه في القوائم بحسب البرنامج الثابت، فتحقق على هاتفك واقرأ إشعار الخصوصية من Samsung.' },
-          { q: 'هل يكفي S26 الأساسي للذكاء الاصطناعي على الجهاز أم أحتاج إلى Ultra؟', a: 'لميزات Galaxy AI يكفي S26 الأساسي: تمنح Samsung الطرازات الثلاثة مجموعة Galaxy AI نفسها. أما لتشغيل نماذجك الخاصة فالذاكرة هي الأهم: يأتي S26 وS26+ بذاكرة 12 GB، وUltra بذاكرة 12 GB أو 16 GB. يتعامل هاتف بذاكرة 12 GB مع نماذج 3B–8B بتكميم Q4؛ اختر Ultra بذاكرة 16 GB فقط للنماذج الأكبر. وتُظهر اختبارات الذكاء الاصطناعي المستقلة أن Exynos 2600 وSnapdragon 8 Elite Gen 5 متقاربان تقريبًا.' },
+          { q: 'هل يكفي S26 الأساسي للذكاء الاصطناعي على الجهاز أم أحتاج إلى Ultra؟', a: 'لميزات Galaxy AI يكفي S26 الأساسي: تمنح Samsung الطرازات الثلاثة مجموعة Galaxy AI نفسها. أما لتشغيل نماذجك الخاصة فالذاكرة هي الأهم: يأتي S26 وS26+ بذاكرة 12 GB، وUltra بذاكرة 12 GB أو 16 GB. يتعامل هاتف بذاكرة 12 GB مع نماذج 2B–8B بتكميم Q4؛ اختر Ultra بذاكرة 16 GB فقط للنماذج الأكبر. وتُظهر اختبارات الذكاء الاصطناعي المستقلة أن Exynos 2600 وSnapdragon 8 Elite Gen 5 متقاربان تقريبًا.' },
           { q: 'ما الفرق بين Exynos 2600 وSnapdragon 8 Elite Gen 5؟', a: 'تزعم Samsung أن شريحة Exynos 2600 (2nm، من مصنع Samsung) أسرع بنسبة +113% في الذكاء الاصطناعي من Exynos 2500. وتمنح Snapdragon 8 Elite Gen 5 for Galaxy طراز S26 Ultra تحسّنًا بنسبة +39% في NPU مقارنة بـ S25 Ultra (رقم من Samsung). في نتائج MLPerf Mobile يفوز Exynos في اختبارات التصنيف والكشف واللغة، ويفوز Snapdragon في التجزئة والدقة الفائقة وStable Diffusion، لذا لا فائز واضحًا للذكاء الاصطناعي المحلي.' },
           { q: 'هل يمكنني تشغيل نموذج لغوي كبير على Galaxy S26؟', a: 'نعم، لكن بحدود. يحدّ عرض نطاق LPDDR5X (~85 GB/s) من إنتاجية فك الترميز. يصل نموذج 7B مكمَّم عند Q4 إلى حد أقصى نظري يبلغ ~24 رمزًا/ثانية (أقل في الممارسة؛ 8-15 تقدير غير متحقق منه). استخدم MLC Chat أو Google AI Edge Gallery أو Ollama في Termux. النماذج الأكبر (13B، 70B) غير عملية بسبب قيود الذاكرة وعرض النطاق.' },
           { q: 'هل يعمل Galaxy AI دون اتصال؟', a: 'جزئيًا. تعمل نماذج LLM التي تشغّلها بنفسك (مثلًا عبر Ollama) دون اتصال؛ ولا تذكر Samsung مكان معالجة تصفية المكالمات وNow Nudge وNow Brief وكشف الاحتيال. تتطلب Creative Studio وعملاء Gemini وCircle to Search إنترنت. فعّل "معالجة البيانات على الجهاز فقط" للتأكد من أن الميزات المتوافقة لن تحاول الرجوع إلى السحابة.' },

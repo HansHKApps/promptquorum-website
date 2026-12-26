@@ -15,9 +15,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'Best Local AI App for Non-Technical Users (2026)',
     seoTitle: '6 Local AI Apps That Just Work (No Terminal, 2026)',
-    intro: 'GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, and LM Studio are the six local AI apps a non-technical user can install and chat with in under 10 minutes — no terminal, no Python, no Docker. Each fits a different beginner persona. GPT4All reaches a working chat in 4 clicks; Jan asks before collecting analytics; Atomic Chat adds native iPhone and Android apps that run the model on the phone itself; Msty adds a split-pane interface; AnythingLLM Desktop adds drag-and-drop document chat; LM Studio runs MLX models on Apple Silicon Macs.',
+    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, and LM Studio are the six local AI apps a non-technical user can install and chat with in under 10 minutes — no terminal, no Python, no Docker. Each fits a different beginner persona. GPT4All reaches a working chat in 4 clicks; Jan asks before collecting analytics; Atomic Chat adds native iPhone and Android apps that run the model on the phone itself; Msty adds a split-pane interface; AnythingLLM Desktop adds drag-and-drop document chat; LM Studio runs MLX models on Apple Silicon Macs.',
     metaDescription: 'Zero terminal commands. No Python. No Docker. 6 local AI apps a non-technical user can install in 10 minutes. Tested with real beginners in 2026.',
-    heroImage: '/images/local-ai-app-non-technical-users-which-app-hero-en.webp',
     twitterDescription: 'Six local AI apps that work without ever opening a terminal — ranked by beginner persona. Tested in May 2026.',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
     current_hardware_mentioned: ['Apple M5 MacBook Pro', 'Intel Core i5 laptop (8 GB RAM)', 'NVIDIA RTX 3060'],
@@ -53,8 +52,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Key Takeaways', anchor: '#key-takeaways' },
       { label: 'Who Should Use This Guide?', anchor: '#who-should-use' },
-      { label: '#1 GPT4All — Short Setup, Check Maintenance', anchor: '#gpt4all' },
-      { label: '#2 Jan — Best Place to Start', anchor: '#jan' },
+      { label: '#1 Jan — Best Place to Start', anchor: '#jan' },
+      { label: '#2 GPT4All — Short Setup, Check Maintenance', anchor: '#gpt4all' },
       { label: '#3 Atomic Chat — Best for "I Want It on My Phone Too"', anchor: '#atomic-chat' },
       { label: '#4 Msty — Best for "I Want It Pretty"', anchor: '#msty' },
       { label: '#5 AnythingLLM Desktop — Best for Familiar UI', anchor: '#anythingllm' },
@@ -112,32 +111,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      gpt4all: {
-        id: 'gpt4all',
-        title: '#1 GPT4All — Short Setup, Check Maintenance',
-        content: '**GPT4All is a low-friction local AI app: you install it, pick a model, and chat, usually in under 10 minutes.** The installer is about 320 MB on macOS and about 750 MB on Windows x64. It is open source (MIT license), published by Nomic AI, and keeps the interface small.',
-        items: [
-          '**Install path:** Download from gpt4all.io → run installer → click "Llama 3.2 3B Instruct" in the suggested-models screen → wait for the 2 GB download → start chatting. Total: 4 clicks plus one model download.',
-          '**Hardware floor:** Runs usably on a 5-year-old Intel laptop with 8 GB RAM and integrated graphics — no GPU required.',
-          '**UI clarity:** One window. The left sidebar lists chats and the center pane is the conversation, so a first chat needs no settings.',
-          '**If something fails:** Out-of-memory or a damaged model file are the usual causes. Try a smaller model or download the file again.',
-          '**Telemetry:** Off by default. You can opt in to share anonymous usage during install, but the default is no.',
-          '**License:** MIT — fully open source. Source code is on GitHub for anyone who wants to audit it.',
-          '**Recommended starter model:** Llama 3.2 3B Instruct (Q4_0). About 2 GB on disk, 4–6 GB RAM at runtime, comfortably fast on integrated graphics.',
-        ],
-        callouts: [
-          { type: 'warning', text: 'No update since 27 May 2025 (last repository commit; the latest release, v3.10.0, shipped on 25 February 2025). GPT4All may be unmaintained: check that it still works for you before relying on it.' },
-          {
-            type: 'tip',
-            text: 'Consider this if you want the shortest setup path and accept that it may no longer be maintained. If you are unsure, install Jan.',
-          },
-        ],
-        image: '/images/local-ai-app-non-technical-users-which-app-hero-en.webp',
-        imageCaption: 'GPT4All 4-step install path: download the installer from gpt4all.io, run it, pick Llama 3.2 3B (about 2 GB), start chatting offline on an 8 GB laptop.',
-      },
       jan: {
         id: 'jan',
-        title: '#2 Jan — Best Place to Start',
+        title: '#1 Jan — Best Place to Start',
         content: '**Jan is the default pick in this guide: open source under Apache 2.0, with product analytics only if you opt in.** It looks and feels like a clean ChatGPT-style chat app with a model library inside the app.',
         items: [
           '**Install path:** Download the signed installer from jan.ai → install → pick a model from the in-app library (no Hugging Face account, no logins) → start chatting. About 5 clicks total.',
@@ -157,6 +133,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/local-ai-app-non-technical-users-privacy-comparison-hero-en.webp',
         imageCaption: 'Jan privacy comparison: cloud AI sends prompts to remote servers; Jan runs the model on your computer and collects analytics only if you opt in.',
+      },
+      gpt4all: {
+        id: 'gpt4all',
+        title: '#2 GPT4All — Short Setup, Check Maintenance',
+        content: '**GPT4All is a low-friction local AI app: you install it, pick a model, and chat, usually in under 10 minutes.** The installer is about 320 MB on macOS and about 750 MB on Windows x64. It is open source (MIT license), published by Nomic AI, and keeps the interface small.',
+        items: [
+          '**Install path:** Download from gpt4all.io → run installer → click "Llama 3.2 3B Instruct" in the suggested-models screen → wait for the 2 GB download → start chatting. Total: 4 clicks plus one model download.',
+          '**Hardware floor:** Runs usably on a 5-year-old Intel laptop with 8 GB RAM and integrated graphics — no GPU required.',
+          '**UI clarity:** One window. The left sidebar lists chats and the center pane is the conversation, so a first chat needs no settings.',
+          '**If something fails:** Out-of-memory or a damaged model file are the usual causes. Try a smaller model or download the file again.',
+          '**Telemetry:** Off by default. You can opt in to share anonymous usage during install, but the default is no.',
+          '**License:** MIT — fully open source. Source code is on GitHub for anyone who wants to audit it.',
+          '**Recommended starter model:** Llama 3.2 3B Instruct (Q4_0). About 2 GB on disk, 4–6 GB RAM at runtime, comfortably fast on integrated graphics.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'No update since 27 May 2025 (last repository commit; the latest release, v3.10.0, shipped on 25 February 2025). GPT4All may be unmaintained: check that it still works for you before relying on it.' },
+          {
+            type: 'tip',
+            text: 'Consider this if you want the shortest setup path and accept that it may no longer be maintained. If you are unsure, install Jan.',
+          },
+        ],
       },
       atomicChat: {
         id: 'atomic-chat',
@@ -303,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Do I need to know coding to use local AI?',
-            a: 'No. None of the six apps in this list — GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — require coding, scripting, or a terminal. If you can install a normal desktop app and click through a setup wizard, you have all the skills needed.',
+            a: 'No. None of the six apps in this list — Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — require coding, scripting, or a terminal. If you can install a normal desktop app and click through a setup wizard, you have all the skills needed.',
           },
           {
             q: 'Can I install local AI without admin rights on a work laptop?',
@@ -383,18 +380,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'GPT4All',
-          description:
-            'Short 4-click setup. Runs on a 5-year-old 8 GB RAM laptop with no GPU. MIT-licensed open source. Telemetry off by default. Caveat: no update since 27 May 2025.',
-          url: 'https://gpt4all.io',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
           name: 'Jan',
           description:
             'Best for privacy-conscious beginners. Open source under Apache 2.0. Product analytics only if you opt in.',
           url: 'https://jan.ai',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'GPT4All',
+          description:
+            'Short 4-click setup. Runs on a 5-year-old 8 GB RAM laptop with no GPU. MIT-licensed open source. Telemetry off by default. Caveat: no update since 27 May 2025.',
+          url: 'https://gpt4all.io',
         },
         {
           '@type': 'ListItem',
@@ -431,7 +428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
     },
     gammaEmbedUrl: '/presentations/local-ai-app-non-technical-users-static.html',
-    gammaDescription: 'The slide deck below covers: a persona-ranked comparison of GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, and LM Studio for non-technical users; a quick-pick table (zero terminal experience to Mac user); key highlights per app (telemetry policy, model recommendations, UI style); 5 common stumbling blocks with one-line fixes; and a 6-step first-10-minutes guide. Download the PDF as a local AI beginner reference card.',
+    gammaDescription: 'The slide deck below covers: a persona-ranked comparison of Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, and LM Studio for non-technical users; a quick-pick table (zero terminal experience to Mac user); key highlights per app (telemetry policy, model recommendations, UI style); 5 common stumbling blocks with one-line fixes; and a 6-step first-10-minutes guide. Download the PDF as a local AI beginner reference card.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
@@ -455,9 +452,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '6 lokale KI-Apps für nicht-technische Nutzer: Keine Terminal-Befehle, funktionieren sofort',
     seoTitle: '6 lokale KI-Apps ohne Terminal 2026: Einsteiger getestet',
-    intro: 'GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop und LM Studio sind sechs lokale KI-Apps, mit denen auch nicht-technische Nutzer in unter 10 Minuten chatten können — ohne Terminal, ohne Python, ohne Docker. Jede passt zu einem anderen Einsteiger-Typ. GPT4All erreicht in 4 Klicks den ersten Chat; Jan fragt vor dem Erheben von Analysedaten; Atomic Chat bietet native iPhone- und Android-Apps, die das Modell auf dem Telefon selbst ausführen; Msty bringt eine geteilte Oberfläche; AnythingLLM Desktop Dokument-Chat per Drag-and-Drop; LM Studio führt MLX-Modelle auf Macs mit Apple Silicon aus.',
+    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop und LM Studio sind sechs lokale KI-Apps, mit denen auch nicht-technische Nutzer in unter 10 Minuten chatten können — ohne Terminal, ohne Python, ohne Docker. Jede passt zu einem anderen Einsteiger-Typ. GPT4All erreicht in 4 Klicks den ersten Chat; Jan fragt vor dem Erheben von Analysedaten; Atomic Chat bietet native iPhone- und Android-Apps, die das Modell auf dem Telefon selbst ausführen; Msty bringt eine geteilte Oberfläche; AnythingLLM Desktop Dokument-Chat per Drag-and-Drop; LM Studio führt MLX-Modelle auf Macs mit Apple Silicon aus.',
     metaDescription: 'Lokale KI-App für nicht-technische Nutzer 2026: einfache Installation, keine Befehlszeile. Die besten benutzerfreundlichen Apps für private KI ohne Vorwissen.',
-    heroImage: '/images/local-ai-app-non-technical-users-which-app-hero-de.webp',
     twitterDescription: 'Sechs lokale KI-Apps, die ohne Terminal funktionieren — bewertet nach Anfänger-Persona. Getestet im Mai 2026.',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
     current_hardware_mentioned: ['Apple M5 MacBook Pro', 'Intel Core i5 Laptop (8 GB RAM)', 'NVIDIA RTX 3060'],
@@ -493,8 +489,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Zusammenfassung', anchor: '#key-takeaways' },
       { label: 'Für wen ist dieser Leitfaden?', anchor: '#who-should-use' },
-      { label: '#1 GPT4All — Kurze Einrichtung, Pflegestand prüfen', anchor: '#gpt4all' },
-      { label: '#2 Jan — Der beste Einstieg', anchor: '#jan' },
+      { label: '#1 Jan — Der beste Einstieg', anchor: '#jan' },
+      { label: '#2 GPT4All — Kurze Einrichtung, Pflegestand prüfen', anchor: '#gpt4all' },
       { label: '#3 Atomic Chat — Das beste für „Ich möchte es auch auf meinem Telefon"', anchor: '#atomic-chat' },
       { label: '#4 Msty — Das beste für „Ich möchte es schön"', anchor: '#msty' },
       { label: '#5 AnythingLLM Desktop — Das beste für vertraute Oberfläche', anchor: '#anythingllm' },
@@ -546,32 +542,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      gpt4all: {
-        id: 'gpt4all',
-        title: '#1 GPT4All — Kurze Einrichtung, Pflegestand prüfen',
-        content: '**GPT4All ist eine unkomplizierte lokale KI-App: installieren, Modell wählen, chatten, meist in unter 10 Minuten.** Das Installationsprogramm ist auf macOS etwa 320 MB und auf Windows x64 etwa 750 MB groß. Die App ist Open Source (MIT-Lizenz), wird von Nomic AI veröffentlicht und hat eine knappe Oberfläche.',
-        items: [
-          '**Installationspfad:** Download von gpt4all.io → Installationsprogramm ausführen → auf dem „Vorgeschlagene Modelle"-Bildschirm auf „Llama 3.2 3B Instruct" klicken → auf den 2 GB Download warten → mit dem Chatten beginnen. Insgesamt: 4 Klicks plus ein Modell-Download.',
-          '**Hardware-Minimum:** Läuft auf einem 5 Jahre alten Intel-Laptop mit 8 GB RAM und integrierter Grafik — keine GPU erforderlich.',
-          '**UI-Klarheit:** Ein Fenster. Die linke Seitenleiste listet die Chats, in der Mitte läuft das Gespräch; für den ersten Chat sind keine Einstellungen nötig.',
-          '**Wenn etwas scheitert:** Meist liegt es an zu wenig Arbeitsspeicher oder einer beschädigten Modelldatei. Kleineres Modell testen oder Datei neu laden.',
-          '**Telemetrie:** Standardmäßig deaktiviert. Sie können sich während der Installation für die Freigabe anonymer Nutzungsdaten entscheiden, aber der Standard ist nein.',
-          '**Lizenz:** MIT — vollständig Open Source. Quellcode befindet sich auf GitHub für alle, die ihn überprüfen möchten.',
-          '**Empfohlenes Starter-Modell:** Llama 3.2 3B Instruct (Q4_0). Etwa 2 GB auf der Festplatte, 4–6 GB RAM zur Laufzeit, angenehm schnell auf integrierter Grafik.',
-        ],
-        callouts: [
-          { type: 'warning', text: 'Kein Update seit 27. Mai 2025 (letzter Repository-Commit; das neueste Release, v3.10.0, erschien am 25. Februar 2025). GPT4All wird möglicherweise nicht mehr gepflegt: Prüfen Sie, ob es bei Ihnen noch funktioniert, bevor Sie sich darauf verlassen.' },
-          {
-            type: 'tip',
-            text: 'Erwägen Sie diese App, wenn Sie den kürzesten Einrichtungsweg möchten und in Kauf nehmen, dass sie womöglich nicht mehr gepflegt wird. Im Zweifel installieren Sie Jan.',
-          },
-        ],
-        image: '/images/local-ai-app-non-technical-users-which-app-hero-de.webp',
-        imageCaption: 'GPT4All in 4 Schritten: Installationsprogramm von gpt4all.io laden, ausführen, Llama 3.2 3B (etwa 2 GB) wählen, offline auf einem 8-GB-Laptop chatten.',
-      },
       jan: {
         id: 'jan',
-        title: '#2 Jan — Der beste Einstieg',
+        title: '#1 Jan — Der beste Einstieg',
         content: '**Jan ist die Standardwahl in diesem Ratgeber: Open Source unter Apache 2.0, Produktanalyse nur nach Zustimmung.** Die App wirkt wie ein aufgeräumter Chat im ChatGPT-Stil mit Modellbibliothek.',
         items: [
           '**Installationspfad:** Download des signierten Installationsprogramms von jan.ai → installieren → Wählen Sie ein Modell aus der In-App-Bibliothek (kein Hugging Face-Konto, keine Logins) → chatten Sie. Insgesamt etwa 5 Klicks.',
@@ -591,6 +564,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/local-ai-app-non-technical-users-privacy-comparison-hero-de.webp',
         imageCaption: 'Jan im Datenschutzvergleich: Cloud-KI sendet Eingaben an externe Server; Jan führt das Modell auf Ihrem Computer aus und erhebt Analysedaten nur nach Zustimmung.',
+      },
+      gpt4all: {
+        id: 'gpt4all',
+        title: '#2 GPT4All — Kurze Einrichtung, Pflegestand prüfen',
+        content: '**GPT4All ist eine unkomplizierte lokale KI-App: installieren, Modell wählen, chatten, meist in unter 10 Minuten.** Das Installationsprogramm ist auf macOS etwa 320 MB und auf Windows x64 etwa 750 MB groß. Die App ist Open Source (MIT-Lizenz), wird von Nomic AI veröffentlicht und hat eine knappe Oberfläche.',
+        items: [
+          '**Installationspfad:** Download von gpt4all.io → Installationsprogramm ausführen → auf dem „Vorgeschlagene Modelle"-Bildschirm auf „Llama 3.2 3B Instruct" klicken → auf den 2 GB Download warten → mit dem Chatten beginnen. Insgesamt: 4 Klicks plus ein Modell-Download.',
+          '**Hardware-Minimum:** Läuft auf einem 5 Jahre alten Intel-Laptop mit 8 GB RAM und integrierter Grafik — keine GPU erforderlich.',
+          '**UI-Klarheit:** Ein Fenster. Die linke Seitenleiste listet die Chats, in der Mitte läuft das Gespräch; für den ersten Chat sind keine Einstellungen nötig.',
+          '**Wenn etwas scheitert:** Meist liegt es an zu wenig Arbeitsspeicher oder einer beschädigten Modelldatei. Kleineres Modell testen oder Datei neu laden.',
+          '**Telemetrie:** Standardmäßig deaktiviert. Sie können sich während der Installation für die Freigabe anonymer Nutzungsdaten entscheiden, aber der Standard ist nein.',
+          '**Lizenz:** MIT — vollständig Open Source. Quellcode befindet sich auf GitHub für alle, die ihn überprüfen möchten.',
+          '**Empfohlenes Starter-Modell:** Llama 3.2 3B Instruct (Q4_0). Etwa 2 GB auf der Festplatte, 4–6 GB RAM zur Laufzeit, angenehm schnell auf integrierter Grafik.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'Kein Update seit 27. Mai 2025 (letzter Repository-Commit; das neueste Release, v3.10.0, erschien am 25. Februar 2025). GPT4All wird möglicherweise nicht mehr gepflegt: Prüfen Sie, ob es bei Ihnen noch funktioniert, bevor Sie sich darauf verlassen.' },
+          {
+            type: 'tip',
+            text: 'Erwägen Sie diese App, wenn Sie den kürzesten Einrichtungsweg möchten und in Kauf nehmen, dass sie womöglich nicht mehr gepflegt wird. Im Zweifel installieren Sie Jan.',
+          },
+        ],
       },
       atomicChat: {
         id: 'atomic-chat',
@@ -737,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Muss ich Code kennen, um lokale KI zu nutzen?',
-            a: 'Nein. Keine der sechs Apps auf dieser Liste — GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — erfordert Code, Scripting oder ein Terminal. Wenn Sie eine normale Desktop-App installieren und einen Setup-Wizard durchklicken können, haben Sie alle erforderlichen Fähigkeiten.',
+            a: 'Nein. Keine der sechs Apps auf dieser Liste — Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — erfordert Code, Scripting oder ein Terminal. Wenn Sie eine normale Desktop-App installieren und einen Setup-Wizard durchklicken können, haben Sie alle erforderlichen Fähigkeiten.',
           },
           {
             q: 'Kann ich lokale KI auf einem Arbeits-Laptop ohne Admin-Rechte installieren?',
@@ -825,18 +819,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'GPT4All',
-          description:
-            'Kurze Einrichtung in 4 Klicks. Läuft auf einem 5 Jahre alten Laptop mit 8 GB RAM ohne GPU. Open Source (MIT). Telemetrie standardmäßig aus. Einschränkung: seit 27. Mai 2025 kein Update.',
-          url: 'https://gpt4all.io',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
           name: 'Jan',
           description:
             'Für datenschutzbewusste Einsteiger. Open Source unter Apache 2.0. Produktanalyse nur nach Zustimmung.',
           url: 'https://jan.ai',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'GPT4All',
+          description:
+            'Kurze Einrichtung in 4 Klicks. Läuft auf einem 5 Jahre alten Laptop mit 8 GB RAM ohne GPU. Open Source (MIT). Telemetrie standardmäßig aus. Einschränkung: seit 27. Mai 2025 kein Update.',
+          url: 'https://gpt4all.io',
         },
         {
           '@type': 'ListItem',
@@ -873,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
     },
     gammaEmbedUrl: '/presentations/local-ai-app-non-technical-users-static.html',
-    gammaDescription: 'Die Präsentation zeigt: einen Persona-Vergleich von GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop und LM Studio für nicht-technische Nutzer; eine Schnellauswahl-Tabelle; App-Highlights (Telemetrie, Modellempfehlungen, UI-Stil); 5 häufige Stolpersteine mit Einzeiler-Lösungen; eine 6-Schritte-Anleitung für die ersten 10 Minuten. Als PDF-Einsteiger-Referenzkarte herunterladen.',
+    gammaDescription: 'Die Präsentation zeigt: einen Persona-Vergleich von Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop und LM Studio für nicht-technische Nutzer; eine Schnellauswahl-Tabelle; App-Highlights (Telemetrie, Modellempfehlungen, UI-Stil); 5 häufige Stolpersteine mit Einzeiler-Lösungen; eine 6-Schritte-Anleitung für die ersten 10 Minuten. Als PDF-Einsteiger-Referenzkarte herunterladen.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
@@ -897,9 +891,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '6 apps d\'IA locale pour débutants : zéro terminal, fonctionnent immédiatement',
     seoTitle: '6 apps d\'IA locale pour débutants (sans terminal, 2026)',
-    intro: 'GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop et LM Studio sont six applications d\'IA locale qu\'un débutant peut installer et utiliser en moins de 10 minutes, sans terminal, sans Python et sans Docker. Chacune convient à un profil différent. GPT4All arrive au premier chat en 4 clics ; Jan demande avant de collecter des analyses ; Atomic Chat propose des apps iPhone et Android natives qui exécutent le modèle sur le téléphone ; Msty offre une interface à volets ; AnythingLLM Desktop le chat avec documents ; LM Studio exécute des modèles MLX sur les Mac Apple Silicon.',
+    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop et LM Studio sont six applications d\'IA locale qu\'un débutant peut installer et utiliser en moins de 10 minutes, sans terminal, sans Python et sans Docker. Chacune convient à un profil différent. GPT4All arrive au premier chat en 4 clics ; Jan demande avant de collecter des analyses ; Atomic Chat propose des apps iPhone et Android natives qui exécutent le modèle sur le téléphone ; Msty offre une interface à volets ; AnythingLLM Desktop le chat avec documents ; LM Studio exécute des modèles MLX sur les Mac Apple Silicon.',
     metaDescription: 'Application IA locale pour non-techniciens 2026 : installation simple, sans ligne de commande. Les meilleures apps conviviales pour une IA privée accessible.',
-    heroImage: '/images/local-ai-app-non-technical-users-which-app-hero-fr.webp',
     twitterDescription: 'Six apps d\'IA locale sans jamais ouvrir un terminal — classées par profil de débutant. Testées en mai 2026.',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
     current_hardware_mentioned: ['Apple M5 MacBook Pro', 'Intel Core i5 laptop (8 GB RAM)', 'NVIDIA RTX 3060'],
@@ -935,8 +928,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Points clés', anchor: '#key-takeaways' },
       { label: 'Pour qui ce guide ?', anchor: '#who-should-use' },
-      { label: '#1 GPT4All — Installation courte, maintenance à vérifier', anchor: '#gpt4all' },
-      { label: '#2 Jan — Le meilleur point de départ', anchor: '#jan' },
+      { label: '#1 Jan — Le meilleur point de départ', anchor: '#jan' },
+      { label: '#2 GPT4All — Installation courte, maintenance à vérifier', anchor: '#gpt4all' },
       { label: '#3 Atomic Chat — Meilleur pour "aussi sur mon téléphone"', anchor: '#atomic-chat' },
       { label: '#4 Msty — Meilleur pour l\'esthétique', anchor: '#msty' },
       { label: '#5 AnythingLLM Desktop — Meilleur pour interface familière', anchor: '#anythingllm' },
@@ -988,32 +981,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      gpt4all: {
-        id: 'gpt4all',
-        title: '#1 GPT4All — Installation courte, maintenance à vérifier',
-        content: '**GPT4All est une app d\'IA locale peu exigeante : on installe, on choisit un modèle, on discute, en général en moins de 10 minutes.** L\'installateur pèse environ 320 Mo sur macOS et environ 750 Mo sur Windows x64. Elle est open source (licence MIT), publiée par Nomic AI, avec une interface réduite à l\'essentiel.',
-        items: [
-          '**Chemin d\'installation :** Télécharger depuis gpt4all.io → lancer l\'installateur → cliquer sur "Llama 3.2 3B Instruct" dans l\'écran modèles suggérés → attendre le téléchargement de 2 GB → commencer à discuter. Total : 4 clics plus un téléchargement de modèle.',
-          '**Seuil matériel :** Tourne sans problème sur un portable Intel de 5 ans avec 8 GB de RAM et graphique intégré — pas de GPU nécessaire.',
-          '**Clarté de l’interface :** Une fenêtre. Les discussions sont à gauche, la conversation au centre ; aucun réglage n’est nécessaire pour un premier chat.',
-          '**En cas d’échec :** les causes habituelles sont le manque de mémoire ou un fichier modèle abîmé. Essayez un modèle plus petit ou retéléchargez-le.',
-          '**Télémétrie :** Désactivée par défaut. Vous pouvez opter pour partager l\'usage anonyme lors de l\'installation, mais le défaut est non.',
-          '**Licence :** MIT — entièrement open source. Le code source est sur GitHub pour quiconque veut l\'auditer.',
-          '**Modèle de démarrage recommandé :** Llama 3.2 3B Instruct (Q4_0). Environ 2 GB sur disque, 4–6 GB RAM à l\'exécution, confortablement rapide sur graphique intégré.',
-        ],
-        callouts: [
-          { type: 'warning', text: 'Aucune mise à jour depuis le 27 mai 2025 (dernier commit du dépôt ; la dernière version, v3.10.0, est sortie le 25 février 2025). GPT4All n\'est peut-être plus maintenue : vérifiez qu\'elle fonctionne encore chez vous avant de vous y fier.' },
-          {
-            type: 'tip',
-            text: 'Envisagez cette app si vous voulez le parcours d\'installation le plus court et acceptez qu\'elle ne soit peut-être plus maintenue. En cas de doute, installez Jan.',
-          },
-        ],
-        image: '/images/local-ai-app-non-technical-users-which-app-hero-fr.webp',
-        imageCaption: 'GPT4All en 4 étapes : télécharger l\'installateur sur gpt4all.io, le lancer, choisir Llama 3.2 3B (environ 2 Go), discuter hors ligne sur un portable de 8 Go.',
-      },
       jan: {
         id: 'jan',
-        title: '#2 Jan — Le meilleur point de départ',
+        title: '#1 Jan — Le meilleur point de départ',
         content: '**Jan est le choix par défaut de ce guide : open source sous Apache 2.0, analyses produit seulement si vous acceptez.** Elle ressemble à un chat épuré de type ChatGPT avec une bibliothèque de modèles intégrée.',
         items: [
           '**Chemin d\'installation :** Télécharger l\'installateur signé depuis jan.ai → installer → choisir un modèle depuis la bibliothèque in-app (pas de compte Hugging Face, pas de logins) → discuter. Environ 5 clics au total.',
@@ -1033,6 +1003,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/local-ai-app-non-technical-users-privacy-comparison-hero-fr.webp',
         imageCaption: 'Comparaison de confidentialité : l\'IA cloud envoie vos requêtes à des serveurs distants ; Jan exécute le modèle sur votre ordinateur et ne collecte des analyses qu\'avec votre accord.',
+      },
+      gpt4all: {
+        id: 'gpt4all',
+        title: '#2 GPT4All — Installation courte, maintenance à vérifier',
+        content: '**GPT4All est une app d\'IA locale peu exigeante : on installe, on choisit un modèle, on discute, en général en moins de 10 minutes.** L\'installateur pèse environ 320 Mo sur macOS et environ 750 Mo sur Windows x64. Elle est open source (licence MIT), publiée par Nomic AI, avec une interface réduite à l\'essentiel.',
+        items: [
+          '**Chemin d\'installation :** Télécharger depuis gpt4all.io → lancer l\'installateur → cliquer sur "Llama 3.2 3B Instruct" dans l\'écran modèles suggérés → attendre le téléchargement de 2 GB → commencer à discuter. Total : 4 clics plus un téléchargement de modèle.',
+          '**Seuil matériel :** Tourne sans problème sur un portable Intel de 5 ans avec 8 GB de RAM et graphique intégré — pas de GPU nécessaire.',
+          '**Clarté de l’interface :** Une fenêtre. Les discussions sont à gauche, la conversation au centre ; aucun réglage n’est nécessaire pour un premier chat.',
+          '**En cas d’échec :** les causes habituelles sont le manque de mémoire ou un fichier modèle abîmé. Essayez un modèle plus petit ou retéléchargez-le.',
+          '**Télémétrie :** Désactivée par défaut. Vous pouvez opter pour partager l\'usage anonyme lors de l\'installation, mais le défaut est non.',
+          '**Licence :** MIT — entièrement open source. Le code source est sur GitHub pour quiconque veut l\'auditer.',
+          '**Modèle de démarrage recommandé :** Llama 3.2 3B Instruct (Q4_0). Environ 2 GB sur disque, 4–6 GB RAM à l\'exécution, confortablement rapide sur graphique intégré.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'Aucune mise à jour depuis le 27 mai 2025 (dernier commit du dépôt ; la dernière version, v3.10.0, est sortie le 25 février 2025). GPT4All n\'est peut-être plus maintenue : vérifiez qu\'elle fonctionne encore chez vous avant de vous y fier.' },
+          {
+            type: 'tip',
+            text: 'Envisagez cette app si vous voulez le parcours d\'installation le plus court et acceptez qu\'elle ne soit peut-être plus maintenue. En cas de doute, installez Jan.',
+          },
+        ],
       },
       atomicChat: {
         id: 'atomic-chat',
@@ -1179,7 +1170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Dois-je connaître la programmation pour utiliser l\'IA locale ?',
-            a: 'Non. Aucune des six apps de cette liste — GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — ne nécessite de code, scripting ou terminal. Si vous pouvez installer une app de bureau normale et cliquer dans un assistant d\'installation, vous avez toutes les compétences nécessaires.',
+            a: 'Non. Aucune des six apps de cette liste — Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — ne nécessite de code, scripting ou terminal. Si vous pouvez installer une app de bureau normale et cliquer dans un assistant d\'installation, vous avez toutes les compétences nécessaires.',
           },
           {
             q: 'Puis-je installer l\'IA locale sans droits admin sur un portable de travail ?',
@@ -1259,18 +1250,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'GPT4All',
-          description:
-            'Installation courte en 4 clics. Fonctionne sur un portable de 5 ans avec 8 Go de RAM sans GPU. Open source (MIT). Télémétrie désactivée par défaut. Réserve : aucune mise à jour depuis le 27 mai 2025.',
-          url: 'https://gpt4all.io',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
           name: 'Jan',
           description:
             'Pour les débutants attentifs à la confidentialité. Open source sous Apache 2.0. Analyses produit seulement avec accord.',
           url: 'https://jan.ai',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'GPT4All',
+          description:
+            'Installation courte en 4 clics. Fonctionne sur un portable de 5 ans avec 8 Go de RAM sans GPU. Open source (MIT). Télémétrie désactivée par défaut. Réserve : aucune mise à jour depuis le 27 mai 2025.',
+          url: 'https://gpt4all.io',
         },
         {
           '@type': 'ListItem',
@@ -1307,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
     },
     gammaEmbedUrl: '/presentations/local-ai-app-non-technical-users-static.html',
-    gammaDescription: 'La présentation ci-dessous couvre : une comparaison par profil de GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop et LM Studio pour débutants ; un tableau de sélection rapide ; points clés par app (télémétrie, modèles recommandés, UI) ; 5 pièges courants avec solutions en une ligne ; guide en 6 étapes pour vos 10 premières minutes. Téléchargez le PDF comme carte de référence débutant IA locale.',
+    gammaDescription: 'La présentation ci-dessous couvre : une comparaison par profil de Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop et LM Studio pour débutants ; un tableau de sélection rapide ; points clés par app (télémétrie, modèles recommandés, UI) ; 5 pièges courants avec solutions en une ligne ; guide en 6 étapes pour vos 10 premières minutes. Téléchargez le PDF comme carte de référence débutant IA locale.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
@@ -1331,9 +1322,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '初心者向けローカルAIアプリ6つ：ターミナルなし、すぐに使える',
     seoTitle: 'ターミナル不要でローカルAIを始める方法（2026年版）：初心者が実際に10分で使えた6アプリ完全レビュー',
-    intro: 'GPT4All、Jan、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioは、技術に詳しくない人でも10分以内に導入して会話できる6つのローカルAIアプリです。ターミナル、Python、Dockerは不要です。GPT4Allは4クリックで会話でき、Janは解析データの収集前に確認し、Atomic Chatはスマホ本体でモデルを動かすiPhone・Android版を備え、Mstyは分割画面、AnythingLLM Desktopは文書チャット、LM StudioはApple Silicon搭載MacでのMLXモデルに対応します。',
+    intro: 'Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioは、技術に詳しくない人でも10分以内に導入して会話できる6つのローカルAIアプリです。ターミナル、Python、Dockerは不要です。GPT4Allは4クリックで会話でき、Janは解析データの収集前に確認し、Atomic Chatはスマホ本体でモデルを動かすiPhone・Android版を備え、Mstyは分割画面、AnythingLLM Desktopは文書チャット、LM StudioはApple Silicon搭載MacでのMLXモデルに対応します。',
     metaDescription: 'ターミナルコマンドなし、Pythonなし、Dockerなし。初心者が10分以内で導入できるローカルAIアプリを6つ厳選。実際の非技術ユーザーで動作検証。Windows・Mac・Linux対応。',
-    heroImage: '/images/local-ai-app-non-technical-users-which-app-hero-ja.webp',
     twitterDescription: 'ターミナルを開かずに動作するローカルAIアプリ6つ。初心者ペルソナ別に分類。2026年5月にテスト済み。',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
     current_hardware_mentioned: ['Apple M5 MacBook Pro', 'Intel Core i5 laptop (8 GB RAM)', 'NVIDIA RTX 3060'],
@@ -1369,8 +1359,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: '重要ポイント', anchor: '#key-takeaways' },
       { label: 'このガイドは誰向けですか？', anchor: '#who-should-use' },
-      { label: '#1 GPT4All — 導入は簡単、更新状況は要確認', anchor: '#gpt4all' },
-      { label: '#2 Jan — 最初の一本におすすめ', anchor: '#jan' },
+      { label: '#1 Jan — 最初の一本におすすめ', anchor: '#jan' },
+      { label: '#2 GPT4All — 導入は簡単、更新状況は要確認', anchor: '#gpt4all' },
       { label: '#3 Atomic Chat — 「スマホでも使いたい」向けベスト', anchor: '#atomic-chat' },
       { label: '#4 Msty — 綺麗さ重視向けベスト', anchor: '#msty' },
       { label: '#5 AnythingLLM Desktop — 使い慣れたUI向けベスト', anchor: '#anythingllm' },
@@ -1422,32 +1412,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      gpt4all: {
-        id: 'gpt4all',
-        title: '#1 GPT4All — 導入は簡単、更新状況は要確認',
-        content: '**GPT4Allは手間の少ないローカルAIアプリです。インストールしてモデルを選ぶだけで、通常10分以内に会話できます。** インストーラーはmacOSで約320 MB、Windows x64で約750 MBです。オープンソース（MITライセンス）でNomic AIが公開しており、画面構成はシンプルです。',
-        items: [
-          '**インストール手順：** gpt4all.ioからダウンロード → インストーラーを実行 → 「推奨モデル」画面で「Llama 3.2 3B Instruct」をクリック → 2GBダウンロード待機 → チャット開始。合計4クリックと1つのモデルダウンロード。',
-          '**ハードウェア要件：** 5年前のIntelノートパソコンで8GB RAM、統合グラフィックスでも問題なく動作。GPU不要。',
-          '**UIの分かりやすさ：** ウィンドウは1つ。左側にチャット一覧、中央に会話が表示され、最初のチャットに設定は不要です。',
-          '**うまく動かない場合：** 主な原因はメモリ不足かモデルファイルの破損です。小さいモデルを試すか、ファイルを再ダウンロードしてください。',
-          '**テレメトリー：** デフォルトで無効。インストール時に匿名使用データの共有にオプトインできますが、デフォルトはいいえ。',
-          '**ライセンス：** MIT — 完全オープンソース。GitHubのソースコードは誰でも監査できます。',
-          '**推奨スターターモデル：** Llama 3.2 3B Instruct（Q4_0）。ディスク2GB、実行時4–6GB RAM。統合グラフィックスで快適に動作。',
-        ],
-        callouts: [
-          { type: 'warning', text: '2025年5月27日以降、更新がありません（リポジトリの最終コミット。最新リリースv3.10.0は2025年2月25日）。GPT4Allはメンテナンスされていない可能性があります。頼る前に、お使いの環境で動作するか確認してください。' },
-          {
-            type: 'tip',
-            text: '導入手順の短さを優先し、メンテナンスされていない可能性を受け入れられる場合の選択肢です。迷ったらJanを入れてください。',
-          },
-        ],
-        image: '/images/local-ai-app-non-technical-users-which-app-hero-ja.webp',
-        imageCaption: 'GPT4Allの4ステップ：gpt4all.ioからインストーラーを取得し、実行し、Llama 3.2 3B（約2GB）を選び、8GBのノートPCでオフライン会話。',
-      },
       jan: {
         id: 'jan',
-        title: '#2 Jan — 最初の一本におすすめ',
+        title: '#1 Jan — 最初の一本におすすめ',
         content: '**このガイドの基本の選択はJanです。Apache 2.0のオープンソースで、製品解析は同意した場合のみです。** ChatGPT風のすっきりした画面で、アプリ内にモデル一覧があります。',
         items: [
           '**インストール手順：** jan.aiから署名済みインストーラーをダウンロード → インストール → アプリ内ライブラリからモデル選択（Hugging Faceアカウント不要、ログイン不要）→ チャット開始。合計約5クリック。',
@@ -1467,6 +1434,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/local-ai-app-non-technical-users-privacy-comparison-hero-ja.webp',
         imageCaption: 'プライバシー比較：クラウドAIは入力を外部サーバーへ送ります。JanはPC上でモデルを動かし、解析は同意した場合のみです。',
+      },
+      gpt4all: {
+        id: 'gpt4all',
+        title: '#2 GPT4All — 導入は簡単、更新状況は要確認',
+        content: '**GPT4Allは手間の少ないローカルAIアプリです。インストールしてモデルを選ぶだけで、通常10分以内に会話できます。** インストーラーはmacOSで約320 MB、Windows x64で約750 MBです。オープンソース（MITライセンス）でNomic AIが公開しており、画面構成はシンプルです。',
+        items: [
+          '**インストール手順：** gpt4all.ioからダウンロード → インストーラーを実行 → 「推奨モデル」画面で「Llama 3.2 3B Instruct」をクリック → 2GBダウンロード待機 → チャット開始。合計4クリックと1つのモデルダウンロード。',
+          '**ハードウェア要件：** 5年前のIntelノートパソコンで8GB RAM、統合グラフィックスでも問題なく動作。GPU不要。',
+          '**UIの分かりやすさ：** ウィンドウは1つ。左側にチャット一覧、中央に会話が表示され、最初のチャットに設定は不要です。',
+          '**うまく動かない場合：** 主な原因はメモリ不足かモデルファイルの破損です。小さいモデルを試すか、ファイルを再ダウンロードしてください。',
+          '**テレメトリー：** デフォルトで無効。インストール時に匿名使用データの共有にオプトインできますが、デフォルトはいいえ。',
+          '**ライセンス：** MIT — 完全オープンソース。GitHubのソースコードは誰でも監査できます。',
+          '**推奨スターターモデル：** Llama 3.2 3B Instruct（Q4_0）。ディスク2GB、実行時4–6GB RAM。統合グラフィックスで快適に動作。',
+        ],
+        callouts: [
+          { type: 'warning', text: '2025年5月27日以降、更新がありません（リポジトリの最終コミット。最新リリースv3.10.0は2025年2月25日）。GPT4Allはメンテナンスされていない可能性があります。頼る前に、お使いの環境で動作するか確認してください。' },
+          {
+            type: 'tip',
+            text: '導入手順の短さを優先し、メンテナンスされていない可能性を受け入れられる場合の選択肢です。迷ったらJanを入れてください。',
+          },
+        ],
       },
       atomicChat: {
         id: 'atomic-chat',
@@ -1613,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ローカルAIを使うのにコーディングを知る必要がありますか？',
-            a: 'いいえ。このリストの6つのアプリ — GPT4All、Jan、Atomic Chat、Msty、AnythingLLM Desktop、LM Studio — は一つもコード、スクリプト、ターミナル不要。通常のデスクトップアプリをインストール、セットアップウィザードをクリックできれば、必要なスキルがすべて。',
+            a: 'いいえ。このリストの6つのアプリ — Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studio — は一つもコード、スクリプト、ターミナル不要。通常のデスクトップアプリをインストール、セットアップウィザードをクリックできれば、必要なスキルがすべて。',
           },
           {
             q: '職場ノートパソコンに管理者権限なしでインストール可能？',
@@ -1693,18 +1681,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'GPT4All',
-          description:
-            '4クリックの短い導入。GPUなしの5年前の8GBノートPCで動作。MITのオープンソース。テレメトリーは既定でオフ。ただし2025年5月27日以降更新なし。',
-          url: 'https://gpt4all.io',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
           name: 'Jan',
           description:
             'プライバシー重視の初心者向け。Apache 2.0のオープンソース。製品解析は同意した場合のみ。',
           url: 'https://jan.ai',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'GPT4All',
+          description:
+            '4クリックの短い導入。GPUなしの5年前の8GBノートPCで動作。MITのオープンソース。テレメトリーは既定でオフ。ただし2025年5月27日以降更新なし。',
+          url: 'https://gpt4all.io',
         },
         {
           '@type': 'ListItem',
@@ -1741,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
     },
     gammaEmbedUrl: '/presentations/local-ai-app-non-technical-users-static.html',
-    gammaDescription: '以下のスライドデッキでは：初心者向けにGPT4All、Jan、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioをペルソナ別に比較；クイック選択表（ターミナルゼロからMacユーザーまで）；各アプリのハイライト（テレメトリー、推奨モデル、UIスタイル）；5つのよくあるつまずきと解決策；6ステップの最初の10分間ガイドを掲載。PDFをローカルAI初心者リファレンスカードとしてダウンロードしてください。',
+    gammaDescription: '以下のスライドデッキでは：初心者向けにJan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioをペルソナ別に比較；クイック選択表（ターミナルゼロからMacユーザーまで）；各アプリのハイライト（テレメトリー、推奨モデル、UIスタイル）；5つのよくあるつまずきと解決策；6ステップの最初の10分間ガイドを掲載。PDFをローカルAI初心者リファレンスカードとしてダウンロードしてください。',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
@@ -1765,9 +1753,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '初学者本地AI应用6个：零终端，立即可用',
     seoTitle: '无需终端的本地AI 2026：初学者零基础安装指南，精选6款应用实测，10分钟完成安装不接触命令行',
-    intro: 'GPT4All、Jan、Atomic Chat、Msty、AnythingLLM Desktop和LM Studio是六款非技术用户可在10分钟内安装并开始对话的本地AI应用，无需终端、Python或Docker。各自适合不同的新手：GPT4All只需4次点击即可对话；Jan收集分析数据前会征求同意；Atomic Chat提供在手机本机运行模型的iPhone和Android应用；Msty有分屏界面；AnythingLLM Desktop支持文档对话；LM Studio可在Apple Silicon芯片的Mac上运行MLX模型。',
+    intro: 'Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop和LM Studio是六款非技术用户可在10分钟内安装并开始对话的本地AI应用，无需终端、Python或Docker。各自适合不同的新手：GPT4All只需4次点击即可对话；Jan收集分析数据前会征求同意；Atomic Chat提供在手机本机运行模型的iPhone和Android应用；Msty有分屏界面；AnythingLLM Desktop支持文档对话；LM Studio可在Apple Silicon芯片的Mac上运行MLX模型。',
     metaDescription: '零终端命令，无需Python，无需Docker。精选6款本地AI应用，零基础初学者可在10分钟内完成安装。已通过真实用户测试验证，兼容Windows、Mac和Linux。',
-    heroImage: '/images/local-ai-app-non-technical-users-which-app-hero-zh.webp',
     twitterDescription: '无需打开终端即可运行的六个本地AI应用——按初学者角色排序。2026年5月测试。',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
     current_hardware_mentioned: ['Apple M5 MacBook Pro', 'Intel Core i5 laptop (8 GB RAM)', 'NVIDIA RTX 3060'],
@@ -1803,8 +1790,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: '核心要点', anchor: '#key-takeaways' },
       { label: '这份指南适合谁？', anchor: '#who-should-use' },
-      { label: '#1 GPT4All——安装步骤少，请确认维护状态', anchor: '#gpt4all' },
-      { label: '#2 Jan——最适合作为起点', anchor: '#jan' },
+      { label: '#1 Jan——最适合作为起点', anchor: '#jan' },
+      { label: '#2 GPT4All——安装步骤少，请确认维护状态', anchor: '#gpt4all' },
       { label: '#3 Atomic Chat——最适合"我也想在手机上用"', anchor: '#atomic-chat' },
       { label: '#4 Msty——最适合美观界面', anchor: '#msty' },
       { label: '#5 AnythingLLM Desktop——最适合熟悉的界面', anchor: '#anythingllm' },
@@ -1856,32 +1843,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      gpt4all: {
-        id: 'gpt4all',
-        title: '#1 GPT4All——安装步骤少，请确认维护状态',
-        content: '**GPT4All是一款上手门槛低的本地AI应用：安装、选模型、开始对话，通常不到10分钟。** 安装包在macOS上约320 MB，在Windows x64上约750 MB。它以MIT许可证开源，由Nomic AI发布，界面简洁。',
-        items: [
-          '**安装路径：** 从gpt4all.io下载 → 运行安装程序 → 在"建议模型"屏幕上点击"Llama 3.2 3B Instruct" → 等待2GB下载 → 开始聊天。总计4次点击加一个模型下载。',
-          '**硬件要求：** 在拥有8GB RAM和集成图形的5年前Intel笔记本电脑上运行流畅——不需要GPU。',
-          '**界面清晰度：** 一个窗口。左侧是聊天列表，中间是对话，首次聊天无需调整设置。',
-          '**如果运行失败：** 常见原因是内存不足或模型文件损坏。请换用更小的模型，或重新下载文件。',
-          '**遥测：** 默认关闭。您可以在安装期间选择共享匿名使用情况，但默认值为否。',
-          '**许可证：** MIT——完全开源。源代码在GitHub上供任何想审计它的人使用。',
-          '**推荐起始模型：** Llama 3.2 3B Instruct（Q4_0）。磁盘约2GB，运行时4–6GB RAM，在集成图形上舒适快速。',
-        ],
-        callouts: [
-          { type: 'warning', text: '自2025年5月27日起未再更新（仓库最后一次提交；最新版本v3.10.0发布于2025年2月25日）。GPT4All可能已无人维护：依赖它之前，请先确认它在您的设备上仍能正常运行。' },
-          {
-            type: 'tip',
-            text: '如果想要最短的安装步骤，并能接受它可能已无人维护，可以考虑它。拿不定主意就安装Jan。',
-          },
-        ],
-        image: '/images/local-ai-app-non-technical-users-which-app-hero-zh.webp',
-        imageCaption: 'GPT4All四步：从gpt4all.io下载安装包，运行，选择Llama 3.2 3B（约2GB），即可在8GB笔记本上离线对话。',
-      },
       jan: {
         id: 'jan',
-        title: '#2 Jan——最适合作为起点',
+        title: '#1 Jan——最适合作为起点',
         content: '**本指南的默认推荐是Jan：Apache 2.0开源，产品分析仅在您同意后进行。** 界面是简洁的ChatGPT式聊天，应用内带模型库。',
         items: [
           '**安装路径：** 从jan.ai下载签名的安装程序 → 安装 → 从应用内库中选择模型（无Hugging Face账户、无登录）→ 聊天。总共约5次点击。',
@@ -1901,6 +1865,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/local-ai-app-non-technical-users-privacy-comparison-hero-zh.webp',
         imageCaption: '隐私对比：云端AI把输入发送到远程服务器；Jan在您的电脑上运行模型，仅在同意后收集分析数据。',
+      },
+      gpt4all: {
+        id: 'gpt4all',
+        title: '#2 GPT4All——安装步骤少，请确认维护状态',
+        content: '**GPT4All是一款上手门槛低的本地AI应用：安装、选模型、开始对话，通常不到10分钟。** 安装包在macOS上约320 MB，在Windows x64上约750 MB。它以MIT许可证开源，由Nomic AI发布，界面简洁。',
+        items: [
+          '**安装路径：** 从gpt4all.io下载 → 运行安装程序 → 在"建议模型"屏幕上点击"Llama 3.2 3B Instruct" → 等待2GB下载 → 开始聊天。总计4次点击加一个模型下载。',
+          '**硬件要求：** 在拥有8GB RAM和集成图形的5年前Intel笔记本电脑上运行流畅——不需要GPU。',
+          '**界面清晰度：** 一个窗口。左侧是聊天列表，中间是对话，首次聊天无需调整设置。',
+          '**如果运行失败：** 常见原因是内存不足或模型文件损坏。请换用更小的模型，或重新下载文件。',
+          '**遥测：** 默认关闭。您可以在安装期间选择共享匿名使用情况，但默认值为否。',
+          '**许可证：** MIT——完全开源。源代码在GitHub上供任何想审计它的人使用。',
+          '**推荐起始模型：** Llama 3.2 3B Instruct（Q4_0）。磁盘约2GB，运行时4–6GB RAM，在集成图形上舒适快速。',
+        ],
+        callouts: [
+          { type: 'warning', text: '自2025年5月27日起未再更新（仓库最后一次提交；最新版本v3.10.0发布于2025年2月25日）。GPT4All可能已无人维护：依赖它之前，请先确认它在您的设备上仍能正常运行。' },
+          {
+            type: 'tip',
+            text: '如果想要最短的安装步骤，并能接受它可能已无人维护，可以考虑它。拿不定主意就安装Jan。',
+          },
+        ],
       },
       atomicChat: {
         id: 'atomic-chat',
@@ -2047,7 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '使用本地AI需要知道编码吗？',
-            a: '不需要。此列表中的六个应用——GPT4All、Jan、Atomic Chat、Msty、AnythingLLM Desktop、LM Studio——都不需要编码、脚本或终端。如果您能安装普通桌面应用并点击设置向导，您就拥有所需的所有技能。',
+            a: '不需要。此列表中的六个应用——Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studio——都不需要编码、脚本或终端。如果您能安装普通桌面应用并点击设置向导，您就拥有所需的所有技能。',
           },
           {
             q: '我可以在没有管理员权限的工作笔记本电脑上安装本地AI吗？',
@@ -2127,18 +2112,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'GPT4All',
-          description:
-            '4次点击即可完成设置。可在5年前无独显的8GB笔记本上运行。MIT开源。遥测默认关闭。但自2025年5月27日起未再更新。',
-          url: 'https://gpt4all.io',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
           name: 'Jan',
           description:
             '适合注重隐私的新手。Apache 2.0开源。产品分析仅在同意后进行。',
           url: 'https://jan.ai',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'GPT4All',
+          description:
+            '4次点击即可完成设置。可在5年前无独显的8GB笔记本上运行。MIT开源。遥测默认关闭。但自2025年5月27日起未再更新。',
+          url: 'https://gpt4all.io',
         },
         {
           '@type': 'ListItem',
@@ -2175,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
     },
     gammaEmbedUrl: '/presentations/local-ai-app-non-technical-users-static.html',
-    gammaDescription: '以下幻灯片包含：初学者角色排序比较GPT4All、Jan、Atomic Chat、Msty、AnythingLLM Desktop和LM Studio；快速选择表（零终端到Mac用户）；每款应用的关键亮点（遥测政策、推荐模型、UI风格）；5个常见问题的单行修复方案；6步骤首10分钟指南。将PDF作为本地AI初学者参考卡下载。',
+    gammaDescription: '以下幻灯片包含：初学者角色排序比较Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop和LM Studio；快速选择表（零终端到Mac用户）；每款应用的关键亮点（遥测政策、推荐模型、UI风格）；5个常见问题的单行修复方案；6步骤首10分钟指南。将PDF作为本地AI初学者参考卡下载。',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
@@ -2199,9 +2184,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'IA local para usuarios sin conocimientos técnicos: 6 apps que simplemente funcionan (sin terminal)',
     seoTitle: '6 apps de IA local que funcionan sin terminal (2026)',
-    intro: 'GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop y LM Studio son seis apps de IA local que una persona sin conocimientos técnicos puede instalar y usar en menos de 10 minutos, sin terminal, sin Python y sin Docker. Cada una encaja con un perfil distinto. GPT4All llega al primer chat en 4 clics; Jan pregunta antes de recopilar analítica; Atomic Chat tiene apps nativas de iPhone y Android que ejecutan el modelo en el teléfono; Msty ofrece una interfaz de paneles; AnythingLLM Desktop, chat con documentos; LM Studio ejecuta modelos MLX en Mac con Apple Silicon.',
+    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop y LM Studio son seis apps de IA local que una persona sin conocimientos técnicos puede instalar y usar en menos de 10 minutos, sin terminal, sin Python y sin Docker. Cada una encaja con un perfil distinto. GPT4All llega al primer chat en 4 clics; Jan pregunta antes de recopilar analítica; Atomic Chat tiene apps nativas de iPhone y Android que ejecutan el modelo en el teléfono; Msty ofrece una interfaz de paneles; AnythingLLM Desktop, chat con documentos; LM Studio ejecuta modelos MLX en Mac con Apple Silicon.',
     metaDescription: 'Cero terminal, sin Python ni Docker: 6 apps de IA local que cualquier usuario no técnico instala en 10 minutos. Probadas con principiantes reales en 2026.',
-    heroImage: '/images/local-ai-app-non-technical-users-which-app-hero-es.webp',
     twitterDescription: 'Seis apps de IA local que funcionan sin abrir jamás un terminal — ordenadas por perfil de principiante. Probadas en mayo de 2026.',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
     current_hardware_mentioned: ['Apple M5 MacBook Pro', 'Intel Core i5 laptop (8 GB RAM)', 'NVIDIA RTX 3060'],
@@ -2237,8 +2221,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Puntos clave', anchor: '#key-takeaways' },
       { label: '¿Para quién es esta guía?', anchor: '#who-should-use' },
-      { label: '#1 GPT4All — Instalación corta, revisa su mantenimiento', anchor: '#gpt4all' },
-      { label: '#2 Jan — El mejor punto de partida', anchor: '#jan' },
+      { label: '#1 Jan — El mejor punto de partida', anchor: '#jan' },
+      { label: '#2 GPT4All — Instalación corta, revisa su mantenimiento', anchor: '#gpt4all' },
       { label: '#3 Atomic Chat — Mejor para "lo quiero también en mi teléfono"', anchor: '#atomic-chat' },
       { label: '#4 Msty — Mejor para "quiero que sea bonita"', anchor: '#msty' },
       { label: '#5 AnythingLLM Desktop — Mejor para interfaz familiar', anchor: '#anythingllm' },
@@ -2290,32 +2274,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      gpt4all: {
-        id: 'gpt4all',
-        title: '#1 GPT4All — Instalación corta, revisa su mantenimiento',
-        content: '**GPT4All es una app de IA local con poca fricción: se instala, se elige un modelo y se chatea, normalmente en menos de 10 minutos.** El instalador ocupa unos 320 MB en macOS y unos 750 MB en Windows x64. Es de código abierto (licencia MIT), la publica Nomic AI y su interfaz es mínima.',
-        items: [
-          '**Proceso de instalación:** Descarga desde gpt4all.io → ejecuta el instalador → haz clic en "Llama 3.2 3B Instruct" en la pantalla de modelos sugeridos → espera la descarga de 2 GB → empieza a chatear. Total: 4 clics más una descarga de modelo.',
-          '**Requisito mínimo de hardware:** Funciona bien en un portátil Intel de 5 años con 8 GB de RAM y gráficos integrados — sin GPU necesaria.',
-          '**Claridad de la interfaz:** Una ventana. A la izquierda están los chats y en el centro la conversación; el primer chat no requiere ajustes.',
-          '**Si algo falla:** las causas habituales son la falta de memoria o un archivo de modelo dañado. Prueba un modelo más pequeño o descárgalo de nuevo.',
-          '**Telemetría:** Desactivada por defecto. Puedes optar por compartir el uso anónimo durante la instalación, pero el valor predeterminado es no.',
-          '**Licencia:** MIT — completamente de código abierto. El código fuente está en GitHub para quien quiera auditarlo.',
-          '**Modelo inicial recomendado:** Llama 3.2 3B Instruct (Q4_0). Aproximadamente 2 GB en disco, 4–6 GB de RAM en ejecución, cómodamente rápido en gráficos integrados.',
-        ],
-        callouts: [
-          { type: 'warning', text: 'Sin actualizaciones desde el 27 de mayo de 2025 (último commit del repositorio; la versión más reciente, v3.10.0, salió el 25 de febrero de 2025). Es posible que GPT4All ya no tenga mantenimiento: comprueba que sigue funcionando en tu equipo antes de depender de ella.' },
-          {
-            type: 'tip',
-            text: 'Considérala si quieres la instalación más corta y aceptas que quizá ya no tenga mantenimiento. Si dudas, instala Jan.',
-          },
-        ],
-        image: '/images/local-ai-app-non-technical-users-which-app-hero-es.webp',
-        imageCaption: 'GPT4All en 4 pasos: descarga el instalador de gpt4all.io, ejecútalo, elige Llama 3.2 3B (unos 2 GB) y chatea sin conexión en un portátil de 8 GB.',
-      },
       jan: {
         id: 'jan',
-        title: '#2 Jan — El mejor punto de partida',
+        title: '#1 Jan — El mejor punto de partida',
         content: '**Jan es la opción por defecto en esta guía: código abierto Apache 2.0 y analítica de producto solo si la aceptas.** Se ve como un chat limpio al estilo de ChatGPT con una biblioteca de modelos integrada.',
         items: [
           '**Proceso de instalación:** Descarga el instalador firmado desde jan.ai → instala → elige un modelo de la biblioteca dentro de la app (sin cuenta de Hugging Face, sin inicios de sesión) → empieza a chatear. Aproximadamente 5 clics en total.',
@@ -2335,6 +2296,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/local-ai-app-non-technical-users-privacy-comparison-hero-es.webp',
         imageCaption: 'Comparación de privacidad: la IA en la nube envía tus consultas a servidores remotos; Jan ejecuta el modelo en tu equipo y recopila analítica solo si la aceptas.',
+      },
+      gpt4all: {
+        id: 'gpt4all',
+        title: '#2 GPT4All — Instalación corta, revisa su mantenimiento',
+        content: '**GPT4All es una app de IA local con poca fricción: se instala, se elige un modelo y se chatea, normalmente en menos de 10 minutos.** El instalador ocupa unos 320 MB en macOS y unos 750 MB en Windows x64. Es de código abierto (licencia MIT), la publica Nomic AI y su interfaz es mínima.',
+        items: [
+          '**Proceso de instalación:** Descarga desde gpt4all.io → ejecuta el instalador → haz clic en "Llama 3.2 3B Instruct" en la pantalla de modelos sugeridos → espera la descarga de 2 GB → empieza a chatear. Total: 4 clics más una descarga de modelo.',
+          '**Requisito mínimo de hardware:** Funciona bien en un portátil Intel de 5 años con 8 GB de RAM y gráficos integrados — sin GPU necesaria.',
+          '**Claridad de la interfaz:** Una ventana. A la izquierda están los chats y en el centro la conversación; el primer chat no requiere ajustes.',
+          '**Si algo falla:** las causas habituales son la falta de memoria o un archivo de modelo dañado. Prueba un modelo más pequeño o descárgalo de nuevo.',
+          '**Telemetría:** Desactivada por defecto. Puedes optar por compartir el uso anónimo durante la instalación, pero el valor predeterminado es no.',
+          '**Licencia:** MIT — completamente de código abierto. El código fuente está en GitHub para quien quiera auditarlo.',
+          '**Modelo inicial recomendado:** Llama 3.2 3B Instruct (Q4_0). Aproximadamente 2 GB en disco, 4–6 GB de RAM en ejecución, cómodamente rápido en gráficos integrados.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'Sin actualizaciones desde el 27 de mayo de 2025 (último commit del repositorio; la versión más reciente, v3.10.0, salió el 25 de febrero de 2025). Es posible que GPT4All ya no tenga mantenimiento: comprueba que sigue funcionando en tu equipo antes de depender de ella.' },
+          {
+            type: 'tip',
+            text: 'Considérala si quieres la instalación más corta y aceptas que quizá ya no tenga mantenimiento. Si dudas, instala Jan.',
+          },
+        ],
       },
       atomicChat: {
         id: 'atomic-chat',
@@ -2481,7 +2463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Necesito saber programación para usar IA local?',
-            a: 'No. Ninguna de las seis apps de esta lista — GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — requiere programación, scripts ni terminal. Si puedes instalar una app de escritorio normal y seguir un asistente de configuración, tienes todas las habilidades necesarias.',
+            a: 'No. Ninguna de las seis apps de esta lista — Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — requiere programación, scripts ni terminal. Si puedes instalar una app de escritorio normal y seguir un asistente de configuración, tienes todas las habilidades necesarias.',
           },
           {
             q: '¿Puedo instalar IA local sin permisos de administrador en un portátil de trabajo?',
@@ -2561,18 +2543,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'GPT4All',
-          description:
-            'Instalación corta en 4 clics. Funciona en un portátil de 5 años con 8 GB de RAM sin GPU. Código abierto (MIT). Telemetría desactivada por defecto. Salvedad: sin actualizaciones desde el 27 de mayo de 2025.',
-          url: 'https://gpt4all.io',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
           name: 'Jan',
           description:
             'Para principiantes que cuidan la privacidad. Código abierto Apache 2.0. Analítica de producto solo si la aceptas.',
           url: 'https://jan.ai',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'GPT4All',
+          description:
+            'Instalación corta en 4 clics. Funciona en un portátil de 5 años con 8 GB de RAM sin GPU. Código abierto (MIT). Telemetría desactivada por defecto. Salvedad: sin actualizaciones desde el 27 de mayo de 2025.',
+          url: 'https://gpt4all.io',
         },
         {
           '@type': 'ListItem',
@@ -2609,7 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
     },
     gammaEmbedUrl: '/presentations/local-ai-app-non-technical-users-static.html',
-    gammaDescription: 'La presentación a continuación cubre: una comparativa por perfil de GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop y LM Studio para usuarios sin conocimientos técnicos; una tabla de selección rápida (desde cero experiencia con terminal hasta usuario de Mac); puntos clave por app (política de telemetría, modelos recomendados, estilo de interfaz); 5 obstáculos frecuentes con soluciones de una línea; y una guía de 6 pasos para los primeros 10 minutos. Descarga el PDF como tarjeta de referencia para principiantes en IA local.',
+    gammaDescription: 'La presentación a continuación cubre: una comparativa por perfil de Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop y LM Studio para usuarios sin conocimientos técnicos; una tabla de selección rápida (desde cero experiencia con terminal hasta usuario de Mac); puntos clave por app (política de telemetría, modelos recomendados, estilo de interfaz); 5 obstáculos frecuentes con soluciones de una línea; y una guía de 6 pasos para los primeros 10 minutos. Descarga el PDF como tarjeta de referencia para principiantes en IA local.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
@@ -2634,9 +2616,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'IA local para usuários não técnicos: 6 apps que simplesmente funcionam (sem terminal)',
     seoTitle: '6 apps de IA local que funcionam sem terminal (2026)',
-    intro: 'GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop e LM Studio são seis apps de IA local que uma pessoa sem conhecimento técnico instala e usa em menos de 10 minutos, sem terminal, sem Python e sem Docker. Cada um combina com um perfil. O GPT4All chega ao primeiro chat em 4 cliques; o Jan pergunta antes de coletar análises; o Atomic Chat tem apps nativos para iPhone e Android que rodam o modelo no celular; o Msty traz interface em painéis; o AnythingLLM Desktop, chat com documentos; o LM Studio roda modelos MLX em Macs com Apple Silicon.',
+    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop e LM Studio são seis apps de IA local que uma pessoa sem conhecimento técnico instala e usa em menos de 10 minutos, sem terminal, sem Python e sem Docker. Cada um combina com um perfil. O GPT4All chega ao primeiro chat em 4 cliques; o Jan pergunta antes de coletar análises; o Atomic Chat tem apps nativos para iPhone e Android que rodam o modelo no celular; o Msty traz interface em painéis; o AnythingLLM Desktop, chat com documentos; o LM Studio roda modelos MLX em Macs com Apple Silicon.',
     metaDescription: 'Zero comandos de terminal. Sem Python. Sem Docker. 6 apps de IA local que um usuário não técnico instala em 10 minutos. Testados com iniciantes reais em 2026.',
-    heroImage: '/images/local-ai-app-non-technical-users-which-app-hero-pt.webp',
     twitterDescription: 'Seis apps de IA local que funcionam sem nunca abrir um terminal — classificados por perfil de iniciante. Testados em maio de 2026.',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
     current_hardware_mentioned: ['Apple M5 MacBook Pro', 'Intel Core i5 laptop (8 GB RAM)', 'NVIDIA RTX 3060'],
@@ -2672,8 +2653,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Principais conclusões', anchor: '#key-takeaways' },
       { label: 'Para quem é este guia?', anchor: '#who-should-use' },
-      { label: '#1 GPT4All — Instalação curta, verifique a manutenção', anchor: '#gpt4all' },
-      { label: '#2 Jan — O melhor ponto de partida', anchor: '#jan' },
+      { label: '#1 Jan — O melhor ponto de partida', anchor: '#jan' },
+      { label: '#2 GPT4All — Instalação curta, verifique a manutenção', anchor: '#gpt4all' },
       { label: '#3 Atomic Chat — Melhor para "também quero no meu celular"', anchor: '#atomic-chat' },
       { label: '#4 Msty — Melhor para "quero que seja bonito"', anchor: '#msty' },
       { label: '#5 AnythingLLM Desktop — Melhor para interface familiar', anchor: '#anythingllm' },
@@ -2725,32 +2706,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      gpt4all: {
-        id: 'gpt4all',
-        title: '#1 GPT4All — Instalação curta, verifique a manutenção',
-        content: '**O GPT4All é um app de IA local com pouco atrito: instala, escolhe um modelo e conversa, em geral em menos de 10 minutos.** O instalador tem cerca de 320 MB no macOS e cerca de 750 MB no Windows x64. É de código aberto (licença MIT), publicado pela Nomic AI, com interface enxuta.',
-        items: [
-          '**Caminho de instalação:** Baixe em gpt4all.io → execute o instalador → clique em "Llama 3.2 3B Instruct" na tela de modelos sugeridos → aguarde o download de 2 GB → comece a conversar. Total: 4 cliques mais um download de modelo.',
-          '**Piso de hardware:** Roda de forma utilizável em um notebook Intel de 5 anos com 8 GB de RAM e gráficos integrados — sem GPU necessária.',
-          '**Clareza da interface:** Uma janela. Os chats ficam à esquerda e a conversa no centro; o primeiro chat não exige ajustes.',
-          '**Se algo falhar:** as causas comuns são falta de memória ou arquivo de modelo danificado. Tente um modelo menor ou baixe o arquivo novamente.',
-          '**Telemetria:** Desativada por padrão. Você pode optar por compartilhar uso anônimo durante a instalação, mas o padrão é não.',
-          '**Licença:** MIT — totalmente open source. O código-fonte está no GitHub para qualquer pessoa que queira auditá-lo.',
-          '**Modelo inicial recomendado:** Llama 3.2 3B Instruct (Q4_0). Cerca de 2 GB em disco, 4–6 GB de RAM em execução, confortavelmente rápido em gráficos integrados.',
-        ],
-        callouts: [
-          { type: 'warning', text: 'Sem atualizações desde 27 de maio de 2025 (último commit do repositório; a versão mais recente, v3.10.0, saiu em 25 de fevereiro de 2025). O GPT4All pode estar sem manutenção: confirme que ele ainda funciona no seu computador antes de depender dele.' },
-          {
-            type: 'tip',
-            text: 'Considere este app se quiser o caminho de instalação mais curto e aceitar que ele pode estar sem manutenção. Na dúvida, instale o Jan.',
-          },
-        ],
-        image: '/images/local-ai-app-non-technical-users-which-app-hero-pt.webp',
-        imageCaption: 'GPT4All em 4 passos: baixe o instalador em gpt4all.io, execute, escolha o Llama 3.2 3B (cerca de 2 GB) e converse offline em um notebook de 8 GB.',
-      },
       jan: {
         id: 'jan',
-        title: '#2 Jan — O melhor ponto de partida',
+        title: '#1 Jan — O melhor ponto de partida',
         content: '**O Jan é a escolha padrão deste guia: código aberto Apache 2.0 e análise de produto só se você aceitar.** Parece um chat limpo no estilo ChatGPT com biblioteca de modelos integrada.',
         items: [
           '**Caminho de instalação:** Baixe o instalador assinado em jan.ai → instale → escolha um modelo na biblioteca dentro do app (sem conta do Hugging Face, sem logins) → comece a conversar. Cerca de 5 cliques no total.',
@@ -2770,6 +2728,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/local-ai-app-non-technical-users-privacy-comparison-hero-pt.webp',
         imageCaption: 'Comparação de privacidade: a IA em nuvem envia seus prompts a servidores remotos; o Jan roda o modelo no seu computador e coleta análise só se você aceitar.',
+      },
+      gpt4all: {
+        id: 'gpt4all',
+        title: '#2 GPT4All — Instalação curta, verifique a manutenção',
+        content: '**O GPT4All é um app de IA local com pouco atrito: instala, escolhe um modelo e conversa, em geral em menos de 10 minutos.** O instalador tem cerca de 320 MB no macOS e cerca de 750 MB no Windows x64. É de código aberto (licença MIT), publicado pela Nomic AI, com interface enxuta.',
+        items: [
+          '**Caminho de instalação:** Baixe em gpt4all.io → execute o instalador → clique em "Llama 3.2 3B Instruct" na tela de modelos sugeridos → aguarde o download de 2 GB → comece a conversar. Total: 4 cliques mais um download de modelo.',
+          '**Piso de hardware:** Roda de forma utilizável em um notebook Intel de 5 anos com 8 GB de RAM e gráficos integrados — sem GPU necessária.',
+          '**Clareza da interface:** Uma janela. Os chats ficam à esquerda e a conversa no centro; o primeiro chat não exige ajustes.',
+          '**Se algo falhar:** as causas comuns são falta de memória ou arquivo de modelo danificado. Tente um modelo menor ou baixe o arquivo novamente.',
+          '**Telemetria:** Desativada por padrão. Você pode optar por compartilhar uso anônimo durante a instalação, mas o padrão é não.',
+          '**Licença:** MIT — totalmente open source. O código-fonte está no GitHub para qualquer pessoa que queira auditá-lo.',
+          '**Modelo inicial recomendado:** Llama 3.2 3B Instruct (Q4_0). Cerca de 2 GB em disco, 4–6 GB de RAM em execução, confortavelmente rápido em gráficos integrados.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'Sem atualizações desde 27 de maio de 2025 (último commit do repositório; a versão mais recente, v3.10.0, saiu em 25 de fevereiro de 2025). O GPT4All pode estar sem manutenção: confirme que ele ainda funciona no seu computador antes de depender dele.' },
+          {
+            type: 'tip',
+            text: 'Considere este app se quiser o caminho de instalação mais curto e aceitar que ele pode estar sem manutenção. Na dúvida, instale o Jan.',
+          },
+        ],
       },
       atomicChat: {
         id: 'atomic-chat',
@@ -2916,7 +2895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Preciso saber programar para usar IA local?',
-            a: 'Não. Nenhum dos seis apps desta lista — GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — exige programação, scripts ou terminal. Se você consegue instalar um app de desktop normal e seguir um assistente de configuração, tem todas as habilidades necessárias.',
+            a: 'Não. Nenhum dos seis apps desta lista — Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — exige programação, scripts ou terminal. Se você consegue instalar um app de desktop normal e seguir um assistente de configuração, tem todas as habilidades necessárias.',
           },
           {
             q: 'Posso instalar IA local sem permissões de administrador em um notebook de trabalho?',
@@ -2996,18 +2975,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'GPT4All',
-          description:
-            'Configuração curta em 4 cliques. Roda em um notebook de 5 anos com 8 GB de RAM sem GPU. Código aberto (MIT). Telemetria desativada por padrão. Ressalva: sem atualizações desde 27 de maio de 2025.',
-          url: 'https://gpt4all.io',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
           name: 'Jan',
           description:
             'Para iniciantes preocupados com privacidade. Código aberto Apache 2.0. Análise de produto só com aceite.',
           url: 'https://jan.ai',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'GPT4All',
+          description:
+            'Configuração curta em 4 cliques. Roda em um notebook de 5 anos com 8 GB de RAM sem GPU. Código aberto (MIT). Telemetria desativada por padrão. Ressalva: sem atualizações desde 27 de maio de 2025.',
+          url: 'https://gpt4all.io',
         },
         {
           '@type': 'ListItem',
@@ -3044,7 +3023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
     },
     gammaEmbedUrl: '/presentations/local-ai-app-non-technical-users-static.html',
-    gammaDescription: 'A apresentação a seguir cobre: uma comparação por perfil de GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop e LM Studio para usuários não técnicos; uma tabela de seleção rápida (de zero experiência com terminal a usuário de Mac); destaques por app (política de telemetria, modelos recomendados, estilo de interface); 5 obstáculos frequentes com correções de uma linha; e um guia de 6 passos para os primeiros 10 minutos. Baixe o PDF como cartão de referência para iniciantes em IA local.',
+    gammaDescription: 'A apresentação a seguir cobre: uma comparação por perfil de Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop e LM Studio para usuários não técnicos; uma tabela de seleção rápida (de zero experiência com terminal a usuário de Mac); destaques por app (política de telemetria, modelos recomendados, estilo de interface); 5 obstáculos frequentes com correções de uma linha; e um guia de 6 passos para os primeiros 10 minutos. Baixe o PDF como cartão de referência para iniciantes em IA local.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
@@ -3070,10 +3049,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'الذكاء الاصطناعي المحلي للمستخدمين غير التقنيين: ⁨6⁩ تطبيقات تعمل ببساطة (بدون سطر أوامر)',
     seoTitle: '⁨GPT4All⁩ و⁨Jan⁩ و⁨Msty⁩: ⁨6⁩ تطبيقات ذكاء اصطناعي للمبتدئين',
     intro:
-      'GPT4All وJan وAtomic Chat وMsty وAnythingLLM Desktop وLM Studio ستة تطبيقات ذكاء اصطناعي محلي يستطيع غير المتخصص تثبيتها والدردشة بها في أقل من 10 دقائق، دون طرفية أو Python أو Docker. يناسب كل منها فئة مختلفة: يصل GPT4All إلى أول دردشة بأربع نقرات، ويستأذنك Jan قبل جمع بيانات التحليل، ويوفر Atomic Chat تطبيقين لـ iPhone وAndroid يشغّلان النموذج على الهاتف نفسه، وMsty واجهة مقسّمة، وAnythingLLM Desktop دردشة مع المستندات، ويشغّل LM Studio نماذج MLX على أجهزة Apple Silicon.',
+      'Jan وGPT4All وAtomic Chat وMsty وAnythingLLM Desktop وLM Studio ستة تطبيقات ذكاء اصطناعي محلي يستطيع غير المتخصص تثبيتها والدردشة بها في أقل من 10 دقائق، دون طرفية أو Python أو Docker. يناسب كل منها فئة مختلفة: يصل GPT4All إلى أول دردشة بأربع نقرات، ويستأذنك Jan قبل جمع بيانات التحليل، ويوفر Atomic Chat تطبيقين لـ iPhone وAndroid يشغّلان النموذج على الهاتف نفسه، وMsty واجهة مقسّمة، وAnythingLLM Desktop دردشة مع المستندات، ويشغّل LM Studio نماذج MLX على أجهزة Apple Silicon.',
     metaDescription:
-      '10 دقائق كافية لتثبيت أي من هذه التطبيقات الستة بدون Python أو Docker. GPT4All وJan وAtomic Chat وMsty وAnythingLLM وLM Studio — مُختبَرة في 2026.',
-    heroImage: '/images/local-ai-app-non-technical-users-which-app-hero-ar.webp',
+      '10 دقائق كافية لتثبيت أي من هذه التطبيقات الستة بدون Python أو Docker. Jan وGPT4All وAtomic Chat وMsty وAnythingLLM وLM Studio — مُختبَرة في 2026.',
     twitterDescription:
       'ستة تطبيقات ذكاء اصطناعي محلي تعمل دون فتح سطر أوامر قط — مُرتَّبة حسب ملف المبتدئ. مُختبَرة في مايو 2026.',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
@@ -3111,8 +3089,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
       { label: 'لمن هذا الدليل؟', anchor: '#who-should-use' },
-      { label: '#1 GPT4All — إعداد قصير، تحقّق من الصيانة', anchor: '#gpt4all' },
-      { label: '#2 Jan — أفضل نقطة بداية', anchor: '#jan' },
+      { label: '#1 Jan — أفضل نقطة بداية', anchor: '#jan' },
+      { label: '#2 GPT4All — إعداد قصير، تحقّق من الصيانة', anchor: '#gpt4all' },
       { label: '#3 Atomic Chat — الأفضل لـ"أريده على هاتفي أيضاً"', anchor: '#atomic-chat' },
       { label: '#4 Msty — الأفضل لمن يريد واجهة جميلة', anchor: '#msty' },
       { label: '#5 AnythingLLM Desktop — الأفضل للواجهة المألوفة', anchor: '#anythingllm' },
@@ -3125,7 +3103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     gammaEmbedUrl: '/presentations/local-ai-app-non-technical-users-static.html',
     gammaDescription:
-      'العرض التقديمي يشمل: مقارنة حسب الملف لـGPT4All وJan وAtomic Chat وMsty وAnythingLLM Desktop وLM Studio للمستخدمين غير التقنيين؛ جدول اختيار سريع (من صفر خبرة بسطر الأوامر إلى مستخدم Mac)؛ أبرز ميزات كل تطبيق (سياسة البيانات المُرسَلة والنماذج المُوصى بها وأسلوب الواجهة)؛ 5 عقبات شائعة مع حلول من سطر واحد؛ ودليل 6 خطوات للدقائق العشر الأولى. نزّل الـPDF بطاقة مرجعية للمبتدئين في الذكاء الاصطناعي المحلي.',
+      'العرض التقديمي يشمل: مقارنة حسب الملف لـJan وGPT4All وAtomic Chat وMsty وAnythingLLM Desktop وLM Studio للمستخدمين غير التقنيين؛ جدول اختيار سريع (من صفر خبرة بسطر الأوامر إلى مستخدم Mac)؛ أبرز ميزات كل تطبيق (سياسة البيانات المُرسَلة والنماذج المُوصى بها وأسلوب الواجهة)؛ 5 عقبات شائعة مع حلول من سطر واحد؛ ودليل 6 خطوات للدقائق العشر الأولى. نزّل الـPDF بطاقة مرجعية للمبتدئين في الذكاء الاصطناعي المحلي.',
     snippetBlocks: [
       { type: 'one-sentence', text: 'Jan من أسهل تطبيقات الذكاء الاصطناعي المحلي لغير المتخصصين: مثبّت واحد دون طرفية ومكتبة نماذج داخل التطبيق.' },
       { type: 'plain-terms', text: 'Jan ([jan.ai](https://jan.ai)) نقطة بداية جيدة: ثبّته كأي تطبيق واختر نموذجًا وابدأ الدردشة، دون سطر أوامر أو Python أو إعدادات.' },
@@ -3168,33 +3146,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      gpt4all: {
-        id: 'gpt4all',
-        title: '#1 GPT4All — إعداد قصير، تحقّق من الصيانة',
-        content:
-          '**GPT4All تطبيق ذكاء اصطناعي محلي سهل البدء: تثبّته وتختار نموذجًا ثم تدردش، غالبًا في أقل من 10 دقائق.** حجم المثبّت نحو 320 MB على macOS ونحو 750 MB على Windows x64. وهو مفتوح المصدر (رخصة MIT) من Nomic AI بواجهة بسيطة.',
-        items: [
-          '**خطوات التثبيت:** نزّل من gpt4all.io ← شغّل المثبّت ← انقر "Llama 3.2 3B Instruct" في شاشة النماذج المقترحة ← انتظر تنزيل 2 جيجابايت ← ابدأ المحادثة. المجموع: 4 نقرات وتنزيل نموذج.',
-          '**الحد الأدنى للأجهزة:** يعمل بشكل جيد على حاسوب محمول Intel عمره 5 سنوات بـ8 جيجابايت RAM وبطاقة رسومات مدمجة — بدون GPU مخصصة.',
-          '**وضوح الواجهة:** نافذة واحدة. قائمة المحادثات على الجانب والمحادثة في الوسط، ولا تحتاج المحادثة الأولى إلى أي إعدادات.',
-          '**إذا حدث خطأ:** السبب المعتاد هو نقص الذاكرة أو تلف ملف النموذج. جرّب نموذجًا أصغر أو نزّل الملف من جديد.',
-          '**البيانات المُرسَلة:** معطّلة افتراضياً. يمكنك اختيار مشاركة الاستخدام المجهول أثناء التثبيت، لكن الافتراضي هو لا.',
-          '**الرخصة:** MIT — مفتوح المصدر بالكامل. الكود المصدري على GitHub لكل من يريد مراجعته.',
-          '**النموذج الأولي المُوصى به:** Llama 3.2 3B Instruct (Q4_0). حوالي 2 جيجابايت على القرص، 4–6 جيجابايت RAM أثناء التشغيل، سريع بشكل مريح على بطاقة رسومات مدمجة.',
-        ],
-        callouts: [
-          { type: 'warning', text: 'لا تحديثات منذ 27 مايو 2025 (آخر commit في المستودع؛ وأحدث إصدار v3.10.0 صدر في 25 فبراير 2025). قد لا يكون GPT4All قيد الصيانة: تأكد من أنه ما زال يعمل على جهازك قبل الاعتماد عليه.' },
-          {
-            type: 'tip',
-            text: 'فكّر فيه إن أردت أقصر مسار للإعداد وقبلت أنه قد لا يكون قيد الصيانة. وإن ترددت فثبّت Jan.',
-          },
-        ],
-        image: '/images/local-ai-app-non-technical-users-which-app-hero-ar.webp',
-        imageCaption: 'GPT4All في أربع خطوات: نزّل المثبّت من gpt4all.io وشغّله واختر Llama 3.2 3B (نحو 2 GB) ثم دردش دون اتصال على حاسوب بذاكرة 8 GB.',
-      },
       jan: {
         id: 'jan',
-        title: '#2 Jan — أفضل نقطة بداية',
+        title: '#1 Jan — أفضل نقطة بداية',
         content:
           '**Jan هو الخيار الافتراضي في هذا الدليل: مفتوح المصدر برخصة Apache 2.0 ولا يجري تحليل المنتج إلا بموافقتك.** واجهته دردشة مرتبة تشبه ChatGPT مع مكتبة نماذج داخل التطبيق.',
         items: [
@@ -3215,6 +3169,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/local-ai-app-non-technical-users-privacy-comparison-hero-ar.webp',
         imageCaption: 'مقارنة الخصوصية: يرسل الذكاء الاصطناعي السحابي طلباتك إلى خوادم بعيدة؛ أما Jan فيشغّل النموذج على حاسوبك ولا يجمع التحليل إلا بموافقتك.',
+      },
+      gpt4all: {
+        id: 'gpt4all',
+        title: '#2 GPT4All — إعداد قصير، تحقّق من الصيانة',
+        content:
+          '**GPT4All تطبيق ذكاء اصطناعي محلي سهل البدء: تثبّته وتختار نموذجًا ثم تدردش، غالبًا في أقل من 10 دقائق.** حجم المثبّت نحو 320 MB على macOS ونحو 750 MB على Windows x64. وهو مفتوح المصدر (رخصة MIT) من Nomic AI بواجهة بسيطة.',
+        items: [
+          '**خطوات التثبيت:** نزّل من gpt4all.io ← شغّل المثبّت ← انقر "Llama 3.2 3B Instruct" في شاشة النماذج المقترحة ← انتظر تنزيل 2 جيجابايت ← ابدأ المحادثة. المجموع: 4 نقرات وتنزيل نموذج.',
+          '**الحد الأدنى للأجهزة:** يعمل بشكل جيد على حاسوب محمول Intel عمره 5 سنوات بـ8 جيجابايت RAM وبطاقة رسومات مدمجة — بدون GPU مخصصة.',
+          '**وضوح الواجهة:** نافذة واحدة. قائمة المحادثات على الجانب والمحادثة في الوسط، ولا تحتاج المحادثة الأولى إلى أي إعدادات.',
+          '**إذا حدث خطأ:** السبب المعتاد هو نقص الذاكرة أو تلف ملف النموذج. جرّب نموذجًا أصغر أو نزّل الملف من جديد.',
+          '**البيانات المُرسَلة:** معطّلة افتراضياً. يمكنك اختيار مشاركة الاستخدام المجهول أثناء التثبيت، لكن الافتراضي هو لا.',
+          '**الرخصة:** MIT — مفتوح المصدر بالكامل. الكود المصدري على GitHub لكل من يريد مراجعته.',
+          '**النموذج الأولي المُوصى به:** Llama 3.2 3B Instruct (Q4_0). حوالي 2 جيجابايت على القرص، 4–6 جيجابايت RAM أثناء التشغيل، سريع بشكل مريح على بطاقة رسومات مدمجة.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'لا تحديثات منذ 27 مايو 2025 (آخر commit في المستودع؛ وأحدث إصدار v3.10.0 صدر في 25 فبراير 2025). قد لا يكون GPT4All قيد الصيانة: تأكد من أنه ما زال يعمل على جهازك قبل الاعتماد عليه.' },
+          {
+            type: 'tip',
+            text: 'فكّر فيه إن أردت أقصر مسار للإعداد وقبلت أنه قد لا يكون قيد الصيانة. وإن ترددت فثبّت Jan.',
+          },
+        ],
       },
       atomicChat: {
         id: 'atomic-chat',
@@ -3367,7 +3343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل أحتاج إلى معرفة البرمجة لاستخدام الذكاء الاصطناعي المحلي؟',
-            a: 'لا. لا يتطلب أيٌّ من التطبيقات الستة في هذه القائمة — GPT4All وJan وAtomic Chat وMsty وAnythingLLM Desktop وLM Studio — برمجة أو نصوص برمجية أو سطر أوامر. إن كنت تستطيع تثبيت تطبيق سطح مكتب عادي واتباع معالج إعداد، فلديك كل المهارات اللازمة.',
+            a: 'لا. لا يتطلب أيٌّ من التطبيقات الستة في هذه القائمة — Jan وGPT4All وAtomic Chat وMsty وAnythingLLM Desktop وLM Studio — برمجة أو نصوص برمجية أو سطر أوامر. إن كنت تستطيع تثبيت تطبيق سطح مكتب عادي واتباع معالج إعداد، فلديك كل المهارات اللازمة.',
           },
           {
             q: 'هل يمكنني تثبيت الذكاء الاصطناعي المحلي بدون صلاحيات مسؤول على حاسوب العمل؟',
@@ -3447,18 +3423,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'GPT4All',
-          description:
-            'إعداد قصير بأربع نقرات. يعمل على حاسوب عمره خمس سنوات بذاكرة 8 GB دون GPU. مفتوح المصدر (MIT). القياس عن بُعد معطّل افتراضيًا. تنبيه: لا تحديث منذ 27 مايو 2025.',
-          url: 'https://gpt4all.io',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
           name: 'Jan',
           description:
             'للمبتدئين المهتمين بالخصوصية. مفتوح المصدر Apache 2.0. تحليل المنتج بموافقتك فقط.',
           url: 'https://jan.ai',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'GPT4All',
+          description:
+            'إعداد قصير بأربع نقرات. يعمل على حاسوب عمره خمس سنوات بذاكرة 8 GB دون GPU. مفتوح المصدر (MIT). القياس عن بُعد معطّل افتراضيًا. تنبيه: لا تحديث منذ 27 مايو 2025.',
+          url: 'https://gpt4all.io',
         },
         {
           '@type': 'ListItem',
@@ -3518,9 +3494,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     slug: 'local-ai-app-non-technical-users',
     title: '비전문가를 위한 로컬 AI: 터미널 없이 바로 작동하는 앱 6가지',
     seoTitle: '터미널 없이 작동하는 로컬 AI 앱 6가지 (2026)',
-    intro: 'GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio는 비전문가도 10분 안에 설치해 대화할 수 있는 로컬 AI 앱 여섯 가지입니다. 터미널, Python, Docker가 필요 없습니다. GPT4All은 4번 클릭으로 대화를 시작하고, Jan은 분석 데이터를 수집하기 전에 동의를 구하며, Atomic Chat은 휴대폰에서 직접 모델을 실행하는 iPhone·Android 앱을 제공합니다. Msty는 분할 화면, AnythingLLM Desktop은 문서 채팅, LM Studio는 Apple Silicon Mac의 MLX 모델을 지원합니다.',
+    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio는 비전문가도 10분 안에 설치해 대화할 수 있는 로컬 AI 앱 여섯 가지입니다. 터미널, Python, Docker가 필요 없습니다. GPT4All은 4번 클릭으로 대화를 시작하고, Jan은 분석 데이터를 수집하기 전에 동의를 구하며, Atomic Chat은 휴대폰에서 직접 모델을 실행하는 iPhone·Android 앱을 제공합니다. Msty는 분할 화면, AnythingLLM Desktop은 문서 채팅, LM Studio는 Apple Silicon Mac의 MLX 모델을 지원합니다.',
     metaDescription: '터미널 없음, Python 없음, Docker 없음: 비전문가도 10분 안에 설치할 수 있는 로컬 AI 앱 6가지. 2026년 실제 초보자와 함께 테스트 완료.',
-    heroImage: '/images/local-ai-app-non-technical-users-which-app-hero-ko.webp',
     twitterDescription: '터미널을 한 번도 열지 않고 작동하는 로컬 AI 앱 6가지 — 초보자 프로필별 순위. 2026년 5월 테스트 완료.',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
     current_hardware_mentioned: ['Apple M5 MacBook Pro', 'Intel Core i5 laptop (8 GB RAM)', 'NVIDIA RTX 3060'],
@@ -3556,8 +3531,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: '핵심 요점', anchor: '#key-takeaways' },
       { label: '이 가이드는 누구를 위한 것입니까?', anchor: '#who-should-use' },
-      { label: '#1 GPT4All — 설치는 간단, 유지보수 상태 확인 필요', anchor: '#gpt4all' },
-      { label: '#2 Jan — 가장 좋은 출발점', anchor: '#jan' },
+      { label: '#1 Jan — 가장 좋은 출발점', anchor: '#jan' },
+      { label: '#2 GPT4All — 설치는 간단, 유지보수 상태 확인 필요', anchor: '#gpt4all' },
       { label: '#3 Atomic Chat — "휴대폰에서도 사용하고 싶다"에 최적', anchor: '#atomic-chat' },
       { label: '#4 Msty — "예쁜 인터페이스"를 원하는 분에게 최적', anchor: '#msty' },
       { label: '#5 AnythingLLM Desktop — 친숙한 인터페이스를 원하는 분에게 최적', anchor: '#anythingllm' },
@@ -3615,32 +3590,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      gpt4all: {
-        id: 'gpt4all',
-        title: '#1 GPT4All — 설치는 간단, 유지보수 상태 확인 필요',
-        content: '**GPT4All은 진입 장벽이 낮은 로컬 AI 앱입니다. 설치하고 모델을 고르면 보통 10분 안에 대화할 수 있습니다.** 설치 파일은 macOS에서 약 320 MB, Windows x64에서 약 750 MB입니다. MIT 라이선스 오픈 소스이며 Nomic AI가 배포하고 화면 구성이 단순합니다.',
-        items: [
-          '**설치 과정:** gpt4all.io에서 다운로드 → 설치 프로그램 실행 → 권장 모델 화면에서 "Llama 3.2 3B Instruct" 클릭 → 2 GB 다운로드 대기 → 채팅 시작. 총 4번의 클릭과 모델 다운로드.',
-          '**최소 하드웨어:** 5년 된 Intel 노트북(8 GB RAM, 내장 그래픽)에서 원활하게 작동합니다 — GPU가 필요하지 않습니다.',
-          '**인터페이스 명확성:** 창 하나. 왼쪽에 채팅 목록, 가운데에 대화가 표시되며 첫 채팅에는 설정이 필요 없습니다.',
-          '**문제가 생기면:** 흔한 원인은 메모리 부족이나 손상된 모델 파일입니다. 더 작은 모델을 써 보거나 파일을 다시 내려받으십시오.',
-          '**텔레메트리:** 기본적으로 비활성화되어 있습니다. 설치 중 익명 사용 공유를 선택할 수 있지만 기본값은 거부입니다.',
-          '**라이선스:** MIT — 완전 오픈소스. 소스 코드는 누구나 감사할 수 있도록 GitHub에 공개되어 있습니다.',
-          '**추천 초기 모델:** Llama 3.2 3B Instruct (Q4_0). 디스크 약 2 GB, 실행 시 RAM 4–6 GB, 내장 그래픽에서도 쾌적하게 빠릅니다.',
-        ],
-        callouts: [
-          { type: 'warning', text: '2025년 5월 27일 이후 업데이트가 없습니다(저장소 마지막 커밋이며, 최신 릴리스 v3.10.0은 2025년 2월 25일에 나왔습니다). GPT4All은 더 이상 유지보수되지 않을 수 있습니다. 의존하기 전에 사용 중인 환경에서 여전히 작동하는지 확인하십시오.' },
-          {
-            type: 'tip',
-            text: '가장 짧은 설치 과정을 원하고 더 이상 유지보수되지 않을 수 있다는 점을 받아들일 수 있다면 고려하세요. 고민된다면 Jan을 설치하세요.',
-          },
-        ],
-        image: '/images/local-ai-app-non-technical-users-which-app-hero-ko.webp',
-        imageCaption: 'GPT4All 4단계: gpt4all.io에서 설치 파일을 받아 실행하고 Llama 3.2 3B(약 2GB)를 선택해 8GB 노트북에서 오프라인 대화.',
-      },
       jan: {
         id: 'jan',
-        title: '#2 Jan — 가장 좋은 출발점',
+        title: '#1 Jan — 가장 좋은 출발점',
         content: '**이 가이드의 기본 선택은 Jan입니다. Apache 2.0 오픈 소스이며 제품 분석은 동의할 때만 합니다.** ChatGPT 형식의 깔끔한 화면에 앱 내 모델 목록이 있습니다.',
         items: [
           '**설치 과정:** jan.ai에서 서명된 설치 프로그램 다운로드 → 설치 → 앱 내 라이브러리에서 모델 선택(Hugging Face 계정 불필요, 로그인 불필요) → 채팅 시작. 총 약 5번의 클릭.',
@@ -3660,6 +3612,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         image: '/images/local-ai-app-non-technical-users-privacy-comparison-hero-ko.webp',
         imageCaption: '개인정보 비교: 클라우드 AI는 입력을 원격 서버로 보냅니다. Jan은 컴퓨터에서 모델을 실행하며 분석은 동의할 때만 수집합니다.',
+      },
+      gpt4all: {
+        id: 'gpt4all',
+        title: '#2 GPT4All — 설치는 간단, 유지보수 상태 확인 필요',
+        content: '**GPT4All은 진입 장벽이 낮은 로컬 AI 앱입니다. 설치하고 모델을 고르면 보통 10분 안에 대화할 수 있습니다.** 설치 파일은 macOS에서 약 320 MB, Windows x64에서 약 750 MB입니다. MIT 라이선스 오픈 소스이며 Nomic AI가 배포하고 화면 구성이 단순합니다.',
+        items: [
+          '**설치 과정:** gpt4all.io에서 다운로드 → 설치 프로그램 실행 → 권장 모델 화면에서 "Llama 3.2 3B Instruct" 클릭 → 2 GB 다운로드 대기 → 채팅 시작. 총 4번의 클릭과 모델 다운로드.',
+          '**최소 하드웨어:** 5년 된 Intel 노트북(8 GB RAM, 내장 그래픽)에서 원활하게 작동합니다 — GPU가 필요하지 않습니다.',
+          '**인터페이스 명확성:** 창 하나. 왼쪽에 채팅 목록, 가운데에 대화가 표시되며 첫 채팅에는 설정이 필요 없습니다.',
+          '**문제가 생기면:** 흔한 원인은 메모리 부족이나 손상된 모델 파일입니다. 더 작은 모델을 써 보거나 파일을 다시 내려받으십시오.',
+          '**텔레메트리:** 기본적으로 비활성화되어 있습니다. 설치 중 익명 사용 공유를 선택할 수 있지만 기본값은 거부입니다.',
+          '**라이선스:** MIT — 완전 오픈소스. 소스 코드는 누구나 감사할 수 있도록 GitHub에 공개되어 있습니다.',
+          '**추천 초기 모델:** Llama 3.2 3B Instruct (Q4_0). 디스크 약 2 GB, 실행 시 RAM 4–6 GB, 내장 그래픽에서도 쾌적하게 빠릅니다.',
+        ],
+        callouts: [
+          { type: 'warning', text: '2025년 5월 27일 이후 업데이트가 없습니다(저장소 마지막 커밋이며, 최신 릴리스 v3.10.0은 2025년 2월 25일에 나왔습니다). GPT4All은 더 이상 유지보수되지 않을 수 있습니다. 의존하기 전에 사용 중인 환경에서 여전히 작동하는지 확인하십시오.' },
+          {
+            type: 'tip',
+            text: '가장 짧은 설치 과정을 원하고 더 이상 유지보수되지 않을 수 있다는 점을 받아들일 수 있다면 고려하세요. 고민된다면 Jan을 설치하세요.',
+          },
+        ],
       },
       atomicChat: {
         id: 'atomic-chat',
@@ -3806,7 +3779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '로컬 AI를 사용하려면 코딩을 알아야 합니까?',
-            a: '아닙니다. 이 목록의 여섯 가지 앱 — GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — 중 어떤 것도 코딩, 스크립트 또는 터미널이 필요하지 않습니다. 일반 데스크톱 앱을 설치하고 설정 마법사를 따를 수 있다면 필요한 모든 기술을 갖추고 있습니다.',
+            a: '아닙니다. 이 목록의 여섯 가지 앱 — Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio — 중 어떤 것도 코딩, 스크립트 또는 터미널이 필요하지 않습니다. 일반 데스크톱 앱을 설치하고 설정 마법사를 따를 수 있다면 필요한 모든 기술을 갖추고 있습니다.',
           },
           {
             q: '직장 노트북에서 관리자 권한 없이 로컬 AI를 설치할 수 있습니까?',
@@ -3886,18 +3859,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'GPT4All',
-          description:
-            '4번 클릭의 짧은 설치. GPU 없는 5년 된 8GB 노트북에서 실행. MIT 오픈 소스. 원격 측정 기본 꺼짐. 단, 2025년 5월 27일 이후 업데이트 없음.',
-          url: 'https://gpt4all.io',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
           name: 'Jan',
           description:
             '개인정보를 중시하는 초보자용. Apache 2.0 오픈 소스. 제품 분석은 동의할 때만.',
           url: 'https://jan.ai',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'GPT4All',
+          description:
+            '4번 클릭의 짧은 설치. GPU 없는 5년 된 8GB 노트북에서 실행. MIT 오픈 소스. 원격 측정 기본 꺼짐. 단, 2025년 5월 27일 이후 업데이트 없음.',
+          url: 'https://gpt4all.io',
         },
         {
           '@type': 'ListItem',
@@ -3934,7 +3907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
     },
     gammaEmbedUrl: '/presentations/local-ai-app-non-technical-users-static.html',
-    gammaDescription: '아래 프레젠테이션은 다음 내용을 다룹니다: 비전문가 사용자를 위한 GPT4All, Jan, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio의 프로필별 비교; 빠른 선택 표(터미널 경험 없는 사용자부터 Mac 사용자까지); 앱별 주요 사항(텔레메트리 정책, 추천 모델, 인터페이스 스타일); 5가지 자주 겪는 문제와 한 줄 해결책; 처음 10분을 위한 6단계 가이드. PDF를 로컬 AI 초보자 참조 카드로 다운로드하십시오.',
+    gammaDescription: '아래 프레젠테이션은 다음 내용을 다룹니다: 비전문가 사용자를 위한 Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio의 프로필별 비교; 빠른 선택 표(터미널 경험 없는 사용자부터 Mac 사용자까지); 앱별 주요 사항(텔레메트리 정책, 추천 모델, 인터페이스 스타일); 5가지 자주 겪는 문제와 한 줄 해결책; 처음 10분을 위한 6단계 가이드. PDF를 로컬 AI 초보자 참조 카드로 다운로드하십시오.',
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
