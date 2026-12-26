@@ -87,3 +87,42 @@ Pattern audit, not legal advice.
 - month drift, test:article-skin, protected pages (8 active, no unrecorded change), page-updater completion: pass.
 - check:page-updater also prints "INCOMPLETE" currency-localization lines for five of these files; packet 14 changed no price in them.
 - Held page /smart-home/best-local-security-cameras-2027 is not in the diff.
+
+---
+
+# Round 2 (final check): PASS
+
+Checked commit efd3275f9. No article file edited.
+
+## Open items from round 1
+
+| Item | Verdict |
+|---|---|
+| 1 Japan GPU page | CLOSED. Meta, lead, TLDR, tables, verdicts, matrix, quick answer and FAQ agree in all 9 languages. No August figure left. FAQ counts unchanged per language (6; FR 5, as before the packet), no answer overwritten |
+| 2 Matter clause in protocols FAQ | CLOSED (9 languages) |
+| 3 Korean particles after "5.6" | CLOSED |
+| 4 Laptop hero pictures | CLOSED (7 fields and files removed, no reference left; ja/ko kept) |
+
+## Prices against sources (read 26 December 2026)
+- gpuprix: RTX 3060 new ¥69,800; RTX 5060 Ti 16GB ¥124,980; RTX 4060 Ti 16GB ¥224,620; RX 7800 XT ¥225,191. Match.
+- Dospara used: RTX 3060 about ¥53,800-54,900; RTX 4060 Ti 16GB ¥114,900-126,900; RX 7800 XT ¥85,900-93,300. Match.
+- price-rank RTX 3090 lowest used ¥234,500; corespec-pc auctions 13-16 November ¥188,000-230,000. Match.
+- Exchange rates (open.er-api.com): EUR, USD and BRL conversions re-computed, correct within rounding.
+- Janpara: online shop suspended, unauthorised-access notices on the page. Match.
+- "Cheapest 16 GB found": also checked gpuprix RX 9060 XT 16GB (cheapest in stock ¥96,800), claim not contradicted.
+
+## Risk gate (risk-checker)
+
+best-gpu-local-llm-japan-price: **Risk gate: PASS** (score 9/10; CRITICAL 0, HIGH 0). All 9 language blocks read.
+Refresh integrity: removed lines are the replaced prices and the claims tied to them (justified as verified-wrong facts); copy overlap not checked.
+Not blocking (MEDIUM): "Tsukumo has the broadest stock" is unsourced (older text); "¥31/kWh" has no source link (older text).
+Changed passages of the other files (protocols FAQ, Korean particles, laptop hero removal): no new claim, PASS.
+Pattern audit, not legal advice.
+
+## Repo checks
+- esbuild parse of all 9 changed article files: clean. JSON files parse.
+- protected pages (8 active, no unrecorded change), month drift, test:article-skin: pass.
+- No held or control page in the net diff. No deleted picture referenced.
+
+## Note, not blocking
+The Japan page still shows dateModified 2026-11-30 although its prices are dated 26 December 2026 (status-p14 records this).
