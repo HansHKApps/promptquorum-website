@@ -13,9 +13,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       theme: 'Advanced Techniques',
       title: 'Private Local AI For Business: On-Premises Deployment Without Cloud',
       heroImage: '/images/private-local-ai-for-business-overview-hero-en.webp',
-      seoTitle: 'On-Prem AI for Business 2026: GDPR, HIPAA, GPU ~$205/mo',
+      seoTitle: 'On-Prem AI for Business 2026: GDPR, HIPAA, GPU ~$271/mo',
       intro: "Running local LLMs on-premises removes recurring cloud API fees and keeps inference under your own control. Some businesses move inference on-premises to keep tighter control over where personal data goes (relevant to GDPR and HIPAA) and to avoid recurring API fees. This guide covers deployment, compliance considerations, and practical business use cases. It is general information, not legal advice.",
-      metaDescription: 'On-prem AI vs GPT-5.6 Terra breaks even near 41M tokens/month: ~$205/mo for RTX 5090, power and cooling, host PC excluded. GDPR and HIPAA notes.',
+      metaDescription: 'On-prem AI vs GPT-5.6 Terra breaks even near 54M tokens/month: ~$271/mo for RTX 5090, power and cooling, host PC excluded. GDPR and HIPAA notes.',
       publishDate: '2026-04-04',
       dateModified: '2026-11-28',
       leadAnswerBlock: '**Running local LLMs on-premises removes recurring cloud API fees and keeps inference under your own control. Some businesses move inference on-premises to keep tighter control over where personal data goes and to avoid recurring API fees.**',
@@ -45,10 +45,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             "**Privacy:** With inference on your own infrastructure, prompts and responses need not be sent to an outside provider; check each component's telemetry and update settings. Relevant for HIPAA, GDPR, financial services.",
-            '**Cost:** No per-token API fees. One-time hardware investment (from about $4,500–4,700 for one RTX 5090, InsiderLLM listing data, 2026-10-15), then no per-query API fee; power, cooling and maintenance still cost money.',
+            '**Cost:** No per-token API fees. One-time hardware investment (from about $6,999 for one RTX 5090, Tom’s Hardware listing data, 2026-12-21), then no per-query API fee; power, cooling and maintenance still cost money.',
             '**Compliance:** Direct control over audit logs and data location, lower vendor lock-in. Compliance itself still depends on your own processes and legal basis.',
             '**Speed:** Inference on local hardware = lower latency than cloud (if well-optimized).',
-            'On-premises AI is economically viable for organizations processing roughly 40M+ tokens/month (break-even in the GPU-only cost model below, host computer excluded).',
+            'On-premises AI is economically viable for organizations processing roughly 55M+ tokens/month (break-even in the GPU-only cost model below, host computer excluded).',
           ],
         },
         whyLocal: {
@@ -57,7 +57,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           rows: [
             { 'Factor': 'Data privacy', 'Cloud API (GPT-5.6 Terra)': 'Data sent to OpenAI servers', 'On-Premises AI': 'Inference data stays on your network when configured accordingly' },
             { 'Factor': 'Compliance', 'Cloud API (GPT-5.6 Terra)': 'Shared; audit options depend on provider and plan', 'On-Premises AI': 'Direct control over audit logs and data location; the compliance work stays with you' },
-            { 'Factor': 'Cost (annual, 500M tok/mo)', 'Cloud API (GPT-5.6 Terra)': '$30,000 (500M tokens × $5 per 1M × 12; more with output-heavy workloads)', 'On-Premises AI': '$3,024–3,096 (12 × $252–258: GPU, power, cooling; no host PC)' },
+            { 'Factor': 'Cost (annual, 500M tok/mo)', 'Cloud API (GPT-5.6 Terra)': '$30,000 (500M tokens × $5 per 1M × 12; more with output-heavy workloads)', 'On-Premises AI': '$3,852 (12 × $321: GPU, power, cooling; no host PC)' },
             { 'Factor': 'Latency (first token)', 'Cloud API (GPT-5.6 Terra)': '200–500ms (illustrative estimate)', 'On-Premises AI': '50–150ms (local network; illustrative estimate)' },
             { 'Factor': 'Model choice', 'Cloud API (GPT-5.6 Terra)': "Provider's own models", 'On-Premises AI': 'Any open model (Llama, Qwen, Mistral, Gemma)' },
             { 'Factor': 'Rate limits', 'Cloud API (GPT-5.6 Terra)': 'Often hundreds to thousands of requests per minute depending on tier (illustrative)', 'On-Premises AI': 'No provider quota; hardware sets the limit' },
@@ -98,15 +98,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'cost-analysis',
           title: 'When Does On-Premises AI Become Cost-Effective vs Cloud APIs?',
           rows: [
-            { 'Volume': '10M tokens/month', 'Cloud API Cost/Month': '$50 (GPT-5.6 Terra API)', 'On-Premises Cost/Month': '$202–208 (GPU amortized, no host)', 'Savings': 'Cloud cheaper' },
-            { 'Volume': '50M tokens/month', 'Cloud API Cost/Month': '$250', 'On-Premises Cost/Month': '$202–208', 'Savings': 'On-prem 17–19% cheaper' },
-            { 'Volume': '200M tokens/month', 'Cloud API Cost/Month': '$1,000', 'On-Premises Cost/Month': '$202–208', 'Savings': 'On-prem 79–80% cheaper' },
-            { 'Volume': '500M tokens/month', 'Cloud API Cost/Month': '$2,500', 'On-Premises Cost/Month': '$252–258 (assumes about $50 more for extra capacity, electricity and cooling at this volume)', 'Savings': 'On-prem about 90% cheaper' },
-            { 'Volume': '1B tokens/month', 'Cloud API Cost/Month': '$5,000', 'On-Premises Cost/Month': '$302–308 (assumes about $100 more for extra capacity, electricity and cooling at this volume)', 'Savings': 'On-prem about 94% cheaper' },
+            { 'Volume': '10M tokens/month', 'Cloud API Cost/Month': '$50 (GPT-5.6 Terra API)', 'On-Premises Cost/Month': '$271 (GPU amortized, no host)', 'Savings': 'Cloud cheaper' },
+            { 'Volume': '50M tokens/month', 'Cloud API Cost/Month': '$250', 'On-Premises Cost/Month': '$271', 'Savings': 'Cloud cheaper' },
+            { 'Volume': '200M tokens/month', 'Cloud API Cost/Month': '$1,000', 'On-Premises Cost/Month': '$271', 'Savings': 'On-prem 73% cheaper' },
+            { 'Volume': '500M tokens/month', 'Cloud API Cost/Month': '$2,500', 'On-Premises Cost/Month': '$321 (assumes about $50 more for extra capacity, electricity and cooling at this volume)', 'Savings': 'On-prem about 87% cheaper' },
+            { 'Volume': '1B tokens/month', 'Cloud API Cost/Month': '$5,000', 'On-Premises Cost/Month': '$371 (assumes about $100 more for extra capacity, electricity and cooling at this volume)', 'Savings': 'On-prem about 93% cheaper' },
           ],
           columns: ['Volume', 'Cloud API Cost/Month', 'On-Premises Cost/Month', 'Savings'],
           content: [
-            "On-premises cost assumes: 1× RTX 5090 (about $4,500–4,700 new, [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) listing data, source updated 2026-10-15) amortized over 36 months = $125–131/month hardware (4,500 ÷ 36 = 125.0; 4,700 ÷ 36 = 130.6). Add $50/month electricity (US avg) and $27/month cooling/networking, which are this page's own assumptions; NVIDIA lists 575 W board power for the RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Total: about $202–208/month for one GPU regardless of volume; the 500M and 1B rows add about $50 and $100 per month as illustrative assumptions for extra capacity. These increments would not pay for a second RTX 5090, whose amortization alone is $125–131/month (at least $327–339/month in total with two cards, before extra power). We have not verified that one card can serve 500M–1B tokens per month. Cloud API pricing uses an estimated blended price of $5 per 1M tokens (70/30 input/output), calculated from OpenAI's GPT-5.6 Terra standard short-context rates of $2/1M input and $12/1M output ([OpenAI pricing](https://developers.openai.com/api/docs/pricing), checked 2026-11-28; 0.7 × $2 + 0.3 × $12 = $5.00). Other GPT-5.6 tiers are priced differently (Sol higher, which lowers the break-even volume; Luna much lower, which raises it); your actual blend depends on your input:output token ratio. Break-even: about 40–42M tokens/month ($202–208 ÷ $5 per 1M tokens). This model counts only the GPU, electricity and cooling/networking. It excludes the host computer (CPU, mainboard, RAM, power supply, case); including it raises the monthly cost and the break-even volume. This compares price only: the smaller open models that fit on one 32 GB card are not shown to match GPT-5.6 Terra in quality, and we have not measured throughput.",
+            "On-premises cost assumes: 1× RTX 5090 (about $6,999 new, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) listing data, source updated 2026-12-21) amortized over 36 months = $194/month hardware (6,999 ÷ 36 = 194.4). Add $50/month electricity (US avg) and $27/month cooling/networking, which are this page's own assumptions; NVIDIA lists 575 W board power for the RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Total: about $271/month for one GPU regardless of volume; the 500M and 1B rows add about $50 and $100 per month as illustrative assumptions for extra capacity. These increments would not pay for a second RTX 5090, whose amortization alone is $194/month (at least $466/month in total with two cards, before extra power). We have not verified that one card can serve 500M–1B tokens per month. Cloud API pricing uses an estimated blended price of $5 per 1M tokens (70/30 input/output), calculated from OpenAI's GPT-5.6 Terra standard short-context rates of $2/1M input and $12/1M output ([OpenAI pricing](https://developers.openai.com/api/docs/pricing), checked 2026-11-28; 0.7 × $2 + 0.3 × $12 = $5.00). Other GPT-5.6 tiers are priced differently (Sol higher, which lowers the break-even volume; Luna much lower, which raises it); your actual blend depends on your input:output token ratio. Break-even: about 54M tokens/month ($271 ÷ $5 per 1M tokens). This model counts only the GPU, electricity and cooling/networking. It excludes the host computer (CPU, mainboard, RAM, power supply, case); including it raises the monthly cost and the break-even volume. This compares price only: the smaller open models that fit on one 32 GB card are not shown to match GPT-5.6 Terra in quality, and we have not measured throughput.",
           ],
         },
         useCases: {
@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'When does on-premises AI become cheaper than cloud APIs?',
-              a: 'Break-even occurs at approximately 40–42M tokens per month ($202–208 ÷ $5 per 1M tokens). At an estimated blended $0.005 per 1K tokens (GPT-5.6 Terra), 200M tokens costs $1,000/month. An RTX 5090 card (about $4,500–4,700 new, [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) listing data, source updated 2026-10-15) amortized over 36 months costs about $125–131/month plus electricity ($50/month) and cooling ($27/month) = about $202–208/month total. At 200M tokens/month, local hardware pays for the card in about 5 months ($4,500–4,700 ÷ ($1,000 − $77) = 4.9–5.1). This model counts only the GPU, electricity and cooling/networking. It excludes the host computer (CPU, mainboard, RAM, power supply, case); including it raises the monthly cost and the break-even volume. This compares price only: the smaller open models that fit on one 32 GB card are not shown to match GPT-5.6 Terra in quality, and we have not measured throughput.',
+              a: 'Break-even occurs at approximately 54M tokens per month ($271 ÷ $5 per 1M tokens). At an estimated blended $0.005 per 1K tokens (GPT-5.6 Terra), 200M tokens costs $1,000/month. An RTX 5090 card (about $6,999 new, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) listing data, source updated 2026-12-21) amortized over 36 months costs about $194/month plus electricity ($50/month) and cooling ($27/month) = about $271/month total. At 200M tokens/month, local hardware pays for the card in about 8 months ($6,999 ÷ ($1,000 − $77) = 7.6). This model counts only the GPU, electricity and cooling/networking. It excludes the host computer (CPU, mainboard, RAM, power supply, case); including it raises the monthly cost and the break-even volume. This compares price only: the smaller open models that fit on one 32 GB card are not shown to match GPT-5.6 Terra in quality, and we have not measured throughput.',
             },
             {
               q: 'Does GDPR require using local AI for EU businesses?',
@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'What hardware do I need for an on-premises AI deployment?',
-              a: 'Small teams (5–20 users): 1× RTX 5090 (32 GB, about $4,500–4,700 new per [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) listing data, source updated 2026-10-15) for Llama 3.1 8B or Mistral Small. Production (20–100 users): 2× RTX 5090 (64 GB, about $9,000–9,400) for Llama 3.3 70B via tensor parallelism (4-bit quantized; at 16-bit the weights alone are about 140 GB and do not fit in 64 GB). Enterprise (100+ users): 4× RTX 5090 (about $18,000–18,800) or 2× A100 80GB for high concurrency + RAG. Budget for networking, cooling, and redundant power supplies as well: User counts are rough planning assumptions, not measurements, so load-test your own setup. NVIDIA lists 575 W power per RTX 5090 and at least 1,000 W system power for a PC with one card ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). This is not electrical advice; have a qualified electrician check circuits and power.',
+              a: 'Small teams (5–20 users): 1× RTX 5090 (32 GB, about $6,999 new per [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) listing data, source updated 2026-12-21) for Llama 3.1 8B or Mistral Small. Production (20–100 users): 2× RTX 5090 (64 GB, about $13,998) for Llama 3.3 70B via tensor parallelism (4-bit quantized; at 16-bit the weights alone are about 140 GB and do not fit in 64 GB). Enterprise (100+ users): 4× RTX 5090 (about $27,996) or 2× A100 80GB for high concurrency + RAG. Budget for networking, cooling, and redundant power supplies as well: User counts are rough planning assumptions, not measurements, so load-test your own setup. NVIDIA lists 575 W power per RTX 5090 and at least 1,000 W system power for a PC with one card ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). This is not electrical advice; have a qualified electrician check circuits and power.',
             },
             {
               q: 'What should I consider for HIPAA when using a local LLM?',
@@ -222,7 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '@type': 'ListItem',
             position: 4,
             name: 'Cost Analysis',
-            description: 'Break-even near 40–42M tokens/month vs GPT-5.6 Terra. Counts an RTX 5090 over 36 months, ~$50/month power and ~$27/month cooling/networking; host PC excluded.',
+            description: 'Break-even near 54M tokens/month vs GPT-5.6 Terra. Counts an RTX 5090 over 36 months, ~$50/month power and ~$27/month cooling/networking; host PC excluded.',
           },
         ],
       },
@@ -233,9 +233,9 @@ de: {
       theme: 'Fortgeschrittene Techniken',
       title: 'Private lokale KI für Unternehmen: On-Premises-Bereitstellung ohne Cloud',
       heroImage: '/images/private-local-ai-for-business-overview-hero-de.webp',
-      seoTitle: 'Lokale KI für Firmen 2026: DSGVO, GPU ~205 $/Mo.',
+      seoTitle: 'Lokale KI für Firmen 2026: DSGVO, GPU ~271 $/Mo.',
       intro: 'Der Betrieb lokaler LLMs On-Premises vermeidet wiederkehrende Cloud-API-Gebühren und hält die Inferenz unter Ihrer eigenen Kontrolle. Manche Unternehmen verlagern die Inferenz auf eigene Infrastruktur, um genauer zu steuern, wohin personenbezogene Daten fließen (relevant für DSGVO und HIPAA), und um wiederkehrende API-Gebühren zu vermeiden. Dieser Leitfaden behandelt Bereitstellung, Compliance-Überlegungen und praktische Anwendungsfälle. Er ist eine allgemeine Information und keine Rechtsberatung.',
-      metaDescription: 'Lokale KI vs. GPT-5.6 Terra: Break-even ca. 41 Mio. Token/Monat. Gerechnet sind RTX 5090, Strom und Kühlung, ohne Host-PC. Mit DSGVO-Hinweisen.',
+      metaDescription: 'Lokale KI vs. GPT-5.6 Terra: Break-even ca. 54 Mio. Token/Monat. Gerechnet sind RTX 5090, Strom und Kühlung, ohne Host-PC. Mit DSGVO-Hinweisen.',
       publishDate: '2026-04-04',
       dateModified: '2026-11-28',
       leadAnswerBlock: '**Der Betrieb lokaler LLMs On-Premises vermeidet wiederkehrende Cloud-API-Gebühren und hält die Inferenz unter Ihrer eigenen Kontrolle. Manche Unternehmen verlagern die Inferenz auf eigene Infrastruktur, um genauer zu steuern, wohin personenbezogene Daten fließen, und um wiederkehrende API-Gebühren zu vermeiden.**',
@@ -265,10 +265,10 @@ de: {
           ],
           items: [
             '**Datenschutz:** Bei Inferenz auf eigener Infrastruktur müssen Prompts und Antworten nicht an einen externen Anbieter gesendet werden; prüfen Sie die Telemetrie und die Update-Einstellungen jeder Komponente. Relevant für HIPAA, DSGVO, Finanzdienstleistungen.',
-            '**Kosten:** Keine Pro-Token-API-Gebühren. Einmalige Hardware-Investition (ab etwa 4.500–4.700 $ für eine RTX 5090, Angebotsdaten von InsiderLLM, 2026-10-15), danach keine API-Gebühr pro Abfrage; Strom, Kühlung und Wartung kosten weiterhin Geld.',
+            '**Kosten:** Keine Pro-Token-API-Gebühren. Einmalige Hardware-Investition (ab etwa 6.999 $ für eine RTX 5090, Angebotsdaten von Tom’s Hardware, 2026-12-21), danach keine API-Gebühr pro Abfrage; Strom, Kühlung und Wartung kosten weiterhin Geld.',
             '**Compliance:** Direkte Kontrolle über Audit-Logs und Datenspeicherort, geringere Herstellerbindung. Die Compliance selbst hängt weiterhin von Ihren eigenen Prozessen und Ihrer Rechtsgrundlage ab.',
             '**Geschwindigkeit:** Inferenz auf lokaler Hardware = niedrigere Latenz als Cloud (bei guter Optimierung).',
-            'Private lokale KI ist wirtschaftlich rentabel für Organisationen mit etwa 40 Mio.+ Token/Monat (Break-even im reinen GPU-Kostenmodell unten, ohne Host-Rechner).',
+            'Private lokale KI ist wirtschaftlich rentabel für Organisationen mit etwa 55 Mio.+ Token/Monat (Break-even im reinen GPU-Kostenmodell unten, ohne Host-Rechner).',
           ],
         },
         whyLocal: {
@@ -277,7 +277,7 @@ de: {
           rows: [
             { 'Faktor': 'Datenschutz', 'Cloud-API (GPT-5.6 Terra)': 'Daten an OpenAI-Server gesendet', 'On-Premises-KI': 'Inferenzdaten bleiben bei entsprechender Konfiguration in Ihrem Netzwerk' },
             { 'Faktor': 'Compliance', 'Cloud-API (GPT-5.6 Terra)': 'Geteilt; Audit-Optionen je nach Anbieter und Tarif', 'On-Premises-KI': 'Direkte Kontrolle über Audit-Logs und Datenspeicherort; die Compliance-Arbeit bleibt bei Ihnen' },
-            { 'Faktor': 'Kosten (jährlich, 500 Mio. Token/Mo.)', 'Cloud-API (GPT-5.6 Terra)': '30.000 $ (500 Mio. Token × 5 $ pro 1 Mio. × 12; mehr bei ausgabelastigen Workloads)', 'On-Premises-KI': '3.024–3.096 $ (12 × 252–258 $: GPU, Strom, Kühlung; ohne Host-PC)' },
+            { 'Faktor': 'Kosten (jährlich, 500 Mio. Token/Mo.)', 'Cloud-API (GPT-5.6 Terra)': '30.000 $ (500 Mio. Token × 5 $ pro 1 Mio. × 12; mehr bei ausgabelastigen Workloads)', 'On-Premises-KI': '3.852 $ (12 × 321 $: GPU, Strom, Kühlung; ohne Host-PC)' },
             { 'Faktor': 'Latenz (erstes Token)', 'Cloud-API (GPT-5.6 Terra)': '200–500 ms (Schätzwert zur Veranschaulichung)', 'On-Premises-KI': '50–150 ms (lokales Netzwerk; Schätzwert zur Veranschaulichung)' },
             { 'Faktor': 'Modellauswahl', 'Cloud-API (GPT-5.6 Terra)': 'Eigene Modelle des Anbieters', 'On-Premises-KI': 'Offene Modelle, die auf die Hardware passen (Llama, Qwen, Mistral, Gemma)' },
             { 'Faktor': 'Rate Limits', 'Cloud-API (GPT-5.6 Terra)': 'Oft Hunderte bis Tausende Anfragen pro Minute je nach Stufe (zur Veranschaulichung)', 'On-Premises-KI': 'Kein Anbieterlimit; Hardware begrenzt' },
@@ -319,15 +319,15 @@ de: {
           id: 'cost-analysis',
           title: 'Wann wird Private lokale KI kosteneffektiv gegenüber Cloud-APIs?',
           rows: [
-            { 'Volumen': '10 Mio. Token/Monat', 'Cloud-API-Kosten/Monat': '50 $ (GPT-5.6 Terra API)', 'On-Premises-Kosten/Monat': '202–208 $ (GPU amortisiert, ohne Host)', 'Einsparungen': 'Cloud günstiger' },
-            { 'Volumen': '50 Mio. Token/Monat', 'Cloud-API-Kosten/Monat': '250 $', 'On-Premises-Kosten/Monat': '202–208 $', 'Einsparungen': 'On-Prem 17–19 % günstiger' },
-            { 'Volumen': '200 Mio. Token/Monat', 'Cloud-API-Kosten/Monat': '1.000 $', 'On-Premises-Kosten/Monat': '202–208 $', 'Einsparungen': 'On-Prem 79–80 % günstiger' },
-            { 'Volumen': '500 Mio. Token/Monat', 'Cloud-API-Kosten/Monat': '2.500 $', 'On-Premises-Kosten/Monat': '252–258 $ (angenommen: ca. 50 $ mehr für Zusatzkapazität, Strom und Kühlung bei diesem Volumen)', 'Einsparungen': 'On-Prem etwa 90 % günstiger' },
-            { 'Volumen': '1 Mrd. Token/Monat', 'Cloud-API-Kosten/Monat': '5.000 $', 'On-Premises-Kosten/Monat': '302–308 $ (angenommen: ca. 100 $ mehr für Zusatzkapazität, Strom und Kühlung bei diesem Volumen)', 'Einsparungen': 'On-Prem etwa 94 % günstiger' },
+            { 'Volumen': '10 Mio. Token/Monat', 'Cloud-API-Kosten/Monat': '50 $ (GPT-5.6 Terra API)', 'On-Premises-Kosten/Monat': '271 $ (GPU amortisiert, ohne Host)', 'Einsparungen': 'Cloud günstiger' },
+            { 'Volumen': '50 Mio. Token/Monat', 'Cloud-API-Kosten/Monat': '250 $', 'On-Premises-Kosten/Monat': '271 $', 'Einsparungen': 'Cloud günstiger' },
+            { 'Volumen': '200 Mio. Token/Monat', 'Cloud-API-Kosten/Monat': '1.000 $', 'On-Premises-Kosten/Monat': '271 $', 'Einsparungen': 'On-Prem 73 % günstiger' },
+            { 'Volumen': '500 Mio. Token/Monat', 'Cloud-API-Kosten/Monat': '2.500 $', 'On-Premises-Kosten/Monat': '321 $ (angenommen: ca. 50 $ mehr für Zusatzkapazität, Strom und Kühlung bei diesem Volumen)', 'Einsparungen': 'On-Prem etwa 87 % günstiger' },
+            { 'Volumen': '1 Mrd. Token/Monat', 'Cloud-API-Kosten/Monat': '5.000 $', 'On-Premises-Kosten/Monat': '371 $ (angenommen: ca. 100 $ mehr für Zusatzkapazität, Strom und Kühlung bei diesem Volumen)', 'Einsparungen': 'On-Prem etwa 93 % günstiger' },
           ],
           columns: ['Volumen', 'Cloud-API-Kosten/Monat', 'On-Premises-Kosten/Monat', 'Einsparungen'],
           content: [
-            'On-Premises-Kosten setzen voraus: 1× RTX 5090 (rund 4.500–4.700 $ neu, Angebotsdaten von [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), Quelle aktualisiert am 2026-10-15; in USD, nicht in EUR umgerechnet) amortisiert über 36 Monate = 125–131 $/Monat Hardware (4.500 ÷ 36 = 125,0; 4.700 ÷ 36 = 130,6). Addieren Sie 50 $/Monat Strom und 27 $/Monat Kühlung/Netzwerk (eigene Annahmen dieser Seite); NVIDIA nennt für die RTX 5090 eine Boardleistung von 575 W ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Gesamtbudget: ca. 202–208 $/Monat für eine GPU unabhängig vom Volumen; die Zeilen für 500 Mio. und 1 Mrd. addieren etwa 50 $ bzw. 100 $ pro Monat als Annahmen zur Veranschaulichung für Zusatzkapazität. Diese Aufschläge decken keine zweite RTX 5090: Allein deren Abschreibung beträgt 125–131 $/Monat (mit zwei Karten insgesamt mindestens 327–339 $/Monat, ohne Mehrstrom). Ob eine Karte 500 Mio. bis 1 Mrd. Token pro Monat schafft, haben wir nicht geprüft. Die Cloud-API-Preise nutzen einen geschätzten Mischpreis von 5 $ pro 1 Mio. Token (70/30 Eingabe/Ausgabe), berechnet aus den OpenAI-Standardpreisen für GPT-5.6 Terra (kurzer Kontext) von 2 $/1 Mio. Eingabe und 12 $/1 Mio. Ausgabe ([OpenAI-Preisliste](https://developers.openai.com/api/docs/pricing), geprüft am 2026-11-28; 0,7 × 2 $ + 0,3 × 12 $ = 5,00 $). Andere GPT-5.6-Stufen kosten anders (Sol mehr, was das Break-even-Volumen senkt; Luna deutlich weniger, was es erhöht); Ihr tatsächlicher Mix hängt vom Verhältnis Eingabe- zu Ausgabe-Token ab. Break-Even-Punkt: ca. 40–42 Mio. Token/Monat (202–208 $ ÷ 5 $ pro 1 Mio. Token). Das Modell zählt nur GPU, Strom und Kühlung/Netzwerk. Der Host-Rechner (CPU, Mainboard, RAM, Netzteil, Gehäuse) fehlt; mit ihm steigen Monatskosten und Break-even-Volumen. Verglichen wird nur der Preis: Für die kleineren offenen Modelle, die auf eine 32-GB-Karte passen, ist keine gleiche Qualität wie bei GPT-5.6 Terra belegt; den Durchsatz haben wir nicht gemessen.',
+            'On-Premises-Kosten setzen voraus: 1× RTX 5090 (rund 6.999 $ neu, Angebotsdaten von [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), Quelle aktualisiert am 2026-12-21; in USD, nicht in EUR umgerechnet) amortisiert über 36 Monate = 194 $/Monat Hardware (6.999 ÷ 36 = 194,4). Addieren Sie 50 $/Monat Strom und 27 $/Monat Kühlung/Netzwerk (eigene Annahmen dieser Seite); NVIDIA nennt für die RTX 5090 eine Boardleistung von 575 W ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Gesamtbudget: ca. 271 $/Monat für eine GPU unabhängig vom Volumen; die Zeilen für 500 Mio. und 1 Mrd. addieren etwa 50 $ bzw. 100 $ pro Monat als Annahmen zur Veranschaulichung für Zusatzkapazität. Diese Aufschläge decken keine zweite RTX 5090: Allein deren Abschreibung beträgt 194 $/Monat (mit zwei Karten insgesamt mindestens 466 $/Monat, ohne Mehrstrom). Ob eine Karte 500 Mio. bis 1 Mrd. Token pro Monat schafft, haben wir nicht geprüft. Die Cloud-API-Preise nutzen einen geschätzten Mischpreis von 5 $ pro 1 Mio. Token (70/30 Eingabe/Ausgabe), berechnet aus den OpenAI-Standardpreisen für GPT-5.6 Terra (kurzer Kontext) von 2 $/1 Mio. Eingabe und 12 $/1 Mio. Ausgabe ([OpenAI-Preisliste](https://developers.openai.com/api/docs/pricing), geprüft am 2026-11-28; 0,7 × 2 $ + 0,3 × 12 $ = 5,00 $). Andere GPT-5.6-Stufen kosten anders (Sol mehr, was das Break-even-Volumen senkt; Luna deutlich weniger, was es erhöht); Ihr tatsächlicher Mix hängt vom Verhältnis Eingabe- zu Ausgabe-Token ab. Break-Even-Punkt: ca. 54 Mio. Token/Monat (271 $ ÷ 5 $ pro 1 Mio. Token). Das Modell zählt nur GPU, Strom und Kühlung/Netzwerk. Der Host-Rechner (CPU, Mainboard, RAM, Netzteil, Gehäuse) fehlt; mit ihm steigen Monatskosten und Break-even-Volumen. Verglichen wird nur der Preis: Für die kleineren offenen Modelle, die auf eine 32-GB-Karte passen, ist keine gleiche Qualität wie bei GPT-5.6 Terra belegt; den Durchsatz haben wir nicht gemessen.',
           ],
         },
         useCases: {
@@ -358,16 +358,16 @@ de: {
           id: 'faq',
           title: 'Häufig gestellte Fragen',
           faqs: [
-            { q: 'Wann wird Private lokale KI günstiger als Cloud-APIs?', a: 'Break-Even etwa bei 40–42 Mio. Token/Monat (202–208 $ ÷ 5 $ pro 1 Mio. Token). Bei einem geschätzten Mischpreis von 0,005 $/1K-Token (GPT-5.6 Terra) kosten 200 Mio. Token 1.000 $/Monat. Eine RTX 5090 (Karte rund 4.500–4.700 $ neu laut InsiderLLM, Quelle aktualisiert am 2026-10-15; in USD) amortisiert über 36 Monate = ca. 125–131 $/Monat plus Strom (~50 $/Monat) plus Kühlung (~27 $/Monat) = ca. 202–208 $/Monat Gesamtbudget. Bei 200 Mio. Token/Monat amortisiert sich die Karte in rund 5 Monaten (4.500–4.700 $ ÷ (1.000 $ − 77 $) = 4,9–5,1). Das Modell zählt nur GPU, Strom und Kühlung/Netzwerk. Der Host-Rechner (CPU, Mainboard, RAM, Netzteil, Gehäuse) fehlt; mit ihm steigen Monatskosten und Break-even-Volumen. Verglichen wird nur der Preis: Für die kleineren offenen Modelle, die auf eine 32-GB-Karte passen, ist keine gleiche Qualität wie bei GPT-5.6 Terra belegt; den Durchsatz haben wir nicht gemessen.' },
+            { q: 'Wann wird Private lokale KI günstiger als Cloud-APIs?', a: 'Break-Even etwa bei 54 Mio. Token/Monat (271 $ ÷ 5 $ pro 1 Mio. Token). Bei einem geschätzten Mischpreis von 0,005 $/1K-Token (GPT-5.6 Terra) kosten 200 Mio. Token 1.000 $/Monat. Eine RTX 5090 (Karte rund 6.999 $ neu laut Tom’s Hardware, Quelle aktualisiert am 2026-12-21; in USD) amortisiert über 36 Monate = ca. 194 $/Monat plus Strom (~50 $/Monat) plus Kühlung (~27 $/Monat) = ca. 271 $/Monat Gesamtbudget. Bei 200 Mio. Token/Monat amortisiert sich die Karte in rund 8 Monaten (6.999 $ ÷ (1.000 $ − 77 $) = 7,6). Das Modell zählt nur GPU, Strom und Kühlung/Netzwerk. Der Host-Rechner (CPU, Mainboard, RAM, Netzteil, Gehäuse) fehlt; mit ihm steigen Monatskosten und Break-even-Volumen. Verglichen wird nur der Preis: Für die kleineren offenen Modelle, die auf eine 32-GB-Karte passen, ist keine gleiche Qualität wie bei GPT-5.6 Terra belegt; den Durchsatz haben wir nicht gemessen.' },
             { q: 'Verlangt die DSGVO Private lokale KI für deutsche Unternehmen?', a: 'Die DSGVO verlangt nicht ausdrücklich lokale KI. Sie verlangt angemessenen Schutz personenbezogener Daten, die von Dritten verarbeitet werden (Art. 28). Manche Organisationen in regulierten Sektoren entscheiden sich für den On-Premises-Betrieb, um genau zu steuern, wohin personenbezogene Daten fließen. Ob ein Sektor oder eine Behörde ihn verlangt, hängt von den jeweiligen Branchenregeln und Ihrer eigenen Risikobewertung ab. Dies ist eine allgemeine Information und keine Rechtsberatung.' },
-            { q: 'Welche Hardware für Private-lokale-KI-Bereitstellung?', a: 'Kleine Teams (5–20 Benutzer): 1× RTX 5090 (32 GB, rund 4.500–4.700 $ neu laut Angebotsdaten von InsiderLLM, Quelle aktualisiert am 2026-10-15; in USD) für Llama 3.1 8B oder Mistral Small. Produktion (20–100 Benutzer): 2× RTX 5090 (64 GB, rund 9.000–9.400 $) für Llama 3.3 70B mit Tensor-Parallelismus (4-Bit-quantisiert; in 16 Bit sind allein die Gewichte rund 140 GB groß und passen nicht in 64 GB). Enterprise (100+ Benutzer): 4× RTX 5090 (rund 18.000–18.800 $) oder 2× A100 80 GB für hohe Parallelität + RAG. Budget auch für Netzwerk, Kühlung und redundante Stromversorgung: Die Nutzerzahlen sind grobe Planungsannahmen, keine Messungen; testen Sie Ihr Setup unter Last. NVIDIA nennt pro RTX 5090 575 W Leistungsaufnahme und für einen PC mit einer Karte mindestens 1.000 W Systemleistung ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Das ist keine Elektroberatung; lassen Sie Stromkreise und Stromversorgung von einer Elektrofachkraft prüfen.' },
+            { q: 'Welche Hardware für Private-lokale-KI-Bereitstellung?', a: 'Kleine Teams (5–20 Benutzer): 1× RTX 5090 (32 GB, rund 6.999 $ neu laut Angebotsdaten von Tom’s Hardware, Quelle aktualisiert am 2026-12-21; in USD) für Llama 3.1 8B oder Mistral Small. Produktion (20–100 Benutzer): 2× RTX 5090 (64 GB, rund 13.998 $) für Llama 3.3 70B mit Tensor-Parallelismus (4-Bit-quantisiert; in 16 Bit sind allein die Gewichte rund 140 GB groß und passen nicht in 64 GB). Enterprise (100+ Benutzer): 4× RTX 5090 (rund 27.996 $) oder 2× A100 80 GB für hohe Parallelität + RAG. Budget auch für Netzwerk, Kühlung und redundante Stromversorgung: Die Nutzerzahlen sind grobe Planungsannahmen, keine Messungen; testen Sie Ihr Setup unter Last. NVIDIA nennt pro RTX 5090 575 W Leistungsaufnahme und für einen PC mit einer Karte mindestens 1.000 W Systemleistung ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Das ist keine Elektroberatung; lassen Sie Stromkreise und Stromversorgung von einer Elektrofachkraft prüfen.' },
             { q: 'Was muss ich bei HIPAA mit einem lokal gehosteten LLM beachten?', a: 'HIPAA-Compliance ist keine Eigenschaft eines Modells oder Servers, sondern ergibt sich aus Ihren Schutzmaßnahmen und Vereinbarungen. Typische Maßnahmen für lokale LLMs sind: (1) Verschlüsselung im Ruhezustand (AES-256) und in Übertragung (TLS 1.3), (2) Vollständiges Audit-Logging von Anfragen/Antworten, (3) Zugriffskontrolle (rollenbasiert, MFA), (4) Business-Associate-Vereinbarung (BAA), wenn Services von Drittanbietern beteiligt sind, (5) Physische Serversicherheit. Das sind Beispiele, kein vollständiger oder garantierter Weg zur Compliance; ziehen Sie qualifizierten Rechtsrat hinzu.' },
             { q: 'Welche Open-Weight-Modelle eignen sich für die geschäftliche Nutzung?', a: 'Für geschäftliche Bereitstellungen: Llama 3.3 70B (Meta, Llama-Community-Lizenz — kostenlos für kommerzielle Nutzung unter 700 Mio. monatlich aktiven Nutzern, Namensnennung erforderlich), Qwen3 32B (Alibaba, Apache 2.0), Mistral Small 3.1 24B (Mistral AI, Apache 2.0). Kleine Bereitstellungen: Llama 3.1 8B, Qwen3 8B, Phi-4 Mini 3.8B. Alle drei Familien erlauben die kommerzielle Nutzung ohne Lizenzgebühr nach ihren jeweiligen Bedingungen. Prüfen Sie jede Lizenz vor der Produktionsbereitstellung auf der Modellkarte.' },
             { q: 'Welche Latenz Private lokale KI vs. Cloud-APIs?', a: 'Cloud-APIs wie die von OpenAI zeigen oft etwa 200–500 ms Latenz bis zum ersten Token, einschließlich Netzwerk-Laufzeit, Warteschlange und Modellverarbeitung (Schätzwert zur Veranschaulichung, keine Messung). vLLM On-Premises im lokalen Netzwerk vermeidet diesen Umweg; die Latenz des ersten Tokens hängt dort von Modell und Hardware ab. Batch-Verarbeitungs-Workloads profitieren am meisten On-Premises durch Beseitigung von API-Rate-Limits.' },
             { q: 'Kann ich Apple Silicon M5 für geschäftliche Private lokale KI nutzen?', a: 'Ja — MacBook Pro M5 Max (128 GB) kann Llama 3.3 70B (ca. 40 GB bei Q4) aus dem Unified Memory ausführen. Bei leichter Last oft leise (Lüfter sind vorhanden), keine separate GPU-Kühlung einzurichten, macOS-verwaltet. Eignet sich für kleine Teams (5–10 Benutzer) mit leichten Workloads. Für Produktion (20+ Benutzer) bieten NVIDIA RTX 5090 oder A100 höheren Durchsatz und Verwaltung gleichzeitiger Anfragen über vLLM.' },
             { q: 'Wie stelle ich Audit-Logs für Private lokale KI sicher?', a: 'Erfassen Sie jede Anfrage/Antwort in einer strukturierten Datenbank (PostgreSQL oder Elasticsearch). Einzuschließen: Zeitstempel, Benutzer-ID, Modellname, Token Ein-/Ausgabe, Antwortzeit. vLLM unterstützt nativ Request-Logging. HIPAA: Aktivieren Sie AES-256-Verschlüsselung der Log-DB. SOC2: Implementieren Sie rollenbasierte Zugriffskontrolle für Logs. Log-Aufbewahrung: so lange, wie Ihre Regulierung es verlangt (7 Jahre sind im Finanzsektor eine häufig genannte Zahl, prüfen Sie aber Ihre eigenen Vorgaben).' },
             { q: 'Welche Sicherheitsherausforderungen bei Private lokaler KI?', a: 'Hauptherausforderungen: Netzwerkisolierung (Inferenz vor internen Bedrohungen schützen), Datenverschlüsselung in Übertragung (TLS 1.3), Zugriffsprüfung (OAuth 2.0, MFA), unveränderliche Audit-Trails, regelmäßige Sicherheitsaktualisierungen. Implementiere Netzwerk-Segmentierung zwischen Inferenzservern und Benutzernetzwerken.' },
-            { q: 'Ist Private lokale KI für den deutschen Mittelstand geeignet?', a: 'Sie kann es sein, besonders für Mittelstands-Unternehmen mit sensiblen Daten. Der BSI IT-Grundschutz ist ein freiwilliger Standard, an dem Sie sich orientieren können. Private lokale KI verringert die Abhängigkeit von einem Anbieter und bietet planbare Kosten ab etwa 40 Mio. Token/Monat (siehe Kostenmodell); ob sie im Einzelfall rechtlich ausreicht, hängt von Ihrer Situation ab. IT-Abteilungen von Mittelstands-Unternehmen können lokale Infrastruktur selbst verwalten oder mit lokalen Anbietern arbeiten.' },
+            { q: 'Ist Private lokale KI für den deutschen Mittelstand geeignet?', a: 'Sie kann es sein, besonders für Mittelstands-Unternehmen mit sensiblen Daten. Der BSI IT-Grundschutz ist ein freiwilliger Standard, an dem Sie sich orientieren können. Private lokale KI verringert die Abhängigkeit von einem Anbieter und bietet planbare Kosten ab etwa 55 Mio. Token/Monat (siehe Kostenmodell); ob sie im Einzelfall rechtlich ausreicht, hängt von Ihrer Situation ab. IT-Abteilungen von Mittelstands-Unternehmen können lokale Infrastruktur selbst verwalten oder mit lokalen Anbietern arbeiten.' },
             { q: 'Muss ich bei der Verwendung von Private lokaler KI die DSGVO beachten?', a: 'Ja. Auch bei lokaler KI sind Sie Verantwortlicher im Sinne der DSGVO. Typische Punkte: (1) Verträge zur Auftragsverarbeitung (Art. 28 DSGVO) mit Dritten, die Zugriff haben, (2) Verschlüsselung und Zugriffskontrolle, (3) Datenschutz-Folgenabschätzung, wo erforderlich, (4) geschulte Mitarbeitende. Lokale KI kann einzelne Übermittlungsfragen entschärfen, ersetzt diese Pflichten aber nicht. Dies ist eine allgemeine Information und keine Rechtsberatung.' },
           ],
         },
@@ -404,7 +404,7 @@ de: {
           { '@type': 'ListItem', position: 1, name: 'Hardware-Auswahl', description: 'Einstieg: 1× RTX 5090 (32 GB) für kleinere Modelle wie 8B. Größer: 2–4× RTX 5090 oder A100 80 GB für 4-Bit-quantisierte 70B-Modelle; die Zahl gleichzeitiger Nutzer per eigenem Lasttest prüfen.' },
           { '@type': 'ListItem', position: 2, name: 'Compliance-Überlegungen', description: 'DSGVO: Rechtsgrundlage, Auftragsverarbeitungsverträge, Sicherheitsmaßnahmen, DSFA wo erforderlich. HIPAA: AES-256-Verschlüsselung, Audit-Logs, BAA wo zutreffend. SOC2: Audit-Log, rollenbasierter Zugriff (ein Testat Ihrer Organisation).' },
           { '@type': 'ListItem', position: 3, name: 'Inferenz-Stack', description: 'vLLM für Multi-User-APIs. Kubernetes für Multi-Server. Qdrant für RAG-Vektor-Speicher.' },
-          { '@type': 'ListItem', position: 4, name: 'Kostenanalyse', description: 'Break-even ca. 40–42 Mio. Token/Monat vs. GPT-5.6 Terra. Gerechnet: RTX 5090 über 36 Monate, ~50 $/Monat Strom, ~27 $/Monat Kühlung/Netzwerk; ohne Host-Rechner.' },
+          { '@type': 'ListItem', position: 4, name: 'Kostenanalyse', description: 'Break-even ca. 54 Mio. Token/Monat vs. GPT-5.6 Terra. Gerechnet: RTX 5090 über 36 Monate, ~50 $/Monat Strom, ~27 $/Monat Kühlung/Netzwerk; ohne Host-Rechner.' },
         ],
       },
     },
@@ -414,9 +414,9 @@ de: {
       theme: 'Advanced Techniques',
       title: 'IA Locale Privée Pour Les Entreprises : Déploiement On-Premises Sans Cloud',
     heroImage: '/images/private-local-ai-for-business-overview-hero-fr.webp',
-      seoTitle: 'IA locale en entreprise 2026 : RGPD, GPU ~205 $/mois',
+      seoTitle: 'IA locale en entreprise 2026 : RGPD, GPU ~271 $/mois',
       intro: "L'exploitation de LLM locaux on-premises supprime les frais récurrents d'API cloud et garde l'inférence sous votre propre contrôle. Certaines entreprises déplacent l'inférence vers leur propre infrastructure pour mieux maîtriser la destination des données personnelles (pertinent pour le RGPD et HIPAA) et éviter les frais d'API récurrents. Ce guide couvre le déploiement, les points de conformité à examiner et des cas d'usage métier pratiques. Il s'agit d'une information générale, pas d'un conseil juridique.",
-      metaDescription: 'IA sur site face à GPT-5.6 Terra : point mort vers 41M tokens/mois, ~205 $/mois (RTX 5090, courant, froid), PC hôte exclu. Repères RGPD et HIPAA.',
+      metaDescription: 'IA sur site face à GPT-5.6 Terra : point mort vers 54M tokens/mois, ~271 $/mois (RTX 5090, courant, froid), PC hôte exclu. Repères RGPD et HIPAA.',
       publishDate: '2026-04-04',
       dateModified: '2026-11-28',
       leadAnswerBlock: "**L'exploitation de LLM locaux on-premises supprime les frais récurrents d'API cloud et garde l'inférence sous votre propre contrôle. Certaines entreprises déplacent l'inférence vers leur propre infrastructure pour mieux maîtriser la destination des données personnelles et éviter les frais d'API récurrents.**",
@@ -472,10 +472,10 @@ de: {
           ],
           items: [
             "**Confidentialité :** Avec une inférence sur votre propre infrastructure, les prompts et les réponses n'ont pas besoin d'être envoyés à un fournisseur externe ; vérifiez la télémétrie et les paramètres de mise à jour de chaque composant. Pertinent pour HIPAA, RGPD, services financiers.",
-            '**Coûts :** Aucun frais par token. Investissement matériel unique (à partir d\'environ 4 500–4 700 $ pour une RTX 5090, données d\'annonces InsiderLLM du 2026-10-15), puis aucuns frais d’API par requête ; électricité, refroidissement et maintenance restent payants.',
+            '**Coûts :** Aucun frais par token. Investissement matériel unique (à partir d\'environ 6 999 $ pour une RTX 5090, données d\'annonces Tom’s Hardware du 2026-12-21), puis aucuns frais d’API par requête ; électricité, refroidissement et maintenance restent payants.',
             "**Conformité :** Contrôle direct des journaux d'audit et de l'emplacement des données, moindre dépendance fournisseur. La conformité elle-même dépend toujours de vos propres processus et de votre base juridique.",
             '**Vitesse :** Inférence sur matériel local = latence inférieure au cloud (si bien optimisée).',
-            "L'IA on-premises est économiquement viable pour les organisations traitant environ 40 M+ tokens/mois (point mort du modèle de coûts GPU ci-dessous, machine hôte exclue)."
+            "L'IA on-premises est économiquement viable pour les organisations traitant environ 55 M+ tokens/mois (point mort du modèle de coûts GPU ci-dessous, machine hôte exclue)."
           ]
         },
         whyLocal: {
@@ -495,7 +495,7 @@ de: {
             {
               'Facteur': 'Coûts (annuels, 500M tokens/mois)',
               'API Cloud (GPT-5.6 Terra)': '30 000 $ (500M tokens × 5 $ par million × 12 ; davantage avec des charges riches en sortie)',
-              'IA On-Premises': '3 024–3 096 $ (12 × 252–258 $ : GPU, courant, froid ; sans PC hôte)'
+              'IA On-Premises': '3 852 $ (12 × 321 $ : GPU, courant, froid ; sans PC hôte)'
             },
             {
               'Facteur': 'Latence (1er token)',
@@ -558,7 +558,7 @@ de: {
           title: 'Quand l\'IA On-Premises Devient-elle Plus Rentable Que les APIs Cloud ?',
           rows: [
             {
-              'Volume': '10 M tokens/mois', 'Coût API Cloud/Mois': '50 $ (API GPT-5.6 Terra)', 'Coût On-Prem/Mois': '202–208 $ (GPU amorti, sans hôte)', 'Économies': 'Cloud moins cher' }, { 'Volume': '50 M tokens/mois', 'Coût API Cloud/Mois': '250 $', 'Coût On-Prem/Mois': '202–208 $', 'Économies': 'On-Prem 17–19 % moins cher' }, { 'Volume': '200 M tokens/mois', 'Coût API Cloud/Mois': '1 000 $', 'Coût On-Prem/Mois': '202–208 $', 'Économies': 'On-Prem 79–80 % moins cher' }, { 'Volume': '500 M tokens/mois', 'Coût API Cloud/Mois': '2 500 $', 'Coût On-Prem/Mois': '252–258 $ (suppose ~50 $ de plus : capacité, électricité, refroidissement)', 'Économies': 'On-Prem environ 90 % moins cher' }, { 'Volume': '1 Md tokens/mois', 'Coût API Cloud/Mois': '5 000 $', 'Coût On-Prem/Mois': '302–308 $ (suppose ~100 $ de plus : capacité, électricité, refroidissement)', 'Économies': 'On-Prem environ 94 % moins cher'
+              'Volume': '10 M tokens/mois', 'Coût API Cloud/Mois': '50 $ (API GPT-5.6 Terra)', 'Coût On-Prem/Mois': '271 $ (GPU amorti, sans hôte)', 'Économies': 'Cloud moins cher' }, { 'Volume': '50 M tokens/mois', 'Coût API Cloud/Mois': '250 $', 'Coût On-Prem/Mois': '271 $', 'Économies': 'Cloud moins cher' }, { 'Volume': '200 M tokens/mois', 'Coût API Cloud/Mois': '1 000 $', 'Coût On-Prem/Mois': '271 $', 'Économies': 'On-Prem 73 % moins cher' }, { 'Volume': '500 M tokens/mois', 'Coût API Cloud/Mois': '2 500 $', 'Coût On-Prem/Mois': '321 $ (suppose ~50 $ de plus : capacité, électricité, refroidissement)', 'Économies': 'On-Prem environ 87 % moins cher' }, { 'Volume': '1 Md tokens/mois', 'Coût API Cloud/Mois': '5 000 $', 'Coût On-Prem/Mois': '371 $ (suppose ~100 $ de plus : capacité, électricité, refroidissement)', 'Économies': 'On-Prem environ 93 % moins cher'
             }
           ],
           columns: [
@@ -568,7 +568,7 @@ de: {
             'Économies'
           ],
           content: [
-            "Coûts on-premises supposent : 1× RTX 5090 (environ 4 500–4 700 $ neuve, données d'annonces [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), source mise à jour le 2026-10-15 ; en USD, non converti en EUR) amorti sur 36 mois = 125–131 $/mois matériel (4 500 ÷ 36 = 125,0 ; 4 700 ÷ 36 = 130,6). Ajoutez 50 $/mois électricité et 27 $/mois refroidissement/réseau (hypothèses propres à cette page) ; NVIDIA indique 575 W de puissance de carte pour la RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Total : ~202–208 $/mois pour un GPU indépendamment du volume ; les lignes 500M et 1 Md ajoutent environ 50 $ et 100 $ par mois comme hypothèses indicatives de capacité supplémentaire. Ces montants ne couvrent pas une seconde RTX 5090, dont le seul amortissement coûte 125–131 $/mois (au moins 327–339 $/mois au total avec deux cartes, hors électricité supplémentaire). Nous n’avons pas vérifié qu’une carte peut traiter 500 M à 1 Md de tokens par mois. La tarification API cloud utilise un prix mixte estimé de 5 $ par million de tokens (70/30 entrée/sortie), calculé à partir des tarifs standard (contexte court) de GPT-5.6 Terra chez OpenAI, 2 $/1M en entrée et 12 $/1M en sortie ([tarifs OpenAI](https://developers.openai.com/api/docs/pricing), vérifiés le 2026-11-28 ; 0,7 × 2 $ + 0,3 × 12 $ = 5,00 $). Les autres niveaux GPT-5.6 ont d’autres tarifs (Sol plus cher, ce qui abaisse le point mort ; Luna bien moins cher, ce qui le relève) ; votre mix réel dépend de votre ratio tokens d'entrée/sortie. Point mort : ~40–42 M tokens/mois (202–208 $ ÷ 5 $ par million de tokens). Ce modèle ne compte que le GPU, l’électricité et le refroidissement/réseau. Il exclut la machine hôte (CPU, carte mère, RAM, alimentation, boîtier) ; l’inclure augmente le coût mensuel et le point mort. Seul le prix est comparé : rien ne montre que les petits modèles ouverts tenant sur une carte de 32 GB égalent la qualité de GPT-5.6 Terra, et nous n’avons pas mesuré le débit."
+            "Coûts on-premises supposent : 1× RTX 5090 (environ 6 999 $ neuve, données d'annonces [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), source mise à jour le 2026-12-21 ; en USD, non converti en EUR) amorti sur 36 mois = 194 $/mois matériel (6 999 ÷ 36 = 194,4). Ajoutez 50 $/mois électricité et 27 $/mois refroidissement/réseau (hypothèses propres à cette page) ; NVIDIA indique 575 W de puissance de carte pour la RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Total : ~271 $/mois pour un GPU indépendamment du volume ; les lignes 500M et 1 Md ajoutent environ 50 $ et 100 $ par mois comme hypothèses indicatives de capacité supplémentaire. Ces montants ne couvrent pas une seconde RTX 5090, dont le seul amortissement coûte 194 $/mois (au moins 466 $/mois au total avec deux cartes, hors électricité supplémentaire). Nous n’avons pas vérifié qu’une carte peut traiter 500 M à 1 Md de tokens par mois. La tarification API cloud utilise un prix mixte estimé de 5 $ par million de tokens (70/30 entrée/sortie), calculé à partir des tarifs standard (contexte court) de GPT-5.6 Terra chez OpenAI, 2 $/1M en entrée et 12 $/1M en sortie ([tarifs OpenAI](https://developers.openai.com/api/docs/pricing), vérifiés le 2026-11-28 ; 0,7 × 2 $ + 0,3 × 12 $ = 5,00 $). Les autres niveaux GPT-5.6 ont d’autres tarifs (Sol plus cher, ce qui abaisse le point mort ; Luna bien moins cher, ce qui le relève) ; votre mix réel dépend de votre ratio tokens d'entrée/sortie. Point mort : ~54 M tokens/mois (271 $ ÷ 5 $ par million de tokens). Ce modèle ne compte que le GPU, l’électricité et le refroidissement/réseau. Il exclut la machine hôte (CPU, carte mère, RAM, alimentation, boîtier) ; l’inclure augmente le coût mensuel et le point mort. Seul le prix est comparé : rien ne montre que les petits modèles ouverts tenant sur une carte de 32 GB égalent la qualité de GPT-5.6 Terra, et nous n’avons pas mesuré le débit."
           ],
         },
         useCases: {
@@ -601,7 +601,7 @@ de: {
           faqs: [
             {
               q: 'Quand l\'IA on-premises devient-elle moins chère que les APIs cloud ?',
-              a: 'Point mort vers 40–42 M tokens/mois (202–208 $ ÷ 5 $ par million de tokens). À un prix mixte estimé de 0,005 $/1K tokens (GPT-5.6 Terra), 200 M tokens coûte 1 000 $/mois. Une carte RTX 5090 (environ 4 500–4 700 $ neuve selon les annonces InsiderLLM, source mise à jour le 2026-10-15 ; en USD) amortie 36 mois coûte ~125–131 $/mois plus électricité (~50 $/mois) et refroidissement (~27 $/mois) = ~202–208 $/mois total. À 200 M tokens/mois, le matériel local amortit la carte en environ 5 mois (4 500–4 700 $ ÷ (1 000 $ − 77 $) = 4,9–5,1). Ce modèle ne compte que le GPU, l’électricité et le refroidissement/réseau. Il exclut la machine hôte (CPU, carte mère, RAM, alimentation, boîtier) ; l’inclure augmente le coût mensuel et le point mort. Seul le prix est comparé : rien ne montre que les petits modèles ouverts tenant sur une carte de 32 GB égalent la qualité de GPT-5.6 Terra, et nous n’avons pas mesuré le débit.'
+              a: 'Point mort vers 54 M tokens/mois (271 $ ÷ 5 $ par million de tokens). À un prix mixte estimé de 0,005 $/1K tokens (GPT-5.6 Terra), 200 M tokens coûte 1 000 $/mois. Une carte RTX 5090 (environ 6 999 $ neuve selon les annonces Tom’s Hardware, source mise à jour le 2026-12-21 ; en USD) amortie 36 mois coûte ~194 $/mois plus électricité (~50 $/mois) et refroidissement (~27 $/mois) = ~271 $/mois total. À 200 M tokens/mois, le matériel local amortit la carte en environ 8 mois (6 999 $ ÷ (1 000 $ − 77 $) = 7,6). Ce modèle ne compte que le GPU, l’électricité et le refroidissement/réseau. Il exclut la machine hôte (CPU, carte mère, RAM, alimentation, boîtier) ; l’inclure augmente le coût mensuel et le point mort. Seul le prix est comparé : rien ne montre que les petits modèles ouverts tenant sur une carte de 32 GB égalent la qualité de GPT-5.6 Terra, et nous n’avons pas mesuré le débit.'
             },
             {
               q: 'Le RGPD exige-t-il l\'IA locale pour entreprises UE ?',
@@ -609,7 +609,7 @@ de: {
             },
             {
               q: 'Quel matériel pour déploiement IA on-premises ?',
-              a: 'Petites équipes (5–20 utilisateurs) : 1× RTX 5090 (32 GB, environ 4 500–4 700 $ neuve selon les annonces InsiderLLM, source mise à jour le 2026-10-15 ; en USD) pour Llama 3.1 8B ou Mistral Small. Production (20–100 utilisateurs) : 2× RTX 5090 (64 GB, environ 9 000–9 400 $) pour Llama 3.3 70B via parallélisme tenseur (quantifié en 4 bits ; en 16 bits, les seuls poids pèsent environ 140 GB et ne tiennent pas dans 64 GB). Entreprise (100+ utilisateurs) : 4× RTX 5090 (environ 18 000–18 800 $) ou 2× A100 80GB pour concurrence élevée + RAG. Budget réseau, refroidissement et alimentations redondantes : Les nombres d’utilisateurs sont des hypothèses de planification, pas des mesures ; faites vos propres tests de charge. NVIDIA indique 575 W par RTX 5090 et au moins 1 000 W de puissance système pour un PC à une seule carte ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Ceci n\'est pas un conseil électrique ; faites vérifier circuits et alimentation par un électricien qualifié.'
+              a: 'Petites équipes (5–20 utilisateurs) : 1× RTX 5090 (32 GB, environ 6 999 $ neuve selon les annonces Tom’s Hardware, source mise à jour le 2026-12-21 ; en USD) pour Llama 3.1 8B ou Mistral Small. Production (20–100 utilisateurs) : 2× RTX 5090 (64 GB, environ 13 998 $) pour Llama 3.3 70B via parallélisme tenseur (quantifié en 4 bits ; en 16 bits, les seuls poids pèsent environ 140 GB et ne tiennent pas dans 64 GB). Entreprise (100+ utilisateurs) : 4× RTX 5090 (environ 27 996 $) ou 2× A100 80GB pour concurrence élevée + RAG. Budget réseau, refroidissement et alimentations redondantes : Les nombres d’utilisateurs sont des hypothèses de planification, pas des mesures ; faites vos propres tests de charge. NVIDIA indique 575 W par RTX 5090 et au moins 1 000 W de puissance système pour un PC à une seule carte ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Ceci n\'est pas un conseil électrique ; faites vérifier circuits et alimentation par un électricien qualifié.'
             },
             {
               q: 'Que faut-il prévoir pour HIPAA avec un LLM local ?',
@@ -688,7 +688,7 @@ de: {
             '@type': 'ListItem',
             position: 4,
             name: 'Analyse Coûts',
-            description: 'Point mort ~40–42 M tokens/mois vs GPT-5.6 Terra. Compte une RTX 5090 sur 36 mois, ~50 $/mois d’électricité et ~27 $/mois de refroidissement/réseau ; machine hôte exclue.'
+            description: 'Point mort ~54 M tokens/mois vs GPT-5.6 Terra. Compte une RTX 5090 sur 36 mois, ~50 $/mois d’électricité et ~27 $/mois de refroidissement/réseau ; machine hôte exclue.'
           }
         ]
       }
@@ -700,9 +700,9 @@ de: {
       theme: 'Advanced Techniques',
       title: '企業向けプライベート・ローカルAI：オンプレミス展開ガイド 2026',
     heroImage: '/images/private-local-ai-for-business-overview-hero-ja.webp',
-      seoTitle: '企業向けプライベートAI 2026：GDPR・HIPAA・GPU約$205/月',
+      seoTitle: '企業向けプライベートAI 2026：GDPR・HIPAA・GPU約$271/月',
       intro: 'オンプレミスでローカルLLMを運用すると、継続的なクラウドAPI費用がなくなり、推論を自社の管理下に置けます。個人データの行き先をより細かく管理するため（GDPRやHIPAAに関係します）、また継続的なAPI費用を避けるために、推論を自社インフラへ移す企業もあります。本ガイドでは展開、コンプライアンス上の検討点、実践的なビジネスユースケースを解説します。一般的な情報であり、法的助言ではありません。',
-      metaDescription: 'オンプレミスAIはGPT-5.6 Terra比で月約4,100万トークンが損益分岐。月約$205はRTX 5090・電気・冷却のみで本体PCは別。GDPR・HIPAAも解説。',
+      metaDescription: 'オンプレミスAIはGPT-5.6 Terra比で月約5,400万トークンが損益分岐。月約$271はRTX 5090・電気・冷却のみで本体PCは別。GDPR・HIPAAも解説。',
       publishDate: '2026-04-04',
       dateModified: '2026-11-28',
       leadAnswerBlock: '**オンプレミスでローカルLLMを運用すると、継続的なクラウドAPI費用がなくなり、推論を自社の管理下に置けます。個人データの行き先をより細かく管理するため、また継続的なAPI費用を避けるために、推論を自社インフラへ移す企業もあります。**',
@@ -758,10 +758,10 @@ de: {
           ],
           items: [
             '**プライバシー :** 自社インフラで推論を行えば、プロンプトと応答を外部プロバイダーに送信しなくて済みます。各コンポーネントのテレメトリーと更新設定を確認してください。HIPAA、GDPR、金融サービスに関係します。',
-            '**コスト :** トークンあたりの費用なし。ハードウェア初期投資（RTX 5090 1枚で約$4,500〜4,700から、InsiderLLM出品データ、2026-10-15）、その後はクエリごとのAPI料金はかかりませんが、電気代・冷却・保守の費用は続きます。',
+            '**コスト :** トークンあたりの費用なし。ハードウェア初期投資（RTX 5090 1枚で約$6,999から、Tom’s Hardware出品データ、2026-12-21）、その後はクエリごとのAPI料金はかかりませんが、電気代・冷却・保守の費用は続きます。',
             '**コンプライアンス :** 監査ログとデータの所在を直接管理でき、ベンダーロックインも小さくなります。コンプライアンス自体は、引き続き自社のプロセスと法的根拠に左右されます。',
             '**レイテンシ :** ローカルハードウェアでの推論 = クラウドより短いレイテンシ（最適化時）。',
-            'ローカルAIは月約4,000万トークン以上を処理する組織にとって経済的に実行可能です（下記のGPUのみのコストモデルの損益分岐点。ホストPCは含みません）。'
+            'ローカルAIは月約5,500万トークン以上を処理する組織にとって経済的に実行可能です（下記のGPUのみのコストモデルの損益分岐点。ホストPCは含みません）。'
           ]
         },
         whyLocal: {
@@ -781,7 +781,7 @@ de: {
             {
               'ファクター': 'コスト（年間、月5億トークン）',
               'クラウドAPI（GPT-5.6 Terra)': '$30,000（月5億トークン × 100万トークンあたり$5 × 12。出力が多い用途ではさらに増加）',
-              'オンプレミスAI': '$3,024〜3,096（12 × $252〜258：GPU・電気・冷却。ホストPC除く）'
+              'オンプレミスAI': '$3,852（12 × $321：GPU・電気・冷却。ホストPC除く）'
             },
             {
               'ファクター': 'レイテンシ（初期トークン）',
@@ -844,7 +844,7 @@ de: {
           title: 'オンプレミスAIがクラウドAPIより採算性が高まるのはいつか',
           rows: [
             {
-              ボリューム: '月1,000万トークン', クラウドAPI月額コスト: '$50（GPT-5.6 Terra API）', オンプレミス月額コスト: '$202〜208（GPU償却、本体除く）', '節約額': 'クラウドが安い' }, { ボリューム: '月5,000万トークン', クラウドAPI月額コスト: '$250', オンプレミス月額コスト: '$202〜208', '節約額': 'オンプレミス 17〜19% 安い' }, { ボリューム: '月2億トークン', クラウドAPI月額コスト: '$1,000', オンプレミス月額コスト: '$202〜208', '節約額': 'オンプレミス 79〜80% 安い' }, { ボリューム: '月5億トークン', クラウドAPI月額コスト: '$2,500', オンプレミス月額コスト: '$252〜258（この規模での追加容量・電気代・冷却として約$50増を想定）', '節約額': 'オンプレミス 約90% 安い' }, { ボリューム: '月10億トークン', クラウドAPI月額コスト: '$5,000', オンプレミス月額コスト: '$302〜308（この規模での追加容量・電気代・冷却として約$100増を想定）', '節約額': 'オンプレミス 約94% 安い'
+              ボリューム: '月1,000万トークン', クラウドAPI月額コスト: '$50（GPT-5.6 Terra API）', オンプレミス月額コスト: '$271（GPU償却、本体除く）', '節約額': 'クラウドが安い' }, { ボリューム: '月5,000万トークン', クラウドAPI月額コスト: '$250', オンプレミス月額コスト: '$271', '節約額': 'クラウドが安い' }, { ボリューム: '月2億トークン', クラウドAPI月額コスト: '$1,000', オンプレミス月額コスト: '$271', '節約額': 'オンプレミス 73% 安い' }, { ボリューム: '月5億トークン', クラウドAPI月額コスト: '$2,500', オンプレミス月額コスト: '$321（この規模での追加容量・電気代・冷却として約$50増を想定）', '節約額': 'オンプレミス 約87% 安い' }, { ボリューム: '月10億トークン', クラウドAPI月額コスト: '$5,000', オンプレミス月額コスト: '$371（この規模での追加容量・電気代・冷却として約$100増を想定）', '節約額': 'オンプレミス 約93% 安い'
             }
           ],
           columns: [
@@ -854,7 +854,7 @@ de: {
             '節約額'
           ],
           content: [
-            'オンプレミスコストは以下を想定 ： RTX 5090（新品 約$4,500〜4,700、[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)の出品データ、出典更新日2026-10-15。米ドル表記）36ヶ月減価償却 = 月$125〜131ハードウェア（4,500 ÷ 36 = 125.0、4,700 ÷ 36 = 130.6）。月$50電気代、月$27冷却/ネットワークを追加（本ページ独自の想定）。NVIDIAはRTX 5090のボード電力を575 Wと記載しています（[NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)）。合計 ： GPU1台でボリュームに関係なく月約$202〜208。500Mと10億の行は、追加容量の目安としてそれぞれ月約$50、約$100を加えた想定です。この増額分では2枚目のRTX 5090は賄えません。償却費だけで月$125〜131かかります（2枚の場合、追加電力を除いて合計で月$327〜339以上）。1枚で月5億〜10億トークンを処理できるかは未検証です。クラウドAPI価格は、OpenAIのGPT-5.6 Terra標準料金（短いコンテキスト、入力$2/100万、出力$12/100万。[OpenAIの料金表](https://developers.openai.com/api/docs/pricing)、2026-11-28確認。他のGPT-5.6ティアは料金が異なり、より高いSolでは損益分岐点が下がり、大幅に安いLunaでは上がります）から算出した、100万トークンあたり$5の推定混合価格（入力/出力 70/30。0.7 × $2 + 0.3 × $12 = $5.00）を使用しています。実際の混合比は入出力トークンの比率によります。採算分岐点 ： 月約4,000万〜4,200万トークン（$202〜208 ÷ 100万トークンあたり$5）。このモデルで計算するのはGPU、電気代、冷却/ネットワークのみです。ホストPC（CPU、マザーボード、RAM、電源、ケース）は含まれず、含めると月額コストと損益分岐点は上がります。これは価格のみの比較です。32 GBのカード1枚に収まる小型のオープンモデルがGPT-5.6 Terraと同等の品質であることは示されておらず、スループットも未測定です。'
+            'オンプレミスコストは以下を想定 ： RTX 5090（新品 約$6,999、[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)の出品データ、出典更新日2026-12-21。米ドル表記）36ヶ月減価償却 = 月$194ハードウェア（6,999 ÷ 36 = 194.4）。月$50電気代、月$27冷却/ネットワークを追加（本ページ独自の想定）。NVIDIAはRTX 5090のボード電力を575 Wと記載しています（[NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)）。合計 ： GPU1台でボリュームに関係なく月約$271。500Mと10億の行は、追加容量の目安としてそれぞれ月約$50、約$100を加えた想定です。この増額分では2枚目のRTX 5090は賄えません。償却費だけで月$194かかります（2枚の場合、追加電力を除いて合計で月$466以上）。1枚で月5億〜10億トークンを処理できるかは未検証です。クラウドAPI価格は、OpenAIのGPT-5.6 Terra標準料金（短いコンテキスト、入力$2/100万、出力$12/100万。[OpenAIの料金表](https://developers.openai.com/api/docs/pricing)、2026-11-28確認。他のGPT-5.6ティアは料金が異なり、より高いSolでは損益分岐点が下がり、大幅に安いLunaでは上がります）から算出した、100万トークンあたり$5の推定混合価格（入力/出力 70/30。0.7 × $2 + 0.3 × $12 = $5.00）を使用しています。実際の混合比は入出力トークンの比率によります。採算分岐点 ： 月約5,400万トークン（$271 ÷ 100万トークンあたり$5）。このモデルで計算するのはGPU、電気代、冷却/ネットワークのみです。ホストPC（CPU、マザーボード、RAM、電源、ケース）は含まれず、含めると月額コストと損益分岐点は上がります。これは価格のみの比較です。32 GBのカード1枚に収まる小型のオープンモデルがGPT-5.6 Terraと同等の品質であることは示されておらず、スループットも未測定です。'
           ],
         },
         useCases: {
@@ -885,9 +885,9 @@ de: {
           id: 'faq',
           title: '頻繁に寄せられる質問',
           faqs: [
-            { q: 'オンプレミスAIがクラウドAPIより安くなるのはいつか', a: '採算分岐点は月約4,000万〜4,200万トークン（月$202〜208 ÷ 100万トークンあたり$5）。推定の混合価格$0.005/1Kトークン（GPT-5.6 Terra）で月2億トークンは月$1,000。RTX 5090（新品 約$4,500〜4,700、InsiderLLMの出品データ、出典更新日2026-10-15。米ドル表記）36ヶ月減価償却は月約$125〜131 + 電気代月$50 + 冷却月$27 = 月約$202〜208。月2億トークンで、カード代は約5ヶ月で回収します（$4,500〜4,700 ÷ ($1,000 − $77) = 4.9〜5.1）。このモデルで計算するのはGPU、電気代、冷却/ネットワークのみです。ホストPC（CPU、マザーボード、RAM、電源、ケース）は含まれず、含めると月額コストと損益分岐点は上がります。これは価格のみの比較です。32 GBのカード1枚に収まる小型のオープンモデルがGPT-5.6 Terraと同等の品質であることは示されておらず、スループットも未測定です。' },
+            { q: 'オンプレミスAIがクラウドAPIより安くなるのはいつか', a: '採算分岐点は月約5,400万トークン（月$271 ÷ 100万トークンあたり$5）。推定の混合価格$0.005/1Kトークン（GPT-5.6 Terra）で月2億トークンは月$1,000。RTX 5090（新品 約$6,999、Tom’s Hardwareの出品データ、出典更新日2026-12-21。米ドル表記）36ヶ月減価償却は月約$194 + 電気代月$50 + 冷却月$27 = 月約$271。月2億トークンで、カード代は約8ヶ月で回収します（$6,999 ÷ ($1,000 − $77) = 7.6）。このモデルで計算するのはGPU、電気代、冷却/ネットワークのみです。ホストPC（CPU、マザーボード、RAM、電源、ケース）は含まれず、含めると月額コストと損益分岐点は上がります。これは価格のみの比較です。32 GBのカード1枚に収まる小型のオープンモデルがGPT-5.6 Terraと同等の品質であることは示されておらず、スループットも未測定です。' },
             { q: '個人情報保護法はローカルAIの利用を義務づけるか', a: '個人情報保護法は、ローカルAIを明示的には要求していません。個人データを外国にある第三者へ提供する場合の条件（第28条）や、安全管理措置などを定めています。規制の厳しい業界の一部の組織は、個人データの行き先を細かく管理するためにオンプレミス展開を選んでいます。特定の業界や当局が義務づけるかどうかは、適用される業界の規則と自社のリスク評価によります。本内容は一般的な情報であり、法的助言ではありません。資格のある専門家にご相談ください。' },
-            { q: 'オンプレミスAI展開用のハードウェア', a: '小規模チーム（5–20ユーザー）： 1× RTX 5090（32 GB、新品 約$4,500〜4,700、InsiderLLMの出品データ、出典更新日2026-10-15。米ドル表記）Llama 3.1 8B または Mistral Small 用。本番環境（20–100ユーザー）： 2× RTX 5090（64 GB、約$9,000〜9,400）テンソル並列処理経由で Llama 3.3 70B 用（4ビット量子化が前提。16ビットでは重みだけで約140 GBとなり、64 GBに収まりません）。エンタープライズ（100+ ユーザー）： 4× RTX 5090（約$18,000〜18,800）または 2× A100 80GB 高同時実行 + RAG 用。ネットワーク、冷却、冗長電源を予算化します。利用者数は実測ではなく大まかな計画上の想定のため、自社環境で負荷テストをしてください。NVIDIAはRTX 5090の電力を1枚あたり575 W、カード1枚構成のPCに必要なシステム電力を最低1,000 Wと記載しています（[NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)）。これは電気工事に関する助言ではありません。回路や電源は有資格の電気技術者に確認してもらってください。' },
+            { q: 'オンプレミスAI展開用のハードウェア', a: '小規模チーム（5–20ユーザー）： 1× RTX 5090（32 GB、新品 約$6,999、Tom’s Hardwareの出品データ、出典更新日2026-12-21。米ドル表記）Llama 3.1 8B または Mistral Small 用。本番環境（20–100ユーザー）： 2× RTX 5090（64 GB、約$13,998）テンソル並列処理経由で Llama 3.3 70B 用（4ビット量子化が前提。16ビットでは重みだけで約140 GBとなり、64 GBに収まりません）。エンタープライズ（100+ ユーザー）： 4× RTX 5090（約$27,996）または 2× A100 80GB 高同時実行 + RAG 用。ネットワーク、冷却、冗長電源を予算化します。利用者数は実測ではなく大まかな計画上の想定のため、自社環境で負荷テストをしてください。NVIDIAはRTX 5090の電力を1枚あたり575 W、カード1枚構成のPCに必要なシステム電力を最低1,000 Wと記載しています（[NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)）。これは電気工事に関する助言ではありません。回路や電源は有資格の電気技術者に確認してもらってください。' },
             { q: 'ローカルLLMでHIPAAを検討する際に何に注意すべきか', a: 'HIPAAへの対応はモデルやサーバーの特性ではなく、保護措置と契約から生まれます。ローカルLLMの一般的な対策の例： (1) 保存時（AES-256）と転送中（TLS 1.3）の暗号化、(2) リクエスト/レスポンスの監査ログ、(3) アクセス制御（ロールベース、MFA）、(4) 第三者サービスが関与する場合の事業提携契約（BAA）、(5) サーバーの物理的セキュリティ。これらは例であり、準拠への完全または保証された道筋ではありません。資格のある専門家にご相談ください。' },
             { q: 'ビジネス利用に適したオープンウェイトモデルはどれか', a: 'ビジネスデプロイメント ： Llama 3.3 70B（Meta、Llama Community License — 月間アクティブユーザー7億人未満の商用利用無料、表示義務あり）、Qwen3 32B（Alibaba、Apache 2.0）、Mistral Small 3.1 24B（Mistral AI、Apache 2.0）。小規模デプロイメント ： Llama 3.1 8B、Qwen3 8B、Phi-4 Mini 3.8B。3つのモデルファミリーはいずれも、それぞれの条件の下でライセンス料なしの商用利用を認めています。本番デプロイ前に、各モデルカードでライセンスを確認してください。' },
             { q: 'ローカルAI vs クラウドAPIのレイテンシ', a: 'OpenAIなどのクラウドAPIの初期トークンレイテンシは約200–500msとなることが多く、ネットワーク往復、待ち行列、モデル処理が含まれます（目安としての推定値で実測ではありません）。ローカルネットワーク上のvLLMオンプレミスではこの往復がなくなり、初期トークンレイテンシはモデルとハードウェアによって決まります。バッチ処理ワークロードはクラウド API レート制限排除により、オンプレミスから最も利益を得ます。' },
@@ -945,7 +945,7 @@ de: {
             '@type': 'ListItem',
             position: 4,
             name: 'コスト分析',
-            description: '採算分岐点は月約4,000万〜4,200万トークン（vs GPT-5.6 Terra）。RTX 5090の36ヶ月償却、電気代月約$50、冷却/ネットワーク月約$27で計算。ホストPCは含みません。'
+            description: '採算分岐点は月約5,400万トークン（vs GPT-5.6 Terra）。RTX 5090の36ヶ月償却、電気代月約$50、冷却/ネットワーク月約$27で計算。ホストPCは含みません。'
           }
         ]
       }
@@ -957,9 +957,9 @@ de: {
       theme: 'Advanced Techniques',
       title: '企业本地私有AI：保持数据主权与成本控制的On-Premises部署指南 2026',
     heroImage: '/images/private-local-ai-for-business-overview-hero-zh.webp',
-      seoTitle: '企业私有本地AI 2026：GDPR与HIPAA，仅GPU约$205/月',
+      seoTitle: '企业私有本地AI 2026：GDPR与HIPAA，仅GPU约$271/月',
       intro: '在本地部署LLM可以免去持续的云API费用，并让推理处于您自己的控制之下。一些企业将推理转移到自有基础设施，以便更严格地掌控个人数据的去向（涉及中国《数据安全法》、《个人信息保护法》以及GDPR、HIPAA等），同时规避持续的API成本。本指南涵盖部署、合规考量和实际业务用例。本文为一般性信息，不构成法律建议。',
-      metaDescription: '本地AI对比GPT-5.6 Terra，约月4,100万token盈亏平衡。约$205/月仅含RTX 5090、电力和冷却，不含主机。附GDPR与HIPAA要点。',
+      metaDescription: '本地AI对比GPT-5.6 Terra，约月5,400万token盈亏平衡。约$271/月仅含RTX 5090、电力和冷却，不含主机。附GDPR与HIPAA要点。',
       publishDate: '2026-04-04',
       dateModified: '2026-11-28',
       leadAnswerBlock: '**在本地部署LLM可以免去持续的云API费用，并让推理处于您自己的控制之下。一些企业将推理转移到自有基础设施，以便更严格地掌控个人数据的去向，同时规避持续的API成本。**',
@@ -1015,10 +1015,10 @@ de: {
           ],
           items: [
             '**隐私性：** 在自有基础设施上进行推理时，提示词和响应无需发送给外部提供商；请检查各组件的遥测和更新设置。与用户隐私、财务数据、医疗信息相关的应用尤其值得考虑。',
-            '**成本：** 无按token费用。一次性硬件投资（RTX 5090单卡约$4,500–4,700起，InsiderLLM挂牌数据，2026-10-15），之后没有按次API费用，但电力、冷却和维护仍有成本。',
+            '**成本：** 无按token费用。一次性硬件投资（RTX 5090单卡约$6,999起，Tom’s Hardware挂牌数据，2026-12-21），之后没有按次API费用，但电力、冷却和维护仍有成本。',
             '**合规性：** 可直接控制审计日志和数据位置，供应商锁定较低。合规本身仍取决于您自己的流程和法律依据。',
             '**延迟：** 本地硬件推理 = 低于云端的延迟（如果优化得当）。',
-            '本地AI对处理月约4,000万token以上的组织在经济上可行（见下方仅计GPU、不含主机的成本模型损益平衡点）。'
+            '本地AI对处理月约5,500万token以上的组织在经济上可行（见下方仅计GPU、不含主机的成本模型损益平衡点）。'
           ]
         },
         whyLocal: {
@@ -1038,7 +1038,7 @@ de: {
             {
               '因素': '成本（年成本，月5亿token）',
               '云API (GPT-5.6 Terra)': '$30,000（月5亿token × 每百万token $5 × 12；输出较多的工作负载会更高）',
-              '本地AI': '$3,024–3,096（12 × $252–258：GPU、电力、冷却；不含主机）'
+              '本地AI': '$3,852（12 × $321：GPU、电力、冷却；不含主机）'
             },
             {
               '因素': '延迟（首token）',
@@ -1102,7 +1102,7 @@ de: {
           title: '本地AI何时比云API更经济高效？',
           rows: [
             {
-              '量': '月1000万token', '云API成本/月': '$50（GPT-5.6 Terra API）', '本地成本/月': '$202–208（GPU摊销，不含主机）', '节省额': '云更便宜' }, { '量': '月5000万token', '云API成本/月': '$250', '本地成本/月': '$202–208', '节省额': '本地便宜17–19%' }, { '量': '月2亿token', '云API成本/月': '$1,000', '本地成本/月': '$202–208', '节省额': '本地便宜79–80%' }, { '量': '月5亿token', '云API成本/月': '$2,500', '本地成本/月': '$252–258（假设此规模下额外容量、电力和冷却约增加$50）', '节省额': '本地便宜约90%' }, { '量': '月10亿token', '云API成本/月': '$5,000', '本地成本/月': '$302–308（假设此规模下额外容量、电力和冷却约增加$100）', '节省额': '本地便宜约94%'
+              '量': '月1000万token', '云API成本/月': '$50（GPT-5.6 Terra API）', '本地成本/月': '$271（GPU摊销，不含主机）', '节省额': '云更便宜' }, { '量': '月5000万token', '云API成本/月': '$250', '本地成本/月': '$271', '节省额': '云更便宜' }, { '量': '月2亿token', '云API成本/月': '$1,000', '本地成本/月': '$271', '节省额': '本地便宜73%' }, { '量': '月5亿token', '云API成本/月': '$2,500', '本地成本/月': '$321（假设此规模下额外容量、电力和冷却约增加$50）', '节省额': '本地便宜约87%' }, { '量': '月10亿token', '云API成本/月': '$5,000', '本地成本/月': '$371（假设此规模下额外容量、电力和冷却约增加$100）', '节省额': '本地便宜约93%'
             }
           ],
           columns: [
@@ -1112,7 +1112,7 @@ de: {
             '节省额'
           ],
           content: [
-            '本地成本假设：RTX 5090（新品约$4,500–4,700，[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)挂牌数据，来源更新于2026-10-15）在36个月内摊销 = 月硬件成本$125–131（4,500 ÷ 36 = 125.0；4,700 ÷ 36 = 130.6）。加上月电力成本$50、月冷却/网络$27（本页自行假设）；NVIDIA标注RTX 5090板卡功耗为575 W（[NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)）。总计：单GPU月固定约$202–208，与量无关；5亿和10亿token两行分别按每月约$50和$100加入额外容量的示意性假设。这些增量不足以支付第二块RTX 5090：仅其摊销就需每月$125–131（两块卡合计至少每月$327–339，未计额外电费）。我们未验证单卡能否每月处理5亿至10亿token。云API定价采用估算的混合价格，约每百万token $5（输入/输出按70/30），由OpenAI的GPT-5.6 Terra标准短上下文费率（输入$2/百万、输出$12/百万，[OpenAI价格页](https://developers.openai.com/api/docs/pricing)，2026-11-28核对；其他GPT-5.6档位价格不同：Sol更贵，损益平衡用量更低；Luna便宜得多，损益平衡用量更高）计算得出（0.7 × $2 + 0.3 × $12 = $5.00）；实际混合比例取决于您的输入与输出token比例。损益平衡点：约月4,000万–4,200万token（$202–208 ÷ 每百万token $5）。该模型只计入GPU、电力和冷却/网络，不含主机（CPU、主板、内存、电源、机箱）；计入主机后，月成本和损益平衡用量都会提高。此处仅比较价格：能装入单张32 GB显卡的较小开放模型，并未被证明质量等同于GPT-5.6 Terra，我们也未测量吞吐量。'
+            '本地成本假设：RTX 5090（新品约$6,999，[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)挂牌数据，来源更新于2026-12-21）在36个月内摊销 = 月硬件成本$194（6,999 ÷ 36 = 194.4）。加上月电力成本$50、月冷却/网络$27（本页自行假设）；NVIDIA标注RTX 5090板卡功耗为575 W（[NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)）。总计：单GPU月固定约$271，与量无关；5亿和10亿token两行分别按每月约$50和$100加入额外容量的示意性假设。这些增量不足以支付第二块RTX 5090：仅其摊销就需每月$194（两块卡合计至少每月$466，未计额外电费）。我们未验证单卡能否每月处理5亿至10亿token。云API定价采用估算的混合价格，约每百万token $5（输入/输出按70/30），由OpenAI的GPT-5.6 Terra标准短上下文费率（输入$2/百万、输出$12/百万，[OpenAI价格页](https://developers.openai.com/api/docs/pricing)，2026-11-28核对；其他GPT-5.6档位价格不同：Sol更贵，损益平衡用量更低；Luna便宜得多，损益平衡用量更高）计算得出（0.7 × $2 + 0.3 × $12 = $5.00）；实际混合比例取决于您的输入与输出token比例。损益平衡点：约月5,400万token（$271 ÷ 每百万token $5）。该模型只计入GPU、电力和冷却/网络，不含主机（CPU、主板、内存、电源、机箱）；计入主机后，月成本和损益平衡用量都会提高。此处仅比较价格：能装入单张32 GB显卡的较小开放模型，并未被证明质量等同于GPT-5.6 Terra，我们也未测量吞吐量。'
           ],
         },
         useCases: {
@@ -1143,9 +1143,9 @@ de: {
           id: 'faq',
           title: '常见问题',
           faqs: [
-            { q: '本地AI何时比云API更便宜？', a: '损益平衡点约在月4,000万–4,200万token（月$202–208 ÷ 每百万token $5）。在估算的混合价格$0.005/1K token（GPT-5.6 Terra）时，月2亿token成本为$1,000。RTX 5090显卡（新品约$4,500–4,700，来自InsiderLLM挂牌数据，来源更新于2026-10-15）在36个月内摊销成本约$125–131/月，加电力$50/月，冷却$27/月 = 月约$202–208。在月2亿token时，约5个月收回显卡成本（$4,500–4,700 ÷ ($1,000 − $77) = 4.9–5.1）。该模型只计入GPU、电力和冷却/网络，不含主机（CPU、主板、内存、电源、机箱）；计入主机后，月成本和损益平衡用量都会提高。此处仅比较价格：能装入单张32 GB显卡的较小开放模型，并未被证明质量等同于GPT-5.6 Terra，我们也未测量吞吐量。' },
+            { q: '本地AI何时比云API更便宜？', a: '损益平衡点约在月5,400万token（月$271 ÷ 每百万token $5）。在估算的混合价格$0.005/1K token（GPT-5.6 Terra）时，月2亿token成本为$1,000。RTX 5090显卡（新品约$6,999，来自Tom’s Hardware挂牌数据，来源更新于2026-12-21）在36个月内摊销成本约$194/月，加电力$50/月，冷却$27/月 = 月约$271。在月2亿token时，约8个月收回显卡成本（$6,999 ÷ ($1,000 − $77) = 7.6）。该模型只计入GPU、电力和冷却/网络，不含主机（CPU、主板、内存、电源、机箱）；计入主机后，月成本和损益平衡用量都会提高。此处仅比较价格：能装入单张32 GB显卡的较小开放模型，并未被证明质量等同于GPT-5.6 Terra，我们也未测量吞吐量。' },
             { q: '数据安全法要求企业使用本地AI吗？', a: '数据安全法和个人信息保护法没有明确要求使用本地AI。它们要求对数据采取适当的保护措施，并对数据出境设有条件。一些受监管行业的组织会选择本地部署，以便严格掌控个人数据的去向。某个行业或监管机构是否要求本地部署，取决于适用的行业规则和您自己的风险评估。本文为一般性信息，不构成法律建议；请咨询合格的法律专业人士。' },
-            { q: '本地AI部署需要什么硬件？', a: '小型团队（5–20用户）：1× RTX 5090（32 GB，新品约$4,500–4,700，来自InsiderLLM挂牌数据，来源更新于2026-10-15）用于Llama 3.1 8B或Mistral Small。生产（20–100用户）：2× RTX 5090（64 GB，约$9,000–9,400）通过张量并行处理Llama 3.3 70B（需4位量化；16位下仅权重就约140 GB，无法装入64 GB）。企业（100+用户）：4× RTX 5090（约$18,000–18,800）或2× A100 80GB用于高并发 + RAG。预算网络、冷却和冗余电源：用户数只是粗略的规划假设，并非实测，请自行做压力测试。NVIDIA标注每张RTX 5090功耗575 W，单卡整机的系统电源至少需要1,000 W（[NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)）。这不是电气方面的建议；请让合格电工检查线路和供电。' },
+            { q: '本地AI部署需要什么硬件？', a: '小型团队（5–20用户）：1× RTX 5090（32 GB，新品约$6,999，来自Tom’s Hardware挂牌数据，来源更新于2026-12-21）用于Llama 3.1 8B或Mistral Small。生产（20–100用户）：2× RTX 5090（64 GB，约$13,998）通过张量并行处理Llama 3.3 70B（需4位量化；16位下仅权重就约140 GB，无法装入64 GB）。企业（100+用户）：4× RTX 5090（约$27,996）或2× A100 80GB用于高并发 + RAG。预算网络、冷却和冗余电源：用户数只是粗略的规划假设，并非实测，请自行做压力测试。NVIDIA标注每张RTX 5090功耗575 W，单卡整机的系统电源至少需要1,000 W（[NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)）。这不是电气方面的建议；请让合格电工检查线路和供电。' },
             { q: '在金融机构使用本地LLM时应考虑哪些安全措施？', a: '合规并不是某个模型或服务器自带的属性，而来自您的保护措施和合同安排。本地LLM的常见措施包括：(1) 静态数据加密（AES-256）和传输中加密（TLS 1.3），(2) 所有查询和响应的审计日志，(3) 访问控制（基于角色、MFA），(4) 物理服务器安全，(5) 事件响应计划，并定期进行安全审计。这些只是示例，并非完整或有保证的合规路径；请咨询合格的法律专业人士。' },
             { q: '哪些开放权重模型适合业务使用？', a: '业务部署：Llama 3.3 70B（Meta，Llama Community License——月活用户低于7亿时可免费商用，需署名），Qwen3 32B（Alibaba、Apache 2.0），Mistral Small 3.1 24B（Mistral AI、Apache 2.0）。小型部署：Llama 3.1 8B、Qwen3 8B、Phi-4 Mini 3.8B。三个模型系列均按各自条款允许免许可费的商业使用。生产部署前请在各模型卡上核实许可。' },
             { q: '本地AI vs 云API的延迟？', a: 'OpenAI等云API的首token延迟常见约200–500ms，其中包括网络往返、排队和模型处理时间（示意性估算，并非实测）。vLLM在本地网络中部署可省去这一往返；首token延迟取决于模型和硬件。批处理工作负载因消除API速率限制而最受本地益处。' },
@@ -1204,7 +1204,7 @@ de: {
             '@type': 'ListItem',
             position: 4,
             name: '成本分析',
-            description: '损益平衡点约月4,000万–4,200万token（对比GPT-5.6 Terra）。计入RTX 5090按36个月摊销、电力约$50/月、冷却/网络约$27/月；不含主机。'
+            description: '损益平衡点约月5,400万token（对比GPT-5.6 Terra）。计入RTX 5090按36个月摊销、电力约$50/月、冷却/网络约$27/月；不含主机。'
           }
         ]
       }
@@ -1215,9 +1215,9 @@ de: {
       theme: 'Advanced Techniques',
       title: 'IA Local Privada para Empresas: Despliegue On-Premises sin la Nube',
     heroImage: '/images/private-local-ai-for-business-overview-hero-es.webp',
-      seoTitle: 'IA on-premises 2026: GDPR, HIPAA y GPU ~$205/mes',
+      seoTitle: 'IA on-premises 2026: GDPR, HIPAA y GPU ~$271/mes',
       intro: 'Desplegar LLMs locales on-premises elimina las tarifas recurrentes de API en la nube y mantiene la inferencia bajo tu propio control. Algunas empresas trasladan la inferencia a infraestructura propia para controlar mejor adónde van los datos personales (relevante para GDPR e HIPAA) y evitar las tarifas recurrentes de la API. Esta guía cubre el despliegue, las consideraciones de cumplimiento normativo y los casos de uso empresariales prácticos. Es información general, no asesoramiento legal.',
-      metaDescription: 'IA on-premises frente a GPT-5.6 Terra: equilibrio en unos 41M tokens/mes, ~$205/mes (RTX 5090, luz y frío), sin el equipo anfitrión. GDPR e HIPAA.',
+      metaDescription: 'IA on-premises frente a GPT-5.6 Terra: equilibrio en unos 54M tokens/mes, ~$271/mes (RTX 5090, luz y frío), sin el equipo anfitrión. GDPR e HIPAA.',
       publishDate: '2026-04-04',
       dateModified: '2026-11-28',
       leadAnswerBlock: '**Desplegar LLMs locales on-premises elimina las tarifas recurrentes de API en la nube y mantiene la inferencia bajo tu propio control. Algunas empresas trasladan la inferencia a infraestructura propia para controlar mejor adónde van los datos personales y evitar las tarifas recurrentes de la API.**',
@@ -1246,10 +1246,10 @@ de: {
           ],
           items: [
             '**Privacidad:** Con inferencia en tu propia infraestructura, los prompts y las respuestas no tienen por qué enviarse a un proveedor externo; revisa la telemetría y los ajustes de actualización de cada componente. Relevante para HIPAA, GDPR y servicios financieros.',
-            '**Coste:** Sin tarifas por token de API. Inversión única en hardware (desde unos $4.500–4.700 por una RTX 5090, datos de anuncios de InsiderLLM, 2026-10-15) y después sin tarifa de API por consulta; la electricidad, la refrigeración y el mantenimiento siguen costando.',
+            '**Coste:** Sin tarifas por token de API. Inversión única en hardware (desde unos $6.999 por una RTX 5090, datos de anuncios de Tom’s Hardware, 2026-12-21) y después sin tarifa de API por consulta; la electricidad, la refrigeración y el mantenimiento siguen costando.',
             '**Cumplimiento:** Control directo de los registros de auditoría y de la ubicación de los datos, menor dependencia de proveedor. El cumplimiento en sí sigue dependiendo de tus propios procesos y de tu base legal.',
             '**Velocidad:** La inferencia en hardware local = menor latencia que la nube (si está bien optimizada).',
-            'La IA on-premises es económicamente viable para organizaciones que procesan más de unos 40M tokens/mes (el punto de equilibrio del modelo de costes de abajo, que cuenta la GPU pero no el equipo anfitrión).',
+            'La IA on-premises es económicamente viable para organizaciones que procesan más de unos 55M tokens/mes (el punto de equilibrio del modelo de costes de abajo, que cuenta la GPU pero no el equipo anfitrión).',
           ],
         },
         whyLocal: {
@@ -1258,7 +1258,7 @@ de: {
           rows: [
             { 'Factor': 'Privacidad de datos', 'API nube (GPT-5.6 Terra)': 'Los datos se envían a los servidores de OpenAI', 'IA on-premises': 'Los datos de inferencia permanecen en tu red si se configura en consecuencia' },
             { 'Factor': 'Cumplimiento', 'API nube (GPT-5.6 Terra)': 'Compartida; auditoría según proveedor y plan', 'IA on-premises': 'Control directo de auditoría y ubicación de datos; el cumplimiento sigue siendo tuyo' },
-            { 'Factor': 'Coste (anual, 500M tok/mes)', 'API nube (GPT-5.6 Terra)': '$30.000 (500M tokens × $5 por 1M × 12; más con cargas con mucha salida)', 'IA on-premises': '$3.024–3.096 (12 × $252–258: GPU, luz, frío; sin equipo anfitrión)' },
+            { 'Factor': 'Coste (anual, 500M tok/mes)', 'API nube (GPT-5.6 Terra)': '$30.000 (500M tokens × $5 por 1M × 12; más con cargas con mucha salida)', 'IA on-premises': '$3.852 (12 × $321: GPU, luz, frío; sin equipo anfitrión)' },
             { 'Factor': 'Latencia (primer token)', 'API nube (GPT-5.6 Terra)': '200–500ms (estimación orientativa)', 'IA on-premises': '50–150ms (red local; estimación orientativa)' },
             { 'Factor': 'Elección de modelo', 'API nube (GPT-5.6 Terra)': 'Los modelos propios del proveedor', 'IA on-premises': 'Cualquier modelo abierto (Llama, Qwen, Mistral, Gemma)' },
             { 'Factor': 'Límites de tasa', 'API nube (GPT-5.6 Terra)': 'A menudo cientos o miles de solicitudes por minuto según el nivel (orientativo)', 'IA on-premises': 'Sin cuota del proveedor; limita el hardware' },
@@ -1299,15 +1299,15 @@ de: {
           id: 'cost-analysis',
           title: '¿Cuándo resulta más rentable la IA on-premises que las APIs en la nube?',
           rows: [
-            { 'Volumen': '10M tokens/mes', 'Coste API nube/mes': '$50 (API GPT-5.6 Terra)', 'Coste on-premises/mes': '$202–208 (GPU amortizada, sin equipo)', 'Ahorro': 'La nube es más barata' },
-            { 'Volumen': '50M tokens/mes', 'Coste API nube/mes': '$250', 'Coste on-premises/mes': '$202–208', 'Ahorro': 'On-prem un 17–19% más barato' },
-            { 'Volumen': '200M tokens/mes', 'Coste API nube/mes': '$1.000', 'Coste on-premises/mes': '$202–208', 'Ahorro': 'On-prem un 79–80% más barato' },
-            { 'Volumen': '500M tokens/mes', 'Coste API nube/mes': '$2.500', 'Coste on-premises/mes': '$252–258 (supone unos $50 más por capacidad extra, electricidad y refrigeración a este volumen)', 'Ahorro': 'On-prem un 90% más barato aprox.' },
-            { 'Volumen': '1.000M tokens/mes', 'Coste API nube/mes': '$5.000', 'Coste on-premises/mes': '$302–308 (supone unos $100 más por capacidad extra, electricidad y refrigeración a este volumen)', 'Ahorro': 'On-prem un 94% más barato aprox.' },
+            { 'Volumen': '10M tokens/mes', 'Coste API nube/mes': '$50 (API GPT-5.6 Terra)', 'Coste on-premises/mes': '$271 (GPU amortizada, sin equipo)', 'Ahorro': 'La nube es más barata' },
+            { 'Volumen': '50M tokens/mes', 'Coste API nube/mes': '$250', 'Coste on-premises/mes': '$271', 'Ahorro': 'La nube es más barata' },
+            { 'Volumen': '200M tokens/mes', 'Coste API nube/mes': '$1.000', 'Coste on-premises/mes': '$271', 'Ahorro': 'On-prem un 73% más barato' },
+            { 'Volumen': '500M tokens/mes', 'Coste API nube/mes': '$2.500', 'Coste on-premises/mes': '$321 (supone unos $50 más por capacidad extra, electricidad y refrigeración a este volumen)', 'Ahorro': 'On-prem un 87% más barato aprox.' },
+            { 'Volumen': '1.000M tokens/mes', 'Coste API nube/mes': '$5.000', 'Coste on-premises/mes': '$371 (supone unos $100 más por capacidad extra, electricidad y refrigeración a este volumen)', 'Ahorro': 'On-prem un 93% más barato aprox.' },
           ],
           columns: ['Volumen', 'Coste API nube/mes', 'Coste on-premises/mes', 'Ahorro'],
           content: [
-            'El coste on-premises asume: 1× RTX 5090 (unos $4.500–4.700 nueva, datos de anuncios de [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fuente actualizada el 2026-10-15) amortizado en 36 meses = $125–131/mes en hardware (4.500 ÷ 36 = 125,0; 4.700 ÷ 36 = 130,6). Añade $50/mes de electricidad (media EE. UU.) y $27/mes de refrigeración/red, supuestos propios de esta página; NVIDIA indica 575 W de potencia de placa para la RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Total: ~$202–208/mes para una GPU independientemente del volumen; las filas de 500M y 1.000M añaden unos $50 y $100 al mes como supuestos orientativos de capacidad extra. Estos incrementos no cubren una segunda RTX 5090, cuya amortización sola cuesta $125–131/mes (al menos $327–339/mes en total con dos tarjetas, sin la electricidad extra). No hemos comprobado que una tarjeta pueda atender 500M–1.000M de tokens al mes. El precio de API en la nube usa un precio mixto estimado de $5 por 1M de tokens (70/30 entrada/salida), calculado a partir de las tarifas estándar (contexto corto) de OpenAI para GPT-5.6 Terra, $2/1M de entrada y $12/1M de salida ([precios de OpenAI](https://developers.openai.com/api/docs/pricing), consultados el 2026-11-28; 0,7 × $2 + 0,3 × $12 = $5,00). Otros niveles de GPT-5.6 tienen otros precios (Sol es más caro, lo que reduce el volumen de equilibrio; Luna es mucho más barato, lo que lo eleva); tu mezcla real depende de tu proporción de tokens de entrada y salida. Punto de equilibrio: ~40–42M tokens/mes ($202–208 ÷ $5 por 1M de tokens). Este modelo solo cuenta la GPU, la electricidad y la refrigeración/red. No incluye el equipo anfitrión (CPU, placa base, RAM, fuente, caja); al incluirlo suben el coste mensual y el punto de equilibrio. Solo se compara el precio: no está demostrado que los modelos abiertos más pequeños que caben en una tarjeta de 32 GB igualen la calidad de GPT-5.6 Terra, y no hemos medido el rendimiento. Los precios en tu país pueden variar según impuestos locales.',
+            'El coste on-premises asume: 1× RTX 5090 (unos $6.999 nueva, datos de anuncios de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), fuente actualizada el 2026-12-21) amortizado en 36 meses = $194/mes en hardware (6.999 ÷ 36 = 194,4). Añade $50/mes de electricidad (media EE. UU.) y $27/mes de refrigeración/red, supuestos propios de esta página; NVIDIA indica 575 W de potencia de placa para la RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Total: ~$271/mes para una GPU independientemente del volumen; las filas de 500M y 1.000M añaden unos $50 y $100 al mes como supuestos orientativos de capacidad extra. Estos incrementos no cubren una segunda RTX 5090, cuya amortización sola cuesta $194/mes (al menos $466/mes en total con dos tarjetas, sin la electricidad extra). No hemos comprobado que una tarjeta pueda atender 500M–1.000M de tokens al mes. El precio de API en la nube usa un precio mixto estimado de $5 por 1M de tokens (70/30 entrada/salida), calculado a partir de las tarifas estándar (contexto corto) de OpenAI para GPT-5.6 Terra, $2/1M de entrada y $12/1M de salida ([precios de OpenAI](https://developers.openai.com/api/docs/pricing), consultados el 2026-11-28; 0,7 × $2 + 0,3 × $12 = $5,00). Otros niveles de GPT-5.6 tienen otros precios (Sol es más caro, lo que reduce el volumen de equilibrio; Luna es mucho más barato, lo que lo eleva); tu mezcla real depende de tu proporción de tokens de entrada y salida. Punto de equilibrio: ~54M tokens/mes ($271 ÷ $5 por 1M de tokens). Este modelo solo cuenta la GPU, la electricidad y la refrigeración/red. No incluye el equipo anfitrión (CPU, placa base, RAM, fuente, caja); al incluirlo suben el coste mensual y el punto de equilibrio. Solo se compara el precio: no está demostrado que los modelos abiertos más pequeños que caben en una tarjeta de 32 GB igualen la calidad de GPT-5.6 Terra, y no hemos medido el rendimiento. Los precios en tu país pueden variar según impuestos locales.',
           ],
         },
         useCases: {
@@ -1340,7 +1340,7 @@ de: {
           faqs: [
             {
               q: '¿Cuándo resulta más barata la IA on-premises que las APIs en la nube?',
-              a: 'El punto de equilibrio se alcanza aproximadamente en 40–42M tokens/mes ($202–208 ÷ $5 por 1M de tokens). Con un precio mixto estimado de $0,005 por 1K tokens (GPT-5.6 Terra), 200M tokens cuestan $1.000/mes. Una tarjeta RTX 5090 (de unos $4.500–4.700 nueva, datos de anuncios de [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fuente actualizada el 2026-10-15) amortizada en 36 meses cuesta unos $125–131/mes más electricidad ($50/mes) y refrigeración ($27/mes) = unos $202–208/mes en total. A 200M tokens/mes, el hardware local amortiza la tarjeta en unos 5 meses ($4.500–4.700 ÷ ($1.000 − $77) = 4,9–5,1). Este modelo solo cuenta la GPU, la electricidad y la refrigeración/red. No incluye el equipo anfitrión (CPU, placa base, RAM, fuente, caja); al incluirlo suben el coste mensual y el punto de equilibrio. Solo se compara el precio: no está demostrado que los modelos abiertos más pequeños que caben en una tarjeta de 32 GB igualen la calidad de GPT-5.6 Terra, y no hemos medido el rendimiento.',
+              a: 'El punto de equilibrio se alcanza aproximadamente en 54M tokens/mes ($271 ÷ $5 por 1M de tokens). Con un precio mixto estimado de $0,005 por 1K tokens (GPT-5.6 Terra), 200M tokens cuestan $1.000/mes. Una tarjeta RTX 5090 (de unos $6.999 nueva, datos de anuncios de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), fuente actualizada el 2026-12-21) amortizada en 36 meses cuesta unos $194/mes más electricidad ($50/mes) y refrigeración ($27/mes) = unos $271/mes en total. A 200M tokens/mes, el hardware local amortiza la tarjeta en unos 8 meses ($6.999 ÷ ($1.000 − $77) = 7,6). Este modelo solo cuenta la GPU, la electricidad y la refrigeración/red. No incluye el equipo anfitrión (CPU, placa base, RAM, fuente, caja); al incluirlo suben el coste mensual y el punto de equilibrio. Solo se compara el precio: no está demostrado que los modelos abiertos más pequeños que caben en una tarjeta de 32 GB igualen la calidad de GPT-5.6 Terra, y no hemos medido el rendimiento.',
             },
             {
               q: '¿Exige el GDPR que las empresas de la UE usen IA local?',
@@ -1348,7 +1348,7 @@ de: {
             },
             {
               q: '¿Qué hardware necesito para un despliegue de IA on-premises?',
-              a: 'Equipos pequeños (5–20 usuarios): 1× RTX 5090 (32 GB, unos $4.500–4.700 nueva según los datos de anuncios de [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fuente actualizada el 2026-10-15) para Llama 3.1 8B o Mistral Small. Producción (20–100 usuarios): 2× RTX 5090 (64 GB, unos $9.000–9.400) para Llama 3.3 70B mediante paralelismo tensorial (cuantizado a 4 bits; en 16 bits solo los pesos ocupan unos 140 GB y no caben en 64 GB). Empresa (100+ usuarios): 4× RTX 5090 (unos $18.000–18.800) o 2× A100 80GB para alta concurrencia + RAG. Presupuesta también red, refrigeración y fuentes de alimentación redundantes: Las cifras de usuarios son supuestos de planificación, no mediciones; haz tu propia prueba de carga. NVIDIA indica 575 W por cada RTX 5090 y al menos 1.000 W de potencia de sistema para un PC con una sola tarjeta ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Esto no es asesoramiento eléctrico; haz que un electricista cualificado revise los circuitos y la alimentación.',
+              a: 'Equipos pequeños (5–20 usuarios): 1× RTX 5090 (32 GB, unos $6.999 nueva según los datos de anuncios de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), fuente actualizada el 2026-12-21) para Llama 3.1 8B o Mistral Small. Producción (20–100 usuarios): 2× RTX 5090 (64 GB, unos $13.998) para Llama 3.3 70B mediante paralelismo tensorial (cuantizado a 4 bits; en 16 bits solo los pesos ocupan unos 140 GB y no caben en 64 GB). Empresa (100+ usuarios): 4× RTX 5090 (unos $27.996) o 2× A100 80GB para alta concurrencia + RAG. Presupuesta también red, refrigeración y fuentes de alimentación redundantes: Las cifras de usuarios son supuestos de planificación, no mediciones; haz tu propia prueba de carga. NVIDIA indica 575 W por cada RTX 5090 y al menos 1.000 W de potencia de sistema para un PC con una sola tarjeta ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Esto no es asesoramiento eléctrico; haz que un electricista cualificado revise los circuitos y la alimentación.',
             },
             {
               q: '¿Qué debo tener en cuenta sobre HIPAA al usar un LLM local?',
@@ -1423,7 +1423,7 @@ de: {
             '@type': 'ListItem',
             position: 4,
             name: 'Análisis de costes',
-            description: 'Equilibrio cerca de 40–42M tokens/mes frente a GPT-5.6 Terra. Cuenta una RTX 5090 a 36 meses, ~$50/mes de electricidad y ~$27/mes de refrigeración/red; sin el equipo anfitrión.',
+            description: 'Equilibrio cerca de 54M tokens/mes frente a GPT-5.6 Terra. Cuenta una RTX 5090 a 36 meses, ~$50/mes de electricidad y ~$27/mes de refrigeración/red; sin el equipo anfitrión.',
           },
         ],
       },
@@ -1434,9 +1434,9 @@ de: {
       theme: 'Advanced Techniques',
       title: 'الذكاء الاصطناعي المحلي الخاص للشركات: نشر في الموقع دون السحابة',
     heroImage: '/images/private-local-ai-for-business-overview-hero-ar.webp',
-      seoTitle: 'الذكاء الاصطناعي في الموقع للشركات: البطاقة ~⁨205⁩ دولارًا/شهر',
+      seoTitle: 'الذكاء الاصطناعي في الموقع للشركات: البطاقة ~⁨271⁩ دولارًا/شهر',
       intro: 'تشغيل نماذج LLM المحلية في الموقع يلغي الرسوم المتكررة لواجهات API السحابية ويُبقي الاستدلال تحت تحكمك. تنقل بعض الشركات الاستدلال إلى بنية تحتية خاصة بها لتتحكم بدقة أكبر في وجهة البيانات الشخصية (وهو أمر ذو صلة بـ GDPR وHIPAA) ولتجنّب الرسوم المتكررة لـ API. يغطي هذا الدليل النشر واعتبارات الامتثال التنظيمي وحالات استخدام الأعمال العملية. هذه معلومات عامة وليست استشارة قانونية.',
-      metaDescription: 'التعادل قرب 41 مليون token/شهر مقابل GPT-5.6 Terra: نحو 205 دولارات/شهر لبطاقة RTX 5090 والكهرباء والتبريد، دون الحاسوب المضيف.',
+      metaDescription: 'التعادل قرب 54 مليون token/شهر مقابل GPT-5.6 Terra: نحو 271 دولارًا/شهر لبطاقة RTX 5090 والكهرباء والتبريد، دون الحاسوب المضيف.',
       publishDate: '2026-04-04',
       dateModified: '2026-11-28',
       leadAnswerBlock: '**تشغيل نماذج LLM المحلية في الموقع يلغي الرسوم المتكررة لواجهات API السحابية ويُبقي الاستدلال تحت تحكمك. تنقل بعض الشركات الاستدلال إلى بنية تحتية خاصة بها لتتحكم بدقة أكبر في وجهة البيانات الشخصية ولتجنّب الرسوم المتكررة لـ API.**',
@@ -1465,10 +1465,10 @@ de: {
           ],
           items: [
             '**الخصوصية:** عند تشغيل الاستدلال على بنيتك التحتية، لا يلزم إرسال الأوامر والردود إلى مزوّد خارجي؛ تحقق من القياس عن بُعد (telemetry) وإعدادات التحديث لكل مكوّن. ذو صلة بالقطاعات الصحية والمالية والحكومية.',
-            '**التكلفة:** بلا رسوم لكل token لـ API. استثمار عتاد لمرة واحدة (بدءًا من نحو 4,500–4,700 دولار لبطاقة RTX 5090 واحدة، بيانات إعلانات InsiderLLM، 2026-10-15) ثم لا رسوم API لكل استعلام، لكن تبقى تكاليف الكهرباء والتبريد والصيانة.',
+            '**التكلفة:** بلا رسوم لكل token لـ API. استثمار عتاد لمرة واحدة (بدءًا من نحو 6,999 دولار لبطاقة RTX 5090 واحدة، بيانات إعلانات Tom’s Hardware، 2026-12-21) ثم لا رسوم API لكل استعلام، لكن تبقى تكاليف الكهرباء والتبريد والصيانة.',
             '**الامتثال:** تحكم مباشر في سجلات التدقيق وموقع البيانات، وارتباط أقل بمزوّد. يظل الامتثال نفسه معتمدًا على إجراءاتك وأساسك النظامي.',
             '**السرعة:** الاستدلال على عتاد محلي = زمن استجابة أقل من السحابة (إذا حُسّن جيدًا).',
-            'الذكاء الاصطناعي في الموقع مجدٍ اقتصاديًا للمؤسسات التي تعالج أكثر من نحو 40 مليون token/شهر (نقطة التعادل في نموذج التكلفة أدناه الذي يحتسب البطاقة دون الحاسوب المضيف).',
+            'الذكاء الاصطناعي في الموقع مجدٍ اقتصاديًا للمؤسسات التي تعالج أكثر من نحو 55 مليون token/شهر (نقطة التعادل في نموذج التكلفة أدناه الذي يحتسب البطاقة دون الحاسوب المضيف).',
           ],
         },
         whyLocal: {
@@ -1477,7 +1477,7 @@ de: {
           rows: [
             { 'العامل': 'خصوصية البيانات', 'API السحابية (GPT-5.6 Terra)': 'تُرسَل البيانات لخوادم OpenAI', 'الذكاء الاصطناعي في الموقع': 'تبقى بيانات الاستدلال داخل شبكتك عند ضبط الإعدادات وفقًا لذلك' },
             { 'العامل': 'الامتثال', 'API السحابية (GPT-5.6 Terra)': 'مسؤولية مشتركة؛ التدقيق حسب المزوّد والخطة', 'الذكاء الاصطناعي في الموقع': 'تحكم مباشر في سجلات التدقيق وموقع البيانات؛ ويبقى عمل الامتثال عليك' },
-            { 'العامل': 'التكلفة (سنويًا، 500 مليون token/شهر)', 'API السحابية (GPT-5.6 Terra)': '30,000 دولار (500 مليون token × 5 دولارات لكل مليون × 12؛ أكثر مع أحمال كثيفة المخرجات)', 'الذكاء الاصطناعي في الموقع': '3,024–3,096 دولار (12 × 252–258: البطاقة والكهرباء والتبريد؛ دون المضيف)' },
+            { 'العامل': 'التكلفة (سنويًا، 500 مليون token/شهر)', 'API السحابية (GPT-5.6 Terra)': '30,000 دولار (500 مليون token × 5 دولارات لكل مليون × 12؛ أكثر مع أحمال كثيفة المخرجات)', 'الذكاء الاصطناعي في الموقع': '3,852 دولار (12 × 321: البطاقة والكهرباء والتبريد؛ دون المضيف)' },
             { 'العامل': 'زمن الاستجابة (أول token)', 'API السحابية (GPT-5.6 Terra)': '200–500 مللي ثانية (تقدير توضيحي)', 'الذكاء الاصطناعي في الموقع': '50–150 مللي ثانية (شبكة محلية؛ تقدير توضيحي)' },
             { 'العامل': 'اختيار النموذج', 'API السحابية (GPT-5.6 Terra)': 'نماذج المزوّد نفسه', 'الذكاء الاصطناعي في الموقع': 'أي نموذج مفتوح (Llama، Qwen، Mistral، Gemma)' },
             { 'العامل': 'حدود المعدل', 'API السحابية (GPT-5.6 Terra)': 'غالبًا مئات إلى آلاف الطلبات في الدقيقة حسب المستوى (توضيحي)', 'الذكاء الاصطناعي في الموقع': 'بلا حصة من المزوّد؛ والعتاد هو الحد' },
@@ -1518,15 +1518,15 @@ de: {
           id: 'cost-analysis',
           title: 'متى يكون الذكاء الاصطناعي في الموقع أكثر فعالية من حيث التكلفة من واجهات API السحابية؟',
           rows: [
-            { 'الحجم': '10 مليون token/شهر', 'تكلفة API السحابية/شهر': '50 دولارًا (API GPT-5.6 Terra)', 'تكلفة الموقع/شهر': '202–208 دولارًا (البطاقة فقط، دون المضيف)', 'التوفير': 'السحابة أرخص' },
-            { 'الحجم': '50 مليون token/شهر', 'تكلفة API السحابية/شهر': '250 دولارًا', 'تكلفة الموقع/شهر': '202–208 دولارًا', 'التوفير': 'الموقع أرخص بنسبة 17–19%' },
-            { 'الحجم': '200 مليون token/شهر', 'تكلفة API السحابية/شهر': '1,000 دولار', 'تكلفة الموقع/شهر': '202–208 دولارًا', 'التوفير': 'الموقع أرخص بنسبة 79–80%' },
-            { 'الحجم': '500 مليون token/شهر', 'تكلفة API السحابية/شهر': '2,500 دولار', 'تكلفة الموقع/شهر': '252–258 دولارًا (يفترض نحو 50 دولارًا إضافية لسعة إضافية وكهرباء وتبريد عند هذا الحجم)', 'التوفير': 'الموقع أرخص بنحو 90%' },
-            { 'الحجم': '1,000 مليون token/شهر', 'تكلفة API السحابية/شهر': '5,000 دولار', 'تكلفة الموقع/شهر': '302–308 دولارًا (يفترض نحو 100 دولار إضافية لسعة إضافية وكهرباء وتبريد عند هذا الحجم)', 'التوفير': 'الموقع أرخص بنحو 94%' },
+            { 'الحجم': '10 مليون token/شهر', 'تكلفة API السحابية/شهر': '50 دولارًا (API GPT-5.6 Terra)', 'تكلفة الموقع/شهر': '271 دولارًا (البطاقة فقط، دون المضيف)', 'التوفير': 'السحابة أرخص' },
+            { 'الحجم': '50 مليون token/شهر', 'تكلفة API السحابية/شهر': '250 دولارًا', 'تكلفة الموقع/شهر': '271 دولارًا', 'التوفير': 'السحابة أرخص' },
+            { 'الحجم': '200 مليون token/شهر', 'تكلفة API السحابية/شهر': '1,000 دولار', 'تكلفة الموقع/شهر': '271 دولارًا', 'التوفير': 'الموقع أرخص بنسبة 73%' },
+            { 'الحجم': '500 مليون token/شهر', 'تكلفة API السحابية/شهر': '2,500 دولار', 'تكلفة الموقع/شهر': '321 دولارًا (يفترض نحو 50 دولارًا إضافية لسعة إضافية وكهرباء وتبريد عند هذا الحجم)', 'التوفير': 'الموقع أرخص بنحو 87%' },
+            { 'الحجم': '1,000 مليون token/شهر', 'تكلفة API السحابية/شهر': '5,000 دولار', 'تكلفة الموقع/شهر': '371 دولارًا (يفترض نحو 100 دولار إضافية لسعة إضافية وكهرباء وتبريد عند هذا الحجم)', 'التوفير': 'الموقع أرخص بنحو 93%' },
           ],
           columns: ['الحجم', 'تكلفة API السحابية/شهر', 'تكلفة الموقع/شهر', 'التوفير'],
           content: [
-            'تفترض تكلفة الموقع: 1× RTX 5090 (نحو 4,500–4,700 دولار جديدة، بيانات إعلانات [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، المصدر محدّث في 2026-10-15) مُستهلَكة على 36 شهرًا = 125–131 دولارًا/شهر للعتاد (4,500 ÷ 36 = 125.0؛ 4,700 ÷ 36 = 130.6). أضف 50 دولارًا/شهر للكهرباء (متوسط الولايات المتحدة) و27 دولارًا/شهر للتبريد/الشبكة، وهي افتراضات هذه الصفحة؛ وتذكر NVIDIA قدرة لوحة 575 W لبطاقة RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). الإجمالي: نحو 202–208 دولارات/شهر لبطاقة GPU واحدة بغض النظر عن الحجم؛ ويضيف صفا 500 مليون ومليار token نحو 50 و100 دولار شهريًا كافتراضات توضيحية لسعة إضافية. لا تغطي هذه الزيادات بطاقة RTX 5090 ثانية، فاستهلاكها وحده 125–131 دولارًا شهريًا (327–339 دولارًا على الأقل لبطاقتين دون الكهرباء الإضافية). لم نتحقق من قدرة بطاقة واحدة على معالجة 500 مليون إلى مليار token شهريًا. يستخدم سعر API السحابي سعرًا مختلطًا تقديريًا قدره 5 دولارات لكل مليون token (70/30 إدخال/إخراج)، محسوبًا من الأسعار القياسية (سياق قصير) لنموذج GPT-5.6 Terra لدى OpenAI وهي 2 دولار/مليون إدخال و12 دولارًا/مليون إخراج ([أسعار OpenAI](https://developers.openai.com/api/docs/pricing)، تم التحقق في 2026-11-28؛ 0.7 × 2 + 0.3 × 12 = 5.00 دولارات). وتختلف أسعار فئات GPT-5.6 الأخرى (Sol أغلى فتنخفض نقطة التعادل، وLuna أرخص بكثير فترتفع)؛ ويعتمد مزيجك الفعلي على نسبة tokens الإدخال إلى الإخراج. نقطة التعادل: نحو 40–42 مليون token/شهر (202–208 ÷ 5 دولارات لكل مليون token). يحتسب هذا النموذج بطاقة GPU والكهرباء والتبريد/الشبكة فقط. ولا يشمل الحاسوب المضيف (المعالج واللوحة الأم والذاكرة ومزود الطاقة والصندوق)؛ وإضافته ترفع التكلفة الشهرية ونقطة التعادل. هذه مقارنة سعرية فقط: لم يثبت أن النماذج المفتوحة الأصغر التي تتسع على بطاقة 32 GB تعادل جودة GPT-5.6 Terra، ولم نقس معدل المعالجة. الأسعار بالدولار الأمريكي وقد تختلف في بلدك.',
+            'تفترض تكلفة الموقع: 1× RTX 5090 (نحو 6,999 دولار جديدة، بيانات إعلانات [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)، المصدر محدّث في 2026-12-21) مُستهلَكة على 36 شهرًا = 194 دولارًا/شهر للعتاد (6,999 ÷ 36 = 194.4). أضف 50 دولارًا/شهر للكهرباء (متوسط الولايات المتحدة) و27 دولارًا/شهر للتبريد/الشبكة، وهي افتراضات هذه الصفحة؛ وتذكر NVIDIA قدرة لوحة 575 W لبطاقة RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). الإجمالي: نحو 271 دولارات/شهر لبطاقة GPU واحدة بغض النظر عن الحجم؛ ويضيف صفا 500 مليون ومليار token نحو 50 و100 دولار شهريًا كافتراضات توضيحية لسعة إضافية. لا تغطي هذه الزيادات بطاقة RTX 5090 ثانية، فاستهلاكها وحده 194 دولارًا شهريًا (466 دولارًا على الأقل لبطاقتين دون الكهرباء الإضافية). لم نتحقق من قدرة بطاقة واحدة على معالجة 500 مليون إلى مليار token شهريًا. يستخدم سعر API السحابي سعرًا مختلطًا تقديريًا قدره 5 دولارات لكل مليون token (70/30 إدخال/إخراج)، محسوبًا من الأسعار القياسية (سياق قصير) لنموذج GPT-5.6 Terra لدى OpenAI وهي 2 دولار/مليون إدخال و12 دولارًا/مليون إخراج ([أسعار OpenAI](https://developers.openai.com/api/docs/pricing)، تم التحقق في 2026-11-28؛ 0.7 × 2 + 0.3 × 12 = 5.00 دولارات). وتختلف أسعار فئات GPT-5.6 الأخرى (Sol أغلى فتنخفض نقطة التعادل، وLuna أرخص بكثير فترتفع)؛ ويعتمد مزيجك الفعلي على نسبة tokens الإدخال إلى الإخراج. نقطة التعادل: نحو 54 مليون token/شهر (271 ÷ 5 دولارات لكل مليون token). يحتسب هذا النموذج بطاقة GPU والكهرباء والتبريد/الشبكة فقط. ولا يشمل الحاسوب المضيف (المعالج واللوحة الأم والذاكرة ومزود الطاقة والصندوق)؛ وإضافته ترفع التكلفة الشهرية ونقطة التعادل. هذه مقارنة سعرية فقط: لم يثبت أن النماذج المفتوحة الأصغر التي تتسع على بطاقة 32 GB تعادل جودة GPT-5.6 Terra، ولم نقس معدل المعالجة. الأسعار بالدولار الأمريكي وقد تختلف في بلدك.',
           ],
         },
         useCases: {
@@ -1559,7 +1559,7 @@ de: {
           faqs: [
             {
               q: 'متى يصبح الذكاء الاصطناعي في الموقع أرخص من واجهات API السحابية؟',
-              a: 'تُبلَغ نقطة التعادل عند نحو 40–42 مليون token/شهر (202–208 ÷ 5 دولارات لكل مليون token). بسعر مختلط تقديري قدره 0.005 دولار لكل 1K token (GPT-5.6 Terra)، تكلّف 200 مليون token 1,000 دولار/شهر. بطاقة RTX 5090 (بنحو 4,500–4,700 دولار جديدة، بيانات إعلانات [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، المصدر محدّث في 2026-10-15) مُستهلَكة على 36 شهرًا تكلّف نحو 125–131 دولارًا/شهر زائد كهرباء (50 دولارًا/شهر) وتبريد (27 دولارًا/شهر) = نحو 202–208 دولارات/شهر إجمالًا. عند 200 مليون token/شهر يسترد العتاد المحلي تكلفة البطاقة في نحو 5 أشهر (4,500–4,700 ÷ (1,000 − 77) = 4.9–5.1). يحتسب هذا النموذج بطاقة GPU والكهرباء والتبريد/الشبكة فقط. ولا يشمل الحاسوب المضيف (المعالج واللوحة الأم والذاكرة ومزود الطاقة والصندوق)؛ وإضافته ترفع التكلفة الشهرية ونقطة التعادل. هذه مقارنة سعرية فقط: لم يثبت أن النماذج المفتوحة الأصغر التي تتسع على بطاقة 32 GB تعادل جودة GPT-5.6 Terra، ولم نقس معدل المعالجة.',
+              a: 'تُبلَغ نقطة التعادل عند نحو 54 مليون token/شهر (271 ÷ 5 دولارات لكل مليون token). بسعر مختلط تقديري قدره 0.005 دولار لكل 1K token (GPT-5.6 Terra)، تكلّف 200 مليون token 1,000 دولار/شهر. بطاقة RTX 5090 (بنحو 6,999 دولار جديدة، بيانات إعلانات [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)، المصدر محدّث في 2026-12-21) مُستهلَكة على 36 شهرًا تكلّف نحو 194 دولارًا/شهر زائد كهرباء (50 دولارًا/شهر) وتبريد (27 دولارًا/شهر) = نحو 271 دولارات/شهر إجمالًا. عند 200 مليون token/شهر يسترد العتاد المحلي تكلفة البطاقة في نحو 8 أشهر (6,999 ÷ (1,000 − 77) = 7.6). يحتسب هذا النموذج بطاقة GPU والكهرباء والتبريد/الشبكة فقط. ولا يشمل الحاسوب المضيف (المعالج واللوحة الأم والذاكرة ومزود الطاقة والصندوق)؛ وإضافته ترفع التكلفة الشهرية ونقطة التعادل. هذه مقارنة سعرية فقط: لم يثبت أن النماذج المفتوحة الأصغر التي تتسع على بطاقة 32 GB تعادل جودة GPT-5.6 Terra، ولم نقس معدل المعالجة.',
             },
             {
               q: 'هل تُلزم لوائح حماية البيانات الشركات باستخدام ذكاء اصطناعي محلي؟',
@@ -1567,7 +1567,7 @@ de: {
             },
             {
               q: 'ما العتاد الذي أحتاجه لنشر ذكاء اصطناعي في الموقع؟',
-              a: 'الفِرق الصغيرة (5–20 مستخدمًا): 1× RTX 5090 (32 GB، نحو 4,500–4,700 دولار جديدة وفق بيانات إعلانات [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، المصدر محدّث في 2026-10-15) لـ Llama 3.1 8B أو Mistral Small. الإنتاج (20–100 مستخدم): 2× RTX 5090 (64 GB، نحو 9,000–9,400 دولار) لـ Llama 3.3 70B عبر التوازي التنسوري (بتكميم 4 بت؛ ففي 16 بت تبلغ الأوزان وحدها نحو 140 GB ولا تتسع في 64 GB). المؤسسة (100+ مستخدم): 4× RTX 5090 (نحو 18,000–18,800 دولار) أو 2× A100 80GB للتزامن العالي + RAG. خصّص ميزانية أيضًا للشبكة والتبريد ومصادر طاقة مكرّرة: أعداد المستخدمين افتراضات تخطيطية تقريبية وليست قياسات، فأجرِ اختبار تحميل بنفسك. تذكر NVIDIA قدرة 575 W لكل بطاقة RTX 5090 وقدرة نظام لا تقل عن 1,000 W لحاسوب ببطاقة واحدة ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). هذه ليست نصيحة كهربائية؛ اطلب من كهربائي مؤهل فحص الدوائر والتغذية.',
+              a: 'الفِرق الصغيرة (5–20 مستخدمًا): 1× RTX 5090 (32 GB، نحو 6,999 دولار جديدة وفق بيانات إعلانات [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)، المصدر محدّث في 2026-12-21) لـ Llama 3.1 8B أو Mistral Small. الإنتاج (20–100 مستخدم): 2× RTX 5090 (64 GB، نحو 13,998 دولار) لـ Llama 3.3 70B عبر التوازي التنسوري (بتكميم 4 بت؛ ففي 16 بت تبلغ الأوزان وحدها نحو 140 GB ولا تتسع في 64 GB). المؤسسة (100+ مستخدم): 4× RTX 5090 (نحو 27,996 دولار) أو 2× A100 80GB للتزامن العالي + RAG. خصّص ميزانية أيضًا للشبكة والتبريد ومصادر طاقة مكرّرة: أعداد المستخدمين افتراضات تخطيطية تقريبية وليست قياسات، فأجرِ اختبار تحميل بنفسك. تذكر NVIDIA قدرة 575 W لكل بطاقة RTX 5090 وقدرة نظام لا تقل عن 1,000 W لحاسوب ببطاقة واحدة ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). هذه ليست نصيحة كهربائية؛ اطلب من كهربائي مؤهل فحص الدوائر والتغذية.',
             },
             {
               q: 'ما الذي يجب مراعاته لحماية البيانات الصحية عند استخدام نموذج LLM محلي؟',
@@ -1641,7 +1641,7 @@ de: {
             '@type': 'ListItem',
             position: 4,
             name: 'تحليل التكاليف',
-            description: 'نقطة التعادل قرب 40–42 مليون token/شهر مقابل GPT-5.6 Terra. تشمل بطاقة RTX 5090 على 36 شهرًا ونحو 50 دولارًا/شهر للكهرباء و27 دولارًا/شهر للتبريد/الشبكة، دون الحاسوب المضيف.',
+            description: 'نقطة التعادل قرب 54 مليون token/شهر مقابل GPT-5.6 Terra. تشمل بطاقة RTX 5090 على 36 شهرًا ونحو 50 دولارًا/شهر للكهرباء و27 دولارًا/شهر للتبريد/الشبكة، دون الحاسوب المضيف.',
           },
         ],
       },
@@ -1652,9 +1652,9 @@ de: {
       theme: 'Advanced Techniques',
       title: 'IA Local Privada para Empresas: Implantação On-Premises sem a Nuvem',
     heroImage: '/images/private-local-ai-for-business-overview-hero-pt.webp',
-      seoTitle: 'IA On-Premises 2026: LGPD, HIPAA e GPU ~$205/mês',
+      seoTitle: 'IA On-Premises 2026: LGPD, HIPAA e GPU ~$271/mês',
       intro: 'Implantar LLMs locais on-premises elimina as tarifas recorrentes de API na nuvem e mantém a inferência sob o seu controle. Algumas empresas levam a inferência para infraestrutura própria para controlar melhor para onde vão os dados pessoais (relevante para LGPD, HIPAA e GDPR) e evitar as tarifas recorrentes de API. Este guia cobre implantação, considerações de conformidade regulatória e casos de uso empresariais práticos. É informação geral, não constitui aconselhamento jurídico.',
-      metaDescription: 'IA on-premises vs GPT-5.6 Terra: equilíbrio em ~41M tokens/mês, ~$205/mês (RTX 5090, energia e refrigeração), sem o servidor. Notas de LGPD e HIPAA.',
+      metaDescription: 'IA on-premises vs GPT-5.6 Terra: equilíbrio em ~54M tokens/mês, ~$271/mês (RTX 5090, energia e refrigeração), sem o servidor. Notas de LGPD e HIPAA.',
       publishDate: '2026-04-04',
       dateModified: '2026-11-28',
       leadAnswerBlock: '**Implantar LLMs locais on-premises elimina as tarifas recorrentes de API na nuvem e mantém a inferência sob o seu controle. Algumas empresas levam a inferência para infraestrutura própria para controlar melhor para onde vão os dados pessoais e evitar as tarifas recorrentes de API.**',
@@ -1683,10 +1683,10 @@ de: {
           ],
           items: [
             '**Privacidade:** Com a inferência na sua própria infraestrutura, prompts e respostas não precisam ser enviados a um provedor externo; verifique a telemetria e as configurações de atualização de cada componente. Relevante para HIPAA, LGPD e serviços financeiros.',
-            '**Custo:** Sem tarifas por token de API. Investimento em hardware (a partir de cerca de $4.500–4.700 por uma RTX 5090, dados de anúncios da InsiderLLM, 2026-10-15) e depois consultas sem custo adicional por token.',
+            '**Custo:** Sem tarifas por token de API. Investimento em hardware (a partir de cerca de $6.999 por uma RTX 5090, dados de anúncios da Tom’s Hardware, 2026-12-21) e depois consultas sem custo adicional por token.',
             '**Conformidade:** Controle direto dos logs de auditoria e da localização dos dados, menor dependência de fornecedor. A conformidade em si continua dependendo dos seus próprios processos e da sua base legal.',
             '**Velocidade:** A inferência em hardware local = menor latência que a nuvem (se bem otimizada).',
-            'A IA on-premises é economicamente viável para organizações que processam mais de cerca de 40M tokens/mês (ponto de equilíbrio do modelo de custos abaixo, que conta a GPU, não o servidor).',
+            'A IA on-premises é economicamente viável para organizações que processam mais de cerca de 55M tokens/mês (ponto de equilíbrio do modelo de custos abaixo, que conta a GPU, não o servidor).',
           ],
         },
         whyLocal: {
@@ -1695,7 +1695,7 @@ de: {
           rows: [
             { 'Fator': 'Privacidade de dados', 'API nuvem (GPT-5.6 Terra)': 'Os dados são enviados para os servidores da OpenAI', 'IA on-premises': 'Os dados de inferência ficam na sua rede quando configurado adequadamente' },
             { 'Fator': 'Conformidade', 'API nuvem (GPT-5.6 Terra)': 'Compartilhada; auditoria varia com o plano', 'IA on-premises': 'Controle direto dos logs de auditoria e da localização dos dados; o trabalho de conformidade continua com você' },
-            { 'Fator': 'Custo (anual, 500M tok/mês)', 'API nuvem (GPT-5.6 Terra)': '$30.000 (500M tokens × $5 por 1M × 12; mais com cargas pesadas em saída)', 'IA on-premises': '$3.024–3.096 (12 × $252–258: GPU, energia, frio; sem servidor)' },
+            { 'Fator': 'Custo (anual, 500M tok/mês)', 'API nuvem (GPT-5.6 Terra)': '$30.000 (500M tokens × $5 por 1M × 12; mais com cargas pesadas em saída)', 'IA on-premises': '$3.852 (12 × $321: GPU, energia, frio; sem servidor)' },
             { 'Fator': 'Latência (primeiro token)', 'API nuvem (GPT-5.6 Terra)': '200–500ms (estimativa ilustrativa)', 'IA on-premises': '50–150ms (rede local; estimativa ilustrativa)' },
             { 'Fator': 'Escolha de modelo', 'API nuvem (GPT-5.6 Terra)': 'Os modelos do próprio provedor', 'IA on-premises': 'Qualquer modelo aberto (Llama, Qwen, Mistral, Gemma)' },
             { 'Fator': 'Limites de taxa', 'API nuvem (GPT-5.6 Terra)': 'Muitas vezes centenas a milhares de requisições por minuto conforme o nível (ilustrativo)', 'IA on-premises': 'Sem cota de provedor; o hardware limita' },
@@ -1717,9 +1717,9 @@ de: {
           id: 'architecture',
           title: 'Arquitetura on-premises recomendada',
           content: [
-            '**Para equipes pequenas (5–20 usuários):** Um único servidor com RTX 5090 (32 GB VRAM) executando vLLM + um modelo de até cerca de 30–34B em Q4 (Llama 3.3 70B em Q4 precisa de ~40 GB). Custo: ~$4.500–4.700 só na placa (InsiderLLM, 2026-10-15), mais o restante do servidor, e $50–80/mês de energia.',
-            '**Para empresas médias (20–100 usuários):** Dois servidores com 2× RTX 5090 cada, Kubernetes para orquestração, Qdrant para armazenamento de vetores RAG. Custo: as 4 placas somam ~$18.000–18.800 (InsiderLLM, 2026-10-15), mais o restante dos servidores.',
-            '**Para empresas grandes (100+ usuários):** Cluster de 4–8 servidores com multi-GPU, load balancing, failover automático. Custo: depende do número de GPUs; cada RTX 5090 custa ~$4.500–4.700 (InsiderLLM, 2026-10-15), mais o restante dos servidores.',
+            '**Para equipes pequenas (5–20 usuários):** Um único servidor com RTX 5090 (32 GB VRAM) executando vLLM + um modelo de até cerca de 30–34B em Q4 (Llama 3.3 70B em Q4 precisa de ~40 GB). Custo: ~$6.999 só na placa (Tom’s Hardware, 2026-12-21), mais o restante do servidor, e $50–80/mês de energia.',
+            '**Para empresas médias (20–100 usuários):** Dois servidores com 2× RTX 5090 cada, Kubernetes para orquestração, Qdrant para armazenamento de vetores RAG. Custo: as 4 placas somam ~$27.996 (Tom’s Hardware, 2026-12-21), mais o restante dos servidores.',
+            '**Para empresas grandes (100+ usuários):** Cluster de 4–8 servidores com multi-GPU, load balancing, failover automático. Custo: depende do número de GPUs; cada RTX 5090 custa ~$6.999 (Tom’s Hardware, 2026-12-21), mais o restante dos servidores.',
             '**Energia e instalação:** A NVIDIA indica 575 W de potência por RTX 5090 e pelo menos 1.000 W de potência de sistema para um PC com uma única placa ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)); servidores com várias placas exigem dimensionamento próprio. Isto não é aconselhamento elétrico; peça a um eletricista qualificado que verifique os circuitos e a alimentação.',
             '**Pesos do modelo no exemplo:** o comando carrega uma versão AWQ de 4 bits do Llama 3.3 70B feita pela comunidade ([ficha do modelo](https://huggingface.co/ibnzterrell/Meta-Llama-3.3-70B-Instruct-AWQ-INT4)), não publicada pela Meta. A ficha indica cerca de 35 GiB de VRAM para carregar o checkpoint, sem contar o cache KV. Não a testamos; em 16 bits, os pesos do 70B (cerca de 140 GB) não cabem em 2× 32 GB.',
           ],
@@ -1731,17 +1731,17 @@ de: {
           title: 'Análise de viabilidade financeira',
           columns: ['Volume mensal', 'Custo API nuvem/mês', 'Custo on-premises/mês', 'Economia'],
           content: [
-            'O custo on-premises assume: 1× RTX 5090 (cerca de $4.500–4.700 nova, dados de anúncios da [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fonte atualizada em 2026-10-15; valores em dólares, sem conversão para R$) amortizada em 36 meses = $125–131/mês de hardware (4.500 ÷ 36 = 125,0; 4.700 ÷ 36 = 130,6). Some $50/mês de energia e $27/mês de refrigeração/rede, premissas desta página; a NVIDIA indica 575 W de potência de placa para a RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Total: cerca de $202–208/mês para uma GPU, independentemente do volume; as linhas de 500M e 1B somam cerca de $50 e $100 por mês como premissas ilustrativas de capacidade extra. Esses acréscimos não pagam uma segunda RTX 5090, cuja amortização sozinha é de $125–131/mês (pelo menos $327–339/mês no total com duas placas, sem a energia extra). Não verificamos se uma placa atende 500M–1B de tokens por mês. O preço da API na nuvem usa um preço misto estimado de $5 por 1M de tokens (70/30 entrada/saída), calculado a partir das tarifas padrão (contexto curto) da OpenAI para o GPT-5.6 Terra, $2/1M de entrada e $12/1M de saída ([preços da OpenAI](https://developers.openai.com/api/docs/pricing), consultados em 2026-11-28; 0,7 × $2 + 0,3 × $12 = $5,00). Outros níveis do GPT-5.6 têm outros preços (o Sol é mais caro, o que reduz o volume de equilíbrio; o Luna é muito mais barato, o que o eleva); sua mistura real depende da proporção entre tokens de entrada e saída. Ponto de equilíbrio: cerca de 40–42M tokens/mês ($202–208 ÷ $5 por 1M de tokens). Este modelo conta apenas a GPU, a energia e a refrigeração/rede. Ele não inclui o computador hospedeiro (CPU, placa-mãe, RAM, fonte, gabinete); incluí-lo aumenta o custo mensal e o ponto de equilíbrio. A comparação é só de preço: não está demonstrado que os modelos abertos menores que cabem em uma placa de 32 GB igualem a qualidade do GPT-5.6 Terra, e não medimos a vazão. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+            'O custo on-premises assume: 1× RTX 5090 (cerca de $6.999 nova, dados de anúncios da [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), fonte atualizada em 2026-12-21; valores em dólares, sem conversão para R$) amortizada em 36 meses = $194/mês de hardware (6.999 ÷ 36 = 194,4). Some $50/mês de energia e $27/mês de refrigeração/rede, premissas desta página; a NVIDIA indica 575 W de potência de placa para a RTX 5090 ([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). Total: cerca de $271/mês para uma GPU, independentemente do volume; as linhas de 500M e 1B somam cerca de $50 e $100 por mês como premissas ilustrativas de capacidade extra. Esses acréscimos não pagam uma segunda RTX 5090, cuja amortização sozinha é de $194/mês (pelo menos $466/mês no total com duas placas, sem a energia extra). Não verificamos se uma placa atende 500M–1B de tokens por mês. O preço da API na nuvem usa um preço misto estimado de $5 por 1M de tokens (70/30 entrada/saída), calculado a partir das tarifas padrão (contexto curto) da OpenAI para o GPT-5.6 Terra, $2/1M de entrada e $12/1M de saída ([preços da OpenAI](https://developers.openai.com/api/docs/pricing), consultados em 2026-11-28; 0,7 × $2 + 0,3 × $12 = $5,00). Outros níveis do GPT-5.6 têm outros preços (o Sol é mais caro, o que reduz o volume de equilíbrio; o Luna é muito mais barato, o que o eleva); sua mistura real depende da proporção entre tokens de entrada e saída. Ponto de equilíbrio: cerca de 54M tokens/mês ($271 ÷ $5 por 1M de tokens). Este modelo conta apenas a GPU, a energia e a refrigeração/rede. Ele não inclui o computador hospedeiro (CPU, placa-mãe, RAM, fonte, gabinete); incluí-lo aumenta o custo mensal e o ponto de equilíbrio. A comparação é só de preço: não está demonstrado que os modelos abertos menores que cabem em uma placa de 32 GB igualem a qualidade do GPT-5.6 Terra, e não medimos a vazão. Os preços no Brasil podem variar bastante devido a impostos de importação.',
           ],
           rows: [
-            { 'Volume mensal': '10M tokens/mês', 'Custo API nuvem/mês': '$50 (API GPT-5.6 Terra)', 'Custo on-premises/mês': '$202–208 (GPU amortizada, sem servidor)', 'Economia': 'Nuvem mais barata' },
-            { 'Volume mensal': '50M tokens/mês', 'Custo API nuvem/mês': '$250', 'Custo on-premises/mês': '$202–208', 'Economia': 'On-prem 17–19% mais barato' },
-            { 'Volume mensal': '200M tokens/mês', 'Custo API nuvem/mês': '$1.000', 'Custo on-premises/mês': '$202–208', 'Economia': 'On-prem 79–80% mais barato' },
-            { 'Volume mensal': '500M tokens/mês', 'Custo API nuvem/mês': '$2.500', 'Custo on-premises/mês': '$252–258 (supõe cerca de $50 a mais por capacidade extra, energia e refrigeração nesse volume)', 'Economia': 'On-prem cerca de 90% mais barato' },
-            { 'Volume mensal': '1B tokens/mês', 'Custo API nuvem/mês': '$5.000', 'Custo on-premises/mês': '$302–308 (supõe cerca de $100 a mais por capacidade extra, energia e refrigeração nesse volume)', 'Economia': 'On-prem cerca de 94% mais barato' },
+            { 'Volume mensal': '10M tokens/mês', 'Custo API nuvem/mês': '$50 (API GPT-5.6 Terra)', 'Custo on-premises/mês': '$271 (GPU amortizada, sem servidor)', 'Economia': 'Nuvem mais barata' },
+            { 'Volume mensal': '50M tokens/mês', 'Custo API nuvem/mês': '$250', 'Custo on-premises/mês': '$271', 'Economia': 'Nuvem mais barata' },
+            { 'Volume mensal': '200M tokens/mês', 'Custo API nuvem/mês': '$1.000', 'Custo on-premises/mês': '$271', 'Economia': 'On-prem 73% mais barato' },
+            { 'Volume mensal': '500M tokens/mês', 'Custo API nuvem/mês': '$2.500', 'Custo on-premises/mês': '$321 (supõe cerca de $50 a mais por capacidade extra, energia e refrigeração nesse volume)', 'Economia': 'On-prem cerca de 87% mais barato' },
+            { 'Volume mensal': '1B tokens/mês', 'Custo API nuvem/mês': '$5.000', 'Custo on-premises/mês': '$371 (supõe cerca de $100 a mais por capacidade extra, energia e refrigeração nesse volume)', 'Economia': 'On-prem cerca de 93% mais barato' },
           ],
           items: [
-            '**Ponto de equilíbrio:** cerca de 40–42M tokens/mês para uma única RTX 5090 (hardware amortizado em 36 meses a $125–131/mês, mais $50 de energia e $27 de refrigeração, dividido por $5 de API por 1M de tokens; o restante do servidor não entra e, com ele, o ponto de equilíbrio é maior). Abaixo disso, a API na nuvem tende a ser mais barata.',
+            '**Ponto de equilíbrio:** cerca de 54M tokens/mês para uma única RTX 5090 (hardware amortizado em 36 meses a $194/mês, mais $50 de energia e $27 de refrigeração, dividido por $5 de API por 1M de tokens; o restante do servidor não entra e, com ele, o ponto de equilíbrio é maior). Abaixo disso, a API na nuvem tende a ser mais barata.',
             '**Depois da amortização:** Se o hardware continuar em uso depois dos 36 meses, o custo mensal cai para energia e manutenção, e a economia tende a aumentar.',
             '**Valor oculto:** A IA on-premises também reduz a exposição a aumentos de preço da API, limites de taxa e interrupções de serviço do fornecedor.',
           ],
@@ -1776,7 +1776,7 @@ de: {
           faqs: [
             {
               q: 'Qual é o volume mínimo de tokens para justificar IA on-premises no Brasil?',
-              a: 'Pelo modelo de custos desta página, o ponto de equilíbrio fica perto de 40–42M tokens/mês ($202–208 ÷ $5 por 1M de tokens). Este modelo conta apenas a GPU, a energia e a refrigeração/rede. Ele não inclui o computador hospedeiro (CPU, placa-mãe, RAM, fonte, gabinete); incluí-lo aumenta o custo mensal e o ponto de equilíbrio. A comparação é só de preço: não está demonstrado que os modelos abertos menores que cabem em uma placa de 32 GB igualem a qualidade do GPT-5.6 Terra, e não medimos a vazão. Outros fatores podem justificar antes: conformidade com LGPD (dados pessoais sensíveis), requisitos setoriais (saúde, jurídico, financeiro), ou necessidade de operar offline.',
+              a: 'Pelo modelo de custos desta página, o ponto de equilíbrio fica perto de 54M tokens/mês ($271 ÷ $5 por 1M de tokens). Este modelo conta apenas a GPU, a energia e a refrigeração/rede. Ele não inclui o computador hospedeiro (CPU, placa-mãe, RAM, fonte, gabinete); incluí-lo aumenta o custo mensal e o ponto de equilíbrio. A comparação é só de preço: não está demonstrado que os modelos abertos menores que cabem em uma placa de 32 GB igualem a qualidade do GPT-5.6 Terra, e não medimos a vazão. Outros fatores podem justificar antes: conformidade com LGPD (dados pessoais sensíveis), requisitos setoriais (saúde, jurídico, financeiro), ou necessidade de operar offline.',
             },
             {
               q: 'IA on-premises ajuda na conformidade com a LGPD?',
@@ -1784,7 +1784,7 @@ de: {
             },
             {
               q: 'Qual hardware on-premises recomenda para uma PME brasileira?',
-              a: 'Para PMEs com 10–50 usuários: um servidor com RTX 5090 (32 GB VRAM) e 128 GB RAM. Custo: ~US$ 4.500–4.700 só na placa (InsiderLLM, 2026-10-15; valor em dólares, sem conversão para R$ — os preços no Brasil podem variar bastante devido a impostos de importação), mais o restante do servidor. Executa modelos de até cerca de 30–34B em Q4 para chat geral. No modelo de 36 meses acima, que conta só a GPU, a energia e a refrigeração/rede, o custo fica abaixo da API GPT-5.6 Terra a partir de cerca de 40–42M tokens/mês; somando o restante do servidor, o ponto de equilíbrio é maior.',
+              a: 'Para PMEs com 10–50 usuários: um servidor com RTX 5090 (32 GB VRAM) e 128 GB RAM. Custo: ~US$ 6.999 só na placa (Tom’s Hardware, 2026-12-21; valor em dólares, sem conversão para R$ — os preços no Brasil podem variar bastante devido a impostos de importação), mais o restante do servidor. Executa modelos de até cerca de 30–34B em Q4 para chat geral. No modelo de 36 meses acima, que conta só a GPU, a energia e a refrigeração/rede, o custo fica abaixo da API GPT-5.6 Terra a partir de cerca de 54M tokens/mês; somando o restante do servidor, o ponto de equilíbrio é maior.',
             },
             {
               q: 'Como garantir alta disponibilidade em ambiente on-premises?',
@@ -1812,7 +1812,7 @@ de: {
           { '@type': 'ListItem', position: 1, name: 'Seleção de hardware', description: 'Ponto de partida: 1× RTX 5090 (32 GB) para modelos menores, como 8B. Configurações maiores: 2–4× RTX 5090 ou A100 80 GB para modelos 70B quantizados em 4 bits; confirme o número de usuários simultâneos com seu próprio teste de carga.' },
           { '@type': 'ListItem', position: 2, name: 'Considerações de conformidade', description: 'LGPD: base legal, medidas de segurança, contratos, RIPD quando exigido. HIPAA: criptografia AES-256, logs de auditoria, BAA quando aplicável. SOC2: trilha de auditoria, acesso baseado em função (atestação da sua organização).' },
           { '@type': 'ListItem', position: 3, name: 'Stack de inferência', description: 'vLLM para APIs multiusuário. Kubernetes para múltiplos servidores. Qdrant para armazenamento vetorial de RAG.' },
-          { '@type': 'ListItem', position: 4, name: 'Análise de custos', description: 'Ponto de equilíbrio a partir de ~40–42M tokens/mês em comparação com GPT-5.6 Terra. Conta uma RTX 5090 em 36 meses, ~$50/mês de energia e ~$27/mês de refrigeração/rede; sem o servidor.' },
+          { '@type': 'ListItem', position: 4, name: 'Análise de custos', description: 'Ponto de equilíbrio a partir de ~54M tokens/mês em comparação com GPT-5.6 Terra. Conta uma RTX 5090 em 36 meses, ~$50/mês de energia e ~$27/mês de refrigeração/rede; sem o servidor.' },
         ],
       },
     },
@@ -1822,9 +1822,9 @@ de: {
       theme: 'Advanced Techniques',
       title: '비즈니스를 위한 프라이빗 로컬 AI: 클라우드 없이 온프레미스 배포',
     heroImage: '/images/private-local-ai-for-business-overview-hero-ko.webp',
-      seoTitle: '기업 온프레미스 AI 2026: GDPR·HIPAA, GPU 월 약 $205',
+      seoTitle: '기업 온프레미스 AI 2026: GDPR·HIPAA, GPU 월 약 $271',
       intro: '온프레미스에 로컬 LLM을 배포하면 반복적인 클라우드 API 요금이 사라지고 추론을 자체 통제 아래 둘 수 있습니다. 일부 기업은 개인정보가 어디로 전송되는지 더 엄격하게 관리하고(GDPR, HIPAA 등과 관련) 반복적인 API 요금을 줄이기 위해 추론을 자체 인프라로 옮깁니다. 이 가이드는 배포, 컴플라이언스 고려 사항, 실용적인 비즈니스 활용 사례를 다룹니다. 이 내용은 일반적인 정보이며 법률 자문이 아닙니다.',
-      metaDescription: '온프레미스 AI는 GPT-5.6 Terra 대비 월 약 4,100만 토큰에서 손익분기. 월 약 $205는 RTX 5090·전기·냉각만 포함하며 호스트 PC는 제외입니다.',
+      metaDescription: '온프레미스 AI는 GPT-5.6 Terra 대비 월 약 5,400만 토큰에서 손익분기. 월 약 $271는 RTX 5090·전기·냉각만 포함하며 호스트 PC는 제외입니다.',
       publishDate: '2026-04-04',
       dateModified: '2026-11-28',
       leadAnswerBlock: '온프레미스에 로컬 LLM을 배포하면 반복적인 클라우드 API 요금이 사라지고 추론을 자체 통제 아래 둘 수 있습니다. 일부 기업은 개인정보가 어디로 전송되는지 더 엄격하게 관리하고 반복적인 API 요금을 줄이기 위해 추론을 자체 인프라로 옮깁니다.',
@@ -1853,10 +1853,10 @@ de: {
           ],
           items: [
             '**프라이버시:** 자체 인프라에서 추론하면 프롬프트와 응답을 외부 제공업체에 전송하지 않아도 됩니다. 각 구성 요소의 텔레메트리와 업데이트 설정을 확인하십시오. HIPAA, GDPR, 금융 서비스와 관련이 있습니다.',
-            '**비용:** 토큰당 API 요금이 없습니다. 일회성 하드웨어 투자(RTX 5090 1대 기준 약 $4,500~4,700부터, InsiderLLM 매물 데이터, 2026-10-15) 이후 쿼리당 API 요금은 없지만 전기, 냉각, 유지보수 비용은 계속 발생합니다.',
+            '**비용:** 토큰당 API 요금이 없습니다. 일회성 하드웨어 투자(RTX 5090 1대 기준 약 $6,999부터, Tom’s Hardware 매물 데이터, 2026-12-21) 이후 쿼리당 API 요금은 없지만 전기, 냉각, 유지보수 비용은 계속 발생합니다.',
             '**컴플라이언스:** 감사 로그와 데이터 위치를 직접 제어할 수 있고 벤더 종속이 낮습니다. 컴플라이언스 자체는 여전히 자체 프로세스와 법적 근거에 달려 있습니다.',
             '**속도:** 로컬 하드웨어 추론 = 클라우드 대비 낮은 지연 시간(최적화 시).',
-            '온프레미스 AI는 월 약 4,000만 토큰 이상을 처리하는 조직에 경제적으로 실행 가능합니다(호스트 PC를 제외한 아래 GPU 비용 모델의 손익분기점).',
+            '온프레미스 AI는 월 약 5,500만 토큰 이상을 처리하는 조직에 경제적으로 실행 가능합니다(호스트 PC를 제외한 아래 GPU 비용 모델의 손익분기점).',
           ],
         },
         whyLocal: {
@@ -1865,7 +1865,7 @@ de: {
           rows: [
             { 'Factor': '데이터 프라이버시', 'Cloud API (GPT-5.6 Terra)': '데이터가 OpenAI 서버로 전송됨', 'On-Premises AI': '적절히 구성하면 추론 데이터가 자체 네트워크 안에 머무름' },
             { 'Factor': '컴플라이언스', 'Cloud API (GPT-5.6 Terra)': '공동 책임; 감사 기능은 제공업체와 요금제에 따라 다름', 'On-Premises AI': '감사 로그와 데이터 위치를 직접 제어; 컴플라이언스 업무는 여전히 자체 책임' },
-            { 'Factor': '비용 (연간, 월 5억 토큰)', 'Cloud API (GPT-5.6 Terra)': '$30,000 (월 5억 토큰 × 100만 토큰당 $5 × 12; 출력 비중이 큰 워크로드는 더 높음)', 'On-Premises AI': '$3,024~3,096 (12 × $252~258: GPU·전기·냉각, 호스트 PC 제외)' },
+            { 'Factor': '비용 (연간, 월 5억 토큰)', 'Cloud API (GPT-5.6 Terra)': '$30,000 (월 5억 토큰 × 100만 토큰당 $5 × 12; 출력 비중이 큰 워크로드는 더 높음)', 'On-Premises AI': '$3,852 (12 × $321: GPU·전기·냉각, 호스트 PC 제외)' },
             { 'Factor': '지연 시간 (첫 번째 토큰)', 'Cloud API (GPT-5.6 Terra)': '200~500ms (예시적 추정치)', 'On-Premises AI': '50~150ms (로컬 네트워크; 예시적 추정치)' },
             { 'Factor': '모델 선택', 'Cloud API (GPT-5.6 Terra)': '제공업체 자체 모델', 'On-Premises AI': '모든 오픈 모델 사용 가능 (Llama, Qwen, Mistral, Gemma)' },
             { 'Factor': '요청 한도', 'Cloud API (GPT-5.6 Terra)': '티어에 따라 분당 수백~수천 건 수준인 경우가 많음 (예시)', 'On-Premises AI': '제공업체 할당량 없음; 하드웨어가 한계' },
@@ -1906,15 +1906,15 @@ de: {
           id: 'cost-analysis',
           title: '온프레미스 AI가 클라우드 API 대비 비용 효율적이 되는 시점',
           rows: [
-            { 'Volume': '월 1,000만 토큰', 'Cloud API Cost/Month': '$50 (GPT-5.6 Terra API)', 'On-Premises Cost/Month': '$202~208 (GPU 상각, 본체 제외)', 'Savings': '클라우드가 저렴' },
-            { 'Volume': '월 5,000만 토큰', 'Cloud API Cost/Month': '$250', 'On-Premises Cost/Month': '$202~208', 'Savings': '온프레미스 17~19% 절감' },
-            { 'Volume': '월 2억 토큰', 'Cloud API Cost/Month': '$1,000', 'On-Premises Cost/Month': '$202~208', 'Savings': '온프레미스 79~80% 절감' },
-            { 'Volume': '월 5억 토큰', 'Cloud API Cost/Month': '$2,500', 'On-Premises Cost/Month': '$252~258 (이 규모에서 추가 용량, 전기료, 냉각에 약 $50 더 든다고 가정)', 'Savings': '온프레미스 약 90% 절감' },
-            { 'Volume': '월 10억 토큰', 'Cloud API Cost/Month': '$5,000', 'On-Premises Cost/Month': '$302~308 (이 규모에서 추가 용량, 전기료, 냉각에 약 $100 더 든다고 가정)', 'Savings': '온프레미스 약 94% 절감' },
+            { 'Volume': '월 1,000만 토큰', 'Cloud API Cost/Month': '$50 (GPT-5.6 Terra API)', 'On-Premises Cost/Month': '$271 (GPU 상각, 본체 제외)', 'Savings': '클라우드가 저렴' },
+            { 'Volume': '월 5,000만 토큰', 'Cloud API Cost/Month': '$250', 'On-Premises Cost/Month': '$271', 'Savings': '클라우드가 저렴' },
+            { 'Volume': '월 2억 토큰', 'Cloud API Cost/Month': '$1,000', 'On-Premises Cost/Month': '$271', 'Savings': '온프레미스 73% 절감' },
+            { 'Volume': '월 5억 토큰', 'Cloud API Cost/Month': '$2,500', 'On-Premises Cost/Month': '$321 (이 규모에서 추가 용량, 전기료, 냉각에 약 $50 더 든다고 가정)', 'Savings': '온프레미스 약 87% 절감' },
+            { 'Volume': '월 10억 토큰', 'Cloud API Cost/Month': '$5,000', 'On-Premises Cost/Month': '$371 (이 규모에서 추가 용량, 전기료, 냉각에 약 $100 더 든다고 가정)', 'Savings': '온프레미스 약 93% 절감' },
           ],
           columns: ['Volume', 'Cloud API Cost/Month', 'On-Premises Cost/Month', 'Savings'],
           content: [
-            '온프레미스 비용 가정: RTX 5090 1대(신품 약 $4,500~4,700, [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) 매물 데이터, 출처 갱신일 2026-10-15)를 36개월 상각 = 월 하드웨어 $125~131(4,500 ÷ 36 = 125.0, 4,700 ÷ 36 = 130.6). 전기료(미국 평균) 월 $50, 냉각/네트워킹 월 $27은 이 페이지의 자체 가정이며, NVIDIA는 RTX 5090의 보드 전력을 575 W로 명시합니다([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). 합계: GPU 1대 기준 볼륨과 무관하게 월 고정 약 $202~208이며, 5억 및 10억 토큰 행은 추가 용량에 대한 예시적 가정으로 각각 월 약 $50, 약 $100을 더했습니다. 이 증가분으로는 두 번째 RTX 5090을 충당할 수 없습니다. 상각비만 월 $125~131입니다(카드 2장이면 추가 전기료를 제외하고 합계 월 $327~339 이상). 카드 1장이 월 5억~10억 토큰을 처리할 수 있는지는 검증하지 않았습니다. 클라우드 API 가격은 OpenAI의 GPT-5.6 Terra 표준(짧은 컨텍스트) 요금(입력 100만 토큰당 $2, 출력 100만 토큰당 $12, [OpenAI 요금표](https://developers.openai.com/api/docs/pricing), 2026-11-28 확인. 다른 GPT-5.6 등급은 가격이 달라, 더 비싼 Sol은 손익분기점이 낮아지고 훨씬 저렴한 Luna는 높아집니다)으로 계산한 100만 토큰당 $5의 추정 혼합 가격(입력/출력 70/30, 0.7 × $2 + 0.3 × $12 = $5.00)을 사용합니다. 실제 혼합 비율은 입력 대 출력 토큰 비율에 따라 달라집니다. 손익분기점: 월 약 4,000만~4,200만 토큰($202~208 ÷ 100만 토큰당 $5). 이 모델은 GPU, 전기, 냉각/네트워킹만 계산합니다. 호스트 PC(CPU, 메인보드, RAM, 전원, 케이스)는 포함되지 않으며, 포함하면 월 비용과 손익분기점이 높아집니다. 이는 가격만 비교한 것입니다. 32 GB 카드 1장에 들어가는 소형 오픈 모델이 GPT-5.6 Terra와 동등한 품질이라는 근거는 없으며 처리량도 측정하지 않았습니다.',
+            '온프레미스 비용 가정: RTX 5090 1대(신품 약 $6,999, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) 매물 데이터, 출처 갱신일 2026-12-21)를 36개월 상각 = 월 하드웨어 $194(6,999 ÷ 36 = 194.4). 전기료(미국 평균) 월 $50, 냉각/네트워킹 월 $27은 이 페이지의 자체 가정이며, NVIDIA는 RTX 5090의 보드 전력을 575 W로 명시합니다([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). 합계: GPU 1대 기준 볼륨과 무관하게 월 고정 약 $271이며, 5억 및 10억 토큰 행은 추가 용량에 대한 예시적 가정으로 각각 월 약 $50, 약 $100을 더했습니다. 이 증가분으로는 두 번째 RTX 5090을 충당할 수 없습니다. 상각비만 월 $194입니다(카드 2장이면 추가 전기료를 제외하고 합계 월 $466 이상). 카드 1장이 월 5억~10억 토큰을 처리할 수 있는지는 검증하지 않았습니다. 클라우드 API 가격은 OpenAI의 GPT-5.6 Terra 표준(짧은 컨텍스트) 요금(입력 100만 토큰당 $2, 출력 100만 토큰당 $12, [OpenAI 요금표](https://developers.openai.com/api/docs/pricing), 2026-11-28 확인. 다른 GPT-5.6 등급은 가격이 달라, 더 비싼 Sol은 손익분기점이 낮아지고 훨씬 저렴한 Luna는 높아집니다)으로 계산한 100만 토큰당 $5의 추정 혼합 가격(입력/출력 70/30, 0.7 × $2 + 0.3 × $12 = $5.00)을 사용합니다. 실제 혼합 비율은 입력 대 출력 토큰 비율에 따라 달라집니다. 손익분기점: 월 약 5,400만 토큰($271 ÷ 100만 토큰당 $5). 이 모델은 GPU, 전기, 냉각/네트워킹만 계산합니다. 호스트 PC(CPU, 메인보드, RAM, 전원, 케이스)는 포함되지 않으며, 포함하면 월 비용과 손익분기점이 높아집니다. 이는 가격만 비교한 것입니다. 32 GB 카드 1장에 들어가는 소형 오픈 모델이 GPT-5.6 Terra와 동등한 품질이라는 근거는 없으며 처리량도 측정하지 않았습니다.',
           ],
         },
         useCases: {
@@ -1947,7 +1947,7 @@ de: {
           faqs: [
             {
               q: '온프레미스 AI가 클라우드 API보다 저렴해지는 시점은 언제입니까?',
-              a: '손익분기점은 월 약 4,000만~4,200만 토큰입니다(월 $202~208 ÷ 100만 토큰당 $5). 1K 토큰당 추정 혼합 가격 $0.005(GPT-5.6 Terra) 기준으로 2억 토큰은 월 $1,000입니다. RTX 5090 카드(신품 약 $4,500~4,700, [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) 매물 데이터, 출처 갱신일 2026-10-15)을 36개월 상각하면 월 약 $125~131이며, 전기료($50/월)와 냉각비($27/월)를 더하면 월 합계 약 $202~208입니다. 월 2억 토큰에서는 로컬 하드웨어가 약 5개월 내에 카드 비용을 회수합니다($4,500~4,700 ÷ ($1,000 − $77) = 4.9~5.1). 이 모델은 GPU, 전기, 냉각/네트워킹만 계산합니다. 호스트 PC(CPU, 메인보드, RAM, 전원, 케이스)는 포함되지 않으며, 포함하면 월 비용과 손익분기점이 높아집니다. 이는 가격만 비교한 것입니다. 32 GB 카드 1장에 들어가는 소형 오픈 모델이 GPT-5.6 Terra와 동등한 품질이라는 근거는 없으며 처리량도 측정하지 않았습니다.',
+              a: '손익분기점은 월 약 5,400만 토큰입니다(월 $271 ÷ 100만 토큰당 $5). 1K 토큰당 추정 혼합 가격 $0.005(GPT-5.6 Terra) 기준으로 2억 토큰은 월 $1,000입니다. RTX 5090 카드(신품 약 $6,999, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) 매물 데이터, 출처 갱신일 2026-12-21)을 36개월 상각하면 월 약 $194이며, 전기료($50/월)와 냉각비($27/월)를 더하면 월 합계 약 $271입니다. 월 2억 토큰에서는 로컬 하드웨어가 약 8개월 내에 카드 비용을 회수합니다($6,999 ÷ ($1,000 − $77) = 7.6). 이 모델은 GPU, 전기, 냉각/네트워킹만 계산합니다. 호스트 PC(CPU, 메인보드, RAM, 전원, 케이스)는 포함되지 않으며, 포함하면 월 비용과 손익분기점이 높아집니다. 이는 가격만 비교한 것입니다. 32 GB 카드 1장에 들어가는 소형 오픈 모델이 GPT-5.6 Terra와 동등한 품질이라는 근거는 없으며 처리량도 측정하지 않았습니다.',
             },
             {
               q: 'GDPR이 EU 기업에 로컬 AI 사용을 요구합니까?',
@@ -1955,7 +1955,7 @@ de: {
             },
             {
               q: '온프레미스 AI 배포에 필요한 하드웨어는 무엇입니까?',
-              a: '소규모 팀(5~20명): Llama 3.1 8B 또는 Mistral Small용 RTX 5090 1대(32GB, 신품 약 $4,500~4,700, [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) 매물 데이터, 출처 갱신일 2026-10-15). 프로덕션(20~100명): 텐서 병렬 처리로 Llama 3.3 70B 구동을 위한 RTX 5090 2대(64GB, 약 $9,000~9,400, 4비트 양자화 전제: 16비트에서는 가중치만 약 140GB여서 64GB에 들어가지 않습니다). 엔터프라이즈(100명 이상): 고동시성 + RAG용 RTX 5090 4대(약 $18,000~18,800) 또는 A100 80GB 2대. 네트워킹, 냉각, 이중 전원 공급 장치도 예산에 포함하십시오. 사용자 수는 실측이 아닌 대략적인 계획 가정이므로 직접 부하 테스트를 하십시오. NVIDIA는 RTX 5090 1장당 전력 575 W, 카드 1장 구성 PC의 시스템 전력 최소 1,000 W를 명시합니다([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). 이는 전기 관련 조언이 아니므로 자격을 갖춘 전기 기술자에게 회로와 전원을 확인받으십시오.',
+              a: '소규모 팀(5~20명): Llama 3.1 8B 또는 Mistral Small용 RTX 5090 1대(32GB, 신품 약 $6,999, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) 매물 데이터, 출처 갱신일 2026-12-21). 프로덕션(20~100명): 텐서 병렬 처리로 Llama 3.3 70B 구동을 위한 RTX 5090 2대(64GB, 약 $13,998, 4비트 양자화 전제: 16비트에서는 가중치만 약 140GB여서 64GB에 들어가지 않습니다). 엔터프라이즈(100명 이상): 고동시성 + RAG용 RTX 5090 4대(약 $27,996) 또는 A100 80GB 2대. 네트워킹, 냉각, 이중 전원 공급 장치도 예산에 포함하십시오. 사용자 수는 실측이 아닌 대략적인 계획 가정이므로 직접 부하 테스트를 하십시오. NVIDIA는 RTX 5090 1장당 전력 575 W, 카드 1장 구성 PC의 시스템 전력 최소 1,000 W를 명시합니다([NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). 이는 전기 관련 조언이 아니므로 자격을 갖춘 전기 기술자에게 회로와 전원을 확인받으십시오.',
             },
             {
               q: '로컬 LLM을 사용할 때 HIPAA와 관련해 무엇을 고려해야 합니까?',
@@ -2011,7 +2011,7 @@ de: {
           { '@type': 'ListItem', position: 1, name: '하드웨어 선택', description: '시작 구성: 8B 같은 소형 모델용 1× RTX 5090 (32 GB). 더 큰 구성: 4비트 양자화한 70B 모델용 2–4× RTX 5090 또는 A100 80 GB. 동시 사용자 수는 자체 부하 테스트로 확인하십시오.' },
           { '@type': 'ListItem', position: 2, name: '컴플라이언스 고려 사항', description: 'GDPR: 적법 근거, 처리자 계약, 보안 조치, 필요 시 DPIA. HIPAA: AES-256 암호화, 감사 로그, 해당되는 경우 BAA. SOC2: 감사 추적, 역할 기반 접근 제어(조직에 대한 인증 보고서).' },
           { '@type': 'ListItem', position: 3, name: '추론 스택', description: '멀티 유저 API를 위한 vLLM. 다중 서버를 위한 Kubernetes. RAG 벡터 저장을 위한 Qdrant.' },
-          { '@type': 'ListItem', position: 4, name: '비용 분석', description: 'GPT-5.6 Terra 대비 월 약 4,000만~4,200만 토큰에서 손익분기. RTX 5090 36개월 상각, 전기 월 약 $50, 냉각/네트워킹 월 약 $27 기준이며 호스트 PC는 제외합니다.' },
+          { '@type': 'ListItem', position: 4, name: '비용 분석', description: 'GPT-5.6 Terra 대비 월 약 5,400만 토큰에서 손익분기. RTX 5090 36개월 상각, 전기 월 약 $50, 냉각/네트워킹 월 약 $27 기준이며 호스트 PC는 제외합니다.' },
         ],
       },
     },

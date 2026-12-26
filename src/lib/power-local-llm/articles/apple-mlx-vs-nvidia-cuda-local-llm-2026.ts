@@ -82,14 +82,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Why This Comparison Matters in 2026',
-        content: '[Apple Silicon](/local-llms/apple-silicon-local-llm-guide) M5 chips offer up to 128GB of unified memory on M5 Max and up to 512GB on M5 Ultra, enough to hold large models on one machine. NVIDIA\'s RTX 5090 has 32GB of GDDR7 VRAM and sells new in US retail at about $4,500–4,700 against a $1,999 MSRP ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), checked 2026-11-27). The two architectures compete to run the same open-weight models.',
+        content: '[Apple Silicon](/local-llms/apple-silicon-local-llm-guide) M5 chips offer up to 128GB of unified memory on M5 Max and up to 512GB on M5 Ultra, enough to hold large models on one machine. NVIDIA\'s RTX 5090 has 32GB of GDDR7 VRAM and sells new in US retail at about $6,999 against a $1,999 MSRP ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), checked 2026-12-21). The two architectures compete to run the same open-weight models.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'In 2026, Apple Silicon and NVIDIA discrete GPUs represent two completely different hardware philosophies for running large language models locally.' },
           { type: 'plain-terms', text: 'With Apple, your CPU, GPU, and RAM share the same memory pool — a 128GB Mac Studio can load a 70B model in one shot. NVIDIA uses separate VRAM; a single RTX 4090 (24GB) cannot fit a 70B model at all.' },
         ],
         items: [
           'Apple M5 Max: up to 128GB unified memory shared by CPU and GPU',
-          'NVIDIA RTX 5090: 32GB GDDR7, new retail around $4,500–4,700 vs a $1,999 MSRP (InsiderLLM tracker, 2026-11-27) — highest bandwidth of the discrete GPUs compared here',
+          'NVIDIA RTX 5090: 32GB GDDR7, new retail around $6,999 vs a $1,999 MSRP (Tom’s Hardware, 2026-12-21) — highest bandwidth of the discrete GPUs compared here',
           'Llama 3 70B at [Q4_K_M quantization](/local-llms/llm-quantization-explained) needs ~43GB of memory',
           'On Apple: one device handles it. On NVIDIA: 2× RTX 4090s or [CPU offloading](/local-llms/gpu-vs-cpu-vs-apple-silicon) required',
         ],
@@ -184,14 +184,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Target Model': '7B models', 'Apple Option': 'Mac mini M6', 'Apple Cost': 'from $899 (US)', 'NVIDIA Option': 'RTX 3060 12GB + PC', 'NVIDIA Cost': 'not tracked', 'Cheaper': 'not compared' },
           { 'Target Model': '14B models', 'Apple Option': 'Mac mini M5 Pro 24GB', 'Apple Cost': 'from $1,699 (US)', 'NVIDIA Option': 'RTX 4060 Ti 16GB + PC', 'NVIDIA Cost': 'not tracked', 'Cheaper': 'not compared' },
-          { 'Target Model': '32B models', 'Apple Option': 'Mac mini M5 Pro 48GB', 'Apple Cost': 'not tracked', 'NVIDIA Option': 'RTX 5090 32GB (card alone)', 'NVIDIA Cost': '$4,500–4,700 (new, US retail)', 'Cheaper': 'not compared' },
+          { 'Target Model': '32B models', 'Apple Option': 'Mac mini M5 Pro 48GB', 'Apple Cost': 'not tracked', 'NVIDIA Option': 'RTX 5090 32GB (card alone)', 'NVIDIA Cost': '$6,999 (new, US retail)', 'Cheaper': 'not compared' },
           { 'Target Model': '70B models', 'Apple Option': 'Mac Studio M5 Max 64GB', 'Apple Cost': 'about $3,499 (US)', 'NVIDIA Option': '2× RTX 4090 (GPUs alone)', 'NVIDIA Cost': '$5,150–6,020 (used, US sold)', 'Cheaper': 'Apple (1.5–1.7×; 5,150 / 3,499 = 1.47; 6,020 / 3,499 = 1.72)' },
           { 'Target Model': '96B+ models', 'Apple Option': 'Mac Studio M5 Ultra 96GB', 'Apple Cost': 'from $5,499 (US)', 'NVIDIA Option': 'Multi-GPU build', 'NVIDIA Cost': 'not tracked', 'Cheaper': 'not compared' },
           { 'Target Model': '200B+ models', 'Apple Option': 'Mac Studio M5 Ultra 256GB', 'Apple Cost': 'not tracked', 'NVIDIA Option': 'Multi-GPU build', 'NVIDIA Cost': 'not tracked', 'Cheaper': 'not compared' },
         ],
         callouts: [
-          { type: 'tip', text: 'A 32GB RTX 5090 sells new at about $4,500–4,700 for the card alone in US retail ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), checked 2026-11-27). For budget builds, see [best budget GPUs for local LLMs](/local-llms/best-budget-gpus-local-llm).' },
-          { type: 'note', text: 'US prices. NVIDIA: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), checked 2026-11-27 (used RTX 4090: 216 eBay US sold listings, October 2026; new RTX 5090: undated retail range). Apple: [Apple\'s US starting prices](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) for Mac mini M6 ($899), Mac mini M5 Pro ($1,699), Mac Studio M5 Max ($2,499, 36GB) and M5 Ultra ($5,499, 96GB). The 64GB total is derived from upgrade prices in [Macworld\'s review](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Prices not listed are not tracked.' },
+          { type: 'tip', text: 'A 32GB RTX 5090 sells new at about $6,999 for the card alone in US retail ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), checked 2026-12-21). For budget builds, see [best budget GPUs for local LLMs](/local-llms/best-budget-gpus-local-llm).' },
+          { type: 'note', text: 'US prices. NVIDIA: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), checked 2026-11-27 (used RTX 4090: 216 eBay US sold listings, October 2026; new RTX 5090: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21). Apple: [Apple\'s US starting prices](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) for Mac mini M6 ($899), Mac mini M5 Pro ($1,699), Mac Studio M5 Max ($2,499, 36GB) and M5 Ultra ($5,499, 96GB). The 64GB total is derived from upgrade prices in [Macworld\'s review](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Prices not listed are not tracked.' },
         ],
       },
       software: {
@@ -410,7 +410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB', productName: 'RTX 4060 Ti 16GB', productCategory: 'nvidia_gpu', label: 'RTX 4060 Ti 16GB on Amazon' },
           { url: 'https://www.amazon.com/s?k=RTX+3060+12GB', productName: 'RTX 3060 12GB', productCategory: 'nvidia_gpu', label: 'RTX 3060 12GB on Amazon' },
           { url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max', productName: 'Apple Mac Studio M5 Max', productCategory: 'apple_silicon_mac', label: 'Mac Studio M5 Max on Amazon' },
-          { url: 'https://www.amazon.com/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$4,500–4,700 new retail', label: 'RTX 5090 32GB on Amazon' },
+          { url: 'https://www.amazon.com/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$6,999 new retail', label: 'RTX 5090 32GB on Amazon' },
         ],
       },
       whereToBuy: {
@@ -480,7 +480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Apple MLX Framework](https://github.com/ml-explore/mlx) — Official Apple open-source ML framework with Metal GPU acceleration for Apple Silicon.',
           '[mlx-community on Hugging Face](https://huggingface.co/mlx-community) — Pre-converted MLX format models for direct use on Apple Silicon.',
-          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Cross-platform LLM inference with llama-bench. Speed sources: [Apple Silicon scoreboard](https://github.com/ggml-org/llama.cpp/discussions/4167), [CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013). Power: [Apple Mac Studio power consumption](https://support.apple.com/en-us/102027). Prices: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [Macworld review](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). File size: [Ollama llama3.3 tags](https://ollama.com/library/llama3.3/tags).',
+          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Cross-platform LLM inference with llama-bench. Speed sources: [Apple Silicon scoreboard](https://github.com/ggml-org/llama.cpp/discussions/4167), [CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013). Power: [Apple Mac Studio power consumption](https://support.apple.com/en-us/102027). Prices: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [Macworld review](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). File size: [Ollama llama3.3 tags](https://ollama.com/library/llama3.3/tags).',
           '[Mac Studio — Apple](https://www.apple.com/mac-studio/) — M4 Max, M5 Max, and M5 Ultra specifications and pricing (M5 Ultra announced Aug 25, 2026).',
           '[Ollama](https://ollama.com) — Cross-platform inference engine for Llama, Mistral, and Qwen models via MLX and CUDA backends.',
           '[LM Studio](https://lmstudio.ai) — Desktop GUI with native MLX backend for Apple Silicon and CUDA backend for NVIDIA GPUs.',
@@ -700,14 +700,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Warum dieser Vergleich 2026 wichtig ist',
-        content: '[Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide) M5 bietet bis zu 128GB Unified Memory beim M5 Max und bis zu 512GB beim M5 Ultra, genug für große Modelle auf einem Gerät. NVIDIAs RTX 5090 hat 32GB GDDR7 VRAM und kostet neu im US-Handel rund $4.500–4.700 bei einer UVP von $1.999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), geprüft am 27.11.2026). Beide Architekturen konkurrieren um dieselben Open-Weight-Modelle.',
+        content: '[Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide) M5 bietet bis zu 128GB Unified Memory beim M5 Max und bis zu 512GB beim M5 Ultra, genug für große Modelle auf einem Gerät. NVIDIAs RTX 5090 hat 32GB GDDR7 VRAM und kostet neu im US-Handel rund $6.999 bei einer UVP von $1.999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), geprüft am 27.11.2026). Beide Architekturen konkurrieren um dieselben Open-Weight-Modelle.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Im Jahr 2026 repräsentieren Apple Silicon und NVIDIA Discrete GPUs zwei völlig unterschiedliche Hardware-Philosophien für den lokalen Betrieb großer Sprachmodelle.' },
           { type: 'plain-terms', text: 'Bei Apple teilen sich CPU, GPU und RAM denselben Speicher-Pool — ein Mac Studio mit 128GB kann ein 70B Modell auf einmal laden. NVIDIA nutzt separaten VRAM; eine einzelne RTX 4090 (24GB) kann ein 70B Modell überhaupt nicht laden.' },
         ],
         items: [
           'Apple M5 Max: bis zu 128GB Unified Memory, geteilt von CPU und GPU',
-          'NVIDIA RTX 5090: 32GB GDDR7, neu rund $4.500–4.700 (UVP $1.999; InsiderLLM-Tracker, 2026-11-27) — höchste Bandbreite der hier verglichenen diskreten GPUs',
+          'NVIDIA RTX 5090: 32GB GDDR7, neu rund $6.999 (UVP $1.999; Tom’s Hardware, 2026-12-21) — höchste Bandbreite der hier verglichenen diskreten GPUs',
           'Llama 3 70B bei Q4_K_M benötigt ~43GB Speicher',
           'Auf Apple: ein Gerät bewältigt es. Auf NVIDIA: 2× RTX 4090 oder CPU-Offloading erforderlich',
         ],
@@ -802,14 +802,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Zielmodell': '7B Modelle', 'Apple Option': 'Mac mini M6', 'Apple Preis': 'ab $899 (US)', 'NVIDIA Option': 'RTX 3060 12GB + PC', 'NVIDIA Preis': 'nicht erfasst', 'Günstiger': 'nicht verglichen' },
           { 'Zielmodell': '14B Modelle', 'Apple Option': 'Mac mini M5 Pro 24GB', 'Apple Preis': 'ab $1,699 (US)', 'NVIDIA Option': 'RTX 4060 Ti 16GB + PC', 'NVIDIA Preis': 'nicht erfasst', 'Günstiger': 'nicht verglichen' },
-          { 'Zielmodell': '32B Modelle', 'Apple Option': 'Mac mini M5 Pro 48GB', 'Apple Preis': 'nicht erfasst', 'NVIDIA Option': 'RTX 5090 32GB (nur Karte)', 'NVIDIA Preis': '$4,500–4,700 (neu, US-Handel)', 'Günstiger': 'nicht verglichen' },
+          { 'Zielmodell': '32B Modelle', 'Apple Option': 'Mac mini M5 Pro 48GB', 'Apple Preis': 'nicht erfasst', 'NVIDIA Option': 'RTX 5090 32GB (nur Karte)', 'NVIDIA Preis': '$6,999 (neu, US-Handel)', 'Günstiger': 'nicht verglichen' },
           { 'Zielmodell': '70B Modelle', 'Apple Option': 'Mac Studio M5 Max 64GB', 'Apple Preis': 'ca. $3.499 (US)', 'NVIDIA Option': '2× RTX 4090 (nur GPUs)', 'NVIDIA Preis': '$5,150–6,020 (gebraucht, US-Verkäufe)', 'Günstiger': 'Apple (1,5–1,7×; 5.150 / 3.499 = 1,47; 6.020 / 3.499 = 1,72)' },
           { 'Zielmodell': '96B+ Modelle', 'Apple Option': 'Mac Studio M5 Ultra 96GB', 'Apple Preis': 'ab $5.499 (US)', 'NVIDIA Option': 'Multi-GPU-System', 'NVIDIA Preis': 'nicht erfasst', 'Günstiger': 'nicht verglichen' },
           { 'Zielmodell': '200B+ Modelle', 'Apple Option': 'Mac Studio M5 Ultra 256GB', 'Apple Preis': 'nicht erfasst', 'NVIDIA Option': 'Multi-GPU-System', 'NVIDIA Preis': 'nicht erfasst', 'Günstiger': 'nicht verglichen' },
         ],
         callouts: [
-          { type: 'tip', text: 'Eine RTX 5090 mit 32GB kostet neu im US-Handel rund $4.500–4.700, nur die Karte ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), geprüft am 27.11.2026). Günstige Optionen finden Sie unter [günstige GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm).' },
-          { type: 'note', text: 'US-Preise, in Deutschland weichen sie ab. NVIDIA: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), geprüft am 27.11.2026 (gebrauchte RTX 4090: 216 verkaufte eBay-US-Angebote, Oktober 2026; neue RTX 5090: undatierte Handelsspanne). Apple: [US-Startpreise von Apple](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) für Mac mini M6 ($899), Mac mini M5 Pro ($1.699), Mac Studio M5 Max ($2.499, 36GB) und M5 Ultra ($5.499, 96GB). Der 64GB-Preis ist aus den Upgrade-Preisen im [Macworld-Test](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html) berechnet. Nicht genannte Preise werden nicht erfasst.' },
+          { type: 'tip', text: 'Eine RTX 5090 mit 32GB kostet neu im US-Handel rund $6.999, nur die Karte ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), geprüft am 27.11.2026). Günstige Optionen finden Sie unter [günstige GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm).' },
+          { type: 'note', text: 'US-Preise, in Deutschland weichen sie ab. NVIDIA: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), geprüft am 27.11.2026 (gebrauchte RTX 4090: 216 verkaufte eBay-US-Angebote, Oktober 2026; neue RTX 5090: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21). Apple: [US-Startpreise von Apple](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) für Mac mini M6 ($899), Mac mini M5 Pro ($1.699), Mac Studio M5 Max ($2.499, 36GB) und M5 Ultra ($5.499, 96GB). Der 64GB-Preis ist aus den Upgrade-Preisen im [Macworld-Test](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html) berechnet. Nicht genannte Preise werden nicht erfasst.' },
         ],
       },
       software: {
@@ -1022,7 +1022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.amazon.de/s?k=RTX+4060+Ti+16GB', productName: 'RTX 4060 Ti 16GB', productCategory: 'nvidia_gpu', label: 'RTX 4060 Ti 16GB bei Amazon.de' },
           { url: 'https://www.amazon.de/s?k=RTX+3060+12GB', productName: 'RTX 3060 12GB', productCategory: 'nvidia_gpu', label: 'RTX 3060 12GB bei Amazon.de' },
           { url: 'https://www.amazon.de/s?k=Mac+Studio+M5+Max', productName: 'Apple Mac Studio M5 Max', productCategory: 'apple_silicon_mac', label: 'Mac Studio M5 Max bei Amazon.de' },
-          { url: 'https://www.amazon.de/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$4.500–4.700 (Neuhandel)', label: 'RTX 5090 32GB bei Amazon.de' },
+          { url: 'https://www.amazon.de/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$6.999 (Neuhandel)', label: 'RTX 5090 32GB bei Amazon.de' },
         ],
       },
       whereToBuy: {
@@ -1088,7 +1088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Apple MLX Framework](https://github.com/ml-explore/mlx) — Offizielles Apple Open-Source ML-Framework mit Metal GPU-Beschleunigung für Apple Silicon.',
           '[mlx-community auf Hugging Face](https://huggingface.co/mlx-community) — Vorkonvertierte MLX-Format Modelle für die direkte Nutzung auf Apple Silicon.',
-          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Plattformübergreifende LLM-Inferenz mit llama-bench. Geschwindigkeiten: [Apple-Silicon-Scoreboard](https://github.com/ggml-org/llama.cpp/discussions/4167), [CUDA-Scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013). Leistung: [Apple, Stromverbrauch Mac Studio](https://support.apple.com/en-us/102027). Preise: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [Macworld-Test](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Dateigröße: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
+          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Plattformübergreifende LLM-Inferenz mit llama-bench. Geschwindigkeiten: [Apple-Silicon-Scoreboard](https://github.com/ggml-org/llama.cpp/discussions/4167), [CUDA-Scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013). Leistung: [Apple, Stromverbrauch Mac Studio](https://support.apple.com/en-us/102027). Preise: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [Macworld-Test](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Dateigröße: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
           '[Mac Studio — Apple](https://www.apple.com/de/mac-studio/) — M4 Max, M5 Max und M5 Ultra Spezifikationen und Preise (M5 Ultra angekündigt am 25. August 2026).',
           '[Ollama](https://ollama.com) — Plattformübergreifende Inferenz-Engine für Llama-, Mistral- und Qwen-Modelle via MLX und CUDA.',
           '[LM Studio](https://lmstudio.ai) — Desktop-GUI mit nativem MLX-Backend für Apple Silicon und CUDA für NVIDIA.',
@@ -1192,14 +1192,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Pourquoi cette comparaison est importante en 2026',
-        content: '[Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide) M5 propose jusqu\'à 128Go de mémoire unifiée sur M5 Max et jusqu\'à 512Go sur M5 Ultra, de quoi héberger de grands modèles sur une seule machine. La RTX 5090 de NVIDIA a 32Go de VRAM GDDR7 et se vend neuve aux États-Unis autour de $4,500–4,700, contre un prix conseillé de $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consulté le 27/11/2026). Les deux architectures se disputent les mêmes modèles à poids ouverts.',
+        content: '[Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide) M5 propose jusqu\'à 128Go de mémoire unifiée sur M5 Max et jusqu\'à 512Go sur M5 Ultra, de quoi héberger de grands modèles sur une seule machine. La RTX 5090 de NVIDIA a 32Go de VRAM GDDR7 et se vend neuve aux États-Unis autour de $6,999, contre un prix conseillé de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consulté le 27/11/2026). Les deux architectures se disputent les mêmes modèles à poids ouverts.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'En 2026, Apple Silicon et les GPU discrets NVIDIA représentent deux philosophies matérielles complètement différentes pour faire tourner des grands modèles de langage en local.' },
           { type: 'plain-terms', text: 'Avec Apple, CPU, GPU et RAM partagent le même pool mémoire — un Mac Studio 128Go peut charger un modèle 70B d\'un coup. NVIDIA utilise une VRAM séparée ; une seule RTX 4090 (24Go) ne peut pas du tout charger un modèle 70B.' },
         ],
         items: [
           'Apple M5 Max : jusqu\'à 128Go de mémoire unifiée partagée par CPU et GPU',
-          'NVIDIA RTX 5090 : 32Go GDDR7, neuf autour de $4,500–4,700 (prix conseillé $1,999 ; suivi InsiderLLM, 2026-11-27) — bande passante la plus élevée des GPU discrets comparés ici',
+          'NVIDIA RTX 5090 : 32Go GDDR7, neuf autour de $6,999 (prix conseillé $1,999 ; Tom’s Hardware, 2026-12-21) — bande passante la plus élevée des GPU discrets comparés ici',
           'Llama 3 70B en Q4_K_M nécessite ~43Go de mémoire',
           'Sur Apple : un seul appareil suffit. Sur NVIDIA : 2× RTX 4090 ou déchargement CPU requis',
         ],
@@ -1294,14 +1294,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modèle cible': 'Modèles 7B', 'Option Apple': 'Mac mini M6', 'Prix Apple': 'dès $899 (US)', 'Option NVIDIA': 'RTX 3060 12GB + PC', 'Prix NVIDIA': 'non suivi', 'Moins cher': 'non comparé' },
           { 'Modèle cible': 'Modèles 14B', 'Option Apple': 'Mac mini M5 Pro 24GB', 'Prix Apple': 'dès $1,699 (US)', 'Option NVIDIA': 'RTX 4060 Ti 16GB + PC', 'Prix NVIDIA': 'non suivi', 'Moins cher': 'non comparé' },
-          { 'Modèle cible': 'Modèles 32B', 'Option Apple': 'Mac mini M5 Pro 48GB', 'Prix Apple': 'non suivi', 'Option NVIDIA': 'RTX 5090 32GB (carte seule)', 'Prix NVIDIA': '$4,500–4,700 (neuve, détail US)', 'Moins cher': 'non comparé' },
+          { 'Modèle cible': 'Modèles 32B', 'Option Apple': 'Mac mini M5 Pro 48GB', 'Prix Apple': 'non suivi', 'Option NVIDIA': 'RTX 5090 32GB (carte seule)', 'Prix NVIDIA': '$6,999 (neuve, détail US)', 'Moins cher': 'non comparé' },
           { 'Modèle cible': 'Modèles 70B', 'Option Apple': 'Mac Studio M5 Max 64GB', 'Prix Apple': 'env. $3,499 (US)', 'Option NVIDIA': '2× RTX 4090 (GPU seuls)', 'Prix NVIDIA': '$5,150–6,020 (occasion, ventes US)', 'Moins cher': 'Apple (1.5–1.7× ; 5 150/3 499 = 1.47 ; 6 020/3 499 = 1.72)' },
           { 'Modèle cible': 'Modèles 96B+', 'Option Apple': 'Mac Studio M5 Ultra 96GB', 'Prix Apple': 'dès $5,499 (US)', 'Option NVIDIA': 'Système multi-GPU', 'Prix NVIDIA': 'non suivi', 'Moins cher': 'non comparé' },
           { 'Modèle cible': 'Modèles 200B+', 'Option Apple': 'Mac Studio M5 Ultra 256GB', 'Prix Apple': 'non suivi', 'Option NVIDIA': 'Système multi-GPU', 'Prix NVIDIA': 'non suivi', 'Moins cher': 'non comparé' },
         ],
         callouts: [
-          { type: 'tip', text: 'Une RTX 5090 32Go se vend neuve aux États-Unis autour de $4,500–4,700, carte seule ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consulté le 27/11/2026). Pour les petits budgets, voir [les GPU économiques pour LLM locaux](/fr/local-llms/best-budget-gpus-local-llm).' },
-          { type: 'note', text: 'Prix US, différents en France. NVIDIA : [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consulté le 27/11/2026 (RTX 4090 d\'occasion : 216 ventes eBay US, octobre 2026 ; RTX 5090 neuve : fourchette de détail non datée). Apple : [prix de départ US d\'Apple](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) pour le Mac mini M6 ($899), le Mac mini M5 Pro ($1,699), le Mac Studio M5 Max ($2,499, 36Go) et le M5 Ultra ($5,499, 96Go). Le prix 64Go est calculé à partir des options citées dans [le test de Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Les autres prix ne sont pas suivis.' },
+          { type: 'tip', text: 'Une RTX 5090 32Go se vend neuve aux États-Unis autour de $6,999, carte seule ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consulté le 27/11/2026). Pour les petits budgets, voir [les GPU économiques pour LLM locaux](/fr/local-llms/best-budget-gpus-local-llm).' },
+          { type: 'note', text: 'Prix US, différents en France. NVIDIA : [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consulté le 27/11/2026 (RTX 4090 d\'occasion : 216 ventes eBay US, octobre 2026 ; RTX 5090 neuve : [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21). Apple : [prix de départ US d\'Apple](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) pour le Mac mini M6 ($899), le Mac mini M5 Pro ($1,699), le Mac Studio M5 Max ($2,499, 36Go) et le M5 Ultra ($5,499, 96Go). Le prix 64Go est calculé à partir des options citées dans [le test de Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Les autres prix ne sont pas suivis.' },
         ],
       },
       software: {
@@ -1514,7 +1514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.amazon.fr/s?k=RTX+4060+Ti+16Go', productName: 'RTX 4060 Ti 16Go', productCategory: 'nvidia_gpu', label: 'RTX 4060 Ti 16Go sur Amazon.fr' },
           { url: 'https://www.amazon.fr/s?k=RTX+3060+12Go', productName: 'RTX 3060 12Go', productCategory: 'nvidia_gpu', label: 'RTX 3060 12Go sur Amazon.fr' },
           { url: 'https://www.amazon.fr/s?k=Mac+Studio+M5+Max', productName: 'Apple Mac Studio M5 Max', productCategory: 'apple_silicon_mac', label: 'Mac Studio M5 Max sur Amazon.fr' },
-          { url: 'https://www.amazon.fr/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$4,500–4,700 (neuf)', label: 'RTX 5090 32GB sur Amazon.fr' },
+          { url: 'https://www.amazon.fr/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$6,999 (neuf)', label: 'RTX 5090 32GB sur Amazon.fr' },
         ],
       },
       whereToBuy: {
@@ -1580,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Apple MLX Framework](https://github.com/ml-explore/mlx) — Dépôt officiel du framework ML open-source d\'Apple avec accélération GPU Metal pour Apple Silicon.',
           '[mlx-community sur Hugging Face](https://huggingface.co/mlx-community) — Modèles au format MLX pré-convertis pour Apple Silicon.',
-          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Inférence LLM multiplateforme avec llama-bench. Vitesses : [tableau Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167), [tableau CUDA](https://github.com/ggml-org/llama.cpp/discussions/15013). Puissance : [Apple, consommation du Mac Studio](https://support.apple.com/en-us/102027). Prix : [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [test Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Taille du fichier : [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
+          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Inférence LLM multiplateforme avec llama-bench. Vitesses : [tableau Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167), [tableau CUDA](https://github.com/ggml-org/llama.cpp/discussions/15013). Puissance : [Apple, consommation du Mac Studio](https://support.apple.com/en-us/102027). Prix : [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [test Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Taille du fichier : [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
           '[Mac Studio — Apple](https://www.apple.com/fr/mac-studio/) — Spécifications et prix M4 Max, M5 Max et M5 Ultra (M5 Ultra annoncé le 25 août 2026).',
           '[Ollama](https://ollama.com) — Moteur d\'inférence multiplateforme pour les modèles Llama, Mistral et Qwen via MLX et CUDA.',
           '[LM Studio](https://lmstudio.ai) — Interface graphique avec backend MLX natif pour Apple Silicon et CUDA pour NVIDIA.',
@@ -1760,14 +1760,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '2026年にこの比較が重要な理由',
-        content: '[Apple Silicon](/ja/local-llms/apple-silicon-local-llm-guide)のM5世代は、M5 Maxで最大128GB、M5 Ultraで最大512GBのユニファイドメモリを選べ、大型モデルを1台に載せられます。NVIDIAのRTX 5090は32GBのGDDR7 VRAMを搭載し、米国の新品小売価格はMSRP $1,999に対して約$4,500〜4,700です（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、2026年11月27日確認）。2つのアーキテクチャは同じオープンウェイトモデルの実行を競っています。',
+        content: '[Apple Silicon](/ja/local-llms/apple-silicon-local-llm-guide)のM5世代は、M5 Maxで最大128GB、M5 Ultraで最大512GBのユニファイドメモリを選べ、大型モデルを1台に載せられます。NVIDIAのRTX 5090は32GBのGDDR7 VRAMを搭載し、米国の新品小売価格はMSRP $1,999に対して約$6,999です（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、2026年12月21日確認）。2つのアーキテクチャは同じオープンウェイトモデルの実行を競っています。',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026年、Apple SiliconとNVIDIA Discrete GPUはローカルで大規模言語モデルを実行するための二つの全く異なるハードウェア哲学を代表しています。' },
           { type: 'plain-terms', text: 'Appleでは、CPU、GPU、RAMが同じメモリプールを共有—128GBのMac Studioは一度に70Bモデルをロードできます。NVIDIAは別のVRAMを使用；単一のRTX 4090（24GB）は70Bモデルを全くロードできません。' },
         ],
         items: [
           'Apple M5 Max：CPUとGPUで共有される最大128GBのユニファイドメモリ',
-          'NVIDIA RTX 5090：32GB GDDR7、新品販売価格は約$4,500〜4,700（MSRP $1,999；InsiderLLMトラッカー、2026-11-27）—ここで比較したディスクリートGPUで最も帯域幅が大きい',
+          'NVIDIA RTX 5090：32GB GDDR7、新品販売価格は約$6,999（MSRP $1,999；Tom’s Hardware、2026-12-21）—ここで比較したディスクリートGPUで最も帯域幅が大きい',
           'Llama 3 70B（Q4_K_M）には約43GBのメモリが必要',
           'Appleなら：1台で対応可能。NVIDIAなら：2× RTX 4090またはCPUオフロードが必要',
         ],
@@ -1862,14 +1862,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'ターゲットモデル': '7Bモデル', 'Appleオプション': 'Mac mini M6', 'Apple価格': '$899〜（米国）', 'NVIDIAオプション': 'RTX 3060 12GB + PC', 'NVIDIA価格': '未追跡', '安い方': '比較せず' },
           { 'ターゲットモデル': '14Bモデル', 'Appleオプション': 'Mac mini M5 Pro 24GB', 'Apple価格': '$1,699〜（米国）', 'NVIDIAオプション': 'RTX 4060 Ti 16GB + PC', 'NVIDIA価格': '未追跡', '安い方': '比較せず' },
-          { 'ターゲットモデル': '32Bモデル', 'Appleオプション': 'Mac mini M5 Pro 48GB', 'Apple価格': '未追跡', 'NVIDIAオプション': 'RTX 5090 32GB （カードのみ）', 'NVIDIA価格': '$4,500–4,700 （新品、米国小売）', '安い方': '比較せず' },
+          { 'ターゲットモデル': '32Bモデル', 'Appleオプション': 'Mac mini M5 Pro 48GB', 'Apple価格': '未追跡', 'NVIDIAオプション': 'RTX 5090 32GB （カードのみ）', 'NVIDIA価格': '$6,999 （新品、米国小売）', '安い方': '比較せず' },
           { 'ターゲットモデル': '70Bモデル', 'Appleオプション': 'Mac Studio M5 Max 64GB', 'Apple価格': '約$3,499（米国）', 'NVIDIAオプション': '2× RTX 4090 （GPUのみ）', 'NVIDIA価格': '$5,150–6,020 （中古、米国成約）', '安い方': 'Apple（1.5〜1.7×；5,150 / 3,499 = 1.47、6,020 / 3,499 = 1.72）' },
           { 'ターゲットモデル': '96B+モデル', 'Appleオプション': 'Mac Studio M5 Ultra 96GB', 'Apple価格': '$5,499〜（米国）', 'NVIDIAオプション': 'マルチGPU構成', 'NVIDIA価格': '未追跡', '安い方': '比較せず' },
           { 'ターゲットモデル': '200B+モデル', 'Appleオプション': 'Mac Studio M5 Ultra 256GB', 'Apple価格': '未追跡', 'NVIDIAオプション': 'マルチGPU構成', 'NVIDIA価格': '未追跡', '安い方': '比較せず' },
         ],
         callouts: [
-          { type: 'tip', text: '32GBのRTX 5090は米国の新品小売でカード単体が約$4,500〜4,700です（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、2026年11月27日確認）。低予算の構成は[ローカルLLM向け低価格GPU](/ja/local-llms/best-budget-gpus-local-llm)を参照してください。' },
-          { type: 'note', text: '米国価格です。日本の実売価格は税・輸入コスト・為替で異なるため価格.comで確認してください。NVIDIA：[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、2026年11月27日確認（中古RTX 4090はeBay米国の成約216件、2026年10月。新品RTX 5090は日付のない小売価格帯）。Apple：[米国の開始価格](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)はMac mini M6が$899、Mac mini M5 Proが$1,699、Mac Studio M5 Maxが$2,499（36GB）、M5 Ultraが$5,499（96GB）。64GBの価格は[Macworldのレビュー](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html)のオプション価格から算出しています。' },
+          { type: 'tip', text: '32GBのRTX 5090は米国の新品小売でカード単体が約$6,999です（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、2026年12月21日確認）。低予算の構成は[ローカルLLM向け低価格GPU](/ja/local-llms/best-budget-gpus-local-llm)を参照してください。' },
+          { type: 'note', text: '米国価格です。日本の実売価格は税・輸入コスト・為替で異なるため価格.comで確認してください。NVIDIA：[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、2026年11月27日確認（中古RTX 4090はeBay米国の成約216件、2026年10月。新品RTX 5090：[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21）。Apple：[米国の開始価格](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)はMac mini M6が$899、Mac mini M5 Proが$1,699、Mac Studio M5 Maxが$2,499（36GB）、M5 Ultraが$5,499（96GB）。64GBの価格は[Macworldのレビュー](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html)のオプション価格から算出しています。' },
         ],
       },
       software: {
@@ -2088,7 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.amazon.co.jp/s?k=RTX+4060+Ti+16GB', productName: 'RTX 4060 Ti 16GB', productCategory: 'nvidia_gpu', label: 'RTX 4060 Ti 16GB（Amazon.co.jp）' },
           { url: 'https://www.amazon.co.jp/s?k=RTX+3060+12GB', productName: 'RTX 3060 12GB', productCategory: 'nvidia_gpu', label: 'RTX 3060 12GB（Amazon.co.jp）' },
           { url: 'https://www.amazon.co.jp/s?k=Mac+Studio+M5+Max', productName: 'Apple Mac Studio M5 Max', productCategory: 'apple_silicon_mac', label: 'Mac Studio M5 Max（Amazon.co.jp）' },
-          { url: 'https://www.amazon.co.jp/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$4,500〜4,700（新品）', label: 'RTX 5090 32GB（Amazon.co.jp）' },
+          { url: 'https://www.amazon.co.jp/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$6,999（新品）', label: 'RTX 5090 32GB（Amazon.co.jp）' },
         ],
       },
       whereToBuy: {
@@ -2197,7 +2197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Apple MLX Framework](https://github.com/ml-explore/mlx) — Apple Silicon用Metal GPU加速を備えたAppleのオープンソースMLフレームワークの公式リポジトリ。',
           '[mlx-community — Hugging Face](https://huggingface.co/mlx-community) — 手動変換なしにApple Siliconで直接使用できる事前変換済みMLX形式モデル。',
-          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — llama-benchを含むクロスプラットフォームLLM推論。速度の出典：[Apple Siliconスコアボード](https://github.com/ggml-org/llama.cpp/discussions/4167)、[CUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)。消費電力：[Apple公式](https://support.apple.com/en-us/102027)。価格：[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、[Macworldレビュー](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html)。ファイルサイズ：[Ollama llama3.3](https://ollama.com/library/llama3.3/tags)。',
+          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — llama-benchを含むクロスプラットフォームLLM推論。速度の出典：[Apple Siliconスコアボード](https://github.com/ggml-org/llama.cpp/discussions/4167)、[CUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)。消費電力：[Apple公式](https://support.apple.com/en-us/102027)。価格：[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、[Macworldレビュー](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html)。ファイルサイズ：[Ollama llama3.3](https://ollama.com/library/llama3.3/tags)。',
           '[Mac Studio — Apple](https://www.apple.com/jp/mac-studio/) — M4 Max、M5 Max、M5 Ultraの仕様と価格（M5 Ultraは2026年8月25日発表）。',
           '[Ollama](https://ollama.com) — MLXおよびCUDAバックエンド経由でLlama、Mistral、Qwenモデルを実行するクロスプラットフォーム推論エンジン。',
           '[LM Studio](https://lmstudio.ai) — Apple Silicon向けMLXバックエンドとNVIDIA向けCUDAバックエンドを備えたデスクトップGUI。',
@@ -2441,14 +2441,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '为什么2026年这个对比很重要',
-        content: '[Apple Silicon](/zh/local-llms/apple-silicon-local-llm-guide) M5系列中，M5 Max最高可配128GB统一内存，M5 Ultra最高512GB，单机即可容纳大型模型。NVIDIA RTX 5090配备32GB GDDR7显存，美国新品零售价约$4,500–4,700，而MSRP为$1,999（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，2026-11-27查阅）。两种架构在运行同样的开放权重模型上展开竞争。',
+        content: '[Apple Silicon](/zh/local-llms/apple-silicon-local-llm-guide) M5系列中，M5 Max最高可配128GB统一内存，M5 Ultra最高512GB，单机即可容纳大型模型。NVIDIA RTX 5090配备32GB GDDR7显存，美国新品零售价约$6,999，而MSRP为$1,999（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)，2026-12-21查阅）。两种架构在运行同样的开放权重模型上展开竞争。',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026年，Apple Silicon和NVIDIA独立GPU代表了本地运行大型语言模型的两种截然不同的硬件理念。' },
           { type: 'plain-terms', text: '使用Apple时，CPU、GPU和RAM共享同一内存池——128GB的Mac Studio可以一次性加载70B模型。NVIDIA使用独立VRAM；单张RTX 4090（24GB）根本无法加载70B模型。' },
         ],
         items: [
           'Apple M5 Max：CPU和GPU共享最高128GB统一内存',
-          'NVIDIA RTX 5090：32GB GDDR7，新品零售价约$4,500–4,700（MSRP $1,999；InsiderLLM追踪，2026-11-27）——此处对比的独立GPU中带宽最高',
+          'NVIDIA RTX 5090：32GB GDDR7，新品零售价约$6,999（MSRP $1,999；Tom’s Hardware，2026-12-21）——此处对比的独立GPU中带宽最高',
           'Llama 3 70B（Q4_K_M）需要约43GB内存',
           'Apple上：一台设备搞定。NVIDIA上：需要双RTX 4090或CPU卸载',
         ],
@@ -2543,14 +2543,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '目标模型': '7B模型', 'Apple方案': 'Mac mini M6', 'Apple价格': '$899起（美国）', 'NVIDIA方案': 'RTX 3060 12GB + PC', 'NVIDIA价格': '未追踪', '更便宜': '未比较' },
           { '目标模型': '14B模型', 'Apple方案': 'Mac mini M5 Pro 24GB', 'Apple价格': '$1,699起（美国）', 'NVIDIA方案': 'RTX 4060 Ti 16GB + PC', 'NVIDIA价格': '未追踪', '更便宜': '未比较' },
-          { '目标模型': '32B模型', 'Apple方案': 'Mac mini M5 Pro 48GB', 'Apple价格': '未追踪', 'NVIDIA方案': 'RTX 5090 32GB （仅显卡）', 'NVIDIA价格': '$4,500–4,700 （新品，美国零售）', '更便宜': '未比较' },
+          { '目标模型': '32B模型', 'Apple方案': 'Mac mini M5 Pro 48GB', 'Apple价格': '未追踪', 'NVIDIA方案': 'RTX 5090 32GB （仅显卡）', 'NVIDIA价格': '$6,999 （新品，美国零售）', '更便宜': '未比较' },
           { '目标模型': '70B模型', 'Apple方案': 'Mac Studio M5 Max 64GB', 'Apple价格': '约$3,499（美国）', 'NVIDIA方案': '2× RTX 4090 （仅GPU）', 'NVIDIA价格': '$5,150–6,020 （二手，美国成交）', '更便宜': 'Apple（1.5–1.7×；5,150 / 3,499 = 1.47，6,020 / 3,499 = 1.72）' },
           { '目标模型': '96B+模型', 'Apple方案': 'Mac Studio M5 Ultra 96GB', 'Apple价格': '$5,499起（美国）', 'NVIDIA方案': '多GPU主机', 'NVIDIA价格': '未追踪', '更便宜': '未比较' },
           { '目标模型': '200B+模型', 'Apple方案': 'Mac Studio M5 Ultra 256GB', 'Apple价格': '未追踪', 'NVIDIA方案': '多GPU主机', 'NVIDIA价格': '未追踪', '更便宜': '未比较' },
         ],
         callouts: [
-          { type: 'tip', text: '32GB的RTX 5090在美国新品零售价约$4,500–4,700，仅含显卡（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，2026-11-27查阅）。预算装机请参阅[本地LLM最佳预算GPU](/zh/local-llms/best-budget-gpus-local-llm)。' },
-          { type: 'note', text: '均为美国价格，其他地区会有差异。NVIDIA：[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，2026-11-27查阅（二手RTX 4090：2026年10月eBay美国216条成交记录；新品RTX 5090：未注明日期的零售价区间）。Apple：[美国起售价](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)：Mac mini M6 $899、Mac mini M5 Pro $1,699、Mac Studio M5 Max $2,499（36GB）、M5 Ultra $5,499（96GB）。64GB价格根据[Macworld评测](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html)中的升级价格计算。其余价格未追踪。' },
+          { type: 'tip', text: '32GB的RTX 5090在美国新品零售价约$6,999，仅含显卡（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)，2026-12-21查阅）。预算装机请参阅[本地LLM最佳预算GPU](/zh/local-llms/best-budget-gpus-local-llm)。' },
+          { type: 'note', text: '均为美国价格，其他地区会有差异。NVIDIA：[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，2026-11-27查阅（二手RTX 4090：2026年10月eBay美国216条成交记录；新品RTX 5090：[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21）。Apple：[美国起售价](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)：Mac mini M6 $899、Mac mini M5 Pro $1,699、Mac Studio M5 Max $2,499（36GB）、M5 Ultra $5,499（96GB）。64GB价格根据[Macworld评测](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html)中的升级价格计算。其余价格未追踪。' },
         ],
       },
       software: {
@@ -2763,7 +2763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://search.jd.com/Search?keyword=RTX+4060+Ti+16GB', productName: 'RTX 4060 Ti 16GB', productCategory: 'nvidia_gpu', label: 'RTX 4060 Ti 16GB（京东）' },
           { url: 'https://search.jd.com/Search?keyword=RTX+3060+12GB', productName: 'RTX 3060 12GB', productCategory: 'nvidia_gpu', label: 'RTX 3060 12GB（京东）' },
           { url: 'https://search.jd.com/Search?keyword=Mac+Studio+M5+Max', productName: 'Apple Mac Studio M5 Max', productCategory: 'apple_silicon_mac', label: 'Mac Studio M5 Max（京东）' },
-          { url: 'https://search.jd.com/Search?keyword=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$4,500–4,700（新品）', label: 'RTX 5090 32GB（京东）' },
+          { url: 'https://search.jd.com/Search?keyword=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$6,999（新品）', label: 'RTX 5090 32GB（京东）' },
         ],
       },
       whereToBuy: {
@@ -2829,7 +2829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Apple MLX Framework](https://github.com/ml-explore/mlx) — Apple面向Apple Silicon的开源ML框架官方仓库，含Metal GPU加速。',
           '[mlx-community — Hugging Face](https://huggingface.co/mlx-community) — 无需手动转换即可在Apple Silicon上直接使用的预转换MLX格式模型。',
-          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — 含llama-bench的跨平台LLM推理。速度来源：[Apple Silicon排行榜](https://github.com/ggml-org/llama.cpp/discussions/4167)、[CUDA排行榜](https://github.com/ggml-org/llama.cpp/discussions/15013)。功耗：[Apple官方](https://support.apple.com/en-us/102027)。价格：[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、[Macworld评测](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html)。文件大小：[Ollama llama3.3](https://ollama.com/library/llama3.3/tags)。',
+          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — 含llama-bench的跨平台LLM推理。速度来源：[Apple Silicon排行榜](https://github.com/ggml-org/llama.cpp/discussions/4167)、[CUDA排行榜](https://github.com/ggml-org/llama.cpp/discussions/15013)。功耗：[Apple官方](https://support.apple.com/en-us/102027)。价格：[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、[Macworld评测](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html)。文件大小：[Ollama llama3.3](https://ollama.com/library/llama3.3/tags)。',
           '[Mac Studio — Apple](https://www.apple.com/cn/mac-studio/) — M4 Max、M5 Max和M5 Ultra规格及定价（M5 Ultra于2026年8月25日发布）。',
           '[Ollama](https://ollama.com) — 通过MLX和CUDA后端运行Llama、Mistral和Qwen模型的跨平台推理引擎。',
           '[LM Studio](https://lmstudio.ai) — 适用于Apple Silicon的原生MLX后端和适用于NVIDIA的CUDA后端桌面GUI。',
@@ -2933,14 +2933,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Por qué esta comparativa importa en 2026',
-        content: '[Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide) M5 ofrece hasta 128GB de memoria unificada en M5 Max y hasta 512GB en M5 Ultra, suficiente para alojar modelos grandes en un solo equipo. La RTX 5090 de NVIDIA tiene 32GB de VRAM GDDR7 y se vende nueva en tiendas de EE. UU. por unos $4,500–4,700, frente a un PVP de $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado el 27/11/2026). Ambas arquitecturas compiten por los mismos modelos de pesos abiertos.',
+        content: '[Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide) M5 ofrece hasta 128GB de memoria unificada en M5 Max y hasta 512GB en M5 Ultra, suficiente para alojar modelos grandes en un solo equipo. La RTX 5090 de NVIDIA tiene 32GB de VRAM GDDR7 y se vende nueva en tiendas de EE. UU. por unos $6,999, frente a un PVP de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado el 27/11/2026). Ambas arquitecturas compiten por los mismos modelos de pesos abiertos.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'En 2026, Apple Silicon y las GPU discretas de NVIDIA representan dos filosofías de hardware completamente distintas para correr grandes modelos de lenguaje en local.' },
           { type: 'plain-terms', text: 'Con Apple, CPU, GPU y RAM comparten el mismo pool de memoria — un Mac Studio de 128GB puede cargar un modelo de 70B de una sola vez. NVIDIA usa VRAM separada; una sola RTX 4090 (24GB) no puede cargar un modelo de 70B en absoluto.' },
         ],
         items: [
           'Apple M5 Max: hasta 128GB de memoria unificada compartida entre CPU y GPU',
-          'NVIDIA RTX 5090: 32GB GDDR7, nueva en unos $4,500–4,700 (PVP $1,999; rastreador de InsiderLLM, 2026-11-27) — el mayor ancho de banda de las GPU discretas comparadas aquí',
+          'NVIDIA RTX 5090: 32GB GDDR7, nueva en unos $6,999 (PVP $1,999; Tom’s Hardware, 2026-12-21) — el mayor ancho de banda de las GPU discretas comparadas aquí',
           'Llama 3 70B en [cuantización Q4_K_M](/es/local-llms/llm-quantization-explained) necesita ~43GB de memoria',
           'En Apple: un dispositivo lo gestiona. En NVIDIA: se necesitan 2× RTX 4090 o [descarga en CPU](/es/local-llms/gpu-vs-cpu-vs-apple-silicon)',
         ],
@@ -3035,14 +3035,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modelo objetivo': 'Modelos 7B', 'Opción Apple': 'Mac mini M6', 'Precio Apple': 'desde $899 (EE. UU.)', 'Opción NVIDIA': 'RTX 3060 12GB + PC', 'Precio NVIDIA': 'no rastreado', 'Más barato': 'no comparado' },
           { 'Modelo objetivo': 'Modelos 14B', 'Opción Apple': 'Mac mini M5 Pro 24GB', 'Precio Apple': 'desde $1,699 (EE. UU.)', 'Opción NVIDIA': 'RTX 4060 Ti 16GB + PC', 'Precio NVIDIA': 'no rastreado', 'Más barato': 'no comparado' },
-          { 'Modelo objetivo': 'Modelos 32B', 'Opción Apple': 'Mac mini M5 Pro 48GB', 'Precio Apple': 'no rastreado', 'Opción NVIDIA': 'RTX 5090 32GB (solo la tarjeta)', 'Precio NVIDIA': '$4,500–4,700 (nueva, EE. UU.)', 'Más barato': 'no comparado' },
+          { 'Modelo objetivo': 'Modelos 32B', 'Opción Apple': 'Mac mini M5 Pro 48GB', 'Precio Apple': 'no rastreado', 'Opción NVIDIA': 'RTX 5090 32GB (solo la tarjeta)', 'Precio NVIDIA': '$6,999 (nueva, EE. UU.)', 'Más barato': 'no comparado' },
           { 'Modelo objetivo': 'Modelos 70B', 'Opción Apple': 'Mac Studio M5 Max 64GB', 'Precio Apple': 'unos $3,499 (EE. UU.)', 'Opción NVIDIA': '2× RTX 4090 (solo las GPU)', 'Precio NVIDIA': '$5,150–6,020 (usadas, ventas EE. UU.)', 'Más barato': 'Apple (1.5–1.7×; 5,150 / 3,499 = 1.47; 6,020 / 3,499 = 1.72)' },
           { 'Modelo objetivo': 'Modelos 96B+', 'Opción Apple': 'Mac Studio M5 Ultra 96GB', 'Precio Apple': 'desde $5,499 (EE. UU.)', 'Opción NVIDIA': 'Equipo multi-GPU', 'Precio NVIDIA': 'no rastreado', 'Más barato': 'no comparado' },
           { 'Modelo objetivo': 'Modelos 200B+', 'Opción Apple': 'Mac Studio M5 Ultra 256GB', 'Precio Apple': 'no rastreado', 'Opción NVIDIA': 'Equipo multi-GPU', 'Precio NVIDIA': 'no rastreado', 'Más barato': 'no comparado' },
         ],
         callouts: [
-          { type: 'tip', text: 'Una RTX 5090 de 32GB se vende nueva en tiendas de EE. UU. por unos $4,500–4,700, solo la tarjeta ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado el 27/11/2026). Para builds económicos, consulta [las mejores GPU económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm).' },
-          { type: 'note', text: 'Precios de EE. UU.; en tu país serán distintos. NVIDIA: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado el 27/11/2026 (RTX 4090 usada: 216 ventas en eBay EE. UU., octubre de 2026; RTX 5090 nueva: rango minorista sin fecha). Apple: [precios iniciales de Apple en EE. UU.](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) para Mac mini M6 ($899), Mac mini M5 Pro ($1,699), Mac Studio M5 Max ($2,499, 36GB) y M5 Ultra ($5,499, 96GB). El precio con 64GB se calcula con las ampliaciones de [la reseña de Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). El resto no se rastrea.' },
+          { type: 'tip', text: 'Una RTX 5090 de 32GB se vende nueva en tiendas de EE. UU. por unos $6,999, solo la tarjeta ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado el 27/11/2026). Para builds económicos, consulta [las mejores GPU económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm).' },
+          { type: 'note', text: 'Precios de EE. UU.; en tu país serán distintos. NVIDIA: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado el 27/11/2026 (RTX 4090 usada: 216 ventas en eBay EE. UU., octubre de 2026; RTX 5090 nueva: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21). Apple: [precios iniciales de Apple en EE. UU.](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) para Mac mini M6 ($899), Mac mini M5 Pro ($1,699), Mac Studio M5 Max ($2,499, 36GB) y M5 Ultra ($5,499, 96GB). El precio con 64GB se calcula con las ampliaciones de [la reseña de Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). El resto no se rastrea.' },
         ],
       },
       software: {
@@ -3257,7 +3257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.amazon.es/s?k=RTX+4060+Ti+16GB', productName: 'RTX 4060 Ti 16GB', productCategory: 'nvidia_gpu', label: 'RTX 4060 Ti 16GB en Amazon.es' },
           { url: 'https://www.amazon.es/s?k=RTX+3060+12GB', productName: 'RTX 3060 12GB', productCategory: 'nvidia_gpu', label: 'RTX 3060 12GB en Amazon.es' },
           { url: 'https://www.amazon.es/s?k=Mac+Studio+M5+Max', productName: 'Apple Mac Studio M5 Max', productCategory: 'apple_silicon_mac', label: 'Mac Studio M5 Max en Amazon.es' },
-          { url: 'https://www.amazon.es/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$4,500–4,700 (nueva)', label: 'RTX 5090 32GB en Amazon.es' },
+          { url: 'https://www.amazon.es/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$6,999 (nueva)', label: 'RTX 5090 32GB en Amazon.es' },
         ],
       },
       whereToBuy: {
@@ -3325,7 +3325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Apple MLX Framework](https://github.com/ml-explore/mlx) — Framework ML de código abierto oficial de Apple con aceleración GPU Metal para Apple Silicon.',
           '[mlx-community en Hugging Face](https://huggingface.co/mlx-community) — Modelos en formato MLX pre-convertidos para uso directo en Apple Silicon.',
-          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Inferencia LLM multiplataforma con llama-bench. Velocidades: [tabla Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167), [tabla CUDA](https://github.com/ggml-org/llama.cpp/discussions/15013). Potencia: [Apple, consumo del Mac Studio](https://support.apple.com/en-us/102027). Precios: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [reseña de Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Tamaño del archivo: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
+          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Inferencia LLM multiplataforma con llama-bench. Velocidades: [tabla Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167), [tabla CUDA](https://github.com/ggml-org/llama.cpp/discussions/15013). Potencia: [Apple, consumo del Mac Studio](https://support.apple.com/en-us/102027). Precios: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [reseña de Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Tamaño del archivo: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
           '[Mac Studio — Apple](https://www.apple.com/mac-studio/) — Especificaciones y precios del M4 Max, M5 Max y M5 Ultra (M5 Ultra anunciado el 25 de agosto de 2026).',
           '[Ollama](https://ollama.com) — Motor de inferencia multiplataforma para modelos Llama, Mistral y Qwen vía backends MLX y CUDA.',
           '[LM Studio](https://lmstudio.ai) — GUI de escritorio con backend MLX nativo para Apple Silicon y backend CUDA para NVIDIA.',
@@ -3543,14 +3543,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Por que esta comparação importa em 2026',
-        content: 'O [Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide) M5 oferece até 128GB de memória unificada no M5 Max e até 512GB no M5 Ultra, o suficiente para modelos grandes em uma única máquina. A RTX 5090 da NVIDIA tem 32GB de VRAM GDDR7 e é vendida nova no varejo dos EUA por cerca de $4,500–4,700, ante um preço sugerido de $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado em 27/11/2026). As duas arquiteturas disputam os mesmos modelos de pesos abertos.',
+        content: 'O [Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide) M5 oferece até 128GB de memória unificada no M5 Max e até 512GB no M5 Ultra, o suficiente para modelos grandes em uma única máquina. A RTX 5090 da NVIDIA tem 32GB de VRAM GDDR7 e é vendida nova no varejo dos EUA por cerca de $6,999, ante um preço sugerido de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado em 27/11/2026). As duas arquiteturas disputam os mesmos modelos de pesos abertos.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Em 2026, o Apple Silicon e as GPUs discretas da NVIDIA representam duas filosofias de hardware completamente diferentes para rodar grandes modelos de linguagem localmente.' },
           { type: 'plain-terms', text: 'Com a Apple, CPU, GPU e RAM compartilham o mesmo pool de memória — um Mac Studio de 128GB pode carregar um modelo de 70B de uma só vez. A NVIDIA usa VRAM separada; uma única RTX 4090 (24GB) não consegue carregar um modelo de 70B de jeito nenhum.' },
         ],
         items: [
           'Apple M5 Max: até 128GB de memória unificada compartilhada entre CPU e GPU',
-          'NVIDIA RTX 5090: 32GB GDDR7, nova por cerca de $4,500–4,700 (preço sugerido $1,999; rastreador da InsiderLLM, 2026-11-27) — a maior largura de banda das GPUs discretas comparadas aqui',
+          'NVIDIA RTX 5090: 32GB GDDR7, nova por cerca de $6,999 (preço sugerido $1,999; Tom’s Hardware, 2026-12-21) — a maior largura de banda das GPUs discretas comparadas aqui',
           'Llama 3 70B em [quantização Q4_K_M](/pt/local-llms/llm-quantization-explained) precisa de ~43GB de memória',
           'Na Apple: um dispositivo dá conta. Na NVIDIA: são necessárias 2× RTX 4090 ou [descarregamento na CPU](/pt/local-llms/gpu-vs-cpu-vs-apple-silicon)',
         ],
@@ -3645,14 +3645,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Modelo alvo': 'Modelos 7B', 'Opção Apple': 'Mac mini M6', 'Custo Apple': 'desde $899 (EUA)', 'Opção NVIDIA': 'RTX 3060 12GB + PC', 'Custo NVIDIA': 'não rastreado', 'Mais barato': 'não comparado' },
           { 'Modelo alvo': 'Modelos 14B', 'Opção Apple': 'Mac mini M5 Pro 24GB', 'Custo Apple': 'desde $1,699 (EUA)', 'Opção NVIDIA': 'RTX 4060 Ti 16GB + PC', 'Custo NVIDIA': 'não rastreado', 'Mais barato': 'não comparado' },
-          { 'Modelo alvo': 'Modelos 32B', 'Opção Apple': 'Mac mini M5 Pro 48GB', 'Custo Apple': 'não rastreado', 'Opção NVIDIA': 'RTX 5090 32GB (só a placa)', 'Custo NVIDIA': '$4,500–4,700 (nova, varejo EUA)', 'Mais barato': 'não comparado' },
+          { 'Modelo alvo': 'Modelos 32B', 'Opção Apple': 'Mac mini M5 Pro 48GB', 'Custo Apple': 'não rastreado', 'Opção NVIDIA': 'RTX 5090 32GB (só a placa)', 'Custo NVIDIA': '$6,999 (nova, varejo EUA)', 'Mais barato': 'não comparado' },
           { 'Modelo alvo': 'Modelos 70B', 'Opção Apple': 'Mac Studio M5 Max 64GB', 'Custo Apple': 'cerca de $3,499 (EUA)', 'Opção NVIDIA': '2× RTX 4090 (só as GPUs)', 'Custo NVIDIA': '$5,150–6,020 (usadas, vendas EUA)', 'Mais barato': 'Apple (1.5–1.7×; 5,150 / 3,499 = 1.47; 6,020 / 3,499 = 1.72)' },
           { 'Modelo alvo': 'Modelos 96B+', 'Opção Apple': 'Mac Studio M5 Ultra 96GB', 'Custo Apple': 'a partir de $5,499 (EUA)', 'Opção NVIDIA': 'PC multi-GPU', 'Custo NVIDIA': 'não rastreado', 'Mais barato': 'não comparado' },
           { 'Modelo alvo': 'Modelos 200B+', 'Opção Apple': 'Mac Studio M5 Ultra 256GB', 'Custo Apple': 'não rastreado', 'Opção NVIDIA': 'PC multi-GPU', 'Custo NVIDIA': 'não rastreado', 'Mais barato': 'não comparado' },
         ],
         callouts: [
-          { type: 'tip', text: 'Uma RTX 5090 de 32GB é vendida nova no varejo dos EUA por cerca de $4,500–4,700, só a placa ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado em 27/11/2026). Para builds econômicos, veja [as melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm).' },
-          { type: 'note', text: 'Preços dos EUA; no Brasil podem variar bastante por causa de impostos de importação. NVIDIA: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado em 27/11/2026 (RTX 4090 usada: 216 vendas no eBay dos EUA, outubro de 2026; RTX 5090 nova: faixa de varejo sem data). Apple: [preços iniciais da Apple nos EUA](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) para Mac mini M6 ($899), Mac mini M5 Pro ($1,699), Mac Studio M5 Max ($2,499, 36GB) e M5 Ultra ($5,499, 96GB). O preço com 64GB é calculado a partir dos upgrades no [review da Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Os demais não são rastreados.' },
+          { type: 'tip', text: 'Uma RTX 5090 de 32GB é vendida nova no varejo dos EUA por cerca de $6,999, só a placa ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado em 27/11/2026). Para builds econômicos, veja [as melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm).' },
+          { type: 'note', text: 'Preços dos EUA; no Brasil podem variar bastante por causa de impostos de importação. NVIDIA: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado em 27/11/2026 (RTX 4090 usada: 216 vendas no eBay dos EUA, outubro de 2026; RTX 5090 nova: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21). Apple: [preços iniciais da Apple nos EUA](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/) para Mac mini M6 ($899), Mac mini M5 Pro ($1,699), Mac Studio M5 Max ($2,499, 36GB) e M5 Ultra ($5,499, 96GB). O preço com 64GB é calculado a partir dos upgrades no [review da Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Os demais não são rastreados.' },
         ],
       },
       software: {
@@ -3867,7 +3867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.amazon.com.br/s?k=RTX+4060+Ti+16GB', productName: 'RTX 4060 Ti 16GB', productCategory: 'nvidia_gpu', label: 'RTX 4060 Ti 16GB na Amazon.com.br' },
           { url: 'https://www.amazon.com.br/s?k=RTX+3060+12GB', productName: 'RTX 3060 12GB', productCategory: 'nvidia_gpu', label: 'RTX 3060 12GB na Amazon.com.br' },
           { url: 'https://www.amazon.com.br/s?k=Mac+Studio+M5+Max', productName: 'Apple Mac Studio M5 Max', productCategory: 'apple_silicon_mac', label: 'Mac Studio M5 Max na Amazon.com.br' },
-          { url: 'https://www.amazon.com.br/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$4,500–4,700 (nova)', label: 'RTX 5090 32GB na Amazon.com.br' },
+          { url: 'https://www.amazon.com.br/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$6,999 (nova)', label: 'RTX 5090 32GB na Amazon.com.br' },
         ],
       },
       whereToBuy: {
@@ -3935,7 +3935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Apple MLX Framework](https://github.com/ml-explore/mlx) — Framework de ML de código aberto oficial da Apple com aceleração GPU Metal para Apple Silicon.',
           '[mlx-community no Hugging Face](https://huggingface.co/mlx-community) — Modelos em formato MLX pré-convertidos para uso direto no Apple Silicon.',
-          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Inferência de LLM multiplataforma com llama-bench. Velocidades: [placar Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167), [placar CUDA](https://github.com/ggml-org/llama.cpp/discussions/15013). Potência: [Apple, consumo do Mac Studio](https://support.apple.com/en-us/102027). Preços: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [review da Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Tamanho do arquivo: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
+          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — Inferência de LLM multiplataforma com llama-bench. Velocidades: [placar Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167), [placar CUDA](https://github.com/ggml-org/llama.cpp/discussions/15013). Potência: [Apple, consumo do Mac Studio](https://support.apple.com/en-us/102027). Preços: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [review da Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). Tamanho do arquivo: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
           '[Mac Studio — Apple](https://www.apple.com/mac-studio/) — Especificações e preços do M4 Max, M5 Max e M5 Ultra (M5 Ultra anunciado em 25 de agosto de 2026).',
           '[Ollama](https://ollama.com) — Motor de inferência multiplataforma para modelos Llama, Mistral e Qwen via backends MLX e CUDA.',
           '[LM Studio](https://lmstudio.ai) — GUI de desktop com backend MLX nativo para Apple Silicon e backend CUDA para GPUs NVIDIA.',
@@ -4153,14 +4153,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'لماذا تهم هذه المقارنة في 2026',
-        content: 'توفر شرائح [Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide) M5 ذاكرة موحّدة تصل إلى 128GB في M5 Max وإلى 512GB في M5 Ultra، وهي كافية لاستضافة نماذج كبيرة على جهاز واحد. ولدى RTX 5090 من NVIDIA ذاكرة GDDR7 بسعة 32GB، وتُباع جديدة في المتاجر الأمريكية بنحو $4,500–4,700 مقابل سعر موصى به قدره $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، اطُّلع عليه في 2026-11-27). تتنافس المعماريتان على تشغيل النماذج مفتوحة الأوزان نفسها.',
+        content: 'توفر شرائح [Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide) M5 ذاكرة موحّدة تصل إلى 128GB في M5 Max وإلى 512GB في M5 Ultra، وهي كافية لاستضافة نماذج كبيرة على جهاز واحد. ولدى RTX 5090 من NVIDIA ذاكرة GDDR7 بسعة 32GB، وتُباع جديدة في المتاجر الأمريكية بنحو $6,999 مقابل سعر موصى به قدره $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)، اطُّلع عليه في 2026-12-21). تتنافس المعماريتان على تشغيل النماذج مفتوحة الأوزان نفسها.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'في 2026 يمثّل Apple Silicon وحدات GPU المنفصلة من NVIDIA فلسفتَي عتاد مختلفتَين تمامًا لتشغيل نماذج اللغة الكبيرة محليًا.' },
           { type: 'plain-terms', text: 'مع Apple تتشارك CPU وGPU والذاكرة العشوائية مجموعة ذاكرة واحدة — يستطيع Mac Studio بذاكرة 128GB تحميل نموذج 70B دفعةً واحدة. أما NVIDIA فتستخدم VRAM منفصلة؛ لا تستطيع RTX 4090 المفردة (24GB) تحميل نموذج 70B إطلاقًا.' },
         ],
         items: [
           'Apple M5 Max: حتى 128GB ذاكرة موحّدة مشتركة بين CPU وGPU',
-          'NVIDIA RTX 5090: 32GB GDDR7، جديدة بنحو $4,500–4,700 (MSRP $1,999؛ متتبع InsiderLLM، 2026-11-27) — أعلى عرض نطاق بين وحدات GPU المنفصلة المقارنة هنا',
+          'NVIDIA RTX 5090: 32GB GDDR7، جديدة بنحو $6,999 (MSRP $1,999؛ Tom’s Hardware، 2026-12-21) — أعلى عرض نطاق بين وحدات GPU المنفصلة المقارنة هنا',
           'Llama 3 70B في [التكميم Q4_K_M](/ar/local-llms/llm-quantization-explained) يحتاج ~43GB ذاكرة',
           'مع Apple: جهاز واحد يتكفّل بالأمر. مع NVIDIA: تحتاج 2× RTX 4090 أو [تفريغ على CPU](/ar/local-llms/gpu-vs-cpu-vs-apple-silicon)',
         ],
@@ -4255,14 +4255,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'النموذج المستهدف': 'نماذج 7B', 'خيار Apple': 'Mac mini M6', 'سعر Apple': 'من $899 (أمريكا)', 'خيار NVIDIA': 'RTX 3060 12GB + PC', 'سعر NVIDIA': 'غير متتبَّع', 'الأرخص': 'غير مقارَن' },
           { 'النموذج المستهدف': 'نماذج 14B', 'خيار Apple': 'Mac mini M5 Pro 24GB', 'سعر Apple': 'من $1,699 (أمريكا)', 'خيار NVIDIA': 'RTX 4060 Ti 16GB + PC', 'سعر NVIDIA': 'غير متتبَّع', 'الأرخص': 'غير مقارَن' },
-          { 'النموذج المستهدف': 'نماذج 32B', 'خيار Apple': 'Mac mini M5 Pro 48GB', 'سعر Apple': 'غير متتبَّع', 'خيار NVIDIA': 'RTX 5090 32GB (البطاقة وحدها)', 'سعر NVIDIA': '$4,500–4,700 (جديدة، أمريكا)', 'الأرخص': 'غير مقارَن' },
+          { 'النموذج المستهدف': 'نماذج 32B', 'خيار Apple': 'Mac mini M5 Pro 48GB', 'سعر Apple': 'غير متتبَّع', 'خيار NVIDIA': 'RTX 5090 32GB (البطاقة وحدها)', 'سعر NVIDIA': '$6,999 (جديدة، أمريكا)', 'الأرخص': 'غير مقارَن' },
           { 'النموذج المستهدف': 'نماذج 70B', 'خيار Apple': 'Mac Studio M5 Max 64GB', 'سعر Apple': 'نحو $3,499 (أمريكا)', 'خيار NVIDIA': '2× RTX 4090 (وحدتا GPU فقط)', 'سعر NVIDIA': '$5,150–6,020 (مستعملة مباعة، أمريكا)', 'الأرخص': 'Apple (1.5–1.7×؛ 5,150 / 3,499 = 1.47، 6,020 / 3,499 = 1.72)' },
           { 'النموذج المستهدف': 'نماذج 96B+', 'خيار Apple': 'Mac Studio M5 Ultra 96GB', 'سعر Apple': 'من $5,499 (أمريكا)', 'خيار NVIDIA': 'حاسوب متعدد البطاقات', 'سعر NVIDIA': 'غير متتبَّع', 'الأرخص': 'غير مقارَن' },
           { 'النموذج المستهدف': 'نماذج 200B+', 'خيار Apple': 'Mac Studio M5 Ultra 256GB', 'سعر Apple': 'غير متتبَّع', 'خيار NVIDIA': 'حاسوب متعدد البطاقات', 'سعر NVIDIA': 'غير متتبَّع', 'الأرخص': 'غير مقارَن' },
         ],
         callouts: [
-          { type: 'tip', text: 'تُباع RTX 5090 بذاكرة 32GB جديدة في المتاجر الأمريكية بنحو $4,500–4,700 للبطاقة وحدها ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، اطُّلع عليه في 2026-11-27). للبنيات الاقتصادية راجع [أفضل لوحات GPU الاقتصادية لنماذج اللغة الكبيرة](/ar/local-llms/best-budget-gpus-local-llm).' },
-          { type: 'note', text: 'أسعار أمريكية، وتختلف الأسعار المحلية حسب السوق ورسوم الاستيراد. NVIDIA: ‏[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، اطُّلع عليه في 2026-11-27 (RTX 4090 المستعملة: 216 عملية بيع على eBay الأمريكي، أكتوبر 2026؛ RTX 5090 الجديدة: نطاق تجزئة غير مؤرخ). Apple: ‏[أسعار البداية الأمريكية](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/): ‏Mac mini M6 ‏($899)، وMac mini M5 Pro ‏($1,699)، وMac Studio M5 Max ‏($2,499، 36GB)، وM5 Ultra ‏($5,499، 96GB). سعر 64GB محسوب من أسعار الترقية في [مراجعة Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). بقية الأسعار غير متتبَّعة.' },
+          { type: 'tip', text: 'تُباع RTX 5090 بذاكرة 32GB جديدة في المتاجر الأمريكية بنحو $6,999 للبطاقة وحدها ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)، اطُّلع عليه في 2026-12-21). للبنيات الاقتصادية راجع [أفضل لوحات GPU الاقتصادية لنماذج اللغة الكبيرة](/ar/local-llms/best-budget-gpus-local-llm).' },
+          { type: 'note', text: 'أسعار أمريكية، وتختلف الأسعار المحلية حسب السوق ورسوم الاستيراد. NVIDIA: ‏[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، اطُّلع عليه في 2026-11-27 (RTX 4090 المستعملة: 216 عملية بيع على eBay الأمريكي، أكتوبر 2026؛ RTX 5090 الجديدة: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21). Apple: ‏[أسعار البداية الأمريكية](https://apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/): ‏Mac mini M6 ‏($899)، وMac mini M5 Pro ‏($1,699)، وMac Studio M5 Max ‏($2,499، 36GB)، وM5 Ultra ‏($5,499، 96GB). سعر 64GB محسوب من أسعار الترقية في [مراجعة Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). بقية الأسعار غير متتبَّعة.' },
         ],
       },
       software: {
@@ -4477,7 +4477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.amazon.ae/s?k=RTX+4060+Ti+16GB', productName: 'RTX 4060 Ti 16GB', productCategory: 'nvidia_gpu', label: 'RTX 4060 Ti 16GB على Amazon.ae' },
           { url: 'https://www.amazon.ae/s?k=RTX+3060+12GB', productName: 'RTX 3060 12GB', productCategory: 'nvidia_gpu', label: 'RTX 3060 12GB على Amazon.ae' },
           { url: 'https://www.amazon.ae/s?k=Mac+Studio+M5+Max', productName: 'Apple Mac Studio M5 Max', productCategory: 'apple_silicon_mac', label: 'Mac Studio M5 Max على Amazon.ae' },
-          { url: 'https://www.amazon.ae/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$4,500–4,700 (جديدة)', label: 'RTX 5090 32GB على Amazon.ae' },
+          { url: 'https://www.amazon.ae/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$6,999 (جديدة)', label: 'RTX 5090 32GB على Amazon.ae' },
         ],
       },
       whereToBuy: {
@@ -4546,7 +4546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[إطار عمل Apple MLX](https://github.com/ml-explore/mlx) — إطار تعلم آلي مفتوح المصدر الرسمي من Apple مع تسريع GPU Metal لـApple Silicon.',
           '[mlx-community على Hugging Face](https://huggingface.co/mlx-community) — نماذج بتنسيق MLX مُحوَّلة مسبقًا للاستخدام المباشر على Apple Silicon.',
-          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — استنتاج متعدد المنصات يشمل llama-bench. مصادر السرعة: [لوحة Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167) و[لوحة CUDA](https://github.com/ggml-org/llama.cpp/discussions/15013). القدرة: [Apple، استهلاك Mac Studio](https://support.apple.com/en-us/102027). الأسعار: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) و[مراجعة Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). حجم الملف: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
+          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — استنتاج متعدد المنصات يشمل llama-bench. مصادر السرعة: [لوحة Apple Silicon](https://github.com/ggml-org/llama.cpp/discussions/4167) و[لوحة CUDA](https://github.com/ggml-org/llama.cpp/discussions/15013). القدرة: [Apple، استهلاك Mac Studio](https://support.apple.com/en-us/102027). الأسعار: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) و[مراجعة Macworld](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). حجم الملف: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
           '[Mac Studio — Apple](https://www.apple.com/mac-studio/) — المواصفات والأسعار لـM4 Max وM5 Max وM5 Ultra (تم الإعلان عن M5 Ultra في 25 أغسطس 2026).',
           '[Ollama](https://ollama.com) — محرك استنتاج متعدد المنصات لنماذج Llama وMistral وQwen عبر واجهات MLX وCUDA الخلفية.',
           '[LM Studio](https://lmstudio.ai) — واجهة رسومية لسطح المكتب بواجهة MLX أصلية لـApple Silicon وواجهة CUDA لوحات NVIDIA.',
@@ -4764,14 +4764,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '2026년에 이 비교가 중요한 이유',
-        content: '[Apple Silicon](/ko/local-llms/apple-silicon-local-llm-guide) M5 계열은 M5 Max에서 최대 128GB, M5 Ultra에서 최대 512GB의 통합 메모리를 제공해 대형 모델을 한 대에 담을 수 있습니다. NVIDIA RTX 5090은 32GB GDDR7 VRAM을 탑재했으며 미국 신품 소매가는 MSRP $1,999 대비 약 $4,500–4,700입니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 2026-11-27 확인). 두 아키텍처는 동일한 오픈 웨이트 모델 실행을 두고 경쟁합니다.',
+        content: '[Apple Silicon](/ko/local-llms/apple-silicon-local-llm-guide) M5 계열은 M5 Max에서 최대 128GB, M5 Ultra에서 최대 512GB의 통합 메모리를 제공해 대형 모델을 한 대에 담을 수 있습니다. NVIDIA RTX 5090은 32GB GDDR7 VRAM을 탑재했으며 미국 신품 소매가는 MSRP $1,999 대비 약 $6,999입니다([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21 확인). 두 아키텍처는 동일한 오픈 웨이트 모델 실행을 두고 경쟁합니다.',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026년 현재, Apple Silicon과 NVIDIA 이산 GPU는 로컬에서 대규모 언어 모델을 실행하기 위한 두 가지 완전히 다른 하드웨어 철학을 나타냅니다.' },
           { type: 'plain-terms', text: 'Apple에서는 CPU, GPU, RAM이 동일한 메모리 풀을 공유합니다 — 128GB Mac Studio는 70B 모델을 한 번에 로드할 수 있습니다. NVIDIA는 별도의 VRAM을 사용합니다; 단일 RTX 4090(24GB)은 70B 모델을 전혀 로드할 수 없습니다.' },
         ],
         items: [
           'Apple M5 Max: CPU와 GPU 간 공유된 통합 메모리 최대 128GB',
-          'NVIDIA RTX 5090: 32GB GDDR7, 신품 소매가 약 $4,500–4,700 (MSRP $1,999; InsiderLLM 트래커, 2026-11-27) — 여기서 비교한 이산 GPU 중 대역폭이 가장 높음',
+          'NVIDIA RTX 5090: 32GB GDDR7, 신품 소매가 약 $6,999 (MSRP $1,999; Tom’s Hardware, 2026-12-21) — 여기서 비교한 이산 GPU 중 대역폭이 가장 높음',
           'Llama 3 70B [Q4_K_M 양자화](/ko/local-llms/llm-quantization-explained)는 ~43GB 메모리 필요',
           'Apple에서: 하나의 장치로 처리 가능. NVIDIA에서: 2× RTX 4090 또는 [CPU 오프로딩](/ko/local-llms/gpu-vs-cpu-vs-apple-silicon) 필요',
         ],
@@ -4866,14 +4866,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '목표 모델': '7B 모델', 'Apple 옵션': 'Mac mini M6', 'Apple 가격 (미국)': '$899부터 (미국)', 'NVIDIA 옵션': 'RTX 3060 12GB + PC', 'NVIDIA 가격 (미국)': '미추적', '더 저렴': '비교하지 않음' },
           { '목표 모델': '14B 모델', 'Apple 옵션': 'Mac mini M5 Pro 24GB', 'Apple 가격 (미국)': '$1,699부터 (미국)', 'NVIDIA 옵션': 'RTX 4060 Ti 16GB + PC', 'NVIDIA 가격 (미국)': '미추적', '더 저렴': '비교하지 않음' },
-          { '목표 모델': '32B 모델', 'Apple 옵션': 'Mac mini M5 Pro 48GB', 'Apple 가격 (미국)': '미추적', 'NVIDIA 옵션': 'RTX 5090 32GB (카드만)', 'NVIDIA 가격 (미국)': '$4,500–4,700 (신품, 미국 소매)', '더 저렴': '비교하지 않음' },
+          { '목표 모델': '32B 모델', 'Apple 옵션': 'Mac mini M5 Pro 48GB', 'Apple 가격 (미국)': '미추적', 'NVIDIA 옵션': 'RTX 5090 32GB (카드만)', 'NVIDIA 가격 (미국)': '$6,999 (신품, 미국 소매)', '더 저렴': '비교하지 않음' },
           { '목표 모델': '70B 모델', 'Apple 옵션': 'Mac Studio M5 Max 64GB', 'Apple 가격 (미국)': '약 $3,499 (미국)', 'NVIDIA 옵션': '2× RTX 4090 (GPU만)', 'NVIDIA 가격 (미국)': '$5,150–6,020 (중고 체결, 미국)', '더 저렴': 'Apple (1.5–1.7×; 5,150 / 3,499 = 1.47, 6,020 / 3,499 = 1.72)' },
           { '목표 모델': '96B+ 모델', 'Apple 옵션': 'Mac Studio M5 Ultra 96GB', 'Apple 가격 (미국)': '$5,499부터 (미국)', 'NVIDIA 옵션': '멀티 GPU 구성', 'NVIDIA 가격 (미국)': '미추적', '더 저렴': '비교하지 않음' },
           { '목표 모델': '200B+ 모델', 'Apple 옵션': 'Mac Studio M5 Ultra 256GB', 'Apple 가격 (미국)': '미추적', 'NVIDIA 옵션': '멀티 GPU 구성', 'NVIDIA 가격 (미국)': '미추적', '더 저렴': '비교하지 않음' },
         ],
         callouts: [
-          { type: 'tip', text: '32GB RTX 5090의 미국 신품 소매가는 카드만 약 $4,500–4,700입니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 2026-11-27 확인). 예산형 구성은 [로컬 LLM을 위한 최고의 저예산 GPU](/ko/local-llms/best-budget-gpus-local-llm)를 참조하십시오.' },
-          { type: 'note', text: 'NVIDIA GPU 가격은 [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (2026-11-27 확인)의 매물 데이터이며 견적이 아닙니다. 다른 NVIDIA 카드와 서버 가격은 여기서 추적하지 않습니다. 이 페이지의 달러 표기는 미국 가격이며, 국내 실구매가는 세금·수입 비용·환율에 따라 다릅니다. 구매 전 다나와에서 반드시 확인하십시오.' },
+          { type: 'tip', text: '32GB RTX 5090의 미국 신품 소매가는 카드만 약 $6,999입니다([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21 확인). 예산형 구성은 [로컬 LLM을 위한 최고의 저예산 GPU](/ko/local-llms/best-budget-gpus-local-llm)를 참조하십시오.' },
+          { type: 'note', text: 'NVIDIA GPU 가격 중 신품 RTX 5090은 [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)(2026-12-21), 중고 RTX 4090은 [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(2026-11-27 확인) 자료이며 견적이 아닙니다. 다른 NVIDIA 카드와 서버 가격은 여기서 추적하지 않습니다. 이 페이지의 달러 표기는 미국 가격이며, 국내 실구매가는 세금·수입 비용·환율에 따라 다릅니다. 구매 전 다나와에서 반드시 확인하십시오.' },
         ],
       },
       software: {
@@ -5093,7 +5093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB', productName: 'RTX 4060 Ti 16GB', productCategory: 'nvidia_gpu', label: 'RTX 4060 Ti 16GB (Amazon)' },
           { url: 'https://www.amazon.com/s?k=RTX+3060+12GB', productName: 'RTX 3060 12GB', productCategory: 'nvidia_gpu', label: 'RTX 3060 12GB (Amazon)' },
           { url: 'https://www.amazon.com/s?k=Mac+Studio+M5+Max', productName: 'Apple Mac Studio M5 Max', productCategory: 'apple_silicon_mac', label: 'Mac Studio M5 Max (Amazon)' },
-          { url: 'https://www.amazon.com/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$4,500–4,700 (신품)', label: 'RTX 5090 32GB (Amazon)' },
+          { url: 'https://www.amazon.com/s?k=RTX+5090+32GB', productName: 'NVIDIA RTX 5090 32GB', productCategory: 'nvidia_gpu', priceRange: '$6,999 (신품)', label: 'RTX 5090 32GB (Amazon)' },
         ],
       },
       whereToBuy: {
@@ -5202,7 +5202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Apple MLX Framework](https://github.com/ml-explore/mlx) — Apple Silicon Metal GPU 가속을 갖춘 Apple의 공식 오픈소스 ML 프레임워크.',
           '[Hugging Face의 mlx-community](https://huggingface.co/mlx-community) — Apple Silicon에서 직접 사용 가능하도록 사전 변환된 MLX 형식 모델.',
-          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — llama-bench를 포함한 크로스 플랫폼 LLM 추론. 속도 출처: [Apple Silicon 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/4167), [CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013). 전력: [Apple 공식 자료](https://support.apple.com/en-us/102027). 가격: [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [Macworld 리뷰](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). 파일 크기: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
+          '[llama.cpp](https://github.com/ggerganov/llama.cpp) — llama-bench를 포함한 크로스 플랫폼 LLM 추론. 속도 출처: [Apple Silicon 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/4167), [CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013). 전력: [Apple 공식 자료](https://support.apple.com/en-us/102027). 가격: [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [Macworld 리뷰](https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html). 파일 크기: [Ollama llama3.3](https://ollama.com/library/llama3.3/tags).',
           '[Mac Studio — Apple](https://www.apple.com/mac-studio/) — M4 Max, M5 Max, M5 Ultra 사양 및 가격 (M5 Ultra는 2026년 8월 25일 발표).',
           '[Ollama](https://ollama.com) — MLX 및 CUDA 백엔드를 통한 Llama, Mistral, Qwen 모델을 위한 크로스 플랫폼 추론 엔진.',
           '[LM Studio](https://lmstudio.ai) — Apple Silicon용 기본 MLX 백엔드와 NVIDIA용 CUDA 백엔드를 갖춘 데스크탑 GUI.',
