@@ -560,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Führen Sie eine erste Synthese über die Kommandozeile aus.',
-            whyItMatters: 'Das Paket liefert einen CLI-Einstiegspunkt, der beim ersten Gebrauch die Kokoro-82M-Gewichte herunterlädt und aus einer Textzeichenkette Sprache aus einer Textzeichenkette erzeugt, zum Beispiel `mlx_audio.tts.generate --model mlx-community/Kokoro-82M-bf16 --voice af_heart --text "Hello"`. Prüfen Sie das aktuelle README, da CLI-Flags sich zwischen Releases ändern können.',
+            whyItMatters: 'Das Paket liefert einen CLI-Einstiegspunkt, der beim ersten Gebrauch die Kokoro-82M-Gewichte herunterlädt und Sprache aus einer Textzeichenkette erzeugt, zum Beispiel `mlx_audio.tts.generate --model mlx-community/Kokoro-82M-bf16 --voice af_heart --text "Hello"`. Prüfen Sie das aktuelle README, da CLI-Flags sich zwischen Releases ändern können.',
           },
           {
             title: 'Wählen Sie eine Stimme und optional eine quantisierte Modellvariante.',

@@ -464,7 +464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Wie automatisiere ich E-Mail-Entwürfe mit einer lokalen KI, ohne meine E-Mails in die Cloud zu senden?',
         answer:
-          'Am besten kontrollierbar ist ein Python-IMAP-Skript, das ungelesene E-Mails liest, ohne sie als gelesen zu markieren, den Klartext an die lokale Ollama-API übergibt und einen Entwurf zur Prüfung ausgibt. Es versendet nichts. Grafisch geht es mit dem Thunderbird-Add-on ThunderAI, das einen lokalen Ollama-Server nutzen kann. Für mehrstufige Abläufe eignet sich selbst gehostetes n8n mit einem Ollama-Modellknoten.',
+          'Am besten kontrollierbar ist ein Python-IMAP-Skript, das ungelesene E-Mails liest, ohne sie als gelesen zu markieren, den Klartext an die lokale Ollama-API übergibt und einen Entwurf zur Prüfung speichert. Es versendet nichts. Grafisch geht es mit dem Thunderbird-Add-on ThunderAI, das einen lokalen Ollama-Server nutzen kann. Für mehrstufige Abläufe eignet sich selbst gehostetes n8n mit einem Ollama-Modellknoten.',
         bullets: [
           'IMAP + Python + Ollama: 50-Zeilen-Script, läuft nach Zeitplan, speichert Entwürfe lokal — das einfachste Setup.',
           'Thunderbird + ThunderAI: grafisch, ohne Code; wählen Sie Ollama als Anbieter, denn das Add-on unterstützt auch Cloud-Dienste.',
@@ -735,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**E-Mail-Inhalte in Protokollen:** Python-Scripts, die E-Mail-Inhalte auf stdout/stderr drucken, schreiben E-Mail-Daten in Protokolldateien, wenn sie über Cron mit aktivierter Protokollierung ausgeführt werden. Leiten Sie Protokolle auf `/dev/null` um oder verwenden Sie eine Protokollstufe, die E-Mail-Inhalte ausschließt.',
           '**n8n im Netzwerk:** Standardmäßig lauscht n8n auf allen Netzwerkschnittstellen, nicht nur auf localhost. Binden Sie es an `127.0.0.1` (siehe Setup 3), sofern Sie keinen Fernzugriff brauchen; andernfalls mit starkem Login, HTTPS und VPN. Die Ollama-API bleibt auf localhost.',
           '**App-Passwörter:** Konfigurieren Sie ein dediziertes App-spezifisches Passwort für IMAP-Zugriff in Gmail oder iCloud Mail, anstatt Ihr primäres Kontopasswort zu verwenden (Outlook.com verlangt stattdessen OAuth2). Widerrufen Sie es sofort, wenn das Script kompromittiert ist.',
-          '**Git-Repositories:** Wenn Sie Ihre Automatisierungs-Scripts versionskontrollieren, fügen Sie eine `.gitignore` hinzu, die alle `.env`-Dateien mit Anmeldedaten ausschließt. Verpflegen Sie niemals Anmeldedaten in einem öffentlichen oder privaten Repository.',
+          '**Git-Repositories:** Wenn Sie Ihre Automatisierungs-Scripts versionskontrollieren, fügen Sie eine `.gitignore` hinzu, die alle `.env`-Dateien mit Anmeldedaten ausschließt. Committen Sie niemals Anmeldedaten in ein öffentliches oder privates Repository.',
         ],
         callouts: [
           {
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Comment automatiser la rédaction d\'e-mail avec une IA locale sans envoyer mes e-mails au cloud ?',
         answer:
-          'Le montage le plus maîtrisable est un script Python IMAP qui lit les e-mails non lus sans les marquer comme lus, transmet le texte à l\'API locale d\'Ollama et affiche un brouillon à relire. Il n\'envoie rien. En version graphique, l\'extension ThunderAI pour Thunderbird peut utiliser un serveur Ollama local. Pour des flux à plusieurs étapes, n8n auto-hébergé avec un nœud Ollama convient.',
+          'Le montage le plus maîtrisable est un script Python IMAP qui lit les e-mails non lus sans les marquer comme lus, transmet le texte à l\'API locale d\'Ollama et enregistre un brouillon à relire. Il n\'envoie rien. En version graphique, l\'extension ThunderAI pour Thunderbird peut utiliser un serveur Ollama local. Pour des flux à plusieurs étapes, n8n auto-hébergé avec un nœud Ollama convient.',
         bullets: [
           'IMAP + Python + Ollama : script de 50 lignes, s\'exécute selon un calendrier, enregistre les brouillons localement — la configuration la plus simple.',
           'Thunderbird + ThunderAI : graphique, sans code ; choisissez Ollama, car l\'extension prend aussi en charge des services cloud.',
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Cómo automatizo la redacción de emails con un LLM local sin enviar mis emails a la nube?',
         answer:
-          'El montaje más controlable es un script en Python que lee por IMAP los correos no leídos sin marcarlos como leídos, pasa el texto a la API local de Ollama y muestra un borrador para revisar. No envía nada. Como opción gráfica, el complemento ThunderAI para Thunderbird puede usar un servidor Ollama local. Para flujos de varios pasos sirve n8n autoalojado con un nodo Ollama.',
+          'El montaje más controlable es un script en Python que lee por IMAP los correos no leídos sin marcarlos como leídos, pasa el texto a la API local de Ollama y guarda un borrador para revisar. No envía nada. Como opción gráfica, el complemento ThunderAI para Thunderbird puede usar un servidor Ollama local. Para flujos de varios pasos sirve n8n autoalojado con un nodo Ollama.',
         bullets: [
           'IMAP + Python + Ollama: script de 50 líneas, se ejecuta según un horario, guarda borradores localmente — la configuración más sencilla.',
           'Thunderbird + ThunderAI: gráfico y sin código; elige Ollama, porque el complemento también admite servicios en la nube.',
@@ -1734,7 +1734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Como automatizo a redação de e-mails com um LLM local sem enviar meus e-mails para a nuvem?',
         answer:
-          'A montagem mais controlável é um script em Python que lê por IMAP os e-mails não lidos sem marcá-los como lidos, passa o texto à API local do Ollama e mostra um rascunho para revisão. Ele não envia nada. Como opção gráfica, a extensão ThunderAI do Thunderbird pode usar um servidor Ollama local. Para fluxos com várias etapas, use n8n auto-hospedado com um nó Ollama.',
+          'A montagem mais controlável é um script em Python que lê por IMAP os e-mails não lidos sem marcá-los como lidos, passa o texto à API local do Ollama e salva um rascunho para revisão. Ele não envia nada. Como opção gráfica, a extensão ThunderAI do Thunderbird pode usar um servidor Ollama local. Para fluxos com várias etapas, use n8n auto-hospedado com um nó Ollama.',
         bullets: [
           'IMAP + Python + Ollama: script de 50 linhas, roda em um agendamento, salva rascunhos localmente — a configuração mais simples.',
           'Thunderbird + ThunderAI: gráfico e sem código; escolha o Ollama, pois a extensão também aceita serviços na nuvem.',
@@ -2266,7 +2266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**本文切り詰め：** Ollama に渡す前にメール本文を 2,000〜3,000 文字に制限。長いメールスレッドはドラフト返信に有用なコンテキストをめったに追加せず、生成を遅くします。',
           '**HTML削除：** メール本文が HTML の場合、`html.parser` または `BeautifulSoup` を使用してプレーンテキストを抽出してからモデルに渡す。HTML タグは生成品質を低下させます。',
           '**スケジューリング：** macOS/Linux では Cron エントリ (`crontab -e`) を追加してスクリプトを 30 分ごとに実行。Windows では Task Scheduler を Python インタープリタパスで使用。',
-          '**ドラフト保存：** ドラフトをメール参照のローカルテキストファイルに書き込む （上のスクリプトはMessage-IDをファイル名にします） または `mail.append()` を使用して IMAP「ドラフト」フォルダにプッシュ。テキストファイル読み取りは確認用としてより安全；IMAP ドラフトはどのクライアントからでも送信を許可。',
+          '**ドラフト保存：** 下書きはメールごとのローカルテキストファイルに書き出すか（上のスクリプトはMessage-IDをファイル名にします）、`mail.append()`でIMAPの「下書き」フォルダーに追加します。確認にはテキストファイルのほうが安全で、IMAPの下書きならどのメールソフトからでも送信できます。',
         ],
         callouts: [
           {
@@ -2383,8 +2383,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**メール・カレンダー自動化タスクは大型の強力モデルより小型の高速モデルを優先します。** ビジネス email 返信作成、会議アジェンダ生成、受信トレイ要約には Llama 3.3 70B は不要——interactive に感じ、使用可能なビジネステキストを生成できるほど高速で一貫性があるモデルが必要。すべての use cases 上の broader モデルランドスケープについて、[2026 年のベスト ローカル LLMs](/ja/local-llms/best-local-llms) を参照。 Ollamaには、Qwen3.5 9BやGemma 4 12Bといったより新しい小型モデルもあります。このガイドの例はQwen3 14Bを使っていますが、モデル名を差し替えれば別のモデルも試せます。',
         columns: ['タスク', '推奨モデル', 'VRAM (Q4)', 'なぜ'],
         rows: [
-          { 'タスク': 'Email 返信ドラフト作成', '推奨モデル': 'Qwen3 14B', 'VRAM (Q4)': '~9 GB', 'なぜ': 'ビジネス writing quality と生成速度の良いバランス；フォーマルと casual registers を処理' },
-          { 'タスク': 'クイック 1 行返信', '推奨モデル': 'Phi-4 Mini', 'VRAM (Q4)': '~3 GB', 'なぜ': 'ここでは最小の選択肢；シンプルな承認と scheduling 返信で十分' },
+          { 'タスク': 'Email 返信ドラフト作成', '推奨モデル': 'Qwen3 14B', 'VRAM (Q4)': '~9 GB', 'なぜ': 'ビジネス文の品質と生成速度のバランスが良く、丁寧な文体とくだけた文体の両方に対応' },
+          { 'タスク': 'クイック 1 行返信', '推奨モデル': 'Phi-4 Mini', 'VRAM (Q4)': '~3 GB', 'なぜ': 'ここでは最小の選択肢；シンプルな承認と 日程調整の返信で十分' },
           { 'タスク': '会議 agenda 生成', '推奨モデル': 'Qwen3 14B', 'VRAM (Q4)': '~9 GB', 'なぜ': '構造化リスト生成で良好；agenda format はその能力内' },
           { 'タスク': '長 email thread 要約', '推奨モデル': 'Llama 3.3 70B or Qwen3 32B', 'VRAM (Q4)': '~42 GB / ~20 GB', 'なぜ': 'Long context adherence はマルチメッセージ threads に重要；小型モデルは詳細を見落とす' },
           { 'タスク': '機密/法的通信', '推奨モデル': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', 'なぜ': '複雑な文章向けの大型モデル。重要な内容は必ず全文を確認' },
@@ -2858,7 +2858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**IMAP凭据：** 存储在环境变量或本地秘密管理器中（macOS Keychain、Linux`secret-tool`、Windows凭据管理器）。永远不要存储在脚本源代码或可能同步到云存储库的文件中。',
           '**日志中的电子邮件内容：** 将电子邮件内容打印到stdout/stderr的Python脚本会在通过cron运行且启用日志时将电子邮件数据写入日志文件。将日志重定向到`/dev/null`或使用排除电子邮件内容的日志级别。',
           '**n8n的网络暴露：** n8n默认监听所有网络接口，而不只是localhost。若不需要远程访问，请绑定到`127.0.0.1`（见方案3）；需要时请使用强密码、HTTPS和VPN。Ollama API保持仅本机访问。',
-          '**应用密码：** 为Gmail或iCloud邮件的IMAP访问设置专用的应用专用密码，不要使用账户主密码（Outlook.com则要求OAuth2）。如果脚本遭到入侵，立即撤销该密码。',
+          '**应用密码：** 为Gmail或iCloud邮件的IMAP访问设置应用专用密码，不要使用账户主密码（Outlook.com则要求OAuth2）。如果脚本遭到入侵，立即撤销该密码。',
           '**Git存储库：** 当将自动化脚本放入版本控制时，添加`.gitignore`以排除包含凭据的`.env`文件。永远不要将凭据提交到公开或私有存储库。',
         ],
         callouts: [
@@ -3002,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'كيف أُؤتمت صياغة البريد الإلكتروني بنموذج LLM محلي دون إرسال رسائلي إلى السحابة؟',
         answer:
-          'أكثر الإعدادات قابلية للتحكم سكربت Python يقرأ الرسائل غير المقروءة عبر IMAP دون تعليمها كمقروءة، ويمرر النص إلى واجهة Ollama المحلية، ويعرض مسودة للمراجعة، ولا يرسل شيئاً. وللواجهة الرسومية يمكن لإضافة ThunderAI في Thunderbird استخدام خادم Ollama محلي. وللمسارات متعددة الخطوات يناسب n8n المستضاف ذاتياً مع عقدة Ollama.',
+          'أكثر الإعدادات قابلية للتحكم سكربت Python يقرأ الرسائل غير المقروءة عبر IMAP دون تعليمها كمقروءة، ويمرر النص إلى واجهة Ollama المحلية، ويحفظ مسودة للمراجعة، ولا يرسل شيئاً. وللواجهة الرسومية يمكن لإضافة ThunderAI في Thunderbird استخدام خادم Ollama محلي. وللمسارات متعددة الخطوات يناسب n8n المستضاف ذاتياً مع عقدة Ollama.',
         bullets: [
           'IMAP + Python + Ollama: سكريبت من 50 سطراً، يعمل وفق جدول، يحفظ المسودات محلياً — أبسط إعداد.',
           'Thunderbird + ThunderAI: واجهة رسومية دون برمجة؛ اختر Ollama لأن الإضافة تدعم أيضاً خدمات سحابية.',
@@ -3105,7 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'imap-python',
         title: 'الإعداد 1: IMAP + Python + Ollama',
         content:
-          '**الإعداد الأكثر قابلية للتحكم: سكربت Python يقرأ الرسائل غير المقروءة عبر IMAP ويستخرج النص العادي ويمرره إلى واجهة Ollama المحلية ويطبع مسودة رد.** جدوله عبر cron أو Task Scheduler. لا يحتاج خارج المكتبة القياسية إلا عميل Ollama لـ Python (`pip install ollama`). يفتح السكربت صندوق الوارد للقراءة فقط ولا يحتوي أي كود إرسال.',
+          '**الإعداد الأكثر قابلية للتحكم: سكربت Python يقرأ الرسائل غير المقروءة عبر IMAP ويستخرج النص العادي ويمرره إلى واجهة Ollama المحلية ويحفظ مسودة الرد في ملف نصي.** جدوله عبر cron أو Task Scheduler. لا يحتاج خارج المكتبة القياسية إلا عميل Ollama لـ Python (`pip install ollama`). يفتح السكربت صندوق الوارد للقراءة فقط ولا يحتوي أي كود إرسال.',
         image: '/images/local-llm-email-and-calendar-automation-imap-pipeline-en.svg',
         imageCaption: 'خط أنابيب محلي لمسودات البريد الإلكتروني عبر IMAP + Python + Ollama: 4 خطوات من جلب رسالة غير مقروءة إلى حفظ المسودة، باستخدام Qwen3 14B (9 GB VRAM) عبر واجهة Ollama المحلية — بدون أي استدعاءات لواجهة برمجة سحابية.',
         promptExamples: [

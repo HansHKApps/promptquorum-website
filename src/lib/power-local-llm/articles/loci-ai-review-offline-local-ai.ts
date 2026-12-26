@@ -1061,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Vorteil': 'Funktioniert plattformübergreifend',
-            'Was es in der Praxis bedeutet': 'Ein kostenlosen Kauf (die App ist kostenlos) auf iPhone, iPad, Android, Mac und Windows.',
+            'Was es in der Praxis bedeutet': 'Ein kostenloser Kauf (die App ist kostenlos) auf iPhone, iPad, Android, Mac und Windows.',
             'Einschränkung / Vorbehalt': 'Qualität und Fähigkeiten können pro Plattform variieren; Apple-Gerätepriorität ist im Design offensichtlich.',
           },
           {
