@@ -57,3 +57,7 @@ Refresh integrity: removed or replaced lines (all files except krita) trace to t
 - best-smart-home-hubs-2027 hero picture (not part of the findings) still shows "2027", Hubitat $179.95 and prices "confirmed 2026-07-16"; the text says $184.95.
 - ja seoTitle of best-local-rag-tools repeats 比較 ("ツール比較2026：10選を比較").
 - No seo-changelog entry for packet 9 yet.
+
+## Round 2 (commit 6ef8c86ee, F0418 only)
+
+Verdict: PASS. The nine lines match the required text in all 9 languages, nothing else changed, the file parses (0 diagnostics), and the 800 MB figure appears only on those nine lines, none attributed to `.smart-env/`. Risk-checker criteria on the changed lines only: PASS, 0 / 0 / 0 / 0. Open item 1 is closed.
