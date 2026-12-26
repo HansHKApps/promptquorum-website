@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Lokale Tools für Modelltraining und Betrieb im Vergleich (2026): Fine-Tuning und Observability',
     seoTitle: 'Lokales Fine-Tuning & LLM-Observability 2026',
     intro:
-      `Tools für das Training und den Betrieb lokaler Sprachmodelle sind zwei verschiedene Produktarten — Fine-Tuning-Tools, die ein Modell anpassen, sowie Observability- und Evaluierungs-Tools, die zeigen, wie es sich im Einsatz verhält — und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${TO_TOTAL} kostenlose und Freemium-Tools, jeweils innerhalb einer Art, anhand einer Vergleichstabelle, die aus denselben Daten erzeugt wird wie der jeweilige PromptQuorum-Test des Tools, sodass Tabelle und Tests einander nicht widersprechen können.`,
+      `Tools für das Training und den Betrieb lokaler Sprachmodelle sind zwei verschiedene Produktarten — Fine-Tuning-Tools, die ein Modell anpassen, sowie Observability- und Evaluierungs-Tools, die zeigen, wie es sich im Einsatz verhält — und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${TO_TOTAL} kostenlose und Freemium-Tools, jeweils innerhalb einer Art, anhand einer Vergleichstabelle, die aus denselben Daten erzeugt wird wie die jeweilige PromptQuorum-Rezension des Tools, sodass Tabelle und Rezensionen einander nicht widersprechen können.`,
     metaDescription:
       `Vergleich von ${TO_TOTAL} lokalen Tools für Training und Betrieb: Fine-Tuning (LLaMA-Factory, Unsloth) sowie LLM-Observability und Evaluierung (Langfuse, Plano). LoRA und QLoRA, GGUF-Export, Tracing, laut offizieller Dokumentation.`,
     twitterDescription:
@@ -264,7 +264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA GPU'],
     leadAnswerBlock:
-      `**Die ${TO_TOTAL} lokalen Tools für Training und Betrieb im PromptQuorum-Verzeichnis lassen sich in zwei Arten teilen, die getrennt verglichen werden sollten: Fine-Tuning-Tools (${TO_FINE_TUNING}) sowie Observability- und Evaluierungs-Tools (${TO_OBSERVABILITY_EVAL}).** Unter den Fine-Tuning-Tools dokumentieren [LLaMA-Factory](/de/power-local-llm/llama-factory-review) und [Unsloth](/de/power-local-llm/unsloth-review) LoRA- oder QLoRA-Training; unter den Observability-Tools dokumentieren [Langfuse](/de/power-local-llm/langfuse-review) und [Plano](/de/power-local-llm/plano-review) das Tracing von LLM-Aufrufen. Nutzen Sie die Vergleichstabelle unten und lesen Sie den jeweiligen Test des Tools, bevor Sie es installieren.`,
+      `**Die ${TO_TOTAL} lokalen Tools für Training und Betrieb im PromptQuorum-Verzeichnis lassen sich in zwei Arten teilen, die getrennt verglichen werden sollten: Fine-Tuning-Tools (${TO_FINE_TUNING}) sowie Observability- und Evaluierungs-Tools (${TO_OBSERVABILITY_EVAL}).** Unter den Fine-Tuning-Tools dokumentieren [LLaMA-Factory](/de/power-local-llm/llama-factory-review) und [Unsloth](/de/power-local-llm/unsloth-review) LoRA- oder QLoRA-Training; unter den Observability-Tools dokumentieren [Langfuse](/de/power-local-llm/langfuse-review) und [Plano](/de/power-local-llm/plano-review) das Tracing von LLM-Aufrufen. Nutzen Sie die Vergleichstabelle unten und lesen Sie die jeweilige Rezension des Tools, bevor Sie es installieren.`,
     quickAnswerTop: {
       en: {
         question: 'Welches lokale Fine-Tuning- oder Observability-Tool sollte ich verwenden?',
@@ -295,7 +295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: `Lokale Tools für Training und Betrieb sind zwei verschiedene Produktarten — Fine-Tuning-Tools sowie Observability- und Evaluierungs-Tools —, daher werden die ${TO_TOTAL} Tools im PromptQuorum-Verzeichnis innerhalb der jeweiligen Art verglichen, anhand einer Tabelle, die aus denselben Tooldaten erzeugt wird wie der jeweilige Test des Tools.`,
+            text: `Lokale Tools für Training und Betrieb sind zwei verschiedene Produktarten — Fine-Tuning-Tools sowie Observability- und Evaluierungs-Tools —, daher werden die ${TO_TOTAL} Tools im PromptQuorum-Verzeichnis innerhalb der jeweiligen Art verglichen, anhand einer Tabelle, die aus denselben Tooldaten erzeugt wird wie die jeweilige Rezension des Tools.`,
           },
           {
             type: 'plain-terms',
@@ -305,23 +305,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${TO_TOTAL} Tools, zwei Arten: Fine-Tuning (${TO_FINE_TUNING}) sowie Observability und Evaluierung (${TO_OBSERVABILITY_EVAL}). Ein Tool, das mehr als eine Aufgabe erfüllt, erscheint in jeder Art, zu der es gehört.`,
           'Die Tabelle wird aus dem Datensatz jedes Tools erzeugt und mit dessen offizieller README oder Website abgeglichen; ein Strich bedeutet „in der Dokumentation nicht angegeben“, niemals „nein“.',
-          'Das ist eine kleine Gruppe: Für die Unterkategorien Datensätze und Modell-Hubs gibt es im Verzeichnis noch keine getesteten Tools, daher werden sie hier nicht verglichen.',
-          'Jeder Toolname in der Tabelle verlinkt auf den eigenen PromptQuorum-Test, in dem Installationsschritte und Grenzen behandelt werden.',
+          'Das ist eine kleine Gruppe: Für die Unterkategorien Datensätze und Modell-Hubs gibt es im Verzeichnis noch keine rezensierten Tools, daher werden sie hier nicht verglichen.',
+          'Jeder Toolname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.',
         ],
       },
       howWeCompared: {
         id: 'how-we-compared',
         title: 'So haben wir verglichen',
         content: [
-          'Die Fakten jedes Tools — Preis, Lizenz, Plattformen, Hardwareanforderungen und kategoriespezifische Merkmale — werden einmalig im Verzeichniseintrag des Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und der Test des Tools stützt sich auf denselben Eintrag, sodass beide keine unterschiedlichen Werte nennen können.',
-          'Kategoriespezifische Merkmale (zum Beispiel LoRA- und QLoRA-Unterstützung oder Tracing) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und am genauen Wortlaut dort geprüft. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich, statt zu raten; wo eine Aussage eingeschränkt ist (nur Roadmap, eine Enterprise-Edition oder ein separates Paket), wird das Merkmal aus der Tabelle weggelassen und stattdessen im Test des Tools behandelt.',
-          'Nur Tools mit eigenem PromptQuorum-Test stehen in der Tabelle. Der Vergleich erstellt keine Rangfolge der Tools, denn welches das richtige ist, hängt von Ihrer Rahmenbedingung ab.',
+          'Die Fakten jedes Tools — Preis, Lizenz, Plattformen, Hardwareanforderungen und kategoriespezifische Merkmale — werden einmalig im Verzeichniseintrag des Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und die Rezension des Tools stützt sich auf denselben Eintrag, sodass beide keine unterschiedlichen Werte nennen können.',
+          'Kategoriespezifische Merkmale (zum Beispiel LoRA- und QLoRA-Unterstützung oder Tracing) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und am genauen Wortlaut dort geprüft. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich, statt zu raten; wo eine Aussage eingeschränkt ist (nur Roadmap, eine Enterprise-Edition oder ein separates Paket), wird das Merkmal aus der Tabelle weggelassen und stattdessen in der Rezension des Tools behandelt.',
+          'Nur Tools mit eigener PromptQuorum-Rezension stehen in der Tabelle. Der Vergleich erstellt keine Rangfolge der Tools, denn welches das richtige ist, hängt von Ihrer Rahmenbedingung ab.',
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
         title: 'Vergleichstabelle',
-        content: 'Wählen Sie unten eine Art von Tool und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um den vollständigen PromptQuorum-Test zu öffnen. Hinweis: In der Fine-Tuning-Tabelle deckt die Spalte „LoRA / QLoRA" sowohl Fine-Tuning von Sprachmodellen (LLaMA-Factory, Unsloth) als auch LoRA-Training für Bildmodelle (OneTrainer, Locally Uncensored) ab — lesen Sie den Abschnitt unter der Tabelle für diese Unterscheidung, bevor Sie Zeilen vergleichen.',
+        content: 'Wählen Sie unten eine Art von Tool und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um die vollständige PromptQuorum-Rezension zu öffnen. Hinweis: In der Fine-Tuning-Tabelle deckt die Spalte „LoRA / QLoRA" sowohl Fine-Tuning von Sprachmodellen (LLaMA-Factory, Unsloth) als auch LoRA-Training für Bildmodelle (OneTrainer, Locally Uncensored) ab — lesen Sie den Abschnitt unter der Tabelle für diese Unterscheidung, bevor Sie Zeilen vergleichen.',
         component: 'CategoryCompareTable',
       },
       finetuneDifferences: {
@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Multi-GPU-Training.** [LLaMA-Factory](/de/power-local-llm/llama-factory-review) und [Unsloth](/de/power-local-llm/unsloth-review) dokumentieren Multi-GPU-Training.',
           '**Training mit wenig VRAM.** [LLaMA-Factory](/de/power-local-llm/llama-factory-review) und [Unsloth](/de/power-local-llm/unsloth-review) dokumentieren einen Modus für wenig VRAM bzw. zum Speichersparen.',
           '**Export nach GGUF oder Ollama.** [LLaMA-Factory](/de/power-local-llm/llama-factory-review) und [Unsloth](/de/power-local-llm/unsloth-review) dokumentieren den Export von Modellen nach GGUF oder Ollama.',
-          '**Dünn besetzte Zeilen.** [LoRAX](/de/power-local-llm/lorax-review) und [Second Me](/de/power-local-llm/second-me-review) erscheinen hier wegen ihrer Fine-Tuning-bezogenen Funktionen, doch ihre Dokumentation nennt keines der verglichenen Merkmale, daher zeigen ihre Zellen Striche; siehe ihre Tests.',
+          '**Dünn besetzte Zeilen.** [LoRAX](/de/power-local-llm/lorax-review) und [Second Me](/de/power-local-llm/second-me-review) erscheinen hier wegen ihrer Fine-Tuning-bezogenen Funktionen, doch ihre Dokumentation nennt keines der verglichenen Merkmale, daher zeigen ihre Zellen Striche; siehe ihre Rezensionen.',
         ],
       },
       observabilityDifferences: {
@@ -354,8 +354,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Er vergleicht dokumentierte Fähigkeiten, keine Ergebnisse. Er sagt nichts darüber aus, wie gut ein feinabgestimmtes Modell ist, wie schnell das Training auf Ihrer Hardware läuft oder wie genau ein Evaluierungswert ist — PromptQuorum hat das für die aufgeführten Tools nicht gemessen.',
           'Striche sind Lücken in der von uns geprüften Dokumentation, keine negativen Befunde. Manche Tools unterstützen möglicherweise eine Funktion, die ihre README nicht erwähnt.',
-          'Die Hardwareanforderungen für Fine-Tuning hängen stark vom Modell und den Einstellungen ab; lesen Sie den Test des Tools für realistische Anforderungen, bevor Sie einen Trainingslauf starten.',
-          'Tools ändern sich schnell. Der Test jedes Tools nennt die Version, gegen die er geprüft wurde, und dieser Leitfaden wird aktualisiert, wenn ein Test aktualisiert wird.',
+          'Die Hardwareanforderungen für Fine-Tuning hängen stark vom Modell und den Einstellungen ab; lesen Sie die Rezension des Tools für realistische Anforderungen, bevor Sie einen Trainingslauf starten.',
+          'Tools ändern sich schnell. Die Rezension jedes Tools nennt die Version, gegen die sie geprüft wurde, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.',
         ],
       },
       faq: {
@@ -368,11 +368,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was bedeutet ein Strich in der Vergleichstabelle?',
-            a: 'Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie den Test des Tools oder sein Repository.',
+            a: 'Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Tools oder sein Repository.',
           },
           {
             q: 'Warum gibt es hier so wenige Tools?',
-            a: 'Das Verzeichnis enthält in diesem Bereich bisher nur wenige getestete Tools und noch keine für Datensätze oder Modell-Hubs. Der Vergleich deckt ab, was getestet ist; weitere Tools werden hinzugefügt, sobald ihre Tests geschrieben sind.',
+            a: 'Das Verzeichnis enthält in diesem Bereich bisher nur wenige rezensierte Tools und noch keine für Datensätze oder Modell-Hubs. Der Vergleich deckt ab, was rezensiert ist; weitere Tools werden hinzugefügt, sobald ihre Rezensionen geschrieben sind.',
           },
           {
             q: 'Hat eines dieser Tools einen Affiliate-Link?',
@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie oft wird dieser Vergleich aktualisiert?',
-            a: 'Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn der Test eines der aufgeführten Tools aktualisiert wird, da die Tabelle aus denselben Daten wie diese Tests erzeugt wird.',
+            a: 'Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Tools aktualisiert wird, da die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.',
           },
         ],
       },
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          'Die offizielle README oder Website jedes Tools, aufgeführt im PromptQuorum-Test des Tools (verlinkt aus der Vergleichstabelle).',
+          'Die offizielle README oder Website jedes Tools, aufgeführt in der PromptQuorum-Rezension des Tools (verlinkt aus der Vergleichstabelle).',
           '[PromptQuorum-Verzeichnis für lokale KI-Apps](/de/directory) — der Datensatz, aus dem jede Zeile der Tabelle erzeugt wird.',
         ],
       },
