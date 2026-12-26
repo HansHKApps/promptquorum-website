@@ -142189,5 +142189,24 @@
       "t14": "2027-01-08",
       "t28": "2027-01-22"
     }
+  },
+  {
+    "id": "56fe689d-fb51-42a4-925e-f552e3e002da",
+    "slug": "/local-llms/best-ai-coding-assistant-local-llm",
+    "date": "2026-12-26T11:03:01.983Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Cursor vs Continue.dev vs Cody Compared",
+        "new": "Cline vs Grok Build (formerly Cursor) vs Cody Compared"
+      }
+    ],
+    "reason": "Consistency fix: removed discontinued Continue.dev from H1/FAQ/setup, renamed Cursor to Grok Build and Windsurf to Devin Desktop, removed closed Pro-tier and stale price comparisons, Cline joining Replit, source-based model FAQs (9 locales). Meta title/description not changed.",
+    "queries": [
+      "best ai coding assistant local llm",
+      "cline ollama setup"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
