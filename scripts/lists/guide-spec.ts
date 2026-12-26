@@ -29,7 +29,7 @@ export interface GuideSpec {
   theme: string           // existing theme enum value (never translated)
   publishDate: string
   nextRefreshDue: string
-  listSlug: string        // the matching "Best ..." list page this guide links to (and which links back)
+  listSlug?: string       // the matching "Best ..." list page this guide links to (and which links back); omit when the topic has no list page
   roundup: ListRoundupFilter // which reviewed apps fill the table: category tags + `columns: ['interfaces']`
   guideSlug: string       // the existing umbrella guide the page is placed after in the hub list
   copy: Record<Lang, GuideCopy>
