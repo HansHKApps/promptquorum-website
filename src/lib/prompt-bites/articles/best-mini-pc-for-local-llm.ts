@@ -189,7 +189,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Sollte ich jetzt den Mac Mini M4 kaufen oder auf den neuen M6/M5 Pro Mac Mini warten?',
-            a: 'Apple stellte den Mac Mini mit M6 und M5 Pro am 25. August 2026 vor, erhältlich ab 22. September: ab 899 $ (16 GB) bzw. 1.699 $ (24 GB). Der M4 startete bei 599 $, ab Mai 2026 lag sein US-Einstiegspreis bei 799 $. Ein Restposten oder gebrauchter M4 kann für 7–8B-Modelle weiter passen, wenn er deutlich weniger kostet als die neuen Modelle. 64 GB gibt es nur beim M5 Pro (ab 2.899 $); der M6 endet bei 32 GB.',
+            a: 'Apple stellte den Mac Mini mit M6 und M5 Pro am 25. August 2026 vor, erhältlich ab 22. September: ab 899 $ (16 GB) bzw. 1.699 $ (24 GB). Der M4 startete bei 599 $, ab Mai 2026 lag sein US-Einstiegspreis bei 799 $. Ein Restposten oder gebrauchter M4 kann für 7–8B-Modelle weiter passen, wenn er deutlich weniger kostet als die neuen Modelle. 64 GB gibt es nur beim M5 Pro (ab 2.899 $); der M6 endet bei 32 GB. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
           },
         ],
       },
@@ -272,7 +272,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Dois-je acheter le Mac Mini M4 maintenant ou attendre le nouveau Mac mini M6/M5 Pro ?',
-            a: 'Apple a annoncé les Mac mini M6 et M5 Pro le 25 août 2026, disponibles depuis le 22 septembre : à partir de 899 $ (16 Go) et 1 699 $ (24 Go). Le M4 est sorti à 599 $ et son prix de départ aux États-Unis est passé à 799 $ en mai 2026. Un M4 de stock ou d’occasion peut encore convenir aux modèles 7–8B s’il coûte nettement moins que les nouveaux. Pour 64 Go, seul le M5 Pro les propose (à partir de 2 899 $) ; le M6 s’arrête à 32 Go.',
+            a: 'Apple a annoncé les Mac mini M6 et M5 Pro le 25 août 2026, disponibles depuis le 22 septembre : à partir de 899 $ (16 Go) et 1 699 $ (24 Go). Le M4 est sorti à 599 $ et son prix de départ aux États-Unis est passé à 799 $ en mai 2026. Un M4 de stock ou d’occasion peut encore convenir aux modèles 7–8B s’il coûte nettement moins que les nouveaux. Pour 64 Go, seul le M5 Pro les propose (à partir de 2 899 $) ; le M6 s’arrête à 32 Go. Prix en dollars US ; les prix en France peuvent varier.',
           },
         ],
       },
@@ -355,7 +355,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '今Mac Mini M4を買うべきか、新型M6/M5 Pro Mac miniを待つべきか？',
-            a: 'Appleは2026年8月25日にM6とM5 ProのMac miniを発表し、9月22日に発売しました。899ドル（16GB）と1,699ドル（24GB）からです。M4は599ドルで発売され、2026年5月に米国の開始価格が799ドルになりました。在庫品や中古のM4が新型より明らかに安ければ、7〜8Bモデルには今も使えます。64GBが必要なら選べるのはM5 Proだけ（2,899ドルから）で、M6は32GBまでです。',
+            a: 'Appleは2026年8月25日にM6とM5 ProのMac miniを発表し、9月22日に発売しました。899ドル（16GB）と1,699ドル（24GB）からです。M4は599ドルで発売され、2026年5月に米国の開始価格が799ドルになりました。在庫品や中古のM4が新型より明らかに安ければ、7〜8Bモデルには今も使えます。64GBが必要なら選べるのはM5 Proだけ（2,899ドルから）で、M6は32GBまでです。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
           },
         ],
       },
@@ -521,7 +521,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Debería comprar el Mac Mini M4 ahora o esperar al nuevo Mac mini M6/M5 Pro?',
-            a: 'Apple anunció el Mac mini M6 y M5 Pro el 25 de agosto de 2026, disponible desde el 22 de septiembre: desde $899 (16 GB) y $1,699 (24 GB). El M4 salió a $599 y su precio inicial en EE. UU. pasó a $799 en mayo de 2026. Un M4 de stock o usado aún puede servir para modelos 7–8B si cuesta claramente menos que los nuevos. Si necesitas 64 GB, solo los ofrece el M5 Pro (desde $2,899); el M6 se queda en 32 GB.',
+            a: 'Apple anunció el Mac mini M6 y M5 Pro el 25 de agosto de 2026, disponible desde el 22 de septiembre: desde $899 (16 GB) y $1,699 (24 GB). El M4 salió a $599 y su precio inicial en EE. UU. pasó a $799 en mayo de 2026. Un M4 de stock o usado aún puede servir para modelos 7–8B si cuesta claramente menos que los nuevos. Si necesitas 64 GB, solo los ofrece el M5 Pro (desde $2,899); el M6 se queda en 32 GB. Los precios en tu país pueden variar según impuestos locales.',
           },
         ],
       },
@@ -604,7 +604,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Devo comprar o Mac Mini M4 agora ou esperar pelo novo Mac mini M6/M5 Pro?',
-            a: 'A Apple anunciou o Mac mini M6 e M5 Pro em 25 de agosto de 2026, disponível desde 22 de setembro: a partir de US$ 899 (16 GB) e US$ 1.699 (24 GB). O M4 foi lançado por US$ 599 e seu preço inicial nos EUA passou a US$ 799 em maio de 2026. Um M4 de estoque ou usado ainda pode servir para modelos 7–8B se custar bem menos que os novos. Para 64 GB, só o M5 Pro oferece (a partir de US$ 2.899); o M6 para em 32 GB.',
+            a: 'A Apple anunciou o Mac mini M6 e M5 Pro em 25 de agosto de 2026, disponível desde 22 de setembro: a partir de US$ 899 (16 GB) e US$ 1.699 (24 GB). O M4 foi lançado por US$ 599 e seu preço inicial nos EUA passou a US$ 799 em maio de 2026. Um M4 de estoque ou usado ainda pode servir para modelos 7–8B se custar bem menos que os novos. Para 64 GB, só o M5 Pro oferece (a partir de US$ 2.899); o M6 para em 32 GB. Os preços no Brasil podem variar bastante devido a impostos de importação.',
           },
         ],
       },
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '지금 Mac Mini M4를 사야 할까요, 아니면 신형 M6/M5 Pro Mac mini를 기다려야 할까요?',
-            a: 'Apple은 2026년 8월 25일 M6와 M5 Pro Mac mini를 발표했고 9월 22일부터 판매합니다. 각각 899달러(16GB), 1,699달러(24GB)부터입니다. M4는 599달러에 출시되었고 2026년 5월 미국 시작 가격이 799달러가 되었습니다. 재고나 중고 M4가 신제품보다 확실히 싸다면 7–8B 모델에는 여전히 쓸 만합니다. 64GB가 필요하면 M5 Pro만 제공하며(2,899달러부터) M6는 32GB까지입니다.',
+            a: 'Apple은 2026년 8월 25일 M6와 M5 Pro Mac mini를 발표했고 9월 22일부터 판매합니다. 각각 899달러(16GB), 1,699달러(24GB)부터입니다. M4는 599달러에 출시되었고 2026년 5월 미국 시작 가격이 799달러가 되었습니다. 재고나 중고 M4가 신제품보다 확실히 싸다면 7–8B 모델에는 여전히 쓸 만합니다. 64GB가 필요하면 M5 Pro만 제공하며(2,899달러부터) M6는 32GB까지입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
           },
         ],
       },
