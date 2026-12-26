@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Gemma 4 31B is the prose pick for 24 GB.** About 19–20 GB, 256K context, Apache 2.0, and the higher rubric score of the two 24 GB picks on EQ-Bench Creative Writing v3 (13.60 against 12.96); Qwen3.8-27B is ahead on Elo (1670 against 1369).',
-          '**Qwen3.8-27B is the long-context and instruction-following pick.** About 18 GB on Ollama, 256K context, Apache 2.0. No creative-writing score is published for it yet, so treat prose quality as unverified and test it on your own scenes.',
+          '**Qwen3.8-27B is the long-context and instruction-following pick.** About 18 GB on Ollama, 256K context, Apache 2.0. Its model card does not mention creative writing, so a leaderboard score is no substitute for testing it on your own scenes.',
           '**Match the model to your VRAM, not to a leaderboard.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B or Qwen3.8-27B. 48 GB or more: Llama 3.3 70B.',
           '**Hermes 4.3 36B is the low-refusal pick.** Apache 2.0, built on ByteDance Seed-OSS-36B, with Nous Research describing sharply reduced refusals. Dolphin 3.0 is the older alternative.',
           '**Sampling matters more than the model switch.** Temperature 0.9–1.1 and top-p 0.92–0.95 for prose; turn thinking mode off for fiction. Coding-style settings (0.2–0.4) produce flat prose.',
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Per-Model Verdicts',
         items: [
           '**Gemma 4 31B is our first pick for prose on a 24 GB GPU or a 32 GB Mac.** It is a dense 30.7B model (19–20 GB on Ollama) with 256K context under Apache 2.0. On EQ-Bench Creative Writing v3 it has rubric 13.60 and Elo 1369; Qwen3.8-27B has the higher Elo (1670) and the lower rubric (12.96), so this pick is an editorial choice, not the leaderboard\'s.',
-          '**Qwen3.8-27B** — long-project pick. 262,144 tokens of native context (extensible to 1M with YaRN), Apache 2.0, about 18 GB on Ollama. Alibaba positions it for coding, agents, and research; the model card says nothing about creative writing and no creative score is published, so verify voice on your own scenes. Thinking mode is on by default; turn it off for prose.',
+          '**Qwen3.8-27B** — long-project pick. 262,144 tokens of native context (extensible to 1M with YaRN), Apache 2.0, about 18 GB on Ollama. Alibaba positions it for coding, agents, and research; the model card says nothing about creative writing, so verify voice on your own scenes. Thinking mode is on by default; turn it off for prose.',
           '**Gemma 4 26B-A4B and 12B** — same family, different trade-offs. The 26B mixture-of-experts model activates about 4B parameters per token, so it generates faster than the 31B at similar memory. The 12B fits 12 GB cards and still offers 256K context.',
           '**Mistral Small 3 24B** — the 16 GB option. Apache 2.0, about 14 GB, 32K context. It is a 2025 model and the oldest recommendation here other than Llama; it stays on the list because few newer models fit 16 GB. Its successor, Mistral Small 4 (March 2026, Apache 2.0), is a 119B mixture-of-experts model with about 6B active parameters, far beyond 16 GB.',
           '**Llama 3.3 70B** — the 48 GB reference. A December 2024 model under the Meta community license. For machines with 48 GB or more it remains a strong, widely supported choice; below that tier it is not practical.',
@@ -713,7 +713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Gemma 4 31B ist die Prosa-Wahl für 24 GB.** Rund 19–20 GB, 256K Kontext, Apache 2.0 und der höhere Rubrik-Wert der beiden 24-GB-Empfehlungen in EQ-Bench Creative Writing v3 (13,60 gegenüber 12,96); beim Elo liegt Qwen3.8-27B vorn (1670 gegenüber 1369).',
-          '**Qwen3.8-27B ist die Wahl für Langkontext und Anweisungstreue.** Etwa 18 GB bei Ollama, 256K Kontext, Apache 2.0. Für das Modell ist noch kein Kreativ-Wert veröffentlicht; die Prosa-Qualität gilt daher als ungeprüft — teste es an deinen eigenen Szenen.',
+          '**Qwen3.8-27B ist die Wahl für Langkontext und Anweisungstreue.** Etwa 18 GB bei Ollama, 256K Kontext, Apache 2.0. Die Modellkarte erwähnt kreatives Schreiben nicht; ein Ranglistenwert ersetzt daher nicht den Test an deinen eigenen Szenen.',
           '**Wähle nach VRAM, nicht nach Rangliste.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B oder Qwen3.8-27B. Ab 48 GB: Llama 3.3 70B.',
           '**Hermes 4.3 36B ist die ablehnungsarme Wahl.** Apache 2.0, basiert auf ByteDance Seed-OSS-36B; Nous Research beschreibt deutlich reduzierte Ablehnungen. Dolphin 3.0 ist die ältere Alternative.',
           '**Sampling wirkt stärker als der Modellwechsel.** Temperatur 0,9–1,1 und Top-p 0,92–0,95 für Prosa; Thinking-Modus bei Fiktion ausschalten. Coding-Werte (0,2–0,4) erzeugen flache Prosa.',
@@ -903,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Urteile je Modell',
         items: [
           '**Gemma 4 31B ist unsere erste Wahl für Prosa auf einer 24-GB-GPU oder einem Mac mit 32 GB.** Es ist ein dichtes 30,7B-Modell (19–20 GB bei Ollama) mit 256K Kontext unter Apache 2.0. In EQ-Bench Creative Writing v3 hat es Rubrik 13,60 und 1369 Elo; Qwen3.8-27B hat den höheren Elo (1670) und den niedrigeren Rubrik-Wert (12,96). Diese Wahl ist also redaktionell, nicht die der Rangliste.',
-          '**Qwen3.8-27B** — Wahl für lange Projekte. 262.144 Token nativer Kontext (mit YaRN bis 1M erweiterbar), Apache 2.0, etwa 18 GB bei Ollama. Alibaba positioniert es für Coding, Agenten und Recherche; die Modellkarte sagt nichts zu kreativem Schreiben, und es gibt keinen Kreativ-Wert — prüfe die Stimme also an eigenen Szenen. Der Thinking-Modus ist standardmäßig an; für Prosa ausschalten.',
+          '**Qwen3.8-27B** — Wahl für lange Projekte. 262.144 Token nativer Kontext (mit YaRN bis 1M erweiterbar), Apache 2.0, etwa 18 GB bei Ollama. Alibaba positioniert es für Coding, Agenten und Recherche; die Modellkarte sagt nichts zu kreativem Schreiben — prüfe die Stimme also an eigenen Szenen. Der Thinking-Modus ist standardmäßig an; für Prosa ausschalten.',
           '**Gemma 4 26B-A4B und 12B** — gleiche Familie, andere Kompromisse. Das 26B-Mixture-of-Experts-Modell aktiviert etwa 4B Parameter pro Token und erzeugt deshalb bei ähnlichem Speicher schneller als das 31B. Das 12B passt auf 12-GB-Karten und bietet weiterhin 256K Kontext.',
           '**Mistral Small 3 24B** — die 16-GB-Option. Apache 2.0, etwa 14 GB, 32K Kontext. Es ist ein Modell von 2025 und neben Llama die älteste Empfehlung hier; es bleibt, weil nur wenige neuere Modelle auf 16 GB passen. Der Nachfolger Mistral Small 4 (März 2026, Apache 2.0) ist ein 119B-Mixture-of-Experts-Modell mit etwa 6B aktiven Parametern und liegt weit über 16 GB.',
           '**Llama 3.3 70B** — die 48-GB-Referenz. Ein Modell vom Dezember 2024 unter der Meta-Community-Lizenz. Auf Rechnern ab 48 GB bleibt es eine starke, breit unterstützte Wahl; darunter ist es nicht praktikabel.',
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Gemma 4 31B est le choix pour la prose sur 24 Go.** Environ 19–20 Go, contexte de 256K, Apache 2.0, et la meilleure note de grille des deux choix 24 Go sur EQ-Bench Creative Writing v3 (13,60 contre 12,96) ; Qwen3.8-27B est devant en Elo (1670 contre 1369).',
-          '**Qwen3.8-27B est le choix long contexte et respect des consignes.** Environ 18 Go sur Ollama, contexte 256K, Apache 2.0. Aucun score créatif n\'est publié pour lui ; sa qualité de prose reste non vérifiée, testez-le sur vos propres scènes.',
+          '**Qwen3.8-27B est le choix long contexte et respect des consignes.** Environ 18 Go sur Ollama, contexte 256K, Apache 2.0. Sa fiche modèle ne mentionne pas l\'écriture créative ; un score de classement ne remplace donc pas un test sur vos propres scènes.',
           '**Choisissez selon votre VRAM, pas selon un classement.** 8 Go : Qwen3.5 9B. 12 Go : Gemma 4 12B. 16 Go : Mistral Small 3 24B. 24 Go : Gemma 4 31B ou Qwen3.8-27B. 48 Go et plus : Llama 3.3 70B.',
           '**Hermes 4.3 36B est le choix à faibles refus.** Apache 2.0, bâti sur ByteDance Seed-OSS-36B ; Nous Research décrit des refus fortement réduits. Dolphin 3.0 est l\'alternative plus ancienne.',
           '**L\'échantillonnage compte plus que le changement de modèle.** Température 0,9–1,1 et top-p 0,92–0,95 pour la prose ; désactivez le mode thinking pour la fiction. Les réglages de code (0,2–0,4) donnent une prose plate.',
@@ -1483,7 +1483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict par modèle',
         items: [
           '**Gemma 4 31B est notre premier choix pour la prose sur un GPU de 24 Go ou un Mac de 32 Go.** C’est un modèle dense de 30,7B (19–20 Go sur Ollama) avec un contexte de 256K sous Apache 2.0. Sur EQ-Bench Creative Writing v3, il obtient 13,60 à la grille et 1369 Elo ; Qwen3.8-27B a l’Elo le plus élevé (1670) et la note de grille la plus basse (12,96). Ce choix est donc éditorial, pas celui du classement.',
-          '**Qwen3.8-27B** — choix pour longs projets. 262 144 tokens de contexte natif (extensible à 1M avec YaRN), Apache 2.0, environ 18 Go sur Ollama. Alibaba le positionne pour le code, les agents et la recherche ; la fiche ne dit rien de l\'écriture créative et aucun score créatif n\'est publié, vérifiez donc la voix sur vos scènes. Le mode thinking est activé par défaut ; désactivez-le pour la prose.',
+          '**Qwen3.8-27B** — choix pour longs projets. 262 144 tokens de contexte natif (extensible à 1M avec YaRN), Apache 2.0, environ 18 Go sur Ollama. Alibaba le positionne pour le code, les agents et la recherche ; la fiche ne dit rien de l\'écriture créative, vérifiez donc la voix sur vos scènes. Le mode thinking est activé par défaut ; désactivez-le pour la prose.',
           '**Gemma 4 26B-A4B et 12B** — même famille, compromis différents. Le modèle 26B en mixture of experts active environ 4B de paramètres par token ; il génère donc plus vite que le 31B à mémoire comparable. Le 12B tient sur les cartes de 12 Go et offre toujours un contexte 256K.',
           '**Mistral Small 3 24B** — l\'option 16 Go. Apache 2.0, environ 14 Go, contexte 32K. C\'est un modèle de 2025 et, avec Llama, la plus ancienne recommandation ici ; il reste car peu de modèles plus récents tiennent sur 16 Go. Son successeur, Mistral Small 4 (mars 2026, Apache 2.0), est un modèle mixture of experts de 119B avec environ 6B de paramètres actifs, très au-delà de 16 Go.',
           '**Llama 3.3 70B** — la référence 48 Go. Modèle de décembre 2024 sous licence communautaire Meta. Sur les machines de 48 Go et plus, il reste un choix solide et très bien supporté ; en dessous, il n\'est pas praticable.',
@@ -1873,7 +1873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**24 GBで散文を書くならGemma 4 31Bです。** 約19〜20 GB、256Kコンテキスト、Apache 2.0。EQ-Bench Creative Writing v3のルーブリック点は24 GBの2候補のうち高く（13.60対12.96）、EloはQwen3.8-27Bが上です（1670対1369）。',
-          '**Qwen3.8-27Bは長文脈と指示追従向けの選択です。** Ollamaで約18GB、256Kコンテキスト、Apache 2.0。創作スコアはまだ公開されておらず、散文の品質は未検証です。自分の場面で試してください。',
+          '**Qwen3.8-27Bは長文脈と指示追従向けの選択です。** Ollamaで約18GB、256Kコンテキスト、Apache 2.0。モデルカードに創作の記述はないため、リーダーボードのスコアだけに頼らず、自分の場面で試してください。',
           '**ランキングではなくVRAMでモデルを選びます。** 8GB：Qwen3.5 9B。12GB：Gemma 4 12B。16GB：Mistral Small 3 24B。24GB：Gemma 4 31BまたはQwen3.8-27B。48GB以上：Llama 3.3 70B。',
           '**Hermes 4.3 36Bは拒否の少ない選択です。** Apache 2.0で、ByteDance Seed-OSS-36Bがベース。Nous Researchは拒否が大幅に減ったと説明しています。Dolphin 3.0は旧世代の代替です。',
           '**モデルを替えるよりサンプリングのほうが効きます。** 散文は温度0.9〜1.1、top-p 0.92〜0.95。小説ではthinkingモードをオフに。コーディング用設定（0.2〜0.4）は平板な文章になります。',
@@ -2063,7 +2063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'モデル別の評価',
         items: [
           '**24 GBのGPUまたは32 GBのMacで散文を書くなら、第一候補はGemma 4 31Bです。** 30.7Bのdenseモデル（Ollamaで19〜20 GB）で、256Kコンテキスト、Apache 2.0です。EQ-Bench Creative Writing v3ではルーブリック13.60、1369 Elo。Qwen3.8-27BはEloが高く（1670）、ルーブリックは低い（12.96）ため、この選定は順位表ではなく編集判断です。',
-          '**Qwen3.8-27B** — 長期プロジェクト向け。ネイティブで262,144トークンのコンテキスト（YaRNで1Mまで拡張可）、Apache 2.0、Ollamaで約18GB。Alibabaはコーディング、エージェント、リサーチ向けと位置づけており、モデルカードに創作の記述はなく、創作スコアも公開されていません。自分の場面で声を確認してください。thinkingモードはデフォルトでオンなので、散文ではオフにします。',
+          '**Qwen3.8-27B** — 長期プロジェクト向け。ネイティブで262,144トークンのコンテキスト（YaRNで1Mまで拡張可）、Apache 2.0、Ollamaで約18GB。Alibabaはコーディング、エージェント、リサーチ向けと位置づけており、モデルカードに創作の記述はありません。自分の場面で声を確認してください。thinkingモードはデフォルトでオンなので、散文ではオフにします。',
           '**Gemma 4 26B-A4Bと12B** — 同じファミリーで、トレードオフが異なります。26BのMixture-of-Expertsモデルは1トークンあたり約4Bパラメータを稼働させるため、同程度のメモリで31Bより高速に生成します。12Bは12GBカードに収まり、256Kコンテキストも備えます。',
           '**Mistral Small 3 24B** — 16GBの選択肢。Apache 2.0、約14GB、32Kコンテキスト。2025年のモデルで、Llama以外では最も古い推奨ですが、16GBに収まる新しいモデルが少ないため残しています。後継のMistral Small 4（2026年3月、Apache 2.0）は、稼働パラメータ約6Bの119B Mixture-of-Expertsモデルで、16GBをはるかに超えます。',
           '**Llama 3.3 70B** — 48GBの基準。2024年12月のモデルで、Metaコミュニティライセンス。48GB以上のマシンでは強力で対応も広い選択肢ですが、それ未満では現実的ではありません。',
@@ -2453,7 +2453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**24 GB写散文首选Gemma 4 31B。** 约19–20 GB、256K上下文、Apache 2.0；在EQ-Bench Creative Writing v3上，它的评分细则分在两个24 GB推荐中更高（13.60对12.96），而Qwen3.8-27B的Elo更高（1670对1369）。',
-          '**Qwen3.8-27B是长上下文和指令遵循之选。** Ollama上约18GB，256K上下文，Apache 2.0。目前尚无公开的创意写作分数，散文质量未经验证，请用自己的场景测试。',
+          '**Qwen3.8-27B是长上下文和指令遵循之选。** Ollama上约18GB，256K上下文，Apache 2.0。模型卡未提及创意写作，排行榜分数不能代替用自己的场景测试。',
           '**按显存而不是排行榜选模型。** 8GB：Qwen3.5 9B。12GB：Gemma 4 12B。16GB：Mistral Small 3 24B。24GB：Gemma 4 31B或Qwen3.8-27B。48GB及以上：Llama 3.3 70B。',
           '**Hermes 4.3 36B是低拒绝率之选。** Apache 2.0，基于字节跳动Seed-OSS-36B；Nous Research称其拒绝大幅减少。Dolphin 3.0是较老的替代。',
           '**采样比换模型更重要。** 散文用温度0.9–1.1、top-p 0.92–0.95；写小说时关闭thinking模式。编程式设置（0.2–0.4）会让文字平淡。',
@@ -2643,7 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '各模型评价',
         items: [
           '**在24 GB显卡或32 GB Mac上写散文，我们首选Gemma 4 31B。** 它是30.7B的稠密模型（Ollama上19–20 GB），256K上下文，Apache 2.0。在EQ-Bench Creative Writing v3上评分细则13.60、1369 Elo；Qwen3.8-27B的Elo更高（1670）、评分细则更低（12.96），因此这是编辑判断，而不是榜单排序。',
-          '**Qwen3.8-27B** — 长篇项目之选。原生262,144 token上下文（用YaRN可扩展到1M），Apache 2.0，Ollama上约18GB。阿里巴巴将其定位于编程、智能体和研究；模型卡未提及创意写作，也没有公开的创意分数，所以请用自己的场景验证声音。thinking模式默认开启，写散文时请关闭。',
+          '**Qwen3.8-27B** — 长篇项目之选。原生262,144 token上下文（用YaRN可扩展到1M），Apache 2.0，Ollama上约18GB。阿里巴巴将其定位于编程、智能体和研究；模型卡未提及创意写作，所以请用自己的场景验证声音。thinking模式默认开启，写散文时请关闭。',
           '**Gemma 4 26B-A4B与12B** — 同一系列，取舍不同。26B混合专家模型每个token约激活4B参数，因此在相近内存下比31B生成更快。12B可放进12GB显卡，并仍提供256K上下文。',
           '**Mistral Small 3 24B** — 16GB之选。Apache 2.0，约14GB，32K上下文。它是2025年的模型，是除Llama外这里最老的推荐；保留它是因为能放进16GB的较新模型很少。其后继者Mistral Small 4（2026年3月，Apache 2.0）是激活参数约6B的119B混合专家模型，远超16GB。',
           '**Llama 3.3 70B** — 48GB的基准。2024年12月的模型，Meta社区许可证。对48GB及以上的机器，它仍是强大且支持广泛的选择；低于这个档位则不实用。',
@@ -3033,7 +3033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Gemma 4 31B es la opción para prosa en una GPU de 24 GB.** Unos 19–20 GB, contexto de 256K, Apache 2.0 y la puntuación de rúbrica más alta de las dos opciones de 24 GB en EQ-Bench Creative Writing v3 (13.60 frente a 12.96); Qwen3.8-27B va por delante en Elo (1670 frente a 1369).',
-          '**Qwen3.8-27B es la opción para contexto largo y seguimiento de instrucciones.** Unos 18 GB en Ollama, contexto de 256K, Apache 2.0. Aún no hay una puntuación creativa publicada, así que su calidad de prosa está sin verificar: pruébalo con tus propias escenas.',
+          '**Qwen3.8-27B es la opción para contexto largo y seguimiento de instrucciones.** Unos 18 GB en Ollama, contexto de 256K, Apache 2.0. Su ficha no menciona la escritura creativa, así que una puntuación de ranking no sustituye probarlo con tus propias escenas.',
           '**Elige según tu VRAM, no según una clasificación.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B o Qwen3.8-27B. 48 GB o más: Llama 3.3 70B.',
           '**Hermes 4.3 36B es la opción con pocos rechazos.** Apache 2.0, basado en ByteDance Seed-OSS-36B; Nous Research describe rechazos muy reducidos. Dolphin 3.0 es la alternativa más antigua.',
           '**El muestreo importa más que cambiar de modelo.** Temperatura 0,9–1,1 y top-p 0,92–0,95 para prosa; desactiva el modo thinking en ficción. Los ajustes de programación (0,2–0,4) producen prosa plana.',
@@ -3223,7 +3223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto por modelo',
         items: [
           '**Gemma 4 31B es nuestra primera opción para prosa en una GPU de 24 GB o un Mac de 32 GB.** Es un modelo denso de 30.7B (19–20 GB en Ollama) con contexto de 256K y licencia Apache 2.0. En EQ-Bench Creative Writing v3 tiene rúbrica 13.60 y 1369 Elo; Qwen3.8-27B tiene más Elo (1670) y menos rúbrica (12.96), así que esta elección es editorial, no la de la clasificación.',
-          '**Qwen3.8-27B** — opción para proyectos largos. 262.144 tokens de contexto nativo (ampliable a 1M con YaRN), Apache 2.0, unos 18 GB en Ollama. Alibaba lo plantea para programación, agentes e investigación; la ficha no dice nada de escritura creativa y no hay puntuación creativa publicada, así que verifica la voz con tus escenas. El modo thinking viene activado por defecto; desactívalo para prosa.',
+          '**Qwen3.8-27B** — opción para proyectos largos. 262.144 tokens de contexto nativo (ampliable a 1M con YaRN), Apache 2.0, unos 18 GB en Ollama. Alibaba lo plantea para programación, agentes e investigación; la ficha no dice nada de escritura creativa, así que verifica la voz con tus escenas. El modo thinking viene activado por defecto; desactívalo para prosa.',
           '**Gemma 4 26B-A4B y 12B** — misma familia, compromisos distintos. El modelo de mezcla de expertos de 26B activa unos 4B de parámetros por token, por lo que genera más rápido que el 31B con memoria similar. El 12B cabe en tarjetas de 12 GB y mantiene el contexto de 256K.',
           '**Mistral Small 3 24B** — la opción de 16 GB. Apache 2.0, unos 14 GB, contexto de 32K. Es un modelo de 2025 y, junto con Llama, la recomendación más antigua de aquí; sigue en la lista porque pocos modelos más nuevos caben en 16 GB. Su sucesor, Mistral Small 4 (marzo de 2026, Apache 2.0), es un modelo de mezcla de expertos de 119B con unos 6B de parámetros activos, muy por encima de 16 GB.',
           '**Llama 3.3 70B** — la referencia de 48 GB. Un modelo de diciembre de 2024 con la licencia comunitaria de Meta. En equipos de 48 GB o más sigue siendo una opción sólida y ampliamente compatible; por debajo de ese nivel no es práctico.',
@@ -3613,7 +3613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Gemma 4 31B é a escolha para prosa em 24 GB.** Cerca de 19–20 GB, contexto de 256K, Apache 2.0 e a maior nota de rubrica entre as duas escolhas de 24 GB no EQ-Bench Creative Writing v3 (13.60 contra 12.96); o Qwen3.8-27B está à frente em Elo (1670 contra 1369).',
-          '**O Qwen3.8-27B é a escolha para contexto longo e seguimento de instruções.** Cerca de 18 GB no Ollama, contexto de 256K, Apache 2.0. Ainda não há pontuação criativa publicada, então a qualidade da prosa não está verificada: teste com suas próprias cenas.',
+          '**O Qwen3.8-27B é a escolha para contexto longo e seguimento de instruções.** Cerca de 18 GB no Ollama, contexto de 256K, Apache 2.0. A ficha do modelo não menciona escrita criativa, então uma nota de ranking não substitui o teste com suas próprias cenas.',
           '**Escolha pela VRAM, não pelo ranking.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B ou Qwen3.8-27B. 48 GB ou mais: Llama 3.3 70B.',
           '**O Hermes 4.3 36B é a escolha com poucas recusas.** Apache 2.0, baseado no ByteDance Seed-OSS-36B; a Nous Research descreve recusas bastante reduzidas. O Dolphin 3.0 é a alternativa mais antiga.',
           '**A amostragem importa mais que trocar de modelo.** Temperatura 0,9–1,1 e top-p 0,92–0,95 para prosa; desligue o modo thinking na ficção. Configurações de programação (0,2–0,4) geram prosa sem vida.',
@@ -3803,7 +3803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredito por modelo',
         items: [
           '**Gemma 4 31B é a nossa primeira escolha para prosa em uma GPU de 24 GB ou um Mac de 32 GB.** É um modelo denso de 30.7B (19–20 GB no Ollama) com contexto de 256K sob Apache 2.0. No EQ-Bench Creative Writing v3 ele tem rubrica 13.60 e 1369 Elo; o Qwen3.8-27B tem Elo maior (1670) e rubrica menor (12.96), portanto esta é uma escolha editorial, não a do ranking.',
-          '**Qwen3.8-27B** — escolha para projetos longos. 262.144 tokens de contexto nativo (extensível a 1M com YaRN), Apache 2.0, cerca de 18 GB no Ollama. A Alibaba o posiciona para programação, agentes e pesquisa; a ficha não menciona escrita criativa e não há pontuação criativa publicada, então verifique a voz com suas cenas. O modo thinking vem ligado por padrão; desligue para prosa.',
+          '**Qwen3.8-27B** — escolha para projetos longos. 262.144 tokens de contexto nativo (extensível a 1M com YaRN), Apache 2.0, cerca de 18 GB no Ollama. A Alibaba o posiciona para programação, agentes e pesquisa; a ficha não menciona escrita criativa, então verifique a voz com suas cenas. O modo thinking vem ligado por padrão; desligue para prosa.',
           '**Gemma 4 26B-A4B e 12B** — mesma família, compromissos diferentes. O modelo de mistura de especialistas de 26B ativa cerca de 4B de parâmetros por token, por isso gera mais rápido que o 31B com memória parecida. O 12B cabe em placas de 12 GB e ainda oferece contexto de 256K.',
           '**Mistral Small 3 24B** — a opção de 16 GB. Apache 2.0, cerca de 14 GB, contexto de 32K. É um modelo de 2025 e, junto com o Llama, a recomendação mais antiga aqui; fica na lista porque poucos modelos mais novos cabem em 16 GB. Seu sucessor, o Mistral Small 4 (março de 2026, Apache 2.0), é um modelo de mistura de especialistas de 119B com cerca de 6B de parâmetros ativos, muito além de 16 GB.',
           '**Llama 3.3 70B** — a referência de 48 GB. Um modelo de dezembro de 2024 com a licença comunitária da Meta. Em máquinas de 48 GB ou mais, continua sendo uma escolha sólida e amplamente suportada; abaixo dessa faixa, não é prático.',
@@ -4192,7 +4192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Gemma 4 31B هو خيار النثر على 24 GB.** نحو 19–20 GB وسياق 256K ورخصة Apache 2.0، وله درجة التقييم المعياري (rubric) الأعلى بين خياري 24 GB في EQ-Bench Creative Writing v3 (13.60 مقابل 12.96)، بينما يتقدم Qwen3.8-27B في Elo ‏(1670 مقابل 1369).',
-          '**نموذج Qwen3.8-27B هو خيار السياق الطويل واتباع التعليمات.** نحو 18 جيجابايت على Ollama، وسياق 256K، ورخصة Apache 2.0. لا توجد بعد درجة إبداعية منشورة له، لذا فجودة نثره غير متحقق منها؛ اختبره على مشاهدك الخاصة.',
+          '**نموذج Qwen3.8-27B هو خيار السياق الطويل واتباع التعليمات.** نحو 18 جيجابايت على Ollama، وسياق 256K، ورخصة Apache 2.0. لا تذكر بطاقة النموذج الكتابة الإبداعية، لذا لا تغني درجة لوحة الصدارة عن اختباره على مشاهدك الخاصة.',
           '**اختر حسب VRAM لا حسب لوحة الترتيب.** 8 جيجابايت: نموذج Qwen3.5 9B. 12 جيجابايت: نموذج Gemma 4 12B. 16 جيجابايت: نموذج Mistral Small 3 24B. 24 جيجابايت: نموذج Gemma 4 31B أو Qwen3.8-27B. 48 جيجابايت أو أكثر: نموذج Llama 3.3 70B.',
           '**نموذج Hermes 4.3 36B هو الخيار منخفض الرفض.** رخصة Apache 2.0، ومبني على نموذج ByteDance Seed-OSS-36B؛ وتصف Nous Research انخفاضًا كبيرًا في الرفض. ونموذج Dolphin 3.0 بديل أقدم.',
           '**أخذ العينات أهم من تبديل النموذج.** درجة حرارة 0.9–1.1 وtop-p ‏0.92–0.95 للنثر؛ أوقف وضع thinking في الخيال. إعدادات البرمجة (0.2–0.4) تنتج نثرًا باهتًا.',
@@ -4382,7 +4382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الحكم على كل نموذج',
         items: [
           '**Gemma 4 31B هو خيارنا الأول للنثر على معالج رسومي بذاكرة 24 GB أو جهاز Mac بذاكرة 32 GB.** نموذج كثيف بحجم 30.7B ‏(19–20 GB على Ollama) بسياق 256K ورخصة Apache 2.0. درجته المعيارية في EQ-Bench Creative Writing v3 هي 13.60 ودرجة Elo ‏1369، أما Qwen3.8-27B فله Elo أعلى (1670) ودرجة معيارية أقل (12.96)، فهذا الاختيار تحريري وليس ترتيب القائمة.',
-          '**نموذج Qwen3.8-27B** — خيار المشاريع الطويلة. سياق أصلي بطول 262,144 رمزًا (قابل للتوسيع إلى 1M عبر YaRN)، ورخصة Apache 2.0، ونحو 18 جيجابايت على Ollama. تضعه Alibaba للبرمجة والوكلاء والبحث؛ ولا تذكر بطاقة النموذج شيئًا عن الكتابة الإبداعية، ولا توجد درجة إبداعية منشورة، فتحقق من الصوت على مشاهدك. وضع thinking مفعّل افتراضيًا؛ أوقفه للنثر.',
+          '**نموذج Qwen3.8-27B** — خيار المشاريع الطويلة. سياق أصلي بطول 262,144 رمزًا (قابل للتوسيع إلى 1M عبر YaRN)، ورخصة Apache 2.0، ونحو 18 جيجابايت على Ollama. تضعه Alibaba للبرمجة والوكلاء والبحث؛ ولا تذكر بطاقة النموذج شيئًا عن الكتابة الإبداعية، فتحقق من الصوت على مشاهدك. وضع thinking مفعّل افتراضيًا؛ أوقفه للنثر.',
           '**نموذجا Gemma 4 26B-A4B و12B** — العائلة نفسها بمفاضلات مختلفة. يفعّل نموذج خليط الخبراء 26B نحو 4B معامل لكل رمز، فيولّد أسرع من 31B بذاكرة مماثلة. ويناسب نموذج 12B بطاقات 12 جيجابايت ويحتفظ بسياق 256K.',
           '**نموذج Mistral Small 3 24B** — خيار 16 جيجابايت. رخصة Apache 2.0، ونحو 14 جيجابايت، وسياق 32K. هو نموذج 2025 وأقدم توصية هنا بعد Llama؛ بقي في القائمة لأن قليلًا من النماذج الأحدث تتسع في 16 جيجابايت. أما خليفته نموذج Mistral Small 4 (مارس 2026، رخصة Apache 2.0) فهو نموذج خليط خبراء بحجم 119B مع نحو 6B معامل نشط، وهو أكبر بكثير من 16 جيجابايت.',
           '**نموذج Llama 3.3 70B** — مرجع 48 جيجابايت. نموذج من ديسمبر 2024 برخصة مجتمع Meta. على الأجهزة بسعة 48 جيجابايت أو أكثر يظل خيارًا قويًا وواسع الدعم؛ وما دون ذلك لا يكون عمليًا.',
@@ -4772,7 +4772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**24 GB에서 산문에는 Gemma 4 31B입니다.** 약 19–20 GB, 256K 컨텍스트, Apache 2.0이며, EQ-Bench Creative Writing v3의 루브릭 점수는 24 GB 추천 두 모델 중 더 높고(13.60 대 12.96), Elo는 Qwen3.8-27B가 앞섭니다(1670 대 1369).',
-          '**Qwen3.8-27B는 긴 컨텍스트와 지시 따르기용 선택입니다.** Ollama에서 약 18GB, 256K 컨텍스트, Apache 2.0입니다. 아직 창작 점수가 공개되지 않아 산문 품질은 검증되지 않았으므로 직접 쓰는 장면으로 테스트하세요.',
+          '**Qwen3.8-27B는 긴 컨텍스트와 지시 따르기용 선택입니다.** Ollama에서 약 18GB, 256K 컨텍스트, Apache 2.0입니다. 모델 카드에 창작 글쓰기 언급이 없으므로, 리더보드 점수만 믿지 말고 직접 쓰는 장면으로 테스트하세요.',
           '**순위표가 아니라 VRAM으로 고르세요.** 8GB: Qwen3.5 9B. 12GB: Gemma 4 12B. 16GB: Mistral Small 3 24B. 24GB: Gemma 4 31B 또는 Qwen3.8-27B. 48GB 이상: Llama 3.3 70B.',
           '**Hermes 4.3 36B는 거부가 적은 선택입니다.** Apache 2.0이며 ByteDance Seed-OSS-36B를 기반으로 합니다. Nous Research는 거부가 크게 줄었다고 설명합니다. Dolphin 3.0은 더 오래된 대안입니다.',
           '**모델을 바꾸는 것보다 샘플링이 더 중요합니다.** 산문에는 온도 0.9–1.1과 top-p 0.92–0.95를 쓰고, 소설에서는 thinking 모드를 끄세요. 코딩용 설정(0.2–0.4)은 밋밋한 문장을 만듭니다.',
@@ -4962,7 +4962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '모델별 평가',
         items: [
           '**24 GB GPU 또는 32 GB Mac에서 산문을 쓴다면 첫 번째 선택은 Gemma 4 31B입니다.** 30.7B 밀집 모델(Ollama에서 19–20 GB)이며 256K 컨텍스트, Apache 2.0입니다. EQ-Bench Creative Writing v3에서 루브릭 13.60, 1369 Elo입니다. Qwen3.8-27B는 Elo가 더 높고(1670) 루브릭은 더 낮으므로(12.96), 이 선택은 순위표가 아닌 편집 판단입니다.',
-          '**Qwen3.8-27B** — 장기 프로젝트용 선택. 기본 262,144 토큰 컨텍스트(YaRN으로 1M까지 확장 가능), Apache 2.0, Ollama에서 약 18GB. Alibaba는 코딩, 에이전트, 리서치용으로 소개하며, 모델 카드에는 창작 글쓰기 언급이 없고 창작 점수도 공개되지 않았으므로 직접 쓰는 장면에서 목소리를 확인하세요. thinking 모드는 기본으로 켜져 있으므로 산문에서는 끄세요.',
+          '**Qwen3.8-27B** — 장기 프로젝트용 선택. 기본 262,144 토큰 컨텍스트(YaRN으로 1M까지 확장 가능), Apache 2.0, Ollama에서 약 18GB. Alibaba는 코딩, 에이전트, 리서치용으로 소개하며, 모델 카드에는 창작 글쓰기 언급이 없으므로 직접 쓰는 장면에서 목소리를 확인하세요. thinking 모드는 기본으로 켜져 있으므로 산문에서는 끄세요.',
           '**Gemma 4 26B-A4B와 12B** — 같은 계열, 다른 절충. 26B 혼합 전문가 모델은 토큰당 약 4B 매개변수를 활성화하므로 비슷한 메모리에서 31B보다 빠르게 생성합니다. 12B는 12GB 카드에 들어가며 256K 컨텍스트를 제공합니다.',
           '**Mistral Small 3 24B** — 16GB 선택지. Apache 2.0, 약 14GB, 32K 컨텍스트. 2025년 모델이며 Llama를 제외하면 여기서 가장 오래된 추천입니다. 16GB에 들어가는 더 새로운 모델이 드물어 목록에 남겼습니다. 후속 모델인 Mistral Small 4(2026년 3월, Apache 2.0)는 활성 매개변수 약 6B의 119B 혼합 전문가 모델로 16GB를 훨씬 넘습니다.',
           '**Llama 3.3 70B** — 48GB 기준. 2024년 12월 모델이며 Meta 커뮤니티 라이선스입니다. 48GB 이상 기기에서는 여전히 강력하고 폭넓게 지원되는 선택이지만, 그 아래에서는 실용적이지 않습니다.',

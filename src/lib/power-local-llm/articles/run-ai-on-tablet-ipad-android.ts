@@ -715,10 +715,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'dsgvo-context',
         title: 'Im DACH-Kontext: Datenschutz und lokale Inferenz',
         content:
-          'Für Benutzer in Deutschland, Österreich und der Schweiz hat die lokale Ausführung von KI-Modellen auf Tablets zusätzliche Bedeutung. **Die DSGVO-Artikel 28 (Auftragsverarbeitung) und 32 (Datenschutzmassnahmen) fördern Architekturen, bei denen Kundendaten nicht an Cloud-Services gesendet werden.** Lokale Inferenz auf einem Tablet — ob On-Device oder Remote-Verbindung zu einem Home-Computer — erfüllt diese Anforderungen ohne teure Enterprise-Lösungen.',
+          'Für Benutzer in Deutschland, Österreich und der Schweiz hat die lokale Ausführung von KI-Modellen auf Tablets zusätzliche Bedeutung. **Die DSGVO-Artikel 28 (Auftragsverarbeitung) und 32 (Sicherheit der Verarbeitung) gelten auch für lokale Architekturen.** Lokale Inferenz auf einem Tablet — ob On-Device oder Remote-Verbindung zu einem Home-Computer — kann Fragen zur Auftragsverarbeitung vereinfachen; ob Ihr Einsatz die DSGVO erfüllt, hängt vom Gesamtsetup ab. Dies ist keine Rechtsberatung.',
         items: [
-          '**DSGVO-Artikel 28 Compliance:** Wenn Ihr Tablet oder Home-Computer mit lokalen LLMs läuft, bleibt sensible Geschäftskommunikation innerhalb Ihres Netzwerks. Keine Datenübertragung zu US-Cloud-APIs (OpenAI, Google, Meta), die unter SCHREMS II-Bedenken fallen.',
-          '**Mittelstand-Anwendungsfälle:** Kleine und mittlere Unternehmen (KMU) in Deutschland können Phi-4 Mini oder Llama 3.2 lokal ausführen, um interne Dokumentenverwaltung, Kundenkommunikation und Produktbeschreibungen zu unterstützen, ohne DSGVO-Risiken zu tragen. Ein iPad Pro M5 mit 12 GB/16 GB im Büro ist ein kostengünstiger Einstiegspunkt.',
+          '**Datenfluss:** Wenn Ihr Tablet oder Home-Computer mit lokalen LLMs läuft, bleibt sensible Geschäftskommunikation innerhalb Ihres Netzwerks. Keine Datenübertragung zu US-Cloud-APIs (OpenAI, Google, Meta).',
+          '**Mittelstand-Anwendungsfälle:** Kleine und mittlere Unternehmen (KMU) in Deutschland können Phi-4 Mini oder Llama 3.2 lokal ausführen, um interne Dokumentenverwaltung, Kundenkommunikation und Produktbeschreibungen zu unterstützen. Ein iPad Pro M5 mit 12 GB/16 GB im Büro ist ein kostengünstiger Einstiegspunkt.',
         ],
         callouts: [
           {
@@ -839,11 +839,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Muss ich bei der Verwendung von lokalen Tablets die DSGVO beachten?',
-            a: 'Wenn Sie ein Tablet mit lokalen Modellen für berufliche Kommunikation in Deutschland, Österreich oder der Schweiz verwenden, ja. DSGVO Artikel 28 (Auftragsverarbeitung) und 32 (Datenschutzmassnahmen) erfordern, dass Kundendaten nicht an ungeprüfte Cloud-Services gesendet werden. Lokale Inferenz auf Ihrem Tablet oder Home-Computer erfüllt diese Anforderung. Dokumentieren Sie Ihre Setup-Architektur (wo Daten gespeichert sind, welche Modelle verwendet werden) für den Datenschutzbeauftragten bei auditpflichtigen Prozessen.',
+            a: 'Wenn Sie ein Tablet mit lokalen Modellen für berufliche Kommunikation in Deutschland, Österreich oder der Schweiz verwenden, ja. DSGVO Artikel 28 (Auftragsverarbeitung) und 32 (Sicherheit der Verarbeitung) gelten auch beim Einsatz lokaler Modelle. Lokale Inferenz vermeidet die Übertragung an Cloud-Anbieter, macht den Einsatz aber nicht automatisch DSGVO-konform; klären Sie das mit Ihrer Datenschutzbeauftragten. Dokumentieren Sie Ihre Setup-Architektur (wo Daten gespeichert sind, welche Modelle verwendet werden) für den Datenschutzbeauftragten bei auditpflichtigen Prozessen.',
           },
           {
             q: 'Ist ein Tablet mit lokalen Modellen für deutschen Mittelstand geeignet?',
-            a: 'Ja. Kleine und mittlere Unternehmen können einen iPad Pro M5 (12 GB / 16 GB) mit Phi-4 Mini oder Llama 3.2 für interne Dokumentenverwaltung, Geschäftskommunikation und Produktbeschreibungen einsetzen. Das Setup ist kostengünstiger als Enterprise-LLM-Dienste, erfüllt DSGVO-Anforderungen ohne externe Anwälte und gibt KMU Zugang zu Fähigkeiten, die sonst große Unternehmen vorbehalten sind. Der BSI empfiehlt diesen Ansatz für Organisationen unter der Datenschutz-Grundverordnung.',
+            a: 'Ja. Kleine und mittlere Unternehmen können einen iPad Pro M5 (12 GB / 16 GB) mit Phi-4 Mini oder Llama 3.2 für interne Dokumentenverwaltung, Geschäftskommunikation und Produktbeschreibungen einsetzen. Das Setup ist kostengünstiger als Enterprise-LLM-Dienste, gibt KMU Zugang zu Fähigkeiten, die sonst große Unternehmen vorbehalten sind.',
           },
           {
             q: 'Können ältere oder Einsteiger-iPads (iPad 9., 10. oder 11. Generation, iPad mini, iPad Air 5) ein lokales LLM ausführen?',
@@ -1218,10 +1218,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cnil-context',
         title: 'Considérations pour utilisateurs francophones',
         content:
-          'Pour utilisateurs en France, Belgique et Suisse romande : l\'exécution IA locale sur tablette offre avantages conformité. **La Commission Nationale de l\'Informatique et des Libertés (CNIL) recommande l\'inférence locale pour les données professionnelles sensibles** — communications clients, documents confidentiels, données patients, dossiers légaux restent dans réseau local. Architectures iPad/tablette connectées Ollama maison satisfont RGPD sans solutions enterprise coûteuses.',
+          'Pour utilisateurs en France, Belgique et Suisse romande : l\'exécution IA locale sur tablette permet de limiter les flux de données. **Avec l\'inférence locale, les communications clients, documents confidentiels, données patients et dossiers juridiques restent dans le réseau local.** Cela ne rend pas à lui seul un traitement conforme au RGPD : la conformité dépend de l\'ensemble du dispositif. Ceci ne constitue pas un conseil juridique.',
         items: [
-          '**CNIL + RGPD :** Si vous traitez données sensibles (communications clients, dossiers confidentiels, données patients) France, Belgique, Suisse — CNIL recommande inférence locale. Aucune transmission APIs cloud US sous RGPD.',
-          '**Mise en pratique :** iPad Pro M5 ou tablette Android (8 GB) + Ollama distant Mac/PC foyer = architecture simplement conforme CNIL. Documentez setup (stockage données, modèles) auprès de votre DPO.',
+          '**Flux de données :** si vous traitez des données sensibles (communications clients, dossiers confidentiels, données patients) en France, en Belgique ou en Suisse, l\'inférence locale évite leur transmission à des API cloud américaines. Le RGPD (en Suisse, la loi sur la protection des données) reste applicable.',
+          '**Mise en pratique :** iPad Pro M5 ou tablette Android (8 GB) + Ollama distant Mac/PC foyer = architecture dans laquelle les données restent chez vous. Documentez l\'installation (stockage des données, modèles) et faites vérifier sa conformité par votre DPO.',
         ],
       },
       commonMistakes: {
@@ -1706,16 +1706,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'meti-context',
         title: '日本・東アジアユーザーのための活用ポイント',
         content:
-          '日本のユーザーにとって、タブレットでのローカルAI実行には規制面での追加的な意義があります。**経済産業省（METI）は2024年のAIガバナンスガイドラインで、企業データを処理するAIシステムにおけるローカル推論アーキテクチャを推奨しています。** タブレット上またはホームマシンへのリモート接続でのローカル推論は、クラウドAPIへのデータ送信なしにこれらの要件を満たします。',
+          '日本のユーザーにとって、タブレットでのローカルAI実行には規制面での追加的な意義があります。**企業データを扱う場合は、経済産業省などが公表しているAI事業者ガイドラインと個人情報保護法を確認してください。** タブレット上またはホームマシンへのリモート接続でのローカル推論では、クラウドAPIへのデータ送信を避けられますが、それだけで法令やガイドラインへの適合が保証されるわけではありません。',
         items: [
-          '**METI AIガバナンス2024：** 経済産業省のガイドラインは、機密性の高い業務データを扱うシステムにローカル推論を推奨します。iPad Pro M5やAndroidタブレットのローカルモデルは、顧客データを海外クラウドに送信せずに動作します。',
-          '**東アジアのデータ主権：** 日本、マレーシア、シンガポール、韓国はデータローカリゼーション要件を強化しています。タブレットのローカル推論またはローカルネットワークリモート接続はデータを国境内に保持します。',
+          '**データの流れ：** iPad Pro M5やAndroidタブレットのローカルモデルは、顧客データを海外クラウドに送信せずに動作します。',
+          '**東アジアのデータ保護：** 日本、マレーシア、シンガポール、韓国にはそれぞれ個人データの越境移転に関するルールがあります。タブレット上のローカル推論や自社ネットワーク内のリモート接続なら、推論のためにデータを国外へ送る必要はありません。',
           '**エンタープライズセキュリティ：** 日本の企業セキュリティ標準（ISMS、ISO 27001）はデータ処理の文書化を求める場合があります。タブレット上または自社ネットワーク内で実行されるローカルモデルは、データの流れを説明しやすくなることがありますが、ISMSやISO 27001への適合を保証するものではありません。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'METI AIガバナンスへのコンプライアンスを検討している日本企業の場合：iPad Pro M5とOllamaを使ったローカル推論のプルーフオブコンセプトをCISO・法務部門とともに実施することをお勧めします。オープンソースライセンス（Meta、Alibaba）とローカルネットワークアーキテクチャにより、規制当局への文書化が簡素化されます。',
+            text: 'METI AIガバナンスへのコンプライアンスを検討している日本企業の場合：iPad Pro M5とOllamaを使ったローカル推論のプルーフオブコンセプトをCISO・法務部門とともに実施することをお勧めします。オープンソースライセンス（Meta、Alibaba）とローカルネットワークアーキテクチャにより、データの流れを文書化しやすくなる場合があります。',
           },
         ],
       },
@@ -2362,10 +2362,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'zh-context',
         title: '中国数据合规背景：本地AI的适用场景',
         content:
-          '**对于在中国运营的企业和个人用户，本地AI具有超越便捷性之外的数据合规意义。** 以下监管框架使本地推理在部分场景下成为合规必选。',
+          '**对于在中国运营的企业和个人用户，本地AI具有超越便捷性之外的数据合规意义。** 以下监管框架可能影响部分场景下的部署选择；仅使用本地推理并不等于合规。',
         items: [
           '**《数据安全法》（2021）：** 规范数据处理活动，要求对"重要数据"进行安全评估。向境外传输数据前需完成安全评估或标准合同备案。将数据发送至境外云端AI API（OpenAI、Anthropic、Google）可能触发跨境数据传输义务——具体取决于数据分类。',
-          '**《个人信息保护法》（PIPL，2021）：** 中国的综合个人信息保护框架，对个人信息境外传输设有明确限制（需通过国家互联网信息办公室安全评估或经认证机构认证）。通过本地推理在设备上处理个人信息，避免跨境传输合规问题。',
+          '**《个人信息保护法》（PIPL，2021）：** 中国的综合个人信息保护框架，对个人信息境外传输设有明确限制（需通过国家互联网信息办公室安全评估或经认证机构认证）。通过本地推理在设备上处理个人信息，可避免为推理而向境外传输数据；是否合规仍取决于整体处理方式。',
           '**国家互联网信息办公室（CAC）监管：** 网信办监管互联网信息服务和算法推荐，并发布了生成式AI服务提供商相关规定。境外提供的生成式AI服务适用不同监管框架。在本地机器上运行开源模型（Qwen、Llama等）处于企业自用场景，目前通常不需要独立备案。',
           '**实际指导：** 对于处理内部业务数据、客户信息或内容的企业，本地推理提供了清晰的数据边界——数据不离开设备或公司网络。建议企业用户在具体合规决策前咨询熟悉《数据安全法》和PIPL的法律顾问；本内容仅供参考，不构成法律建议。',
           '**开源模型的选择：** Qwen系列（通义千问，阿里巴巴云）是本地运行开源模型的重要选项，包括针对移动端优化的Qwen3 1.7B。在平板上本地运行Qwen3 1.7B结合Termux + Ollama，为内存受限的安卓设备提供了切实可行的数据本地化解决方案。',
