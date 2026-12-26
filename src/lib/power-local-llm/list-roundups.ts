@@ -126,4 +126,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'local-llm-routers-gateways-compared': { cats: ['routers-gateways'], columns: ['interfaces'] },
   'local-ai-agent-memory-compared': { cats: ['agent-memory'], columns: ['interfaces'] },
   'local-ai-photo-libraries-compared': { cats: ['photo-libraries'], columns: ['interfaces'] },
+  'local-ai-multi-agent-orchestration-compared': { cats: ['multi-agent-orchestration'], columns: ['interfaces'], include: ['langgraph', 'microsoft-agent-framework', 'semantic-kernel', 'rapr-ai'], exclude: ['holaos'] },
 }
