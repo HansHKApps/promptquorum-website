@@ -1,6 +1,6 @@
 <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
 <rect width="800" height="420" fill="#FFFFFF"/>
-<text x="400" y="34" font-size="22" font-weight="700" fill="#1C1B1F" text-anchor="middle" direction="rtl">ما الذي يتسع في ⁦24 GB⁩ من VRAM (⁦RTX 4090⁩)</text>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1C1B1F" text-anchor="middle" direction="rtl">ما الذي يتسع في ⁦24 GB⁩ من VRAM‏ (⁦RTX 4090⁩)‏</text>
 <text x="453" y="66" font-size="12" font-weight="600" fill="#6750A4" text-anchor="middle" direction="rtl">حد ⁦24 GB⁩</text>
 <text x="20" y="103" font-size="13" font-weight="700" fill="#1C1B1F">Qwen 3.6 27B · Q4_K_M</text>
 <rect x="225" y="80" width="152" height="36" rx="4" fill="#D4EDDA" stroke="#28A745" stroke-width="2"/>
