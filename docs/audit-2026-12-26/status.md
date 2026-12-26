@@ -110,3 +110,4 @@ Unit status 12-26 ~13:00: packet 3 PASS, merged 7dc86ba75. Packets 2,4 in check;
 12-26: extra round (owner approved): packets 1 and 2 PASS, merged. Packet 6 FAIL again (one deck bullet in six languages, exact lines in check-p6.md), left unmerged. Packets 7, 8 in check, 9 waiting for check, 10 being fixed.
 12-26: packets 1-5 all merged (last bfd435e17, not deployed). 6 unmerged. 7, 8 in round 2; 9, 10 in first check; 11-17 not started.
 12-26: packet 10 (branch session/top200-p10) NOT MERGED after two rounds: one new item N4 (two zh sentences, gmktec), fixed afterwards but not re-checked. Tool-calling page held out separately (branch top200-p10-toolcalling). Packets 1-5, 7-9 merged; 11, 12, 13 being fixed.
+12-26: packet 10 passed the re-check (owner approved) and is merged, without the tool-calling page.
