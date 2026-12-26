@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**iPhoneまたはiPadで買い切り：**{app:aiko}。**無料：**{app:private-transcriber}。',
       '**Linuxで話者ラベルと文字起こしエディタを使う：**{app:transcribe-offline}。',
       '**自作のスクリプトやパイプライン：**単語単位のタイムスタンプと話者ラベルなら{app:whisperx}、サーバー機能付きのローカルエンジンなら{app:whisper-cpp}。',
+      '**特定の端末だけ：**[iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone)、[Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac)、[Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -166,6 +167,9 @@ export const copy: ListCopy = {
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリを見て、カテゴリで絞り込めます。',
       '[ローカルAIの音声・オーディオツール比較](/power-local-llm/local-llm-voice-audio-compared)：音声認識、音声合成、音声ツールを並べて比較するガイドです。',
       '[Mac向けのおすすめローカル音声合成アプリ](/power-local-llm/best-local-tts-mac)：逆方向、つまりテキストから音声への変換です。',
+      '[iPhone向けオフライン文字起こしアプリおすすめ](/power-local-llm/best-offline-speech-to-text-apps-for-iphone)：iPhone向けの別リストで、独自のおすすめを掲載しています。',
+      '[Mac向けオフライン文字起こしアプリおすすめ](/power-local-llm/best-offline-speech-to-text-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けオフライン文字起こしアプリおすすめ](/power-local-llm/best-offline-speech-to-text-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

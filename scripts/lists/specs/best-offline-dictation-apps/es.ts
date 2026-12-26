@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Linux con Wayland o X11:** {app:hyprwhspr}.',
       '**Teclado o entrada de voz en Android:** {app:futo-voice-input}.',
       '**La misma app en ordenador y teléfono:** {app:hex}, cuya versión para Android es un avance.',
+      '**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) y [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
   picks: [
@@ -167,6 +168,10 @@ export const copy: ListCopy = {
       '[Directorio de apps de IA local](/directory): explora todas las apps de IA local y filtra por categoría.',
       '[Herramientas locales de voz y habla, comparadas](/power-local-llm/local-llm-voice-audio-compared): la guía que compara lado a lado voz a texto, texto a voz y herramientas de voz.',
       '[Mejores apps de voz a texto sin conexión](/power-local-llm/best-offline-speech-to-text-apps): la lista hermana para grabaciones y archivos de video; esta página es para escribir con la voz.',
+      '[Mejores apps de dictado por voz sin conexión para Android](/power-local-llm/best-offline-dictation-apps-for-android): una lista aparte para Android, con sus propias opciones.',
+      '[Mejores apps de dictado por voz sin conexión para iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone): una lista aparte para iPhone, con sus propias opciones.',
+      '[Mejores apps de dictado por voz sin conexión para Mac](/power-local-llm/best-offline-dictation-apps-for-mac): una lista aparte para Mac, con sus propias opciones.',
+      '[Mejores apps de dictado por voz sin conexión para Windows](/power-local-llm/best-offline-dictation-apps-for-windows): una lista aparte para Windows, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**iPhone أو iPad بسعر لمرة واحدة:** {app:aiko}. **مجاني:** {app:private-transcriber}.',
       '**نظام Linux مع تسميات المتحدثين ومحرر للتفريغ:** {app:transcribe-offline}.',
       '**نصوصك البرمجية وخطوط المعالجة الخاصة بك:** {app:whisperx} للطوابع الزمنية لكل كلمة وتسميات المتحدثين، و{app:whisper-cpp} لمحرك محلي مع خيار خادم.',
+      '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone) و[Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) و[Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
     ],
   },
   picks: [
@@ -166,6 +167,9 @@ export const copy: ListCopy = {
       '[دليل تطبيقات الذكاء الاصطناعي المحلي](/directory): تصفّح كل التطبيقات وصفِّها حسب الفئة.',
       '[أدوات الصوت والكلام بالذكاء الاصطناعي المحلي: مقارنة](/power-local-llm/local-llm-voice-audio-compared): الدليل الذي يقارن جنبًا إلى جنب بين تحويل الكلام إلى نص وتحويل النص إلى كلام وأدوات الصوت.',
       '[أفضل تطبيقات تحويل النص إلى كلام محليًا على Mac](/power-local-llm/best-local-tts-mac): الاتجاه المعاكس، من النص إلى الكلام.',
+      '[أفضل تطبيقات تحويل الكلام إلى نص دون اتصال على iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone): قائمة منفصلة لجهاز iPhone بخياراتها الخاصة.',
+      '[أفضل تطبيقات تحويل الكلام إلى نص دون اتصال على Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات تحويل الكلام إلى نص دون اتصال على Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

@@ -55,6 +55,7 @@ export const en: ListCopy = {
       '**Linux on Wayland or X11:** {app:hyprwhspr}.',
       '**Android keyboard or voice input:** {app:futo-voice-input}.',
       '**The same app on computer and phone:** {app:hex}, whose Android build is a preview.',
+      '**One device only:** a separate list with its own picks exists for [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) and [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
   picks: [
@@ -178,6 +179,10 @@ export const en: ListCopy = {
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local Voice & Speech Tools Compared](/power-local-llm/local-llm-voice-audio-compared): the guide that compares speech-to-text, text-to-speech and voice tools side by side.',
       '[Best Offline Speech-to-Text Apps](/power-local-llm/best-offline-speech-to-text-apps): the sibling list for recordings and video files; this page is for typing by voice.',
+      '[Best Offline Dictation Apps for Android](/power-local-llm/best-offline-dictation-apps-for-android): a separate list for Android with its own picks.',
+      '[Best Offline Dictation Apps for iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone): a separate list for iPhone with its own picks.',
+      '[Best Offline Dictation Apps for Mac](/power-local-llm/best-offline-dictation-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Offline Dictation Apps for Windows](/power-local-llm/best-offline-dictation-apps-for-windows): a separate list for Windows with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

@@ -53,6 +53,7 @@ export const en: ListCopy = {
       '**iPhone or iPad, one-time price:** {app:aiko}. **Free:** {app:private-transcriber}.',
       '**Linux, with speaker labels and a transcript editor:** {app:transcribe-offline}.',
       '**Your own scripts and pipelines:** {app:whisperx} for word timestamps and speaker labels, {app:whisper-cpp} for a local engine with a server option.',
+      '**One device only:** a separate list with its own picks exists for [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) and [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
     ],
   },
   picks: [
@@ -176,6 +177,9 @@ export const en: ListCopy = {
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local AI Voice & Audio Tools Compared](/power-local-llm/local-llm-voice-audio-compared): the guide that compares speech-to-text, text-to-speech and voice tools side by side.',
       '[Best Local TTS Apps for Mac](/power-local-llm/best-local-tts-mac): the opposite direction, from text to speech.',
+      '[Best Offline Speech-to-Text Apps for iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone): a separate list for iPhone with its own picks.',
+      '[Best Offline Speech-to-Text Apps for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Offline Speech-to-Text Apps for Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows): a separate list for Windows with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

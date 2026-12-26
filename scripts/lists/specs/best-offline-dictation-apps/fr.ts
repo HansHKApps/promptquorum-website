@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Linux avec Wayland ou X11 :** {app:hyprwhspr}.',
       '**Clavier ou saisie vocale Android :** {app:futo-voice-input}.',
       '**La même application sur ordinateur et téléphone :** {app:hex}, dont la version Android est un aperçu.',
+      '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) et [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
   picks: [
@@ -167,6 +168,10 @@ export const copy: ListCopy = {
       '[Répertoire des applications d’IA locale](/directory) : parcourez toutes les applications et filtrez par catégorie.',
       '[Outils vocaux et de parole en local, comparés](/power-local-llm/local-llm-voice-audio-compared) : le guide qui compare reconnaissance vocale, synthèse vocale et outils de voix.',
       '[Meilleures applications de transcription hors ligne](/power-local-llm/best-offline-speech-to-text-apps) : la liste sœur pour les enregistrements et les fichiers vidéo ; cette page concerne la saisie à la voix.',
+      '[Meilleures applications de dictée vocale hors ligne pour Android](/power-local-llm/best-offline-dictation-apps-for-android) : une liste distincte pour Android, avec ses propres choix.',
+      '[Meilleures applications de dictée vocale hors ligne pour iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) : une liste distincte pour iPhone, avec ses propres choix.',
+      '[Meilleures applications de dictée vocale hors ligne pour Mac](/power-local-llm/best-offline-dictation-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications de dictée vocale hors ligne pour Windows](/power-local-llm/best-offline-dictation-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

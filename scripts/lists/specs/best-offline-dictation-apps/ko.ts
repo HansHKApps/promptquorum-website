@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Wayland 또는 X11을 쓰는 Linux:** {app:hyprwhspr}.',
       '**Android 키보드 또는 음성 입력:** {app:futo-voice-input}.',
       '**컴퓨터와 스마트폰에서 같은 앱:** {app:hex}. 다만 Android 버전은 미리보기입니다.',
+      '**한 가지 기기만 쓸 때:** [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -167,6 +168,10 @@ export const copy: ListCopy = {
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리로 거를 수 있습니다.',
       '[로컬 음성·말하기 도구 비교](/power-local-llm/local-llm-voice-audio-compared): 음성 텍스트 변환, 텍스트 음성 변환, 음성 도구를 나란히 비교하는 가이드입니다.',
       '[오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps): 녹음과 영상 파일용 자매 목록입니다. 이 페이지는 목소리로 입력하기 위한 것입니다.',
+      '[Android 오프라인 받아쓰기 앱 추천](/power-local-llm/best-offline-dictation-apps-for-android): Android용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[iPhone 오프라인 받아쓰기 앱 추천](/power-local-llm/best-offline-dictation-apps-for-iphone): iPhone용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Mac 오프라인 받아쓰기 앱 추천](/power-local-llm/best-offline-dictation-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows 오프라인 받아쓰기 앱 추천](/power-local-llm/best-offline-dictation-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

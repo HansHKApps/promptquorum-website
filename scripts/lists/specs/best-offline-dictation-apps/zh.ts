@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**使用 Wayland 或 X11 的 Linux：**{app:hyprwhspr}。',
       '**安卓键盘或语音输入：**{app:futo-voice-input}。',
       '**电脑和手机用同一个应用：**{app:hex}，其安卓版是预览版。',
+      '**只看某一种设备：**[安卓](/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/power-local-llm/best-offline-dictation-apps-for-mac) 和 [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -167,6 +168,10 @@ export const copy: ListCopy = {
       '[本地 AI 应用目录](/directory)：浏览所有本地 AI 应用并按类别筛选。',
       '[本地语音与语音工具对比](/power-local-llm/local-llm-voice-audio-compared)：并排比较语音转文字、文字转语音和语音工具的指南。',
       '[最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps)：针对录音和视频文件的姊妹列表；本页针对用语音打字。',
+      '[最佳安卓离线语音输入应用](/power-local-llm/best-offline-dictation-apps-for-android)：单独的安卓列表，有各自的推荐。',
+      '[最佳 iPhone 离线语音输入应用](/power-local-llm/best-offline-dictation-apps-for-iphone)：单独的 iPhone 列表，有各自的推荐。',
+      '[最佳 Mac 离线语音输入应用](/power-local-llm/best-offline-dictation-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[最佳 Windows 离线语音输入应用](/power-local-llm/best-offline-dictation-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

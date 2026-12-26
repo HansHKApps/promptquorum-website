@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**iPhone oder iPad, Einmalpreis:** {app:aiko}. **Kostenlos:** {app:private-transcriber}.',
       '**Linux, mit Sprecherkennzeichnung und Transkript-Editor:** {app:transcribe-offline}.',
       '**Eigene Skripte und Pipelines:** {app:whisperx} für Wort-Zeitstempel und Sprecherkennzeichnung, {app:whisper-cpp} für eine lokale Engine mit Server-Option.',
+      '**Nur ein bestimmtes Gerät:** Für [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) und [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -166,6 +167,9 @@ export const copy: ListCopy = {
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale KI für Sprache und Audio im Vergleich](/power-local-llm/local-llm-voice-audio-compared): der Leitfaden, der Speech-to-Text, Text-to-Speech und Sprachwerkzeuge nebeneinanderstellt.',
       '[Beste lokale TTS-Apps für den Mac](/power-local-llm/best-local-tts-mac): die Gegenrichtung, von Text zu Sprache.',
+      '[Beste Offline-Speech-to-Text-Apps für das iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone): eine eigene Liste für das iPhone mit eigenen Empfehlungen.',
+      '[Beste Offline-Speech-to-Text-Apps für den Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste Offline-Speech-to-Text-Apps für Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Linux مع Wayland أو X11:** {app:hyprwhspr}.',
       '**لوحة مفاتيح أو إدخال صوتي على Android:** {app:futo-voice-input}.',
       '**التطبيق نفسه على الحاسوب والهاتف:** {app:hex}، ونسخته لنظام Android معاينة.',
+      '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Android](/power-local-llm/best-offline-dictation-apps-for-android) و[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) و[Mac](/power-local-llm/best-offline-dictation-apps-for-mac) و[Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
   picks: [
@@ -167,6 +168,10 @@ export const copy: ListCopy = {
       '[دليل تطبيقات الذكاء الاصطناعي المحلي](/directory): تصفّح كل التطبيقات وصفِّها حسب الفئة.',
       '[أدوات الصوت والكلام المحلية: مقارنة](/power-local-llm/local-llm-voice-audio-compared): الدليل الذي يقارن جنبًا إلى جنب بين تحويل الكلام إلى نص وتحويل النص إلى كلام وأدوات الصوت.',
       '[أفضل تطبيقات تحويل الكلام إلى نص دون اتصال](/power-local-llm/best-offline-speech-to-text-apps): القائمة الشقيقة للتسجيلات وملفات الفيديو؛ وهذه الصفحة للكتابة بالصوت.',
+      '[أفضل تطبيقات الكتابة بالصوت دون اتصال على Android](/power-local-llm/best-offline-dictation-apps-for-android): قائمة منفصلة لنظام Android بخياراتها الخاصة.',
+      '[أفضل تطبيقات الكتابة بالصوت دون اتصال على iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone): قائمة منفصلة لجهاز iPhone بخياراتها الخاصة.',
+      '[أفضل تطبيقات الكتابة بالصوت دون اتصال على Mac](/power-local-llm/best-offline-dictation-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات الكتابة بالصوت دون اتصال على Windows](/power-local-llm/best-offline-dictation-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

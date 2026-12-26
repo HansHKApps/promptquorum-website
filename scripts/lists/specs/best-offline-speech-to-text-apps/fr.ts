@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**iPhone ou iPad, prix unique :** {app:aiko}. **Gratuit :** {app:private-transcriber}.',
       '**Linux, avec étiquettes de locuteurs et éditeur de transcription :** {app:transcribe-offline}.',
       '**Vos propres scripts et pipelines :** {app:whisperx} pour l’horodatage par mot et les étiquettes de locuteurs, {app:whisper-cpp} pour un moteur local avec option de serveur.',
+      '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) et [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
     ],
   },
   picks: [
@@ -166,6 +167,9 @@ export const copy: ListCopy = {
       '[Répertoire des applications d’IA locale](/directory) : parcourez toutes les applications et filtrez par catégorie.',
       '[Outils vocaux et audio d’IA locale comparés](/power-local-llm/local-llm-voice-audio-compared) : le guide qui compare reconnaissance vocale, synthèse vocale et outils de voix.',
       '[Meilleures applications TTS locales pour Mac](/power-local-llm/best-local-tts-mac) : le sens inverse, du texte vers la parole.',
+      '[Meilleures applications de transcription hors ligne pour iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone) : une liste distincte pour iPhone, avec ses propres choix.',
+      '[Meilleures applications de transcription hors ligne pour Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications de transcription hors ligne pour Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

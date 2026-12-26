@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**iPhone 또는 iPad, 1회 결제:** {app:aiko}. **무료:** {app:private-transcriber}.',
       '**Linux에서 화자 라벨과 전사 편집기 사용:** {app:transcribe-offline}.',
       '**직접 만든 스크립트와 파이프라인:** 단어별 타임스탬프와 화자 라벨은 {app:whisperx}, 서버 옵션이 있는 로컬 엔진은 {app:whisper-cpp}.',
+      '**한 가지 기기만 쓸 때:** [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -166,6 +167,9 @@ export const copy: ListCopy = {
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리로 거를 수 있습니다.',
       '[로컬 AI 음성·오디오 도구 비교](/power-local-llm/local-llm-voice-audio-compared): 음성 텍스트 변환, 텍스트 음성 변환, 음성 도구를 나란히 비교하는 가이드입니다.',
       '[Mac용 최고의 로컬 텍스트 음성 변환 앱](/power-local-llm/best-local-tts-mac): 반대 방향, 곧 텍스트에서 음성으로의 변환입니다.',
+      '[iPhone 오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps-for-iphone): iPhone용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Mac 오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows 오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

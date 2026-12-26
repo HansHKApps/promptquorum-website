@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**WaylandまたはX11のLinux：**{app:hyprwhspr}。',
       '**Androidのキーボードや音声入力：**{app:futo-voice-input}。',
       '**パソコンとスマートフォンで同じアプリ：**{app:hex}。ただしAndroid版はプレビューです。',
+      '**特定の端末だけ：**[Android](/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/power-local-llm/best-offline-dictation-apps-for-mac)、[Windows](/power-local-llm/best-offline-dictation-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -167,6 +168,10 @@ export const copy: ListCopy = {
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリを見て、カテゴリで絞り込めます。',
       '[ローカル音声ツール比較](/power-local-llm/local-llm-voice-audio-compared)：音声認識、音声合成、音声ツールを並べて比較するガイドです。',
       '[オフライン文字起こしアプリおすすめ](/power-local-llm/best-offline-speech-to-text-apps)：録音や動画ファイル向けの姉妹リストです。このページは声で入力するためのものです。',
+      '[Android向けオフライン音声入力アプリおすすめ](/power-local-llm/best-offline-dictation-apps-for-android)：Android向けの別リストで、独自のおすすめを掲載しています。',
+      '[iPhone向けオフライン音声入力アプリおすすめ](/power-local-llm/best-offline-dictation-apps-for-iphone)：iPhone向けの別リストで、独自のおすすめを掲載しています。',
+      '[Mac向けオフライン音声入力アプリおすすめ](/power-local-llm/best-offline-dictation-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けオフライン音声入力アプリおすすめ](/power-local-llm/best-offline-dictation-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

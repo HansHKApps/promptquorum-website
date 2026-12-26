@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**iPhone 或 iPad，一次性买断：**{app:aiko}。**免费：**{app:private-transcriber}。',
       '**Linux，带说话人标签和转写编辑器：**{app:transcribe-offline}。',
       '**自己的脚本和流水线：**要逐词时间戳和说话人标签选 {app:whisperx}，要带服务器选项的本地引擎选 {app:whisper-cpp}。',
+      '**只看某一种设备：**[iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone)、[Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) 和 [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -166,6 +167,9 @@ export const copy: ListCopy = {
       '[本地 AI 应用目录](/directory)：浏览所有本地 AI 应用并按类别筛选。',
       '[本地 AI 语音与音频工具对比](/power-local-llm/local-llm-voice-audio-compared)：并排比较语音转文字、文字转语音和语音工具的指南。',
       '[适用于 Mac 的最佳本地文字转语音应用](/power-local-llm/best-local-tts-mac)：相反的方向，从文字到语音。',
+      '[iPhone 最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps-for-iphone)：单独的 iPhone 列表，有各自的推荐。',
+      '[Mac 最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',
