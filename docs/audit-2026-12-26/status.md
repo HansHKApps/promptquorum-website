@@ -101,3 +101,4 @@ TODO section H (not started): model registry refresh (validate:registry fails, 2
   (big-agi, evershelf, koboldcpp, lobechat, manga-image-translator); mac-mini-m5 pt FAQ count (check packet 5 did it).
 TODO section E (one dated price per product across pages) and G/C/F leftovers: verify in the final check.
 TODO section D: propose PAGE_UPDATER.md diff to owner (do not apply).
+Unit status 12-26 ~13:00: packet 3 PASS, merged 7dc86ba75. Packets 2,4 in check; 5,6 being fixed (worktrees ~/pq-sessions/top200-p2,p4,p5,p6).
