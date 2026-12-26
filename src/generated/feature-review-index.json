@@ -5943,5 +5943,165 @@
     "cluster": "power-local-llm",
     "urlSlug": "fregata-review",
     "url": "/power-local-llm/fregata-review"
+  },
+  "aigoodbye": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aigoodbye-review",
+    "url": "/power-local-llm/aigoodbye-review"
+  },
+  "askbotty": {
+    "cluster": "power-local-llm",
+    "urlSlug": "askbotty-review",
+    "url": "/power-local-llm/askbotty-review"
+  },
+  "cabin-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cabin-ai-review",
+    "url": "/power-local-llm/cabin-ai-review"
+  },
+  "clearminutes": {
+    "cluster": "power-local-llm",
+    "urlSlug": "clearminutes-review",
+    "url": "/power-local-llm/clearminutes-review"
+  },
+  "conjure": {
+    "cluster": "power-local-llm",
+    "urlSlug": "conjure-review",
+    "url": "/power-local-llm/conjure-review"
+  },
+  "dontkeep": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dontkeep-review",
+    "url": "/power-local-llm/dontkeep-review"
+  },
+  "keysay": {
+    "cluster": "power-local-llm",
+    "urlSlug": "keysay-review",
+    "url": "/power-local-llm/keysay-review"
+  },
+  "lelau": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lelau-review",
+    "url": "/power-local-llm/lelau-review"
+  },
+  "local-ai-notes": {
+    "cluster": "power-local-llm",
+    "urlSlug": "local-ai-notes-review",
+    "url": "/power-local-llm/local-ai-notes-review"
+  },
+  "localpix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "localpix-review",
+    "url": "/power-local-llm/localpix-review"
+  },
+  "localmee": {
+    "cluster": "power-local-llm",
+    "urlSlug": "localmee-review",
+    "url": "/power-local-llm/localmee-review"
+  },
+  "metalmind": {
+    "cluster": "power-local-llm",
+    "urlSlug": "metalmind-review",
+    "url": "/power-local-llm/metalmind-review"
+  },
+  "mollama": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mollama-review",
+    "url": "/power-local-llm/mollama-review"
+  },
+  "mortise": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mortise-review",
+    "url": "/power-local-llm/mortise-review"
+  },
+  "newton": {
+    "cluster": "power-local-llm",
+    "urlSlug": "newton-review",
+    "url": "/power-local-llm/newton-review"
+  },
+  "nodal": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nodal-review",
+    "url": "/power-local-llm/nodal-review"
+  },
+  "mura": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mura-review",
+    "url": "/power-local-llm/mura-review"
+  },
+  "ondia": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ondia-review",
+    "url": "/power-local-llm/ondia-review"
+  },
+  "pastura": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pastura-review",
+    "url": "/power-local-llm/pastura-review"
+  },
+  "privacy-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "privacy-ai-review",
+    "url": "/power-local-llm/privacy-ai-review"
+  },
+  "l3m": {
+    "cluster": "power-local-llm",
+    "urlSlug": "l3m-review",
+    "url": "/power-local-llm/l3m-review"
+  },
+  "basil": {
+    "cluster": "power-local-llm",
+    "urlSlug": "basil-review",
+    "url": "/power-local-llm/basil-review"
+  },
+  "private-transcriber": {
+    "cluster": "power-local-llm",
+    "urlSlug": "private-transcriber-review",
+    "url": "/power-local-llm/private-transcriber-review"
+  },
+  "radostllm": {
+    "cluster": "power-local-llm",
+    "urlSlug": "radostllm-review",
+    "url": "/power-local-llm/radostllm-review"
+  },
+  "ragondin": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ragondin-review",
+    "url": "/power-local-llm/ragondin-review"
+  },
+  "resident": {
+    "cluster": "power-local-llm",
+    "urlSlug": "resident-review",
+    "url": "/power-local-llm/resident-review"
+  },
+  "scribekit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "scribekit-review",
+    "url": "/power-local-llm/scribekit-review"
+  },
+  "thoth-ai-scribe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "thoth-ai-scribe-review",
+    "url": "/power-local-llm/thoth-ai-scribe-review"
+  },
+  "ultrajournal": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ultrajournal-review",
+    "url": "/power-local-llm/ultrajournal-review"
+  },
+  "viska": {
+    "cluster": "power-local-llm",
+    "urlSlug": "viska-review",
+    "url": "/power-local-llm/viska-review"
+  },
+  "vocatim": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vocatim-review",
+    "url": "/power-local-llm/vocatim-review"
+  },
+  "ygor": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ygor-review",
+    "url": "/power-local-llm/ygor-review"
   }
 }

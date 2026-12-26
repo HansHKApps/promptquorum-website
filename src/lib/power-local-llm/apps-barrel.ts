@@ -1205,6 +1205,38 @@ import { app as app_tuxtalk } from './apps/tuxtalk'
 import { app as app_voconly } from './apps/voconly'
 import { app as app_vocaphone } from './apps/vocaphone'
 import { app as app_fregata } from './apps/fregata'
+import { app as app_aigoodbye } from './apps/aigoodbye'
+import { app as app_askbotty } from './apps/askbotty'
+import { app as app_cabin_ai } from './apps/cabin-ai'
+import { app as app_clearminutes } from './apps/clearminutes'
+import { app as app_conjure } from './apps/conjure'
+import { app as app_dontkeep } from './apps/dontkeep'
+import { app as app_keysay } from './apps/keysay'
+import { app as app_lelau } from './apps/lelau'
+import { app as app_local_ai_notes } from './apps/local-ai-notes'
+import { app as app_localpix } from './apps/localpix'
+import { app as app_localmee } from './apps/localmee'
+import { app as app_metalmind } from './apps/metalmind'
+import { app as app_mollama } from './apps/mollama'
+import { app as app_mortise } from './apps/mortise'
+import { app as app_newton } from './apps/newton'
+import { app as app_nodal } from './apps/nodal'
+import { app as app_mura } from './apps/mura'
+import { app as app_ondia } from './apps/ondia'
+import { app as app_pastura } from './apps/pastura'
+import { app as app_privacy_ai } from './apps/privacy-ai'
+import { app as app_l3m } from './apps/l3m'
+import { app as app_basil } from './apps/basil'
+import { app as app_private_transcriber } from './apps/private-transcriber'
+import { app as app_radostllm } from './apps/radostllm'
+import { app as app_ragondin } from './apps/ragondin'
+import { app as app_resident } from './apps/resident'
+import { app as app_scribekit } from './apps/scribekit'
+import { app as app_thoth_ai_scribe } from './apps/thoth-ai-scribe'
+import { app as app_ultrajournal } from './apps/ultrajournal'
+import { app as app_viska } from './apps/viska'
+import { app as app_vocatim } from './apps/vocatim'
+import { app as app_ygor } from './apps/ygor'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2398,6 +2430,38 @@ export const localAiApps: ToolRecord[] = [
   app_voconly,
   app_vocaphone,
   app_fregata,
+  app_aigoodbye,
+  app_askbotty,
+  app_cabin_ai,
+  app_clearminutes,
+  app_conjure,
+  app_dontkeep,
+  app_keysay,
+  app_lelau,
+  app_local_ai_notes,
+  app_localpix,
+  app_localmee,
+  app_metalmind,
+  app_mollama,
+  app_mortise,
+  app_newton,
+  app_nodal,
+  app_mura,
+  app_ondia,
+  app_pastura,
+  app_privacy_ai,
+  app_l3m,
+  app_basil,
+  app_private_transcriber,
+  app_radostllm,
+  app_ragondin,
+  app_resident,
+  app_scribekit,
+  app_thoth_ai_scribe,
+  app_ultrajournal,
+  app_viska,
+  app_vocatim,
+  app_ygor,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
