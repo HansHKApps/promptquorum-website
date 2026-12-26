@@ -1119,6 +1119,7 @@ const HUB_THEMES: Array<{
       'best-ai-marketing-software-enterprise',
       'h2ogpt-review',
       'local-llm-knowledge-retrieval-compared',
+      'local-ai-notes-apps-compared',
       'best-local-ai-search-apps-open-source',
       'best-local-ai-search-apps-for-windows',
       'best-local-ai-search-apps-for-mac',

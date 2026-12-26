@@ -305,6 +305,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'piper-tts-review':                        'piper-tts-review',
   'local-llm-voice-audio-compared':          'local-llm-voice-audio-compared',
   'best-offline-speech-to-text-apps': 'best-offline-speech-to-text-apps',
+  'local-ai-notes-apps-compared': 'local-ai-notes-apps-compared',
   'best-local-ai-roleplay-companion-apps-for-windows': 'best-local-ai-roleplay-companion-apps-for-windows',
   'best-local-text-to-speech-apps-open-source': 'best-local-text-to-speech-apps-open-source',
   'best-local-text-to-speech-apps-for-windows': 'best-local-text-to-speech-apps-for-windows',

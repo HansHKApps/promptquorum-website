@@ -113,4 +113,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-text-to-speech-apps-for-windows': { cats: ['text-to-speech'], plat: 'win', exclude: ['baocut', 'applio', 'willow-inference-server', 'openai-edge-tts'] },
   'best-local-text-to-speech-apps-open-source': { cats: ['text-to-speech'], openSource: true, include: ['mirli', 'localtext2voice'], exclude: ['applio', 'willow-inference-server', 'openai-edge-tts', 'speechbrain'] },
   'best-local-ai-roleplay-companion-apps-for-windows': { cats: ['roleplay-companions'], plat: 'win', exclude: ['backyard-ai', 'synfu'] },
+  'local-ai-notes-apps-compared': { cats: ['notes-integrations'], columns: ['interfaces'] },
 }
