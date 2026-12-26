@@ -107,3 +107,4 @@ Unit status 12-26 ~13:00: packet 3 PASS, merged 7dc86ba75. Packets 2,4 in check;
 12-26 OWNER: held-out pages are NOT to be touched at all (replaces the six-page HIGH exception). Held = pairs[].hold in src/data/seo-holdout.json.
 12-26 ~14:00: packet 5 merged (756790c14, not deployed), held IDE plugins page changed back first. Packet 6 in second check, 7 and 8 being fixed. Packets 1 and 2 unmerged.
 12-26: packet 6 (branch session/top200-p6) NOT MERGED after two rounds: all round-1 items closed; one older HIGH risk item left in public/presentations/llm-quantization-explained-static.html (unsourced MMLU loss figures, exact fix in check-p6.md). Worktree removed, branch kept.
+12-26: extra round (owner approved): packets 1 and 2 PASS, merged. Packet 6 FAIL again (one deck bullet in six languages, exact lines in check-p6.md), left unmerged. Packets 7, 8 in check, 9 waiting for check, 10 being fixed.
