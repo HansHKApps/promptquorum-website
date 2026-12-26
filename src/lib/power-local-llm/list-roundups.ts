@@ -135,4 +135,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-workflow-builders-for-mac': { cats: ['workflow-node-builders'], plat: 'mac', include: ['langflow', 'dify', 'self-hosted-ai-starter-kit'], exclude: ['baserow', 'nocodb', 'comfyui', 'langbot', 'lonelynathan'] },
   'best-local-ai-workflow-builders-for-windows': { cats: ['workflow-node-builders'], plat: 'win', include: ['langflow', 'dify', 'activepieces'], exclude: ['baserow', 'nocodb', 'comfyui', 'langbot', 'lonelynathan'] },
   'best-local-ai-workflow-builders-open-source': { cats: ['workflow-node-builders'], openSource: true, include: ['sim', 'dagu', 'kestra', 'activepieces', 'windmill'], exclude: ['comfyui', 'lonelynathan'] },
+  'best-local-rag-frameworks-for-mac': { cats: ['rag-frameworks'], plat: 'mac', include: ['privategpt', 'langchain'], exclude: ['longmemory', 'vane'] },
+  'best-local-rag-frameworks-for-windows': { cats: ['rag-frameworks'], plat: 'win', include: ['privategpt', 'langchain'], exclude: ['longmemory', 'vane'] },
+  'best-local-rag-frameworks-for-linux': { cats: ['rag-frameworks'], plat: 'linux', include: ['privategpt', 'langchain', 'ragflow'], exclude: ['longmemory', 'vane'] },
 }
