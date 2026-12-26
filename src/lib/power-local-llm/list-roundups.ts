@@ -148,4 +148,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-subtitle-dubbing-apps-for-mac': { cats: ['subtitles-dubbing'], plat: 'mac', include: ['whisper-mate'], exclude: ['short-video-factory', 'autoclip', 'cutawan', 'moneyprinterturbo', 'openchatcut', 'baocut', 'audioscript', 'tomoru', 'sokuji', 'rescript', 'vidbee', 'transub'] },
   'best-local-subtitle-dubbing-apps-for-windows': { cats: ['subtitles-dubbing'], plat: 'win', include: ['buzz-captions'], exclude: ['short-video-factory', 'autoclip', 'cutawan', 'moneyprinterturbo', 'openchatcut', 'baocut', 'audioscript', 'tomoru', 'sokuji', 'rescript', 'vidbee'] },
   'best-local-subtitle-dubbing-apps-open-source': { cats: ['subtitles-dubbing'], openSource: true, include: ['opencreator', 'buzz-captions'], exclude: ['short-video-factory', 'autoclip', 'cutawan', 'moneyprinterturbo', 'audioscript', 'tomoru', 'sokuji'] },
+  'best-local-voice-cloning-apps-for-mac': { cats: ['voice-cloning'], plat: 'mac', exclude: ['xtts-v2', 'vieneu-tts'] },
+  'best-local-voice-cloning-apps-for-windows': { cats: ['voice-cloning'], plat: 'win', exclude: ['xtts-v2'] },
+  'best-local-voice-cloning-apps-open-source': { cats: ['voice-cloning'], openSource: true, include: ['vocello', 'voicestudio', 'mirli', 'localtext2voice'] },
 }
