@@ -5914,7 +5914,7 @@
       "images": []
     },
     "local-ai-app-non-technical-users": {
-      "dateModified": "2026-12-16",
+      "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -5933,10 +5933,6 @@
         {
           "url": "/images/local-ai-app-non-technical-users-privacy-comparison-hero-en.webp",
           "title": "Jan privacy comparison: cloud AI sends prompts to remote servers; Jan runs the model on your computer and collects analytics only if you opt in."
-        },
-        {
-          "url": "/images/local-ai-nontechnical-atomicchat-crossdevice-en.svg",
-          "title": "Atomic Chat cross-device: one app runs the model locally on desktop and on the phone itself, fully offline after the first download."
         },
         {
           "url": "/images/local-ai-nontechnical-msty-ui-features-en.svg",
