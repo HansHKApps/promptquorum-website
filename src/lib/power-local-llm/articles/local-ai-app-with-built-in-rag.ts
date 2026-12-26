@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'anythingllm built-in rag',
       'chat with pdf offline',
     ],
-    leadAnswerBlock: '**AnythingLLM, LM Studio and Jan are three desktop apps that let you add a PDF and ask questions about it without setting up a vector database or Python. AnythingLLM reads the most file types, including scanned PDFs through built-in OCR. LM Studio keeps it simple: attach a PDF, DOCX or TXT file to a chat. Jan is open source (Apache 2.0) and also reads spreadsheets and presentations. All three can process documents on your own computer once the app and models are downloaded.**',
+    leadAnswerBlock: '**AnythingLLM, LM Studio and Jan are local AI apps with built-in RAG: with a local model, you can chat with your PDFs on your own computer, no vector database or Python to set up. AnythingLLM reads the most file types, including scanned PDFs.**',
     quickAnswerTop: {
       en: {
         question: 'Which local AI app has built-in RAG for chatting with PDFs?',
@@ -541,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '8 Min. Lesezeit',
     educationalLevel: 'Beginner',
     primaryTerm: 'Lokale KI-App mit integriertem RAG',
-    leadAnswerBlock: '**AnythingLLM, LM Studio und Jan sind drei Desktop-Apps, in denen Sie eine PDF hinzufügen und Fragen dazu stellen, ohne eine Vektordatenbank oder Python einzurichten. AnythingLLM liest von den dreien die meisten Dokumentarten, dank integrierter OCR auch gescannte PDFs. LM Studio hält es einfach: PDF, DOCX oder TXT an den Chat anhängen. Jan ist Open Source (Apache 2.0) und liest auch Tabellen und Präsentationen. Alle drei können Dokumente auf Ihrem Rechner verarbeiten, sobald App und Modelle heruntergeladen sind.**',
+    leadAnswerBlock: '**AnythingLLM, LM Studio und Jan sind lokale KI-Apps mit integriertem RAG: Mit einem lokalen Modell können Sie auf Ihrem eigenen Rechner mit Ihren PDFs chatten, ohne eine Vektordatenbank oder Python einzurichten. AnythingLLM liest von den dreien die meisten Dateitypen, auch gescannte PDFs.**',
     quickAnswerTop: {
       de: {
         question: 'Welche lokale KI-App hat integriertes RAG zum Chatten mit PDFs?',
@@ -1048,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '8 min de lecture',
     educationalLevel: 'Beginner',
     primaryTerm: 'Application IA locale avec RAG intégré',
-    leadAnswerBlock: '**AnythingLLM, LM Studio et Jan sont trois applications de bureau qui permettent d’ajouter un PDF et de poser des questions sans configurer de base vectorielle ni Python. AnythingLLM lit le plus de formats, y compris les PDF scannés grâce à son OCR intégré. LM Studio reste simple : joignez un fichier PDF, DOCX ou TXT à la conversation. Jan est open source (Apache 2.0) et lit aussi tableurs et présentations. Les trois peuvent traiter vos documents sur votre machine une fois l’application et les modèles téléchargés.**',
+    leadAnswerBlock: '**AnythingLLM, LM Studio et Jan sont des applications d’IA locale avec RAG intégré : avec un modèle local, vous pouvez discuter avec vos PDF sur votre ordinateur, sans configurer de base vectorielle ni Python. AnythingLLM lit le plus de formats, y compris les PDF scannés.**',
     quickAnswerTop: {
       fr: {
         question: 'Quelle application IA locale intègre le RAG pour discuter avec des PDF ?',
@@ -1547,7 +1547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '8分で読める',
     educationalLevel: 'Beginner',
     primaryTerm: '内蔵RAG対応ローカルAIアプリ',
-    leadAnswerBlock: '**AnythingLLM、LM Studio、Janは、ベクトルDBやPythonを準備せずに、PDFを追加して質問できるデスクトップアプリです。AnythingLLMは対応形式が最も広く、内蔵OCRでスキャンPDFも読めます。LM Studioは手軽で、PDF・DOCX・TXTをチャットに添付するだけです。JanはオープンソースのApache 2.0で、表計算やプレゼン資料も読めます。アプリとモデルをダウンロードした後は、3つとも文書を手元のPCで処理できます。**',
+    leadAnswerBlock: '**AnythingLLM、LM Studio、Janは内蔵RAGを備えたローカルAIアプリで、ローカルモデルを使えばベクトルDBやPythonを準備せずに、手元のPCでPDFとチャットできます。AnythingLLMは対応形式が最も広く、スキャンPDFも読めます。**',
     quickAnswerTop: {
       ja: {
         question: 'PDFとチャットできるRAG内蔵のローカルAIアプリはどれですか？',
@@ -2053,7 +2053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '阅读约8分钟',
     educationalLevel: 'Beginner',
     primaryTerm: '内置RAG的本地AI应用',
-    leadAnswerBlock: '**AnythingLLM、LM Studio和Jan是三款桌面应用，添加PDF即可提问，无需配置向量数据库或Python。AnythingLLM支持的格式最多，内置OCR可读取扫描版PDF。LM Studio很简单：把PDF、DOCX或TXT附到对话中即可。Jan是开源软件（Apache 2.0），还能读取表格和演示文稿。下载好应用和模型后，三款都能在本机处理文档。**',
+    leadAnswerBlock: '**AnythingLLM、LM Studio和Jan是内置RAG的本地AI应用：使用本地模型时，无需配置向量数据库或Python，即可在自己的电脑上与PDF对话。AnythingLLM支持的格式最多，也能读取扫描版PDF。**',
     quickAnswerTop: {
       zh: {
         question: '哪款本地AI应用内置RAG，可以与PDF对话？',
@@ -2572,7 +2572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'anythingllm rag integrado',
       'chat pdf sin internet',
     ],
-    leadAnswerBlock: '**AnythingLLM, LM Studio y Jan son tres apps de escritorio en las que puedes añadir un PDF y hacer preguntas sin configurar una base de datos vectorial ni Python. AnythingLLM lee más formatos, incluidos PDFs escaneados gracias a su OCR integrado. LM Studio es muy sencilla: adjuntas un PDF, DOCX o TXT al chat. Jan es de código abierto (Apache 2.0) y también lee hojas de cálculo y presentaciones. Las tres pueden procesar documentos en tu equipo una vez descargados la app y los modelos.**',
+    leadAnswerBlock: '**AnythingLLM, LM Studio y Jan son apps de IA local con RAG integrado: con un modelo local puedes chatear con tus PDFs en tu propio equipo, sin configurar una base de datos vectorial ni Python. AnythingLLM lee más formatos, incluidos PDFs escaneados.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué app de IA local tiene RAG integrado para chatear con PDFs?',
@@ -3084,7 +3084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'anythingllm rag integrado',
       'chat pdf sem internet',
     ],
-    leadAnswerBlock: '**AnythingLLM, LM Studio e Jan são três apps de desktop em que você adiciona um PDF e faz perguntas sem configurar um banco de dados vetorial nem Python. O AnythingLLM lê mais formatos, inclusive PDFs digitalizados, graças ao OCR integrado. O LM Studio é bem simples: anexe um PDF, DOCX ou TXT ao chat. O Jan é de código aberto (Apache 2.0) e também lê planilhas e apresentações. Os três podem processar documentos no seu computador depois de baixados o app e os modelos.**',
+    leadAnswerBlock: '**AnythingLLM, LM Studio e Jan são apps de IA local com RAG integrado: com um modelo local, você pode conversar com seus PDFs no próprio computador, sem configurar um banco de dados vetorial nem Python. O AnythingLLM lê mais formatos, inclusive PDFs digitalizados.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual app de IA local tem RAG integrado para conversar com PDFs?',
@@ -3596,7 +3596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'anythingllm rag محلي',
       'دردشة pdf بدون اتصال',
     ],
-    leadAnswerBlock: '**AnythingLLM وLM Studio وJan ثلاثة تطبيقات لسطح المكتب تتيح لك إضافة ملف PDF وطرح الأسئلة عنه دون إعداد قاعدة بيانات متجهية أو Python. يقرأ AnythingLLM أكبر عدد من الصيغ، ومنها ملفات PDF الممسوحة ضوئياً بفضل OCR المدمج. وLM Studio بسيط: أرفق ملف PDF أو DOCX أو TXT بالمحادثة. أما Jan فمفتوح المصدر (Apache 2.0) ويقرأ الجداول والعروض التقديمية أيضاً. وتستطيع التطبيقات الثلاثة معالجة المستندات على جهازك بعد تنزيل التطبيق والنماذج.**',
+    leadAnswerBlock: '**AnythingLLM وLM Studio وJan تطبيقات للذكاء الاصطناعي المحلي مع RAG مدمج: مع نموذج محلي يمكنك الدردشة مع ملفات PDF على جهازك دون إعداد قاعدة بيانات متجهية أو Python. يقرأ AnythingLLM أكبر عدد من الصيغ، ومنها ملفات PDF الممسوحة ضوئياً.**',
     quickAnswerTop: {
       ar: {
         question: 'أي تطبيق ذكاء اصطناعي محلي يتضمن RAG مدمجاً للدردشة مع ملفات PDF؟',
@@ -4108,7 +4108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'anythingllm rag 설정',
       '오프라인 pdf 채팅',
     ],
-    leadAnswerBlock: '**AnythingLLM, LM Studio, Jan은 벡터 데이터베이스나 Python 설정 없이 PDF를 추가하고 질문할 수 있는 데스크톱 앱입니다. AnythingLLM은 지원 형식이 가장 많고 내장 OCR로 스캔 PDF도 읽습니다. LM Studio는 간단하며 PDF, DOCX, TXT를 채팅에 첨부하면 됩니다. Jan은 오픈 소스(Apache 2.0)이며 스프레드시트와 프레젠테이션도 읽습니다. 앱과 모델을 내려받은 뒤에는 세 앱 모두 문서를 내 컴퓨터에서 처리할 수 있습니다.**',
+    leadAnswerBlock: '**AnythingLLM, LM Studio, Jan은 내장 RAG를 갖춘 로컬 AI 앱입니다. 로컬 모델을 쓰면 벡터 데이터베이스나 Python 설정 없이 내 컴퓨터에서 PDF와 대화할 수 있습니다. AnythingLLM은 지원 형식이 가장 많고 스캔 PDF도 읽습니다.**',
     quickAnswerTop: {
       ko: {
         question: 'PDF와 대화할 수 있는 RAG 내장 로컬 AI 앱은 무엇입니까?',

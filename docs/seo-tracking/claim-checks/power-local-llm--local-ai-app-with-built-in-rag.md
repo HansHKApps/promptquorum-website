@@ -17,8 +17,8 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 7 | local AI app with built-in RAG |  | opinion |
 | 8 | local ai chat with pdf |  | opinion |
 | 9 | chat with pdf offline |  | opinion |
-| 10 | AnythingLLM, LM Studio and Jan are three desktop apps that let you add a PDF and ask questions about it without setting up a vector database or Python. | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/docs/app/basics/rag https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs | confirmed |
-| 11 | Jan is open source (Apache 2.0) and also reads spreadsheets and presentations. | https://github.com/janhq/jan/blob/main/LICENSE https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs | confirmed |
+| 10 | AnythingLLM, LM Studio and Jan are three desktop apps that let you add a PDF and ask questions about it without setting up a vector database or Python. | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/docs/app/basics/rag https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs | removed |
+| 11 | Jan is open source (Apache 2.0) and also reads spreadsheets and presentations. | https://github.com/janhq/jan/blob/main/LICENSE https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs | removed |
 | 12 | Pick AnythingLLM for the widest file support, scanned PDFs and reusable workspaces. | https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js https://docs.anythingllm.com/chatting-with-documents/introduction | confirmed |
 | 13 | Pick Jan if you want an open-source app where you can adjust chunk size and the number of retrieved passages. | https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json | confirmed |
 | 14 | All three process documents locally when you use a local model. | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/app-privacy https://docs.jan.ai/desktop/privacy | confirmed |
@@ -106,3 +106,5 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 96 | Apache 2.0. | https://github.com/janhq/jan/blob/main/LICENSE | confirmed |
 | 97 | Power Local LLM |  | opinion |
 | 98 | Best Local AI Apps With Built-In RAG |  | opinion |
+| 99 | AnythingLLM, LM Studio and Jan are local AI apps with built-in RAG: with a local model, you can chat with your PDFs on your own computer, no vector database or Python to set up. | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/docs/app/basics/rag https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs https://lmstudio.ai/app-privacy https://docs.jan.ai/desktop/privacy | changed |
+| 100 | AnythingLLM reads the most file types, including scanned PDFs. | https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader | changed |
