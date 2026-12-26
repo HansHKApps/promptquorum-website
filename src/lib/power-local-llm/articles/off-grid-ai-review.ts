@@ -647,7 +647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content: [
-          '**Off Grid AI ist eine der breitesten kostenlosen Optionen für lokale KI, mit zwei ehrlichen Vorbehalten: einer dünnen App-Store-Bewertung und einem gemischten statt vollständig offenen Lizenzbild.** Die Kern-App ist kostenlos, ohne Konto und auf fünf Plattformen verfügbar; der Mobil-Code steht unter MIT, der Desktop-Kern unter AGPL-3.0, und Pro ist Closed Source für 119 $ einmalig oder 7,99 $/Monat. Eine geprüfte GitHub-Gemeinde und vom Entwickler angegebene über 250.000 Downloads stehen neben 3,6 Sternen bei 65 Bewertungen. Wer die breiteste kostenlose Auswahl will, sollte sie installieren und selbst urteilen; wer eine lange Bewertungshistorie oder einen Einmalkauf auf Apple-Geräten bevorzugt, vergleicht [Private LLM](/de/power-local-llm/private-llm-review).',
+          '**Off Grid AI ist eine der breitesten kostenlosen Optionen für lokale KI, mit zwei ehrlichen Vorbehalten: einer dünnen App-Store-Bewertung und einem gemischten statt vollständig offenen Lizenzbild.** Die Kern-App ist kostenlos, ohne Konto und auf fünf Plattformen verfügbar; der Mobil-Code steht unter MIT, der Desktop-Kern unter AGPL-3.0, und Pro ist Closed Source für 119 $ einmalig oder 7,99 $/Monat. Eine geprüfte GitHub-Gemeinde und vom Entwickler angegebene über 250.000 Downloads stehen neben 3,6 Sternen bei 65 Bewertungen. Wer die breiteste kostenlose Auswahl will, sollte sie installieren und selbst urteilen; wer eine lange Bewertungshistorie oder einen Einmalkauf auf Apple-Geräten bevorzugt, vergleicht [Private LLM](/de/power-local-llm/private-llm-review). Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         ],
       },
       sources: {
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          '**Off Grid AI est l\'une des options d\'IA locale gratuites les plus larges, avec deux réserves honnêtes : une note App Store mince et un paysage de licences mixte plutôt qu\'entièrement ouvert.** L\'application de base est gratuite, sans compte et disponible sur cinq plateformes ; le code mobile est sous MIT, le cœur de bureau sous AGPL-3.0 et Pro est propriétaire à 119 $ à vie ou 7,99 $/mois. Une communauté GitHub vérifiée et plus de 250 000 téléchargements annoncés par le développeur côtoient 3,6 étoiles pour 65 avis. Qui veut le choix gratuit le plus large peut l\'installer et juger ; qui veut un long historique d\'avis ou un achat unique sur appareils Apple comparera [Private LLM](/fr/power-local-llm/private-llm-review).',
+          '**Off Grid AI est l\'une des options d\'IA locale gratuites les plus larges, avec deux réserves honnêtes : une note App Store mince et un paysage de licences mixte plutôt qu\'entièrement ouvert.** L\'application de base est gratuite, sans compte et disponible sur cinq plateformes ; le code mobile est sous MIT, le cœur de bureau sous AGPL-3.0 et Pro est propriétaire à 119 $ à vie ou 7,99 $/mois. Une communauté GitHub vérifiée et plus de 250 000 téléchargements annoncés par le développeur côtoient 3,6 étoiles pour 65 avis. Qui veut le choix gratuit le plus large peut l\'installer et juger ; qui veut un long historique d\'avis ou un achat unique sur appareils Apple comparera [Private LLM](/fr/power-local-llm/private-llm-review). Prix en dollars US ; les prix en France peuvent varier.',
         ],
       },
       sources: {
@@ -1309,7 +1309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content: [
-          '**Off Grid AI es una de las opciones gratuitas de IA local más amplias, con dos reservas honestas: una valoración escasa en la App Store y un panorama de licencias mixto en lugar de totalmente abierto.** La app básica es gratuita, sin cuenta y disponible en cinco plataformas; el código móvil es MIT, el núcleo de escritorio AGPL-3.0 y Pro es de código cerrado a 119 USD de por vida o 7,99 USD/mes. Una comunidad verificada en GitHub y más de 250.000 descargas informadas por el desarrollador conviven con 3,6 estrellas y 65 valoraciones. Quien quiera la opción gratuita más amplia puede instalarla y juzgar; quien prefiera un historial largo de reseñas o una compra única en dispositivos Apple debería comparar [Private LLM](/es/power-local-llm/private-llm-review).',
+          '**Off Grid AI es una de las opciones gratuitas de IA local más amplias, con dos reservas honestas: una valoración escasa en la App Store y un panorama de licencias mixto en lugar de totalmente abierto.** La app básica es gratuita, sin cuenta y disponible en cinco plataformas; el código móvil es MIT, el núcleo de escritorio AGPL-3.0 y Pro es de código cerrado a 119 USD de por vida o 7,99 USD/mes. Una comunidad verificada en GitHub y más de 250.000 descargas informadas por el desarrollador conviven con 3,6 estrellas y 65 valoraciones. Quien quiera la opción gratuita más amplia puede instalarla y juzgar; quien prefiera un historial largo de reseñas o una compra única en dispositivos Apple debería comparar [Private LLM](/es/power-local-llm/private-llm-review). Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         ],
       },
       sources: {
@@ -1640,7 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          '**O Off Grid AI é uma das opções gratuitas de IA local mais amplas, com duas ressalvas honestas: uma avaliação pequena na App Store e um quadro de licenças misto, em vez de totalmente aberto.** O app básico é gratuito, sem conta e disponível em cinco plataformas; o código móvel é MIT, o núcleo do desktop é AGPL-3.0 e o Pro é de código fechado, por US$ 119 vitalício ou US$ 7,99/mês. Uma comunidade verificada no GitHub e mais de 250.000 downloads informados pelo desenvolvedor convivem com 3,6 estrelas e 65 avaliações. Quem quer a opção gratuita mais ampla pode instalar e julgar por conta própria; quem prefere um longo histórico de avaliações ou uma compra única em dispositivos Apple deve comparar o [Private LLM](/pt/power-local-llm/private-llm-review).',
+          '**O Off Grid AI é uma das opções gratuitas de IA local mais amplas, com duas ressalvas honestas: uma avaliação pequena na App Store e um quadro de licenças misto, em vez de totalmente aberto.** O app básico é gratuito, sem conta e disponível em cinco plataformas; o código móvel é MIT, o núcleo do desktop é AGPL-3.0 e o Pro é de código fechado, por US$ 119 vitalício ou US$ 7,99/mês. Uma comunidade verificada no GitHub e mais de 250.000 downloads informados pelo desenvolvedor convivem com 3,6 estrelas e 65 avaliações. Quem quer a opção gratuita mais ampla pode instalar e julgar por conta própria; quem prefere um longo histórico de avaliações ou uma compra única em dispositivos Apple deve comparar o [Private LLM](/pt/power-local-llm/private-llm-review). Preços em dólares; os preços no Brasil podem variar.',
         ],
       },
       sources: {
@@ -1971,7 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content: [
-          '**Off Grid AIは、無料のローカルAIの中でも最も幅広い選択肢の1つですが、App Storeの評価が少ないことと、ライセンスが完全なオープンではなく混在していることという2つの注意点があります。** 基本アプリは無料でアカウント不要、5つのプラットフォームで利用できます。モバイルのコードはMIT、デスクトップ版コアはAGPL-3.0、Proはクローズドソースで$119買い切りまたは月$7.99です。確認できるGitHubコミュニティと開発元公表の25万回以上のダウンロードがある一方、App Storeは65件の評価で3.6つ星です。最も幅広い無料の選択肢を求める人は、インストールして自分で判断してください。評価の蓄積やApple端末での買い切りを重視する人は[Private LLM](/ja/power-local-llm/private-llm-review)と比較してください。',
+          '**Off Grid AIは、無料のローカルAIの中でも最も幅広い選択肢の1つですが、App Storeの評価が少ないことと、ライセンスが完全なオープンではなく混在していることという2つの注意点があります。** 基本アプリは無料でアカウント不要、5つのプラットフォームで利用できます。モバイルのコードはMIT、デスクトップ版コアはAGPL-3.0、Proはクローズドソースで$119買い切りまたは月$7.99です。確認できるGitHubコミュニティと開発元公表の25万回以上のダウンロードがある一方、App Storeは65件の評価で3.6つ星です。最も幅広い無料の選択肢を求める人は、インストールして自分で判断してください。評価の蓄積やApple端末での買い切りを重視する人は[Private LLM](/ja/power-local-llm/private-llm-review)と比較してください。価格は米ドル表記です。価格は地域や販売店により異なります。',
         ],
       },
       sources: {
@@ -2964,7 +2964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content: [
-          '**Off Grid AI는 무료 로컬 AI 중 가장 폭넓은 선택지 가운데 하나이지만, App Store 평점 표본이 적다는 점과 라이선스가 완전한 오픈이 아니라 혼합되어 있다는 두 가지 단서가 있습니다.** 기본 앱은 무료이고 계정이 필요 없으며 다섯 플랫폼에서 쓸 수 있습니다. 모바일 코드는 MIT, 데스크톱 코어는 AGPL-3.0이고, Pro는 비공개 소스로 $119 평생 또는 월 $7.99입니다. 확인된 GitHub 커뮤니티와 개발사가 밝힌 25만 회 이상 다운로드가 있는 한편, App Store는 평점 65개에 3.6점입니다. 가장 폭넓은 무료 선택지를 원한다면 설치해 보고 직접 판단하십시오. 긴 평가 이력이나 Apple 기기에서의 일시불 구매를 선호한다면 [Private LLM](/ko/power-local-llm/private-llm-review)과 비교해 보십시오.',
+          '**Off Grid AI는 무료 로컬 AI 중 가장 폭넓은 선택지 가운데 하나이지만, App Store 평점 표본이 적다는 점과 라이선스가 완전한 오픈이 아니라 혼합되어 있다는 두 가지 단서가 있습니다.** 기본 앱은 무료이고 계정이 필요 없으며 다섯 플랫폼에서 쓸 수 있습니다. 모바일 코드는 MIT, 데스크톱 코어는 AGPL-3.0이고, Pro는 비공개 소스로 $119 평생 또는 월 $7.99입니다. 확인된 GitHub 커뮤니티와 개발사가 밝힌 25만 회 이상 다운로드가 있는 한편, App Store는 평점 65개에 3.6점입니다. 가장 폭넓은 무료 선택지를 원한다면 설치해 보고 직접 판단하십시오. 긴 평가 이력이나 Apple 기기에서의 일시불 구매를 선호한다면 [Private LLM](/ko/power-local-llm/private-llm-review)과 비교해 보십시오. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         ],
       },
       sources: {

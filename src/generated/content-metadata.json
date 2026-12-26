@@ -1140,7 +1140,7 @@
       "images": [
         {
           "url": "/images/local-llm-hardware-guide-2026-vram-formula-hero-en.webp",
-          "title": "VRAM calculator showing the formula (Model Size × Bits) ÷ 8, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware."
+          "title": "VRAM calculator showing the formula (Model Size × Bits) ÷ 8, using Q4_K_M ≈ 4.6 bits and Q5_K_M ≈ 5.5, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware."
         },
         {
           "url": "/images/rtx4090-70b-reality-en.svg",

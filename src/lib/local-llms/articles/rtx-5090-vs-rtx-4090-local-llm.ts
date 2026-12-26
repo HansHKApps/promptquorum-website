@@ -339,7 +339,7 @@ schema: {
           id: 'speed-diff',
           title: '¿Cuáles son las diferencias reales de velocidad?',
           content: [
-            '**RTX 5090: 21.760 núcleos CUDA y 32 GB GDDR7 ([página de la RTX 5090 de NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). PVP $1.999; los precios de mercado de EE. UU. con fecha están en la sección de coste, más abajo.**',
+            '**RTX 5090: 21.760 núcleos CUDA y 32 GB GDDR7 ([página de la RTX 5090 de NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). PVP $1.999; los precios de mercado de EE. UU. con fecha están en la sección de coste, más abajo.**. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
             'RTX 4090: 16.384 núcleos CUDA, 24 GB GDDR6X. PVP $1.599. Los precios de mercado de EE. UU. con fecha están en la sección de coste, más abajo.',
             '**Resultados de llama.cpp CUDA reportados por desarrolladores (Llama 2 7B Q4_0, tg128): RTX 5090 290.0 tok/s, RTX 4090 186.2 tok/s, es decir ~56% más rápida.** Fuente: [tabla de resultados CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). Son resultados enviados por la comunidad, no mediciones de PromptQuorum. La tabla es sin flash attention; con flash attention, el tablero indica 300.4 tok/s para la RTX 5090 y 188.96 tok/s para la RTX 4090 (~59% más rápida).',
             'La misma tabla lista la RTX 5080 con 182.0 tok/s, cerca del 63% del resultado de la 5090. Esta página no da cifras de velocidad en 70B porque no encontramos un resultado de una sola tarjeta con fuente.',
@@ -889,7 +889,7 @@ schema: {
           id: 'speed-diff',
           title: 'Was sind die Geschwindigkeitsunterschiede?',
           content: [
-            '**RTX 5090: 21.760 CUDA-Kerne und 32 GB GDDR7 ([NVIDIA-Seite zur RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). UVP $1.999; datierte US-Marktpreise stehen unten im Kostenabschnitt.**',
+            '**RTX 5090: 21.760 CUDA-Kerne und 32 GB GDDR7 ([NVIDIA-Seite zur RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). UVP $1.999; datierte US-Marktpreise stehen unten im Kostenabschnitt.**. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
             'RTX 4090: 16.384 CUDA-Kerne, 24 GB GDDR6X. UVP $1.599. Datierte US-Marktpreise stehen unten im Kostenabschnitt.',
             '**Von Entwicklern gemeldete llama.cpp-CUDA-Ergebnisse (Llama 2 7B Q4_0, tg128): RTX 5090 290,0 Token/s, RTX 4090 186,2 Token/s, also ~56% schneller.** Quelle: [llama.cpp-CUDA-Ergebnisliste](https://github.com/ggml-org/llama.cpp/discussions/15013). Es sind von der Community eingereichte Ergebnisse, keine PromptQuorum-Messungen. Die Werte gelten ohne Flash Attention; mit Flash Attention listet die Tabelle 300,4 Token/s für die RTX 5090 und 188,96 Token/s für die RTX 4090 (~59% schneller).',
             'Dieselbe Ergebnisliste führt die RTX 5080 mit 182,0 Token/s, etwa 63% des Werts der 5090. Diese Seite nennt keine 70B-Geschwindigkeiten, weil wir kein belegtes Einzelkarten-Ergebnis dafür gefunden haben.',
@@ -1154,7 +1154,7 @@ schema: {
           id: 'speed-diff',
           title: 'Quelles sont les différences réelles de vitesse ?',
           content: [
-            '**RTX 5090 : 21 760 cœurs CUDA et 32 Go GDDR7 ([page NVIDIA de la RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). PDSF 1 999 $ ; les prix datés du marché américain figurent dans la section coût ci-dessous.**',
+            '**RTX 5090 : 21 760 cœurs CUDA et 32 Go GDDR7 ([page NVIDIA de la RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). PDSF 1 999 $ ; les prix datés du marché américain figurent dans la section coût ci-dessous.**. Prix en dollars US ; les prix en France peuvent varier.',
             'RTX 4090 : 16 384 cœurs CUDA, 24 Go GDDR6X. PDSF 1 599 $. Les prix datés du marché américain figurent dans la section coût ci-dessous.',
             '**Résultats llama.cpp CUDA rapportés par des développeurs (Llama 2 7B Q4_0, tg128) : RTX 5090 290.0 tok/s, RTX 4090 186.2 tok/s, soit ~56 % plus rapide.** Source : [tableau de résultats CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). Ce sont des résultats soumis par la communauté, pas des mesures PromptQuorum. Ces valeurs sont sans flash attention ; avec flash attention, le tableau indique 300.4 tok/s pour la RTX 5090 et 188.96 tok/s pour la RTX 4090 (~59 % plus rapide).',
             'Le même tableau liste la RTX 5080 à 182.0 tok/s, soit environ 63 % du résultat de la 5090. Cette page ne donne aucune vitesse en 70B, faute de résultat sourcé sur une seule carte.',
@@ -2254,7 +2254,7 @@ schema: {
           id: 'speed-diff',
           title: '실제 속도 차이는?',
           content: [
-            '**RTX 5090: CUDA 코어 21,760개, 32GB GDDR7([NVIDIA RTX 5090 페이지](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). MSRP $1,999이며, 날짜가 표시된 미국 시장 가격은 아래 비용 섹션에 있습니다.**',
+            '**RTX 5090: CUDA 코어 21,760개, 32GB GDDR7([NVIDIA RTX 5090 페이지](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)). MSRP $1,999이며, 날짜가 표시된 미국 시장 가격은 아래 비용 섹션에 있습니다.**. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
             'RTX 4090: CUDA 코어 16,384개, 24GB GDDR6X. MSRP $1,599. 날짜가 표시된 미국 시장 가격은 아래 비용 섹션에 있습니다.',
             '**개발자가 보고한 llama.cpp CUDA 결과(Llama 2 7B Q4_0, tg128): RTX 5090은 290.0 tok/s, RTX 4090은 186.2 tok/s로 약 56% 빠릅니다.** 출처: [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013). 커뮤니티가 제출한 결과이며 PromptQuorum 측정값이 아닙니다. 위 값은 flash attention을 사용하지 않은 결과이며, flash attention을 사용하면 스코어보드는 RTX 5090 300.4 tok/s, RTX 4090 188.96 tok/s(약 59% 빠름)로 기록합니다.',
             '같은 스코어보드에서 RTX 5080은 182.0 tok/s로 5090 결과의 약 63%입니다. 단일 카드의 70B 결과 중 출처가 있는 것을 찾지 못했기 때문에 이 페이지는 70B 속도 수치를 제시하지 않습니다.',

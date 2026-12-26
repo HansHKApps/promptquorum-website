@@ -1971,7 +1971,7 @@ schema: {
         'mac-mini': {
           id: 'mac-mini',
           title: 'Mac Mini: opciones M6, M5 Pro y generación anterior',
-          content: '**Apple anunció un nuevo Mac mini el 25 de agosto de 2026: M6 desde $899 (16 GB de base, hasta 32 GB) y M5 Pro desde $1,699 (24 GB de base, hasta 64 GB), disponibles desde el 22 de septiembre** ([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). El M4 y el M4 Pro son la generación anterior. Apple afirma que el M6 ofrece hasta un 40% más de rendimiento de CPU y hasta 4 veces más rendimiento de IA que el Mac mini M4; son cifras de la propia Apple.',
+          content: '**Apple anunció un nuevo Mac mini el 25 de agosto de 2026: M6 desde $899 (16 GB de base, hasta 32 GB) y M5 Pro desde $1,699 (24 GB de base, hasta 64 GB), disponibles desde el 22 de septiembre** ([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). El M4 y el M4 Pro son la generación anterior. Apple afirma que el M6 ofrece hasta un 40% más de rendimiento de CPU y hasta 4 veces más rendimiento de IA que el Mac mini M4; son cifras de la propia Apple. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
           columns: ['Configuración Mac mini', 'Tope de memoria', '7B Q4 tok/s', '70B Q4 tok/s', 'Precio'],
           rows: [
             { 'Configuración Mac mini': 'M4 (16 GB), gen. anterior', 'Tope de memoria': '16 GB', '7B Q4 tok/s': '~18–22 (estimación)', '70B Q4 tok/s': 'No cabe', 'Precio': '$599 de salida' },
@@ -2716,7 +2716,7 @@ schema: {
         'mac-mini': {
           id: 'mac-mini',
           title: 'Mac Mini: opções M6, M5 Pro e geração anterior',
-          content: '**A Apple anunciou um novo Mac mini em 25 de agosto de 2026: M6 a partir de US$ 899 (16 GB de base, até 32 GB) e M5 Pro a partir de US$ 1.699 (24 GB de base, até 64 GB), disponíveis a partir de 22 de setembro** ([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). O M4 e o M4 Pro são a geração anterior. A Apple afirma que o M6 tem desempenho de CPU até 40% maior e desempenho de IA até 4 vezes maior que o Mac mini M4; são números da própria Apple.',
+          content: '**A Apple anunciou um novo Mac mini em 25 de agosto de 2026: M6 a partir de US$ 899 (16 GB de base, até 32 GB) e M5 Pro a partir de US$ 1.699 (24 GB de base, até 64 GB), disponíveis a partir de 22 de setembro** ([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). O M4 e o M4 Pro são a geração anterior. A Apple afirma que o M6 tem desempenho de CPU até 40% maior e desempenho de IA até 4 vezes maior que o Mac mini M4; são números da própria Apple. Preços em dólares; os preços no Brasil podem variar.',
           columns: ['Configuração Mac mini', 'Teto de memória', '7B Q4 tok/s', '70B Q4 tok/s', 'Preço'],
           rows: [
             { 'Configuração Mac mini': 'M4 (16 GB), geração anterior', 'Teto de memória': '16 GB', '7B Q4 tok/s': '~18–22 (estimativa)', '70B Q4 tok/s': 'Não cabe', 'Preço': 'US$ 599 no lançamento' },
@@ -3056,7 +3056,7 @@ schema: {
     'mac-mini': {
       id: 'mac-mini',
       title: 'Mac Mini: M6, M5 Pro, 이전 세대 옵션',
-      content: '**Apple은 2026년 8월 25일 새 Mac mini를 발표했습니다. M6는 $899부터(기본 16GB, 최대 32GB), M5 Pro는 $1,699부터(기본 24GB, 최대 64GB)이며, 9월 22일부터 판매한다고 발표했습니다**([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). M4와 M4 Pro는 이전 세대입니다. Apple은 M6가 M4 Mac mini보다 CPU 성능이 최대 40%, AI 성능이 최대 4배 빠르다고 밝혔습니다. 이는 Apple 자체 수치입니다.',
+      content: '**Apple은 2026년 8월 25일 새 Mac mini를 발표했습니다. M6는 $899부터(기본 16GB, 최대 32GB), M5 Pro는 $1,699부터(기본 24GB, 최대 64GB)이며, 9월 22일부터 판매한다고 발표했습니다**([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). M4와 M4 Pro는 이전 세대입니다. Apple은 M6가 M4 Mac mini보다 CPU 성능이 최대 40%, AI 성능이 최대 4배 빠르다고 밝혔습니다. 이는 Apple 자체 수치입니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
       columns: ['Mac mini 구성', '메모리 상한', '7B Q4 tok/s', '70B Q4 tok/s', '미국 가격'],
       rows: [
         { 'Mac mini 구성': 'M4(16GB), 이전 세대', '메모리 상한': '16GB', '7B Q4 tok/s': '약 18–22(추정)', '70B Q4 tok/s': '구동 불가', '미국 가격': '출시가 $599' },

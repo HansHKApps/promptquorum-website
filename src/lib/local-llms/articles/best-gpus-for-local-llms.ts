@@ -1961,7 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "gpu-tiers",
         title: "GPU-Stufen nach VRAM, Geschwindigkeit und beobachtetem Preis",
         content: [
-          "Die Tabelle zeigt jede GPU mit VRAM, der von Entwicklern gemeldeten llama.cpp-Generierungsgeschwindigkeit bei einem 7B-Modell mit Q4_0 und der US-Preisspanne aus den unten genannten Quellen. Die Geschwindigkeiten sind keine Messungen von PromptQuorum; größere Modelle oder längerer Kontext laufen langsamer.",
+          "Die Tabelle zeigt jede GPU mit VRAM, der von Entwicklern gemeldeten llama.cpp-Generierungsgeschwindigkeit bei einem 7B-Modell mit Q4_0 und der US-Preisspanne aus den unten genannten Quellen. Die Geschwindigkeiten sind keine Messungen von PromptQuorum; größere Modelle oder längerer Kontext laufen langsamer. Preise in US-Dollar; die Preise in Deutschland können abweichen.",
           "Die Geschwindigkeit ist die Token-Generierung (tg128) für Llama 2 7B Q4_0 mit `llama-bench -ngl 99` und ohne Flash Attention, entnommen der von Nutzern eingereichten [llama.cpp-CUDA-Tabelle](https://github.com/ggml-org/llama.cpp/discussions/15013); der Wert der RX 7900 XTX stammt aus der [llama.cpp-Vulkan-Tabelle](https://github.com/ggml-org/llama.cpp/discussions/10879). Jeder US-Preis nennt seine Grundlage. „Verkauft“ sind abgeschlossene US-eBay-Verkäufe laut InsiderLLM ([Gebraucht-GPU-Ratgeber](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17.–26. November 2026; RTX 3090, 13.–23. November; [Preistracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, Oktober; RTX 5090, 6.–25. November). „Ab“ ist der niedrigste Angebotspreis einer neuen Karte am 21. Dezember 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)). „Amazon“ ist der Neupreis bei Amazon US, der Gebraucht-Median der RX 7900 XTX ein Angebotspreis bei eBay US, beides Stand 7. November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Angebots- und Verkaufspreise sind nicht gleichwertig, und keiner ist ein Angebot oder eine Zusage; prüfen Sie die aktuellen Listings.",
         ],
         rows: [
@@ -2486,7 +2486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Palier 12 Go : LLM locaux d’entrée de gamme",
         content: [
           "**RTX 5070 (12 Go) :** 127.5 tok/s sur le test 7B (rapporté par des développeurs). NVIDIA indique une puissance graphique totale de 250 W pour la [RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/). Convient aux modèles denses jusqu’à environ 14B en Q4 (estimation).",
-          "**RTX 3060 (12 Go), d’occasion :** 75.6 tok/s sur le même test. Plus lente, mais avec les mêmes 12 Go de capacité ; d’occasion, elle s’est vendue 310–350 $ US (médiane 330 $ US ; 209 ventes sur eBay États-Unis, 17-26 novembre 2026) selon le [guide des GPU d’occasion d’InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/).",
+          "**RTX 3060 (12 Go), d’occasion :** 75.6 tok/s sur le même test. Plus lente, mais avec les mêmes 12 Go de capacité ; d’occasion, elle s’est vendue 310–350 $ US (médiane 330 $ US ; 209 ventes sur eBay États-Unis, 17-26 novembre 2026) selon le [guide des GPU d’occasion d’InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/). Prix en dollars US ; les prix en France peuvent varier.",
           "**Cartes de 8 Go :** une RTX 4060 Ti (8 Go) atteint 63.9 tok/s, mais 8 Go limitent à des modèles d’environ 7–8B en Q4 avec un contexte court (estimation). Préférez 12 Go ou plus.",
         ],
       },
@@ -2904,7 +2904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "12 GB区分：入門向けローカルLLM",
         content: [
           "**RTX 5070（12 GB）：** 7Bテストで127.5 tok/s（開発者報告）。NVIDIAは[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)の総グラフィックス電力を250 Wとしています。Q4で約14Bまでの密モデルが目安です（推定）。",
-          "**RTX 3060（12 GB）、中古：** 同じテストで75.6 tok/s。遅めですが、容量は同じ12 GBです。[InsiderLLMの中古GPUガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)によると、中古の成約は$310～350です（中央値$330、eBay米国209件、2026年11月17～26日）。",
+          "**RTX 3060（12 GB）、中古：** 同じテストで75.6 tok/s。遅めですが、容量は同じ12 GBです。[InsiderLLMの中古GPUガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)によると、中古の成約は$310～350です（中央値$330、eBay米国209件、2026年11月17～26日）。価格は米ドル表記です。価格は地域や販売店により異なります。",
           "**8 GBカード：** RTX 4060 Ti（8 GB）は63.9 tok/sですが、8 GBではQ4で約7–8Bまで、コンテキストも短めになります（推定）。12 GB以上をおすすめします。",
         ],
       },
@@ -3740,7 +3740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "12 GB 구간: 입문용 로컬 LLM",
         content: [
           "**RTX 5070(12 GB):** 7B 테스트에서 127.5 tok/s(개발자 보고). NVIDIA는 [RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)의 총 그래픽 전력을 250 W로 표기합니다. Q4에서 약 14B까지의 밀집 모델에 적합합니다(추정).",
-          "**RTX 3060(12 GB), 중고:** 같은 테스트에서 75.6 tok/s. 더 느리지만 용량은 같은 12 GB입니다. [InsiderLLM 중고 GPU 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)에 따르면 중고 낙찰가는 $310~350입니다(중앙값 $330, eBay 미국 209건, 2026년 11월 17~26일).",
+          "**RTX 3060(12 GB), 중고:** 같은 테스트에서 75.6 tok/s. 더 느리지만 용량은 같은 12 GB입니다. [InsiderLLM 중고 GPU 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)에 따르면 중고 낙찰가는 $310~350입니다(중앙값 $330, eBay 미국 209건, 2026년 11월 17~26일). 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.",
           "**8 GB 카드:** RTX 4060 Ti(8 GB)는 63.9 tok/s이지만, 8 GB에서는 Q4 기준 약 7–8B 모델과 짧은 컨텍스트로 제한됩니다(추정). 12 GB 이상을 권합니다.",
         ],
       },
