@@ -19,6 +19,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
         "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
@@ -27,9 +35,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-linux",
         "title": "Best Local AI Apps for Linux: 8 Picks for Chat, Voice, Images and Code",
         "url": "/power-local-llm/best-local-ai-apps-for-linux",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
         "dateModified": "2026-12-26",
         "tier": "about"
       },
@@ -56,33 +80,9 @@
         "url": "/power-local-llm/best-local-ai-code-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
-        "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-notes-apps",
-        "title": "Best Local AI Notes Apps and Plugins: 8 Picks for Obsidian and More",
-        "url": "/power-local-llm/best-local-ai-notes-apps",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
-        "url": "/power-local-llm/best-local-ai-personal-assistants",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 852,
+    "totalCount": 856,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 348,
+    "totalCount": 349,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 228,
+    "totalCount": 229,
     "capped": true
   },
   "LocalAI": {
@@ -925,6 +925,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-windows",
         "title": "Best Local AI Apps for Windows: 8 Picks for Chat, Images, Voice and Code",
         "url": "/power-local-llm/best-local-ai-apps-for-windows",
@@ -970,17 +978,9 @@
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
-        "url": "/power-local-llm/best-local-terminal-coding-agents",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 395,
+    "totalCount": 397,
     "capped": true
   },
   "Atomic Chat": {
@@ -1229,6 +1229,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-linux",
         "title": "Best Local AI Apps for Linux: 8 Picks for Chat, Voice, Images and Code",
         "url": "/power-local-llm/best-local-ai-apps-for-linux",
@@ -1290,17 +1298,9 @@
         "url": "/power-local-llm/best-local-llm-apps-mac",
         "dateModified": "2026-12-17",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-app-non-technical-users",
-        "title": "Best Local AI App for Non-Technical Users (2026)",
-        "url": "/power-local-llm/local-ai-app-non-technical-users",
-        "dateModified": "2026-12-16",
-        "tier": "about"
       }
     ],
-    "totalCount": 68,
+    "totalCount": 69,
     "capped": true
   },
   "Msty": {
@@ -2428,7 +2428,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 85,
+    "totalCount": 86,
     "capped": true
   },
   "LibreChat": {
@@ -5951,6 +5951,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
         "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
@@ -5996,33 +6020,9 @@
         "url": "/power-local-llm/tero-subtitler-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "apple-silicon-whisper-metal-benchmark",
-        "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
-        "url": "/local-llms/apple-silicon-whisper-metal-benchmark",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-multimodal-pipeline-voice-vision-text",
-        "title": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision and Text Offline",
-        "url": "/power-local-llm/local-multimodal-pipeline-voice-vision-text",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "transcriptionsuite-review",
-        "title": "TranscriptionSuite Review: Free Local Speech-to-Text with Speaker Labels",
-        "url": "/power-local-llm/transcriptionsuite-review",
-        "dateModified": "2026-12-19",
-        "tier": "about"
       }
     ],
-    "totalCount": 68,
+    "totalCount": 72,
     "capped": true
   },
   "faster-whisper": {
@@ -6040,6 +6040,14 @@
         "slug": "best-local-subtitle-dubbing-apps",
         "title": "Best Local Subtitle and Dubbing Apps: 8 Picks for Video Translation",
         "url": "/power-local-llm/best-local-subtitle-dubbing-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
       },
@@ -6098,17 +6106,9 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ctranslate2-review",
-        "title": "CTranslate2 Review: On a Mac, device=auto Picks the CPU",
-        "url": "/power-local-llm/ctranslate2-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 34,
+    "totalCount": 36,
     "capped": true
   },
   "Voz": {
@@ -6139,9 +6139,33 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-linux",
         "title": "Best Local AI Apps for Linux: 8 Picks for Chat, Voice, Images and Code",
         "url": "/power-local-llm/best-local-ai-apps-for-linux",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
       },
@@ -6168,33 +6192,9 @@
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 8 Picks for Songs, Stems and Cleanup",
-        "url": "/power-local-llm/best-local-ai-music-audio-apps",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-notes-apps",
-        "title": "Best Local AI Notes Apps and Plugins: 8 Picks for Obsidian and More",
-        "url": "/power-local-llm/best-local-ai-notes-apps",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
-        "url": "/power-local-llm/best-local-ai-personal-assistants",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 516,
+    "totalCount": 526,
     "capped": true
   },
   "Piper TTS": {
@@ -6295,6 +6295,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-text-to-speech-apps",
         "title": "Best Local Text-to-Speech Apps: 8 Picks for Reading Text Aloud",
         "url": "/power-local-llm/best-local-text-to-speech-apps",
@@ -6318,7 +6326,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Coqui TTS": {
@@ -8112,7 +8120,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 50,
+    "totalCount": 52,
     "capped": true
   },
   "ComfyUI": {
@@ -8123,6 +8131,14 @@
         "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
         "url": "/power-local-llm/comfyui-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -8188,17 +8204,9 @@
         "url": "/power-local-llm/stable-diffusion-forge-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stableswarmui-review",
-        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
-        "url": "/power-local-llm/stableswarmui-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 47,
+    "totalCount": 48,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -12403,6 +12411,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "nativ-review",
         "title": "Nativ Review: Free Open-Source Local AI App for Mac with MLX",
         "url": "/power-local-llm/nativ-review",
@@ -12450,7 +12466,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "SpeechBrain": {
@@ -12491,6 +12507,22 @@
         "title": "Handy Review: Free Offline Speech-to-Text Dictation App",
         "url": "/power-local-llm/handy-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-windows",
+        "title": "Best Offline Dictation Apps for Windows: 8 Picks for Typing by Voice on a PC",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-windows",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -12548,25 +12580,9 @@
         "url": "/power-local-llm/best-local-ai-security-camera-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ragondin-review",
-        "title": "Ragondin Review: What Leaves the Phone When You Link a Core",
-        "url": "/power-local-llm/ragondin-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "resident-review",
-        "title": "Resident Review: What Needs iOS 27 or a 12 GB iPhone",
-        "url": "/power-local-llm/resident-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 127,
+    "totalCount": 129,
     "capped": true
   },
   "FluidVoice": {
@@ -13047,6 +13063,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -13078,7 +13102,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Conduit": {
@@ -13185,6 +13209,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "nuxiva-review",
         "title": "Nuxiva Review: Free for Home Use, a Paid License for Business",
         "url": "/power-local-llm/nuxiva-review",
@@ -13200,7 +13232,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Hillnote": {
@@ -14979,6 +15011,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -15018,7 +15058,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Open-LLM-VTuber": {
@@ -15093,6 +15133,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
         "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
@@ -15154,17 +15202,9 @@
         "url": "/power-local-llm/tomoru-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "whisper-mate-review",
-        "title": "Whisper Mate Review: Price and Privacy Label to Check",
-        "url": "/power-local-llm/whisper-mate-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Logseq": {
@@ -15573,6 +15613,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "autosubs-review",
         "title": "AutoSubs Review: Which Translations Go to Google",
         "url": "/power-local-llm/autosubs-review",
@@ -15626,18 +15674,10 @@
         "url": "/power-local-llm/sablate-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "Tero Subtitler": {
     "articles": [
@@ -15985,6 +16025,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-chat-apps",
         "title": "Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser",
         "url": "/power-local-llm/best-local-ai-chat-apps",
@@ -16032,7 +16080,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "KernelAI": {
@@ -18705,6 +18753,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-chat-apps",
         "title": "Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser",
         "url": "/power-local-llm/best-local-ai-chat-apps",
@@ -18734,25 +18798,9 @@
         "url": "/power-local-llm/best-local-ai-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
-        "url": "/power-local-llm/best-local-ai-personal-assistants",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-roleplay-companion-apps",
-        "title": "Best Local AI Roleplay and Companion Apps: 8 Picks for Character Chat",
-        "url": "/power-local-llm/best-local-ai-roleplay-companion-apps",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 557,
+    "totalCount": 564,
     "capped": true
   },
   "Qdrant": {
@@ -20447,6 +20495,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-photo-libraries",
         "title": "Best Local AI Photo Library Apps: 8 Picks for Organizing and Searching Photos",
         "url": "/power-local-llm/best-local-ai-photo-libraries",
@@ -20508,17 +20564,9 @@
         "url": "/power-local-llm/local-ai-on-android-guide",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-images-video-compared",
-        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
-        "url": "/power-local-llm/local-llm-images-video-compared",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "EverShelf": {
@@ -20821,6 +20869,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
         "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
@@ -20844,7 +20900,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "ON1 Photo RAW": {
@@ -21555,6 +21611,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "basil-review",
         "title": "Basil Needs iOS 26 and Caps Free Use at 60 Minutes a Month",
         "url": "/power-local-llm/basil-review",
@@ -21616,17 +21680,9 @@
         "url": "/power-local-llm/ultrajournal-review",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "viska-review",
-        "title": "Viska Review: Made for iPhone 14 and Newer, Slower on Android",
-        "url": "/power-local-llm/viska-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "Aiko": {
@@ -21637,6 +21693,30 @@
         "title": "Aiko Review: On-Device Whisper Transcription for Mac and iPhone",
         "url": "/power-local-llm/aiko-review",
         "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -21688,7 +21768,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 10,
     "capped": false
   },
   "Weesper Transcribe": {
@@ -21699,6 +21779,14 @@
         "title": "Weesper Transcribe Review: Offline File Transcription for Mac",
         "url": "/power-local-llm/weesper-transcribe-review",
         "dateModified": "2026-11-27",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -21718,7 +21806,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Wafflenote": {
@@ -22011,6 +22099,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -22026,7 +22122,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Chocky": {
@@ -23035,6 +23131,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-iphone",
+        "title": "Best Offline Dictation Apps for iPhone: 8 Picks for Voice Keyboards and Voice Notes",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -23058,7 +23162,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "VoiceInk": {
@@ -23069,6 +23173,14 @@
         "title": "VoiceInk Review: Dictation for Mac With Local Models",
         "url": "/power-local-llm/voiceink-review",
         "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -23134,17 +23246,9 @@
         "url": "/power-local-llm/speakup-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "spokenly-review",
-        "title": "Spokenly Review: Cloud by Default, Local Models Optional",
-        "url": "/power-local-llm/spokenly-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "Superwhisper": {
@@ -23155,6 +23259,14 @@
         "title": "Superwhisper Review: Dictation With Local and Cloud Models",
         "url": "/power-local-llm/superwhisper-review",
         "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -23220,17 +23332,9 @@
         "url": "/power-local-llm/typewhisper-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voibe-review",
-        "title": "Voibe Review: On-Device Dictation Needs Apple Silicon",
-        "url": "/power-local-llm/voibe-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "TypingMind": {
@@ -23379,9 +23483,33 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-windows",
         "title": "Best Local AI Apps for Windows: 8 Picks for Chat, Images, Voice and Code",
         "url": "/power-local-llm/best-local-ai-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
       },
@@ -23424,33 +23552,9 @@
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "snug-protocol-review",
-        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-        "url": "/power-local-llm/snug-protocol-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "transcriptionsuite-review",
-        "title": "TranscriptionSuite Review: Free Local Speech-to-Text with Speaker Labels",
-        "url": "/power-local-llm/transcriptionsuite-review",
-        "dateModified": "2026-12-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "quivr-self-hosted-knowledge-assistant-review",
-        "title": "Quivr Review: The Former \"Second Brain\" Is Now a Search Engine",
-        "url": "/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
-        "dateModified": "2026-12-18",
-        "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 32,
     "capped": true
   },
   "open-wispr": {
@@ -23461,6 +23565,14 @@
         "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
         "url": "/power-local-llm/open-wispr-review",
         "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -23488,7 +23600,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "LocalText2Voice": {
@@ -23557,6 +23669,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-android",
+        "title": "Best Offline Dictation Apps for Android: 8 Picks for Voice Typing on a Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vocaphone-review",
         "title": "VocaPhone Review: Android Voice Keyboard, iPhone Still Beta",
         "url": "/power-local-llm/vocaphone-review",
@@ -23580,7 +23700,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "SpeakoFlow": {
@@ -23633,6 +23753,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-android",
+        "title": "Best Offline Dictation Apps for Android: 8 Picks for Voice Typing on a Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
         "title": "Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
@@ -23664,7 +23792,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "MacParakeet": {
@@ -23675,6 +23803,14 @@
         "title": "MacParakeet Review: Free Mac Dictation and Meeting Recorder",
         "url": "/power-local-llm/macparakeet-review",
         "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -23694,7 +23830,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Dicta (ActNow)": {
@@ -23731,6 +23867,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-windows",
+        "title": "Best Offline Dictation Apps for Windows: 8 Picks for Typing by Voice on a PC",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
         "title": "Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
@@ -23746,7 +23890,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "VoiceTypr": {
@@ -24073,6 +24217,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "typewhisper-review",
         "title": "TypeWhisper Review: What the Free Core Leaves to Premium",
         "url": "/power-local-llm/typewhisper-review",
@@ -24126,17 +24278,9 @@
         "url": "/power-local-llm/izwi-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-electricity-cost-balcony-solar-2026",
-        "title": "What Running a Local LLM Costs in Electricity — and Can Balcony Solar Offset It? (2026)",
-        "url": "/power-local-llm/local-llm-electricity-cost-balcony-solar",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 17,
+    "totalCount": 18,
     "capped": true
   },
   "NoteGen": {
@@ -24673,6 +24817,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -24696,7 +24848,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Vegaflow": {
@@ -25851,6 +26003,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-windows",
+        "title": "Best Offline Dictation Apps for Windows: 8 Picks for Typing by Voice on a PC",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "openless-review",
         "title": "OpenLess Review: No Notarization and Broad Defaults",
         "url": "/power-local-llm/openless-review",
@@ -25898,7 +26058,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Argos Translate": {
@@ -26292,9 +26452,17 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Weesper Neon Flow": {
@@ -26305,6 +26473,14 @@
         "title": "Weesper Neon Flow Review: Offline Dictation for Mac and Windows",
         "url": "/power-local-llm/weesper-neon-flow-review",
         "dateModified": "2026-11-27",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-windows",
+        "title": "Best Offline Dictation Apps for Windows: 8 Picks for Typing by Voice on a PC",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-windows",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -26332,7 +26508,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Whispy": {
@@ -26347,6 +26523,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -26354,7 +26538,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "PixaFind": {
@@ -27897,6 +28081,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-photo-editing-upscaling-compared",
         "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
@@ -27904,7 +28096,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Wake": {
@@ -28153,6 +28345,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -28160,7 +28360,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "SUB/WAVE": {
@@ -28803,6 +29003,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -28850,7 +29058,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Olares": {
@@ -30666,9 +30874,17 @@
         "url": "/power-local-llm/dictaflow-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-android",
+        "title": "Best Offline Dictation Apps for Android: 8 Picks for Voice Typing on a Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "MartinLoop": {
@@ -31294,9 +31510,17 @@
         "url": "/power-local-llm/writher-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-windows",
+        "title": "Best Offline Dictation Apps for Windows: 8 Picks for Typing by Voice on a PC",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Fed-BioMed": {
@@ -31813,6 +32037,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-windows",
+        "title": "Best Offline Dictation Apps for Windows: 8 Picks for Typing by Voice on a PC",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "whispaste-review",
         "title": "WhisPaste Review: Local Dictation, Stats On by Default",
         "url": "/power-local-llm/whispaste-review",
@@ -31820,7 +32052,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Captain Memo": {
@@ -32148,9 +32380,17 @@
         "url": "/power-local-llm/talk-dat-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-windows",
+        "title": "Best Offline Dictation Apps for Windows: 8 Picks for Typing by Voice on a PC",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "ZettaBrain RAG": {
@@ -32815,6 +33055,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-text-to-speech-apps",
         "title": "Best Local Text-to-Speech Apps: 8 Picks for Reading Text Aloud",
         "url": "/power-local-llm/best-local-text-to-speech-apps",
@@ -32822,7 +33070,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Scrieb": {
@@ -32936,9 +33184,17 @@
         "url": "/power-local-llm/speakup-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-iphone",
+        "title": "Best Offline Dictation Apps for iPhone: 8 Picks for Voice Keyboards and Voice Notes",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "SpeechPulse": {
@@ -32949,6 +33205,14 @@
         "title": "SpeechPulse Review: No Refunds, So Test the Trial First",
         "url": "/power-local-llm/speechpulse-review",
         "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-windows",
+        "title": "Best Offline Dictation Apps for Windows: 8 Picks for Typing by Voice on a PC",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-windows",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -32968,7 +33232,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "VideoProc Converter AI": {
@@ -33035,6 +33299,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -33042,7 +33314,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Whisperian": {
@@ -33054,9 +33326,17 @@
         "url": "/power-local-llm/whisperian-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-android",
+        "title": "Best Offline Dictation Apps for Android: 8 Picks for Voice Typing on a Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-android",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "TTS WebUI": {
@@ -34425,6 +34705,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -34448,7 +34736,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Cotabby": {
@@ -35353,6 +35641,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -35376,7 +35680,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 6,
     "capped": false
   },
   "DeLive": {
@@ -36331,6 +36635,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
         "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
@@ -36346,7 +36658,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "OpenResearch": {
@@ -36471,6 +36783,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -36478,7 +36798,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "TensorSharp": {
@@ -36515,6 +36835,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vocaphone-review",
         "title": "VocaPhone Review: Android Voice Keyboard, iPhone Still Beta",
         "url": "/power-local-llm/vocaphone-review",
@@ -36530,7 +36858,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "XERJ": {
@@ -36575,6 +36903,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
         "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
@@ -36582,7 +36918,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "PaddleOCR": {
@@ -36759,6 +37095,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-security-camera-apps",
         "title": "Best Local AI Security Camera Apps: 8 Picks for Your Own Hardware",
         "url": "/power-local-llm/best-local-ai-security-camera-apps",
@@ -36820,17 +37164,9 @@
         "url": "/power-local-llm/songe-review",
         "dateModified": "2026-12-25",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cindy-review",
-        "title": "Cindy Review: Open-Source AI Agent with Local Model Support",
-        "url": "/power-local-llm/cindy-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 196,
+    "totalCount": 197,
     "capped": true
   },
   "DeerFlow": {
@@ -38131,6 +38467,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "screenmind-review",
         "title": "ScreenMind Review: Why Version 0.3.0 or Newer Matters",
         "url": "/power-local-llm/screenmind-review",
@@ -38192,17 +38536,9 @@
         "url": "/power-local-llm/private-transcriber-review",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "scribekit-review",
-        "title": "ScribeKit Review: Free Tier Limits and No Speaker Labels",
-        "url": "/power-local-llm/scribekit-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "memU": {
@@ -38647,6 +38983,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-android",
+        "title": "Best Offline Dictation Apps for Android: 8 Picks for Voice Typing on a Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-iphone",
+        "title": "Best Offline Dictation Apps for iPhone: 8 Picks for Voice Keyboards and Voice Notes",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
         "title": "Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
@@ -38678,7 +39030,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 7,
     "capped": false
   },
   "Linger": {
@@ -38727,6 +39079,14 @@
         "title": "LiteRT-LM Review: A Runtime for .litertlm Models, Not a Chat App",
         "url": "/power-local-llm/litert-lm-review",
         "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -38792,17 +39152,9 @@
         "url": "/power-local-llm/rikkahub-review",
         "dateModified": "2026-09-06",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "defthand-review",
-        "title": "DeftHand Review: A Local Phone Agent With Umeng Analytics Inside",
-        "url": "/power-local-llm/defthand-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "LitGPT": {
@@ -39903,6 +40255,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-linux",
         "title": "Best Local AI Apps for Linux: 8 Picks for Chat, Voice, Images and Code",
         "url": "/power-local-llm/best-local-ai-apps-for-linux",
@@ -39948,17 +40308,9 @@
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
-        "url": "/power-local-llm/best-local-terminal-coding-agents",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 290,
+    "totalCount": 294,
     "capped": true
   },
   "AutoRAG": {
@@ -40090,6 +40442,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-whisper-metal-benchmark",
         "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
@@ -40128,18 +40488,10 @@
         "url": "/power-local-llm/meetily-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "subtitle-edit-review",
-        "title": "Subtitle Edit Review: Local Whisper Transcription and Auto-Translate",
-        "url": "/power-local-llm/subtitle-edit-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "FastFlowLM": {
     "articles": [
@@ -40267,6 +40619,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-free-open-source-local-ai-apps",
+        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
+        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents",
         "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
@@ -40282,7 +40642,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Zoo Code": {
@@ -40585,6 +40945,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone: Run LLMs Offline",
         "url": "/power-local-llm/best-local-llm-apps-iphone",
@@ -40624,7 +40992,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "LTX Desktop": {
@@ -44191,6 +44559,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-android",
+        "title": "Best Offline Dictation Apps for Android: 8 Picks for Voice Typing on a Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-iphone",
+        "title": "Best Offline Dictation Apps for iPhone: 8 Picks for Voice Keyboards and Voice Notes",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "llm-radar-review",
         "title": "LLM Radar Review: See Which Local AI Apps Hold Your Mac’s Memory",
         "url": "/power-local-llm/llm-radar-review",
@@ -44206,7 +44590,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 5,
     "capped": false
   },
   "talat": {
@@ -44495,6 +44879,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-raspberry-pi",
+        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
+        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-security-camera-apps",
         "title": "Best Local AI Security Camera Apps: 8 Picks for Your Own Hardware",
         "url": "/power-local-llm/best-local-ai-security-camera-apps",
@@ -44510,7 +44902,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Mold": {
@@ -44797,6 +45189,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-iphone",
+        "title": "Best Offline Dictation Apps for iPhone: 8 Picks for Voice Keyboards and Voice Notes",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -44858,17 +45258,9 @@
         "url": "/power-local-llm/swiftlm-review",
         "dateModified": "2026-12-19",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mtplx-review",
-        "title": "MTPLX Review: Run Local LLMs on Apple Silicon",
-        "url": "/power-local-llm/mtplx-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "ScreenMind": {
@@ -45083,6 +45475,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-iphone",
+        "title": "Best Offline Dictation Apps for iPhone: 8 Picks for Voice Keyboards and Voice Notes",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
         "title": "Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
@@ -45106,7 +45514,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 6,
     "capped": false
   },
   "EnviousWispr": {
@@ -45121,6 +45529,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-android",
+        "title": "Best Offline Dictation Apps for Android: 8 Picks for Voice Typing on a Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -45128,7 +45544,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "TurboLLM": {
@@ -45717,6 +46133,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-android",
+        "title": "Best Offline Dictation Apps for Android: 8 Picks for Voice Typing on a Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-iphone",
+        "title": "Best Offline Dictation Apps for iPhone: 8 Picks for Voice Keyboards and Voice Notes",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -45724,7 +46156,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 4,
     "capped": false
   },
   "HyperWhisper": {
@@ -45786,9 +46218,25 @@
         "url": "/power-local-llm/vocaphone-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-android",
+        "title": "Best Offline Dictation Apps for Android: 8 Picks for Voice Typing on a Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-iphone",
+        "title": "Best Offline Dictation Apps for iPhone: 8 Picks for Voice Keyboards and Voice Notes",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 3,
     "capped": false
   },
   "Fregata": {
@@ -45929,6 +46377,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
         "title": "Best Local AI Image Generator Apps: 8 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
@@ -45944,7 +46400,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "DontKeep": {
@@ -45978,9 +46434,17 @@
         "url": "/power-local-llm/keysay-review",
         "dateModified": "2026-12-26",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-iphone",
+        "title": "Best Offline Dictation Apps for iPhone: 8 Picks for Voice Keyboards and Voice Notes",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "LeLau": {
@@ -46025,6 +46489,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-apps-for-ipad",
+        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
+        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-notes-apps",
         "title": "Best Local AI Notes Apps and Plugins: 8 Picks for Obsidian and More",
         "url": "/power-local-llm/best-local-ai-notes-apps",
@@ -46040,7 +46512,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "LocalPix": {
@@ -46247,6 +46719,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -46254,7 +46734,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Pastura": {
@@ -46349,6 +46829,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
         "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
@@ -46356,7 +46844,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "RadostLLM": {
@@ -46498,9 +46986,17 @@
         "url": "/power-local-llm/scribekit-review",
         "dateModified": "2026-12-26",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Thoth": {
@@ -46575,6 +47071,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -46582,7 +47086,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Vocatim": {
@@ -46597,6 +47101,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-iphone",
+        "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -46604,7 +47116,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Ygor": {
