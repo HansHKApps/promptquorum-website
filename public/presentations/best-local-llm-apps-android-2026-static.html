@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Best Local LLM Apps for Android 2026: 6 Apps Compared | PromptQuorum</title>
-  <meta name="description" content="Six Android apps run large language models entirely offline in 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI — compared on Galaxy S25 Ultra, Pixel 9 Pro, and OnePlus 13." />
+  <meta name="description" content="Six Android apps run large language models entirely offline in 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI — compared by GPU use, model support and setup." />
   <meta property="og:title" content="Best Local LLM Apps for Android 2026: 6 Apps Compared — PromptQuorum" />
-  <meta property="og:description" content="MLC Chat hits ~40 tok/sec on the Snapdragon GPU. PocketPal AI is the best overall. Ollama via Termux gives a full local API. Speed table + chipset guide." />
+  <meta property="og:description" content="PocketPal AI is our pick for most users. Ollama via Termux gives a full local API. App comparison + chipset guide." />
   <meta property="og:type" content="website" />
   <link rel="canonical" href="https://www.promptquorum.com/power-local-llm/best-local-llm-apps-android-2026" />
 
@@ -255,17 +255,17 @@
           {
             type: 'title',
             h1: 'Best Local LLM Apps for Android in 2026',
-            subtitle: '6 apps compared on Galaxy S25 Ultra, Pixel 9 Pro, and OnePlus 13 — MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI.',
+            subtitle: '6 apps compared — MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI.',
             link: BASE_URL
           },
           {
             type: 'list',
             h2: 'Key Takeaways',
             items: [
-              '<strong>MLC Chat is the speed leader on Snapdragon 8 Elite.</strong> The GPU path delivers ~40 tok/sec on Qwen3 1.7B and ~22 tok/sec on Phi-4 Mini — on Phi-4 Mini about 1.6–2.2× the speed of the CPU-only apps on the same hardware.',
+              '<strong>MLC Chat is the pick for GPU execution on Snapdragon phones.</strong> It runs models on the mobile GPU, per MLC\'s Android docs. Its Android APK has had no update since 26 September 2024.',
               '<strong>PocketPal AI is the best all-around pick for most users.</strong> Full GGUF ecosystem, Hugging Face integration, polished UI, Android share sheet support, and correct storage handling.',
               '<strong>Ollama via Termux is the only path to a full OpenAI-compatible local API on Android.</strong> Supports tool use, function calling, and third-party app connections to a locally running model.',
-              '<strong>Tensor G4 (Pixel 9 Pro) does not expose its NPU to third-party apps.</strong> All six apps run CPU-only on every Pixel model — 10–18 tok/sec on Phi-4 Mini.'
+              '<strong>Tensor G4 (Pixel 9 Pro) does not expose its NPU to third-party apps.</strong> All six apps run CPU-only on every Pixel model.'
             ]
           },
           {
@@ -280,23 +280,23 @@
           },
           {
             type: 'table',
-            h2: 'App Comparison (S25 Ultra, Phi-4 Mini)',
-            columns: ['App', 'Tok/sec', 'NPU Support', 'Best For'],
+            h2: 'App Comparison',
+            columns: ['App', 'NPU Support', 'Best For'],
             rows: [
-              ['MLC Chat', '~22 (GPU)', 'No (GPU)', 'Speed on Snapdragon phones'],
-              ['Maid', '~18 (Vulkan GPU)', 'Partial — Vulkan', 'F-Droid / open-source users'],
-              ['PocketPal AI', '~16 (Vulkan)', 'Partial — Vulkan', 'Most users — best UI + GGUF'],
-              ['Layla', '~14 (CPU)', 'No', 'Beginners, curated models'],
-              ['Private AI', '~13 (CPU)', 'No', 'Privacy-first, minimal permissions'],
-              ['Ollama Termux', '~10 (CPU)', 'No', 'Power users, API + tool use']
+              ['MLC Chat', 'No (GPU)', 'GPU execution on Snapdragon'],
+              ['Maid', 'Partial — Vulkan', 'F-Droid / open-source users'],
+              ['PocketPal AI', 'Partial — Vulkan', 'Most users — best UI + GGUF'],
+              ['Layla', 'No', 'Beginners, curated models'],
+              ['Private AI', 'No', 'Privacy-first, minimal permissions'],
+              ['Ollama Termux', 'No', 'Power users, API + tool use']
             ]
           },
           {
             type: 'list',
             h2: 'Which App Should You Choose?',
             items: [
-              '<strong>Snapdragon 8 Elite phone (S25 Ultra, OnePlus 13):</strong> Start with MLC Chat for speed. Add PocketPal AI as second app for models not in MLC Chat\'s curated library.',
-              '<strong>Pixel 9 Pro (Tensor G4):</strong> MLC Chat\'s speed lead disappears — PocketPal AI is top pick for UI quality and model breadth.',
+              '<strong>Snapdragon 8 Elite phone (S25 Ultra, OnePlus 13):</strong> For GPU execution, try MLC Chat (no update since September 2024). Add PocketPal AI as second app for models not in MLC Chat\'s curated library.',
+              '<strong>Pixel 9 Pro (Tensor G4):</strong> PocketPal AI is top pick for UI quality and model breadth. MLC Chat runs CPU-only here.',
               '<strong>Customization-first (any Android):</strong> Ollama via Termux + a chat front-end. Requires ~30 minutes of terminal work but gives a full local OpenAI-compatible API.',
               '<strong>De-Googled / privacy phone:</strong> Maid from F-Droid. Works on GrapheneOS, CalyxOS. No Play Services dependency.',
               '<strong>8 GB RAM phone:</strong> Any of the six apps with Qwen3 1.7B or SmolLM2 1.7B. PocketPal AI handles model storage most gracefully on constrained devices.',
@@ -306,21 +306,21 @@
           {
             type: 'table',
             h2: 'Chipset Comparison',
-            columns: ['Chipset', 'NPU for 3rd-party apps', 'Best Path', 'Phi-4 Mini Speed'],
+            columns: ['Chipset', 'NPU for 3rd-party apps', 'Best Path'],
             rows: [
-              ['Snapdragon 8 Elite', 'Not used by the six apps', 'GPU (MLC) / Vulkan (Maid, PocketPal)', '~22 tok/sec GPU / ~16–18 Vulkan'],
-              ['Google Tensor G4', 'No — reserved for Google apps', 'CPU only', '~10–18 tok/sec CPU'],
-              ['MediaTek Dim. 9400', 'Limited — NNAPI experimental', 'Vulkan GPU (best option)', '~14–18 tok/sec Vulkan'],
-              ['Snapdragon 8 Gen 3', 'Not used by the six apps', 'Vulkan GPU or CPU', '~12–15 tok/sec Vulkan']
+              ['Snapdragon 8 Elite', 'Not used by the six apps', 'GPU (MLC) / Vulkan (Maid, PocketPal)'],
+              ['Google Tensor G4', 'No — reserved for Google apps', 'CPU only'],
+              ['MediaTek Dim. 9400', 'Limited — NNAPI experimental', 'Vulkan GPU (best option)'],
+              ['Snapdragon 8 Gen 3', 'Not used by the six apps', 'Vulkan GPU or CPU']
             ]
           },
           {
             type: 'list',
             h2: 'MLC Chat & Maid',
             items: [
-              '<strong>MLC Chat — speed leader:</strong> Runs on the mobile GPU (MLC Android docs). Curated model library (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B). Custom models require compile toolchain — not casual import.',
-              '<strong>MLC Chat limitation:</strong> No Android share sheet. Compiled model format is not portable to other apps. Speed tool, not a flexibility tool.',
-              '<strong>Maid — open-source, F-Droid-first:</strong> Built with Flutter + llama.cpp. Supports any GGUF file imported via file manager. Vulkan GPU path on Snapdragon (~18 tok/sec on Phi-4 Mini).',
+              '<strong>MLC Chat — GPU execution:</strong> Runs on the mobile GPU (MLC Android docs). Curated model library (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B). Custom models require compile toolchain — not casual import.',
+              '<strong>MLC Chat limitation:</strong> No Android share sheet. Compiled model format is not portable to other apps. A focused tool, not a flexibility tool.',
+              '<strong>Maid — open-source, F-Droid-first:</strong> Built with Flutter + llama.cpp. Supports any GGUF file imported via file manager. Vulkan GPU path on Snapdragon.',
               '<strong>Maid advantage:</strong> Runs on GrapheneOS / CalyxOS. No Google Play Services dependency. Best choice for de-Googled builds.'
             ]
           },
@@ -328,20 +328,20 @@
             type: 'list',
             h2: 'Layla & Ollama via Termux',
             items: [
-              '<strong>Layla — beginner-friendly:</strong> Curated model downloads, no terminal required, polished chat UI, Android share sheet supported. CPU-only (~14 tok/sec Phi-4 Mini). Best for new users.',
+              '<strong>Layla — beginner-friendly:</strong> Curated model downloads, no terminal required, polished chat UI, Android share sheet supported. CPU-only. Best for new users.',
               '<strong>Layla\'s killer feature:</strong> Share sheet integration. Highlight text in any app → Share → Layla → ask a question. One of only two apps with this workflow.',
               '<strong>Ollama via Termux setup:</strong> Install Termux from F-Droid (not Play Store) → pkg install curl → curl install script → ollama pull phi4-mini → ollama serve.',
-              '<strong>Ollama via Termux advantage:</strong> Full OpenAI-compatible API at localhost:11434. Tool use, function calling, all Ollama models. Only Android app that provides this. CPU-only (~10 tok/sec) but unmatched for API workflows.'
+              '<strong>Ollama via Termux advantage:</strong> Full OpenAI-compatible API at localhost:11434. Tool use, function calling, all Ollama models. CPU-only, but well suited to API workflows.'
             ]
           },
           {
             type: 'list',
             h2: 'PocketPal AI & Private AI',
             items: [
-              '<strong>PocketPal AI — best all-around:</strong> Full GGUF ecosystem, in-app Hugging Face model browser, Vulkan GPU acceleration (~16 tok/sec), Android share sheet, best native mobile UI of the six apps.',
+              '<strong>PocketPal AI — best all-around:</strong> Full GGUF ecosystem, in-app Hugging Face model browser, Vulkan GPU acceleration, Android share sheet, best native mobile UI of the six apps.',
               '<strong>PocketPal AI advantage:</strong> In-app model benchmarking, system prompt editor, no background server process (avoids Android kill issues). Best choice for Pixel 9 Pro users.',
-              '<strong>Private AI — privacy-first:</strong> No network telemetry, auditable no-telemetry architecture, minimal permissions (storage + optional mic only). ~13 tok/sec CPU-only.',
-              '<strong>Private AI use case:</strong> Professional text with sensitive content — legal drafts, medical notes, confidential business materials. Trust model is stronger than any other app here.'
+              '<strong>Private AI — privacy-minded:</strong> On-device chat with a simple setup. No independent audit is cited here, so check the Google Play Data safety card and permission list.',
+              '<strong>Private AI use case:</strong> Professional text with sensitive content — read the Data safety card and follow your organisation\'s rules first.'
             ]
           },
           {
@@ -372,7 +372,7 @@
             items: [
               '<strong>Installing Termux from the Play Store.</strong> The Play Store Termux stopped updates in 2020. Use F-Droid — the only maintained build.',
               '<strong>Expecting NPU speed on a Pixel phone.</strong> Tensor G4 NPU is reserved for Google apps. All six apps run CPU-only on every Pixel model.',
-              '<strong>Skipping battery optimization whitelist on Samsung.</strong> Galaxy phones kill background processes after ~90 seconds of inference unless whitelisted.',
+              '<strong>Skipping battery optimization whitelist on Samsung.</strong> Galaxy phones kill background processes unless whitelisted.',
               '<strong>Downloading models too large for the device.</strong> 7B Q4_K_M (~4.7 GB) needs ~6 GB available RAM. On 8 GB phones, use Phi-4 Mini (~2.7 GB) or Qwen3 1.7B (~1.1 GB).',
               '<strong>Downloading GGUF to the Downloads folder.</strong> Most apps store models in private app storage — they cannot find files placed in Downloads. Use the app\'s built-in import.',
               '<strong>Running two inference apps simultaneously.</strong> Two 3B models on a 12 GB phone triggers OOM kills. Close one app before opening the other.'
@@ -388,7 +388,7 @@
               },
               {
                 q: 'Can a Pixel 9 Pro run a 7B model?',
-                a: 'Yes — Pixel 9 Pro has 16 GB RAM, enough for a 7B Q4_K_M model. Speed is ~8–10 tok/sec CPU-only. Use PocketPal AI or Maid with a GGUF file. For real-time conversation speed, stick to Phi-4 Mini (~14 tok/sec) on Pixel 9 Pro.'
+                a: 'Yes — Pixel 9 Pro has 16 GB RAM, enough for a 7B Q4_K_M model. It runs CPU-only. Use PocketPal AI or Maid with a GGUF file. For real-time conversation, stick to the smaller Phi-4 Mini on Pixel 9 Pro.'
               },
               {
                 q: 'Do I need to root my phone for local AI?',
@@ -415,17 +415,17 @@
           {
             type: 'title',
             h1: 'Beste lokale LLM-Apps für Android 2026',
-            subtitle: '6 Apps verglichen auf Galaxy S25 Ultra, Pixel 9 Pro und OnePlus 13 — MLC Chat, Maid, Layla, Ollama via Termux, Private AI und PocketPal AI.',
+            subtitle: '6 Apps im Vergleich — MLC Chat, Maid, Layla, Ollama via Termux, Private AI und PocketPal AI.',
             link: BASE_URL + '?lang=de'
           },
           {
             type: 'list',
             h2: 'Wichtigste Erkenntnisse',
             items: [
-              '<strong>MLC Chat ist der Geschwindigkeitsführer auf Snapdragon 8 Elite.</strong> Auf der GPU liefert die App ~40 Token/Sek. auf Qwen3 1,7B und ~22 Token/Sek. auf Phi-4 Mini — bei Phi-4 Mini etwa das 1,6- bis 2,2-Fache der reinen CPU-Apps.',
+              '<strong>MLC Chat ist die Wahl für GPU-Ausführung auf Snapdragon-Telefonen.</strong> Die App läuft laut MLC-Android-Dokumentation auf der mobilen GPU. Das Android-APK hat seit dem 26. September 2024 kein Update erhalten.',
               '<strong>PocketPal AI ist die beste Gesamtwahl für die meisten Nutzer.</strong> Vollständiges GGUF-Ökosystem, Hugging Face Integration, poliertes UI, Android Share Sheet und korrektes Speicher-Handling.',
               '<strong>Ollama via Termux ist der einzige Weg zu einem OpenAI-kompatiblen lokalen API auf Android.</strong> Unterstützt Tool Use, Function Calling und Verbindungen von Drittanbieter-Apps zum lokal laufenden Modell.',
-              '<strong>Tensor G4 (Pixel 9 Pro) macht die NPU nicht für Drittanbieter-Apps verfügbar.</strong> Alle sechs Apps laufen nur auf der CPU auf jedem Pixel-Gerät — 10–18 Token/Sek. auf Phi-4 Mini.'
+              '<strong>Tensor G4 (Pixel 9 Pro) macht die NPU nicht für Drittanbieter-Apps verfügbar.</strong> Alle sechs Apps laufen nur auf der CPU auf jedem Pixel-Gerät.'
             ]
           },
           {
@@ -440,23 +440,23 @@
           },
           {
             type: 'table',
-            h2: 'App-Vergleich (S25 Ultra, Phi-4 Mini)',
-            columns: ['App', 'Token/Sek.', 'NPU-Support', 'Am besten für'],
+            h2: 'App-Vergleich',
+            columns: ['App', 'NPU-Support', 'Am besten für'],
             rows: [
-              ['MLC Chat', '~22 (GPU)', 'Nein (GPU)', 'Geschwindigkeit auf Snapdragon'],
-              ['Maid', '~18 (Vulkan GPU)', 'Teilweise — Vulkan', 'F-Droid / Open-Source-Nutzer'],
-              ['PocketPal AI', '~16 (Vulkan)', 'Teilweise — Vulkan', 'Meiste Nutzer — bestes UI + GGUF'],
-              ['Layla', '~14 (CPU)', 'Nein', 'Anfänger, kuratierte Modelle'],
-              ['Private AI', '~13 (CPU)', 'Nein', 'Datenschutz, minimale Berechtigungen'],
-              ['Ollama Termux', '~10 (CPU)', 'Nein', 'Power-User, API + Tool Use']
+              ['MLC Chat', 'Nein (GPU)', 'GPU-Ausführung auf Snapdragon'],
+              ['Maid', 'Teilweise — Vulkan', 'F-Droid / Open-Source-Nutzer'],
+              ['PocketPal AI', 'Teilweise — Vulkan', 'Meiste Nutzer — bestes UI + GGUF'],
+              ['Layla', 'Nein', 'Anfänger, kuratierte Modelle'],
+              ['Private AI', 'Nein', 'Datenschutz, minimale Berechtigungen'],
+              ['Ollama Termux', 'Nein', 'Power-User, API + Tool Use']
             ]
           },
           {
             type: 'list',
             h2: 'Welche App sollten Sie wählen?',
             items: [
-              '<strong>Snapdragon 8 Elite (S25 Ultra, OnePlus 13):</strong> Mit MLC Chat beginnen. PocketPal AI als zweite App für Modelle, die nicht in MLCs Bibliothek sind.',
-              '<strong>Pixel 9 Pro (Tensor G4):</strong> Der Tempovorsprung von MLC Chat entfällt — PocketPal AI ist die Top-Wahl für UI-Qualität und Modellbreite.',
+              '<strong>Snapdragon 8 Elite (S25 Ultra, OnePlus 13):</strong> Für GPU-Ausführung MLC Chat ausprobieren (ohne Update seit September 2024). PocketPal AI als zweite App für Modelle, die nicht in MLCs Bibliothek sind.',
+              '<strong>Pixel 9 Pro (Tensor G4):</strong> PocketPal AI ist die Top-Wahl für UI-Qualität und Modellbreite. MLC Chat läuft hier nur auf der CPU.',
               '<strong>Anpassung zuerst (jedes Android):</strong> Ollama via Termux + Chat-Frontend. ~30 Minuten Terminal-Arbeit, aber vollständiger OpenAI-kompatibler API.',
               '<strong>De-Googled / Privacy-Telefon:</strong> Maid von F-Droid. Funktioniert auf GrapheneOS, CalyxOS. Keine Play Services-Abhängigkeit.',
               '<strong>8 GB RAM-Telefon:</strong> Jede der sechs Apps mit Qwen3 1,7B oder SmolLM2 1,7B. PocketPal AI verwaltet Modellspeicher am elegantesten.',
@@ -466,21 +466,21 @@
           {
             type: 'table',
             h2: 'Chipset-Vergleich',
-            columns: ['Chipset', 'NPU für Drittanbieter', 'Bester Pfad', 'Phi-4 Mini Geschwindigkeit'],
+            columns: ['Chipset', 'NPU für Drittanbieter', 'Bester Pfad'],
             rows: [
-              ['Snapdragon 8 Elite', 'Von den sechs Apps nicht genutzt', 'GPU (MLC) / Vulkan (Maid, PocketPal)', '~22 GPU / ~16–18 Vulkan'],
-              ['Google Tensor G4', 'Nein — für Google-Apps reserviert', 'Nur CPU', '~10–18 Token/Sek. CPU'],
-              ['MediaTek Dim. 9400', 'Begrenzt — NNAPI experimentell', 'Vulkan GPU (beste Option)', '~14–18 Vulkan'],
-              ['Snapdragon 8 Gen 3', 'Von den sechs Apps nicht genutzt', 'Vulkan GPU oder CPU', '~12–15 Vulkan']
+              ['Snapdragon 8 Elite', 'Von den sechs Apps nicht genutzt', 'GPU (MLC) / Vulkan (Maid, PocketPal)'],
+              ['Google Tensor G4', 'Nein — für Google-Apps reserviert', 'Nur CPU'],
+              ['MediaTek Dim. 9400', 'Begrenzt — NNAPI experimentell', 'Vulkan GPU (beste Option)'],
+              ['Snapdragon 8 Gen 3', 'Von den sechs Apps nicht genutzt', 'Vulkan GPU oder CPU']
             ]
           },
           {
             type: 'list',
             h2: 'MLC Chat & Maid',
             items: [
-              '<strong>MLC Chat — Geschwindigkeitsführer:</strong> Läuft auf der mobilen GPU (MLC-Android-Dokumentation). Kuratierte Modellbibliothek (Qwen3 1,7B, Phi-4 Mini, Gemma 3 1B). Benutzerdefinierte Modelle erfordern Compile-Toolchain.',
-              '<strong>MLC Chat Einschränkung:</strong> Kein Android Share Sheet. Kompiliertes Modellformat nicht portierbar zu anderen Apps. Geschwindigkeitswerkzeug, kein Flexibilitätswerkzeug.',
-              '<strong>Maid — Open-Source, F-Droid-First:</strong> Mit Flutter + llama.cpp gebaut. Unterstützt jede GGUF-Datei via Dateimanager-Import. Vulkan GPU auf Snapdragon (~18 Token/Sek. auf Phi-4 Mini).',
+              '<strong>MLC Chat — GPU-Ausführung:</strong> Läuft auf der mobilen GPU (MLC-Android-Dokumentation). Kuratierte Modellbibliothek (Qwen3 1,7B, Phi-4 Mini, Gemma 3 1B). Benutzerdefinierte Modelle erfordern Compile-Toolchain.',
+              '<strong>MLC Chat Einschränkung:</strong> Kein Android Share Sheet. Kompiliertes Modellformat nicht portierbar zu anderen Apps. Ein fokussiertes Werkzeug, kein Flexibilitätswerkzeug.',
+              '<strong>Maid — Open-Source, F-Droid-First:</strong> Mit Flutter + llama.cpp gebaut. Unterstützt jede GGUF-Datei via Dateimanager-Import. Vulkan GPU auf Snapdragon.',
               '<strong>Maid-Vorteil:</strong> Läuft auf GrapheneOS / CalyxOS. Keine Google Play Services-Abhängigkeit. Beste Wahl für De-Googled-Builds.'
             ]
           },
@@ -488,20 +488,20 @@
             type: 'list',
             h2: 'Layla & Ollama via Termux',
             items: [
-              '<strong>Layla — anfängerfreundlich:</strong> Kuratierte Modelldownloads, kein Terminal erforderlich, poliertes Chat-UI, Android Share Sheet unterstützt. Nur CPU (~14 Token/Sek. Phi-4 Mini). Bestes für neue Nutzer.',
+              '<strong>Layla — anfängerfreundlich:</strong> Kuratierte Modelldownloads, kein Terminal erforderlich, poliertes Chat-UI, Android Share Sheet unterstützt. Nur CPU. Bestes für neue Nutzer.',
               '<strong>Layas Killerfeature:</strong> Share Sheet Integration. Text in einer App markieren → Teilen → Layla → Frage stellen. Eine von nur zwei Apps mit diesem Workflow.',
               '<strong>Ollama via Termux Setup:</strong> Termux von F-Droid installieren (nicht Play Store) → pkg install curl → Ollama via curl → ollama pull phi4-mini → ollama serve.',
-              '<strong>Ollama via Termux Vorteil:</strong> Vollständiger OpenAI-kompatibler API auf localhost:11434. Tool Use, Function Calling, alle Ollama-Modelle. Die einzige Android-App, die dies bietet.'
+              '<strong>Ollama via Termux Vorteil:</strong> Vollständiger OpenAI-kompatibler API auf localhost:11434. Tool Use, Function Calling, alle Ollama-Modelle.'
             ]
           },
           {
             type: 'list',
             h2: 'PocketPal AI & Private AI',
             items: [
-              '<strong>PocketPal AI — bestes Gesamtpaket:</strong> Vollständiges GGUF-Ökosystem, In-App Hugging Face-Modell-Browser, Vulkan GPU (~16 Token/Sek.), Android Share Sheet, bestes natives mobiles UI.',
+              '<strong>PocketPal AI — bestes Gesamtpaket:</strong> Vollständiges GGUF-Ökosystem, In-App Hugging Face-Modell-Browser, Vulkan GPU, Android Share Sheet, bestes natives mobiles UI.',
               '<strong>PocketPal AI Vorteil:</strong> In-App Modell-Benchmarking, Systemprompt-Editor, kein Hintergrund-Server-Prozess (vermeidet Android-Kill-Probleme). Beste Wahl für Pixel 9 Pro-Nutzer.',
-              '<strong>Private AI — datenschutzorientiert:</strong> Keine Netzwerk-Telemetrie, auditierbare Architektur, minimale Berechtigungen (nur Speicher + optionales Mikrofon). ~13 Token/Sek. nur CPU.',
-              '<strong>Private AI Anwendungsfall:</strong> Professioneller Text mit sensiblen Inhalten — Rechtsentwürfe, medizinische Notizen, vertrauliche Geschäftsdaten.'
+              '<strong>Private AI — datenschutzorientiert:</strong> Chat auf dem Gerät mit einfacher Einrichtung. Hier wird kein unabhängiges Audit zitiert; prüfen Sie die Datensicherheits-Angaben und Berechtigungen bei Google Play.',
+              '<strong>Private AI Anwendungsfall:</strong> Professioneller Text mit sensiblen Inhalten — zuerst die Datensicherheits-Angaben lesen und die Regeln der eigenen Organisation beachten.'
             ]
           },
           {
@@ -531,7 +531,7 @@
             items: [
               '<strong>Termux aus dem Play Store installieren.</strong> Play Store Termux erhält seit 2020 keine Updates. F-Droid verwenden — die einzige gepflegte Version.',
               '<strong>NPU-Geschwindigkeit auf einem Pixel-Telefon erwarten.</strong> Tensor G4 NPU ist für Google-Apps reserviert. Alle sechs Apps laufen nur CPU auf jedem Pixel-Gerät.',
-              '<strong>Batterieoptimierungs-Whitelist auf Samsung überspringen.</strong> Galaxy-Telefone beenden Hintergrundprozesse nach ~90 Sekunden Inferenz ohne Whitelist.',
+              '<strong>Batterieoptimierungs-Whitelist auf Samsung überspringen.</strong> Galaxy-Telefone beenden Hintergrundprozesse ohne Whitelist.',
               '<strong>Zu große Modelle für das Gerät herunterladen.</strong> 7B Q4_K_M (~4,7 GB) benötigt ~6 GB verfügbaren RAM. Auf 8-GB-Geräten Phi-4 Mini (~2,7 GB) oder Qwen3 1,7B (~1,1 GB) verwenden.',
               '<strong>GGUF in den Downloads-Ordner herunterladen.</strong> Die meisten Apps können dort abgelegte Dateien nicht finden. Den integrierten Import der App verwenden.',
               '<strong>Zwei Inferenz-Apps gleichzeitig ausführen.</strong> Zwei 3B-Modelle auf einem 12-GB-Telefon lösen OOM-Kills aus. Eine App schließen, bevor die andere geöffnet wird.'
@@ -547,7 +547,7 @@
               },
               {
                 q: 'Kann ein Pixel 9 Pro ein 7B-Modell ausführen?',
-                a: 'Ja — Pixel 9 Pro hat 16 GB RAM, genug für ein 7B Q4_K_M-Modell. Geschwindigkeit ist ~8–10 Token/Sek. nur CPU. PocketPal AI oder Maid mit einer GGUF-Datei verwenden.'
+                a: 'Ja — Pixel 9 Pro hat 16 GB RAM, genug für ein 7B Q4_K_M-Modell. Es läuft nur auf der CPU. PocketPal AI oder Maid mit einer GGUF-Datei verwenden.'
               },
               {
                 q: 'Muss ich mein Telefon rooten für lokale KI?',
@@ -574,17 +574,17 @@
           {
             type: 'title',
             h1: 'Meilleures applications LLM locales pour Android en 2026',
-            subtitle: '6 applications comparées sur Galaxy S25 Ultra, Pixel 9 Pro et OnePlus 13 — MLC Chat, Maid, Layla, Ollama via Termux, Private AI et PocketPal AI.',
+            subtitle: '6 applications comparées — MLC Chat, Maid, Layla, Ollama via Termux, Private AI et PocketPal AI.',
             link: BASE_URL + '?lang=fr'
           },
           {
             type: 'list',
             h2: 'Points clés',
             items: [
-              '<strong>MLC Chat est le leader de vitesse sur Snapdragon 8 Elite.</strong> Sur le GPU, elle atteint ~40 tok/sec sur Qwen3 1,7B et ~22 tok/sec sur Phi-4 Mini — sur Phi-4 Mini environ 1,6 à 2,2 fois la vitesse des apps CPU-only.',
+              '<strong>MLC Chat est le choix pour l’exécution sur GPU sur les téléphones Snapdragon.</strong> Elle s’exécute sur le GPU mobile selon la documentation Android de MLC. Son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
               '<strong>PocketPal AI est le meilleur choix global pour la plupart des utilisateurs.</strong> Écosystème GGUF complet, intégration Hugging Face, interface soignée, share sheet Android et gestion correcte du stockage.',
               '<strong>Ollama via Termux est la seule voie vers une API locale OpenAI-compatible sur Android.</strong> Supporte tool use, function calling et les connexions d\'apps tierces au modèle local.',
-              '<strong>Le Tensor G4 (Pixel 9 Pro) n\'expose pas son NPU aux apps tierces.</strong> Les six apps tournent en CPU-only sur tout Pixel — 10–18 tok/sec sur Phi-4 Mini.'
+              '<strong>Le Tensor G4 (Pixel 9 Pro) n\'expose pas son NPU aux apps tierces.</strong> Les six apps tournent en CPU-only sur tout Pixel.'
             ]
           },
           {
@@ -599,23 +599,23 @@
           },
           {
             type: 'table',
-            h2: 'Comparaison des applications (S25 Ultra, Phi-4 Mini)',
-            columns: ['Application', 'Tok/sec', 'Support NPU', 'Meilleur pour'],
+            h2: 'Comparaison des applications',
+            columns: ['Application', 'Support NPU', 'Meilleur pour'],
             rows: [
-              ['MLC Chat', '~22 (GPU)', 'Non (GPU)', 'Vitesse sur Snapdragon'],
-              ['Maid', '~18 (Vulkan GPU)', 'Partiel — Vulkan', 'Utilisateurs F-Droid / open-source'],
-              ['PocketPal AI', '~16 (Vulkan)', 'Partiel — Vulkan', 'La plupart — meilleure UI + GGUF'],
-              ['Layla', '~14 (CPU)', 'Non', 'Débutants, modèles sélectionnés'],
-              ['Private AI', '~13 (CPU)', 'Non', 'Confidentialité, permissions minimales'],
-              ['Ollama Termux', '~10 (CPU)', 'Non', 'Utilisateurs avancés, API + tool use']
+              ['MLC Chat', 'Non (GPU)', 'Exécution GPU sur Snapdragon'],
+              ['Maid', 'Partiel — Vulkan', 'Utilisateurs F-Droid / open-source'],
+              ['PocketPal AI', 'Partiel — Vulkan', 'La plupart — meilleure UI + GGUF'],
+              ['Layla', 'Non', 'Débutants, modèles sélectionnés'],
+              ['Private AI', 'Non', 'Confidentialité, permissions minimales'],
+              ['Ollama Termux', 'Non', 'Utilisateurs avancés, API + tool use']
             ]
           },
           {
             type: 'list',
             h2: 'Quelle application choisir ?',
             items: [
-              '<strong>Snapdragon 8 Elite (S25 Ultra, OnePlus 13) :</strong> Commencer avec MLC Chat. Ajouter PocketPal AI pour les modèles non présents dans la bibliothèque MLC.',
-              '<strong>Pixel 9 Pro (Tensor G4) :</strong> L\'avance de vitesse de MLC Chat disparaît — PocketPal AI est le meilleur choix pour la qualité UI et la largeur de modèles.',
+              '<strong>Snapdragon 8 Elite (S25 Ultra, OnePlus 13) :</strong> Pour l’exécution sur GPU, essayer MLC Chat (sans mise à jour depuis septembre 2024). Ajouter PocketPal AI pour les modèles non présents dans la bibliothèque MLC.',
+              '<strong>Pixel 9 Pro (Tensor G4) :</strong> PocketPal AI est le meilleur choix pour la qualité UI et la largeur de modèles. MLC Chat y tourne en CPU seul.',
               '<strong>Personnalisation en priorité (tout Android) :</strong> Ollama via Termux + interface de chat. ~30 minutes de travail en terminal, mais API OpenAI-compatible complet.',
               '<strong>Téléphone de-Googled / confidentialité :</strong> Maid via F-Droid. Fonctionne sur GrapheneOS, CalyxOS. Aucune dépendance Play Services.',
               '<strong>Téléphone 8 Go de RAM :</strong> N\'importe laquelle des six apps avec Qwen3 1,7B ou SmolLM2 1,7B. PocketPal AI gère le stockage le plus gracieusement.',
@@ -625,21 +625,21 @@
           {
             type: 'table',
             h2: 'Comparaison des chipsets',
-            columns: ['Chipset', 'NPU pour tiers', 'Meilleure voie', 'Vitesse Phi-4 Mini'],
+            columns: ['Chipset', 'NPU pour tiers', 'Meilleure voie'],
             rows: [
-              ['Snapdragon 8 Elite', 'Non utilisé par les six apps', 'GPU (MLC) / Vulkan (Maid, PocketPal)', '~22 GPU / ~16–18 Vulkan'],
-              ['Google Tensor G4', 'Non — réservé aux apps Google', 'CPU uniquement', '~10–18 tok/sec CPU'],
-              ['MediaTek Dim. 9400', 'Limité — NNAPI expérimental', 'Vulkan GPU (meilleure option)', '~14–18 Vulkan'],
-              ['Snapdragon 8 Gen 3', 'Non utilisé par les six apps', 'Vulkan GPU ou CPU', '~12–15 Vulkan']
+              ['Snapdragon 8 Elite', 'Non utilisé par les six apps', 'GPU (MLC) / Vulkan (Maid, PocketPal)'],
+              ['Google Tensor G4', 'Non — réservé aux apps Google', 'CPU uniquement'],
+              ['MediaTek Dim. 9400', 'Limité — NNAPI expérimental', 'Vulkan GPU (meilleure option)'],
+              ['Snapdragon 8 Gen 3', 'Non utilisé par les six apps', 'Vulkan GPU ou CPU']
             ]
           },
           {
             type: 'list',
             h2: 'MLC Chat & Maid',
             items: [
-              '<strong>MLC Chat — leader de vitesse :</strong> S’exécute sur le GPU mobile (documentation Android de MLC). Bibliothèque de modèles sélectionnés (Qwen3 1,7B, Phi-4 Mini, Gemma 3 1B). Modèles personnalisés nécessitent une chaîne de compilation.',
-              '<strong>Limitation de MLC Chat :</strong> Pas de share sheet Android. Format de modèle compilé non portable vers d\'autres apps. Outil de vitesse, pas de flexibilité.',
-              '<strong>Maid — open-source, F-Droid-first :</strong> Construit avec Flutter + llama.cpp. Supporte tout fichier GGUF importé via le gestionnaire de fichiers. Voie Vulkan GPU sur Snapdragon (~18 tok/sec sur Phi-4 Mini).',
+              '<strong>MLC Chat — exécution sur GPU :</strong> S’exécute sur le GPU mobile (documentation Android de MLC). Bibliothèque de modèles sélectionnés (Qwen3 1,7B, Phi-4 Mini, Gemma 3 1B). Modèles personnalisés nécessitent une chaîne de compilation.',
+              '<strong>Limitation de MLC Chat :</strong> Pas de share sheet Android. Format de modèle compilé non portable vers d\'autres apps. Un outil ciblé, pas un outil de flexibilité.',
+              '<strong>Maid — open-source, F-Droid-first :</strong> Construit avec Flutter + llama.cpp. Supporte tout fichier GGUF importé via le gestionnaire de fichiers. Voie Vulkan GPU sur Snapdragon.',
               '<strong>Avantage de Maid :</strong> Tourne sur GrapheneOS / CalyxOS. Aucune dépendance Google Play Services. Meilleur choix pour les builds de-Googled.'
             ]
           },
@@ -647,20 +647,20 @@
             type: 'list',
             h2: 'Layla & Ollama via Termux',
             items: [
-              '<strong>Layla — conviviale pour les débutants :</strong> Téléchargements de modèles sélectionnés, aucun terminal requis, interface de chat soignée, share sheet Android supporté. CPU-only (~14 tok/sec Phi-4 Mini).',
+              '<strong>Layla — conviviale pour les débutants :</strong> Téléchargements de modèles sélectionnés, aucun terminal requis, interface de chat soignée, share sheet Android supporté. CPU-only.',
               '<strong>Fonctionnalité phare de Layla :</strong> Intégration share sheet. Surligner du texte dans n\'importe quelle app → Partager → Layla → poser une question. L\'une des deux seules apps avec ce workflow.',
               '<strong>Configuration Ollama via Termux :</strong> Installer Termux depuis F-Droid (pas Play Store) → pkg install curl → Ollama via curl → ollama pull phi4-mini → ollama serve.',
-              '<strong>Avantage Ollama via Termux :</strong> API OpenAI-compatible complet sur localhost:11434. Tool use, function calling, tous les modèles Ollama. La seule app Android qui offre cela.'
+              '<strong>Avantage Ollama via Termux :</strong> API OpenAI-compatible complet sur localhost:11434. Tool use, function calling, tous les modèles Ollama.'
             ]
           },
           {
             type: 'list',
             h2: 'PocketPal AI & Private AI',
             items: [
-              '<strong>PocketPal AI — meilleur équilibre global :</strong> Écosystème GGUF complet, navigateur de modèles Hugging Face intégré, Vulkan GPU (~16 tok/sec), share sheet Android, meilleure UI mobile native des six apps.',
+              '<strong>PocketPal AI — meilleur équilibre global :</strong> Écosystème GGUF complet, navigateur de modèles Hugging Face intégré, Vulkan GPU, share sheet Android, meilleure UI mobile native des six apps.',
               '<strong>Avantage PocketPal AI :</strong> Benchmarking de modèles intégré, éditeur de prompt système, pas de processus serveur en arrière-plan. Meilleur choix pour les utilisateurs Pixel 9 Pro.',
-              '<strong>Private AI — axé sur la confidentialité :</strong> Aucune télémétrie réseau, architecture auditée, permissions minimales (stockage + micro optionnel). ~13 tok/sec CPU-only.',
-              '<strong>Cas d\'usage Private AI :</strong> Texte professionnel sensible — brouillons juridiques, notes médicales, données commerciales confidentielles.'
+              '<strong>Private AI — axé sur la confidentialité :</strong> Chat sur l’appareil avec une configuration simple. Aucun audit indépendant n’est cité ici : vérifiez la fiche « Sécurité des données » et les autorisations sur Google Play.',
+              '<strong>Cas d’usage Private AI :</strong> Texte professionnel sensible — lisez d’abord la fiche « Sécurité des données » et respectez les règles de votre organisation.'
             ]
           },
           {
@@ -690,7 +690,7 @@
             items: [
               '<strong>Installer Termux depuis le Play Store.</strong> Le Termux du Play Store n\'est plus mis à jour depuis 2020. Utiliser F-Droid — la seule version maintenue.',
               '<strong>Attendre la vitesse NPU sur un Pixel.</strong> Le NPU Tensor G4 est réservé aux apps Google. Les six apps tournent en CPU-only sur tout Pixel.',
-              '<strong>Sauter la liste blanche d\'optimisation batterie sur Samsung.</strong> Les Galaxy tuent les processus d\'arrière-plan après ~90 secondes d\'inférence sans liste blanche.',
+              '<strong>Sauter la liste blanche d\'optimisation batterie sur Samsung.</strong> Les Galaxy tuent les processus d\'arrière-plan sans liste blanche.',
               '<strong>Télécharger des modèles trop grands pour l\'appareil.</strong> 7B Q4_K_M (~4,7 Go) nécessite ~6 Go de RAM disponible. Sur 8 Go, utiliser Phi-4 Mini (~2,7 Go) ou Qwen3 1,7B (~1,1 Go).',
               '<strong>Télécharger des GGUF dans le dossier Téléchargements.</strong> La plupart des apps ne peuvent pas trouver les fichiers placés là. Utiliser l\'import intégré de l\'app.',
               '<strong>Faire tourner deux apps d\'inférence simultanément.</strong> Deux modèles 3B sur un téléphone 12 Go déclenchent des OOM kills. Fermer une app avant d\'ouvrir l\'autre.'
@@ -706,7 +706,7 @@
               },
               {
                 q: 'Un Pixel 9 Pro peut-il faire tourner un modèle 7B ?',
-                a: 'Oui — le Pixel 9 Pro a 16 Go de RAM, suffisant pour un modèle 7B Q4_K_M. Vitesse ~8–10 tok/sec CPU-only. Utiliser PocketPal AI ou Maid avec un fichier GGUF.'
+                a: 'Oui — le Pixel 9 Pro a 16 Go de RAM, suffisant pour un modèle 7B Q4_K_M. Il tourne en CPU seul. Utiliser PocketPal AI ou Maid avec un fichier GGUF.'
               },
               {
                 q: 'Faut-il rooter son téléphone pour l\'IA locale ?',
@@ -733,17 +733,17 @@
           {
             type: 'title',
             h1: '2026年 Android用ローカルLLMアプリ最良',
-            subtitle: 'Galaxy S25 Ultra、Pixel 9 Pro、OnePlus 13で6アプリを比較 — MLC Chat、Maid、Layla、Ollama via Termux、Private AI、PocketPal AI。',
+            subtitle: '6アプリを比較 — MLC Chat、Maid、Layla、Ollama via Termux、Private AI、PocketPal AI。',
             link: BASE_URL + '?lang=ja'
           },
           {
             type: 'list',
             h2: '主要なポイント',
             items: [
-              '<strong>MLC ChatはSnapdragon 8 Eliteで速度トップ。</strong>GPU実行によりQwen3 1.7Bで~40 tok/sec、Phi-4 Miniで~22 tok/secを達成 — Phi-4 MiniではCPUのみアプリの約1.6～2.2倍。',
+              '<strong>SnapdragonスマホでGPU実行するならMLC Chat。</strong>MLCのAndroidドキュメントによるとモバイルGPUで実行します。Android用APKは2024年9月26日以降更新されていません。',
               '<strong>PocketPal AIはほとんどのユーザーにとって最良の総合的な選択。</strong>完全なGGUFエコシステム、Hugging Face統合、洗練されたUI、Android共有シート、正確なストレージ管理。',
               '<strong>Ollama via TermuxはAndroidで完全なOpenAI互換ローカルAPIへの唯一の経路。</strong>ツール使用、関数呼び出し、ローカルモデルへのサードパーティアプリ接続をサポート。',
-              '<strong>Tensor G4（Pixel 9 Pro）はサードパーティアプリにNPUを公開しない。</strong>6アプリ全てがすべてのPixelデバイスでCPUのみで動作 — Phi-4 Miniで10～18 tok/sec。'
+              '<strong>Tensor G4（Pixel 9 Pro）はサードパーティアプリにNPUを公開しない。</strong>6アプリ全てがすべてのPixelデバイスでCPUのみで動作。'
             ]
           },
           {
@@ -758,23 +758,23 @@
           },
           {
             type: 'table',
-            h2: 'アプリ比較（S25 Ultra、Phi-4 Mini）',
-            columns: ['アプリ', 'Tok/sec', 'NPUサポート', '最適な用途'],
+            h2: 'アプリ比較',
+            columns: ['アプリ', 'NPUサポート', '最適な用途'],
             rows: [
-              ['MLC Chat', '~22（GPU）', 'なし（GPU）', 'Snapdragonの速度重視'],
-              ['Maid', '~18（Vulkan GPU）', '一部 — Vulkan', 'F-Droid / オープンソースユーザー'],
-              ['PocketPal AI', '~16（Vulkan）', '一部 — Vulkan', 'ほとんどのユーザー — 最良UI + GGUF'],
-              ['Layla', '~14（CPU）', 'なし', '初心者、厳選モデル'],
-              ['Private AI', '~13（CPU）', 'なし', 'プライバシー重視、最小限の権限'],
-              ['Ollama Termux', '~10（CPU）', 'なし', 'パワーユーザー、API + ツール使用']
+              ['MLC Chat', 'なし（GPU）', 'SnapdragonでGPU実行'],
+              ['Maid', '一部 — Vulkan', 'F-Droid / オープンソースユーザー'],
+              ['PocketPal AI', '一部 — Vulkan', 'ほとんどのユーザー — 最良UI + GGUF'],
+              ['Layla', 'なし', '初心者、厳選モデル'],
+              ['Private AI', 'なし', 'プライバシー重視、最小限の権限'],
+              ['Ollama Termux', 'なし', 'パワーユーザー、API + ツール使用']
             ]
           },
           {
             type: 'list',
             h2: 'どのアプリを選ぶべきか？',
             items: [
-              '<strong>Snapdragon 8 Elite（S25 Ultra、OnePlus 13）：</strong>MLC Chatから開始。MLCのライブラリにないモデルにはPocketPal AIを追加。',
-              '<strong>Pixel 9 Pro（Tensor G4）：</strong>MLC Chatの速度の優位性が消える — PocketPal AIがUI品質とモデル幅でトップの選択。',
+              '<strong>Snapdragon 8 Elite（S25 Ultra、OnePlus 13）：</strong>GPU実行ならMLC Chat（2024年9月以降更新なし）。MLCのライブラリにないモデルにはPocketPal AIを追加。',
+              '<strong>Pixel 9 Pro（Tensor G4）：</strong>UI品質とモデル幅でPocketPal AIがトップの選択。MLC ChatはここではCPUのみで動作。',
               '<strong>カスタマイズ最優先（どのAndroidでも）：</strong>Ollama via Termux + チャットフロントエンド。~30分のターミナル作業が必要だが、完全なOpenAI互換APIが得られる。',
               '<strong>de-Googled / プライバシー重視：</strong>F-DroidのMaid。GrapheneOS、CalyxOSで動作。Play Services依存なし。',
               '<strong>8 GB RAMスマートフォン：</strong>Qwen3 1.7BまたはSmolLM2 1.7Bで6アプリのどれでも。PocketPal AIが制限されたデバイスでストレージを最も適切に処理。',
@@ -784,21 +784,21 @@
           {
             type: 'table',
             h2: 'チップセット比較',
-            columns: ['チップセット', 'サードパーティNPU', '最良パス', 'Phi-4 Mini速度'],
+            columns: ['チップセット', 'サードパーティNPU', '最良パス'],
             rows: [
-              ['Snapdragon 8 Elite', '6アプリでは未使用', 'GPU（MLC）/ Vulkan（Maid、PocketPal）', '~22 GPU / ~16–18 Vulkan'],
-              ['Google Tensor G4', 'なし — Googleアプリ用に予約済み', 'CPUのみ', '~10–18 tok/sec CPU'],
-              ['MediaTek Dim. 9400', '限定 — NNAPI実験的', 'Vulkan GPU（最良オプション）', '~14–18 Vulkan'],
-              ['Snapdragon 8 Gen 3', '6アプリでは未使用', 'Vulkan GPUまたはCPU', '~12–15 Vulkan']
+              ['Snapdragon 8 Elite', '6アプリでは未使用', 'GPU（MLC）/ Vulkan（Maid、PocketPal）'],
+              ['Google Tensor G4', 'なし — Googleアプリ用に予約済み', 'CPUのみ'],
+              ['MediaTek Dim. 9400', '限定 — NNAPI実験的', 'Vulkan GPU（最良オプション）'],
+              ['Snapdragon 8 Gen 3', '6アプリでは未使用', 'Vulkan GPUまたはCPU']
             ]
           },
           {
             type: 'list',
             h2: 'MLC Chat & Maid',
             items: [
-              '<strong>MLC Chat — 速度リーダー：</strong>モバイルGPUで実行（MLCのAndroidドキュメントによる）。厳選モデルライブラリ（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B）。カスタムモデルにはコンパイルツールチェーンが必要。',
-              '<strong>MLC Chatの制限：</strong>Android共有シートなし。コンパイルされたモデル形式は他のアプリに移植不可。速度ツールであり、柔軟性ツールではない。',
-              '<strong>Maid — オープンソース、F-Droidファースト：</strong>Flutter + llama.cppで構築。ファイルマネージャー経由でGGUFファイルをインポート可能。Snapdragonで~18 tok/sec（Vulkan GPU）。',
+              '<strong>MLC Chat — GPU実行：</strong>モバイルGPUで実行（MLCのAndroidドキュメントによる）。厳選モデルライブラリ（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B）。カスタムモデルにはコンパイルツールチェーンが必要。',
+              '<strong>MLC Chatの制限：</strong>Android共有シートなし。コンパイルされたモデル形式は他のアプリに移植不可。用途を絞ったツールであり、柔軟性ツールではない。',
+              '<strong>Maid — オープンソース、F-Droidファースト：</strong>Flutter + llama.cppで構築。ファイルマネージャー経由でGGUFファイルをインポート可能。SnapdragonではVulkan GPUを使用。',
               '<strong>Maidの利点：</strong>GrapheneOS / CalyxOSで動作。Google Play Services依存なし。de-Googledビルドに最適。'
             ]
           },
@@ -806,20 +806,20 @@
             type: 'list',
             h2: 'Layla & Ollama via Termux',
             items: [
-              '<strong>Layla — 初心者フレンドリー：</strong>厳選モデルダウンロード、ターミナル不要、洗練されたチャットUI、Android共有シートサポート。CPUのみ（~14 tok/sec Phi-4 Mini）。',
+              '<strong>Layla — 初心者フレンドリー：</strong>厳選モデルダウンロード、ターミナル不要、洗練されたチャットUI、Android共有シートサポート。CPUのみ。',
               '<strong>Laylaのキラー機能：</strong>共有シート統合。任意のアプリでテキストを選択 → 共有 → Layla → 質問。このワークフローを持つわずか2つのアプリのうちの1つ。',
               '<strong>Ollama via Termuxセットアップ：</strong>F-DroidからTermuxをインストール（Play Storeではない）→ pkg install curl → Ollama curl経由 → ollama pull phi4-mini → ollama serve。',
-              '<strong>Ollama via Termuxの利点：</strong>localhost:11434で完全なOpenAI互換API。ツール使用、関数呼び出し、全Ollamaモデル。これを提供する唯一のAndroidアプリ。'
+              '<strong>Ollama via Termuxの利点：</strong>localhost:11434で完全なOpenAI互換API。ツール使用、関数呼び出し、全Ollamaモデル。'
             ]
           },
           {
             type: 'list',
             h2: 'PocketPal AI & Private AI',
             items: [
-              '<strong>PocketPal AI — 最良のバランス：</strong>完全なGGUFエコシステム、アプリ内Hugging Faceモデルブラウザ、Vulkan GPU（~16 tok/sec）、Android共有シート、6アプリ中最良のネイティブモバイルUI。',
+              '<strong>PocketPal AI — 最良のバランス：</strong>完全なGGUFエコシステム、アプリ内Hugging Faceモデルブラウザ、Vulkan GPU、Android共有シート、6アプリ中最良のネイティブモバイルUI。',
               '<strong>PocketPal AIの利点：</strong>アプリ内モデルベンチマーク、システムプロンプトエディタ、バックグラウンドサーバープロセスなし。Pixel 9 Proユーザーに最適。',
-              '<strong>Private AI — プライバシー重視：</strong>ネットワークテレメトリなし、監査可能なアーキテクチャ、最小限の権限（ストレージ + オプションのマイクのみ）。~13 tok/sec CPUのみ。',
-              '<strong>Private AIのユースケース：</strong>機密性の高いプロフェッショナルテキスト — 法的ドラフト、医療メモ、機密ビジネスデータ。'
+              '<strong>Private AI — プライバシー重視：</strong>端末内チャットと簡単なセットアップ。ここでは独立した監査を引用していないため、Google Playのデータセーフティと権限を確認してください。',
+              '<strong>Private AIのユースケース：</strong>機密性の高い業務テキスト — まずデータセーフティ欄を読み、所属組織の規則に従ってください。'
             ]
           },
           {
@@ -849,7 +849,7 @@
             items: [
               '<strong>Play StoreからTermuxをインストールする。</strong>Play Store版Termuxは2020年から更新停止。F-Droidを使用 — 唯一メンテナンスされているビルド。',
               '<strong>PixelスマートフォンでNPU速度を期待する。</strong>Tensor G4 NPUはGoogleアプリ用に予約済み。6アプリ全てがすべてのPixelデバイスでCPUのみで動作。',
-              '<strong>Samsung上でバッテリー最適化ホワイトリストをスキップする。</strong>GalaxyスマートフォンはホワイトリストなしでTrimux推論の~90秒後にバックグラウンドプロセスを終了。',
+              '<strong>Samsung上でバッテリー最適化ホワイトリストをスキップする。</strong>Galaxyスマートフォンはホワイトリストがないとバックグラウンドプロセスを終了します。',
               '<strong>デバイスには大きすぎるモデルをダウンロードする。</strong>7B Q4_K_M（~4.7 GB）には~6 GBの利用可能RAMが必要。8 GBデバイスではPhi-4 Mini（~2.7 GB）かQwen3 1.7B（~1.1 GB）を使用。',
               '<strong>GGUFをダウンロードフォルダにダウンロードする。</strong>ほとんどのアプリはそこに置かれたファイルを見つけられない。アプリの組み込みインポートを使用。',
               '<strong>2つの推論アプリを同時に実行する。</strong>12 GBスマートフォンに2つの3BモデルでOOMキルが発生。もう一方を開く前に一方を閉じる。'
@@ -865,7 +865,7 @@
               },
               {
                 q: 'Pixel 9 Proは7Bモデルを実行できますか？',
-                a: 'はい — Pixel 9 Proには16 GBのRAMがあり、7B Q4_K_Mモデルに十分です。速度はCPUのみで~8～10 tok/sec。GGUFファイルでPocketPal AIまたはMaidを使用してください。'
+                a: 'はい — Pixel 9 Proには16 GBのRAMがあり、7B Q4_K_Mモデルに十分です。CPUのみで動作します。GGUFファイルでPocketPal AIまたはMaidを使用してください。'
               },
               {
                 q: 'ローカルAIのためにスマートフォンをrootする必要がありますか？',
@@ -892,17 +892,17 @@
           {
             type: 'title',
             h1: '2026年安卓本地LLM最佳应用',
-            subtitle: '在Galaxy S25 Ultra、Pixel 9 Pro和OnePlus 13上对比6款应用 — MLC Chat、Maid、Layla、Ollama via Termux、Private AI和PocketPal AI。',
+            subtitle: '对比6款应用 — MLC Chat、Maid、Layla、Ollama via Termux、Private AI和PocketPal AI。',
             link: BASE_URL + '?lang=zh'
           },
           {
             type: 'list',
             h2: '核心要点',
             items: [
-              '<strong>MLC Chat是Snapdragon 8 Elite上的速度领导者。</strong>GPU运行时在Qwen3 1.7B上达到约40 token/秒，在Phi-4 Mini上约22 token/秒 — 在Phi-4 Mini上约为仅CPU应用的1.6–2.2倍。',
+              '<strong>想在Snapdragon手机上用GPU运行，选MLC Chat。</strong>据MLC安卓文档，它在移动GPU上运行。其安卓APK自2024年9月26日起未更新。',
               '<strong>PocketPal AI是大多数用户的最佳全能之选。</strong>完整GGUF生态、Hugging Face集成、精美UI、Android分享表支持和正确的存储管理。',
               '<strong>Ollama via Termux是安卓上访问完整OpenAI兼容本地API的唯一路径。</strong>支持Tool Use、函数调用以及第三方应用与本地运行模型的连接。',
-              '<strong>Tensor G4（Pixel 9 Pro）不向第三方应用暴露其NPU。</strong>6款应用全部在所有Pixel设备上仅CPU运行 — Phi-4 Mini上10-18 token/秒。'
+              '<strong>Tensor G4（Pixel 9 Pro）不向第三方应用暴露其NPU。</strong>6款应用全部在所有Pixel设备上仅CPU运行。'
             ]
           },
           {
@@ -917,23 +917,23 @@
           },
           {
             type: 'table',
-            h2: '应用对比（S25 Ultra、Phi-4 Mini）',
-            columns: ['应用', 'Token/秒', 'NPU支持', '最适用于'],
+            h2: '应用对比',
+            columns: ['应用', 'NPU支持', '最适用于'],
             rows: [
-              ['MLC Chat', '约22（GPU）', '否（GPU）', 'Snapdragon手机速度优先'],
-              ['Maid', '约18（Vulkan GPU）', '部分 — Vulkan', 'F-Droid / 开源用户'],
-              ['PocketPal AI', '约16（Vulkan）', '部分 — Vulkan', '大多数用户 — 最佳UI + GGUF'],
-              ['Layla', '约14（CPU）', '否', '初学者，精选模型'],
-              ['Private AI', '约13（CPU）', '否', '隐私优先，最少权限'],
-              ['Ollama Termux', '约10（CPU）', '否', '高级用户，API + Tool Use']
+              ['MLC Chat', '否（GPU）', 'Snapdragon手机GPU运行'],
+              ['Maid', '部分 — Vulkan', 'F-Droid / 开源用户'],
+              ['PocketPal AI', '部分 — Vulkan', '大多数用户 — 最佳UI + GGUF'],
+              ['Layla', '否', '初学者，精选模型'],
+              ['Private AI', '否', '隐私优先，最少权限'],
+              ['Ollama Termux', '否', '高级用户，API + Tool Use']
             ]
           },
           {
             type: 'list',
             h2: '应选择哪款应用？',
             items: [
-              '<strong>Snapdragon 8 Elite（S25 Ultra、OnePlus 13）：</strong>从MLC Chat开始。MLC Chat库中没有的模型则添加PocketPal AI。',
-              '<strong>Pixel 9 Pro（Tensor G4）：</strong>MLC Chat的速度优势消失 — PocketPal AI是UI质量和模型广度的最佳选择。',
+              '<strong>Snapdragon 8 Elite（S25 Ultra、OnePlus 13）：</strong>需要GPU运行可试MLC Chat（自2024年9月起未更新）。MLC Chat库中没有的模型则添加PocketPal AI。',
+              '<strong>Pixel 9 Pro（Tensor G4）：</strong>PocketPal AI是UI质量和模型广度的最佳选择。MLC Chat在此只用CPU运行。',
               '<strong>自定义优先（任何安卓）：</strong>Ollama via Termux + 聊天前端。约30分钟终端工作，但提供完整的OpenAI兼容API。',
               '<strong>de-Googled / 隐私手机：</strong>F-Droid的Maid。在GrapheneOS、CalyxOS上运行。无Play Services依赖。',
               '<strong>8 GB RAM手机：</strong>任何6款应用搭配Qwen3 1.7B或SmolLM2 1.7B。PocketPal AI在受限设备上最优雅地处理模型存储。',
@@ -943,21 +943,21 @@
           {
             type: 'table',
             h2: '芯片组对比',
-            columns: ['芯片组', '第三方NPU', '最佳路径', 'Phi-4 Mini速度'],
+            columns: ['芯片组', '第三方NPU', '最佳路径'],
             rows: [
-              ['Snapdragon 8 Elite', '6款应用均未使用', 'GPU（MLC）/ Vulkan（Maid、PocketPal）', '约22 GPU / 约16-18 Vulkan'],
-              ['Google Tensor G4', '否 — 为Google应用保留', '仅CPU', '约10-18 token/秒 CPU'],
-              ['MediaTek Dim. 9400', '有限 — NNAPI实验性', 'Vulkan GPU（最佳选项）', '约14-18 Vulkan'],
-              ['Snapdragon 8 Gen 3', '6款应用均未使用', 'Vulkan GPU或CPU', '约12-15 Vulkan']
+              ['Snapdragon 8 Elite', '6款应用均未使用', 'GPU（MLC）/ Vulkan（Maid、PocketPal）'],
+              ['Google Tensor G4', '否 — 为Google应用保留', '仅CPU'],
+              ['MediaTek Dim. 9400', '有限 — NNAPI实验性', 'Vulkan GPU（最佳选项）'],
+              ['Snapdragon 8 Gen 3', '6款应用均未使用', 'Vulkan GPU或CPU']
             ]
           },
           {
             type: 'list',
             h2: 'MLC Chat & Maid',
             items: [
-              '<strong>MLC Chat — 速度领导者：</strong>在移动GPU上运行（依据MLC安卓文档）。精选模型库（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B）。自定义模型需要编译工具链。',
-              '<strong>MLC Chat限制：</strong>无Android分享表。编译后的模型格式无法移植到其他应用。速度工具，不是灵活性工具。',
-              '<strong>Maid — 开源，F-Droid优先：</strong>用Flutter + llama.cpp构建。支持通过文件管理器导入任何GGUF文件。Snapdragon上Vulkan GPU路径（Phi-4 Mini约18 token/秒）。',
+              '<strong>MLC Chat — GPU运行：</strong>在移动GPU上运行（依据MLC安卓文档）。精选模型库（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B）。自定义模型需要编译工具链。',
+              '<strong>MLC Chat限制：</strong>无Android分享表。编译后的模型格式无法移植到其他应用。用途专一的工具，不是灵活性工具。',
+              '<strong>Maid — 开源，F-Droid优先：</strong>用Flutter + llama.cpp构建。支持通过文件管理器导入任何GGUF文件。Snapdragon上Vulkan GPU路径。',
               '<strong>Maid优势：</strong>在GrapheneOS / CalyxOS上运行。无Google Play Services依赖。de-Googled构建的最佳选择。'
             ]
           },
@@ -965,20 +965,20 @@
             type: 'list',
             h2: 'Layla & Ollama via Termux',
             items: [
-              '<strong>Layla — 初学者友好：</strong>精选模型下载、无需终端、精美聊天UI、Android分享表支持。仅CPU（Phi-4 Mini约14 token/秒）。适合新用户。',
+              '<strong>Layla — 初学者友好：</strong>精选模型下载、无需终端、精美聊天UI、Android分享表支持。仅CPU。适合新用户。',
               '<strong>Layla的杀手级功能：</strong>分享表集成。在任何应用中选择文本 → 分享 → Layla → 提问。仅有此工作流程的两个应用之一。',
               '<strong>Ollama via Termux设置：</strong>从F-Droid安装Termux（非Play Store）→ pkg install curl → curl安装Ollama → ollama pull phi4-mini → ollama serve。',
-              '<strong>Ollama via Termux优势：</strong>localhost:11434完整OpenAI兼容API。Tool Use、函数调用、所有Ollama模型。提供此功能的唯一Android应用。'
+              '<strong>Ollama via Termux优势：</strong>localhost:11434完整OpenAI兼容API。Tool Use、函数调用、所有Ollama模型。'
             ]
           },
           {
             type: 'list',
             h2: 'PocketPal AI & Private AI',
             items: [
-              '<strong>PocketPal AI — 最佳平衡：</strong>完整GGUF生态、应用内Hugging Face模型浏览器、Vulkan GPU（约16 token/秒）、Android分享表、6款应用中最佳原生移动UI。',
+              '<strong>PocketPal AI — 最佳平衡：</strong>完整GGUF生态、应用内Hugging Face模型浏览器、Vulkan GPU、Android分享表、6款应用中最佳原生移动UI。',
               '<strong>PocketPal AI优势：</strong>应用内模型基准测试、系统提示编辑器、无后台服务进程（避免Android杀死问题）。Pixel 9 Pro用户的最佳选择。',
-              '<strong>Private AI — 隐私优先：</strong>无网络遥测、可审计架构、最少权限（仅存储 + 可选麦克风）。仅CPU约13 token/秒。',
-              '<strong>Private AI使用场景：</strong>敏感专业文本 — 法律草稿、医疗记录、机密商业数据。'
+              '<strong>Private AI — 面向重视隐私者：</strong>设备端聊天，配置简单。本文未引用独立审计，请查看Google Play的数据安全说明和权限列表。',
+              '<strong>Private AI使用场景：</strong>敏感专业文本 — 请先阅读数据安全说明并遵守所在机构的规定。'
             ]
           },
           {
@@ -1008,7 +1008,7 @@
             items: [
               '<strong>从Play Store安装Termux。</strong>Play Store版Termux自2020年停止更新。使用F-Droid — 唯一维护中的构建版本。',
               '<strong>在Pixel手机上期望NPU速度。</strong>Tensor G4 NPU为Google应用保留。6款应用全部在所有Pixel设备上仅CPU运行。',
-              '<strong>在Samsung上跳过电池优化白名单。</strong>Galaxy手机在没有白名单的情况下约90秒推理后终止后台进程。',
+              '<strong>在Samsung上跳过电池优化白名单。</strong>Galaxy手机在没有白名单的情况下会终止后台进程。',
               '<strong>下载对设备来说太大的模型。</strong>7B Q4_K_M（约4.7 GB）需要约6 GB可用RAM。在8 GB手机上使用Phi-4 Mini（约2.7 GB）或Qwen3 1.7B（约1.1 GB）。',
               '<strong>将GGUF下载到下载文件夹。</strong>大多数应用无法找到放置在那里的文件。使用应用的内置导入功能。',
               '<strong>同时运行两个推理应用。</strong>12 GB手机上的两个3B模型触发OOM杀死。打开另一个前先关闭一个。'
@@ -1024,7 +1024,7 @@
               },
               {
                 q: 'Pixel 9 Pro能运行7B模型吗？',
-                a: '能 — Pixel 9 Pro有16 GB RAM，足够运行7B Q4_K_M模型。速度约8-10 token/秒仅CPU。使用PocketPal AI或Maid加载GGUF文件。'
+                a: '能 — Pixel 9 Pro有16 GB RAM，足够运行7B Q4_K_M模型。仅用CPU运行。使用PocketPal AI或Maid加载GGUF文件。'
               },
               {
                 q: '本地AI需要Root手机吗？',
