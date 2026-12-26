@@ -90,11 +90,6 @@
       "observed"
     ],
     [
-      "Por qué se probó",
-      "Draw Things ocupó el puesto n.º 4 en clics en los últimos 28 días en los datos de Google Search Console del evaluador (alcance del ranking no registrado). Los clics en japonés superaron a los de inglés; el coreano quedó tercero y el chino cuarto.",
-      "tester-estimate"
-    ],
-    [
       "Objetivo",
       "No se indica en las notas. Deducido de ellas: instalar Draw Things en un Mac de 24 GB, poner en marcha un modelo, generar imágenes y probar una tarea real (una imagen de cabecera para PromptQuorum).",
       "assumption"
@@ -152,7 +147,7 @@
       "No probado."
     ]
   ],
-  "scores_note": "Las puntuaciones son propuestas derivadas de la evidencia que se presenta más abajo (1 = deficiente, 5 = muy bueno). Corresponde al evaluador confirmarlas.",
+  "scores_note": "Las puntuaciones son provisionales y derivan de la evidencia que se presenta más abajo (1 = deficiente, 5 = muy bueno).",
   "tldr": [
     [
       "tester-estimate",
@@ -877,7 +872,7 @@
     ]
   ],
   "sources": [
-    "Notas prácticas del evaluador, iniciadas el 6 de octubre de 2026 (documento original; se añadirá el PDF de las notas originales).",
+    "Notas prácticas del evaluador, iniciadas el 6 de octubre de 2026 (documento original).",
     "Ficha de la Mac App Store y drawthings.ai/pricing, tal como los vio y pegó el evaluador.",
     "Investigación de ChatGPT sobre la empresa, tal como la pegó el evaluador. Fuentes citadas en ella: Ars Technica, ToolJunction, Product Hunt, Swift Package Index, Medium.",
     "Respuesta de Perplexity sobre modelos para un Mac de 24 GB, tal como la pegó el evaluador."
@@ -1323,8 +1318,8 @@
     "label_intro": "Cada afirmación lleva una etiqueta:",
     "legend_link": "Qué significan las etiquetas",
     "disclosure_label": "Transparencia.",
-    "raw_notes": "PDF de las notas originales:",
-    "to_be_added": "pendiente de añadir",
+    "raw_notes": "",
+    "to_be_added": "",
     "moments_h": "Seis momentos que marcaron esta prueba",
     "see_context": "Verlo en contexto",
     "story_h": "Cómo fue la prueba",
@@ -1384,7 +1379,7 @@
     "gallery_h": "Más de la prueba",
     "legend_h": "Cómo leer las etiquetas",
     "sources_h": "Fuentes",
-    "footer_line": "ID de la prueba {id} · Estándar de pruebas v{version} · PDF de las notas originales: pendiente de añadir",
+    "footer_line": "ID de la prueba {id} · Estándar de pruebas v{version}",
     "crumb_home": "Inicio",
     "crumb_directory": "Directorio",
     "crumb_test": "Prueba práctica de {app}",

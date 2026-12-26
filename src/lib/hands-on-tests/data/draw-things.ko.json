@@ -90,11 +90,6 @@
       "observed"
     ],
     [
-      "테스트 이유",
-      "테스터의 Google Search Console 데이터에서 Draw Things가 최근 28일 클릭 수 4위였습니다(순위의 범위는 기록되지 않음). 일본어 클릭이 영어보다 많았고, 한국어가 3위, 중국어가 4위였습니다.",
-      "tester-estimate"
-    ],
-    [
       "목표",
       "노트에는 명시되어 있지 않습니다. 노트에서 유추한 내용: 24 GB Mac에 Draw Things를 설치하고, 모델을 실행하고, 이미지를 생성한 뒤, 실제 작업 하나(PromptQuorum용 히어로 이미지)를 시도하는 것입니다.",
       "assumption"
@@ -152,7 +147,7 @@
       "테스트하지 않았습니다."
     ]
   ],
-  "scores_note": "점수는 아래 증거에서 도출한 제안값입니다(1 = 나쁨, 5 = 매우 좋음). 확정은 테스터의 몫입니다.",
+  "scores_note": "점수는 아래 증거에서 도출한 잠정값입니다(1 = 나쁨, 5 = 매우 좋음).",
   "tldr": [
     [
       "tester-estimate",
@@ -877,7 +872,7 @@
     ]
   ],
   "sources": [
-    "테스터의 직접 사용 노트, 2026년 10월 6일 시작(원본 문서, 원본 노트 PDF는 추가 예정).",
+    "테스터의 직접 사용 노트, 2026년 10월 6일 시작(원본 문서).",
     "Mac App Store 소개 페이지와 drawthings.ai/pricing, 테스터가 보고 붙여 넣은 내용 기준.",
     "ChatGPT 회사 조사, 테스터가 붙여 넣은 내용 기준. 그 안에서 인용된 출처: Ars Technica, ToolJunction, Product Hunt, Swift Package Index, Medium.",
     "24 GB Mac용 모델에 대한 Perplexity 답변, 테스터가 붙여 넣은 내용 기준."
@@ -1323,8 +1318,8 @@
     "label_intro": "모든 진술에는 라벨이 붙습니다:",
     "legend_link": "라벨의 의미",
     "disclosure_label": "공개 사항.",
-    "raw_notes": "원본 노트 PDF:",
-    "to_be_added": "추가 예정",
+    "raw_notes": "",
+    "to_be_added": "",
     "moments_h": "이 테스트를 좌우한 여섯 장면",
     "see_context": "맥락 보기",
     "story_h": "테스트는 이렇게 진행되었습니다",
@@ -1384,7 +1379,7 @@
     "gallery_h": "테스트에서 나온 이미지 더 보기",
     "legend_h": "라벨 읽는 법",
     "sources_h": "출처",
-    "footer_line": "테스트 ID {id} · 테스트 표준 v{version} · 원본 노트 PDF: 추가 예정",
+    "footer_line": "테스트 ID {id} · 테스트 표준 v{version}",
     "crumb_home": "홈",
     "crumb_directory": "디렉터리",
     "crumb_test": "{app} 직접 사용 테스트",
