@@ -1,10 +1,12 @@
 # Packet 2 check (F0058-F0171), diff bfcc3c839..HEAD -- src public
 
-**Result: FAIL.** 114 findings: 100 FIXED, 12 PARTLY, 2 SKIPPED WITH GOOD REASON (F0105 owner decision; F0108 no dated source).
+**Result: FAIL.** 114 findings: 99 FIXED, 12 PARTLY, 1 NOT FIXED (F0107), 2 SKIPPED WITH GOOD REASON (F0105 owner decision; F0108 no dated source).
 PARTLY: F0059 F0070 F0075 F0086 F0099 F0115 F0121 F0123 F0126 F0141 F0150 F0152. All other numbers in the range: FIXED.
 FIXED verdicts rest on the changed passages (all EN, DE mostly; other locales sampled) plus targeted 9-locale greps.
 
 ## Open items (one fix round)
+
+0. BUILD BROKEN (F0107): best-amd-gpus-local-llm.ts:262 (en) unescaped apostrophe "Ollama's" in a single-quoted string; the file does not parse (888 tsc errors). Change to "Ollama\'s", then re-run tsc and check the other 8 locale lines of this sentence.
 
 Paths: src/lib/local-llms/articles/ and src/lib/power-local-llm/articles/.
 
@@ -28,7 +30,7 @@ Paths: src/lib/local-llms/articles/ and src/lib/power-local-llm/articles/.
 - Titles: tablet (item 7), hardware (item 8), strata and AMD meta consistent in 9 locales.
 - Heroes viewed: EN for all 10 pages; de/es/fr/pt/ja/zh/ko/ar for hardware, what-are, low-end PC, tablet. Coding, strata, hardware, creative, apple EN show no conflict found.
 - Strata speed reports, RAM sizes, open-issue count 1,766: confirmed via GitHub API/repo docs 2026-12-26. Twinny: repo active (v4.0.20).
-- test:article-skin OK; validate-translations OK; validate-month-drift OK; tsc: no error in the 10 files.
+- test:article-skin OK; validate-translations OK; validate-month-drift OK; tsc: FAILS on best-amd-gpus-local-llm.ts (item 0; other 9 files parse; 2 errors in scripts/test-mcp-spec.ts are outside this diff).
 - check:refresh-integrity: "removed or replaced text" FAIL on all 10 (audit corrections); copy overlap not checked.
 - dateModified not moved on any of the 10; check:claims not run.
 
