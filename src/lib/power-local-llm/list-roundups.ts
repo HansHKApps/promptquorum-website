@@ -127,4 +127,6 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'local-ai-agent-memory-compared': { cats: ['agent-memory'], columns: ['interfaces'] },
   'local-ai-photo-libraries-compared': { cats: ['photo-libraries'], columns: ['interfaces'] },
   'local-ai-multi-agent-orchestration-compared': { cats: ['multi-agent-orchestration'], columns: ['interfaces'], include: ['langgraph', 'microsoft-agent-framework', 'semantic-kernel', 'rapr-ai'], exclude: ['holaos'] },
+  'best-local-ai-writing-apps-for-mac': { cats: ['writing-email'], plat: 'mac', exclude: ['dossier', 'open-science-desktop', 'loyal-ai'] },
+  'best-local-ai-writing-apps-for-windows': { cats: ['writing-email'], plat: 'win', exclude: ['loyal-ai', 'open-science-desktop', 'onlyoffice-docs'] },
 }

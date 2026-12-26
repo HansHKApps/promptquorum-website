@@ -2281,6 +2281,8 @@ const HUB_THEMES: Array<{
       'local-ai-browser-sidebars-compared',
       'local-ai-chat-with-data-compared',
       'local-ai-writing-document-apps-compared',
+      'best-local-ai-writing-apps-for-windows',
+      'best-local-ai-writing-apps-for-mac',
       'best-local-ai-writing-apps',
       'local-ai-camera-smart-home-compared',
       'best-local-ai-security-camera-apps',
