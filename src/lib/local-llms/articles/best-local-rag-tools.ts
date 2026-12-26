@@ -15,9 +15,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases',
     heroImage: '/images/best-local-rag-tools-overview-hero-en.webp',
     dateModified: '2026-12-11',
-    seoTitle: 'Best Local RAG Tools 2026: 10 Open-Source Options',
-    intro: 'RAG (Retrieval-Augmented Generation) lets a local LLM answer questions about your own documents. This guide compares 10 open-source tools with their licences, current versions and last-update dates: chat apps with built-in RAG (Open WebUI, AnythingLLM, RAGFlow), frameworks (LlamaIndex, LangChain, Haystack) and vector databases (Chroma, Qdrant, Weaviate, Milvus). It also gives local-model setup code that follows the current package layout and flags the ports and settings that expose a self-hosted RAG stack to your network.',
-    metaDescription: 'Compare 10 open-source local RAG tools: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain and vector databases, with licences and setup code.',
+    seoTitle: 'Best Local RAG Tools 2026: 10 Options Compared',
+    intro: 'RAG (Retrieval-Augmented Generation) lets a local LLM answer questions about your own documents. This guide compares 10 open-source and source-available tools with their licences, current versions and last-update dates: chat apps with built-in RAG (Open WebUI, AnythingLLM, RAGFlow), frameworks (LlamaIndex, LangChain, Haystack) and vector databases (Chroma, Qdrant, Weaviate, Milvus). It also gives local-model setup code that follows the current package layout and flags the ports and settings that expose a self-hosted RAG stack to your network.',
+    metaDescription: '10 local RAG tools, open-source and source-available: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, vector DBs, licences and code.',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**For a local RAG setup with the least work, start with a chat app that has built-in document retrieval (Open WebUI or AnythingLLM); use LlamaIndex, LangChain or Haystack when you need custom retrieval logic, and pair them with a vector database such as Chroma or Qdrant. Check each licence before commercial use: Open WebUI\'s licence adds a branding condition for deployments above 50 users.**',
     audience: 'Beginners running their first local LLM on consumer hardware',
@@ -116,7 +116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'top-rag-tools',
         title: 'Top 10 Local RAG Tools Compared',
         content: [
-          '**These ten open-source projects cover the three layers of a local RAG stack.** Versions and last-update dates are the newer of the latest GitHub release and the last push, read from the GitHub API on 2026-12-11; all ten were updated within the last 3 months, so no staleness warning applies.',
+          '**These ten open-source and source-available projects cover the three layers of a local RAG stack.** Versions and last-update dates are the newer of the latest GitHub release and the last push, read from the GitHub API on 2026-12-11; all ten were updated within the last 3 months, so no staleness warning applies.',
         ],
         columns: [
           'Tool',
@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LlamaIndex handles document loading, chunking, embedding and retrieval in Python.** LlamaIndex defaults to OpenAI models, so set the LLM and embedding model to local Ollama models as shown. The imports below resolve with the current packages; we have not benchmarked the answers.',
         ],
-        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="llama3.1", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
+        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="qwen3.5:9b", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
         codeLanguage: 'python',
       },
       langchain: {
@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LangChain provides splitters, embedding and chat-model integrations and vector-store connectors.** The classic RetrievalQA chain and the old `langchain.vectorstores` imports are not used here; this example uses the standalone integration packages. The imports resolve with the current packages; we have not benchmarked the answers.',
         ],
-        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="llama3.1")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
+        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="qwen3.5:9b")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
         codeLanguage: 'python',
       },
       vectors: {
@@ -342,8 +342,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/best-local-rag-tools-overview-hero-es.webp',
     dateModified: '2026-12-11',
     seoTitle: 'Mejores herramientas RAG locales 2026: 10 opciones',
-    intro: 'RAG (Retrieval-Augmented Generation) permite que un LLM local responda preguntas sobre tus propios documentos. Esta guía compara 10 herramientas de código abierto con sus licencias, versiones actuales y fechas de última actualización: aplicaciones de chat con RAG integrado (Open WebUI, AnythingLLM, RAGFlow), frameworks (LlamaIndex, LangChain, Haystack) y bases de datos vectoriales (Chroma, Qdrant, Weaviate, Milvus). Incluye código para modelos locales con la estructura de paquetes actual y señala los puertos y ajustes que exponen una pila RAG autoalojada a tu red.',
-    metaDescription: 'Compara 10 herramientas RAG locales de código abierto: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain y bases vectoriales, con licencias y código.',
+    intro: 'RAG (Retrieval-Augmented Generation) permite que un LLM local responda preguntas sobre tus propios documentos. Esta guía compara 10 herramientas de código abierto y de código disponible con sus licencias, versiones actuales y fechas de última actualización: aplicaciones de chat con RAG integrado (Open WebUI, AnythingLLM, RAGFlow), frameworks (LlamaIndex, LangChain, Haystack) y bases de datos vectoriales (Chroma, Qdrant, Weaviate, Milvus). Incluye código para modelos locales con la estructura de paquetes actual y señala los puertos y ajustes que exponen una pila RAG autoalojada a tu red.',
+    metaDescription: '10 herramientas RAG locales, abiertas o de código disponible: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain y bases vectoriales.',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**Para un RAG local con el menor esfuerzo, empieza con una aplicación de chat con recuperación de documentos integrada (Open WebUI o AnythingLLM); usa LlamaIndex, LangChain o Haystack cuando necesites lógica de recuperación propia, junto con una base vectorial como Chroma o Qdrant. Revisa cada licencia antes de un uso comercial: la licencia de Open WebUI añade una condición de marca para despliegues de más de 50 usuarios.**',
     audience: 'Beginners running their first local LLM on consumer hardware',
@@ -442,7 +442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'top-rag-tools',
         title: 'Las 10 herramientas RAG locales comparadas',
         content: [
-          '**Estos diez proyectos de código abierto cubren las tres capas de una pila RAG local.** Las versiones y fechas son la más reciente entre la última release de GitHub y el último push, leídas de la API de GitHub el 2026-12-11; los diez se actualizaron en los últimos 3 meses, por lo que no se aplica ninguna advertencia de abandono.',
+          '**Estos diez proyectos, de código abierto o disponible, cubren las tres capas de una pila RAG local.** Las versiones y fechas son la más reciente entre la última release de GitHub y el último push, leídas de la API de GitHub el 2026-12-11; los diez se actualizaron en los últimos 3 meses, por lo que no se aplica ninguna advertencia de abandono.',
         ],
         columns: [
           'Herramienta',
@@ -556,7 +556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LlamaIndex se encarga en Python de cargar, dividir, vectorizar y recuperar documentos.** LlamaIndex usa por defecto modelos de OpenAI, así que configura el LLM y el modelo de embeddings con modelos locales de Ollama como se muestra. Las importaciones siguientes funcionan con los paquetes actuales; no hemos medido la calidad de las respuestas.',
         ],
-        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="llama3.1", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
+        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="qwen3.5:9b", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
         codeLanguage: 'python',
       },
       langchain: {
@@ -565,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LangChain ofrece divisores de texto, integraciones de modelos de embeddings y de chat, y conectores de almacenes vectoriales.** Aquí no se usan la cadena clásica RetrievalQA ni las antiguas importaciones `langchain.vectorstores`; el ejemplo usa los paquetes de integración independientes. Las importaciones funcionan con los paquetes actuales; no hemos medido la calidad de las respuestas.',
         ],
-        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="llama3.1")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
+        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="qwen3.5:9b")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
         codeLanguage: 'python',
       },
       vectors: {
@@ -667,9 +667,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أفضل أدوات RAG المحلية في 2026: Open WebUI وAnythingLLM وLlamaIndex وLangChain وقواعد البيانات المتجهية',
     heroImage: '/images/best-local-rag-tools-overview-hero-ar.webp',
     dateModified: '2026-12-11',
-    seoTitle: 'أدوات RAG المحلية 2026: 10 خيارات مفتوحة المصدر',
-    intro: 'تتيح تقنية RAG (التوليد المعزَّز بالاسترجاع) لنموذج لغوي محلي أن يجيب عن أسئلة حول مستنداتك الخاصة. يقارن هذا الدليل 10 أدوات مفتوحة المصدر مع تراخيصها وإصداراتها الحالية وتواريخ آخر تحديث: تطبيقات دردشة بها RAG مدمج (Open WebUI وAnythingLLM وRAGFlow)، وأطر عمل (LlamaIndex وLangChain وHaystack)، وقواعد بيانات متجهية (Chroma وQdrant وWeaviate وMilvus). ويتضمن شيفرة لإعداد النماذج المحلية وفق بنية الحزم الحالية، ويشير إلى المنافذ والإعدادات التي تكشف بيئة RAG المستضافة ذاتيًا لشبكتك.',
-    metaDescription: 'قارن 10 أدوات RAG محلية مفتوحة المصدر: Open WebUI وAnythingLLM وRAGFlow وLlamaIndex وLangChain وقواعد البيانات المتجهية مع التراخيص وشيفرة الإعداد.',
+    seoTitle: 'أدوات RAG المحلية 2026: مقارنة 10 خيارات',
+    intro: 'تتيح تقنية RAG (التوليد المعزَّز بالاسترجاع) لنموذج لغوي محلي أن يجيب عن أسئلة حول مستنداتك الخاصة. يقارن هذا الدليل 10 أدوات مفتوحة المصدر أو متاحة المصدر مع تراخيصها وإصداراتها الحالية وتواريخ آخر تحديث: تطبيقات دردشة بها RAG مدمج (Open WebUI وAnythingLLM وRAGFlow)، وأطر عمل (LlamaIndex وLangChain وHaystack)، وقواعد بيانات متجهية (Chroma وQdrant وWeaviate وMilvus). ويتضمن شيفرة لإعداد النماذج المحلية وفق بنية الحزم الحالية، ويشير إلى المنافذ والإعدادات التي تكشف بيئة RAG المستضافة ذاتيًا لشبكتك.',
+    metaDescription: '10 أدوات RAG محلية مفتوحة أو متاحة المصدر: Open WebUI وAnythingLLM وRAGFlow وLlamaIndex وLangChain وقواعد البيانات المتجهية مع التراخيص.',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**للبدء بـ RAG محلي بأقل جهد، ابدأ بتطبيق دردشة يتضمن استرجاع المستندات (Open WebUI أو AnythingLLM)؛ واستخدم LlamaIndex أو LangChain أو Haystack عندما تحتاج منطق استرجاع مخصصًا، مع قاعدة بيانات متجهية مثل Chroma أو Qdrant. راجع كل ترخيص قبل الاستخدام التجاري: يضيف ترخيص Open WebUI شرط الإبقاء على العلامة التجارية في عمليات النشر التي تتجاوز 50 مستخدمًا.**',
     audience: 'Beginners running their first local LLM on consumer hardware',
@@ -768,7 +768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'top-rag-tools',
         title: 'مقارنة أفضل 10 أدوات RAG محلية',
         content: [
-          '**تغطي هذه المشاريع العشرة مفتوحة المصدر الطبقات الثلاث لحزمة RAG المحلية.** الإصدارات والتواريخ هي الأحدث بين آخر إصدار على GitHub وآخر دفع، وقد قُرئت من واجهة GitHub البرمجية في 2026-12-11؛ وقد حُدّثت جميعها خلال آخر 3 أشهر، فلا ينطبق تحذير التوقف عن الصيانة.',
+          '**تغطي هذه المشاريع العشرة، مفتوحة أو متاحة المصدر، الطبقات الثلاث لحزمة RAG المحلية.** الإصدارات والتواريخ هي الأحدث بين آخر إصدار على GitHub وآخر دفع، وقد قُرئت من واجهة GitHub البرمجية في 2026-12-11؛ وقد حُدّثت جميعها خلال آخر 3 أشهر، فلا ينطبق تحذير التوقف عن الصيانة.',
         ],
         columns: [
           'الأداة',
@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يتولى LlamaIndex في Python تحميل المستندات وتقسيمها وتضمينها واسترجاعها.** يستخدم LlamaIndex نماذج OpenAI افتراضيًا، لذا اضبط النموذج اللغوي ونموذج التضمين على نماذج Ollama المحلية كما هو موضح. تعمل عمليات الاستيراد أدناه مع الحزم الحالية؛ ولم نقِس جودة الإجابات.',
         ],
-        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="llama3.1", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
+        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="qwen3.5:9b", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
         codeLanguage: 'python',
       },
       langchain: {
@@ -891,7 +891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يوفر LangChain مقسّمات النصوص وتكاملات نماذج التضمين والدردشة وموصلات مخازن المتجهات.** لا تُستخدم هنا سلسلة RetrievalQA الكلاسيكية ولا عمليات الاستيراد القديمة `langchain.vectorstores`؛ بل يستخدم المثال حزم التكامل المستقلة. تعمل عمليات الاستيراد مع الحزم الحالية؛ ولم نقِس جودة الإجابات.',
         ],
-        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="llama3.1")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
+        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="qwen3.5:9b")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
         codeLanguage: 'python',
       },
       vectors: {
@@ -994,8 +994,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/best-local-rag-tools-overview-hero-pt.webp',
     dateModified: '2026-12-11',
     seoTitle: 'Melhores ferramentas de RAG local 2026: 10 opções',
-    intro: 'RAG (Retrieval-Augmented Generation) permite que um LLM local responda perguntas sobre os seus próprios documentos. Este guia compara 10 ferramentas de código aberto com licenças, versões atuais e datas da última atualização: apps de chat com RAG integrado (Open WebUI, AnythingLLM, RAGFlow), frameworks (LlamaIndex, LangChain, Haystack) e bancos de dados vetoriais (Chroma, Qdrant, Weaviate, Milvus). Traz também código para modelos locais conforme a estrutura atual dos pacotes e aponta as portas e configurações que expõem uma pilha RAG hospedada por você à sua rede.',
-    metaDescription: 'Compare 10 ferramentas de RAG local de código aberto: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain e bancos vetoriais, com licenças e código.',
+    intro: 'RAG (Retrieval-Augmented Generation) permite que um LLM local responda perguntas sobre os seus próprios documentos. Este guia compara 10 ferramentas de código aberto e de código disponível com licenças, versões atuais e datas da última atualização: apps de chat com RAG integrado (Open WebUI, AnythingLLM, RAGFlow), frameworks (LlamaIndex, LangChain, Haystack) e bancos de dados vetoriais (Chroma, Qdrant, Weaviate, Milvus). Traz também código para modelos locais conforme a estrutura atual dos pacotes e aponta as portas e configurações que expõem uma pilha RAG hospedada por você à sua rede.',
+    metaDescription: '10 ferramentas de RAG local, abertas ou de código disponível: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain e bancos vetoriais.',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**Para um RAG local com o menor esforço, comece com um app de chat com recuperação de documentos integrada (Open WebUI ou AnythingLLM); use LlamaIndex, LangChain ou Haystack quando precisar de lógica de recuperação própria, junto com um banco vetorial como Chroma ou Qdrant. Confira cada licença antes do uso comercial: a licença do Open WebUI acrescenta uma condição de marca para implantações acima de 50 usuários.**',
     audience: 'Beginners running their first local LLM on consumer hardware',
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'top-rag-tools',
         title: 'As 10 ferramentas de RAG local comparadas',
         content: [
-          '**Estes dez projetos de código aberto cobrem as três camadas de uma pilha de RAG local.** Versões e datas são a mais recente entre a última release do GitHub e o último push, lidas na API do GitHub em 2026-12-11; os dez foram atualizados nos últimos 3 meses, então nenhum aviso de abandono se aplica.',
+          '**Estes dez projetos, de código aberto ou disponível, cobrem as três camadas de uma pilha de RAG local.** Versões e datas são a mais recente entre a última release do GitHub e o último push, lidas na API do GitHub em 2026-12-11; os dez foram atualizados nos últimos 3 meses, então nenhum aviso de abandono se aplica.',
         ],
         columns: [
           'Ferramenta',
@@ -1208,7 +1208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O LlamaIndex cuida, em Python, do carregamento, da divisão, dos embeddings e da recuperação de documentos.** O LlamaIndex usa modelos da OpenAI por padrão; configure o LLM e o modelo de embeddings com modelos locais do Ollama, como mostrado. As importações abaixo funcionam com os pacotes atuais; não medimos a qualidade das respostas.',
         ],
-        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="llama3.1", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
+        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="qwen3.5:9b", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
         codeLanguage: 'python',
       },
       langchain: {
@@ -1217,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O LangChain oferece divisores de texto, integrações de modelos de embeddings e de chat e conectores de armazenamento vetorial.** A cadeia clássica RetrievalQA e as antigas importações `langchain.vectorstores` não são usadas aqui; o exemplo usa os pacotes de integração independentes. As importações funcionam com os pacotes atuais; não medimos a qualidade das respostas.',
         ],
-        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="llama3.1")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
+        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="qwen3.5:9b")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
         codeLanguage: 'python',
       },
       vectors: {
@@ -1319,9 +1319,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Die besten lokalen RAG-Tools 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain und Vektordatenbanken',
     heroImage: '/images/best-local-rag-tools-overview-hero-de.webp',
     dateModified: '2026-12-11',
-    seoTitle: 'Beste lokale RAG-Tools 2026: 10 Open-Source-Optionen',
-    intro: 'RAG (Retrieval-Augmented Generation) lässt ein lokales LLM Fragen zu Ihren eigenen Dokumenten beantworten. Dieser Leitfaden vergleicht 10 Open-Source-Tools mit Lizenzen, aktuellen Versionen und Datum des letzten Updates: Chat-Apps mit eingebautem RAG (Open WebUI, AnythingLLM, RAGFlow), Frameworks (LlamaIndex, LangChain, Haystack) und Vektordatenbanken (Chroma, Qdrant, Weaviate, Milvus). Dazu gibt es Setup-Code für lokale Modelle nach aktuellem Paketlayout und Hinweise auf Ports und Einstellungen, die einen selbst gehosteten RAG-Stack im Netzwerk erreichbar machen.',
-    metaDescription: 'Zehn Open-Source-Tools für lokales RAG im Vergleich: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain und Vektordatenbanken mit Lizenzen und Code.',
+    seoTitle: 'Beste lokale RAG-Tools 2026: 10 Optionen im Vergleich',
+    intro: 'RAG (Retrieval-Augmented Generation) lässt ein lokales LLM Fragen zu Ihren eigenen Dokumenten beantworten. Dieser Leitfaden vergleicht 10 Open-Source- und Source-Available-Tools mit Lizenzen, aktuellen Versionen und Datum des letzten Updates: Chat-Apps mit eingebautem RAG (Open WebUI, AnythingLLM, RAGFlow), Frameworks (LlamaIndex, LangChain, Haystack) und Vektordatenbanken (Chroma, Qdrant, Weaviate, Milvus). Dazu gibt es Setup-Code für lokale Modelle nach aktuellem Paketlayout und Hinweise auf Ports und Einstellungen, die einen selbst gehosteten RAG-Stack im Netzwerk erreichbar machen.',
+    metaDescription: '10 lokale RAG-Tools (Open Source und Source-Available): Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, Vektordatenbanken, Lizenzen.',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**Für ein lokales RAG mit dem geringsten Aufwand beginnen Sie mit einer Chat-App mit eingebauter Dokumentensuche (Open WebUI oder AnythingLLM); LlamaIndex, LangChain oder Haystack nutzen Sie bei individueller Retrieval-Logik, kombiniert mit einer Vektordatenbank wie Chroma oder Qdrant. Prüfen Sie vor kommerzieller Nutzung jede Lizenz: Die Lizenz von Open WebUI enthält ab 50 Nutzern eine Bedingung zum Erhalt des Brandings.**',
     audience: 'Beginners running their first local LLM on consumer hardware',
@@ -1420,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'top-rag-tools',
         title: 'Die 10 lokalen RAG-Tools im Vergleich',
         content: [
-          '**Diese zehn Open-Source-Projekte decken die drei Schichten eines lokalen RAG-Stacks ab.** Versionen und Update-Daten entsprechen dem jeweils neueren Wert aus letztem GitHub-Release und letztem Push, abgerufen über die GitHub-API am 2026-12-11; alle zehn wurden in den letzten 3 Monaten aktualisiert, daher gilt keine Veraltet-Warnung.',
+          '**Diese zehn Open-Source- und Source-Available-Projekte decken die drei Schichten eines lokalen RAG-Stacks ab.** Versionen und Update-Daten entsprechen dem jeweils neueren Wert aus letztem GitHub-Release und letztem Push, abgerufen über die GitHub-API am 2026-12-11; alle zehn wurden in den letzten 3 Monaten aktualisiert, daher gilt keine Veraltet-Warnung.',
         ],
         columns: [
           'Tool',
@@ -1534,7 +1534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LlamaIndex übernimmt in Python das Laden, Zerteilen, Einbetten und Abrufen von Dokumenten.** LlamaIndex nutzt standardmäßig OpenAI-Modelle; setzen Sie LLM und Embedding-Modell wie gezeigt auf lokale Ollama-Modelle. Die Imports unten funktionieren mit den aktuellen Paketen; die Antwortqualität haben wir nicht gemessen.',
         ],
-        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="llama3.1", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
+        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="qwen3.5:9b", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
         codeLanguage: 'python',
       },
       langchain: {
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LangChain bietet Splitter, Integrationen für Embedding- und Chat-Modelle sowie Vektorspeicher-Anbindungen.** Die klassische RetrievalQA-Kette und die alten `langchain.vectorstores`-Imports werden hier nicht verwendet; das Beispiel nutzt die eigenständigen Integrationspakete. Die Imports funktionieren mit den aktuellen Paketen; die Antwortqualität haben wir nicht gemessen.',
         ],
-        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="llama3.1")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
+        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="qwen3.5:9b")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
         codeLanguage: 'python',
       },
       vectors: {
@@ -1645,9 +1645,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Meilleurs outils RAG locaux en 2026 : Open WebUI, AnythingLLM, LlamaIndex, LangChain et bases vectorielles',
     heroImage: '/images/best-local-rag-tools-overview-hero-fr.webp',
     dateModified: '2026-12-11',
-    seoTitle: 'Meilleurs outils RAG locaux 2026 : 10 options open source',
-    intro: 'Le RAG (Retrieval-Augmented Generation) permet à un LLM local de répondre à des questions sur vos propres documents. Ce guide compare 10 outils open source avec leurs licences, versions actuelles et dates de dernière mise à jour : applications de chat avec RAG intégré (Open WebUI, AnythingLLM, RAGFlow), frameworks (LlamaIndex, LangChain, Haystack) et bases de données vectorielles (Chroma, Qdrant, Weaviate, Milvus). Il fournit du code pour modèles locaux selon la structure de paquets actuelle et signale les ports et réglages qui exposent une pile RAG auto-hébergée à votre réseau.',
-    metaDescription: 'Comparez 10 outils RAG locaux open source : Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain et bases vectorielles, avec licences et code.',
+    seoTitle: 'Meilleurs outils RAG locaux 2026 : 10 options comparées',
+    intro: 'Le RAG (Retrieval-Augmented Generation) permet à un LLM local de répondre à des questions sur vos propres documents. Ce guide compare 10 outils open source et source-available avec leurs licences, versions actuelles et dates de dernière mise à jour : applications de chat avec RAG intégré (Open WebUI, AnythingLLM, RAGFlow), frameworks (LlamaIndex, LangChain, Haystack) et bases de données vectorielles (Chroma, Qdrant, Weaviate, Milvus). Il fournit du code pour modèles locaux selon la structure de paquets actuelle et signale les ports et réglages qui exposent une pile RAG auto-hébergée à votre réseau.',
+    metaDescription: '10 outils RAG locaux, open source ou source-available : Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain et bases vectorielles.',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**Pour un RAG local avec le moins d\'effort, commencez par une application de chat dotée d\'une recherche documentaire intégrée (Open WebUI ou AnythingLLM) ; utilisez LlamaIndex, LangChain ou Haystack pour une logique de récupération sur mesure, associés à une base vectorielle comme Chroma ou Qdrant. Vérifiez chaque licence avant un usage commercial : celle d\'Open WebUI ajoute une condition de marque au-delà de 50 utilisateurs.**',
     audience: 'Beginners running their first local LLM on consumer hardware',
@@ -1746,7 +1746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'top-rag-tools',
         title: 'Les 10 outils RAG locaux comparés',
         content: [
-          '**Ces dix projets open source couvrent les trois couches d\'une pile RAG locale.** Les versions et dates correspondent à la plus récente entre la dernière release GitHub et le dernier push, lues via l\'API GitHub le 2026-12-11 ; les dix ont été mis à jour au cours des 3 derniers mois, aucun avertissement d\'abandon ne s\'applique donc.',
+          '**Ces dix projets, open source ou source-available, couvrent les trois couches d\'une pile RAG locale.** Les versions et dates correspondent à la plus récente entre la dernière release GitHub et le dernier push, lues via l\'API GitHub le 2026-12-11 ; les dix ont été mis à jour au cours des 3 derniers mois, aucun avertissement d\'abandon ne s\'applique donc.',
         ],
         columns: [
           'Outil',
@@ -1860,7 +1860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LlamaIndex gère en Python le chargement, le découpage, la vectorisation et la récupération des documents.** LlamaIndex utilise par défaut des modèles OpenAI ; configurez donc le LLM et le modèle d\'embeddings sur des modèles Ollama locaux comme indiqué. Les imports ci-dessous fonctionnent avec les paquets actuels ; nous n\'avons pas mesuré la qualité des réponses.',
         ],
-        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="llama3.1", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
+        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="qwen3.5:9b", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
         codeLanguage: 'python',
       },
       langchain: {
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LangChain fournit des découpeurs de texte, des intégrations de modèles d\'embeddings et de chat, et des connecteurs de stockage vectoriel.** La chaîne classique RetrievalQA et les anciens imports `langchain.vectorstores` ne sont pas utilisés ici ; l\'exemple recourt aux paquets d\'intégration autonomes. Les imports fonctionnent avec les paquets actuels ; nous n\'avons pas mesuré la qualité des réponses.',
         ],
-        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="llama3.1")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
+        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="qwen3.5:9b")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
         codeLanguage: 'python',
       },
       vectors: {
@@ -1971,9 +1971,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026年版ローカルRAGツール比較：Open WebUI、AnythingLLM、LlamaIndex、LangChain、ベクトルDB',
     heroImage: '/images/best-local-rag-tools-overview-hero-ja.webp',
     dateModified: '2026-12-11',
-    seoTitle: 'ローカルRAGツール比較2026：OSS 10選',
-    intro: 'RAG（Retrieval-Augmented Generation）を使うと、ローカルLLMが自分のドキュメントについての質問に答えられます。このガイドでは、オープンソースの10ツールをライセンス、現行バージョン、最終更新日とともに比較します。RAG内蔵のチャットアプリ（Open WebUI、AnythingLLM、RAGFlow）、フレームワーク（LlamaIndex、LangChain、Haystack）、ベクトルデータベース（Chroma、Qdrant、Weaviate、Milvus）が対象です。現在のパッケージ構成に沿ったローカルモデル用のコードと、セルフホストしたRAG環境がネットワークに公開されてしまうポートや設定の注意点も示します。',
-    metaDescription: 'オープンソースのローカルRAGツール10種を比較：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain、ベクトルDB。ライセンスとセットアップコード付き。',
+    seoTitle: 'ローカルRAGツール比較2026：10選を比較',
+    intro: 'RAG（Retrieval-Augmented Generation）を使うと、ローカルLLMが自分のドキュメントについての質問に答えられます。このガイドでは、オープンソースおよびソースアベイラブルの10ツールをライセンス、現行バージョン、最終更新日とともに比較します。RAG内蔵のチャットアプリ（Open WebUI、AnythingLLM、RAGFlow）、フレームワーク（LlamaIndex、LangChain、Haystack）、ベクトルデータベース（Chroma、Qdrant、Weaviate、Milvus）が対象です。現在のパッケージ構成に沿ったローカルモデル用のコードと、セルフホストしたRAG環境がネットワークに公開されてしまうポートや設定の注意点も示します。',
+    metaDescription: 'オープンソースとソースアベイラブルのローカルRAGツール10種を比較：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain、ベクトルDB。ライセンスとセットアップコード付き。',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**最小の手間でローカルRAGを始めるなら、文書検索を内蔵したチャットアプリ（Open WebUIまたはAnythingLLM）から始めてください。独自の検索ロジックが必要な場合はLlamaIndex、LangChain、Haystackを使い、ChromaやQdrantなどのベクトルDBと組み合わせます。商用利用の前に各ライセンスを確認してください。Open WebUIのライセンスには、ユーザー数が50人を超える展開でブランド表示を維持する条件があります。**',
     audience: 'Beginners running their first local LLM on consumer hardware',
@@ -2072,7 +2072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'top-rag-tools',
         title: 'ローカルRAGツール10選の比較',
         content: [
-          '**この10のオープンソースプロジェクトで、ローカルRAG環境の3つの層をカバーできます。** バージョンと日付は、GitHubの最新リリースと最終プッシュのうち新しいほうを、2026-12-11にGitHub APIから取得したものです。10件とも直近3か月以内に更新されているため、更新停止の警告は該当しません。',
+          '**この10のオープンソースおよびソースアベイラブルのプロジェクトで、ローカルRAG環境の3つの層をカバーできます。** バージョンと日付は、GitHubの最新リリースと最終プッシュのうち新しいほうを、2026-12-11にGitHub APIから取得したものです。10件とも直近3か月以内に更新されているため、更新停止の警告は該当しません。',
         ],
         columns: [
           'ツール',
@@ -2186,7 +2186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LlamaIndexは、Pythonでドキュメントの読み込み、分割、埋め込み、検索を担います。** LlamaIndexはデフォルトでOpenAIのモデルを使うため、示したようにLLMと埋め込みモデルをローカルのOllamaモデルに設定してください。以下のインポートは現行パッケージで解決できます。回答の品質は測定していません。',
         ],
-        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="llama3.1", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
+        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="qwen3.5:9b", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
         codeLanguage: 'python',
       },
       langchain: {
@@ -2195,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LangChainは、テキスト分割、埋め込み・チャットモデルの連携、ベクトルストアのコネクタを提供します。** ここでは従来のRetrievalQAチェーンや旧来の`langchain.vectorstores`のインポートは使わず、独立した連携パッケージを使います。インポートは現行パッケージで解決できます。回答の品質は測定していません。',
         ],
-        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="llama3.1")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
+        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="qwen3.5:9b")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
         codeLanguage: 'python',
       },
       vectors: {
@@ -2297,9 +2297,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026年本地RAG工具对比：Open WebUI、AnythingLLM、LlamaIndex、LangChain与向量数据库',
     heroImage: '/images/best-local-rag-tools-overview-hero-zh.webp',
     dateModified: '2026-12-11',
-    seoTitle: '本地RAG工具对比2026：10个开源方案与许可证',
-    intro: 'RAG（检索增强生成）让本地大模型能够回答关于你自己文档的问题。本指南对比10个开源工具，并列出许可证、当前版本和最近更新日期：内置RAG的聊天应用（Open WebUI、AnythingLLM、RAGFlow）、开发框架（LlamaIndex、LangChain、Haystack）以及向量数据库（Chroma、Qdrant、Weaviate、Milvus）。文中还提供符合当前软件包结构的本地模型代码，并指出会让自托管RAG环境暴露到网络中的端口和设置。',
-    metaDescription: '对比10个开源本地RAG工具：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain与向量数据库，含许可证与部署代码。',
+    seoTitle: '本地RAG工具对比2026：10个方案与许可证',
+    intro: 'RAG（检索增强生成）让本地大模型能够回答关于你自己文档的问题。本指南对比10个开源及源码可用工具，并列出许可证、当前版本和最近更新日期：内置RAG的聊天应用（Open WebUI、AnythingLLM、RAGFlow）、开发框架（LlamaIndex、LangChain、Haystack）以及向量数据库（Chroma、Qdrant、Weaviate、Milvus）。文中还提供符合当前软件包结构的本地模型代码，并指出会让自托管RAG环境暴露到网络中的端口和设置。',
+    metaDescription: '对比10个本地RAG工具（开源及源码可用）：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain与向量数据库，含许可证与部署代码。',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**想用最少的工作量搭建本地RAG，可先选内置文档检索的聊天应用（Open WebUI或AnythingLLM）；需要自定义检索逻辑时使用LlamaIndex、LangChain或Haystack，并搭配Chroma或Qdrant等向量数据库。商用前请核对各自许可证：Open WebUI的许可证对超过50名用户的部署附加了保留品牌标识的条件。**',
     audience: 'Beginners running their first local LLM on consumer hardware',
@@ -2398,7 +2398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'top-rag-tools',
         title: '10个本地RAG工具对比',
         content: [
-          '**这十个开源项目覆盖了本地RAG技术栈的三个层次。** 版本和日期取GitHub最新发布与最近一次推送中较新的一个，于2026-12-11从GitHub API读取；十个项目均在最近3个月内有更新，因此不适用停止维护警告。',
+          '**这十个开源及源码可用项目覆盖了本地RAG技术栈的三个层次。** 版本和日期取GitHub最新发布与最近一次推送中较新的一个，于2026-12-11从GitHub API读取；十个项目均在最近3个月内有更新，因此不适用停止维护警告。',
         ],
         columns: [
           '工具',
@@ -2512,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LlamaIndex在Python中负责文档加载、切分、嵌入和检索。** LlamaIndex默认使用OpenAI模型，因此请按示例把LLM和嵌入模型设置为本地Ollama模型。下面的导入在当前软件包中可以解析；我们没有评测回答质量。',
         ],
-        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="llama3.1", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
+        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="qwen3.5:9b", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
         codeLanguage: 'python',
       },
       langchain: {
@@ -2521,7 +2521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LangChain提供文本切分器、嵌入与聊天模型集成以及向量库连接器。** 这里不使用经典的RetrievalQA链和旧的`langchain.vectorstores`导入，示例使用独立的集成包。导入在当前软件包中可以解析；我们没有评测回答质量。',
         ],
-        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="llama3.1")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
+        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="qwen3.5:9b")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
         codeLanguage: 'python',
       },
       vectors: {
@@ -2623,9 +2623,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026년 로컬 RAG 도구 비교: Open WebUI, AnythingLLM, LlamaIndex, LangChain, 벡터 DB',
     heroImage: '/images/best-local-rag-tools-overview-hero-ko.webp',
     dateModified: '2026-12-11',
-    seoTitle: '로컬 RAG 도구 비교 2026: 오픈소스 10선 정리',
-    intro: 'RAG(검색 증강 생성)를 사용하면 로컬 LLM이 사용자의 문서에 대한 질문에 답할 수 있습니다. 이 가이드는 오픈소스 도구 10가지를 라이선스, 현재 버전, 마지막 업데이트 날짜와 함께 비교합니다. RAG가 내장된 채팅 앱(Open WebUI, AnythingLLM, RAGFlow), 프레임워크(LlamaIndex, LangChain, Haystack), 벡터 데이터베이스(Chroma, Qdrant, Weaviate, Milvus)를 다룹니다. 현재 패키지 구조에 맞춘 로컬 모델용 코드와, 셀프 호스팅한 RAG 환경을 네트워크에 노출시키는 포트와 설정도 안내합니다.',
-    metaDescription: '오픈소스 로컬 RAG 도구 10종 비교: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, 벡터 DB. 라이선스와 설정 코드 포함.',
+    seoTitle: '로컬 RAG 도구 비교 2026: 10선 정리',
+    intro: 'RAG(검색 증강 생성)를 사용하면 로컬 LLM이 사용자의 문서에 대한 질문에 답할 수 있습니다. 이 가이드는 오픈소스 및 소스 공개 도구 10가지를 라이선스, 현재 버전, 마지막 업데이트 날짜와 함께 비교합니다. RAG가 내장된 채팅 앱(Open WebUI, AnythingLLM, RAGFlow), 프레임워크(LlamaIndex, LangChain, Haystack), 벡터 데이터베이스(Chroma, Qdrant, Weaviate, Milvus)를 다룹니다. 현재 패키지 구조에 맞춘 로컬 모델용 코드와, 셀프 호스팅한 RAG 환경을 네트워크에 노출시키는 포트와 설정도 안내합니다.',
+    metaDescription: '로컬 RAG 도구 10종 비교(오픈소스·소스 공개): Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, 벡터 DB. 라이선스와 설정 코드 포함.',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**가장 적은 작업으로 로컬 RAG를 시작하려면 문서 검색이 내장된 채팅 앱(Open WebUI 또는 AnythingLLM)으로 시작하십시오. 맞춤형 검색 로직이 필요하면 LlamaIndex, LangChain, Haystack을 쓰고 Chroma나 Qdrant 같은 벡터 DB와 함께 사용합니다. 상업적으로 사용하기 전에 각 라이선스를 확인하십시오. Open WebUI 라이선스에는 사용자 50명을 넘는 배포에서 브랜딩을 유지해야 한다는 조건이 있습니다.**',
     audience: 'Beginners running their first local LLM on consumer hardware',
@@ -2724,7 +2724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'top-rag-tools',
         title: '로컬 RAG 도구 10선 비교',
         content: [
-          '**이 열 가지 오픈소스 프로젝트는 로컬 RAG 스택의 세 계층을 모두 다룹니다.** 버전과 날짜는 GitHub 최신 릴리스와 마지막 푸시 중 더 최근 것으로, 2026-12-11에 GitHub API에서 읽었습니다. 열 개 모두 최근 3개월 안에 업데이트되어 업데이트 중단 경고는 해당되지 않습니다.',
+          '**이 열 가지 오픈소스 및 소스 공개 프로젝트는 로컬 RAG 스택의 세 계층을 모두 다룹니다.** 버전과 날짜는 GitHub 최신 릴리스와 마지막 푸시 중 더 최근 것으로, 2026-12-11에 GitHub API에서 읽었습니다. 열 개 모두 최근 3개월 안에 업데이트되어 업데이트 중단 경고는 해당되지 않습니다.',
         ],
         columns: [
           '도구',
@@ -2838,7 +2838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LlamaIndex는 Python에서 문서 로딩, 분할, 임베딩, 검색을 처리합니다.** LlamaIndex는 기본적으로 OpenAI 모델을 사용하므로 보여 드린 것처럼 LLM과 임베딩 모델을 로컬 Ollama 모델로 설정하십시오. 아래 import는 현재 패키지에서 확인됩니다. 답변 품질은 측정하지 않았습니다.',
         ],
-        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="llama3.1", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
+        codeBlock: '# pip install llama-index llama-index-llms-ollama llama-index-embeddings-ollama\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom llama_index.core import SimpleDirectoryReader, VectorStoreIndex, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\n# Without these two lines LlamaIndex defaults to OpenAI models and asks for an API key\nSettings.llm = Ollama(model="qwen3.5:9b", request_timeout=360.0)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")\n\ndocuments = SimpleDirectoryReader("./documents").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nprint(index.as_query_engine().query("What does the document say about X?"))',
         codeLanguage: 'python',
       },
       langchain: {
@@ -2847,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LangChain은 텍스트 분할기, 임베딩·채팅 모델 연동, 벡터 스토어 커넥터를 제공합니다.** 여기서는 기존 RetrievalQA 체인과 예전 `langchain.vectorstores` import를 쓰지 않고, 독립된 연동 패키지를 사용합니다. import는 현재 패키지에서 확인됩니다. 답변 품질은 측정하지 않았습니다.',
         ],
-        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull llama3.1 && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="llama3.1")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
+        codeBlock: '# pip install langchain-text-splitters langchain-ollama langchain-chroma\n# ollama pull qwen3.5:9b && ollama pull nomic-embed-text\nfrom pathlib import Path\nfrom langchain_core.documents import Document\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\nfrom langchain_ollama import OllamaEmbeddings, ChatOllama\nfrom langchain_chroma import Chroma\n\n# Plain-text files only; use a document parser (for example Docling) for PDFs\ndocs = [Document(page_content=p.read_text(encoding="utf-8"), metadata={"source": str(p)})\n        for p in Path("./documents").glob("**/*.txt")]\n\n# chunk_size is measured in characters here, not tokens\nchunks = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100).split_documents(docs)\nstore = Chroma.from_documents(chunks, OllamaEmbeddings(model="nomic-embed-text"),\n                              persist_directory="./chroma_db")\nretriever = store.as_retriever(search_kwargs={"k": 4})\n\nquestion = "What does the document say about X?"\ncontext = "\\n\\n".join(d.page_content for d in retriever.invoke(question))\nllm = ChatOllama(model="qwen3.5:9b")\nprint(llm.invoke(f"Answer only from this context:\\n\\n{context}\\n\\nQuestion: {question}").content)',
         codeLanguage: 'python',
       },
       vectors: {
