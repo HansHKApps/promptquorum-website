@@ -34089,66 +34089,6 @@
     "width": 800,
     "height": 295
   },
-  "/images/local-ai-nontechnical-gpt4all-install-steps-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 275
-  },
-  "/images/local-ai-nontechnical-gpt4all-install-steps-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 275
-  },
-  "/images/local-ai-nontechnical-gpt4all-install-steps-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 275
-  },
-  "/images/local-ai-nontechnical-gpt4all-install-steps-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 275
-  },
-  "/images/local-ai-nontechnical-gpt4all-install-steps-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 275
-  },
-  "/images/local-ai-nontechnical-gpt4all-install-steps-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 275
-  },
-  "/images/local-ai-nontechnical-jan-privacy-features-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-jan-privacy-features-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-jan-privacy-features-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-jan-privacy-features-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-jan-privacy-features-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-jan-privacy-features-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
   "/images/local-ai-nontechnical-lmstudio-mac-speed-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -37569,31 +37509,6 @@
     "width": 800,
     "height": 420
   },
-  "/images/local-llm-with-obsidian-2026-setup-flow-ar.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/local-llm-with-obsidian-2026-setup-flow-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/local-llm-with-obsidian-2026-setup-flow-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/local-llm-with-obsidian-2026-setup-flow-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/local-llm-with-obsidian-2026-setup-flow-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
   "/images/local-llm-with-obsidian-2026-setup-flow-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -37638,26 +37553,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/local-llm-with-obsidian-2026-setup-flow-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/local-llm-with-obsidian-2026-setup-flow-ko.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/local-llm-with-obsidian-2026-setup-flow-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/local-llm-with-obsidian-2026-setup-flow-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
   },
   "/images/local-llm-workstation-build-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -58674,16 +58569,6 @@
     "width": 800,
     "height": 350
   },
-  "/images/sillytavern-vs-agnai-vs-risuai-comparison-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/sillytavern-vs-agnai-vs-risuai-comparison-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
   "/images/sillytavern-vs-agnai-vs-risuai-decision-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -58768,16 +58653,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/sillytavern-vs-agnai-vs-risuai-setup-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/sillytavern-vs-agnai-vs-risuai-setup-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
   },
   "/images/silverbullet-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
