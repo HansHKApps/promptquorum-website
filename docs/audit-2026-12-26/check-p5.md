@@ -40,7 +40,7 @@ src/lib/local-llms/articles/top-open-source-models-ollama.ts
 - best-local-llm-ide-plugins model-recommendations-hero-*: "Cline: Qwen3-Coder 32B Q4" (no such tag, F0310). Lines 14, 198, 354, 537, 663, 846, 972, 1155, 1277, 1460, 1591, 1774, 1932, 2115, 2275, 2458, 2616, 2799.
 - best-local-llm-ide-plugins plugin-ranking-hero-*: "Cursor", "acquired by Cursor" (F0309). Lines 159, 498, 807, 1116, 1421, 1735, 2076, 2419, 2760.
 - local-llm-security-privacy-checklist overview-hero-*: subtitle claims "GDPR and HIPAA ready" (compliance guarantee, HIGH; not from this packet). Lines 18, 296, 659, 922, 1285, 1548, 1911, 2205, 2410, 2672, 2917, 3179, 3399, 3661, 3896, 4154, 4383, 4646.
-- Minor, same treatment advised: how-to-install troubleshooting-table-hero-* says "install CUDA driver" while the fixed text says NVIDIA driver, no separate CUDA install.
+- Minor, same treatment advised: how-to-install troubleshooting-table-hero-* says "install CUDA driver" while the fixed text says NVIDIA driver, no separate CUDA install. Lines 261, 604, 954, 1302, 1677, 2121, 2534, 2979, 3412.
 EN and DE pictures of the first and third were viewed (DE use-case only); other locales assumed to be the same template, not viewed.
 
 ## Notes (not blocking)
