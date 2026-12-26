@@ -107,7 +107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "Can LM Studio handle several requests at once?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Since version 0.4.0 the llama.cpp engine processes parallel requests; Max Concurrent Predictions is 4 by default."
+              "text": "Yes. Since version 0.4.0 the llama.cpp engine processes parallel requests; Max Concurrent Predictions is 4 by default. The MLX engine added parallel requests in 0.4.2 (text models only)."
             }
           },
           {
@@ -155,7 +155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GPU offload controls how much of the model runs on the graphics card; the rest runs on the CPU and is slower.",
             "A longer context length needs more memory.",
             "The API server starts from the Developer tab or with `lms server start`; the examples in the docs use port 1234.",
-            "Since version 0.4.0 the llama.cpp engine can process requests in parallel (default: 4).",
+            "Since version 0.4.0 the llama.cpp engine can process requests in parallel (default: 4). The MLX engine added parallel requests in 0.4.2 (text models only).",
             "We found no LoRA training or adapter loading in the LM Studio docs; merge the adapter into the model first.",
           ],
         },
@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "Since LM Studio 0.4.0, several requests to the same model can be processed together (continuous batching).",
           items: [
             "Set **Max Concurrent Predictions** in the advanced load settings; the default is 4.",
-            "The documentation lists this for the llama.cpp engine, with MLX support announced.",
+            "llama.cpp supports this since 0.4.0; the MLX engine added it in 0.4.2, for now for text models only.",
             "This helps batch jobs and agents. Each single answer may arrive more slowly when many run at once.",
           ],
           codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "A small draft model proposes tokens and the large model checks them.",
           items: [
             "The draft model must use the same vocabulary as the main model.",
-            "In Power User mode or higher, pick it under Speculative Decoding in the chat sidebar.",
+            "With Developer Mode on (Settings > Developer), pick it under Speculative Decoding in the chat sidebar.",
             "The gain depends on the model pair and the task, so compare tokens per second with and without it.",
           ],
         },
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: "Where are the GPU settings in LM Studio?", a: "In the load settings that appear when you load a model. You can save them as defaults per model under My Models." },
             { q: "How do I start the LM Studio API server?", a: "Open the Developer tab and turn on Start server, or run lms server start in a terminal." },
             { q: "Which port does the LM Studio API use?", a: "The documentation examples use port 1234. You can choose another one with lms server start --port." },
-            { q: "Can LM Studio handle several requests at once?", a: "Yes. Since version 0.4.0 the llama.cpp engine processes parallel requests; Max Concurrent Predictions is 4 by default." },
+            { q: "Can LM Studio handle several requests at once?", a: "Yes. Since version 0.4.0 the llama.cpp engine processes parallel requests; Max Concurrent Predictions is 4 by default. The MLX engine added parallel requests in 0.4.2 (text models only)." },
             { q: "How is the LM Studio API different from the Ollama API?", a: "Both offer OpenAI-compatible endpoints. LM Studio uses port 1234 in its examples, Ollama uses port 11434 by default." },
             { q: "Where do I put a GGUF file I downloaded myself?", a: "Run lms import with the file path, or place it under ~/.lmstudio/models/publisher/model/." },
           ],
@@ -288,6 +288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
             "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
             "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[LM Studio 0.4.2 changelog](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.2)",
             "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
@@ -391,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "Kann LM Studio mehrere Anfragen gleichzeitig bearbeiten?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Ja. Seit Version 0.4.0 verarbeitet die llama.cpp-Engine parallele Anfragen; Max Concurrent Predictions steht standardmäßig auf 4."
+              "text": "Ja. Seit Version 0.4.0 verarbeitet die llama.cpp-Engine parallele Anfragen; Max Concurrent Predictions steht standardmäßig auf 4. Die MLX-Engine unterstützt parallele Anfragen seit 0.4.2 (nur Textmodelle)."
             }
           },
           {
@@ -439,7 +440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GPU-Offload legt fest, wie viel vom Modell auf der Grafikkarte läuft; der Rest läuft langsamer auf der CPU.",
             "Eine größere Kontextlänge braucht mehr Speicher.",
             "Den API-Server starten Sie im Developer-Tab oder mit `lms server start`; die Beispiele der Dokumentation nutzen Port 1234.",
-            "Seit Version 0.4.0 kann die llama.cpp-Engine Anfragen parallel verarbeiten (Standard: 4).",
+            "Seit Version 0.4.0 kann die llama.cpp-Engine Anfragen parallel verarbeiten (Standard: 4). Die MLX-Engine unterstützt parallele Anfragen seit 0.4.2 (nur Textmodelle).",
             "LoRA-Training oder das Laden von Adaptern haben wir in der Dokumentation nicht gefunden; führen Sie den Adapter vorher mit dem Modell zusammen.",
           ],
         },
@@ -491,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "Seit LM Studio 0.4.0 können mehrere Anfragen an dasselbe Modell gemeinsam verarbeitet werden (Continuous Batching).",
           items: [
             "Stellen Sie **Max Concurrent Predictions** in den erweiterten Ladeeinstellungen ein; Standard ist 4.",
-            "Die Dokumentation nennt dies für die llama.cpp-Engine; MLX-Unterstützung ist angekündigt.",
+            "llama.cpp unterstützt das seit 0.4.0, die MLX-Engine seit 0.4.2, vorerst nur für Textmodelle.",
             "Das hilft bei Stapelaufgaben und Agenten. Die einzelne Antwort kann langsamer kommen, wenn viele gleichzeitig laufen.",
           ],
           codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
@@ -523,7 +524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "Ein kleines Entwurfsmodell schlägt Tokens vor, das große Modell prüft sie.",
           items: [
             "Das Entwurfsmodell muss dasselbe Vokabular wie das Hauptmodell verwenden.",
-            "Ab dem Power-User-Modus wählen Sie es in der Chat-Seitenleiste unter Speculative Decoding.",
+            "Bei aktiviertem Developer Mode (Settings > Developer) wählen Sie es in der Chat-Seitenleiste unter Speculative Decoding.",
             "Der Gewinn hängt von Modellpaar und Aufgabe ab; vergleichen Sie Tokens pro Sekunde mit und ohne.",
           ],
         },
@@ -545,7 +546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: "Wo sind die GPU-Einstellungen in LM Studio?", a: "In den Ladeeinstellungen, die beim Laden eines Modells erscheinen. Unter My Models lassen sie sich pro Modell als Standard speichern." },
             { q: "Wie starte ich den API-Server von LM Studio?", a: "Öffnen Sie den Developer-Tab und aktivieren Sie Start server, oder führen Sie lms server start im Terminal aus." },
             { q: "Welchen Port nutzt die API von LM Studio?", a: "Die Beispiele der Dokumentation nutzen Port 1234. Mit lms server start --port wählen Sie einen anderen." },
-            { q: "Kann LM Studio mehrere Anfragen gleichzeitig bearbeiten?", a: "Ja. Seit Version 0.4.0 verarbeitet die llama.cpp-Engine parallele Anfragen; Max Concurrent Predictions steht standardmäßig auf 4." },
+            { q: "Kann LM Studio mehrere Anfragen gleichzeitig bearbeiten?", a: "Ja. Seit Version 0.4.0 verarbeitet die llama.cpp-Engine parallele Anfragen; Max Concurrent Predictions steht standardmäßig auf 4. Die MLX-Engine unterstützt parallele Anfragen seit 0.4.2 (nur Textmodelle)." },
             { q: "Worin unterscheidet sich die API von LM Studio von der Ollama-API?", a: "Beide bieten OpenAI-kompatible Endpunkte. LM Studio nutzt in den Beispielen Port 1234, Ollama standardmäßig Port 11434." },
             { q: "Wohin gehört eine selbst heruntergeladene GGUF-Datei?", a: "Führen Sie lms import mit dem Dateipfad aus oder legen Sie sie unter ~/.lmstudio/models/publisher/model/ ab." },
           ],
@@ -572,6 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
             "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
             "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[LM Studio 0.4.2 changelog](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.2)",
             "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
@@ -675,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "LM Studio peut-il traiter plusieurs requêtes à la fois ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Oui. Depuis la version 0.4.0, le moteur llama.cpp traite des requêtes parallèles ; Max Concurrent Predictions vaut 4 par défaut."
+              "text": "Oui. Depuis la version 0.4.0, le moteur llama.cpp traite des requêtes parallèles ; Max Concurrent Predictions vaut 4 par défaut. Le moteur MLX les prend en charge depuis la version 0.4.2 (modèles texte uniquement)."
             }
           },
           {
@@ -723,7 +725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Le déchargement GPU fixe la part du modèle exécutée sur la carte graphique ; le reste tourne plus lentement sur le processeur.",
             "Un contexte plus long demande plus de mémoire.",
             "Le serveur API se lance depuis l’onglet Developer ou avec `lms server start` ; les exemples de la documentation utilisent le port 1234.",
-            "Depuis la version 0.4.0, le moteur llama.cpp traite des requêtes en parallèle (4 par défaut).",
+            "Depuis la version 0.4.0, le moteur llama.cpp traite des requêtes en parallèle (4 par défaut). Le moteur MLX les prend en charge depuis la version 0.4.2 (modèles texte uniquement).",
             "Nous n’avons trouvé ni entraînement ni chargement d’adaptateur LoRA dans la documentation ; fusionnez d’abord l’adaptateur avec le modèle.",
           ],
         },
@@ -775,7 +777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "Depuis LM Studio 0.4.0, plusieurs requêtes adressées au même modèle peuvent être traitées ensemble (continuous batching).",
           items: [
             "Réglez **Max Concurrent Predictions** dans les paramètres avancés ; la valeur par défaut est 4.",
-            "La documentation l’indique pour le moteur llama.cpp, avec une prise en charge de MLX annoncée.",
+            "llama.cpp le prend en charge depuis la 0.4.0 ; le moteur MLX depuis la 0.4.2, pour l’instant pour les modèles texte uniquement.",
             "Utile pour les traitements par lots et les agents. Chaque réponse peut arriver plus lentement quand elles sont nombreuses.",
           ],
           codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
@@ -807,7 +809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "Un petit modèle brouillon propose des tokens et le grand modèle les vérifie.",
           items: [
             "Le modèle brouillon doit utiliser le même vocabulaire que le modèle principal.",
-            "En mode Power User ou supérieur, choisissez-le sous Speculative Decoding dans la barre latérale.",
+            "Avec le Developer Mode activé (Settings > Developer), choisissez-le sous Speculative Decoding dans la barre latérale.",
             "Le gain dépend du couple de modèles et de la tâche ; comparez les tokens par seconde avec et sans.",
           ],
         },
@@ -829,7 +831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: "Où sont les réglages GPU dans LM Studio ?", a: "Dans les paramètres affichés au chargement d’un modèle. Vous pouvez les enregistrer par modèle dans My Models." },
             { q: "Comment démarrer le serveur API de LM Studio ?", a: "Ouvrez l’onglet Developer et activez Start server, ou lancez lms server start dans un terminal." },
             { q: "Quel port utilise l’API de LM Studio ?", a: "Les exemples de la documentation utilisent le port 1234. Vous pouvez en choisir un autre avec lms server start --port." },
-            { q: "LM Studio peut-il traiter plusieurs requêtes à la fois ?", a: "Oui. Depuis la version 0.4.0, le moteur llama.cpp traite des requêtes parallèles ; Max Concurrent Predictions vaut 4 par défaut." },
+            { q: "LM Studio peut-il traiter plusieurs requêtes à la fois ?", a: "Oui. Depuis la version 0.4.0, le moteur llama.cpp traite des requêtes parallèles ; Max Concurrent Predictions vaut 4 par défaut. Le moteur MLX les prend en charge depuis la version 0.4.2 (modèles texte uniquement)." },
             { q: "Quelle différence entre l’API de LM Studio et celle d’Ollama ?", a: "Les deux offrent des points d’accès compatibles OpenAI. LM Studio utilise le port 1234 dans ses exemples, Ollama le port 11434 par défaut." },
             { q: "Où placer un fichier GGUF téléchargé soi-même ?", a: "Lancez lms import avec le chemin du fichier, ou placez-le sous ~/.lmstudio/models/publisher/model/." },
           ],
@@ -856,6 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
             "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
             "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[LM Studio 0.4.2 changelog](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.2)",
             "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
@@ -958,7 +961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "LM Studioは複数のリクエストを同時に処理できますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "はい。バージョン0.4.0以降、llama.cppエンジンは並列処理に対応し、Max Concurrent Predictionsの初期値は4です。"
+              "text": "はい。バージョン0.4.0以降、llama.cppエンジンは並列処理に対応し、Max Concurrent Predictionsの初期値は4です。MLXエンジンも0.4.2から並列リクエストに対応しています（テキストモデルのみ）。"
             }
           },
           {
@@ -1006,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GPUオフロードはモデルのどれだけをGPUで動かすかを決めます。残りはCPUで動き、遅くなります。",
             "コンテキスト長を長くするほどメモリが必要です。",
             "APIサーバーはDeveloperタブか `lms server start` で起動します。ドキュメントの例はポート1234です。",
-            "バージョン0.4.0以降、llama.cppエンジンはリクエストを並列処理できます（初期値4）。",
+            "バージョン0.4.0以降、llama.cppエンジンはリクエストを並列処理できます（初期値4）。MLXエンジンも0.4.2から並列リクエストに対応しています（テキストモデルのみ）。",
             "ドキュメントにLoRAの学習やアダプター読み込みは見当たりません。先にモデルへ統合してください。",
           ],
         },
@@ -1058,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "LM Studio 0.4.0以降、同じモデルへの複数リクエストをまとめて処理できます（continuous batching）。",
           items: [
             "読み込みの詳細設定にある**Max Concurrent Predictions**で指定します。初期値は4です。",
-            "ドキュメントではllama.cppエンジンが対象で、MLX対応は予告されています。",
+            "llama.cppは0.4.0から、MLXエンジンは0.4.2から対応しています（現時点ではテキストモデルのみ）。",
             "バッチ処理やエージェントに便利です。同時実行が多いと、個々の応答は遅くなることがあります。",
           ],
           codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
@@ -1090,7 +1093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "小さなドラフトモデルがトークンを提案し、大きなモデルが確認します。",
           items: [
             "ドラフトモデルはメインモデルと同じ語彙を持つ必要があります。",
-            "Power Userモード以上で、チャットのサイドバーのSpeculative Decodingから選びます。",
+            "Developer Modeを有効にして（Settings > Developer）、チャットのサイドバーのSpeculative Decodingから選びます。",
             "効果はモデルの組み合わせと作業内容によるため、有効・無効でトークン毎秒を比べてください。",
           ],
         },
@@ -1112,7 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: "LM StudioのGPU設定はどこにありますか？", a: "モデルを読み込むときに表示される読み込み設定にあります。My Modelsでモデルごとに保存できます。" },
             { q: "LM StudioのAPIサーバーはどう起動しますか？", a: "DeveloperタブでStart serverをオンにするか、ターミナルで lms server start を実行します。" },
             { q: "LM StudioのAPIはどのポートを使いますか？", a: "ドキュメントの例はポート1234です。lms server start --port で変更できます。" },
-            { q: "LM Studioは複数のリクエストを同時に処理できますか？", a: "はい。バージョン0.4.0以降、llama.cppエンジンは並列処理に対応し、Max Concurrent Predictionsの初期値は4です。" },
+            { q: "LM Studioは複数のリクエストを同時に処理できますか？", a: "はい。バージョン0.4.0以降、llama.cppエンジンは並列処理に対応し、Max Concurrent Predictionsの初期値は4です。MLXエンジンも0.4.2から並列リクエストに対応しています（テキストモデルのみ）。" },
             { q: "LM StudioのAPIとOllamaのAPIの違いは？", a: "どちらもOpenAI互換です。LM Studioの例はポート1234、Ollamaの初期ポートは11434です。" },
             { q: "自分でダウンロードしたGGUFファイルはどこに置きますか？", a: "lms import にファイルパスを指定するか、~/.lmstudio/models/publisher/model/ に配置します。" },
           ],
@@ -1139,6 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
             "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
             "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[LM Studio 0.4.2 changelog](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.2)",
             "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
@@ -1241,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "LM Studio 能同时处理多个请求吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。自 0.4.0 版起 llama.cpp 引擎支持并行请求，Max Concurrent Predictions 默认是 4。"
+              "text": "可以。自 0.4.0 版起 llama.cpp 引擎支持并行请求，Max Concurrent Predictions 默认是 4。MLX 引擎自 0.4.2 版起也支持并行请求（仅限文本模型）。"
             }
           },
           {
@@ -1289,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GPU 卸载决定模型有多少在显卡上运行，其余部分在 CPU 上运行，速度更慢。",
             "上下文越长，需要的内存越多。",
             "API 服务器可在 Developer 标签页或用 `lms server start` 启动；文档示例使用 1234 端口。",
-            "自 0.4.0 版起，llama.cpp 引擎可以并行处理请求（默认 4 个）。",
+            "自 0.4.0 版起，llama.cpp 引擎可以并行处理请求（默认 4 个）。MLX 引擎自 0.4.2 版起也支持并行请求（仅限文本模型）。",
             "我们在文档中没有找到 LoRA 训练或适配器加载功能，请先把适配器合并进模型。",
           ],
         },
@@ -1341,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "自 LM Studio 0.4.0 起，发给同一模型的多个请求可以一起处理（continuous batching）。",
           items: [
             "在高级加载设置中调整 **Max Concurrent Predictions**，默认值为 4。",
-            "文档说明该功能用于 llama.cpp 引擎，MLX 支持已预告。",
+            "llama.cpp 自 0.4.0 版起支持，MLX 引擎自 0.4.2 版起支持（目前仅限文本模型）。",
             "适合批量任务和智能体。同时请求很多时，单个回答可能变慢。",
           ],
           codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
@@ -1373,7 +1377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "一个小的草稿模型先提出 token，大模型再进行校验。",
           items: [
             "草稿模型必须与主模型使用相同的词表。",
-            "在 Power User 或更高模式下，于聊天侧栏的 Speculative Decoding 中选择。",
+            "开启 Developer Mode（Settings > Developer）后，于聊天侧栏的 Speculative Decoding 中选择。",
             "提速效果取决于模型组合和任务，请对比开启与关闭时的每秒 token 数。",
           ],
         },
@@ -1395,7 +1399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: "LM Studio 的 GPU 设置在哪里？", a: "在加载模型时出现的加载设置中，也可以在 My Models 里按模型保存。" },
             { q: "如何启动 LM Studio 的 API 服务器？", a: "打开 Developer 标签页并开启 Start server，或在终端运行 lms server start。" },
             { q: "LM Studio 的 API 使用哪个端口？", a: "文档示例使用 1234 端口，可以用 lms server start --port 指定其他端口。" },
-            { q: "LM Studio 能同时处理多个请求吗？", a: "可以。自 0.4.0 版起 llama.cpp 引擎支持并行请求，Max Concurrent Predictions 默认是 4。" },
+            { q: "LM Studio 能同时处理多个请求吗？", a: "可以。自 0.4.0 版起 llama.cpp 引擎支持并行请求，Max Concurrent Predictions 默认是 4。MLX 引擎自 0.4.2 版起也支持并行请求（仅限文本模型）。" },
             { q: "LM Studio 的 API 和 Ollama 的 API 有什么区别？", a: "两者都提供兼容 OpenAI 的接口。LM Studio 示例使用 1234 端口，Ollama 默认使用 11434 端口。" },
             { q: "自己下载的 GGUF 文件应放在哪里？", a: "运行 lms import 并指定文件路径，或放到 ~/.lmstudio/models/publisher/model/ 下。" },
           ],
@@ -1422,6 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
             "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
             "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[LM Studio 0.4.2 changelog](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.2)",
             "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
@@ -1526,7 +1531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "¿LM Studio puede atender varias peticiones a la vez?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí. Desde la versión 0.4.0 el motor llama.cpp procesa peticiones en paralelo; Max Concurrent Predictions es 4 por defecto."
+              "text": "Sí. Desde la versión 0.4.0 el motor llama.cpp procesa peticiones en paralelo; Max Concurrent Predictions es 4 por defecto. El motor MLX las admite desde la versión 0.4.2 (solo modelos de texto)."
             }
           },
           {
@@ -1574,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "La descarga en GPU decide qué parte del modelo se ejecuta en la tarjeta gráfica; el resto va más lento en el procesador.",
             "Un contexto más largo necesita más memoria.",
             "El servidor API se inicia desde la pestaña Developer o con `lms server start`; los ejemplos de la documentación usan el puerto 1234.",
-            "Desde la versión 0.4.0, el motor llama.cpp procesa peticiones en paralelo (4 por defecto).",
+            "Desde la versión 0.4.0, el motor llama.cpp procesa peticiones en paralelo (4 por defecto). El motor MLX las admite desde la versión 0.4.2 (solo modelos de texto).",
             "No encontramos entrenamiento ni carga de adaptadores LoRA en la documentación; primero fusiona el adaptador con el modelo.",
           ],
         },
@@ -1626,7 +1631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "Desde LM Studio 0.4.0, varias peticiones al mismo modelo pueden procesarse juntas (continuous batching).",
           items: [
             "Ajusta **Max Concurrent Predictions** en los ajustes avanzados de carga; por defecto es 4.",
-            "La documentación lo indica para el motor llama.cpp, con soporte para MLX anunciado.",
+            "llama.cpp lo admite desde la 0.4.0; el motor MLX desde la 0.4.2, por ahora solo con modelos de texto.",
             "Ayuda en trabajos por lotes y con agentes. Cada respuesta puede tardar más cuando hay muchas a la vez.",
           ],
           codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
@@ -1658,7 +1663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "Un modelo borrador pequeño propone tokens y el modelo grande los comprueba.",
           items: [
             "El modelo borrador debe usar el mismo vocabulario que el principal.",
-            "En modo Power User o superior, elígelo en Speculative Decoding, en la barra lateral del chat.",
+            "Con el Developer Mode activado (Settings > Developer), elígelo en Speculative Decoding, en la barra lateral del chat.",
             "La mejora depende de la pareja de modelos y la tarea; compara los tokens por segundo con y sin él.",
           ],
         },
@@ -1680,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: "¿Dónde están los ajustes de GPU en LM Studio?", a: "En los ajustes de carga que aparecen al cargar un modelo. En My Models puedes guardarlos por modelo." },
             { q: "¿Cómo inicio el servidor API de LM Studio?", a: "Abre la pestaña Developer y activa Start server, o ejecuta lms server start en un terminal." },
             { q: "¿Qué puerto usa la API de LM Studio?", a: "Los ejemplos de la documentación usan el puerto 1234. Puedes elegir otro con lms server start --port." },
-            { q: "¿LM Studio puede atender varias peticiones a la vez?", a: "Sí. Desde la versión 0.4.0 el motor llama.cpp procesa peticiones en paralelo; Max Concurrent Predictions es 4 por defecto." },
+            { q: "¿LM Studio puede atender varias peticiones a la vez?", a: "Sí. Desde la versión 0.4.0 el motor llama.cpp procesa peticiones en paralelo; Max Concurrent Predictions es 4 por defecto. El motor MLX las admite desde la versión 0.4.2 (solo modelos de texto)." },
             { q: "¿En qué se diferencia la API de LM Studio de la de Ollama?", a: "Ambas ofrecen endpoints compatibles con OpenAI. LM Studio usa el puerto 1234 en sus ejemplos y Ollama el 11434 por defecto." },
             { q: "¿Dónde pongo un archivo GGUF que descargué yo?", a: "Ejecuta lms import con la ruta del archivo o colócalo en ~/.lmstudio/models/publisher/model/." },
           ],
@@ -1707,6 +1712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
             "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
             "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[LM Studio 0.4.2 changelog](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.2)",
             "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
@@ -1811,7 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "هل يستطيع LM Studio معالجة عدة طلبات معاً؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "نعم. منذ الإصدار 0.4.0 يعالج محرك llama.cpp الطلبات بالتوازي، والقيمة الافتراضية لـ Max Concurrent Predictions هي 4."
+              "text": "نعم. منذ الإصدار 0.4.0 يعالج محرك llama.cpp الطلبات بالتوازي، والقيمة الافتراضية لـ Max Concurrent Predictions هي 4. وأضاف محرك MLX الطلبات المتوازية في الإصدار 0.4.2 (للنماذج النصية فقط)."
             }
           },
           {
@@ -1859,7 +1865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "يحدد التحميل على بطاقة الرسومات مقدار ما يعمل من النموذج عليها؛ والباقي يعمل على المعالج بسرعة أقل.",
             "السياق الأطول يحتاج ذاكرة أكبر.",
             "يُشغَّل خادم API من تبويب Developer أو بالأمر `lms server start`؛ وتستخدم أمثلة الوثائق المنفذ 1234.",
-            "منذ الإصدار 0.4.0 يعالج محرك llama.cpp الطلبات بالتوازي (الافتراضي: 4).",
+            "منذ الإصدار 0.4.0 يعالج محرك llama.cpp الطلبات بالتوازي (الافتراضي: 4). وأضاف محرك MLX الطلبات المتوازية في الإصدار 0.4.2 (للنماذج النصية فقط).",
             "لم نجد في الوثائق تدريباً لمحولات LoRA أو تحميلاً لها؛ ادمج المحول بالنموذج أولاً.",
           ],
         },
@@ -1911,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "منذ LM Studio 0.4.0 يمكن معالجة عدة طلبات للنموذج نفسه معاً (continuous batching).",
           items: [
             "اضبط **Max Concurrent Predictions** في إعدادات التحميل المتقدمة؛ القيمة الافتراضية 4.",
-            "تذكر الوثائق ذلك لمحرك llama.cpp مع الإعلان عن دعم MLX لاحقاً.",
+            "يدعم llama.cpp ذلك منذ 0.4.0، ومحرك MLX منذ 0.4.2، وحالياً للنماذج النصية فقط.",
             "يفيد ذلك المهام المجمعة والوكلاء، لكن كل إجابة قد تتأخر عند تنفيذ الكثير معاً.",
           ],
           codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
@@ -1943,7 +1949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "يقترح نموذج مساعد صغير الرموز ويتحقق منها النموذج الكبير.",
           items: [
             "يجب أن يستخدم النموذج المساعد مفردات النموذج الرئيسي نفسها.",
-            "في وضع Power User أو أعلى اختره تحت Speculative Decoding في الشريط الجانبي للمحادثة.",
+            "مع تفعيل Developer Mode (Settings > Developer) اختره تحت Speculative Decoding في الشريط الجانبي للمحادثة.",
             "تعتمد الفائدة على زوج النماذج والمهمة، فقارن عدد الرموز في الثانية مع الميزة وبدونها.",
           ],
         },
@@ -1965,7 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: "أين توجد إعدادات بطاقة الرسومات في LM Studio؟", a: "في إعدادات التحميل التي تظهر عند تحميل نموذج، ويمكن حفظها لكل نموذج من My Models." },
             { q: "كيف أشغّل خادم API في LM Studio؟", a: "افتح تبويب Developer وفعّل Start server، أو نفّذ lms server start في الطرفية." },
             { q: "ما المنفذ الذي تستخدمه واجهة LM Studio؟", a: "تستخدم أمثلة الوثائق المنفذ 1234، ويمكنك اختيار غيره بالأمر lms server start --port." },
-            { q: "هل يستطيع LM Studio معالجة عدة طلبات معاً؟", a: "نعم. منذ الإصدار 0.4.0 يعالج محرك llama.cpp الطلبات بالتوازي، والقيمة الافتراضية لـ Max Concurrent Predictions هي 4." },
+            { q: "هل يستطيع LM Studio معالجة عدة طلبات معاً؟", a: "نعم. منذ الإصدار 0.4.0 يعالج محرك llama.cpp الطلبات بالتوازي، والقيمة الافتراضية لـ Max Concurrent Predictions هي 4. وأضاف محرك MLX الطلبات المتوازية في الإصدار 0.4.2 (للنماذج النصية فقط)." },
             { q: "ما الفرق بين واجهة LM Studio وواجهة Ollama؟", a: "كلتاهما تقدم نقاط نهاية متوافقة مع OpenAI. يستخدم LM Studio المنفذ 1234 في أمثلته، ويستخدم Ollama المنفذ 11434 افتراضياً." },
             { q: "أين أضع ملف GGUF نزّلته بنفسي؟", a: "نفّذ lms import مع مسار الملف، أو ضعه داخل ~/.lmstudio/models/publisher/model/." },
           ],
@@ -1992,6 +1998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
             "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
             "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[LM Studio 0.4.2 changelog](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.2)",
             "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
@@ -2096,7 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "O LM Studio atende várias requisições ao mesmo tempo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sim. Desde a versão 0.4.0, o motor llama.cpp processa requisições paralelas; Max Concurrent Predictions é 4 por padrão."
+              "text": "Sim. Desde a versão 0.4.0, o motor llama.cpp processa requisições paralelas; Max Concurrent Predictions é 4 por padrão. O motor MLX passou a suportá-las na versão 0.4.2 (somente modelos de texto)."
             }
           },
           {
@@ -2144,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "O offload na GPU define quanto do modelo roda na placa de vídeo; o restante roda mais devagar no processador.",
             "Um contexto maior precisa de mais memória.",
             "O servidor API é iniciado na aba Developer ou com `lms server start`; os exemplos da documentação usam a porta 1234.",
-            "Desde a versão 0.4.0, o motor llama.cpp processa requisições em paralelo (padrão: 4).",
+            "Desde a versão 0.4.0, o motor llama.cpp processa requisições em paralelo (padrão: 4). O motor MLX passou a suportá-las na versão 0.4.2 (somente modelos de texto).",
             "Não encontramos treinamento nem carregamento de adaptadores LoRA na documentação; primeiro mescle o adaptador ao modelo.",
           ],
         },
@@ -2196,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "Desde o LM Studio 0.4.0, várias requisições ao mesmo modelo podem ser processadas juntas (continuous batching).",
           items: [
             "Ajuste **Max Concurrent Predictions** nas opções avançadas de carregamento; o padrão é 4.",
-            "A documentação indica isso para o motor llama.cpp, com suporte a MLX anunciado.",
+            "O llama.cpp suporta isso desde a 0.4.0; o motor MLX desde a 0.4.2, por enquanto só para modelos de texto.",
             "Ajuda em tarefas em lote e com agentes. Cada resposta pode demorar mais quando há muitas ao mesmo tempo.",
           ],
           codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
@@ -2228,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "Um modelo rascunho pequeno propõe tokens e o modelo grande os confere.",
           items: [
             "O modelo rascunho precisa usar o mesmo vocabulário do principal.",
-            "No modo Power User ou superior, escolha-o em Speculative Decoding na barra lateral do chat.",
+            "Com o Developer Mode ativado (Settings > Developer), escolha-o em Speculative Decoding na barra lateral do chat.",
             "O ganho depende do par de modelos e da tarefa; compare tokens por segundo com e sem ele.",
           ],
         },
@@ -2250,7 +2257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: "Onde ficam as configurações de GPU no LM Studio?", a: "Nas opções que aparecem ao carregar um modelo. Em My Models você pode salvá-las por modelo." },
             { q: "Como inicio o servidor API do LM Studio?", a: "Abra a aba Developer e ative Start server, ou execute lms server start no terminal." },
             { q: "Qual porta a API do LM Studio usa?", a: "Os exemplos da documentação usam a porta 1234. Você pode escolher outra com lms server start --port." },
-            { q: "O LM Studio atende várias requisições ao mesmo tempo?", a: "Sim. Desde a versão 0.4.0, o motor llama.cpp processa requisições paralelas; Max Concurrent Predictions é 4 por padrão." },
+            { q: "O LM Studio atende várias requisições ao mesmo tempo?", a: "Sim. Desde a versão 0.4.0, o motor llama.cpp processa requisições paralelas; Max Concurrent Predictions é 4 por padrão. O motor MLX passou a suportá-las na versão 0.4.2 (somente modelos de texto)." },
             { q: "Qual a diferença entre a API do LM Studio e a do Ollama?", a: "As duas oferecem endpoints compatíveis com OpenAI. O LM Studio usa a porta 1234 nos exemplos e o Ollama usa a 11434 por padrão." },
             { q: "Onde coloco um arquivo GGUF que baixei?", a: "Execute lms import com o caminho do arquivo ou coloque-o em ~/.lmstudio/models/publisher/model/." },
           ],
@@ -2277,6 +2284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
             "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
             "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[LM Studio 0.4.2 changelog](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.2)",
             "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
@@ -2381,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "name": "LM Studio는 여러 요청을 동시에 처리할 수 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "네. 0.4.0 버전부터 llama.cpp 엔진이 병렬 요청을 처리하며 Max Concurrent Predictions 기본값은 4입니다."
+              "text": "네. 0.4.0 버전부터 llama.cpp 엔진이 병렬 요청을 처리하며 Max Concurrent Predictions 기본값은 4입니다. MLX 엔진도 0.4.2부터 병렬 요청을 지원합니다(텍스트 모델만)."
             }
           },
           {
@@ -2429,7 +2437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GPU 오프로드는 모델의 어느 정도를 그래픽 카드에서 실행할지 정합니다. 나머지는 CPU에서 더 느리게 실행됩니다.",
             "컨텍스트가 길수록 메모리가 더 필요합니다.",
             "API 서버는 Developer 탭이나 `lms server start`로 시작하며, 문서 예시는 1234 포트를 씁니다.",
-            "0.4.0 버전부터 llama.cpp 엔진이 요청을 병렬 처리합니다(기본값 4).",
+            "0.4.0 버전부터 llama.cpp 엔진이 요청을 병렬 처리합니다(기본값 4). MLX 엔진도 0.4.2부터 병렬 요청을 지원합니다(텍스트 모델만).",
             "문서에서 LoRA 학습이나 어댑터 로드 기능을 찾지 못했습니다. 먼저 모델에 병합하세요.",
           ],
         },
@@ -2481,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "LM Studio 0.4.0부터 같은 모델에 보낸 여러 요청을 함께 처리할 수 있습니다(continuous batching).",
           items: [
             "고급 로드 설정의 **Max Concurrent Predictions**에서 지정하며 기본값은 4입니다.",
-            "문서상 llama.cpp 엔진에서 지원하며 MLX 지원은 예고되어 있습니다.",
+            "llama.cpp는 0.4.0부터, MLX 엔진은 0.4.2부터 지원합니다(현재는 텍스트 모델만).",
             "일괄 작업과 에이전트에 유용합니다. 동시에 많이 실행하면 개별 응답은 느려질 수 있습니다.",
           ],
           codeBlock: "from concurrent.futures import ThreadPoolExecutor\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:1234/v1\", api_key=\"lm-studio\")\nprompts = [\"Define RAM.\", \"Define VRAM.\", \"Define GGUF.\", \"Define LoRA.\"]\n\ndef ask(p):\n    r = client.chat.completions.create(model=\"<model_key>\", messages=[{\"role\": \"user\", \"content\": p}])\n    return r.choices[0].message.content\n\nwith ThreadPoolExecutor(max_workers=4) as pool:\n    for answer in pool.map(ask, prompts):\n        print(answer)",
@@ -2513,7 +2521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: "작은 초안 모델이 토큰을 제안하고 큰 모델이 이를 확인합니다.",
           items: [
             "초안 모델은 주 모델과 같은 어휘를 사용해야 합니다.",
-            "Power User 모드 이상에서 채팅 사이드바의 Speculative Decoding에서 선택합니다.",
+            "Developer Mode를 켠 상태에서(Settings > Developer) 채팅 사이드바의 Speculative Decoding에서 선택합니다.",
             "효과는 모델 조합과 작업에 따라 다르므로 켰을 때와 껐을 때의 초당 토큰 수를 비교하세요.",
           ],
         },
@@ -2535,7 +2543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: "LM Studio의 GPU 설정은 어디에 있나요?", a: "모델을 불러올 때 나타나는 로드 설정에 있으며, My Models에서 모델별로 저장할 수 있습니다." },
             { q: "LM Studio API 서버는 어떻게 시작하나요?", a: "Developer 탭에서 Start server를 켜거나 터미널에서 lms server start를 실행합니다." },
             { q: "LM Studio API는 어떤 포트를 쓰나요?", a: "문서 예시는 1234 포트를 사용합니다. lms server start --port로 바꿀 수 있습니다." },
-            { q: "LM Studio는 여러 요청을 동시에 처리할 수 있나요?", a: "네. 0.4.0 버전부터 llama.cpp 엔진이 병렬 요청을 처리하며 Max Concurrent Predictions 기본값은 4입니다." },
+            { q: "LM Studio는 여러 요청을 동시에 처리할 수 있나요?", a: "네. 0.4.0 버전부터 llama.cpp 엔진이 병렬 요청을 처리하며 Max Concurrent Predictions 기본값은 4입니다. MLX 엔진도 0.4.2부터 병렬 요청을 지원합니다(텍스트 모델만)." },
             { q: "LM Studio API와 Ollama API의 차이는 무엇인가요?", a: "둘 다 OpenAI 호환 엔드포인트를 제공합니다. LM Studio 예시는 1234 포트, Ollama 기본값은 11434 포트입니다." },
             { q: "직접 내려받은 GGUF 파일은 어디에 두나요?", a: "파일 경로로 lms import를 실행하거나 ~/.lmstudio/models/publisher/model/ 아래에 둡니다." },
           ],
@@ -2562,6 +2570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[LM Studio: speculative decoding](https://lmstudio.ai/docs/app/advanced/speculative-decoding)",
             "[LM Studio: import models](https://lmstudio.ai/docs/app/advanced/import-model)",
             "[LM Studio 0.4.0](https://lmstudio.ai/blog/0.4.0)",
+            "[LM Studio 0.4.2 changelog](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.2)",
             "[llama.cpp](https://github.com/ggml-org/llama.cpp)",
           ],
         },
