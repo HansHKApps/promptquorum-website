@@ -105,3 +105,4 @@ Unit status 12-26 ~13:00: packet 3 PASS, merged 7dc86ba75. Packets 2,4 in check;
 12-26 ~13:30: packets 3, 4 merged (a0b315b1b, not deployed; 21 merged ts files parse). Packet 2 in round 2, packet 5 in check, packet 6 being fixed. Packet 1 not merged. No build run yet on any merged packet.
 12-26: packet 2 (branch session/top200-p2) NOT MERGED after two rounds: all audit items closed, but the risk gate fails on older sentences (5 items in check-p2.md: DE GDPR claims on run-ai-on-tablet-ipad-android incl. FR CNIL, METI sentence on best-local-llms-for-coding). Worktree removed, branch kept.
 12-26 OWNER: held-out pages are NOT to be touched at all (replaces the six-page HIGH exception). Held = pairs[].hold in src/data/seo-holdout.json.
+12-26 ~14:00: packet 5 merged (756790c14, not deployed), held IDE plugins page changed back first. Packet 6 in second check, 7 and 8 being fixed. Packets 1 and 2 unmerged.
