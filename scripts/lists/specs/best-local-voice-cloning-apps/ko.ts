@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**내 음성 파일의 목소리로 전자책 낭독:** {app:ebook2audiobook}.',
       '**직접 만든 도구 뒤에서 동작하는 음성 엔진:** {app:izwi}(OpenAI 호환 로컬 API) 또는 {app:mirli}(로컬 MCP 서버, 음악과 효과음 포함). 표에는 직접 실행하는 모델 프로젝트인 {app:fish-speech}도 있습니다.',
       '**표준 목소리로 텍스트를 읽어 주기만 하면 되는 경우:** [로컬 TTS 앱 추천](/power-local-llm/best-local-text-to-speech-apps) 페이지가 맞습니다.',
+      '**더 좁은 범위의 목록:** [Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac), [Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-voice-cloning-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -182,6 +183,9 @@ export const copy: ListCopy = {
       '[로컬 ElevenLabs 대안: Piper와 XTTS v2](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts): 두 로컬 엔진을 호스팅 서비스와 비교한 페이지입니다.',
       '[NVIDIA 그래픽 카드용 로컬 TTS 엔진 추천](/power-local-llm/best-local-tts-nvidia-gpu): NVIDIA 그래픽 카드를 쓰는 PC에 초점을 맞춘 페이지입니다.',
       '[Mac용 로컬 TTS 엔진 추천](/power-local-llm/best-local-tts-mac): Apple silicon Mac에 초점을 맞춘 페이지입니다.',
+      '[Mac용 로컬 음성 복제 앱 추천](/power-local-llm/best-local-voice-cloning-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 음성 복제 앱 추천](/power-local-llm/best-local-voice-cloning-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 음성 복제 앱 추천](/power-local-llm/best-local-voice-cloning-apps-open-source): 오픈소스 앱용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

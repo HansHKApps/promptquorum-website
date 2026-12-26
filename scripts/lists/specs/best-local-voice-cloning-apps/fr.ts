@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Livres numériques lus dans une voix issue de votre propre fichier audio :** {app:ebook2audiobook}.',
       '**Un moteur vocal derrière vos propres outils :** {app:izwi} (API locale compatible OpenAI) ou {app:mirli} (serveur MCP local, plus musique et effets sonores). Le tableau liste aussi le projet de modèle {app:fish-speech}, que vous exécutez vous-même.',
       '**Simplement lire un texte à voix haute avec une voix standard :** la page [Meilleures applications de synthèse vocale locale](/power-local-llm/best-local-text-to-speech-apps) est faite pour cela.',
+      '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac), [Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows) et [les applications open source](/power-local-llm/best-local-voice-cloning-apps-open-source).',
     ],
   },
   picks: [
@@ -182,6 +183,9 @@ export const copy: ListCopy = {
       '[Alternatives locales à ElevenLabs : Piper contre XTTS v2](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) : deux moteurs locaux comparés à un service hébergé.',
       '[Meilleur moteur TTS local pour une carte NVIDIA](/power-local-llm/best-local-tts-nvidia-gpu) : la page plus ciblée pour un PC avec carte graphique NVIDIA.',
       '[Meilleur moteur TTS local pour Mac](/power-local-llm/best-local-tts-mac) : la page plus ciblée pour les Mac Apple silicon.',
+      '[Meilleures applications de clonage de voix pour Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications locales de clonage de voix pour Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
+      '[Meilleures applications de clonage de voix open source](/power-local-llm/best-local-voice-cloning-apps-open-source) : une liste distincte pour les applications open source, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

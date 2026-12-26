@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**自分の音声ファイルの声で電子書籍を読み上げ：**{app:ebook2audiobook}。',
       '**自作ツールの裏で動く音声エンジン：**{app:izwi}（OpenAI互換のローカルAPI）または{app:mirli}（ローカルのMCPサーバー、音楽と効果音も作成）。表には、自分で動かすモデルプロジェクトの{app:fish-speech}も載っています。',
       '**標準の声でテキストを読み上げるだけ：**[ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ](/power-local-llm/best-local-text-to-speech-apps)が該当するページです。',
+      '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac)、[Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows)、[オープンソースのアプリ](/power-local-llm/best-local-voice-cloning-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -182,6 +183,9 @@ export const copy: ListCopy = {
       '[ローカルで使えるElevenLabs代替：PiperとXTTS v2](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts)：2つのローカルエンジンをホスト型サービスと比べたページです。',
       '[NVIDIAグラフィックスカード向けのおすすめローカルTTSエンジン](/power-local-llm/best-local-tts-nvidia-gpu)：NVIDIAのグラフィックスカードを積んだPCに絞ったページです。',
       '[Mac向けのおすすめローカルTTSエンジン](/power-local-llm/best-local-tts-mac)：Apple siliconのMacに絞ったページです。',
+      '[Mac向けローカル音声クローンアプリおすすめ](/power-local-llm/best-local-voice-cloning-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカル音声クローンアプリおすすめ](/power-local-llm/best-local-voice-cloning-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
+      '[オープンソース音声クローンアプリおすすめ](/power-local-llm/best-local-voice-cloning-apps-open-source)：オープンソースのアプリ向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

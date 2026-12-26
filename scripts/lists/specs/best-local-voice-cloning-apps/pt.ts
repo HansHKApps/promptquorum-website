@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**E-books narrados com uma voz do seu próprio arquivo de áudio:** {app:ebook2audiobook}.',
       '**Um mecanismo de voz por trás das suas próprias ferramentas:** {app:izwi} (API local compatível com OpenAI) ou {app:mirli} (servidor MCP local, além de música e efeitos sonoros). A tabela também lista o projeto de modelo {app:fish-speech}, que você mesmo executa.',
       '**Apenas ler um texto em voz alta com uma voz padrão:** a página [Melhores apps locais de texto para fala](/power-local-llm/best-local-text-to-speech-apps) é a indicada.',
+      '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac), [Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-voice-cloning-apps-open-source).',
     ],
   },
   picks: [
@@ -182,6 +183,9 @@ export const copy: ListCopy = {
       '[Alternativas locais ao ElevenLabs: Piper vs. XTTS v2](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts): dois mecanismos locais comparados a um serviço hospedado.',
       '[Melhor motor TTS local para uma GPU NVIDIA](/power-local-llm/best-local-tts-nvidia-gpu): a página mais específica para um PC com placa de vídeo NVIDIA.',
       '[Melhor motor TTS local para Mac](/power-local-llm/best-local-tts-mac): a página mais específica para Macs com Apple silicon.',
+      '[Melhores apps de clonagem de voz para Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac): uma lista separada para Mac, com opções próprias.',
+      '[Melhores apps locais de clonagem de voz para Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows): uma lista separada para Windows, com opções próprias.',
+      '[Melhores apps de clonagem de voz de código aberto](/power-local-llm/best-local-voice-cloning-apps-open-source): uma lista separada para apps de código aberto, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

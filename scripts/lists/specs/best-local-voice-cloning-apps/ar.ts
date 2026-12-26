@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**كتب إلكترونية تُقرأ بصوت من ملفك الصوتي:** {app:ebook2audiobook}.',
       '**محرك صوت خلف أدواتك الخاصة:** {app:izwi} (واجهة برمجية محلية متوافقة مع OpenAI) أو {app:mirli} (خادم MCP محلي، إضافة إلى الموسيقى والمؤثرات الصوتية). ويضم الجدول أيضًا مشروع النماذج {app:fish-speech} الذي تشغّله بنفسك.',
       '**قراءة نص بصوت مرتفع بصوت قياسي فقط:** صفحة [أفضل تطبيقات تحويل النص إلى كلام محليًا](/power-local-llm/best-local-text-to-speech-apps) هي المناسبة لذلك.',
+      '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac) و[Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows) و[التطبيقات مفتوحة المصدر](/power-local-llm/best-local-voice-cloning-apps-open-source).',
     ],
   },
   picks: [
@@ -182,6 +183,9 @@ export const copy: ListCopy = {
       '[بدائل ElevenLabs المحلية: Piper مقابل XTTS v2](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts): محركان محليان مقارنان بخدمة مستضافة.',
       '[أفضل محرك TTS محلي لبطاقة NVIDIA](/power-local-llm/best-local-tts-nvidia-gpu): الصفحة الأضيق لحاسوب ببطاقة رسوميات NVIDIA.',
       '[أفضل محرك TTS محلي لجهاز Mac](/power-local-llm/best-local-tts-mac): الصفحة الأضيق لأجهزة Mac بمعالجات Apple silicon.',
+      '[أفضل تطبيقات استنساخ الصوت المحلية لجهاز Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات استنساخ الصوت المحلية لنظام Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل تطبيقات استنساخ الصوت مفتوحة المصدر](/power-local-llm/best-local-voice-cloning-apps-open-source): قائمة منفصلة للتطبيقات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

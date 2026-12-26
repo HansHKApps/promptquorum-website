@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Libros electrónicos narrados con una voz de tu propio archivo de audio:** {app:ebook2audiobook}.',
       '**Un motor de voz detrás de tus propias herramientas:** {app:izwi} (API local compatible con OpenAI) o {app:mirli} (servidor MCP local, además de música y efectos de sonido). La tabla también lista el proyecto de modelo {app:fish-speech}, que ejecutas tú mismo.',
       '**Solo leer un texto en voz alta con una voz estándar:** la página [Mejores apps de texto a voz locales](/power-local-llm/best-local-text-to-speech-apps) es la indicada.',
+      '**Una lista más específica:** hay una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac), [Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows) y [apps de código abierto](/power-local-llm/best-local-voice-cloning-apps-open-source).',
     ],
   },
   picks: [
@@ -182,6 +183,9 @@ export const copy: ListCopy = {
       '[Alternativas locales a ElevenLabs: Piper frente a XTTS v2](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts): dos motores locales comparados con un servicio alojado.',
       '[Mejor motor TTS local para una GPU NVIDIA](/power-local-llm/best-local-tts-nvidia-gpu): la página más específica para un PC con tarjeta gráfica NVIDIA.',
       '[Mejor motor TTS local para Mac](/power-local-llm/best-local-tts-mac): la página más específica para Mac con Apple silicon.',
+      '[Mejores apps de clonación de voz para Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac): una lista aparte para Mac, con sus propias opciones.',
+      '[Mejores apps locales de clonación de voz para Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows): una lista aparte para Windows, con sus propias opciones.',
+      '[Mejores apps de clonación de voz de código abierto](/power-local-llm/best-local-voice-cloning-apps-open-source): una lista aparte para apps de código abierto, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

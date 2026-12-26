@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**用你自己音频文件中的声音朗读电子书：**{app:ebook2audiobook}。',
       '**自己工具背后的语音引擎：**{app:izwi}（兼容 OpenAI 的本地 API）或 {app:mirli}（本地 MCP 服务器，另有音乐和音效）。表格中还列有需要你自己运行的模型项目 {app:fish-speech}。',
       '**只是用标准声音朗读文字：**请看 [最佳本地文字转语音应用](/power-local-llm/best-local-text-to-speech-apps) 这一页。',
+      '**范围更窄的列表：**[Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac)、[Windows](/power-local-llm/best-local-voice-cloning-apps-for-windows) 和 [开源应用](/power-local-llm/best-local-voice-cloning-apps-open-source) 各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -182,6 +183,9 @@ export const copy: ListCopy = {
       '[本地 ElevenLabs 替代方案：Piper 对比 XTTS v2](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts)：两款本地引擎与托管服务的对比。',
       '[适合 NVIDIA 显卡的最佳本地 TTS 引擎](/power-local-llm/best-local-tts-nvidia-gpu)：针对配备 NVIDIA 显卡的电脑的页面。',
       '[适合 Mac 的最佳本地 TTS 引擎](/power-local-llm/best-local-tts-mac)：针对搭载 Apple 芯片的 Mac 的页面。',
+      '[Mac 最佳本地声音克隆应用](/power-local-llm/best-local-voice-cloning-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 最佳本地声音克隆应用](/power-local-llm/best-local-voice-cloning-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
+      '[最佳开源声音克隆应用](/power-local-llm/best-local-voice-cloning-apps-open-source)：单独的开源应用列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',
