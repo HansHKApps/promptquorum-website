@@ -183,6 +183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Related Reading`,
         items: [
           `[Best Local Terminal Coding Agents](/power-local-llm/best-local-terminal-coding-agents): the list with eight picks and reasons; this guide compares kinds and has no picks.`,
+          `[Best Local Terminal Coding Agents for Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac): the list of picks for the Mac; this guide compares kinds and has no picks.`,
           `[Local AI Agents Compared](/power-local-llm/local-ai-agents-compared): the same kind of comparison for all autonomous agents, where terminal coding agents are one of seven kinds.`,
           `[Local AI Multi-Agent Orchestration Compared](/power-local-llm/local-ai-multi-agent-orchestration-compared): the same kind of comparison for teams of agents and the control planes that run them.`,
           `[Local MCP Servers Compared](/power-local-llm/local-mcp-servers-compared): the same kind of comparison for the MCP servers and skills that agents can call.`,
@@ -391,6 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Weiterführende Artikel`,
         items: [
           `[Beste lokale Terminal-Coding-Agenten](/de/power-local-llm/best-local-terminal-coding-agents): die Liste mit acht Empfehlungen und Begründung; dieser Vergleich ordnet nach Arten und hat keine Empfehlungen.`,
+          `[Beste lokale Terminal-Coding-Agenten für den Mac](/de/power-local-llm/best-local-terminal-coding-agents-for-mac): die Liste mit Empfehlungen für den Mac; dieser Vergleich ordnet nach Arten und hat keine Empfehlungen.`,
           `[Lokale KI-Agenten im Vergleich](/de/power-local-llm/local-ai-agents-compared): derselbe Vergleich für alle autonomen Agenten, in dem Terminal-Coding-Agenten eine von sieben Arten sind.`,
           `[Lokale Multi-Agenten-Orchestrierung im Vergleich](/de/power-local-llm/local-ai-multi-agent-orchestration-compared): derselbe Vergleich für Agententeams und die Steuerungsebenen, die sie betreiben.`,
           `[Lokale MCP-Server im Vergleich](/de/power-local-llm/local-mcp-servers-compared): derselbe Vergleich für die MCP-Server und Skills, die Agenten aufrufen können.`,
@@ -599,6 +601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Lectures associées`,
         items: [
           `[Meilleurs agents de code IA locaux en terminal](/fr/power-local-llm/best-local-terminal-coding-agents) : la liste avec huit choix argumentés ; ce comparatif classe par types et n’a pas de choix.`,
+          `[Meilleurs agents de code IA locaux en terminal pour Mac](/fr/power-local-llm/best-local-terminal-coding-agents-for-mac) : la liste de choix pour le Mac ; ce comparatif classe par types et n’a pas de choix.`,
           `[Agents IA locaux comparés](/fr/power-local-llm/local-ai-agents-compared) : le même comparatif pour tous les agents autonomes, où les agents de code en terminal forment un des sept types.`,
           `[Orchestration multi-agents locale comparée](/fr/power-local-llm/local-ai-multi-agent-orchestration-compared) : le même comparatif pour les équipes d’agents et les plans de contrôle qui les exécutent.`,
           `[Serveurs MCP locaux comparés](/fr/power-local-llm/local-mcp-servers-compared) : le même comparatif pour les serveurs MCP et les skills que les agents peuvent appeler.`,
@@ -807,6 +810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `関連記事`,
         items: [
           `[ローカルAIターミナル型コーディングエージェントのおすすめ](/ja/power-local-llm/best-local-terminal-coding-agents)：理由付きの8つのおすすめを載せた一覧です。このガイドは種類を比べるもので、おすすめはありません。`,
+          `[ローカルAIターミナル型コーディングエージェントのおすすめ（Mac向け）](/ja/power-local-llm/best-local-terminal-coding-agents-for-mac)：Mac向けのおすすめを載せた一覧です。このガイドは種類を比べるもので、おすすめはありません。`,
           `[ローカルAIエージェント比較](/ja/power-local-llm/local-ai-agents-compared)：すべての自律型エージェントを対象にした同じ形式の比較で、ターミナル型コーディングエージェントは7つの種類の1つです。`,
           `[ローカルAIマルチエージェント・オーケストレーション比較](/ja/power-local-llm/local-ai-multi-agent-orchestration-compared)：エージェントのチームと、それを動かすコントロールプレーンを対象にした同じ形式の比較です。`,
           `[ローカルMCPサーバー比較](/ja/power-local-llm/local-mcp-servers-compared)：エージェントが呼び出せるMCPサーバーとスキルを対象にした同じ形式の比較です。`,
@@ -1015,6 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `相关阅读`,
         items: [
           `[本地终端编程智能体推荐](/zh/power-local-llm/best-local-terminal-coding-agents)：带八项推荐和理由的列表；本指南按类型比较，没有推荐。`,
+          `[Mac 本地终端编程智能体推荐](/zh/power-local-llm/best-local-terminal-coding-agents-for-mac)：面向 Mac 的推荐列表；本指南按类型比较，没有推荐。`,
           `[本地AI智能体对比](/zh/power-local-llm/local-ai-agents-compared)：针对所有自主智能体的同类对比，终端编程智能体是其中七种类型之一。`,
           `[本地AI多智能体编排对比](/zh/power-local-llm/local-ai-multi-agent-orchestration-compared)：针对智能体团队及运行它们的控制平面的同类对比。`,
           `[本地MCP服务器对比](/zh/power-local-llm/local-mcp-servers-compared)：针对智能体可调用的 MCP 服务器和技能的同类对比。`,
@@ -1223,6 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Lecturas relacionadas`,
         items: [
           `[Mejores agentes de código en terminal con IA local](/es/power-local-llm/best-local-terminal-coding-agents): la lista con ocho recomendaciones y motivos; esta comparativa ordena por tipos y no tiene recomendaciones.`,
+          `[Mejores agentes de código en terminal con IA local para Mac](/es/power-local-llm/best-local-terminal-coding-agents-for-mac): la lista de recomendaciones para el Mac; esta comparativa ordena por tipos y no tiene recomendaciones.`,
           `[Agentes de IA local comparados](/es/power-local-llm/local-ai-agents-compared): la misma comparativa para todos los agentes autónomos, donde los agentes de código en terminal son uno de siete tipos.`,
           `[Orquestación multiagente local comparada](/es/power-local-llm/local-ai-multi-agent-orchestration-compared): la misma comparativa para equipos de agentes y los planos de control que los ejecutan.`,
           `[Servidores MCP locales comparados](/es/power-local-llm/local-mcp-servers-compared): la misma comparativa para los servidores MCP y skills que los agentes pueden llamar.`,
@@ -1431,6 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Leituras relacionadas`,
         items: [
           `[Melhores agentes de código no terminal com IA local](/pt/power-local-llm/best-local-terminal-coding-agents): a lista com oito recomendações e motivos; esta comparação organiza por tipos e não tem recomendações.`,
+          `[Melhores agentes de código no terminal com IA local para Mac](/pt/power-local-llm/best-local-terminal-coding-agents-for-mac): a lista de recomendações para o Mac; esta comparação organiza por tipos e não tem recomendações.`,
           `[Agentes de IA local comparados](/pt/power-local-llm/local-ai-agents-compared): a mesma comparação para todos os agentes autônomos, em que os agentes de código no terminal são um dos sete tipos.`,
           `[Orquestração multiagente local comparada](/pt/power-local-llm/local-ai-multi-agent-orchestration-compared): a mesma comparação para equipes de agentes e os painéis de controle que as executam.`,
           `[Servidores MCP locais comparados](/pt/power-local-llm/local-mcp-servers-compared): a mesma comparação para os servidores MCP e skills que os agentes podem chamar.`,
@@ -1639,6 +1646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `قراءات ذات صلة`,
         items: [
           `[أفضل وكلاء البرمجة المحليين في الطرفية](/ar/power-local-llm/best-local-terminal-coding-agents): القائمة التي تضم ثماني توصيات مع الأسباب؛ وهذا الدليل يقارن الأنواع ولا يتضمن توصيات.`,
+          `[أفضل وكلاء البرمجة المحليين في الطرفية على Mac](/ar/power-local-llm/best-local-terminal-coding-agents-for-mac): قائمة التوصيات الخاصة بجهاز Mac؛ وهذا الدليل يقارن الأنواع ولا يتضمن توصيات.`,
           `[مقارنة وكلاء الذكاء الاصطناعي المحليين](/ar/power-local-llm/local-ai-agents-compared): المقارنة نفسها لجميع الوكلاء المستقلين، حيث تمثل وكلاء البرمجة في الطرفية نوعًا واحدًا من سبعة.`,
           `[مقارنة تنسيق الوكلاء المتعددين محليًا](/ar/power-local-llm/local-ai-multi-agent-orchestration-compared): المقارنة نفسها لفرق الوكلاء ولوحات التحكم التي تشغّلها.`,
           `[مقارنة خوادم MCP المحلية](/ar/power-local-llm/local-mcp-servers-compared): المقارنة نفسها لخوادم MCP والمهارات التي يمكن للوكلاء استدعاؤها.`,
@@ -1847,6 +1855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `관련 글`,
         items: [
           `[로컬 터미널 코딩 에이전트 추천](/ko/power-local-llm/best-local-terminal-coding-agents): 이유가 붙은 여덟 가지 추천이 있는 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.`,
+          `[Mac용 로컬 터미널 코딩 에이전트 추천](/ko/power-local-llm/best-local-terminal-coding-agents-for-mac): Mac용 추천이 담긴 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.`,
           `[로컬 AI 에이전트 비교](/ko/power-local-llm/local-ai-agents-compared): 모든 자율 에이전트를 대상으로 한 같은 형식의 비교이며, 터미널 코딩 에이전트는 일곱 가지 종류 중 하나입니다.`,
           `[로컬 AI 멀티 에이전트 오케스트레이션 비교](/ko/power-local-llm/local-ai-multi-agent-orchestration-compared): 에이전트 팀과 이를 운영하는 컨트롤 플레인을 대상으로 한 같은 형식의 비교입니다.`,
           `[로컬 MCP 서버 비교](/ko/power-local-llm/local-mcp-servers-compared): 에이전트가 호출할 수 있는 MCP 서버와 스킬을 대상으로 한 같은 형식의 비교입니다.`,
