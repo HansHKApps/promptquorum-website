@@ -2238,6 +2238,7 @@ const HUB_THEMES: Array<{
       'stableswarmui-review',
       'animatediff-video-generation-guide',
       'local-llm-images-video-compared',
+      'best-local-ai-photo-libraries-for-mac',
       'best-local-video-generation-apps',
       'best-local-subtitle-dubbing-apps',
       'best-local-ai-photo-libraries',
