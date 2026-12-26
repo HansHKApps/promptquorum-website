@@ -111,13 +111,13 @@
   <text x="677" y="124" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#6750A4" text-anchor="middle" font-weight="700">140↑</text>
   <!-- Q8_0 70GB → capped -->
   <rect x="690" y="130" width="18" height="200" rx="2" fill="#7D5260"/>
-  <text x="699" y="120" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#7D5260" text-anchor="middle" font-weight="700">70↑</text>
+  <text x="699" y="120" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#7D5260" text-anchor="middle" font-weight="700">75↑</text>
   <!-- Q4_K_M 40GB → 200px (capped) -->
   <rect x="712" y="130" width="18" height="200" rx="2" fill="#34A853"/>
-  <text x="721" y="114" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#34A853" text-anchor="middle" font-weight="700">40↑</text>
+  <text x="721" y="114" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#34A853" text-anchor="middle" font-weight="700">43↑</text>
   <!-- Q3_K_S 30GB → 150px -->
   <rect x="734" y="180" width="18" height="150" rx="2" fill="#F4B400"/>
-  <text x="743" y="174" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" text-anchor="middle" font-weight="600">30</text>
+  <text x="743" y="174" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F" text-anchor="middle" font-weight="600">31</text>
 
   <!-- X-axis label -->
   <text x="410" y="370" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#49454F" text-anchor="middle">Tama&#xf1;o del modelo</text>
