@@ -102,4 +102,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ocr-apps-for-windows': { cats: ['vision-ocr', 'ocr-document-parsing'], plat: 'win', exclude: ['acdsee-photo-studio-ultimate', 'ai-file-sorter', 'digikam', 'ente-photos', 'excire-foto', 'facet', 'home-gallery', 'idefics', 'librephotos', 'llava', 'local-lens', 'mylio-photos', 'photoprism', 'pictopy', 'pixlstash', 'roboflow-inference', 'tonfotos', 'trailsnap'] },
   'local-ai-agents-compared': { cats: ['autonomous-agents'], columns: ['interfaces'] },
   'local-ai-personal-assistants-compared': { cats: ['personal-assistants'], columns: ['interfaces'] },
+  'best-local-ai-search-apps-for-mac': { cats: ['local-search'], plat: 'mac', exclude: ['ai-file-sorter', 'backglance', 'dayflow', 'inboxly', 'hyperlink-nexa', 'excire-foto', 'facet', 'home-gallery', 'librephotos', 'mylio-photos', 'photoprism', 'pictopy', 'pixlstash', 'tonfotos', 'trailsnap', 'orcah-studio'] },
+  'best-local-ai-search-apps-for-windows': { cats: ['local-search'], plat: 'win', exclude: ['ai-file-sorter', 'backglance', 'excire-foto', 'facet', 'home-gallery', 'hyperlink-nexa', 'librephotos', 'mylio-photos', 'photoprism', 'pictopy', 'pixlstash', 'tonfotos', 'trailsnap'] },
+  'best-local-ai-search-apps-open-source': { cats: ['local-search'], openSource: true, exclude: ['ai-file-sorter', 'backglance', 'facet', 'home-gallery', 'immich', 'librephotos', 'meme-search', 'photonix', 'photoview', 'pictopy', 'pixlstash', 'trailsnap'] },
 }
