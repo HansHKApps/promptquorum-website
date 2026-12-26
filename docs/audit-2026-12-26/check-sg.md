@@ -21,3 +21,13 @@ Verdict: **FAIL** (one missed outdated chart, 8 files)
 - Removed files (9 vision VRAM charts, 1 coding-assistant chart): no reference in src, public, scripts or data files. The only remaining mention is `reports/image-localization-gaps.csv` (a report). image-dimensions.json parses.
 - Other "already fine" spot-checks: iPhone tier (en, ja), AnythingLLM (en, zh), Msty (en, ko), screenwriting context window (en, fr), Termux setup (en, ar), two modes (en, ko), mobile decision flow (en, zh), both smart-home charts (en). No superseded model or wrong figure found against the page text.
 - Held pages: the commit touches only pictures, image-dimensions.json and the status file. No changed or removed picture belongs to a `pairs[].hold` page; the long-context charts are unchanged.
+
+## Round 2 (final), commit fbbd79682
+
+Verdict: **PASS**
+
+- LM Studio chart, all 8 files: row is "Gemma 4 E2B", "~4.4 GB"; XML parses. Size confirmed against the cited Hugging Face repo (Q4_K_M 3,427,880,384 B + mmproj 986,833,248 B = 4.41 GB; last modified 2026-07-21). lmstudio.ai lists 4 GB minimum, so the 8 GB cell holds; "Pick if" matches the page text.
+- Render sample (de, es; Quick Look): no overflow or broken cells.
+- Three deleted Atomic Chat SVGs: no reference in src, public or scripts (only in this report); image-dimensions.json parses.
+- rtx4090-70b-reality-ar title: parentheses now render in the right order; XML parses.
+- Held pages: neither picture page (local-ai-app-non-technical-users, local-llm-hardware-guide) is in a seo-holdout.json hold group.
