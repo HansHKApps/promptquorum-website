@@ -74,3 +74,37 @@ Checklist 10/10 per file; LOW notes only. Refresh integrity: N/A (audit fix run)
 - Parse of the 7 changed .ts files: 0 errors. Internal links: all resolve. `test:article-skin`: pass. Month drift: pass. Localized titles: pass.
 - `check:page-updater`: FAILS. Its status-sweep reports 10 open items on files that differ from origin/main; in this packet only zed-review (fix 5). Protected pages: no unrecorded change.
 - `validate-local-currency --changed --strict` (run separately): INCOMPLETE for zed-review and best-hardware-for-local-smart-home (USD price without local currency or note in some languages); these prices predate this fix.
+
+## Round 2 (26 Dec 2026, commit 1c347cb7d)
+
+**Verdict: PASS**
+
+All six required fixes are closed, in all 9 languages where the finding applies:
+
+1. AR email script now saves the draft to a text file.
+2. ZH zed sentence repaired.
+3. KO zed sentence repaired.
+4. Quantization bullet and step 4 now say "Q3_K_M (4.00 bits per weight) and lower"; no "about 4 bits or lower" wording left. ES/FR/PT keep the file's dot decimal, DE the comma.
+5. Windsurf review link text now starts with "Devin Desktop" / "Review zu" etc.; no `[Windsurf` left; zed-review has 0 status-sweep fails.
+6. JA and KO smart home JSON-LD sentences repaired.
+
+Every changed sentence re-read, including the optional notes (email, TTS, loci, semicolons): no new claim and no error that changes meaning.
+
+Optional, not blocking:
+- Smart home EN/ES/FR/PT/AR: after the semicolon change, "smaller boards cost less, versus an original $80-120" can be read as belonging to the smaller boards. Moving "smaller boards cost less" after the original price would remove the ambiguity.
+- Email JA "承認と 日程調整": stray space (older spacing, left in place).
+
+Repo checks: parse of the 6 changed .ts files 0 errors; internal links all resolve; `test:article-skin` pass; protected pages: no unrecorded change; `check-page-updater-complete --changed` pass. `check:page-updater` still exits 1 on 5 `cody-eol-and-price` fails in tonfotos-review and best-mini-pc-for-local-llm: these are not in this packet (they changed on origin/main after the branch point, and the matches are "US$ 59" price strings). No held or control page is in the net diff (7 article files plus the two audit docs). The local-currency INCOMPLETE from round 1 predates the packet and is unchanged.
+
+Risk gate (changed passages in all languages, EN+DE summaries/leads):
+
+| File | Gate | CRITICAL | HIGH |
+|---|---|---|---|
+| quantization-levels-comparison.ts | Risk gate: PASS | 0 | 0 |
+| best-local-tts-mac.ts | Risk gate: PASS | 0 | 0 |
+| local-llm-email-and-calendar-automation.ts | Risk gate: PASS | 0 | 0 |
+| loci-ai-review-offline-local-ai.ts | Risk gate: PASS | 0 | 0 |
+| zed-review.ts | Risk gate: PASS | 0 | 0 |
+| best-hardware-for-local-smart-home.ts | Risk gate: PASS | 0 | 0 |
+
+Checklist 10/10 per file. Refresh integrity: N/A (audit fix run). Testing claims not assessed.
