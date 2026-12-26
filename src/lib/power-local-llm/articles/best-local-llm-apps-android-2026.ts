@@ -16,14 +16,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-22',
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
-    title: 'Best Local LLM Apps for Android: 6 Apps Compared on Real Phones',
+    title: 'Best Local LLM Apps for Android: 6 Apps Compared',
     seoTitle: 'Best Android Local LLM Apps: Run Private AI Offline',
     intro:
-      '**In our Galaxy S25 Ultra test, MLC Chat was the fastest Android local LLM app — running on the mobile GPU on the Galaxy S25 Ultra and OnePlus 13, it reached ~40 tokens/sec on Qwen3 1.7B, compared to 8–16 tokens/sec for CPU-only apps on the same device. Its Android APK has had no update since 26 September 2024, so treat it as a speed pick rather than an all-rounder. PocketPal AI is the best-balanced app for most users: it supports any GGUF model, has a polished native UI, and handles Android storage correctly. Ollama via Termux is the power-user path — the full Ollama ecosystem (all models, OpenAI-compatible API, tool use) on your phone, at the cost of a terminal setup. Maid is the open-source purist pick: F-Droid distributed, fully offline, no Play Store dependency, and direct GGUF import. Layla is the beginner-friendly option with a curated model selection. Private AI is aimed at privacy-minded users and keeps setup simple and non-technical. Android users have a critical advantage over iPhone: sideloading, Termux, and the ability to install from F-Droid give access to tools that are simply not available on iOS.** Not every app listed on this page is free (Laria is a paid app), and most of the models are open-weight models that run on the phone; some apps can also connect to cloud services. Six Android apps run large language models entirely offline in 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI. They differ on GPU use, model library breadth, and Android integration — and the best choice depends on whether you want speed (MLC Chat on the GPU), maximum model flexibility (Ollama via Termux), or a polished native UI (Layla or PocketPal AI). This guide compares all six on the Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4), and OnePlus 13 (Snapdragon 8 Elite), covering Snapdragon vs MediaTek vs Tensor G4 inference, Android fragmentation realities, and how each app handles storage, background limits, and the Android share sheet. MemoryAI was added after the main comparison and is not benchmarked. Laria, Mobile LM Server and On Device LLM were added later and are not benchmarked either.',
+      '**MLC Chat runs models on the phone\'s GPU, per MLC\'s Android docs, on supported Android phones. Its Android APK has had no update since 26 September 2024, so treat it as a GPU option rather than an all-rounder. PocketPal AI is the best-balanced app for most users: it supports any GGUF model, has a polished native UI, and handles Android storage correctly. Ollama via Termux is the power-user path — the full Ollama ecosystem (all models, OpenAI-compatible API, tool use) on your phone, at the cost of a terminal setup. Maid is the open-source purist pick: F-Droid distributed, fully offline, no Play Store dependency, and direct GGUF import. Layla is the beginner-friendly option with a curated model selection. Private AI is aimed at privacy-minded users and keeps setup simple and non-technical. Android users have a critical advantage over iPhone: sideloading, Termux, and the ability to install from F-Droid give access to tools that are simply not available on iOS.** Not every app listed on this page is free (Laria is a paid app), and most of the models are open-weight models that run on the phone; some apps can also connect to cloud services. Six Android apps run large language models entirely offline in 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI. They differ on GPU use, model library breadth, and Android integration — and the best choice depends on whether you want GPU execution (MLC Chat), maximum model flexibility (Ollama via Termux), or a polished native UI (Layla or PocketPal AI). This guide compares all six by their documented features, covering Snapdragon vs MediaTek vs Tensor G4 inference, Android fragmentation realities, and how each app handles storage, background limits, and the Android share sheet.',
     metaDescription:
-      'Run an LLM offline on Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat and Ollama via Termux, compared on S25 Ultra, Pixel 9 Pro and OnePlus 13.',
+      'Run an LLM offline on Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat and Ollama via Termux, compared by GPU use, model support and setup.',
     twitterDescription:
-      'Android local AI on S25 Ultra, Pixel 9 Pro and OnePlus 13: PocketPal AI for most users, Maid for GGUF, Ollama via Termux for power users, MLC Chat for GPU speed (no app update since 2024).',
+      'Android local AI: PocketPal AI for most users, Maid for GGUF, Ollama via Termux for power users, MLC Chat for GPU execution (no app update since 2024).',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -58,20 +58,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**PocketPal AI is the best local LLM app for most Android users: any GGUF model, a polished interface and correct storage handling. MLC Chat was the fastest in our Snapdragon 8 Elite test, but ⚠️ it has had no update since 26 September 2024 (over two years), so it may be unmaintained; check before relying on it (APK only, per MLC\'s docs). Six apps are compared on real phones; the other apps further down were not benchmarked.**',
+      '**PocketPal AI is the best local LLM app for most Android users: any GGUF model, a polished interface and correct storage handling. MLC Chat runs on the phone GPU, but ⚠️ it has had no update since 26 September 2024 (over two years), so it may be unmaintained; check before relying on it (APK only, per MLC\'s docs). Six apps are compared by their documented features; PromptQuorum has not benchmarked them. These picks are editorial.**',
     quickAnswerTop: {
       en: {
         question: 'What is the best app to run local AI on Android in 2026?',
         answer:
-          'In our tests, MLC Chat was fastest on Snapdragon 8 Elite devices (S25 Ultra, OnePlus 13) using the mobile GPU (~40 tokens/sec on Qwen3 1.7B), but its Android APK has had no update since 26 September 2024. PocketPal AI is the best overall pick for most users: broad GGUF support, polished UI, and correct Android storage handling. Ollama via Termux gives the full Ollama ecosystem including tool use and an OpenAI-compatible API. On Pixel 9 Pro (Tensor G4), third-party apps have no NPU path here — MLC Chat and PocketPal AI both run CPU-only there, delivering ~10–18 tokens/sec on Phi-4 Mini.',
+          'PocketPal AI is the best overall pick for most users: broad GGUF support, polished UI, and correct Android storage handling. MLC Chat runs models on the mobile GPU, per MLC\'s Android docs, but its Android APK has had no update since 26 September 2024. Ollama via Termux gives the full Ollama ecosystem including tool use and an OpenAI-compatible API. On Pixel 9 Pro (Tensor G4), third-party apps have no NPU path here — MLC Chat and PocketPal AI both run CPU-only there.',
         bullets: [
-          'MLC Chat — fastest in our Snapdragon 8 Elite test on the GPU: ~40 tok/sec (Qwen3 1.7B) on Galaxy S25 Ultra. APK only, no app update since 26 September 2024.',
+          'MLC Chat — runs models on the phone GPU, per MLC\'s Android docs. APK only, no app update since 26 September 2024.',
           'PocketPal AI — best overall: GGUF support, polished UI, correct Android storage, Hugging Face integration.',
           'Ollama via Termux — best for power users: full Ollama ecosystem, tool use, OpenAI-compatible API on device.',
           'Maid — best open-source pick: F-Droid distribution, no Google Play dependency, direct GGUF import via file manager.',
           'Layla — best for beginners: curated model downloads, simple onboarding, no terminal required.',
           'Private AI — aimed at privacy-first users: on-device chat and a simple setup.',
-          'On Tensor G4 (Pixel 9): NPU is not exposed to third-party apps — all six apps run CPU-only, delivering 10–18 tok/sec on Phi-4 Mini.',
+          'On Tensor G4 (Pixel 9): NPU is not exposed to third-party apps — all six apps run CPU-only.',
           'Android advantage: Termux, F-Droid, and sideloading unlock tools unavailable on iOS — Ollama via Termux has no iPhone equivalent.',
         ],
         updatedDate: '2026-12-22',
@@ -89,20 +89,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Ollama via Termux', anchor: '#ollama-termux' },
       { label: 'Private AI', anchor: '#private-ai' },
       { label: 'PocketPal AI', anchor: '#pocketpal-ai' },
-      { label: 'MemoryAI: Offline Chat with Editable Memory (Not Benchmarked)', anchor: '#memoryai' },
-      { label: 'Laria: Paid Local and Cloud Model Assistant (Not Benchmarked)', anchor: '#laria' },
-      { label: 'Mobile LM Server: Local API Server on Your Phone (Not Benchmarked)', anchor: '#mobile-lm-server' },
-      { label: 'On Device LLM: Simple Offline Chat with Built-in Models (Not Benchmarked)', anchor: '#on-device-llm' },
-      { label: 'Conduit: Client for Open WebUI and Your Own Endpoints (Not Benchmarked)', anchor: '#conduit' },
-      { label: 'Skales: Agent App for Desktop and Phone (Not Benchmarked)', anchor: '#skales' },
-      { label: 'Prefy: Closed-Beta Agent Workspace with an Android APK (Not Benchmarked)', anchor: '#prefy' },
-      { label: 'Zero1LLM: Local AI With Desktop Connection (Not Benchmarked)', anchor: '#zero1llm' },
-      { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)', anchor: '#kelivo' },
-      { label: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)', anchor: '#synaplan' },
-      { label: 'SeekerClaw: Phone Agent with a Cloud Model or Your Own Server (Not Benchmarked)', anchor: '#seekerclaw' },
-      { label: 'Jenny: Phone Agent Whose GitHub APK Can Use Your Own Model Server (Not Benchmarked)', anchor: '#jenny' },
-      { label: 'NobodyWho Chat: Offline Chat That Still Sends Crash Data (Not Benchmarked)', anchor: '#nobodywho-chat' },
-      { label: 'Private AI Models (formerly Personal LLM): Offline Chat with Ads in the Free Version (Not Benchmarked)', anchor: '#private-ai-models' },
+      { label: 'MemoryAI: Offline Chat with Editable Memory', anchor: '#memoryai' },
+      { label: 'Laria: Paid Local and Cloud Model Assistant', anchor: '#laria' },
+      { label: 'Mobile LM Server: Local API Server on Your Phone', anchor: '#mobile-lm-server' },
+      { label: 'On Device LLM: Simple Offline Chat with Built-in Models', anchor: '#on-device-llm' },
+      { label: 'Conduit: Client for Open WebUI and Your Own Endpoints', anchor: '#conduit' },
+      { label: 'Skales: Agent App for Desktop and Phone', anchor: '#skales' },
+      { label: 'Prefy: Closed-Beta Agent Workspace with an Android APK', anchor: '#prefy' },
+      { label: 'Zero1LLM: Local AI With Desktop Connection', anchor: '#zero1llm' },
+      { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints', anchor: '#kelivo' },
+      { label: 'Synaplan: Phone Client for the Hosted Service or Your Own Server', anchor: '#synaplan' },
+      { label: 'SeekerClaw: Phone Agent with a Cloud Model or Your Own Server', anchor: '#seekerclaw' },
+      { label: 'Jenny: Phone Agent Whose GitHub APK Can Use Your Own Model Server', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: Offline Chat That Still Sends Crash Data', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (formerly Personal LLM): Offline Chat with Ads in the Free Version', anchor: '#private-ai-models' },
       { label: 'Android Fragmentation: Storage, RAM, and Background Limits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload and Termux Paths', anchor: '#sideload-paths' },
@@ -113,21 +113,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Related Reading', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'The slide deck below covers: 6 Android local LLM apps compared on 3 real phones (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), a speed comparison table (MLC Chat ~40 tok/sec on the Snapdragon GPU, PocketPal AI ~16 tok/sec), chipset comparison (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), app selection guide by use case, Android background-kill workarounds, and 6 common mistakes to avoid. Download the PDF as an Android local AI reference card.',
+    gammaDescription: 'The slide deck below covers: 6 Android local LLM apps compared by their documented features, a chipset comparison (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), an app selection guide by use case, Android background-kill workarounds, and 6 common mistakes to avoid. Download the PDF as an Android local AI reference card.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat was the speed leader in our Snapdragon 8 Elite test.** Running on the GPU, it delivered ~40 tok/sec on Qwen3 1.7B and ~22 tok/sec on Phi-4 Mini on the Galaxy S25 Ultra — on Phi-4 Mini that is about 1.6–2.2× the speed of the CPU-only apps on the same hardware. The app itself has had no update since 26 September 2024.',
+          '**MLC Chat is the pick for GPU execution on Snapdragon phones.** It runs models on the phone\'s GPU, per MLC\'s Android docs. The app itself has had no update since 26 September 2024.',
           '**PocketPal AI is the best all-around pick for most Android users.** It supports the full GGUF ecosystem, integrates with Hugging Face for model downloads, handles Android storage correctly, and has the most polished mobile-native UI among the six apps.',
           '**Ollama via Termux puts the full Ollama ecosystem and an OpenAI-compatible local API on Android.** It is not the only app here with a local API (Mobile LM Server and On Device LLM list one too), but it is the route with the whole Ollama model library and tool use.',
-          '**Tensor G4 (Pixel 9 Pro) does not expose its NPU to third-party apps.** All six apps run CPU-only on Pixel 9 Pro, delivering 10–18 tok/sec on Phi-4 Mini — slower than the equivalent Snapdragon 8 Elite result.',
+          '**Tensor G4 (Pixel 9 Pro) does not expose its NPU to third-party apps.** All six apps run CPU-only on Pixel 9 Pro.',
           '**Maid is the F-Droid / de-Googled pick.** No Play Store dependency, no Google account required, and direct GGUF import from the file manager. The best choice for Android users who avoid Google services.',
-          '**MemoryAI is the pick for documents, a memory you can edit, or a child using the phone (added after the benchmarks, so not measured here).** It is free and offline, adds a PIN-locked Kid Mode and GGUF import, is closed source, and Google Play lists build 1.0.89.',
-          '**Laria is the paid pick for local models and cloud endpoints in one app (added after the benchmarks, so not measured here).** It is closed source and costs $3.99 on the US store (December 13, 2026), and the developer\'s page shows explicit sample content.',
-          '**Mobile LM Server is the pick for an OpenAI- or Ollama-style API on the phone (added after the benchmarks, so not measured here).** It is a free install with ads and in-app purchases, closed source, and its privacy policy and Data safety card differ on location.',
-          '**On Device LLM is a simple free offline chat with seven built-in models (added after the benchmarks, so not measured here).** It is a version 1.0 app with 1K+ installs, no update since 11 September 2026 and no public source repository found.',
+          '**MemoryAI is the pick for documents, a memory you can edit, or a child using the phone.** It is free and offline, adds a PIN-locked Kid Mode and GGUF import, is closed source, and Google Play lists build 1.0.89.',
+          '**Laria is the paid pick for local models and cloud endpoints in one app.** It is closed source and costs $3.99 on the US store (December 13, 2026), and the developer\'s page shows explicit sample content.',
+          '**Mobile LM Server is the pick for an OpenAI- or Ollama-style API on the phone.** It is a free install with ads and in-app purchases, closed source, and its privacy policy and Data safety card differ on location.',
+          '**On Device LLM is a simple free offline chat with seven built-in models.** It is a version 1.0 app with 1K+ installs, no update since 11 September 2026 and no public source repository found.',
           '**Android background limits are the biggest usability issue.** Android aggressively kills background processes on most OEM ROMs (especially Samsung, OnePlus, and Xiaomi). Apps doing active inference need to be locked in the recent apps tray or configured in battery optimization settings to avoid mid-generation interruptions.',
           '**Model storage is the second biggest Android issue.** Each GGUF model is 1–8 GB. Android\'s split between internal storage partitions means models must be stored in the app\'s private directory or a specifically configured location — not in "Downloads" for most apps.',
           '**The Android advantage is real: Termux and sideloading unlock tools with no iOS equivalent.** Ollama via Termux is not possible on iPhone. F-Droid apps and ADB sideloading give Android users access to apps that Google Play may not carry.',
@@ -137,99 +137,83 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Quick Facts',
         items: [
-          '**Test devices:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Chipset families tested:** Snapdragon 8 Elite, Tensor G4 (NPU not exposed to third-party apps), MediaTek Dimensity 9400 (APU specs covered; not a test device).',
-          '**Best model for 12 GB Android:** Phi-4 Mini (3.8B, ~2.7 GB at Q4_K_M) — runs on all six apps on all three test phones.',
+          '**Chipset families covered:** Snapdragon 8 Elite, Tensor G4 (NPU not exposed to third-party apps), MediaTek Dimensity 9400 (APU specs covered).',
+          '**Best model for 12 GB Android:** Phi-4 Mini (3.8B, ~2.7 GB at Q4_K_M).',
           '**Best model for 8 GB Android:** Qwen3 1.7B or SmolLM2 1.7B — runs on all apps; Gemma 3 1B for very constrained devices.',
           '**Minimum RAM for 3B models:** 6 GB device RAM. Below 6 GB, stick to 1.7B models.',
-          '**Tokens/sec on S25 Ultra (Phi-4 Mini):** MLC Chat ~22 tok/sec (GPU), PocketPal AI ~16 tok/sec (CPU/Vulkan), Maid ~18 tok/sec (Vulkan), Layla ~14 tok/sec (CPU), Private AI ~13 tok/sec (CPU), Ollama Termux ~10 tok/sec (CPU).',
           '**Play Store vs F-Droid:** Layla, PocketPal AI, and Private AI are on Google Play. MLC Chat is an APK download linked in MLC\'s Android docs. Maid is primarily on F-Droid. Ollama via Termux requires Termux from F-Droid.',
           '**Share sheet integration (Android):** Only PocketPal AI and Layla handle Android share sheet input natively.',
-          '**Just want a quick "which app to install" answer?** See the [Android local LLM quick picks](/prompt-bites/best-local-llm-apps-android) — MLC Chat, Pocketpal, and Termux + Ollama compared without the benchmarks.',
+          '**Just want a quick "which app to install" answer?** See the [Android local LLM quick picks](/prompt-bites/best-local-llm-apps-android) — MLC Chat, Pocketpal, and Termux + Ollama compared briefly.',
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
         title: 'Comparison Table',
         content:
-          '**Token speeds measured on Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) running Phi-4 Mini at Q4_K_M quantization.** None of the six apps uses the NPU; MLC\'s Android docs describe GPU execution for MLC Chat.',
+          '**Six apps compared by GPU use, NPU support and best fit.** None of the six apps uses the NPU; MLC\'s Android docs describe GPU execution for MLC Chat.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'In our S25 Ultra test, MLC Chat led Android local LLM speed running on the Snapdragon GPU, reaching ~22 tok/sec on Phi-4 Mini and ~40 tok/sec on Qwen3 1.7B on the Galaxy S25 Ultra — about 1.6–2.2× the Phi-4 Mini speed of the CPU-only apps on the same hardware — but its Android APK has had no update since 26 September 2024.',
+            text: 'MLC Chat runs on the phone GPU per MLC\'s Android docs, but its Android APK has had no update since 26 September 2024; PocketPal AI is our editorial pick for most users.',
           },
         ],
-        columns: ['App', 'Tokens/sec (S25 Ultra, Phi-4 Mini)', 'NPU support', 'Best for'],
+        columns: ['App', 'NPU support', 'Best for'],
         rows: [
           {
             'App': '[MLC Chat](https://llm.mlc.ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~22 tok/sec (GPU)',
             'NPU support': 'No (GPU)',
-            'Best for': 'Speed-first users on Snapdragon phones',
+            'Best for': 'GPU execution on Snapdragon phones',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~18 tok/sec (Vulkan GPU)',
             'NPU support': 'No (GPU via Vulkan)',
             'Best for': 'Open-source / F-Droid users, full GGUF access',
           },
           {
             'App': '[Layla](https://www.layla-network.ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~14 tok/sec (CPU)',
             'NPU support': 'No',
             'Best for': 'Beginners, curated model downloads',
           },
           {
             'App': '[Ollama via Termux](https://ollama.com)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~10 tok/sec (CPU)',
             'NPU support': 'No (CPU-only in standard Termux build)',
             'Best for': 'Power users, API access, tool use',
           },
           {
             'App': '[Private AI](https://play.google.com/store/apps/details?id=us.valkon.privateai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~13 tok/sec (CPU)',
             'NPU support': 'No',
             'Best for': 'Privacy-first users',
           },
           {
             'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~16 tok/sec (CPU/Vulkan)',
             'NPU support': 'No (GPU via Vulkan)',
             'Best for': 'Most users — best UI + full GGUF ecosystem',
           },
           {
             'App': '[MemoryAI](/power-local-llm/memoryai-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Not measured',
-            'NPU support': 'Not tested',
-            'Best for': 'Documents, editable memory, Kid Mode (added after the benchmarks)',
+            'NPU support': '—',
+            'Best for': 'Documents, editable memory, Kid Mode',
           },
           {
             'App': '[Laria](/power-local-llm/laria-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Not measured',
-            'NPU support': 'Not tested',
+            'NPU support': '—',
             'Best for': 'Local models plus cloud endpoints (paid app)',
           },
           {
             'App': '[Mobile LM Server](/power-local-llm/chaterminal-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Not measured',
-            'NPU support': 'Not tested',
+            'NPU support': '—',
             'Best for': 'Local API server on the phone (ads, in-app purchases)',
           },
           {
             'App': '[On Device LLM](/power-local-llm/on-device-llm-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Not measured',
-            'NPU support': 'Not tested',
+            'NPU support': '—',
             'Best for': 'Simple offline chat (no update since 11 Sep 2026)',
           },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'On Pixel 9 Pro (Tensor G4), remove MLC Chat from the top — all six apps run CPU-only there, and PocketPal AI and Maid pull ahead on UI quality. MLC Chat\'s speed lead does not carry over to Tensor G4 in our figures.',
-          },
-          {
-            type: 'warning',
-            text: 'Layla and Private AI tok/sec figures are CPU-path estimates for Phi-4 Mini Q4_K_M. Actual speeds vary with thermal state — sustained inference on a warm phone can drop 20–30% from the cold-start figure.',
+            text: 'On Pixel 9 Pro (Tensor G4), put PocketPal AI or Maid first — all six apps run CPU-only there, so MLC Chat\'s GPU execution does not apply.',
           },
         ],
       },
@@ -241,25 +225,25 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'plain-terms',
-            text: 'Choose MLC Chat if you have a Snapdragon 8 Elite phone and want the fastest possible inference and accept a sideloaded APK with no update since September 2024. Choose PocketPal AI if you want the best overall app with the widest model support and the most polished UI. Choose Ollama via Termux if you want a full local AI API on your phone and are comfortable with a terminal. Choose Maid if you want a fully open-source, F-Droid-distributed option with no Google dependency. Choose Layla if you are new to local AI and want curated model downloads. Choose Private AI if data privacy and minimal permissions are your primary concern.',
+            text: 'Choose MLC Chat if you have a Snapdragon 8 Elite phone and want inference on the GPU and accept a sideloaded APK with no update since September 2024. Choose PocketPal AI if you want the best overall app with the widest model support and the most polished UI. Choose Ollama via Termux if you want a full local AI API on your phone and are comfortable with a terminal. Choose Maid if you want a fully open-source, F-Droid-distributed option with no Google dependency. Choose Layla if you are new to local AI and want curated model downloads. Choose Private AI if data privacy and minimal permissions are your primary concern.',
           },
         ],
         items: [
           '**Snapdragon 8 Elite phone (S25 Ultra, OnePlus 13):** Start with MLC Chat only if you accept a sideloaded APK with no update since September 2024; otherwise start with PocketPal AI. If you need models not in MLC Chat\'s library, add PocketPal AI as your second app — it covers the full GGUF ecosystem with Vulkan-accelerated inference.',
-          '**Pixel 9 Pro (Tensor G4):** MLC Chat\'s speed lead disappears — PocketPal AI is the top pick for UI quality and model breadth. MLC Chat drops to CPU-only on Tensor G4, removing its speed advantage.',
+          '**Pixel 9 Pro (Tensor G4):** PocketPal AI is the top pick for UI quality and model breadth. MLC Chat runs CPU-only on Tensor G4, so its GPU execution does not apply there.',
           '**Any Android, customization-first:** Ollama via Termux + a chat front-end that connects to the local Ollama server is the most capable setup. Requires ~30 minutes of terminal work but gives OpenAI-compatible API, tool use, and access to the full Ollama model library.',
           '**De-Googled / privacy phone:** Maid from F-Droid. Works on GrapheneOS, CalyxOS, and other de-Googled builds. No Play Services dependency.',
-          '**Documents, a memory you can edit, or a child using the phone:** MemoryAI (added after the benchmarks, not measured here). Free and offline, with a PIN-locked Kid Mode; the stores list 4 GB+ RAM.',
-          '**Local models and cloud endpoints in one paid app:** Laria (added after the benchmarks, not measured here). Read its content and age-rating notes first.',
-          '**A local OpenAI- or Ollama-style API on the phone:** Mobile LM Server (added after the benchmarks, not measured here). Expect ads and in-app purchases.',
-          '**A simple free offline chat with built-in models:** On Device LLM (added after the benchmarks, not measured here). It is a version 1.0 app with no update since 11 September 2026, so it may be unmaintained.',
+          '**Documents, a memory you can edit, or a child using the phone:** MemoryAI. Free and offline, with a PIN-locked Kid Mode; the stores list 4 GB+ RAM.',
+          '**Local models and cloud endpoints in one paid app:** Laria. Read its content and age-rating notes first.',
+          '**A local OpenAI- or Ollama-style API on the phone:** Mobile LM Server. Expect ads and in-app purchases.',
+          '**A simple free offline chat with built-in models:** On Device LLM. It is a version 1.0 app with no update since 11 September 2026, so it may be unmaintained.',
           '**8 GB RAM phone:** Any of the six apps with Qwen3 1.7B or SmolLM2 1.7B. PocketPal AI handles model storage most gracefully on constrained devices.',
           '**Samsung Galaxy (any model):** Be aware of Samsung\'s aggressive background kill. Lock the AI app in the recent apps tray and whitelist it in Device Care → Battery → Sleeping apps to prevent mid-inference termination.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'If you have a Snapdragon phone and primarily want offline chat, run both MLC Chat (for speed on short sessions) and PocketPal AI (for longer-form work with models not available in MLC Chat\'s library). They coexist fine and use separate model storage.',
+            text: 'If you have a Snapdragon phone and primarily want offline chat, run both MLC Chat (for GPU inference in short sessions) and PocketPal AI (for longer-form work with models not available in MLC Chat\'s library). They coexist fine and use separate model storage.',
           },
         ],
       },
@@ -267,42 +251,38 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Chipset Comparison: Snapdragon vs MediaTek vs Tensor',
         content:
-          '**Snapdragon 8 Elite is the most capable chipset for local LLM inference on Android in 2026 — MLC Chat running on its GPU was the fastest result in our test.** Tensor G4 and MediaTek Dimensity 9400 run all six apps in CPU or Vulkan-GPU mode only.',
+          '**Snapdragon 8 Elite is the most capable chipset for local LLM inference on Android in 2026 — MLC Chat can run models on its GPU.** Tensor G4 and MediaTek Dimensity 9400 run all six apps in CPU or Vulkan-GPU mode only.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On the Snapdragon 8 Elite, MLC Chat running on the GPU reached about 1.6–2.2× the Phi-4 Mini speed of the CPU-only apps; none of the six apps uses the NPU.',
+            text: 'On the Snapdragon 8 Elite, MLC Chat runs models on the GPU; none of the six apps uses the NPU.',
           },
         ],
-        columns: ['Chipset', 'Found in', 'NPU for third-party apps', 'Best inference path', 'Phi-4 Mini speed (est.)'],
+        columns: ['Chipset', 'Found in', 'NPU for third-party apps', 'Best inference path', ],
         rows: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Found in': 'Galaxy S25 series, OnePlus 13, Xiaomi 15 Pro',
             'NPU for third-party apps': 'Not used by the six apps',
             'Best inference path': 'GPU (MLC Chat) or Vulkan GPU (Maid, PocketPal)',
-            'Phi-4 Mini speed (est.)': '~22 tok/sec (MLC Chat, GPU) / ~16–18 tok/sec (Vulkan)',
           },
           {
             'Chipset': 'Google Tensor G4',
             'Found in': 'Pixel 9 series',
             'NPU for third-party apps': 'No — Google reserves NPU for Google apps',
             'Best inference path': 'CPU (all apps run CPU-only)',
-            'Phi-4 Mini speed (est.)': '~10–18 tok/sec (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
             'Found in': 'Xiaomi 15 Ultra, Oppo Find X8 Pro, Vivo X200 Pro',
             'NPU for third-party apps': 'Limited — MediaTek APU access via experimental NNAPI path',
             'Best inference path': 'Vulkan GPU (best third-party option); NNAPI experimental',
-            'Phi-4 Mini speed (est.)': '~14–18 tok/sec (Vulkan) / ~12 tok/sec (CPU)',
           },
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Found in': 'Galaxy S24 series, OnePlus 12',
             'NPU for third-party apps': 'Not used by the six apps',
             'Best inference path': 'Vulkan GPU or CPU',
-            'Phi-4 Mini speed (est.)': '~12–15 tok/sec (Vulkan)',
           },
         ],
         callouts: [
@@ -312,7 +292,7 @@ snippetBlocks: [
           },
           {
             type: 'tip',
-            text: 'MediaTek Dimensity 9400 phones benefit from Vulkan GPU support in Maid and PocketPal AI. If you have a Xiaomi 15 Ultra or Oppo Find X8 Pro, enable Vulkan in the app settings for a 30–40% speed improvement over the CPU path.',
+            text: 'MediaTek Dimensity 9400 phones benefit from Vulkan GPU support in Maid and PocketPal AI. If you have a Xiaomi 15 Ultra or Oppo Find X8 Pro, enable Vulkan in the app settings to use the GPU instead of the CPU path.',
           },
         ],
       },
@@ -320,10 +300,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Warning: the MLC Chat app has had no update since 26 September 2024 (over two years ago), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.** **MLC Chat (Machine Learning Compilation Chat) was the fastest Android local LLM app in our Snapdragon 8 Elite test.** Developed by the MLC AI team, it compiles models using the MLCC framework and runs them on the phone\'s GPU; its Android docs do not describe NPU use.',
+          '**⚠️ Warning: the MLC Chat app has had no update since 26 September 2024 (over two years ago), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.** **MLC Chat (Machine Learning Compilation Chat) is the MLC AI team\'s Android app for running models on the phone GPU.** It compiles models using the MLCC framework and runs them on the GPU; its Android docs do not describe NPU use.',
         items: [
           '**Model library:** Curated — MLC Chat ships a set of pre-compiled models optimized for mobile (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). Custom model import is available but requires the MLC compile toolchain — not a casual one-tap process.',
-          '**GPU use:** Runs on the mobile GPU, per MLC\'s Android docs; no NPU path is documented. Benchmarked at ~40 tok/sec for Qwen3 1.7B and ~22 tok/sec for Phi-4 Mini on the S25 Ultra — compared to ~8–16 tok/sec CPU-only on the same hardware.',
+          '**GPU use:** Runs on the mobile GPU, per MLC\'s Android docs; no NPU path is documented.',
           '**UI quality:** Clean, functional, minimal. Chat interface only — no system prompt editor, no character cards, no multi-model switching. Suited for focused chat tasks, not power-user configuration.',
           '**Android share sheet:** Not supported. Cannot receive text from other apps via the standard share sheet.',
           '**Offline reliability:** Excellent. Once a model is compiled and cached, MLC Chat does not need a network connection to chat. Background process is stable compared to some llama.cpp-based apps.',
@@ -333,7 +313,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'MLC Chat\'s model library is curated and compiled. If you need a model not in the official library (e.g., a fine-tuned Mistral Small or a domain-specific model), MLC Chat cannot help — use PocketPal AI or Maid for arbitrary GGUF support. MLC Chat is a speed tool, not a flexibility tool.',
+            text: 'MLC Chat\'s model library is curated and compiled. If you need a model not in the official library (e.g., a fine-tuned Mistral Small or a domain-specific model), MLC Chat cannot help — use PocketPal AI or Maid for arbitrary GGUF support. MLC Chat is a focused tool, not a flexibility tool.',
           },
         ],
       },
@@ -344,7 +324,7 @@ snippetBlocks: [
           '**Maid is the fully open-source, F-Droid-first Android local LLM app — built with Flutter, using llama.cpp as its inference backend, and distributed without Google Play dependency.** It supports direct GGUF import from the file manager, Vulkan GPU acceleration on compatible devices, and runs on de-Googled Android builds (GrapheneOS, CalyxOS).',
         items: [
           '**Model library:** Unrestricted. Any GGUF model file can be imported via Android\'s file manager or downloaded via URL. This includes models not on Hugging Face or not in curated app libraries.',
-          '**NPU utilization:** Vulkan GPU path on compatible devices — not an NPU. On Snapdragon 8 Elite, Vulkan delivers ~18 tok/sec for Phi-4 Mini, compared to ~22 tok/sec with MLC Chat.',
+          '**NPU utilization:** Vulkan GPU path on compatible devices — not an NPU.',
           '**UI quality:** Functional but less polished than PocketPal AI or Layla. System prompt editor, temperature controls, and basic chat history management are present. Character-card support is limited.',
           '**Android share sheet:** Not supported.',
           '**Offline reliability:** Excellent — llama.cpp-based inference is stable. Background limits from OEM ROMs (Samsung, OnePlus) still apply.',
@@ -365,7 +345,7 @@ snippetBlocks: [
           '**Layla is the most beginner-accessible Android local LLM app — it abstracts model management behind a curated download flow, requires no terminal, and presents a polished chat interface without exposing inference settings.** The trade-off is a smaller model selection and CPU-only inference.',
         items: [
           '**Model library:** Curated, smaller set. Layla provides a managed download experience — select a model from the in-app library and it downloads and configures automatically. Custom GGUF import is not a primary feature.',
-          '**NPU utilization:** CPU path only — no GPU or NPU. This puts Layla behind the GPU-based apps on Snapdragon 8 Elite (~14 tok/sec for Phi-4 Mini), though ahead of Private AI and Ollama, and consistent across all Android chipsets.',
+          '**NPU utilization:** CPU path only — no GPU or NPU. Consistent across all Android chipsets.',
           '**UI quality:** Highest of the six apps for first-time users. Chat-focused interface with clear conversation management, no settings overload, and smooth model switching.',
           '**Android share sheet:** Supported — Layla can receive text from other apps via the Android share sheet, making it one of two apps in this guide that integrate into the standard Android sharing workflow.',
           '**Offline reliability:** Good. Fully offline once model is downloaded. Less susceptible to background kills because it is not running a local server process (unlike Ollama via Termux).',
@@ -394,7 +374,7 @@ snippetBlocks: [
         ],
         items: [
           '**Model library:** Unlimited — the full Ollama model library is available via `ollama pull [model-name]`. This is the widest model access of any app in this guide.',
-          '**NPU utilization:** CPU-only in the standard Ollama ARM64 build. No Vulkan GPU or NPU support in the standard Termux configuration. This makes Ollama the slowest in raw tok/sec (~10 tok/sec for Phi-4 Mini on S25 Ultra).',
+          '**NPU utilization:** CPU-only in the standard Ollama ARM64 build. No Vulkan GPU or NPU support in the standard Termux configuration.',
           '**Tool use and function calling:** Supported — Ollama on Android handles tool use the same way it does on desktop. Connect any tool-use-capable frontend to localhost:11434.',
           '**Android share sheet:** Not directly supported. Workaround: use Termux:Widget shortcut to pipe clipboard content to `ollama run [model]`.',
           '**Background reliability:** Problematic on Samsung and OnePlus without battery optimization whitelist. Create a Termux:Widget shortcut for `ollama serve` and lock Termux in the recent apps tray. Samsung One UI requires explicitly disabling "Sleeping Apps" for Termux.',
@@ -403,7 +383,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Ollama via Termux on a phone will be noticeably slower than Ollama on a desktop — ~10 tok/sec on Phi-4 Mini on the S25 Ultra vs 60+ tok/sec on an RTX 4090. Use it for convenience (offline pocket API, quick queries away from the desk) not for performance. For large-model quality on mobile, remote connection to a home machine running Ollama via Open WebUI in Chrome remains the better option.',
+            text: 'Ollama via Termux on a phone will be noticeably slower than Ollama on a desktop. Use it for convenience (offline pocket API, quick queries away from the desk) not for performance. For large-model quality on mobile, remote connection to a home machine running Ollama via Open WebUI in Chrome remains the better option.',
           },
           {
             type: 'tip',
@@ -418,7 +398,7 @@ snippetBlocks: [
           '**Private AI is an Android local LLM app aimed at privacy-minded users who want on-device inference and a simple non-technical setup.** No independent audit of its network behaviour is cited here, so check the Google Play Data safety card and permission list before trusting it with sensitive text.',
         items: [
           '**Model library:** Curated set of models. No access to arbitrary Hugging Face repos — trades flexibility for a narrower selection.',
-          '**NPU utilization:** CPU path only. Consistent across all chipsets at ~13 tok/sec on Phi-4 Mini (S25 Ultra).',
+          '**NPU utilization:** CPU path only. Consistent across all chipsets.',
           '**UI quality:** Clean, minimal. Chat-focused with conversation export. Lacks advanced configuration options (temperature, top-p, system prompts) — intentionally simplified.',
           '**Android share sheet:** Not supported.',
           '**Offline use:** Intended to run offline once the model is downloaded; test it in airplane mode on your own phone.',
@@ -439,7 +419,7 @@ snippetBlocks: [
           '**PocketPal AI is the best all-around Android local LLM app for most users in 2026.** It combines the full GGUF model ecosystem (any model from Hugging Face), Vulkan GPU acceleration, the most polished native mobile UI of the six apps, direct Android share sheet support, and correct handling of Android storage — a combination no other single app in this guide matches.',
         items: [
           '**Model library:** Full GGUF ecosystem — browse and download directly from Hugging Face inside the app, or import local GGUF files. This covers the same breadth as Maid while adding a curated discovery interface.',
-          '**NPU utilization:** Vulkan GPU path on compatible devices. On Snapdragon 8 Elite, delivers ~16 tok/sec on Phi-4 Mini — behind MLC Chat (~22 tok/sec) but ahead of all CPU-only apps on the same device.',
+          '**NPU utilization:** Vulkan GPU path on compatible devices.',
           '**UI quality:** Best native mobile UI of the six apps. Gesture navigation, conversation management, system prompt editor, model benchmarking, and a per-model settings panel. Built with React Native + llama.rn.',
           '**Android share sheet:** Supported — PocketPal AI and Layla are the only two apps in this guide that integrate into Android\'s share sheet. Select text in any app → Share → PocketPal AI.',
           '**Offline reliability:** Excellent. No background server process (unlike Ollama via Termux) — inference runs in-process, avoiding Android background-kill issues that affect server-based approaches.',
@@ -455,9 +435,9 @@ snippetBlocks: [
       },
       memoryAI: {
         id: 'memoryai',
-        title: 'MemoryAI: Offline Chat with Editable Memory (Not Benchmarked)',
+        title: 'MemoryAI: Offline Chat with Editable Memory',
         content:
-          '**MemoryAI is a free offline chat app for Android with document Q&A, an editable on-device memory and a PIN-locked Kid Mode.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
+          '**MemoryAI is a free offline chat app for Android with document Q&A, an editable on-device memory and a PIN-locked Kid Mode.**',
         items: [
           '**Model library:** Models download inside the app (0.3–4 GB each), and custom GGUF files can be imported from Hugging Face. It uses two inference engines: llama.cpp and Google\'s LiteRT.',
           '**Features:** Document Q&A, an Agent Memory you can open, edit and delete, hands-free voice (the developer’s manual says Android dictation may work online) and read-aloud, image understanding with vision models, and a Kid Mode locked behind a parent PIN.',
@@ -468,18 +448,18 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'The details above come from the store listings, the privacy policy and the developer, who reviewed our write-up; we have not timed MemoryAI on our test phones. Full notes: [MemoryAI review](/power-local-llm/memoryai-review).',
+            text: 'The details above come from the store listings, the privacy policy and the developer, who reviewed our write-up; PromptQuorum has not tested MemoryAI. Full notes: [MemoryAI review](/power-local-llm/memoryai-review).',
           },
         ],
       },
       laria: {
         id: 'laria',
-        title: 'Laria: Paid Local and Cloud Model Assistant (Not Benchmarked)',
+        title: 'Laria: Paid Local and Cloud Model Assistant',
         content:
-          '**Laria is a paid Android assistant that mixes downloadable local models with optional cloud endpoints.** It was added after the main comparison, so it is not in the speed numbers.',
+          '**Laria is a paid Android assistant that mixes downloadable local models with optional cloud endpoints.**',
         items: [
           '**Models and endpoints:** Downloads local models (Gemma, Granite, Qwen, Phi, SmolLM, Mistral and others, in LiteRT, ONNX and GGUF builds, per the developer) and can also connect to cloud and server endpoints such as OpenAI, Anthropic, Gemini, OpenRouter, Ollama and LM Studio, so not everything stays on the phone.',
-          '**Features:** Chat with image input and voice. The model scores on the developer\'s page come from its own benchmark runs, not ours.',
+          '**Features:** Chat with image input and voice. The model scores on the developer\'s page come from the developer\'s own benchmark runs.',
           '**Price and update:** Paid install ($3.99 on the US Play store on December 13, 2026; other storefronts price it locally). Last updated 12 November 2026, 1K+ downloads. No version number is published.',
           '**Privacy and content:** The developer\'s privacy notice says nothing is collected when a local model is used, but the Play Data safety card also lists location as possibly shared. Closed source. Sample replies on the developer\'s model page include sexually explicit companion-style text, and Play shows a Teen rating.',
           '**Install path:** Google Play Store.',
@@ -487,15 +467,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'The details above come from the Play listing and the developer\'s pages; we have not opened Laria on our test phones. Full notes: [Laria review](/power-local-llm/laria-review).',
+            text: 'The details above come from the Play listing and the developer\'s pages; PromptQuorum has not tested Laria. Full notes: [Laria review](/power-local-llm/laria-review).',
           },
         ],
       },
       mobileLMServer: {
         id: 'mobile-lm-server',
-        title: 'Mobile LM Server: Local API Server on Your Phone (Not Benchmarked)',
+        title: 'Mobile LM Server: Local API Server on Your Phone',
         content:
-          '**Mobile LM Server (Play title "Mobile LM Server - Local AI") runs models on the phone and offers an OpenAI- and Ollama-compatible API server.** It was added after the main comparison, so it is not in the speed numbers.',
+          '**Mobile LM Server (Play title "Mobile LM Server - Local AI") runs models on the phone and offers an OpenAI- and Ollama-compatible API server.**',
         items: [
           '**Engines and API:** LiteRT-LM and llama.cpp (GGUF) engines, an OpenAI- and Ollama-compatible API server and optional hybrid routing to the cloud, per the listing.',
           '**Cost and ads:** Free install, but Play labels it "Contains ads" and "In-app purchases"; what the purchases unlock is not documented.',
@@ -506,15 +486,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'The details above come from the Play listing and the developer\'s privacy policy; we have not opened Mobile LM Server on our test phones. Full notes: [Mobile LM Server review](/power-local-llm/chaterminal-review).',
+            text: 'The details above come from the Play listing and the developer\'s privacy policy; PromptQuorum has not tested Mobile LM Server. Full notes: [Mobile LM Server review](/power-local-llm/chaterminal-review).',
           },
         ],
       },
       onDeviceLLM: {
         id: 'on-device-llm',
-        title: 'On Device LLM: Simple Offline Chat with Built-in Models (Not Benchmarked)',
+        title: 'On Device LLM: Simple Offline Chat with Built-in Models',
         content:
-          '**On Device LLM (Play title "Local LLM", by Feather AI) is a free Android chat app with seven built-in models and an optional local API.** It was added after the main comparison, so it is not in the speed numbers.',
+          '**On Device LLM (Play title "Local LLM", by Feather AI) is a free Android chat app with seven built-in models and an optional local API.**',
         items: [
           '**Models:** Seven built-in models plus a pasted GGUF link; downloads come from Hugging Face by default. The inference engine is not named.',
           '**Local API:** An optional OpenAI-compatible API on port 11434, off by default and without authentication.',
@@ -525,15 +505,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'The details above come from the Play listing and the developer\'s pages; we have not opened On Device LLM on our test phones. Full notes: [On Device LLM review](/power-local-llm/on-device-llm-review).',
+            text: 'The details above come from the Play listing and the developer\'s pages; PromptQuorum has not tested On Device LLM. Full notes: [On Device LLM review](/power-local-llm/on-device-llm-review).',
           },
         ],
       },
       conduit: {
         id: 'conduit',
-        title: 'Conduit: Client for Open WebUI and Your Own Endpoints (Not Benchmarked)',
+        title: 'Conduit: Client for Open WebUI and Your Own Endpoints',
         content:
-          '**Conduit is an Android and iPhone client for your own Open WebUI server that also connects directly to OpenAI-compatible endpoints, Ollama, OpenRouter and Hermes agents.** It was added after the main comparison, so it is not in the speed numbers.',
+          '**Conduit is an Android and iPhone client for your own Open WebUI server that also connects directly to OpenAI-compatible endpoints, Ollama, OpenRouter and Hermes agents.**',
         items: [
           '**Backends:** Open WebUI, LibreChat (beta), direct OpenAI-compatible endpoints, Ollama, OpenRouter and Hermes agents; only on iPhone, Apple\'s on-device model (iOS 26) runs on the phone itself.',
           '**Features:** Streaming chat, file and image attachments, voice input and a voice-call mode, home-screen widgets and a share sheet.',
@@ -544,15 +524,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'The details above come from the Play listing, the developer\'s website, privacy policy and GitHub repository; we have not opened Conduit on our test phones. Full notes: [Conduit review](/power-local-llm/conduit-review).',
+            text: 'The details above come from the Play listing, the developer\'s website, privacy policy and GitHub repository; PromptQuorum has not tested Conduit. Full notes: [Conduit review](/power-local-llm/conduit-review).',
           },
         ],
       },
       skales: {
         id: 'skales',
-        title: 'Skales: Agent App for Desktop and Phone (Not Benchmarked)',
+        title: 'Skales: Agent App for Desktop and Phone',
         content:
-          '**Skales is a proprietary AI agent app for Windows, Mac, Linux, Android and iPhone; its mobile app is available on Google Play.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
+          '**Skales is a proprietary AI agent app for Windows, Mac, Linux, Android and iPhone; its mobile app is available on Google Play.**',
         items: [
           '**What it does:** The maker describes an agent that plans and carries out multi-step tasks with tools and memory, using a model you choose. The phone app runs on its own or pairs with the desktop by QR code over an end-to-end encrypted relay, and the mobile page says it can also run a model on the device. We did not verify any of this.',
           '**Models:** For the Skales app as a whole, the maker names a free trial model, your own provider keys, Skales Local, Ollama and LM Studio; which of these the phone app supports was not checked.',
@@ -563,15 +543,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'The details above come from the developer\'s website, privacy notice, licence and GitHub repository; we have not opened Skales on our test phones. Full notes: [Skales review](/power-local-llm/skales-review).',
+            text: 'The details above come from the developer\'s website, privacy notice, licence and GitHub repository; PromptQuorum has not tested Skales. Full notes: [Skales review](/power-local-llm/skales-review).',
           },
         ],
       },
       prefy: {
         id: 'prefy',
-        title: 'Prefy: Closed-Beta Agent Workspace with an Android APK (Not Benchmarked)',
+        title: 'Prefy: Closed-Beta Agent Workspace with an Android APK',
         content:
-          '**Prefy is a multi-model agent workspace whose Android version is a signed APK or a web app in Chrome, alongside apps for Mac, Windows and Linux.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
+          '**Prefy is a multi-model agent workspace whose Android version is a signed APK or a web app in Chrome, alongside apps for Mac, Windows and Linux.**',
         items: [
           '**What it does:** The maker describes agents that share one editable memory, 40+ connectors and approval steps before they send, book or pay, synced with the desktop apps and a Telegram bot. We did not verify any of this.',
           '**Models:** The phone app is a client of the workspace. The maker lists Claude, Codex, Gemini, Grok, Cursor (renamed Grok Build) and local Ollama as providers and describes Ollama for desktop and Linux setups, so running a model on the phone itself is not documented.',
@@ -582,14 +562,14 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'The details above come from the maker\'s website, privacy policy and changelog; we have not opened Prefy on our test phones. Full notes: [Prefy review](/power-local-llm/prefy-review).',
+            text: 'The details above come from the maker\'s website, privacy policy and changelog; PromptQuorum has not tested Prefy. Full notes: [Prefy review](/power-local-llm/prefy-review).',
           },
         ],
       },
       zero1llm: {
         id: 'zero1llm',
-        title: 'Zero1LLM: Local AI With Desktop Connection (Not Benchmarked)',
-        content: '**Zero1LLM is a proprietary local AI app whose Android version is on Google Play, alongside desktop apps for Windows, Mac and Linux.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
+        title: 'Zero1LLM: Local AI With Desktop Connection',
+        content: '**Zero1LLM is a proprietary local AI app whose Android version is on Google Play, alongside desktop apps for Windows, Mac and Linux.**',
         items: [
           '**What it does:** According to the Play listing, it runs supported models on the phone, connects to Zero1LLM on your Mac or PC, or uses cloud providers, and offers web search with sources and file attachments.',
           '**Price:** The maker lists a Free tier with the mobile app included; paid plans start at $15 a month.',
@@ -599,15 +579,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'The details above come from the Play listing and the maker\'s website and privacy policy; we have not opened Zero1LLM on our test phones. Full notes: [Zero1LLM review](/power-local-llm/zero1llm-review).',
+            text: 'The details above come from the Play listing and the maker\'s website and privacy policy; PromptQuorum has not tested Zero1LLM. Full notes: [Zero1LLM review](/power-local-llm/zero1llm-review).',
           },
         ],
       },
       kelivo: {
         id: 'kelivo',
-        title: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)',
+        title: 'Kelivo: Chat Client for Your Own API Keys and Endpoints',
         content:
-          '**Kelivo is an Android, iPhone and desktop chat client that connects to your own API keys and OpenAI-compatible endpoints instead of running models on the phone.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
+          '**Kelivo is an Android, iPhone and desktop chat client that connects to your own API keys and OpenAI-compatible endpoints instead of running models on the phone.**',
         items: [
           '**Backends:** Your own API keys, ChatGPT, Grok or Kimi Code sign-in and any OpenAI-compatible endpoint, including self-hosted models; Kelivo does not run the models itself.',
           '**Features:** Chat with web search, MCP servers, skills, long-term memory, image and document input, speech input and output, and workspaces where the model can edit files in a Linux sandbox on the phone.',
@@ -624,9 +604,9 @@ snippetBlocks: [
       },
       synaplan: {
         id: 'synaplan',
-        title: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)',
+        title: 'Synaplan: Phone Client for the Hosted Service or Your Own Server',
         content:
-          '**Synaplan is an Android app that is a client for a Synaplan server: [by default the service hosted by the maker](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, or your own self-hosted instance.** It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+          '**Synaplan is an Android app that is a client for a Synaplan server: [by default the service hosted by the maker](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, or your own self-hosted instance.**',
         items: [
           '**Where your text goes:** With the default setting, chats and uploaded files go to the maker’s hosted service. You can point the app at your own server; whether text then leaves that server depends on the model set there (local through Ollama, or a cloud provider). Neither store listing describes a model that runs on the phone.',
           '**Features listed by the store:** Questions about your own files with sources, knowledge folders, voice input, live voice conversations and image generation.',
@@ -643,9 +623,9 @@ snippetBlocks: [
       },
       seekerclaw: {
         id: 'seekerclaw',
-        title: 'SeekerClaw: Phone Agent with a Cloud Model or Your Own Server (Not Benchmarked)',
+        title: 'SeekerClaw: Phone Agent with a Cloud Model or Your Own Server',
         content:
-          '**SeekerClaw is an open-source Android app that runs an AI agent on your phone, which you message in Telegram or Discord; [the model does not run on the phone](https://github.com/sepivip/SeekerClaw#limits).** It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+          '**SeekerClaw is an open-source Android app that runs an AI agent on your phone, which you message in Telegram or Discord; [the model does not run on the phone](https://github.com/sepivip/SeekerClaw#limits).**',
         items: [
           '**Where your text goes:** Prompts and conversation context go to the model provider you choose (Claude, OpenAI, xAI Grok, OpenRouter) or to your own OpenAI-compatible server; the README and changelog name Ollama. Chat messages travel through Telegram or Discord.',
           '**Setup order:** The [README setup steps](https://github.com/sepivip/SeekerClaw#get-started) start with a cloud provider and add a custom endpoint in Settings afterwards. The endpoint form expects a non-empty API key and warns that plain http:// sends the key unencrypted. We did not connect the app to any server.',
@@ -663,9 +643,9 @@ snippetBlocks: [
       },
       jenny: {
         id: 'jenny',
-        title: 'Jenny: Phone Agent Whose GitHub APK Can Use Your Own Model Server (Not Benchmarked)',
+        title: 'Jenny: Phone Agent Whose GitHub APK Can Use Your Own Model Server',
         content:
-          '**Jenny is a free, open-source AI agent for Android that keeps memory and files on the phone; [only the free GitHub APK can use a model server you run](https://jenny.flagdizero.com/docs/reference/local-models/), such as Ollama or LM Studio.** The app ships no model. It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+          '**Jenny is a free, open-source AI agent for Android that keeps memory and files on the phone; [only the free GitHub APK can use a model server you run](https://jenny.flagdizero.com/docs/reference/local-models/), such as Ollama or LM Studio.** The app ships no model.',
         items: [
           '**Two builds, one name:** The [Google Play app of the same name](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=en) is a subscription with a 3-day trial and then a monthly plan. Its [privacy policy](https://jenny.flagdizero.com/play/privacy/en/) says requests go through the maker\'s server and a routing service to a zero-data-retention model provider.',
           '**Where your text goes (GitHub build):** With your own server or your own API key, the model provider you choose receives messages, tool results and files the agent reads. The [privacy page](https://jenny.flagdizero.com/privacy/) says there is no Jenny account or server. Web searches go to Bing when the agent uses the search tool, and the app checks GitHub daily for updates.',
@@ -683,9 +663,9 @@ snippetBlocks: [
       },
       nobodywhoChat: {
         id: 'nobodywho-chat',
-        title: 'NobodyWho Chat: Offline Chat That Still Sends Crash Data (Not Benchmarked)',
+        title: 'NobodyWho Chat: Offline Chat That Still Sends Crash Data',
         content:
-          '**NobodyWho Chat is a free, open-source Android app that runs a downloaded model on the phone, listed as [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+          '**NobodyWho Chat is a free, open-source Android app that runs a downloaded model on the phone, listed as [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).**',
         items: [
           '**Models and features:** The [maker post](https://www.nobodywho.ai/posts/nobodywho-chat-app) names Gemma 4, Ministral, Granite, LFM and Qwen among the models you download inside the app. The maker also describes image and audio input on multimodal models, voice features and tool calling on selected models. The model list the app reads offered chat models of roughly 0.5 to 3.8 GB when checked.',
           '**Where your text goes:** According to the [privacy policy](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), conversations are processed and stored on the phone. Anonymous crash reports and performance data for a sample of sessions go to the diagnostics service Sentry; they include the error type, app and OS version, device model and model name, not your messages. The policy describes no switch for these reports. Google Play lists app information and performance data as collected and possibly shared.',
@@ -703,9 +683,9 @@ snippetBlocks: [
       },
       privateAiModels: {
         id: 'private-ai-models',
-        title: 'Private AI Models (formerly Personal LLM): Offline Chat with Ads in the Free Version (Not Benchmarked)',
+        title: 'Private AI Models (formerly Personal LLM): Offline Chat with Ads in the Free Version',
         content:
-          '**Private AI Models, formerly Personal LLM, is a free Android app that, according to its maker, runs open models on the phone itself, listed on [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** The free version shows ads. It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+          '**Private AI Models, formerly Personal LLM, is a free Android app that, according to its maker, runs open models on the phone itself, listed on [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** The free version shows ads.',
         items: [
           '**Models and features:** The [official site](https://llm.chinesepowered.com/) and store listings describe Qwen 3.5, Gemma 4, GLM 4.6V Flash and Ministral 3 in the model catalogue, plus loading any GGUF file from a URL. They also describe searching attached PDF, text or Markdown files on the phone, image input with an add-on file, on-device read-aloud and a built-in speed test.',
           '**Where your text goes:** According to the [privacy policy](https://llm.chinesepowered.com/privacy.html), conversations stay on the device and are not collected; the exception it names is an answer you choose to report. Models are downloaded from Hugging Face or ModelScope, which see your IP address. Anonymous event counts and cleaned error messages go to PostHog and can be switched off in Settings; RevenueCat handles purchase records.',
@@ -743,7 +723,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Do not rely on Android\'s default background behavior for any local LLM app. On Samsung and OnePlus devices, the default policy will interrupt long inference sessions (>2 minutes) unless you explicitly whitelist the app in battery optimization settings. This is the number one cause of "the app stopped mid-response" reports for every app in this guide.',
+            text: 'Do not rely on Android\'s default background behavior for any local LLM app. On Samsung and OnePlus devices, the default policy will interrupt long inference sessions unless you explicitly whitelist the app in battery optimization settings. This is a common cause of "the app stopped mid-response" reports for every app in this guide.',
           },
         ],
       },
@@ -803,8 +783,8 @@ snippetBlocks: [
         content: '**Most failures with Android local LLM apps come from four avoidable mistakes.**',
         items: [
           '**Installing Termux from the Play Store.** The Play Store version of Termux is outdated (Termux stopped updating it in 2020). The current maintained build is on F-Droid. `pkg install curl` and `pkg install ollama` both fail on the Play Store Termux version.',
-          '**Expecting Snapdragon speeds on a Pixel phone.** Google\'s Tensor G4 NPU is not accessible to third-party apps. All six apps run CPU-only on every Pixel model. MLC Chat\'s speed lead was measured on Snapdragon 8 Elite and does not transfer to Pixel.',
-          '**Skipping battery optimization whitelist on Samsung.** Galaxy phones kill background processes aggressively. A generation that takes more than 90 seconds will likely be interrupted by the background-kill policy unless Termux or the LLM app is explicitly whitelisted.',
+          '**Expecting Snapdragon speeds on a Pixel phone.** Google\'s Tensor G4 NPU is not accessible to third-party apps. All six apps run CPU-only on every Pixel model.',
+          '**Skipping battery optimization whitelist on Samsung.** Galaxy phones kill background processes aggressively. A long generation can be interrupted by the background-kill policy unless Termux or the LLM app is explicitly whitelisted.',
           '**Downloading models too large for the device.** A 7B Q4_K_M model (~4.7 GB) requires ~6 GB of available RAM. On a 12 GB phone with system overhead, this is tight. On an 8 GB phone, it will OOM-kill the app mid-generation. Use Phi-4 Mini (3.8B, ~2.7 GB) on 10–12 GB devices; on 8 GB it is tight, so use Qwen3 1.7B (~1.1 GB) there and below.',
           '**Assuming storage in Downloads is accessible.** Most local LLM apps store model files in private app storage (`/data/user/0/[app-package]/`), which is not browsable from the file manager without root. If you download a GGUF to the Downloads folder expecting the app to find it, it will not — use the app\'s built-in import function or point to the correct path in settings.',
           '**Running two inference apps simultaneously.** Each app loads the model into RAM. Two 3B models on a 12 GB phone leaves ~5 GB for the OS, which triggers kills. If you use both MLC Chat and PocketPal AI, close one before opening the other.',
@@ -831,7 +811,7 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Can a Pixel 9 Pro run a 7B model?',
-            a: 'Yes, the Pixel 9 Pro has 16 GB RAM — enough headroom to run a 7B Q4_K_M model (~4.7 GB model weight) with system RAM still available. Speed is ~8–10 tok/sec at that size (CPU-only on Tensor G4). Use PocketPal AI or Maid with a 7B GGUF for this use case. For real-time conversation speed, stick to Phi-4 Mini (3.8B, ~10–18 tok/sec) on the Pixel 9 Pro.',
+            a: 'Yes, the Pixel 9 Pro has 16 GB RAM — enough headroom to run a 7B Q4_K_M model (~4.7 GB model weight) with system RAM still available. It runs CPU-only on Tensor G4. Use PocketPal AI or Maid with a 7B GGUF for this use case. For real-time conversation, stick to the smaller Phi-4 Mini (3.8B) on the Pixel 9 Pro.',
           },
           {
             q: 'Do these apps use the Snapdragon NPU?',
@@ -839,7 +819,7 @@ snippetBlocks: [
           },
           {
             q: 'Can I run local AI on a Samsung Galaxy S22?',
-            a: 'Yes, on 8 GB RAM variants. The Galaxy S22 runs Snapdragon 8 Gen 1 (or Exynos 2200 in some regions). PocketPal AI and Maid with Qwen3 1.7B or SmolLM2 1.7B work at ~8–12 tok/sec. Phi-4 Mini (3.8B) is feasible but tight on 8 GB RAM — close all other apps first. MLC\'s demo APK is built for the Snapdragon 8 Gen 2, so MLC Chat is not verified on Snapdragon 8 Gen 1.',
+            a: 'Yes, on 8 GB RAM variants. The Galaxy S22 runs Snapdragon 8 Gen 1 (or Exynos 2200 in some regions). PocketPal AI and Maid with Qwen3 1.7B or SmolLM2 1.7B are the practical choice. Phi-4 Mini (3.8B) is feasible but tight on 8 GB RAM — close all other apps first. MLC\'s demo APK is built for the Snapdragon 8 Gen 2, so MLC Chat is not verified on Snapdragon 8 Gen 1.',
           },
           {
             q: 'Do I need to root my phone for local AI?',
@@ -892,14 +872,14 @@ snippetBlocks: [
           '[Best Local LLMs 2026](/local-llms/best-local-llms) — model authority article: which open-weight models to use across all hardware configurations.',
           '[Best Open-Source Alternatives to ChatGPT Plus](/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat, and Jan: feature comparison with ChatGPT Plus.',
           '[Best Qwen Model for Coding](/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder on Android via Termux + Ollama: feasibility and setup.',
-          '[Best Local LLM Apps for Android: Quick Picks](/prompt-bites/best-local-llm-apps-android) — just want to know which app to install? Quick comparison of MLC Chat, Pocketpal, and Termux + Ollama without the benchmarks.',
+          '[Best Local LLM Apps for Android: Quick Picks](/prompt-bites/best-local-llm-apps-android) — just want to know which app to install? Short comparison of MLC Chat, Pocketpal, and Termux + Ollama.',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Best Local LLM Apps for Android 2026: 6 Apps Tested on Real Phones',
+      headline: 'Best Local LLM Apps for Android 2026: 6 Apps Compared',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
       url: 'https://www.promptquorum.com/power-local-llm/best-local-llm-apps-android',
@@ -930,14 +910,14 @@ snippetBlocks: [
     dateModified: '2026-12-22',
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
-    title: 'Beste lokale LLM-Apps für Android 2026: 6 Apps im Vergleich auf echten Telefonen',
-    seoTitle: 'Lokale LLMs auf Android 2026: GPU-Speed, GGUF & Setup-Leitfaden',
+    title: 'Beste lokale LLM-Apps für Android 2026: 6 Apps im Vergleich',
+    seoTitle: 'Lokale LLMs auf Android 2026: GPU, GGUF & Setup-Leitfaden',
     intro:
-      '**In unserem Test auf dem Galaxy S25 Ultra war MLC Chat die schnellste Android-App für lokale LLMs — sie läuft auf dem Galaxy S25 Ultra und OnePlus 13 auf der mobilen GPU, um ~40 Token/Sek. auf Qwen3 1,7B zu erreichen, im Vergleich zu 8–16 Token/Sek. für reine CPU-Apps auf derselben Hardware. Das Android-APK hat seit dem 26. September 2024 kein Update erhalten; betrachten Sie MLC Chat daher als Tempo-Wahl, nicht als Allrounder. PocketPal AI ist die beste ausgewogene App für die meisten Nutzer: sie unterstützt jedes GGUF-Modell, hat ein poliertes natives UI und handhabt Android-Speicher korrekt. Ollama via Termux ist der Power-User-Weg — das vollständige Ollama-Ökosystem (alle Modelle, OpenAI-kompatibler API, Tool Use) auf Ihrem Telefon, auf Kosten einer Terminal-Einrichtung. Maid ist die puristische Open-Source-Wahl: über F-Droid verteilt, vollständig offline, keine Play Store-Abhängigkeit und direkter GGUF-Import. Layla ist die anfängerfreundliche Option mit kuratierter Modellauswahl. Private AI richtet sich an datenschutzbewusste Nutzer und hält die Einrichtung einfach und untechnisch. Android-Benutzer haben einen kritischen Vorteil gegenüber dem iPhone: Sideloading, Termux und die Möglichkeit, Apps von F-Droid zu installieren, geben Zugang zu Tools, die auf iOS einfach nicht verfügbar sind.** Sechs Android-Apps führen große Sprachmodelle 2026 vollständig offline aus: MLC Chat, Maid, Layla, Ollama via Termux, Private AI und PocketPal AI. Sie unterscheiden sich in der GPU-Nutzung, Modellbibliotheksbreite und Android-Integration — und die beste Wahl hängt davon ab, ob Sie Geschwindigkeit wünschen (MLC Chat auf der GPU), maximale Modellflexibilität (Ollama via Termux) oder ein poliertes natives UI (Layla oder PocketPal AI). Dieser Leitfaden vergleicht alle sechs auf dem Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4) und OnePlus 13 (Snapdragon 8 Elite) und behandelt Snapdragon vs. MediaTek APU vs. Tensor G4 Inferenz, Android-Fragmentierungsrealitäten und wie jede App Speicher, Hintergrundlimits und das Android Share Sheet handhabt. MemoryAI wurde nach dem Hauptvergleich ergänzt und nicht gemessen. Laria, Mobile LM Server und On Device LLM wurden später ergänzt und ebenfalls nicht gemessen.',
+      '**MLC Chat führt Modelle laut der Android-Dokumentation von MLC auf unterstützten Android-Telefonen auf der GPU aus. Das Android-APK hat seit dem 26. September 2024 kein Update erhalten; betrachten Sie MLC Chat daher als GPU-Option, nicht als Allrounder. PocketPal AI ist die beste ausgewogene App für die meisten Nutzer: sie unterstützt jedes GGUF-Modell, hat ein poliertes natives UI und handhabt Android-Speicher korrekt. Ollama via Termux ist der Power-User-Weg — das vollständige Ollama-Ökosystem (alle Modelle, OpenAI-kompatibler API, Tool Use) auf Ihrem Telefon, auf Kosten einer Terminal-Einrichtung. Maid ist die puristische Open-Source-Wahl: über F-Droid verteilt, vollständig offline, keine Play Store-Abhängigkeit und direkter GGUF-Import. Layla ist die anfängerfreundliche Option mit kuratierter Modellauswahl. Private AI richtet sich an datenschutzbewusste Nutzer und hält die Einrichtung einfach und untechnisch. Android-Benutzer haben einen kritischen Vorteil gegenüber dem iPhone: Sideloading, Termux und die Möglichkeit, Apps von F-Droid zu installieren, geben Zugang zu Tools, die auf iOS einfach nicht verfügbar sind.** Sechs Android-Apps führen große Sprachmodelle 2026 vollständig offline aus: MLC Chat, Maid, Layla, Ollama via Termux, Private AI und PocketPal AI. Sie unterscheiden sich in der GPU-Nutzung, Modellbibliotheksbreite und Android-Integration — und die beste Wahl hängt davon ab, ob Sie Ausführung auf der GPU wünschen (MLC Chat), maximale Modellflexibilität (Ollama via Termux) oder ein poliertes natives UI (Layla oder PocketPal AI). Dieser Leitfaden vergleicht alle sechs anhand ihrer dokumentierten Funktionen und behandelt Snapdragon vs. MediaTek APU vs. Tensor G4 Inferenz, Android-Fragmentierungsrealitäten und wie jede App Speicher, Hintergrundlimits und das Android Share Sheet handhabt.',
     metaDescription:
-      'Wie lokale LLMs wirklich auf Android laufen — Benchmarks auf S25 Ultra, Pixel 9 Pro, OnePlus 13. GPU-Geschwindigkeit, GGUF-Support, RAM-Limits. 6 Apps verglichen.',
+      'So laufen lokale LLMs auf Android: GPU-Nutzung, GGUF-Support und RAM-Grenzen. 6 Apps nach dokumentierten Funktionen verglichen.',
     twitterDescription:
-      'Android lokale KI 2026: MLC Chat erreicht ~40 Token/Sek. auf der Snapdragon-GPU. Maid bietet vollständigen GGUF-Zugriff. Ollama via Termux ist der Power-User-Weg. Vollständiger 6-App-Vergleich auf S25 Ultra, Pixel 9 Pro, OnePlus 13.',
+      'Android lokale KI 2026: PocketPal AI für die meisten, Maid für GGUF, Ollama via Termux für Power-User, MLC Chat für Ausführung auf der GPU (seit 2024 ohne App-Update).',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -969,20 +949,20 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**PocketPal AI ist für die meisten Android-Nutzer die beste App für lokale LLMs: jedes GGUF-Modell, eine ausgereifte Oberfläche und korrekter Umgang mit dem Speicher. MLC Chat war in unserem Snapdragon-8-Elite-Test am schnellsten, aber ⚠️ die App hat seit dem 26. September 2024 (seit über zwei Jahren) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen (laut MLC-Dokumentation nur als APK). Sechs Apps werden auf echten Smartphones verglichen; die weiter unten genannten Apps wurden nicht gemessen.**',
+      '**PocketPal AI ist für die meisten Android-Nutzer die beste App für lokale LLMs: jedes GGUF-Modell, eine ausgereifte Oberfläche und korrekter Umgang mit dem Speicher. MLC Chat läuft auf der GPU des Smartphones, aber ⚠️ die App hat seit dem 26. September 2024 (seit über zwei Jahren) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen (laut MLC-Dokumentation nur als APK). Sechs Apps werden anhand ihrer dokumentierten Funktionen verglichen; PromptQuorum hat sie nicht gemessen. Die Empfehlungen sind redaktionelle Einschätzungen.**',
     quickAnswerTop: {
       de: {
         question: 'Welche App ist die beste zum Ausführen lokaler KI auf Android 2026?',
         answer:
-          'In unseren Tests war MLC Chat auf Snapdragon 8 Elite-Geräten (S25 Ultra, OnePlus 13) dank Ausführung auf der GPU am schnellsten (~40 Token/Sek. auf Qwen3 1,7B), doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten. PocketPal AI ist die beste Gesamtwahl für die meisten Nutzer: breiter GGUF-Support, poliertes UI und korrektes Android-Speicher-Handling. Ollama via Termux bietet das vollständige Ollama-Ökosystem einschließlich Tool Use und einem OpenAI-kompatiblen API. Auf dem Pixel 9 Pro (Tensor G4) gibt es für Drittanbieter-Apps hier keinen NPU-Pfad — MLC Chat und PocketPal AI laufen dort beide nur auf der CPU, und liefern ~10–18 Token/Sek. auf Phi-4 Mini.',
+          'PocketPal AI ist die beste Gesamtwahl für die meisten Nutzer: breiter GGUF-Support, poliertes UI und korrektes Android-Speicher-Handling. MLC Chat führt Modelle laut der Android-Dokumentation von MLC auf der mobilen GPU aus, doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten. Ollama via Termux bietet das vollständige Ollama-Ökosystem einschließlich Tool Use und einem OpenAI-kompatiblen API. Auf dem Pixel 9 Pro (Tensor G4) gibt es für Drittanbieter-Apps hier keinen NPU-Pfad — MLC Chat und PocketPal AI laufen dort beide nur auf der CPU.',
         bullets: [
-          'MLC Chat — in unserem Test die schnellste auf Snapdragon 8 Elite auf der GPU: ~40 Token/Sek. (Qwen3 1,7B) auf Galaxy S25 Ultra. Nur als APK, seit dem 26. September 2024 ohne App-Update.',
+          'MLC Chat — führt Modelle laut der Android-Dokumentation von MLC auf der GPU des Smartphones aus. Nur als APK, seit dem 26. September 2024 ohne App-Update.',
           'PocketPal AI — beste insgesamt: GGUF-Support, poliertes UI, korrektes Android-Speicher-Handling, Hugging Face Integration.',
           'Ollama via Termux — beste für Power-User: vollständiges Ollama-Ökosystem, Tool Use, OpenAI-kompatibler API auf dem Gerät.',
           'Maid — beste Open-Source-Wahl: F-Droid-Verbreitung, keine Google Play-Abhängigkeit, direkter GGUF-Import via Dateimanager.',
           'Layla — beste für Anfänger: kuratierte Modelldownloads, einfaches Onboarding, kein Terminal erforderlich.',
           'Private AI — für datenschutzorientierte Nutzer gedacht: Chat auf dem Gerät und einfache Einrichtung.',
-          'Auf Tensor G4 (Pixel 9): NPU ist nicht für Drittanbieter-Apps verfügbar — alle sechs Apps laufen nur auf CPU, mit 10–18 Token/Sek. auf Phi-4 Mini.',
+          'Auf Tensor G4 (Pixel 9): NPU ist nicht für Drittanbieter-Apps verfügbar — alle sechs Apps laufen nur auf CPU.',
           'Android-Vorteil: Termux, F-Droid und Sideloading ermöglichen Tools, die auf dem iPhone nicht verfügbar sind — Ollama via Termux hat kein iPhone-Äquivalent.',
         ],
         updatedDate: '2026-12-22',
@@ -1000,20 +980,20 @@ snippetBlocks: [
       { label: 'Ollama via Termux', anchor: '#ollama-termux' },
       { label: 'Private AI', anchor: '#private-ai' },
       { label: 'PocketPal AI', anchor: '#pocketpal-ai' },
-      { label: 'MemoryAI: Offline-Chat mit editierbarem Gedächtnis (nicht gemessen)', anchor: '#memoryai' },
-      { label: 'Laria: kostenpflichtiger Assistent mit lokalen und Cloud-Modellen (nicht gemessen)', anchor: '#laria' },
-      { label: 'Mobile LM Server: lokaler API-Server auf dem Telefon (nicht gemessen)', anchor: '#mobile-lm-server' },
-      { label: 'On Device LLM: einfacher Offline-Chat mit integrierten Modellen (nicht gemessen)', anchor: '#on-device-llm' },
-      { label: 'Conduit: Client für Open WebUI und eigene Endpunkte (nicht gemessen)', anchor: '#conduit' },
-      { label: 'Skales: Agenten-App für Desktop und Smartphone (nicht gemessen)', anchor: '#skales' },
-      { label: 'Prefy: Agenten-Arbeitsbereich in der Closed Beta mit Android-APK (nicht gemessen)', anchor: '#prefy' },
-      { label: 'Zero1LLM: Lokale KI mit Desktop-Verbindung (nicht gemessen)', anchor: '#zero1llm' },
-      { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)', anchor: '#kelivo' },
-      { label: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)', anchor: '#synaplan' },
-      { label: 'SeekerClaw: Agent auf dem Smartphone mit Cloud-Modell oder eigenem Server (nicht gemessen)', anchor: '#seekerclaw' },
-      { label: 'Jenny: Smartphone-Agent, dessen GitHub-APK Ihren eigenen Modellserver nutzen kann (nicht gemessen)', anchor: '#jenny' },
-      { label: 'NobodyWho Chat: Offline-Chat, der trotzdem Absturzdaten sendet (nicht gemessen)', anchor: '#nobodywho-chat' },
-      { label: 'Private AI Models (früher Personal LLM): Offline-Chat mit Werbung in der Gratisversion (nicht gemessen)', anchor: '#private-ai-models' },
+      { label: 'MemoryAI: Offline-Chat mit editierbarem Gedächtnis', anchor: '#memoryai' },
+      { label: 'Laria: kostenpflichtiger Assistent mit lokalen und Cloud-Modellen', anchor: '#laria' },
+      { label: 'Mobile LM Server: lokaler API-Server auf dem Telefon', anchor: '#mobile-lm-server' },
+      { label: 'On Device LLM: einfacher Offline-Chat mit integrierten Modellen', anchor: '#on-device-llm' },
+      { label: 'Conduit: Client für Open WebUI und eigene Endpunkte', anchor: '#conduit' },
+      { label: 'Skales: Agenten-App für Desktop und Smartphone', anchor: '#skales' },
+      { label: 'Prefy: Agenten-Arbeitsbereich in der Closed Beta mit Android-APK', anchor: '#prefy' },
+      { label: 'Zero1LLM: Lokale KI mit Desktop-Verbindung', anchor: '#zero1llm' },
+      { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte', anchor: '#kelivo' },
+      { label: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server', anchor: '#synaplan' },
+      { label: 'SeekerClaw: Agent auf dem Smartphone mit Cloud-Modell oder eigenem Server', anchor: '#seekerclaw' },
+      { label: 'Jenny: Smartphone-Agent, dessen GitHub-APK Ihren eigenen Modellserver nutzen kann', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: Offline-Chat, der trotzdem Absturzdaten sendet', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (früher Personal LLM): Offline-Chat mit Werbung in der Gratisversion', anchor: '#private-ai-models' },
       { label: 'Android-Fragmentierung: Speicher, RAM und Hintergrundlimits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload- und Termux-Wege', anchor: '#sideload-paths' },
@@ -1024,21 +1004,21 @@ snippetBlocks: [
       { label: 'Weiterführende Literatur', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'Das Folien-Deck behandelt: 6 Android-Apps für lokale LLMs im Vergleich auf 3 echten Geräten (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), Geschwindigkeitsvergleich (MLC Chat ~40 Token/Sek. auf der Snapdragon-GPU), Chipset-Vergleich (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), App-Auswahlguide, Android-Hintergrundlimits-Lösungen und 6 häufige Fehler. Laden Sie das PDF als Android-KI-Referenzkarte herunter.',
+    gammaDescription: 'Das Folien-Deck behandelt: 6 Android-Apps für lokale LLMs im Vergleich anhand ihrer dokumentierten Funktionen, Chipset-Vergleich (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), App-Auswahlguide, Lösungen für Android-Hintergrundlimits und 6 häufige Fehler. Laden Sie das PDF als Android-KI-Referenzkarte herunter.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat war in unserem Snapdragon-8-Elite-Test der Geschwindigkeitsführer.** Auf der GPU liefert die App ~40 Token/Sek. auf Qwen3 1,7B und ~22 Token/Sek. auf Phi-4 Mini auf dem Galaxy S25 Ultra — bei Phi-4 Mini etwa das 1,6- bis 2,2-Fache der reinen CPU-Apps auf derselben Hardware. Die App selbst hat seit dem 26. September 2024 kein Update erhalten.',
+          '**MLC Chat ist die Wahl für Ausführung auf der GPU bei Snapdragon-Telefonen.** Die App führt Modelle laut der Android-Dokumentation von MLC auf der GPU des Smartphones aus. Die App selbst hat seit dem 26. September 2024 kein Update erhalten.',
           '**PocketPal AI ist die beste Gesamtwahl für die meisten Android-Nutzer.** Sie unterstützt das vollständige GGUF-Ökosystem, integriert sich mit Hugging Face für Modelldownloads, handhabt Android-Speicher korrekt und hat das am meisten polierte mobile-native UI unter den sechs Apps.',
           '**Ollama via Termux bringt das vollständige Ollama-Ökosystem und eine OpenAI-kompatible lokale API auf Android.** Es ist nicht die einzige App hier mit lokaler API (auch Mobile LM Server und On Device LLM nennen eine), aber der Weg zur ganzen Ollama-Modellbibliothek und zu Tool Use.',
-          '**Tensor G4 (Pixel 9 Pro) macht die NPU nicht für Drittanbieter-Apps verfügbar.** Alle sechs Apps laufen nur auf der CPU auf dem Pixel 9 Pro, mit 10–18 Token/Sek. auf Phi-4 Mini — langsamer als das äquivalente Snapdragon 8 Elite Ergebnis.',
+          '**Tensor G4 (Pixel 9 Pro) macht die NPU nicht für Drittanbieter-Apps verfügbar.** Alle sechs Apps laufen nur auf der CPU auf dem Pixel 9 Pro.',
           '**Maid ist die F-Droid / De-Googled-Wahl.** Keine Play Store-Abhängigkeit, kein Google-Konto erforderlich und direkter GGUF-Import aus dem Dateimanager. Die beste Wahl für Android-Nutzer, die Google-Dienste vermeiden.',
-          '**MemoryAI ist die Wahl für Dokumente, ein editierbares Gedächtnis oder ein Kind am Telefon (nach den Benchmarks ergänzt, daher hier nicht gemessen).** Die App ist kostenlos und offline, bringt einen PIN-geschützten Kindermodus und GGUF-Import mit, ist Closed Source, und Google Play listet Build 1.0.89.',
-          '**Laria ist die kostenpflichtige Wahl für lokale Modelle und Cloud-Endpunkte in einer App (nach den Benchmarks ergänzt, daher hier nicht gemessen).** Sie ist Closed Source, kostet im US-Store 3,99 $ (13. Dezember 2026), und die Seite des Entwicklers zeigt explizite Beispielinhalte.',
-          '**Mobile LM Server ist die Wahl für eine API im OpenAI- oder Ollama-Stil auf dem Telefon (nach den Benchmarks ergänzt, daher hier nicht gemessen).** Er ist kostenlos installierbar, mit Werbung und In-App-Käufen, Closed Source, und Datenschutzerklärung und Data-Safety-Karte widersprechen sich beim Standort.',
-          '**On Device LLM ist ein einfacher, kostenloser Offline-Chat mit sieben integrierten Modellen (nach den Benchmarks ergänzt, daher hier nicht gemessen).** Die App ist Version 1.0 mit über 1.000 Installationen, ohne Update seit dem 11. September 2026 und ohne auffindbares öffentliches Quellcode-Repository.',
+          '**MemoryAI ist die Wahl für Dokumente, ein editierbares Gedächtnis oder ein Kind am Telefon.** Die App ist kostenlos und offline, bringt einen PIN-geschützten Kindermodus und GGUF-Import mit, ist Closed Source, und Google Play listet Build 1.0.89.',
+          '**Laria ist die kostenpflichtige Wahl für lokale Modelle und Cloud-Endpunkte in einer App.** Sie ist Closed Source, kostet im US-Store 3,99 $ (13. Dezember 2026), und die Seite des Entwicklers zeigt explizite Beispielinhalte.',
+          '**Mobile LM Server ist die Wahl für eine API im OpenAI- oder Ollama-Stil auf dem Telefon.** Er ist kostenlos installierbar, mit Werbung und In-App-Käufen, Closed Source, und Datenschutzerklärung und Data-Safety-Karte widersprechen sich beim Standort.',
+          '**On Device LLM ist ein einfacher, kostenloser Offline-Chat mit sieben integrierten Modellen.** Die App ist Version 1.0 mit über 1.000 Installationen, ohne Update seit dem 11. September 2026 und ohne auffindbares öffentliches Quellcode-Repository.',
           '**Android-Hintergrundlimits sind das größte Usability-Problem.** Android beendet Hintergrundprozesse aggressiv auf den meisten OEM-ROMs (besonders Samsung, OnePlus und Xiaomi). Apps, die aktive Inferenz durchführen, müssen in der Übersicht der aktuellen Apps fixiert oder in den Batterieoptimierungseinstellungen konfiguriert werden, um Unterbrechungen mitten in der Generierung zu vermeiden.',
           '**Modellspeicher ist das zweitgrößte Android-Problem.** Jedes GGUF-Modell ist 1–8 GB groß. Androids Aufteilung zwischen internen Speicherpartitionen bedeutet, dass Modelle im privaten Verzeichnis der App oder an einem speziell konfigurierten Ort gespeichert werden müssen — nicht im "Downloads"-Ordner für die meisten Apps.',
           '**Der Android-Vorteil ist real: Termux und Sideloading ermöglichen Tools ohne iOS-Äquivalent.** Ollama via Termux ist auf dem iPhone nicht möglich. F-Droid-Apps und ADB-Sideloading geben Android-Nutzern Zugang zu Apps, die der Google Play Store möglicherweise nicht anbietet.',
@@ -1048,12 +1028,10 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'Schnelle Fakten',
         items: [
-          '**Testgeräte:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Getestete Chipset-Familien:** Snapdragon 8 Elite, Tensor G4 (NPU nicht für Drittanbieter-Apps verfügbar), MediaTek Dimensity 9400 (APU-Spezifikationen abgedeckt; nicht getestetes Gerät).',
-          '**Bestes Modell für 12 GB Android:** Phi-4 Mini (3,8B, ~2,7 GB bei Q4_K_M) — läuft auf allen sechs Apps auf allen drei Testgeräten.',
+          '**Behandelte Chipset-Familien:** Snapdragon 8 Elite, Tensor G4 (NPU nicht für Drittanbieter-Apps verfügbar), MediaTek Dimensity 9400 (APU-Spezifikationen abgedeckt).',
+          '**Bestes Modell für 12 GB Android:** Phi-4 Mini (3,8B, ~2,7 GB bei Q4_K_M).',
           '**Bestes Modell für 8 GB Android:** Qwen3 1,7B oder SmolLM2 1,7B — läuft auf allen Apps; Gemma 3 1B für sehr begrenzte Geräte.',
           '**Minimaler RAM für 3B-Modelle:** 6 GB Geräte-RAM. Darunter sollten Sie sich an 1,7B-Modelle halten.',
-          '**Token/Sek. auf S25 Ultra (Phi-4 Mini):** MLC Chat ~22 Token/Sek. (GPU), PocketPal AI ~16 Token/Sek. (CPU/Vulkan), Maid ~18 Token/Sek. (Vulkan), Layla ~14 Token/Sek. (CPU), Private AI ~13 Token/Sek. (CPU), Ollama Termux ~10 Token/Sek. (CPU).',
           '**Play Store vs. F-Droid:** Layla, PocketPal AI und Private AI sind im Google Play Store. MLC Chat ist ein APK-Download aus der Android-Dokumentation von MLC. Maid ist hauptsächlich auf F-Droid. Ollama via Termux erfordert Termux von F-Droid.',
           '**Share Sheet Integration (Android):** Nur PocketPal AI und Layla handhaben Android Share Sheet Input nativ ab Mai 2026.',
         ],
@@ -1062,84 +1040,70 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'Vergleichstabelle',
         content:
-          '**Token-Geschwindigkeit gemessen auf Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) mit Phi-4 Mini in Q4_K_M-Quantisierung.** Keine der sechs Apps nutzt die NPU; die Android-Dokumentation von MLC beschreibt für MLC Chat die Ausführung auf der GPU.',
+          '**Sechs Apps im Vergleich nach GPU-Nutzung, NPU-Unterstützung und passendem Einsatz.** Keine der sechs Apps nutzt die NPU; die Android-Dokumentation von MLC beschreibt für MLC Chat die Ausführung auf der GPU.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'In unserem S25-Ultra-Test führte MLC Chat die Android-Geschwindigkeit für lokale LLMs an, auf der Snapdragon-GPU, und erreichte ~22 Token/Sek. auf Phi-4 Mini und ~40 Token/Sek. auf Qwen3 1,7B auf dem Galaxy S25 Ultra — bei Phi-4 Mini etwa das 1,6- bis 2,2-Fache der reinen CPU-Apps auf derselben Hardware — doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten.',
+            text: 'MLC Chat läuft laut der Android-Dokumentation von MLC auf der GPU des Smartphones, doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten; PocketPal AI ist unsere redaktionelle Wahl für die meisten Nutzer.',
           },
         ],
-        columns: ['App', 'Token/Sek. (S25 Ultra, Phi-4 Mini)', 'NPU-Support', 'Am besten geeignet für'],
+        columns: ['App', 'NPU-Support', 'Am besten geeignet für'],
         rows: [
           {
             'App': '[MLC Chat](https://llm.mlc.ai)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~22 Token/Sek. (GPU)',
             'NPU-Support': 'Nein (GPU)',
-            'Am besten geeignet für': 'Geschwindigkeits-orientierte Nutzer auf Snapdragon-Telefonen',
+            'Am besten geeignet für': 'GPU-Ausführung auf Snapdragon-Telefonen',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~18 Token/Sek. (Vulkan GPU)',
             'NPU-Support': 'Nein (GPU über Vulkan)',
             'Am besten geeignet für': 'Open-Source / F-Droid-Nutzer, vollständiger GGUF-Zugriff',
           },
           {
             'App': '[Layla](https://www.layla-network.ai)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~14 Token/Sek. (CPU)',
             'NPU-Support': 'Nein',
             'Am besten geeignet für': 'Anfänger, kuratierte Modelldownloads',
           },
           {
             'App': '[Ollama via Termux](https://ollama.com)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~10 Token/Sek. (CPU)',
             'NPU-Support': 'Nein (nur CPU im Standard-Termux-Build)',
             'Am besten geeignet für': 'Power-User, API-Zugriff, Tool Use',
           },
           {
             'App': '[Private AI](https://play.google.com/store/apps/details?id=us.valkon.privateai)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~13 Token/Sek. (CPU)',
             'NPU-Support': 'Nein',
             'Am besten geeignet für': 'Datenschutz-orientierte Nutzer',
           },
           {
             'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~16 Token/Sek. (CPU/Vulkan)',
             'NPU-Support': 'Nein (GPU über Vulkan)',
             'Am besten geeignet für': 'Die meisten Nutzer — bestes UI + vollständiges GGUF-Ökosystem',
           },
           {
             'App': '[MemoryAI](/de/power-local-llm/memoryai-review)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': 'Nicht gemessen',
-            'NPU-Support': 'Nicht getestet',
-            'Am besten geeignet für': 'Dokumente, editierbares Gedächtnis, Kindermodus (nach den Benchmarks ergänzt)',
+            'NPU-Support': '—',
+            'Am besten geeignet für': 'Dokumente, editierbares Gedächtnis, Kindermodus',
           },
           {
             'App': '[Laria](/de/power-local-llm/laria-review)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': 'Nicht gemessen',
-            'NPU-Support': 'Nicht getestet',
+            'NPU-Support': '—',
             'Am besten geeignet für': 'Lokale Modelle plus Cloud-Endpunkte (kostenpflichtige App)',
           },
           {
             'App': '[Mobile LM Server](/de/power-local-llm/chaterminal-review)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': 'Nicht gemessen',
-            'NPU-Support': 'Nicht getestet',
+            'NPU-Support': '—',
             'Am besten geeignet für': 'Lokaler API-Server auf dem Telefon (Werbung, In-App-Käufe)',
           },
           {
             'App': '[On Device LLM](/de/power-local-llm/on-device-llm-review)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': 'Nicht gemessen',
-            'NPU-Support': 'Nicht getestet',
+            'NPU-Support': '—',
             'Am besten geeignet für': 'Einfacher Offline-Chat (kein Update seit 11.09.2026)',
           },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Auf Pixel 9 Pro (Tensor G4) entfernen Sie MLC Chat aus der Top-Position — alle sechs Apps laufen dort nur auf der CPU, und PocketPal AI und Maid überholen bei UI-Qualität. Der Tempovorsprung von MLC Chat überträgt sich in unseren Werten nicht auf Tensor G4.',
-          },
-          {
-            type: 'warning',
-            text: 'Layla und Private AI Token/Sek.-Zahlen sind CPU-Pfad-Schätzungen für Phi-4 Mini Q4_K_M. Die tatsächlichen Geschwindigkeiten variieren mit dem thermalen Zustand — anhaltende Inferenz auf einem warmen Telefon kann 20–30% unter der Cold-Start-Zahl fallen.',
+            text: 'Auf dem Pixel 9 Pro (Tensor G4) setzen Sie PocketPal AI oder Maid an die erste Stelle — alle sechs Apps laufen dort nur auf der CPU, die GPU-Ausführung von MLC Chat greift also nicht.',
           },
         ],
       },
@@ -1151,25 +1115,25 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'plain-terms',
-            text: 'Wählen Sie MLC Chat, wenn Sie ein Snapdragon 8 Elite-Telefon haben und die schnellste mögliche Inferenz wünschen und ein manuell installiertes APK ohne Update seit September 2024 in Kauf nehmen. Wählen Sie PocketPal AI, wenn Sie die beste Gesamtapp mit der breitesten Modellunterstützung und dem am meisten polierten UI wünschen. Wählen Sie Ollama via Termux, wenn Sie einen vollständigen lokalen KI-API auf Ihrem Telefon wünschen und mit einem Terminal vertraut sind. Wählen Sie Maid, wenn Sie eine vollständig Open-Source, F-Droid-verteilte Option ohne Google-Abhängigkeit wünschen. Wählen Sie Layla, wenn Sie neu bei lokaler KI sind und kuratierte Modelldownloads wünschen. Wählen Sie Private AI, wenn Datenschutz und minimale Berechtigungen Ihre primäre Sorge sind.',
+            text: 'Wählen Sie MLC Chat, wenn Sie ein Snapdragon 8 Elite-Telefon haben und Inferenz auf der GPU wünschen und ein manuell installiertes APK ohne Update seit September 2024 in Kauf nehmen. Wählen Sie PocketPal AI, wenn Sie die beste Gesamtapp mit der breitesten Modellunterstützung und dem am meisten polierten UI wünschen. Wählen Sie Ollama via Termux, wenn Sie einen vollständigen lokalen KI-API auf Ihrem Telefon wünschen und mit einem Terminal vertraut sind. Wählen Sie Maid, wenn Sie eine vollständig Open-Source, F-Droid-verteilte Option ohne Google-Abhängigkeit wünschen. Wählen Sie Layla, wenn Sie neu bei lokaler KI sind und kuratierte Modelldownloads wünschen. Wählen Sie Private AI, wenn Datenschutz und minimale Berechtigungen Ihre primäre Sorge sind.',
           },
         ],
         items: [
           '**Snapdragon 8 Elite-Telefon (S25 Ultra, OnePlus 13):** Beginnen Sie mit MLC Chat nur, wenn Sie ein manuell installiertes APK ohne Update seit September 2024 akzeptieren; sonst beginnen Sie mit PocketPal AI. Wenn Sie Modelle benötigen, die nicht in der MLC Chat-Bibliothek sind, fügen Sie PocketPal AI als Ihre zweite App hinzu — sie deckt das vollständige GGUF-Ökosystem mit Vulkan-beschleunigter Inferenz ab.',
-          '**Pixel 9 Pro (Tensor G4):** Der Tempovorsprung von MLC Chat entfällt — PocketPal AI ist die Top-Wahl für UI-Qualität und Modellbreite. MLC Chat fällt auf Tensor G4 auf reine CPU zurück, wodurch sein Geschwindigkeitsvorteil verloren geht.',
+          '**Pixel 9 Pro (Tensor G4):** PocketPal AI ist die Top-Wahl für UI-Qualität und Modellbreite. MLC Chat läuft auf Tensor G4 nur auf der CPU, die GPU-Ausführung greift dort also nicht.',
           '**Jedes Android, Anpassung an erster Stelle:** Ollama via Termux + ein Chat-Frontend, das sich mit dem lokalen Ollama-Server verbindet, ist das fähigste Setup. Erfordert ~30 Minuten Terminal-Arbeit, bietet aber OpenAI-kompatiblen API, Tool Use und Zugriff auf die vollständige Ollama-Modellbibliothek.',
           '**De-Googled / Privacy-Telefon:** Maid von F-Droid. Funktioniert auf GrapheneOS, CalyxOS und anderen De-Googled-Builds. Keine Play Services-Abhängigkeit.',
-          '**Dokumente, ein editierbares Gedächtnis oder ein Kind am Telefon:** MemoryAI (nach den Benchmarks ergänzt, hier nicht gemessen). Kostenlos und offline, mit PIN-geschütztem Kindermodus; die Stores nennen mindestens 4 GB RAM.',
-          '**Lokale Modelle und Cloud-Endpunkte in einer kostenpflichtigen App:** Laria (nach den Benchmarks ergänzt, hier nicht gemessen). Lesen Sie zuerst die Hinweise zu Inhalten und Altersfreigabe.',
-          '**Eine lokale API im OpenAI- oder Ollama-Stil auf dem Telefon:** Mobile LM Server (nach den Benchmarks ergänzt, hier nicht gemessen). Rechnen Sie mit Werbung und In-App-Käufen.',
-          '**Ein einfacher, kostenloser Offline-Chat mit integrierten Modellen:** On Device LLM (nach den Benchmarks ergänzt, hier nicht gemessen). Es ist eine Version-1.0-App ohne Update seit dem 11. September 2026 und daher möglicherweise nicht mehr gepflegt.',
+          '**Dokumente, ein editierbares Gedächtnis oder ein Kind am Telefon:** MemoryAI. Kostenlos und offline, mit PIN-geschütztem Kindermodus; die Stores nennen mindestens 4 GB RAM.',
+          '**Lokale Modelle und Cloud-Endpunkte in einer kostenpflichtigen App:** Laria. Lesen Sie zuerst die Hinweise zu Inhalten und Altersfreigabe.',
+          '**Eine lokale API im OpenAI- oder Ollama-Stil auf dem Telefon:** Mobile LM Server. Rechnen Sie mit Werbung und In-App-Käufen.',
+          '**Ein einfacher, kostenloser Offline-Chat mit integrierten Modellen:** On Device LLM. Es ist eine Version-1.0-App ohne Update seit dem 11. September 2026 und daher möglicherweise nicht mehr gepflegt.',
           '**8 GB RAM-Telefon:** Jede der sechs Apps mit Qwen3 1,7B oder SmolLM2 1,7B. PocketPal AI handhabt Modellspeicher bei eingeschränkten Geräten am elegantesten.',
           '**Samsung Galaxy (jedes Modell):** Seien Sie sich Samsungs aggressivem Hintergrund-Kill bewusst. Sperren Sie die KI-App in der Übersicht der aktuellen Apps und fügen Sie sie in Gerätewartung → Batterie → Schlafende Apps hinzu, um Unterbrechungen mitten in der Inferenz zu vermeiden.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Wenn Sie ein Snapdragon-Telefon haben und hauptsächlich Offline-Chat wünschen, führen Sie sowohl MLC Chat (für Geschwindigkeit bei kurzen Sessions) als auch PocketPal AI (für längere Arbeiten mit Modellen, die nicht in MLCs Bibliothek verfügbar sind) aus. Sie koexistieren gut und verwenden separaten Modellspeicher.',
+            text: 'Wenn Sie ein Snapdragon-Telefon haben und hauptsächlich Offline-Chat wünschen, führen Sie sowohl MLC Chat (für GPU-Inferenz bei kurzen Sessions) als auch PocketPal AI (für längere Arbeiten mit Modellen, die nicht in MLCs Bibliothek verfügbar sind) aus. Sie koexistieren gut und verwenden separaten Modellspeicher.',
           },
         ],
       },
@@ -1177,42 +1141,38 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Chipset-Vergleich: Snapdragon vs. MediaTek vs. Tensor',
         content:
-          '**Snapdragon 8 Elite ist der fähigste Chipset für lokale LLM-Inferenz auf Android 2026 — MLC Chat auf seiner GPU lieferte den schnellsten Wert in unserem Test.** Tensor G4 und MediaTek Dimensity 9400 führen alle sechs Apps nur im CPU- oder Vulkan-GPU-Modus aus.',
+          '**Snapdragon 8 Elite ist der fähigste Chipset für lokale LLM-Inferenz auf Android 2026 — MLC Chat kann Modelle auf der GPU ausführen.** Tensor G4 und MediaTek Dimensity 9400 führen alle sechs Apps nur im CPU- oder Vulkan-GPU-Modus aus.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Auf dem Snapdragon 8 Elite erreichte MLC Chat auf der GPU bei Phi-4 Mini etwa das 1,6- bis 2,2-Fache der reinen CPU-Apps; keine der sechs Apps nutzt die NPU.',
+            text: 'Auf dem Snapdragon 8 Elite führt MLC Chat Modelle auf der GPU aus; keine der sechs Apps nutzt die NPU.',
           },
         ],
-        columns: ['Chipset', 'Zu finden in', 'NPU für Drittanbieter-Apps', 'Bester Inferenzpfad', 'Phi-4 Mini Geschwindigkeit (geschätzt)'],
+        columns: ['Chipset', 'Zu finden in', 'NPU für Drittanbieter-Apps', 'Bester Inferenzpfad', ],
         rows: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Zu finden in': 'Galaxy S25-Serie, OnePlus 13, Xiaomi 15 Pro',
             'NPU für Drittanbieter-Apps': 'Von den sechs Apps nicht genutzt',
             'Bester Inferenzpfad': 'GPU (MLC Chat) oder Vulkan GPU (Maid, PocketPal)',
-            'Phi-4 Mini Geschwindigkeit (geschätzt)': '~22 Token/Sek. (MLC Chat, GPU) / ~16–18 Token/Sek. (Vulkan)',
           },
           {
             'Chipset': 'Google Tensor G4',
             'Zu finden in': 'Pixel 9-Serie',
             'NPU für Drittanbieter-Apps': 'Nein — Google behält NPU für Google-Apps vor',
             'Bester Inferenzpfad': 'CPU (alle Apps laufen nur auf CPU)',
-            'Phi-4 Mini Geschwindigkeit (geschätzt)': '~10–18 Token/Sek. (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
             'Zu finden in': 'Xiaomi 15 Ultra, Oppo Find X8 Pro, Vivo X200 Pro',
             'NPU für Drittanbieter-Apps': 'Begrenzt — MediaTek APU-Zugriff via experimenteller NNAPI-Pfad',
             'Bester Inferenzpfad': 'Vulkan GPU (beste Drittanbieter-Option); NNAPI experimentell',
-            'Phi-4 Mini Geschwindigkeit (geschätzt)': '~14–18 Token/Sek. (Vulkan) / ~12 Token/Sek. (CPU)',
           },
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Zu finden in': 'Galaxy S24-Serie, OnePlus 12',
             'NPU für Drittanbieter-Apps': 'Von den sechs Apps nicht genutzt',
             'Bester Inferenzpfad': 'Vulkan GPU oder CPU',
-            'Phi-4 Mini Geschwindigkeit (geschätzt)': '~12–15 Token/Sek. (Vulkan)',
           },
         ],
         callouts: [
@@ -1222,7 +1182,7 @@ snippetBlocks: [
           },
           {
             type: 'tip',
-            text: 'MediaTek Dimensity 9400-Telefone profitieren von Vulkan GPU-Support in Maid und PocketPal AI. Wenn Sie ein Xiaomi 15 Ultra oder Oppo Find X8 Pro haben, aktivieren Sie Vulkan in den App-Einstellungen für eine 30–40% Geschwindigkeitsverbesserung gegenüber dem CPU-Pfad.',
+            text: 'MediaTek Dimensity 9400-Telefone profitieren von Vulkan GPU-Support in Maid und PocketPal AI. Wenn Sie ein Xiaomi 15 Ultra oder Oppo Find X8 Pro haben, aktivieren Sie Vulkan in den App-Einstellungen um statt des CPU-Pfads die GPU zu nutzen.',
           },
         ],
       },
@@ -1230,10 +1190,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Warnung: Die App MLC Chat hat seit dem 26. September 2024 (vor über zwei Jahren) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.** **MLC Chat (Machine Learning Compilation Chat) war in unserem Test auf Snapdragon 8 Elite-Geräten die schnellste Android-App für lokale LLMs.** Entwickelt vom MLC AI-Team, kompiliert es Modelle mit dem MLCC-Framework, und führt sie auf der GPU des Smartphones aus; die Android-Dokumentation beschreibt keine NPU-Nutzung.',
+          '**⚠️ Warnung: Die App MLC Chat hat seit dem 26. September 2024 (vor über zwei Jahren) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.** **MLC Chat (Machine Learning Compilation Chat) ist die Android-App des MLC-AI-Teams, um Modelle auf der GPU des Smartphones auszuführen.** Entwickelt vom MLC AI-Team, kompiliert es Modelle mit dem MLCC-Framework, und führt sie auf der GPU aus; die Android-Dokumentation beschreibt keine NPU-Nutzung.',
         items: [
           '**Modellbibliothek:** Kuriert — MLC Chat wird mit einem Satz vorkompilierter Modelle ausgeliefert, optimiert für Mobilgeräte (Qwen3 1,7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). Der Import von benutzerdefinierten Modellen ist verfügbar, erfordert aber die MLC-Compile-Toolchain — nicht einfach ein Eintipper-Prozess.',
-          '**GPU-Nutzung:** Läuft laut Android-Dokumentation von MLC auf der mobilen GPU; ein NPU-Pfad ist nicht dokumentiert. Gemessen auf ~40 Token/Sek. für Qwen3 1,7B und ~22 Token/Sek. für Phi-4 Mini auf dem S25 Ultra — im Vergleich zu ~8–16 Token/Sek. nur auf CPU auf derselben Hardware.',
+          '**GPU-Nutzung:** Läuft laut Android-Dokumentation von MLC auf der mobilen GPU; ein NPU-Pfad ist nicht dokumentiert.',
           '**UI-Qualität:** Sauber, funktional, minimal. Nur Chat-Interface — kein Systemprompt-Editor, keine Character-Karten, kein Multi-Modell-Switching. Geeignet für fokussierte Chat-Aufgaben, nicht für Power-User-Konfiguration.',
           '**Android Share Sheet:** Nicht unterstützt ab Mai 2026. Kann über das Standard-Share Sheet keinen Text von anderen Apps empfangen.',
           '**Offline-Zuverlässigkeit:** Ausgezeichnet. Sobald ein Modell kompiliert und zwischengespeichert ist, braucht MLC Chat zum Chatten keine Netzwerkverbindung. Der Hintergrundprozess ist stabil im Vergleich zu einigen llama.cpp-basierten Apps.',
@@ -1243,7 +1203,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Die Modellbibliothek von MLC Chat ist kuriert und kompiliert. Wenn Sie ein Modell benötigen, das nicht in der offiziellen Bibliothek ist (z.B. eine feinabgestimmte Mistral Small oder ein domänenspezifisches Modell), kann MLC Chat nicht helfen — verwenden Sie PocketPal AI oder Maid für beliebigen GGUF-Support. MLC Chat ist ein Geschwindigkeitswerkzeug, kein Flexibilitätswerkzeug.',
+            text: 'Die Modellbibliothek von MLC Chat ist kuriert und kompiliert. Wenn Sie ein Modell benötigen, das nicht in der offiziellen Bibliothek ist (z.B. eine feinabgestimmte Mistral Small oder ein domänenspezifisches Modell), kann MLC Chat nicht helfen — verwenden Sie PocketPal AI oder Maid für beliebigen GGUF-Support. MLC Chat ist ein fokussiertes Werkzeug, kein Flexibilitätswerkzeug.',
           },
         ],
       },
@@ -1254,7 +1214,7 @@ snippetBlocks: [
           '**Maid ist die vollständig Open-Source, F-Droid-first Android-App für lokale LLMs — gebaut mit Flutter, nutzt llama.cpp als Inferenz-Backend und wird ohne Google Play-Abhängigkeit verteilt.** Sie unterstützt direkten GGUF-Import aus dem Dateimanager, Vulkan GPU-Beschleunigung auf kompatiblen Geräten und läuft auf De-Googled Android-Builds (GrapheneOS, CalyxOS).',
         items: [
           '**Modellbibliothek:** Unbegrenzt. Jede GGUF-Modelldatei kann via Android-Dateimanager oder URL-Download importiert werden. Dies schließt Modelle ein, die nicht auf Hugging Face oder in kuratierten App-Bibliotheken sind.',
-          '**NPU-Nutzung:** Vulkan GPU-Pfad auf kompatiblen Geräten — keine NPU. Auf Snapdragon 8 Elite liefert Vulkan ~18 Token/Sek. für Phi-4 Mini, im Vergleich zu ~22 Token/Sek. mit MLC Chat.',
+          '**NPU-Nutzung:** Vulkan GPU-Pfad auf kompatiblen Geräten — keine NPU.',
           '**UI-Qualität:** Funktional aber weniger poliert als PocketPal AI oder Layla. Systemprompt-Editor, Temperatur-Steuerelemente und grundlegende Chat-Historien-Verwaltung sind vorhanden. Character-Card-Support ist begrenzt.',
           '**Android Share Sheet:** Nicht unterstützt ab Mai 2026.',
           '**Offline-Zuverlässigkeit:** Ausgezeichnet — llama.cpp-basierte Inferenz ist stabil. Hintergrundlimits von OEM-ROMs (Samsung, OnePlus) gelten immer noch.',
@@ -1275,7 +1235,7 @@ snippetBlocks: [
           '**Layla ist die anfängerfreundlichste Android-App für lokale LLMs — sie abstrahiert die Modellverwaltung hinter einem kuratierten Download-Ablauf, benötigt kein Terminal und präsentiert eine polierte Chat-Oberfläche ohne Inferenz-Einstellungen freizulegen.** Der Kompromiss ist eine kleinere Modellauswahl und reine CPU-Inferenz.',
         items: [
           '**Modellbibliothek:** Kuriert, kleinere Auswahl. Layla bietet ein verwaltetes Download-Erlebnis — wählen Sie ein Modell aus der In-App-Bibliothek und es wird automatisch heruntergeladen und konfiguriert. Der Import von benutzerdefinierten GGUF ist keine primäre Funktion.',
-          '**NPU-Nutzung:** Nur CPU-Pfad — weder GPU noch NPU. Damit liegt Layla auf dem Snapdragon 8 Elite hinter den GPU-Apps (~14 Token/Sek. für Phi-4 Mini), aber vor Private AI und Ollama; der Wert ist über alle Android-Chipsets konsistent.',
+          '**NPU-Nutzung:** Nur CPU-Pfad — weder GPU noch NPU. Über alle Android-Chipsets konsistent.',
           '**UI-Qualität:** Höchste der sechs Apps für Erstnutzer. Chat-fokussierte Oberfläche mit klarer Gesprächsverwaltung, keine Einstellungen-Überflutung und glattes Modell-Switching.',
           '**Android Share Sheet:** Unterstützt — Layla kann Text von anderen Apps via Android Share Sheet empfangen, was es zu einer von zwei Apps in diesem Leitfaden macht, die sich in den Standard-Android-Sharing-Workflow integrieren.',
           '**Offline-Zuverlässigkeit:** Gut. Vollständig offline nach Modelldownload. Weniger anfällig für Hintergrund-Kills, da es keinen lokalen Server-Prozess läuft (anders als Ollama via Termux).',
@@ -1304,7 +1264,7 @@ snippetBlocks: [
         ],
         items: [
           '**Modellbibliothek:** Unbegrenzt — die vollständige Ollama-Modellbibliothek ist via `ollama pull [modell-name]` verfügbar. Dies ist der breiteste Modellzugriff aller Apps in diesem Leitfaden.',
-          '**NPU-Nutzung:** Nur CPU im Standard-Ollama ARM64-Build. Kein Vulkan-GPU- oder NPU-Support in der Standard-Termux-Konfiguration ab Mai 2026. Dies macht Ollama das langsamste in rohen Token/Sek. (~10 Token/Sek. für Phi-4 Mini auf S25 Ultra).',
+          '**NPU-Nutzung:** Nur CPU im Standard-Ollama ARM64-Build. Kein Vulkan-GPU- oder NPU-Support in der Standard-Termux-Konfiguration ab Mai 2026.',
           '**Tool Use und Function Calling:** Unterstützt — Ollama auf Android handhabt Tool Use gleich wie auf dem Desktop. Verbinden Sie ein Tool-Use-fähiges Frontend mit localhost:11434.',
           '**Android Share Sheet:** Nicht direkt unterstützt. Workaround: Verwenden Sie eine Termux:Widget-Verknüpfung, um Zwischenablage-Inhalt in `ollama run [modell]` zu leiten.',
           '**Hintergrund-Zuverlässigkeit:** Problematisch auf Samsung und OnePlus ohne Batterieoptimierungs-Whitelist. Erstellen Sie eine Termux:Widget-Verknüpfung für `ollama serve` und sperren Sie Termux in der aktuellen Apps-Übersicht. Samsung One UI erfordert explizites Deaktivieren von "Schlafende Apps" für Termux.',
@@ -1313,7 +1273,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Ollama via Termux auf einem Telefon wird merklich langsamer sein als Ollama auf einem Desktop — ~10 Token/Sek. auf Phi-4 Mini auf dem S25 Ultra vs. 60+ Token/Sek. auf einem RTX 4090. Verwenden Sie es aus Bequemlichkeit (Offline Pocket API, schnelle Anfragen weg vom Schreibtisch), nicht um Leistung. Für große-Modell-Qualität auf Mobilgeräten bleibt die Remote-Verbindung zu einem Home-Machine-Ollama via Open WebUI im Chrome die bessere Option.',
+            text: 'Ollama via Termux auf einem Telefon wird merklich langsamer sein als Ollama auf einem Desktop. Verwenden Sie es aus Bequemlichkeit (Offline Pocket API, schnelle Anfragen weg vom Schreibtisch), nicht der Leistung wegen. Für große-Modell-Qualität auf Mobilgeräten bleibt die Remote-Verbindung zu einem Home-Machine-Ollama via Open WebUI im Chrome die bessere Option.',
           },
           {
             type: 'tip',
@@ -1328,7 +1288,7 @@ snippetBlocks: [
           '**Private AI ist eine Android-App für lokale LLMs, die sich an datenschutzbewusste Nutzer richtet, die Inferenz auf dem Gerät und eine einfache, nicht-technische Einrichtung wünschen.** Eine unabhängige Prüfung ihres Netzwerkverhaltens wird hier nicht zitiert; prüfen Sie daher die Data-Safety-Karte und die Berechtigungsliste bei Google Play, bevor Sie ihr sensible Texte anvertrauen.',
         items: [
           '**Modellbibliothek:** Kuratierte Modellauswahl. Kein Zugriff auf beliebige Hugging Face-Repos — weniger Flexibilität, engere Auswahl.',
-          '**NPU-Nutzung:** Nur CPU-Pfad. Konsistent über alle Chipsets auf ~13 Token/Sek. auf Phi-4 Mini (S25 Ultra).',
+          '**NPU-Nutzung:** Nur CPU-Pfad. Konsistent über alle Chipsets.',
           '**UI-Qualität:** Sauber, minimal. Chat-fokussiert mit Gesprächsexport. Erweiterte Konfigurationsoptionen (Temperatur, Top-P, System-Prompts) fehlen — absichtlich vereinfacht.',
           '**Android Share Sheet:** Nicht unterstützt ab Mai 2026.',
           '**Offline-Nutzung:** Nach dem Modell-Download für den Offline-Betrieb gedacht; testen Sie das im Flugmodus auf Ihrem eigenen Telefon.',
@@ -1349,7 +1309,7 @@ snippetBlocks: [
           '**PocketPal AI ist die beste All-in-One Android-App für lokale LLMs für die meisten Nutzer 2026.** Sie kombiniert das vollständige GGUF-Modellökosystem (jedes Modell von Hugging Face), Vulkan GPU-Beschleunigung, das am meisten polierte native Mobile UI der sechs Apps, direkten Android Share Sheet Support und korrektes Handling von Android-Speicher — eine Kombination, die keine andere einzelne App in diesem Leitfaden bietet.',
         items: [
           '**Modellbibliothek:** Vollständiges GGUF-Ökosystem — durchsuchen und laden Sie direkt von Hugging Face in der App herunter, oder importieren Sie lokale GGUF-Dateien. Dies deckt die gleiche Breite wie Maid ab, während eine kuratierte Entdeckungs-Oberfläche hinzugefügt wird.',
-          '**NPU-Nutzung:** Vulkan GPU-Pfad auf kompatiblen Geräten. Auf Snapdragon 8 Elite liefert ~16 Token/Sek. auf Phi-4 Mini — hinter MLC Chat (~22 Token/Sek.), aber vor allen reinen CPU-Apps auf derselben Hardware.',
+          '**NPU-Nutzung:** Vulkan GPU-Pfad auf kompatiblen Geräten.',
           '**UI-Qualität:** Bestes natives Mobile UI der sechs Apps. Gesten-Navigation, Gesprächsverwaltung, System-Prompt-Editor, Modell-Benchmarking und ein Pro-Modell-Einstellungs-Panel. Gebaut mit React Native + llama.rn.',
           '**Android Share Sheet:** Unterstützt — PocketPal AI und Layla sind die einzigen zwei Apps in diesem Leitfaden, die sich in das Share Sheet von Android integrieren. Text in einer beliebigen App markieren → Teilen → PocketPal AI.',
           '**Offline-Zuverlässigkeit:** Ausgezeichnet. Kein Hintergrund-Server-Prozess (anders als Ollama via Termux) — Inferenz läuft In-Process, wodurch Android Hintergrund-Kill-Probleme vermieden werden, die server-basierte Ansätze betreffen.',
@@ -1365,9 +1325,9 @@ snippetBlocks: [
       },
       memoryAI: {
         id: 'memoryai',
-        title: 'MemoryAI: Offline-Chat mit editierbarem Gedächtnis (nicht gemessen)',
+        title: 'MemoryAI: Offline-Chat mit editierbarem Gedächtnis',
         content:
-          '**MemoryAI ist eine kostenlose Offline-Chat-App für Android mit Dokumentenfragen, einem editierbaren Gedächtnis auf dem Gerät und einem PIN-geschützten Kindermodus.** Sie wurde nach dem Hauptvergleich ergänzt, steht deshalb nicht in der Vergleichstabelle und war nicht Teil unserer Tests.',
+          '**MemoryAI ist eine kostenlose Offline-Chat-App für Android mit Dokumentenfragen, einem editierbaren Gedächtnis auf dem Gerät und einem PIN-geschützten Kindermodus.**',
         items: [
           '**Modellbibliothek:** Modelle werden in der App heruntergeladen (je 0,3–4 GB), und eigene GGUF-Dateien lassen sich von Hugging Face importieren. Die App nutzt zwei Inferenz-Engines: llama.cpp und Googles LiteRT.',
           '**Funktionen:** Dokumentenfragen, ein Agent Memory, das Sie öffnen, bearbeiten und löschen können, Freisprech-Sprachmodus (laut Handbuch des Entwicklers kann das Android-Diktat online arbeiten) und Vorlesen, Bildverständnis mit Vision-Modellen und ein Kindermodus hinter einer Eltern-PIN.',
@@ -1378,18 +1338,18 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus den Store-Einträgen, der Datenschutzerklärung und vom Entwickler, der unseren Text geprüft hat; MemoryAI wurde von uns nicht auf unseren Testgeräten gemessen. Alle Details: [MemoryAI-Review](/de/power-local-llm/memoryai-review).',
+            text: 'Die Angaben stammen aus den Store-Einträgen, der Datenschutzerklärung und vom Entwickler, der unseren Text geprüft hat; PromptQuorum hat MemoryAI nicht getestet. Alle Details: [MemoryAI-Review](/de/power-local-llm/memoryai-review).',
           },
         ],
       },
       laria: {
         id: 'laria',
-        title: 'Laria: kostenpflichtiger Assistent mit lokalen und Cloud-Modellen (nicht gemessen)',
+        title: 'Laria: kostenpflichtiger Assistent mit lokalen und Cloud-Modellen',
         content:
-          '**Laria ist ein kostenpflichtiger Android-Assistent, der herunterladbare lokale Modelle mit optionalen Cloud-Endpunkten kombiniert.** Er wurde nach dem Hauptvergleich ergänzt und steht deshalb nicht in den Geschwindigkeitswerten.',
+          '**Laria ist ein kostenpflichtiger Android-Assistent, der herunterladbare lokale Modelle mit optionalen Cloud-Endpunkten kombiniert.**',
         items: [
           '**Modelle und Endpunkte:** Lädt lokale Modelle herunter (laut Entwickler Gemma, Granite, Qwen, Phi, SmolLM, Mistral und weitere, als LiteRT-, ONNX- und GGUF-Builds) und kann sich auch mit Cloud- und Server-Endpunkten wie OpenAI, Anthropic, Gemini, OpenRouter, Ollama und LM Studio verbinden; nicht alles bleibt also auf dem Telefon.',
-          '**Funktionen:** Chat mit Bildeingabe und Sprache. Die Modellbewertungen auf der Seite des Entwicklers stammen aus dessen eigenen Benchmark-Läufen, nicht von uns.',
+          '**Funktionen:** Chat mit Bildeingabe und Sprache. Die Modellbewertungen auf der Seite des Entwicklers stammen aus dessen eigenen Benchmark-Läufen.',
           '**Preis und Update:** Kostenpflichtige Installation (3,99 $ im US-Play-Store am 13. Dezember 2026; Preise in Deutschland können abweichen; andere Länder haben lokale Preise). Zuletzt aktualisiert am 12. November 2026, über 1.000 Downloads. Eine Versionsnummer wird nicht veröffentlicht.',
           '**Datenschutz und Inhalte:** Laut Datenschutzhinweis des Entwicklers wird bei lokalen Modellen nichts erhoben, die Data-Safety-Karte in Play nennt jedoch den Standort als möglicherweise geteilt. Closed Source. Beispielantworten auf der Modellseite des Entwicklers enthalten sexuell explizite Begleiter-Texte, und Play zeigt eine Altersfreigabe „Teen“.',
           '**Installation:** Google Play Store.',
@@ -1397,15 +1357,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem Play-Eintrag und den Seiten des Entwicklers; wir haben Laria nicht auf unseren Testgeräten geöffnet. Alle Details: [Laria-Review](/de/power-local-llm/laria-review).',
+            text: 'Die Angaben stammen aus dem Play-Eintrag und den Seiten des Entwicklers; PromptQuorum hat Laria nicht getestet. Alle Details: [Laria-Review](/de/power-local-llm/laria-review).',
           },
         ],
       },
       mobileLMServer: {
         id: 'mobile-lm-server',
-        title: 'Mobile LM Server: lokaler API-Server auf dem Telefon (nicht gemessen)',
+        title: 'Mobile LM Server: lokaler API-Server auf dem Telefon',
         content:
-          '**Mobile LM Server (Play-Titel „Mobile LM Server - Local AI“) führt Modelle auf dem Telefon aus und bietet einen OpenAI- und Ollama-kompatiblen API-Server.** Er wurde nach dem Hauptvergleich ergänzt und steht deshalb nicht in den Geschwindigkeitswerten.',
+          '**Mobile LM Server (Play-Titel „Mobile LM Server - Local AI“) führt Modelle auf dem Telefon aus und bietet einen OpenAI- und Ollama-kompatiblen API-Server.**',
         items: [
           '**Engines und API:** Laut Eintrag LiteRT-LM- und llama.cpp-Engines (GGUF), ein OpenAI- und Ollama-kompatibler API-Server und optionales Hybrid-Routing in die Cloud.',
           '**Kosten und Werbung:** Kostenlos installierbar, aber Play kennzeichnet ihn mit „Enthält Werbung“ und „In-App-Käufe“; was die Käufe freischalten, ist nicht dokumentiert.',
@@ -1416,15 +1376,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem Play-Eintrag und der Datenschutzerklärung des Entwicklers; wir haben Mobile LM Server nicht auf unseren Testgeräten geöffnet. Alle Details: [Mobile-LM-Server-Review](/de/power-local-llm/chaterminal-review).',
+            text: 'Die Angaben stammen aus dem Play-Eintrag und der Datenschutzerklärung des Entwicklers; PromptQuorum hat Mobile LM Server nicht getestet. Alle Details: [Mobile-LM-Server-Review](/de/power-local-llm/chaterminal-review).',
           },
         ],
       },
       onDeviceLLM: {
         id: 'on-device-llm',
-        title: 'On Device LLM: einfacher Offline-Chat mit integrierten Modellen (nicht gemessen)',
+        title: 'On Device LLM: einfacher Offline-Chat mit integrierten Modellen',
         content:
-          '**On Device LLM (Play-Titel „Local LLM“, von Feather AI) ist eine kostenlose Android-Chat-App mit sieben integrierten Modellen und einer optionalen lokalen API.** Sie wurde nach dem Hauptvergleich ergänzt und steht deshalb nicht in den Geschwindigkeitswerten.',
+          '**On Device LLM (Play-Titel „Local LLM“, von Feather AI) ist eine kostenlose Android-Chat-App mit sieben integrierten Modellen und einer optionalen lokalen API.**',
         items: [
           '**Modelle:** Sieben integrierte Modelle plus ein eingefügter GGUF-Link; Downloads kommen standardmäßig von Hugging Face. Die Inferenz-Engine wird nicht genannt.',
           '**Lokale API:** Eine optionale OpenAI-kompatible API auf Port 11434, standardmäßig aus und ohne Authentifizierung.',
@@ -1435,15 +1395,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem Play-Eintrag und den Seiten des Entwicklers; wir haben On Device LLM nicht auf unseren Testgeräten geöffnet. Alle Details: [On-Device-LLM-Review](/de/power-local-llm/on-device-llm-review).',
+            text: 'Die Angaben stammen aus dem Play-Eintrag und den Seiten des Entwicklers; PromptQuorum hat On Device LLM nicht getestet. Alle Details: [On-Device-LLM-Review](/de/power-local-llm/on-device-llm-review).',
           },
         ],
       },
       conduit: {
         id: 'conduit',
-        title: 'Conduit: Client für Open WebUI und eigene Endpunkte (nicht gemessen)',
+        title: 'Conduit: Client für Open WebUI und eigene Endpunkte',
         content:
-          '**Conduit ist ein Android- und iPhone-Client für Ihren eigenen Open-WebUI-Server, der sich auch direkt mit OpenAI-kompatiblen Endpunkten, Ollama, OpenRouter und Hermes-Agenten verbindet.** Er wurde nach dem Hauptvergleich ergänzt und steht deshalb nicht in den Geschwindigkeitswerten.',
+          '**Conduit ist ein Android- und iPhone-Client für Ihren eigenen Open-WebUI-Server, der sich auch direkt mit OpenAI-kompatiblen Endpunkten, Ollama, OpenRouter und Hermes-Agenten verbindet.**',
         items: [
           '**Backends:** Open WebUI, LibreChat (Beta), direkte OpenAI-kompatible Endpunkte, Ollama, OpenRouter und Hermes-Agenten; nur auf dem iPhone läuft Apples On-Device-Modell (iOS 26) auf dem Telefon selbst.',
           '**Funktionen:** Streaming-Chat, Datei- und Bildanhänge, Spracheingabe und Sprachanruf-Modus, Widgets auf dem Startbildschirm und ein Teilen-Menü.',
@@ -1454,15 +1414,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem Play-Eintrag sowie der Website, der Datenschutzerklärung und dem GitHub-Repository des Entwicklers; wir haben Conduit nicht auf unseren Testtelefonen geöffnet. Alle Details: [Conduit-Rezension](/de/power-local-llm/conduit-review).',
+            text: 'Die Angaben stammen aus dem Play-Eintrag sowie der Website, der Datenschutzerklärung und dem GitHub-Repository des Entwicklers; PromptQuorum hat Conduit nicht getestet. Alle Details: [Conduit-Rezension](/de/power-local-llm/conduit-review).',
           },
         ],
       },
       skales: {
         id: 'skales',
-        title: 'Skales: Agenten-App für Desktop und Smartphone (nicht gemessen)',
+        title: 'Skales: Agenten-App für Desktop und Smartphone',
         content:
-          '**Skales ist eine proprietäre KI-Agenten-App für Windows, Mac, Linux, Android und iPhone; die Mobil-App gibt es bei Google Play.** Sie wurde nach dem Hauptvergleich ergänzt, steht deshalb nicht in der Vergleichstabelle und war nicht Teil unseres Tests.',
+          '**Skales ist eine proprietäre KI-Agenten-App für Windows, Mac, Linux, Android und iPhone; die Mobil-App gibt es bei Google Play.**',
         items: [
           '**Funktionen:** Laut Hersteller ein Agent, der mehrstufige Aufgaben mit Werkzeugen und Gedächtnis plant und ausführt, mit einem Modell Ihrer Wahl. Die Handy-App läuft allein oder koppelt sich per QR-Code über ein Ende-zu-Ende-verschlüsseltes Relay mit dem Desktop; laut Mobilseite kann sie auch ein Modell auf dem Gerät ausführen. Das haben wir nicht überprüft.',
           '**Modelle:** Für die Skales-App insgesamt nennt der Hersteller ein kostenloses Testmodell, eigene Anbieter-Schlüssel, Skales Local, Ollama und LM Studio; welche davon die Handy-App unterstützt, haben wir nicht geprüft.',
@@ -1473,15 +1433,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus der Website, der Datenschutzerklärung, der Lizenz und dem GitHub-Repository des Entwicklers; wir haben Skales nicht auf unseren Testtelefonen geöffnet. Alle Details: [Skales-Rezension](/de/power-local-llm/skales-review).',
+            text: 'Die Angaben stammen aus der Website, der Datenschutzerklärung, der Lizenz und dem GitHub-Repository des Entwicklers; PromptQuorum hat Skales nicht getestet. Alle Details: [Skales-Rezension](/de/power-local-llm/skales-review).',
           },
         ],
       },
       prefy: {
         id: 'prefy',
-        title: 'Prefy: Agenten-Arbeitsbereich in der Closed Beta mit Android-APK (nicht gemessen)',
+        title: 'Prefy: Agenten-Arbeitsbereich in der Closed Beta mit Android-APK',
         content:
-          '**Prefy ist ein Arbeitsbereich für mehrere KI-Modelle und Agenten; die Android-Version ist eine signierte APK oder eine Web-App in Chrome, dazu gibt es Apps für Mac, Windows und Linux.** Er wurde nach dem Hauptvergleich aufgenommen, steht deshalb nicht in der Vergleichstabelle und war nicht Teil unserer Tests.',
+          '**Prefy ist ein Arbeitsbereich für mehrere KI-Modelle und Agenten; die Android-Version ist eine signierte APK oder eine Web-App in Chrome, dazu gibt es Apps für Mac, Windows und Linux.**',
         items: [
           '**Was er kann:** Laut Hersteller teilen Agenten ein bearbeitbares Gedächtnis, mehr als 40 Konnektoren und Freigabeschritte vor dem Senden, Buchen oder Bezahlen, abgeglichen mit den Desktop-Apps und einem Telegram-Bot. Nichts davon haben wir geprüft.',
           '**Modelle:** Die Smartphone-App ist ein Client des Arbeitsbereichs. Der Hersteller nennt Claude, Codex, Gemini, Grok, Cursor (umbenannt in Grok Build) und lokales Ollama als Anbieter und beschreibt Ollama für Desktop und Linux; ein Modell auf dem Smartphone selbst auszuführen, ist nicht dokumentiert.',
@@ -1492,14 +1452,14 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen von Website, Datenschutzerklärung und Changelog des Herstellers; wir haben Prefy nicht auf unseren Test-Smartphones geöffnet. Ausführliche Hinweise: [Prefy im Test](/de/power-local-llm/prefy-review).',
+            text: 'Die Angaben stammen von Website, Datenschutzerklärung und Changelog des Herstellers; PromptQuorum hat Prefy nicht getestet. Ausführliche Hinweise: [Prefy im Test](/de/power-local-llm/prefy-review).',
           },
         ],
       },
       zero1llm: {
         id: 'zero1llm',
-        title: 'Zero1LLM: Lokale KI mit Desktop-Verbindung (nicht gemessen)',
-        content: '**Zero1LLM ist eine proprietäre lokale KI-App, deren Android-Version bei Google Play erhältlich ist, neben Desktop-Apps für Windows, Mac und Linux.** Sie kam nach dem Hauptvergleich hinzu, steht daher nicht in der Vergleichstabelle und war nicht Teil unserer Tests.',
+        title: 'Zero1LLM: Lokale KI mit Desktop-Verbindung',
+        content: '**Zero1LLM ist eine proprietäre lokale KI-App, deren Android-Version bei Google Play erhältlich ist, neben Desktop-Apps für Windows, Mac und Linux.**',
         items: [
           '**Was sie tut:** Laut Play-Eintrag führt sie unterstützte Modelle auf dem Smartphone aus, verbindet sich mit Zero1LLM auf Mac oder PC oder nutzt Cloud-Anbieter und bietet Websuche mit Quellen und Dateianhänge.',
           '**Preis:** Der Anbieter nennt einen Gratis-Tarif inklusive mobiler App; Bezahltarife beginnen bei 15 $ im Monat.',
@@ -1509,15 +1469,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem Play-Eintrag, der Website und der Datenschutzerklärung des Anbieters; wir haben Zero1LLM nicht auf unseren Testtelefonen geöffnet. Alle Details: [Zero1LLM-Rezension](/de/power-local-llm/zero1llm-review).',
+            text: 'Die Angaben stammen aus dem Play-Eintrag, der Website und der Datenschutzerklärung des Anbieters; PromptQuorum hat Zero1LLM nicht getestet. Alle Details: [Zero1LLM-Rezension](/de/power-local-llm/zero1llm-review).',
           },
         ],
       },
       kelivo: {
         id: 'kelivo',
-        title: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)',
+        title: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte',
         content:
-          '**Kelivo ist ein Android-, iPhone- und Desktop-Chat-Client, der sich mit Ihren eigenen API-Schlüsseln und OpenAI-kompatiblen Endpunkten verbindet, statt Modelle auf dem Telefon auszuführen.** Er wurde nach dem Hauptvergleich ergänzt, steht deshalb nicht in der Vergleichstabelle und war nicht Teil unseres Tests.',
+          '**Kelivo ist ein Android-, iPhone- und Desktop-Chat-Client, der sich mit Ihren eigenen API-Schlüsseln und OpenAI-kompatiblen Endpunkten verbindet, statt Modelle auf dem Telefon auszuführen.**',
         items: [
           '**Backends:** Eigene API-Schlüssel, Anmeldung mit ChatGPT-, Grok- oder Kimi-Code-Konto und jeder OpenAI-kompatible Endpunkt, auch selbst gehostete Modelle; Kelivo führt die Modelle nicht selbst aus.',
           '**Funktionen:** Chat mit Websuche, MCP-Servern, Skills, Langzeitgedächtnis, Bild- und Dokumenteingabe, Sprachein- und -ausgabe sowie Workspaces, in denen das Modell Dateien in einer Linux-Sandbox auf dem Telefon bearbeiten kann.',
@@ -1534,9 +1494,9 @@ snippetBlocks: [
       },
       synaplan: {
         id: 'synaplan',
-        title: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)',
+        title: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server',
         content:
-          '**Synaplan ist eine Android-App, die als Client für einen Synaplan-Server dient: [voreingestellt ist der vom Hersteller gehostete Dienst](https://docs.synaplan.com/mobile-apps) der metadist data management GmbH, alternativ Ihre selbst gehostete Instanz.** Die App wurde nach dem Hauptvergleich ergänzt, steht daher nicht in der Vergleichstabelle und wurde von uns nicht auf unseren Testgeräten gemessen.',
+          '**Synaplan ist eine Android-App, die als Client für einen Synaplan-Server dient: [voreingestellt ist der vom Hersteller gehostete Dienst](https://docs.synaplan.com/mobile-apps) der metadist data management GmbH, alternativ Ihre selbst gehostete Instanz.**',
         items: [
           '**Wohin Ihr Text geht:** In der Voreinstellung gehen Chats und hochgeladene Dateien an den gehosteten Dienst des Herstellers. Sie können die App auf den eigenen Server umstellen; ob der Text diesen Server dann verlässt, hängt vom dort eingestellten Modell ab (lokal über Ollama oder ein Cloud-Anbieter). Keiner der beiden Store-Einträge beschreibt ein Modell, das auf dem Smartphone läuft.',
           '**Funktionen laut Store:** Fragen an eigene Dateien mit Quellenangaben, Wissensordner, Spracheingabe, Live-Sprachgespräche und Bilderzeugung.',
@@ -1553,9 +1513,9 @@ snippetBlocks: [
       },
       seekerclaw: {
         id: 'seekerclaw',
-        title: 'SeekerClaw: Agent auf dem Smartphone mit Cloud-Modell oder eigenem Server (nicht gemessen)',
+        title: 'SeekerClaw: Agent auf dem Smartphone mit Cloud-Modell oder eigenem Server',
         content:
-          '**SeekerClaw ist eine quelloffene Android-App, die einen KI-Agenten auf Ihrem Smartphone ausführt, dem Sie über Telegram oder Discord schreiben; [das Modell läuft nicht auf dem Telefon](https://github.com/sepivip/SeekerClaw#limits).** Die App wurde nach dem Hauptvergleich ergänzt, steht daher nicht in der Vergleichstabelle und wurde von uns nicht auf unseren Testgeräten gemessen.',
+          '**SeekerClaw ist eine quelloffene Android-App, die einen KI-Agenten auf Ihrem Smartphone ausführt, dem Sie über Telegram oder Discord schreiben; [das Modell läuft nicht auf dem Telefon](https://github.com/sepivip/SeekerClaw#limits).**',
         items: [
           '**Wohin Ihr Text geht:** Prompts und Gesprächskontext gehen an den gewählten Modellanbieter (Claude, OpenAI, xAI Grok, OpenRouter) oder an Ihren eigenen OpenAI-kompatiblen Server; README und Änderungsprotokoll nennen Ollama. Chatnachrichten laufen über Telegram oder Discord.',
           '**Reihenfolge der Einrichtung:** Die [Schritte im README](https://github.com/sepivip/SeekerClaw#get-started) beginnen mit einem Cloud-Anbieter; einen eigenen Endpunkt fügen Sie danach in den Einstellungen hinzu. Das Formular erwartet einen nicht leeren API-Schlüssel und warnt, dass bei http:// der Schlüssel unverschlüsselt übertragen wird. Wir haben die App mit keinem Server verbunden.',
@@ -1573,9 +1533,9 @@ snippetBlocks: [
       },
       jenny: {
         id: 'jenny',
-        title: 'Jenny: Smartphone-Agent, dessen GitHub-APK Ihren eigenen Modellserver nutzen kann (nicht gemessen)',
+        title: 'Jenny: Smartphone-Agent, dessen GitHub-APK Ihren eigenen Modellserver nutzen kann',
         content:
-          '**Jenny ist ein kostenloser Open-Source-KI-Agent für Android, der Gedächtnis und Dateien auf dem Telefon speichert; [nur die freie GitHub-APK kann einen eigenen Modellserver nutzen](https://jenny.flagdizero.com/docs/reference/local-models/), etwa Ollama oder LM Studio.** Die App bringt kein Modell mit. Sie wurde nach dem Hauptvergleich ergänzt, steht daher nicht in der Vergleichstabelle und wurde von uns nicht auf unseren Testgeräten gemessen.',
+          '**Jenny ist ein kostenloser Open-Source-KI-Agent für Android, der Gedächtnis und Dateien auf dem Telefon speichert; [nur die freie GitHub-APK kann einen eigenen Modellserver nutzen](https://jenny.flagdizero.com/docs/reference/local-models/), etwa Ollama oder LM Studio.** Die App bringt kein Modell mit.',
         items: [
           '**Zwei Versionen, ein Name:** Die [gleichnamige Google-Play-App](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=de) ist ein Abo mit 3 Tagen Testzeit und danach einem Monatstarif. Laut ihrer [Datenschutzerklärung](https://jenny.flagdizero.com/play/privacy/en/) laufen Anfragen über den Server des Entwicklers und einen Vermittlungsdienst zu einem Modellanbieter ohne Datenspeicherung.',
           '**Wohin Ihr Text geht (GitHub-Version):** Mit eigenem Server oder eigenem API-Schlüssel erhält der gewählte Modellanbieter Nachrichten, Werkzeugergebnisse und vom Agenten gelesene Dateien. Laut [Datenschutzseite](https://jenny.flagdizero.com/privacy/) gibt es kein Jenny-Konto und keinen Jenny-Server. Websuchen gehen an Bing, wenn der Agent das Suchwerkzeug nutzt, und die App prüft täglich bei GitHub auf Updates.',
@@ -1593,9 +1553,9 @@ snippetBlocks: [
       },
       nobodywhoChat: {
         id: 'nobodywho-chat',
-        title: 'NobodyWho Chat: Offline-Chat, der trotzdem Absturzdaten sendet (nicht gemessen)',
+        title: 'NobodyWho Chat: Offline-Chat, der trotzdem Absturzdaten sendet',
         content:
-          '**NobodyWho Chat ist eine kostenlose Open-Source-App für Android, die ein heruntergeladenes Modell auf dem Smartphone ausführt; im Store heißt sie [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** Die App kam nach dem Hauptvergleich hinzu, steht deshalb nicht in der Vergleichstabelle, und wir haben sie nicht auf unseren Testgeräten gemessen.',
+          '**NobodyWho Chat ist eine kostenlose Open-Source-App für Android, die ein heruntergeladenes Modell auf dem Smartphone ausführt; im Store heißt sie [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).**',
         items: [
           '**Modelle und Funktionen:** Der [Beitrag des Anbieters](https://www.nobodywho.ai/posts/nobodywho-chat-app) nennt Gemma 4, Ministral, Granite, LFM und Qwen unter den Modellen, die Sie in der App herunterladen. Der Anbieter beschreibt außerdem Bild- und Audioeingabe bei multimodalen Modellen, Sprachfunktionen und Tool-Aufrufe bei ausgewählten Modellen. Die Modellliste, die die App liest, bot beim Prüfen Chat-Modelle von etwa 0,5 bis 3,8 GB an.',
           '**Wohin Ihr Text geht:** Laut [Datenschutzerklärung](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/) werden Unterhaltungen auf dem Smartphone verarbeitet und gespeichert. Anonyme Absturzberichte und Leistungsdaten eines Teils der Sitzungen gehen an den Diagnosedienst Sentry; sie enthalten Fehlertyp, App- und Betriebssystemversion, Gerätemodell und Modellname, nicht Ihre Nachrichten. Einen Schalter für diese Berichte beschreibt die Erklärung nicht. Google Play führt App-Informationen und Leistungsdaten als erhoben und möglicherweise weitergegeben auf.',
@@ -1613,9 +1573,9 @@ snippetBlocks: [
       },
       privateAiModels: {
         id: 'private-ai-models',
-        title: 'Private AI Models (früher Personal LLM): Offline-Chat mit Werbung in der Gratisversion (nicht gemessen)',
+        title: 'Private AI Models (früher Personal LLM): Offline-Chat mit Werbung in der Gratisversion',
         content:
-          '**Private AI Models, früher Personal LLM, ist eine kostenlose App für Android, die laut Hersteller offene Modelle direkt auf dem Smartphone ausführt und im [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm) angeboten wird.** Die Gratisversion zeigt Werbung. Die App kam nach dem Hauptvergleich hinzu, steht deshalb nicht in der Vergleichstabelle und wurde nicht auf unseren Testgeräten gemessen.',
+          '**Private AI Models, früher Personal LLM, ist eine kostenlose App für Android, die laut Hersteller offene Modelle direkt auf dem Smartphone ausführt und im [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm) angeboten wird.** Die Gratisversion zeigt Werbung.',
         items: [
           '**Modelle und Funktionen:** Die [offizielle Website](https://llm.chinesepowered.com/) und die Store-Einträge nennen Qwen 3.5, Gemma 4, GLM 4.6V Flash und Ministral 3 im Modellkatalog; außerdem lässt sich jede GGUF-Datei per URL laden. Beschrieben werden auch die Suche in angehängten PDF-, Text- oder Markdown-Dateien auf dem Gerät, Bildeingabe mit einer Zusatzdatei, Vorlesen auf dem Gerät und ein eingebauter Geschwindigkeitstest.',
           '**Wohin Ihr Text geht:** Laut [Datenschutzerklärung (englisch)](https://llm.chinesepowered.com/privacy.html) bleiben Unterhaltungen auf dem Gerät und werden nicht erhoben; als Ausnahme nennt sie eine Antwort, die Sie selbst melden. Modelle werden von Hugging Face oder ModelScope geladen, die dabei Ihre IP-Adresse sehen. Anonyme Ereigniszählungen und bereinigte Fehlermeldungen gehen an PostHog und lassen sich in den Einstellungen abschalten; RevenueCat verarbeitet die Kaufdaten.',
@@ -1653,7 +1613,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Verlassen Sie sich nicht auf das Standard-Android-Hintergrund-Verhalten für eine beliebige lokale LLM-App. Auf Samsung- und OnePlus-Geräten wird die Standard-Richtlinie lange Inferenz-Sessions (>2 Minuten) unterbrechen, sofern Sie nicht explizit die App in den Batterieoptimierungs-Einstellungen whitelist. Dies ist die Nummer-Eins-Ursache für "die App hat mitten in der Antwort gestoppt"-Berichte für jede App in diesem Leitfaden.',
+            text: 'Verlassen Sie sich nicht auf das Standard-Android-Hintergrund-Verhalten für eine beliebige lokale LLM-App. Auf Samsung- und OnePlus-Geräten wird die Standard-Richtlinie lange Inferenz-Sessions unterbrechen, sofern Sie nicht explizit die App in den Batterieoptimierungs-Einstellungen whitelist. Dies ist eine häufige Ursache für "die App hat mitten in der Antwort gestoppt"-Berichte für jede App in diesem Leitfaden.',
           },
         ],
       },
@@ -1713,8 +1673,8 @@ snippetBlocks: [
         content: '**Die meisten Fehler mit Android lokalen LLM-Apps kommen von vier vermeidbaren Fehlern.**',
         items: [
           '**Installation von Termux aus dem Play Store.** Die Play Store-Version von Termux ist veraltet (Termux hat 2020 aufgehört, sie zu aktualisieren). Der aktuell verwaltete Build ist auf F-Droid. `pkg install curl` und `pkg install ollama` schlagen beide in der Play Store Termux-Version fehl.',
-          '**Snapdragon-Tempo auf einem Pixel-Telefon erwarten.** Googles Tensor G4 NPU ist nicht für Drittanbieter-Apps zugänglich. Alle sechs Apps laufen nur auf der CPU auf jedem Pixel-Modell. Der Tempovorsprung von MLC Chat wurde auf dem Snapdragon 8 Elite gemessen und gilt nicht für Pixel.',
-          '**Überspringen der Batterieoptimierungs-Whitelist auf Samsung.** Galaxy-Telefone beenden Hintergrundprozesse aggressiv. Eine Generierung, die länger als 90 Sekunden dauert, wird wahrscheinlich durch die Hintergrund-Kill-Richtlinie unterbrochen, sofern Termux oder die LLM-App nicht explizit whitelist ist.',
+          '**Snapdragon-Tempo auf einem Pixel-Telefon erwarten.** Googles Tensor G4 NPU ist nicht für Drittanbieter-Apps zugänglich. Alle sechs Apps laufen nur auf der CPU auf jedem Pixel-Modell.',
+          '**Überspringen der Batterieoptimierungs-Whitelist auf Samsung.** Galaxy-Telefone beenden Hintergrundprozesse aggressiv. Eine lange Generierung kann durch die Hintergrund-Kill-Richtlinie unterbrochen werden, sofern Termux oder die LLM-App nicht explizit whitelist ist.',
           '**Herunterladen von Modellen, die zu groß für das Gerät sind.** Ein 7B Q4_K_M Modell (~4,7 GB) benötigt ~6 GB verfügbaren RAM. Auf einem 12 GB Telefon mit System-Overhead ist dies eng. Auf einem 8 GB Telefon, wird es OOM-kill die App mitten in der Generierung. Verwenden Sie Phi-4 Mini (3,8B, ~2,7 GB) auf Geräten mit 10–12 GB; bei 8 GB wird es knapp, nehmen Sie dort und darunter Qwen3 1,7B (~1,1 GB).',
           '**Annahme, dass Speicher in Downloads zugänglich ist.** Die meisten lokalen LLM-Apps speichern Modelldateien in privatem App-Speicher (`/data/user/0/[app-package]/`), das ohne Root nicht vom Dateimanager durchsuchbar ist. Wenn Sie eine GGUF zum Downloads-Ordner herunterladenc und erwartet, dass die App sie findet, wird sie nicht — verwenden Sie die In-App-Import-Funktion oder zeigen Sie auf den korrekten Pfad in den Einstellungen.',
           '**Gleichzeitiges Betreiben von zwei Inferenz-Apps.** Jede App lädt das Modell in RAM. Zwei 3B-Modelle auf einem 12 GB Telefon hinterlassen ~5 GB für das Betriebssystem, das Kills auslöst. Wenn Sie sowohl MLC Chat als auch PocketPal AI verwenden, schließen Sie eine, bevor Sie die andere öffnen.',
@@ -1741,7 +1701,7 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Kann ein Pixel 9 Pro ein 7B-Modell betreiben?',
-            a: 'Ja, der Pixel 9 Pro hat 16 GB RAM — genug Kopfraum, um ein 7B Q4_K_M-Modell (~4,7 GB Modellgewicht) mit immer noch verfügbarem System-RAM zu betreiben. Die Geschwindigkeit ist ~8–10 Token/Sek. in dieser Größe (nur CPU auf Tensor G4). Verwenden Sie PocketPal AI oder Maid mit einem 7B GGUF für diesen Anwendungsfall. Für echtzeitliche Gesprächsgeschwindigkeit bleiben Sie bei Phi-4 Mini (3,8B, ~10–18 Token/Sek.) auf dem Pixel 9 Pro.',
+            a: 'Ja, der Pixel 9 Pro hat 16 GB RAM — genug Kopfraum, um ein 7B Q4_K_M-Modell (~4,7 GB Modellgewicht) mit immer noch verfügbarem System-RAM zu betreiben. Auf Tensor G4 läuft es nur auf der CPU. Verwenden Sie PocketPal AI oder Maid mit einem 7B GGUF für diesen Anwendungsfall. Für flüssige Gespräche bleiben Sie auf dem Pixel 9 Pro beim kleineren Phi-4 Mini (3,8B).',
           },
           {
             q: 'Nutzen diese Apps die Snapdragon NPU?',
@@ -1749,7 +1709,7 @@ snippetBlocks: [
           },
           {
             q: 'Kann ich lokale KI auf einem Samsung Galaxy S22 betreiben?',
-            a: 'Ja, auf 8 GB RAM Varianten. Das Galaxy S22 läuft Snapdragon 8 Gen 1 (oder Exynos 2200 in einigen Regionen). PocketPal AI und Maid mit Qwen3 1,7B oder SmolLM2 1,7B arbeiten bei ~8–12 Token/Sek. Phi-4 Mini (3,8B) ist machbar aber eng auf 8 GB RAM — schließen Sie alle anderen Apps zunächst. Das Demo-APK von MLC ist für den Snapdragon 8 Gen 2 gebaut; MLC Chat ist auf dem Snapdragon 8 Gen 1 daher nicht verifiziert.',
+            a: 'Ja, auf 8 GB RAM Varianten. Das Galaxy S22 läuft Snapdragon 8 Gen 1 (oder Exynos 2200 in einigen Regionen). PocketPal AI und Maid mit Qwen3 1,7B oder SmolLM2 1,7B sind die praktikable Wahl. Phi-4 Mini (3,8B) ist machbar aber eng auf 8 GB RAM — schließen Sie alle anderen Apps zunächst. Das Demo-APK von MLC ist für den Snapdragon 8 Gen 2 gebaut; MLC Chat ist auf dem Snapdragon 8 Gen 1 daher nicht verifiziert.',
           },
           {
             q: 'Benötige ich Root mein Telefon für lokale KI?',
@@ -1825,14 +1785,14 @@ snippetBlocks: [
           '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) — Modell-Autorität-Artikel: welche Open-Weight-Modelle überall Hardware-Konfigurationen hinweg zu verwenden sind.',
           '[Open-Source-Alternativen zu ChatGPT Plus](/de/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat und Jan: Funktionsvergleich mit ChatGPT Plus.',
           '[Bestes Qwen-Modell für das Coding](/de/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder auf Android via Termux + Ollama: Machbarkeit und Einrichtung.',
-          '[Android LLM-Apps: Schnelle Empfehlungen](/de/prompt-bites/best-local-llm-apps-android) — nur wissen, welche App installieren? Schneller Vergleich ohne Benchmarks: MLC Chat, Pocketpal, Termux + Ollama.',
+          '[Android LLM-Apps: Schnelle Empfehlungen](/de/prompt-bites/best-local-llm-apps-android) — nur wissen, welche App installieren? Kurzer Vergleich: MLC Chat, Pocketpal, Termux + Ollama.',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Beste lokale LLM-Apps für Android 2026: 6 Apps im Vergleich auf echten Telefonen',
+      headline: 'Beste lokale LLM-Apps für Android 2026: 6 Apps im Vergleich',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-llm-apps-android',
@@ -1863,14 +1823,14 @@ snippetBlocks: [
     dateModified: '2026-12-22',
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
-    title: 'Meilleures applications LLM locales pour Android en 2026 : 6 applications testées sur de vrais téléphones',
+    title: 'Meilleures applications LLM locales pour Android en 2026 : 6 applications comparées',
     seoTitle: 'LLMs Locaux sur Android 2026 : Performance GPU & Configuration',
     intro:
-      '**Lors de notre test sur le Galaxy S25 Ultra, MLC Chat était l\'application IA locale la plus rapide d\'Android — elle s’exécute sur le GPU mobile du Galaxy S25 Ultra et du OnePlus 13 pour atteindre ~40 tokens/sec sur Qwen3 1.7B, contre 8–16 tokens/sec pour les applications CPU seul sur le même matériel. Son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024 : considérez-la comme un choix de vitesse plutôt que comme une application polyvalente. PocketPal AI est le meilleur choix équilibré pour la plupart des utilisateurs : il supporte n\'importe quel modèle GGUF, possède une interface utilisateur native soignée et gère correctement le stockage Android. Ollama via Termux est la solution pour les utilisateurs avancés — l\'écosystème complet Ollama (tous les modèles, API compatible OpenAI, utilisation d\'outils) sur votre téléphone, au prix d\'une configuration terminal. Maid est le choix puriste open-source : distribué via F-Droid, entièrement hors ligne, pas de dépendance Play Store et importation GGUF directe. Layla est l\'option conviviale pour débutants avec une sélection de modèles curés. Private AI vise les utilisateurs soucieux de confidentialité, avec une configuration simple et non technique. Les utilisateurs Android ont un avantage critique sur iPhone : le sideloading, Termux et la capacité à installer depuis F-Droid donnent accès à des outils simplement indisponibles sur iOS.** Six applications Android exécutent des modèles de langage volumineux entièrement hors ligne en 2026 : MLC Chat, Maid, Layla, Ollama via Termux, Private AI et PocketPal AI. Elles diffèrent par l’utilisation du GPU, la portée de la bibliothèque de modèles et l\'intégration Android — et le meilleur choix dépend de votre priorité : la vitesse (MLC Chat sur le GPU), la flexibilité maximale (Ollama via Termux) ou une interface utilisateur native soignée (Layla ou PocketPal AI). Ce guide compare les six applications sur le Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4) et OnePlus 13 (Snapdragon 8 Elite), couvrant l’inférence Snapdragon vs MediaTek vs Tensor G4, les réalités de la fragmentation Android et la façon dont chaque application gère le stockage, les limites d\'arrière-plan et la feuille de partage Android. MemoryAI a été ajoutée après la comparaison principale et n\'a pas été mesurée. Laria, Mobile LM Server et On Device LLM ont été ajoutées plus tard et n\'ont pas non plus été mesurées.',
+      '**MLC Chat exécute les modèles sur le GPU du téléphone, sur les appareils Android pris en charge, selon la documentation Android de MLC. Son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024 : considérez-la comme une option GPU plutôt que comme une application polyvalente. PocketPal AI est le meilleur choix équilibré pour la plupart des utilisateurs : il supporte n\'importe quel modèle GGUF, possède une interface utilisateur native soignée et gère correctement le stockage Android. Ollama via Termux est la solution pour les utilisateurs avancés — l\'écosystème complet Ollama (tous les modèles, API compatible OpenAI, utilisation d\'outils) sur votre téléphone, au prix d\'une configuration terminal. Maid est le choix puriste open-source : distribué via F-Droid, entièrement hors ligne, pas de dépendance Play Store et importation GGUF directe. Layla est l\'option conviviale pour débutants avec une sélection de modèles curés. Private AI vise les utilisateurs soucieux de confidentialité, avec une configuration simple et non technique. Les utilisateurs Android ont un avantage critique sur iPhone : le sideloading, Termux et la capacité à installer depuis F-Droid donnent accès à des outils simplement indisponibles sur iOS.** Six applications Android exécutent des modèles de langage volumineux entièrement hors ligne en 2026 : MLC Chat, Maid, Layla, Ollama via Termux, Private AI et PocketPal AI. Elles diffèrent par l’utilisation du GPU, la portée de la bibliothèque de modèles et l\'intégration Android — et le meilleur choix dépend de votre priorité : l’exécution sur GPU (MLC Chat), la flexibilité maximale (Ollama via Termux) ou une interface utilisateur native soignée (Layla ou PocketPal AI). Ce guide compare les six applications d’après leurs fonctions documentées et couvre l’inférence Snapdragon vs MediaTek vs Tensor G4, les réalités de la fragmentation Android et la façon dont chaque application gère le stockage, les limites d\'arrière-plan et la feuille de partage Android.',
     metaDescription:
-      'Comment les LLMs locaux fonctionnent sur Android 2026 — benchmarks sur S25 Ultra, Pixel 9 Pro, OnePlus 13. Vitesses GPU, support GGUF, limites RAM. 6 apps comparées.',
+      'Comment les LLM locaux fonctionnent sur Android en 2026 : GPU, prise en charge du GGUF, limites de RAM. 6 apps comparées d’après leur documentation.',
     twitterDescription:
-      'IA locale sur Android en 2026 : MLC Chat atteint ~40 tok/sec sur le GPU Snapdragon. Maid offre un accès complet à GGUF. Ollama via Termux est la solution pour les utilisateurs avancés. Comparaison complète de 6 applications sur S25 Ultra, Pixel 9 Pro, OnePlus 13.',
+      'IA locale sur Android en 2026 : PocketPal AI pour la plupart, Maid pour le GGUF, Ollama via Termux pour les utilisateurs avancés, MLC Chat pour l’exécution sur GPU (aucune mise à jour de l’application depuis 2024).',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -1902,20 +1862,20 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**PocketPal AI est la meilleure application de LLM local pour la plupart des utilisateurs d’Android : tout modèle GGUF, une interface soignée et une gestion correcte du stockage. MLC Chat a été la plus rapide lors de notre test sur Snapdragon 8 Elite, mais ⚠️ elle n’a reçu aucune mise à jour depuis le 26 septembre 2024 (plus de deux ans) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier (APK uniquement, selon la documentation de MLC). Six applications sont comparées sur de vrais téléphones ; les autres applications présentées plus bas n’ont pas été mesurées.**',
+      '**PocketPal AI est la meilleure application de LLM local pour la plupart des utilisateurs d’Android : tout modèle GGUF, une interface soignée et une gestion correcte du stockage. MLC Chat s’exécute sur le GPU du téléphone, mais ⚠️ elle n’a reçu aucune mise à jour depuis le 26 septembre 2024 (plus de deux ans) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier (APK uniquement, selon la documentation de MLC). Six applications sont comparées d’après leurs fonctions documentées ; PromptQuorum ne les a pas mesurées. Ces choix sont éditoriaux.**',
     quickAnswerTop: {
       fr: {
         question: 'Quelle est la meilleure application pour exécuter l\'IA locale sur Android en 2026 ?',
         answer:
-          'Lors de nos tests, MLC Chat était le plus rapide sur les appareils Snapdragon 8 Elite (S25 Ultra, OnePlus 13) en s’exécutant sur le GPU (~40 tokens/sec sur Qwen3 1.7B), mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024. PocketPal AI est le meilleur choix global pour la plupart des utilisateurs : support GGUF large, interface soignée et gestion correcte du stockage Android. Ollama via Termux offre l\'écosystème Ollama complet incluant l\'utilisation d\'outils et une API compatible OpenAI. Sur Pixel 9 Pro (Tensor G4), les applications tierces n’ont pas ici de chemin NPU — MLC Chat et PocketPal AI y fonctionnent tous deux en CPU seul, livrant ~10–18 tokens/sec sur Phi-4 Mini.',
+          'PocketPal AI est le meilleur choix global pour la plupart des utilisateurs : support GGUF large, interface soignée et gestion correcte du stockage Android. MLC Chat exécute les modèles sur le GPU mobile, selon la documentation Android de MLC, mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024. Ollama via Termux offre l\'écosystème Ollama complet incluant l\'utilisation d\'outils et une API compatible OpenAI. Sur Pixel 9 Pro (Tensor G4), les applications tierces n’ont pas ici de chemin NPU — MLC Chat et PocketPal AI y fonctionnent tous deux en CPU seul.',
         bullets: [
-          'MLC Chat — le plus rapide lors de notre test sur Snapdragon 8 Elite sur le GPU : ~40 tok/sec (Qwen3 1.7B) sur Galaxy S25 Ultra. En APK uniquement, sans mise à jour de l’application depuis le 26 septembre 2024.',
+          'MLC Chat — exécute les modèles sur le GPU du téléphone, selon la documentation Android de MLC. En APK uniquement, sans mise à jour de l’application depuis le 26 septembre 2024.',
           'PocketPal AI — le meilleur global : support GGUF, interface soignée, gestion correcte du stockage Android, intégration Hugging Face.',
           'Ollama via Termux — meilleur pour utilisateurs avancés : écosystème Ollama complet, utilisation d\'outils, API compatible OpenAI sur l\'appareil.',
           'Maid — meilleur choix open-source : distribution F-Droid, pas de dépendance Google Play, importation GGUF directe via gestionnaire de fichiers.',
           'Layla — meilleur pour débutants : téléchargements de modèles curés, configuration simple, pas de terminal requis.',
           'Private AI — pensée pour les utilisateurs soucieux de confidentialité : chat sur l\'appareil et configuration simple.',
-          'Sur Tensor G4 (Pixel 9) : NPU n\'est pas exposé aux applications tierces — les six applications s\'exécutent en CPU seul, livrant 10–18 tok/sec sur Phi-4 Mini.',
+          'Sur Tensor G4 (Pixel 9) : NPU n\'est pas exposé aux applications tierces — les six applications s\'exécutent en CPU seul.',
           'Avantage Android : Termux, F-Droid et sideloading déverrouillent des outils indisponibles sur iOS — Ollama via Termux n\'a pas d\'équivalent iPhone.',
         ],
         updatedDate: '2026-12-22',
@@ -1933,20 +1893,20 @@ snippetBlocks: [
       { label: 'Ollama via Termux', anchor: '#ollama-termux' },
       { label: 'Private AI', anchor: '#private-ai' },
       { label: 'PocketPal AI', anchor: '#pocketpal-ai' },
-      { label: 'MemoryAI : chat hors ligne avec mémoire modifiable (non mesuré)', anchor: '#memoryai' },
-      { label: 'Laria : assistant payant avec modèles locaux et cloud (non mesuré)', anchor: '#laria' },
-      { label: 'Mobile LM Server : serveur API local sur votre téléphone (non mesuré)', anchor: '#mobile-lm-server' },
-      { label: 'On Device LLM : chat hors ligne simple avec modèles intégrés (non mesuré)', anchor: '#on-device-llm' },
-      { label: 'Conduit : client pour Open WebUI et vos propres serveurs (non mesuré)', anchor: '#conduit' },
-      { label: 'Skales : appli d’agent pour ordinateur et téléphone (non mesuré)', anchor: '#skales' },
-      { label: 'Prefy : espace d’agents en bêta fermée avec APK Android (non mesuré)', anchor: '#prefy' },
-      { label: 'Zero1LLM : IA locale reliée à l’ordinateur (non mesuré)', anchor: '#zero1llm' },
-      { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)', anchor: '#kelivo' },
-      { label: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)', anchor: '#synaplan' },
-      { label: 'SeekerClaw : agent sur le téléphone avec modèle cloud ou votre serveur (non mesuré)', anchor: '#seekerclaw' },
-      { label: 'Jenny : agent sur téléphone dont l’APK GitHub peut utiliser votre serveur de modèle (non mesuré)', anchor: '#jenny' },
-      { label: 'NobodyWho Chat : chat hors ligne qui envoie tout de même des données de plantage (non mesuré)', anchor: '#nobodywho-chat' },
-      { label: 'Private AI Models (ex-Personal LLM) : discussion hors ligne avec publicité en version gratuite (non mesuré)', anchor: '#private-ai-models' },
+      { label: 'MemoryAI : chat hors ligne avec mémoire modifiable', anchor: '#memoryai' },
+      { label: 'Laria : assistant payant avec modèles locaux et cloud', anchor: '#laria' },
+      { label: 'Mobile LM Server : serveur API local sur votre téléphone', anchor: '#mobile-lm-server' },
+      { label: 'On Device LLM : chat hors ligne simple avec modèles intégrés', anchor: '#on-device-llm' },
+      { label: 'Conduit : client pour Open WebUI et vos propres serveurs', anchor: '#conduit' },
+      { label: 'Skales : appli d’agent pour ordinateur et téléphone', anchor: '#skales' },
+      { label: 'Prefy : espace d’agents en bêta fermée avec APK Android', anchor: '#prefy' },
+      { label: 'Zero1LLM : IA locale reliée à l’ordinateur', anchor: '#zero1llm' },
+      { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès', anchor: '#kelivo' },
+      { label: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur', anchor: '#synaplan' },
+      { label: 'SeekerClaw : agent sur le téléphone avec modèle cloud ou votre serveur', anchor: '#seekerclaw' },
+      { label: 'Jenny : agent sur téléphone dont l’APK GitHub peut utiliser votre serveur de modèle', anchor: '#jenny' },
+      { label: 'NobodyWho Chat : chat hors ligne qui envoie tout de même des données de plantage', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (ex-Personal LLM) : discussion hors ligne avec publicité en version gratuite', anchor: '#private-ai-models' },
       { label: 'Fragmentation Android : Stockage, RAM et limites d\'arrière-plan', anchor: '#android-fragmentation' },
       { label: 'Intégration feuille de partage Android', anchor: '#share-sheet' },
       { label: 'Chemins de sideload et Termux : L\'avantage Android', anchor: '#sideload-paths' },
@@ -1957,21 +1917,21 @@ snippetBlocks: [
       { label: 'Lectures connexes', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'Le diaporama couvre : 6 applications Android LLM locales comparées sur 3 vrais téléphones (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), tableau de vitesses (MLC Chat ~40 tok/sec sur le GPU), comparaison de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guide de sélection d\'application, solutions aux limites d\'arrière-plan Android et 6 erreurs courantes. Téléchargez le PDF comme carte de référence IA Android.',
+    gammaDescription: 'Le diaporama couvre : 6 applications Android LLM locales comparées d’après leurs fonctions documentées, comparaison de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guide de sélection d\'application, solutions aux limites d\'arrière-plan Android et 6 erreurs courantes. Téléchargez le PDF comme carte de référence IA Android.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat était le leader en vitesse lors de notre test sur Snapdragon 8 Elite.** Sur le GPU, elle livre ~40 tokens/sec sur Qwen3 1.7B et ~22 tokens/sec sur Phi-4 Mini sur le Galaxy S25 Ultra — sur Phi-4 Mini, environ 1,6 à 2,2 fois la vitesse des applications CPU seul sur le même matériel. L’application elle-même n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
+          '**MLC Chat est le choix pour l’exécution sur GPU sur les téléphones Snapdragon.** Elle exécute les modèles sur le GPU du téléphone, selon la documentation Android de MLC. L’application elle-même n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
           '**PocketPal AI est le meilleur choix global pour la plupart des utilisateurs Android.** Il supporte l\'écosystème GGUF complet, s\'intègre avec Hugging Face pour les téléchargements de modèles, gère correctement le stockage Android et possède l\'interface utilisateur native la plus soignée parmi les six applications.',
           '**Ollama via Termux apporte sur Android l\'écosystème Ollama complet et une API locale compatible OpenAI.** Ce n\'est pas la seule application ici à proposer une API locale (Mobile LM Server et On Device LLM en annoncent aussi une), mais c\'est la voie vers toute la bibliothèque de modèles Ollama et l\'utilisation d\'outils.',
-          '**Tensor G4 (Pixel 9 Pro) n\'expose pas son NPU aux applications tierces.** Les six applications s\'exécutent en CPU seul sur Pixel 9 Pro, livrant 10–18 tokens/sec sur Phi-4 Mini — plus lent que le résultat Snapdragon 8 Elite équivalent.',
+          '**Tensor G4 (Pixel 9 Pro) n\'expose pas son NPU aux applications tierces.** Les six applications s\'exécutent en CPU seul sur Pixel 9 Pro.',
           '**Maid est le choix F-Droid / dé-googlifié.** Pas de dépendance Play Store, pas de compte Google requis et importation GGUF directe depuis le gestionnaire de fichiers. Le meilleur choix pour les utilisateurs Android qui évitent les services Google.',
-          '**MemoryAI est le choix pour les documents, une mémoire modifiable ou un enfant qui utilise le téléphone (ajoutée après les benchmarks, donc non mesurée ici).** Elle est gratuite et hors ligne, apporte un Kid Mode protégé par PIN et l\'import GGUF, son code est fermé et Google Play affiche la version 1.0.89.',
-          '**Laria est le choix payant pour réunir modèles locaux et points d\'accès cloud dans une seule appli (ajoutée après les benchmarks, donc non mesurée ici).** Son code est fermé, elle coûte 3,99 $ sur le store américain (13 décembre 2026) et la page du développeur montre des exemples de contenu explicite.',
-          '**Mobile LM Server est le choix pour une API de type OpenAI ou Ollama sur le téléphone (ajoutée après les benchmarks, donc non mesurée ici).** L\'installation est gratuite, avec publicités et achats intégrés, le code est fermé, et sa politique de confidentialité et sa fiche Sécurité des données divergent sur la position.',
-          '**On Device LLM est un chat hors ligne simple et gratuit avec sept modèles intégrés (ajouté après les benchmarks, donc non mesuré ici).** C\'est une appli en version 1.0 avec plus de 1 000 installations, sans mise à jour depuis le 11 septembre 2026 et sans dépôt de code public trouvé.',
+          '**MemoryAI est le choix pour les documents, une mémoire modifiable ou un enfant qui utilise le téléphone.** Elle est gratuite et hors ligne, apporte un Kid Mode protégé par PIN et l\'import GGUF, son code est fermé et Google Play affiche la version 1.0.89.',
+          '**Laria est le choix payant pour réunir modèles locaux et points d\'accès cloud dans une seule appli.** Son code est fermé, elle coûte 3,99 $ sur le store américain (13 décembre 2026) et la page du développeur montre des exemples de contenu explicite.',
+          '**Mobile LM Server est le choix pour une API de type OpenAI ou Ollama sur le téléphone.** L\'installation est gratuite, avec publicités et achats intégrés, le code est fermé, et sa politique de confidentialité et sa fiche Sécurité des données divergent sur la position.',
+          '**On Device LLM est un chat hors ligne simple et gratuit avec sept modèles intégrés.** C\'est une appli en version 1.0 avec plus de 1 000 installations, sans mise à jour depuis le 11 septembre 2026 et sans dépôt de code public trouvé.',
           '**Les limites d\'arrière-plan d\'Android sont le plus grand problème d\'utilisabilité.** Android tue agressivement les processus d\'arrière-plan sur la plupart des ROM OEM (particulièrement Samsung, OnePlus et Xiaomi). Les applications effectuant une inférence active doivent être verrouillées dans la barre d\'applications récentes ou configurées dans les paramètres d\'optimisation de batterie pour éviter les interruptions au milieu de la génération.',
           '**Le stockage de modèle est le deuxième plus grand problème Android.** Chaque modèle GGUF fait 1–8 GB. La division d\'Android entre les partitions de stockage interne signifie que les modèles doivent être stockés dans le répertoire privé de l\'application ou à un emplacement spécifiquement configuré — pas dans "Téléchargements" pour la plupart des applications.',
           '**L\'avantage Android est réel : Termux et sideloading déverrouillent des outils sans équivalent iOS.** Ollama via Termux n\'est pas possible sur iPhone. Les applications F-Droid et le sideloading ADB donnent aux utilisateurs Android un accès à des applications que Google Play ne peut pas proposer.',
@@ -1981,12 +1941,10 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'Faits rapides',
         items: [
-          '**Appareils de test :** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Familles de chipsets testées :** Snapdragon 8 Elite, Tensor G4 (NPU non exposé aux applications tierces), MediaTek Dimensity 9400 (spécifications APU couvertes ; pas d\'appareil de test).',
-          '**Meilleur modèle pour Android 12 GB :** Phi-4 Mini (3.8B, ~2.7 GB à Q4_K_M) — s\'exécute sur les six applications sur les trois appareils de test.',
+          '**Familles de chipsets couvertes :** Snapdragon 8 Elite, Tensor G4 (NPU non exposé aux applications tierces), MediaTek Dimensity 9400 (spécifications APU couvertes).',
+          '**Meilleur modèle pour Android 12 GB :** Phi-4 Mini (3.8B, ~2.7 GB à Q4_K_M).',
           '**Meilleur modèle pour Android 8 GB :** Qwen3 1.7B ou SmolLM2 1.7B — s\'exécute sur tous ; Gemma 3 1B pour les appareils très contraints.',
           '**RAM minimum pour modèles 3B :** 6 GB RAM appareil. Au-dessous, restez à des modèles 1.7B.',
-          '**Tokens/sec sur S25 Ultra (Phi-4 Mini) :** MLC Chat ~22 tok/sec (GPU), PocketPal AI ~16 tok/sec (CPU/Vulkan), Maid ~18 tok/sec (Vulkan), Layla ~14 tok/sec (CPU), Private AI ~13 tok/sec (CPU), Ollama Termux ~10 tok/sec (CPU).',
           '**Play Store vs. F-Droid :** Layla, PocketPal AI et Private AI sont sur Google Play. MLC Chat se télécharge en APK depuis la documentation Android de MLC. Maid est principalement sur F-Droid. Ollama via Termux requiert Termux depuis F-Droid.',
           '**Intégration feuille de partage (Android) :** Seules PocketPal AI et Layla gèrent l\'entrée native de la feuille de partage Android à partir de mai 2026.',
         ],
@@ -1995,84 +1953,70 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'Tableau de comparaison',
         content:
-          '**Vitesses de tokens mesurées sur Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) exécutant Phi-4 Mini en quantisation Q4_K_M.** Aucune des six applications n’utilise le NPU ; la documentation Android de MLC décrit une exécution sur GPU pour MLC Chat.',
+          '**Six applications comparées selon l’usage du GPU, la prise en charge du NPU et le profil d’utilisateur.** Aucune des six applications n’utilise le NPU ; la documentation Android de MLC décrit une exécution sur GPU pour MLC Chat.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Lors de notre test sur le Galaxy S25 Ultra, MLC Chat menait la vitesse IA locale sur Android en s’exécutant sur le GPU Snapdragon, atteignant ~22 tokens/sec sur Phi-4 Mini et ~40 tokens/sec sur Qwen3 1.7B sur le Galaxy S25 Ultra — environ 1,6 à 2,2 fois la vitesse sur Phi-4 Mini des applications CPU seul sur le même matériel — mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
+            text: 'MLC Chat s’exécute sur le GPU du téléphone selon la documentation Android de MLC, mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024 ; PocketPal AI est notre choix éditorial pour la plupart des utilisateurs.',
           },
         ],
-        columns: ['Application', 'Tokens/sec (S25 Ultra, Phi-4 Mini)', 'Support NPU', 'Meilleur pour'],
+        columns: ['Application', 'Support NPU', 'Meilleur pour'],
         rows: [
           {
             'Application': '[MLC Chat](https://llm.mlc.ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~22 tok/sec (GPU)',
             'Support NPU': 'Non (GPU)',
-            'Meilleur pour': 'Utilisateurs orientés vitesse sur téléphones Snapdragon',
+            'Meilleur pour': 'Exécution sur GPU sur téléphones Snapdragon',
           },
           {
             'Application': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~18 tok/sec (GPU Vulkan)',
             'Support NPU': 'Non (GPU via Vulkan)',
             'Meilleur pour': 'Utilisateurs open-source / F-Droid, accès GGUF complet',
           },
           {
             'Application': '[Layla](https://www.layla-network.ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~14 tok/sec (CPU)',
             'Support NPU': 'Non',
             'Meilleur pour': 'Débutants, téléchargements de modèles curés',
           },
           {
             'Application': '[Ollama via Termux](https://ollama.com)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~10 tok/sec (CPU)',
             'Support NPU': 'Non (CPU seul dans le build Termux standard)',
             'Meilleur pour': 'Utilisateurs avancés, accès API, utilisation d\'outils',
           },
           {
             'Application': '[Private AI](https://play.google.com/store/apps/details?id=us.valkon.privateai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~13 tok/sec (CPU)',
             'Support NPU': 'Non',
             'Meilleur pour': 'Utilisateurs orientés confidentialité',
           },
           {
             'Application': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~16 tok/sec (CPU/Vulkan)',
             'Support NPU': 'Non (GPU via Vulkan)',
             'Meilleur pour': 'La plupart des utilisateurs — meilleure interface + écosystème GGUF complet',
           },
           {
             'Application': '[MemoryAI](/fr/power-local-llm/memoryai-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Non mesurée',
-            'Support NPU': 'Non testée',
-            'Meilleur pour': 'Documents, mémoire modifiable, Kid Mode (ajoutée après les benchmarks)',
+            'Support NPU': '—',
+            'Meilleur pour': 'Documents, mémoire modifiable, Kid Mode',
           },
           {
             'Application': '[Laria](/fr/power-local-llm/laria-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Non mesurée',
-            'Support NPU': 'Non testée',
+            'Support NPU': '—',
             'Meilleur pour': 'Modèles locaux et points d\'accès cloud (appli payante)',
           },
           {
             'Application': '[Mobile LM Server](/fr/power-local-llm/chaterminal-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Non mesurée',
-            'Support NPU': 'Non testée',
+            'Support NPU': '—',
             'Meilleur pour': 'Serveur API local sur le téléphone (pubs, achats intégrés)',
           },
           {
             'Application': '[On Device LLM](/fr/power-local-llm/on-device-llm-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Non mesurée',
-            'Support NPU': 'Non testée',
+            'Support NPU': '—',
             'Meilleur pour': 'Chat hors ligne simple (pas de MAJ depuis 11 sept. 2026)',
           },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Sur Pixel 9 Pro (Tensor G4), retirez MLC Chat de la première place — les six applications s\'exécutent en CPU seul, et PocketPal AI et Maid avancent sur la qualité de l\'interface. L’avance de vitesse de MLC Chat ne se retrouve pas sur Tensor G4 dans nos chiffres.',
-          },
-          {
-            type: 'warning',
-            text: 'Les chiffres tokens/sec de Layla et Private AI sont des estimations de chemin CPU pour Phi-4 Mini Q4_K_M. Les vitesses réelles varient selon l\'état thermique — l\'inférence soutenue sur un téléphone chaud peut chuter 20–30% de la figure de démarrage à froid.',
+            text: 'Sur Pixel 9 Pro (Tensor G4), placez PocketPal AI ou Maid en premier — les six applications s\'exécutent en CPU seul, l’exécution sur GPU de MLC Chat ne s’y applique donc pas.',
           },
         ],
       },
@@ -2084,25 +2028,25 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'plain-terms',
-            text: 'Choisissez MLC Chat si vous avez un téléphone Snapdragon 8 Elite et souhaitez l\'inférence la plus rapide possible en acceptant un APK installé manuellement, sans mise à jour depuis septembre 2024. Choisissez PocketPal AI si vous voulez la meilleure application globale avec le support de modèles le plus large et l\'interface utilisateur la plus soignée. Choisissez Ollama via Termux si vous voulez une API IA locale complète sur votre téléphone et êtes à l\'aise avec un terminal. Choisissez Maid si vous voulez une option entièrement open-source distribuée via F-Droid sans dépendance Google. Choisissez Layla si vous êtes nouveau à l\'IA locale et souhaitez des téléchargements de modèles curés. Choisissez Private AI si la confidentialité des données et les permissions minimales sont votre préoccupation principale.',
+            text: 'Choisissez MLC Chat si vous avez un téléphone Snapdragon 8 Elite et souhaitez une inférence sur GPU en acceptant un APK installé manuellement, sans mise à jour depuis septembre 2024. Choisissez PocketPal AI si vous voulez la meilleure application globale avec le support de modèles le plus large et l\'interface utilisateur la plus soignée. Choisissez Ollama via Termux si vous voulez une API IA locale complète sur votre téléphone et êtes à l\'aise avec un terminal. Choisissez Maid si vous voulez une option entièrement open-source distribuée via F-Droid sans dépendance Google. Choisissez Layla si vous êtes nouveau à l\'IA locale et souhaitez des téléchargements de modèles curés. Choisissez Private AI si la confidentialité des données et les permissions minimales sont votre préoccupation principale.',
           },
         ],
         items: [
           '**Téléphone Snapdragon 8 Elite (S25 Ultra, OnePlus 13) :** Commencez avec MLC Chat seulement si vous acceptez un APK installé manuellement, sans mise à jour depuis septembre 2024 ; sinon, commencez avec PocketPal AI. Si vous avez besoin de modèles pas dans la bibliothèque MLC Chat, ajoutez PocketPal AI comme votre deuxième application — elle couvre l\'écosystème GGUF complet avec inférence accélérée Vulkan.',
-          '**Pixel 9 Pro (Tensor G4) :** L’avance de vitesse de MLC Chat disparaît — PocketPal AI est le meilleur choix pour la qualité d\'interface et la portée des modèles. MLC Chat bascule à CPU seul sur Tensor G4, perdant son avantage de vitesse.',
+          '**Pixel 9 Pro (Tensor G4) :** PocketPal AI est le meilleur choix pour la qualité d\'interface et la portée des modèles. MLC Chat y fonctionne en CPU seul, son exécution sur GPU ne s’y applique donc pas.',
           '**N\'importe quel Android, personnalisation en premier :** Ollama via Termux + un frontend de chat connecté au serveur Ollama local est la configuration la plus capable. Requiert ~30 minutes de travail terminal mais offre une API compatible OpenAI, utilisation d\'outils et accès à la bibliothèque de modèles Ollama complète.',
           '**Téléphone dé-googlifié / confidentialité :** Maid depuis F-Droid. Fonctionne sur GrapheneOS, CalyxOS et autres builds dé-googlifiés. Pas de dépendance Play Services.',
-          '**Documents, mémoire modifiable ou enfant qui utilise le téléphone :** MemoryAI (ajoutée après les benchmarks, non mesurée ici). Gratuite et hors ligne, avec un Kid Mode protégé par PIN ; les stores indiquent 4 Go de RAM minimum.',
-          '**Modèles locaux et points d\'accès cloud dans une appli payante :** Laria (ajoutée après les benchmarks, non mesurée ici). Lisez d\'abord les notes sur le contenu et la classification d\'âge.',
-          '**Une API locale de type OpenAI ou Ollama sur le téléphone :** Mobile LM Server (ajoutée après les benchmarks, non mesurée ici). Prévoyez publicités et achats intégrés.',
-          '**Un chat hors ligne simple et gratuit avec modèles intégrés :** On Device LLM (ajouté après les benchmarks, non mesuré ici). C\'est une appli en version 1.0 sans mise à jour depuis le 11 septembre 2026, peut-être plus maintenue.',
+          '**Documents, mémoire modifiable ou enfant qui utilise le téléphone :** MemoryAI. Gratuite et hors ligne, avec un Kid Mode protégé par PIN ; les stores indiquent 4 Go de RAM minimum.',
+          '**Modèles locaux et points d\'accès cloud dans une appli payante :** Laria. Lisez d\'abord les notes sur le contenu et la classification d\'âge.',
+          '**Une API locale de type OpenAI ou Ollama sur le téléphone :** Mobile LM Server. Prévoyez publicités et achats intégrés.',
+          '**Un chat hors ligne simple et gratuit avec modèles intégrés :** On Device LLM. C\'est une appli en version 1.0 sans mise à jour depuis le 11 septembre 2026, peut-être plus maintenue.',
           '**Téléphone 8 GB RAM :** N\'importe quelle des six applications avec Qwen3 1.7B ou SmolLM2 1.7B. PocketPal AI gère le stockage de modèles le plus élégamment sur les appareils contraints.',
           '**Samsung Galaxy (n\'importe quel modèle) :** Soyez conscient du tueur d\'arrière-plan agressif de Samsung. Verrouillez l\'application IA dans la barre d\'applications récentes et ajoutez-la à Maintenance d\'appareil → Batterie → Applications en veille pour éviter les interruptions au milieu d\'une inférence.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Si vous avez un téléphone Snapdragon et souhaitez principalement un chat hors ligne, exécutez à la fois MLC Chat (pour la vitesse sur les sessions courtes) et PocketPal AI (pour les travaux plus longs avec des modèles non disponibles dans la bibliothèque MLC). Ils coexistent bien et utilisent un stockage de modèles séparé.',
+            text: 'Si vous avez un téléphone Snapdragon et souhaitez principalement un chat hors ligne, exécutez à la fois MLC Chat (pour l’inférence sur GPU lors de sessions courtes) et PocketPal AI (pour les travaux plus longs avec des modèles non disponibles dans la bibliothèque MLC). Ils coexistent bien et utilisent un stockage de modèles séparé.',
           },
         ],
       },
@@ -2110,42 +2054,38 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Comparaison des chipsets : Snapdragon vs. MediaTek vs. Tensor',
         content:
-          '**Snapdragon 8 Elite est le chipset le plus capable pour l\'inférence IA locale sur Android en 2026 — MLC Chat sur son GPU a donné le résultat le plus rapide de notre test.** Tensor G4 et MediaTek Dimensity 9400 exécutent les six applications en mode CPU ou GPU Vulkan uniquement.',
+          '**Snapdragon 8 Elite est le chipset le plus capable pour l\'inférence IA locale sur Android en 2026 — MLC Chat peut exécuter les modèles sur son GPU.** Tensor G4 et MediaTek Dimensity 9400 exécutent les six applications en mode CPU ou GPU Vulkan uniquement.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Sur le Snapdragon 8 Elite, MLC Chat exécuté sur le GPU a atteint environ 1,6 à 2,2 fois la vitesse des applications CPU seul sur Phi-4 Mini ; aucune des six applications n’utilise le NPU.',
+            text: 'Sur le Snapdragon 8 Elite, MLC Chat exécute les modèles sur le GPU ; aucune des six applications n’utilise le NPU.',
           },
         ],
-        columns: ['Chipset', 'Trouvé dans', 'NPU pour applications tierces', 'Meilleur chemin d\'inférence', 'Vitesse Phi-4 Mini (estimée)'],
+        columns: ['Chipset', 'Trouvé dans', 'NPU pour applications tierces', 'Meilleur chemin d\'inférence', ],
         rows: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Trouvé dans': 'Série Galaxy S25, OnePlus 13, Xiaomi 15 Pro',
             'NPU pour applications tierces': 'Non utilisé par les six applications',
             'Meilleur chemin d\'inférence': 'GPU (MLC Chat) ou GPU Vulkan (Maid, PocketPal)',
-            'Vitesse Phi-4 Mini (estimée)': '~22 tok/sec (MLC Chat, GPU) / ~16–18 tok/sec (Vulkan)',
           },
           {
             'Chipset': 'Google Tensor G4',
             'Trouvé dans': 'Série Pixel 9',
             'NPU pour applications tierces': 'Non — Google réserve NPU pour les applications Google',
             'Meilleur chemin d\'inférence': 'CPU (toutes les applications s\'exécutent en CPU seul)',
-            'Vitesse Phi-4 Mini (estimée)': '~10–18 tok/sec (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
             'Trouvé dans': 'Xiaomi 15 Ultra, Oppo Find X8 Pro, Vivo X200 Pro',
             'NPU pour applications tierces': 'Limité — Accès APU MediaTek via chemin NNAPI expérimental',
             'Meilleur chemin d\'inférence': 'GPU Vulkan (meilleure option tierce) ; NNAPI expérimental',
-            'Vitesse Phi-4 Mini (estimée)': '~14–18 tok/sec (Vulkan) / ~12 tok/sec (CPU)',
           },
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Trouvé dans': 'Série Galaxy S24, OnePlus 12',
             'NPU pour applications tierces': 'Non utilisé par les six applications',
             'Meilleur chemin d\'inférence': 'GPU Vulkan ou CPU',
-            'Vitesse Phi-4 Mini (estimée)': '~12–15 tok/sec (Vulkan)',
           },
         ],
         callouts: [
@@ -2155,7 +2095,7 @@ snippetBlocks: [
           },
           {
             type: 'tip',
-            text: 'Les téléphones MediaTek Dimensity 9400 bénéficient du support GPU Vulkan dans Maid et PocketPal AI. Si vous avez un Xiaomi 15 Ultra ou Oppo Find X8 Pro, activez Vulkan dans les paramètres de l\'application pour une amélioration de vitesse de 30–40% par rapport au chemin CPU.',
+            text: 'Les téléphones MediaTek Dimensity 9400 bénéficient du support GPU Vulkan dans Maid et PocketPal AI. Si vous avez un Xiaomi 15 Ultra ou Oppo Find X8 Pro, activez Vulkan dans les paramètres de l\'application pour utiliser le GPU au lieu du chemin CPU.',
           },
         ],
       },
@@ -2163,10 +2103,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 26 septembre 2024 (il y a plus de deux ans) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.** **MLC Chat (Machine Learning Compilation Chat) était l\'application IA locale la plus rapide lors de notre test sur Snapdragon 8 Elite.** Développée par l\'équipe MLC AI, elle compile les modèles en utilisant le framework MLCC et les exécute sur le GPU du téléphone ; sa documentation Android ne décrit aucune utilisation du NPU.',
+          '**⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 26 septembre 2024 (il y a plus de deux ans) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.** **MLC Chat (Machine Learning Compilation Chat) est l’application Android de l’équipe MLC AI pour exécuter des modèles sur le GPU du téléphone.** Développée par l\'équipe MLC AI, elle compile les modèles en utilisant le framework MLCC et les exécute sur le GPU ; sa documentation Android ne décrit aucune utilisation du NPU.',
         items: [
           '**Bibliothèque de modèles :** Curée — MLC Chat est livré avec un ensemble de modèles pré-compilés optimisés pour mobile (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). L\'importation de modèles personnalisés est disponible mais requiert la toolchain de compilation MLC — pas un processus simple d\'un clic.',
-          '**Utilisation du GPU :** s’exécute sur le GPU mobile selon la documentation Android de MLC ; aucun chemin NPU n’est documenté. Évalué à ~40 tokens/sec pour Qwen3 1.7B et ~22 tokens/sec pour Phi-4 Mini sur le S25 Ultra — comparé à ~8–16 tokens/sec CPU seul sur le même matériel.',
+          '**Utilisation du GPU :** s’exécute sur le GPU mobile selon la documentation Android de MLC ; aucun chemin NPU n’est documenté.',
           '**Qualité de l\'interface :** Propre, fonctionnel, minimaliste. Interface de chat uniquement — pas d\'éditeur de prompt système, pas de cartes de caractères, pas de commutation multi-modèles. Adapté pour des tâches de chat focalisées, pas pour la configuration utilisateur avancée.',
           '**Feuille de partage Android :** Non supportée à partir de mai 2026. Impossible de recevoir du texte d\'autres applications via la feuille de partage standard.',
           '**Fiabilité hors ligne :** Excellente. Une fois un modèle compilé et mis en cache, MLC Chat n\'a pas besoin de connexion réseau pour discuter. Le processus d\'arrière-plan est stable comparé à certaines applications basées sur llama.cpp.',
@@ -2176,7 +2116,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'La bibliothèque de modèles de MLC Chat est curée et compilée. Si vous avez besoin d\'un modèle pas dans la bibliothèque officielle (par exemple, un Mistral Small affiné ou un modèle spécifique au domaine), MLC Chat ne peut pas aider — utilisez PocketPal AI ou Maid pour le support GGUF arbitraire. MLC Chat est un outil de vitesse, pas un outil de flexibilité.',
+            text: 'La bibliothèque de modèles de MLC Chat est curée et compilée. Si vous avez besoin d\'un modèle pas dans la bibliothèque officielle (par exemple, un Mistral Small affiné ou un modèle spécifique au domaine), MLC Chat ne peut pas aider — utilisez PocketPal AI ou Maid pour le support GGUF arbitraire. MLC Chat est un outil ciblé, pas un outil de flexibilité.',
           },
         ],
       },
@@ -2187,7 +2127,7 @@ snippetBlocks: [
           '**Maid est l\'application IA locale entièrement open-source, F-Droid-d\'abord pour Android — construite avec Flutter, utilisant llama.cpp comme backend d\'inférence et distribuée sans dépendance Google Play.** Elle supporte l\'importation GGUF directe depuis le gestionnaire de fichiers, l\'accélération GPU Vulkan sur appareils compatibles et fonctionne sur les builds Android dé-googlifiés (GrapheneOS, CalyxOS).',
         items: [
           '**Bibliothèque de modèles :** Sans restriction. N\'importe quel fichier de modèle GGUF peut être importé via le gestionnaire de fichiers Android ou téléchargé via URL. Cela inclut les modèles pas sur Hugging Face ou dans les bibliothèques d\'applications curées.',
-          '**Utilisation du NPU :** Chemin GPU Vulkan sur appareils compatibles — pas de NPU. Sur Snapdragon 8 Elite, Vulkan livre ~18 tokens/sec pour Phi-4 Mini, comparé à ~22 tokens/sec avec MLC Chat.',
+          '**Utilisation du NPU :** Chemin GPU Vulkan sur appareils compatibles — pas de NPU.',
           '**Qualité de l\'interface :** Fonctionnel mais moins poli que PocketPal AI ou Layla. L\'éditeur de prompt système, les contrôles de température et la gestion basique de l\'historique de chat sont présents. Le support des cartes de caractères est limité.',
           '**Feuille de partage Android :** Non supportée à partir de mai 2026.',
           '**Fiabilité hors ligne :** Excellente — l\'inférence basée sur llama.cpp est stable. Les limites d\'arrière-plan des ROM OEM (Samsung, OnePlus) s\'appliquent toujours.',
@@ -2208,7 +2148,7 @@ snippetBlocks: [
           '**Layla est l\'application IA locale Android la plus accessible pour débutants — elle abstrait la gestion de modèles derrière un flux de téléchargement curé, ne nécessite pas de terminal et présente une interface de chat soignée sans exposer les paramètres d\'inférence.** Le compromis est une sélection de modèles plus petite et l\'inférence CPU seul.',
         items: [
           '**Bibliothèque de modèles :** Curée, ensemble plus petit. Layla offre une expérience de téléchargement gérée — sélectionnez un modèle depuis la bibliothèque in-app et il est automatiquement téléchargé et configuré. L\'importation GGUF personnalisée n\'est pas une fonction principale.',
-          '**Utilisation du NPU :** Chemin CPU seul — ni GPU ni NPU. Layla reste ainsi derrière les applications sur GPU sur Snapdragon 8 Elite (~14 tokens/sec pour Phi-4 Mini), mais devant Private AI et Ollama, et cohérente sur tous les chipsets Android.',
+          '**Utilisation du NPU :** Chemin CPU seul — ni GPU ni NPU. Cohérente sur tous les chipsets Android.',
           '**Qualité de l\'interface :** Meilleure des six applications pour les nouveaux utilisateurs. Interface focalisée sur le chat avec gestion de conversation claire, pas de surcharge de paramètres et commutation de modèles souple.',
           '**Feuille de partage Android :** Supportée — Layla peut recevoir du texte d\'autres applications via la feuille de partage Android, ce qui en fait l\'une des deux applications dans ce guide qui s\'intègrent au flux de partage Android standard.',
           '**Fiabilité hors ligne :** Bonne. Entièrement hors ligne après le téléchargement du modèle. Moins susceptible aux tueurs d\'arrière-plan car aucun processus serveur local s\'exécute (contrairement à Ollama via Termux).',
@@ -2237,7 +2177,7 @@ snippetBlocks: [
         ],
         items: [
           '**Bibliothèque de modèles :** Illimitée — la bibliothèque de modèles Ollama complète est disponible via `ollama pull [nom-de-modèle]`. C\'est l\'accès au modèle le plus large de toute application dans ce guide.',
-          '**Utilisation du NPU :** CPU seul dans le build Ollama ARM64 standard. Pas de support GPU Vulkan ni NPU dans la configuration Termux standard à partir de mai 2026. Cela rend Ollama le plus lent en tokens/sec bruts (~10 tokens/sec pour Phi-4 Mini sur S25 Ultra).',
+          '**Utilisation du NPU :** CPU seul dans le build Ollama ARM64 standard. Pas de support GPU Vulkan ni NPU dans la configuration Termux standard à partir de mai 2026.',
           '**Utilisation d\'outils et appel de fonction :** Supporté — Ollama sur Android gère l\'utilisation d\'outils de la même manière que sur le bureau. Connectez n\'importe quel frontend capable d\'utilisation d\'outils à localhost:11434.',
           '**Feuille de partage Android :** Non directement supportée. Workaround : utilisez un raccourci Termux:Widget pour rediriger le contenu du presse-papiers vers `ollama run [modèle]`.',
           '**Fiabilité d\'arrière-plan :** Problématique sur Samsung et OnePlus sans whitelist d\'optimisation de batterie. Créez un raccourci Termux:Widget pour `ollama serve` et verrouillez Termux dans la barre d\'applications récentes. Samsung One UI requiert de désactiver explicitement "Applications en veille" pour Termux.',
@@ -2246,7 +2186,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Ollama via Termux sur un téléphone sera notablement plus lent qu\'Ollama sur un bureau — ~10 tokens/sec sur Phi-4 Mini sur le S25 Ultra vs. 60+ tokens/sec sur un RTX 4090. Utilisez-le pour la commodité (API de poche hors ligne, requêtes rapides loin du bureau) pas pour la performance. Pour la qualité de modèle large sur mobile, la connexion à distance à une machine domestique exécutant Ollama via Open WebUI dans Chrome reste la meilleure option.',
+            text: 'Ollama via Termux sur un téléphone sera notablement plus lent qu\'Ollama sur un bureau. Utilisez-le pour la commodité (API de poche hors ligne, requêtes rapides loin du bureau) pas pour la performance. Pour la qualité de modèle large sur mobile, la connexion à distance à une machine domestique exécutant Ollama via Open WebUI dans Chrome reste la meilleure option.',
           },
           {
             type: 'tip',
@@ -2261,7 +2201,7 @@ snippetBlocks: [
           '**Private AI est une application IA locale pour Android destinée aux utilisateurs soucieux de confidentialité qui veulent une inférence sur l\'appareil et une configuration simple.** Aucun audit indépendant de son comportement réseau n\'est cité ici : consultez la fiche Sécurité des données et la liste des autorisations sur Google Play avant de lui confier un texte sensible.',
         items: [
           '**Bibliothèque de modèles :** Sélection de modèles curée. Pas d\'accès aux dépôts Hugging Face arbitraires — moins de flexibilité, choix plus restreint.',
-          '**Utilisation du NPU :** Chemin CPU seul. Cohérent sur tous les chipsets à ~13 tokens/sec sur Phi-4 Mini (S25 Ultra).',
+          '**Utilisation du NPU :** Chemin CPU seul. Cohérent sur tous les chipsets.',
           '**Qualité de l\'interface :** Propre, minimaliste. Centrée sur le chat avec exportation des conversations. Sans options de configuration avancées (température, top-p, prompts système) — volontairement simplifiée.',
           '**Feuille de partage Android :** Non supportée à partir de mai 2026.',
           '**Utilisation hors ligne :** Prévue pour fonctionner hors ligne une fois le modèle téléchargé ; vérifiez en mode avion sur votre téléphone.',
@@ -2282,7 +2222,7 @@ snippetBlocks: [
           '**PocketPal AI est la meilleure application IA locale Android tout-en-un pour la plupart des utilisateurs en 2026.** Elle combine l\'écosystème de modèles GGUF complet (n\'importe quel modèle depuis Hugging Face), l\'accélération GPU Vulkan, l\'interface utilisateur native mobile la plus soignée des six applications, le support direct de la feuille de partage Android et la gestion correcte du stockage Android — une combinaison qu\'aucune autre application unique dans ce guide ne correspond.',
         items: [
           '**Bibliothèque de modèles :** Écosystème GGUF complet — parcourez et téléchargez directement depuis Hugging Face dans l\'application, ou importez des fichiers GGUF locaux. Cela couvre la même portée que Maid tout en ajoutant une interface de découverte curée.',
-          '**Utilisation du NPU :** Chemin GPU Vulkan sur appareils compatibles. Sur Snapdragon 8 Elite, livre ~16 tokens/sec sur Phi-4 Mini — derrière MLC Chat (~22 tokens/sec) mais devant toutes les applications CPU seul sur le même matériel.',
+          '**Utilisation du NPU :** Chemin GPU Vulkan sur appareils compatibles.',
           '**Qualité de l\'interface :** Meilleure interface utilisateur native mobile des six applications. Navigation par gestes, gestion de conversation, éditeur de prompt système, benchmarking de modèles et un panneau d\'paramètres par modèle. Construit avec React Native + llama.rn.',
           '**Feuille de partage Android :** Supportée — PocketPal AI et Layla sont les deux seules applications dans ce guide qui s\'intègrent à la feuille de partage Android. Surligner du texte dans n\'importe quelle application → Partager → PocketPal AI.',
           '**Fiabilité hors ligne :** Excellente. Pas de processus serveur d\'arrière-plan (contrairement à Ollama via Termux) — l\'inférence s\'exécute in-process, évitant les problèmes de tueur d\'arrière-plan Android que les approches basées sur serveur affectent.',
@@ -2298,9 +2238,9 @@ snippetBlocks: [
       },
       memoryAI: {
         id: 'memoryai',
-        title: 'MemoryAI : chat hors ligne avec mémoire modifiable (non mesuré)',
+        title: 'MemoryAI : chat hors ligne avec mémoire modifiable',
         content:
-          '**MemoryAI est une application de chat gratuite et hors ligne pour Android, avec questions sur vos documents, une mémoire modifiable sur l\'appareil et un Kid Mode protégé par PIN.** Elle a été ajoutée après la comparaison principale : elle ne figure donc pas dans le tableau comparatif et n\'a pas fait partie de nos tests.',
+          '**MemoryAI est une application de chat gratuite et hors ligne pour Android, avec questions sur vos documents, une mémoire modifiable sur l\'appareil et un Kid Mode protégé par PIN.**',
         items: [
           '**Bibliothèque de modèles :** les modèles se téléchargent dans l\'application (0,3 à 4 Go chacun) et des fichiers GGUF personnalisés peuvent être importés depuis Hugging Face. Elle utilise deux moteurs d\'inférence : llama.cpp et LiteRT de Google.',
           '**Fonctions :** questions sur vos documents, une mémoire d\'agent que vous pouvez ouvrir, modifier et supprimer, un mode vocal mains libres (selon le manuel du développeur, la dictée Android peut fonctionner en ligne) et la lecture à voix haute, la compréhension d\'images avec des modèles de vision et un Kid Mode verrouillé par un code PIN parental.',
@@ -2311,18 +2251,18 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent des fiches des stores, de la politique de confidentialité et du développeur, qui a relu notre texte ; nous n\'avons pas chronométré MemoryAI sur nos téléphones de test. Notes complètes : [test de MemoryAI](/fr/power-local-llm/memoryai-review).',
+            text: 'Les informations ci-dessus proviennent des fiches des stores, de la politique de confidentialité et du développeur, qui a relu notre texte ; PromptQuorum n’a pas testé MemoryAI. Notes complètes : [test de MemoryAI](/fr/power-local-llm/memoryai-review).',
           },
         ],
       },
       laria: {
         id: 'laria',
-        title: 'Laria : assistant payant avec modèles locaux et cloud (non mesuré)',
+        title: 'Laria : assistant payant avec modèles locaux et cloud',
         content:
-          '**Laria est un assistant Android payant qui associe des modèles locaux téléchargeables à des points d\'accès cloud optionnels.** Il a été ajouté après la comparaison principale : il ne figure donc pas dans les mesures de vitesse.',
+          '**Laria est un assistant Android payant qui associe des modèles locaux téléchargeables à des points d\'accès cloud optionnels.**',
         items: [
           '**Modèles et points d\'accès :** télécharge des modèles locaux (Gemma, Granite, Qwen, Phi, SmolLM, Mistral et d\'autres, en versions LiteRT, ONNX et GGUF, selon le développeur) et peut aussi se connecter à des points d\'accès cloud et serveur comme OpenAI, Anthropic, Gemini, OpenRouter, Ollama et LM Studio : tout ne reste donc pas sur le téléphone.',
-          '**Fonctions :** chat avec saisie d\'images et voix. Les scores de modèles de la page du développeur viennent de ses propres benchmarks, pas des nôtres.',
+          '**Fonctions :** chat avec saisie d\'images et voix. Les scores de modèles de la page du développeur viennent de ses propres benchmarks.',
           '**Prix et mise à jour :** installation payante (3,99 $ sur le Play Store américain le 13 décembre 2026 ; les prix en France peuvent varier ; les autres pays ont un prix local). Dernière mise à jour le 12 novembre 2026, plus de 1 000 téléchargements. Aucun numéro de version n\'est publié.',
           '**Confidentialité et contenu :** la notice de confidentialité du développeur indique que rien n\'est collecté avec un modèle local, mais la fiche Sécurité des données de Play mentionne aussi la position comme pouvant être partagée. Code fermé. Des exemples de réponses sur la page des modèles du développeur contiennent des textes de compagnon sexuellement explicites, et Play affiche une classification Teen.',
           '**Installation :** Google Play Store.',
@@ -2330,15 +2270,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche Play et des pages du développeur ; nous n\'avons pas ouvert Laria sur nos téléphones de test. Notes complètes : [test de Laria](/fr/power-local-llm/laria-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche Play et des pages du développeur ; PromptQuorum n’a pas testé Laria. Notes complètes : [test de Laria](/fr/power-local-llm/laria-review).',
           },
         ],
       },
       mobileLMServer: {
         id: 'mobile-lm-server',
-        title: 'Mobile LM Server : serveur API local sur votre téléphone (non mesuré)',
+        title: 'Mobile LM Server : serveur API local sur votre téléphone',
         content:
-          '**Mobile LM Server (titre Play « Mobile LM Server - Local AI ») exécute des modèles sur le téléphone et propose un serveur API compatible OpenAI et Ollama.** Il a été ajouté après la comparaison principale : il ne figure donc pas dans les mesures de vitesse.',
+          '**Mobile LM Server (titre Play « Mobile LM Server - Local AI ») exécute des modèles sur le téléphone et propose un serveur API compatible OpenAI et Ollama.**',
         items: [
           '**Moteurs et API :** moteurs LiteRT-LM et llama.cpp (GGUF), serveur API compatible OpenAI et Ollama et routage hybride optionnel vers le cloud, selon la fiche.',
           '**Coût et publicité :** installation gratuite, mais Play indique « Contient des annonces » et « Achats intégrés » ; ce que débloquent les achats n\'est pas documenté.',
@@ -2349,15 +2289,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche Play et de la politique de confidentialité du développeur ; nous n\'avons pas ouvert Mobile LM Server sur nos téléphones de test. Notes complètes : [test de Mobile LM Server](/fr/power-local-llm/chaterminal-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche Play et de la politique de confidentialité du développeur ; PromptQuorum n’a pas testé Mobile LM Server. Notes complètes : [test de Mobile LM Server](/fr/power-local-llm/chaterminal-review).',
           },
         ],
       },
       onDeviceLLM: {
         id: 'on-device-llm',
-        title: 'On Device LLM : chat hors ligne simple avec modèles intégrés (non mesuré)',
+        title: 'On Device LLM : chat hors ligne simple avec modèles intégrés',
         content:
-          '**On Device LLM (titre Play « Local LLM », de Feather AI) est une appli de chat Android gratuite avec sept modèles intégrés et une API locale optionnelle.** Elle a été ajoutée après la comparaison principale : elle ne figure donc pas dans les mesures de vitesse.',
+          '**On Device LLM (titre Play « Local LLM », de Feather AI) est une appli de chat Android gratuite avec sept modèles intégrés et une API locale optionnelle.**',
         items: [
           '**Modèles :** sept modèles intégrés et un lien GGUF à coller ; les téléchargements viennent de Hugging Face par défaut. Le moteur d\'inférence n\'est pas nommé.',
           '**API locale :** une API optionnelle compatible OpenAI sur le port 11434, désactivée par défaut et sans authentification.',
@@ -2368,15 +2308,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche Play et des pages du développeur ; nous n\'avons pas ouvert On Device LLM sur nos téléphones de test. Notes complètes : [test d\'On Device LLM](/fr/power-local-llm/on-device-llm-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche Play et des pages du développeur ; PromptQuorum n’a pas testé On Device LLM. Notes complètes : [test d\'On Device LLM](/fr/power-local-llm/on-device-llm-review).',
           },
         ],
       },
       conduit: {
         id: 'conduit',
-        title: 'Conduit : client pour Open WebUI et vos propres serveurs (non mesuré)',
+        title: 'Conduit : client pour Open WebUI et vos propres serveurs',
         content:
-          '**Conduit est un client Android et iPhone pour votre propre serveur Open WebUI, qui se connecte aussi directement à des points d’accès compatibles OpenAI, Ollama, OpenRouter et des agents Hermes.** Il a été ajouté après le comparatif principal ; il ne figure donc pas dans les chiffres de vitesse.',
+          '**Conduit est un client Android et iPhone pour votre propre serveur Open WebUI, qui se connecte aussi directement à des points d’accès compatibles OpenAI, Ollama, OpenRouter et des agents Hermes.**',
         items: [
           '**Serveurs :** Open WebUI, LibreChat (bêta), points d’accès directs compatibles OpenAI, Ollama, OpenRouter et agents Hermes ; seul l’iPhone exécute le modèle sur l’appareil d’Apple (iOS 26) sur le téléphone lui-même.',
           '**Fonctions :** Chat en streaming, pièces jointes fichiers et images, saisie vocale et mode appel vocal, widgets sur l’écran d’accueil et feuille de partage.',
@@ -2387,15 +2327,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche Play, du site web, de la politique de confidentialité et du dépôt GitHub du développeur ; nous n’avons pas ouvert Conduit sur nos téléphones de test. Notes complètes : [test de Conduit](/fr/power-local-llm/conduit-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche Play, du site web, de la politique de confidentialité et du dépôt GitHub du développeur ; PromptQuorum n’a pas testé Conduit. Notes complètes : [test de Conduit](/fr/power-local-llm/conduit-review).',
           },
         ],
       },
       skales: {
         id: 'skales',
-        title: 'Skales : appli d’agent pour ordinateur et téléphone (non mesuré)',
+        title: 'Skales : appli d’agent pour ordinateur et téléphone',
         content:
-          '**Skales est une appli d’agent IA propriétaire pour Windows, Mac, Linux, Android et iPhone ; son appli mobile est disponible sur Google Play.** Elle a été ajoutée après le comparatif principal ; elle ne figure donc pas dans le tableau comparatif et n’a pas fait partie de nos tests.',
+          '**Skales est une appli d’agent IA propriétaire pour Windows, Mac, Linux, Android et iPhone ; son appli mobile est disponible sur Google Play.**',
         items: [
           '**Fonctions :** Selon l’éditeur, un agent qui planifie et exécute des tâches en plusieurs étapes avec des outils et une mémoire, avec le modèle de votre choix. L’appli mobile fonctionne seule ou s’associe au poste de travail par QR code via un relais chiffré de bout en bout ; la page mobile dit qu’elle peut aussi exécuter un modèle sur l’appareil. Nous n’avons rien vérifié de cela.',
           '**Modèles :** Pour l’appli Skales dans son ensemble, l’éditeur cite un modèle d’essai gratuit, vos propres clés de fournisseur, Skales Local, Ollama et LM Studio ; nous n’avons pas vérifié lesquels l’appli mobile prend en charge.',
@@ -2406,15 +2346,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent du site web, de l’avis de confidentialité, de la licence et du dépôt GitHub du développeur ; nous n’avons pas ouvert Skales sur nos téléphones de test. Notes complètes : [test de Skales](/fr/power-local-llm/skales-review).',
+            text: 'Les informations ci-dessus proviennent du site web, de l’avis de confidentialité, de la licence et du dépôt GitHub du développeur ; PromptQuorum n’a pas testé Skales. Notes complètes : [test de Skales](/fr/power-local-llm/skales-review).',
           },
         ],
       },
       prefy: {
         id: 'prefy',
-        title: 'Prefy : espace d’agents en bêta fermée avec APK Android (non mesuré)',
+        title: 'Prefy : espace d’agents en bêta fermée avec APK Android',
         content:
-          '**Prefy est un espace d’agents multi-modèles dont la version Android est un APK signé ou une appli web dans Chrome, en plus des applis pour Mac, Windows et Linux.** Il a été ajouté après la comparaison principale ; il n’est donc pas dans le tableau comparatif et n’a pas fait partie de nos tests.',
+          '**Prefy est un espace d’agents multi-modèles dont la version Android est un APK signé ou une appli web dans Chrome, en plus des applis pour Mac, Windows et Linux.**',
         items: [
           '**Ce qu’il fait :** L’éditeur décrit des agents qui partagent une mémoire modifiable, plus de 40 connecteurs et des étapes de validation avant d’envoyer, de réserver ou de payer, synchronisés avec les applis de bureau et un bot Telegram. Nous n’avons rien vérifié de cela.',
           '**Modèles :** L’appli mobile est un client de l’espace de travail. L’éditeur cite Claude, Codex, Gemini, Grok, Cursor (renommé Grok Build) et Ollama en local comme fournisseurs et décrit Ollama pour les installations de bureau et Linux ; faire tourner un modèle sur le téléphone lui-même n’est pas documenté.',
@@ -2425,14 +2365,14 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent du site, de la politique de confidentialité et du journal des modifications de l’éditeur ; nous n’avons pas ouvert Prefy sur nos téléphones de test. Notes complètes : [avis Prefy](/fr/power-local-llm/prefy-review).',
+            text: 'Les informations ci-dessus proviennent du site, de la politique de confidentialité et du journal des modifications de l’éditeur ; PromptQuorum n’a pas testé Prefy. Notes complètes : [avis Prefy](/fr/power-local-llm/prefy-review).',
           },
         ],
       },
       zero1llm: {
         id: 'zero1llm',
-        title: 'Zero1LLM : IA locale reliée à l’ordinateur (non mesuré)',
-        content: '**Zero1LLM est une application d’IA locale propriétaire dont la version Android est sur Google Play, à côté d’applications Windows, Mac et Linux.** Ajoutée après le comparatif principal, elle ne figure pas dans le tableau et n’a pas fait partie de nos essais.',
+        title: 'Zero1LLM : IA locale reliée à l’ordinateur',
+        content: '**Zero1LLM est une application d’IA locale propriétaire dont la version Android est sur Google Play, à côté d’applications Windows, Mac et Linux.**',
         items: [
           '**Ce qu’elle fait :** Selon la fiche Play, elle exécute des modèles pris en charge sur le téléphone, se connecte à Zero1LLM sur Mac ou PC ou utilise des fournisseurs cloud, avec recherche web sourcée et pièces jointes.',
           '**Prix :** L’éditeur annonce une offre gratuite incluant l’application mobile ; les offres payantes débutent à 15 $ par mois.',
@@ -2442,15 +2382,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Ces informations viennent de la fiche Play, du site et de la politique de confidentialité de l’éditeur ; nous n’avons pas ouvert Zero1LLM sur nos téléphones de test. Notes complètes : [test de Zero1LLM](/fr/power-local-llm/zero1llm-review).',
+            text: 'Ces informations viennent de la fiche Play, du site et de la politique de confidentialité de l’éditeur ; PromptQuorum n’a pas testé Zero1LLM. Notes complètes : [test de Zero1LLM](/fr/power-local-llm/zero1llm-review).',
           },
         ],
       },
       kelivo: {
         id: 'kelivo',
-        title: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)',
+        title: 'Kelivo : client de chat pour vos propres clés API et points d’accès',
         content:
-          '**Kelivo est un client de chat Android, iPhone et ordinateur qui se connecte à vos propres clés API et à des points d’accès compatibles OpenAI au lieu d’exécuter des modèles sur le téléphone.** Il a été ajouté après le comparatif principal ; il ne figure donc pas dans le tableau comparatif et n’a pas fait partie de nos tests.',
+          '**Kelivo est un client de chat Android, iPhone et ordinateur qui se connecte à vos propres clés API et à des points d’accès compatibles OpenAI au lieu d’exécuter des modèles sur le téléphone.**',
         items: [
           '**Serveurs :** Vos propres clés API, connexion avec un compte ChatGPT, Grok ou Kimi Code et tout point d’accès compatible OpenAI, y compris des modèles auto-hébergés ; Kelivo n’exécute pas lui-même les modèles.',
           '**Fonctions :** Chat avec recherche web, serveurs MCP, skills, mémoire à long terme, saisie d’images et de documents, entrée et sortie vocales, et espaces de travail où le modèle peut modifier des fichiers dans un bac à sable Linux sur le téléphone.',
@@ -2467,9 +2407,9 @@ snippetBlocks: [
       },
       synaplan: {
         id: 'synaplan',
-        title: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)',
+        title: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur',
         content:
-          '**Synaplan est une application Android qui sert de client à un serveur Synaplan : [par défaut le service hébergé par l’éditeur](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, ou votre propre instance auto-hébergée.** Ajoutée après la comparaison principale, elle ne figure pas dans le tableau comparatif et nous ne l’avons pas mesurée sur nos téléphones de test.',
+          '**Synaplan est une application Android qui sert de client à un serveur Synaplan : [par défaut le service hébergé par l’éditeur](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, ou votre propre instance auto-hébergée.**',
         items: [
           '**Où va votre texte :** Avec le réglage par défaut, les discussions et les fichiers envoyés vont au service hébergé par l’éditeur. Vous pouvez diriger l’application vers votre propre serveur ; la sortie éventuelle du texte de ce serveur dépend alors du modèle qui y est configuré (local via Ollama, ou fournisseur cloud). Aucune des deux fiches de boutique ne décrit un modèle exécuté sur le téléphone.',
           '**Fonctions indiquées par la boutique :** questions sur vos propres fichiers avec sources, dossiers de connaissances, saisie vocale, conversations vocales en direct et génération d’images.',
@@ -2486,9 +2426,9 @@ snippetBlocks: [
       },
       seekerclaw: {
         id: 'seekerclaw',
-        title: 'SeekerClaw : agent sur le téléphone avec modèle cloud ou votre serveur (non mesuré)',
+        title: 'SeekerClaw : agent sur le téléphone avec modèle cloud ou votre serveur',
         content:
-          '**SeekerClaw est une application Android open source qui exécute un agent IA sur votre téléphone, auquel vous écrivez via Telegram ou Discord ; [le modèle ne tourne pas sur le téléphone](https://github.com/sepivip/SeekerClaw#limits).** Ajoutée après la comparaison principale, elle ne figure pas dans le tableau comparatif et nous ne l’avons pas mesurée sur nos téléphones de test.',
+          '**SeekerClaw est une application Android open source qui exécute un agent IA sur votre téléphone, auquel vous écrivez via Telegram ou Discord ; [le modèle ne tourne pas sur le téléphone](https://github.com/sepivip/SeekerClaw#limits).**',
         items: [
           '**Où va votre texte :** Les prompts et le contexte de conversation sont envoyés au fournisseur de modèle choisi (Claude, OpenAI, xAI Grok, OpenRouter) ou à votre propre serveur compatible OpenAI ; le README et le journal des modifications citent Ollama. Les messages passent par Telegram ou Discord.',
           '**Ordre de configuration :** Les [étapes du README](https://github.com/sepivip/SeekerClaw#get-started) commencent par un fournisseur cloud ; le point d’accès personnalisé s’ajoute ensuite dans les réglages. Le formulaire exige une clé API non vide et avertit qu’en http:// la clé est transmise sans chiffrement. Nous n’avons connecté l’application à aucun serveur.',
@@ -2506,9 +2446,9 @@ snippetBlocks: [
       },
       jenny: {
         id: 'jenny',
-        title: 'Jenny : agent sur téléphone dont l’APK GitHub peut utiliser votre serveur de modèle (non mesuré)',
+        title: 'Jenny : agent sur téléphone dont l’APK GitHub peut utiliser votre serveur de modèle',
         content:
-          '**Jenny est un agent IA gratuit et open source pour Android qui conserve mémoire et fichiers sur le téléphone ; [seul l’APK gratuit de GitHub peut utiliser un serveur de modèle que vous exploitez](https://jenny.flagdizero.com/docs/reference/local-models/), comme Ollama ou LM Studio.** L’application n’intègre aucun modèle. Ajoutée après la comparaison principale, elle ne figure pas dans le tableau comparatif et nous ne l’avons pas mesurée sur nos téléphones de test.',
+          '**Jenny est un agent IA gratuit et open source pour Android qui conserve mémoire et fichiers sur le téléphone ; [seul l’APK gratuit de GitHub peut utiliser un serveur de modèle que vous exploitez](https://jenny.flagdizero.com/docs/reference/local-models/), comme Ollama ou LM Studio.** L’application n’intègre aucun modèle.',
         items: [
           '**Deux versions, un seul nom :** L’[application du même nom sur Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=fr) est un abonnement avec 3 jours d’essai puis une formule mensuelle. Sa [politique de confidentialité](https://jenny.flagdizero.com/play/privacy/en/) indique que les requêtes passent par le serveur du développeur et un service de routage vers un fournisseur de modèle sans conservation des données.',
           '**Où va votre texte (version GitHub) :** Avec votre propre serveur ou votre propre clé API, le fournisseur de modèle choisi reçoit les messages, les résultats des outils et les fichiers lus par l’agent. La [page de confidentialité](https://jenny.flagdizero.com/privacy/) indique qu’il n’existe ni compte ni serveur Jenny. Les recherches web vont vers Bing quand l’agent utilise l’outil de recherche, et l’application vérifie chaque jour les mises à jour sur GitHub.',
@@ -2526,9 +2466,9 @@ snippetBlocks: [
       },
       nobodywhoChat: {
         id: 'nobodywho-chat',
-        title: 'NobodyWho Chat : chat hors ligne qui envoie tout de même des données de plantage (non mesuré)',
+        title: 'NobodyWho Chat : chat hors ligne qui envoie tout de même des données de plantage',
         content:
-          '**NobodyWho Chat est une application Android gratuite et open source qui exécute sur le téléphone un modèle téléchargé ; la boutique la nomme [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** Elle a été ajoutée après la comparaison principale : elle ne figure donc pas dans le tableau, et nous ne l’avons pas mesurée sur nos téléphones de test.',
+          '**NobodyWho Chat est une application Android gratuite et open source qui exécute sur le téléphone un modèle téléchargé ; la boutique la nomme [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).**',
         items: [
           '**Modèles et fonctions :** le [billet de l’éditeur](https://www.nobodywho.ai/posts/nobodywho-chat-app) cite Gemma 4, Ministral, Granite, LFM et Qwen parmi les modèles à télécharger dans l’application. L’éditeur décrit aussi l’entrée d’images et d’audio sur les modèles multimodaux, des fonctions vocales et l’appel d’outils sur certains modèles. La liste de modèles lue par l’application proposait, lors de notre vérification, des modèles de chat d’environ 0,5 à 3,8 Go.',
           '**Où va votre texte :** selon la [politique de confidentialité](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), les conversations sont traitées et stockées sur le téléphone. Des rapports de plantage anonymes et des données de performance d’un échantillon de sessions sont envoyés au service de diagnostic Sentry ; ils contiennent le type d’erreur, la version de l’application et du système, le modèle d’appareil et le nom du modèle, pas vos messages. La politique ne décrit aucun réglage pour les désactiver. Google Play indique que des informations sur l’application et des données de performance sont collectées et peuvent être partagées.',
@@ -2546,9 +2486,9 @@ snippetBlocks: [
       },
       privateAiModels: {
         id: 'private-ai-models',
-        title: 'Private AI Models (ex-Personal LLM) : discussion hors ligne avec publicité en version gratuite (non mesuré)',
+        title: 'Private AI Models (ex-Personal LLM) : discussion hors ligne avec publicité en version gratuite',
         content:
-          '**Private AI Models, anciennement Personal LLM, est une application gratuite pour Android qui, selon son éditeur, exécute des modèles ouverts directement sur le téléphone ; elle est proposée sur [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** La version gratuite affiche de la publicité. Ajoutée après le comparatif principal, elle ne figure pas dans le tableau et nous ne l’avons pas mesurée sur nos téléphones de test.',
+          '**Private AI Models, anciennement Personal LLM, est une application gratuite pour Android qui, selon son éditeur, exécute des modèles ouverts directement sur le téléphone ; elle est proposée sur [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** La version gratuite affiche de la publicité.',
         items: [
           '**Modèles et fonctions :** le [site officiel](https://llm.chinesepowered.com/) et les fiches des boutiques citent Qwen 3.5, Gemma 4, GLM 4.6V Flash et Ministral 3 dans le catalogue, avec en plus le chargement de tout fichier GGUF par URL. Ils décrivent aussi la recherche sur le téléphone dans des fichiers PDF, texte ou Markdown joints, la saisie d’images avec un fichier complémentaire, la lecture à voix haute sur l’appareil et un test de vitesse intégré.',
           '**Où va votre texte :** selon la [politique de confidentialité (en anglais)](https://llm.chinesepowered.com/privacy.html), les conversations restent sur l’appareil et ne sont pas collectées ; l’exception citée est une réponse que vous choisissez de signaler. Les modèles sont téléchargés depuis Hugging Face ou ModelScope, qui voient votre adresse IP. Des comptages d’événements anonymes et des messages d’erreur nettoyés sont envoyés à PostHog et peuvent être désactivés dans les réglages ; RevenueCat traite l’historique d’achat.',
@@ -2586,7 +2526,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Ne vous fiez pas au comportement d\'arrière-plan Android par défaut pour n\'importe quelle application IA locale. Sur les appareils Samsung et OnePlus, la politique par défaut interrompra les longues sessions d\'inférence (>2 minutes) à moins que vous ne whitelist explicitement l\'application dans les paramètres d\'optimisation de batterie. C\'est la cause numéro un des rapports "l\'application s\'est arrêtée au milieu de la réponse" pour chaque application dans ce guide.',
+            text: 'Ne vous fiez pas au comportement d\'arrière-plan Android par défaut pour n\'importe quelle application IA locale. Sur les appareils Samsung et OnePlus, la politique par défaut interrompra les longues sessions d\'inférence à moins que vous ne whitelist explicitement l\'application dans les paramètres d\'optimisation de batterie. C\'est une cause fréquente des rapports "l\'application s\'est arrêtée au milieu de la réponse" pour chaque application dans ce guide.',
           },
         ],
       },
@@ -2646,8 +2586,8 @@ snippetBlocks: [
         content: '**La plupart des erreurs avec les applications IA locales Android proviennent de quatre erreurs évitables.**',
         items: [
           '**Installation de Termux depuis le Play Store.** La version Play Store de Termux est obsolète (Termux a cessé de la mettre à jour en 2020). Le build actuellement maintenu est sur F-Droid. `pkg install curl` et `pkg install ollama` échouent tous les deux dans la version Play Store de Termux.',
-          '**S’attendre aux vitesses Snapdragon sur un téléphone Pixel.** Le NPU Tensor G4 de Google n\'est pas accessible aux applications tierces. Les six applications s\'exécutent en CPU seul sur tous les modèles Pixel. L’avance de vitesse de MLC Chat a été mesurée sur Snapdragon 8 Elite et ne s’étend pas à Pixel.',
-          '**Ignorer la whitelist d\'optimisation de batterie sur Samsung.** Les téléphones Galaxy terminent les processus d\'arrière-plan agressivement. Une génération durant plus de 90 secondes sera probablement interrompue par la politique de tueur d\'arrière-plan à moins que Termux ou l\'application IA soit explicitement whitelisté.',
+          '**S’attendre aux vitesses Snapdragon sur un téléphone Pixel.** Le NPU Tensor G4 de Google n\'est pas accessible aux applications tierces. Les six applications s\'exécutent en CPU seul sur tous les modèles Pixel.',
+          '**Ignorer la whitelist d\'optimisation de batterie sur Samsung.** Les téléphones Galaxy terminent les processus d\'arrière-plan agressivement. Une génération longue peut être interrompue par la politique de tueur d\'arrière-plan à moins que Termux ou l\'application IA soit explicitement whitelisté.',
           '**Télécharger des modèles trop volumineux pour l\'appareil.** Un modèle 7B Q4_K_M (~4.7 GB) requiert ~6 GB de RAM disponible. Sur un téléphone 12 GB avec surcharge système, c\'est serré. Sur un téléphone 8 GB, cela va OOM-kill l\'application au milieu de la génération. Utilisez Phi-4 Mini (3.8B, ~2.7 GB) sur les appareils de 10–12 GB ; avec 8 GB, c’est juste, prenez donc Qwen3 1.7B (~1.1 GB) dans ce cas et en dessous.',
           '**Supposer que le stockage est accessible dans les Téléchargements.** La plupart des applications IA locales stockent les fichiers de modèle dans un stockage d\'application privé (`/data/user/0/[app-package]/`), que le gestionnaire de fichiers ne peut pas consulter sans root. Si vous téléchargez un GGUF dans le dossier Téléchargements et vous attendez à ce que l\'application le trouve, elle ne le trouvera pas — utilisez la fonction d\'importation in-app ou pointez vers le bon chemin dans les paramètres.',
           '**Exécuter simultanément deux applications d\'inférence.** Chaque application charge le modèle en RAM. Deux modèles 3B sur un téléphone 12 GB laissent ~5 GB pour le système d\'exploitation, ce qui déclenche les tueurs. Si vous utilisez MLC Chat et PocketPal AI, fermez l\'une avant d\'ouvrir l\'autre.',
@@ -2674,7 +2614,7 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Un Pixel 9 Pro peut-il exécuter un modèle 7B ?',
-            a: 'Oui, le Pixel 9 Pro a 16 GB RAM — assez d\'espace pour exécuter un modèle 7B Q4_K_M (~4.7 GB de poids de modèle) avec encore une RAM système disponible. La vitesse est ~8–10 tokens/sec à cette taille (CPU seul sur Tensor G4). Utilisez PocketPal AI ou Maid avec un GGUF 7B pour ce cas d\'utilisation. Pour une vitesse de conversation en temps réel sur Pixel 9 Pro, restez à Phi-4 Mini (3.8B, ~10–18 tokens/sec).',
+            a: 'Oui, le Pixel 9 Pro a 16 GB RAM — assez d\'espace pour exécuter un modèle 7B Q4_K_M (~4.7 GB de poids de modèle) avec encore une RAM système disponible. Sur Tensor G4, il fonctionne en CPU seul. Utilisez PocketPal AI ou Maid avec un GGUF 7B pour ce cas d\'utilisation. Pour une conversation fluide sur Pixel 9 Pro, restez sur le plus petit Phi-4 Mini (3.8B).',
           },
           {
             q: 'Ces applications utilisent-elles le NPU Snapdragon ?',
@@ -2682,7 +2622,7 @@ snippetBlocks: [
           },
           {
             q: 'Puis-je exécuter l\'IA locale sur un Samsung Galaxy S22 ?',
-            a: 'Oui, sur les variantes 8 GB RAM. Le Galaxy S22 exécute Snapdragon 8 Gen 1 (ou Exynos 2200 dans certaines régions). PocketPal AI et Maid avec Qwen3 1.7B ou SmolLM2 1.7B fonctionnent à ~8–12 tokens/sec. Phi-4 Mini (3.8B) est possible mais serré sur 8 GB RAM — fermez d\'abord les autres applications. L’APK de démonstration de MLC est compilé pour le Snapdragon 8 Gen 2 ; MLC Chat n’est donc pas vérifié sur Snapdragon 8 Gen 1.',
+            a: 'Oui, sur les variantes 8 GB RAM. Le Galaxy S22 exécute Snapdragon 8 Gen 1 (ou Exynos 2200 dans certaines régions). PocketPal AI et Maid avec Qwen3 1.7B ou SmolLM2 1.7B constituent le choix pratique. Phi-4 Mini (3.8B) est possible mais serré sur 8 GB RAM — fermez d\'abord les autres applications. L’APK de démonstration de MLC est compilé pour le Snapdragon 8 Gen 2 ; MLC Chat n’est donc pas vérifié sur Snapdragon 8 Gen 1.',
           },
           {
             q: 'Ai-je besoin de rooter mon téléphone pour l\'IA locale ?',
@@ -2739,14 +2679,14 @@ snippetBlocks: [
           '[Meilleurs IA locaux 2026](/fr/local-llms/best-local-llms) — Article d\'autorité en matière de modèles : quels modèles open-weight utiliser dans les configurations matérielles.',
           '[Meilleures alternatives open-source à ChatGPT Plus](/fr/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat et Jan : comparaison des fonctionnalités avec ChatGPT Plus.',
           '[Meilleur modèle Qwen pour le coding](/fr/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder sur Android via Termux + Ollama : faisabilité et configuration.',
-          '[Sélection rapide d\'apps LLM Android](/fr/prompt-bites/best-local-llm-apps-android) — juste besoin de savoir quelle app installer ? Comparaison rapide sans benchmarks.',
+          '[Sélection rapide d\'apps LLM Android](/fr/prompt-bites/best-local-llm-apps-android) — juste besoin de savoir quelle app installer ? Comparaison rapide.',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Meilleures applications IA locales pour Android 2026 : 6 applications comparées sur des téléphones réels',
+      headline: 'Meilleures applications IA locales pour Android 2026 : 6 applications comparées',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-llm-apps-android',
@@ -2777,14 +2717,14 @@ snippetBlocks: [
     dateModified: '2026-12-22',
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
-    title: '2026年 Android用ローカルLLMアプリの最良 : 6つのアプリ実機比較',
-    seoTitle: 'スマホでローカルLLM 2026年：Android最速アプリ',
+    title: '2026年 Android用ローカルLLMアプリの最良 : 6つのアプリ比較',
+    seoTitle: 'スマホでローカルLLM 2026年：Androidアプリ比較',
     intro:
-      '**当サイトのテストでは、MLC Chat が Android ローカルLLM アプリで最速でした—Galaxy S25 Ultra と OnePlus 13 のモバイル GPU で実行し Qwen3 1.7B で ~40 tokens/sec に達し、同じハードウェアの CPU のみのアプリの 8–16 tokens/sec と比較できます。ただし Android 用 APK は 2024年9月26日以降更新されていないため、万能型ではなく速度重視の選択肢と考えてください。PocketPal AI はほとんどのユーザーにとって最適なバランス型アプリです：すべての GGUF モデルをサポートし、ポーランド済みネイティブ UI、Android ストレージを正しく処理します。Ollama via Termux はパワーユーザー向けのパス—完全な Ollama エコシステム（すべてのモデル、OpenAI 互換 API、ツール利用）をあなたのフォンで、端末セットアップのコストで実現します。Maid は open-source の厳格な選択肢：F-Droid 経由で配布、完全にオフライン、Google Play 依存なし、GGUF 直接インポート。Layla は初心者向けのキュレーションされたモデル選択肢。Private AI はプライバシー重視ユーザー向けで、セットアップはシンプルです。Android ユーザーは iPhone と比較して重要な利点を持っています：サイドローディング、Termux、F-Droid からのインストール能力は iOS で単に利用できないツールへのアクセスを可能にします。2026年、6つの Android アプリがローカル言語モデルを完全にオフラインで実行しています：MLC Chat、Maid、Layla、Ollama via Termux、Private AI、PocketPal AI。これらは GPU の利用、モデルライブラリの幅、Android 統合で異なります—最適な選択は、速度（GPU で動く MLC Chat）、最大のモデル柔軟性（Ollama via Termux）、またはポーランド済みネイティブ UI（Layla または PocketPal AI）のどちらを優先するかによります。本ガイドは Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G4）、OnePlus 13（Snapdragon 8 Elite）での 6 つのアプリを比較し、Snapdragon vs MediaTek vs Tensor G4 の推論、Android 断片化の現実、各アプリがストレージ、バックグラウンド制限、Android シェアシートをどう処理するかをカバーしています。MemoryAIは主な比較の後に追加したもので、計測はしていません。Laria、Mobile LM Server、On Device LLMは後から追加したもので、これらも計測していません。',
+      '**MLC Chat は、MLC の Android ドキュメントによると、対応する Android 端末の GPU でモデルを実行します。ただし Android 用 APK は 2024年9月26日以降更新されていないため、万能型ではなく GPU 実行向けの選択肢と考えてください。PocketPal AI はほとんどのユーザーにとって最適なバランス型アプリです：すべての GGUF モデルをサポートし、ポーランド済みネイティブ UI、Android ストレージを正しく処理します。Ollama via Termux はパワーユーザー向けのパス—完全な Ollama エコシステム（すべてのモデル、OpenAI 互換 API、ツール利用）をあなたのフォンで、端末セットアップのコストで実現します。Maid は open-source の厳格な選択肢：F-Droid 経由で配布、完全にオフライン、Google Play 依存なし、GGUF 直接インポート。Layla は初心者向けのキュレーションされたモデル選択肢。Private AI はプライバシー重視ユーザー向けで、セットアップはシンプルです。Android ユーザーは iPhone と比較して重要な利点を持っています：サイドローディング、Termux、F-Droid からのインストール能力は iOS で単に利用できないツールへのアクセスを可能にします。2026年、6つの Android アプリがローカル言語モデルを完全にオフラインで実行しています：MLC Chat、Maid、Layla、Ollama via Termux、Private AI、PocketPal AI。これらは GPU の利用、モデルライブラリの幅、Android 統合で異なります—最適な選択は、GPU 実行（MLC Chat）、最大のモデル柔軟性（Ollama via Termux）、またはポーランド済みネイティブ UI（Layla または PocketPal AI）のどちらを優先するかによります。本ガイドは公開ドキュメントに記載された機能に基づいて 6 つのアプリを比較し、Snapdragon vs MediaTek vs Tensor G4 の推論、Android 断片化の現実、各アプリがストレージ、バックグラウンド制限、Android シェアシートをどう処理するかをカバーしています。',
     metaDescription:
-      'スマホでローカル LLM を動かす 2026年 — S25 Ultra、Pixel 9 Pro、OnePlus 13 の実機ベンチマーク。GPU 速度、GGUF 対応、RAM 制限、おすすめアプリ 6 本と使い方を比較。',
+      'スマホでローカル LLM を動かす 2026年 — GPU の利用、GGUF 対応、RAM 制限。おすすめアプリ 6 本を公開ドキュメントの機能と使い方で比較。',
     twitterDescription:
-      'Android ローカルAI 2026：MLC Chat は Snapdragon の GPU で ~40 tok/sec に到達。Maid は完全な GGUF アクセスを提供。Ollama via Termux はパワーユーザー向け。S25 Ultra、Pixel 9 Pro、OnePlus 13 での 6 アプリ完全比較。',
+      'Android ローカルAI 2026：多くの人には PocketPal AI、GGUF には Maid、パワーユーザーには Ollama via Termux、GPU 実行には MLC Chat（2024年以降アプリの更新なし）。',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -2816,20 +2756,20 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**ほとんどの Android ユーザーには PocketPal AI が最適です。任意の GGUF モデルを使え、UI が洗練され、ストレージの扱いも適切です。当サイトの Snapdragon 8 Elite テストでは MLC Chat が最速でしたが、⚠️ 2024年9月26日以降（2年以上）更新がなく、メンテナンスされていない可能性があります。利用前に確認してください（MLCのドキュメントによると APK 配布のみ）。実機で比較したのは6つのアプリで、下で紹介するその他のアプリは測定していません。**',
+      '**ほとんどの Android ユーザーには PocketPal AI が最適です。任意の GGUF モデルを使え、UI が洗練され、ストレージの扱いも適切です。MLC Chat はスマートフォンの GPU で動きますが、⚠️ 2024年9月26日以降（2年以上）更新がなく、メンテナンスされていない可能性があります。利用前に確認してください（MLCのドキュメントによると APK 配布のみ）。6つのアプリは公開ドキュメントの機能に基づいて比較しています。PromptQuorumは実測していません。おすすめは編集部の判断です。**',
     quickAnswerTop: {
       ja: {
         question: '2026年 Android でローカルAIを実行するのに最適なアプリは？',
         answer:
-          '当サイトのテストでは、MLC Chat は Snapdragon 8 Elite デバイス（S25 Ultra、OnePlus 13）上で GPU 実行により最速でした（Qwen3 1.7B で ~40 tokens/sec）。ただし Android 用 APK は 2024年9月26日以降更新されていません。PocketPal AI はほとんどのユーザーにとって最適な全体選択肢です：広い GGUF サポート、ポーランド済み UI、正しい Android ストレージハンドリング。Ollama via Termux はツール利用を含むすべての Ollama エコシステムと OpenAI 互換 API を提供します。Pixel 9 Pro（Tensor G4）では、サードパーティアプリが使える NPU パスはここではありません—MLC Chat と PocketPal AI の両方が CPU のみで実行でき、Phi-4 Mini で ~10–18 tokens/sec を提供します。',
+          'PocketPal AI はほとんどのユーザーにとって最適な全体選択肢です：広い GGUF サポート、ポーランド済み UI、正しい Android ストレージハンドリング。MLC Chat は MLC の Android ドキュメントによるとモバイル GPU でモデルを実行しますが、Android 用 APK は 2024年9月26日以降更新されていません。Ollama via Termux はツール利用を含むすべての Ollama エコシステムと OpenAI 互換 API を提供します。Pixel 9 Pro（Tensor G4）では、サードパーティアプリが使える NPU パスはここではありません—MLC Chat と PocketPal AI の両方が CPU のみで実行します。',
         bullets: [
-          'MLC Chat — 当サイトのテストで Snapdragon 8 Elite の GPU 実行で最速：Galaxy S25 Ultra で ~40 tok/sec（Qwen3 1.7B）。APKのみの配布で、アプリは2024年9月26日以降更新がありません。',
+          'MLC Chat — MLC の Android ドキュメントによると、スマートフォンの GPU でモデルを実行します。APKのみの配布で、アプリは2024年9月26日以降更新がありません。',
           'PocketPal AI — 全体で最良：GGUF サポート、ポーランド済み UI、正しい Android ストレージハンドリング、Hugging Face 統合。',
           'Ollama via Termux — パワーユーザー向け最良：完全な Ollama エコシステム、ツール利用、デバイス上の OpenAI 互換 API。',
           'Maid — open-source 選択肢として最良：F-Droid 配布、Google Play 依存なし、ファイルマネージャーからの GGUF 直接インポート。',
           'Layla — 初心者向け最良：キュレーションされたモデルダウンロード、シンプルなオンボーディング、端末不要。',
           'Private AI — プライバシー重視ユーザー向け：端末内チャットと簡単なセットアップ。',
-          'Tensor G4（Pixel 9）では：NPU はサードパーティアプリに公開されていません—6つすべてのアプリが CPU のみで実行、Phi-4 Mini で 10–18 tok/sec を提供。',
+          'Tensor G4（Pixel 9）では：NPU はサードパーティアプリに公開されていません—6つすべてのアプリが CPU のみで実行。',
           'Android の利点：Termux、F-Droid、サイドローディングは iOS では利用できないツールをアンロック—Ollama via Termux には iPhone 相当物がありません。',
         ],
         updatedDate: '2026-12-22',
@@ -2847,20 +2787,20 @@ snippetBlocks: [
       { label: 'Ollama via Termux', anchor: '#ollama-termux' },
       { label: 'Private AI', anchor: '#private-ai' },
       { label: 'PocketPal AI', anchor: '#pocketpal-ai' },
-      { label: 'MemoryAI:編集できるメモリを備えたオフラインチャット(未計測)', anchor: '#memoryai' },
-      { label: 'Laria:ローカルモデルとクラウドモデルを使える有料アシスタント(未計測)', anchor: '#laria' },
-      { label: 'Mobile LM Server:スマホで動くローカルAPIサーバー(未計測)', anchor: '#mobile-lm-server' },
-      { label: 'On Device LLM:内蔵モデルで使えるシンプルなオフラインチャット(未計測)', anchor: '#on-device-llm' },
-      { label: 'Conduit：Open WebUIと自前エンドポイント向けクライアント（未計測）', anchor: '#conduit' },
-      { label: 'Skales：デスクトップとスマートフォン向けエージェントアプリ（未計測）', anchor: '#skales' },
-      { label: 'Prefy：Android用APKがあるクローズドベータのエージェント作業環境（未計測）', anchor: '#prefy' },
-      { label: 'Zero1LLM：PCとつながるローカルAI（未計測）', anchor: '#zero1llm' },
-      { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）', anchor: '#kelivo' },
-      { label: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）', anchor: '#synaplan' },
-      { label: 'SeekerClaw：クラウドのモデルか自前サーバーを使うスマホ上のエージェント（未計測）', anchor: '#seekerclaw' },
-      { label: 'Jenny：GitHub版APKなら自前のモデルサーバーを使えるスマホ上のエージェント（未計測）', anchor: '#jenny' },
-      { label: 'NobodyWho Chat：クラッシュ情報は送信されるオフラインチャット（未計測）', anchor: '#nobodywho-chat' },
-      { label: 'Private AI Models（旧Personal LLM）：無料版に広告があるオフラインチャット（未計測）', anchor: '#private-ai-models' },
+      { label: 'MemoryAI:編集できるメモリを備えたオフラインチャット', anchor: '#memoryai' },
+      { label: 'Laria:ローカルモデルとクラウドモデルを使える有料アシスタント', anchor: '#laria' },
+      { label: 'Mobile LM Server:スマホで動くローカルAPIサーバー', anchor: '#mobile-lm-server' },
+      { label: 'On Device LLM:内蔵モデルで使えるシンプルなオフラインチャット', anchor: '#on-device-llm' },
+      { label: 'Conduit：Open WebUIと自前エンドポイント向けクライアント', anchor: '#conduit' },
+      { label: 'Skales：デスクトップとスマートフォン向けエージェントアプリ', anchor: '#skales' },
+      { label: 'Prefy：Android用APKがあるクローズドベータのエージェント作業環境', anchor: '#prefy' },
+      { label: 'Zero1LLM：PCとつながるローカルAI', anchor: '#zero1llm' },
+      { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント', anchor: '#kelivo' },
+      { label: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント', anchor: '#synaplan' },
+      { label: 'SeekerClaw：クラウドのモデルか自前サーバーを使うスマホ上のエージェント', anchor: '#seekerclaw' },
+      { label: 'Jenny：GitHub版APKなら自前のモデルサーバーを使えるスマホ上のエージェント', anchor: '#jenny' },
+      { label: 'NobodyWho Chat：クラッシュ情報は送信されるオフラインチャット', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models（旧Personal LLM）：無料版に広告があるオフラインチャット', anchor: '#private-ai-models' },
       { label: 'Android の断片化：ストレージ、RAM、バックグラウンド制限', anchor: '#android-fragmentation' },
       { label: 'Android シェアシート統合', anchor: '#share-sheet' },
       { label: 'サイドロードと Termux パス：Android の利点', anchor: '#sideload-paths' },
@@ -2871,21 +2811,21 @@ snippetBlocks: [
       { label: '関連する読み物', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'このスライドデッキは、3台の実機（Galaxy S25 Ultra、Pixel 9 Pro、OnePlus 13）でテストした6つのAndroidローカルLLMアプリ比較、速度表（MLC Chat ~40 tok/sec、GPU）、チップセット比較（Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400）、ユースケース別アプリ選択ガイド、Androidバックグラウンド制限の回避策、6つのよくある間違いをカバーしています。PDFをAndroidローカルAIリファレンスカードとしてダウンロードしてください。',
+    gammaDescription: 'このスライドデッキは、公開ドキュメントの機能に基づく6つのAndroidローカルLLMアプリ比較、チップセット比較（Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400）、ユースケース別アプリ選択ガイド、Androidバックグラウンド制限の回避策、6つのよくある間違いをカバーしています。PDFをAndroidローカルAIリファレンスカードとしてダウンロードしてください。',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat は、当サイトの Snapdragon 8 Elite テストで速度リーダーでした。** GPU 実行により Galaxy S25 Ultra 上の Qwen3 1.7B で ~40 tokens/sec と Phi-4 Mini で ~22 tokens/sec を提供します—Phi-4 Mini では同じハードウェアの CPU のみのアプリの約1.6～2.2倍の速度です。アプリ自体は2024年9月26日以降更新がありません。',
+          '**Snapdragon 搭載機で GPU 実行を重視するなら MLC Chat です。** MLC の Android ドキュメントによると、スマートフォンの GPU でモデルを実行します。アプリ自体は2024年9月26日以降更新がありません。',
           '**PocketPal AI はほとんどの Android ユーザーにとって最良の全体選択肢です。** 完全な GGUF エコシステムをサポートし、Hugging Face 統合、Android ストレージを正しく処理、6 つのアプリ中で最もポーランド済みなモバイルネイティブ UI を持ちます。',
           '**Ollama via Termux は、Ollama の全エコシステムと OpenAI 互換のローカル API を Android にもたらします。** ローカル API を持つアプリはこれだけではありません（Mobile LM Server と On Device LLM も掲げています）が、Ollama の全モデルライブラリとツール利用を使える方法です。',
-          '**Tensor G4（Pixel 9 Pro）はサードパーティアプリに NPU を公開しません。** 6 つすべてのアプリは Pixel 9 Pro 上で CPU のみで実行し、Phi-4 Mini で 10–18 tokens/sec を提供します—同等の Snapdragon 8 Elite 結果より遅いです。',
+          '**Tensor G4（Pixel 9 Pro）はサードパーティアプリに NPU を公開しません。** 6 つすべてのアプリは Pixel 9 Pro 上で CPU のみで実行します。',
           '**Maid は F-Droid / 脱 Google 選択肢です。** Play Store 依存なし、Google アカウント不要、ファイルマネージャーから GGUF 直接インポート。Google サービスを避ける Android ユーザーにとって最良の選択肢。',
-          '**MemoryAIは、文書、編集できるメモリ、またはお子さまがスマホを使う場合の選択肢です(ベンチマークの後に追加したため、ここでは計測していません)。** 無料でオフライン動作し、PIN付きキッズモードとGGUF取り込みを備えます。クローズドソースで、Google Playには1.0.89が掲載されています。',
-          '**Lariaは、ローカルモデルとクラウドエンドポイントを1つのアプリで使いたい人向けの有料の選択肢です(ベンチマークの後に追加したため、ここでは計測していません)。** クローズドソースで、米国ストアでは3.99ドル(2026年12月13日時点)。開発者のページには露骨なサンプルが掲載されています。',
-          '**Mobile LM Serverは、スマホでOpenAIやOllama風のAPIを使いたい人向けの選択肢です(ベンチマークの後に追加したため、ここでは計測していません)。** インストールは無料ですが、広告とアプリ内課金があり、クローズドソースで、プライバシーポリシーとデータセーフティの記載は位置情報について食い違っています。',
-          '**On Device LLMは、7つの内蔵モデルで使えるシンプルな無料のオフラインチャットです(ベンチマークの後に追加したため、ここでは計測していません)。** バージョン1.0で1,000回以上のインストール、2026年9月11日以降更新がなく、公開ソースのリポジトリも見つかっていません。',
+          '**MemoryAIは、文書、編集できるメモリ、またはお子さまがスマホを使う場合の選択肢です。** 無料でオフライン動作し、PIN付きキッズモードとGGUF取り込みを備えます。クローズドソースで、Google Playには1.0.89が掲載されています。',
+          '**Lariaは、ローカルモデルとクラウドエンドポイントを1つのアプリで使いたい人向けの有料の選択肢です。** クローズドソースで、米国ストアでは3.99ドル(2026年12月13日時点)。開発者のページには露骨なサンプルが掲載されています。',
+          '**Mobile LM Serverは、スマホでOpenAIやOllama風のAPIを使いたい人向けの選択肢です。** インストールは無料ですが、広告とアプリ内課金があり、クローズドソースで、プライバシーポリシーとデータセーフティの記載は位置情報について食い違っています。',
+          '**On Device LLMは、7つの内蔵モデルで使えるシンプルな無料のオフラインチャットです。** バージョン1.0で1,000回以上のインストール、2026年9月11日以降更新がなく、公開ソースのリポジトリも見つかっていません。',
           '**Android バックグラウンド制限は最大の使いやすさの問題です。** Android はほとんどの OEM ROM（特に Samsung、OnePlus、Xiaomi）上でバックグラウンドプロセスを積極的に終了します。アクティブな推論を行うアプリは最近のアプリトレイにロックするか、バッテリー最適化設定で構成する必要があります。',
           '**モデルストレージは 2 番目に大きい Android の問題です。** 各 GGUF モデルは 1–8 GB です。Android の内部ストレージパーティション間の分割は、モデルをアプリのプライベートディレクトリまたは特別に構成された場所に保存する必要があります—ほとんどのアプリの「ダウンロード」ではありません。',
           '**Android 利点は実です：Termux とサイドローディングは iOS 相当物のないツールをアンロック。** Ollama via Termux は iPhone では不可能です。F-Droid アプリと ADB サイドローディングは Google Play が実行しないアプリへの Android ユーザーアクセスを提供します。',
@@ -2895,12 +2835,10 @@ snippetBlocks: [
         id: 'quick-facts',
         title: '重要な事実',
         items: [
-          '**テストデバイス：** Samsung Galaxy S25 Ultra（Snapdragon 8 Elite、12 GB RAM）、Google Pixel 9 Pro（Tensor G4、16 GB RAM）、OnePlus 13（Snapdragon 8 Elite、16 GB RAM）。',
-          '**テストされたチップセットファミリー：** Snapdragon 8 Elite、Tensor G4（サードパーティアプリに NPU 非公開）、MediaTek Dimensity 9400（APU 仕様カバー；テストデバイスではない）。',
-          '**12 GB Android 向け最良モデル：** Phi-4 Mini（3.8B、Q4_K_M で ~2.7 GB）—すべての 6 つのアプリ上で 3 つすべてのテストデバイスで実行。',
+          '**対象のチップセットファミリー：** Snapdragon 8 Elite、Tensor G4（サードパーティアプリに NPU 非公開）、MediaTek Dimensity 9400（APU 仕様カバー）。',
+          '**12 GB Android 向け最良モデル：** Phi-4 Mini（3.8B、Q4_K_M で ~2.7 GB）。',
           '**8 GB Android 向け最良モデル：** Qwen3 1.7B または SmolLM2 1.7B—すべてのアプリで実行；非常に制約されたデバイス向け Gemma 3 1B。',
           '**3B モデル向け最小 RAM：** 6 GB デバイス RAM。以下は 1.7B モデルに固執してください。',
-          '**S25 Ultra でのトークン/秒（Phi-4 Mini）：** MLC Chat ~22 tok/sec（GPU）、PocketPal AI ~16 tok/sec（CPU/Vulkan）、Maid ~18 tok/sec（Vulkan）、Layla ~14 tok/sec（CPU）、Private AI ~13 tok/sec（CPU）、Ollama Termux ~10 tok/sec（CPU）。',
           '**Play Store vs. F-Droid：** Layla、PocketPal AI、Private AI は Google Play。MLC Chat は MLC の Android ドキュメントから APK をダウンロードします。Maid は主に F-Droid。Ollama via Termux は F-Droid から Termux を必要。',
           '**シェアシート統合（Android）：** 2026 年 5 月時点で PocketPal AI と Layla のみが Android シェアシート入力をネイティブ処理。',
         ],
@@ -2909,84 +2847,70 @@ snippetBlocks: [
         id: 'comparison-table',
         title: '比較表',
         content:
-          '**トークン速度は Samsung Galaxy S25 Ultra（Snapdragon 8 Elite、12 GB RAM）上で Phi-4 Mini を Q4_K_M 量子化で実行して測定。** 6つのアプリはいずれも NPU を使いません。MLC の Android ドキュメントでは MLC Chat は GPU で実行すると説明されています。',
+          '**6つのアプリを GPU の利用、NPU 対応、向いている用途で比較します。** 6つのアプリはいずれも NPU を使いません。MLC の Android ドキュメントでは MLC Chat は GPU で実行すると説明されています。',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '当サイトの S25 Ultra テストでは、MLC Chat は Snapdragon の GPU 実行により Android ローカル LLM の速度をリードし、Galaxy S25 Ultra 上で Phi-4 Mini で ~22 tokens/sec と Qwen3 1.7B で ~40 tokens/sec に達しました—Phi-4 Mini では同じハードウェアの CPU のみのアプリの約1.6～2.2倍の速度でしたが、Android 用 APK は 2024年9月26日以降更新されていません。',
+            text: 'MLC の Android ドキュメントによると MLC Chat はスマートフォンの GPU で動きますが、Android 用 APK は 2024年9月26日以降更新されていません。多くのユーザーへの編集部のおすすめは PocketPal AI です。',
           },
         ],
-        columns: ['アプリ', 'トークン/秒（S25 Ultra、Phi-4 Mini）', 'NPU対応', '最適用途'],
+        columns: ['アプリ', 'NPU対応', '最適用途'],
         rows: [
           {
             'アプリ': '[MLC Chat](https://llm.mlc.ai)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '~22 tok/sec（GPU）',
             'NPU対応': 'いいえ（GPU）',
-            '最適用途': 'Snapdragon フォン上の速度重視ユーザー',
+            '最適用途': 'Snapdragon フォンで GPU 実行したいユーザー',
           },
           {
             'アプリ': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '~18 tok/sec（Vulkan GPU）',
             'NPU対応': 'いいえ（Vulkan 経由の GPU）',
             '最適用途': 'open-source / F-Droid ユーザー、完全 GGUF アクセス',
           },
           {
             'アプリ': '[Layla](https://www.layla-network.ai)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '~14 tok/sec（CPU）',
             'NPU対応': 'いいえ',
             '最適用途': '初心者、キュレーション済みモデルダウンロード',
           },
           {
             'アプリ': '[Ollama via Termux](https://ollama.com)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '~10 tok/sec（CPU）',
             'NPU対応': 'いいえ（標準 Termux ビルド内 CPU のみ）',
             '最適用途': 'パワーユーザー、API アクセス、ツール利用',
           },
           {
             'アプリ': '[Private AI](https://play.google.com/store/apps/details?id=us.valkon.privateai)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '~13 tok/sec（CPU）',
             'NPU対応': 'いいえ',
             '最適用途': 'プライバシー重視ユーザー',
           },
           {
             'アプリ': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '~16 tok/sec（CPU/Vulkan）',
             'NPU対応': 'いいえ（Vulkan 経由の GPU）',
             '最適用途': 'ほとんどのユーザー—最良 UI + 完全 GGUF エコシステム',
           },
           {
             'アプリ': '[MemoryAI](/ja/power-local-llm/memoryai-review)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '未計測',
-            'NPU対応': '未テスト',
-            '最適用途': '文書、編集できるメモリ、キッズモード(ベンチマークの後に追加)',
+            'NPU対応': '—',
+            '最適用途': '文書、編集できるメモリ、キッズモード',
           },
           {
             'アプリ': '[Laria](/ja/power-local-llm/laria-review)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '未計測',
-            'NPU対応': '未テスト',
+            'NPU対応': '—',
             '最適用途': 'ローカルモデルとクラウドエンドポイント(有料アプリ)',
           },
           {
             'アプリ': '[Mobile LM Server](/ja/power-local-llm/chaterminal-review)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '未計測',
-            'NPU対応': '未テスト',
+            'NPU対応': '—',
             '最適用途': '端末上のローカルAPIサーバー(広告・アプリ内課金あり)',
           },
           {
             'アプリ': '[On Device LLM](/ja/power-local-llm/on-device-llm-review)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '未計測',
-            'NPU対応': '未テスト',
+            'NPU対応': '—',
             '最適用途': 'シンプルなオフラインチャット(2026年9月11日以降更新なし)',
           },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Pixel 9 Pro（Tensor G4）では、MLC Chat をトップから外します—6 つすべてのアプリが CPU のみで実行、PocketPal AI と Maid が UI 品質でリード。当サイトの数値では、MLC Chat の速度上の優位は Tensor G4 には当てはまりません。',
-          },
-          {
-            type: 'warning',
-            text: 'Layla と Private AI tokens/sec 数値は Phi-4 Mini Q4_K_M の CPU パス推定値です。実際の速度は熱状態で変動します—温かいフォン上の持続推論は冷開始値から 20–30% 低下します。',
+            text: 'Pixel 9 Pro（Tensor G4）では PocketPal AI か Maid を優先してください。6つすべてのアプリが CPU のみで実行するため、MLC Chat の GPU 実行は使えません。',
           },
         ],
       },
@@ -2998,25 +2922,25 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'plain-terms',
-            text: 'Snapdragon 8 Elite フォンを持ち、可能な限り最速推論を望み、2024年9月以降更新のないAPKを手動で入れることを受け入れるなら MLC Chat を選ぶ。最広いモデルサポートと最もポーランド済みた UI を持つ最良の全体アプリを望むなら PocketPal AI を選ぶ。フォン上で完全なローカル AI API を望み、端末に慣れているなら Ollama via Termux を選ぶ。Google 依存性なし完全に open-source、F-Droid 配布オプションを望むなら Maid を選ぶ。ローカル AI に新しく、キュレーション済みモデルダウンロードを望むなら Layla を選ぶ。データプライバシーと最小限の権限があなたの主要な懸念なら Private AI を選ぶ。',
+            text: 'Snapdragon 8 Elite フォンを持ち、GPU での推論を望み、2024年9月以降更新のないAPKを手動で入れることを受け入れるなら MLC Chat を選ぶ。最広いモデルサポートと最もポーランド済みた UI を持つ最良の全体アプリを望むなら PocketPal AI を選ぶ。フォン上で完全なローカル AI API を望み、端末に慣れているなら Ollama via Termux を選ぶ。Google 依存性なし完全に open-source、F-Droid 配布オプションを望むなら Maid を選ぶ。ローカル AI に新しく、キュレーション済みモデルダウンロードを望むなら Layla を選ぶ。データプライバシーと最小限の権限があなたの主要な懸念なら Private AI を選ぶ。',
           },
         ],
         items: [
           '**Snapdragon 8 Elite フォン（S25 Ultra、OnePlus 13）：** 2024年9月以降更新のないAPKを手動で入れることを受け入れる場合にのみ MLC Chat から開始し、そうでなければ PocketPal AI から始める。MLC Chat ライブラリにないモデルが必要なら、2 番目のアプリとして PocketPal AI を追加—それは Vulkan 加速推論を持つ完全 GGUF エコシステムをカバー。',
-          '**Pixel 9 Pro（Tensor G4）：** MLC Chat の速度上の優位は消失—UI 品質とモデル幅で PocketPal AI がトップ選択肢。MLC Chat は Tensor G4 で CPU のみに低下、速度利点を失う。',
+          '**Pixel 9 Pro（Tensor G4）：** UI 品質とモデル幅で PocketPal AI がトップ選択肢です。MLC Chat は Tensor G4 では CPU のみで動くため、GPU 実行は使えません。',
           '**任意の Android、カスタマイズ優先：** Ollama via Termux + ローカルの Ollama サーバーに接続するチャットフロントエンドは最も能力のあるセットアップ。~30 分の端末作業を要求しますが、OpenAI 互換 API、ツール利用、完全 Ollama モデルライブラリアクセス提供。',
           '**脱 Google / プライバシーフォン：** F-Droid から Maid。GrapheneOS、CalyxOS、その他脱 Google ビルドで動作。Play Services 依存なし。',
-          '**文書、編集できるメモリ、またはお子さまがスマホを使う場合:** MemoryAI(ベンチマークの後に追加、ここでは未計測)。無料でオフライン動作し、PIN付きキッズモードを備えます。ストアの記載ではRAM 4GB以上です。',
-          '**ローカルモデルとクラウドエンドポイントを1つの有料アプリで:** Laria(ベンチマークの後に追加、ここでは未計測)。先にコンテンツと年齢区分の注意をお読みください。',
-          '**スマホ上のOpenAI・Ollama風ローカルAPI:** Mobile LM Server(ベンチマークの後に追加、ここでは未計測)。広告とアプリ内課金があります。',
-          '**内蔵モデルで使えるシンプルな無料のオフラインチャット:** On Device LLM(ベンチマークの後に追加、ここでは未計測)。バージョン1.0のアプリで、2026年9月11日以降更新されておらず、メンテナンスが終了している可能性があります。',
+          '**文書、編集できるメモリ、またはお子さまがスマホを使う場合:** MemoryAI。無料でオフライン動作し、PIN付きキッズモードを備えます。ストアの記載ではRAM 4GB以上です。',
+          '**ローカルモデルとクラウドエンドポイントを1つの有料アプリで:** Laria。先にコンテンツと年齢区分の注意をお読みください。',
+          '**スマホ上のOpenAI・Ollama風ローカルAPI:** Mobile LM Server。広告とアプリ内課金があります。',
+          '**内蔵モデルで使えるシンプルな無料のオフラインチャット:** On Device LLM。バージョン1.0のアプリで、2026年9月11日以降更新されておらず、メンテナンスが終了している可能性があります。',
           '**8 GB RAM フォン：** Qwen3 1.7B または SmolLM2 1.7B を持つ 6 つのいずれか。PocketPal AI は制約されたデバイス上でモデルストレージを最も優雅に処理。',
           '**Samsung Galaxy（任意のモデル）：** Samsung の積極的なバックグラウンド キルに注意。AI アプリを最近のアプリトレイに固定し、デバイスケア → バッテリー → スリープアプリに追加してしてを回避。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Snapdragon フォンを持ち、主に短時間セッションのためにオフラインチャットを望むなら、MLC Chat（短セッション向けの速度）と PocketPal AI（MLC ライブラリで利用できないモデル付きより長期作業）の両方を実行。彼らは共存良好で独立したモデルストレージ使用。',
+            text: 'Snapdragon フォンを持ち、主に短時間セッションのためにオフラインチャットを望むなら、MLC Chat（短いセッションでの GPU 推論向け）と PocketPal AI（MLC ライブラリで利用できないモデル付きより長期作業）の両方を実行。彼らは共存良好で独立したモデルストレージ使用。',
           },
         ],
       },
@@ -3024,42 +2948,38 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'チップセット比較：Snapdragon vs. MediaTek vs. Tensor',
         content:
-          '**Snapdragon 8 Elite は 2026 年 Android 上のローカル LLM 推論向けで最も能力のあるチップセットです—その GPU で動く MLC Chat が当サイトのテストで最速の結果でした。** Tensor G4 と MediaTek Dimensity 9400 は 6 つのアプリすべてを CPU または Vulkan GPU モードのみで実行。',
+          '**Snapdragon 8 Elite は 2026 年 Android 上のローカル LLM 推論向けで最も能力のあるチップセットです—MLC Chat はその GPU でモデルを実行できます。** Tensor G4 と MediaTek Dimensity 9400 は 6 つのアプリすべてを CPU または Vulkan GPU モードのみで実行。',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Snapdragon 8 Elite では、GPU で動く MLC Chat が Phi-4 Mini で CPU のみのアプリの約1.6～2.2倍の速度に達しました。6つのアプリはいずれも NPU を使いません。',
+            text: 'Snapdragon 8 Elite では MLC Chat が GPU でモデルを実行します。6つのアプリはいずれも NPU を使いません。',
           },
         ],
-        columns: ['チップセット', '見つかる場所', 'サードパーティアプリ向け NPU', '最良推論パス', 'Phi-4 Mini 速度（推定）'],
+        columns: ['チップセット', '見つかる場所', 'サードパーティアプリ向け NPU', '最良推論パス', ],
         rows: [
           {
             'チップセット': 'Snapdragon 8 Elite',
             '見つかる場所': 'Galaxy S25 シリーズ、OnePlus 13、Xiaomi 15 Pro',
             'サードパーティアプリ向け NPU': '6つのアプリでは未使用',
             '最良推論パス': 'GPU（MLC Chat）または Vulkan GPU（Maid、PocketPal）',
-            'Phi-4 Mini 速度（推定）': '~22 tok/sec（MLC Chat、GPU）/ ~16–18 tok/sec（Vulkan）',
           },
           {
             'チップセット': 'Google Tensor G4',
             '見つかる場所': 'Pixel 9 シリーズ',
             'サードパーティアプリ向け NPU': 'いいえ—Google は NPU を Google アプリ向けに予約',
             '最良推論パス': 'CPU（すべてのアプリが CPU のみ実行）',
-            'Phi-4 Mini 速度（推定）': '~10–18 tok/sec（CPU）',
           },
           {
             'チップセット': 'MediaTek Dimensity 9400',
             '見つかる場所': 'Xiaomi 15 Ultra、Oppo Find X8 Pro、Vivo X200 Pro',
             'サードパーティアプリ向け NPU': '限定的—実験的 NNAPI パス経由 MediaTek APU アクセス',
             '最良推論パス': 'Vulkan GPU（最良のサードパーティオプション）；NNAPI 実験的',
-            'Phi-4 Mini 速度（推定）': '~14–18 tok/sec（Vulkan）/ ~12 tok/sec（CPU）',
           },
           {
             'チップセット': 'Snapdragon 8 Gen 3',
             '見つかる場所': 'Galaxy S24 シリーズ、OnePlus 12',
             'サードパーティアプリ向け NPU': '6つのアプリでは未使用',
             '最良推論パス': 'Vulkan GPU または CPU',
-            'Phi-4 Mini 速度（推定）': '~12–15 tok/sec（Vulkan）',
           },
         ],
         callouts: [
@@ -3069,7 +2989,7 @@ snippetBlocks: [
           },
           {
             type: 'tip',
-            text: 'MediaTek Dimensity 9400 フォンは Maid と PocketPal AI の Vulkan GPU サポートから利益。Xiaomi 15 Ultra または Oppo Find X8 Pro を持つなら、CPU パスより 30–40% 速度改善のためアプリ設定で Vulkan を有効化。',
+            text: 'MediaTek Dimensity 9400 フォンは Maid と PocketPal AI の Vulkan GPU サポートから利益。Xiaomi 15 Ultra または Oppo Find X8 Pro を持つなら、CPU パスではなく GPU を使うにはアプリ設定で Vulkan を有効化。',
           },
         ],
       },
@@ -3077,10 +2997,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ 警告：MLC Chatアプリは2024年9月26日以降（2年以上前）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。** **MLC Chat（Machine Learning Compilation Chat）は、当サイトの Snapdragon 8 Elite テストでローカル LLM 向け最速の Android アプリでした。** MLC AI チームにより開発、MLCC フレームワークを使用してモデルを編集—スマートフォンの GPU で実行します。Android ドキュメントに NPU 利用の記載はありません。',
+          '**⚠️ 警告：MLC Chatアプリは2024年9月26日以降（2年以上前）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。** **MLC Chat（Machine Learning Compilation Chat）は、スマートフォンの GPU でモデルを実行する MLC AI チームの Android アプリです。** MLC AI チームにより開発、MLCC フレームワークを使用してモデルを編集し、GPU で実行します。Android ドキュメントに NPU 利用の記載はありません。',
         items: [
           '**モデルライブラリ：** キュレーション済み—MLC Chat はモバイル向けに最適化された事前編集モデルセット（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B、Llama 3.2 1B）でシップされます。カスタムモデルインポートは可能ですが MLC コンパイルツールチェーンが必要—単純なワンクリックプロセスではありません。',
-          '**GPU の利用：** MLC の Android ドキュメントによるとモバイル GPU で実行します。NPU パスの記載はありません。S25 Ultra 上の Qwen3 1.7B で ~40 tokens/sec と Phi-4 Mini で ~22 tokens/sec でベンチマーク—同じハードウェアの CPU のみで比較して ~8–16 tokens/sec。',
+          '**GPU の利用：** MLC の Android ドキュメントによるとモバイル GPU で実行します。NPU パスの記載はありません。',
           '**UI 品質：** クリーン、機能的、最小限。チャットインターフェースのみ—システムプロンプトエディターなし、キャラクターカードなし、マルチモデルスイッチングなし。フォーカスされたチャットタスクに適切、パワーユーザー構成ではなく。',
           '**Android シェアシート：** 2026 年 5 月時点で非サポート。標準シェアシート経由で他のアプリからテキストを受け取ることはできません。',
           '**オフライン信頼性：** 優秀。モデルが編集されてキャッシュされると、MLC Chat はチャットにネットワーク接続を必要としません。バックグラウンドプロセスはいくつかの llama.cpp ベースのアプリと比較して安定。',
@@ -3090,7 +3010,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'MLC Chat のモデルライブラリはキュレーション済みで編集。オフィシャルライブラリにないモデル（例：微調整 Mistral Small またはドメイン固有モデル）が必要なら、MLC Chat は助けられません—任意の GGUF サポート向け PocketPal AI または Maid を使用。MLC Chat は速度ツール、柔軟性ツールではありません。',
+            text: 'MLC Chat のモデルライブラリはキュレーション済みで編集。オフィシャルライブラリにないモデル（例：微調整 Mistral Small またはドメイン固有モデル）が必要なら、MLC Chat は助けられません—任意の GGUF サポート向け PocketPal AI または Maid を使用。MLC Chat は用途を絞ったツールで、柔軟性ツールではありません。',
           },
         ],
       },
@@ -3101,7 +3021,7 @@ snippetBlocks: [
           '**Maid は完全に open-source で F-Droid 優先 Android ローカル LLM アプリです—Flutter で構築、llama.cpp を推論バックエンドとして使用、Google Play 依存性なしで配布。** ファイルマネージャーから GGUF 直接インポート、互換デバイス上 Vulkan GPU 加速をサポート、脱 Google Android ビルド（GrapheneOS、CalyxOS）で実行。',
         items: [
           '**モデルライブラリ：** 無制限。任意の GGUF モデルファイルは Android ファイルマネージャーまたはURL ダウンロード経由でインポート可能。これは Hugging Face 上にないか、キュレーション済みアプリライブラリ内にないモデルを含めます。',
-          '**NPU 利用：** 互換デバイス上 Vulkan GPU パス—NPU ではありません。Snapdragon 8 Elite 上、Vulkan は Phi-4 Mini 向け ~18 tokens/sec を提供、MLC Chat の ~22 tokens/sec と比較。',
+          '**NPU 利用：** 互換デバイス上 Vulkan GPU パス—NPU ではありません。',
           '**UI 品質：** 機能的ですが PocketPal AI または Layla ほど磨かれていません。システムプロンプトエディター、温度コントロール、基本的なチャット履歴管理は存在。キャラクターカードサポート限定。',
           '**Android シェアシート：** 2026 年 5 月時点で非サポート。',
           '**オフライン信頼性：** 優秀—llama.cpp ベース推論は安定。OEM ROM（Samsung、OnePlus）からのバックグラウンド制限はまだ適用。',
@@ -3122,7 +3042,7 @@ snippetBlocks: [
           '**Layla は最も初心者アクセス可能な Android ローカル LLM アプリです—モデル管理をキュレーション済みダウンロードフロー背後に抽象化、端末を要求しません、推論設定を公開せずにポーランド済みチャットインターフェース提示。** トレードオフはより小さいモデル選択と CPU のみ推論。',
         items: [
           '**モデルライブラリ：** キュレーション済み、より小さいセット。Layla は管理されたダウンロード体験提供—アプリ内ライブラリからモデルを選択すると自動的にダウンロード・構成。カスタム GGUF インポートはプライマリ機能ではありません。',
-          '**NPU 利用：** CPU パスのみ—GPU も NPU も使いません。そのため Snapdragon 8 Elite では GPU を使うアプリより遅く（Phi-4 Mini で ~14 tokens/sec）、Private AI と Ollama よりは速く、どの Android チップセットでも一貫しています。',
+          '**NPU 利用：** CPU パスのみ—GPU も NPU も使いません。どの Android チップセットでも同じです。',
           '**UI 品質：** 初回ユーザー向け 6 つ中で最高。チャットフォーカスインターフェース、クリアな会話管理、設定オーバーロードなし、スムースなモデル切り替え。',
           '**Android シェアシート：** サポート—Layla は Android シェアシート経由で他のアプリからテキストを受け取ることができ、6 つこのガイドのアプリ中で標準 Android 共有ワークフローに統合する 2 つにしてくれます。',
           '**オフライン信頼性：** 良好。モデルダウンロード後に完全にオフライン。ローカルサーバープロセス実行なし（Ollama via Termux と異なり）ためバックグラウンドキルにより少なく影響。',
@@ -3151,7 +3071,7 @@ snippetBlocks: [
         ],
         items: [
           '**モデルライブラリ：** 無制限—完全 Ollama モデルライブラリは `ollama pull [モデル名]` 経由で利用可能。これはこのガイドのすべてのアプリ中で最も広いモデルアクセス。',
-          '**NPU 利用：** 標準 Ollama ARM64 ビルド内 CPU のみ。2026 年 5 月時点で標準 Termux 構成の Vulkan GPU や NPU のサポートなし。これは Ollama を生トークン/秒で最も遅いにする（S25 Ultra での Phi-4 Mini で ~10 tokens/sec）。',
+          '**NPU 利用：** 標準 Ollama ARM64 ビルド内 CPU のみ。2026 年 5 月時点で標準 Termux 構成の Vulkan GPU や NPU のサポートなし。',
           '**ツール利用と機能呼び出し：** サポート—Android 上の Ollama はツール利用をデスクトップと同じ方法で処理。localhost:11434 にツール利用可能フロントエンドを接続。',
           '**Android シェアシート：** 直接非サポート。ワークアラウンド：Termux:Widget ショートカット使用、クリップボードコンテンツを `ollama run [モデル]` にパイプ。',
           '**バックグラウンド信頼性：** Samsung と OnePlus 上でバッテリー最適化ホワイトリストなしで問題。`ollama serve` 用 Termux:Widget ショートカットを作成、Termux を最近のアプリトレイに固定。Samsung One UI は Termux の「スリープアプリ」明示的に無効化が必要。',
@@ -3160,7 +3080,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'フォン上 Ollama via Termux は Ollama デスクトップと著しく遅い—S25 Ultra での Phi-4 Mini で ~10 tokens/sec vs. RTX 4090 で 60+ tokens/sec。便利さ（オフラインポケット API、デスクから離れた迅速クエリ）用に使用、パフォーマンス用ではなく。モバイル上で大型モデル品質の場合、Open WebUI 経由フォン上で Ollama を実行しホーム機械にリモート接続がより良いオプション残る。',
+            text: 'フォン上 Ollama via Termux は Ollama デスクトップと著しく遅くなります。便利さ（オフラインポケット API、デスクから離れた迅速クエリ）用に使用、パフォーマンス用ではなく。モバイル上で大型モデル品質の場合、Open WebUI 経由フォン上で Ollama を実行しホーム機械にリモート接続がより良いオプション残る。',
           },
           {
             type: 'tip',
@@ -3175,7 +3095,7 @@ snippetBlocks: [
           '**Private AI は、端末内推論と簡単なセットアップを求めるプライバシー重視ユーザー向けの Android ローカル LLM アプリです。** ネットワーク挙動に関する独立した監査はここでは示していないため、機密テキストを扱う前に Google Play のデータ セーフティ欄と権限一覧を確認してください。',
         items: [
           '**モデルライブラリ：** キュレーションされたモデル群。任意の Hugging Face リポジトリにはアクセスできず、柔軟性より絞り込んだ選択肢を提供します。',
-          '**NPU 利用：** CPU パスのみ。すべてのチップセット上で一貫、Phi-4 Mini（S25 Ultra）で ~13 tokens/sec。',
+          '**NPU 利用：** CPU パスのみ。すべてのチップセット上で一貫。',
           '**UI 品質：** クリーンで最小限。チャット中心で会話のエクスポートに対応。高度な設定（温度、top-p、システムプロンプト）はなく、意図的に簡素化されています。',
           '**Android シェアシート：** 2026 年 5 月時点で非サポート。',
           '**オフライン利用：** モデルのダウンロード後はオフラインで使う設計です。お使いの端末の機内モードで確認してください。',
@@ -3196,7 +3116,7 @@ snippetBlocks: [
           '**PocketPal AI は 2026 年ほとんどのユーザー向けで最良のオール・イン・ワン Android ローカル LLM アプリです。** 完全 GGUF モデルエコシステム（Hugging Face からの任意モデル）、Vulkan GPU 加速、6 つのアプリ中で最もポーランド済みなネイティブモバイル UI、直接 Android シェアシートサポート、正しい Android ストレージハンドリング組み合わせ—このガイド内で他の単一アプリが合致しない組み合わせ。',
         items: [
           '**モデルライブラリ：** 完全 GGUF エコシステム—アプリ内から直接 Hugging Face をブラウズ・ダウンロード、またはローカル GGUF ファイルをインポート。これは Maid と同じ幅をカバー、キュレーション済み発見インターフェース追加。',
-          '**NPU 利用：** 互換デバイス上 Vulkan GPU パス。Snapdragon 8 Elite 上で Phi-4 Mini で ~16 tokens/sec を提供—MLC Chat（~22 tokens/sec）の背後ですがすべての CPU のみアプリ同じハードウェア上前方。',
+          '**NPU 利用：** 互換デバイス上 Vulkan GPU パス。',
           '**UI 品質：** 6 つのアプリ中で最良のネイティブモバイル UI。ジェスチャーナビゲーション、会話管理、システムプロンプトエディター、モデルベンチマーク、モデル別設定パネル。React Native + llama.rn で構築。',
           '**Android シェアシート：** サポート—PocketPal AI と Layla はこのガイドで Android シェアシートに統合する唯一の 2 つのアプリ。任意のアプリ内でテキストをハイライト → 共有 → PocketPal AI。',
           '**オフライン信頼性：** 優秀。バックグラウンドサーバープロセスなし（Ollama via Termux と異なり）—推論は プロセス内実行、server ベースアプローチ影響バックグラウンド・キル問題回避。',
@@ -3212,9 +3132,9 @@ snippetBlocks: [
       },
       memoryAI: {
         id: 'memoryai',
-        title: 'MemoryAI:編集できるメモリを備えたオフラインチャット(未計測)',
+        title: 'MemoryAI:編集できるメモリを備えたオフラインチャット',
         content:
-          '**MemoryAIは、Android向けの無料オフラインチャットアプリで、文書Q&A、端末内で編集できるメモリ、PIN付きのキッズモードを備えています。** 主な比較の後に追加したため、比較表には含まれず、当サイトのテスト対象でもありません。',
+          '**MemoryAIは、Android向けの無料オフラインチャットアプリで、文書Q&A、端末内で編集できるメモリ、PIN付きのキッズモードを備えています。**',
         items: [
           '**モデルライブラリ:** モデルはアプリ内でダウンロードし(各0.3〜4GB)、独自のGGUFファイルをHugging Faceから取り込めます。推論エンジンはllama.cppとGoogleのLiteRTの2種類です。',
           '**機能:** 文書Q&A、開いて編集・削除できるエージェントメモリ、ハンズフリー音声(開発者のマニュアルによるとAndroidの音声入力はオンラインで動作する場合があります)と読み上げ、ビジョンモデルによる画像理解、保護者用PINでロックされるキッズモード。',
@@ -3225,18 +3145,18 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '上記はストアの掲載情報、プライバシーポリシー、そして当サイトの記事を確認した開発者の情報に基づいています。MemoryAIを当サイトのテスト端末で計測したわけではありません。詳しくは[MemoryAIレビュー](/ja/power-local-llm/memoryai-review)をご覧ください。',
+            text: '上記はストアの掲載情報、プライバシーポリシー、そして当サイトの記事を確認した開発者の情報に基づいています。PromptQuorumはMemoryAIをテストしていません。詳しくは[MemoryAIレビュー](/ja/power-local-llm/memoryai-review)をご覧ください。',
           },
         ],
       },
       laria: {
         id: 'laria',
-        title: 'Laria:ローカルモデルとクラウドモデルを使える有料アシスタント(未計測)',
+        title: 'Laria:ローカルモデルとクラウドモデルを使える有料アシスタント',
         content:
-          '**Lariaは、ダウンロードできるローカルモデルと任意のクラウドエンドポイントを組み合わせる有料のAndroidアシスタントです。** 主な比較の後に追加したため、速度の数値には含まれていません。',
+          '**Lariaは、ダウンロードできるローカルモデルと任意のクラウドエンドポイントを組み合わせる有料のAndroidアシスタントです。**',
         items: [
           '**モデルとエンドポイント:** ローカルモデルをダウンロードして使います(開発者によればGemma、Granite、Qwen、Phi、SmolLM、Mistralなど。LiteRT、ONNX、GGUF形式)。OpenAI、Anthropic、Gemini、OpenRouter、Ollama、LM Studioなどのクラウド/サーバーのエンドポイントにも接続できるため、すべてが端末内にとどまるわけではありません。',
-          '**機能:** 画像入力と音声に対応したチャット。開発者のページにあるモデルのスコアは、当サイトではなく開発者自身のベンチマークによるものです。',
+          '**機能:** 画像入力と音声に対応したチャット。開発者のページにあるモデルのスコアは、開発者自身のベンチマークによるものです。',
           '**価格と更新:** 有料(2026年12月13日時点で米国のPlayストアで3.99ドル。価格は地域や為替で異なります。他の国ではその国の価格)。最終更新は2026年11月12日、1,000回以上ダウンロード。バージョン番号は公開されていません。',
           '**プライバシーとコンテンツ:** 開発者のプライバシー通知では、ローカルモデル使用時は何も収集しないとされていますが、Playのデータセーフティには位置情報が共有される可能性があるとも記載されています。クローズドソースです。開発者のモデルページのサンプル返信にはコンパニオン風の性的に露骨な文面が含まれ、Playの年齢区分はTeenです。',
           '**入手方法:** Google Playストア。',
@@ -3244,15 +3164,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '上記はPlayの掲載情報と開発者のページに基づいています。Lariaを当サイトのテスト端末で開いたわけではありません。詳しくは[Lariaレビュー](/ja/power-local-llm/laria-review)をご覧ください。',
+            text: '上記はPlayの掲載情報と開発者のページに基づいています。PromptQuorumはLariaをテストしていません。詳しくは[Lariaレビュー](/ja/power-local-llm/laria-review)をご覧ください。',
           },
         ],
       },
       mobileLMServer: {
         id: 'mobile-lm-server',
-        title: 'Mobile LM Server:スマホで動くローカルAPIサーバー(未計測)',
+        title: 'Mobile LM Server:スマホで動くローカルAPIサーバー',
         content:
-          '**Mobile LM Server(Playでの名称は「Mobile LM Server - Local AI」)は、端末上でモデルを動かし、OpenAI・Ollama互換のAPIサーバーを提供します。** 主な比較の後に追加したため、速度の数値には含まれていません。',
+          '**Mobile LM Server(Playでの名称は「Mobile LM Server - Local AI」)は、端末上でモデルを動かし、OpenAI・Ollama互換のAPIサーバーを提供します。**',
         items: [
           '**エンジンとAPI:** 掲載情報によれば、LiteRT-LMとllama.cpp(GGUF)のエンジン、OpenAI・Ollama互換のAPIサーバー、クラウドへの任意のハイブリッドルーティングを備えます。',
           '**費用と広告:** インストールは無料ですが、Playでは「広告を含む」「アプリ内課金」と表示されており、課金で何が解放されるかは記載がありません。',
@@ -3263,15 +3183,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '上記はPlayの掲載情報と開発者のプライバシーポリシーに基づいています。Mobile LM Serverを当サイトのテスト端末で開いたわけではありません。詳しくは[Mobile LM Serverレビュー](/ja/power-local-llm/chaterminal-review)をご覧ください。',
+            text: '上記はPlayの掲載情報と開発者のプライバシーポリシーに基づいています。PromptQuorumはMobile LM Serverをテストしていません。詳しくは[Mobile LM Serverレビュー](/ja/power-local-llm/chaterminal-review)をご覧ください。',
           },
         ],
       },
       onDeviceLLM: {
         id: 'on-device-llm',
-        title: 'On Device LLM:内蔵モデルで使えるシンプルなオフラインチャット(未計測)',
+        title: 'On Device LLM:内蔵モデルで使えるシンプルなオフラインチャット',
         content:
-          '**On Device LLM(Playでの名称は「Local LLM」、開発元はFeather AI)は、7つの内蔵モデルと任意のローカルAPIを備えた無料のAndroidチャットアプリです。** 主な比較の後に追加したため、速度の数値には含まれていません。',
+          '**On Device LLM(Playでの名称は「Local LLM」、開発元はFeather AI)は、7つの内蔵モデルと任意のローカルAPIを備えた無料のAndroidチャットアプリです。**',
         items: [
           '**モデル:** 内蔵モデルが7つあり、GGUFのリンクを貼り付けることもできます。ダウンロードは既定でHugging Faceから行われます。推論エンジンは明記されていません。',
           '**ローカルAPI:** ポート11434のOpenAI互換APIを任意で使えます。既定ではオフで、認証はありません。',
@@ -3282,15 +3202,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '上記はPlayの掲載情報と開発者のページに基づいています。On Device LLMを当サイトのテスト端末で開いたわけではありません。詳しくは[On Device LLMレビュー](/ja/power-local-llm/on-device-llm-review)をご覧ください。',
+            text: '上記はPlayの掲載情報と開発者のページに基づいています。PromptQuorumはOn Device LLMをテストしていません。詳しくは[On Device LLMレビュー](/ja/power-local-llm/on-device-llm-review)をご覧ください。',
           },
         ],
       },
       conduit: {
         id: 'conduit',
-        title: 'Conduit：Open WebUIと自前エンドポイント向けクライアント（未計測）',
+        title: 'Conduit：Open WebUIと自前エンドポイント向けクライアント',
         content:
-          '**Conduitは、自分のOpen WebUIサーバー向けのAndroid・iPhoneクライアントで、OpenAI互換エンドポイント、Ollama、OpenRouter、Hermesエージェントにも直接接続できます。**メインの比較のあとに追加したため、速度の数値には含まれません。',
+          '**Conduitは、自分のOpen WebUIサーバー向けのAndroid・iPhoneクライアントで、OpenAI互換エンドポイント、Ollama、OpenRouter、Hermesエージェントにも直接接続できます。**',
         items: [
           '**接続先：**Open WebUI、LibreChat（ベータ）、OpenAI互換エンドポイントへの直接接続、Ollama、OpenRouter、Hermesエージェント。スマートフォン上で動くのは、iPhoneのAppleオンデバイスモデル（iOS 26）だけです。',
           '**機能：**ストリーミングチャット、ファイルと画像の添付、音声入力と音声通話モード、ホーム画面ウィジェット、共有シート。',
@@ -3301,15 +3221,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '上記の内容は、Google Playの掲載情報、開発者の公式サイト、プライバシーポリシー、GitHubリポジトリに基づきます。当方のテスト用スマートフォンでConduitは開いていません。詳細：[Conduitレビュー](/ja/power-local-llm/conduit-review)。',
+            text: '上記の内容は、Google Playの掲載情報、開発者の公式サイト、プライバシーポリシー、GitHubリポジトリに基づきます。PromptQuorumはConduitをテストしていません。詳細：[Conduitレビュー](/ja/power-local-llm/conduit-review)。',
           },
         ],
       },
       skales: {
         id: 'skales',
-        title: 'Skales：デスクトップとスマートフォン向けエージェントアプリ（未計測）',
+        title: 'Skales：デスクトップとスマートフォン向けエージェントアプリ',
         content:
-          '**Skalesは、Windows、Mac、Linux、Android、iPhone向けのプロプライエタリなAIエージェントアプリで、モバイルアプリはGoogle Playで入手できます。**メインの比較のあとに追加したため、比較表には含まれず、当方のテスト対象でもありません。',
+          '**Skalesは、Windows、Mac、Linux、Android、iPhone向けのプロプライエタリなAIエージェントアプリで、モバイルアプリはGoogle Playで入手できます。**',
         items: [
           '**機能：**開発元の説明では、選んだモデルを使い、ツールとメモリで複数ステップのタスクを計画・実行するエージェントです。スマートフォンアプリは単独で動くか、QRコードでエンドツーエンド暗号化リレー経由でデスクトップとペアリングでき、モバイルページによれば端末上でモデルを動かすこともできます。これらは確認していません。',
           '**モデル：**Skalesアプリ全体について、開発元は無料の試用モデル、自分のプロバイダーキー、Skales Local、Ollama、LM Studioを挙げています。スマートフォンアプリがどれに対応するかは確認していません。',
@@ -3320,15 +3240,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '上記の内容は、開発者の公式サイト、プライバシー通知、ライセンス、GitHubリポジトリに基づきます。当方のテスト用スマートフォンでSkalesは開いていません。詳細：[Skalesレビュー](/ja/power-local-llm/skales-review)。',
+            text: '上記の内容は、開発者の公式サイト、プライバシー通知、ライセンス、GitHubリポジトリに基づきます。PromptQuorumはSkalesをテストしていません。詳細：[Skalesレビュー](/ja/power-local-llm/skales-review)。',
           },
         ],
       },
       prefy: {
         id: 'prefy',
-        title: 'Prefy：Android用APKがあるクローズドベータのエージェント作業環境（未計測）',
+        title: 'Prefy：Android用APKがあるクローズドベータのエージェント作業環境',
         content:
-          '**Prefyは、Mac・Windows・Linux向けアプリに加え、Android版は署名済みAPKまたはChromeのWebアプリとして提供される、マルチモデル対応のエージェント作業環境です。**メインの比較のあとに追加したため、比較表には含まれず、当方のテスト対象でもありません。',
+          '**Prefyは、Mac・Windows・Linux向けアプリに加え、Android版は署名済みAPKまたはChromeのWebアプリとして提供される、マルチモデル対応のエージェント作業環境です。**',
         items: [
           '**できること：**開発元の説明では、エージェントが編集可能な1つのメモリ、40以上のコネクタ、送信・予約・支払いの前の承認ステップを共有し、デスクトップアプリやTelegramボットと同期します。いずれも検証していません。',
           '**モデル：**スマートフォンアプリは作業環境のクライアントです。開発元はプロバイダーとしてClaude、Codex、Gemini、Grok、Cursor（Grok Buildに改称）、ローカルのOllamaを挙げ、Ollamaはデスクトップ版とLinux版の構成で説明しているため、スマートフォン上でモデルを動かせるかは記載がありません。',
@@ -3339,14 +3259,14 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '上記の内容は、開発元の公式サイト、プライバシーポリシー、更新履歴に基づきます。当方のテスト用スマートフォンでPrefyは開いていません。詳細：[Prefyレビュー](/ja/power-local-llm/prefy-review)。',
+            text: '上記の内容は、開発元の公式サイト、プライバシーポリシー、更新履歴に基づきます。PromptQuorumはPrefyをテストしていません。詳細：[Prefyレビュー](/ja/power-local-llm/prefy-review)。',
           },
         ],
       },
       zero1llm: {
         id: 'zero1llm',
-        title: 'Zero1LLM：PCとつながるローカルAI（未計測）',
-        content: '**Zero1LLMはプロプライエタリのローカルAIアプリで、Windows・Mac・Linux版に加え、Android版がGoogle Playで公開されています。** 本比較の後に追加したため、比較表には含まれず、テストもしていません。',
+        title: 'Zero1LLM：PCとつながるローカルAI',
+        content: '**Zero1LLMはプロプライエタリのローカルAIアプリで、Windows・Mac・Linux版に加え、Android版がGoogle Playで公開されています。**',
         items: [
           '**できること：** Playの掲載情報によると、対応モデルをスマートフォンで実行するほか、MacやPCのZero1LLMに接続したりクラウド提供元を使ったりでき、出典付きWeb検索とファイル添付に対応します。',
           '**料金：** 開発元はモバイルアプリを含む無料プランを案内しており、有料プランは月15ドルからです。',
@@ -3356,15 +3276,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '上記はPlayの掲載情報と開発元のサイト、プライバシーポリシーに基づきます。当方のテスト端末でZero1LLMは開いていません。詳細：[Zero1LLMレビュー](/ja/power-local-llm/zero1llm-review)。',
+            text: '上記はPlayの掲載情報と開発元のサイト、プライバシーポリシーに基づきます。PromptQuorumはZero1LLMをテストしていません。詳細：[Zero1LLMレビュー](/ja/power-local-llm/zero1llm-review)。',
           },
         ],
       },
       kelivo: {
         id: 'kelivo',
-        title: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）',
+        title: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント',
         content:
-          '**Kelivoは、Android・iPhone・デスクトップ向けのチャットクライアントで、スマートフォン上でモデルを実行するのではなく、自分のAPIキーやOpenAI互換エンドポイントに接続します。**メインの比較のあとに追加したため、比較表には含まれず、当方のテスト対象でもありません。',
+          '**Kelivoは、Android・iPhone・デスクトップ向けのチャットクライアントで、スマートフォン上でモデルを実行するのではなく、自分のAPIキーやOpenAI互換エンドポイントに接続します。**',
         items: [
           '**接続先：**自分のAPIキー、ChatGPT・Grok・Kimi Codeアカウントでのサインイン、セルフホストのモデルを含むOpenAI互換エンドポイント。Kelivo自身はモデルを実行しません。',
           '**機能：**Web検索、MCPサーバー、スキル、長期メモリ、画像とドキュメントの入力、音声入出力に対応したチャット。スマートフォン上のLinuxサンドボックスで、モデルがファイルを編集できるワークスペースもあります。',
@@ -3381,9 +3301,9 @@ snippetBlocks: [
       },
       synaplan: {
         id: 'synaplan',
-        title: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）',
+        title: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント',
         content:
-          '**SynaplanのAndroidアプリは、Synaplanサーバーに接続するクライアントです。[初期設定の接続先は開発元がホストするサービス](https://docs.synaplan.com/mobile-apps)（metadist data management GmbH）で、自分でホストするサーバーに切り替えることもできます。**主な比較の後に追加したため比較表には含まれず、当サイトのテスト端末では計測していません。',
+          '**SynaplanのAndroidアプリは、Synaplanサーバーに接続するクライアントです。[初期設定の接続先は開発元がホストするサービス](https://docs.synaplan.com/mobile-apps)（metadist data management GmbH）で、自分でホストするサーバーに切り替えることもできます。**',
         items: [
           '**テキストの送信先：**初期設定では、チャットとアップロードしたファイルは開発元のホスト型サービスに送られます。接続先は自分のサーバーに変更できます。その場合、テキストがサーバーの外に出るかどうかは、そこで設定したモデル（Ollamaのローカルモデルかクラウド事業者）によります。どちらのストアの説明にも、スマホ上で動くモデルの記載はありません。',
           '**ストアに記載の機能：**出典付きで自分のファイルに質問、ナレッジフォルダ、音声入力、リアルタイムの音声会話、画像生成。',
@@ -3400,9 +3320,9 @@ snippetBlocks: [
       },
       seekerclaw: {
         id: 'seekerclaw',
-        title: 'SeekerClaw：クラウドのモデルか自前サーバーを使うスマホ上のエージェント（未計測）',
+        title: 'SeekerClaw：クラウドのモデルか自前サーバーを使うスマホ上のエージェント',
         content:
-          '**SeekerClawは、スマホ上でAIエージェントを動かし、TelegramやDiscordから話しかけるオープンソースのAndroidアプリです。[モデルはスマホ上では動きません](https://github.com/sepivip/SeekerClaw#limits)。**主な比較の後に追加したため比較表には含まれず、当サイトのテスト端末では計測していません。',
+          '**SeekerClawは、スマホ上でAIエージェントを動かし、TelegramやDiscordから話しかけるオープンソースのAndroidアプリです。[モデルはスマホ上では動きません](https://github.com/sepivip/SeekerClaw#limits)。**',
         items: [
           '**テキストの送信先：**プロンプトと会話の文脈は、選んだモデル提供元（Claude、OpenAI、xAI Grok、OpenRouter）か、自分で用意したOpenAI互換サーバーに送られます。READMEと変更履歴にはOllamaの名前があります。チャットのメッセージはTelegramまたはDiscordを経由します。',
           '**設定の順番：**[READMEの手順](https://github.com/sepivip/SeekerClaw#get-started)はクラウドの提供元から始まり、独自のエンドポイントは後から設定画面で追加します。入力欄は空でないAPIキーを求め、http://ではキーが暗号化されずに送られると警告します。当サイトではどのサーバーにも接続していません。',
@@ -3420,9 +3340,9 @@ snippetBlocks: [
       },
       jenny: {
         id: 'jenny',
-        title: 'Jenny：GitHub版APKなら自前のモデルサーバーを使えるスマホ上のエージェント（未計測）',
+        title: 'Jenny：GitHub版APKなら自前のモデルサーバーを使えるスマホ上のエージェント',
         content:
-          '**Jennyは、記憶とファイルをスマホ内に保存する、無料でオープンソースのAndroid向けAIエージェントです。[自分で運用するモデルサーバー（OllamaやLM Studioなど）を使えるのは、無料のGitHub版APKだけです](https://jenny.flagdizero.com/docs/reference/local-models/)。**アプリにモデルは同梱されていません。主な比較の後に追加したため比較表には含まれず、当サイトのテスト端末では計測していません。',
+          '**Jennyは、記憶とファイルをスマホ内に保存する、無料でオープンソースのAndroid向けAIエージェントです。[自分で運用するモデルサーバー（OllamaやLM Studioなど）を使えるのは、無料のGitHub版APKだけです](https://jenny.flagdizero.com/docs/reference/local-models/)。**アプリにモデルは同梱されていません。',
         items: [
           '**同じ名前の2つのアプリ：**[同名のGoogle Play版](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ja)は、3日間の試用後に月額プランとなるサブスクリプションです。その[プライバシーポリシー](https://jenny.flagdizero.com/play/privacy/en/)によると、リクエストは開発者のサーバーと中継サービスを経由して、データを保持しないモデル提供元に送られます。',
           '**テキストの送信先（GitHub版）：**自前のサーバーや自分のAPIキーを使う場合、選んだモデル提供元がメッセージ、ツールの実行結果、エージェントが読んだファイルを受け取ります。[プライバシーページ](https://jenny.flagdizero.com/privacy/)によると、Jennyのアカウントやサーバーはありません。エージェントが検索ツールを使うとウェブ検索はBingに送られ、アプリは毎日GitHubで更新を確認します。',
@@ -3440,9 +3360,9 @@ snippetBlocks: [
       },
       nobodywhoChat: {
         id: 'nobodywho-chat',
-        title: 'NobodyWho Chat：クラッシュ情報は送信されるオフラインチャット（未計測）',
+        title: 'NobodyWho Chat：クラッシュ情報は送信されるオフラインチャット',
         content:
-          '**NobodyWho Chatは、ダウンロードしたモデルをスマホ上で動かすAndroid向けの無料オープンソースアプリです。ストアでの名称は[Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)です。**本編の比較の後に追加したため比較表には含まれず、テスト端末での計測もしていません。',
+          '**NobodyWho Chatは、ダウンロードしたモデルをスマホ上で動かすAndroid向けの無料オープンソースアプリです。ストアでの名称は[Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)です。**',
         items: [
           '**モデルと機能:** [開発元の記事](https://www.nobodywho.ai/posts/nobodywho-chat-app)は、アプリ内でダウンロードするモデルとしてGemma 4、Ministral、Granite、LFM、Qwenなどを挙げています。開発元はほかに、マルチモーダルモデルでの画像・音声入力、音声機能、一部モデルでのツール呼び出しを説明しています。アプリが読み込むモデル一覧には、確認時点で約0.5〜3.8GBのチャットモデルがありました。',
           '**テキストの行き先:** [プライバシーポリシー](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)によると、会話はスマホ上で処理・保存されます。匿名のクラッシュレポートと一部セッションの性能データは診断サービスのSentryに送られます。内容はエラーの種類、アプリとOSのバージョン、端末の機種、使用モデル名で、メッセージは含まれません。このレポートを止める設定は、ポリシーに記載されていません。Google Playでは、アプリ情報とパフォーマンスデータが収集され、共有される可能性があると表示されています。',
@@ -3460,9 +3380,9 @@ snippetBlocks: [
       },
       privateAiModels: {
         id: 'private-ai-models',
-        title: 'Private AI Models（旧Personal LLM）：無料版に広告があるオフラインチャット（未計測）',
+        title: 'Private AI Models（旧Personal LLM）：無料版に広告があるオフラインチャット',
         content:
-          '**Private AI Models（旧Personal LLM）は、開発者によると公開モデルをスマホ本体で動かすAndroid向けの無料アプリで、[Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm)で配信されています。** 無料版には広告が表示されます。主な比較の後に追加したため比較表には含まれておらず、当サイトのテスト端末でも計測していません。',
+          '**Private AI Models（旧Personal LLM）は、開発者によると公開モデルをスマホ本体で動かすAndroid向けの無料アプリで、[Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm)で配信されています。** 無料版には広告が表示されます。',
         items: [
           '**モデルと機能:** [公式サイト](https://llm.chinesepowered.com/)とストアの掲載は、モデル一覧としてQwen 3.5、Gemma 4、GLM 4.6V Flash、Ministral 3を挙げ、URLから任意のGGUFファイルも読み込めるとしています。添付したPDF・テキスト・Markdownの端末内検索、追加ファイルによる画像入力、端末内の読み上げ、内蔵の速度テストも説明されています。',
           '**テキストの行き先:** [プライバシーポリシー（英語）](https://llm.chinesepowered.com/privacy.html)によると、会話は端末内にとどまり収集されません。例外は、利用者が自分で回答を報告する場合です。モデルはHugging FaceまたはModelScopeからダウンロードするため、これらのサービスにはIPアドレスが伝わります。匿名の操作回数と整理済みのエラー内容はPostHogに送られ、設定でオフにできます。購入記録はRevenueCatが扱います。',
@@ -3500,7 +3420,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'デフォルト Android バックグラウンド動作を任意のローカル LLM アプリで信頼しないでください。Samsung と OnePlus デバイス上、デフォルトポリシーはバッテリー最適化設定でアプリを明示的にホワイトリストしない限り長い推論セッション（>2 分）を中断。これはこのガイド内のすべてのアプリの「アプリが応答中央で停止」レポートのナンバー 1 原因。',
+            text: 'デフォルト Android バックグラウンド動作を任意のローカル LLM アプリで信頼しないでください。Samsung と OnePlus デバイス上、デフォルトポリシーはバッテリー最適化設定でアプリを明示的にホワイトリストしない限り長い推論セッションを中断。これはこのガイド内のすべてのアプリの「アプリが応答中央で停止」レポートのよくある原因。',
           },
         ],
       },
@@ -3560,8 +3480,8 @@ snippetBlocks: [
         content: '**ほとんどの Android ローカル LLM アプリエラーは 4 つの回避可能な間違いから来ます。**',
         items: [
           '**Play Store から Termux をインストール。** Termux の Play Store バージョンは廃止（Termux は 2020 年に更新を停止）。現在管理されたビルドは F-Droid 上。`pkg install curl` と `pkg install ollama` の両方は Play Store Termux バージョンで失敗。',
-          '**Pixel フォンに Snapdragon の速度を期待。** Google の Tensor G4 NPU はサードパーティアプリでアクセス不可。6 つすべてのアプリは各 Pixel モデル上で CPU のみで実行。MLC Chat の速度上の優位は Snapdragon 8 Elite で測定したもので、Pixel には当てはまりません。',
-          '**Samsung 上でバッテリー最適化ホワイトリストをスキップ。** Galaxy フォンはバックグラウンドプロセスを積極的に終了。90 秒より長く続く生成は、Termux または LLM アプリが明示的にホワイトリストされない限りバックグラウンド・キルポリシー中断される可能性。',
+          '**Pixel フォンに Snapdragon の速度を期待。** Google の Tensor G4 NPU はサードパーティアプリでアクセス不可。6 つすべてのアプリは各 Pixel モデル上で CPU のみで実行。',
+          '**Samsung 上でバッテリー最適化ホワイトリストをスキップ。** Galaxy フォンはバックグラウンドプロセスを積極的に終了。長く続く生成は、Termux または LLM アプリが明示的にホワイトリストされない限りバックグラウンド・キルポリシー中断される可能性。',
           '**デバイスに対して大き過ぎるモデルをダウンロード。** 7B Q4_K_M モデル（~4.7 GB）は ~6 GB の利用可能 RAM を要求。12 GB フォンでシステムオーバーヘッド付きではタイト。8 GB フォンでは、アプリを生成中央で OOM-kill。10–12 GB のデバイスには Phi-4 Mini（3.8B、~2.7 GB）を使用します。8 GB では余裕がないため、8 GB 以下では Qwen3 1.7B（~1.1 GB）を使ってください。',
           '**ストレージが ダウンロード内でアクセス可能と仮定。** ほとんどのローカル LLM アプリはプライベートアプリストレージ内のモデルファイル保存（`/data/user/0/[app-package]/`）、root なしでファイルマネージャーからブラウズ不可。GGUF をダウンロードフォルダへダウンロード、アプリが見つけることを期待したら、見つけません—アプリ内インポート機能を使用、または設定で正しいパスをポイント。',
           '**2 つの推論アプリを同時に実行。** 各アプリはモデルを RAM へロード。2 つの 3B モデルを 12 GB フォンで運は ~5 GB をオペレーティングシステムに残す、キルをトリガー。MLC Chat と PocketPal AI の両方を使用するなら、他を開く前に 1 つを閉じてください。',
@@ -3588,7 +3508,7 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Pixel 9 Pro は 7B モデルを実行できますか?',
-            a: 'はい、Pixel 9 Pro は 16 GB RAM を持ち—7B Q4_K_M モデル（~4.7 GB モデルウェイト）を実行するための十分なヘッドルームがあり、システム RAM がまだ利用可能。速度はこのサイズで ~8–10 tokens/sec（Tensor G4 上 CPU のみ）。このユースケース向けに PocketPal AI または Maid と 7B GGUF を使用。Pixel 9 Pro 上でリアルタイム会話速度向けに Phi-4 Mini（3.8B、~10–18 tokens/sec）で留まってください。',
+            a: 'はい、Pixel 9 Pro は 16 GB RAM を持ち—7B Q4_K_M モデル（~4.7 GB モデルウェイト）を実行するための十分なヘッドルームがあり、システム RAM がまだ利用可能。Tensor G4 では CPU のみで動作します。このユースケース向けに PocketPal AI または Maid と 7B GGUF を使用。Pixel 9 Pro 上でリアルタイムの会話には、より小さい Phi-4 Mini（3.8B）を使ってください。',
           },
           {
             q: 'これらのアプリは Snapdragon NPU を利用しますか?',
@@ -3596,7 +3516,7 @@ snippetBlocks: [
           },
           {
             q: 'Samsung Galaxy S22 上でローカル AI を実行できますか?',
-            a: 'はい、8 GB RAM バリアント上。Galaxy S22 は Snapdragon 8 Gen 1（またはいくつかの地域で Exynos 2200）を実行。PocketPal AI と Maid は Qwen3 1.7B または SmolLM2 1.7B で ~8–12 tokens/sec で動作。Phi-4 Mini（3.8B）は 8 GB RAM では可能ですが タイト—最初に他のアプリを閉じてください。MLC のデモ APK は Snapdragon 8 Gen 2 向けのため、MLC Chat は Snapdragon 8 Gen 1 では未検証です。',
+            a: 'はい、8 GB RAM バリアント上。Galaxy S22 は Snapdragon 8 Gen 1（またはいくつかの地域で Exynos 2200）を実行。PocketPal AI と Maid は Qwen3 1.7B または SmolLM2 1.7B が現実的な選択です。Phi-4 Mini（3.8B）は 8 GB RAM では可能ですが タイト—最初に他のアプリを閉じてください。MLC のデモ APK は Snapdragon 8 Gen 2 向けのため、MLC Chat は Snapdragon 8 Gen 1 では未検証です。',
           },
           {
             q: 'ローカル AI 向けに自分のフォンをルート化する必要がありますか?',
@@ -3638,7 +3558,7 @@ snippetBlocks: [
             q: 'MLC Chat は公式アプリですか? Play Store の偽クローンはどう見分けますか?',
             a: 'Android 向けの公式 MLC Chat アプリは、MLC AI チームが MLC の Android ドキュメント（[llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)）で APK として配布しており、ソースコードは [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) にあります。ドキュメントに Google Play のリンクはないため、同じ名前や似た名前の Play Store 掲載を公式とみなさないでください。このアプリは 2024年9月26日以降更新がありません。本ガイドのうち Google Play にあるアプリは、表示されている開発者がプロジェクトと一致しているか確認してください——PocketPal AI のソースコードは [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)、Maid のソースコードは [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid) にあります。',
           },
-            { q: 'スマホでローカルLLMを動かすのにおすすめのアプリは？', a: 'MLC Chat が最速です。Galaxy S25 Ultra や OnePlus 13 の Snapdragon GPU を使い、Qwen3 1.7B で 約 40 tokens/sec に達します。ただし多くの人には PocketPal AI のほうが扱いやすく、使い方も簡単で、対応モデルの幅が広いためバランスが取れています。どちらもスマホ内で完結し、通信を切っても動作します。スマホのローカル AI とローカル LLM は同じものを指します。' },
+            { q: 'スマホでローカルLLMを動かすのにおすすめのアプリは？', a: '編集部のおすすめは PocketPal AI です。MLC Chat は MLC の Android ドキュメントによると GPU で実行しますが、2024年9月26日以降更新がありません。PocketPal AI は扱いやすく、使い方も簡単で、対応モデルの幅が広いためバランスが取れています。どちらもスマホ内で完結し、通信を切っても動作します。スマホのローカル AI とローカル LLM は同じものを指します。' },
         ],
       },
       countrySpecific: {
@@ -3653,7 +3573,7 @@ snippetBlocks: [
           '**日本語入力とモデル選択：** Qwen3 1.7Bは日本語入出力に優れ、4GB RAM端末でも動作可能。日本語の漢字・ひらがな・カタカナ混在テキストでの精度はQwen3がPhi-4 MiniやLlama 3.2 3Bより高い。日本語でのコード補完用途には7Bモデル（Pixel 9 Pro 16GB等）が推奨。',
           '**PocketPal AIの日本語ワークフロー：** Hugging Face連携でQwen3モデルを直接ダウンロード可能。日本語システムプロンプト（「日本語で答えてください」）をアプリ内設定で保存できる。シェアシート対応なので、Webブラウザやメモアプリからテキストを共有して推論可能。',
           '**個人情報保護法との関係：** 端末上で推論すれば、入力内容を外部の AI サービスに送らずに済みます。ただし、法令への適合は利用目的や安全管理措置などによって決まり、アプリの仕組みだけでは判断できません。各アプリの権限とプライバシーポリシーを確認してください。これは法的助言ではありません。',
-          '**日本のコミュニティリソース：** Zennの「ローカルLLM Android」タグ、QiitaのMLC Chat記事、AndroidアプリをTermux経由でOllamaと接続するチュートリアル（日本語）が多数。Galaxy S25 Ultra + MLC Chat + Qwen3 1.7BのベンチマークはXやDiscordの「ローカルLLM日本語ユーザー会」で共有されている。',
+          '**日本のコミュニティリソース：** Zennの「ローカルLLM Android」タグ、QiitaのMLC Chat記事、AndroidアプリをTermux経由でOllamaと接続するチュートリアル（日本語）が多数。',
         ],
       },
       relatedReading: {
@@ -3669,14 +3589,14 @@ snippetBlocks: [
           '[2026年ベスト・ローカル LLM](/ja/local-llms/best-local-llms)—モデル認証記事：ハードウェア構成全体で使用する open-weight モデル。',
           '[ChatGPT Plusのオープンソース代替](/ja/prompt-bites/best-open-source-alternatives-to-chatgpt-plus)—Open WebUI、LibreChat、Jan：ChatGPT Plusとの機能比較。',
           '[コーディング向けベストQwenモデル](/ja/prompt-bites/best-qwen-model-for-coding)—Termux + OllamaでAndroid上のQwen3-Coder：実現可能性とセットアップ。',
-          '[Android LLM アプリのクイックおすすめ](/ja/prompt-bites/best-local-llm-apps-android)—どのアプリをインストールすべきか素早く知りたい方向けの簡潔な比較（ベンチマークなし）。',
+          '[Android LLM アプリのクイックおすすめ](/ja/prompt-bites/best-local-llm-apps-android)—どのアプリをインストールすべきか素早く知りたい方向けの簡潔な比較。',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '2026年 Android 向けベスト・ローカル LLM アプリ：6つのアプリを実スマートフォンで比較',
+      headline: '2026年 Android 向けベスト・ローカル LLM アプリ：6つのアプリを比較',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-llm-apps-android',
@@ -3707,14 +3627,14 @@ snippetBlocks: [
     dateModified: '2026-12-22',
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
-    title: '2026年安卓最佳本地LLM应用：6款应用真机对比',
-    seoTitle: 'Android 本地 LLM 运行 2026：速度、GPU 与配置深度指南',
+    title: '2026年安卓最佳本地LLM应用：6款应用对比',
+    seoTitle: 'Android 本地 LLM 运行 2026：GPU 与配置深度指南',
     intro:
-      '**在我们的 Galaxy S25 Ultra 测试中，MLC Chat 是最快的安卓本地LLM应用——它在 Galaxy S25 Ultra 和 OnePlus 13 上在移动 GPU 上运行 Qwen3 1.7B 可达约40 token/秒，而同一设备上仅用 CPU 的应用只有8–16 token/秒。不过它的安卓 APK 自2024年9月26日起未更新，更适合当作追求速度的选择，而不是全能之选。PocketPal AI 是多数用户的最佳均衡之选：支持任意 GGUF 模型，原生界面完善，并能正确处理安卓存储。Ollama via Termux 是高级用户路线——在手机上获得完整的 Ollama 生态（全部模型、兼容 OpenAI 的 API、工具调用），代价是需要终端配置。Maid 是开源纯粹主义者的选择：通过 F-Droid 分发、完全离线、不依赖 Play Store，可直接导入 GGUF。Layla 是对初学者友好的选项，提供精选模型。Private AI 面向重视隐私的用户，配置简单、无需技术背景。与 iPhone 相比，安卓用户有一项关键优势：侧载、Termux 和 F-Droid 安装让您能用到 iOS 上根本没有的工具。 本页列出的应用并非全部免费（Laria 是付费应用），多数模型是在手机上运行的开放权重模型；部分应用还可以连接云端服务。2026年有6款安卓应用可以完全离线运行大型语言模型：MLC Chat、Maid、Layla、Ollama via Termux、Private AI 和 PocketPal AI。它们在 GPU 使用、模型库广度和安卓系统集成方面各不相同——最佳选择取决于您更看重速度（在 GPU 上运行的 MLC Chat）、最大的模型灵活性（Ollama via Termux），还是精致的原生界面（Layla 或 PocketPal AI）。本指南在 Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G4）和 OnePlus 13（Snapdragon 8 Elite）上对这6款应用逐一对比，涵盖 Snapdragon、MediaTek 与 Tensor G4 的推理差异、安卓碎片化的现实，以及每款应用如何处理存储、后台限制和安卓分享菜单。MemoryAI 是在主要对比之后加入的,未做实测。Laria、Mobile LM Server 和 On Device LLM 是后来加入的,同样未做实测。',
+      '**据 MLC 的安卓文档，MLC Chat 在受支持的安卓手机上用 GPU 运行模型。不过它的安卓 APK 自2024年9月26日起未更新，更适合当作使用 GPU 的选择，而不是全能之选。PocketPal AI 是多数用户的最佳均衡之选：支持任意 GGUF 模型，原生界面完善，并能正确处理安卓存储。Ollama via Termux 是高级用户路线——在手机上获得完整的 Ollama 生态（全部模型、兼容 OpenAI 的 API、工具调用），代价是需要终端配置。Maid 是开源纯粹主义者的选择：通过 F-Droid 分发、完全离线、不依赖 Play Store，可直接导入 GGUF。Layla 是对初学者友好的选项，提供精选模型。Private AI 面向重视隐私的用户，配置简单、无需技术背景。与 iPhone 相比，安卓用户有一项关键优势：侧载、Termux 和 F-Droid 安装让您能用到 iOS 上根本没有的工具。 本页列出的应用并非全部免费（Laria 是付费应用），多数模型是在手机上运行的开放权重模型；部分应用还可以连接云端服务。2026年有6款安卓应用可以完全离线运行大型语言模型：MLC Chat、Maid、Layla、Ollama via Termux、Private AI 和 PocketPal AI。它们在 GPU 使用、模型库广度和安卓系统集成方面各不相同——最佳选择取决于您更看重GPU 运行（MLC Chat）、最大的模型灵活性（Ollama via Termux），还是精致的原生界面（Layla 或 PocketPal AI）。本指南根据文档所述功能对比这6款应用，涵盖 Snapdragon、MediaTek 与 Tensor G4 的推理差异、安卓碎片化的现实，以及每款应用如何处理存储、后台限制和安卓分享菜单。',
     metaDescription:
-      'Android 上本地 LLM 的实际运行情况 2026 — S25 Ultra、Pixel 9 Pro、OnePlus 13 真机基准测试。GPU 速度、GGUF 支持、RAM 限制。6 款应用对比。',
+      '2026年 Android 上如何运行本地 LLM：GPU 使用、GGUF 支持、RAM 限制。按文档所述功能对比 6 款应用。',
     twitterDescription:
-      '2026年安卓本地AI：MLC Chat 在 Snapdragon GPU 上可达约40 token/秒。Maid 提供完整 GGUF 访问。Ollama via Termux 是高级用户之选。在 S25 Ultra、Pixel 9 Pro、OnePlus 13 上完整对比6款应用。',
+      '2026年安卓本地AI：多数用户选 PocketPal AI，GGUF 选 Maid，高级用户选 Ollama via Termux，想用 GPU 运行选 MLC Chat（应用自2024年起未更新）。',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -3746,20 +3666,20 @@ snippetBlocks: [
       '离线ai安卓无网络',
     ],
     leadAnswerBlock:
-      '**对大多数安卓用户来说，PocketPal AI 是最合适的本地LLM应用：支持任意 GGUF 模型、界面精致、存储处理得当。在我们的 Snapdragon 8 Elite 测试中 MLC Chat 最快，但 ⚠️ 它自2024年9月26日起（已超过两年）没有更新，可能已无人维护，依赖它之前请先确认（据 MLC 文档，仅提供 APK）。本文在真机上对比了6款应用；下文列出的其他应用未做测试。**',
+      '**对大多数安卓用户来说，PocketPal AI 是最合适的本地LLM应用：支持任意 GGUF 模型、界面精致、存储处理得当。MLC Chat 在手机 GPU 上运行，但 ⚠️ 它自2024年9月26日起（已超过两年）没有更新，可能已无人维护，依赖它之前请先确认（据 MLC 文档，仅提供 APK）。本文根据文档所述功能对比6款应用；PromptQuorum 没有对它们做过实测，推荐属于编辑判断。**',
     quickAnswerTop: {
       zh: {
         question: '2026年在安卓上运行本地AI的最佳应用是什么？',
         answer:
-          '在我们的测试中，MLC Chat 在 Snapdragon 8 Elite 设备（S25 Ultra、OnePlus 13）上速度最快，得益于 GPU 运行（运行 Qwen3 1.7B 可达约40 token/秒），但其安卓 APK 自2024年9月26日起未更新。PocketPal AI 是多数用户的最佳综合之选：GGUF 支持广泛、界面完善，并能正确处理安卓存储。Ollama via Termux 提供完整的 Ollama 生态，包括工具调用和兼容 OpenAI 的 API。在 Pixel 9 Pro（Tensor G4）上，第三方应用在这里没有 NPU 路径——MLC Chat 和 PocketPal AI 在那里都只能用 CPU 运行，运行 Phi-4 Mini 约10–18 token/秒。',
+          'PocketPal AI 是多数用户的最佳综合之选：GGUF 支持广泛、界面完善，并能正确处理安卓存储。据 MLC 安卓文档，MLC Chat 在移动 GPU 上运行模型，但其安卓 APK 自2024年9月26日起未更新。Ollama via Termux 提供完整的 Ollama 生态，包括工具调用和兼容 OpenAI 的 API。在 Pixel 9 Pro（Tensor G4）上，第三方应用在这里没有 NPU 路径——MLC Chat 和 PocketPal AI 在那里都只能用 CPU 运行。',
         bullets: [
-          'MLC Chat——在我们的测试中 Snapdragon 8 Elite 上最快，在 GPU 上运行：在 Galaxy S25 Ultra 上约40 token/秒（Qwen3 1.7B）。仅提供 APK，应用自2024年9月26日起未更新。',
+          'MLC Chat——据 MLC 安卓文档，在手机 GPU 上运行模型。仅提供 APK，应用自2024年9月26日起未更新。',
           'PocketPal AI——综合最佳：支持 GGUF、界面完善、正确处理安卓存储、集成 Hugging Face。',
           'Ollama via Termux——最适合高级用户：完整 Ollama 生态、工具调用、设备端兼容 OpenAI 的 API。',
           'Maid——最佳开源之选：通过 F-Droid 分发、不依赖 Google Play、可通过文件管理器直接导入 GGUF。',
           'Layla——最适合初学者：精选模型下载、上手简单、无需终端。',
           'Private AI——面向重视隐私的用户：设备端聊天，配置简单。',
-          '在 Tensor G4（Pixel 9）上：NPU 不向第三方应用开放——6款应用都只能用 CPU 运行，运行 Phi-4 Mini 为10–18 token/秒。',
+          '在 Tensor G4（Pixel 9）上：NPU 不向第三方应用开放——6款应用都只能用 CPU 运行。',
           '安卓的优势：Termux、F-Droid 和侧载解锁了 iOS 上没有的工具——Ollama via Termux 在 iPhone 上无法实现。',
         ],
         updatedDate: '2026-12-22',
@@ -3777,20 +3697,20 @@ snippetBlocks: [
       { label: 'Ollama via Termux', anchor: '#ollama-termux' },
       { label: 'Private AI', anchor: '#private-ai' },
       { label: 'PocketPal AI', anchor: '#pocketpal-ai' },
-      { label: 'MemoryAI:带可编辑记忆的离线聊天(未实测)', anchor: '#memoryai' },
-      { label: 'Laria:同时支持本地与云端模型的付费助手(未实测)', anchor: '#laria' },
-      { label: 'Mobile LM Server:手机上的本地 API 服务器(未实测)', anchor: '#mobile-lm-server' },
-      { label: 'On Device LLM:内置模型的简单离线聊天(未实测)', anchor: '#on-device-llm' },
-      { label: 'Conduit：面向 Open WebUI 和自有接口的客户端（未测速）', anchor: '#conduit' },
-      { label: 'Skales：面向桌面和手机的智能体应用（未测速）', anchor: '#skales' },
-      { label: 'Prefy：提供Android APK的封闭测试智能体工作区（未测速）', anchor: '#prefy' },
-      { label: 'Zero1LLM：可连接电脑的本地 AI（未测速）', anchor: '#zero1llm' },
-      { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）', anchor: '#kelivo' },
-      { label: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）', anchor: '#synaplan' },
-      { label: 'SeekerClaw：使用云端模型或自有服务器的手机智能体（未实测）', anchor: '#seekerclaw' },
-      { label: 'Jenny：GitHub 版 APK 可使用自有模型服务器的手机智能体（未实测）', anchor: '#jenny' },
-      { label: 'NobodyWho Chat：仍会发送崩溃数据的离线聊天应用（未实测）', anchor: '#nobodywho-chat' },
-      { label: 'Private AI Models（原名 Personal LLM）：免费版带广告的离线聊天应用（未实测）', anchor: '#private-ai-models' },
+      { label: 'MemoryAI:带可编辑记忆的离线聊天', anchor: '#memoryai' },
+      { label: 'Laria:同时支持本地与云端模型的付费助手', anchor: '#laria' },
+      { label: 'Mobile LM Server:手机上的本地 API 服务器', anchor: '#mobile-lm-server' },
+      { label: 'On Device LLM:内置模型的简单离线聊天', anchor: '#on-device-llm' },
+      { label: 'Conduit：面向 Open WebUI 和自有接口的客户端', anchor: '#conduit' },
+      { label: 'Skales：面向桌面和手机的智能体应用', anchor: '#skales' },
+      { label: 'Prefy：提供Android APK的封闭测试智能体工作区', anchor: '#prefy' },
+      { label: 'Zero1LLM：可连接电脑的本地 AI', anchor: '#zero1llm' },
+      { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端', anchor: '#kelivo' },
+      { label: 'Synaplan：连接托管服务或自有服务器的手机客户端', anchor: '#synaplan' },
+      { label: 'SeekerClaw：使用云端模型或自有服务器的手机智能体', anchor: '#seekerclaw' },
+      { label: 'Jenny：GitHub 版 APK 可使用自有模型服务器的手机智能体', anchor: '#jenny' },
+      { label: 'NobodyWho Chat：仍会发送崩溃数据的离线聊天应用', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models（原名 Personal LLM）：免费版带广告的离线聊天应用', anchor: '#private-ai-models' },
       { label: '安卓碎片化：存储、RAM 与后台限制', anchor: '#android-fragmentation' },
       { label: '安卓分享菜单集成', anchor: '#share-sheet' },
       { label: '侧载与 Termux 路径', anchor: '#sideload-paths' },
@@ -3801,21 +3721,21 @@ snippetBlocks: [
       { label: '相关阅读', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: '幻灯片涵盖：在3部真机（Galaxy S25 Ultra、Pixel 9 Pro、OnePlus 13）上对比的6款安卓本地LLM应用，速度对比表（MLC Chat 在 Snapdragon GPU 上约40 token/秒，PocketPal AI 约16 token/秒），芯片组对比（Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400），按使用场景划分的应用选择指南，安卓后台查杀的应对办法，以及6个需要避开的常见错误。可将 PDF 下载为安卓本地AI参考卡。',
+    gammaDescription: '幻灯片涵盖：根据文档所述功能对比的6款安卓本地LLM应用，芯片组对比（Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400），按使用场景划分的应用选择指南，安卓后台查杀的应对办法，以及6个需要避开的常见错误。可将 PDF 下载为安卓本地AI参考卡。',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**在我们的 Snapdragon 8 Elite 测试中，MLC Chat 是速度王者。** 在 Galaxy S25 Ultra 上，GPU 运行 Qwen3 1.7B 约40 token/秒、运行 Phi-4 Mini 约22 token/秒——在 Phi-4 Mini 上约为同一硬件仅用 CPU 应用的1.6–2.2倍。该应用本身自2024年9月26日起未更新。',
+          '**想在 Snapdragon 手机上用 GPU 运行，选 MLC Chat。** 据 MLC 安卓文档，它在手机 GPU 上运行模型。该应用本身自2024年9月26日起未更新。',
           '**PocketPal AI 是多数安卓用户的最佳全能之选。** 它支持完整的 GGUF 生态，集成 Hugging Face 下载模型，能正确处理安卓存储，并拥有这6款应用中最精致的移动原生界面。',
           '**Ollama via Termux 把完整的 Ollama 生态和兼容 OpenAI 的本地 API 带到安卓上。** 它并非这里唯一提供本地 API 的应用（Mobile LM Server 和 On Device LLM 也标明提供），但它能使用完整的 Ollama 模型库和工具调用。',
-          '**Tensor G4（Pixel 9 Pro）不向第三方应用开放其 NPU。** 6款应用在 Pixel 9 Pro 上都只能用 CPU 运行，运行 Phi-4 Mini 为10–18 token/秒——比 Snapdragon 8 Elite 上的对应结果更慢。',
+          '**Tensor G4（Pixel 9 Pro）不向第三方应用开放其 NPU。** 6款应用在 Pixel 9 Pro 上都只能用 CPU 运行。',
           '**Maid 是 F-Droid / 去 Google 化的首选。** 不依赖 Play Store，无需 Google 账户，可从文件管理器直接导入 GGUF。对避开 Google 服务的安卓用户来说是最佳选择。',
-          '**MemoryAI 适合文档、可编辑记忆,或孩子使用手机的场景(在基准测试之后加入,因此这里没有实测)。** 它免费且可离线使用,带 PIN 锁定的儿童模式和 GGUF 导入;闭源,Google Play 列出的版本为 1.0.89。',
-          '**Laria 是想在一款应用里同时使用本地模型和云端接口时的付费选择(在基准测试之后加入,因此这里没有实测)。** 它是闭源的,2026 年 12 月 13 日美国商店定价 3.99 美元,开发者页面上有露骨的示例内容。',
-          '**Mobile LM Server 适合想在手机上使用 OpenAI 或 Ollama 风格 API 的人(在基准测试之后加入,因此这里没有实测)。** 免费安装,但含广告和应用内购买,闭源,隐私政策与数据安全卡片在位置信息上说法不一致。',
-          '**On Device LLM 是一款简单的免费离线聊天应用,内置七个模型(在基准测试之后加入,因此这里没有实测)。** 它是 1.0 版应用,安装量 1K+,自 2026 年 9 月 11 日以来未更新,也未找到公开源代码仓库。',
+          '**MemoryAI 适合文档、可编辑记忆,或孩子使用手机的场景。** 它免费且可离线使用,带 PIN 锁定的儿童模式和 GGUF 导入;闭源,Google Play 列出的版本为 1.0.89。',
+          '**Laria 是想在一款应用里同时使用本地模型和云端接口时的付费选择。** 它是闭源的,2026 年 12 月 13 日美国商店定价 3.99 美元,开发者页面上有露骨的示例内容。',
+          '**Mobile LM Server 适合想在手机上使用 OpenAI 或 Ollama 风格 API 的人。** 免费安装,但含广告和应用内购买,闭源,隐私政策与数据安全卡片在位置信息上说法不一致。',
+          '**On Device LLM 是一款简单的免费离线聊天应用,内置七个模型。** 它是 1.0 版应用,安装量 1K+,自 2026 年 9 月 11 日以来未更新,也未找到公开源代码仓库。',
           '**安卓后台限制是最大的可用性问题。** 在大多数 OEM 定制 ROM 上（尤其是 Samsung、OnePlus 和 Xiaomi），安卓会积极结束后台进程。正在推理的应用需要在最近任务列表中锁定，或在电池优化设置中单独配置，以免生成过程中被中断。',
           '**模型存储是安卓的第二大问题。** 每个 GGUF 模型为1–8 GB。安卓内部存储分区的划分意味着，多数应用的模型必须存放在应用私有目录或特定配置的位置，而不是“下载”文件夹。',
           '**安卓的优势是实实在在的：Termux 和侧载解锁了 iOS 上没有对应物的工具。** Ollama via Termux 无法在 iPhone 上实现。F-Droid 应用和 ADB 侧载让安卓用户能用到 Google Play 可能没有收录的应用。',
@@ -3825,99 +3745,83 @@ snippetBlocks: [
         id: 'quick-facts',
         title: '快速事实',
         items: [
-          '**测试设备：** Samsung Galaxy S25 Ultra（Snapdragon 8 Elite，12 GB RAM）、Google Pixel 9 Pro（Tensor G4，16 GB RAM）、OnePlus 13（Snapdragon 8 Elite，16 GB RAM）。',
-          '**测试的芯片组系列：** Snapdragon 8 Elite、Tensor G4（NPU 不向第三方应用开放）、MediaTek Dimensity 9400（涵盖 APU 规格，非测试设备）。',
-          '**12 GB 安卓的最佳模型：** Phi-4 Mini（3.8B，Q4_K_M 约2.7 GB）——6款应用在全部3部测试手机上都能运行。',
+          '**涵盖的芯片组系列：** Snapdragon 8 Elite、Tensor G4（NPU 不向第三方应用开放）、MediaTek Dimensity 9400（涵盖 APU 规格）。',
+          '**12 GB 安卓的最佳模型：** Phi-4 Mini（3.8B，Q4_K_M 约2.7 GB）。',
           '**8 GB 安卓的最佳模型：** Qwen3 1.7B 或 SmolLM2 1.7B——所有应用都能运行；内存非常受限的设备用 Gemma 3 1B。',
           '**运行 3B 模型的最低 RAM：** 6 GB 设备内存。低于 6 GB 时，请使用 1.7B 模型。',
-          '**S25 Ultra 上的 token/秒（Phi-4 Mini）：** MLC Chat 约22 token/秒（GPU）、PocketPal AI 约16 token/秒（CPU/Vulkan）、Maid 约18 token/秒（Vulkan）、Layla 约14 token/秒（CPU）、Private AI 约13 token/秒（CPU）、Ollama Termux 约10 token/秒（CPU）。',
           '**Play Store vs F-Droid：** Layla、PocketPal AI 和 Private AI 在 Google Play 上架。MLC Chat 需从 MLC 的 Android 文档下载 APK。Maid 主要在 F-Droid。Ollama via Termux 需要从 F-Droid 安装 Termux。',
           '**分享菜单集成（安卓）：** 只有 PocketPal AI 和 Layla 原生支持接收安卓分享菜单的文本。',
-          '**只想快速知道该装哪款应用？** 请看[安卓本地LLM快速推荐](/zh/prompt-bites/best-local-llm-apps-android)——不含基准测试，直接对比 MLC Chat、Pocketpal 和 Termux + Ollama。',
+          '**只想快速知道该装哪款应用？** 请看[安卓本地LLM快速推荐](/zh/prompt-bites/best-local-llm-apps-android)——简要对比 MLC Chat、Pocketpal 和 Termux + Ollama。',
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
         title: '对比表',
         content:
-          '**Token 速度在 Samsung Galaxy S25 Ultra（Snapdragon 8 Elite，12 GB RAM）上测得，运行 Q4_K_M 量化的 Phi-4 Mini。** 这6款应用都不使用 NPU；MLC 的安卓文档说明 MLC Chat 在 GPU 上运行。',
+          '**按 GPU 使用、NPU 支持和适用人群对比6款应用。** 这6款应用都不使用 NPU；MLC 的安卓文档说明 MLC Chat 在 GPU 上运行。',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '在我们的 S25 Ultra 测试中，MLC Chat 凭借在 Snapdragon GPU 上运行在安卓本地LLM速度上领先：在 Galaxy S25 Ultra 上运行 Phi-4 Mini 约22 token/秒、运行 Qwen3 1.7B 约40 token/秒——在 Phi-4 Mini 上约为同一硬件仅用 CPU 方案的1.6–2.2倍，但其安卓 APK 自2024年9月26日起未更新。',
+            text: '据 MLC 安卓文档，MLC Chat 在手机 GPU 上运行，但其安卓 APK 自2024年9月26日起未更新；对多数用户，我们的编辑推荐是 PocketPal AI。',
           },
         ],
-        columns: ['应用', 'Phi-4 Mini 速度（S25 Ultra）', 'NPU 支持', '最适合'],
+        columns: ['应用', 'NPU 支持', '最适合'],
         rows: [
           {
             '应用': '[MLC Chat](https://llm.mlc.ai)',
-            'Phi-4 Mini 速度（S25 Ultra）': '约22 token/秒（GPU）',
             'NPU 支持': '否（GPU）',
-            '最适合': 'Snapdragon 手机上速度优先的用户',
+            '最适合': '想在 Snapdragon 手机上用 GPU 运行的用户',
           },
           {
             '应用': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
-            'Phi-4 Mini 速度（S25 Ultra）': '约18 token/秒（Vulkan GPU）',
             'NPU 支持': '否（通过 Vulkan 使用 GPU）',
             '最适合': '开源 / F-Droid 用户，完整 GGUF 访问',
           },
           {
             '应用': '[Layla](https://www.layla-network.ai)',
-            'Phi-4 Mini 速度（S25 Ultra）': '约14 token/秒（CPU）',
             'NPU 支持': '否',
             '最适合': '初学者，精选模型下载',
           },
           {
             '应用': '[Ollama via Termux](https://ollama.com)',
-            'Phi-4 Mini 速度（S25 Ultra）': '约10 token/秒（CPU）',
             'NPU 支持': '否（标准 Termux 版本仅用 CPU）',
             '最适合': '高级用户，API 访问，工具调用',
           },
           {
             '应用': '[Private AI](https://play.google.com/store/apps/details?id=us.valkon.privateai)',
-            'Phi-4 Mini 速度（S25 Ultra）': '约13 token/秒（CPU）',
             'NPU 支持': '否',
             '最适合': '隐私优先用户',
           },
           {
             '应用': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
-            'Phi-4 Mini 速度（S25 Ultra）': '约16 token/秒（CPU/Vulkan）',
             'NPU 支持': '否（通过 Vulkan 使用 GPU）',
             '最适合': '多数用户——最佳界面 + 完整 GGUF 生态',
           },
           {
             '应用': '[MemoryAI](/zh/power-local-llm/memoryai-review)',
-            'Phi-4 Mini 速度（S25 Ultra）': '未测量',
-            'NPU 支持': '未测试',
-            '最适合': '文档、可编辑记忆、儿童模式(基准测试之后加入)',
+            'NPU 支持': '—',
+            '最适合': '文档、可编辑记忆、儿童模式',
           },
           {
             '应用': '[Laria](/zh/power-local-llm/laria-review)',
-            'Phi-4 Mini 速度（S25 Ultra）': '未测量',
-            'NPU 支持': '未测试',
+            'NPU 支持': '—',
             '最适合': '本地模型加云端接口(付费应用)',
           },
           {
             '应用': '[Mobile LM Server](/zh/power-local-llm/chaterminal-review)',
-            'Phi-4 Mini 速度（S25 Ultra）': '未测量',
-            'NPU 支持': '未测试',
+            'NPU 支持': '—',
             '最适合': '手机上的本地 API 服务器(含广告和应用内购买)',
           },
           {
             '应用': '[On Device LLM](/zh/power-local-llm/on-device-llm-review)',
-            'Phi-4 Mini 速度（S25 Ultra）': '未测量',
-            'NPU 支持': '未测试',
+            'NPU 支持': '—',
             '最适合': '简单离线聊天(2026年9月11日起无更新)',
           },
         ],
         callouts: [
           {
             type: 'tip',
-            text: '在 Pixel 9 Pro（Tensor G4）上，请把 MLC Chat 从榜首拿掉——6款应用在那里都只能用 CPU 运行，PocketPal AI 和 Maid 凭界面质量胜出。按我们的数据，MLC Chat 的速度优势在 Tensor G4 上并不成立。',
-          },
-          {
-            type: 'warning',
-            text: 'Layla 和 Private AI 的 token/秒数据是 Phi-4 Mini Q4_K_M 的 CPU 路径估算值。实际速度会随发热状态变化——手机发热后持续推理，速度可能比冷启动时下降20–30%。',
+            text: '在 Pixel 9 Pro（Tensor G4）上，请优先考虑 PocketPal AI 或 Maid——6款应用在那里都只能用 CPU 运行，MLC Chat 的 GPU 运行不适用。',
           },
         ],
       },
@@ -3929,25 +3833,25 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'plain-terms',
-            text: '如果您有 Snapdragon 8 Elite 手机并想要最快的推理，并能接受手动安装自2024年9月起未更新的 APK，选 MLC Chat。想要模型支持最广、界面最精致的综合最佳应用，选 PocketPal AI。想在手机上拥有完整的本地 AI API 且习惯使用终端，选 Ollama via Termux。想要完全开源、通过 F-Droid 分发且不依赖 Google 的方案，选 Maid。刚接触本地AI、想要精选模型下载，选 Layla。把数据隐私和最少权限放在首位，选 Private AI。',
+            text: '如果您有 Snapdragon 8 Elite 手机并想用 GPU 推理，并能接受手动安装自2024年9月起未更新的 APK，选 MLC Chat。想要模型支持最广、界面最精致的综合最佳应用，选 PocketPal AI。想在手机上拥有完整的本地 AI API 且习惯使用终端，选 Ollama via Termux。想要完全开源、通过 F-Droid 分发且不依赖 Google 的方案，选 Maid。刚接触本地AI、想要精选模型下载，选 Layla。把数据隐私和最少权限放在首位，选 Private AI。',
           },
         ],
         items: [
           '**Snapdragon 8 Elite 手机（S25 Ultra、OnePlus 13）：** 只有在接受手动安装自2024年9月起未更新的 APK 时才从 MLC Chat 开始，否则从 PocketPal AI 开始。如果您需要 MLC Chat 模型库中没有的模型，再加装 PocketPal AI 作为第二款应用——它通过 Vulkan 加速推理，涵盖完整的 GGUF 生态。',
-          '**Pixel 9 Pro（Tensor G4）：** MLC Chat 的速度优势消失——PocketPal AI 在界面质量和模型广度上是首选。MLC Chat 在 Tensor G4 上退回仅用 CPU，失去速度优势。',
+          '**Pixel 9 Pro（Tensor G4）：** PocketPal AI 在界面质量和模型广度上是首选。MLC Chat 在 Tensor G4 上只用 CPU，GPU 运行不适用。',
           '**任意安卓手机，定制优先：** Ollama via Termux + 可连接本地 Ollama 服务器的聊天前端是功能最强的组合。需要约30分钟的终端操作，但可获得兼容 OpenAI 的 API、工具调用，以及完整的 Ollama 模型库。',
           '**去 Google 化 / 隐私手机：** 从 F-Droid 安装 Maid。可在 GrapheneOS、CalyxOS 及其他去 Google 化的系统上运行，不依赖 Play Services。',
-          '**文档、可编辑记忆,或孩子使用手机:** MemoryAI(基准测试之后加入,此处未实测)。免费、可离线,带 PIN 锁定的儿童模式;应用商店标注需要 4 GB 以上内存。',
-          '**一款付费应用里同时有本地模型和云端接口:** Laria(基准测试之后加入,此处未实测)。请先阅读其内容和年龄分级说明。',
-          '**手机上的 OpenAI 或 Ollama 风格本地 API:** Mobile LM Server(基准测试之后加入,此处未实测)。会有广告和应用内购买。',
-          '**内置模型的简单免费离线聊天:** On Device LLM(基准测试之后加入,此处未实测)。这是一款 1.0 版应用,自 2026 年 9 月 11 日以来未更新,可能已无人维护。',
+          '**文档、可编辑记忆,或孩子使用手机:** MemoryAI。免费、可离线,带 PIN 锁定的儿童模式;应用商店标注需要 4 GB 以上内存。',
+          '**一款付费应用里同时有本地模型和云端接口:** Laria。请先阅读其内容和年龄分级说明。',
+          '**手机上的 OpenAI 或 Ollama 风格本地 API:** Mobile LM Server。会有广告和应用内购买。',
+          '**内置模型的简单免费离线聊天:** On Device LLM。这是一款 1.0 版应用,自 2026 年 9 月 11 日以来未更新,可能已无人维护。',
           '**8 GB RAM 手机：** 6款应用中的任何一款，搭配 Qwen3 1.7B 或 SmolLM2 1.7B。在内存受限的设备上，PocketPal AI 的模型存储处理最为妥帖。',
           '**Samsung Galaxy（任何型号）：** 请留意 Samsung 激进的后台查杀。把 AI 应用锁定在最近任务列表中，并在“设备维护 → 电池 → 休眠应用”中将其加入白名单，避免推理中途被终止。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '如果您有 Snapdragon 手机，主要用于离线聊天，可以同时安装 MLC Chat（短会话中追求速度）和 PocketPal AI（使用 MLC Chat 模型库没有的模型做较长内容的工作）。两者可以共存，且使用各自独立的模型存储。',
+            text: '如果您有 Snapdragon 手机，主要用于离线聊天，可以同时安装 MLC Chat（短会话中用 GPU 推理）和 PocketPal AI（使用 MLC Chat 模型库没有的模型做较长内容的工作）。两者可以共存，且使用各自独立的模型存储。',
           },
         ],
       },
@@ -3955,42 +3859,38 @@ snippetBlocks: [
         id: 'chipsets',
         title: '芯片组对比：Snapdragon vs MediaTek vs Tensor',
         content:
-          '**Snapdragon 8 Elite 是2026年安卓上本地LLM推理能力最强的芯片组——在其 GPU 上运行的 MLC Chat 是我们测试中最快的结果。** Tensor G4 和 MediaTek Dimensity 9400 运行这6款应用时，只能使用 CPU 或 Vulkan GPU 模式。',
+          '**Snapdragon 8 Elite 是2026年安卓上本地LLM推理能力最强的芯片组——MLC Chat 可以在其 GPU 上运行模型。** Tensor G4 和 MediaTek Dimensity 9400 运行这6款应用时，只能使用 CPU 或 Vulkan GPU 模式。',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '在 Snapdragon 8 Elite 上，GPU 上运行的 MLC Chat 在 Phi-4 Mini 上约为仅用 CPU 应用的1.6–2.2倍；这6款应用都不使用 NPU。',
+            text: '在 Snapdragon 8 Elite 上，MLC Chat 在 GPU 上运行模型；这6款应用都不使用 NPU。',
           },
         ],
-        columns: ['芯片组', '搭载机型', '第三方应用 NPU', '最佳推理路径', 'Phi-4 Mini 速度（估算）'],
+        columns: ['芯片组', '搭载机型', '第三方应用 NPU', '最佳推理路径', ],
         rows: [
           {
             '芯片组': 'Snapdragon 8 Elite',
             '搭载机型': 'Galaxy S25 系列、OnePlus 13、Xiaomi 15 Pro',
             '第三方应用 NPU': '6款应用均未使用',
             '最佳推理路径': 'GPU（MLC Chat）或 Vulkan GPU（Maid、PocketPal）',
-            'Phi-4 Mini 速度（估算）': '约22 token/秒（MLC Chat，GPU）/ 约16–18 token/秒（Vulkan）',
           },
           {
             '芯片组': 'Google Tensor G4',
             '搭载机型': 'Pixel 9 系列',
             '第三方应用 NPU': '否——Google 将 NPU 保留给自家应用',
             '最佳推理路径': 'CPU（所有应用仅用 CPU 运行）',
-            'Phi-4 Mini 速度（估算）': '约10–18 token/秒（CPU）',
           },
           {
             '芯片组': 'MediaTek Dimensity 9400',
             '搭载机型': 'Xiaomi 15 Ultra、Oppo Find X8 Pro、Vivo X200 Pro',
             '第三方应用 NPU': '有限——通过实验性 NNAPI 路径访问 MediaTek APU',
             '最佳推理路径': 'Vulkan GPU（最佳第三方选项）；NNAPI 为实验性',
-            'Phi-4 Mini 速度（估算）': '约14–18 token/秒（Vulkan）/ 约12 token/秒（CPU）',
           },
           {
             '芯片组': 'Snapdragon 8 Gen 3',
             '搭载机型': 'Galaxy S24 系列、OnePlus 12',
             '第三方应用 NPU': '6款应用均未使用',
             '最佳推理路径': 'Vulkan GPU 或 CPU',
-            'Phi-4 Mini 速度（估算）': '约12–15 token/秒（Vulkan）',
           },
         ],
         callouts: [
@@ -4000,7 +3900,7 @@ snippetBlocks: [
           },
           {
             type: 'tip',
-            text: 'MediaTek Dimensity 9400 手机可受益于 Maid 和 PocketPal AI 中的 Vulkan GPU 支持。如果您使用 Xiaomi 15 Ultra 或 Oppo Find X8 Pro，请在应用设置中启用 Vulkan，速度比 CPU 路径提升30–40%。',
+            text: 'MediaTek Dimensity 9400 手机可受益于 Maid 和 PocketPal AI 中的 Vulkan GPU 支持。如果您使用 Xiaomi 15 Ultra 或 Oppo Find X8 Pro，请在应用设置中启用 Vulkan，以使用 GPU 代替 CPU 路径。',
           },
         ],
       },
@@ -4008,10 +3908,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ 警告：MLC Chat 应用自2024年9月26日起（已超过两年）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。** **MLC Chat（Machine Learning Compilation Chat）是我们在 Snapdragon 8 Elite 测试中最快的安卓本地LLM应用。** 它由 MLC AI 团队开发，使用 MLCC 框架编译模型，并在手机 GPU 上运行；其安卓文档未提及使用 NPU。',
+          '**⚠️ 警告：MLC Chat 应用自2024年9月26日起（已超过两年）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。** **MLC Chat（Machine Learning Compilation Chat）是 MLC AI 团队的安卓应用，用手机 GPU 运行模型。** 它由 MLC AI 团队开发，使用 MLCC 框架编译模型，并在 GPU 上运行；其安卓文档未提及使用 NPU。',
         items: [
           '**模型库：** 精选——MLC Chat 自带一组为移动端优化的预编译模型（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B、Llama 3.2 1B）。可以导入自定义模型，但需要 MLC 编译工具链——不是随手一点就能完成的过程。',
-          '**GPU 使用：** 据 MLC 安卓文档，在移动 GPU 上运行；没有记载 NPU 路径。在 S25 Ultra 上测得 Qwen3 1.7B 约40 token/秒、Phi-4 Mini 约22 token/秒——同一硬件上仅用 CPU 为约8–16 token/秒。',
+          '**GPU 使用：** 据 MLC 安卓文档，在移动 GPU 上运行；没有记载 NPU 路径。',
           '**界面质量：** 简洁、实用、极简。只有聊天界面——没有系统提示词编辑器、角色卡或多模型切换。适合专注的聊天任务，而不是高级用户的深度配置。',
           '**安卓分享菜单：** 不支持。无法通过标准分享菜单接收其他应用的文本。',
           '**离线可靠性：** 优秀。模型编译并缓存后，MLC Chat 聊天时无需网络连接。与部分基于 llama.cpp 的应用相比，后台进程更稳定。',
@@ -4021,7 +3921,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'MLC Chat 的模型库是精选并经过编译的。如果您需要官方库之外的模型（例如微调过的 Mistral Small 或特定领域模型），MLC Chat 帮不上忙——请用 PocketPal AI 或 Maid 来支持任意 GGUF。MLC Chat 是速度工具，不是灵活性工具。',
+            text: 'MLC Chat 的模型库是精选并经过编译的。如果您需要官方库之外的模型（例如微调过的 Mistral Small 或特定领域模型），MLC Chat 帮不上忙——请用 PocketPal AI 或 Maid 来支持任意 GGUF。MLC Chat 是用途专一的工具，不是灵活性工具。',
           },
         ],
       },
@@ -4032,7 +3932,7 @@ snippetBlocks: [
           '**Maid 是完全开源、F-Droid 优先的安卓本地LLM应用——基于 Flutter 构建，以 llama.cpp 作为推理后端，分发时不依赖 Google Play。** 它支持从文件管理器直接导入 GGUF，在兼容设备上支持 Vulkan GPU 加速，并可在去 Google 化的安卓系统（GrapheneOS、CalyxOS）上运行。',
         items: [
           '**模型库：** 不设限。任何 GGUF 模型文件都可以通过安卓文件管理器导入，或通过 URL 下载。这包括不在 Hugging Face 上、或不在精选应用库中的模型。',
-          '**NPU 利用：** 在兼容设备上走 Vulkan GPU 路径——不是 NPU。在 Snapdragon 8 Elite 上，Vulkan 运行 Phi-4 Mini 约18 token/秒，而 MLC Chat 约22 token/秒。',
+          '**NPU 利用：** 在兼容设备上走 Vulkan GPU 路径——不是 NPU。',
           '**界面质量：** 实用，但不如 PocketPal AI 或 Layla 精致。具备系统提示词编辑器、温度控制和基础的聊天记录管理。对角色卡的支持有限。',
           '**安卓分享菜单：** 不支持。',
           '**离线可靠性：** 优秀——基于 llama.cpp 的推理很稳定。OEM 系统（Samsung、OnePlus）的后台限制依然适用。',
@@ -4053,7 +3953,7 @@ snippetBlocks: [
           '**Layla 是对初学者最友好的安卓本地LLM应用——它把模型管理藏在精选的下载流程之后，无需终端，聊天界面精致，且不会把推理设置摆到您面前。** 代价是模型选择较少，且只能用 CPU 推理。',
         items: [
           '**模型库：** 精选，规模较小。Layla 提供托管式下载体验——在应用内模型库中选一个模型，它会自动下载并配置。自定义 GGUF 导入不是主要功能。',
-          '**NPU 利用：** 仅走 CPU 路径——不使用 GPU 或 NPU。因此在 Snapdragon 8 Elite 上，Layla 慢于使用 GPU 的应用（Phi-4 Mini 约14 token/秒），但快于 Private AI 和 Ollama，并且在各安卓芯片组上表现一致。',
+          '**NPU 利用：** 仅走 CPU 路径——不使用 GPU 或 NPU。在各安卓芯片组上表现一致。',
           '**界面质量：** 对首次使用者来说是6款应用中最好的。以聊天为中心，对话管理清晰，没有繁杂的设置，模型切换流畅。',
           '**安卓分享菜单：** 支持——Layla 可以通过安卓分享菜单接收其他应用的文本，是本指南中仅有的两款融入标准安卓分享流程的应用之一。',
           '**离线可靠性：** 良好。模型下载后完全离线。由于不运行本地服务器进程（与 Ollama via Termux 不同），较不容易被后台查杀。',
@@ -4082,7 +3982,7 @@ snippetBlocks: [
         ],
         items: [
           '**模型库：** 无限制——完整的 Ollama 模型库都可通过 `ollama pull [model-name]` 获取。这是本指南所有应用中模型访问范围最广的。',
-          '**NPU 利用：** 标准 Ollama ARM64 版本仅用 CPU。标准 Termux 配置下不使用 GPU 或 NPU。这使 Ollama 的原始 token/秒最慢（在 S25 Ultra 上运行 Phi-4 Mini 约10 token/秒）。',
+          '**NPU 利用：** 标准 Ollama ARM64 版本仅用 CPU。标准 Termux 配置下不使用 GPU 或 NPU。',
           '**工具调用与函数调用：** 支持——Ollama 在安卓上处理工具调用的方式与桌面端相同。可将任何支持工具调用的前端连接到 localhost:11434。',
           '**安卓分享菜单：** 不直接支持。变通办法：使用 Termux:Widget 快捷方式，把剪贴板内容通过管道传给 `ollama run [model]`。',
           '**后台可靠性：** 在 Samsung 和 OnePlus 上，若不加入电池优化白名单就会出问题。为 `ollama serve` 创建一个 Termux:Widget 快捷方式，并在最近任务列表中锁定 Termux。Samsung One UI 需要明确关闭 Termux 的“休眠应用”设置。',
@@ -4091,7 +3991,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: '手机上的 Ollama via Termux 会明显慢于桌面端的 Ollama——在 S25 Ultra 上运行 Phi-4 Mini 约10 token/秒，而 RTX 4090 上超过60 token/秒。请把它用于便利场景（离线的口袋 API、离开办公桌时的快速查询），而不是追求性能。如果想在手机上获得大模型的质量，更好的办法仍然是在 Chrome 中通过 Open WebUI 远程连接家中运行 Ollama 的主机。',
+            text: '手机上的 Ollama via Termux 会明显慢于桌面端的 Ollama。请把它用于便利场景（离线的口袋 API、离开办公桌时的快速查询），而不是追求性能。如果想在手机上获得大模型的质量，更好的办法仍然是在 Chrome 中通过 Open WebUI 远程连接家中运行 Ollama 的主机。',
           },
           {
             type: 'tip',
@@ -4106,7 +4006,7 @@ snippetBlocks: [
           '**Private AI 是面向重视隐私、希望在设备端推理且配置简单的用户的安卓本地LLM应用。** 本文未引用任何对其网络行为的独立审计，因此在交给它敏感文本之前，请查看 Google Play 的数据安全信息和权限列表。',
         items: [
           '**模型库：** 精选模型集。无法访问任意 Hugging Face 仓库——灵活性较低，选择范围较窄。',
-          '**NPU 利用：** 仅走 CPU 路径。在所有芯片组上表现一致，Phi-4 Mini 约13 token/秒（S25 Ultra）。',
+          '**NPU 利用：** 仅走 CPU 路径。在所有芯片组上表现一致。',
           '**界面质量：** 简洁、极简。以聊天为中心，支持导出对话。缺少高级配置选项（temperature、top-p、系统提示词）——这是有意简化。',
           '**安卓分享菜单：** 不支持。',
           '**离线使用：** 设计为下载模型后离线使用；请在自己的手机上开启飞行模式验证。',
@@ -4127,7 +4027,7 @@ snippetBlocks: [
           '**PocketPal AI 是2026年多数用户的最佳全能安卓本地LLM应用。** 它兼具完整的 GGUF 模型生态（Hugging Face 上的任何模型）、Vulkan GPU 加速、6款应用中最精致的原生移动界面、对安卓分享菜单的直接支持，以及对安卓存储的正确处理——本指南中没有任何其他单一应用能同时做到这些。',
         items: [
           '**模型库：** 完整的 GGUF 生态——可在应用内直接浏览并下载 Hugging Face 上的模型，或导入本地 GGUF 文件。覆盖范围与 Maid 相当，同时增加了精选的发现界面。',
-          '**NPU 利用：** 在兼容设备上走 Vulkan GPU 路径。在 Snapdragon 8 Elite 上运行 Phi-4 Mini 约16 token/秒——落后于 MLC Chat（约22 token/秒），但领先于同一设备上所有仅用 CPU 的应用。',
+          '**NPU 利用：** 在兼容设备上走 Vulkan GPU 路径。',
           '**界面质量：** 6款应用中最好的原生移动界面。手势导航、对话管理、系统提示词编辑器、模型基准测试，以及按模型划分的设置面板。基于 React Native + llama.rn 构建。',
           '**安卓分享菜单：** 支持——PocketPal AI 和 Layla 是本指南中仅有的两款融入安卓分享菜单的应用。在任意应用中选中文本 → 分享 → PocketPal AI。',
           '**离线可靠性：** 优秀。没有后台服务器进程（与 Ollama via Termux 不同）——推理在进程内运行，避免了影响服务器式方案的安卓后台查杀问题。',
@@ -4143,9 +4043,9 @@ snippetBlocks: [
       },
       memoryAI: {
         id: 'memoryai',
-        title: 'MemoryAI:带可编辑记忆的离线聊天(未实测)',
+        title: 'MemoryAI:带可编辑记忆的离线聊天',
         content:
-          '**MemoryAI 是一款面向 Android 的免费离线聊天应用,支持文档问答、可在设备上编辑的记忆,以及带 PIN 锁的儿童模式。** 它是在主要对比之后加入的,因此不在对比表中,也不属于我们的测试范围。',
+          '**MemoryAI 是一款面向 Android 的免费离线聊天应用,支持文档问答、可在设备上编辑的记忆,以及带 PIN 锁的儿童模式。**',
         items: [
           '**模型库:** 模型在应用内下载(每个 0.3–4 GB),也可以从 Hugging Face 导入自定义 GGUF 文件。它使用两种推理引擎:llama.cpp 和 Google 的 LiteRT。',
           '**功能:** 文档问答、可打开、编辑和删除的智能体记忆、免提语音(开发者手册称 Android 听写可能联网运行)和朗读、借助视觉模型的图像理解,以及锁在家长 PIN 之后的儿童模式。',
@@ -4156,18 +4056,18 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '以上信息来自应用商店页面、隐私政策以及审阅过我们文章的开发者;我们没有在自己的测试手机上对 MemoryAI 计时。完整说明见[MemoryAI 评测](/zh/power-local-llm/memoryai-review)。',
+            text: '以上信息来自应用商店页面、隐私政策以及审阅过我们文章的开发者;PromptQuorum 没有测试过 MemoryAI。完整说明见[MemoryAI 评测](/zh/power-local-llm/memoryai-review)。',
           },
         ],
       },
       laria: {
         id: 'laria',
-        title: 'Laria:同时支持本地与云端模型的付费助手(未实测)',
+        title: 'Laria:同时支持本地与云端模型的付费助手',
         content:
-          '**Laria 是一款付费的 Android 助手,将可下载的本地模型与可选的云端接口结合在一起。** 它是在主要对比之后加入的,因此不在速度数据中。',
+          '**Laria 是一款付费的 Android 助手,将可下载的本地模型与可选的云端接口结合在一起。**',
         items: [
           '**模型与接口:** 可下载本地模型(据开发者称包括 Gemma、Granite、Qwen、Phi、SmolLM、Mistral 等,提供 LiteRT、ONNX 和 GGUF 版本),也可连接 OpenAI、Anthropic、Gemini、OpenRouter、Ollama 和 LM Studio 等云端和服务器接口,因此并非所有内容都留在手机上。',
-          '**功能:** 支持图片输入和语音的聊天。开发者页面上的模型评分来自其自己的基准测试,而非我们的测试。',
+          '**功能:** 支持图片输入和语音的聊天。开发者页面上的模型评分来自其自己的基准测试。',
           '**价格与更新:** 付费安装(2026 年 12 月 13 日美国 Play 商店 3.99 美元;其他地区按当地定价)。最近更新于 2026 年 11 月 12 日,下载量 1000+。未公布版本号。',
           '**隐私与内容:** 开发者的隐私声明称使用本地模型时不收集任何数据,但 Play 的数据安全卡片同时把位置列为可能共享。闭源。开发者模型页面上的示例回复包含带有性暗示的陪伴式文字,Play 显示的年龄分级为 Teen。',
           '**安装方式:** Google Play 商店。',
@@ -4175,15 +4075,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '以上信息来自 Play 页面和开发者的页面;我们没有在自己的测试手机上打开过 Laria。完整说明见[Laria 评测](/zh/power-local-llm/laria-review)。',
+            text: '以上信息来自 Play 页面和开发者的页面;PromptQuorum 没有测试过 Laria。完整说明见[Laria 评测](/zh/power-local-llm/laria-review)。',
           },
         ],
       },
       mobileLMServer: {
         id: 'mobile-lm-server',
-        title: 'Mobile LM Server:手机上的本地 API 服务器(未实测)',
+        title: 'Mobile LM Server:手机上的本地 API 服务器',
         content:
-          '**Mobile LM Server(Play 标题为“Mobile LM Server - Local AI”)在手机上运行模型,并提供兼容 OpenAI 和 Ollama 的 API 服务器。** 它是在主要对比之后加入的,因此不在速度数据中。',
+          '**Mobile LM Server(Play 标题为“Mobile LM Server - Local AI”)在手机上运行模型,并提供兼容 OpenAI 和 Ollama 的 API 服务器。**',
         items: [
           '**引擎与 API:** 据页面所述,使用 LiteRT-LM 和 llama.cpp(GGUF)引擎,提供兼容 OpenAI 和 Ollama 的 API 服务器,并可选择混合路由到云端。',
           '**费用与广告:** 免费安装,但 Play 标注“含广告”和“应用内购买”;购买内容能解锁什么并无说明。',
@@ -4194,15 +4094,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '以上信息来自 Play 页面和开发者的隐私政策;我们没有在自己的测试手机上打开过 Mobile LM Server。完整说明见[Mobile LM Server 评测](/zh/power-local-llm/chaterminal-review)。',
+            text: '以上信息来自 Play 页面和开发者的隐私政策;PromptQuorum 没有测试过 Mobile LM Server。完整说明见[Mobile LM Server 评测](/zh/power-local-llm/chaterminal-review)。',
           },
         ],
       },
       onDeviceLLM: {
         id: 'on-device-llm',
-        title: 'On Device LLM:内置模型的简单离线聊天(未实测)',
+        title: 'On Device LLM:内置模型的简单离线聊天',
         content:
-          '**On Device LLM(Play 标题为“Local LLM”,开发方 Feather AI)是一款免费的 Android 聊天应用,内置七个模型,并带有可选的本地 API。** 它是在主要对比之后加入的,因此不在速度数据中。',
+          '**On Device LLM(Play 标题为“Local LLM”,开发方 Feather AI)是一款免费的 Android 聊天应用,内置七个模型,并带有可选的本地 API。**',
         items: [
           '**模型:** 内置七个模型,也可粘贴 GGUF 链接;下载默认来自 Hugging Face。未说明推理引擎。',
           '**本地 API:** 可选的兼容 OpenAI 的 API,端口 11434,默认关闭且无认证。',
@@ -4213,15 +4113,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '以上信息来自 Play 页面和开发者的页面;我们没有在自己的测试手机上打开过 On Device LLM。完整说明见[On Device LLM 评测](/zh/power-local-llm/on-device-llm-review)。',
+            text: '以上信息来自 Play 页面和开发者的页面;PromptQuorum 没有测试过 On Device LLM。完整说明见[On Device LLM 评测](/zh/power-local-llm/on-device-llm-review)。',
           },
         ],
       },
       conduit: {
         id: 'conduit',
-        title: 'Conduit：面向 Open WebUI 和自有接口的客户端（未测速）',
+        title: 'Conduit：面向 Open WebUI 和自有接口的客户端',
         content:
-          '**Conduit 是面向自建 Open WebUI 服务器的 Android 和 iPhone 客户端，也可直接连接兼容 OpenAI 的接口、Ollama、OpenRouter 和 Hermes 智能体。**它是在主体对比之后加入的，因此不在速度数据中。',
+          '**Conduit 是面向自建 Open WebUI 服务器的 Android 和 iPhone 客户端，也可直接连接兼容 OpenAI 的接口、Ollama、OpenRouter 和 Hermes 智能体。**',
         items: [
           '**后端：**Open WebUI、LibreChat（测试版）、直连兼容 OpenAI 的接口、Ollama、OpenRouter 和 Hermes 智能体；只有 iPhone 上的 Apple 设备端模型（iOS 26）在手机本机运行。',
           '**功能：**流式聊天、文件和图片附件、语音输入和语音通话模式、主屏幕小组件和分享菜单。',
@@ -4232,15 +4132,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '以上内容来自 Play 页面、开发者官网、隐私政策和 GitHub 仓库；我们没有在测试手机上打开过 Conduit。完整说明：[Conduit 评测](/zh/power-local-llm/conduit-review)。',
+            text: '以上内容来自 Play 页面、开发者官网、隐私政策和 GitHub 仓库；PromptQuorum 没有测试过 Conduit。完整说明：[Conduit 评测](/zh/power-local-llm/conduit-review)。',
           },
         ],
       },
       skales: {
         id: 'skales',
-        title: 'Skales：面向桌面和手机的智能体应用（未测速）',
+        title: 'Skales：面向桌面和手机的智能体应用',
         content:
-          '**Skales 是一款专有的 AI 智能体应用，支持 Windows、Mac、Linux、Android 和 iPhone；其手机应用可在 Google Play 获取。**它是在主体对比之后加入的，因此不在对比表中，也未参与我们的测试。',
+          '**Skales 是一款专有的 AI 智能体应用，支持 Windows、Mac、Linux、Android 和 iPhone；其手机应用可在 Google Play 获取。**',
         items: [
           '**功能：**据开发者介绍，这是一个用你选择的模型、借助工具和记忆来规划并执行多步任务的智能体。手机应用可独立运行，也可通过二维码经端到端加密的中继与桌面端配对；移动端页面称它还能在设备上运行模型。以上我们均未验证。',
           '**模型：**就 Skales 应用整体而言，开发者列出了免费试用模型、你自己的服务商密钥、Skales Local、Ollama 和 LM Studio；手机应用支持其中哪些，我们没有核实。',
@@ -4251,15 +4151,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '以上内容来自开发者官网、隐私声明、许可文本和 GitHub 仓库；我们没有在测试手机上打开过 Skales。完整说明：[Skales 评测](/zh/power-local-llm/skales-review)。',
+            text: '以上内容来自开发者官网、隐私声明、许可文本和 GitHub 仓库；PromptQuorum 没有测试过 Skales。完整说明：[Skales 评测](/zh/power-local-llm/skales-review)。',
           },
         ],
       },
       prefy: {
         id: 'prefy',
-        title: 'Prefy：提供Android APK的封闭测试智能体工作区（未测速）',
+        title: 'Prefy：提供Android APK的封闭测试智能体工作区',
         content:
-          '**Prefy是一款多模型智能体工作区，除Mac、Windows和Linux应用外，Android版以已签名APK或Chrome网页版的形式提供。**它是在主体对比之后加入的，因此不在对比表中，也未参与我们的测试。',
+          '**Prefy是一款多模型智能体工作区，除Mac、Windows和Linux应用外，Android版以已签名APK或Chrome网页版的形式提供。**',
         items: [
           '**功能：**据开发方称，智能体共享一份可编辑的记忆、40多个连接器，并在发送、预订或付款之前设有审批步骤，与桌面应用和Telegram机器人同步。以上我们均未核实。',
           '**模型：**手机应用是该工作区的客户端。开发方列出Claude、Codex、Gemini、Grok、Cursor（现更名为Grok Build）和本地Ollama作为提供商，Ollama是针对桌面和Linux环境介绍的，因此在手机本机上运行模型并无文档说明。',
@@ -4270,14 +4170,14 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '以上内容来自开发方的官网、隐私政策和更新日志；我们没有在测试手机上打开过Prefy。完整说明：[Prefy评测](/zh/power-local-llm/prefy-review)。',
+            text: '以上内容来自开发方的官网、隐私政策和更新日志；PromptQuorum 没有测试过 Prefy。完整说明：[Prefy评测](/zh/power-local-llm/prefy-review)。',
           },
         ],
       },
       zero1llm: {
         id: 'zero1llm',
-        title: 'Zero1LLM：可连接电脑的本地 AI（未测速）',
-        content: '**Zero1LLM 是一款专有的本地 AI 应用，除 Windows、Mac 和 Linux 版外，Android 版已在 Google Play 上架。** 它是在主对比之后加入的，因此不在对比表中，也未参与我们的测试。',
+        title: 'Zero1LLM：可连接电脑的本地 AI',
+        content: '**Zero1LLM 是一款专有的本地 AI 应用，除 Windows、Mac 和 Linux 版外，Android 版已在 Google Play 上架。**',
         items: [
           '**功能：** 据 Play 页面介绍，可在手机上运行支持的模型、连接 Mac 或 PC 上的 Zero1LLM，或使用云端提供商，并支持带来源的网页搜索和文件附件。',
           '**价格：** 开发商称免费套餐包含移动应用；付费套餐每月 15 美元起。',
@@ -4287,15 +4187,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '以上信息来自 Play 页面以及开发商网站和隐私政策；我们没有在测试手机上打开过 Zero1LLM。完整说明：[Zero1LLM 评测](/zh/power-local-llm/zero1llm-review)。',
+            text: '以上信息来自 Play 页面以及开发商网站和隐私政策；PromptQuorum 没有测试过 Zero1LLM。完整说明：[Zero1LLM 评测](/zh/power-local-llm/zero1llm-review)。',
           },
         ],
       },
       kelivo: {
         id: 'kelivo',
-        title: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）',
+        title: 'Kelivo：使用自己 API 密钥和接口的聊天客户端',
         content:
-          '**Kelivo 是 Android、iPhone 和桌面聊天客户端，连接你自己的 API 密钥和兼容 OpenAI 的接口，而不是在手机上运行模型。**它是在主体对比之后加入的，因此不在对比表中，也未参与我们的测试。',
+          '**Kelivo 是 Android、iPhone 和桌面聊天客户端，连接你自己的 API 密钥和兼容 OpenAI 的接口，而不是在手机上运行模型。**',
         items: [
           '**后端：**自己的 API 密钥、用 ChatGPT、Grok 或 Kimi Code 账号登录，以及任何兼容 OpenAI 的接口（包括自托管模型）；Kelivo 自己不运行模型。',
           '**功能：**聊天支持网页搜索、MCP 服务器、技能、长期记忆、图片和文档输入、语音输入输出，以及让模型在手机上的 Linux 沙盒中编辑文件的工作区。',
@@ -4312,9 +4212,9 @@ snippetBlocks: [
       },
       synaplan: {
         id: 'synaplan',
-        title: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）',
+        title: 'Synaplan：连接托管服务或自有服务器的手机客户端',
         content:
-          '**Synaplan 的 Android 应用是 Synaplan 服务器的客户端：[默认连接开发商托管的服务](https://docs.synaplan.com/mobile-apps)（metadist data management GmbH），也可以改为连接你自己托管的实例。**它是在主要对比之后加入的，因此不在对比表中，我们也没有在测试手机上实测过。',
+          '**Synaplan 的 Android 应用是 Synaplan 服务器的客户端：[默认连接开发商托管的服务](https://docs.synaplan.com/mobile-apps)（metadist data management GmbH），也可以改为连接你自己托管的实例。**',
         items: [
           '**你的文字发往哪里：**默认设置下，聊天内容和上传的文件会发送到开发商的托管服务。你可以把应用指向自己的服务器；之后文字是否离开该服务器，取决于那里设置的模型（通过 Ollama 在本地运行，或使用云服务商）。两个应用商店的介绍都没有提到在手机上运行的模型。',
           '**商店列出的功能：**针对自己的文件提问并附来源、知识文件夹、语音输入、实时语音对话和图片生成。',
@@ -4331,9 +4231,9 @@ snippetBlocks: [
       },
       seekerclaw: {
         id: 'seekerclaw',
-        title: 'SeekerClaw：使用云端模型或自有服务器的手机智能体（未实测）',
+        title: 'SeekerClaw：使用云端模型或自有服务器的手机智能体',
         content:
-          '**SeekerClaw 是一款开源 Android 应用，在手机上运行 AI 智能体，你通过 Telegram 或 Discord 给它发消息；[模型并不在手机上运行](https://github.com/sepivip/SeekerClaw#limits)。**它是在主要对比之后加入的，因此不在对比表中，我们也没有在测试手机上实测过。',
+          '**SeekerClaw 是一款开源 Android 应用，在手机上运行 AI 智能体，你通过 Telegram 或 Discord 给它发消息；[模型并不在手机上运行](https://github.com/sepivip/SeekerClaw#limits)。**',
         items: [
           '**文本发往哪里：**提示词和对话上下文会发送给你选择的模型提供商（Claude、OpenAI、xAI Grok、OpenRouter），或你自己的 OpenAI 兼容服务器；README 和更新日志提到了 Ollama。聊天消息经由 Telegram 或 Discord 传输。',
           '**设置顺序：**[README 的设置步骤](https://github.com/sepivip/SeekerClaw#get-started)从云端提供商开始，之后再到设置中添加自定义端点。端点表单要求 API 密钥不能为空，并提示使用 http:// 时密钥会以未加密方式发送。我们没有将该应用连接到任何服务器。',
@@ -4351,9 +4251,9 @@ snippetBlocks: [
       },
       jenny: {
         id: 'jenny',
-        title: 'Jenny：GitHub 版 APK 可使用自有模型服务器的手机智能体（未实测）',
+        title: 'Jenny：GitHub 版 APK 可使用自有模型服务器的手机智能体',
         content:
-          '**Jenny 是一款免费开源的 Android AI 智能体，记忆和文件保存在手机上；[只有免费的 GitHub 版 APK 能使用你自己运行的模型服务器](https://jenny.flagdizero.com/docs/reference/local-models/)，例如 Ollama 或 LM Studio。**应用不附带任何模型。它是在主要对比之后加入的，因此不在对比表中，我们也没有在测试手机上实测过。',
+          '**Jenny 是一款免费开源的 Android AI 智能体，记忆和文件保存在手机上；[只有免费的 GitHub 版 APK 能使用你自己运行的模型服务器](https://jenny.flagdizero.com/docs/reference/local-models/)，例如 Ollama 或 LM Studio。**应用不附带任何模型。',
         items: [
           '**同一名称，两个版本：**[同名的 Google Play 应用](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=zh-CN)是订阅制，试用 3 天后按月付费。其[隐私政策](https://jenny.flagdizero.com/play/privacy/en/)称，请求会经由开发者的服务器和一个路由服务，发送给不保留数据的模型提供商。',
           '**文本发往哪里（GitHub 版）：**使用自有服务器或自己的 API 密钥时，你选择的模型提供商会收到消息、工具结果以及智能体读取的文件。[隐私页面](https://jenny.flagdizero.com/privacy/)称不存在 Jenny 账户或服务器。智能体使用搜索工具时，网页搜索会发往 Bing；应用每天向 GitHub 检查更新。',
@@ -4371,9 +4271,9 @@ snippetBlocks: [
       },
       nobodywhoChat: {
         id: 'nobodywho-chat',
-        title: 'NobodyWho Chat：仍会发送崩溃数据的离线聊天应用（未实测）',
+        title: 'NobodyWho Chat：仍会发送崩溃数据的离线聊天应用',
         content:
-          '**NobodyWho Chat 是一款免费开源的安卓应用，在手机上运行下载的模型，应用商店中的名称为 [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)。**它是在主对比完成之后加入的，因此不在对比表中，我们也没有在测试手机上实测。',
+          '**NobodyWho Chat 是一款免费开源的安卓应用，在手机上运行下载的模型，应用商店中的名称为 [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)。**',
         items: [
           '**模型与功能：**[开发者文章](https://www.nobodywho.ai/posts/nobodywho-chat-app)列出的可在应用内下载的模型包括 Gemma 4、Ministral、Granite、LFM 和 Qwen。开发者还介绍了多模态模型的图片和音频输入、语音功能，以及部分模型的工具调用。应用读取的模型清单在查阅时提供约 0.5 至 3.8 GB 的聊天模型。',
           '**您的文本去向：**根据[隐私政策](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)，对话在手机上处理和保存。匿名崩溃报告以及部分会话的性能数据会发送给诊断服务 Sentry，内容包括错误类型、应用和系统版本、设备型号和所用模型名称，不包括您的消息。政策中没有说明可关闭这些报告的开关。Google Play 显示应用信息和性能数据会被收集，并可能被共享。',
@@ -4391,9 +4291,9 @@ snippetBlocks: [
       },
       privateAiModels: {
         id: 'private-ai-models',
-        title: 'Private AI Models（原名 Personal LLM）：免费版带广告的离线聊天应用（未实测）',
+        title: 'Private AI Models（原名 Personal LLM）：免费版带广告的离线聊天应用',
         content:
-          '**Private AI Models 原名 Personal LLM，是一款面向 Android 的免费应用，据开发者称开放模型直接在手机上运行，可在 [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm) 获取。** 免费版会显示广告。它是在主要对比之后加入的，因此不在对比表中，我们也没有在测试手机上对它进行测量。',
+          '**Private AI Models 原名 Personal LLM，是一款面向 Android 的免费应用，据开发者称开放模型直接在手机上运行，可在 [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm) 获取。** 免费版会显示广告。',
         items: [
           '**模型与功能：** [官网](https://llm.chinesepowered.com/)和商店页面列出的模型目录包括 Qwen 3.5、Gemma 4、GLM 4.6V Flash 和 Ministral 3，还可通过网址加载任意 GGUF 文件。页面还介绍了在手机上检索所附 PDF、文本或 Markdown 文件、借助附加文件输入图片、设备端朗读和内置速度测试。',
           '**文本去向：** 根据[隐私政策（英文）](https://llm.chinesepowered.com/privacy.html)，对话保留在设备上，不会被收集；政策列出的例外是你主动举报的回答。模型从 Hugging Face 或 ModelScope 下载，这些服务会看到你的 IP 地址。匿名事件次数和清理后的错误信息发送给 PostHog，可在设置中关闭；购买记录由 RevenueCat 处理。',
@@ -4431,7 +4331,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: '不要依赖安卓的默认后台行为来运行任何本地LLM应用。在 Samsung 和 OnePlus 设备上，除非您在电池优化设置中明确将应用加入白名单，否则默认策略会打断长时间的推理会话（超过2分钟）。这是本指南中每款应用出现“应用在回答中途停止”反馈的头号原因。',
+            text: '不要依赖安卓的默认后台行为来运行任何本地LLM应用。在 Samsung 和 OnePlus 设备上，除非您在电池优化设置中明确将应用加入白名单，否则默认策略会打断长时间的推理会话。这是本指南中每款应用出现“应用在回答中途停止”反馈的常见原因。',
           },
         ],
       },
@@ -4491,8 +4391,8 @@ snippetBlocks: [
         content: '**安卓本地LLM应用的多数故障，都来自四个本可避免的错误。**',
         items: [
           '**从 Play Store 安装 Termux。** Play Store 版本的 Termux 已经过时（Termux 在2020年停止更新该版本）。目前维护中的版本在 F-Droid。`pkg install curl` 和 `pkg install ollama` 在 Play Store 版 Termux 上都会失败。',
-          '**在 Pixel 手机上期待 Snapdragon 的速度。** Google Tensor G4 的 NPU 无法被第三方应用访问。6款应用在每一款 Pixel 机型上都只能用 CPU 运行。MLC Chat 的速度优势是在 Snapdragon 8 Elite 上测得的，并不适用于 Pixel。',
-          '**在 Samsung 上跳过电池优化白名单。** Galaxy 手机会积极结束后台进程。除非明确将 Termux 或LLM应用加入白名单，否则超过90秒的生成很可能被后台查杀策略打断。',
+          '**在 Pixel 手机上期待 Snapdragon 的速度。** Google Tensor G4 的 NPU 无法被第三方应用访问。6款应用在每一款 Pixel 机型上都只能用 CPU 运行。',
+          '**在 Samsung 上跳过电池优化白名单。** Galaxy 手机会积极结束后台进程。除非明确将 Termux 或LLM应用加入白名单，否则较长的生成可能被后台查杀策略打断。',
           '**下载对设备来说过大的模型。** 7B Q4_K_M 模型（约4.7 GB）需要约6 GB 可用 RAM。在12 GB 手机上，再加上系统开销，已经很紧张。在8 GB 手机上，应用会在生成中途因内存不足被结束。10–12 GB 的设备请使用 Phi-4 Mini（3.8B，约2.7 GB）；8 GB 会很吃紧，因此 8 GB 及以下请使用 Qwen3 1.7B（约1.1 GB）。',
           '**以为存放在“下载”文件夹的模型可以被访问。** 多数本地LLM应用把模型文件存放在私有应用存储中（`/data/user/0/[app-package]/`），不获取 root 权限就无法从文件管理器浏览。如果您把 GGUF 下载到“下载”文件夹并指望应用自己找到，它是找不到的——请使用应用内置的导入功能，或在设置中指向正确的路径。',
           '**同时运行两个推理应用。** 每个应用都会把模型加载到内存中。12 GB 手机上两个 3B 模型只给系统留下约5 GB，会触发查杀。如果您同时使用 MLC Chat 和 PocketPal AI，请先关闭其中一个再打开另一个。',
@@ -4519,7 +4419,7 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Pixel 9 Pro 能运行 7B 模型吗？',
-            a: '可以，Pixel 9 Pro 有16 GB RAM——足以运行 7B Q4_K_M 模型（模型权重约4.7 GB），且系统内存仍有余量。该规模下速度约为8–10 token/秒（Tensor G4 仅用 CPU）。这种用法请用 PocketPal AI 或 Maid 搭配 7B GGUF。若想要实时对话的速度，在 Pixel 9 Pro 上请坚持使用 Phi-4 Mini（3.8B，约10–18 token/秒）。',
+            a: '可以，Pixel 9 Pro 有16 GB RAM——足以运行 7B Q4_K_M 模型（模型权重约4.7 GB），且系统内存仍有余量。在 Tensor G4 上仅用 CPU 运行。这种用法请用 PocketPal AI 或 Maid 搭配 7B GGUF。若想要实时对话，在 Pixel 9 Pro 上请使用更小的 Phi-4 Mini（3.8B）。',
           },
           {
             q: '这些应用会使用 Snapdragon NPU 吗？',
@@ -4527,7 +4427,7 @@ snippetBlocks: [
           },
           {
             q: '我能在 Samsung Galaxy S22 上运行本地AI吗？',
-            a: '可以，8 GB RAM 版本即可。Galaxy S22 搭载 Snapdragon 8 Gen 1（部分地区为 Exynos 2200）。PocketPal AI 和 Maid 搭配 Qwen3 1.7B 或 SmolLM2 1.7B 可达约8–12 token/秒。Phi-4 Mini（3.8B）可行，但在 8 GB RAM 上比较吃紧——请先关闭所有其他应用。MLC 的演示 APK 是为 Snapdragon 8 Gen 2 构建的，因此 MLC Chat 在 Snapdragon 8 Gen 1 上未经验证。',
+            a: '可以，8 GB RAM 版本即可。Galaxy S22 搭载 Snapdragon 8 Gen 1（部分地区为 Exynos 2200）。PocketPal AI 和 Maid 搭配 Qwen3 1.7B 或 SmolLM2 1.7B 是实际可行的选择。Phi-4 Mini（3.8B）可行，但在 8 GB RAM 上比较吃紧——请先关闭所有其他应用。MLC 的演示 APK 是为 Snapdragon 8 Gen 2 构建的，因此 MLC Chat 在 Snapdragon 8 Gen 1 上未经验证。',
           },
           {
             q: '运行本地AI需要给手机 root 吗？',
@@ -4580,14 +4480,14 @@ snippetBlocks: [
           '[2026年最佳本地LLM](/zh/local-llms/best-local-llms)——模型权威文章：各种硬件配置下该使用哪些开放权重模型。',
           '[ChatGPT Plus 的最佳开源替代方案](/zh/prompt-bites/best-open-source-alternatives-to-chatgpt-plus)——Open WebUI、LibreChat 和 Jan：与 ChatGPT Plus 的功能对比。',
           '[编程最佳 Qwen 模型](/zh/prompt-bites/best-qwen-model-for-coding)——通过 Termux + Ollama 在安卓上运行 Qwen3-Coder：可行性与配置。',
-          '[安卓最佳本地LLM应用：快速推荐](/zh/prompt-bites/best-local-llm-apps-android)——只想知道该装哪款应用？不含基准测试，快速对比 MLC Chat、Pocketpal 和 Termux + Ollama。',
+          '[安卓最佳本地LLM应用：快速推荐](/zh/prompt-bites/best-local-llm-apps-android)——只想知道该装哪款应用？快速对比 MLC Chat、Pocketpal 和 Termux + Ollama。',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '2026年安卓最佳本地LLM应用：6款应用真机测试',
+      headline: '2026年安卓最佳本地LLM应用：6款应用对比',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-llm-apps-android',
@@ -4618,14 +4518,14 @@ snippetBlocks: [
     dateModified: '2026-12-22',
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
-    title: 'Las mejores apps de LLM local para Android en 2026: 6 apps comparadas en teléfonos reales',
-    seoTitle: 'LLMs Locales en Android 2026: Velocidad, GPU y Configuración',
+    title: 'Las mejores apps de LLM local para Android en 2026: 6 apps comparadas',
+    seoTitle: 'LLMs Locales en Android 2026: GPU y Configuración',
     intro:
-      '**En nuestra prueba con el Galaxy S25 Ultra, MLC Chat fue la app de LLM local más rápida para Android — se ejecuta en la GPU móvil del Galaxy S25 Ultra y del OnePlus 13 para alcanzar ~40 tokens/seg en Qwen3 1.7B, frente a 8–16 tokens/seg de las apps solo-CPU en el mismo dispositivo. Su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024, así que considérala una opción de velocidad y no una app para todo. PocketPal AI es la mejor opción equilibrada para la mayoría de usuarios: soporta cualquier modelo GGUF, tiene una interfaz nativa pulida y gestiona correctamente el almacenamiento de Android. Ollama via Termux es el camino para usuarios avanzados — el ecosistema completo de Ollama (todos los modelos, API compatible con OpenAI, uso de herramientas) en tu teléfono, a costa de una configuración por terminal. Maid es la opción purista de código abierto: distribuida por F-Droid, completamente sin conexión, sin dependencia de Play Store e importación directa de GGUF. Layla es la opción amigable para principiantes con una selección curada de modelos. Private AI está pensada para quienes priorizan la privacidad, con una configuración sencilla y no técnica. Los usuarios de Android tienen una ventaja crítica sobre iPhone: el sideloading, Termux y la capacidad de instalar desde F-Droid dan acceso a herramientas que simplemente no están disponibles en iOS.** Seis apps de Android ejecutan modelos de lenguaje grandes completamente sin conexión en 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI y PocketPal AI. Difieren en el uso de la GPU, la amplitud de la biblioteca de modelos y la integración con Android — y la mejor opción depende de si quieres velocidad (MLC Chat en la GPU), máxima flexibilidad de modelos (Ollama via Termux) o una interfaz nativa pulida (Layla o PocketPal AI). Esta guía compara las seis en el Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4) y OnePlus 13 (Snapdragon 8 Elite), cubriendo la inferencia de Snapdragon vs MediaTek vs Tensor G4, las realidades de la fragmentación de Android y cómo cada app gestiona el almacenamiento, los límites en segundo plano y el panel compartir de Android. MemoryAI se añadió después de la comparación principal y no se ha medido. Laria, Mobile LM Server y On Device LLM se añadieron más tarde y tampoco se han medido.',
+      '**MLC Chat ejecuta los modelos en la GPU del teléfono en los dispositivos Android compatibles, según la documentación de Android de MLC. Su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024, así que considérala una opción para usar la GPU y no una app para todo. PocketPal AI es la mejor opción equilibrada para la mayoría de usuarios: soporta cualquier modelo GGUF, tiene una interfaz nativa pulida y gestiona correctamente el almacenamiento de Android. Ollama via Termux es el camino para usuarios avanzados — el ecosistema completo de Ollama (todos los modelos, API compatible con OpenAI, uso de herramientas) en tu teléfono, a costa de una configuración por terminal. Maid es la opción purista de código abierto: distribuida por F-Droid, completamente sin conexión, sin dependencia de Play Store e importación directa de GGUF. Layla es la opción amigable para principiantes con una selección curada de modelos. Private AI está pensada para quienes priorizan la privacidad, con una configuración sencilla y no técnica. Los usuarios de Android tienen una ventaja crítica sobre iPhone: el sideloading, Termux y la capacidad de instalar desde F-Droid dan acceso a herramientas que simplemente no están disponibles en iOS.** Seis apps de Android ejecutan modelos de lenguaje grandes completamente sin conexión en 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI y PocketPal AI. Difieren en el uso de la GPU, la amplitud de la biblioteca de modelos y la integración con Android — y la mejor opción depende de si quieres ejecución en GPU (MLC Chat), máxima flexibilidad de modelos (Ollama via Termux) o una interfaz nativa pulida (Layla o PocketPal AI). Esta guía compara las seis por sus funciones documentadas y cubre la inferencia de Snapdragon vs MediaTek vs Tensor G4, las realidades de la fragmentación de Android y cómo cada app gestiona el almacenamiento, los límites en segundo plano y el panel compartir de Android.',
     metaDescription:
-      'Cómo funcionan los LLMs locales en Android 2026 — benchmarks en S25 Ultra, Pixel 9 Pro y OnePlus 13. Velocidades GPU, soporte GGUF, límites RAM. 6 apps comparadas.',
+      'Cómo funcionan los LLMs locales en Android en 2026: uso de la GPU, soporte GGUF y límites de RAM. 6 apps comparadas según su documentación.',
     twitterDescription:
-      'IA local en Android en 2026: MLC Chat alcanza ~40 tok/seg en la GPU de Snapdragon. Maid da acceso GGUF completo. Ollama via Termux es el camino para usuarios avanzados. Comparación completa de 6 apps en S25 Ultra, Pixel 9 Pro, OnePlus 13.',
+      'IA local en Android en 2026: PocketPal AI para la mayoría, Maid para GGUF, Ollama via Termux para usuarios avanzados, MLC Chat para ejecutar en la GPU (sin actualizaciones de la app desde 2024).',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -4657,20 +4557,20 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**PocketPal AI es la mejor app de LLM local para la mayoría de usuarios de Android: cualquier modelo GGUF, una interfaz pulida y una gestión correcta del almacenamiento. MLC Chat fue la más rápida en nuestra prueba con Snapdragon 8 Elite, pero ⚠️ no recibe actualizaciones desde el 26 de septiembre de 2024 (más de dos años), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella (solo APK, según la documentación de MLC). Se comparan seis apps en móviles reales; las demás apps que aparecen más abajo no se han medido.**',
+      '**PocketPal AI es la mejor app de LLM local para la mayoría de usuarios de Android: cualquier modelo GGUF, una interfaz pulida y una gestión correcta del almacenamiento. MLC Chat se ejecuta en la GPU del móvil, pero ⚠️ no recibe actualizaciones desde el 26 de septiembre de 2024 (más de dos años), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella (solo APK, según la documentación de MLC). Se comparan seis apps por sus funciones documentadas; PromptQuorum no las ha medido. Las recomendaciones son editoriales.**',
     quickAnswerTop: {
       es: {
         question: '¿Cuál es la mejor app para ejecutar IA local en Android en 2026?',
         answer:
-          'En nuestras pruebas, MLC Chat fue la más rápida en dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) al ejecutarse en la GPU (~40 tokens/seg en Qwen3 1.7B), pero su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024. PocketPal AI es la mejor opción general para la mayoría de usuarios: amplio soporte GGUF, interfaz pulida y correcta gestión del almacenamiento de Android. Ollama via Termux ofrece el ecosistema Ollama completo incluyendo uso de herramientas y una API compatible con OpenAI. En Pixel 9 Pro (Tensor G4), las apps de terceros no tienen aquí una ruta NPU — MLC Chat y PocketPal AI ambas solo-CPU ahí, entregando ~10–18 tokens/seg en Phi-4 Mini.',
+          'PocketPal AI es la mejor opción general para la mayoría de usuarios: amplio soporte GGUF, interfaz pulida y correcta gestión del almacenamiento de Android. MLC Chat ejecuta los modelos en la GPU móvil, según la documentación de Android de MLC, pero su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024. Ollama via Termux ofrece el ecosistema Ollama completo incluyendo uso de herramientas y una API compatible con OpenAI. En Pixel 9 Pro (Tensor G4), las apps de terceros no tienen aquí una ruta NPU — MLC Chat y PocketPal AI ambas solo-CPU ahí.',
         bullets: [
-          'MLC Chat — la más rápida en nuestra prueba con Snapdragon 8 Elite en la GPU: ~40 tok/seg (Qwen3 1.7B) en Galaxy S25 Ultra. Solo en APK, sin actualizaciones de la app desde el 26 de septiembre de 2024.',
+          'MLC Chat — ejecuta los modelos en la GPU del móvil, según la documentación de Android de MLC. Solo en APK, sin actualizaciones de la app desde el 26 de septiembre de 2024.',
           'PocketPal AI — la mejor en general: soporte GGUF, interfaz pulida, almacenamiento Android correcto, integración con Hugging Face.',
           'Ollama via Termux — la mejor para usuarios avanzados: ecosistema Ollama completo, uso de herramientas, API compatible con OpenAI en el dispositivo.',
           'Maid — la mejor opción de código abierto: distribución F-Droid, sin dependencia de Google Play, importación GGUF directa via gestor de archivos.',
           'Layla — la mejor para principiantes: descargas de modelos curados, incorporación sencilla, sin terminal requerido.',
           'Private AI — pensada para usuarios que priorizan la privacidad: chat en el dispositivo y configuración sencilla.',
-          'En Tensor G4 (Pixel 9): el NPU no está expuesto a apps de terceros — las seis apps corren solo-CPU, entregando 10–18 tok/seg en Phi-4 Mini.',
+          'En Tensor G4 (Pixel 9): el NPU no está expuesto a apps de terceros — las seis apps corren solo-CPU.',
           'Ventaja Android: Termux, F-Droid y sideloading desbloquean herramientas no disponibles en iOS — Ollama via Termux no tiene equivalente en iPhone.',
         ],
         updatedDate: '2026-12-22',
@@ -4688,20 +4588,20 @@ snippetBlocks: [
       { label: 'Ollama via Termux', anchor: '#ollama-termux' },
       { label: 'Private AI', anchor: '#private-ai' },
       { label: 'PocketPal AI', anchor: '#pocketpal-ai' },
-      { label: 'MemoryAI: chat sin conexión con memoria editable (sin medir)', anchor: '#memoryai' },
-      { label: 'Laria: asistente de pago con modelos locales y en la nube (sin medir)', anchor: '#laria' },
-      { label: 'Mobile LM Server: servidor API local en tu teléfono (sin medir)', anchor: '#mobile-lm-server' },
-      { label: 'On Device LLM: chat sin conexión sencillo con modelos integrados (sin medir)', anchor: '#on-device-llm' },
-      { label: 'Conduit: cliente para Open WebUI y tus propios endpoints (sin medir)', anchor: '#conduit' },
-      { label: 'Skales: app de agente para escritorio y móvil (sin medir)', anchor: '#skales' },
-      { label: 'Prefy: espacio de agentes en beta cerrada con APK de Android (sin medir)', anchor: '#prefy' },
-      { label: 'Zero1LLM: IA local conectada al ordenador (sin medir)', anchor: '#zero1llm' },
-      { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)', anchor: '#kelivo' },
-      { label: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)', anchor: '#synaplan' },
-      { label: 'SeekerClaw: agente en el móvil con modelo en la nube o tu propio servidor (sin medir)', anchor: '#seekerclaw' },
-      { label: 'Jenny: agente en el móvil cuya APK de GitHub puede usar tu propio servidor de modelos (sin medir)', anchor: '#jenny' },
-      { label: 'NobodyWho Chat: chat sin conexión que aun así envía datos de fallos (sin medir)', anchor: '#nobodywho-chat' },
-      { label: 'Private AI Models (antes Personal LLM): chat sin conexión con anuncios en la versión gratis (sin medir)', anchor: '#private-ai-models' },
+      { label: 'MemoryAI: chat sin conexión con memoria editable', anchor: '#memoryai' },
+      { label: 'Laria: asistente de pago con modelos locales y en la nube', anchor: '#laria' },
+      { label: 'Mobile LM Server: servidor API local en tu teléfono', anchor: '#mobile-lm-server' },
+      { label: 'On Device LLM: chat sin conexión sencillo con modelos integrados', anchor: '#on-device-llm' },
+      { label: 'Conduit: cliente para Open WebUI y tus propios endpoints', anchor: '#conduit' },
+      { label: 'Skales: app de agente para escritorio y móvil', anchor: '#skales' },
+      { label: 'Prefy: espacio de agentes en beta cerrada con APK de Android', anchor: '#prefy' },
+      { label: 'Zero1LLM: IA local conectada al ordenador', anchor: '#zero1llm' },
+      { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints', anchor: '#kelivo' },
+      { label: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor', anchor: '#synaplan' },
+      { label: 'SeekerClaw: agente en el móvil con modelo en la nube o tu propio servidor', anchor: '#seekerclaw' },
+      { label: 'Jenny: agente en el móvil cuya APK de GitHub puede usar tu propio servidor de modelos', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: chat sin conexión que aun así envía datos de fallos', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (antes Personal LLM): chat sin conexión con anuncios en la versión gratis', anchor: '#private-ai-models' },
       { label: 'Fragmentación Android: almacenamiento, RAM y límites en segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integración con el panel compartir de Android', anchor: '#share-sheet' },
       { label: 'Rutas de sideload y Termux', anchor: '#sideload-paths' },
@@ -4712,21 +4612,21 @@ snippetBlocks: [
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'La presentación cubre: 6 apps de LLM local para Android comparadas en 3 teléfonos reales (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), tabla de velocidades (MLC Chat ~40 tok/seg en la GPU de Snapdragon, PocketPal AI ~16 tok/seg), comparativa de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guía de selección de app por caso de uso, soluciones a los límites en segundo plano de Android y 6 errores comunes a evitar. Descarga el PDF como tarjeta de referencia de IA local para Android.',
+    gammaDescription: 'La presentación cubre: 6 apps de LLM local para Android comparadas por sus funciones documentadas, comparativa de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guía de selección de app por caso de uso, soluciones a los límites en segundo plano de Android y 6 errores comunes a evitar. Descarga el PDF como tarjeta de referencia de IA local para Android.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat fue el líder en velocidad en nuestra prueba con Snapdragon 8 Elite.** En la GPU entrega ~40 tok/seg en Qwen3 1.7B y ~22 tok/seg en Phi-4 Mini en el Galaxy S25 Ultra — en Phi-4 Mini, unas 1,6 a 2,2 veces la velocidad de las apps solo-CPU en el mismo hardware. La propia app no recibe actualizaciones desde el 26 de septiembre de 2024.',
+          '**MLC Chat es la opción para ejecutar en la GPU en teléfonos Snapdragon.** Ejecuta los modelos en la GPU del móvil, según la documentación de Android de MLC. La propia app no recibe actualizaciones desde el 26 de septiembre de 2024.',
           '**PocketPal AI es la mejor opción general para la mayoría de usuarios de Android.** Soporta el ecosistema GGUF completo, se integra con Hugging Face para descargar modelos, gestiona correctamente el almacenamiento de Android y tiene la interfaz nativa móvil más pulida de las seis apps.',
           '**Ollama via Termux lleva a Android el ecosistema completo de Ollama y una API local compatible con OpenAI.** No es la única app de aquí con API local (Mobile LM Server y On Device LLM también anuncian una), pero es la vía a toda la biblioteca de modelos de Ollama y al uso de herramientas.',
-          '**Tensor G4 (Pixel 9 Pro) no expone su NPU a apps de terceros.** Las seis apps corren solo-CPU en Pixel 9 Pro, entregando 10–18 tok/seg en Phi-4 Mini — más lento que el resultado equivalente en Snapdragon 8 Elite.',
+          '**Tensor G4 (Pixel 9 Pro) no expone su NPU a apps de terceros.** Las seis apps corren solo-CPU en Pixel 9 Pro.',
           '**Maid es la opción F-Droid / sin Google.** Sin dependencia de Play Store, sin cuenta de Google requerida e importación GGUF directa desde el gestor de archivos. La mejor opción para usuarios de Android que evitan los servicios de Google.',
-          '**MemoryAI es la opción para documentos, una memoria editable o un niño que usa el teléfono (añadida después de las pruebas, por lo que no se midió aquí).** Es gratuita y offline, añade un Kid Mode con PIN e importación GGUF, es de código cerrado y Google Play lista la compilación 1.0.89.',
-          '**Laria es la opción de pago para tener modelos locales y endpoints en la nube en una sola app (añadida después de las pruebas, por lo que no se midió aquí).** Es de código cerrado, cuesta 3,99 $ en la tienda de EE. UU. (13 de diciembre de 2026) y la página del desarrollador muestra contenido de ejemplo explícito.',
-          '**Mobile LM Server es la opción para una API estilo OpenAI u Ollama en el teléfono (añadida después de las pruebas, por lo que no se midió aquí).** Se instala gratis, con anuncios y compras integradas, es de código cerrado y su política de privacidad y su ficha de seguridad de los datos difieren en la ubicación.',
-          '**On Device LLM es un chat sin conexión sencillo y gratuito con siete modelos integrados (añadida después de las pruebas, por lo que no se midió aquí).** Es una app en versión 1.0 con más de 1000 instalaciones, sin actualizaciones desde el 11 de septiembre de 2026 y sin repositorio de código público localizado.',
+          '**MemoryAI es la opción para documentos, una memoria editable o un niño que usa el teléfono.** Es gratuita y offline, añade un Kid Mode con PIN e importación GGUF, es de código cerrado y Google Play lista la compilación 1.0.89.',
+          '**Laria es la opción de pago para tener modelos locales y endpoints en la nube en una sola app.** Es de código cerrado, cuesta 3,99 $ en la tienda de EE. UU. (13 de diciembre de 2026) y la página del desarrollador muestra contenido de ejemplo explícito.',
+          '**Mobile LM Server es la opción para una API estilo OpenAI u Ollama en el teléfono.** Se instala gratis, con anuncios y compras integradas, es de código cerrado y su política de privacidad y su ficha de seguridad de los datos difieren en la ubicación.',
+          '**On Device LLM es un chat sin conexión sencillo y gratuito con siete modelos integrados.** Es una app en versión 1.0 con más de 1000 instalaciones, sin actualizaciones desde el 11 de septiembre de 2026 y sin repositorio de código público localizado.',
           '**Los límites en segundo plano de Android son el mayor problema de usabilidad.** Android elimina agresivamente los procesos en segundo plano en la mayoría de ROMs de fabricantes (especialmente Samsung, OnePlus y Xiaomi). Las apps que realizan inferencia activa necesitan estar fijadas en la bandeja de apps recientes o configuradas en los ajustes de optimización de batería para evitar interrupciones durante la generación.',
           '**El almacenamiento de modelos es el segundo mayor problema de Android.** Cada modelo GGUF ocupa 1–8 GB. La división de Android entre particiones de almacenamiento interno significa que los modelos deben almacenarse en el directorio privado de la app o en una ubicación configurada específicamente — no en "Descargas" para la mayoría de apps.',
           '**La ventaja de Android es real: Termux y el sideloading desbloquean herramientas sin equivalente en iOS.** Ollama via Termux no es posible en iPhone. Las apps de F-Droid y el sideloading con ADB dan a los usuarios de Android acceso a apps que Google Play puede no incluir.',
@@ -4736,12 +4636,10 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'Datos rápidos',
         items: [
-          '**Dispositivos de prueba:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Familias de chipsets probadas:** Snapdragon 8 Elite, Tensor G4 (NPU no expuesto a apps de terceros), MediaTek Dimensity 9400 (especificaciones APU cubiertas; no es un dispositivo de prueba).',
-          '**Mejor modelo para Android de 12 GB:** Phi-4 Mini (3.8B, ~2.7 GB en Q4_K_M) — funciona en las seis apps en los tres teléfonos de prueba.',
+          '**Familias de chipsets incluidas:** Snapdragon 8 Elite, Tensor G4 (NPU no expuesto a apps de terceros), MediaTek Dimensity 9400 (especificaciones APU cubiertas).',
+          '**Mejor modelo para Android de 12 GB:** Phi-4 Mini (3.8B, ~2.7 GB en Q4_K_M).',
           '**Mejor modelo para Android de 8 GB:** Qwen3 1.7B o SmolLM2 1.7B — funciona en todas las apps; Gemma 3 1B para dispositivos muy limitados.',
           '**RAM mínima para modelos 3B:** 6 GB de RAM del dispositivo. Por debajo de 6 GB, usa modelos de 1.7B.',
-          '**Tokens/seg en S25 Ultra (Phi-4 Mini):** MLC Chat ~22 tok/seg (GPU), PocketPal AI ~16 tok/seg (CPU/Vulkan), Maid ~18 tok/seg (Vulkan), Layla ~14 tok/seg (CPU), Private AI ~13 tok/seg (CPU), Ollama Termux ~10 tok/seg (CPU).',
           '**Play Store vs F-Droid:** Layla, PocketPal AI y Private AI están en Google Play. MLC Chat se descarga como APK desde la documentación de Android de MLC. Maid está principalmente en F-Droid. Ollama via Termux requiere Termux desde F-Droid.',
           '**Integración con el panel compartir (Android):** Solo PocketPal AI y Layla gestionan la entrada del panel compartir de Android de forma nativa a partir de mayo de 2026.',
         ],
@@ -4750,84 +4648,70 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'Tabla comparativa',
         content:
-          '**Velocidades de tokens medidas en Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) ejecutando Phi-4 Mini con cuantización Q4_K_M.** Ninguna de las seis apps usa el NPU; la documentación de Android de MLC describe la ejecución en GPU para MLC Chat.',
+          '**Seis apps comparadas según el uso de la GPU, el soporte de NPU y el perfil de usuario.** Ninguna de las seis apps usa el NPU; la documentación de Android de MLC describe la ejecución en GPU para MLC Chat.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'En nuestra prueba con el S25 Ultra, MLC Chat lideró la velocidad de LLM local en Android ejecutándose en la GPU de Snapdragon, alcanzando ~22 tok/seg en Phi-4 Mini y ~40 tok/seg en Qwen3 1.7B en el Galaxy S25 Ultra — unas 1,6 a 2,2 veces la velocidad en Phi-4 Mini de las apps solo-CPU en el mismo hardware, aunque su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024.',
+            text: 'MLC Chat se ejecuta en la GPU del móvil según la documentación de Android de MLC, pero su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024; PocketPal AI es nuestra elección editorial para la mayoría de usuarios.',
           },
         ],
-        columns: ['App', 'Tokens/seg (S25 Ultra, Phi-4 Mini)', 'Soporte NPU', 'Ideal para'],
+        columns: ['App', 'Soporte NPU', 'Ideal para'],
         rows: [
           {
             'App': '[MLC Chat](https://llm.mlc.ai)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~22 tok/seg (GPU)',
             'Soporte NPU': 'No (GPU)',
-            'Ideal para': 'Usuarios que priorizan la velocidad en teléfonos Snapdragon',
+            'Ideal para': 'Ejecución en GPU en teléfonos Snapdragon',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~18 tok/seg (GPU Vulkan)',
             'Soporte NPU': 'No (GPU vía Vulkan)',
             'Ideal para': 'Usuarios de código abierto / F-Droid, acceso GGUF completo',
           },
           {
             'App': '[Layla](https://www.layla-network.ai)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~14 tok/seg (CPU)',
             'Soporte NPU': 'No',
             'Ideal para': 'Principiantes, descargas de modelos curados',
           },
           {
             'App': '[Ollama via Termux](https://ollama.com)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~10 tok/seg (CPU)',
             'Soporte NPU': 'No (solo CPU en la compilación estándar de Termux)',
             'Ideal para': 'Usuarios avanzados, acceso a API, uso de herramientas',
           },
           {
             'App': '[Private AI](https://play.google.com/store/apps/details?id=us.valkon.privateai)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~13 tok/seg (CPU)',
             'Soporte NPU': 'No',
             'Ideal para': 'Usuarios que priorizan la privacidad',
           },
           {
             'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~16 tok/seg (CPU/Vulkan)',
             'Soporte NPU': 'No (GPU vía Vulkan)',
             'Ideal para': 'La mayoría de usuarios — mejor interfaz + ecosistema GGUF completo',
           },
           {
             'App': '[MemoryAI](/es/power-local-llm/memoryai-review)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': 'No medido',
-            'Soporte NPU': 'No probado',
-            'Ideal para': 'Documentos, memoria editable, Kid Mode (añadida después de las pruebas)',
+            'Soporte NPU': '—',
+            'Ideal para': 'Documentos, memoria editable, Kid Mode',
           },
           {
             'App': '[Laria](/es/power-local-llm/laria-review)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': 'No medido',
-            'Soporte NPU': 'No probado',
+            'Soporte NPU': '—',
             'Ideal para': 'Modelos locales y endpoints en la nube (app de pago)',
           },
           {
             'App': '[Mobile LM Server](/es/power-local-llm/chaterminal-review)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': 'No medido',
-            'Soporte NPU': 'No probado',
+            'Soporte NPU': '—',
             'Ideal para': 'Servidor API local en el teléfono (anuncios, compras integradas)',
           },
           {
             'App': '[On Device LLM](/es/power-local-llm/on-device-llm-review)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': 'No medido',
-            'Soporte NPU': 'No probado',
+            'Soporte NPU': '—',
             'Ideal para': 'Chat sin conexión (sin actualizaciones desde 11 sep 2026)',
           },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'En Pixel 9 Pro (Tensor G4), elimina MLC Chat del primer puesto — las seis apps corren solo-CPU ahí, y PocketPal AI y Maid destacan por calidad de interfaz. La ventaja de velocidad de MLC Chat no se traslada a Tensor G4 en nuestras cifras.',
-          },
-          {
-            type: 'warning',
-            text: 'Las cifras de tok/seg de Layla y Private AI son estimaciones de la ruta CPU para Phi-4 Mini Q4_K_M. Las velocidades reales varían con el estado térmico — la inferencia sostenida en un teléfono caliente puede caer un 20–30% respecto a la cifra de arranque en frío.',
+            text: 'En Pixel 9 Pro (Tensor G4), pon primero PocketPal AI o Maid — las seis apps corren solo-CPU ahí, así que la ejecución en GPU de MLC Chat no se aplica.',
           },
         ],
       },
@@ -4839,25 +4723,25 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'plain-terms',
-            text: 'Elige MLC Chat si tienes un teléfono Snapdragon 8 Elite y quieres la inferencia más rápida posible y aceptas instalar a mano un APK sin actualizaciones desde septiembre de 2024. Elige PocketPal AI si quieres la mejor app general con el mayor soporte de modelos y la interfaz más pulida. Elige Ollama via Termux si quieres una API de IA local completa en tu teléfono y te sientes cómodo con un terminal. Elige Maid si quieres una opción completamente de código abierto, distribuida por F-Droid, sin dependencia de Google. Elige Layla si eres nuevo en IA local y quieres descargas de modelos curados. Elige Private AI si la privacidad de datos y los permisos mínimos son tu principal preocupación.',
+            text: 'Elige MLC Chat si tienes un teléfono Snapdragon 8 Elite y quieres inferencia en la GPU y aceptas instalar a mano un APK sin actualizaciones desde septiembre de 2024. Elige PocketPal AI si quieres la mejor app general con el mayor soporte de modelos y la interfaz más pulida. Elige Ollama via Termux si quieres una API de IA local completa en tu teléfono y te sientes cómodo con un terminal. Elige Maid si quieres una opción completamente de código abierto, distribuida por F-Droid, sin dependencia de Google. Elige Layla si eres nuevo en IA local y quieres descargas de modelos curados. Elige Private AI si la privacidad de datos y los permisos mínimos son tu principal preocupación.',
           },
         ],
         items: [
           '**Teléfono Snapdragon 8 Elite (S25 Ultra, OnePlus 13):** Empieza con MLC Chat solo si aceptas instalar a mano un APK sin actualizaciones desde septiembre de 2024; si no, empieza con PocketPal AI. Si necesitas modelos que no están en la biblioteca de MLC Chat, añade PocketPal AI como tu segunda app — cubre el ecosistema GGUF completo con inferencia acelerada por Vulkan.',
-          '**Pixel 9 Pro (Tensor G4):** La ventaja de velocidad de MLC Chat desaparece — PocketPal AI es la mejor opción por calidad de interfaz y amplitud de modelos. MLC Chat pasa a solo-CPU en Tensor G4, perdiendo su ventaja de velocidad.',
+          '**Pixel 9 Pro (Tensor G4):** PocketPal AI es la mejor opción por calidad de interfaz y amplitud de modelos. MLC Chat funciona solo-CPU en Tensor G4, así que su ejecución en GPU no se aplica ahí.',
           '**Cualquier Android, personalización primero:** Ollama via Termux + un front-end de chat conectado al servidor Ollama local es la configuración más capaz. Requiere ~30 minutos de trabajo en terminal pero da acceso a API compatible con OpenAI, uso de herramientas y toda la biblioteca de modelos de Ollama.',
           '**Teléfono sin Google / privacidad:** Maid desde F-Droid. Funciona en GrapheneOS, CalyxOS y otras versiones sin Google. Sin dependencia de Play Services.',
-          '**Documentos, una memoria editable o un niño que usa el teléfono:** MemoryAI (añadida después de las pruebas, no medida aquí). Gratuita y offline, con Kid Mode protegido con PIN; las tiendas indican 4 GB de RAM o más.',
-          '**Modelos locales y endpoints en la nube en una app de pago:** Laria (añadida después de las pruebas, no medida aquí). Lee antes las notas sobre contenido y clasificación por edad.',
-          '**Una API local estilo OpenAI u Ollama en el teléfono:** Mobile LM Server (añadida después de las pruebas, no medida aquí). Cuenta con anuncios y compras integradas.',
-          '**Un chat sin conexión sencillo y gratuito con modelos integrados:** On Device LLM (añadida después de las pruebas, no medida aquí). Es una app en versión 1.0 sin actualizaciones desde el 11 de septiembre de 2026, por lo que podría estar sin mantenimiento.',
+          '**Documentos, una memoria editable o un niño que usa el teléfono:** MemoryAI. Gratuita y offline, con Kid Mode protegido con PIN; las tiendas indican 4 GB de RAM o más.',
+          '**Modelos locales y endpoints en la nube en una app de pago:** Laria. Lee antes las notas sobre contenido y clasificación por edad.',
+          '**Una API local estilo OpenAI u Ollama en el teléfono:** Mobile LM Server. Cuenta con anuncios y compras integradas.',
+          '**Un chat sin conexión sencillo y gratuito con modelos integrados:** On Device LLM. Es una app en versión 1.0 sin actualizaciones desde el 11 de septiembre de 2026, por lo que podría estar sin mantenimiento.',
           '**Teléfono con 8 GB de RAM:** Cualquiera de las seis apps con Qwen3 1.7B o SmolLM2 1.7B. PocketPal AI gestiona el almacenamiento de modelos con mayor elegancia en dispositivos limitados.',
           '**Samsung Galaxy (cualquier modelo):** Ten en cuenta la eliminación agresiva de procesos en segundo plano de Samsung. Fija la app de IA en la bandeja de recientes y añádela en el exclusivo de Cuidado del dispositivo → Batería → Apps en modo sueño para evitar interrupciones durante la inferencia.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Si tienes un teléfono Snapdragon y principalmente quieres chat sin conexión, ejecuta tanto MLC Chat (para velocidad en sesiones cortas) como PocketPal AI (para trabajo más extenso con modelos no disponibles en la biblioteca de MLC Chat). Coexisten perfectamente y usan almacenamiento de modelos separado.',
+            text: 'Si tienes un teléfono Snapdragon y principalmente quieres chat sin conexión, ejecuta tanto MLC Chat (para inferencia en GPU en sesiones cortas) como PocketPal AI (para trabajo más extenso con modelos no disponibles en la biblioteca de MLC Chat). Coexisten perfectamente y usan almacenamiento de modelos separado.',
           },
         ],
       },
@@ -4865,42 +4749,38 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Comparativa de chipsets: Snapdragon vs MediaTek vs Tensor',
         content:
-          '**Snapdragon 8 Elite es el chipset más capaz para inferencia de LLM local en Android en 2026 — MLC Chat en su GPU dio el resultado más rápido de nuestra prueba.** Tensor G4 y MediaTek Dimensity 9400 ejecutan las seis apps solo en modo CPU o GPU Vulkan.',
+          '**Snapdragon 8 Elite es el chipset más capaz para inferencia de LLM local en Android en 2026 — MLC Chat puede ejecutar modelos en su GPU.** Tensor G4 y MediaTek Dimensity 9400 ejecutan las seis apps solo en modo CPU o GPU Vulkan.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'En el Snapdragon 8 Elite, MLC Chat en la GPU alcanzó en Phi-4 Mini unas 1,6 a 2,2 veces la velocidad de las apps solo-CPU; ninguna de las seis apps usa el NPU.',
+            text: 'En el Snapdragon 8 Elite, MLC Chat ejecuta los modelos en la GPU; ninguna de las seis apps usa el NPU.',
           },
         ],
-        columns: ['Chipset', 'Se encuentra en', 'NPU para apps de terceros', 'Mejor ruta de inferencia', 'Velocidad Phi-4 Mini (est.)'],
+        columns: ['Chipset', 'Se encuentra en', 'NPU para apps de terceros', 'Mejor ruta de inferencia', ],
         rows: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Se encuentra en': 'Galaxy S25 series, OnePlus 13, Xiaomi 15 Pro',
             'NPU para apps de terceros': 'No lo usan las seis apps',
             'Mejor ruta de inferencia': 'GPU (MLC Chat) o GPU Vulkan (Maid, PocketPal)',
-            'Velocidad Phi-4 Mini (est.)': '~22 tok/seg (MLC Chat, GPU) / ~16–18 tok/seg (Vulkan)',
           },
           {
             'Chipset': 'Google Tensor G4',
             'Se encuentra en': 'Serie Pixel 9',
             'NPU para apps de terceros': 'No — Google reserva el NPU para sus propias apps',
             'Mejor ruta de inferencia': 'CPU (todas las apps corren solo-CPU)',
-            'Velocidad Phi-4 Mini (est.)': '~10–18 tok/seg (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
             'Se encuentra en': 'Xiaomi 15 Ultra, Oppo Find X8 Pro, Vivo X200 Pro',
             'NPU para apps de terceros': 'Limitado — acceso a APU de MediaTek via ruta NNAPI experimental',
             'Mejor ruta de inferencia': 'GPU Vulkan (mejor opción para terceros); NNAPI experimental',
-            'Velocidad Phi-4 Mini (est.)': '~14–18 tok/seg (Vulkan) / ~12 tok/seg (CPU)',
           },
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Se encuentra en': 'Serie Galaxy S24, OnePlus 12',
             'NPU para apps de terceros': 'No lo usan las seis apps',
             'Mejor ruta de inferencia': 'GPU Vulkan o CPU',
-            'Velocidad Phi-4 Mini (est.)': '~12–15 tok/seg (Vulkan)',
           },
         ],
         callouts: [
@@ -4910,7 +4790,7 @@ snippetBlocks: [
           },
           {
             type: 'tip',
-            text: 'Los teléfonos MediaTek Dimensity 9400 se benefician del soporte de GPU Vulkan en Maid y PocketPal AI. Si tienes un Xiaomi 15 Ultra u Oppo Find X8 Pro, activa Vulkan en los ajustes de la app para obtener una mejora de velocidad del 30–40% respecto a la ruta CPU.',
+            text: 'Los teléfonos MediaTek Dimensity 9400 se benefician del soporte de GPU Vulkan en Maid y PocketPal AI. Si tienes un Xiaomi 15 Ultra u Oppo Find X8 Pro, activa Vulkan en los ajustes de la app para usar la GPU en lugar de la ruta CPU.',
           },
         ],
       },
@@ -4918,10 +4798,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 26 de septiembre de 2024 (hace más de dos años), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.** **MLC Chat (Machine Learning Compilation Chat) fue la app de LLM local más rápida para Android en nuestra prueba con dispositivos Snapdragon 8 Elite.** Desarrollada por el equipo de MLC AI, compila modelos usando el framework MLCC y los ejecuta en la GPU del móvil; su documentación de Android no describe uso del NPU.',
+          '**⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 26 de septiembre de 2024 (hace más de dos años), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.** **MLC Chat (Machine Learning Compilation Chat) es la app de Android del equipo de MLC AI para ejecutar modelos en la GPU del móvil.** Desarrollada por el equipo de MLC AI, compila modelos usando el framework MLCC y los ejecuta en la GPU; su documentación de Android no describe uso del NPU.',
         items: [
           '**Biblioteca de modelos:** Curada — MLC Chat incluye un conjunto de modelos precompilados optimizados para móvil (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). La importación de modelos personalizados está disponible pero requiere la cadena de herramientas de compilación de MLC — no es un proceso de un solo toque.',
-          '**Uso de la GPU:** se ejecuta en la GPU móvil según la documentación de Android de MLC; no hay ninguna ruta NPU documentada. Medido en ~40 tok/seg para Qwen3 1.7B y ~22 tok/seg para Phi-4 Mini en el S25 Ultra — frente a ~8–16 tok/seg solo-CPU en el mismo hardware.',
+          '**Uso de la GPU:** se ejecuta en la GPU móvil según la documentación de Android de MLC; no hay ninguna ruta NPU documentada.',
           '**Calidad de interfaz:** Limpia, funcional, mínima. Solo interfaz de chat — sin editor de prompts del sistema, sin tarjetas de personaje, sin cambio de modelo múltiple. Adecuada para tareas de chat enfocadas, no para configuración de usuarios avanzados.',
           '**Panel compartir de Android:** No soportado a partir de mayo de 2026. No puede recibir texto de otras apps via el panel compartir estándar.',
           '**Fiabilidad sin conexión:** Excelente. Una vez que un modelo está compilado y en caché, MLC Chat no necesita conexión de red para chatear. El proceso en segundo plano es estable en comparación con algunas apps basadas en llama.cpp.',
@@ -4931,7 +4811,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'La biblioteca de modelos de MLC Chat es curada y compilada. Si necesitas un modelo que no está en la biblioteca oficial (por ejemplo, un Mistral Small ajustado o un modelo específico de dominio), MLC Chat no puede ayudarte — usa PocketPal AI o Maid para soporte GGUF arbitrario. MLC Chat es una herramienta de velocidad, no de flexibilidad.',
+            text: 'La biblioteca de modelos de MLC Chat es curada y compilada. Si necesitas un modelo que no está en la biblioteca oficial (por ejemplo, un Mistral Small ajustado o un modelo específico de dominio), MLC Chat no puede ayudarte — usa PocketPal AI o Maid para soporte GGUF arbitrario. MLC Chat es una herramienta específica, no una de flexibilidad.',
           },
         ],
       },
@@ -4942,7 +4822,7 @@ snippetBlocks: [
           '**Maid es la app de LLM local para Android completamente de código abierto, con distribución prioritaria en F-Droid — construida con Flutter, usando llama.cpp como backend de inferencia y distribuida sin dependencia de Google Play.** Soporta importación directa de GGUF desde el gestor de archivos, aceleración GPU Vulkan en dispositivos compatibles y funciona en versiones de Android sin Google (GrapheneOS, CalyxOS).',
         items: [
           '**Biblioteca de modelos:** Sin restricciones. Cualquier archivo de modelo GGUF puede importarse via el gestor de archivos de Android o descargarse via URL. Esto incluye modelos que no están en Hugging Face o en bibliotecas curadas de apps.',
-          '**Utilización del NPU:** Ruta GPU Vulkan en dispositivos compatibles — sin NPU. En Snapdragon 8 Elite, Vulkan entrega ~18 tok/seg para Phi-4 Mini, frente a ~22 tok/seg con MLC Chat.',
+          '**Utilización del NPU:** Ruta GPU Vulkan en dispositivos compatibles — sin NPU.',
           '**Calidad de interfaz:** Funcional pero menos pulida que PocketPal AI o Layla. Editor de prompts del sistema, controles de temperatura y gestión básica del historial de chat presentes. El soporte de tarjetas de personaje es limitado.',
           '**Panel compartir de Android:** No soportado a partir de mayo de 2026.',
           '**Fiabilidad sin conexión:** Excelente — la inferencia basada en llama.cpp es estable. Los límites en segundo plano de ROMs de fabricantes (Samsung, OnePlus) siguen aplicando.',
@@ -4963,7 +4843,7 @@ snippetBlocks: [
           '**Layla es la app de LLM local para Android más accesible para principiantes — abstrae la gestión de modelos detrás de un flujo de descarga curado, no requiere terminal y presenta una interfaz de chat pulida sin exponer la configuración de inferencia.** La contrapartida es una selección de modelos más pequeña e inferencia solo-CPU.',
         items: [
           '**Biblioteca de modelos:** Curada, conjunto más pequeño. Layla ofrece una experiencia de descarga gestionada — selecciona un modelo de la biblioteca en la app y se descarga y configura automáticamente. La importación de GGUF personalizado no es una función principal.',
-          '**Utilización del NPU:** Solo ruta CPU — sin GPU ni NPU. Así Layla queda por detrás de las apps con GPU en Snapdragon 8 Elite (~14 tok/seg para Phi-4 Mini), aunque por delante de Private AI y Ollama, y es consistente en todos los chipsets de Android.',
+          '**Utilización del NPU:** Solo ruta CPU — sin GPU ni NPU. Es consistente en todos los chipsets de Android.',
           '**Calidad de interfaz:** La más alta de las seis apps para usuarios primerizos. Interfaz centrada en el chat con gestión clara de conversaciones, sin sobrecarga de ajustes y cambio de modelo fluido.',
           '**Panel compartir de Android:** Soportado — Layla puede recibir texto de otras apps via el panel compartir de Android, convirtiéndola en una de las dos apps de esta guía que se integran en el flujo estándar de compartir de Android.',
           '**Fiabilidad sin conexión:** Buena. Completamente sin conexión una vez descargado el modelo. Menos susceptible a eliminaciones en segundo plano porque no ejecuta un proceso de servidor local (a diferencia de Ollama via Termux).',
@@ -4992,7 +4872,7 @@ snippetBlocks: [
         ],
         items: [
           '**Biblioteca de modelos:** Ilimitada — la biblioteca completa de modelos de Ollama está disponible via `ollama pull [nombre-del-modelo]`. Este es el acceso más amplio a modelos de cualquier app de esta guía.',
-          '**Utilización del NPU:** Solo CPU en la compilación estándar de Ollama ARM64. Sin soporte de GPU Vulkan ni NPU en la configuración estándar de Termux a partir de mayo de 2026. Esto hace de Ollama el más lento en tok/seg brutos (~10 tok/seg para Phi-4 Mini en S25 Ultra).',
+          '**Utilización del NPU:** Solo CPU en la compilación estándar de Ollama ARM64. Sin soporte de GPU Vulkan ni NPU en la configuración estándar de Termux a partir de mayo de 2026.',
           '**Uso de herramientas y llamadas a funciones:** Soportado — Ollama en Android gestiona el uso de herramientas de la misma manera que en escritorio. Conecta cualquier frontend capaz de uso de herramientas a localhost:11434.',
           '**Panel compartir de Android:** No soportado directamente. Solución: usa un acceso directo de Termux:Widget para enviar el contenido del portapapeles a `ollama run [modelo]`.',
           '**Fiabilidad en segundo plano:** Problemática en Samsung y OnePlus sin lista blanca de optimización de batería. Crea un acceso directo de Termux:Widget para `ollama serve` y fija Termux en la bandeja de recientes. Samsung One UI requiere deshabilitar explícitamente "Apps en modo sueño" para Termux.',
@@ -5001,7 +4881,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Ollama via Termux en un teléfono será notablemente más lento que Ollama en un escritorio — ~10 tok/seg en Phi-4 Mini en el S25 Ultra frente a 60+ tok/seg en una RTX 4090. Úsalo por conveniencia (API de bolsillo sin conexión, consultas rápidas lejos del escritorio) no por rendimiento. Para calidad de modelos grandes en móvil, la conexión remota a una máquina doméstica que ejecuta Ollama via Open WebUI en Chrome sigue siendo la mejor opción.',
+            text: 'Ollama via Termux en un teléfono será notablemente más lento que Ollama en un escritorio. Úsalo por conveniencia (API de bolsillo sin conexión, consultas rápidas lejos del escritorio) no por rendimiento. Para calidad de modelos grandes en móvil, la conexión remota a una máquina doméstica que ejecuta Ollama via Open WebUI en Chrome sigue siendo la mejor opción.',
           },
           {
             type: 'tip',
@@ -5016,7 +4896,7 @@ snippetBlocks: [
           '**Private AI es una app de LLM local para Android pensada para usuarios preocupados por la privacidad que quieren inferencia en el dispositivo y una configuración sencilla.** Aquí no se cita ninguna auditoría independiente de su comportamiento de red, así que revisa la ficha de Seguridad de los datos y la lista de permisos en Google Play antes de confiarle texto sensible.',
         items: [
           '**Biblioteca de modelos:** Conjunto curado de modelos. Sin acceso a repositorios arbitrarios de Hugging Face: menos flexibilidad y una selección más reducida.',
-          '**Utilización del NPU:** Solo ruta CPU. Consistente en todos los chipsets en ~13 tok/seg en Phi-4 Mini (S25 Ultra).',
+          '**Utilización del NPU:** Solo ruta CPU. Consistente en todos los chipsets.',
           '**Calidad de interfaz:** Limpia, mínima. Centrada en el chat con exportación de conversaciones. Carece de opciones de configuración avanzadas (temperatura, top-p, prompts del sistema) — simplificada intencionalmente.',
           '**Panel compartir de Android:** No soportado a partir de mayo de 2026.',
           '**Uso sin conexión:** Pensada para funcionar sin conexión una vez descargado el modelo; compruébalo en modo avión en tu teléfono.',
@@ -5037,7 +4917,7 @@ snippetBlocks: [
           '**PocketPal AI es la mejor app de LLM local para Android en general para la mayoría de usuarios en 2026.** Combina el ecosistema completo de modelos GGUF (cualquier modelo de Hugging Face), aceleración GPU Vulkan, la interfaz nativa móvil más pulida de las seis apps, soporte directo del panel compartir de Android y correcta gestión del almacenamiento de Android — una combinación que ninguna otra app de esta guía iguala.',
         items: [
           '**Biblioteca de modelos:** Ecosistema GGUF completo — navega y descarga directamente desde Hugging Face dentro de la app, o importa archivos GGUF locales. Cubre la misma amplitud que Maid añadiendo una interfaz de descubrimiento curada.',
-          '**Utilización del NPU:** Ruta GPU Vulkan en dispositivos compatibles. En Snapdragon 8 Elite, entrega ~16 tok/seg en Phi-4 Mini — por detrás de MLC Chat (~22 tok/seg) pero por delante de todas las apps solo-CPU en el mismo dispositivo.',
+          '**Utilización del NPU:** Ruta GPU Vulkan en dispositivos compatibles.',
           '**Calidad de interfaz:** La mejor interfaz nativa móvil de las seis apps. Navegación por gestos, gestión de conversaciones, editor de prompts del sistema, benchmarking de modelos y un panel de ajustes por modelo. Construida con React Native + llama.rn.',
           '**Panel compartir de Android:** Soportado — PocketPal AI y Layla son las únicas dos apps de esta guía que se integran en el panel compartir de Android. Selecciona texto en cualquier app → Compartir → PocketPal AI.',
           '**Fiabilidad sin conexión:** Excelente. Sin proceso de servidor en segundo plano (a diferencia de Ollama via Termux) — la inferencia corre en proceso, evitando los problemas de eliminación en segundo plano de Android que afectan a los enfoques basados en servidor.',
@@ -5053,9 +4933,9 @@ snippetBlocks: [
       },
       memoryAI: {
         id: 'memoryai',
-        title: 'MemoryAI: chat sin conexión con memoria editable (sin medir)',
+        title: 'MemoryAI: chat sin conexión con memoria editable',
         content:
-          '**MemoryAI es una app de chat gratuita y sin conexión para Android, con preguntas sobre documentos, una memoria editable en el dispositivo y un Kid Mode protegido con PIN.** Se añadió después de la comparación principal, por lo que no aparece en la tabla comparativa y no formó parte de nuestras pruebas.',
+          '**MemoryAI es una app de chat gratuita y sin conexión para Android, con preguntas sobre documentos, una memoria editable en el dispositivo y un Kid Mode protegido con PIN.**',
         items: [
           '**Biblioteca de modelos:** los modelos se descargan dentro de la app (de 0,3 a 4 GB cada uno) y se pueden importar archivos GGUF propios desde Hugging Face. Usa dos motores de inferencia: llama.cpp y LiteRT de Google.',
           '**Funciones:** preguntas sobre documentos, una memoria de agente que puedes abrir, editar y borrar, voz manos libres (según el manual del desarrollador, el dictado de Android puede funcionar en línea) y lectura en voz alta, comprensión de imágenes con modelos de visión y un Kid Mode bloqueado tras un PIN de madre o padre.',
@@ -5066,18 +4946,18 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Los datos anteriores proceden de las fichas de las tiendas, la política de privacidad y el desarrollador, que revisó nuestro texto; no hemos medido MemoryAI en nuestros teléfonos de prueba. Notas completas: [análisis de MemoryAI](/es/power-local-llm/memoryai-review).',
+            text: 'Los datos anteriores proceden de las fichas de las tiendas, la política de privacidad y el desarrollador, que revisó nuestro texto; PromptQuorum no ha probado MemoryAI. Notas completas: [análisis de MemoryAI](/es/power-local-llm/memoryai-review).',
           },
         ],
       },
       laria: {
         id: 'laria',
-        title: 'Laria: asistente de pago con modelos locales y en la nube (sin medir)',
+        title: 'Laria: asistente de pago con modelos locales y en la nube',
         content:
-          '**Laria es un asistente de Android de pago que combina modelos locales descargables con endpoints en la nube opcionales.** Se añadió después de la comparación principal, por lo que no aparece en las cifras de velocidad.',
+          '**Laria es un asistente de Android de pago que combina modelos locales descargables con endpoints en la nube opcionales.**',
         items: [
           '**Modelos y endpoints:** descarga modelos locales (Gemma, Granite, Qwen, Phi, SmolLM, Mistral y otros, en versiones LiteRT, ONNX y GGUF, según el desarrollador) y también puede conectarse a endpoints en la nube y de servidor como OpenAI, Anthropic, Gemini, OpenRouter, Ollama y LM Studio, así que no todo se queda en el teléfono.',
-          '**Funciones:** chat con entrada de imagen y voz. Las puntuaciones de modelos de la página del desarrollador salen de sus propias pruebas, no de las nuestras.',
+          '**Funciones:** chat con entrada de imagen y voz. Las puntuaciones de modelos de la página del desarrollador salen de sus propias pruebas.',
           '**Precio y actualización:** instalación de pago (3,99 $ en la Play Store de EE. UU. el 13 de diciembre de 2026; los precios en tu país pueden variar; otros países tienen precio local). Última actualización el 12 de noviembre de 2026, más de 1000 descargas. No se publica número de versión.',
           '**Privacidad y contenido:** el aviso de privacidad del desarrollador dice que no se recopila nada con un modelo local, pero la ficha de seguridad de los datos de Play también indica la ubicación como posiblemente compartida. Código cerrado. Las respuestas de ejemplo de la página de modelos del desarrollador incluyen textos de acompañante sexualmente explícitos, y Play muestra una clasificación Teen.',
           '**Instalación:** Google Play Store.',
@@ -5085,15 +4965,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Los datos anteriores proceden de la ficha de Play y de las páginas del desarrollador; no hemos abierto Laria en nuestros teléfonos de prueba. Notas completas: [análisis de Laria](/es/power-local-llm/laria-review).',
+            text: 'Los datos anteriores proceden de la ficha de Play y de las páginas del desarrollador; PromptQuorum no ha probado Laria. Notas completas: [análisis de Laria](/es/power-local-llm/laria-review).',
           },
         ],
       },
       mobileLMServer: {
         id: 'mobile-lm-server',
-        title: 'Mobile LM Server: servidor API local en tu teléfono (sin medir)',
+        title: 'Mobile LM Server: servidor API local en tu teléfono',
         content:
-          '**Mobile LM Server (título en Play «Mobile LM Server - Local AI») ejecuta modelos en el teléfono y ofrece un servidor API compatible con OpenAI y Ollama.** Se añadió después de la comparación principal, por lo que no aparece en las cifras de velocidad.',
+          '**Mobile LM Server (título en Play «Mobile LM Server - Local AI») ejecuta modelos en el teléfono y ofrece un servidor API compatible con OpenAI y Ollama.**',
         items: [
           '**Motores y API:** motores LiteRT-LM y llama.cpp (GGUF), un servidor API compatible con OpenAI y Ollama y enrutamiento híbrido opcional a la nube, según la ficha.',
           '**Coste y anuncios:** instalación gratuita, pero Play la marca con «Contiene anuncios» y «Compras dentro de la aplicación»; lo que desbloquean las compras no está documentado.',
@@ -5104,15 +4984,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Los datos anteriores proceden de la ficha de Play y de la política de privacidad del desarrollador; no hemos abierto Mobile LM Server en nuestros teléfonos de prueba. Notas completas: [análisis de Mobile LM Server](/es/power-local-llm/chaterminal-review).',
+            text: 'Los datos anteriores proceden de la ficha de Play y de la política de privacidad del desarrollador; PromptQuorum no ha probado Mobile LM Server. Notas completas: [análisis de Mobile LM Server](/es/power-local-llm/chaterminal-review).',
           },
         ],
       },
       onDeviceLLM: {
         id: 'on-device-llm',
-        title: 'On Device LLM: chat sin conexión sencillo con modelos integrados (sin medir)',
+        title: 'On Device LLM: chat sin conexión sencillo con modelos integrados',
         content:
-          '**On Device LLM (título en Play «Local LLM», de Feather AI) es una app de chat gratuita para Android con siete modelos integrados y una API local opcional.** Se añadió después de la comparación principal, por lo que no aparece en las cifras de velocidad.',
+          '**On Device LLM (título en Play «Local LLM», de Feather AI) es una app de chat gratuita para Android con siete modelos integrados y una API local opcional.**',
         items: [
           '**Modelos:** siete modelos integrados y un enlace GGUF que se puede pegar; las descargas vienen de Hugging Face por defecto. No se nombra el motor de inferencia.',
           '**API local:** una API opcional compatible con OpenAI en el puerto 11434, desactivada por defecto y sin autenticación.',
@@ -5123,15 +5003,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Los datos anteriores proceden de la ficha de Play y de las páginas del desarrollador; no hemos abierto On Device LLM en nuestros teléfonos de prueba. Notas completas: [análisis de On Device LLM](/es/power-local-llm/on-device-llm-review).',
+            text: 'Los datos anteriores proceden de la ficha de Play y de las páginas del desarrollador; PromptQuorum no ha probado On Device LLM. Notas completas: [análisis de On Device LLM](/es/power-local-llm/on-device-llm-review).',
           },
         ],
       },
       conduit: {
         id: 'conduit',
-        title: 'Conduit: cliente para Open WebUI y tus propios endpoints (sin medir)',
+        title: 'Conduit: cliente para Open WebUI y tus propios endpoints',
         content:
-          '**Conduit es un cliente para Android e iPhone de tu propio servidor Open WebUI que también se conecta directamente a endpoints compatibles con OpenAI, Ollama, OpenRouter y agentes Hermes.** Se añadió después de la comparativa principal, así que no figura en las cifras de velocidad.',
+          '**Conduit es un cliente para Android e iPhone de tu propio servidor Open WebUI que también se conecta directamente a endpoints compatibles con OpenAI, Ollama, OpenRouter y agentes Hermes.**',
         items: [
           '**Backends:** Open WebUI, LibreChat (beta), endpoints directos compatibles con OpenAI, Ollama, OpenRouter y agentes Hermes; solo en iPhone, el modelo en el dispositivo de Apple (iOS 26) se ejecuta en el propio teléfono.',
           '**Funciones:** Chat con streaming, archivos e imágenes adjuntos, entrada de voz y modo de llamada de voz, widgets en la pantalla de inicio y menú de compartir.',
@@ -5142,15 +5022,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Los datos anteriores proceden de la ficha de Play y del sitio web, la política de privacidad y el repositorio de GitHub del desarrollador; no hemos abierto Conduit en nuestros teléfonos de prueba. Notas completas: [reseña de Conduit](/es/power-local-llm/conduit-review).',
+            text: 'Los datos anteriores proceden de la ficha de Play y del sitio web, la política de privacidad y el repositorio de GitHub del desarrollador; PromptQuorum no ha probado Conduit. Notas completas: [reseña de Conduit](/es/power-local-llm/conduit-review).',
           },
         ],
       },
       skales: {
         id: 'skales',
-        title: 'Skales: app de agente para escritorio y móvil (sin medir)',
+        title: 'Skales: app de agente para escritorio y móvil',
         content:
-          '**Skales es una app de agente de IA propietaria para Windows, Mac, Linux, Android y iPhone; su app móvil está disponible en Google Play.** Se añadió después de la comparativa principal, así que no figura en la tabla comparativa ni formó parte de nuestras pruebas.',
+          '**Skales es una app de agente de IA propietaria para Windows, Mac, Linux, Android y iPhone; su app móvil está disponible en Google Play.**',
         items: [
           '**Qué hace:** Según el desarrollador, un agente que planifica y ejecuta tareas de varios pasos con herramientas y memoria, usando el modelo que elijas. La app del móvil funciona sola o se empareja con el escritorio mediante código QR a través de un relé cifrado de extremo a extremo, y la página móvil dice que también puede ejecutar un modelo en el dispositivo. No hemos verificado nada de esto.',
           '**Modelos:** Para la app Skales en conjunto, el desarrollador menciona un modelo de prueba gratuito, tus propias claves de proveedor, Skales Local, Ollama y LM Studio; no comprobamos cuáles admite la app móvil.',
@@ -5161,15 +5041,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Los datos anteriores proceden del sitio web, el aviso de privacidad, la licencia y el repositorio de GitHub del desarrollador; no hemos abierto Skales en nuestros teléfonos de prueba. Notas completas: [reseña de Skales](/es/power-local-llm/skales-review).',
+            text: 'Los datos anteriores proceden del sitio web, el aviso de privacidad, la licencia y el repositorio de GitHub del desarrollador; PromptQuorum no ha probado Skales. Notas completas: [reseña de Skales](/es/power-local-llm/skales-review).',
           },
         ],
       },
       prefy: {
         id: 'prefy',
-        title: 'Prefy: espacio de agentes en beta cerrada con APK de Android (sin medir)',
+        title: 'Prefy: espacio de agentes en beta cerrada con APK de Android',
         content:
-          '**Prefy es un espacio de agentes multimodelo cuya versión de Android es un APK firmado o una app web en Chrome, además de apps para Mac, Windows y Linux.** Se añadió después de la comparación principal, así que no está en la tabla comparativa y no formó parte de nuestras pruebas.',
+          '**Prefy es un espacio de agentes multimodelo cuya versión de Android es un APK firmado o una app web en Chrome, además de apps para Mac, Windows y Linux.**',
         items: [
           '**Qué hace:** El fabricante describe agentes que comparten una memoria editable, más de 40 conectores y pasos de aprobación antes de enviar, reservar o pagar, sincronizados con las apps de escritorio y un bot de Telegram. No verificamos nada de esto.',
           '**Modelos:** La app móvil es un cliente del espacio de trabajo. El fabricante cita Claude, Codex, Gemini, Grok, Cursor (renombrado Grok Build) y Ollama local como proveedores y describe Ollama para configuraciones de escritorio y Linux, por lo que ejecutar un modelo en el propio móvil no está documentado.',
@@ -5180,14 +5060,14 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Los datos anteriores proceden del sitio web, la política de privacidad y el registro de cambios del fabricante; no hemos abierto Prefy en nuestros móviles de prueba. Notas completas: [reseña de Prefy](/es/power-local-llm/prefy-review).',
+            text: 'Los datos anteriores proceden del sitio web, la política de privacidad y el registro de cambios del fabricante; PromptQuorum no ha probado Prefy. Notas completas: [reseña de Prefy](/es/power-local-llm/prefy-review).',
           },
         ],
       },
       zero1llm: {
         id: 'zero1llm',
-        title: 'Zero1LLM: IA local conectada al ordenador (sin medir)',
-        content: '**Zero1LLM es una app de IA local propietaria cuya versión de Android está en Google Play, junto a apps para Windows, Mac y Linux.** Se añadió después de la comparativa principal, así que no figura en la tabla ni formó parte de nuestras pruebas.',
+        title: 'Zero1LLM: IA local conectada al ordenador',
+        content: '**Zero1LLM es una app de IA local propietaria cuya versión de Android está en Google Play, junto a apps para Windows, Mac y Linux.**',
         items: [
           '**Qué hace:** Según la ficha de Play, ejecuta modelos compatibles en el teléfono, se conecta a Zero1LLM en tu Mac o PC o usa proveedores en la nube, con búsqueda web con fuentes y archivos adjuntos.',
           '**Precio:** El fabricante anuncia un plan gratis que incluye la app móvil; los de pago empiezan en 15 $ al mes.',
@@ -5197,15 +5077,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Los datos proceden de la ficha de Play, la web y la política de privacidad del fabricante; no hemos abierto Zero1LLM en nuestros teléfonos de prueba. Notas completas: [reseña de Zero1LLM](/es/power-local-llm/zero1llm-review).',
+            text: 'Los datos proceden de la ficha de Play, la web y la política de privacidad del fabricante; PromptQuorum no ha probado Zero1LLM. Notas completas: [reseña de Zero1LLM](/es/power-local-llm/zero1llm-review).',
           },
         ],
       },
       kelivo: {
         id: 'kelivo',
-        title: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)',
+        title: 'Kelivo: cliente de chat para tus propias claves de API y endpoints',
         content:
-          '**Kelivo es un cliente de chat para Android, iPhone y escritorio que se conecta a tus propias claves de API y a endpoints compatibles con OpenAI en lugar de ejecutar modelos en el móvil.** Se añadió después de la comparativa principal, así que no figura en la tabla comparativa y no formó parte de nuestras pruebas.',
+          '**Kelivo es un cliente de chat para Android, iPhone y escritorio que se conecta a tus propias claves de API y a endpoints compatibles con OpenAI en lugar de ejecutar modelos en el móvil.**',
         items: [
           '**Backends:** Tus propias claves de API, inicio de sesión con una cuenta de ChatGPT, Grok o Kimi Code y cualquier endpoint compatible con OpenAI, incluidos modelos autoalojados; Kelivo no ejecuta los modelos por sí mismo.',
           '**Funciones:** Chat con búsqueda web, servidores MCP, skills, memoria a largo plazo, entrada de imágenes y documentos, entrada y salida de voz, y espacios de trabajo donde el modelo puede editar archivos en un sandbox de Linux en el móvil.',
@@ -5222,9 +5102,9 @@ snippetBlocks: [
       },
       synaplan: {
         id: 'synaplan',
-        title: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)',
+        title: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor',
         content:
-          '**Synaplan es una app para Android que actúa como cliente de un servidor Synaplan: [por defecto, el servicio alojado por el fabricante](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, o tu propia instancia autoalojada.** Se añadió después de la comparativa principal, así que no está en la tabla comparativa y no la hemos medido en nuestros teléfonos de prueba.',
+          '**Synaplan es una app para Android que actúa como cliente de un servidor Synaplan: [por defecto, el servicio alojado por el fabricante](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, o tu propia instancia autoalojada.**',
         items: [
           '**Adónde va tu texto:** Con el ajuste predeterminado, los chats y los archivos subidos van al servicio alojado por el fabricante. Puedes apuntar la app a tu propio servidor; que el texto salga o no de él depende entonces del modelo configurado allí (local con Ollama o un proveedor en la nube). Ninguna de las dos fichas de tienda describe un modelo que se ejecute en el teléfono.',
           '**Funciones según la tienda:** preguntas sobre tus propios archivos con fuentes, carpetas de conocimiento, entrada por voz, conversaciones de voz en directo y generación de imágenes.',
@@ -5241,9 +5121,9 @@ snippetBlocks: [
       },
       seekerclaw: {
         id: 'seekerclaw',
-        title: 'SeekerClaw: agente en el móvil con modelo en la nube o tu propio servidor (sin medir)',
+        title: 'SeekerClaw: agente en el móvil con modelo en la nube o tu propio servidor',
         content:
-          '**SeekerClaw es una app de código abierto para Android que ejecuta un agente de IA en tu teléfono, al que escribes por Telegram o Discord; [el modelo no se ejecuta en el teléfono](https://github.com/sepivip/SeekerClaw#limits).** Se añadió después de la comparativa principal, así que no está en la tabla comparativa y no la hemos medido en nuestros teléfonos de prueba.',
+          '**SeekerClaw es una app de código abierto para Android que ejecuta un agente de IA en tu teléfono, al que escribes por Telegram o Discord; [el modelo no se ejecuta en el teléfono](https://github.com/sepivip/SeekerClaw#limits).**',
         items: [
           '**A dónde va tu texto:** Los prompts y el contexto de la conversación se envían al proveedor de modelos que elijas (Claude, OpenAI, xAI Grok, OpenRouter) o a tu propio servidor compatible con OpenAI; el README y el registro de cambios mencionan Ollama. Los mensajes pasan por Telegram o Discord.',
           '**Orden de configuración:** Los [pasos del README](https://github.com/sepivip/SeekerClaw#get-started) empiezan con un proveedor en la nube y añaden después un endpoint propio en los ajustes. El formulario exige una clave de API no vacía y advierte que con http:// la clave viaja sin cifrar. No hemos conectado la app a ningún servidor.',
@@ -5261,9 +5141,9 @@ snippetBlocks: [
       },
       jenny: {
         id: 'jenny',
-        title: 'Jenny: agente en el móvil cuya APK de GitHub puede usar tu propio servidor de modelos (sin medir)',
+        title: 'Jenny: agente en el móvil cuya APK de GitHub puede usar tu propio servidor de modelos',
         content:
-          '**Jenny es un agente de IA gratuito y de código abierto para Android que guarda memoria y archivos en el teléfono; [solo la APK gratuita de GitHub puede usar un servidor de modelos que tú mismo ejecutes](https://jenny.flagdizero.com/docs/reference/local-models/), como Ollama o LM Studio.** La app no incluye ningún modelo. Se añadió después de la comparativa principal, así que no está en la tabla comparativa y no la hemos medido en nuestros teléfonos de prueba.',
+          '**Jenny es un agente de IA gratuito y de código abierto para Android que guarda memoria y archivos en el teléfono; [solo la APK gratuita de GitHub puede usar un servidor de modelos que tú mismo ejecutes](https://jenny.flagdizero.com/docs/reference/local-models/), como Ollama o LM Studio.** La app no incluye ningún modelo.',
         items: [
           '**Dos versiones, un nombre:** La [app de Google Play con el mismo nombre](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=es) es una suscripción con 3 días de prueba y después un plan mensual. Su [política de privacidad](https://jenny.flagdizero.com/play/privacy/en/) indica que las peticiones pasan por el servidor del desarrollador y un servicio de enrutamiento hasta un proveedor de modelos que no conserva datos.',
           '**A dónde va tu texto (versión de GitHub):** Con tu propio servidor o tu propia clave de API, el proveedor de modelos que elijas recibe los mensajes, los resultados de las herramientas y los archivos que lee el agente. La [página de privacidad](https://jenny.flagdizero.com/privacy/) indica que no hay cuenta ni servidor de Jenny. Las búsquedas web van a Bing cuando el agente usa la herramienta de búsqueda, y la app comprueba a diario en GitHub si hay actualizaciones.',
@@ -5281,9 +5161,9 @@ snippetBlocks: [
       },
       nobodywhoChat: {
         id: 'nobodywho-chat',
-        title: 'NobodyWho Chat: chat sin conexión que aun así envía datos de fallos (sin medir)',
+        title: 'NobodyWho Chat: chat sin conexión que aun así envía datos de fallos',
         content:
-          '**NobodyWho Chat es una app de Android gratuita y de código abierto que ejecuta en el teléfono un modelo descargado; en la tienda figura como [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** Se añadió después de la comparativa principal, por lo que no está en la tabla y no la hemos medido en nuestros teléfonos de prueba.',
+          '**NobodyWho Chat es una app de Android gratuita y de código abierto que ejecuta en el teléfono un modelo descargado; en la tienda figura como [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).**',
         items: [
           '**Modelos y funciones:** la [publicación del desarrollador](https://www.nobodywho.ai/posts/nobodywho-chat-app) cita Gemma 4, Ministral, Granite, LFM y Qwen entre los modelos que se descargan dentro de la app. El desarrollador describe además entrada de imágenes y audio en modelos multimodales, funciones de voz y llamadas a herramientas en algunos modelos. La lista de modelos que lee la app ofrecía, al consultarla, modelos de chat de entre 0,5 y 3,8 GB aproximadamente.',
           '**Adónde va tu texto:** según la [política de privacidad](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), las conversaciones se procesan y guardan en el teléfono. Los informes de fallos anónimos y los datos de rendimiento de una muestra de sesiones van al servicio de diagnóstico Sentry; incluyen el tipo de error, la versión de la app y del sistema, el modelo del dispositivo y el nombre del modelo, no tus mensajes. La política no describe ningún interruptor para estos informes. Google Play indica que se recogen, y pueden compartirse, información de la app y datos de rendimiento.',
@@ -5301,9 +5181,9 @@ snippetBlocks: [
       },
       privateAiModels: {
         id: 'private-ai-models',
-        title: 'Private AI Models (antes Personal LLM): chat sin conexión con anuncios en la versión gratis (sin medir)',
+        title: 'Private AI Models (antes Personal LLM): chat sin conexión con anuncios en la versión gratis',
         content:
-          '**Private AI Models, antes Personal LLM, es una app gratuita para Android que, según su desarrollador, ejecuta modelos abiertos en el propio teléfono; se ofrece en [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** La versión gratis muestra anuncios. Se añadió después de la comparativa principal, así que no está en la tabla y no la hemos medido en nuestros teléfonos de prueba.',
+          '**Private AI Models, antes Personal LLM, es una app gratuita para Android que, según su desarrollador, ejecuta modelos abiertos en el propio teléfono; se ofrece en [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** La versión gratis muestra anuncios.',
         items: [
           '**Modelos y funciones:** el [sitio oficial](https://llm.chinesepowered.com/) y las fichas de las tiendas citan Qwen 3.5, Gemma 4, GLM 4.6V Flash y Ministral 3 en el catálogo, además de la carga de cualquier archivo GGUF desde una URL. También describen la búsqueda en el teléfono dentro de archivos PDF, de texto o Markdown adjuntos, entrada de imágenes con un archivo complementario, lectura en voz alta en el dispositivo y una prueba de velocidad integrada.',
           '**A dónde va tu texto:** según la [política de privacidad (en inglés)](https://llm.chinesepowered.com/privacy.html), las conversaciones se quedan en el dispositivo y no se recopilan; la excepción que menciona es una respuesta que decidas denunciar. Los modelos se descargan de Hugging Face o ModelScope, que ven tu dirección IP. Los recuentos anónimos de eventos y los errores depurados van a PostHog y se pueden desactivar en Ajustes; RevenueCat gestiona el registro de compras.',
@@ -5341,7 +5221,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'No dependas del comportamiento en segundo plano predeterminado de Android para ninguna app de LLM local. En dispositivos Samsung y OnePlus, la política predeterminada interrumpirá las sesiones de inferencia largas (>2 minutos) a menos que explícitamente añadas la app a la lista blanca en los ajustes de optimización de batería. Esta es la causa número uno de los informes de "la app se detuvo a mitad de la respuesta" para todas las apps de esta guía.',
+            text: 'No dependas del comportamiento en segundo plano predeterminado de Android para ninguna app de LLM local. En dispositivos Samsung y OnePlus, la política predeterminada interrumpirá las sesiones de inferencia largas a menos que explícitamente añadas la app a la lista blanca en los ajustes de optimización de batería. Esta es una causa frecuente de los informes de "la app se detuvo a mitad de la respuesta" para todas las apps de esta guía.',
           },
         ],
       },
@@ -5401,8 +5281,8 @@ snippetBlocks: [
         content: '**La mayoría de fallos con apps de LLM local en Android provienen de cuatro errores evitables.**',
         items: [
           '**Instalar Termux desde Play Store.** La versión de Play Store de Termux está desactualizada (Termux dejó de actualizarla en 2020). La compilación actual mantenida está en F-Droid. `pkg install curl` y `pkg install ollama` fallan en la versión de Termux de Play Store.',
-          '**Esperar las velocidades de Snapdragon en un teléfono Pixel.** El NPU Tensor G4 de Google no es accesible para apps de terceros. Las seis apps corren solo-CPU en todos los modelos Pixel. La ventaja de velocidad de MLC Chat se midió en Snapdragon 8 Elite y no se traslada a Pixel.',
-          '**Omitir la lista blanca de optimización de batería en Samsung.** Los teléfonos Galaxy eliminan los procesos en segundo plano agresivamente. Una generación que dure más de 90 segundos probablemente será interrumpida por la política de eliminación en segundo plano a menos que Termux o la app de LLM estén explícitamente en la lista blanca.',
+          '**Esperar las velocidades de Snapdragon en un teléfono Pixel.** El NPU Tensor G4 de Google no es accesible para apps de terceros. Las seis apps corren solo-CPU en todos los modelos Pixel.',
+          '**Omitir la lista blanca de optimización de batería en Samsung.** Los teléfonos Galaxy eliminan los procesos en segundo plano agresivamente. Una generación larga puede ser interrumpida por la política de eliminación en segundo plano a menos que Termux o la app de LLM estén explícitamente en la lista blanca.',
           '**Descargar modelos demasiado grandes para el dispositivo.** Un modelo 7B Q4_K_M (~4.7 GB) requiere ~6 GB de RAM disponible. En un teléfono de 12 GB con la sobrecarga del sistema, esto es ajustado. En un teléfono de 8 GB, hará que la app falle por OOM a mitad de la generación. Usa Phi-4 Mini (3.8B, ~2.7 GB) en dispositivos de 10–12 GB; con 8 GB queda justo, así que usa ahí y por debajo Qwen3 1.7B (~1.1 GB).',
           '**Asumir que el almacenamiento en Descargas es accesible.** La mayoría de apps de LLM local almacenan archivos de modelos en almacenamiento privado de la app (`/data/user/0/[paquete-de-la-app]/`), que no es navegable desde el gestor de archivos sin root. Si descargas un GGUF a la carpeta de Descargas esperando que la app lo encuentre, no lo hará — usa la función de importación integrada de la app o apunta a la ruta correcta en los ajustes.',
           '**Ejecutar dos apps de inferencia simultáneamente.** Cada app carga el modelo en RAM. Dos modelos de 3B en un teléfono de 12 GB dejan ~5 GB para el sistema operativo, lo que desencadena eliminaciones. Si usas tanto MLC Chat como PocketPal AI, cierra uno antes de abrir el otro.',
@@ -5429,7 +5309,7 @@ snippetBlocks: [
         faqs: [
           {
             q: '¿Puede un Pixel 9 Pro ejecutar un modelo de 7B?',
-            a: 'Sí, el Pixel 9 Pro tiene 16 GB de RAM — margen suficiente para ejecutar un modelo 7B Q4_K_M (~4.7 GB de peso del modelo) con RAM del sistema aún disponible. La velocidad es ~8–10 tok/seg en ese tamaño (solo-CPU en Tensor G4). Usa PocketPal AI o Maid con un GGUF de 7B para este caso de uso. Para velocidad de conversación en tiempo real, quédate con Phi-4 Mini (3.8B, ~10–18 tok/seg) en el Pixel 9 Pro.',
+            a: 'Sí, el Pixel 9 Pro tiene 16 GB de RAM — margen suficiente para ejecutar un modelo 7B Q4_K_M (~4.7 GB de peso del modelo) con RAM del sistema aún disponible. En Tensor G4 funciona solo con la CPU. Usa PocketPal AI o Maid con un GGUF de 7B para este caso de uso. Para una conversación fluida en el Pixel 9 Pro, quédate con el más pequeño Phi-4 Mini (3.8B).',
           },
           {
             q: '¿Estas apps usan el NPU de Snapdragon?',
@@ -5437,7 +5317,7 @@ snippetBlocks: [
           },
           {
             q: '¿Puedo ejecutar IA local en un Samsung Galaxy S22?',
-            a: 'Sí, en variantes con 8 GB de RAM. El Galaxy S22 ejecuta Snapdragon 8 Gen 1 (o Exynos 2200 en algunas regiones). PocketPal AI y Maid con Qwen3 1.7B o SmolLM2 1.7B funcionan a ~8–12 tok/seg. Phi-4 Mini (3.8B) es factible pero ajustado con 8 GB de RAM — cierra todas las demás apps primero. El APK de demostración de MLC está compilado para Snapdragon 8 Gen 2, así que MLC Chat no está verificado en Snapdragon 8 Gen 1.',
+            a: 'Sí, en variantes con 8 GB de RAM. El Galaxy S22 ejecuta Snapdragon 8 Gen 1 (o Exynos 2200 en algunas regiones). PocketPal AI y Maid con Qwen3 1.7B o SmolLM2 1.7B son la opción práctica. Phi-4 Mini (3.8B) es factible pero ajustado con 8 GB de RAM — cierra todas las demás apps primero. El APK de demostración de MLC está compilado para Snapdragon 8 Gen 2, así que MLC Chat no está verificado en Snapdragon 8 Gen 1.',
           },
           {
             q: '¿Necesito rootear mi teléfono para IA local?',
@@ -5490,14 +5370,14 @@ snippetBlocks: [
           '[Mejores LLMs locales 2026](/es/local-llms/best-local-llms) — artículo de autoridad sobre modelos: qué modelos de peso abierto usar en todas las configuraciones de hardware.',
           '[Mejores alternativas de código abierto a ChatGPT Plus](/es/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat y Jan: comparación de funciones con ChatGPT Plus.',
           '[Mejor modelo Qwen para programación](/es/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder en Android via Termux + Ollama: viabilidad y configuración.',
-          '[Picks rápidos de apps LLM para Android](/es/prompt-bites/best-local-llm-apps-android) — ¿solo quieres saber qué app instalar? Comparación rápida sin benchmarks.',
+          '[Picks rápidos de apps LLM para Android](/es/prompt-bites/best-local-llm-apps-android) — ¿solo quieres saber qué app instalar? Comparación rápida.',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Las mejores apps de LLM local para Android en 2026: 6 apps comparadas en teléfonos reales',
+      headline: 'Las mejores apps de LLM local para Android en 2026: 6 apps comparadas',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-llm-apps-android',
@@ -5528,14 +5408,14 @@ snippetBlocks: [
     dateModified: '2026-12-22',
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
-    title: 'Os melhores apps de LLM local para Android em 2026: 6 apps comparados em celulares reais',
-    seoTitle: 'LLMs Locais no Android 2026: Velocidade, GPU e Configuração',
+    title: 'Os melhores apps de LLM local para Android em 2026: 6 apps comparados',
+    seoTitle: 'LLMs Locais no Android 2026: GPU e Configuração',
     intro:
-      '**No nosso teste com o Galaxy S25 Ultra, o MLC Chat foi o app de LLM local mais rápido para Android — ele roda na GPU móvel do Galaxy S25 Ultra e do OnePlus 13 para alcançar ~40 tokens/seg no Qwen3 1.7B, frente a 8–16 tokens/seg dos apps apenas-CPU no mesmo dispositivo. O APK dele para Android não recebe atualização desde 26 de setembro de 2024, então trate-o como uma escolha de velocidade, não como um app para tudo. O PocketPal AI é o app mais equilibrado para a maioria dos usuários: suporta qualquer modelo GGUF, tem uma interface nativa refinada e gerencia o armazenamento do Android corretamente. Ollama via Termux é o caminho para usuários avançados — o ecossistema Ollama completo (todos os modelos, API compatível com OpenAI, uso de ferramentas) no seu celular, ao custo de uma configuração por terminal. Maid é a escolha purista de código aberto: distribuído pelo F-Droid, totalmente offline, sem dependência da Play Store e com importação direta de GGUF. Layla é a opção amigável para iniciantes com uma seleção curada de modelos. Private AI é voltado a quem prioriza a privacidade, com uma configuração simples e não técnica. Os usuários de Android têm uma vantagem crítica sobre o iPhone: o sideloading, o Termux e a capacidade de instalar pelo F-Droid dão acesso a ferramentas que simplesmente não estão disponíveis no iOS.** Seis apps de Android executam modelos de linguagem grandes totalmente offline em 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI e PocketPal AI. Eles diferem no uso da GPU, na amplitude da biblioteca de modelos e na integração com o Android — e a melhor opção depende de você querer velocidade (MLC Chat na GPU), máxima flexibilidade de modelos (Ollama via Termux) ou uma interface nativa refinada (Layla ou PocketPal AI). Este guia compara os seis no Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4) e OnePlus 13 (Snapdragon 8 Elite), cobrindo a inferência Snapdragon vs MediaTek vs Tensor G4, as realidades da fragmentação do Android e como cada app gerencia o armazenamento, os limites em segundo plano e o painel de compartilhamento do Android. O MemoryAI foi adicionado depois da comparação principal e não foi medido. Laria, Mobile LM Server e On Device LLM foram adicionados depois e também não foram medidos.',
+      '**O MLC Chat executa os modelos na GPU do celular em aparelhos Android compatíveis, segundo a documentação Android da MLC. O APK dele para Android não recebe atualização desde 26 de setembro de 2024, então trate-o como uma opção para usar a GPU, não como um app para tudo. O PocketPal AI é o app mais equilibrado para a maioria dos usuários: suporta qualquer modelo GGUF, tem uma interface nativa refinada e gerencia o armazenamento do Android corretamente. Ollama via Termux é o caminho para usuários avançados — o ecossistema Ollama completo (todos os modelos, API compatível com OpenAI, uso de ferramentas) no seu celular, ao custo de uma configuração por terminal. Maid é a escolha purista de código aberto: distribuído pelo F-Droid, totalmente offline, sem dependência da Play Store e com importação direta de GGUF. Layla é a opção amigável para iniciantes com uma seleção curada de modelos. Private AI é voltado a quem prioriza a privacidade, com uma configuração simples e não técnica. Os usuários de Android têm uma vantagem crítica sobre o iPhone: o sideloading, o Termux e a capacidade de instalar pelo F-Droid dão acesso a ferramentas que simplesmente não estão disponíveis no iOS.** Seis apps de Android executam modelos de linguagem grandes totalmente offline em 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI e PocketPal AI. Eles diferem no uso da GPU, na amplitude da biblioteca de modelos e na integração com o Android — e a melhor opção depende de você querer execução na GPU (MLC Chat), máxima flexibilidade de modelos (Ollama via Termux) ou uma interface nativa refinada (Layla ou PocketPal AI). Este guia compara os seis pelos recursos documentados e cobre a inferência Snapdragon vs MediaTek vs Tensor G4, as realidades da fragmentação do Android e como cada app gerencia o armazenamento, os limites em segundo plano e o painel de compartilhamento do Android.',
     metaDescription:
-      'Como os LLMs locais rodam no Android 2026 — benchmarks no S25 Ultra, Pixel 9 Pro e OnePlus 13. Velocidades GPU, suporte GGUF, limites de RAM. 6 apps comparados.',
+      'Como os LLMs locais rodam no Android em 2026: uso da GPU, suporte a GGUF e limites de RAM. 6 apps comparados pela documentação.',
     twitterDescription:
-      'IA local no Android em 2026: MLC Chat atinge ~40 tok/seg na GPU da Snapdragon. Maid dá acesso GGUF completo. Ollama via Termux é o caminho para usuários avançados. Comparação completa de 6 apps no S25 Ultra, Pixel 9 Pro, OnePlus 13.',
+      'IA local no Android em 2026: PocketPal AI para a maioria, Maid para GGUF, Ollama via Termux para usuários avançados, MLC Chat para rodar na GPU (sem atualização do app desde 2024).',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -5567,20 +5447,20 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**O PocketPal AI é o melhor app de LLM local para a maioria dos usuários de Android: qualquer modelo GGUF, interface bem acabada e gerenciamento correto do armazenamento. O MLC Chat foi o mais rápido no nosso teste com Snapdragon 8 Elite, mas ⚠️ não recebe atualizações desde 26 de setembro de 2024 (há mais de dois anos) e pode estar sem manutenção; verifique antes de depender dele (apenas APK, segundo a documentação da MLC). Seis apps são comparados em celulares reais; os demais apps mais abaixo não foram medidos.**',
+      '**O PocketPal AI é o melhor app de LLM local para a maioria dos usuários de Android: qualquer modelo GGUF, interface bem acabada e gerenciamento correto do armazenamento. O MLC Chat roda na GPU do celular, mas ⚠️ não recebe atualizações desde 26 de setembro de 2024 (há mais de dois anos) e pode estar sem manutenção; verifique antes de depender dele (apenas APK, segundo a documentação da MLC). Seis apps são comparados pelos recursos documentados; a PromptQuorum não os mediu. As indicações são editoriais.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor app para executar IA local no Android em 2026?',
         answer:
-          'Em nossos testes, o MLC Chat foi o mais rápido em dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) ao rodar na GPU (~40 tokens/seg no Qwen3 1.7B), mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024. O PocketPal AI é a melhor escolha geral para a maioria dos usuários: amplo suporte a GGUF, interface refinada e correto gerenciamento do armazenamento do Android. Ollama via Termux dá o ecossistema Ollama completo, incluindo uso de ferramentas e uma API compatível com OpenAI. No Pixel 9 Pro (Tensor G4), apps de terceiros não têm aqui um caminho NPU — MLC Chat e PocketPal AI rodam ambos apenas-CPU ali, entregando ~10–18 tokens/seg no Phi-4 Mini.',
+          'O PocketPal AI é a melhor escolha geral para a maioria dos usuários: amplo suporte a GGUF, interface refinada e correto gerenciamento do armazenamento do Android. O MLC Chat executa os modelos na GPU móvel, segundo a documentação Android da MLC, mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024. Ollama via Termux dá o ecossistema Ollama completo, incluindo uso de ferramentas e uma API compatível com OpenAI. No Pixel 9 Pro (Tensor G4), apps de terceiros não têm aqui um caminho NPU — MLC Chat e PocketPal AI rodam ambos apenas-CPU ali.',
         bullets: [
-          'MLC Chat — o mais rápido no nosso teste com Snapdragon 8 Elite na GPU: ~40 tok/seg (Qwen3 1.7B) no Galaxy S25 Ultra. Apenas em APK, sem atualização do app desde 26 de setembro de 2024.',
+          'MLC Chat — executa os modelos na GPU do celular, segundo a documentação Android da MLC. Apenas em APK, sem atualização do app desde 26 de setembro de 2024.',
           'PocketPal AI — o melhor no geral: suporte a GGUF, interface refinada, armazenamento Android correto, integração com Hugging Face.',
           'Ollama via Termux — o melhor para usuários avançados: ecossistema Ollama completo, uso de ferramentas, API compatível com OpenAI no dispositivo.',
           'Maid — a melhor escolha de código aberto: distribuição F-Droid, sem dependência do Google Play, importação GGUF direta via gerenciador de arquivos.',
           'Layla — o melhor para iniciantes: downloads de modelos curados, integração simples, sem terminal necessário.',
           'Private AI — voltado a quem prioriza a privacidade: chat no dispositivo e configuração simples.',
-          'No Tensor G4 (Pixel 9): o NPU não é exposto a apps de terceiros — os seis apps rodam apenas-CPU, entregando 10–18 tok/seg no Phi-4 Mini.',
+          'No Tensor G4 (Pixel 9): o NPU não é exposto a apps de terceiros — os seis apps rodam apenas-CPU.',
           'Vantagem do Android: Termux, F-Droid e sideloading desbloqueiam ferramentas indisponíveis no iOS — Ollama via Termux não tem equivalente no iPhone.',
         ],
         updatedDate: '2026-12-22',
@@ -5598,20 +5478,20 @@ snippetBlocks: [
       { label: 'Ollama via Termux', anchor: '#ollama-termux' },
       { label: 'Private AI', anchor: '#private-ai' },
       { label: 'PocketPal AI', anchor: '#pocketpal-ai' },
-      { label: 'MemoryAI: chat offline com memória editável (não medido)', anchor: '#memoryai' },
-      { label: 'Laria: assistente pago com modelos locais e na nuvem (não medido)', anchor: '#laria' },
-      { label: 'Mobile LM Server: servidor de API local no seu celular (não medido)', anchor: '#mobile-lm-server' },
-      { label: 'On Device LLM: chat offline simples com modelos integrados (não medido)', anchor: '#on-device-llm' },
-      { label: 'Conduit: cliente para Open WebUI e seus próprios endpoints (não medido)', anchor: '#conduit' },
-      { label: 'Skales: app de agente para desktop e celular (não medido)', anchor: '#skales' },
-      { label: 'Prefy: espaço de agentes em beta fechado com APK para Android (não medido)', anchor: '#prefy' },
-      { label: 'Zero1LLM: IA local com conexão ao computador (não medido)', anchor: '#zero1llm' },
-      { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)', anchor: '#kelivo' },
-      { label: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)', anchor: '#synaplan' },
-      { label: 'SeekerClaw: agente no celular com modelo na nuvem ou seu próprio servidor (não medido)', anchor: '#seekerclaw' },
-      { label: 'Jenny: agente no celular cujo APK do GitHub pode usar seu próprio servidor de modelos (não medido)', anchor: '#jenny' },
-      { label: 'NobodyWho Chat: chat offline que ainda envia dados de falhas (não medido)', anchor: '#nobodywho-chat' },
-      { label: 'Private AI Models (antes Personal LLM): chat offline com anúncios na versão grátis (não medido)', anchor: '#private-ai-models' },
+      { label: 'MemoryAI: chat offline com memória editável', anchor: '#memoryai' },
+      { label: 'Laria: assistente pago com modelos locais e na nuvem', anchor: '#laria' },
+      { label: 'Mobile LM Server: servidor de API local no seu celular', anchor: '#mobile-lm-server' },
+      { label: 'On Device LLM: chat offline simples com modelos integrados', anchor: '#on-device-llm' },
+      { label: 'Conduit: cliente para Open WebUI e seus próprios endpoints', anchor: '#conduit' },
+      { label: 'Skales: app de agente para desktop e celular', anchor: '#skales' },
+      { label: 'Prefy: espaço de agentes em beta fechado com APK para Android', anchor: '#prefy' },
+      { label: 'Zero1LLM: IA local com conexão ao computador', anchor: '#zero1llm' },
+      { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints', anchor: '#kelivo' },
+      { label: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor', anchor: '#synaplan' },
+      { label: 'SeekerClaw: agente no celular com modelo na nuvem ou seu próprio servidor', anchor: '#seekerclaw' },
+      { label: 'Jenny: agente no celular cujo APK do GitHub pode usar seu próprio servidor de modelos', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: chat offline que ainda envia dados de falhas', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (antes Personal LLM): chat offline com anúncios na versão grátis', anchor: '#private-ai-models' },
       { label: 'Fragmentação do Android: armazenamento, RAM e limites em segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integração com o painel de compartilhamento do Android', anchor: '#share-sheet' },
       { label: 'Caminhos de sideload e Termux', anchor: '#sideload-paths' },
@@ -5622,21 +5502,21 @@ snippetBlocks: [
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'A apresentação cobre: 6 apps de LLM local para Android comparados em 3 celulares reais (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), tabela de velocidades (MLC Chat ~40 tok/seg na GPU da Snapdragon, PocketPal AI ~16 tok/seg), comparativo de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guia de seleção de app por caso de uso, soluções para os limites em segundo plano do Android e 6 erros comuns a evitar. Baixe o PDF como cartão de referência de IA local para Android.',
+    gammaDescription: 'A apresentação cobre: 6 apps de LLM local para Android comparados pelos recursos documentados, comparativo de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guia de seleção de app por caso de uso, soluções para os limites em segundo plano do Android e 6 erros comuns a evitar. Baixe o PDF como cartão de referência de IA local para Android.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**O MLC Chat foi o líder em velocidade no nosso teste com Snapdragon 8 Elite.** Na GPU, ele entrega ~40 tok/seg no Qwen3 1.7B e ~22 tok/seg no Phi-4 Mini no Galaxy S25 Ultra — no Phi-4 Mini, cerca de 1,6 a 2,2 vezes a velocidade dos apps apenas-CPU no mesmo hardware. O próprio app não recebe atualização desde 26 de setembro de 2024.',
+          '**O MLC Chat é a escolha para rodar na GPU em celulares Snapdragon.** Ele executa os modelos na GPU do celular, segundo a documentação Android da MLC. O próprio app não recebe atualização desde 26 de setembro de 2024.',
           '**O PocketPal AI é a melhor escolha geral para a maioria dos usuários de Android.** Ele suporta o ecossistema GGUF completo, integra-se com o Hugging Face para downloads de modelos, gerencia o armazenamento do Android corretamente e tem a interface nativa móvel mais refinada dos seis apps.',
           '**Ollama via Termux leva ao Android o ecossistema Ollama completo e uma API local compatível com OpenAI.** Não é o único app aqui com API local (Mobile LM Server e On Device LLM também anunciam uma), mas é o caminho para toda a biblioteca de modelos do Ollama e o uso de ferramentas.',
-          '**O Tensor G4 (Pixel 9 Pro) não expõe seu NPU para apps de terceiros.** Os seis apps rodam apenas-CPU no Pixel 9 Pro, entregando 10–18 tok/seg no Phi-4 Mini — mais lento que o resultado equivalente no Snapdragon 8 Elite.',
+          '**O Tensor G4 (Pixel 9 Pro) não expõe seu NPU para apps de terceiros.** Os seis apps rodam apenas-CPU no Pixel 9 Pro.',
           '**Maid é a escolha F-Droid / sem Google.** Sem dependência da Play Store, sem conta Google necessária e com importação GGUF direta do gerenciador de arquivos. A melhor opção para usuários de Android que evitam os serviços do Google.',
-          '**O MemoryAI é a escolha para documentos, uma memória editável ou uma criança usando o celular (adicionado depois dos benchmarks, por isso não medido aqui).** É gratuito e offline, traz Modo Criança com PIN e importação de GGUF, é de código fechado e o Google Play lista a versão 1.0.89.',
-          '**O Laria é a opção paga para ter modelos locais e endpoints na nuvem em um só app (adicionado depois dos benchmarks, por isso não medido aqui).** É de código fechado, custa US$ 3,99 na loja dos EUA (13 de dezembro de 2026), e a página do desenvolvedor mostra conteúdo de exemplo explícito.',
-          '**O Mobile LM Server é a opção para uma API no estilo OpenAI ou Ollama no celular (adicionado depois dos benchmarks, por isso não medido aqui).** Instala de graça, com anúncios e compras no app, é de código fechado, e a política de privacidade e o cartão de segurança dos dados divergem sobre a localização.',
-          '**O On Device LLM é um chat offline simples e gratuito com sete modelos integrados (adicionado depois dos benchmarks, por isso não medido aqui).** É um app na versão 1.0 com mais de 1.000 instalações, sem atualização desde 11 de setembro de 2026 e sem repositório de código público encontrado.',
+          '**O MemoryAI é a escolha para documentos, uma memória editável ou uma criança usando o celular.** É gratuito e offline, traz Modo Criança com PIN e importação de GGUF, é de código fechado e o Google Play lista a versão 1.0.89.',
+          '**O Laria é a opção paga para ter modelos locais e endpoints na nuvem em um só app.** É de código fechado, custa US$ 3,99 na loja dos EUA (13 de dezembro de 2026), e a página do desenvolvedor mostra conteúdo de exemplo explícito.',
+          '**O Mobile LM Server é a opção para uma API no estilo OpenAI ou Ollama no celular.** Instala de graça, com anúncios e compras no app, é de código fechado, e a política de privacidade e o cartão de segurança dos dados divergem sobre a localização.',
+          '**O On Device LLM é um chat offline simples e gratuito com sete modelos integrados.** É um app na versão 1.0 com mais de 1.000 instalações, sem atualização desde 11 de setembro de 2026 e sem repositório de código público encontrado.',
           '**Os limites em segundo plano do Android são o maior problema de usabilidade.** O Android encerra agressivamente os processos em segundo plano na maioria das ROMs de fabricantes (especialmente Samsung, OnePlus e Xiaomi). Os apps que fazem inferência ativa precisam estar fixados na bandeja de apps recentes ou configurados nas configurações de otimização de bateria para evitar interrupções no meio da geração.',
           '**O armazenamento de modelos é o segundo maior problema do Android.** Cada modelo GGUF ocupa 1–8 GB. A divisão do Android entre partições de armazenamento interno significa que os modelos devem ser armazenados no diretório privado do app ou em um local configurado especificamente — não em "Downloads" para a maioria dos apps.',
           '**A vantagem do Android é real: Termux e sideloading desbloqueiam ferramentas sem equivalente no iOS.** Ollama via Termux não é possível no iPhone. Os apps do F-Droid e o sideloading com ADB dão aos usuários de Android acesso a apps que o Google Play pode não oferecer.',
@@ -5646,12 +5526,10 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'Fatos rápidos',
         items: [
-          '**Dispositivos de teste:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Famílias de chipsets testadas:** Snapdragon 8 Elite, Tensor G4 (NPU não exposto a apps de terceiros), MediaTek Dimensity 9400 (especificações da APU cobertas; não é um dispositivo de teste).',
-          '**Melhor modelo para Android de 12 GB:** Phi-4 Mini (3.8B, ~2.7 GB em Q4_K_M) — roda nos seis apps nos três celulares de teste.',
+          '**Famílias de chipsets abordadas:** Snapdragon 8 Elite, Tensor G4 (NPU não exposto a apps de terceiros), MediaTek Dimensity 9400 (especificações da APU cobertas).',
+          '**Melhor modelo para Android de 12 GB:** Phi-4 Mini (3.8B, ~2.7 GB em Q4_K_M).',
           '**Melhor modelo para Android de 8 GB:** Qwen3 1.7B ou SmolLM2 1.7B — roda em todos os apps; Gemma 3 1B para dispositivos muito limitados.',
           '**RAM mínima para modelos 3B:** 6 GB de RAM do dispositivo. Abaixo de 6 GB, use modelos de 1.7B.',
-          '**Tokens/seg no S25 Ultra (Phi-4 Mini):** MLC Chat ~22 tok/seg (GPU), PocketPal AI ~16 tok/seg (CPU/Vulkan), Maid ~18 tok/seg (Vulkan), Layla ~14 tok/seg (CPU), Private AI ~13 tok/seg (CPU), Ollama Termux ~10 tok/seg (CPU).',
           '**Play Store vs F-Droid:** Layla, PocketPal AI e Private AI estão no Google Play. O MLC Chat é baixado como APK pela documentação Android da MLC. Maid está principalmente no F-Droid. Ollama via Termux requer o Termux do F-Droid.',
           '**Integração com o painel de compartilhamento (Android):** Apenas PocketPal AI e Layla gerenciam a entrada do painel de compartilhamento do Android nativamente em maio de 2026.',
         ],
@@ -5660,84 +5538,70 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'Tabela comparativa',
         content:
-          '**Velocidades de token medidas no Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) executando o Phi-4 Mini com quantização Q4_K_M.** Nenhum dos seis apps usa o NPU; a documentação Android da MLC descreve execução em GPU para o MLC Chat.',
+          '**Seis apps comparados pelo uso da GPU, suporte a NPU e perfil de usuário.** Nenhum dos seis apps usa o NPU; a documentação Android da MLC descreve execução em GPU para o MLC Chat.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'No nosso teste com o S25 Ultra, o MLC Chat liderou a velocidade de LLM local no Android rodando na GPU da Snapdragon, alcançando ~22 tok/seg no Phi-4 Mini e ~40 tok/seg no Qwen3 1.7B no Galaxy S25 Ultra — cerca de 1,6 a 2,2 vezes a velocidade no Phi-4 Mini dos apps apenas-CPU no mesmo hardware, mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024.',
+            text: 'O MLC Chat roda na GPU do celular segundo a documentação Android da MLC, mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024; o PocketPal AI é a nossa escolha editorial para a maioria dos usuários.',
           },
         ],
-        columns: ['App', 'Tokens/sec (S25 Ultra, Phi-4 Mini)', 'NPU support', 'Best for'],
+        columns: ['App', 'NPU support', 'Best for'],
         rows: [
           {
             'App': '[MLC Chat](https://llm.mlc.ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~22 tok/seg (GPU)',
             'NPU support': 'Não (GPU)',
-            'Best for': 'Usuários que priorizam a velocidade em celulares Snapdragon',
+            'Best for': 'Execução na GPU em celulares Snapdragon',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~18 tok/seg (GPU Vulkan)',
             'NPU support': 'Não (GPU via Vulkan)',
             'Best for': 'Usuários de código aberto / F-Droid, acesso GGUF completo',
           },
           {
             'App': '[Layla](https://www.layla-network.ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~14 tok/seg (CPU)',
             'NPU support': 'Não',
             'Best for': 'Iniciantes, downloads de modelos curados',
           },
           {
             'App': '[Ollama via Termux](https://ollama.com)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~10 tok/seg (CPU)',
             'NPU support': 'Não (apenas CPU na compilação padrão do Termux)',
             'Best for': 'Usuários avançados, acesso a API, uso de ferramentas',
           },
           {
             'App': '[Private AI](https://play.google.com/store/apps/details?id=us.valkon.privateai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~13 tok/seg (CPU)',
             'NPU support': 'Não',
             'Best for': 'Usuários que priorizam a privacidade',
           },
           {
             'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~16 tok/seg (CPU/Vulkan)',
             'NPU support': 'Não (GPU via Vulkan)',
             'Best for': 'A maioria dos usuários — melhor interface + ecossistema GGUF completo',
           },
           {
             'App': '[MemoryAI](/pt/power-local-llm/memoryai-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Não medido',
-            'NPU support': 'Não testado',
-            'Best for': 'Documentos, memória editável, Modo Criança (adicionado depois dos benchmarks)',
+            'NPU support': '—',
+            'Best for': 'Documentos, memória editável, Modo Criança',
           },
           {
             'App': '[Laria](/pt/power-local-llm/laria-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Não medido',
-            'NPU support': 'Não testado',
+            'NPU support': '—',
             'Best for': 'Modelos locais e endpoints na nuvem (app pago)',
           },
           {
             'App': '[Mobile LM Server](/pt/power-local-llm/chaterminal-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Não medido',
-            'NPU support': 'Não testado',
+            'NPU support': '—',
             'Best for': 'Servidor de API local no celular (anúncios, compras no app)',
           },
           {
             'App': '[On Device LLM](/pt/power-local-llm/on-device-llm-review)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': 'Não medido',
-            'NPU support': 'Não testado',
+            'NPU support': '—',
             'Best for': 'Chat offline simples (sem atualização desde 11 set 2026)',
           },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'No Pixel 9 Pro (Tensor G4), remova o MLC Chat do primeiro lugar — os seis apps rodam apenas-CPU ali, e PocketPal AI e Maid se destacam pela qualidade da interface. A vantagem de velocidade do MLC Chat não se repete no Tensor G4 nos nossos números.',
-          },
-          {
-            type: 'warning',
-            text: 'As cifras de tok/seg de Layla e Private AI são estimativas do caminho CPU para o Phi-4 Mini Q4_K_M. As velocidades reais variam com o estado térmico — a inferência sustentada em um celular quente pode cair 20–30% em relação à cifra de partida a frio.',
+            text: 'No Pixel 9 Pro (Tensor G4), coloque o PocketPal AI ou o Maid em primeiro lugar — os seis apps rodam apenas-CPU ali, então a execução na GPU do MLC Chat não se aplica.',
           },
         ],
       },
@@ -5749,25 +5613,25 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'plain-terms',
-            text: 'Escolha o MLC Chat se você tem um celular Snapdragon 8 Elite e quer a inferência mais rápida possível e aceita instalar manualmente um APK sem atualização desde setembro de 2024. Escolha o PocketPal AI se você quer o melhor app geral com o maior suporte de modelos e a interface mais refinada. Escolha Ollama via Termux se você quer uma API de IA local completa no celular e está confortável com um terminal. Escolha o Maid se você quer uma opção totalmente de código aberto, distribuída pelo F-Droid, sem dependência do Google. Escolha a Layla se você é novo em IA local e quer downloads de modelos curados. Escolha o Private AI se a privacidade de dados e as permissões mínimas são a sua principal preocupação.',
+            text: 'Escolha o MLC Chat se você tem um celular Snapdragon 8 Elite e quer inferência na GPU e aceita instalar manualmente um APK sem atualização desde setembro de 2024. Escolha o PocketPal AI se você quer o melhor app geral com o maior suporte de modelos e a interface mais refinada. Escolha Ollama via Termux se você quer uma API de IA local completa no celular e está confortável com um terminal. Escolha o Maid se você quer uma opção totalmente de código aberto, distribuída pelo F-Droid, sem dependência do Google. Escolha a Layla se você é novo em IA local e quer downloads de modelos curados. Escolha o Private AI se a privacidade de dados e as permissões mínimas são a sua principal preocupação.',
           },
         ],
         items: [
           '**Celular Snapdragon 8 Elite (S25 Ultra, OnePlus 13):** Comece com o MLC Chat somente se aceitar instalar manualmente um APK sem atualização desde setembro de 2024; caso contrário, comece com o PocketPal AI. Se você precisa de modelos que não estão na biblioteca do MLC Chat, adicione o PocketPal AI como seu segundo app — ele cobre o ecossistema GGUF completo com inferência acelerada por Vulkan.',
-          '**Pixel 9 Pro (Tensor G4):** A vantagem de velocidade do MLC Chat desaparece — o PocketPal AI é a melhor escolha pela qualidade da interface e amplitude de modelos. O MLC Chat passa para apenas-CPU no Tensor G4, perdendo sua vantagem de velocidade.',
+          '**Pixel 9 Pro (Tensor G4):** O PocketPal AI é a melhor escolha pela qualidade da interface e amplitude de modelos. O MLC Chat roda apenas-CPU no Tensor G4, então a execução na GPU não se aplica ali.',
           '**Qualquer Android, personalização em primeiro lugar:** Ollama via Termux + um front-end de chat conectado ao servidor Ollama local é a configuração mais capaz. Requer ~30 minutos de trabalho no terminal, mas dá acesso a API compatível com OpenAI, uso de ferramentas e toda a biblioteca de modelos do Ollama.',
           '**Celular sem Google / privacidade:** Maid pelo F-Droid. Funciona no GrapheneOS, CalyxOS e outras versões sem Google. Sem dependência do Play Services.',
-          '**Documentos, uma memória editável ou uma criança usando o celular:** MemoryAI (adicionado depois dos benchmarks, não medido aqui). Gratuito e offline, com Modo Criança protegido por PIN; as lojas indicam 4 GB de RAM ou mais.',
-          '**Modelos locais e endpoints na nuvem em um app pago:** Laria (adicionado depois dos benchmarks, não medido aqui). Leia antes as notas sobre conteúdo e classificação etária.',
-          '**Uma API local no estilo OpenAI ou Ollama no celular:** Mobile LM Server (adicionado depois dos benchmarks, não medido aqui). Espere anúncios e compras no app.',
-          '**Um chat offline simples e gratuito com modelos integrados:** On Device LLM (adicionado depois dos benchmarks, não medido aqui). É um app na versão 1.0 sem atualização desde 11 de setembro de 2026, então pode estar sem manutenção.',
+          '**Documentos, uma memória editável ou uma criança usando o celular:** MemoryAI. Gratuito e offline, com Modo Criança protegido por PIN; as lojas indicam 4 GB de RAM ou mais.',
+          '**Modelos locais e endpoints na nuvem em um app pago:** Laria. Leia antes as notas sobre conteúdo e classificação etária.',
+          '**Uma API local no estilo OpenAI ou Ollama no celular:** Mobile LM Server. Espere anúncios e compras no app.',
+          '**Um chat offline simples e gratuito com modelos integrados:** On Device LLM. É um app na versão 1.0 sem atualização desde 11 de setembro de 2026, então pode estar sem manutenção.',
           '**Celular com 8 GB de RAM:** Qualquer um dos seis apps com Qwen3 1.7B ou SmolLM2 1.7B. O PocketPal AI gerencia o armazenamento de modelos com mais elegância em dispositivos limitados.',
           '**Samsung Galaxy (qualquer modelo):** Esteja ciente do encerramento agressivo de processos em segundo plano da Samsung. Fixe o app de IA na bandeja de recentes e adicione-o à lista de exceções em Cuidado do dispositivo → Bateria → Apps em modo de suspensão para evitar a interrupção durante a inferência.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Se você tem um celular Snapdragon e quer principalmente chat offline, execute tanto o MLC Chat (para velocidade em sessões curtas) quanto o PocketPal AI (para trabalho mais extenso com modelos não disponíveis na biblioteca do MLC Chat). Eles coexistem perfeitamente e usam armazenamento de modelos separado.',
+            text: 'Se você tem um celular Snapdragon e quer principalmente chat offline, execute tanto o MLC Chat (para inferência na GPU em sessões curtas) quanto o PocketPal AI (para trabalho mais extenso com modelos não disponíveis na biblioteca do MLC Chat). Eles coexistem perfeitamente e usam armazenamento de modelos separado.',
           },
         ],
       },
@@ -5775,42 +5639,38 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Comparativo de chipsets: Snapdragon vs MediaTek vs Tensor',
         content:
-          '**O Snapdragon 8 Elite é o chipset mais capaz para inferência de LLM local no Android em 2026 — o MLC Chat na GPU dele deu o resultado mais rápido do nosso teste.** O Tensor G4 e o MediaTek Dimensity 9400 executam os seis apps apenas em modo CPU ou GPU Vulkan.',
+          '**O Snapdragon 8 Elite é o chipset mais capaz para inferência de LLM local no Android em 2026 — o MLC Chat pode executar modelos na GPU dele.** O Tensor G4 e o MediaTek Dimensity 9400 executam os seis apps apenas em modo CPU ou GPU Vulkan.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'No Snapdragon 8 Elite, o MLC Chat na GPU alcançou no Phi-4 Mini cerca de 1,6 a 2,2 vezes a velocidade dos apps apenas-CPU; nenhum dos seis apps usa o NPU.',
+            text: 'No Snapdragon 8 Elite, o MLC Chat executa os modelos na GPU; nenhum dos seis apps usa o NPU.',
           },
         ],
-        columns: ['Chipset', 'Found in', 'NPU for third-party apps', 'Best inference path', 'Phi-4 Mini speed (est.)'],
+        columns: ['Chipset', 'Found in', 'NPU for third-party apps', 'Best inference path', ],
         rows: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Found in': 'Galaxy S25 series, OnePlus 13, Xiaomi 15 Pro',
             'NPU for third-party apps': 'Não usado pelos seis apps',
             'Best inference path': 'GPU (MLC Chat) ou GPU Vulkan (Maid, PocketPal)',
-            'Phi-4 Mini speed (est.)': '~22 tok/seg (MLC Chat, GPU) / ~16–18 tok/seg (Vulkan)',
           },
           {
             'Chipset': 'Google Tensor G4',
             'Found in': 'Série Pixel 9',
             'NPU for third-party apps': 'Não — o Google reserva o NPU para seus próprios apps',
             'Best inference path': 'CPU (todos os apps rodam apenas-CPU)',
-            'Phi-4 Mini speed (est.)': '~10–18 tok/seg (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
             'Found in': 'Xiaomi 15 Ultra, Oppo Find X8 Pro, Vivo X200 Pro',
             'NPU for third-party apps': 'Limitado — acesso à APU da MediaTek via caminho NNAPI experimental',
             'Best inference path': 'GPU Vulkan (melhor opção para terceiros); NNAPI experimental',
-            'Phi-4 Mini speed (est.)': '~14–18 tok/seg (Vulkan) / ~12 tok/seg (CPU)',
           },
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Found in': 'Série Galaxy S24, OnePlus 12',
             'NPU for third-party apps': 'Não usado pelos seis apps',
             'Best inference path': 'GPU Vulkan ou CPU',
-            'Phi-4 Mini speed (est.)': '~12–15 tok/seg (Vulkan)',
           },
         ],
         callouts: [
@@ -5820,7 +5680,7 @@ snippetBlocks: [
           },
           {
             type: 'tip',
-            text: 'Os celulares MediaTek Dimensity 9400 se beneficiam do suporte a GPU Vulkan no Maid e no PocketPal AI. Se você tem um Xiaomi 15 Ultra ou Oppo Find X8 Pro, ative o Vulkan nas configurações do app para obter uma melhoria de velocidade de 30–40% em relação ao caminho CPU.',
+            text: 'Os celulares MediaTek Dimensity 9400 se beneficiam do suporte a GPU Vulkan no Maid e no PocketPal AI. Se você tem um Xiaomi 15 Ultra ou Oppo Find X8 Pro, ative o Vulkan nas configurações do app para usar a GPU em vez do caminho CPU.',
           },
         ],
       },
@@ -5828,10 +5688,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Aviso: o app MLC Chat não recebe atualizações desde 26 de setembro de 2024 (há mais de dois anos) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.** **O MLC Chat (Machine Learning Compilation Chat) foi o app de LLM local mais rápido para Android no nosso teste com dispositivos Snapdragon 8 Elite.** Desenvolvido pela equipe da MLC AI, ele compila modelos usando o framework MLCC, e os executa na GPU do celular; a documentação Android não descreve uso do NPU.',
+          '**⚠️ Aviso: o app MLC Chat não recebe atualizações desde 26 de setembro de 2024 (há mais de dois anos) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.** **O MLC Chat (Machine Learning Compilation Chat) é o app para Android da equipe da MLC AI para executar modelos na GPU do celular.** Desenvolvido pela equipe da MLC AI, ele compila modelos usando o framework MLCC, e os executa na GPU; a documentação Android não descreve uso do NPU.',
         items: [
           '**Biblioteca de modelos:** Curada — o MLC Chat inclui um conjunto de modelos pré-compilados otimizados para celular (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). A importação de modelos personalizados está disponível, mas requer a cadeia de ferramentas de compilação do MLC — não é um processo de um único toque.',
-          '**Uso da GPU:** roda na GPU móvel, segundo a documentação Android da MLC; nenhum caminho NPU está documentado. Medido em ~40 tok/seg para o Qwen3 1.7B e ~22 tok/seg para o Phi-4 Mini no S25 Ultra — frente a ~8–16 tok/seg apenas-CPU no mesmo hardware.',
+          '**Uso da GPU:** roda na GPU móvel, segundo a documentação Android da MLC; nenhum caminho NPU está documentado.',
           '**Qualidade da interface:** Limpa, funcional, mínima. Apenas interface de chat — sem editor de prompt do sistema, sem cartões de personagem, sem troca de múltiplos modelos. Adequada para tarefas de chat focadas, não para configuração de usuários avançados.',
           '**Painel de compartilhamento do Android:** Não suportado em maio de 2026. Não pode receber texto de outros apps via o painel de compartilhamento padrão.',
           '**Confiabilidade offline:** Excelente. Depois que um modelo é compilado e armazenado em cache, o MLC Chat não precisa de conexão de rede para conversar. O processo em segundo plano é estável em comparação com alguns apps baseados em llama.cpp.',
@@ -5841,7 +5701,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'A biblioteca de modelos do MLC Chat é curada e compilada. Se você precisa de um modelo que não está na biblioteca oficial (por exemplo, um Mistral Small com fine-tuning ou um modelo específico de domínio), o MLC Chat não pode ajudar — use o PocketPal AI ou o Maid para suporte GGUF arbitrário. O MLC Chat é uma ferramenta de velocidade, não de flexibilidade.',
+            text: 'A biblioteca de modelos do MLC Chat é curada e compilada. Se você precisa de um modelo que não está na biblioteca oficial (por exemplo, um Mistral Small com fine-tuning ou um modelo específico de domínio), o MLC Chat não pode ajudar — use o PocketPal AI ou o Maid para suporte GGUF arbitrário. O MLC Chat é uma ferramenta focada, não uma de flexibilidade.',
           },
         ],
       },
@@ -5852,7 +5712,7 @@ snippetBlocks: [
           '**Maid é o app de LLM local para Android totalmente de código aberto, com distribuição prioritária no F-Droid — construído com Flutter, usando llama.cpp como backend de inferência e distribuído sem dependência do Google Play.** Ele suporta importação direta de GGUF do gerenciador de arquivos, aceleração GPU Vulkan em dispositivos compatíveis e funciona em versões de Android sem Google (GrapheneOS, CalyxOS).',
         items: [
           '**Biblioteca de modelos:** Sem restrições. Qualquer arquivo de modelo GGUF pode ser importado via o gerenciador de arquivos do Android ou baixado via URL. Isso inclui modelos que não estão no Hugging Face ou em bibliotecas curadas de apps.',
-          '**Utilização do NPU:** Caminho GPU Vulkan em dispositivos compatíveis — sem NPU. No Snapdragon 8 Elite, o Vulkan entrega ~18 tok/seg para o Phi-4 Mini, frente a ~22 tok/seg com o MLC Chat.',
+          '**Utilização do NPU:** Caminho GPU Vulkan em dispositivos compatíveis — sem NPU.',
           '**Qualidade da interface:** Funcional, mas menos refinada que o PocketPal AI ou a Layla. Editor de prompt do sistema, controles de temperatura e gerenciamento básico do histórico de chat estão presentes. O suporte a cartões de personagem é limitado.',
           '**Painel de compartilhamento do Android:** Não suportado em maio de 2026.',
           '**Confiabilidade offline:** Excelente — a inferência baseada em llama.cpp é estável. Os limites em segundo plano de ROMs de fabricantes (Samsung, OnePlus) ainda se aplicam.',
@@ -5873,7 +5733,7 @@ snippetBlocks: [
           '**Layla é o app de LLM local para Android mais acessível para iniciantes — abstrai o gerenciamento de modelos por trás de um fluxo de download curado, não requer terminal e apresenta uma interface de chat refinada sem expor as configurações de inferência.** A contrapartida é uma seleção de modelos menor e inferência apenas-CPU.',
         items: [
           '**Biblioteca de modelos:** Curada, conjunto menor. A Layla oferece uma experiência de download gerenciada — selecione um modelo da biblioteca no app e ele baixa e configura automaticamente. A importação de GGUF personalizado não é um recurso principal.',
-          '**Utilização do NPU:** Apenas caminho CPU — sem GPU nem NPU. Assim, a Layla fica atrás dos apps com GPU no Snapdragon 8 Elite (~14 tok/seg para o Phi-4 Mini), mas à frente do Private AI e do Ollama, e é consistente em todos os chipsets de Android.',
+          '**Utilização do NPU:** Apenas caminho CPU — sem GPU nem NPU. É consistente em todos os chipsets de Android.',
           '**Qualidade da interface:** A mais alta dos seis apps para usuários de primeira viagem. Interface centrada no chat com gerenciamento claro de conversas, sem sobrecarga de configurações e troca de modelo fluida.',
           '**Painel de compartilhamento do Android:** Suportado — a Layla pode receber texto de outros apps via o painel de compartilhamento do Android, tornando-a um dos dois apps deste guia que se integram ao fluxo padrão de compartilhamento do Android.',
           '**Confiabilidade offline:** Boa. Totalmente offline depois que o modelo é baixado. Menos suscetível a encerramentos em segundo plano porque não executa um processo de servidor local (diferente do Ollama via Termux).',
@@ -5902,7 +5762,7 @@ snippetBlocks: [
         ],
         items: [
           '**Biblioteca de modelos:** Ilimitada — a biblioteca completa de modelos do Ollama está disponível via `ollama pull [nome-do-modelo]`. Este é o acesso a modelos mais amplo de qualquer app deste guia.',
-          '**Utilização do NPU:** Apenas CPU na compilação padrão do Ollama ARM64. Sem suporte a GPU Vulkan nem NPU na configuração padrão do Termux em maio de 2026. Isso faz do Ollama o mais lento em tok/seg brutos (~10 tok/seg para o Phi-4 Mini no S25 Ultra).',
+          '**Utilização do NPU:** Apenas CPU na compilação padrão do Ollama ARM64. Sem suporte a GPU Vulkan nem NPU na configuração padrão do Termux em maio de 2026.',
           '**Uso de ferramentas e chamadas de funções:** Suportado — o Ollama no Android gerencia o uso de ferramentas da mesma maneira que no desktop. Conecte qualquer frontend capaz de uso de ferramentas a localhost:11434.',
           '**Painel de compartilhamento do Android:** Não suportado diretamente. Solução: use um atalho do Termux:Widget para enviar o conteúdo da área de transferência para `ollama run [modelo]`.',
           '**Confiabilidade em segundo plano:** Problemática na Samsung e na OnePlus sem lista de exceções de otimização de bateria. Crie um atalho do Termux:Widget para `ollama serve` e fixe o Termux na bandeja de recentes. O Samsung One UI requer desativar explicitamente "Apps em modo de suspensão" para o Termux.',
@@ -5911,7 +5771,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Ollama via Termux em um celular será notavelmente mais lento que o Ollama em um desktop — ~10 tok/seg no Phi-4 Mini no S25 Ultra frente a 60+ tok/seg em uma RTX 4090. Use-o pela conveniência (API de bolso offline, consultas rápidas longe da mesa), não pelo desempenho. Para qualidade de modelos grandes no celular, a conexão remota a uma máquina doméstica rodando Ollama via Open WebUI no Chrome continua sendo a melhor opção.',
+            text: 'Ollama via Termux em um celular será notavelmente mais lento que o Ollama em um desktop. Use-o pela conveniência (API de bolso offline, consultas rápidas longe da mesa), não pelo desempenho. Para qualidade de modelos grandes no celular, a conexão remota a uma máquina doméstica rodando Ollama via Open WebUI no Chrome continua sendo a melhor opção.',
           },
           {
             type: 'tip',
@@ -5926,7 +5786,7 @@ snippetBlocks: [
           '**Private AI é um app de LLM local para Android voltado a usuários preocupados com privacidade que querem inferência no dispositivo e uma configuração simples.** Nenhuma auditoria independente do seu comportamento de rede é citada aqui; confira a seção Segurança dos dados e a lista de permissões no Google Play antes de confiar a ele textos sensíveis.',
         items: [
           '**Biblioteca de modelos:** Conjunto curado de modelos. Sem acesso a repositórios arbitrários do Hugging Face: menos flexibilidade e uma seleção mais restrita.',
-          '**Utilização do NPU:** Apenas caminho CPU. Consistente em todos os chipsets em ~13 tok/seg no Phi-4 Mini (S25 Ultra).',
+          '**Utilização do NPU:** Apenas caminho CPU. Consistente em todos os chipsets.',
           '**Qualidade da interface:** Limpa, mínima. Centrada no chat com exportação de conversas. Carece de opções de configuração avançadas (temperatura, top-p, prompts do sistema) — simplificada intencionalmente.',
           '**Painel de compartilhamento do Android:** Não suportado em maio de 2026.',
           '**Uso offline:** Feito para funcionar offline depois do download do modelo; teste em modo avião no seu celular.',
@@ -5947,7 +5807,7 @@ snippetBlocks: [
           '**O PocketPal AI é o melhor app de LLM local para Android no geral para a maioria dos usuários em 2026.** Ele combina o ecossistema completo de modelos GGUF (qualquer modelo do Hugging Face), aceleração GPU Vulkan, a interface nativa móvel mais refinada dos seis apps, suporte direto ao painel de compartilhamento do Android e correto gerenciamento do armazenamento do Android — uma combinação que nenhum outro app deste guia iguala.',
         items: [
           '**Biblioteca de modelos:** Ecossistema GGUF completo — navegue e baixe diretamente do Hugging Face dentro do app, ou importe arquivos GGUF locais. Isso cobre a mesma amplitude do Maid adicionando uma interface de descoberta curada.',
-          '**Utilização do NPU:** Caminho GPU Vulkan em dispositivos compatíveis. No Snapdragon 8 Elite, entrega ~16 tok/seg no Phi-4 Mini — atrás do MLC Chat (~22 tok/seg), mas à frente de todos os apps apenas-CPU no mesmo dispositivo.',
+          '**Utilização do NPU:** Caminho GPU Vulkan em dispositivos compatíveis.',
           '**Qualidade da interface:** A melhor interface nativa móvel dos seis apps. Navegação por gestos, gerenciamento de conversas, editor de prompt do sistema, benchmarking de modelos e um painel de configurações por modelo. Construído com React Native + llama.rn.',
           '**Painel de compartilhamento do Android:** Suportado — PocketPal AI e Layla são os únicos dois apps deste guia que se integram ao painel de compartilhamento do Android. Selecione texto em qualquer app → Compartilhar → PocketPal AI.',
           '**Confiabilidade offline:** Excelente. Sem processo de servidor em segundo plano (diferente do Ollama via Termux) — a inferência roda em processo, evitando os problemas de encerramento em segundo plano do Android que afetam as abordagens baseadas em servidor.',
@@ -5963,9 +5823,9 @@ snippetBlocks: [
       },
       memoryAI: {
         id: 'memoryai',
-        title: 'MemoryAI: chat offline com memória editável (não medido)',
+        title: 'MemoryAI: chat offline com memória editável',
         content:
-          '**MemoryAI é um app de chat gratuito e offline para Android, com perguntas sobre documentos, uma memória editável no dispositivo e um Modo Criança protegido por PIN.** Foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não fez parte dos nossos testes.',
+          '**MemoryAI é um app de chat gratuito e offline para Android, com perguntas sobre documentos, uma memória editável no dispositivo e um Modo Criança protegido por PIN.**',
         items: [
           '**Biblioteca de modelos:** os modelos são baixados dentro do app (de 0,3 a 4 GB cada) e arquivos GGUF próprios podem ser importados do Hugging Face. Usa dois motores de inferência: llama.cpp e o LiteRT do Google.',
           '**Recursos:** perguntas sobre documentos, uma memória de agente que você pode abrir, editar e apagar, voz mãos livres (segundo o manual do desenvolvedor, o ditado do Android pode funcionar online) e leitura em voz alta, compreensão de imagens com modelos de visão e um Modo Criança travado por um PIN dos responsáveis.',
@@ -5976,18 +5836,18 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Os dados acima vêm das páginas das lojas, da política de privacidade e do desenvolvedor, que revisou o nosso texto; não medimos o MemoryAI nos nossos celulares de teste. Notas completas: [análise do MemoryAI](/pt/power-local-llm/memoryai-review).',
+            text: 'Os dados acima vêm das páginas das lojas, da política de privacidade e do desenvolvedor, que revisou o nosso texto; a PromptQuorum não testou o MemoryAI. Notas completas: [análise do MemoryAI](/pt/power-local-llm/memoryai-review).',
           },
         ],
       },
       laria: {
         id: 'laria',
-        title: 'Laria: assistente pago com modelos locais e na nuvem (não medido)',
+        title: 'Laria: assistente pago com modelos locais e na nuvem',
         content:
-          '**O Laria é um assistente Android pago que combina modelos locais baixáveis com endpoints na nuvem opcionais.** Foi adicionado depois da comparação principal, por isso não está nos números de velocidade.',
+          '**O Laria é um assistente Android pago que combina modelos locais baixáveis com endpoints na nuvem opcionais.**',
         items: [
           '**Modelos e endpoints:** baixa modelos locais (Gemma, Granite, Qwen, Phi, SmolLM, Mistral e outros, em versões LiteRT, ONNX e GGUF, segundo o desenvolvedor) e também pode se conectar a endpoints na nuvem e de servidor, como OpenAI, Anthropic, Gemini, OpenRouter, Ollama e LM Studio, então nem tudo fica no celular.',
-          '**Recursos:** chat com entrada de imagem e voz. As pontuações de modelos na página do desenvolvedor vêm de seus próprios benchmarks, não dos nossos.',
+          '**Recursos:** chat com entrada de imagem e voz. As pontuações de modelos na página do desenvolvedor vêm de seus próprios benchmarks.',
           '**Preço e atualização:** instalação paga (US$ 3,99 na Play Store dos EUA em 13 de dezembro de 2026; os preços no Brasil podem variar; outros países têm preço local). Última atualização em 12 de novembro de 2026, mais de 1 mil downloads. Nenhum número de versão é divulgado.',
           '**Privacidade e conteúdo:** o aviso de privacidade do desenvolvedor diz que nada é coletado com um modelo local, mas o cartão de segurança dos dados do Play também lista a localização como possivelmente compartilhada. Código fechado. Respostas de exemplo na página de modelos do desenvolvedor incluem textos de companhia sexualmente explícitos, e o Play mostra classificação Teen.',
           '**Instalação:** Google Play Store.',
@@ -5995,15 +5855,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Os dados acima vêm da ficha do Play e das páginas do desenvolvedor; não abrimos o Laria nos nossos celulares de teste. Notas completas: [análise do Laria](/pt/power-local-llm/laria-review).',
+            text: 'Os dados acima vêm da ficha do Play e das páginas do desenvolvedor; a PromptQuorum não testou o Laria. Notas completas: [análise do Laria](/pt/power-local-llm/laria-review).',
           },
         ],
       },
       mobileLMServer: {
         id: 'mobile-lm-server',
-        title: 'Mobile LM Server: servidor de API local no seu celular (não medido)',
+        title: 'Mobile LM Server: servidor de API local no seu celular',
         content:
-          '**O Mobile LM Server (título no Play “Mobile LM Server - Local AI”) executa modelos no celular e oferece um servidor de API compatível com OpenAI e Ollama.** Foi adicionado depois da comparação principal, por isso não está nos números de velocidade.',
+          '**O Mobile LM Server (título no Play “Mobile LM Server - Local AI”) executa modelos no celular e oferece um servidor de API compatível com OpenAI e Ollama.**',
         items: [
           '**Motores e API:** motores LiteRT-LM e llama.cpp (GGUF), um servidor de API compatível com OpenAI e Ollama e roteamento híbrido opcional para a nuvem, segundo a ficha.',
           '**Custo e anúncios:** instalação gratuita, mas o Play marca “Contém anúncios” e “Compras no app”; o que as compras liberam não está documentado.',
@@ -6014,15 +5874,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Os dados acima vêm da ficha do Play e da política de privacidade do desenvolvedor; não abrimos o Mobile LM Server nos nossos celulares de teste. Notas completas: [análise do Mobile LM Server](/pt/power-local-llm/chaterminal-review).',
+            text: 'Os dados acima vêm da ficha do Play e da política de privacidade do desenvolvedor; a PromptQuorum não testou o Mobile LM Server. Notas completas: [análise do Mobile LM Server](/pt/power-local-llm/chaterminal-review).',
           },
         ],
       },
       onDeviceLLM: {
         id: 'on-device-llm',
-        title: 'On Device LLM: chat offline simples com modelos integrados (não medido)',
+        title: 'On Device LLM: chat offline simples com modelos integrados',
         content:
-          '**O On Device LLM (título no Play “Local LLM”, da Feather AI) é um app de chat Android gratuito com sete modelos integrados e uma API local opcional.** Foi adicionado depois da comparação principal, por isso não está nos números de velocidade.',
+          '**O On Device LLM (título no Play “Local LLM”, da Feather AI) é um app de chat Android gratuito com sete modelos integrados e uma API local opcional.**',
         items: [
           '**Modelos:** sete modelos integrados e um link GGUF colável; os downloads vêm do Hugging Face por padrão. O motor de inferência não é citado.',
           '**API local:** uma API opcional compatível com OpenAI na porta 11434, desativada por padrão e sem autenticação.',
@@ -6033,15 +5893,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Os dados acima vêm da ficha do Play e das páginas do desenvolvedor; não abrimos o On Device LLM nos nossos celulares de teste. Notas completas: [análise do On Device LLM](/pt/power-local-llm/on-device-llm-review).',
+            text: 'Os dados acima vêm da ficha do Play e das páginas do desenvolvedor; a PromptQuorum não testou o On Device LLM. Notas completas: [análise do On Device LLM](/pt/power-local-llm/on-device-llm-review).',
           },
         ],
       },
       conduit: {
         id: 'conduit',
-        title: 'Conduit: cliente para Open WebUI e seus próprios endpoints (não medido)',
+        title: 'Conduit: cliente para Open WebUI e seus próprios endpoints',
         content:
-          '**O Conduit é um cliente para Android e iPhone do seu próprio servidor Open WebUI que também se conecta diretamente a endpoints compatíveis com OpenAI, Ollama, OpenRouter e agentes Hermes.** Foi adicionado depois do comparativo principal, por isso não está nos números de velocidade.',
+          '**O Conduit é um cliente para Android e iPhone do seu próprio servidor Open WebUI que também se conecta diretamente a endpoints compatíveis com OpenAI, Ollama, OpenRouter e agentes Hermes.**',
         items: [
           '**Backends:** Open WebUI, LibreChat (beta), endpoints diretos compatíveis com OpenAI, Ollama, OpenRouter e agentes Hermes; só no iPhone o modelo no aparelho da Apple (iOS 26) roda no próprio celular.',
           '**Recursos:** Chat com streaming, anexos de arquivos e imagens, entrada por voz e modo de chamada de voz, widgets na tela inicial e menu de compartilhamento.',
@@ -6052,15 +5912,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Os dados acima vêm da página do Play e do site, da política de privacidade e do repositório do GitHub do desenvolvedor; não abrimos o Conduit em nossos celulares de teste. Notas completas: [análise do Conduit](/pt/power-local-llm/conduit-review).',
+            text: 'Os dados acima vêm da página do Play e do site, da política de privacidade e do repositório do GitHub do desenvolvedor; a PromptQuorum não testou o Conduit. Notas completas: [análise do Conduit](/pt/power-local-llm/conduit-review).',
           },
         ],
       },
       skales: {
         id: 'skales',
-        title: 'Skales: app de agente para desktop e celular (não medido)',
+        title: 'Skales: app de agente para desktop e celular',
         content:
-          '**O Skales é um app de agente de IA proprietário para Windows, Mac, Linux, Android e iPhone; o app para celular está disponível no Google Play.** Foi adicionado depois do comparativo principal, por isso não está na tabela comparativa nem fez parte dos nossos testes.',
+          '**O Skales é um app de agente de IA proprietário para Windows, Mac, Linux, Android e iPhone; o app para celular está disponível no Google Play.**',
         items: [
           '**O que faz:** Segundo o desenvolvedor, um agente que planeja e executa tarefas de várias etapas com ferramentas e memória, usando o modelo que você escolher. O app do celular funciona sozinho ou se emparelha com o desktop por QR code por meio de um relé criptografado de ponta a ponta, e a página mobile diz que ele também pode rodar um modelo no aparelho. Não verificamos nada disso.',
           '**Modelos:** Para o app Skales como um todo, o desenvolvedor cita um modelo de teste gratuito, suas próprias chaves de provedor, Skales Local, Ollama e LM Studio; não verificamos quais deles o app do celular suporta.',
@@ -6071,15 +5931,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Os dados acima vêm do site, do aviso de privacidade, da licença e do repositório do GitHub do desenvolvedor; não abrimos o Skales em nossos celulares de teste. Notas completas: [análise do Skales](/pt/power-local-llm/skales-review).',
+            text: 'Os dados acima vêm do site, do aviso de privacidade, da licença e do repositório do GitHub do desenvolvedor; a PromptQuorum não testou o Skales. Notas completas: [análise do Skales](/pt/power-local-llm/skales-review).',
           },
         ],
       },
       prefy: {
         id: 'prefy',
-        title: 'Prefy: espaço de agentes em beta fechado com APK para Android (não medido)',
+        title: 'Prefy: espaço de agentes em beta fechado com APK para Android',
         content:
-          '**O Prefy é um espaço de agentes multimodelo cuja versão para Android é um APK assinado ou um app web no Chrome, além de apps para Mac, Windows e Linux.** Foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não fez parte dos nossos testes.',
+          '**O Prefy é um espaço de agentes multimodelo cuja versão para Android é um APK assinado ou um app web no Chrome, além de apps para Mac, Windows e Linux.**',
         items: [
           '**O que faz:** O fabricante descreve agentes que compartilham uma memória editável, mais de 40 conectores e etapas de aprovação antes de enviar, reservar ou pagar, sincronizados com os apps de desktop e um bot do Telegram. Não verificamos nada disso.',
           '**Modelos:** O app para celular é um cliente do espaço de trabalho. O fabricante cita Claude, Codex, Gemini, Grok, Cursor (renomeado Grok Build) e Ollama local como provedores e descreve o Ollama para configurações de desktop e Linux; rodar um modelo no próprio celular não está documentado.',
@@ -6090,14 +5950,14 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Os dados acima vêm do site, da política de privacidade e do registro de mudanças do fabricante; não abrimos o Prefy em nossos celulares de teste. Notas completas: [análise do Prefy](/pt/power-local-llm/prefy-review).',
+            text: 'Os dados acima vêm do site, da política de privacidade e do registro de mudanças do fabricante; a PromptQuorum não testou o Prefy. Notas completas: [análise do Prefy](/pt/power-local-llm/prefy-review).',
           },
         ],
       },
       zero1llm: {
         id: 'zero1llm',
-        title: 'Zero1LLM: IA local com conexão ao computador (não medido)',
-        content: '**O Zero1LLM é um app de IA local proprietário cuja versão Android está no Google Play, ao lado de apps para Windows, Mac e Linux.** Foi incluído depois da comparação principal, por isso não está na tabela nem fez parte dos testes.',
+        title: 'Zero1LLM: IA local com conexão ao computador',
+        content: '**O Zero1LLM é um app de IA local proprietário cuja versão Android está no Google Play, ao lado de apps para Windows, Mac e Linux.**',
         items: [
           '**O que faz:** Segundo a ficha do Play, executa modelos compatíveis no celular, conecta-se ao Zero1LLM no Mac ou PC ou usa provedores em nuvem, com busca na web com fontes e anexos.',
           '**Preço:** O fabricante anuncia um plano gratuito com o app móvel incluído; os pagos começam em US$ 15 por mês.',
@@ -6107,15 +5967,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Os dados vêm da ficha do Play, do site e da política de privacidade do fabricante; não abrimos o Zero1LLM em nossos celulares de teste. Notas completas: [análise do Zero1LLM](/pt/power-local-llm/zero1llm-review).',
+            text: 'Os dados vêm da ficha do Play, do site e da política de privacidade do fabricante; a PromptQuorum não testou o Zero1LLM. Notas completas: [análise do Zero1LLM](/pt/power-local-llm/zero1llm-review).',
           },
         ],
       },
       kelivo: {
         id: 'kelivo',
-        title: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)',
+        title: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints',
         content:
-          '**O Kelivo é um cliente de chat para Android, iPhone e desktop que se conecta às suas próprias chaves de API e a endpoints compatíveis com OpenAI, em vez de executar modelos no celular.** Foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não fez parte dos nossos testes.',
+          '**O Kelivo é um cliente de chat para Android, iPhone e desktop que se conecta às suas próprias chaves de API e a endpoints compatíveis com OpenAI, em vez de executar modelos no celular.**',
         items: [
           '**Backends:** Suas próprias chaves de API, login com conta do ChatGPT, Grok ou Kimi Code e qualquer endpoint compatível com OpenAI, inclusive modelos auto-hospedados; o Kelivo não executa os modelos por conta própria.',
           '**Recursos:** Chat com busca na web, servidores MCP, skills, memória de longo prazo, entrada de imagens e documentos, entrada e saída de voz, e espaços de trabalho em que o modelo pode editar arquivos em um sandbox de Linux no celular.',
@@ -6132,9 +5992,9 @@ snippetBlocks: [
       },
       synaplan: {
         id: 'synaplan',
-        title: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)',
+        title: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor',
         content:
-          '**O Synaplan é um app para Android que funciona como cliente de um servidor Synaplan: [por padrão, o serviço hospedado pelo fabricante](https://docs.synaplan.com/mobile-apps), a metadist data management GmbH, ou a sua própria instância auto-hospedada.** Ele foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não foi medido nos nossos celulares de teste.',
+          '**O Synaplan é um app para Android que funciona como cliente de um servidor Synaplan: [por padrão, o serviço hospedado pelo fabricante](https://docs.synaplan.com/mobile-apps), a metadist data management GmbH, ou a sua própria instância auto-hospedada.**',
         items: [
           '**Para onde vai o seu texto:** Na configuração padrão, as conversas e os arquivos enviados vão para o serviço hospedado pelo fabricante. Você pode apontar o app para o seu próprio servidor; se o texto sai dele ou não depende então do modelo configurado ali (local via Ollama ou um provedor na nuvem). Nenhuma das duas páginas nas lojas descreve um modelo que rode no celular.',
           '**Recursos listados pela loja:** perguntas sobre os seus próprios arquivos com fontes, pastas de conhecimento, entrada por voz, conversas de voz ao vivo e geração de imagens.',
@@ -6151,9 +6011,9 @@ snippetBlocks: [
       },
       seekerclaw: {
         id: 'seekerclaw',
-        title: 'SeekerClaw: agente no celular com modelo na nuvem ou seu próprio servidor (não medido)',
+        title: 'SeekerClaw: agente no celular com modelo na nuvem ou seu próprio servidor',
         content:
-          '**O SeekerClaw é um app de código aberto para Android que executa um agente de IA no seu celular, com quem você conversa pelo Telegram ou Discord; [o modelo não roda no celular](https://github.com/sepivip/SeekerClaw#limits).** Ele foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não foi medido nos nossos celulares de teste.',
+          '**O SeekerClaw é um app de código aberto para Android que executa um agente de IA no seu celular, com quem você conversa pelo Telegram ou Discord; [o modelo não roda no celular](https://github.com/sepivip/SeekerClaw#limits).**',
         items: [
           '**Para onde vai o seu texto:** Os prompts e o contexto da conversa são enviados ao provedor de modelos escolhido (Claude, OpenAI, xAI Grok, OpenRouter) ou ao seu próprio servidor compatível com OpenAI; o README e o registro de mudanças citam o Ollama. As mensagens passam pelo Telegram ou Discord.',
           '**Ordem da configuração:** Os [passos do README](https://github.com/sepivip/SeekerClaw#get-started) começam com um provedor na nuvem e só depois adicionam um endpoint próprio nas configurações. O formulário exige uma chave de API não vazia e avisa que com http:// a chave é enviada sem criptografia. Não conectamos o app a nenhum servidor.',
@@ -6171,9 +6031,9 @@ snippetBlocks: [
       },
       jenny: {
         id: 'jenny',
-        title: 'Jenny: agente no celular cujo APK do GitHub pode usar seu próprio servidor de modelos (não medido)',
+        title: 'Jenny: agente no celular cujo APK do GitHub pode usar seu próprio servidor de modelos',
         content:
-          '**O Jenny é um agente de IA gratuito e de código aberto para Android que guarda memória e arquivos no celular; [só o APK gratuito do GitHub pode usar um servidor de modelos que você mesmo mantém](https://jenny.flagdizero.com/docs/reference/local-models/), como Ollama ou LM Studio.** O app não traz nenhum modelo. Ele foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não foi medido nos nossos celulares de teste.',
+          '**O Jenny é um agente de IA gratuito e de código aberto para Android que guarda memória e arquivos no celular; [só o APK gratuito do GitHub pode usar um servidor de modelos que você mesmo mantém](https://jenny.flagdizero.com/docs/reference/local-models/), como Ollama ou LM Studio.** O app não traz nenhum modelo.',
         items: [
           '**Duas versões, um nome:** O [app de mesmo nome no Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=pt-BR) é uma assinatura com 3 dias de teste e depois um plano mensal. Sua [política de privacidade](https://jenny.flagdizero.com/play/privacy/en/) diz que as solicitações passam pelo servidor do desenvolvedor e por um serviço de roteamento até um provedor de modelos que não retém dados.',
           '**Para onde vai o seu texto (versão do GitHub):** Com seu próprio servidor ou sua própria chave de API, o provedor de modelos escolhido recebe mensagens, resultados de ferramentas e arquivos que o agente lê. A [página de privacidade](https://jenny.flagdizero.com/privacy/) diz que não há conta nem servidor Jenny. As buscas na web vão para o Bing quando o agente usa a ferramenta de busca, e o app consulta o GitHub diariamente em busca de atualizações.',
@@ -6191,9 +6051,9 @@ snippetBlocks: [
       },
       nobodywhoChat: {
         id: 'nobodywho-chat',
-        title: 'NobodyWho Chat: chat offline que ainda envia dados de falhas (não medido)',
+        title: 'NobodyWho Chat: chat offline que ainda envia dados de falhas',
         content:
-          '**NobodyWho Chat é um app Android gratuito e de código aberto que executa no celular um modelo baixado; na loja aparece como [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** Ele foi adicionado depois da comparação principal, por isso não está na tabela, e não o medimos em nossos celulares de teste.',
+          '**NobodyWho Chat é um app Android gratuito e de código aberto que executa no celular um modelo baixado; na loja aparece como [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).**',
         items: [
           '**Modelos e recursos:** a [publicação do desenvolvedor](https://www.nobodywho.ai/posts/nobodywho-chat-app) cita Gemma 4, Ministral, Granite, LFM e Qwen entre os modelos baixados dentro do app. O desenvolvedor também descreve entrada de imagem e áudio em modelos multimodais, recursos de voz e chamada de ferramentas em alguns modelos. A lista de modelos lida pelo app oferecia, na consulta, modelos de chat de cerca de 0,5 a 3,8 GB.',
           '**Para onde vai o seu texto:** segundo a [política de privacidade](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), as conversas são processadas e armazenadas no celular. Relatórios anônimos de falhas e dados de desempenho de uma amostra de sessões vão para o serviço de diagnóstico Sentry; incluem o tipo de erro, a versão do app e do sistema, o modelo do aparelho e o nome do modelo, não as suas mensagens. A política não descreve nenhuma opção para desativar esses relatórios. O Google Play informa que dados sobre o app e de desempenho são coletados e podem ser compartilhados.',
@@ -6211,9 +6071,9 @@ snippetBlocks: [
       },
       privateAiModels: {
         id: 'private-ai-models',
-        title: 'Private AI Models (antes Personal LLM): chat offline com anúncios na versão grátis (não medido)',
+        title: 'Private AI Models (antes Personal LLM): chat offline com anúncios na versão grátis',
         content:
-          '**O Private AI Models, antes Personal LLM, é um app gratuito para Android que, segundo o desenvolvedor, roda modelos abertos no próprio celular; ele é oferecido no [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** A versão grátis exibe anúncios. Foi incluído depois da comparação principal, por isso não está na tabela e não o medimos nos nossos celulares de teste.',
+          '**O Private AI Models, antes Personal LLM, é um app gratuito para Android que, segundo o desenvolvedor, roda modelos abertos no próprio celular; ele é oferecido no [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** A versão grátis exibe anúncios.',
         items: [
           '**Modelos e recursos:** o [site oficial](https://llm.chinesepowered.com/) e as páginas das lojas citam Qwen 3.5, Gemma 4, GLM 4.6V Flash e Ministral 3 no catálogo, além do carregamento de qualquer arquivo GGUF por URL. Também descrevem a busca no celular em arquivos PDF, de texto ou Markdown anexados, entrada de imagens com um arquivo complementar, leitura em voz alta no aparelho e um teste de velocidade integrado.',
           '**Para onde vai o seu texto:** segundo a [política de privacidade (em inglês)](https://llm.chinesepowered.com/privacy.html), as conversas ficam no aparelho e não são coletadas; a exceção citada é uma resposta que você decida denunciar. Os modelos são baixados do Hugging Face ou do ModelScope, que veem seu endereço IP. Contagens anônimas de eventos e mensagens de erro filtradas vão para a PostHog e podem ser desligadas nas configurações; a RevenueCat trata o registro de compras.',
@@ -6251,7 +6111,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Não dependa do comportamento em segundo plano padrão do Android para nenhum app de LLM local. Em dispositivos Samsung e OnePlus, a política padrão interromperá as sessões de inferência longas (>2 minutos) a menos que você adicione explicitamente o app à lista de exceções nas configurações de otimização de bateria. Essa é a causa número um dos relatos de "o app parou no meio da resposta" para todos os apps deste guia.',
+            text: 'Não dependa do comportamento em segundo plano padrão do Android para nenhum app de LLM local. Em dispositivos Samsung e OnePlus, a política padrão interromperá as sessões de inferência longas a menos que você adicione explicitamente o app à lista de exceções nas configurações de otimização de bateria. Essa é uma causa comum dos relatos de "o app parou no meio da resposta" para todos os apps deste guia.',
           },
         ],
       },
@@ -6311,8 +6171,8 @@ snippetBlocks: [
         content: '**A maioria das falhas com apps de LLM local no Android vem de quatro erros evitáveis.**',
         items: [
           '**Instalar o Termux pela Play Store.** A versão da Play Store do Termux está desatualizada (o Termux parou de atualizá-la em 2020). A compilação atual mantida está no F-Droid. `pkg install curl` e `pkg install ollama` falham na versão do Termux da Play Store.',
-          '**Esperar velocidades de Snapdragon em um celular Pixel.** O NPU Tensor G4 do Google não é acessível a apps de terceiros. Os seis apps rodam apenas-CPU em todos os modelos Pixel. A vantagem de velocidade do MLC Chat foi medida no Snapdragon 8 Elite e não se transfere para o Pixel.',
-          '**Pular a lista de exceções de otimização de bateria na Samsung.** Os celulares Galaxy encerram os processos em segundo plano agressivamente. Uma geração que dure mais de 90 segundos provavelmente será interrompida pela política de encerramento em segundo plano a menos que o Termux ou o app de LLM estejam explicitamente na lista de exceções.',
+          '**Esperar velocidades de Snapdragon em um celular Pixel.** O NPU Tensor G4 do Google não é acessível a apps de terceiros. Os seis apps rodam apenas-CPU em todos os modelos Pixel.',
+          '**Pular a lista de exceções de otimização de bateria na Samsung.** Os celulares Galaxy encerram os processos em segundo plano agressivamente. Uma geração longa pode ser interrompida pela política de encerramento em segundo plano a menos que o Termux ou o app de LLM estejam explicitamente na lista de exceções.',
           '**Baixar modelos grandes demais para o dispositivo.** Um modelo 7B Q4_K_M (~4.7 GB) requer ~6 GB de RAM disponível. Em um celular de 12 GB com a sobrecarga do sistema, isso é apertado. Em um celular de 8 GB, ele encerrará o app por OOM no meio da geração. Use o Phi-4 Mini (3.8B, ~2.7 GB) em dispositivos de 10–12 GB; com 8 GB fica apertado, então use ali e abaixo o Qwen3 1.7B (~1.1 GB).',
           '**Presumir que o armazenamento em Downloads é acessível.** A maioria dos apps de LLM local armazena arquivos de modelos em armazenamento privado do app (`/data/user/0/[pacote-do-app]/`), que não é navegável pelo gerenciador de arquivos sem root. Se você baixar um GGUF para a pasta Downloads esperando que o app o encontre, ele não o fará — use a função de importação integrada do app ou aponte para o caminho correto nas configurações.',
           '**Executar dois apps de inferência simultaneamente.** Cada app carrega o modelo na RAM. Dois modelos de 3B em um celular de 12 GB deixam ~5 GB para o sistema operacional, o que dispara encerramentos. Se você usa tanto o MLC Chat quanto o PocketPal AI, feche um antes de abrir o outro.',
@@ -6339,7 +6199,7 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Um Pixel 9 Pro consegue executar um modelo de 7B?',
-            a: 'Sim, o Pixel 9 Pro tem 16 GB de RAM — margem suficiente para executar um modelo 7B Q4_K_M (~4.7 GB de peso do modelo) com RAM do sistema ainda disponível. A velocidade é ~8–10 tok/seg nesse tamanho (apenas-CPU no Tensor G4). Use o PocketPal AI ou o Maid com um GGUF de 7B para este caso de uso. Para velocidade de conversa em tempo real, fique com o Phi-4 Mini (3.8B, ~10–18 tok/seg) no Pixel 9 Pro.',
+            a: 'Sim, o Pixel 9 Pro tem 16 GB de RAM — margem suficiente para executar um modelo 7B Q4_K_M (~4.7 GB de peso do modelo) com RAM do sistema ainda disponível. No Tensor G4 ele roda apenas na CPU. Use o PocketPal AI ou o Maid com um GGUF de 7B para este caso de uso. Para uma conversa fluida no Pixel 9 Pro, fique com o Phi-4 Mini (3.8B), que é menor.',
           },
           {
             q: 'Esses apps usam o NPU da Snapdragon?',
@@ -6347,7 +6207,7 @@ snippetBlocks: [
           },
           {
             q: 'Posso executar IA local em um Samsung Galaxy S22?',
-            a: 'Sim, em variantes com 8 GB de RAM. O Galaxy S22 roda o Snapdragon 8 Gen 1 (ou Exynos 2200 em algumas regiões). PocketPal AI e Maid com Qwen3 1.7B ou SmolLM2 1.7B funcionam a ~8–12 tok/seg. O Phi-4 Mini (3.8B) é viável, mas apertado com 8 GB de RAM — feche todos os outros apps primeiro. O APK de demonstração da MLC é compilado para o Snapdragon 8 Gen 2, então o MLC Chat não é verificado no Snapdragon 8 Gen 1.',
+            a: 'Sim, em variantes com 8 GB de RAM. O Galaxy S22 roda o Snapdragon 8 Gen 1 (ou Exynos 2200 em algumas regiões). PocketPal AI e Maid com Qwen3 1.7B ou SmolLM2 1.7B são a escolha prática. O Phi-4 Mini (3.8B) é viável, mas apertado com 8 GB de RAM — feche todos os outros apps primeiro. O APK de demonstração da MLC é compilado para o Snapdragon 8 Gen 2, então o MLC Chat não é verificado no Snapdragon 8 Gen 1.',
           },
           {
             q: 'Preciso fazer root no meu celular para IA local?',
@@ -6400,14 +6260,14 @@ snippetBlocks: [
           '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) — artigo de autoridade sobre modelos: quais modelos de peso aberto usar em todas as configurações de hardware.',
           '[Melhores alternativas de código aberto ao ChatGPT Plus](/pt/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat e Jan: comparação de recursos com o ChatGPT Plus.',
           '[Melhor modelo Qwen para programação](/pt/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder no Android via Termux + Ollama: viabilidade e configuração.',
-          '[Escolhas rápidas de apps LLM para Android](/pt/prompt-bites/best-local-llm-apps-android) — só quer saber qual app instalar? Comparação rápida sem benchmarks.',
+          '[Escolhas rápidas de apps LLM para Android](/pt/prompt-bites/best-local-llm-apps-android) — só quer saber qual app instalar? Comparação rápida.',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Os melhores apps de LLM local para Android em 2026: 6 apps comparados em celulares reais',
+      headline: 'Os melhores apps de LLM local para Android em 2026: 6 apps comparados',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-llm-apps-android',
@@ -6438,14 +6298,14 @@ snippetBlocks: [
     dateModified: '2026-12-22',
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
-    title: 'أفضل تطبيقات النماذج اللغوية المحلية لنظام ⁨Android⁩ في ⁨2026⁩: مقارنة ⁨6⁩ تطبيقات على هواتف حقيقية',
+    title: 'أفضل تطبيقات النماذج اللغوية المحلية لنظام ⁨Android⁩ في ⁨2026⁩: مقارنة ⁨6⁩ تطبيقات',
     seoTitle: '⁨LLMs⁩ محلية على ⁨Android 2026⁩: الأداء و⁨GPU⁩ والإعداد',
     intro:
-      '**في اختبارنا على Galaxy S25 Ultra كان MLC Chat أسرع تطبيق LLM محلي لنظام Android — إذ يعمل على وحدة معالجة الرسوميات (GPU) في Galaxy S25 Ultra وOnePlus 13 ليصل إلى ~40 رمز/ث على Qwen3 1.7B، مقارنةً بـ 8–16 رمز/ث للتطبيقات المعتمدة على المعالج فقط على الجهاز ذاته. غير أنّ ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024، لذا يُفضَّل اعتباره خيارًا للسرعة لا تطبيقًا شاملًا. يُعدّ PocketPal AI أفضل تطبيق متوازن لمعظم المستخدمين: يدعم أي نموذج GGUF، ويمتلك واجهة مستخدم أصلية مصقولة، ويتعامل مع تخزين Android بشكل صحيح. برنامج Ollama عبر Termux هو مسار المستخدمين المتقدمين — المنظومة الكاملة لـ Ollama (جميع النماذج، وواجهة برمجية متوافقة مع OpenAI، واستخدام الأدوات) على هاتفك، بتكلفة إعداد عبر الطرفية. Maid هو الخيار المفضل لمحبي المصدر المفتوح: موزَّع عبر F-Droid، يعمل دون اتصال كامل، بلا اعتماد على Play Store، ويدعم استيراد GGUF مباشرة. Layla هو الخيار الملائم للمبتدئين مع مجموعة نماذج منتقاة. يستهدف Private AI المهتمين بالخصوصية بإعداد بسيط غير تقني. يمتلك مستخدمو Android ميزة حاسمة على iPhone: التحميل الجانبي وTermux والقدرة على التثبيت من F-Droid تتيح الوصول إلى أدوات غير متاحة على نظام iOS.** ستة تطبيقات Android تشغّل النماذج اللغوية الكبيرة بالكامل دون اتصال بالإنترنت في 2026: MLC Chat وMaid وLayla وOllama عبر Termux وPrivate AI وPocketPal AI. تتفاوت هذه التطبيقات في استخدام وحدة معالجة الرسوميات (GPU) واتساع مكتبة النماذج والتكامل مع Android — ويعتمد الاختيار الأمثل على أولويتك: السرعة (MLC Chat على GPU) أو أقصى مرونة في النماذج (Ollama عبر Termux) أو واجهة مستخدم أصلية مصقولة (Layla أو PocketPal AI). يقارن هذا الدليل التطبيقات الستة على Samsung Galaxy S25 Ultra (Snapdragon 8 Elite) وPixel 9 Pro (Tensor G4) وOnePlus 13 (Snapdragon 8 Elite)، مع تغطية الاستدلال على Snapdragon مقابل MediaTek مقابل Tensor G4، وواقع تشرذم Android، وكيفية تعامل كل تطبيق مع التخزين وحدود الخلفية وقائمة المشاركة في Android. أُضيف MemoryAI بعد المقارنة الرئيسية ولم يُقَس. أُضيفت Laria وMobile LM Server وOn Device LLM لاحقاً ولم تُقَس هي الأخرى.',
+      '**بحسب وثائق Android من MLC، يشغّل MLC Chat النماذج على وحدة معالجة الرسوميات (GPU) في هواتف Android المدعومة. غير أنّ ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024، لذا يُفضَّل اعتباره خيارًا للتشغيل على GPU لا تطبيقًا شاملًا. يُعدّ PocketPal AI أفضل تطبيق متوازن لمعظم المستخدمين: يدعم أي نموذج GGUF، ويمتلك واجهة مستخدم أصلية مصقولة، ويتعامل مع تخزين Android بشكل صحيح. برنامج Ollama عبر Termux هو مسار المستخدمين المتقدمين — المنظومة الكاملة لـ Ollama (جميع النماذج، وواجهة برمجية متوافقة مع OpenAI، واستخدام الأدوات) على هاتفك، بتكلفة إعداد عبر الطرفية. Maid هو الخيار المفضل لمحبي المصدر المفتوح: موزَّع عبر F-Droid، يعمل دون اتصال كامل، بلا اعتماد على Play Store، ويدعم استيراد GGUF مباشرة. Layla هو الخيار الملائم للمبتدئين مع مجموعة نماذج منتقاة. يستهدف Private AI المهتمين بالخصوصية بإعداد بسيط غير تقني. يمتلك مستخدمو Android ميزة حاسمة على iPhone: التحميل الجانبي وTermux والقدرة على التثبيت من F-Droid تتيح الوصول إلى أدوات غير متاحة على نظام iOS.** ستة تطبيقات Android تشغّل النماذج اللغوية الكبيرة بالكامل دون اتصال بالإنترنت في 2026: MLC Chat وMaid وLayla وOllama عبر Termux وPrivate AI وPocketPal AI. تتفاوت هذه التطبيقات في استخدام وحدة معالجة الرسوميات (GPU) واتساع مكتبة النماذج والتكامل مع Android — ويعتمد الاختيار الأمثل على أولويتك: التشغيل على GPU (MLC Chat) أو أقصى مرونة في النماذج (Ollama عبر Termux) أو واجهة مستخدم أصلية مصقولة (Layla أو PocketPal AI). يقارن هذا الدليل التطبيقات الستة وفق ميزاتها الموثّقة، مع تغطية الاستدلال على Snapdragon مقابل MediaTek مقابل Tensor G4، وواقع تشرذم Android، وكيفية تعامل كل تطبيق مع التخزين وحدود الخلفية وقائمة المشاركة في Android.',
     metaDescription:
-      'أداء النماذج اللغوية المحلية فعلياً على Android 2026: قياسات على S25 Ultra وPixel 9 Pro. سرعات GPU ودعم GGUF وحدود RAM. 6 تطبيقات.',
+      'تشغيل النماذج اللغوية المحلية على Android في 2026: استخدام GPU ودعم GGUF وحدود RAM. مقارنة 6 تطبيقات وفق ميزاتها الموثّقة.',
     twitterDescription:
-      'الذكاء الاصطناعي المحلي على Android في 2026: يبلغ MLC Chat ~40 رمز/ث على GPU من Snapdragon. يوفر Maid وصولاً كاملاً إلى GGUF. برنامج Ollama عبر Termux هو مسار المستخدمين المتقدمين. مقارنة كاملة لـ 6 تطبيقات على S25 Ultra وPixel 9 Pro وOnePlus 13.',
+      'الذكاء الاصطناعي المحلي على Android في 2026: PocketPal AI لمعظم المستخدمين، وMaid لملفات GGUF، وOllama عبر Termux للمتقدمين، وMLC Chat للتشغيل على GPU (بلا تحديث للتطبيق منذ 2024).',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -6477,20 +6337,20 @@ snippetBlocks: [
       'ذكاء اصطناعي دون إنترنت Android',
     ],
     leadAnswerBlock:
-      '**PocketPal AI هو أفضل تطبيق LLM محلي لمعظم مستخدمي Android: أي نموذج GGUF وواجهة مصقولة وتعامل سليم مع التخزين. كان MLC Chat الأسرع في اختبارنا على Snapdragon 8 Elite، لكن ⚠️ التطبيق لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عامين) وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه (متاح كملف APK فقط بحسب وثائق MLC). تُقارَن ستة تطبيقات على هواتف حقيقية؛ أما التطبيقات الأخرى المذكورة أدناه فلم تُقَس.**',
+      '**PocketPal AI هو أفضل تطبيق LLM محلي لمعظم مستخدمي Android: أي نموذج GGUF وواجهة مصقولة وتعامل سليم مع التخزين. يعمل MLC Chat على GPU الهاتف، لكن ⚠️ التطبيق لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عامين) وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه (متاح كملف APK فقط بحسب وثائق MLC). تُقارَن ستة تطبيقات وفق ميزاتها الموثّقة؛ ولم تقِس PromptQuorum أداءها. هذه الاختيارات تحريرية.**',
     quickAnswerTop: {
       ar: {
         question: 'ما هو أفضل تطبيق لتشغيل الذكاء الاصطناعي المحلي على Android في 2026؟',
         answer:
-          'في اختباراتنا كان MLC Chat الأسرع على أجهزة Snapdragon 8 Elite (S25 Ultra وOnePlus 13) بتشغيله على GPU (~40 رمز/ث على Qwen3 1.7B)، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024. PocketPal AI هو الخيار الأفضل بشكل عام لمعظم المستخدمين: دعم واسع لـ GGUF وواجهة مصقولة وإدارة صحيحة لتخزين Android. برنامج Ollama عبر Termux يوفر المنظومة الكاملة لـ Ollama بما في ذلك استخدام الأدوات وواجهة برمجية متوافقة مع OpenAI. على Pixel 9 Pro (Tensor G4)، لا يوجد هنا مسار NPU للتطبيقات الخارجية — يعمل MLC Chat وPocketPal AI كلاهما بالمعالج فقط هناك، بسرعة ~10–18 رمز/ث على Phi-4 Mini.',
+          'PocketPal AI هو الخيار الأفضل بشكل عام لمعظم المستخدمين: دعم واسع لـ GGUF وواجهة مصقولة وإدارة صحيحة لتخزين Android. بحسب وثائق Android من MLC، يشغّل MLC Chat النماذج على GPU الهاتف، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024. برنامج Ollama عبر Termux يوفر المنظومة الكاملة لـ Ollama بما في ذلك استخدام الأدوات وواجهة برمجية متوافقة مع OpenAI. على Pixel 9 Pro (Tensor G4)، لا يوجد هنا مسار NPU للتطبيقات الخارجية — يعمل MLC Chat وPocketPal AI كلاهما بالمعالج فقط هناك.',
         bullets: [
-          'MLC Chat — الأسرع في اختبارنا على Snapdragon 8 Elite على GPU: ~40 رمز/ث (Qwen3 1.7B) على Galaxy S25 Ultra. متاح كملف APK فقط، دون تحديث للتطبيق منذ 26 سبتمبر 2024.',
+          'MLC Chat — يشغّل النماذج على GPU الهاتف بحسب وثائق Android من MLC. متاح كملف APK فقط، دون تحديث للتطبيق منذ 26 سبتمبر 2024.',
           'PocketPal AI — الأفضل عموماً: دعم GGUF وواجهة مصقولة وتخزين Android صحيح وتكامل مع Hugging Face.',
           'Ollama عبر Termux — الأفضل للمستخدمين المتقدمين: منظومة Ollama الكاملة واستخدام الأدوات وواجهة برمجية متوافقة مع OpenAI على الجهاز.',
           'Maid — الخيار الأمثل للمصدر المفتوح: توزيع F-Droid، بلا اعتماد على Google Play، استيراد GGUF مباشر عبر مدير الملفات.',
           'Layla — الأفضل للمبتدئين: تنزيل نماذج منتقاة وإعداد بسيط بلا طرفية.',
           'Private AI — موجّه للمهتمين بالخصوصية: دردشة على الجهاز وإعداد بسيط.',
-          'على Tensor G4 (Pixel 9): NPU غير مكشوف للتطبيقات الخارجية — التطبيقات الستة تعمل بالمعالج فقط بسرعة 10–18 رمز/ث على Phi-4 Mini.',
+          'على Tensor G4 (Pixel 9): NPU غير مكشوف للتطبيقات الخارجية — التطبيقات الستة تعمل بالمعالج فقط.',
           'ميزة Android: Termux وF-Droid والتحميل الجانبي تفتح أدوات غير متاحة على iOS — برنامج Ollama عبر Termux لا مكافئ له على iPhone.',
         ],
         updatedDate: '2026-12-22',
@@ -6508,20 +6368,20 @@ snippetBlocks: [
       { label: 'Ollama عبر Termux', anchor: '#ollama-termux' },
       { label: 'Private AI', anchor: '#private-ai' },
       { label: 'PocketPal AI', anchor: '#pocketpal-ai' },
-      { label: 'MemoryAI: دردشة دون اتصال بذاكرة قابلة للتعديل (لم يُقَس)', anchor: '#memoryai' },
-      { label: 'Laria: مساعد مدفوع بنماذج محلية وسحابية (لم يُقَس)', anchor: '#laria' },
-      { label: 'Mobile LM Server: خادم API محلي على هاتفك (لم يُقَس)', anchor: '#mobile-lm-server' },
-      { label: 'On Device LLM: دردشة بسيطة دون اتصال بنماذج مدمجة (لم يُقَس)', anchor: '#on-device-llm' },
-      { label: 'Conduit: عميل لـ Open WebUI ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#conduit' },
-      { label: 'Skales: تطبيق وكيل لسطح المكتب والهاتف (لم يُقَس)', anchor: '#skales' },
-      { label: 'Prefy: مساحة وكلاء في نسخة تجريبية مغلقة مع APK لنظام Android (لم يُقَس)', anchor: '#prefy' },
-      { label: 'Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب (لم يُقَس)', anchor: '#zero1llm' },
-      { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#kelivo' },
-      { label: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)', anchor: '#synaplan' },
-      { label: 'SeekerClaw: وكيل على الهاتف بنموذج سحابي أو بخادمك الخاص (لم يُقَس)', anchor: '#seekerclaw' },
-      { label: 'Jenny: وكيل على الهاتف يمكن لملف APK من GitHub فيه استخدام خادم نماذجك (لم يُقَس)', anchor: '#jenny' },
-      { label: 'NobodyWho Chat: دردشة دون اتصال ترسل مع ذلك بيانات الأعطال (لم يُقَس)', anchor: '#nobodywho-chat' },
-      { label: 'Private AI Models (سابقًا Personal LLM): محادثة دون اتصال مع إعلانات في النسخة المجانية (دون قياس)', anchor: '#private-ai-models' },
+      { label: 'MemoryAI: دردشة دون اتصال بذاكرة قابلة للتعديل', anchor: '#memoryai' },
+      { label: 'Laria: مساعد مدفوع بنماذج محلية وسحابية', anchor: '#laria' },
+      { label: 'Mobile LM Server: خادم API محلي على هاتفك', anchor: '#mobile-lm-server' },
+      { label: 'On Device LLM: دردشة بسيطة دون اتصال بنماذج مدمجة', anchor: '#on-device-llm' },
+      { label: 'Conduit: عميل لـ Open WebUI ونقاط النهاية الخاصة بك', anchor: '#conduit' },
+      { label: 'Skales: تطبيق وكيل لسطح المكتب والهاتف', anchor: '#skales' },
+      { label: 'Prefy: مساحة وكلاء في نسخة تجريبية مغلقة مع APK لنظام Android', anchor: '#prefy' },
+      { label: 'Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب', anchor: '#zero1llm' },
+      { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك', anchor: '#kelivo' },
+      { label: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص', anchor: '#synaplan' },
+      { label: 'SeekerClaw: وكيل على الهاتف بنموذج سحابي أو بخادمك الخاص', anchor: '#seekerclaw' },
+      { label: 'Jenny: وكيل على الهاتف يمكن لملف APK من GitHub فيه استخدام خادم نماذجك', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: دردشة دون اتصال ترسل مع ذلك بيانات الأعطال', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (سابقًا Personal LLM): محادثة دون اتصال مع إعلانات في النسخة المجانية', anchor: '#private-ai-models' },
       { label: 'تشرذم Android: التخزين والذاكرة وحدود الخلفية', anchor: '#android-fragmentation' },
       { label: 'التكامل مع قائمة المشاركة في Android', anchor: '#share-sheet' },
       { label: 'مسارات التحميل الجانبي وTermux', anchor: '#sideload-paths' },
@@ -6532,21 +6392,21 @@ snippetBlocks: [
       { label: 'قراءات ذات صلة', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'يتناول عرض الشرائح أدناه: مقارنة 6 تطبيقات LLM محلية لنظام Android على 3 هواتف حقيقية (Galaxy S25 Ultra وPixel 9 Pro وOnePlus 13)، وجدول سرعات (MLC Chat ~40 رمز/ث على GPU من Snapdragon، وPocketPal AI ~16 رمز/ث)، ومقارنة الشرائح (Snapdragon 8 Elite مقابل Tensor G4 مقابل MediaTek Dimensity 9400)، ودليل اختيار التطبيق حسب حالة الاستخدام، وحلول لحدود الخلفية في Android، و6 أخطاء شائعة يجب تجنبها. نزّل ملف PDF كبطاقة مرجعية للذكاء الاصطناعي المحلي على Android.',
+    gammaDescription: 'يتناول عرض الشرائح أدناه: مقارنة 6 تطبيقات LLM محلية لنظام Android وفق ميزاتها الموثّقة، ومقارنة الشرائح (Snapdragon 8 Elite مقابل Tensor G4 مقابل MediaTek Dimensity 9400)، ودليل اختيار التطبيق حسب حالة الاستخدام، وحلول لحدود الخلفية في Android، و6 أخطاء شائعة يجب تجنبها. نزّل ملف PDF كبطاقة مرجعية للذكاء الاصطناعي المحلي على Android.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**كان MLC Chat الرائد في السرعة في اختبارنا على Snapdragon 8 Elite.** يوفر التشغيل على GPU ‏~40 رمز/ث على Qwen3 1.7B و~22 رمز/ث على Phi-4 Mini على Galaxy S25 Ultra — أي نحو 1.6 إلى 2.2 ضعف سرعة تطبيقات المعالج فقط على Phi-4 Mini على الجهاز ذاته. ولم يتلقَّ التطبيق نفسه أي تحديث منذ 26 سبتمبر 2024.',
+          '**MLC Chat هو الخيار للتشغيل على GPU في هواتف Snapdragon.** يشغّل النماذج على GPU الهاتف بحسب وثائق Android من MLC. ولم يتلقَّ التطبيق نفسه أي تحديث منذ 26 سبتمبر 2024.',
           '**PocketPal AI هو الخيار الأفضل بشكل عام لمعظم مستخدمي Android.** يدعم منظومة GGUF الكاملة، ويتكامل مع Hugging Face لتنزيل النماذج، ويدير تخزين Android بشكل صحيح، ويمتلك أكثر واجهات المستخدم الأصلية للهاتف صقلاً بين التطبيقات الستة.',
           '**يوفّر Ollama عبر Termux على Android منظومة Ollama الكاملة وواجهة برمجية محلية متوافقة مع OpenAI.** وهو ليس التطبيق الوحيد هنا الذي يقدّم واجهة محلية (يذكر Mobile LM Server وOn Device LLM واجهة أيضاً)، لكنه الطريق إلى مكتبة نماذج Ollama كاملة واستخدام الأدوات.',
-          '**Tensor G4 (Pixel 9 Pro) لا يكشف NPU للتطبيقات الخارجية.** التطبيقات الستة تعمل بالمعالج فقط على Pixel 9 Pro بسرعة 10–18 رمز/ث على Phi-4 Mini — أبطأ من النتيجة المكافئة على Snapdragon 8 Elite.',
+          '**Tensor G4 (Pixel 9 Pro) لا يكشف NPU للتطبيقات الخارجية.** التطبيقات الستة تعمل بالمعالج فقط على Pixel 9 Pro.',
           '**Maid هو الخيار الأمثل لمستخدمي F-Droid / بلا Google.** لا اعتماد على Play Store، ولا حاجة لحساب Google، واستيراد GGUF مباشر من مدير الملفات. الخيار الأنسب لمستخدمي Android الذين يتجنبون خدمات Google.',
-          '**MemoryAI خيار للمستندات أو لذاكرة قابلة للتعديل أو لطفل يستخدم الهاتف (أُضيف بعد اختبارات الأداء، لذلك لم يُقَس هنا).** وهو مجاني ويعمل دون اتصال، ويضيف وضع أطفال برمز PIN واستيراد GGUF، ومغلق المصدر، وتُدرج Google Play الإصدار 1.0.89.',
-          '**Laria هو الخيار المدفوع لمن يريد نماذج محلية ونقاط نهاية سحابية في تطبيق واحد (أُضيف بعد اختبارات الأداء، لذلك لم يُقَس هنا).** وهو مغلق المصدر ويكلّف 3.99 دولار في المتجر الأمريكي (13 ديسمبر 2026)، وتعرض صفحة المطوّر محتوى نموذجياً صريحاً.',
-          '**Mobile LM Server خيار لمن يريد API بأسلوب OpenAI أو Ollama على الهاتف (أُضيف بعد اختبارات الأداء، لذلك لم يُقَس هنا).** تثبيته مجاني مع إعلانات ومشتريات داخل التطبيق، وهو مغلق المصدر، وتختلف سياسة الخصوصية وبطاقة أمان البيانات في شأن الموقع.',
-          '**On Device LLM دردشة بسيطة ومجانية دون اتصال بسبعة نماذج مدمجة (أُضيف بعد اختبارات الأداء، لذلك لم يُقَس هنا).** وهو تطبيق بإصدار 1.0 وأكثر من 1000 تثبيت، بلا تحديث منذ 11 سبتمبر 2026، ولم يُعثر له على مستودع شيفرة عام.',
+          '**MemoryAI خيار للمستندات أو لذاكرة قابلة للتعديل أو لطفل يستخدم الهاتف.** وهو مجاني ويعمل دون اتصال، ويضيف وضع أطفال برمز PIN واستيراد GGUF، ومغلق المصدر، وتُدرج Google Play الإصدار 1.0.89.',
+          '**Laria هو الخيار المدفوع لمن يريد نماذج محلية ونقاط نهاية سحابية في تطبيق واحد.** وهو مغلق المصدر ويكلّف 3.99 دولار في المتجر الأمريكي (13 ديسمبر 2026)، وتعرض صفحة المطوّر محتوى نموذجياً صريحاً.',
+          '**Mobile LM Server خيار لمن يريد API بأسلوب OpenAI أو Ollama على الهاتف.** تثبيته مجاني مع إعلانات ومشتريات داخل التطبيق، وهو مغلق المصدر، وتختلف سياسة الخصوصية وبطاقة أمان البيانات في شأن الموقع.',
+          '**On Device LLM دردشة بسيطة ومجانية دون اتصال بسبعة نماذج مدمجة.** وهو تطبيق بإصدار 1.0 وأكثر من 1000 تثبيت، بلا تحديث منذ 11 سبتمبر 2026، ولم يُعثر له على مستودع شيفرة عام.',
           '**حدود الخلفية في Android هي المشكلة الأكبر في قابلية الاستخدام.** يُنهي Android عمليات الخلفية بعدوانية في معظم نسخ المصنّعين (خاصة Samsung وOnePlus وXiaomi). التطبيقات التي تُجري استدلالاً نشطاً تحتاج إلى تثبيتها في درج التطبيقات الأخيرة أو إعدادها في إعدادات تحسين البطارية لتجنب انقطاع التوليد.',
           '**تخزين النماذج هو المشكلة الثانية الأكبر على Android.** كل نموذج GGUF يستهلك 1–8 غيغابايت. تشرذم Android بين أقسام التخزين الداخلي يعني أن النماذج يجب تخزينها في الدليل الخاص بالتطبيق أو في موقع مُهيَّأ خصيصاً — لا في مجلد "التنزيلات" لمعظم التطبيقات.',
           '**ميزة Android حقيقية: Termux والتحميل الجانبي يفتحان أدوات لا مكافئ لها على iOS.** برنامج Ollama عبر Termux غير ممكن على iPhone. تطبيقات F-Droid والتحميل الجانبي عبر ADB يمنحان مستخدمي Android وصولاً إلى تطبيقات قد لا يوفرها Google Play.',
@@ -6556,12 +6416,10 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'حقائق سريعة',
         items: [
-          '**أجهزة الاختبار:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite، 12 غيغابايت RAM)، وGoogle Pixel 9 Pro (Tensor G4، 16 غيغابايت RAM)، وOnePlus 13 (Snapdragon 8 Elite، 16 غيغابايت RAM).',
-          '**عائلات الشرائح المختبرة:** Snapdragon 8 Elite، وTensor G4 (NPU غير مكشوف للتطبيقات الخارجية)، وMediaTek Dimensity 9400 (مواصفات APU مشمولة؛ ليس جهاز اختبار).',
-          '**أفضل نموذج لنظام Android بذاكرة 12 غيغابايت:** Phi-4 Mini (3.8B، ~2.7 غيغابايت بتكميم Q4_K_M) — يعمل على التطبيقات الستة جميعها على الهواتف الثلاثة المختبرة.',
+          '**عائلات الشرائح المشمولة:** Snapdragon 8 Elite، وTensor G4 (NPU غير مكشوف للتطبيقات الخارجية)، وMediaTek Dimensity 9400 (مواصفات APU مشمولة).',
+          '**أفضل نموذج لنظام Android بذاكرة 12 غيغابايت:** Phi-4 Mini (3.8B، ~2.7 غيغابايت بتكميم Q4_K_M).',
           '**أفضل نموذج لنظام Android بذاكرة 8 غيغابايت:** Qwen3 1.7B أو SmolLM2 1.7B — يعمل على جميع التطبيقات؛ Gemma 3 1B للأجهزة المحدودة جداً.',
           '**الحد الأدنى للذاكرة لنماذج 3B:** 6 غيغابايت RAM للجهاز. أقل من 6 غيغابايت، استخدم نماذج 1.7B.',
-          '**الرموز/الثانية على S25 Ultra (Phi-4 Mini):** MLC Chat ~22 رمز/ث (GPU)، وPocketPal AI ~16 رمز/ث (CPU/Vulkan)، وMaid ~18 رمز/ث (Vulkan)، وLayla ~14 رمز/ث (CPU)، وPrivate AI ~13 رمز/ث (CPU)، وOllama عبر Termux ~10 رمز/ث (CPU).',
           '**Play Store مقابل F-Droid:** Layla وPocketPal AI وPrivate AI متاحة على Google Play. أما MLC Chat فيُنزَّل كملف APK من وثائق Android الخاصة بـ MLC. Maid متاح أساساً على F-Droid. برنامج Ollama عبر Termux يتطلب Termux من F-Droid.',
           '**التكامل مع قائمة المشاركة (Android):** يدير كلٌّ من PocketPal AI وLayla فحسب إدخال قائمة المشاركة في Android بصورة أصلية اعتباراً من مايو 2026.',
         ],
@@ -6570,84 +6428,70 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'جدول المقارنة',
         content:
-          '**قيست سرعات الرموز على Samsung Galaxy S25 Ultra (Snapdragon 8 Elite، 12 غيغابايت RAM) مع تشغيل Phi-4 Mini بتكميم Q4_K_M.** لا يستخدم أي من التطبيقات الستة وحدة NPU؛ وتصف وثائق Android من MLC تشغيل MLC Chat على GPU.',
+          '**ستة تطبيقات مقارنةً حسب استخدام GPU ودعم NPU والفئة المناسبة.** لا يستخدم أي من التطبيقات الستة وحدة NPU؛ وتصف وثائق Android من MLC تشغيل MLC Chat على GPU.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'في اختبارنا على S25 Ultra تصدّر MLC Chat سرعة LLM المحلي على Android بتشغيله على GPU من Snapdragon، محققاً ~22 رمز/ث على Phi-4 Mini و~40 رمز/ث على Qwen3 1.7B على Galaxy S25 Ultra — أي نحو 1.6 إلى 2.2 ضعف سرعة تطبيقات المعالج فقط على Phi-4 Mini على الجهاز ذاته، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024.',
+            text: 'يعمل MLC Chat على GPU الهاتف بحسب وثائق Android من MLC، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024؛ وPocketPal AI هو اختيارنا التحريري لمعظم المستخدمين.',
           },
         ],
-        columns: ['التطبيق', 'الرموز/ث (S25 Ultra، Phi-4 Mini)', 'دعم NPU', 'الأنسب لـ'],
+        columns: ['التطبيق', 'دعم NPU', 'الأنسب لـ'],
         rows: [
           {
             'التطبيق': '[MLC Chat](https://llm.mlc.ai)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~22 رمز/ث (GPU)',
             'دعم NPU': 'لا (GPU)',
-            'الأنسب لـ': 'المستخدمون الذين يُولون الأولوية للسرعة على هواتف Snapdragon',
+            'الأنسب لـ': 'التشغيل على GPU في هواتف Snapdragon',
           },
           {
             'التطبيق': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~18 رمز/ث (GPU Vulkan)',
             'دعم NPU': 'لا (GPU عبر Vulkan)',
             'الأنسب لـ': 'مستخدمو المصدر المفتوح / F-Droid، وصول GGUF كامل',
           },
           {
             'التطبيق': '[Layla](https://www.layla-network.ai)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~14 رمز/ث (CPU)',
             'دعم NPU': 'لا',
             'الأنسب لـ': 'المبتدئون، تنزيل نماذج منتقاة',
           },
           {
             'التطبيق': '[Ollama عبر Termux](https://ollama.com)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~10 رمز/ث (CPU)',
             'دعم NPU': 'لا (CPU فقط في بناء Termux القياسي)',
             'الأنسب لـ': 'المستخدمون المتقدمون والوصول للواجهة البرمجية واستخدام الأدوات',
           },
           {
             'التطبيق': '[Private AI](https://play.google.com/store/apps/details?id=us.valkon.privateai)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~13 رمز/ث (CPU)',
             'دعم NPU': 'لا',
             'الأنسب لـ': 'المستخدمون المهتمون بالخصوصية',
           },
           {
             'التطبيق': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~16 رمز/ث (CPU/Vulkan)',
             'دعم NPU': 'لا (GPU عبر Vulkan)',
             'الأنسب لـ': 'معظم المستخدمين — أفضل واجهة + منظومة GGUF كاملة',
           },
           {
             'التطبيق': '[MemoryAI](/ar/power-local-llm/memoryai-review)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': 'لم يُقَس',
-            'دعم NPU': 'لم يُختبر',
-            'الأنسب لـ': 'المستندات، ذاكرة قابلة للتعديل، وضع الأطفال (أُضيف بعد اختبارات الأداء)',
+            'دعم NPU': '—',
+            'الأنسب لـ': 'المستندات، ذاكرة قابلة للتعديل، وضع الأطفال',
           },
           {
             'التطبيق': '[Laria](/ar/power-local-llm/laria-review)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': 'لم يُقَس',
-            'دعم NPU': 'لم يُختبر',
+            'دعم NPU': '—',
             'الأنسب لـ': 'نماذج محلية مع نقاط نهاية سحابية (تطبيق مدفوع)',
           },
           {
             'التطبيق': '[Mobile LM Server](/ar/power-local-llm/chaterminal-review)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': 'لم يُقَس',
-            'دعم NPU': 'لم يُختبر',
+            'دعم NPU': '—',
             'الأنسب لـ': 'خادم API محلي على الهاتف (إعلانات ومشتريات داخل التطبيق)',
           },
           {
             'التطبيق': '[On Device LLM](/ar/power-local-llm/on-device-llm-review)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': 'لم يُقَس',
-            'دعم NPU': 'لم يُختبر',
+            'دعم NPU': '—',
             'الأنسب لـ': 'دردشة بسيطة دون اتصال (بلا تحديث منذ 11 سبتمبر 2026)',
           },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'على Pixel 9 Pro (Tensor G4)، يفقد MLC Chat مكانته الأولى — التطبيقات الستة تعمل بالمعالج فقط هناك، ويتميز PocketPal AI وMaid بجودة الواجهة. لا تنتقل أفضلية السرعة في MLC Chat إلى Tensor G4 في أرقامنا.',
-          },
-          {
-            type: 'warning',
-            text: 'أرقام الرموز/ث لـ Layla وPrivate AI هي تقديرات لمسار CPU على Phi-4 Mini Q4_K_M. تتفاوت السرعات الفعلية مع الحالة الحرارية — قد يتراجع الاستدلال المستمر على هاتف ساخن بنسبة 20–30% عن الرقم المسجَّل عند بدء التشغيل البارد.',
+            text: 'على Pixel 9 Pro (Tensor G4)، قدّم PocketPal AI أو Maid — التطبيقات الستة تعمل بالمعالج فقط هناك، فلا ينطبق تشغيل MLC Chat على GPU.',
           },
         ],
       },
@@ -6659,25 +6503,25 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'plain-terms',
-            text: 'اختر MLC Chat إن كنت تمتلك هاتف Snapdragon 8 Elite وتريد أسرع استدلال ممكن وتقبل تثبيت ملف APK يدويًا لم يُحدَّث منذ سبتمبر 2024. اختر PocketPal AI إن أردت أفضل تطبيق شامل بأوسع دعم للنماذج وأكثر واجهة مصقولة. اختر برنامج Ollama عبر Termux إن أردت واجهة برمجية ذكاء اصطناعي محلية كاملة على هاتفك وأنت مرتاح للطرفية. اختر Maid إن أردت خياراً مفتوح المصدر بالكامل موزَّعاً عبر F-Droid بلا اعتماد على Google. اختر Layla إن كنت جديداً على الذكاء الاصطناعي المحلي وتريد تنزيل نماذج منتقاة. اختر Private AI إن كانت خصوصية البيانات والأذونات المحدودة هاجسك الأول.',
+            text: 'اختر MLC Chat إن كنت تمتلك هاتف Snapdragon 8 Elite وتريد الاستدلال على GPU وتقبل تثبيت ملف APK يدويًا لم يُحدَّث منذ سبتمبر 2024. اختر PocketPal AI إن أردت أفضل تطبيق شامل بأوسع دعم للنماذج وأكثر واجهة مصقولة. اختر برنامج Ollama عبر Termux إن أردت واجهة برمجية ذكاء اصطناعي محلية كاملة على هاتفك وأنت مرتاح للطرفية. اختر Maid إن أردت خياراً مفتوح المصدر بالكامل موزَّعاً عبر F-Droid بلا اعتماد على Google. اختر Layla إن كنت جديداً على الذكاء الاصطناعي المحلي وتريد تنزيل نماذج منتقاة. اختر Private AI إن كانت خصوصية البيانات والأذونات المحدودة هاجسك الأول.',
           },
         ],
         items: [
           '**هاتف Snapdragon 8 Elite (S25 Ultra وOnePlus 13):** لا تبدأ بـ MLC Chat إلا إذا قبلت تثبيت ملف APK يدويًا لم يُحدَّث منذ سبتمبر 2024، وإلا فابدأ بـ PocketPal AI. إن احتجت نماذج غير موجودة في مكتبة MLC Chat، أضف PocketPal AI تطبيقاً ثانياً — يغطي منظومة GGUF الكاملة مع تسريع Vulkan.',
-          '**Pixel 9 Pro (Tensor G4):** تختفي أفضلية السرعة في MLC Chat — PocketPal AI هو الخيار الأمثل لجودة الواجهة واتساع النماذج. يتحول MLC Chat إلى CPU فقط على Tensor G4 فيفقد ميزة السرعة.',
+          '**Pixel 9 Pro (Tensor G4):** PocketPal AI هو الخيار الأمثل لجودة الواجهة واتساع النماذج. يعمل MLC Chat بالمعالج فقط على Tensor G4، فلا ينطبق تشغيله على GPU هناك.',
           '**أي Android، التخصيص أولاً:** برنامج Ollama عبر Termux + واجهة دردشة أمامية تتصل بخادم Ollama المحلي هي الإعداد الأكثر قدرة. تستغرق ~30 دقيقة عمل في الطرفية لكنها تتيح واجهة برمجية متوافقة مع OpenAI واستخدام الأدوات وكامل مكتبة نماذج Ollama.',
           '**هاتف بلا Google / للخصوصية:** Maid من F-Droid. يعمل على GrapheneOS وCalyxOS وغيرهما من نسخ Android الخالية من Google. بلا اعتماد على Play Services.',
-          '**المستندات أو ذاكرة قابلة للتعديل أو طفل يستخدم الهاتف:** MemoryAI (أُضيف بعد اختبارات الأداء ولم يُقَس هنا). مجاني ويعمل دون اتصال، مع وضع أطفال برمز PIN؛ وتذكر المتاجر ذاكرة وصول عشوائي 4 جيجابايت أو أكثر.',
-          '**نماذج محلية ونقاط نهاية سحابية في تطبيق مدفوع واحد:** Laria (أُضيف بعد اختبارات الأداء ولم يُقَس هنا). اقرأ أولاً ملاحظات المحتوى والتصنيف العمري.',
-          '**API محلي بأسلوب OpenAI أو Ollama على الهاتف:** Mobile LM Server (أُضيف بعد اختبارات الأداء ولم يُقَس هنا). توقّع إعلانات ومشتريات داخل التطبيق.',
-          '**دردشة بسيطة ومجانية دون اتصال بنماذج مدمجة:** On Device LLM (أُضيف بعد اختبارات الأداء ولم يُقَس هنا). وهو تطبيق بإصدار 1.0 دون تحديث منذ 11 سبتمبر 2026، وقد يكون غير مدعوم.',
+          '**المستندات أو ذاكرة قابلة للتعديل أو طفل يستخدم الهاتف:** MemoryAI. مجاني ويعمل دون اتصال، مع وضع أطفال برمز PIN؛ وتذكر المتاجر ذاكرة وصول عشوائي 4 جيجابايت أو أكثر.',
+          '**نماذج محلية ونقاط نهاية سحابية في تطبيق مدفوع واحد:** Laria. اقرأ أولاً ملاحظات المحتوى والتصنيف العمري.',
+          '**API محلي بأسلوب OpenAI أو Ollama على الهاتف:** Mobile LM Server. توقّع إعلانات ومشتريات داخل التطبيق.',
+          '**دردشة بسيطة ومجانية دون اتصال بنماذج مدمجة:** On Device LLM. وهو تطبيق بإصدار 1.0 دون تحديث منذ 11 سبتمبر 2026، وقد يكون غير مدعوم.',
           '**هاتف بذاكرة 8 غيغابايت:** أي من التطبيقات الستة مع Qwen3 1.7B أو SmolLM2 1.7B. يدير PocketPal AI تخزين النماذج بأناقة أكبر على الأجهزة المحدودة.',
           '**Samsung Galaxy (أي طراز):** انتبه لإنهاء Samsung العدوانية للعمليات الخلفية. ثبّت تطبيق الذكاء الاصطناعي في درج التطبيقات الأخيرة وأضفه استثناءً في العناية بالجهاز ← البطارية ← التطبيقات في وضع السكون لتجنب انقطاع الاستدلال.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'إن كنت تمتلك هاتف Snapdragon وتريد أساساً دردشة دون اتصال، شغّل MLC Chat (للسرعة في الجلسات القصيرة) وPocketPal AI معاً (للعمل الأوسع مع نماذج غير موجودة في مكتبة MLC Chat). يتعايشان بصورة مثالية ويستخدمان تخزيناً منفصلاً للنماذج.',
+            text: 'إن كنت تمتلك هاتف Snapdragon وتريد أساساً دردشة دون اتصال، شغّل MLC Chat (للاستدلال على GPU في الجلسات القصيرة) وPocketPal AI معاً (للعمل الأوسع مع نماذج غير موجودة في مكتبة MLC Chat). يتعايشان بصورة مثالية ويستخدمان تخزيناً منفصلاً للنماذج.',
           },
         ],
       },
@@ -6685,42 +6529,38 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'مقارنة الشرائح: Snapdragon مقابل MediaTek مقابل Tensor',
         content:
-          '**Snapdragon 8 Elite هو الشريحة الأكثر قدرة على الاستدلال المحلي لـ LLM على Android في 2026 — وقد حقق MLC Chat على وحدة GPU فيه أسرع نتيجة في اختبارنا.** يشغّل Tensor G4 وMediaTek Dimensity 9400 التطبيقات الستة بوضع CPU أو GPU Vulkan فحسب.',
+          '**Snapdragon 8 Elite هو الشريحة الأكثر قدرة على الاستدلال المحلي لـ LLM على Android في 2026 — ويستطيع MLC Chat تشغيل النماذج على وحدة GPU فيه.** يشغّل Tensor G4 وMediaTek Dimensity 9400 التطبيقات الستة بوضع CPU أو GPU Vulkan فحسب.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'على Snapdragon 8 Elite بلغ MLC Chat العامل على GPU نحو 1.6 إلى 2.2 ضعف سرعة تطبيقات المعالج فقط على Phi-4 Mini؛ ولا يستخدم أي من التطبيقات الستة وحدة NPU.',
+            text: 'على Snapdragon 8 Elite يشغّل MLC Chat النماذج على GPU؛ ولا يستخدم أي من التطبيقات الستة وحدة NPU.',
           },
         ],
-        columns: ['الشريحة', 'تتوفر في', 'NPU للتطبيقات الخارجية', 'أفضل مسار استدلال', 'سرعة Phi-4 Mini (تقديرية)'],
+        columns: ['الشريحة', 'تتوفر في', 'NPU للتطبيقات الخارجية', 'أفضل مسار استدلال', ],
         rows: [
           {
             'الشريحة': 'Snapdragon 8 Elite',
             'تتوفر في': 'Galaxy S25 series وOnePlus 13 وXiaomi 15 Pro',
             'NPU للتطبيقات الخارجية': 'لا تستخدمه التطبيقات الستة',
             'أفضل مسار استدلال': 'GPU (MLC Chat) أو GPU Vulkan (Maid وPocketPal)',
-            'سرعة Phi-4 Mini (تقديرية)': '~22 رمز/ث (MLC Chat، GPU) / ~16–18 رمز/ث (Vulkan)',
           },
           {
             'الشريحة': 'Google Tensor G4',
             'تتوفر في': 'سلسلة Pixel 9',
             'NPU للتطبيقات الخارجية': 'لا — Google تحجز NPU لتطبيقاتها الأولى',
             'أفضل مسار استدلال': 'CPU (جميع التطبيقات تعمل بالمعالج فقط)',
-            'سرعة Phi-4 Mini (تقديرية)': '~10–18 رمز/ث (CPU)',
           },
           {
             'الشريحة': 'MediaTek Dimensity 9400',
             'تتوفر في': 'Xiaomi 15 Ultra وOppo Find X8 Pro وVivo X200 Pro',
             'NPU للتطبيقات الخارجية': 'محدود — وصول APU من MediaTek عبر مسار NNAPI تجريبي',
             'أفضل مسار استدلال': 'GPU Vulkan (أفضل خيار للتطبيقات الخارجية)؛ NNAPI تجريبي',
-            'سرعة Phi-4 Mini (تقديرية)': '~14–18 رمز/ث (Vulkan) / ~12 رمز/ث (CPU)',
           },
           {
             'الشريحة': 'Snapdragon 8 Gen 3',
             'تتوفر في': 'سلسلة Galaxy S24 وOnePlus 12',
             'NPU للتطبيقات الخارجية': 'لا تستخدمه التطبيقات الستة',
             'أفضل مسار استدلال': 'GPU Vulkan أو CPU',
-            'سرعة Phi-4 Mini (تقديرية)': '~12–15 رمز/ث (Vulkan)',
           },
         ],
         callouts: [
@@ -6730,7 +6570,7 @@ snippetBlocks: [
           },
           {
             type: 'tip',
-            text: 'هواتف MediaTek Dimensity 9400 تستفيد من دعم GPU Vulkan في Maid وPocketPal AI. إن كنت تمتلك Xiaomi 15 Ultra أو Oppo Find X8 Pro، فعّل Vulkan في إعدادات التطبيق للحصول على تحسن في السرعة بنسبة 30–40% مقارنة بمسار CPU.',
+            text: 'هواتف MediaTek Dimensity 9400 تستفيد من دعم GPU Vulkan في Maid وPocketPal AI. إن كنت تمتلك Xiaomi 15 Ultra أو Oppo Find X8 Pro، فعّل Vulkan في إعدادات التطبيق لاستخدام GPU بدلاً من مسار CPU.',
           },
         ],
       },
@@ -6738,10 +6578,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عامين)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.** **MLC Chat (Machine Learning Compilation Chat) كان أسرع تطبيق LLM محلي لنظام Android في اختبارنا على أجهزة Snapdragon 8 Elite.** طوّره فريق MLC AI، ويُجمّع النماذج باستخدام إطار عمل MLCC ويشغّلها على GPU الهاتف؛ ولا تذكر وثائق Android استخدام NPU.',
+          '**⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عامين)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.** **MLC Chat (Machine Learning Compilation Chat) هو تطبيق فريق MLC AI لنظام Android لتشغيل النماذج على GPU الهاتف.** طوّره فريق MLC AI، ويُجمّع النماذج باستخدام إطار عمل MLCC ويشغّلها على GPU؛ ولا تذكر وثائق Android استخدام NPU.',
         items: [
           '**مكتبة النماذج:** منتقاة — يتضمن MLC Chat مجموعة من النماذج المُجمَّعة مسبقاً والمُحسَّنة للهاتف المحمول (Qwen3 1.7B وPhi-4 Mini وGemma 3 1B وLlama 3.2 1B). استيراد النماذج المخصصة متاح لكنه يتطلب سلسلة أدوات تجميع MLC — وليس عملية بنقرة واحدة.',
-          '**استخدام GPU:** يعمل على GPU الهاتف بحسب وثائق Android من MLC؛ ولا يوجد مسار NPU موثّق. قيس بـ ~40 رمز/ث على Qwen3 1.7B و~22 رمز/ث على Phi-4 Mini على S25 Ultra — مقابل ~8–16 رمز/ث بالمعالج فقط على الجهاز ذاته.',
+          '**استخدام GPU:** يعمل على GPU الهاتف بحسب وثائق Android من MLC؛ ولا يوجد مسار NPU موثّق.',
           '**جودة الواجهة:** نظيفة ووظيفية وبسيطة. واجهة دردشة فقط — بلا محرر موجّه النظام وبلا بطاقات شخصية وبلا تبديل بين نماذج متعددة. مناسبة للمهام المحورية على الدردشة، لا لإعداد المستخدمين المتقدمين.',
           '**قائمة المشاركة في Android:** غير مدعوم اعتباراً من مايو 2026. لا يستطيع استقبال النص من تطبيقات أخرى عبر قائمة المشاركة القياسية.',
           '**الموثوقية دون اتصال:** ممتازة. بمجرد تجميع النموذج وتخزينه مؤقتاً، لا يحتاج MLC Chat إلى اتصال بالشبكة للدردشة. العملية الخلفية مستقرة مقارنةً ببعض التطبيقات المبنية على llama.cpp.',
@@ -6751,7 +6591,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'مكتبة نماذج MLC Chat منتقاة ومُجمَّعة. إن احتجت نموذجاً غير موجود في المكتبة الرسمية (مثل Mistral Small المُضبَّط دقيقاً أو نموذج متخصص في مجال معين)، لن يفيدك MLC Chat — استخدم PocketPal AI أو Maid لدعم GGUF الاعتباطي. MLC Chat أداة سرعة لا مرونة.',
+            text: 'مكتبة نماذج MLC Chat منتقاة ومُجمَّعة. إن احتجت نموذجاً غير موجود في المكتبة الرسمية (مثل Mistral Small المُضبَّط دقيقاً أو نموذج متخصص في مجال معين)، لن يفيدك MLC Chat — استخدم PocketPal AI أو Maid لدعم GGUF الاعتباطي. MLC Chat أداة مركّزة لا أداة مرونة.',
           },
         ],
       },
@@ -6762,7 +6602,7 @@ snippetBlocks: [
           '**Maid هو تطبيق LLM المحلي لنظام Android مفتوح المصدر بالكامل، مع توزيع F-Droid كأولوية — مبني بـ Flutter مستخدماً llama.cpp كخلفية استدلال وموزَّع بلا اعتماد على Google Play.** يدعم الاستيراد المباشر لـ GGUF من مدير الملفات وتسريع GPU Vulkan على الأجهزة المدعومة ويعمل على نسخ Android الخالية من Google (GrapheneOS وCalyxOS).',
         items: [
           '**مكتبة النماذج:** بلا قيود. يمكن استيراد أي ملف نموذج GGUF عبر مدير ملفات Android أو تنزيله عبر رابط URL. يشمل ذلك نماذج غير موجودة على Hugging Face أو في مكتبات التطبيقات المنتقاة.',
-          '**استخدام NPU:** مسار GPU Vulkan على الأجهزة المدعومة — لا NPU. على Snapdragon 8 Elite، يوفر Vulkan ~18 رمز/ث على Phi-4 Mini، مقابل ~22 رمز/ث في MLC Chat.',
+          '**استخدام NPU:** مسار GPU Vulkan على الأجهزة المدعومة — لا NPU.',
           '**جودة الواجهة:** وظيفية لكن أقل صقلاً من PocketPal AI أو Layla. محرر موجّه النظام وضوابط درجة الحرارة وإدارة أساسية لسجل الدردشة متوفرة. دعم بطاقات الشخصية محدود.',
           '**قائمة المشاركة في Android:** غير مدعوم اعتباراً من مايو 2026.',
           '**الموثوقية دون اتصال:** ممتازة — الاستدلال المبني على llama.cpp مستقر. حدود الخلفية في نسخ المصنّعين (Samsung وOnePlus) لا تزال سارية.',
@@ -6783,7 +6623,7 @@ snippetBlocks: [
           '**Layla هو أكثر تطبيقات LLM المحلية لنظام Android ملاءمةً للمبتدئين — يُجرّد إدارة النماذج خلف تدفق تنزيل منتقى، ولا يتطلب طرفية، ويقدم واجهة دردشة مصقولة دون كشف إعدادات الاستدلال.** المقايضة هي مجموعة نماذج أصغر واستدلال بالمعالج فقط.',
         items: [
           '**مكتبة النماذج:** منتقاة ومجموعة أصغر. تقدم Layla تجربة تنزيل مُدارة — اختر نموذجاً من المكتبة داخل التطبيق فيُنزَّل ويُهيَّأ تلقائياً. استيراد GGUF المخصص ليس ميزة رئيسية.',
-          '**استخدام NPU:** مسار CPU فقط — بلا GPU ولا NPU. وبذلك يأتي Layla خلف التطبيقات العاملة على GPU على Snapdragon 8 Elite (~14 رمز/ث على Phi-4 Mini) لكنه يسبق Private AI وOllama، وهو متسق عبر جميع شرائح Android.',
+          '**استخدام NPU:** مسار CPU فقط — بلا GPU ولا NPU. وهو متسق عبر جميع شرائح Android.',
           '**جودة الواجهة:** الأعلى بين التطبيقات الستة للمستخدمين الجدد. واجهة تركّز على الدردشة مع إدارة واضحة للمحادثات وبلا تعقيد الإعدادات وتبديل سلس بين النماذج.',
           '**قائمة المشاركة في Android:** مدعوم — يستطيع Layla استقبال النص من تطبيقات أخرى عبر قائمة المشاركة في Android، مما يجعله أحد تطبيقين فقط في هذا الدليل يتكاملان مع تدفق المشاركة القياسي في Android.',
           '**الموثوقية دون اتصال:** جيدة. يعمل دون اتصال بالكامل بعد تنزيل النموذج. أقل عرضة للإنهاء الخلفي لأنه لا يشغّل عملية خادم محلية (خلافاً لـ Ollama عبر Termux).',
@@ -6812,7 +6652,7 @@ snippetBlocks: [
         ],
         items: [
           '**مكتبة النماذج:** غير محدودة — مكتبة نماذج Ollama الكاملة متاحة عبر `ollama pull [اسم-النموذج]`. هذا أوسع وصول للنماذج بين جميع التطبيقات في هذا الدليل.',
-          '**استخدام NPU:** CPU فقط في بناء Ollama ARM64 القياسي. بلا دعم GPU Vulkan أو NPU في الإعداد القياسي لـ Termux اعتباراً من مايو 2026. هذا يجعل برنامج Ollama الأبطأ في رموز/ث الخام (~10 رموز/ث على Phi-4 Mini على S25 Ultra).',
+          '**استخدام NPU:** CPU فقط في بناء Ollama ARM64 القياسي. بلا دعم GPU Vulkan أو NPU في الإعداد القياسي لـ Termux اعتباراً من مايو 2026.',
           '**استخدام الأدوات واستدعاء الدوال:** مدعوم — يعالج Ollama على Android استخدام الأدوات بالطريقة ذاتها كما على سطح المكتب. وصّل أي واجهة أمامية قادرة على استخدام الأدوات بـ localhost:11434.',
           '**قائمة المشاركة في Android:** غير مدعوم مباشرة. الحل: استخدم اختصار Termux:Widget لإرسال محتوى الحافظة إلى `ollama run [نموذج]`.',
           '**موثوقية الخلفية:** إشكالية على Samsung وOnePlus بلا قائمة استثناءات تحسين البطارية. أنشئ اختصار Termux:Widget لـ `ollama serve` وثبّت Termux في درج التطبيقات الأخيرة. تتطلب Samsung One UI تعطيل "التطبيقات في وضع السكون" صراحةً لـ Termux.',
@@ -6821,7 +6661,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'برنامج Ollama عبر Termux على هاتف سيكون أبطأ بشكل ملحوظ من Ollama على سطح المكتب — ~10 رمز/ث على Phi-4 Mini على S25 Ultra مقابل 60+ رمز/ث على RTX 4090. استخدمه للراحة (واجهة برمجية جيبية دون اتصال واستفسارات سريعة بعيداً عن سطح المكتب) لا للأداء. لجودة النماذج الكبيرة على الهاتف، الاتصال عن بُعد بجهاز منزلي يشغّل Ollama عبر Open WebUI في Chrome لا يزال الخيار الأفضل.',
+            text: 'برنامج Ollama عبر Termux على هاتف سيكون أبطأ بشكل ملحوظ من Ollama على سطح المكتب. استخدمه للراحة (واجهة برمجية جيبية دون اتصال واستفسارات سريعة بعيداً عن سطح المكتب) لا للأداء. لجودة النماذج الكبيرة على الهاتف، الاتصال عن بُعد بجهاز منزلي يشغّل Ollama عبر Open WebUI في Chrome لا يزال الخيار الأفضل.',
           },
           {
             type: 'tip',
@@ -6836,7 +6676,7 @@ snippetBlocks: [
           '**Private AI تطبيق LLM محلي لنظام Android موجّه للمهتمين بالخصوصية الذين يريدون الاستدلال على الجهاز وإعداداً بسيطاً.** لا نستشهد هنا بأي تدقيق مستقل لسلوكه على الشبكة، لذا راجع بطاقة أمان البيانات وقائمة الأذونات في Google Play قبل أن تأتمنه على نص حساس.',
         items: [
           '**مكتبة النماذج:** مجموعة منتقاة من النماذج. بلا وصول إلى مستودعات Hugging Face الاعتباطية — مرونة أقل وخيارات أضيق.',
-          '**استخدام NPU:** مسار CPU فقط. متسق عبر جميع الشرائح بـ ~13 رمز/ث على Phi-4 Mini (S25 Ultra).',
+          '**استخدام NPU:** مسار CPU فقط. متسق عبر جميع الشرائح.',
           '**جودة الواجهة:** نظيفة وبسيطة. تركّز على الدردشة مع تصدير المحادثات. تفتقر لخيارات الإعداد المتقدمة (درجة الحرارة وtop-p وموجّهات النظام) — مُبسَّطة عمداً.',
           '**قائمة المشاركة في Android:** غير مدعوم اعتباراً من مايو 2026.',
           '**الاستخدام دون اتصال:** مُصمَّم للعمل دون اتصال بعد تنزيل النموذج؛ تحقّق من ذلك بوضع الطيران على هاتفك.',
@@ -6857,7 +6697,7 @@ snippetBlocks: [
           '**PocketPal AI هو أفضل تطبيق LLM محلي لنظام Android عموماً لمعظم المستخدمين في 2026.** يجمع بين منظومة نماذج GGUF الكاملة (أي نموذج من Hugging Face) وتسريع GPU Vulkan وأكثر واجهات المستخدم الأصلية للهاتف صقلاً بين التطبيقات الستة ودعم مباشر لقائمة المشاركة في Android وإدارة صحيحة لتخزين Android — تركيبة لا يُضاهيها أي تطبيق آخر في هذا الدليل.',
         items: [
           '**مكتبة النماذج:** منظومة GGUF الكاملة — تصفح ونزّل مباشرة من Hugging Face داخل التطبيق، أو استورد ملفات GGUF محلية. يغطي الاتساع ذاته الذي يغطيه Maid مضيفاً واجهة اكتشاف منتقاة.',
-          '**استخدام NPU:** مسار GPU Vulkan على الأجهزة المدعومة. على Snapdragon 8 Elite يوفر ~16 رمز/ث على Phi-4 Mini — خلف MLC Chat (~22 رمز/ث) لكن أمام جميع التطبيقات بالمعالج فقط على الجهاز ذاته.',
+          '**استخدام NPU:** مسار GPU Vulkan على الأجهزة المدعومة.',
           '**جودة الواجهة:** أفضل واجهة مستخدم أصلية للهاتف بين التطبيقات الستة. تنقل بالإيماءات وإدارة المحادثات ومحرر موجّه النظام ومعيارة النماذج ولوحة إعدادات لكل نموذج. مبني بـ React Native + llama.rn.',
           '**قائمة المشاركة في Android:** مدعوم — PocketPal AI وLayla هما التطبيقان الوحيدان في هذا الدليل المتكاملان مع قائمة المشاركة في Android. اختر نصاً في أي تطبيق ← مشاركة ← PocketPal AI.',
           '**الموثوقية دون اتصال:** ممتازة. بلا عملية خادم خلفية (خلافاً لـ Ollama عبر Termux) — يعمل الاستدلال داخل العملية، متجنباً مشكلات إنهاء الخلفية في Android التي تؤثر على الأساليب القائمة على الخادم.',
@@ -6873,9 +6713,9 @@ snippetBlocks: [
       },
       memoryAI: {
         id: 'memoryai',
-        title: 'MemoryAI: دردشة دون اتصال بذاكرة قابلة للتعديل (لم يُقَس)',
+        title: 'MemoryAI: دردشة دون اتصال بذاكرة قابلة للتعديل',
         content:
-          '**MemoryAI تطبيق دردشة مجاني يعمل دون اتصال على أندرويد، مع أسئلة عن المستندات وذاكرة قابلة للتعديل على الجهاز ووضع أطفال برمز PIN.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في جدول المقارنة ولم يكن جزءاً من اختباراتنا.',
+          '**MemoryAI تطبيق دردشة مجاني يعمل دون اتصال على أندرويد، مع أسئلة عن المستندات وذاكرة قابلة للتعديل على الجهاز ووضع أطفال برمز PIN.**',
         items: [
           '**مكتبة النماذج:** تُنزَّل النماذج داخل التطبيق (من 0.3 إلى 4 جيجابايت لكل نموذج)، ويمكن استيراد ملفات GGUF مخصصة من Hugging Face. يستخدم محرّكَي استدلال: llama.cpp وLiteRT من Google.',
           '**الميزات:** أسئلة عن المستندات، وذاكرة وكيل يمكنك فتحها وتعديلها وحذفها، ووضع صوتي حر اليدين (وفق دليل المطوّر قد يعمل الإملاء في Android عبر الإنترنت) وقراءة بصوت عالٍ، وفهم الصور بنماذج الرؤية، ووضع أطفال مقفل برمز PIN للوالدين.',
@@ -6886,18 +6726,18 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'تأتي التفاصيل أعلاه من صفحات المتاجر وسياسة الخصوصية والمطوّر الذي راجع نصنا؛ لم نقِس سرعة MemoryAI على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة MemoryAI](/ar/power-local-llm/memoryai-review).',
+            text: 'تأتي التفاصيل أعلاه من صفحات المتاجر وسياسة الخصوصية والمطوّر الذي راجع نصنا؛ لم تختبر PromptQuorum تطبيق MemoryAI. الملاحظات الكاملة: [مراجعة MemoryAI](/ar/power-local-llm/memoryai-review).',
           },
         ],
       },
       laria: {
         id: 'laria',
-        title: 'Laria: مساعد مدفوع بنماذج محلية وسحابية (لم يُقَس)',
+        title: 'Laria: مساعد مدفوع بنماذج محلية وسحابية',
         content:
-          '**Laria مساعد أندرويد مدفوع يجمع بين نماذج محلية قابلة للتنزيل ونقاط نهاية سحابية اختيارية.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في أرقام السرعة.',
+          '**Laria مساعد أندرويد مدفوع يجمع بين نماذج محلية قابلة للتنزيل ونقاط نهاية سحابية اختيارية.**',
         items: [
           '**النماذج ونقاط النهاية:** ينزّل نماذج محلية (بحسب المطوّر: Gemma وGranite وQwen وPhi وSmolLM وMistral وغيرها بصيغ LiteRT وONNX وGGUF) ويمكنه أيضاً الاتصال بنقاط نهاية سحابية وخادمية مثل OpenAI وAnthropic وGemini وOpenRouter وOllama وLM Studio، لذا لا يبقى كل شيء على الهاتف.',
-          '**الميزات:** دردشة مع إدخال الصور والصوت. درجات النماذج في صفحة المطوّر مصدرها اختبارات الأداء الخاصة به لا اختباراتنا.',
+          '**الميزات:** دردشة مع إدخال الصور والصوت. درجات النماذج في صفحة المطوّر مصدرها اختبارات الأداء الخاصة به.',
           '**السعر والتحديث:** تثبيت مدفوع (3.99 دولار في متجر Play الأمريكي في 13 ديسمبر 2026، وللدول الأخرى أسعار محلية). آخر تحديث في 12 نوفمبر 2026، وأكثر من 1000 تنزيل. لا يُنشر رقم إصدار.',
           '**الخصوصية والمحتوى:** يقول إشعار الخصوصية لدى المطوّر إن شيئاً لا يُجمع عند استخدام نموذج محلي، لكن بطاقة أمان البيانات في Play تُدرج الموقع أيضاً على أنه قد يُشارك. مغلق المصدر. تتضمن الردود النموذجية في صفحة نماذج المطوّر نصوصاً بأسلوب الرفيق ذات طابع جنسي صريح، ويعرض Play تصنيفاً عمرياً Teen.',
           '**طريقة التثبيت:** متجر Google Play.',
@@ -6905,15 +6745,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'تأتي التفاصيل أعلاه من صفحة Play وصفحات المطوّر؛ لم نفتح Laria على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة Laria](/ar/power-local-llm/laria-review).',
+            text: 'تأتي التفاصيل أعلاه من صفحة Play وصفحات المطوّر؛ ولم تختبر PromptQuorum تطبيق Laria. الملاحظات الكاملة: [مراجعة Laria](/ar/power-local-llm/laria-review).',
           },
         ],
       },
       mobileLMServer: {
         id: 'mobile-lm-server',
-        title: 'Mobile LM Server: خادم API محلي على هاتفك (لم يُقَس)',
+        title: 'Mobile LM Server: خادم API محلي على هاتفك',
         content:
-          '**Mobile LM Server (عنوانه في Play «Mobile LM Server - Local AI») يشغّل النماذج على الهاتف ويوفّر خادم API متوافقاً مع OpenAI وOllama.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في أرقام السرعة.',
+          '**Mobile LM Server (عنوانه في Play «Mobile LM Server - Local AI») يشغّل النماذج على الهاتف ويوفّر خادم API متوافقاً مع OpenAI وOllama.**',
         items: [
           '**المحركات وAPI:** بحسب الصفحة، محركا LiteRT-LM وllama.cpp (GGUF)، وخادم API متوافق مع OpenAI وOllama، وتوجيه هجين اختياري إلى السحابة.',
           '**التكلفة والإعلانات:** تثبيت مجاني، لكن Play يضع عليه «يحتوي على إعلانات» و«عمليات شراء داخل التطبيق»؛ وما تفتحه المشتريات غير موثّق.',
@@ -6924,15 +6764,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'تأتي التفاصيل أعلاه من صفحة Play وسياسة خصوصية المطوّر؛ لم نفتح Mobile LM Server على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة Mobile LM Server](/ar/power-local-llm/chaterminal-review).',
+            text: 'تأتي التفاصيل أعلاه من صفحة Play وسياسة خصوصية المطوّر؛ ولم تختبر PromptQuorum تطبيق Mobile LM Server. الملاحظات الكاملة: [مراجعة Mobile LM Server](/ar/power-local-llm/chaterminal-review).',
           },
         ],
       },
       onDeviceLLM: {
         id: 'on-device-llm',
-        title: 'On Device LLM: دردشة بسيطة دون اتصال بنماذج مدمجة (لم يُقَس)',
+        title: 'On Device LLM: دردشة بسيطة دون اتصال بنماذج مدمجة',
         content:
-          '**On Device LLM (عنوانه في Play «Local LLM» من Feather AI) تطبيق دردشة أندرويد مجاني بسبعة نماذج مدمجة وAPI محلي اختياري.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في أرقام السرعة.',
+          '**On Device LLM (عنوانه في Play «Local LLM» من Feather AI) تطبيق دردشة أندرويد مجاني بسبعة نماذج مدمجة وAPI محلي اختياري.**',
         items: [
           '**النماذج:** سبعة نماذج مدمجة مع إمكانية لصق رابط GGUF؛ وتأتي التنزيلات افتراضياً من Hugging Face. لا يُذكر محرك الاستدلال.',
           '**API المحلي:** API اختياري متوافق مع OpenAI على المنفذ 11434، معطّل افتراضياً وبلا مصادقة.',
@@ -6943,15 +6783,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'تأتي التفاصيل أعلاه من صفحة Play وصفحات المطوّر؛ لم نفتح On Device LLM على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة On Device LLM](/ar/power-local-llm/on-device-llm-review).',
+            text: 'تأتي التفاصيل أعلاه من صفحة Play وصفحات المطوّر؛ ولم تختبر PromptQuorum تطبيق On Device LLM. الملاحظات الكاملة: [مراجعة On Device LLM](/ar/power-local-llm/on-device-llm-review).',
           },
         ],
       },
       conduit: {
         id: 'conduit',
-        title: 'Conduit: عميل لـ Open WebUI ونقاط النهاية الخاصة بك (لم يُقَس)',
+        title: 'Conduit: عميل لـ Open WebUI ونقاط النهاية الخاصة بك',
         content:
-          '**Conduit عميل لـ Android وiPhone لخادم Open WebUI الخاص بك، ويتصل أيضًا مباشرة بنقاط نهاية متوافقة مع OpenAI وبـ Ollama وOpenRouter ووكلاء Hermes.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في أرقام السرعة.',
+          '**Conduit عميل لـ Android وiPhone لخادم Open WebUI الخاص بك، ويتصل أيضًا مباشرة بنقاط نهاية متوافقة مع OpenAI وبـ Ollama وOpenRouter ووكلاء Hermes.**',
         items: [
           '**الخوادم:** Open WebUI وLibreChat (تجريبي) ونقاط نهاية مباشرة متوافقة مع OpenAI وOllama وOpenRouter ووكلاء Hermes؛ وعلى iPhone فقط يعمل نموذج Apple على الجهاز (iOS 26) على الهاتف نفسه.',
           '**الميزات:** دردشة ببث مباشر، ومرفقات الملفات والصور، وإدخال صوتي ووضع مكالمة صوتية، وأدوات على الشاشة الرئيسية، وقائمة مشاركة.',
@@ -6962,15 +6802,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'التفاصيل أعلاه مصدرها صفحة Play وموقع المطوّر وسياسة الخصوصية ومستودع GitHub؛ ولم نفتح Conduit على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة Conduit](/ar/power-local-llm/conduit-review).',
+            text: 'التفاصيل أعلاه مصدرها صفحة Play وموقع المطوّر وسياسة الخصوصية ومستودع GitHub؛ ولم تختبر PromptQuorum تطبيق Conduit. الملاحظات الكاملة: [مراجعة Conduit](/ar/power-local-llm/conduit-review).',
           },
         ],
       },
       skales: {
         id: 'skales',
-        title: 'Skales: تطبيق وكيل لسطح المكتب والهاتف (لم يُقَس)',
+        title: 'Skales: تطبيق وكيل لسطح المكتب والهاتف',
         content:
-          '**Skales تطبيق وكيل ذكاء اصطناعي مغلق المصدر لأنظمة Windows وMac وLinux وAndroid وiPhone، وتطبيقه للهاتف متاح على Google Play.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في جدول المقارنة ولم يكن جزءًا من اختباراتنا.',
+          '**Skales تطبيق وكيل ذكاء اصطناعي مغلق المصدر لأنظمة Windows وMac وLinux وAndroid وiPhone، وتطبيقه للهاتف متاح على Google Play.**',
         items: [
           '**ما يفعله:** يصفه المطوّر بأنه وكيل يخطط لمهام متعددة الخطوات وينفذها بالأدوات والذاكرة باستخدام نموذج تختاره. يعمل تطبيق الهاتف بمفرده أو يقترن بسطح المكتب برمز QR عبر مرحّل مشفّر من طرف إلى طرف، وتقول صفحة الجوال إنه يستطيع أيضًا تشغيل نموذج على الجهاز. لم نتحقق من أي من ذلك.',
           '**النماذج:** بالنسبة إلى تطبيق Skales ككل، يذكر المطوّر نموذجًا تجريبيًا مجانيًا ومفاتيح المزوّد الخاصة بك وSkales Local وOllama وLM Studio؛ ولم نتحقق مما يدعمه تطبيق الهاتف منها.',
@@ -6981,15 +6821,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'التفاصيل أعلاه مصدرها موقع المطوّر وإشعار الخصوصية والترخيص ومستودع GitHub؛ ولم نفتح Skales على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة Skales](/ar/power-local-llm/skales-review).',
+            text: 'التفاصيل أعلاه مصدرها موقع المطوّر وإشعار الخصوصية والترخيص ومستودع GitHub؛ ولم تختبر PromptQuorum تطبيق Skales. الملاحظات الكاملة: [مراجعة Skales](/ar/power-local-llm/skales-review).',
           },
         ],
       },
       prefy: {
         id: 'prefy',
-        title: 'Prefy: مساحة وكلاء في نسخة تجريبية مغلقة مع APK لنظام Android (لم يُقَس)',
+        title: 'Prefy: مساحة وكلاء في نسخة تجريبية مغلقة مع APK لنظام Android',
         content:
-          '**Prefy مساحة وكلاء متعددة النماذج، وإصدار Android منها ملف APK موقّع أو تطبيق ويب في Chrome، إلى جانب تطبيقات Mac وWindows وLinux.** أُضيف بعد المقارنة الرئيسية، لذلك ليس في جدول المقارنة ولم يكن جزءًا من اختباراتنا.',
+          '**Prefy مساحة وكلاء متعددة النماذج، وإصدار Android منها ملف APK موقّع أو تطبيق ويب في Chrome، إلى جانب تطبيقات Mac وWindows وLinux.**',
         items: [
           '**ما يفعله:** يصف المطوّر وكلاء يتشاركون ذاكرة واحدة قابلة للتعديل وأكثر من 40 موصّلًا وخطوات موافقة قبل الإرسال أو الحجز أو الدفع، مع مزامنة مع تطبيقات سطح المكتب وروبوت Telegram. لم نتحقق من شيء من ذلك.',
           '**النماذج:** تطبيق الهاتف عميل لمساحة العمل. يذكر المطوّر Claude وCodex وGemini وGrok وCursor (أصبح اسمه Grok Build) وOllama المحلي كمزوّدين ويصف Ollama لإعدادات سطح المكتب وLinux، لذلك لا يوجد توثيق لتشغيل نموذج على الهاتف نفسه.',
@@ -7000,14 +6840,14 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'التفاصيل أعلاه مصدرها موقع المطوّر وسياسة الخصوصية وسجل التغييرات؛ ولم نفتح Prefy على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة Prefy](/ar/power-local-llm/prefy-review).',
+            text: 'التفاصيل أعلاه مصدرها موقع المطوّر وسياسة الخصوصية وسجل التغييرات؛ ولم تختبر PromptQuorum تطبيق Prefy. الملاحظات الكاملة: [مراجعة Prefy](/ar/power-local-llm/prefy-review).',
           },
         ],
       },
       zero1llm: {
         id: 'zero1llm',
-        title: 'Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب (لم يُقَس)',
-        content: '**Zero1LLM تطبيق ذكاء اصطناعي محلي مملوك، نسخة Android منه متاحة على Google Play إلى جانب تطبيقات Windows وMac وLinux.** أُضيف بعد المقارنة الرئيسية، فليس في جدول المقارنة ولم يكن ضمن اختباراتنا.',
+        title: 'Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب',
+        content: '**Zero1LLM تطبيق ذكاء اصطناعي محلي مملوك، نسخة Android منه متاحة على Google Play إلى جانب تطبيقات Windows وMac وLinux.**',
         items: [
           '**ما يفعله:** وفق صفحة Play يشغّل النماذج المدعومة على الهاتف، أو يتصل بـZero1LLM على Mac أو PC، أو يستخدم مزوّدين سحابيين، مع بحث ويب مُسنَد وإرفاق الملفات.',
           '**السعر:** تعلن الشركة خطة مجانية تشمل تطبيق الهاتف؛ وتبدأ الخطط المدفوعة من 15 دولاراً شهرياً.',
@@ -7017,15 +6857,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'المعلومات أعلاه من صفحة Play وموقع الشركة وسياسة الخصوصية؛ ولم نفتح Zero1LLM على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة Zero1LLM](/ar/power-local-llm/zero1llm-review).',
+            text: 'المعلومات أعلاه من صفحة Play وموقع الشركة وسياسة الخصوصية؛ ولم تختبر PromptQuorum تطبيق Zero1LLM. الملاحظات الكاملة: [مراجعة Zero1LLM](/ar/power-local-llm/zero1llm-review).',
           },
         ],
       },
       kelivo: {
         id: 'kelivo',
-        title: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)',
+        title: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك',
         content:
-          '**Kelivo عميل دردشة لأجهزة Android وiPhone وسطح المكتب يتصل بمفاتيح API الخاصة بك ونقاط نهاية متوافقة مع OpenAI بدلًا من تشغيل النماذج على الهاتف.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في جدول المقارنة ولم يكن جزءًا من اختبارنا.',
+          '**Kelivo عميل دردشة لأجهزة Android وiPhone وسطح المكتب يتصل بمفاتيح API الخاصة بك ونقاط نهاية متوافقة مع OpenAI بدلًا من تشغيل النماذج على الهاتف.**',
         items: [
           '**الخوادم:** مفاتيح API الخاصة بك وتسجيل الدخول بحساب ChatGPT أو Grok أو Kimi Code وأي نقطة نهاية متوافقة مع OpenAI، بما فيها النماذج المستضافة ذاتيًا؛ ولا يشغّل Kelivo النماذج بنفسه.',
           '**الميزات:** دردشة مع بحث في الويب وخوادم MCP والمهارات وذاكرة طويلة الأمد وإدخال الصور والمستندات وإدخال الصوت وإخراجه، ومساحات عمل يستطيع النموذج فيها تعديل الملفات داخل بيئة Linux معزولة على الهاتف.',
@@ -7042,9 +6882,9 @@ snippetBlocks: [
       },
       synaplan: {
         id: 'synaplan',
-        title: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)',
+        title: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص',
         content:
-          '**تطبيق Synaplan على Android هو عميل لخادم Synaplan: [يتصل افتراضيًا بالخدمة التي يستضيفها المطوّر](https://docs.synaplan.com/mobile-apps)، شركة metadist data management GmbH، أو بنسختك المستضافة ذاتيًا.** أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم نقِسه على هواتف الاختبار لدينا.',
+          '**تطبيق Synaplan على Android هو عميل لخادم Synaplan: [يتصل افتراضيًا بالخدمة التي يستضيفها المطوّر](https://docs.synaplan.com/mobile-apps)، شركة metadist data management GmbH، أو بنسختك المستضافة ذاتيًا.**',
         items: [
           '**أين يذهب نصك:** في الإعداد الافتراضي تُرسل المحادثات والملفات المرفوعة إلى الخدمة التي يستضيفها المطوّر. يمكنك توجيه التطبيق إلى خادمك الخاص، وعندها يتوقف خروج النص من ذلك الخادم على النموذج المضبوط فيه (محلي عبر Ollama أو مزوّد سحابي). لا يذكر وصف التطبيق في أيٍّ من المتجرين نموذجًا يعمل على الهاتف نفسه.',
           '**الميزات المذكورة في المتجر:** أسئلة عن ملفاتك مع ذكر المصادر، ومجلدات معرفة، وإدخال صوتي، ومحادثات صوتية مباشرة، وتوليد الصور.',
@@ -7061,9 +6901,9 @@ snippetBlocks: [
       },
       seekerclaw: {
         id: 'seekerclaw',
-        title: 'SeekerClaw: وكيل على الهاتف بنموذج سحابي أو بخادمك الخاص (لم يُقَس)',
+        title: 'SeekerClaw: وكيل على الهاتف بنموذج سحابي أو بخادمك الخاص',
         content:
-          '**تطبيق SeekerClaw مفتوح المصدر لنظام Android ويشغّل وكيل ذكاء اصطناعي على هاتفك تراسله عبر Telegram أو Discord؛ [والنموذج لا يعمل على الهاتف](https://github.com/sepivip/SeekerClaw#limits).** أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم نقِسه على هواتف الاختبار لدينا.',
+          '**تطبيق SeekerClaw مفتوح المصدر لنظام Android ويشغّل وكيل ذكاء اصطناعي على هاتفك تراسله عبر Telegram أو Discord؛ [والنموذج لا يعمل على الهاتف](https://github.com/sepivip/SeekerClaw#limits).**',
         items: [
           '**إلى أين يذهب نصّك:** تُرسل الأوامر وسياق المحادثة إلى مزوّد النموذج الذي تختاره (Claude أو OpenAI أو xAI Grok أو OpenRouter) أو إلى خادمك المتوافق مع OpenAI؛ ويذكر ملف README وسجل التغييرات Ollama. وتمر رسائل الدردشة عبر Telegram أو Discord.',
           '**ترتيب الإعداد:** تبدأ [خطوات README](https://github.com/sepivip/SeekerClaw#get-started) بمزوّد سحابي، ثم تُضاف نقطة الاتصال المخصصة لاحقًا من الإعدادات. ويشترط النموذج مفتاح API غير فارغ، ويحذّر من أن http:// ترسل المفتاح دون تشفير. لم نوصل التطبيق بأي خادم.',
@@ -7081,9 +6921,9 @@ snippetBlocks: [
       },
       jenny: {
         id: 'jenny',
-        title: 'Jenny: وكيل على الهاتف يمكن لملف APK من GitHub فيه استخدام خادم نماذجك (لم يُقَس)',
+        title: 'Jenny: وكيل على الهاتف يمكن لملف APK من GitHub فيه استخدام خادم نماذجك',
         content:
-          '**تطبيق Jenny وكيل ذكاء اصطناعي مجاني مفتوح المصدر لنظام Android يُبقي الذاكرة والملفات على الهاتف؛ [وملف APK المجاني من GitHub وحده يستطيع استخدام خادم نماذج تشغّله بنفسك](https://jenny.flagdizero.com/docs/reference/local-models/)، مثل Ollama أو LM Studio.** لا يأتي التطبيق بأي نموذج. أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم نقِسه على هواتف الاختبار لدينا.',
+          '**تطبيق Jenny وكيل ذكاء اصطناعي مجاني مفتوح المصدر لنظام Android يُبقي الذاكرة والملفات على الهاتف؛ [وملف APK المجاني من GitHub وحده يستطيع استخدام خادم نماذج تشغّله بنفسك](https://jenny.flagdizero.com/docs/reference/local-models/)، مثل Ollama أو LM Studio.** لا يأتي التطبيق بأي نموذج.',
         items: [
           '**نسختان باسم واحد:** [تطبيق Google Play الذي يحمل الاسم نفسه](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ar) اشتراك بفترة تجريبية مدتها 3 أيام ثم خطة شهرية. وتقول [سياسة خصوصيته](https://jenny.flagdizero.com/play/privacy/en/) إن الطلبات تمر عبر خادم المطوّر وخدمة توجيه إلى مزوّد نماذج لا يحتفظ بالبيانات.',
           '**إلى أين يذهب نصّك (نسخة GitHub):** عند استخدام خادمك أو مفتاح API خاص بك، يتلقى مزوّد النموذج الذي تختاره الرسائل ونتائج الأدوات والملفات التي يقرؤها الوكيل. وتقول [صفحة الخصوصية](https://jenny.flagdizero.com/privacy/) إنه لا يوجد حساب أو خادم لـ Jenny. وتذهب عمليات البحث في الويب إلى Bing عندما يستخدم الوكيل أداة البحث، ويتحقق التطبيق من التحديثات على GitHub يوميًا.',
@@ -7101,9 +6941,9 @@ snippetBlocks: [
       },
       nobodywhoChat: {
         id: 'nobodywho-chat',
-        title: 'NobodyWho Chat: دردشة دون اتصال ترسل مع ذلك بيانات الأعطال (لم يُقَس)',
+        title: 'NobodyWho Chat: دردشة دون اتصال ترسل مع ذلك بيانات الأعطال',
         content:
-          '**NobodyWho Chat تطبيق Android مجاني مفتوح المصدر يشغّل على الهاتف نموذجًا تنزّله، واسمه في المتجر [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في جدول المقارنة، ولم نقسه على هواتف الاختبار لدينا.',
+          '**NobodyWho Chat تطبيق Android مجاني مفتوح المصدر يشغّل على الهاتف نموذجًا تنزّله، واسمه في المتجر [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).**',
         items: [
           '**النماذج والميزات:** يذكر [منشور المطوّر](https://www.nobodywho.ai/posts/nobodywho-chat-app) نماذج Gemma 4 وMinistral وGranite وLFM وQwen ضمن النماذج التي تنزّلها داخل التطبيق. ويصف المطوّر أيضًا إدخال الصور والصوت في النماذج متعددة الوسائط، وميزات صوتية، واستدعاء الأدوات في نماذج محددة. وعند الاطلاع عرضت قائمة النماذج التي يقرأها التطبيق نماذج دردشة بحجم يتراوح تقريبًا بين 0.5 و3.8 غيغابايت.',
           '**أين يذهب نصك:** وفقًا لـ[سياسة الخصوصية](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)، تُعالج المحادثات وتُخزَّن على الهاتف. وتُرسل تقارير أعطال مجهولة وبيانات أداء لعينة من الجلسات إلى خدمة التشخيص Sentry، وتشمل نوع الخطأ وإصدار التطبيق ونظام التشغيل وطراز الجهاز واسم النموذج، لا رسائلك. ولا تصف السياسة أي خيار لإيقاف هذه التقارير. ويذكر Google Play أن معلومات التطبيق وبيانات الأداء تُجمع وقد تُشارَك.',
@@ -7121,9 +6961,9 @@ snippetBlocks: [
       },
       privateAiModels: {
         id: 'private-ai-models',
-        title: 'Private AI Models (سابقًا Personal LLM): محادثة دون اتصال مع إعلانات في النسخة المجانية (دون قياس)',
+        title: 'Private AI Models (سابقًا Personal LLM): محادثة دون اتصال مع إعلانات في النسخة المجانية',
         content:
-          '**Private AI Models، واسمه السابق Personal LLM، تطبيق مجاني لأجهزة Android يشغّل، بحسب مطوّره، نماذج مفتوحة على الهاتف نفسه، وهو متاح على [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** تعرض النسخة المجانية إعلانات. أُضيف التطبيق بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم نقِسه على هواتف الاختبار لدينا.',
+          '**Private AI Models، واسمه السابق Personal LLM، تطبيق مجاني لأجهزة Android يشغّل، بحسب مطوّره، نماذج مفتوحة على الهاتف نفسه، وهو متاح على [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm).** تعرض النسخة المجانية إعلانات.',
         items: [
           '**النماذج والميزات:** يذكر [الموقع الرسمي](https://llm.chinesepowered.com/) وصفحات المتجرين Qwen 3.5 وGemma 4 وGLM 4.6V Flash وMinistral 3 في دليل النماذج، إضافة إلى تحميل أي ملف GGUF عبر رابط. وتصف أيضًا البحث على الهاتف داخل ملفات PDF أو النصوص أو Markdown المرفقة، وإدخال الصور بملف إضافي، والقراءة الصوتية على الجهاز، واختبار سرعة مدمجًا.',
           '**أين يذهب نصّك:** وفق [سياسة الخصوصية (بالإنجليزية)](https://llm.chinesepowered.com/privacy.html)، تبقى المحادثات على الجهاز ولا تُجمع؛ والاستثناء الذي تذكره هو إجابة تختار الإبلاغ عنها. تُنزَّل النماذج من Hugging Face أو ModelScope، فيظهر لهما عنوان IP الخاص بك. وتُرسل أعداد مجهولة للأحداث ورسائل أخطاء منقّحة إلى PostHog ويمكن إيقافها من الإعدادات، وتتولى RevenueCat سجل الشراء.',
@@ -7161,7 +7001,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'لا تعتمد على السلوك الخلفي الافتراضي لنظام Android لأي تطبيق LLM محلي. على أجهزة Samsung وOnePlus، ستقاطع السياسة الافتراضية جلسات الاستدلال الطويلة (>دقيقتين) ما لم تُضف التطبيق صراحةً إلى قائمة الاستثناءات في إعدادات تحسين البطارية. هذا هو السبب الأول لتقارير "التطبيق توقف في منتصف الاستجابة" لجميع التطبيقات في هذا الدليل.',
+            text: 'لا تعتمد على السلوك الخلفي الافتراضي لنظام Android لأي تطبيق LLM محلي. على أجهزة Samsung وOnePlus، ستقاطع السياسة الافتراضية جلسات الاستدلال الطويلة ما لم تُضف التطبيق صراحةً إلى قائمة الاستثناءات في إعدادات تحسين البطارية. هذا سبب شائع لتقارير "التطبيق توقف في منتصف الاستجابة" لجميع التطبيقات في هذا الدليل.',
           },
         ],
       },
@@ -7221,8 +7061,8 @@ snippetBlocks: [
         content: '**معظم الإخفاقات مع تطبيقات LLM المحلية على Android تنشأ من أربعة أخطاء يمكن تفاديها.**',
         items: [
           '**تثبيت Termux من Play Store.** نسخة Play Store من Termux قديمة (توقف Termux عن تحديثها عام 2020). البناء المُحدَّث الحالي موجود على F-Droid. يفشل `pkg install curl` و`pkg install ollama` على نسخة Termux من Play Store.',
-          '**توقع سرعات Snapdragon على هاتف Pixel.** NPU Tensor G4 من Google غير متاح لتطبيقات الطرف الثالث. التطبيقات الستة تعمل بالمعالج فقط على جميع طرازات Pixel. قيست أفضلية السرعة في MLC Chat على Snapdragon 8 Elite ولا تنتقل إلى Pixel.',
-          '**تخطي قائمة استثناءات تحسين البطارية على Samsung.** هواتف Galaxy تُنهي عمليات الخلفية بعدوانية. التوليد الذي يمتد أكثر من 90 ثانية سيُقطَع على الأرجح بسياسة إنهاء الخلفية ما لم يكن Termux أو تطبيق LLM في قائمة الاستثناءات صراحةً.',
+          '**توقع سرعات Snapdragon على هاتف Pixel.** NPU Tensor G4 من Google غير متاح لتطبيقات الطرف الثالث. التطبيقات الستة تعمل بالمعالج فقط على جميع طرازات Pixel.',
+          '**تخطي قائمة استثناءات تحسين البطارية على Samsung.** هواتف Galaxy تُنهي عمليات الخلفية بعدوانية. التوليد الطويل قد يُقطَع بسياسة إنهاء الخلفية ما لم يكن Termux أو تطبيق LLM في قائمة الاستثناءات صراحةً.',
           '**تنزيل نماذج أكبر مما يتحمله الجهاز.** نموذج 7B Q4_K_M (~4.7 غيغابايت) يتطلب ~6 غيغابايت RAM متاحة. على هاتف 12 غيغابايت مع عبء النظام، هذا ضيّق. على هاتف 8 غيغابايت، سيُغلق التطبيق بسبب OOM في منتصف التوليد. استخدم Phi-4 Mini (3.8B، ~2.7 غيغابايت) على أجهزة 10–12 غيغابايت؛ أما على 8 غيغابايت فالهامش ضيق، لذا استخدم Qwen3 1.7B (~1.1 غيغابايت) هناك وما دونه.',
           '**افتراض أن التخزين في "التنزيلات" متاح.** تخزّن معظم تطبيقات LLM المحلية ملفات النماذج في التخزين الخاص بالتطبيق (`/data/user/0/[حزمة-التطبيق]/`)، غير القابل للتصفح من مدير الملفات بلا root. إن نزّلت GGUF إلى مجلد التنزيلات متوقعاً أن يجده التطبيق، لن يجده — استخدم وظيفة الاستيراد المدمجة في التطبيق أو أشر إلى المسار الصحيح في الإعدادات.',
           '**تشغيل تطبيقَي استدلال في آن واحد.** كل تطبيق يحمّل النموذج في RAM. نموذجان 3B على هاتف 12 غيغابايت يتركان ~5 غيغابايت لنظام التشغيل، مما يُفعّل عمليات الإنهاء. إن كنت تستخدم MLC Chat وPocketPal AI كلاهما، أغلق أحدهما قبل فتح الآخر.',
@@ -7249,7 +7089,7 @@ snippetBlocks: [
         faqs: [
           {
             q: 'هل يستطيع Pixel 9 Pro تشغيل نموذج 7B؟',
-            a: 'نعم، يمتلك Pixel 9 Pro ذاكرة 16 غيغابايت RAM — هامش كافٍ لتشغيل نموذج 7B Q4_K_M (~4.7 غيغابايت من أوزان النموذج) مع بقاء RAM النظام متاحةً. السرعة ~8–10 رموز/ث بذلك الحجم (CPU فقط على Tensor G4). استخدم PocketPal AI أو Maid مع GGUF بحجم 7B لهذه الحالة. لسرعة محادثة فورية، التزم بـ Phi-4 Mini (3.8B، ~10–18 رمز/ث) على Pixel 9 Pro.',
+            a: 'نعم، يمتلك Pixel 9 Pro ذاكرة 16 غيغابايت RAM — هامش كافٍ لتشغيل نموذج 7B Q4_K_M (~4.7 غيغابايت من أوزان النموذج) مع بقاء RAM النظام متاحةً. يعمل على Tensor G4 بالمعالج فقط. استخدم PocketPal AI أو Maid مع GGUF بحجم 7B لهذه الحالة. لمحادثة سلسة على Pixel 9 Pro، التزم بالنموذج الأصغر Phi-4 Mini (3.8B).',
           },
           {
             q: 'هل تستخدم هذه التطبيقات NPU من Snapdragon؟',
@@ -7257,7 +7097,7 @@ snippetBlocks: [
           },
           {
             q: 'هل أستطيع تشغيل ذكاء اصطناعي محلي على Samsung Galaxy S22؟',
-            a: 'نعم، على الطرازات بذاكرة 8 غيغابايت RAM. يعمل Galaxy S22 بـ Snapdragon 8 Gen 1 (أو Exynos 2200 في بعض المناطق). يعمل PocketPal AI وMaid مع Qwen3 1.7B أو SmolLM2 1.7B بسرعة ~8–12 رمز/ث. Phi-4 Mini (3.8B) ممكن لكن ضيّق بـ 8 غيغابايت RAM — أغلق جميع التطبيقات الأخرى أولاً. ملف APK التجريبي من MLC مبني لـ Snapdragon 8 Gen 2، لذا فإن MLC Chat غير موثّق على Snapdragon 8 Gen 1.',
+            a: 'نعم، على الطرازات بذاكرة 8 غيغابايت RAM. يعمل Galaxy S22 بـ Snapdragon 8 Gen 1 (أو Exynos 2200 في بعض المناطق). يعمل PocketPal AI وMaid مع Qwen3 1.7B أو SmolLM2 1.7B بوصفهما الخيار العملي. Phi-4 Mini (3.8B) ممكن لكن ضيّق بـ 8 غيغابايت RAM — أغلق جميع التطبيقات الأخرى أولاً. ملف APK التجريبي من MLC مبني لـ Snapdragon 8 Gen 2، لذا فإن MLC Chat غير موثّق على Snapdragon 8 Gen 1.',
           },
           {
             q: 'هل أحتاج لعمل root على هاتفي للذكاء الاصطناعي المحلي؟',
@@ -7310,14 +7150,14 @@ snippetBlocks: [
           '[أفضل النماذج اللغوية المحلية 2026](/ar/local-llms/best-local-llms) — مقالة موثوقية عن النماذج: أي نماذج مفتوحة الأوزان تستخدم على جميع إعدادات الأجهزة.',
           '[أفضل بدائل مفتوحة المصدر لـ ChatGPT Plus](/ar/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI وLibreChat وJan: مقارنة ميزات مع ChatGPT Plus.',
           '[أفضل نموذج Qwen للبرمجة](/ar/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder على Android عبر Termux + Ollama: الجدوى والإعداد.',
-          '[اختيارات سريعة لتطبيقات LLM على Android](/ar/prompt-bites/best-local-llm-apps-android) — تريد فقط معرفة أيّ تطبيق تثبّت؟ مقارنة سريعة بدون قياسات أداء.',
+          '[اختيارات سريعة لتطبيقات LLM على Android](/ar/prompt-bites/best-local-llm-apps-android) — تريد فقط معرفة أيّ تطبيق تثبّت؟ مقارنة سريعة.',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'أفضل تطبيقات النماذج اللغوية المحلية لنظام Android في 2026: مقارنة 6 تطبيقات على هواتف حقيقية',
+      headline: 'أفضل تطبيقات النماذج اللغوية المحلية لنظام Android في 2026: مقارنة 6 تطبيقات',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-llm-apps-android',
@@ -7348,14 +7188,14 @@ snippetBlocks: [
     dateModified: '2026-12-22',
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
-    title: '2026년 Android용 최고의 로컬 LLM 앱: 실제 스마트폰으로 비교한 6가지 앱',
-    seoTitle: 'Android 로컬 LLM 실행 2026: 속도, GPU 및 설정 가이드',
+    title: '2026년 Android용 최고의 로컬 LLM 앱: 6가지 앱 비교',
+    seoTitle: 'Android 로컬 LLM 실행 2026: GPU 및 설정 가이드',
     intro:
-      '**저희 테스트에서 MLC Chat은 Android에서 가장 빠른 로컬 LLM 앱이었습니다 — Galaxy S25 Ultra와 OnePlus 13에서 모바일 GPU에서 실행되어 Qwen3 1.7B 기준 ~40 tokens/s를 달성하며, 동일 기기에서 CPU 전용 앱의 8–16 tokens/s를 크게 앞섭니다. 다만 Android용 APK는 2024년 9월 26일 이후 업데이트가 없으므로, 만능 앱이 아니라 속도 위주의 선택지로 보시기 바랍니다. PocketPal AI는 대부분의 사용자에게 최고의 균형 잡힌 선택입니다: 모든 GGUF 모델 지원, 세련된 네이티브 인터페이스, Android 스토리지 올바른 처리를 갖추고 있습니다. Ollama via Termux는 고급 사용자를 위한 경로입니다 — 전체 Ollama 생태계(모든 모델, OpenAI 호환 API, 도구 사용)를 스마트폰에서 이용할 수 있으며, 터미널 설정이 필요합니다. Maid는 순수 오픈소스 선택지입니다: F-Droid 배포, Play Store 의존 없음, 파일 관리자에서 직접 GGUF 가져오기. Layla는 초보자 친화적인 앱으로 엄선된 모델 다운로드를 제공합니다. Private AI는 프라이버시를 중시하는 사용자를 위한 앱이며 설정이 간단합니다. Android 사용자는 iPhone보다 결정적인 이점을 가집니다: 사이드로딩, Termux, F-Droid 설치 기능이 iOS에서는 불가능한 도구를 제공합니다.** 2026년에 6가지 Android 앱이 인터넷 연결 없이 대형 언어 모델을 완전히 오프라인으로 실행합니다: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, PocketPal AI. 각 앱은 GPU 활용 방식, 모델 라이브러리의 폭, Android 통합 수준에서 차이가 있습니다 — 최적의 선택은 속도(GPU에서 실행되는 MLC Chat), 최대 모델 유연성(Ollama via Termux), 또는 세련된 네이티브 인터페이스(Layla 또는 PocketPal AI) 중 무엇을 원하느냐에 달려 있습니다. 이 가이드는 Samsung Galaxy S25 Ultra(Snapdragon 8 Elite), Pixel 9 Pro(Tensor G4), OnePlus 13(Snapdragon 8 Elite)에서 여섯 앱을 비교하며, Snapdragon vs MediaTek vs Tensor G4의 추론 성능, Android 파편화의 현실, 각 앱의 스토리지·백그라운드 제한·Android 공유 패널 처리 방식을 다룹니다. MemoryAI는 주요 비교 이후에 추가되었으며 측정하지 않았습니다. Laria, Mobile LM Server, On Device LLM은 나중에 추가되었으며 이들도 측정하지 않았습니다.',
+      '**MLC의 Android 문서에 따르면 MLC Chat은 지원되는 Android 스마트폰의 GPU에서 모델을 실행합니다. 다만 Android용 APK는 2024년 9월 26일 이후 업데이트가 없으므로, 만능 앱이 아니라 GPU 실행용 선택지로 보시기 바랍니다. PocketPal AI는 대부분의 사용자에게 최고의 균형 잡힌 선택입니다: 모든 GGUF 모델 지원, 세련된 네이티브 인터페이스, Android 스토리지 올바른 처리를 갖추고 있습니다. Ollama via Termux는 고급 사용자를 위한 경로입니다 — 전체 Ollama 생태계(모든 모델, OpenAI 호환 API, 도구 사용)를 스마트폰에서 이용할 수 있으며, 터미널 설정이 필요합니다. Maid는 순수 오픈소스 선택지입니다: F-Droid 배포, Play Store 의존 없음, 파일 관리자에서 직접 GGUF 가져오기. Layla는 초보자 친화적인 앱으로 엄선된 모델 다운로드를 제공합니다. Private AI는 프라이버시를 중시하는 사용자를 위한 앱이며 설정이 간단합니다. Android 사용자는 iPhone보다 결정적인 이점을 가집니다: 사이드로딩, Termux, F-Droid 설치 기능이 iOS에서는 불가능한 도구를 제공합니다.** 2026년에 6가지 Android 앱이 인터넷 연결 없이 대형 언어 모델을 완전히 오프라인으로 실행합니다: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, PocketPal AI. 각 앱은 GPU 활용 방식, 모델 라이브러리의 폭, Android 통합 수준에서 차이가 있습니다 — 최적의 선택은 GPU 실행(MLC Chat), 최대 모델 유연성(Ollama via Termux), 또는 세련된 네이티브 인터페이스(Layla 또는 PocketPal AI) 중 무엇을 원하느냐에 달려 있습니다. 이 가이드는 문서에 명시된 기능을 기준으로 여섯 앱을 비교하며, Snapdragon vs MediaTek vs Tensor G4의 추론 방식, Android 파편화의 현실, 각 앱의 스토리지·백그라운드 제한·Android 공유 패널 처리 방식을 다룹니다.',
     metaDescription:
-      'Android에서 로컬 LLM이 실제로 작동하는 방식 2026 — S25 Ultra, Pixel 9 Pro, OnePlus 13에서 실제 벤치마크. GPU 속도, GGUF 지원, RAM 한계. 6개 앱 비교.',
+      'Android에서 로컬 LLM을 실행하는 방법 2026 — GPU 활용, GGUF 지원, RAM 한계. 6개 앱을 문서에 명시된 기능으로 비교.',
     twitterDescription:
-      '2026년 Android 로컬 AI: MLC Chat은 Snapdragon GPU에서 ~40 tok/s 달성. Maid는 전체 GGUF 접근 제공. Ollama via Termux는 고급 사용자의 선택. S25 Ultra, Pixel 9 Pro, OnePlus 13에서 6개 앱 전체 비교.',
+      '2026년 Android 로컬 AI: 대부분에게는 PocketPal AI, GGUF에는 Maid, 고급 사용자에게는 Ollama via Termux, GPU 실행에는 MLC Chat(2024년 이후 앱 업데이트 없음).',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -7387,20 +7227,20 @@ snippetBlocks: [
       '오프라인 ai 안드로이드 인터넷 없이',
     ],
     leadAnswerBlock:
-      '**대부분의 Android 사용자에게는 PocketPal AI가 가장 적합한 로컬 LLM 앱입니다. 모든 GGUF 모델을 지원하고 인터페이스가 세련되며 저장 공간 처리도 올바릅니다. 저희 Snapdragon 8 Elite 테스트에서는 MLC Chat이 가장 빨랐지만 ⚠️ 2024년 9월 26일 이후(2년 이상) 업데이트가 없어 유지보수가 중단되었을 수 있으니 사용 전에 확인하십시오(MLC 문서 기준 APK로만 제공). 실제 기기에서 비교한 앱은 6개이며, 아래에 소개하는 다른 앱은 측정하지 않았습니다.**',
+      '**대부분의 Android 사용자에게는 PocketPal AI가 가장 적합한 로컬 LLM 앱입니다. 모든 GGUF 모델을 지원하고 인터페이스가 세련되며 저장 공간 처리도 올바릅니다. MLC Chat은 휴대폰 GPU에서 실행되지만 ⚠️ 2024년 9월 26일 이후(2년 이상) 업데이트가 없어 유지보수가 중단되었을 수 있으니 사용 전에 확인하십시오(MLC 문서 기준 APK로만 제공). 6개 앱은 문서에 명시된 기능을 기준으로 비교했으며, PromptQuorum은 이 앱들을 측정하지 않았습니다. 추천은 편집부의 판단입니다.**',
     quickAnswerTop: {
       ko: {
         question: '2026년 Android에서 로컬 AI를 실행하기 가장 좋은 앱은 무엇입니까?',
         answer:
-          '저희 테스트에서 MLC Chat은 GPU 실행 덕분에 Snapdragon 8 Elite 기기(S25 Ultra, OnePlus 13)에서 가장 빨랐습니다(Qwen3 1.7B 기준 ~40 tokens/s). 다만 Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다. PocketPal AI는 광범위한 GGUF 지원, 세련된 인터페이스, Android 스토리지 올바른 처리로 대부분의 사용자에게 최고의 전반적 선택입니다. Ollama via Termux는 도구 사용과 OpenAI 호환 API를 포함한 완전한 Ollama 생태계를 제공합니다. Pixel 9 Pro(Tensor G4)에서는 타사 앱이 쓸 수 있는 NPU 경로가 여기에는 없습니다 — MLC Chat과 PocketPal AI 모두 CPU 전용으로 작동하며 Phi-4 Mini 기준 ~10–18 tokens/s를 제공합니다.',
+          'PocketPal AI는 광범위한 GGUF 지원, 세련된 인터페이스, Android 스토리지 올바른 처리로 대부분의 사용자에게 최고의 전반적 선택입니다. MLC의 Android 문서에 따르면 MLC Chat은 모바일 GPU에서 모델을 실행하지만, Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다. Ollama via Termux는 도구 사용과 OpenAI 호환 API를 포함한 완전한 Ollama 생태계를 제공합니다. Pixel 9 Pro(Tensor G4)에서는 타사 앱이 쓸 수 있는 NPU 경로가 여기에는 없습니다 — MLC Chat과 PocketPal AI 모두 CPU 전용으로 작동합니다.',
         bullets: [
-          'MLC Chat — 저희 테스트에서 Snapdragon 8 Elite의 GPU 실행으로 가장 빠름: Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s. APK로만 제공되며, 2024년 9월 26일 이후 앱 업데이트가 없습니다.',
+          'MLC Chat — MLC의 Android 문서에 따르면 휴대폰 GPU에서 모델을 실행합니다. APK로만 제공되며, 2024년 9월 26일 이후 앱 업데이트가 없습니다.',
           'PocketPal AI — 전반적으로 최고: GGUF 지원, 세련된 인터페이스, Android 스토리지 올바른 처리, Hugging Face 통합.',
           'Ollama via Termux — 고급 사용자에게 최고: 완전한 Ollama 생태계, 도구 사용, 기기 내 OpenAI 호환 API.',
           'Maid — 최고의 오픈소스 선택: F-Droid 배포, Google Play 의존 없음, 파일 관리자에서 직접 GGUF 가져오기.',
           'Layla — 초보자에게 최고: 엄선된 모델 다운로드, 간단한 온보딩, 터미널 불필요.',
           'Private AI — 프라이버시를 중시하는 사용자용: 기기 내 채팅과 간단한 설정.',
-          'Tensor G4(Pixel 9): NPU가 타사 앱에 노출되지 않음 — 6개 앱 모두 CPU 전용으로 실행, Phi-4 Mini 기준 10–18 tok/s.',
+          'Tensor G4(Pixel 9): NPU가 타사 앱에 노출되지 않음 — 6개 앱 모두 CPU 전용으로 실행.',
           'Android의 이점: Termux, F-Droid, 사이드로딩으로 iOS에서 불가능한 도구 사용 가능 — Ollama via Termux는 iPhone에서 구현 불가.',
         ],
         updatedDate: '2026-12-22',
@@ -7418,20 +7258,20 @@ snippetBlocks: [
       { label: 'Ollama via Termux', anchor: '#ollama-termux' },
       { label: 'Private AI', anchor: '#private-ai' },
       { label: 'PocketPal AI', anchor: '#pocketpal-ai' },
-      { label: 'MemoryAI: 편집 가능한 메모리를 갖춘 오프라인 채팅(미측정)', anchor: '#memoryai' },
-      { label: 'Laria: 로컬·클라우드 모델을 함께 쓰는 유료 어시스턴트(미측정)', anchor: '#laria' },
-      { label: 'Mobile LM Server: 휴대폰에서 돌리는 로컬 API 서버(미측정)', anchor: '#mobile-lm-server' },
-      { label: 'On Device LLM: 내장 모델로 쓰는 간단한 오프라인 채팅(미측정)', anchor: '#on-device-llm' },
-      { label: 'Conduit: Open WebUI와 자체 엔드포인트용 클라이언트(미측정)', anchor: '#conduit' },
-      { label: 'Skales: 데스크톱·휴대폰용 에이전트 앱(미측정)', anchor: '#skales' },
-      { label: 'Prefy: Android APK를 제공하는 비공개 베타 에이전트 작업 공간(미측정)', anchor: '#prefy' },
-      { label: 'Zero1LLM: 컴퓨터와 연결되는 로컬 AI(미측정)', anchor: '#zero1llm' },
-      { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)', anchor: '#kelivo' },
-      { label: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)', anchor: '#synaplan' },
-      { label: 'SeekerClaw: 클라우드 모델이나 내 서버를 쓰는 휴대폰 에이전트 (미측정)', anchor: '#seekerclaw' },
-      { label: 'Jenny: GitHub APK로 내 모델 서버를 쓸 수 있는 휴대폰 에이전트 (미측정)', anchor: '#jenny' },
-      { label: 'NobodyWho Chat: 충돌 데이터는 전송하는 오프라인 채팅 앱 (미측정)', anchor: '#nobodywho-chat' },
-      { label: 'Private AI Models(이전 Personal LLM): 무료판에 광고가 있는 오프라인 채팅 앱 (미실측)', anchor: '#private-ai-models' },
+      { label: 'MemoryAI: 편집 가능한 메모리를 갖춘 오프라인 채팅', anchor: '#memoryai' },
+      { label: 'Laria: 로컬·클라우드 모델을 함께 쓰는 유료 어시스턴트', anchor: '#laria' },
+      { label: 'Mobile LM Server: 휴대폰에서 돌리는 로컬 API 서버', anchor: '#mobile-lm-server' },
+      { label: 'On Device LLM: 내장 모델로 쓰는 간단한 오프라인 채팅', anchor: '#on-device-llm' },
+      { label: 'Conduit: Open WebUI와 자체 엔드포인트용 클라이언트', anchor: '#conduit' },
+      { label: 'Skales: 데스크톱·휴대폰용 에이전트 앱', anchor: '#skales' },
+      { label: 'Prefy: Android APK를 제공하는 비공개 베타 에이전트 작업 공간', anchor: '#prefy' },
+      { label: 'Zero1LLM: 컴퓨터와 연결되는 로컬 AI', anchor: '#zero1llm' },
+      { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트', anchor: '#kelivo' },
+      { label: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트', anchor: '#synaplan' },
+      { label: 'SeekerClaw: 클라우드 모델이나 내 서버를 쓰는 휴대폰 에이전트', anchor: '#seekerclaw' },
+      { label: 'Jenny: GitHub APK로 내 모델 서버를 쓸 수 있는 휴대폰 에이전트', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: 충돌 데이터는 전송하는 오프라인 채팅 앱', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models(이전 Personal LLM): 무료판에 광고가 있는 오프라인 채팅 앱', anchor: '#private-ai-models' },
       { label: 'Android 파편화: 스토리지, RAM, 백그라운드 제한', anchor: '#android-fragmentation' },
       { label: 'Android 공유 패널 통합', anchor: '#share-sheet' },
       { label: '사이드로드 및 Termux 경로', anchor: '#sideload-paths' },
@@ -7442,21 +7282,21 @@ snippetBlocks: [
       { label: '관련 읽을거리', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: '이 프레젠테이션은 다음을 다룹니다: 3대의 실제 스마트폰(Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13)에서 비교한 Android용 로컬 LLM 앱 6종, 속도 표(MLC Chat ~40 tok/s Snapdragon GPU, PocketPal AI ~16 tok/s), 칩셋 비교(Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), 사용 사례별 앱 선택 가이드, Android 백그라운드 제한 해결책, 피해야 할 6가지 흔한 실수. PDF를 Android 로컬 AI 참조 카드로 다운로드하십시오.',
+    gammaDescription: '이 프레젠테이션은 다음을 다룹니다: 문서에 명시된 기능을 기준으로 비교한 Android용 로컬 LLM 앱 6종, 칩셋 비교(Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), 사용 사례별 앱 선택 가이드, Android 백그라운드 제한 해결책, 피해야 할 6가지 흔한 실수. PDF를 Android 로컬 AI 참조 카드로 다운로드하십시오.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**저희 Snapdragon 8 Elite 테스트에서 MLC Chat은 속도 우위를 보였습니다.** GPU 실행으로 Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s, Phi-4 Mini 기준 ~22 tok/s를 제공합니다 — Phi-4 Mini에서는 동일 하드웨어의 CPU 전용 앱 대비 약 1.6–2.2배 속도입니다. 앱 자체는 2024년 9월 26일 이후 업데이트가 없습니다.',
+          '**Snapdragon 스마트폰에서 GPU 실행을 원한다면 MLC Chat입니다.** MLC의 Android 문서에 따르면 휴대폰 GPU에서 모델을 실행합니다. 앱 자체는 2024년 9월 26일 이후 업데이트가 없습니다.',
           '**PocketPal AI는 대부분의 Android 사용자에게 최고의 전반적 선택입니다.** 전체 GGUF 생태계를 지원하고, 모델 다운로드를 위한 Hugging Face 통합, Android 스토리지 올바른 처리, 6개 앱 중 가장 세련된 모바일 네이티브 인터페이스를 갖추고 있습니다.',
           '**Ollama via Termux는 Android에서 전체 Ollama 생태계와 OpenAI 호환 로컬 API를 제공합니다.** 여기서 로컬 API를 제공하는 유일한 앱은 아니지만(Mobile LM Server와 On Device LLM도 API를 안내합니다), 전체 Ollama 모델 라이브러리와 도구 사용을 쓸 수 있는 방법입니다.',
-          '**Tensor G4(Pixel 9 Pro)는 타사 앱에 NPU를 노출하지 않습니다.** 6개 앱 모두 Pixel 9 Pro에서 CPU 전용으로 실행되며 Phi-4 Mini 기준 10–18 tok/s를 제공합니다 — Snapdragon 8 Elite 기기의 동등한 결과보다 느립니다.',
+          '**Tensor G4(Pixel 9 Pro)는 타사 앱에 NPU를 노출하지 않습니다.** 6개 앱 모두 Pixel 9 Pro에서 CPU 전용으로 실행됩니다.',
           '**Maid는 F-Droid / Google 없는 선택입니다.** Play Store 의존 없음, Google 계정 불필요, 파일 관리자에서 직접 GGUF 가져오기. Google 서비스를 피하는 Android 사용자에게 최적입니다.',
-          '**MemoryAI는 문서, 편집 가능한 메모리, 또는 아이가 휴대폰을 쓰는 경우에 맞는 선택입니다(벤치마크 이후 추가되어 여기서는 측정하지 않았습니다).** 무료이며 오프라인으로 동작하고, PIN 잠금 키즈 모드와 GGUF 가져오기를 갖췄습니다. 클로즈드 소스이며 Google Play에는 1.0.89이 게재되어 있습니다.',
-          '**Laria는 로컬 모델과 클라우드 엔드포인트를 앱 하나에서 쓰고 싶을 때의 유료 선택지입니다(벤치마크 이후 추가되어 여기서는 측정하지 않았습니다).** 클로즈드 소스이고 미국 스토어에서 3.99달러(2026년 12월 13일 기준)이며, 개발자 페이지에는 노골적인 예시 콘텐츠가 있습니다.',
-          '**Mobile LM Server는 휴대폰에서 OpenAI나 Ollama 방식의 API를 쓰고 싶을 때의 선택지입니다(벤치마크 이후 추가되어 여기서는 측정하지 않았습니다).** 설치는 무료이지만 광고와 인앱 구매가 있고, 클로즈드 소스이며, 개인정보 처리방침과 데이터 보안 카드가 위치에 대해 서로 다르게 말합니다.',
-          '**On Device LLM은 내장 모델 7개로 쓰는 간단한 무료 오프라인 채팅입니다(벤치마크 이후 추가되어 여기서는 측정하지 않았습니다).** 버전 1.0, 설치 1,000회 이상이며, 2026년 9월 11일 이후 업데이트가 없고 공개 소스 저장소도 확인되지 않은 앱입니다.',
+          '**MemoryAI는 문서, 편집 가능한 메모리, 또는 아이가 휴대폰을 쓰는 경우에 맞는 선택입니다.** 무료이며 오프라인으로 동작하고, PIN 잠금 키즈 모드와 GGUF 가져오기를 갖췄습니다. 클로즈드 소스이며 Google Play에는 1.0.89이 게재되어 있습니다.',
+          '**Laria는 로컬 모델과 클라우드 엔드포인트를 앱 하나에서 쓰고 싶을 때의 유료 선택지입니다.** 클로즈드 소스이고 미국 스토어에서 3.99달러(2026년 12월 13일 기준)이며, 개발자 페이지에는 노골적인 예시 콘텐츠가 있습니다.',
+          '**Mobile LM Server는 휴대폰에서 OpenAI나 Ollama 방식의 API를 쓰고 싶을 때의 선택지입니다.** 설치는 무료이지만 광고와 인앱 구매가 있고, 클로즈드 소스이며, 개인정보 처리방침과 데이터 보안 카드가 위치에 대해 서로 다르게 말합니다.',
+          '**On Device LLM은 내장 모델 7개로 쓰는 간단한 무료 오프라인 채팅입니다.** 버전 1.0, 설치 1,000회 이상이며, 2026년 9월 11일 이후 업데이트가 없고 공개 소스 저장소도 확인되지 않은 앱입니다.',
           '**Android 백그라운드 제한이 가장 큰 사용성 문제입니다.** Android는 대부분의 제조사 ROM(특히 Samsung, OnePlus, Xiaomi)에서 백그라운드 프로세스를 적극적으로 종료합니다. 활성 추론을 수행하는 앱은 최근 앱 트레이에 고정하거나 배터리 최적화 설정에서 예외로 설정해야 생성 중 중단을 피할 수 있습니다.',
           '**모델 스토리지가 Android의 두 번째 큰 문제입니다.** 각 GGUF 모델은 1–8 GB를 차지합니다. Android의 내부 스토리지 파티션 분할로 인해 모델은 앱의 프라이빗 디렉토리 또는 특별히 설정된 위치에 저장해야 합니다 — 대부분의 앱에서 "다운로드" 폴더는 작동하지 않습니다.',
           '**Android의 이점은 실재합니다: Termux와 사이드로딩으로 iOS에서 구현 불가능한 도구를 사용할 수 있습니다.** Ollama via Termux는 iPhone에서 불가능합니다. F-Droid 앱과 ADB 사이드로딩으로 Google Play에 없는 앱에 접근할 수 있습니다.',
@@ -7466,12 +7306,10 @@ snippetBlocks: [
         id: 'quick-facts',
         title: '빠른 사실',
         items: [
-          '**테스트 기기:** Samsung Galaxy S25 Ultra(Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro(Tensor G4, 16 GB RAM), OnePlus 13(Snapdragon 8 Elite, 16 GB RAM).',
-          '**테스트된 칩셋 계열:** Snapdragon 8 Elite, Tensor G4(NPU가 타사 앱에 노출되지 않음), MediaTek Dimensity 9400(APU 사양 포함; 테스트 기기 아님).',
-          '**12 GB Android 기기 최적 모델:** Phi-4 Mini(3.8B, Q4_K_M에서 ~2.7 GB) — 3대의 테스트 스마트폰 모두에서 6개 앱 전체에서 작동합니다.',
+          '**다루는 칩셋 계열:** Snapdragon 8 Elite, Tensor G4(NPU가 타사 앱에 노출되지 않음), MediaTek Dimensity 9400(APU 사양 포함).',
+          '**12 GB Android 기기 최적 모델:** Phi-4 Mini(3.8B, Q4_K_M에서 ~2.7 GB).',
           '**8 GB Android 기기 최적 모델:** Qwen3 1.7B 또는 SmolLM2 1.7B — 모든 앱에서 작동; 매우 제한된 기기에는 Gemma 3 1B.',
           '**3B 모델 최소 RAM:** 기기 RAM 6 GB. 6 GB 미만은 1.7B 모델 사용.',
-          '**S25 Ultra에서 tok/s(Phi-4 Mini):** MLC Chat ~22 tok/s(GPU), PocketPal AI ~16 tok/s(CPU/Vulkan), Maid ~18 tok/s(Vulkan), Layla ~14 tok/s(CPU), Private AI ~13 tok/s(CPU), Ollama Termux ~10 tok/s(CPU).',
           '**Play Store vs F-Droid:** Layla, PocketPal AI, Private AI는 Google Play에 있습니다. MLC Chat은 MLC의 Android 문서에서 APK로 내려받습니다. Maid는 주로 F-Droid에 있습니다. Ollama via Termux는 F-Droid의 Termux가 필요합니다.',
           '**Android 공유 패널 통합:** 2026년 5월 기준 PocketPal AI와 Layla만 Android 공유 패널 입력을 네이티브로 처리합니다.',
         ],
@@ -7480,88 +7318,74 @@ snippetBlocks: [
         id: 'comparison-table',
         title: '비교 표',
         content:
-          '**토큰 속도는 Samsung Galaxy S25 Ultra(Snapdragon 8 Elite, 12 GB RAM)에서 Q4_K_M 양자화로 Phi-4 Mini를 실행하여 측정되었습니다.** 6개 앱 모두 NPU를 사용하지 않습니다. MLC의 Android 문서는 MLC Chat이 GPU에서 실행된다고 설명합니다.',
+          '**6개 앱을 GPU 활용, NPU 지원, 적합한 용도로 비교합니다.** 6개 앱 모두 NPU를 사용하지 않습니다. MLC의 Android 문서는 MLC Chat이 GPU에서 실행된다고 설명합니다.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '저희 S25 Ultra 테스트에서 MLC Chat은 Snapdragon GPU 실행 덕분에 Android 로컬 LLM 속도에서 선두를 차지했습니다 — Galaxy S25 Ultra에서 Phi-4 Mini 기준 ~22 tok/s, Qwen3 1.7B 기준 ~40 tok/s를 달성하며, Phi-4 Mini에서는 동일 하드웨어의 CPU 전용 앱 대비 약 1.6–2.2배 속도였으나, Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다.',
+            text: 'MLC의 Android 문서에 따르면 MLC Chat은 휴대폰 GPU에서 실행되지만, Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다. 대부분의 사용자에게 편집부가 추천하는 앱은 PocketPal AI입니다.',
           },
           {
             type: 'plain-terms',
-            text: 'Snapdragon 8 Elite 스마트폰을 가지고 있고 가능한 가장 빠른 추론을 원하고 2024년 9월 이후 업데이트가 없는 APK를 직접 설치할 수 있다면 MLC Chat을 선택하십시오. 최상의 모델 지원과 가장 세련된 인터페이스를 가진 최고의 전반적 앱을 원한다면 PocketPal AI를 선택하십시오. 스마트폰에서 완전한 로컬 AI API를 원하고 터미널이 익숙하다면 Ollama via Termux를 선택하십시오. Google 없이 완전히 오픈소스인 선택을 원한다면 Maid를 선택하십시오. 로컬 AI를 처음 접하고 엄선된 모델 다운로드를 원한다면 Layla를 선택하십시오. 데이터 프라이버시와 최소 권한이 주요 관심사라면 Private AI를 선택하십시오.',
+            text: 'Snapdragon 8 Elite 스마트폰을 가지고 있고 GPU 추론을 원하고 2024년 9월 이후 업데이트가 없는 APK를 직접 설치할 수 있다면 MLC Chat을 선택하십시오. 최상의 모델 지원과 가장 세련된 인터페이스를 가진 최고의 전반적 앱을 원한다면 PocketPal AI를 선택하십시오. 스마트폰에서 완전한 로컬 AI API를 원하고 터미널이 익숙하다면 Ollama via Termux를 선택하십시오. Google 없이 완전히 오픈소스인 선택을 원한다면 Maid를 선택하십시오. 로컬 AI를 처음 접하고 엄선된 모델 다운로드를 원한다면 Layla를 선택하십시오. 데이터 프라이버시와 최소 권한이 주요 관심사라면 Private AI를 선택하십시오.',
           },
         ],
-        columns: ['앱', 'tok/s(S25 Ultra, Phi-4 Mini)', 'NPU 지원', '최적 사용 사례'],
+        columns: ['앱', 'NPU 지원', '최적 사용 사례'],
         rows: [
           {
             '앱': '[MLC Chat](https://llm.mlc.ai)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '~22 tok/s(GPU)',
             'NPU 지원': '아니오(GPU)',
-            '최적 사용 사례': 'Snapdragon 스마트폰에서 속도를 우선시하는 사용자',
+            '최적 사용 사례': 'Snapdragon 스마트폰에서 GPU 실행을 원하는 사용자',
           },
           {
             '앱': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '~18 tok/s(GPU Vulkan)',
             'NPU 지원': '아니오(Vulkan GPU)',
             '최적 사용 사례': '오픈소스/F-Droid 사용자, 전체 GGUF 접근',
           },
           {
             '앱': '[Layla](https://www.layla-network.ai)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '~14 tok/s(CPU)',
             'NPU 지원': '아니오',
             '최적 사용 사례': '초보자, 엄선된 모델 다운로드',
           },
           {
             '앱': '[Ollama via Termux](https://ollama.com)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '~10 tok/s(CPU)',
             'NPU 지원': '아니오(표준 Termux 빌드에서 CPU 전용)',
             '최적 사용 사례': '고급 사용자, API 접근, 도구 사용',
           },
           {
             '앱': '[Private AI](https://play.google.com/store/apps/details?id=us.valkon.privateai)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '~13 tok/s(CPU)',
             'NPU 지원': '아니오',
             '최적 사용 사례': '프라이버시 우선 사용자',
           },
           {
             '앱': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '~16 tok/s(CPU/Vulkan)',
             'NPU 지원': '아니오(Vulkan GPU)',
             '최적 사용 사례': '대부분의 사용자 — 최고의 인터페이스 + 전체 GGUF 생태계',
           },
           {
             '앱': '[MemoryAI](/ko/power-local-llm/memoryai-review)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '측정 안 함',
-            'NPU 지원': '테스트 안 함',
-            '최적 사용 사례': '문서, 편집 가능한 메모리, 키즈 모드(벤치마크 이후 추가)',
+            'NPU 지원': '—',
+            '최적 사용 사례': '문서, 편집 가능한 메모리, 키즈 모드',
           },
           {
             '앱': '[Laria](/ko/power-local-llm/laria-review)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '측정 안 함',
-            'NPU 지원': '테스트 안 함',
+            'NPU 지원': '—',
             '최적 사용 사례': '로컬 모델과 클라우드 엔드포인트(유료 앱)',
           },
           {
             '앱': '[Mobile LM Server](/ko/power-local-llm/chaterminal-review)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '측정 안 함',
-            'NPU 지원': '테스트 안 함',
+            'NPU 지원': '—',
             '최적 사용 사례': '휴대폰의 로컬 API 서버(광고, 인앱 구매 포함)',
           },
           {
             '앱': '[On Device LLM](/ko/power-local-llm/on-device-llm-review)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '측정 안 함',
-            'NPU 지원': '테스트 안 함',
+            'NPU 지원': '—',
             '최적 사용 사례': '간단한 오프라인 채팅(2026년 9월 11일 이후 업데이트 없음)',
           },
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Pixel 9 Pro(Tensor G4)에서는 MLC Chat이 1위 자리를 내려놓습니다 — 6개 앱 모두 거기서 CPU 전용으로 실행되며, PocketPal AI와 Maid가 인터페이스 품질로 두각을 나타냅니다. 저희 수치에서 MLC Chat의 속도 우위는 Tensor G4에는 적용되지 않습니다.',
-          },
-          {
-            type: 'warning',
-            text: 'Layla와 Private AI의 tok/s 수치는 Phi-4 Mini Q4_K_M의 CPU 경로 추정치입니다. 실제 속도는 열 상태에 따라 달라집니다 — 뜨거운 스마트폰에서 지속적인 추론은 냉각 시작 수치보다 20–30% 하락할 수 있습니다.',
+            text: 'Pixel 9 Pro(Tensor G4)에서는 PocketPal AI나 Maid를 먼저 고르십시오 — 6개 앱 모두 거기서 CPU 전용으로 실행되므로 MLC Chat의 GPU 실행은 적용되지 않습니다.',
           },
         ],
       },
@@ -7573,25 +7397,25 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'plain-terms',
-            text: 'Snapdragon 8 Elite 스마트폰을 가지고 있고 가능한 가장 빠른 추론을 원하고 2024년 9월 이후 업데이트가 없는 APK를 직접 설치할 수 있다면 MLC Chat을 선택하십시오. 최상의 모델 지원과 가장 세련된 인터페이스를 가진 최고의 전반적 앱을 원한다면 PocketPal AI를 선택하십시오. 스마트폰에서 완전한 로컬 AI API를 원하고 터미널이 익숙하다면 Ollama via Termux를 선택하십시오. Google 없이 완전히 오픈소스인 선택을 원한다면 Maid를 선택하십시오. 로컬 AI를 처음 접하고 엄선된 모델 다운로드를 원한다면 Layla를 선택하십시오. 데이터 프라이버시와 최소 권한이 주요 관심사라면 Private AI를 선택하십시오.',
+            text: 'Snapdragon 8 Elite 스마트폰을 가지고 있고 GPU 추론을 원하고 2024년 9월 이후 업데이트가 없는 APK를 직접 설치할 수 있다면 MLC Chat을 선택하십시오. 최상의 모델 지원과 가장 세련된 인터페이스를 가진 최고의 전반적 앱을 원한다면 PocketPal AI를 선택하십시오. 스마트폰에서 완전한 로컬 AI API를 원하고 터미널이 익숙하다면 Ollama via Termux를 선택하십시오. Google 없이 완전히 오픈소스인 선택을 원한다면 Maid를 선택하십시오. 로컬 AI를 처음 접하고 엄선된 모델 다운로드를 원한다면 Layla를 선택하십시오. 데이터 프라이버시와 최소 권한이 주요 관심사라면 Private AI를 선택하십시오.',
           },
         ],
         items: [
           '**Snapdragon 8 Elite 스마트폰(S25 Ultra, OnePlus 13):** 2024년 9월 이후 업데이트가 없는 APK를 직접 설치할 수 있는 경우에만 MLC Chat으로 시작하고, 그렇지 않으면 PocketPal AI로 시작하십시오. MLC Chat 라이브러리에 없는 모델이 필요하다면 PocketPal AI를 두 번째 앱으로 추가하십시오 — Vulkan 가속 추론으로 전체 GGUF 생태계를 커버합니다.',
-          '**Pixel 9 Pro(Tensor G4):** MLC Chat의 속도 우위가 사라집니다 — PocketPal AI가 인터페이스 품질과 모델 폭으로 최고의 선택입니다. MLC Chat은 Tensor G4에서 CPU 전용으로 전환되어 속도 이점을 잃습니다.',
+          '**Pixel 9 Pro(Tensor G4):** PocketPal AI가 인터페이스 품질과 모델 폭으로 최고의 선택입니다. MLC Chat은 Tensor G4에서 CPU 전용으로 실행되므로 GPU 실행이 적용되지 않습니다.',
           '**모든 Android, 커스터마이징 우선:** Ollama via Termux + 로컬 Ollama 서버에 연결하는 채팅 프론트엔드가 가장 유능한 설정입니다. 약 30분의 터미널 작업이 필요하지만 OpenAI 호환 API 접근, 도구 사용, 전체 Ollama 모델 라이브러리를 제공합니다.',
           '**Google 없는 스마트폰/프라이버시:** F-Droid의 Maid. GrapheneOS, CalyxOS, 기타 Google 없는 빌드에서 작동합니다. Play Services 의존 없음.',
-          '**문서, 편집 가능한 메모리, 또는 아이가 휴대폰을 쓰는 경우:** MemoryAI(벤치마크 이후 추가, 여기서는 측정하지 않음). 무료이며 오프라인으로 동작하고 PIN 잠금 키즈 모드를 갖췄습니다. 스토어에는 RAM 4GB 이상으로 표기되어 있습니다.',
-          '**로컬 모델과 클라우드 엔드포인트를 유료 앱 하나에서:** Laria(벤치마크 이후 추가, 여기서는 측정하지 않음). 먼저 콘텐츠와 연령 등급 안내를 읽어 보세요.',
-          '**휴대폰의 OpenAI·Ollama 방식 로컬 API:** Mobile LM Server(벤치마크 이후 추가, 여기서는 측정하지 않음). 광고와 인앱 구매가 있습니다.',
-          '**내장 모델로 쓰는 간단한 무료 오프라인 채팅:** On Device LLM(벤치마크 이후 추가, 여기서는 측정하지 않음). 버전 1.0 앱으로, 2026년 9월 11일 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다.',
+          '**문서, 편집 가능한 메모리, 또는 아이가 휴대폰을 쓰는 경우:** MemoryAI. 무료이며 오프라인으로 동작하고 PIN 잠금 키즈 모드를 갖췄습니다. 스토어에는 RAM 4GB 이상으로 표기되어 있습니다.',
+          '**로컬 모델과 클라우드 엔드포인트를 유료 앱 하나에서:** Laria. 먼저 콘텐츠와 연령 등급 안내를 읽어 보세요.',
+          '**휴대폰의 OpenAI·Ollama 방식 로컬 API:** Mobile LM Server. 광고와 인앱 구매가 있습니다.',
+          '**내장 모델로 쓰는 간단한 무료 오프라인 채팅:** On Device LLM. 버전 1.0 앱으로, 2026년 9월 11일 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다.',
           '**RAM 8 GB 스마트폰:** 6개 앱 중 어느 것이든 Qwen3 1.7B 또는 SmolLM2 1.7B와 함께 사용하십시오. PocketPal AI는 제한된 기기에서 모델 스토리지를 더 우아하게 처리합니다.',
           '**Samsung Galaxy(모든 모델):** Samsung의 적극적인 백그라운드 프로세스 종료를 주의하십시오. AI 앱을 최근 앱 트레이에 고정하고 기기 케어 → 배터리 → 절전 모드 앱에서 예외로 추가하여 추론 중 중단을 피하십시오.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Snapdragon 스마트폰을 가지고 있고 주로 오프라인 채팅을 원한다면 MLC Chat(짧은 세션의 속도)과 PocketPal AI(MLC Chat 라이브러리에 없는 모델을 사용한 더 긴 작업) 모두 실행하십시오. 두 앱은 완벽하게 공존하며 별도의 모델 스토리지를 사용합니다.',
+            text: 'Snapdragon 스마트폰을 가지고 있고 주로 오프라인 채팅을 원한다면 MLC Chat(짧은 세션의 GPU 추론)과 PocketPal AI(MLC Chat 라이브러리에 없는 모델을 사용한 더 긴 작업) 모두 실행하십시오. 두 앱은 완벽하게 공존하며 별도의 모델 스토리지를 사용합니다.',
           },
         ],
       },
@@ -7599,42 +7423,38 @@ snippetBlocks: [
         id: 'chipsets',
         title: '칩셋 비교: Snapdragon vs MediaTek vs Tensor',
         content:
-          '**Snapdragon 8 Elite는 2026년 Android에서 로컬 LLM 추론을 위해 가장 유능한 칩셋입니다 — 이 칩의 GPU에서 실행한 MLC Chat이 저희 테스트에서 가장 빠른 결과를 냈습니다.** Tensor G4와 MediaTek Dimensity 9400은 6개 앱 모두를 CPU 전용 또는 GPU Vulkan 모드로만 실행합니다.',
+          '**Snapdragon 8 Elite는 2026년 Android에서 로컬 LLM 추론을 위해 가장 유능한 칩셋입니다 — MLC Chat은 이 칩의 GPU에서 모델을 실행할 수 있습니다.** Tensor G4와 MediaTek Dimensity 9400은 6개 앱 모두를 CPU 전용 또는 GPU Vulkan 모드로만 실행합니다.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Snapdragon 8 Elite에서 GPU로 실행한 MLC Chat은 Phi-4 Mini에서 CPU 전용 앱의 약 1.6–2.2배 속도를 냈습니다. 6개 앱 모두 NPU를 사용하지 않습니다.',
+            text: 'Snapdragon 8 Elite에서 MLC Chat은 GPU로 모델을 실행합니다. 6개 앱 모두 NPU를 사용하지 않습니다.',
           },
         ],
-        columns: ['칩셋', '탑재 기기', '타사 앱용 NPU', '최선의 추론 경로', 'Phi-4 Mini 속도(추정)'],
+        columns: ['칩셋', '탑재 기기', '타사 앱용 NPU', '최선의 추론 경로', ],
         rows: [
           {
             '칩셋': 'Snapdragon 8 Elite',
             '탑재 기기': 'Galaxy S25 시리즈, OnePlus 13, Xiaomi 15 Pro',
             '타사 앱용 NPU': '6개 앱에서 사용하지 않음',
             '최선의 추론 경로': 'GPU(MLC Chat) 또는 GPU Vulkan(Maid, PocketPal)',
-            'Phi-4 Mini 속도(추정)': '~22 tok/s(MLC Chat, GPU) / ~16–18 tok/s(Vulkan)',
           },
           {
             '칩셋': 'Google Tensor G4',
             '탑재 기기': 'Pixel 9 시리즈',
             '타사 앱용 NPU': '아니오 — Google이 자사 앱을 위해 NPU 예약',
             '최선의 추론 경로': 'CPU(모든 앱이 CPU 전용으로 실행)',
-            'Phi-4 Mini 속도(추정)': '~10–18 tok/s(CPU)',
           },
           {
             '칩셋': 'MediaTek Dimensity 9400',
             '탑재 기기': 'Xiaomi 15 Ultra, Oppo Find X8 Pro, Vivo X200 Pro',
             '타사 앱용 NPU': '제한적 — 실험적 NNAPI 경로를 통한 MediaTek APU 접근',
             '최선의 추론 경로': 'GPU Vulkan(타사 최선 선택); 실험적 NNAPI',
-            'Phi-4 Mini 속도(추정)': '~14–18 tok/s(Vulkan) / ~12 tok/s(CPU)',
           },
           {
             '칩셋': 'Snapdragon 8 Gen 3',
             '탑재 기기': 'Galaxy S24 시리즈, OnePlus 12',
             '타사 앱용 NPU': '6개 앱에서 사용하지 않음',
             '최선의 추론 경로': 'GPU Vulkan 또는 CPU',
-            'Phi-4 Mini 속도(추정)': '~12–15 tok/s(Vulkan)',
           },
         ],
         callouts: [
@@ -7644,7 +7464,7 @@ snippetBlocks: [
           },
           {
             type: 'tip',
-            text: 'MediaTek Dimensity 9400 스마트폰은 Maid와 PocketPal AI의 GPU Vulkan 지원으로 혜택을 받습니다. Xiaomi 15 Ultra나 Oppo Find X8 Pro를 가지고 있다면 앱 설정에서 Vulkan을 활성화하여 CPU 경로 대비 30–40% 속도 향상을 얻으십시오.',
+            text: 'MediaTek Dimensity 9400 스마트폰은 Maid와 PocketPal AI의 GPU Vulkan 지원으로 혜택을 받습니다. Xiaomi 15 Ultra나 Oppo Find X8 Pro를 가지고 있다면 앱 설정에서 Vulkan을 활성화하여 CPU 경로 대신 GPU를 사용하십시오.',
           },
         ],
       },
@@ -7652,10 +7472,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ 경고: MLC Chat 앱은 2024년 9월 26일 이후(2년 이상 전) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서는 Google Play가 아니라 APK로만 제공합니다.** **MLC Chat(Machine Learning Compilation Chat)은 저희 Snapdragon 8 Elite 테스트에서 Android용 가장 빠른 로컬 LLM 앱이었습니다.** MLC AI 팀이 개발했으며, MLCC 프레임워크를 사용하여 모델을 컴파일해 휴대폰 GPU에서 실행합니다. Android 문서에는 NPU 사용에 대한 설명이 없습니다.',
+          '**⚠️ 경고: MLC Chat 앱은 2024년 9월 26일 이후(2년 이상 전) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서는 Google Play가 아니라 APK로만 제공합니다.** **MLC Chat(Machine Learning Compilation Chat)은 휴대폰 GPU에서 모델을 실행하는 MLC AI 팀의 Android 앱입니다.** MLC AI 팀이 개발했으며, MLCC 프레임워크를 사용하여 모델을 컴파일해 GPU에서 실행합니다. Android 문서에는 NPU 사용에 대한 설명이 없습니다.',
         items: [
           '**모델 라이브러리:** 엄선됨 — MLC Chat은 모바일 최적화 사전 컴파일 모델 세트를 포함합니다(Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). 커스텀 모델 가져오기는 가능하지만 MLC 컴파일 도구 체인이 필요합니다 — 원클릭 프로세스가 아닙니다.',
-          '**GPU 활용:** MLC의 Android 문서에 따르면 모바일 GPU에서 실행됩니다. 문서화된 NPU 경로는 없습니다. S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s, Phi-4 Mini 기준 ~22 tok/s로 측정됨 — 동일 하드웨어에서 CPU 전용 ~8–16 tok/s 대비.',
+          '**GPU 활용:** MLC의 Android 문서에 따르면 모바일 GPU에서 실행됩니다. 문서화된 NPU 경로는 없습니다.',
           '**인터페이스 품질:** 깔끔하고 기능적이며 미니멀함. 채팅 인터페이스만 — 시스템 프롬프트 편집기 없음, 캐릭터 카드 없음, 다중 모델 전환 없음. 집중된 채팅 작업에 적합하며 고급 사용자 설정에는 적합하지 않습니다.',
           '**Android 공유 패널:** 2026년 5월 기준 지원되지 않습니다. 표준 공유 패널을 통해 다른 앱에서 텍스트를 받을 수 없습니다.',
           '**오프라인 신뢰성:** 우수함. 모델이 컴파일되고 캐시되면 MLC Chat은 채팅에 네트워크 연결이 필요하지 않습니다. 백그라운드 프로세스는 일부 llama.cpp 기반 앱에 비해 안정적입니다.',
@@ -7665,7 +7485,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'MLC Chat의 모델 라이브러리는 엄선되고 컴파일됩니다. 공식 라이브러리에 없는 모델(예: 파인튜닝된 Mistral Small 또는 도메인별 모델)이 필요하다면 MLC Chat은 도움이 되지 않습니다 — 임의 GGUF 지원을 위해 PocketPal AI나 Maid를 사용하십시오. MLC Chat은 유연성이 아닌 속도 도구입니다.',
+            text: 'MLC Chat의 모델 라이브러리는 엄선되고 컴파일됩니다. 공식 라이브러리에 없는 모델(예: 파인튜닝된 Mistral Small 또는 도메인별 모델)이 필요하다면 MLC Chat은 도움이 되지 않습니다 — 임의 GGUF 지원을 위해 PocketPal AI나 Maid를 사용하십시오. MLC Chat은 유연성이 아닌 특정 용도에 맞춘 도구입니다.',
           },
         ],
       },
@@ -7676,7 +7496,7 @@ snippetBlocks: [
           '**Maid는 F-Droid 우선 배포 방식의 완전한 오픈소스 Android 로컬 LLM 앱입니다 — Flutter로 빌드되었으며, llama.cpp를 추론 백엔드로 사용하고, Google Play 의존 없이 배포됩니다.** 파일 관리자에서 직접 GGUF 가져오기, 지원 기기에서 GPU Vulkan 가속, Google 없는 Android 버전(GrapheneOS, CalyxOS)에서 작동을 지원합니다.',
         items: [
           '**모델 라이브러리:** 제한 없음. 모든 GGUF 모델 파일을 Android 파일 관리자 또는 URL 다운로드로 가져올 수 있습니다. Hugging Face나 앱 엄선 라이브러리에 없는 모델도 포함됩니다.',
-          '**NPU 활용:** 지원 기기에서 GPU Vulkan 경로 — NPU 아님. Snapdragon 8 Elite에서 Vulkan은 Phi-4 Mini 기준 ~18 tok/s를 제공합니다 — MLC Chat의 ~22 tok/s 대비.',
+          '**NPU 활용:** 지원 기기에서 GPU Vulkan 경로 — NPU 아님.',
           '**인터페이스 품질:** 기능적이지만 PocketPal AI나 Layla보다 덜 세련됨. 시스템 프롬프트 편집기, 온도 조절, 기본 채팅 기록 관리 있음. 캐릭터 카드 지원은 제한적.',
           '**Android 공유 패널:** 2026년 5월 기준 지원되지 않습니다.',
           '**오프라인 신뢰성:** 우수 — llama.cpp 기반 추론은 안정적입니다. 제조사 ROM(Samsung, OnePlus)의 백그라운드 제한은 여전히 적용됩니다.',
@@ -7697,7 +7517,7 @@ snippetBlocks: [
           '**Layla는 Android 로컬 LLM 앱 중 초보자에게 가장 접근하기 쉬운 앱입니다 — 엄선된 다운로드 흐름 뒤에 모델 관리를 추상화하고, 터미널이 필요 없으며, 추론 설정을 노출하지 않고 세련된 채팅 인터페이스를 제공합니다.** 트레이드오프는 더 작은 모델 선택과 CPU 전용 추론입니다.',
         items: [
           '**모델 라이브러리:** 엄선됨, 더 작은 세트. Layla는 관리형 다운로드 경험을 제공합니다 — 앱 내 라이브러리에서 모델을 선택하면 자동으로 다운로드되고 설정됩니다. 커스텀 GGUF 가져오기는 주요 기능이 아닙니다.',
-          '**NPU 활용:** CPU 전용 경로 — GPU나 NPU를 쓰지 않습니다. 이 때문에 Layla는 Snapdragon 8 Elite에서 GPU를 쓰는 앱보다 느리지만(Phi-4 Mini 기준 ~14 tok/s) Private AI와 Ollama보다는 빠릅니다. 단, 모든 Android 칩셋에서 일관됩니다.',
+          '**NPU 활용:** CPU 전용 경로 — GPU나 NPU를 쓰지 않습니다. 모든 Android 칩셋에서 동일합니다.',
           '**인터페이스 품질:** 6개 앱 중 처음 사용자에게 가장 높음. 명확한 대화 관리, 설정 오버헤드 없음, 원활한 모델 전환이 있는 채팅 중심 인터페이스.',
           '**Android 공유 패널:** 지원됨 — Layla는 Android 공유 패널을 통해 다른 앱에서 텍스트를 받을 수 있으며, 이 가이드에서 표준 Android 공유 흐름에 통합된 두 앱 중 하나입니다.',
           '**오프라인 신뢰성:** 양호. 모델 다운로드 후 완전히 오프라인. 로컬 서버 프로세스를 실행하지 않기 때문에 백그라운드 종료에 덜 취약합니다(Ollama via Termux와 달리).',
@@ -7726,7 +7546,7 @@ snippetBlocks: [
         ],
         items: [
           '**모델 라이브러리:** 무제한 — `ollama pull [모델명]`을 통해 전체 Ollama 모델 라이브러리 사용 가능. 이 가이드의 앱 중 가장 넓은 모델 접근.',
-          '**NPU 활용:** 표준 Ollama ARM64 빌드에서 CPU 전용. 2026년 5월 기준 표준 Termux 설정에서 GPU Vulkan 또는 NPU 지원 없음. 이로 인해 Ollama는 원시 tok/s에서 가장 느립니다(S25 Ultra에서 Phi-4 Mini 기준 ~10 tok/s).',
+          '**NPU 활용:** 표준 Ollama ARM64 빌드에서 CPU 전용. 2026년 5월 기준 표준 Termux 설정에서 GPU Vulkan 또는 NPU 지원 없음.',
           '**도구 사용 및 함수 호출:** 지원됨 — Android의 Ollama는 데스크톱과 동일한 방식으로 도구 사용을 처리합니다. 도구 사용 가능 프론트엔드를 localhost:11434에 연결하십시오.',
           '**Android 공유 패널:** 직접 지원되지 않습니다. 해결책: Termux:Widget 단축키를 사용하여 클립보드 내용을 `ollama run [모델]`에 보내십시오.',
           '**백그라운드 신뢰성:** 배터리 최적화 화이트리스트 없이는 Samsung과 OnePlus에서 문제 있음. Termux:Widget 단축키를 `ollama serve`용으로 만들고 최근 앱 트레이에 Termux를 고정하십시오. Samsung One UI는 Termux에 대해 "절전 모드 앱"을 명시적으로 비활성화해야 합니다.',
@@ -7735,7 +7555,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: '스마트폰의 Ollama via Termux는 데스크톱의 Ollama보다 현저히 느립니다 — S25 Ultra에서 Phi-4 Mini 기준 ~10 tok/s 대 RTX 4090에서 60+ tok/s. 성능이 아닌 편의성(오프라인 주머니 API, 데스크톱에서 떨어진 곳에서의 빠른 쿼리)을 위해 사용하십시오. 모바일에서 대형 모델 품질을 원한다면 Chrome의 Open WebUI를 통해 Ollama를 실행하는 홈 머신에 원격으로 연결하는 것이 여전히 최선입니다.',
+            text: '스마트폰의 Ollama via Termux는 데스크톱의 Ollama보다 현저히 느립니다. 성능이 아닌 편의성(오프라인 주머니 API, 데스크톱에서 떨어진 곳에서의 빠른 쿼리)을 위해 사용하십시오. 모바일에서 대형 모델 품질을 원한다면 Chrome의 Open WebUI를 통해 Ollama를 실행하는 홈 머신에 원격으로 연결하는 것이 여전히 최선입니다.',
           },
           {
             type: 'tip',
@@ -7750,7 +7570,7 @@ snippetBlocks: [
           '**Private AI는 기기 내 추론과 간단한 설정을 원하는, 프라이버시를 중시하는 사용자를 위한 Android 로컬 LLM 앱입니다.** 네트워크 동작에 대한 독립 감사는 여기서 인용하지 않으므로, 민감한 텍스트를 맡기기 전에 Google Play의 데이터 보안 항목과 권한 목록을 확인하십시오.',
         items: [
           '**모델 라이브러리:** 엄선된 모델 세트. 임의의 Hugging Face 저장소에는 접근할 수 없어 유연성이 낮고 선택 폭이 좁습니다.',
-          '**NPU 활용:** CPU 전용 경로. 모든 칩셋에서 일관적으로 Phi-4 Mini 기준 ~13 tok/s(S25 Ultra).',
+          '**NPU 활용:** CPU 전용 경로. 모든 칩셋에서 일관됩니다.',
           '**인터페이스 품질:** 깔끔하고 미니멀함. 대화 내보내기를 지원하는 채팅 중심 구성. 고급 설정 옵션(온도, top-p, 시스템 프롬프트)이 없으며 의도적으로 단순화되었습니다.',
           '**Android 공유 패널:** 2026년 5월 기준 지원되지 않습니다.',
           '**오프라인 사용:** 모델을 내려받은 뒤 오프라인으로 쓰도록 만들어졌습니다. 본인 휴대폰의 비행기 모드에서 확인하십시오.',
@@ -7771,7 +7591,7 @@ snippetBlocks: [
           '**PocketPal AI는 2026년 대부분의 사용자에게 Android용 최고의 전반적 로컬 LLM 앱입니다.** 전체 GGUF 모델 생태계(Hugging Face의 모든 모델), GPU Vulkan 가속, 6개 앱 중 가장 세련된 모바일 네이티브 인터페이스, Android 공유 패널 직접 지원, 올바른 Android 스토리지 처리를 결합합니다 — 이 가이드의 다른 어떤 앱도 이 조합을 갖추지 못했습니다.',
         items: [
           '**모델 라이브러리:** 전체 GGUF 생태계 — 앱 내에서 직접 Hugging Face에서 탐색 및 다운로드, 또는 로컬 GGUF 파일 가져오기. Maid와 동일한 폭을 커버하되 엄선된 검색 인터페이스 추가.',
-          '**NPU 활용:** 지원 기기에서 GPU Vulkan 경로. Snapdragon 8 Elite에서 Phi-4 Mini 기준 ~16 tok/s 제공 — MLC Chat(~22 tok/s) 대비 뒤지지만 동일 기기의 모든 CPU 전용 앱보다 앞섭니다.',
+          '**NPU 활용:** 지원 기기에서 GPU Vulkan 경로.',
           '**인터페이스 품질:** 6개 앱 중 최고의 모바일 네이티브 인터페이스. 제스처 탐색, 대화 관리, 시스템 프롬프트 편집기, 모델 벤치마킹, 모델별 설정 패널. React Native + llama.rn으로 빌드됨.',
           '**Android 공유 패널:** 지원됨 — PocketPal AI와 Layla는 이 가이드에서 Android 공유 패널에 통합된 유일한 두 앱입니다. 모든 앱에서 텍스트 선택 → 공유 → PocketPal AI.',
           '**오프라인 신뢰성:** 우수함. 백그라운드 서버 프로세스 없음(Ollama via Termux와 달리) — 추론이 프로세스 내에서 실행되어 서버 기반 접근을 괴롭히는 Android 백그라운드 종료 문제를 피합니다.',
@@ -7787,9 +7607,9 @@ snippetBlocks: [
       },
       memoryAI: {
         id: 'memoryai',
-        title: 'MemoryAI: 편집 가능한 메모리를 갖춘 오프라인 채팅(미측정)',
+        title: 'MemoryAI: 편집 가능한 메모리를 갖춘 오프라인 채팅',
         content:
-          '**MemoryAI는 Android용 무료 오프라인 채팅 앱으로, 문서 질의응답, 기기 안에서 편집할 수 있는 메모리, PIN으로 잠그는 키즈 모드를 갖추고 있습니다.** 주요 비교 이후에 추가되었기 때문에 비교표에는 없고 저희 테스트 대상도 아니었습니다.',
+          '**MemoryAI는 Android용 무료 오프라인 채팅 앱으로, 문서 질의응답, 기기 안에서 편집할 수 있는 메모리, PIN으로 잠그는 키즈 모드를 갖추고 있습니다.**',
         items: [
           '**모델 라이브러리:** 모델은 앱 안에서 내려받으며(각 0.3–4GB), Hugging Face에서 직접 만든 GGUF 파일을 가져올 수 있습니다. 추론 엔진은 llama.cpp와 Google의 LiteRT 두 가지를 씁니다.',
           '**기능:** 문서 질의응답, 열어서 편집·삭제할 수 있는 에이전트 메모리, 핸즈프리 음성(개발자 설명서에 따르면 Android 받아쓰기는 온라인으로 동작할 수 있음)과 읽어주기, 비전 모델을 이용한 이미지 이해, 부모 PIN으로 잠그는 키즈 모드.',
@@ -7800,18 +7620,18 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '위 내용은 스토어 정보, 개인정보 처리방침, 그리고 저희 글을 검토한 개발자의 설명에 근거합니다. MemoryAI를 저희 테스트 폰에서 직접 측정하지는 않았습니다. 자세한 내용은 [MemoryAI 리뷰](/ko/power-local-llm/memoryai-review)를 참고하세요.',
+            text: '위 내용은 스토어 정보, 개인정보 처리방침, 그리고 저희 글을 검토한 개발자의 설명에 근거합니다. PromptQuorum은 MemoryAI를 테스트하지 않았습니다. 자세한 내용은 [MemoryAI 리뷰](/ko/power-local-llm/memoryai-review)를 참고하세요.',
           },
         ],
       },
       laria: {
         id: 'laria',
-        title: 'Laria: 로컬·클라우드 모델을 함께 쓰는 유료 어시스턴트(미측정)',
+        title: 'Laria: 로컬·클라우드 모델을 함께 쓰는 유료 어시스턴트',
         content:
-          '**Laria는 내려받는 로컬 모델과 선택형 클라우드 엔드포인트를 함께 쓰는 유료 Android 어시스턴트입니다.** 주요 비교 이후에 추가되어 속도 수치에는 포함되지 않았습니다.',
+          '**Laria는 내려받는 로컬 모델과 선택형 클라우드 엔드포인트를 함께 쓰는 유료 Android 어시스턴트입니다.**',
         items: [
           '**모델과 엔드포인트:** 로컬 모델을 내려받아 사용하며(개발자에 따르면 Gemma, Granite, Qwen, Phi, SmolLM, Mistral 등이며 LiteRT, ONNX, GGUF 빌드), OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio 같은 클라우드·서버 엔드포인트에도 연결할 수 있어 모든 것이 휴대폰에 남는 것은 아닙니다.',
-          '**기능:** 이미지 입력과 음성을 지원하는 채팅. 개발자 페이지의 모델 점수는 저희가 아니라 개발자 자신의 벤치마크 결과입니다.',
+          '**기능:** 이미지 입력과 음성을 지원하는 채팅. 개발자 페이지의 모델 점수는 개발자 자신의 벤치마크 결과입니다.',
           '**가격과 업데이트:** 유료 설치(2026년 12월 13일 미국 Play 스토어 기준 3.99달러, 한국에서의 가격은 다를 수 있습니다. 다른 나라는 현지 가격). 마지막 업데이트는 2026년 11월 12일, 다운로드 1,000회 이상. 버전 번호는 공개되어 있지 않습니다.',
           '**개인정보와 콘텐츠:** 개발자의 개인정보 고지는 로컬 모델 사용 시 아무것도 수집하지 않는다고 하지만, Play의 데이터 보안 카드에는 위치가 공유될 수 있다고도 적혀 있습니다. 클로즈드 소스입니다. 개발자의 모델 페이지 예시 답변에는 컴패니언 스타일의 성적으로 노골적인 문장이 포함되어 있으며, Play 등급은 Teen입니다.',
           '**설치 경로:** Google Play 스토어.',
@@ -7819,15 +7639,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '위 내용은 Play 게재 정보와 개발자의 페이지에 근거합니다. Laria를 저희 테스트 폰에서 직접 열어 보지는 않았습니다. 자세한 내용은 [Laria 리뷰](/ko/power-local-llm/laria-review)를 참고하세요.',
+            text: '위 내용은 Play 게재 정보와 개발자의 페이지에 근거합니다. PromptQuorum은 Laria를 테스트하지 않았습니다. 자세한 내용은 [Laria 리뷰](/ko/power-local-llm/laria-review)를 참고하세요.',
           },
         ],
       },
       mobileLMServer: {
         id: 'mobile-lm-server',
-        title: 'Mobile LM Server: 휴대폰에서 돌리는 로컬 API 서버(미측정)',
+        title: 'Mobile LM Server: 휴대폰에서 돌리는 로컬 API 서버',
         content:
-          '**Mobile LM Server(Play 표기 「Mobile LM Server - Local AI」)는 휴대폰에서 모델을 실행하고 OpenAI·Ollama 호환 API 서버를 제공합니다.** 주요 비교 이후에 추가되어 속도 수치에는 포함되지 않았습니다.',
+          '**Mobile LM Server(Play 표기 「Mobile LM Server - Local AI」)는 휴대폰에서 모델을 실행하고 OpenAI·Ollama 호환 API 서버를 제공합니다.**',
         items: [
           '**엔진과 API:** 게재 정보에 따르면 LiteRT-LM과 llama.cpp(GGUF) 엔진, OpenAI·Ollama 호환 API 서버, 클라우드로의 선택형 하이브리드 라우팅을 갖췄습니다.',
           '**비용과 광고:** 설치는 무료이지만 Play에 「광고 포함」과 「인앱 구매」가 표시되어 있으며, 구매로 무엇이 열리는지는 문서화되어 있지 않습니다.',
@@ -7838,15 +7658,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '위 내용은 Play 게재 정보와 개발자의 개인정보 처리방침에 근거합니다. Mobile LM Server를 저희 테스트 폰에서 직접 열어 보지는 않았습니다. 자세한 내용은 [Mobile LM Server 리뷰](/ko/power-local-llm/chaterminal-review)를 참고하세요.',
+            text: '위 내용은 Play 게재 정보와 개발자의 개인정보 처리방침에 근거합니다. PromptQuorum은 Mobile LM Server 앱을 테스트하지 않았습니다. 자세한 내용은 [Mobile LM Server 리뷰](/ko/power-local-llm/chaterminal-review)를 참고하세요.',
           },
         ],
       },
       onDeviceLLM: {
         id: 'on-device-llm',
-        title: 'On Device LLM: 내장 모델로 쓰는 간단한 오프라인 채팅(미측정)',
+        title: 'On Device LLM: 내장 모델로 쓰는 간단한 오프라인 채팅',
         content:
-          '**On Device LLM(Play 표기 「Local LLM」, 개발사 Feather AI)은 내장 모델 7개와 선택형 로컬 API를 갖춘 무료 Android 채팅 앱입니다.** 주요 비교 이후에 추가되어 속도 수치에는 포함되지 않았습니다.',
+          '**On Device LLM(Play 표기 「Local LLM」, 개발사 Feather AI)은 내장 모델 7개와 선택형 로컬 API를 갖춘 무료 Android 채팅 앱입니다.**',
         items: [
           '**모델:** 내장 모델 7개와 붙여 넣을 수 있는 GGUF 링크를 지원하며, 다운로드는 기본적으로 Hugging Face에서 받습니다. 추론 엔진은 명시되어 있지 않습니다.',
           '**로컬 API:** 포트 11434의 선택형 OpenAI 호환 API로, 기본값은 꺼짐이며 인증이 없습니다.',
@@ -7857,15 +7677,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '위 내용은 Play 게재 정보와 개발자의 페이지에 근거합니다. On Device LLM을 저희 테스트 폰에서 직접 열어 보지는 않았습니다. 자세한 내용은 [On Device LLM 리뷰](/ko/power-local-llm/on-device-llm-review)를 참고하세요.',
+            text: '위 내용은 Play 게재 정보와 개발자의 페이지에 근거합니다. PromptQuorum은 On Device LLM 앱을 테스트하지 않았습니다. 자세한 내용은 [On Device LLM 리뷰](/ko/power-local-llm/on-device-llm-review)를 참고하세요.',
           },
         ],
       },
       conduit: {
         id: 'conduit',
-        title: 'Conduit: Open WebUI와 자체 엔드포인트용 클라이언트(미측정)',
+        title: 'Conduit: Open WebUI와 자체 엔드포인트용 클라이언트',
         content:
-          '**Conduit은 직접 운영하는 Open WebUI 서버용 Android·iPhone 클라이언트로, OpenAI 호환 엔드포인트, Ollama, OpenRouter, Hermes 에이전트에도 직접 연결합니다.** 주요 비교 이후에 추가되어 속도 수치에는 포함되어 있지 않습니다.',
+          '**Conduit은 직접 운영하는 Open WebUI 서버용 Android·iPhone 클라이언트로, OpenAI 호환 엔드포인트, Ollama, OpenRouter, Hermes 에이전트에도 직접 연결합니다.**',
         items: [
           '**백엔드:** Open WebUI, LibreChat(베타), OpenAI 호환 엔드포인트 직접 연결, Ollama, OpenRouter, Hermes 에이전트. 휴대폰 자체에서 실행되는 것은 iPhone의 Apple 기기 내 모델(iOS 26)뿐입니다.',
           '**기능:** 스트리밍 채팅, 파일·이미지 첨부, 음성 입력과 음성 통화 모드, 홈 화면 위젯, 공유 시트.',
@@ -7876,15 +7696,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '위 내용은 Play 등록 정보, 개발자 웹사이트, 개인정보 처리방침, GitHub 저장소에서 가져온 것이며, 저희 테스트 휴대폰에서 Conduit을 열어 보지는 않았습니다. 자세한 내용: [Conduit 리뷰](/ko/power-local-llm/conduit-review).',
+            text: '위 내용은 Play 등록 정보, 개발자 웹사이트, 개인정보 처리방침, GitHub 저장소에서 가져온 것이며, PromptQuorum은 Conduit 앱을 테스트하지 않았습니다. 자세한 내용: [Conduit 리뷰](/ko/power-local-llm/conduit-review).',
           },
         ],
       },
       skales: {
         id: 'skales',
-        title: 'Skales: 데스크톱·휴대폰용 에이전트 앱(미측정)',
+        title: 'Skales: 데스크톱·휴대폰용 에이전트 앱',
         content:
-          '**Skales는 Windows, Mac, Linux, Android, iPhone용 독점 AI 에이전트 앱이며, 모바일 앱은 Google Play에서 받을 수 있습니다.** 주요 비교 이후에 추가되어 비교표에 없으며 저희 테스트 대상도 아니었습니다.',
+          '**Skales는 Windows, Mac, Linux, Android, iPhone용 독점 AI 에이전트 앱이며, 모바일 앱은 Google Play에서 받을 수 있습니다.**',
         items: [
           '**기능:** 개발사 설명에 따르면 사용자가 고른 모델로 도구와 메모리를 활용해 여러 단계의 작업을 계획하고 실행하는 에이전트입니다. 휴대폰 앱은 단독으로 동작하거나 QR 코드로 종단간 암호화 릴레이를 거쳐 데스크톱과 연결되며, 모바일 페이지는 기기에서 모델도 실행할 수 있다고 설명합니다. 이 내용은 확인하지 않았습니다.',
           '**모델:** Skales 앱 전체 기준으로 개발사는 무료 체험 모델, 자신의 제공업체 키, Skales Local, Ollama, LM Studio를 언급합니다. 휴대폰 앱이 이 중 무엇을 지원하는지는 확인하지 않았습니다.',
@@ -7895,15 +7715,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '위 내용은 개발자 웹사이트, 개인정보 처리 안내, 라이선스, GitHub 저장소에서 가져온 것이며, 저희 테스트 휴대폰에서 Skales를 열어 보지는 않았습니다. 자세한 내용: [Skales 리뷰](/ko/power-local-llm/skales-review).',
+            text: '위 내용은 개발자 웹사이트, 개인정보 처리 안내, 라이선스, GitHub 저장소에서 가져온 것이며, PromptQuorum은 Skales 앱을 테스트하지 않았습니다. 자세한 내용: [Skales 리뷰](/ko/power-local-llm/skales-review).',
           },
         ],
       },
       prefy: {
         id: 'prefy',
-        title: 'Prefy: Android APK를 제공하는 비공개 베타 에이전트 작업 공간(미측정)',
+        title: 'Prefy: Android APK를 제공하는 비공개 베타 에이전트 작업 공간',
         content:
-          '**Prefy는 Mac·Windows·Linux 앱과 함께 Android 버전을 서명된 APK 또는 Chrome 웹 앱으로 제공하는 멀티 모델 에이전트 작업 공간입니다.** 주요 비교 이후에 추가되어 비교표에 없으며 저희 테스트 대상도 아니었습니다.',
+          '**Prefy는 Mac·Windows·Linux 앱과 함께 Android 버전을 서명된 APK 또는 Chrome 웹 앱으로 제공하는 멀티 모델 에이전트 작업 공간입니다.**',
         items: [
           '**기능:** 개발사는 에이전트들이 편집 가능한 하나의 메모리, 40개 이상의 커넥터, 전송·예약·결제 전 승인 단계를 공유하며 데스크톱 앱 및 Telegram 봇과 동기화된다고 설명합니다. 이 중 어느 것도 확인하지 않았습니다.',
           '**모델:** 휴대폰 앱은 작업 공간의 클라이언트입니다. 개발사는 제공업체로 Claude, Codex, Gemini, Grok, Cursor(Grok Build로 개칭), 로컬 Ollama를 꼽고 Ollama는 데스크톱과 Linux 구성에서 설명하므로, 휴대폰 자체에서 모델을 실행하는 방법은 문서화되어 있지 않습니다.',
@@ -7914,14 +7734,14 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '위 내용은 개발사의 웹사이트, 개인정보 처리방침, 변경 내역에서 가져왔으며, 저희 테스트 휴대폰에서 Prefy를 열어 보지는 않았습니다. 자세한 내용: [Prefy 리뷰](/ko/power-local-llm/prefy-review).',
+            text: '위 내용은 개발사의 웹사이트, 개인정보 처리방침, 변경 내역에서 가져왔으며, PromptQuorum은 Prefy 앱을 테스트하지 않았습니다. 자세한 내용: [Prefy 리뷰](/ko/power-local-llm/prefy-review).',
           },
         ],
       },
       zero1llm: {
         id: 'zero1llm',
-        title: 'Zero1LLM: 컴퓨터와 연결되는 로컬 AI(미측정)',
-        content: '**Zero1LLM은 독점 로컬 AI 앱으로, Windows·Mac·Linux 앱과 함께 Android 버전이 Google Play에 있습니다.** 주요 비교 이후에 추가되어 비교 표에 없으며 시험 대상도 아니었습니다.',
+        title: 'Zero1LLM: 컴퓨터와 연결되는 로컬 AI',
+        content: '**Zero1LLM은 독점 로컬 AI 앱으로, Windows·Mac·Linux 앱과 함께 Android 버전이 Google Play에 있습니다.**',
         items: [
           '**기능:** Play 등록 정보에 따르면 지원 모델을 휴대폰에서 실행하거나 Mac·PC의 Zero1LLM에 연결하거나 클라우드 제공업체를 사용하며, 출처 있는 웹 검색과 파일 첨부를 지원합니다.',
           '**가격:** 제작사는 모바일 앱이 포함된 무료 플랜을 안내하며 유료 플랜은 월 15달러부터입니다.',
@@ -7931,15 +7751,15 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '위 내용은 Play 등록 정보와 제작사 웹사이트, 개인정보 처리방침에 근거합니다. 테스트 휴대폰에서 Zero1LLM을 열어 보지는 않았습니다. 자세한 내용: [Zero1LLM 리뷰](/ko/power-local-llm/zero1llm-review).',
+            text: '위 내용은 Play 등록 정보와 제작사 웹사이트, 개인정보 처리방침에 근거합니다. PromptQuorum은 Zero1LLM 앱을 테스트하지 않았습니다. 자세한 내용: [Zero1LLM 리뷰](/ko/power-local-llm/zero1llm-review).',
           },
         ],
       },
       kelivo: {
         id: 'kelivo',
-        title: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)',
+        title: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트',
         content:
-          '**Kelivo는 휴대폰에서 모델을 실행하는 대신 본인의 API 키와 OpenAI 호환 엔드포인트에 연결하는 Android·iPhone·데스크톱용 채팅 클라이언트입니다.** 주요 비교 이후에 추가되어 비교 표에는 없으며 우리의 테스트 대상도 아니었습니다.',
+          '**Kelivo는 휴대폰에서 모델을 실행하는 대신 본인의 API 키와 OpenAI 호환 엔드포인트에 연결하는 Android·iPhone·데스크톱용 채팅 클라이언트입니다.**',
         items: [
           '**백엔드:** 본인의 API 키, ChatGPT·Grok·Kimi Code 계정 로그인, 자체 호스팅 모델을 포함한 모든 OpenAI 호환 엔드포인트. Kelivo 자체는 모델을 실행하지 않습니다.',
           '**기능:** 웹 검색, MCP 서버, 스킬, 장기 메모리, 이미지·문서 입력, 음성 입출력을 지원하는 채팅과, 모델이 휴대폰의 Linux 샌드박스에서 파일을 편집할 수 있는 워크스페이스.',
@@ -7956,9 +7776,9 @@ snippetBlocks: [
       },
       synaplan: {
         id: 'synaplan',
-        title: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)',
+        title: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트',
         content:
-          '**Synaplan의 Android 앱은 Synaplan 서버에 연결하는 클라이언트입니다. [기본 연결 대상은 개발사가 호스팅하는 서비스](https://docs.synaplan.com/mobile-apps)(metadist data management GmbH)이며, 직접 호스팅하는 서버로 바꿀 수도 있습니다.** 주요 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트 휴대폰에서 측정하지 않았습니다.',
+          '**Synaplan의 Android 앱은 Synaplan 서버에 연결하는 클라이언트입니다. [기본 연결 대상은 개발사가 호스팅하는 서비스](https://docs.synaplan.com/mobile-apps)(metadist data management GmbH)이며, 직접 호스팅하는 서버로 바꿀 수도 있습니다.**',
         items: [
           '**텍스트가 전송되는 곳:** 기본 설정에서는 대화와 업로드한 파일이 개발사의 호스팅 서비스로 전송됩니다. 앱의 연결 대상을 내 서버로 바꿀 수 있으며, 이때 텍스트가 그 서버 밖으로 나가는지는 서버에 설정한 모델(Ollama를 통한 로컬 모델 또는 클라우드 제공업체)에 달려 있습니다. 두 스토어 설명 어디에도 휴대폰에서 실행되는 모델은 언급되어 있지 않습니다.',
           '**스토어에 안내된 기능:** 내 파일에 질문하고 출처 확인, 지식 폴더, 음성 입력, 실시간 음성 대화, 이미지 생성.',
@@ -7975,9 +7795,9 @@ snippetBlocks: [
       },
       seekerclaw: {
         id: 'seekerclaw',
-        title: 'SeekerClaw: 클라우드 모델이나 내 서버를 쓰는 휴대폰 에이전트 (미측정)',
+        title: 'SeekerClaw: 클라우드 모델이나 내 서버를 쓰는 휴대폰 에이전트',
         content:
-          '**SeekerClaw는 휴대폰에서 AI 에이전트를 실행하고 Telegram이나 Discord로 대화하는 오픈소스 Android 앱입니다. [모델은 휴대폰에서 실행되지 않습니다](https://github.com/sepivip/SeekerClaw#limits).** 주요 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트 휴대폰에서 측정하지 않았습니다.',
+          '**SeekerClaw는 휴대폰에서 AI 에이전트를 실행하고 Telegram이나 Discord로 대화하는 오픈소스 Android 앱입니다. [모델은 휴대폰에서 실행되지 않습니다](https://github.com/sepivip/SeekerClaw#limits).**',
         items: [
           '**텍스트가 전달되는 곳:** 프롬프트와 대화 맥락은 선택한 모델 제공업체(Claude, OpenAI, xAI Grok, OpenRouter)나 직접 운영하는 OpenAI 호환 서버로 전송됩니다. README와 변경 기록에는 Ollama가 언급됩니다. 채팅 메시지는 Telegram이나 Discord를 거칩니다.',
           '**설정 순서:** [README의 설정 단계](https://github.com/sepivip/SeekerClaw#get-started)는 클라우드 제공업체로 시작하며, 사용자 지정 엔드포인트는 이후 설정에서 추가합니다. 입력 양식은 비어 있지 않은 API 키를 요구하고, http://를 쓰면 키가 암호화되지 않은 채 전송된다고 경고합니다. 당사는 앱을 어떤 서버에도 연결하지 않았습니다.',
@@ -7995,9 +7815,9 @@ snippetBlocks: [
       },
       jenny: {
         id: 'jenny',
-        title: 'Jenny: GitHub APK로 내 모델 서버를 쓸 수 있는 휴대폰 에이전트 (미측정)',
+        title: 'Jenny: GitHub APK로 내 모델 서버를 쓸 수 있는 휴대폰 에이전트',
         content:
-          '**Jenny는 메모리와 파일을 휴대폰에 보관하는 무료 오픈소스 Android AI 에이전트입니다. [직접 운영하는 모델 서버(Ollama, LM Studio 등)를 쓸 수 있는 것은 무료 GitHub APK뿐입니다](https://jenny.flagdizero.com/docs/reference/local-models/).** 앱에는 모델이 포함되어 있지 않습니다. 주요 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트 휴대폰에서 측정하지 않았습니다.',
+          '**Jenny는 메모리와 파일을 휴대폰에 보관하는 무료 오픈소스 Android AI 에이전트입니다. [직접 운영하는 모델 서버(Ollama, LM Studio 등)를 쓸 수 있는 것은 무료 GitHub APK뿐입니다](https://jenny.flagdizero.com/docs/reference/local-models/).** 앱에는 모델이 포함되어 있지 않습니다.',
         items: [
           '**이름은 같고 버전은 둘:** [같은 이름의 Google Play 앱](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ko)은 3일 체험 후 월 요금제로 바뀌는 구독 상품입니다. 해당 [개인정보처리방침](https://jenny.flagdizero.com/play/privacy/en/)에 따르면 요청은 개발자의 서버와 라우팅 서비스를 거쳐 데이터를 보관하지 않는 모델 제공업체로 전달됩니다.',
           '**텍스트가 전달되는 곳(GitHub 버전):** 직접 운영하는 서버나 본인의 API 키를 쓰면, 선택한 모델 제공업체가 메시지, 도구 실행 결과, 에이전트가 읽은 파일을 받습니다. [개인정보 안내 페이지](https://jenny.flagdizero.com/privacy/)에 따르면 Jenny 계정이나 서버는 없습니다. 에이전트가 검색 도구를 사용하면 웹 검색은 Bing으로 전송되며, 앱은 매일 GitHub에서 업데이트를 확인합니다.',
@@ -8015,9 +7835,9 @@ snippetBlocks: [
       },
       nobodywhoChat: {
         id: 'nobodywho-chat',
-        title: 'NobodyWho Chat: 충돌 데이터는 전송하는 오프라인 채팅 앱 (미측정)',
+        title: 'NobodyWho Chat: 충돌 데이터는 전송하는 오프라인 채팅 앱',
         content:
-          '**NobodyWho Chat은 내려받은 모델을 휴대폰에서 실행하는 Android용 무료 오픈소스 앱으로, 스토어에는 [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)로 등록되어 있습니다.** 본 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트용 휴대폰에서 측정하지 않았습니다.',
+          '**NobodyWho Chat은 내려받은 모델을 휴대폰에서 실행하는 Android용 무료 오픈소스 앱으로, 스토어에는 [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)로 등록되어 있습니다.**',
         items: [
           '**모델과 기능:** [개발사 게시글](https://www.nobodywho.ai/posts/nobodywho-chat-app)은 앱에서 내려받는 모델로 Gemma 4, Ministral, Granite, LFM, Qwen 등을 듭니다. 개발사는 멀티모달 모델의 이미지·오디오 입력, 음성 기능, 일부 모델의 도구 호출도 설명합니다. 앱이 읽는 모델 목록에는 확인 당시 약 0.5~3.8 GB 크기의 채팅 모델이 있었습니다.',
           '**입력한 텍스트가 가는 곳:** [개인정보처리방침](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)에 따르면 대화는 휴대폰에서 처리되고 저장됩니다. 익명 충돌 보고서와 일부 세션의 성능 데이터는 진단 서비스 Sentry로 전송됩니다. 오류 유형, 앱과 OS 버전, 기기 모델, 사용 중인 모델 이름이 포함되며 메시지는 포함되지 않습니다. 이 보고를 끄는 설정은 방침에 나와 있지 않습니다. Google Play에는 앱 정보와 성능 데이터가 수집되며 공유될 수 있다고 표시되어 있습니다.',
@@ -8035,9 +7855,9 @@ snippetBlocks: [
       },
       privateAiModels: {
         id: 'private-ai-models',
-        title: 'Private AI Models(이전 Personal LLM): 무료판에 광고가 있는 오프라인 채팅 앱 (미실측)',
+        title: 'Private AI Models(이전 Personal LLM): 무료판에 광고가 있는 오프라인 채팅 앱',
         content:
-          '**Private AI Models(이전 이름 Personal LLM)는 개발자에 따르면 공개 모델을 휴대폰에서 직접 실행하는 Android용 무료 앱으로, [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm)에서 받을 수 있습니다.** 무료판에는 광고가 표시됩니다. 주요 비교 이후에 추가해 비교표에는 없으며, 테스트 휴대폰에서 측정하지 않았습니다.',
+          '**Private AI Models(이전 이름 Personal LLM)는 개발자에 따르면 공개 모델을 휴대폰에서 직접 실행하는 Android용 무료 앱으로, [Google Play](https://play.google.com/store/apps/details?id=com.chinesepowered.localllm)에서 받을 수 있습니다.** 무료판에는 광고가 표시됩니다.',
         items: [
           '**모델과 기능:** [공식 사이트](https://llm.chinesepowered.com/)와 스토어 설명은 모델 목록에 Qwen 3.5, Gemma 4, GLM 4.6V Flash, Ministral 3를 들고, URL로 임의의 GGUF 파일도 불러올 수 있다고 안내합니다. 첨부한 PDF·텍스트·Markdown 파일의 휴대폰 내 검색, 추가 파일을 통한 이미지 입력, 기기 내 읽어주기, 내장 속도 테스트도 설명합니다.',
           '**텍스트가 가는 곳:** [개인정보처리방침(영어)](https://llm.chinesepowered.com/privacy.html)에 따르면 대화는 기기에 남고 수집되지 않으며, 예외는 사용자가 직접 신고하는 답변입니다. 모델은 Hugging Face나 ModelScope에서 내려받으므로 이 서비스에는 IP 주소가 전달됩니다. 익명 이벤트 횟수와 정리된 오류 메시지는 PostHog로 전송되며 설정에서 끌 수 있고, 구매 기록은 RevenueCat이 처리합니다.',
@@ -8075,7 +7895,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: '어떤 로컬 LLM 앱에 대해서도 Android의 기본 백그라운드 동작에 의존하지 마십시오. Samsung과 OnePlus 기기에서는 기본 정책이 배터리 최적화 설정에서 앱을 명시적으로 화이트리스트에 추가하지 않는 한 긴 추론 세션(2분 이상)을 중단시킵니다. 이것이 이 가이드의 모든 앱에서 "앱이 응답 중간에 멈췄습니다" 보고의 가장 큰 원인입니다.',
+            text: '어떤 로컬 LLM 앱에 대해서도 Android의 기본 백그라운드 동작에 의존하지 마십시오. Samsung과 OnePlus 기기에서는 기본 정책이 배터리 최적화 설정에서 앱을 명시적으로 화이트리스트에 추가하지 않는 한 긴 추론 세션을 중단시킵니다. 이것이 이 가이드의 모든 앱에서 "앱이 응답 중간에 멈췄습니다" 보고의 흔한 원인입니다.',
           },
         ],
       },
@@ -8135,8 +7955,8 @@ snippetBlocks: [
         content: '**Android에서 로컬 LLM 앱의 대부분의 실패는 피할 수 있는 네 가지 실수에서 비롯됩니다.**',
         items: [
           '**Play Store에서 Termux 설치.** Play Store 버전의 Termux는 오래되었습니다(Termux는 2020년에 업데이트를 중단했습니다). 현재 유지 관리되는 빌드는 F-Droid에 있습니다. `pkg install curl`과 `pkg install ollama`는 Play Store 버전의 Termux에서 실패합니다.',
-          '**Pixel 스마트폰에서 Snapdragon 속도 기대.** Google의 Tensor G4 NPU는 타사 앱에서 접근 불가합니다. 6개 앱 모두 모든 Pixel 모델에서 CPU 전용으로 실행됩니다. MLC Chat의 속도 우위는 Snapdragon 8 Elite에서 측정한 것이며 Pixel에는 적용되지 않습니다.',
-          '**Samsung에서 배터리 최적화 화이트리스트 건너뜀.** Galaxy 스마트폰은 백그라운드 프로세스를 공격적으로 종료합니다. 90초 이상 지속되는 생성은 Termux나 LLM 앱이 명시적으로 화이트리스트에 없으면 백그라운드 종료 정책에 의해 중단될 가능성이 높습니다.',
+          '**Pixel 스마트폰에서 Snapdragon 속도 기대.** Google의 Tensor G4 NPU는 타사 앱에서 접근 불가합니다. 6개 앱 모두 모든 Pixel 모델에서 CPU 전용으로 실행됩니다.',
+          '**Samsung에서 배터리 최적화 화이트리스트 건너뜀.** Galaxy 스마트폰은 백그라운드 프로세스를 공격적으로 종료합니다. 오래 걸리는 생성은 Termux나 LLM 앱이 명시적으로 화이트리스트에 없으면 백그라운드 종료 정책에 의해 중단될 수 있습니다.',
           '**기기에 비해 너무 큰 모델 다운로드.** 7B Q4_K_M 모델(~4.7 GB)은 ~6 GB의 사용 가능 RAM이 필요합니다. 시스템 오버헤드가 있는 12 GB 스마트폰에서는 빡빡합니다. 8 GB 스마트폰에서는 생성 도중 OOM으로 앱이 충돌합니다. 10–12 GB 기기에는 Phi-4 Mini(3.8B, ~2.7 GB)를 사용하십시오. 8 GB에서는 빠듯하므로 8 GB 이하에서는 Qwen3 1.7B(~1.1 GB)를 사용하십시오.',
           '**다운로드 폴더의 스토리지가 접근 가능하다고 가정.** 대부분의 로컬 LLM 앱은 앱 프라이빗 스토리지(`/data/user/0/[앱패키지]/`)에 모델 파일을 저장하는데, 이는 루트 없이 파일 관리자에서 탐색할 수 없습니다. GGUF를 다운로드 폴더에 다운로드하고 앱이 찾을 것이라 기대한다면 찾지 못할 것입니다 — 앱의 내장 가져오기 기능을 사용하거나 설정에서 올바른 경로를 가리키십시오.',
           '**두 추론 앱을 동시에 실행.** 각 앱은 모델을 RAM에 로드합니다. 12 GB 스마트폰에서 두 개의 3B 모델은 운영 체제에 ~5 GB를 남겨 종료를 유발합니다. MLC Chat과 PocketPal AI를 모두 사용한다면 다른 앱을 열기 전에 하나를 닫으십시오.',
@@ -8163,7 +7983,7 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Pixel 9 Pro에서 7B 모델을 실행할 수 있습니까?',
-            a: '예, Pixel 9 Pro에는 16 GB RAM이 있습니다 — 7B Q4_K_M 모델(~4.7 GB 모델 가중치)을 시스템 RAM이 남은 상태로 실행하기에 충분합니다. 해당 크기에서 속도는 ~8–10 tok/s입니다(Tensor G4에서 CPU 전용). 이 사용 사례에는 PocketPal AI나 Maid를 7B GGUF와 함께 사용하십시오. Pixel 9 Pro에서 실시간 대화 속도를 원한다면 Phi-4 Mini(3.8B, ~10–18 tok/s)를 고수하십시오.',
+            a: '예, Pixel 9 Pro에는 16 GB RAM이 있습니다 — 7B Q4_K_M 모델(~4.7 GB 모델 가중치)을 시스템 RAM이 남은 상태로 실행하기에 충분합니다. Tensor G4에서는 CPU 전용으로 실행됩니다. 이 사용 사례에는 PocketPal AI나 Maid를 7B GGUF와 함께 사용하십시오. Pixel 9 Pro에서 실시간 대화를 원한다면 더 작은 Phi-4 Mini(3.8B)를 사용하십시오.',
           },
           {
             q: '이 앱들이 Snapdragon NPU를 사용합니까?',
@@ -8171,7 +7991,7 @@ snippetBlocks: [
           },
           {
             q: 'Samsung Galaxy S22에서 로컬 AI를 실행할 수 있습니까?',
-            a: '예, 8 GB RAM 변형에서 가능합니다. Galaxy S22는 Snapdragon 8 Gen 1(또는 일부 지역에서 Exynos 2200)을 실행합니다. PocketPal AI와 Maid는 Qwen3 1.7B 또는 SmolLM2 1.7B와 함께 ~8–12 tok/s로 작동합니다. Phi-4 Mini(3.8B)는 8 GB RAM에서 가능하지만 빡빡합니다 — 먼저 다른 모든 앱을 닫으십시오. MLC의 데모 APK는 Snapdragon 8 Gen 2용으로 빌드되어, MLC Chat은 Snapdragon 8 Gen 1에서 검증되지 않았습니다.',
+            a: '예, 8 GB RAM 변형에서 가능합니다. Galaxy S22는 Snapdragon 8 Gen 1(또는 일부 지역에서 Exynos 2200)을 실행합니다. PocketPal AI와 Maid는 Qwen3 1.7B 또는 SmolLM2 1.7B와 함께 사용하는 것이 현실적입니다. Phi-4 Mini(3.8B)는 8 GB RAM에서 가능하지만 빡빡합니다 — 먼저 다른 모든 앱을 닫으십시오. MLC의 데모 APK는 Snapdragon 8 Gen 2용으로 빌드되어, MLC Chat은 Snapdragon 8 Gen 1에서 검증되지 않았습니다.',
           },
           {
             q: '로컬 AI를 위해 스마트폰을 루팅해야 합니까?',
@@ -8224,14 +8044,14 @@ snippetBlocks: [
           '[2026 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 모델 권위 기사: 모든 하드웨어 설정에서 사용할 오픈 웨이트 모델.',
           '[ChatGPT Plus 최고의 오픈소스 대안](/ko/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat, Jan: ChatGPT Plus와의 기능 비교.',
           '[코딩을 위한 최고의 Qwen 모델](/ko/prompt-bites/best-qwen-model-for-coding) — Termux + Ollama를 통한 Android에서의 Qwen3-Coder: 실현 가능성과 설정.',
-          '[Android LLM 앱 빠른 추천](/ko/prompt-bites/best-local-llm-apps-android) — 어떤 앱을 설치할지만 알고 싶다면? 벤치마크 없는 빠른 비교.',
+          '[Android LLM 앱 빠른 추천](/ko/prompt-bites/best-local-llm-apps-android) — 어떤 앱을 설치할지만 알고 싶다면? 간단한 비교.',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '2026년 Android용 최고의 로컬 LLM 앱: 실제 스마트폰으로 비교한 6가지 앱',
+      headline: '2026년 Android용 최고의 로컬 LLM 앱: 6가지 앱 비교',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-llm-apps-android',
