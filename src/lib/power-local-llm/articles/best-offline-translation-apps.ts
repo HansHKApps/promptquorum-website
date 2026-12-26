@@ -483,13 +483,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pick by what you translate: Linguist for web pages in your browser, Click'n'Translate for text on your screen, Ratica or TranslateBooksWithLLMs for books and PDFs, Sokuji for live speech and On-Device AI Translator on an iPhone.** According to their makers, all eight can translate on your own device with a downloaded model, but some use an online engine until you switch, so check the setting before you translate anything private.`,
+    leadAnswerBlock: `**Pick by what you translate: Linguist for web pages in your browser, Click'n'Translate for text on your screen, Ratica or TranslateBooksWithLLMs for books and PDFs, Sokuji for live speech and On-Device AI Translator on an iPhone.** According to their makers, all eight can translate on your own device with a downloaded model, but some can also use an online engine, so check the setting before you translate anything private.`,
     quickAnswerTop: {
       en: {
         question: `What is the best offline translation app?`,
         answer: `It depends on what you translate and on which device. Linguist is the pick for web pages, Click'n'Translate for text on your screen, Ratica and TranslateBooksWithLLMs for books and PDFs, and Sokuji for live speech. On-Device AI Translator covers the iPhone, and LibreTranslate and Argos Translate are for your own server or code.`,
         bullets: [
-          `Web pages in Chrome or Firefox: Linguist (free, open source; the offline translator is opt-in).`,
+          `Web pages in Chrome or Firefox: Linguist (free; the offline translator is opt-in).`,
           `Text on your screen, on desktop and Android: Click'n'Translate (free, GPL-3.0; offline translation needs a model download).`,
           `PDF books: Ratica (free, AGPL-3.0). EPUB, DOCX, TXT and SRT files: TranslateBooksWithLLMs (free, AGPL-3.0).`,
           `Live speech: Sokuji (free, AGPL-3.0). iPhone: On-Device AI Translator (freemium).`,
@@ -524,7 +524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: `Eight translation apps are picked by what you translate and where it should run, with price, platforms and licence read from each app’s directory record.` },
-          { type: 'plain-terms', text: `A translation app turns text, documents or speech into another language. “Offline” here means the translation step runs on your own computer, phone or server with a model you download first. Several apps use an online engine by default, so check the Runs column and the engine setting.` },
+          { type: 'plain-terms', text: `A translation app turns text, documents or speech into another language. “Offline” here means the translation step runs on your own computer, phone or server with a model you download first. Several apps can also use an online engine, so check the Runs column and the engine setting.` },
         ],
         items: [
           `Web pages: ${reviewLink('linguister', 'en')} (Chrome and Firefox). Text on your screen: ${reviewLink('click-n-translate', 'en')} (Windows, macOS, Linux, Android).`,
@@ -552,9 +552,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-linguister',
         title: `${toolOf('linguister').name}: Browser Translator With an Opt-In Offline Mode`,
         content: [
-          `**Linguist is a free, open-source browser extension for Chrome and Firefox that translates whole pages, selected text and subtitles.** Its built-in Bergamot translator runs on your device once you select it, and you can also connect a local LibreTranslate or Ollama server. It installs from the browser stores, so no terminal is needed.`,
+          `**Linguist is a free browser extension for Chrome and Firefox that translates whole pages, selected text and subtitles.** Its source code is on [GitHub](https://github.com/translate-tools/linguist), and its built-in Bergamot translator runs on your device once you select it. Its [website](https://linguister.io/) says you can also connect local translators such as Ollama or LibreTranslate, and it installs from the browser stores, so no terminal is needed.`,
           `${factsLine('linguister', 'en', LABELS.en)}`,
-          `Skip it if you want offline translation without changing a setting: a fresh install translates in the cloud by default, and its built-in offline translator lists a short set of languages. Check your language pair in its review before you rely on it.`,
+          `Skip it if you want offline translation without changing a setting: its [website](https://linguister.io/) says you choose the translation service, names Google, Yandex and Microsoft among them, and says you enable the built-in offline translator in the options page. Check its offline language list for your language pair before you rely on it.`,
         ],
       },
       pick_click_n_translate: {
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Click'n'Translate is a free, GPL-3.0 screen translator for Windows, macOS, Linux and Android: you draw a box around text on your screen and it translates it.** Text recognition runs on your device, and it also translates TXT, Markdown, DOCX, PDF, HTML and RTF files. For offline translation you download an Argos Translate or Hy-MT model first.`,
           `${factsLine('click-n-translate', 'en', LABELS.en)}`,
-          `Skip it if you want offline translation from the first click: Google Translate works without a key and online engines receive the text, and its product page gives no sizes for the offline models. Per its product page, Windows and Mac builds use a self-signed certificate, so security warnings are expected.`,
+          `Skip it if you want offline translation from the first click: Google Translate works without a key and online engines receive the text, and its product page gives no sizes for the offline models. Per its [product page](https://translate.clickn.dev/), Windows and Mac builds use a self-signed certificate, so security warnings are expected.`,
         ],
       },
       pick_ratica: {
@@ -572,52 +572,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Ratica is a free, AGPL-3.0 desktop app that translates PDF books on your own computer with a local Gemma model and keeps the original page layout.** It writes a translated PDF and an EPUB next to the original, can pause and resume a book, and runs on Windows, macOS and Linux.`,
           `${factsLine('ratica', 'en', LABELS.en)}`,
-          `Skip it for scanned PDFs: its README says pages that are images are not translated yet. The first start downloads about 5 to 6 GB, and according to the maker the app is a beta and translation takes many hours without a suitable graphics card.`,
+          `Skip it for scanned PDFs: its [README](https://github.com/kaanncavdar/ratica) says pages that are images are not translated yet. The first start downloads about 5 to 6 GB, and the README calls the app a beta and says translation takes many hours without a GPU.`,
         ],
       },
       pick_translate_books_with_llms: {
         id: 'pick-translate-books-with-llms',
         title: `${toolOf('translate-books-with-llms').name}: Book and Subtitle Translator for Ollama`,
         content: [
-          `**TranslateBooksWithLLMs is a free, AGPL-3.0 app that translates whole books and long documents (EPUB, DOCX, TXT, SRT) with a local Ollama model or a cloud LLM provider.** It keeps the formatting and resumes an interrupted job. It comes as a desktop app for Windows and macOS, a web interface and a command-line tool, and Linux runs it from source.`,
+          `**TranslateBooksWithLLMs is a free, AGPL-3.0 app that translates whole books and long documents (EPUB, DOCX, TXT, SRT) with a local Ollama model or a cloud LLM provider.** It keeps the formatting and resumes an interrupted job. According to its [README](https://github.com/hydropix/TranslateBooksWithLLMs), it comes as a desktop app for Windows and macOS, a web interface and a command-line tool, and Linux runs it from source.`,
           `${factsLine('translate-books-with-llms', 'en', LABELS.en)}`,
-          `Skip it if you want nothing online in the setup: it also works with cloud providers, so choose Ollama and check the Runs column. According to its review it comes from a single developer with no company behind it.`,
+          `Skip it if you want nothing online in the setup: it also works with cloud providers, so choose Ollama and check the Runs column. Its README lists more formats than the four named here, so check it for yours.`,
         ],
       },
       pick_on_device_ai_translator: {
         id: 'pick-on-device-ai-translator',
         title: `${toolOf('on-device-ai-translator').name}: On-Device Translator for the iPhone`,
         content: [
-          `**On-Device AI Translator is a closed-source iPhone app that translates with models running on the phone, such as Tencent Hy-MT2, TranslateGemma and Qwen, after a one-time model download.** Its record lists 20 languages, and the app can replace the system translate sheet and adds two-way voice conversations. System Translation, which uses Apple’s built-in engine, is the free option, and in-app purchases unlock the AI models.`,
+          `**On-Device AI Translator is an iPhone app that translates with models running on the phone, such as Tencent Hy-MT2, TranslateGemma and Qwen, after a model download.** Its [App Store listing](https://apps.apple.com/us/app/id6759458075) says you can make it your default translation app and that it adds two-way voice conversations. The app is free to download, System Translation is free with no model download, and in-app purchases unlock the AI models.`,
           `${factsLine('on-device-ai-translator', 'en', LABELS.en)}`,
-          `Skip it on Android or Windows, since it is iPhone-only, or if you want open source code: the app is closed source from an individual developer. It needs iOS 18.4 or later, and the models it names carry their own licences.`,
+          `Skip it on Android or Windows, since it is an iPhone app, or if you want open source code: the Licence column lists it as closed source. Its App Store listing says it needs iOS 18.4 or later, and the models it names carry their own licences.`,
         ],
       },
       pick_sokuji: {
         id: 'pick-sokuji',
         title: `${toolOf('sokuji').name}: Live Speech Translator for Meetings`,
         content: [
-          `**Sokuji is an open-source (AGPL-3.0) app that translates speech live in both directions for bilingual meetings, as a translated voice or as subtitles.** It runs as a desktop app on Windows, macOS and Linux and as a Chrome and Edge extension. It works with cloud AI providers or, according to its maker, with on-device models that run without a network once downloaded.`,
+          `**Sokuji is an open-source (AGPL-3.0) app that translates speech live in both directions for bilingual meetings, as a translated voice or as subtitles.** According to its [README](https://github.com/kizuna-ai-lab/sokuji), it runs as a desktop app on Windows, macOS and Linux and as a Chrome and Edge extension. It works with cloud AI providers or, according to its maker, with on-device models that run without a network once downloaded.`,
           `${factsLine('sokuji', 'en', LABELS.en)}`,
-          `Skip it if you need a finished Android app: according to the maker’s download page, Android comes as an APK or a Google Play closed test, and PromptQuorum did not install any mobile app. Cloud providers are billed separately and receive what is said, and according to its review the current privacy policy says usage statistics and error reports are sent and the apps have no in-app switch to turn them off.`,
+          `Skip it if you want a phone app: the maker’s [download page](https://sokuji.kizuna.ai/download) lists the desktop installers and the Chrome and Edge extension, so check there for the mobile builds the Platforms column shows. Cloud providers receive what is said, and the maker’s [privacy page](https://sokuji.kizuna.ai/privacy) says usage statistics and error reports go to PostHog and that there is currently no switch in the app to turn them off.`,
         ],
       },
       pick_libretranslate: {
         id: 'pick-libretranslate',
         title: `${toolOf('libretranslate').name}: Self-Hosted Translation Server With a Web UI and API`,
         content: [
-          `**LibreTranslate is a free, AGPL-3.0 translation server you host yourself, with a web interface and a REST API for text, file and language-detection requests.** It translates with the Argos Translate engine and models you download. You install it with pip or Docker.`,
+          `**LibreTranslate is a free translation server you host yourself, with a web interface and a REST API for text, file and language-detection requests.** Its [repository](https://github.com/LibreTranslate/LibreTranslate) names the GNU Affero General Public License v3 as its licence and the Argos Translate library as its engine. You install it with pip, according to its [docs](https://docs.libretranslate.com/), or use the Docker files in the repository.`,
           `${factsLine('libretranslate', 'en', LABELS.en)}`,
-          `Skip it if you want a double-click app: it needs a terminal and Python or Docker, and its docs list no hardware requirements. Its public website and paid API are a hosted service where text leaves your machine, and the AGPL-3.0 carries obligations if you modify it and offer it over a network.`,
+          `Skip it if you want a double-click app: it needs a terminal and Python or Docker, and its docs name no hardware requirements. Its public website, [libretranslate.com](https://libretranslate.com), is a hosted service, and the [Argos Translate README](https://github.com/argosopentech/argos-translate) notes that hosted LibreTranslate APIs send text to a remote server. If you modify the software and offer it over a network, read its licence first.`,
         ],
       },
       pick_argos_translate: {
         id: 'pick-argos-translate',
         title: `${toolOf('argos-translate').name}: Offline Translation Library for Python and the Command Line`,
         content: [
-          `**Argos Translate is a free, MIT-licensed translation library for Python and the command line that translates on your own computer with downloadable language packages.** You install one package per language direction, and where no direct pair exists it pivots through an intermediate language, which its documentation says costs some quality. LibreTranslate is built on it.`,
+          `**Argos Translate is a free translation library for Python and the command line that translates on your own computer with downloadable language packages.** Its [README](https://github.com/argosopentech/argos-translate) says it is dual licensed under the MIT License or Creative Commons CC0 and that you install models separately for each translation direction. Where no direct pair exists it pivots through an intermediate language, which the README says costs some translation quality, and LibreTranslate is built on it.`,
           `${factsLine('argos-translate', 'en', LABELS.en)}`,
-          `Skip it if you want an app with a window: there is no installer, and the desktop GUI is a separate project that its review lists as last released in 2023. The first translation may still download sentence-splitting data, so prepare it while you are online.`,
+          `Skip it if you want an app with a window: it is a library and command-line tool, and the README says the GUI code is in a [separate repository](https://github.com/argosopentech/argos-translate-gui), so check that project’s state before you rely on it. The README says first use may download sentence-splitting resources, so prepare it while you are online.`,
         ],
       },
       picksTable: {
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `How to Choose`,
         items: [
           `**Start with what you translate.** Web pages, screen text, books, speech and your own code are different tools; each pick’s line says which job it fits.`,
-          `**Check what “offline” covers.** Some apps translate on your device only after you select an offline engine and download its model, and until then they use an online service; read each skip line and the Runs column, which shows Local or Hybrid.`,
+          `**Check what “offline” covers.** Some apps translate on your device only after you select an offline engine and download its model, and until then they can use an online service; read each skip line and the Runs column, which shows Local or Hybrid.`,
           `**Check your language pair.** Each app lists its own languages, some offline engines cover only a short list, and Argos Translate, for example, installs one package per language direction; PromptQuorum has not compared translation quality, so try a sample of your own text.`,
           `**Download the models while you are online.** Offline models are downloads, in some cases several gigabytes; fetch them first and then translate once with the network switched off.`,
           `**Check the update date and the licence.** An app with no update for more than three months carries a warning on its directory tile and, for the picks, on this page; licences range from MIT to AGPL-3.0, and models carry their own.`,
@@ -657,11 +657,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Common Mistakes`,
         items: [
-          `**Assuming offline from the first start.** ${reviewLink('linguister', 'en')}, ${reviewLink('click-n-translate', 'en')} and ${reviewLink('easydict', 'en')} use an online engine by default according to their records; switch to an offline engine and translate once with the network off before you handle anything private.`,
-          `**Sending text to a hosted service by accident.** The public LibreTranslate website and its paid API are a hosted service, unlike a server you run yourself; point your apps at your own address.`,
-          `**Expecting the same languages offline as online.** Each app lists its own languages, and where no direct pair exists, Argos Translate pivots through an intermediate language, which its documentation says costs some quality.`,
+          `**Assuming offline from the first start.** ${reviewLink('linguister', 'en')} lets you choose the translation service in its settings ([website](https://linguister.io/)), and ${reviewLink('click-n-translate', 'en')} offers Google Translate without a key ([product page](https://translate.clickn.dev/)); switch to an offline engine and translate once with the network off before you handle anything private.`,
+          `**Sending text to a hosted service by accident.** The public LibreTranslate website is a hosted service, unlike a server you run yourself; point your apps at your own address.`,
+          `**Expecting the same languages offline as online.** Each app lists its own languages, and where no direct pair exists, Argos Translate pivots through an intermediate language, which its README says costs some translation quality.`,
           `**Trusting machine translation for official documents.** Have a qualified person check legal, medical or contract text; PromptQuorum has not compared translation quality between these apps.`,
-          `**Starting a big job without checking format and disk space.** Ratica’s README says scanned PDFs are not translated yet and the first start downloads about 5 to 6 GB, so check both before you begin a book.`,
+          `**Starting a big job without checking format and disk space.** The [Ratica README](https://github.com/kaanncavdar/ratica) says scanned PDFs are not translated yet and the first start downloads about 5 to 6 GB, so check both before you begin a book.`,
         ],
       },
       faq: {
@@ -670,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `What is the best offline translation app?`, a: `It depends on what you translate. Linguist fits web pages in Chrome or Firefox, Click'n'Translate text on your screen, Ratica and TranslateBooksWithLLMs books and PDFs, Sokuji live speech, and On-Device AI Translator an iPhone. For your own server or scripts, use LibreTranslate or Argos Translate.` },
           { q: `Which translation apps work without an internet connection?`, a: `Apps with an offline mode translate on your device once you have downloaded a model: Ratica, On-Device AI Translator, LibreTranslate and Argos Translate are listed as Local, and TranslateBooksWithLLMs, Linguist, Click'n'Translate and Sokuji are Hybrid with offline engines you switch on. A Hybrid app can also use online services, and installing it and downloading models still needs the internet, so read the Runs column and the engine setting.` },
-          { q: `Which app translates PDFs and books?`, a: `Ratica translates text-based PDF books with a local model and keeps the page layout, but not scanned PDFs yet. TranslateBooksWithLLMs handles EPUB, DOCX, TXT and SRT files with Ollama or a cloud provider, and ${reviewLink('pdfmathtranslate-next', 'en')} targets scientific PDFs, although its default free engine is online. ${reviewLink('dodari', 'en')} also translates whole books with a local Gemma model or a cloud plan.` },
+          { q: `Which app translates PDFs and books?`, a: `Ratica translates text-based PDF books with a local model and keeps the page layout, but not scanned PDFs yet. TranslateBooksWithLLMs handles EPUB, DOCX, TXT and SRT files with Ollama or a cloud provider, and ${reviewLink('pdfmathtranslate-next', 'en')} targets scientific PDFs and keeps formulas, according to its [README](https://github.com/PDFMathTranslate/PDFMathTranslate-next), which also names a free translation service provided by SiliconFlow, so check its engine setting.` },
           { q: `Which apps translate speech or conversations?`, a: `Sokuji translates speech live in both directions for bilingual meetings, as a translated voice or as subtitles. ${reviewLink('tomoru', 'en')} shows live bilingual subtitles for whatever your computer plays, and On-Device AI Translator adds two-way voice conversations on the iPhone. Each can use on-device models, but check its Runs column and engine setting.` },
           { q: `Which translation apps work on a phone?`, a: `On-Device AI Translator runs its models on an iPhone. Click'n'Translate has an Android app that does text recognition on the phone and needs a downloaded model for offline translation. The table lists every tagged app that shows iOS or Android under Platforms.` },
           { q: `Do I need to download models or language packs first?`, a: `Yes, for every offline engine. Argos Translate installs one language package per direction, Click'n'Translate needs an Argos Translate or Hy-MT model, and Ratica downloads an engine and model of about 5 to 6 GB on its first start, according to its README. Download them while you are online and translate once with the network switched off.` },
@@ -754,13 +754,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Wählen Sie nach dem, was Sie übersetzen: Linguist für Webseiten im Browser, Click'n'Translate für Text auf dem Bildschirm, Ratica oder TranslateBooksWithLLMs für Bücher und PDFs, Sokuji für gesprochene Sprache und On-Device AI Translator auf einem iPhone.** Laut ihren Herstellern können alle acht mit einem heruntergeladenen Modell auf Ihrem eigenen Gerät übersetzen, einige nutzen jedoch zunächst einen Online-Dienst; prüfen Sie die Einstellung, bevor Sie etwas Privates übersetzen.`,
+    leadAnswerBlock: `**Wählen Sie nach dem, was Sie übersetzen: Linguist für Webseiten im Browser, Click'n'Translate für Text auf dem Bildschirm, Ratica oder TranslateBooksWithLLMs für Bücher und PDFs, Sokuji für gesprochene Sprache und On-Device AI Translator auf einem iPhone.** Laut ihren Herstellern können alle acht mit einem heruntergeladenen Modell auf Ihrem eigenen Gerät übersetzen, einige können jedoch auch einen Online-Dienst nutzen; prüfen Sie die Einstellung, bevor Sie etwas Privates übersetzen.`,
     quickAnswerTop: {
       de: {
         question: `Welche ist die beste Offline-Übersetzungs-App?`,
         answer: `Das hängt davon ab, was Sie übersetzen und auf welchem Gerät. Linguist ist die Wahl für Webseiten, Click'n'Translate für Text auf dem Bildschirm, Ratica und TranslateBooksWithLLMs für Bücher und PDFs, Sokuji für gesprochene Sprache. On-Device AI Translator deckt das iPhone ab, LibreTranslate und Argos Translate sind für den eigenen Server oder Code gedacht.`,
         bullets: [
-          `Webseiten in Chrome oder Firefox: Linguist (kostenlos, Open Source; der Offline-Übersetzer muss gewählt werden).`,
+          `Webseiten in Chrome oder Firefox: Linguist (kostenlos; der Offline-Übersetzer muss gewählt werden).`,
           `Text auf dem Bildschirm, am Desktop und unter Android: Click'n'Translate (kostenlos, GPL-3.0; für Offline-Übersetzung ist ein Modell-Download nötig).`,
           `PDF-Bücher: Ratica (kostenlos, AGPL-3.0). EPUB-, DOCX-, TXT- und SRT-Dateien: TranslateBooksWithLLMs (kostenlos, AGPL-3.0).`,
           `Gesprochene Sprache live: Sokuji (kostenlos, AGPL-3.0). iPhone: On-Device AI Translator (Freemium).`,
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: `Acht Übersetzungs-Apps, ausgewählt danach, was Sie übersetzen und wo es laufen soll; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
-          { type: 'plain-terms', text: `Eine Übersetzungs-App überträgt Text, Dokumente oder gesprochene Sprache in eine andere Sprache. „Offline“ heißt hier, dass der Übersetzungsschritt auf Ihrem eigenen Computer, Smartphone oder Server mit einem zuvor heruntergeladenen Modell läuft. Mehrere Apps nutzen standardmäßig einen Online-Dienst; prüfen Sie daher die Spalte „Ausführung“ und die Engine-Einstellung.` },
+          { type: 'plain-terms', text: `Eine Übersetzungs-App überträgt Text, Dokumente oder gesprochene Sprache in eine andere Sprache. „Offline“ heißt hier, dass der Übersetzungsschritt auf Ihrem eigenen Computer, Smartphone oder Server mit einem zuvor heruntergeladenen Modell läuft. Mehrere Apps können auch einen Online-Dienst nutzen; prüfen Sie daher die Spalte „Ausführung“ und die Engine-Einstellung.` },
         ],
         items: [
           `Webseiten: ${reviewLink('linguister', 'de')} (Chrome und Firefox). Text auf dem Bildschirm: ${reviewLink('click-n-translate', 'de')} (Windows, macOS, Linux, Android).`,
@@ -823,9 +823,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-linguister',
         title: `${toolOf('linguister').name}: Browser-Übersetzer mit wählbarem Offline-Modus`,
         content: [
-          `**Linguist ist eine kostenlose Open-Source-Browsererweiterung für Chrome und Firefox, die ganze Seiten, markierten Text und Untertitel übersetzt.** Der eingebaute Bergamot-Übersetzer läuft auf Ihrem Gerät, sobald Sie ihn auswählen, und Sie können auch einen lokalen LibreTranslate- oder Ollama-Server anbinden. Sie wird über die Browser-Stores installiert, ein Terminal ist nicht nötig.`,
+          `**Linguist ist eine kostenlose Browsererweiterung für Chrome und Firefox, die ganze Seiten, markierten Text und Untertitel übersetzt.** Der Quellcode liegt auf [GitHub](https://github.com/translate-tools/linguist), und der eingebaute Bergamot-Übersetzer läuft auf Ihrem Gerät, sobald Sie ihn auswählen. Laut [Website](https://linguister.io/) können Sie auch lokale Übersetzer wie Ollama oder LibreTranslate anbinden, und die Erweiterung wird über die Browser-Stores installiert, ein Terminal ist nicht nötig.`,
           `${factsLine('linguister', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Offline-Übersetzung ohne eine Einstellung wollen: Eine frische Installation übersetzt standardmäßig in der Cloud, und der eingebaute Offline-Übersetzer listet nur wenige Sprachen. Prüfen Sie Ihr Sprachpaar in der Rezension, bevor Sie sich darauf verlassen.`,
+          `Verzichten Sie darauf, wenn Sie Offline-Übersetzung ohne eine Einstellung wollen: Laut [Website](https://linguister.io/) wählen Sie den Übersetzungsdienst selbst, sie nennt unter anderem Google, Yandex und Microsoft, und den eingebauten Offline-Übersetzer aktivieren Sie auf der Optionsseite. Prüfen Sie die Liste der Offline-Sprachen für Ihr Sprachpaar, bevor Sie sich darauf verlassen.`,
         ],
       },
       pick_click_n_translate: {
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Click'n'Translate ist ein kostenloser Bildschirm-Übersetzer unter GPL-3.0 für Windows, macOS, Linux und Android: Sie ziehen einen Rahmen um Text auf dem Bildschirm, und er wird übersetzt.** Die Texterkennung läuft auf Ihrem Gerät, und er übersetzt auch TXT-, Markdown-, DOCX-, PDF-, HTML- und RTF-Dateien. Für Offline-Übersetzung laden Sie zuvor ein Argos-Translate- oder Hy-MT-Modell herunter.`,
           `${factsLine('click-n-translate', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Offline-Übersetzung vom ersten Klick an wollen: Google Translate funktioniert ohne Schlüssel, Online-Dienste erhalten den Text, und die Produktseite nennt keine Größen für die Offline-Modelle. Laut Produktseite nutzen die Windows- und Mac-Builds ein selbst signiertes Zertifikat, Sicherheitswarnungen sind also zu erwarten.`,
+          `Verzichten Sie darauf, wenn Sie Offline-Übersetzung vom ersten Klick an wollen: Google Translate funktioniert ohne Schlüssel, Online-Dienste erhalten den Text, und die Produktseite nennt keine Größen für die Offline-Modelle. Laut [Produktseite](https://translate.clickn.dev/) nutzen die Windows- und Mac-Builds ein selbst signiertes Zertifikat, Sicherheitswarnungen sind also zu erwarten.`,
         ],
       },
       pick_ratica: {
@@ -843,52 +843,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Ratica ist eine kostenlose Desktop-App unter AGPL-3.0, die PDF-Bücher auf Ihrem eigenen Computer mit einem lokalen Gemma-Modell übersetzt und das ursprüngliche Seitenlayout beibehält.** Sie schreibt neben das Original ein übersetztes PDF und ein EPUB, kann ein Buch pausieren und fortsetzen und läuft unter Windows, macOS und Linux.`,
           `${factsLine('ratica', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf bei gescannten PDFs: Laut README werden Seiten, die Bilder sind, noch nicht übersetzt. Der erste Start lädt etwa 5 bis 6 GB herunter, und laut Hersteller ist die App eine Beta und die Übersetzung dauert ohne passende Grafikkarte viele Stunden.`,
+          `Verzichten Sie darauf bei gescannten PDFs: Laut [README](https://github.com/kaanncavdar/ratica) werden Seiten, die Bilder sind, noch nicht übersetzt. Der erste Start lädt etwa 5 bis 6 GB herunter, und laut README ist die App eine Beta und die Übersetzung dauert ohne GPU viele Stunden.`,
         ],
       },
       pick_translate_books_with_llms: {
         id: 'pick-translate-books-with-llms',
         title: `${toolOf('translate-books-with-llms').name}: Buch- und Untertitel-Übersetzer für Ollama`,
         content: [
-          `**TranslateBooksWithLLMs ist eine kostenlose App unter AGPL-3.0, die ganze Bücher und lange Dokumente (EPUB, DOCX, TXT, SRT) mit einem lokalen Ollama-Modell oder einem Cloud-LLM-Anbieter übersetzt.** Sie behält die Formatierung bei und setzt einen unterbrochenen Auftrag fort. Es gibt sie als Desktop-App für Windows und macOS, als Weboberfläche und als Kommandozeilen-Tool; unter Linux läuft sie aus dem Quellcode.`,
+          `**TranslateBooksWithLLMs ist eine kostenlose App unter AGPL-3.0, die ganze Bücher und lange Dokumente (EPUB, DOCX, TXT, SRT) mit einem lokalen Ollama-Modell oder einem Cloud-LLM-Anbieter übersetzt.** Sie behält die Formatierung bei und setzt einen unterbrochenen Auftrag fort. Laut [README](https://github.com/hydropix/TranslateBooksWithLLMs) gibt es sie als Desktop-App für Windows und macOS, als Weboberfläche und als Kommandozeilen-Tool; unter Linux läuft sie aus dem Quellcode.`,
           `${factsLine('translate-books-with-llms', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie gar nichts Online-Seitiges im Aufbau wollen: Sie arbeitet auch mit Cloud-Anbietern, wählen Sie also Ollama und prüfen Sie die Spalte „Ausführung“. Laut Rezension stammt sie von einem einzelnen Entwickler ohne Unternehmen dahinter.`,
+          `Verzichten Sie darauf, wenn Sie gar nichts Online-Seitiges im Aufbau wollen: Sie arbeitet auch mit Cloud-Anbietern, wählen Sie also Ollama und prüfen Sie die Spalte „Ausführung“. Die README listet mehr Formate als die vier hier genannten; prüfen Sie dort Ihr Format.`,
         ],
       },
       pick_on_device_ai_translator: {
         id: 'pick-on-device-ai-translator',
         title: `${toolOf('on-device-ai-translator').name}: Übersetzer auf dem Gerät für das iPhone`,
         content: [
-          `**On-Device AI Translator ist eine Closed-Source-iPhone-App, die mit Modellen übersetzt, die auf dem Smartphone laufen, etwa Tencent Hy-MT2, TranslateGemma und Qwen, nach einem einmaligen Modell-Download.** Laut Eintrag deckt sie 20 Sprachen ab, kann das System-Übersetzungsfenster ersetzen und bietet zweiseitige Sprachgespräche. Die Systemübersetzung mit Apples eingebauter Engine ist die kostenlose Option, In-App-Käufe schalten die KI-Modelle frei.`,
+          `**On-Device AI Translator ist eine iPhone-App, die mit Modellen übersetzt, die auf dem Smartphone laufen, etwa Tencent Hy-MT2, TranslateGemma und Qwen, nach einem Modell-Download.** Laut [App-Store-Eintrag](https://apps.apple.com/us/app/id6759458075) können Sie sie als Standard-Übersetzungs-App festlegen, und sie bietet zweiseitige Sprachgespräche. Die App lässt sich kostenlos laden, die Systemübersetzung ist kostenlos und ohne Modell-Download nutzbar, und In-App-Käufe schalten die KI-Modelle frei.`,
           `${factsLine('on-device-ai-translator', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf unter Android oder Windows, denn sie läuft nur auf dem iPhone, oder wenn Sie offenen Quellcode wollen: Die App ist Closed Source und stammt von einem einzelnen Entwickler. Sie braucht iOS 18.4 oder neuer, und die genannten Modelle haben eigene Lizenzen.`,
+          `Verzichten Sie darauf unter Android oder Windows, denn sie ist eine iPhone-App, oder wenn Sie offenen Quellcode wollen: Die Spalte „Lizenz“ führt sie als Closed Source. Laut App-Store-Eintrag braucht sie iOS 18.4 oder neuer, und die genannten Modelle haben eigene Lizenzen.`,
         ],
       },
       pick_sokuji: {
         id: 'pick-sokuji',
         title: `${toolOf('sokuji').name}: Live-Sprachübersetzer für Meetings`,
         content: [
-          `**Sokuji ist eine Open-Source-App (AGPL-3.0), die gesprochene Sprache für zweisprachige Meetings live in beide Richtungen übersetzt, als übersetzte Stimme oder als Untertitel.** Sie läuft als Desktop-App unter Windows, macOS und Linux und als Erweiterung für Chrome und Edge. Sie arbeitet mit Cloud-KI-Anbietern oder, laut Hersteller, mit Modellen auf dem Gerät, die nach dem Download ohne Netzwerk laufen.`,
+          `**Sokuji ist eine Open-Source-App (AGPL-3.0), die gesprochene Sprache für zweisprachige Meetings live in beide Richtungen übersetzt, als übersetzte Stimme oder als Untertitel.** Laut [README](https://github.com/kizuna-ai-lab/sokuji) läuft sie als Desktop-App unter Windows, macOS und Linux und als Erweiterung für Chrome und Edge. Sie arbeitet mit Cloud-KI-Anbietern oder, laut Hersteller, mit Modellen auf dem Gerät, die nach dem Download ohne Netzwerk laufen.`,
           `${factsLine('sokuji', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine fertige Android-App brauchen: Laut der Download-Seite des Herstellers gibt es Android als APK oder als geschlossenen Test in Google Play, und PromptQuorum hat keine mobile App installiert. Cloud-Anbieter werden getrennt abgerechnet und erhalten das Gesprochene, und laut Rezension besagt die aktuelle Datenschutzerklärung, dass Nutzungsstatistiken und Fehlerberichte gesendet werden und die Apps keinen In-App-Schalter zum Abschalten haben.`,
+          `Verzichten Sie darauf, wenn Sie eine Smartphone-App wollen: Die [Download-Seite](https://sokuji.kizuna.ai/download) des Herstellers nennt die Desktop-Installer und die Erweiterung für Chrome und Edge; die mobilen Builds aus der Spalte „Plattformen“ prüfen Sie dort. Cloud-Anbieter erhalten das Gesprochene, und die [Datenschutzseite](https://sokuji.kizuna.ai/privacy) des Herstellers besagt, dass Nutzungsstatistiken und Fehlerberichte an PostHog gehen und es derzeit keinen Schalter in der App gibt, um sie abzuschalten.`,
         ],
       },
       pick_libretranslate: {
         id: 'pick-libretranslate',
         title: `${toolOf('libretranslate').name}: Selbst gehosteter Übersetzungsserver mit Weboberfläche und API`,
         content: [
-          `**LibreTranslate ist ein kostenloser Übersetzungsserver unter AGPL-3.0, den Sie selbst hosten, mit einer Weboberfläche und einer REST-API für Text-, Datei- und Spracherkennungsanfragen.** Er übersetzt mit der Engine Argos Translate und Modellen, die Sie herunterladen. Sie installieren ihn mit pip oder Docker.`,
+          `**LibreTranslate ist ein kostenloser Übersetzungsserver, den Sie selbst hosten, mit einer Weboberfläche und einer REST-API für Text-, Datei- und Spracherkennungsanfragen.** Das [Repository](https://github.com/LibreTranslate/LibreTranslate) nennt die GNU Affero General Public License v3 als Lizenz und die Bibliothek Argos Translate als Engine. Laut [Dokumentation](https://docs.libretranslate.com/) installieren Sie ihn mit pip, oder Sie nutzen die Docker-Dateien im Repository.`,
           `${factsLine('libretranslate', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine App per Doppelklick wollen: Er braucht ein Terminal sowie Python oder Docker, und die Dokumentation nennt keine Hardware-Anforderungen. Die öffentliche Website und die kostenpflichtige API sind ein gehosteter Dienst, bei dem der Text Ihren Rechner verlässt, und die AGPL-3.0 bringt Pflichten mit sich, wenn Sie ihn ändern und über ein Netzwerk anbieten.`,
+          `Verzichten Sie darauf, wenn Sie eine App per Doppelklick wollen: Er braucht ein Terminal sowie Python oder Docker, und die Dokumentation nennt keine Hardware-Anforderungen. Die öffentliche Website [libretranslate.com](https://libretranslate.com) ist ein gehosteter Dienst, und die [README von Argos Translate](https://github.com/argosopentech/argos-translate) vermerkt, dass gehostete LibreTranslate-APIs Text an einen entfernten Server senden. Wenn Sie die Software ändern und über ein Netzwerk anbieten, lesen Sie zuerst die Lizenz.`,
         ],
       },
       pick_argos_translate: {
         id: 'pick-argos-translate',
         title: `${toolOf('argos-translate').name}: Offline-Übersetzungsbibliothek für Python und die Kommandozeile`,
         content: [
-          `**Argos Translate ist eine kostenlose Übersetzungsbibliothek unter MIT-Lizenz für Python und die Kommandozeile, die auf Ihrem eigenen Computer mit herunterladbaren Sprachpaketen übersetzt.** Sie installieren ein Paket pro Sprachrichtung, und wo es kein direktes Paar gibt, übersetzt sie über eine Zwischensprache, was laut Dokumentation etwas Qualität kostet. LibreTranslate baut darauf auf.`,
+          `**Argos Translate ist eine kostenlose Übersetzungsbibliothek für Python und die Kommandozeile, die auf Ihrem eigenen Computer mit herunterladbaren Sprachpaketen übersetzt.** Laut [README](https://github.com/argosopentech/argos-translate) steht sie unter MIT-Lizenz oder Creative Commons CC0 (Doppellizenz), und Modelle installieren Sie getrennt für jede Übersetzungsrichtung. Wo es kein direktes Paar gibt, übersetzt sie über eine Zwischensprache, was laut README etwas Übersetzungsqualität kostet, und LibreTranslate baut darauf auf.`,
           `${factsLine('argos-translate', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine App mit Fenster wollen: Es gibt keinen Installer, und die Desktop-Oberfläche ist ein eigenes Projekt, das laut Rezension zuletzt 2023 veröffentlicht wurde. Die erste Übersetzung lädt womöglich noch Daten zur Satztrennung herunter; bereiten Sie das online vor.`,
+          `Verzichten Sie darauf, wenn Sie eine App mit Fenster wollen: Es ist eine Bibliothek mit Kommandozeilen-Tool, und laut README liegt der GUI-Code in einem [separaten Repository](https://github.com/argosopentech/argos-translate-gui); prüfen Sie den Stand dieses Projekts, bevor Sie sich darauf verlassen. Laut README lädt die erste Nutzung womöglich Ressourcen zur Satztrennung herunter; bereiten Sie das online vor.`,
         ],
       },
       picksTable: {
@@ -903,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `So wählen Sie`,
         items: [
           `**Beginnen Sie damit, was Sie übersetzen.** Webseiten, Bildschirmtext, Bücher, gesprochene Sprache und der eigene Code sind verschiedene Werkzeuge; die Zeile jeder Empfehlung sagt, für welche Aufgabe sie passt.`,
-          `**Prüfen Sie, was „offline“ abdeckt.** Manche Apps übersetzen erst auf Ihrem Gerät, nachdem Sie eine Offline-Engine gewählt und ihr Modell heruntergeladen haben, bis dahin nutzen sie einen Online-Dienst; lesen Sie jede Verzichten-Zeile und die Spalte „Ausführung“, die Lokal oder Hybrid zeigt.`,
+          `**Prüfen Sie, was „offline“ abdeckt.** Manche Apps übersetzen erst auf Ihrem Gerät, nachdem Sie eine Offline-Engine gewählt und ihr Modell heruntergeladen haben, bis dahin können sie einen Online-Dienst nutzen; lesen Sie jede Verzichten-Zeile und die Spalte „Ausführung“, die Lokal oder Hybrid zeigt.`,
           `**Prüfen Sie Ihr Sprachpaar.** Jede App listet eigene Sprachen, manche Offline-Engines decken nur eine kurze Liste ab, und Argos Translate installiert zum Beispiel ein Paket pro Sprachrichtung; PromptQuorum hat die Übersetzungsqualität nicht verglichen, probieren Sie also einen Beispieltext von sich aus.`,
           `**Laden Sie die Modelle herunter, solange Sie online sind.** Offline-Modelle sind Downloads, teils mehrere Gigabyte groß; holen Sie sie zuerst und übersetzen Sie dann einmal bei abgeschaltetem Netzwerk.`,
           `**Prüfen Sie Update-Datum und Lizenz.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichnis-Kachel und, bei den Empfehlungen, auch auf dieser Seite; die Lizenzen reichen von MIT bis AGPL-3.0, und Modelle haben eigene.`,
@@ -928,11 +928,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Häufige Fehler`,
         items: [
-          `**Von Anfang an Offline-Betrieb annehmen.** ${reviewLink('linguister', 'de')}, ${reviewLink('click-n-translate', 'de')} und ${reviewLink('easydict', 'de')} nutzen laut ihren Einträgen standardmäßig eine Online-Engine; wechseln Sie zu einer Offline-Engine und übersetzen Sie einmal bei abgeschaltetem Netzwerk, bevor Sie etwas Privates verarbeiten.`,
-          `**Text versehentlich an einen gehosteten Dienst senden.** Die öffentliche LibreTranslate-Website und die kostenpflichtige API sind ein gehosteter Dienst, anders als ein Server, den Sie selbst betreiben; richten Sie Ihre Apps auf die eigene Adresse aus.`,
-          `**Offline dieselben Sprachen wie online erwarten.** Jede App listet eigene Sprachen, und wo es kein direktes Paar gibt, übersetzt Argos Translate über eine Zwischensprache, was laut Dokumentation etwas Qualität kostet.`,
+          `**Von Anfang an Offline-Betrieb annehmen.** Bei ${reviewLink('linguister', 'de')} wählen Sie den Übersetzungsdienst in den Einstellungen ([Website](https://linguister.io/)), und ${reviewLink('click-n-translate', 'de')} bietet Google Translate ohne Schlüssel an ([Produktseite](https://translate.clickn.dev/)); wechseln Sie zu einer Offline-Engine und übersetzen Sie einmal bei abgeschaltetem Netzwerk, bevor Sie etwas Privates verarbeiten.`,
+          `**Text versehentlich an einen gehosteten Dienst senden.** Die öffentliche LibreTranslate-Website ist ein gehosteter Dienst, anders als ein Server, den Sie selbst betreiben; richten Sie Ihre Apps auf die eigene Adresse aus.`,
+          `**Offline dieselben Sprachen wie online erwarten.** Jede App listet eigene Sprachen, und wo es kein direktes Paar gibt, übersetzt Argos Translate über eine Zwischensprache, was laut README etwas Übersetzungsqualität kostet.`,
           `**Maschineller Übersetzung bei offiziellen Dokumenten blind vertrauen.** Lassen Sie rechtliche, medizinische oder vertragliche Texte von einer qualifizierten Person prüfen; PromptQuorum hat die Übersetzungsqualität dieser Apps nicht verglichen.`,
-          `**Einen großen Auftrag starten, ohne Format und Speicherplatz zu prüfen.** Laut README von Ratica werden gescannte PDFs noch nicht übersetzt, und der erste Start lädt etwa 5 bis 6 GB herunter; prüfen Sie beides, bevor Sie ein Buch beginnen.`,
+          `**Einen großen Auftrag starten, ohne Format und Speicherplatz zu prüfen.** Laut [README von Ratica](https://github.com/kaanncavdar/ratica) werden gescannte PDFs noch nicht übersetzt, und der erste Start lädt etwa 5 bis 6 GB herunter; prüfen Sie beides, bevor Sie ein Buch beginnen.`,
         ],
       },
       faq: {
@@ -941,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Welche ist die beste Offline-Übersetzungs-App?`, a: `Das hängt davon ab, was Sie übersetzen. Linguist passt zu Webseiten in Chrome oder Firefox, Click'n'Translate zu Text auf dem Bildschirm, Ratica und TranslateBooksWithLLMs zu Büchern und PDFs, Sokuji zu gesprochener Sprache und On-Device AI Translator zu einem iPhone. Für den eigenen Server oder eigene Skripte nehmen Sie LibreTranslate oder Argos Translate.` },
           { q: `Welche Übersetzungs-Apps funktionieren ohne Internetverbindung?`, a: `Apps mit Offline-Modus übersetzen auf Ihrem Gerät, sobald Sie ein Modell heruntergeladen haben: Ratica, On-Device AI Translator, LibreTranslate und Argos Translate sind als Lokal aufgeführt, TranslateBooksWithLLMs, Linguist, Click'n'Translate und Sokuji als Hybrid mit Offline-Engines, die Sie einschalten. Eine Hybrid-App kann auch Online-Dienste nutzen, und Installation und Modell-Downloads brauchen weiterhin das Internet; lesen Sie daher die Spalte „Ausführung“ und die Engine-Einstellung.` },
-          { q: `Welche App übersetzt PDFs und Bücher?`, a: `Ratica übersetzt PDF-Bücher mit Text per lokalem Modell und behält das Seitenlayout, gescannte PDFs aber noch nicht. TranslateBooksWithLLMs verarbeitet EPUB-, DOCX-, TXT- und SRT-Dateien mit Ollama oder einem Cloud-Anbieter, und ${reviewLink('pdfmathtranslate-next', 'de')} zielt auf wissenschaftliche PDFs, auch wenn die kostenlose Standard-Engine online läuft. ${reviewLink('dodari', 'de')} übersetzt ebenfalls ganze Bücher mit einem lokalen Gemma-Modell oder einem Cloud-Tarif.` },
+          { q: `Welche App übersetzt PDFs und Bücher?`, a: `Ratica übersetzt PDF-Bücher mit Text per lokalem Modell und behält das Seitenlayout, gescannte PDFs aber noch nicht. TranslateBooksWithLLMs verarbeitet EPUB-, DOCX-, TXT- und SRT-Dateien mit Ollama oder einem Cloud-Anbieter, und ${reviewLink('pdfmathtranslate-next', 'de')} zielt auf wissenschaftliche PDFs und behält Formeln, laut [README](https://github.com/PDFMathTranslate/PDFMathTranslate-next), die außerdem einen kostenlosen Übersetzungsdienst von SiliconFlow nennt; prüfen Sie daher die Engine-Einstellung.` },
           { q: `Welche Apps übersetzen gesprochene Sprache oder Gespräche?`, a: `Sokuji übersetzt gesprochene Sprache für zweisprachige Meetings live in beide Richtungen, als übersetzte Stimme oder als Untertitel. ${reviewLink('tomoru', 'de')} zeigt zweisprachige Live-Untertitel für alles, was Ihr Computer abspielt, und On-Device AI Translator bietet auf dem iPhone zweiseitige Sprachgespräche. Jede kann Modelle auf dem Gerät nutzen, prüfen Sie aber die Spalte „Ausführung“ und die Engine-Einstellung.` },
           { q: `Welche Übersetzungs-Apps laufen auf dem Smartphone?`, a: `On-Device AI Translator lässt seine Modelle auf dem iPhone laufen. Click'n'Translate hat eine Android-App, die die Texterkennung auf dem Smartphone ausführt und für Offline-Übersetzung ein heruntergeladenes Modell braucht. Die Tabelle führt jede markierte App auf, die unter „Plattformen“ iOS oder Android zeigt.` },
           { q: `Muss ich zuerst Modelle oder Sprachpakete herunterladen?`, a: `Ja, bei jeder Offline-Engine. Argos Translate installiert ein Sprachpaket pro Richtung, Click'n'Translate braucht ein Argos-Translate- oder Hy-MT-Modell, und Ratica lädt laut README beim ersten Start eine Engine samt Modell von etwa 5 bis 6 GB herunter. Laden Sie sie, solange Sie online sind, und übersetzen Sie einmal bei abgeschaltetem Netzwerk.` },
@@ -1025,13 +1025,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Choisissez selon ce que vous traduisez : Linguist pour les pages web dans votre navigateur, Click'n'Translate pour le texte à l’écran, Ratica ou TranslateBooksWithLLMs pour les livres et les PDF, Sokuji pour la parole en direct et On-Device AI Translator sur un iPhone.** Selon leurs éditeurs, les huit peuvent traduire sur votre propre appareil avec un modèle téléchargé, mais certaines utilisent d’abord un service en ligne ; vérifiez le réglage avant de traduire un contenu privé.`,
+    leadAnswerBlock: `**Choisissez selon ce que vous traduisez : Linguist pour les pages web dans votre navigateur, Click'n'Translate pour le texte à l’écran, Ratica ou TranslateBooksWithLLMs pour les livres et les PDF, Sokuji pour la parole en direct et On-Device AI Translator sur un iPhone.** Selon leurs éditeurs, les huit peuvent traduire sur votre propre appareil avec un modèle téléchargé, mais certaines peuvent aussi utiliser un service en ligne ; vérifiez le réglage avant de traduire un contenu privé.`,
     quickAnswerTop: {
       fr: {
         question: `Quelle est la meilleure application de traduction hors ligne ?`,
         answer: `Cela dépend de ce que vous traduisez et de l’appareil. Linguist convient aux pages web, Click'n'Translate au texte à l’écran, Ratica et TranslateBooksWithLLMs aux livres et aux PDF, Sokuji à la parole en direct. On-Device AI Translator couvre l’iPhone, et LibreTranslate et Argos Translate s’adressent à votre propre serveur ou à votre code.`,
         bullets: [
-          `Pages web dans Chrome ou Firefox : Linguist (gratuit, open source ; le traducteur hors ligne est à activer).`,
+          `Pages web dans Chrome ou Firefox : Linguist (gratuit ; le traducteur hors ligne est à activer).`,
           `Texte à l’écran, sur ordinateur et sur Android : Click'n'Translate (gratuit, GPL-3.0 ; la traduction hors ligne exige le téléchargement d’un modèle).`,
           `Livres en PDF : Ratica (gratuit, AGPL-3.0). Fichiers EPUB, DOCX, TXT et SRT : TranslateBooksWithLLMs (gratuit, AGPL-3.0).`,
           `Parole en direct : Sokuji (gratuit, AGPL-3.0). iPhone : On-Device AI Translator (freemium).`,
@@ -1066,7 +1066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: `Huit applications de traduction, choisies selon ce que vous traduisez et l’endroit où elles tournent ; prix, plateformes et licence viennent de la fiche de chaque application dans le répertoire.` },
-          { type: 'plain-terms', text: `Une application de traduction transforme du texte, des documents ou de la parole dans une autre langue. « Hors ligne » signifie ici que l’étape de traduction tourne sur votre propre ordinateur, téléphone ou serveur avec un modèle téléchargé au préalable. Plusieurs applications utilisent un service en ligne par défaut ; vérifiez donc la colonne « Exécution » et le réglage du moteur.` },
+          { type: 'plain-terms', text: `Une application de traduction transforme du texte, des documents ou de la parole dans une autre langue. « Hors ligne » signifie ici que l’étape de traduction tourne sur votre propre ordinateur, téléphone ou serveur avec un modèle téléchargé au préalable. Plusieurs applications peuvent aussi utiliser un service en ligne ; vérifiez donc la colonne « Exécution » et le réglage du moteur.` },
         ],
         items: [
           `Pages web : ${reviewLink('linguister', 'fr')} (Chrome et Firefox). Texte à l’écran : ${reviewLink('click-n-translate', 'fr')} (Windows, macOS, Linux, Android).`,
@@ -1094,9 +1094,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-linguister',
         title: `${toolOf('linguister').name}: Traducteur de navigateur avec mode hors ligne optionnel`,
         content: [
-          `**Linguist est une extension de navigateur gratuite et open source pour Chrome et Firefox qui traduit des pages entières, le texte sélectionné et les sous-titres.** Son traducteur intégré Bergamot tourne sur votre appareil dès que vous le choisissez, et vous pouvez aussi raccorder un serveur LibreTranslate ou Ollama local. Elle s’installe depuis les boutiques des navigateurs, sans terminal.`,
+          `**Linguist est une extension de navigateur gratuite pour Chrome et Firefox qui traduit des pages entières, le texte sélectionné et les sous-titres.** Son code source est sur [GitHub](https://github.com/translate-tools/linguist), et son traducteur intégré Bergamot tourne sur votre appareil dès que vous le choisissez. Selon son [site web](https://linguister.io/), vous pouvez aussi raccorder des traducteurs locaux comme Ollama ou LibreTranslate, et elle s’installe depuis les boutiques des navigateurs, sans terminal.`,
           `${factsLine('linguister', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une traduction hors ligne sans toucher à un réglage : une installation neuve traduit dans le cloud par défaut, et son traducteur hors ligne intégré liste peu de langues. Vérifiez votre paire de langues dans l’avis avant de vous y fier.`,
+          `Passez votre chemin si vous voulez une traduction hors ligne sans toucher à un réglage : selon son [site web](https://linguister.io/), vous choisissez vous-même le service de traduction, il cite notamment Google, Yandex et Microsoft, et vous activez le traducteur hors ligne intégré dans la page des options. Vérifiez la liste de ses langues hors ligne pour votre paire avant de vous y fier.`,
         ],
       },
       pick_click_n_translate: {
@@ -1105,7 +1105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Click'n'Translate est un traducteur d’écran gratuit sous GPL-3.0 pour Windows, macOS, Linux et Android : vous tracez un cadre autour du texte affiché et il le traduit.** La reconnaissance de texte tourne sur votre appareil, et il traduit aussi les fichiers TXT, Markdown, DOCX, PDF, HTML et RTF. Pour traduire hors ligne, vous téléchargez d’abord un modèle Argos Translate ou Hy-MT.`,
           `${factsLine('click-n-translate', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez du hors ligne dès le premier clic : Google Translate fonctionne sans clé et les moteurs en ligne reçoivent le texte, et la page du produit ne donne pas la taille des modèles hors ligne. Selon la page du produit, les versions Windows et Mac utilisent un certificat autosigné, des alertes de sécurité sont donc à prévoir.`,
+          `Passez votre chemin si vous voulez du hors ligne dès le premier clic : Google Translate fonctionne sans clé et les moteurs en ligne reçoivent le texte, et la page du produit ne donne pas la taille des modèles hors ligne. Selon la [page du produit](https://translate.clickn.dev/), les versions Windows et Mac utilisent un certificat autosigné, des alertes de sécurité sont donc à prévoir.`,
         ],
       },
       pick_ratica: {
@@ -1114,52 +1114,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Ratica est une application de bureau gratuite sous AGPL-3.0 qui traduit des livres en PDF sur votre propre ordinateur avec un modèle Gemma local et conserve la mise en page d’origine.** Elle écrit un PDF traduit et un EPUB à côté de l’original, peut mettre un livre en pause et le reprendre, et fonctionne sous Windows, macOS et Linux.`,
           `${factsLine('ratica', 'fr', LABELS.fr)}`,
-          `Passez votre chemin pour les PDF numérisés : selon son README, les pages qui sont des images ne sont pas encore traduites. Le premier démarrage télécharge environ 5 à 6 Go, et selon l’éditeur l’application est en bêta et la traduction prend de nombreuses heures sans carte graphique adaptée.`,
+          `Passez votre chemin pour les PDF numérisés : selon son [README](https://github.com/kaanncavdar/ratica), les pages qui sont des images ne sont pas encore traduites. Le premier démarrage télécharge environ 5 à 6 Go, et le README indique que l’application est en bêta et que la traduction prend de nombreuses heures sans GPU.`,
         ],
       },
       pick_translate_books_with_llms: {
         id: 'pick-translate-books-with-llms',
         title: `${toolOf('translate-books-with-llms').name}: Traducteur de livres et de sous-titres pour Ollama`,
         content: [
-          `**TranslateBooksWithLLMs est une application gratuite sous AGPL-3.0 qui traduit des livres entiers et de longs documents (EPUB, DOCX, TXT, SRT) avec un modèle Ollama local ou un fournisseur de LLM dans le cloud.** Elle conserve la mise en forme et reprend une tâche interrompue. Elle existe en application de bureau pour Windows et macOS, en interface web et en outil en ligne de commande ; sous Linux, elle se lance depuis le code source.`,
+          `**TranslateBooksWithLLMs est une application gratuite sous AGPL-3.0 qui traduit des livres entiers et de longs documents (EPUB, DOCX, TXT, SRT) avec un modèle Ollama local ou un fournisseur de LLM dans le cloud.** Elle conserve la mise en forme et reprend une tâche interrompue. Selon son [README](https://github.com/hydropix/TranslateBooksWithLLMs), elle existe en application de bureau pour Windows et macOS, en interface web et en outil en ligne de commande ; sous Linux, elle se lance depuis le code source.`,
           `${factsLine('translate-books-with-llms', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous ne voulez rien d’en ligne dans l’installation : elle fonctionne aussi avec des fournisseurs cloud, choisissez donc Ollama et vérifiez la colonne « Exécution ». Selon son avis, elle vient d’un seul développeur, sans entreprise derrière.`,
+          `Passez votre chemin si vous ne voulez rien d’en ligne dans l’installation : elle fonctionne aussi avec des fournisseurs cloud, choisissez donc Ollama et vérifiez la colonne « Exécution ». Son README liste plus de formats que les quatre cités ici ; consultez-le pour le vôtre.`,
         ],
       },
       pick_on_device_ai_translator: {
         id: 'pick-on-device-ai-translator',
         title: `${toolOf('on-device-ai-translator').name}: Traducteur sur l’appareil pour iPhone`,
         content: [
-          `**On-Device AI Translator est une application iPhone à code fermé qui traduit avec des modèles exécutés sur le téléphone, comme Tencent Hy-MT2, TranslateGemma et Qwen, après un téléchargement unique du modèle.** Sa fiche indique 20 langues, et l’application peut remplacer la feuille de traduction du système et ajoute des conversations vocales dans les deux sens. La traduction système, qui utilise le moteur intégré d’Apple, est l’option gratuite, et des achats intégrés débloquent les modèles d’IA.`,
+          `**On-Device AI Translator est une application iPhone qui traduit avec des modèles exécutés sur le téléphone, comme Tencent Hy-MT2, TranslateGemma et Qwen, après un téléchargement du modèle.** Selon sa [fiche App Store](https://apps.apple.com/us/app/id6759458075), vous pouvez en faire votre application de traduction par défaut, et elle ajoute des conversations vocales dans les deux sens. L’application se télécharge gratuitement, la traduction système est gratuite et sans téléchargement de modèle, et des achats intégrés débloquent les modèles d’IA.`,
           `${factsLine('on-device-ai-translator', 'fr', LABELS.fr)}`,
-          `Passez votre chemin sous Android ou Windows, car elle ne tourne que sur iPhone, ou si vous voulez du code ouvert : l’application est à code fermé et vient d’un développeur individuel. Elle exige iOS 18.4 ou une version plus récente, et les modèles cités ont leurs propres licences.`,
+          `Passez votre chemin sous Android ou Windows, car c’est une application iPhone, ou si vous voulez du code ouvert : la colonne « Licence » l’indique comme code fermé. Selon sa fiche App Store, elle exige iOS 18.4 ou une version plus récente, et les modèles cités ont leurs propres licences.`,
         ],
       },
       pick_sokuji: {
         id: 'pick-sokuji',
         title: `${toolOf('sokuji').name}: Traducteur de parole en direct pour réunions`,
         content: [
-          `**Sokuji est une application open source (AGPL-3.0) qui traduit la parole en direct dans les deux sens pour des réunions bilingues, sous forme de voix traduite ou de sous-titres.** Elle fonctionne comme application de bureau sous Windows, macOS et Linux et comme extension pour Chrome et Edge. Elle s’utilise avec des fournisseurs d’IA dans le cloud ou, selon son éditeur, avec des modèles sur l’appareil qui tournent sans réseau une fois téléchargés.`,
+          `**Sokuji est une application open source (AGPL-3.0) qui traduit la parole en direct dans les deux sens pour des réunions bilingues, sous forme de voix traduite ou de sous-titres.** Selon son [README](https://github.com/kizuna-ai-lab/sokuji), elle fonctionne comme application de bureau sous Windows, macOS et Linux et comme extension pour Chrome et Edge. Elle s’utilise avec des fournisseurs d’IA dans le cloud ou, selon son éditeur, avec des modèles sur l’appareil qui tournent sans réseau une fois téléchargés.`,
           `${factsLine('sokuji', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application Android aboutie : selon la page de téléchargement de l’éditeur, Android passe par un APK ou un test fermé sur Google Play, et PromptQuorum n’a installé aucune application mobile. Les fournisseurs cloud sont facturés à part et reçoivent ce qui est dit, et selon l’avis la politique de confidentialité actuelle précise que des statistiques d’usage et des rapports d’erreur sont envoyés et que les applications n’ont aucun interrupteur intégré pour les couper.`,
+          `Passez votre chemin si vous voulez une application pour smartphone : la [page de téléchargement](https://sokuji.kizuna.ai/download) de l’éditeur présente les installateurs de bureau et l’extension pour Chrome et Edge ; vérifiez-y les versions mobiles que la colonne « Plateformes » indique. Les fournisseurs cloud reçoivent ce qui est dit, et la [page de confidentialité](https://sokuji.kizuna.ai/privacy) de l’éditeur précise que des statistiques d’usage et des rapports d’erreur partent vers PostHog et qu’il n’existe actuellement aucun interrupteur dans l’application pour les couper.`,
         ],
       },
       pick_libretranslate: {
         id: 'pick-libretranslate',
         title: `${toolOf('libretranslate').name}: Serveur de traduction auto-hébergé avec interface web et API`,
         content: [
-          `**LibreTranslate est un serveur de traduction gratuit sous AGPL-3.0 que vous hébergez vous-même, avec une interface web et une API REST pour les requêtes de texte, de fichier et de détection de langue.** Il traduit avec le moteur Argos Translate et des modèles que vous téléchargez. Vous l’installez avec pip ou Docker.`,
+          `**LibreTranslate est un serveur de traduction gratuit que vous hébergez vous-même, avec une interface web et une API REST pour les requêtes de texte, de fichier et de détection de langue.** Son [dépôt](https://github.com/LibreTranslate/LibreTranslate) indique la GNU Affero General Public License v3 comme licence et la bibliothèque Argos Translate comme moteur. Selon sa [documentation](https://docs.libretranslate.com/), vous l’installez avec pip, ou vous utilisez les fichiers Docker du dépôt.`,
           `${factsLine('libretranslate', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application à lancer d’un double-clic : il faut un terminal ainsi que Python ou Docker, et sa documentation ne donne aucune configuration matérielle requise. Son site public et son API payante forment un service hébergé où le texte quitte votre machine, et l’AGPL-3.0 impose des obligations si vous le modifiez et le proposez sur un réseau.`,
+          `Passez votre chemin si vous voulez une application à lancer d’un double-clic : il faut un terminal ainsi que Python ou Docker, et sa documentation ne donne aucune configuration matérielle requise. Son site public, [libretranslate.com](https://libretranslate.com), est un service hébergé, et le [README d’Argos Translate](https://github.com/argosopentech/argos-translate) note que les API LibreTranslate hébergées envoient le texte à un serveur distant. Si vous modifiez le logiciel et le proposez sur un réseau, lisez d’abord sa licence.`,
         ],
       },
       pick_argos_translate: {
         id: 'pick-argos-translate',
         title: `${toolOf('argos-translate').name}: Bibliothèque de traduction hors ligne pour Python et la ligne de commande`,
         content: [
-          `**Argos Translate est une bibliothèque de traduction gratuite sous licence MIT pour Python et la ligne de commande, qui traduit sur votre propre ordinateur avec des paquets de langue téléchargeables.** Vous installez un paquet par sens de traduction, et quand il n’existe pas de paire directe, elle passe par une langue intermédiaire, ce qui coûte un peu de qualité selon sa documentation. LibreTranslate repose sur elle.`,
+          `**Argos Translate est une bibliothèque de traduction gratuite pour Python et la ligne de commande, qui traduit sur votre propre ordinateur avec des paquets de langue téléchargeables.** Selon son [README](https://github.com/argosopentech/argos-translate), elle est sous double licence, MIT ou Creative Commons CC0, et vous installez les modèles séparément pour chaque sens de traduction. Quand il n’existe pas de paire directe, elle passe par une langue intermédiaire, ce qui coûte un peu de qualité de traduction selon le README, et LibreTranslate repose sur elle.`,
           `${factsLine('argos-translate', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application avec une fenêtre : il n’y a pas d’installateur, et l’interface de bureau est un projet distinct dont l’avis indique la dernière publication en 2023. La première traduction peut encore télécharger des données de découpage en phrases ; préparez-les en ligne.`,
+          `Passez votre chemin si vous voulez une application avec une fenêtre : c’est une bibliothèque avec un outil en ligne de commande, et selon le README le code de l’interface graphique se trouve dans un [dépôt distinct](https://github.com/argosopentech/argos-translate-gui) ; vérifiez l’état de ce projet avant de vous y fier. Selon le README, la première utilisation peut télécharger des ressources de découpage en phrases ; préparez-les en ligne.`,
         ],
       },
       picksTable: {
@@ -1174,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Comment choisir`,
         items: [
           `**Commencez par ce que vous traduisez.** Pages web, texte à l’écran, livres, parole et votre propre code sont des outils différents ; la ligne de chaque choix dit à quelle tâche il convient.`,
-          `**Vérifiez ce que couvre « hors ligne ».** Certaines applications ne traduisent sur votre appareil qu’après que vous avez choisi un moteur hors ligne et téléchargé son modèle, et d’ici là elles utilisent un service en ligne ; lisez chaque ligne « Passez votre chemin » et la colonne « Exécution », qui indique Local ou Hybride.`,
+          `**Vérifiez ce que couvre « hors ligne ».** Certaines applications ne traduisent sur votre appareil qu’après que vous avez choisi un moteur hors ligne et téléchargé son modèle, et d’ici là elles peuvent utiliser un service en ligne ; lisez chaque ligne « Passez votre chemin » et la colonne « Exécution », qui indique Local ou Hybride.`,
           `**Vérifiez votre paire de langues.** Chaque application liste ses propres langues, certains moteurs hors ligne n’en couvrent qu’une courte liste, et Argos Translate, par exemple, installe un paquet par sens de traduction ; PromptQuorum n’a pas comparé la qualité de traduction, essayez donc un échantillon de votre propre texte.`,
           `**Téléchargez les modèles tant que vous êtes en ligne.** Les modèles hors ligne sont des téléchargements, parfois de plusieurs gigaoctets ; récupérez-les d’abord, puis traduisez une fois avec le réseau coupé.`,
           `**Vérifiez la date de mise à jour et la licence.** Une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette du répertoire et, pour les choix, sur cette page ; les licences vont de MIT à AGPL-3.0, et les modèles ont les leurs.`,
@@ -1199,11 +1199,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Erreurs fréquentes`,
         items: [
-          `**Supposer un fonctionnement hors ligne dès le départ.** ${reviewLink('linguister', 'fr')}, ${reviewLink('click-n-translate', 'fr')} et ${reviewLink('easydict', 'fr')} utilisent par défaut un moteur en ligne selon leurs fiches ; passez à un moteur hors ligne et traduisez une fois avec le réseau coupé avant de traiter quoi que ce soit de privé.`,
-          `**Envoyer du texte à un service hébergé par erreur.** Le site public de LibreTranslate et son API payante forment un service hébergé, contrairement à un serveur que vous faites tourner vous-même ; dirigez vos applications vers votre propre adresse.`,
-          `**Attendre hors ligne les mêmes langues qu’en ligne.** Chaque application liste ses propres langues, et quand il n’existe pas de paire directe, Argos Translate passe par une langue intermédiaire, ce qui coûte un peu de qualité selon sa documentation.`,
+          `**Supposer un fonctionnement hors ligne dès le départ.** Avec ${reviewLink('linguister', 'fr')}, vous choisissez le service de traduction dans les réglages ([site web](https://linguister.io/)), et ${reviewLink('click-n-translate', 'fr')} propose Google Translate sans clé ([page du produit](https://translate.clickn.dev/)) ; passez à un moteur hors ligne et traduisez une fois avec le réseau coupé avant de traiter quoi que ce soit de privé.`,
+          `**Envoyer du texte à un service hébergé par erreur.** Le site public de LibreTranslate est un service hébergé, contrairement à un serveur que vous faites tourner vous-même ; dirigez vos applications vers votre propre adresse.`,
+          `**Attendre hors ligne les mêmes langues qu’en ligne.** Chaque application liste ses propres langues, et quand il n’existe pas de paire directe, Argos Translate passe par une langue intermédiaire, ce qui coûte un peu de qualité de traduction selon son README.`,
           `**Se fier à la traduction automatique pour des documents officiels.** Faites relire les textes juridiques, médicaux ou contractuels par une personne qualifiée ; PromptQuorum n’a pas comparé la qualité de traduction de ces applications.`,
-          `**Lancer un gros travail sans vérifier le format et l’espace disque.** Le README de Ratica indique que les PDF numérisés ne sont pas encore traduits et que le premier démarrage télécharge environ 5 à 6 Go ; vérifiez les deux avant de commencer un livre.`,
+          `**Lancer un gros travail sans vérifier le format et l’espace disque.** Le [README de Ratica](https://github.com/kaanncavdar/ratica) indique que les PDF numérisés ne sont pas encore traduits et que le premier démarrage télécharge environ 5 à 6 Go ; vérifiez les deux avant de commencer un livre.`,
         ],
       },
       faq: {
@@ -1212,7 +1212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Quelle est la meilleure application de traduction hors ligne ?`, a: `Cela dépend de ce que vous traduisez. Linguist convient aux pages web dans Chrome ou Firefox, Click'n'Translate au texte à l’écran, Ratica et TranslateBooksWithLLMs aux livres et aux PDF, Sokuji à la parole en direct et On-Device AI Translator à un iPhone. Pour votre propre serveur ou vos scripts, prenez LibreTranslate ou Argos Translate.` },
           { q: `Quelles applications de traduction fonctionnent sans connexion internet ?`, a: `Les applications dotées d’un mode hors ligne traduisent sur votre appareil une fois un modèle téléchargé : Ratica, On-Device AI Translator, LibreTranslate et Argos Translate sont classées Local, et TranslateBooksWithLLMs, Linguist, Click'n'Translate et Sokuji Hybride, avec des moteurs hors ligne à activer. Une application hybride peut aussi utiliser des services en ligne, et l’installation et le téléchargement des modèles exigent toujours internet ; lisez donc la colonne « Exécution » et le réglage du moteur.` },
-          { q: `Quelle application traduit des PDF et des livres ?`, a: `Ratica traduit les livres en PDF contenant du texte avec un modèle local et garde la mise en page, mais pas encore les PDF numérisés. TranslateBooksWithLLMs traite des fichiers EPUB, DOCX, TXT et SRT avec Ollama ou un fournisseur cloud, et ${reviewLink('pdfmathtranslate-next', 'fr')} vise les PDF scientifiques, même si son moteur gratuit par défaut est en ligne. ${reviewLink('dodari', 'fr')} traduit aussi des livres entiers avec un modèle Gemma local ou un forfait cloud.` },
+          { q: `Quelle application traduit des PDF et des livres ?`, a: `Ratica traduit les livres en PDF contenant du texte avec un modèle local et garde la mise en page, mais pas encore les PDF numérisés. TranslateBooksWithLLMs traite des fichiers EPUB, DOCX, TXT et SRT avec Ollama ou un fournisseur cloud, et ${reviewLink('pdfmathtranslate-next', 'fr')} vise les PDF scientifiques et conserve les formules, selon son [README](https://github.com/PDFMathTranslate/PDFMathTranslate-next), qui cite aussi un service de traduction gratuit fourni par SiliconFlow ; vérifiez donc le réglage du moteur.` },
           { q: `Quelles applications traduisent la parole ou les conversations ?`, a: `Sokuji traduit la parole en direct dans les deux sens pour des réunions bilingues, sous forme de voix traduite ou de sous-titres. ${reviewLink('tomoru', 'fr')} affiche des sous-titres bilingues en direct de tout ce que lit votre ordinateur, et On-Device AI Translator ajoute des conversations vocales dans les deux sens sur iPhone. Chacune peut utiliser des modèles sur l’appareil, mais vérifiez sa colonne « Exécution » et le réglage du moteur.` },
           { q: `Quelles applications de traduction fonctionnent sur un téléphone ?`, a: `On-Device AI Translator exécute ses modèles sur un iPhone. Click'n'Translate propose une application Android qui fait la reconnaissance de texte sur le téléphone et exige un modèle téléchargé pour traduire hors ligne. Le tableau liste chaque application étiquetée qui affiche iOS ou Android sous Plateformes.` },
           { q: `Dois-je d’abord télécharger des modèles ou des paquets de langue ?`, a: `Oui, pour tout moteur hors ligne. Argos Translate installe un paquet de langue par sens, Click'n'Translate exige un modèle Argos Translate ou Hy-MT, et Ratica télécharge au premier démarrage un moteur et un modèle d’environ 5 à 6 Go, d’après son README. Téléchargez-les tant que vous êtes en ligne et traduisez une fois avec le réseau coupé.` },
@@ -1296,13 +1296,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**翻訳したいもので選んでください。ブラウザ上のWebページにはLinguist、画面上のテキストにはClick'n'Translate、書籍やPDFにはRaticaかTranslateBooksWithLLMs、ライブ音声にはSokuji、iPhoneにはOn-Device AI Translatorです。** 開発元によると、8つともダウンロードしたモデルで自分のデバイス上で翻訳できますが、切り替えるまでオンラインのエンジンを使うものもあります。私的な内容を翻訳する前に、設定を確認してください。`,
+    leadAnswerBlock: `**翻訳したいもので選んでください。ブラウザ上のWebページにはLinguist、画面上のテキストにはClick'n'Translate、書籍やPDFにはRaticaかTranslateBooksWithLLMs、ライブ音声にはSokuji、iPhoneにはOn-Device AI Translatorです。** 開発元によると、8つともダウンロードしたモデルで自分のデバイス上で翻訳できますが、オンラインのエンジンも使えるものがあります。私的な内容を翻訳する前に、設定を確認してください。`,
     quickAnswerTop: {
       ja: {
         question: `最良のオフライン翻訳アプリはどれですか。`,
         answer: `何を翻訳するか、どのデバイスで使うかによって変わります。WebページにはLinguist、画面上のテキストにはClick'n'Translate、書籍やPDFにはRaticaとTranslateBooksWithLLMs、ライブ音声にはSokujiが合います。iPhoneにはOn-Device AI Translator、自分のサーバーやコードにはLibreTranslateとArgos Translateです。`,
         bullets: [
-          `ChromeやFirefoxのWebページ：Linguist（無料、オープンソース。オフライン翻訳は自分で選択します）。`,
+          `ChromeやFirefoxのWebページ：Linguist（無料。オフライン翻訳は自分で選択します）。`,
           `画面上のテキスト（デスクトップとAndroid）：Click'n'Translate（無料、GPL-3.0。オフライン翻訳にはモデルのダウンロードが必要です）。`,
           `PDFの書籍：Ratica（無料、AGPL-3.0）。EPUB、DOCX、TXT、SRTファイル：TranslateBooksWithLLMs（無料、AGPL-3.0）。`,
           `ライブ音声：Sokuji（無料、AGPL-3.0）。iPhone：On-Device AI Translator（フリーミアム）。`,
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: `翻訳したいものと動かす場所で選んだ8つの翻訳アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
-          { type: 'plain-terms', text: `翻訳アプリは、テキスト、文書、音声を別の言語に変えるアプリです。ここでの「オフライン」とは、あらかじめダウンロードしたモデルを使い、翻訳の処理が自分のパソコン、スマートフォン、サーバー上で動くことを指します。標準でオンラインのサービスを使うアプリも多いため、「動作環境」の列とエンジンの設定を確認してください。` },
+          { type: 'plain-terms', text: `翻訳アプリは、テキスト、文書、音声を別の言語に変えるアプリです。ここでの「オフライン」とは、あらかじめダウンロードしたモデルを使い、翻訳の処理が自分のパソコン、スマートフォン、サーバー上で動くことを指します。オンラインのサービスも使えるアプリが複数あるため、「動作環境」の列とエンジンの設定を確認してください。` },
         ],
         items: [
           `Webページ：${reviewLink('linguister', 'ja')}（ChromeとFirefox）。画面上のテキスト：${reviewLink('click-n-translate', 'ja')}（Windows、macOS、Linux、Android）。`,
@@ -1365,9 +1365,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-linguister',
         title: `${toolOf('linguister').name}: オフラインモードを選べるブラウザ翻訳`,
         content: [
-          `**Linguistは、ページ全体、選択したテキスト、字幕を翻訳する、ChromeとFirefox向けの無料のオープンソースのブラウザ拡張機能です。** 内蔵のBergamot翻訳は、選択するとデバイス上で動き、ローカルのLibreTranslateやOllamaのサーバーに接続することもできます。ブラウザのストアからインストールするので、ターミナルは不要です。`,
+          `**Linguistは、ページ全体、選択したテキスト、字幕を翻訳する、ChromeとFirefox向けの無料のブラウザ拡張機能です。** ソースコードは[GitHub](https://github.com/translate-tools/linguist)にあり、内蔵のBergamot翻訳は、選択するとデバイス上で動きます。[公式サイト](https://linguister.io/)によると、OllamaやLibreTranslateなどのローカルの翻訳に接続することもでき、ブラウザのストアからインストールするので、ターミナルは不要です。`,
           `${factsLine('linguister', 'ja', LABELS.ja)}`,
-          `設定を変えずにオフライン翻訳を使いたい場合は見送ってください。新規インストールの状態ではクラウドで翻訳し、内蔵のオフライン翻訳が対応する言語は少数です。頼る前に、レビューで言語の組み合わせを確認してください。`,
+          `設定を変えずにオフライン翻訳を使いたい場合は見送ってください。[公式サイト](https://linguister.io/)によると、翻訳サービスは自分で選び、Google、Yandex、Microsoftなどが挙げられており、内蔵のオフライン翻訳はオプションのページで有効にします。頼る前に、オフラインで対応する言語の一覧で言語の組み合わせを確認してください。`,
         ],
       },
       pick_click_n_translate: {
@@ -1376,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Click'n'Translateは、Windows、macOS、Linux、Android向けの無料のGPL-3.0の画面翻訳ツールで、画面上のテキストを四角で囲むと翻訳します。** 文字認識はデバイス上で動き、TXT、Markdown、DOCX、PDF、HTML、RTFのファイルも翻訳できます。オフラインで翻訳するには、先にArgos TranslateかHy-MTのモデルをダウンロードします。`,
           `${factsLine('click-n-translate', 'ja', LABELS.ja)}`,
-          `最初のクリックからオフラインで翻訳したい場合は見送ってください。Google Translateはキーなしで動き、オンラインのエンジンはテキストを受け取ります。製品ページにはオフラインモデルのサイズも載っていません。製品ページによると、WindowsとMac向けのビルドは自己署名の証明書を使うため、セキュリティの警告が出ます。`,
+          `最初のクリックからオフラインで翻訳したい場合は見送ってください。Google Translateはキーなしで動き、オンラインのエンジンはテキストを受け取ります。製品ページにはオフラインモデルのサイズも載っていません。[製品ページ](https://translate.clickn.dev/)によると、WindowsとMac向けのビルドは自己署名の証明書を使うため、セキュリティの警告が出ます。`,
         ],
       },
       pick_ratica: {
@@ -1385,52 +1385,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Raticaは、PDFの書籍を自分のパソコン上でローカルのGemmaモデルを使って翻訳し、元のページのレイアウトを保つ、無料のAGPL-3.0のデスクトップアプリです。** 元のファイルの隣に、翻訳したPDFとEPUBを書き出し、書籍の翻訳を一時停止して再開でき、Windows、macOS、Linuxで動きます。`,
           `${factsLine('ratica', 'ja', LABELS.ja)}`,
-          `スキャンしたPDFには向きません。READMEによると、画像のページはまだ翻訳されません。初回起動で約5〜6GBをダウンロードし、開発元によるとアプリはベータ版で、適したグラフィックスカードがないと翻訳に何時間もかかります。`,
+          `スキャンしたPDFには向きません。[README](https://github.com/kaanncavdar/ratica)によると、画像のページはまだ翻訳されません。初回起動で約5〜6GBをダウンロードし、READMEにはアプリはベータ版で、GPUがないと翻訳に何時間もかかると書かれています。`,
         ],
       },
       pick_translate_books_with_llms: {
         id: 'pick-translate-books-with-llms',
         title: `${toolOf('translate-books-with-llms').name}: Ollama向けの書籍・字幕の翻訳`,
         content: [
-          `**TranslateBooksWithLLMsは、書籍全体や長い文書（EPUB、DOCX、TXT、SRT）を、ローカルのOllamaモデルまたはクラウドのLLMプロバイダーで翻訳する、無料のAGPL-3.0のアプリです。** 書式を保ち、中断したジョブを再開します。WindowsとmacOS向けのデスクトップアプリ、Webインターフェース、コマンドラインツールがあり、Linuxではソースから実行します。`,
+          `**TranslateBooksWithLLMsは、書籍全体や長い文書（EPUB、DOCX、TXT、SRT）を、ローカルのOllamaモデルまたはクラウドのLLMプロバイダーで翻訳する、無料のAGPL-3.0のアプリです。** 書式を保ち、中断したジョブを再開します。[README](https://github.com/hydropix/TranslateBooksWithLLMs)によると、WindowsとmacOS向けのデスクトップアプリ、Webインターフェース、コマンドラインツールがあり、Linuxではソースから実行します。`,
           `${factsLine('translate-books-with-llms', 'ja', LABELS.ja)}`,
-          `セットアップにオンラインの要素を一切入れたくない場合は見送ってください。クラウドのプロバイダーでも動くため、Ollamaを選び、「動作環境」の列を確認してください。レビューによると、1人の開発者によるもので、背後に企業はありません。`,
+          `セットアップにオンラインの要素を一切入れたくない場合は見送ってください。クラウドのプロバイダーでも動くため、Ollamaを選び、「動作環境」の列を確認してください。READMEにはここで挙げた4つより多くの形式が載っているので、ご自身の形式を確認してください。`,
         ],
       },
       pick_on_device_ai_translator: {
         id: 'pick-on-device-ai-translator',
         title: `${toolOf('on-device-ai-translator').name}: iPhone向けのオンデバイス翻訳`,
         content: [
-          `**On-Device AI Translatorは、Tencent Hy-MT2、TranslateGemma、Qwenなどのモデルを、1回のダウンロード後にスマートフォン上で動かして翻訳する、クローズドソースのiPhoneアプリです。** 記録では20言語に対応し、システムの翻訳シートを置き換えることができ、双方向の音声会話にも対応します。Appleの内蔵エンジンを使うシステム翻訳が無料の選択肢で、アプリ内課金でAIモデルが使えるようになります。`,
+          `**On-Device AI Translatorは、Tencent Hy-MT2、TranslateGemma、Qwenなどのモデルを、ダウンロード後にスマートフォン上で動かして翻訳するiPhoneアプリです。** [App Storeの掲載情報](https://apps.apple.com/us/app/id6759458075)によると、標準の翻訳アプリに設定でき、双方向の音声会話にも対応します。アプリは無料でダウンロードでき、システム翻訳はモデルのダウンロードなしで無料、アプリ内課金でAIモデルが使えるようになります。`,
           `${factsLine('on-device-ai-translator', 'ja', LABELS.ja)}`,
-          `iPhone専用なので、AndroidやWindowsの場合や、オープンソースのコードが欲しい場合は見送ってください。アプリはクローズドソースで、個人の開発者によるものです。iOS 18.4以降が必要で、挙げられているモデルにはそれぞれ独自のライセンスがあります。`,
+          `iPhoneアプリなので、AndroidやWindowsの場合や、オープンソースのコードが欲しい場合は見送ってください。「ライセンス」の列ではクローズドソースとされています。App Storeの掲載情報によると、iOS 18.4以降が必要で、挙げられているモデルにはそれぞれ独自のライセンスがあります。`,
         ],
       },
       pick_sokuji: {
         id: 'pick-sokuji',
         title: `${toolOf('sokuji').name}: 会議向けのライブ音声翻訳`,
         content: [
-          `**Sokujiは、2か国語の会議で音声を双方向にライブ翻訳し、翻訳した音声または字幕として出す、オープンソース（AGPL-3.0）のアプリです。** Windows、macOS、Linuxのデスクトップアプリと、ChromeとEdgeの拡張機能として動きます。クラウドのAIプロバイダー、または開発元によるとダウンロード後にネットワークなしで動くオンデバイスのモデルで使えます。`,
+          `**Sokujiは、2か国語の会議で音声を双方向にライブ翻訳し、翻訳した音声または字幕として出す、オープンソース（AGPL-3.0）のアプリです。** [README](https://github.com/kizuna-ai-lab/sokuji)によると、Windows、macOS、Linuxのデスクトップアプリと、ChromeとEdgeの拡張機能として動きます。クラウドのAIプロバイダー、または開発元によるとダウンロード後にネットワークなしで動くオンデバイスのモデルで使えます。`,
           `${factsLine('sokuji', 'ja', LABELS.ja)}`,
-          `完成したAndroidアプリが欲しい場合は見送ってください。開発元のダウンロードページによると、AndroidはAPKまたはGoogle Playのクローズドテストで提供されており、PromptQuorumはモバイルアプリをインストールしていません。クラウドのプロバイダーは別に課金され、話した内容を受け取ります。また、レビューによると、現行のプライバシーポリシーには利用統計とエラーレポートが送信され、アプリ内にはそれを止めるスイッチがないと書かれています。`,
+          `スマートフォン向けのアプリが欲しい場合は見送ってください。開発元の[ダウンロードページ](https://sokuji.kizuna.ai/download)にはデスクトップ版のインストーラーとChrome・Edge向けの拡張機能が載っているため、「プラットフォーム」の列にあるモバイル版はそちらで確認してください。クラウドのプロバイダーは話した内容を受け取ります。また、開発元の[プライバシーのページ](https://sokuji.kizuna.ai/privacy)には、利用統計とエラーレポートがPostHogに送信され、現時点ではアプリ内にそれを止めるスイッチがないと書かれています。`,
         ],
       },
       pick_libretranslate: {
         id: 'pick-libretranslate',
         title: `${toolOf('libretranslate').name}: WebインターフェースとAPI付きのセルフホスト翻訳サーバー`,
         content: [
-          `**LibreTranslateは、自分でホストする無料のAGPL-3.0の翻訳サーバーで、テキスト、ファイル、言語検出のリクエストに対応するWebインターフェースとREST APIを備えます。** 翻訳にはArgos Translateのエンジンと、自分でダウンロードするモデルを使います。インストールはpipまたはDockerです。`,
+          `**LibreTranslateは、自分でホストする無料の翻訳サーバーで、テキスト、ファイル、言語検出のリクエストに対応するWebインターフェースとREST APIを備えます。** [リポジトリ](https://github.com/LibreTranslate/LibreTranslate)には、ライセンスとしてGNU Affero General Public License v3、エンジンとしてArgos Translateライブラリが記載されています。[ドキュメント](https://docs.libretranslate.com/)によると、インストールはpipで、リポジトリのDockerファイルを使う方法もあります。`,
           `${factsLine('libretranslate', 'ja', LABELS.ja)}`,
-          `ダブルクリックで使えるアプリが欲しい場合は見送ってください。ターミナルとPythonまたはDockerが必要で、ドキュメントにはハードウェア要件が載っていません。公開サイトと有料APIはホスト型のサービスで、テキストがお使いのマシンの外に出ます。また、AGPL-3.0には、改変してネットワーク越しに提供する場合の義務があります。`,
+          `ダブルクリックで使えるアプリが欲しい場合は見送ってください。ターミナルとPythonまたはDockerが必要で、ドキュメントにはハードウェア要件が載っていません。公開サイトの[libretranslate.com](https://libretranslate.com)はホスト型のサービスで、[Argos TranslateのREADME](https://github.com/argosopentech/argos-translate)には、ホスト型のLibreTranslate APIはテキストをリモートのサーバーに送ると書かれています。ソフトウェアを改変してネットワーク越しに提供する場合は、先にライセンスを読んでください。`,
         ],
       },
       pick_argos_translate: {
         id: 'pick-argos-translate',
         title: `${toolOf('argos-translate').name}: Pythonとコマンドライン向けのオフライン翻訳ライブラリ`,
         content: [
-          `**Argos Translateは、ダウンロードできる言語パッケージを使って自分のパソコン上で翻訳する、PythonとコマンドラインのためのMITライセンスの無料の翻訳ライブラリです。** 言語の方向ごとに1つのパッケージをインストールし、直接の組み合わせがない場合は中間の言語を経由します。ドキュメントによると、これには品質の低下が伴います。LibreTranslateはこれを土台にしています。`,
+          `**Argos Translateは、ダウンロードできる言語パッケージを使って自分のパソコン上で翻訳する、PythonとコマンドラインのためのMITの無料の翻訳ライブラリです。** [README](https://github.com/argosopentech/argos-translate)によると、MITライセンスまたはCreative Commons CC0のデュアルライセンスで、モデルは翻訳の方向ごとに別々にインストールします。直接の組み合わせがない場合は中間の言語を経由し、READMEによると、これには翻訳品質の低下が伴います。LibreTranslateはこれを土台にしています。`,
           `${factsLine('argos-translate', 'ja', LABELS.ja)}`,
-          `ウィンドウのあるアプリが欲しい場合は見送ってください。インストーラーはなく、デスクトップのGUIは別のプロジェクトで、レビューによると最後のリリースは2023年です。最初の翻訳で文の分割用データをダウンロードすることがあるため、オンラインのうちに準備してください。`,
+          `ウィンドウのあるアプリが欲しい場合は見送ってください。ライブラリとコマンドラインツールで、READMEによるとGUIのコードは[別のリポジトリ](https://github.com/argosopentech/argos-translate-gui)にあるため、頼る前にそのプロジェクトの状況を確認してください。READMEによると、初回の利用で文の分割用リソースをダウンロードすることがあるため、オンラインのうちに準備してください。`,
         ],
       },
       picksTable: {
@@ -1445,7 +1445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `選び方`,
         items: [
           `**まず何を翻訳するかを決めます。** Webページ、画面上のテキスト、書籍、音声、自分のコードでは使うツールが異なります。各候補の行に、向いている用途が書かれています。`,
-          `**「オフライン」がどこまでを指すかを確認します。** アプリによっては、オフラインのエンジンを選んでそのモデルをダウンロードして初めてデバイス上で翻訳し、それまではオンラインのサービスを使います。各候補の見送り理由と、ローカルかハイブリッドかを示す「動作環境」の列を読んでください。`,
+          `**「オフライン」がどこまでを指すかを確認します。** アプリによっては、オフラインのエンジンを選んでそのモデルをダウンロードして初めてデバイス上で翻訳し、それまではオンラインのサービスを使えます。各候補の見送り理由と、ローカルかハイブリッドかを示す「動作環境」の列を読んでください。`,
           `**言語の組み合わせを確認します。** アプリごとに対応言語は異なり、オフラインのエンジンには対応言語が少ないものもあります。たとえばArgos Translateは言語の方向ごとに1つのパッケージをインストールします。PromptQuorumは翻訳品質を比較していないので、自分のテキストを少し翻訳して確かめてください。`,
           `**オンラインのうちにモデルをダウンロードします。** オフラインのモデルはダウンロードで、数ギガバイトになるものもあります。先に取得し、ネットワークを切った状態で一度翻訳してみてください。`,
           `**更新日とライセンスを確認します。** 3か月以上更新のないアプリには、ディレクトリのタイルと、候補についてはこのページに警告が付きます。ライセンスはMITからAGPL-3.0までさまざまで、モデルには独自のライセンスがあります。`,
@@ -1470,11 +1470,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `よくある間違い`,
         items: [
-          `**最初からオフラインで動くと思い込む。** ${reviewLink('linguister', 'ja')}、${reviewLink('click-n-translate', 'ja')}、${reviewLink('easydict', 'ja')}は、記録によると標準でオンラインのエンジンを使います。オフラインのエンジンに切り替え、ネットワークを切った状態で一度翻訳してから、私的な内容を扱ってください。`,
-          `**うっかりホスト型のサービスにテキストを送る。** LibreTranslateの公開サイトと有料APIはホスト型のサービスで、自分で動かすサーバーとは別物です。アプリの接続先は自分のアドレスにしてください。`,
-          `**オフラインでもオンラインと同じ言語が使えると期待する。** 対応言語はアプリごとに異なり、直接の組み合わせがない場合、Argos Translateは中間の言語を経由します。ドキュメントによると、これには品質の低下が伴います。`,
+          `**最初からオフラインで動くと思い込む。** ${reviewLink('linguister', 'ja')}では翻訳サービスを設定で選び（[公式サイト](https://linguister.io/)）、${reviewLink('click-n-translate', 'ja')}はキーなしでGoogle Translateを使えます（[製品ページ](https://translate.clickn.dev/)）。オフラインのエンジンに切り替え、ネットワークを切った状態で一度翻訳してから、私的な内容を扱ってください。`,
+          `**うっかりホスト型のサービスにテキストを送る。** LibreTranslateの公開サイトはホスト型のサービスで、自分で動かすサーバーとは別物です。アプリの接続先は自分のアドレスにしてください。`,
+          `**オフラインでもオンラインと同じ言語が使えると期待する。** 対応言語はアプリごとに異なり、直接の組み合わせがない場合、Argos Translateは中間の言語を経由します。READMEによると、これには翻訳品質の低下が伴います。`,
           `**公的な文書を機械翻訳だけに頼る。** 法律、医療、契約の文書は、資格のある人に確認してもらってください。PromptQuorumはこれらのアプリの翻訳品質を比較していません。`,
-          `**形式とディスク容量を確認せずに大きな作業を始める。** RaticaのREADMEによると、スキャンしたPDFはまだ翻訳されず、初回起動で約5〜6GBをダウンロードします。書籍を始める前に両方を確認してください。`,
+          `**形式とディスク容量を確認せずに大きな作業を始める。** [RaticaのREADME](https://github.com/kaanncavdar/ratica)によると、スキャンしたPDFはまだ翻訳されず、初回起動で約5〜6GBをダウンロードします。書籍を始める前に両方を確認してください。`,
         ],
       },
       faq: {
@@ -1483,7 +1483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `最良のオフライン翻訳アプリはどれですか。`, a: `何を翻訳するかによります。ChromeやFirefoxのWebページにはLinguist、画面上のテキストにはClick'n'Translate、書籍やPDFにはRaticaとTranslateBooksWithLLMs、ライブ音声にはSokuji、iPhoneにはOn-Device AI Translatorが合います。自分のサーバーやスクリプトにはLibreTranslateかArgos Translateを選んでください。` },
           { q: `インターネットなしで動く翻訳アプリはどれですか。`, a: `オフラインモードのあるアプリは、モデルをダウンロードすればデバイス上で翻訳します。「動作環境」の列でRatica、On-Device AI Translator、LibreTranslate、Argos Translateはローカル、TranslateBooksWithLLMs、Linguist、Click'n'Translate、Sokujiはハイブリッドで、オフラインのエンジンを自分で有効にします。ハイブリッドのアプリはオンラインのサービスも使え、インストールとモデルのダウンロードにはインターネットが必要です。「動作環境」の列とエンジンの設定を確認してください。` },
-          { q: `PDFや書籍を翻訳できるのはどのアプリですか。`, a: `Raticaは、テキストを含むPDFの書籍をローカルのモデルで翻訳してレイアウトを保ちますが、スキャンしたPDFにはまだ対応しません。TranslateBooksWithLLMsはEPUB、DOCX、TXT、SRTファイルをOllamaまたはクラウドのプロバイダーで処理し、${reviewLink('pdfmathtranslate-next', 'ja')}は科学論文のPDF向けですが、標準の無料エンジンはオンラインです。${reviewLink('dodari', 'ja')}も、ローカルのGemmaモデルまたはクラウドのプランで書籍全体を翻訳します。` },
+          { q: `PDFや書籍を翻訳できるのはどのアプリですか。`, a: `Raticaは、テキストを含むPDFの書籍をローカルのモデルで翻訳してレイアウトを保ちますが、スキャンしたPDFにはまだ対応しません。TranslateBooksWithLLMsはEPUB、DOCX、TXT、SRTファイルをOllamaまたはクラウドのプロバイダーで処理し、${reviewLink('pdfmathtranslate-next', 'ja')}は科学論文のPDF向けで、[README](https://github.com/PDFMathTranslate/PDFMathTranslate-next)によると数式を保ちます。READMEにはSiliconFlowが提供する無料の翻訳サービスも挙げられているため、エンジンの設定を確認してください。` },
           { q: `音声や会話を翻訳できるのはどのアプリですか。`, a: `日本のKizuna AI Labが開発するSokujiは、2か国語の会議で音声を双方向にライブ翻訳し、翻訳した音声または字幕として出します。${reviewLink('tomoru', 'ja')}はパソコンで再生しているものに2か国語のライブ字幕を表示し、On-Device AI TranslatorはiPhoneで双方向の音声会話に対応します。どれもオンデバイスのモデルを使えますが、「動作環境」の列とエンジンの設定を確認してください。` },
           { q: `スマートフォンで動く翻訳アプリはどれですか。`, a: `On-Device AI Translatorは、モデルをiPhone上で動かします。Click'n'TranslateにはAndroidアプリがあり、文字認識はスマートフォン上で動きますが、オフライン翻訳にはダウンロードしたモデルが必要です。表には、「プラットフォーム」の列にiOSまたはAndroidが出るタグ付きのアプリをすべて載せています。` },
           { q: `先にモデルや言語パッケージをダウンロードする必要はありますか。`, a: `はい、オフラインのエンジンならどれも必要です。Argos Translateは方向ごとに言語パッケージを1つインストールし、Click'n'TranslateにはArgos TranslateかHy-MTのモデルが必要で、RaticaはREADMEによると初回起動で約5〜6GBのエンジンとモデルをダウンロードします。オンラインのうちにダウンロードし、ネットワークを切った状態で一度翻訳してください。` },
@@ -1567,13 +1567,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**按你要翻译的内容来选：网页用 Linguist，屏幕上的文字用 Click'n'Translate，书籍和 PDF 用 Ratica 或 TranslateBooksWithLLMs，实时语音用 Sokuji，iPhone 用 On-Device AI Translator。** 据各开发者介绍，这8款都能用下载好的模型在你自己的设备上翻译，但有些在你切换之前会先用在线引擎，翻译私人内容前请先检查设置。`,
+    leadAnswerBlock: `**按你要翻译的内容来选：网页用 Linguist，屏幕上的文字用 Click'n'Translate，书籍和 PDF 用 Ratica 或 TranslateBooksWithLLMs，实时语音用 Sokuji，iPhone 用 On-Device AI Translator。** 据各开发者介绍，这8款都能用下载好的模型在你自己的设备上翻译，但有些也可以使用在线引擎，翻译私人内容前请先检查设置。`,
     quickAnswerTop: {
       zh: {
         question: `最好的离线翻译应用是哪一款？`,
         answer: `这取决于你翻译什么、用什么设备。网页适合 Linguist，屏幕上的文字适合 Click'n'Translate，书籍和 PDF 适合 Ratica 与 TranslateBooksWithLLMs，实时语音适合 Sokuji。iPhone 可选 On-Device AI Translator，自己的服务器或代码则可用 LibreTranslate 和 Argos Translate。`,
         bullets: [
-          `Chrome 或 Firefox 中的网页：Linguist（免费，开源；离线翻译器需自己选择启用）。`,
+          `Chrome 或 Firefox 中的网页：Linguist（免费；离线翻译器需自己选择启用）。`,
           `屏幕上的文字，桌面和 Android：Click'n'Translate（免费，GPL-3.0；离线翻译需先下载模型）。`,
           `PDF 书籍：Ratica（免费，AGPL-3.0）。EPUB、DOCX、TXT 和 SRT 文件：TranslateBooksWithLLMs（免费，AGPL-3.0）。`,
           `实时语音：Sokuji（免费，AGPL-3.0）。iPhone：On-Device AI Translator（免费增值）。`,
@@ -1608,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: `8款翻译应用按翻译对象和运行位置挑选，价格、平台和许可证均来自各应用的目录记录。` },
-          { type: 'plain-terms', text: `翻译应用把文本、文档或语音转成另一种语言。这里的“离线”是指翻译这一步在你自己的电脑、手机或服务器上运行，使用事先下载好的模型。不少应用默认使用在线服务，请查看“运行方式”一列和引擎设置。` },
+          { type: 'plain-terms', text: `翻译应用把文本、文档或语音转成另一种语言。这里的“离线”是指翻译这一步在你自己的电脑、手机或服务器上运行，使用事先下载好的模型。不少应用也可以使用在线服务，请查看“运行方式”一列和引擎设置。` },
         ],
         items: [
           `网页：${reviewLink('linguister', 'zh')}（Chrome 和 Firefox）。屏幕上的文字：${reviewLink('click-n-translate', 'zh')}（Windows、macOS、Linux、Android）。`,
@@ -1636,9 +1636,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-linguister',
         title: `${toolOf('linguister').name}: 可选离线模式的浏览器翻译扩展`,
         content: [
-          `**Linguist 是适用于 Chrome 和 Firefox 的免费开源浏览器扩展，可翻译整个网页、选中的文字和字幕。** 它内置的 Bergamot 翻译器选中后在你的设备上运行，也可以连接本地的 LibreTranslate 或 Ollama 服务器。它从浏览器商店安装，不需要终端。`,
+          `**Linguist 是适用于 Chrome 和 Firefox 的免费浏览器扩展，可翻译整个网页、选中的文字和字幕。** 它的源代码在 [GitHub](https://github.com/translate-tools/linguist) 上，内置的 Bergamot 翻译器选中后在你的设备上运行。据其[官网](https://linguister.io/)介绍，也可以连接 Ollama 或 LibreTranslate 等本地翻译器，它从浏览器商店安装，不需要终端。`,
           `${factsLine('linguister', 'zh', LABELS.zh)}`,
-          `如果你想不改任何设置就离线翻译，请跳过：新安装默认在云端翻译，而且它内置的离线翻译器只列出少数几种语言。依赖它之前，请先在评测里确认你的语言组合。`,
+          `如果你想不改任何设置就离线翻译，请跳过：据其[官网](https://linguister.io/)介绍，翻译服务由你自己选择，官网列出了 Google、Yandex 和 Microsoft 等，内置的离线翻译器需要在选项页中启用。依赖它之前，请先查看它的离线语言列表，确认你的语言组合。`,
         ],
       },
       pick_click_n_translate: {
@@ -1647,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Click'n'Translate 是适用于 Windows、macOS、Linux 和 Android 的免费 GPL-3.0 屏幕翻译工具：在屏幕上框选文字，它就会翻译。** 文字识别在你的设备上运行，它也能翻译 TXT、Markdown、DOCX、PDF、HTML 和 RTF 文件。要离线翻译，需要先下载 Argos Translate 或 Hy-MT 模型。`,
           `${factsLine('click-n-translate', 'zh', LABELS.zh)}`,
-          `如果你想从第一次点击起就离线翻译，请跳过：Google Translate 无需密钥即可使用，在线引擎会收到文本，产品页也没有给出离线模型的大小。据产品页，Windows 和 Mac 版本使用自签名证书，因此会出现安全警告。`,
+          `如果你想从第一次点击起就离线翻译，请跳过：Google Translate 无需密钥即可使用，在线引擎会收到文本，产品页也没有给出离线模型的大小。据[产品页](https://translate.clickn.dev/)，Windows 和 Mac 版本使用自签名证书，因此会出现安全警告。`,
         ],
       },
       pick_ratica: {
@@ -1656,52 +1656,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Ratica 是免费的 AGPL-3.0 桌面应用，用本地 Gemma 模型在你自己的电脑上翻译 PDF 书籍，并保留原来的页面版式。** 它会在原文件旁生成翻译后的 PDF 和 EPUB，可以暂停和继续一本书，支持 Windows、macOS 和 Linux。`,
           `${factsLine('ratica', 'zh', LABELS.zh)}`,
-          `扫描版 PDF 请跳过：其 README 称，图片形式的页面目前还不会被翻译。首次启动会下载约 5 到 6 GB，开发者称该应用处于测试版，没有合适的显卡时翻译需要很多个小时。`,
+          `扫描版 PDF 请跳过：其 [README](https://github.com/kaanncavdar/ratica) 称，图片形式的页面目前还不会被翻译。首次启动会下载约 5 到 6 GB，README 还称该应用处于测试版，没有 GPU 时翻译需要很多个小时。`,
         ],
       },
       pick_translate_books_with_llms: {
         id: 'pick-translate-books-with-llms',
         title: `${toolOf('translate-books-with-llms').name}: 面向 Ollama 的书籍和字幕翻译工具`,
         content: [
-          `**TranslateBooksWithLLMs 是免费的 AGPL-3.0 应用，用本地 Ollama 模型或云端 LLM 服务商翻译整本书和长文档（EPUB、DOCX、TXT、SRT）。** 它保留格式，并能从中断处继续任务。它提供 Windows 和 macOS 桌面应用、网页界面和命令行工具，Linux 上需从源码运行。`,
+          `**TranslateBooksWithLLMs 是免费的 AGPL-3.0 应用，用本地 Ollama 模型或云端 LLM 服务商翻译整本书和长文档（EPUB、DOCX、TXT、SRT）。** 它保留格式，并能从中断处继续任务。据其 [README](https://github.com/hydropix/TranslateBooksWithLLMs)，它提供 Windows 和 macOS 桌面应用、网页界面和命令行工具，Linux 上需从源码运行。`,
           `${factsLine('translate-books-with-llms', 'zh', LABELS.zh)}`,
-          `如果你不想在配置里出现任何在线环节，请跳过：它也能连接云端服务商，所以请选择 Ollama，并查看“运行方式”一列。其评测称它出自一位个人开发者，背后没有公司。`,
+          `如果你不想在配置里出现任何在线环节，请跳过：它也能连接云端服务商，所以请选择 Ollama，并查看“运行方式”一列。其 README 列出的格式比这里提到的四种更多，请到那里确认你要用的格式。`,
         ],
       },
       pick_on_device_ai_translator: {
         id: 'pick-on-device-ai-translator',
         title: `${toolOf('on-device-ai-translator').name}: 面向 iPhone 的设备端翻译应用`,
         content: [
-          `**On-Device AI Translator 是闭源的 iPhone 应用，用在手机上运行的模型翻译，例如 Tencent Hy-MT2、TranslateGemma 和 Qwen，模型只需下载一次。** 其记录列出20种语言，它可以替代系统翻译面板，并支持双向语音对话。使用 Apple 内置引擎的系统翻译是免费选项，应用内购买用来解锁 AI 模型。`,
+          `**On-Device AI Translator 是一款 iPhone 应用，用在手机上运行的模型翻译，例如 Tencent Hy-MT2、TranslateGemma 和 Qwen，需要先下载模型。** 据其 [App Store 页面](https://apps.apple.com/us/app/id6759458075)，可以把它设为默认翻译应用，并支持双向语音对话。应用可免费下载，系统翻译免费且无需下载模型，应用内购买用来解锁 AI 模型。`,
           `${factsLine('on-device-ai-translator', 'zh', LABELS.zh)}`,
-          `如果你用 Android 或 Windows，请跳过，它只支持 iPhone；想要开源代码的也请跳过，该应用闭源，出自个人开发者。它需要 iOS 18.4 或更新版本，所列模型各有自己的许可证。`,
+          `如果你用 Android 或 Windows，请跳过，它是 iPhone 应用；想要开源代码的也请跳过，“许可证”一列将它标为闭源。据其 App Store 页面，它需要 iOS 18.4 或更新版本，所列模型各有自己的许可证。`,
         ],
       },
       pick_sokuji: {
         id: 'pick-sokuji',
         title: `${toolOf('sokuji').name}: 面向会议的实时语音翻译工具`,
         content: [
-          `**Sokuji 是开源（AGPL-3.0）应用，为双语会议实时双向翻译语音，输出为翻译后的语音或字幕。** 它以 Windows、macOS 和 Linux 桌面应用以及 Chrome 和 Edge 扩展的形式运行。它可使用云端 AI 服务商，或者据开发者称，使用下载后无需网络即可运行的设备端模型。`,
+          `**Sokuji 是开源（AGPL-3.0）应用，为双语会议实时双向翻译语音，输出为翻译后的语音或字幕。** 据其 [README](https://github.com/kizuna-ai-lab/sokuji)，它以 Windows、macOS 和 Linux 桌面应用以及 Chrome 和 Edge 扩展的形式运行。它可使用云端 AI 服务商，或者据开发者称，使用下载后无需网络即可运行的设备端模型。`,
           `${factsLine('sokuji', 'zh', LABELS.zh)}`,
-          `如果你需要成熟的 Android 应用，请跳过：据开发者的下载页，Android 版以 APK 或 Google Play 封闭测试的形式提供，PromptQuorum 没有安装过任何移动应用。云端服务商单独计费并会收到所说的内容，另据其评测，现行隐私政策称会发送使用统计和错误报告，而应用内没有关闭它们的开关。`,
+          `如果你想要手机应用，请跳过：开发者的[下载页](https://sokuji.kizuna.ai/download)列出了桌面安装程序和 Chrome、Edge 扩展，“平台”一列中的移动版本请到那里确认。云端服务商会收到所说的内容，开发者的[隐私页面](https://sokuji.kizuna.ai/privacy)称，使用统计和错误报告会发送给 PostHog，目前应用内没有关闭它们的开关。`,
         ],
       },
       pick_libretranslate: {
         id: 'pick-libretranslate',
         title: `${toolOf('libretranslate').name}: 带网页界面和 API 的自托管翻译服务器`,
         content: [
-          `**LibreTranslate 是免费的 AGPL-3.0 翻译服务器，由你自己托管，带网页界面和 REST API，可处理文本、文件和语言检测请求。** 它使用 Argos Translate 引擎和你下载的模型进行翻译。你可以用 pip 或 Docker 安装。`,
+          `**LibreTranslate 是免费的翻译服务器，由你自己托管，带网页界面和 REST API，可处理文本、文件和语言检测请求。** 其[代码仓库](https://github.com/LibreTranslate/LibreTranslate)将 GNU Affero General Public License v3 列为许可证，并称引擎是 Argos Translate 库。据其[文档](https://docs.libretranslate.com/)，用 pip 安装，也可以使用仓库里的 Docker 文件。`,
           `${factsLine('libretranslate', 'zh', LABELS.zh)}`,
-          `如果你想要双击即用的应用，请跳过：它需要终端以及 Python 或 Docker，文档也没有列出硬件要求。它的公开网站和付费 API 属于托管服务，文本会离开你的机器；而且 AGPL-3.0 对修改后通过网络提供服务有相应义务。`,
+          `如果你想要双击即用的应用，请跳过：它需要终端以及 Python 或 Docker，文档也没有列出硬件要求。它的公开网站 [libretranslate.com](https://libretranslate.com) 是托管服务，[Argos Translate 的 README](https://github.com/argosopentech/argos-translate) 指出，托管的 LibreTranslate API 会把文本发送到远程服务器。如果你修改软件并通过网络提供服务，请先阅读它的许可证。`,
         ],
       },
       pick_argos_translate: {
         id: 'pick-argos-translate',
         title: `${toolOf('argos-translate').name}: 面向 Python 和命令行的离线翻译库`,
         content: [
-          `**Argos Translate 是面向 Python 和命令行的免费 MIT 许可翻译库，用可下载的语言包在你自己的电脑上翻译。** 每个翻译方向安装一个语言包；没有直接语言对时，它会经由中间语言转译，文档称这会损失一些质量。LibreTranslate 就建立在它之上。`,
+          `**Argos Translate 是面向 Python 和命令行的免费翻译库，用可下载的语言包在你自己的电脑上翻译。** 据其 [README](https://github.com/argosopentech/argos-translate)，它采用 MIT 许可证或 Creative Commons CC0 双重许可，每个翻译方向需分别安装模型。没有直接语言对时，它会经由中间语言转译，README 称这会损失一些翻译质量。LibreTranslate 就建立在它之上。`,
           `${factsLine('argos-translate', 'zh', LABELS.zh)}`,
-          `如果你想要带窗口的应用，请跳过：它没有安装程序，桌面图形界面是另一个项目，其评测称最后一次发布在2023年。第一次翻译可能还要下载断句数据，请在联网时准备好。`,
+          `如果你想要带窗口的应用，请跳过：它是库和命令行工具，据 README，图形界面的代码在[另一个仓库](https://github.com/argosopentech/argos-translate-gui)中，依赖它之前请先查看那个项目的状态。据 README，首次使用可能会下载断句资源，请在联网时准备好。`,
         ],
       },
       picksTable: {
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `如何选择`,
         items: [
           `**先确定要翻译什么。** 网页、屏幕文字、书籍、语音和自己的代码用的是不同的工具；每个推荐的那一行都写明了它适合的用途。`,
-          `**确认“离线”覆盖到哪里。** 有些应用要在你选择离线引擎并下载其模型之后才在设备上翻译，在此之前使用在线服务；请读每个推荐的“请跳过”一行和“运行方式”一列，那里会显示本地或混合。`,
+          `**确认“离线”覆盖到哪里。** 有些应用要在你选择离线引擎并下载其模型之后才在设备上翻译，在此之前可能使用在线服务；请读每个推荐的“请跳过”一行和“运行方式”一列，那里会显示本地或混合。`,
           `**确认你的语言组合。** 每款应用列出的语言不同，有些离线引擎只覆盖一小部分语言，例如 Argos Translate 每个翻译方向要安装一个语言包；PromptQuorum 没有比较翻译质量，请自己试译一小段文字。`,
           `**趁联网时下载模型。** 离线模型是需要下载的文件，有的达到几个 GB；先下载好，再在断网状态下翻译一次。`,
           `**查看更新日期和许可证。** 超过三个月没有更新的应用会在目录卡片上带有警告，入选的推荐在本页也会带有警告；许可证从 MIT 到 AGPL-3.0 不等，模型另有自己的许可证。`,
@@ -1741,11 +1741,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `常见错误`,
         items: [
-          `**一开始就以为是离线的。** 据记录，${reviewLink('linguister', 'zh')}、${reviewLink('click-n-translate', 'zh')} 和 ${reviewLink('easydict', 'zh')} 默认使用在线引擎；先切换到离线引擎，并在断网状态下翻译一次，再处理私人内容。`,
-          `**不小心把文本发到托管服务。** LibreTranslate 的公开网站和付费 API 是托管服务，与你自己运行的服务器不同；请让应用指向你自己的地址。`,
-          `**以为离线与在线支持的语言一样。** 每款应用列出的语言不同，没有直接语言对时，Argos Translate 会经由中间语言转译，文档称这会损失一些质量。`,
+          `**一开始就以为是离线的。** ${reviewLink('linguister', 'zh')} 的翻译服务要在设置里选择（[官网](https://linguister.io/)），${reviewLink('click-n-translate', 'zh')} 提供无需密钥的 Google Translate（[产品页](https://translate.clickn.dev/)）；先切换到离线引擎，并在断网状态下翻译一次，再处理私人内容。`,
+          `**不小心把文本发到托管服务。** LibreTranslate 的公开网站是托管服务，与你自己运行的服务器不同；请让应用指向你自己的地址。`,
+          `**以为离线与在线支持的语言一样。** 每款应用列出的语言不同，没有直接语言对时，Argos Translate 会经由中间语言转译，其 README 称这会损失一些翻译质量。`,
           `**把机器翻译直接用于正式文件。** 法律、医疗或合同文本请让有资质的人审核；PromptQuorum 没有比较这些应用的翻译质量。`,
-          `**没检查格式和磁盘空间就开始大任务。** Ratica 的 README 称扫描版 PDF 目前不会被翻译，首次启动要下载约 5 到 6 GB；开始翻译一本书前，请先确认这两点。`,
+          `**没检查格式和磁盘空间就开始大任务。** [Ratica 的 README](https://github.com/kaanncavdar/ratica) 称扫描版 PDF 目前不会被翻译，首次启动要下载约 5 到 6 GB；开始翻译一本书前，请先确认这两点。`,
         ],
       },
       faq: {
@@ -1754,7 +1754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `最好的离线翻译应用是哪一款？`, a: `这取决于你翻译什么。Linguist 适合 Chrome 或 Firefox 中的网页，Click'n'Translate 适合屏幕上的文字，Ratica 和 TranslateBooksWithLLMs 适合书籍和 PDF，Sokuji 适合实时语音，On-Device AI Translator 适合 iPhone。自己的服务器或脚本可用 LibreTranslate 或 Argos Translate。` },
           { q: `哪些翻译应用不联网也能用？`, a: `带离线模式的应用在下载模型后就能在你的设备上翻译：Ratica、On-Device AI Translator、LibreTranslate 和 Argos Translate 在“运行方式”一列中是本地，TranslateBooksWithLLMs、Linguist、Click'n'Translate 和 Sokuji 是混合，离线引擎需要你自己启用。混合应用也可能使用在线服务，安装和下载模型仍然需要联网，所以请查看“运行方式”一列和引擎设置。` },
-          { q: `哪款应用可以翻译 PDF 和书籍？`, a: `Ratica 用本地模型翻译含文字的 PDF 书籍并保留页面版式，但目前不支持扫描版 PDF。TranslateBooksWithLLMs 用 Ollama 或云端服务商处理 EPUB、DOCX、TXT 和 SRT 文件，${reviewLink('pdfmathtranslate-next', 'zh')} 面向科学论文 PDF，不过它默认的免费引擎是在线的。${reviewLink('dodari', 'zh')} 也能用本地 Gemma 模型或云端套餐翻译整本书。` },
+          { q: `哪款应用可以翻译 PDF 和书籍？`, a: `Ratica 用本地模型翻译含文字的 PDF 书籍并保留页面版式，但目前不支持扫描版 PDF。TranslateBooksWithLLMs 用 Ollama 或云端服务商处理 EPUB、DOCX、TXT 和 SRT 文件，${reviewLink('pdfmathtranslate-next', 'zh')} 面向科学论文 PDF，据其 [README](https://github.com/PDFMathTranslate/PDFMathTranslate-next) 可保留公式，README 还提到由 SiliconFlow 提供的免费翻译服务，所以请检查它的引擎设置。` },
           { q: `哪些应用可以翻译语音或对话？`, a: `Sokuji 为双语会议实时双向翻译语音，输出为翻译后的语音或字幕。${reviewLink('tomoru', 'zh')} 为电脑正在播放的内容显示双语实时字幕，On-Device AI Translator 在 iPhone 上增加了双向语音对话。它们都可以使用设备端模型，但请查看各自的“运行方式”一列和引擎设置。` },
           { q: `哪些翻译应用能在手机上用？`, a: `On-Device AI Translator 在 iPhone 上运行它的模型。Click'n'Translate 有 Android 应用，文字识别在手机上运行，离线翻译需要下载好的模型。表格列出了“平台”一列显示 iOS 或 Android 的所有已标记应用。` },
           { q: `需要先下载模型或语言包吗？`, a: `需要，每种离线引擎都是如此。Argos Translate 每个方向安装一个语言包，Click'n'Translate 需要 Argos Translate 或 Hy-MT 模型，据其 README，Ratica 首次启动会下载约 5 到 6 GB 的引擎和模型。请趁联网时下载好，再在断网状态下翻译一次。` },
@@ -1838,13 +1838,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Elige según lo que traduzcas: Linguist para páginas web en tu navegador, Click'n'Translate para el texto en pantalla, Ratica o TranslateBooksWithLLMs para libros y PDF, Sokuji para voz en directo y On-Device AI Translator en un iPhone.** Según sus creadores, las ocho pueden traducir en tu propio dispositivo con un modelo descargado, pero algunas usan antes un servicio en línea; revisa el ajuste antes de traducir algo privado.`,
+    leadAnswerBlock: `**Elige según lo que traduzcas: Linguist para páginas web en tu navegador, Click'n'Translate para el texto en pantalla, Ratica o TranslateBooksWithLLMs para libros y PDF, Sokuji para voz en directo y On-Device AI Translator en un iPhone.** Según sus creadores, las ocho pueden traducir en tu propio dispositivo con un modelo descargado, pero algunas también pueden usar un servicio en línea; revisa el ajuste antes de traducir algo privado.`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es la mejor app de traducción sin conexión?`,
         answer: `Depende de lo que traduzcas y del dispositivo. Linguist es la opción para páginas web, Click'n'Translate para el texto en pantalla, Ratica y TranslateBooksWithLLMs para libros y PDF, y Sokuji para voz en directo. On-Device AI Translator cubre el iPhone, y LibreTranslate y Argos Translate son para tu propio servidor o código.`,
         bullets: [
-          `Páginas web en Chrome o Firefox: Linguist (gratis, código abierto; el traductor sin conexión se activa a mano).`,
+          `Páginas web en Chrome o Firefox: Linguist (gratis; el traductor sin conexión se activa a mano).`,
           `Texto en pantalla, en escritorio y Android: Click'n'Translate (gratis, GPL-3.0; traducir sin conexión exige descargar un modelo).`,
           `Libros en PDF: Ratica (gratis, AGPL-3.0). Archivos EPUB, DOCX, TXT y SRT: TranslateBooksWithLLMs (gratis, AGPL-3.0).`,
           `Voz en directo: Sokuji (gratis, AGPL-3.0). iPhone: On-Device AI Translator (freemium).`,
@@ -1879,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: `Ocho apps de traducción elegidas por lo que traduces y por el lugar donde funcionan; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.` },
-          { type: 'plain-terms', text: `Una app de traducción convierte texto, documentos o voz a otro idioma. «Sin conexión» significa aquí que el paso de traducción se ejecuta en tu propio ordenador, móvil o servidor con un modelo que descargas antes. Varias apps usan un servicio en línea por defecto, así que revisa la columna «Ejecución» y el ajuste del motor.` },
+          { type: 'plain-terms', text: `Una app de traducción convierte texto, documentos o voz a otro idioma. «Sin conexión» significa aquí que el paso de traducción se ejecuta en tu propio ordenador, móvil o servidor con un modelo que descargas antes. Varias apps también pueden usar un servicio en línea, así que revisa la columna «Ejecución» y el ajuste del motor.` },
         ],
         items: [
           `Páginas web: ${reviewLink('linguister', 'es')} (Chrome y Firefox). Texto en pantalla: ${reviewLink('click-n-translate', 'es')} (Windows, macOS, Linux, Android).`,
@@ -1907,9 +1907,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-linguister',
         title: `${toolOf('linguister').name}: Traductor de navegador con modo sin conexión opcional`,
         content: [
-          `**Linguist es una extensión de navegador gratuita y de código abierto para Chrome y Firefox que traduce páginas completas, texto seleccionado y subtítulos.** Su traductor integrado Bergamot funciona en tu dispositivo en cuanto lo seleccionas, y también puedes conectar un servidor local de LibreTranslate u Ollama. Se instala desde las tiendas de los navegadores, sin terminal.`,
+          `**Linguist es una extensión de navegador gratuita para Chrome y Firefox que traduce páginas completas, texto seleccionado y subtítulos.** Su código fuente está en [GitHub](https://github.com/translate-tools/linguist), y su traductor integrado Bergamot funciona en tu dispositivo en cuanto lo seleccionas. Según su [sitio web](https://linguister.io/), también puedes conectar traductores locales como Ollama o LibreTranslate, y se instala desde las tiendas de los navegadores, sin terminal.`,
           `${factsLine('linguister', 'es', LABELS.es)}`,
-          `Descártalo si quieres traducir sin conexión sin cambiar ningún ajuste: una instalación nueva traduce en la nube por defecto, y su traductor sin conexión integrado lista pocos idiomas. Comprueba tu par de idiomas en la reseña antes de depender de él.`,
+          `Descártalo si quieres traducir sin conexión sin cambiar ningún ajuste: según su [sitio web](https://linguister.io/), tú eliges el servicio de traducción, nombra entre otros a Google, Yandex y Microsoft, y el traductor sin conexión integrado se activa en la página de opciones. Comprueba su lista de idiomas sin conexión para tu par de idiomas antes de depender de él.`,
         ],
       },
       pick_click_n_translate: {
@@ -1918,7 +1918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Click'n'Translate es un traductor de pantalla gratuito con licencia GPL-3.0 para Windows, macOS, Linux y Android: dibujas un recuadro alrededor del texto de la pantalla y lo traduce.** El reconocimiento de texto se ejecuta en tu dispositivo, y también traduce archivos TXT, Markdown, DOCX, PDF, HTML y RTF. Para traducir sin conexión, primero descargas un modelo de Argos Translate o Hy-MT.`,
           `${factsLine('click-n-translate', 'es', LABELS.es)}`,
-          `Descártalo si quieres traducir sin conexión desde el primer clic: Google Translate funciona sin clave, los motores en línea reciben el texto y su página de producto no da el tamaño de los modelos sin conexión. Según su página de producto, las versiones de Windows y Mac usan un certificado autofirmado, así que son de esperar avisos de seguridad.`,
+          `Descártalo si quieres traducir sin conexión desde el primer clic: Google Translate funciona sin clave, los motores en línea reciben el texto y su página de producto no da el tamaño de los modelos sin conexión. Según su [página de producto](https://translate.clickn.dev/), las versiones de Windows y Mac usan un certificado autofirmado, así que son de esperar avisos de seguridad.`,
         ],
       },
       pick_ratica: {
@@ -1927,52 +1927,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Ratica es una app de escritorio gratuita con licencia AGPL-3.0 que traduce libros en PDF en tu propio ordenador con un modelo Gemma local y conserva la maquetación original.** Escribe un PDF traducido y un EPUB junto al original, puede pausar y reanudar un libro y funciona en Windows, macOS y Linux.`,
           `${factsLine('ratica', 'es', LABELS.es)}`,
-          `Descártalo para PDF escaneados: según su README, las páginas que son imágenes aún no se traducen. El primer arranque descarga unos 5 a 6 GB y, según el creador, la app está en beta y traducir lleva muchas horas sin una tarjeta gráfica adecuada.`,
+          `Descártalo para PDF escaneados: según su [README](https://github.com/kaanncavdar/ratica), las páginas que son imágenes aún no se traducen. El primer arranque descarga unos 5 a 6 GB y el README indica que la app está en beta y que traducir lleva muchas horas sin GPU.`,
         ],
       },
       pick_translate_books_with_llms: {
         id: 'pick-translate-books-with-llms',
         title: `${toolOf('translate-books-with-llms').name}: Traductor de libros y subtítulos para Ollama`,
         content: [
-          `**TranslateBooksWithLLMs es una app gratuita con licencia AGPL-3.0 que traduce libros enteros y documentos largos (EPUB, DOCX, TXT, SRT) con un modelo local de Ollama o un proveedor de LLM en la nube.** Conserva el formato y retoma una tarea interrumpida. Existe como app de escritorio para Windows y macOS, como interfaz web y como herramienta de línea de comandos; en Linux se ejecuta desde el código fuente.`,
+          `**TranslateBooksWithLLMs es una app gratuita con licencia AGPL-3.0 que traduce libros enteros y documentos largos (EPUB, DOCX, TXT, SRT) con un modelo local de Ollama o un proveedor de LLM en la nube.** Conserva el formato y retoma una tarea interrumpida. Según su [README](https://github.com/hydropix/TranslateBooksWithLLMs), existe como app de escritorio para Windows y macOS, como interfaz web y como herramienta de línea de comandos; en Linux se ejecuta desde el código fuente.`,
           `${factsLine('translate-books-with-llms', 'es', LABELS.es)}`,
-          `Descártalo si no quieres nada en línea en la configuración: también funciona con proveedores en la nube, así que elige Ollama y revisa la columna «Ejecución». Según su reseña, lo desarrolla una sola persona y no hay ninguna empresa detrás.`,
+          `Descártalo si no quieres nada en línea en la configuración: también funciona con proveedores en la nube, así que elige Ollama y revisa la columna «Ejecución». Su README lista más formatos que los cuatro citados aquí; consúltalo para el tuyo.`,
         ],
       },
       pick_on_device_ai_translator: {
         id: 'pick-on-device-ai-translator',
         title: `${toolOf('on-device-ai-translator').name}: Traductor en el dispositivo para iPhone`,
         content: [
-          `**On-Device AI Translator es una app de iPhone de código cerrado que traduce con modelos que se ejecutan en el móvil, como Tencent Hy-MT2, TranslateGemma y Qwen, tras una descarga única del modelo.** Su registro indica 20 idiomas, y la app puede sustituir la hoja de traducción del sistema y añade conversaciones de voz en ambos sentidos. La traducción del sistema, que usa el motor integrado de Apple, es la opción gratuita, y las compras dentro de la app desbloquean los modelos de IA.`,
+          `**On-Device AI Translator es una app de iPhone que traduce con modelos que se ejecutan en el móvil, como Tencent Hy-MT2, TranslateGemma y Qwen, tras una descarga del modelo.** Según su [ficha de la App Store](https://apps.apple.com/us/app/id6759458075), puedes ponerla como app de traducción predeterminada y añade conversaciones de voz en ambos sentidos. La app se descarga gratis, la traducción del sistema es gratuita y no requiere descargar modelos, y las compras dentro de la app desbloquean los modelos de IA.`,
           `${factsLine('on-device-ai-translator', 'es', LABELS.es)}`,
-          `Descártalo en Android o Windows, porque solo funciona en iPhone, o si quieres código abierto: la app es de código cerrado y de un desarrollador individual. Requiere iOS 18.4 o posterior, y los modelos que nombra tienen sus propias licencias.`,
+          `Descártalo en Android o Windows, porque es una app de iPhone, o si quieres código abierto: la columna «Licencia» la muestra como código cerrado. Según su ficha de la App Store, requiere iOS 18.4 o posterior, y los modelos que nombra tienen sus propias licencias.`,
         ],
       },
       pick_sokuji: {
         id: 'pick-sokuji',
         title: `${toolOf('sokuji').name}: Traductor de voz en directo para reuniones`,
         content: [
-          `**Sokuji es una app de código abierto (AGPL-3.0) que traduce la voz en directo en ambos sentidos para reuniones bilingües, como voz traducida o como subtítulos.** Funciona como app de escritorio en Windows, macOS y Linux y como extensión de Chrome y Edge. Se usa con proveedores de IA en la nube o, según su creador, con modelos en el dispositivo que funcionan sin red una vez descargados.`,
+          `**Sokuji es una app de código abierto (AGPL-3.0) que traduce la voz en directo en ambos sentidos para reuniones bilingües, como voz traducida o como subtítulos.** Según su [README](https://github.com/kizuna-ai-lab/sokuji), funciona como app de escritorio en Windows, macOS y Linux y como extensión de Chrome y Edge. Se usa con proveedores de IA en la nube o, según su creador, con modelos en el dispositivo que funcionan sin red una vez descargados.`,
           `${factsLine('sokuji', 'es', LABELS.es)}`,
-          `Descártalo si necesitas una app de Android ya terminada: según la página de descargas del creador, Android se ofrece como APK o como prueba cerrada en Google Play, y PromptQuorum no instaló ninguna app móvil. Los proveedores en la nube se facturan aparte y reciben lo que se dice, y según su reseña la política de privacidad vigente indica que se envían estadísticas de uso e informes de errores y que las apps no tienen ningún interruptor dentro de la app para desactivarlos.`,
+          `Descártalo si quieres una app para el móvil: la [página de descargas](https://sokuji.kizuna.ai/download) del creador lista los instaladores de escritorio y la extensión de Chrome y Edge, así que comprueba allí las versiones móviles que indica la columna «Plataformas». Los proveedores en la nube reciben lo que se dice, y la [página de privacidad](https://sokuji.kizuna.ai/privacy) del creador indica que las estadísticas de uso y los informes de errores se envían a PostHog y que por ahora no hay ningún interruptor en la app para desactivarlos.`,
         ],
       },
       pick_libretranslate: {
         id: 'pick-libretranslate',
         title: `${toolOf('libretranslate').name}: Servidor de traducción autoalojado con interfaz web y API`,
         content: [
-          `**LibreTranslate es un servidor de traducción gratuito con licencia AGPL-3.0 que alojas tú mismo, con una interfaz web y una API REST para peticiones de texto, archivos y detección de idioma.** Traduce con el motor Argos Translate y con modelos que descargas. Se instala con pip o Docker.`,
+          `**LibreTranslate es un servidor de traducción gratuito que alojas tú mismo, con una interfaz web y una API REST para peticiones de texto, archivos y detección de idioma.** Su [repositorio](https://github.com/LibreTranslate/LibreTranslate) indica la GNU Affero General Public License v3 como licencia y la biblioteca Argos Translate como motor. Según su [documentación](https://docs.libretranslate.com/), se instala con pip, o puedes usar los archivos Docker del repositorio.`,
           `${factsLine('libretranslate', 'es', LABELS.es)}`,
-          `Descártalo si quieres una app que se abra con doble clic: necesita un terminal y Python o Docker, y su documentación no da requisitos de hardware. Su sitio público y su API de pago son un servicio alojado donde el texto sale de tu máquina, y la AGPL-3.0 impone obligaciones si lo modificas y lo ofreces por red.`,
+          `Descártalo si quieres una app que se abra con doble clic: necesita un terminal y Python o Docker, y su documentación no da requisitos de hardware. Su sitio público, [libretranslate.com](https://libretranslate.com), es un servicio alojado, y el [README de Argos Translate](https://github.com/argosopentech/argos-translate) señala que las API alojadas de LibreTranslate envían el texto a un servidor remoto. Si modificas el software y lo ofreces por red, lee antes su licencia.`,
         ],
       },
       pick_argos_translate: {
         id: 'pick-argos-translate',
         title: `${toolOf('argos-translate').name}: Biblioteca de traducción sin conexión para Python y la línea de comandos`,
         content: [
-          `**Argos Translate es una biblioteca de traducción gratuita con licencia MIT para Python y la línea de comandos que traduce en tu propio ordenador con paquetes de idioma descargables.** Instalas un paquete por dirección de traducción y, cuando no existe un par directo, pasa por un idioma intermedio, lo que según su documentación cuesta algo de calidad. LibreTranslate se apoya en ella.`,
+          `**Argos Translate es una biblioteca de traducción gratuita para Python y la línea de comandos que traduce en tu propio ordenador con paquetes de idioma descargables.** Según su [README](https://github.com/argosopentech/argos-translate), tiene doble licencia, MIT o Creative Commons CC0, y los modelos se instalan por separado para cada dirección de traducción. Cuando no existe un par directo, pasa por un idioma intermedio, lo que según el README cuesta algo de calidad de traducción, y LibreTranslate se apoya en ella.`,
           `${factsLine('argos-translate', 'es', LABELS.es)}`,
-          `Descártalo si quieres una app con ventana: no hay instalador, y la interfaz de escritorio es un proyecto aparte que, según su reseña, se publicó por última vez en 2023. La primera traducción aún puede descargar datos de segmentación de frases; prepáralos con conexión.`,
+          `Descártalo si quieres una app con ventana: es una biblioteca con herramienta de línea de comandos, y según el README el código de la interfaz gráfica está en un [repositorio aparte](https://github.com/argosopentech/argos-translate-gui), así que comprueba el estado de ese proyecto antes de depender de él. Según el README, el primer uso puede descargar recursos de segmentación de frases; prepáralos con conexión.`,
         ],
       },
       picksTable: {
@@ -1987,7 +1987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Cómo elegir`,
         items: [
           `**Empieza por lo que traduces.** Páginas web, texto en pantalla, libros, voz y tu propio código son herramientas distintas; la línea de cada opción dice para qué tarea sirve.`,
-          `**Comprueba qué cubre «sin conexión».** Algunas apps solo traducen en tu dispositivo después de que elijas un motor sin conexión y descargues su modelo, y hasta entonces usan un servicio en línea; lee cada línea «Descártalo si» y la columna «Ejecución», que muestra Local o Híbrido.`,
+          `**Comprueba qué cubre «sin conexión».** Algunas apps solo traducen en tu dispositivo después de que elijas un motor sin conexión y descargues su modelo, y hasta entonces pueden usar un servicio en línea; lee cada línea «Descártalo si» y la columna «Ejecución», que muestra Local o Híbrido.`,
           `**Comprueba tu par de idiomas.** Cada app lista sus propios idiomas, algunos motores sin conexión cubren solo una lista corta, y Argos Translate, por ejemplo, instala un paquete por dirección de traducción; PromptQuorum no ha comparado la calidad de traducción, así que prueba con un fragmento de tu propio texto.`,
           `**Descarga los modelos mientras tienes conexión.** Los modelos sin conexión son descargas, a veces de varios gigabytes; descárgalos primero y traduce una vez con la red desconectada.`,
           `**Comprueba la fecha de actualización y la licencia.** Una app sin actualizaciones desde hace más de tres meses lleva un aviso en su ficha del directorio y, en las opciones, en esta página; las licencias van de MIT a AGPL-3.0, y los modelos tienen las suyas.`,
@@ -2012,11 +2012,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Errores frecuentes`,
         items: [
-          `**Dar por hecho que funciona sin conexión desde el principio.** ${reviewLink('linguister', 'es')}, ${reviewLink('click-n-translate', 'es')} y ${reviewLink('easydict', 'es')} usan por defecto un motor en línea según sus registros; cambia a un motor sin conexión y traduce una vez con la red desconectada antes de manejar algo privado.`,
-          `**Enviar texto a un servicio alojado por error.** El sitio público de LibreTranslate y su API de pago son un servicio alojado, a diferencia de un servidor que ejecutas tú; apunta tus apps a tu propia dirección.`,
-          `**Esperar sin conexión los mismos idiomas que en línea.** Cada app lista sus propios idiomas, y cuando no hay un par directo, Argos Translate pasa por un idioma intermedio, lo que según su documentación cuesta algo de calidad.`,
+          `**Dar por hecho que funciona sin conexión desde el principio.** En ${reviewLink('linguister', 'es')} eliges el servicio de traducción en los ajustes ([sitio web](https://linguister.io/)), y ${reviewLink('click-n-translate', 'es')} ofrece Google Translate sin clave ([página de producto](https://translate.clickn.dev/)); cambia a un motor sin conexión y traduce una vez con la red desconectada antes de manejar algo privado.`,
+          `**Enviar texto a un servicio alojado por error.** El sitio público de LibreTranslate es un servicio alojado, a diferencia de un servidor que ejecutas tú; apunta tus apps a tu propia dirección.`,
+          `**Esperar sin conexión los mismos idiomas que en línea.** Cada app lista sus propios idiomas, y cuando no hay un par directo, Argos Translate pasa por un idioma intermedio, lo que según su README cuesta algo de calidad de traducción.`,
           `**Fiarse de la traducción automática en documentos oficiales.** Pide a una persona cualificada que revise los textos legales, médicos o contractuales; PromptQuorum no ha comparado la calidad de traducción de estas apps.`,
-          `**Empezar un trabajo grande sin comprobar el formato y el espacio en disco.** El README de Ratica indica que los PDF escaneados aún no se traducen y que el primer arranque descarga unos 5 a 6 GB; comprueba ambas cosas antes de empezar un libro.`,
+          `**Empezar un trabajo grande sin comprobar el formato y el espacio en disco.** El [README de Ratica](https://github.com/kaanncavdar/ratica) indica que los PDF escaneados aún no se traducen y que el primer arranque descarga unos 5 a 6 GB; comprueba ambas cosas antes de empezar un libro.`,
         ],
       },
       faq: {
@@ -2025,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `¿Cuál es la mejor app de traducción sin conexión?`, a: `Depende de lo que traduzcas. Linguist encaja con páginas web en Chrome o Firefox, Click'n'Translate con el texto en pantalla, Ratica y TranslateBooksWithLLMs con libros y PDF, Sokuji con voz en directo y On-Device AI Translator con un iPhone. Para tu propio servidor o tus scripts, usa LibreTranslate o Argos Translate.` },
           { q: `¿Qué apps de traducción funcionan sin conexión a internet?`, a: `Las apps con modo sin conexión traducen en tu dispositivo una vez descargado un modelo: Ratica, On-Device AI Translator, LibreTranslate y Argos Translate figuran como Local, y TranslateBooksWithLLMs, Linguist, Click'n'Translate y Sokuji como Híbrido, con motores sin conexión que tú activas. Una app híbrida también puede usar servicios en línea, y instalarla y descargar los modelos sigue necesitando internet; por eso, revisa la columna «Ejecución» y el ajuste del motor.` },
-          { q: `¿Qué app traduce PDF y libros?`, a: `Ratica traduce libros en PDF con texto mediante un modelo local y conserva la maquetación, pero aún no los PDF escaneados. TranslateBooksWithLLMs procesa archivos EPUB, DOCX, TXT y SRT con Ollama o un proveedor en la nube, y ${reviewLink('pdfmathtranslate-next', 'es')} apunta a PDF científicos, aunque su motor gratuito por defecto es en línea. ${reviewLink('dodari', 'es')} también traduce libros enteros con un modelo Gemma local o un plan en la nube.` },
+          { q: `¿Qué app traduce PDF y libros?`, a: `Ratica traduce libros en PDF con texto mediante un modelo local y conserva la maquetación, pero aún no los PDF escaneados. TranslateBooksWithLLMs procesa archivos EPUB, DOCX, TXT y SRT con Ollama o un proveedor en la nube, y ${reviewLink('pdfmathtranslate-next', 'es')} apunta a PDF científicos y conserva las fórmulas, según su [README](https://github.com/PDFMathTranslate/PDFMathTranslate-next), que también cita un servicio de traducción gratuito de SiliconFlow; revisa por eso el ajuste del motor.` },
           { q: `¿Qué apps traducen voz o conversaciones?`, a: `Sokuji traduce la voz en directo en ambos sentidos para reuniones bilingües, como voz traducida o como subtítulos. ${reviewLink('tomoru', 'es')} muestra subtítulos bilingües en directo de todo lo que reproduce tu ordenador, y On-Device AI Translator añade conversaciones de voz en ambos sentidos en el iPhone. Cada una puede usar modelos en el dispositivo, pero revisa su columna «Ejecución» y el ajuste del motor.` },
           { q: `¿Qué apps de traducción funcionan en el móvil?`, a: `On-Device AI Translator ejecuta sus modelos en un iPhone. Click'n'Translate tiene una app para Android que hace el reconocimiento de texto en el móvil y necesita un modelo descargado para traducir sin conexión. La tabla lista cada app etiquetada que muestra iOS o Android en Plataformas.` },
           { q: `¿Tengo que descargar antes modelos o paquetes de idioma?`, a: `Sí, con cualquier motor sin conexión. Argos Translate instala un paquete de idioma por dirección, Click'n'Translate necesita un modelo de Argos Translate o Hy-MT, y Ratica descarga en el primer arranque un motor y un modelo de unos 5 a 6 GB, según su README. Descárgalos mientras tienes conexión y traduce una vez con la red desconectada.` },
@@ -2109,13 +2109,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Escolha conforme o que você traduz: Linguist para páginas web no navegador, Click'n'Translate para o texto na tela, Ratica ou TranslateBooksWithLLMs para livros e PDFs, Sokuji para voz ao vivo e On-Device AI Translator em um iPhone.** Segundo os criadores, os oito podem traduzir no seu próprio dispositivo com um modelo baixado, mas alguns usam antes um serviço online; confira a configuração antes de traduzir algo privado.`,
+    leadAnswerBlock: `**Escolha conforme o que você traduz: Linguist para páginas web no navegador, Click'n'Translate para o texto na tela, Ratica ou TranslateBooksWithLLMs para livros e PDFs, Sokuji para voz ao vivo e On-Device AI Translator em um iPhone.** Segundo os criadores, os oito podem traduzir no seu próprio dispositivo com um modelo baixado, mas alguns também podem usar um serviço online; confira a configuração antes de traduzir algo privado.`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app de tradução offline?`,
         answer: `Depende do que você traduz e do dispositivo. O Linguist é a opção para páginas web, o Click'n'Translate para o texto na tela, o Ratica e o TranslateBooksWithLLMs para livros e PDFs, e o Sokuji para voz ao vivo. O On-Device AI Translator cobre o iPhone, e o LibreTranslate e o Argos Translate servem ao seu próprio servidor ou código.`,
         bullets: [
-          `Páginas web no Chrome ou Firefox: Linguist (grátis, código aberto; o tradutor offline precisa ser ativado).`,
+          `Páginas web no Chrome ou Firefox: Linguist (grátis; o tradutor offline precisa ser ativado).`,
           `Texto na tela, no desktop e no Android: Click'n'Translate (grátis, GPL-3.0; traduzir offline exige baixar um modelo).`,
           `Livros em PDF: Ratica (grátis, AGPL-3.0). Arquivos EPUB, DOCX, TXT e SRT: TranslateBooksWithLLMs (grátis, AGPL-3.0).`,
           `Voz ao vivo: Sokuji (grátis, AGPL-3.0). iPhone: On-Device AI Translator (freemium).`,
@@ -2150,7 +2150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: `Oito apps de tradução escolhidos pelo que você traduz e pelo lugar onde rodam; preço, plataformas e licença vêm do registro de cada app no diretório.` },
-          { type: 'plain-terms', text: `Um app de tradução converte texto, documentos ou voz para outro idioma. “Offline” significa aqui que a etapa de tradução roda no seu próprio computador, celular ou servidor, com um modelo baixado antes. Vários apps usam um serviço online por padrão, então confira a coluna “Execução” e a configuração do mecanismo.` },
+          { type: 'plain-terms', text: `Um app de tradução converte texto, documentos ou voz para outro idioma. “Offline” significa aqui que a etapa de tradução roda no seu próprio computador, celular ou servidor, com um modelo baixado antes. Vários apps também podem usar um serviço online, então confira a coluna “Execução” e a configuração do mecanismo.` },
         ],
         items: [
           `Páginas web: ${reviewLink('linguister', 'pt')} (Chrome e Firefox). Texto na tela: ${reviewLink('click-n-translate', 'pt')} (Windows, macOS, Linux, Android).`,
@@ -2178,9 +2178,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-linguister',
         title: `${toolOf('linguister').name}: Tradutor de navegador com modo offline opcional`,
         content: [
-          `**O Linguist é uma extensão de navegador gratuita e de código aberto para Chrome e Firefox que traduz páginas inteiras, texto selecionado e legendas.** O tradutor integrado Bergamot roda no seu dispositivo assim que você o seleciona, e você também pode conectar um servidor local do LibreTranslate ou do Ollama. Ele é instalado pelas lojas dos navegadores, sem terminal.`,
+          `**O Linguist é uma extensão de navegador gratuita para Chrome e Firefox que traduz páginas inteiras, texto selecionado e legendas.** O código-fonte está no [GitHub](https://github.com/translate-tools/linguist), e o tradutor integrado Bergamot roda no seu dispositivo assim que você o seleciona. Segundo o [site](https://linguister.io/), você também pode conectar tradutores locais como o Ollama ou o LibreTranslate, e ele é instalado pelas lojas dos navegadores, sem terminal.`,
           `${factsLine('linguister', 'pt', LABELS.pt)}`,
-          `Descarte se você quer traduzir offline sem mudar nenhuma configuração: uma instalação nova traduz na nuvem por padrão, e o tradutor offline integrado lista poucos idiomas. Confira o seu par de idiomas na análise antes de depender dele.`,
+          `Descarte se você quer traduzir offline sem mudar nenhuma configuração: segundo o [site](https://linguister.io/), você escolhe o serviço de tradução, ele cita Google, Yandex e Microsoft, entre outros, e o tradutor offline integrado é ativado na página de opções. Confira a lista de idiomas offline dele para o seu par de idiomas antes de depender dele.`,
         ],
       },
       pick_click_n_translate: {
@@ -2189,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Click'n'Translate é um tradutor de tela gratuito, com licença GPL-3.0, para Windows, macOS, Linux e Android: você desenha uma caixa em volta do texto na tela e ele o traduz.** O reconhecimento de texto roda no seu dispositivo, e ele também traduz arquivos TXT, Markdown, DOCX, PDF, HTML e RTF. Para traduzir offline, você baixa antes um modelo do Argos Translate ou do Hy-MT.`,
           `${factsLine('click-n-translate', 'pt', LABELS.pt)}`,
-          `Descarte se você quer traduzir offline desde o primeiro clique: o Google Translate funciona sem chave, os mecanismos online recebem o texto, e a página do produto não informa o tamanho dos modelos offline. Segundo a página do produto, as versões para Windows e Mac usam um certificado autoassinado, então avisos de segurança são esperados.`,
+          `Descarte se você quer traduzir offline desde o primeiro clique: o Google Translate funciona sem chave, os mecanismos online recebem o texto, e a página do produto não informa o tamanho dos modelos offline. Segundo a [página do produto](https://translate.clickn.dev/), as versões para Windows e Mac usam um certificado autoassinado, então avisos de segurança são esperados.`,
         ],
       },
       pick_ratica: {
@@ -2198,52 +2198,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Ratica é um app de desktop gratuito, com licença AGPL-3.0, que traduz livros em PDF no seu próprio computador com um modelo Gemma local e mantém o layout original das páginas.** Ele grava um PDF traduzido e um EPUB ao lado do original, pode pausar e retomar um livro e roda em Windows, macOS e Linux.`,
           `${factsLine('ratica', 'pt', LABELS.pt)}`,
-          `Descarte para PDFs escaneados: segundo o README, páginas que são imagens ainda não são traduzidas. A primeira inicialização baixa cerca de 5 a 6 GB e, segundo o criador, o app está em beta e a tradução leva muitas horas sem uma placa de vídeo adequada.`,
+          `Descarte para PDFs escaneados: segundo o [README](https://github.com/kaanncavdar/ratica), páginas que são imagens ainda não são traduzidas. A primeira inicialização baixa cerca de 5 a 6 GB e o README informa que o app está em beta e que a tradução leva muitas horas sem GPU.`,
         ],
       },
       pick_translate_books_with_llms: {
         id: 'pick-translate-books-with-llms',
         title: `${toolOf('translate-books-with-llms').name}: Tradutor de livros e legendas para o Ollama`,
         content: [
-          `**O TranslateBooksWithLLMs é um app gratuito, com licença AGPL-3.0, que traduz livros inteiros e documentos longos (EPUB, DOCX, TXT, SRT) com um modelo local do Ollama ou um provedor de LLM na nuvem.** Ele preserva a formatação e retoma uma tarefa interrompida. Existe como app de desktop para Windows e macOS, interface web e ferramenta de linha de comando; no Linux, roda a partir do código-fonte.`,
+          `**O TranslateBooksWithLLMs é um app gratuito, com licença AGPL-3.0, que traduz livros inteiros e documentos longos (EPUB, DOCX, TXT, SRT) com um modelo local do Ollama ou um provedor de LLM na nuvem.** Ele preserva a formatação e retoma uma tarefa interrompida. Segundo o [README](https://github.com/hydropix/TranslateBooksWithLLMs), existe como app de desktop para Windows e macOS, interface web e ferramenta de linha de comando; no Linux, roda a partir do código-fonte.`,
           `${factsLine('translate-books-with-llms', 'pt', LABELS.pt)}`,
-          `Descarte se você não quer nada online na configuração: ele também funciona com provedores na nuvem, então escolha o Ollama e confira a coluna “Execução”. Segundo a análise, ele vem de um único desenvolvedor, sem empresa por trás.`,
+          `Descarte se você não quer nada online na configuração: ele também funciona com provedores na nuvem, então escolha o Ollama e confira a coluna “Execução”. O README lista mais formatos do que os quatro citados aqui; consulte-o para o seu.`,
         ],
       },
       pick_on_device_ai_translator: {
         id: 'pick-on-device-ai-translator',
         title: `${toolOf('on-device-ai-translator').name}: Tradutor no dispositivo para o iPhone`,
         content: [
-          `**O On-Device AI Translator é um app de iPhone de código fechado que traduz com modelos que rodam no celular, como Tencent Hy-MT2, TranslateGemma e Qwen, depois de um download único do modelo.** O registro lista 20 idiomas, e o app pode substituir a folha de tradução do sistema e acrescenta conversas por voz nos dois sentidos. A tradução do sistema, que usa o mecanismo integrado da Apple, é a opção gratuita, e compras dentro do app liberam os modelos de IA.`,
+          `**O On-Device AI Translator é um app de iPhone que traduz com modelos que rodam no celular, como Tencent Hy-MT2, TranslateGemma e Qwen, depois de baixar o modelo.** Segundo a [página na App Store](https://apps.apple.com/us/app/id6759458075), você pode defini-lo como app de tradução padrão, e ele acrescenta conversas por voz nos dois sentidos. O app é gratuito para baixar, a tradução do sistema é gratuita e não exige baixar modelos, e compras dentro do app liberam os modelos de IA.`,
           `${factsLine('on-device-ai-translator', 'pt', LABELS.pt)}`,
-          `Descarte no Android ou no Windows, porque ele só roda no iPhone, ou se você quer código aberto: o app é de código fechado e de um desenvolvedor individual. Exige iOS 18.4 ou posterior, e os modelos citados têm licenças próprias.`,
+          `Descarte no Android ou no Windows, porque ele é um app de iPhone, ou se você quer código aberto: a coluna “Licença” o mostra como código fechado. Segundo a página na App Store, ele exige iOS 18.4 ou posterior, e os modelos citados têm licenças próprias.`,
         ],
       },
       pick_sokuji: {
         id: 'pick-sokuji',
         title: `${toolOf('sokuji').name}: Tradutor de voz ao vivo para reuniões`,
         content: [
-          `**O Sokuji é um app de código aberto (AGPL-3.0) que traduz a voz ao vivo nos dois sentidos em reuniões bilíngues, como voz traduzida ou como legendas.** Ele roda como app de desktop em Windows, macOS e Linux e como extensão do Chrome e do Edge. Funciona com provedores de IA na nuvem ou, segundo o criador, com modelos no dispositivo que rodam sem rede depois de baixados.`,
+          `**O Sokuji é um app de código aberto (AGPL-3.0) que traduz a voz ao vivo nos dois sentidos em reuniões bilíngues, como voz traduzida ou como legendas.** Segundo o [README](https://github.com/kizuna-ai-lab/sokuji), ele roda como app de desktop em Windows, macOS e Linux e como extensão do Chrome e do Edge. Funciona com provedores de IA na nuvem ou, segundo o criador, com modelos no dispositivo que rodam sem rede depois de baixados.`,
           `${factsLine('sokuji', 'pt', LABELS.pt)}`,
-          `Descarte se você precisa de um app Android já finalizado: segundo a página de download do criador, o Android vem como APK ou como teste fechado no Google Play, e o PromptQuorum não instalou nenhum app móvel. Os provedores na nuvem são cobrados à parte e recebem o que é dito, e segundo a análise a política de privacidade vigente informa que estatísticas de uso e relatórios de erro são enviados e que os apps não têm uma chave dentro do app para desligá-los.`,
+          `Descarte se você quer um app para celular: a [página de download](https://sokuji.kizuna.ai/download) do criador lista os instaladores de desktop e a extensão do Chrome e do Edge, então confira lá as versões móveis que a coluna “Plataformas” mostra. Os provedores na nuvem recebem o que é dito, e a [página de privacidade](https://sokuji.kizuna.ai/privacy) do criador informa que estatísticas de uso e relatórios de erro são enviados ao PostHog e que, por enquanto, não há uma chave dentro do app para desligá-los.`,
         ],
       },
       pick_libretranslate: {
         id: 'pick-libretranslate',
         title: `${toolOf('libretranslate').name}: Servidor de tradução auto-hospedado com interface web e API`,
         content: [
-          `**O LibreTranslate é um servidor de tradução gratuito, com licença AGPL-3.0, que você hospeda por conta própria, com interface web e uma API REST para pedidos de texto, arquivo e detecção de idioma.** Ele traduz com o mecanismo Argos Translate e com modelos que você baixa. Você o instala com pip ou Docker.`,
+          `**O LibreTranslate é um servidor de tradução gratuito que você hospeda por conta própria, com interface web e uma API REST para pedidos de texto, arquivo e detecção de idioma.** O [repositório](https://github.com/LibreTranslate/LibreTranslate) indica a GNU Affero General Public License v3 como licença e a biblioteca Argos Translate como mecanismo. Segundo a [documentação](https://docs.libretranslate.com/), você o instala com pip, ou usa os arquivos Docker do repositório.`,
           `${factsLine('libretranslate', 'pt', LABELS.pt)}`,
-          `Descarte se você quer um app de duplo clique: ele exige um terminal e Python ou Docker, e a documentação não lista requisitos de hardware. O site público e a API paga são um serviço hospedado em que o texto sai da sua máquina, e a AGPL-3.0 traz obrigações se você o modificar e o oferecer pela rede.`,
+          `Descarte se você quer um app de duplo clique: ele exige um terminal e Python ou Docker, e a documentação não lista requisitos de hardware. O site público, [libretranslate.com](https://libretranslate.com), é um serviço hospedado, e o [README do Argos Translate](https://github.com/argosopentech/argos-translate) observa que as APIs hospedadas do LibreTranslate enviam o texto a um servidor remoto. Se você modificar o software e oferecê-lo pela rede, leia antes a licença dele.`,
         ],
       },
       pick_argos_translate: {
         id: 'pick-argos-translate',
         title: `${toolOf('argos-translate').name}: Biblioteca de tradução offline para Python e a linha de comando`,
         content: [
-          `**O Argos Translate é uma biblioteca de tradução gratuita, com licença MIT, para Python e a linha de comando, que traduz no seu próprio computador com pacotes de idioma que você baixa.** Você instala um pacote por direção de tradução e, quando não existe um par direto, ele passa por um idioma intermediário, o que, segundo a documentação, custa um pouco de qualidade. O LibreTranslate é construído sobre ele.`,
+          `**O Argos Translate é uma biblioteca de tradução gratuita para Python e a linha de comando, que traduz no seu próprio computador com pacotes de idioma que você baixa.** Segundo o [README](https://github.com/argosopentech/argos-translate), ele tem licença dupla, MIT ou Creative Commons CC0, e os modelos são instalados separadamente para cada direção de tradução. Quando não existe um par direto, ele passa por um idioma intermediário, o que, segundo o README, custa um pouco de qualidade de tradução, e o LibreTranslate é construído sobre ele.`,
           `${factsLine('argos-translate', 'pt', LABELS.pt)}`,
-          `Descarte se você quer um app com janela: não há instalador, e a interface de desktop é um projeto separado que, segundo a análise, teve o último lançamento em 2023. A primeira tradução ainda pode baixar dados de divisão de frases; prepare-os enquanto estiver online.`,
+          `Descarte se você quer um app com janela: é uma biblioteca com ferramenta de linha de comando, e segundo o README o código da interface gráfica fica em um [repositório separado](https://github.com/argosopentech/argos-translate-gui), então confira o estado desse projeto antes de depender dele. Segundo o README, o primeiro uso pode baixar recursos de divisão de frases; prepare-os enquanto estiver online.`,
         ],
       },
       picksTable: {
@@ -2258,7 +2258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Como escolher`,
         items: [
           `**Comece pelo que você traduz.** Páginas web, texto na tela, livros, voz e o seu próprio código são ferramentas diferentes; a linha de cada opção diz para qual tarefa ela serve.`,
-          `**Confira o que “offline” cobre.** Alguns apps só traduzem no seu dispositivo depois que você escolhe um mecanismo offline e baixa o modelo dele, e até lá usam um serviço online; leia cada linha “Descarte se” e a coluna “Execução”, que mostra Local ou Híbrido.`,
+          `**Confira o que “offline” cobre.** Alguns apps só traduzem no seu dispositivo depois que você escolhe um mecanismo offline e baixa o modelo dele, e até lá podem usar um serviço online; leia cada linha “Descarte se” e a coluna “Execução”, que mostra Local ou Híbrido.`,
           `**Confira o seu par de idiomas.** Cada app lista os próprios idiomas, alguns mecanismos offline cobrem só uma lista curta, e o Argos Translate, por exemplo, instala um pacote por direção de tradução; o PromptQuorum não comparou a qualidade das traduções, então experimente um trecho do seu próprio texto.`,
           `**Baixe os modelos enquanto estiver online.** Modelos offline são downloads, às vezes de vários gigabytes; baixe-os primeiro e depois traduza uma vez com a rede desligada.`,
           `**Confira a data de atualização e a licença.** Um app sem atualização há mais de três meses leva um aviso no card do diretório e, nas opções, nesta página; as licenças vão de MIT a AGPL-3.0, e os modelos têm as suas.`,
@@ -2283,11 +2283,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Erros comuns`,
         items: [
-          `**Presumir que funciona offline desde o início.** ${reviewLink('linguister', 'pt')}, ${reviewLink('click-n-translate', 'pt')} e ${reviewLink('easydict', 'pt')} usam por padrão um mecanismo online, segundo os registros; mude para um mecanismo offline e traduza uma vez com a rede desligada antes de lidar com algo privado.`,
-          `**Enviar texto a um serviço hospedado sem querer.** O site público do LibreTranslate e a API paga são um serviço hospedado, diferente de um servidor que você mesmo roda; aponte seus apps para o seu próprio endereço.`,
-          `**Esperar offline os mesmos idiomas que online.** Cada app lista os próprios idiomas, e quando não existe um par direto, o Argos Translate passa por um idioma intermediário, o que, segundo a documentação, custa um pouco de qualidade.`,
+          `**Presumir que funciona offline desde o início.** No ${reviewLink('linguister', 'pt')} você escolhe o serviço de tradução nas configurações ([site](https://linguister.io/)), e o ${reviewLink('click-n-translate', 'pt')} oferece o Google Translate sem chave ([página do produto](https://translate.clickn.dev/)); mude para um mecanismo offline e traduza uma vez com a rede desligada antes de lidar com algo privado.`,
+          `**Enviar texto a um serviço hospedado sem querer.** O site público do LibreTranslate é um serviço hospedado, diferente de um servidor que você mesmo roda; aponte seus apps para o seu próprio endereço.`,
+          `**Esperar offline os mesmos idiomas que online.** Cada app lista os próprios idiomas, e quando não existe um par direto, o Argos Translate passa por um idioma intermediário, o que, segundo o README, custa um pouco de qualidade de tradução.`,
           `**Confiar na tradução automática para documentos oficiais.** Peça a uma pessoa qualificada que revise textos jurídicos, médicos ou contratuais; o PromptQuorum não comparou a qualidade de tradução desses apps.`,
-          `**Começar um trabalho grande sem conferir o formato e o espaço em disco.** O README do Ratica diz que PDFs escaneados ainda não são traduzidos e que a primeira inicialização baixa cerca de 5 a 6 GB; confira os dois antes de começar um livro.`,
+          `**Começar um trabalho grande sem conferir o formato e o espaço em disco.** O [README do Ratica](https://github.com/kaanncavdar/ratica) diz que PDFs escaneados ainda não são traduzidos e que a primeira inicialização baixa cerca de 5 a 6 GB; confira os dois antes de começar um livro.`,
         ],
       },
       faq: {
@@ -2296,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Qual é o melhor app de tradução offline?`, a: `Depende do que você traduz. O Linguist serve para páginas web no Chrome ou Firefox, o Click'n'Translate para o texto na tela, o Ratica e o TranslateBooksWithLLMs para livros e PDFs, o Sokuji para voz ao vivo e o On-Device AI Translator para um iPhone. Para o seu próprio servidor ou scripts, use o LibreTranslate ou o Argos Translate.` },
           { q: `Quais apps de tradução funcionam sem conexão com a internet?`, a: `Apps com modo offline traduzem no seu dispositivo depois que você baixa um modelo: Ratica, On-Device AI Translator, LibreTranslate e Argos Translate constam como Local, e TranslateBooksWithLLMs, Linguist, Click'n'Translate e Sokuji como Híbrido, com mecanismos offline que você ativa. Um app híbrido também pode usar serviços online, e instalar e baixar os modelos ainda exige internet; por isso, confira a coluna “Execução” e a configuração do mecanismo.` },
-          { q: `Qual app traduz PDFs e livros?`, a: `O Ratica traduz livros em PDF com texto usando um modelo local e mantém o layout, mas ainda não PDFs escaneados. O TranslateBooksWithLLMs processa arquivos EPUB, DOCX, TXT e SRT com o Ollama ou um provedor na nuvem, e o ${reviewLink('pdfmathtranslate-next', 'pt')} mira PDFs científicos, embora o mecanismo gratuito padrão seja online. O ${reviewLink('dodari', 'pt')} também traduz livros inteiros com um modelo Gemma local ou um plano na nuvem.` },
+          { q: `Qual app traduz PDFs e livros?`, a: `O Ratica traduz livros em PDF com texto usando um modelo local e mantém o layout, mas ainda não PDFs escaneados. O TranslateBooksWithLLMs processa arquivos EPUB, DOCX, TXT e SRT com o Ollama ou um provedor na nuvem, e o ${reviewLink('pdfmathtranslate-next', 'pt')} mira PDFs científicos e preserva fórmulas, segundo o [README](https://github.com/PDFMathTranslate/PDFMathTranslate-next), que também cita um serviço de tradução gratuito da SiliconFlow; confira por isso a configuração do mecanismo.` },
           { q: `Quais apps traduzem voz ou conversas?`, a: `O Sokuji traduz a voz ao vivo nos dois sentidos em reuniões bilíngues, como voz traduzida ou como legendas. O ${reviewLink('tomoru', 'pt')} mostra legendas bilíngues ao vivo de tudo o que o seu computador reproduz, e o On-Device AI Translator acrescenta conversas por voz nos dois sentidos no iPhone. Cada um pode usar modelos no dispositivo, mas confira a coluna “Execução” e a configuração do mecanismo.` },
           { q: `Quais apps de tradução funcionam no celular?`, a: `O On-Device AI Translator roda seus modelos em um iPhone. O Click'n'Translate tem um app para Android que faz o reconhecimento de texto no celular e precisa de um modelo baixado para traduzir offline. A tabela lista todos os apps etiquetados que mostram iOS ou Android em Plataformas.` },
           { q: `Preciso baixar modelos ou pacotes de idioma antes?`, a: `Sim, em qualquer mecanismo offline. O Argos Translate instala um pacote de idioma por direção, o Click'n'Translate precisa de um modelo do Argos Translate ou do Hy-MT, e o Ratica baixa na primeira inicialização um mecanismo e um modelo de cerca de 5 a 6 GB, segundo o README. Baixe-os enquanto estiver online e traduza uma vez com a rede desligada.` },
@@ -2380,13 +2380,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**اختر بحسب ما تترجمه: Linguist لصفحات الويب في المتصفح، وClick'n'Translate للنص على الشاشة، وRatica أو TranslateBooksWithLLMs للكتب وملفات PDF، وSokuji للكلام المباشر، وOn-Device AI Translator على الآيفون.** وبحسب مطوريها، يمكن للتطبيقات الثمانية جميعًا الترجمة على جهازك بنموذج تنزّله، لكن بعضها يستخدم خدمة عبر الإنترنت إلى أن تغيّر الإعداد؛ فتحقق من الإعداد قبل ترجمة أي شيء خاص.`,
+    leadAnswerBlock: `**اختر بحسب ما تترجمه: Linguist لصفحات الويب في المتصفح، وClick'n'Translate للنص على الشاشة، وRatica أو TranslateBooksWithLLMs للكتب وملفات PDF، وSokuji للكلام المباشر، وOn-Device AI Translator على الآيفون.** وبحسب مطوريها، يمكن للتطبيقات الثمانية جميعًا الترجمة على جهازك بنموذج تنزّله، لكن بعضها يستطيع أيضًا استخدام خدمة عبر الإنترنت؛ فتحقق من الإعداد قبل ترجمة أي شيء خاص.`,
     quickAnswerTop: {
       ar: {
         question: `ما أفضل تطبيق للترجمة دون اتصال؟`,
         answer: `يعتمد ذلك على ما تترجمه وعلى جهازك. Linguist هو الخيار لصفحات الويب، وClick'n'Translate للنص على الشاشة، وRatica وTranslateBooksWithLLMs للكتب وملفات PDF، وSokuji للكلام المباشر. ويغطي On-Device AI Translator الآيفون، أما LibreTranslate وArgos Translate فهما لخادمك أو شيفرتك الخاصة.`,
         bullets: [
-          `صفحات الويب في Chrome أو Firefox: Linguist (مجاني ومفتوح المصدر؛ المترجم دون اتصال يُفعَّل باختيارك).`,
+          `صفحات الويب في Chrome أو Firefox: Linguist (مجاني؛ المترجم دون اتصال يُفعَّل باختيارك).`,
           `النص على الشاشة في سطح المكتب وأندرويد: Click'n'Translate (مجاني، GPL-3.0؛ الترجمة دون اتصال تتطلب تنزيل نموذج).`,
           `كتب PDF: Ratica (مجاني، AGPL-3.0). ملفات EPUB وDOCX وTXT وSRT: TranslateBooksWithLLMs (مجاني، AGPL-3.0).`,
           `الكلام المباشر: Sokuji (مجاني، AGPL-3.0). الآيفون: On-Device AI Translator (فريميوم).`,
@@ -2421,7 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: `ثمانية تطبيقات ترجمة تُختار بحسب ما تترجمه ومكان تشغيلها، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
-          { type: 'plain-terms', text: `تطبيق الترجمة يحوّل النص أو المستندات أو الكلام إلى لغة أخرى. تعني «دون اتصال» هنا أن خطوة الترجمة تعمل على حاسوبك أو هاتفك أو خادمك بنموذج تنزّله مسبقًا. وتستخدم عدة تطبيقات خدمة عبر الإنترنت افتراضيًا، فتحقق من عمود التشغيل ومن إعداد المحرك.` },
+          { type: 'plain-terms', text: `تطبيق الترجمة يحوّل النص أو المستندات أو الكلام إلى لغة أخرى. تعني «دون اتصال» هنا أن خطوة الترجمة تعمل على حاسوبك أو هاتفك أو خادمك بنموذج تنزّله مسبقًا. وتستطيع عدة تطبيقات أيضًا استخدام خدمة عبر الإنترنت، فتحقق من عمود التشغيل ومن إعداد المحرك.` },
         ],
         items: [
           `صفحات الويب: ${reviewLink('linguister', 'ar')} (Chrome وFirefox). النص على الشاشة: ${reviewLink('click-n-translate', 'ar')} (Windows وmacOS وLinux وAndroid).`,
@@ -2449,9 +2449,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-linguister',
         title: `${toolOf('linguister').name}: مترجم للمتصفح بوضع اختياري دون اتصال`,
         content: [
-          `**Linguist إضافة مجانية ومفتوحة المصدر لمتصفحي Chrome وFirefox تترجم الصفحات كاملة والنص المحدد والترجمة المصاحبة للفيديو.** يعمل مترجم Bergamot المدمج فيها على جهازك عند اختياره، ويمكنك أيضًا ربطها بخادم LibreTranslate أو Ollama محلي. تُثبَّت من متاجر المتصفحات، فلا حاجة إلى طرفية.`,
+          `**Linguist إضافة مجانية لمتصفحي Chrome وFirefox تترجم الصفحات كاملة والنص المحدد والترجمة المصاحبة للفيديو.** شيفرتها المصدرية على [GitHub](https://github.com/translate-tools/linguist)، ويعمل مترجم Bergamot المدمج فيها على جهازك عند اختياره. وبحسب [موقعها](https://linguister.io/) يمكنك أيضًا ربطها بمترجمات محلية مثل Ollama أو LibreTranslate، وتُثبَّت من متاجر المتصفحات، فلا حاجة إلى طرفية.`,
           `${factsLine('linguister', 'ar', LABELS.ar)}`,
-          `تجاوزها إذا أردت الترجمة دون اتصال دون تغيير أي إعداد: التثبيت الجديد يترجم في السحابة افتراضيًا، والمترجم المدمج دون اتصال يسرد عددًا قليلًا من اللغات. تحقق من زوج لغتك في المراجعة قبل الاعتماد عليها.`,
+          `تجاوزها إذا أردت الترجمة دون اتصال دون تغيير أي إعداد: بحسب [موقعها](https://linguister.io/) تختار أنت خدمة الترجمة، ويذكر الموقع Google وYandex وMicrosoft من بينها، ويُفعَّل المترجم المدمج دون اتصال من صفحة الخيارات. تحقق من قائمة لغاتها دون اتصال لزوج لغتك قبل الاعتماد عليها.`,
         ],
       },
       pick_click_n_translate: {
@@ -2460,7 +2460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Click'n'Translate مترجم مجاني للشاشة بترخيص GPL-3.0 لأنظمة Windows وmacOS وLinux وAndroid: ترسم إطارًا حول النص على الشاشة فيترجمه.** يعمل التعرّف على النص على جهازك، ويترجم أيضًا ملفات TXT وMarkdown وDOCX وPDF وHTML وRTF. وللترجمة دون اتصال تنزّل أولًا نموذج Argos Translate أو Hy-MT.`,
           `${factsLine('click-n-translate', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت الترجمة دون اتصال منذ أول نقرة: يعمل Google Translate دون مفتاح، وتتلقى المحركات عبر الإنترنت النص، ولا تذكر صفحة المنتج أحجام النماذج دون اتصال. وبحسب صفحة المنتج تستخدم نسختا Windows وMac شهادة موقَّعة ذاتيًا، فتوقّع تحذيرات أمنية.`,
+          `تجاوزه إذا أردت الترجمة دون اتصال منذ أول نقرة: يعمل Google Translate دون مفتاح، وتتلقى المحركات عبر الإنترنت النص، ولا تذكر صفحة المنتج أحجام النماذج دون اتصال. وبحسب [صفحة المنتج](https://translate.clickn.dev/) تستخدم نسختا Windows وMac شهادة موقَّعة ذاتيًا، فتوقّع تحذيرات أمنية.`,
         ],
       },
       pick_ratica: {
@@ -2469,52 +2469,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Ratica تطبيق سطح مكتب مجاني بترخيص AGPL-3.0 يترجم كتب PDF على حاسوبك بنموذج Gemma محلي ويحافظ على تخطيط الصفحات الأصلي.** يكتب ملف PDF مترجمًا وملف EPUB بجوار الأصل، ويمكنه إيقاف كتاب مؤقتًا واستئنافه، ويعمل على Windows وmacOS وLinux.`,
           `${factsLine('ratica', 'ar', LABELS.ar)}`,
-          `تجاوزه لملفات PDF الممسوحة ضوئيًا: يذكر ملف README أن الصفحات التي هي صور لا تُترجم بعد. ويُنزّل التشغيل الأول نحو 5 إلى 6 GB، وبحسب المطوّر فالتطبيق في مرحلة تجريبية (beta) وتستغرق الترجمة ساعات طويلة دون بطاقة رسومات مناسبة.`,
+          `تجاوزه لملفات PDF الممسوحة ضوئيًا: يذكر ملف [README](https://github.com/kaanncavdar/ratica) أن الصفحات التي هي صور لا تُترجم بعد. ويُنزّل التشغيل الأول نحو 5 إلى 6 GB، ويذكر الملف نفسه أن التطبيق في مرحلة تجريبية (beta) وأن الترجمة تستغرق ساعات طويلة دون GPU.`,
         ],
       },
       pick_translate_books_with_llms: {
         id: 'pick-translate-books-with-llms',
         title: `${toolOf('translate-books-with-llms').name}: مترجم للكتب والترجمة المصاحبة لـOllama`,
         content: [
-          `**TranslateBooksWithLLMs تطبيق مجاني بترخيص AGPL-3.0 يترجم كتبًا كاملة ومستندات طويلة (EPUB وDOCX وTXT وSRT) بنموذج Ollama محلي أو بمزوّد LLM سحابي.** يحافظ على التنسيق ويستأنف المهمة المقطوعة. يتوفر كتطبيق سطح مكتب لنظامي Windows وmacOS وكواجهة ويب وأداة سطر أوامر، وعلى Linux يُشغَّل من الشيفرة المصدرية.`,
+          `**TranslateBooksWithLLMs تطبيق مجاني بترخيص AGPL-3.0 يترجم كتبًا كاملة ومستندات طويلة (EPUB وDOCX وTXT وSRT) بنموذج Ollama محلي أو بمزوّد LLM سحابي.** يحافظ على التنسيق ويستأنف المهمة المقطوعة. وبحسب [README](https://github.com/hydropix/TranslateBooksWithLLMs) يتوفر كتطبيق سطح مكتب لنظامي Windows وmacOS وكواجهة ويب وأداة سطر أوامر، وعلى Linux يُشغَّل من الشيفرة المصدرية.`,
           `${factsLine('translate-books-with-llms', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا لم ترد أي جزء عبر الإنترنت في إعدادك: فهو يعمل أيضًا مع مزوّدين سحابيين، فاختر Ollama وراجع عمود التشغيل. وبحسب مراجعته، يقف خلفه مطوّر واحد دون شركة.`,
+          `تجاوزه إذا لم ترد أي جزء عبر الإنترنت في إعدادك: فهو يعمل أيضًا مع مزوّدين سحابيين، فاختر Ollama وراجع عمود التشغيل. ويسرد ملف README صيغًا أكثر من الأربع المذكورة هنا، فراجعه لصيغتك.`,
         ],
       },
       pick_on_device_ai_translator: {
         id: 'pick-on-device-ai-translator',
         title: `${toolOf('on-device-ai-translator').name}: مترجم داخل الجهاز للآيفون`,
         content: [
-          `**On-Device AI Translator تطبيق آيفون مغلق المصدر يترجم بنماذج تعمل على الهاتف، مثل Tencent Hy-MT2 وTranslateGemma وQwen، بعد تنزيل النموذج مرة واحدة.** يذكر سجله 20 لغة، ويمكن للتطبيق أن يحلّ محل ورقة الترجمة في النظام ويضيف محادثات صوتية باتجاهين. والترجمة عبر النظام، التي تستخدم محرك Apple المدمج، هي الخيار المجاني، وتفتح عمليات الشراء داخل التطبيق نماذج الذكاء الاصطناعي.`,
+          `**On-Device AI Translator تطبيق آيفون يترجم بنماذج تعمل على الهاتف، مثل Tencent Hy-MT2 وTranslateGemma وQwen، بعد تنزيل النموذج.** وبحسب [صفحته في App Store](https://apps.apple.com/us/app/id6759458075) يمكنك جعله تطبيق الترجمة الافتراضي، ويضيف محادثات صوتية باتجاهين. تنزيل التطبيق مجاني، والترجمة عبر النظام مجانية ولا تتطلب تنزيل نموذج، وتفتح عمليات الشراء داخل التطبيق نماذج الذكاء الاصطناعي.`,
           `${factsLine('on-device-ai-translator', 'ar', LABELS.ar)}`,
-          `تجاوزه على أندرويد أو Windows لأنه للآيفون فقط، أو إذا أردت شيفرة مفتوحة: التطبيق مغلق المصدر ومن مطوّر فرد. ويتطلب iOS 18.4 أو أحدث، وللنماذج التي يذكرها تراخيصها الخاصة.`,
+          `تجاوزه على أندرويد أو Windows لأنه تطبيق آيفون، أو إذا أردت شيفرة مفتوحة: يعرضه عمود «الرخصة» على أنه مغلق المصدر. وبحسب صفحته في App Store يتطلب iOS 18.4 أو أحدث، وللنماذج التي يذكرها تراخيصها الخاصة.`,
         ],
       },
       pick_sokuji: {
         id: 'pick-sokuji',
         title: `${toolOf('sokuji').name}: مترجم للكلام المباشر في الاجتماعات`,
         content: [
-          `**Sokuji تطبيق مفتوح المصدر (AGPL-3.0) يترجم الكلام مباشرة في الاتجاهين للاجتماعات ثنائية اللغة، بصوت مترجم أو بترجمة مصاحبة نصية.** يعمل كتطبيق سطح مكتب على Windows وmacOS وLinux وكإضافة لمتصفحي Chrome وEdge. ويعمل مع مزوّدي ذكاء اصطناعي سحابيين أو، بحسب مطوّره، مع نماذج داخل الجهاز تعمل دون شبكة بعد تنزيلها.`,
+          `**Sokuji تطبيق مفتوح المصدر (AGPL-3.0) يترجم الكلام مباشرة في الاتجاهين للاجتماعات ثنائية اللغة، بصوت مترجم أو بترجمة مصاحبة نصية.** وبحسب [README](https://github.com/kizuna-ai-lab/sokuji) يعمل كتطبيق سطح مكتب على Windows وmacOS وLinux وكإضافة لمتصفحي Chrome وEdge. ويعمل مع مزوّدي ذكاء اصطناعي سحابيين أو، بحسب مطوّره، مع نماذج داخل الجهاز تعمل دون شبكة بعد تنزيلها.`,
           `${factsLine('sokuji', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تحتاج إلى تطبيق أندرويد مكتمل، فبحسب صفحة التنزيل لدى المطوّر يأتي أندرويد على هيئة APK أو اختبار مغلق في Google Play، ولم يثبّت PromptQuorum أي تطبيق للجوال. ويُحاسَب مزوّدو السحابة على حدة ويتلقون ما يُقال، وبحسب مراجعته تذكر سياسة الخصوصية الحالية أن إحصاءات الاستخدام وتقارير الأخطاء تُرسَل وأن التطبيقات لا تتيح داخلها مفتاحًا لإيقافها.`,
+          `تجاوزه إذا أردت تطبيقًا للجوال: تسرد [صفحة التنزيل](https://sokuji.kizuna.ai/download) لدى المطوّر مثبّتات سطح المكتب وإضافة Chrome وEdge، فتحقق هناك من النسخ المخصصة للجوال التي يعرضها عمود «المنصات». ويتلقى مزوّدو السحابة ما يُقال، وتذكر [صفحة الخصوصية](https://sokuji.kizuna.ai/privacy) لدى المطوّر أن إحصاءات الاستخدام وتقارير الأخطاء تُرسَل إلى PostHog وأنه لا يوجد حاليًا داخل التطبيق مفتاح لإيقافها.`,
         ],
       },
       pick_libretranslate: {
         id: 'pick-libretranslate',
         title: `${toolOf('libretranslate').name}: خادم ترجمة مستضاف ذاتيًا بواجهة ويب وAPI`,
         content: [
-          `**LibreTranslate خادم ترجمة مجاني بترخيص AGPL-3.0 تستضيفه بنفسك، بواجهة ويب وواجهة REST API لطلبات النص والملفات واكتشاف اللغة.** يترجم بمحرك Argos Translate وبنماذج تنزّلها. وتثبّته عبر pip أو Docker.`,
+          `**LibreTranslate خادم ترجمة مجاني تستضيفه بنفسك، بواجهة ويب وواجهة REST API لطلبات النص والملفات واكتشاف اللغة.** يذكر [مستودعه](https://github.com/LibreTranslate/LibreTranslate) رخصة GNU Affero General Public License v3 رخصةً له ومكتبة Argos Translate محركًا. وبحسب [وثائقه](https://docs.libretranslate.com/) تثبّته عبر pip، أو تستخدم ملفات Docker في المستودع.`,
           `${factsLine('libretranslate', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت تطبيقًا يعمل بنقرتين: يحتاج إلى طرفية مع Python أو Docker، ولا تذكر وثائقه متطلبات عتاد. وموقعه العام وواجهته المدفوعة خدمة مستضافة يغادر فيها النص جهازك، كما تفرض AGPL-3.0 التزامات إذا عدّلته وقدّمته عبر الشبكة.`,
+          `تجاوزه إذا أردت تطبيقًا يعمل بنقرتين: يحتاج إلى طرفية مع Python أو Docker، ولا تذكر وثائقه متطلبات عتاد. وموقعه العام [libretranslate.com](https://libretranslate.com) خدمة مستضافة، وتشير [README الخاص بـArgos Translate](https://github.com/argosopentech/argos-translate) إلى أن واجهات LibreTranslate المستضافة ترسل النص إلى خادم بعيد. وإذا عدّلت البرنامج وقدّمته عبر الشبكة فاقرأ رخصته أولًا.`,
         ],
       },
       pick_argos_translate: {
         id: 'pick-argos-translate',
         title: `${toolOf('argos-translate').name}: مكتبة ترجمة دون اتصال لـPython وسطر الأوامر`,
         content: [
-          `**Argos Translate مكتبة ترجمة مجانية بترخيص MIT لـPython وسطر الأوامر، تترجم على حاسوبك بحزم لغات قابلة للتنزيل.** تثبّت حزمة واحدة لكل اتجاه ترجمة، وحين لا يوجد زوج مباشر تمر عبر لغة وسيطة، وهو ما يكلّف بعض الجودة بحسب وثائقها. وقد بُني LibreTranslate عليها.`,
+          `**Argos Translate مكتبة ترجمة مجانية لـPython وسطر الأوامر، تترجم على حاسوبك بحزم لغات قابلة للتنزيل.** وبحسب [README](https://github.com/argosopentech/argos-translate) فهي مرخّصة ترخيصًا مزدوجًا: MIT أو Creative Commons CC0، وتُثبَّت النماذج منفصلةً لكل اتجاه ترجمة. وحين لا يوجد زوج مباشر تمر عبر لغة وسيطة، وهو ما يكلّف بعض جودة الترجمة بحسب README، وقد بُني LibreTranslate عليها.`,
           `${factsLine('argos-translate', 'ar', LABELS.ar)}`,
-          `تجاوزها إذا أردت تطبيقًا بنافذة: لا يوجد مثبّت، والواجهة الرسومية لسطح المكتب مشروع منفصل ذكرت مراجعتها أن آخر إصدار لها كان في 2023. وقد تنزّل أول ترجمة بيانات تقسيم الجمل أيضًا، فجهّزها وأنت متصل بالإنترنت.`,
+          `تجاوزها إذا أردت تطبيقًا بنافذة: فهي مكتبة وأداة سطر أوامر، وبحسب README فإن شيفرة الواجهة الرسومية في [مستودع منفصل](https://github.com/argosopentech/argos-translate-gui)، فتحقق من حالة ذلك المشروع قبل الاعتماد عليه. وبحسب README قد ينزّل أول استخدام موارد تقسيم الجمل، فجهّزها وأنت متصل بالإنترنت.`,
         ],
       },
       picksTable: {
@@ -2529,7 +2529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `كيف تختار`,
         items: [
           `**ابدأ بما تترجمه.** صفحات الويب ونص الشاشة والكتب والكلام وشيفرتك الخاصة أدوات مختلفة؛ ويذكر سطر كل خيار المهمة التي يناسبها.`,
-          `**تحقق مما تشمله عبارة «دون اتصال».** بعض التطبيقات لا تترجم على جهازك إلا بعد أن تختار محركًا دون اتصال وتنزّل نموذجه، وإلى ذلك الحين تستخدم خدمة عبر الإنترنت؛ فاقرأ سطر «تجاوزه» لكل خيار وعمود التشغيل الذي يعرض محلي أو هجين.`,
+          `**تحقق مما تشمله عبارة «دون اتصال».** بعض التطبيقات لا تترجم على جهازك إلا بعد أن تختار محركًا دون اتصال وتنزّل نموذجه، وإلى ذلك الحين قد تستخدم خدمة عبر الإنترنت؛ فاقرأ سطر «تجاوزه» لكل خيار وعمود التشغيل الذي يعرض محلي أو هجين.`,
           `**تحقق من زوج لغتك.** لكل تطبيق قائمة لغاته، وبعض المحركات دون اتصال تغطي قائمة قصيرة فقط، ويثبّت Argos Translate مثلًا حزمة لكل اتجاه ترجمة؛ ولم تقارن PromptQuorum جودة الترجمة، فجرّب مقطعًا من نصك أنت.`,
           `**نزّل النماذج وأنت متصل بالإنترنت.** النماذج دون اتصال ملفات تُنزَّل، وقد يبلغ بعضها عدة غيغابايت؛ فاجلبها أولًا ثم ترجم مرة واحدة والشبكة مفصولة.`,
           `**تحقق من تاريخ التحديث والترخيص.** التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر يحمل تحذيرًا على بطاقته في الدليل، وعلى هذه الصفحة إن كان من الخيارات؛ وتتراوح التراخيص من MIT إلى AGPL-3.0، وللنماذج تراخيصها الخاصة.`,
@@ -2554,11 +2554,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `أخطاء شائعة`,
         items: [
-          `**افتراض العمل دون اتصال منذ البداية.** تستخدم ${reviewLink('linguister', 'ar')} و${reviewLink('click-n-translate', 'ar')} و${reviewLink('easydict', 'ar')} محركًا عبر الإنترنت افتراضيًا بحسب سجلاتها؛ فانتقل إلى محرك دون اتصال وترجم مرة واحدة والشبكة مفصولة قبل أن تتعامل مع أي شيء خاص.`,
-          `**إرسال النص إلى خدمة مستضافة عن غير قصد.** الموقع العام لـLibreTranslate وواجهته المدفوعة خدمة مستضافة، بخلاف خادم تشغّله بنفسك؛ فوجّه تطبيقاتك إلى عنوانك الخاص.`,
-          `**توقّع اللغات نفسها دون اتصال كما عبر الإنترنت.** لكل تطبيق قائمة لغاته، وحين لا يوجد زوج مباشر يمر Argos Translate عبر لغة وسيطة، وهو ما يكلّف بعض الجودة بحسب وثائقه.`,
+          `**افتراض العمل دون اتصال منذ البداية.** في ${reviewLink('linguister', 'ar')} تختار خدمة الترجمة من الإعدادات ([الموقع](https://linguister.io/))، وتتيح ${reviewLink('click-n-translate', 'ar')} استخدام Google Translate دون مفتاح ([صفحة المنتج](https://translate.clickn.dev/))؛ فانتقل إلى محرك دون اتصال وترجم مرة واحدة والشبكة مفصولة قبل أن تتعامل مع أي شيء خاص.`,
+          `**إرسال النص إلى خدمة مستضافة عن غير قصد.** الموقع العام لـLibreTranslate خدمة مستضافة، بخلاف خادم تشغّله بنفسك؛ فوجّه تطبيقاتك إلى عنوانك الخاص.`,
+          `**توقّع اللغات نفسها دون اتصال كما عبر الإنترنت.** لكل تطبيق قائمة لغاته، وحين لا يوجد زوج مباشر يمر Argos Translate عبر لغة وسيطة، وهو ما يكلّف بعض جودة الترجمة بحسب README الخاص به.`,
           `**الاعتماد على الترجمة الآلية في الوثائق الرسمية.** اطلب من شخص مؤهل مراجعة النصوص القانونية أو الطبية أو التعاقدية؛ فلم تقارن PromptQuorum جودة الترجمة بين هذه التطبيقات.`,
-          `**بدء مهمة كبيرة دون التحقق من الصيغة ومساحة القرص.** يذكر ملف README الخاص بـRatica أن ملفات PDF الممسوحة لا تُترجم بعد وأن التشغيل الأول يُنزّل نحو 5 إلى 6 GB؛ فتحقق من الأمرين قبل بدء كتاب.`,
+          `**بدء مهمة كبيرة دون التحقق من الصيغة ومساحة القرص.** يذكر [ملف README الخاص بـRatica](https://github.com/kaanncavdar/ratica) أن ملفات PDF الممسوحة لا تُترجم بعد وأن التشغيل الأول يُنزّل نحو 5 إلى 6 GB؛ فتحقق من الأمرين قبل بدء كتاب.`,
         ],
       },
       faq: {
@@ -2567,7 +2567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `ما أفضل تطبيق للترجمة دون اتصال؟`, a: `يعتمد ذلك على ما تترجمه. يناسب Linguist صفحات الويب في Chrome أو Firefox، وClick'n'Translate النص على الشاشة، وRatica وTranslateBooksWithLLMs الكتب وملفات PDF، وSokuji الكلام المباشر، وOn-Device AI Translator الآيفون. ولخادمك أو سكربتاتك استخدم LibreTranslate أو Argos Translate.` },
           { q: `أي تطبيقات الترجمة تعمل دون اتصال بالإنترنت؟`, a: `التطبيقات ذات الوضع دون اتصال تترجم على جهازك بعد تنزيل نموذج: يصنّف عمود التشغيل Ratica وOn-Device AI Translator وLibreTranslate وArgos Translate «محليّة»، وTranslateBooksWithLLMs وLinguist وClick'n'Translate وSokuji «هجينة» بمحركات دون اتصال تفعّلها أنت. وقد يستخدم التطبيق الهجين خدمات عبر الإنترنت أيضًا، ويظل التثبيت وتنزيل النماذج بحاجة إلى الإنترنت؛ فراجع عمود التشغيل وإعداد المحرك.` },
-          { q: `أي تطبيق يترجم ملفات PDF والكتب؟`, a: `يترجم Ratica كتب PDF التي تحتوي نصًا بنموذج محلي ويحافظ على التخطيط، لكنه لا يترجم ملفات PDF الممسوحة بعد. ويعالج TranslateBooksWithLLMs ملفات EPUB وDOCX وTXT وSRT بـOllama أو بمزوّد سحابي، ويستهدف ${reviewLink('pdfmathtranslate-next', 'ar')} ملفات PDF العلمية وإن كان محركه المجاني الافتراضي عبر الإنترنت. ويترجم ${reviewLink('dodari', 'ar')} كذلك كتبًا كاملة بنموذج Gemma محلي أو بخطة سحابية.` },
+          { q: `أي تطبيق يترجم ملفات PDF والكتب؟`, a: `يترجم Ratica كتب PDF التي تحتوي نصًا بنموذج محلي ويحافظ على التخطيط، لكنه لا يترجم ملفات PDF الممسوحة بعد. ويعالج TranslateBooksWithLLMs ملفات EPUB وDOCX وTXT وSRT بـOllama أو بمزوّد سحابي، ويستهدف ${reviewLink('pdfmathtranslate-next', 'ar')} ملفات PDF العلمية ويحافظ على المعادلات بحسب [README](https://github.com/PDFMathTranslate/PDFMathTranslate-next) الذي يذكر أيضًا خدمة ترجمة مجانية تقدمها SiliconFlow؛ فتحقق من إعداد المحرك.` },
           { q: `أي تطبيقات تترجم الكلام أو المحادثات؟`, a: `يترجم Sokuji الكلام مباشرة في الاتجاهين للاجتماعات ثنائية اللغة، بصوت مترجم أو بترجمة مصاحبة نصية. ويعرض ${reviewLink('tomoru', 'ar')} ترجمة مصاحبة ثنائية اللغة مباشرة لكل ما يشغّله حاسوبك، ويضيف On-Device AI Translator محادثات صوتية باتجاهين على الآيفون. ويمكن لكل منها استخدام نماذج داخل الجهاز، لكن راجع عمود التشغيل وإعداد المحرك.` },
           { q: `أي تطبيقات الترجمة تعمل على الهاتف؟`, a: `يشغّل On-Device AI Translator نماذجه على الآيفون. ولدى Click'n'Translate تطبيق لأندرويد ينفّذ التعرّف على النص على الهاتف ويحتاج إلى نموذج منزَّل للترجمة دون اتصال. ويسرد الجدول كل تطبيق موسوم يظهر في عمود المنصات أنه يدعم iOS أو Android.` },
           { q: `هل أحتاج إلى تنزيل نماذج أو حزم لغات أولًا؟`, a: `نعم، مع كل محرك يعمل دون اتصال. يثبّت Argos Translate حزمة لغة لكل اتجاه، ويحتاج Click'n'Translate إلى نموذج Argos Translate أو Hy-MT، وينزّل Ratica عند التشغيل الأول محركًا ونموذجًا بنحو 5 إلى 6 GB بحسب ملف README. نزّلها وأنت متصل بالإنترنت ثم ترجم مرة واحدة والشبكة مفصولة.` },
@@ -2651,13 +2651,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**번역하려는 대상으로 고르십시오. 브라우저의 웹 페이지에는 Linguist, 화면 속 텍스트에는 Click'n'Translate, 책과 PDF에는 Ratica나 TranslateBooksWithLLMs, 실시간 음성에는 Sokuji, 아이폰에는 On-Device AI Translator가 맞습니다.** 개발사에 따르면 8개 모두 내려받은 모델로 내 기기에서 번역할 수 있지만, 전환하기 전까지 온라인 엔진을 쓰는 앱도 있으므로 개인적인 내용을 번역하기 전에 설정을 확인하십시오.`,
+    leadAnswerBlock: `**번역하려는 대상으로 고르십시오. 브라우저의 웹 페이지에는 Linguist, 화면 속 텍스트에는 Click'n'Translate, 책과 PDF에는 Ratica나 TranslateBooksWithLLMs, 실시간 음성에는 Sokuji, 아이폰에는 On-Device AI Translator가 맞습니다.** 개발사에 따르면 8개 모두 내려받은 모델로 내 기기에서 번역할 수 있지만, 온라인 엔진도 쓸 수 있는 앱이 있으므로 개인적인 내용을 번역하기 전에 설정을 확인하십시오.`,
     quickAnswerTop: {
       ko: {
         question: `가장 좋은 오프라인 번역 앱은 무엇입니까?`,
         answer: `무엇을 번역하는지, 어떤 기기에서 쓰는지에 따라 다릅니다. 웹 페이지에는 Linguist, 화면 속 텍스트에는 Click'n'Translate, 책과 PDF에는 Ratica와 TranslateBooksWithLLMs, 실시간 음성에는 Sokuji가 맞습니다. 아이폰에는 On-Device AI Translator, 직접 운영하는 서버나 코드에는 LibreTranslate와 Argos Translate가 맞습니다.`,
         bullets: [
-          `Chrome이나 Firefox의 웹 페이지: Linguist(무료, 오픈소스, 오프라인 번역은 직접 선택해야 합니다).`,
+          `Chrome이나 Firefox의 웹 페이지: Linguist(무료, 오프라인 번역은 직접 선택해야 합니다).`,
           `데스크톱과 안드로이드의 화면 속 텍스트: Click'n'Translate(무료, GPL-3.0, 오프라인 번역에는 모델 다운로드가 필요합니다).`,
           `PDF 책: Ratica(무료, AGPL-3.0). EPUB, DOCX, TXT, SRT 파일: TranslateBooksWithLLMs(무료, AGPL-3.0).`,
           `실시간 음성: Sokuji(무료, AGPL-3.0). 아이폰: On-Device AI Translator(프리미엄).`,
@@ -2692,7 +2692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: `번역하는 대상과 실행 위치에 따라 고른 번역 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 옵니다.` },
-          { type: 'plain-terms', text: `번역 앱은 텍스트, 문서, 음성을 다른 언어로 바꾸는 앱입니다. 여기서 “오프라인”은 먼저 내려받은 모델로 번역 처리가 내 컴퓨터, 휴대폰, 서버에서 실행된다는 뜻입니다. 기본값으로 온라인 엔진을 쓰는 앱도 여러 개이므로 실행 방식 열과 엔진 설정을 확인하십시오.` },
+          { type: 'plain-terms', text: `번역 앱은 텍스트, 문서, 음성을 다른 언어로 바꾸는 앱입니다. 여기서 “오프라인”은 먼저 내려받은 모델로 번역 처리가 내 컴퓨터, 휴대폰, 서버에서 실행된다는 뜻입니다. 온라인 엔진도 쓸 수 있는 앱이 여러 개이므로 실행 방식 열과 엔진 설정을 확인하십시오.` },
         ],
         items: [
           `웹 페이지: ${reviewLink('linguister', 'ko')}(Chrome, Firefox). 화면 속 텍스트: ${reviewLink('click-n-translate', 'ko')}(Windows, macOS, Linux, 안드로이드).`,
@@ -2720,9 +2720,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-linguister',
         title: `${toolOf('linguister').name}: 오프라인 모드를 직접 켜는 브라우저 번역기`,
         content: [
-          `**Linguist는 페이지 전체, 선택한 텍스트, 자막을 번역하는 Chrome과 Firefox용 무료 오픈소스 브라우저 확장 프로그램입니다.** 내장된 Bergamot 번역기는 선택하면 내 기기에서 실행되며, 로컬 LibreTranslate나 Ollama 서버를 연결할 수도 있습니다. 브라우저 스토어에서 설치하므로 터미널이 필요 없습니다.`,
+          `**Linguist는 페이지 전체, 선택한 텍스트, 자막을 번역하는 Chrome과 Firefox용 무료 브라우저 확장 프로그램입니다.** 소스 코드는 [GitHub](https://github.com/translate-tools/linguist)에 있으며, 내장된 Bergamot 번역기는 선택하면 내 기기에서 실행됩니다. [공식 사이트](https://linguister.io/)에 따르면 Ollama나 LibreTranslate 같은 로컬 번역기를 연결할 수도 있고, 브라우저 스토어에서 설치하므로 터미널이 필요 없습니다.`,
           `${factsLine('linguister', 'ko', LABELS.ko)}`,
-          `설정을 바꾸지 않고 오프라인 번역을 쓰려는 경우에는 건너뛰십시오. 새로 설치하면 기본값이 클라우드 번역이며, 내장 오프라인 번역기가 지원하는 언어는 소수입니다. 의존하기 전에 리뷰에서 언어 조합을 확인하십시오.`,
+          `설정을 바꾸지 않고 오프라인 번역을 쓰려는 경우에는 건너뛰십시오. [공식 사이트](https://linguister.io/)에 따르면 번역 서비스는 직접 고르며 Google, Yandex, Microsoft 등이 언급되어 있고, 내장 오프라인 번역기는 옵션 페이지에서 켭니다. 의존하기 전에 오프라인 지원 언어 목록에서 언어 조합을 확인하십시오.`,
         ],
       },
       pick_click_n_translate: {
@@ -2731,7 +2731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Click'n'Translate는 Windows, macOS, Linux, 안드로이드용 무료 GPL-3.0 화면 번역기로, 화면의 텍스트 주위에 상자를 그리면 번역해 줍니다.** 문자 인식은 기기에서 실행되며, TXT, Markdown, DOCX, PDF, HTML, RTF 파일도 번역합니다. 오프라인 번역을 하려면 먼저 Argos Translate나 Hy-MT 모델을 내려받아야 합니다.`,
           `${factsLine('click-n-translate', 'ko', LABELS.ko)}`,
-          `첫 클릭부터 오프라인 번역을 원하는 경우에는 건너뛰십시오. Google Translate는 키 없이 동작하고 온라인 엔진은 텍스트를 받으며, 제품 페이지에는 오프라인 모델의 크기도 나와 있지 않습니다. 제품 페이지에 따르면 Windows와 Mac용 빌드는 자체 서명 인증서를 쓰므로 보안 경고가 뜹니다.`,
+          `첫 클릭부터 오프라인 번역을 원하는 경우에는 건너뛰십시오. Google Translate는 키 없이 동작하고 온라인 엔진은 텍스트를 받으며, 제품 페이지에는 오프라인 모델의 크기도 나와 있지 않습니다. [제품 페이지](https://translate.clickn.dev/)에 따르면 Windows와 Mac용 빌드는 자체 서명 인증서를 쓰므로 보안 경고가 뜹니다.`,
         ],
       },
       pick_ratica: {
@@ -2740,52 +2740,52 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Ratica는 로컬 Gemma 모델로 PDF 책을 내 컴퓨터에서 번역하고 원본 페이지 레이아웃을 유지하는 무료 AGPL-3.0 데스크톱 앱입니다.** 원본 옆에 번역된 PDF와 EPUB을 만들고, 책 번역을 일시 중지했다가 이어서 할 수 있으며, Windows, macOS, Linux에서 실행됩니다.`,
           `${factsLine('ratica', 'ko', LABELS.ko)}`,
-          `스캔한 PDF에는 건너뛰십시오. README에 따르면 이미지로 된 페이지는 아직 번역되지 않습니다. 처음 실행하면 약 5~6GB를 내려받으며, 개발자에 따르면 이 앱은 베타 버전이고 적합한 그래픽 카드가 없으면 번역에 여러 시간이 걸립니다.`,
+          `스캔한 PDF에는 건너뛰십시오. [README](https://github.com/kaanncavdar/ratica)에 따르면 이미지로 된 페이지는 아직 번역되지 않습니다. 처음 실행하면 약 5~6GB를 내려받으며, README에는 이 앱이 베타 버전이고 GPU가 없으면 번역에 여러 시간이 걸린다고 되어 있습니다.`,
         ],
       },
       pick_translate_books_with_llms: {
         id: 'pick-translate-books-with-llms',
         title: `${toolOf('translate-books-with-llms').name}: Ollama용 책과 자막 번역기`,
         content: [
-          `**TranslateBooksWithLLMs는 책 전체와 긴 문서(EPUB, DOCX, TXT, SRT)를 로컬 Ollama 모델이나 클라우드 LLM 제공업체로 번역하는 무료 AGPL-3.0 앱입니다.** 서식을 유지하고 중단된 작업을 이어서 처리합니다. Windows와 macOS용 데스크톱 앱, 웹 인터페이스, 명령줄 도구가 있으며 Linux에서는 소스로 실행합니다.`,
+          `**TranslateBooksWithLLMs는 책 전체와 긴 문서(EPUB, DOCX, TXT, SRT)를 로컬 Ollama 모델이나 클라우드 LLM 제공업체로 번역하는 무료 AGPL-3.0 앱입니다.** 서식을 유지하고 중단된 작업을 이어서 처리합니다. [README](https://github.com/hydropix/TranslateBooksWithLLMs)에 따르면 Windows와 macOS용 데스크톱 앱, 웹 인터페이스, 명령줄 도구가 있으며 Linux에서는 소스로 실행합니다.`,
           `${factsLine('translate-books-with-llms', 'ko', LABELS.ko)}`,
-          `설정에 온라인 요소를 전혀 넣고 싶지 않은 경우에는 건너뛰십시오. 클라우드 제공업체와도 동작하므로 Ollama를 선택하고 실행 방식 열을 확인하십시오. 리뷰에 따르면 뒤에 회사가 없는 개발자 1명이 만들었습니다.`,
+          `설정에 온라인 요소를 전혀 넣고 싶지 않은 경우에는 건너뛰십시오. 클라우드 제공업체와도 동작하므로 Ollama를 선택하고 실행 방식 열을 확인하십시오. README에는 여기서 언급한 네 가지보다 많은 형식이 나와 있으니 사용할 형식을 확인하십시오.`,
         ],
       },
       pick_on_device_ai_translator: {
         id: 'pick-on-device-ai-translator',
         title: `${toolOf('on-device-ai-translator').name}: 아이폰용 온디바이스 번역기`,
         content: [
-          `**On-Device AI Translator는 Tencent Hy-MT2, TranslateGemma, Qwen 같은 모델을 한 번 내려받은 뒤 휴대폰에서 실행해 번역하는 클로즈드 소스 아이폰 앱입니다.** 기록에는 20개 언어가 나와 있고, 시스템 번역 시트를 대체할 수 있으며 양방향 음성 대화도 지원합니다. Apple의 내장 엔진을 쓰는 시스템 번역이 무료 옵션이며, 인앱 구매로 AI 모델을 사용할 수 있습니다.`,
+          `**On-Device AI Translator는 Tencent Hy-MT2, TranslateGemma, Qwen 같은 모델을 내려받은 뒤 휴대폰에서 실행해 번역하는 아이폰 앱입니다.** [App Store 페이지](https://apps.apple.com/us/app/id6759458075)에 따르면 기본 번역 앱으로 지정할 수 있고 양방향 음성 대화도 지원합니다. 앱은 무료로 내려받을 수 있고, 시스템 번역은 모델을 내려받지 않아도 무료이며, 인앱 구매로 AI 모델을 사용할 수 있습니다.`,
           `${factsLine('on-device-ai-translator', 'ko', LABELS.ko)}`,
-          `아이폰 전용이므로 안드로이드나 Windows를 쓰는 경우, 또는 오픈소스 코드를 원하는 경우에는 건너뛰십시오. 이 앱은 개인 개발자가 만든 클로즈드 소스입니다. iOS 18.4 이상이 필요하며, 언급된 모델에는 각각 별도의 라이선스가 있습니다.`,
+          `아이폰 앱이므로 안드로이드나 Windows를 쓰는 경우, 또는 오픈소스 코드를 원하는 경우에는 건너뛰십시오. 라이선스 열에는 클로즈드 소스로 표시됩니다. App Store 페이지에 따르면 iOS 18.4 이상이 필요하며, 언급된 모델에는 각각 별도의 라이선스가 있습니다.`,
         ],
       },
       pick_sokuji: {
         id: 'pick-sokuji',
         title: `${toolOf('sokuji').name}: 회의용 실시간 음성 번역기`,
         content: [
-          `**Sokuji는 2개 언어 회의에서 음성을 양방향으로 실시간 번역해 번역된 음성이나 자막으로 보여 주는 오픈소스(AGPL-3.0) 앱입니다.** Windows, macOS, Linux 데스크톱 앱과 Chrome, Edge 확장 프로그램으로 실행됩니다. 클라우드 AI 제공업체와 함께 쓰거나, 개발사에 따르면 내려받은 뒤 네트워크 없이 실행되는 온디바이스 모델로 쓸 수 있습니다.`,
+          `**Sokuji는 2개 언어 회의에서 음성을 양방향으로 실시간 번역해 번역된 음성이나 자막으로 보여 주는 오픈소스(AGPL-3.0) 앱입니다.** [README](https://github.com/kizuna-ai-lab/sokuji)에 따르면 Windows, macOS, Linux 데스크톱 앱과 Chrome, Edge 확장 프로그램으로 실행됩니다. 클라우드 AI 제공업체와 함께 쓰거나, 개발사에 따르면 내려받은 뒤 네트워크 없이 실행되는 온디바이스 모델로 쓸 수 있습니다.`,
           `${factsLine('sokuji', 'ko', LABELS.ko)}`,
-          `완성된 안드로이드 앱이 필요한 경우에는 건너뛰십시오. 개발사의 다운로드 페이지에 따르면 안드로이드는 APK 또는 Google Play 비공개 테스트로 제공되며, PromptQuorum은 어떤 모바일 앱도 설치하지 않았습니다. 클라우드 제공업체는 요금이 따로 청구되고 말한 내용을 받으며, 리뷰에 따르면 현재 개인정보 처리방침에 사용 통계와 오류 보고서가 전송된다고 되어 있고 앱 안에는 이를 끌 수 있는 스위치가 없습니다.`,
+          `휴대폰용 앱을 원하는 경우에는 건너뛰십시오. 개발사의 [다운로드 페이지](https://sokuji.kizuna.ai/download)에는 데스크톱 설치 프로그램과 Chrome, Edge 확장 프로그램이 나와 있으므로, 플랫폼 열에 표시된 모바일 버전은 그곳에서 확인하십시오. 클라우드 제공업체는 말한 내용을 받으며, 개발사의 [개인정보 페이지](https://sokuji.kizuna.ai/privacy)에는 사용 통계와 오류 보고서가 PostHog로 전송되고 현재 앱 안에는 이를 끌 수 있는 스위치가 없다고 되어 있습니다.`,
         ],
       },
       pick_libretranslate: {
         id: 'pick-libretranslate',
         title: `${toolOf('libretranslate').name}: 웹 UI와 API를 갖춘 자체 호스팅 번역 서버`,
         content: [
-          `**LibreTranslate는 직접 호스팅하는 무료 AGPL-3.0 번역 서버로, 텍스트, 파일, 언어 감지 요청을 위한 웹 인터페이스와 REST API를 제공합니다.** Argos Translate 엔진과 직접 내려받은 모델로 번역합니다. pip나 Docker로 설치합니다.`,
+          `**LibreTranslate는 직접 호스팅하는 무료 번역 서버로, 텍스트, 파일, 언어 감지 요청을 위한 웹 인터페이스와 REST API를 제공합니다.** [저장소](https://github.com/LibreTranslate/LibreTranslate)에는 라이선스로 GNU Affero General Public License v3, 엔진으로 Argos Translate 라이브러리가 명시되어 있습니다. [문서](https://docs.libretranslate.com/)에 따르면 pip로 설치하며, 저장소의 Docker 파일을 쓸 수도 있습니다.`,
           `${factsLine('libretranslate', 'ko', LABELS.ko)}`,
-          `더블클릭으로 쓰는 앱을 원하는 경우에는 건너뛰십시오. 터미널과 파이썬 또는 Docker가 필요하고, 문서에는 하드웨어 요구 사항이 나와 있지 않습니다. 공개 웹사이트와 유료 API는 호스팅 서비스라서 텍스트가 내 컴퓨터를 벗어나며, AGPL-3.0에는 수정해서 네트워크로 제공할 때의 의무가 있습니다.`,
+          `더블클릭으로 쓰는 앱을 원하는 경우에는 건너뛰십시오. 터미널과 파이썬 또는 Docker가 필요하고, 문서에는 하드웨어 요구 사항이 나와 있지 않습니다. 공개 웹사이트 [libretranslate.com](https://libretranslate.com)은 호스팅 서비스이며, [Argos Translate README](https://github.com/argosopentech/argos-translate)에는 호스팅된 LibreTranslate API가 텍스트를 원격 서버로 보낸다고 적혀 있습니다. 소프트웨어를 수정해서 네트워크로 제공한다면 먼저 라이선스를 읽으십시오.`,
         ],
       },
       pick_argos_translate: {
         id: 'pick-argos-translate',
         title: `${toolOf('argos-translate').name}: 파이썬과 명령줄용 오프라인 번역 라이브러리`,
         content: [
-          `**Argos Translate는 내려받을 수 있는 언어 패키지로 내 컴퓨터에서 번역하는, 파이썬과 명령줄용 MIT 라이선스 무료 번역 라이브러리입니다.** 언어 방향마다 패키지를 하나씩 설치하며, 직접 조합이 없으면 중간 언어를 거칩니다. 문서에 따르면 이 경우 품질이 다소 떨어집니다. LibreTranslate가 이것을 기반으로 만들어졌습니다.`,
+          `**Argos Translate는 내려받을 수 있는 언어 패키지로 내 컴퓨터에서 번역하는, 파이썬과 명령줄용 무료 번역 라이브러리입니다.** [README](https://github.com/argosopentech/argos-translate)에 따르면 MIT 라이선스 또는 Creative Commons CC0의 이중 라이선스이며, 모델은 번역 방향마다 따로 설치합니다. 직접 조합이 없으면 중간 언어를 거치며, README에 따르면 이 경우 번역 품질이 다소 떨어집니다. LibreTranslate가 이것을 기반으로 만들어졌습니다.`,
           `${factsLine('argos-translate', 'ko', LABELS.ko)}`,
-          `창이 있는 앱을 원하는 경우에는 건너뛰십시오. 설치 프로그램이 없고, 데스크톱 GUI는 별도 프로젝트이며 리뷰에 따르면 마지막 릴리스가 2023년입니다. 첫 번역에서 문장 분리 데이터를 내려받을 수 있으므로 온라인일 때 미리 준비하십시오.`,
+          `창이 있는 앱을 원하는 경우에는 건너뛰십시오. 라이브러리이자 명령줄 도구이며, README에 따르면 GUI 코드는 [별도 저장소](https://github.com/argosopentech/argos-translate-gui)에 있으므로 의존하기 전에 그 프로젝트의 상태를 확인하십시오. README에 따르면 처음 사용할 때 문장 분리 리소스를 내려받을 수 있으므로 온라인일 때 미리 준비하십시오.`,
         ],
       },
       picksTable: {
@@ -2800,7 +2800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `고르는 방법`,
         items: [
           `**먼저 무엇을 번역하는지 정하십시오.** 웹 페이지, 화면 속 텍스트, 책, 음성, 직접 만든 코드는 서로 다른 도구가 맞습니다. 각 추천 항목의 줄에 어떤 용도에 맞는지 나와 있습니다.`,
-          `**“오프라인”이 어디까지인지 확인하십시오.** 앱에 따라 오프라인 엔진을 선택하고 모델을 내려받은 뒤에야 기기에서 번역하며, 그전에는 온라인 서비스를 씁니다. 각 추천 항목의 건너뛰는 이유와, 로컬인지 하이브리드인지 보여 주는 실행 방식 열을 읽으십시오.`,
+          `**“오프라인”이 어디까지인지 확인하십시오.** 앱에 따라 오프라인 엔진을 선택하고 모델을 내려받은 뒤에야 기기에서 번역하며, 그전에는 온라인 서비스를 쓸 수 있습니다. 각 추천 항목의 건너뛰는 이유와, 로컬인지 하이브리드인지 보여 주는 실행 방식 열을 읽으십시오.`,
           `**언어 조합을 확인하십시오.** 앱마다 지원 언어가 다르고 오프라인 엔진 중에는 지원 언어가 적은 것도 있으며, 예를 들어 Argos Translate는 언어 방향마다 패키지를 하나씩 설치합니다. PromptQuorum은 번역 품질을 비교하지 않았으므로 직접 쓸 텍스트 일부로 시험해 보십시오.`,
           `**온라인일 때 모델을 내려받으십시오.** 오프라인 모델은 다운로드이며 경우에 따라 수 GB입니다. 먼저 내려받은 뒤 네트워크를 끄고 한 번 번역해 보십시오.`,
           `**업데이트 날짜와 라이선스를 확인하십시오.** 3개월 넘게 업데이트가 없는 앱에는 디렉터리 타일에, 추천 앱의 경우 이 페이지에도 경고가 표시됩니다. 라이선스는 MIT부터 AGPL-3.0까지 다양하며 모델에는 각각의 라이선스가 있습니다.`,
@@ -2825,11 +2825,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `흔한 실수`,
         items: [
-          `**처음부터 오프라인으로 동작한다고 가정하는 것.** ${reviewLink('linguister', 'ko')}, ${reviewLink('click-n-translate', 'ko')}, ${reviewLink('easydict', 'ko')}는 기록에 따르면 기본값으로 온라인 엔진을 씁니다. 오프라인 엔진으로 전환하고 네트워크를 끈 채 한 번 번역해 본 뒤에 개인적인 내용을 다루십시오.`,
-          `**실수로 호스팅 서비스에 텍스트를 보내는 것.** LibreTranslate의 공개 웹사이트와 유료 API는 직접 운영하는 서버와 달리 호스팅 서비스입니다. 앱의 연결 대상을 내 주소로 지정하십시오.`,
-          `**오프라인에서도 온라인과 같은 언어를 기대하는 것.** 지원 언어는 앱마다 다르며, 직접 조합이 없으면 Argos Translate는 중간 언어를 거칩니다. 문서에 따르면 이 경우 품질이 다소 떨어집니다.`,
+          `**처음부터 오프라인으로 동작한다고 가정하는 것.** ${reviewLink('linguister', 'ko')}는 설정에서 번역 서비스를 고르며([공식 사이트](https://linguister.io/)), ${reviewLink('click-n-translate', 'ko')}는 키 없이 Google Translate를 쓸 수 있습니다([제품 페이지](https://translate.clickn.dev/)). 오프라인 엔진으로 전환하고 네트워크를 끈 채 한 번 번역해 본 뒤에 개인적인 내용을 다루십시오.`,
+          `**실수로 호스팅 서비스에 텍스트를 보내는 것.** LibreTranslate의 공개 웹사이트는 직접 운영하는 서버와 달리 호스팅 서비스입니다. 앱의 연결 대상을 내 주소로 지정하십시오.`,
+          `**오프라인에서도 온라인과 같은 언어를 기대하는 것.** 지원 언어는 앱마다 다르며, 직접 조합이 없으면 Argos Translate는 중간 언어를 거칩니다. README에 따르면 이 경우 번역 품질이 다소 떨어집니다.`,
           `**공식 문서를 기계 번역만 믿는 것.** 법률, 의료, 계약 문서는 자격을 갖춘 사람이 확인하게 하십시오. PromptQuorum은 이 앱들 사이의 번역 품질을 비교하지 않았습니다.`,
-          `**형식과 디스크 용량을 확인하지 않고 큰 작업을 시작하는 것.** Ratica의 README에 따르면 스캔한 PDF는 아직 번역되지 않고 처음 실행하면 약 5~6GB를 내려받으므로, 책을 시작하기 전에 둘 다 확인하십시오.`,
+          `**형식과 디스크 용량을 확인하지 않고 큰 작업을 시작하는 것.** [Ratica의 README](https://github.com/kaanncavdar/ratica)에 따르면 스캔한 PDF는 아직 번역되지 않고 처음 실행하면 약 5~6GB를 내려받으므로, 책을 시작하기 전에 둘 다 확인하십시오.`,
         ],
       },
       faq: {
@@ -2838,7 +2838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `가장 좋은 오프라인 번역 앱은 무엇입니까?`, a: `무엇을 번역하는지에 따라 다릅니다. Chrome이나 Firefox의 웹 페이지에는 Linguist, 화면 속 텍스트에는 Click'n'Translate, 책과 PDF에는 Ratica와 TranslateBooksWithLLMs, 실시간 음성에는 Sokuji, 아이폰에는 On-Device AI Translator가 맞습니다. 직접 운영하는 서버나 스크립트에는 LibreTranslate나 Argos Translate를 쓰십시오.` },
           { q: `인터넷 연결 없이 동작하는 번역 앱은 무엇입니까?`, a: `오프라인 모드가 있는 앱은 모델을 내려받으면 기기에서 번역합니다. 실행 방식 열에서 Ratica, On-Device AI Translator, LibreTranslate, Argos Translate는 로컬이고, TranslateBooksWithLLMs, Linguist, Click'n'Translate, Sokuji는 하이브리드이며 오프라인 엔진을 직접 켜야 합니다. 하이브리드 앱은 온라인 서비스도 쓸 수 있고 설치와 모델 다운로드에는 여전히 인터넷이 필요하므로, 실행 방식 열과 엔진 설정을 확인하십시오.` },
-          { q: `PDF와 책을 번역하는 앱은 무엇입니까?`, a: `Ratica는 텍스트 기반 PDF 책을 로컬 모델로 번역하고 페이지 레이아웃을 유지하지만, 스캔한 PDF는 아직 지원하지 않습니다. TranslateBooksWithLLMs는 EPUB, DOCX, TXT, SRT 파일을 Ollama나 클라우드 제공업체로 처리하며, ${reviewLink('pdfmathtranslate-next', 'ko')}는 학술 PDF를 대상으로 하지만 기본 무료 엔진은 온라인입니다. 한국에서 개발된 ${reviewLink('dodari', 'ko')}도 로컬 Gemma 모델이나 클라우드 요금제로 책 전체를 번역합니다.` },
+          { q: `PDF와 책을 번역하는 앱은 무엇입니까?`, a: `Ratica는 텍스트 기반 PDF 책을 로컬 모델로 번역하고 페이지 레이아웃을 유지하지만, 스캔한 PDF는 아직 지원하지 않습니다. TranslateBooksWithLLMs는 EPUB, DOCX, TXT, SRT 파일을 Ollama나 클라우드 제공업체로 처리하며, ${reviewLink('pdfmathtranslate-next', 'ko')}는 학술 PDF를 대상으로 하며 [README](https://github.com/PDFMathTranslate/PDFMathTranslate-next)에 따르면 수식을 유지하지만, README에는 SiliconFlow가 제공하는 무료 번역 서비스도 언급되어 있으므로 엔진 설정을 확인하십시오.` },
           { q: `음성이나 대화를 번역하는 앱은 무엇입니까?`, a: `Sokuji는 2개 언어 회의에서 음성을 양방향으로 실시간 번역해 번역된 음성이나 자막으로 보여 줍니다. ${reviewLink('tomoru', 'ko')}는 컴퓨터에서 재생되는 소리에 2개 언어 실시간 자막을 보여 주고, On-Device AI Translator는 아이폰에서 양방향 음성 대화를 지원합니다. 모두 온디바이스 모델을 쓸 수 있지만 실행 방식 열과 엔진 설정을 확인하십시오.` },
           { q: `휴대폰에서 동작하는 번역 앱은 무엇입니까?`, a: `On-Device AI Translator는 모델을 아이폰에서 실행합니다. Click'n'Translate에는 안드로이드 앱이 있어 문자 인식을 휴대폰에서 하지만, 오프라인 번역에는 내려받은 모델이 필요합니다. 표에는 플랫폼 열에 iOS나 안드로이드가 표시되는 태그된 앱을 모두 실었습니다.` },
           { q: `모델이나 언어 패키지를 먼저 내려받아야 합니까?`, a: `예, 모든 오프라인 엔진에서 필요합니다. Argos Translate는 방향마다 언어 패키지를 하나씩 설치하고, Click'n'Translate에는 Argos Translate나 Hy-MT 모델이 필요하며, Ratica는 README에 따르면 처음 실행할 때 약 5~6GB의 엔진과 모델을 내려받습니다. 온라인일 때 내려받고 네트워크를 끈 채 한 번 번역해 보십시오.` },

@@ -28,4 +28,9 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-computer-use-agents': { cats: ['computer-browser-agents'] },
   'best-local-ai-code-assistants': { cats: ['code-assistants-ide-plugins'] },
   'best-local-image-generation-apps': { cats: ['image-generation'] },
+  'best-local-photo-editing-upscaling-apps': { cats: ['editing-upscaling'], exclude: ['davinci-resolve-studio', 'topaz-video', 'vapourkit', 'videoproc-converter-ai', 'frameshift', 'alh-pro', 'funclip', 'subtitle-edit', 'koharu', 'manga-image-translator'] },
+  'best-local-terminal-coding-agents': { cats: ['terminal-coding-agents'] },
+  'best-local-text-to-speech-apps': { cats: ['text-to-speech'] },
+  'best-local-ocr-apps': { cats: ['ocr-document-parsing'], include: ['snow-shot', 'stranslate', 'ollama-vision-models'] },
+  'best-local-ai-photo-libraries': { cats: ['photo-libraries'] },
 }

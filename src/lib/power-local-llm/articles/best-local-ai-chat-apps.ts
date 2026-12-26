@@ -489,10 +489,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `What is the best local AI chat app?`,
         answer: `It depends on where you want to chat and how much setup you accept. Jan is the all-round desktop start, Msty and Cherry Studio add polish and features, and Ensu runs models on a phone. Chatbox, Page Assist, Open WebUI and LibreChat mostly connect to a model server such as Ollama or to a hosted model.`,
         bullets: [
-          `Desktop on Mac, Windows or Linux: Jan (free, Apache 2.0 variant), Msty (freemium, closed source), Cherry Studio (free, AGPL-3.0).`,
+          `Desktop on Mac, Windows or Linux: Jan (free, Apache 2.0 variant), Msty (freemium, paid licence for work use), Cherry Studio (free, AGPL-3.0).`,
           `Phone and every device: Ensu (free, AGPL-3.0) runs models on the phone; Chatbox (free, GPL-3.0) is one app for desktop, phone and web.`,
           `Browser: Page Assist (free, MIT) is a sidebar for Chrome, Firefox and Edge that talks to local models.`,
-          `Your own server: Open WebUI (free, source-available) and LibreChat (free, MIT) are web interfaces for one person or a team.`,
+          `Your own server: Open WebUI (free, own licence with a branding clause) and LibreChat (free, MIT) are web interfaces for one person or a team.`,
         ],
       },
     },
@@ -550,18 +550,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-jan',
         title: `${toolOf('jan').name}: Free Open-Source Desktop App to Start With`,
         content: [
-          `**Jan is a free, open-source desktop chat app that runs models on your own computer through a built-in llama.cpp engine, with optional connections to cloud providers.** It needs no account, downloads models from a built-in hub or from Hugging Face, and also offers a local API server and MCP tool support. It installs on Mac, Windows and Linux.`,
+          `**Jan is a free, open-source desktop chat app that runs models on your own computer through a built-in llama.cpp engine, with optional connections to cloud providers.** It downloads models from its built-in Hub or from Hugging Face and also offers a local API server and MCP tool support. According to the maker’s [quickstart](https://docs.jan.ai/desktop/quickstart), local models need no API key, while cloud models do.`,
           `${factsLine('jan', 'en', LABELS.en)}`,
-          `Skip it if you want a phone app or a web interface for other people, because the record lists Mac, Windows and Linux only. Its licence is an Apache 2.0 variant with an attribution request, according to its review, and models carry their own licences.`,
+          `Skip it if you want a phone app or a web interface for other people, because the [README](https://github.com/janhq/jan) offers downloads for Windows, macOS and Linux only. The [LICENSE file](https://github.com/janhq/jan/blob/dev/LICENSE) is Apache 2.0 with an added request for attribution, and models carry their own licences.`,
         ],
       },
       pick_msty: {
         id: 'pick-msty',
         title: `${toolOf('msty').name}: Polished Desktop Chat for Local and Cloud Models`,
         content: [
-          `**Msty is a desktop chat app that puts local and cloud models in one window and can show two of them side by side with Split Chats.** It connects to Ollama, LM Studio and llama.cpp, and Knowledge Stacks let you chat with your own files. It runs on Mac, Windows and Linux.`,
+          `**Msty is a desktop chat app that puts local and cloud models in one window and can compare them side by side with Split Chats.** Knowledge Stacks let you ask questions about your own files. It runs on Mac, Windows and Linux.`,
           `${factsLine('msty', 'en', LABELS.en)}`,
-          `Skip it if you need open-source code, because the app is closed source. The free tier covers personal, non-commercial use and limits some features, and work use needs a paid licence, as its review explains.`,
+          `Skip it if you need open-source code or the right to redistribute the app: the maker’s [terms](https://msty.ai/terms) treat distributing the app without written pre-approval as misuse. The same terms allow the free tier for your own, private, non-commercial purposes, so work use calls for a paid licence, and some features are only in the paid tier.`,
         ],
       },
       pick_cherry_studio: {
@@ -570,25 +570,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cherry Studio is a free, AGPL-3.0 desktop app that adds agents, MCP tools and knowledge bases to a multi-provider chat.** It works with local models through Ollama and LM Studio and with many hosted providers. Desktop builds exist for Windows, Mac and Linux.`,
           `${factsLine('cherry-studio', 'en', LABELS.en)}`,
-          `Skip it if you want one plain chat window with no setup: its review points to a simpler app for that, and many features need configuration. It is a desktop app for one person, so for a shared server look at Open WebUI or LibreChat below.`,
+          `Skip it if you want one plain chat window: the [README](https://github.com/CherryHQ/cherry-studio) describes an AI workstation with agents, Skills, MCP servers and local knowledge bases, which is more than a simple chat needs. It is a desktop app for one person, so for a shared server look at Open WebUI or LibreChat below.`,
         ],
       },
       pick_ensu: {
         id: 'pick-ensu',
         title: `${toolOf('ensu').name}: Free Open-Source App for Phone and Computer`,
         content: [
-          `**Ensu is a free, open-source chat app from Ente Labs that runs downloaded language models on your phone or computer, without an account.** It runs on iPhone, Android, Mac, Windows and Linux, and it takes image input and local voice dictation. The source code is on GitHub under AGPL-3.0.`,
+          `**Ensu is a free, open-source chat app from Ente Labs that runs downloaded language models on your phone or computer, without an account.** According to the maker’s [FAQ](https://ente.com/help/ensu/faq/), it needs no Ente account and supports image attachments and voice dictation that is transcribed on the device. It runs on iPhone, Android, Mac, Windows and Linux, and its source code is in Ente’s [GitHub repository](https://github.com/ente-io/ente), which is labelled AGPL-3.0.`,
           `${factsLine('ensu', 'en', LABELS.en)}`,
-          `Skip it if you want a finished all-rounder today: the maker itself says it does not match ChatGPT or Claude Code, it has no web search, and chat sync is not switched on yet. The web version is experimental, and the models you download carry their own licences.`,
+          `Skip it if you want a finished all-rounder today: the maker’s [launch post](https://ente.com/blog/ensu/) says it is currently not as powerful as ChatGPT or Claude Code, and the FAQ says it has no web search and that encrypted chat sync is built but not enabled in the current release. The web version is experimental, and the models you download carry their own licences.`,
         ],
       },
       pick_chatbox: {
         id: 'pick-chatbox',
         title: `${toolOf('chatbox').name}: One Chat App on Desktop, Phone and the Web`,
         content: [
-          `**Chatbox is a free chat client with apps for Windows, Mac, Linux, iPhone, Android and the web.** It does not run a model itself: you connect your own API keys or a local server such as Ollama. Its README says GPLv3.`,
+          `**Chatbox is a free chat client with apps for Windows, Mac, Linux, iPhone, Android and the web.** It does not run a model itself: you connect your own API keys or a local server such as Ollama. Its [README](https://github.com/chatboxai/chatbox) says the Community Edition is open-sourced under GPLv3.`,
           `${factsLine('chatbox', 'en', LABELS.en)}`,
-          `Skip it if you want an app that downloads and runs a model by itself, because Chatbox needs a model server or a key. According to its review, its Terms of Service add conditions on modification and commercial use, and its separate hosted service, Chatbox AI, sends messages to the publisher’s servers.`,
+          `Skip it if you want an app that downloads and runs a model by itself, because Chatbox needs a model server or a key. The maker’s [Terms of Service](https://chatboxai.app/en/terms) add conditions on modifying the app and on some commercial uses, and its [Chatbox AI FAQ](https://chatboxai.app/help-center/chatbox-ai-service-faqs) says the separate hosted Chatbox AI service sends your messages to its servers.`,
         ],
       },
       pick_page_assist: {
@@ -597,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Page Assist is a free, MIT-licensed browser extension that adds a chat sidebar and a full-page chat interface for local models.** It works in Chrome, Firefox and Edge and connects to Ollama, Chrome’s built-in model or any OpenAI-compatible endpoint. Its main feature is asking questions about the web page you have open.`,
           `${factsLine('page-assist', 'en', LABELS.en)}`,
-          `Skip it if you want a stand-alone app: it needs a model source, usually Ollama on your computer, unless you use Chrome’s built-in model. According to its README, Opera and Arc get only the full-page chat interface, not the sidebar.`,
+          `Skip it if you want a stand-alone app: it needs a model source, usually Ollama on your computer, unless you use Chrome’s built-in model. According to its [README](https://github.com/n4ze3m/page-assist), Opera and Arc get only the full-page chat interface, not the sidebar.`,
         ],
       },
       pick_open_webui: {
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Open WebUI is a free, self-hosted chat interface that you open in a browser, in front of Ollama or any OpenAI-compatible API.** You install it with Docker or pip, or use its desktop app for Mac, Windows and Linux, and it has built-in document chat and multi-user support. Several people can use it from their own browsers.`,
           `${factsLine('open-webui', 'en', LABELS.en)}`,
-          `Skip it if you want a zero-setup desktop app for one person. It uses its own licence, which the record calls source-available with a branding clause, so read it before you rebrand or redistribute the app; LibreChat below is MIT-licensed.`,
+          `Skip it if you want a zero-setup desktop app for one person. It uses its own licence: the maker’s [licence page](https://docs.openwebui.com/license/) says versions from 0.6.6 add a branding clause and that the licence is not OSI-approved open source, so read it before you rebrand or redistribute the app. LibreChat below is MIT-licensed.`,
         ],
       },
       pick_librechat: {
@@ -615,7 +615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**LibreChat is a free, MIT-licensed chat platform that you host yourself with Docker and open in a browser.** It connects to local servers such as Ollama and to hosted providers, and it adds agents, MCP tools, file chat and sign-in options for several users. You can run it for yourself or give a team accounts.`,
           `${factsLine('librechat', 'en', LABELS.en)}`,
-          `Skip it if you do not want to run a server: it is self-hosted and the record lists the web only, with no desktop or phone app. Plan for a Docker setup and regular updates.`,
+          `Skip it if you do not want to run a server: you host it yourself, and the [README](https://github.com/danny-avila/LibreChat) bundles Docker Compose stacks for setup. Plan for a Docker setup and regular updates.`,
         ],
       },
       picksTable: {
@@ -633,7 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Decide who runs the model.** Jan, Msty and Ensu can download and run a model themselves, while Chatbox, Page Assist, Open WebUI and LibreChat mainly connect to a server such as Ollama or to a hosted API.`,
           `**Check where the model runs.** The Runs column shows Local or Hybrid, and a hybrid app can send your text to a hosted model.`,
           `**Compare the extras you care about.** Chatting with your own documents, MCP tools, agents, comparing two models side by side and sign-in for several users are in some apps and missing in others, so check the record before you install.`,
-          `**Check the licence, the setup and the update date.** Licences range from MIT to AGPL-3.0 and closed source, a server needs Docker and upkeep, and an app with no update for more than three months carries a warning on its directory tile and, for the picks, on this page.`,
+          `**Check the licence, the setup and the update date.** Licences range from MIT and AGPL-3.0 to a maker’s own terms, a server needs Docker and upkeep, and an app with no update for more than three months carries a warning on its directory tile and, for the picks, on this page.`,
         ],
       },
       allApps: {
@@ -648,7 +648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record. This page reads them from there, so it cannot disagree with the app’s review.`,
           `The picks follow each maker’s website, README or store listing. PromptQuorum did not run or benchmark these apps for this list, so it makes no claim about speed, answer quality or how large a model an app can handle.`,
-          `An app is only listed with its own PromptQuorum review. Apps with no dated update are shown without a date, never as “no update”. The category is large, so the list picks one app per need instead of ranking every app in the table; each pick has an update within the last three months.`,
+          `An app is only listed with its own PromptQuorum review. Apps with no dated update are shown without a date, never as “no update”. The category is large, so the list picks one app per need instead of ranking every app in the table. Each pick’s last update date is shown in its facts line and in the table’s Last update column, and an app with no update for more than three months carries a warning.`,
         ],
       },
       commonMistakes: {
@@ -670,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `What is the best local AI chat app?`, a: `For most people on a computer, Jan: it is free, open source and runs models on Mac, Windows and Linux. For local and cloud models in one window it is Msty, for a phone Ensu, and for a web interface on your own server Open WebUI or LibreChat. The right pick depends on where you want to chat and how much setup you accept.` },
           { q: `What is the difference between a local chat app and a model runner like Ollama?`, a: `A chat app is the window you type in, while a model runner such as Ollama loads the model and serves it to apps. Some chat apps include their own engine, like Jan, and clients such as Chatbox or Open WebUI connect to a runner. The [run-and-serve guide](/power-local-llm/local-llm-run-serve-compared) compares the runners.` },
           { q: `Which local AI chat apps work on a phone?`, a: `Ensu runs models on iPhone and Android, and the table also lists ${reviewLink('private-mind', 'en')}, ${reviewLink('off-grid-ai', 'en')}, ${reviewLink('layla', 'en')} and ${reviewLink('pocketpal-ai', 'en')}. Chatbox, ${reviewLink('conduit', 'en')} and ${reviewLink('reins', 'en')} connect a phone to a model on your own computer or server instead. The [iPhone](/power-local-llm/best-local-llm-apps-iphone) and [Android](/power-local-llm/best-local-llm-apps-android) lists compare phone apps in depth.` },
-          { q: `Which chat apps can I host for a team?`, a: `Open WebUI and LibreChat are web interfaces you host yourself, and both support several users. LibreChat is MIT-licensed, while Open WebUI uses its own source-available licence. The table also lists ${reviewLink('lobechat', 'en')}, ${reviewLink('libre-webui', 'en')} and ${reviewLink('lollms-webui', 'en')}; a server that several people reach needs a sign-in layer and regular updates.` },
+          { q: `Which chat apps can I host for a team?`, a: `Open WebUI and LibreChat are web interfaces you host yourself, and both support several users. LibreChat is MIT-licensed, while Open WebUI uses its own licence with a branding clause. The table also lists ${reviewLink('lobechat', 'en')}, ${reviewLink('libre-webui', 'en')} and ${reviewLink('lollms-webui', 'en')}; a server that several people reach needs a sign-in layer and regular updates.` },
           { q: `Can I chat with my own documents in a local chat app?`, a: `Some apps can. Msty offers Knowledge Stacks, Cherry Studio knowledge bases, Open WebUI built-in document chat and LibreChat file chat, and the table also lists ${reviewLink('anythingllm', 'en')}, which is built for document chat. [Local AI Chat With Your Data: Apps Compared](/power-local-llm/local-ai-chat-with-data-compared) goes deeper.` },
           { q: `Does a local AI chat app send my data anywhere?`, a: `It can. The Runs column shows Local or Hybrid, and a hybrid app can use a hosted model, which receives the text you send it, or cloud services for single features. Read the data section of the app’s review before you chat about private matters.` },
           { q: `Are local chat apps as good as ChatGPT?`, a: `The app is only the window, and the answers depend on the model you load. A local model is usually smaller than the largest hosted ones, so some answers will be weaker, and some apps have no web search. PromptQuorum did not benchmark any app for this list; [Local LLMs vs ChatGPT Plus](/local-llms/local-llms-vs-chatgpt-plus) compares the costs.` },
@@ -760,10 +760,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Welche ist die beste lokale KI-Chat-App?`,
         answer: `Das hängt davon ab, wo Sie chatten möchten und wie viel Einrichtung Sie in Kauf nehmen. Jan ist der Allround-Einstieg am Desktop, Msty und Cherry Studio bieten mehr Komfort und Funktionen, und Ensu führt Modelle auf dem Smartphone aus. Chatbox, Page Assist, Open WebUI und LibreChat verbinden sich meist mit einem Modellserver wie Ollama oder mit einem gehosteten Modell.`,
         bullets: [
-          `Desktop unter macOS, Windows oder Linux: Jan (kostenlos, Apache-2.0-Variante), Msty (Freemium, Closed Source), Cherry Studio (kostenlos, AGPL-3.0).`,
+          `Desktop unter macOS, Windows oder Linux: Jan (kostenlos, Apache-2.0-Variante), Msty (Freemium, kostenpflichtige Lizenz für die berufliche Nutzung), Cherry Studio (kostenlos, AGPL-3.0).`,
           `Smartphone und jedes Gerät: Ensu (kostenlos, AGPL-3.0) führt Modelle auf dem Smartphone aus; Chatbox (kostenlos, GPL-3.0) ist eine App für Desktop, Smartphone und Web.`,
           `Browser: Page Assist (kostenlos, MIT) ist eine Seitenleiste für Chrome, Firefox und Edge, die mit lokalen Modellen spricht.`,
-          `Eigener Server: Open WebUI (kostenlos, Source-available) und LibreChat (kostenlos, MIT) sind Weboberflächen für eine Person oder ein Team.`,
+          `Eigener Server: Open WebUI (kostenlos, eigene Lizenz mit Branding-Klausel) und LibreChat (kostenlos, MIT) sind Weboberflächen für eine Person oder ein Team.`,
         ],
       },
     },
@@ -821,18 +821,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-jan',
         title: `${toolOf('jan').name}: Kostenlose Open-Source-Desktop-App für den Einstieg`,
         content: [
-          `**Jan ist eine kostenlose Open-Source-Chat-App für den Desktop, die Modelle über eine eingebaute llama.cpp-Engine auf Ihrem eigenen Computer ausführt, mit optionalen Verbindungen zu Cloud-Anbietern.** Sie braucht kein Konto, lädt Modelle aus einem eingebauten Hub oder von Hugging Face und bietet außerdem einen lokalen API-Server und MCP-Unterstützung. Sie lässt sich unter Mac, Windows und Linux installieren.`,
+          `**Jan ist eine kostenlose Open-Source-Chat-App für den Desktop, die Modelle über eine eingebaute llama.cpp-Engine auf Ihrem eigenen Computer ausführt, mit optionalen Verbindungen zu Cloud-Anbietern.** Sie lädt Modelle aus ihrem eingebauten Hub oder von Hugging Face und bietet außerdem einen lokalen API-Server und MCP-Unterstützung. Laut [Schnellstart](https://docs.jan.ai/desktop/quickstart) des Herstellers brauchen lokale Modelle keinen API-Schlüssel, Cloud-Modelle dagegen schon.`,
           `${factsLine('jan', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine Smartphone-App oder eine Weboberfläche für andere wollen, denn der Eintrag nennt nur Mac, Windows und Linux. Laut Rezension ist die Lizenz eine Apache-2.0-Variante mit einer Bitte um Namensnennung, und Modelle haben eigene Lizenzen.`,
+          `Verzichten Sie darauf, wenn Sie eine Smartphone-App oder eine Weboberfläche für andere wollen, denn die [README](https://github.com/janhq/jan) bietet nur Downloads für Windows, macOS und Linux an. Die [LICENSE-Datei](https://github.com/janhq/jan/blob/dev/LICENSE) ist Apache 2.0 mit einer zusätzlichen Bitte um Namensnennung, und Modelle haben eigene Lizenzen.`,
         ],
       },
       pick_msty: {
         id: 'pick-msty',
         title: `${toolOf('msty').name}: Komfortable Desktop-Chat-App für lokale und Cloud-Modelle`,
         content: [
-          `**Msty ist eine Desktop-Chat-App, die lokale und Cloud-Modelle in einem Fenster vereint und zwei davon mit Split Chats nebeneinander zeigen kann.** Sie verbindet sich mit Ollama, LM Studio und llama.cpp, und mit Knowledge Stacks chatten Sie mit Ihren eigenen Dateien. Sie läuft unter Mac, Windows und Linux.`,
+          `**Msty ist eine Desktop-Chat-App, die lokale und Cloud-Modelle in einem Fenster vereint und mit Split Chats nebeneinander vergleichen kann.** Mit Knowledge Stacks stellen Sie Fragen zu Ihren eigenen Dateien. Sie läuft unter Mac, Windows und Linux.`,
           `${factsLine('msty', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie offenen Quellcode brauchen, denn die App ist Closed Source. Die kostenlose Stufe gilt für die private, nicht kommerzielle Nutzung und schränkt einige Funktionen ein; für die berufliche Nutzung ist laut Rezension eine kostenpflichtige Lizenz nötig.`,
+          `Verzichten Sie darauf, wenn Sie offenen Quellcode brauchen oder die App weitergeben wollen: Die [Nutzungsbedingungen](https://msty.ai/terms) des Herstellers werten die Weitergabe der App ohne vorherige schriftliche Zustimmung als Missbrauch. Dieselben Bedingungen erlauben die kostenlose Stufe für Ihre eigenen, privaten, nicht kommerziellen Zwecke; für die berufliche Nutzung ist daher eine kostenpflichtige Lizenz nötig, und einige Funktionen gibt es nur in der kostenpflichtigen Stufe.`,
         ],
       },
       pick_cherry_studio: {
@@ -841,25 +841,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cherry Studio ist eine kostenlose Desktop-App unter AGPL-3.0, die einem Chat mit mehreren Anbietern Agenten, MCP-Werkzeuge und Wissensdatenbanken hinzufügt.** Sie arbeitet über Ollama und LM Studio mit lokalen Modellen und mit vielen gehosteten Anbietern. Desktop-Versionen gibt es für Windows, Mac und Linux.`,
           `${factsLine('cherry-studio', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie ein einziges schlichtes Chatfenster ohne Einrichtung wollen: Die Rezension verweist dafür auf eine einfachere App, und viele Funktionen müssen konfiguriert werden. Es ist eine Desktop-App für eine Person; für einen gemeinsamen Server sehen Sie sich unten Open WebUI oder LibreChat an.`,
+          `Verzichten Sie darauf, wenn Sie ein einziges schlichtes Chatfenster wollen: Die [README](https://github.com/CherryHQ/cherry-studio) beschreibt eine KI-Arbeitsumgebung mit Agenten, Skills, MCP-Servern und lokalen Wissensdatenbanken, was über einen einfachen Chat hinausgeht. Es ist eine Desktop-App für eine Person; für einen gemeinsamen Server sehen Sie sich unten Open WebUI oder LibreChat an.`,
         ],
       },
       pick_ensu: {
         id: 'pick-ensu',
         title: `${toolOf('ensu').name}: Kostenlose Open-Source-App für Smartphone und Computer`,
         content: [
-          `**Ensu ist eine kostenlose Open-Source-Chat-App von Ente Labs, die heruntergeladene Sprachmodelle auf Ihrem Smartphone oder Computer ausführt, ohne Konto.** Sie läuft unter iPhone, Android, Mac, Windows und Linux und nimmt Bildeingaben und lokale Sprachdiktate entgegen. Der Quellcode liegt auf GitHub unter AGPL-3.0.`,
+          `**Ensu ist eine kostenlose Open-Source-Chat-App von Ente Labs, die heruntergeladene Sprachmodelle auf Ihrem Smartphone oder Computer ausführt, ohne Konto.** Laut [FAQ](https://ente.com/help/ensu/faq/) des Herstellers braucht sie kein Ente-Konto und unterstützt Bildanhänge sowie Sprachdiktat, das auf dem Gerät transkribiert wird. Sie läuft unter iPhone, Android, Mac, Windows und Linux, und ihr Quellcode liegt im [GitHub-Repository](https://github.com/ente-io/ente) von Ente, das als AGPL-3.0 gekennzeichnet ist.`,
           `${factsLine('ensu', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie heute einen fertigen Allrounder wollen: Laut Hersteller ist sie nicht so leistungsfähig wie ChatGPT oder Claude Code, hat keine Websuche, und die Chat-Synchronisierung ist noch nicht eingeschaltet. Die Webversion ist experimentell, und heruntergeladene Modelle haben eigene Lizenzen.`,
+          `Verzichten Sie darauf, wenn Sie heute einen fertigen Allrounder wollen: Laut [Ankündigung](https://ente.com/blog/ensu/) des Herstellers ist sie derzeit nicht so leistungsfähig wie ChatGPT oder Claude Code, und laut FAQ hat sie keine Websuche; die verschlüsselte Chat-Synchronisierung ist entwickelt, aber in der aktuellen Version nicht aktiviert. Die Webversion ist experimentell, und heruntergeladene Modelle haben eigene Lizenzen.`,
         ],
       },
       pick_chatbox: {
         id: 'pick-chatbox',
         title: `${toolOf('chatbox').name}: Eine Chat-App für Desktop, Smartphone und Web`,
         content: [
-          `**Chatbox ist ein kostenloser Chat-Client mit Apps für Windows, Mac, Linux, iPhone, Android und das Web.** Er führt selbst kein Modell aus: Sie verbinden Ihre eigenen API-Schlüssel oder einen lokalen Server wie Ollama. Laut README steht er unter GPLv3.`,
+          `**Chatbox ist ein kostenloser Chat-Client mit Apps für Windows, Mac, Linux, iPhone, Android und das Web.** Er führt selbst kein Modell aus: Sie verbinden Ihre eigenen API-Schlüssel oder einen lokalen Server wie Ollama. Laut [README](https://github.com/chatboxai/chatbox) steht die Community-Edition unter GPLv3.`,
           `${factsLine('chatbox', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine App wollen, die ein Modell selbst herunterlädt und ausführt, denn Chatbox braucht einen Modellserver oder einen Schlüssel. Laut Rezension knüpfen die Nutzungsbedingungen Änderungen und kommerzielle Nutzung an Bedingungen, und der separate gehostete Dienst Chatbox AI sendet Nachrichten an die Server des Herausgebers.`,
+          `Verzichten Sie darauf, wenn Sie eine App wollen, die ein Modell selbst herunterlädt und ausführt, denn Chatbox braucht einen Modellserver oder einen Schlüssel. Die [Nutzungsbedingungen](https://chatboxai.app/en/terms) des Herstellers knüpfen Änderungen an der App und einige kommerzielle Nutzungen an Bedingungen, und laut [Chatbox-AI-FAQ](https://chatboxai.app/help-center/chatbox-ai-service-faqs) sendet der separate gehostete Dienst Chatbox AI Ihre Nachrichten an seine Server.`,
         ],
       },
       pick_page_assist: {
@@ -868,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Page Assist ist eine kostenlose Browser-Erweiterung unter MIT-Lizenz, die eine Chat-Seitenleiste und eine ganzseitige Chat-Oberfläche für lokale Modelle hinzufügt.** Sie funktioniert in Chrome, Firefox und Edge und verbindet sich mit Ollama, dem eingebauten Modell von Chrome oder jedem OpenAI-kompatiblen Endpunkt. Ihre Hauptfunktion: Fragen zu der Webseite stellen, die Sie gerade geöffnet haben.`,
           `${factsLine('page-assist', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine eigenständige App wollen: Sie braucht eine Modellquelle, meist Ollama auf Ihrem Computer, es sei denn, Sie nutzen das eingebaute Modell von Chrome. Laut README erhalten Opera und Arc nur die ganzseitige Chat-Oberfläche, nicht die Seitenleiste.`,
+          `Verzichten Sie darauf, wenn Sie eine eigenständige App wollen: Sie braucht eine Modellquelle, meist Ollama auf Ihrem Computer, es sei denn, Sie nutzen das eingebaute Modell von Chrome. Laut [README](https://github.com/n4ze3m/page-assist) erhalten Opera und Arc nur die ganzseitige Chat-Oberfläche, nicht die Seitenleiste.`,
         ],
       },
       pick_open_webui: {
@@ -877,7 +877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Open WebUI ist eine kostenlose, selbst gehostete Chat-Oberfläche, die Sie im Browser öffnen, vor Ollama oder jeder OpenAI-kompatiblen API.** Sie installieren sie mit Docker oder pip oder nutzen die Desktop-App für Mac, Windows und Linux; eingebaute Dokumenten-Chats und Mehrbenutzerbetrieb sind dabei. Mehrere Personen können sie aus ihren eigenen Browsern nutzen.`,
           `${factsLine('open-webui', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine Desktop-App für eine Person ohne Einrichtung wollen. Sie steht unter einer eigenen Lizenz, die der Eintrag als Source-available mit Branding-Klausel beschreibt; lesen Sie sie, bevor Sie die App umbenennen oder weitergeben. LibreChat unten steht unter MIT-Lizenz.`,
+          `Verzichten Sie darauf, wenn Sie eine Desktop-App für eine Person ohne Einrichtung wollen. Sie steht unter einer eigenen Lizenz: Laut [Lizenzseite](https://docs.openwebui.com/license/) des Herstellers kommt ab Version 0.6.6 eine Branding-Klausel hinzu, und die Lizenz ist keine von der OSI anerkannte Open-Source-Lizenz; lesen Sie sie, bevor Sie die App umbenennen oder weitergeben. LibreChat unten steht unter MIT-Lizenz.`,
         ],
       },
       pick_librechat: {
@@ -886,7 +886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**LibreChat ist eine kostenlose Chat-Plattform unter MIT-Lizenz, die Sie selbst mit Docker hosten und im Browser öffnen.** Sie verbindet sich mit lokalen Servern wie Ollama und mit gehosteten Anbietern und ergänzt Agenten, MCP-Werkzeuge, Datei-Chat und Anmeldeoptionen für mehrere Nutzer. Sie können sie für sich allein betreiben oder einem Team Konten geben.`,
           `${factsLine('librechat', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie keinen Server betreiben möchten: Sie wird selbst gehostet, und der Eintrag nennt nur das Web, ohne Desktop- oder Smartphone-App. Planen Sie eine Docker-Einrichtung und regelmäßige Updates ein.`,
+          `Verzichten Sie darauf, wenn Sie keinen Server betreiben möchten: Sie hosten sie selbst, und die [README](https://github.com/danny-avila/LibreChat) liefert Docker-Compose-Stacks für die Einrichtung mit. Planen Sie eine Docker-Einrichtung und regelmäßige Updates ein.`,
         ],
       },
       picksTable: {
@@ -904,7 +904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Entscheiden Sie, wer das Modell ausführt.** Jan, Msty und Ensu können ein Modell selbst herunterladen und ausführen, während Chatbox, Page Assist, Open WebUI und LibreChat sich vor allem mit einem Server wie Ollama oder mit einer gehosteten API verbinden.`,
           `**Prüfen Sie, wo das Modell läuft.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; eine hybride App kann Ihren Text an ein gehostetes Modell senden.`,
           `**Vergleichen Sie die Extras, die Ihnen wichtig sind.** Chat mit eigenen Dokumenten, MCP-Werkzeuge, Agenten, zwei Modelle nebeneinander und Anmeldung für mehrere Nutzer gibt es in manchen Apps und in anderen nicht; prüfen Sie den Eintrag, bevor Sie installieren.`,
-          `**Prüfen Sie Lizenz, Einrichtung und Update-Datum.** Die Lizenzen reichen von MIT über AGPL-3.0 bis Closed Source, ein Server braucht Docker und Pflege, und eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichnis-Kachel und, bei den Empfehlungen, auch auf dieser Seite.`,
+          `**Prüfen Sie Lizenz, Einrichtung und Update-Datum.** Die Lizenzen reichen von MIT und AGPL-3.0 bis zu eigenen Bedingungen des Herstellers, ein Server braucht Docker und Pflege, und eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichnis-Kachel und, bei den Empfehlungen, auch auf dieser Seite.`,
         ],
       },
       allApps: {
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der App-Rezension daher nicht widersprechen.`,
           `Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage zu Geschwindigkeit, Antwortqualität oder dazu, wie große Modelle eine App verarbeiten kann.`,
-          `Eine App erscheint nur mit eigener PromptQuorum-Rezension. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“. Die Kategorie ist groß; die Liste wählt deshalb eine App pro Bedarf, statt jede App der Tabelle zu bewerten, und jede Empfehlung hat ein Update innerhalb der letzten drei Monate.`,
+          `Eine App erscheint nur mit eigener PromptQuorum-Rezension. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“. Die Kategorie ist groß; die Liste wählt deshalb eine App pro Bedarf, statt jede App der Tabelle zu bewerten. Das Datum des letzten Updates jeder Empfehlung steht in ihrer Angabenzeile und in der Spalte „Letztes Update“ der Tabelle, und eine App ohne Update seit mehr als drei Monaten trägt eine Warnung.`,
         ],
       },
       commonMistakes: {
@@ -941,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Welche ist die beste lokale KI-Chat-App?`, a: `Für die meisten Menschen am Computer ist es Jan: kostenlos, Open Source und lauffähig unter Mac, Windows und Linux. Für lokale und Cloud-Modelle in einem Fenster ist es Msty, für das Smartphone Ensu und für eine Weboberfläche auf dem eigenen Server Open WebUI oder LibreChat. Die richtige Wahl hängt davon ab, wo Sie chatten möchten und wie viel Einrichtung Sie in Kauf nehmen.` },
           { q: `Was ist der Unterschied zwischen einer lokalen Chat-App und einem Modell-Runner wie Ollama?`, a: `Eine Chat-App ist das Fenster, in das Sie tippen; ein Modell-Runner wie Ollama lädt das Modell und stellt es Apps bereit. Manche Chat-Apps bringen eine eigene Engine mit, etwa Jan, und Clients wie Chatbox oder Open WebUI verbinden sich mit einem Runner. Der [Leitfaden zum Ausführen und Bereitstellen](/de/power-local-llm/local-llm-run-serve-compared) vergleicht die Runner.` },
           { q: `Welche lokalen KI-Chat-Apps laufen auf dem Smartphone?`, a: `Ensu führt Modelle unter iPhone und Android aus, und die Tabelle führt außerdem ${reviewLink('private-mind', 'de')}, ${reviewLink('off-grid-ai', 'de')}, ${reviewLink('layla', 'de')} und ${reviewLink('pocketpal-ai', 'de')} auf. Chatbox, ${reviewLink('conduit', 'de')} und ${reviewLink('reins', 'de')} verbinden ein Smartphone dagegen mit einem Modell auf Ihrem eigenen Computer oder Server. Die Listen für [iPhone](/de/power-local-llm/best-local-llm-apps-iphone) und [Android](/de/power-local-llm/best-local-llm-apps-android) vergleichen Smartphone-Apps ausführlich.` },
-          { q: `Welche Chat-Apps kann ich für ein Team selbst hosten?`, a: `Open WebUI und LibreChat sind Weboberflächen, die Sie selbst hosten, und beide unterstützen mehrere Nutzer. LibreChat steht unter MIT-Lizenz, Open WebUI unter einer eigenen Source-available-Lizenz. Die Tabelle führt außerdem ${reviewLink('lobechat', 'de')}, ${reviewLink('libre-webui', 'de')} und ${reviewLink('lollms-webui', 'de')} auf; ein Server, den mehrere Personen erreichen, braucht eine Anmeldeschicht und regelmäßige Updates.` },
+          { q: `Welche Chat-Apps kann ich für ein Team selbst hosten?`, a: `Open WebUI und LibreChat sind Weboberflächen, die Sie selbst hosten, und beide unterstützen mehrere Nutzer. LibreChat steht unter MIT-Lizenz, Open WebUI unter einer eigenen Lizenz mit Branding-Klausel. Die Tabelle führt außerdem ${reviewLink('lobechat', 'de')}, ${reviewLink('libre-webui', 'de')} und ${reviewLink('lollms-webui', 'de')} auf; ein Server, den mehrere Personen erreichen, braucht eine Anmeldeschicht und regelmäßige Updates.` },
           { q: `Kann ich in einer lokalen Chat-App mit meinen eigenen Dokumenten chatten?`, a: `Manche Apps können das. Msty bietet Knowledge Stacks, Cherry Studio Wissensdatenbanken, Open WebUI eingebaute Dokumenten-Chats und LibreChat Datei-Chat; die Tabelle führt außerdem ${reviewLink('anythingllm', 'de')} auf, das für Dokumenten-Chat gebaut ist. [Lokale KI: Chat mit Ihren Daten im Vergleich](/de/power-local-llm/local-ai-chat-with-data-compared) geht tiefer.` },
           { q: `Schickt eine lokale KI-Chat-App meine Daten irgendwohin?`, a: `Das kann vorkommen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann ein gehostetes Modell nutzen, das den gesendeten Text erhält, oder Cloud-Dienste für einzelne Funktionen. Lesen Sie den Datenabschnitt in der Rezension der App, bevor Sie über Privates chatten.` },
           { q: `Sind lokale Chat-Apps so gut wie ChatGPT?`, a: `Die App ist nur das Fenster; die Antworten hängen vom geladenen Modell ab. Ein lokales Modell ist meist kleiner als die größten gehosteten, daher fallen manche Antworten schwächer aus, und manche Apps haben keine Websuche. PromptQuorum hat keine App für diese Liste gemessen; [Lokale LLMs vs. ChatGPT Plus](/de/local-llms/local-llms-vs-chatgpt-plus) vergleicht die Kosten.` },
@@ -1031,10 +1031,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Quelle est la meilleure application de chat IA locale ?`,
         answer: `Cela dépend de l’endroit où vous voulez discuter et du temps de configuration que vous acceptez. Jan est le point de départ polyvalent sur ordinateur, Msty et Cherry Studio apportent du confort et des fonctions, et Ensu exécute des modèles sur un téléphone. Chatbox, Page Assist, Open WebUI et LibreChat se connectent surtout à un serveur de modèles comme Ollama ou à un modèle hébergé.`,
         bullets: [
-          `Ordinateur sous Mac, Windows ou Linux : Jan (gratuit, variante d’Apache 2.0), Msty (freemium, code fermé), Cherry Studio (gratuit, AGPL-3.0).`,
+          `Ordinateur sous Mac, Windows ou Linux : Jan (gratuit, variante d’Apache 2.0), Msty (freemium, licence payante pour un usage professionnel), Cherry Studio (gratuit, AGPL-3.0).`,
           `Téléphone et tous les appareils : Ensu (gratuit, AGPL-3.0) exécute des modèles sur le téléphone ; Chatbox (gratuit, GPL-3.0) est une appli pour ordinateur, téléphone et web.`,
           `Navigateur : Page Assist (gratuit, MIT) est une barre latérale pour Chrome, Firefox et Edge qui dialogue avec des modèles locaux.`,
-          `Votre propre serveur : Open WebUI (gratuit, code disponible) et LibreChat (gratuit, MIT) sont des interfaces web pour une personne ou une équipe.`,
+          `Votre propre serveur : Open WebUI (gratuit, licence propre avec clause de marque) et LibreChat (gratuit, MIT) sont des interfaces web pour une personne ou une équipe.`,
         ],
       },
     },
@@ -1092,18 +1092,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-jan',
         title: `${toolOf('jan').name}: Appli de bureau gratuite et open source pour débuter`,
         content: [
-          `**Jan est une appli de chat de bureau gratuite et open source qui exécute des modèles sur votre propre ordinateur grâce à un moteur llama.cpp intégré, avec des connexions facultatives à des fournisseurs cloud.** Elle ne demande aucun compte, télécharge les modèles depuis un catalogue intégré ou depuis Hugging Face, et propose aussi un serveur d’API local et la prise en charge de MCP. Elle s’installe sur Mac, Windows et Linux.`,
+          `**Jan est une appli de chat de bureau gratuite et open source qui exécute des modèles sur votre propre ordinateur grâce à un moteur llama.cpp intégré, avec des connexions facultatives à des fournisseurs cloud.** Elle télécharge les modèles depuis son Hub intégré ou depuis Hugging Face, et propose aussi un serveur d’API local et la prise en charge de MCP. Selon le [guide de démarrage](https://docs.jan.ai/desktop/quickstart) de l’éditeur, les modèles locaux n’ont pas besoin de clé d’API, contrairement aux modèles cloud.`,
           `${factsLine('jan', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une appli pour téléphone ou une interface web pour d’autres personnes : la fiche ne mentionne que Mac, Windows et Linux. Selon son avis, sa licence est une variante d’Apache 2.0 avec une demande de mention, et les modèles ont leurs propres licences.`,
+          `Passez votre chemin si vous voulez une appli pour téléphone ou une interface web pour d’autres personnes : le [README](https://github.com/janhq/jan) ne propose des téléchargements que pour Windows, macOS et Linux. Le [fichier LICENSE](https://github.com/janhq/jan/blob/dev/LICENSE) est Apache 2.0 avec une demande de mention ajoutée, et les modèles ont leurs propres licences.`,
         ],
       },
       pick_msty: {
         id: 'pick-msty',
         title: `${toolOf('msty').name}: Chat de bureau soigné pour modèles locaux et cloud`,
         content: [
-          `**Msty est une appli de chat de bureau qui réunit modèles locaux et cloud dans une seule fenêtre et peut en afficher deux côte à côte avec Split Chats.** Elle se connecte à Ollama, LM Studio et llama.cpp, et les Knowledge Stacks permettent de discuter avec vos propres fichiers. Elle fonctionne sur Mac, Windows et Linux.`,
+          `**Msty est une appli de chat de bureau qui réunit modèles locaux et cloud dans une seule fenêtre et permet de les comparer côte à côte avec Split Chats.** Les Knowledge Stacks permettent de poser des questions sur vos propres fichiers. Elle fonctionne sur Mac, Windows et Linux.`,
           `${factsLine('msty', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous exigez un code source ouvert : l’appli est à code fermé. L’offre gratuite couvre l’usage personnel non commercial et limite certaines fonctions ; un usage professionnel demande une licence payante, comme l’explique son avis.`,
+          `Passez votre chemin si vous exigez un code source ouvert ou le droit de redistribuer l’appli : les [conditions](https://msty.ai/terms) de l’éditeur considèrent la distribution de l’appli sans accord écrit préalable comme un abus. Les mêmes conditions autorisent l’offre gratuite pour vos propres usages privés et non commerciaux ; un usage professionnel demande donc une licence payante, et certaines fonctions n’existent que dans l’offre payante.`,
         ],
       },
       pick_cherry_studio: {
@@ -1112,25 +1112,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cherry Studio est une appli de bureau gratuite sous AGPL-3.0 qui ajoute des agents, des outils MCP et des bases de connaissances à un chat multi-fournisseurs.** Elle fonctionne avec des modèles locaux via Ollama et LM Studio, et avec de nombreux fournisseurs hébergés. Des versions de bureau existent pour Windows, Mac et Linux.`,
           `${factsLine('cherry-studio', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une simple fenêtre de chat sans configuration : son avis oriente vers une appli plus simple pour cela, et beaucoup de fonctions demandent un réglage. C’est une appli de bureau pour une personne ; pour un serveur partagé, voyez Open WebUI ou LibreChat plus bas.`,
+          `Passez votre chemin si vous voulez une simple fenêtre de chat : le [README](https://github.com/CherryHQ/cherry-studio) décrit une station de travail d’IA avec agents, Skills, serveurs MCP et bases de connaissances locales, ce qui dépasse un simple chat. C’est une appli de bureau pour une personne ; pour un serveur partagé, voyez Open WebUI ou LibreChat plus bas.`,
         ],
       },
       pick_ensu: {
         id: 'pick-ensu',
         title: `${toolOf('ensu').name}: Appli gratuite et open source pour téléphone et ordinateur`,
         content: [
-          `**Ensu est une appli de chat gratuite et open source d’Ente Labs qui exécute des modèles de langage téléchargés sur votre téléphone ou votre ordinateur, sans compte.** Elle fonctionne sur iPhone, Android, Mac, Windows et Linux, et accepte les images et la dictée vocale locale. Le code source est sur GitHub sous AGPL-3.0.`,
+          `**Ensu est une appli de chat gratuite et open source d’Ente Labs qui exécute des modèles de langage téléchargés sur votre téléphone ou votre ordinateur, sans compte.** Selon la [FAQ](https://ente.com/help/ensu/faq/) de l’éditeur, elle ne demande pas de compte Ente et accepte les pièces jointes d’images ainsi que la dictée vocale, transcrite sur l’appareil. Elle fonctionne sur iPhone, Android, Mac, Windows et Linux, et son code source se trouve dans le [dépôt GitHub](https://github.com/ente-io/ente) d’Ente, étiqueté AGPL-3.0.`,
           `${factsLine('ensu', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez dès aujourd’hui un outil polyvalent et abouti : l’éditeur dit lui-même qu’elle n’est pas aussi puissante que ChatGPT ou Claude Code, qu’elle n’a pas de recherche web et que la synchronisation des chats n’est pas encore activée. La version web est expérimentale, et les modèles téléchargés ont leurs propres licences.`,
+          `Passez votre chemin si vous voulez dès aujourd’hui un outil polyvalent et abouti : l’[article de lancement](https://ente.com/blog/ensu/) de l’éditeur indique qu’elle n’est pour l’instant pas aussi puissante que ChatGPT ou Claude Code, et la FAQ précise qu’elle n’a pas de recherche web et que la synchronisation chiffrée des chats est développée mais pas activée dans la version actuelle. La version web est expérimentale, et les modèles téléchargés ont leurs propres licences.`,
         ],
       },
       pick_chatbox: {
         id: 'pick-chatbox',
         title: `${toolOf('chatbox').name}: Une appli de chat pour ordinateur, téléphone et web`,
         content: [
-          `**Chatbox est un client de chat gratuit avec des applis pour Windows, Mac, Linux, iPhone, Android et le web.** Il n’exécute pas de modèle lui-même : vous connectez vos propres clés d’API ou un serveur local comme Ollama. Son README indique la licence GPLv3.`,
+          `**Chatbox est un client de chat gratuit avec des applis pour Windows, Mac, Linux, iPhone, Android et le web.** Il n’exécute pas de modèle lui-même : vous connectez vos propres clés d’API ou un serveur local comme Ollama. Son [README](https://github.com/chatboxai/chatbox) indique que l’édition communautaire est publiée sous GPLv3.`,
           `${factsLine('chatbox', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une appli qui télécharge et exécute elle-même un modèle : Chatbox demande un serveur de modèles ou une clé. Selon son avis, ses conditions d’utilisation ajoutent des conditions sur la modification et l’usage commercial, et son service hébergé distinct, Chatbox AI, envoie les messages aux serveurs de l’éditeur.`,
+          `Passez votre chemin si vous voulez une appli qui télécharge et exécute elle-même un modèle : Chatbox demande un serveur de modèles ou une clé. Les [conditions d’utilisation](https://chatboxai.app/en/terms) de l’éditeur ajoutent des conditions sur la modification de l’appli et sur certains usages commerciaux, et sa [FAQ Chatbox AI](https://chatboxai.app/help-center/chatbox-ai-service-faqs) indique que le service hébergé distinct Chatbox AI envoie vos messages à ses serveurs.`,
         ],
       },
       pick_page_assist: {
@@ -1139,7 +1139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Page Assist est une extension de navigateur gratuite sous licence MIT qui ajoute une barre latérale de chat et une interface de chat en pleine page pour les modèles locaux.** Elle fonctionne dans Chrome, Firefox et Edge et se connecte à Ollama, au modèle intégré de Chrome ou à tout point d’accès compatible OpenAI. Sa fonction principale : poser des questions sur la page web que vous avez ouverte.`,
           `${factsLine('page-assist', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une appli autonome : il lui faut une source de modèle, le plus souvent Ollama sur votre ordinateur, sauf si vous utilisez le modèle intégré de Chrome. Selon son README, Opera et Arc n’obtiennent que l’interface en pleine page, pas la barre latérale.`,
+          `Passez votre chemin si vous voulez une appli autonome : il lui faut une source de modèle, le plus souvent Ollama sur votre ordinateur, sauf si vous utilisez le modèle intégré de Chrome. Selon son [README](https://github.com/n4ze3m/page-assist), Opera et Arc n’obtiennent que l’interface en pleine page, pas la barre latérale.`,
         ],
       },
       pick_open_webui: {
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Open WebUI est une interface de chat gratuite et auto-hébergée que vous ouvrez dans un navigateur, devant Ollama ou toute API compatible OpenAI.** Vous l’installez avec Docker ou pip, ou vous utilisez son appli de bureau pour Mac, Windows et Linux ; le chat avec des documents et le mode multi-utilisateur sont intégrés. Plusieurs personnes peuvent s’en servir depuis leur propre navigateur.`,
           `${factsLine('open-webui', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une appli de bureau sans configuration pour une seule personne. Elle utilise sa propre licence, que la fiche décrit comme à code disponible avec une clause de marque ; lisez-la avant de rebaptiser ou de redistribuer l’appli. LibreChat, plus bas, est sous licence MIT.`,
+          `Passez votre chemin si vous voulez une appli de bureau sans configuration pour une seule personne. Elle utilise sa propre licence : la [page de licence](https://docs.openwebui.com/license/) de l’éditeur indique que les versions à partir de la 0.6.6 ajoutent une clause de marque et que la licence n’est pas une licence open source approuvée par l’OSI ; lisez-la avant de rebaptiser ou de redistribuer l’appli. LibreChat, plus bas, est sous licence MIT.`,
         ],
       },
       pick_librechat: {
@@ -1157,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**LibreChat est une plateforme de chat gratuite sous licence MIT que vous hébergez vous-même avec Docker et ouvrez dans un navigateur.** Elle se connecte à des serveurs locaux comme Ollama et à des fournisseurs hébergés, et ajoute des agents, des outils MCP, le chat avec des fichiers et des options de connexion pour plusieurs utilisateurs. Vous pouvez la faire tourner pour vous seul ou ouvrir des comptes à une équipe.`,
           `${factsLine('librechat', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous ne voulez pas gérer de serveur : elle est auto-hébergée et la fiche ne mentionne que le web, sans appli de bureau ni de téléphone. Prévoyez une installation Docker et des mises à jour régulières.`,
+          `Passez votre chemin si vous ne voulez pas gérer de serveur : vous l’hébergez vous-même, et le [README](https://github.com/danny-avila/LibreChat) fournit des piles Docker Compose pour l’installation. Prévoyez une installation Docker et des mises à jour régulières.`,
         ],
       },
       picksTable: {
@@ -1175,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Décidez qui exécute le modèle.** Jan, Msty et Ensu peuvent télécharger et exécuter un modèle eux-mêmes, tandis que Chatbox, Page Assist, Open WebUI et LibreChat se connectent surtout à un serveur comme Ollama ou à une API hébergée.`,
           `**Vérifiez où tourne le modèle.** La colonne « Exécution » indique Local ou Hybride ; une appli hybride peut envoyer votre texte à un modèle hébergé.`,
           `**Comparez les extras qui comptent pour vous.** Le chat avec vos documents, les outils MCP, les agents, deux modèles côte à côte et la connexion de plusieurs utilisateurs existent dans certaines applis et pas dans d’autres ; consultez la fiche avant d’installer.`,
-          `**Vérifiez la licence, la configuration et la date de mise à jour.** Les licences vont de MIT à AGPL-3.0 et au code fermé, un serveur demande Docker et de l’entretien, et une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette du répertoire et, pour les choix, sur cette page.`,
+          `**Vérifiez la licence, la configuration et la date de mise à jour.** Les licences vont de MIT et AGPL-3.0 aux conditions propres à un éditeur, un serveur demande Docker et de l’entretien, et une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette du répertoire et, pour les choix, sur cette page.`,
         ],
       },
       allApps: {
@@ -1190,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit, donc elle ne peut pas contredire l’avis de l’application.`,
           `Les choix s’appuient sur le site web, le README ou la fiche de boutique de chaque éditeur. PromptQuorum n’a pas exécuté ni mesuré ces applications pour cette liste et ne dit donc rien de la vitesse, de la qualité des réponses ou de la taille de modèle qu’une appli peut gérer.`,
-          `Une application n’apparaît qu’avec son propre avis PromptQuorum. Les applis sans mise à jour datée sont montrées sans date, jamais comme « sans mise à jour ». La catégorie est vaste : la liste retient une appli par besoin au lieu de classer toutes celles du tableau, et chaque choix a reçu une mise à jour au cours des trois derniers mois.`,
+          `Une application n’apparaît qu’avec son propre avis PromptQuorum. Les applis sans mise à jour datée sont montrées sans date, jamais comme « sans mise à jour ». La catégorie est vaste : la liste retient une appli par besoin au lieu de classer toutes celles du tableau. La date de dernière mise à jour de chaque choix figure dans sa ligne d’informations et dans la colonne « Dernière mise à jour » du tableau, et une application sans mise à jour depuis plus de trois mois porte un avertissement.`,
         ],
       },
       commonMistakes: {
@@ -1212,7 +1212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quelle est la meilleure application de chat IA locale ?`, a: `Pour la plupart des gens sur ordinateur, c’est Jan : gratuite, open source et disponible sur Mac, Windows et Linux. Pour des modèles locaux et cloud dans une seule fenêtre, c’est Msty ; pour un téléphone, Ensu ; pour une interface web sur votre propre serveur, Open WebUI ou LibreChat. Le bon choix dépend de l’endroit où vous voulez discuter et du temps de configuration que vous acceptez.` },
           { q: `Quelle différence entre une appli de chat locale et un moteur de modèles comme Ollama ?`, a: `Une appli de chat est la fenêtre où vous écrivez, alors qu’un moteur de modèles comme Ollama charge le modèle et le met à disposition des applis. Certaines applis de chat embarquent leur propre moteur, comme Jan, et des clients comme Chatbox ou Open WebUI se connectent à un moteur. Le [guide pour exécuter et servir des modèles](/fr/power-local-llm/local-llm-run-serve-compared) compare ces moteurs.` },
           { q: `Quelles applis de chat IA locale fonctionnent sur un téléphone ?`, a: `Ensu exécute des modèles sur iPhone et Android, et le tableau présente aussi ${reviewLink('private-mind', 'fr')}, ${reviewLink('off-grid-ai', 'fr')}, ${reviewLink('layla', 'fr')} et ${reviewLink('pocketpal-ai', 'fr')}. Chatbox, ${reviewLink('conduit', 'fr')} et ${reviewLink('reins', 'fr')} relient plutôt un téléphone à un modèle sur votre propre ordinateur ou serveur. Les listes [iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) et [Android](/fr/power-local-llm/best-local-llm-apps-android) comparent les applis pour téléphone en détail.` },
-          { q: `Quelles applis de chat puis-je héberger pour une équipe ?`, a: `Open WebUI et LibreChat sont des interfaces web que vous hébergez vous-même, et toutes deux gèrent plusieurs utilisateurs. LibreChat est sous licence MIT, tandis qu’Open WebUI utilise sa propre licence à code disponible. Le tableau présente aussi ${reviewLink('lobechat', 'fr')}, ${reviewLink('libre-webui', 'fr')} et ${reviewLink('lollms-webui', 'fr')} ; un serveur accessible à plusieurs personnes demande une couche de connexion et des mises à jour régulières.` },
+          { q: `Quelles applis de chat puis-je héberger pour une équipe ?`, a: `Open WebUI et LibreChat sont des interfaces web que vous hébergez vous-même, et toutes deux gèrent plusieurs utilisateurs. LibreChat est sous licence MIT, tandis qu’Open WebUI utilise sa propre licence avec clause de marque. Le tableau présente aussi ${reviewLink('lobechat', 'fr')}, ${reviewLink('libre-webui', 'fr')} et ${reviewLink('lollms-webui', 'fr')} ; un serveur accessible à plusieurs personnes demande une couche de connexion et des mises à jour régulières.` },
           { q: `Puis-je discuter avec mes propres documents dans une appli de chat locale ?`, a: `Certaines applis le permettent. Msty propose des Knowledge Stacks, Cherry Studio des bases de connaissances, Open WebUI le chat avec des documents intégré et LibreChat le chat avec des fichiers ; le tableau présente aussi ${reviewLink('anythingllm', 'fr')}, conçue pour discuter avec des documents. [Discuter avec vos données en IA locale : applis comparées](/fr/power-local-llm/local-ai-chat-with-data-compared) va plus loin.` },
           { q: `Une appli de chat IA locale envoie-t-elle mes données quelque part ?`, a: `Cela peut arriver. La colonne « Exécution » indique Local ou Hybride, et une appli hybride peut utiliser un modèle hébergé, qui reçoit le texte envoyé, ou des services cloud pour certaines fonctions. Lisez la section sur les données de l’avis de l’application avant de discuter de sujets privés.` },
           { q: `Les applis de chat locales valent-elles ChatGPT ?`, a: `L’appli n’est que la fenêtre ; les réponses dépendent du modèle chargé. Un modèle local est généralement plus petit que les plus gros modèles hébergés, donc certaines réponses seront plus faibles, et certaines applis n’ont pas de recherche web. PromptQuorum n’a mesuré aucune appli pour cette liste ; [LLM locaux et ChatGPT Plus](/fr/local-llms/local-llms-vs-chatgpt-plus) compare les coûts.` },
@@ -1302,10 +1302,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `ローカルAIチャットアプリのおすすめはどれですか。`,
         answer: `どこでチャットしたいか、どこまで設定の手間を許容できるかで変わります。Jan はパソコン向けの定番の入り口で、Msty と Cherry Studio は使いやすさと機能が加わり、Ensu はスマホ上でモデルを動かします。Chatbox、Page Assist、Open WebUI、LibreChat は、主に Ollama などのモデルサーバーかホスト型モデルにつなぎます。`,
         bullets: [
-          `Mac・Windows・Linux のデスクトップ：Jan（無料、Apache 2.0の変種）、Msty（フリーミアム、クローズドソース）、Cherry Studio（無料、AGPL-3.0）。`,
+          `Mac・Windows・Linux のデスクトップ：Jan（無料、Apache 2.0の変種）、Msty（フリーミアム、仕事での利用は有料ライセンス）、Cherry Studio（無料、AGPL-3.0）。`,
           `スマホとすべてのデバイス：Ensu（無料、AGPL-3.0）はスマホ上でモデルを動かし、Chatbox（無料、GPL-3.0）はデスクトップ・スマホ・Webで使える1つのアプリです。`,
           `ブラウザ：Page Assist（無料、MIT）は、ローカルモデルと話せる Chrome・Firefox・Edge 用のサイドバーです。`,
-          `自前サーバー：Open WebUI（無料、ソース公開型）と LibreChat（無料、MIT）は、1人でもチームでも使えるWeb画面です。`,
+          `自前サーバー：Open WebUI（無料、ブランド表示条項付きの独自ライセンス）と LibreChat（無料、MIT）は、1人でもチームでも使えるWeb画面です。`,
         ],
       },
     },
@@ -1363,18 +1363,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-jan',
         title: `${toolOf('jan').name}: 無料で始められるオープンソースのデスクトップアプリ`,
         content: [
-          `**Jan は、内蔵の llama.cpp エンジンで自分のパソコン上のモデルを動かす、無料のオープンソース製デスクトップチャットアプリで、クラウドのプロバイダーにもつなげます。** アカウントは不要で、内蔵のモデルハブか Hugging Face からモデルをダウンロードでき、ローカルAPIサーバーと MCP のツール連携も備えています。Mac・Windows・Linux にインストールできます。`,
+          `**Jan は、内蔵の llama.cpp エンジンで自分のパソコン上のモデルを動かす、無料のオープンソース製デスクトップチャットアプリで、クラウドのプロバイダーにもつなげます。** 内蔵のモデルハブか Hugging Face からモデルをダウンロードでき、ローカルAPIサーバーと MCP のツール連携も備えています。開発元の[クイックスタート](https://docs.jan.ai/desktop/quickstart)によると、ローカルモデルに API キーは不要で、クラウドモデルには必要です。`,
           `${factsLine('jan', 'ja', LABELS.ja)}`,
-          `スマホアプリや、他の人に使わせるWeb画面が必要な場合は見送ってください。記録にあるのは Mac・Windows・Linux だけです。レビューによると、ライセンスは帰属表示の依頼が付いた Apache 2.0 の変種で、モデルには別のライセンスがあります。`,
+          `スマホアプリや、他の人に使わせるWeb画面が必要な場合は見送ってください。[README](https://github.com/janhq/jan) でダウンロードが案内されているのは Windows・macOS・Linux だけです。[LICENSE ファイル](https://github.com/janhq/jan/blob/dev/LICENSE)は、帰属表示の依頼が追加された Apache 2.0 で、モデルには別のライセンスがあります。`,
         ],
       },
       pick_msty: {
         id: 'pick-msty',
         title: `${toolOf('msty').name}: ローカルとクラウドのモデルを使える洗練されたデスクトップチャット`,
         content: [
-          `**Msty は、ローカルとクラウドのモデルを1つの画面にまとめ、Split Chats で2つを並べて表示できるデスクトップチャットアプリです。** Ollama、LM Studio、llama.cpp につなげ、Knowledge Stacks で自分のファイルとチャットできます。Mac・Windows・Linux で動きます。`,
+          `**Msty は、ローカルとクラウドのモデルを1つの画面にまとめ、Split Chats で並べて比較できるデスクトップチャットアプリです。** Knowledge Stacks で自分のファイルについて質問できます。Mac・Windows・Linux で動きます。`,
           `${factsLine('msty', 'ja', LABELS.ja)}`,
-          `ソースコードが公開されていることが条件なら見送ってください。アプリはクローズドソースです。無料枠は個人の非商用利用向けで一部機能に制限があり、仕事での利用には有料ライセンスが必要だと、レビューで説明しています。`,
+          `ソースコードの公開や、アプリの再配布の権利が条件なら見送ってください。開発元の[利用規約](https://msty.ai/terms)は、書面による事前承認のないアプリの配布を不正使用としています。同じ規約で、無料枠は自分個人の非商用目的での利用が前提とされているため、仕事での利用には有料ライセンスが必要で、一部の機能は有料枠だけにあります。`,
         ],
       },
       pick_cherry_studio: {
@@ -1383,25 +1383,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cherry Studio は、複数プロバイダー対応のチャットにエージェント、MCP ツール、ナレッジベースを加えた、無料の AGPL-3.0 デスクトップアプリです。** Ollama と LM Studio 経由のローカルモデルと、多数のホスト型プロバイダーで使えます。デスクトップ版は Windows・Mac・Linux 向けです。`,
           `${factsLine('cherry-studio', 'ja', LABELS.ja)}`,
-          `設定なしのシンプルなチャット画面1つだけが欲しいなら見送ってください。レビューでもその用途にはより簡単なアプリを勧めており、多くの機能は設定が必要です。1人用のデスクトップアプリなので、共有サーバーなら後述の Open WebUI か LibreChat を見てください。`,
+          `シンプルなチャット画面1つだけが欲しいなら見送ってください。[README](https://github.com/CherryHQ/cherry-studio) は、エージェント、Skills、MCP サーバー、ローカルのナレッジベースを備えた AI ワークステーションと説明しており、単なるチャットには多機能すぎます。1人用のデスクトップアプリなので、共有サーバーなら後述の Open WebUI か LibreChat を見てください。`,
         ],
       },
       pick_ensu: {
         id: 'pick-ensu',
         title: `${toolOf('ensu').name}: スマホとパソコンで使える無料のオープンソースアプリ`,
         content: [
-          `**Ensu は、Ente Labs の無料のオープンソース製チャットアプリで、ダウンロードした言語モデルをアカウントなしでスマホやパソコン上で動かします。** iPhone・Android・Mac・Windows・Linux で動き、画像入力とローカルの音声入力に対応しています。ソースコードは GitHub で AGPL-3.0 として公開されています。`,
+          `**Ensu は、Ente Labs の無料のオープンソース製チャットアプリで、ダウンロードした言語モデルをアカウントなしでスマホやパソコン上で動かします。** 開発元の[FAQ](https://ente.com/help/ensu/faq/)によると、Ente アカウントは不要で、画像の添付と、端末上で文字起こしする音声入力に対応しています。iPhone・Android・Mac・Windows・Linux で動き、ソースコードは Ente の [GitHub リポジトリ](https://github.com/ente-io/ente)にあり、AGPL-3.0 と表示されています。`,
           `${factsLine('ensu', 'ja', LABELS.ja)}`,
-          `今すぐ完成度の高いオールラウンダーが欲しいなら見送ってください。開発元自身が ChatGPT や Claude Code ほど高性能ではないと述べており、Web検索はなく、チャットの同期もまだ有効になっていません。Web版は実験的で、ダウンロードするモデルには別のライセンスがあります。`,
+          `今すぐ完成度の高いオールラウンダーが欲しいなら見送ってください。開発元の[公開記事](https://ente.com/blog/ensu/)は、現時点では ChatGPT や Claude Code ほど高性能ではないと述べており、FAQ によるとWeb検索はなく、暗号化されたチャット同期は実装済みですが現行版では有効になっていません。Web版は実験的で、ダウンロードするモデルには別のライセンスがあります。`,
         ],
       },
       pick_chatbox: {
         id: 'pick-chatbox',
         title: `${toolOf('chatbox').name}: デスクトップ・スマホ・Webで使える1つのチャットアプリ`,
         content: [
-          `**Chatbox は、Windows・Mac・Linux・iPhone・Android・Web 向けのアプリがある、無料のチャットクライアントです。** モデル自体は動かさず、自分の API キーか Ollama などのローカルサーバーにつなぎます。README では GPLv3 とされています。`,
+          `**Chatbox は、Windows・Mac・Linux・iPhone・Android・Web 向けのアプリがある、無料のチャットクライアントです。** モデル自体は動かさず、自分の API キーか Ollama などのローカルサーバーにつなぎます。[README](https://github.com/chatboxai/chatbox) では、コミュニティ版は GPLv3 で公開されているとされています。`,
           `${factsLine('chatbox', 'ja', LABELS.ja)}`,
-          `モデルを自分でダウンロードして動かすアプリが欲しいなら見送ってください。Chatbox にはモデルサーバーかキーが必要です。レビューによると、利用規約には改変や商用利用に関する条件があり、別サービスのホスト型 Chatbox AI では、メッセージが提供元のサーバーに送られます。`,
+          `モデルを自分でダウンロードして動かすアプリが欲しいなら見送ってください。Chatbox にはモデルサーバーかキーが必要です。開発元の[利用規約](https://chatboxai.app/en/terms)には、アプリの改変や一部の商用利用に関する条件があり、[Chatbox AI の FAQ](https://chatboxai.app/help-center/chatbox-ai-service-faqs)によると、別サービスのホスト型 Chatbox AI ではメッセージが同サービスのサーバーに送られます。`,
         ],
       },
       pick_page_assist: {
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Page Assist は、ローカルモデル用のチャットサイドバーと全画面のチャット画面を追加する、無料の MIT ライセンスのブラウザ拡張機能です。** Chrome・Firefox・Edge で動き、Ollama、Chrome 内蔵のモデル、OpenAI 互換のエンドポイントにつなげます。主な機能は、開いているWebページについて質問することです。`,
           `${factsLine('page-assist', 'ja', LABELS.ja)}`,
-          `単体のアプリが欲しいなら見送ってください。Chrome 内蔵のモデルを使わない限り、モデルの接続先（多くは自分のパソコン上の Ollama）が必要です。README によると、Opera と Arc ではサイドバーは使えず、全画面のチャット画面のみです。`,
+          `単体のアプリが欲しいなら見送ってください。Chrome 内蔵のモデルを使わない限り、モデルの接続先（多くは自分のパソコン上の Ollama）が必要です。[README](https://github.com/n4ze3m/page-assist) によると、Opera と Arc ではサイドバーは使えず、全画面のチャット画面のみです。`,
         ],
       },
       pick_open_webui: {
@@ -1419,7 +1419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Open WebUI は、Ollama や OpenAI 互換 API の前に置いてブラウザで開く、無料のセルフホスト型チャット画面です。** Docker か pip でインストールするか、Mac・Windows・Linux 向けのデスクトップアプリを使え、ドキュメントチャットとマルチユーザーに標準で対応しています。複数人がそれぞれのブラウザから使えます。`,
           `${factsLine('open-webui', 'ja', LABELS.ja)}`,
-          `設定不要の1人用デスクトップアプリが欲しいなら見送ってください。独自のライセンスで、記録ではブランド表示条項付きのソース公開型とされています。名称を変えたり再配布したりする前に確認してください。後述の LibreChat は MIT ライセンスです。`,
+          `設定不要の1人用デスクトップアプリが欲しいなら見送ってください。独自のライセンスで、開発元の[ライセンスページ](https://docs.openwebui.com/license/)によると、バージョン0.6.6以降はブランド表示条項が加わり、OSI 承認のオープンソースライセンスではありません。名称を変えたり再配布したりする前に確認してください。後述の LibreChat は MIT ライセンスです。`,
         ],
       },
       pick_librechat: {
@@ -1428,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**LibreChat は、Docker で自分でホストし、ブラウザで開く、無料の MIT ライセンスのチャットプラットフォームです。** Ollama などのローカルサーバーやホスト型プロバイダーにつなげ、エージェント、MCP ツール、ファイルチャット、複数ユーザー向けのサインインを追加します。自分1人でも、チームにアカウントを配っても使えます。`,
           `${factsLine('librechat', 'ja', LABELS.ja)}`,
-          `サーバーを運用したくないなら見送ってください。セルフホスト型で、記録にあるのはWebのみ、デスクトップやスマホのアプリはありません。Docker での構築と定期的な更新を見込んでください。`,
+          `サーバーを運用したくないなら見送ってください。自分でホストする方式で、[README](https://github.com/danny-avila/LibreChat) には構築用の Docker Compose スタックが付属しています。Docker での構築と定期的な更新を見込んでください。`,
         ],
       },
       picksTable: {
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**モデルを誰が動かすかを決めます。** Jan、Msty、Ensu は自分でモデルをダウンロードして動かせますが、Chatbox、Page Assist、Open WebUI、LibreChat は主に Ollama などのサーバーかホスト型 API につなぎます。`,
           `**モデルがどこで動くかを確認します。**「動作環境」の列にローカルかハイブリッドかが出ます。ハイブリッドのアプリは、入力した文章をホスト型モデルに送ることがあります。`,
           `**必要な追加機能を比べます。** 自分の文書とのチャット、MCP ツール、エージェント、2つのモデルの並列表示、複数ユーザーのサインインは、あるアプリとないアプリがあるので、インストール前に記録を確認してください。`,
-          `**ライセンス、設定、更新日を確認します。** ライセンスは MIT から AGPL-3.0、クローズドソースまで幅があり、サーバー型は Docker と保守が必要です。3か月以上更新のないアプリには、ディレクトリのタイルと、おすすめの場合はこのページに警告が付きます。`,
+          `**ライセンス、設定、更新日を確認します。** ライセンスは MIT や AGPL-3.0 から提供元独自の条件まで幅があり、サーバー型は Docker と保守が必要です。3か月以上更新のないアプリには、ディレクトリのタイルと、おすすめの場合はこのページに警告が付きます。`,
         ],
       },
       allApps: {
@@ -1461,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `価格、ライセンス、対応環境、動作場所、最終更新日は、各アプリのディレクトリ記録に1か所だけ保存されています。このページはそこから読み取るため、アプリのレビューと食い違うことはありません。`,
           `候補は、各開発元のWebサイト、README、ストアの掲載内容に基づきます。PromptQuorumはこのリストのためにこれらのアプリを実行・計測しておらず、速度、回答の質、どの大きさのモデルを扱えるかについては何も述べていません。`,
-          `アプリは、PromptQuorum自身のレビューがある場合にだけ掲載します。日付のある更新がないアプリは、日付なしで表示し、「更新なし」とは表示しません。カテゴリが大きいため、表のすべてのアプリを順位付けするのではなく、用途ごとに1本を選んでおり、おすすめにはすべて直近3か月以内の更新があります。`,
+          `アプリは、PromptQuorum自身のレビューがある場合にだけ掲載します。日付のある更新がないアプリは、日付なしで表示し、「更新なし」とは表示しません。カテゴリが大きいため、表のすべてのアプリを順位付けするのではなく、用途ごとに1本を選んでいます。各おすすめの最終更新日は、その情報行と表の「最終更新」列に表示され、3か月以上更新のないアプリには警告が付きます。`,
         ],
       },
       commonMistakes: {
@@ -1483,7 +1483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `ローカルAIチャットアプリのおすすめはどれですか。`, a: `パソコンで使う多くの方には Jan です。無料のオープンソースで、Mac・Windows・Linux で動きます。ローカルとクラウドのモデルを1つの画面で使うなら Msty、スマホなら Ensu、自前サーバーのWeb画面なら Open WebUI か LibreChat です。どこでチャットしたいか、どこまで設定の手間を許容できるかで決まります。` },
           { q: `ローカルのチャットアプリと、Ollama のようなモデルランナーの違いは何ですか。`, a: `チャットアプリは文字を入力する画面で、Ollama のようなモデルランナーはモデルを読み込んでアプリに提供します。Jan のように独自のエンジンを持つチャットアプリもあり、Chatbox や Open WebUI のようなクライアントはランナーにつなぎます。[モデルの実行と提供のガイド](/ja/power-local-llm/local-llm-run-serve-compared)でランナーを比較しています。` },
           { q: `スマホで動くローカルAIチャットアプリはどれですか。`, a: `Ensu は iPhone と Android でモデルを動かします。表には${reviewLink('private-mind', 'ja')}、${reviewLink('off-grid-ai', 'ja')}、${reviewLink('layla', 'ja')}、${reviewLink('pocketpal-ai', 'ja')}も載っています。Chatbox、${reviewLink('conduit', 'ja')}、${reviewLink('reins', 'ja')}は、スマホを自分のパソコンやサーバー上のモデルにつなぐタイプです。[iPhone](/ja/power-local-llm/best-local-llm-apps-iphone)と[Android](/ja/power-local-llm/best-local-llm-apps-android)のリストで、スマホアプリを詳しく比較しています。` },
-          { q: `チーム向けにセルフホストできるチャットアプリはどれですか。`, a: `Open WebUI と LibreChat は自分でホストするWeb画面で、どちらも複数ユーザーに対応しています。LibreChat は MIT ライセンス、Open WebUI は独自のソース公開型ライセンスです。表には${reviewLink('lobechat', 'ja')}、${reviewLink('libre-webui', 'ja')}、${reviewLink('lollms-webui', 'ja')}も載っています。複数人が使うサーバーには、ログインの仕組みと定期的な更新が必要です。` },
+          { q: `チーム向けにセルフホストできるチャットアプリはどれですか。`, a: `Open WebUI と LibreChat は自分でホストするWeb画面で、どちらも複数ユーザーに対応しています。LibreChat は MIT ライセンス、Open WebUI はブランド表示条項付きの独自ライセンスです。表には${reviewLink('lobechat', 'ja')}、${reviewLink('libre-webui', 'ja')}、${reviewLink('lollms-webui', 'ja')}も載っています。複数人が使うサーバーには、ログインの仕組みと定期的な更新が必要です。` },
           { q: `ローカルのチャットアプリで、自分の文書とチャットできますか。`, a: `できるアプリもあります。Msty は Knowledge Stacks、Cherry Studio はナレッジベース、Open WebUI は標準のドキュメントチャット、LibreChat はファイルチャットを備えています。表には文書チャット向けの${reviewLink('anythingllm', 'ja')}も載っています。[ローカルAIで自分のデータとチャット：アプリ比較](/ja/power-local-llm/local-ai-chat-with-data-compared)で詳しく扱っています。` },
           { q: `ローカルAIチャットアプリは、データをどこかに送りますか。`, a: `送ることがあります。「動作環境」の列にローカルかハイブリッドかが出ており、ハイブリッドのアプリは、送ったテキストを受け取るホスト型モデルや、個別の機能のためのクラウドサービスを使うことがあります。プライベートな内容をチャットする前に、アプリのレビューのデータの項目を読んでください。` },
           { q: `ローカルのチャットアプリは ChatGPT と同じくらい使えますか。`, a: `アプリは画面にすぎず、回答は読み込んだモデルしだいです。ローカルモデルは最大級のホスト型より小さいことが多く、回答が弱くなる場面や、Web検索のないアプリもあります。PromptQuorumはこのリストのためにアプリを計測していません。費用は[ローカルLLMとChatGPT Plusの比較](/ja/local-llms/local-llms-vs-chatgpt-plus)で比べています。` },
@@ -1573,10 +1573,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `最好的本地 AI 聊天应用是哪一款？`,
         answer: `这取决于你想在哪里聊天，以及能接受多少设置工作。Jan 是桌面端的通用入门之选，Msty 和 Cherry Studio 更好用、功能更多，Ensu 能在手机上运行模型。Chatbox、Page Assist、Open WebUI 和 LibreChat 主要连接 Ollama 这类模型服务器或托管模型。`,
         bullets: [
-          `Mac、Windows 或 Linux 桌面：Jan（免费，Apache 2.0 变体）、Msty（免费增值，闭源）、Cherry Studio（免费，AGPL-3.0）。`,
+          `Mac、Windows 或 Linux 桌面：Jan（免费，Apache 2.0 变体）、Msty（免费增值，工作用途需付费许可证）、Cherry Studio（免费，AGPL-3.0）。`,
           `手机和所有设备：Ensu（免费，AGPL-3.0）在手机上运行模型；Chatbox（免费，GPL-3.0）是同时覆盖桌面、手机和网页的一款应用。`,
           `浏览器：Page Assist（免费，MIT）是适用于 Chrome、Firefox 和 Edge 的侧边栏，可连接本地模型。`,
-          `自建服务器：Open WebUI（免费，源码可见）和 LibreChat（免费，MIT）是面向个人或团队的网页界面。`,
+          `自建服务器：Open WebUI（免费，自有许可证，带品牌条款）和 LibreChat（免费，MIT）是面向个人或团队的网页界面。`,
         ],
       },
     },
@@ -1634,18 +1634,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-jan',
         title: `${toolOf('jan').name}: 免费开源的桌面入门应用`,
         content: [
-          `**Jan 是一款免费的开源桌面聊天应用，通过内置的 llama.cpp 引擎在你自己的电脑上运行模型，也可以选择连接云端服务商。** 它不需要账号，可从内置模型库或 Hugging Face 下载模型，还提供本地 API 服务器和 MCP 工具支持。可安装在 Mac、Windows 和 Linux 上。`,
+          `**Jan 是一款免费的开源桌面聊天应用，通过内置的 llama.cpp 引擎在你自己的电脑上运行模型，也可以选择连接云端服务商。** 它可从内置模型库（Hub）或 Hugging Face 下载模型，还提供本地 API 服务器和 MCP 工具支持。据开发方的[快速入门](https://docs.jan.ai/desktop/quickstart)，本地模型不需要 API 密钥，云端模型则需要。`,
           `${factsLine('jan', 'zh', LABELS.zh)}`,
-          `如果你想要手机应用，或想让其他人使用网页界面，可以略过，因为记录只列出了 Mac、Windows 和 Linux。据其评测，许可证是附带署名请求的 Apache 2.0 变体，模型另有各自的许可证。`,
+          `如果你想要手机应用，或想让其他人使用网页界面，可以略过，因为 [README](https://github.com/janhq/jan) 只提供 Windows、macOS 和 Linux 的下载。[LICENSE 文件](https://github.com/janhq/jan/blob/dev/LICENSE)是附加了署名请求的 Apache 2.0，模型另有各自的许可证。`,
         ],
       },
       pick_msty: {
         id: 'pick-msty',
         title: `${toolOf('msty').name}: 同时支持本地和云端模型的精致桌面聊天应用`,
         content: [
-          `**Msty 是一款桌面聊天应用，把本地和云端模型放在同一个窗口里，并可用 Split Chats 并排显示其中两个。** 它能连接 Ollama、LM Studio 和 llama.cpp，通过 Knowledge Stacks 可以和你自己的文件聊天。可在 Mac、Windows 和 Linux 上运行。`,
+          `**Msty 是一款桌面聊天应用，把本地和云端模型放在同一个窗口里，并可用 Split Chats 并排比较。** 通过 Knowledge Stacks，你可以针对自己的文件提问。可在 Mac、Windows 和 Linux 上运行。`,
           `${factsLine('msty', 'zh', LABELS.zh)}`,
-          `如果你要求源代码公开，可以略过，因为这款应用是闭源的。免费版适用于个人非商业使用，部分功能有限制，工作用途需要付费许可证，其评测对此有说明。`,
+          `如果你要求源代码公开，或需要再分发这款应用，可以略过：开发方的[服务条款](https://msty.ai/terms)把未经书面事先批准分发该应用视为滥用。同一条款允许免费版用于你自己的、私人的非商业目的，因此工作用途需要付费许可证，部分功能只在付费版中提供。`,
         ],
       },
       pick_cherry_studio: {
@@ -1654,25 +1654,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cherry Studio 是一款免费的 AGPL-3.0 桌面应用，在多服务商聊天之外加入了智能体、MCP 工具和知识库。** 它可通过 Ollama 和 LM Studio 使用本地模型，也支持许多托管服务商。桌面版适用于 Windows、Mac 和 Linux。`,
           `${factsLine('cherry-studio', 'zh', LABELS.zh)}`,
-          `如果你只想要一个无需设置的简洁聊天窗口，可以略过：其评测为此推荐更简单的应用，而且许多功能需要配置。它是面向个人的桌面应用，如需共享服务器，请看下面的 Open WebUI 或 LibreChat。`,
+          `如果你只想要一个简洁的聊天窗口，可以略过：[README](https://github.com/CherryHQ/cherry-studio) 把它描述为带有智能体、Skills、MCP 服务器和本地知识库的 AI 工作站，超出了简单聊天的需要。它是面向个人的桌面应用，如需共享服务器，请看下面的 Open WebUI 或 LibreChat。`,
         ],
       },
       pick_ensu: {
         id: 'pick-ensu',
         title: `${toolOf('ensu').name}: 手机和电脑都能用的免费开源应用`,
         content: [
-          `**Ensu 是 Ente Labs 推出的免费开源聊天应用，可在你的手机或电脑上运行下载的语言模型，无需账号。** 它支持 iPhone、Android、Mac、Windows 和 Linux，可输入图片并使用本地语音听写。源代码在 GitHub 上，采用 AGPL-3.0。`,
+          `**Ensu 是 Ente Labs 推出的免费开源聊天应用，可在你的手机或电脑上运行下载的语言模型，无需账号。** 据开发方的 [FAQ](https://ente.com/help/ensu/faq/)，它不需要 Ente 账号，支持图片附件和在设备上转写的语音听写。它支持 iPhone、Android、Mac、Windows 和 Linux，源代码位于 Ente 的 [GitHub 仓库](https://github.com/ente-io/ente)，该仓库标注为 AGPL-3.0。`,
           `${factsLine('ensu', 'zh', LABELS.zh)}`,
-          `如果你现在就想要一款成熟的全能应用，可以略过：开发方自己表示它不如 ChatGPT 或 Claude Code 强大，没有联网搜索，聊天同步也尚未开启。网页版属于实验性质，下载的模型另有各自的许可证。`,
+          `如果你现在就想要一款成熟的全能应用，可以略过：开发方的[发布文章](https://ente.com/blog/ensu/)称它目前不如 ChatGPT 或 Claude Code 强大，FAQ 则说明它没有联网搜索，加密的聊天同步已开发完成，但当前版本未启用。网页版属于实验性质，下载的模型另有各自的许可证。`,
         ],
       },
       pick_chatbox: {
         id: 'pick-chatbox',
         title: `${toolOf('chatbox').name}: 覆盖桌面、手机和网页的一款聊天应用`,
         content: [
-          `**Chatbox 是一款免费的聊天客户端，有 Windows、Mac、Linux、iPhone、Android 和网页版。** 它本身不运行模型：你需要连接自己的 API 密钥，或 Ollama 这类本地服务器。其 README 写明采用 GPLv3。`,
+          `**Chatbox 是一款免费的聊天客户端，有 Windows、Mac、Linux、iPhone、Android 和网页版。** 它本身不运行模型：你需要连接自己的 API 密钥，或 Ollama 这类本地服务器。其 [README](https://github.com/chatboxai/chatbox) 写明社区版采用 GPLv3 开源。`,
           `${factsLine('chatbox', 'zh', LABELS.zh)}`,
-          `如果你想要一款能自己下载并运行模型的应用，可以略过，因为 Chatbox 需要模型服务器或密钥。据其评测，服务条款对修改和商业使用附加了条件，另一项托管服务 Chatbox AI 会把消息发送到发行方的服务器。`,
+          `如果你想要一款能自己下载并运行模型的应用，可以略过，因为 Chatbox 需要模型服务器或密钥。开发方的[服务条款](https://chatboxai.app/en/terms)对修改应用和部分商业使用附加了条件，其 [Chatbox AI FAQ](https://chatboxai.app/help-center/chatbox-ai-service-faqs) 说明，另一项托管服务 Chatbox AI 会把你的消息发送到其服务器。`,
         ],
       },
       pick_page_assist: {
@@ -1681,7 +1681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Page Assist 是一款免费的 MIT 许可浏览器扩展，为本地模型增加了聊天侧边栏和整页聊天界面。** 它可在 Chrome、Firefox 和 Edge 中使用，能连接 Ollama、Chrome 内置模型或任何兼容 OpenAI 的端点。它的主要功能是就你当前打开的网页提问。`,
           `${factsLine('page-assist', 'zh', LABELS.zh)}`,
-          `如果你想要独立应用，可以略过：除非使用 Chrome 内置模型，否则它需要一个模型来源，通常是你电脑上的 Ollama。据其 README，Opera 和 Arc 只能使用整页聊天界面，没有侧边栏。`,
+          `如果你想要独立应用，可以略过：除非使用 Chrome 内置模型，否则它需要一个模型来源，通常是你电脑上的 Ollama。据其 [README](https://github.com/n4ze3m/page-assist)，Opera 和 Arc 只能使用整页聊天界面，没有侧边栏。`,
         ],
       },
       pick_open_webui: {
@@ -1690,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Open WebUI 是一款免费的自托管聊天界面，在浏览器里打开，位于 Ollama 或任何兼容 OpenAI 的 API 之前。** 你可以用 Docker 或 pip 安装，也可以使用适用于 Mac、Windows 和 Linux 的桌面应用，内置文档聊天和多用户支持。多人可以在各自的浏览器中使用。`,
           `${factsLine('open-webui', 'zh', LABELS.zh)}`,
-          `如果你想要无需设置、只给一个人用的桌面应用，可以略过。它采用自己的许可证，记录中称其为带品牌条款的源码可见许可证，改名或再分发之前请先阅读；下面的 LibreChat 采用 MIT 许可证。`,
+          `如果你想要无需设置、只给一个人用的桌面应用，可以略过。它采用自己的许可证：开发方的[许可证页面](https://docs.openwebui.com/license/)称，0.6.6 及以后的版本增加了品牌条款，且该许可证不是 OSI 认可的开源许可证；改名或再分发之前请先阅读；下面的 LibreChat 采用 MIT 许可证。`,
         ],
       },
       pick_librechat: {
@@ -1699,7 +1699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**LibreChat 是一个免费的 MIT 许可聊天平台，你用 Docker 自己托管，并在浏览器中打开。** 它能连接 Ollama 这类本地服务器和托管服务商，并增加了智能体、MCP 工具、文件聊天和面向多用户的登录选项。你可以自己用，也可以给团队开通账号。`,
           `${factsLine('librechat', 'zh', LABELS.zh)}`,
-          `如果你不想运行服务器，可以略过：它是自托管的，记录中只列出网页版，没有桌面或手机应用。请预留 Docker 部署和定期更新的工作。`,
+          `如果你不想运行服务器，可以略过：需要你自己托管，[README](https://github.com/danny-avila/LibreChat) 附带用于部署的 Docker Compose 配置。请预留 Docker 部署和定期更新的工作。`,
         ],
       },
       picksTable: {
@@ -1717,7 +1717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**决定由谁来运行模型。** Jan、Msty 和 Ensu 可以自己下载并运行模型，而 Chatbox、Page Assist、Open WebUI 和 LibreChat 主要连接 Ollama 这类服务器或托管 API。`,
           `**查看模型在哪里运行。** “运行方式”一列显示本地或混合；混合型应用可能把你的文字发送给托管模型。`,
           `**比较你在意的额外功能。** 与自己的文档聊天、MCP 工具、智能体、并排对比两个模型、多用户登录，有的应用有、有的没有，安装前请先查看记录。`,
-          `**核对许可证、设置工作量和更新日期。** 许可证从 MIT、AGPL-3.0 到闭源不等，服务器方案需要 Docker 和日常维护；超过三个月没有更新的应用，会在目录卡片上显示警告，推荐应用也会在本页显示。`,
+          `**核对许可证、设置工作量和更新日期。** 许可证从 MIT、AGPL-3.0 到开发方自己的条款不等，服务器方案需要 Docker 和日常维护；超过三个月没有更新的应用，会在目录卡片上显示警告，推荐应用也会在本页显示。`,
         ],
       },
       allApps: {
@@ -1732,7 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `价格、许可证、平台、运行位置和最近更新日期都只保存一次，即各应用的目录记录。本页直接读取这些记录，因此不会与应用的评测相矛盾。`,
           `推荐依据各开发方的网站、README 或应用商店页面。PromptQuorum 没有为这份清单运行或测试这些应用，因此不对速度、回答质量或应用能处理多大的模型作任何说明。`,
-          `应用只有在拥有自己的 PromptQuorum 评测时才会列出。没有带日期更新的应用会不显示日期，绝不会写成“没有更新”。该类别很大，所以清单按需求各选一款，而不是给表格里的每款应用排名；每个推荐在最近三个月内都有更新。`,
+          `应用只有在拥有自己的 PromptQuorum 评测时才会列出。没有带日期更新的应用会不显示日期，绝不会写成“没有更新”。该类别很大，所以清单按需求各选一款，而不是给表格里的每款应用排名。每个推荐的最近更新日期显示在它的信息行和表格的“最近更新”列中，超过三个月没有更新的应用会带有警告。`,
         ],
       },
       commonMistakes: {
@@ -1754,7 +1754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `最好的本地 AI 聊天应用是哪一款？`, a: `对大多数电脑用户来说是 Jan：免费、开源，可在 Mac、Windows 和 Linux 上运行。想在一个窗口里用本地和云端模型，选 Msty；用手机，选 Ensu；想要自己服务器上的网页界面，选 Open WebUI 或 LibreChat。合适的选择取决于你想在哪里聊天，以及能接受多少设置工作。` },
           { q: `本地聊天应用和 Ollama 这样的模型运行器有什么区别？`, a: `聊天应用是你输入文字的窗口，而 Ollama 这样的模型运行器负责加载模型并提供给各种应用。有些聊天应用自带引擎，比如 Jan，而 Chatbox 或 Open WebUI 这类客户端则连接运行器。[运行与部署指南](/zh/power-local-llm/local-llm-run-serve-compared)对这些运行器做了对比。` },
           { q: `哪些本地 AI 聊天应用能在手机上用？`, a: `Ensu 可在 iPhone 和 Android 上运行模型，表格中还有${reviewLink('private-mind', 'zh')}、${reviewLink('off-grid-ai', 'zh')}、${reviewLink('layla', 'zh')}和${reviewLink('pocketpal-ai', 'zh')}。Chatbox、${reviewLink('conduit', 'zh')}和${reviewLink('reins', 'zh')}则是把手机连接到你自己电脑或服务器上的模型。[iPhone](/zh/power-local-llm/best-local-llm-apps-iphone)和[Android](/zh/power-local-llm/best-local-llm-apps-android)的清单对手机应用有更详细的对比。` },
-          { q: `哪些聊天应用可以自己托管给团队使用？`, a: `Open WebUI 和 LibreChat 都是你自己托管的网页界面，且都支持多用户。LibreChat 采用 MIT 许可证，Open WebUI 采用自己的源码可见许可证。表格中还有${reviewLink('lobechat', 'zh')}、${reviewLink('libre-webui', 'zh')}和${reviewLink('lollms-webui', 'zh')}；多人访问的服务器需要登录保护和定期更新。` },
+          { q: `哪些聊天应用可以自己托管给团队使用？`, a: `Open WebUI 和 LibreChat 都是你自己托管的网页界面，且都支持多用户。LibreChat 采用 MIT 许可证，Open WebUI 采用自己的、带品牌条款的许可证。表格中还有${reviewLink('lobechat', 'zh')}、${reviewLink('libre-webui', 'zh')}和${reviewLink('lollms-webui', 'zh')}；多人访问的服务器需要登录保护和定期更新。` },
           { q: `在本地聊天应用里能和自己的文档聊天吗？`, a: `有些应用可以。Msty 提供 Knowledge Stacks，Cherry Studio 提供知识库，Open WebUI 内置文档聊天，LibreChat 支持文件聊天；表格中还有专为文档聊天打造的${reviewLink('anythingllm', 'zh')}。[本地 AI 与自己的数据聊天：应用对比](/zh/power-local-llm/local-ai-chat-with-data-compared)有更深入的介绍。` },
           { q: `本地 AI 聊天应用会把我的数据发到别处吗？`, a: `有可能。“运行方式”一列显示本地或混合，混合型应用可能使用托管模型（它会收到你发送的文字），或为个别功能使用云服务。在聊隐私内容之前，请阅读应用评测中的数据部分。` },
           { q: `本地聊天应用和 ChatGPT 一样好用吗？`, a: `应用只是窗口，回答取决于你加载的模型。本地模型通常比最大的托管模型小，所以有些回答会弱一些，也有些应用没有联网搜索。PromptQuorum 没有为这份清单测试任何应用；费用对比请看[本地大模型与 ChatGPT Plus](/zh/local-llms/local-llms-vs-chatgpt-plus)。` },
@@ -1844,10 +1844,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `¿Cuál es la mejor app de chat con IA local?`,
         answer: `Depende de dónde quieras chatear y de cuánta configuración aceptes. Jan es el punto de partida versátil en el escritorio, Msty y Cherry Studio añaden comodidad y funciones, y Ensu ejecuta modelos en un móvil. Chatbox, Page Assist, Open WebUI y LibreChat se conectan sobre todo a un servidor de modelos como Ollama o a un modelo alojado.`,
         bullets: [
-          `Escritorio en Mac, Windows o Linux: Jan (gratuita, variante de Apache 2.0), Msty (freemium, código cerrado), Cherry Studio (gratuita, AGPL-3.0).`,
+          `Escritorio en Mac, Windows o Linux: Jan (gratuita, variante de Apache 2.0), Msty (freemium, licencia de pago para uso laboral), Cherry Studio (gratuita, AGPL-3.0).`,
           `Móvil y todos los dispositivos: Ensu (gratuita, AGPL-3.0) ejecuta modelos en el móvil; Chatbox (gratuita, GPL-3.0) es una sola app para escritorio, móvil y web.`,
           `Navegador: Page Assist (gratuita, MIT) es una barra lateral para Chrome, Firefox y Edge que habla con modelos locales.`,
-          `Tu propio servidor: Open WebUI (gratuita, código disponible) y LibreChat (gratuita, MIT) son interfaces web para una persona o un equipo.`,
+          `Tu propio servidor: Open WebUI (gratuita, licencia propia con cláusula de marca) y LibreChat (gratuita, MIT) son interfaces web para una persona o un equipo.`,
         ],
       },
     },
@@ -1905,18 +1905,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-jan',
         title: `${toolOf('jan').name}: App de escritorio gratuita y de código abierto para empezar`,
         content: [
-          `**Jan es una app de chat de escritorio gratuita y de código abierto que ejecuta modelos en tu propio equipo con un motor llama.cpp integrado, con conexiones opcionales a proveedores en la nube.** No pide cuenta, descarga modelos desde un catálogo integrado o desde Hugging Face, y ofrece además un servidor de API local y compatibilidad con MCP. Se instala en Mac, Windows y Linux.`,
+          `**Jan es una app de chat de escritorio gratuita y de código abierto que ejecuta modelos en tu propio equipo con un motor llama.cpp integrado, con conexiones opcionales a proveedores en la nube.** Descarga modelos desde su Hub integrado o desde Hugging Face, y ofrece además un servidor de API local y compatibilidad con MCP. Según la [guía de inicio](https://docs.jan.ai/desktop/quickstart) del desarrollador, los modelos locales no necesitan clave de API, y los modelos en la nube sí.`,
           `${factsLine('jan', 'es', LABELS.es)}`,
-          `Descártala si quieres una app para el móvil o una interfaz web para otras personas, porque el registro solo lista Mac, Windows y Linux. Según su reseña, la licencia es una variante de Apache 2.0 con una petición de atribución, y los modelos tienen sus propias licencias.`,
+          `Descártala si quieres una app para el móvil o una interfaz web para otras personas, porque el [README](https://github.com/janhq/jan) solo ofrece descargas para Windows, macOS y Linux. El [archivo LICENSE](https://github.com/janhq/jan/blob/dev/LICENSE) es Apache 2.0 con una petición de atribución añadida, y los modelos tienen sus propias licencias.`,
         ],
       },
       pick_msty: {
         id: 'pick-msty',
         title: `${toolOf('msty').name}: Chat de escritorio cuidado para modelos locales y en la nube`,
         content: [
-          `**Msty es una app de chat de escritorio que reúne modelos locales y en la nube en una sola ventana y puede mostrar dos de ellos lado a lado con Split Chats.** Se conecta a Ollama, LM Studio y llama.cpp, y con Knowledge Stacks puedes chatear con tus propios archivos. Funciona en Mac, Windows y Linux.`,
+          `**Msty es una app de chat de escritorio que reúne modelos locales y en la nube en una sola ventana y puede compararlos lado a lado con Split Chats.** Con Knowledge Stacks puedes hacer preguntas sobre tus propios archivos. Funciona en Mac, Windows y Linux.`,
           `${factsLine('msty', 'es', LABELS.es)}`,
-          `Descártala si necesitas código abierto, porque la app es de código cerrado. El plan gratuito cubre el uso personal no comercial y limita algunas funciones; para uso laboral hace falta una licencia de pago, como explica su reseña.`,
+          `Descártala si necesitas código abierto o el derecho a redistribuir la app: los [términos](https://msty.ai/terms) del desarrollador consideran un abuso distribuir la app sin aprobación previa por escrito. Esos mismos términos permiten el plan gratuito para tus propios fines privados y no comerciales, así que el uso laboral requiere una licencia de pago, y algunas funciones solo están en el plan de pago.`,
         ],
       },
       pick_cherry_studio: {
@@ -1925,25 +1925,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cherry Studio es una app de escritorio gratuita con licencia AGPL-3.0 que añade agentes, herramientas MCP y bases de conocimiento a un chat con varios proveedores.** Funciona con modelos locales mediante Ollama y LM Studio y con muchos proveedores alojados. Hay versiones de escritorio para Windows, Mac y Linux.`,
           `${factsLine('cherry-studio', 'es', LABELS.es)}`,
-          `Descártala si quieres una sola ventana de chat sencilla sin configuración: su reseña remite a una app más simple para eso, y muchas funciones requieren ajustes. Es una app de escritorio para una persona; para un servidor compartido, mira Open WebUI o LibreChat más abajo.`,
+          `Descártala si quieres una sola ventana de chat sencilla: el [README](https://github.com/CherryHQ/cherry-studio) describe una estación de trabajo de IA con agentes, Skills, servidores MCP y bases de conocimiento locales, que es más de lo que necesita un chat simple. Es una app de escritorio para una persona; para un servidor compartido, mira Open WebUI o LibreChat más abajo.`,
         ],
       },
       pick_ensu: {
         id: 'pick-ensu',
         title: `${toolOf('ensu').name}: App gratuita y de código abierto para móvil y ordenador`,
         content: [
-          `**Ensu es una app de chat gratuita y de código abierto de Ente Labs que ejecuta modelos de lenguaje descargados en tu móvil o tu ordenador, sin cuenta.** Funciona en iPhone, Android, Mac, Windows y Linux, y admite imágenes y dictado por voz local. El código fuente está en GitHub con licencia AGPL-3.0.`,
+          `**Ensu es una app de chat gratuita y de código abierto de Ente Labs que ejecuta modelos de lenguaje descargados en tu móvil o tu ordenador, sin cuenta.** Según las [preguntas frecuentes](https://ente.com/help/ensu/faq/) del desarrollador, no necesita una cuenta de Ente y admite imágenes adjuntas y dictado por voz que se transcribe en el dispositivo. Funciona en iPhone, Android, Mac, Windows y Linux, y su código fuente está en el [repositorio de GitHub](https://github.com/ente-io/ente) de Ente, que figura con licencia AGPL-3.0.`,
           `${factsLine('ensu', 'es', LABELS.es)}`,
-          `Descártala si quieres una app completa y pulida hoy: el propio fabricante dice que no es tan potente como ChatGPT o Claude Code, que no tiene búsqueda web y que la sincronización de chats aún no está activada. La versión web es experimental, y los modelos que descargas tienen sus propias licencias.`,
+          `Descártala si quieres una app completa y pulida hoy: la [entrada de lanzamiento](https://ente.com/blog/ensu/) del desarrollador dice que por ahora no es tan potente como ChatGPT o Claude Code, y las preguntas frecuentes indican que no tiene búsqueda web y que la sincronización cifrada de chats está desarrollada pero no activada en la versión actual. La versión web es experimental, y los modelos que descargas tienen sus propias licencias.`,
         ],
       },
       pick_chatbox: {
         id: 'pick-chatbox',
         title: `${toolOf('chatbox').name}: Una app de chat para escritorio, móvil y web`,
         content: [
-          `**Chatbox es un cliente de chat gratuito con apps para Windows, Mac, Linux, iPhone, Android y la web.** No ejecuta un modelo por sí mismo: conectas tus propias claves de API o un servidor local como Ollama. Su README indica GPLv3.`,
+          `**Chatbox es un cliente de chat gratuito con apps para Windows, Mac, Linux, iPhone, Android y la web.** No ejecuta un modelo por sí mismo: conectas tus propias claves de API o un servidor local como Ollama. Su [README](https://github.com/chatboxai/chatbox) indica que la edición de la comunidad es de código abierto con GPLv3.`,
           `${factsLine('chatbox', 'es', LABELS.es)}`,
-          `Descártala si quieres una app que descargue y ejecute un modelo por sí sola, porque Chatbox necesita un servidor de modelos o una clave. Según su reseña, sus condiciones de uso añaden requisitos sobre la modificación y el uso comercial, y su servicio alojado aparte, Chatbox AI, envía los mensajes a los servidores del editor.`,
+          `Descártala si quieres una app que descargue y ejecute un modelo por sí sola, porque Chatbox necesita un servidor de modelos o una clave. Las [condiciones de uso](https://chatboxai.app/en/terms) del desarrollador añaden requisitos sobre la modificación de la app y algunos usos comerciales, y sus [preguntas frecuentes de Chatbox AI](https://chatboxai.app/help-center/chatbox-ai-service-faqs) indican que el servicio alojado aparte, Chatbox AI, envía tus mensajes a sus servidores.`,
         ],
       },
       pick_page_assist: {
@@ -1952,7 +1952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Page Assist es una extensión de navegador gratuita con licencia MIT que añade una barra lateral de chat y una interfaz de chat a página completa para modelos locales.** Funciona en Chrome, Firefox y Edge y se conecta a Ollama, al modelo integrado de Chrome o a cualquier endpoint compatible con OpenAI. Su función principal es hacer preguntas sobre la página web que tienes abierta.`,
           `${factsLine('page-assist', 'es', LABELS.es)}`,
-          `Descártala si quieres una app independiente: necesita una fuente de modelos, normalmente Ollama en tu equipo, salvo que uses el modelo integrado de Chrome. Según su README, Opera y Arc solo obtienen la interfaz de chat a página completa, no la barra lateral.`,
+          `Descártala si quieres una app independiente: necesita una fuente de modelos, normalmente Ollama en tu equipo, salvo que uses el modelo integrado de Chrome. Según su [README](https://github.com/n4ze3m/page-assist), Opera y Arc solo obtienen la interfaz de chat a página completa, no la barra lateral.`,
         ],
       },
       pick_open_webui: {
@@ -1961,7 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Open WebUI es una interfaz de chat gratuita y autoalojada que abres en el navegador, delante de Ollama o de cualquier API compatible con OpenAI.** La instalas con Docker o pip, o usas su app de escritorio para Mac, Windows y Linux, y trae chat con documentos y varios usuarios integrados. Varias personas pueden usarla desde sus propios navegadores.`,
           `${factsLine('open-webui', 'es', LABELS.es)}`,
-          `Descártala si quieres una app de escritorio para una sola persona y sin configuración. Usa una licencia propia, que el registro describe como de código disponible con una cláusula de marca; léela antes de renombrar o redistribuir la app. LibreChat, más abajo, tiene licencia MIT.`,
+          `Descártala si quieres una app de escritorio para una sola persona y sin configuración. Usa una licencia propia: según la [página de licencia](https://docs.openwebui.com/license/) del desarrollador, las versiones desde la 0.6.6 añaden una cláusula de marca y la licencia no es de código abierto aprobada por la OSI; léela antes de renombrar o redistribuir la app. LibreChat, más abajo, tiene licencia MIT.`,
         ],
       },
       pick_librechat: {
@@ -1970,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**LibreChat es una plataforma de chat gratuita con licencia MIT que alojas tú mismo con Docker y abres en el navegador.** Se conecta a servidores locales como Ollama y a proveedores alojados, y añade agentes, herramientas MCP, chat con archivos y opciones de inicio de sesión para varios usuarios. Puedes usarla solo para ti o dar cuentas a un equipo.`,
           `${factsLine('librechat', 'es', LABELS.es)}`,
-          `Descártala si no quieres mantener un servidor: es autoalojada y el registro solo lista la web, sin app de escritorio ni de móvil. Cuenta con una instalación con Docker y actualizaciones periódicas.`,
+          `Descártala si no quieres mantener un servidor: la alojas tú mismo, y el [README](https://github.com/danny-avila/LibreChat) incluye configuraciones de Docker Compose para instalarla. Cuenta con una instalación con Docker y actualizaciones periódicas.`,
         ],
       },
       picksTable: {
@@ -1988,7 +1988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Decide quién ejecuta el modelo.** Jan, Msty y Ensu pueden descargar y ejecutar un modelo por sí mismas, mientras que Chatbox, Page Assist, Open WebUI y LibreChat se conectan sobre todo a un servidor como Ollama o a una API alojada.`,
           `**Comprueba dónde se ejecuta el modelo.** La columna «Ejecución» muestra Local o Híbrido, y una app híbrida puede enviar tu texto a un modelo alojado.`,
           `**Compara los extras que te importan.** Chatear con tus propios documentos, herramientas MCP, agentes, dos modelos lado a lado y el inicio de sesión para varios usuarios están en unas apps y faltan en otras, así que revisa el registro antes de instalar.`,
-          `**Revisa la licencia, la configuración y la fecha de actualización.** Las licencias van de MIT a AGPL-3.0 y código cerrado, un servidor necesita Docker y mantenimiento, y una app sin actualización desde hace más de tres meses lleva una advertencia en su ficha del directorio y, en las opciones, en esta página.`,
+          `**Revisa la licencia, la configuración y la fecha de actualización.** Las licencias van de MIT y AGPL-3.0 a los términos propios de un desarrollador, un servidor necesita Docker y mantenimiento, y una app sin actualización desde hace más de tres meses lleva una advertencia en su ficha del directorio y, en las opciones, en esta página.`,
         ],
       },
       allApps: {
@@ -2003,7 +2003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `El precio, la licencia, las plataformas, dónde se ejecuta y la fecha de la última actualización se guardan una sola vez, en el registro de cada app. Esta página los lee de ahí, así que no puede contradecir la reseña de la app.`,
           `Las opciones siguen el sitio web, el README o la ficha de tienda de cada desarrollador. PromptQuorum no ejecutó ni midió estas apps para esta lista, por lo que no afirma nada sobre la velocidad, la calidad de las respuestas ni el tamaño de modelo que puede manejar una app.`,
-          `Una app solo aparece con su propia reseña de PromptQuorum. Las apps sin actualización fechada se muestran sin fecha, nunca como «sin actualización». La categoría es grande, así que la lista elige una app por necesidad en lugar de clasificar todas las de la tabla, y cada opción tiene una actualización en los últimos tres meses.`,
+          `Una app solo aparece con su propia reseña de PromptQuorum. Las apps sin actualización fechada se muestran sin fecha, nunca como «sin actualización». La categoría es grande, así que la lista elige una app por necesidad en lugar de clasificar todas las de la tabla. La fecha de la última actualización de cada opción aparece en su línea de datos y en la columna «Última actualización» de la tabla, y una app sin actualización desde hace más de tres meses lleva una advertencia.`,
         ],
       },
       commonMistakes: {
@@ -2025,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Cuál es la mejor app de chat con IA local?`, a: `Para la mayoría de las personas en un ordenador, Jan: es gratuita, de código abierto y funciona en Mac, Windows y Linux. Para modelos locales y en la nube en una sola ventana, Msty; para un móvil, Ensu; y para una interfaz web en tu propio servidor, Open WebUI o LibreChat. La elección correcta depende de dónde quieras chatear y de cuánta configuración aceptes.` },
           { q: `¿Qué diferencia hay entre una app de chat local y un ejecutor de modelos como Ollama?`, a: `Una app de chat es la ventana donde escribes, mientras que un ejecutor de modelos como Ollama carga el modelo y lo sirve a las apps. Algunas apps de chat incluyen su propio motor, como Jan, y clientes como Chatbox u Open WebUI se conectan a un ejecutor. La [guía para ejecutar y servir modelos](/es/power-local-llm/local-llm-run-serve-compared) compara los ejecutores.` },
           { q: `¿Qué apps de chat con IA local funcionan en el móvil?`, a: `Ensu ejecuta modelos en iPhone y Android, y la tabla también lista ${reviewLink('private-mind', 'es')}, ${reviewLink('off-grid-ai', 'es')}, ${reviewLink('layla', 'es')} y ${reviewLink('pocketpal-ai', 'es')}. Chatbox, ${reviewLink('conduit', 'es')} y ${reviewLink('reins', 'es')} conectan más bien un móvil a un modelo en tu propio equipo o servidor. Las listas de [iPhone](/es/power-local-llm/best-local-llm-apps-iphone) y [Android](/es/power-local-llm/best-local-llm-apps-android) comparan las apps de móvil a fondo.` },
-          { q: `¿Qué apps de chat puedo alojar para un equipo?`, a: `Open WebUI y LibreChat son interfaces web que alojas tú mismo, y ambas admiten varios usuarios. LibreChat tiene licencia MIT, mientras que Open WebUI usa su propia licencia de código disponible. La tabla también lista ${reviewLink('lobechat', 'es')}, ${reviewLink('libre-webui', 'es')} y ${reviewLink('lollms-webui', 'es')}; un servidor al que acceden varias personas necesita una capa de inicio de sesión y actualizaciones periódicas.` },
+          { q: `¿Qué apps de chat puedo alojar para un equipo?`, a: `Open WebUI y LibreChat son interfaces web que alojas tú mismo, y ambas admiten varios usuarios. LibreChat tiene licencia MIT, mientras que Open WebUI usa su propia licencia con cláusula de marca. La tabla también lista ${reviewLink('lobechat', 'es')}, ${reviewLink('libre-webui', 'es')} y ${reviewLink('lollms-webui', 'es')}; un servidor al que acceden varias personas necesita una capa de inicio de sesión y actualizaciones periódicas.` },
           { q: `¿Puedo chatear con mis propios documentos en una app de chat local?`, a: `Algunas apps pueden. Msty ofrece Knowledge Stacks, Cherry Studio bases de conocimiento, Open WebUI chat con documentos integrado y LibreChat chat con archivos; la tabla también lista ${reviewLink('anythingllm', 'es')}, pensada para chatear con documentos. [Chatear con tus datos con IA local: apps comparadas](/es/power-local-llm/local-ai-chat-with-data-compared) profundiza más.` },
           { q: `¿Una app de chat con IA local envía mis datos a algún sitio?`, a: `Puede hacerlo. La columna «Ejecución» muestra Local o Híbrido, y una app híbrida puede usar un modelo alojado, que recibe el texto que envías, o servicios en la nube para funciones concretas. Lee la sección de datos de la reseña de la app antes de chatear sobre temas privados.` },
           { q: `¿Las apps de chat locales son tan buenas como ChatGPT?`, a: `La app es solo la ventana, y las respuestas dependen del modelo que cargues. Un modelo local suele ser más pequeño que los mayores modelos alojados, así que algunas respuestas serán más débiles, y algunas apps no tienen búsqueda web. PromptQuorum no midió ninguna app para esta lista; [LLM locales frente a ChatGPT Plus](/es/local-llms/local-llms-vs-chatgpt-plus) compara los costes.` },
@@ -2115,10 +2115,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Qual é o melhor app de chat com IA local?`,
         answer: `Depende de onde você quer conversar e de quanta configuração aceita fazer. O Jan é o ponto de partida versátil no desktop, o Msty e o Cherry Studio trazem mais conforto e recursos, e o Ensu executa modelos no celular. O Chatbox, o Page Assist, o Open WebUI e o LibreChat se conectam principalmente a um servidor de modelos como o Ollama ou a um modelo hospedado.`,
         bullets: [
-          `Desktop em Mac, Windows ou Linux: Jan (gratuito, variante do Apache 2.0), Msty (freemium, código fechado), Cherry Studio (gratuito, AGPL-3.0).`,
+          `Desktop em Mac, Windows ou Linux: Jan (gratuito, variante do Apache 2.0), Msty (freemium, licença paga para uso profissional), Cherry Studio (gratuito, AGPL-3.0).`,
           `Celular e todos os dispositivos: o Ensu (gratuito, AGPL-3.0) executa modelos no celular; o Chatbox (gratuito, GPL-3.0) é um único app para desktop, celular e web.`,
           `Navegador: o Page Assist (gratuito, MIT) é uma barra lateral para Chrome, Firefox e Edge que conversa com modelos locais.`,
-          `Seu próprio servidor: Open WebUI (gratuito, código disponível) e LibreChat (gratuito, MIT) são interfaces web para uma pessoa ou uma equipe.`,
+          `Seu próprio servidor: Open WebUI (gratuito, licença própria com cláusula de marca) e LibreChat (gratuito, MIT) são interfaces web para uma pessoa ou uma equipe.`,
         ],
       },
     },
@@ -2176,18 +2176,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-jan',
         title: `${toolOf('jan').name}: App de desktop gratuito e de código aberto para começar`,
         content: [
-          `**O Jan é um app de chat para desktop, gratuito e de código aberto, que executa modelos no seu próprio computador com um motor llama.cpp integrado, com conexões opcionais a provedores na nuvem.** Ele não exige conta, baixa modelos de um catálogo integrado ou do Hugging Face e oferece também um servidor de API local e suporte a MCP. Instala-se em Mac, Windows e Linux.`,
+          `**O Jan é um app de chat para desktop, gratuito e de código aberto, que executa modelos no seu próprio computador com um motor llama.cpp integrado, com conexões opcionais a provedores na nuvem.** Ele baixa modelos do seu Hub integrado ou do Hugging Face e oferece também um servidor de API local e suporte a MCP. Segundo o [guia de início rápido](https://docs.jan.ai/desktop/quickstart) do desenvolvedor, os modelos locais não precisam de chave de API, e os modelos na nuvem precisam.`,
           `${factsLine('jan', 'pt', LABELS.pt)}`,
-          `Pule se você quer um app de celular ou uma interface web para outras pessoas, porque o registro lista só Mac, Windows e Linux. Segundo a análise, a licença é uma variante do Apache 2.0 com um pedido de atribuição, e os modelos têm licenças próprias.`,
+          `Pule se você quer um app de celular ou uma interface web para outras pessoas, porque o [README](https://github.com/janhq/jan) oferece downloads só para Windows, macOS e Linux. O [arquivo LICENSE](https://github.com/janhq/jan/blob/dev/LICENSE) é Apache 2.0 com um pedido de atribuição acrescentado, e os modelos têm licenças próprias.`,
         ],
       },
       pick_msty: {
         id: 'pick-msty',
         title: `${toolOf('msty').name}: Chat de desktop refinado para modelos locais e na nuvem`,
         content: [
-          `**O Msty é um app de chat para desktop que reúne modelos locais e na nuvem em uma só janela e pode mostrar dois deles lado a lado com o Split Chats.** Ele se conecta ao Ollama, ao LM Studio e ao llama.cpp, e com os Knowledge Stacks você conversa com os seus próprios arquivos. Funciona em Mac, Windows e Linux.`,
+          `**O Msty é um app de chat para desktop que reúne modelos locais e na nuvem em uma só janela e pode compará-los lado a lado com o Split Chats.** Com os Knowledge Stacks você faz perguntas sobre os seus próprios arquivos. Funciona em Mac, Windows e Linux.`,
           `${factsLine('msty', 'pt', LABELS.pt)}`,
-          `Pule se você precisa de código aberto, porque o app é de código fechado. O plano gratuito cobre o uso pessoal não comercial e limita alguns recursos; o uso profissional exige licença paga, como explica a análise.`,
+          `Pule se você precisa de código aberto ou do direito de redistribuir o app: os [termos](https://msty.ai/terms) do desenvolvedor tratam a distribuição do app sem aprovação prévia por escrito como abuso. Esses mesmos termos permitem o plano gratuito para os seus próprios fins privados e não comerciais, então o uso profissional exige licença paga, e alguns recursos existem só no plano pago.`,
         ],
       },
       pick_cherry_studio: {
@@ -2196,25 +2196,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Cherry Studio é um app de desktop gratuito, com licença AGPL-3.0, que adiciona agentes, ferramentas MCP e bases de conhecimento a um chat com vários provedores.** Funciona com modelos locais pelo Ollama e pelo LM Studio e com muitos provedores hospedados. Há versões de desktop para Windows, Mac e Linux.`,
           `${factsLine('cherry-studio', 'pt', LABELS.pt)}`,
-          `Pule se você quer uma única janela de chat simples, sem configuração: a análise indica um app mais simples para isso, e muitos recursos exigem ajustes. É um app de desktop para uma pessoa; para um servidor compartilhado, veja o Open WebUI ou o LibreChat mais abaixo.`,
+          `Pule se você quer uma única janela de chat simples: o [README](https://github.com/CherryHQ/cherry-studio) descreve uma estação de trabalho de IA com agentes, Skills, servidores MCP e bases de conhecimento locais, o que é mais do que um chat simples exige. É um app de desktop para uma pessoa; para um servidor compartilhado, veja o Open WebUI ou o LibreChat mais abaixo.`,
         ],
       },
       pick_ensu: {
         id: 'pick-ensu',
         title: `${toolOf('ensu').name}: App gratuito e de código aberto para celular e computador`,
         content: [
-          `**O Ensu é um app de chat gratuito e de código aberto da Ente Labs que executa modelos de linguagem baixados no seu celular ou computador, sem conta.** Ele roda em iPhone, Android, Mac, Windows e Linux e aceita imagens e ditado por voz local. O código-fonte está no GitHub sob a AGPL-3.0.`,
+          `**O Ensu é um app de chat gratuito e de código aberto da Ente Labs que executa modelos de linguagem baixados no seu celular ou computador, sem conta.** Segundo as [perguntas frequentes](https://ente.com/help/ensu/faq/) do desenvolvedor, ele não exige conta da Ente e aceita imagens anexadas e ditado por voz transcrito no próprio dispositivo. Ele roda em iPhone, Android, Mac, Windows e Linux, e o código-fonte está no [repositório do GitHub](https://github.com/ente-io/ente) da Ente, identificado como AGPL-3.0.`,
           `${factsLine('ensu', 'pt', LABELS.pt)}`,
-          `Pule se você quer hoje um app completo e acabado: o próprio fabricante diz que ele não é tão poderoso quanto o ChatGPT ou o Claude Code, que não tem busca na web e que a sincronização de chats ainda não está ativada. A versão web é experimental, e os modelos que você baixa têm licenças próprias.`,
+          `Pule se você quer hoje um app completo e acabado: o [post de lançamento](https://ente.com/blog/ensu/) do desenvolvedor diz que, por enquanto, ele não é tão poderoso quanto o ChatGPT ou o Claude Code, e as perguntas frequentes informam que ele não tem busca na web e que a sincronização criptografada de chats está desenvolvida, mas não ativada na versão atual. A versão web é experimental, e os modelos que você baixa têm licenças próprias.`,
         ],
       },
       pick_chatbox: {
         id: 'pick-chatbox',
         title: `${toolOf('chatbox').name}: Um app de chat para desktop, celular e web`,
         content: [
-          `**O Chatbox é um cliente de chat gratuito com apps para Windows, Mac, Linux, iPhone, Android e web.** Ele não executa um modelo por conta própria: você conecta as suas chaves de API ou um servidor local como o Ollama. O README indica GPLv3.`,
+          `**O Chatbox é um cliente de chat gratuito com apps para Windows, Mac, Linux, iPhone, Android e web.** Ele não executa um modelo por conta própria: você conecta as suas chaves de API ou um servidor local como o Ollama. O [README](https://github.com/chatboxai/chatbox) indica que a edição da comunidade é de código aberto sob a GPLv3.`,
           `${factsLine('chatbox', 'pt', LABELS.pt)}`,
-          `Pule se você quer um app que baixe e execute um modelo sozinho, porque o Chatbox precisa de um servidor de modelos ou de uma chave. Segundo a análise, os termos de uso acrescentam condições sobre modificação e uso comercial, e o serviço hospedado à parte, o Chatbox AI, envia mensagens aos servidores do editor.`,
+          `Pule se você quer um app que baixe e execute um modelo sozinho, porque o Chatbox precisa de um servidor de modelos ou de uma chave. Os [termos de uso](https://chatboxai.app/en/terms) do desenvolvedor acrescentam condições sobre a modificação do app e alguns usos comerciais, e as [perguntas frequentes do Chatbox AI](https://chatboxai.app/help-center/chatbox-ai-service-faqs) informam que o serviço hospedado à parte, o Chatbox AI, envia as suas mensagens aos servidores dele.`,
         ],
       },
       pick_page_assist: {
@@ -2223,7 +2223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Page Assist é uma extensão de navegador gratuita, com licença MIT, que adiciona uma barra lateral de chat e uma interface de chat em tela cheia para modelos locais.** Funciona no Chrome, no Firefox e no Edge e se conecta ao Ollama, ao modelo integrado do Chrome ou a qualquer endpoint compatível com a OpenAI. Seu recurso principal é fazer perguntas sobre a página aberta no navegador.`,
           `${factsLine('page-assist', 'pt', LABELS.pt)}`,
-          `Pule se você quer um app independente: ele precisa de uma fonte de modelos, em geral o Ollama no seu computador, a menos que você use o modelo integrado do Chrome. Segundo o README, o Opera e o Arc recebem só a interface em tela cheia, não a barra lateral.`,
+          `Pule se você quer um app independente: ele precisa de uma fonte de modelos, em geral o Ollama no seu computador, a menos que você use o modelo integrado do Chrome. Segundo o [README](https://github.com/n4ze3m/page-assist), o Opera e o Arc recebem só a interface em tela cheia, não a barra lateral.`,
         ],
       },
       pick_open_webui: {
@@ -2232,7 +2232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Open WebUI é uma interface de chat gratuita e auto-hospedada que você abre no navegador, na frente do Ollama ou de qualquer API compatível com a OpenAI.** Você o instala com Docker ou pip, ou usa o app de desktop para Mac, Windows e Linux; chat com documentos e suporte a vários usuários já vêm incluídos. Várias pessoas podem usá-lo a partir dos próprios navegadores.`,
           `${factsLine('open-webui', 'pt', LABELS.pt)}`,
-          `Pule se você quer um app de desktop sem configuração para uma só pessoa. Ele usa uma licença própria, que o registro descreve como de código disponível com uma cláusula de marca; leia-a antes de renomear ou redistribuir o app. O LibreChat, abaixo, tem licença MIT.`,
+          `Pule se você quer um app de desktop sem configuração para uma só pessoa. Ele usa uma licença própria: segundo a [página de licença](https://docs.openwebui.com/license/) do desenvolvedor, as versões a partir da 0.6.6 acrescentam uma cláusula de marca, e a licença não é de código aberto aprovada pela OSI; leia-a antes de renomear ou redistribuir o app. O LibreChat, abaixo, tem licença MIT.`,
         ],
       },
       pick_librechat: {
@@ -2241,7 +2241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O LibreChat é uma plataforma de chat gratuita, com licença MIT, que você hospeda com Docker e abre no navegador.** Ele se conecta a servidores locais como o Ollama e a provedores hospedados, e acrescenta agentes, ferramentas MCP, chat com arquivos e opções de login para vários usuários. Você pode usá-lo sozinho ou dar contas a uma equipe.`,
           `${factsLine('librechat', 'pt', LABELS.pt)}`,
-          `Pule se você não quer manter um servidor: ele é auto-hospedado e o registro lista só a web, sem app de desktop nem de celular. Conte com uma instalação via Docker e atualizações regulares.`,
+          `Pule se você não quer manter um servidor: você o hospeda por conta própria, e o [README](https://github.com/danny-avila/LibreChat) traz configurações de Docker Compose para a instalação. Conte com uma instalação via Docker e atualizações regulares.`,
         ],
       },
       picksTable: {
@@ -2259,7 +2259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Decida quem executa o modelo.** Jan, Msty e Ensu podem baixar e executar um modelo por conta própria, enquanto Chatbox, Page Assist, Open WebUI e LibreChat se conectam principalmente a um servidor como o Ollama ou a uma API hospedada.`,
           `**Confira onde o modelo roda.** A coluna “Execução” mostra Local ou Híbrido, e um app híbrido pode enviar o seu texto a um modelo hospedado.`,
           `**Compare os extras que importam para você.** Conversar com os seus documentos, ferramentas MCP, agentes, dois modelos lado a lado e login para vários usuários existem em alguns apps e faltam em outros; confira o registro antes de instalar.`,
-          `**Confira a licença, a configuração e a data de atualização.** As licenças vão de MIT a AGPL-3.0 e código fechado, um servidor exige Docker e manutenção, e um app sem atualização há mais de três meses leva um aviso no cartão do diretório e, nas opções, também nesta página.`,
+          `**Confira a licença, a configuração e a data de atualização.** As licenças vão de MIT e AGPL-3.0 a termos próprios do desenvolvedor, um servidor exige Docker e manutenção, e um app sem atualização há mais de três meses leva um aviso no cartão do diretório e, nas opções, também nesta página.`,
         ],
       },
       allApps: {
@@ -2274,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `Preço, licença, plataformas, onde o app roda e a data da última atualização ficam guardados uma única vez, no registro de cada app. Esta página os lê de lá, então não pode contradizer a análise do app.`,
           `As opções seguem o site, o README ou a página de loja de cada desenvolvedor. O PromptQuorum não executou nem mediu esses apps para esta lista e, por isso, não afirma nada sobre velocidade, qualidade das respostas ou o tamanho de modelo que um app consegue tratar.`,
-          `Um app só aparece com a sua própria análise do PromptQuorum. Apps sem atualização datada são mostrados sem data, nunca como “sem atualização”. A categoria é grande, então a lista escolhe um app por necessidade em vez de classificar todos os da tabela, e cada opção tem uma atualização nos últimos três meses.`,
+          `Um app só aparece com a sua própria análise do PromptQuorum. Apps sem atualização datada são mostrados sem data, nunca como “sem atualização”. A categoria é grande, então a lista escolhe um app por necessidade em vez de classificar todos os da tabela. A data da última atualização de cada opção aparece na sua linha de dados e na coluna “Última atualização” da tabela, e um app sem atualização há mais de três meses leva um aviso.`,
         ],
       },
       commonMistakes: {
@@ -2296,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Qual é o melhor app de chat com IA local?`, a: `Para a maioria das pessoas no computador, o Jan: é gratuito, de código aberto e roda em Mac, Windows e Linux. Para modelos locais e na nuvem em uma só janela, o Msty; para o celular, o Ensu; e para uma interface web no seu próprio servidor, o Open WebUI ou o LibreChat. A escolha certa depende de onde você quer conversar e de quanta configuração aceita.` },
           { q: `Qual é a diferença entre um app de chat local e um executor de modelos como o Ollama?`, a: `Um app de chat é a janela em que você digita, enquanto um executor de modelos como o Ollama carrega o modelo e o serve aos apps. Alguns apps de chat trazem o próprio motor, como o Jan, e clientes como o Chatbox ou o Open WebUI se conectam a um executor. O [guia para executar e servir modelos](/pt/power-local-llm/local-llm-run-serve-compared) compara os executores.` },
           { q: `Quais apps de chat com IA local funcionam no celular?`, a: `O Ensu executa modelos em iPhone e Android, e a tabela também lista ${reviewLink('private-mind', 'pt')}, ${reviewLink('off-grid-ai', 'pt')}, ${reviewLink('layla', 'pt')} e ${reviewLink('pocketpal-ai', 'pt')}. Chatbox, ${reviewLink('conduit', 'pt')} e ${reviewLink('reins', 'pt')} ligam o celular a um modelo no seu próprio computador ou servidor. As listas de [iPhone](/pt/power-local-llm/best-local-llm-apps-iphone) e [Android](/pt/power-local-llm/best-local-llm-apps-android) comparam os apps de celular em profundidade.` },
-          { q: `Quais apps de chat posso hospedar para uma equipe?`, a: `Open WebUI e LibreChat são interfaces web que você hospeda por conta própria, e ambos aceitam vários usuários. O LibreChat tem licença MIT, enquanto o Open WebUI usa uma licença própria de código disponível. A tabela também lista ${reviewLink('lobechat', 'pt')}, ${reviewLink('libre-webui', 'pt')} e ${reviewLink('lollms-webui', 'pt')}; um servidor acessado por várias pessoas precisa de uma camada de login e de atualizações regulares.` },
+          { q: `Quais apps de chat posso hospedar para uma equipe?`, a: `Open WebUI e LibreChat são interfaces web que você hospeda por conta própria, e ambos aceitam vários usuários. O LibreChat tem licença MIT, enquanto o Open WebUI usa uma licença própria com cláusula de marca. A tabela também lista ${reviewLink('lobechat', 'pt')}, ${reviewLink('libre-webui', 'pt')} e ${reviewLink('lollms-webui', 'pt')}; um servidor acessado por várias pessoas precisa de uma camada de login e de atualizações regulares.` },
           { q: `Posso conversar com os meus próprios documentos em um app de chat local?`, a: `Alguns apps permitem. O Msty oferece Knowledge Stacks, o Cherry Studio bases de conhecimento, o Open WebUI chat com documentos integrado e o LibreChat chat com arquivos; a tabela também lista o ${reviewLink('anythingllm', 'pt')}, feito para conversar com documentos. [Conversar com os seus dados com IA local: apps comparados](/pt/power-local-llm/local-ai-chat-with-data-compared) aprofunda o assunto.` },
           { q: `Um app de chat com IA local envia os meus dados para algum lugar?`, a: `Pode enviar. A coluna “Execução” mostra Local ou Híbrido, e um app híbrido pode usar um modelo hospedado, que recebe o texto enviado, ou serviços na nuvem para recursos específicos. Leia a seção de dados da análise do app antes de conversar sobre assuntos privados.` },
           { q: `Os apps de chat locais são tão bons quanto o ChatGPT?`, a: `O app é só a janela, e as respostas dependem do modelo que você carrega. Um modelo local costuma ser menor do que os maiores modelos hospedados, então algumas respostas serão mais fracas, e alguns apps não têm busca na web. O PromptQuorum não mediu nenhum app para esta lista; [LLMs locais vs. ChatGPT Plus](/pt/local-llms/local-llms-vs-chatgpt-plus) compara os custos.` },
@@ -2386,10 +2386,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `ما أفضل تطبيق دردشة بالذكاء الاصطناعي المحلي؟`,
         answer: `يعتمد ذلك على المكان الذي تريد الدردشة فيه وعلى قدر الإعداد الذي تقبله. Jan هو البداية المتعددة الاستخدامات على سطح المكتب، ويضيف Msty وCherry Studio سهولة ومزايا أكثر، ويشغّل Ensu النماذج على الهاتف. أما Chatbox وPage Assist وOpen WebUI وLibreChat فتتصل غالبًا بخادم نماذج مثل Ollama أو بنموذج مستضاف.`,
         bullets: [
-          `سطح المكتب على Mac أو Windows أو Linux: Jan (مجاني، نسخة معدّلة من Apache 2.0) وMsty (مجاني جزئيًا، مغلق المصدر) وCherry Studio (مجاني، AGPL-3.0).`,
+          `سطح المكتب على Mac أو Windows أو Linux: Jan (مجاني، نسخة معدّلة من Apache 2.0) وMsty (مجاني جزئيًا، ورخصة مدفوعة للاستخدام المهني) وCherry Studio (مجاني، AGPL-3.0).`,
           `الهاتف وكل الأجهزة: Ensu (مجاني، AGPL-3.0) يشغّل النماذج على الهاتف؛ وChatbox (مجاني، GPL-3.0) تطبيق واحد لسطح المكتب والهاتف والويب.`,
           `المتصفح: Page Assist (مجاني، MIT) شريط جانبي لمتصفحات Chrome وFirefox وEdge يتحدث مع نماذج محلية.`,
-          `خادمك الخاص: Open WebUI (مجاني، متاح المصدر) وLibreChat (مجاني، MIT) واجهتا ويب لشخص واحد أو لفريق.`,
+          `خادمك الخاص: Open WebUI (مجاني، برخصة خاصة مع بند للعلامة التجارية) وLibreChat (مجاني، MIT) واجهتا ويب لشخص واحد أو لفريق.`,
         ],
       },
     },
@@ -2447,18 +2447,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-jan',
         title: `${toolOf('jan').name}: تطبيق سطح مكتب مجاني ومفتوح المصدر للبداية`,
         content: [
-          `**Jan تطبيق دردشة لسطح المكتب، مجاني ومفتوح المصدر، يشغّل النماذج على حاسوبك عبر محرك llama.cpp المدمج، مع اتصالات اختيارية بمزوّدين سحابيين.** لا يحتاج إلى حساب، وينزّل النماذج من مركز مدمج أو من Hugging Face، ويقدّم أيضًا خادم واجهة برمجية محليًا ودعمًا لـ MCP. يُثبَّت على Mac وWindows وLinux.`,
+          `**Jan تطبيق دردشة لسطح المكتب، مجاني ومفتوح المصدر، يشغّل النماذج على حاسوبك عبر محرك llama.cpp المدمج، مع اتصالات اختيارية بمزوّدين سحابيين.** ينزّل النماذج من مركزه المدمج (Hub) أو من Hugging Face، ويقدّم أيضًا خادم واجهة برمجية محليًا ودعمًا لـ MCP. بحسب [دليل البدء السريع](https://docs.jan.ai/desktop/quickstart) لدى المطوّر، لا تحتاج النماذج المحلية إلى مفتاح API، بينما تحتاج إليه النماذج السحابية.`,
           `${factsLine('jan', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت تطبيقًا للهاتف أو واجهة ويب لأشخاص آخرين، لأن السجل يذكر Mac وWindows وLinux فقط. بحسب مراجعته، رخصته نسخة معدّلة من Apache 2.0 مع طلب إسناد، وللنماذج رخصها الخاصة.`,
+          `تجاوزه إن أردت تطبيقًا للهاتف أو واجهة ويب لأشخاص آخرين، لأن [ملف README](https://github.com/janhq/jan) يتيح التنزيل لـ Windows وmacOS وLinux فقط. أما [ملف LICENSE](https://github.com/janhq/jan/blob/dev/LICENSE) فهو Apache 2.0 مع طلب إسناد مضاف، وللنماذج رخصها الخاصة.`,
         ],
       },
       pick_msty: {
         id: 'pick-msty',
         title: `${toolOf('msty').name}: دردشة أنيقة على سطح المكتب لنماذج محلية وسحابية`,
         content: [
-          `**Msty تطبيق دردشة لسطح المكتب يجمع النماذج المحلية والسحابية في نافذة واحدة، ويستطيع عرض اثنين منها جنبًا إلى جنب عبر Split Chats.** يتصل بـ Ollama وLM Studio وllama.cpp، وتتيح لك Knowledge Stacks الدردشة مع ملفاتك. يعمل على Mac وWindows وLinux.`,
+          `**Msty تطبيق دردشة لسطح المكتب يجمع النماذج المحلية والسحابية في نافذة واحدة، ويستطيع مقارنتها جنبًا إلى جنب عبر Split Chats.** تتيح لك Knowledge Stacks طرح أسئلة عن ملفاتك. يعمل على Mac وWindows وLinux.`,
           `${factsLine('msty', 'ar', LABELS.ar)}`,
-          `تجاوزه إن كنت تحتاج إلى شيفرة مفتوحة المصدر، فالتطبيق مغلق المصدر. تغطي الباقة المجانية الاستخدام الشخصي غير التجاري وتحدّ بعض المزايا، ويتطلب الاستخدام المهني رخصة مدفوعة، كما توضح مراجعته.`,
+          `تجاوزه إن كنت تحتاج إلى شيفرة مفتوحة المصدر أو إلى حق إعادة توزيع التطبيق: تعدّ [شروط](https://msty.ai/terms) المطوّر توزيع التطبيق دون موافقة كتابية مسبقة إساءة استخدام. وتسمح الشروط نفسها بالباقة المجانية لأغراضك الخاصة غير التجارية، لذا يتطلب الاستخدام المهني رخصة مدفوعة، وبعض المزايا متاحة في الباقة المدفوعة فقط.`,
         ],
       },
       pick_cherry_studio: {
@@ -2467,25 +2467,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cherry Studio تطبيق سطح مكتب مجاني برخصة AGPL-3.0، يضيف وكلاء وأدوات MCP وقواعد معرفة إلى دردشة متعددة المزوّدين.** يعمل مع نماذج محلية عبر Ollama وLM Studio ومع كثير من المزوّدين المستضافين. تتوفر نسخ سطح المكتب لـ Windows وMac وLinux.`,
           `${factsLine('cherry-studio', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت نافذة دردشة واحدة بسيطة دون إعداد: تحيل مراجعته إلى تطبيق أبسط لذلك، وتحتاج كثير من المزايا إلى ضبط. إنه تطبيق سطح مكتب لشخص واحد؛ ولخادم مشترك انظر Open WebUI أو LibreChat أدناه.`,
+          `تجاوزه إن أردت نافذة دردشة واحدة بسيطة: يصف [README](https://github.com/CherryHQ/cherry-studio) محطة عمل للذكاء الاصطناعي بوكلاء وSkills وخوادم MCP وقواعد معرفة محلية، وهذا أكثر مما تحتاج إليه دردشة بسيطة. إنه تطبيق سطح مكتب لشخص واحد؛ ولخادم مشترك انظر Open WebUI أو LibreChat أدناه.`,
         ],
       },
       pick_ensu: {
         id: 'pick-ensu',
         title: `${toolOf('ensu').name}: تطبيق مجاني ومفتوح المصدر للهاتف والحاسوب`,
         content: [
-          `**Ensu تطبيق دردشة مجاني ومفتوح المصدر من Ente Labs يشغّل نماذج لغوية منزَّلة على هاتفك أو حاسوبك دون حساب.** يعمل على iPhone وAndroid وMac وWindows وLinux، ويقبل إدخال الصور والإملاء الصوتي المحلي. الشيفرة المصدرية على GitHub برخصة AGPL-3.0.`,
+          `**Ensu تطبيق دردشة مجاني ومفتوح المصدر من Ente Labs يشغّل نماذج لغوية منزَّلة على هاتفك أو حاسوبك دون حساب.** بحسب [الأسئلة الشائعة](https://ente.com/help/ensu/faq/) لدى المطوّر، لا يحتاج إلى حساب Ente ويدعم مرفقات الصور والإملاء الصوتي الذي يُحوَّل إلى نص على الجهاز. يعمل على iPhone وAndroid وMac وWindows وLinux، وشيفرته المصدرية في [مستودع GitHub](https://github.com/ente-io/ente) الخاص بـ Ente الموسوم بـ AGPL-3.0.`,
           `${factsLine('ensu', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت اليوم تطبيقًا شاملًا مكتملًا: تقول الجهة المطوِّرة نفسها إنه ليس بقوة ChatGPT أو Claude Code، ولا يملك بحثًا على الويب، ومزامنة الدردشات لم تُفعَّل بعد. نسخة الويب تجريبية، وللنماذج التي تنزّلها رخصها الخاصة.`,
+          `تجاوزه إن أردت اليوم تطبيقًا شاملًا مكتملًا: يقول [إعلان الإطلاق](https://ente.com/blog/ensu/) لدى المطوّر إنه ليس حاليًا بقوة ChatGPT أو Claude Code، وتذكر الأسئلة الشائعة أنه لا يملك بحثًا على الويب وأن مزامنة الدردشات المشفّرة مطوَّرة لكنها غير مفعَّلة في الإصدار الحالي. نسخة الويب تجريبية، وللنماذج التي تنزّلها رخصها الخاصة.`,
         ],
       },
       pick_chatbox: {
         id: 'pick-chatbox',
         title: `${toolOf('chatbox').name}: تطبيق دردشة واحد لسطح المكتب والهاتف والويب`,
         content: [
-          `**Chatbox عميل دردشة مجاني بتطبيقات لـ Windows وMac وLinux وiPhone وAndroid والويب.** لا يشغّل نموذجًا بنفسه: تربط به مفاتيح API الخاصة بك أو خادمًا محليًا مثل Ollama. يذكر ملف README رخصة GPLv3.`,
+          `**Chatbox عميل دردشة مجاني بتطبيقات لـ Windows وMac وLinux وiPhone وAndroid والويب.** لا يشغّل نموذجًا بنفسه: تربط به مفاتيح API الخاصة بك أو خادمًا محليًا مثل Ollama. يذكر [ملف README](https://github.com/chatboxai/chatbox) أن النسخة المجتمعية مفتوحة المصدر برخصة GPLv3.`,
           `${factsLine('chatbox', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت تطبيقًا ينزّل نموذجًا ويشغّله بنفسه، لأن Chatbox يحتاج إلى خادم نماذج أو مفتاح. بحسب مراجعته، تضيف شروط الاستخدام قيودًا على التعديل والاستخدام التجاري، وخدمته المستضافة المنفصلة Chatbox AI ترسل الرسائل إلى خوادم الناشر.`,
+          `تجاوزه إن أردت تطبيقًا ينزّل نموذجًا ويشغّله بنفسه، لأن Chatbox يحتاج إلى خادم نماذج أو مفتاح. تضيف [شروط الاستخدام](https://chatboxai.app/en/terms) لدى المطوّر قيودًا على تعديل التطبيق وعلى بعض أنواع الاستخدام التجاري، وتذكر [الأسئلة الشائعة لـ Chatbox AI](https://chatboxai.app/help-center/chatbox-ai-service-faqs) أن خدمة Chatbox AI المستضافة المنفصلة ترسل رسائلك إلى خوادمها.`,
         ],
       },
       pick_page_assist: {
@@ -2494,7 +2494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Page Assist إضافة متصفح مجانية برخصة MIT تضيف شريط دردشة جانبيًا وواجهة دردشة بكامل الصفحة للنماذج المحلية.** تعمل في Chrome وFirefox وEdge وتتصل بـ Ollama أو بالنموذج المدمج في Chrome أو بأي نقطة نهاية متوافقة مع OpenAI. ميزتها الأساسية طرح أسئلة عن صفحة الويب المفتوحة أمامك.`,
           `${factsLine('page-assist', 'ar', LABELS.ar)}`,
-          `تجاوزها إن أردت تطبيقًا مستقلًا: تحتاج إلى مصدر نماذج، عادةً Ollama على حاسوبك، ما لم تستخدم النموذج المدمج في Chrome. بحسب ملف README، يحصل Opera وArc على واجهة الدردشة بكامل الصفحة فقط دون الشريط الجانبي.`,
+          `تجاوزها إن أردت تطبيقًا مستقلًا: تحتاج إلى مصدر نماذج، عادةً Ollama على حاسوبك، ما لم تستخدم النموذج المدمج في Chrome. بحسب [ملف README](https://github.com/n4ze3m/page-assist)، يحصل Opera وArc على واجهة الدردشة بكامل الصفحة فقط دون الشريط الجانبي.`,
         ],
       },
       pick_open_webui: {
@@ -2503,7 +2503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Open WebUI واجهة دردشة مجانية ذاتية الاستضافة تفتحها في المتصفح أمام Ollama أو أي واجهة برمجية متوافقة مع OpenAI.** تثبّتها عبر Docker أو pip، أو تستخدم تطبيق سطح المكتب لـ Mac وWindows وLinux، وفيها دردشة مع المستندات ودعم لعدة مستخدمين. يستطيع عدة أشخاص استخدامها من متصفحاتهم.`,
           `${factsLine('open-webui', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت تطبيق سطح مكتب لشخص واحد دون إعداد. يعمل برخصة خاصة به يصفها السجل بأنها متاحة المصدر مع بند للعلامة التجارية؛ اقرأها قبل أن تغيّر اسم التطبيق أو تعيد توزيعه. أما LibreChat أدناه فبرخصة MIT.`,
+          `تجاوزه إن أردت تطبيق سطح مكتب لشخص واحد دون إعداد. يعمل برخصة خاصة به: بحسب [صفحة الرخصة](https://docs.openwebui.com/license/) لدى المطوّر، تضيف الإصدارات منذ 0.6.6 بندًا للعلامة التجارية، والرخصة ليست رخصة مفتوحة المصدر معتمدة من OSI؛ اقرأها قبل أن تغيّر اسم التطبيق أو تعيد توزيعه. أما LibreChat أدناه فبرخصة MIT.`,
         ],
       },
       pick_librechat: {
@@ -2512,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**LibreChat منصة دردشة مجانية برخصة MIT تستضيفها بنفسك عبر Docker وتفتحها في المتصفح.** تتصل بخوادم محلية مثل Ollama وبمزوّدين مستضافين، وتضيف وكلاء وأدوات MCP ودردشة مع الملفات وخيارات تسجيل دخول لعدة مستخدمين. يمكنك تشغيلها لنفسك أو منح فريق حسابات.`,
           `${factsLine('librechat', 'ar', LABELS.ar)}`,
-          `تجاوزه إن لم ترد تشغيل خادم: هو ذاتي الاستضافة ويذكر السجل الويب فقط، دون تطبيق لسطح المكتب أو الهاتف. خطّط لإعداد Docker وتحديثات منتظمة.`,
+          `تجاوزه إن لم ترد تشغيل خادم: تستضيفه بنفسك، ويضم [README](https://github.com/danny-avila/LibreChat) إعدادات Docker Compose للتثبيت. خطّط لإعداد Docker وتحديثات منتظمة.`,
         ],
       },
       picksTable: {
@@ -2530,7 +2530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**قرّر من يشغّل النموذج.** يستطيع Jan وMsty وEnsu تنزيل نموذج وتشغيله بنفسها، بينما تتصل Chatbox وPage Assist وOpen WebUI وLibreChat غالبًا بخادم مثل Ollama أو بواجهة برمجية مستضافة.`,
           `**تحقق من مكان تشغيل النموذج.** يعرض عمود «التشغيل» محلي أو مختلط، وقد يرسل التطبيق المختلط نصك إلى نموذج مستضاف.`,
           `**قارن الإضافات التي تهمك.** الدردشة مع مستنداتك وأدوات MCP والوكلاء وعرض نموذجين جنبًا إلى جنب وتسجيل الدخول لعدة مستخدمين موجودة في بعض التطبيقات وغائبة عن غيرها، فراجع السجل قبل التثبيت.`,
-          `**تحقق من الرخصة والإعداد وتاريخ التحديث.** تتراوح الرخص بين MIT وAGPL-3.0 والمصدر المغلق، ويحتاج الخادم إلى Docker وصيانة، ويحمل التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تحذيرًا على بطاقته في الدليل وعلى هذه الصفحة إن كان من الخيارات.`,
+          `**تحقق من الرخصة والإعداد وتاريخ التحديث.** تتراوح الرخص بين MIT وAGPL-3.0 وشروط خاصة بالمطوّر، ويحتاج الخادم إلى Docker وصيانة، ويحمل التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تحذيرًا على بطاقته في الدليل وعلى هذه الصفحة إن كان من الخيارات.`,
         ],
       },
       allApps: {
@@ -2545,7 +2545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `يُحفظ السعر والرخصة والمنصات ومكان التشغيل وتاريخ آخر تحديث مرة واحدة في سجل كل تطبيق بالدليل. تقرؤها هذه الصفحة من هناك، فلا يمكن أن تناقض مراجعة التطبيق.`,
           `تتبع الخيارات الموقع الرسمي لكل جهة مطوِّرة أو ملف README أو صفحة المتجر. لم تشغّل PromptQuorum هذه التطبيقات ولم تقِسها من أجل هذه القائمة، ولذلك لا تدّعي شيئًا عن السرعة أو جودة الإجابات أو حجم النموذج الذي يستطيع التطبيق التعامل معه.`,
-          `لا يُدرج التطبيق إلا إن كانت له مراجعة PromptQuorum خاصة به. وتُعرض التطبيقات التي لا تاريخ لتحديثها دون تاريخ، ولا تُعرض أبدًا على أنها «بلا تحديث». الفئة كبيرة، لذا تختار القائمة تطبيقًا واحدًا لكل حاجة بدل ترتيب كل تطبيقات الجدول، ولكل خيار تحديث خلال الأشهر الثلاثة الأخيرة.`,
+          `لا يُدرج التطبيق إلا إن كانت له مراجعة PromptQuorum خاصة به. وتُعرض التطبيقات التي لا تاريخ لتحديثها دون تاريخ، ولا تُعرض أبدًا على أنها «بلا تحديث». الفئة كبيرة، لذا تختار القائمة تطبيقًا واحدًا لكل حاجة بدل ترتيب كل تطبيقات الجدول. ويظهر تاريخ آخر تحديث لكل خيار في سطر بياناته وفي عمود «آخر تحديث» بالجدول، ويحمل التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تحذيرًا.`,
         ],
       },
       commonMistakes: {
@@ -2567,7 +2567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `ما أفضل تطبيق دردشة بالذكاء الاصطناعي المحلي؟`, a: `لمعظم الناس على الحاسوب هو Jan: مجاني ومفتوح المصدر ويعمل على Mac وWindows وLinux. ولنماذج محلية وسحابية في نافذة واحدة هو Msty، وللهاتف Ensu، ولواجهة ويب على خادمك الخاص Open WebUI أو LibreChat. يعتمد الاختيار الصحيح على مكان الدردشة وعلى قدر الإعداد الذي تقبله.` },
           { q: `ما الفرق بين تطبيق دردشة محلي ومشغّل نماذج مثل Ollama؟`, a: `تطبيق الدردشة هو النافذة التي تكتب فيها، أما مشغّل النماذج مثل Ollama فيحمّل النموذج ويقدّمه للتطبيقات. يضم بعض تطبيقات الدردشة محركًا خاصًا بها مثل Jan، وتتصل عملاء مثل Chatbox أو Open WebUI بمشغّل. يقارن [دليل التشغيل والتقديم](/ar/power-local-llm/local-llm-run-serve-compared) بين المشغّلات.` },
           { q: `أي تطبيقات الدردشة بالذكاء الاصطناعي المحلي تعمل على الهاتف؟`, a: `يشغّل Ensu النماذج على iPhone وAndroid، ويسرد الجدول أيضًا ${reviewLink('private-mind', 'ar')} و${reviewLink('off-grid-ai', 'ar')} و${reviewLink('layla', 'ar')} و${reviewLink('pocketpal-ai', 'ar')}. أما Chatbox و${reviewLink('conduit', 'ar')} و${reviewLink('reins', 'ar')} فتربط الهاتف بنموذج على حاسوبك أو خادمك. وتقارن قائمتا [iPhone](/ar/power-local-llm/best-local-llm-apps-iphone) و[Android](/ar/power-local-llm/best-local-llm-apps-android) تطبيقات الهاتف بتوسع.` },
-          { q: `أي تطبيقات الدردشة يمكنني استضافتها لفريق؟`, a: `Open WebUI وLibreChat واجهتا ويب تستضيفهما بنفسك، وكلتاهما تدعمان عدة مستخدمين. LibreChat برخصة MIT، بينما يعمل Open WebUI برخصته الخاصة المتاحة المصدر. ويسرد الجدول أيضًا ${reviewLink('lobechat', 'ar')} و${reviewLink('libre-webui', 'ar')} و${reviewLink('lollms-webui', 'ar')}؛ والخادم الذي يصل إليه عدة أشخاص يحتاج إلى طبقة تسجيل دخول وتحديثات منتظمة.` },
+          { q: `أي تطبيقات الدردشة يمكنني استضافتها لفريق؟`, a: `Open WebUI وLibreChat واجهتا ويب تستضيفهما بنفسك، وكلتاهما تدعمان عدة مستخدمين. LibreChat برخصة MIT، بينما يعمل Open WebUI برخصته الخاصة التي تتضمن بندًا للعلامة التجارية. ويسرد الجدول أيضًا ${reviewLink('lobechat', 'ar')} و${reviewLink('libre-webui', 'ar')} و${reviewLink('lollms-webui', 'ar')}؛ والخادم الذي يصل إليه عدة أشخاص يحتاج إلى طبقة تسجيل دخول وتحديثات منتظمة.` },
           { q: `هل أستطيع الدردشة مع مستنداتي في تطبيق دردشة محلي؟`, a: `بعض التطبيقات تتيح ذلك. يقدّم Msty ميزة Knowledge Stacks، ويقدّم Cherry Studio قواعد معرفة، وفي Open WebUI دردشة مدمجة مع المستندات، وفي LibreChat دردشة مع الملفات؛ ويسرد الجدول أيضًا ${reviewLink('anythingllm', 'ar')} المصمَّم للدردشة مع المستندات. ويتوسع [الدردشة مع بياناتك بالذكاء الاصطناعي المحلي: مقارنة التطبيقات](/ar/power-local-llm/local-ai-chat-with-data-compared) في الموضوع.` },
           { q: `هل يرسل تطبيق دردشة بالذكاء الاصطناعي المحلي بياناتي إلى مكان ما؟`, a: `قد يحدث ذلك. يعرض عمود «التشغيل» محلي أو مختلط، وقد يستخدم التطبيق المختلط نموذجًا مستضافًا يتلقى النص المرسل، أو خدمات سحابية لميزات بعينها. اقرأ قسم البيانات في مراجعة التطبيق قبل أن تدردش في أمور خاصة.` },
           { q: `هل تطبيقات الدردشة المحلية بجودة ChatGPT؟`, a: `التطبيق مجرد نافذة، وتعتمد الإجابات على النموذج الذي تحمّله. النموذج المحلي أصغر عادةً من أكبر النماذج المستضافة، فتكون بعض الإجابات أضعف، وبعض التطبيقات بلا بحث على الويب. لم تقِس PromptQuorum أي تطبيق من أجل هذه القائمة؛ ويقارن [النماذج المحلية مقابل ChatGPT Plus](/ar/local-llms/local-llms-vs-chatgpt-plus) التكاليف.` },
@@ -2657,10 +2657,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `가장 좋은 로컬 AI 채팅 앱은 무엇입니까?`,
         answer: `어디에서 채팅하고 싶은지, 설정 작업을 얼마나 감수할 수 있는지에 따라 다릅니다. Jan은 데스크톱에서 무난하게 시작하기 좋고, Msty와 Cherry Studio는 편의성과 기능을 더하며, Ensu는 스마트폰에서 모델을 실행합니다. Chatbox, Page Assist, Open WebUI, LibreChat은 주로 Ollama 같은 모델 서버나 호스팅 모델에 연결합니다.`,
         bullets: [
-          `Mac, Windows, Linux 데스크톱: Jan(무료, Apache 2.0 변형), Msty(프리미엄, 비공개 소스), Cherry Studio(무료, AGPL-3.0).`,
+          `Mac, Windows, Linux 데스크톱: Jan(무료, Apache 2.0 변형), Msty(프리미엄, 업무용은 유료 라이선스), Cherry Studio(무료, AGPL-3.0).`,
           `스마트폰과 모든 기기: Ensu(무료, AGPL-3.0)는 스마트폰에서 모델을 실행하고, Chatbox(무료, GPL-3.0)는 데스크톱·스마트폰·웹에서 쓰는 하나의 앱입니다.`,
           `브라우저: Page Assist(무료, MIT)는 로컬 모델과 대화하는 Chrome·Firefox·Edge용 사이드바입니다.`,
-          `자체 서버: Open WebUI(무료, 소스 공개형)와 LibreChat(무료, MIT)는 한 명 또는 팀을 위한 웹 화면입니다.`,
+          `자체 서버: Open WebUI(무료, 브랜딩 조항이 있는 자체 라이선스)와 LibreChat(무료, MIT)는 한 명 또는 팀을 위한 웹 화면입니다.`,
         ],
       },
     },
@@ -2718,18 +2718,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-jan',
         title: `${toolOf('jan').name}: 무료 오픈소스 데스크톱 앱으로 시작하기`,
         content: [
-          `**Jan은 내장 llama.cpp 엔진으로 내 컴퓨터에서 모델을 실행하는 무료 오픈소스 데스크톱 채팅 앱이며, 클라우드 제공업체에도 선택적으로 연결할 수 있습니다.** 계정이 필요 없고, 내장 모델 허브나 Hugging Face에서 모델을 내려받으며, 로컬 API 서버와 MCP 도구도 지원합니다. Mac, Windows, Linux에 설치할 수 있습니다.`,
+          `**Jan은 내장 llama.cpp 엔진으로 내 컴퓨터에서 모델을 실행하는 무료 오픈소스 데스크톱 채팅 앱이며, 클라우드 제공업체에도 선택적으로 연결할 수 있습니다.** 내장 모델 허브나 Hugging Face에서 모델을 내려받으며, 로컬 API 서버와 MCP 도구도 지원합니다. 개발사의 [빠른 시작 안내](https://docs.jan.ai/desktop/quickstart)에 따르면 로컬 모델에는 API 키가 필요 없고, 클라우드 모델에는 필요합니다.`,
           `${factsLine('jan', 'ko', LABELS.ko)}`,
-          `스마트폰 앱이나 다른 사람이 쓸 웹 화면이 필요하다면 건너뛰십시오. 기록에는 Mac, Windows, Linux만 나옵니다. 리뷰에 따르면 라이선스는 출처 표시 요청이 붙은 Apache 2.0 변형이며, 모델에는 별도의 라이선스가 있습니다.`,
+          `스마트폰 앱이나 다른 사람이 쓸 웹 화면이 필요하다면 건너뛰십시오. [README](https://github.com/janhq/jan)가 다운로드를 안내하는 것은 Windows, macOS, Linux뿐입니다. [LICENSE 파일](https://github.com/janhq/jan/blob/dev/LICENSE)은 출처 표시 요청이 추가된 Apache 2.0이며, 모델에는 별도의 라이선스가 있습니다.`,
         ],
       },
       pick_msty: {
         id: 'pick-msty',
         title: `${toolOf('msty').name}: 로컬·클라우드 모델용으로 다듬어진 데스크톱 채팅`,
         content: [
-          `**Msty는 로컬과 클라우드 모델을 한 창에 모으고, Split Chats로 두 모델을 나란히 보여 줄 수 있는 데스크톱 채팅 앱입니다.** Ollama, LM Studio, llama.cpp에 연결되며, Knowledge Stacks로 내 파일과 채팅할 수 있습니다. Mac, Windows, Linux에서 실행됩니다.`,
+          `**Msty는 로컬과 클라우드 모델을 한 창에 모으고, Split Chats로 나란히 비교할 수 있는 데스크톱 채팅 앱입니다.** Knowledge Stacks로 내 파일에 대해 질문할 수 있습니다. Mac, Windows, Linux에서 실행됩니다.`,
           `${factsLine('msty', 'ko', LABELS.ko)}`,
-          `소스 코드 공개가 필수라면 건너뛰십시오. 이 앱은 비공개 소스입니다. 무료 요금제는 개인 비상업적 사용용이고 일부 기능이 제한되며, 업무용으로는 유료 라이선스가 필요하다고 리뷰에서 설명합니다.`,
+          `소스 코드 공개나 앱 재배포 권리가 필수라면 건너뛰십시오. 개발사의 [이용 약관](https://msty.ai/terms)은 서면 사전 승인 없는 앱 배포를 오용으로 규정합니다. 같은 약관은 무료 요금제를 본인의 사적인 비상업적 목적으로 허용하므로 업무용에는 유료 라이선스가 필요하며, 일부 기능은 유료 요금제에만 있습니다.`,
         ],
       },
       pick_cherry_studio: {
@@ -2738,25 +2738,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cherry Studio는 여러 제공업체를 지원하는 채팅에 에이전트, MCP 도구, 지식 베이스를 더한 무료 AGPL-3.0 데스크톱 앱입니다.** Ollama와 LM Studio를 통한 로컬 모델과 다양한 호스팅 제공업체를 함께 쓸 수 있습니다. 데스크톱 버전은 Windows, Mac, Linux용이 있습니다.`,
           `${factsLine('cherry-studio', 'ko', LABELS.ko)}`,
-          `설정 없는 단순한 채팅 창 하나만 원한다면 건너뛰십시오. 리뷰도 그런 용도에는 더 단순한 앱을 권하며, 많은 기능에 설정이 필요합니다. 한 사람을 위한 데스크톱 앱이므로, 공유 서버가 필요하면 아래 Open WebUI나 LibreChat을 보십시오.`,
+          `단순한 채팅 창 하나만 원한다면 건너뛰십시오. [README](https://github.com/CherryHQ/cherry-studio)는 에이전트, Skills, MCP 서버, 로컬 지식 베이스를 갖춘 AI 워크스테이션으로 설명하며, 단순한 채팅에는 과한 구성입니다. 한 사람을 위한 데스크톱 앱이므로, 공유 서버가 필요하면 아래 Open WebUI나 LibreChat을 보십시오.`,
         ],
       },
       pick_ensu: {
         id: 'pick-ensu',
         title: `${toolOf('ensu').name}: 스마트폰과 컴퓨터에서 쓰는 무료 오픈소스 앱`,
         content: [
-          `**Ensu는 Ente Labs의 무료 오픈소스 채팅 앱으로, 내려받은 언어 모델을 계정 없이 스마트폰이나 컴퓨터에서 실행합니다.** iPhone, Android, Mac, Windows, Linux에서 실행되며 이미지 입력과 로컬 음성 받아쓰기를 지원합니다. 소스 코드는 GitHub에 AGPL-3.0으로 공개되어 있습니다.`,
+          `**Ensu는 Ente Labs의 무료 오픈소스 채팅 앱으로, 내려받은 언어 모델을 계정 없이 스마트폰이나 컴퓨터에서 실행합니다.** 개발사의 [FAQ](https://ente.com/help/ensu/faq/)에 따르면 Ente 계정이 필요 없고, 이미지 첨부와 기기에서 텍스트로 변환되는 음성 받아쓰기를 지원합니다. iPhone, Android, Mac, Windows, Linux에서 실행되며, 소스 코드는 Ente의 [GitHub 저장소](https://github.com/ente-io/ente)에 있고 이 저장소에는 AGPL-3.0이 표시되어 있습니다.`,
           `${factsLine('ensu', 'ko', LABELS.ko)}`,
-          `지금 당장 완성도 높은 만능 앱이 필요하다면 건너뛰십시오. 개발사 스스로 ChatGPT나 Claude Code만큼 강력하지 않다고 밝히고 있으며, 웹 검색이 없고 채팅 동기화도 아직 켜져 있지 않습니다. 웹 버전은 실험적이고, 내려받는 모델에는 별도의 라이선스가 있습니다.`,
+          `지금 당장 완성도 높은 만능 앱이 필요하다면 건너뛰십시오. 개발사의 [출시 글](https://ente.com/blog/ensu/)은 현재 ChatGPT나 Claude Code만큼 강력하지 않다고 밝히고 있으며, FAQ에 따르면 웹 검색이 없고 암호화된 채팅 동기화는 개발되었지만 현재 버전에서는 켜져 있지 않습니다. 웹 버전은 실험적이고, 내려받는 모델에는 별도의 라이선스가 있습니다.`,
         ],
       },
       pick_chatbox: {
         id: 'pick-chatbox',
         title: `${toolOf('chatbox').name}: 데스크톱·스마트폰·웹에서 쓰는 하나의 채팅 앱`,
         content: [
-          `**Chatbox는 Windows, Mac, Linux, iPhone, Android, 웹용 앱이 있는 무료 채팅 클라이언트입니다.** 모델을 직접 실행하지는 않고, 내 API 키나 Ollama 같은 로컬 서버에 연결합니다. README에는 GPLv3로 적혀 있습니다.`,
+          `**Chatbox는 Windows, Mac, Linux, iPhone, Android, 웹용 앱이 있는 무료 채팅 클라이언트입니다.** 모델을 직접 실행하지는 않고, 내 API 키나 Ollama 같은 로컬 서버에 연결합니다. [README](https://github.com/chatboxai/chatbox)에는 커뮤니티 에디션이 GPLv3로 공개되어 있다고 적혀 있습니다.`,
           `${factsLine('chatbox', 'ko', LABELS.ko)}`,
-          `모델을 스스로 내려받아 실행하는 앱을 원한다면 건너뛰십시오. Chatbox에는 모델 서버나 키가 필요합니다. 리뷰에 따르면 이용 약관에 수정과 상업적 사용에 관한 조건이 있고, 별도의 호스팅 서비스인 Chatbox AI는 메시지를 게시자의 서버로 보냅니다.`,
+          `모델을 스스로 내려받아 실행하는 앱을 원한다면 건너뛰십시오. Chatbox에는 모델 서버나 키가 필요합니다. 개발사의 [이용 약관](https://chatboxai.app/en/terms)에는 앱 수정과 일부 상업적 사용에 관한 조건이 있고, [Chatbox AI FAQ](https://chatboxai.app/help-center/chatbox-ai-service-faqs)에 따르면 별도의 호스팅 서비스인 Chatbox AI는 메시지를 해당 서비스의 서버로 보냅니다.`,
         ],
       },
       pick_page_assist: {
@@ -2765,7 +2765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Page Assist는 로컬 모델용 채팅 사이드바와 전체 화면 채팅 인터페이스를 추가하는 무료 MIT 라이선스 브라우저 확장 프로그램입니다.** Chrome, Firefox, Edge에서 동작하며 Ollama, Chrome 내장 모델, OpenAI 호환 엔드포인트에 연결됩니다. 핵심 기능은 지금 열어 둔 웹페이지에 대해 질문하는 것입니다.`,
           `${factsLine('page-assist', 'ko', LABELS.ko)}`,
-          `독립 실행형 앱을 원한다면 건너뛰십시오. Chrome 내장 모델을 쓰지 않는 한 모델 소스가 필요하며, 보통은 내 컴퓨터의 Ollama입니다. README에 따르면 Opera와 Arc에서는 사이드바 없이 전체 화면 채팅 인터페이스만 쓸 수 있습니다.`,
+          `독립 실행형 앱을 원한다면 건너뛰십시오. Chrome 내장 모델을 쓰지 않는 한 모델 소스가 필요하며, 보통은 내 컴퓨터의 Ollama입니다. [README](https://github.com/n4ze3m/page-assist)에 따르면 Opera와 Arc에서는 사이드바 없이 전체 화면 채팅 인터페이스만 쓸 수 있습니다.`,
         ],
       },
       pick_open_webui: {
@@ -2774,7 +2774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Open WebUI는 Ollama나 OpenAI 호환 API 앞에 두고 브라우저에서 여는 무료 자체 호스팅 채팅 화면입니다.** Docker나 pip로 설치하거나 Mac, Windows, Linux용 데스크톱 앱을 쓸 수 있으며, 문서 채팅과 다중 사용자 기능이 내장되어 있습니다. 여러 사람이 각자의 브라우저로 사용할 수 있습니다.`,
           `${factsLine('open-webui', 'ko', LABELS.ko)}`,
-          `설정 없이 한 사람이 쓰는 데스크톱 앱을 원한다면 건너뛰십시오. 자체 라이선스를 쓰며, 기록에서는 브랜딩 조항이 있는 소스 공개형으로 설명합니다. 앱 이름을 바꾸거나 재배포하기 전에 읽어 보십시오. 아래 LibreChat은 MIT 라이선스입니다.`,
+          `설정 없이 한 사람이 쓰는 데스크톱 앱을 원한다면 건너뛰십시오. 자체 라이선스를 쓰며, 개발사의 [라이선스 페이지](https://docs.openwebui.com/license/)에 따르면 0.6.6 이후 버전에는 브랜딩 조항이 추가되었고 OSI가 승인한 오픈소스 라이선스는 아닙니다. 앱 이름을 바꾸거나 재배포하기 전에 읽어 보십시오. 아래 LibreChat은 MIT 라이선스입니다.`,
         ],
       },
       pick_librechat: {
@@ -2783,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**LibreChat은 Docker로 직접 호스팅하고 브라우저에서 여는 무료 MIT 라이선스 채팅 플랫폼입니다.** Ollama 같은 로컬 서버와 호스팅 제공업체에 연결되며, 에이전트, MCP 도구, 파일 채팅, 여러 사용자를 위한 로그인 옵션을 더합니다. 혼자 쓰거나 팀에 계정을 줄 수 있습니다.`,
           `${factsLine('librechat', 'ko', LABELS.ko)}`,
-          `서버를 운영하고 싶지 않다면 건너뛰십시오. 자체 호스팅이며 기록에는 웹만 나오고 데스크톱이나 스마트폰 앱은 없습니다. Docker 설정과 정기 업데이트를 감안하십시오.`,
+          `서버를 운영하고 싶지 않다면 건너뛰십시오. 직접 호스팅해야 하며, [README](https://github.com/danny-avila/LibreChat)에는 설치용 Docker Compose 구성이 포함되어 있습니다. Docker 설정과 정기 업데이트를 감안하십시오.`,
         ],
       },
       picksTable: {
@@ -2801,7 +2801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**누가 모델을 실행할지 정하십시오.** Jan, Msty, Ensu는 모델을 직접 내려받아 실행할 수 있고, Chatbox, Page Assist, Open WebUI, LibreChat은 주로 Ollama 같은 서버나 호스팅 API에 연결합니다.`,
           `**모델이 어디에서 실행되는지 확인하십시오.** "실행 방식" 열에 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 입력한 텍스트를 호스팅 모델로 보낼 수 있습니다.`,
           `**필요한 부가 기능을 비교하십시오.** 내 문서와 채팅, MCP 도구, 에이전트, 두 모델 나란히 보기, 여러 사용자 로그인은 어떤 앱에는 있고 어떤 앱에는 없으므로 설치 전에 기록을 확인하십시오.`,
-          `**라이선스, 설정 작업, 업데이트 날짜를 확인하십시오.** 라이선스는 MIT에서 AGPL-3.0, 비공개 소스까지 다양하고, 서버는 Docker와 관리가 필요하며, 3개월 넘게 업데이트가 없는 앱은 디렉터리 타일에, 추천 앱이라면 이 페이지에도 경고가 표시됩니다.`,
+          `**라이선스, 설정 작업, 업데이트 날짜를 확인하십시오.** 라이선스는 MIT와 AGPL-3.0에서 개발사 자체 조건까지 다양하고, 서버는 Docker와 관리가 필요하며, 3개월 넘게 업데이트가 없는 앱은 디렉터리 타일에, 추천 앱이라면 이 페이지에도 경고가 표시됩니다.`,
         ],
       },
       allApps: {
@@ -2816,7 +2816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 그곳에서 읽어 오므로 앱 리뷰와 어긋날 수 없습니다.`,
           `추천 항목은 각 개발사의 웹사이트, README, 스토어 목록을 따랐습니다. PromptQuorum은 이 목록을 위해 이 앱들을 실행하거나 측정하지 않았으므로 속도, 답변 품질, 앱이 다룰 수 있는 모델 크기에 관해서는 아무 주장도 하지 않습니다.`,
-          `앱은 PromptQuorum 자체 리뷰가 있을 때만 수록됩니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 "업데이트 없음"으로 표시하지 않습니다. 카테고리가 크기 때문에 표의 모든 앱에 순위를 매기지 않고 필요마다 앱 하나를 골랐으며, 추천 앱은 모두 최근 3개월 안에 업데이트가 있습니다.`,
+          `앱은 PromptQuorum 자체 리뷰가 있을 때만 수록됩니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 "업데이트 없음"으로 표시하지 않습니다. 카테고리가 크기 때문에 표의 모든 앱에 순위를 매기지 않고 필요마다 앱 하나를 골랐습니다. 각 추천 앱의 마지막 업데이트 날짜는 정보 줄과 표의 "마지막 업데이트" 열에 표시되며, 3개월 넘게 업데이트가 없는 앱에는 경고가 붙습니다.`,
         ],
       },
       commonMistakes: {
@@ -2838,7 +2838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `가장 좋은 로컬 AI 채팅 앱은 무엇입니까?`, a: `컴퓨터를 쓰는 대부분의 사용자에게는 Jan입니다. 무료 오픈소스이며 Mac, Windows, Linux에서 실행됩니다. 로컬과 클라우드 모델을 한 창에서 쓰려면 Msty, 스마트폰은 Ensu, 자체 서버의 웹 화면은 Open WebUI나 LibreChat입니다. 어디에서 채팅하고 싶은지, 설정 작업을 얼마나 감수할 수 있는지에 따라 달라집니다.` },
           { q: `로컬 채팅 앱과 Ollama 같은 모델 실행기는 무엇이 다릅니까?`, a: `채팅 앱은 글을 입력하는 창이고, Ollama 같은 모델 실행기는 모델을 불러와 앱에 제공합니다. Jan처럼 자체 엔진을 가진 채팅 앱도 있고, Chatbox나 Open WebUI 같은 클라이언트는 실행기에 연결합니다. [모델 실행·제공 가이드](/ko/power-local-llm/local-llm-run-serve-compared)에서 실행기를 비교합니다.` },
           { q: `스마트폰에서 되는 로컬 AI 채팅 앱은 무엇입니까?`, a: `Ensu는 iPhone과 Android에서 모델을 실행하며, 표에는 ${reviewLink('private-mind', 'ko')}, ${reviewLink('off-grid-ai', 'ko')}, ${reviewLink('layla', 'ko')}, ${reviewLink('pocketpal-ai', 'ko')}도 있습니다. Chatbox, ${reviewLink('conduit', 'ko')}, ${reviewLink('reins', 'ko')}는 스마트폰을 내 컴퓨터나 서버의 모델에 연결하는 방식입니다. [iPhone](/ko/power-local-llm/best-local-llm-apps-iphone)과 [Android](/ko/power-local-llm/best-local-llm-apps-android) 목록에서 스마트폰 앱을 자세히 비교합니다.` },
-          { q: `팀을 위해 직접 호스팅할 수 있는 채팅 앱은 무엇입니까?`, a: `Open WebUI와 LibreChat은 직접 호스팅하는 웹 화면이며 둘 다 여러 사용자를 지원합니다. LibreChat은 MIT 라이선스이고, Open WebUI는 자체 소스 공개형 라이선스를 씁니다. 표에는 ${reviewLink('lobechat', 'ko')}, ${reviewLink('libre-webui', 'ko')}, ${reviewLink('lollms-webui', 'ko')}도 있습니다. 여러 사람이 접속하는 서버에는 로그인 계층과 정기 업데이트가 필요합니다.` },
+          { q: `팀을 위해 직접 호스팅할 수 있는 채팅 앱은 무엇입니까?`, a: `Open WebUI와 LibreChat은 직접 호스팅하는 웹 화면이며 둘 다 여러 사용자를 지원합니다. LibreChat은 MIT 라이선스이고, Open WebUI는 브랜딩 조항이 있는 자체 라이선스를 씁니다. 표에는 ${reviewLink('lobechat', 'ko')}, ${reviewLink('libre-webui', 'ko')}, ${reviewLink('lollms-webui', 'ko')}도 있습니다. 여러 사람이 접속하는 서버에는 로그인 계층과 정기 업데이트가 필요합니다.` },
           { q: `로컬 채팅 앱에서 내 문서와 채팅할 수 있습니까?`, a: `가능한 앱이 있습니다. Msty는 Knowledge Stacks, Cherry Studio는 지식 베이스, Open WebUI는 내장 문서 채팅, LibreChat은 파일 채팅을 제공하며, 표에는 문서 채팅용으로 만든 ${reviewLink('anythingllm', 'ko')}도 있습니다. [로컬 AI로 내 데이터와 채팅하기: 앱 비교](/ko/power-local-llm/local-ai-chat-with-data-compared)에서 더 자세히 다룹니다.` },
           { q: `로컬 AI 채팅 앱이 내 데이터를 어딘가로 보냅니까?`, a: `보낼 수 있습니다. "실행 방식" 열에 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 보낸 텍스트를 받는 호스팅 모델이나 일부 기능을 위한 클라우드 서비스를 쓸 수 있습니다. 개인적인 내용을 채팅하기 전에 앱 리뷰의 데이터 항목을 읽어 보십시오.` },
           { q: `로컬 채팅 앱은 ChatGPT만큼 좋습니까?`, a: `앱은 창일 뿐이고 답변은 불러온 모델에 달려 있습니다. 로컬 모델은 대개 가장 큰 호스팅 모델보다 작아 일부 답변이 약할 수 있고, 웹 검색이 없는 앱도 있습니다. PromptQuorum은 이 목록을 위해 어떤 앱도 측정하지 않았습니다. 비용은 [로컬 LLM과 ChatGPT Plus 비교](/ko/local-llms/local-llms-vs-chatgpt-plus)에서 비교합니다.` },

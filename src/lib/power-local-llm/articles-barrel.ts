@@ -369,6 +369,11 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_local_ai_photo_libraries } from './articles/best-local-ai-photo-libraries'
+import { article as a_best_local_ocr_apps } from './articles/best-local-ocr-apps'
+import { article as a_best_local_text_to_speech_apps } from './articles/best-local-text-to-speech-apps'
+import { article as a_best_local_terminal_coding_agents } from './articles/best-local-terminal-coding-agents'
+import { article as a_best_local_photo_editing_upscaling_apps } from './articles/best-local-photo-editing-upscaling-apps'
 import { article as a_best_local_image_generation_apps } from './articles/best-local-image-generation-apps'
 import { article as a_best_local_ai_code_assistants } from './articles/best-local-ai-code-assistants'
 import { article as a_best_local_computer_use_agents } from './articles/best-local-computer-use-agents'
@@ -1587,6 +1592,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-local-ai-photo-libraries': a_best_local_ai_photo_libraries,
+  'best-local-ocr-apps': a_best_local_ocr_apps,
+  'best-local-text-to-speech-apps': a_best_local_text_to_speech_apps,
+  'best-local-terminal-coding-agents': a_best_local_terminal_coding_agents,
+  'best-local-photo-editing-upscaling-apps': a_best_local_photo_editing_upscaling_apps,
   'best-local-image-generation-apps': a_best_local_image_generation_apps,
   'best-local-ai-code-assistants': a_best_local_ai_code_assistants,
   'best-local-computer-use-agents': a_best_local_computer_use_agents,
