@@ -2135,7 +2135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         'quality': {
           id: 'quality',
-          title: 'Claude Sonnet 5.6와 Llama 3.3 70B의 품질 비교는 어떻습니까?',
+          title: 'Claude Sonnet 5.6과 Llama 3.3 70B의 품질 비교는 어떻습니까?',
           content: [
             '**Claude Sonnet 5.6(Anthropic)는 Anthropic이 코딩, 에이전트, 지식 업무의 일상 작업용으로 제시하는 독점 클라우드 모델이며 이미지 입력을 기본 지원합니다.** 로컬 파인튜닝과 오프라인 사용은 불가능하고 플랜별 사용 제한이 적용됩니다. Anthropic은 자체 벤치마크 결과를 공개하며, PromptQuorum은 이 페이지를 위해 독립적인 테스트를 수행하지 않았습니다.',
             '**Llama 3.3 70B(Meta, 2024년 12월 6일 공개)는 128K 토큰 컨텍스트를 갖춘 [Llama 3.3 Community License](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) 기반의 오픈 웨이트 모델입니다.** 텍스트만 처리하고, 파인튜닝(LoRA 또는 전체)을 지원하며, 오프라인에서 실행되고, 제공자의 사용 제한이 없습니다. 이미지 입력에는 별도의 비전 모델이나 어댑터가 필요합니다. 출력 품질은 작업, 양자화, 프롬프트에 따라 다르며, Q4는 메모리를 위해 품질을 다소 희생합니다.',
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           snippetBlocks: [
             {
               type: 'one-sentence',
-              text: 'Llama 3.3 70B는 Q4에서 약 43 GB 메모리가 있으면 자신의 하드웨어에서 오프라인으로 실행할 수 있고, Claude Sonnet 5.6는 클라우드 모델입니다. 어느 쪽이 나은지는 작업에 따라 다르므로 둘 다 테스트하십시오.',
+              text: 'Llama 3.3 70B는 Q4에서 약 43 GB 메모리가 있으면 자신의 하드웨어에서 오프라인으로 실행할 수 있고, Claude Sonnet 5.6은 클라우드 모델입니다. 어느 쪽이 나은지는 작업에 따라 다르므로 둘 다 테스트하십시오.',
             },
           ],
         },
@@ -2213,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Claude Pro가 Llama 3.3보다 특별히 우수한 작업이 있습니까?',
-              a: '그럴 수 있습니다. Claude Sonnet 5.6는 미묘한 서사 분석, 모호한 맥락의 다단계 추론, 창작에서 더 강할 수 있으며 이미지를 기본 지원합니다. 결과는 작업에 따라 다르므로 자신의 프롬프트로 둘을 비교하십시오.',
+              a: '그럴 수 있습니다. Claude Sonnet 5.6은 미묘한 서사 분석, 모호한 맥락의 다단계 추론, 창작에서 더 강할 수 있으며 이미지를 기본 지원합니다. 결과는 작업에 따라 다르므로 자신의 프롬프트로 둘을 비교하십시오.',
             },
             {
               q: 'Claude Pro에서 로컬 LLM으로 전환해도 기존 워크플로를 유지할 수 있습니까?',
@@ -2294,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '@type': 'Question', 'name': 'Claude Pro와 로컬 Llama의 파인튜닝 방식은 다릅니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Claude Pro: 파인튜닝을 사용할 수 없습니다. 로컬 Llama 3.3: 파인튜닝이 가능합니다(LoRA 또는 훨씬 더 많은 VRAM이 필요한 전체 파라미터 튜닝). 맞춤 설정은 로컬이 더 유연합니다.' } },
           { '@type': 'Question', 'name': '로컬 GPU가 고장나면 어떻게 됩니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '교체할 때까지 연산 능력을 잃습니다(InsiderLLM이 집계한 미국 판매 기록 기준 중고 RTX 3090은 약 $1,500-1,725, 중고 RTX 4090은 약 $2,575-3,010). Claude Pro는 사용자 쪽 GPU가 고장 날 일이 없지만, 서비스 장애나 플랜 사용 한도로 작업이 중단될 수는 있습니다. 로컬 구성은 이중화 계획(예비 GPU, 클라우드 장애 조치)이 필요합니다.' } },
           { '@type': 'Question', 'name': 'Llama 3.3은 Claude Pro처럼 이미지를 처리할 수 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Llama 3.3은 텍스트만 처리합니다. 우회 방법으로 별도의 비전 모델(LLaVA 등, 자체 라이선스 적용)을 추가할 수 있지만 Claude만큼 매끄럽지는 않습니다.' } },
-          { '@type': 'Question', 'name': 'Claude Pro가 Llama 3.3보다 특별히 우수한 작업이 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '그럴 수 있습니다. Claude Sonnet 5.6는 미묘한 서사 분석, 모호한 맥락의 다단계 추론, 창작에서 더 강할 수 있으며 이미지를 기본 지원합니다. 결과는 작업에 따라 다르므로 자신의 프롬프트로 둘을 비교하십시오.' } },
+          { '@type': 'Question', 'name': 'Claude Pro가 Llama 3.3보다 특별히 우수한 작업이 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '그럴 수 있습니다. Claude Sonnet 5.6은 미묘한 서사 분석, 모호한 맥락의 다단계 추론, 창작에서 더 강할 수 있으며 이미지를 기본 지원합니다. 결과는 작업에 따라 다르므로 자신의 프롬프트로 둘을 비교하십시오.' } },
           { '@type': 'Question', 'name': 'Claude Pro에서 로컬 LLM으로 전환해도 기존 워크플로를 유지할 수 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q&A, 요약, 코딩은 대체로 가능합니다. Ollama를 설치하고 메모리에 맞는 모델을 고르십시오. llama3.3:70b는 약 43 GB(24 GB GPU 2장)가 필요하고, 24 GB 카드 1장에는 32B급 모델이 적합합니다. 그런 다음 API 연동 대상을 Anthropic API에서 localhost:11434로 바꾸십시오.' } },
         ],
       },

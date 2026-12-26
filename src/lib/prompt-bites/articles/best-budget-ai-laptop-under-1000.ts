@@ -5,7 +5,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   en: {
     designSkin: 'hub',
     theme: 'Hardware-Specific',
-    heroImage: '/images/best-budget-ai-laptop-under-1000-overview-hero-en.webp',
     title: 'Best Budget AI Laptop Under $1,000 in 2026 (Local LLM & ML)',
     seoTitle: 'Best Budget AI Laptop Under $1000 (2026) Compared',
     metaDescription: 'Best budget AI laptops under $1,000 for local LLMs in 2026: RTX 5050 or 4060 (8 GB VRAM) vs RTX 4050 (6 GB), CPU-only, Copilot+ and MacBook options.',
@@ -230,7 +229,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   de: {
     designSkin: 'hub',
     theme: 'Hardware-Specific',
-    heroImage: '/images/best-budget-ai-laptop-under-1000-overview-hero-de.webp',
     title: 'Bestes Budget-KI-Notebook unter 1.000 € 2026 (Lokales LLM & ML)',
     seoTitle: 'Beste KI-Laptops unter 1.000 € (2026) im Vergleich',
     metaDescription:
@@ -459,7 +457,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   fr: {
     designSkin: 'hub',
     theme: 'Hardware-Specific',
-    heroImage: '/images/best-budget-ai-laptop-under-1000-overview-hero-fr.webp',
     title: 'Meilleur PC portable IA à moins de 1 000 $ en 2026 (LLM local et ML)',
     seoTitle: 'Meilleur PC portable IA 2026 à moins de 1 000 $',
     metaDescription:
@@ -906,7 +903,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   es: {
     designSkin: 'hub',
     theme: 'Hardware-Specific',
-    heroImage: '/images/best-budget-ai-laptop-under-1000-overview-hero-es.webp',
     title: 'Mejor Laptop de IA Económica por Menos de $1,000 en 2026 (LLM Local y ML)',
     seoTitle: 'Mejor Laptop IA bajo $1,000 en 2026: Mejores GPU',
     metaDescription:
@@ -1131,7 +1127,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   pt: {
     designSkin: 'hub',
     theme: 'Hardware-Specific',
-    heroImage: '/images/best-budget-ai-laptop-under-1000-overview-hero-pt.webp',
     title: 'Melhor Notebook IA Econômico por Menos de $1.000 em 2026 (LLM Local e ML)',
     seoTitle: 'Melhor Notebook IA até $1000 2026: Picks com GPU',
     metaDescription: 'Os melhores notebooks de IA até $1.000 em 2026: RTX 5050 ou 4060 (8 GB de VRAM), RTX 4050 (6 GB), só CPU, Copilot+ e MacBook comparados.',
@@ -1355,7 +1350,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ar: {
     designSkin: 'hub',
     theme: 'Hardware-Specific',
-    heroImage: '/images/best-budget-ai-laptop-under-1000-overview-hero-ar.webp',
     title: 'أفضل حاسب محمول للذكاء الاصطناعي بأقل من 1,000 دولار في 2026 (LLM محلي و ML)',
     seoTitle: 'أفضل حاسب ذكاء اصطناعي دون 1000 دولار 2026: اختيارات GPU',
     metaDescription: 'أفضل الحواسب المحمولة للذكاء الاصطناعي المحلي بأقل من 1,000 دولار في 2026: مقارنة RTX 5050 و4060 (8 GB) وRTX 4050 (6 GB) وCPU فقط وMacBook.',
@@ -1579,7 +1573,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   zh: {
     designSkin: 'hub',
     theme: 'Hardware-Specific',
-    heroImage: '/images/best-budget-ai-laptop-under-1000-overview-hero-zh.webp',
     title: '2026年1,000美元以下最佳AI笔记本电脑（本地LLM与ML）',
     seoTitle: '1,000美元以下最佳AI笔记本2026：GPU优选机型',
     metaDescription:
