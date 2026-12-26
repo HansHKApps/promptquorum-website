@@ -612,3 +612,731 @@
 - 완전 초보자용. GPU 없는 5년 된 8GB 노트북에서 실행. MIT 오픈 소스. 원격 측정 기본 꺼짐. 단, 2025년 5월 27일 이후 업데이트 없음.
 - 개인정보를 중시하는 초보자용. Apache 2.0 오픈 소스. 제품 분석은 동의할 때만.
 - Mac 사용자용. Apple Silicon에서 GGUF와 MLX 모델 실행, 앱 안에서 검색과 다운로드.
+
+## 2026-12-26 (vs 5bc748568)
+- Best Local AI App for Beginners and Non-Technical Users (2026)
+- Best Local AI App for Beginners: 6 Easy Picks (2026)
+- Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, and LM Studio are the six local AI apps a non-technical user can install and chat with — no terminal, no Python, no Docker. PromptQuorum did not install or time these apps for this page; the picks follow each maker\'s documentation. Each fits a d
+- 6 local AI apps that need no terminal, Python or Docker, picked by who you are, plus Atomic Chat vs LM Studio. Based on the makers\' docs, read 2026-12-26.
+- Six local AI apps that work without ever opening a terminal — ranked by beginner persona. Based on the makers\' docs, read 2026-12-26.
+- Windows PC with 8 GB of RAM
+- best local AI app for beginners
+- **Install Jan if you have never used a terminal: one installer, no command line and a model library inside the app. Atomic Chat adds phone apps, Msty split panes, AnythingLLM Desktop document chat, LM Studio MLX on Macs. GPT4All has had no update since 27 May 2025.**
+- **Jan** ([jan.ai](https://jan.ai)) is this guide\'s first pick for a local AI app: one installer, no terminal and a model library inside the app. GPT4All lists 8 GB of RAM as its minimum for 3B models, but it has had no update since 27 May 2025. **LM Studio** is the pick if you want more model contr
+- GPT4All — lists 8 GB of RAM as the minimum for 3B models. Caveat: no update since 27 May 2025.
+- All six can work offline after the first model download.
+- Atomic Chat vs LM Studio at a Glance
+- If you cannot decide, install Jan. GPT4All lists 8 GB of RAM as its minimum for 3B models, but has had no update since 27 May 2025.
+- All six are free for private use and can work offline once a model is downloaded; your chats stay on your device, but some apps make background requests by default (for example, LM Studio\'s update checks and model search send anonymized app and system information).
+- Hardware floors as the makers publish them: GPT4All lists 8 GB of RAM for 3B models, Jan lists 8 GB (16 GB recommended) and a CPU with AVX2 support, and LM Studio and AnythingLLM recommend 16 GB. A starter model adds about 1–3 GB of disk. With less than 8 GB of RAM, switch to a phone-based app inste
+- **Install path:** Download the signed installer from [jan.ai](https://jan.ai) → install → pick a model from the in-app library (no Hugging Face account, no logins) → start chatting.
+- **Privacy:** Jan\'s [privacy policy](https://docs.jan.ai/desktop/privacy-policy) says analytics are collected only with your permission and do not include chats or files. The source code is public on GitHub under Apache 2.0.
+- **Hardware floor:** at least 8 GB of RAM (16 GB recommended) and a CPU with AVX2 support, according to Jan\'s [install docs](https://docs.jan.ai/desktop/install/windows).
+- **Recommended starter model:** Phi-4 Mini (2.5 GB in the [Ollama library](https://ollama.com/library/phi4-mini)) — a small model for everyday questions.
+- **GPT4All is a low-friction local AI app: you install it, pick a model, and chat.** The installer is about 320 MB on macOS and about 750 MB on Windows x64. It is open source (MIT license), published by Nomic AI, and keeps the interface small.
+- **Install path:** Download from [gpt4all.io](https://gpt4all.io) → run installer → click "Llama 3.2 3B Instruct" in the suggested-models screen → wait for the 2 GB download → start chatting.
+- **Hardware floor:** GPT4All\'s [system requirements](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) list 16 GB of RAM (8 GB for 3B models), a CPU such as an Intel Core i3-2100 or AMD FX-4100 (or an Apple M1) and any graphics chip with Direct3D 11/12 or OpenGL 2.1 
+- **UI clarity:** One window. The left sidebar lists chats and the center pane is the conversation.
+- **If something fails:** Try a smaller model or download the model file again; too little memory or a damaged model file are possible causes.
+- **Recommended starter model:** Llama 3.2 3B Instruct (Q4_0). About 2 GB on disk and 4 GB of RAM, according to [GPT4All\'s model list](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json).
+- Consider this if you want a small, simple app and accept that it may no longer be maintained. If you are unsure, install Jan.
+- **Atomic Chat is the only app here with native iPhone and Android apps that run the model on the phone itself — the same private, offline AI on your laptop and in your pocket.** It is open source (Apache 2.0) and can run offline after the first model download.
+- **Install path:** Download from [atomic.chat](https://atomic.chat) → install → pick a model → chat. The same flow works on iPhone and Android.
+- **Hardware floor:** the maker publishes no desktop minimum; a recent phone for small 1B–3B models.
+- **Latest update:** version 3.0.0 on 25 December 2026 ([GitHub](https://github.com/AtomicBot-ai/Atomic-Chat/releases)).
+- **Install path:** Download the installer from [msty.ai](https://msty.ai) → install → choose "Local AI" on the welcome screen → pick a recommended model → chat.
+- **Hardware floor:** the maker publishes no minimum.
+- **Recommended starter model:** Gemma 4 E2B — a small model suited to everyday chat.
+- **Latest update:** Msty Studio 3.0.3 on 25 December 2026 ([changelog](https://msty.ai/changelog)).
+- **Install path:** Download from [anythingllm.com](https://anythingllm.com) → run installer → on first launch, pick "Use local AI (no API keys)" → choose a built-in local model → drop your documents into a workspace.
+- **Recommended starter model:** Llama 3.2 3B Instruct or Qwen3 4B — two small models to start document Q&A with.
+- **Install path:** Download from [lmstudio.ai](https://lmstudio.ai) → run installer → on first launch, accept the default settings → use the in-app model browser to pick a "staff pick" model → load it → chat.
+- **Latest update:** version 0.4.32 on 19 December 2026 ([changelog](https://lmstudio.ai/changelog/lmstudio)).
+- Atomic Chat vs LM Studio at a Glance
+- **Choose Atomic Chat if you want open-source software with matching iPhone and Android apps; choose LM Studio if you want detailed in-app model search and MLX support on an Apple Silicon Mac.** Both are free and can run offline after the model download.
+- Closed source, free to use
+- Windows, Apple Silicon Mac, Linux
+- iPhone and Android, model runs on the phone
+- Separate app: Locally AI (iPhone, iPad)
+- Embedded model hub in onboarding
+- Discover tab with Hugging Face search
+- Anonymous usage statistics
+- No telemetry; update checks send version and OS
+- **GreenCube is a paid Windows app that, according to its maker, matches the model to your PC and sets itself up.** It costs €19.99 once ([maker\'s price page](https://greencube.app/buy)), needs Windows with 8 GB of RAM or more, and asks you to sign in once to download the model. The latest version i
+- **These are five common stumbling blocks for first-time users.** Each is a one-line fix once you know what to look for.
+- **"Windows Defender flagged the installer."** → First check that the download URL exactly matches the official site ([gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](h
+- **"The model download is taking forever."** → Models are often 1.5–8 GB files. At 50 Mbps that is roughly 4 minutes for 1.5 GB and 21 minutes for 8 GB (file size divided by speed). If it stalls, cancel and start it again; many apps resume where they stopped.
+- **"My computer got really hot / the fan started screaming."** → Local AI can use most of your CPU or GPU while it writes a reply. This is normal and stops when the reply finishes. If it bothers you, switch to a smaller model (3B or 4B instead of 7B/8B).
+- **"I do not know which model to pick."** → Default to a 3B or 4B Instruct model on first install. Examples: Llama 3.2 3B Instruct, Phi-4 Mini, Gemma 4 E2B. They are small models that suit everyday tasks. Upgrade to 7B or 8B only after you have decided you actually use the app.
+- Your First Chat — Step by Step
+- **This is the path a non-technical user can follow on a Windows or Mac laptop that meets the app\'s hardware floor, from zero to a working local AI conversation.** Download time depends on your connection and the model size.
+- Pick one app from the persona table above. If you cannot decide: install Jan.
+- Open the official site ([gpt4all.io](https://gpt4all.io) / [jan.ai](https://jan.ai) / [atomic.chat](https://atomic.chat) / [msty.ai](https://msty.ai) / [anythingllm.com](https://anythingllm.com) / [lmstudio.ai](https://lmstudio.ai)) and download the installer for your operating system.
+- Run the installer and accept the defaults. Some installers ask for an administrator password; on a work laptop, ask IT first.
+- On first launch, follow the on-screen prompt to download a recommended starter model — pick the smallest "Instruct" model offered (3B or 4B parameters). The download time depends on your connection and the model size.
+- Type "Hello, can you write a haiku about a cat?" into the chat box and press Enter. You should see a reply start to appear.
+- If the reply works, you are done. Local AI is now running on your laptop, and the model processes your conversation on your machine.
+- Optional check: turn off Wi-Fi after step 5 and ask another question. With a model already downloaded, a local app can still reply offline.
+- What is the best local AI app for a beginner?
+- For most beginners, Jan: one installer, no terminal, a model library inside the app and analytics only if you opt in. Pick Atomic Chat for phone apps, Msty for a split-pane layout, AnythingLLM Desktop to chat with your documents, or LM Studio on an Apple Silicon Mac. All six can work offline once a 
+- Check the makers\' published minimums: GPT4All lists 8 GB of RAM for 3B models, Jan lists 8 GB (16 GB recommended) and a CPU with AVX2 support, and LM Studio and AnythingLLM recommend 16 GB. Older or smaller machines should try a phone-based local AI app instead — see the related reading on iPhone a
+- Only while it is actively replying. Local AI can use your CPU or GPU heavily while it generates an answer, then drops back to idle. Your laptop fan may run, your battery will drain faster, and other apps may feel sluggish during a reply. Nothing is permanent — closing the app frees all resources.
+- The safest route is the official site. The six official sites are [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), and [lmstudio.ai](https://lmstudio.ai). Avoid third-party download
+- Only for the very first model download. After a model is on disk, all six apps can run offline — you can switch off Wi-Fi, get on a plane, or work in a basement, and the AI keeps replying.
+- Ask your IT or compliance team first. With a local model, your prompts are processed on the laptop, but some apps send usage data ([AnythingLLM by default](https://github.com/Mintplex-Labs/anything-llm#telemetry--privacy)), and Msty\'s free version is for private, non-commercial use only.
+- Three differences: (1) with a local model your prompts are processed on your laptop instead of a server, (2) it can work offline after the model download, (3) there is no subscription or token bill. The trade-off is speed and quality: a 3B–8B local model is clearly less capable than large cloud mode
+- From the official sites: [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com) and [lmstudio.ai](https://lmstudio.ai). All six have a free version. The app is only part of the download: a
+- [Easiest Local AI App for Mac, Windows and Linux](/power-local-llm/easiest-local-ai-app-windows-mac-linux) — pick by your computer: Windows, Mac or Linux, and what Intel Macs can use.
+- [Best Local AI Apps for Windows](/power-local-llm/best-local-ai-apps-for-windows) — eight Windows apps for chat, images, voice and code.
+- [Best Local AI Apps for Linux](/power-local-llm/best-local-ai-apps-for-linux) — eight Linux apps for chat, voice, images and code.
+- [Best Local LLM Apps for Mac](/power-local-llm/best-local-llm-apps-mac) — Mac apps compared, including LM Studio, Ollama and Jan.
+- [Best Free and Open Source Local AI Apps](/power-local-llm/best-free-open-source-local-ai-apps) — eight free and open-source apps for chat, voice, images and code.
+- [Best Local AI Apps for Low-End PCs](/power-local-llm/best-local-ai-app-low-end-pc) — picks for computers with 8 GB of RAM and no GPU.
+- Lists 8 GB of RAM as the minimum for 3B models. MIT-licensed open source. Telemetry off by default. Caveat: no update since 27 May 2025.
+- Best for users who want local AI on their phone too. The only app here with native iPhone and Android apps that run the model on the phone itself. Apache 2.0 open source, can run offline after first download.
+- The slide deck below covers: a persona-ranked comparison of Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, and LM Studio for non-technical users; a quick-pick table (zero terminal experience to Mac user); key highlights per app (telemetry policy, model recommendations, UI style); 5 common stu
+- Best Local AI App for Beginners: 6 Easy Picks (2026)
+- 6 local AI apps that need no terminal, Python or Docker, picked by who you are, plus Atomic Chat vs LM Studio. Based on the makers\' docs, read 2026-12-26.
+- Beste lokale KI-App für Einsteiger: 6 Apps ohne Terminal (2026)
+- Offline-KI für Einsteiger: 6 einfache Apps ohne Terminal
+- Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop und LM Studio sind sechs lokale KI-Apps, mit denen auch nicht-technische Nutzer chatten können — ohne Terminal, ohne Python, ohne Docker. PromptQuorum hat diese Apps für diese Seite weder installiert noch zeitlich gemessen; die Empfehlungen folgen
+- Offline-KI für Einsteiger ohne Terminal: 6 lokale KI-Apps im Vergleich, mit Jan, Atomic Chat und LM Studio. Nach Herstellerdokus, gelesen 2026-12-26.
+- Sechs lokale KI-Apps, die ohne Terminal funktionieren — bewertet nach Anfänger-Persona. Nach den Herstellerdokus, gelesen 2026-12-26.
+- Windows PC with 8 GB of RAM
+- beste lokale KI-App für Einsteiger
+- **Installieren Sie Jan, wenn Sie noch nie ein Terminal benutzt haben: ein Installationsprogramm, keine Befehlszeile, Modellbibliothek in der App. Atomic Chat bietet Handy-Apps, Msty geteilte Fenster, AnythingLLM Desktop Dokumenten-Chat, LM Studio MLX auf dem Mac. GPT4All hat seit dem 27. Mai 2025 ke
+- **Jan** ([jan.ai](https://jan.ai)) ist in diesem Leitfaden die erste Wahl unter den lokalen KI-Apps: ein Installationsprogramm, kein Terminal und eine Modellbibliothek in der App. GPT4All nennt als Minimum 8 GB RAM für 3B-Modelle, hat aber seit dem 27. Mai 2025 kein Update erhalten. **LM Studio** ei
+- GPT4All — nennt 8 GB RAM als Minimum für 3B-Modelle. Einschränkung: seit 27. Mai 2025 kein Update.
+- Alle sechs können nach dem ersten Modell-Download offline arbeiten.
+- Atomic Chat und LM Studio im Vergleich
+- Wenn Sie sich nicht entscheiden können, installieren Sie Jan. GPT4All nennt als Minimum 8 GB RAM für 3B-Modelle, hat aber seit dem 27. Mai 2025 kein Update erhalten.
+- Alle sechs sind für den privaten Gebrauch kostenlos und können nach dem Modell-Download offline arbeiten; Ihre Chats bleiben auf Ihrem Gerät, aber einige Apps stellen standardmäßig Hintergrundanfragen (etwa senden die Update-Prüfungen und die Modellsuche von LM Studio anonymisierte App- und Systemin
+- Hardware-Minimum laut den Herstellern: GPT4All nennt 8 GB RAM für 3B-Modelle, Jan nennt 8 GB (16 GB empfohlen) und eine CPU mit AVX2-Unterstützung, LM Studio und AnythingLLM empfehlen 16 GB. Ein Starter-Modell belegt etwa 1–3 GB Speicherplatz. Mit weniger als 8 GB RAM sollten Sie stattdessen zu eine
+- **Installationspfad:** Download des signierten Installationsprogramms von [jan.ai](https://jan.ai) → installieren → Wählen Sie ein Modell aus der In-App-Bibliothek (kein Hugging Face-Konto, keine Logins) → chatten Sie.
+- **Datenschutz:** Laut [Datenschutzerklärung](https://docs.jan.ai/desktop/privacy-policy) werden Analysedaten nur mit Ihrer Erlaubnis erhoben und enthalten weder Chats noch Dateien. Der Quellcode liegt unter Apache 2.0 offen auf GitHub.
+- **Hardware-Minimum:** mindestens 8 GB RAM (16 GB empfohlen) und eine CPU mit AVX2-Unterstützung, laut den [Installationsdokus von Jan](https://docs.jan.ai/desktop/install/windows).
+- **Empfohlenes Starter-Modell:** Phi-4 Mini (2,5 GB laut [Ollama-Bibliothek](https://ollama.com/library/phi4-mini)) — ein kleines Modell für alltägliche Fragen.
+- **GPT4All ist eine unkomplizierte lokale KI-App: installieren, Modell wählen, chatten.** Das Installationsprogramm ist auf macOS etwa 320 MB und auf Windows x64 etwa 750 MB groß. Die App ist Open Source (MIT-Lizenz), wird von Nomic AI veröffentlicht und hat eine knappe Oberfläche.
+- **Installationspfad:** Download von [gpt4all.io](https://gpt4all.io) → Installationsprogramm ausführen → auf dem „Vorgeschlagene Modelle"-Bildschirm auf „Llama 3.2 3B Instruct" klicken → auf den 2 GB Download warten → mit dem Chatten beginnen.
+- **Hardware-Minimum:** Die [Systemanforderungen](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) von GPT4All nennen als Minimum 16 GB RAM (8 GB für 3B-Modelle), eine CPU wie Intel Core i3-2100 oder AMD FX-4100 (oder einen Apple M1) und jede Grafikeinheit mit Direct3
+- **UI-Klarheit:** Ein Fenster. Die linke Seitenleiste listet die Chats, in der Mitte läuft das Gespräch.
+- **Wenn etwas scheitert:** Probieren Sie ein kleineres Modell oder laden Sie die Datei neu; mögliche Ursachen sind zu wenig Arbeitsspeicher oder eine beschädigte Modelldatei.
+- **Empfohlenes Starter-Modell:** Llama 3.2 3B Instruct (Q4_0). Etwa 2 GB auf der Festplatte und 4 GB RAM laut der [Modellliste von GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json).
+- Erwägen Sie diese App, wenn Sie eine kleine, schlichte App möchten und in Kauf nehmen, dass sie womöglich nicht mehr gepflegt wird. Im Zweifel installieren Sie Jan.
+- **Atomic Chat ist die einzige App hier mit nativen iPhone- und Android-Apps, die das Modell auf dem Telefon selbst ausführen — dieselbe private, offline KI auf Ihrem Laptop und in Ihrer Tasche.** Es ist Open Source (Apache 2.0) und kann nach dem ersten Modell-Download offline laufen.
+- **Installationspfad:** Download von [atomic.chat](https://atomic.chat) → installieren → ein Modell wählen → chatten. Derselbe Ablauf funktioniert auf iPhone und Android.
+- **Hardware-Minimum:** Der Hersteller nennt kein Desktop-Minimum; ein aktuelles Telefon für kleine 1B–3B-Modelle.
+- **Letztes Update:** Version 3.0.0 am 25. Dezember 2026 ([GitHub](https://github.com/AtomicBot-ai/Atomic-Chat/releases)).
+- **Installationspfad:** Download des Installationsprogramms von [msty.ai](https://msty.ai) → installieren → auf dem Willkommensbildschirm auf „Lokale KI" klicken → ein empfohlenes Modell wählen → chatten.
+- **Hardware-Minimum:** Der Hersteller nennt kein Minimum.
+- **Empfohlenes Starter-Modell:** Gemma 4 E2B — ein kleines Modell für alltägliche Chats.
+- **Letztes Update:** Msty Studio 3.0.3 am 25. Dezember 2026 ([Changelog](https://msty.ai/changelog)).
+- **Installationspfad:** Download von [anythingllm.com](https://anythingllm.com) → Installationsprogramm ausführen → beim ersten Start „Use local AI (no API keys)" wählen → ein eingebautes lokales Modell wählen → Ihre Dokumente in einen Workspace ziehen.
+- **Empfohlenes Starter-Modell:** Llama 3.2 3B Instruct oder Qwen3 4B — zwei kleine Modelle für den Einstieg in Dokument-Q&A.
+- **Installationspfad:** Download von [lmstudio.ai](https://lmstudio.ai) → Installationsprogramm ausführen → beim ersten Start die Standardeinstellungen akzeptieren → im In-App-Modell-Browser ein „staff pick"-Modell wählen → laden Sie es → chatten Sie.
+- **Letztes Update:** Version 0.4.32 am 19. Dezember 2026 ([Changelog](https://lmstudio.ai/changelog/lmstudio)).
+- Atomic Chat und LM Studio im Vergleich
+- **Wählen Sie Atomic Chat, wenn Sie Open-Source-Software mit passenden iPhone- und Android-Apps möchten; wählen Sie LM Studio für die ausführliche Modellsuche in der App und MLX-Unterstützung auf einem Mac mit Apple Silicon.** Beide sind kostenlos und können nach dem Modell-Download offline laufen.
+- Closed Source, kostenlos nutzbar
+- Windows, Apple-Silicon-Mac, Linux
+- iPhone und Android, Modell läuft auf dem Handy
+- Eigene App: Locally AI (iPhone, iPad)
+- Eingebauter Modell-Hub im Onboarding
+- Discover-Tab mit Hugging-Face-Suche
+- Anonyme Nutzungsstatistiken
+- Keine Telemetrie; Update-Check sendet Version und OS
+- **GreenCube ist eine kostenpflichtige Windows-App, die laut Hersteller das Modell passend zum PC wählt und sich selbst einrichtet.** Sie kostet einmalig 19,99 € ([Preisseite des Herstellers](https://greencube.app/buy)), braucht Windows mit mindestens 8 GB RAM und verlangt eine einmalige Anmeldung, u
+- **Der Kompromiss:** Die App ist Closed Source, läuft nur unter Windows und ist noch eine 0.x-Version, während LM Studio, Jan und GPT4All kostenlos sind. [GreenCube-Review](/power-local-llm/greencube-review)
+- **Dies sind fünf häufige Stolpersteine für Erstnutzer.** Jede ist eine einzeilige Lösung, wenn Sie wissen, worauf Sie achten müssen.
+- **„Windows Defender hat das Installationsprogramm markiert."** → Prüfen Sie zuerst, ob die Download-URL genau zur offiziellen Website passt ([gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingl
+- **„Der Modell-Download dauert ewig."** → Modelle sind oft 1,5–8 GB groß. Bei 50 Mbit/s sind das rechnerisch etwa 4 Minuten für 1,5 GB und 21 Minuten für 8 GB (Dateigröße geteilt durch Tempo). Stockt er, abbrechen und neu starten; viele Apps setzen fort.
+- **„Mein Computer wurde sehr heiß / der Lüfter fing an zu schreien."** → Lokale KI kann einen Großteil Ihrer CPU oder GPU nutzen, während sie eine Antwort schreibt. Dies ist normal und endet mit der Antwort. Wenn es Sie stört, wechseln Sie zu einem kleineren Modell (3B oder 4B statt 7B/8B).
+- **„Ich weiß nicht, welches Modell ich wählen soll."** → Standard auf ein 3B oder 4B Instruct-Modell beim ersten Installieren. Beispiele: Llama 3.2 3B Instruct, Phi-4 Mini, Gemma 4 E2B. Es sind kleine Modelle, die für alltägliche Aufgaben taugen. Upgrade zu 7B oder 8B nur nach Sie entschieden haben, 
+- Ihr erster Chat — Schritt für Schritt
+- **Dies ist der Weg, dem ein nicht-technischer Nutzer auf einem Windows- oder Mac-Laptop folgen kann, der das Hardware-Minimum der App erfüllt, um von null zu einem funktionierenden lokalen KI-Gespräch zu kommen.** Die Download-Dauer hängt von Ihrer Verbindung und der Modellgröße ab.
+- Wählen Sie eine App aus der Persona-Tabelle oben. Wenn Sie sich nicht entscheiden können: Installieren Sie Jan.
+- Öffnen Sie die offizielle Website ([gpt4all.io](https://gpt4all.io) / [jan.ai](https://jan.ai) / [atomic.chat](https://atomic.chat) / [msty.ai](https://msty.ai) / [anythingllm.com](https://anythingllm.com) / [lmstudio.ai](https://lmstudio.ai)) und laden Sie das Installationsprogramm für Ihr Betriebs
+- Installationsprogramm ausführen und die Standardwerte übernehmen. Manche fragen nach einem Administratorpasswort; auf einem Arbeits-Laptop zuerst die IT fragen.
+- Beim ersten Start folgen Sie der On-Screen-Eingabeaufforderung, um ein empfohlenes Starter-Modell herunterzuladen — wählen Sie das kleinste „Instruct"-Modell, das angeboten wird (3B oder 4B Parameter). Die Download-Dauer hängt von Ihrer Verbindung und der Modellgröße ab.
+- Geben Sie „Hallo, können Sie ein Haiku über eine Katze schreiben?" in die Chat-Box ein und drücken Sie Enter. Sie sollten sehen, wie die Antwort erscheint.
+- Wenn die Antwort funktioniert, sind Sie fertig. Lokale KI läuft jetzt auf Ihrem Laptop, und das Modell verarbeitet Ihr Gespräch auf Ihrem Computer.
+- Optionale Probe: Schalten Sie nach Schritt 5 das WLAN aus und stellen Sie eine weitere Frage. Mit einem bereits geladenen Modell kann eine lokale App auch offline antworten.
+- Welche lokale KI-App ist für Einsteiger die beste?
+- Für die meisten Einsteiger Jan: ein Installationsprogramm, kein Terminal, eine Modellbibliothek in der App und Analysedaten nur mit Ihrer Zustimmung. Nehmen Sie Atomic Chat für Handy-Apps, Msty für eine geteilte Ansicht, AnythingLLM Desktop für Chats mit Ihren Dokumenten oder LM Studio auf einem Mac
+- Maßgeblich sind die Hersteller-Minima: GPT4All nennt 8 GB RAM für 3B-Modelle, Jan nennt 8 GB (16 GB empfohlen) und eine CPU mit AVX2-Unterstützung, LM Studio und AnythingLLM empfehlen 16 GB. Ältere oder kleinere Geräte sollten eine lokale KI-App fürs Telefon probieren — siehe die Links zu iPhone- un
+- Nur während es aktiv antwortet. Lokale KI kann Ihre CPU oder GPU stark nutzen, während sie eine Antwort erzeugt, und fällt dann zurück auf Leerlauf. Ihr Laptop-Lüfter kann laufen, Ihre Batterie wird schneller entladen, und andere Apps können sich während einer Antwort träge anfühlen. Nichts ist perm
+- Am risikoärmsten ist die offizielle Website: [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com) und [lmstudio.ai](https://lmstudio.ai). Meiden Sie Download-Portale und Torrents und prü
+- Nur für den allerersten Modell-Download. Nach einem Modell auf der Festplatte können alle sechs Apps offline arbeiten — Sie können Wi-Fi ausschalten, in ein Flugzeug steigen oder in einen Keller arbeiten, und die KI antwortet weiter.
+- Fragen Sie zuerst IT oder Compliance. Bei einem lokalen Modell werden Eingaben auf dem Laptop verarbeitet, aber manche Apps senden Nutzungsdaten ([AnythingLLM standardmäßig](https://github.com/Mintplex-Labs/anything-llm#telemetry--privacy)), und die kostenlose Version von Msty ist nur für private, n
+- Drei Unterschiede: (1) Bei einem lokalen Modell werden Ihre Eingaben auf dem Laptop statt auf einem Server verarbeitet, (2) es kann nach dem Modell-Download offline laufen, (3) es gibt kein Abo und keine Token-Rechnung. Der Preis: Ein lokales 3B–8B-Modell ist deutlich schwächer als große Cloud-Model
+- Ja. Auch bei lokaler KI gelten die DSGVO-Pflichten, sobald Sie personenbezogene Daten verarbeiten. Die lokale Verarbeitung kann helfen, weil Eingaben nicht an einen KI-Anbieter gehen, ersetzt aber weder Rechtsgrundlage noch Sicherheitsmaßnahmen. Prüfen Sie Telemetrie-Einstellungen und fragen Sie Ihr
+- Auf den offiziellen Seiten [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com) und [lmstudio.ai](https://lmstudio.ai). Alle sechs haben eine kostenlose Version. Dazu kommt ein Startmode
+- [Lokale KI installieren: die einfachste App](/de/power-local-llm/easiest-local-ai-app-windows-mac-linux) — Auswahl nach Rechner: Windows, Mac oder Linux, und was Intel-Macs nutzen können.
+- [Beste lokale KI-Apps für Windows](/de/power-local-llm/best-local-ai-apps-for-windows) — acht Windows-Apps für Chat, Bilder, Sprache und Code.
+- [Beste lokale KI-Apps für Linux](/de/power-local-llm/best-local-ai-apps-for-linux) — acht Linux-Apps für Chat, Sprache, Bilder und Code.
+- [Die besten lokalen LLM-Apps für den Mac](/de/power-local-llm/best-local-llm-apps-mac) — Mac-Apps im Vergleich, darunter LM Studio, Ollama und Jan.
+- [Beste kostenlose Open-Source-Apps für lokale KI](/de/power-local-llm/best-free-open-source-local-ai-apps) — acht kostenlose Open-Source-Apps für Chat, Sprache, Bilder und Code.
+- [Beste lokale KI-Apps für leistungsschwache PCs](/de/power-local-llm/best-local-ai-app-low-end-pc) — Empfehlungen für Rechner mit 8 GB RAM ohne GPU.
+- Nennt 8 GB RAM als Minimum für 3B-Modelle. Open Source (MIT). Telemetrie standardmäßig aus. Einschränkung: seit 27. Mai 2025 kein Update.
+- Das beste für Nutzer, die lokale KI auch auf ihrem Telefon möchten. Die einzige App hier mit nativen iPhone- und Android-Apps, die das Modell auf dem Telefon selbst ausführen. Apache 2.0 Open Source, kann nach dem ersten Download offline arbeiten.
+- Die Präsentation zeigt: einen Persona-Vergleich von Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop und LM Studio für nicht-technische Nutzer; eine Schnellauswahl-Tabelle; App-Highlights (Telemetrie, Modellempfehlungen, UI-Stil); 5 häufige Stolpersteine mit Einzeiler-Lösungen; eine 6-Schritte-A
+- Offline-KI für Einsteiger: 6 einfache Apps ohne Terminal
+- Offline-KI für Einsteiger ohne Terminal: 6 lokale KI-Apps im Vergleich, mit Jan, Atomic Chat und LM Studio. Nach Herstellerdokus, gelesen 2026-12-26.
+- Meilleure application d\'IA locale pour débutants : 6 apps sans terminal (2026)
+- IA locale gratuite pour débutants : 6 apps sans terminal
+- Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop et LM Studio sont six applications d\'IA locale qu\'un débutant peut installer et utiliser, sans terminal, sans Python et sans Docker. PromptQuorum n\'a ni installé ni chronométré ces applications pour cette page ; les recommandations suivent la d
+- IA locale gratuite pour débutants : 6 apps sans terminal ni Python, classées par profil, avec Atomic Chat et LM Studio. D\'après les docs, lues 2026-12-26.
+- Six apps d\'IA locale sans jamais ouvrir un terminal — classées par profil de débutant. D\'après la documentation de chaque éditeur, lue 2026-12-26.
+- Windows PC with 8 GB of RAM
+- meilleure app d\'IA locale pour débutants
+- **Installez Jan si vous n\'avez jamais utilisé de terminal : un installateur, aucune ligne de commande, modèles intégrés. Atomic Chat ajoute des apps mobiles, Msty des volets, AnythingLLM Desktop vos documents, LM Studio MLX sur Mac. GPT4All n\'est plus mis à jour depuis mai 2025.**
+- **Jan** ([jan.ai](https://jan.ai)) est le premier choix de ce guide parmi les apps d\'IA locale : un seul installateur, pas de terminal et une bibliothèque de modèles intégrée. GPT4All indique 8 Go de RAM comme minimum pour les modèles 3B, mais n\'a reçu aucune mise à jour depuis le 27 mai 2025. **L
+- GPT4All — indique 8 Go de RAM comme minimum pour les modèles 3B. Réserve : aucune mise à jour depuis le 27 mai 2025.
+- Les six peuvent fonctionner hors ligne après le premier téléchargement de modèle.
+- Atomic Chat et LM Studio en un coup d\'œil
+- Si vous hésitez, installez Jan. GPT4All indique 8 Go de RAM comme minimum pour les modèles 3B, mais n\'a reçu aucune mise à jour depuis le 27 mai 2025.
+- Les six sont gratuites pour un usage privé et peuvent fonctionner hors ligne une fois un modèle téléchargé ; vos chats restent sur votre appareil, mais certaines apps font des requêtes en arrière-plan par défaut (par exemple, les vérifications de mise à jour et la recherche de modèles de LM Studio e
+- Minimums matériels publiés par les éditeurs : GPT4All indique 8 Go de RAM pour les modèles 3B, Jan indique 8 Go (16 Go recommandés) et un CPU compatible AVX2, LM Studio et AnythingLLM recommandent 16 Go. Un modèle de démarrage occupe environ 1 à 3 Go de disque. Avec moins de 8 Go de RAM, passez à un
+- **Chemin d\'installation :** Télécharger l\'installateur signé depuis [jan.ai](https://jan.ai) → installer → choisir un modèle depuis la bibliothèque in-app (pas de compte Hugging Face, pas de logins) → discuter.
+- **Confidentialité :** selon la [politique de confidentialité](https://docs.jan.ai/desktop/privacy-policy), les analyses ne sont collectées qu\'avec votre autorisation et n\'incluent ni conversations ni fichiers. Le code source est public sur GitHub sous Apache 2.0.
+- **Seuil matériel :** au minimum 8 Go de RAM (16 Go recommandés) et un CPU compatible AVX2, selon la [documentation d\'installation de Jan](https://docs.jan.ai/desktop/install/windows).
+- **Modèle de démarrage recommandé :** Phi-4 Mini (2,5 Go selon la [bibliothèque Ollama](https://ollama.com/library/phi4-mini)) — un petit modèle pour les questions quotidiennes.
+- **GPT4All est une app d\'IA locale peu exigeante : on installe, on choisit un modèle, on discute.** L\'installateur pèse environ 320 Mo sur macOS et environ 750 Mo sur Windows x64. Elle est open source (licence MIT), publiée par Nomic AI, avec une interface réduite à l\'essentiel.
+- **Chemin d\'installation :** Télécharger depuis [gpt4all.io](https://gpt4all.io) → lancer l\'installateur → cliquer sur "Llama 3.2 3B Instruct" dans l\'écran modèles suggérés → attendre le téléchargement de 2 GB → commencer à discuter.
+- **Seuil matériel :** la [configuration requise](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) de GPT4All indique comme minimum 16 Go de RAM (8 Go pour les modèles 3B), un CPU comme l\'Intel Core i3-2100 ou l\'AMD FX-4100 (ou une puce Apple M1) et tout circuit gra
+- **Clarté de l’interface :** Une fenêtre. Les discussions sont à gauche, la conversation au centre.
+- **En cas d’échec :** essayez un modèle plus petit ou retéléchargez-le ; un manque de mémoire ou un fichier modèle abîmé sont des causes possibles.
+- **Modèle de démarrage recommandé :** Llama 3.2 3B Instruct (Q4_0). Environ 2 Go sur disque et 4 Go de RAM selon la [liste de modèles de GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json).
+- Envisagez cette app si vous voulez une app petite et simple et acceptez qu\'elle ne soit peut-être plus maintenue. En cas de doute, installez Jan.
+- **Atomic Chat est la seule app ici avec des apps iPhone et Android natives qui exécutent le modèle sur le téléphone lui-même — la même IA privée et hors ligne sur votre portable et dans votre poche.** Elle est open source (Apache 2.0) et peut tourner hors ligne après le premier téléchargement de mod
+- **Chemin d\'installation :** Télécharger depuis [atomic.chat](https://atomic.chat) → installer → choisir un modèle → discuter. Le même parcours fonctionne sur iPhone et Android.
+- **Seuil matériel :** l\'éditeur ne publie pas de minimum pour ordinateur ; un téléphone récent pour les petits modèles 1B–3B.
+- **Dernière mise à jour :** version 3.0.0 le 25 décembre 2026 ([GitHub](https://github.com/AtomicBot-ai/Atomic-Chat/releases)).
+- **Chemin d\'installation :** Télécharger l\'installateur depuis [msty.ai](https://msty.ai) → installer → choisir "IA locale" sur l\'écran d\'accueil → choisir un modèle recommandé → discuter.
+- **Seuil matériel :** l\'éditeur ne publie pas de minimum.
+- **Modèle de démarrage recommandé :** Gemma 4 E2B — un petit modèle adapté aux conversations quotidiennes.
+- **Dernière mise à jour :** Msty Studio 3.0.3 le 25 décembre 2026 ([journal](https://msty.ai/changelog)).
+- **Chemin d\'installation :** Télécharger depuis [anythingllm.com](https://anythingllm.com) → lancer l\'installateur → au premier lancement, choisir "Utiliser l\'IA locale (pas de clés API)" → choisir un modèle local intégré → glisser vos documents dans un espace de travail.
+- **Modèle de démarrage recommandé :** Llama 3.2 3B Instruct ou Qwen3 4B — deux petits modèles pour démarrer les questions-réponses sur documents.
+- **Chemin d\'installation :** Télécharger depuis [lmstudio.ai](https://lmstudio.ai) → lancer l\'installateur → au premier lancement, accepter les paramètres par défaut → utiliser le navigateur de modèles in-app pour choisir un modèle "staff pick" → le charger → discuter.
+- **Dernière mise à jour :** version 0.4.32 le 19 décembre 2026 ([journal](https://lmstudio.ai/changelog/lmstudio)).
+- Atomic Chat et LM Studio en un coup d\'œil
+- **Choisissez Atomic Chat si vous voulez un logiciel open source avec des apps iPhone et Android assorties ; choisissez LM Studio pour une recherche de modèles détaillée dans l\'application et la prise en charge de MLX sur un Mac Apple Silicon.** Les deux sont gratuits et peuvent fonctionner hors lig
+- Windows, Mac Apple Silicon, Linux
+- iPhone et Android, modèle exécuté sur le téléphone
+- App séparée : Locally AI (iPhone, iPad)
+- Hub de modèles intégré à l\'accueil
+- Onglet Discover, recherche Hugging Face
+- Statistiques d\'usage anonymes
+- Pas de télémétrie ; la mise à jour envoie version et OS
+- **GreenCube est une application Windows payante qui, selon son éditeur, adapte le modèle à votre PC et se configure seule.** Elle coûte 19,99 € en une fois ([page de prix de l\'éditeur](https://greencube.app/buy)), demande Windows avec au moins 8 Go de RAM et une connexion à un compte, une seule foi
+- **Voici cinq obstacles courants pour les utilisateurs qui débutent.** Chacune est une correction en une ligne une fois que vous savez où regarder.
+- **« Windows Defender signale l\'installateur. »** → Vérifiez d\'abord que l\'URL correspond exactement au site officiel ([gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.a
+- **« Le téléchargement du modèle est très long. »** → Les modèles pèsent souvent 1,5–8 Go. À 50 Mbit/s, cela donne environ 4 minutes pour 1,5 Go et 21 minutes pour 8 Go (taille du fichier divisée par le débit). S\'il bloque, annulez et relancez ; beaucoup d\'apps reprennent.
+- **"Mon ordinateur est devenu très chaud / le ventilateur a commencé à crier."** → L\'IA locale peut utiliser l\'essentiel de votre CPU ou GPU pendant qu\'elle écrit une réponse. C\'est normal et cela s\'arrête quand la réponse finit. Si ça vous gêne, passez à un modèle plus petit (3B ou 4B au lieu d
+- **"Je ne sais pas quel modèle choisir."** → Défaut sur un modèle 3B ou 4B Instruct au premier lancement. Exemples : Llama 3.2 3B Instruct, Phi-4 Mini, Gemma 4 E2B. Ce sont de petits modèles adaptés aux tâches quotidiennes. Passez à 7B ou 8B seulement après avoir décidé que vous utilisez réellement l
+- Votre premier chat — Pas à pas
+- **Voici le chemin qu\'un utilisateur non-technique peut suivre sur un portable Windows ou Mac qui respecte le minimum matériel de l\'app, pour passer de zéro à une conversation d\'IA locale fonctionnelle.** La durée du téléchargement dépend de votre connexion et de la taille du modèle.
+- Choisissez une app depuis le tableau profils ci-dessus. Si vous ne pouvez pas décider : installez Jan.
+- Ouvrez le site officiel ([gpt4all.io](https://gpt4all.io) / [jan.ai](https://jan.ai) / [atomic.chat](https://atomic.chat) / [msty.ai](https://msty.ai) / [anythingllm.com](https://anythingllm.com) / [lmstudio.ai](https://lmstudio.ai)) et téléchargez l\'installateur pour votre système d\'exploitation.
+- Lancez l\'installateur et gardez les options par défaut. Certains demandent un mot de passe administrateur ; sur un portable professionnel, demandez d\'abord au service informatique.
+- Au premier lancement, suivez l\'invite à l\'écran pour télécharger un modèle de démarrage recommandé — choisissez le plus petit modèle "Instruct" offert (paramètres 3B ou 4B). La durée du téléchargement dépend de votre connexion et de la taille du modèle.
+- Tapez "Salut, peux-tu écrire un haïku sur un chat ?" dans la boîte chat et appuyez sur Entrée. Vous devriez voir la réponse apparaître.
+- Si la réponse fonctionne, vous avez terminé. L\'IA locale tourne maintenant sur votre portable, et le modèle traite votre conversation sur votre machine.
+- Vérification facultative : coupez le Wi-Fi après l\'étape 5 et posez une autre question. Avec un modèle déjà téléchargé, une app locale peut répondre hors ligne.
+- Quelle est la meilleure application d\'IA locale pour un débutant ?
+- Pour la plupart des débutants, Jan : un seul installateur, pas de terminal, une bibliothèque de modèles dans l\'application et des analyses seulement avec votre accord. Choisissez Atomic Chat pour les apps de téléphone, Msty pour l\'affichage en volets, AnythingLLM Desktop pour discuter avec vos doc
+- Fiez-vous aux minimums publiés par les éditeurs : GPT4All indique 8 Go de RAM pour les modèles 3B, Jan indique 8 Go (16 Go recommandés) et un CPU compatible AVX2, LM Studio et AnythingLLM recommandent 16 Go. Les machines plus anciennes ou plus petites peuvent essayer une app d\'IA locale sur télépho
+- Seulement pendant qu\'elle répond activement. L\'IA locale peut solliciter fortement votre CPU ou GPU pendant qu\'elle génère une réponse, puis retombe en veille. Votre ventilateur portable peut tourner, votre batterie se drainera plus vite, et d\'autres apps peuvent se sentir lentes pendant une rép
+- La voie la moins risquée est le site officiel : [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai). Évitez les portails de téléchargement et les tor
+- Seulement pour le tout premier téléchargement de modèle. Après qu\'un modèle soit sur disque, les six apps peuvent tourner hors ligne — vous pouvez éteindre le Wi-Fi, monter dans un avion, ou travailler dans un sous-sol, et l\'IA continue de répondre.
+- Demandez d\'abord à l\'informatique ou à la conformité. Avec un modèle local, les requêtes sont traitées sur le portable, mais certaines apps envoient des données d\'usage ([AnythingLLM par défaut](https://github.com/Mintplex-Labs/anything-llm#telemetry--privacy)) et la version gratuite de Msty est 
+- Trois différences : (1) avec un modèle local, vos requêtes sont traitées sur votre portable et non sur un serveur, (2) il peut fonctionner hors ligne après le téléchargement, (3) ni abonnement ni facture de tokens. En contrepartie, un modèle local 3B–8B est nettement moins capable que les grands mod
+- Sur les sites officiels : [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai). Les six ont une version gratuite. Ajoutez un modèle de départ d\'envir
+- [Application IA locale la plus facile pour Mac, Windows et Linux](/fr/power-local-llm/easiest-local-ai-app-windows-mac-linux) — choix selon votre ordinateur : Windows, Mac ou Linux, et ce que les Mac Intel peuvent utiliser.
+- [Meilleures applications d\'IA locale pour Windows](/fr/power-local-llm/best-local-ai-apps-for-windows) — huit applications Windows pour le chat, les images, la voix et le code.
+- [Meilleures applications d\'IA locale pour Linux](/fr/power-local-llm/best-local-ai-apps-for-linux) — huit applications Linux pour le chat, la voix, les images et le code.
+- [Meilleures apps LLM locales pour Mac](/fr/power-local-llm/best-local-llm-apps-mac) — applications Mac comparées, dont LM Studio, Ollama et Jan.
+- [Meilleures applications d\'IA locale gratuites et open source](/fr/power-local-llm/best-free-open-source-local-ai-apps) — huit applications gratuites et open source pour le chat, la voix, les images et le code.
+- [Meilleures applications d\'IA locale pour PC modestes](/fr/power-local-llm/best-local-ai-app-low-end-pc) — choix pour les ordinateurs avec 8 Go de RAM et sans GPU.
+- Indique 8 Go de RAM comme minimum pour les modèles 3B. Open source (MIT). Télémétrie désactivée par défaut. Réserve : aucune mise à jour depuis le 27 mai 2025.
+- Meilleur pour les utilisateurs qui veulent aussi l\'IA locale sur leur téléphone. La seule app ici avec des apps iPhone et Android natives qui exécutent le modèle sur le téléphone lui-même. Open source Apache 2.0, utilisable hors ligne après le premier téléchargement.
+- La présentation ci-dessous couvre : une comparaison par profil de Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop et LM Studio pour débutants ; un tableau de sélection rapide ; points clés par app (télémétrie, modèles recommandés, UI) ; 5 pièges courants avec solutions en une ligne ; guide en 6
+- IA locale gratuite pour débutants : 6 apps sans terminal
+- IA locale gratuite pour débutants : 6 apps sans terminal ni Python, classées par profil, avec Atomic Chat et LM Studio. D\'après les docs, lues 2026-12-26.
+- ローカルAIアプリ初心者向け6選：ターミナル不要でダウンロードしてすぐ使える（2026）
+- ローカルAIアプリ初心者向け6選：ターミナル不要（2026）
+- Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioは、技術に詳しくない人でも導入して会話できる6つのローカルAIアプリです。ターミナル、Python、Dockerは不要です。PromptQuorumはこのページのためにこれらのアプリをインストールしたり所要時間を計測したりしておらず、選定は各開発元のドキュメントに基づいています。GPT4Allは画面構成がシンプルで、Janは解析データの収集前に確認し、Atomic Chatはスマホ本体でモデルを動かすiPhone・Android版を備え、Mstyは分割画面、AnythingLLM
+- ターミナル・Python・Docker不要のローカルAIアプリを6つ厳選。Windows・Mac・Linux対応。各開発元のドキュメントに基づく（2026-12-26確認）。
+- ターミナルを開かずに動作するローカルAIアプリ6つ。初心者ペルソナ別に分類。各開発元のドキュメントに基づく（2026-12-26確認）。
+- Windows PC with 8 GB of RAM
+- **ターミナルを使ったことがなければJanを入れてください。インストーラー1つで、コマンド操作は不要、アプリ内にモデル一覧があります。スマホでも使うならAtomic Chat、分割画面ならMsty、文書との対話ならAnythingLLM Desktop、Apple Silicon搭載MacでMLXを使うならLM Studioが向いています。GPT4Allは2025年5月27日以降更新がありません。**
+- このガイドが最初に勧めるローカルAIアプリは**Jan**（[jan.ai](https://jan.ai)）です。インストーラー1つで、ターミナル不要、アプリ内にモデル一覧があります。GPT4Allは3Bモデル向けの最小RAMとして8GBを挙げていますが、2025年5月27日以降更新がありません。コードを書かずにモデルを細かく管理したいなら**LM Studio**です。
+- GPT4All — 3Bモデル向けの最小RAMは8GB。ただし2025年5月27日以降更新なし。
+- 6つすべて、最初のモデルダウンロード後はオフラインで動作できます。
+- 迷ったらJanを入れてください。GPT4Allは3Bモデル向けの最小RAMとして8GBを挙げていますが、2025年5月27日以降更新がありません。
+- 6つすべて個人利用は無料で、モデルをダウンロードした後はオフラインで動作できます。チャット内容は端末内に残りますが、一部のアプリは既定でバックグラウンド通信を行います（例：LM Studioのアップデート確認とモデル検索は、匿名化されたアプリ・システム情報を送信します）。
+- 各開発元が公表している最小要件：GPT4Allは3Bモデル向けに8GB RAM、Janは8GB（16GB推奨）とAVX2対応CPU、LM StudioとAnythingLLMは16GBを推奨しています。スターターモデルの分として、ディスクは約1〜3GB必要です。RAMが8GB未満の場合はモバイルアプリに切り替えてください。下の関連資料を参照してください。
+- **インストール手順：** jan.aiから署名済みインストーラーをダウンロード → インストール → アプリ内ライブラリからモデル選択（Hugging Faceアカウント不要、ログイン不要）→ チャット開始。
+- **プライバシー：** [プライバシーポリシー](https://docs.jan.ai/desktop/privacy-policy)によると、解析データは許可した場合のみ収集され、会話やファイルは含まれません。ソースコードはGitHubでApache 2.0として公開されています。
+- **ハードウェア要件：** [Janのインストール資料](https://docs.jan.ai/desktop/install/windows)では、8GB RAM以上（16GB推奨）とAVX2対応CPUが必要とされています。
+- **推奨スターターモデル：** Phi-4 Mini（[Ollamaライブラリ](https://ollama.com/library/phi4-mini)では2.5GB）— 日常的な質問向けの小さなモデル。
+- **GPT4Allは手間の少ないローカルAIアプリです。インストールしてモデルを選び、会話します。** インストーラーはmacOSで約320 MB、Windows x64で約750 MBです。オープンソース（MITライセンス）でNomic AIが公開しており、画面構成はシンプルです。
+- **インストール手順：** gpt4all.ioからダウンロード → インストーラーを実行 → 「推奨モデル」画面で「Llama 3.2 3B Instruct」をクリック → 2GBダウンロード待機 → チャット開始。
+- **ハードウェア要件：** GPT4Allの[システム要件](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)では、最小構成として16GB RAM（3Bモデルは8GB）、Intel Core i3-2100やAMD FX-4100などのCPU（またはApple M1）、Direct3D 11/12またはOpenGL 2.1対応のグラフィックスが挙げられています。ARM CPUのWindows・Linux PCは非対応です。
+- **UIの分かりやすさ：** ウィンドウは1つ。左側にチャット一覧、中央に会話が表示されます。
+- **うまく動かない場合：** 小さいモデルを試すか、ファイルを再ダウンロードしてください。メモリ不足やモデルファイルの破損が原因の場合があります。
+- **推奨スターターモデル：** Llama 3.2 3B Instruct（Q4_0）。ディスク約2GB、RAM 4GB（[GPT4Allのモデル一覧](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json)より）。
+- 小さくシンプルなアプリを求め、メンテナンスされていない可能性を受け入れられる場合の選択肢です。迷ったらJanを入れてください。
+- **Atomic Chatは、モデルをスマホ自体で動かすiPhone・Androidネイティブアプリを備えた、このリストで唯一のアプリです。ラップトップでもポケットの中でも同じプライベートなオフラインAIを使えます。** オープンソース（Apache 2.0）で、最初のモデルダウンロード後はオフラインで動作できます。
+- **インストール手順：** atomic.chatからダウンロード → インストール → モデルを選択 → チャット開始。同じ流れがiPhoneでもAndroidでも動作します。
+- **ハードウェア要件：** 開発元はデスクトップ向けの最小要件を公表していません。小さな1B–3Bモデルなら最近のスマホで動作します。
+- **最終更新：** 2026年12月25日のバージョン3.0.0（[GitHub](https://github.com/AtomicBot-ai/Atomic-Chat/releases)）。
+- **インストール手順：** msty.aiからインストーラーをダウンロード → インストール → ウェルカム画面で「ローカルAI」選択 → 推奨モデル選択 → チャット開始。
+- **ハードウェア要件：** 開発元は最小要件を公表していません。
+- **推奨スターターモデル：** Gemma 4 E2B — 日常的なチャット向けの小さなモデル。
+- **最終更新：** 2026年12月25日のMsty Studio 3.0.3（[変更履歴](https://msty.ai/changelog)）。
+- **インストール手順：** anythingllm.comからダウンロード → インストーラー実行 → 初回起動で「ローカルAI使用（APIキー不要）」選択 → 組み込みローカルモデル選択 → ドキュメントをワークスペースにドラッグ。
+- **推奨スターターモデル：** Llama 3.2 3B Instruct または Qwen3 4B — ドキュメントQ&Aを始めるための小さな2つのモデル。
+- **インストール手順：** lmstudio.aiからダウンロード → インストーラー実行 → 初回起動でデフォルト設定受け入れ → アプリ内モデルブラウザで「staff pick」モデル選択 → 読み込み → チャット。
+- **最終更新：** 2026年12月19日のバージョン0.4.32（[変更履歴](https://lmstudio.ai/changelog/lmstudio)）。
+- **オープンソースで、対応するiPhone・Androidアプリも使いたいならAtomic Chat、アプリ内で詳しくモデルを検索したい、またはApple Silicon搭載MacでMLXを使いたいならLM Studioを選んでください。** どちらも無料で、モデルのダウンロード後はオフラインで動作します。
+- Windows、Apple Silicon搭載Mac、Linux
+- iPhone・Android（スマホ上でモデルを実行）
+- 別アプリ：Locally AI（iPhone・iPad）
+- DiscoverタブでHugging Face検索
+- **GreenCubeは有料のWindowsアプリで、開発元によるとPCに合ったモデルを選び、自動でセットアップします。** 価格は買い切りで19.99ユーロ（[開発元の価格ページ](https://greencube.app/buy)）、WindowsとRAM 8GB以上が必要で、モデルのダウンロードには最初に一度サインインします。最新版は0.1.57（2026年12月26日）です。PromptQuorumはインストールもテストもしていません。価格は地域や販売店により異なります。
+- **これは初めて使う人がつまずきやすい5つのポイントです。** 一度どこを見るか分かれば、それぞれは1行の修正です。
+- **「Windows Defenderが警告する」** → まずURLが公式サイト（[gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai)）と完全に一致するか確認します。一致すれば「詳細情報」→「実行」。迷う場合は実行しないでください。
+- **「モデルのダウンロードが終わらない」** → モデルは1.5〜8GB程度のことが多く、50Mbpsなら、1.5GBで約4分、8GBで約21分です（ファイルサイズ÷速度の計算値）。止まったら一度中止して再開してください。多くのアプリは続きから取得します。
+- **「コンピュータが熱くなった / ファンが叫んだ。」** → ローカルAIは回答の生成中、CPUやGPUの大部分を使うことがあります。正常で、回答後に停止します。気になる場合は小さいモデル（7B/8B 代わりに 3B/4B）。
+- **「どのモデルを選ぶか分かりません。」** → 初回インストールで3B・4B Instruct標準。例：Llama 3.2 3B Instruct、Phi-4 Mini、Gemma 4 E2B。小さなモデルで、日常的なタスクに向いています。7B/8Bにアップグレードはアプリを実際に使うと決めた後。
+- **これは非技術ユーザーが、アプリの最小要件を満たすWindows・Macノートパソコンで、ゼロからローカルAI会話に到達するまでの流れです。** ダウンロード時間は回線とモデルのサイズによります。
+- 上記のペルソナテーブルから1つアプリを選んでください。決められないなら：Janをインストール。
+- 公式サイト（[gpt4all.io](https://gpt4all.io) / [jan.ai](https://jan.ai) / [atomic.chat](https://atomic.chat) / [msty.ai](https://msty.ai) / [anythingllm.com](https://anythingllm.com) / [lmstudio.ai](https://lmstudio.ai)）を開いて、あなたのOSのインストーラーをダウンロード。
+- インストーラーを実行し、既定のまま進めます。管理者パスワードを求める場合があります。仕事用PCでは先にIT部門に確認してください。
+- 初回起動時、オンスクリーンプロンプト従って推奨スターターモデルをダウンロード。提供される最小「Instruct」モデル選択（3B or 4Bパラメータ）。ダウンロード時間は回線とモデルのサイズによります。
+- チャットボックスに「こんにちは、猫についてのハイクを書いてもらえますか？」と入力。Enterを押す。応答が表示されるはずです。
+- 応答が機能すれば完了。ローカルAIはノートパソコンで実行開始。モデルは会話をあなたのマシン上で処理します。
+- 任意の確認：ステップ5の後にWi-Fiを切り、もう一つ質問してみてください。モデルをダウンロード済みなら、ローカルアプリはオフラインでも応答できます。
+- ほとんどの初心者にはJanがおすすめです。インストーラー1つでターミナルは不要、アプリ内にモデル一覧があり、解析データは同意した場合のみ送信されます。スマホでも使うならAtomic Chat、分割画面ならMsty、文書と対話するならAnythingLLM Desktop、Apple Silicon搭載MacならLM Studioを選んでください。6つとも、モデルをダウンロードした後はオフラインで動作します。
+- 目安は各開発元が公表している最小要件です。GPT4Allは3Bモデル向けに8GB RAM、Janは8GB（16GB推奨）とAVX2対応CPU、LM StudioとAnythingLLMは16GBを推奨しています。それより古い・小さい機種はスマホ向けのローカルAIアプリを試してください（iPhone・Androidの関連記事参照）。
+- 応答中だけ。ローカルAIは回答の生成中にCPUやGPUを大きく使い、その後アイドルに戻ります。ノートパソコンファン回るかもしれず、バッテリー速く減るかもしれず、他アプリ遅く感じるかもしれません。永続的でなく — アプリ閉じるとすべてのリソース解放。
+- 公式サイト（[gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai)）から取得すれば問題を避けやすくなります。第三者の配布サイトやトレントは避け、インストール時に表示される発行元名を確認してください。
+- 最初のモデルダウンロードだけ。ディスクにモデルがあれば、6つすべてオフラインで動作可能 — Wi-Fi切る、飛行機乗る、地下で作業する、AIは答え続ける。
+- まずIT部門かコンプライアンス担当に確認してください。ローカルモデルなら入力はPC上で処理されますが、利用データを送るアプリがあり（[AnythingLLMは既定で有効](https://github.com/Mintplex-Labs/anything-llm#telemetry--privacy)）、Mstyの無料版は個人の非商用利用に限られます。
+- 違いは3つです。(1) ローカルモデルでは入力がサーバーでなくPC上で処理される、(2) 取得後はオフラインで動かせる、(3) 月額料金もトークン課金もない。その代わり3B〜8Bのローカルモデルは大規模なクラウドモデルより明らかに能力が劣ります。文章作成や要約では差が小さめで、長く複雑な推論では大きくなります。
+- 公式サイト（[gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai)）です。6つとも無料版があります。別途1〜3GB程度の初期モデルが必要です。グラフィックボードは不要です。
+- [最も簡単なローカルAIアプリ](/ja/power-local-llm/easiest-local-ai-app-windows-mac-linux) — パソコン別の選び方：Windows・Mac・Linux、Intel Macで使える方法。
+- [Windows向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-windows) — チャット・画像・音声・コード向けのWindowsアプリ8本。
+- [Linux向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-linux) — チャット・音声・画像・コード向けのLinuxアプリ8本。
+- [Mac向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-mac) — LM Studio、Ollama、JanなどのMacアプリを比較。
+- [無料・オープンソースのローカルAIアプリ](/ja/power-local-llm/best-free-open-source-local-ai-apps) — チャット・音声・画像・コード向けの無料・オープンソースアプリ8本。
+- [ロースペックPC向けベストローカルAIアプリ](/ja/power-local-llm/best-local-ai-app-low-end-pc) — 8GB RAM・GPUなしのパソコン向けの選び方。
+- 3Bモデル向けの最小RAMは8GB。MITのオープンソース。テレメトリーは既定でオフ。ただし2025年5月27日以降更新なし。
+- スマホでもローカルAIを使いたいユーザー向けベスト。モデルをスマホ自体で動かすiPhone・Androidネイティブアプリを備えた、ここで唯一のアプリ。Apache 2.0オープンソースで、最初のダウンロード後はオフラインで動作可能。
+- 以下のスライドデッキでは：初心者向けにJan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioをペルソナ別に比較；クイック選択表（ターミナルゼロからMacユーザーまで）；各アプリのハイライト（テレメトリー、推奨モデル、UIスタイル）；5つのよくあるつまずきと解決策；6ステップの最初のチャットガイドを掲載。PDFをローカルAI初心者リファレンスカードとしてダウンロードしてください。
+- ローカルAIアプリ初心者向け6選：ターミナル不要（2026）
+- ターミナル・Python・Docker不要のローカルAIアプリを6つ厳選。Windows・Mac・Linux対応。各開発元のドキュメントに基づく（2026-12-26確認）。
+- 适合初学者的本地AI应用：6款无需终端即可使用（2026）
+- 初学者本地AI应用：6款无需终端即可使用（2026）
+- Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop和LM Studio是六款非技术用户可安装并开始对话的本地AI应用，无需终端、Python或Docker。PromptQuorum没有为本页安装这些应用，也没有对其计时；推荐依据各开发者的官方文档。各自适合不同的新手：GPT4All界面简洁；Jan收集分析数据前会征求同意；Atomic Chat提供在手机本机运行模型的iPhone和Android应用；Msty有分屏界面；AnythingLLM Desktop支持文档对话；LM Studio可在Apple Silicon芯片的Mac上运行MLX模型。
+- 无需终端、Python和Docker，精选6款本地AI应用，兼容Windows、Mac和Linux。依据各开发者官方文档整理（2026-12-26查阅）。
+- 无需打开终端即可运行的六个本地AI应用——按初学者角色排序。依据各开发者官方文档（2026-12-26查阅）。
+- Windows PC with 8 GB of RAM
+- **如果从未用过终端，请安装Jan：一个安装包，无需命令行，应用内自带模型库。想在手机上用选Atomic Chat，喜欢分屏界面选Msty，想和文档对话选AnythingLLM Desktop，想在Apple Silicon Mac上用MLX选LM Studio。GPT4All自2025年5月27日起没有更新。**
+- 本指南首推的本地AI应用是**Jan**（[jan.ai](https://jan.ai)）：一个安装包，无需终端，应用内自带模型库。GPT4All将8GB内存列为3B模型的最低要求，但自2025年5月27日起未再更新。如果想在不写代码的情况下更细致地管理模型，可选**LM Studio**。
+- GPT4All——将8GB内存列为3B模型的最低要求。但自2025年5月27日起未再更新。
+- Atomic Chat 与 LM Studio 对比
+- 拿不定主意就安装Jan。GPT4All将8GB内存列为3B模型的最低要求，但自2025年5月27日起未再更新。
+- 这六个应用个人使用均免费，下载模型后可离线工作；聊天内容保留在本机，但部分应用默认会进行后台请求（例如LM Studio的更新检查和模型搜索会发送匿名化的应用和系统信息）。
+- 各开发者公布的最低要求：GPT4All为3B模型列出8GB内存，Jan列出8GB（建议16GB）和支持AVX2的CPU，LM Studio和AnythingLLM建议16GB。入门模型约需1–3GB磁盘空间。内存低于8GB时请改用手机应用——见下面的延伸阅读。
+- **安装路径：** 从jan.ai下载签名的安装程序 → 安装 → 从应用内库中选择模型（无Hugging Face账户、无登录）→ 聊天。
+- **隐私：** 其[隐私政策](https://docs.jan.ai/desktop/privacy-policy)称，只有获得您的许可才收集分析数据，且不包含对话或文件。源代码以Apache 2.0在GitHub公开。
+- **硬件要求：** 据[Jan的安装文档](https://docs.jan.ai/desktop/install/windows)，至少8GB内存（建议16GB）以及支持AVX2的CPU。
+- **推荐起始模型：** Phi-4 Mini（[Ollama库](https://ollama.com/library/phi4-mini)中为2.5GB）——适合日常问题的小型模型。
+- **GPT4All是一款上手门槛低的本地AI应用：安装、选模型、开始对话。** 安装包在macOS上约320 MB，在Windows x64上约750 MB。它以MIT许可证开源，由Nomic AI发布，界面简洁。
+- **安装路径：** 从gpt4all.io下载 → 运行安装程序 → 在"建议模型"屏幕上点击"Llama 3.2 3B Instruct" → 等待2GB下载 → 开始聊天。
+- **硬件要求：** GPT4All的[系统要求](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)列出的最低配置为：16GB内存（3B模型为8GB）、Intel Core i3-2100或AMD FX-4100等CPU（或Apple M1），以及支持Direct3D 11/12或OpenGL 2.1的显卡。不支持ARM架构CPU的Windows和Linux电脑。
+- **界面清晰度：** 一个窗口。左侧是聊天列表，中间是对话。
+- **如果运行失败：** 请换用更小的模型，或重新下载文件；内存不足或模型文件损坏都是可能的原因。
+- **推荐起始模型：** Llama 3.2 3B Instruct（Q4_0）。磁盘约2GB，内存4GB（据[GPT4All模型列表](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json)）。
+- 如果想要小巧简单的应用，并能接受它可能已无人维护，可以考虑它。拿不定主意就安装Jan。
+- **Atomic Chat是这里唯一拥有在手机本机上运行模型的原生iPhone和Android应用的应用——笔记本和口袋里都是相同的私密、离线AI。** 它是开源的（Apache 2.0），首次模型下载后可离线运行。
+- **安装路径：** 从atomic.chat下载 → 安装 → 选择模型 → 聊天。iPhone和Android上的流程相同。
+- **硬件要求：** 开发者未公布桌面端最低要求；较新的手机可运行小型1B–3B模型。
+- **最近更新：** 2026年12月25日发布3.0.0版（[GitHub](https://github.com/AtomicBot-ai/Atomic-Chat/releases)）。
+- **安装路径：** 从msty.ai下载安装程序 → 安装 → 在欢迎屏幕上选择"本地AI" → 选择推荐模型 → 聊天。
+- **推荐起始模型：** Gemma 4 E2B——适合日常聊天的小型模型。
+- **最近更新：** 2026年12月25日发布Msty Studio 3.0.3（[更新日志](https://msty.ai/changelog)）。
+- **安装路径：** 从anythingllm.com下载 → 运行安装程序 → 首次启动时选择"使用本地AI（无API密钥）" → 选择内置本地模型 → 将文档拖入工作区。
+- **推荐起始模型：** Llama 3.2 3B Instruct或Qwen3 4B——两款小型模型，适合用来开始文档问答。
+- **安装路径：** 从lmstudio.ai下载 → 运行安装程序 → 首次启动时接受默认设置 → 使用应用内模型浏览器选择"工作人员精选"模型 → 加载它 → 聊天。
+- **最近更新：** 2026年12月19日发布0.4.32版（[更新日志](https://lmstudio.ai/changelog/lmstudio)）。
+- Atomic Chat 与 LM Studio 对比
+- **想要开源软件并配套 iPhone 和 Android 应用，选 Atomic Chat；想要应用内详细的模型搜索，或在 Apple Silicon Mac 上使用 MLX，选 LM Studio。** 两者都免费，下载模型后可离线运行。
+- Windows、Apple Silicon Mac、Linux
+- iPhone 和 Android，模型在手机上运行
+- 独立应用：Locally AI（iPhone、iPad）
+- Discover 标签页，支持 Hugging Face 搜索
+- **GreenCube 是一款付费 Windows 应用，据开发者称，它会根据你的电脑匹配模型并自动完成设置。** 价格为一次性 19.99 欧元（[开发者价格页面](https://greencube.app/buy)），需要 Windows 和至少 8 GB 内存，下载模型前需登录一次。最新版本为 0.1.57（2026 年 12 月 26 日）。PromptQuorum 未安装或测试过它。
+- **这是初次使用者常遇到的五个障碍。** 一旦你知道要找什么，每一个都是一行修复。
+- **“Windows Defender拦截安装包”** → 先确认网址与官网完全一致（[gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai)）。一致则点“更多信息”→“仍要运行”。有疑虑就不要运行。
+- **“模型下载一直不结束”** → 模型常为1.5–8GB，50 Mbps网络下，1.5GB约需4分钟，8GB约需21分钟（文件大小除以速度的计算值）。卡住时取消后重试，许多应用支持续传。
+- **"我的电脑变得非常热/风扇开始尖叫。"** → 本地AI在生成答复时可能占用大部分CPU或GPU。这是正常的，并在答复结束时停止。如果这困扰您，请切换到更小的模型（3B或4B而不是7B/8B）。
+- **"我不知道选择哪个模型。"** → 首次安装时默认为3B或4B Instruct模型。示例：Llama 3.2 3B Instruct、Phi-4 Mini、Gemma 4 E2B。它们是适合日常任务的小型模型。仅在您决定实际使用该应用后才升级到7B或8B。
+- **这是非技术用户在满足应用最低硬件要求的Windows或Mac笔记本电脑上，从零到开始本地AI对话的路径。** 下载时间取决于您的网络和模型大小。
+- 从上面的角色表中选择一个应用。如果您无法决定：安装Jan。
+- 打开官方网站（[gpt4all.io](https://gpt4all.io) / [jan.ai](https://jan.ai) / [atomic.chat](https://atomic.chat) / [msty.ai](https://msty.ai) / [anythingllm.com](https://anythingllm.com) / [lmstudio.ai](https://lmstudio.ai)）并为您的操作系统下载安装程序。
+- 运行安装程序并使用默认选项。有些会要求管理员密码；公司电脑请先问IT。
+- 首次启动时，按照屏幕提示下载推荐的起始模型——选择提供的最小"Instruct"模型（3B或4B参数）。下载时间取决于您的网络和模型大小。
+- 在聊天框中输入"你好，你能写一首关于猫的俳句吗？"并按Enter。您应该会看到回复出现。
+- 如果回复有效，您就完成了。本地AI现在在您的笔记本电脑上运行，模型在您的机器上处理您的对话。
+- 可选检查：第5步之后关闭Wi-Fi，再问一个问题。模型已下载的情况下，本地应用可以离线回复。
+- 对大多数初学者来说是 Jan：一个安装包，无需终端，应用内自带模型库，且仅在您同意后才收集分析数据。想在手机上使用选 Atomic Chat，喜欢分屏界面选 Msty，想和文档对话选 AnythingLLM Desktop，在 Apple Silicon Mac 上选 LM Studio。六款应用在下载模型后都可以离线运行。
+- 请以各开发者公布的最低要求为准：GPT4All为3B模型列出8GB内存，Jan列出8GB（建议16GB）和支持AVX2的CPU，LM Studio和AnythingLLM建议16GB。更旧或更小的设备可改用手机上的本地AI应用——见iPhone与Android相关阅读。
+- 仅在主动回复时。本地AI在生成答复时会大量使用您的CPU或GPU，然后降回空闲。您的笔记本电脑风扇可能会旋转，您的电池会耗尽得更快，其他应用在回复期间可能会感觉缓慢。没有什么是永久的——关闭应用会释放所有资源。
+- 风险最低的做法是从官网下载：[gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai)。避免第三方下载站和种子，并核对安装时系统显示的发布者名称。
+- 仅用于首次模型下载。磁盘上有模型后，所有六个应用可离线运行——您可以关闭Wi-Fi、登上飞机或在地下室工作，AI继续回复。
+- 请先咨询IT或合规团队。使用本地模型时提示词在电脑上处理，但部分应用会发送使用数据（[AnythingLLM默认开启](https://github.com/Mintplex-Labs/anything-llm#telemetry--privacy)），而Msty免费版仅限个人非商业使用。
+- 请到官网：[gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai)。六款都有免费版。另需下载约1–3GB的入门模型；不需要独立显卡。
+- [最简单的本地 AI 应用](/zh/power-local-llm/easiest-local-ai-app-windows-mac-linux) — 按电脑选择：Windows、Mac 或 Linux，以及 Intel Mac 可用的方案。
+- [Windows 本地 AI 应用推荐](/zh/power-local-llm/best-local-ai-apps-for-windows) — 适用于聊天、绘图、语音和代码的 8 款 Windows 应用。
+- [最佳 Linux 本地 AI 应用](/zh/power-local-llm/best-local-ai-apps-for-linux) — 适用于聊天、语音、图像和代码的 8 款 Linux 应用。
+- [Mac 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-mac) — 对比 Mac 应用，包括 LM Studio、Ollama 和 Jan。
+- [免费开源的本地 AI 应用](/zh/power-local-llm/best-free-open-source-local-ai-apps) — 适用于聊天、语音、图像和代码的 8 款免费开源应用。
+- [低配 PC 最佳本地 AI 应用](/zh/power-local-llm/best-local-ai-app-low-end-pc) — 适用于 8 GB 内存、无独立 GPU 电脑的推荐。
+- 3B模型的最低内存要求为8GB。MIT开源。遥测默认关闭。但自2025年5月27日起未再更新。
+- 最适合也想在手机上使用本地AI的用户。此列表中唯一拥有在手机本机上运行模型的原生iPhone和Android应用的应用。Apache 2.0开源，首次下载后可离线使用。
+- 以下幻灯片包含：初学者角色排序比较Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop和LM Studio；快速选择表（零终端到Mac用户）；每款应用的关键亮点（遥测政策、推荐模型、UI风格）；5个常见问题的单行修复方案；6步骤首次对话指南。将PDF作为本地AI初学者参考卡下载。
+- 初学者本地AI应用：6款无需终端即可使用（2026）
+- 无需终端、Python和Docker，精选6款本地AI应用，兼容Windows、Mac和Linux。依据各开发者官方文档整理（2026-12-26查阅）。
+- Mejor IA local para principiantes: 6 apps para descargar y usar sin terminal (2026)
+- Descargar IA local: 6 apps para principiantes (2026)
+- Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop y LM Studio son seis apps de IA local que una persona sin conocimientos técnicos puede instalar y usar, sin terminal, sin Python y sin Docker. PromptQuorum no instaló ni cronometró estas apps para esta página; las recomendaciones siguen la documen
+- Descarga IA local sin terminal, Python ni Docker: 6 apps para principiantes, de Jan a LM Studio, comparadas. Según su documentación, leída 2026-12-26.
+- Seis apps de IA local que funcionan sin abrir jamás un terminal — ordenadas por perfil de principiante. Según la documentación de cada app, leída 2026-12-26.
+- Windows PC with 8 GB of RAM
+- mejor app de IA local para principiantes
+- **Instala Jan si nunca has usado un terminal: un instalador, sin línea de comandos y con modelos en la app. Atomic Chat añade apps móviles, Msty paneles, AnythingLLM Desktop chat con documentos, LM Studio MLX en Mac. GPT4All no se actualiza desde mayo de 2025.**
+- **Jan** ([jan.ai](https://jan.ai)) es la primera opción de esta guía entre las apps de IA local: un solo instalador, sin terminal y con biblioteca de modelos integrada. GPT4All indica 8 GB de RAM como mínimo para modelos de 3B, pero no recibe actualizaciones desde el 27 de mayo de 2025. **LM Studio*
+- GPT4All — indica 8 GB de RAM como mínimo para modelos de 3B. Salvedad: sin actualizaciones desde el 27 de mayo de 2025.
+- Las seis pueden funcionar sin conexión tras la primera descarga del modelo.
+- Atomic Chat y LM Studio de un vistazo
+- Si no puedes decidirte, instala Jan. GPT4All indica 8 GB de RAM como mínimo para modelos de 3B, pero no recibe actualizaciones desde el 27 de mayo de 2025.
+- Las seis son gratuitas para uso privado y pueden funcionar sin conexión una vez descargado un modelo; tus chats se quedan en tu dispositivo, pero algunas apps hacen solicitudes en segundo plano por defecto (por ejemplo, las comprobaciones de actualización y la búsqueda de modelos de LM Studio envían
+- Mínimos de hardware según los desarrolladores: GPT4All indica 8 GB de RAM para modelos de 3B, Jan indica 8 GB (16 GB recomendados) y una CPU con soporte AVX2, y LM Studio y AnythingLLM recomiendan 16 GB. Un modelo inicial ocupa alrededor de 1–3 GB de disco. Con menos de 8 GB de RAM, cambia a una app
+- **Proceso de instalación:** Descarga el instalador firmado desde [jan.ai](https://jan.ai) → instala → elige un modelo de la biblioteca dentro de la app (sin cuenta de Hugging Face, sin inicios de sesión) → empieza a chatear.
+- **Privacidad:** según su [política de privacidad](https://docs.jan.ai/desktop/privacy-policy), la analítica solo se recopila con tu permiso y no incluye chats ni archivos. El código fuente es público en GitHub bajo Apache 2.0.
+- **Requisito mínimo de hardware:** al menos 8 GB de RAM (16 GB recomendados) y una CPU con soporte AVX2, según la [documentación de instalación de Jan](https://docs.jan.ai/desktop/install/windows).
+- **Modelo inicial recomendado:** Phi-4 Mini (2,5 GB según la [biblioteca de Ollama](https://ollama.com/library/phi4-mini)) — un modelo pequeño para preguntas del día a día.
+- **GPT4All es una app de IA local con poca fricción: se instala, se elige un modelo y se chatea.** El instalador ocupa unos 320 MB en macOS y unos 750 MB en Windows x64. Es de código abierto (licencia MIT), la publica Nomic AI y su interfaz es mínima.
+- **Proceso de instalación:** Descarga desde [gpt4all.io](https://gpt4all.io) → ejecuta el instalador → haz clic en "Llama 3.2 3B Instruct" en la pantalla de modelos sugeridos → espera la descarga de 2 GB → empieza a chatear.
+- **Requisito mínimo de hardware:** los [requisitos del sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) de GPT4All indican como mínimo 16 GB de RAM (8 GB para modelos de 3B), una CPU como la Intel Core i3-2100 o la AMD FX-4100 (o un Apple M1) y cualquier grá
+- **Claridad de la interfaz:** Una ventana. A la izquierda están los chats y en el centro la conversación.
+- **Si algo falla:** prueba un modelo más pequeño o descárgalo de nuevo; la falta de memoria o un archivo de modelo dañado son causas posibles.
+- **Modelo inicial recomendado:** Llama 3.2 3B Instruct (Q4_0). Aproximadamente 2 GB en disco y 4 GB de RAM, según la [lista de modelos de GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json).
+- Considérala si quieres una app pequeña y sencilla y aceptas que quizá ya no tenga mantenimiento. Si dudas, instala Jan.
+- **Atomic Chat es la única app aquí con apps nativas de iPhone y Android que ejecutan el modelo en el propio teléfono — la misma IA privada y sin conexión en tu portátil y en tu bolsillo.** Es de código abierto (Apache 2.0) y puede funcionar sin conexión tras la primera descarga del modelo.
+- **Proceso de instalación:** Descarga desde [atomic.chat](https://atomic.chat) → instala → elige un modelo → chatea. El mismo flujo funciona en iPhone y Android.
+- **Requisito mínimo de hardware:** el desarrollador no publica un mínimo para escritorio; un teléfono reciente para modelos pequeños de 1B–3B.
+- **Última actualización:** versión 3.0.0 el 25 de diciembre de 2026 ([GitHub](https://github.com/AtomicBot-ai/Atomic-Chat/releases)).
+- **Proceso de instalación:** Descarga el instalador desde [msty.ai](https://msty.ai) → instala → elige "IA local" en la pantalla de bienvenida → selecciona un modelo recomendado → chatea.
+- **Requisito mínimo de hardware:** el desarrollador no publica un mínimo.
+- **Modelo inicial recomendado:** Gemma 4 E2B — un modelo pequeño para charlas del día a día.
+- **Última actualización:** Msty Studio 3.0.3 el 25 de diciembre de 2026 ([registro de cambios](https://msty.ai/changelog)).
+- **Proceso de instalación:** Descarga desde [anythingllm.com](https://anythingllm.com) → ejecuta el instalador → en el primer arranque, elige "Usar IA local (sin claves API)" → selecciona un modelo local integrado → arrastra tus documentos a un espacio de trabajo.
+- **Modelo inicial recomendado:** Llama 3.2 3B Instruct o Qwen3 4B — dos modelos pequeños para empezar con preguntas sobre documentos.
+- **Proceso de instalación:** Descarga desde [lmstudio.ai](https://lmstudio.ai) → ejecuta el instalador → en el primer arranque, acepta la configuración predeterminada → usa el navegador de modelos dentro de la app para elegir un modelo "staff pick" → cárgalo → chatea.
+- **Última actualización:** versión 0.4.32 el 19 de diciembre de 2026 ([registro de cambios](https://lmstudio.ai/changelog/lmstudio)).
+- Atomic Chat y LM Studio de un vistazo
+- **Elige Atomic Chat si quieres software de código abierto con apps equivalentes para iPhone y Android; elige LM Studio si quieres una búsqueda de modelos detallada en la app y compatibilidad con MLX en un Mac con Apple Silicon.** Ambas son gratuitas y pueden funcionar sin conexión tras descargar el 
+- Apache 2.0, código abierto
+- Código cerrado, uso gratuito
+- Windows, Mac con Apple Silicon, Linux
+- iPhone y Android, el modelo corre en el móvil
+- App aparte: Locally AI (iPhone, iPad)
+- Centro de modelos integrado al empezar
+- Pestaña Discover con búsqueda en Hugging Face
+- Estadísticas de uso anónimas
+- Sin telemetría; buscar actualizaciones envía versión y SO
+- **GreenCube es una aplicación de pago para Windows que, según su desarrollador, ajusta el modelo a tu PC y se configura sola.** Cuesta 19,99 € en un único pago ([página de precios del desarrollador](https://greencube.app/buy)), necesita Windows con 8 GB de RAM o más y pide iniciar sesión una vez par
+- **Estos son cinco obstáculos habituales para quien empieza.** Cada uno tiene una solución en una línea una vez que sabes dónde buscar.
+- **"Windows Defender marca el instalador."** → Comprueba primero que la URL coincide exactamente con el sitio oficial ([gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](
+- **"La descarga del modelo tarda muchísimo."** → Los modelos suelen ocupar 1,5–8 GB. A 50 Mbps son unos 4 minutos para 1,5 GB y unos 21 minutos para 8 GB (tamaño del archivo dividido por la velocidad). Si se detiene, cancela y vuelve a empezar; muchas apps reanudan.
+- **"Mi computadora se calentó mucho / el ventilador empezó a sonar con fuerza."** → La IA local puede usar la mayor parte de tu CPU o GPU mientras genera una respuesta. Esto es normal y se detiene cuando termina la respuesta. Si te molesta, cambia a un modelo más pequeño (3B o 4B en lugar de 7B/8B).
+- **"No sé qué modelo elegir."** → Elige de forma predeterminada un modelo Instruct de 3B o 4B en la primera instalación. Ejemplos: Llama 3.2 3B Instruct, Phi-4 Mini, Gemma 4 E2B. Son modelos pequeños, adecuados para tareas cotidianas. Actualiza a 7B u 8B solo después de que hayas decidido que realmen
+- Tu primer chat — Paso a paso
+- **Este es el camino que un usuario sin conocimientos técnicos puede seguir en un portátil con Windows o Mac que cumpla el mínimo de hardware de la app, para pasar de cero a una conversación de IA local funcionando.** La duración de la descarga depende de tu conexión y del tamaño del modelo.
+- Elige una app de la tabla de perfiles de arriba. Si no puedes decidirte: instala Jan.
+- Abre el sitio oficial ([gpt4all.io](https://gpt4all.io) / [jan.ai](https://jan.ai) / [atomic.chat](https://atomic.chat) / [msty.ai](https://msty.ai) / [anythingllm.com](https://anythingllm.com) / [lmstudio.ai](https://lmstudio.ai)) y descarga el instalador para tu sistema operativo.
+- Ejecuta el instalador y acepta las opciones por defecto. Algunos piden contraseña de administrador; en un portátil de trabajo, consulta antes a TI.
+- En el primer arranque, sigue el aviso en pantalla para descargar un modelo inicial recomendado — elige el modelo "Instruct" más pequeño que se ofrezca (parámetros de 3B o 4B). La duración de la descarga depende de tu conexión y del tamaño del modelo.
+- Escribe "Hola, ¿puedes escribir un haiku sobre un gato?" en el cuadro de chat y presiona Enter. Deberías ver aparecer la respuesta.
+- Si la respuesta funciona, has terminado. La IA local ya corre en tu portátil, y el modelo procesa tu conversación en tu máquina.
+- Comprobación opcional: apaga el Wi-Fi después del paso 5 y haz otra pregunta. Con un modelo ya descargado, una app local puede responder sin conexión.
+- ¿Cuál es la mejor app de IA local para un principiante?
+- Para la mayoría de los principiantes, Jan: un solo instalador, sin terminal, biblioteca de modelos en la app y analítica solo si das tu permiso. Elige Atomic Chat para apps de móvil, Msty para paneles divididos, AnythingLLM Desktop para chatear con tus documentos o LM Studio en un Mac con Apple Sili
+- Guíate por los mínimos que publican los desarrolladores: GPT4All indica 8 GB de RAM para modelos de 3B, Jan indica 8 GB (16 GB recomendados) y una CPU con soporte AVX2, y LM Studio y AnythingLLM recomiendan 16 GB. Los equipos más antiguos o pequeños pueden probar una app de IA local en el móvil: con
+- Solo mientras está respondiendo activamente. La IA local puede usar tu CPU o GPU de forma intensa mientras genera una respuesta, luego vuelve al estado inactivo. El ventilador de tu portátil puede activarse, la batería se agotará más rápido y otras apps pueden sentirse lentas durante una respuesta. 
+- Lo menos arriesgado es el sitio oficial: [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai). Evita portales de descarga y torrents, y comprueba el n
+- Solo para la primera descarga del modelo. Una vez que el modelo está en el disco, las seis apps pueden funcionar sin conexión — puedes desactivar el Wi-Fi, subirte a un avión o trabajar en un sótano, y la IA seguirá respondiendo.
+- Consulta primero a TI o cumplimiento. Con un modelo local las consultas se procesan en el portátil, pero algunas apps envían datos de uso ([AnythingLLM por defecto](https://github.com/Mintplex-Labs/anything-llm#telemetry--privacy)) y la versión gratuita de Msty es solo para uso privado no comercial.
+- Tres diferencias: (1) con un modelo local tus consultas se procesan en tu portátil y no en un servidor, (2) puede funcionar sin conexión tras la descarga, (3) no hay suscripción ni factura por tokens. A cambio, un modelo local de 3B–8B es claramente menos capaz que los grandes modelos en la nube. La
+- En los sitios oficiales: [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai). Las seis apps tienen versión gratuita. A la app hay que sumar un modelo
+- [La aplicación de IA local más fácil para Mac, Windows y Linux](/es/power-local-llm/easiest-local-ai-app-windows-mac-linux) — elección según tu ordenador: Windows, Mac o Linux, y qué pueden usar los Mac con Intel.
+- [Mejores apps de IA local para Windows](/es/power-local-llm/best-local-ai-apps-for-windows) — ocho apps para Windows de chat, imágenes, voz y código.
+- [Mejores apps de IA local para Linux](/es/power-local-llm/best-local-ai-apps-for-linux) — ocho apps para Linux de chat, voz, imágenes y código.
+- [Las mejores apps de LLM local para Mac](/es/power-local-llm/best-local-llm-apps-mac) — apps para Mac comparadas, incluidas LM Studio, Ollama y Jan.
+- [Mejores apps de IA local gratuitas y de código abierto](/es/power-local-llm/best-free-open-source-local-ai-apps) — ocho apps gratuitas y de código abierto para chat, voz, imágenes y código.
+- [Mejores apps de IA local para PCs de gama baja](/es/power-local-llm/best-local-ai-app-low-end-pc) — opciones para ordenadores con 8 GB de RAM y sin GPU.
+- Indica 8 GB de RAM como mínimo para modelos de 3B. Código abierto (MIT). Telemetría desactivada por defecto. Salvedad: sin actualizaciones desde el 27 de mayo de 2025.
+- Mejor para usuarios que quieren IA local también en su teléfono. La única app aquí con apps nativas de iPhone y Android que ejecutan el modelo en el propio teléfono. Código abierto Apache 2.0, utilizable sin conexión tras la primera descarga.
+- La presentación a continuación cubre: una comparativa por perfil de Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop y LM Studio para usuarios sin conocimientos técnicos; una tabla de selección rápida (desde cero experiencia con terminal hasta usuario de Mac); puntos clave por app (política de t
+- Descargar IA local: 6 apps para principiantes (2026)
+- Descarga IA local sin terminal, Python ni Docker: 6 apps para principiantes, de Jan a LM Studio, comparadas. Según su documentación, leída 2026-12-26.
+- IA local gratuita para iniciantes: 6 apps para baixar, sem terminal (2026)
+- IA local gratuita: 6 apps para baixar, sem terminal
+- Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop e LM Studio são seis apps de IA local que uma pessoa sem conhecimento técnico pode instalar e usar, sem terminal, sem Python e sem Docker. A PromptQuorum não instalou nem cronometrou estes apps para esta página; as indicações seguem a documentação
+- Baixe IA local sem terminal, Python ou Docker: 6 apps com versão gratuita para iniciantes, de Jan a LM Studio. Segundo a documentação, lida em 2026-12-26.
+- Seis apps de IA local que funcionam sem nunca abrir um terminal — classificados por perfil de iniciante. Segundo a documentação de cada app, lida em 2026-12-26.
+- Windows PC with 8 GB of RAM
+- melhor app de IA local para iniciantes
+- **Instale o Jan se você nunca usou um terminal: um instalador, sem linha de comando, com modelos no app. O Atomic Chat traz apps de celular, o Msty painéis, o AnythingLLM Desktop chat com documentos, o LM Studio MLX no Mac. GPT4All está sem atualização desde maio de 2025.**
+- O **Jan** ([jan.ai](https://jan.ai)) é a primeira escolha deste guia entre os apps de IA local: um único instalador, sem terminal e com biblioteca de modelos integrada. O GPT4All indica 8 GB de RAM como mínimo para modelos de 3B, mas não recebe atualização desde 27 de maio de 2025. O **LM Studio** é
+- GPT4All — indica 8 GB de RAM como mínimo para modelos de 3B. Ressalva: sem atualizações desde 27 de maio de 2025.
+- Os seis podem funcionar offline após o primeiro download do modelo.
+- Atomic Chat e LM Studio em resumo
+- Se não conseguir decidir, instale o Jan. O GPT4All indica 8 GB de RAM como mínimo para modelos de 3B, mas está sem atualizações desde 27 de maio de 2025.
+- Os seis são gratuitos para uso privado e podem funcionar offline depois que um modelo é baixado; seus chats ficam no seu dispositivo, mas alguns apps fazem requisições em segundo plano por padrão (por exemplo, as verificações de atualização e a busca de modelos do LM Studio enviam informações anonim
+- Mínimos de hardware segundo os desenvolvedores: o GPT4All indica 8 GB de RAM para modelos de 3B, o Jan indica 8 GB (16 GB recomendados) e uma CPU com suporte a AVX2, e o LM Studio e o AnythingLLM recomendam 16 GB. Um modelo inicial ocupa cerca de 1–3 GB de disco. Com menos de 8 GB de RAM, mude para 
+- **Caminho de instalação:** Baixe o instalador assinado em [jan.ai](https://jan.ai) → instale → escolha um modelo na biblioteca dentro do app (sem conta do Hugging Face, sem logins) → comece a conversar.
+- **Privacidade:** segundo a [política de privacidade](https://docs.jan.ai/desktop/privacy-policy), a análise só é coletada com sua permissão e não inclui chats nem arquivos. O código-fonte é público no GitHub sob Apache 2.0.
+- **Piso de hardware:** no mínimo 8 GB de RAM (16 GB recomendados) e uma CPU com suporte a AVX2, segundo a [documentação de instalação do Jan](https://docs.jan.ai/desktop/install/windows).
+- **Modelo inicial recomendado:** Phi-4 Mini (2,5 GB segundo a [biblioteca do Ollama](https://ollama.com/library/phi4-mini)) — um modelo pequeno para perguntas do dia a dia.
+- **O GPT4All é um app de IA local com pouco atrito: instala, escolhe um modelo e conversa.** O instalador tem cerca de 320 MB no macOS e cerca de 750 MB no Windows x64. É de código aberto (licença MIT), publicado pela Nomic AI, com interface enxuta.
+- **Caminho de instalação:** Baixe em [gpt4all.io](https://gpt4all.io) → execute o instalador → clique em "Llama 3.2 3B Instruct" na tela de modelos sugeridos → aguarde o download de 2 GB → comece a conversar.
+- **Piso de hardware:** os [requisitos de sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) do GPT4All indicam como mínimo 16 GB de RAM (8 GB para modelos de 3B), uma CPU como o Intel Core i3-2100 ou o AMD FX-4100 (ou um Apple M1) e qualquer chip gráfico com s
+- **Clareza da interface:** Uma janela. Os chats ficam à esquerda e a conversa no centro.
+- **Se algo falhar:** tente um modelo menor ou baixe o arquivo novamente; falta de memória ou arquivo de modelo danificado são causas possíveis.
+- **Modelo inicial recomendado:** Llama 3.2 3B Instruct (Q4_0). Cerca de 2 GB em disco e 4 GB de RAM, segundo a [lista de modelos do GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json).
+- Considere este app se quiser um app pequeno e simples e aceitar que ele pode estar sem manutenção. Na dúvida, instale o Jan.
+- **Atomic Chat é o único app aqui com apps nativos para iPhone e Android que rodam o modelo no próprio celular — a mesma IA privada e offline no seu notebook e no seu bolso.** É open source (Apache 2.0) e pode rodar offline após o primeiro download do modelo.
+- **Caminho de instalação:** Baixe em [atomic.chat](https://atomic.chat) → instale → escolha um modelo → converse. O mesmo fluxo funciona no iPhone e no Android.
+- **Piso de hardware:** o desenvolvedor não publica um mínimo para desktop; um celular recente para modelos pequenos de 1B–3B.
+- **Última atualização:** versão 3.0.0 em 25 de dezembro de 2026 ([GitHub](https://github.com/AtomicBot-ai/Atomic-Chat/releases)).
+- **Caminho de instalação:** Baixe o instalador em [msty.ai](https://msty.ai) → instale → escolha "Local AI" na tela de boas-vindas → escolha um modelo recomendado → converse.
+- **Piso de hardware:** o desenvolvedor não publica um mínimo.
+- **Modelo inicial recomendado:** Gemma 4 E2B — um modelo pequeno para conversas do dia a dia.
+- **Última atualização:** Msty Studio 3.0.3 em 25 de dezembro de 2026 ([changelog](https://msty.ai/changelog)).
+- **Caminho de instalação:** Baixe em [anythingllm.com](https://anythingllm.com) → execute o instalador → no primeiro início, escolha "Usar IA local (sem chaves de API)" → escolha um modelo local integrado → solte seus documentos em um workspace.
+- **Modelo inicial recomendado:** Llama 3.2 3B Instruct ou Qwen3 4B — dois modelos pequenos para começar com perguntas sobre documentos.
+- **Caminho de instalação:** Baixe em [lmstudio.ai](https://lmstudio.ai) → execute o instalador → no primeiro início, aceite as configurações padrão → use o navegador de modelos dentro do app para escolher um modelo "staff pick" → carregue-o → converse.
+- **Última atualização:** versão 0.4.32 em 19 de dezembro de 2026 ([changelog](https://lmstudio.ai/changelog/lmstudio)).
+- Atomic Chat e LM Studio em resumo
+- **Escolha o Atomic Chat se quiser software de código aberto com apps equivalentes para iPhone e Android; escolha o LM Studio se quiser busca detalhada de modelos no app e suporte a MLX em um Mac com Apple Silicon.** Ambos são gratuitos e podem funcionar offline depois de baixar o modelo.
+- Apache 2.0, código aberto
+- Código fechado, uso gratuito
+- Windows, Mac com Apple Silicon, Linux
+- iPhone e Android, o modelo roda no celular
+- App separado: Locally AI (iPhone, iPad)
+- Hub de modelos integrado na configuração
+- Aba Discover com busca no Hugging Face
+- Estatísticas de uso anônimas
+- Sem telemetria; checar atualização envia versão e SO
+- **O GreenCube é um aplicativo pago para Windows que, segundo o desenvolvedor, ajusta o modelo ao seu PC e se configura sozinho.** Custa € 19,99 em pagamento único ([página de preços do desenvolvedor](https://greencube.app/buy)), exige Windows com 8 GB de RAM ou mais e pede um login, uma única vez, p
+- **Estes são cinco obstáculos comuns para quem está começando.** Cada um tem uma correção de uma linha, uma vez que você sabe o que procurar.
+- **"O Windows Defender marcou o instalador."** → Primeiro confira se a URL é exatamente a do site oficial ([gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmst
+- **"O download do modelo não acaba."** → Modelos costumam ter 1,5–8 GB. A 50 Mbps, são cerca de 4 minutos para 1,5 GB e cerca de 21 minutos para 8 GB (tamanho do arquivo dividido pela velocidade). Se travar, cancele e reinicie; muitos apps retomam.
+- **"Meu computador ficou muito quente / a ventoinha começou a gritar."** → A IA local pode usar a maior parte da sua CPU ou GPU enquanto escreve uma resposta. Isso é normal e para quando a resposta termina. Se isso incomoda, mude para um modelo menor (3B ou 4B em vez de 7B/8B).
+- **"Não sei qual modelo escolher."** → Use por padrão um modelo Instruct de 3B ou 4B na primeira instalação. Exemplos: Llama 3.2 3B Instruct, Phi-4 Mini, Gemma 4 E2B. São modelos pequenos, adequados para tarefas do dia a dia. Faça upgrade para 7B ou 8B só depois de decidir que realmente usa o app.
+- Seu primeiro chat — Passo a passo
+- **Este é o caminho que um usuário não técnico pode seguir em um notebook com Windows ou Mac que atenda ao mínimo de hardware do app, para ir do zero a uma conversa de IA local funcionando.** A duração do download depende da sua conexão e do tamanho do modelo.
+- Escolha um app da tabela de perfis acima. Se não conseguir decidir: instale o Jan.
+- Abra o site oficial ([gpt4all.io](https://gpt4all.io) / [jan.ai](https://jan.ai) / [atomic.chat](https://atomic.chat) / [msty.ai](https://msty.ai) / [anythingllm.com](https://anythingllm.com) / [lmstudio.ai](https://lmstudio.ai)) e baixe o instalador para o seu sistema operacional.
+- Execute o instalador e aceite os padrões. Alguns pedem senha de administrador; em notebook de trabalho, fale antes com a TI.
+- No primeiro início, siga o aviso na tela para baixar um modelo inicial recomendado — escolha o menor modelo "Instruct" oferecido (3B ou 4B parâmetros). A duração do download depende da sua conexão e do tamanho do modelo.
+- Digite "Olá, você pode escrever um haicai sobre um gato?" na caixa de chat e pressione Enter. Você deve ver a resposta aparecer.
+- Se a resposta funcionar, você terminou. A IA local agora está rodando no seu notebook, e o modelo processa sua conversa na sua máquina.
+- Verificação opcional: desligue o Wi-Fi após o passo 5 e faça outra pergunta. Com um modelo já baixado, um app local pode responder offline.
+- Qual é o melhor app de IA local para um iniciante?
+- Para a maioria dos iniciantes, o Jan: um único instalador, sem terminal, biblioteca de modelos no app e análise de uso só com a sua permissão. Escolha o Atomic Chat para apps de celular, o Msty para painéis divididos, o AnythingLLM Desktop para conversar com seus documentos ou o LM Studio em um Mac 
+- Guie-se pelos mínimos que os desenvolvedores publicam: o GPT4All indica 8 GB de RAM para modelos de 3B, o Jan indica 8 GB (16 GB recomendados) e uma CPU com suporte a AVX2, e o LM Studio e o AnythingLLM recomendam 16 GB. Máquinas mais antigas ou menores podem tentar um app de IA local no celular — v
+- Apenas enquanto está respondendo ativamente. A IA local pode usar sua CPU ou GPU de forma intensa enquanto gera uma resposta, depois volta ao estado ocioso. A ventoinha do seu notebook pode ligar, a bateria vai descarregar mais rápido e outros apps podem parecer lentos durante uma resposta. Nada é p
+- O caminho de menor risco é o site oficial: [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai). Evite portais de download e torrents e confira o nome
+- Apenas para o primeiro download do modelo. Depois que um modelo está em disco, os seis apps podem funcionar offline — você pode desligar o Wi-Fi, entrar em um avião ou trabalhar em um porão, e a IA continua respondendo.
+- Fale primeiro com TI ou compliance. Com um modelo local, os prompts são processados no notebook, mas alguns apps enviam dados de uso ([AnythingLLM por padrão](https://github.com/Mintplex-Labs/anything-llm#telemetry--privacy)) e a versão gratuita do Msty é só para uso privado não comercial.
+- Três diferenças: (1) com um modelo local seus prompts são processados no seu notebook, não em um servidor, (2) pode funcionar offline após o download, (3) não há assinatura nem conta por tokens. Em troca, um modelo local de 3B–8B é claramente menos capaz que os grandes modelos em nuvem. A diferença 
+- Nos sites oficiais: [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai). Os seis apps têm versão gratuita. Some um modelo inicial de cerca de 1–3 GB;
+- [O aplicativo de IA local mais fácil para Mac, Windows e Linux](/pt/power-local-llm/easiest-local-ai-app-windows-mac-linux) — escolha pelo seu computador: Windows, Mac ou Linux, e o que os Macs com Intel podem usar.
+- [Melhores apps de IA local para Windows](/pt/power-local-llm/best-local-ai-apps-for-windows) — oito apps para Windows de chat, imagens, voz e código.
+- [Melhores apps de IA local para Linux](/pt/power-local-llm/best-local-ai-apps-for-linux) — oito apps para Linux de chat, voz, imagens e código.
+- [Melhores apps de LLM local para Mac](/pt/power-local-llm/best-local-llm-apps-mac) — apps para Mac comparados, incluindo LM Studio, Ollama e Jan.
+- [Melhores apps de IA local gratuitos e de código aberto](/pt/power-local-llm/best-free-open-source-local-ai-apps) — oito apps gratuitos e de código aberto para chat, voz, imagens e código.
+- [Melhores apps de IA local para PCs de baixo desempenho](/pt/power-local-llm/best-local-ai-app-low-end-pc) — opções para computadores com 8 GB de RAM e sem GPU.
+- Indica 8 GB de RAM como mínimo para modelos de 3B. Código aberto (MIT). Telemetria desativada por padrão. Ressalva: sem atualizações desde 27 de maio de 2025.
+- Melhor para usuários que também querem IA local no celular. O único app aqui com apps nativos para iPhone e Android que rodam o modelo no próprio celular. Open source Apache 2.0, utilizável offline após o primeiro download.
+- A apresentação a seguir cobre: uma comparação por perfil de Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop e LM Studio para usuários não técnicos; uma tabela de seleção rápida (de zero experiência com terminal a usuário de Mac); destaques por app (política de telemetria, modelos recomendados, 
+- IA local gratuita: 6 apps para baixar, sem terminal
+- Baixe IA local sem terminal, Python ou Docker: 6 apps com versão gratuita para iniciantes, de Jan a LM Studio. Segundo a documentação, lida em 2026-12-26.
+- أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين: 6 تطبيقات بلا سطر أوامر (2026)
+- أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين: 6 خيارات
+- Jan وGPT4All وAtomic Chat وMsty وAnythingLLM Desktop وLM Studio ستة تطبيقات ذكاء اصطناعي محلي يستطيع غير المتخصص تثبيتها والدردشة بها، دون طرفية أو Python أو Docker. لم تثبّت PromptQuorum هذه التطبيقات ولم تقِس زمن تثبيتها لأجل هذه الصفحة؛ والاختيارات تتبع وثائق كل مطوّر. يناسب كل منها فئة مختلفة: ي
+- 6 تطبيقات ذكاء اصطناعي محلي بدون سطر أوامر أو Python أو Docker، مع مقارنة Atomic Chat وLM Studio — بحسب وثائق كل مطوّر، اطُّلع عليها في 2026-12-26.
+- ستة تطبيقات ذكاء اصطناعي محلي تعمل دون فتح سطر أوامر قط — مُرتَّبة حسب ملف المبتدئ. بحسب وثائق كل مطوّر، اطُّلع عليها في 2026-12-26.
+- Windows PC with 8 GB of RAM
+- أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين
+- أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين
+- **ثبّت Jan إذا لم تستخدم الطرفية من قبل: مثبّت واحد دون سطر أوامر ومكتبة نماذج داخل التطبيق. ويقدّم Atomic Chat تطبيقات للهاتف، وMsty واجهة بألواح مقسّمة، وAnythingLLM Desktop محادثة مع المستندات، وLM Studio نماذج MLX على أجهزة Mac بمعالج Apple Silicon. ولم يُحدَّث GPT4All منذ 27 مايو 2025.**
+- **Jan** ([jan.ai](https://jan.ai)) هو الخيار الأول في هذا الدليل بين تطبيقات الذكاء الاصطناعي المحلي: مثبّت واحد دون طرفية ومكتبة نماذج داخل التطبيق. يذكر GPT4All حدًّا أدنى قدره 8 GB من الذاكرة للنماذج 3B، لكن لم يصله أي تحديث منذ 27 مايو 2025. أما **LM Studio** فيناسب من يريد تحكمًا أكبر في النماذ
+- GPT4All — يذكر حدًّا أدنى قدره 8 GB من الذاكرة للنماذج 3B. تنبيه: لا تحديث منذ 27 مايو 2025.
+- الستة يمكن أن تعمل بدون اتصال بعد تنزيل النموذج الأول.
+- Atomic Chat مقابل LM Studio باختصار
+- العرض التقديمي يشمل: مقارنة حسب الملف لـJan وGPT4All وAtomic Chat وMsty وAnythingLLM Desktop وLM Studio للمستخدمين غير التقنيين؛ جدول اختيار سريع (من صفر خبرة بسطر الأوامر إلى مستخدم Mac)؛ أبرز ميزات كل تطبيق (سياسة البيانات المُرسَلة والنماذج المُوصى بها وأسلوب الواجهة)؛ 5 عقبات شائعة مع حلول من سط
+- إن لم تستطع التقرير فثبّت Jan. يذكر GPT4All حدًّا أدنى قدره 8 GB من الذاكرة للنماذج 3B، لكن لا تحديثات له منذ 27 مايو 2025.
+- الستة مجانية للاستخدام الخاص ويمكن أن تعمل بدون اتصال بعد تنزيل نموذج؛ تبقى محادثاتك على جهازك، لكن بعض التطبيقات تجري طلبات في الخلفية افتراضياً (مثلاً، فحوص التحديث والبحث عن النماذج في LM Studio ترسل معلومات مجهولة الهوية عن التطبيق والنظام).
+- الحدود الدنيا للأجهزة كما تنشرها الجهات المطوّرة: يذكر GPT4All حدًّا أدنى قدره 8 GB من الذاكرة للنماذج 3B، ويذكر Jan حدًّا أدنى قدره 8 GB (والموصى به 16 GB) ومعالجًا يدعم AVX2، وتوصي LM Studio وAnythingLLM بـ16 GB. ويشغل نموذج البداية نحو 1–3 GB من مساحة القرص. بأقل من 8 GB من الذاكرة، انتقل إلى تطب
+- **خطوات التثبيت:** نزّل المثبّت الموقّع من [jan.ai](https://jan.ai) ← ثبّت ← اختر نموذجاً من المكتبة داخل التطبيق (بدون حساب Hugging Face، بدون تسجيل دخول) ← ابدأ المحادثة.
+- **الخصوصية:** تذكر [سياسة الخصوصية](https://docs.jan.ai/desktop/privacy-policy) أن بيانات التحليل تُجمع بإذنك فقط ولا تشمل المحادثات أو الملفات. والشيفرة المصدرية منشورة على GitHub برخصة Apache 2.0.
+- **الحد الأدنى للأجهزة:** 8 GB من الذاكرة على الأقل (والموصى به 16 GB) ومعالج يدعم AVX2، بحسب [وثائق تثبيت Jan](https://docs.jan.ai/desktop/install/windows).
+- **النموذج الأولي المُوصى به:** Phi-4 Mini (2.5 GB بحسب [مكتبة Ollama](https://ollama.com/library/phi4-mini)) — نموذج صغير للأسئلة اليومية.
+- **GPT4All تطبيق ذكاء اصطناعي محلي سهل البدء: تثبّته وتختار نموذجًا ثم تدردش.** حجم المثبّت نحو 320 MB على macOS ونحو 750 MB على Windows x64. وهو مفتوح المصدر (رخصة MIT) من Nomic AI بواجهة بسيطة.
+- **خطوات التثبيت:** نزّل من [gpt4all.io](https://gpt4all.io) ← شغّل المثبّت ← انقر "Llama 3.2 3B Instruct" في شاشة النماذج المقترحة ← انتظر تنزيل 2 جيجابايت ← ابدأ المحادثة.
+- **الحد الأدنى للأجهزة:** تذكر [متطلبات النظام](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) الخاصة بـGPT4All حدًّا أدنى قدره 16 GB من الذاكرة (8 GB للنماذج 3B)، ومعالجًا مثل Intel Core i3-2100 أو AMD FX-4100 (أو Apple M1)، وأي شريحة رسومات تدعم Direct3D 11/12 أو
+- **وضوح الواجهة:** نافذة واحدة. قائمة المحادثات على الجانب والمحادثة في الوسط.
+- **إذا حدث خطأ:** جرّب نموذجًا أصغر أو نزّل الملف من جديد؛ ومن الأسباب المحتملة نقص الذاكرة أو تلف ملف النموذج.
+- **النموذج الأولي المُوصى به:** Llama 3.2 3B Instruct (Q4_0). حوالي 2 GB على القرص و4 GB من الذاكرة بحسب [قائمة نماذج GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json).
+- فكّر فيه إن أردت تطبيقًا صغيرًا وبسيطًا وقبلت أنه قد لا يكون قيد الصيانة. وإن ترددت فثبّت Jan.
+- **تطبيق Atomic Chat هو التطبيق الوحيد هنا الذي يوفر تطبيقات iPhone وAndroid أصلية تُشغّل النموذج على الهاتف نفسه — نفس الذكاء الاصطناعي الخاص والعامل بدون اتصال على حاسوبك المحمول وفي جيبك.** مفتوح المصدر (رخصة Apache 2.0)، ويمكن أن يعمل بدون اتصال بعد تنزيل النموذج الأول.
+- **خطوات التثبيت:** نزّل من [atomic.chat](https://atomic.chat) ← ثبّت ← اختر نموذجاً ← تحدّث. نفس التدفق يعمل على iPhone وAndroid.
+- **الحد الأدنى للأجهزة:** لا ينشر المطوّر حدًّا أدنى لسطح المكتب؛ هاتف حديث للنماذج الصغيرة 1B–3B.
+- **آخر تحديث:** الإصدار 3.0.0 في 25 ديسمبر 2026 ([GitHub](https://github.com/AtomicBot-ai/Atomic-Chat/releases)).
+- **مسار التثبيت:** نزّل المثبّت من [msty.ai](https://msty.ai) ← ثبّته ← اختر "Local AI" في شاشة الترحيب ← اختر نموذجًا موصى به ← ابدأ الدردشة.
+- **الحد الأدنى للأجهزة:** لا ينشر المطوّر حدًّا أدنى.
+- **النموذج الأولي المُوصى به:** Gemma 4 E2B — نموذج صغير يناسب الدردشة اليومية.
+- **آخر تحديث:** Msty Studio 3.0.3 في 25 ديسمبر 2026 ([سجل التغييرات](https://msty.ai/changelog)).
+- **خطوات التثبيت:** نزّل من [anythingllm.com](https://anythingllm.com) ← شغّل المثبّت ← عند أول تشغيل اختر "Use Local AI (no API keys)" ← اختر نموذجاً محلياً مدمجاً ← اسحب وأسقط مستنداتك في مساحة عمل.
+- **النموذج الأولي المُوصى به:** Llama 3.2 3B Instruct أو Qwen3 4B — نموذجان صغيران للبدء بأسئلة المستندات.
+- **خطوات التثبيت:** نزّل من [lmstudio.ai](https://lmstudio.ai) ← شغّل المثبّت ← عند أول تشغيل قبل الإعدادات الافتراضية ← استخدم متصفح النماذج داخل التطبيق لاختيار نموذج "staff pick" ← حمّله ← تحدّث.
+- **آخر تحديث:** الإصدار 0.4.32 في 19 ديسمبر 2026 ([سجل التغييرات](https://lmstudio.ai/changelog/lmstudio)).
+- Atomic Chat مقابل LM Studio باختصار
+- **اختر Atomic Chat إذا أردت برنامجًا مفتوح المصدر مع تطبيقين مماثلين لـiPhone وAndroid؛ واختر LM Studio إذا أردت بحثًا تفصيليًا عن النماذج داخل التطبيق ودعم MLX على Mac بمعالج Apple Silicon.** وكلاهما مجاني ويمكن أن يعمل دون اتصال بعد تنزيل النموذج.
+- مغلق المصدر، مجاني الاستخدام
+- Windows وMac بمعالج Apple Silicon وLinux
+- iPhone وAndroid، والنموذج يعمل على الهاتف
+- تطبيق منفصل: Locally AI (iPhone وiPad)
+- مركز نماذج مدمج عند الإعداد
+- تبويب Discover مع بحث Hugging Face
+- بلا تتبّع؛ فحص التحديث يرسل الإصدار والنظام
+- **GreenCube تطبيق مدفوع لنظام Windows، ويقول مطوّره إنه يطابق النموذج مع جهازك ويُعِدّ نفسه تلقائيًا.** سعره 19.99 يورو تُدفع مرة واحدة ([صفحة الأسعار لدى المطوّر](https://greencube.app/buy))، ويحتاج إلى Windows مع ذاكرة 8 جيجابايت أو أكثر، ويطلب تسجيل الدخول مرة واحدة لتنزيل النموذج. أحدث إصدار هو 
+- **هذه خمس عقبات شائعة أمام من يبدأ لأول مرة.** لكل منها حل من سطر واحد بمجرد أن تعرف أين تبحث.
+- **"حجب Windows Defender المثبّت."** ← تحقق أولًا من أن العنوان يطابق الموقع الرسمي تمامًا ([gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai)). إن ط
+- **"تنزيل النموذج لا ينتهي."** ← غالبًا ما يبلغ حجم النماذج 1.5–8 GB؛ وبسرعة 50 Mbps يعني ذلك نحو 4 دقائق لـ1.5 GB ونحو 21 دقيقة لـ8 GB (حجم الملف مقسومًا على السرعة). إن توقف فألغه وأعد البدء؛ وكثير من التطبيقات تستأنف.
+- **"حاسوبي سخن كثيراً / المروحة بدأت تصدر ضجيجاً."** ← قد يستخدم الذكاء الاصطناعي المحلي معظم طاقة المعالج أو GPU أثناء إنشاء الاستجابة. هذا طبيعي ويتوقف عند انتهاء الاستجابة. إن أزعجك ذلك، انتقل إلى نموذج أصغر (3B أو 4B بدلاً من 7B/8B).
+- **"لا أعرف أي نموذج أختار."** ← اختر افتراضياً نموذج Instruct بـ3B أو 4B في أول تثبيت. أمثلة: Llama 3.2 3B Instruct وPhi-4 Mini وGemma 4 E2B. هي نماذج صغيرة تناسب المهام اليومية. انتقل إلى 7B أو 8B فقط بعد أن تقرر أنك تستخدم التطبيق فعلاً.
+- دردشتك الأولى — خطوة بخطوة
+- **هذا هو المسار الذي يستطيع المستخدم غير التقني اتباعه على حاسوب محمول بـWindows أو Mac يلبّي الحد الأدنى لأجهزة التطبيق، للانتقال من الصفر إلى محادثة ذكاء اصطناعي محلي عاملة.** تعتمد مدة التنزيل على اتصالك وحجم النموذج.
+- اختر تطبيقاً من جدول الملفات أعلاه. إن لم تستطع التقرير: ثبّت Jan.
+- افتح الموقع الرسمي ([gpt4all.io](https://gpt4all.io) / [jan.ai](https://jan.ai) / [atomic.chat](https://atomic.chat) / [msty.ai](https://msty.ai) / [anythingllm.com](https://anythingllm.com) / [lmstudio.ai](https://lmstudio.ai)) ونزّل المثبّت لنظام تشغيلك.
+- شغّل المثبّت واقبل الإعدادات الافتراضية. قد يُطلب كلمة مرور المسؤول؛ على حاسوب العمل اسأل قسم تقنية المعلومات أولًا.
+- عند أول تشغيل، اتبع التعليمات على الشاشة لتنزيل نموذج أولي مُوصى به — اختر أصغر نموذج "Instruct" مُعروض (3B أو 4B معامل). تعتمد مدة التنزيل على اتصالك وحجم النموذج.
+- اكتب "مرحباً، هل يمكنك كتابة هايكو عن قطة؟" في مربع الدردشة واضغط Enter. يجب أن ترى الاستجابة تظهر.
+- إن عملت الاستجابة، انتهيت. الذكاء الاصطناعي المحلي يعمل الآن على حاسوبك المحمول، ويعالج النموذج محادثتك على جهازك.
+- فحص اختياري: أوقف Wi-Fi بعد الخطوة 5 واطرح سؤالاً آخر. مع نموذج نُزّل مسبقًا يمكن للتطبيق المحلي أن يردّ دون اتصال.
+- ما أفضل تطبيق ذكاء اصطناعي محلي للمبتدئ؟
+- لمعظم المبتدئين يناسب Jan: مثبّت واحد بلا طرفية، ومكتبة نماذج داخل التطبيق، ولا تُجمع بيانات التحليل إلا بموافقتك. اختر Atomic Chat لتطبيقات الهاتف، وMsty للواجهة المقسّمة، وAnythingLLM Desktop للمحادثة مع مستنداتك، وLM Studio على Mac بمعالج Apple Silicon. ويمكن للتطبيقات الستة العمل دون اتصال بعد ت
+- ارجع إلى الحدود الدنيا التي ينشرها المطوّرون: يذكر GPT4All حدًّا أدنى قدره 8 GB من الذاكرة للنماذج 3B، ويذكر Jan حدًّا أدنى قدره 8 GB (والموصى به 16 GB) ومعالجًا يدعم AVX2، وتوصي LM Studio وAnythingLLM بـ16 GB. أما الأجهزة الأقدم أو الأضعف فجرّب تطبيقًا محليًا على الهاتف — راجع المقالات الخاصة بـ iP
+- فقط أثناء الاستجابة النشطة. قد يستخدم الذكاء الاصطناعي المحلي معالجك أو GPU بكثافة أثناء إنشاء الاستجابة، ثم يعود إلى وضع الخمول. قد تعمل مروحة حاسوبك المحمول، والبطارية ستنفد أسرع، وقد تشعر بتباطؤ التطبيقات الأخرى أثناء الاستجابة. لا شيء دائم — إغلاق التطبيق يُحرّر جميع الموارد.
+- أقل الطرق مخاطرة هي الموقع الرسمي: [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai). تجنّب مواقع التنزيل الوسيطة والتورنت، وتحقق من اسم الناشر الذ
+- فقط لأول تنزيل نموذج. بمجرد أن يكون النموذج على القرص، يمكن للتطبيقات الستة أن تعمل بدون اتصال — يمكنك إيقاف الـWi-Fi أو الصعود إلى طائرة أو العمل في قبو، والذكاء الاصطناعي سيستمر في الاستجابة.
+- اسأل قسم تقنية المعلومات أو الامتثال أولًا. مع النموذج المحلي تُعالج طلباتك على الحاسوب، لكن بعض التطبيقات ترسل بيانات استخدام ([AnythingLLM افتراضيًا](https://github.com/Mintplex-Labs/anything-llm#telemetry--privacy))، ونسخة Msty المجانية للاستخدام الخاص غير التجاري فقط.
+- ثلاثة فروق: (1) مع النموذج المحلي تُعالج طلباتك على حاسوبك لا على خادم، (2) يمكن أن يعمل دون اتصال بعد التنزيل، (3) لا اشتراك ولا فاتورة رموز. في المقابل، النموذج المحلي 3B–8B أقل قدرة بوضوح من النماذج السحابية الكبيرة. الفرق أقل أثرًا في الكتابة والتلخيص منه في الاستدلال الطويل المعقد.
+- من المواقع الرسمية: [gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai). للتطبيقات الستة نسخة مجانية. ويضاف إليها نموذج أولي بحجم 1–3 GB تقريبًا، ولا
+- [أسهل تطبيق ذكاء اصطناعي محلي لأنظمة Mac وWindows وLinux](/ar/power-local-llm/easiest-local-ai-app-windows-mac-linux) — الاختيار بحسب جهازك: Windows أو Mac أو Linux، وما يمكن استخدامه على Mac بمعالج Intel.
+- [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Windows](/ar/power-local-llm/best-local-ai-apps-for-windows) — ثمانية تطبيقات لنظام Windows للدردشة والصور والصوت والبرمجة.
+- [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Linux](/ar/power-local-llm/best-local-ai-apps-for-linux) — ثمانية تطبيقات لنظام Linux للدردشة والصوت والصور والبرمجة.
+- [أفضل تطبيقات النماذج اللغوية المحلية لنظام Mac](/ar/power-local-llm/best-local-llm-apps-mac) — مقارنة بين تطبيقات Mac، منها LM Studio وOllama وJan.
+- [أفضل تطبيقات الذكاء الاصطناعي المحلي المجانية ومفتوحة المصدر](/ar/power-local-llm/best-free-open-source-local-ai-apps) — ثمانية تطبيقات مجانية ومفتوحة المصدر للدردشة والصوت والصور والبرمجة.
+- [أفضل تطبيقات الذكاء الاصطناعي المحلي للأجهزة الضعيفة](/ar/power-local-llm/best-local-ai-app-low-end-pc) — خيارات للأجهزة ذات ذاكرة 8 جيجابايت وبدون GPU.
+- يذكر حدًّا أدنى قدره 8 GB من الذاكرة للنماذج 3B. مفتوح المصدر (MIT). القياس عن بُعد معطّل افتراضيًا. تنبيه: لا تحديث منذ 27 مايو 2025.
+- الأفضل للمستخدمين الذين يريدون الذكاء الاصطناعي المحلي على هاتفهم أيضاً. التطبيق الوحيد هنا بتطبيقات iPhone وAndroid أصلية تُشغّل النموذج على الهاتف نفسه. مفتوح المصدر برخصة Apache 2.0، ويمكن أن يعمل بدون اتصال بعد التنزيل الأول.
+- أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين: 6 خيارات
+- 6 تطبيقات ذكاء اصطناعي محلي بدون سطر أوامر أو Python أو Docker، مع مقارنة Atomic Chat وLM Studio — بحسب وثائق كل مطوّر، اطُّلع عليها في 2026-12-26.
+- 오프라인 AI 프로그램 추천: 터미널 없이 쓰는 로컬 AI 앱 6가지 (2026)
+- 오프라인 AI 추천: 터미널 없는 로컬 AI 앱 6가지
+- Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio는 비전문가도 설치해 대화할 수 있는 로컬 AI 앱 여섯 가지입니다. 터미널, Python, Docker가 필요 없습니다. PromptQuorum은 이 페이지를 위해 이 앱들을 설치하거나 소요 시간을 측정하지 않았으며, 추천은 각 개발사의 문서를 따릅니다. GPT4All은 화면 구성이 단순하고, Jan은 분석 데이터를 수집하기 전에 동의를 구하며, Atomic Chat은 휴대폰에서 직접 모델을 실행하는 iPhone·And
+- 터미널·Python·Docker 없이 쓰는 오프라인 AI 프로그램 6가지: 비전문가를 위한 추천, 각 개발사 문서를 기준으로 했습니다(2026-12-26 확인).
+- 터미널을 한 번도 열지 않고 작동하는 로컬 AI 앱 6가지 — 초보자 프로필별 순위. 각 개발사 문서 기준(2026-12-26 확인).
+- Windows PC with 8 GB of RAM
+- **터미널을 써 본 적이 없다면 Jan을 설치하세요. 설치 파일 하나면 되고 명령줄이 필요 없으며 앱 안에 모델 목록이 있습니다. 휴대폰에서도 쓰려면 Atomic Chat, 분할 화면은 Msty, 문서와 대화하려면 AnythingLLM Desktop, Apple Silicon Mac에서 MLX를 쓰려면 LM Studio가 맞습니다. GPT4All은 2025년 5월 27일 이후 업데이트가 없습니다.**
+- 이 가이드가 가장 먼저 추천하는 로컬 AI 앱은 **Jan**([jan.ai](https://jan.ai))입니다. 설치 파일 하나면 되고 터미널이 필요 없으며 앱 안에 모델 목록이 있습니다. GPT4All은 3B 모델의 최소 RAM으로 8GB를 제시하지만 2025년 5월 27일 이후 업데이트가 없습니다. 코딩 없이 모델을 더 세밀하게 다루려면 **LM Studio**가 적합합니다.
+- GPT4All — 3B 모델의 최소 RAM으로 8GB를 제시. 단, 2025년 5월 27일 이후 업데이트 없음.
+- 여섯 가지 모두 최초 모델 다운로드 후 오프라인으로 작동할 수 있습니다.
+- Atomic Chat과 LM Studio 한눈에 비교
+- 결정하기 어렵다면 Jan을 설치하세요. GPT4All은 3B 모델의 최소 RAM으로 8GB를 제시하지만 2025년 5월 27일 이후 업데이트가 없습니다.
+- 여섯 가지 모두 개인 용도는 무료이며 모델을 내려받은 뒤에는 오프라인으로 작동할 수 있습니다. 채팅 내용은 기기에 남지만, 일부 앱은 기본적으로 백그라운드 요청을 보냅니다(예: LM Studio의 업데이트 확인과 모델 검색은 익명화된 앱·시스템 정보를 전송).
+- 개발사가 공개한 최소 하드웨어 요건: GPT4All은 3B 모델에 RAM 8 GB, Jan은 RAM 8 GB(16 GB 권장)와 AVX2를 지원하는 CPU, LM Studio와 AnythingLLM은 16 GB를 권장합니다. 시작용 모델은 디스크 공간을 약 1–3 GB 차지합니다. RAM이 8 GB보다 적다면 모바일 앱으로 전환하십시오 — 하단의 관련 읽기 자료를 참조하십시오.
+- **설치 과정:** jan.ai에서 서명된 설치 프로그램 다운로드 → 설치 → 앱 내 라이브러리에서 모델 선택(Hugging Face 계정 불필요, 로그인 불필요) → 채팅 시작.
+- **개인정보:** [개인정보 처리방침](https://docs.jan.ai/desktop/privacy-policy)에 따르면 분석 데이터는 허용한 경우에만 수집되며 대화나 파일은 포함되지 않습니다. 소스 코드는 GitHub에 Apache 2.0으로 공개되어 있습니다.
+- **최소 하드웨어:** [Jan 설치 문서](https://docs.jan.ai/desktop/install/windows)에 따르면 RAM 8 GB 이상(16 GB 권장)과 AVX2를 지원하는 CPU가 필요합니다.
+- **추천 초기 모델:** Phi-4 Mini ([Ollama 라이브러리](https://ollama.com/library/phi4-mini)에는 2.5 GB로 표시) — 일상적인 질문에 쓸 수 있는 작은 모델입니다.
+- **GPT4All은 진입 장벽이 낮은 로컬 AI 앱입니다. 설치하고 모델을 고른 다음 대화합니다.** 설치 파일은 macOS에서 약 320 MB, Windows x64에서 약 750 MB입니다. MIT 라이선스 오픈 소스이며 Nomic AI가 배포하고 화면 구성이 단순합니다.
+- **설치 과정:** gpt4all.io에서 다운로드 → 설치 프로그램 실행 → 권장 모델 화면에서 "Llama 3.2 3B Instruct" 클릭 → 2 GB 다운로드 대기 → 채팅 시작.
+- **최소 하드웨어:** GPT4All [시스템 요구 사항](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)은 최소로 RAM 16 GB(3B 모델은 8 GB), Intel Core i3-2100이나 AMD FX-4100 같은 CPU(또는 Apple M1), Direct3D 11/12 또는 OpenGL 2.1을 지원하는 그래픽을 제시합니다. ARM CPU의 Windows·Linux PC는 지원되지 않습니다.
+- **인터페이스 명확성:** 창 하나. 왼쪽에 채팅 목록, 가운데에 대화가 표시됩니다.
+- **문제가 생기면:** 더 작은 모델을 써 보거나 파일을 다시 내려받으십시오. 메모리 부족이나 손상된 모델 파일이 원인일 수 있습니다.
+- **추천 초기 모델:** Llama 3.2 3B Instruct (Q4_0). 디스크 약 2 GB, RAM 4 GB([GPT4All 모델 목록](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/metadata/models3.json) 기준).
+- 작고 단순한 앱을 원하고 더 이상 유지보수되지 않을 수 있다는 점을 받아들일 수 있다면 고려하세요. 고민된다면 Jan을 설치하세요.
+- **Atomic Chat은 이 목록에서 유일하게 모델을 휴대폰 자체에서 실행하는 네이티브 iPhone 및 Android 앱을 갖춘 앱입니다 — 노트북과 주머니 속에서 동일한 개인 오프라인 AI를 사용할 수 있습니다.** 오픈소스(Apache 2.0)이며 최초 모델 다운로드 후 오프라인으로 작동할 수 있습니다.
+- **설치 과정:** atomic.chat에서 다운로드 → 설치 → 모델 선택 → 채팅. iPhone과 Android에서도 동일한 흐름으로 작동합니다.
+- **최소 하드웨어:** 개발사는 데스크톱 최소 요건을 공개하지 않습니다. 작은 1B–3B 모델에는 최신 휴대폰이 필요합니다.
+- **최근 업데이트:** 2026년 12월 25일 버전 3.0.0([GitHub](https://github.com/AtomicBot-ai/Atomic-Chat/releases)).
+- **설치 과정:** msty.ai에서 설치 프로그램 다운로드 → 설치 → 시작 화면에서 "로컬 AI" 선택 → 추천 모델 선택 → 채팅.
+- **최소 하드웨어:** 개발사는 최소 요건을 공개하지 않습니다.
+- **추천 초기 모델:** Gemma 4 E2B — 일상적인 대화에 맞는 작은 모델입니다.
+- **최근 업데이트:** 2026년 12월 25일 Msty Studio 3.0.3([변경 기록](https://msty.ai/changelog)).
+- **설치 과정:** anythingllm.com에서 다운로드 → 설치 프로그램 실행 → 첫 실행 시 "로컬 AI 사용(API 키 없음)" 선택 → 내장 로컬 모델 선택 → 워크스페이스에 문서 드래그.
+- **추천 초기 모델:** Llama 3.2 3B Instruct 또는 Qwen3 4B — 문서 Q&A를 시작하기 위한 작은 모델 두 가지입니다.
+- **설치 과정:** lmstudio.ai에서 다운로드 → 설치 프로그램 실행 → 첫 실행 시 기본 설정 수락 → 앱 내 모델 브라우저에서 "직원 추천" 모델 선택 → 로드 → 채팅.
+- **최근 업데이트:** 2026년 12월 19일 버전 0.4.32([변경 기록](https://lmstudio.ai/changelog/lmstudio)).
+- Atomic Chat과 LM Studio 한눈에 비교
+- **오픈소스이면서 iPhone·Android 앱이 함께 있는 쪽을 원하면 Atomic Chat을, 앱 안의 자세한 모델 검색이나 Apple Silicon Mac의 MLX 지원을 원하면 LM Studio를 고르세요.** 둘 다 무료이며 모델을 내려받은 뒤 오프라인으로 실행할 수 있습니다.
+- Windows, Apple Silicon Mac, Linux
+- iPhone·Android, 모델이 폰에서 실행
+- 별도 앱: Locally AI(iPhone, iPad)
+- Discover 탭에서 Hugging Face 검색
+- 텔레메트리 없음, 업데이트 확인 시 버전·OS 전송
+- **GreenCube는 유료 Windows 앱으로, 개발사에 따르면 PC에 맞는 모델을 고르고 스스로 설정합니다.** 가격은 한 번만 내는 19.99유로([개발사 가격 페이지](https://greencube.app/buy))이며, Windows와 8GB 이상의 RAM이 필요하고, 모델을 내려받으려면 한 번 로그인해야 합니다. 최신 버전은 0.1.57(2026년 12월 26일)입니다. PromptQuorum은 설치하거나 테스트하지 않았습니다. 가격은 유로 기준이며 한국에서의 가격은 다를 수 있습니다.
+- **다음은 처음 사용하는 분들이 흔히 겪는 다섯 가지 문제입니다.** 어디를 봐야 할지 알면 각각 한 줄로 해결할 수 있습니다.
+- **"Windows Defender가 설치 파일을 차단합니다."** → 먼저 주소가 공식 사이트([gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai))와 정확히 일치하는지 확인합니다. 일치하면 "추가 정보" → "실행". 의심되
+- **"모델 다운로드가 끝나지 않습니다."** → 모델은 흔히 1.5~8GB이며 50Mbps라면 1.5GB는 약 4분, 8GB는 약 21분입니다(파일 크기를 속도로 나눈 계산값). 멈추면 취소 후 다시 시작하십시오. 많은 앱이 이어받기를 지원합니다.
+- **"컴퓨터가 많이 뜨거워지고 팬이 시끄러워졌습니다."** → 로컬 AI는 응답을 생성하는 동안 CPU 또는 GPU의 상당 부분을 사용할 수 있습니다. 이것은 정상이며 응답이 완료되면 멈춥니다. 불편하다면 더 작은 모델로 전환하십시오(7B/8B 대신 3B 또는 4B).
+- **"어떤 모델을 선택해야 할지 모르겠습니다."** → 첫 번째 설치에서 기본적으로 3B 또는 4B Instruct 모델을 선택하십시오. 예: Llama 3.2 3B Instruct, Phi-4 Mini, Gemma 4 E2B. 일상적인 작업에 알맞은 작은 모델입니다. 앱을 실제로 사용하기로 결정한 후에만 7B 또는 8B로 업그레이드하십시오.
+- **이것은 비전문가 사용자가 앱의 최소 하드웨어 요건을 충족하는 Windows 또는 Mac 노트북에서 로컬 AI 대화를 시작하기까지 따를 수 있는 경로입니다.** 다운로드 시간은 인터넷 연결과 모델 크기에 따라 달라집니다.
+- 위의 프로필 표에서 앱을 선택하십시오. 결정하기 어렵다면: Jan을 설치하십시오.
+- 공식 사이트([gpt4all.io](https://gpt4all.io) / [jan.ai](https://jan.ai) / [atomic.chat](https://atomic.chat) / [msty.ai](https://msty.ai) / [anythingllm.com](https://anythingllm.com) / [lmstudio.ai](https://lmstudio.ai))를 열고 운영 체제용 설치 프로그램을 다운로드하십시오.
+- 설치 파일을 실행하고 기본값을 사용합니다. 관리자 암호를 요구할 수 있으며, 업무용 노트북이라면 먼저 IT 부서에 문의하십시오.
+- 첫 실행 시 화면의 안내에 따라 추천 초기 모델을 다운로드하십시오 — 제공되는 가장 작은 "Instruct" 모델(3B 또는 4B 파라미터)을 선택하십시오. 다운로드 시간은 인터넷 연결과 모델 크기에 따라 달라집니다.
+- 채팅창에 "안녕하세요, 고양이에 대한 하이쿠를 써주시겠어요?"를 입력하고 Enter를 누르십시오. 응답이 나타나야 합니다.
+- 응답이 작동하면 완료입니다. 이제 로컬 AI가 노트북에서 실행되고 있으며 모델이 대화를 내 컴퓨터에서 처리합니다.
+- 선택 확인: 5단계 후 Wi-Fi를 끄고 다른 질문을 해보십시오. 모델을 이미 내려받았다면 로컬 앱은 오프라인에서도 응답할 수 있습니다.
+- 초보자에게 가장 좋은 로컬 AI 앱(오프라인 AI 프로그램)은 무엇인가요?
+- 대부분의 초보자에게는 Jan이 맞습니다. 설치 파일 하나면 되고 터미널이 필요 없으며, 앱 안에 모델 목록이 있고 분석 데이터는 동의할 때만 수집합니다. 휴대폰 앱이 필요하면 Atomic Chat, 분할 화면은 Msty, 문서와 대화하려면 AnythingLLM Desktop, Apple Silicon Mac에서는 LM Studio를 고르세요. 여섯 앱 모두 모델을 내려받은 뒤에는 오프라인으로 쓸 수 있습니다.
+- 개발사가 공개한 최소 요건을 기준으로 삼으십시오. GPT4All은 3B 모델에 RAM 8GB, Jan은 RAM 8GB(16GB 권장)와 AVX2를 지원하는 CPU, LM Studio와 AnythingLLM은 16GB를 권장합니다. 더 오래되었거나 작은 기기는 휴대폰용 로컬 AI 앱을 사용해 보십시오(iPhone·Android 관련 글 참고).
+- 응답을 생성하는 동안에만 그렇습니다. 로컬 AI는 응답을 생성하는 동안 CPU 또는 GPU를 집중적으로 사용한 다음 유휴 상태로 돌아옵니다. 노트북 팬이 작동할 수 있고, 배터리가 더 빨리 소모되며, 응답 중에 다른 앱이 느려질 수 있습니다. 영구적인 것은 없습니다 — 앱을 닫으면 모든 리소스가 해제됩니다.
+- 공식 사이트([gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai))에서 받는 것이 위험이 가장 적습니다. 제3자 다운로드 사이트와 토렌트는 피하고, 설치 시 표시되는 게시자 이름을 확인하십시오.
+- 최초 모델 다운로드에만 필요합니다. 모델이 디스크에 있으면 여섯 가지 앱 모두 오프라인으로 작동할 수 있습니다 — Wi-Fi를 끄거나, 비행기에 탑승하거나, 지하실에서 작업해도 AI가 계속 응답합니다.
+- 먼저 IT 또는 컴플라이언스 팀에 문의하십시오. 로컬 모델은 프롬프트를 노트북에서 처리하지만, 일부 앱은 사용 데이터를 보내며([AnythingLLM은 기본 켜짐](https://github.com/Mintplex-Labs/anything-llm#telemetry--privacy)) Msty 무료 버전은 개인의 비상업적 용도만 허용합니다.
+- 차이는 세 가지입니다. (1) 로컬 모델은 입력을 서버가 아닌 노트북에서 처리하고, (2) 모델을 받은 뒤 오프라인으로 작동할 수 있으며, (3) 구독료나 토큰 요금이 없습니다. 대신 3B~8B 로컬 모델은 대형 클라우드 모델보다 능력이 확실히 낮습니다. 글쓰기·요약·아이디어에는 차이가 덜하고 길고 복잡한 추론에서는 커집니다.
+- 공식 사이트([gpt4all.io](https://gpt4all.io), [jan.ai](https://jan.ai), [atomic.chat](https://atomic.chat), [msty.ai](https://msty.ai), [anythingllm.com](https://anythingllm.com), [lmstudio.ai](https://lmstudio.ai))에서 받으십시오. 여섯 앱 모두 무료 버전이 있습니다. 별도로 약 1~3GB의 시작 모델이 필요하며 그래픽 카드는 필수가 아닙니다.
+- [Mac, Windows, Linux에서 가장 쉬운 로컬 AI 앱](/ko/power-local-llm/easiest-local-ai-app-windows-mac-linux) — 컴퓨터별 추천: Windows, Mac, Linux, 그리고 Intel Mac에서 쓸 수 있는 방법.
+- [윈도우 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-windows) — 채팅·이미지·음성·코드용 Windows 앱 8가지.
+- [Linux용 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-linux) — 채팅·음성·이미지·코드용 Linux 앱 8가지.
+- [Mac용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-mac) — LM Studio, Ollama, Jan 등 Mac 앱 비교.
+- [무료 오픈소스 로컬 AI 앱 추천](/ko/power-local-llm/best-free-open-source-local-ai-apps) — 채팅·음성·이미지·코드용 무료 오픈소스 앱 8가지.
+- [저사양 PC를 위한 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-ai-app-low-end-pc) — 8GB RAM, GPU 없는 컴퓨터를 위한 추천.
+- 3B 모델의 최소 RAM은 8GB. MIT 오픈 소스. 원격 측정 기본 꺼짐. 단, 2025년 5월 27일 이후 업데이트 없음.
+- 휴대폰에서도 로컬 AI를 사용하고 싶은 사용자에게 최적. 모델을 휴대폰 자체에서 실행하는 네이티브 iPhone 및 Android 앱을 갖춘 이 목록의 유일한 앱. Apache 2.0 오픈소스, 최초 다운로드 후 오프라인으로 사용 가능.
+- 아래 프레젠테이션은 다음 내용을 다룹니다: 비전문가 사용자를 위한 Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio의 프로필별 비교; 빠른 선택 표(터미널 경험 없는 사용자부터 Mac 사용자까지); 앱별 주요 사항(텔레메트리 정책, 추천 모델, 인터페이스 스타일); 5가지 자주 겪는 문제와 한 줄 해결책; 첫 대화를 위한 6단계 가이드. PDF를 로컬 AI 초보자 참조 카드로 다운로드하십시오.
+- 오프라인 AI 추천: 터미널 없는 로컬 AI 앱 6가지
+- 터미널·Python·Docker 없이 쓰는 오프라인 AI 프로그램 6가지: 비전문가를 위한 추천, 각 개발사 문서를 기준으로 했습니다(2026-12-26 확인).
