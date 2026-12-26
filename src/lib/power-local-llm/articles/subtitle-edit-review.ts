@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Qwen3 ASR', 'Parakeet', 'TranslateGemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple Metal', 'Vulkan'],
     leadAnswerBlock:
-      '**Subtitle Edit (stable version 5.3.0, released on 14 October 2026) is a free, MIT-licensed subtitle editor for Windows, macOS and Linux that can run Whisper-family speech-to-text and local-LLM auto-translate on your own computer.** The AI engines are optional downloads, and the cloud engines it also lists send data to the provider you pick. Every statement here comes from the project\'s own pages, not from testing.',
+      '**Subtitle Edit (stable version 5.5.0, released on 19 December 2026) is a free, MIT-licensed subtitle editor for Windows, macOS and Linux that can run Whisper-family speech-to-text and local-LLM auto-translate on your own computer.** The AI engines are optional downloads, and the cloud engines it also lists send data to the provider you pick. Every statement here comes from the project\'s own pages, not from testing.',
     quickAnswerTop: {
       en: {
         question: 'Can Subtitle Edit transcribe and translate subtitles locally?',
@@ -90,7 +90,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: a pre-release, version 5.4.0-beta6, was published on 24 October 2026 on top of the stable 5.3.0, so no stale-project warning applies.',
+          'Maintenance: stable version 5.5.0 was published on 19 December 2026 and pre-release 5.6.0-beta3 on 24 December 2026, so no stale-project warning applies.',
           'Speech to text: Whisper-family and other engines that run on the machine, plus a few online ones.',
           'Translation: local llama.cpp, Ollama or LM Studio models, or cloud APIs with your own key.',
           'Cost: free under the MIT license, with no ads or limits according to the project\'s FAQ.',
@@ -126,7 +126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Privacy policy', 'How to get it': 'No separate page; the [Privacy section of the README](https://github.com/SubtitleEdit/subtitleedit#-privacy) is the maker\'s statement' },
           { 'Option': 'Source code', 'How to get it': '[github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit), MIT license' },
         ],
-        note: 'Version reviewed: 5.3.0, the release GitHub marks as the latest stable one, published on 14 October 2026; beta builds of 5.4.0 are marked as pre-releases. The 5.3.0 files are 59 to 155 MB before any engine or model download.',
+        note: 'Latest stable version: 5.5.0, the release GitHub marks as the latest, published on 19 December 2026; beta builds of 5.6.0 are marked as pre-releases. The 5.5.0 app files are 60 to 152 MB before any engine or model download. The feature descriptions on this page come from the documentation as read on 24 October 2026.',
       },
       requirements: {
         id: 'requirements',
@@ -217,7 +217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Speed and hardware.** No timings or memory figures were measured; the effect of the CUDA, Vulkan and Metal backends on real files is untested.',
           '**The official website text.** The page at nikse.dk is rendered with JavaScript and was not read; facts here come from GitHub and the documentation site.',
           '**Download sources.** The documentation says engines and models download automatically, but which servers they come from was not checked.',
-          '**Pre-release stability.** Version 5.4.0 is still in beta, and the 5.3.0 stable line was itself preceded by dozens of beta and release-candidate builds, so behavior may change quickly.',
+          '**Pre-release stability.** Version 5.6.0 is still in beta, and the 5.5.0 stable release was itself preceded by dozens of beta and release-candidate builds, so behavior may change quickly.',
         ],
       },
       vsAlternatives: {
@@ -257,21 +257,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Can I run it without the graphical interface?',
             a: 'Yes, through seconv, the command-line converter published with every release. Its auto-translate supports openai-compatible and DeepL engines, a --translate-api-key option and a --translate-prompt option.',
           },
-          { q: "What is the latest version of Subtitle Edit?", a: "The latest release of Subtitle Edit on GitHub is 5.4.0, published on 6 November 2026, according to the [project Releases page](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.4.0) (checked 12 December 2026). PromptQuorum has not tested this version." },
+          { q: "What is the latest version of Subtitle Edit?", a: "The latest stable release of Subtitle Edit on GitHub is 5.5.0, published on 19 December 2026, according to the [project Releases page](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0) (checked 26 December 2026). PromptQuorum has not tested this version." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Subtitle Edit is a long-running, free and openly licensed editor that now bundles local Whisper-family transcription and local-LLM translation next to its classic subtitle tools, and its change log shows four pre-releases between 20 and 24 October 2026. Against that, the AI engines are separate downloads of up to several gigabytes, cloud engines send your text or audio to third parties, the newest line is still in beta, and nothing about output quality could be checked here. It suits people who already work with subtitles and want one place to transcribe and translate on their own machine; anyone who only needs a transcript may find a dedicated transcription tool simpler.',
+          'Subtitle Edit is a long-running, free and openly licensed editor that now bundles local Whisper-family transcription and local-LLM translation next to its classic subtitle tools, and version 5.5.0 was released as stable on 19 December 2026. Against that, the AI engines are separate downloads of up to several gigabytes, cloud engines send your text or audio to third parties, the next version is still in beta, and nothing about output quality could be checked here. It suits people who already work with subtitles and want one place to transcribe and translate on their own machine; anyone who only needs a transcript may find a dedicated transcription tool simpler.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
           '[Subtitle Edit on GitHub](https://github.com/SubtitleEdit/subtitleedit) — repository, MIT license and README with system requirements and the Privacy section, checked 24 October 2026.',
-          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.3.0 (14 October 2026), pre-release v5.4.0-beta6 (24 October 2026), download assets and the change log, checked 24 October 2026.',
+          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.5.0 (19 December 2026), pre-release v5.6.0-beta3 (24 December 2026), download assets and the change log, checked 26 December 2026.',
           '[Speech to Text documentation](https://subtitleedit.github.io/subtitleedit/features/speech-to-text.html) — engines, models, Crisp ASR backends, speaker detection and tips, checked 24 October 2026.',
           '[Auto Translate documentation](https://subtitleedit.github.io/subtitleedit/features/auto-translate.html) and [Advanced Local Engines](https://subtitleedit.github.io/subtitleedit/features/auto-translate-advanced.html) — translation engines, custom models and batch settings, checked 24 October 2026.',
           '[Third-Party Components](https://subtitleedit.github.io/subtitleedit/third-party-components.html) and [FAQ](https://subtitleedit.github.io/subtitleedit/faq.html) — data folder, component locations, formats and license, checked 24 October 2026.',
@@ -357,7 +357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Qwen3 ASR', 'Parakeet', 'TranslateGemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple Metal', 'Vulkan'],
     leadAnswerBlock:
-      '**Subtitle Edit (stabile Version 5.3.0, veröffentlicht am 14. Oktober 2026) ist ein kostenloser, MIT-lizenzierter Untertiteleditor für Windows, macOS und Linux, der Whisper-Spracherkennung und Auto-Übersetzung mit lokalen LLMs auf Ihrem eigenen Rechner ausführen kann.** Die KI-Engines sind optionale Downloads, und die ebenfalls aufgeführten Cloud-Engines senden Daten an den Anbieter Ihrer Wahl. Jede Aussage hier stammt von den eigenen Seiten des Projekts, nicht aus einem Test.',
+      '**Subtitle Edit (stabile Version 5.5.0, veröffentlicht am 19. Dezember 2026) ist ein kostenloser, MIT-lizenzierter Untertiteleditor für Windows, macOS und Linux, der Whisper-Spracherkennung und Auto-Übersetzung mit lokalen LLMs auf Ihrem eigenen Rechner ausführen kann.** Die KI-Engines sind optionale Downloads, und die ebenfalls aufgeführten Cloud-Engines senden Daten an den Anbieter Ihrer Wahl. Jede Aussage hier stammt von den eigenen Seiten des Projekts, nicht aus einem Test.',
     quickAnswerTop: {
       de: {
         question: 'Kann Subtitle Edit Untertitel lokal transkribieren und übersetzen?',
@@ -403,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Eine Vorabversion, 5.4.0-beta6, erschien am 24. Oktober 2026 auf Basis der stabilen 5.3.0; ein Warnhinweis für veraltete Projekte entfällt daher.',
+          'Pflege: Die stabile Version 5.5.0 erschien am 19. Dezember 2026 und die Vorabversion 5.6.0-beta3 am 24. Dezember 2026; ein Warnhinweis für veraltete Projekte entfällt daher.',
           'Spracherkennung: Whisper-Engines und andere Engines, die auf dem Rechner laufen, dazu einige Online-Engines.',
           'Übersetzung: lokale Modelle über llama.cpp, Ollama oder LM Studio oder Cloud-APIs mit eigenem Schlüssel.',
           'Kosten: kostenlos unter der MIT-Lizenz, laut FAQ des Projekts ohne Werbung und ohne Einschränkungen.',
@@ -439,7 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Datenschutzerklärung', 'Bezug': 'Keine eigene Seite; der [Abschnitt „Privacy“ der README](https://github.com/SubtitleEdit/subtitleedit#-privacy) ist die Erklärung des Herstellers' },
           { 'Option': 'Quellcode', 'Bezug': '[github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit), MIT-Lizenz' },
         ],
-        note: 'Geprüfte Version: 5.3.0, die von GitHub als neueste stabile Version markierte Veröffentlichung vom 14. Oktober 2026; Beta-Builds von 5.4.0 sind als Vorabversionen markiert. Die Dateien von 5.3.0 sind 59 bis 155 MB groß, bevor eine Engine oder ein Modell heruntergeladen wird.',
+        note: 'Neueste stabile Version: 5.5.0, die von GitHub als neueste markierte Veröffentlichung vom 19. Dezember 2026; Beta-Builds von 5.6.0 sind als Vorabversionen markiert. Die App-Dateien von 5.5.0 sind 60 bis 152 MB groß, bevor eine Engine oder ein Modell heruntergeladen wird. Die Funktionsbeschreibungen auf dieser Seite beruhen auf dem Stand der Dokumentation vom 24. Oktober 2026.',
       },
       requirements: {
         id: 'requirements',
@@ -530,7 +530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Geschwindigkeit und Hardware.** Es wurden keine Zeiten oder Speicherwerte gemessen; die Wirkung der Backends CUDA, Vulkan und Metal auf echte Dateien ist ungetestet.',
           '**Der Text der offiziellen Website.** Die Seite unter nikse.dk wird mit JavaScript gerendert und wurde nicht gelesen; die Angaben hier stammen von GitHub und der Dokumentationsseite.',
           '**Download-Quellen.** Die Dokumentation sagt, dass Engines und Modelle automatisch geladen werden, aber von welchen Servern, wurde nicht geprüft.',
-          '**Stabilität der Vorabversion.** Version 5.4.0 ist noch in der Beta, und dem stabilen 5.3.0 gingen selbst Dutzende Beta- und Release-Candidate-Builds voraus; das Verhalten kann sich schnell ändern.',
+          '**Stabilität der Vorabversion.** Version 5.6.0 ist noch in der Beta, und dem stabilen 5.5.0 gingen selbst Dutzende Beta- und Release-Candidate-Builds voraus; das Verhalten kann sich schnell ändern.',
         ],
       },
       vsAlternatives: {
@@ -570,21 +570,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Kann ich die App ohne grafische Oberfläche nutzen?',
             a: 'Ja, über seconv, den Kommandozeilen-Konverter, der mit jedem Release erscheint. Seine Auto-Übersetzung unterstützt OpenAI-kompatible und DeepL-Engines sowie die Optionen --translate-api-key und --translate-prompt.',
           },
-          { q: "Was ist die neueste Version von Subtitle Edit?", a: "Die neueste Version von Subtitle Edit auf GitHub ist 5.4.0, veröffentlicht am 6. November 2026, laut der [Releases-Seite des Projekts](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.4.0) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
+          { q: "Was ist die neueste Version von Subtitle Edit?", a: "Die neueste stabile Version von Subtitle Edit auf GitHub ist 5.5.0, veröffentlicht am 19. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0) (geprüft am 26. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Subtitle Edit ist ein langlebiger, kostenloser und offen lizenzierter Editor, der neben den klassischen Untertitelwerkzeugen inzwischen lokale Whisper-Transkription und Übersetzung mit lokalen LLMs bündelt; das Änderungsprotokoll zeigt vier Vorabversionen zwischen dem 20. und 24. Oktober 2026. Dem stehen gegenüber: Die KI-Engines sind getrennte Downloads von bis zu mehreren Gigabyte, Cloud-Engines senden Ihren Text oder Ihr Audio an Dritte, die neueste Linie ist noch in der Beta, und zur Ausgabequalität ließ sich hier nichts prüfen. Die App passt zu Menschen, die ohnehin mit Untertiteln arbeiten und an einem Ort auf dem eigenen Rechner transkribieren und übersetzen möchten; wer nur ein Transkript braucht, findet in einem reinen Transkriptionswerkzeug möglicherweise den einfacheren Weg.',
+          'Subtitle Edit ist ein langlebiger, kostenloser und offen lizenzierter Editor, der neben den klassischen Untertitelwerkzeugen inzwischen lokale Whisper-Transkription und Übersetzung mit lokalen LLMs bündelt; Version 5.5.0 erschien am 19. Dezember 2026 als stabile Veröffentlichung. Dem stehen gegenüber: Die KI-Engines sind getrennte Downloads von bis zu mehreren Gigabyte, Cloud-Engines senden Ihren Text oder Ihr Audio an Dritte, die nächste Version ist noch in der Beta, und zur Ausgabequalität ließ sich hier nichts prüfen. Die App passt zu Menschen, die ohnehin mit Untertiteln arbeiten und an einem Ort auf dem eigenen Rechner transkribieren und übersetzen möchten; wer nur ein Transkript braucht, findet in einem reinen Transkriptionswerkzeug möglicherweise den einfacheren Weg.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
           '[Subtitle Edit auf GitHub](https://github.com/SubtitleEdit/subtitleedit) — Repository, MIT-Lizenz und README mit Systemanforderungen und dem Abschnitt „Privacy“, geprüft am 24. Oktober 2026.',
-          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.3.0 (14. Oktober 2026), Vorabversion v5.4.0-beta6 (24. Oktober 2026), Download-Dateien und Änderungsprotokoll, geprüft am 24. Oktober 2026.',
+          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.5.0 (19. Dezember 2026), Vorabversion v5.6.0-beta3 (24. Dezember 2026), Download-Dateien und Änderungsprotokoll, geprüft am 26. Dezember 2026.',
           '[Dokumentation zu Speech to Text](https://subtitleedit.github.io/subtitleedit/features/speech-to-text.html) — Engines, Modelle, Crisp-ASR-Backends, Sprechererkennung und Tipps, geprüft am 24. Oktober 2026.',
           '[Dokumentation zu Auto Translate](https://subtitleedit.github.io/subtitleedit/features/auto-translate.html) und [Advanced Local Engines](https://subtitleedit.github.io/subtitleedit/features/auto-translate-advanced.html) — Übersetzungs-Engines, eigene Modelle und Stapel-Einstellungen, geprüft am 24. Oktober 2026.',
           '[Third-Party Components](https://subtitleedit.github.io/subtitleedit/third-party-components.html) und [FAQ](https://subtitleedit.github.io/subtitleedit/faq.html) — Datenordner, Speicherorte der Komponenten, Formate und Lizenz, geprüft am 24. Oktober 2026.',
@@ -638,7 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Qwen3 ASR', 'Parakeet', 'TranslateGemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple Metal', 'Vulkan'],
     leadAnswerBlock:
-      '**Subtitle Edit (versión estable 5.3.0, publicada el 14 de octubre de 2026) es un editor de subtítulos gratuito con licencia MIT para Windows, macOS y Linux que puede ejecutar en tu propio equipo el reconocimiento de voz de la familia Whisper y la traducción automática con LLM locales.** Los motores de IA son descargas opcionales, y los motores en la nube que también lista envían datos al proveedor que elijas. Todo lo que se afirma aquí procede de las páginas del propio proyecto, no de pruebas.',
+      '**Subtitle Edit (versión estable 5.5.0, publicada el 19 de diciembre de 2026) es un editor de subtítulos gratuito con licencia MIT para Windows, macOS y Linux que puede ejecutar en tu propio equipo el reconocimiento de voz de la familia Whisper y la traducción automática con LLM locales.** Los motores de IA son descargas opcionales, y los motores en la nube que también lista envían datos al proveedor que elijas. Todo lo que se afirma aquí procede de las páginas del propio proyecto, no de pruebas.',
     quickAnswerTop: {
       es: {
         question: '¿Puede Subtitle Edit transcribir y traducir subtítulos en local?',
@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: una versión preliminar, la 5.4.0-beta6, se publicó el 24 de octubre de 2026 sobre la estable 5.3.0, así que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Mantenimiento: la versión estable 5.5.0 se publicó el 19 de diciembre de 2026 y la preliminar 5.6.0-beta3 el 24 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.',
           'Voz a texto: motores de la familia Whisper y otros que se ejecutan en el equipo, además de algunos en línea.',
           'Traducción: modelos locales de llama.cpp, Ollama o LM Studio, o APIs en la nube con tu propia clave.',
           'Coste: gratis con licencia MIT, sin anuncios ni límites según las preguntas frecuentes del proyecto.',
@@ -720,7 +720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opción': 'Política de privacidad', 'Cómo conseguirlo': 'No hay página aparte; la [sección Privacy del README](https://github.com/SubtitleEdit/subtitleedit#-privacy) es la declaración del creador' },
           { 'Opción': 'Código fuente', 'Cómo conseguirlo': '[github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit), licencia MIT' },
         ],
-        note: 'Versión revisada: 5.3.0, la que GitHub marca como última estable, publicada el 14 de octubre de 2026; las compilaciones beta de 5.4.0 figuran como versiones preliminares. Los archivos de 5.3.0 pesan entre 59 y 155 MB antes de descargar cualquier motor o modelo.',
+        note: 'Última versión estable: 5.5.0, la que GitHub marca como la más reciente, publicada el 19 de diciembre de 2026; las compilaciones beta de 5.6.0 figuran como versiones preliminares. Los archivos de la aplicación 5.5.0 pesan entre 60 y 152 MB antes de descargar cualquier motor o modelo. Las descripciones de funciones de esta página proceden de la documentación consultada el 24 de octubre de 2026.',
       },
       requirements: {
         id: 'requirements',
@@ -811,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Velocidad y hardware.** No se midieron tiempos ni consumo de memoria; el efecto de los backends CUDA, Vulkan y Metal en archivos reales no está probado.',
           '**El texto del sitio web oficial.** La página de nikse.dk se genera con JavaScript y no se leyó; los datos de aquí proceden de GitHub y del sitio de documentación.',
           '**Orígenes de las descargas.** La documentación dice que los motores y modelos se descargan automáticamente, pero no se comprobó desde qué servidores.',
-          '**Estabilidad de la versión preliminar.** La versión 5.4.0 sigue en beta, y a la estable 5.3.0 la precedieron decenas de compilaciones beta y release candidate, de modo que el comportamiento puede cambiar rápido.',
+          '**Estabilidad de la versión preliminar.** La versión 5.6.0 sigue en beta, y a la estable 5.5.0 la precedieron decenas de compilaciones beta y release candidate, de modo que el comportamiento puede cambiar rápido.',
         ],
       },
       vsAlternatives: {
@@ -851,21 +851,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Puedo usarlo sin la interfaz gráfica?',
             a: 'Sí, con seconv, el conversor de línea de comandos que se publica con cada versión. Su traducción automática admite motores compatibles con OpenAI y DeepL, y las opciones --translate-api-key y --translate-prompt.',
           },
-          { q: "¿Cuál es la última versión de Subtitle Edit?", a: "La última versión de Subtitle Edit en GitHub es la 5.4.0, publicada el 6 de noviembre de 2026, según la [página de Releases del proyecto](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.4.0) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
+          { q: "¿Cuál es la última versión de Subtitle Edit?", a: "La última versión estable de Subtitle Edit en GitHub es la 5.5.0, publicada el 19 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0) (comprobado el 26 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Subtitle Edit es un editor veterano, gratuito y con licencia abierta que ahora reúne, junto a sus herramientas clásicas de subtítulos, la transcripción local con Whisper y la traducción con LLM locales; su registro de cambios muestra cuatro versiones preliminares entre el 20 y el 24 de octubre de 2026. En contra, los motores de IA son descargas aparte de hasta varios gigabytes, los motores en la nube envían tu texto o audio a terceros, la línea más reciente sigue en beta y aquí no se pudo comprobar nada sobre la calidad del resultado. Encaja con quienes ya trabajan con subtítulos y quieren un solo lugar para transcribir y traducir en su propio equipo; quien solo necesite una transcripción quizá encuentre más sencilla una herramienta dedicada a transcribir.',
+          'Subtitle Edit es un editor veterano, gratuito y con licencia abierta que ahora reúne, junto a sus herramientas clásicas de subtítulos, la transcripción local con Whisper y la traducción con LLM locales; la versión estable 5.5.0 se publicó el 19 de diciembre de 2026. En contra, los motores de IA son descargas aparte de hasta varios gigabytes, los motores en la nube envían tu texto o audio a terceros, la siguiente versión sigue en beta y aquí no se pudo comprobar nada sobre la calidad del resultado. Encaja con quienes ya trabajan con subtítulos y quieren un solo lugar para transcribir y traducir en su propio equipo; quien solo necesite una transcripción quizá encuentre más sencilla una herramienta dedicada a transcribir.',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
           '[Subtitle Edit en GitHub](https://github.com/SubtitleEdit/subtitleedit) — repositorio, licencia MIT y README con los requisitos del sistema y la sección Privacy, consultados el 24 de octubre de 2026.',
-          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.3.0 (14 de octubre de 2026), versión preliminar v5.4.0-beta6 (24 de octubre de 2026), archivos de descarga y registro de cambios, consultados el 24 de octubre de 2026.',
+          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.5.0 (19 de diciembre de 2026), versión preliminar v5.6.0-beta3 (24 de diciembre de 2026), archivos de descarga y registro de cambios, consultados el 26 de diciembre de 2026.',
           '[Documentación de Speech to Text](https://subtitleedit.github.io/subtitleedit/features/speech-to-text.html) — motores, modelos, backends de Crisp ASR, detección de hablantes y consejos, consultada el 24 de octubre de 2026.',
           '[Documentación de Auto Translate](https://subtitleedit.github.io/subtitleedit/features/auto-translate.html) y [Advanced Local Engines](https://subtitleedit.github.io/subtitleedit/features/auto-translate-advanced.html) — motores de traducción, modelos propios y ajustes por lotes, consultadas el 24 de octubre de 2026.',
           '[Third-Party Components](https://subtitleedit.github.io/subtitleedit/third-party-components.html) y [FAQ](https://subtitleedit.github.io/subtitleedit/faq.html) — carpeta de datos, ubicación de los componentes, formatos y licencia, consultadas el 24 de octubre de 2026.',
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Qwen3 ASR', 'Parakeet', 'TranslateGemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple Metal', 'Vulkan'],
     leadAnswerBlock:
-      '**Subtitle Edit (version stable 5.3.0, publiée le 14 octobre 2026) est un éditeur de sous-titres gratuit sous licence MIT pour Windows, macOS et Linux, capable d’exécuter sur votre propre ordinateur la reconnaissance vocale de type Whisper et la traduction automatique par LLM locaux.** Les moteurs d’IA sont des téléchargements optionnels, et les moteurs cloud qu’il propose aussi envoient des données au fournisseur que vous choisissez. Chaque affirmation ici provient des pages du projet lui-même, pas d’un test.',
+      '**Subtitle Edit (version stable 5.5.0, publiée le 19 décembre 2026) est un éditeur de sous-titres gratuit sous licence MIT pour Windows, macOS et Linux, capable d’exécuter sur votre propre ordinateur la reconnaissance vocale de type Whisper et la traduction automatique par LLM locaux.** Les moteurs d’IA sont des téléchargements optionnels, et les moteurs cloud qu’il propose aussi envoient des données au fournisseur que vous choisissez. Chaque affirmation ici provient des pages du projet lui-même, pas d’un test.',
     quickAnswerTop: {
       fr: {
         question: 'Subtitle Edit peut-il transcrire et traduire des sous-titres en local ?',
@@ -965,7 +965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : une préversion, la 5.4.0-beta6, a été publiée le 24 octobre 2026 au-dessus de la version stable 5.3.0 ; aucun avertissement de projet abandonné ne s’applique donc.',
+          'Maintenance : la version stable 5.5.0 a été publiée le 19 décembre 2026 et la préversion 5.6.0-beta3 le 24 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique donc.',
           'Reconnaissance vocale : des moteurs de type Whisper et d’autres qui tournent sur la machine, plus quelques moteurs en ligne.',
           'Traduction : modèles locaux via llama.cpp, Ollama ou LM Studio, ou API cloud avec votre propre clé.',
           'Coût : gratuit sous licence MIT, sans publicité ni limite d’après la FAQ du projet.',
@@ -1001,7 +1001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Confidentialité', 'Comment l’obtenir': 'Pas de page dédiée ; la [section Privacy du README](https://github.com/SubtitleEdit/subtitleedit#-privacy) tient lieu de déclaration de l’éditeur' },
           { 'Option': 'Code source', 'Comment l’obtenir': '[github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit), licence MIT' },
         ],
-        note: 'Version examinée : 5.3.0, celle que GitHub marque comme dernière version stable, publiée le 14 octobre 2026 ; les versions bêta de 5.4.0 sont marquées comme préversions. Les fichiers de la 5.3.0 pèsent de 59 à 155 Mo avant tout téléchargement de moteur ou de modèle.',
+        note: 'Dernière version stable : 5.5.0, celle que GitHub marque comme la plus récente, publiée le 19 décembre 2026 ; les versions bêta de 5.6.0 sont marquées comme préversions. Les fichiers de l’application 5.5.0 pèsent de 60 à 152 Mo avant tout téléchargement de moteur ou de modèle. Les descriptions de fonctions de cette page viennent de la documentation consultée le 24 octobre 2026.',
       },
       requirements: {
         id: 'requirements',
@@ -1092,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Vitesse et matériel.** Aucun temps ni aucune consommation mémoire n’ont été mesurés ; l’effet des backends CUDA, Vulkan et Metal sur de vrais fichiers n’est pas testé.',
           '**Le texte du site officiel.** La page de nikse.dk est rendue par JavaScript et n’a pas été lue ; les informations ici viennent de GitHub et du site de documentation.',
           '**Origine des téléchargements.** La documentation indique que moteurs et modèles se téléchargent automatiquement, mais les serveurs d’origine n’ont pas été vérifiés.',
-          '**Stabilité de la préversion.** La version 5.4.0 est encore en bêta, et la stable 5.3.0 a elle-même été précédée de dizaines de versions bêta et release candidate ; le comportement peut changer vite.',
+          '**Stabilité de la préversion.** La version 5.6.0 est encore en bêta, et la stable 5.5.0 a elle-même été précédée de dizaines de versions bêta et release candidate ; le comportement peut changer vite.',
         ],
       },
       vsAlternatives: {
@@ -1132,21 +1132,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Peut-on l’utiliser sans l’interface graphique ?',
             a: 'Oui, avec seconv, le convertisseur en ligne de commande publié avec chaque version. Sa traduction automatique prend en charge les moteurs compatibles OpenAI et DeepL, ainsi que les options --translate-api-key et --translate-prompt.',
           },
-          { q: "Quelle est la dernière version de Subtitle Edit ?", a: "La dernière version de Subtitle Edit sur GitHub est la 5.4.0, publiée le 6 novembre 2026, selon la [page des Releases du projet](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.4.0) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
+          { q: "Quelle est la dernière version de Subtitle Edit ?", a: "La dernière version stable de Subtitle Edit sur GitHub est la 5.5.0, publiée le 19 décembre 2026, selon la [page des Releases du projet](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0) (vérifié le 26 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Subtitle Edit est un éditeur de longue date, gratuit et sous licence ouverte, qui réunit désormais, à côté de ses outils classiques de sous-titrage, la transcription Whisper locale et la traduction par LLM locaux ; son journal des modifications montre quatre préversions entre le 20 et le 24 octobre 2026. En contrepartie, les moteurs d’IA sont des téléchargements séparés pouvant atteindre plusieurs gigaoctets, les moteurs cloud envoient votre texte ou votre audio à des tiers, la branche la plus récente est encore en bêta, et rien sur la qualité des résultats n’a pu être vérifié ici. Il convient à ceux qui travaillent déjà avec des sous-titres et veulent un seul endroit pour transcrire et traduire sur leur propre machine ; qui n’a besoin que d’une transcription trouvera peut-être un outil dédié plus simple.',
+          'Subtitle Edit est un éditeur de longue date, gratuit et sous licence ouverte, qui réunit désormais, à côté de ses outils classiques de sous-titrage, la transcription Whisper locale et la traduction par LLM locaux ; la version stable 5.5.0 est sortie le 19 décembre 2026. En contrepartie, les moteurs d’IA sont des téléchargements séparés pouvant atteindre plusieurs gigaoctets, les moteurs cloud envoient votre texte ou votre audio à des tiers, la version suivante est encore en bêta, et rien sur la qualité des résultats n’a pu être vérifié ici. Il convient à ceux qui travaillent déjà avec des sous-titres et veulent un seul endroit pour transcrire et traduire sur leur propre machine ; qui n’a besoin que d’une transcription trouvera peut-être un outil dédié plus simple.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
           '[Subtitle Edit sur GitHub](https://github.com/SubtitleEdit/subtitleedit) — dépôt, licence MIT et README avec la configuration requise et la section Privacy, consultés le 24 octobre 2026.',
-          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.3.0 (14 octobre 2026), préversion v5.4.0-beta6 (24 octobre 2026), fichiers à télécharger et journal des modifications, consultés le 24 octobre 2026.',
+          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.5.0 (19 décembre 2026), préversion v5.6.0-beta3 (24 décembre 2026), fichiers à télécharger et journal des modifications, consultés le 26 décembre 2026.',
           '[Documentation Speech to Text](https://subtitleedit.github.io/subtitleedit/features/speech-to-text.html) — moteurs, modèles, backends Crisp ASR, détection des locuteurs et conseils, consultée le 24 octobre 2026.',
           '[Documentation Auto Translate](https://subtitleedit.github.io/subtitleedit/features/auto-translate.html) et [Advanced Local Engines](https://subtitleedit.github.io/subtitleedit/features/auto-translate-advanced.html) — moteurs de traduction, modèles personnalisés et réglages par lots, consultées le 24 octobre 2026.',
           '[Third-Party Components](https://subtitleedit.github.io/subtitleedit/third-party-components.html) et [FAQ](https://subtitleedit.github.io/subtitleedit/faq.html) — dossier de données, emplacement des composants, formats et licence, consultées le 24 octobre 2026.',
@@ -1200,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Qwen3 ASR', 'Parakeet', 'TranslateGemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple Metal', 'Vulkan'],
     leadAnswerBlock:
-      '**Subtitle Edit（安定版5.3.0、2026年10月14日公開）は、Windows・macOS・Linux対応の無料のMITライセンス字幕エディタで、Whisper系の音声認識とローカルLLMによる自動翻訳を自分のPC上で実行できます。** AIエンジンは任意のダウンロードで、併せて掲載されているクラウドエンジンは、選んだ提供元にデータを送信します。ここでの記述はすべてプロジェクト自身のページに基づき、テストによるものではありません。',
+      '**Subtitle Edit（安定版5.5.0、2026年12月19日公開）は、Windows・macOS・Linux対応の無料のMITライセンス字幕エディタで、Whisper系の音声認識とローカルLLMによる自動翻訳を自分のPC上で実行できます。** AIエンジンは任意のダウンロードで、併せて掲載されているクラウドエンジンは、選んだ提供元にデータを送信します。ここでの記述はすべてプロジェクト自身のページに基づき、テストによるものではありません。',
     quickAnswerTop: {
       ja: {
         question: 'Subtitle Editは字幕の文字起こしと翻訳をローカルで行えますか？',
@@ -1246,7 +1246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'メンテナンス：安定版5.3.0の上に、プレリリースの5.4.0-beta6が2026年10月24日に公開されているため、放置プロジェクトの警告は該当しません。',
+          'メンテナンス：安定版5.5.0が2026年12月19日、プレリリースの5.6.0-beta3が2026年12月24日に公開されているため、放置プロジェクトの警告は該当しません。',
           '音声認識：PC上で動くWhisper系などのエンジンと、一部のオンラインエンジン。',
           '翻訳：llama.cpp、Ollama、LM Studioのローカルモデル、または自分のキーを使うクラウドAPI。',
           '費用：MITライセンスで無料。プロジェクトのFAQでは広告も機能制限もないとされています。',
@@ -1282,7 +1282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'プライバシーポリシー', '入手方法': '独立したページはなく、[READMEのPrivacyセクション](https://github.com/SubtitleEdit/subtitleedit#-privacy)が開発元の声明です' },
           { '項目': 'ソースコード', '入手方法': '[github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit)、MITライセンス' },
         ],
-        note: '確認したバージョン：5.3.0。GitHubが最新の安定版として示す、2026年10月14日公開のリリースです。5.4.0のベータビルドはプレリリース扱いです。5.3.0のファイルは、エンジンやモデルをダウンロードする前で59〜155 MBです。',
+        note: '最新の安定版：5.5.0。GitHubが最新版として示す、2026年12月19日公開のリリースです。5.6.0のベータビルドはプレリリース扱いです。5.5.0のアプリ本体のファイルは、エンジンやモデルをダウンロードする前で60〜152 MBです。このページの機能説明は、2026年10月24日に確認したドキュメントに基づきます。',
       },
       requirements: {
         id: 'requirements',
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**速度とハードウェア。** 処理時間やメモリ使用量は測定していません。CUDA、Vulkan、Metalの各バックエンドが実際のファイルに与える効果は未検証です。',
           '**公式サイトの本文。** nikse.dkのページはJavaScriptで描画されるため読めておらず、ここでの情報はGitHubとドキュメントサイトに基づきます。',
           '**ダウンロード元。** ドキュメントにはエンジンとモデルが自動でダウンロードされるとありますが、どのサーバーから取得するかは確認していません。',
-          '**プレリリースの安定性。** 5.4.0はまだベータ版で、安定版5.3.0にも数十本のベータ版とリリース候補ビルドが先行していたため、挙動が短期間で変わる可能性があります。',
+          '**プレリリースの安定性。** 5.6.0はまだベータ版で、安定版5.5.0にも数十本のベータ版とリリース候補ビルドが先行していたため、挙動が短期間で変わる可能性があります。',
         ],
       },
       vsAlternatives: {
@@ -1413,21 +1413,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'グラフィカルなインターフェースなしで使えますか？',
             a: 'はい。各リリースに同梱されるコマンドライン変換ツールのseconvを使います。その自動翻訳はOpenAI互換とDeepLのエンジンに対応し、--translate-api-keyと--translate-promptのオプションがあります。',
           },
-          { q: "Subtitle Editの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.4.0)によれば、GitHub上のSubtitle Editの最新リリースは5.4.0で、2026年11月6日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
+          { q: "Subtitle Editの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0)によれば、GitHub上のSubtitle Editの最新の安定版は5.5.0で、2026年12月19日に公開されています（2026年12月26日確認）。PromptQuorumはこのバージョンをテストしていません。" },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '総評',
         content:
-          'Subtitle Editは、長く続く無料でオープンライセンスのエディタで、従来の字幕ツールに加えて、ローカルのWhisper文字起こしとローカルLLMによる翻訳を一つにまとめるようになりました。変更履歴には2026年10月20日から24日の間に4本のプレリリースが記載されています。一方で、AIエンジンは数GBに及ぶ別ダウンロードで、クラウドエンジンはテキストや音声を第三者に送り、最新系統はまだベータ版であり、出力品質についてはここでは何も確認できませんでした。すでに字幕を扱っていて、自分のPCで文字起こしと翻訳を一か所で済ませたい方に向いています。文字起こししか要らない方は、専用の文字起こしツールのほうが簡単かもしれません。',
+          'Subtitle Editは、長く続く無料でオープンライセンスのエディタで、従来の字幕ツールに加えて、ローカルのWhisper文字起こしとローカルLLMによる翻訳を一つにまとめるようになりました。安定版5.5.0は2026年12月19日に公開されました。一方で、AIエンジンは数GBに及ぶ別ダウンロードで、クラウドエンジンはテキストや音声を第三者に送り、次のバージョンはまだベータ版であり、出力品質についてはここでは何も確認できませんでした。すでに字幕を扱っていて、自分のPCで文字起こしと翻訳を一か所で済ませたい方に向いています。文字起こししか要らない方は、専用の文字起こしツールのほうが簡単かもしれません。',
       },
       sources: {
         id: 'sources',
         title: '情報源',
         items: [
           '[GitHubのSubtitle Edit](https://github.com/SubtitleEdit/subtitleedit) — リポジトリ、MITライセンス、動作要件とPrivacyセクションを含むREADME。2026年10月24日確認。',
-          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.3.0（2026年10月14日）、プレリリースv5.4.0-beta6（2026年10月24日）、ダウンロードファイル、変更履歴。2026年10月24日確認。',
+          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.5.0（2026年12月19日）、プレリリースv5.6.0-beta3（2026年12月24日）、ダウンロードファイル、変更履歴。2026年12月26日確認。',
           '[Speech to Textのドキュメント](https://subtitleedit.github.io/subtitleedit/features/speech-to-text.html) — エンジン、モデル、Crisp ASRのバックエンド、話者検出、ヒント。2026年10月24日確認。',
           '[Auto Translateのドキュメント](https://subtitleedit.github.io/subtitleedit/features/auto-translate.html)と[Advanced Local Engines](https://subtitleedit.github.io/subtitleedit/features/auto-translate-advanced.html) — 翻訳エンジン、独自モデル、バッチ設定。2026年10月24日確認。',
           '[Third-Party Components](https://subtitleedit.github.io/subtitleedit/third-party-components.html)と[FAQ](https://subtitleedit.github.io/subtitleedit/faq.html) — データフォルダー、コンポーネントの場所、形式、ライセンス。2026年10月24日確認。',
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Qwen3 ASR', 'Parakeet', 'TranslateGemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple Metal', 'Vulkan'],
     leadAnswerBlock:
-      '**O Subtitle Edit (versão estável 5.3.0, lançada em 14 de outubro de 2026) é um editor de legendas gratuito, com licença MIT, para Windows, macOS e Linux, que pode executar no seu próprio computador o reconhecimento de fala da família Whisper e a tradução automática com LLMs locais.** Os mecanismos de IA são downloads opcionais, e os mecanismos na nuvem que ele também lista enviam dados ao provedor que você escolher. Tudo o que se afirma aqui vem das páginas do próprio projeto, não de testes.',
+      '**O Subtitle Edit (versão estável 5.5.0, lançada em 19 de dezembro de 2026) é um editor de legendas gratuito, com licença MIT, para Windows, macOS e Linux, que pode executar no seu próprio computador o reconhecimento de fala da família Whisper e a tradução automática com LLMs locais.** Os mecanismos de IA são downloads opcionais, e os mecanismos na nuvem que ele também lista enviam dados ao provedor que você escolher. Tudo o que se afirma aqui vem das páginas do próprio projeto, não de testes.',
     quickAnswerTop: {
       pt: {
         question: 'O Subtitle Edit consegue transcrever e traduzir legendas localmente?',
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: uma pré-versão, a 5.4.0-beta6, foi publicada em 24 de outubro de 2026 sobre a estável 5.3.0, então não se aplica nenhum aviso de projeto abandonado.',
+          'Manutenção: a versão estável 5.5.0 foi publicada em 19 de dezembro de 2026 e a pré-versão 5.6.0-beta3 em 24 de dezembro de 2026, então não se aplica nenhum aviso de projeto abandonado.',
           'Voz para texto: mecanismos da família Whisper e outros que rodam na máquina, além de alguns online.',
           'Tradução: modelos locais de llama.cpp, Ollama ou LM Studio, ou APIs na nuvem com a sua própria chave.',
           'Custo: gratuito com licença MIT, sem anúncios nem limites segundo o FAQ do projeto.',
@@ -1563,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opção': 'Política de privacidade', 'Onde obter': 'Não há página própria; a [seção Privacy do README](https://github.com/SubtitleEdit/subtitleedit#-privacy) é a declaração do desenvolvedor' },
           { 'Opção': 'Código-fonte', 'Onde obter': '[github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit), licença MIT' },
         ],
-        note: 'Versão analisada: 5.3.0, a que o GitHub marca como a última estável, publicada em 14 de outubro de 2026; as versões beta da 5.4.0 aparecem como pré-versões. Os arquivos da 5.3.0 têm de 59 a 155 MB antes de qualquer download de mecanismo ou modelo.',
+        note: 'Versão estável mais recente: 5.5.0, a que o GitHub marca como a última, publicada em 19 de dezembro de 2026; as versões beta da 5.6.0 aparecem como pré-versões. Os arquivos do aplicativo 5.5.0 têm de 60 a 152 MB antes de qualquer download de mecanismo ou modelo. As descrições de recursos desta página vêm da documentação consultada em 24 de outubro de 2026.',
       },
       requirements: {
         id: 'requirements',
@@ -1654,7 +1654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Velocidade e hardware.** Nenhum tempo nem consumo de memória foi medido; o efeito dos backends CUDA, Vulkan e Metal em arquivos reais não foi testado.',
           '**O texto do site oficial.** A página em nikse.dk é renderizada com JavaScript e não foi lida; os dados aqui vêm do GitHub e do site de documentação.',
           '**Origem dos downloads.** A documentação diz que mecanismos e modelos são baixados automaticamente, mas de quais servidores não foi verificado.',
-          '**Estabilidade da pré-versão.** A versão 5.4.0 ainda está em beta, e a estável 5.3.0 foi precedida por dezenas de versões beta e release candidate, então o comportamento pode mudar rápido.',
+          '**Estabilidade da pré-versão.** A versão 5.6.0 ainda está em beta, e a estável 5.5.0 foi precedida por dezenas de versões beta e release candidate, então o comportamento pode mudar rápido.',
         ],
       },
       vsAlternatives: {
@@ -1694,21 +1694,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Dá para usar sem a interface gráfica?',
             a: 'Sim, pelo seconv, o conversor de linha de comando publicado a cada versão. A tradução automática dele aceita mecanismos compatíveis com OpenAI e DeepL, além das opções --translate-api-key e --translate-prompt.',
           },
-          { q: "Qual é a versão mais recente do Subtitle Edit?", a: "A versão mais recente do Subtitle Edit no GitHub é a 5.4.0, publicada em 6 de novembro de 2026, segundo a [página de Releases do projeto](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.4.0) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
+          { q: "Qual é a versão mais recente do Subtitle Edit?", a: "A versão estável mais recente do Subtitle Edit no GitHub é a 5.5.0, publicada em 19 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0) (verificado em 26 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O Subtitle Edit é um editor veterano, gratuito e de licença aberta que agora reúne, ao lado das ferramentas clássicas de legendas, a transcrição local com Whisper e a tradução com LLMs locais; o registro de alterações mostra quatro pré-versões entre 20 e 24 de outubro de 2026. Em contrapartida, os mecanismos de IA são downloads à parte de até vários gigabytes, os mecanismos na nuvem enviam seu texto ou áudio a terceiros, a linha mais nova ainda está em beta e nada sobre a qualidade do resultado pôde ser verificado aqui. Serve para quem já trabalha com legendas e quer um só lugar para transcrever e traduzir no próprio computador; quem só precisa de uma transcrição talvez ache mais simples uma ferramenta dedicada a isso.',
+          'O Subtitle Edit é um editor veterano, gratuito e de licença aberta que agora reúne, ao lado das ferramentas clássicas de legendas, a transcrição local com Whisper e a tradução com LLMs locais; a versão estável 5.5.0 foi lançada em 19 de dezembro de 2026. Em contrapartida, os mecanismos de IA são downloads à parte de até vários gigabytes, os mecanismos na nuvem enviam seu texto ou áudio a terceiros, a próxima versão ainda está em beta e nada sobre a qualidade do resultado pôde ser verificado aqui. Serve para quem já trabalha com legendas e quer um só lugar para transcrever e traduzir no próprio computador; quem só precisa de uma transcrição talvez ache mais simples uma ferramenta dedicada a isso.',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
           '[Subtitle Edit no GitHub](https://github.com/SubtitleEdit/subtitleedit) — repositório, licença MIT e README com os requisitos do sistema e a seção Privacy, consultados em 24 de outubro de 2026.',
-          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.3.0 (14 de outubro de 2026), pré-versão v5.4.0-beta6 (24 de outubro de 2026), arquivos para download e registro de alterações, consultados em 24 de outubro de 2026.',
+          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.5.0 (19 de dezembro de 2026), pré-versão v5.6.0-beta3 (24 de dezembro de 2026), arquivos para download e registro de alterações, consultados em 26 de dezembro de 2026.',
           '[Documentação de Speech to Text](https://subtitleedit.github.io/subtitleedit/features/speech-to-text.html) — mecanismos, modelos, backends do Crisp ASR, detecção de falantes e dicas, consultada em 24 de outubro de 2026.',
           '[Documentação de Auto Translate](https://subtitleedit.github.io/subtitleedit/features/auto-translate.html) e [Advanced Local Engines](https://subtitleedit.github.io/subtitleedit/features/auto-translate-advanced.html) — mecanismos de tradução, modelos próprios e ajustes em lote, consultadas em 24 de outubro de 2026.',
           '[Third-Party Components](https://subtitleedit.github.io/subtitleedit/third-party-components.html) e [FAQ](https://subtitleedit.github.io/subtitleedit/faq.html) — pasta de dados, locais dos componentes, formatos e licença, consultadas em 24 de outubro de 2026.',
@@ -1762,7 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Qwen3 ASR', 'Parakeet', 'TranslateGemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple Metal', 'Vulkan'],
     leadAnswerBlock:
-      '**Subtitle Edit (الإصدار المستقر 5.3.0 الصادر في 14 أكتوبر 2026) محرّر ترجمات مجاني برخصة MIT لأنظمة Windows وmacOS وLinux، يستطيع تشغيل التعرّف على الكلام من عائلة Whisper والترجمة التلقائية بنماذج لغوية محلية على حاسوبك.** محرّكات الذكاء الاصطناعي تنزيلات اختيارية، أما المحرّكات السحابية التي يعرضها أيضًا فترسل البيانات إلى المزوّد الذي تختاره. كل ما يرد هنا مصدره صفحات المشروع نفسه، لا اختبارات أجريناها.',
+      '**Subtitle Edit (الإصدار المستقر 5.5.0 الصادر في 19 ديسمبر 2026) محرّر ترجمات مجاني برخصة MIT لأنظمة Windows وmacOS وLinux، يستطيع تشغيل التعرّف على الكلام من عائلة Whisper والترجمة التلقائية بنماذج لغوية محلية على حاسوبك.** محرّكات الذكاء الاصطناعي تنزيلات اختيارية، أما المحرّكات السحابية التي يعرضها أيضًا فترسل البيانات إلى المزوّد الذي تختاره. كل ما يرد هنا مصدره صفحات المشروع نفسه، لا اختبارات أجريناها.',
     quickAnswerTop: {
       ar: {
         question: 'هل يستطيع Subtitle Edit تفريغ الترجمات وترجمتها محليًا؟',
@@ -1808,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: صدر إصدار تجريبي هو 5.4.0-beta6 في 24 أكتوبر 2026 فوق الإصدار المستقر 5.3.0، ولذلك لا ينطبق تحذير المشروع المهجور.',
+          'الصيانة: صدر الإصدار المستقر 5.5.0 في 19 ديسمبر 2026 والإصدار التجريبي 5.6.0-beta3 في 24 ديسمبر 2026، ولذلك لا ينطبق تحذير المشروع المهجور.',
           'تحويل الكلام إلى نص: محرّكات من عائلة Whisper وغيرها تعمل على الجهاز، إضافة إلى بعض المحرّكات عبر الإنترنت.',
           'الترجمة: نماذج محلية عبر llama.cpp أو Ollama أو LM Studio، أو واجهات سحابية بمفتاحك الخاص.',
           'التكلفة: مجاني برخصة MIT، ودون إعلانات أو قيود بحسب الأسئلة الشائعة للمشروع.',
@@ -1844,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخيار': 'سياسة الخصوصية', 'مصدر الحصول عليه': 'لا توجد صفحة مستقلة؛ و[قسم Privacy في README](https://github.com/SubtitleEdit/subtitleedit#-privacy) هو بيان المطوّر' },
           { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': '[github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit)، برخصة MIT' },
         ],
-        note: 'الإصدار الذي راجعناه: 5.3.0، وهو ما يصنّفه GitHub أحدث إصدار مستقر، صدر في 14 أكتوبر 2026؛ أما نسخ 5.4.0 التجريبية فمصنّفة إصدارات أولية. تتراوح ملفات 5.3.0 بين 59 و155 MB قبل تنزيل أي محرّك أو نموذج.',
+        note: 'أحدث إصدار مستقر: 5.5.0، وهو ما يصنّفه GitHub الأحدث، وصدر في 19 ديسمبر 2026؛ أما نسخ 5.6.0 التجريبية فمصنّفة إصدارات أولية. تتراوح ملفات تطبيق 5.5.0 بين 60 و152 MB قبل تنزيل أي محرّك أو نموذج. أوصاف الميزات في هذه الصفحة مأخوذة من التوثيق كما قرأناه في 24 أكتوبر 2026.',
       },
       requirements: {
         id: 'requirements',
@@ -1935,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**السرعة والعتاد.** لم تُقَس أي أزمنة أو استهلاك للذاكرة؛ وأثر الواجهات الخلفية CUDA وVulkan وMetal على ملفات حقيقية لم يُختبر.',
           '**نص الموقع الرسمي.** صفحة nikse.dk تُعرض بواسطة JavaScript ولم تُقرأ؛ والمعلومات هنا مصدرها GitHub وموقع التوثيق.',
           '**مصادر التنزيل.** يقول التوثيق إن المحرّكات والنماذج تُنزَّل تلقائيًا، لكننا لم نتحقق من الخوادم التي تُجلب منها.',
-          '**استقرار الإصدار الأولي.** الإصدار 5.4.0 ما زال تجريبيًا، وسبق الإصدار المستقر 5.3.0 نفسه عشرات النسخ التجريبية ونسخ المرشح للإصدار، فقد يتغير السلوك سريعًا.',
+          '**استقرار الإصدار الأولي.** الإصدار 5.6.0 ما زال تجريبيًا، وسبق الإصدار المستقر 5.5.0 نفسه عشرات النسخ التجريبية ونسخ المرشح للإصدار، فقد يتغير السلوك سريعًا.',
         ],
       },
       vsAlternatives: {
@@ -1975,21 +1975,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل يمكن تشغيله دون الواجهة الرسومية؟',
             a: 'نعم، عبر seconv، أداة التحويل بسطر الأوامر التي تصدر مع كل إصدار. وتدعم ترجمتها التلقائية محرّكات متوافقة مع OpenAI وDeepL، إضافة إلى الخيارين --translate-api-key و--translate-prompt.',
           },
-          { q: "ما أحدث إصدار من Subtitle Edit؟", a: "أحدث إصدار من Subtitle Edit على GitHub هو 5.4.0، نُشر في 6 نوفمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.4.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
+          { q: "ما أحدث إصدار من Subtitle Edit؟", a: "أحدث إصدار مستقر من Subtitle Edit على GitHub هو 5.5.0، نُشر في 19 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0) (تم التحقق في 26 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Subtitle Edit محرّر عريق ومجاني وبرخصة مفتوحة، يجمع الآن إلى جانب أدوات الترجمات التقليدية تفريغ Whisper المحلي والترجمة بنماذج لغوية محلية؛ ويُظهر سجل تغييراته أربعة إصدارات أولية بين 20 و24 أكتوبر 2026. في المقابل، محرّكات الذكاء الاصطناعي تنزيلات منفصلة قد تبلغ عدة غيغابايت، والمحرّكات السحابية ترسل نصك أو صوتك إلى أطراف ثالثة، والفرع الأحدث ما زال تجريبيًا، ولم نتمكن هنا من التحقق من شيء يخص جودة المخرجات. يناسب من يعملون أصلًا مع الترجمات ويريدون مكانًا واحدًا للتفريغ والترجمة على جهازهم؛ ومن يحتاج إلى نص مفرَّغ فقط قد يجد أداة تفريغ مخصصة أبسط.',
+          'Subtitle Edit محرّر عريق ومجاني وبرخصة مفتوحة، يجمع الآن إلى جانب أدوات الترجمات التقليدية تفريغ Whisper المحلي والترجمة بنماذج لغوية محلية؛ وصدر الإصدار المستقر 5.5.0 في 19 ديسمبر 2026. في المقابل، محرّكات الذكاء الاصطناعي تنزيلات منفصلة قد تبلغ عدة غيغابايت، والمحرّكات السحابية ترسل نصك أو صوتك إلى أطراف ثالثة، والإصدار التالي ما زال تجريبيًا، ولم نتمكن هنا من التحقق من شيء يخص جودة المخرجات. يناسب من يعملون أصلًا مع الترجمات ويريدون مكانًا واحدًا للتفريغ والترجمة على جهازهم؛ ومن يحتاج إلى نص مفرَّغ فقط قد يجد أداة تفريغ مخصصة أبسط.',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
           '[Subtitle Edit على GitHub](https://github.com/SubtitleEdit/subtitleedit) — المستودع ورخصة MIT وREADME مع متطلبات النظام وقسم Privacy، راجعناها في 24 أكتوبر 2026.',
-          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — الإصدار v5.3.0 (14 أكتوبر 2026) والإصدار الأولي v5.4.0-beta6 (24 أكتوبر 2026) وملفات التنزيل وسجل التغييرات، راجعناها في 24 أكتوبر 2026.',
+          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — الإصدار v5.5.0 (19 ديسمبر 2026) والإصدار الأولي v5.6.0-beta3 (24 ديسمبر 2026) وملفات التنزيل وسجل التغييرات، راجعناها في 26 ديسمبر 2026.',
           '[توثيق Speech to Text](https://subtitleedit.github.io/subtitleedit/features/speech-to-text.html) — المحرّكات والنماذج وواجهات Crisp ASR الخلفية وكشف المتحدثين ونصائح، راجعناه في 24 أكتوبر 2026.',
           '[توثيق Auto Translate](https://subtitleedit.github.io/subtitleedit/features/auto-translate.html) و[Advanced Local Engines](https://subtitleedit.github.io/subtitleedit/features/auto-translate-advanced.html) — محرّكات الترجمة والنماذج المخصصة وإعدادات الدفعات، راجعناهما في 24 أكتوبر 2026.',
           '[Third-Party Components](https://subtitleedit.github.io/subtitleedit/third-party-components.html) و[FAQ](https://subtitleedit.github.io/subtitleedit/faq.html) — مجلد البيانات ومواقع المكوّنات والصيغ والرخصة، راجعناهما في 24 أكتوبر 2026.',
@@ -2043,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Qwen3 ASR', 'Parakeet', 'TranslateGemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple Metal', 'Vulkan'],
     leadAnswerBlock:
-      '**Subtitle Edit（稳定版 5.3.0，2026年10月14日发布）是适用于 Windows、macOS 和 Linux 的免费 MIT 许可字幕编辑器，可在你自己的电脑上运行 Whisper 系列语音识别和本地大模型自动翻译。** AI 引擎是可选下载项，它同时列出的云端引擎则会把数据发送给你选定的服务商。本文所有表述均来自项目自身页面；PromptQuorum 未上手实测。',
+      '**Subtitle Edit（稳定版 5.5.0，2026年12月19日发布）是适用于 Windows、macOS 和 Linux 的免费 MIT 许可字幕编辑器，可在你自己的电脑上运行 Whisper 系列语音识别和本地大模型自动翻译。** AI 引擎是可选下载项，它同时列出的云端引擎则会把数据发送给你选定的服务商。本文所有表述均来自项目自身页面；PromptQuorum 未上手实测。',
     quickAnswerTop: {
       zh: {
         question: 'Subtitle Edit 能在本地转写并翻译字幕吗？',
@@ -2089,7 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护状态：预发布版 5.4.0-beta6 于 2026年10月24日在稳定版 5.3.0 基础上发布，因此不适用“项目疑似停更”警告。',
+          '维护状态：稳定版 5.5.0 于 2026年12月19日发布，预发布版 5.6.0-beta3 于 2026年12月24日发布，因此不适用“项目疑似停更”警告。',
           '语音转文字：在本机运行的 Whisper 系列等引擎，另有少数在线引擎。',
           '翻译：通过 llama.cpp、Ollama 或 LM Studio 使用本地模型，或使用自带密钥的云端 API。',
           '费用：MIT 许可，免费；据项目 FAQ，无广告、无功能限制。',
@@ -2125,7 +2125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '选项': '隐私政策', '获取方式': '没有独立页面；[README 的 Privacy 部分](https://github.com/SubtitleEdit/subtitleedit#-privacy)即开发者的声明' },
           { '选项': '源代码', '获取方式': '[github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit)，MIT 许可' },
         ],
-        note: '审阅的版本：5.3.0，即 GitHub 标记为最新稳定版的 2026年10月14日发布版；5.4.0 的 beta 构建被标记为预发布。5.3.0 的文件大小为 59 至 155 MB，尚不含引擎和模型的下载。',
+        note: '最新稳定版：5.5.0，即 GitHub 标记为最新版的 2026年12月19日发布版；5.6.0 的 beta 构建被标记为预发布。5.5.0 的应用文件大小为 60 至 152 MB，尚不含引擎和模型的下载。本页的功能说明依据 2026年10月24日查阅的文档。',
       },
       requirements: {
         id: 'requirements',
@@ -2216,7 +2216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**速度与硬件。** 未测量任何耗时或内存数据；CUDA、Vulkan 和 Metal 后端在真实文件上的效果未经测试。',
           '**官网文字内容。** nikse.dk 页面由 JavaScript 渲染，未能读取；本文信息来自 GitHub 和文档站点。',
           '**下载来源。** 文档称引擎和模型会自动下载，但具体来自哪些服务器未经核实。',
-          '**预发布版的稳定性。** 5.4.0 仍处于 beta 阶段，稳定版 5.3.0 之前本身也经历了数十个 beta 和候选版本，行为可能很快变化。',
+          '**预发布版的稳定性。** 5.6.0 仍处于 beta 阶段，稳定版 5.5.0 之前本身也经历了数十个 beta 和候选版本，行为可能很快变化。',
         ],
       },
       vsAlternatives: {
@@ -2256,21 +2256,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '不用图形界面也能使用吗？',
             a: '可以，使用 seconv，即每个版本都附带发布的命令行转换工具。它的自动翻译支持兼容 OpenAI 的引擎和 DeepL，并提供 --translate-api-key 和 --translate-prompt 选项。',
           },
-          { q: "Subtitle Edit的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.4.0)，Subtitle Edit在GitHub上的最新版本为5.4.0，发布于2026年11月6日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
+          { q: "Subtitle Edit的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0)，Subtitle Edit在GitHub上的最新稳定版为5.5.0，发布于2026年12月19日（2026年12月26日核对）。PromptQuorum未测试此版本。" },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content:
-          'Subtitle Edit 是一款历史悠久、免费且采用开放许可的编辑器，如今在传统字幕工具之外，集成了本地 Whisper 转写和本地大模型翻译；其更新日志显示 2026年10月20日至24日之间发布了四个预发布版本。不足在于：AI 引擎需要另行下载，体积可达数 GB；云端引擎会把你的文本或音频发给第三方；最新系列仍处于 beta 阶段；输出质量方面，我们在此没能核实任何内容。它适合已经在处理字幕、希望在自己电脑上一站式完成转写与翻译的人；如果只需要一份文字稿，专门的转写工具可能更简单。',
+          'Subtitle Edit 是一款历史悠久、免费且采用开放许可的编辑器，如今在传统字幕工具之外，集成了本地 Whisper 转写和本地大模型翻译；稳定版 5.5.0 已于 2026年12月19日发布。不足在于：AI 引擎需要另行下载，体积可达数 GB；云端引擎会把你的文本或音频发给第三方；下一个版本仍处于 beta 阶段；输出质量方面，我们在此没能核实任何内容。它适合已经在处理字幕、希望在自己电脑上一站式完成转写与翻译的人；如果只需要一份文字稿，专门的转写工具可能更简单。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
           '[GitHub 上的 Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) — 仓库、MIT 许可，以及含系统要求和 Privacy 部分的 README，2026年10月24日核对。',
-          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.3.0（2026年10月14日）、预发布版 v5.4.0-beta6（2026年10月24日）、下载文件和更新日志，2026年10月24日核对。',
+          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.5.0（2026年12月19日）、预发布版 v5.6.0-beta3（2026年12月24日）、下载文件和更新日志，2026年12月26日核对。',
           '[Speech to Text 文档](https://subtitleedit.github.io/subtitleedit/features/speech-to-text.html) — 引擎、模型、Crisp ASR 后端、说话人检测和使用提示，2026年10月24日核对。',
           '[Auto Translate 文档](https://subtitleedit.github.io/subtitleedit/features/auto-translate.html)与 [Advanced Local Engines](https://subtitleedit.github.io/subtitleedit/features/auto-translate-advanced.html) — 翻译引擎、自定义模型和批处理设置，2026年10月24日核对。',
           '[Third-Party Components](https://subtitleedit.github.io/subtitleedit/third-party-components.html)与 [FAQ](https://subtitleedit.github.io/subtitleedit/faq.html) — 数据文件夹、组件位置、格式和许可证，2026年10月24日核对。',
@@ -2324,7 +2324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Qwen3 ASR', 'Parakeet', 'TranslateGemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple Metal', 'Vulkan'],
     leadAnswerBlock:
-      '**Subtitle Edit(안정 버전 5.3.0, 2026년 10월 14일 출시)는 Windows, macOS, Linux용 무료 MIT 라이선스 자막 편집기로, Whisper 계열 음성 인식과 로컬 LLM 자동 번역을 사용자의 컴퓨터에서 실행할 수 있습니다.** AI 엔진은 선택적으로 내려받으며, 함께 나열된 클라우드 엔진은 선택한 제공업체로 데이터를 보냅니다. 여기 적은 모든 내용은 테스트가 아니라 프로젝트 자체 페이지에 근거합니다.',
+      '**Subtitle Edit(안정 버전 5.5.0, 2026년 12월 19일 출시)는 Windows, macOS, Linux용 무료 MIT 라이선스 자막 편집기로, Whisper 계열 음성 인식과 로컬 LLM 자동 번역을 사용자의 컴퓨터에서 실행할 수 있습니다.** AI 엔진은 선택적으로 내려받으며, 함께 나열된 클라우드 엔진은 선택한 제공업체로 데이터를 보냅니다. 여기 적은 모든 내용은 테스트가 아니라 프로젝트 자체 페이지에 근거합니다.',
     quickAnswerTop: {
       ko: {
         question: 'Subtitle Edit는 자막을 로컬에서 전사하고 번역할 수 있나요?',
@@ -2370,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지 관리: 안정 버전 5.3.0 위에 사전 릴리스 5.4.0-beta6이 2026년 10월 24일에 공개되어, 방치된 프로젝트 경고는 해당하지 않습니다.',
+          '유지 관리: 안정 버전 5.5.0이 2026년 12월 19일에, 사전 릴리스 5.6.0-beta3이 2026년 12월 24일에 공개되어, 방치된 프로젝트 경고는 해당하지 않습니다.',
           '음성 인식: 컴퓨터에서 실행되는 Whisper 계열 등의 엔진과 일부 온라인 엔진.',
           '번역: llama.cpp, Ollama, LM Studio의 로컬 모델, 또는 자신의 키를 쓰는 클라우드 API.',
           '비용: MIT 라이선스로 무료이며, 프로젝트 FAQ에 따르면 광고와 기능 제한이 없습니다.',
@@ -2406,7 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '옵션': '개인정보 처리방침', '입수 방법': '별도 페이지는 없으며, [README의 Privacy 항목](https://github.com/SubtitleEdit/subtitleedit#-privacy)이 개발자의 공식 입장입니다' },
           { '옵션': '소스 코드', '입수 방법': '[github.com/SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit), MIT 라이선스' },
         ],
-        note: '확인한 버전: 5.3.0으로, GitHub가 최신 안정 버전으로 표시한 2026년 10월 14일 릴리스입니다. 5.4.0 베타 빌드는 사전 릴리스로 표시됩니다. 5.3.0 파일은 엔진이나 모델을 내려받기 전 기준으로 59~155 MB입니다.',
+        note: '최신 안정 버전: 5.5.0으로, GitHub가 최신으로 표시한 2026년 12월 19일 릴리스입니다. 5.6.0 베타 빌드는 사전 릴리스로 표시됩니다. 5.5.0 앱 파일은 엔진이나 모델을 내려받기 전 기준으로 60~152 MB입니다. 이 페이지의 기능 설명은 2026년 10월 24일에 확인한 문서를 기준으로 합니다.',
       },
       requirements: {
         id: 'requirements',
@@ -2497,7 +2497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**속도와 하드웨어.** 소요 시간이나 메모리 사용량을 측정하지 않았으며, CUDA, Vulkan, Metal 백엔드가 실제 파일에 미치는 효과는 테스트하지 않았습니다.',
           '**공식 웹사이트의 본문.** nikse.dk 페이지는 JavaScript로 렌더링되어 읽지 못했으며, 여기 내용은 GitHub와 문서 사이트에 근거합니다.',
           '**다운로드 출처.** 문서는 엔진과 모델이 자동으로 내려받아진다고 하지만, 어떤 서버에서 받는지는 확인하지 않았습니다.',
-          '**사전 릴리스의 안정성.** 5.4.0은 아직 베타이고, 안정 버전 5.3.0도 수십 개의 베타 및 릴리스 후보 빌드를 거쳤으므로 동작이 빠르게 바뀔 수 있습니다.',
+          '**사전 릴리스의 안정성.** 5.6.0은 아직 베타이고, 안정 버전 5.5.0도 수십 개의 베타 및 릴리스 후보 빌드를 거쳤으므로 동작이 빠르게 바뀔 수 있습니다.',
         ],
       },
       vsAlternatives: {
@@ -2537,21 +2537,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '그래픽 인터페이스 없이도 사용할 수 있나요?',
             a: '네, 매 릴리스와 함께 배포되는 명령줄 변환기 seconv를 쓰면 됩니다. 자동 번역은 OpenAI 호환 엔진과 DeepL을 지원하며, --translate-api-key와 --translate-prompt 옵션이 있습니다.',
           },
-          { q: "Subtitle Edit의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.4.0)에 따르면 GitHub의 Subtitle Edit 최신 릴리스는 2026년 11월 6일에 공개된 5.4.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          { q: "Subtitle Edit의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0)에 따르면 GitHub의 Subtitle Edit 최신 안정 릴리스는 2026년 12월 19일에 공개된 5.5.0입니다(2026년 12월 26일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
         content:
-          'Subtitle Edit는 오랫동안 이어져 온 무료 오픈 라이선스 편집기로, 기존 자막 도구와 함께 로컬 Whisper 전사와 로컬 LLM 번역을 이제 한곳에 묶었으며, 변경 이력에는 2026년 10월 20일부터 24일 사이에 사전 릴리스 네 건이 올라 있습니다. 반면 AI 엔진은 수 GB에 이를 수 있는 별도 다운로드이고, 클라우드 엔진은 텍스트나 오디오를 제3자에게 보내며, 최신 계열은 아직 베타이고, 출력 품질에 관해서는 여기서 확인할 수 있는 것이 없었습니다. 이미 자막을 다루면서 자신의 컴퓨터에서 전사와 번역을 한곳에서 하고 싶은 분께 맞고, 전사본만 필요한 분께는 전용 전사 도구가 더 간단할 수 있습니다.',
+          'Subtitle Edit는 오랫동안 이어져 온 무료 오픈 라이선스 편집기로, 기존 자막 도구와 함께 로컬 Whisper 전사와 로컬 LLM 번역을 이제 한곳에 묶었으며, 안정 버전 5.5.0이 2026년 12월 19일에 공개되었습니다. 반면 AI 엔진은 수 GB에 이를 수 있는 별도 다운로드이고, 클라우드 엔진은 텍스트나 오디오를 제3자에게 보내며, 다음 버전은 아직 베타이고, 출력 품질에 관해서는 여기서 확인할 수 있는 것이 없었습니다. 이미 자막을 다루면서 자신의 컴퓨터에서 전사와 번역을 한곳에서 하고 싶은 분께 맞고, 전사본만 필요한 분께는 전용 전사 도구가 더 간단할 수 있습니다.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
           '[GitHub의 Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) — 저장소, MIT 라이선스, 시스템 요구 사항과 Privacy 항목이 있는 README. 2026년 10월 24일 확인.',
-          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.3.0(2026년 10월 14일), 사전 릴리스 v5.4.0-beta6(2026년 10월 24일), 다운로드 파일, 변경 이력. 2026년 10월 24일 확인.',
+          '[GitHub Releases](https://github.com/SubtitleEdit/subtitleedit/releases) — v5.5.0(2026년 12월 19일), 사전 릴리스 v5.6.0-beta3(2026년 12월 24일), 다운로드 파일, 변경 이력. 2026년 12월 26일 확인.',
           '[Speech to Text 문서](https://subtitleedit.github.io/subtitleedit/features/speech-to-text.html) — 엔진, 모델, Crisp ASR 백엔드, 화자 감지, 팁. 2026년 10월 24일 확인.',
           '[Auto Translate 문서](https://subtitleedit.github.io/subtitleedit/features/auto-translate.html)와 [Advanced Local Engines](https://subtitleedit.github.io/subtitleedit/features/auto-translate-advanced.html) — 번역 엔진, 사용자 모델, 일괄 처리 설정. 2026년 10월 24일 확인.',
           '[Third-Party Components](https://subtitleedit.github.io/subtitleedit/third-party-components.html)와 [FAQ](https://subtitleedit.github.io/subtitleedit/faq.html) — 데이터 폴더, 구성 요소 위치, 형식, 라이선스. 2026년 10월 24일 확인.',
