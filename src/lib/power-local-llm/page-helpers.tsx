@@ -8,7 +8,7 @@ import { DIRECTORY_VIDEOS, videoObjects } from '@/data/site-videos'
 import { CATEGORY_COMPARE_ARTICLE } from '@/lib/power-local-llm/apps/compare-schema'
 import { authorPerson, normalizeAuthor } from '@/lib/author'
 import type { CategoryGroupKey } from '@/lib/power-local-llm/apps/categories'
-import { buildArticleCompareData, buildCategoryCompareData, buildPlatformRoundupData, getCategoryLinksForReview } from '@/lib/power-local-llm/compare-data'
+import { buildArticleCompareData, buildCategoryCompareData, buildListRoundupData, buildPlatformRoundupData, getCategoryLinksForReview } from '@/lib/power-local-llm/compare-data'
 import { reviewPageProps } from '@/lib/power-local-llm/review-page-props'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
@@ -465,7 +465,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
   // Category comparison article: hand its tool-record-derived table data to the client. Tool review:
   // hand it the category guide + sibling links. Both are undefined for every other article.
   const compareGroup = (Object.keys(CATEGORY_COMPARE_ARTICLE) as CategoryGroupKey[]).find((g) => CATEGORY_COMPARE_ARTICLE[g] === slug)
-  const compareData = compareGroup ? buildCategoryCompareData(compareGroup, lang) : (buildArticleCompareData(slug, lang) ?? buildPlatformRoundupData(slug, lang))
+  const compareData = compareGroup ? buildCategoryCompareData(compareGroup, lang) : (buildArticleCompareData(slug, lang) ?? buildPlatformRoundupData(slug, lang) ?? buildListRoundupData(slug, lang))
   const categoryLinks = getCategoryLinksForReview(slug, lang) ?? undefined
   // Review pages only (untouched elsewhere): directory-funnel blocks + linked competitor tables.
   const reviewProps = await reviewPageProps('power-local-llm', slug, lang, narrowArticleData(articleData, lang))
@@ -2043,6 +2043,7 @@ const HUB_THEMES: Array<{
       'elevenlabs-vs-local-tts-piper-xtts',
       'voice-ai-writers-cloud-vs-local',
       'local-llm-voice-audio-compared',
+      'best-offline-speech-to-text-apps',
       'macwhisper-review',
       'buzz-captions-review',
       'aquavoice-review',

@@ -34507,6 +34507,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+    "excerpt": "Eight speech-to-text apps that transcribe audio and video on your own device: Vibe, Buzz, OpenASR, Aiko, WhisperX and more. Price, platforms, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-offline-speech-to-text-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Offline-Speech-to-Text-Apps: 8 Empfehlungen für Audio und Video",
+    "excerpt": "Acht Speech-to-Text-Apps, die Audio und Video auf Ihrem eigenen Gerät transkribieren: Vibe, Buzz, OpenASR, Aiko, WhisperX u. a. Preis, Plattformen, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-offline-speech-to-text-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications de transcription hors ligne : 8 choix pour l’audio et la vidéo",
+    "excerpt": "Huit applications qui transcrivent audio et vidéo sur votre appareil : Vibe, Buzz, OpenASR, Aiko, WhisperX et d’autres. Prix, plateformes et licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-offline-speech-to-text-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "音声・動画向けオフライン文字起こしアプリおすすめ8選",
+    "excerpt": "音声や動画を自分の端末で文字起こしできる8つのアプリを紹介します。Vibe、Buzz、OpenASR、Aiko、WhisperXなどを価格・対応OS・ライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-offline-speech-to-text-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳离线语音转文字应用：8款音频与视频转写工具推荐",
+    "excerpt": "8款可在本机转写音频和视频的语音转文字应用：Vibe、Buzz、OpenASR、Aiko、WhisperX 等，按价格、支持平台和许可证对比。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-offline-speech-to-text-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de voz a texto sin conexión: 8 opciones para audio y video",
+    "excerpt": "Ocho apps que transcriben audio y video en tu propio dispositivo: Vibe, Buzz, OpenASR, Aiko, WhisperX y más. Compara precio, plataformas y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-offline-speech-to-text-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de transcrição offline: 8 opções para áudio e vídeo",
+    "excerpt": "Oito apps que transcrevem áudio e vídeo no seu próprio dispositivo: Vibe, Buzz, OpenASR, Aiko, WhisperX e mais. Compare preço, plataformas e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-offline-speech-to-text-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات تحويل الكلام إلى نص دون اتصال: 8 خيارات للصوت والفيديو",
+    "excerpt": "ثمانية تطبيقات تحوّل الصوت والفيديو إلى نص على جهازك: Vibe وBuzz وOpenASR وAiko وWhisperX وغيرها. قارن السعر والمنصات والترخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-offline-speech-to-text-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 8선",
+    "excerpt": "오디오와 영상을 내 기기에서 텍스트로 바꿔 주는 앱 8개를 소개합니다. Vibe, Buzz, OpenASR, Aiko, WhisperX 등을 가격, 플랫폼, 라이선스로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-offline-speech-to-text-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local AI Translation Apps Compared (2026)",
     "excerpt": "Compare 35 translation apps: local translation options, web pages, documents, subtitles, games, API, price and licence.",
     "publishDate": "2026-12-25",

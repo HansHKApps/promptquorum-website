@@ -1,0 +1,18 @@
+// "Best X" list pages (wave-1 list plan, 2026-12-26): each list page ends with a self-filling table of every reviewed
+// directory app that matches the list's filter, built from the tool records (see buildListRoundupData in compare-data.ts).
+// The hand-written part of a list (picks, advice) never reads this file; only the table and the app counts in the text do.
+//
+// One entry per list page, keyed by the page's URL slug. `cats` = category tags that put an app on the list;
+// `plat` = optional platform filter (device lists); `include` / `exclude` = per-app overrides after checking the app itself.
+import type { OSKey } from './apps/types'
+
+export interface ListRoundupFilter {
+  cats: string[]
+  plat?: OSKey
+  include?: string[]
+  exclude?: string[]
+}
+
+export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
+  'best-offline-speech-to-text-apps': { cats: ['speech-to-text'] },
+}

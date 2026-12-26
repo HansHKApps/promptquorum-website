@@ -368,6 +368,7 @@ import { article as a_local_ai_chat_with_data_compared } from './articles/local-
 import { article as a_local_ai_browser_sidebars_compared } from './articles/local-ai-browser-sidebars-compared'
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
+import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
 import { article as a_local_ai_photo_editing_upscaling_compared } from './articles/local-ai-photo-editing-upscaling-compared'
 import { article as a_local_llm_chat_assistants_compared } from './articles/local-llm-chat-assistants-compared'
 import { article as a_local_llm_code_development_compared } from './articles/local-llm-code-development-compared'
@@ -1572,6 +1573,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-llm-knowledge-retrieval-compared':         a_local_llm_knowledge_retrieval_compared,
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
+  'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
   'local-ai-translation-apps-compared': a_local_ai_translation_apps_compared,
   'local-ai-browser-sidebars-compared': a_local_ai_browser_sidebars_compared,
   'local-ai-chat-with-data-compared': a_local_ai_chat_with_data_compared,
