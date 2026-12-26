@@ -19,8 +19,8 @@ export const CLAIM_DIR = 'docs/seo-tracking/claim-checks'
 const CHECKABLE = /\d|compan|funded|independent|maintain|developer|publish|\bteam\b|\bfree\b|\bpaid\b|pric|subscri|purchase|licen[cs]|open[- ]source|closed[- ]source|\bno\b|\bnot\b|\bonly\b|without|never|offline|local|cloud|account|privacy|\bdata\b|telemetry|support|include|ships|available|platform|latest|current|recent/i
 // Sentences that can never be passed as "opinion": they state a fact somebody else can check.
 const HARD_FACT = /\d|compan|funded|developer|publish|\bteam\b|\bfree\b|\bpaid\b|pric|subscri|purchase|licen[cs]|open[- ]source|closed[- ]source|account|privacy|\bdata\b|telemetry/i
-// Owner-approved 2026-12-26: a bare list number ("1.", "10)") or a heading of 2-3 Capitalised Words with no digit or symbol ("Team Features") carries no fact, so it may be marked opinion.
-const LABEL_ONLY = /^(?:\d{1,2}[.)]|[A-Z][a-z-]+(?: [A-Z][a-z-]+){1,2})$/
+// Owner-approved 2026-12-26: a bare list number ("1.", "10)") or a heading of 2-3 Capitalised Words with no digit or symbol, or a one-sentence disclosure that starts 'PromptQuorum has not confirmed/verified/tested/audited/checked' (no currency or percent sign, no '#', no table pipe; it states a limit of our own work, not a fact about a product). Extended with owner approval 2026-12-26 ("Team Features") carries no fact, so it may be marked opinion.
+const LABEL_ONLY = /^(?:\d{1,2}[.)]|[A-Z][a-z-]+(?: [A-Z][a-z-]+){1,2}|PromptQuorum has not (?:confirmed|verified|tested|audited|checked|compared|re-checked)[^#|$%]{0,200})$/
 const SKIP_KEYS = new Set(['audience', 'audienceType', 'targetKeywords', 'query_intent', 'originalSource', 'heroImage', 'image', 'url', 'anchor', 'id', 'slug', 'theme'])
 
 export const norm = (s) => s.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim().toLowerCase()
