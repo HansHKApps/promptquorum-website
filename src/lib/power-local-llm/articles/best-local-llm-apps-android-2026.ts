@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones',
     seoTitle: 'Android Local LLM Apps 2026: Speed, NPU & Setup Tested',
     intro:
-      '**MLC Chat is the fastest Android local LLM app in 2026 — it uses the Snapdragon Hexagon NPU on the Galaxy S25 Ultra and OnePlus 13 to reach ~40 tokens/sec on Qwen3 1.7B, compared to 8–12 tokens/sec for CPU-only apps on the same device. PocketPal AI is the best-balanced app for most users: it supports any GGUF model, has a polished native UI, and handles Android storage correctly. Ollama via Termux is the power-user path — the full Ollama ecosystem (all models, OpenAI-compatible API, tool use) on your phone, at the cost of a terminal setup. Maid is the open-source purist pick: F-Droid distributed, fully offline, no Play Store dependency, and direct GGUF import. Layla is the beginner-friendly option with a curated model selection. Private AI is aimed at privacy-minded users and keeps setup simple and non-technical. Android users have a critical advantage over iPhone: sideloading, Termux, and the ability to install from F-Droid give access to tools that are simply not available on iOS.** Not every app listed on this page is free (Laria is a paid app), and most of the models are open-weight models that run on the phone; some apps can also connect to cloud services. Six Android apps run large language models entirely offline in 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI. They differ on NPU utilization, model library breadth, and Android integration — and the best choice depends on whether you want speed (MLC Chat with Hexagon NPU), maximum model flexibility (Ollama via Termux), or a polished native UI (Layla or PocketPal AI). This guide compares all six on the Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5), and OnePlus 13 (Snapdragon 8 Elite), covering Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5 inference, Android fragmentation realities, and how each app handles storage, background limits, and the Android share sheet. MemoryAI was added after the main comparison and is not benchmarked. Laria, Mobile LM Server and On Device LLM were added later and are not benchmarked either.',
+      '**In our Galaxy S25 Ultra test, MLC Chat was the fastest Android local LLM app — it uses the Snapdragon Hexagon NPU on the Galaxy S25 Ultra and OnePlus 13 to reach ~40 tokens/sec on Qwen3 1.7B, compared to 8–12 tokens/sec for CPU-only apps on the same device. Its Android APK has had no update since 26 September 2024, so treat it as a speed pick rather than an all-rounder. PocketPal AI is the best-balanced app for most users: it supports any GGUF model, has a polished native UI, and handles Android storage correctly. Ollama via Termux is the power-user path — the full Ollama ecosystem (all models, OpenAI-compatible API, tool use) on your phone, at the cost of a terminal setup. Maid is the open-source purist pick: F-Droid distributed, fully offline, no Play Store dependency, and direct GGUF import. Layla is the beginner-friendly option with a curated model selection. Private AI is aimed at privacy-minded users and keeps setup simple and non-technical. Android users have a critical advantage over iPhone: sideloading, Termux, and the ability to install from F-Droid give access to tools that are simply not available on iOS.** Not every app listed on this page is free (Laria is a paid app), and most of the models are open-weight models that run on the phone; some apps can also connect to cloud services. Six Android apps run large language models entirely offline in 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI. They differ on NPU utilization, model library breadth, and Android integration — and the best choice depends on whether you want speed (MLC Chat with Hexagon NPU), maximum model flexibility (Ollama via Termux), or a polished native UI (Layla or PocketPal AI). This guide compares all six on the Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5), and OnePlus 13 (Snapdragon 8 Elite), covering Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5 inference, Android fragmentation realities, and how each app handles storage, background limits, and the Android share sheet. MemoryAI was added after the main comparison and is not benchmarked. Laria, Mobile LM Server and On Device LLM were added later and are not benchmarked either.',
     metaDescription:
       'How local LLMs run on Android in 2026 — real benchmarks on S25 Ultra, Pixel 9 Pro, and OnePlus 13. NPU speeds, GGUF support, RAM limits. 6 apps compared.',
     heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-en.webp',
@@ -56,14 +56,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Warning: the MLC Chat app has had no update since 27 September 2024 (more than 3 months), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.**',
+      '**⚠️ Warning: the MLC Chat app has had no update since 26 September 2024 (more than a year ago), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.**',
     quickAnswerTop: {
       en: {
         question: 'What is the best app to run local AI on Android in 2026?',
         answer:
-          'MLC Chat is fastest on Snapdragon 8 Elite devices (S25 Ultra, OnePlus 13) thanks to Hexagon NPU support — achieving ~40 tokens/sec on Qwen3 1.7B. PocketPal AI is the best overall pick for most users: broad GGUF support, polished UI, and correct Android storage handling. Ollama via Termux gives the full Ollama ecosystem including tool use and an OpenAI-compatible API. On Pixel 9 Pro (Tensor G5), NPU support is limited for third-party apps — MLC Chat and PocketPal AI both run CPU-only there, delivering ~12–18 tokens/sec on Phi-4 Mini.',
+          'In our tests, MLC Chat was fastest on Snapdragon 8 Elite devices (S25 Ultra, OnePlus 13) thanks to Hexagon NPU support (~40 tokens/sec on Qwen3 1.7B), but its Android APK has had no update since 26 September 2024. PocketPal AI is the best overall pick for most users: broad GGUF support, polished UI, and correct Android storage handling. Ollama via Termux gives the full Ollama ecosystem including tool use and an OpenAI-compatible API. On Pixel 9 Pro (Tensor G5), NPU support is limited for third-party apps — MLC Chat and PocketPal AI both run CPU-only there, delivering ~12–18 tokens/sec on Phi-4 Mini.',
         bullets: [
-          'MLC Chat — fastest on Snapdragon 8 Elite via Hexagon NPU: ~40 tok/sec (Qwen3 1.7B) on Galaxy S25 Ultra. APK only, no app update since 27 September 2024.',
+          'MLC Chat — fastest in our Snapdragon 8 Elite test via Hexagon NPU: ~40 tok/sec (Qwen3 1.7B) on Galaxy S25 Ultra. APK only, no app update since 26 September 2024.',
           'PocketPal AI — best overall: GGUF support, polished UI, correct Android storage, Hugging Face integration.',
           'Ollama via Termux — best for power users: full Ollama ecosystem, tool use, OpenAI-compatible API on device.',
           'Maid — best open-source pick: F-Droid distribution, no Google Play dependency, direct GGUF import via file manager.',
@@ -117,7 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat is the speed leader on Snapdragon 8 Elite.** The Hexagon NPU delivers ~40 tok/sec on Qwen3 1.7B and ~22 tok/sec on Phi-4 Mini on the Galaxy S25 Ultra — 3–4× faster than CPU-only apps on the same hardware.',
+          '**MLC Chat was the speed leader in our Snapdragon 8 Elite test.** The Hexagon NPU delivers ~40 tok/sec on Qwen3 1.7B and ~22 tok/sec on Phi-4 Mini on the Galaxy S25 Ultra — 3–4× faster than CPU-only apps on the same hardware. The app itself has had no update since 26 September 2024.',
           '**PocketPal AI is the best all-around pick for most Android users.** It supports the full GGUF ecosystem, integrates with Hugging Face for model downloads, handles Android storage correctly, and has the most polished mobile-native UI among the six apps.',
           '**Ollama via Termux puts the full Ollama ecosystem and an OpenAI-compatible local API on Android.** It is not the only app here with a local API (Mobile LM Server and On Device LLM list one too), but it is the route with the whole Ollama model library and tool use.',
           '**Tensor G5 (Pixel 9 Pro) does not expose its NPU to third-party apps.** All six apps run CPU-only on Pixel 9 Pro, delivering 10–18 tok/sec on Phi-4 Mini — slower than the equivalent Snapdragon 8 Elite result.',
@@ -156,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MLC Chat leads Android local LLM speed in 2026 thanks to Snapdragon Hexagon NPU support, reaching ~22 tok/sec on Phi-4 Mini and ~40 tok/sec on Qwen3 1.7B on the Galaxy S25 Ultra — 2–3× faster than CPU-only alternatives on the same hardware.',
+            text: 'In our S25 Ultra test, MLC Chat led Android local LLM speed thanks to Snapdragon Hexagon NPU support, reaching ~22 tok/sec on Phi-4 Mini and ~40 tok/sec on Qwen3 1.7B on the Galaxy S25 Ultra — 2–3× faster than CPU-only alternatives on the same hardware — but its Android APK has had no update since 26 September 2024.',
           },
         ],
         columns: ['App', 'Tokens/sec (S25 Ultra, Phi-4 Mini)', 'NPU support', 'Best for'],
@@ -322,7 +322,7 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Warning: the MLC Chat app has had no update since 27 September 2024 (more than 3 months), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.** **MLC Chat (Machine Learning Compilation Chat) is the fastest Android local LLM app for Snapdragon 8 Elite devices in 2026.** Developed by the MLC AI team, it compiles models using the MLCC framework which directly addresses the Snapdragon Hexagon NPU — an optimization path unavailable to apps using llama.cpp or generic Vulkan backends.',
+          '**⚠️ Warning: the MLC Chat app has had no update since 26 September 2024 (more than a year ago), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.** **MLC Chat (Machine Learning Compilation Chat) was the fastest Android local LLM app in our Snapdragon 8 Elite test.** Developed by the MLC AI team, it compiles models using the MLCC framework which directly addresses the Snapdragon Hexagon NPU — an optimization path unavailable to apps using llama.cpp or generic Vulkan backends.',
         items: [
           '**Model library:** Curated — MLC Chat ships a set of pre-compiled models optimized for mobile (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). Custom model import is available but requires the MLC compile toolchain — not a casual one-tap process.',
           '**NPU utilization:** Verified Hexagon NPU support on Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Benchmarked at ~40 tok/sec for Qwen3 1.7B and ~22 tok/sec for Phi-4 Mini on the S25 Ultra — compared to ~12–16 tok/sec CPU-only on the same hardware.',
@@ -877,7 +877,7 @@ snippetBlocks: [
           },
           {
             q: 'Is MLC Chat the official app, and how do I avoid fake clones on the Play Store?',
-            a: 'The official MLC Chat app for Android comes from the MLC AI team as an APK linked in MLC\'s Android docs ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), with source at [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). The docs give no Google Play link, so do not assume a Play Store listing with this or a similar name is official. The app has had no update since 27 September 2024. For the apps in this guide that are on Google Play, check that the listed developer matches the project — PocketPal AI\'s source is at [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), and Maid\'s at [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
+            a: 'The official MLC Chat app for Android comes from the MLC AI team as an APK linked in MLC\'s Android docs ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), with source at [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). The docs give no Google Play link, so do not assume a Play Store listing with this or a similar name is official. The app has had no update since 26 September 2024. For the apps in this guide that are on Google Play, check that the listed developer matches the project — PocketPal AI\'s source is at [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), and Maid\'s at [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
           },
         ],
       },
@@ -935,7 +935,7 @@ snippetBlocks: [
     title: 'Beste lokale LLM-Apps für Android 2026: 6 Apps im Vergleich auf echten Telefonen',
     seoTitle: 'Lokale LLMs auf Android 2026: NPU-Speed, GGUF & Setup-Leitfaden',
     intro:
-      '**MLC Chat ist die schnellste Android-App für lokale LLMs 2026 — sie nutzt die Snapdragon Hexagon NPU auf dem Galaxy S25 Ultra und OnePlus 13, um ~40 Token/Sek. auf Qwen3 1,7B zu erreichen, im Vergleich zu 8–12 Token/Sek. für reine CPU-Apps auf derselben Hardware. PocketPal AI ist die beste ausgewogene App für die meisten Nutzer: sie unterstützt jedes GGUF-Modell, hat ein poliertes natives UI und handhabt Android-Speicher korrekt. Ollama via Termux ist der Power-User-Weg — das vollständige Ollama-Ökosystem (alle Modelle, OpenAI-kompatibler API, Tool Use) auf Ihrem Telefon, auf Kosten einer Terminal-Einrichtung. Maid ist die puristische Open-Source-Wahl: über F-Droid verteilt, vollständig offline, keine Play Store-Abhängigkeit und direkter GGUF-Import. Layla ist die anfängerfreundliche Option mit kuratierter Modellauswahl. Private AI richtet sich an datenschutzbewusste Nutzer und hält die Einrichtung einfach und untechnisch. Android-Benutzer haben einen kritischen Vorteil gegenüber dem iPhone: Sideloading, Termux und die Möglichkeit, Apps von F-Droid zu installieren, geben Zugang zu Tools, die auf iOS einfach nicht verfügbar sind.** Sechs Android-Apps führen große Sprachmodelle 2026 vollständig offline aus: MLC Chat, Maid, Layla, Ollama via Termux, Private AI und PocketPal AI. Sie unterscheiden sich in NPU-Nutzung, Modellbibliotheksbreite und Android-Integration — und die beste Wahl hängt davon ab, ob Sie Geschwindigkeit wünschen (MLC Chat mit Hexagon NPU), maximale Modellflexibilität (Ollama via Termux) oder ein poliertes natives UI (Layla oder PocketPal AI). Dieser Leitfaden vergleicht alle sechs auf dem Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) und OnePlus 13 (Snapdragon 8 Elite) und behandelt Snapdragon Hexagon NPU vs. MediaTek APU vs. Tensor G5 Inferenz, Android-Fragmentierungsrealitäten und wie jede App Speicher, Hintergrundlimits und das Android Share Sheet handhabt. MemoryAI wurde nach dem Hauptvergleich ergänzt und nicht gemessen. Laria, Mobile LM Server und On Device LLM wurden später ergänzt und ebenfalls nicht gemessen.',
+      '**In unserem Test auf dem Galaxy S25 Ultra war MLC Chat die schnellste Android-App für lokale LLMs — sie nutzt die Snapdragon Hexagon NPU auf dem Galaxy S25 Ultra und OnePlus 13, um ~40 Token/Sek. auf Qwen3 1,7B zu erreichen, im Vergleich zu 8–12 Token/Sek. für reine CPU-Apps auf derselben Hardware. Das Android-APK hat seit dem 26. September 2024 kein Update erhalten; betrachten Sie MLC Chat daher als Tempo-Wahl, nicht als Allrounder. PocketPal AI ist die beste ausgewogene App für die meisten Nutzer: sie unterstützt jedes GGUF-Modell, hat ein poliertes natives UI und handhabt Android-Speicher korrekt. Ollama via Termux ist der Power-User-Weg — das vollständige Ollama-Ökosystem (alle Modelle, OpenAI-kompatibler API, Tool Use) auf Ihrem Telefon, auf Kosten einer Terminal-Einrichtung. Maid ist die puristische Open-Source-Wahl: über F-Droid verteilt, vollständig offline, keine Play Store-Abhängigkeit und direkter GGUF-Import. Layla ist die anfängerfreundliche Option mit kuratierter Modellauswahl. Private AI richtet sich an datenschutzbewusste Nutzer und hält die Einrichtung einfach und untechnisch. Android-Benutzer haben einen kritischen Vorteil gegenüber dem iPhone: Sideloading, Termux und die Möglichkeit, Apps von F-Droid zu installieren, geben Zugang zu Tools, die auf iOS einfach nicht verfügbar sind.** Sechs Android-Apps führen große Sprachmodelle 2026 vollständig offline aus: MLC Chat, Maid, Layla, Ollama via Termux, Private AI und PocketPal AI. Sie unterscheiden sich in NPU-Nutzung, Modellbibliotheksbreite und Android-Integration — und die beste Wahl hängt davon ab, ob Sie Geschwindigkeit wünschen (MLC Chat mit Hexagon NPU), maximale Modellflexibilität (Ollama via Termux) oder ein poliertes natives UI (Layla oder PocketPal AI). Dieser Leitfaden vergleicht alle sechs auf dem Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) und OnePlus 13 (Snapdragon 8 Elite) und behandelt Snapdragon Hexagon NPU vs. MediaTek APU vs. Tensor G5 Inferenz, Android-Fragmentierungsrealitäten und wie jede App Speicher, Hintergrundlimits und das Android Share Sheet handhabt. MemoryAI wurde nach dem Hauptvergleich ergänzt und nicht gemessen. Laria, Mobile LM Server und On Device LLM wurden später ergänzt und ebenfalls nicht gemessen.',
     metaDescription:
       'Wie lokale LLMs wirklich auf Android laufen — Benchmarks auf S25 Ultra, Pixel 9 Pro, OnePlus 13. NPU-Geschwindigkeit, GGUF-Support, RAM-Limits. 6 Apps verglichen.',
     heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-de.webp',
@@ -972,14 +972,14 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Warnung: Die App MLC Chat hat seit dem 27. September 2024 (mehr als 3 Monate) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.**',
+      '**⚠️ Warnung: Die App MLC Chat hat seit dem 26. September 2024 (vor mehr als einem Jahr) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.**',
     quickAnswerTop: {
       de: {
         question: 'Welche App ist die beste zum Ausführen lokaler KI auf Android 2026?',
         answer:
-          'MLC Chat ist auf Snapdragon 8 Elite-Geräten (S25 Ultra, OnePlus 13) dank Hexagon NPU-Support am schnellsten — es erreicht ~40 Token/Sek. auf Qwen3 1,7B. PocketPal AI ist die beste Gesamtwahl für die meisten Nutzer: breiter GGUF-Support, poliertes UI und korrektes Android-Speicher-Handling. Ollama via Termux bietet das vollständige Ollama-Ökosystem einschließlich Tool Use und einem OpenAI-kompatiblen API. Auf dem Pixel 9 Pro (Tensor G5) ist NPU-Support für Drittanbieter-Apps begrenzt — MLC Chat und PocketPal AI laufen dort beide nur auf der CPU, und liefern ~12–18 Token/Sek. auf Phi-4 Mini.',
+          'In unseren Tests war MLC Chat auf Snapdragon 8 Elite-Geräten (S25 Ultra, OnePlus 13) dank Hexagon NPU-Support am schnellsten (~40 Token/Sek. auf Qwen3 1,7B), doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten. PocketPal AI ist die beste Gesamtwahl für die meisten Nutzer: breiter GGUF-Support, poliertes UI und korrektes Android-Speicher-Handling. Ollama via Termux bietet das vollständige Ollama-Ökosystem einschließlich Tool Use und einem OpenAI-kompatiblen API. Auf dem Pixel 9 Pro (Tensor G5) ist NPU-Support für Drittanbieter-Apps begrenzt — MLC Chat und PocketPal AI laufen dort beide nur auf der CPU, und liefern ~12–18 Token/Sek. auf Phi-4 Mini.',
         bullets: [
-          'MLC Chat — schnellste auf Snapdragon 8 Elite via Hexagon NPU: ~40 Token/Sek. (Qwen3 1,7B) auf Galaxy S25 Ultra. Nur als APK, seit dem 27. September 2024 ohne App-Update.',
+          'MLC Chat — in unserem Test die schnellste auf Snapdragon 8 Elite via Hexagon NPU: ~40 Token/Sek. (Qwen3 1,7B) auf Galaxy S25 Ultra. Nur als APK, seit dem 26. September 2024 ohne App-Update.',
           'PocketPal AI — beste insgesamt: GGUF-Support, poliertes UI, korrektes Android-Speicher-Handling, Hugging Face Integration.',
           'Ollama via Termux — beste für Power-User: vollständiges Ollama-Ökosystem, Tool Use, OpenAI-kompatibler API auf dem Gerät.',
           'Maid — beste Open-Source-Wahl: F-Droid-Verbreitung, keine Google Play-Abhängigkeit, direkter GGUF-Import via Dateimanager.',
@@ -1033,7 +1033,7 @@ snippetBlocks: [
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat ist der Geschwindigkeitsführer auf Snapdragon 8 Elite.** Die Hexagon NPU liefert ~40 Token/Sek. auf Qwen3 1,7B und ~22 Token/Sek. auf Phi-4 Mini auf dem Galaxy S25 Ultra — 3–4× schneller als reine CPU-Apps auf derselben Hardware.',
+          '**MLC Chat war in unserem Snapdragon-8-Elite-Test der Geschwindigkeitsführer.** Die Hexagon NPU liefert ~40 Token/Sek. auf Qwen3 1,7B und ~22 Token/Sek. auf Phi-4 Mini auf dem Galaxy S25 Ultra — 3–4× schneller als reine CPU-Apps auf derselben Hardware. Die App selbst hat seit dem 26. September 2024 kein Update erhalten.',
           '**PocketPal AI ist die beste Gesamtwahl für die meisten Android-Nutzer.** Sie unterstützt das vollständige GGUF-Ökosystem, integriert sich mit Hugging Face für Modelldownloads, handhabt Android-Speicher korrekt und hat das am meisten polierte mobile-native UI unter den sechs Apps.',
           '**Ollama via Termux bringt das vollständige Ollama-Ökosystem und eine OpenAI-kompatible lokale API auf Android.** Es ist nicht die einzige App hier mit lokaler API (auch Mobile LM Server und On Device LLM nennen eine), aber der Weg zur ganzen Ollama-Modellbibliothek und zu Tool Use.',
           '**Tensor G5 (Pixel 9 Pro) macht die NPU nicht für Drittanbieter-Apps verfügbar.** Alle sechs Apps laufen nur auf der CPU auf dem Pixel 9 Pro, mit 10–18 Token/Sek. auf Phi-4 Mini — langsamer als das äquivalente Snapdragon 8 Elite Ergebnis.',
@@ -1071,7 +1071,7 @@ snippetBlocks: [
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MLC Chat führt die Android-Geschwindigkeit für lokale LLMs 2026 an, dank Snapdragon Hexagon NPU-Support und erreicht ~22 Token/Sek. auf Phi-4 Mini und ~40 Token/Sek. auf Qwen3 1,7B auf dem Galaxy S25 Ultra — 2–3× schneller als reine CPU-Alternativen auf derselben Hardware.',
+            text: 'In unserem S25-Ultra-Test führte MLC Chat die Android-Geschwindigkeit für lokale LLMs an, dank Snapdragon Hexagon NPU-Support, und erreichte ~22 Token/Sek. auf Phi-4 Mini und ~40 Token/Sek. auf Qwen3 1,7B auf dem Galaxy S25 Ultra — 2–3× schneller als reine CPU-Alternativen auf derselben Hardware — doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten.',
           },
         ],
         columns: ['App', 'Token/Sek. (S25 Ultra, Phi-4 Mini)', 'NPU-Support', 'Am besten geeignet für'],
@@ -1237,7 +1237,7 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Warnung: Die App MLC Chat hat seit dem 27. September 2024 (mehr als 3 Monate) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.** **MLC Chat (Machine Learning Compilation Chat) ist die schnellste Android-App für lokale LLMs auf Snapdragon 8 Elite-Geräten 2026.** Entwickelt vom MLC AI-Team, kompiliert es Modelle mit dem MLCC-Framework, das direkt die Snapdragon Hexagon NPU adressiert — ein Optimierungspfad, der Apps mit llama.cpp oder generischen Vulkan-Backends nicht verfügbar ist.',
+          '**⚠️ Warnung: Die App MLC Chat hat seit dem 26. September 2024 (vor mehr als einem Jahr) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.** **MLC Chat (Machine Learning Compilation Chat) war in unserem Test auf Snapdragon 8 Elite-Geräten die schnellste Android-App für lokale LLMs.** Entwickelt vom MLC AI-Team, kompiliert es Modelle mit dem MLCC-Framework, das direkt die Snapdragon Hexagon NPU adressiert — ein Optimierungspfad, der Apps mit llama.cpp oder generischen Vulkan-Backends nicht verfügbar ist.',
         items: [
           '**Modellbibliothek:** Kuriert — MLC Chat wird mit einem Satz vorkompilierter Modelle ausgeliefert, optimiert für Mobilgeräte (Qwen3 1,7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). Der Import von benutzerdefinierten Modellen ist verfügbar, erfordert aber die MLC-Compile-Toolchain — nicht einfach ein Eintipper-Prozess.',
           '**NPU-Nutzung:** Verifizierter Hexagon NPU-Support auf Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Gemessen auf ~40 Token/Sek. für Qwen3 1,7B und ~22 Token/Sek. für Phi-4 Mini auf dem S25 Ultra — im Vergleich zu ~12–16 Token/Sek. nur auf CPU auf derselben Hardware.',
@@ -1800,7 +1800,7 @@ snippetBlocks: [
           },
           {
             q: 'Ist MLC Chat die offizielle App, und wie erkenne ich gefälschte Klone im Play Store?',
-            a: 'Die offizielle MLC-Chat-App für Android kommt vom MLC-AI-Team als APK, das in der Android-Dokumentation von MLC verlinkt ist ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)); der Quellcode liegt unter [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). Die Dokumentation nennt keinen Google-Play-Link, gehen Sie also nicht davon aus, dass ein Play-Store-Eintrag mit diesem oder ähnlichem Namen offiziell ist. Die App hat seit dem 27. September 2024 kein Update erhalten. Prüfen Sie bei den Apps dieses Leitfadens, die bei Google Play liegen, ob der angezeigte Entwickler zum Projekt passt — der Quellcode von PocketPal AI liegt unter [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), der von Maid unter [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
+            a: 'Die offizielle MLC-Chat-App für Android kommt vom MLC-AI-Team als APK, das in der Android-Dokumentation von MLC verlinkt ist ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)); der Quellcode liegt unter [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). Die Dokumentation nennt keinen Google-Play-Link, gehen Sie also nicht davon aus, dass ein Play-Store-Eintrag mit diesem oder ähnlichem Namen offiziell ist. Die App hat seit dem 26. September 2024 kein Update erhalten. Prüfen Sie bei den Apps dieses Leitfadens, die bei Google Play liegen, ob der angezeigte Entwickler zum Projekt passt — der Quellcode von PocketPal AI liegt unter [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), der von Maid unter [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
           },
         ],
       },
@@ -1873,7 +1873,7 @@ snippetBlocks: [
     title: 'Meilleures applications LLM locales pour Android en 2026 : 6 applications testées sur de vrais téléphones',
     seoTitle: 'LLMs Locaux sur Android 2026 : Performance NPU & Configuration',
     intro:
-      '**MLC Chat est l\'application IA locale la plus rapide d\'Android en 2026 — elle utilise le NPU Hexagon Snapdragon sur le Galaxy S25 Ultra et OnePlus 13 pour atteindre ~40 tokens/sec sur Qwen3 1.7B, contre 8–12 tokens/sec pour les applications CPU seul sur le même matériel. PocketPal AI est le meilleur choix équilibré pour la plupart des utilisateurs : il supporte n\'importe quel modèle GGUF, possède une interface utilisateur native soignée et gère correctement le stockage Android. Ollama via Termux est la solution pour les utilisateurs avancés — l\'écosystème complet Ollama (tous les modèles, API compatible OpenAI, utilisation d\'outils) sur votre téléphone, au prix d\'une configuration terminal. Maid est le choix puriste open-source : distribué via F-Droid, entièrement hors ligne, pas de dépendance Play Store et importation GGUF directe. Layla est l\'option conviviale pour débutants avec une sélection de modèles curés. Private AI vise les utilisateurs soucieux de confidentialité, avec une configuration simple et non technique. Les utilisateurs Android ont un avantage critique sur iPhone : le sideloading, Termux et la capacité à installer depuis F-Droid donnent accès à des outils simplement indisponibles sur iOS.** Six applications Android exécutent des modèles de langage volumineux entièrement hors ligne en 2026 : MLC Chat, Maid, Layla, Ollama via Termux, Private AI et PocketPal AI. Elles diffèrent par l\'utilisation du NPU, la portée de la bibliothèque de modèles et l\'intégration Android — et le meilleur choix dépend de votre priorité : la vitesse (MLC Chat avec NPU Hexagon), la flexibilité maximale (Ollama via Termux) ou une interface utilisateur native soignée (Layla ou PocketPal AI). Ce guide compare les six applications sur le Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) et OnePlus 13 (Snapdragon 8 Elite), couvrant l\'inférence Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5, les réalités de la fragmentation Android et la façon dont chaque application gère le stockage, les limites d\'arrière-plan et la feuille de partage Android. MemoryAI a été ajoutée après la comparaison principale et n\'a pas été mesurée. Laria, Mobile LM Server et On Device LLM ont été ajoutées plus tard et n\'ont pas non plus été mesurées.',
+      '**Lors de notre test sur le Galaxy S25 Ultra, MLC Chat était l\'application IA locale la plus rapide d\'Android — elle utilise le NPU Hexagon Snapdragon sur le Galaxy S25 Ultra et OnePlus 13 pour atteindre ~40 tokens/sec sur Qwen3 1.7B, contre 8–12 tokens/sec pour les applications CPU seul sur le même matériel. Son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024 : considérez-la comme un choix de vitesse plutôt que comme une application polyvalente. PocketPal AI est le meilleur choix équilibré pour la plupart des utilisateurs : il supporte n\'importe quel modèle GGUF, possède une interface utilisateur native soignée et gère correctement le stockage Android. Ollama via Termux est la solution pour les utilisateurs avancés — l\'écosystème complet Ollama (tous les modèles, API compatible OpenAI, utilisation d\'outils) sur votre téléphone, au prix d\'une configuration terminal. Maid est le choix puriste open-source : distribué via F-Droid, entièrement hors ligne, pas de dépendance Play Store et importation GGUF directe. Layla est l\'option conviviale pour débutants avec une sélection de modèles curés. Private AI vise les utilisateurs soucieux de confidentialité, avec une configuration simple et non technique. Les utilisateurs Android ont un avantage critique sur iPhone : le sideloading, Termux et la capacité à installer depuis F-Droid donnent accès à des outils simplement indisponibles sur iOS.** Six applications Android exécutent des modèles de langage volumineux entièrement hors ligne en 2026 : MLC Chat, Maid, Layla, Ollama via Termux, Private AI et PocketPal AI. Elles diffèrent par l\'utilisation du NPU, la portée de la bibliothèque de modèles et l\'intégration Android — et le meilleur choix dépend de votre priorité : la vitesse (MLC Chat avec NPU Hexagon), la flexibilité maximale (Ollama via Termux) ou une interface utilisateur native soignée (Layla ou PocketPal AI). Ce guide compare les six applications sur le Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) et OnePlus 13 (Snapdragon 8 Elite), couvrant l\'inférence Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5, les réalités de la fragmentation Android et la façon dont chaque application gère le stockage, les limites d\'arrière-plan et la feuille de partage Android. MemoryAI a été ajoutée après la comparaison principale et n\'a pas été mesurée. Laria, Mobile LM Server et On Device LLM ont été ajoutées plus tard et n\'ont pas non plus été mesurées.',
     metaDescription:
       'Comment les LLMs locaux fonctionnent sur Android 2026 — benchmarks sur S25 Ultra, Pixel 9 Pro, OnePlus 13. Vitesses NPU, support GGUF, limites RAM. 6 apps comparées.',
     heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-fr.webp',
@@ -1910,14 +1910,14 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 27 septembre 2024 (plus de 3 mois) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.**',
+      '**⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 26 septembre 2024 (il y a plus d’un an) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.**',
     quickAnswerTop: {
       fr: {
         question: 'Quelle est la meilleure application pour exécuter l\'IA locale sur Android en 2026 ?',
         answer:
-          'MLC Chat est le plus rapide sur les appareils Snapdragon 8 Elite (S25 Ultra, OnePlus 13) grâce au support NPU Hexagon — atteignant ~40 tokens/sec sur Qwen3 1.7B. PocketPal AI est le meilleur choix global pour la plupart des utilisateurs : support GGUF large, interface soignée et gestion correcte du stockage Android. Ollama via Termux offre l\'écosystème Ollama complet incluant l\'utilisation d\'outils et une API compatible OpenAI. Sur Pixel 9 Pro (Tensor G5), le support NPU est limité pour les applications tierces — MLC Chat et PocketPal AI y fonctionnent tous deux en CPU seul, livrant ~12–18 tokens/sec sur Phi-4 Mini.',
+          'Lors de nos tests, MLC Chat était le plus rapide sur les appareils Snapdragon 8 Elite (S25 Ultra, OnePlus 13) grâce au support NPU Hexagon (~40 tokens/sec sur Qwen3 1.7B), mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024. PocketPal AI est le meilleur choix global pour la plupart des utilisateurs : support GGUF large, interface soignée et gestion correcte du stockage Android. Ollama via Termux offre l\'écosystème Ollama complet incluant l\'utilisation d\'outils et une API compatible OpenAI. Sur Pixel 9 Pro (Tensor G5), le support NPU est limité pour les applications tierces — MLC Chat et PocketPal AI y fonctionnent tous deux en CPU seul, livrant ~12–18 tokens/sec sur Phi-4 Mini.',
         bullets: [
-          'MLC Chat — le plus rapide sur Snapdragon 8 Elite via NPU Hexagon : ~40 tok/sec (Qwen3 1.7B) sur Galaxy S25 Ultra. En APK uniquement, sans mise à jour de l’application depuis le 27 septembre 2024.',
+          'MLC Chat — le plus rapide lors de notre test sur Snapdragon 8 Elite via NPU Hexagon : ~40 tok/sec (Qwen3 1.7B) sur Galaxy S25 Ultra. En APK uniquement, sans mise à jour de l’application depuis le 26 septembre 2024.',
           'PocketPal AI — le meilleur global : support GGUF, interface soignée, gestion correcte du stockage Android, intégration Hugging Face.',
           'Ollama via Termux — meilleur pour utilisateurs avancés : écosystème Ollama complet, utilisation d\'outils, API compatible OpenAI sur l\'appareil.',
           'Maid — meilleur choix open-source : distribution F-Droid, pas de dépendance Google Play, importation GGUF directe via gestionnaire de fichiers.',
@@ -1971,7 +1971,7 @@ snippetBlocks: [
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat est le leader en vitesse sur Snapdragon 8 Elite.** Le NPU Hexagon livre ~40 tokens/sec sur Qwen3 1.7B et ~22 tokens/sec sur Phi-4 Mini sur le Galaxy S25 Ultra — 3–4× plus rapide que les applications CPU seul sur le même matériel.',
+          '**MLC Chat était le leader en vitesse lors de notre test sur Snapdragon 8 Elite.** Le NPU Hexagon livre ~40 tokens/sec sur Qwen3 1.7B et ~22 tokens/sec sur Phi-4 Mini sur le Galaxy S25 Ultra — 3–4× plus rapide que les applications CPU seul sur le même matériel. L’application elle-même n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
           '**PocketPal AI est le meilleur choix global pour la plupart des utilisateurs Android.** Il supporte l\'écosystème GGUF complet, s\'intègre avec Hugging Face pour les téléchargements de modèles, gère correctement le stockage Android et possède l\'interface utilisateur native la plus soignée parmi les six applications.',
           '**Ollama via Termux apporte sur Android l\'écosystème Ollama complet et une API locale compatible OpenAI.** Ce n\'est pas la seule application ici à proposer une API locale (Mobile LM Server et On Device LLM en annoncent aussi une), mais c\'est la voie vers toute la bibliothèque de modèles Ollama et l\'utilisation d\'outils.',
           '**Tensor G5 (Pixel 9 Pro) n\'expose pas son NPU aux applications tierces.** Les six applications s\'exécutent en CPU seul sur Pixel 9 Pro, livrant 10–18 tokens/sec sur Phi-4 Mini — plus lent que le résultat Snapdragon 8 Elite équivalent.',
@@ -2009,7 +2009,7 @@ snippetBlocks: [
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MLC Chat mène la vitesse IA locale sur Android en 2026 grâce au support NPU Hexagon Snapdragon, atteignant ~22 tokens/sec sur Phi-4 Mini et ~40 tokens/sec sur Qwen3 1.7B sur le Galaxy S25 Ultra — 2–3× plus rapide que les alternatives CPU seul sur le même matériel.',
+            text: 'Lors de notre test sur le Galaxy S25 Ultra, MLC Chat menait la vitesse IA locale sur Android grâce au support NPU Hexagon Snapdragon, atteignant ~22 tokens/sec sur Phi-4 Mini et ~40 tokens/sec sur Qwen3 1.7B sur le Galaxy S25 Ultra — 2–3× plus rapide que les alternatives CPU seul sur le même matériel — mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
           },
         ],
         columns: ['Application', 'Tokens/sec (S25 Ultra, Phi-4 Mini)', 'Support NPU', 'Meilleur pour'],
@@ -2175,7 +2175,7 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 27 septembre 2024 (plus de 3 mois) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.** **MLC Chat (Machine Learning Compilation Chat) est l\'application IA locale la plus rapide sur les appareils Snapdragon 8 Elite en 2026.** Développée par l\'équipe MLC AI, elle compile les modèles en utilisant le framework MLCC qui adresse directement le NPU Hexagon Snapdragon — un chemin d\'optimisation indisponible aux applications utilisant llama.cpp ou des backends Vulkan génériques.',
+          '**⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 26 septembre 2024 (il y a plus d’un an) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.** **MLC Chat (Machine Learning Compilation Chat) était l\'application IA locale la plus rapide lors de notre test sur Snapdragon 8 Elite.** Développée par l\'équipe MLC AI, elle compile les modèles en utilisant le framework MLCC qui adresse directement le NPU Hexagon Snapdragon — un chemin d\'optimisation indisponible aux applications utilisant llama.cpp ou des backends Vulkan génériques.',
         items: [
           '**Bibliothèque de modèles :** Curée — MLC Chat est livré avec un ensemble de modèles pré-compilés optimisés pour mobile (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). L\'importation de modèles personnalisés est disponible mais requiert la toolchain de compilation MLC — pas un processus simple d\'un clic.',
           '**Utilisation du NPU :** Support NPU Hexagon vérifié sur Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Évalué à ~40 tokens/sec pour Qwen3 1.7B et ~22 tokens/sec pour Phi-4 Mini sur le S25 Ultra — comparé à ~12–16 tokens/sec CPU seul sur le même matériel.',
@@ -2734,7 +2734,7 @@ snippetBlocks: [
           },
           {
             q: 'MLC Chat est-elle l\'application officielle, et comment éviter les faux clones sur le Play Store ?',
-            a: 'L’application officielle MLC Chat pour Android vient de l’équipe MLC AI sous forme d’APK, lié dans la documentation Android de MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), avec le code source sur [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). La documentation ne donne aucun lien Google Play : ne supposez donc pas qu’une fiche Play Store portant ce nom ou un nom proche est officielle. L’application n’a reçu aucune mise à jour depuis le 27 septembre 2024. Pour les applications de ce guide présentes sur Google Play, vérifiez que le développeur affiché correspond au projet — le code source de PocketPal AI se trouve sur [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), celui de Maid sur [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
+            a: 'L’application officielle MLC Chat pour Android vient de l’équipe MLC AI sous forme d’APK, lié dans la documentation Android de MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), avec le code source sur [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). La documentation ne donne aucun lien Google Play : ne supposez donc pas qu’une fiche Play Store portant ce nom ou un nom proche est officielle. L’application n’a reçu aucune mise à jour depuis le 26 septembre 2024. Pour les applications de ce guide présentes sur Google Play, vérifiez que le développeur affiché correspond au projet — le code source de PocketPal AI se trouve sur [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), celui de Maid sur [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
           },
         ],
       },
@@ -2792,7 +2792,7 @@ snippetBlocks: [
     title: '2026年 Android用ローカルLLMアプリの最良 : 6つのアプリ実機比較',
     seoTitle: 'スマホでローカルLLM 2026年：Android最速アプリ',
     intro:
-      '**MLC Chat は 2026 年の Android ローカルLLM アプリで最速です—Galaxy S25 Ultra と OnePlus 13 の Snapdragon Hexagon NPU を利用して Qwen3 1.7B で ~40 tokens/sec に達し、同じハードウェアの CPU のみのアプリの 8–12 tokens/sec と比較できます。PocketPal AI はほとんどのユーザーにとって最適なバランス型アプリです：すべての GGUF モデルをサポートし、ポーランド済みネイティブ UI、Android ストレージを正しく処理します。Ollama via Termux はパワーユーザー向けのパス—完全な Ollama エコシステム（すべてのモデル、OpenAI 互換 API、ツール利用）をあなたのフォンで、端末セットアップのコストで実現します。Maid は open-source の厳格な選択肢：F-Droid 経由で配布、完全にオフライン、Google Play 依存なし、GGUF 直接インポート。Layla は初心者向けのキュレーションされたモデル選択肢。Private AI はプライバシー重視ユーザー向けで、セットアップはシンプルです。Android ユーザーは iPhone と比較して重要な利点を持っています：サイドローディング、Termux、F-Droid からのインストール能力は iOS で単に利用できないツールへのアクセスを可能にします。2026年、6つの Android アプリがローカル言語モデルを完全にオフラインで実行しています：MLC Chat、Maid、Layla、Ollama via Termux、Private AI、PocketPal AI。これらは NPU 利用、モデルライブラリの幅、Android 統合で異なります—最適な選択は、速度（MLC Chat with Hexagon NPU）、最大のモデル柔軟性（Ollama via Termux）、またはポーランド済みネイティブ UI（Layla または PocketPal AI）のどちらを優先するかによります。本ガイドは Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G5）、OnePlus 13（Snapdragon 8 Elite）での 6 つのアプリを比較し、Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5 推論、Android 断片化の現実、各アプリがストレージ、バックグラウンド制限、Android シェアシートをどう処理するかをカバーしています。MemoryAIは主な比較の後に追加したもので、計測はしていません。Laria、Mobile LM Server、On Device LLMは後から追加したもので、これらも計測していません。',
+      '**当サイトのテストでは、MLC Chat が Android ローカルLLM アプリで最速でした—Galaxy S25 Ultra と OnePlus 13 の Snapdragon Hexagon NPU を利用して Qwen3 1.7B で ~40 tokens/sec に達し、同じハードウェアの CPU のみのアプリの 8–12 tokens/sec と比較できます。ただし Android 用 APK は 2024年9月26日以降更新されていないため、万能型ではなく速度重視の選択肢と考えてください。PocketPal AI はほとんどのユーザーにとって最適なバランス型アプリです：すべての GGUF モデルをサポートし、ポーランド済みネイティブ UI、Android ストレージを正しく処理します。Ollama via Termux はパワーユーザー向けのパス—完全な Ollama エコシステム（すべてのモデル、OpenAI 互換 API、ツール利用）をあなたのフォンで、端末セットアップのコストで実現します。Maid は open-source の厳格な選択肢：F-Droid 経由で配布、完全にオフライン、Google Play 依存なし、GGUF 直接インポート。Layla は初心者向けのキュレーションされたモデル選択肢。Private AI はプライバシー重視ユーザー向けで、セットアップはシンプルです。Android ユーザーは iPhone と比較して重要な利点を持っています：サイドローディング、Termux、F-Droid からのインストール能力は iOS で単に利用できないツールへのアクセスを可能にします。2026年、6つの Android アプリがローカル言語モデルを完全にオフラインで実行しています：MLC Chat、Maid、Layla、Ollama via Termux、Private AI、PocketPal AI。これらは NPU 利用、モデルライブラリの幅、Android 統合で異なります—最適な選択は、速度（MLC Chat with Hexagon NPU）、最大のモデル柔軟性（Ollama via Termux）、またはポーランド済みネイティブ UI（Layla または PocketPal AI）のどちらを優先するかによります。本ガイドは Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G5）、OnePlus 13（Snapdragon 8 Elite）での 6 つのアプリを比較し、Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5 推論、Android 断片化の現実、各アプリがストレージ、バックグラウンド制限、Android シェアシートをどう処理するかをカバーしています。MemoryAIは主な比較の後に追加したもので、計測はしていません。Laria、Mobile LM Server、On Device LLMは後から追加したもので、これらも計測していません。',
     metaDescription:
       'スマホでローカル LLM を動かす 2026年 — S25 Ultra、Pixel 9 Pro、OnePlus 13 の実機ベンチマーク。NPU 速度、GGUF 対応、RAM 制限、おすすめアプリ 6 本と使い方を比較。',
     heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-ja.webp',
@@ -2829,14 +2829,14 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ 警告：MLC Chatアプリは2024年9月27日以降（3か月以上）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。**',
+      '**⚠️ 警告：MLC Chatアプリは2024年9月26日以降（1年以上前）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。**',
     quickAnswerTop: {
       ja: {
         question: '2026年 Android でローカルAIを実行するのに最適なアプリは？',
         answer:
-          'MLC Chat は Snapdragon 8 Elite デバイス（S25 Ultra、OnePlus 13）上で Hexagon NPU サポートのおかげで最速です—Qwen3 1.7B で ~40 tokens/sec に達し。PocketPal AI はほとんどのユーザーにとって最適な全体選択肢です：広い GGUF サポート、ポーランド済み UI、正しい Android ストレージハンドリング。Ollama via Termux はツール利用を含むすべての Ollama エコシステムと OpenAI 互換 API を提供します。Pixel 9 Pro（Tensor G5）では、サードパーティアプリに対する NPU サポートは限定的です—MLC Chat と PocketPal AI の両方が CPU のみで実行でき、Phi-4 Mini で ~12–18 tokens/sec を提供します。',
+          '当サイトのテストでは、MLC Chat は Snapdragon 8 Elite デバイス（S25 Ultra、OnePlus 13）上で Hexagon NPU サポートのおかげで最速でした（Qwen3 1.7B で ~40 tokens/sec）。ただし Android 用 APK は 2024年9月26日以降更新されていません。PocketPal AI はほとんどのユーザーにとって最適な全体選択肢です：広い GGUF サポート、ポーランド済み UI、正しい Android ストレージハンドリング。Ollama via Termux はツール利用を含むすべての Ollama エコシステムと OpenAI 互換 API を提供します。Pixel 9 Pro（Tensor G5）では、サードパーティアプリに対する NPU サポートは限定的です—MLC Chat と PocketPal AI の両方が CPU のみで実行でき、Phi-4 Mini で ~12–18 tokens/sec を提供します。',
         bullets: [
-          'MLC Chat — Snapdragon 8 Elite で Hexagon NPU 経由で最速：Galaxy S25 Ultra で ~40 tok/sec（Qwen3 1.7B）。APKのみの配布で、アプリは2024年9月27日以降更新がありません。',
+          'MLC Chat — 当サイトのテストで Snapdragon 8 Elite の Hexagon NPU 経由で最速：Galaxy S25 Ultra で ~40 tok/sec（Qwen3 1.7B）。APKのみの配布で、アプリは2024年9月26日以降更新がありません。',
           'PocketPal AI — 全体で最良：GGUF サポート、ポーランド済み UI、正しい Android ストレージハンドリング、Hugging Face 統合。',
           'Ollama via Termux — パワーユーザー向け最良：完全な Ollama エコシステム、ツール利用、デバイス上の OpenAI 互換 API。',
           'Maid — open-source 選択肢として最良：F-Droid 配布、Google Play 依存なし、ファイルマネージャーからの GGUF 直接インポート。',
@@ -2890,7 +2890,7 @@ snippetBlocks: [
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat は Snapdragon 8 Elite の速度リーダーです。** Hexagon NPU は Galaxy S25 Ultra 上の Qwen3 1.7B で ~40 tokens/sec と Phi-4 Mini で ~22 tokens/sec を提供します—同じハードウェアの CPU のみのアプリの 3–4 倍速いです。',
+          '**MLC Chat は、当サイトの Snapdragon 8 Elite テストで速度リーダーでした。** Hexagon NPU は Galaxy S25 Ultra 上の Qwen3 1.7B で ~40 tokens/sec と Phi-4 Mini で ~22 tokens/sec を提供します—同じハードウェアの CPU のみのアプリの 3–4 倍速いです。アプリ自体は2024年9月26日以降更新がありません。',
           '**PocketPal AI はほとんどの Android ユーザーにとって最良の全体選択肢です。** 完全な GGUF エコシステムをサポートし、Hugging Face 統合、Android ストレージを正しく処理、6 つのアプリ中で最もポーランド済みなモバイルネイティブ UI を持ちます。',
           '**Ollama via Termux は、Ollama の全エコシステムと OpenAI 互換のローカル API を Android にもたらします。** ローカル API を持つアプリはこれだけではありません（Mobile LM Server と On Device LLM も掲げています）が、Ollama の全モデルライブラリとツール利用を使える方法です。',
           '**Tensor G5（Pixel 9 Pro）はサードパーティアプリに NPU を公開しません。** 6 つすべてのアプリは Pixel 9 Pro 上で CPU のみで実行し、Phi-4 Mini で 10–18 tokens/sec を提供します—同等の Snapdragon 8 Elite 結果より遅いです。',
@@ -2928,7 +2928,7 @@ snippetBlocks: [
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MLC Chat は Snapdragon Hexagon NPU サポートのおかげで 2026 年 Android ローカル LLM 速度をリード、Galaxy S25 Ultra 上で Phi-4 Mini で ~22 tokens/sec と Qwen3 1.7B で ~40 tokens/sec に達します—同じハードウェアの CPU のみの代替案より 2–3 倍高速。',
+            text: '当サイトの S25 Ultra テストでは、MLC Chat は Snapdragon Hexagon NPU サポートのおかげで Android ローカル LLM の速度をリードし、Galaxy S25 Ultra 上で Phi-4 Mini で ~22 tokens/sec と Qwen3 1.7B で ~40 tokens/sec に達しました—同じハードウェアの CPU のみの代替案より 2–3 倍高速でしたが、Android 用 APK は 2024年9月26日以降更新されていません。',
           },
         ],
         columns: ['アプリ', 'トークン/秒（S25 Ultra、Phi-4 Mini）', 'NPU対応', '最適用途'],
@@ -3094,7 +3094,7 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ 警告：MLC Chatアプリは2024年9月27日以降（3か月以上）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。** **MLC Chat（Machine Learning Compilation Chat）は 2026 年 Snapdragon 8 Elite デバイス上でローカル LLM 向け最速 Android アプリです。** MLC AI チームにより開発、MLCC フレームワークを使用してモデルを編集—Snapdragon Hexagon NPU を直接アドレスする最適化パス llama.cpp または汎用 Vulkan バックエンドを使用するアプリには利用不可。',
+          '**⚠️ 警告：MLC Chatアプリは2024年9月26日以降（1年以上前）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。** **MLC Chat（Machine Learning Compilation Chat）は、当サイトの Snapdragon 8 Elite テストでローカル LLM 向け最速の Android アプリでした。** MLC AI チームにより開発、MLCC フレームワークを使用してモデルを編集—Snapdragon Hexagon NPU を直接アドレスする最適化パス llama.cpp または汎用 Vulkan バックエンドを使用するアプリには利用不可。',
         items: [
           '**モデルライブラリ：** キュレーション済み—MLC Chat はモバイル向けに最適化された事前編集モデルセット（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B、Llama 3.2 1B）でシップされます。カスタムモデルインポートは可能ですが MLC コンパイルツールチェーンが必要—単純なワンクリックプロセスではありません。',
           '**NPU 利用：** Snapdragon 8 Elite（Galaxy S25 Ultra、OnePlus 13）上で検証済み Hexagon NPU サポート。S25 Ultra 上の Qwen3 1.7B で ~40 tokens/sec と Phi-4 Mini で ~22 tokens/sec でベンチマーク—同じハードウェアの CPU のみで比較して ~12–16 tokens/sec。',
@@ -3653,7 +3653,7 @@ snippetBlocks: [
           },
           {
             q: 'MLC Chat は公式アプリですか? Play Store の偽クローンはどう見分けますか?',
-            a: 'Android 向けの公式 MLC Chat アプリは、MLC AI チームが MLC の Android ドキュメント（[llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)）で APK として配布しており、ソースコードは [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) にあります。ドキュメントに Google Play のリンクはないため、同じ名前や似た名前の Play Store 掲載を公式とみなさないでください。このアプリは 2024年9月27日以降更新がありません。本ガイドのうち Google Play にあるアプリは、表示されている開発者がプロジェクトと一致しているか確認してください——PocketPal AI のソースコードは [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)、Maid のソースコードは [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid) にあります。',
+            a: 'Android 向けの公式 MLC Chat アプリは、MLC AI チームが MLC の Android ドキュメント（[llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)）で APK として配布しており、ソースコードは [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) にあります。ドキュメントに Google Play のリンクはないため、同じ名前や似た名前の Play Store 掲載を公式とみなさないでください。このアプリは 2024年9月26日以降更新がありません。本ガイドのうち Google Play にあるアプリは、表示されている開発者がプロジェクトと一致しているか確認してください——PocketPal AI のソースコードは [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)、Maid のソースコードは [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid) にあります。',
           },
             { q: 'スマホでローカルLLMを動かすのにおすすめのアプリは？', a: 'MLC Chat が最速です。Galaxy S25 Ultra や OnePlus 13 の Snapdragon Hexagon NPU を使い、Qwen3 1.7B で 約 40 tokens/sec に達します。ただし多くの人には PocketPal AI のほうが扱いやすく、使い方も簡単で、対応モデルの幅が広いためバランスが取れています。どちらもスマホ内で完結し、通信を切っても動作します。スマホのローカル AI とローカル LLM は同じものを指します。' },
         ],
@@ -3727,7 +3727,7 @@ snippetBlocks: [
     title: '2026年安卓最佳本地LLM应用：6款应用真机对比',
     seoTitle: 'Android 本地 LLM 运行 2026：速度、NPU 与配置深度指南',
     intro:
-      '**MLC Chat 是2026年最快的安卓本地LLM应用——它在 Galaxy S25 Ultra 和 OnePlus 13 上借助 Snapdragon Hexagon NPU，运行 Qwen3 1.7B 可达约40 token/秒，而同一设备上仅用 CPU 的应用只有8–12 token/秒。PocketPal AI 是多数用户的最佳均衡之选：支持任意 GGUF 模型，原生界面完善，并能正确处理安卓存储。Ollama via Termux 是高级用户路线——在手机上获得完整的 Ollama 生态（全部模型、兼容 OpenAI 的 API、工具调用），代价是需要终端配置。Maid 是开源纯粹主义者的选择：通过 F-Droid 分发、完全离线、不依赖 Play Store，可直接导入 GGUF。Layla 是对初学者友好的选项，提供精选模型。Private AI 面向重视隐私的用户，配置简单、无需技术背景。与 iPhone 相比，安卓用户有一项关键优势：侧载、Termux 和 F-Droid 安装让您能用到 iOS 上根本没有的工具。 本页列出的应用并非全部免费（Laria 是付费应用），多数模型是在手机上运行的开放权重模型；部分应用还可以连接云端服务。2026年有6款安卓应用可以完全离线运行大型语言模型：MLC Chat、Maid、Layla、Ollama via Termux、Private AI 和 PocketPal AI。它们在 NPU 利用率、模型库广度和安卓系统集成方面各不相同——最佳选择取决于您更看重速度（MLC Chat 搭配 Hexagon NPU）、最大的模型灵活性（Ollama via Termux），还是精致的原生界面（Layla 或 PocketPal AI）。本指南在 Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G5）和 OnePlus 13（Snapdragon 8 Elite）上对这6款应用逐一对比，涵盖 Snapdragon Hexagon NPU、MediaTek APU 与 Tensor G5 的推理差异、安卓碎片化的现实，以及每款应用如何处理存储、后台限制和安卓分享菜单。MemoryAI 是在主要对比之后加入的,未做实测。Laria、Mobile LM Server 和 On Device LLM 是后来加入的,同样未做实测。',
+      '**在我们的 Galaxy S25 Ultra 测试中，MLC Chat 是最快的安卓本地LLM应用——它在 Galaxy S25 Ultra 和 OnePlus 13 上借助 Snapdragon Hexagon NPU，运行 Qwen3 1.7B 可达约40 token/秒，而同一设备上仅用 CPU 的应用只有8–12 token/秒。不过它的安卓 APK 自2024年9月26日起未更新，更适合当作追求速度的选择，而不是全能之选。PocketPal AI 是多数用户的最佳均衡之选：支持任意 GGUF 模型，原生界面完善，并能正确处理安卓存储。Ollama via Termux 是高级用户路线——在手机上获得完整的 Ollama 生态（全部模型、兼容 OpenAI 的 API、工具调用），代价是需要终端配置。Maid 是开源纯粹主义者的选择：通过 F-Droid 分发、完全离线、不依赖 Play Store，可直接导入 GGUF。Layla 是对初学者友好的选项，提供精选模型。Private AI 面向重视隐私的用户，配置简单、无需技术背景。与 iPhone 相比，安卓用户有一项关键优势：侧载、Termux 和 F-Droid 安装让您能用到 iOS 上根本没有的工具。 本页列出的应用并非全部免费（Laria 是付费应用），多数模型是在手机上运行的开放权重模型；部分应用还可以连接云端服务。2026年有6款安卓应用可以完全离线运行大型语言模型：MLC Chat、Maid、Layla、Ollama via Termux、Private AI 和 PocketPal AI。它们在 NPU 利用率、模型库广度和安卓系统集成方面各不相同——最佳选择取决于您更看重速度（MLC Chat 搭配 Hexagon NPU）、最大的模型灵活性（Ollama via Termux），还是精致的原生界面（Layla 或 PocketPal AI）。本指南在 Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G5）和 OnePlus 13（Snapdragon 8 Elite）上对这6款应用逐一对比，涵盖 Snapdragon Hexagon NPU、MediaTek APU 与 Tensor G5 的推理差异、安卓碎片化的现实，以及每款应用如何处理存储、后台限制和安卓分享菜单。MemoryAI 是在主要对比之后加入的,未做实测。Laria、Mobile LM Server 和 On Device LLM 是后来加入的,同样未做实测。',
     metaDescription:
       'Android 上本地 LLM 的实际运行情况 2026 — S25 Ultra、Pixel 9 Pro、OnePlus 13 真机基准测试。NPU 速度、GGUF 支持、RAM 限制。6 款应用对比。',
     heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-zh.webp',
@@ -3764,14 +3764,14 @@ snippetBlocks: [
       '离线ai安卓无网络',
     ],
     leadAnswerBlock:
-      '**⚠️ 警告：MLC Chat 应用自2024年9月27日起（超过3个月）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。**',
+      '**⚠️ 警告：MLC Chat 应用自2024年9月26日起（已超过一年）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。**',
     quickAnswerTop: {
       zh: {
         question: '2026年在安卓上运行本地AI的最佳应用是什么？',
         answer:
-          'MLC Chat 在 Snapdragon 8 Elite 设备（S25 Ultra、OnePlus 13）上速度最快，得益于 Hexagon NPU 支持——运行 Qwen3 1.7B 可达约40 token/秒。PocketPal AI 是多数用户的最佳综合之选：GGUF 支持广泛、界面完善，并能正确处理安卓存储。Ollama via Termux 提供完整的 Ollama 生态，包括工具调用和兼容 OpenAI 的 API。在 Pixel 9 Pro（Tensor G5）上，第三方应用能用的 NPU 支持有限——MLC Chat 和 PocketPal AI 在那里都只能用 CPU 运行，运行 Phi-4 Mini 约12–18 token/秒。',
+          '在我们的测试中，MLC Chat 在 Snapdragon 8 Elite 设备（S25 Ultra、OnePlus 13）上速度最快，得益于 Hexagon NPU 支持（运行 Qwen3 1.7B 可达约40 token/秒），但其安卓 APK 自2024年9月26日起未更新。PocketPal AI 是多数用户的最佳综合之选：GGUF 支持广泛、界面完善，并能正确处理安卓存储。Ollama via Termux 提供完整的 Ollama 生态，包括工具调用和兼容 OpenAI 的 API。在 Pixel 9 Pro（Tensor G5）上，第三方应用能用的 NPU 支持有限——MLC Chat 和 PocketPal AI 在那里都只能用 CPU 运行，运行 Phi-4 Mini 约12–18 token/秒。',
         bullets: [
-          'MLC Chat——Snapdragon 8 Elite 上最快，通过 Hexagon NPU：在 Galaxy S25 Ultra 上约40 token/秒（Qwen3 1.7B）。仅提供 APK，应用自2024年9月27日起未更新。',
+          'MLC Chat——在我们的测试中 Snapdragon 8 Elite 上最快，通过 Hexagon NPU：在 Galaxy S25 Ultra 上约40 token/秒（Qwen3 1.7B）。仅提供 APK，应用自2024年9月26日起未更新。',
           'PocketPal AI——综合最佳：支持 GGUF、界面完善、正确处理安卓存储、集成 Hugging Face。',
           'Ollama via Termux——最适合高级用户：完整 Ollama 生态、工具调用、设备端兼容 OpenAI 的 API。',
           'Maid——最佳开源之选：通过 F-Droid 分发、不依赖 Google Play、可通过文件管理器直接导入 GGUF。',
@@ -3825,7 +3825,7 @@ snippetBlocks: [
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat 是 Snapdragon 8 Elite 上的速度王者。** 在 Galaxy S25 Ultra 上，Hexagon NPU 运行 Qwen3 1.7B 约40 token/秒、运行 Phi-4 Mini 约22 token/秒——比同一硬件上仅用 CPU 的应用快3–4倍。',
+          '**在我们的 Snapdragon 8 Elite 测试中，MLC Chat 是速度王者。** 在 Galaxy S25 Ultra 上，Hexagon NPU 运行 Qwen3 1.7B 约40 token/秒、运行 Phi-4 Mini 约22 token/秒——比同一硬件上仅用 CPU 的应用快3–4倍。该应用本身自2024年9月26日起未更新。',
           '**PocketPal AI 是多数安卓用户的最佳全能之选。** 它支持完整的 GGUF 生态，集成 Hugging Face 下载模型，能正确处理安卓存储，并拥有这6款应用中最精致的移动原生界面。',
           '**Ollama via Termux 把完整的 Ollama 生态和兼容 OpenAI 的本地 API 带到安卓上。** 它并非这里唯一提供本地 API 的应用（Mobile LM Server 和 On Device LLM 也标明提供），但它能使用完整的 Ollama 模型库和工具调用。',
           '**Tensor G5（Pixel 9 Pro）不向第三方应用开放其 NPU。** 6款应用在 Pixel 9 Pro 上都只能用 CPU 运行，运行 Phi-4 Mini 为10–18 token/秒——比 Snapdragon 8 Elite 上的对应结果更慢。',
@@ -3864,7 +3864,7 @@ snippetBlocks: [
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '2026年，MLC Chat 凭借 Snapdragon Hexagon NPU 支持在安卓本地LLM速度上领先：在 Galaxy S25 Ultra 上运行 Phi-4 Mini 约22 token/秒、运行 Qwen3 1.7B 约40 token/秒——比同一硬件上仅用 CPU 的方案快2–3倍。',
+            text: '在我们的 S25 Ultra 测试中，MLC Chat 凭借 Snapdragon Hexagon NPU 支持在安卓本地LLM速度上领先：在 Galaxy S25 Ultra 上运行 Phi-4 Mini 约22 token/秒、运行 Qwen3 1.7B 约40 token/秒——比同一硬件上仅用 CPU 的方案快2–3倍，但其安卓 APK 自2024年9月26日起未更新。',
           },
         ],
         columns: ['应用', 'Phi-4 Mini 速度（S25 Ultra）', 'NPU 支持', '最适合'],
@@ -4030,7 +4030,7 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ 警告：MLC Chat 应用自2024年9月27日起（超过3个月）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。** **MLC Chat（Machine Learning Compilation Chat）是2026年 Snapdragon 8 Elite 设备上最快的安卓本地LLM应用。** 它由 MLC AI 团队开发，使用 MLCC 框架编译模型，可直接调用 Snapdragon Hexagon NPU——这是使用 llama.cpp 或通用 Vulkan 后端的应用无法走的优化路径。',
+          '**⚠️ 警告：MLC Chat 应用自2024年9月26日起（已超过一年）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。** **MLC Chat（Machine Learning Compilation Chat）是我们在 Snapdragon 8 Elite 测试中最快的安卓本地LLM应用。** 它由 MLC AI 团队开发，使用 MLCC 框架编译模型，可直接调用 Snapdragon Hexagon NPU——这是使用 llama.cpp 或通用 Vulkan 后端的应用无法走的优化路径。',
         items: [
           '**模型库：** 精选——MLC Chat 自带一组为移动端优化的预编译模型（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B、Llama 3.2 1B）。可以导入自定义模型，但需要 MLC 编译工具链——不是随手一点就能完成的过程。',
           '**NPU 利用：** 在 Snapdragon 8 Elite（Galaxy S25 Ultra、OnePlus 13）上经过验证的 Hexagon NPU 支持。在 S25 Ultra 上测得 Qwen3 1.7B 约40 token/秒、Phi-4 Mini 约22 token/秒——同一硬件上仅用 CPU 为约12–16 token/秒。',
@@ -4585,7 +4585,7 @@ snippetBlocks: [
           },
           {
             q: 'MLC Chat 是官方应用吗？如何在 Play Store 上辨别山寨克隆应用？',
-            a: '官方 Android 版 MLC Chat 由 MLC AI 团队以 APK 形式提供，链接位于 MLC 的 Android 文档（[llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)），源代码在 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)。文档没有给出 Google Play 链接，因此不要认为 Play Store 上同名或近似名称的应用是官方版本。该应用自2024年9月27日起未更新。对于本指南中在 Google Play 上架的应用，请确认页面显示的开发者与项目相符——PocketPal AI 的源代码在 [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)，Maid 的在 [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid)。',
+            a: '官方 Android 版 MLC Chat 由 MLC AI 团队以 APK 形式提供，链接位于 MLC 的 Android 文档（[llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)），源代码在 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)。文档没有给出 Google Play 链接，因此不要认为 Play Store 上同名或近似名称的应用是官方版本。该应用自2024年9月26日起未更新。对于本指南中在 Google Play 上架的应用，请确认页面显示的开发者与项目相符——PocketPal AI 的源代码在 [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)，Maid 的在 [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid)。',
           },
         ],
       },
@@ -4643,7 +4643,7 @@ snippetBlocks: [
     title: 'Las mejores apps de LLM local para Android en 2026: 6 apps comparadas en teléfonos reales',
     seoTitle: 'LLMs Locales en Android 2026: Velocidad, NPU y Configuración',
     intro:
-      '**MLC Chat es la app de LLM local más rápida para Android en 2026 — usa el NPU Hexagon de Snapdragon en el Galaxy S25 Ultra y OnePlus 13 para alcanzar ~40 tokens/seg en Qwen3 1.7B, frente a 8–12 tokens/seg de las apps solo-CPU en el mismo dispositivo. PocketPal AI es la mejor opción equilibrada para la mayoría de usuarios: soporta cualquier modelo GGUF, tiene una interfaz nativa pulida y gestiona correctamente el almacenamiento de Android. Ollama via Termux es el camino para usuarios avanzados — el ecosistema completo de Ollama (todos los modelos, API compatible con OpenAI, uso de herramientas) en tu teléfono, a costa de una configuración por terminal. Maid es la opción purista de código abierto: distribuida por F-Droid, completamente sin conexión, sin dependencia de Play Store e importación directa de GGUF. Layla es la opción amigable para principiantes con una selección curada de modelos. Private AI está pensada para quienes priorizan la privacidad, con una configuración sencilla y no técnica. Los usuarios de Android tienen una ventaja crítica sobre iPhone: el sideloading, Termux y la capacidad de instalar desde F-Droid dan acceso a herramientas que simplemente no están disponibles en iOS.** Seis apps de Android ejecutan modelos de lenguaje grandes completamente sin conexión en 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI y PocketPal AI. Difieren en la utilización del NPU, la amplitud de la biblioteca de modelos y la integración con Android — y la mejor opción depende de si quieres velocidad (MLC Chat con NPU Hexagon), máxima flexibilidad de modelos (Ollama via Termux) o una interfaz nativa pulida (Layla o PocketPal AI). Esta guía compara las seis en el Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) y OnePlus 13 (Snapdragon 8 Elite), cubriendo la inferencia de Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5, las realidades de la fragmentación de Android y cómo cada app gestiona el almacenamiento, los límites en segundo plano y el panel compartir de Android. MemoryAI se añadió después de la comparación principal y no se ha medido. Laria, Mobile LM Server y On Device LLM se añadieron más tarde y tampoco se han medido.',
+      '**En nuestra prueba con el Galaxy S25 Ultra, MLC Chat fue la app de LLM local más rápida para Android — usa el NPU Hexagon de Snapdragon en el Galaxy S25 Ultra y OnePlus 13 para alcanzar ~40 tokens/seg en Qwen3 1.7B, frente a 8–12 tokens/seg de las apps solo-CPU en el mismo dispositivo. Su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024, así que considérala una opción de velocidad y no una app para todo. PocketPal AI es la mejor opción equilibrada para la mayoría de usuarios: soporta cualquier modelo GGUF, tiene una interfaz nativa pulida y gestiona correctamente el almacenamiento de Android. Ollama via Termux es el camino para usuarios avanzados — el ecosistema completo de Ollama (todos los modelos, API compatible con OpenAI, uso de herramientas) en tu teléfono, a costa de una configuración por terminal. Maid es la opción purista de código abierto: distribuida por F-Droid, completamente sin conexión, sin dependencia de Play Store e importación directa de GGUF. Layla es la opción amigable para principiantes con una selección curada de modelos. Private AI está pensada para quienes priorizan la privacidad, con una configuración sencilla y no técnica. Los usuarios de Android tienen una ventaja crítica sobre iPhone: el sideloading, Termux y la capacidad de instalar desde F-Droid dan acceso a herramientas que simplemente no están disponibles en iOS.** Seis apps de Android ejecutan modelos de lenguaje grandes completamente sin conexión en 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI y PocketPal AI. Difieren en la utilización del NPU, la amplitud de la biblioteca de modelos y la integración con Android — y la mejor opción depende de si quieres velocidad (MLC Chat con NPU Hexagon), máxima flexibilidad de modelos (Ollama via Termux) o una interfaz nativa pulida (Layla o PocketPal AI). Esta guía compara las seis en el Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) y OnePlus 13 (Snapdragon 8 Elite), cubriendo la inferencia de Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5, las realidades de la fragmentación de Android y cómo cada app gestiona el almacenamiento, los límites en segundo plano y el panel compartir de Android. MemoryAI se añadió después de la comparación principal y no se ha medido. Laria, Mobile LM Server y On Device LLM se añadieron más tarde y tampoco se han medido.',
     metaDescription:
       'Cómo funcionan los LLMs locales en Android 2026 — benchmarks en S25 Ultra, Pixel 9 Pro y OnePlus 13. Velocidades NPU, soporte GGUF, límites RAM. 6 apps comparadas.',
     heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-es.webp',
@@ -4680,14 +4680,14 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 27 de septiembre de 2024 (más de 3 meses), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.**',
+      '**⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 26 de septiembre de 2024 (hace más de un año), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.**',
     quickAnswerTop: {
       es: {
         question: '¿Cuál es la mejor app para ejecutar IA local en Android en 2026?',
         answer:
-          'MLC Chat es la más rápida en dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) gracias al soporte NPU Hexagon — alcanzando ~40 tokens/seg en Qwen3 1.7B. PocketPal AI es la mejor opción general para la mayoría de usuarios: amplio soporte GGUF, interfaz pulida y correcta gestión del almacenamiento de Android. Ollama via Termux ofrece el ecosistema Ollama completo incluyendo uso de herramientas y una API compatible con OpenAI. En Pixel 9 Pro (Tensor G5), el soporte NPU es limitado para apps de terceros — MLC Chat y PocketPal AI ambas solo-CPU ahí, entregando ~12–18 tokens/seg en Phi-4 Mini.',
+          'En nuestras pruebas, MLC Chat fue la más rápida en dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) gracias al soporte NPU Hexagon (~40 tokens/seg en Qwen3 1.7B), pero su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024. PocketPal AI es la mejor opción general para la mayoría de usuarios: amplio soporte GGUF, interfaz pulida y correcta gestión del almacenamiento de Android. Ollama via Termux ofrece el ecosistema Ollama completo incluyendo uso de herramientas y una API compatible con OpenAI. En Pixel 9 Pro (Tensor G5), el soporte NPU es limitado para apps de terceros — MLC Chat y PocketPal AI ambas solo-CPU ahí, entregando ~12–18 tokens/seg en Phi-4 Mini.',
         bullets: [
-          'MLC Chat — la más rápida en Snapdragon 8 Elite via NPU Hexagon: ~40 tok/seg (Qwen3 1.7B) en Galaxy S25 Ultra. Solo en APK, sin actualizaciones de la app desde el 27 de septiembre de 2024.',
+          'MLC Chat — la más rápida en nuestra prueba con Snapdragon 8 Elite via NPU Hexagon: ~40 tok/seg (Qwen3 1.7B) en Galaxy S25 Ultra. Solo en APK, sin actualizaciones de la app desde el 26 de septiembre de 2024.',
           'PocketPal AI — la mejor en general: soporte GGUF, interfaz pulida, almacenamiento Android correcto, integración con Hugging Face.',
           'Ollama via Termux — la mejor para usuarios avanzados: ecosistema Ollama completo, uso de herramientas, API compatible con OpenAI en el dispositivo.',
           'Maid — la mejor opción de código abierto: distribución F-Droid, sin dependencia de Google Play, importación GGUF directa via gestor de archivos.',
@@ -4741,7 +4741,7 @@ snippetBlocks: [
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat es el líder en velocidad en Snapdragon 8 Elite.** El NPU Hexagon entrega ~40 tok/seg en Qwen3 1.7B y ~22 tok/seg en Phi-4 Mini en el Galaxy S25 Ultra — 3–4× más rápido que las apps solo-CPU en el mismo hardware.',
+          '**MLC Chat fue el líder en velocidad en nuestra prueba con Snapdragon 8 Elite.** El NPU Hexagon entrega ~40 tok/seg en Qwen3 1.7B y ~22 tok/seg en Phi-4 Mini en el Galaxy S25 Ultra — 3–4× más rápido que las apps solo-CPU en el mismo hardware. La propia app no recibe actualizaciones desde el 26 de septiembre de 2024.',
           '**PocketPal AI es la mejor opción general para la mayoría de usuarios de Android.** Soporta el ecosistema GGUF completo, se integra con Hugging Face para descargar modelos, gestiona correctamente el almacenamiento de Android y tiene la interfaz nativa móvil más pulida de las seis apps.',
           '**Ollama via Termux lleva a Android el ecosistema completo de Ollama y una API local compatible con OpenAI.** No es la única app de aquí con API local (Mobile LM Server y On Device LLM también anuncian una), pero es la vía a toda la biblioteca de modelos de Ollama y al uso de herramientas.',
           '**Tensor G5 (Pixel 9 Pro) no expone su NPU a apps de terceros.** Las seis apps corren solo-CPU en Pixel 9 Pro, entregando 10–18 tok/seg en Phi-4 Mini — más lento que el resultado equivalente en Snapdragon 8 Elite.',
@@ -4779,7 +4779,7 @@ snippetBlocks: [
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MLC Chat lidera la velocidad de LLM local en Android en 2026 gracias al soporte del NPU Hexagon de Snapdragon, alcanzando ~22 tok/seg en Phi-4 Mini y ~40 tok/seg en Qwen3 1.7B en el Galaxy S25 Ultra — 2–3× más rápido que las alternativas solo-CPU en el mismo hardware.',
+            text: 'En nuestra prueba con el S25 Ultra, MLC Chat lideró la velocidad de LLM local en Android gracias al soporte del NPU Hexagon de Snapdragon, alcanzando ~22 tok/seg en Phi-4 Mini y ~40 tok/seg en Qwen3 1.7B en el Galaxy S25 Ultra — 2–3× más rápido que las alternativas solo-CPU en el mismo hardware, aunque su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024.',
           },
         ],
         columns: ['App', 'Tokens/seg (S25 Ultra, Phi-4 Mini)', 'Soporte NPU', 'Ideal para'],
@@ -4945,7 +4945,7 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 27 de septiembre de 2024 (más de 3 meses), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.** **MLC Chat (Machine Learning Compilation Chat) es la app de LLM local más rápida para Android en dispositivos Snapdragon 8 Elite en 2026.** Desarrollada por el equipo de MLC AI, compila modelos usando el framework MLCC que se dirige directamente al NPU Hexagon de Snapdragon — una ruta de optimización no disponible para apps que usan llama.cpp o backends Vulkan genéricos.',
+          '**⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 26 de septiembre de 2024 (hace más de un año), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.** **MLC Chat (Machine Learning Compilation Chat) fue la app de LLM local más rápida para Android en nuestra prueba con dispositivos Snapdragon 8 Elite.** Desarrollada por el equipo de MLC AI, compila modelos usando el framework MLCC que se dirige directamente al NPU Hexagon de Snapdragon — una ruta de optimización no disponible para apps que usan llama.cpp o backends Vulkan genéricos.',
         items: [
           '**Biblioteca de modelos:** Curada — MLC Chat incluye un conjunto de modelos precompilados optimizados para móvil (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). La importación de modelos personalizados está disponible pero requiere la cadena de herramientas de compilación de MLC — no es un proceso de un solo toque.',
           '**Utilización del NPU:** Soporte verificado del NPU Hexagon en Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Medido en ~40 tok/seg para Qwen3 1.7B y ~22 tok/seg para Phi-4 Mini en el S25 Ultra — frente a ~12–16 tok/seg solo-CPU en el mismo hardware.',
@@ -5500,7 +5500,7 @@ snippetBlocks: [
           },
           {
             q: '¿Es MLC Chat la app oficial, y cómo evito clones falsos en la Play Store?',
-            a: 'La app oficial de MLC Chat para Android la ofrece el equipo de MLC AI como APK enlazado en la documentación de Android de MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), con el código fuente en [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). La documentación no da ningún enlace de Google Play, así que no des por oficial una ficha de la Play Store con este nombre o uno parecido. La app no recibe actualizaciones desde el 27 de septiembre de 2024. En las apps de esta guía que están en Google Play, comprueba que el desarrollador que aparece coincide con el proyecto — el código de PocketPal AI está en [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), y el de Maid en [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
+            a: 'La app oficial de MLC Chat para Android la ofrece el equipo de MLC AI como APK enlazado en la documentación de Android de MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), con el código fuente en [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). La documentación no da ningún enlace de Google Play, así que no des por oficial una ficha de la Play Store con este nombre o uno parecido. La app no recibe actualizaciones desde el 26 de septiembre de 2024. En las apps de esta guía que están en Google Play, comprueba que el desarrollador que aparece coincide con el proyecto — el código de PocketPal AI está en [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), y el de Maid en [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
           },
         ],
       },
@@ -5558,7 +5558,7 @@ snippetBlocks: [
     title: 'Os melhores apps de LLM local para Android em 2026: 6 apps comparados em celulares reais',
     seoTitle: 'LLMs Locais no Android 2026: Velocidade, NPU e Configuração',
     intro:
-      '**O MLC Chat é o app de LLM local mais rápido para Android em 2026 — ele usa o NPU Hexagon da Snapdragon no Galaxy S25 Ultra e no OnePlus 13 para alcançar ~40 tokens/seg no Qwen3 1.7B, frente a 8–12 tokens/seg dos apps apenas-CPU no mesmo dispositivo. O PocketPal AI é o app mais equilibrado para a maioria dos usuários: suporta qualquer modelo GGUF, tem uma interface nativa refinada e gerencia o armazenamento do Android corretamente. Ollama via Termux é o caminho para usuários avançados — o ecossistema Ollama completo (todos os modelos, API compatível com OpenAI, uso de ferramentas) no seu celular, ao custo de uma configuração por terminal. Maid é a escolha purista de código aberto: distribuído pelo F-Droid, totalmente offline, sem dependência da Play Store e com importação direta de GGUF. Layla é a opção amigável para iniciantes com uma seleção curada de modelos. Private AI é voltado a quem prioriza a privacidade, com uma configuração simples e não técnica. Os usuários de Android têm uma vantagem crítica sobre o iPhone: o sideloading, o Termux e a capacidade de instalar pelo F-Droid dão acesso a ferramentas que simplesmente não estão disponíveis no iOS.** Seis apps de Android executam modelos de linguagem grandes totalmente offline em 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI e PocketPal AI. Eles diferem na utilização do NPU, na amplitude da biblioteca de modelos e na integração com o Android — e a melhor opção depende de você querer velocidade (MLC Chat com NPU Hexagon), máxima flexibilidade de modelos (Ollama via Termux) ou uma interface nativa refinada (Layla ou PocketPal AI). Este guia compara os seis no Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) e OnePlus 13 (Snapdragon 8 Elite), cobrindo a inferência do Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5, as realidades da fragmentação do Android e como cada app gerencia o armazenamento, os limites em segundo plano e o painel de compartilhamento do Android. O MemoryAI foi adicionado depois da comparação principal e não foi medido. Laria, Mobile LM Server e On Device LLM foram adicionados depois e também não foram medidos.',
+      '**No nosso teste com o Galaxy S25 Ultra, o MLC Chat foi o app de LLM local mais rápido para Android — ele usa o NPU Hexagon da Snapdragon no Galaxy S25 Ultra e no OnePlus 13 para alcançar ~40 tokens/seg no Qwen3 1.7B, frente a 8–12 tokens/seg dos apps apenas-CPU no mesmo dispositivo. O APK dele para Android não recebe atualização desde 26 de setembro de 2024, então trate-o como uma escolha de velocidade, não como um app para tudo. O PocketPal AI é o app mais equilibrado para a maioria dos usuários: suporta qualquer modelo GGUF, tem uma interface nativa refinada e gerencia o armazenamento do Android corretamente. Ollama via Termux é o caminho para usuários avançados — o ecossistema Ollama completo (todos os modelos, API compatível com OpenAI, uso de ferramentas) no seu celular, ao custo de uma configuração por terminal. Maid é a escolha purista de código aberto: distribuído pelo F-Droid, totalmente offline, sem dependência da Play Store e com importação direta de GGUF. Layla é a opção amigável para iniciantes com uma seleção curada de modelos. Private AI é voltado a quem prioriza a privacidade, com uma configuração simples e não técnica. Os usuários de Android têm uma vantagem crítica sobre o iPhone: o sideloading, o Termux e a capacidade de instalar pelo F-Droid dão acesso a ferramentas que simplesmente não estão disponíveis no iOS.** Seis apps de Android executam modelos de linguagem grandes totalmente offline em 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI e PocketPal AI. Eles diferem na utilização do NPU, na amplitude da biblioteca de modelos e na integração com o Android — e a melhor opção depende de você querer velocidade (MLC Chat com NPU Hexagon), máxima flexibilidade de modelos (Ollama via Termux) ou uma interface nativa refinada (Layla ou PocketPal AI). Este guia compara os seis no Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) e OnePlus 13 (Snapdragon 8 Elite), cobrindo a inferência do Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5, as realidades da fragmentação do Android e como cada app gerencia o armazenamento, os limites em segundo plano e o painel de compartilhamento do Android. O MemoryAI foi adicionado depois da comparação principal e não foi medido. Laria, Mobile LM Server e On Device LLM foram adicionados depois e também não foram medidos.',
     metaDescription:
       'Como os LLMs locais rodam no Android 2026 — benchmarks no S25 Ultra, Pixel 9 Pro e OnePlus 13. Velocidades NPU, suporte GGUF, limites de RAM. 6 apps comparados.',
     heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-pt.webp',
@@ -5595,14 +5595,14 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Aviso: o app MLC Chat não recebe atualizações desde 27 de setembro de 2024 (mais de 3 meses) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.**',
+      '**⚠️ Aviso: o app MLC Chat não recebe atualizações desde 26 de setembro de 2024 (há mais de um ano) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor app para executar IA local no Android em 2026?',
         answer:
-          'O MLC Chat é o mais rápido em dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) graças ao suporte ao NPU Hexagon — alcançando ~40 tokens/seg no Qwen3 1.7B. O PocketPal AI é a melhor escolha geral para a maioria dos usuários: amplo suporte a GGUF, interface refinada e correto gerenciamento do armazenamento do Android. Ollama via Termux dá o ecossistema Ollama completo, incluindo uso de ferramentas e uma API compatível com OpenAI. No Pixel 9 Pro (Tensor G5), o suporte a NPU é limitado para apps de terceiros — MLC Chat e PocketPal AI rodam ambos apenas-CPU ali, entregando ~12–18 tokens/seg no Phi-4 Mini.',
+          'Em nossos testes, o MLC Chat foi o mais rápido em dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) graças ao suporte ao NPU Hexagon (~40 tokens/seg no Qwen3 1.7B), mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024. O PocketPal AI é a melhor escolha geral para a maioria dos usuários: amplo suporte a GGUF, interface refinada e correto gerenciamento do armazenamento do Android. Ollama via Termux dá o ecossistema Ollama completo, incluindo uso de ferramentas e uma API compatível com OpenAI. No Pixel 9 Pro (Tensor G5), o suporte a NPU é limitado para apps de terceiros — MLC Chat e PocketPal AI rodam ambos apenas-CPU ali, entregando ~12–18 tokens/seg no Phi-4 Mini.',
         bullets: [
-          'MLC Chat — o mais rápido no Snapdragon 8 Elite via NPU Hexagon: ~40 tok/seg (Qwen3 1.7B) no Galaxy S25 Ultra. Apenas em APK, sem atualização do app desde 27 de setembro de 2024.',
+          'MLC Chat — o mais rápido no nosso teste com Snapdragon 8 Elite via NPU Hexagon: ~40 tok/seg (Qwen3 1.7B) no Galaxy S25 Ultra. Apenas em APK, sem atualização do app desde 26 de setembro de 2024.',
           'PocketPal AI — o melhor no geral: suporte a GGUF, interface refinada, armazenamento Android correto, integração com Hugging Face.',
           'Ollama via Termux — o melhor para usuários avançados: ecossistema Ollama completo, uso de ferramentas, API compatível com OpenAI no dispositivo.',
           'Maid — a melhor escolha de código aberto: distribuição F-Droid, sem dependência do Google Play, importação GGUF direta via gerenciador de arquivos.',
@@ -5656,7 +5656,7 @@ snippetBlocks: [
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**O MLC Chat é o líder em velocidade no Snapdragon 8 Elite.** O NPU Hexagon entrega ~40 tok/seg no Qwen3 1.7B e ~22 tok/seg no Phi-4 Mini no Galaxy S25 Ultra — 3–4× mais rápido que os apps apenas-CPU no mesmo hardware.',
+          '**O MLC Chat foi o líder em velocidade no nosso teste com Snapdragon 8 Elite.** O NPU Hexagon entrega ~40 tok/seg no Qwen3 1.7B e ~22 tok/seg no Phi-4 Mini no Galaxy S25 Ultra — 3–4× mais rápido que os apps apenas-CPU no mesmo hardware. O próprio app não recebe atualização desde 26 de setembro de 2024.',
           '**O PocketPal AI é a melhor escolha geral para a maioria dos usuários de Android.** Ele suporta o ecossistema GGUF completo, integra-se com o Hugging Face para downloads de modelos, gerencia o armazenamento do Android corretamente e tem a interface nativa móvel mais refinada dos seis apps.',
           '**Ollama via Termux leva ao Android o ecossistema Ollama completo e uma API local compatível com OpenAI.** Não é o único app aqui com API local (Mobile LM Server e On Device LLM também anunciam uma), mas é o caminho para toda a biblioteca de modelos do Ollama e o uso de ferramentas.',
           '**O Tensor G5 (Pixel 9 Pro) não expõe seu NPU para apps de terceiros.** Os seis apps rodam apenas-CPU no Pixel 9 Pro, entregando 10–18 tok/seg no Phi-4 Mini — mais lento que o resultado equivalente no Snapdragon 8 Elite.',
@@ -5694,7 +5694,7 @@ snippetBlocks: [
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O MLC Chat lidera a velocidade de LLM local no Android em 2026 graças ao suporte ao NPU Hexagon da Snapdragon, alcançando ~22 tok/seg no Phi-4 Mini e ~40 tok/seg no Qwen3 1.7B no Galaxy S25 Ultra — 2–3× mais rápido que as alternativas apenas-CPU no mesmo hardware.',
+            text: 'No nosso teste com o S25 Ultra, o MLC Chat liderou a velocidade de LLM local no Android graças ao suporte ao NPU Hexagon da Snapdragon, alcançando ~22 tok/seg no Phi-4 Mini e ~40 tok/seg no Qwen3 1.7B no Galaxy S25 Ultra — 2–3× mais rápido que as alternativas apenas-CPU no mesmo hardware, mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024.',
           },
         ],
         columns: ['App', 'Tokens/sec (S25 Ultra, Phi-4 Mini)', 'NPU support', 'Best for'],
@@ -5860,7 +5860,7 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Aviso: o app MLC Chat não recebe atualizações desde 27 de setembro de 2024 (mais de 3 meses) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.** **O MLC Chat (Machine Learning Compilation Chat) é o app de LLM local mais rápido para Android em dispositivos Snapdragon 8 Elite em 2026.** Desenvolvido pela equipe da MLC AI, ele compila modelos usando o framework MLCC, que mira diretamente o NPU Hexagon da Snapdragon — um caminho de otimização indisponível para apps que usam llama.cpp ou backends Vulkan genéricos.',
+          '**⚠️ Aviso: o app MLC Chat não recebe atualizações desde 26 de setembro de 2024 (há mais de um ano) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.** **O MLC Chat (Machine Learning Compilation Chat) foi o app de LLM local mais rápido para Android no nosso teste com dispositivos Snapdragon 8 Elite.** Desenvolvido pela equipe da MLC AI, ele compila modelos usando o framework MLCC, que mira diretamente o NPU Hexagon da Snapdragon — um caminho de otimização indisponível para apps que usam llama.cpp ou backends Vulkan genéricos.',
         items: [
           '**Biblioteca de modelos:** Curada — o MLC Chat inclui um conjunto de modelos pré-compilados otimizados para celular (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). A importação de modelos personalizados está disponível, mas requer a cadeia de ferramentas de compilação do MLC — não é um processo de um único toque.',
           '**Utilização do NPU:** Suporte verificado ao NPU Hexagon no Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Medido em ~40 tok/seg para o Qwen3 1.7B e ~22 tok/seg para o Phi-4 Mini no S25 Ultra — frente a ~12–16 tok/seg apenas-CPU no mesmo hardware.',
@@ -6415,7 +6415,7 @@ snippetBlocks: [
           },
           {
             q: 'O MLC Chat é o app oficial? Como evitar clones falsos na Play Store?',
-            a: 'O app oficial do MLC Chat para Android é fornecido pela equipe MLC AI como APK, com link na documentação Android da MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)) e código-fonte em [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). A documentação não traz link do Google Play, portanto não presuma que uma página na Play Store com esse nome ou parecido seja oficial. O app não recebe atualizações desde 27 de setembro de 2024. Nos apps deste guia que estão no Google Play, confirme se o desenvolvedor exibido corresponde ao projeto — o código-fonte do PocketPal AI está em [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), e o do Maid em [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
+            a: 'O app oficial do MLC Chat para Android é fornecido pela equipe MLC AI como APK, com link na documentação Android da MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)) e código-fonte em [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). A documentação não traz link do Google Play, portanto não presuma que uma página na Play Store com esse nome ou parecido seja oficial. O app não recebe atualizações desde 26 de setembro de 2024. Nos apps deste guia que estão no Google Play, confirme se o desenvolvedor exibido corresponde ao projeto — o código-fonte do PocketPal AI está em [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai), e o do Maid em [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
           },
         ],
       },
@@ -6473,7 +6473,7 @@ snippetBlocks: [
     title: 'أفضل تطبيقات النماذج اللغوية المحلية لنظام ⁨Android⁩ في ⁨2026⁩: مقارنة ⁨6⁩ تطبيقات على هواتف حقيقية',
     seoTitle: '⁨LLMs⁩ محلية على ⁨Android 2026⁩: الأداء و⁨NPU⁩ والإعداد',
     intro:
-      '**MLC Chat هو أسرع تطبيق LLM محلي لنظام Android في 2026 — إذ يستخدم NPU Hexagon من Snapdragon على Galaxy S25 Ultra وOnePlus 13 ليصل إلى ~40 رمز/ث على Qwen3 1.7B، مقارنةً بـ 8–12 رمز/ث للتطبيقات المعتمدة على المعالج فقط على الجهاز ذاته. يُعدّ PocketPal AI أفضل تطبيق متوازن لمعظم المستخدمين: يدعم أي نموذج GGUF، ويمتلك واجهة مستخدم أصلية مصقولة، ويتعامل مع تخزين Android بشكل صحيح. برنامج Ollama عبر Termux هو مسار المستخدمين المتقدمين — المنظومة الكاملة لـ Ollama (جميع النماذج، وواجهة برمجية متوافقة مع OpenAI، واستخدام الأدوات) على هاتفك، بتكلفة إعداد عبر الطرفية. Maid هو الخيار المفضل لمحبي المصدر المفتوح: موزَّع عبر F-Droid، يعمل دون اتصال كامل، بلا اعتماد على Play Store، ويدعم استيراد GGUF مباشرة. Layla هو الخيار الملائم للمبتدئين مع مجموعة نماذج منتقاة. يستهدف Private AI المهتمين بالخصوصية بإعداد بسيط غير تقني. يمتلك مستخدمو Android ميزة حاسمة على iPhone: التحميل الجانبي وTermux والقدرة على التثبيت من F-Droid تتيح الوصول إلى أدوات غير متاحة على نظام iOS.** ستة تطبيقات Android تشغّل النماذج اللغوية الكبيرة بالكامل دون اتصال بالإنترنت في 2026: MLC Chat وMaid وLayla وOllama عبر Termux وPrivate AI وPocketPal AI. تتفاوت هذه التطبيقات في استخدام وحدة المعالجة العصبية (NPU) واتساع مكتبة النماذج والتكامل مع Android — ويعتمد الاختيار الأمثل على أولويتك: السرعة (MLC Chat مع NPU Hexagon) أو أقصى مرونة في النماذج (Ollama عبر Termux) أو واجهة مستخدم أصلية مصقولة (Layla أو PocketPal AI). يقارن هذا الدليل التطبيقات الستة على Samsung Galaxy S25 Ultra (Snapdragon 8 Elite) وPixel 9 Pro (Tensor G5) وOnePlus 13 (Snapdragon 8 Elite)، مع تغطية الاستدلال عبر Snapdragon Hexagon NPU مقابل MediaTek APU مقابل Tensor G5، وواقع تشرذم Android، وكيفية تعامل كل تطبيق مع التخزين وحدود الخلفية وقائمة المشاركة في Android. أُضيف MemoryAI بعد المقارنة الرئيسية ولم يُقَس. أُضيفت Laria وMobile LM Server وOn Device LLM لاحقاً ولم تُقَس هي الأخرى.',
+      '**في اختبارنا على Galaxy S25 Ultra كان MLC Chat أسرع تطبيق LLM محلي لنظام Android — إذ يستخدم NPU Hexagon من Snapdragon على Galaxy S25 Ultra وOnePlus 13 ليصل إلى ~40 رمز/ث على Qwen3 1.7B، مقارنةً بـ 8–12 رمز/ث للتطبيقات المعتمدة على المعالج فقط على الجهاز ذاته. غير أنّ ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024، لذا يُفضَّل اعتباره خيارًا للسرعة لا تطبيقًا شاملًا. يُعدّ PocketPal AI أفضل تطبيق متوازن لمعظم المستخدمين: يدعم أي نموذج GGUF، ويمتلك واجهة مستخدم أصلية مصقولة، ويتعامل مع تخزين Android بشكل صحيح. برنامج Ollama عبر Termux هو مسار المستخدمين المتقدمين — المنظومة الكاملة لـ Ollama (جميع النماذج، وواجهة برمجية متوافقة مع OpenAI، واستخدام الأدوات) على هاتفك، بتكلفة إعداد عبر الطرفية. Maid هو الخيار المفضل لمحبي المصدر المفتوح: موزَّع عبر F-Droid، يعمل دون اتصال كامل، بلا اعتماد على Play Store، ويدعم استيراد GGUF مباشرة. Layla هو الخيار الملائم للمبتدئين مع مجموعة نماذج منتقاة. يستهدف Private AI المهتمين بالخصوصية بإعداد بسيط غير تقني. يمتلك مستخدمو Android ميزة حاسمة على iPhone: التحميل الجانبي وTermux والقدرة على التثبيت من F-Droid تتيح الوصول إلى أدوات غير متاحة على نظام iOS.** ستة تطبيقات Android تشغّل النماذج اللغوية الكبيرة بالكامل دون اتصال بالإنترنت في 2026: MLC Chat وMaid وLayla وOllama عبر Termux وPrivate AI وPocketPal AI. تتفاوت هذه التطبيقات في استخدام وحدة المعالجة العصبية (NPU) واتساع مكتبة النماذج والتكامل مع Android — ويعتمد الاختيار الأمثل على أولويتك: السرعة (MLC Chat مع NPU Hexagon) أو أقصى مرونة في النماذج (Ollama عبر Termux) أو واجهة مستخدم أصلية مصقولة (Layla أو PocketPal AI). يقارن هذا الدليل التطبيقات الستة على Samsung Galaxy S25 Ultra (Snapdragon 8 Elite) وPixel 9 Pro (Tensor G5) وOnePlus 13 (Snapdragon 8 Elite)، مع تغطية الاستدلال عبر Snapdragon Hexagon NPU مقابل MediaTek APU مقابل Tensor G5، وواقع تشرذم Android، وكيفية تعامل كل تطبيق مع التخزين وحدود الخلفية وقائمة المشاركة في Android. أُضيف MemoryAI بعد المقارنة الرئيسية ولم يُقَس. أُضيفت Laria وMobile LM Server وOn Device LLM لاحقاً ولم تُقَس هي الأخرى.',
     metaDescription:
       'أداء النماذج اللغوية المحلية فعلياً على Android 2026: قياسات على S25 Ultra وPixel 9 Pro. سرعات NPU ودعم GGUF وحدود RAM. 6 تطبيقات.',
     heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-ar.webp',
@@ -6510,14 +6510,14 @@ snippetBlocks: [
       'ذكاء اصطناعي دون إنترنت Android',
     ],
     leadAnswerBlock:
-      '**⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 27 سبتمبر 2024 (أكثر من 3 أشهر)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.**',
+      '**⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عام)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.**',
     quickAnswerTop: {
       ar: {
         question: 'ما هو أفضل تطبيق لتشغيل الذكاء الاصطناعي المحلي على Android في 2026؟',
         answer:
-          'MLC Chat هو الأسرع على أجهزة Snapdragon 8 Elite (S25 Ultra وOnePlus 13) بفضل دعم NPU Hexagon — إذ يصل إلى ~40 رمز/ث على Qwen3 1.7B. PocketPal AI هو الخيار الأفضل بشكل عام لمعظم المستخدمين: دعم واسع لـ GGUF وواجهة مصقولة وإدارة صحيحة لتخزين Android. برنامج Ollama عبر Termux يوفر المنظومة الكاملة لـ Ollama بما في ذلك استخدام الأدوات وواجهة برمجية متوافقة مع OpenAI. على Pixel 9 Pro (Tensor G5)، دعم NPU محدود للتطبيقات الخارجية — يعمل MLC Chat وPocketPal AI كلاهما بالمعالج فقط هناك، بسرعة ~12–18 رمز/ث على Phi-4 Mini.',
+          'في اختباراتنا كان MLC Chat الأسرع على أجهزة Snapdragon 8 Elite (S25 Ultra وOnePlus 13) بفضل دعم NPU Hexagon (~40 رمز/ث على Qwen3 1.7B)، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024. PocketPal AI هو الخيار الأفضل بشكل عام لمعظم المستخدمين: دعم واسع لـ GGUF وواجهة مصقولة وإدارة صحيحة لتخزين Android. برنامج Ollama عبر Termux يوفر المنظومة الكاملة لـ Ollama بما في ذلك استخدام الأدوات وواجهة برمجية متوافقة مع OpenAI. على Pixel 9 Pro (Tensor G5)، دعم NPU محدود للتطبيقات الخارجية — يعمل MLC Chat وPocketPal AI كلاهما بالمعالج فقط هناك، بسرعة ~12–18 رمز/ث على Phi-4 Mini.',
         bullets: [
-          'MLC Chat — الأسرع على Snapdragon 8 Elite عبر NPU Hexagon: ~40 رمز/ث (Qwen3 1.7B) على Galaxy S25 Ultra. متاح كملف APK فقط، دون تحديث للتطبيق منذ 27 سبتمبر 2024.',
+          'MLC Chat — الأسرع في اختبارنا على Snapdragon 8 Elite عبر NPU Hexagon: ~40 رمز/ث (Qwen3 1.7B) على Galaxy S25 Ultra. متاح كملف APK فقط، دون تحديث للتطبيق منذ 26 سبتمبر 2024.',
           'PocketPal AI — الأفضل عموماً: دعم GGUF وواجهة مصقولة وتخزين Android صحيح وتكامل مع Hugging Face.',
           'Ollama عبر Termux — الأفضل للمستخدمين المتقدمين: منظومة Ollama الكاملة واستخدام الأدوات وواجهة برمجية متوافقة مع OpenAI على الجهاز.',
           'Maid — الخيار الأمثل للمصدر المفتوح: توزيع F-Droid، بلا اعتماد على Google Play، استيراد GGUF مباشر عبر مدير الملفات.',
@@ -6571,7 +6571,7 @@ snippetBlocks: [
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat هو الرائد في السرعة على Snapdragon 8 Elite.** يوفر NPU Hexagon ~40 رمز/ث على Qwen3 1.7B و~22 رمز/ث على Phi-4 Mini على Galaxy S25 Ultra — أسرع بـ 3–4 أضعاف من التطبيقات المعتمدة على المعالج فقط على الجهاز ذاته.',
+          '**كان MLC Chat الرائد في السرعة في اختبارنا على Snapdragon 8 Elite.** يوفر NPU Hexagon ~40 رمز/ث على Qwen3 1.7B و~22 رمز/ث على Phi-4 Mini على Galaxy S25 Ultra — أسرع بـ 3–4 أضعاف من التطبيقات المعتمدة على المعالج فقط على الجهاز ذاته. ولم يتلقَّ التطبيق نفسه أي تحديث منذ 26 سبتمبر 2024.',
           '**PocketPal AI هو الخيار الأفضل بشكل عام لمعظم مستخدمي Android.** يدعم منظومة GGUF الكاملة، ويتكامل مع Hugging Face لتنزيل النماذج، ويدير تخزين Android بشكل صحيح، ويمتلك أكثر واجهات المستخدم الأصلية للهاتف صقلاً بين التطبيقات الستة.',
           '**يوفّر Ollama عبر Termux على Android منظومة Ollama الكاملة وواجهة برمجية محلية متوافقة مع OpenAI.** وهو ليس التطبيق الوحيد هنا الذي يقدّم واجهة محلية (يذكر Mobile LM Server وOn Device LLM واجهة أيضاً)، لكنه الطريق إلى مكتبة نماذج Ollama كاملة واستخدام الأدوات.',
           '**Tensor G5 (Pixel 9 Pro) لا يكشف NPU للتطبيقات الخارجية.** التطبيقات الستة تعمل بالمعالج فقط على Pixel 9 Pro بسرعة 10–18 رمز/ث على Phi-4 Mini — أبطأ من النتيجة المكافئة على Snapdragon 8 Elite.',
@@ -6609,7 +6609,7 @@ snippetBlocks: [
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'يتصدر MLC Chat سرعة LLM المحلي على Android في 2026 بفضل دعم NPU Hexagon من Snapdragon، محققاً ~22 رمز/ث على Phi-4 Mini و~40 رمز/ث على Qwen3 1.7B على Galaxy S25 Ultra — أسرع بـ 2–3 أضعاف من البدائل المعتمدة على المعالج فقط على الجهاز ذاته.',
+            text: 'في اختبارنا على S25 Ultra تصدّر MLC Chat سرعة LLM المحلي على Android بفضل دعم NPU Hexagon من Snapdragon، محققاً ~22 رمز/ث على Phi-4 Mini و~40 رمز/ث على Qwen3 1.7B على Galaxy S25 Ultra — أسرع بـ 2–3 أضعاف من البدائل المعتمدة على المعالج فقط على الجهاز ذاته، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024.',
           },
         ],
         columns: ['التطبيق', 'الرموز/ث (S25 Ultra، Phi-4 Mini)', 'دعم NPU', 'الأنسب لـ'],
@@ -6775,7 +6775,7 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 27 سبتمبر 2024 (أكثر من 3 أشهر)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.** **MLC Chat (Machine Learning Compilation Chat) هو أسرع تطبيق LLM محلي لنظام Android على أجهزة Snapdragon 8 Elite في 2026.** طوّره فريق MLC AI، ويُجمّع النماذج باستخدام إطار عمل MLCC الذي يستهدف NPU Hexagon من Snapdragon مباشرة — مسار تحسين غير متاح للتطبيقات التي تستخدم llama.cpp أو خلفيات Vulkan العامة.',
+          '**⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عام)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.** **MLC Chat (Machine Learning Compilation Chat) كان أسرع تطبيق LLM محلي لنظام Android في اختبارنا على أجهزة Snapdragon 8 Elite.** طوّره فريق MLC AI، ويُجمّع النماذج باستخدام إطار عمل MLCC الذي يستهدف NPU Hexagon من Snapdragon مباشرة — مسار تحسين غير متاح للتطبيقات التي تستخدم llama.cpp أو خلفيات Vulkan العامة.',
         items: [
           '**مكتبة النماذج:** منتقاة — يتضمن MLC Chat مجموعة من النماذج المُجمَّعة مسبقاً والمُحسَّنة للهاتف المحمول (Qwen3 1.7B وPhi-4 Mini وGemma 3 1B وLlama 3.2 1B). استيراد النماذج المخصصة متاح لكنه يتطلب سلسلة أدوات تجميع MLC — وليس عملية بنقرة واحدة.',
           '**استخدام NPU:** دعم موثّق لـ NPU Hexagon على Snapdragon 8 Elite (Galaxy S25 Ultra وOnePlus 13). قيس بـ ~40 رمز/ث على Qwen3 1.7B و~22 رمز/ث على Phi-4 Mini على S25 Ultra — مقابل ~12–16 رمز/ث بالمعالج فقط على الجهاز ذاته.',
@@ -7330,7 +7330,7 @@ snippetBlocks: [
           },
           {
             q: 'هل MLC Chat هو التطبيق الرسمي؟ وكيف أتجنب النسخ المقلّدة المزيفة على متجر Play؟',
-            a: 'يقدّم فريق MLC AI تطبيق MLC Chat الرسمي لنظام Android كملف APK مرتبط في وثائق Android الخاصة بـ MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html))، والكود المصدري على [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). لا تقدّم الوثائق رابطًا على Google Play، فلا تفترض أن أي تطبيق في متجر Play بهذا الاسم أو باسم مشابه رسمي. لم يتلقَّ التطبيق أي تحديث منذ 27 سبتمبر 2024. أما تطبيقات هذا الدليل المتاحة على Google Play، فتأكد من أن اسم المطوّر المعروض يطابق المشروع — الكود المصدري لتطبيق PocketPal AI موجود على [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)، وكود Maid على [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
+            a: 'يقدّم فريق MLC AI تطبيق MLC Chat الرسمي لنظام Android كملف APK مرتبط في وثائق Android الخاصة بـ MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html))، والكود المصدري على [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). لا تقدّم الوثائق رابطًا على Google Play، فلا تفترض أن أي تطبيق في متجر Play بهذا الاسم أو باسم مشابه رسمي. لم يتلقَّ التطبيق أي تحديث منذ 26 سبتمبر 2024. أما تطبيقات هذا الدليل المتاحة على Google Play، فتأكد من أن اسم المطوّر المعروض يطابق المشروع — الكود المصدري لتطبيق PocketPal AI موجود على [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)، وكود Maid على [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid).',
           },
         ],
       },
@@ -7388,7 +7388,7 @@ snippetBlocks: [
     title: '2026년 Android용 최고의 로컬 LLM 앱: 실제 스마트폰으로 비교한 6가지 앱',
     seoTitle: 'Android 로컬 LLM 실행 2026: 속도, NPU 및 설정 가이드',
     intro:
-      '**MLC Chat은 2026년 Android에서 가장 빠른 로컬 LLM 앱입니다 — Galaxy S25 Ultra와 OnePlus 13에서 Snapdragon의 Hexagon NPU를 활용해 Qwen3 1.7B 기준 ~40 tokens/s를 달성하며, 동일 기기에서 CPU 전용 앱의 8–12 tokens/s를 크게 앞섭니다. PocketPal AI는 대부분의 사용자에게 최고의 균형 잡힌 선택입니다: 모든 GGUF 모델 지원, 세련된 네이티브 인터페이스, Android 스토리지 올바른 처리를 갖추고 있습니다. Ollama via Termux는 고급 사용자를 위한 경로입니다 — 전체 Ollama 생태계(모든 모델, OpenAI 호환 API, 도구 사용)를 스마트폰에서 이용할 수 있으며, 터미널 설정이 필요합니다. Maid는 순수 오픈소스 선택지입니다: F-Droid 배포, Play Store 의존 없음, 파일 관리자에서 직접 GGUF 가져오기. Layla는 초보자 친화적인 앱으로 엄선된 모델 다운로드를 제공합니다. Private AI는 프라이버시를 중시하는 사용자를 위한 앱이며 설정이 간단합니다. Android 사용자는 iPhone보다 결정적인 이점을 가집니다: 사이드로딩, Termux, F-Droid 설치 기능이 iOS에서는 불가능한 도구를 제공합니다.** 2026년에 6가지 Android 앱이 인터넷 연결 없이 대형 언어 모델을 완전히 오프라인으로 실행합니다: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, PocketPal AI. 각 앱은 NPU 활용 방식, 모델 라이브러리의 폭, Android 통합 수준에서 차이가 있습니다 — 최적의 선택은 속도(MLC Chat의 Hexagon NPU), 최대 모델 유연성(Ollama via Termux), 또는 세련된 네이티브 인터페이스(Layla 또는 PocketPal AI) 중 무엇을 원하느냐에 달려 있습니다. 이 가이드는 Samsung Galaxy S25 Ultra(Snapdragon 8 Elite), Pixel 9 Pro(Tensor G5), OnePlus 13(Snapdragon 8 Elite)에서 여섯 앱을 비교하며, Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5의 추론 성능, Android 파편화의 현실, 각 앱의 스토리지·백그라운드 제한·Android 공유 패널 처리 방식을 다룹니다. MemoryAI는 주요 비교 이후에 추가되었으며 측정하지 않았습니다. Laria, Mobile LM Server, On Device LLM은 나중에 추가되었으며 이들도 측정하지 않았습니다.',
+      '**저희 테스트에서 MLC Chat은 Android에서 가장 빠른 로컬 LLM 앱이었습니다 — Galaxy S25 Ultra와 OnePlus 13에서 Snapdragon의 Hexagon NPU를 활용해 Qwen3 1.7B 기준 ~40 tokens/s를 달성하며, 동일 기기에서 CPU 전용 앱의 8–12 tokens/s를 크게 앞섭니다. 다만 Android용 APK는 2024년 9월 26일 이후 업데이트가 없으므로, 만능 앱이 아니라 속도 위주의 선택지로 보시기 바랍니다. PocketPal AI는 대부분의 사용자에게 최고의 균형 잡힌 선택입니다: 모든 GGUF 모델 지원, 세련된 네이티브 인터페이스, Android 스토리지 올바른 처리를 갖추고 있습니다. Ollama via Termux는 고급 사용자를 위한 경로입니다 — 전체 Ollama 생태계(모든 모델, OpenAI 호환 API, 도구 사용)를 스마트폰에서 이용할 수 있으며, 터미널 설정이 필요합니다. Maid는 순수 오픈소스 선택지입니다: F-Droid 배포, Play Store 의존 없음, 파일 관리자에서 직접 GGUF 가져오기. Layla는 초보자 친화적인 앱으로 엄선된 모델 다운로드를 제공합니다. Private AI는 프라이버시를 중시하는 사용자를 위한 앱이며 설정이 간단합니다. Android 사용자는 iPhone보다 결정적인 이점을 가집니다: 사이드로딩, Termux, F-Droid 설치 기능이 iOS에서는 불가능한 도구를 제공합니다.** 2026년에 6가지 Android 앱이 인터넷 연결 없이 대형 언어 모델을 완전히 오프라인으로 실행합니다: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, PocketPal AI. 각 앱은 NPU 활용 방식, 모델 라이브러리의 폭, Android 통합 수준에서 차이가 있습니다 — 최적의 선택은 속도(MLC Chat의 Hexagon NPU), 최대 모델 유연성(Ollama via Termux), 또는 세련된 네이티브 인터페이스(Layla 또는 PocketPal AI) 중 무엇을 원하느냐에 달려 있습니다. 이 가이드는 Samsung Galaxy S25 Ultra(Snapdragon 8 Elite), Pixel 9 Pro(Tensor G5), OnePlus 13(Snapdragon 8 Elite)에서 여섯 앱을 비교하며, Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5의 추론 성능, Android 파편화의 현실, 각 앱의 스토리지·백그라운드 제한·Android 공유 패널 처리 방식을 다룹니다. MemoryAI는 주요 비교 이후에 추가되었으며 측정하지 않았습니다. Laria, Mobile LM Server, On Device LLM은 나중에 추가되었으며 이들도 측정하지 않았습니다.',
     metaDescription:
       'Android에서 로컬 LLM이 실제로 작동하는 방식 2026 — S25 Ultra, Pixel 9 Pro, OnePlus 13에서 실제 벤치마크. NPU 속도, GGUF 지원, RAM 한계. 6개 앱 비교.',
     heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-ko.webp',
@@ -7425,14 +7425,14 @@ snippetBlocks: [
       '오프라인 ai 안드로이드 인터넷 없이',
     ],
     leadAnswerBlock:
-      '**⚠️ 경고: MLC Chat 앱은 2024년 9월 27일 이후(3개월 이상) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서는 Google Play가 아니라 APK로만 제공합니다.**',
+      '**⚠️ 경고: MLC Chat 앱은 2024년 9월 26일 이후(1년 이상 전) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서는 Google Play가 아니라 APK로만 제공합니다.**',
     quickAnswerTop: {
       ko: {
         question: '2026년 Android에서 로컬 AI를 실행하기 가장 좋은 앱은 무엇입니까?',
         answer:
-          'MLC Chat은 Hexagon NPU 지원 덕분에 Snapdragon 8 Elite 기기(S25 Ultra, OnePlus 13)에서 가장 빠릅니다 — Qwen3 1.7B 기준 ~40 tokens/s를 달성합니다. PocketPal AI는 광범위한 GGUF 지원, 세련된 인터페이스, Android 스토리지 올바른 처리로 대부분의 사용자에게 최고의 전반적 선택입니다. Ollama via Termux는 도구 사용과 OpenAI 호환 API를 포함한 완전한 Ollama 생태계를 제공합니다. Pixel 9 Pro(Tensor G5)에서는 타사 앱에 NPU 지원이 제한됩니다 — MLC Chat과 PocketPal AI 모두 CPU 전용으로 작동하며 Phi-4 Mini 기준 ~12–18 tokens/s를 제공합니다.',
+          '저희 테스트에서 MLC Chat은 Hexagon NPU 지원 덕분에 Snapdragon 8 Elite 기기(S25 Ultra, OnePlus 13)에서 가장 빨랐습니다(Qwen3 1.7B 기준 ~40 tokens/s). 다만 Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다. PocketPal AI는 광범위한 GGUF 지원, 세련된 인터페이스, Android 스토리지 올바른 처리로 대부분의 사용자에게 최고의 전반적 선택입니다. Ollama via Termux는 도구 사용과 OpenAI 호환 API를 포함한 완전한 Ollama 생태계를 제공합니다. Pixel 9 Pro(Tensor G5)에서는 타사 앱에 NPU 지원이 제한됩니다 — MLC Chat과 PocketPal AI 모두 CPU 전용으로 작동하며 Phi-4 Mini 기준 ~12–18 tokens/s를 제공합니다.',
         bullets: [
-          'MLC Chat — Snapdragon 8 Elite에서 Hexagon NPU로 가장 빠름: Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s. APK로만 제공되며, 2024년 9월 27일 이후 앱 업데이트가 없습니다.',
+          'MLC Chat — 저희 테스트에서 Snapdragon 8 Elite의 Hexagon NPU로 가장 빠름: Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s. APK로만 제공되며, 2024년 9월 26일 이후 앱 업데이트가 없습니다.',
           'PocketPal AI — 전반적으로 최고: GGUF 지원, 세련된 인터페이스, Android 스토리지 올바른 처리, Hugging Face 통합.',
           'Ollama via Termux — 고급 사용자에게 최고: 완전한 Ollama 생태계, 도구 사용, 기기 내 OpenAI 호환 API.',
           'Maid — 최고의 오픈소스 선택: F-Droid 배포, Google Play 의존 없음, 파일 관리자에서 직접 GGUF 가져오기.',
@@ -7486,7 +7486,7 @@ snippetBlocks: [
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat은 Snapdragon 8 Elite에서 속도 우위를 가집니다.** Hexagon NPU는 Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s, Phi-4 Mini 기준 ~22 tok/s를 제공합니다 — 동일 하드웨어에서 CPU 전용 앱보다 3–4배 빠릅니다.',
+          '**저희 Snapdragon 8 Elite 테스트에서 MLC Chat은 속도 우위를 보였습니다.** Hexagon NPU는 Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s, Phi-4 Mini 기준 ~22 tok/s를 제공합니다 — 동일 하드웨어에서 CPU 전용 앱보다 3–4배 빠릅니다. 앱 자체는 2024년 9월 26일 이후 업데이트가 없습니다.',
           '**PocketPal AI는 대부분의 Android 사용자에게 최고의 전반적 선택입니다.** 전체 GGUF 생태계를 지원하고, 모델 다운로드를 위한 Hugging Face 통합, Android 스토리지 올바른 처리, 6개 앱 중 가장 세련된 모바일 네이티브 인터페이스를 갖추고 있습니다.',
           '**Ollama via Termux는 Android에서 전체 Ollama 생태계와 OpenAI 호환 로컬 API를 제공합니다.** 여기서 로컬 API를 제공하는 유일한 앱은 아니지만(Mobile LM Server와 On Device LLM도 API를 안내합니다), 전체 Ollama 모델 라이브러리와 도구 사용을 쓸 수 있는 방법입니다.',
           '**Tensor G5(Pixel 9 Pro)는 타사 앱에 NPU를 노출하지 않습니다.** 6개 앱 모두 Pixel 9 Pro에서 CPU 전용으로 실행되며 Phi-4 Mini 기준 10–18 tok/s를 제공합니다 — Snapdragon 8 Elite 기기의 동등한 결과보다 느립니다.',
@@ -7524,7 +7524,7 @@ snippetBlocks: [
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MLC Chat은 Snapdragon의 Hexagon NPU 지원 덕분에 2026년 Android 로컬 LLM 속도에서 선두를 차지합니다 — Galaxy S25 Ultra에서 Phi-4 Mini 기준 ~22 tok/s, Qwen3 1.7B 기준 ~40 tok/s를 달성하며, 동일 하드웨어의 CPU 전용 대안보다 2–3배 빠릅니다.',
+            text: '저희 S25 Ultra 테스트에서 MLC Chat은 Snapdragon의 Hexagon NPU 지원 덕분에 Android 로컬 LLM 속도에서 선두를 차지했습니다 — Galaxy S25 Ultra에서 Phi-4 Mini 기준 ~22 tok/s, Qwen3 1.7B 기준 ~40 tok/s를 달성하며, 동일 하드웨어의 CPU 전용 대안보다 2–3배 빨랐으나, Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다.',
           },
           {
             type: 'plain-terms',
@@ -7694,7 +7694,7 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ 경고: MLC Chat 앱은 2024년 9월 27일 이후(3개월 이상) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서는 Google Play가 아니라 APK로만 제공합니다.** **MLC Chat(Machine Learning Compilation Chat)은 2026년 Snapdragon 8 Elite 기기에서 Android용 가장 빠른 로컬 LLM 앱입니다.** MLC AI 팀이 개발했으며, MLCC 프레임워크를 사용하여 Snapdragon의 Hexagon NPU를 직접 대상으로 모델을 컴파일합니다 — llama.cpp 또는 일반 Vulkan 백엔드를 사용하는 앱에서는 불가능한 최적화 경로입니다.',
+          '**⚠️ 경고: MLC Chat 앱은 2024년 9월 26일 이후(1년 이상 전) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서는 Google Play가 아니라 APK로만 제공합니다.** **MLC Chat(Machine Learning Compilation Chat)은 저희 Snapdragon 8 Elite 테스트에서 Android용 가장 빠른 로컬 LLM 앱이었습니다.** MLC AI 팀이 개발했으며, MLCC 프레임워크를 사용하여 Snapdragon의 Hexagon NPU를 직접 대상으로 모델을 컴파일합니다 — llama.cpp 또는 일반 Vulkan 백엔드를 사용하는 앱에서는 불가능한 최적화 경로입니다.',
         items: [
           '**모델 라이브러리:** 엄선됨 — MLC Chat은 모바일 최적화 사전 컴파일 모델 세트를 포함합니다(Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). 커스텀 모델 가져오기는 가능하지만 MLC 컴파일 도구 체인이 필요합니다 — 원클릭 프로세스가 아닙니다.',
           '**NPU 활용:** Snapdragon 8 Elite(Galaxy S25 Ultra, OnePlus 13)에서 Hexagon NPU 지원 검증됨. S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s, Phi-4 Mini 기준 ~22 tok/s로 측정됨 — 동일 하드웨어에서 CPU 전용 ~12–16 tok/s 대비.',
@@ -8249,7 +8249,7 @@ snippetBlocks: [
           },
           {
             q: 'MLC Chat은 공식 앱입니까? Play 스토어의 가짜 클론 앱은 어떻게 구별합니까?',
-            a: 'Android용 공식 MLC Chat 앱은 MLC AI 팀이 MLC의 Android 문서([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html))에 링크한 APK로 제공하며, 소스 코드는 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)에 있습니다. 문서에는 Google Play 링크가 없으므로, 같은 이름이나 비슷한 이름의 Play 스토어 앱을 공식 앱으로 간주하지 마십시오. 이 앱은 2024년 9월 27일 이후 업데이트가 없습니다. 이 가이드의 앱 중 Google Play에 있는 앱은 표시된 개발자가 프로젝트와 일치하는지 확인하십시오 — PocketPal AI의 소스 코드는 [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)에, Maid의 소스 코드는 [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid)에 있습니다.',
+            a: 'Android용 공식 MLC Chat 앱은 MLC AI 팀이 MLC의 Android 문서([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html))에 링크한 APK로 제공하며, 소스 코드는 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)에 있습니다. 문서에는 Google Play 링크가 없으므로, 같은 이름이나 비슷한 이름의 Play 스토어 앱을 공식 앱으로 간주하지 마십시오. 이 앱은 2024년 9월 26일 이후 업데이트가 없습니다. 이 가이드의 앱 중 Google Play에 있는 앱은 표시된 개발자가 프로젝트와 일치하는지 확인하십시오 — PocketPal AI의 소스 코드는 [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)에, Maid의 소스 코드는 [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid)에 있습니다.',
           },
         ],
       },
