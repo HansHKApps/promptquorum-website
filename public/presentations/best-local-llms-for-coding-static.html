@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Local LLMs for Coding 2026 | PromptQuorum</title>
+  <meta name="description" content="Kimi K2.6 (58.6 SWE-Bench Pro) vs Qwen 3.6 27B (77.2% SWE-bench) vs Devstral Small 24B — complete guide with hardware selection, setup, and performance benchmarks." />
+  <meta property="og:title" content="Best Local LLMs for Coding 2026 — PromptQuorum" />
+  <meta property="og:description" content="Kimi K2.6 (58.6 SWE-Bench Pro) vs Qwen 3.6 27B (77.2% SWE-bench) vs Devstral Small 24B" />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://www.promptquorum.com/local-llms/best-local-llms-for-coding" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: #f5f5f5;
+      overflow: hidden;
+    }
+
+    .presentation-container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      background: white;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 24px;
+      background: white;
+      border-bottom: 1px solid #e0e0e0;
+      flex-shrink: 0;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-left img {
+      height: 28px;
+      width: auto;
+    }
+
+    #header-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1f1f1f;
+      max-width: 600px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-links {
+      display: flex;
+      gap: 16px;
+    }
+
+    .header-links a {
+      font-size: 12px;
+      color: #6750a4;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .header-links a:hover {
+      color: #4a3a7f;
+    }
+
+    .content-area {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 48px 64px;
+      text-align: center;
+      overflow: hidden;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .slide.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .slide h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      font-weight: 700;
+      color: #1f1f1f;
+      margin-bottom: 12px;
+      line-height: 1.15;
+    }
+
+    .slide h2 {
+      font-size: clamp(24px, 3.5vw, 36px);
+      font-weight: 700;
+      color: #1f1f1f;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .slide p {
+      font-size: clamp(14px, 1.8vw, 17px);
+      color: #49454f;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+
+    .slide ul {
+      text-align: left;
+      font-size: clamp(14px, 1.6vw, 17px);
+      line-height: 1.6;
+      margin: 12px auto 0;
+      max-width: 92%;
+    }
+
+    .slide ul li {
+      margin-bottom: 10px;
+      color: #49454f;
+    }
+
+    .slide ol {
+      text-align: left;
+      font-size: clamp(14px, 1.6vw, 17px);
+      line-height: 1.6;
+      margin: 12px auto 0;
+      max-width: 92%;
+    }
+
+    .slide ol li {
+      margin-bottom: 9px;
+      color: #49454f;
+    }
+
+    .slide table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      font-size: clamp(14px, 1.5vw, 17px);
+      width: 90%;
+      max-width: 800px;
+    }
+
+    .slide table th,
+    .slide table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid #e0e0e0;
+      color: #49454f;
+    }
+
+    .slide table th {
+      background: #f7f2fa;
+      font-weight: 700;
+      color: #1f1f1f;
+    }
+
+    .slide table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .slide .subtitle {
+      font-size: clamp(15px, 2vw, 18px);
+      color: #79747e;
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    .slide .logo {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 12px;
+    }
+
+    .slide .comparison-stat {
+      font-size: clamp(18px, 2.8vw, 28px);
+      font-weight: 700;
+      color: #6750a4;
+      margin: 10px 0;
+    }
+
+    .slide .tip {
+      font-size: clamp(14px, 1.6vw, 16px);
+      color: #6750a4;
+      margin-top: 16px;
+      font-style: italic;
+    }
+
+    .slide .faq-item {
+      margin-bottom: 14px;
+      text-align: left;
+      max-width: 92%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .slide .faq-item strong {
+      font-size: clamp(13px, 1.5vw, 15px);
+      color: #1f1f1f;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .slide .faq-item p {
+      font-size: clamp(12px, 1.4vw, 14px);
+      color: #49454f;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      padding: 16px;
+      background: white;
+      border-top: 1px solid #e0e0e0;
+      flex-shrink: 0;
+    }
+
+    .controls button {
+      padding: 8px 16px;
+      background: #6750a4;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .controls button:hover:not(:disabled) {
+      background: #4a3a7f;
+    }
+
+    .controls button:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+    }
+
+    .slide-counter {
+      font-size: 13px;
+      color: #79747e;
+      font-weight: 600;
+      min-width: 60px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .slide {
+        padding: 32px 24px;
+      }
+
+      .header-left {
+        flex: 1;
+      }
+
+      #header-title {
+        font-size: 12px;
+      }
+
+      .header-links {
+        gap: 8px;
+      }
+
+      .header-links a {
+        font-size: 11px;
+      }
+    }
+
+    
+    @media (max-width: 640px) {
+      .slide { padding: 20px 16px; }
+      .slide h1 { font-size: clamp(20px, 5.5vw, 28px); }
+      .slide h2 { font-size: clamp(16px, 4.5vw, 22px); }
+      .slide p { font-size: 14px; margin-bottom: 10px; }
+      .slide ul { font-size: 1em; margin: 10px 0; }
+      .slide ul li { margin-bottom: 8px; }
+      .slide table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 0.85em; }
+      .slide table th, .slide table td { padding: 6px 8px; white-space: nowrap; }
+      .header { padding: 10px 12px; }
+      .header-left span { font-size: 12px; max-width: 110px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .header-links { gap: 8px; font-size: 11px; }
+      .subtitle { font-size: 14px; }
+      .logo { height: 24px; margin-bottom: 12px; }
+      .controls { padding: 10px 12px; }
+      .controls button { padding: 6px 12px; font-size: 12px; }
+    }
+
+    @media print {
+      .header,
+      .controls {
+        display: none;
+      }
+
+      .slide {
+        position: relative;
+        display: flex !important;
+        opacity: 1 !important;
+        page-break-after: always;
+        page-break-inside: avoid;
+        height: 100vh;
+        border: 1px solid #e0e0e0;
+        margin: 0;
+      }
+
+      body {
+        background: white;
+      }
+
+      .presentation-container {
+        height: auto;
+      }
+
+      .content-area {
+        position: static;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="presentation-container">
+    <div class="header">
+      <div class="header-left">
+        <img src="/logo.svg" alt="PromptQuorum" />
+        <span id="header-title">Best Local LLMs for Coding 2026</span>
+      </div>
+      <div class="header-links">
+        <a id="back-link" href="https://www.promptquorum.com/local-llms/best-local-llms-for-coding" target="_blank" rel="noopener">← Back to Article</a>
+        <a href="https://www.promptquorum.com" target="_blank" rel="noopener">PromptQuorum.com</a>
+      </div>
+    </div>
+
+    <div class="content-area" id="slides-container">
+      <!-- Slides will be dynamically injected here -->
+    </div>
+
+    <div class="controls">
+      <button id="prevBtn" onclick="changeSlide(-1)">← Prev</button>
+      <span class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">14</span></span>
+      <button id="nextBtn" onclick="changeSlide(1)">Next →</button>
+      <button onclick="document.getElementById('downloadPdf').click()" style="margin-left: 16px; background: #6750a4;">Save as PDF</button>
+      <a id="downloadPdf" href="#" style="display: none;"></a>
+    </div>
+  </div>
+
+  <script>
+    const CONTENT = {
+      en: {
+        title: 'Best Local LLMs for Coding in 2026',
+        slides: [
+          {
+            type: 'title',
+            h1: 'Best Local LLMs for Coding in 2026',
+            subtitle: 'Qwen3.8 27B vs Devstral Small 2 vs Laguna XS 2.1 — ranked by reported SWE-bench scores, RAM and FIM support.',
+            link: 'https://www.promptquorum.com/local-llms/best-local-llms-for-coding'
+          },
+          {
+            type: 'list',
+            h2: 'What Makes a Good Coding LLM?',
+            intro: 'In 2026, SWE-bench Pro and Verified have replaced HumanEval as the primary practical coding benchmarks.',
+            items: [
+              '<strong>SWE-bench:</strong> Tests real GitHub issue resolution — multi-file changes, codebase understanding, test writing.',
+              '<strong>Code-specific vs general:</strong> Dedicated coding models are fine-tuned on GitHub, Stack Overflow, and documentation.',
+              '<strong>Vendor-reported scores:</strong> Harnesses and task sets differ between vendors, so treat scores as directional, not head-to-head.',
+              '<strong>Fill-in-the-middle (FIM):</strong> Essential for IDE autocomplete. Enables code completion given context before AND after cursor.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'The Three Models to Know',
+            intro: 'Match model to your hardware.',
+            items: [
+              '<strong>Qwen3.8 27B:</strong> Dense 27B, 18 GB, 256K context, 61.7 SWE-bench Pro (Qwen-reported) — best overall for a 24 GB GPU or 32 GB Mac.',
+              '<strong>Devstral Small 2:</strong> 24B, 15 GB, 65.8% SWE-bench Verified (Mistral-reported) — best agentic coding on 16 GB.',
+              '<strong>Laguna XS 2.1:</strong> 33B total / 3B active MoE, 20 GB, 256K context, 70.9% SWE-bench Verified — long-horizon agentic sessions.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Reported Benchmark Scores',
+            intro: 'Pro and Verified are different SWE-bench variants — compare within one variant only.',
+            items: [
+              '<strong>SWE-bench Pro:</strong> Qwen3.8 27B 61.7 · Kimi K2.6 58.6 · Qwen 3.6 27B 53.5 (vendor-reported).',
+              '<strong>SWE-bench Verified:</strong> Laguna XS 2.1 70.9% · Devstral Small 2 65.8% · Qwen 3.6 27B 77.2% (vendor-reported).',
+              '<strong>LiveCodeBench v6:</strong> Qwen3.8 27B 90.3 (Qwen-reported).',
+              '<strong>Why it matters:</strong> Higher SWE-bench scores correlate with better multi-file coding, but test on your own code.'
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'Model Overview',
+            columns: ['Model', 'SWE-bench', 'Size (Ollama)', 'FIM'],
+            rows: [
+              { 'Model': 'Qwen3.8 27B', 'SWE-bench': '61.7 (Pro)', 'Size (Ollama)': '18 GB', 'FIM': '—' },
+              { 'Model': 'Devstral Small 2', 'SWE-bench': '65.8% (Verified)', 'Size (Ollama)': '15 GB', 'FIM': '—' },
+              { 'Model': 'Laguna XS 2.1', 'SWE-bench': '70.9% (Verified)', 'Size (Ollama)': '20 GB', 'FIM': '—' },
+              { 'Model': 'Codestral 22B', 'SWE-bench': '—', 'Size (Ollama)': '13 GB', 'FIM': 'Yes (primary)' },
+              { 'Model': 'Qwen3 8B', 'SWE-bench': '—', 'Size (Ollama)': '5 GB', 'FIM': 'Yes' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Which Model Should You Use?',
+            intro: 'Select based on your hardware first, use case second.',
+            items: [
+              '<strong>8 GB RAM:</strong> ollama run qwen3:8b — best quality-speed tradeoff, 5 GB VRAM.',
+              '<strong>16 GB RAM:</strong> ollama run devstral-small-2 — agentic coding, multi-file edits, 15 GB.',
+              '<strong>24 GB GPU or 32 GB Mac:</strong> ollama run qwen3.8 — 18 GB, best overall.',
+              '<strong>IDE autocomplete:</strong> ollama run codestral:22b via Continue.dev — FIM-optimized.',
+              '<strong>64 GB machines:</strong> ollama run qwen3-coder-next — 80B MoE, 3B active, 52 GB.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: '#1: Qwen3.8 27B',
+            intro: 'The best local coding LLM for a 24 GB GPU or 32 GB Mac.',
+            items: [
+              '<strong>Architecture:</strong> Dense — all 27B parameters active per token, Apache 2.0 license.',
+              '<strong>Performance:</strong> 61.7 SWE-bench Pro, 90.3 LiveCodeBench v6 (Qwen-reported), 256K context.',
+              '<strong>Best for:</strong> Multi-file reasoning, debugging and refactoring.',
+              '<strong>Size:</strong> 18 GB download on Ollama (Q4_K_M).',
+              '<strong>Setup:</strong> ollama run qwen3.8'
+            ]
+          },
+          {
+            type: 'list',
+            h2: '#2 & #3: Devstral Small 2 and Laguna XS 2.1',
+            intro: 'Specialized for agentic coding.',
+            items: [
+              '<strong>Devstral Small 2:</strong> 24B, 15 GB, tool calling, multi-file edits, debugging loops. Apache 2.0. Needs Ollama 0.13.3+.',
+              '<strong>Laguna XS 2.1:</strong> 33B total / 3B active MoE, 20 GB, 256K context, OpenMDW-1.1 license.',
+              '<strong>Use Devstral:</strong> For aider and multi-step agentic workflows on 16 GB.',
+              '<strong>Use Laguna:</strong> For multi-hour agentic sessions that need a large context window.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: '#4 & #5: Codestral 22B and Qwen3 8B',
+            intro: 'IDE autocomplete and the 8 GB tier.',
+            items: [
+              '<strong>Codestral 22B:</strong> FIM-optimized autocomplete via Continue.dev. 13 GB, 32K context.',
+              '<strong>Qwen3 8B:</strong> Best for 8 GB machines. 5 GB VRAM, FIM support.',
+              '<strong>Alternative:</strong> qwen3-coder:30b (19 GB, Apache 2.0) for repository-aware completion on 24 GB.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Kimi K2.6 and K2.7 Code: Not a Local Pick',
+            intro: 'The largest open coding models need server-class hardware.',
+            items: [
+              '<strong>Size:</strong> 1T total / 32B active MoE, 256K context.',
+              '<strong>Ollama:</strong> Only cloud tags (kimi-k2.6:cloud, kimi-k2.7-code:cloud) — prompts leave your machine.',
+              '<strong>Local runs:</strong> Community GGUF builds need about 310–470 GB of memory.',
+              '<strong>For privacy:</strong> Use Qwen3.8 27B, Devstral Small 2 or Laguna XS 2.1 instead.'
+            ]
+          },
+          {
+            type: 'numbered',
+            h2: 'Common Mistakes With Local Coding Models',
+            items: [
+              '<strong>Using HumanEval as the only benchmark:</strong> SWE-bench is a better predictor of real-world coding performance in 2026.',
+              '<strong>Wrong context length:</strong> Ollama\'s runtime picks a VRAM-tiered default. Set num_ctx 32768 for multi-file code review.',
+              '<strong>Expecting IDE replacement:</strong> Local models generate code. They do not provide IDE features like real-time error detection or type checking.',
+              '<strong>Using Q3_K_S quantization:</strong> Below Q4_K_M, code generation accuracy drops significantly. Logical errors and syntax bugs increase.',
+              '<strong>Judging MoE models by active parameters:</strong> Laguna XS 2.1 activates 3B, but all 33B must fit in memory (20 GB).'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: 'Quick FAQ',
+            faqs: [
+              { q: 'What is SWE-bench?', a: 'SWE-bench tests a model\'s ability to resolve real GitHub issues — multi-file changes, codebase understanding, test writing. SWE-bench Pro and Verified are different variants, so their scores are not interchangeable.' },
+              { q: 'What is FIM (fill-in-the-middle)?', a: 'Code completion given context before AND after the cursor. Required for IDE autocomplete. Codestral 22B and Qwen3 8B support it.' },
+              { q: 'Can local models replace GitHub Copilot?', a: 'Codestral 22B via Continue.dev can cover most autocomplete tasks. For complex multi-file reasoning, cloud models tend to keep an edge on the hardest tasks.' },
+              { q: 'Can I run Kimi K2.6 locally?', a: 'Only on server-class hardware. Ollama lists it as a cloud tag only; community GGUF builds need 300+ GB of memory.' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Next Steps',
+            intro: 'Ready to run a coding model locally?',
+            items: [
+              '<strong>Install Ollama:</strong> Download from ollama.com. Takes 2 minutes.',
+              '<strong>Pick your model:</strong> Use the hardware guide above.',
+              '<strong>Run it:</strong> ollama run qwen3:8b, devstral-small-2 or qwen3.8, depending on RAM.',
+              '<strong>Integrate with IDE:</strong> Install Continue.dev VS Code extension. Enable FIM-based code completion.',
+              '<strong>Learn more:</strong> Visit the full article for regional compliance notes (GDPR, METI, China Data Security Law).'
+            ]
+          },
+          {
+            type: 'cta',
+            h2: 'Ready to Get Started?',
+            body: 'Get the complete guide with setup instructions, regional compliance, and FAQ.',
+            cta: 'Read Full Article',
+            href: 'https://www.promptquorum.com/local-llms/best-local-llms-for-coding'
+          }
+        ]
+      },
+      de: {
+        title: 'Beste lokale LLMs für Coding 2026',
+        slides: [
+          { type: 'title', h1: 'Beste lokale LLMs für Coding 2026', subtitle: 'Qwen3.8 27B, Devstral Small 2, Laguna XS 2.1 — see the English version for details.', link: 'https://www.promptquorum.com/local-llms/best-local-llms-for-coding?lang=de' },
+          { type: 'list', h2: 'Top 3 Models', items: ['Qwen3.8 27B: 61.7 SWE-bench Pro (Qwen), 18 GB', 'Devstral Small 2: agentic coding, 15 GB', 'Laguna XS 2.1: long-horizon agentic coding, 20 GB'] }
+        ]
+      },
+      fr: {
+        title: 'Meilleurs LLM locaux pour le codage 2026',
+        slides: [
+          { type: 'title', h1: 'Meilleurs LLM locaux pour le codage 2026', subtitle: 'Qwen3.8 27B, Devstral Small 2, Laguna XS 2.1 — see the English version for details.', link: 'https://www.promptquorum.com/local-llms/best-local-llms-for-coding?lang=fr' },
+          { type: 'list', h2: 'Top 3 Models', items: ['Qwen3.8 27B: 61.7 SWE-bench Pro (Qwen), 18 GB', 'Devstral Small 2: agentic coding, 15 GB', 'Laguna XS 2.1: long-horizon agentic coding, 20 GB'] }
+        ]
+      },
+      ja: {
+        title: '2026年の最高のローカルコーディングLLM',
+        slides: [
+          { type: 'title', h1: '2026年の最高のローカルコーディングLLM', subtitle: 'Qwen3.8 27B, Devstral Small 2, Laguna XS 2.1 — see the English version for details.', link: 'https://www.promptquorum.com/local-llms/best-local-llms-for-coding?lang=ja' },
+          { type: 'list', h2: 'Top 3 Models', items: ['Qwen3.8 27B: 61.7 SWE-bench Pro (Qwen), 18 GB', 'Devstral Small 2: agentic coding, 15 GB', 'Laguna XS 2.1: long-horizon agentic coding, 20 GB'] }
+        ]
+      },
+      zh: {
+        title: '2026年最佳本地编码LLM',
+        slides: [
+          { type: 'title', h1: '2026年最佳本地编码LLM', subtitle: 'Qwen3.8 27B, Devstral Small 2, Laguna XS 2.1 — see the English version for details.', link: 'https://www.promptquorum.com/local-llms/best-local-llms-for-coding?lang=zh' },
+          { type: 'list', h2: 'Top 3 Models', items: ['Qwen3.8 27B: 61.7 SWE-bench Pro (Qwen), 18 GB', 'Devstral Small 2: agentic coding, 15 GB', 'Laguna XS 2.1: long-horizon agentic coding, 20 GB'] }
+        ]
+      }
+    };
+
+    function renderSlide(slide) {
+      let html = '';
+      const articleUrl = 'https://www.promptquorum.com/local-llms/best-local-llms-for-coding?lang=' + lang;
+      const footerLink = `<p style="position: absolute; bottom: 16px; right: 16px; font-size: 11px; color: #999;"><a href="${articleUrl}" target="_blank" rel="noopener" style="color: #999; text-decoration: none; border-bottom: 1px solid #ddd;">← Article</a></p>`;
+
+      switch (slide.type) {
+        case 'title':
+          html = `
+            <img src="/logo.svg" alt="PromptQuorum" class="logo" />
+            <h1>${slide.h1}</h1>
+            <p class="subtitle">${slide.subtitle}</p>
+            <p style="margin-top: 40px; font-size: 18px; color: #79747e;">
+              <a href="${slide.link}" target="_blank" rel="noopener" style="color: #79747e; text-decoration: none;">Open Full Article →</a>
+            </p>
+            ${footerLink}
+          `;
+          break;
+
+        case 'list':
+          html = `<h2>${slide.h2}</h2>`;
+          if (slide.intro) html += `<p class="subtitle">${slide.intro}</p>`;
+          if (slide.image) {
+            html += `<img src="${slide.image}" alt="${slide.h2}" style="max-width: 82%; height: 240px; object-fit: contain; margin: 6px 0;">`;
+          } else {
+            html += '<ul style="text-align: left;">';
+            slide.items.forEach(item => {
+              html += `<li>${item}</li>`;
+            });
+            html += '</ul>';
+          }
+          html += footerLink;
+          break;
+
+        case 'table':
+          html = `<h2>${slide.h2}</h2>`;
+          html += '<table><tr>';
+          slide.columns.forEach(col => {
+            html += `<th>${col}</th>`;
+          });
+          html += '</tr>';
+          slide.rows.forEach(row => {
+            html += '<tr>';
+            slide.columns.forEach(col => {
+              html += `<td>${row[col]}</td>`;
+            });
+            html += '</tr>';
+          });
+          html += '</table>';
+          html += footerLink;
+          break;
+
+        case 'comparison':
+          html = `
+            <h2>${slide.h2}</h2>
+            ${slide.image ? `<img src="${slide.image}" alt="${slide.h2}" style="max-width: 85%; height: 260px; object-fit: contain; margin: 8px 0;">` : ''}
+            ${!slide.image ? `<p class="comparison-stat">${slide.line1}</p><p class="comparison-stat">${slide.line2}</p><p class="tip">${slide.tip}</p>` : ''}
+            ${footerLink}
+          `;
+          break;
+
+        case 'numbered':
+          html = `<h2>${slide.h2}</h2>`;
+          html += '<ol style="text-align: left; font-size: 1em; line-height: 1.8; margin-top: 20px;">';
+          slide.items.forEach(item => {
+            html += `<li>${item}</li>`;
+          });
+          html += '</ol>';
+          html += footerLink;
+          break;
+
+        case 'faq':
+          html = `<h2>${slide.h2}</h2>`;
+          html += '<div style="text-align: left; max-width: 90%; margin: 0 auto;">';
+          slide.faqs.forEach(faq => {
+            html += `<div class="faq-item"><strong>Q: ${faq.q}</strong><p>A: ${faq.a}</p></div>`;
+          });
+          html += '</div>';
+          html += footerLink;
+          break;
+
+        case 'cta':
+          html = `
+            <h2>${slide.h2}</h2>
+            <p>${slide.body}</p>
+            <a href="${slide.href}" target="_blank" rel="noopener" style="display: inline-block; margin-top: 24px; padding: 14px 32px; background: #6750a4; color: white; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 16px;">${slide.cta}</a>
+            ${footerLink}
+          `;
+          break;
+      }
+
+      return `<div class="slide ${slide.type}">${html}</div>`;
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    const lang = params.get('lang') || 'en';
+    const content = CONTENT[lang] || CONTENT.en;
+
+    // Update header
+    document.getElementById('header-title').textContent = content.title;
+    const backLink = document.getElementById('back-link');
+    backLink.href += `?lang=${lang}`;
+
+    // Render all slides
+    const container = document.getElementById('slides-container');
+    content.slides.forEach(slide => {
+      container.innerHTML += renderSlide(slide);
+    });
+
+    // Initialize navigation
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+    document.getElementById('totalSlides').textContent = totalSlides;
+
+    function showSlide(n) {
+      if (n >= totalSlides) currentSlide = totalSlides - 1;
+      else if (n < 0) currentSlide = 0;
+
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[currentSlide].classList.add('active');
+
+      document.getElementById('currentSlide').textContent = currentSlide + 1;
+      document.getElementById('prevBtn').disabled = currentSlide === 0;
+      document.getElementById('nextBtn').disabled = currentSlide === totalSlides - 1;
+    }
+
+    function changeSlide(n) {
+      currentSlide += n;
+      showSlide(currentSlide);
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+      if (e.key === 'ArrowRight') changeSlide(1);
+    });
+
+    // Print handlers
+    window.addEventListener('beforeprint', () => {
+      slides.forEach(slide => { slide.style.display = 'flex !important'; });
+    });
+
+    window.addEventListener('afterprint', () => {
+      slides.forEach(slide => { slide.style.removeProperty('display'); });
+      showSlide(currentSlide);
+    });
+
+    // PDF download
+    document.getElementById('downloadPdf').href = 'javascript:window.print()';
+
+    showSlide(0);
+  </script>
+</body>
+</html>
