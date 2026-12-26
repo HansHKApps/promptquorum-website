@@ -90,11 +90,6 @@
       "observed"
     ],
     [
-      "Por que foi testado",
-      "O Draw Things ficou em 4º lugar em cliques nos últimos 28 dias nos dados do Google Search Console do testador (abrangência do ranking não registrada). Os cliques em japonês superaram os em inglês; o coreano ficou em terceiro e o chinês em quarto.",
-      "tester-estimate"
-    ],
-    [
       "Objetivo",
       "Não declarado nas anotações. Deduzido delas: instalar o Draw Things em um Mac de 24 GB, fazer um modelo rodar, gerar imagens e tentar uma tarefa real (uma imagem de capa para o PromptQuorum).",
       "assumption"
@@ -152,7 +147,7 @@
       "Não testada."
     ]
   ],
-  "scores_note": "As pontuações são propostas derivadas das evidências abaixo (1 = ruim, 5 = muito bom). Cabe ao testador confirmá-las.",
+  "scores_note": "As pontuações são provisórias e derivam das evidências abaixo (1 = ruim, 5 = muito bom).",
   "tldr": [
     [
       "tester-estimate",
@@ -877,7 +872,7 @@
     ]
   ],
   "sources": [
-    "Anotações do teste prático do testador, iniciadas em 6 de outubro de 2026 (documento original; PDF das anotações originais a ser adicionado).",
+    "Anotações do teste prático do testador, iniciadas em 6 de outubro de 2026 (documento original).",
     "Página da Mac App Store e drawthings.ai/pricing, conforme vistas e coladas pelo testador.",
     "Pesquisa do ChatGPT sobre a empresa, conforme colada pelo testador. Fontes citadas nela: Ars Technica, ToolJunction, Product Hunt, Swift Package Index, Medium.",
     "Resposta do Perplexity sobre modelos para um Mac de 24 GB, conforme colada pelo testador."
@@ -1323,8 +1318,8 @@
     "label_intro": "Cada afirmação traz um rótulo:",
     "legend_link": "O que significam os rótulos",
     "disclosure_label": "Transparência.",
-    "raw_notes": "PDF das anotações originais:",
-    "to_be_added": "a ser adicionado",
+    "raw_notes": "",
+    "to_be_added": "",
     "moments_h": "Seis momentos que marcaram este teste",
     "see_context": "Ver no contexto",
     "story_h": "Como o teste transcorreu",
@@ -1384,7 +1379,7 @@
     "gallery_h": "Mais imagens do teste",
     "legend_h": "Como ler os rótulos",
     "sources_h": "Fontes",
-    "footer_line": "ID do teste {id} · Padrão de teste v{version} · PDF das anotações originais: a ser adicionado",
+    "footer_line": "ID do teste {id} · Padrão de teste v{version}",
     "crumb_home": "Início",
     "crumb_directory": "Diretório",
     "crumb_test": "Teste prático do {app}",

@@ -90,11 +90,6 @@
       "observed"
     ],
     [
-      "测试原因",
-      "在测试者的 Google Search Console 数据中，Draw Things 在过去 28 天的点击量排名第 4（排名范围未记录）。日语点击量高于英语；韩语第三，中文第四。",
-      "tester-estimate"
-    ],
-    [
       "测试目标",
       "笔记中未写明。据笔记推断：在 24 GB 的 Mac 上安装 Draw Things，让一个模型跑起来，生成图像，并尝试一项真实任务（为 PromptQuorum 制作一张头图）。",
       "assumption"
@@ -152,7 +147,7 @@
       "未测试。"
     ]
   ],
-  "scores_note": "评分是根据下方证据提出的建议值（1 = 差，5 = 很好），需由测试者确认。",
+  "scores_note": "评分为暂定值，依据下方证据得出（1 = 差，5 = 很好）。",
   "tldr": [
     [
       "tester-estimate",
@@ -877,7 +872,7 @@
     ]
   ],
   "sources": [
-    "测试者的上手测试笔记，始于 2026年10月6日（原始文档；原始笔记的 PDF 待补充）。",
+    "测试者的上手测试笔记，始于 2026年10月6日（原始文档）。",
     "Mac App Store 页面和 drawthings.ai/pricing，由测试者查看并粘贴。",
     "测试者粘贴的 ChatGPT 公司调研。其中引用的来源：Ars Technica、ToolJunction、Product Hunt、Swift Package Index、Medium。",
     "测试者粘贴的 Perplexity 回答，内容为适合 24 GB Mac 的模型。"
@@ -1323,8 +1318,8 @@
     "label_intro": "每条陈述都带有标签：",
     "legend_link": "标签含义",
     "disclosure_label": "利益披露。",
-    "raw_notes": "原始笔记 PDF：",
-    "to_be_added": "待补充",
+    "raw_notes": "",
+    "to_be_added": "",
     "moments_h": "左右这次测试的六个时刻",
     "see_context": "查看上下文",
     "story_h": "测试经过",
@@ -1384,7 +1379,7 @@
     "gallery_h": "测试中的更多图片",
     "legend_h": "如何理解标签",
     "sources_h": "资料来源",
-    "footer_line": "测试编号 {id} · 测试标准 v{version} · 原始笔记 PDF：待补充",
+    "footer_line": "测试编号 {id} · 测试标准 v{version}",
     "crumb_home": "首页",
     "crumb_directory": "目录",
     "crumb_test": "{app} 上手测试",

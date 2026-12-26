@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Ultimate Vocal Remover is a desktop app that removes vocals from songs and splits audio into stems with MDX-Net, VR, Demucs, Roformer and other models. It suits people who want a free separation tool that runs on their own computer and are comfortable choosing between models and settings.',
         bullets: [
-          'Platforms: Windows 10 and 11, macOS 12 or newer; Linux not yet in UVR 6.',
+          'Platforms: Windows 10 and 11, macOS 12+ (Intel), 13.4+ (Apple Silicon); Linux not yet in UVR 6.',
           'Price: free; the maker accepts donations.',
           'License: MIT for the UVR code; each model has its own license.',
           'GPU: separate installers for NVIDIA, RTX 50, AMD Radeon and DirectML; a CPU-only run is possible.',
@@ -338,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Ultimate Vocal Remover ist eine Desktop-App, die Gesang aus Songs entfernt und Audio mit MDX-Net-, VR-, Demucs-, Roformer- und weiteren Modellen in Stems trennt. Sie eignet sich für Menschen, die ein kostenloses Trennwerkzeug suchen, das auf dem eigenen Computer läuft, und die Modelle und Einstellungen selbst wählen möchten.',
         bullets: [
-          'Plattformen: Windows 10 und 11, macOS 12 oder neuer; Linux noch nicht in UVR 6.',
+          'Plattformen: Windows 10 und 11, macOS 12+ (Intel), 13.4+ (Apple Silicon); Linux noch nicht in UVR 6.',
           'Preis: kostenlos; der Hersteller nimmt Spenden an.',
           'Lizenz: MIT für den UVR-Code; jedes Modell hat eine eigene Lizenz.',
           'GPU: eigene Installer für NVIDIA, RTX 50, AMD Radeon und DirectML; ein Lauf nur mit der CPU ist möglich.',
@@ -624,7 +624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Ultimate Vocal Remover es una app de escritorio que quita la voz de las canciones y separa el audio en stems con modelos MDX-Net, VR, Demucs, Roformer y otros. Encaja con quien quiere una herramienta de separación gratuita que se ejecute en su propio ordenador y le da igual elegir entre modelos y ajustes.',
         bullets: [
-          'Plataformas: Windows 10 y 11, macOS 12 o posterior; Linux aún no está en UVR 6.',
+          'Plataformas: Windows 10 y 11, macOS 12+ (Intel), 13.4+ (Apple Silicon); Linux aún no está en UVR 6.',
           'Precio: gratis; el desarrollador acepta donaciones.',
           'Licencia: MIT para el código de UVR; cada modelo tiene su propia licencia.',
           'GPU: instaladores distintos para NVIDIA, RTX 50, AMD Radeon y DirectML; es posible ejecutarlo solo con la CPU.',
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Ultimate Vocal Remover est une application de bureau qui retire la voix des morceaux et sépare l\'audio en stems avec des modèles MDX-Net, VR, Demucs, Roformer et d\'autres. Elle convient à ceux qui veulent un outil de séparation gratuit exécuté sur leur propre ordinateur et qui ne craignent pas de choisir entre modèles et réglages.',
         bullets: [
-          'Plateformes : Windows 10 et 11, macOS 12 ou plus récent ; Linux pas encore dans UVR 6.',
+          'Plateformes : Windows 10 et 11, macOS 12+ (Intel), 13.4+ (Apple Silicon) ; Linux pas encore dans UVR 6.',
           'Prix : gratuit ; le développeur accepte les dons.',
           'Licence : MIT pour le code d\'UVR ; chaque modèle a sa propre licence.',
           'GPU : installeurs distincts pour NVIDIA, RTX 50, AMD Radeon et DirectML ; une exécution sur le seul processeur est possible.',
@@ -1196,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Ultimate Vocal Removerは、MDX-Net、VR、Demucs、Roformerなどのモデルで曲からボーカルを取り除き、音声をステムに分けるデスクトップアプリです。自分のコンピューターで動く無料の分離ツールが欲しく、モデルや設定を選ぶことに抵抗がない人に向いています。',
         bullets: [
-          '対応プラットフォーム：Windows 10と11、macOS 12以降。UVR 6のLinux版はまだありません。',
+          '対応プラットフォーム：Windows 10と11、macOS 12以降（Intel）、13.4以降（Apple Silicon）。UVR 6のLinux版はまだありません。',
           '価格：無料。開発者は寄付を受け付けています。',
           'ライセンス：UVRのコードはMIT。各モデルには個別のライセンスがあります。',
           'GPU：NVIDIA、RTX 50、AMD Radeon、DirectMLごとに別のインストーラー。CPUのみでの実行も可能です。',
@@ -1482,7 +1482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'O Ultimate Vocal Remover é um app de desktop que remove vocais de músicas e separa o áudio em stems com modelos MDX-Net, VR, Demucs, Roformer e outros. Serve para quem quer uma ferramenta de separação gratuita que rode no próprio computador e não se incomoda de escolher entre modelos e configurações.',
         bullets: [
-          'Plataformas: Windows 10 e 11, macOS 12 ou mais recente; Linux ainda não está no UVR 6.',
+          'Plataformas: Windows 10 e 11, macOS 12+ (Intel), 13.4+ (Apple Silicon); Linux ainda não está no UVR 6.',
           'Preço: grátis; o desenvolvedor aceita doações.',
           'Licença: MIT para o código do UVR; cada modelo tem a própria licença.',
           'GPU: instaladores separados para NVIDIA, RTX 50, AMD Radeon e DirectML; dá para rodar só na CPU.',
@@ -1768,7 +1768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Ultimate Vocal Remover 是一款桌面应用，使用 MDX-Net、VR、Demucs、Roformer 等模型去除歌曲人声并把音频分离为音轨。适合想要一款在自己电脑上运行的免费分离工具、并且不介意自行选择模型和设置的人。',
         bullets: [
-          '平台：Windows 10 和 11、macOS 12 或更新版本；UVR 6 暂无 Linux 版。',
+          '平台：Windows 10 和 11、macOS 12+（Intel）、13.4+（Apple Silicon）；UVR 6 暂无 Linux 版。',
           '价格：免费；开发者接受捐赠。',
           '许可证：UVR 代码为 MIT；每个模型有各自的许可证。',
           '显卡：NVIDIA、RTX 50、AMD Radeon 和 DirectML 各有独立安装包；也可只用 CPU 运行。',
@@ -2054,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Ultimate Vocal Remover تطبيق مكتبي يزيل الصوت الغنائي من الأغاني ويفصل الصوت إلى مسارات بنماذج MDX-Net وVR وDemucs وRoformer وغيرها. يناسب من يريد أداة فصل مجانية تعمل على جهازه ولا يمانع اختيار النماذج والإعدادات بنفسه.',
         bullets: [
-          'المنصات: Windows 10 و11 وmacOS 12 أو أحدث؛ لا يتوفر Linux في UVR 6 بعد.',
+          'المنصات: Windows 10 و11 وmacOS 12+ (Intel) و13.4+ (Apple Silicon)؛ لا يتوفر Linux في UVR 6 بعد.',
           'السعر: مجاني؛ ويقبل المطوّر التبرعات.',
           'الترخيص: MIT لشيفرة UVR؛ ولكل نموذج ترخيصه الخاص.',
           'بطاقة الرسوميات: مثبّتات منفصلة لـ NVIDIA وRTX 50 وAMD Radeon وDirectML؛ ويمكن التشغيل على المعالج فقط.',
@@ -2340,7 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Ultimate Vocal Remover는 MDX-Net, VR, Demucs, Roformer 등의 모델로 노래에서 보컬을 제거하고 오디오를 스템으로 나누는 데스크톱 앱입니다. 자신의 컴퓨터에서 실행되는 무료 분리 도구를 원하고, 모델과 설정을 직접 고르는 데 부담이 없는 분께 적합합니다.',
         bullets: [
-          '플랫폼: Windows 10과 11, macOS 12 이상. UVR 6의 Linux 버전은 아직 없습니다.',
+          '플랫폼: Windows 10과 11, macOS 12+(Intel), 13.4+(Apple Silicon). UVR 6의 Linux 버전은 아직 없습니다.',
           '가격: 무료이며 개발자는 후원을 받습니다.',
           '라이선스: UVR 코드는 MIT이며, 각 모델에는 별도 라이선스가 있습니다.',
           'GPU: NVIDIA, RTX 50, AMD Radeon, DirectML별로 설치 파일이 따로 있으며 CPU만으로도 실행할 수 있습니다.',

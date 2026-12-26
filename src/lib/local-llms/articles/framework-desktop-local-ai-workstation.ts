@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What the Framework Desktop Is',
         content: [
           '**The Framework Desktop is a small Mini-ITX desktop from Framework Computer built around AMD Ryzen AI Max processors, sold either as a DIY Edition or as a pre-built system with Fedora.** The DIY Edition leaves storage and operating system to the buyer, and the Ryzen AI Max PRO 400 Series configuration is the one that offers 192 GB of unified memory.',
-          'Framework opened pre-orders for the 192 GB model with the Ryzen AI Max+ PRO 495 on 2026-09-30, according to [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo), with one batch built from memory inventory it already held and shipments from November. Framework\'s European store pages on 2026-12-12 show limited batches 1 and 2 as shipped and batch 3, due in December, as out of stock.',
+          'Framework opened pre-orders for the 192 GB model with the Ryzen AI Max+ PRO 495 on 2026-09-30, according to [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo), with one initial batch built from memory inventory it already held and shipments from November; later batches were added. Framework\'s European store pages on 2026-12-12 show limited batches 1 and 2 as shipped and batch 3, due in December, as out of stock.',
         ],
       },
       specs: {
@@ -128,7 +128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuration': '192 GB PRO 495, Mainboard only', 'US price': '$6,469', 'Source and date': 'Framework Mainboard page, 2026-10-31, estimated total excl. taxes', 'Status': 'Limited Batch 3 (December); EU page shows all batches sold out' },
           { 'Configuration': '128 GB Ryzen AI Max+ 395', 'US price': '$3,449', 'Source and date': 'Phoronix 2026-09-30', 'Status': 'Current model' },
         ],
-        note: 'Framework\'s announcement described one initial batch, and said pricing and timing of further batches depend on memory cost and supply. Framework\'s European store pages on 2026-12-12 show batches 1 and 2 as shipped and batch 3, listed for December, as sold out. A fully refundable deposit reserves a unit (US Mainboard page: $100), and a 30-day return guarantee is listed. See [Framework Desktop](https://frame.work/desktop) for the live configurator.',
+        note: 'Framework\'s announcement described one initial batch, and said pricing and timing of further batches depend on memory cost and supply; later batches have since been added. Framework\'s European store pages on 2026-12-12 show batches 1 and 2 as shipped and batch 3, listed for December, as sold out. A fully refundable deposit reserves a unit (US Mainboard page: $100), and a 30-day return guarantee is listed. See [Framework Desktop](https://frame.work/desktop) for the live configurator.',
       },
       evidence: {
         id: 'evidence',
@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What are the size, weight and memory bandwidth of the Framework Desktop?',
-            a: 'It measures 96.8 x 205.5 x 226.1 mm (4.5 L) and weighs 3.1 kg. The 192 GB model is quoted at 273 GB/s, about 6.7 percent more theoretical bandwidth than the top Strix Halo configuration.',
+            a: 'It measures 96.8 x 205.5 x 226.1 mm (4.5 L) and weighs 3.1 kg. The 192 GB model is quoted at 273 GB/s, about 6.7 percent more theoretical bandwidth than the Ryzen AI Max+ 395.',
           },
         ],
       },
@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Framework: What 192GB Changes for Local AI on the Framework Desktop](https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop) — Framework\'s own speed tests on the 192 GB model, with method and software.',
           '[Framework Mainboard (Ryzen AI Max PRO 400 Series)](https://frame.work/products/desktop-mainboard-amd-aimax400) — Estimated total, deposit, batch status and return guarantee.',
           '[Framework Desktop DIY Edition (PRO 400 Series)](https://frame.work/products/desktop-diy-amd-aimax400) — Batch status and non-upgradeable LPDDR5x-8533 statement on the European store.',
-          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Official announcement: 273 GB/s, single batch, Fedora, no Windows, USB4 networking patch.',
+          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Official announcement: 273 GB/s, one initial batch, Fedora, no Windows, USB4 networking patch.',
           '[Phoronix: Framework Desktop with Ryzen AI Max+ PRO 495](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) — 192 GB pricing, 128 GB comparison price, CPU clocks and TDP.',
           '[Guru3D: Framework Desktop adds Ryzen AI PRO 495 and 192GB](https://www.guru3d.com/story/framework-desktop-adds-ryzen-ai-pro-495-and-192gb-lpddr5x-for/) — Specifications, Windows note and LPDDR5X versus HBM caution.',
           '[Wccftech: Framework 192 GB Desktop and DeepSeek V4-Flash](https://wccftech.com/framework-amd-ryzen-ai-max-pro-495-pc-desktop-192-gb-memory-runs-deepseek-v4-flash/amp/) — Framework\'s DeepSeek V4-Flash Q8 claim as reported.',
@@ -319,7 +319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was der Framework Desktop ist',
         content: [
           '**Der Framework Desktop ist ein kleiner Mini-ITX-Desktop von Framework Computer auf Basis von AMD-Ryzen-AI-Max-Prozessoren, verkauft als DIY Edition oder als vorkonfektioniertes System mit Fedora.** Bei der DIY Edition überlässt Framework Massenspeicher und Betriebssystem dem Käufer; die Konfiguration der Ryzen AI Max PRO 400 Series ist die, die 192 GB Unified Memory bietet.',
-          'Framework öffnete die Vorbestellungen für das Modell mit 192 GB und dem Ryzen AI Max+ PRO 495 laut [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) am 2026-09-30, mit einer Charge aus bereits vorhandenem Speicherbestand und Versand ab November. Die europäischen Shop-Seiten von Framework zeigen am 2026-12-12 die Limited Batches 1 und 2 als versandt und die für Dezember angesetzte Charge 3 als nicht vorrätig.',
+          'Framework öffnete die Vorbestellungen für das Modell mit 192 GB und dem Ryzen AI Max+ PRO 495 laut [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) am 2026-09-30, mit einer ersten Charge aus bereits vorhandenem Speicherbestand und Versand ab November; später kamen weitere Chargen hinzu. Die europäischen Shop-Seiten von Framework zeigen am 2026-12-12 die Limited Batches 1 und 2 als versandt und die für Dezember angesetzte Charge 3 als nicht vorrätig.',
         ],
       },
       specs: {
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Konfiguration': '192 GB PRO 495, nur Mainboard', 'US-Preis (gesehen)': '6.469 $', 'Quelle und Datum': 'Mainboard-Seite von Framework, 2026-10-31, geschätzte Summe ohne Steuern', 'Status': 'Limited Batch 3 (Dezember); EU-Seite zeigt alle Chargen als ausverkauft' },
           { 'Konfiguration': '128 GB Ryzen AI Max+ 395', 'US-Preis (gesehen)': '3.449 $', 'Quelle und Datum': 'Phoronix 2026-09-30', 'Status': 'Aktuelles Modell' },
         ],
-        note: 'Frameworks Ankündigung beschrieb eine erste Charge und nannte Preis und Zeitpunkt weiterer Chargen abhängig von Speicherkosten und -versorgung. Die europäischen Shop-Seiten von Framework zeigen am 2026-12-12 die Chargen 1 und 2 als versandt und die für Dezember angesetzte Charge 3 als ausverkauft. Eine vollständig erstattbare Anzahlung reserviert ein Gerät (US-Mainboard-Seite: 100 $), und eine 30-tägige Rückgabegarantie ist aufgeführt. Den aktuellen Konfigurator finden Sie beim [Framework Desktop](https://frame.work/desktop).',
+        note: 'Frameworks Ankündigung beschrieb eine erste Charge und nannte Preis und Zeitpunkt weiterer Chargen abhängig von Speicherkosten und -versorgung; inzwischen sind weitere Chargen hinzugekommen. Die europäischen Shop-Seiten von Framework zeigen am 2026-12-12 die Chargen 1 und 2 als versandt und die für Dezember angesetzte Charge 3 als ausverkauft. Eine vollständig erstattbare Anzahlung reserviert ein Gerät (US-Mainboard-Seite: 100 $), und eine 30-tägige Rückgabegarantie ist aufgeführt. Den aktuellen Konfigurator finden Sie beim [Framework Desktop](https://frame.work/desktop).',
       },
       evidence: {
         id: 'evidence',
@@ -444,7 +444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie groß und schwer ist der Framework Desktop und wie hoch ist die Speicherbandbreite?',
-            a: 'Er misst 96,8 x 205,5 x 226,1 mm (4,5 l) und wiegt 3,1 kg. Für das Modell mit 192 GB sind 273 GB/s angegeben, theoretisch etwa 6,7 Prozent mehr als bei der größten Strix-Halo-Konfiguration.',
+            a: 'Er misst 96,8 x 205,5 x 226,1 mm (4,5 l) und wiegt 3,1 kg. Für das Modell mit 192 GB sind 273 GB/s angegeben, theoretisch etwa 6,7 Prozent mehr als beim Ryzen AI Max+ 395.',
           },
         ],
       },
@@ -456,7 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Framework: What 192GB Changes for Local AI on the Framework Desktop](https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop) — Frameworks eigene Geschwindigkeitstests am 192-GB-Modell, mit Methode und Software.',
           '[Framework Mainboard (Ryzen AI Max PRO 400 Series)](https://frame.work/products/desktop-mainboard-amd-aimax400) — Geschätzte Summe, Anzahlung, Chargenstatus und Rückgabegarantie.',
           '[Framework Desktop DIY Edition (PRO 400 Series)](https://frame.work/products/desktop-diy-amd-aimax400) — Chargenstatus und Hinweis zum nicht aufrüstbaren LPDDR5x-8533 im europäischen Shop.',
-          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Offizielle Ankündigung: 273 GB/s, einzelne Charge, Fedora, kein Windows, USB4-Netzwerk-Patch.',
+          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Offizielle Ankündigung: 273 GB/s, eine erste Charge, Fedora, kein Windows, USB4-Netzwerk-Patch.',
           '[Phoronix: Framework Desktop with Ryzen AI Max+ PRO 495](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) — Preise für 192 GB, Vergleichspreis für 128 GB, CPU-Taktraten und TDP.',
           '[Guru3D: Framework Desktop adds Ryzen AI PRO 495 and 192GB](https://www.guru3d.com/story/framework-desktop-adds-ryzen-ai-pro-495-and-192gb-lpddr5x-for/) — Spezifikationen, Hinweis zu Windows und Warnung zu LPDDR5X gegenüber HBM.',
           '[Wccftech: Framework 192 GB Desktop and DeepSeek V4-Flash](https://wccftech.com/framework-amd-ryzen-ai-max-pro-495-pc-desktop-192-gb-memory-runs-deepseek-v4-flash/amp/) — Frameworks Angabe zu DeepSeek V4-Flash in Q8, wie berichtet.',
@@ -550,7 +550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Ce qu'est le Framework Desktop",
         content: [
           "**Le Framework Desktop est un petit ordinateur de bureau Mini-ITX de Framework Computer, construit autour des processeurs AMD Ryzen AI Max, vendu soit en édition DIY, soit en système monté avec Fedora.** L'édition DIY laisse le stockage et le système d'exploitation à l'acheteur, et la configuration de la série Ryzen AI Max PRO 400 est celle qui offre 192 Go de mémoire unifiée.",
-          'Framework a ouvert les précommandes du modèle de 192 Go avec Ryzen AI Max+ PRO 495 le 2026-09-30, selon [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo), avec un lot issu d\'un stock de mémoire déjà détenu et des expéditions à partir de novembre. Les pages européennes de la boutique Framework indiquent au 2026-12-12 les lots limités 1 et 2 comme expédiés et le lot 3, prévu en décembre, comme en rupture de stock.',
+          'Framework a ouvert les précommandes du modèle de 192 Go avec Ryzen AI Max+ PRO 495 le 2026-09-30, selon [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo), avec un premier lot issu d\'un stock de mémoire déjà détenu et des expéditions à partir de novembre ; d\'autres lots ont été ajoutés ensuite. Les pages européennes de la boutique Framework indiquent au 2026-12-12 les lots limités 1 et 2 comme expédiés et le lot 3, prévu en décembre, comme en rupture de stock.',
         ],
       },
       specs: {
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuration': '192 Go PRO 495, carte mère seule', 'Prix US relevé': '$6,469', 'Source et date': 'Page carte mère de Framework, 2026-10-31, total estimé hors taxes', 'Statut': 'Lot limité 3 (décembre) ; la page UE indique tous les lots épuisés' },
           { 'Configuration': '128 Go Ryzen AI Max+ 395', 'Prix US relevé': '$3,449', 'Source et date': 'Phoronix 2026-09-30', 'Statut': 'Modèle actuel' },
         ],
-        note: 'L\'annonce de Framework décrivait un premier lot et précisait que le prix et le calendrier des lots suivants dépendent du coût et de l\'approvisionnement en mémoire. Les pages européennes de la boutique indiquent au 2026-12-12 les lots 1 et 2 comme expédiés et le lot 3, annoncé pour décembre, comme épuisé. Un acompte entièrement remboursable réserve une unité (page carte mère US : 100 $), et une garantie de retour de 30 jours est indiquée. Voir le configurateur sur [Framework Desktop](https://frame.work/desktop).',
+        note: 'L\'annonce de Framework décrivait un premier lot et précisait que le prix et le calendrier des lots suivants dépendent du coût et de l\'approvisionnement en mémoire ; d\'autres lots ont depuis été ajoutés. Les pages européennes de la boutique indiquent au 2026-12-12 les lots 1 et 2 comme expédiés et le lot 3, annoncé pour décembre, comme épuisé. Un acompte entièrement remboursable réserve une unité (page carte mère US : 100 $), et une garantie de retour de 30 jours est indiquée. Voir le configurateur sur [Framework Desktop](https://frame.work/desktop).',
       },
       evidence: {
         id: 'evidence',
@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelles sont les dimensions, le poids et la bande passante mémoire du Framework Desktop ?',
-            a: 'Il mesure 96,8 x 205,5 x 226,1 mm (4,5 L) et pèse 3,1 kg. Le modèle de 192 Go est annoncé à 273 Go/s, soit environ 6,7 % de bande passante théorique de plus que la plus grande configuration Strix Halo.',
+            a: 'Il mesure 96,8 x 205,5 x 226,1 mm (4,5 L) et pèse 3,1 kg. Le modèle de 192 Go est annoncé à 273 Go/s, soit environ 6,7 % de bande passante théorique de plus que le Ryzen AI Max+ 395.',
           },
         ],
       },
@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Framework: What 192GB Changes for Local AI on the Framework Desktop](https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop) — Les tests de vitesse de Framework sur le modèle de 192 Go, avec méthode et logiciels.',
           '[Framework Mainboard (Ryzen AI Max PRO 400 Series)](https://frame.work/products/desktop-mainboard-amd-aimax400) — Total estimé, acompte, état des lots et garantie de retour.',
           '[Framework Desktop DIY Edition (PRO 400 Series)](https://frame.work/products/desktop-diy-amd-aimax400) — État des lots et mention de la LPDDR5x-8533 non évolutive sur la boutique européenne.',
-          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Annonce officielle : 273 Go/s, lot unique, Fedora, pas de Windows, correctif de réseau USB4.',
+          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Annonce officielle : 273 Go/s, un premier lot, Fedora, pas de Windows, correctif de réseau USB4.',
           '[Phoronix: Framework Desktop with Ryzen AI Max+ PRO 495](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) — Prix du 192 Go, prix de comparaison du 128 Go, fréquences CPU et TDP.',
           '[Guru3D: Framework Desktop adds Ryzen AI PRO 495 and 192GB](https://www.guru3d.com/story/framework-desktop-adds-ryzen-ai-pro-495-and-192gb-lpddr5x-for/) — Spécifications, remarque sur Windows et mise en garde LPDDR5X contre HBM.',
           '[Wccftech: Framework 192 GB Desktop and DeepSeek V4-Flash](https://wccftech.com/framework-amd-ryzen-ai-max-pro-495-pc-desktop-192-gb-memory-runs-deepseek-v4-flash/amp/) — Affirmation de Framework sur DeepSeek V4-Flash en Q8, telle que rapportée.',
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Framework Desktopとは',
         content: [
           '**Framework Desktopは、Framework ComputerがAMD Ryzen AI Maxプロセッサを中心に作った小型のMini-ITXデスクトップで、DIY Editionと、Fedora搭載の完成品のどちらかで販売されます。** DIY Editionではストレージとオペレーティングシステムは購入者が用意し、192GBのユニファイドメモリを選べるのはRyzen AI Max PRO 400シリーズ構成です。',
-          '[Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo)によると、FrameworkはRyzen AI Max+ PRO 495搭載の192GBモデルの予約受付を2026-09-30に開始し、手元のメモリ在庫で1バッチを用意して11月から出荷するとしていました。2026-12-12時点のFramework欧州ストアでは、限定バッチ1と2は出荷済み、12月予定のバッチ3は在庫切れと表示されています。',
+          '[Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo)によると、FrameworkはRyzen AI Max+ PRO 495搭載の192GBモデルの予約受付を2026-09-30に開始し、手元のメモリ在庫で最初の1バッチを用意して11月から出荷するとしていました。その後、追加のバッチが加わりました。2026-12-12時点のFramework欧州ストアでは、限定バッチ1と2は出荷済み、12月予定のバッチ3は在庫切れと表示されています。',
         ],
       },
       specs: {
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '構成': '192GB PRO 495、マザーボードのみ', '米国価格': '$6,469', '情報源と日付': 'Frameworkのメインボードページ、2026-10-31、税抜きの見積合計', '状況': '限定バッチ3（12月）；EUページは全バッチ完売と表示' },
           { '構成': '128GB Ryzen AI Max+ 395', '米国価格': '$3,449', '情報源と日付': 'Phoronix 2026-09-30', '状況': '現行モデル' },
         ],
-        note: 'Frameworkの発表は最初の1バッチについてのもので、以降のバッチの価格と時期はメモリのコストと供給次第としています。2026-12-12時点の欧州ストアでは、バッチ1と2は出荷済み、12月予定のバッチ3は完売と表示されています。全額返金可能な予約金で確保でき（米国のメインボードページでは$100）、30日間の返品保証があります。最新の構成は[Framework Desktop](https://frame.work/desktop)を参照してください。',
+        note: 'Frameworkの発表は最初の1バッチについてのもので、以降のバッチの価格と時期はメモリのコストと供給次第としています。その後、追加のバッチが加わりました。2026-12-12時点の欧州ストアでは、バッチ1と2は出荷済み、12月予定のバッチ3は完売と表示されています。全額返金可能な予約金で確保でき（米国のメインボードページでは$100）、30日間の返品保証があります。最新の構成は[Framework Desktop](https://frame.work/desktop)を参照してください。',
       },
       evidence: {
         id: 'evidence',
@@ -906,7 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Framework Desktopの寸法、重量、メモリ帯域幅は？',
-            a: '寸法は96.8 x 205.5 x 226.1 mm（4.5L）、重量は3.1kgです。192GBモデルは273GB/sとされ、最上位のStrix Halo構成より理論帯域幅が約6.7%高くなります。',
+            a: '寸法は96.8 x 205.5 x 226.1 mm（4.5L）、重量は3.1kgです。192GBモデルは273GB/sとされ、Ryzen AI Max+ 395より理論帯域幅が約6.7%高くなります。',
           },
         ],
       },
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Framework: What 192GB Changes for Local AI on the Framework Desktop](https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop)：192GBモデルでのFramework自身の速度テスト（方法とソフトウェア付き）。',
           '[Framework Mainboard (Ryzen AI Max PRO 400 Series)](https://frame.work/products/desktop-mainboard-amd-aimax400)：概算合計、デポジット、バッチの状況、返品保証。',
           '[Framework Desktop DIY Edition (PRO 400 Series)](https://frame.work/products/desktop-diy-amd-aimax400)：欧州ストアでのバッチの状況と、増設不可のLPDDR5x-8533に関する記載。',
-          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)：公式発表: 273GB/s、1バッチ、Fedora、Windowsなし、USB4ネットワークのパッチ。',
+          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)：公式発表: 273GB/s、最初の1バッチ、Fedora、Windowsなし、USB4ネットワークのパッチ。',
           '[Phoronix: Framework Desktop with Ryzen AI Max+ PRO 495](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo)：192GB版の価格、128GB版の比較価格、CPUクロックとTDP。',
           '[Guru3D: Framework Desktop adds Ryzen AI PRO 495 and 192GB](https://www.guru3d.com/story/framework-desktop-adds-ryzen-ai-pro-495-and-192gb-lpddr5x-for/)：仕様、Windowsに関する注記、LPDDR5XとHBMの違いに関する注意。',
           '[Wccftech: Framework 192 GB Desktop and DeepSeek V4-Flash](https://wccftech.com/framework-amd-ryzen-ai-max-pro-495-pc-desktop-192-gb-memory-runs-deepseek-v4-flash/amp/)：報道されたFrameworkのDeepSeek V4-Flash Q8に関する主張。',
@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Framework Desktop是什么',
         content: [
           '**Framework Desktop是Framework Computer推出的小型Mini-ITX台式机，围绕AMD Ryzen AI Max处理器打造，既有DIY版，也有预装Fedora的整机版。** DIY版把存储和操作系统留给买家自己选择，而Ryzen AI Max PRO 400系列配置是提供192 GB统一内存的那一款。',
-          '据 [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) 报道，Framework 于 2026-09-30 开放了搭载 Ryzen AI Max+ PRO 495 的 192 GB 版本预订，用现有内存库存备出一个批次，11 月起发货。2026-12-12，Framework 欧洲商店页面显示限量批次 1 和 2 已发货，原定 12 月的批次 3 缺货。',
+          '据 [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) 报道，Framework 于 2026-09-30 开放了搭载 Ryzen AI Max+ PRO 495 的 192 GB 版本预订，用现有内存库存备出首个批次，11 月起发货；之后又增加了后续批次。2026-12-12，Framework 欧洲商店页面显示限量批次 1 和 2 已发货，原定 12 月的批次 3 缺货。',
         ],
       },
       specs: {
@@ -1052,7 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '配置': '192 GB PRO 495，仅主板', '美国价格': '$6,469', '来源与日期': 'Framework 主板页面，2026-10-31，不含税预估总价', '状态': '限量批次 3（12 月）；欧盟页面显示所有批次售罄' },
           { '配置': '128 GB Ryzen AI Max+ 395', '美国价格': '$3,449', '来源与日期': 'Phoronix 2026-09-30', '状态': '现行机型' },
         ],
-        note: 'Framework 的公告只提到首个批次，并表示后续批次的价格和时间取决于内存成本与供应。2026-12-12，欧洲商店页面显示批次 1 和 2 已发货，标注 12 月的批次 3 已售罄。可用全额可退定金预留（美国主板页面为 $100），并列有 30 天退货保证。最新配置请见 [Framework Desktop](https://frame.work/desktop)。',
+        note: 'Framework 的公告只提到首个批次，并表示后续批次的价格和时间取决于内存成本与供应；此后已增加了后续批次。2026-12-12，欧洲商店页面显示批次 1 和 2 已发货，标注 12 月的批次 3 已售罄。可用全额可退定金预留（美国主板页面为 $100），并列有 30 天退货保证。最新配置请见 [Framework Desktop](https://frame.work/desktop)。',
       },
       evidence: {
         id: 'evidence',
@@ -1137,7 +1137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Framework Desktop 的尺寸、重量和内存带宽是多少？',
-            a: '尺寸为 96.8 x 205.5 x 226.1 mm（4.5 升），重 3.1 kg。192 GB 版本标称 273 GB/s，理论带宽比最高端 Strix Halo 配置高约 6.7%。',
+            a: '尺寸为 96.8 x 205.5 x 226.1 mm（4.5 升），重 3.1 kg。192 GB 版本标称 273 GB/s，理论带宽比 Ryzen AI Max+ 395 高约 6.7%。',
           },
         ],
       },
@@ -1149,7 +1149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Framework: What 192GB Changes for Local AI on the Framework Desktop](https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop)：Framework 在 192 GB 版本上的自测速度，含方法和软件。',
           '[Framework Mainboard (Ryzen AI Max PRO 400 Series)](https://frame.work/products/desktop-mainboard-amd-aimax400)：预估总价、订金、批次状态和退货保证。',
           '[Framework Desktop DIY Edition (PRO 400 Series)](https://frame.work/products/desktop-diy-amd-aimax400)：欧洲商店上的批次状态和LPDDR5x-8533不可升级的声明。',
-          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)：官方公告：273 GB/s、单一批次、Fedora、无Windows、USB4网络补丁。',
+          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)：官方公告：273 GB/s、首个批次、Fedora、无Windows、USB4网络补丁。',
           '[Phoronix: Framework Desktop with Ryzen AI Max+ PRO 495](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo)：192 GB价格、128 GB对比价格、CPU频率和TDP。',
           '[Guru3D: Framework Desktop adds Ryzen AI PRO 495 and 192GB](https://www.guru3d.com/story/framework-desktop-adds-ryzen-ai-pro-495-and-192gb-lpddr5x-for/)：规格、Windows说明，以及LPDDR5X与HBM的对比提醒。',
           '[Wccftech: Framework 192 GB Desktop and DeepSeek V4-Flash](https://wccftech.com/framework-amd-ryzen-ai-max-pro-495-pc-desktop-192-gb-memory-runs-deepseek-v4-flash/amp/)：所报道的Framework关于DeepSeek V4-Flash Q8的说法。',
@@ -1243,7 +1243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qué es el Framework Desktop',
         content: [
           '**El Framework Desktop es un pequeño equipo de sobremesa Mini-ITX de Framework Computer construido en torno a procesadores AMD Ryzen AI Max, que se vende como DIY Edition o como sistema premontado con Fedora.** La DIY Edition deja el almacenamiento y el sistema operativo en manos del comprador, y la configuración de la serie Ryzen AI Max PRO 400 es la que ofrece 192 GB de memoria unificada.',
-          'Framework abrió las reservas del modelo de 192 GB con Ryzen AI Max+ PRO 495 el 2026-09-30, según [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo), con un lote hecho con memoria que ya tenía en inventario y envíos desde noviembre. Las páginas europeas de la tienda de Framework muestran el 2026-12-12 los lotes limitados 1 y 2 como enviados y el lote 3, previsto para diciembre, sin existencias.',
+          'Framework abrió las reservas del modelo de 192 GB con Ryzen AI Max+ PRO 495 el 2026-09-30, según [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo), con un primer lote hecho con memoria que ya tenía en inventario y envíos desde noviembre; después se añadieron más lotes. Las páginas europeas de la tienda de Framework muestran el 2026-12-12 los lotes limitados 1 y 2 como enviados y el lote 3, previsto para diciembre, sin existencias.',
         ],
       },
       specs: {
@@ -1283,7 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuración': '192 GB PRO 495, solo Mainboard', 'Precio en EE. UU.': '$6,469', 'Fuente y fecha': 'Página de placa base de Framework, 2026-10-31, total estimado sin impuestos', 'Estado': 'Lote limitado 3 (diciembre); la página UE muestra todo agotado' },
           { 'Configuración': '128 GB Ryzen AI Max+ 395', 'Precio en EE. UU.': '$3,449', 'Fuente y fecha': 'Phoronix 2026-09-30', 'Estado': 'Modelo actual' },
         ],
-        note: 'El anuncio de Framework describía un primer lote y decía que el precio y las fechas de los siguientes dependen del coste y suministro de memoria. Las páginas europeas de la tienda muestran el 2026-12-12 los lotes 1 y 2 como enviados y el lote 3, anunciado para diciembre, como agotado. Un depósito totalmente reembolsable reserva una unidad (página de placa base de EE. UU.: 100 $) y figura una garantía de devolución de 30 días. Consulta el configurador en [Framework Desktop](https://frame.work/desktop).',
+        note: 'El anuncio de Framework describía un primer lote y decía que el precio y las fechas de los siguientes dependen del coste y suministro de memoria; desde entonces se han añadido más lotes. Las páginas europeas de la tienda muestran el 2026-12-12 los lotes 1 y 2 como enviados y el lote 3, anunciado para diciembre, como agotado. Un depósito totalmente reembolsable reserva una unidad (página de placa base de EE. UU.: 100 $) y figura una garantía de devolución de 30 días. Consulta el configurador en [Framework Desktop](https://frame.work/desktop).',
       },
       evidence: {
         id: 'evidence',
@@ -1368,7 +1368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué tamaño, peso y ancho de banda de memoria tiene el Framework Desktop?',
-            a: 'Mide 96,8 x 205,5 x 226,1 mm (4,5 l) y pesa 3,1 kg. El modelo de 192 GB declara 273 GB/s, cerca de un 6,7 % más de ancho de banda teórico que la mayor configuración Strix Halo.',
+            a: 'Mide 96,8 x 205,5 x 226,1 mm (4,5 l) y pesa 3,1 kg. El modelo de 192 GB declara 273 GB/s, cerca de un 6,7 % más de ancho de banda teórico que el Ryzen AI Max+ 395.',
           },
         ],
       },
@@ -1380,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Framework: What 192GB Changes for Local AI on the Framework Desktop](https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop) — Pruebas de velocidad de Framework en el modelo de 192 GB, con método y software.',
           '[Framework Mainboard (Ryzen AI Max PRO 400 Series)](https://frame.work/products/desktop-mainboard-amd-aimax400) — Total estimado, depósito, estado de los lotes y garantía de devolución.',
           '[Framework Desktop DIY Edition (PRO 400 Series)](https://frame.work/products/desktop-diy-amd-aimax400) — Estado de los lotes y declaración de LPDDR5x-8533 no ampliable en la tienda europea.',
-          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Anuncio oficial: 273 GB/s, lote único, Fedora, sin Windows, parche de red USB4.',
+          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Anuncio oficial: 273 GB/s, un primer lote, Fedora, sin Windows, parche de red USB4.',
           '[Phoronix: Framework Desktop with Ryzen AI Max+ PRO 495](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) — Precios de 192 GB, precio de comparación de 128 GB, frecuencias de CPU y TDP.',
           '[Guru3D: Framework Desktop adds Ryzen AI PRO 495 and 192GB](https://www.guru3d.com/story/framework-desktop-adds-ryzen-ai-pro-495-and-192gb-lpddr5x-for/) — Especificaciones, nota sobre Windows y advertencia sobre LPDDR5X frente a HBM.',
           '[Wccftech: Framework 192 GB Desktop and DeepSeek V4-Flash](https://wccftech.com/framework-amd-ryzen-ai-max-pro-495-pc-desktop-192-gb-memory-runs-deepseek-v4-flash/amp/) — Afirmación de Framework sobre DeepSeek V4-Flash en Q8, tal como se informó.',
@@ -1474,7 +1474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o Framework Desktop',
         content: [
           '**O Framework Desktop é um pequeno desktop Mini-ITX da Framework Computer construído em torno de processadores AMD Ryzen AI Max, vendido como DIY Edition ou como sistema pré-montado com Fedora.** A DIY Edition deixa armazenamento e sistema operacional por conta do comprador, e a configuração Ryzen AI Max PRO 400 Series é a que oferece 192 GB de memória unificada.',
-          'A Framework abriu a pré-venda do modelo de 192 GB com Ryzen AI Max+ PRO 495 em 2026-09-30, segundo o [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo), com um lote feito com memória que já tinha em estoque e envios a partir de novembro. As páginas europeias da loja da Framework mostram, em 2026-12-12, os lotes limitados 1 e 2 como enviados e o lote 3, previsto para dezembro, sem estoque.',
+          'A Framework abriu a pré-venda do modelo de 192 GB com Ryzen AI Max+ PRO 495 em 2026-09-30, segundo o [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo), com um primeiro lote feito com memória que já tinha em estoque e envios a partir de novembro; depois foram adicionados outros lotes. As páginas europeias da loja da Framework mostram, em 2026-12-12, os lotes limitados 1 e 2 como enviados e o lote 3, previsto para dezembro, sem estoque.',
         ],
       },
       specs: {
@@ -1514,7 +1514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuração': '192 GB PRO 495, apenas Mainboard', 'Preço nos EUA': '$6,469', 'Fonte e data': 'Página da placa-mãe da Framework, 2026-10-31, total estimado sem impostos', 'Status': 'Lote limitado 3 (dezembro); a página da UE mostra tudo esgotado' },
           { 'Configuração': '128 GB Ryzen AI Max+ 395', 'Preço nos EUA': '$3,449', 'Fonte e data': 'Phoronix 2026-09-30', 'Status': 'Modelo atual' },
         ],
-        note: 'O anúncio da Framework descrevia um primeiro lote e dizia que preço e prazo dos próximos dependem do custo e do fornecimento de memória. As páginas europeias da loja mostram, em 2026-12-12, os lotes 1 e 2 como enviados e o lote 3, anunciado para dezembro, como esgotado. Um depósito totalmente reembolsável reserva uma unidade (página de placa-mãe dos EUA: US$ 100), e há garantia de devolução de 30 dias. Veja o configurador em [Framework Desktop](https://frame.work/desktop).',
+        note: 'O anúncio da Framework descrevia um primeiro lote e dizia que preço e prazo dos próximos dependem do custo e do fornecimento de memória; desde então foram adicionados outros lotes. As páginas europeias da loja mostram, em 2026-12-12, os lotes 1 e 2 como enviados e o lote 3, anunciado para dezembro, como esgotado. Um depósito totalmente reembolsável reserva uma unidade (página de placa-mãe dos EUA: US$ 100), e há garantia de devolução de 30 dias. Veja o configurador em [Framework Desktop](https://frame.work/desktop).',
       },
       evidence: {
         id: 'evidence',
@@ -1599,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual o tamanho, o peso e a largura de banda de memória do Framework Desktop?',
-            a: 'Mede 96,8 x 205,5 x 226,1 mm (4,5 l) e pesa 3,1 kg. O modelo de 192 GB informa 273 GB/s, cerca de 6,7% mais largura de banda teórica que a maior configuração Strix Halo.',
+            a: 'Mede 96,8 x 205,5 x 226,1 mm (4,5 l) e pesa 3,1 kg. O modelo de 192 GB informa 273 GB/s, cerca de 6,7% mais largura de banda teórica que o Ryzen AI Max+ 395.',
           },
         ],
       },
@@ -1611,7 +1611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Framework: What 192GB Changes for Local AI on the Framework Desktop](https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop) — Testes de velocidade da Framework no modelo de 192 GB, com método e software.',
           '[Framework Mainboard (Ryzen AI Max PRO 400 Series)](https://frame.work/products/desktop-mainboard-amd-aimax400) — Total estimado, depósito, status do lote e garantia de devolução.',
           '[Framework Desktop DIY Edition (PRO 400 Series)](https://frame.work/products/desktop-diy-amd-aimax400) — Status do lote e declaração de LPDDR5x-8533 não ampliável na loja europeia.',
-          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Anúncio oficial: 273 GB/s, lote único, Fedora, sem Windows, patch de rede USB4.',
+          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — Anúncio oficial: 273 GB/s, um primeiro lote, Fedora, sem Windows, patch de rede USB4.',
           '[Phoronix: Framework Desktop with Ryzen AI Max+ PRO 495](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) — Preços de 192 GB, preço de comparação de 128 GB, clocks da CPU e TDP.',
           '[Guru3D: Framework Desktop adds Ryzen AI PRO 495 and 192GB](https://www.guru3d.com/story/framework-desktop-adds-ryzen-ai-pro-495-and-192gb-lpddr5x-for/) — Especificações, nota sobre Windows e ressalva sobre LPDDR5X versus HBM.',
           '[Wccftech: Framework 192 GB Desktop and DeepSeek V4-Flash](https://wccftech.com/framework-amd-ryzen-ai-max-pro-495-pc-desktop-192-gb-memory-runs-deepseek-v4-flash/amp/) — Afirmação da Framework sobre o DeepSeek V4-Flash em Q8, conforme relatada.',
@@ -1705,7 +1705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو Framework Desktop',
         content: [
           '**Framework Desktop كمبيوتر مكتبي صغير بصيغة Mini-ITX من Framework Computer مبني حول معالجات AMD Ryzen AI Max، يُباع إما بإصدار DIY Edition أو كنظام مجمّع مسبقًا مع Fedora.** يترك إصدار DIY Edition التخزين ونظام التشغيل للمشتري، وإعداد سلسلة Ryzen AI Max PRO 400 هو الذي يقدّم ذاكرة موحدة بسعة 192 GB.',
-          'بحسب [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo)، فتحت Framework الطلب المسبق لإصدار 192 GB بمعالج Ryzen AI Max+ PRO 495 في 2026-09-30، بدفعة واحدة من مخزون ذاكرة متوفر لديها مع الشحن ابتداءً من نوفمبر. وتُظهر صفحات متجر Framework الأوروبي في 2026-12-12 أن الدفعتين المحدودتين 1 و2 شُحنتا وأن الدفعة 3 المقررة في ديسمبر غير متوفرة.',
+          'بحسب [Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo)، فتحت Framework الطلب المسبق لإصدار 192 GB بمعالج Ryzen AI Max+ PRO 495 في 2026-09-30، بدفعة أولى من مخزون ذاكرة متوفر لديها مع الشحن ابتداءً من نوفمبر، ثم أُضيفت دفعات لاحقة. وتُظهر صفحات متجر Framework الأوروبي في 2026-12-12 أن الدفعتين المحدودتين 1 و2 شُحنتا وأن الدفعة 3 المقررة في ديسمبر غير متوفرة.',
         ],
       },
       specs: {
@@ -1745,7 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الإعداد': '192 GB PRO 495، اللوحة الأم فقط', 'السعر الأمريكي': '$6,469', 'المصدر والتاريخ': 'صفحة اللوحة الأم لدى Framework، 2026-10-31، الإجمالي التقديري دون ضرائب', 'الحالة': 'الدفعة المحدودة 3 (ديسمبر)؛ صفحة الاتحاد الأوروبي تُظهر نفاد كل الدفعات' },
           { 'الإعداد': '128 GB Ryzen AI Max+ 395', 'السعر الأمريكي': '$3,449', 'المصدر والتاريخ': 'Phoronix 2026-09-30', 'الحالة': 'الطراز الحالي' },
         ],
-        note: 'تحدث إعلان Framework عن دفعة أولى، وذكر أن سعر الدفعات التالية وتوقيتها يعتمدان على تكلفة الذاكرة وإمدادها. وتُظهر صفحات المتجر الأوروبي في 2026-12-12 أن الدفعتين 1 و2 شُحنتا وأن الدفعة 3 المعلنة لديسمبر نفدت. يمكن حجز وحدة بعربون مسترد بالكامل (صفحة اللوحة الأم الأمريكية: 100 $)، مع ضمان إرجاع لمدة 30 يومًا. راجع [Framework Desktop](https://frame.work/desktop) للاطلاع على الخيارات الحالية.',
+        note: 'تحدث إعلان Framework عن دفعة أولى، وذكر أن سعر الدفعات التالية وتوقيتها يعتمدان على تكلفة الذاكرة وإمدادها، وقد أُضيفت منذ ذلك الحين دفعات لاحقة. وتُظهر صفحات المتجر الأوروبي في 2026-12-12 أن الدفعتين 1 و2 شُحنتا وأن الدفعة 3 المعلنة لديسمبر نفدت. يمكن حجز وحدة بعربون مسترد بالكامل (صفحة اللوحة الأم الأمريكية: 100 $)، مع ضمان إرجاع لمدة 30 يومًا. راجع [Framework Desktop](https://frame.work/desktop) للاطلاع على الخيارات الحالية.',
       },
       evidence: {
         id: 'evidence',
@@ -1830,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أبعاد Framework Desktop ووزنه وعرض نطاق ذاكرته؟',
-            a: 'أبعاده 96.8 x 205.5 x 226.1 mm (4.5 L) ووزنه 3.1 kg. ويُذكر لإصدار 192 GB 273 GB/s، أي أعلى نظريًا بنحو 6.7% من أكبر إعداد Strix Halo.',
+            a: 'أبعاده 96.8 x 205.5 x 226.1 mm (4.5 L) ووزنه 3.1 kg. ويُذكر لإصدار 192 GB 273 GB/s، أي أعلى نظريًا بنحو 6.7% من Ryzen AI Max+ 395.',
           },
         ],
       },
@@ -1842,7 +1842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Framework: What 192GB Changes for Local AI on the Framework Desktop](https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop) — اختبارات السرعة الخاصة بـ Framework على إصدار 192 GB مع المنهجية والبرمجيات.',
           '[Framework Mainboard (Ryzen AI Max PRO 400 Series)](https://frame.work/products/desktop-mainboard-amd-aimax400) — الإجمالي التقديري والوديعة وحالة الدفعة وضمان الإرجاع.',
           '[Framework Desktop DIY Edition (PRO 400 Series)](https://frame.work/products/desktop-diy-amd-aimax400) — حالة الدفعة وبيان عدم قابلية LPDDR5x-8533 للترقية في المتجر الأوروبي.',
-          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — الإعلان الرسمي: سرعة 273 GB/s، ودفعة واحدة، وFedora، وبلا ويندوز، وتصحيح شبكات USB4.',
+          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — الإعلان الرسمي: سرعة 273 GB/s، ودفعة أولى، وFedora، وبلا ويندوز، وتصحيح شبكات USB4.',
           '[Phoronix: Framework Desktop with Ryzen AI Max+ PRO 495](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) — تسعير طراز 192 GB، وسعر المقارنة لطراز 128 GB، وسرعات المعالج وTDP.',
           '[Guru3D: Framework Desktop adds Ryzen AI PRO 495 and 192GB](https://www.guru3d.com/story/framework-desktop-adds-ryzen-ai-pro-495-and-192gb-lpddr5x-for/) — المواصفات وملاحظة ويندوز وتحذير LPDDR5X مقابل HBM.',
           '[Wccftech: Framework 192 GB Desktop and DeepSeek V4-Flash](https://wccftech.com/framework-amd-ryzen-ai-max-pro-495-pc-desktop-192-gb-memory-runs-deepseek-v4-flash/amp/) — ادعاء Framework بتشغيل DeepSeek V4-Flash بدقة Q8 كما نُقل.',
@@ -1936,7 +1936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Framework Desktop이란',
         content: [
           '**Framework Desktop은 Framework Computer가 AMD Ryzen AI Max 프로세서를 중심으로 만든 소형 Mini-ITX 데스크톱으로, DIY Edition 또는 Fedora가 설치된 완제품으로 판매됩니다.** DIY Edition은 스토리지와 운영체제를 구매자가 준비하며, 192GB 통합 메모리를 제공하는 것은 Ryzen AI Max PRO 400 시리즈 구성입니다.',
-          '[Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo)에 따르면 Framework는 2026-09-30에 Ryzen AI Max+ PRO 495를 탑재한 192GB 모델의 사전 주문을 시작했으며, 보유한 메모리 재고로 한 배치를 마련해 11월부터 배송한다고 밝혔습니다. 2026-12-12 기준 Framework 유럽 스토어에는 한정 배치 1과 2가 배송 완료, 12월 예정인 배치 3이 품절로 표시됩니다.',
+          '[Phoronix](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo)에 따르면 Framework는 2026-09-30에 Ryzen AI Max+ PRO 495를 탑재한 192GB 모델의 사전 주문을 시작했으며, 보유한 메모리 재고로 첫 배치를 마련해 11월부터 배송한다고 밝혔으며, 이후 추가 배치가 더해졌습니다. 2026-12-12 기준 Framework 유럽 스토어에는 한정 배치 1과 2가 배송 완료, 12월 예정인 배치 3이 품절로 표시됩니다.',
         ],
       },
       specs: {
@@ -1976,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '구성': '192GB PRO 495, 메인보드만', '미국 가격': '$6,469', '출처 및 날짜': 'Framework 메인보드 페이지, 2026-10-31, 세금 제외 예상 합계', '상태': '한정 배치 3(12월); EU 페이지는 전 배치 매진 표시' },
           { '구성': '128GB Ryzen AI Max+ 395', '미국 가격': '$3,449', '출처 및 날짜': 'Phoronix 2026-09-30', '상태': '현행 모델' },
         ],
-        note: 'Framework 발표는 첫 배치에 관한 것이며, 이후 배치의 가격과 시점은 메모리 비용과 공급에 달려 있다고 밝혔습니다. 2026-12-12 기준 유럽 스토어에는 배치 1과 2가 배송 완료, 12월 예정 배치 3이 매진으로 표시됩니다. 전액 환불 가능한 예약금으로 확보할 수 있고(미국 메인보드 페이지: $100), 30일 반품 보증이 명시되어 있습니다. 최신 구성은 [Framework Desktop](https://frame.work/desktop)에서 확인하십시오.',
+        note: 'Framework 발표는 첫 배치에 관한 것이며, 이후 배치의 가격과 시점은 메모리 비용과 공급에 달려 있다고 밝혔으며, 이후 추가 배치가 더해졌습니다. 2026-12-12 기준 유럽 스토어에는 배치 1과 2가 배송 완료, 12월 예정 배치 3이 매진으로 표시됩니다. 전액 환불 가능한 예약금으로 확보할 수 있고(미국 메인보드 페이지: $100), 30일 반품 보증이 명시되어 있습니다. 최신 구성은 [Framework Desktop](https://frame.work/desktop)에서 확인하십시오.',
       },
       evidence: {
         id: 'evidence',
@@ -2061,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Framework Desktop의 크기, 무게, 메모리 대역폭은 어떻게 됩니까?',
-            a: '크기는 96.8 x 205.5 x 226.1 mm(4.5L), 무게는 3.1kg입니다. 192GB 모델은 273GB/s로 표기되며 최상위 Strix Halo 구성보다 이론 대역폭이 약 6.7% 높습니다.',
+            a: '크기는 96.8 x 205.5 x 226.1 mm(4.5L), 무게는 3.1kg입니다. 192GB 모델은 273GB/s로 표기되며 Ryzen AI Max+ 395보다 이론 대역폭이 약 6.7% 높습니다.',
           },
         ],
       },
@@ -2073,7 +2073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Framework: What 192GB Changes for Local AI on the Framework Desktop](https://frame.work/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop) — 192GB 모델에 대한 Framework 자체 속도 테스트(방법 및 소프트웨어 포함).',
           '[Framework Mainboard (Ryzen AI Max PRO 400 Series)](https://frame.work/products/desktop-mainboard-amd-aimax400) — 예상 총액, 보증금, 배치 상태, 반품 보장.',
           '[Framework Desktop DIY Edition (PRO 400 Series)](https://frame.work/products/desktop-diy-amd-aimax400) — 유럽 스토어의 배치 상태와 업그레이드 불가 LPDDR5x-8533 진술.',
-          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 공식 발표: 273 GB/s, 단일 배치, Fedora, Windows 미제공, USB4 네트워킹 패치.',
+          '[Framework: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 공식 발표: 273 GB/s, 첫 배치, Fedora, Windows 미제공, USB4 네트워킹 패치.',
           '[Phoronix: Framework Desktop with Ryzen AI Max+ PRO 495](https://www.phoronix.com/news/Framework-Desktop-Gorgon-Halo) — 192GB 가격, 128GB 비교 가격, CPU 클럭과 TDP.',
           '[Guru3D: Framework Desktop adds Ryzen AI PRO 495 and 192GB](https://www.guru3d.com/story/framework-desktop-adds-ryzen-ai-pro-495-and-192gb-lpddr5x-for/) — 사양, Windows 관련 언급, LPDDR5X 대 HBM 주의 사항.',
           '[Wccftech: Framework 192 GB Desktop and DeepSeek V4-Flash](https://wccftech.com/framework-amd-ryzen-ai-max-pro-495-pc-desktop-192-gb-memory-runs-deepseek-v4-flash/amp/) — 보도된 Framework의 DeepSeek V4-Flash Q8 주장.',

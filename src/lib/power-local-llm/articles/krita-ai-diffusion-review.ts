@@ -249,14 +249,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Invoke AI](/power-local-llm/invokeai-review)',
             Platforms: 'macOS, Windows, Linux',
-            'Price / license': 'Freemium / Apache 2.0',
+            'Price / license': 'Free / Apache 2.0',
             'Key difference': 'A separate web-based app with its own canvas rather than a plugin inside a painting program',
           },
           {
             App: '[Stable Diffusion WebUI Forge](/power-local-llm/stable-diffusion-forge-review)',
             Platforms: 'macOS, Windows, Linux',
             'Price / license': 'Free / AGPL-3.0',
-            'Key difference': 'A parameter-heavy local web UI for generation, with no Krita integration',
+            'Key difference': 'A parameter-heavy local web UI for generation, with no Krita integration; not updated since July 2025',
           },
           {
             App: '[Draw Things](/power-local-llm/draw-things-review)',
@@ -616,14 +616,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Invoke AI](/de/power-local-llm/invokeai-review)',
             Plattformen: 'macOS, Windows, Linux',
-            'Preis / Lizenz': 'Freemium / Apache 2.0',
+            'Preis / Lizenz': 'Kostenlos / Apache 2.0',
             Hauptunterschied: 'Eine eigene webbasierte App mit eigener Leinwand statt eines Plugins in einem Malprogramm',
           },
           {
             App: '[Stable Diffusion WebUI Forge](/de/power-local-llm/stable-diffusion-forge-review)',
             Plattformen: 'macOS, Windows, Linux',
             'Preis / Lizenz': 'Kostenlos / AGPL-3.0',
-            Hauptunterschied: 'Eine parameterreiche lokale Web-Oberfläche zur Bilderzeugung, ohne Krita-Anbindung',
+            Hauptunterschied: 'Eine parameterreiche lokale Web-Oberfläche zur Bilderzeugung, ohne Krita-Anbindung; seit Juli 2025 ohne Update',
           },
           {
             App: '[Draw Things](/de/power-local-llm/draw-things-review)',
@@ -938,14 +938,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Appli: '[Invoke AI](/fr/power-local-llm/invokeai-review)',
             Plateformes: 'macOS, Windows, Linux',
-            'Prix / licence': 'Freemium / Apache 2.0',
+            'Prix / licence': 'Gratuit / Apache 2.0',
             'Différence principale': 'Une appli web distincte avec sa propre toile, et non un plugin dans un logiciel de peinture',
           },
           {
             Appli: '[Stable Diffusion WebUI Forge](/fr/power-local-llm/stable-diffusion-forge-review)',
             Plateformes: 'macOS, Windows, Linux',
             'Prix / licence': 'Gratuit / AGPL-3.0',
-            'Différence principale': 'Une interface web locale riche en paramètres pour la génération, sans intégration à Krita',
+            'Différence principale': 'Une interface web locale riche en paramètres pour la génération, sans intégration à Krita ; sans mise à jour depuis juillet 2025',
           },
           {
             Appli: '[Draw Things](/fr/power-local-llm/draw-things-review)',
@@ -1260,14 +1260,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Invoke AI](/es/power-local-llm/invokeai-review)',
             Plataformas: 'macOS, Windows, Linux',
-            'Precio / licencia': 'Freemium / Apache 2.0',
+            'Precio / licencia': 'Gratis / Apache 2.0',
             'Diferencia clave': 'Una app web aparte con su propio lienzo, no un plugin dentro de un programa de pintura',
           },
           {
             App: '[Stable Diffusion WebUI Forge](/es/power-local-llm/stable-diffusion-forge-review)',
             Plataformas: 'macOS, Windows, Linux',
             'Precio / licencia': 'Gratis / AGPL-3.0',
-            'Diferencia clave': 'Una interfaz web local con muchos parámetros para generar imágenes, sin integración con Krita',
+            'Diferencia clave': 'Una interfaz web local con muchos parámetros para generar imágenes, sin integración con Krita; sin actualizaciones desde julio de 2025',
           },
           {
             App: '[Draw Things](/es/power-local-llm/draw-things-review)',
@@ -1582,14 +1582,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': '[Invoke AI](/ja/power-local-llm/invokeai-review)',
             '対応プラットフォーム': 'macOS、Windows、Linux',
-            '価格／ライセンス': 'フリーミアム／Apache 2.0',
+            '価格／ライセンス': '無料／Apache 2.0',
             '主な違い': '独自キャンバスを持つ別のウェブ型アプリで、ペイントソフト内のプラグインではありません',
           },
           {
             'アプリ': '[Stable Diffusion WebUI Forge](/ja/power-local-llm/stable-diffusion-forge-review)',
             '対応プラットフォーム': 'macOS、Windows、Linux',
             '価格／ライセンス': '無料／AGPL-3.0',
-            '主な違い': 'パラメータの多いローカルのウェブUIで画像を生成します。Kritaとの連携はありません',
+            '主な違い': 'パラメータの多いローカルのウェブUIで画像を生成します。Kritaとの連携はありません。2025年7月以降更新がありません',
           },
           {
             'アプリ': '[Draw Things](/ja/power-local-llm/draw-things-review)',
@@ -1904,14 +1904,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '应用': '[Invoke AI](/zh/power-local-llm/invokeai-review)',
             '平台': 'macOS、Windows、Linux',
-            '价格／许可': 'Freemium／Apache 2.0',
+            '价格／许可': '免费／Apache 2.0',
             '主要区别': '带有自己画布的独立网页应用，而不是绘画软件内的插件',
           },
           {
             '应用': '[Stable Diffusion WebUI Forge](/zh/power-local-llm/stable-diffusion-forge-review)',
             '平台': 'macOS、Windows、Linux',
             '价格／许可': '免费／AGPL-3.0',
-            '主要区别': '参数丰富的本地网页界面，用于生成图像，没有 Krita 集成',
+            '主要区别': '参数丰富的本地网页界面，用于生成图像，没有 Krita 集成；自2025年7月起未更新',
           },
           {
             '应用': '[Draw Things](/zh/power-local-llm/draw-things-review)',
@@ -2226,14 +2226,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Invoke AI](/pt/power-local-llm/invokeai-review)',
             Plataformas: 'macOS, Windows, Linux',
-            'Preço / licença': 'Freemium / Apache 2.0',
+            'Preço / licença': 'Grátis / Apache 2.0',
             'Diferença principal': 'Um app web separado, com tela própria, e não um plugin dentro de um programa de pintura',
           },
           {
             App: '[Stable Diffusion WebUI Forge](/pt/power-local-llm/stable-diffusion-forge-review)',
             Plataformas: 'macOS, Windows, Linux',
             'Preço / licença': 'Grátis / AGPL-3.0',
-            'Diferença principal': 'Uma interface web local cheia de parâmetros para gerar imagens, sem integração com o Krita',
+            'Diferença principal': 'Uma interface web local cheia de parâmetros para gerar imagens, sem integração com o Krita; sem atualizações desde julho de 2025',
           },
           {
             App: '[Draw Things](/pt/power-local-llm/draw-things-review)',
@@ -2548,14 +2548,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'التطبيق': '[Invoke AI](/ar/power-local-llm/invokeai-review)',
             'المنصات': 'macOS وWindows وLinux',
-            'السعر / الترخيص': 'Freemium / Apache 2.0',
+            'السعر / الترخيص': 'مجاني / Apache 2.0',
             'الفرق الرئيسي': 'تطبيق ويب مستقل بلوحة رسم خاصة، لا إضافة داخل برنامج رسم',
           },
           {
             'التطبيق': '[Stable Diffusion WebUI Forge](/ar/power-local-llm/stable-diffusion-forge-review)',
             'المنصات': 'macOS وWindows وLinux',
             'السعر / الترخيص': 'مجاني / AGPL-3.0',
-            'الفرق الرئيسي': 'واجهة ويب محلية غنية بالمعاملات لتوليد الصور، دون تكامل مع Krita',
+            'الفرق الرئيسي': 'واجهة ويب محلية غنية بالمعاملات لتوليد الصور، دون تكامل مع Krita؛ لم يُحدَّث منذ يوليو 2025',
           },
           {
             'التطبيق': '[Draw Things](/ar/power-local-llm/draw-things-review)',
@@ -2870,14 +2870,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': '[Invoke AI](/ko/power-local-llm/invokeai-review)',
             '플랫폼': 'macOS, Windows, Linux',
-            '가격/라이선스': '프리미엄 / Apache 2.0',
+            '가격/라이선스': '무료 / Apache 2.0',
             '주요 차이점': '자체 캔버스를 가진 별도의 웹 기반 앱이며, 그림 프로그램 안의 플러그인이 아닙니다',
           },
           {
             '앱': '[Stable Diffusion WebUI Forge](/ko/power-local-llm/stable-diffusion-forge-review)',
             '플랫폼': 'macOS, Windows, Linux',
             '가격/라이선스': '무료 / AGPL-3.0',
-            '주요 차이점': '매개변수가 많은 로컬 웹 UI로 이미지를 생성하며, Krita 연동은 없습니다',
+            '주요 차이점': '매개변수가 많은 로컬 웹 UI로 이미지를 생성하며, Krita 연동은 없습니다. 2025년 7월 이후 업데이트가 없습니다',
           },
           {
             '앱': '[Draw Things](/ko/power-local-llm/draw-things-review)',

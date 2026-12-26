@@ -90,11 +90,6 @@
       "observed"
     ],
     [
-      "Why tested",
-      "Draw Things ranked #4 in clicks over the last 28 days in the tester's Google Search Console data (scope of the ranking not recorded). Japanese-language clicks exceeded English; Korean was third and Chinese fourth.",
-      "tester-estimate"
-    ],
-    [
       "Objective",
       "Not stated in the notes. Derived from them: install Draw Things on a 24 GB Mac, get a model running, generate images, and try one real task (a hero image for PromptQuorum).",
       "assumption"
@@ -152,7 +147,7 @@
       "Not tested."
     ]
   ],
-  "scores_note": "Scores are proposals derived from the evidence below (1 = poor, 5 = very good). They are the tester's to confirm.",
+  "scores_note": "Scores are provisional, derived from the evidence below (1 = poor, 5 = very good).",
   "tldr": [
     [
       "tester-estimate",
@@ -877,7 +872,7 @@
     ]
   ],
   "sources": [
-    "Tester's hands-on notes, started 6 October 2026 (original document; PDF of the raw notes to be added).",
+    "Tester's hands-on notes, started 6 October 2026 (original document).",
     "Mac App Store listing and drawthings.ai/pricing, as seen and pasted by the tester.",
     "ChatGPT company research, as pasted by the tester. Sources cited inside it: Ars Technica, ToolJunction, Product Hunt, Swift Package Index, Medium.",
     "Perplexity answer on models for a 24 GB Mac, as pasted by the tester."
@@ -1323,8 +1318,8 @@
     "label_intro": "Every statement carries a label:",
     "legend_link": "What the labels mean",
     "disclosure_label": "Disclosure.",
-    "raw_notes": "Raw notes PDF:",
-    "to_be_added": "to be added",
+    "raw_notes": "",
+    "to_be_added": "",
     "moments_h": "Six moments that shaped this test",
     "see_context": "See it in context",
     "story_h": "How the test went",
@@ -1384,7 +1379,7 @@
     "gallery_h": "More from the test",
     "legend_h": "How to read the labels",
     "sources_h": "Sources",
-    "footer_line": "Test ID {id} · Test standard v{version} · Raw notes PDF: to be added",
+    "footer_line": "Test ID {id} · Test standard v{version}",
     "crumb_home": "Home",
     "crumb_directory": "Directory",
     "crumb_test": "{app} hands-on test",

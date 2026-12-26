@@ -299,6 +299,14 @@ Later runs, by any skill, **keep a nugget title unless its fact changed.** Never
 
 `docs/tests/protected-pages.json` lists pages with an end date. Until then, do not change their title, description or content, not even in a refresh run. `scripts/check-protected-pages.mjs` enforces it (`npm run check:page-updater`, and `scripts/session.sh finish` refuses the merge). Only a correction of a wrong fact is allowed: record `{ "date", "note" }` under the entry's `corrections`, and report it.
 
+### Step 0.7: Status sweep (MANDATORY when a run adds or touches a status note)
+
+Added 2026-12-26 after the 20 Dec Cline/Cursor note left the old names, prices and "maintained" claims in the title, table, matrix, FAQs, setup steps and captions of all 9 locales. A status note ("X renamed / discontinued / closed / joining Y") is only done when the whole file agrees with it.
+
+1. Add or update an entry for every product named in the note in `scripts/status-sweep-registry.json` (old and new name, source URL, `hard` patterns for claims that must not survive, `bare` pattern for the old name).
+2. Run `node scripts/status-sweep.mjs <article.ts> --detect` (also part of `npm run check:page-updater`). FAIL lines must be fixed in every locale; `warn` lines are bare old-name mentions to read and fix or accept; `DETECT` lines mean a new status sentence has no registry entry.
+3. A deliberate exception goes into the registry `allow` list with file, id and a reason of 25+ characters. Never skip the check.
+
 ### Step 0.6: Re-check every statement already on the page (MANDATORY on every run; owner decision 2026-12-24)
 
 A refresh that only adds what is new leaves old errors standing under a new date. This happened on `pocketpal-ai-review`: "not a funded company", written on 2026-09-05 from an outdated setup guide, survived the 2026-12-12 refresh although the App Store seller is a company.

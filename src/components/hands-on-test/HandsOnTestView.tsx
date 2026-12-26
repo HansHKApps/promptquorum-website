@@ -152,10 +152,12 @@ export function HandsOnTestView({ test, lang }: { test: HandsOnTest; lang: Langu
           <a href="#legend" className="text-primary underline">{ui.legend_link}</a>
         </p>
         <p className="mt-4 border-l-4 border-primary bg-white px-4 py-3 text-sm"><strong>{ui.disclosure_label}</strong> {test.disclosure}</p>
-        <p className="mt-4 text-sm">
-          <span className="font-semibold text-text-primary">{ui.raw_notes}</span>{' '}
-          <span className="text-text-muted">{ui.to_be_added}</span>
-        </p>
+        {ui.to_be_added && (
+          <p className="mt-4 text-sm">
+            <span className="font-semibold text-text-primary">{ui.raw_notes}</span>{' '}
+            <span className="text-text-muted">{ui.to_be_added}</span>
+          </p>
+        )}
       </section>
 
       <section id="moments">

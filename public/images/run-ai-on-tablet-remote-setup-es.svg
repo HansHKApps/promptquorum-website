@@ -45,5 +45,5 @@
   <text x="400" y="242" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">&#xbf;Por qu&#xe9; una conexi&#xf3;n remota?</text>
   <text x="400" y="266" font-size="12" fill="#49454F" text-anchor="middle">Sin l&#xed;mite de RAM en el dispositivo — ejecuta modelos 70B en tu Mac, PC o servidor Linux de casa</text>
   <text x="400" y="286" font-size="12" fill="#49454F" text-anchor="middle">La CPU/GPU de casa gestiona todo el c&#xf3;mputo; el navegador de la tableta es solo la interfaz</text>
-  <text x="400" y="314" font-size="11" fill="#79747E" text-anchor="middle">Velocidad: ~20–40 tok/seg con Apple M2+ o GPU reciente   |   Requiere la misma red Wi-Fi</text>
+  <text x="400" y="314" font-size="11" fill="#79747E" text-anchor="middle">La velocidad depende del modelo y del equipo   |   Requiere la misma red Wi-Fi</text>
 <text x="792" y="345" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>

@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**The GPU sets the tier; the rest of the build supports it.** A local-AI PC is chosen GPU-first because VRAM decides which models run. Pick the tier whose GPU VRAM fits your target model, then size the CPU, RAM, and power supply around it.',
           '**2026 prices raised build costs.** A memory-supply shortage pushed up high-VRAM GPU and DDR5 RAM prices. Build totals are not tracked here, and RAM can be a major cost line (DDR5 prices rose about 500% in 12 months to August 2026, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18).',
           '**Budget build:** RTX 4060 Ti 16 GB, Ryzen 7 7700, 32 GB RAM, 1 TB SSD, 650 W PSU — runs 7B-13B models at usable speed. The lowest-cost of the three builds in this guide.',
-          '**Mid build:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB RAM, 2 TB SSD, 850 W PSU — runs 14B-class models much faster than the budget card; the larger 22B-33B models need lower quantization or partial offload to system RAM.',
+          '**Mid build:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB RAM, 2 TB SSD, 850 W PSU — runs 14B-class models much faster than the budget card; 22B at Q4 (about 15-17 GB) is borderline, and 33B-class models need lower quantization or partial offload to system RAM.',
           '**Enthusiast build:** RTX 5090 32 GB, Ryzen 9 7950X, 128 GB RAM, 4 TB SSD, 1000 W PSU — the only one of the three builds here that can run a 70B model on a single GPU, and only with aggressive quantization or partial offload to system RAM. The RTX 5090 alone lists at around $4,500–4,700 new ([InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), US market, fetched 2026-11-27).',
           '**RAM is not a substitute for VRAM.** System RAM lets a model spill out of VRAM, but a model running partly or fully from RAM is usually much slower, often too slow for comfortable interactive use. Buy as much VRAM as your target model needs; RAM mainly serves the operating system, tooling and any offload.',
           '**The power supply scales with the GPU.** A budget build needs 650 W, the mid build 850 W, and the enthusiast build 1000 W because the RTX 5090 alone draws 575 W. Budget the PSU alongside the card.',
@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quick Facts',
         items: [
           '**Budget build:** RTX 4060 Ti 16 GB GPU — runs 7B and most 13B models.',
-          '**Mid build:** RTX 4070 Ti Super 16 GB GPU — runs 14B-class models; 22B-33B with lower quantization or partial offload.',
+          '**Mid build:** RTX 4070 Ti Super 16 GB GPU — runs 14B-class models; 22B at Q4 is borderline; 33B needs lower quantization or partial offload.',
           '**Enthusiast build:** RTX 5090 32 GB GPU — runs 33B comfortably; 70B only with aggressive quantization or partial offload.',
           '**VRAM rule of thumb at Q4_K_M:** roughly 0.6 GB per billion parameters, plus 2-4 GB for context and tooling.',
           '**System RAM guidance:** 32 GB for the budget build, 64 GB for the mid build, 128 GB for the enthusiast build.',
@@ -121,7 +121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Editor\'s Choice: The Mid Build',
         highlight: true,
         content:
-          '**Our editorial pick for most buyers is the mid build.** Built around an RTX 4070 Ti Super 16 GB, it runs 14B-class models at Q4 with room for context, can handle 22B-33B models with lower quantization or partial offload, and is much faster than the budget card. Choose the budget build if your ceiling is firmly 7B-13B models; step up to the enthusiast build if you specifically need more VRAM for 33B or 70B work. Model sizes and prices change, so re-check before you buy.',
+          '**Our editorial pick for most buyers is the mid build.** Built around an RTX 4070 Ti Super 16 GB, it runs 14B-class models at Q4 with room for context, is borderline for 22B at Q4, can run 33B models with lower quantization or partial offload, and is much faster than the budget card. Choose the budget build if your ceiling is firmly 7B-13B models; step up to the enthusiast build if you specifically need more VRAM for 33B or 70B work. Model sizes and prices change, so re-check before you buy.',
         callouts: [
           {
             type: 'note',
@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Build tier': 'Mid',
             'GPU': 'RTX 4070 Ti Super 16 GB',
             'VRAM': '16 GB',
-            'Runs': '14B; 22B-33B with lower quant or offload',
+            'Runs': '14B; 22B borderline; 33B: lower quant or offload',
             'PSU': '850 W',
             'Total (2026)': 'not tracked',
           },
@@ -194,7 +194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Your situation', 'Build this'],
         rows: [
           { 'Your situation': 'I run 7B-13B models and want the lowest-cost of the three builds in this guide', 'Build this': 'Budget build' },
-          { 'Your situation': 'I want a first local-AI PC and am not sure how far I will go', 'Build this': 'Budget build, or mid build for headroom' },
+          { 'Your situation': 'I want a first local-AI PC and am not sure how far I will go', 'Build this': 'Budget build, or mid build for speed' },
           { 'Your situation': 'I run 14B models constantly and want faster replies', 'Build this': 'Mid build' },
           { 'Your situation': 'I do light 22B-33B work and accept lower quant or offload', 'Build this': 'Mid build' },
           { 'Your situation': 'I run 33B models heavily or want more VRAM headroom', 'Build this': 'Enthusiast build' },
@@ -216,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Storage — 1 TB NVMe SSD:** holds the operating system and several models (a 7B Q4 model is roughly 4-5 GB).',
           '**PSU — 650 W 80+ Gold:** comfortable headroom for a 165 W GPU and an 8-core CPU.',
           '**Case and cooling — mid-tower with a tower air cooler:** the budget tier produces little heat; air cooling is sufficient.',
-          '**Why build this tier:** lowest cost of entry, low power draw, and enough capability for the 7B-13B models that cover general chat, coding help, and summarization. **Why skip it:** if you already want 14B or larger models, start at the mid build.',
+          '**Why build this tier:** lowest cost of entry, low power draw, and enough capability for the 7B-13B models that cover general chat, coding help, and summarization. **Why skip it:** both builds have 16 GB, so the mid build does not load larger models, only runs them faster; models well above 14B need more than 16 GB to sit fully in VRAM.',
         ],
         callouts: [
           {
@@ -249,9 +249,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mid-build',
         title: 'Mid Build: RTX 4070 Ti Super 16 GB',
         content:
-          '**The mid build is the Editor\'s Choice: a faster card for daily 14B work, with larger 22B-33B models possible at lower quantization or with partial offload.** It is built around the RTX 4070 Ti Super 16 GB, whose higher memory bandwidth makes it much faster than the budget card on the same models.',
+          '**The mid build is the Editor\'s Choice: a faster card for daily 14B work, with 22B at Q4 borderline and 33B models possible at lower quantization or with partial offload.** It is built around the RTX 4070 Ti Super 16 GB, whose higher memory bandwidth makes it much faster than the budget card on the same models.',
         items: [
-          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB VRAM, 285 W. The same capacity as the budget tier, with much higher memory bandwidth, so 7B-14B models respond noticeably faster. A 33B Q4 model (roughly 18-20 GB) does not fit in 16 GB, so the larger models in the 22B-33B range need a lower quantization or partial offload.',
+          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB VRAM, 285 W. The same capacity as the budget tier, with much higher memory bandwidth, so 7B-14B models respond noticeably faster. A 33B Q4 model (roughly 18-20 GB) does not fit in 16 GB, so 33B-class models need a lower quantization or partial offload, and 22B at Q4 (about 15-17 GB) is borderline.',
           '**CPU — AMD Ryzen 9 7900X:** 12 cores. More headroom than the budget CPU for data preparation and running tooling alongside inference.',
           '**Motherboard — B650 or X670 chipset:** solid power delivery for the 12-core CPU and a 285 W GPU.',
           '**RAM — 64 GB DDR5:** room for the operating system, larger context windows, partial offload, and tooling such as a RAG pipeline running next to the model. If budget is tight, 32 GB is enough for models that fit entirely in VRAM; offloaded models benefit from more.',
@@ -344,8 +344,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A 2026 memory-supply shortage pushed high-VRAM GPU and DDR5 RAM prices up sharply, and these two parts can take a large share of a build budget.** Plan around current listing prices, not launch prices.',
         items: [
           '**Check the GPU and RAM first.** The GPU is usually the most expensive part of a local-AI build, and DDR5 RAM became much more expensive in 2026. This page tracks no build totals, so it does not rank the cost lines.',
-          '**Memory supply is a main cause.** The [InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) attributes the GPU price rise mainly to a GDDR7 shortage as memory production shifts toward AI data centres, and says cards with 16 GB or more face the tightest supply. For DDR5, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) likewise points to production moving toward HBM and server DRAM. The RTX 5090 lists at around $4,500–4,700 new against a $1,999 MSRP (4,500 / 1,999 = 2.25×; InsiderLLM, US market, fetched 2026-11-27) — more than double.',
-          '**Lower-end GPU prices are not tracked here.** The RTX 4060 Ti 16 GB and RTX 4070 Ti Super used in the budget and mid builds are not covered by the tracker, so check live listings for them.',
+          '**Memory supply is a main cause.** The [InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) attributes the GPU price rise mainly to a GDDR7 shortage as memory production shifts toward AI data centres, and says cards with 16 GB or more face the tightest supply. For DDR5, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) likewise points to production moving toward HBM and server DRAM. The RTX 5090 lists at around $4,500–4,700 new against a $1,999 MSRP (InsiderLLM, US market, fetched 2026-11-27) — more than double.',
+          '**Lower-end GPU prices are not tracked here.** The RTX 4060 Ti 16 GB and RTX 4070 Ti Super used in the budget and mid builds are not covered by the tracker, so check live listings for them. Both are from NVIDIA\'s previous RTX 40 generation (the current consumer line is RTX 50), so check that they are still sold new where you live.',
           '**Used is not a reliable discount.** The [InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (US market, fetched 2026-11-27) shows used eBay US sold listings in October 2026 of $5,900–6,350 for the RTX 5090, against new retail of around $4,500–4,700 (not dated on the source), and $2,575–3,010 for the RTX 4090 (median $2,860, 216 sales); these are listing data, not quotes. Compare new and used for every card; buy a verified-working used card only when it is clearly cheaper.',
           '**DDR5 moved a lot; other parts are not tracked.** DDR5 prices rose about 500% in 12 months to August 2026 ([Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18; a 128 GB DDR5-6400 kit was listed at $3,399). CPU, motherboard, power-supply and SSD prices are not tracked on this page, so check them too.',
         ],
@@ -597,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Die GPU legt die Stufe fest; der Rest des Builds unterstützt sie.** Ein Lokal-KI-PC wird GPU-zuerst geplant, weil das VRAM entscheidet, welche Modelle laufen. Wählen Sie die Stufe, deren GPU-VRAM zu Ihrem Zielmodell passt, und dimensionieren Sie CPU, RAM und Netzteil darum herum.',
           '**Die Preise 2026 haben Builds verteuert.** Ein Speicherengpass hat die Preise für GPUs mit viel VRAM und für DDR5-RAM erhöht. Build-Summen werden hier nicht erfasst, und RAM kann eine große Kostenposition sein (die DDR5-Preise stiegen laut [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18, in 12 Monaten bis August 2026 um rund 500 %).',
           '**Budget-Build:** RTX 4060 Ti 16 GB, Ryzen 7 7700, 32 GB RAM, 1 TB SSD, 650-W-Netzteil — führt 7B- bis 13B-Modelle in brauchbarer Geschwindigkeit aus. Der kostengünstigste der drei Builds in dieser Anleitung.',
-          '**Mittelklasse-Build:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB RAM, 2 TB SSD, 850-W-Netzteil — führt Modelle der 14B-Klasse deutlich schneller aus als die Budget-Karte; die größeren 22B- bis 33B-Modelle brauchen eine niedrigere Quantisierung oder teilweise Auslagerung ins System-RAM.',
+          '**Mittelklasse-Build:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB RAM, 2 TB SSD, 850-W-Netzteil — führt Modelle der 14B-Klasse deutlich schneller aus als die Budget-Karte; 22B in Q4 (rund 15-17 GB) ist grenzwertig, und Modelle der 33B-Klasse brauchen eine niedrigere Quantisierung oder teilweise Auslagerung ins System-RAM.',
           '**Enthusiasten-Build:** RTX 5090 32 GB, Ryzen 9 7950X, 128 GB RAM, 4 TB SSD, 1000-W-Netzteil — von den drei Builds hier der einzige, der ein 70B-Modell auf einer einzelnen GPU ausführen kann, und nur mit aggressiver Quantisierung oder teilweiser Auslagerung ins System-RAM. Die RTX 5090 allein wird im Neuhandel bei rund $4.500–4.700 gelistet ([InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), US-Markt, abgerufen am 2026-11-27).',
           '**RAM ist kein Ersatz für VRAM.** Arbeitsspeicher lässt ein Modell aus dem VRAM auslagern, doch ein teilweise oder ganz aus dem RAM laufendes Modell ist meist deutlich langsamer und oft zu langsam für angenehme interaktive Nutzung. Kaufen Sie so viel VRAM, wie Ihr Zielmodell braucht; RAM dient vor allem Betriebssystem, Werkzeugen und Auslagerung.',
           '**Das Netzteil skaliert mit der GPU.** Ein Budget-Build benötigt 650 W, der Mittelklasse-Build 850 W und der Enthusiasten-Build 1000 W, weil allein die RTX 5090 575 W zieht. Planen Sie das Netzteil zusammen mit der Karte ein.',
@@ -609,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Kurzfakten',
         items: [
           '**Budget-Build:** GPU RTX 4060 Ti 16 GB — führt 7B- und die meisten 13B-Modelle aus.',
-          '**Mittelklasse-Build:** GPU RTX 4070 Ti Super 16 GB — führt Modelle der 14B-Klasse aus; 22B bis 33B mit niedrigerer Quantisierung oder teilweiser Auslagerung.',
+          '**Mittelklasse-Build:** GPU RTX 4070 Ti Super 16 GB — führt Modelle der 14B-Klasse aus; 22B in Q4 ist grenzwertig; 33B braucht niedrigere Quantisierung oder teilweise Auslagerung.',
           '**Enthusiasten-Build:** GPU RTX 5090 32 GB — führt 33B bequem aus, 70B nur mit aggressiver Quantisierung oder teilweiser Auslagerung.',
           '**VRAM-Faustregel bei Q4_K_M:** etwa 0,6 GB pro Milliarde Parameter, plus 2 bis 4 GB für Kontext und Werkzeuge.',
           '**RAM-Empfehlung:** 32 GB für den Budget-Build, 64 GB für den Mittelklasse-Build, 128 GB für den Enthusiasten-Build.',
@@ -622,7 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Empfehlung der Redaktion: der Mittelklasse-Build',
         highlight: true,
         content:
-          '**Unsere redaktionelle Empfehlung für die meisten Käufer ist der Mittelklasse-Build.** Aufgebaut um eine RTX 4070 Ti Super 16 GB, führt er Modelle der 14B-Klasse in Q4 mit Platz für Kontext aus, kann 22B- bis 33B-Modelle mit niedrigerer Quantisierung oder teilweiser Auslagerung bewältigen und ist deutlich schneller als die Budget-Karte. Wählen Sie den Budget-Build, wenn Ihre Obergrenze fest bei 7B bis 13B liegt; steigen Sie zum Enthusiasten-Build auf, wenn Sie gezielt mehr VRAM für 33B- oder 70B-Arbeit brauchen. Modellgrößen und Preise ändern sich, prüfen Sie also vor dem Kauf erneut.',
+          '**Unsere redaktionelle Empfehlung für die meisten Käufer ist der Mittelklasse-Build.** Aufgebaut um eine RTX 4070 Ti Super 16 GB, führt er Modelle der 14B-Klasse in Q4 mit Platz für Kontext aus, ist bei 22B in Q4 grenzwertig, kann 33B-Modelle mit niedrigerer Quantisierung oder teilweiser Auslagerung bewältigen und ist deutlich schneller als die Budget-Karte. Wählen Sie den Budget-Build, wenn Ihre Obergrenze fest bei 7B bis 13B liegt; steigen Sie zum Enthusiasten-Build auf, wenn Sie gezielt mehr VRAM für 33B- oder 70B-Arbeit brauchen. Modellgrößen und Preise ändern sich, prüfen Sie also vor dem Kauf erneut.',
         callouts: [
           {
             type: 'note',
@@ -673,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Build-Stufe': 'Mittelklasse',
             'GPU': 'RTX 4070 Ti Super 16 GB',
             'VRAM': '16 GB',
-            'Führt aus': '14B; 22B-33B mit weniger Quant./Auslagerung',
+            'Führt aus': '14B; 22B grenzwertig; 33B: Quant./Auslagerung',
             'Netzteil': '850 W',
             'Gesamt (2026)': 'nicht erfasst',
           },
@@ -695,7 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Ihre Situation', 'Dieser Build'],
         rows: [
           { 'Ihre Situation': 'Ich führe 7B- bis 13B-Modelle aus und will den günstigsten der drei Builds in dieser Anleitung', 'Dieser Build': 'Budget-Build' },
-          { 'Ihre Situation': 'Ich will einen ersten Lokal-KI-PC und bin unsicher, wie weit ich gehen werde', 'Dieser Build': 'Budget-Build, oder Mittelklasse-Build für Reserven' },
+          { 'Ihre Situation': 'Ich will einen ersten Lokal-KI-PC und bin unsicher, wie weit ich gehen werde', 'Dieser Build': 'Budget-Build, oder Mittelklasse-Build für mehr Tempo' },
           { 'Ihre Situation': 'Ich nutze ständig 14B-Modelle und will schnellere Antworten', 'Dieser Build': 'Mittelklasse-Build' },
           { 'Ihre Situation': 'Leichte 22B-33B-Arbeit, Kompromisse sind für mich okay', 'Dieser Build': 'Mittelklasse-Build' },
           { 'Ihre Situation': 'Ich nutze 33B-Modelle intensiv oder will mehr VRAM-Reserve', 'Dieser Build': 'Enthusiasten-Build' },
@@ -717,7 +717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Speicher — 1 TB NVMe-SSD:** fasst das Betriebssystem und mehrere Modelle (ein 7B-Q4-Modell ist rund 4-5 GB groß).',
           '**Netzteil — 650 W 80+ Gold:** komfortabler Spielraum für eine 165-W-GPU und eine 8-Kern-CPU.',
           '**Gehäuse und Kühlung — Midi-Tower mit einem Tower-Luftkühler:** die Budget-Stufe erzeugt wenig Hitze; Luftkühlung genügt.',
-          '**Warum diese Stufe bauen:** niedrigste Einstiegskosten, geringe Leistungsaufnahme und genug Leistungsfähigkeit für die 7B- bis 13B-Modelle, die allgemeinen Chat, Coding-Hilfe und Zusammenfassungen abdecken. **Warum darauf verzichten:** wenn Sie bereits 14B- oder größere Modelle wollen, beginnen Sie beim Mittelklasse-Build.',
+          '**Warum diese Stufe bauen:** niedrigste Einstiegskosten, geringe Leistungsaufnahme und genug Leistungsfähigkeit für die 7B- bis 13B-Modelle, die allgemeinen Chat, Coding-Hilfe und Zusammenfassungen abdecken. **Warum darauf verzichten:** beide Builds haben 16 GB, der Mittelklasse-Build lädt also keine größeren Modelle, sondern führt sie nur schneller aus; Modelle deutlich über 14B brauchen mehr als 16 GB, um ganz im VRAM zu liegen.',
         ],
         callouts: [
           {
@@ -750,9 +750,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mid-build',
         title: 'Mittelklasse-Build: RTX 4070 Ti Super 16 GB',
         content:
-          '**Der Mittelklasse-Build ist die Empfehlung der Redaktion: eine schnellere Karte für die tägliche 14B-Arbeit, größere 22B- bis 33B-Modelle sind mit niedrigerer Quantisierung oder teilweiser Auslagerung möglich.** Er ist um die RTX 4070 Ti Super 16 GB aufgebaut, deren höhere Speicherbandbreite sie bei denselben Modellen deutlich schneller macht als die Budget-Karte.',
+          '**Der Mittelklasse-Build ist die Empfehlung der Redaktion: eine schnellere Karte für die tägliche 14B-Arbeit, 22B in Q4 ist grenzwertig, 33B-Modelle sind mit niedrigerer Quantisierung oder teilweiser Auslagerung möglich.** Er ist um die RTX 4070 Ti Super 16 GB aufgebaut, deren höhere Speicherbandbreite sie bei denselben Modellen deutlich schneller macht als die Budget-Karte.',
         items: [
-          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB VRAM, 285 W. Dieselbe Kapazität wie die Budget-Stufe, aber viel höhere Speicherbandbreite, sodass 7B- bis 14B-Modelle spürbar schneller antworten. Ein 33B-Q4-Modell (rund 18-20 GB) passt nicht in 16 GB, daher brauchen die größeren Modelle zwischen 22B und 33B eine niedrigere Quantisierung oder teilweise Auslagerung.',
+          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB VRAM, 285 W. Dieselbe Kapazität wie die Budget-Stufe, aber viel höhere Speicherbandbreite, sodass 7B- bis 14B-Modelle spürbar schneller antworten. Ein 33B-Q4-Modell (rund 18-20 GB) passt nicht in 16 GB, daher brauchen Modelle der 33B-Klasse eine niedrigere Quantisierung oder teilweise Auslagerung, und 22B in Q4 (rund 15-17 GB) ist grenzwertig.',
           '**CPU — AMD Ryzen 9 7900X:** 12 Kerne. Mehr Reserven als die Budget-CPU für Datenaufbereitung und das Ausführen von Werkzeugen neben der Inferenz.',
           '**Mainboard — B650- oder X670-Chipsatz:** solide Spannungsversorgung für die 12-Kern-CPU und eine 285-W-GPU.',
           '**RAM — 64 GB DDR5:** Platz für Betriebssystem, größere Kontextfenster, teilweise Auslagerung und Werkzeuge wie eine RAG-Pipeline neben dem Modell. Bei knappem Budget reichen 32 GB für Modelle, die vollständig ins VRAM passen; ausgelagerte Modelle profitieren von mehr.',
@@ -845,8 +845,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ein Speicherengpass hat 2026 die Preise für GPUs mit viel VRAM und für DDR5-RAM stark erhöht, und diese beiden Teile können einen großen Anteil des Budgets ausmachen.** Planen Sie mit aktuellen Angebotspreisen, nicht mit Launch-Preisen.',
         items: [
           '**Prüfen Sie zuerst GPU und RAM.** Die GPU ist meist das teuerste Teil eines Lokal-KI-Builds, und DDR5-RAM ist 2026 deutlich teurer geworden. Diese Seite erfasst keine Build-Summen und stellt daher keine Rangfolge der Kostenposten auf.',
-          '**Die Speicherversorgung ist eine Hauptursache.** Der [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) führt den GPU-Preisanstieg vor allem auf eine GDDR7-Knappheit zurück, weil die Speicherproduktion in Richtung KI-Rechenzentren wandert, und sieht bei Karten ab 16 GB das knappste Angebot. Für DDR5 nennt [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) ebenfalls die Verlagerung der Produktion zu HBM und Server-DRAM. Die RTX 5090 wird im Neuhandel bei rund $4.500–4.700 gegenüber $1.999 UVP gelistet (4.500 / 1.999 = 2,25×; InsiderLLM, US-Markt, abgerufen am 2026-11-27) — mehr als das Doppelte.',
-          '**Preise schwächerer GPUs werden hier nicht erfasst.** RTX 4060 Ti 16 GB und RTX 4070 Ti Super aus dem Budget- und dem Mittelklasse-Build deckt der Tracker nicht ab; prüfen Sie dafür die Live-Angebote.',
+          '**Die Speicherversorgung ist eine Hauptursache.** Der [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) führt den GPU-Preisanstieg vor allem auf eine GDDR7-Knappheit zurück, weil die Speicherproduktion in Richtung KI-Rechenzentren wandert, und sieht bei Karten ab 16 GB das knappste Angebot. Für DDR5 nennt [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) ebenfalls die Verlagerung der Produktion zu HBM und Server-DRAM. Die RTX 5090 wird im Neuhandel bei rund $4.500–4.700 gegenüber $1.999 UVP gelistet (InsiderLLM, US-Markt, abgerufen am 2026-11-27) — mehr als das Doppelte.',
+          '**Preise schwächerer GPUs werden hier nicht erfasst.** RTX 4060 Ti 16 GB und RTX 4070 Ti Super aus dem Budget- und dem Mittelklasse-Build deckt der Tracker nicht ab; prüfen Sie dafür die Live-Angebote. Beide stammen aus der früheren Generation RTX 40 von NVIDIA (die aktuelle Consumer-Reihe ist RTX 50); prüfen Sie daher, ob sie bei Ihnen noch neu verkauft werden.',
           '**Gebraucht ist kein verlässlicher Rabatt.** Der [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (US-Markt, abgerufen am 2026-11-27) zeigt für Oktober 2026 verkaufte Gebrauchtangebote auf eBay US von $5.900–6.350 für die RTX 5090, gegenüber rund $4.500–4.700 im Neuhandel (in der Quelle nicht datiert), und $2.575–3.010 für die RTX 4090 (Median $2.860, 216 Verkäufe); das sind Angebotsdaten, keine Preisangebote. Vergleichen Sie bei jeder Karte neu und gebraucht; kaufen Sie eine geprüft funktionierende Gebrauchtkarte nur, wenn sie deutlich günstiger ist.',
           '**DDR5 hat sich stark bewegt; andere Teile werden nicht erfasst.** Die DDR5-Preise stiegen laut [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) (2026-08-18) in 12 Monaten bis August 2026 um rund 500 % (ein 128-GB-DDR5-6400-Kit wurde für $3.399 gelistet). Preise für CPU, Mainboard, Netzteil und SSD werden auf dieser Seite nicht erfasst; prüfen Sie auch diese.',
         ],
@@ -1097,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Le GPU fixe le niveau ; le reste de la configuration le soutient.** Un PC pour IA locale se choisit GPU en premier, car la VRAM décide des modèles exécutables. Choisissez le niveau dont la VRAM du GPU correspond à votre modèle visé, puis dimensionnez le processeur, la RAM et l\'alimentation autour de lui.',
           '**Les prix de 2026 ont renchéri les configurations.** Une pénurie de mémoire a fait monter les prix des GPU à forte VRAM et de la RAM DDR5. Les totaux ne sont pas suivis ici, et la RAM peut être un poste important (les prix de la DDR5 ont augmenté d\'environ 500 % en 12 mois jusqu\'en août 2026, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18).',
           '**Configuration budget :** RTX 4060 Ti 16 GB, Ryzen 7 7700, 32 GB de RAM, SSD 1 To, alimentation 650 W — exécute les modèles 7B-13B à vitesse utilisable. La moins coûteuse des trois configurations de ce guide.',
-          '**Configuration intermédiaire :** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB de RAM, SSD 2 To, alimentation 850 W — exécute les modèles de classe 14B bien plus vite que la carte budget ; les modèles 22B-33B les plus grands exigent une quantification plus faible ou un déchargement partiel vers la RAM système.',
+          '**Configuration intermédiaire :** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB de RAM, SSD 2 To, alimentation 850 W — exécute les modèles de classe 14B bien plus vite que la carte budget ; le 22B en Q4 (environ 15-17 GB) est à la limite, et les modèles de classe 33B exigent une quantification plus faible ou un déchargement partiel vers la RAM système.',
           '**Configuration enthousiaste :** RTX 5090 32 GB, Ryzen 9 7950X, 128 GB de RAM, SSD 4 To, alimentation 1000 W — des trois configurations ici, la seule capable d\'exécuter un modèle 70B sur un seul GPU, et seulement avec une quantification agressive ou un déchargement partiel vers la RAM système. La RTX 5090 seule est affichée neuve autour de $4,500–4,700 ([suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), marché américain, consulté le 2026-11-27).',
           '**La RAM ne remplace pas la VRAM.** La mémoire système permet à un modèle de déborder de la VRAM, mais un modèle exécuté en partie ou entièrement depuis la RAM est généralement bien plus lent, souvent trop pour un usage interactif confortable. Achetez la VRAM dont votre modèle visé a besoin ; la RAM sert surtout au système, aux outils et au déchargement.',
           '**L\'alimentation évolue avec le GPU.** Une configuration budget exige 650 W, l\'intermédiaire 850 W et l\'enthousiaste 1000 W, car la seule RTX 5090 consomme 575 W. Budgétez l\'alimentation en même temps que la carte.',
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Faits rapides',
         items: [
           '**Configuration budget :** GPU RTX 4060 Ti 16 GB — exécute les modèles 7B et la plupart des 13B.',
-          '**Configuration intermédiaire :** GPU RTX 4070 Ti Super 16 GB — exécute les modèles de classe 14B ; 22B-33B avec quantification plus faible ou déchargement partiel.',
+          '**Configuration intermédiaire :** GPU RTX 4070 Ti Super 16 GB — exécute les modèles de classe 14B ; le 22B en Q4 est à la limite ; le 33B exige une quantification plus faible ou un déchargement partiel.',
           '**Configuration enthousiaste :** GPU RTX 5090 32 GB — exécute aisément le 33B, et le 70B uniquement avec une quantification agressive ou un déchargement partiel.',
           '**Règle empirique de VRAM en Q4_K_M :** environ 0,6 GB par milliard de paramètres, plus 2-4 GB pour le contexte et l\'outillage.',
           '**Recommandation de RAM système :** 32 GB pour la configuration budget, 64 GB pour l\'intermédiaire, 128 GB pour l\'enthousiaste.',
@@ -1122,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Choix de la rédaction : la configuration intermédiaire',
         highlight: true,
         content:
-          '**Pour la plupart des acheteurs, notre choix éditorial est la configuration intermédiaire.** Bâtie autour d\'une RTX 4070 Ti Super 16 GB, elle exécute les modèles de classe 14B en Q4 avec de la place pour le contexte, peut gérer des modèles 22B-33B avec une quantification plus faible ou un déchargement partiel, et est bien plus rapide que la carte budget. Prenez la configuration budget si votre plafond reste le 7B-13B ; passez à l\'enthousiaste si vous avez précisément besoin de plus de VRAM pour le 33B ou le 70B. Les tailles de modèles et les prix changent : revérifiez avant d\'acheter.',
+          '**Pour la plupart des acheteurs, notre choix éditorial est la configuration intermédiaire.** Bâtie autour d\'une RTX 4070 Ti Super 16 GB, elle exécute les modèles de classe 14B en Q4 avec de la place pour le contexte, est à la limite pour un 22B en Q4, peut gérer des modèles 33B avec une quantification plus faible ou un déchargement partiel, et est bien plus rapide que la carte budget. Prenez la configuration budget si votre plafond reste le 7B-13B ; passez à l\'enthousiaste si vous avez précisément besoin de plus de VRAM pour le 33B ou le 70B. Les tailles de modèles et les prix changent : revérifiez avant d\'acheter.',
         callouts: [
           {
             type: 'note',
@@ -1173,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Niveau': 'Intermédiaire',
             'GPU': 'RTX 4070 Ti Super 16 GB',
             'VRAM': '16 GB',
-            'Exécute': '14B ; 22B-33B avec quant. réduite/déchargement',
+            'Exécute': '14B ; 22B limite ; 33B : quant. réduite/décharg.',
             'Alimentation': '850 W',
             'Total (2026)': 'non suivi',
           },
@@ -1195,7 +1195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Votre situation', 'Montez ceci'],
         rows: [
           { 'Votre situation': 'J\'exécute des modèles 7B-13B et je veux la moins chère des trois configurations de ce guide', 'Montez ceci': 'Configuration budget' },
-          { 'Votre situation': 'Je veux un premier PC pour l\'IA locale sans savoir jusqu\'où j\'irai', 'Montez ceci': 'Configuration budget, ou intermédiaire pour la marge' },
+          { 'Votre situation': 'Je veux un premier PC pour l\'IA locale sans savoir jusqu\'où j\'irai', 'Montez ceci': 'Configuration budget, ou intermédiaire pour la vitesse' },
           { 'Votre situation': 'J\'utilise des 14B en continu et veux des réponses plus rapides', 'Montez ceci': 'Configuration intermédiaire' },
           { 'Votre situation': 'Un peu de 22B-33B, et j\'accepte les compromis', 'Montez ceci': 'Configuration intermédiaire' },
           { 'Votre situation': 'J\'utilise beaucoup le 33B ou veux plus de marge en VRAM', 'Montez ceci': 'Configuration enthousiaste' },
@@ -1217,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Stockage — SSD NVMe 1 To :** contient le système d\'exploitation et plusieurs modèles (un modèle 7B Q4 fait environ 4-5 GB).',
           '**Alimentation — 650 W 80+ Gold :** marge confortable pour un GPU de 165 W et un processeur 8 cœurs.',
           '**Boîtier et refroidissement — moyen-tour avec un ventirad tour :** le niveau budget produit peu de chaleur ; le refroidissement par air suffit.',
-          '**Pourquoi monter ce niveau :** coût d\'entrée le plus bas, faible consommation et assez de capacité pour les modèles 7B-13B qui couvrent la conversation générale, l\'aide au code et le résumé. **Pourquoi l\'éviter :** si vous voulez déjà des modèles 14B ou plus grands, commencez par la configuration intermédiaire.',
+          '**Pourquoi monter ce niveau :** coût d\'entrée le plus bas, faible consommation et assez de capacité pour les modèles 7B-13B qui couvrent la conversation générale, l\'aide au code et le résumé. **Pourquoi l\'éviter :** les deux configurations ont 16 GB : l\'intermédiaire ne charge pas de modèles plus grands, elle les exécute seulement plus vite ; les modèles nettement au-dessus de 14B demandent plus de 16 GB pour tenir entièrement en VRAM.',
         ],
         callouts: [
           {
@@ -1250,9 +1250,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mid-build',
         title: 'Configuration intermédiaire : RTX 4070 Ti Super 16 GB',
         content:
-          '**La configuration intermédiaire est le choix de la rédaction : une carte plus rapide pour le 14B au quotidien, les modèles 22B-33B plus grands restant possibles avec une quantification plus faible ou un déchargement partiel.** Elle repose sur la RTX 4070 Ti Super 16 GB, dont la bande passante mémoire plus élevée la rend bien plus rapide que la carte budget sur les mêmes modèles.',
+          '**La configuration intermédiaire est le choix de la rédaction : une carte plus rapide pour le 14B au quotidien, le 22B en Q4 étant à la limite et les modèles 33B restant possibles avec une quantification plus faible ou un déchargement partiel.** Elle repose sur la RTX 4070 Ti Super 16 GB, dont la bande passante mémoire plus élevée la rend bien plus rapide que la carte budget sur les mêmes modèles.',
         items: [
-          '**GPU — RTX 4070 Ti Super 16 GB :** 16 GB de VRAM, 285 W. Même capacité que le niveau budget, mais une bande passante mémoire nettement supérieure : les modèles 7B-14B répondent sensiblement plus vite. Un 33B en Q4 (environ 18-20 GB) ne tient pas dans 16 GB ; les plus grands modèles entre 22B et 33B exigent donc une quantification plus faible ou un déchargement partiel.',
+          '**GPU — RTX 4070 Ti Super 16 GB :** 16 GB de VRAM, 285 W. Même capacité que le niveau budget, mais une bande passante mémoire nettement supérieure : les modèles 7B-14B répondent sensiblement plus vite. Un 33B en Q4 (environ 18-20 GB) ne tient pas dans 16 GB ; les modèles de classe 33B exigent donc une quantification plus faible ou un déchargement partiel, et le 22B en Q4 (environ 15-17 GB) est à la limite.',
           '**Processeur — AMD Ryzen 9 7900X :** 12 cœurs. Plus de marge que le processeur budget pour la préparation des données et l\'exécution d\'outils en parallèle de l\'inférence.',
           '**Carte mère — chipset B650 ou X670 :** alimentation électrique solide pour le processeur 12 cœurs et un GPU de 285 W.',
           '**RAM — 64 GB DDR5 :** de la place pour le système, de plus grandes fenêtres de contexte, le déchargement partiel et des outils comme un pipeline RAG à côté du modèle. Si le budget est serré, 32 GB suffisent pour les modèles tenant entièrement en VRAM ; le déchargement profite d\'une capacité supérieure.',
@@ -1345,8 +1345,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**En 2026, une pénurie de mémoire a fait fortement monter les prix des GPU à forte VRAM et de la RAM DDR5, et ces deux pièces peuvent peser lourd dans le budget.** Planifiez avec les prix affichés actuels, pas avec les prix de lancement.',
         items: [
           '**Vérifiez d\'abord le GPU et la RAM.** Le GPU est généralement la pièce la plus chère d\'un PC pour IA locale, et la DDR5 a nettement renchéri en 2026. Cette page ne suit aucun total et ne classe donc pas les postes de dépense.',
-          '**L\'approvisionnement en mémoire est une cause majeure.** Le [suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) attribue la hausse des GPU principalement à une pénurie de GDDR7, la production de mémoire se réorientant vers les centres de données d\'IA, et indique que les cartes de 16 GB et plus sont les plus contraintes. Pour la DDR5, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) évoque de même un report de la production vers la HBM et la DRAM pour serveurs. La RTX 5090 est affichée neuve autour de $4,500–4,700 contre $1,999 de prix conseillé (4,500 / 1,999 = 2.25× ; InsiderLLM, marché américain, consulté le 2026-11-27) — plus du double.',
-          '**Les prix des GPU d\'entrée de gamme ne sont pas suivis ici.** La RTX 4060 Ti 16 GB et la RTX 4070 Ti Super des configurations budget et intermédiaire ne sont pas couvertes par le suivi ; vérifiez les annonces en direct.',
+          '**L\'approvisionnement en mémoire est une cause majeure.** Le [suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) attribue la hausse des GPU principalement à une pénurie de GDDR7, la production de mémoire se réorientant vers les centres de données d\'IA, et indique que les cartes de 16 GB et plus sont les plus contraintes. Pour la DDR5, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) évoque de même un report de la production vers la HBM et la DRAM pour serveurs. La RTX 5090 est affichée neuve autour de $4,500–4,700 contre $1,999 de prix conseillé (InsiderLLM, marché américain, consulté le 2026-11-27) — plus du double.',
+          '**Les prix des GPU d\'entrée de gamme ne sont pas suivis ici.** La RTX 4060 Ti 16 GB et la RTX 4070 Ti Super des configurations budget et intermédiaire ne sont pas couvertes par le suivi ; vérifiez les annonces en direct. Les deux appartiennent à la génération précédente RTX 40 de NVIDIA (la gamme grand public actuelle est la RTX 50) ; vérifiez qu\'elles sont encore vendues neuves chez vous.',
           '**L\'occasion n\'est pas une remise fiable.** Le [suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (marché américain, consulté le 2026-11-27) indique, pour les ventes d\'occasion sur eBay US en octobre 2026, $5,900–6,350 pour la RTX 5090, contre environ $4,500–4,700 en neuf (non daté par la source), et $2,575–3,010 pour la RTX 4090 (médiane $2,860, 216 ventes) ; ce sont des données d\'annonces, pas des devis. Comparez neuf et occasion pour chaque carte ; n\'achetez une carte d\'occasion vérifiée fonctionnelle que si elle est nettement moins chère.',
           '**La DDR5 a beaucoup bougé ; les autres pièces ne sont pas suivies.** Les prix de la DDR5 ont augmenté d\'environ 500 % en 12 mois jusqu\'en août 2026 ([Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18 ; un kit DDR5-6400 de 128 GB était affiché à $3,399). Les prix des processeurs, cartes mères, alimentations et SSD ne sont pas suivis sur cette page : vérifiez-les aussi.',
         ],
@@ -1597,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**GPUがティアを決め、残りの構成がそれを支えます。** ローカルAI PCは、VRAMが実行可能なモデルを決めるため、GPUを起点に選びます。GPUのVRAMが対象モデルに合うティアを選び、CPU・RAM・電源をその周りに合わせて選定してください。',
           '**2026年の価格で構成の費用が上がりました。** メモリ不足により、大容量VRAMのGPUとDDR5 RAMの価格が上昇しました。構成の合計は追跡していませんが、RAMは大きな費用項目になり得ます（DDR5の価格は2026年8月までの12か月で約500%上昇、[Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)、2026-08-18）。',
           '**エントリー構成：** RTX 4060 Ti 16 GB、Ryzen 7 7700、32 GB RAM、1 TB SSD、650 W電源——7B〜13Bモデルを実用的な速度で実行します。このガイドの3構成の中で最も費用を抑えた構成です。',
-          '**ミドル構成：** RTX 4070 Ti Super 16 GB、Ryzen 9 7900X、64 GB RAM、2 TB SSD、850 W電源——14Bクラスのモデルをエントリー向けカードよりかなり速く実行します。大きめの22B〜33Bモデルは、低い量子化またはシステムRAMへの部分的なオフロードが必要です。',
+          '**ミドル構成：** RTX 4070 Ti Super 16 GB、Ryzen 9 7900X、64 GB RAM、2 TB SSD、850 W電源——14Bクラスのモデルをエントリー向けカードよりかなり速く実行します。22BのQ4（約15〜17 GB）はぎりぎりで、33Bクラスのモデルは低い量子化またはシステムRAMへの部分的なオフロードが必要です。',
           '**ハイエンド構成：** RTX 5090 32 GB、Ryzen 9 7950X、128 GB RAM、4 TB SSD、1000 W電源——この3構成のうち、70Bモデルを1枚のGPUで実行できるのはハイエンド構成だけで、積極的な量子化またはシステムRAMへの部分的なオフロードが前提です。RTX 5090だけで新品販売価格は約$4,500〜4,700です（[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、米国市場、2026-11-27に確認）。',
           '**RAMはVRAMの代わりにはなりません。** システムRAMがあればモデルをVRAMから溢れさせられますが、一部または全部をRAMで動かすと通常はかなり遅くなり、快適な対話利用には遅すぎることもよくあります。対象モデルに必要なVRAMを確保してください。RAMは主にOS、ツール、オフロード用です。',
           '**電源はGPUに合わせてスケールします。** エントリー構成は650 W、ミドル構成は850 W、ハイエンド構成は1000 Wが必要です。RTX 5090は単体で575 Wを消費するためです。電源はカードと同時に予算化してください。',
@@ -1609,7 +1609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'クイックファクト',
         items: [
           '**エントリー構成：** GPU RTX 4060 Ti 16 GB——7Bおよびほとんどの13Bモデルを実行します。',
-          '**ミドル構成：** GPU RTX 4070 Ti Super 16 GB——14Bクラスのモデルを実行。22B〜33Bは低い量子化または部分的なオフロードが必要です。',
+          '**ミドル構成：** GPU RTX 4070 Ti Super 16 GB——14Bクラスのモデルを実行。22BのQ4はぎりぎりで、33Bは低い量子化または部分的なオフロードが必要です。',
           '**ハイエンド構成：** GPU RTX 5090 32 GB——33Bを快適に実行でき、70Bは積極的な量子化または部分的なオフロードでのみ実行できます。',
           '**Q4_K_MでのVRAMの目安：** 10億パラメータあたりおよそ0.6 GB、加えてコンテキストとツール用に2〜4 GB。',
           '**システムRAMの指針：** エントリー構成は32 GB、ミドル構成は64 GB、ハイエンド構成は128 GB。',
@@ -1622,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '編集部のおすすめ：ミドル構成',
         highlight: true,
         content:
-          '**多くの購入者への編集部のおすすめはミドル構成です。** RTX 4070 Ti Super 16 GBを中心とし、14BクラスのモデルをQ4でコンテキストの余裕を持って実行でき、22B〜33Bモデルは低い量子化または部分的なオフロードで扱え、エントリー向けカードよりかなり高速です。上限が確実に7B〜13Bならエントリー構成を、33Bや70Bのために特により多くのVRAMが必要ならハイエンド構成を選んでください。モデルサイズも価格も変わるため、購入前に再確認してください。',
+          '**多くの購入者への編集部のおすすめはミドル構成です。** RTX 4070 Ti Super 16 GBを中心とし、14BクラスのモデルをQ4でコンテキストの余裕を持って実行でき、22BのQ4はぎりぎり、33Bモデルは低い量子化または部分的なオフロードで扱え、エントリー向けカードよりかなり高速です。上限が確実に7B〜13Bならエントリー構成を、33Bや70Bのために特により多くのVRAMが必要ならハイエンド構成を選んでください。モデルサイズも価格も変わるため、購入前に再確認してください。',
         callouts: [
           {
             type: 'note',
@@ -1673,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '構成ティア': 'ミドル',
             'GPU': 'RTX 4070 Ti Super 16 GB',
             'VRAM': '16 GB',
-            '実行可能': '14B／22B〜33Bは低量子化かオフロード',
+            '実行可能': '14B／22Bはぎりぎり／33Bは低量子化かオフロード',
             '電源': '850 W',
             '合計（2026年）': '未追跡',
           },
@@ -1695,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['あなたの状況', 'おすすめの構成'],
         rows: [
           { 'あなたの状況': '7B〜13Bモデルを動かし、本ガイドの3構成で最も費用の低い完成機が欲しい', 'おすすめの構成': 'エントリー構成' },
-          { 'あなたの状況': '初めてのローカルAI PCが欲しく、どこまで進むか分からない', 'おすすめの構成': 'エントリー構成、または余裕を見てミドル構成' },
+          { 'あなたの状況': '初めてのローカルAI PCが欲しく、どこまで進むか分からない', 'おすすめの構成': 'エントリー構成、または速度を重視してミドル構成' },
           { 'あなたの状況': '14Bモデルを常用し、より速い応答がほしい', 'おすすめの構成': 'ミドル構成' },
           { 'あなたの状況': '22B〜33Bを軽く使い、妥協は許容できる', 'おすすめの構成': 'ミドル構成' },
           { 'あなたの状況': '33Bモデルを多用する、またはVRAMの余裕がほしい', 'おすすめの構成': 'ハイエンド構成' },
@@ -1717,7 +1717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ストレージ — 1 TB NVMe SSD：** OSと複数のモデルを収めます（7B Q4モデルはおよそ4〜5 GB）。',
           '**電源 — 650 W 80+ Gold：** 165 WのGPUと8コアCPUに十分な余裕があります。',
           '**ケースと冷却 — タワー型空冷クーラー搭載のミドルタワー：** エントリーティアの発熱は少なく、空冷で十分です。',
-          '**このティアを組む理由：** 最も低い導入コスト、低い消費電力、そして一般的なチャット・コーディング支援・要約をカバーする7B〜13Bモデルに十分な能力。**避けるべき理由：** すでに14B以上のモデルを求めているなら、ミドル構成から始めてください。',
+          '**このティアを組む理由：** 最も低い導入コスト、低い消費電力、そして一般的なチャット・コーディング支援・要約をカバーする7B〜13Bモデルに十分な能力。**避けるべき理由：** どちらの構成も16 GBなので、ミドル構成でより大きなモデルを読み込めるわけではなく、速くなるだけです。14Bを大きく超えるモデルをVRAMに完全に収めるには16 GB超が必要です。',
         ],
         callouts: [
           {
@@ -1750,9 +1750,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mid-build',
         title: 'ミドル構成：RTX 4070 Ti Super 16 GB',
         content:
-          '**ミドル構成は編集部のおすすめです。日常の14B作業向けのより速いカードで、大きめの22B〜33Bモデルも低い量子化または部分的なオフロードで利用できます。** 中心はRTX 4070 Ti Super 16 GBで、メモリ帯域が広いため、同じモデルでエントリー向けカードよりかなり高速です。',
+          '**ミドル構成は編集部のおすすめです。日常の14B作業向けのより速いカードで、22BのQ4はぎりぎりで、33Bモデルは低い量子化または部分的なオフロードで利用できます。** 中心はRTX 4070 Ti Super 16 GBで、メモリ帯域が広いため、同じモデルでエントリー向けカードよりかなり高速です。',
         items: [
-          '**GPU — RTX 4070 Ti Super 16 GB：** 16 GB VRAM、285 W。容量はエントリーティアと同じですが、メモリ帯域がはるかに広く、7B〜14Bモデルの応答は目に見えて速くなります。33BのQ4モデル（約18〜20 GB）は16 GBに収まらないため、22B〜33Bの大きいモデルは低い量子化または部分的なオフロードが必要です。',
+          '**GPU — RTX 4070 Ti Super 16 GB：** 16 GB VRAM、285 W。容量はエントリーティアと同じですが、メモリ帯域がはるかに広く、7B〜14Bモデルの応答は目に見えて速くなります。33BのQ4モデル（約18〜20 GB）は16 GBに収まらないため、33Bクラスのモデルは低い量子化または部分的なオフロードが必要で、22BのQ4（約15〜17 GB）はぎりぎりです。',
           '**CPU — AMD Ryzen 9 7900X：** 12コア。データ準備や推論と並行したツール実行に、エントリーCPUより余裕があります。',
           '**マザーボード — B650またはX670チップセット：** 12コアCPUと285 W GPUに見合う堅実な電源回路。',
           '**RAM — 64 GB DDR5：** OS、大きなコンテキスト、部分的なオフロード、モデルと並行して動くRAGパイプラインなどのツールに余裕があります。予算が厳しければ、VRAMに完全に収まるモデルには32 GBで足ります。オフロードする場合は多いほど有利です。',
@@ -1845,8 +1845,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**2026年はメモリ供給不足で大容量VRAMのGPUとDDR5 RAMの価格が大きく上がり、この2つは予算の大きな割合を占めることがあります。** 発売時の価格ではなく、現在の出品価格で計画してください。',
         items: [
           '**まずGPUとRAMを確認してください。** ローカルAI PCではGPUが最も高価なパーツになることが多く、DDR5 RAMは2026年に大幅に値上がりしました。このページは合計を追跡していないため、費用項目の順位は示しません。',
-          '**主な要因はメモリ供給です。** [InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)は、GPU値上がりの主因をGDDR7の不足とし、メモリ生産がAIデータセンター向けに移っていること、16 GB以上のカードの供給が最も厳しいことを挙げています。DDR5についても[Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)は、生産がHBMとサーバー向けDRAMに移っていることを指摘しています。RTX 5090の新品販売価格は約$4,500〜4,700で、MSRPは$1,999です（4,500 / 1,999 = 2.25倍、InsiderLLM、米国市場、2026-11-27に確認）。2倍を超えます。',
-          '**下位のGPUの価格はここでは追跡していません。** エントリー構成とミドル構成のRTX 4060 Ti 16 GBとRTX 4070 Ti Superはトラッカーの対象外なので、最新の出品を確認してください。',
+          '**主な要因はメモリ供給です。** [InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)は、GPU値上がりの主因をGDDR7の不足とし、メモリ生産がAIデータセンター向けに移っていること、16 GB以上のカードの供給が最も厳しいことを挙げています。DDR5についても[Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)は、生産がHBMとサーバー向けDRAMに移っていることを指摘しています。RTX 5090の新品販売価格は約$4,500〜4,700で、MSRPは$1,999です（InsiderLLM、米国市場、2026-11-27に確認）。2倍を超えます。',
+          '**下位のGPUの価格はここでは追跡していません。** エントリー構成とミドル構成のRTX 4060 Ti 16 GBとRTX 4070 Ti Superはトラッカーの対象外なので、最新の出品を確認してください。どちらもNVIDIAの前世代RTX 40のカードです（現行のコンシューマー向けはRTX 50）。お住まいの地域で新品がまだ販売されているか確認してください。',
           '**中古は確実な割引ではありません。** [InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（米国市場、2026-11-27に確認）では、2026年10月のeBay US中古成約価格は、RTX 5090が$5,900〜6,350（新品販売価格は約$4,500〜4,700、情報源に日付なし）、RTX 4090が$2,575〜3,010（中央値$2,860、216件）です。出品データであり見積もりではありません。どのカードも新品と中古を比較し、動作確認済みの中古は明らかに安い場合にのみ購入してください。',
           '**DDR5は大きく動き、他のパーツは追跡していません。** DDR5の価格は2026年8月までの12か月で約500%上昇しました（[Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)、2026-08-18。128 GB DDR5-6400キットは$3,399で掲載）。CPU、マザーボード、電源、SSDの価格はこのページでは追跡していないため、これらも確認してください。',
         ],
@@ -2097,7 +2097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**GPU 决定档位，配置的其余部分支撑它。** 本地 AI PC 之所以以 GPU 为先来选，是因为显存决定能跑哪些模型。选择 GPU 显存与目标模型相匹配的档位，再围绕它来确定 CPU、内存和电源的规格。',
           '**2026 年的价格抬高了装机成本。** 存储供应短缺推高了大显存 GPU 和 DDR5 内存的价格。本页不追踪整机总价,而内存可能是一项大开支（据 [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)，2026-08-18，DDR5 价格在截至 2026 年 8 月的 12 个月内上涨约 500%）。',
           '**入门配置：** RTX 4060 Ti 16 GB、Ryzen 7 7700、32 GB 内存、1 TB SSD、650 W 电源——以可用速度运行 7B-13B 模型。这是本指南三套配置中成本最低的一套。',
-          '**中端配置：** RTX 4070 Ti Super 16 GB、Ryzen 9 7900X、64 GB 内存、2 TB SSD、850 W 电源——运行 14B 级模型比入门显卡快得多;较大的 22B-33B 模型需要更低量化或部分溢出到系统内存。',
+          '**中端配置：** RTX 4070 Ti Super 16 GB、Ryzen 9 7900X、64 GB 内存、2 TB SSD、850 W 电源——运行 14B 级模型比入门显卡快得多;22B 的 Q4（约 15-17 GB）处于临界，33B 级模型需要更低量化或部分溢出到系统内存。',
           '**发烧配置：** RTX 5090 32 GB、Ryzen 9 7950X、128 GB 内存、4 TB SSD、1000 W 电源——本指南三套配置中,只有发烧配置能在单块 GPU 上运行 70B 模型,且需要激进量化或部分溢出到系统内存。仅 RTX 5090 一项的新品零售价就约 $4,500–4,700（[InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，美国市场，2026-11-27 查阅）。',
           '**内存不能替代显存。** 系统内存可以让模型溢出显存,但部分或全部从内存运行的模型通常慢得多,往往难以满足流畅的交互使用。按目标模型所需购买显存;内存主要用于操作系统、工具链和溢出。',
           '**电源随 GPU 等比例提升。** 入门配置需要 650 W,中端配置 850 W,发烧配置 1000 W,因为单是 RTX 5090 就需 575 W。请把电源与显卡一并纳入预算。',
@@ -2109,7 +2109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '速览要点',
         items: [
           '**入门配置：** GPU RTX 4060 Ti 16 GB——可跑 7B 及大多数 13B 模型。',
-          '**中端配置：** GPU RTX 4070 Ti Super 16 GB——可运行 14B 级模型;22B-33B 需更低量化或部分溢出。',
+          '**中端配置：** GPU RTX 4070 Ti Super 16 GB——可运行 14B 级模型;22B 的 Q4 处于临界；33B 需更低量化或部分溢出。',
           '**发烧配置：** GPU RTX 5090 32 GB——从容运行 33B;70B 仅在采用激进量化或部分溢出到系统内存时才能运行。',
           '**Q4_K_M 下的显存经验法则：** 每十亿参数约 0.6 GB,另加 2-4 GB 用于上下文和工具链。',
           '**系统内存建议：** 入门配置 32 GB,中端配置 64 GB,发烧配置 128 GB。',
@@ -2122,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '编辑推荐：中端配置',
         highlight: true,
         content:
-          '**对大多数购买者,我们的编辑推荐是中端配置。** 它以 RTX 4070 Ti Super 16 GB 为核心,能以 Q4 运行 14B 级模型并留出上下文空间,22B-33B 模型可通过更低量化或部分溢出来处理,速度比入门显卡快得多。如果上限明确是 7B-13B,选入门配置;如果确实需要更多显存跑 33B 或 70B,再升到发烧配置。模型规模和价格都会变化,购买前请再次核实。',
+          '**对大多数购买者,我们的编辑推荐是中端配置。** 它以 RTX 4070 Ti Super 16 GB 为核心,能以 Q4 运行 14B 级模型并留出上下文空间,22B 的 Q4 处于临界，33B 模型可通过更低量化或部分溢出来处理,速度比入门显卡快得多。如果上限明确是 7B-13B,选入门配置;如果确实需要更多显存跑 33B 或 70B,再升到发烧配置。模型规模和价格都会变化,购买前请再次核实。',
         callouts: [
           {
             type: 'note',
@@ -2173,7 +2173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '配置档位': '中端',
             'GPU': 'RTX 4070 Ti Super 16 GB',
             '显存': '16 GB',
-            '可运行': '14B；22B-33B 需低量化或溢出',
+            '可运行': '14B；22B 临界；33B 需低量化或溢出',
             '电源': '850 W',
             '总价（2026 年）': '未追踪',
           },
@@ -2195,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['你的情况', '装这套'],
         rows: [
           { '你的情况': '我跑 7B-13B 模型,想要本指南三套配置中成本最低的整机', '装这套': '入门配置' },
-          { '你的情况': '我想要第一台本地 AI PC,不确定会走多远', '装这套': '入门配置,或为留余量选中端配置' },
+          { '你的情况': '我想要第一台本地 AI PC,不确定会走多远', '装这套': '入门配置,或为更快速度选中端配置' },
           { '你的情况': '我经常跑 14B 模型,想要更快的响应', '装这套': '中端配置' },
           { '你的情况': '我偶尔跑 22B-33B,能接受取舍', '装这套': '中端配置' },
           { '你的情况': '我大量使用 33B 模型,或想要更多显存余量', '装这套': '发烧配置' },
@@ -2217,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**存储——1 TB NVMe SSD：** 可容纳操作系统和数个模型（一个 7B Q4 模型约 4-5 GB）。',
           '**电源——650 W 80+ 金牌：** 为一块 165 W 的 GPU 和一颗 8 核 CPU 提供从容余量。',
           '**机箱与散热——配塔式风冷散热器的中塔机箱：** 入门档发热很少,风冷已足够。',
-          '**为何装这一档:** 最低的入门成本、低功耗,以及涵盖通用对话、编程辅助和摘要的 7B-13B 模型所需的足够能力。**为何跳过它:** 如果你已经想要 14B 或更大的模型,请从中端配置起步。',
+          '**为何装这一档:** 最低的入门成本、低功耗,以及涵盖通用对话、编程辅助和摘要的 7B-13B 模型所需的足够能力。**为何跳过它:** 两套配置都是 16 GB，中端配置并不能加载更大的模型，只是运行更快；远大于 14B 的模型要完全装入显存需要超过 16 GB。',
         ],
         callouts: [
           {
@@ -2250,9 +2250,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mid-build',
         title: '中端配置：RTX 4070 Ti Super 16 GB',
         content:
-          '**中端配置是编辑推荐:一张更快的显卡用于日常 14B 工作,较大的 22B-33B 模型可通过更低量化或部分溢出来运行。** 它以 RTX 4070 Ti Super 16 GB 为核心,其更高的显存带宽使它在相同模型上比入门显卡快得多。',
+          '**中端配置是编辑推荐:一张更快的显卡用于日常 14B 工作,22B 的 Q4 处于临界，33B 模型可通过更低量化或部分溢出来运行。** 它以 RTX 4070 Ti Super 16 GB 为核心,其更高的显存带宽使它在相同模型上比入门显卡快得多。',
         items: [
-          '**GPU——RTX 4070 Ti Super 16 GB：** 16 GB 显存,285 W。容量与入门档相同,但显存带宽高得多,因此 7B-14B 模型响应明显更快。33B 的 Q4 模型（约 18-20 GB）装不进 16 GB,所以 22B-33B 区间中较大的模型需要更低量化或部分溢出。',
+          '**GPU——RTX 4070 Ti Super 16 GB：** 16 GB 显存,285 W。容量与入门档相同,但显存带宽高得多,因此 7B-14B 模型响应明显更快。33B 的 Q4 模型（约 18-20 GB）装不进 16 GB,所以 33B 级模型需要更低量化或部分溢出，22B 的 Q4（约 15-17 GB）则处于临界。',
           '**CPU——AMD Ryzen 9 7900X：** 12 核心。在数据准备和推理同时运行工具链方面,比入门 CPU 有更多余量。',
           '**主板——B650 或 X670 芯片组：** 为 12 核 CPU 和一块 285 W GPU 提供稳固供电。',
           '**内存——64 GB DDR5：** 可容纳操作系统、更大的上下文窗口、部分溢出,以及与模型并行运行的 RAG 流水线等工具。预算紧张时,32 GB 对完全装进显存的模型已经够用;需要溢出的模型则受益于更大内存。',
@@ -2345,8 +2345,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**2026 年的存储供应短缺大幅推高了大显存 GPU 和 DDR5 内存的价格,这两个部件可能占去预算的很大一部分。** 请按当前挂牌价规划,而不是发布价。',
         items: [
           '**先查 GPU 和内存。** GPU 通常是本地 AI PC 中最贵的部件,而 DDR5 内存在 2026 年明显涨价。本页不追踪整机总价,因此不对各项开支排序。',
-          '**存储供应是主要原因。** [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)认为 GPU 涨价主要源于 GDDR7 短缺,因为存储产能转向 AI 数据中心,并称 16 GB 及以上的显卡供应最紧。对于 DDR5,[Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) 同样指出产能转向 HBM 和服务器 DRAM。RTX 5090 的新品零售价约 $4,500–4,700，MSRP 为 $1,999（4,500 / 1,999 = 2.25 倍；InsiderLLM，美国市场，2026-11-27 查阅）——超过两倍。',
-          '**低端 GPU 的价格在此未追踪。** 入门和中端配置所用的 RTX 4060 Ti 16 GB 与 RTX 4070 Ti Super 不在该追踪来源的覆盖范围内，请查看实时挂牌价。',
+          '**存储供应是主要原因。** [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)认为 GPU 涨价主要源于 GDDR7 短缺,因为存储产能转向 AI 数据中心,并称 16 GB 及以上的显卡供应最紧。对于 DDR5,[Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) 同样指出产能转向 HBM 和服务器 DRAM。RTX 5090 的新品零售价约 $4,500–4,700，MSRP 为 $1,999（InsiderLLM，美国市场，2026-11-27 查阅）——超过两倍。',
+          '**低端 GPU 的价格在此未追踪。** 入门和中端配置所用的 RTX 4060 Ti 16 GB 与 RTX 4070 Ti Super 不在该追踪来源的覆盖范围内，请查看实时挂牌价。两者都属于 NVIDIA 上一代 RTX 40 系列（当前消费级产品线为 RTX 50），请确认您所在地区是否仍有新品销售。',
           '**二手并非可靠的折扣。** [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（美国市场，2026-11-27 查阅）显示，2026 年 10 月 eBay 美国站二手成交价：RTX 5090 为 $5,900–6,350（新品零售价约 $4,500–4,700，来源未标日期），RTX 4090 为 $2,575–3,010（中位数 $2,860，216 笔成交）;这些是挂牌数据,不是报价。每张卡都应对比全新与二手;只有明显更便宜时才买经验证可用的二手卡。',
           '**DDR5 涨幅很大;其他部件未追踪。** DDR5 价格在截至 2026 年 8 月的 12 个月内上涨约 500%（[Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)，2026-08-18；一套 128 GB DDR5-6400 内存标价 $3,399）。本页不追踪 CPU、主板、电源和 SSD 的价格,请一并核实。',
         ],
@@ -2597,7 +2597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La GPU define el nivel; el resto de la configuración la soporta.** Una PC para IA local se elige primero por la GPU porque la VRAM decide qué modelos corren. Elige el nivel cuya VRAM de GPU encaje con tu modelo objetivo y luego dimensiona la CPU, la RAM y la fuente de alimentación alrededor de eso.',
           '**Los precios de 2026 encarecieron las configuraciones.** La escasez de memoria encareció las GPU con mucha VRAM y la RAM DDR5. Aquí no se rastrean los totales, y la RAM puede ser un gasto importante (los precios de la DDR5 subieron cerca de un 500 % en 12 meses hasta agosto de 2026, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18).',
           '**Configuración económica:** RTX 4060 Ti 16 GB, Ryzen 7 7700, 32 GB de RAM, SSD de 1 TB, fuente de 650 W — ejecuta modelos 7B-13B a velocidad usable. La de menor costo de las tres configuraciones de esta guía.',
-          '**Configuración media:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB de RAM, SSD de 2 TB, fuente de 850 W — ejecuta modelos de clase 14B mucho más rápido que la tarjeta económica; los modelos 22B-33B más grandes necesitan una cuantización menor o descarga parcial a la RAM del sistema.',
+          '**Configuración media:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB de RAM, SSD de 2 TB, fuente de 850 W — ejecuta modelos de clase 14B mucho más rápido que la tarjeta económica; 22B en Q4 (unos 15-17 GB) queda al límite, y los modelos de clase 33B necesitan una cuantización menor o descarga parcial a la RAM del sistema.',
           '**Configuración entusiasta:** RTX 5090 32 GB, Ryzen 9 7950X, 128 GB de RAM, SSD de 4 TB, fuente de 1000 W — de las tres configuraciones aquí, la única que puede ejecutar un modelo 70B en una sola GPU, y solo con cuantización agresiva o descarga parcial a la RAM del sistema. La RTX 5090 sola se lista nueva en unos $4.500–4.700 ([rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), mercado de EE. UU., consultado el 2026-11-27).',
           '**La RAM no sustituye a la VRAM.** La RAM del sistema permite que un modelo desborde la VRAM, pero un modelo que se ejecuta en parte o por completo desde la RAM suele ser mucho más lento, a menudo demasiado para un uso interactivo cómodo. Compra la VRAM que necesite tu modelo objetivo; la RAM sirve sobre todo para el sistema, las herramientas y la descarga.',
           '**La fuente de alimentación escala con la GPU.** Una configuración económica necesita 650 W, la media 850 W y la entusiasta 1000 W porque la RTX 5090 sola consume 575 W. Presupuesta la fuente junto con la tarjeta.',
@@ -2609,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datos rápidos',
         items: [
           '**Configuración económica:** GPU RTX 4060 Ti 16 GB — ejecuta modelos 7B y la mayoría de los 13B.',
-          '**Configuración media:** GPU RTX 4070 Ti Super 16 GB — ejecuta modelos de clase 14B; 22B-33B con cuantización menor o descarga parcial.',
+          '**Configuración media:** GPU RTX 4070 Ti Super 16 GB — ejecuta modelos de clase 14B; 22B en Q4 queda al límite; 33B necesita cuantización menor o descarga parcial.',
           '**Configuración entusiasta:** GPU RTX 5090 32 GB — ejecuta 33B con comodidad y 70B solo con cuantización agresiva o descarga parcial.',
           '**Regla general de VRAM en Q4_K_M:** aproximadamente 0,6 GB por cada mil millones de parámetros, más 2-4 GB para contexto y herramientas.',
           '**Guía de RAM del sistema:** 32 GB para la configuración económica, 64 GB para la media, 128 GB para la entusiasta.',
@@ -2622,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Elección del editor: la configuración media',
         highlight: true,
         content:
-          '**Nuestra elección editorial para la mayoría es la configuración media.** Construida alrededor de una RTX 4070 Ti Super 16 GB, ejecuta modelos de clase 14B en Q4 con espacio para contexto, puede manejar modelos 22B-33B con una cuantización menor o descarga parcial y es mucho más rápida que la tarjeta económica. Elige la económica si tu techo está firmemente en 7B-13B; sube a la entusiasta si necesitas específicamente más VRAM para 33B o 70B. Los tamaños de modelo y los precios cambian, así que vuelve a comprobarlos antes de comprar.',
+          '**Nuestra elección editorial para la mayoría es la configuración media.** Construida alrededor de una RTX 4070 Ti Super 16 GB, ejecuta modelos de clase 14B en Q4 con espacio para contexto, queda al límite con 22B en Q4, puede manejar modelos 33B con una cuantización menor o descarga parcial y es mucho más rápida que la tarjeta económica. Elige la económica si tu techo está firmemente en 7B-13B; sube a la entusiasta si necesitas específicamente más VRAM para 33B o 70B. Los tamaños de modelo y los precios cambian, así que vuelve a comprobarlos antes de comprar.',
         callouts: [
           {
             type: 'note',
@@ -2673,7 +2673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Nivel': 'Media',
             'GPU': 'RTX 4070 Ti Super 16 GB',
             'VRAM': '16 GB',
-            'Ejecuta': '14B; 22B-33B con menor cuant. o descarga',
+            'Ejecuta': '14B; 22B al límite; 33B: menor cuant./descarga',
             'Fuente': '850 W',
             'Total (2026)': 'no rastreado',
           },
@@ -2695,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tu situación', 'Arma esta'],
         rows: [
           { 'Tu situación': 'Ejecuto modelos 7B-13B y quiero la más económica de las tres configuraciones de esta guía', 'Arma esta': 'Configuración económica' },
-          { 'Tu situación': 'Quiero una primera PC para IA local y no sé hasta dónde llegaré', 'Arma esta': 'Configuración económica, o la media para tener margen' },
+          { 'Tu situación': 'Quiero una primera PC para IA local y no sé hasta dónde llegaré', 'Arma esta': 'Configuración económica, o la media para ganar velocidad' },
           { 'Tu situación': 'Uso modelos 14B constantemente y quiero respuestas más rápidas', 'Arma esta': 'Configuración media' },
           { 'Tu situación': 'Hago algo de 22B-33B y acepto los compromisos', 'Arma esta': 'Configuración media' },
           { 'Tu situación': 'Uso mucho 33B o quiero más margen de VRAM', 'Arma esta': 'Configuración entusiasta' },
@@ -2717,7 +2717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Almacenamiento — SSD NVMe de 1 TB:** contiene el sistema operativo y varios modelos (un modelo 7B Q4 pesa aproximadamente 4-5 GB).',
           '**Fuente de alimentación — 650 W 80+ Gold:** margen cómodo para una GPU de 165 W y una CPU de 8 núcleos.',
           '**Gabinete y refrigeración — torre media con enfriador de aire tipo torre:** el nivel económico genera poco calor; la refrigeración por aire es suficiente.',
-          '**Por qué armar este nivel:** menor costo de entrada, bajo consumo de energía y suficiente capacidad para los modelos 7B-13B que cubren chat general, ayuda con código y resumen. **Por qué saltarlo:** si ya quieres modelos de 14B o más grandes, comienza en la configuración media.',
+          '**Por qué armar este nivel:** menor costo de entrada, bajo consumo de energía y suficiente capacidad para los modelos 7B-13B que cubren chat general, ayuda con código y resumen. **Por qué saltarlo:** ambas configuraciones tienen 16 GB, así que la media no carga modelos más grandes, solo los ejecuta más rápido; los modelos muy por encima de 14B necesitan más de 16 GB para caber por completo en VRAM.',
         ],
         callouts: [
           {
@@ -2750,9 +2750,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mid-build',
         title: 'Configuración media: RTX 4070 Ti Super 16 GB',
         content:
-          '**La configuración media es la elección del editor: una tarjeta más rápida para el trabajo diario con 14B, y los modelos 22B-33B más grandes son posibles con una cuantización menor o descarga parcial.** Se basa en la RTX 4070 Ti Super 16 GB, cuyo mayor ancho de banda de memoria la hace mucho más rápida que la tarjeta económica con los mismos modelos.',
+          '**La configuración media es la elección del editor: una tarjeta más rápida para el trabajo diario con 14B, 22B en Q4 queda al límite y los modelos 33B son posibles con una cuantización menor o descarga parcial.** Se basa en la RTX 4070 Ti Super 16 GB, cuyo mayor ancho de banda de memoria la hace mucho más rápida que la tarjeta económica con los mismos modelos.',
         items: [
-          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB de VRAM, 285 W. La misma capacidad que el nivel económico, con mucho más ancho de banda de memoria, así que los modelos 7B-14B responden notablemente más rápido. Un modelo 33B en Q4 (unos 18-20 GB) no cabe en 16 GB, por lo que los modelos más grandes entre 22B y 33B necesitan una cuantización menor o descarga parcial.',
+          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB de VRAM, 285 W. La misma capacidad que el nivel económico, con mucho más ancho de banda de memoria, así que los modelos 7B-14B responden notablemente más rápido. Un modelo 33B en Q4 (unos 18-20 GB) no cabe en 16 GB, por lo que los modelos de clase 33B necesitan una cuantización menor o descarga parcial, y 22B en Q4 (unos 15-17 GB) queda al límite.',
           '**CPU — AMD Ryzen 9 7900X:** 12 núcleos. Más margen que la CPU económica para preparación de datos y ejecución de herramientas junto a la inferencia.',
           '**Placa base — chipset B650 o X670:** suministro de energía sólido para la CPU de 12 núcleos y una GPU de 285 W.',
           '**RAM — 64 GB DDR5:** espacio para el sistema operativo, ventanas de contexto más grandes, descarga parcial y herramientas como un pipeline RAG junto al modelo. Si el presupuesto es ajustado, 32 GB bastan para modelos que caben por completo en la VRAM; los modelos con descarga aprovechan más.',
@@ -2845,8 +2845,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**En 2026 la escasez de memoria encareció con fuerza las GPU con mucha VRAM y la RAM DDR5, y estas dos piezas pueden llevarse gran parte del presupuesto.** Planifica con precios de listado actuales, no con precios de lanzamiento.',
         items: [
           '**Revisa primero la GPU y la RAM.** La GPU suele ser la pieza más cara de una PC para IA local, y la DDR5 se encareció mucho en 2026. Esta página no rastrea totales, así que no ordena las partidas de gasto.',
-          '**El suministro de memoria es una causa principal.** El [rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) atribuye la subida de las GPU sobre todo a una escasez de GDDR7, porque la producción de memoria se desplaza hacia centros de datos de IA, y señala que las tarjetas de 16 GB o más tienen el suministro más ajustado. Para la DDR5, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) apunta igualmente a que la producción se mueve hacia HBM y DRAM para servidores. La RTX 5090 se lista nueva a unos $4.500–4.700 frente a $1.999 de PVP (4.500 / 1.999 = 2,25×; InsiderLLM, mercado de EE. UU., consultado el 2026-11-27): más del doble.',
-          '**Los precios de las GPU de gama baja no se rastrean aquí.** La RTX 4060 Ti 16 GB y la RTX 4070 Ti Super de las configuraciones económica y media no están cubiertas por el rastreador; revisa los listados en vivo.',
+          '**El suministro de memoria es una causa principal.** El [rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) atribuye la subida de las GPU sobre todo a una escasez de GDDR7, porque la producción de memoria se desplaza hacia centros de datos de IA, y señala que las tarjetas de 16 GB o más tienen el suministro más ajustado. Para la DDR5, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) apunta igualmente a que la producción se mueve hacia HBM y DRAM para servidores. La RTX 5090 se lista nueva a unos $4.500–4.700 frente a $1.999 de PVP (InsiderLLM, mercado de EE. UU., consultado el 2026-11-27): más del doble.',
+          '**Los precios de las GPU de gama baja no se rastrean aquí.** La RTX 4060 Ti 16 GB y la RTX 4070 Ti Super de las configuraciones económica y media no están cubiertas por el rastreador; revisa los listados en vivo. Ambas son de la generación anterior RTX 40 de NVIDIA (la línea de consumo actual es la RTX 50), así que comprueba que todavía se vendan nuevas donde vives.',
           '**Lo usado no es un descuento fiable.** El [rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mercado de EE. UU., consultado el 2026-11-27) muestra, para ventas de segunda mano en eBay US en octubre de 2026, $5.900–6.350 para la RTX 5090, frente a unos $4.500–4.700 en tienda nueva (sin fecha en la fuente), y $2.575–3.010 para la RTX 4090 (mediana $2.860, 216 ventas); son datos de listados, no cotizaciones. Compara nuevo y usado en cada tarjeta; compra una usada y verificada solo si es claramente más barata.',
           '**La DDR5 se movió mucho; las demás piezas no se rastrean.** Los precios de la DDR5 subieron cerca de un 500 % en 12 meses hasta agosto de 2026 ([Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18; un kit DDR5-6400 de 128 GB se listaba a $3.399). Los precios de CPU, placa base, fuente y SSD no se rastrean en esta página, así que revísalos también.',
         ],
@@ -3097,7 +3097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A GPU define o nível; o restante da configuração a suporta.** Um PC para IA local é escolhido primeiro pela GPU porque a VRAM decide quais modelos rodam. Escolha o nível cuja VRAM de GPU se encaixe no seu modelo alvo e depois dimensione a CPU, a RAM e a fonte de alimentação ao redor disso.',
           '**Os preços de 2026 encareceram as configurações.** A escassez de memória encareceu as GPUs com muita VRAM e a RAM DDR5. Os totais não são rastreados aqui, e a RAM pode ser um custo importante (os preços da DDR5 subiram cerca de 500% em 12 meses até agosto de 2026, [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18).',
           '**Configuração econômica:** RTX 4060 Ti 16 GB, Ryzen 7 7700, 32 GB de RAM, SSD de 1 TB, fonte de 650 W — executa modelos 7B–13B em velocidade utilizável. A de menor custo entre as três configurações deste guia.',
-          '**Configuração intermediária:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB de RAM, SSD de 2 TB, fonte de 850 W — executa modelos da classe 14B muito mais rápido que a placa econômica; os maiores modelos 22B–33B exigem quantização menor ou descarga parcial para a RAM do sistema.',
+          '**Configuração intermediária:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB de RAM, SSD de 2 TB, fonte de 850 W — executa modelos da classe 14B muito mais rápido que a placa econômica; 22B em Q4 (cerca de 15–17 GB) fica no limite, e modelos da classe 33B exigem quantização menor ou descarga parcial para a RAM do sistema.',
           '**Configuração entusiasta:** RTX 5090 32 GB, Ryzen 9 7950X, 128 GB de RAM, SSD de 4 TB, fonte de 1000 W — das três configurações aqui, a única que consegue executar um modelo 70B em uma só GPU, e apenas com quantização agressiva ou descarga parcial para a RAM do sistema. Só a RTX 5090 é anunciada nova por cerca de $4.500–4.700 ([rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), mercado dos EUA, consultado em 2026-11-27).',
           '**A RAM não substitui a VRAM.** A RAM do sistema permite que um modelo ultrapasse a VRAM, mas um modelo rodando em parte ou totalmente a partir da RAM costuma ser muito mais lento, muitas vezes lento demais para um uso interativo confortável. Compre a VRAM que o seu modelo alvo precisa; a RAM serve principalmente ao sistema, às ferramentas e à descarga.',
           '**A fonte de alimentação escala com a GPU.** Uma configuração econômica precisa de 650 W, a intermediária 850 W e a entusiasta 1000 W porque a RTX 5090 sozinha consome 575 W. Inclua a fonte no orçamento junto com a placa.',
@@ -3109,7 +3109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fatos rápidos',
         items: [
           '**Configuração econômica:** GPU RTX 4060 Ti 16 GB — executa modelos 7B e a maioria dos 13B.',
-          '**Configuração intermediária:** GPU RTX 4070 Ti Super 16 GB — executa modelos da classe 14B; 22B–33B com quantização menor ou descarga parcial.',
+          '**Configuração intermediária:** GPU RTX 4070 Ti Super 16 GB — executa modelos da classe 14B; 22B em Q4 fica no limite; 33B exige quantização menor ou descarga parcial.',
           '**Configuração entusiasta:** GPU RTX 5090 32 GB — executa 33B confortavelmente e 70B apenas com quantização agressiva ou descarga parcial.',
           '**Regra geral de VRAM em Q4_K_M:** aproximadamente 0,6 GB por bilhão de parâmetros, mais 2–4 GB para contexto e ferramentas.',
           '**Guia de RAM do sistema:** 32 GB para a configuração econômica, 64 GB para a intermediária, 128 GB para a entusiasta.',
@@ -3122,7 +3122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Escolha do editor: a configuração intermediária',
         highlight: true,
         content:
-          '**Nossa escolha editorial para a maioria é a configuração intermediária.** Montada em torno de uma RTX 4070 Ti Super 16 GB, ela executa modelos da classe 14B em Q4 com espaço para contexto, pode lidar com modelos 22B–33B com quantização menor ou descarga parcial e é muito mais rápida que a placa econômica. Escolha a econômica se o seu teto for firmemente 7B–13B; suba para a entusiasta se precisar especificamente de mais VRAM para 33B ou 70B. Tamanhos de modelo e preços mudam, então verifique de novo antes de comprar.',
+          '**Nossa escolha editorial para a maioria é a configuração intermediária.** Montada em torno de uma RTX 4070 Ti Super 16 GB, ela executa modelos da classe 14B em Q4 com espaço para contexto, fica no limite com 22B em Q4, pode lidar com modelos 33B com quantização menor ou descarga parcial e é muito mais rápida que a placa econômica. Escolha a econômica se o seu teto for firmemente 7B–13B; suba para a entusiasta se precisar especificamente de mais VRAM para 33B ou 70B. Tamanhos de modelo e preços mudam, então verifique de novo antes de comprar.',
         callouts: [
           {
             type: 'note',
@@ -3173,7 +3173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Nível': 'Intermediária',
             'GPU': 'RTX 4070 Ti Super 16 GB',
             'VRAM': '16 GB',
-            'Executa': '14B; 22B–33B com quant. menor ou descarga',
+            'Executa': '14B; 22B no limite; 33B: quant. menor/descarga',
             'Fonte': '850 W',
             'Total (2026)': 'não rastreado',
           },
@@ -3195,7 +3195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Sua situação', 'Monte esta'],
         rows: [
           { 'Sua situação': 'Executo modelos 7B–13B e quero a de menor custo das três configurações deste guia', 'Monte esta': 'Configuração econômica' },
-          { 'Sua situação': 'Quero um primeiro PC para IA local e não sei até onde vou', 'Monte esta': 'Configuração econômica, ou a intermediária para ter margem' },
+          { 'Sua situação': 'Quero um primeiro PC para IA local e não sei até onde vou', 'Monte esta': 'Configuração econômica, ou a intermediária para ganhar velocidade' },
           { 'Sua situação': 'Uso modelos 14B o tempo todo e quero respostas mais rápidas', 'Monte esta': 'Configuração intermediária' },
           { 'Sua situação': 'Faço um pouco de 22B–33B e aceito as concessões', 'Monte esta': 'Configuração intermediária' },
           { 'Sua situação': 'Uso muito 33B ou quero mais folga de VRAM', 'Monte esta': 'Configuração entusiasta' },
@@ -3217,7 +3217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Armazenamento — SSD NVMe de 1 TB:** contém o sistema operacional e vários modelos (um modelo 7B Q4 pesa aproximadamente 4–5 GB).',
           '**Fonte de alimentação — 650 W 80+ Gold:** margem confortável para uma GPU de 165 W e uma CPU de 8 núcleos.',
           '**Gabinete e resfriamento — torre média com cooler de ar tipo torre:** o nível econômico gera pouco calor; o resfriamento por ar é suficiente.',
-          '**Por que montar este nível:** menor custo de entrada, baixo consumo de energia e capacidade suficiente para os modelos 7B–13B que cobrem chat geral, ajuda com código e resumo. **Por que pulá-lo:** se você já quer modelos de 14B ou maiores, comece na configuração intermediária.',
+          '**Por que montar este nível:** menor custo de entrada, baixo consumo de energia e capacidade suficiente para os modelos 7B–13B que cobrem chat geral, ajuda com código e resumo. **Por que pulá-lo:** as duas configurações têm 16 GB, então a intermediária não carrega modelos maiores, apenas os executa mais rápido; modelos bem acima de 14B precisam de mais de 16 GB para caber inteiros na VRAM.',
         ],
         callouts: [
           {
@@ -3250,9 +3250,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mid-build',
         title: 'Configuração intermediária: RTX 4070 Ti Super 16 GB',
         content:
-          '**A configuração intermediária é a Escolha do Editor: uma placa mais rápida para o trabalho diário com 14B, com os modelos 22B–33B maiores possíveis com quantização menor ou descarga parcial.** Ela usa a RTX 4070 Ti Super 16 GB, cuja maior largura de banda de memória a torna muito mais rápida que a placa econômica nos mesmos modelos.',
+          '**A configuração intermediária é a Escolha do Editor: uma placa mais rápida para o trabalho diário com 14B, com 22B em Q4 no limite e modelos 33B possíveis com quantização menor ou descarga parcial.** Ela usa a RTX 4070 Ti Super 16 GB, cuja maior largura de banda de memória a torna muito mais rápida que a placa econômica nos mesmos modelos.',
         items: [
-          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB de VRAM, 285 W. A mesma capacidade do nível econômico, com largura de banda de memória muito maior, então modelos 7B–14B respondem bem mais rápido. Um modelo 33B em Q4 (cerca de 18–20 GB) não cabe em 16 GB; por isso os modelos maiores entre 22B e 33B exigem quantização menor ou descarga parcial.',
+          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB de VRAM, 285 W. A mesma capacidade do nível econômico, com largura de banda de memória muito maior, então modelos 7B–14B respondem bem mais rápido. Um modelo 33B em Q4 (cerca de 18–20 GB) não cabe em 16 GB; por isso modelos da classe 33B exigem quantização menor ou descarga parcial, e 22B em Q4 (cerca de 15–17 GB) fica no limite.',
           '**CPU — AMD Ryzen 9 7900X:** 12 núcleos. Mais margem que a CPU econômica para preparação de dados e execução de ferramentas junto à inferência.',
           '**Placa-mãe — chipset B650 ou X670:** fornecimento de energia sólido para a CPU de 12 núcleos e uma GPU de 285 W.',
           '**RAM — 64 GB DDR5:** espaço para o sistema operacional, janelas de contexto maiores, descarga parcial e ferramentas como um pipeline RAG ao lado do modelo. Se o orçamento estiver apertado, 32 GB bastam para modelos que cabem inteiros na VRAM; modelos com descarga aproveitam mais.',
@@ -3345,8 +3345,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Em 2026, a escassez de memória encareceu muito as GPUs com muita VRAM e a RAM DDR5, e essas duas peças podem consumir grande parte do orçamento.** Planeje com preços de anúncios atuais, não com preços de lançamento.',
         items: [
           '**Verifique primeiro a GPU e a RAM.** A GPU costuma ser a peça mais cara de um PC para IA local, e a DDR5 ficou bem mais cara em 2026. Esta página não rastreia totais, então não classifica os itens de custo.',
-          '**O fornecimento de memória é uma causa principal.** O [rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) atribui a alta das GPUs principalmente à escassez de GDDR7, com a produção de memória migrando para data centers de IA, e diz que placas de 16 GB ou mais têm a oferta mais apertada. Para a DDR5, o [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) também aponta a migração da produção para HBM e DRAM de servidores. A RTX 5090 é anunciada nova por cerca de $4.500–4.700 contra $1.999 de preço sugerido (4.500 / 1.999 = 2,25×; InsiderLLM, mercado dos EUA, consultado em 2026-11-27) — mais que o dobro.',
-          '**Os preços das GPUs de gama baixa não são rastreados aqui.** A RTX 4060 Ti 16 GB e a RTX 4070 Ti Super das configurações econômica e intermediária não são cobertas pelo rastreador; confira os anúncios ao vivo.',
+          '**O fornecimento de memória é uma causa principal.** O [rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) atribui a alta das GPUs principalmente à escassez de GDDR7, com a produção de memória migrando para data centers de IA, e diz que placas de 16 GB ou mais têm a oferta mais apertada. Para a DDR5, o [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) também aponta a migração da produção para HBM e DRAM de servidores. A RTX 5090 é anunciada nova por cerca de $4.500–4.700 contra $1.999 de preço sugerido (InsiderLLM, mercado dos EUA, consultado em 2026-11-27) — mais que o dobro.',
+          '**Os preços das GPUs de gama baixa não são rastreados aqui.** A RTX 4060 Ti 16 GB e a RTX 4070 Ti Super das configurações econômica e intermediária não são cobertas pelo rastreador; confira os anúncios ao vivo. Ambas são da geração anterior RTX 40 da NVIDIA (a linha de consumo atual é a RTX 50); verifique se ainda são vendidas novas onde você mora.',
           '**O usado não é um desconto confiável.** O [rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mercado dos EUA, consultado em 2026-11-27) mostra, em vendas de usados no eBay US em outubro de 2026, $5.900–6.350 para a RTX 5090, contra cerca de $4.500–4.700 no varejo de novas (sem data na fonte), e $2.575–3.010 para a RTX 4090 (mediana $2.860, 216 vendas); são dados de anúncios, não cotações. Compare novo e usado em cada placa; compre uma usada com funcionamento verificado só se for claramente mais barata.',
           '**A DDR5 mudou muito; as outras peças não são rastreadas.** Os preços da DDR5 subiram cerca de 500% em 12 meses até agosto de 2026 ([Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18; um kit DDR5-6400 de 128 GB era anunciado por $3.399). Preços de CPU, placa-mãe, fonte e SSD não são rastreados nesta página, então confira-os também.',
         ],
@@ -3597,7 +3597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الـGPU تحدد المستوى؛ بقية المكوّنات تدعمها.** حاسوب الذكاء الاصطناعي المحلي يُختار أولاً بناءً على الـGPU لأن VRAM تحدد النماذج التي تعمل. اختر المستوى الذي تناسب VRAM الـGPU فيه نموذجك المستهدف، ثم حجّم المعالج والـRAM والمزوّد حول ذلك.',
           '**أسعار 2026 رفعت تكلفة الإعدادات.** رفع نقص الذاكرة أسعار بطاقات GPU ذات VRAM الكبيرة وأسعار RAM من نوع DDR5. لا نتتبّع الإجماليات هنا، وقد تكون RAM بنداً كبيراً في التكلفة (ارتفعت أسعار DDR5 بنحو 500% خلال 12 شهراً حتى أغسطس 2026 وفق [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)، 2026-08-18).',
           '**الإعداد الاقتصادي:** RTX 4060 Ti 16 GB وRyzen 7 7700 و32 جيجابايت RAM وSSD 1 تيرابايت ومزوّد 650 واط — يُشغّل نماذج 7B–13B بسرعة مقبولة. الأقل تكلفة بين الإعدادات الثلاثة في هذا الدليل.',
-          '**الإعداد المتوسط:** RTX 4070 Ti Super 16 GB وRyzen 9 7900X و64 جيجابايت RAM وSSD 2 تيرابايت ومزوّد 850 واط — يُشغّل نماذج فئة 14B أسرع بكثير من البطاقة الاقتصادية؛ وتحتاج نماذج 22B–33B الأكبر إلى تكميم أخفض أو تفريغ جزئي إلى RAM النظام.',
+          '**الإعداد المتوسط:** RTX 4070 Ti Super 16 GB وRyzen 9 7900X و64 جيجابايت RAM وSSD 2 تيرابايت ومزوّد 850 واط — يُشغّل نماذج فئة 14B أسرع بكثير من البطاقة الاقتصادية؛ أما 22B بتكميم Q4 (نحو 15–17 جيجابايت) فيقع على الحد، وتحتاج نماذج فئة 33B إلى تكميم أخفض أو تفريغ جزئي إلى RAM النظام.',
           '**الإعداد المتحمس:** RTX 5090 32 GB وRyzen 9 7950X و128 جيجابايت RAM وSSD 4 تيرابايت ومزوّد 1000 واط — ومن بين الإعدادات الثلاثة هنا، هو الوحيد القادر على تشغيل نموذج 70B على GPU واحدة، ولا يتم ذلك إلا بتكميم عدواني أو تفريغ جزئي إلى RAM النظام. تُعرض RTX 5090 وحدها جديدة بنحو $4,500–4,700 ([متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، السوق الأمريكية، تاريخ الاطلاع 2026-11-27).',
           '**RAM ليست بديلاً عن VRAM.** تتيح RAM النظام للنموذج تجاوز VRAM، لكن النموذج الذي يعمل جزئياً أو كلياً من RAM يكون عادةً أبطأ بكثير، وغالباً أبطأ من أن يناسب استخداماً تفاعلياً مريحاً. اشترِ من VRAM ما يحتاجه نموذجك المستهدف؛ أما RAM فتخدم أساساً النظام والأدوات والتفريغ.',
           '**المزوّد يتدرج مع الـGPU.** الإعداد الاقتصادي يحتاج 650 واطاً، والمتوسط 850 واطاً، والمتحمس 1000 واط لأن RTX 5090 وحدها تستهلك 575 واطاً. اشمل المزوّد في الميزانية مع الـGPU.',
@@ -3609,7 +3609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'حقائق سريعة',
         items: [
           '**الإعداد الاقتصادي:** GPU RTX 4060 Ti 16 GB — يُشغّل نماذج 7B ومعظم نماذج 13B.',
-          '**الإعداد المتوسط:** GPU RTX 4070 Ti Super 16 GB — يُشغّل نماذج فئة 14B؛ و22B–33B بتكميم أخفض أو تفريغ جزئي.',
+          '**الإعداد المتوسط:** GPU RTX 4070 Ti Super 16 GB — يُشغّل نماذج فئة 14B؛ و22B بتكميم Q4 على الحد؛ و33B يحتاج تكميماً أخفض أو تفريغاً جزئياً.',
           '**الإعداد المتحمس:** GPU RTX 5090 32 GB — يُشغّل 33B بارتياح، و70B فقط مع تكميم عدواني أو تفريغ جزئي.',
           '**قاعدة VRAM في Q4_K_M:** حوالي 0.6 جيجابايت لكل مليار معامل، بالإضافة إلى 2–4 جيجابايت للسياق والأدوات.',
           '**دليل RAM النظام:** 32 جيجابايت للاقتصادي، 64 جيجابايت للمتوسط، 128 جيجابايت للمتحمس.',
@@ -3622,7 +3622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'اختيار المحرر: الإعداد المتوسط',
         highlight: true,
         content:
-          '**اختيارنا التحريري لمعظم المشترين هو الإعداد المتوسط.** مبني حول RTX 4070 Ti Super 16 GB، ويُشغّل نماذج فئة 14B بتكميم Q4 مع مساحة للسياق، ويمكنه التعامل مع نماذج 22B–33B بتكميم أخفض أو تفريغ جزئي، وهو أسرع بكثير من البطاقة الاقتصادية. اختر الاقتصادي إذا كان سقفك ثابتاً عند 7B–13B، وانتقل إلى المتحمس إذا كنت تحتاج تحديداً إلى VRAM أكبر لـ33B أو 70B. أحجام النماذج والأسعار تتغير، فأعد التحقق قبل الشراء.',
+          '**اختيارنا التحريري لمعظم المشترين هو الإعداد المتوسط.** مبني حول RTX 4070 Ti Super 16 GB، ويُشغّل نماذج فئة 14B بتكميم Q4 مع مساحة للسياق، ويقع 22B بتكميم Q4 على الحد، ويمكنه التعامل مع نماذج 33B بتكميم أخفض أو تفريغ جزئي، وهو أسرع بكثير من البطاقة الاقتصادية. اختر الاقتصادي إذا كان سقفك ثابتاً عند 7B–13B، وانتقل إلى المتحمس إذا كنت تحتاج تحديداً إلى VRAM أكبر لـ33B أو 70B. أحجام النماذج والأسعار تتغير، فأعد التحقق قبل الشراء.',
         callouts: [
           {
             type: 'note',
@@ -3673,7 +3673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المستوى': 'متوسط',
             'GPU': 'RTX 4070 Ti Super 16 GB',
             'VRAM': '16 جيجابايت',
-            'يُشغّل': '14B؛ و22B–33B بتكميم أخفض أو تفريغ',
+            'يُشغّل': '14B؛ 22B على الحد؛ 33B: تكميم أخفض أو تفريغ',
             'المزوّد': '850 واط',
             'الإجمالي (2026)': 'غير متتبَّع',
           },
@@ -3695,7 +3695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['وضعك', 'ابنِ هذا'],
         rows: [
           { 'وضعك': 'أُشغّل نماذج 7B–13B وأريد أقل الإعدادات الثلاثة تكلفة في هذا الدليل', 'ابنِ هذا': 'الإعداد الاقتصادي' },
-          { 'وضعك': 'أريد أول حاسوب للذكاء الاصطناعي ولا أعرف إلى أين سأصل', 'ابنِ هذا': 'الاقتصادي، أو المتوسط لهامش أكبر' },
+          { 'وضعك': 'أريد أول حاسوب للذكاء الاصطناعي ولا أعرف إلى أين سأصل', 'ابنِ هذا': 'الاقتصادي، أو المتوسط لسرعة أعلى' },
           { 'وضعك': 'أشغّل نماذج 14B باستمرار وأريد ردوداً أسرع', 'ابنِ هذا': 'الإعداد المتوسط' },
           { 'وضعك': 'أعمل قليلاً مع 22B–33B وأقبل التنازلات', 'ابنِ هذا': 'الإعداد المتوسط' },
           { 'وضعك': 'أستخدم 33B بكثافة أو أريد هامش VRAM أكبر', 'ابنِ هذا': 'الإعداد المتحمس' },
@@ -3717,7 +3717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**التخزين — SSD NVMe 1 تيرابايت:** يحتوي النظام التشغيلي ونماذج متعددة (نموذج 7B Q4 يزن حوالي 4–5 جيجابايت).',
           '**المزوّد — 650 واط 80+ Gold:** هامش مريح لـGPU 165 واط ومعالج 8 أنوية.',
           '**الهيكل والتبريد — برج متوسط مع مبرّد هواء:** المستوى الاقتصادي يولّد حرارة قليلة؛ التبريد الهوائي كافٍ.',
-          '**لماذا تبني هذا المستوى:** أدنى تكلفة دخول، استهلاك طاقة منخفض، وقدرة كافية لنماذج 7B–13B التي تغطي الدردشة العامة ومساعدة الكود والتلخيص. **لماذا تتجاوزه:** إن كنت تريد نماذج 14B أو أكبر، ابدأ بالإعداد المتوسط.',
+          '**لماذا تبني هذا المستوى:** أدنى تكلفة دخول، استهلاك طاقة منخفض، وقدرة كافية لنماذج 7B–13B التي تغطي الدردشة العامة ومساعدة الكود والتلخيص. **لماذا تتجاوزه:** في كلا الإعدادين 16 جيجابايت، فالإعداد المتوسط لا يحمّل نماذج أكبر بل يشغّلها أسرع فقط؛ والنماذج الأكبر بكثير من 14B تحتاج أكثر من 16 جيجابايت لتستقر كلها في VRAM.',
         ],
         callouts: [
           {
@@ -3750,9 +3750,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mid-build',
         title: 'الإعداد المتوسط: RTX 4070 Ti Super 16 GB',
         content:
-          '**الإعداد المتوسط هو اختيار المحرر: بطاقة أسرع للعمل اليومي مع 14B، مع إمكانية تشغيل نماذج 22B–33B الأكبر بتكميم أخفض أو تفريغ جزئي.** وهو مبني حول RTX 4070 Ti Super 16 GB التي يجعلها عرض نطاق الذاكرة الأعلى أسرع بكثير من البطاقة الاقتصادية على النماذج نفسها.',
+          '**الإعداد المتوسط هو اختيار المحرر: بطاقة أسرع للعمل اليومي مع 14B، ويقع 22B بتكميم Q4 على الحد، مع إمكانية تشغيل نماذج 33B بتكميم أخفض أو تفريغ جزئي.** وهو مبني حول RTX 4070 Ti Super 16 GB التي يجعلها عرض نطاق الذاكرة الأعلى أسرع بكثير من البطاقة الاقتصادية على النماذج نفسها.',
         items: [
-          '**GPU — RTX 4070 Ti Super 16 GB:** ذاكرة VRAM بسعة 16 جيجابايت، 285 واط. السعة نفسها كالمستوى الاقتصادي مع عرض نطاق ذاكرة أعلى بكثير، فتستجيب نماذج 7B–14B أسرع بشكل ملحوظ. لا يتسع 16 جيجابايت لنموذج 33B بتكميم Q4 (نحو 18–20 جيجابايت)، لذا تحتاج النماذج الأكبر بين 22B و33B إلى تكميم أخفض أو تفريغ جزئي.',
+          '**GPU — RTX 4070 Ti Super 16 GB:** ذاكرة VRAM بسعة 16 جيجابايت، 285 واط. السعة نفسها كالمستوى الاقتصادي مع عرض نطاق ذاكرة أعلى بكثير، فتستجيب نماذج 7B–14B أسرع بشكل ملحوظ. لا يتسع 16 جيجابايت لنموذج 33B بتكميم Q4 (نحو 18–20 جيجابايت)، لذا تحتاج نماذج فئة 33B إلى تكميم أخفض أو تفريغ جزئي، ويقع 22B بتكميم Q4 (نحو 15–17 جيجابايت) على الحد.',
           '**المعالج — AMD Ryzen 9 7900X:** 12 نواة. هامش أكبر من المعالج الاقتصادي لتحضير البيانات وتشغيل الأدوات جانباً للاستدلال.',
           '**اللوحة الأم — شرائح B650 أو X670:** إمداد طاقة قوي لمعالج 12 نواة وGPU 285 واط.',
           '**RAM — 64 جيجابايت DDR5:** مساحة لنظام التشغيل ونوافذ سياق أكبر وتفريغ جزئي وأدوات مثل خط RAG يعمل بجانب النموذج. إذا كانت الميزانية محدودة فإن 32 جيجابايت تكفي للنماذج التي تتسع كاملة في VRAM، أما النماذج المفرَّغة فتستفيد من سعة أكبر.',
@@ -3845,8 +3845,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**رفع نقص إمدادات الذاكرة في 2026 أسعار بطاقات GPU ذات VRAM الكبيرة وأسعار RAM من نوع DDR5 بشدة، وقد تستهلك هاتان القطعتان حصة كبيرة من الميزانية.** خطط بأسعار الإعلانات الحالية لا بأسعار الإطلاق.',
         items: [
           '**تحقق من GPU وRAM أولاً.** الـGPU هي عادةً أغلى قطعة في حاسوب الذكاء الاصطناعي المحلي، وقد ارتفع سعر DDR5 كثيراً في 2026. لا تتتبّع هذه الصفحة الإجماليات، لذلك لا ترتّب بنود التكلفة.',
-          '**إمداد الذاكرة سبب رئيسي.** يعزو [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) ارتفاع أسعار GPU أساساً إلى نقص GDDR7 مع تحول إنتاج الذاكرة نحو مراكز بيانات الذكاء الاصطناعي، ويقول إن البطاقات بسعة 16 جيجابايت فأكثر هي الأشد شحاً. وبشأن DDR5 يشير [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) كذلك إلى انتقال الإنتاج نحو HBM وDRAM الخاصة بالخوادم. تُعرض RTX 5090 جديدة بنحو $4,500–4,700 مقابل MSRP قدره $1,999 (4,500 / 1,999 = 2.25×؛ InsiderLLM، السوق الأمريكية، تاريخ الاطلاع 2026-11-27)، أي أكثر من الضعف.',
-          '**أسعار بطاقات المدى الأدنى غير متتبَّعة هنا.** RTX 4060 Ti 16 GB وRTX 4070 Ti Super في الإعدادين الاقتصادي والمتوسط لا يغطيهما المتتبع؛ تحقق من الإعلانات الحالية.',
+          '**إمداد الذاكرة سبب رئيسي.** يعزو [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) ارتفاع أسعار GPU أساساً إلى نقص GDDR7 مع تحول إنتاج الذاكرة نحو مراكز بيانات الذكاء الاصطناعي، ويقول إن البطاقات بسعة 16 جيجابايت فأكثر هي الأشد شحاً. وبشأن DDR5 يشير [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/) كذلك إلى انتقال الإنتاج نحو HBM وDRAM الخاصة بالخوادم. تُعرض RTX 5090 جديدة بنحو $4,500–4,700 مقابل MSRP قدره $1,999 (InsiderLLM، السوق الأمريكية، تاريخ الاطلاع 2026-11-27)، أي أكثر من الضعف.',
+          '**أسعار بطاقات المدى الأدنى غير متتبَّعة هنا.** RTX 4060 Ti 16 GB وRTX 4070 Ti Super في الإعدادين الاقتصادي والمتوسط لا يغطيهما المتتبع؛ تحقق من الإعلانات الحالية. كلتاهما من جيل RTX 40 السابق من NVIDIA (خط المستهلكين الحالي هو RTX 50)، فتحقق من أنهما لا تزالان تُباعان جديدتين في بلدك.',
           '**المستعمل ليس خصماً موثوقاً.** يعرض [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (السوق الأمريكية، تاريخ الاطلاع 2026-11-27) لمبيعات المستعمل على eBay الأمريكي في أكتوبر 2026: $5,900–6,350 لـRTX 5090 مقابل نحو $4,500–4,700 للجديدة بالتجزئة (دون تاريخ في المصدر)، و$2,575–3,010 لـRTX 4090 (الوسيط $2,860 من 216 عملية بيع)؛ وهي بيانات إعلانات لا عروض أسعار. قارن الجديد بالمستعمل في كل بطاقة، ولا تشترِ مستعملة متحققاً من عملها إلا إذا كانت أرخص بوضوح.',
           '**تحركت DDR5 كثيراً، وبقية القطع غير متتبَّعة.** ارتفعت أسعار DDR5 بنحو 500% خلال 12 شهراً حتى أغسطس 2026 ([Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)، 2026-08-18؛ وعُرض طقم DDR5-6400 بسعة 128 جيجابايت بـ$3,399). لا تتتبّع هذه الصفحة أسعار المعالج واللوحة الأم والمزوّد وSSD، فتحقق منها أيضاً.',
         ],
@@ -4097,7 +4097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**GPU가 단계를 결정하고, 나머지 구성이 GPU를 지원합니다.** 로컬 AI PC는 VRAM이 어떤 모델을 실행할 수 있는지를 결정하기 때문에 GPU부터 선택합니다. 목표 모델에 맞는 GPU VRAM을 갖춘 단계를 선택한 후, CPU, RAM, 파워 서플라이를 그 주변에 맞게 구성하십시오.',
           '**2026년 가격으로 구성 비용이 올랐습니다.** 메모리 공급 부족으로 대용량 VRAM GPU와 DDR5 RAM 가격이 올랐습니다. 구성 총액은 추적하지 않으며 RAM이 큰 비용 항목이 될 수 있습니다([Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18에 따르면 DDR5 가격은 2026년 8월까지 12개월 동안 약 500% 상승).',
           '**보급형 구성:** RTX 4060 Ti 16 GB, Ryzen 7 7700, 32 GB RAM, 1 TB SSD, 650 W 파워 서플라이 — 7B–13B 모델을 사용 가능한 속도로 실행합니다. 이 가이드의 세 구성 중 비용이 가장 낮은 구성입니다.',
-          '**중급형 구성:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB RAM, 2 TB SSD, 850 W 파워 서플라이 — 14B급 모델을 보급형 카드보다 훨씬 빠르게 실행합니다. 큰 22B–33B 모델은 더 낮은 양자화나 시스템 RAM으로의 부분 오프로드가 필요합니다.',
+          '**중급형 구성:** RTX 4070 Ti Super 16 GB, Ryzen 9 7900X, 64 GB RAM, 2 TB SSD, 850 W 파워 서플라이 — 14B급 모델을 보급형 카드보다 훨씬 빠르게 실행합니다. 22B Q4(약 15–17 GB)는 경계선이며, 33B급 모델은 더 낮은 양자화나 시스템 RAM으로의 부분 오프로드가 필요합니다.',
           '**고급형 구성:** RTX 5090 32 GB, Ryzen 9 7950X, 128 GB RAM, 4 TB SSD, 1000 W 파워 서플라이 — 이 가이드의 세 구성 중 70B 모델을 GPU 한 장으로 실행할 수 있는 것은 고급형뿐이며, 그것도 적극적인 양자화나 시스템 RAM으로의 부분 오프로드가 필요합니다. RTX 5090 한 장만으로도 신품 소매가가 약 $4,500–4,700입니다([InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 미국 시장, 2026-11-27 확인).',
           '**RAM은 VRAM의 대체재가 아닙니다.** 시스템 RAM을 쓰면 모델이 VRAM을 넘어설 수 있지만, 일부 또는 전부를 RAM에서 실행하면 대개 훨씬 느리고 편안한 대화형 사용에는 너무 느린 경우가 많습니다. 목표 모델에 필요한 만큼 VRAM을 확보하십시오. RAM은 주로 운영 체제, 도구, 오프로드에 쓰입니다.',
           '**파워 서플라이는 GPU에 맞게 확장됩니다.** 보급형은 650 W, 중급형은 850 W, 고급형은 1000 W가 필요합니다. RTX 5090 단독으로 575 W를 소비하기 때문입니다. GPU와 함께 파워 서플라이 예산을 책정하십시오.',
@@ -4109,7 +4109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '빠른 사실',
         items: [
           '**보급형 구성:** GPU RTX 4060 Ti 16 GB — 7B 모델 및 대부분의 13B 모델 실행 가능.',
-          '**중급형 구성:** GPU RTX 4070 Ti Super 16 GB — 14B급 모델 실행, 22B–33B는 더 낮은 양자화나 부분 오프로드 필요.',
+          '**중급형 구성:** GPU RTX 4070 Ti Super 16 GB — 14B급 모델 실행, 22B Q4는 경계선, 33B는 더 낮은 양자화나 부분 오프로드 필요.',
           '**고급형 구성:** GPU RTX 5090 32 GB — 33B 모델을 편안하게 실행하며, 70B 모델은 적극적인 양자화나 부분 오프로드로만 실행 가능.',
           '**Q4_K_M 양자화 VRAM 기본 규칙:** 매개변수 10억 개당 약 0.6 GB, 컨텍스트 및 도구용 2–4 GB 추가.',
           '**시스템 RAM 가이드:** 보급형 32 GB, 중급형 64 GB, 고급형 128 GB.',
@@ -4122,7 +4122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '에디터 추천: 중급형 구성',
         highlight: true,
         content:
-          '**대부분의 구매자를 위한 편집부의 선택은 중급형 구성입니다.** RTX 4070 Ti Super 16 GB를 중심으로 하며, 14B급 모델을 Q4로 컨텍스트 여유를 두고 실행하고, 22B–33B 모델은 더 낮은 양자화나 부분 오프로드로 처리할 수 있으며, 보급형 카드보다 훨씬 빠릅니다. 상한이 확실히 7B–13B라면 보급형을, 33B나 70B를 위해 VRAM이 더 필요하다면 고급형을 선택하십시오. 모델 크기와 가격은 변하므로 구매 전에 다시 확인하십시오.',
+          '**대부분의 구매자를 위한 편집부의 선택은 중급형 구성입니다.** RTX 4070 Ti Super 16 GB를 중심으로 하며, 14B급 모델을 Q4로 컨텍스트 여유를 두고 실행하고, 22B Q4는 경계선이고, 33B 모델은 더 낮은 양자화나 부분 오프로드로 처리할 수 있으며, 보급형 카드보다 훨씬 빠릅니다. 상한이 확실히 7B–13B라면 보급형을, 33B나 70B를 위해 VRAM이 더 필요하다면 고급형을 선택하십시오. 모델 크기와 가격은 변하므로 구매 전에 다시 확인하십시오.',
         callouts: [
           {
             type: 'note',
@@ -4173,7 +4173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '단계': '중급형',
             'GPU': 'RTX 4070 Ti Super 16 GB',
             'VRAM': '16 GB',
-            '실행 가능': '14B, 22B–33B는 낮은 양자화·오프로드',
+            '실행 가능': '14B, 22B 경계선, 33B는 낮은 양자화·오프로드',
             '파워 서플라이': '850 W',
             '총액 (2026년)': '미추적',
           },
@@ -4195,7 +4195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['상황', '선택할 구성'],
         rows: [
           { '상황': '7B–13B 모델을 실행하며 이 가이드의 세 구성 중 가장 비용이 낮은 기기를 원하는 경우', '선택할 구성': '보급형 구성' },
-          { '상황': '첫 로컬 AI PC이며 얼마나 멀리 갈지 모르는 경우', '선택할 구성': '보급형, 또는 여유를 위해 중급형' },
+          { '상황': '첫 로컬 AI PC이며 얼마나 멀리 갈지 모르는 경우', '선택할 구성': '보급형, 또는 속도를 위해 중급형' },
           { '상황': '14B 모델을 상시 사용하며 더 빠른 응답을 원함', '선택할 구성': '중급형 구성' },
           { '상황': '22B–33B를 가볍게 사용하며 절충을 받아들임', '선택할 구성': '중급형 구성' },
           { '상황': '33B 모델을 많이 쓰거나 VRAM 여유를 원함', '선택할 구성': '고급형 구성' },
@@ -4217,7 +4217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**스토리지 — 1 TB NVMe SSD:** 운영 체제와 여러 모델을 저장합니다. 7B Q4 모델 하나는 약 4–5 GB입니다.',
           '**파워 서플라이 — 650 W 80+ Gold:** 165 W GPU와 8코어 CPU에 대한 편안한 여유 공간.',
           '**케이스 및 쿨링 — 타워형 공냉 쿨러가 있는 미드타워:** 보급형은 발열이 적습니다. 공냉으로 충분합니다.',
-          '**이 단계를 선택하는 이유:** 낮은 초기 비용, 낮은 전력 소비, 일반 채팅, 코드 지원, 요약을 담당하는 7B–13B 모델에 충분한 성능. **건너뛰어야 하는 이유:** 이미 14B 이상 모델을 원하신다면 중급형 구성부터 시작하십시오.',
+          '**이 단계를 선택하는 이유:** 낮은 초기 비용, 낮은 전력 소비, 일반 채팅, 코드 지원, 요약을 담당하는 7B–13B 모델에 충분한 성능. **건너뛰어야 하는 이유:** 두 구성 모두 16 GB이므로 중급형이 더 큰 모델을 불러오는 것은 아니고 더 빠르게 실행할 뿐입니다. 14B보다 훨씬 큰 모델을 VRAM에 모두 올리려면 16 GB보다 많은 용량이 필요합니다.',
         ],
         callouts: [
           {
@@ -4250,9 +4250,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mid-build',
         title: '중급형 구성: RTX 4070 Ti Super 16 GB',
         content:
-          '**중급형 구성은 에디터 추천입니다. 일상적인 14B 작업을 위한 더 빠른 카드이며, 큰 22B–33B 모델은 더 낮은 양자화나 부분 오프로드로 사용할 수 있습니다.** RTX 4070 Ti Super 16 GB를 중심으로 하며, 더 높은 메모리 대역폭 덕분에 같은 모델에서 보급형 카드보다 훨씬 빠릅니다.',
+          '**중급형 구성은 에디터 추천입니다. 일상적인 14B 작업을 위한 더 빠른 카드이며, 22B Q4는 경계선이며, 33B 모델은 더 낮은 양자화나 부분 오프로드로 사용할 수 있습니다.** RTX 4070 Ti Super 16 GB를 중심으로 하며, 더 높은 메모리 대역폭 덕분에 같은 모델에서 보급형 카드보다 훨씬 빠릅니다.',
         items: [
-          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB VRAM, 285 W. 용량은 보급형과 같지만 메모리 대역폭이 훨씬 높아 7B–14B 모델의 응답이 눈에 띄게 빠릅니다. 33B Q4 모델(약 18–20 GB)은 16 GB에 들어가지 않으므로 22B–33B 범위의 큰 모델은 더 낮은 양자화나 부분 오프로드가 필요합니다.',
+          '**GPU — RTX 4070 Ti Super 16 GB:** 16 GB VRAM, 285 W. 용량은 보급형과 같지만 메모리 대역폭이 훨씬 높아 7B–14B 모델의 응답이 눈에 띄게 빠릅니다. 33B Q4 모델(약 18–20 GB)은 16 GB에 들어가지 않으므로 33B급 모델은 더 낮은 양자화나 부분 오프로드가 필요하며, 22B Q4(약 15–17 GB)는 경계선입니다.',
           '**CPU — AMD Ryzen 9 7900X:** 12코어. 추론과 함께 데이터 준비 및 도구 실행을 위한 보급형보다 더 많은 여유 공간.',
           '**메인보드 — B650 또는 X670 칩셋:** 12코어 CPU와 285 W GPU를 위한 견고한 전원 공급.',
           '**RAM — 64 GB DDR5:** 운영 체제, 더 큰 컨텍스트 창, 부분 오프로드, 모델과 함께 실행하는 RAG 파이프라인 같은 도구를 위한 공간입니다. 예산이 빠듯하면 VRAM에 완전히 들어가는 모델에는 32 GB로 충분하며, 오프로드하는 모델은 용량이 클수록 유리합니다.',
@@ -4345,8 +4345,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**2026년 메모리 공급 부족으로 대용량 VRAM GPU와 DDR5 RAM 가격이 크게 올랐으며, 이 두 부품은 예산의 큰 부분을 차지할 수 있습니다.** 출시 가격이 아닌 현재 매물 가격으로 계획하십시오.',
         items: [
           '**GPU와 RAM을 먼저 확인하십시오.** GPU는 대개 로컬 AI PC에서 가장 비싼 부품이며 DDR5 RAM은 2026년에 크게 비싸졌습니다. 이 페이지는 총액을 추적하지 않으므로 비용 항목의 순위를 매기지 않습니다.',
-          '**메모리 공급이 주요 원인입니다.** [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)는 GPU 가격 상승의 주된 원인을 GDDR7 부족으로 보며, 메모리 생산이 AI 데이터센터 쪽으로 옮겨 가고 있고 16 GB 이상 카드의 공급이 가장 빠듯하다고 설명합니다. DDR5에 대해서도 [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)는 생산이 HBM과 서버용 DRAM으로 이동한 점을 지적합니다. RTX 5090은 신품 소매가가 약 $4,500–4,700이고 MSRP는 $1,999입니다(4,500 / 1,999 = 2.25배, InsiderLLM, 미국 시장, 2026-11-27 확인). 두 배가 넘습니다.',
-          '**하위급 GPU 가격은 여기서 추적하지 않습니다.** 보급형과 중급형 구성의 RTX 4060 Ti 16 GB와 RTX 4070 Ti Super는 트래커의 대상이 아니므로 실시간 매물을 확인하십시오.',
+          '**메모리 공급이 주요 원인입니다.** [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)는 GPU 가격 상승의 주된 원인을 GDDR7 부족으로 보며, 메모리 생산이 AI 데이터센터 쪽으로 옮겨 가고 있고 16 GB 이상 카드의 공급이 가장 빠듯하다고 설명합니다. DDR5에 대해서도 [Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/)는 생산이 HBM과 서버용 DRAM으로 이동한 점을 지적합니다. RTX 5090은 신품 소매가가 약 $4,500–4,700이고 MSRP는 $1,999입니다(InsiderLLM, 미국 시장, 2026-11-27 확인). 두 배가 넘습니다.',
+          '**하위급 GPU 가격은 여기서 추적하지 않습니다.** 보급형과 중급형 구성의 RTX 4060 Ti 16 GB와 RTX 4070 Ti Super는 트래커의 대상이 아니므로 실시간 매물을 확인하십시오. 두 카드는 NVIDIA의 이전 세대 RTX 40 제품이므로(현행 소비자용 라인은 RTX 50), 거주 지역에서 아직 신품으로 판매되는지 확인하십시오.',
           '**중고는 확실한 할인이 아닙니다.** [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(미국 시장, 2026-11-27 확인)에 따르면 2026년 10월 eBay 미국 중고 체결가는 RTX 5090이 $5,900–6,350(신품 소매가 약 $4,500–4,700, 출처에 날짜 없음), RTX 4090이 $2,575–3,010(중앙값 $2,860, 216건)입니다. 이는 매물 데이터이며 견적이 아닙니다. 모든 카드에서 신품과 중고를 비교하고, 작동이 검증된 중고는 분명히 더 저렴할 때만 구입하십시오.',
           '**DDR5는 크게 움직였고 다른 부품은 추적하지 않습니다.** DDR5 가격은 2026년 8월까지 12개월 동안 약 500% 올랐습니다([Hardware Busters](https://hwbusters.com/news/ddr5-memory-prices-are-up-500-in-a-year-and-a-128gb-kit-now-lists-at-3399/), 2026-08-18. 128 GB DDR5-6400 키트가 $3,399에 게시됨). CPU, 메인보드, 파워 서플라이, SSD 가격은 이 페이지에서 추적하지 않으므로 함께 확인하십시오.',
         ],

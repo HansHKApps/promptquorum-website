@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Real-ESRGAN',
     title: 'Real-ESRGAN Review: Free, Local AI Image Upscaler',
     seoTitle: 'Real-ESRGAN Review: Free Local AI Image Upscaler',
-    intro: 'Real-ESRGAN is a free, open-source (BSD 3-Clause) AI upscaler that enlarges images and restores detail entirely on your own hardware, with no subscription and no upload to a cloud service. It ships as a Python package, a standalone executable that needs no GPU driver setup, and the model underneath the upscale button in tools like Upscayl and ComfyUI.',
+    intro: 'Real-ESRGAN is a free, open-source (BSD 3-Clause) AI upscaler that enlarges images and restores detail entirely on your own hardware, with no subscription and no upload to a cloud service. It ships as a Python package, a standalone executable that needs no GPU driver setup, and the model underneath the upscale button in tools like Upscayl, with weight files that ComfyUI can load.',
     metaDescription: 'Real-ESRGAN upscales images locally for free under BSD 3-Clause. Compare it to Upscayl, waifu2x, and Topaz Gigapixel, and see exact install steps.',
     readTime: '9 min read',
     targetKeywords: [
@@ -26,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN anime model',
       'Real-ESRGAN license',
     ],
-    leadAnswerBlock: '⚠️ **No update since 6 August 2024: Real-ESRGAN has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** Real-ESRGAN is a free, open-source (BSD 3-Clause) AI image upscaler from Tencent ARC Lab that enlarges photos and restores detail entirely on local hardware — via a Python command-line tool, a no-install NCNN-Vulkan executable, or as the upscale model built into ComfyUI, AUTOMATIC1111 WebUI, and the standalone app Upscayl. It ships general-purpose, anime-specific, and face-restoration models, runs on Intel, AMD, and Nvidia GPUs through Vulkan, and needs no account, subscription, or internet connection to use.',
+    leadAnswerBlock: '⚠️ **No update since 6 August 2024: Real-ESRGAN has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** Real-ESRGAN is a free, open-source (BSD 3-Clause) AI image upscaler from Tencent ARC Lab that enlarges photos and restores detail entirely on local hardware — via a Python command-line tool, a no-install NCNN-Vulkan executable, as the upscaler built into AUTOMATIC1111 WebUI and the standalone app Upscayl, or as a weight file that ComfyUI can load. It ships general-purpose, anime-specific, and face-restoration models, runs on Intel, AMD, and Nvidia GPUs through Vulkan, and needs no account, subscription, or internet connection to use.',
     quickAnswerTop: {
       en: {
         question: 'Is Real-ESRGAN still maintained, and is it really free?',
@@ -35,7 +35,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'License: BSD 3-Clause — commercial use is allowed if you keep the copyright notice, the license conditions, and the disclaimer',
           'Runs 100% locally — no account, no upload, no per-image cost',
           'Two ways to run it: Python package (inference_realesrgan.py) or a standalone NCNN-Vulkan executable with no Python/CUDA setup',
-          'Built into ComfyUI, AUTOMATIC1111 WebUI (Extras tab), and the dedicated GUI app Upscayl',
+          'Built into AUTOMATIC1111 WebUI (Extras tab) and the dedicated GUI app Upscayl; ComfyUI can load its weight files',
           'Ships general-purpose, anime-optimized, and face-restoration (GFPGAN) model variants',
         ],
         updatedDate: '2026-12',
@@ -58,15 +58,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR — Real-ESRGAN in 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Real-ESRGAN is a free, open-source (BSD 3-Clause) AI image upscaler that enlarges images and restores detail on local hardware, available as a Python tool, a no-install executable, or built into apps like Upscayl, ComfyUI, and AUTOMATIC1111 WebUI.' },
-          { type: 'plain-terms', text: 'Point Real-ESRGAN at a blurry or low-resolution photo and it outputs a larger, sharper version — the same job as a paid cloud upscaler like Topaz Gigapixel AI, except the model runs on your own GPU (or CPU) and never leaves your machine.' },
+          { type: 'one-sentence', text: 'Real-ESRGAN is a free, open-source (BSD 3-Clause) AI image upscaler that enlarges images and restores detail on local hardware, available as a Python tool, a no-install executable, or built into apps like Upscayl and AUTOMATIC1111 WebUI, with weight files that ComfyUI can load.' },
+          { type: 'plain-terms', text: 'Point Real-ESRGAN at a blurry or low-resolution photo and it outputs a larger, sharper version — the same kind of job as a paid upscaler like Topaz Gigapixel AI, but free and open source. It runs on your own GPU (or CPU).' },
         ],
         items: [
           'BSD 3-Clause license — free for personal and commercial use, source code fully open',
           'Runs entirely locally: no account, no per-image fee, no internet connection required after download',
           'Two install paths: a Python package for developers, or a standalone NCNN-Vulkan executable that needs no Python or CUDA setup',
           'Ships general-purpose (RealESRGAN_x4plus), anime-optimized (RealESRGAN_x4plus_anime_6B), and face-restoration (GFPGAN-integrated) model variants',
-          'Powers the upscale feature in Upscayl, ComfyUI\'s upscale nodes, and the AUTOMATIC1111 WebUI Extras tab — most users never touch the command line',
+          'Powers the upscale feature in Upscayl and the AUTOMATIC1111 WebUI Extras tab, and its weight files load in ComfyUI — most users never touch the command line',
           'Works on Intel, AMD, and Nvidia GPUs through the Vulkan-based executable (Windows, Linux, macOS); the Python package needs PyTorch 1.7 or newer',
         ],
         callouts: [
@@ -125,7 +125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Option A: Python package (developers)',
-            content: 'This route gives full access to command-line flags (tile size, denoise strength, face enhancement, output format) and is the same backend that ComfyUI and AUTOMATIC1111 WebUI call internally.',
+            content: 'This route gives full access to command-line flags (tile size, denoise strength, face enhancement, output format).',
           },
           {
             title: 'Option B: NCNN-Vulkan executable (no Python needed)',
@@ -155,7 +155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'You want to upscale photos, scanned images, or old low-resolution files for free, with no account or subscription',
               'You work with anime or illustration art and need a model trained specifically to avoid over-smoothing line art',
-              'You already use ComfyUI or AUTOMATIC1111 WebUI and want a built-in upscale step in an existing generation pipeline',
+              'You already use ComfyUI or AUTOMATIC1111 WebUI and want an upscale step in an existing generation pipeline',
               'You want a GUI without touching a terminal — install Upscayl instead, which bundles Real-ESRGAN models behind a drag-and-drop interface',
             ],
           },
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Real-ESRGAN',
     title: 'Real-ESRGAN-Rezension: Kostenloser, lokaler KI-Bild-Upscaler',
     seoTitle: 'Real-ESRGAN-Rezension: Kostenloser KI-Upscaler',
-    intro: 'Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Upscaler, der Bilder vollständig auf der eigenen Hardware vergrößert und Details wiederherstellt — ohne Abo und ohne Upload an einen Cloud-Dienst. Er läuft als Python-Paket, als eigenständige ausführbare Datei ohne GPU-Treiber-Setup und als Modell hinter dem Hochskalieren-Button in Tools wie Upscayl und ComfyUI.',
+    intro: 'Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Upscaler, der Bilder vollständig auf der eigenen Hardware vergrößert und Details wiederherstellt — ohne Abo und ohne Upload an einen Cloud-Dienst. Er läuft als Python-Paket, als eigenständige ausführbare Datei ohne GPU-Treiber-Setup und als Modell hinter dem Hochskalieren-Button in Tools wie Upscayl, mit Gewichtsdateien, die ComfyUI laden kann.',
     metaDescription: 'Real-ESRGAN skaliert Bilder lokal und kostenlos unter BSD 3-Clause. Vergleich mit Upscayl, waifu2x und Topaz Gigapixel, inklusive exakter Installationsschritte.',
     readTime: '9 Min. Lesezeit',
     targetKeywords: [
@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN Anime-Modell',
       'Real-ESRGAN Lizenz',
     ],
-    leadAnswerBlock: '⚠️ **Kein Update seit dem 6. August 2024: Bei Real-ESRGAN hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Bild-Upscaler von Tencent ARC Lab, der Fotos vergrößert und Details vollständig auf lokaler Hardware wiederherstellt — per Python-Kommandozeilentool, per installationsfreier NCNN-Vulkan-Datei oder als eingebautes Upscale-Modell in ComfyUI, AUTOMATIC1111 WebUI und der eigenständigen App Upscayl. Es liefert Allzweck-, Anime-spezifische und Gesichtsrestaurierungs-Modelle mit, läuft über Vulkan auf Intel-, AMD- und Nvidia-GPUs und benötigt weder Konto noch Abo noch Internetverbindung.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 6. August 2024: Bei Real-ESRGAN hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Bild-Upscaler von Tencent ARC Lab, der Fotos vergrößert und Details vollständig auf lokaler Hardware wiederherstellt — per Python-Kommandozeilentool, per installationsfreier NCNN-Vulkan-Datei als eingebauter Upscaler in AUTOMATIC1111 WebUI und der eigenständigen App Upscayl oder als Gewichtsdatei, die ComfyUI laden kann. Es liefert Allzweck-, Anime-spezifische und Gesichtsrestaurierungs-Modelle mit, läuft über Vulkan auf Intel-, AMD- und Nvidia-GPUs und benötigt weder Konto noch Abo noch Internetverbindung.',
     quickAnswerTop: {
       de: {
         question: 'Wird Real-ESRGAN noch gepflegt, und ist es wirklich kostenlos?',
@@ -275,7 +275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lizenz: BSD 3-Clause — kommerzielle Nutzung ist erlaubt, wenn Sie Copyright-Hinweis, Lizenzbedingungen und Haftungsausschluss beibehalten',
           'Läuft zu 100 % lokal — kein Konto, kein Upload, keine Kosten pro Bild',
           'Zwei Wege zur Nutzung: Python-Paket (inference_realesrgan.py) oder eine eigenständige NCNN-Vulkan-Datei ohne Python/CUDA-Setup',
-          'Eingebaut in ComfyUI, AUTOMATIC1111 WebUI (Extras-Tab) und die dedizierte GUI-App Upscayl',
+          'Eingebaut in AUTOMATIC1111 WebUI (Extras-Tab) und die dedizierte GUI-App Upscayl; ComfyUI kann die Gewichtsdateien laden',
           'Liefert Allzweck-, Anime-optimierte und Gesichtsrestaurierungs-Modellvarianten (GFPGAN) mit',
         ],
         updatedDate: '2026-12',
@@ -298,15 +298,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zusammenfassung — Real-ESRGAN im Jahr 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Bild-Upscaler, der Bilder auf lokaler Hardware vergrößert und Details wiederherstellt — verfügbar als Python-Tool, als installationsfreie ausführbare Datei oder eingebaut in Apps wie Upscayl, ComfyUI und AUTOMATIC1111 WebUI.' },
-          { type: 'plain-terms', text: 'Real-ESRGAN auf ein unscharfes oder niedrig aufgelöstes Foto ansetzen, und es entsteht eine größere, schärfere Version — dieselbe Aufgabe wie ein kostenpflichtiger Cloud-Upscaler wie Topaz Gigapixel AI, nur läuft das Modell auf der eigenen GPU (oder CPU) und verlässt nie die eigene Maschine.' },
+          { type: 'one-sentence', text: 'Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Bild-Upscaler, der Bilder auf lokaler Hardware vergrößert und Details wiederherstellt — verfügbar als Python-Tool, als installationsfreie ausführbare Datei oder eingebaut in Apps wie Upscayl und AUTOMATIC1111 WebUI, mit Gewichtsdateien, die ComfyUI laden kann.' },
+          { type: 'plain-terms', text: 'Real-ESRGAN auf ein unscharfes oder niedrig aufgelöstes Foto ansetzen, und es entsteht eine größere, schärfere Version — dieselbe Art von Aufgabe wie bei einem kostenpflichtigen Upscaler wie Topaz Gigapixel AI, nur kostenlos und quelloffen. Es läuft auf der eigenen GPU (oder CPU).' },
         ],
         items: [
           'BSD-3-Clause-Lizenz — kostenlos für private und kommerzielle Nutzung, Quellcode vollständig offen',
           'Läuft vollständig lokal: kein Konto, keine Kosten pro Bild, keine Internetverbindung nach dem Download nötig',
           'Zwei Installationswege: ein Python-Paket für Entwickler oder eine eigenständige NCNN-Vulkan-Datei ohne Python- oder CUDA-Setup',
           'Liefert Allzweck- (RealESRGAN_x4plus), Anime-optimierte (RealESRGAN_x4plus_anime_6B) und Gesichtsrestaurierungs-Modellvarianten (GFPGAN-integriert) mit',
-          'Treibt die Hochskalieren-Funktion in Upscayl, die Upscale-Nodes in ComfyUI und den Extras-Tab in AUTOMATIC1111 WebUI an — die meisten Nutzer berühren nie die Kommandozeile',
+          'Treibt die Hochskalieren-Funktion in Upscayl und den Extras-Tab in AUTOMATIC1111 WebUI an, und die Gewichtsdateien lassen sich in ComfyUI laden — die meisten Nutzer berühren nie die Kommandozeile',
           'Läuft über die Vulkan-basierte ausführbare Datei auf Intel-, AMD- und Nvidia-GPUs (Windows, Linux, macOS); das Python-Paket benötigt PyTorch 1.7 oder neuer',
         ],
         callouts: [
@@ -365,7 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Option A: Python-Paket (Entwickler)',
-            content: 'Dieser Weg bietet vollen Zugriff auf Kommandozeilenoptionen (Kachelgröße, Entrauschstärke, Gesichtsverbesserung, Ausgabeformat) und ist dasselbe Backend, das ComfyUI und AUTOMATIC1111 WebUI intern aufrufen.',
+            content: 'Dieser Weg bietet vollen Zugriff auf Kommandozeilenoptionen (Kachelgröße, Entrauschstärke, Gesichtsverbesserung, Ausgabeformat).',
           },
           {
             title: 'Option B: NCNN-Vulkan-Datei (kein Python nötig)',
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Sie Fotos, gescannte Bilder oder alte Dateien mit niedriger Auflösung kostenlos hochskalieren möchten, ohne Konto oder Abo',
               'Sie mit Anime- oder Illustrationskunst arbeiten und ein Modell brauchen, das speziell auf die Vermeidung von Überglättung bei Strichzeichnungen trainiert ist',
-              'Sie bereits ComfyUI oder AUTOMATIC1111 WebUI nutzen und einen eingebauten Hochskalierungsschritt in einer bestehenden Generierungs-Pipeline möchten',
+              'Sie bereits ComfyUI oder AUTOMATIC1111 WebUI nutzen und einen Hochskalierungsschritt in einer bestehenden Generierungs-Pipeline möchten',
               'Sie eine GUI ohne Terminal wollen — installieren Sie stattdessen Upscayl, das Real-ESRGAN-Modelle hinter einer Drag-and-Drop-Oberfläche bündelt',
             ],
           },
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Real-ESRGAN',
     title: 'Real-ESRGAN : upscaler d\'images IA gratuit et local',
     seoTitle: 'Real-ESRGAN : upscaler IA gratuit et local',
-    intro: 'Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) qui agrandit les images et restaure les détails entièrement sur votre propre matériel, sans abonnement ni envoi vers un service cloud. Il se présente sous forme de paquet Python, d\'exécutable autonome ne nécessitant aucune configuration de pilote GPU, et comme modèle derrière le bouton d\'agrandissement d\'outils comme Upscayl et ComfyUI.',
+    intro: 'Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) qui agrandit les images et restaure les détails entièrement sur votre propre matériel, sans abonnement ni envoi vers un service cloud. Il se présente sous forme de paquet Python, d\'exécutable autonome ne nécessitant aucune configuration de pilote GPU, et comme modèle derrière le bouton d\'agrandissement d\'outils comme Upscayl, avec des fichiers de poids que ComfyUI peut charger.',
     metaDescription: 'Real-ESRGAN agrandit les images localement et gratuitement sous licence BSD 3-Clause. Comparaison avec Upscayl, waifu2x et Topaz Gigapixel, avec les étapes d\'installation exactes.',
     readTime: '9 min de lecture',
     targetKeywords: [
@@ -506,7 +506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modèle anime Real-ESRGAN',
       'licence Real-ESRGAN',
     ],
-    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 6 août 2024 : Real-ESRGAN est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) du Tencent ARC Lab qui agrandit les photos et restaure les détails entièrement sur du matériel local — via un outil Python en ligne de commande, un exécutable NCNN-Vulkan sans installation, ou intégré directement dans ComfyUI, AUTOMATIC1111 WebUI et l\'application autonome Upscayl. Il fournit des modèles génériques, spécifiques à l\'anime et de restauration de visage, fonctionne via Vulkan sur GPU Intel, AMD et Nvidia, et ne nécessite ni compte, ni abonnement, ni connexion internet.',
+    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 6 août 2024 : Real-ESRGAN est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) du Tencent ARC Lab qui agrandit les photos et restaure les détails entièrement sur du matériel local — via un outil Python en ligne de commande, un exécutable NCNN-Vulkan sans installation, comme agrandisseur intégré à AUTOMATIC1111 WebUI et à l\'application autonome Upscayl, ou comme fichier de poids que ComfyUI peut charger. Il fournit des modèles génériques, spécifiques à l\'anime et de restauration de visage, fonctionne via Vulkan sur GPU Intel, AMD et Nvidia, et ne nécessite ni compte, ni abonnement, ni connexion internet.',
     quickAnswerTop: {
       fr: {
         question: 'Real-ESRGAN est-il encore maintenu, et est-il vraiment gratuit ?',
@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licence : BSD 3-Clause — l\'usage commercial est autorisé si vous conservez la mention de copyright, les conditions de la licence et la clause de non-responsabilité',
           'Fonctionne à 100 % en local — aucun compte, aucun envoi, aucun coût par image',
           'Deux façons de l\'utiliser : paquet Python (inference_realesrgan.py) ou exécutable autonome NCNN-Vulkan sans configuration Python/CUDA',
-          'Intégré dans ComfyUI, AUTOMATIC1111 WebUI (onglet Extras) et l\'application GUI dédiée Upscayl',
+          'Intégré dans AUTOMATIC1111 WebUI (onglet Extras) et l\'application GUI dédiée Upscayl ; ComfyUI peut charger ses fichiers de poids',
           'Fournit des variantes de modèles génériques, optimisées pour l\'anime, et de restauration de visage',
         ],
         updatedDate: '2026-12',
@@ -538,15 +538,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Résumé — Real-ESRGAN en 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) qui agrandit les images et restaure les détails sur du matériel local, disponible en outil Python, en exécutable sans installation, ou intégré dans des applications comme Upscayl, ComfyUI et AUTOMATIC1111 WebUI.' },
-          { type: 'plain-terms', text: 'Real-ESRGAN prend une photo floue ou basse résolution et produit une version plus grande et plus nette — le même travail qu\'un upscaler cloud payant comme Topaz Gigapixel AI, sauf que le modèle tourne sur votre propre GPU (ou CPU) et ne quitte jamais votre machine.' },
+          { type: 'one-sentence', text: 'Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) qui agrandit les images et restaure les détails sur du matériel local, disponible en outil Python, en exécutable sans installation, ou intégré dans des applications comme Upscayl et AUTOMATIC1111 WebUI, avec des fichiers de poids que ComfyUI peut charger.' },
+          { type: 'plain-terms', text: 'Real-ESRGAN prend une photo floue ou basse résolution et produit une version plus grande et plus nette — le même type de travail qu\'un upscaler payant comme Topaz Gigapixel AI, mais gratuit et open source. Il tourne sur votre propre GPU (ou CPU).' },
         ],
         items: [
           'Licence BSD 3-Clause — gratuite pour usage personnel et commercial, code source entièrement ouvert',
           'Fonctionne entièrement en local : aucun compte, aucun frais par image, aucune connexion internet requise après le téléchargement',
           'Deux voies d\'installation : un paquet Python pour les développeurs, ou un exécutable autonome NCNN-Vulkan sans configuration Python ni CUDA',
           'Fournit des variantes de modèles génériques (RealESRGAN_x4plus), optimisées pour l\'anime (RealESRGAN_x4plus_anime_6B) et de restauration de visage (intégration GFPGAN)',
-          'Alimente la fonction d\'agrandissement dans Upscayl, les nœuds d\'agrandissement de ComfyUI et l\'onglet Extras d\'AUTOMATIC1111 WebUI — la plupart des utilisateurs ne touchent jamais la ligne de commande',
+          'Alimente la fonction d\'agrandissement dans Upscayl et l\'onglet Extras d\'AUTOMATIC1111 WebUI, et ses fichiers de poids se chargent dans ComfyUI — la plupart des utilisateurs ne touchent jamais la ligne de commande',
           'Fonctionne sur GPU Intel, AMD et Nvidia grâce à l\'exécutable basé sur Vulkan (Windows, Linux, macOS) ; le paquet Python exige PyTorch 1.7 ou plus récent',
         ],
         callouts: [
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Option A : paquet Python (développeurs)',
-            content: 'Cette voie donne un accès complet aux options en ligne de commande (taille de tuile, force de débruitage, amélioration des visages, format de sortie) et constitue le même moteur que ComfyUI et AUTOMATIC1111 WebUI appellent en interne.',
+            content: 'Cette voie donne un accès complet aux options en ligne de commande (taille de tuile, force de débruitage, amélioration des visages, format de sortie).',
           },
           {
             title: 'Option B : exécutable NCNN-Vulkan (sans Python)',
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Vous voulez agrandir des photos, des images numérisées ou d\'anciens fichiers basse résolution gratuitement, sans compte ni abonnement',
               'Vous travaillez avec de l\'art anime ou de l\'illustration et avez besoin d\'un modèle spécifiquement entraîné pour éviter le lissage excessif du trait',
-              'Vous utilisez déjà ComfyUI ou AUTOMATIC1111 WebUI et voulez une étape d\'agrandissement intégrée dans un pipeline de génération existant',
+              'Vous utilisez déjà ComfyUI ou AUTOMATIC1111 WebUI et voulez une étape d\'agrandissement dans un pipeline de génération existant',
               'Vous voulez une interface graphique sans toucher un terminal — installez plutôt Upscayl, qui regroupe les modèles Real-ESRGAN derrière une interface glisser-déposer',
             ],
           },
@@ -735,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Real-ESRGAN',
     title: 'Real-ESRGAN: análisis del upscaler de imágenes IA gratuito y local',
     seoTitle: 'Real-ESRGAN: upscaler de IA gratuito y local',
-    intro: 'Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) que amplía imágenes y restaura detalles totalmente en tu propio hardware, sin suscripción y sin subir nada a un servicio en la nube. Se distribuye como paquete de Python, como ejecutable independiente sin necesidad de configurar drivers de GPU, y es el modelo detrás del botón de ampliar en herramientas como Upscayl y ComfyUI.',
+    intro: 'Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) que amplía imágenes y restaura detalles totalmente en tu propio hardware, sin suscripción y sin subir nada a un servicio en la nube. Se distribuye como paquete de Python, como ejecutable independiente sin necesidad de configurar drivers de GPU, y es el modelo detrás del botón de ampliar en herramientas como Upscayl, con archivos de pesos que ComfyUI puede cargar.',
     metaDescription: 'Real-ESRGAN amplía imágenes localmente y gratis bajo licencia BSD 3-Clause. Comparativa con Upscayl, waifu2x y Topaz Gigapixel, con los pasos exactos de instalación.',
     readTime: '9 min de lectura',
     targetKeywords: [
@@ -746,7 +746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modelo anime Real-ESRGAN',
       'licencia Real-ESRGAN',
     ],
-    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 6 de agosto de 2024: Real-ESRGAN lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) de Tencent ARC Lab que amplía fotos y restaura detalles totalmente en hardware local — mediante una herramienta de línea de comandos en Python, un ejecutable NCNN-Vulkan sin instalación, o integrado directamente en ComfyUI, AUTOMATIC1111 WebUI y la app independiente Upscayl. Incluye modelos genéricos, específicos para anime y de restauración facial, funciona mediante Vulkan en GPU Intel, AMD y Nvidia, y no requiere cuenta, suscripción ni conexión a internet.',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 6 de agosto de 2024: Real-ESRGAN lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) de Tencent ARC Lab que amplía fotos y restaura detalles totalmente en hardware local — mediante una herramienta de línea de comandos en Python, un ejecutable NCNN-Vulkan sin instalación, como ampliador integrado en AUTOMATIC1111 WebUI y la app independiente Upscayl, o como archivo de pesos que ComfyUI puede cargar. Incluye modelos genéricos, específicos para anime y de restauración facial, funciona mediante Vulkan en GPU Intel, AMD y Nvidia, y no requiere cuenta, suscripción ni conexión a internet.',
     quickAnswerTop: {
       es: {
         question: '¿Se sigue manteniendo Real-ESRGAN, y es realmente gratuito?',
@@ -755,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licencia: BSD 3-Clause — el uso comercial está permitido si conservas el aviso de copyright, las condiciones de la licencia y el descargo de responsabilidad',
           'Funciona 100% en local — sin cuenta, sin subir archivos, sin coste por imagen',
           'Dos formas de usarlo: paquete de Python (inference_realesrgan.py) o un ejecutable independiente NCNN-Vulkan sin configurar Python/CUDA',
-          'Integrado en ComfyUI, AUTOMATIC1111 WebUI (pestaña Extras) y la app GUI dedicada Upscayl',
+          'Integrado en AUTOMATIC1111 WebUI (pestaña Extras) y la app GUI dedicada Upscayl; ComfyUI puede cargar sus archivos de pesos',
           'Incluye variantes de modelo genéricas, optimizadas para anime y de restauración facial (GFPGAN)',
         ],
         updatedDate: '2026-12',
@@ -778,15 +778,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumen — Real-ESRGAN en 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) que amplía imágenes y restaura detalles en hardware local, disponible como herramienta de Python, como ejecutable sin instalación, o integrado en apps como Upscayl, ComfyUI y AUTOMATIC1111 WebUI.' },
-          { type: 'plain-terms', text: 'Real-ESRGAN toma una foto borrosa o de baja resolución y genera una versión más grande y nítida — la misma tarea que un upscaler de pago en la nube como Topaz Gigapixel AI, solo que el modelo corre en tu propia GPU (o CPU) y nunca sale de tu equipo.' },
+          { type: 'one-sentence', text: 'Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) que amplía imágenes y restaura detalles en hardware local, disponible como herramienta de Python, como ejecutable sin instalación, o integrado en apps como Upscayl y AUTOMATIC1111 WebUI, con archivos de pesos que ComfyUI puede cargar.' },
+          { type: 'plain-terms', text: 'Real-ESRGAN toma una foto borrosa o de baja resolución y genera una versión más grande y nítida — el mismo tipo de tarea que un upscaler de pago como Topaz Gigapixel AI, pero gratuito y de código abierto. Se ejecuta en tu propia GPU (o CPU).' },
         ],
         items: [
           'Licencia BSD 3-Clause — gratuita para uso personal y comercial, código fuente totalmente abierto',
           'Funciona completamente en local: sin cuenta, sin coste por imagen, sin necesidad de conexión a internet tras la descarga',
           'Dos vías de instalación: un paquete de Python para desarrolladores, o un ejecutable independiente NCNN-Vulkan sin configurar Python ni CUDA',
           'Incluye modelos genéricos (RealESRGAN_x4plus), optimizados para anime (RealESRGAN_x4plus_anime_6B) y de restauración facial (integración con GFPGAN)',
-          'Impulsa la función de ampliar en Upscayl, los nodos de ampliación de ComfyUI y la pestaña Extras de AUTOMATIC1111 WebUI — la mayoría de usuarios nunca toca la línea de comandos',
+          'Impulsa la función de ampliar en Upscayl y la pestaña Extras de AUTOMATIC1111 WebUI, y sus archivos de pesos se cargan en ComfyUI — la mayoría de usuarios nunca toca la línea de comandos',
           'Funciona en GPU Intel, AMD y Nvidia mediante el ejecutable basado en Vulkan (Windows, Linux, macOS); el paquete de Python requiere PyTorch 1.7 o superior',
         ],
         callouts: [
@@ -845,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Opción A: paquete de Python (desarrolladores)',
-            content: 'Esta vía da acceso completo a las opciones de línea de comandos (tamaño de tile, fuerza de denoise, mejora facial, formato de salida) y es el mismo backend que llaman internamente ComfyUI y AUTOMATIC1111 WebUI.',
+            content: 'Esta vía da acceso completo a las opciones de línea de comandos (tamaño de tile, fuerza de denoise, mejora facial, formato de salida).',
           },
           {
             title: 'Opción B: ejecutable NCNN-Vulkan (sin necesidad de Python)',
@@ -875,7 +875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Quieres ampliar fotos, imágenes escaneadas o archivos antiguos de baja resolución gratis, sin cuenta ni suscripción',
               'Trabajas con arte anime o ilustración y necesitas un modelo entrenado específicamente para evitar el suavizado excesivo del line art',
-              'Ya usas ComfyUI o AUTOMATIC1111 WebUI y quieres un paso de ampliación integrado en un pipeline de generación existente',
+              'Ya usas ComfyUI o AUTOMATIC1111 WebUI y quieres un paso de ampliación en un pipeline de generación existente',
               'Quieres una GUI sin tocar una terminal — instala en su lugar Upscayl, que integra los modelos de Real-ESRGAN tras una interfaz de arrastrar y soltar',
             ],
           },
@@ -975,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Real-ESRGAN',
     title: 'Real-ESRGAN: análise do upscaler de imagens IA gratuito e local',
     seoTitle: 'Real-ESRGAN: upscaler de IA gratuito e local',
-    intro: 'Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) que amplia imagens e restaura detalhes totalmente no seu próprio hardware, sem assinatura e sem enviar nada para um serviço na nuvem. É distribuído como pacote Python, como executável independente sem necessidade de configurar drivers de GPU, e é o modelo por trás do botão de ampliar em ferramentas como Upscayl e ComfyUI.',
+    intro: 'Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) que amplia imagens e restaura detalhes totalmente no seu próprio hardware, sem assinatura e sem enviar nada para um serviço na nuvem. É distribuído como pacote Python, como executável independente sem necessidade de configurar drivers de GPU, e é o modelo por trás do botão de ampliar em ferramentas como Upscayl, com arquivos de pesos que o ComfyUI consegue carregar.',
     metaDescription: 'Real-ESRGAN amplia imagens localmente e de graça sob licença BSD 3-Clause. Comparação com Upscayl, waifu2x e Topaz Gigapixel, com os passos exatos de instalação.',
     readTime: '9 min de leitura',
     targetKeywords: [
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modelo anime Real-ESRGAN',
       'licença Real-ESRGAN',
     ],
-    leadAnswerBlock: '⚠️ **Sem atualizações desde 6 de agosto de 2024: o Real-ESRGAN está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) do Tencent ARC Lab que amplia fotos e restaura detalhes totalmente em hardware local — por meio de uma ferramenta de linha de comando em Python, um executável NCNN-Vulkan sem instalação, ou integrado diretamente no ComfyUI, AUTOMATIC1111 WebUI e no aplicativo independente Upscayl. Inclui modelos genéricos, específicos para anime e de restauração facial, funciona via Vulkan em GPUs Intel, AMD e Nvidia, e não exige conta, assinatura nem conexão com a internet.',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 6 de agosto de 2024: o Real-ESRGAN está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) do Tencent ARC Lab que amplia fotos e restaura detalhes totalmente em hardware local — por meio de uma ferramenta de linha de comando em Python, um executável NCNN-Vulkan sem instalação, como ampliador integrado no AUTOMATIC1111 WebUI e no aplicativo independente Upscayl, ou como arquivo de pesos que o ComfyUI consegue carregar. Inclui modelos genéricos, específicos para anime e de restauração facial, funciona via Vulkan em GPUs Intel, AMD e Nvidia, e não exige conta, assinatura nem conexão com a internet.',
     quickAnswerTop: {
       pt: {
         question: 'O Real-ESRGAN ainda é mantido, e é realmente gratuito?',
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licença: BSD 3-Clause — o uso comercial é permitido se você mantiver o aviso de copyright, as condições da licença e o aviso de isenção de responsabilidade',
           'Roda 100% localmente — sem conta, sem upload, sem custo por imagem',
           'Duas formas de usar: pacote Python (inference_realesrgan.py) ou um executável independente NCNN-Vulkan sem configurar Python/CUDA',
-          'Integrado no ComfyUI, AUTOMATIC1111 WebUI (aba Extras) e no app GUI dedicado Upscayl',
+          'Integrado no AUTOMATIC1111 WebUI (aba Extras) e no app GUI dedicado Upscayl; o ComfyUI consegue carregar seus arquivos de pesos',
           'Inclui variantes de modelo genéricas, otimizadas para anime e de restauração facial (GFPGAN)',
         ],
         updatedDate: '2026-12',
@@ -1018,15 +1018,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumo — Real-ESRGAN em 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) que amplia imagens e restaura detalhes em hardware local, disponível como ferramenta Python, como executável sem instalação, ou integrado em apps como Upscayl, ComfyUI e AUTOMATIC1111 WebUI.' },
-          { type: 'plain-terms', text: 'O Real-ESRGAN recebe uma foto embaçada ou de baixa resolução e gera uma versão maior e mais nítida — a mesma tarefa de um upscaler pago na nuvem como o Topaz Gigapixel AI, só que o modelo roda na sua própria GPU (ou CPU) e nunca sai da sua máquina.' },
+          { type: 'one-sentence', text: 'Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) que amplia imagens e restaura detalhes em hardware local, disponível como ferramenta Python, como executável sem instalação, ou integrado em apps como Upscayl e AUTOMATIC1111 WebUI, com arquivos de pesos que o ComfyUI consegue carregar.' },
+          { type: 'plain-terms', text: 'O Real-ESRGAN recebe uma foto embaçada ou de baixa resolução e gera uma versão maior e mais nítida — o mesmo tipo de tarefa de um upscaler pago como o Topaz Gigapixel AI, mas gratuito e de código aberto. Roda na sua própria GPU (ou CPU).' },
         ],
         items: [
           'Licença BSD 3-Clause — gratuita para uso pessoal e comercial, código-fonte totalmente aberto',
           'Roda inteiramente em local: sem conta, sem custo por imagem, sem necessidade de conexão com a internet após o download',
           'Dois caminhos de instalação: um pacote Python para desenvolvedores, ou um executável independente NCNN-Vulkan sem configurar Python nem CUDA',
           'Inclui modelos genéricos (RealESRGAN_x4plus), otimizados para anime (RealESRGAN_x4plus_anime_6B) e de restauração facial (integração com GFPGAN)',
-          'Alimenta a função de ampliar no Upscayl, os nós de ampliação do ComfyUI e a aba Extras do AUTOMATIC1111 WebUI — a maioria dos usuários nunca toca na linha de comando',
+          'Alimenta a função de ampliar no Upscayl e a aba Extras do AUTOMATIC1111 WebUI, e seus arquivos de pesos podem ser carregados no ComfyUI — a maioria dos usuários nunca toca na linha de comando',
           'Funciona em GPUs Intel, AMD e Nvidia por meio do executável baseado em Vulkan (Windows, Linux, macOS); o pacote Python exige PyTorch 1.7 ou superior',
         ],
         callouts: [
@@ -1085,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Opção A: pacote Python (desenvolvedores)',
-            content: 'Esse caminho dá acesso completo às opções de linha de comando (tamanho de tile, força de denoise, melhoria facial, formato de saída) e é o mesmo backend que ComfyUI e AUTOMATIC1111 WebUI chamam internamente.',
+            content: 'Esse caminho dá acesso completo às opções de linha de comando (tamanho de tile, força de denoise, melhoria facial, formato de saída).',
           },
           {
             title: 'Opção B: executável NCNN-Vulkan (sem necessidade de Python)',
@@ -1115,7 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Você quer ampliar fotos, imagens escaneadas ou arquivos antigos de baixa resolução de graça, sem conta ou assinatura',
               'Você trabalha com arte anime ou ilustração e precisa de um modelo treinado especificamente para evitar o excesso de suavização do line art',
-              'Você já usa ComfyUI ou AUTOMATIC1111 WebUI e quer uma etapa de ampliação integrada a um pipeline de geração existente',
+              'Você já usa ComfyUI ou AUTOMATIC1111 WebUI e quer uma etapa de ampliação em um pipeline de geração existente',
               'Você quer uma GUI sem tocar em terminal — instale o Upscayl, que empacota os modelos do Real-ESRGAN atrás de uma interface de arrastar e soltar',
             ],
           },
@@ -1215,7 +1215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Real-ESRGAN',
     title: 'Real-ESRGANレビュー：無料・ローカルAI画像アップスケーラー',
     seoTitle: 'Real-ESRGANレビュー：無料ローカルAIアップスケーラー',
-    intro: 'Real-ESRGANは無料でオープンソース（BSD 3-Clause）のAIアップスケーラーで、サブスクリプションなし、クラウドへのアップロードなしで、自分のハードウェア上だけで画像を拡大し詳細を復元します。Pythonパッケージ、GPUドライバー設定不要のスタンドアロン実行ファイル、そしてUpscaylやComfyUIといったツールのアップスケールボタンの裏側で動くモデルとして提供されています。',
+    intro: 'Real-ESRGANは無料でオープンソース（BSD 3-Clause）のAIアップスケーラーで、サブスクリプションなし、クラウドへのアップロードなしで、自分のハードウェア上だけで画像を拡大し詳細を復元します。Pythonパッケージ、GPUドライバー設定不要のスタンドアロン実行ファイル、そしてUpscaylなどのツールのアップスケールボタンの裏側で動くモデルとして提供されており、重みファイルはComfyUIでも読み込めます。',
     metaDescription: 'Real-ESRGANはBSD 3-Clauseライセンスの下、無料でローカルに画像をアップスケールします。Upscayl、waifu2x、Topaz Gigapixelとの比較と正確なインストール手順を掲載。',
     readTime: '9分で読めます',
     targetKeywords: [
@@ -1226,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN アニメモデル',
       'Real-ESRGAN ライセンス',
     ],
-    leadAnswerBlock: '⚠️ **2024年8月6日以降更新がありません。Real-ESRGANは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** Real-ESRGANはTencent ARC Lab発の無料・オープンソース（BSD 3-Clause）AI画像アップスケーラーで、Pythonコマンドラインツール、インストール不要のNCNN-Vulkan実行ファイル、またはComfyUI・AUTOMATIC1111 WebUI・スタンドアロンアプリUpscaylへの組み込みという形で、写真の拡大と詳細復元をローカルハードウェア上だけで実行します。汎用モデル、アニメ専用モデル、顔復元モデルを備え、VulkanによりIntel・AMD・NvidiaのGPUで動作し、アカウント・サブスクリプション・インターネット接続は不要です。',
+    leadAnswerBlock: '⚠️ **2024年8月6日以降更新がありません。Real-ESRGANは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** Real-ESRGANはTencent ARC Lab発の無料・オープンソース（BSD 3-Clause）AI画像アップスケーラーで、Pythonコマンドラインツール、インストール不要のNCNN-Vulkan実行ファイル、AUTOMATIC1111 WebUIやスタンドアロンアプリUpscaylへの組み込み、あるいはComfyUIで読み込める重みファイルという形で、写真の拡大と詳細復元をローカルハードウェア上だけで実行します。汎用モデル、アニメ専用モデル、顔復元モデルを備え、VulkanによりIntel・AMD・NvidiaのGPUで動作し、アカウント・サブスクリプション・インターネット接続は不要です。',
     quickAnswerTop: {
       ja: {
         question: 'Real-ESRGANは今もメンテナンスされていますか？本当に無料ですか？',
@@ -1235,7 +1235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ライセンス：BSD 3-Clause — 著作権表示・ライセンス条件・免責事項を保持すれば商用利用できます',
           '完全ローカルで動作 — アカウント不要、アップロード不要、画像ごとの費用なし',
           '2つの実行方法：Pythonパッケージ（inference_realesrgan.py）、またはPython/CUDA設定不要のスタンドアロンNCNN-Vulkan実行ファイル',
-          'ComfyUI、AUTOMATIC1111 WebUI（Extrasタブ）、専用GUIアプリUpscaylに組み込み済み',
+          'AUTOMATIC1111 WebUI（Extrasタブ）と専用GUIアプリUpscaylに組み込み済み。ComfyUIでは重みファイルを読み込んで利用可能',
           '汎用・アニメ最適化・顔復元（GFPGAN）のモデルバリエーションを同梱',
         ],
         updatedDate: '2026-12',
@@ -1258,15 +1258,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR — 2026年のReal-ESRGAN',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Real-ESRGANは無料・オープンソース（BSD 3-Clause）のAI画像アップスケーラーで、ローカルハードウェア上で画像を拡大し詳細を復元します。Pythonツール、インストール不要の実行ファイル、またはUpscayl・ComfyUI・AUTOMATIC1111 WebUIなどのアプリへの組み込みとして利用できます。' },
-          { type: 'plain-terms', text: 'Real-ESRGANにぼやけた低解像度の写真を渡すと、より大きく鮮明なバージョンが出力されます — Topaz Gigapixel AIのような有料クラウドアップスケーラーと同じ仕事を、モデルが自分のGPU（またはCPU）上で動作し、データが一切自分のマシンから出ない形で行います。' },
+          { type: 'one-sentence', text: 'Real-ESRGANは無料・オープンソース（BSD 3-Clause）のAI画像アップスケーラーで、ローカルハードウェア上で画像を拡大し詳細を復元します。Pythonツール、インストール不要の実行ファイル、またはUpscaylやAUTOMATIC1111 WebUIなどのアプリへの組み込みとして利用でき、重みファイルはComfyUIでも読み込めます。' },
+          { type: 'plain-terms', text: 'Real-ESRGANにぼやけた低解像度の写真を渡すと、より大きく鮮明なバージョンが出力されます。Topaz Gigapixel AIのような有料アップスケーラーと同じ種類の仕事ですが、こちらは無料のオープンソースです。自分のGPU（またはCPU）上で動作します。' },
         ],
         items: [
           'BSD 3-Clauseライセンス — 個人利用・商用利用ともに無料、ソースコードは完全に公開',
           '完全にローカルで動作：アカウント不要、画像ごとの費用なし、ダウンロード後はインターネット接続不要',
           '2つのインストール経路：開発者向けのPythonパッケージ、またはPython・CUDA設定不要のスタンドアロンNCNN-Vulkan実行ファイル',
           '汎用（RealESRGAN_x4plus）、アニメ最適化（RealESRGAN_x4plus_anime_6B）、顔復元（GFPGAN統合）のモデルバリエーションを同梱',
-          'Upscaylのアップスケール機能、ComfyUIのアップスケールノード、AUTOMATIC1111 WebUIのExtrasタブを支えている — ほとんどのユーザーはコマンドラインに触れることがない',
+          'UpscaylのアップスケールやAUTOMATIC1111 WebUIのExtrasタブを支えており、重みファイルはComfyUIでも読み込める — ほとんどのユーザーはコマンドラインに触れることがない',
           'Vulkanベースの実行ファイルによりIntel・AMD・NvidiaのGPUで動作します（Windows、Linux、macOS）。Pythonパッケージにはバージョン1.7以降のPyTorchが必要です',
         ],
         callouts: [
@@ -1325,7 +1325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'オプションA：Pythonパッケージ（開発者向け）',
-            content: 'この方法ではコマンドラインオプション（タイルサイズ、ノイズ除去強度、顔の強化、出力形式）へのフルアクセスが可能で、ComfyUIやAUTOMATIC1111 WebUIが内部で呼び出しているのと同じバックエンドです。',
+            content: 'この方法ではコマンドラインオプション（タイルサイズ、ノイズ除去強度、顔の強化、出力形式）へのフルアクセスが可能です。',
           },
           {
             title: 'オプションB：NCNN-Vulkan実行ファイル（Python不要）',
@@ -1355,7 +1355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'アカウントやサブスクリプションなしで、写真・スキャン画像・古い低解像度ファイルを無料でアップスケールしたい',
               'アニメやイラスト画を扱っており、線画の過度な平滑化を避けるために特化して学習されたモデルが必要',
-              'すでにComfyUIやAUTOMATIC1111 WebUIを使っており、既存の生成パイプラインに組み込みのアップスケールステップが欲しい',
+              'すでにComfyUIやAUTOMATIC1111 WebUIを使っており、既存の生成パイプラインにアップスケールステップが欲しい',
               'ターミナルに触れずにGUIを使いたい — その場合はReal-ESRGANのモデルをドラッグ&ドロップインターフェースにまとめたUpscaylを代わりにインストールする',
             ],
           },
@@ -1455,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Real-ESRGAN',
     title: 'Real-ESRGAN评测：免费本地AI图像放大工具',
     seoTitle: 'Real-ESRGAN评测：免费本地AI放大工具',
-    intro: 'Real-ESRGAN是一款免费、开源（BSD 3-Clause）的AI图像放大工具，完全在你自己的硬件上放大图像并修复细节，无需订阅，也无需上传到云端服务。它以Python包、无需配置GPU驱动的独立可执行文件形式提供，也是Upscayl、ComfyUI等工具"放大"按钮背后所用的模型。',
+    intro: 'Real-ESRGAN是一款免费、开源（BSD 3-Clause）的AI图像放大工具，完全在你自己的硬件上放大图像并修复细节，无需订阅，也无需上传到云端服务。它以Python包、无需配置GPU驱动的独立可执行文件形式提供，也是Upscayl等工具"放大"按钮背后所用的模型，其权重文件还可由ComfyUI加载。',
     metaDescription: 'Real-ESRGAN在BSD 3-Clause许可下免费本地放大图像。对比Upscayl、waifu2x和Topaz Gigapixel，附精确安装步骤。',
     readTime: '9分钟阅读',
     targetKeywords: [
@@ -1466,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN动漫模型',
       'Real-ESRGAN许可证',
     ],
-    leadAnswerBlock: '⚠️ **自 2024年8月6日 以来没有更新：Real-ESRGAN 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** Real-ESRGAN是腾讯ARC实验室推出的免费开源（BSD 3-Clause）AI图像放大工具，完全在本地硬件上放大照片并修复细节——可通过Python命令行工具、无需安装的NCNN-Vulkan可执行文件运行，也可直接集成在ComfyUI、AUTOMATIC1111 WebUI以及独立应用Upscayl中。它内置通用、动漫专用和人脸修复模型，通过Vulkan支持Intel、AMD和Nvidia GPU，无需账号、订阅或联网即可使用。',
+    leadAnswerBlock: '⚠️ **自 2024年8月6日 以来没有更新：Real-ESRGAN 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** Real-ESRGAN是腾讯ARC实验室推出的免费开源（BSD 3-Clause）AI图像放大工具，完全在本地硬件上放大照片并修复细节——可通过Python命令行工具、无需安装的NCNN-Vulkan可执行文件运行，或使用AUTOMATIC1111 WebUI和独立应用Upscayl中的内置放大功能，其权重文件还可由ComfyUI加载。它内置通用、动漫专用和人脸修复模型，通过Vulkan支持Intel、AMD和Nvidia GPU，无需账号、订阅或联网即可使用。',
     quickAnswerTop: {
       zh: {
         question: 'Real-ESRGAN还在维护吗？真的免费吗？',
@@ -1475,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '许可证：BSD 3-Clause — 保留版权声明、许可条件和免责声明即可商用',
           '完全本地运行 — 无需账号、无需上传、每张图像无任何费用',
           '两种运行方式：Python包（inference_realesrgan.py），或无需配置Python/CUDA的独立NCNN-Vulkan可执行文件',
-          '已集成在ComfyUI、AUTOMATIC1111 WebUI（Extras标签页）和专用GUI应用Upscayl中',
+          '已集成在AUTOMATIC1111 WebUI（Extras标签页）和专用GUI应用Upscayl中；ComfyUI可加载其权重文件',
           '内置通用、动漫优化和人脸修复（GFPGAN）模型变体',
         ],
         updatedDate: '2026-12',
@@ -1498,15 +1498,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '摘要 — 2026年的Real-ESRGAN',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Real-ESRGAN是一款免费开源（BSD 3-Clause）的AI图像放大工具，可在本地硬件上放大图像并修复细节，提供Python工具、无需安装的可执行文件，或集成在Upscayl、ComfyUI、AUTOMATIC1111 WebUI等应用中。' },
-          { type: 'plain-terms', text: '将一张模糊或低分辨率的照片交给Real-ESRGAN，它会输出一个更大、更清晰的版本——与Topaz Gigapixel AI等付费云端放大工具做的是同一件事，只是模型运行在你自己的GPU（或CPU）上，数据永远不会离开你的机器。' },
+          { type: 'one-sentence', text: 'Real-ESRGAN是一款免费开源（BSD 3-Clause）的AI图像放大工具，可在本地硬件上放大图像并修复细节，提供Python工具、无需安装的可执行文件，或集成在Upscayl、AUTOMATIC1111 WebUI等应用中，其权重文件还可由ComfyUI加载。' },
+          { type: 'plain-terms', text: '将一张模糊或低分辨率的照片交给Real-ESRGAN，它会输出一个更大、更清晰的版本——与Topaz Gigapixel AI等付费放大工具做的是同一类事情，区别在于它免费、开源。它运行在你自己的GPU（或CPU）上。' },
         ],
         items: [
           'BSD 3-Clause许可证 — 个人和商业使用均免费，源代码完全开放',
           '完全本地运行：无需账号，每张图像无费用，下载后无需联网',
           '两种安装方式：面向开发者的Python包，或无需配置Python或CUDA的独立NCNN-Vulkan可执行文件',
           '内置通用（RealESRGAN_x4plus）、动漫优化（RealESRGAN_x4plus_anime_6B）和人脸修复（集成GFPGAN）模型变体',
-          '驱动Upscayl的放大功能、ComfyUI的放大节点以及AUTOMATIC1111 WebUI的Extras标签页 — 大多数用户从不接触命令行',
+          '驱动Upscayl的放大功能和AUTOMATIC1111 WebUI的Extras标签页，权重文件也可在ComfyUI中加载 — 大多数用户从不接触命令行',
           '通过基于Vulkan的可执行文件在Intel、AMD和Nvidia GPU上运行（Windows、Linux、macOS）；Python包需要PyTorch 1.7或更高版本',
         ],
         callouts: [
@@ -1565,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '方式A：Python包（开发者）',
-            content: '这种方式可完全访问命令行选项（分块大小、降噪强度、人脸增强、输出格式），也是ComfyUI和AUTOMATIC1111 WebUI内部调用的同一后端。',
+            content: '这种方式可完全访问命令行选项（分块大小、降噪强度、人脸增强、输出格式）。',
           },
           {
             title: '方式B：NCNN-Vulkan可执行文件（无需Python）',
@@ -1595,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               '你想免费放大照片、扫描图像或旧的低分辨率文件，无需账号或订阅',
               '你从事动漫或插画创作，需要专门训练以避免线稿过度平滑的模型',
-              '你已经在使用ComfyUI或AUTOMATIC1111 WebUI，想在现有生成流程中加入内置的放大步骤',
+              '你已经在使用ComfyUI或AUTOMATIC1111 WebUI，想在现有生成流程中加入放大步骤',
               '你想要一个无需接触终端的GUI——改为安装Upscayl，它将Real-ESRGAN模型封装在拖放式界面之后',
             ],
           },
@@ -1695,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Real-ESRGAN',
     title: 'مراجعة Real-ESRGAN: أداة تكبير صور بالذكاء الاصطناعي مجانية ومحلية',
     seoTitle: 'مراجعة Real-ESRGAN: أداة تكبير محلية مجانية',
-    intro: 'Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) تُكبّر الصور وتستعيد التفاصيل بالكامل على جهازك الخاص، دون اشتراك ودون رفع أي شيء إلى خدمة سحابية. تتوفر كحزمة Python، وكملف تنفيذي مستقل لا يحتاج إلى إعداد تعريفات GPU، وهي النموذج الذي يعمل خلف زر التكبير في أدوات مثل Upscayl و ComfyUI.',
+    intro: 'Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) تُكبّر الصور وتستعيد التفاصيل بالكامل على جهازك الخاص، دون اشتراك ودون رفع أي شيء إلى خدمة سحابية. تتوفر كحزمة Python، وكملف تنفيذي مستقل لا يحتاج إلى إعداد تعريفات GPU، وهي النموذج الذي يعمل خلف زر التكبير في أدوات مثل Upscayl، ويمكن لـ ComfyUI تحميل ملفات أوزانها.',
     metaDescription: 'تُكبّر Real-ESRGAN الصور محلياً ومجاناً بموجب ترخيص BSD 3-Clause. مقارنة مع Upscayl و waifu2x و Topaz Gigapixel، مع خطوات التثبيت الدقيقة.',
     readTime: '9 دقائق قراءة',
     targetKeywords: [
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'نموذج أنمي Real-ESRGAN',
       'ترخيص Real-ESRGAN',
     ],
-    leadAnswerBlock: '⚠️ **لا تحديث منذ 6 أغسطس 2024: لم يشهد Real-ESRGAN أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) من Tencent ARC Lab تُكبّر الصور وتستعيد التفاصيل بالكامل على الجهاز المحلي — عبر أداة سطر أوامر بلغة Python، أو ملف تنفيذي NCNN-Vulkan لا يحتاج إلى تثبيت، أو مدمجة مباشرة في ComfyUI و AUTOMATIC1111 WebUI وتطبيق Upscayl المستقل. توفر نماذج عامة، ونماذج مخصصة للأنمي، ونماذج لترميم الوجوه، وتعمل عبر Vulkan على معالجات Intel و AMD و Nvidia، ولا تتطلب حساباً أو اشتراكاً أو اتصالاً بالإنترنت.',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 6 أغسطس 2024: لم يشهد Real-ESRGAN أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) من Tencent ARC Lab تُكبّر الصور وتستعيد التفاصيل بالكامل على الجهاز المحلي — عبر أداة سطر أوامر بلغة Python، أو ملف تنفيذي NCNN-Vulkan لا يحتاج إلى تثبيت، أو كأداة تكبير مدمجة في AUTOMATIC1111 WebUI وتطبيق Upscayl المستقل، أو كملف أوزان يمكن لـ ComfyUI تحميله. توفر نماذج عامة، ونماذج مخصصة للأنمي، ونماذج لترميم الوجوه، وتعمل عبر Vulkan على معالجات Intel و AMD و Nvidia، ولا تتطلب حساباً أو اشتراكاً أو اتصالاً بالإنترنت.',
     quickAnswerTop: {
       ar: {
         question: 'هل ما زالت Real-ESRGAN مدعومة، وهل هي مجانية فعلاً؟',
@@ -1715,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الترخيص: BSD 3-Clause — الاستخدام التجاري مسموح إذا أبقيت إشعار حقوق النشر وشروط الترخيص وإخلاء المسؤولية',
           'يعمل محلياً بنسبة 100% — دون حساب، دون رفع ملفات، دون تكلفة لكل صورة',
           'طريقتان للتشغيل: حزمة Python (inference_realesrgan.py)، أو ملف تنفيذي مستقل NCNN-Vulkan دون إعداد Python/CUDA',
-          'مدمجة في ComfyUI و AUTOMATIC1111 WebUI (تبويب Extras) وتطبيق Upscayl المخصص',
+          'مدمجة في AUTOMATIC1111 WebUI (تبويب Extras) وتطبيق Upscayl المخصص؛ ويمكن لـ ComfyUI تحميل ملفات أوزانها',
           'توفر نماذج عامة، ومُحسّنة للأنمي، ولترميم الوجوه (GFPGAN)',
         ],
         updatedDate: '2026-12',
@@ -1738,15 +1738,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخلاصة — Real-ESRGAN في 2026',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) تُكبّر الصور وتستعيد التفاصيل على الجهاز المحلي، متوفرة كأداة Python، أو ملف تنفيذي دون تثبيت، أو مدمجة في تطبيقات مثل Upscayl و ComfyUI و AUTOMATIC1111 WebUI.' },
-          { type: 'plain-terms', text: 'وجّه Real-ESRGAN نحو صورة ضبابية أو منخفضة الدقة، فينتج نسخة أكبر وأوضح — نفس مهمة أداة تكبير سحابية مدفوعة مثل Topaz Gigapixel AI، إلا أن النموذج يعمل على معالجك الخاص (أو المعالج المركزي) ولا يغادر جهازك أبداً.' },
+          { type: 'one-sentence', text: 'Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) تُكبّر الصور وتستعيد التفاصيل على الجهاز المحلي، متوفرة كأداة Python، أو ملف تنفيذي دون تثبيت، أو مدمجة في تطبيقات مثل Upscayl و AUTOMATIC1111 WebUI، ويمكن لـ ComfyUI تحميل ملفات أوزانها.' },
+          { type: 'plain-terms', text: 'وجّه Real-ESRGAN نحو صورة ضبابية أو منخفضة الدقة، فينتج نسخة أكبر وأوضح — وهي المهمة نفسها التي تؤديها أداة تكبير مدفوعة مثل Topaz Gigapixel AI، لكنه مجاني ومفتوح المصدر. وهو يعمل على معالج الرسوميات لديك (أو المعالج المركزي).' },
         ],
         items: [
           'ترخيص BSD 3-Clause — مجاني للاستخدام الشخصي والتجاري، والكود المصدري مفتوح بالكامل',
           'يعمل محلياً بالكامل: دون حساب، دون تكلفة لكل صورة، ودون حاجة لاتصال بالإنترنت بعد التنزيل',
           'طريقتان للتثبيت: حزمة Python للمطورين، أو ملف تنفيذي مستقل NCNN-Vulkan دون إعداد Python أو CUDA',
           'توفر نماذج عامة (RealESRGAN_x4plus)، ومُحسّنة للأنمي (RealESRGAN_x4plus_anime_6B)، ولترميم الوجوه (مدمجة مع GFPGAN)',
-          'تشغّل ميزة التكبير في Upscayl، وعُقد التكبير في ComfyUI، وتبويب Extras في AUTOMATIC1111 WebUI — معظم المستخدمين لا يلمسون سطر الأوامر إطلاقاً',
+          'تشغّل ميزة التكبير في Upscayl وتبويب Extras في AUTOMATIC1111 WebUI، ويمكن تحميل ملفات أوزانها في ComfyUI — معظم المستخدمين لا يلمسون سطر الأوامر إطلاقاً',
           'يعمل على معالجات Intel و AMD و Nvidia عبر الملف التنفيذي المعتمد على Vulkan (Windows وLinux وmacOS)؛ وتتطلب حزمة Python إصدار PyTorch 1.7 أو أحدث',
         ],
         callouts: [
@@ -1805,7 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'الخيار أ: حزمة Python (للمطورين)',
-            content: 'يمنح هذا المسار وصولاً كاملاً إلى خيارات سطر الأوامر (حجم البلاطة، قوة إزالة التشويش، تحسين الوجوه، صيغة الإخراج)، وهو نفس الواجهة الخلفية التي تستدعيها ComfyUI و AUTOMATIC1111 WebUI داخلياً.',
+            content: 'يمنح هذا المسار وصولاً كاملاً إلى خيارات سطر الأوامر (حجم البلاطة، قوة إزالة التشويش، تحسين الوجوه، صيغة الإخراج).',
           },
           {
             title: 'الخيار ب: الملف التنفيذي NCNN-Vulkan (دون حاجة إلى Python)',
@@ -1835,7 +1835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'أردت تكبير الصور، أو الصور الممسوحة ضوئياً، أو الملفات القديمة منخفضة الدقة مجاناً، دون حساب أو اشتراك',
               'تعمل مع فن الأنمي أو الرسوم التوضيحية وتحتاج نموذجاً مدرّباً تحديداً لتجنب الإفراط في تنعيم الرسم الخطي',
-              'تستخدم بالفعل ComfyUI أو AUTOMATIC1111 WebUI وتريد خطوة تكبير مدمجة في سلسلة توليد قائمة',
+              'تستخدم بالفعل ComfyUI أو AUTOMATIC1111 WebUI وتريد خطوة تكبير في سلسلة توليد قائمة',
               'تريد واجهة رسومية دون لمس الطرفية — ثبّت بدلاً من ذلك Upscayl، الذي يُضمّن نماذج Real-ESRGAN خلف واجهة سحب وإفلات',
             ],
           },
@@ -1935,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Real-ESRGAN',
     title: 'Real-ESRGAN 리뷰: 무료 로컬 AI 이미지 업스케일러',
     seoTitle: 'Real-ESRGAN 리뷰: 무료 로컬 AI 업스케일러',
-    intro: 'Real-ESRGAN은 무료 오픈소스(BSD 3-Clause) AI 업스케일러로, 구독이나 클라우드 업로드 없이 자신의 하드웨어에서 완전히 이미지를 확대하고 디테일을 복원합니다. Python 패키지, GPU 드라이버 설정이 필요 없는 독립 실행 파일, 그리고 Upscayl과 ComfyUI 같은 도구의 업스케일 버튼 뒤에서 동작하는 모델로 제공됩니다.',
+    intro: 'Real-ESRGAN은 무료 오픈소스(BSD 3-Clause) AI 업스케일러로, 구독이나 클라우드 업로드 없이 자신의 하드웨어에서 완전히 이미지를 확대하고 디테일을 복원합니다. Python 패키지, GPU 드라이버 설정이 필요 없는 독립 실행 파일, 그리고 Upscayl 같은 도구의 업스케일 버튼 뒤에서 동작하는 모델로 제공되며, 가중치 파일은 ComfyUI에서도 불러올 수 있습니다.',
     metaDescription: 'Real-ESRGAN은 BSD 3-Clause 라이선스로 무료로 로컬에서 이미지를 업스케일합니다. Upscayl, waifu2x, Topaz Gigapixel과 비교하고 정확한 설치 단계를 확인하세요.',
     readTime: '9분 소요',
     targetKeywords: [
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN 애니메 모델',
       'Real-ESRGAN 라이선스',
     ],
-    leadAnswerBlock: '⚠️ **2024년 8월 6일 이후 업데이트가 없습니다. Real-ESRGAN은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** Real-ESRGAN은 Tencent ARC Lab이 만든 무료 오픈소스(BSD 3-Clause) AI 이미지 업스케일러로, Python 명령줄 도구, 설치가 필요 없는 NCNN-Vulkan 실행 파일, 또는 ComfyUI, AUTOMATIC1111 WebUI, 독립 앱 Upscayl에 직접 통합된 형태로 사진을 확대하고 디테일을 로컬 하드웨어에서 완전히 복원합니다. 범용, 애니메 전용, 얼굴 복원 모델을 제공하며 Vulkan을 통해 Intel, AMD, Nvidia GPU에서 동작하고 계정, 구독, 인터넷 연결이 필요 없습니다.',
+    leadAnswerBlock: '⚠️ **2024년 8월 6일 이후 업데이트가 없습니다. Real-ESRGAN은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** Real-ESRGAN은 Tencent ARC Lab이 만든 무료 오픈소스(BSD 3-Clause) AI 이미지 업스케일러로, Python 명령줄 도구, 설치가 필요 없는 NCNN-Vulkan 실행 파일, AUTOMATIC1111 WebUI와 독립 앱 Upscayl에 내장된 업스케일러, 또는 ComfyUI에서 불러올 수 있는 가중치 파일 형태로 사진을 확대하고 디테일을 로컬 하드웨어에서 완전히 복원합니다. 범용, 애니메 전용, 얼굴 복원 모델을 제공하며 Vulkan을 통해 Intel, AMD, Nvidia GPU에서 동작하고 계정, 구독, 인터넷 연결이 필요 없습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Real-ESRGAN은 아직 유지보수되고 있나요? 정말 무료인가요?',
@@ -1955,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '라이선스: BSD 3-Clause — 저작권 고지, 라이선스 조건, 면책 조항을 유지하면 상업적 이용이 가능합니다',
           '100% 로컬에서 실행 — 계정 불필요, 업로드 불필요, 이미지당 비용 없음',
           '두 가지 실행 방법: Python 패키지(inference_realesrgan.py) 또는 Python/CUDA 설정이 필요 없는 독립 NCNN-Vulkan 실행 파일',
-          'ComfyUI, AUTOMATIC1111 WebUI(Extras 탭), 전용 GUI 앱 Upscayl에 내장됨',
+          'AUTOMATIC1111 WebUI(Extras 탭)와 전용 GUI 앱 Upscayl에 내장됨. ComfyUI는 가중치 파일을 불러올 수 있음',
           '범용, 애니메 최적화, 얼굴 복원(GFPGAN) 모델 변형 제공',
         ],
         updatedDate: '2026-12',
@@ -1978,15 +1978,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '요약 — 2026년의 Real-ESRGAN',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Real-ESRGAN은 무료 오픈소스(BSD 3-Clause) AI 이미지 업스케일러로, 로컬 하드웨어에서 이미지를 확대하고 디테일을 복원하며, Python 도구, 설치가 필요 없는 실행 파일, 또는 Upscayl, ComfyUI, AUTOMATIC1111 WebUI 같은 앱에 통합된 형태로 사용할 수 있습니다.' },
-          { type: 'plain-terms', text: 'Real-ESRGAN에 흐릿하거나 저해상도인 사진을 넣으면 더 크고 선명한 버전을 출력합니다 — Topaz Gigapixel AI 같은 유료 클라우드 업스케일러와 같은 작업이지만, 모델이 자신의 GPU(또는 CPU)에서 실행되고 데이터가 자신의 기기를 벗어나지 않는다는 점이 다릅니다.' },
+          { type: 'one-sentence', text: 'Real-ESRGAN은 무료 오픈소스(BSD 3-Clause) AI 이미지 업스케일러로, 로컬 하드웨어에서 이미지를 확대하고 디테일을 복원하며, Python 도구, 설치가 필요 없는 실행 파일, 또는 Upscayl, AUTOMATIC1111 WebUI 같은 앱에 통합된 형태로 사용할 수 있고, 가중치 파일은 ComfyUI에서도 불러올 수 있습니다.' },
+          { type: 'plain-terms', text: 'Real-ESRGAN에 흐릿하거나 저해상도인 사진을 넣으면 더 크고 선명한 버전을 출력합니다. Topaz Gigapixel AI 같은 유료 업스케일러와 같은 종류의 작업이지만, 무료 오픈소스라는 점이 다릅니다. 자신의 GPU(또는 CPU)에서 실행됩니다.' },
         ],
         items: [
           'BSD 3-Clause 라이선스 — 개인 및 상업적 사용 모두 무료, 소스 코드 완전 공개',
           '완전히 로컬에서 실행: 계정 불필요, 이미지당 비용 없음, 다운로드 후 인터넷 연결 불필요',
           '두 가지 설치 경로: 개발자를 위한 Python 패키지, 또는 Python이나 CUDA 설정이 필요 없는 독립 NCNN-Vulkan 실행 파일',
           '범용(RealESRGAN_x4plus), 애니메 최적화(RealESRGAN_x4plus_anime_6B), 얼굴 복원(GFPGAN 통합) 모델 변형 제공',
-          'Upscayl의 업스케일 기능, ComfyUI의 업스케일 노드, AUTOMATIC1111 WebUI의 Extras 탭을 구동함 — 대부분의 사용자는 명령줄을 전혀 다루지 않음',
+          'Upscayl의 업스케일 기능과 AUTOMATIC1111 WebUI의 Extras 탭을 구동하며, 가중치 파일은 ComfyUI에서 불러올 수 있음 — 대부분의 사용자는 명령줄을 전혀 다루지 않음',
           'Vulkan 기반 실행 파일로 Intel, AMD, Nvidia GPU에서 동작합니다(Windows, Linux, macOS). Python 패키지는 PyTorch 1.7 이상이 필요합니다',
         ],
         callouts: [
@@ -2045,7 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '옵션 A: Python 패키지(개발자용)',
-            content: '이 경로는 명령줄 옵션(타일 크기, 노이즈 제거 강도, 얼굴 향상, 출력 형식)에 대한 완전한 접근을 제공하며, ComfyUI와 AUTOMATIC1111 WebUI가 내부적으로 호출하는 것과 동일한 백엔드입니다.',
+            content: '이 경로는 명령줄 옵션(타일 크기, 노이즈 제거 강도, 얼굴 향상, 출력 형식)에 대한 완전한 접근을 제공합니다.',
           },
           {
             title: '옵션 B: NCNN-Vulkan 실행 파일(Python 불필요)',
@@ -2075,7 +2075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               '계정이나 구독 없이 사진, 스캔한 이미지, 오래된 저해상도 파일을 무료로 확대하고 싶은 경우',
               '애니메나 일러스트 아트를 다루며 선화의 과도한 스무딩을 피하도록 특화 학습된 모델이 필요한 경우',
-              '이미 ComfyUI나 AUTOMATIC1111 WebUI를 사용하고 있으며 기존 생성 파이프라인에 내장된 업스케일 단계를 원하는 경우',
+              '이미 ComfyUI나 AUTOMATIC1111 WebUI를 사용하고 있으며 기존 생성 파이프라인에 업스케일 단계를 원하는 경우',
               '터미널을 다루지 않고 GUI를 원하는 경우 — 대신 Real-ESRGAN 모델을 드래그 앤 드롭 인터페이스로 묶은 Upscayl을 설치하세요',
             ],
           },

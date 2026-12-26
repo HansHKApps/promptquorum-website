@@ -90,11 +90,6 @@
       "observed"
     ],
     [
-      "Pourquoi ce test",
-      "Draw Things s’est classé n° 4 en nombre de clics sur les 28 derniers jours dans les données Google Search Console du testeur (périmètre du classement non consigné). Les clics en japonais dépassaient ceux en anglais ; le coréen venait en troisième position et le chinois en quatrième.",
-      "tester-estimate"
-    ],
-    [
       "Objectif",
       "Non précisé dans les notes. Déduit de celles-ci : installer Draw Things sur un Mac de 24 GB, faire tourner un modèle, générer des images et essayer une tâche réelle (une image d’en-tête pour PromptQuorum).",
       "assumption"
@@ -152,7 +147,7 @@
       "Non testée."
     ]
   ],
-  "scores_note": "Les scores sont des propositions tirées des éléments de preuve ci-dessous (1 = médiocre, 5 = très bon). Il revient au testeur de les confirmer.",
+  "scores_note": "Les scores sont provisoires et tirés des éléments de preuve ci-dessous (1 = médiocre, 5 = très bon).",
   "tldr": [
     [
       "tester-estimate",
@@ -877,7 +872,7 @@
     ]
   ],
   "sources": [
-    "Notes pratiques du testeur, commencées le 6 octobre 2026 (document original ; PDF des notes brutes à ajouter).",
+    "Notes pratiques du testeur, commencées le 6 octobre 2026 (document original).",
     "Fiche du Mac App Store et drawthings.ai/pricing, tels que vus et collés par le testeur.",
     "Recherche sur l’entreprise menée avec ChatGPT, telle que collée par le testeur. Sources citées à l’intérieur : Ars Technica, ToolJunction, Product Hunt, Swift Package Index, Medium.",
     "Réponse de Perplexity sur les modèles pour un Mac de 24 GB, telle que collée par le testeur."
@@ -1323,8 +1318,8 @@
     "label_intro": "Chaque affirmation porte une étiquette :",
     "legend_link": "Signification des étiquettes",
     "disclosure_label": "Déclaration d’intérêts.",
-    "raw_notes": "PDF des notes brutes :",
-    "to_be_added": "à venir",
+    "raw_notes": "",
+    "to_be_added": "",
     "moments_h": "Six moments qui ont façonné ce test",
     "see_context": "Voir en contexte",
     "story_h": "Déroulement du test",
@@ -1384,7 +1379,7 @@
     "gallery_h": "Autres images du test",
     "legend_h": "Comment lire les étiquettes",
     "sources_h": "Sources",
-    "footer_line": "ID du test {id} · Norme de test v{version} · PDF des notes brutes : à venir",
+    "footer_line": "ID du test {id} · Norme de test v{version}",
     "crumb_home": "Accueil",
     "crumb_directory": "Annuaire",
     "crumb_test": "Test pratique de {app}",

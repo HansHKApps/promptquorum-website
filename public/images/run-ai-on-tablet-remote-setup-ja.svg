@@ -45,5 +45,5 @@
   <text x="400" y="242" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">リモート接続のメリット</text>
   <text x="400" y="266" font-size="12" fill="#49454F" text-anchor="middle">タブレットのRAM制限なし — 自宅PCで70Bモデルを実行可能</text>
   <text x="400" y="286" font-size="12" fill="#49454F" text-anchor="middle">すべての計算は自宅マシンが担当；タブレットはブラウザとして機能</text>
-  <text x="400" y="314" font-size="11" fill="#79747E" text-anchor="middle">速度：~20–40 tok/秒（Apple M2+）   |   同じWi-Fiネットワークが必要</text>
+  <text x="400" y="314" font-size="11" fill="#79747E" text-anchor="middle">速度はモデルサイズと自宅PC次第   |   同じWi-Fiネットワークが必要</text>
 <text x="792" y="345" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>

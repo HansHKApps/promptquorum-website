@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[Locally AI](https://lmstudio.ai/locally)', 'Cost / license': 'Free', 'Platforms': 'iPhone, iPad (iOS 18.1+)', 'Best known for': 'MLX on iPhone' },
           { 'App': '[Private LLM](https://privatellm.app)', 'Cost / license': '$4.99 one-time', 'Platforms': 'iPhone, iPad, Mac', 'Best known for': 'Siri and Shortcuts' },
           { 'App': '[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)', 'Cost / license': 'Free (Apache-2.0)', 'Platforms': 'Android 12+, iOS 17+, Mac', 'Best known for': 'Google\'s on-device app' },
-          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Cost / license': 'Free (open source)', 'Platforms': 'iPhone (stale)', 'Best known for': 'MLC LLM toolchain' },
+          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Cost / license': 'Free (open source)', 'Platforms': 'iPhone, Android APK (stale)', 'Best known for': 'MLC LLM toolchain' },
           { 'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Cost / license': 'Free (MIT)', 'Platforms': 'iOS 15.1+, Android', 'Best known for': 'Free phone app' },
         ],
         note:
@@ -167,7 +167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**If Ollama does not fit, LM Studio is the closest graphical alternative and oMLX the Apple-native one.** Ollama is MIT-licensed and runs from the command line.',
         items: [
-          '**LM Studio** (0.4.31, 9 Dec 2026): Graphical app with a model browser and a local server mode; closed source, free for personal and business use per the directory record. [Review](/power-local-llm/lm-studio-review)',
+          '**LM Studio** (0.4.31, 9 Dec 2026): Graphical app with a model browser and a local server mode; closed source, free for home and work use ([LM Studio announcement](https://lmstudio.ai/blog/free-for-work), 8 July 2025). [Review](/power-local-llm/lm-studio-review)',
           '**oMLX** (v0.8.5, 4 Dec 2026): Apache-2.0 MLX inference server with a Mac app; Apple Silicon only, macOS 15 or later. [Review](/power-local-llm/omlx-review)',
           '**Jan** (v0.8.8, 28 Oct 2026): Desktop chat app that runs models locally; pick it when you want a window instead of a terminal. [Review](/power-local-llm/jan-review)',
         ],
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[Locally AI](https://lmstudio.ai/locally)', 'Kosten / Lizenz': 'Kostenlos', 'Plattformen': 'iPhone, iPad (iOS 18.1+)', 'Bekannt für': 'MLX auf dem iPhone' },
           { 'App': '[Private LLM](https://privatellm.app)', 'Kosten / Lizenz': '5,99 € einmalig', 'Plattformen': 'iPhone, iPad, Mac', 'Bekannt für': 'Siri und Kurzbefehle' },
           { 'App': '[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)', 'Kosten / Lizenz': 'Kostenlos (Apache-2.0)', 'Plattformen': 'Android 12+, iOS 17+, Mac', 'Bekannt für': 'Googles On-Device-App' },
-          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Kosten / Lizenz': 'Kostenlos (Open Source)', 'Plattformen': 'iPhone (veraltet)', 'Bekannt für': 'MLC-LLM-Toolchain' },
+          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Kosten / Lizenz': 'Kostenlos (Open Source)', 'Plattformen': 'iPhone, Android-APK (veraltet)', 'Bekannt für': 'MLC-LLM-Toolchain' },
           { 'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Kosten / Lizenz': 'Kostenlos (MIT)', 'Plattformen': 'iOS 15.1+, Android', 'Bekannt für': 'Kostenlose Smartphone-App' },
         ],
         note:
@@ -480,7 +480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Wenn Ollama nicht passt, ist LM Studio die nächste grafische Alternative und oMLX die Apple-native.** Ollama steht unter MIT-Lizenz und läuft über die Kommandozeile.',
         items: [
-          '**LM Studio** (0.4.31, 9 Dez. 2026): Grafische App mit Modellbrowser und lokalem Servermodus; Closed Source, laut Verzeichniseintrag für private und geschäftliche Nutzung kostenlos. [Review](/de/power-local-llm/lm-studio-review)',
+          '**LM Studio** (0.4.31, 9 Dez. 2026): Grafische App mit Modellbrowser und lokalem Servermodus; Closed Source, für private und berufliche Nutzung kostenlos ([Ankündigung von LM Studio](https://lmstudio.ai/blog/free-for-work), 8. Juli 2025). [Review](/de/power-local-llm/lm-studio-review)',
           '**oMLX** (v0.8.5, 4 Dez. 2026): MLX-Inferenzserver unter Apache-2.0 mit Mac-App; nur Apple Silicon, macOS 15 oder neuer. [Review](/de/power-local-llm/omlx-review)',
           '**Jan** (v0.8.8, 28 Okt. 2026): Desktop-Chat-App, die Modelle lokal ausführt; sinnvoll, wenn Sie ein Fenster statt eines Terminals möchten. [Review](/de/power-local-llm/jan-review)',
         ],
@@ -767,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'アプリ': '[Locally AI](https://lmstudio.ai/locally)', '費用・ライセンス': '無料', 'プラットフォーム': 'iPhone、iPad（iOS 18.1以降）', '特徴': 'iPhoneでMLX' },
           { 'アプリ': '[Private LLM](https://privatellm.app)', '費用・ライセンス': '¥800の買い切り', 'プラットフォーム': 'iPhone、iPad、Mac', '特徴': 'SiriとShortcuts' },
           { 'アプリ': '[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)', '費用・ライセンス': '無料（Apache-2.0）', 'プラットフォーム': 'Android 12以降、iOS 17以降、Mac', '特徴': 'Google製のオンデバイスアプリ' },
-          { 'アプリ': '[MLC Chat](https://llm.mlc.ai)', '費用・ライセンス': '無料（オープンソース）', 'プラットフォーム': 'iPhone（更新停止）', '特徴': 'MLC LLMツールチェーン' },
+          { 'アプリ': '[MLC Chat](https://llm.mlc.ai)', '費用・ライセンス': '無料（オープンソース）', 'プラットフォーム': 'iPhone、Android APK（更新停止）', '特徴': 'MLC LLMツールチェーン' },
           { 'アプリ': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', '費用・ライセンス': '無料（MIT）', 'プラットフォーム': 'iOS 15.1以降、Android', '特徴': '無料のスマホアプリ' },
         ],
         note:
@@ -792,7 +792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Ollamaが合わない場合、最も近いGUIの代替はLM Studio、Apple最適化ならoMLXです。** OllamaはMITライセンスで、コマンドラインから使います。',
         items: [
-          '**LM Studio**（0.4.31、2026年12月9日）：モデルブラウザとローカルサーバーモードを備えたGUIアプリ。クローズドソースで、ディレクトリの記録では個人・業務ともに無料です。 [レビュー](/ja/power-local-llm/lm-studio-review)',
+          '**LM Studio**（0.4.31、2026年12月9日）：モデルブラウザとローカルサーバーモードを備えたGUIアプリ。クローズドソースで、個人利用も業務利用も無料です（[LM Studioの発表](https://lmstudio.ai/blog/free-for-work)、2025年7月8日）。 [レビュー](/ja/power-local-llm/lm-studio-review)',
           '**oMLX**（v0.8.5、2026年12月4日）：Apache-2.0のMLX推論サーバーとMacアプリ。Apple Silicon専用でmacOS 15以降が必要です。 [レビュー](/ja/power-local-llm/omlx-review)',
           '**Jan**（v0.8.8、2026年10月28日）：モデルをローカルで動かすデスクトップチャットアプリ。ターミナルよりウィンドウで使いたい方向けです。 [レビュー](/ja/power-local-llm/jan-review)',
         ],
@@ -1080,7 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[Locally AI](https://lmstudio.ai/locally)', 'Coût / licence': 'Gratuit', 'Plateformes': 'iPhone, iPad (iOS 18.1+)', 'Connue pour': 'MLX sur iPhone' },
           { 'App': '[Private LLM](https://privatellm.app)', 'Coût / licence': '5,99 € une fois', 'Plateformes': 'iPhone, iPad, Mac', 'Connue pour': 'Siri et Raccourcis' },
           { 'App': '[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)', 'Coût / licence': 'Gratuit (Apache-2.0)', 'Plateformes': 'Android 12+, iOS 17+, Mac', 'Connue pour': 'App embarquée de Google' },
-          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Coût / licence': 'Gratuit (open source)', 'Plateformes': 'iPhone (inactive)', 'Connue pour': 'Chaîne d’outils MLC LLM' },
+          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Coût / licence': 'Gratuit (open source)', 'Plateformes': 'iPhone, APK Android (inactive)', 'Connue pour': 'Chaîne d’outils MLC LLM' },
           { 'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Coût / licence': 'Gratuit (MIT)', 'Plateformes': 'iOS 15.1+, Android', 'Connue pour': 'App mobile gratuite' },
         ],
         note:
@@ -1105,7 +1105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Si Ollama ne vous convient pas, LM Studio est l’alternative graphique la plus proche et oMLX l’alternative native Apple.** Ollama est sous licence MIT et s’utilise en ligne de commande.',
         items: [
-          '**LM Studio** (0.4.31, 9 déc. 2026) : App graphique avec navigateur de modèles et mode serveur local ; code fermé, gratuite pour un usage personnel et professionnel selon la fiche de l’annuaire. [Test](/fr/power-local-llm/lm-studio-review)',
+          '**LM Studio** (0.4.31, 9 déc. 2026) : App graphique avec navigateur de modèles et mode serveur local ; code fermé, gratuite pour un usage personnel et professionnel ([annonce de LM Studio](https://lmstudio.ai/blog/free-for-work), 8 juillet 2025). [Test](/fr/power-local-llm/lm-studio-review)',
           '**oMLX** (v0.8.5, 4 déc. 2026) : Serveur d’inférence MLX sous Apache-2.0 avec app Mac ; Apple Silicon uniquement, macOS 15 ou plus récent. [Test](/fr/power-local-llm/omlx-review)',
           '**Jan** (v0.8.8, 28 oct. 2026) : App de chat de bureau qui exécute les modèles en local ; à choisir si vous préférez une fenêtre à un terminal. [Test](/fr/power-local-llm/jan-review)',
         ],
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '应用': '[Locally AI](https://lmstudio.ai/locally)', '费用/许可证': '免费', '平台': 'iPhone、iPad（iOS 18.1+）', '特点': 'iPhone上的MLX' },
           { '应用': '[Private LLM](https://privatellm.app)', '费用/许可证': '$4.99一次性', '平台': 'iPhone、iPad、Mac', '特点': 'Siri与快捷指令' },
           { '应用': '[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)', '费用/许可证': '免费（Apache-2.0）', '平台': 'Android 12+、iOS 17+、Mac', '特点': 'Google的端侧应用' },
-          { '应用': '[MLC Chat](https://llm.mlc.ai)', '费用/许可证': '免费（开源）', '平台': 'iPhone（已停更）', '特点': 'MLC LLM工具链' },
+          { '应用': '[MLC Chat](https://llm.mlc.ai)', '费用/许可证': '免费（开源）', '平台': 'iPhone、Android APK（已停更）', '特点': 'MLC LLM工具链' },
           { '应用': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', '费用/许可证': '免费（MIT）', '平台': 'iOS 15.1+、Android', '特点': '免费手机应用' },
         ],
         note:
@@ -1417,7 +1417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**如果Ollama不合适，LM Studio是最接近的图形化替代品，oMLX是Apple原生的替代品。** Ollama采用MIT许可证，通过命令行使用。',
         items: [
-          '**LM Studio**（0.4.31，2026年12月9日）：带模型浏览器和本地服务器模式的图形应用；闭源，据目录记录个人和商业使用均免费。 [评测](/zh/power-local-llm/lm-studio-review)',
+          '**LM Studio**（0.4.31，2026年12月9日）：带模型浏览器和本地服务器模式的图形应用；闭源，个人和工作使用均免费（[LM Studio 公告](https://lmstudio.ai/blog/free-for-work)，2025年7月8日）。 [评测](/zh/power-local-llm/lm-studio-review)',
           '**oMLX**（v0.8.5，2026年12月4日）：Apache-2.0的MLX推理服务器，附Mac应用；仅限Apple Silicon，需要macOS 15或更高版本。 [评测](/zh/power-local-llm/omlx-review)',
           '**Jan**（v0.8.8，2026年10月28日）：在本地运行模型的桌面聊天应用；想用窗口而不是终端时选它。 [评测](/zh/power-local-llm/jan-review)',
         ],
@@ -1704,7 +1704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[Locally AI](https://lmstudio.ai/locally)', 'Coste / licencia': 'Gratis', 'Plataformas': 'iPhone, iPad (iOS 18.1+)', 'Conocida por': 'MLX en iPhone' },
           { 'App': '[Private LLM](https://privatellm.app)', 'Coste / licencia': '5,99 € pago único', 'Plataformas': 'iPhone, iPad, Mac', 'Conocida por': 'Siri y Atajos' },
           { 'App': '[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)', 'Coste / licencia': 'Gratis (Apache-2.0)', 'Plataformas': 'Android 12+, iOS 17+, Mac', 'Conocida por': 'App on-device de Google' },
-          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Coste / licencia': 'Gratis (código abierto)', 'Plataformas': 'iPhone (abandonada)', 'Conocida por': 'Toolchain de MLC LLM' },
+          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Coste / licencia': 'Gratis (código abierto)', 'Plataformas': 'iPhone, APK de Android (abandonada)', 'Conocida por': 'Toolchain de MLC LLM' },
           { 'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Coste / licencia': 'Gratis (MIT)', 'Plataformas': 'iOS 15.1+, Android', 'Conocida por': 'App gratuita para móvil' },
         ],
         note:
@@ -1729,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Si Ollama no encaja, LM Studio es la alternativa gráfica más cercana y oMLX la nativa de Apple.** Ollama tiene licencia MIT y funciona desde la línea de comandos.',
         items: [
-          '**LM Studio** (0.4.31, 9 dic 2026): App gráfica con explorador de modelos y modo servidor local; código cerrado, gratuita para uso personal y profesional según el registro del directorio. [Reseña](/es/power-local-llm/lm-studio-review)',
+          '**LM Studio** (0.4.31, 9 dic 2026): App gráfica con explorador de modelos y modo servidor local; código cerrado, gratuita para uso personal y profesional ([anuncio de LM Studio](https://lmstudio.ai/blog/free-for-work), 8 de julio de 2025). [Reseña](/es/power-local-llm/lm-studio-review)',
           '**oMLX** (v0.8.5, 4 dic 2026): Servidor de inferencia MLX con licencia Apache-2.0 y app para Mac; solo Apple Silicon, macOS 15 o posterior. [Reseña](/es/power-local-llm/omlx-review)',
           '**Jan** (v0.8.8, 28 oct 2026): App de chat de escritorio que ejecuta modelos en local; elígela si prefieres una ventana a una terminal. [Reseña](/es/power-local-llm/jan-review)',
         ],
@@ -1958,7 +1958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LM Studio 대안:** Ollama(명령줄, API, MIT), Jan(오픈소스 채팅 앱), Msty(무료 요금제, 비공개 소스), AnythingLLM(문서 채팅, MIT).',
           '**Ollama 대안:** LM Studio(서버 모드를 갖춘 GUI 앱), oMLX(Apple Silicon 전용, macOS 15 이상), Jan.',
           '**Open WebUI 대안:** LibreChat(MIT), LobeHub(자체 라이선스), AnythingLLM, Chatbox(Community Edition은 GPL-3.0).',
-          '**PocketPal AI 대안:** Locally AI(무료, iOS 18.1 이상), Private LLM(￦7,700 1회 결제, iOS 17.0 이상), Google AI Edge Gallery(무료, Android 12 이상과 iOS 17 이상).',
+          '**PocketPal AI 대안:** Locally AI(무료, iOS 18.1 이상), Private LLM(₩7,700 1회 결제, iOS 17.0 이상), Google AI Edge Gallery(무료, Android 12 이상과 iOS 17 이상).',
           '**바꾸기 전에 라이선스를 확인하십시오.** MIT와 Apache-2.0부터 GPL-3.0, 자체 커뮤니티 라이선스, 비공개 소스까지 다양합니다.',
           '**클라우드 모델도 쓸 수 있는 앱이 있습니다.** Msty, Chatbox, Open WebUI, AnythingLLM, LibreChat, LobeHub는 클라우드 공급자에 연결할 수 있으므로 개인정보가 중요하다면 공급자 설정을 확인하십시오.',
           '**속도 벤치마크는 없습니다.** PromptQuorum은 이 앱들을 측정하지 않았으며 비교는 공식 출처의 사실에 기반합니다.',
@@ -2014,9 +2014,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '앱': '[LobeHub](https://lobehub.com)', '비용·라이선스': '무료(자체 라이선스)', '플랫폼': 'lobehub.com 참고', '특징': '채팅 프레임워크' },
           { '앱': '[Chatbox](https://chatboxai.app)', '비용·라이선스': '무료(GPL-3.0)', '플랫폼': '데스크톱, 웹', '특징': '가벼운 클라이언트' },
           { '앱': '[Locally AI](https://lmstudio.ai/locally)', '비용·라이선스': '무료', '플랫폼': 'iPhone, iPad(iOS 18.1+)', '특징': 'iPhone의 MLX' },
-          { '앱': '[Private LLM](https://privatellm.app)', '비용·라이선스': '￦7,700 1회 결제', '플랫폼': 'iPhone, iPad, Mac', '특징': 'Siri와 단축어' },
+          { '앱': '[Private LLM](https://privatellm.app)', '비용·라이선스': '₩7,700 1회 결제', '플랫폼': 'iPhone, iPad, Mac', '특징': 'Siri와 단축어' },
           { '앱': '[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)', '비용·라이선스': '무료(Apache-2.0)', '플랫폼': 'Android 12+, iOS 17+, Mac', '특징': 'Google의 온디바이스 앱' },
-          { '앱': '[MLC Chat](https://llm.mlc.ai)', '비용·라이선스': '무료(오픈소스)', '플랫폼': 'iPhone(업데이트 중단)', '특징': 'MLC LLM 툴체인' },
+          { '앱': '[MLC Chat](https://llm.mlc.ai)', '비용·라이선스': '무료(오픈소스)', '플랫폼': 'iPhone, Android APK(업데이트 중단)', '특징': 'MLC LLM 툴체인' },
           { '앱': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', '비용·라이선스': '무료(MIT)', '플랫폼': 'iOS 15.1+, Android', '특징': '무료 스마트폰 앱' },
         ],
         note:
@@ -2041,7 +2041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Ollama가 맞지 않는다면 가장 가까운 GUI 대안은 LM Studio, Apple 네이티브 대안은 oMLX입니다.** Ollama는 MIT 라이선스이며 명령줄에서 사용합니다.',
         items: [
-          '**LM Studio**(0.4.31, 2026년 12월 9일): 모델 탐색기와 로컬 서버 모드를 갖춘 GUI 앱. 비공개 소스이며 디렉토리 기록에는 개인·업무용 모두 무료로 되어 있습니다. [리뷰](/ko/power-local-llm/lm-studio-review)',
+          '**LM Studio**(0.4.31, 2026년 12월 9일): 모델 탐색기와 로컬 서버 모드를 갖춘 GUI 앱. 비공개 소스이며 개인용과 업무용 모두 무료입니다([LM Studio 발표](https://lmstudio.ai/blog/free-for-work), 2025년 7월 8일). [리뷰](/ko/power-local-llm/lm-studio-review)',
           '**oMLX**(v0.8.5, 2026년 12월 4일): Apache-2.0 MLX 추론 서버와 Mac 앱. Apple Silicon 전용이며 macOS 15 이상이 필요합니다. [리뷰](/ko/power-local-llm/omlx-review)',
           '**Jan**(v0.8.8, 2026년 10월 28일): 모델을 로컬에서 실행하는 데스크톱 채팅 앱. 터미널보다 창을 선호한다면 선택하십시오. [리뷰](/ko/power-local-llm/jan-review)',
         ],
@@ -2065,7 +2065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PocketPal AI(무료, MIT)는 오픈소스 스마트폰 앱입니다. MLX는 Locally AI, Siri와 단축어는 Private LLM, Google의 온디바이스 앱은 Google AI Edge Gallery로 바꾸십시오.** PocketPal AI는 iOS 15.1 이상과 Android에서 동작하며 스토어 버전에서 PocketPal Plus 1회 결제를 선택할 수 있습니다. 자세한 내용은 [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone)을 참고하십시오.',
         items: [
           '**Locally AI**(1.67.0, 2026년 11월 4일): 무료, LM Studio 팀 제작. iOS 18.1 이상이 필요하며 Apple MLX를 사용합니다. [리뷰](/ko/power-local-llm/locally-ai-review)',
-          '**Private LLM**(1.9.18, 2026년 10월 28일): 한국 App Store에서 ￦7,700 1회 결제(2026년 12월 13일 기준 가격), iOS 17.0 이상. 개발사는 Siri와 단축어에서 동작한다고 밝힙니다. [리뷰](/ko/power-local-llm/private-llm-review)',
+          '**Private LLM**(1.9.18, 2026년 10월 28일): 한국 App Store에서 ₩7,700 1회 결제(2026년 12월 13일 기준 가격), iOS 17.0 이상. 개발사는 Siri와 단축어에서 동작한다고 밝힙니다. [리뷰](/ko/power-local-llm/private-llm-review)',
           '**Google AI Edge Gallery**(1.0.24, 2026년 12월 8일): Google의 무료 오픈소스 앱(Apache-2.0). Android 12 이상과 iOS 17 이상을 지원하고 macOS 다운로드도 있으며 Gemma 같은 오픈소스 모델을 실행합니다. [리뷰](/ko/power-local-llm/google-ai-edge-gallery-review)',
           '**⚠️ 유지보수 경고: 2024년 9월 27일 이후 업데이트가 없습니다(3개월 초과). 이 앱은 유지보수가 중단되었을 수 있으니 의존하기 전에 확인하십시오.**',
           '**MLC Chat**(1.6, 2024년 9월 27일): 무료. iPhone 앱은 2024년 9월 27일 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. [리뷰](/ko/power-local-llm/mlc-chat-review)',
@@ -2144,7 +2144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'PocketPal AI의 가장 좋은 대안은 무엇입니까?',
-            a: 'Locally AI(무료, iOS 18.1 이상), Private LLM(￦7,700 1회 결제, iOS 17.0 이상), Google AI Edge Gallery(무료, Android 12 이상과 iOS 17 이상)입니다. MLC Chat은 iPhone용 업데이트가 2024년 9월 27일 이후 없습니다.',
+            a: 'Locally AI(무료, iOS 18.1 이상), Private LLM(₩7,700 1회 결제, iOS 17.0 이상), Google AI Edge Gallery(무료, Android 12 이상과 iOS 17 이상)입니다. MLC Chat은 iPhone용 업데이트가 2024년 9월 27일 이후 없습니다.',
           },
           {
             q: 'Google AI Edge Gallery의 가장 좋은 대안은 무엇입니까?',
@@ -2327,7 +2327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[Locally AI](https://lmstudio.ai/locally)', 'Custo / licença': 'Grátis', 'Plataformas': 'iPhone, iPad (iOS 18.1+)', 'Conhecido por': 'MLX no iPhone' },
           { 'App': '[Private LLM](https://privatellm.app)', 'Custo / licença': 'R$ 29,90 pagamento único', 'Plataformas': 'iPhone, iPad, Mac', 'Conhecido por': 'Siri e Atalhos' },
           { 'App': '[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)', 'Custo / licença': 'Grátis (Apache-2.0)', 'Plataformas': 'Android 12+, iOS 17+, Mac', 'Conhecido por': 'App on-device do Google' },
-          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Custo / licença': 'Grátis (código aberto)', 'Plataformas': 'iPhone (abandonado)', 'Conhecido por': 'Toolchain do MLC LLM' },
+          { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Custo / licença': 'Grátis (código aberto)', 'Plataformas': 'iPhone, APK Android (abandonado)', 'Conhecido por': 'Toolchain do MLC LLM' },
           { 'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Custo / licença': 'Grátis (MIT)', 'Plataformas': 'iOS 15.1+, Android', 'Conhecido por': 'App gratuito para celular' },
         ],
         note:
@@ -2352,7 +2352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Se o Ollama não servir, o LM Studio é a alternativa gráfica mais próxima e o oMLX a nativa da Apple.** O Ollama tem licença MIT e funciona pela linha de comando.',
         items: [
-          '**LM Studio** (0.4.31, 9 dez. 2026): App gráfico com navegador de modelos e modo servidor local; código fechado, gratuito para uso pessoal e comercial segundo o registro do diretório. [Análise](/pt/power-local-llm/lm-studio-review)',
+          '**LM Studio** (0.4.31, 9 dez. 2026): App gráfico com navegador de modelos e modo servidor local; código fechado, gratuito para uso pessoal e profissional ([anúncio do LM Studio](https://lmstudio.ai/blog/free-for-work), 8 de julho de 2025). [Análise](/pt/power-local-llm/lm-studio-review)',
           '**oMLX** (v0.8.5, 4 dez. 2026): Servidor de inferência MLX com licença Apache-2.0 e app para Mac; somente Apple Silicon, macOS 15 ou posterior. [Análise](/pt/power-local-llm/omlx-review)',
           '**Jan** (v0.8.8, 28 out. 2026): App de chat de desktop que executa modelos localmente; escolha-o se preferir uma janela a um terminal. [Análise](/pt/power-local-llm/jan-review)',
         ],
@@ -2639,7 +2639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'التطبيق': '[Locally AI](https://lmstudio.ai/locally)', 'التكلفة / الترخيص': 'مجاني', 'المنصات': 'iPhone وiPad (iOS 18.1+)', 'معروف بـ': 'MLX على iPhone' },
           { 'التطبيق': '[Private LLM](https://privatellm.app)', 'التكلفة / الترخيص': '$4.99 دفعة واحدة', 'المنصات': 'iPhone وiPad وMac', 'معروف بـ': 'Siri والاختصارات' },
           { 'التطبيق': '[Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)', 'التكلفة / الترخيص': 'مجاني (Apache-2.0)', 'المنصات': 'Android 12+ وiOS 17+ وMac', 'معروف بـ': 'تطبيق Google على الجهاز' },
-          { 'التطبيق': '[MLC Chat](https://llm.mlc.ai)', 'التكلفة / الترخيص': 'مجاني (مفتوح المصدر)', 'المنصات': 'iPhone (متوقف)', 'معروف بـ': 'أدوات MLC LLM' },
+          { 'التطبيق': '[MLC Chat](https://llm.mlc.ai)', 'التكلفة / الترخيص': 'مجاني (مفتوح المصدر)', 'المنصات': 'iPhone وAndroid APK (متوقف)', 'معروف بـ': 'أدوات MLC LLM' },
           { 'التطبيق': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'التكلفة / الترخيص': 'مجاني (MIT)', 'المنصات': 'iOS 15.1+ وAndroid', 'معروف بـ': 'تطبيق مجاني للهاتف' },
         ],
         note:
@@ -2664,7 +2664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**إن لم يناسبك Ollama فأقرب بديل رسومي هو LM Studio، وأقرب بديل أصلي على Apple هو oMLX.** Ollama بترخيص MIT ويعمل من سطر الأوامر.',
         items: [
-          '**LM Studio** (0.4.31، 9 ديسمبر 2026): تطبيق رسومي مع متصفح للنماذج ووضع خادم محلي؛ مغلق المصدر، ومجاني للاستخدام الشخصي والتجاري بحسب سجل الدليل. [مراجعة](/ar/power-local-llm/lm-studio-review)',
+          '**LM Studio** (0.4.31، 9 ديسمبر 2026): تطبيق رسومي مع متصفح للنماذج ووضع خادم محلي؛ مغلق المصدر، ومجاني للاستخدام الشخصي وفي العمل ([إعلان LM Studio](https://lmstudio.ai/blog/free-for-work)، 8 يوليو 2025). [مراجعة](/ar/power-local-llm/lm-studio-review)',
           '**oMLX** (v0.8.5، 4 ديسمبر 2026): خادم استدلال MLX بترخيص Apache-2.0 مع تطبيق Mac؛ لـ Apple Silicon فقط وmacOS 15 أو أحدث. [مراجعة](/ar/power-local-llm/omlx-review)',
           '**Jan** (v0.8.8، 28 أكتوبر 2026): تطبيق دردشة لسطح المكتب يشغّل النماذج محلياً؛ اخترْه إن فضّلت نافذة على الطرفية. [مراجعة](/ar/power-local-llm/jan-review)',
         ],

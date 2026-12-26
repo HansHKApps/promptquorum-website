@@ -177,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       newerReleases: {
         id: 'newer-releases',
         title: 'Newer Releases Worth Knowing (Qwen-Image-2.1, Z-Image Turbo, FLUX.2 [klein])',
-        content: 'Five releases postdate the first version of this comparison. The facts below come from the official Hugging Face model cards and license files PromptQuorum read on 23 December 2026, and are developer-reported.',
+        content: 'Five further releases are worth knowing. The facts below come from the official Hugging Face model cards and license files PromptQuorum read on 23 December 2026, and are developer-reported.',
         items: [
           '**Qwen-Image-2.1** — released 20 September 2026 according to its license file; its README describes 7B parameters in the visual generation component and up to 10 reference images. The Qwen Research License Agreement limits use to research or evaluation and points commercial use to a separate license request, so the Apache 2.0 terms of the original Qwen-Image do not carry over. [Model card](https://huggingface.co/Qwen/Qwen-Image-2.1)',
           '**Z-Image Turbo** — Apache 2.0, 6B parameters; its model card describes 8 function evaluations, a fit within 16GB-VRAM consumer devices and bilingual (Chinese and English) text rendering. [Model card](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
@@ -199,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Your GPU': '8GB VRAM', 'What you can run': 'FLUX.1 schnell, SD 3.5, SDXL, Qwen-Image (GGUF) — most of the menu' },
           { 'Your GPU': '12–16GB VRAM', 'What you can run': 'FLUX.1 dev & Kontext, Qwen-Image at higher precision' },
-          { 'Your GPU': '24GB+ VRAM', 'What you can run': 'Everything, including FLUX.2 dev at full quality' },
+          { 'Your GPU': '24GB+ VRAM', 'What you can run': 'The models above, plus FLUX.2 dev (GGUF Q4)' },
         ],
         note:
           'Rough hardware cost from eBay asking prices read on 20 November 2026 (secondary data, many listings accept offers): a used RTX 3060 12GB is listed at about $220–370. The eBay page could not be read again on 23 December 2026, so the figure is from the earlier read. GPU prices move — verify current pricing before buying.',
@@ -561,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       newerReleases: {
         id: 'newer-releases',
         title: 'إصدارات حديثة تستحق المعرفة (Qwen-Image-2.1 وZ-Image Turbo وFLUX.2 [klein])',
-        content: 'صدرت خمسة إصدارات بعد النسخة الأولى من هذه المقارنة. تأتي المعلومات أدناه من بطاقات النماذج وملفات الترخيص الرسمية على Hugging Face التي قرأتها PromptQuorum في 23 ديسمبر 2026، وهي إفادات من المطوّرين.',
+        content: 'هناك خمسة إصدارات أخرى تستحق المعرفة. تأتي المعلومات أدناه من بطاقات النماذج وملفات الترخيص الرسمية على Hugging Face التي قرأتها PromptQuorum في 23 ديسمبر 2026، وهي إفادات من المطوّرين.',
         items: [
           '**Qwen-Image-2.1** — صدر في 20 سبتمبر 2026 بحسب ملف الترخيص؛ ويصف README مكوّن التوليد البصري بـ 7B معلمة ودعم ما يصل إلى 10 صور مرجعية. يقصر Qwen Research License Agreement الاستخدام على البحث أو التقييم ويحيل الاستخدام التجاري إلى طلب ترخيص منفصل، فلا تنتقل شروط Apache 2.0 الخاصة بـ Qwen-Image الأصلي إليه. [بطاقة النموذج](https://huggingface.co/Qwen/Qwen-Image-2.1)',
           '**Z-Image Turbo** — رخصة Apache 2.0، بـ 6B معلمة؛ وتذكر بطاقته 8 تقييمات للدالة (function evaluations) وأجهزة استهلاكية بذاكرة 16GB VRAM وعرض نصوص ثنائي اللغة (الإنجليزية والصينية). [بطاقة النموذج](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
@@ -583,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'معالج الرسوميات لديك': '8 جيجابايت VRAM', 'ما يمكنك تشغيله': 'FLUX.1 schnell وSD 3.5 وSDXL وQwen-Image (بصيغة GGUF) — معظم القائمة' },
           { 'معالج الرسوميات لديك': '12–16 جيجابايت VRAM', 'ما يمكنك تشغيله': 'FLUX.1 dev وKontext، وQwen-Image بدقة أعلى' },
-          { 'معالج الرسوميات لديك': '24 جيجابايت VRAM فأكثر', 'ما يمكنك تشغيله': 'كل شيء، بما في ذلك FLUX.2 dev بجودة كاملة' },
+          { 'معالج الرسوميات لديك': '24 جيجابايت VRAM فأكثر', 'ما يمكنك تشغيله': 'النماذج السابقة، إضافة إلى FLUX.2 dev (GGUF Q4)' },
         ],
         note:
           'تكلفة العتاد التقريبية بحسب أسعار العرض على eBay التي قُرئت في 20 نوفمبر 2026 (بيانات ثانوية): بطاقة RTX 3060 12GB مستعملة معروضة بنحو 220-370 دولاراً. تعذّرت إعادة قراءة صفحة eBay في 23 ديسمبر 2026، فالرقم من القراءة السابقة. أسعار معالجات الرسوميات تتغير باستمرار — تحقق من الأسعار الحالية قبل الشراء.',
@@ -947,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       newerReleases: {
         id: 'newer-releases',
         title: 'Neuere Veröffentlichungen, die man kennen sollte (Qwen-Image-2.1, Z-Image Turbo, FLUX.2 [klein])',
-        content: 'Fünf Veröffentlichungen sind nach der ersten Fassung dieses Vergleichs erschienen. Die folgenden Angaben stammen von den offiziellen Hugging-Face-Modellkarten und Lizenzdateien, die PromptQuorum am 23.12.2026 gelesen hat, und sind Herstellerangaben.',
+        content: 'Fünf weitere Veröffentlichungen sind wissenswert. Die folgenden Angaben stammen von den offiziellen Hugging-Face-Modellkarten und Lizenzdateien, die PromptQuorum am 23.12.2026 gelesen hat, und sind Herstellerangaben.',
         items: [
           '**Qwen-Image-2.1** — laut Lizenzdatei am 20. September 2026 veröffentlicht; die README beschreibt 7B Parameter in der Bildgenerierungskomponente und bis zu 10 Referenzbilder. Die Qwen Research License Agreement beschränkt die Nutzung auf Forschung oder Evaluierung und verweist für kommerzielle Nutzung auf eine separate Lizenzanfrage; die Apache-2.0-Bedingungen des ursprünglichen Qwen-Image gelten also nicht. [Modellkarte](https://huggingface.co/Qwen/Qwen-Image-2.1)',
           '**Z-Image Turbo** — Apache 2.0, 6B Parameter; die Modellkarte nennt 8 Funktionsauswertungen, passt auf Consumer-Geräte mit 16GB VRAM und beschreibt zweisprachige Textwiedergabe (Chinesisch und Englisch). [Modellkarte](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
@@ -969,7 +969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Ihre GPU': '8 GB VRAM', 'Was Sie ausführen können': 'FLUX.1 schnell, SD 3.5, SDXL, Qwen-Image (GGUF) — der Großteil des Angebots' },
           { 'Ihre GPU': '12–16 GB VRAM', 'Was Sie ausführen können': 'FLUX.1 dev & Kontext, Qwen-Image in höherer Präzision' },
-          { 'Ihre GPU': '24 GB+ VRAM', 'Was Sie ausführen können': 'Alles, einschließlich FLUX.2 dev in voller Qualität' },
+          { 'Ihre GPU': '24 GB+ VRAM', 'Was Sie ausführen können': 'Die oben genannten Modelle sowie FLUX.2 dev (GGUF Q4)' },
         ],
         note:
           'Grobe Hardwarekosten: Auf der ersten Ergebnisseite von kleinanzeigen.de (gelesen am 23.12.2026) lagen vier Angebote für eine einzelne RTX 3060 12GB zwischen 330 und 450 € (teils „VB", also verhandelbar; Sekundärdaten). Die US-eBay-Angebotspreise vom 20.11.2026 lagen bei etwa 220–370 US-Dollar; die eBay-Seite ließ sich am 23.12.2026 nicht erneut lesen. GPU-Preise ändern sich — prüfen Sie die aktuellen Preise vor dem Kauf.',
@@ -1342,7 +1342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       newerReleases: {
         id: 'newer-releases',
         title: 'Novedades que conviene conocer (Qwen-Image-2.1, Z-Image Turbo, FLUX.2 [klein])',
-        content: 'Cinco lanzamientos son posteriores a la primera versión de esta comparativa. Los datos siguientes proceden de las fichas oficiales de Hugging Face y de los archivos de licencia que PromptQuorum leyó el 23/12/2026, y son declaraciones de los desarrolladores.',
+        content: 'Hay otros cinco lanzamientos que conviene conocer. Los datos siguientes proceden de las fichas oficiales de Hugging Face y de los archivos de licencia que PromptQuorum leyó el 23/12/2026, y son declaraciones de los desarrolladores.',
         items: [
           '**Qwen-Image-2.1** — publicado el 20 de septiembre de 2026 según su archivo de licencia; su README describe 7B parámetros en el componente de generación visual y hasta 10 imágenes de referencia. La Qwen Research License Agreement limita el uso a investigación o evaluación y remite el uso comercial a una solicitud de licencia aparte, de modo que las condiciones Apache 2.0 del Qwen-Image original no se aplican. [Ficha](https://huggingface.co/Qwen/Qwen-Image-2.1)',
           '**Z-Image Turbo** — Apache 2.0, 6B parámetros; su ficha indica 8 evaluaciones de función, cabe en dispositivos de consumo de 16GB de VRAM y describe renderizado de texto bilingüe (chino e inglés). [Ficha](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
@@ -1364,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tu GPU': '8GB de VRAM', 'Qué puedes ejecutar': 'FLUX.1 schnell, SD 3.5, SDXL, Qwen-Image (GGUF) — la mayor parte del menú' },
           { 'Tu GPU': '12–16GB de VRAM', 'Qué puedes ejecutar': 'FLUX.1 dev y Kontext, Qwen-Image a mayor precisión' },
-          { 'Tu GPU': '24GB+ de VRAM', 'Qué puedes ejecutar': 'Todo, incluyendo FLUX.2 dev a máxima calidad' },
+          { 'Tu GPU': '24GB+ de VRAM', 'Qué puedes ejecutar': 'Los modelos anteriores y además FLUX.2 dev (GGUF Q4)' },
         ],
         note:
           'Coste aproximado de hardware: una RTX 3060 12GB de segunda mano aparece en eBay (precios de oferta leídos el 20/11/2026, datos secundarios) entre $220 y $370. La página de eBay no pudo leerse de nuevo el 23/12/2026, así que la cifra es de la lectura anterior. Los precios de las GPU cambian — verifica el precio actual antes de comprar. Los precios en tu país pueden variar según impuestos locales.',
@@ -1730,7 +1730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       newerReleases: {
         id: 'newer-releases',
         title: 'Nouveautés à connaître (Qwen-Image-2.1, Z-Image Turbo, FLUX.2 [klein])',
-        content: 'Cinq sorties sont postérieures à la première version de ce comparatif. Les informations ci-dessous proviennent des fiches officielles Hugging Face et des fichiers de licence lus par PromptQuorum le 23/12/2026, et sont déclarées par les développeurs.',
+        content: 'Cinq autres sorties méritent d’être connues. Les informations ci-dessous proviennent des fiches officielles Hugging Face et des fichiers de licence lus par PromptQuorum le 23/12/2026, et sont déclarées par les développeurs.',
         items: [
           '**Qwen-Image-2.1** — publié le 20 septembre 2026 selon son fichier de licence ; son README décrit 7B paramètres dans le composant de génération visuelle et jusqu’à 10 images de référence. La Qwen Research License Agreement limite l’usage à la recherche ou à l’évaluation et renvoie l’usage commercial à une demande de licence distincte : les conditions Apache 2.0 du Qwen-Image d’origine ne s’appliquent donc pas. [Fiche](https://huggingface.co/Qwen/Qwen-Image-2.1)',
           '**Z-Image Turbo** — Apache 2.0, 6B paramètres ; sa fiche mentionne 8 évaluations de fonction, un encombrement compatible avec les appareils grand public de 16 Go de VRAM et un rendu de texte bilingue (chinois et anglais). [Fiche](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
@@ -1752,7 +1752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Votre GPU': '8 Go de VRAM', 'Ce que vous pouvez exécuter': 'FLUX.1 schnell, SD 3.5, SDXL, Qwen-Image (GGUF) — l’essentiel du menu' },
           { 'Votre GPU': '12-16 Go de VRAM', 'Ce que vous pouvez exécuter': 'FLUX.1 dev et Kontext, Qwen-Image en précision supérieure' },
-          { 'Votre GPU': '24 Go+ de VRAM', 'Ce que vous pouvez exécuter': 'Tout, y compris FLUX.2 dev en pleine qualité' },
+          { 'Votre GPU': '24 Go+ de VRAM', 'Ce que vous pouvez exécuter': 'Les modèles ci-dessus, plus FLUX.2 dev (GGUF Q4)' },
         ],
         note:
           'Coût matériel approximatif (prix US) : une RTX 3060 12 Go d’occasion est affichée sur eBay (prix demandés lus le 20/11/2026, données secondaires) autour de 220-370 $. La page eBay n’a pas pu être relue le 23/12/2026 ; le chiffre date donc de la lecture précédente. Les prix des GPU évoluent — vérifiez le tarif actuel avant d’acheter. Prix en dollars US ; les prix en France peuvent varier.',
@@ -2117,7 +2117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       newerReleases: {
         id: 'newer-releases',
         title: '押さえておきたい新しいリリース(Qwen-Image-2.1、Z-Image Turbo、FLUX.2 [klein])',
-        content: 'この比較の初版以降に、5つのリリースがありました。以下の情報は、PromptQuorumが2026年12月23日に読み取ったHugging Faceの公式モデルカードとライセンスファイルに基づく開発元の報告です。',
+        content: 'ほかにも知っておきたいリリースが5つあります。以下の情報は、PromptQuorumが2026年12月23日に読み取ったHugging Faceの公式モデルカードとライセンスファイルに基づく開発元の報告です。',
         items: [
           '**Qwen-Image-2.1** — ライセンスファイルによると2026年9月20日に公開されました。READMEには、画像生成部分が7Bパラメータで、最大10枚の参照画像に対応すると書かれています。Qwen Research License Agreementは利用を研究または評価に限り、商用利用は別途ライセンスを請求するよう案内しているため、元のQwen-ImageのApache 2.0の条件は引き継がれません。[モデルカード](https://huggingface.co/Qwen/Qwen-Image-2.1)',
           '**Z-Image Turbo** — Apache 2.0、6Bパラメータ。モデルカードには、8回の関数評価、16GB VRAMの一般向け機器に収まるサイズ、中国語と英語のバイリンガルなテキスト描画が記載されています。[モデルカード](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
@@ -2139,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'お使いのGPU': '8GB VRAM', '実行できるもの': 'FLUX.1 schnell、SD 3.5、SDXL、Qwen-Image(GGUF) — ほとんどの選択肢' },
           { 'お使いのGPU': '12〜16GB VRAM', '実行できるもの': 'FLUX.1 dev & Kontext、より高精度なQwen-Image' },
-          { 'お使いのGPU': '24GB以上のVRAM', '実行できるもの': 'FLUX.2 devのフル品質を含め、すべて実行可能' },
+          { 'お使いのGPU': '24GB以上のVRAM', '実行できるもの': '上記のモデルに加え、FLUX.2 dev（GGUF Q4）' },
         ],
         note:
           'おおよそのハードウェア価格(米国市場):中古のRTX 3060 12GBは、2026年11月20日に読み取ったeBayの希望価格(二次データ)で約$220〜370です。eBayのページは2026年12月23日に再度読み取れなかったため、数字は前回のものです。日本国内の実売価格ではなく米国の目安であり、GPU価格は変動します。購入前に最新価格をご確認ください。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
@@ -2501,7 +2501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       newerReleases: {
         id: 'newer-releases',
         title: '알아 둘 만한 새로운 릴리스(Qwen-Image-2.1, Z-Image Turbo, FLUX.2 [klein])',
-        content: '이 비교의 첫 버전 이후 다섯 가지 릴리스가 나왔습니다. 아래 내용은 PromptQuorum이 2026년 12월 23일에 읽은 Hugging Face 공식 모델 카드와 라이선스 파일에 근거한 개발사 보고입니다.',
+        content: '이 밖에 알아 둘 만한 릴리스가 다섯 가지 더 있습니다. 아래 내용은 PromptQuorum이 2026년 12월 23일에 읽은 Hugging Face 공식 모델 카드와 라이선스 파일에 근거한 개발사 보고입니다.',
         items: [
           '**Qwen-Image-2.1** — 라이선스 파일에 따르면 2026년 9월 20일에 공개되었습니다. README는 시각 생성 구성 요소가 7B 파라미터이며 최대 10장의 참조 이미지를 지원한다고 설명합니다. Qwen Research License Agreement는 사용을 연구 또는 평가로 제한하고 상업적 이용은 별도 라이선스 요청으로 안내하므로, 기존 Qwen-Image의 Apache 2.0 조건은 이어지지 않습니다. [모델 카드](https://huggingface.co/Qwen/Qwen-Image-2.1)',
           '**Z-Image Turbo** — Apache 2.0, 6B 파라미터. 모델 카드는 8회 함수 평가, 16GB VRAM 소비자용 기기에 들어가는 크기, 중국어·영어 이중 언어 텍스트 렌더링을 설명합니다. [모델 카드](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
@@ -2523,7 +2523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '보유 GPU': 'VRAM 8GB', '실행 가능한 모델': 'FLUX.1 schnell, SD 3.5, SDXL, Qwen-Image(GGUF) — 메뉴 대부분' },
           { '보유 GPU': 'VRAM 12–16GB', '실행 가능한 모델': 'FLUX.1 dev와 Kontext, 더 높은 정밀도의 Qwen-Image' },
-          { '보유 GPU': 'VRAM 24GB 이상', '실행 가능한 모델': 'FLUX.2 dev 풀 품질을 포함한 모든 모델' },
+          { '보유 GPU': 'VRAM 24GB 이상', '실행 가능한 모델': '위의 모델에 더해 FLUX.2 dev(GGUF Q4)' },
         ],
         note:
           '대략적인 하드웨어 비용: 중고 RTX 3060 12GB는 2026년 11월 20일에 읽은 eBay 호가(2차 자료) 기준 약 $220–370입니다. eBay 페이지는 2026년 12월 23일에 다시 읽을 수 없어 이전에 읽은 수치를 그대로 두었습니다. GPU 가격은 계속 변동하므로 구매 전 현재 가격을 확인하십시오. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
@@ -2885,7 +2885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       newerReleases: {
         id: 'newer-releases',
         title: 'Lançamentos recentes que vale conhecer (Qwen-Image-2.1, Z-Image Turbo, FLUX.2 [klein])',
-        content: 'Cinco lançamentos são posteriores à primeira versão desta comparação. Os dados abaixo vêm dos model cards oficiais do Hugging Face e dos arquivos de licença que a PromptQuorum leu em 23/12/2026, e são declarações dos desenvolvedores.',
+        content: 'Há outros cinco lançamentos que vale a pena conhecer. Os dados abaixo vêm dos model cards oficiais do Hugging Face e dos arquivos de licença que a PromptQuorum leu em 23/12/2026, e são declarações dos desenvolvedores.',
         items: [
           '**Qwen-Image-2.1** — lançado em 20 de setembro de 2026 segundo seu arquivo de licença; o README descreve 7B de parâmetros no componente de geração visual e até 10 imagens de referência. A Qwen Research License Agreement limita o uso a pesquisa ou avaliação e remete o uso comercial a um pedido de licença separado, de modo que as condições Apache 2.0 do Qwen-Image original não se aplicam. [Model card](https://huggingface.co/Qwen/Qwen-Image-2.1)',
           '**Z-Image Turbo** — Apache 2.0, 6B de parâmetros; o model card cita 8 avaliações de função, ajuste em dispositivos de consumo com 16GB de VRAM e renderização de texto bilíngue (chinês e inglês). [Model card](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
@@ -2907,7 +2907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Sua GPU': '8GB de VRAM', 'O que você consegue rodar': 'FLUX.1 schnell, SD 3.5, SDXL, Qwen-Image (GGUF) — a maior parte do cardápio' },
           { 'Sua GPU': '12–16GB de VRAM', 'O que você consegue rodar': 'FLUX.1 dev e Kontext, Qwen-Image em precisão mais alta' },
-          { 'Sua GPU': '24GB+ de VRAM', 'O que você consegue rodar': 'Tudo, incluindo o FLUX.2 dev em qualidade total' },
+          { 'Sua GPU': '24GB+ de VRAM', 'O que você consegue rodar': 'Os modelos acima, mais o FLUX.2 dev (GGUF Q4)' },
         ],
         note:
           'Custo aproximado de hardware: os preços pedidos no eBay dos EUA, lidos em 20/11/2026 (dados secundários), ficavam em cerca de US$ 220–370 por uma RTX 3060 12GB usada. A página do eBay não pôde ser relida em 23/12/2026, e a PromptQuorum não leu preços brasileiros recentes. Preços de GPU mudam — verifique o valor atual antes de comprar. Os preços no Brasil podem variar bastante devido a impostos de importação.',
@@ -3269,7 +3269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       newerReleases: {
         id: 'newer-releases',
         title: '值得了解的新近发布(Qwen-Image-2.1、Z-Image Turbo、FLUX.2 [klein])',
-        content: '自本对比初版以来,又有五项发布。以下信息来自PromptQuorum于2026年12月23日读取的Hugging Face官方模型卡和许可文件,属开发方报告。',
+        content: '另有五项发布值得了解。以下信息来自PromptQuorum于2026年12月23日读取的Hugging Face官方模型卡和许可文件,属开发方报告。',
         items: [
           '**Qwen-Image-2.1** — 据其许可文件,发布于2026年9月20日;其README称视觉生成部分为7B参数,最多支持10张参考图像。Qwen Research License Agreement把使用限定为研究或评估,并把商用指向单独的许可申请,因此原版Qwen-Image的Apache 2.0条件不适用于它。[模型卡](https://huggingface.co/Qwen/Qwen-Image-2.1)',
           '**Z-Image Turbo** — Apache 2.0,6B参数;其模型卡提到8次函数评估、可放入16GB显存的消费级设备,以及中英双语文字渲染。[模型卡](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
@@ -3291,7 +3291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '你的GPU': '8GB显存', '可以运行什么': 'FLUX.1 schnell、SD 3.5、SDXL、Qwen-Image(GGUF)——大部分菜单' },
           { '你的GPU': '12–16GB显存', '可以运行什么': 'FLUX.1 dev和Kontext、更高精度的Qwen-Image' },
-          { '你的GPU': '24GB以上显存', '可以运行什么': '全部模型,包括全质量的FLUX.2 dev' },
+          { '你的GPU': '24GB以上显存', '可以运行什么': '上述模型,以及FLUX.2 dev(GGUF Q4)' },
         ],
         note:
           '大致硬件成本:一块二手RTX 3060 12GB在eBay标价(2026年11月20日读取,二手数据)约为$220–370。2026年12月23日无法重新读取该eBay页面,因此数字来自上一次读取。GPU价格会波动——购买前请核实最新价格。',

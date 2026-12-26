@@ -138,8 +138,8 @@
             type: 'list',
             h2: 'Key Takeaways',
             items: [
-              '<strong>MCP is JSON-RPC 2.0 for tools.</strong> The client connects to servers that expose Tools, Resources, and Prompts. The wire format is the same under Claude Desktop, Goose, Cline, Continue.dev, or LM Studio.',
-              '<strong>Ollama has no built-in MCP client (docs read 23 December 2026).</strong> An MCP client (Goose, Cline, Continue.dev, LM Studio) wraps Ollama and routes tool calls to MCP servers.',
+              '<strong>MCP is JSON-RPC 2.0 for tools.</strong> The client connects to servers that expose Tools, Resources, and Prompts. The wire format is the same under Claude Desktop, Goose, Cline, or LM Studio.',
+              '<strong>Ollama has no built-in MCP client (docs read 23 December 2026).</strong> An MCP client (Goose, Cline, LM Studio) wraps Ollama and routes tool calls to MCP servers.',
               '<strong>Four kinds of server cover most use cases:</strong> filesystem (sandboxed read/write), Postgres (postgres-mcp, restricted mode), Playwright MCP (browser), GitHub (official server). The old reference servers for SQLite, PostgreSQL, Puppeteer and GitHub are archived.',
               '<strong>Tool-call reliability scales with model size.</strong> Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, and Llama 3.3 70B are the models this guide lists for tool calling. Third-party guides report that models under 7B often emit malformed tool calls.'
             ]
@@ -182,7 +182,7 @@
             h2: 'Architecture: How the Pieces Fit',
             items: [
               '<strong>Ollama</strong> runs on 127.0.0.1:11434 and serves an OpenAI-compatible API. It does not know what MCP is — it just answers chat completions and emits tool calls.',
-              '<strong>MCP client</strong> (Goose, Cline, Continue.dev, LM Studio) bridges Ollama and MCP servers. When the model emits a tool call, the client routes it, gets the result, and feeds it back.',
+              '<strong>MCP client</strong> (Goose, Cline, LM Studio) bridges Ollama and MCP servers. When the model emits a tool call, the client routes it, gets the result, and feeds it back.',
               '<strong>MCP servers</strong> are independent subprocesses, one per capability. They speak JSON-RPC 2.0 over stdio. Each server advertises its Tools, Resources, and Prompts.',
               '<strong>Stdio transport keeps everything local.</strong> Servers launch as subprocesses, communicate over stdin/stdout, and exit when the client exits. Nothing routes through the network unless the server itself opens a connection.',
               '<strong>The model sees one flat tool list.</strong> From the model\'s view, there are just tool names like filesystem.read_file, playwright.browser_navigate, github.create_pull_request. The client handles routing.'
@@ -295,8 +295,8 @@
             type: 'list',
             h2: 'Wichtigste Erkenntnisse',
             items: [
-              '<strong>MCP ist JSON-RPC 2.0 für Tools.</strong> Der Client verbindet sich mit Servern, die Tools, Resources und Prompts bereitstellen. Das Wire-Format ist identisch unter Claude Desktop, Goose, Cline, Continue.dev oder LM Studio.',
-              '<strong>Ollama hat keinen eingebauten MCP-Client (Doku gelesen am 23. Dezember 2026).</strong> Ein MCP-Client (Goose, Cline, Continue.dev, LM Studio) umhüllt Ollama und leitet Tool-Calls an MCP-Server weiter.',
+              '<strong>MCP ist JSON-RPC 2.0 für Tools.</strong> Der Client verbindet sich mit Servern, die Tools, Resources und Prompts bereitstellen. Das Wire-Format ist identisch unter Claude Desktop, Goose, Cline oder LM Studio.',
+              '<strong>Ollama hat keinen eingebauten MCP-Client (Doku gelesen am 23. Dezember 2026).</strong> Ein MCP-Client (Goose, Cline, LM Studio) umhüllt Ollama und leitet Tool-Calls an MCP-Server weiter.',
               '<strong>Vier Arten von Servern decken die meisten Anwendungsfälle ab:</strong> Filesystem (isoliertes Lesen/Schreiben), Postgres (postgres-mcp, Restricted-Modus), Playwright MCP (Browser), GitHub (offizieller Server). Die alten Referenz-Server für SQLite, PostgreSQL, Puppeteer und GitHub sind archiviert.',
               '<strong>Tool-Call-Zuverlässigkeit skaliert mit der Modellgröße.</strong> Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B und Llama 3.3 70B sind die Modelle, die dieser Leitfaden für Tool-Calling nennt. Laut Drittanbieter-Anleitungen geben Modelle unter 7B oft fehlerhafte Tool-Calls aus.'
             ]
@@ -339,7 +339,7 @@
             h2: 'Architektur: Wie die Teile zusammenpassen',
             items: [
               '<strong>Ollama</strong> läuft auf 127.0.0.1:11434 und bietet eine OpenAI-kompatible API. Es weiß nicht, was MCP ist — es beantwortet Chat-Completions und gibt Tool-Calls aus.',
-              '<strong>MCP-Client</strong> (Goose, Cline, Continue.dev, LM Studio) verbindet Ollama mit MCP-Servern. Bei einem Tool-Call leitet der Client ihn weiter, holt das Ergebnis und speist es zurück.',
+              '<strong>MCP-Client</strong> (Goose, Cline, LM Studio) verbindet Ollama mit MCP-Servern. Bei einem Tool-Call leitet der Client ihn weiter, holt das Ergebnis und speist es zurück.',
               '<strong>MCP-Server</strong> sind unabhängige Subprozesse, einer pro Fähigkeit. JSON-RPC 2.0 über stdio. Jeder Server bewirbt seine Tools, Resources und Prompts.',
               '<strong>Stdio-Transport hält alles lokal.</strong> Server werden als Subprozesse gestartet, kommunizieren über stdin/stdout und beenden sich, wenn der Client endet.',
               '<strong>Das Modell sieht eine flache Tool-Liste.</strong> Aus Modellsicht gibt es nur Tool-Namen wie filesystem.read_file, playwright.browser_navigate, github.create_pull_request. Der Client übernimmt das Routing.'
@@ -452,8 +452,8 @@
             type: 'list',
             h2: 'Points clés',
             items: [
-              '<strong>MCP est JSON-RPC 2.0 pour les outils.</strong> Le client se connecte à des serveurs qui exposent des Tools, Resources et Prompts. Le format est identique sous Claude Desktop, Goose, Cline, Continue.dev ou LM Studio.',
-              "<strong>Ollama n'a pas de client MCP intégré (documentation lue le 23 décembre 2026).</strong> Un client MCP (Goose, Cline, Continue.dev, LM Studio) enveloppe Ollama et route les tool calls vers les serveurs MCP.",
+              '<strong>MCP est JSON-RPC 2.0 pour les outils.</strong> Le client se connecte à des serveurs qui exposent des Tools, Resources et Prompts. Le format est identique sous Claude Desktop, Goose, Cline ou LM Studio.',
+              "<strong>Ollama n'a pas de client MCP intégré (documentation lue le 23 décembre 2026).</strong> Un client MCP (Goose, Cline, LM Studio) enveloppe Ollama et route les tool calls vers les serveurs MCP.",
               '<strong>Quatre types de serveurs couvrent la plupart des cas :</strong> filesystem (lecture/écriture isolée), Postgres (postgres-mcp, mode restricted), Playwright MCP (navigateur), GitHub (serveur officiel). Les anciens serveurs de référence pour SQLite, PostgreSQL, Puppeteer et GitHub sont archivés.',
               '<strong>La fiabilité des tool calls scale avec la taille du modèle.</strong> Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B et Llama 3.3 70B sont les modèles que ce guide cite pour le tool calling. Selon des guides tiers, les modèles sous 7B produisent souvent des appels malformés.'
             ]
@@ -496,7 +496,7 @@
             h2: 'Architecture : comment les pièces s\'assemblent',
             items: [
               '<strong>Ollama</strong> tourne sur 127.0.0.1:11434 et sert une API compatible OpenAI. Il ne connaît pas MCP — il répond aux chat completions et émet des tool calls.',
-              '<strong>Le client MCP</strong> (Goose, Cline, Continue.dev, LM Studio) fait le pont entre Ollama et les serveurs MCP. Il route les tool calls, récupère les résultats et les réinjecte.',
+              '<strong>Le client MCP</strong> (Goose, Cline, LM Studio) fait le pont entre Ollama et les serveurs MCP. Il route les tool calls, récupère les résultats et les réinjecte.',
               '<strong>Les serveurs MCP</strong> sont des sous-processus indépendants, un par capacité. JSON-RPC 2.0 sur stdio. Chaque serveur annonce ses Tools, Resources et Prompts.',
               '<strong>Le transport stdio garde tout en local.</strong> Les serveurs se lancent en sous-processus et communiquent sur stdin/stdout. Rien ne passe par le réseau sauf si le serveur lui-même ouvre une connexion.',
               "<strong>Le modèle voit une liste d'outils plate.</strong> Du point de vue du modèle, il n'y a que des noms d'outils : filesystem.read_file, playwright.browser_navigate, github.create_pull_request. Le client gère le routage."
@@ -609,8 +609,8 @@
             type: 'list',
             h2: '主要ポイント',
             items: [
-              '<strong>MCP はツール用 JSON-RPC 2.0 プロトコル。</strong>クライアントが Tools・Resources・Prompts を提供するサーバーに接続。Claude Desktop、Goose、Cline、Continue.dev、LM Studio のいずれでもワイヤーフォーマットは同じ。',
-              '<strong>Ollama に MCP クライアントは内蔵されていない（ドキュメントを 2026 年 12 月 23 日に確認）。</strong>MCP クライアント（Goose、Cline、Continue.dev、LM Studio）が Ollama をラップし、ツールコールを MCP サーバーへルーティングする。',
+              '<strong>MCP はツール用 JSON-RPC 2.0 プロトコル。</strong>クライアントが Tools・Resources・Prompts を提供するサーバーに接続。Claude Desktop、Goose、Cline、LM Studio のいずれでもワイヤーフォーマットは同じ。',
+              '<strong>Ollama に MCP クライアントは内蔵されていない（ドキュメントを 2026 年 12 月 23 日に確認）。</strong>MCP クライアント（Goose、Cline、LM Studio）が Ollama をラップし、ツールコールを MCP サーバーへルーティングする。',
               '<strong>4 種類のサーバーで大半のユースケースに対応できます：</strong>filesystem（サンドボックス読み書き）、Postgres（postgres-mcp、restricted モード）、Playwright MCP（ブラウザ）、GitHub（公式サーバー）。SQLite・PostgreSQL・Puppeteer・GitHub 向けの旧リファレンスサーバーはアーカイブ済みです。',
               '<strong>ツールコールの信頼性はモデルサイズとトレーニングに比例。</strong>Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B、Qwen3 32B、Llama 3.3 70B は、このガイドがツールコール用に挙げているモデルです。第三者のガイドによると、7B 未満のモデルは不正なツールコールを出力することが多いとされています。'
             ]
@@ -653,7 +653,7 @@
             h2: 'アーキテクチャ：各部品の関係',
             items: [
               '<strong>Ollama</strong> は 127.0.0.1:11434 でバックグラウンドサービスとして動作し、OpenAI 互換 API を提供。MCP は知らない — チャット補完に応じ、ツールコールを出力するだけ。',
-              '<strong>MCP クライアント</strong>（Goose、Cline、Continue.dev、LM Studio）は橋渡し役。モデルのツールコールを適切なサーバーにルーティングし、結果を会話に戻す。',
+              '<strong>MCP クライアント</strong>（Goose、Cline、LM Studio）は橋渡し役。モデルのツールコールを適切なサーバーにルーティングし、結果を会話に戻す。',
               '<strong>MCP サーバー</strong>は機能ごとに独立したサブプロセス。stdio 経由で JSON-RPC 2.0 を話す。各サーバーが Tools・Resources・Prompts を公開。',
               '<strong>stdio トランスポートですべてをローカルに保つ。</strong>サーバーはクライアントからサブプロセスとして起動され、stdin/stdout で通信。ネットワークを通過しない（ブラウザサーバーを除く）。',
               '<strong>モデルは一つのフラットなツールリストを見る。</strong>モデルからはサーバーの概念がなく filesystem.read_file、playwright.browser_navigate、github.create_pull_request といったツール名のみが見える。ルーティングはクライアントが担当。'
@@ -766,8 +766,8 @@
             type: 'list',
             h2: '核心要点',
             items: [
-              '<strong>MCP 是工具调用的 JSON-RPC 2.0 协议。</strong>客户端连接到公开 Tools、Resources 和 Prompts 的服务器。Claude Desktop、Goose、Cline、Continue.dev 或 LM Studio 下的接线格式完全相同。',
-              '<strong>Ollama 没有内置 MCP 客户端（文档阅读于 2026 年 12 月 23 日）。</strong>需要 MCP 客户端（Goose、Cline、Continue.dev、LM Studio）封装 Ollama，将工具调用路由到 MCP 服务器。',
+              '<strong>MCP 是工具调用的 JSON-RPC 2.0 协议。</strong>客户端连接到公开 Tools、Resources 和 Prompts 的服务器。Claude Desktop、Goose、Cline 或 LM Studio 下的接线格式完全相同。',
+              '<strong>Ollama 没有内置 MCP 客户端（文档阅读于 2026 年 12 月 23 日）。</strong>需要 MCP 客户端（Goose、Cline、LM Studio）封装 Ollama，将工具调用路由到 MCP 服务器。',
               '<strong>四类服务器覆盖大多数场景：</strong>filesystem（沙箱读写）、Postgres（postgres-mcp，restricted 模式）、Playwright MCP（浏览器）、GitHub（官方服务器）。SQLite、PostgreSQL、Puppeteer 和 GitHub 的旧参考服务器已归档。',
               '<strong>工具调用可靠性随模型规模和训练提升。</strong>Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B、Qwen3 32B、Llama 3.3 70B 是本指南列出的工具调用模型。第三方指南称，7B 以下模型经常输出格式错误的工具调用。'
             ]
@@ -810,7 +810,7 @@
             h2: '架构：各部件如何协作',
             items: [
               '<strong>Ollama</strong> 在 127.0.0.1:11434 作为后台服务运行，提供 OpenAI 兼容 API。它不了解 MCP——只是回应聊天补全请求并输出工具调用。',
-              '<strong>MCP 客户端</strong>（Goose、Cline、Continue.dev、LM Studio）是桥梁。当模型输出工具调用时，客户端将其路由到正确的服务器，获取结果并反馈给模型。',
+              '<strong>MCP 客户端</strong>（Goose、Cline、LM Studio）是桥梁。当模型输出工具调用时，客户端将其路由到正确的服务器，获取结果并反馈给模型。',
               '<strong>MCP 服务器</strong>是独立的子进程，每个功能一个。通过 stdio 进行 JSON-RPC 2.0 通信。每个服务器公开其 Tools、Resources 和 Prompts。',
               '<strong>stdio 传输使一切保持本地。</strong>服务器由客户端启动，通过 stdin/stdout 通信，客户端退出时服务器也退出。除非服务器本身需要（如浏览器服务器），否则不经过网络。',
               '<strong>模型看到的是一个扁平工具列表。</strong>从模型视角看，只有 filesystem.read_file、playwright.browser_navigate、github.create_pull_request 等工具名称。路由由客户端处理。'

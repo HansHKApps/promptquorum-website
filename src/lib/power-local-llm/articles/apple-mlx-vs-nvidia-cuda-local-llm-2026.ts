@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarks: {
         id: 'benchmarks',
-        title: 'Performance Benchmarks: Tokens Per Second by Model',
+        title: '7B Benchmark: Tokens Per Second by Chip',
         image: '/images/apple-mlx-vs-nvidia-cuda-benchmark-hero-en.webp',
         imageCaption: 'llama.cpp Llama 2 7B Q4_0, developer-reported: M5 Ultra 179.1, M5 Max 119.9, RTX 4090 186.2, RTX 5090 290.0 tok/s. The 43GB Llama 3.3 70B file needs more memory than either card has.',
         content: 'Inference speed is measured in tokens per second (tok/s) — higher is better for interactive use. NVIDIA dominates small model speed; Apple wins when models exceed [VRAM capacity](/local-llms/how-much-vram-local-llm).',
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Power Consumption: Apple\'s Published Maximum Is Lower',
-        content: 'Apple publishes wall-measured [idle and maximum power](https://support.apple.com/en-us/102027) for Mac Studio: 200 W maximum for the tested M5 Max model, against 450 W board power for an RTX 4090 card alone. At 8 hours a day and $0.15/kWh, running continuously at those maximums would cost about $88 vs $197 a year, a $109 difference before counting the rest of the PC.',
+        content: 'Apple publishes wall-measured [idle and maximum power](https://support.apple.com/en-us/102027) for Mac Studio: 200 W maximum for the tested M5 Max model, against 450 W board power for an RTX 4090 card alone. At 8 hours a day and $0.15/kWh, running at those maximums for those 8 hours would cost about $88 vs $197 a year, a $109 difference before counting the rest of the PC.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Published maximums are 200 W for the whole M5 Max Mac Studio and 450 W for an RTX 4090 card alone; at 8 hours a day and $0.15/kWh that is about $88 vs $197 a year (450 W × 2,920 h = 1,314 kWh × $0.15).' },
           { type: 'plain-terms', text: 'These are upper limits. Actual draw while running an LLM can be much lower on both systems, and we have not measured it.' },
@@ -767,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarks: {
         id: 'benchmarks',
-        title: 'Leistungs-Benchmarks: Tokens pro Sekunde nach Modell',
+        title: '7B-Benchmark: Tokens pro Sekunde je Chip',
         image: '/images/apple-mlx-vs-nvidia-cuda-benchmark-hero-de.webp',
         imageCaption: 'llama.cpp, Llama 2 7B Q4_0, Entwicklerangaben: M5 Ultra 179,1, M5 Max 119,9, RTX 4090 186,2, RTX 5090 290,0 Tok/s. Die 43-GB-Datei von Llama 3.3 70B braucht mehr Speicher, als die Karten haben.',
         content: 'Inferenzgeschwindigkeit wird in Tokens pro Sekunde (Tok/s) gemessen — höher ist besser für interaktive Nutzung. NVIDIA dominiert bei kleinen Modell-Geschwindigkeiten; Apple gewinnt, wenn Modelle die VRAM-Kapazität überschreiten.',
@@ -858,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Stromverbrauch: Apples veröffentlichter Höchstwert ist niedriger',
-        content: 'Apple veröffentlicht an der Steckdose gemessene [Leerlauf- und Höchstwerte](https://support.apple.com/en-us/102027) für den Mac Studio: maximal 200 W beim getesteten M5-Max-Modell, gegenüber 450 W Board-Leistung allein für eine RTX-4090-Karte. Bei 8 Stunden täglich und $0,15/kWh entspräche Dauerbetrieb an diesen Höchstwerten etwa $88 vs. $197 im Jahr, ohne den restlichen PC.',
+        content: 'Apple veröffentlicht an der Steckdose gemessene [Leerlauf- und Höchstwerte](https://support.apple.com/en-us/102027) für den Mac Studio: maximal 200 W beim getesteten M5-Max-Modell, gegenüber 450 W Board-Leistung allein für eine RTX-4090-Karte. Bei 8 Stunden täglich und $0,15/kWh entspräche der Betrieb an diesen Höchstwerten während dieser 8 Stunden etwa $88 vs. $197 im Jahr, ohne den restlichen PC.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Die veröffentlichten Höchstwerte sind 200 W für den gesamten Mac Studio M5 Max und 450 W allein für eine RTX-4090-Karte; bei 8 Stunden täglich und $0,15/kWh sind das etwa $88 vs. $197 im Jahr (450 W × 2.920 h = 1.314 kWh × $0,15).' },
           { type: 'plain-terms', text: 'Das sind Obergrenzen. Beim Ausführen eines LLM kann die Aufnahme bei beiden Systemen deutlich niedriger sein; wir haben sie nicht gemessen.' },
@@ -1259,7 +1259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarks: {
         id: 'benchmarks',
-        title: 'Benchmarks de performance : tokens par seconde par modèle',
+        title: 'Benchmark 7B : tokens par seconde selon la puce',
         image: '/images/apple-mlx-vs-nvidia-cuda-benchmark-hero-fr.webp',
         imageCaption: 'llama.cpp, Llama 2 7B Q4_0, chiffres de développeurs : M5 Ultra 179.1, M5 Max 119.9, RTX 4090 186.2, RTX 5090 290.0 tok/s. Le fichier de 43 Go de Llama 3.3 70B dépasse la mémoire de ces cartes.',
         content: 'La vitesse d\'inférence est mesurée en tokens par seconde (tok/s) — plus c\'est élevé, mieux c\'est pour l\'utilisation interactive. NVIDIA domine la vitesse sur les petits modèles ; Apple gagne quand les modèles dépassent la capacité VRAM.',
@@ -1350,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Consommation : le maximum publié par Apple est plus bas',
-        content: 'Apple publie les [puissances au repos et maximales](https://support.apple.com/en-us/102027) du Mac Studio, mesurées à la prise : 200 W au maximum pour le modèle M5 Max testé, contre 450 W de puissance de carte pour une RTX 4090 seule. À 8 heures par jour et $0.15/kWh, un fonctionnement continu à ces maximums coûterait environ $88 contre $197 par an, sans le reste du PC.',
+        content: 'Apple publie les [puissances au repos et maximales](https://support.apple.com/en-us/102027) du Mac Studio, mesurées à la prise : 200 W au maximum pour le modèle M5 Max testé, contre 450 W de puissance de carte pour une RTX 4090 seule. À 8 heures par jour et $0.15/kWh, un fonctionnement à ces maximums pendant ces 8 heures coûterait environ $88 contre $197 par an, sans le reste du PC.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Les maximums publiés sont de 200 W pour tout le Mac Studio M5 Max et de 450 W pour une carte RTX 4090 seule ; à 8 heures par jour et $0.15/kWh, cela fait environ $88 contre $197 par an (450 W × 2 920 h = 1 314 kWh × $0.15).' },
           { type: 'plain-terms', text: 'Ce sont des plafonds. La consommation réelle pendant l\'exécution d\'un LLM peut être bien plus basse sur les deux systèmes ; nous ne l\'avons pas mesurée.' },
@@ -1827,7 +1827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarks: {
         id: 'benchmarks',
-        title: 'パフォーマンスベンチマーク：モデル別トークン/秒',
+        title: '7Bベンチマーク：チップ別トークン/秒',
         image: '/images/apple-mlx-vs-nvidia-cuda-benchmark-hero-ja.webp',
         imageCaption: 'llama.cpp、Llama 2 7B Q4_0、開発者報告値：M5 Ultra 179.1、M5 Max 119.9、RTX 4090 186.2、RTX 5090 290.0 tok/s。43GBのLlama 3.3 70Bはこれらのカードのメモリを超えます。',
         content: '推論速度はトークン/秒（tok/s）で測定—インタラクティブな使用では高いほど良い。NVIDIAは小型モデルの速度で優位；AppleはモデルがVRAM容量を超える場合に勝ります。',
@@ -1919,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: '消費電力：Appleの公表最大値のほうが低い',
-        content: 'AppleはMac Studioのコンセント実測の[アイドル時と最大消費電力](https://support.apple.com/en-us/102027)を公開しています。テストされたM5 Maxモデルは最大200 W、RTX 4090はカード単体のボード電力が450 Wです。1日8時間、$0.15/kWhでこの最大値のまま動かし続けると、年間約$88と$197になります（PCの他の部品は含みません）。',
+        content: 'AppleはMac Studioのコンセント実測の[アイドル時と最大消費電力](https://support.apple.com/en-us/102027)を公開しています。テストされたM5 Maxモデルは最大200 W、RTX 4090はカード単体のボード電力が450 Wです。1日8時間、$0.15/kWhでこの8時間を最大値で動かすと、年間約$88と$197になります（PCの他の部品は含みません）。',
         snippetBlocks: [
           { type: 'one-sentence', text: '公表最大値はMac Studio M5 Max全体で200 W、RTX 4090カード単体で450 Wです。1日8時間、$0.15/kWhでは年間約$88対$197です（450 W × 2,920 h = 1,314 kWh × $0.15）。' },
           { type: 'plain-terms', text: 'これは上限値です。LLM実行中の実際の消費電力はどちらもずっと低い可能性があり、当サイトでは計測していません。' },
@@ -2508,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarks: {
         id: 'benchmarks',
-        title: '性能基准测试：各模型每秒token数',
+        title: '7B基准测试：各芯片每秒token数',
         image: '/images/apple-mlx-vs-nvidia-cuda-benchmark-hero-zh.webp',
         imageCaption: 'llama.cpp，Llama 2 7B Q4_0，开发者上报：M5 Ultra 179.1，M5 Max 119.9，RTX 4090 186.2，RTX 5090 290.0 tok/s。43GB的Llama 3.3 70B超出这两张卡的显存。',
         content: '推理速度以每秒token数（tok/s）衡量——越高越好用于交互。NVIDIA在小模型速度上占优；Apple在模型超出VRAM容量时获胜。',
@@ -2599,7 +2599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: '功耗：Apple公布的最大值更低',
-        content: 'Apple公布了Mac Studio在插座端实测的[待机与最大功耗](https://support.apple.com/en-us/102027)：受测M5 Max机型最大200 W，而单张RTX 4090显卡的板卡功耗为450 W。按每天8小时、$0.15/kWh计算，若一直以最大值运行，每年约$88对$197，且未计入PC其他部件。',
+        content: 'Apple公布了Mac Studio在插座端实测的[待机与最大功耗](https://support.apple.com/en-us/102027)：受测M5 Max机型最大200 W，而单张RTX 4090显卡的板卡功耗为450 W。按每天8小时、$0.15/kWh计算，若这8小时都以最大值运行，每年约$88对$197，且未计入PC其他部件。',
         snippetBlocks: [
           { type: 'one-sentence', text: '公布的最大值为：Mac Studio M5 Max整机200 W，RTX 4090单卡450 W；按每天8小时、$0.15/kWh，每年约$88对$197（450 W × 2,920 h = 1,314 kWh × $0.15）。' },
           { type: 'plain-terms', text: '这些只是上限。运行LLM时两套系统的实际功耗都可能低得多，本站未做测量。' },
@@ -3000,7 +3000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarks: {
         id: 'benchmarks',
-        title: 'Benchmarks de rendimiento: tokens por segundo por modelo',
+        title: 'Benchmark 7B: tokens por segundo según el chip',
         image: '/images/apple-mlx-vs-nvidia-cuda-benchmark-hero-es.webp',
         imageCaption: 'llama.cpp, Llama 2 7B Q4_0, datos de desarrolladores: M5 Ultra 179.1, M5 Max 119.9, RTX 4090 186.2, RTX 5090 290.0 tok/s. El archivo de 43GB de Llama 3.3 70B supera la memoria de esas tarjetas.',
         content: 'La velocidad de inferencia se mide en tokens por segundo (tok/s) — cuanto mayor, mejor para uso interactivo. NVIDIA domina en velocidad con modelos pequeños; Apple gana cuando los modelos superan la [capacidad de VRAM](/es/local-llms/how-much-vram-local-llm).',
@@ -3093,7 +3093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Consumo eléctrico: el máximo publicado por Apple es menor',
-        content: 'Apple publica el [consumo en reposo y máximo](https://support.apple.com/en-us/102027) del Mac Studio medido en el enchufe: 200 W como máximo en el modelo M5 Max probado, frente a 450 W de potencia de placa de una sola tarjeta RTX 4090. A 8 horas al día y $0.15/kWh, funcionar continuamente a esos máximos costaría unos $88 vs $197 al año, sin contar el resto del PC.',
+        content: 'Apple publica el [consumo en reposo y máximo](https://support.apple.com/en-us/102027) del Mac Studio medido en el enchufe: 200 W como máximo en el modelo M5 Max probado, frente a 450 W de potencia de placa de una sola tarjeta RTX 4090. A 8 horas al día y $0.15/kWh, funcionar a esos máximos durante esas 8 horas costaría unos $88 vs $197 al año, sin contar el resto del PC.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Los máximos publicados son 200 W para todo el Mac Studio M5 Max y 450 W para una tarjeta RTX 4090 sola; a 8 horas al día y $0.15/kWh son unos $88 vs $197 al año (450 W × 2,920 h = 1,314 kWh × $0.15).' },
           { type: 'plain-terms', text: 'Son límites superiores. El consumo real al ejecutar un LLM puede ser bastante menor en ambos sistemas, y no lo hemos medido.' },
@@ -3610,7 +3610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarks: {
         id: 'benchmarks',
-        title: 'Benchmarks de desempenho: tokens por segundo por modelo',
+        title: 'Benchmark 7B: tokens por segundo por chip',
         image: '/images/apple-mlx-vs-nvidia-cuda-benchmark-hero-pt.webp',
         imageCaption: 'llama.cpp, Llama 2 7B Q4_0, dados de desenvolvedores: M5 Ultra 179.1, M5 Max 119.9, RTX 4090 186.2, RTX 5090 290.0 tok/s. O arquivo de 43GB do Llama 3.3 70B excede a memória dessas placas.',
         content: 'A velocidade de inferência é medida em tokens por segundo (tok/s) — quanto maior, melhor para uso interativo. A NVIDIA domina na velocidade de modelos pequenos; a Apple vence quando os modelos excedem a [capacidade de VRAM](/pt/local-llms/how-much-vram-local-llm).',
@@ -3703,7 +3703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Consumo de energia: o máximo publicado pela Apple é menor',
-        content: 'A Apple publica o [consumo em repouso e máximo](https://support.apple.com/en-us/102027) do Mac Studio medido na tomada: no máximo 200 W no modelo M5 Max testado, ante 450 W de potência de placa de uma única RTX 4090. Com 8 horas por dia a $0.15/kWh, rodar continuamente nesses máximos custaria cerca de $88 vs $197 por ano, sem contar o resto do PC.',
+        content: 'A Apple publica o [consumo em repouso e máximo](https://support.apple.com/en-us/102027) do Mac Studio medido na tomada: no máximo 200 W no modelo M5 Max testado, ante 450 W de potência de placa de uma única RTX 4090. Com 8 horas por dia a $0.15/kWh, rodar nesses máximos durante essas 8 horas custaria cerca de $88 vs $197 por ano, sem contar o resto do PC.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Os máximos publicados são 200 W para todo o Mac Studio M5 Max e 450 W só para uma placa RTX 4090; com 8 horas por dia a $0.15/kWh isso dá cerca de $88 vs $197 por ano (450 W × 2,920 h = 1,314 kWh × $0.15).' },
           { type: 'plain-terms', text: 'São limites superiores. O consumo real ao rodar um LLM pode ser bem menor nos dois sistemas, e não o medimos.' },
@@ -4220,7 +4220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarks: {
         id: 'benchmarks',
-        title: 'معايير الأداء: الرموز في الثانية لكل نموذج',
+        title: 'معيار 7B: الرموز في الثانية لكل شريحة',
         image: '/images/apple-mlx-vs-nvidia-cuda-benchmark-hero-ar.webp',
         imageCaption: 'llama.cpp، ‏Llama 2 7B Q4_0، أرقام المطورين: M5 Ultra ‏179.1، وM5 Max ‏119.9، وRTX 4090 ‏186.2، وRTX 5090 ‏290.0 رمز/ثانية. ملف Llama 3.3 70B البالغ 43GB يتجاوز ذاكرة هاتين البطاقتين.',
         content: 'تُقاس سرعة الاستنتاج بالرموز في الثانية — كلما ارتفعت كانت أفضل للاستخدام التفاعلي. تهيمن NVIDIA على السرعة مع النماذج الصغيرة؛ وتفوز Apple حين تتجاوز النماذج [سعة VRAM](/ar/local-llms/how-much-vram-local-llm).',
@@ -4313,7 +4313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'استهلاك الطاقة: الحد الأقصى المنشور من Apple أقل',
-        content: 'تنشر Apple [الاستهلاك في الخمول والحد الأقصى](https://support.apple.com/en-us/102027) لـMac Studio مقاسًا من المقبس: 200 واط كحد أقصى لطراز M5 Max المختبَر، مقابل قدرة لوحة 450 واط لبطاقة RTX 4090 وحدها. وبتشغيل 8 ساعات يوميًا بسعر $0.15 لكل kWh، فإن العمل المتواصل عند هذين الحدين يكلّف نحو $88 مقابل $197 سنويًا، دون بقية الحاسوب.',
+        content: 'تنشر Apple [الاستهلاك في الخمول والحد الأقصى](https://support.apple.com/en-us/102027) لـMac Studio مقاسًا من المقبس: 200 واط كحد أقصى لطراز M5 Max المختبَر، مقابل قدرة لوحة 450 واط لبطاقة RTX 4090 وحدها. وبتشغيل 8 ساعات يوميًا بسعر $0.15 لكل kWh، فإن العمل عند هذين الحدين خلال تلك الساعات الثماني يكلّف نحو $88 مقابل $197 سنويًا، دون بقية الحاسوب.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'الحدود القصوى المنشورة 200 واط لجهاز Mac Studio M5 Max كاملًا و450 واط لبطاقة RTX 4090 وحدها؛ وبتشغيل 8 ساعات يوميًا بسعر $0.15 لكل kWh يعني ذلك نحو $88 مقابل $197 سنويًا (450 واط × 2,920 ساعة = 1,314 kWh × $0.15).' },
           { type: 'plain-terms', text: 'هذه حدود عليا. قد يكون الاستهلاك الفعلي أثناء تشغيل نموذج أقل بكثير في النظامين، ولم نقِسه.' },
@@ -4831,7 +4831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarks: {
         id: 'benchmarks',
-        title: '성능 벤치마크: 모델별 토큰/초',
+        title: '7B 벤치마크: 칩별 토큰/초',
         image: '/images/apple-mlx-vs-nvidia-cuda-benchmark-hero-ko.webp',
         imageCaption: 'llama.cpp, Llama 2 7B Q4_0, 개발자 보고: M5 Ultra 179.1, M5 Max 119.9, RTX 4090 186.2, RTX 5090 290.0 tok/s. 43GB Llama 3.3 70B는 두 카드의 메모리를 초과합니다.',
         content: '추론 속도는 토큰/초(tok/s)로 측정됩니다 — 높을수록 대화형 사용에 좋습니다. NVIDIA는 소형 모델에서 속도가 우세하며, Apple은 모델이 [VRAM 용량](/ko/local-llms/how-much-vram-local-llm)을 초과할 때 우세합니다.',
@@ -4924,7 +4924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: '전력 소비: Apple이 공개한 최대값이 더 낮음',
-        content: 'Apple은 콘센트에서 측정한 Mac Studio의 [유휴 및 최대 소비전력](https://support.apple.com/en-us/102027)을 공개합니다. 테스트한 M5 Max 모델은 최대 200 W이고, RTX 4090은 카드 단독 보드 전력이 450 W입니다. 하루 8시간, $0.15/kWh로 이 최대값에서 계속 실행하면 연간 약 $88 대 $197이며, 나머지 PC 부품은 제외한 값입니다.',
+        content: 'Apple은 콘센트에서 측정한 Mac Studio의 [유휴 및 최대 소비전력](https://support.apple.com/en-us/102027)을 공개합니다. 테스트한 M5 Max 모델은 최대 200 W이고, RTX 4090은 카드 단독 보드 전력이 450 W입니다. 하루 8시간, $0.15/kWh로 그 8시간 동안 이 최대값으로 실행하면 연간 약 $88 대 $197이며, 나머지 PC 부품은 제외한 값입니다.',
         snippetBlocks: [
           { type: 'one-sentence', text: '공개된 최대값은 Mac Studio M5 Max 전체 200 W, RTX 4090 카드 단독 450 W입니다. 하루 8시간, $0.15/kWh 기준 연간 약 $88 대 $197입니다(450 W × 2,920 h = 1,314 kWh × $0.15).' },
           { type: 'plain-terms', text: '이는 상한값입니다. LLM 실행 중 실제 소비전력은 두 시스템 모두 훨씬 낮을 수 있으며, 저희는 측정하지 않았습니다.' },
