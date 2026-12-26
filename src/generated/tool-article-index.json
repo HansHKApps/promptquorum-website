@@ -10,6 +10,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "localmee-review",
         "title": "Localmee Review: 10 Free Uses, Then a Pro Plan",
@@ -70,14 +78,6 @@
         "slug": "aiden-review",
         "title": "Aiden Review: Install aiden-runtime, Not npm aiden",
         "url": "/power-local-llm/aiden-review",
-        "dateModified": "2026-12-25",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "aiursoft-ollama-gateway-review",
-        "title": "Ollama Gateway Review: Change the Default Admin Login",
-        "url": "/power-local-llm/aiursoft-ollama-gateway-review",
         "dateModified": "2026-12-25",
         "tier": "about"
       }
@@ -900,6 +900,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "radostllm-review",
         "title": "RadostLLM Review: What Free Lite Leaves Out and Pro Costs",
@@ -960,14 +968,6 @@
         "slug": "lonelynathan-review",
         "title": "LonelyNathan Review: Not Linux-Only, Docker Required",
         "url": "/power-local-llm/lonelynathan-review",
-        "dateModified": "2026-12-25",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mlx-studio-review",
-        "title": "MLX Studio Review: vMLX Server Defaults to All Interfaces",
-        "url": "/power-local-llm/mlx-studio-review",
         "dateModified": "2026-12-25",
         "tier": "about"
       }
@@ -3079,6 +3079,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "best-local-llms-for-coding",
         "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
         "url": "/local-llms/best-local-llms-for-coding",
@@ -3107,14 +3115,6 @@
         "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
         "url": "/power-local-llm/local-ai-agents-with-mcp",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
-        "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-20",
         "tier": "about"
       },
       {
@@ -3164,6 +3164,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "inferpal-review",
         "title": "Inferpal Review: Local Coding Agent for Visual Studio and VS Code",
@@ -3193,14 +3201,6 @@
         "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
         "url": "/power-local-llm/local-ai-agents-with-mcp",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
-        "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-20",
         "tier": "about"
       },
       {
@@ -3310,19 +3310,19 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "pathrule-review",
         "title": "Pathrule Review: Without --local, Prompts Go to Cloud",
         "url": "/power-local-llm/pathrule-review",
         "dateModified": "2026-12-25",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
-        "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-20",
         "tier": "about"
       },
       {
@@ -3398,9 +3398,9 @@
       {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
         "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -14330,6 +14330,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "aiursoft-ollama-gateway-review",
         "title": "Ollama Gateway Review: Change the Default Admin Login",
@@ -14358,14 +14366,6 @@
         "slug": "octipus-review",
         "title": "Octipus: The Installer Builds Main, Not a Release",
         "url": "/power-local-llm/octipus-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "paddleocr-review",
-        "title": "PaddleOCR.com Opens a Baidu Cloud: How to Run It Locally",
-        "url": "/power-local-llm/paddleocr-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
@@ -14546,7 +14546,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 171,
+    "totalCount": 170,
     "capped": true
   },
   "DoodleNote": {
@@ -18280,6 +18280,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "askbotty-review",
         "title": "AskBotty Review: 3 Free Messages a Day, iOS 18 Needed",
@@ -18340,14 +18348,6 @@
         "slug": "nodal-review",
         "title": "Nodal Review: Free Download, but Every Feature Needs a Purchase",
         "url": "/power-local-llm/nodal-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ondia-review",
-        "title": "Ondia Review: The Free Plan Stops After 3 Minutes per Recording",
-        "url": "/power-local-llm/ondia-review",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
       }
@@ -28454,6 +28454,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "hexabot-review",
         "title": "Hexabot Review: The Free Plan Is One User, Ten Workflows",
@@ -28506,14 +28514,6 @@
         "slug": "best-cpu-only-llm",
         "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
         "url": "/local-llms/best-cpu-only-llm",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "fastest-local-llms-low-end-pcs",
-        "title": "Fastest Local LLMs for Low-End PCs 2026: CPU-Only Guide",
-        "url": "/local-llms/fastest-local-llms-low-end-pcs",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
@@ -38262,6 +38262,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (formerly Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "radostllm-review",
         "title": "RadostLLM Review: What Free Lite Leaves Out and Pro Costs",
@@ -38316,17 +38324,9 @@
         "url": "/power-local-llm/archon-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlas-review",
-        "title": "Atlas Review: Built-In Agent Needs Paid AI Credits",
-        "url": "/power-local-llm/atlas-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 282,
+    "totalCount": 283,
     "capped": true
   },
   "AutoRAG": {

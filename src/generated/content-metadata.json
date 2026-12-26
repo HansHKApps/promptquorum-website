@@ -2120,20 +2120,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-comparison-hero-en.webp",
-          "title": "AI coding assistants comparison: Cline (free, open source), Grok Build (formerly Cursor, from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, enterprise-only), Tabnine ($39/mo, now owned by Tricentis), Devin Desktop formerly Windsurf (free/$20/mo). Continue.dev is read-only. All support local LLMs with varying setup complexity."
-        },
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-integration-en.svg",
-          "title": "Local LLM integration depth chart (setup ease vs feature completeness) from the original comparison. Continue.dev is now read-only; Cline is the documented reference."
-        },
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-privacy-en.svg",
-          "title": "Data flow comparison: local-model setups such as Cline or Continue.dev (inference stays on machine), Grok Build (formerly Cursor) hybrid (queries to Grok Build), Sourcegraph Cody cloud (code context to Sourcegraph), Tabnine self-hosted (your infrastructure), GitHub Copilot (code to Microsoft), Windsurf hybrid (optional). Local or self-hosted setups limit what leaves your machine, but do not by themselves establish GDPR or HIPAA compliance."
-        }
-      ]
+      "images": []
     },
     "best-local-llms-code-review": {
       "dateModified": "2026-12-11",
