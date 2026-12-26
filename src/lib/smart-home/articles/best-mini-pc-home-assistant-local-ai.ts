@@ -14,12 +14,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Best Mini PCs for Home Assistant + Local AI (2026)',
     seoTitle: 'Best Mini PC for Home Assistant + Local AI in 2026',
     intro:
-      'The best mini PC for Home Assistant plus a local LLM on one box in 2026 is the Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) from about $799, which runs the hub, Frigate, and a 7B model via Ollama. On a budget, an Intel N150 box like the Beelink EQ14 or GMKtec G3 Plus (about $330–360) runs Home Assistant and a small model. For the strongest on-device AI and vision, the GEEKOM A9 Max (Ryzen AI 9 HX 370, about $1,299–1,599) steps up further. This buyer\'s guide compares all five specific units side by side, gives a direct recommendation for each use case, and covers setup notes — cross-linking to the local-llms hardware guide for VRAM depth.',
+      'The best mini PC for Home Assistant plus a local LLM on one box in 2026 is the Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB), about $799 (Beelink list price on 25 October 2026), which runs the hub, Frigate, and a 7B model via Ollama. On a budget, an Intel N150 box like the Beelink EQ14 or GMKtec G3 Plus (about $330–360) runs Home Assistant and a small model. For the strongest on-device AI and vision, the GEEKOM A9 Max (Ryzen AI 9 HX 370, about $1,299–1,599) steps up further. This buyer\'s guide compares all five specific units side by side, gives a direct recommendation for each use case, and covers setup notes — cross-linking to the local-llms hardware guide for VRAM depth.',
     metaDescription:
-      'Best mini PC for Home Assistant 2026: Beelink SER8 (from ~$799) for Frigate + a 7B model, N150 boxes (~$330–360) for budget, GEEKOM A9 Max for AI.',
+      'Best mini PC for Home Assistant 2026: Beelink SER8 for Frigate + a 7B model, N150 boxes (~$330–360) for budget, GEEKOM A9 Max for AI.',
     heroImage: '/images/best-mini-pc-home-assistant-local-ai-class-comparison-hero-en.webp',
     twitterDescription:
-      'Best mini PC for Home Assistant 2026: Beelink SER8 (from ~$799) runs Frigate + a 7B model on Ollama; budget Intel N150 boxes (~$330–360); GEEKOM A9 Max (~$1,299+) for on-device AI. 5 units compared.',
+      'Best mini PC for Home Assistant 2026: Beelink SER8 runs Frigate + a 7B model on Ollama; budget Intel N150 boxes (~$330–360); GEEKOM A9 Max (~$1,299+) for on-device AI. 5 units compared.',
     readTime: '10 min read',
     educationalLevel: 'Intermediate',
     audience: 'Buyers choosing a mini PC for Home Assistant and local AI',
@@ -32,14 +32,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home assistant mini pc 2026',
     ],
     leadAnswerBlock:
-      '**The best all-round mini PC for Home Assistant plus a local LLM in 2026 is the Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) from about $799 — it runs the hub, Frigate, and a 7B model on Ollama on one box.** For a budget or fanless build, an Intel N150 box like the Beelink EQ14 or GMKtec G3 Plus (about $330–360) runs Home Assistant and a small model. For the strongest on-device AI, the GEEKOM A9 Max (about $1,299–1,599) steps up further. Prioritise RAM and the iGPU over raw CPU clock for AI latency.',
+      '**The best all-round mini PC for Home Assistant plus a local LLM in 2026 is the Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB), about $799 (Beelink list price on 25 October 2026) — it runs the hub, Frigate, and a 7B model on Ollama on one box.** For a budget or fanless build, an Intel N150 box like the Beelink EQ14 or GMKtec G3 Plus (about $330–360) runs Home Assistant and a small model. For the strongest on-device AI, the GEEKOM A9 Max (about $1,299–1,599) steps up further. Prioritise RAM and the iGPU over raw CPU clock for AI latency.',
     quickAnswerTop: {
       en: {
         question: 'What mini PC is best for Home Assistant and local AI in 2026?',
         answer:
-          'For most people the Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB, from about $799) is the best pick — its strong iGPU runs a 7B model on Ollama alongside Home Assistant, Frigate, and Whisper. On a budget or for a near-fanless box, an Intel N150 mini PC such as the Beelink EQ14 or GMKtec G3 Plus (about $330–360) runs Home Assistant plus a small model. For the strongest on-device AI and vision, a Ryzen AI mini PC like the GEEKOM A9 Max (about $1,299–1,599) steps up further.',
+          'For most people the Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB, about $799 Beelink list price on 25 October 2026) is the best pick — its strong iGPU runs a 7B model on Ollama alongside Home Assistant, Frigate, and Whisper. On a budget or for a near-fanless box, an Intel N150 mini PC such as the Beelink EQ14 or GMKtec G3 Plus (about $330–360) runs Home Assistant plus a small model. For the strongest on-device AI and vision, a Ryzen AI mini PC like the GEEKOM A9 Max (about $1,299–1,599) steps up further.',
         bullets: [
-          'Best all-round: Beelink SER8 (Ryzen 7 8845HS, 24 GB) from ~$799 — HA + Frigate + a 7B model on Ollama',
+          'Best all-round: Beelink SER8 (Ryzen 7 8845HS, 24 GB), about $799 (Beelink list price on 25 October 2026) — HA + Frigate + a 7B model on Ollama',
           'Budget / near-fanless: Intel N150 (Beelink EQ14, GMKtec G3 Plus) ~$330–360 — HA + a small model',
           'Best for local AI: GEEKOM A9 Max (Ryzen AI 9 HX 370) ~$1,299–1,599 — strongest iGPU + NPU for vision',
           'Prioritise RAM and a capable iGPU over CPU clock; more RAM fits a larger model',
@@ -74,7 +74,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Prioritise RAM and a capable integrated GPU or NPU over raw CPU clock',
           'A low-power Intel N150 mini PC (~$330–360) runs Home Assistant and a small model',
-          'A Ryzen 7/9 mini PC with a strong iGPU (from ~$799) handles a 7B model alongside the hub',
+          'A Ryzen 7/9 mini PC with a strong iGPU (about $799, Beelink list price on 25 October 2026) handles a 7B model alongside the hub',
           'A Ryzen AI NPU-equipped mini PC (~$1,299+) is the strongest option for on-device AI and vision',
           'One mini PC can run Home Assistant, Ollama, Whisper, and Frigate together',
           'See the cross-cluster local-llms hardware guide for VRAM specifics',
@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Best Mini PCs for Home Assistant + Local AI (2026)',
-      description: 'Best mini PC for Home Assistant 2026: Beelink SER8 (from ~$799) for Frigate + a 7B model, N150 boxes (~$330–360) for budget, GEEKOM A9 Max for AI.',
+      description: 'Best mini PC for Home Assistant 2026: Beelink SER8 for Frigate + a 7B model, N150 boxes (~$330–360) for budget, GEEKOM A9 Max for AI.',
       url: 'https://www.promptquorum.com/smart-home/best-mini-pc-home-assistant-local-ai',
       inLanguage: 'en',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -415,12 +415,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أفضل ⁨Mini PCs⁩ لـ ⁨Home Assistant⁩ + الذكاء الاصطناعي المحلي (⁨2026⁩)',
     seoTitle: 'أفضل ⁨Mini PC⁩ لـ ⁨Home Assistant + LLM⁩ محلي ⁨2026⁩',
     intro:
-      'أفضل mini PC لـ Home Assistant مع نموذج LLM محلي على صندوق واحد في 2026 هو Beelink SER8 (Ryzen 7 8845HS، Radeon 780M، 24 GB) بنحو ‎$799+‎، إذ يشغّل المركز وFrigate ونموذج 7B عبر Ollama. وبميزانية محدودة، يشغّل صندوق Intel N150 مثل Beelink EQ14 أو GMKtec G3 Plus (نحو ‎$330–360‎) Home Assistant ونموذجًا صغيرًا. وللحصول على أقوى ذكاء اصطناعي على الجهاز ورؤية، يرتقي GEEKOM A9 Max (Ryzen AI 9 HX 370، نحو ‎$1,299–1,599‎) خطوة أخرى. يقارن هذا الدليل الشرائي الأجهزة الخمسة المحددة جنبًا إلى جنب، ويقدّم توصية مباشرة لكل حالة استخدام، ويغطي ملاحظات الإعداد — مع إحالات متقاطعة إلى دليل أجهزة local-llms لتفاصيل VRAM.',
+      'أفضل mini PC لـ Home Assistant مع نموذج LLM محلي على صندوق واحد في 2026 هو Beelink SER8 (Ryzen 7 8845HS، Radeon 780M، 24 GB) بنحو ‎$799‎ (سعر قائمة Beelink في 25 أكتوبر 2026)، إذ يشغّل المركز وFrigate ونموذج 7B عبر Ollama. وبميزانية محدودة، يشغّل صندوق Intel N150 مثل Beelink EQ14 أو GMKtec G3 Plus (نحو ‎$330–360‎) Home Assistant ونموذجًا صغيرًا. وللحصول على أقوى ذكاء اصطناعي على الجهاز ورؤية، يرتقي GEEKOM A9 Max (Ryzen AI 9 HX 370، نحو ‎$1,299–1,599‎) خطوة أخرى. يقارن هذا الدليل الشرائي الأجهزة الخمسة المحددة جنبًا إلى جنب، ويقدّم توصية مباشرة لكل حالة استخدام، ويغطي ملاحظات الإعداد — مع إحالات متقاطعة إلى دليل أجهزة local-llms لتفاصيل VRAM.',
     metaDescription:
-      'أفضل mini PC لـ Home Assistant 2026: Beelink SER8 (نحو ‎$799+‎) لـ Frigate، وأجهزة N150 (‎$330–360‎) للميزانية، وGEEKOM A9 Max للذكاء الاصطناعي.',
+      'أفضل mini PC لـ Home Assistant 2026: Beelink SER8 لـ Frigate، وأجهزة N150 (‎$330–360‎) للميزانية، وGEEKOM A9 Max للذكاء الاصطناعي.',
     heroImage: '/images/best-mini-pc-home-assistant-local-ai-class-comparison-hero-ar.webp',
     twitterDescription:
-      'أفضل mini PC لـ Home Assistant 2026: Beelink SER8 (نحو ‎$799+‎) يشغّل Frigate + نموذج 7B على Ollama؛ صناديق Intel N150 الاقتصادية (نحو ‎$330–360‎)؛ GEEKOM A9 Max (نحو ‎$1,299+‎) لذكاء اصطناعي على الجهاز. مقارنة 5 أجهزة.',
+      'أفضل mini PC لـ Home Assistant 2026: Beelink SER8 يشغّل Frigate + نموذج 7B على Ollama؛ صناديق Intel N150 الاقتصادية (نحو ‎$330–360‎)؛ GEEKOM A9 Max (نحو ‎$1,299+‎) لذكاء اصطناعي على الجهاز. مقارنة 5 أجهزة.',
     readTime: '10 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'المشترون الذين يختارون mini PC لـ Home Assistant والذكاء الاصطناعي المحلي',
@@ -433,14 +433,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home assistant mini pc 2026',
     ],
     leadAnswerBlock:
-      '**أفضل mini PC شامل لـ Home Assistant مع نموذج LLM محلي في 2026 هو Beelink SER8 (Ryzen 7 8845HS، Radeon 780M، 24 GB) بنحو ‎$799+‎ — يشغّل المركز وFrigate ونموذج 7B على Ollama على صندوق واحد.** لبناء اقتصادي أو شبه صامت، يشغّل صندوق Intel N150 مثل Beelink EQ14 أو GMKtec G3 Plus (نحو ‎$330–360‎) Home Assistant ونموذجًا صغيرًا. وللحصول على أقوى ذكاء اصطناعي على الجهاز، يرتقي GEEKOM A9 Max (نحو ‎$1,299–1,599‎) خطوة أخرى. أعطِ الأولوية لـ RAM وiGPU على تردد CPU الخام لزمن استجابة الذكاء الاصطناعي.',
+      '**أفضل mini PC شامل لـ Home Assistant مع نموذج LLM محلي في 2026 هو Beelink SER8 (Ryzen 7 8845HS، Radeon 780M، 24 GB) بنحو ‎$799‎ (سعر قائمة Beelink في 25 أكتوبر 2026) — يشغّل المركز وFrigate ونموذج 7B على Ollama على صندوق واحد.** لبناء اقتصادي أو شبه صامت، يشغّل صندوق Intel N150 مثل Beelink EQ14 أو GMKtec G3 Plus (نحو ‎$330–360‎) Home Assistant ونموذجًا صغيرًا. وللحصول على أقوى ذكاء اصطناعي على الجهاز، يرتقي GEEKOM A9 Max (نحو ‎$1,299–1,599‎) خطوة أخرى. أعطِ الأولوية لـ RAM وiGPU على تردد CPU الخام لزمن استجابة الذكاء الاصطناعي.',
     quickAnswerTop: {
       ar: {
         question: 'ما أفضل mini PC لـ Home Assistant والذكاء الاصطناعي المحلي في 2026؟',
         answer:
-          'لمعظم الناس، Beelink SER8 (Ryzen 7 8845HS، Radeon 780M، 24 GB، نحو ‎$799+‎) هو أفضل اختيار — iGPU القوية تشغّل نموذج 7B على Ollama إلى جانب Home Assistant وFrigate وWhisper. بميزانية محدودة أو لصندوق شبه صامت، يشغّل mini PC بـ Intel N150 مثل Beelink EQ14 أو GMKtec G3 Plus (نحو ‎$330–360‎) Home Assistant مع نموذج صغير. وللحصول على أقوى ذكاء اصطناعي على الجهاز ورؤية، يرتقي mini PC بـ Ryzen AI مثل GEEKOM A9 Max (نحو ‎$1,299–1,599‎) خطوة أخرى.',
+          'لمعظم الناس، Beelink SER8 (Ryzen 7 8845HS، Radeon 780M، 24 GB، نحو ‎$799‎ بسعر قائمة Beelink في 25 أكتوبر 2026) هو أفضل اختيار — iGPU القوية تشغّل نموذج 7B على Ollama إلى جانب Home Assistant وFrigate وWhisper. بميزانية محدودة أو لصندوق شبه صامت، يشغّل mini PC بـ Intel N150 مثل Beelink EQ14 أو GMKtec G3 Plus (نحو ‎$330–360‎) Home Assistant مع نموذج صغير. وللحصول على أقوى ذكاء اصطناعي على الجهاز ورؤية، يرتقي mini PC بـ Ryzen AI مثل GEEKOM A9 Max (نحو ‎$1,299–1,599‎) خطوة أخرى.',
         bullets: [
-          'الأفضل شاملًا: Beelink SER8 (Ryzen 7 8845HS، 24 GB) نحو ‎$799+‎ — HA + Frigate + نموذج 7B على Ollama',
+          'الأفضل شاملًا: Beelink SER8 (Ryzen 7 8845HS، 24 GB) نحو ‎$799‎ (سعر قائمة Beelink في 25 أكتوبر 2026) — HA + Frigate + نموذج 7B على Ollama',
           'اقتصادي / شبه صامت: Intel N150 (Beelink EQ14، GMKtec G3 Plus) نحو ‎$330–360‎ — HA + نموذج صغير',
           'الأفضل للذكاء الاصطناعي المحلي: GEEKOM A9 Max (Ryzen AI 9 HX 370) نحو ‎$1,299–1,599‎ — أقوى iGPU + NPU للرؤية',
           'أعطِ الأولوية لـ RAM وiGPU قادرة على تردد CPU؛ RAM أكثر يستوعب نموذجًا أكبر',
@@ -475,7 +475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'أعطِ الأولوية لـ RAM وGPU متكاملة أو NPU قادرة على تردد CPU الخام',
           'mini PC اقتصادي بـ Intel N150 (نحو ‎$330–360‎) يشغّل Home Assistant ونموذجًا صغيرًا',
-          'mini PC بـ Ryzen 7/9 مع iGPU قوية (نحو ‎$799+‎) يتعامل مع نموذج 7B إلى جانب المركز',
+          'mini PC بـ Ryzen 7/9 مع iGPU قوية (نحو ‎$799‎، سعر قائمة Beelink في 25 أكتوبر 2026) يتعامل مع نموذج 7B إلى جانب المركز',
           'mini PC بـ Ryzen AI مزوّد بـ NPU (نحو ‎$1,299+‎) هو الخيار الأقوى للذكاء الاصطناعي على الجهاز والرؤية',
           'يمكن لـ mini PC واحد تشغيل Home Assistant وOllama وWhisper وFrigate معًا',
           'راجع دليل أجهزة local-llms متعدد العناقيد لتفاصيل VRAM',
@@ -773,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'أفضل Mini PCs لـ Home Assistant + الذكاء الاصطناعي المحلي (2026)',
-      description: 'أفضل mini PC لـ Home Assistant 2026: Beelink SER8 (نحو ‎$799+‎) لـ Frigate، وأجهزة N150 (‎$330–360‎) للميزانية، وGEEKOM A9 Max للذكاء الاصطناعي.',
+      description: 'أفضل mini PC لـ Home Assistant 2026: Beelink SER8 لـ Frigate، وأجهزة N150 (‎$330–360‎) للميزانية، وGEEKOM A9 Max للذكاء الاصطناعي.',
       url: 'https://www.promptquorum.com/ar/smart-home/best-mini-pc-home-assistant-local-ai',
       inLanguage: 'ar',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -816,12 +816,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Beste Mini-PCs für Home Assistant + lokale KI (2026)',
     seoTitle: 'Bester Mini-PC für Home Assistant + lokale KI 2026',
     intro:
-      'Der beste Mini-PC für Home Assistant plus ein lokales LLM auf einem Gerät ist 2026 der Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) ab rund 799 $, der den Hub, Frigate und ein 7B-Modell über Ollama betreibt. Mit knapperem Budget betreibt ein Intel-N150-Gerät wie der Beelink EQ14 oder GMKtec G3 Plus (rund 330–360 $) Home Assistant und ein kleines Modell. Für die stärkste On-Device-KI und Bildverarbeitung geht der GEEKOM A9 Max (Ryzen AI 9 HX 370, rund 1.299–1.599 $) noch einen Schritt weiter. Diese Kaufberatung vergleicht alle fünf konkreten Geräte direkt nebeneinander, gibt eine klare Empfehlung für jeden Anwendungsfall und behandelt Einrichtungshinweise – mit Querverweis auf den local-llms-Hardware-Leitfaden für VRAM-Tiefe.',
+      'Der beste Mini-PC für Home Assistant plus ein lokales LLM auf einem Gerät ist 2026 der Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) für rund 799 $ (Beelink-Listenpreis am 25. Oktober 2026), der den Hub, Frigate und ein 7B-Modell über Ollama betreibt. Mit knapperem Budget betreibt ein Intel-N150-Gerät wie der Beelink EQ14 oder GMKtec G3 Plus (rund 330–360 $) Home Assistant und ein kleines Modell. Für die stärkste On-Device-KI und Bildverarbeitung geht der GEEKOM A9 Max (Ryzen AI 9 HX 370, rund 1.299–1.599 $) noch einen Schritt weiter. Diese Kaufberatung vergleicht alle fünf konkreten Geräte direkt nebeneinander, gibt eine klare Empfehlung für jeden Anwendungsfall und behandelt Einrichtungshinweise – mit Querverweis auf den local-llms-Hardware-Leitfaden für VRAM-Tiefe.',
     metaDescription:
-      'Welcher Mini-PC für Home Assistant? Beelink SER8 ab ~799 $ für Frigate + 7B-Modell, N150-Geräte ab ~330 $ fürs Budget, GEEKOM A9 Max für KI. Vergleich.',
+      'Welcher Mini-PC für Home Assistant? Beelink SER8 für Frigate + 7B-Modell, N150-Geräte ab ~330 $ fürs Budget, GEEKOM A9 Max für KI. Vergleich.',
     heroImage: '/images/best-mini-pc-home-assistant-local-ai-class-comparison-hero-de.webp',
     twitterDescription:
-      'Bester Mini-PC für Home Assistant 2026: Beelink SER8 (ab ~799 $) betreibt Frigate + ein 7B-Modell auf Ollama; günstige Intel-N150-Geräte (~330–360 $); GEEKOM A9 Max (~1.299 $+) für On-Device-KI. 5 Geräte im Vergleich.',
+      'Bester Mini-PC für Home Assistant 2026: Beelink SER8 betreibt Frigate + ein 7B-Modell auf Ollama; günstige Intel-N150-Geräte (~330–360 $); GEEKOM A9 Max (~1.299 $+) für On-Device-KI. 5 Geräte im Vergleich.',
     readTime: '10 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Käufer, die einen Mini-PC für Home Assistant und lokale KI wählen',
@@ -834,14 +834,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home assistant mini pc 2026',
     ],
     leadAnswerBlock:
-      '**Der beste Allround-Mini-PC für Home Assistant plus ein lokales LLM ist 2026 der Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) ab rund 799 $ – er betreibt den Hub, Frigate und ein 7B-Modell auf Ollama auf einem Gerät.** Für einen günstigen oder nahezu lautlosen Aufbau betreibt ein Intel-N150-Gerät wie der Beelink EQ14 oder GMKtec G3 Plus (rund 330–360 $) Home Assistant und ein kleines Modell. Für die stärkste On-Device-KI geht der GEEKOM A9 Max (rund 1.299–1.599 $) noch einen Schritt weiter. Priorisieren Sie RAM und die iGPU für die KI-Latenz über die rohe CPU-Taktung.',
+      '**Der beste Allround-Mini-PC für Home Assistant plus ein lokales LLM ist 2026 der Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) für rund 799 $ (Beelink-Listenpreis am 25. Oktober 2026) – er betreibt den Hub, Frigate und ein 7B-Modell auf Ollama auf einem Gerät.** Für einen günstigen oder nahezu lautlosen Aufbau betreibt ein Intel-N150-Gerät wie der Beelink EQ14 oder GMKtec G3 Plus (rund 330–360 $) Home Assistant und ein kleines Modell. Für die stärkste On-Device-KI geht der GEEKOM A9 Max (rund 1.299–1.599 $) noch einen Schritt weiter. Priorisieren Sie RAM und die iGPU für die KI-Latenz über die rohe CPU-Taktung.',
     quickAnswerTop: {
       de: {
         question: 'Welcher Mini-PC ist 2026 am besten für Home Assistant und lokale KI?',
         answer:
-          'Für die meisten ist der Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB, ab rund 799 $) die beste Wahl – seine starke iGPU betreibt ein 7B-Modell auf Ollama neben Home Assistant, Frigate und Whisper. Mit knapperem Budget oder für ein nahezu lautloses Gerät betreibt ein Intel-N150-Mini-PC wie der Beelink EQ14 oder GMKtec G3 Plus (rund 330–360 $) Home Assistant plus ein kleines Modell. Für die stärkste On-Device-KI und Bildverarbeitung geht ein Ryzen-AI-Mini-PC wie der GEEKOM A9 Max (rund 1.299–1.599 $) noch einen Schritt weiter.',
+          'Für die meisten ist der Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB, rund 799 $ Beelink-Listenpreis am 25. Oktober 2026) die beste Wahl – seine starke iGPU betreibt ein 7B-Modell auf Ollama neben Home Assistant, Frigate und Whisper. Mit knapperem Budget oder für ein nahezu lautloses Gerät betreibt ein Intel-N150-Mini-PC wie der Beelink EQ14 oder GMKtec G3 Plus (rund 330–360 $) Home Assistant plus ein kleines Modell. Für die stärkste On-Device-KI und Bildverarbeitung geht ein Ryzen-AI-Mini-PC wie der GEEKOM A9 Max (rund 1.299–1.599 $) noch einen Schritt weiter.',
         bullets: [
-          'Beste Allround-Wahl: Beelink SER8 (Ryzen 7 8845HS, 24 GB) ab ca. 799 $ – HA + Frigate + ein 7B-Modell auf Ollama',
+          'Beste Allround-Wahl: Beelink SER8 (Ryzen 7 8845HS, 24 GB), ca. 799 $ (Beelink-Listenpreis am 25. Oktober 2026) – HA + Frigate + ein 7B-Modell auf Ollama',
           'Budget / nahezu lautlos: Intel N150 (Beelink EQ14, GMKtec G3 Plus) ca. 330–360 $ – HA + ein kleines Modell',
           'Beste Wahl für lokale KI: GEEKOM A9 Max (Ryzen AI 9 HX 370) ca. 1.299–1.599 $ – stärkste iGPU + NPU für Bildverarbeitung',
           'RAM und eine leistungsfähige iGPU über die CPU-Taktung priorisieren; mehr RAM fasst ein größeres Modell',
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'RAM und eine leistungsfähige integrierte GPU oder NPU über die rohe CPU-Taktung priorisieren',
           'Ein stromsparender Intel-N150-Mini-PC (~330–360 $) betreibt Home Assistant und ein kleines Modell',
-          'Ein Ryzen-7/9-Mini-PC mit starker iGPU (ab ~799 $) bewältigt ein 7B-Modell neben dem Hub',
+          'Ein Ryzen-7/9-Mini-PC mit starker iGPU (~799 $, Beelink-Listenpreis am 25. Oktober 2026) bewältigt ein 7B-Modell neben dem Hub',
           'Ein Ryzen-AI-Mini-PC mit NPU (~1.299 $+) ist die stärkste Option für On-Device-KI und Bildverarbeitung',
           'Ein Mini-PC kann Home Assistant, Ollama, Whisper und Frigate zusammen betreiben',
           'Für VRAM-Details siehe den clusterübergreifenden local-llms-Hardware-Leitfaden',
@@ -1174,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Beste Mini-PCs für Home Assistant + lokale KI (2026)',
-      description: 'Bester Mini-PC für Home Assistant 2026: Beelink SER8 (ab ~799 $) für Frigate + ein 7B-Modell; Intel-N150-Geräte (~330–360 $) fürs Budget; GEEKOM A9 Max (~1.299 $+) für On-Device-KI. Direkt verglichen.',
+      description: 'Bester Mini-PC für Home Assistant 2026: Beelink SER8 für Frigate + ein 7B-Modell; Intel-N150-Geräte (~330–360 $) fürs Budget; GEEKOM A9 Max (~1.299 $+) für On-Device-KI. Direkt verglichen.',
       url: 'https://www.promptquorum.com/de/smart-home/best-mini-pc-home-assistant-local-ai',
       inLanguage: 'de',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1217,12 +1217,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Mejores Mini PC para Home Assistant + IA Local (2026)',
     seoTitle: 'Mejor Mini PC para Home Assistant + IA Local en 2026',
     intro:
-      'El mejor mini PC para ejecutar Home Assistant más un LLM local en un solo equipo en 2026 es el Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) desde unos US$799, que ejecuta el hub, Frigate y un modelo 7B con Ollama. Con menos presupuesto, un equipo Intel N150 como el Beelink EQ14 o el GMKtec G3 Plus (unos US$330–360) ejecuta Home Assistant y un modelo pequeño. Para la IA en el dispositivo y la visión más potentes, el GEEKOM A9 Max (Ryzen AI 9 HX 370, desde US$1.299) sube un escalón más. Esta guía de compra compara los cinco equipos concretos uno junto a otro, da una recomendación directa para cada caso de uso y cubre notas de configuración, con enlace cruzado a la guía de hardware de local-llms para la profundidad de VRAM.',
+      'El mejor mini PC para ejecutar Home Assistant más un LLM local en un solo equipo en 2026 es el Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB), unos US$799 (precio de lista de Beelink el 25 de octubre de 2026), que ejecuta el hub, Frigate y un modelo 7B con Ollama. Con menos presupuesto, un equipo Intel N150 como el Beelink EQ14 o el GMKtec G3 Plus (unos US$330–360) ejecuta Home Assistant y un modelo pequeño. Para la IA en el dispositivo y la visión más potentes, el GEEKOM A9 Max (Ryzen AI 9 HX 370, desde US$1.299) sube un escalón más. Esta guía de compra compara los cinco equipos concretos uno junto a otro, da una recomendación directa para cada caso de uso y cubre notas de configuración, con enlace cruzado a la guía de hardware de local-llms para la profundidad de VRAM.',
     metaDescription:
-      'Mejor mini PC para Home Assistant 2026: Beelink SER8 (desde ~US$799) con Frigate + modelo 7B, equipos N150 (~US$330–360) económicos, GEEKOM A9 Max para IA.',
+      'Mejor mini PC para Home Assistant 2026: Beelink SER8 con Frigate + modelo 7B, equipos N150 (~US$330–360) económicos, GEEKOM A9 Max para IA.',
     heroImage: '/images/best-mini-pc-home-assistant-local-ai-class-comparison-hero-es.webp',
     twitterDescription:
-      'Mejor mini PC para Home Assistant 2026: el Beelink SER8 (desde ~US$799) ejecuta Frigate + un modelo 7B con Ollama; equipos Intel N150 económicos (~US$330–360); GEEKOM A9 Max (~US$1.299+) para IA en el dispositivo. 5 equipos comparados.',
+      'Mejor mini PC para Home Assistant 2026: el Beelink SER8 ejecuta Frigate + un modelo 7B con Ollama; equipos Intel N150 económicos (~US$330–360); GEEKOM A9 Max (~US$1.299+) para IA en el dispositivo. 5 equipos comparados.',
     readTime: '10 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores que eligen un mini PC para Home Assistant e IA local',
@@ -1235,14 +1235,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home assistant mini pc 2026',
     ],
     leadAnswerBlock:
-      '**El mejor mini PC integral para Home Assistant más un LLM local en 2026 es el Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) desde unos US$799: ejecuta el hub, Frigate y un modelo 7B con Ollama en un solo equipo.** Para una configuración económica o casi silenciosa, un equipo Intel N150 como el Beelink EQ14 o el GMKtec G3 Plus (unos US$330–360) ejecuta Home Assistant y un modelo pequeño. Para la IA en el dispositivo más potente, el GEEKOM A9 Max (desde US$1.299) sube un escalón más. Prioriza la RAM y la iGPU sobre la frecuencia bruta de la CPU para la latencia de IA.',
+      '**El mejor mini PC integral para Home Assistant más un LLM local en 2026 es el Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB), unos US$799 (precio de lista de Beelink el 25 de octubre de 2026): ejecuta el hub, Frigate y un modelo 7B con Ollama en un solo equipo.** Para una configuración económica o casi silenciosa, un equipo Intel N150 como el Beelink EQ14 o el GMKtec G3 Plus (unos US$330–360) ejecuta Home Assistant y un modelo pequeño. Para la IA en el dispositivo más potente, el GEEKOM A9 Max (desde US$1.299) sube un escalón más. Prioriza la RAM y la iGPU sobre la frecuencia bruta de la CPU para la latencia de IA.',
     quickAnswerTop: {
       es: {
         question: '¿Qué mini PC es mejor para Home Assistant e IA local en 2026?',
         answer:
-          'Para la mayoría, el Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB, desde unos US$799) es la mejor opción: su iGPU fuerte ejecuta un modelo 7B con Ollama junto a Home Assistant, Frigate y Whisper. Con menos presupuesto o para un equipo casi silencioso, un mini PC Intel N150 como el Beelink EQ14 o el GMKtec G3 Plus (unos US$330–360) ejecuta Home Assistant más un modelo pequeño. Para la IA en el dispositivo y la visión más potentes, un mini PC Ryzen AI como el GEEKOM A9 Max (desde US$1.299) sube un escalón más.',
+          'Para la mayoría, el Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB, unos US$799, precio de lista de Beelink el 25 de octubre de 2026) es la mejor opción: su iGPU fuerte ejecuta un modelo 7B con Ollama junto a Home Assistant, Frigate y Whisper. Con menos presupuesto o para un equipo casi silencioso, un mini PC Intel N150 como el Beelink EQ14 o el GMKtec G3 Plus (unos US$330–360) ejecuta Home Assistant más un modelo pequeño. Para la IA en el dispositivo y la visión más potentes, un mini PC Ryzen AI como el GEEKOM A9 Max (desde US$1.299) sube un escalón más.',
         bullets: [
-          'Mejor integral: Beelink SER8 (Ryzen 7 8845HS, 24 GB) desde ~US$799 — HA + Frigate + un modelo 7B con Ollama',
+          'Mejor integral: Beelink SER8 (Ryzen 7 8845HS, 24 GB), ~US$799 (precio de lista de Beelink el 25 de octubre de 2026) — HA + Frigate + un modelo 7B con Ollama',
           'Económico / casi silencioso: Intel N150 (Beelink EQ14, GMKtec G3 Plus) ~US$330–360 — HA + un modelo pequeño',
           'Mejor para IA local: GEEKOM A9 Max (Ryzen AI 9 HX 370) ~US$1.299+ — la iGPU + NPU más potentes para visión',
           'Prioriza la RAM y una iGPU capaz sobre la frecuencia de la CPU; más RAM aloja un modelo mayor',
@@ -1277,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Prioriza la RAM y una GPU integrada o NPU capaz sobre la frecuencia bruta de la CPU',
           'Un mini PC de bajo consumo de la serie N de Intel (~US$330–360) ejecuta Home Assistant y un modelo pequeño',
-          'Un mini PC Ryzen 7/9 con una iGPU fuerte (desde ~US$799) maneja un modelo 7B junto al hub',
+          'Un mini PC Ryzen 7/9 con una iGPU fuerte (~US$799, precio de lista de Beelink el 25 de octubre de 2026) maneja un modelo 7B junto al hub',
           'Un mini PC con NPU Ryzen AI (~US$1.299+) es la opción más potente para IA en el dispositivo y visión',
           'Un solo mini PC puede ejecutar Home Assistant, Ollama, Whisper y Frigate juntos',
           'Consulta la guía de hardware de local-llms (entre clústeres) para detalles de VRAM',
@@ -1575,7 +1575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Mejores Mini PC para Home Assistant + IA Local (2026)',
-      description: 'Mejor mini PC para Home Assistant 2026: Beelink SER8 (desde ~US$799) con Frigate + modelo 7B, equipos N150 (~US$330–360) económicos, GEEKOM A9 Max para IA.',
+      description: 'Mejor mini PC para Home Assistant 2026: Beelink SER8 con Frigate + modelo 7B, equipos N150 (~US$330–360) económicos, GEEKOM A9 Max para IA.',
       url: 'https://www.promptquorum.com/es/smart-home/best-mini-pc-home-assistant-local-ai',
       inLanguage: 'es',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1617,12 +1617,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Home Assistant + 로컬 AI 미니 PC 추천 (2026)',
     seoTitle: '2026 Home Assistant 로컬 AI 미니 PC 추천',
     intro:
-      '2026년 하나의 기기에서 Home Assistant와 로컬 LLM을 실행하기 위한 최고의 미니 PC는 Beelink SER8(Ryzen 7 8845HS, Radeon 780M, 24 GB, 약 $799부터)로, 허브와 Frigate, Ollama의 7B 모델을 함께 실행합니다. 예산이 빠듯하다면 Beelink EQ14 또는 GMKtec G3 Plus 같은 Intel N150 기기(약 $330–360)가 Home Assistant와 소형 모델을 실행합니다. 가장 강력한 온-디바이스 AI와 비전을 원한다면 GEEKOM A9 Max(Ryzen AI 9 HX 370, 약 $1,299–1,599)가 한 단계 더 나아갑니다. 이 구매 가이드는 다섯 가지 구체적인 제품을 나란히 비교하고, 각 사용 사례에 대한 직접적인 추천을 제공하며, 설정 메모를 다룹니다. VRAM 심층 정보는 local-llms 하드웨어 가이드로 크로스 링크합니다. 이 페이지의 금액은 달러 기준 미국 가격이며, 국내 판매가는 환율·세금·유통 비용에 따라 다릅니다. 국내 가격은 다나와에서 확인하세요.',
+      '2026년 하나의 기기에서 Home Assistant와 로컬 LLM을 실행하기 위한 최고의 미니 PC는 Beelink SER8(Ryzen 7 8845HS, Radeon 780M, 24 GB, 2026년 10월 25일 Beelink 정가 기준 약 $799)로, 허브와 Frigate, Ollama의 7B 모델을 함께 실행합니다. 예산이 빠듯하다면 Beelink EQ14 또는 GMKtec G3 Plus 같은 Intel N150 기기(약 $330–360)가 Home Assistant와 소형 모델을 실행합니다. 가장 강력한 온-디바이스 AI와 비전을 원한다면 GEEKOM A9 Max(Ryzen AI 9 HX 370, 약 $1,299–1,599)가 한 단계 더 나아갑니다. 이 구매 가이드는 다섯 가지 구체적인 제품을 나란히 비교하고, 각 사용 사례에 대한 직접적인 추천을 제공하며, 설정 메모를 다룹니다. VRAM 심층 정보는 local-llms 하드웨어 가이드로 크로스 링크합니다. 이 페이지의 금액은 달러 기준 미국 가격이며, 국내 판매가는 환율·세금·유통 비용에 따라 다릅니다. 국내 가격은 다나와에서 확인하세요.',
     metaDescription:
-      'Home Assistant 미니 PC 추천 2026: Beelink SER8(미국 가격 약 $799부터), 예산형 Intel N150, AI용 GEEKOM A9 Max.',
+      'Home Assistant 미니 PC 추천 2026: Beelink SER8, 예산형 Intel N150, AI용 GEEKOM A9 Max.',
     heroImage: '/images/best-mini-pc-home-assistant-local-ai-class-comparison-hero-ko.webp',
     twitterDescription:
-      '2026년 Home Assistant 최고의 미니 PC: Beelink SER8(미국 가격 약 $799부터)가 Frigate + 7B 모델을 실행; 예산용 Intel N150 기기(약 $330–360); 온-디바이스 AI용 GEEKOM A9 Max(약 $1,299+). 5개 제품 비교.',
+      '2026년 Home Assistant 최고의 미니 PC: Beelink SER8이 Frigate + 7B 모델을 실행; 예산용 Intel N150 기기(약 $330–360); 온-디바이스 AI용 GEEKOM A9 Max(약 $1,299+). 5개 제품 비교.',
     readTime: '10분 읽기',
     educationalLevel: 'Intermediate',
     audience: 'Home Assistant와 로컬 AI를 위한 미니 PC를 선택하는 구매자',
@@ -1635,14 +1635,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home assistant 미니 PC 2026',
     ],
     leadAnswerBlock:
-      '**2026년 Home Assistant와 로컬 LLM을 위한 최고의 올라운드 미니 PC는 Beelink SER8(Ryzen 7 8845HS, Radeon 780M, 24 GB, 미국 가격 약 $799부터)입니다 — 허브와 Frigate, Ollama의 7B 모델을 하나의 기기에서 실행합니다.** 예산형 또는 거의 무소음 구성으로는 Beelink EQ14 또는 GMKtec G3 Plus 같은 Intel N150 기기(약 $330–360)가 Home Assistant와 소형 모델을 실행합니다. 가장 강력한 온-디바이스 AI를 원한다면 GEEKOM A9 Max(약 $1,299–1,599)가 한 단계 더 나아갑니다. AI 지연 시간을 위해 원시 CPU 클럭보다 RAM과 iGPU를 우선시하십시오.',
+      '**2026년 Home Assistant와 로컬 LLM을 위한 최고의 올라운드 미니 PC는 Beelink SER8(Ryzen 7 8845HS, Radeon 780M, 24 GB, 2026년 10월 25일 Beelink 정가 기준 약 $799)입니다 — 허브와 Frigate, Ollama의 7B 모델을 하나의 기기에서 실행합니다.** 예산형 또는 거의 무소음 구성으로는 Beelink EQ14 또는 GMKtec G3 Plus 같은 Intel N150 기기(약 $330–360)가 Home Assistant와 소형 모델을 실행합니다. 가장 강력한 온-디바이스 AI를 원한다면 GEEKOM A9 Max(약 $1,299–1,599)가 한 단계 더 나아갑니다. AI 지연 시간을 위해 원시 CPU 클럭보다 RAM과 iGPU를 우선시하십시오.',
     quickAnswerTop: {
       ko: {
         question: '2026년 Home Assistant와 로컬 AI에 가장 적합한 미니 PC는 무엇입니까?',
         answer:
-          '대부분의 사용자에게는 Beelink SER8(Ryzen 7 8845HS, Radeon 780M, 24 GB, 미국 가격 약 $799부터)이 최고의 선택입니다 — 강력한 iGPU가 Home Assistant, Frigate, Whisper와 함께 Ollama의 7B 모델을 실행합니다. 예산이 빠듯하거나 거의 무소음 기기를 원한다면 Beelink EQ14 또는 GMKtec G3 Plus 같은 Intel N150 미니 PC(약 $330–360)가 Home Assistant와 소형 모델을 실행합니다. 가장 강력한 온-디바이스 AI와 비전을 원한다면 GEEKOM A9 Max(약 $1,299–1,599) 같은 Ryzen AI 미니 PC가 한 단계 더 나아갑니다.',
+          '대부분의 사용자에게는 Beelink SER8(Ryzen 7 8845HS, Radeon 780M, 24 GB, 2026년 10월 25일 Beelink 정가 기준 약 $799)이 최고의 선택입니다 — 강력한 iGPU가 Home Assistant, Frigate, Whisper와 함께 Ollama의 7B 모델을 실행합니다. 예산이 빠듯하거나 거의 무소음 기기를 원한다면 Beelink EQ14 또는 GMKtec G3 Plus 같은 Intel N150 미니 PC(약 $330–360)가 Home Assistant와 소형 모델을 실행합니다. 가장 강력한 온-디바이스 AI와 비전을 원한다면 GEEKOM A9 Max(약 $1,299–1,599) 같은 Ryzen AI 미니 PC가 한 단계 더 나아갑니다.',
         bullets: [
-          '최고의 올라운드: Beelink SER8(Ryzen 7 8845HS, 24 GB) 미국 가격 약 $799부터 — HA + Frigate + Ollama의 7B 모델',
+          '최고의 올라운드: Beelink SER8(Ryzen 7 8845HS, 24 GB), 2026년 10월 25일 Beelink 정가 기준 약 $799 — HA + Frigate + Ollama의 7B 모델',
           '예산형 / 거의 무소음: Intel N150(Beelink EQ14, GMKtec G3 Plus) 미국 가격 약 $330–360 — HA + 소형 모델',
           '로컬 AI 최고 선택: GEEKOM A9 Max(Ryzen AI 9 HX 370) 미국 가격 약 $1,299–1,599 — 비전을 위한 최강 iGPU + NPU',
           'CPU 클럭보다 RAM과 고성능 iGPU를 우선시하십시오; RAM이 많을수록 더 큰 모델을 담습니다',
@@ -1677,7 +1677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '원시 CPU 클럭보다 RAM과 고성능 내장 GPU 또는 NPU를 우선시하십시오',
           '저전력 Intel N150 미니 PC(미국 가격 약 $330–360)는 Home Assistant와 소형 모델을 실행합니다',
-          '강력한 iGPU가 있는 Ryzen 7/9 미니 PC(미국 가격 약 $799부터)는 허브 옆에서 7B 모델을 처리합니다',
+          '강력한 iGPU가 있는 Ryzen 7/9 미니 PC(2026년 10월 25일 Beelink 정가 기준 약 $799)는 허브 옆에서 7B 모델을 처리합니다',
           'NPU가 있는 Ryzen AI 미니 PC(미국 가격 약 $1,299+)는 온-디바이스 AI와 비전을 위한 최강 옵션입니다',
           '하나의 미니 PC로 Home Assistant, Ollama, Whisper, Frigate를 함께 실행할 수 있습니다',
           'VRAM 세부 사항은 크로스 클러스터 local-llms 하드웨어 가이드를 참조하십시오',
@@ -1705,7 +1705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: "다나와에서 'Minisforum UM890 Pro' 최저가 확인", url: 'https://search.danawa.com/dsearch.php?query=Minisforum%20UM890%20Pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
           { label: "다나와에서 'GEEKOM A9 Max' 최저가 확인", url: 'https://search.danawa.com/dsearch.php?query=GEEKOM%20A9%20Max', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
         ],
-        note: '가격 — 공식 스토어 미국 달러 정가이며 국내 가격은 다를 수 있습니다. EQ14, G3 Plus, UM890 Pro는 2026-12-26에 확인했습니다. SER8(8845HS)과 A9 Max(HX 370) 수치는 2026-10-25 기록이며, 2026-12-26에는 Beelink 공식 스토어에 SER8 8845HS가 더 이상 없었습니다. 미니 PC 가격은 빠르게 변동하며 서드파티 판매처 가격(여기서는 확인하지 않음)은 다를 수 있으므로 구매 전 현재 목록을 확인하십시오.',
+        note: '가격 — 공식 스토어 미국 달러 정가이며 국내 가격은 다를 수 있습니다. EQ14, G3 Plus, UM890 Pro는 2026-12-26에 확인했습니다. SER8(8845HS)과 A9 Max(HX 370) 수치는 2026-10-25 기록이며, 2026-12-26에는 Beelink 공식 스토어에 SER8 8845HS가 더 이상 없었습니다. 미니 PC 가격은 빠르게 변동하며 서드파티 판매처 가격(여기서는 확인하지 않음)은 다를 수 있으므로 구매 전 현재 목록을 확인하십시오. 한국에서의 가격은 다를 수 있습니다.',
       },
       whatYouNeed: {
         id: 'what-you-need',
@@ -1841,7 +1841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '제품': '[Beelink EQ14](/ko/smart-home/beelink-eq14-local-ai-review)', 'CPU': 'Intel N150', 'GPU/iGPU': 'Intel UHD(내장)', 'RAM(공식 구성/최대)': '16 GB / 최대 16 GB(SO-DIMM 1개)', '이더넷': '2.5GbE 2개', '저장소': 'M.2 NVMe SSD 2개', '미국 공식 정가(달러)': '약 $359', '유휴/일반 전력 소비': '유휴 약 8–10W, 부하 시 약 21–32W', '이런 경우에 최적': 'HA + 소형 모델' },
           { '제품': '[GMKtec G3 Plus](/ko/smart-home/gmktec-g3-plus-local-ai-review)', 'CPU': 'Intel N150', 'GPU/iGPU': 'Intel UHD(내장)', 'RAM(공식 구성/최대)': '16 GB / 공식 16 GB, 32 GB까지 보고됨(SO-DIMM 1개)', '이더넷': '2.5GbE 1개', '저장소': 'M.2 2개(2280 NVMe 최대 4TB + 2242 SATA 최대 2TB)', '미국 공식 정가(달러)': '약 $329.99', '유휴/일반 전력 소비': '유휴 약 9–14W, 부하 시 약 21–32W', '이런 경우에 최적': 'HA + 소형 모델, 예산 유연성' },
-          { '제품': '[Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review)', 'CPU': 'Ryzen 7 8845HS', 'GPU/iGPU': 'Radeon 780M', 'RAM(공식 구성/최대)': '24 GB / 최대 256 GB(DDR5 SO-DIMM 2개)', '이더넷': '2.5GbE 1개', '저장소': 'M.2 PCIe 4.0 2개(합산 최대 8TB)', '미국 공식 정가(달러)': '약 $799부터(24GB/1TB)', '유휴/일반 전력 소비': '유휴 약 7–10W, 지속적인 AI 부하 시 약 45W 이상', '이런 경우에 최적': 'HA + Frigate + 7B 모델' },
+          { '제품': '[Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review)', 'CPU': 'Ryzen 7 8845HS', 'GPU/iGPU': 'Radeon 780M', 'RAM(공식 구성/최대)': '24 GB / 최대 256 GB(DDR5 SO-DIMM 2개)', '이더넷': '2.5GbE 1개', '저장소': 'M.2 PCIe 4.0 2개(합산 최대 8TB)', '미국 공식 정가(달러)': '약 $799(24GB/1TB)', '유휴/일반 전력 소비': '유휴 약 7–10W, 지속적인 AI 부하 시 약 45W 이상', '이런 경우에 최적': 'HA + Frigate + 7B 모델' },
           { '제품': '[Minisforum UM890 Pro](/ko/smart-home/minisforum-um890-pro-local-ai-review)', 'CPU': 'Ryzen 9 8945HS', 'GPU/iGPU': 'SER8과 동일 등급', 'RAM(공식 구성/최대)': '32 GB / 최대 96 GB(DDR5 SO-DIMM 2개)', '이더넷': '2.5GbE 2개', '저장소': 'M.2 NVMe 2개 + 외부 확장용 OCuLink', '미국 공식 정가(달러)': '약 $1,039(32GB/1TB) / 약 $479 베어본', '유휴/일반 전력 소비': '유휴 약 7–9W, 지속 부하 시 약 54–90W', '이런 경우에 최적': 'SER8과 유사, 더 구성 가능' },
           { '제품': '[GEEKOM A9 Max](/ko/smart-home/geekom-a9-max-local-ai-review)', 'CPU': 'Ryzen AI 9 HX 370', 'GPU/iGPU': 'Radeon 890M + NPU', 'RAM(공식 구성/최대)': '32 GB / 최대 128 GB(DDR5 SO-DIMM 2개)', '이더넷': '2.5GbE 2개', '저장소': 'M.2 NVMe SSD 2개', '미국 공식 정가(달러)': '약 $1,299–1,599 (HX 370)', '유휴/일반 전력 소비': '유휴 약 7–9W, 일반 사용 시 약 20–34W', '이런 경우에 최적': '최강 온-디바이스 AI + 비전' },
         ],
@@ -1914,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**하드웨어가 주된 초기 비용이며, 핵심 소프트웨어 스택은 무료입니다.** Home Assistant, Ollama, Frigate는 무료 오픈 소스 소프트웨어이며, 많은 로컬 모델도 각자의 라이선스에 따라 무료로 다운로드할 수 있습니다. 미니 PC가 주된 예산 항목이고, 전기료와 녹화 저장 장치 비용이 운영 비용입니다.',
         items: [
-          '**등급별 하드웨어 비용:** 예산형 N150 기기 미국 가격 약 $330–360; 균형형 Ryzen 7/9 기기 약 $799부터(공식 스토어 24 GB/1 TB, 2026-10-25); 최상위 NPU 기기 약 $1,299–1,599.',
+          '**등급별 하드웨어 비용:** 예산형 N150 기기 미국 가격 약 $330–360; 균형형 Ryzen 7/9 기기 약 $799(공식 스토어 24 GB/1 TB, 2026-10-25); 최상위 NPU 기기 약 $1,299–1,599.',
           '**24/7 기기의 전력 소비:** 이 가이드의 다섯 기기 모두 유휴 전력 소비는 대체로 비슷하지만(약 7–14W), 지속적인 AI 추론 부하는 더 크게 다릅니다 — N150 기기는 부하 시 눈에 띄게 적게 소비하며(약 21–32W), 7B 모델을 실행하는 Ryzen 7/9 기기(약 45W 이상)와 비교됩니다. 24시간 내내 작동하는 기기라면 이 차이는 최고 벤치마크 성능보다 1년 동안 더 많이 누적됩니다.',
           '제조사가 게시한 TDP 수치가 상한선을 정합니다(N150: 6W; 8845HS/8945HS: 45W, 일부 보드에서는 최대 70W까지 조정 가능; HX 370: 15–54W 조정 가능) — 실제 소비 전력은 워크로드와 BIOS 전력 모드 설정에 따라 달라집니다.',
         ],
@@ -1983,7 +1983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Home Assistant + 로컬 AI 미니 PC 추천 (2026)',
-      description: 'Home Assistant 미니 PC 추천 2026: Beelink SER8(미국 가격 약 $799부터), 예산형 Intel N150, AI용 GEEKOM A9 Max.',
+      description: 'Home Assistant 미니 PC 추천 2026: Beelink SER8, 예산형 Intel N150, AI용 GEEKOM A9 Max.',
       url: 'https://www.promptquorum.com/ko/smart-home/best-mini-pc-home-assistant-local-ai',
       inLanguage: 'ko',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -2029,12 +2029,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Meilleurs Mini-PC pour Home Assistant + IA Locale (2026)',
     seoTitle: 'Meilleur Mini-PC pour Home Assistant + IA Locale 2026',
     intro:
-      'Le meilleur mini-PC pour faire tourner Home Assistant plus un LLM local sur une seule machine en 2026 est le Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 Go) à partir d\'environ 799 $, qui fait tourner le hub, Frigate et un modèle 7B via Ollama. Avec un budget serré, une machine Intel N150 comme le Beelink EQ14 ou le GMKtec G3 Plus (environ 330–360 $) fait tourner Home Assistant et un petit modèle. Pour l\'IA embarquée et la vision les plus puissantes, le GEEKOM A9 Max (Ryzen AI 9 HX 370, environ 1 299–1 599 $) monte encore d\'un cran. Ce guide d\'achat compare les cinq machines concrètes côte à côte, donne une recommandation directe pour chaque cas d\'usage et couvre des notes de configuration — avec lien croisé vers le guide matériel de local-llms pour la profondeur de VRAM.',
+      'Le meilleur mini-PC pour faire tourner Home Assistant plus un LLM local sur une seule machine en 2026 est le Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 Go), environ 799 $ (prix catalogue Beelink au 25 octobre 2026), qui fait tourner le hub, Frigate et un modèle 7B via Ollama. Avec un budget serré, une machine Intel N150 comme le Beelink EQ14 ou le GMKtec G3 Plus (environ 330–360 $) fait tourner Home Assistant et un petit modèle. Pour l\'IA embarquée et la vision les plus puissantes, le GEEKOM A9 Max (Ryzen AI 9 HX 370, environ 1 299–1 599 $) monte encore d\'un cran. Ce guide d\'achat compare les cinq machines concrètes côte à côte, donne une recommandation directe pour chaque cas d\'usage et couvre des notes de configuration — avec lien croisé vers le guide matériel de local-llms pour la profondeur de VRAM.',
     metaDescription:
-      'Meilleur mini-PC pour Home Assistant 2026 : Beelink SER8 (dès ~799 $), machines N150 (~330–360 $) petit budget, GEEKOM A9 Max pour l\'IA. Comparatif.',
+      'Meilleur mini-PC pour Home Assistant 2026 : Beelink SER8, machines N150 (~330–360 $) petit budget, GEEKOM A9 Max pour l\'IA. Comparatif.',
     heroImage: '/images/best-mini-pc-home-assistant-local-ai-class-comparison-hero-fr.webp',
     twitterDescription:
-      'Meilleur mini-PC pour Home Assistant 2026 : le Beelink SER8 (à partir de ~799 $) fait tourner Frigate + un modèle 7B sur Ollama ; machines Intel N150 abordables (~330–360 $) ; GEEKOM A9 Max (~1 299 $+) pour l\'IA embarquée. 5 machines comparées.',
+      'Meilleur mini-PC pour Home Assistant 2026 : le Beelink SER8 fait tourner Frigate + un modèle 7B sur Ollama ; machines Intel N150 abordables (~330–360 $) ; GEEKOM A9 Max (~1 299 $+) pour l\'IA embarquée. 5 machines comparées.',
     readTime: '10 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Acheteurs choisissant un mini-PC pour Home Assistant et l\'IA locale',
@@ -2047,14 +2047,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home assistant mini pc 2026',
     ],
     leadAnswerBlock:
-      '**Le meilleur mini-PC polyvalent pour Home Assistant plus un LLM local en 2026 est le Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 Go) à partir d\'environ 799 $ — il fait tourner le hub, Frigate et un modèle 7B sur Ollama sur une seule machine.** Pour une configuration abordable ou quasi silencieuse, une machine Intel N150 comme le Beelink EQ14 ou le GMKtec G3 Plus (environ 330–360 $) fait tourner Home Assistant et un petit modèle. Pour l\'IA embarquée la plus puissante, le GEEKOM A9 Max (environ 1 299–1 599 $) monte encore d\'un cran. Priorisez la RAM et l\'iGPU plutôt que la fréquence brute du CPU pour la latence de l\'IA.',
+      '**Le meilleur mini-PC polyvalent pour Home Assistant plus un LLM local en 2026 est le Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 Go), environ 799 $ (prix catalogue Beelink au 25 octobre 2026) — il fait tourner le hub, Frigate et un modèle 7B sur Ollama sur une seule machine.** Pour une configuration abordable ou quasi silencieuse, une machine Intel N150 comme le Beelink EQ14 ou le GMKtec G3 Plus (environ 330–360 $) fait tourner Home Assistant et un petit modèle. Pour l\'IA embarquée la plus puissante, le GEEKOM A9 Max (environ 1 299–1 599 $) monte encore d\'un cran. Priorisez la RAM et l\'iGPU plutôt que la fréquence brute du CPU pour la latence de l\'IA.',
     quickAnswerTop: {
       fr: {
         question: 'Quel mini-PC est le meilleur pour Home Assistant et l\'IA locale en 2026 ?',
         answer:
-          'Pour la plupart des gens, le Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 Go, à partir d\'environ 799 $) est le meilleur choix : son iGPU puissant fait tourner un modèle 7B sur Ollama aux côtés de Home Assistant, Frigate et Whisper. Avec un budget serré ou pour une machine quasi silencieuse, un mini-PC Intel N150 comme le Beelink EQ14 ou le GMKtec G3 Plus (environ 330–360 $) fait tourner Home Assistant plus un petit modèle. Pour l\'IA embarquée et la vision les plus puissantes, un mini-PC Ryzen AI comme le GEEKOM A9 Max (environ 1 299–1 599 $) monte encore d\'un cran.',
+          'Pour la plupart des gens, le Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 Go, environ 799 $, prix catalogue Beelink au 25 octobre 2026) est le meilleur choix : son iGPU puissant fait tourner un modèle 7B sur Ollama aux côtés de Home Assistant, Frigate et Whisper. Avec un budget serré ou pour une machine quasi silencieuse, un mini-PC Intel N150 comme le Beelink EQ14 ou le GMKtec G3 Plus (environ 330–360 $) fait tourner Home Assistant plus un petit modèle. Pour l\'IA embarquée et la vision les plus puissantes, un mini-PC Ryzen AI comme le GEEKOM A9 Max (environ 1 299–1 599 $) monte encore d\'un cran.',
         bullets: [
-          'Meilleur polyvalent : Beelink SER8 (Ryzen 7 8845HS, 24 Go) à partir de ~799 $ — HA + Frigate + un modèle 7B sur Ollama',
+          'Meilleur polyvalent : Beelink SER8 (Ryzen 7 8845HS, 24 Go), ~799 $ (prix catalogue Beelink au 25 octobre 2026) — HA + Frigate + un modèle 7B sur Ollama',
           'Abordable / quasi silencieux : Intel N150 (Beelink EQ14, GMKtec G3 Plus) ~330–360 $ — HA + un petit modèle',
           'Meilleur pour l\'IA locale : GEEKOM A9 Max (Ryzen AI 9 HX 370) ~1 299–1 599 $ — l\'iGPU + le NPU les plus puissants pour la vision',
           'Priorisez la RAM et un iGPU capable plutôt que la fréquence du CPU ; plus de RAM contient un plus gros modèle',
@@ -2089,7 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Priorisez la RAM et un GPU intégré ou NPU capable plutôt que la fréquence brute du CPU',
           'Un mini-PC Intel N150 économique (~330–360 $) fait tourner Home Assistant et un petit modèle',
-          'Un mini-PC Ryzen 7/9 avec un iGPU puissant (à partir de ~799 $) gère un modèle 7B aux côtés du hub',
+          'Un mini-PC Ryzen 7/9 avec un iGPU puissant (~799 $, prix catalogue Beelink au 25 octobre 2026) gère un modèle 7B aux côtés du hub',
           'Un mini-PC Ryzen AI à NPU (~1 299 $+) est l\'option la plus puissante pour l\'IA embarquée et la vision',
           'Un mini-PC peut faire tourner Home Assistant, Ollama, Whisper et Frigate ensemble',
           'Voir le guide matériel de local-llms (inter-clusters) pour les détails de VRAM',
@@ -2387,7 +2387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Meilleurs Mini-PC pour Home Assistant + IA Locale (2026)',
-      description: 'Meilleur mini-PC pour Home Assistant 2026 : Beelink SER8 (dès ~799 $), machines N150 (~330–360 $) petit budget, GEEKOM A9 Max pour l\'IA. Comparatif.',
+      description: 'Meilleur mini-PC pour Home Assistant 2026 : Beelink SER8, machines N150 (~330–360 $) petit budget, GEEKOM A9 Max pour l\'IA. Comparatif.',
       url: 'https://www.promptquorum.com/fr/smart-home/best-mini-pc-home-assistant-local-ai',
       inLanguage: 'fr',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -2430,12 +2430,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Home Assistant + ローカルAIにおすすめのミニPC（2026）',
     seoTitle: 'Home Assistant向けローカルAIミニPCおすすめ2026',
     intro:
-      '2026年、Home Assistant とローカル LLM を一台で動かすのに最適なミニPCは Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB、米国価格 約$799〜）で、ハブと Frigate、Ollama の 7B モデルを動かします。予算を抑えるなら、Beelink EQ14 や GMKtec G3 Plus といった Intel N150 機（約$330〜360）が Home Assistant と小型モデルを動かします。最も強力なオンデバイスAIと映像処理を求めるなら、GEEKOM A9 Max（Ryzen AI 9 HX 370、約$1,299〜1,599）がさらに一段上です。本購入ガイドは五つの具体的な機種を並べて比較し、用途ごとに明確な推奨を示し、設定上の注意を扱います——VRAM の詳細は local-llms のハードウェアガイドへ相互リンクします。なお本ページの金額は米ドルの米国価格で、日本国内の販売価格は税金・輸入コスト・為替で異なります。国内価格は価格.comで確認してください。',
+      '2026年、Home Assistant とローカル LLM を一台で動かすのに最適なミニPCは Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB、2026年10月25日時点のBeelink定価で約$799）で、ハブと Frigate、Ollama の 7B モデルを動かします。予算を抑えるなら、Beelink EQ14 や GMKtec G3 Plus といった Intel N150 機（約$330〜360）が Home Assistant と小型モデルを動かします。最も強力なオンデバイスAIと映像処理を求めるなら、GEEKOM A9 Max（Ryzen AI 9 HX 370、約$1,299〜1,599）がさらに一段上です。本購入ガイドは五つの具体的な機種を並べて比較し、用途ごとに明確な推奨を示し、設定上の注意を扱います——VRAM の詳細は local-llms のハードウェアガイドへ相互リンクします。なお本ページの金額は米ドルの米国価格で、日本国内の販売価格は税金・輸入コスト・為替で異なります。国内価格は価格.comで確認してください。',
     metaDescription:
-      'Home Assistant 向けおすすめミニPC（2026年）：Beelink SER8（米国価格 約$799〜）でFrigate＋7B、予算重視はIntel N150機、AI重視はGEEKOM A9 Max。',
+      'Home Assistant 向けおすすめミニPC（2026年）：Beelink SER8でFrigate＋7B、予算重視はIntel N150機、AI重視はGEEKOM A9 Max。',
     heroImage: '/images/best-mini-pc-home-assistant-local-ai-class-comparison-hero-ja.webp',
     twitterDescription:
-      'Home Assistant 向けおすすめミニPC（2026年）：Beelink SER8（米国価格 約$799〜）が Frigate＋7B モデルを動かす。予算重視は Intel N150 機（約$330〜360）、オンデバイスAIには GEEKOM A9 Max（約$1,299〜）。5機種比較。',
+      'Home Assistant 向けおすすめミニPC（2026年）：Beelink SER8が Frigate＋7B モデルを動かす。予算重視は Intel N150 機（約$330〜360）、オンデバイスAIには GEEKOM A9 Max（約$1,299〜）。5機種比較。',
     readTime: '10分で読める',
     educationalLevel: 'Intermediate',
     audience: 'Home Assistant とローカルAIのためミニPCを選ぶ購入者',
@@ -2448,14 +2448,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home assistant ミニpc 2026',
     ],
     leadAnswerBlock:
-      '**2026年、Home Assistant とローカル LLM に最適なオールラウンドなミニPCは Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB、米国価格 約$799〜）です——ハブと Frigate、Ollama の 7B モデルを一台で動かします。** 予算重視やほぼ無音の構成なら、Beelink EQ14 や GMKtec G3 Plus といった Intel N150 機（約$330〜360）が Home Assistant と小型モデルを動かします。最も強力なオンデバイスAIを求めるなら、GEEKOM A9 Max（約$1,299〜1,599）がさらに一段上です。AI のレイテンシのため、生の CPU クロックより RAM と iGPU を優先しましょう。',
+      '**2026年、Home Assistant とローカル LLM に最適なオールラウンドなミニPCは Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB、2026年10月25日時点のBeelink定価で約$799）です——ハブと Frigate、Ollama の 7B モデルを一台で動かします。** 予算重視やほぼ無音の構成なら、Beelink EQ14 や GMKtec G3 Plus といった Intel N150 機（約$330〜360）が Home Assistant と小型モデルを動かします。最も強力なオンデバイスAIを求めるなら、GEEKOM A9 Max（約$1,299〜1,599）がさらに一段上です。AI のレイテンシのため、生の CPU クロックより RAM と iGPU を優先しましょう。',
     quickAnswerTop: {
       ja: {
         question: '2026年、Home Assistant とローカルAIに最適なミニPCは？',
         answer:
-          '多くの人には Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB、米国価格 約$799〜）が最適です——強力な iGPU が Home Assistant、Frigate、Whisper と並べて Ollama の 7B モデルを動かします。予算重視やほぼ無音の機器なら、Beelink EQ14 や GMKtec G3 Plus といった Intel N150 のミニPC（約$330〜360）が Home Assistant と小型モデルを動かします。最も強力なオンデバイスAIと映像処理を求めるなら、GEEKOM A9 Max（約$1,299〜1,599）のような Ryzen AI のミニPCがさらに一段上です。',
+          '多くの人には Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB、2026年10月25日時点のBeelink定価で約$799）が最適です——強力な iGPU が Home Assistant、Frigate、Whisper と並べて Ollama の 7B モデルを動かします。予算重視やほぼ無音の機器なら、Beelink EQ14 や GMKtec G3 Plus といった Intel N150 のミニPC（約$330〜360）が Home Assistant と小型モデルを動かします。最も強力なオンデバイスAIと映像処理を求めるなら、GEEKOM A9 Max（約$1,299〜1,599）のような Ryzen AI のミニPCがさらに一段上です。',
         bullets: [
-          'オールラウンド最適：Beelink SER8（Ryzen 7 8845HS、24 GB）米国価格 約$799〜——HA + Frigate + Ollama の 7B モデル',
+          'オールラウンド最適：Beelink SER8（Ryzen 7 8845HS、24 GB）2026年10月25日時点のBeelink定価で約$799——HA + Frigate + Ollama の 7B モデル',
           '予算重視／ほぼ無音：Intel N150（Beelink EQ14、GMKtec G3 Plus）米国価格 約$330〜360——HA + 小型モデル',
           'ローカルAI最適：GEEKOM A9 Max（Ryzen AI 9 HX 370）米国価格 約$1,299〜1,599——映像処理に最強の iGPU + NPU',
           'CPU クロックより RAM と高性能な iGPU を優先；RAM が多いほど大きなモデルが載る',
@@ -2490,7 +2490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '生の CPU クロックより、RAM と高性能な統合 GPU または NPU を優先する',
           '低消費電力の Intel N150 ミニPC（米国価格 約$330〜360）は Home Assistant と小型モデルを動かす',
-          '強力な iGPU を備えた Ryzen 7/9 のミニPC（米国価格 約$799〜）はハブと並べて 7B モデルを扱う',
+          '強力な iGPU を備えた Ryzen 7/9 のミニPC（2026年10月25日時点のBeelink定価で約$799）はハブと並べて 7B モデルを扱う',
           'NPU を備えた Ryzen AI のミニPC（米国価格 約$1,299〜）はオンデバイスAIと映像処理に最強の選択肢',
           '一台のミニPCで Home Assistant、Ollama、Whisper、Frigate を一緒に動かせる',
           'VRAM の詳細はクラスター横断の local-llms ハードウェアガイドを参照',
@@ -2518,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: '価格.comで「Minisforum UM890 Pro」の最安値を確認', url: 'https://kakaku.com/search_results/Minisforum%20UM890%20Pro/', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
           { label: '価格.comで「GEEKOM A9 Max」の最安値を確認', url: 'https://kakaku.com/search_results/GEEKOM%20A9%20Max/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
         ],
-        note: '価格——公式ストアの米ドル標準価格で、日本国内の価格とは異なる場合があります。EQ14、G3 Plus、UM890 Proは2026年12月26日に確認しました。SER8（8845HS）とA9 Max（HX 370）の数値は2026年10月25日の記録で、2026年12月26日にはBeelink公式ストアにSER8 8845HSの掲載はありませんでした。ミニPCの価格は急速に変動し、サードパーティ販売店の価格（ここでは未確認）は異なる場合があります。購入前に最新の掲載価格を確認してください。',
+        note: '価格——公式ストアの米ドル標準価格で、日本国内の価格とは異なる場合があります。EQ14、G3 Plus、UM890 Proは2026年12月26日に確認しました。SER8（8845HS）とA9 Max（HX 370）の数値は2026年10月25日の記録で、2026年12月26日にはBeelink公式ストアにSER8 8845HSの掲載はありませんでした。ミニPCの価格は急速に変動し、サードパーティ販売店の価格（ここでは未確認）は異なる場合があります。購入前に最新の掲載価格を確認してください。価格は地域・販売店により異なります。',
       },
       whatYouNeed: {
         id: 'what-you-need',
@@ -2654,7 +2654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '機種': '[Beelink EQ14](/smart-home/beelink-eq14-local-ai-review)', 'CPU': 'Intel N150', 'GPU/iGPU': 'Intel UHD（内蔵）', 'RAM（掲載構成／最大）': '16 GB／最大16 GB（SO-DIMM 1基）', 'イーサネット': '2.5GbE×2', 'ストレージ': 'M.2 NVMe SSD×2', '米国公式標準価格（米ドル）': '約$359', '待機時／通常時消費電力': '待機時約8〜10W、負荷時約21〜32W', 'こんな人に最適': 'HA + 小型モデル' },
           { '機種': '[GMKtec G3 Plus](/smart-home/gmktec-g3-plus-local-ai-review)', 'CPU': 'Intel N150', 'GPU/iGPU': 'Intel UHD（内蔵）', 'RAM（掲載構成／最大）': '16 GB／公式16 GB、32 GBまで報告例あり（SO-DIMM 1基）', 'イーサネット': '2.5GbE×1', 'ストレージ': 'M.2×2（2280 NVMe最大4TB＋2242 SATA最大2TB）', '米国公式標準価格（米ドル）': '約$329.99', '待機時／通常時消費電力': '待機時約9〜14W、負荷時約21〜32W', 'こんな人に最適': 'HA + 小型モデル、予算の柔軟性' },
-          { '機種': '[Beelink SER8](/smart-home/beelink-ser8-local-ai-review)', 'CPU': 'Ryzen 7 8845HS', 'GPU/iGPU': 'Radeon 780M', 'RAM（掲載構成／最大）': '24 GB／最大256 GB（DDR5 SO-DIMM×2）', 'イーサネット': '2.5GbE×1', 'ストレージ': 'M.2 PCIe 4.0×2（合計最大8TB）', '米国公式標準価格（米ドル）': '約$799〜（24GB/1TB）', '待機時／通常時消費電力': '待機時約7〜10W、持続的AI負荷時約45W以上', 'こんな人に最適': 'HA + Frigate + 7B モデル' },
+          { '機種': '[Beelink SER8](/smart-home/beelink-ser8-local-ai-review)', 'CPU': 'Ryzen 7 8845HS', 'GPU/iGPU': 'Radeon 780M', 'RAM（掲載構成／最大）': '24 GB／最大256 GB（DDR5 SO-DIMM×2）', 'イーサネット': '2.5GbE×1', 'ストレージ': 'M.2 PCIe 4.0×2（合計最大8TB）', '米国公式標準価格（米ドル）': '約$799（24GB/1TB）', '待機時／通常時消費電力': '待機時約7〜10W、持続的AI負荷時約45W以上', 'こんな人に最適': 'HA + Frigate + 7B モデル' },
           { '機種': '[Minisforum UM890 Pro](/smart-home/minisforum-um890-pro-local-ai-review)', 'CPU': 'Ryzen 9 8945HS', 'GPU/iGPU': 'SER8 と同クラス', 'RAM（掲載構成／最大）': '32 GB／最大96 GB（DDR5 SO-DIMM×2）', 'イーサネット': '2.5GbE×2', 'ストレージ': 'M.2 NVMe×2＋外部拡張用OCuLink', '米国公式標準価格（米ドル）': '約$1,039（32GB/1TB）／約$479（ベアボーン）', '待機時／通常時消費電力': '待機時約7〜9W、持続負荷時約54〜90W', 'こんな人に最適': 'SER8に類似、より構成の自由度が高い' },
           { '機種': '[GEEKOM A9 Max](/smart-home/geekom-a9-max-local-ai-review)', 'CPU': 'Ryzen AI 9 HX 370', 'GPU/iGPU': 'Radeon 890M + NPU', 'RAM（掲載構成／最大）': '32 GB／最大128 GB（DDR5 SO-DIMM×2）', 'イーサネット': '2.5GbE×2', 'ストレージ': 'M.2 NVMe SSD×2', '米国公式標準価格（米ドル）': '約$1,299〜1,599 (HX 370)', '待機時／通常時消費電力': '待機時約7〜9W、通常使用時約20〜34W', 'こんな人に最適': '最強のオンデバイスAI + 映像処理' },
         ],
@@ -2727,7 +2727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**主な初期費用はハードウェアです。基本となるソフトウェアスタックは無料です。** Home Assistant、Ollama、Frigateは無料のオープンソースソフトウェアで、多くのローカルモデルも各モデル自身のライセンスのもとで無料でダウンロードできます。ミニPCが予算の中心となり、ランニングコストは電気代と録画用ストレージです。',
         items: [
-          '**クラス別ハードウェアコスト：** 予算重視のN150機は米国価格 約$330〜360；バランス型のRyzen 7/9機は約$799〜（公式ストア24 GB／1 TB、2026年10月25日）；最上位のNPU機は約$1,299〜1,599。',
+          '**クラス別ハードウェアコスト：** 予算重視のN150機は米国価格 約$330〜360；バランス型のRyzen 7/9機は約$799（公式ストア24 GB／1 TB、2026年10月25日）；最上位のNPU機は約$1,299〜1,599。',
           '**24時間稼働機の消費電力：** このガイドの5機種すべてで待機時消費電力はおおむね同程度（約7〜14W）ですが、持続的なAI推論負荷はより大きく異なります——N150機は負荷時の消費電力が明らかに少なく（約21〜32W）、7Bモデルを動かすRyzen 7/9機（約45W以上）と比較されます。24時間稼働する機器の場合、この差はピーク時のベンチマーク性能よりも1年間で大きく積み重なります。',
           'メーカー公表のTDP値が上限を定めます（N150：6W；8845HS/8945HS：45W、一部の基板では最大70Wまで調整可；HX 370：15〜54W調整可）——実際の消費電力はワークロードとBIOSの電源モード設定によって変わります。',
         ],
@@ -2796,7 +2796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Home Assistant + ローカルAIにおすすめのミニPC（2026）',
-      description: 'Home Assistant 向けおすすめミニPC（2026年）：Beelink SER8（米国価格 約$799〜）でFrigate＋7B、予算重視はIntel N150機、AI重視はGEEKOM A9 Max。',
+      description: 'Home Assistant 向けおすすめミニPC（2026年）：Beelink SER8でFrigate＋7B、予算重視はIntel N150機、AI重視はGEEKOM A9 Max。',
       url: 'https://www.promptquorum.com/ja/smart-home/best-mini-pc-home-assistant-local-ai',
       inLanguage: 'ja',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -2842,12 +2842,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Melhores Mini PCs para Home Assistant + IA Local (2026)',
     seoTitle: 'Melhor Mini PC para Home Assistant + IA Local em 2026',
     intro:
-      'O melhor mini PC para rodar o Home Assistant mais um LLM local em uma só máquina em 2026 é o Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) a partir de cerca de US$799, que roda o hub, o Frigate e um modelo 7B via Ollama. Com orçamento apertado, uma máquina Intel N150 como o Beelink EQ14 ou o GMKtec G3 Plus (cerca de US$330–360) roda o Home Assistant e um modelo pequeno. Para a IA embarcada e a visão mais potentes, o GEEKOM A9 Max (Ryzen AI 9 HX 370, cerca de US$1.299–1.599) sobe mais um nível. Este guia de compra compara as cinco máquinas concretas lado a lado, dá uma recomendação direta para cada caso de uso e cobre notas de configuração — com link cruzado para o guia de hardware do local-llms para a profundidade de VRAM.',
+      'O melhor mini PC para rodar o Home Assistant mais um LLM local em uma só máquina em 2026 é o Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB), cerca de US$799 (preço de tabela da Beelink em 25 de outubro de 2026), que roda o hub, o Frigate e um modelo 7B via Ollama. Com orçamento apertado, uma máquina Intel N150 como o Beelink EQ14 ou o GMKtec G3 Plus (cerca de US$330–360) roda o Home Assistant e um modelo pequeno. Para a IA embarcada e a visão mais potentes, o GEEKOM A9 Max (Ryzen AI 9 HX 370, cerca de US$1.299–1.599) sobe mais um nível. Este guia de compra compara as cinco máquinas concretas lado a lado, dá uma recomendação direta para cada caso de uso e cobre notas de configuração — com link cruzado para o guia de hardware do local-llms para a profundidade de VRAM.',
     metaDescription:
-      'Melhor mini PC para Home Assistant 2026: Beelink SER8 (a partir de ~US$799), máquinas N150 (~US$330–360) econômicas e GEEKOM A9 Max para IA.',
+      'Melhor mini PC para Home Assistant 2026: Beelink SER8, máquinas N150 (~US$330–360) econômicas e GEEKOM A9 Max para IA.',
     heroImage: '/images/best-mini-pc-home-assistant-local-ai-class-comparison-hero-pt.webp',
     twitterDescription:
-      'Melhor mini PC para Home Assistant 2026: o Beelink SER8 (a partir de ~US$799) roda Frigate + um modelo 7B no Ollama; máquinas Intel N150 acessíveis (~US$330–360); GEEKOM A9 Max (~US$1.299+) para IA embarcada. 5 máquinas comparadas.',
+      'Melhor mini PC para Home Assistant 2026: o Beelink SER8 roda Frigate + um modelo 7B no Ollama; máquinas Intel N150 acessíveis (~US$330–360); GEEKOM A9 Max (~US$1.299+) para IA embarcada. 5 máquinas comparadas.',
     readTime: '10 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores escolhendo um mini PC para Home Assistant e IA local',
@@ -2860,14 +2860,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home assistant mini pc 2026',
     ],
     leadAnswerBlock:
-      '**O melhor mini PC completo para o Home Assistant mais um LLM local em 2026 é o Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB) a partir de cerca de US$799 — ele roda o hub, o Frigate e um modelo 7B no Ollama em uma só máquina.** Para uma configuração econômica ou quase silenciosa, uma máquina Intel N150 como o Beelink EQ14 ou o GMKtec G3 Plus (cerca de US$330–360) roda o Home Assistant e um modelo pequeno. Para a IA embarcada mais potente, o GEEKOM A9 Max (cerca de US$1.299–1.599) sobe mais um nível. Os preços no Brasil podem variar bastante devido a impostos de importação. Priorize a RAM e a iGPU sobre a frequência bruta da CPU para a latência da IA.',
+      '**O melhor mini PC completo para o Home Assistant mais um LLM local em 2026 é o Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB), cerca de US$799 (preço de tabela da Beelink em 25 de outubro de 2026) — ele roda o hub, o Frigate e um modelo 7B no Ollama em uma só máquina.** Para uma configuração econômica ou quase silenciosa, uma máquina Intel N150 como o Beelink EQ14 ou o GMKtec G3 Plus (cerca de US$330–360) roda o Home Assistant e um modelo pequeno. Para a IA embarcada mais potente, o GEEKOM A9 Max (cerca de US$1.299–1.599) sobe mais um nível. Os preços no Brasil podem variar bastante devido a impostos de importação. Priorize a RAM e a iGPU sobre a frequência bruta da CPU para a latência da IA.',
     quickAnswerTop: {
       pt: {
         question: 'Qual mini PC é melhor para Home Assistant e IA local em 2026?',
         answer:
-          'Para a maioria, o Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB, a partir de ~US$799) é a melhor escolha — sua iGPU forte roda um modelo 7B no Ollama ao lado do Home Assistant, do Frigate e do Whisper. Com orçamento apertado ou para uma máquina quase silenciosa, um mini PC Intel N150 como o Beelink EQ14 ou o GMKtec G3 Plus (cerca de US$330–360) roda o Home Assistant mais um modelo pequeno. Para a IA embarcada e a visão mais potentes, um mini PC Ryzen AI como o GEEKOM A9 Max (cerca de US$1.299–1.599) sobe mais um nível.',
+          'Para a maioria, o Beelink SER8 (Ryzen 7 8845HS, Radeon 780M, 24 GB, ~US$799, preço de tabela da Beelink em 25 de outubro de 2026) é a melhor escolha — sua iGPU forte roda um modelo 7B no Ollama ao lado do Home Assistant, do Frigate e do Whisper. Com orçamento apertado ou para uma máquina quase silenciosa, um mini PC Intel N150 como o Beelink EQ14 ou o GMKtec G3 Plus (cerca de US$330–360) roda o Home Assistant mais um modelo pequeno. Para a IA embarcada e a visão mais potentes, um mini PC Ryzen AI como o GEEKOM A9 Max (cerca de US$1.299–1.599) sobe mais um nível.',
         bullets: [
-          'Melhor completo: Beelink SER8 (Ryzen 7 8845HS, 24 GB) a partir de ~US$799 — HA + Frigate + um modelo 7B no Ollama',
+          'Melhor completo: Beelink SER8 (Ryzen 7 8845HS, 24 GB), ~US$799 (preço de tabela da Beelink em 25 de outubro de 2026) — HA + Frigate + um modelo 7B no Ollama',
           'Econômico / quase silencioso: Intel N150 (Beelink EQ14, GMKtec G3 Plus) ~US$330–360 — HA + um modelo pequeno',
           'Melhor para IA local: GEEKOM A9 Max (Ryzen AI 9 HX 370) ~US$1.299–1.599 — a iGPU + NPU mais potentes para visão',
           'Priorize a RAM e uma iGPU capaz sobre a frequência da CPU; mais RAM comporta um modelo maior',
@@ -2902,7 +2902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Priorize a RAM e uma GPU integrada ou NPU capaz sobre a frequência bruta da CPU',
           'Um mini PC Intel N150 econômico (~US$330–360) roda o Home Assistant e um modelo pequeno',
-          'Um mini PC Ryzen 7/9 com uma iGPU forte (a partir de ~US$799) lida com um modelo 7B ao lado do hub',
+          'Um mini PC Ryzen 7/9 com uma iGPU forte (~US$799, preço de tabela da Beelink em 25 de outubro de 2026) lida com um modelo 7B ao lado do hub',
           'Um mini PC Ryzen AI com NPU (~US$1.299+) é a opção mais potente para IA embarcada e visão',
           'Um mini PC pode rodar Home Assistant, Ollama, Whisper e Frigate juntos',
           'Veja o guia de hardware do local-llms (entre clusters) para detalhes de VRAM',
@@ -3200,7 +3200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Melhores Mini PCs para Home Assistant + IA Local (2026)',
-      description: 'Melhor mini PC para Home Assistant 2026: Beelink SER8 (a partir de ~US$799), máquinas N150 (~US$330–360) econômicas e GEEKOM A9 Max para IA.',
+      description: 'Melhor mini PC para Home Assistant 2026: Beelink SER8, máquinas N150 (~US$330–360) econômicas e GEEKOM A9 Max para IA.',
       url: 'https://www.promptquorum.com/pt/smart-home/best-mini-pc-home-assistant-local-ai',
       inLanguage: 'pt-BR',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -3243,12 +3243,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Home Assistant + 本地 AI 的最佳迷你 PC（2026）',
     seoTitle: '2026最佳迷你PC：Home Assistant+本地AI',
     intro:
-      '2026年在一台机器上运行 Home Assistant 加本地 LLM 的最佳迷你 PC 是 Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB，约 $799 起），可运行中枢、Frigate 以及通过 Ollama 的 7B 模型。若预算有限，Beelink EQ14 或 GMKtec G3 Plus 这类 Intel N150 机器（约 $330–360）可运行 Home Assistant 和一个小型模型。若追求最强的设备端 AI 与视觉处理，GEEKOM A9 Max（Ryzen AI 9 HX 370，约 $1,299–1,599）则更进一步。本购买指南将五款具体机型并排比较，为每种使用场景给出直接建议，并涵盖配置注意事项——并交叉链接到 local-llms 硬件指南以了解 VRAM 细节。',
+      '2026年在一台机器上运行 Home Assistant 加本地 LLM 的最佳迷你 PC 是 Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB，2026-10-25 Beelink 标价约 $799），可运行中枢、Frigate 以及通过 Ollama 的 7B 模型。若预算有限，Beelink EQ14 或 GMKtec G3 Plus 这类 Intel N150 机器（约 $330–360）可运行 Home Assistant 和一个小型模型。若追求最强的设备端 AI 与视觉处理，GEEKOM A9 Max（Ryzen AI 9 HX 370，约 $1,299–1,599）则更进一步。本购买指南将五款具体机型并排比较，为每种使用场景给出直接建议，并涵盖配置注意事项——并交叉链接到 local-llms 硬件指南以了解 VRAM 细节。',
     metaDescription:
-      '2026年 Home Assistant 最佳迷你 PC：Beelink SER8（约 $799 起）、预算款 Intel N150（约 $330–360）、AI 用 GEEKOM A9 Max。',
+      '2026年 Home Assistant 最佳迷你 PC：Beelink SER8、预算款 Intel N150（约 $330–360）、AI 用 GEEKOM A9 Max。',
     heroImage: '/images/best-mini-pc-home-assistant-local-ai-class-comparison-hero-zh.webp',
     twitterDescription:
-      '2026年 Home Assistant 最佳迷你 PC：Beelink SER8（约 $799 起）运行 Frigate + 7B 模型；实惠的 Intel N150 机器（约 $330–360）；设备端 AI 首选 GEEKOM A9 Max（约 $1,299+）。5款机型对比。',
+      '2026年 Home Assistant 最佳迷你 PC：Beelink SER8运行 Frigate + 7B 模型；实惠的 Intel N150 机器（约 $330–360）；设备端 AI 首选 GEEKOM A9 Max（约 $1,299+）。5款机型对比。',
     readTime: '阅读约10分钟',
     educationalLevel: 'Intermediate',
     audience: '为 Home Assistant 和本地 AI 选购迷你 PC 的人',
@@ -3261,14 +3261,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home assistant 迷你pc 2026',
     ],
     leadAnswerBlock:
-      '**2026年 Home Assistant 加本地 LLM 的最佳全能迷你 PC 是 Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB，约 $799 起）——它在一台机器上运行中枢、Frigate 以及 Ollama 的 7B 模型。** 若追求预算或近乎无声的配置，Beelink EQ14 或 GMKtec G3 Plus 这类 Intel N150 机器（约 $330–360）可运行 Home Assistant 和一个小型模型。若追求最强的设备端 AI，GEEKOM A9 Max（约 $1,299–1,599）则更进一步。为了 AI 延迟，优先考虑内存和 iGPU，而非纯粹的 CPU 主频。',
+      '**2026年 Home Assistant 加本地 LLM 的最佳全能迷你 PC 是 Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB，2026-10-25 Beelink 标价约 $799）——它在一台机器上运行中枢、Frigate 以及 Ollama 的 7B 模型。** 若追求预算或近乎无声的配置，Beelink EQ14 或 GMKtec G3 Plus 这类 Intel N150 机器（约 $330–360）可运行 Home Assistant 和一个小型模型。若追求最强的设备端 AI，GEEKOM A9 Max（约 $1,299–1,599）则更进一步。为了 AI 延迟，优先考虑内存和 iGPU，而非纯粹的 CPU 主频。',
     quickAnswerTop: {
       zh: {
         question: '2026年 Home Assistant 和本地 AI 用哪台迷你 PC 最好？',
         answer:
-          '对大多数人，Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB，约 $799 起）是最佳选择——其强力 iGPU 可在 Home Assistant、Frigate 和 Whisper 之外运行 Ollama 的 7B 模型。若追求预算或近乎无声的机器，Beelink EQ14 或 GMKtec G3 Plus 这类 Intel N150 迷你 PC（约 $330–360）可运行 Home Assistant 加一个小型模型。若追求最强的设备端 AI 与视觉处理，GEEKOM A9 Max（约 $1,299–1,599）这类 Ryzen AI 迷你 PC 则更进一步。',
+          '对大多数人，Beelink SER8（Ryzen 7 8845HS、Radeon 780M、24 GB，2026-10-25 Beelink 标价约 $799）是最佳选择——其强力 iGPU 可在 Home Assistant、Frigate 和 Whisper 之外运行 Ollama 的 7B 模型。若追求预算或近乎无声的机器，Beelink EQ14 或 GMKtec G3 Plus 这类 Intel N150 迷你 PC（约 $330–360）可运行 Home Assistant 加一个小型模型。若追求最强的设备端 AI 与视觉处理，GEEKOM A9 Max（约 $1,299–1,599）这类 Ryzen AI 迷你 PC 则更进一步。',
         bullets: [
-          '全能最佳：Beelink SER8（Ryzen 7 8845HS、24 GB）约 $799 起 —— HA + Frigate + Ollama 的 7B 模型',
+          '全能最佳：Beelink SER8（Ryzen 7 8845HS、24 GB）2026-10-25 Beelink 标价约 $799 —— HA + Frigate + Ollama 的 7B 模型',
           '预算 / 近乎无声：Intel N150（Beelink EQ14、GMKtec G3 Plus）约 $330–360 —— HA + 一个小型模型',
           '本地 AI 首选：GEEKOM A9 Max（Ryzen AI 9 HX 370）约 $1,299–1,599 —— 视觉处理最强的 iGPU + NPU',
           '优先内存和强力 iGPU，而非 CPU 主频；内存越多可容纳越大的模型',
@@ -3303,7 +3303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '优先内存和一块强力的集成 GPU 或 NPU，而非纯粹的 CPU 主频',
           '低功耗的 Intel N150 迷你 PC（约 $330–360）可运行 Home Assistant 和一个小型模型',
-          '配强力 iGPU 的 Ryzen 7/9 迷你 PC（约 $799 起）能在中枢旁边处理 7B 模型',
+          '配强力 iGPU 的 Ryzen 7/9 迷你 PC（2026-10-25 Beelink 标价约 $799）能在中枢旁边处理 7B 模型',
           '配 NPU 的 Ryzen AI 迷你 PC（约 $1,299+）是设备端 AI 与视觉处理的最强选择',
           '一台迷你 PC 可同时运行 Home Assistant、Ollama、Whisper 和 Frigate',
           '关于 VRAM 细节，参见跨集群的 local-llms 硬件指南',
@@ -3535,7 +3535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**硬件是主要的前期成本——核心软件栈是免费的。** Home Assistant、Ollama 和 Frigate 是免费的开源软件，许多本地模型也可按各自的许可证免费下载；迷你 PC 是主要的预算项，电费和录像存储则是运行成本。',
         items: [
-          '**按级别划分的硬件成本：** 预算型 N150 机型约 $330–360；均衡型 Ryzen 7/9 机型约 $799 起（官方商店 24 GB/1 TB，2026-10-25）；顶配 NPU 机型约 $1,299–1,599。',
+          '**按级别划分的硬件成本：** 预算型 N150 机型约 $330–360；均衡型 Ryzen 7/9 机型约 $799（官方商店 24 GB/1 TB，2026-10-25）；顶配 NPU 机型约 $1,299–1,599。',
           '**24/7 设备的功耗：** 本指南中五款机型的待机功耗大体相近（约 7–14W），但持续 AI 推理负载下差异更大——N150 机型在负载下的功耗（约21–32W）明显低于运行 7B 模型的 Ryzen 7/9 机型（约45W 或更高）。对于全天候运行的设备，这一差异在一年内累积下来，比峰值基准性能更重要。',
           '厂商公布的 TDP 数值划定了上限（N150：6W；8845HS/8945HS：45W，部分主板可调至 70W；HX 370：可调 15–54W）——实际功耗取决于工作负载和 BIOS 电源模式设置。',
         ],
@@ -3601,7 +3601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Home Assistant + 本地 AI 的最佳迷你 PC（2026）',
-      description: '2026年 Home Assistant 最佳迷你 PC：Beelink SER8（约 $799 起）、预算款 Intel N150（约 $330–360）、AI 用 GEEKOM A9 Max。',
+      description: '2026年 Home Assistant 最佳迷你 PC：Beelink SER8、预算款 Intel N150（约 $330–360）、AI 用 GEEKOM A9 Max。',
       url: 'https://www.promptquorum.com/zh/smart-home/best-mini-pc-home-assistant-local-ai',
       inLanguage: 'zh',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
