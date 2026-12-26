@@ -14,12 +14,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
     designSkin: 'hub',
-    title: 'Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)',
-    seoTitle: 'Best Local AI Apps for iPhone 2026 (Run LLMs Offline)',
+    title: 'Best Local AI Apps for iPhone: Run LLMs Offline',
+    seoTitle: 'Local AI on iPhone: 6 Apps to Run LLMs Offline (No WiFi)',
     intro:
       'Six iPhone options run real LLMs on-device in 2026 (Apple Intelligence can also hand some requests to Apple\'s Private Cloud Compute): PocketPal AI, Private LLM, Locally AI (by LM Studio), Google AI Edge Gallery, MLC Chat, and Apple Intelligence (system-integrated). Chat works without WiFi once the model is downloaded. This guide compares them on cost, model library, iOS integration, privacy posture, and maintenance status — with indicative speeds on iPhone 16 Pro and iPhone 17 Pro and a RAM guide that now includes the iPhone 18 Pro — and explains why LLM Farm dropped out of the ranking. MemoryAI was added after the main comparison and is not benchmarked.',
     metaDescription:
-      'Six ways to run LLMs on iPhone in 2026: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery, MLC Chat. Cost, privacy and RAM guide per iPhone.',
+      'Run local AI on your iPhone with no WiFi: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery and more. Cost, privacy and RAM guide per iPhone.',
     heroImage: '/images/best-local-llm-apps-iphone-2026-which-app-hero-en.webp',
     twitterDescription:
       'iPhone local AI in 2026: PocketPal AI (free default), Private LLM ($4.99, Siri + Shortcuts), Locally AI (LM Studio, MLX), Google AI Edge Gallery (Gemma 4). Chat works without WiFi once downloaded.',
@@ -48,6 +48,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Beginner',
     primaryTerm: 'local LLM iPhone app',
     targetKeywords: [
+      'local ai on iphone',
+      'ios local llm',
+      'local ai for iphone',
       'best local llm app iphone',
       'run llm on iphone offline',
       'pocketpal ai iphone',
