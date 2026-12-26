@@ -79,7 +79,7 @@ export const copy: ListCopy = {
       role: 'Stimmumwandlung und eigene Stimmmodelle',
       bestFor: 'Eine Aufnahme in eine andere Stimme umwandeln',
       why: '**Applio ist ein kostenloses Stimmumwandlungs-Werkzeug unter MIT-Lizenz, das aufgenommenes Audio in eine andere Stimme verwandelt und mit dem Sie aus einem Datensatz ein eigenes Stimmmodell trainieren können.** Die [Website](https://applio.org) nennt Windows, macOS und Linux, eine eigenständige Desktop-App oder eine Weboberfläche und einen Echtzeit-Arbeitsbereich, mit dem Sie Ihre Stimme beim Sprechen verändern; die [README](https://github.com/IAHispano/Applio) startet es unter Windows mit run-applio.bat.',
-      skip: 'Verzichten Sie darauf, wenn Sie nur Text tippen und ihn in einer aus einem kurzen Clip geklonten Stimme hören wollen, denn Applio wandelt Audio um. Die README sagt, dass Nutzer Urheberrecht, geistiges Eigentum und Persönlichkeitsrechte achten müssen.',
+      skip: 'Verzichten Sie darauf, wenn Sie nur Text tippen und ihn in einer aus einem kurzen Clip geklonten Stimme hören wollen, denn Applio wandelt Audio um. Die README sagt, dass Nutzer Urheberrecht, geistiges Eigentum und Persönlichkeitsrechte achten müssen. Die README verweist außerdem auf eine [Datei mit Nutzungsbedingungen](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use), die Sie vor einer kommerziellen Nutzung lesen sollten.',
     },
     {
       slug: 'pandrator',

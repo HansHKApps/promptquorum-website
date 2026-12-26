@@ -58,7 +58,7 @@ export const copy: ListCopy = {
       role: 'MITの音声変換とカスタム音声モデル',
       bestFor: '録音を別の声に変える',
       why: '**Applioは、録音した音声を別の声に変え、データセットから自分の音声モデルを学習できる、MITライセンスの無料の音声変換ツールです。** [LICENSEファイル](https://github.com/IAHispano/Applio/blob/main/LICENSE)はMITで、[公式サイト](https://applio.org)にはWindows、macOS、Linux、単体のデスクトップアプリまたはウェブインターフェース、話しながら声を変えられるリアルタイムのワークスペースが載っています。',
-      skip: '短いクリップからクローンした声で、入力したテキストを聞きたいだけの場合は見送ってください。Applioは音声を変換するツールだからです。[README](https://github.com/IAHispano/Applio)には、利用者は著作権、知的財産権、プライバシー権を尊重しなければならないと書かれています。',
+      skip: '短いクリップからクローンした声で、入力したテキストを聞きたいだけの場合は見送ってください。Applioは音声を変換するツールだからです。[README](https://github.com/IAHispano/Applio)には、利用者は著作権、知的財産権、プライバシー権を尊重しなければならないと書かれています。READMEは[利用規約（Terms of Use）のファイル](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)も案内しているので、商用利用の前に読んでください。',
     },
     {
       slug: 'pandrator',

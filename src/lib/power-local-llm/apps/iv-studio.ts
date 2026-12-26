@@ -48,6 +48,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '1.3.2', versionSourceUrl: 'https://github.com/hollisorg/iv-studio/releases/tag/v1.3.2' },
   verdict: 'Best for Windows users with a 24 GB NVIDIA card (or a cloud GPU account) who want a free all-in-one tool for short AI films and have checked the MiniMax H3 licence for their location; limited by the EU, UK, South Korea and US exclusion, Mac cloud-only rendering and Mac and Linux builds the README says are untried.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23', // GitHub release v1.3.2 published 2026-12-23
-  lastUpstreamUpdateSource: 'https://github.com/hollisorg/iv-studio/releases/tag/v1.3.2',
+  lastUpstreamUpdate: '2026-12-25', // GitHub main: last code change 2026-12-25 (merge of PR #167, characters with their own LoRA); latest release v1.3.2 published 2026-12-23; read 2026-12-26
+  lastUpstreamUpdateSource: 'https://github.com/hollisorg/iv-studio/commits/main',
 }

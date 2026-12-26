@@ -79,7 +79,7 @@ export const copy: ListCopy = {
       role: '목소리 변환과 자체 목소리 모델',
       bestFor: '녹음을 다른 목소리로 바꾸려는 경우',
       why: '**Applio는 녹음한 음성을 다른 목소리로 바꾸고 데이터셋으로 자체 목소리 모델을 학습시킬 수 있는, MIT 라이선스의 무료 목소리 변환 도구입니다.** [웹사이트](https://applio.org)에는 Windows, macOS, Linux, 독립 실행형 데스크톱 앱 또는 웹 인터페이스, 말하는 동안 목소리를 바꾸는 실시간 작업 공간이 적혀 있고, [README](https://github.com/IAHispano/Applio)에서는 Windows에서 run-applio.bat로 실행합니다.',
-      skip: '짧은 클립에서 복제한 목소리로 입력한 텍스트를 듣고 싶을 뿐이라면 건너뛰십시오. Applio는 음성을 변환하는 도구입니다. README는 사용자가 저작권, 지식재산권, 개인정보 권리를 존중해야 한다고 말합니다.',
+      skip: '짧은 클립에서 복제한 목소리로 입력한 텍스트를 듣고 싶을 뿐이라면 건너뛰십시오. Applio는 음성을 변환하는 도구입니다. README는 사용자가 저작권, 지식재산권, 개인정보 권리를 존중해야 한다고 말합니다. README는 [이용 약관(Terms of Use) 파일](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)도 안내하므로 상업적으로 사용하기 전에 읽어야 합니다.',
     },
     {
       slug: 'pandrator',

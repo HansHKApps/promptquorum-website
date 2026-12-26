@@ -64,7 +64,7 @@ export const copy: ListCopy = {
       slug: 'voicebox',
       role: 'Kostenloses Studio mit mehreren Engines, auch für einen PC',
       bestFor: 'Mac mit Apple Silicon, das ein Studio mit einem PC teilt',
-      why: '**Voicebox ist ein kostenloses Stimmstudio, das mit mehreren Sprach-Engines eine Stimme aus einer kurzen Probe klont und auf Mac, Windows und Linux läuft.** Die [README](https://github.com/jamiepine/voicebox) nennt ein DMG für Apple Silicon, das MLX auf der GPU des Macs nutzt, und einen Diktiermodus mit globalem Tastenkürzel, dessen automatisches Einfügen unter macOS geprüft ist.',
+      why: '**Voicebox ist ein kostenloses Stimmstudio, das mit mehreren Sprach-Engines eine Stimme aus einer kurzen Probe klont und auf Mac, Windows und Linux läuft.** Die [README](https://github.com/jamiepine/voicebox) nennt ein DMG für Apple Silicon, das MLX auf der GPU des Macs nutzt, und einen Diktiermodus mit globalem Tastenkürzel und automatischem Einfügen per Bedienungshilfen-Berechtigung von macOS.',
       skip: 'Verzichten Sie darauf, wenn Sie einen Intel-Mac haben: Laut README ist Version 0.7 die letzte Version mit einem Intel-macOS-Build, und die optionale Engine OmniVoice ist nicht kommerziell und auf Intel-Macs nicht verfügbar. Die README sagt außerdem, dass der Quellcode unter MIT steht, die Desktop-Programme jedoch unter GPL-3.0.',
     },
     {
@@ -93,7 +93,7 @@ export const copy: ListCopy = {
       role: 'Stimmumwandlung und eigene Stimmmodelle',
       bestFor: 'Eine Aufnahme in eine andere Stimme umwandeln',
       why: '**Applio ist ein kostenloses Stimmumwandlungs-Werkzeug unter MIT-Lizenz, das aufgenommenes Audio in eine andere Stimme verwandelt und mit dem Sie aus einem Datensatz ein eigenes Stimmmodell trainieren können.** Die [Website](https://applio.org) nennt Windows, macOS und Linux, eine eigenständige Desktop-App oder eine Weboberfläche und einen Echtzeit-Arbeitsbereich, mit dem Sie Ihre Stimme beim Sprechen verändern.',
-      skip: 'Verzichten Sie darauf, wenn Sie nur Text tippen und ihn in einer aus einem kurzen Clip geklonten Stimme hören wollen, denn Applio wandelt Audio um. Die [README](https://github.com/IAHispano/Applio) nennt weder Mac-Chips noch macOS-Versionen und sagt, dass Nutzer Urheberrecht, geistiges Eigentum und Persönlichkeitsrechte achten müssen.',
+      skip: 'Verzichten Sie darauf, wenn Sie nur Text tippen und ihn in einer aus einem kurzen Clip geklonten Stimme hören wollen, denn Applio wandelt Audio um. Die [README](https://github.com/IAHispano/Applio) nennt weder Mac-Chips noch macOS-Versionen und sagt, dass Nutzer Urheberrecht, geistiges Eigentum und Persönlichkeitsrechte achten müssen. Die README verweist außerdem auf eine [Datei mit Nutzungsbedingungen](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use), die Sie vor einer kommerziellen Nutzung lesen sollten.',
     },
     {
       slug: 'ebook2audiobook',

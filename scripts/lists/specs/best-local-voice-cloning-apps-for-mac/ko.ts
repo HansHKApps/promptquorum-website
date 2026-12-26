@@ -64,7 +64,7 @@ export const copy: ListCopy = {
       slug: 'voicebox',
       role: '여러 엔진을 갖춘, PC에서도 쓰는 무료 스튜디오',
       bestFor: 'PC와 스튜디오를 함께 쓰는 Apple silicon Mac',
-      why: '**Voicebox는 여러 음성 엔진으로 짧은 샘플에서 목소리를 복제하는 무료 음성 스튜디오로, Mac, Windows, Linux에서 실행됩니다.** [README](https://github.com/jamiepine/voicebox)에는 Mac의 GPU에서 MLX를 쓰는 Apple silicon용 DMG와, 전역 단축키 받아쓰기 모드(자동 붙여넣기는 macOS에서 검증됨)가 적혀 있습니다.',
+      why: '**Voicebox는 여러 음성 엔진으로 짧은 샘플에서 목소리를 복제하는 무료 음성 스튜디오로, Mac, Windows, Linux에서 실행됩니다.** [README](https://github.com/jamiepine/voicebox)에는 Mac의 GPU에서 MLX를 쓰는 Apple silicon용 DMG와, 전역 단축키 받아쓰기 모드(자동 붙여넣기는 macOS의 손쉬운 사용 권한을 사용함)가 적혀 있습니다.',
       skip: 'Intel Mac이라면 건너뛰십시오. README에 따르면 버전 0.7이 Intel용 macOS 빌드가 있는 마지막 릴리스이며, 선택 사항인 OmniVoice 엔진은 비상업용이고 Intel Mac에서는 쓸 수 없습니다. 소스 코드는 MIT, 데스크톱 바이너리는 GPL-3.0이라고도 합니다.',
     },
     {
@@ -93,7 +93,7 @@ export const copy: ListCopy = {
       role: '음성 변환과 사용자 음성 모델',
       bestFor: '녹음을 다른 목소리로 변환',
       why: '**Applio는 녹음된 오디오를 다른 목소리로 변환하고, 데이터셋으로 나만의 음성 모델을 학습시킬 수도 있는 MIT 라이선스의 무료 음성 변환 도구입니다.** [웹사이트](https://applio.org)에는 Windows, macOS, Linux, 독립형 데스크톱 앱 또는 웹 인터페이스, 말하는 동안 목소리를 바꾸는 실시간 작업 공간이 적혀 있습니다.',
-      skip: '텍스트를 입력해 짧은 클립에서 복제한 목소리로 듣고 싶을 뿐이라면 건너뛰십시오. Applio는 오디오를 변환하는 도구입니다. [README](https://github.com/IAHispano/Applio)에는 Mac 칩이나 macOS 버전이 적혀 있지 않으며, 사용자는 저작권, 지식재산권, 개인정보 권리를 존중해야 한다고 밝힙니다.',
+      skip: '텍스트를 입력해 짧은 클립에서 복제한 목소리로 듣고 싶을 뿐이라면 건너뛰십시오. Applio는 오디오를 변환하는 도구입니다. [README](https://github.com/IAHispano/Applio)에는 Mac 칩이나 macOS 버전이 적혀 있지 않으며, 사용자는 저작권, 지식재산권, 개인정보 권리를 존중해야 한다고 밝힙니다. README는 [이용 약관(Terms of Use) 파일](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)도 안내하므로 상업적으로 사용하기 전에 읽어야 합니다.',
     },
     {
       slug: 'ebook2audiobook',

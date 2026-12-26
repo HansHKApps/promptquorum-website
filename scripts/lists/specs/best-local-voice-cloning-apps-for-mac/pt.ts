@@ -64,7 +64,7 @@ export const copy: ListCopy = {
       slug: 'voicebox',
       role: 'Estúdio gratuito com vários mecanismos, também para PC',
       bestFor: 'Mac com Apple silicon que divide o estúdio com um PC',
-      why: '**O Voicebox é um estúdio de voz gratuito que clona uma voz a partir de uma amostra curta com vários mecanismos de fala e roda em Mac, Windows e Linux.** O [README](https://github.com/jamiepine/voicebox) informa um DMG para Apple silicon que usa MLX na GPU do Mac e um modo de ditado com atalho global cujo colar automático é verificado no macOS.',
+      why: '**O Voicebox é um estúdio de voz gratuito que clona uma voz a partir de uma amostra curta com vários mecanismos de fala e roda em Mac, Windows e Linux.** O [README](https://github.com/jamiepine/voicebox) informa um DMG para Apple silicon que usa MLX na GPU do Mac e um modo de ditado com atalho global cujo colar automático usa a permissão de acessibilidade do macOS.',
       skip: 'Pule se você tem um Mac Intel: o README diz que a versão 0.7 é a última com uma versão de macOS para Intel e que o mecanismo opcional OmniVoice é não comercial e não está disponível em Macs Intel. Ele também diz que o código-fonte é MIT, enquanto os binários de desktop são GPL-3.0.',
     },
     {
@@ -93,7 +93,7 @@ export const copy: ListCopy = {
       role: 'Conversão de voz e modelos de voz próprios',
       bestFor: 'Transformar uma gravação em outra voz',
       why: '**O Applio é uma ferramenta gratuita de conversão de voz com licença MIT que transforma áudio gravado em outra voz e permite treinar o seu próprio modelo de voz a partir de um conjunto de dados.** [O site](https://applio.org) informa Windows, macOS e Linux, um app de desktop independente ou uma interface web e um espaço em tempo real para mudar a sua voz enquanto você fala.',
-      skip: 'Pule se você só quer digitar um texto e ouvi-lo em uma voz clonada de um clipe curto, porque o Applio converte áudio. O [README](https://github.com/IAHispano/Applio) não informa chips de Mac nem versões do macOS e diz que os usuários devem respeitar direitos autorais, propriedade intelectual e privacidade.',
+      skip: 'Pule se você só quer digitar um texto e ouvi-lo em uma voz clonada de um clipe curto, porque o Applio converte áudio. O [README](https://github.com/IAHispano/Applio) não informa chips de Mac nem versões do macOS e diz que os usuários devem respeitar direitos autorais, propriedade intelectual e privacidade. O README também aponta para um [arquivo de termos de uso](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) que você deve ler antes de um uso comercial.',
     },
     {
       slug: 'ebook2audiobook',

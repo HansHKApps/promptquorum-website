@@ -64,7 +64,7 @@ export const copy: ListCopy = {
       slug: 'voicebox',
       role: 'PCでも使える、複数エンジンの無料スタジオ',
       bestFor: 'PCとスタジオを共有するApple siliconのMac',
-      why: '**Voiceboxは、複数の音声エンジンで短いサンプルから声をクローンする無料のボイススタジオで、Mac、Windows、Linuxで動きます。** [README](https://github.com/jamiepine/voicebox)には、MacのGPUでMLXを使うApple silicon向けDMGと、グローバルホットキーによる音声入力モード（自動貼り付けはmacOSで検証済み）が書かれています。',
+      why: '**Voiceboxは、複数の音声エンジンで短いサンプルから声をクローンする無料のボイススタジオで、Mac、Windows、Linuxで動きます。** [README](https://github.com/jamiepine/voicebox)には、MacのGPUでMLXを使うApple silicon向けDMGと、グローバルホットキーによる音声入力モード（自動貼り付けにはmacOSのアクセシビリティの許可を使います）が書かれています。',
       skip: 'Intel Macの人は見送ってください。READMEによると、バージョン0.7がIntel向けmacOSビルドの最後のリリースで、オプションのOmniVoiceエンジンは非商用でIntel Macでは使えません。ソースコードはMIT、デスクトップのバイナリはGPL-3.0だとも書かれています。',
     },
     {
@@ -93,7 +93,7 @@ export const copy: ListCopy = {
       role: '音声変換と独自の音声モデル',
       bestFor: '録音を別の声に変換する',
       why: '**Applioは、録音した音声を別の声に変換し、データセットから自分の音声モデルを学習させることもできる、MITライセンスの無料の音声変換ツールです。** [公式サイト](https://applio.org)には、Windows、macOS、Linux、単体のデスクトップアプリまたはWebインターフェース、話しながら声を変えるリアルタイムの作業スペースが書かれています。',
-      skip: 'テキストを入力して、短いクリップからクローンした声で聞きたいだけの人は見送ってください。Applioは音声を変換するツールです。[README](https://github.com/IAHispano/Applio)にはMacのチップやmacOSのバージョンは書かれておらず、利用者は著作権、知的財産、プライバシーの権利を尊重しなければならないとあります。',
+      skip: 'テキストを入力して、短いクリップからクローンした声で聞きたいだけの人は見送ってください。Applioは音声を変換するツールです。[README](https://github.com/IAHispano/Applio)にはMacのチップやmacOSのバージョンは書かれておらず、利用者は著作権、知的財産、プライバシーの権利を尊重しなければならないとあります。READMEは[利用規約（Terms of Use）のファイル](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)も案内しているので、商用利用の前に読んでください。',
     },
     {
       slug: 'ebook2audiobook',

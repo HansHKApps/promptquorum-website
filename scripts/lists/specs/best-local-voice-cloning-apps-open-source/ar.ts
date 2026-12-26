@@ -58,7 +58,7 @@ export const copy: ListCopy = {
       role: 'تحويل صوتي ونماذج صوت مخصصة بترخيص MIT',
       bestFor: 'تحويل تسجيل إلى صوت آخر',
       why: '**Applio أداة مجانية بترخيص MIT لتحويل الصوت، تحوّل تسجيلًا إلى صوت آخر وتتيح لك تدريب نموذج صوتك الخاص من مجموعة بيانات.** [ملف LICENSE](https://github.com/IAHispano/Applio/blob/main/LICENSE) فيه هو MIT، ويذكر [موقعه](https://applio.org) أنظمة Windows وmacOS وLinux، وتطبيق سطح مكتب مستقلًا أو واجهة ويب، ومساحة عمل فورية لتغيير صوتك أثناء حديثك.',
-      skip: 'تجاوزه إن أردت فقط كتابة نص وسماعه بصوت مستنسخ من مقطع قصير، لأن Applio يحوّل الصوت. ويقول [README](https://github.com/IAHispano/Applio) إن على المستخدمين احترام حقوق النشر والملكية الفكرية وحقوق الخصوصية.',
+      skip: 'تجاوزه إن أردت فقط كتابة نص وسماعه بصوت مستنسخ من مقطع قصير، لأن Applio يحوّل الصوت. ويقول [README](https://github.com/IAHispano/Applio) إن على المستخدمين احترام حقوق النشر والملكية الفكرية وحقوق الخصوصية. ويشير README أيضًا إلى [ملف شروط الاستخدام](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) الذي ينبغي قراءته قبل الاستخدام التجاري.',
     },
     {
       slug: 'pandrator',
