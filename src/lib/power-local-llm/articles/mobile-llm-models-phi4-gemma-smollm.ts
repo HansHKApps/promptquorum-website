@@ -19,7 +19,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Six small language models cover almost every mobile use case in 2026: Phi-4 Mini (3.8B), Gemma 3 4B, Gemma 3 1B, SmolLM 2 1.7B, Qwen3 1.7B, and Llama 3.2 3B. They differ on tokens-per-second, memory footprint, and quality on chat, summarisation, translation, and short-form drafting. This guide compares them with indicative speed estimates for iPhone 17 Pro and Galaxy S25 Ultra (not PromptQuorum measurements), gives a per-tier verdict (flagship / mid-range / budget), shows which phone to buy or keep for local AI, lists download sizes in MB, covers newer models (SmolLM 3, Gemma 3n) and on-device image captioning, and explains why Q4_K_M quantisation is the default for mobile.',
     metaDescription:
       'Best LLM for phones in 2026: Phi-4 Mini on 8 GB+ RAM, SmolLM 2 for speed, Qwen3 for languages. Six mobile models compared by speed, size and RAM.',
-    heroImage: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-en.webp',
     twitterDescription:
       'Best mobile LLMs in 2026: Phi-4 Mini (smartest), SmolLM 2 (speed), Qwen3 (multilingual), Gemma 3 1B (older phones), Gemma 3 4B (balanced), Llama 3.2 3B (workhorse).',
     current_models_mentioned: [
@@ -85,7 +84,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phi-4 Mini: Smartest Small Model', anchor: '#phi-4-mini' },
       { label: 'Gemma 3 4B: Balanced Default', anchor: '#gemma-3-4b' },
       { label: 'Gemma 3 1B: Lightweight Pick for Older Phones', anchor: '#gemma-3-1b' },
-      { label: 'SmolLM 2 1.7B: Fastest Tokens per Second', anchor: '#smollm-2' },
+      { label: 'SmolLM 2 1.7B: A Fast 1.7B Model', anchor: '#smollm-2' },
       { label: 'Qwen3 1.7B: Strongest Multilingual Mobile Model', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B: Reliable 3B Workhorse', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 and Gemma 3n: Newer Small Models', anchor: '#newer-models' },
@@ -209,8 +208,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'iPhone 16 Pro tokens/sec is roughly 15–25% lower than iPhone 17 Pro for every model in this table — A18 Pro vs A19 Pro chip difference. Galaxy S25 Ultra (Snapdragon 8 Elite) is roughly 10–20% lower than iPhone 17 Pro on the same Q4_K_M GGUF, mostly because Termux+Ollama on Android does not yet leverage the Snapdragon Hexagon NPU the way MLC Chat leverages Apple Metal.',
           },
         ],
-        image: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-en.webp',
-        imageCaption: 'Six mobile LLM models compared at Q4_K_M, with indicative speeds for iPhone 17 Pro: Phi-4 Mini (3.8B, ~13–18 tok/sec) is the smartest; SmolLM 2 (1.7B, ~26–32 tok/sec) is the fastest of the 1.7B–4B models; Qwen3 (1.7B) is the best multilingual; Gemma 3 1B (~35–45 tok/sec) works on 4 GB phones.',
       },
       phi4Mini: {
         id: 'phi-4-mini',
@@ -219,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4 Mini (3.8B parameters, Microsoft, February 2025) is the smartest sub-4B model in 2026 thanks to a training-data mix optimised for reasoning over breadth.** It outperforms Gemma 3 4B and Llama 3.2 3B on chain-of-thought tasks despite being a similar size. Use it as the default on any phone with 8 GB+ RAM.',
         items: [
           '**Parameters and training:** 3.8B parameters; trained on a Microsoft-curated mix of high-quality web text, synthetic reasoning chains, and academic content. Architecture is a Transformer with grouped-query attention.',
-          '**Memory footprint:** ~2.7 GB at Q4_K_M, ~3.5 GB at Q5_K_M. Fits comfortably on iPhone 16 Pro / 17 Pro (8 GB) and Galaxy S25 Ultra (12 GB) with room for the OS.',
+          '**Memory footprint:** ~2.7 GB at Q4_K_M, ~3.5 GB at Q5_K_M. Fits comfortably on iPhone 16 Pro (8 GB), iPhone 17 Pro and Galaxy S25 Ultra (12 GB) with room for the OS.',
           '**Speed (tokens/sec):** iPhone 17 Pro ~13–18, iPhone 16 Pro ~10–15, Galaxy S25 Ultra ~10–15 (Termux+Ollama), iPhone 14 Pro ~6–10 (slow but functional).',
           '**Quality strengths:** chain-of-thought reasoning, summarisation, factual Q&A, basic code generation. Outperforms similarly-sized open models on standard benchmarks (MMLU, GSM8K).',
           '**Quality weaknesses:** narrower world knowledge than Llama 3.2 3B (less Common Crawl exposure); shorter natural creative writing than Gemma 3 4B; weaker multilingual than Qwen3 1.7B outside English.',
@@ -274,7 +271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       smollm2: {
         id: 'smollm-2',
-        title: 'SmolLM 2 1.7B: Fastest Tokens per Second',
+        title: 'SmolLM 2 1.7B: A Fast 1.7B Model',
         content:
           '**SmolLM 2 1.7B (Hugging Face, 2024) is the fastest of the 1.7B–4B models in this lineup on every reference phone (Gemma 3 1B is faster).** ~26–32 tok/sec on iPhone 17 Pro and ~20–28 on Galaxy S25 Ultra. Best when responsiveness matters more than answer depth.',
         items: [
@@ -699,7 +696,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Seis modelos de lenguaje pequeños cubren casi todos los casos de uso móvil en 2026: Phi-4 Mini (3.8B), Gemma 3 4B, Gemma 3 1B, SmolLM 2 1.7B, Qwen3 1.7B y Llama 3.2 3B. Difieren en tokens por segundo, consumo de memoria y calidad en chat, resumen, traducción y redacción breve. Esta guía los compara con estimaciones indicativas de velocidad para iPhone 17 Pro y Galaxy S25 Ultra (no son mediciones de PromptQuorum), ofrece un veredicto por gama (gama alta / gama media / económico), muestra qué teléfono comprar o conservar para IA local, incluye los tamaños de descarga en MB, cubre los modelos más recientes (SmolLM 3, Gemma 3n) y los subtítulos de imágenes en el dispositivo, y explica por qué la cuantización Q4_K_M es el estándar para móviles.',
     metaDescription:
       'Mejor LLM para móvil en 2026: Phi-4 Mini con 8 GB+ de RAM, SmolLM 2 por velocidad, Qwen3 por idiomas. Seis modelos comparados en velocidad, tamaño y RAM.',
-    heroImage: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-es.webp',
     twitterDescription:
       'Mejores LLMs móviles en 2026: Phi-4 Mini (el más inteligente), SmolLM 2 (velocidad), Qwen3 (multilingüe), Gemma 3 1B (teléfonos antiguos), Gemma 3 4B (equilibrado), Llama 3.2 3B (todoterreno).',
     current_models_mentioned: [
@@ -765,7 +761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phi-4 Mini: el modelo pequeño más inteligente', anchor: '#phi-4-mini' },
       { label: 'Gemma 3 4B: opción equilibrada', anchor: '#gemma-3-4b' },
       { label: 'Gemma 3 1B: opción ligera para teléfonos antiguos', anchor: '#gemma-3-1b' },
-      { label: 'SmolLM 2 1.7B: el más rápido en tokens por segundo', anchor: '#smollm-2' },
+      { label: 'SmolLM 2 1.7B: un modelo rápido de 1.7B', anchor: '#smollm-2' },
       { label: 'Qwen3 1.7B: el mejor modelo móvil multilingüe', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B: el todoterreno 3B de confianza', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 y Gemma 3n: modelos pequeños más recientes', anchor: '#newer-models' },
@@ -889,8 +885,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Los tokens/seg del iPhone 16 Pro son aproximadamente un 15–25% menores que los del iPhone 17 Pro para todos los modelos de esta tabla — diferencia entre los chips A18 Pro y A19 Pro. El Galaxy S25 Ultra (Snapdragon 8 Elite) es aproximadamente un 10–20% menor que el iPhone 17 Pro con el mismo GGUF Q4_K_M, principalmente porque Termux+Ollama en Android aún no aprovecha el NPU Hexagon de Snapdragon del mismo modo que MLC Chat aprovecha Apple Metal.',
           },
         ],
-        image: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-es.webp',
-        imageCaption: 'Seis modelos LLM móviles comparados con Q4_K_M, con velocidades indicativas para iPhone 17 Pro: Phi-4 Mini (3,8B, ~13–18 tok/seg) es el más inteligente; SmolLM 2 (1,7B, ~26–32 tok/seg) es el más rápido de los de 1,7B–4B; Qwen3 (1,7B) es el mejor multilingüe; Gemma 3 1B (~35–45 tok/seg) funciona en teléfonos de 4 GB.',
       },
       phi4Mini: {
         id: 'phi-4-mini',
@@ -899,7 +893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4 Mini (3,8B parámetros, Microsoft, febrero de 2025) es el modelo sub-4B más inteligente en 2026 gracias a una mezcla de datos de entrenamiento optimizada para el razonamiento.** Supera a Gemma 3 4B y Llama 3.2 3B en tareas chain-of-thought a pesar de un tamaño similar. Úsalo como predeterminado en cualquier teléfono con 8 GB+ de RAM.',
         items: [
           '**Parámetros y entrenamiento:** 3,8B parámetros; entrenado con una mezcla curada por Microsoft de texto web de alta calidad, cadenas de razonamiento sintéticas y contenido académico. La arquitectura es un Transformer con grouped-query attention.',
-          '**Huella de memoria:** ~2,7 GB en Q4_K_M, ~3,5 GB en Q5_K_M. Cabe cómodamente en iPhone 16 Pro / 17 Pro (8 GB) y Galaxy S25 Ultra (12 GB) con margen para el sistema operativo.',
+          '**Huella de memoria:** ~2,7 GB en Q4_K_M, ~3,5 GB en Q5_K_M. Cabe cómodamente en iPhone 16 Pro (8 GB), iPhone 17 Pro y Galaxy S25 Ultra (12 GB) con margen para el sistema operativo.',
           '**Velocidad (tokens/seg):** iPhone 17 Pro ~13–18, iPhone 16 Pro ~10–15, Galaxy S25 Ultra ~10–15 (Termux+Ollama), iPhone 14 Pro ~6–10 (lento pero funcional).',
           '**Fortalezas de calidad:** razonamiento chain-of-thought, resumen, preguntas y respuestas factuales, generación básica de código. Supera a modelos de código abierto de tamaño similar en benchmarks estándar (MMLU, GSM8K).',
           '**Debilidades de calidad:** conocimiento del mundo más limitado que Llama 3.2 3B (menor exposición a Common Crawl); escritura creativa natural más corta que Gemma 3 4B; multilingüe más débil que Qwen3 1.7B fuera del inglés.',
@@ -954,7 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       smollm2: {
         id: 'smollm-2',
-        title: 'SmolLM 2 1.7B: el más rápido en tokens por segundo',
+        title: 'SmolLM 2 1.7B: un modelo rápido de 1.7B',
         content:
           '**SmolLM 2 1.7B (Hugging Face, 2024) es el más rápido de los modelos de 1,7B–4B de este grupo en todos los teléfonos de referencia (Gemma 3 1B es más rápido).** ~26–32 tok/seg en iPhone 17 Pro y ~20–28 en Galaxy S25 Ultra. El mejor cuando la velocidad de respuesta importa más que la profundidad.',
         items: [
@@ -1392,7 +1386,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Seis modelos de linguagem pequenos cobrem quase todos os casos de uso em celular em 2026: Phi-4 Mini (3.8B), Gemma 3 4B, Gemma 3 1B, SmolLM 2 1.7B, Qwen3 1.7B e Llama 3.2 3B. Eles diferem em tokens por segundo, consumo de memória e qualidade em chat, resumo, tradução e redação curta. Este guia os compara com estimativas indicativas de velocidade para iPhone 17 Pro e Galaxy S25 Ultra (não são medições da PromptQuorum), oferece um veredicto por gama (premium / intermediária / econômica), mostra qual celular comprar ou manter para IA local, lista os tamanhos de download em MB, cobre modelos mais novos (SmolLM 3, Gemma 3n) e a geração de legendas de imagem no próprio dispositivo, e explica por que a quantização Q4_K_M é o padrão para celular.',
     metaDescription:
       'Melhor LLM para celular em 2026: Phi-4 Mini com 8 GB+ de RAM, SmolLM 2 pela velocidade, Qwen3 para idiomas. Seis modelos comparados em velocidade e RAM.',
-    heroImage: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-pt.webp',
     twitterDescription:
       'Melhores LLMs de celular em 2026: Phi-4 Mini (o mais inteligente), SmolLM 2 (velocidade), Qwen3 (multilíngue), Gemma 3 1B (celulares antigos), Gemma 3 4B (equilibrado), Llama 3.2 3B (todo-terreno).',
     current_models_mentioned: [
@@ -1438,7 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       question: 'Qual é o melhor modelo LLM local para celular em 2026?',
       answer:
-        'O Phi-4 Mini (3.8B) é o modelo mais inteligente que roda a velocidade utilizável em celulares premium (8 GB+ de RAM) — ~13–18 tokens/seg no iPhone 17 Pro. O SmolLM 2 1.7B é o mais rápido em todos os celulares de referência. O Qwen3 1.7B é a melhor opção multilíngue. O Gemma 3 4B é a opção equilibrada padrão. O Gemma 3 1B funciona em celulares muito antigos (4 GB de RAM). O Llama 3.2 3B é o melhor todo-terreno 3B. Os seis devem ser baixados no formato Q4_K_M GGUF — a quantização padrão para celular que conserva ~95% da qualidade original a um quarto do tamanho.',
+        'O Phi-4 Mini (3.8B) é o modelo mais inteligente que roda a velocidade utilizável em celulares premium (8 GB+ de RAM) — ~13–18 tokens/seg no iPhone 17 Pro. O SmolLM 2 1.7B é o mais rápido dos modelos de 1,7B–4B em todos os celulares de referência; o Gemma 3 1B é mais rápido ainda. O Qwen3 1.7B é a melhor opção multilíngue. O Gemma 3 4B é a opção equilibrada padrão. O Gemma 3 1B funciona em celulares muito antigos (4 GB de RAM). O Llama 3.2 3B é o melhor todo-terreno 3B. Os seis devem ser baixados no formato Q4_K_M GGUF — a quantização padrão para celular que conserva ~95% da qualidade original a um quarto do tamanho.',
       bullets: [
         'Phi-4 Mini (3.8B) — o modelo pequeno mais inteligente. O melhor em celulares de 8 GB+ (iPhone 17 Pro: ~13–18 tok/seg).',
         'Gemma 3 4B — opção equilibrada padrão. Boa qualidade, mas mais lento que o Phi-4 Mini no mesmo hardware.',
@@ -1458,7 +1451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phi-4 Mini: o modelo pequeno mais inteligente', anchor: '#phi-4-mini' },
       { label: 'Gemma 3 4B: opção equilibrada', anchor: '#gemma-3-4b' },
       { label: 'Gemma 3 1B: opção leve para celulares antigos', anchor: '#gemma-3-1b' },
-      { label: 'SmolLM 2 1.7B: o mais rápido em tokens por segundo', anchor: '#smollm-2' },
+      { label: 'SmolLM 2 1.7B: um modelo rápido de 1.7B', anchor: '#smollm-2' },
       { label: 'Qwen3 1.7B: o melhor modelo de celular multilíngue', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B: o todo-terreno 3B de confiança', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 e Gemma 3n: novos modelos pequenos', anchor: '#newer-models' },
@@ -1524,7 +1517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Decisão: qual modelo de celular?',
           localIf: [
             'Celular premium com 8 GB+ de RAM (iPhone 16 Pro/17 Pro, Galaxy S25 Ultra, OnePlus 13) → Phi-4 Mini 3.8B',
-            'Você precisa dos tokens/seg mais rápidos em qualquer celular → SmolLM 2 1.7B',
+            'Você precisa de respostas rápidas de um modelo maior que 1B → SmolLM 2 1.7B',
             'Uso em idiomas diferentes do inglês (tradução, chat multilíngue) → Qwen3 1.7B',
             'Você precisa de ampla compatibilidade com apps, tool calling ou RAG → Llama 3.2 3B',
             'Celular antigo com 4 GB de RAM → Gemma 3 1B',
@@ -1582,8 +1575,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Os tokens/seg do iPhone 16 Pro são aproximadamente 15–25% menores que os do iPhone 17 Pro para todos os modelos desta tabela — diferença entre os chips A18 Pro e A19 Pro. O Galaxy S25 Ultra (Snapdragon 8 Elite) é aproximadamente 10–20% menor que o iPhone 17 Pro com o mesmo GGUF Q4_K_M, principalmente porque o Termux+Ollama no Android ainda não aproveita o NPU Hexagon do Snapdragon do mesmo modo que o MLC Chat aproveita o Apple Metal.',
           },
         ],
-        image: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-pt.webp',
-        imageCaption: 'Seis modelos LLM de celular comparados com Q4_K_M, com velocidades indicativas para o iPhone 17 Pro: Phi-4 Mini (3,8B, ~13–18 tok/seg) é o mais inteligente; SmolLM 2 (1,7B, ~26–32 tok/seg) é o mais rápido entre os de 1,7B–4B; Qwen3 (1,7B) é o melhor multilíngue; Gemma 3 1B (~35–45 tok/seg) funciona em celulares de 4 GB.',
       },
       phi4Mini: {
         id: 'phi-4-mini',
@@ -1592,7 +1583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Phi-4 Mini (3,8B parâmetros, Microsoft, fevereiro de 2025) é o modelo sub-4B mais inteligente em 2026 graças a uma mistura de dados de treinamento otimizada para o raciocínio em vez da amplitude.** Ele supera o Gemma 3 4B e o Llama 3.2 3B em tarefas chain-of-thought apesar de um tamanho similar. Use-o como padrão em qualquer celular com 8 GB+ de RAM.',
         items: [
           '**Parâmetros e treinamento:** 3,8B parâmetros; treinado com uma mistura curada pela Microsoft de texto web de alta qualidade, cadeias de raciocínio sintéticas e conteúdo acadêmico. A arquitetura é um Transformer com grouped-query attention.',
-          '**Consumo de memória:** ~2,7 GB em Q4_K_M, ~3,5 GB em Q5_K_M. Cabe confortavelmente em iPhone 16 Pro / 17 Pro (8 GB) e Galaxy S25 Ultra (12 GB) com margem para o sistema operacional.',
+          '**Consumo de memória:** ~2,7 GB em Q4_K_M, ~3,5 GB em Q5_K_M. Cabe confortavelmente em iPhone 16 Pro (8 GB), iPhone 17 Pro e Galaxy S25 Ultra (12 GB) com margem para o sistema operacional.',
           '**Velocidade (tokens/seg):** iPhone 17 Pro ~13–18, iPhone 16 Pro ~10–15, Galaxy S25 Ultra ~10–15 (Termux+Ollama), iPhone 14 Pro ~6–10 (lento, mas funcional).',
           '**Pontos fortes de qualidade:** raciocínio chain-of-thought, resumo, perguntas e respostas factuais, geração básica de código. Supera modelos de código aberto de tamanho similar em benchmarks padrão (MMLU, GSM8K).',
           '**Pontos fracos de qualidade:** conhecimento do mundo mais limitado que o Llama 3.2 3B (menor exposição ao Common Crawl); escrita criativa natural mais curta que o Gemma 3 4B; multilíngue mais fraco que o Qwen3 1.7B fora do inglês.',
@@ -1647,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       smollm2: {
         id: 'smollm-2',
-        title: 'SmolLM 2 1.7B: o mais rápido em tokens por segundo',
+        title: 'SmolLM 2 1.7B: um modelo rápido de 1.7B',
         content:
           '**O SmolLM 2 1.7B (Hugging Face, 2024) é o mais rápido entre os modelos de 1,7B–4B deste grupo em todos os celulares de referência (o Gemma 3 1B é mais rápido).** ~26–32 tok/seg no iPhone 17 Pro e ~20–28 no Galaxy S25 Ultra. O melhor quando a velocidade de resposta importa mais que a profundidade.',
         items: [
@@ -2085,7 +2076,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Sechs kleine Sprachmodelle decken 2026 nahezu jeden mobilen Anwendungsfall ab: Phi-4 Mini (3.8B), Gemma 3 4B, Gemma 3 1B, SmolLM 2 1.7B, Qwen3 1.7B und Llama 3.2 3B. Sie unterscheiden sich in Tokens pro Sekunde, Speicherbedarf und Qualität bei Chat, Zusammenfassung, Übersetzung und kurzem Texterstellen. Dieser Leitfaden vergleicht die Modelle mit indikativen Geschwindigkeitsschätzungen für iPhone 17 Pro und Galaxy S25 Ultra (keine Messwerte von PromptQuorum), liefert ein Urteil je Geräteklasse (Flaggschiff / Mittelklasse / Budget), zeigt, welches Smartphone sich für lokale KI lohnt oder welches Sie behalten können, nennt Download-Größen in MB, behandelt neuere Modelle (SmolLM 3, Gemma 3n) sowie On-Device-Bildbeschreibungen und erklärt, warum Q4_K_M-Quantisierung der Standard für Mobilgeräte ist.',
     metaDescription:
       'Bestes LLM fürs Smartphone 2026: Phi-4 Mini ab 8 GB RAM, SmolLM 2 für Tempo, Qwen3 für Sprachen. Sechs Mobile LLMs nach Tempo, Größe und RAM verglichen.',
-    heroImage: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-de.webp',
     twitterDescription:
       'Beste mobile LLMs 2026: Phi-4 Mini (klügster), SmolLM 2 (Tempo), Qwen3 (mehrsprachig), Gemma 3 1B (ältere Geräte), Gemma 3 4B (ausgewogen), Llama 3.2 3B (Allrounder).',
     current_models_mentioned: [
@@ -2132,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       question: 'Was ist das beste lokale KI-Modell für Mobilgeräte in 2026?',
       answer:
-        'Phi-4 Mini (3.8B) ist das klügste Modell mit nutzbarer Geschwindigkeit auf Flaggschiff-Smartphones (8 GB+ RAM) – ~13–18 Tokens/Sek. auf dem iPhone 17 Pro. SmolLM 2 1.7B ist auf jedem Referenz-Smartphone das schnellste Modell. Qwen3 1.7B ist die beste Wahl für mehrsprachige Nutzung. Gemma 3 4B ist der ausgewogene Standard. Gemma 3 1B funktioniert auf sehr alten Geräten (4 GB RAM). Llama 3.2 3B ist der beste 3B-Allrounder. Alle sechs Modelle sollten als Q4_K_M GGUF heruntergeladen werden – die Standard-Quantisierung für Mobilgeräte, die ~95 % der ursprünglichen Qualität bei einem Viertel der Dateigröße erhält.',
+        'Phi-4 Mini (3.8B) ist das klügste Modell mit nutzbarer Geschwindigkeit auf Flaggschiff-Smartphones (8 GB+ RAM) – ~13–18 Tokens/Sek. auf dem iPhone 17 Pro. SmolLM 2 1.7B ist auf jedem Referenz-Smartphone das schnellste der Modelle mit 1,7B–4B; Gemma 3 1B ist schneller. Qwen3 1.7B ist die beste Wahl für mehrsprachige Nutzung. Gemma 3 4B ist der ausgewogene Standard. Gemma 3 1B funktioniert auf sehr alten Geräten (4 GB RAM). Llama 3.2 3B ist der beste 3B-Allrounder. Alle sechs Modelle sollten als Q4_K_M GGUF heruntergeladen werden – die Standard-Quantisierung für Mobilgeräte, die ~95 % der ursprünglichen Qualität bei einem Viertel der Dateigröße erhält.',
       bullets: [
         'Phi-4 Mini (3.8B) – klügstes kleines Modell. Optimal auf 8-GB-Smartphones (iPhone 17 Pro: ~13–18 Tok/Sek.).',
         'Gemma 3 4B – ausgewogener Standard. Solide Qualität, aber langsamer als Phi-4 Mini auf gleicher Hardware.',
@@ -2218,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Entscheidung: Welches Mobilmodell?',
           localIf: [
             'Flaggschiff-Smartphone mit 8 GB+ RAM (iPhone 16 Pro/17 Pro, Galaxy S25 Ultra, OnePlus 13) → Phi-4 Mini 3.8B',
-            'Schnellste Tokens/Sek. auf jedem Gerät benötigt → SmolLM 2 1.7B',
+            'Schnelle Antworten von einem Modell größer als 1B benötigt → SmolLM 2 1.7B',
             'Nicht-englische Nutzung (Übersetzung, mehrsprachiger Chat) → Qwen3 1.7B',
             'Breite App-Kompatibilität, Tool Calling oder RAG benötigt → Llama 3.2 3B',
             'Älteres Gerät mit 4 GB RAM → Gemma 3 1B',
@@ -2276,8 +2266,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Auf dem iPhone 16 Pro sind die Tokens/Sek.-Werte für jedes Modell in dieser Tabelle ca. 15–25 % niedriger als auf dem iPhone 17 Pro – Unterschied zwischen den Chips A18 Pro und A19 Pro. Das Galaxy S25 Ultra (Snapdragon 8 Elite) liegt ca. 10–20 % unter dem iPhone 17 Pro für dasselbe Q4_K_M GGUF, hauptsächlich weil Termux+Ollama auf Android den Snapdragon Hexagon NPU noch nicht so nutzt wie MLC Chat Apple Metal.',
           },
         ],
-        image: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-de.webp',
-        imageCaption: 'Sechs mobile LLM-Modelle mit Q4_K_M verglichen, mit indikativen Geschwindigkeiten für das iPhone 17 Pro: Phi-4 Mini (3,8B, ~13–18 Tok/Sek.) ist das klügste; SmolLM 2 (1,7B, ~26–32 Tok/Sek.) ist das schnellste mit 1,7B–4B; Qwen3 (1,7B) ist das beste für Mehrsprachigkeit; Gemma 3 1B (~35–45 Tok/Sek.) läuft auf 4-GB-Geräten.',
       },
       phi4Mini: {
         id: 'phi-4-mini',
@@ -2286,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4 Mini (3,8B Parameter, Microsoft, Februar 2025) ist dank eines auf Schlussfolgerung optimierten Trainings-Datenmixes das klügste Modell unter 4B in 2026.** Es übertrifft Gemma 3 4B und Llama 3.2 3B bei Chain-of-Thought-Aufgaben, obwohl es ähnlich groß ist. Verwenden Sie es als Standard auf jedem Smartphone mit 8 GB+ RAM.',
         items: [
           '**Parameter und Training:** 3,8B Parameter; trainiert auf einem von Microsoft kuratierten Mix aus hochwertigen Webtexten, synthetischen Schlussfolgerungsketten und akademischen Inhalten. Architektur ist ein Transformer mit Grouped-Query Attention.',
-          '**Speicherbedarf:** ~2,7 GB bei Q4_K_M, ~3,5 GB bei Q5_K_M. Passt problemlos auf iPhone 16 Pro / 17 Pro (8 GB) und Galaxy S25 Ultra (12 GB) mit Platz für das Betriebssystem.',
+          '**Speicherbedarf:** ~2,7 GB bei Q4_K_M, ~3,5 GB bei Q5_K_M. Passt problemlos auf iPhone 16 Pro (8 GB), iPhone 17 Pro und Galaxy S25 Ultra (12 GB) mit Platz für das Betriebssystem.',
           '**Geschwindigkeit (Tokens/Sek.):** iPhone 17 Pro ~13–18, iPhone 16 Pro ~10–15, Galaxy S25 Ultra ~10–15 (Termux+Ollama), iPhone 14 Pro ~6–10 (langsam, aber funktional).',
           '**Qualitätsstärken:** Chain-of-Thought-Schlussfolgerung, Zusammenfassung, faktisches Fragen-Antworten, einfache Code-Generierung. Übertrifft ähnlich große Open-Source-Modelle auf Standardbenchmarks (MMLU, GSM8K).',
           '**Qualitätsschwächen:** geringeres Weltwissen als Llama 3.2 3B (weniger Common-Crawl-Exposition); kürzere natürliche kreative Texte als Gemma 3 4B; schwächer mehrsprachig als Qwen3 1.7B außerhalb des Englischen.',
@@ -2774,7 +2762,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Six petits modèles de langage couvrent presque tous les usages mobiles en 2026 : Phi-4 Mini (3.8B), Gemma 3 4B, Gemma 3 1B, SmolLM 2 1.7B, Qwen3 1.7B et Llama 3.2 3B. Ils diffèrent par leur vitesse en tokens par seconde, leur empreinte mémoire et leur qualité en chat, résumé, traduction et rédaction. Ce guide les compare avec des estimations de vitesse indicatives pour iPhone 17 Pro et Galaxy S25 Ultra (pas des mesures de PromptQuorum), donne un verdict par gamme (haut de gamme / milieu de gamme / entrée de gamme) indique quel téléphone acheter ou garder pour l\'IA locale, liste les tailles de téléchargement en Mo, présente les modèles plus récents (SmolLM 3, Gemma 3n) et la description d\'images sur l\'appareil, et explique pourquoi la quantisation Q4_K_M est le standard mobile.',
     metaDescription:
       'Meilleur LLM pour smartphone en 2026 : Phi-4 Mini dès 8 Go de RAM, SmolLM 2 pour la vitesse, Qwen3 pour les langues. Six modèles comparés en taille et RAM.',
-    heroImage: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-fr.webp',
     twitterDescription:
       'Meilleurs LLMs mobiles 2026 : Phi-4 Mini (le plus intelligent), SmolLM 2 (vitesse), Qwen3 (multilingue), Gemma 3 1B (anciens téléphones), Gemma 3 4B (équilibré), Llama 3.2 3B (polyvalent).',
     current_models_mentioned: [
@@ -2840,7 +2827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phi-4 Mini : modèle le plus intelligent', anchor: '#phi-4-mini' },
       { label: 'Gemma 3 4B : choix équilibré', anchor: '#gemma-3-4b' },
       { label: 'Gemma 3 1B : option légère pour anciens téléphones', anchor: '#gemma-3-1b' },
-      { label: 'SmolLM 2 1.7B : le plus rapide en tokens par seconde', anchor: '#smollm-2' },
+      { label: 'SmolLM 2 1.7B : un modèle 1.7B rapide', anchor: '#smollm-2' },
       { label: 'Qwen3 1.7B : meilleur modèle mobile multilingue', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B : modèle 3B fiable et polyvalent', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 et Gemma 3n : les nouveaux petits modèles', anchor: '#newer-models' },
@@ -2964,8 +2951,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Les tokens/sec de l\'iPhone 16 Pro sont environ 15–25 % inférieurs à ceux de l\'iPhone 17 Pro pour chaque modèle — différence entre les puces A18 Pro et A19 Pro. Le Galaxy S25 Ultra (Snapdragon 8 Elite) est environ 10–20 % sous l\'iPhone 17 Pro sur le même Q4_K_M GGUF, principalement parce que Termux+Ollama sur Android n\'exploite pas encore le NPU Hexagon de Snapdragon comme MLC Chat exploite Apple Metal.',
           },
         ],
-        image: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-fr.webp',
-        imageCaption: 'Six modèles LLM mobiles comparés en Q4_K_M, avec des vitesses indicatives pour iPhone 17 Pro : Phi-4 Mini (3.8B, ~13–18 tok/sec) est le plus intelligent ; SmolLM 2 (1.7B, ~26–32 tok/sec) est le plus rapide des 1,7B à 4B ; Qwen3 (1.7B) est le meilleur multilingue ; Gemma 3 1B (~35–45 tok/sec) fonctionne sur 4 Go de RAM.',
       },
       phi4Mini: {
         id: 'phi-4-mini',
@@ -2974,7 +2959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4 Mini (3.8B paramètres, Microsoft, février 2025) est le modèle le plus intelligent sous 4B en 2026 grâce à un mix de données d\'entraînement optimisé pour le raisonnement.** Il surpasse Gemma 3 4B et Llama 3.2 3B sur les tâches chain-of-thought malgré une taille similaire. Utilisez-le par défaut sur tout téléphone disposant de 8 Go+ de RAM.',
         items: [
           '**Paramètres et entraînement :** 3.8B paramètres ; entraîné sur un mix Microsoft combinant textes web de haute qualité, chaînes de raisonnement synthétiques et contenu académique. Architecture Transformer avec grouped-query attention.',
-          '**Empreinte mémoire :** ~2.7 Go en Q4_K_M, ~3.5 Go en Q5_K_M. S\'intègre confortablement sur iPhone 16 Pro / 17 Pro (8 Go) et Galaxy S25 Ultra (12 Go).',
+          '**Empreinte mémoire :** ~2.7 Go en Q4_K_M, ~3.5 Go en Q5_K_M. S\'intègre confortablement sur iPhone 16 Pro (8 Go), iPhone 17 Pro et Galaxy S25 Ultra (12 Go).',
           '**Vitesse (tokens/sec) :** iPhone 17 Pro ~13–18, iPhone 16 Pro ~10–15, Galaxy S25 Ultra ~10–15 (Termux+Ollama), iPhone 14 Pro ~6–10 (lent mais fonctionnel).',
           '**Points forts qualité :** raisonnement chain-of-thought, résumé, Q&A factuel, génération de code basique. Surpasse les modèles open source de taille similaire sur les benchmarks standard (MMLU, GSM8K).',
           '**Points faibles qualité :** connaissances du monde moins larges que Llama 3.2 3B ; rédaction créative plus courte que Gemma 3 4B ; multilingue plus faible que Qwen3 1.7B hors anglais.',
@@ -3029,7 +3014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       smollm2: {
         id: 'smollm-2',
-        title: 'SmolLM 2 1.7B : le plus rapide en tokens par seconde',
+        title: 'SmolLM 2 1.7B : un modèle 1.7B rapide',
         content:
           '**SmolLM 2 1.7B (Hugging Face, 2024) est le plus rapide des modèles de 1,7B à 4B de cette sélection sur chaque téléphone de référence (Gemma 3 1B est plus rapide).** ~26–32 tok/sec sur iPhone 17 Pro et ~20–28 sur Galaxy S25 Ultra. Idéal quand la réactivité prime sur la profondeur de réponse.',
         items: [
@@ -3454,7 +3439,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '2026年、6つの小型言語モデルがほぼすべてのモバイル用途をカバーします：Phi-4 Mini（3.8B）、Gemma 3 4B、Gemma 3 1B、SmolLM 2 1.7B、Qwen3 1.7B、Llama 3.2 3B。これらはtokens/sec、メモリ使用量、チャット・要約・翻訳・短文作成の品質において異なります。このガイドではiPhone 17 ProとGalaxy S25 Ultraの目安となる速度推定（PromptQuorumの測定値ではありません）による比較、端末クラス別（ハイエンド／ミッドレンジ／エントリー）の判定、ローカルAI向けに買うべき（または使い続けるべき）スマートフォン、MB単位のダウンロードサイズ、新しいモデル（SmolLM 3、Gemma 3n）とオンデバイスの画像キャプションを紹介し、Q4_K_M量子化がモバイルの標準となった理由も解説します。',
     metaDescription:
       '2026年のスマホ向けLLMはRAM 8GB以上ならPhi-4 Mini、速度ならSmolLM 2、多言語ならQwen3。6つのモバイルモデルを速度・サイズ・RAMで比較。',
-    heroImage: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-ja.webp',
     twitterDescription:
       '2026年モバイルLLM比較：Phi-4 Mini（最高精度）、SmolLM 2（高速）、Qwen3（多言語）、Gemma 3 1B（旧端末向け）、Gemma 3 4B（バランス型）、Llama 3.2 3B（汎用）。',
     current_models_mentioned: [
@@ -3520,7 +3504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phi-4 Mini：最も高精度な小型モデル', anchor: '#phi-4-mini' },
       { label: 'Gemma 3 4B：バランス型デフォルト', anchor: '#gemma-3-4b' },
       { label: 'Gemma 3 1B：旧端末向け軽量モデル', anchor: '#gemma-3-1b' },
-      { label: 'SmolLM 2 1.7B：最速tokens/sec', anchor: '#smollm-2' },
+      { label: 'SmolLM 2 1.7B：高速な1.7Bモデル', anchor: '#smollm-2' },
       { label: 'Qwen3 1.7B：最強の多言語モバイルモデル', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B：信頼性の高い3B汎用モデル', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3とGemma 3n：新しい小型モデル', anchor: '#newer-models' },
@@ -3559,7 +3543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**基準端末：** iPhone 17 Pro（A19 Pro）、iPhone 16 Pro（A18 Pro、8GB）、Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G4）、OnePlus 13（Snapdragon 8 Elite）。本ページの速度の数値は目安となる推定値であり、PromptQuorumが測定したものではありません。実際の速度はアプリ、ランタイム、量子化、端末温度、設定によって変わります。',
           '**推論エンジン：** PocketPal AI / LLM Farm経由のllama.cpp（デフォルト）、MLC Chat経由のMLC LLM（iPhoneでMetal加速）、Termux経由のOllama（Android）。',
           '**メモリ使用量（Q4_K_M）：** Phi-4 Mini ~2.7 GB、Gemma 3 4B ~2.9 GB、Llama 3.2 3B ~2.2 GB、Qwen3 1.7B ~1.1 GB、SmolLM 2 1.7B ~1.1 GB、Gemma 3 1B ~720 MB。',
-          '**最小RAM（アクティブ時）：** 1.7B〜1.7Bモデルは6GB端末；3B〜4Bモデルは8GB端末；Gemma 3 1Bのみ4GB端末。',
+          '**最小RAM（アクティブ時）：** 1.7Bモデルは6GB端末；3B〜4Bモデルは8GB端末；Gemma 3 1Bのみ4GB端末。',
           '**iPhone 17 Proでの最速tokens/sec：** Gemma 3 1B ~35〜45、SmolLM 2 ~26〜32、Qwen3 ~24〜32、Llama 3.2 3B ~16〜22、Phi-4 Mini ~13〜18、Gemma 3 4B ~10〜13。',
           '**量子化ソース：** Hugging FaceおよびPocketPal AI / MLC Chat / LM Studio経由で6つすべてQ4_K_M GGUFで入手可能。',
           '**ダウンロードサイズ（Q4_K_M、MB）：** Gemma 3 1B ~720、Qwen3 1.7B ~1,100、SmolLM 2 ~1,100、Llama 3.2 3B ~2,200、Phi-4 Mini ~2,700、Gemma 3 4B ~2,900 — 下のサイズ表を参照。',
@@ -3644,8 +3628,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'iPhone 16 Proのtokens/secはこの表のすべてのモデルでiPhone 17 Proより約15〜25%低くなります — A18 ProとA19 Proのチップの差です。Galaxy S25 Ultra（Snapdragon 8 Elite）は同じQ4_K_M GGUFでiPhone 17 Proより約10〜20%低く、主にTermux+OllamaがAndroidでSnapdragon HexagonのNPUをMLC ChatがApple Metalを活用するほど利用できていないためです。',
           },
         ],
-        image: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-ja.webp',
-        imageCaption: 'Q4_K_Mで6つのモバイルLLMモデルを比較（iPhone 17 Proの目安速度）：Phi-4 Mini（3.8B、~13–18トークン/秒）が最高精度；SmolLM 2（1.7B、~26–32トークン/秒）が1.7B〜4B中最速；Qwen3（1.7B）が多言語最強；Gemma 3 1B（~35–45トークン/秒）が4GBの旧端末で動作。',
       },
       phi4Mini: {
         id: 'phi-4-mini',
@@ -3654,7 +3636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4 Mini（3.8Bパラメータ、Microsoft、2025年2月）は、推論に最適化された学習データミックスにより、2026年における4B未満で最も高精度なモデルです。** 同程度のサイズにもかかわらず、chain-of-thoughtタスクでGemma 3 4BとLlama 3.2 3Bを上回ります。RAM 8GB以上のスマートフォンでのデフォルトとして使用してください。',
         items: [
           '**パラメータと学習：** 3.8Bパラメータ；高品質なウェブテキスト、合成推論チェーン、学術コンテンツのMicoftキュレーションミックスで学習。アーキテクチャはgrouped-query attentionを持つTransformer。',
-          '**メモリ使用量：** Q4_K_Mで~2.7 GB、Q5_K_Mで~3.5 GB。iPhone 16 Pro / 17 Pro（8 GB）とGalaxy S25 Ultra（12 GB）でOSの余裕を持って快適に動作。',
+          '**メモリ使用量：** Q4_K_Mで~2.7 GB、Q5_K_Mで~3.5 GB。iPhone 16 Pro（8 GB）、iPhone 17 ProとGalaxy S25 Ultra（12 GB）でOSの余裕を持って快適に動作。',
           '**速度（tokens/sec）：** iPhone 17 Pro ~13〜18、iPhone 16 Pro ~10〜15、Galaxy S25 Ultra ~10〜15（Termux+Ollama）、iPhone 14 Pro ~6〜10（低速だが機能的）。',
           '**品質の強み：** chain-of-thought推論、要約、ファクトQ&A、基本的なコード生成。MMLU、GSM8Kなどの標準ベンチマークで同サイズのオープンソースモデルを上回ります。',
           '**品質の弱み：** Llama 3.2 3Bより世界知識が狭い（Common Crawlの露出が少ない）；Gemma 3 4Bより自然なクリエイティブライティングが短い；英語以外ではQwen3 1.7Bより多言語対応が弱い。',
@@ -3709,7 +3691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       smollm2: {
         id: 'smollm-2',
-        title: 'SmolLM 2 1.7B：最速tokens/sec',
+        title: 'SmolLM 2 1.7B：高速な1.7Bモデル',
         content:
           '**SmolLM 2 1.7B（Hugging Face、2024年）は、すべての基準端末でこのラインナップの1.7B〜4Bモデル中最速です（Gemma 3 1Bはより高速です）。** iPhone 17 Proで~26〜32 tok/sec、Galaxy S25 Ultraで~20〜28。回答の深さよりも応答速度が重要な場合に最適です。',
         items: [
@@ -4001,7 +3983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'iPhoneで最速のモバイルモデルはどれですか？',
-            a: 'Gemma 3 1BはiPhone 17 Proで~35〜45 tokens/secと絶対的に最速ですが、このラインナップで最小のモデルです。1.7B〜1.7Bモデル（速度と品質のバランスが取れている）の中では、SmolLM 2 1.7Bが~26〜32 tokens/secで最速です。ハイエンド品質の出力を生成するモデルの中では、Phi-4 Miniが~13〜18 tokens/secで最速の「賢い」オプションです。用途に応じて選んでください：応答速度が深さより重要ならSmolLM 2；深さが重要ならPhi-4 Mini。',
+            a: 'Gemma 3 1BはiPhone 17 Proで~35〜45 tokens/secと絶対的に最速ですが、このラインナップで最小のモデルです。1.7Bモデル（速度と品質のバランスが取れている）の中では、SmolLM 2 1.7Bが~26〜32 tokens/secで最速です。ハイエンド品質の出力を生成するモデルの中では、Phi-4 Miniが~13〜18 tokens/secで最速の「賢い」オプションです。用途に応じて選んでください：応答速度が深さより重要ならSmolLM 2；深さが重要ならPhi-4 Mini。',
           },
           {
             q: 'Gemma 3 2BやGemma 3 7Bというモデルは存在しますか？',
@@ -4134,7 +4116,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '2026年，六款小型语言模型几乎覆盖了所有移动端使用场景：Phi-4 Mini（3.8B）、Gemma 3 4B、Gemma 3 1B、SmolLM 2 1.7B、Qwen3 1.7B和Llama 3.2 3B。它们在tokens/sec速度、内存占用以及聊天、摘要、翻译和短文写作质量上各有不同。本指南对它们做对比，并给出iPhone 17 Pro和Galaxy S25 Ultra的参考速度估算（非PromptQuorum实测），按机型档次（旗舰/中端/入门）给出推荐，说明购买或继续使用哪款手机来跑本地AI，列出以MB为单位的下载大小，介绍较新的模型（SmolLM 3、Gemma 3n）和端侧图像描述，并解释为何Q4_K_M量化是移动端的标准选择。',
     metaDescription:
       '2026年手机最佳LLM：RAM 8GB以上选Phi-4 Mini，求快选SmolLM 2，多语言选Qwen3。六款手机端模型的速度、体积与RAM全面对比。',
-    heroImage: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-zh.webp',
     twitterDescription:
       '2026年移动LLM推荐：Phi-4 Mini（最智能）、SmolLM 2（高速）、Qwen3（多语言）、Gemma 3 1B（旧机型）、Gemma 3 4B（均衡）、Llama 3.2 3B（全能）。',
     current_models_mentioned: [
@@ -4200,7 +4181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Phi-4 Mini：最智能的小型模型', anchor: '#phi-4-mini' },
       { label: 'Gemma 3 4B：均衡默认选择', anchor: '#gemma-3-4b' },
       { label: 'Gemma 3 1B：旧机型轻量选择', anchor: '#gemma-3-1b' },
-      { label: 'SmolLM 2 1.7B：tokens/sec最快', anchor: '#smollm-2' },
+      { label: 'SmolLM 2 1.7B：快速的1.7B模型', anchor: '#smollm-2' },
       { label: 'Qwen3 1.7B：最强多语言移动模型', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B：可靠的3B全能模型', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3与Gemma 3n：较新的小型模型', anchor: '#newer-models' },
@@ -4324,8 +4305,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'iPhone 16 Pro的tokens/sec比此表中iPhone 17 Pro的数据约低15–25%——A18 Pro与A19 Pro芯片的差距。Galaxy S25 Ultra（Snapdragon 8 Elite）在相同Q4_K_M GGUF下比iPhone 17 Pro约低10–20%，主要因为Termux+Ollama在Android上还未能像MLC Chat利用Apple Metal那样充分利用Snapdragon Hexagon NPU。',
           },
         ],
-        image: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-zh.webp',
-        imageCaption: '以Q4_K_M量化对比6款移动端LLM，并给出iPhone 17 Pro的参考速度：Phi-4 Mini（3.8B，约13–18词元/秒）最智能；SmolLM 2（1.7B，约26–32词元/秒）在1.7B–4B中最快；Qwen3（1.7B）多语言最强；Gemma 3 1B（约35–45词元/秒）适用于4GB旧机。',
       },
       phi4Mini: {
         id: 'phi-4-mini',
@@ -4334,7 +4313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4 Mini（3.8B参数，微软，2025年2月）凭借针对推理优化的训练数据组合，成为2026年4B以下最智能的模型。** 尽管体量相似，在chain-of-thought任务上超越Gemma 3 4B和Llama 3.2 3B。在任何RAM 8GB以上手机上将其作为默认模型使用。',
         items: [
           '**参数与训练：** 3.8B参数；在微软精心策划的高质量网络文本、合成推理链和学术内容混合数据上训练。架构为带grouped-query attention的Transformer。',
-          '**内存占用：** Q4_K_M约2.7 GB，Q5_K_M约3.5 GB。在iPhone 16 Pro / 17 Pro（8 GB）和Galaxy S25 Ultra（12 GB）上留有足够系统空间。',
+          '**内存占用：** Q4_K_M约2.7 GB，Q5_K_M约3.5 GB。在iPhone 16 Pro（8 GB）、iPhone 17 Pro和Galaxy S25 Ultra（12 GB）上留有足够系统空间。',
           '**速度（tokens/sec）：** iPhone 17 Pro约13–18，iPhone 16 Pro约10–15，Galaxy S25 Ultra约10–15（Termux+Ollama），iPhone 14 Pro约6–10（慢但可用）。',
           '**质量优势：** chain-of-thought推理、摘要、事实问答、基础代码生成。在MMLU、GSM8K等标准基准测试中超越同等大小的开源模型。',
           '**质量短板：** 世界知识不如Llama 3.2 3B（Common Crawl数据较少）；创意写作不如Gemma 3 4B自然；英语以外的多语言不如Qwen3 1.7B。',
@@ -4389,7 +4368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       smollm2: {
         id: 'smollm-2',
-        title: 'SmolLM 2 1.7B：tokens/sec最快',
+        title: 'SmolLM 2 1.7B：快速的1.7B模型',
         content:
           '**SmolLM 2 1.7B（Hugging Face，2024年）是此列表中所有参考手机上1.7B–4B模型里tokens/sec最快的（Gemma 3 1B更快）。** iPhone 17 Pro约26–32 tok/sec，Galaxy S25 Ultra约20–28。当响应速度比回答深度更重要时是最佳选择。',
         items: [
@@ -4815,7 +4794,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ستة نماذج لغوية صغيرة تغطي تقريبًا جميع حالات الاستخدام على الهاتف في 2026: Phi-4 Mini (3.8B) وGemma 3 4B وGemma 3 1B وSmolLM 2 1.7B وQwen3 1.7B وLlama 3.2 3B. تتباين في الرموز في الثانية واستهلاك الذاكرة وجودة الدردشة والتلخيص والترجمة وكتابة النصوص القصيرة. يقارن هذا الدليل هذه النماذج بتقديرات سرعة إرشادية لهاتفي iPhone 17 Pro وGalaxy S25 Ultra (وليست قياسات أجرتها PromptQuorum)، ويقدم حكمًا لكل فئة (راقية / متوسطة / اقتصادية)، ويبيّن أي هاتف تشتريه أو تحتفظ به للذكاء الاصطناعي المحلي، ويعرض أحجام التنزيل بالميجابايت، ويغطي النماذج الأحدث (SmolLM 3 وGemma 3n) ووصف الصور على الجهاز، ويشرح لماذا يُعد التكميم Q4_K_M هو المعيار على الهاتف.',
     metaDescription:
       'أفضل LLM للهاتف في 2026: Phi-4 Mini لهواتف 8 جيجابايت أو أكثر، وSmolLM 2 للسرعة، وQwen3 للغات. ستة نماذج مقارنة بالسرعة والحجم والذاكرة RAM والجودة.',
-    heroImage: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-ar.webp',
     twitterDescription:
       'أفضل نماذج LLM للهاتف في 2026: Phi-4 Mini (الأذكى)، SmolLM 2 (للسرعة)، Qwen3 (متعدد اللغات)، Gemma 3 1B (للهواتف القديمة)، Gemma 3 4B (متوازن)، Llama 3.2 3B (الأكثر تنوعًا).',
     current_models_mentioned: [
@@ -5402,7 +5380,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '2026년 모바일 사용 사례 대부분을 커버하는 소형 언어 모델 6종을 소개합니다: Phi-4 Mini (3.8B), Gemma 3 4B, Gemma 3 1B, SmolLM 2 1.7B, Qwen3 1.7B, Llama 3.2 3B. 각 모델은 초당 토큰 수, 메모리 소모량, 채팅·요약·번역·단문 작성 품질에서 차이를 보입니다. 이 가이드에서는 iPhone 17 Pro와 Galaxy S25 Ultra의 참고용 속도 추정치(PromptQuorum이 측정한 값이 아님)로 비교하고, 기기 등급별(고사양·중급·보급형) 추천 모델을 제시하며, 어떤 폰을 사거나 계속 쓰면 로컬 AI에 적합한지 알려 드리고, 다운로드 크기를 MB 단위로 정리하며, 최신 모델(SmolLM 3, Gemma 3n)과 온디바이스 이미지 캡션을 다루고, 모바일 표준 양자화 방식인 Q4_K_M이 왜 최선인지 설명합니다.',
     metaDescription:
       '2026년 폰 LLM 추천: RAM 8GB 이상은 Phi-4 Mini, 속도는 SmolLM 2, 다국어는 Qwen3. 모바일 모델 6종을 속도·용량·RAM으로 비교합니다.',
-    heroImage: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-ko.webp',
     twitterDescription:
       '2026년 최고 모바일 LLM: Phi-4 Mini(가장 스마트), SmolLM 2(빠른 속도), Qwen3(다국어), Gemma 3 1B(구형 폰), Gemma 3 4B(균형형), Llama 3.2 3B(만능형).',
     current_models_mentioned: [
@@ -5594,8 +5571,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'iPhone 16 Pro의 토큰/초는 모든 모델에서 iPhone 17 Pro보다 약 15–25% 낮습니다. Galaxy S25 Ultra (Snapdragon 8 Elite)는 동일 Q4_K_M GGUF에서 iPhone 17 Pro보다 약 10–20% 낮습니다.',
           },
         ],
-        image: '/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-ko.webp',
-        imageCaption: 'Q4_K_M으로 비교한 모바일 LLM 6종(iPhone 17 Pro 참고용 속도 기준): Phi-4 Mini (3.8B, ~13–18 토큰/초)가 가장 스마트; SmolLM 2 (1.7B, ~26–32 토큰/초)가 1.7B–4B 중 가장 빠름; Qwen3 (1.7B)가 최고 다국어; Gemma 3 1B (~35–45 토큰/초)는 4GB 폰에서도 작동.',
       },
       phi4Mini: {
         id: 'phi-4-mini',
@@ -5604,7 +5579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4 Mini (파라미터 3.8B, Microsoft, 2025년 2월)는 최적화된 훈련 데이터 조합 덕분에 2026년 4B 미만 중 가장 스마트한 모델입니다.** 비슷한 크기에도 불구하고 chain-of-thought 작업에서 Gemma 3 4B와 Llama 3.2 3B를 능가합니다. RAM 8GB 이상 모든 폰에서 기본 모델로 사용하십시오.',
         items: [
           '**파라미터 및 훈련:** 파라미터 3.8B; 고품질 웹 텍스트, 합성 추론 체인, 학술 콘텐츠로 구성된 Microsoft 큐레이션 조합으로 훈련됨. 아키텍처는 grouped-query attention을 갖춘 Transformer.',
-          '**메모리 사용량:** Q4_K_M에서 ~2.7 GB, Q5_K_M에서 ~3.5 GB. iPhone 16 Pro / 17 Pro (8 GB)와 Galaxy S25 Ultra (12 GB)에서 OS 여유 공간을 충분히 남기고 편안하게 구동됩니다.',
+          '**메모리 사용량:** Q4_K_M에서 ~2.7 GB, Q5_K_M에서 ~3.5 GB. iPhone 16 Pro (8 GB), iPhone 17 Pro와 Galaxy S25 Ultra (12 GB)에서 OS 여유 공간을 충분히 남기고 편안하게 구동됩니다.',
           '**속도 (토큰/초):** iPhone 17 Pro ~13–18, iPhone 16 Pro ~10–15, Galaxy S25 Ultra ~10–15 (Termux+Ollama), iPhone 14 Pro ~6–10 (느리지만 작동 가능).',
           '**품질 강점:** chain-of-thought 추론, 요약, 사실 기반 Q&A, 기본 코드 생성. 표준 벤치마크(MMLU, GSM8K)에서 비슷한 크기의 오픈소스 모델을 능가합니다.',
           '**품질 약점:** Llama 3.2 3B보다 제한적인 세계 지식; Gemma 3 4B보다 짧은 자연스러운 창작 문체; 영어 외에서 Qwen3 1.7B보다 약한 다국어 성능.',

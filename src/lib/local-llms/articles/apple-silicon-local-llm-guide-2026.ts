@@ -30,7 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Apple Silicon for local LLMs',
     targetKeywords: ['Apple Silicon LLM', 'M5 Max local LLM', 'M5 Pro local LLM', 'M5 Ultra LLM', 'M6 local LLM', 'MacBook Air M5 local LLM', 'unified memory vs VRAM'],
     ctaText: 'Running an LLM on Apple Silicon? Compare your local model output against GPT-4, Claude, Gemini, and 22 other cloud models in a single dispatch with PromptQuorum — see where your local setup matches cloud quality and where it falls short.',
-    leadAnswerBlock: '**Apple Silicon has no separate VRAM limit: models use unified memory minus the 8GB macOS needs, on Macs from 16GB (Mac mini M6) to 512GB (Mac Studio M5 Ultra). Estimated speeds: 9–12 tok/s for 32B models on an M5 Pro (64GB) and 9–11 tok/s for 70B models on an M5 Max (128GB).**',
+    leadAnswerBlock: '**Apple Silicon has no separate VRAM limit: models use unified memory minus the 8GB macOS needs (the default GPU memory limit is lower but can be raised), on Macs from 16GB (Mac mini M6) to 512GB (Mac Studio M5 Ultra). Estimated speeds: 9–12 tok/s for 32B models on an M5 Pro (64GB) and 9–11 tok/s for 70B models on an M5 Max (128GB).**',
     quickAnswerTop: {
       en: {
         question: 'What Apple Silicon Mac should I buy for local LLMs in 2026?',
@@ -94,11 +94,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-apple-silicon',
         title: 'Why Apple Silicon for Local LLMs?',
         content: [
-          'Apple Silicon excels at local LLM inference for one reason: unified memory. When you buy a Mac with 64GB RAM, about 56GB (64GB minus the 8GB macOS needs) is available to your LLM model. A discrete GPU like RTX 4090 has 24GB VRAM (separate from your system RAM) — models larger than 24GB simply do not fit without complex multi-GPU setups.',
+          'Apple Silicon excels at local LLM inference for one reason: unified memory. When you buy a Mac with 64GB RAM, about 56GB (64GB minus the 8GB macOS needs) is available to your LLM model once you raise the default macOS GPU memory limit (by default it is lower). A discrete GPU like RTX 4090 has 24GB VRAM (separate from your system RAM) — models larger than 24GB simply do not fit without complex multi-GPU setups.',
           'This single architectural difference is transformative:',
         ],
         items: [
-          'Unified memory: RAM minus about 8GB for macOS available (16GB to 512GB total depending on chip). RTX 4090: discrete VRAM only (24GB hard limit).',
+          'Unified memory: RAM minus about 8GB for macOS available (default GPU limit lower, can be raised) (16GB to 512GB total depending on chip). RTX 4090: discrete VRAM only (24GB hard limit).',
           'Metal acceleration: GPU inference without CUDA dependency or proprietary drivers.',
           'Power efficiency: 20–100W under load on MacBook, Mac mini and Mac Studio M5 Max (the M5 Ultra can draw up to 480W) vs 300W+ for desktop GPU. Enables fanless or near-silent operation.',
           'Silence: MacBook Air is fanless; Apple lists 5 dBA at idle for Mac mini.',
@@ -197,7 +197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Real User Scenarios on Apple Silicon',
         numberedItems: [
           { title: 'Coding Agent', whyItMatters: 'Llama 3.1 8B on M5 Pro delivers 38–50 tok/s (estimate); code-completion latency depends on model size and settings (not measured by PromptQuorum). Runs silently in background on MacBook Pro.' },
-          { title: 'RAG Pipeline', whyItMatters: 'Embedding model + Llama 3.1 8B + ChromaDB fits entirely in 48GB M5 Pro unified memory. No GPU limitations.' },
+          { title: 'RAG Pipeline', whyItMatters: 'Embedding model + Llama 3.1 8B + ChromaDB fits entirely in 64GB M5 Pro unified memory. No GPU limitations.' },
           { title: 'Voice Assistant', whyItMatters: 'Whisper Metal + Ollama Llama + Piper TTS : latency depends on model sizes and settings; PromptQuorum has not measured it on M5 Pro. Quiet Mac mini suitable for an always-on setup.' },
           { title: 'Multimodal', whyItMatters: 'Whisper + LLaVA 7B vision + Llama 3.1 8B reasoning = all fit in 36GB, simultaneous processing.' },
           { title: 'Private Writing', whyItMatters: 'Llama 3.3 70B Q5 on M5 Max 128GB = high quality for long-form writing, runs offline once the model is downloaded, no per-token API costs, and prompts stay on the device during inference. On the new Mac Studio M5 Ultra (up to 512GB), 120B+ models become possible for users who want more headroom.' },
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Your Need': 'Just trying local LLMs', 'Mac to Buy': 'Mac Mini M6', 'Memory': '16GB', 'Approximate Cost': '$899' },
           { 'Your Need': '7–13B models daily', 'Mac to Buy': 'Mac Mini M6', 'Memory': '32GB', 'Approximate Cost': '$899+ (32GB upgrade extra)' },
           { 'Your Need': '13–32B models, silent server', 'Mac to Buy': 'Mac Mini M5 Pro', 'Memory': '64GB', 'Approximate Cost': '$2,699' },
-          { 'Your Need': 'Portable AI workstation', 'Mac to Buy': 'MacBook Pro M5 Pro', 'Memory': '48GB', 'Approximate Cost': 'See Apple Store' },
+          { 'Your Need': 'Portable AI workstation', 'Mac to Buy': 'MacBook Pro M5 Pro', 'Memory': '64GB', 'Approximate Cost': 'See Apple Store' },
           { 'Your Need': '70B models, max quality', 'Mac to Buy': 'Mac Studio M5 Max', 'Memory': '128GB', 'Approximate Cost': '$5,099' },
           { 'Your Need': 'Multi-model stacks (vision + LLM + TTS)', 'Mac to Buy': 'Mac Studio M5 Max', 'Memory': '128GB', 'Approximate Cost': '$5,099' },
           { 'Your Need': '120B+ models, max memory', 'Mac to Buy': 'Mac Studio M5 Ultra', 'Memory': 'Up to 512GB', 'Approximate Cost': '$5,499 (96GB) to $22,299+ (512GB)' },
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Apple Silicon para LLMs locales',
     targetKeywords: ['Apple Silicon LLM', 'M5 Pro M5 Max LLM local', 'M5 Ultra LLM', 'M6 LLM local', 'MacBook Air M5 LLM local', 'memoria unificada vs VRAM'],
     ctaText: '¿Ejecutas un LLM en Apple Silicon? Compara la salida de tu modelo M5 local con GPT-4, Claude, Gemini y otros 22 modelos en la nube en un solo despacho con PromptQuorum — descubre dónde tu configuración local iguala la calidad de la nube y dónde se queda corta.',
-    leadAnswerBlock: '**Apple Silicon no tiene un límite de VRAM aparte: el modelo usa la memoria unificada menos los 8GB que necesita macOS, en Macs desde 16GB (Mac mini M6) hasta 512GB (Mac Studio M5 Ultra). Velocidades estimadas: 9–12 tok/s con modelos 32B en M5 Pro (64GB) y 9–11 tok/s con modelos 70B en M5 Max (128GB).**',
+    leadAnswerBlock: '**Apple Silicon no tiene un límite de VRAM aparte: el modelo usa la memoria unificada menos los 8GB que necesita macOS (el límite de GPU por defecto es menor, pero se puede ampliar), en Macs desde 16GB (Mac mini M6) hasta 512GB (Mac Studio M5 Ultra). Velocidades estimadas: 9–12 tok/s con modelos 32B en M5 Pro (64GB) y 9–11 tok/s con modelos 70B en M5 Max (128GB).**',
     quickAnswerTop: {
       es: {
         question: '¿Qué Mac Apple Silicon debo comprar para LLMs locales en 2026?',
@@ -362,10 +362,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'La renovación de Apple del 25 ago 2026 (a la venta desde el 22 sep) llevó el M6 al Mac mini ($899 con 16GB, hasta 32GB) y M5 Max/M5 Ultra (1.2 TB/s, hasta 512GB) al Mac Studio; el M5 Pro (64 GB) ejecuta modelos 8B a 38–50 tok/s (estimación) y 32B a 9–12 tok/s (estimación), el M5 Max (128 GB) ejecuta 70B a 9–11 tok/s (estimación) — sin límites de VRAM gracias a la memoria unificada.' },
-          { type: 'plain-terms', text: 'La memoria unificada significa que CPU, GPU y motor IA comparten el mismo pool de memoria. Un Mac de 128 GB puede usar unos 120 GB (128 GB menos los 8 GB de macOS) para un modelo, a diferencia de una GPU limitada a su VRAM (máx. 24 GB para RTX 4090). Por eso los Macs pueden ejecutar modelos 70B en 4 bits que ninguna GPU NVIDIA de consumo puede alojar por sí sola en su VRAM.' },
+          { type: 'plain-terms', text: 'La memoria unificada significa que CPU, GPU y motor IA comparten el mismo pool de memoria. Un Mac de 128 GB puede usar unos 120 GB (128 GB menos los 8 GB de macOS) para un modelo una vez que se amplía el límite predeterminado de memoria de GPU de macOS, a diferencia de una GPU limitada a su VRAM (máx. 24 GB para RTX 4090). Por eso los Macs pueden ejecutar modelos 70B en 4 bits que ninguna GPU NVIDIA de consumo puede alojar por sí sola en su VRAM.' },
         ],
         items: [
-          'Apple Silicon elimina los límites de VRAM — la memoria unificada, desde 16 GB (Mac mini M6 base) hasta 512 GB (Mac Studio M5 Ultra, configuración máxima), se comparte entre macOS y los modelos; descuenta unos 8 GB para macOS. El RTX 4090 tiene un máximo de 24GB de VRAM discreta.',
+          'Apple Silicon elimina los límites de VRAM — la memoria unificada, desde 16 GB (Mac mini M6 base) hasta 512 GB (Mac Studio M5 Ultra, configuración máxima), se comparte entre macOS y los modelos; descuenta unos 8 GB para macOS (y por defecto macOS limita la memoria de GPU por debajo de esa cifra, un límite que se puede ampliar). El RTX 4090 tiene un máximo de 24GB de VRAM discreta.',
           'M5 Pro (64GB) ejecuta modelos 8B a 38–50 tok/s (estimación) y modelos 32B a 9–12 tok/s (estimación). M5 Max (128GB) ejecuta modelos 70B a 9–11 tok/s (estimación).',
           'Costo anual estimado de electricidad para inferencia 24/7 (orientativo, a $0,15/kWh; no medido): $33–46 en Mac Mini M6 vs $460–590 en un RTX 4090 de escritorio — una diferencia de aproximadamente 13×.',
           'La aceleración GPU Metal funciona automáticamente en Ollama, MLX y llama.cpp. Sin configuración de drivers necesaria.',
@@ -390,11 +390,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-apple-silicon',
         title: '¿Por qué Apple Silicon para LLMs locales?',
         content: [
-          'Apple Silicon destaca en la inferencia LLM local por una razón: la memoria unificada. Cuando compras un Mac con 64GB de RAM, quedan unos 56GB (64GB menos los 8GB que necesita macOS) disponibles para tu modelo LLM. Una GPU discreta como el RTX 4090 tiene 24GB de VRAM (separados de tu RAM del sistema) — los modelos más grandes de 24GB simplemente no caben sin configuraciones multi-GPU complejas.',
+          'Apple Silicon destaca en la inferencia LLM local por una razón: la memoria unificada. Cuando compras un Mac con 64GB de RAM, quedan unos 56GB (64GB menos los 8GB que necesita macOS) disponibles para tu modelo LLM si amplías el límite predeterminado de memoria de GPU de macOS (por defecto es menor). Una GPU discreta como el RTX 4090 tiene 24GB de VRAM (separados de tu RAM del sistema) — los modelos más grandes de 24GB simplemente no caben sin configuraciones multi-GPU complejas.',
           'Esta única diferencia arquitectónica es transformadora:',
         ],
         items: [
-          'Memoria unificada: RAM disponible menos unos 8GB para macOS (de 16GB a 512GB en total según el chip). RTX 4090: solo VRAM discreta (límite duro de 24GB).',
+          'Memoria unificada: RAM disponible menos unos 8GB para macOS (el límite de GPU por defecto es menor y se puede ampliar) (de 16GB a 512GB en total según el chip). RTX 4090: solo VRAM discreta (límite duro de 24GB).',
           'Aceleración Metal: inferencia GPU sin dependencia de CUDA ni drivers propietarios.',
           'Eficiencia energética: 20–100W bajo carga en MacBook, Mac mini y Mac Studio M5 Max (el M5 Ultra puede consumir hasta 480W) vs 300W+ para GPU de escritorio. Permite operación sin ventilador o casi silenciosa.',
           'Silencio: el MacBook Air no tiene ventilador; Apple indica 5 dBA en reposo para el Mac mini.',
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Escenarios de usuarios reales en Apple Silicon',
         numberedItems: [
           { title: 'Agente de código', whyItMatters: 'Llama 3.1 8B en M5 Pro entrega 38–50 tok/s (estimación); la latencia del completado de código depende del tamaño del modelo y de la configuración (PromptQuorum no la ha medido). Se ejecuta silenciosamente en segundo plano en MacBook Pro.' },
-          { title: 'Pipeline RAG', whyItMatters: 'Modelo de embedding + Llama 3.1 8B + ChromaDB cabe completamente en los 48GB de memoria unificada del M5 Pro. Sin limitaciones de GPU.' },
+          { title: 'Pipeline RAG', whyItMatters: 'Modelo de embedding + Llama 3.1 8B + ChromaDB cabe completamente en los 64GB de memoria unificada del M5 Pro. Sin limitaciones de GPU.' },
           { title: 'Asistente de voz', whyItMatters: 'Whisper Metal + Ollama Llama + Piper TTS : la latencia depende del tamaño de los modelos y de la configuración; PromptQuorum no la ha medido en M5 Pro. Mac mini silencioso, adecuado para una configuración siempre activa.' },
           { title: 'Multimodal', whyItMatters: 'Whisper + LLaVA 7B visión + Llama 3.1 8B razonamiento = todo cabe en 36GB, procesamiento simultáneo.' },
           { title: 'Escritura privada', whyItMatters: 'Llama 3.3 70B Q5 en M5 Max 128GB = alta calidad para escritura extensa, funciona sin conexión una vez descargado el modelo, sin costos de API por token y con los prompts en el dispositivo durante la inferencia. En el nuevo Mac Studio M5 Ultra (hasta 512GB), los modelos de 120B+ son posibles para quien quiera más margen.' },
@@ -513,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tu necesidad': 'Solo probar LLMs locales', 'Mac a comprar': 'Mac Mini M6', 'Memoria': '16GB', 'Precio aproximado': '$899' },
           { 'Tu necesidad': 'Modelos 7–13B diarios', 'Mac a comprar': 'Mac Mini M6', 'Memoria': '32GB', 'Precio aproximado': '$899+ (32GB cuesta más)' },
           { 'Tu necesidad': 'Modelos 13–32B, servidor silencioso', 'Mac a comprar': 'Mac Mini M5 Pro', 'Memoria': '64GB', 'Precio aproximado': '$2.699' },
-          { 'Tu necesidad': 'Estación de trabajo IA portátil', 'Mac a comprar': 'MacBook Pro M5 Pro', 'Memoria': '48GB', 'Precio aproximado': 'Ver Apple Store' },
+          { 'Tu necesidad': 'Estación de trabajo IA portátil', 'Mac a comprar': 'MacBook Pro M5 Pro', 'Memoria': '64GB', 'Precio aproximado': 'Ver Apple Store' },
           { 'Tu necesidad': 'Modelos 70B, calidad máxima', 'Mac a comprar': 'Mac Studio M5 Max', 'Memoria': '128GB', 'Precio aproximado': '$5.099' },
           { 'Tu necesidad': 'Stacks multi-modelo (visión + LLM + TTS)', 'Mac a comprar': 'Mac Studio M5 Max', 'Memoria': '128GB', 'Precio aproximado': '$5.099' },
           { 'Tu necesidad': 'Modelos 120B+, memoria máxima', 'Mac a comprar': 'Mac Studio M5 Ultra', 'Memoria': 'Hasta 512GB', 'Precio aproximado': '$5.499 (96GB) a $22.299+ (512GB)' },
@@ -647,7 +647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Apple Silicon لنماذج LLM المحلية',
     targetKeywords: ['Apple Silicon LLM', 'نماذج LLM المحلية على Mac', 'M5 Pro وM5 Max وM5 Ultra', 'M6 LLM', 'الذاكرة الموحدة مقابل VRAM', 'تسريع GPU عبر Metal'],
     ctaText: 'هل تشغّل نموذج LLM على Apple Silicon؟ قارن مُخرج نموذجك المحلي على M5 مع GPT-4 وClaude وGemini و22 نموذجًا سحابيًا آخر في إرسال واحد عبر PromptQuorum — اكتشف أين تضاهي تهيئتك المحلية جودة السحابة وأين تقصّر.',
-    leadAnswerBlock: '**لا يفرض Apple Silicon حد VRAM منفصلًا: يستخدم النموذج الذاكرة الموحدة بعد خصم 8GB يحتاجها macOS، في أجهزة Mac من 16GB (Mac mini M6) إلى 512GB (Mac Studio M5 Ultra). السرعات تقديرية: 9–12 tok/s لنماذج 32B على M5 Pro (64GB) و9–11 tok/s لنماذج 70B على M5 Max (128GB).**',
+    leadAnswerBlock: '**لا يفرض Apple Silicon حد VRAM منفصلًا: يستخدم النموذج الذاكرة الموحدة بعد خصم 8GB يحتاجها macOS (الحد الافتراضي لذاكرة الرسومات أقل لكن يمكن رفعه)، في أجهزة Mac من 16GB (Mac mini M6) إلى 512GB (Mac Studio M5 Ultra). السرعات تقديرية: 9–12 tok/s لنماذج 32B على M5 Pro (64GB) و9–11 tok/s لنماذج 70B على M5 Max (128GB).**',
     quickAnswerTop: {
       question: 'أي جهاز Mac بمعالج Apple Silicon يجب أن أشتري لنماذج LLM المحلية في 2026؟',
       answer: 'اشترِ أقصى تهيئة ذاكرة تسمح بها ميزانيتك: يبدأ Mac mini M6 من 899 دولارًا بسعة 16GB (نماذج 7–8B) ويصل إلى 32GB (نماذج 13B). Mac mini أو MacBook Pro بشريحة M5 Pro وسعة 64GB (ترقية إضافية: طراز Mac mini M5 Pro بسعر 1,699 دولارًا يأتي بسعة 24GB) هو النقطة المثلى لنماذج 32B ومحطات عمل الذكاء الاصطناعي المحمولة. أما Mac Studio M5 Max (من 2,499 دولارًا، حتى 128GB) فيشغّل نماذج 70B دون تعقيد تعدد كروت الرسوميات. ويُعد Mac Studio M5 Ultra (5,499 دولارًا بسعة 96GB، حتى 512GB من 22,299 دولارًا) من القلائل بين عتاد المستهلك الذي يشغّل نماذج 120B فأكثر. لا يمكن ترقية ذاكرة Apple Silicon بعد الشراء. الأسعار هي أسعار القائمة في الولايات المتحدة وقد تتفاوت حسب بلدك.',
@@ -680,10 +680,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'جلب تحديث Apple في 25 أغسطس 2026 (متاح للبيع منذ 22 سبتمبر) شريحة M6 إلى Mac mini (899 دولارًا لسعة 16GB، حتى 32GB) وM5 Max/M5 Ultra (1.2 TB/s، حتى 512GB) إلى Mac Studio؛ يشغّل M5 Pro (64 جيجابايت) نماذج 8B بسرعة 38–50 رمزاً/ثانية (تقدير) و32B بسرعة 9–12 رمزاً/ثانية (تقدير)، ويشغّل M5 Max (128 جيجابايت) نماذج 70B بسرعة 9–11 رمزاً/ثانية (تقدير) — بدون قيود VRAM بفضل الذاكرة الموحدة.' },
-          { type: 'plain-terms', text: 'الذاكرة الموحدة تعني أن وحدة المعالجة المركزية وبطاقة الرسومات ومحرك الذكاء الاصطناعي تشترك في نفس مجموعة الذاكرة. يمكن لجهاز Mac بسعة 128 جيجابايت استخدام نحو 120 جيجابايت (128 جيجابايت ناقص 8 جيجابايت يحتاجها macOS) للنموذج، على عكس بطاقة الرسومات المحدودة بـ VRAM الخاصة بها (24 جيجابايت كحد أقصى لبطاقة RTX 4090). لهذا يمكن لأجهزة Mac تشغيل نماذج 70B بتكميم 4 بت التي لا تتسع لها ذاكرة VRAM في أي بطاقة NVIDIA استهلاكية واحدة.' },
+          { type: 'plain-terms', text: 'الذاكرة الموحدة تعني أن وحدة المعالجة المركزية وبطاقة الرسومات ومحرك الذكاء الاصطناعي تشترك في نفس مجموعة الذاكرة. يمكن لجهاز Mac بسعة 128 جيجابايت استخدام نحو 120 جيجابايت (128 جيجابايت ناقص 8 جيجابايت يحتاجها macOS) للنموذج بعد رفع الحد الافتراضي لذاكرة الرسومات في macOS، على عكس بطاقة الرسومات المحدودة بـ VRAM الخاصة بها (24 جيجابايت كحد أقصى لبطاقة RTX 4090). لهذا يمكن لأجهزة Mac تشغيل نماذج 70B بتكميم 4 بت التي لا تتسع لها ذاكرة VRAM في أي بطاقة NVIDIA استهلاكية واحدة.' },
         ],
         items: [
-          'يزيل Apple Silicon حدود VRAM — الذاكرة الموحدة، من 16GB (Mac mini M6 الأساسي) حتى 512GB (Mac Studio M5 Ultra، التهيئة القصوى)، مشتركة بين macOS والنماذج؛ اخصم نحو 8GB لنظام macOS. يملك RTX 4090 حدًا أقصى 24GB من VRAM المنفصلة.',
+          'يزيل Apple Silicon حدود VRAM — الذاكرة الموحدة، من 16GB (Mac mini M6 الأساسي) حتى 512GB (Mac Studio M5 Ultra، التهيئة القصوى)، مشتركة بين macOS والنماذج؛ اخصم نحو 8GB لنظام macOS (ويحدّ macOS افتراضيًا ذاكرة الرسومات بأقل من ذلك، وهو حد يمكن رفعه). يملك RTX 4090 حدًا أقصى 24GB من VRAM المنفصلة.',
           'يشغّل M5 Pro (64GB) نماذج 8B بسرعة 38–50 tok/s (تقدير) ونماذج 32B بسرعة 9–12 tok/s (تقدير). ويشغّل M5 Max (128GB) نماذج 70B بسرعة 9–11 tok/s (تقدير).',
           'التكلفة السنوية التقديرية للكهرباء للاستدلال على مدار الساعة (تقدير توضيحي بسعر 0.15 دولار/kWh دون قياس): 33–46 دولارًا على Mac Mini M6 مقابل 460–590 دولار على RTX 4090 المكتبي — فارق يقارب 13 ضعفًا.',
           'يعمل تسريع GPU عبر Metal تلقائيًا في Ollama وMLX وllama.cpp. لا حاجة لتهيئة برامج تشغيل.',
@@ -708,11 +708,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-apple-silicon',
         title: 'لماذا Apple Silicon لنماذج LLM المحلية؟',
         content: [
-          'يتفوق Apple Silicon في استدلال LLM المحلي لسبب واحد: الذاكرة الموحدة. عندما تشتري جهاز Mac بذاكرة 64GB، يتبقى نحو 56GB (64GB ناقص 8GB يحتاجها macOS) متاحة لنموذج LLM لديك. أما GPU منفصل مثل RTX 4090 فيملك 24GB من VRAM (منفصلة عن ذاكرة النظام) — والنماذج الأكبر من 24GB ببساطة لا تتسع دون تهيئات تعدد كروت رسوميات معقّدة.',
+          'يتفوق Apple Silicon في استدلال LLM المحلي لسبب واحد: الذاكرة الموحدة. عندما تشتري جهاز Mac بذاكرة 64GB، يتبقى نحو 56GB (64GB ناقص 8GB يحتاجها macOS) متاحة لنموذج LLM لديك بعد رفع الحد الافتراضي لذاكرة الرسومات في macOS (وهو افتراضيًا أقل). أما GPU منفصل مثل RTX 4090 فيملك 24GB من VRAM (منفصلة عن ذاكرة النظام) — والنماذج الأكبر من 24GB ببساطة لا تتسع دون تهيئات تعدد كروت رسوميات معقّدة.',
           'هذا الفارق المعماري الوحيد تحويلي:',
         ],
         items: [
-          'ذاكرة موحدة: الذاكرة المتاحة بعد خصم نحو 8GB لنظام macOS (من 16GB إلى 512GB إجمالًا حسب الشريحة). RTX 4090: VRAM منفصلة فقط (حد صارم 24GB).',
+          'ذاكرة موحدة: الذاكرة المتاحة بعد خصم نحو 8GB لنظام macOS (الحد الافتراضي للرسومات أقل ويمكن رفعه) (من 16GB إلى 512GB إجمالًا حسب الشريحة). RTX 4090: VRAM منفصلة فقط (حد صارم 24GB).',
           'تسريع Metal: استدلال GPU دون اعتماد على CUDA أو برامج تشغيل مملوكة.',
           'كفاءة الطاقة: 20–100 واط تحت الحمل مقابل 300 واط فأكثر لكرت رسوميات سطح المكتب. يتيح تشغيلًا بلا مروحة أو شبه صامت.',
           'الصمت: MacBook Air بلا مروحة، وتذكر Apple مستوى 5 dBA في الخمول لجهاز Mac mini.',
@@ -813,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'سيناريوهات مستخدمين واقعية على Apple Silicon',
         numberedItems: [
           { title: 'وكيل برمجة', whyItMatters: 'يقدّم Llama 3.1 8B على M5 Pro سرعة 38–50 tok/s (تقدير)؛ يعتمد زمن إكمال الكود على حجم النموذج والإعدادات (لم تقِسه PromptQuorum). يعمل بصمت في الخلفية على MacBook Pro.' },
-          { title: 'خط أنابيب RAG', whyItMatters: 'نموذج تضمين + Llama 3.1 8B + ChromaDB يتسع كاملًا في 48GB من الذاكرة الموحدة لـ M5 Pro. دون قيود GPU.' },
+          { title: 'خط أنابيب RAG', whyItMatters: 'نموذج تضمين + Llama 3.1 8B + ChromaDB يتسع كاملًا في 64GB من الذاكرة الموحدة لـ M5 Pro. دون قيود GPU.' },
           { title: 'مساعد صوتي', whyItMatters: 'Whisper Metal + Ollama Llama + Piper TTS : يعتمد زمن الاستجابة على أحجام النماذج والإعدادات؛ لم تقِسه PromptQuorum على M5 Pro. Mac mini الهادئ مناسب للتهيئة دائمة التشغيل.' },
           { title: 'متعدد الوسائط', whyItMatters: 'Whisper + LLaVA 7B رؤية + Llama 3.1 8B استدلال = الكل يتسع في 36GB، معالجة متزامنة.' },
           { title: 'كتابة خاصة', whyItMatters: 'Llama 3.3 70B Q5 على M5 Max 128GB = جودة عالية للكتابة الطويلة، ويعمل دون اتصال بعد تنزيل النموذج، بلا تكاليف API لكل رمز، وتبقى الموجّهات على الجهاز أثناء الاستدلال. وعلى Mac Studio M5 Ultra الجديد (حتى 512GB)، تصبح نماذج 120B فأكثر ممكنة لمن يريد هامشًا أكبر.' },
@@ -831,7 +831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'حاجتك': 'تجربة نماذج LLM المحلية فقط', 'Mac لشرائه': 'Mac Mini M6', 'الذاكرة': '16GB', 'السعر التقريبي': '899 دولارًا' },
           { 'حاجتك': 'نماذج 7–13B يوميًا', 'Mac لشرائه': 'Mac Mini M6', 'الذاكرة': '32GB', 'السعر التقريبي': '899 دولارًا فأكثر (ترقية 32GB بتكلفة إضافية)' },
           { 'حاجتك': 'نماذج 13–32B، خادم صامت', 'Mac لشرائه': 'Mac Mini M5 Pro', 'الذاكرة': '64GB', 'السعر التقريبي': '2,699 دولار' },
-          { 'حاجتك': 'محطة عمل ذكاء اصطناعي محمولة', 'Mac لشرائه': 'MacBook Pro M5 Pro', 'الذاكرة': '48GB', 'السعر التقريبي': 'راجع متجر Apple' },
+          { 'حاجتك': 'محطة عمل ذكاء اصطناعي محمولة', 'Mac لشرائه': 'MacBook Pro M5 Pro', 'الذاكرة': '64GB', 'السعر التقريبي': 'راجع متجر Apple' },
           { 'حاجتك': 'نماذج 70B، أقصى جودة', 'Mac لشرائه': 'Mac Studio M5 Max', 'الذاكرة': '128GB', 'السعر التقريبي': '5,099 دولار' },
           { 'حاجتك': 'حزم متعددة النماذج (رؤية + LLM + TTS)', 'Mac لشرائه': 'Mac Studio M5 Max', 'الذاكرة': '128GB', 'السعر التقريبي': '5,099 دولار' },
           { 'حاجتك': 'نماذج 120B فأكثر، أقصى ذاكرة', 'Mac لشرائه': 'Mac Studio M5 Ultra', 'الذاكرة': 'حتى 512GB', 'السعر التقريبي': '5,499 دولار (96GB) إلى 22,299 دولارًا فأكثر (512GB)' },
@@ -965,7 +965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Apple Silicon para LLMs locais',
     targetKeywords: ['Apple Silicon LLM', 'M5 Pro M5 Max LLM local', 'M5 Ultra LLM', 'M6 LLM local', 'MacBook Air M5 LLM local', 'memória unificada vs VRAM'],
     ctaText: 'Você está rodando um LLM no Apple Silicon? Compare a saída do seu modelo M5 local com GPT-4, Claude, Gemini e outros 22 modelos na nuvem em um único despacho com o PromptQuorum.',
-    leadAnswerBlock: '**O Apple Silicon não tem limite de VRAM separado: o modelo usa a memória unificada descontando os 8 GB de que o macOS precisa, em Macs de 16 GB (Mac mini M6) a 512 GB (Mac Studio M5 Ultra). Estimativa de velocidade: 9-12 tok/s (32B, M5 Pro 64 GB) e 9-11 tok/s (70B, M5 Max 128 GB).**',
+    leadAnswerBlock: '**O Apple Silicon não tem limite de VRAM separado: o modelo usa a memória unificada descontando os 8 GB de que o macOS precisa (o limite padrão da GPU é menor, mas pode ser elevado), em Macs de 16 GB (Mac mini M6) a 512 GB (Mac Studio M5 Ultra). Estimativa de velocidade: 9-12 tok/s (32B, M5 Pro 64 GB) e 9-11 tok/s (70B, M5 Max 128 GB).**',
     quickAnswerTop: {
       pt: {
         question: 'Qual Mac Apple Silicon devo comprar para LLMs locais em 2026?',
@@ -999,10 +999,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'A renovação da Apple de 25/8/2026 (à venda desde 22/9) trouxe o M6 ao Mac mini (US$ 899 com 16 GB, até 32 GB) e M5 Max/M5 Ultra (1.2 TB/s, até 512 GB) ao Mac Studio; o M5 Pro (64 GB) roda modelos 8B a 38–50 tok/s (estimativa) e 32B a 9–12 tok/s (estimativa), o M5 Max (128 GB) roda 70B a 9–11 tok/s (estimativa) — sem limites de VRAM graças à memória unificada.' },
-          { type: 'plain-terms', text: 'Memória unificada significa que CPU, GPU e motor de IA compartilham o mesmo pool de memória. Um Mac de 128 GB pode usar cerca de 120 GB (128 GB menos os 8 GB do macOS) para um modelo, ao contrário de uma GPU limitada à sua VRAM (máx. 24 GB para RTX 4090). Por isso os Macs podem rodar modelos de 70B em 4 bits que nenhuma GPU NVIDIA para consumidor consegue comportar sozinha na VRAM.' },
+          { type: 'plain-terms', text: 'Memória unificada significa que CPU, GPU e motor de IA compartilham o mesmo pool de memória. Um Mac de 128 GB pode usar cerca de 120 GB (128 GB menos os 8 GB do macOS) para um modelo depois de elevar o limite padrão de memória da GPU do macOS, ao contrário de uma GPU limitada à sua VRAM (máx. 24 GB para RTX 4090). Por isso os Macs podem rodar modelos de 70B em 4 bits que nenhuma GPU NVIDIA para consumidor consegue comportar sozinha na VRAM.' },
         ],
         items: [
-          'O Apple Silicon elimina os limites de VRAM -- a memória unificada, de 16 GB (Mac mini M6 base) até 512 GB (Mac Studio M5 Ultra, configuração máxima), é compartilhada entre o macOS e os modelos; desconte cerca de 8 GB para o macOS. O RTX 4090 tem limite de 24 GB de VRAM discreta.',
+          'O Apple Silicon elimina os limites de VRAM -- a memória unificada, de 16 GB (Mac mini M6 base) até 512 GB (Mac Studio M5 Ultra, configuração máxima), é compartilhada entre o macOS e os modelos; desconte cerca de 8 GB para o macOS (e por padrão o macOS limita a memória da GPU abaixo disso, um limite que pode ser elevado). O RTX 4090 tem limite de 24 GB de VRAM discreta.',
           'M5 Pro (64 GB) roda modelos 8B a 38-50 tok/s (estimativa) e modelos 32B a 9-12 tok/s (estimativa). M5 Max (128 GB) roda modelos 70B a 9-11 tok/s (estimativa).',
           'Custo anual estimado de eletricidade para inferência 24/7 (ilustrativo, a US$ 0,15/kWh; não medido): US$ 33-46 no Mac Mini M6 vs US$ 460-590 em um RTX 4090 de mesa -- diferença de cerca de 13×.',
           'A aceleração GPU Metal funciona automaticamente no Ollama, MLX e llama.cpp. Sem configuração de drivers necessária.',
@@ -1027,11 +1027,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-apple-silicon',
         title: 'Por que Apple Silicon para LLMs locais?',
         content: [
-          'O Apple Silicon se destaca na inferência LLM local por uma razão: memória unificada. Quando você compra um Mac com 64 GB de RAM, cerca de 56 GB (64 GB menos os 8 GB de que o macOS precisa) ficam disponíveis para o seu modelo LLM. Uma GPU discreta como a RTX 4090 tem 24 GB de VRAM (separado da RAM do sistema) -- modelos maiores que 24 GB simplesmente não cabem sem configurações multi-GPU complexas.',
+          'O Apple Silicon se destaca na inferência LLM local por uma razão: memória unificada. Quando você compra um Mac com 64 GB de RAM, cerca de 56 GB (64 GB menos os 8 GB de que o macOS precisa) ficam disponíveis para o seu modelo LLM depois de elevar o limite padrão de memória da GPU do macOS (por padrão ele é menor). Uma GPU discreta como a RTX 4090 tem 24 GB de VRAM (separado da RAM do sistema) -- modelos maiores que 24 GB simplesmente não cabem sem configurações multi-GPU complexas.',
           'Essa única diferença arquitetural é transformadora:',
         ],
         items: [
-          'Memória unificada: RAM disponível menos cerca de 8 GB para o macOS (de 16 GB a 512 GB no total conforme o chip). RTX 4090: apenas VRAM discreta (limite rígido de 24 GB).',
+          'Memória unificada: RAM disponível menos cerca de 8 GB para o macOS (o limite padrão da GPU é menor e pode ser elevado) (de 16 GB a 512 GB no total conforme o chip). RTX 4090: apenas VRAM discreta (limite rígido de 24 GB).',
           'Aceleração Metal: inferência GPU sem dependência de CUDA ou drivers proprietários.',
           'Eficiência energética: 20-100 W sob carga em MacBook, Mac mini e Mac Studio M5 Max (o M5 Ultra pode chegar a 480 W) vs 300 W+ para GPU de mesa. Permite operação sem ventilador ou quase silenciosa.',
           'Silêncio: o MacBook Air não tem ventilador; a Apple indica 5 dBA em repouso para o Mac mini.',
@@ -1132,7 +1132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cenários de usuários reais no Apple Silicon',
         numberedItems: [
           { title: 'Agente de código', whyItMatters: 'Llama 3.1 8B no M5 Pro entrega 38-50 tok/s (estimativa); a latência da completação de código depende do tamanho do modelo e das configurações (não medida pela PromptQuorum). Roda silenciosamente em segundo plano no MacBook Pro.' },
-          { title: 'Pipeline RAG', whyItMatters: 'Modelo de embedding + Llama 3.1 8B + ChromaDB cabe inteiramente nos 48 GB de memória unificada do M5 Pro. Sem limitações de GPU.' },
+          { title: 'Pipeline RAG', whyItMatters: 'Modelo de embedding + Llama 3.1 8B + ChromaDB cabe inteiramente nos 64 GB de memória unificada do M5 Pro. Sem limitações de GPU.' },
           { title: 'Assistente de voz', whyItMatters: 'Whisper Metal + Ollama Llama + Piper TTS : a latência depende do tamanho dos modelos e das configurações; a PromptQuorum não a mediu no M5 Pro. Mac mini silencioso, adequado para uma configuração sempre ativa.' },
           { title: 'Multimodal', whyItMatters: 'Whisper + LLaVA 7B visão + Llama 3.1 8B raciocínio = tudo cabe em 36 GB, processamento simultâneo.' },
           { title: 'Escrita privada', whyItMatters: 'Llama 3.3 70B Q5 no M5 Max 128 GB = alta qualidade para textos longos, funciona offline depois que o modelo é baixado, sem custos de API por token e com os prompts permanecendo no dispositivo durante a inferência. No novo Mac Studio M5 Ultra (até 512 GB), modelos de 120B+ se tornam possíveis para quem quer mais margem.' },
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Sua necessidade': 'Apenas experimentar LLMs locais', 'Mac a comprar': 'Mac Mini M6', 'Memória': '16 GB', 'Preço aproximado': 'US$ 899' },
           { 'Sua necessidade': 'Modelos 7-13B diários', 'Mac a comprar': 'Mac Mini M6', 'Memória': '32 GB', 'Preço aproximado': 'US$ 899+ (32 GB custa mais)' },
           { 'Sua necessidade': 'Modelos 13-32B, servidor silencioso', 'Mac a comprar': 'Mac Mini M5 Pro', 'Memória': '64 GB', 'Preço aproximado': 'US$ 2.699' },
-          { 'Sua necessidade': 'Estação de trabalho de IA portátil', 'Mac a comprar': 'MacBook Pro M5 Pro', 'Memória': '48 GB', 'Preço aproximado': 'Ver na Apple Store' },
+          { 'Sua necessidade': 'Estação de trabalho de IA portátil', 'Mac a comprar': 'MacBook Pro M5 Pro', 'Memória': '64 GB', 'Preço aproximado': 'Ver na Apple Store' },
           { 'Sua necessidade': 'Modelos 70B, qualidade máxima', 'Mac a comprar': 'Mac Studio M5 Max', 'Memória': '128 GB', 'Preço aproximado': 'US$ 5.099' },
           { 'Sua necessidade': 'Stacks multi-modelo (visão + LLM + TTS)', 'Mac a comprar': 'Mac Studio M5 Max', 'Memória': '128 GB', 'Preço aproximado': 'US$ 5.099' },
           { 'Sua necessidade': 'Modelos 120B+, memória máxima', 'Mac a comprar': 'Mac Studio M5 Ultra', 'Memória': 'Até 512 GB', 'Preço aproximado': 'US$ 5.499 (96 GB) a US$ 22.299+ (512 GB)' },
@@ -1283,7 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     primaryTerm: 'Apple Silicon für lokale LLMs',
     targetKeywords: ['Apple Silicon LLM', 'M5 Pro M5 Max', 'M5 Ultra LLM', 'M6 lokales LLM', 'MacBook Air M5 lokales LLM', 'einheitlicher Speicher vs VRAM'],
-    leadAnswerBlock: '**Apple Silicon hat keine getrennte VRAM-Grenze: Das Modell nutzt den einheitlichen Speicher abzüglich der 8 GB, die macOS braucht, bei Macs von 16 GB (Mac mini M6) bis 512 GB (Mac Studio M5 Ultra). Geschätzte Geschwindigkeit: 9–12 tok/s bei 32B-Modellen auf dem M5 Pro (64 GB) und 9–11 tok/s bei 70B-Modellen auf dem M5 Max (128 GB).**',
+    leadAnswerBlock: '**Apple Silicon hat keine getrennte VRAM-Grenze: Das Modell nutzt den einheitlichen Speicher abzüglich der 8 GB, die macOS braucht (das Standard-GPU-Limit liegt niedriger, lässt sich aber anheben), bei Macs von 16 GB (Mac mini M6) bis 512 GB (Mac Studio M5 Ultra). Geschätzte Geschwindigkeit: 9–12 tok/s bei 32B-Modellen auf dem M5 Pro (64 GB) und 9–11 tok/s bei 70B-Modellen auf dem M5 Max (128 GB).**',
     quickAnswerTop: {
       de: {
         question: 'Welchen Apple-Silicon-Mac sollte ich 2026 für lokale LLMs kaufen?',
@@ -1318,10 +1318,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Apples Refresh vom 25.8.2026 (seit 22.9. erhältlich) brachte den M6 in den Mac mini (899 $ mit 16 GB, bis 32 GB) und M5 Max/M5 Ultra (1,2 TB/s, bis 512 GB) in den Mac Studio; Apple M5 Pro (64 GB) läuft mit 8B-Modellen bei 38–50 Tok/s (Schätzung) und 32B bei 9–12 Tok/s (Schätzung), M5 Max (128 GB) mit 70B bei 9–11 Tok/s (Schätzung) — ohne VRAM-Grenzen dank Unified Memory.' },
-          { type: 'plain-terms', text: 'Unified Memory bedeutet: CPU, GPU und KI-Engine teilen denselben Speicher. Ein Mac mit 128 GB kann etwa 120 GB (128 GB abzüglich der 8 GB für macOS) für ein Modell nutzen, anders als eine GPU, die auf ihren VRAM begrenzt ist (max. 24 GB beim RTX 4090). Deshalb können Macs 70B-Modelle in 4 Bit ausführen, die keine einzelne Consumer-GPU von NVIDIA vollständig im VRAM halten kann.' },
+          { type: 'plain-terms', text: 'Unified Memory bedeutet: CPU, GPU und KI-Engine teilen denselben Speicher. Ein Mac mit 128 GB kann etwa 120 GB (128 GB abzüglich der 8 GB für macOS) für ein Modell nutzen, sobald das standardmäßige GPU-Speicherlimit von macOS angehoben ist, anders als eine GPU, die auf ihren VRAM begrenzt ist (max. 24 GB beim RTX 4090). Deshalb können Macs 70B-Modelle in 4 Bit ausführen, die keine einzelne Consumer-GPU von NVIDIA vollständig im VRAM halten kann.' },
         ],
         items: [
-          'Apple Silicon eliminiert VRAM-Grenzen — der einheitliche Speicher, von 16 GB (Mac mini M6, Basis) bis 512 GB (Mac Studio M5 Ultra, Spitzenkonfiguration), wird von macOS und dem Modell gemeinsam genutzt; rechnen Sie etwa 8 GB für macOS ab. RTX 4090 hat eine harte 24 GB-Grenze.',
+          'Apple Silicon eliminiert VRAM-Grenzen — der einheitliche Speicher, von 16 GB (Mac mini M6, Basis) bis 512 GB (Mac Studio M5 Ultra, Spitzenkonfiguration), wird von macOS und dem Modell gemeinsam genutzt; rechnen Sie etwa 8 GB für macOS ab (standardmäßig begrenzt macOS den GPU-Speicher noch darunter; das Limit lässt sich anheben). RTX 4090 hat eine harte 24 GB-Grenze.',
           'M5 Pro (64 GB) erzeugt 32B-Modelle bei 9–12 Token/Sekunde (Schätzung). M5 Max (128 GB) erzeugt 70B-Modelle bei 9–11 tok/s (Schätzung). Beide (MacBook, Mac mini, Mac Studio M5 Max) bei 20–100 W Stromverbrauch gegenüber 300–450 W für Desktop-GPUs.',
           'Metal-GPU-Beschleunigung funktioniert automatisch in Ollama, MLX und llama.cpp. Keine Treiber-Abstimmung erforderlich.',
           'Speicherbandbreite (Mac mini M6 bis 170 GB/s, M5 Pro 307 GB/s, M5 Max 460–614 GB/s, M5 Ultra 1,2 TB/s) ist der Engpass, nicht GPU-Kernzahl. M5 Pro liefert etwa 1/3 der RTX-4090-Geschwindigkeit basierend auf reiner Bandbreite.',
@@ -1345,11 +1345,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-apple-silicon',
         title: 'Warum Apple Silicon für lokale LLMs?',
         content: [
-          'Apple Silicon zeichnet sich beim lokalen LLM-Inferencing aus einem Grund aus: einheitlicher Speicher. Wenn Sie einen Mac mit 64 GB RAM kaufen, stehen etwa 56 GB (64 GB abzüglich der 8 GB, die macOS braucht) dem LLM-Modell zur Verfügung. Eine diskrete GPU wie RTX 4090 hat nur 24 GB VRAM (getrennt von Ihrem Arbeitsspeicher) — Modelle größer als 24 GB passen einfach nicht ohne komplexe Multi-GPU-Setups und zusätzliche Hardwarekosten.',
+          'Apple Silicon zeichnet sich beim lokalen LLM-Inferencing aus einem Grund aus: einheitlicher Speicher. Wenn Sie einen Mac mit 64 GB RAM kaufen, stehen etwa 56 GB (64 GB abzüglich der 8 GB, die macOS braucht) dem LLM-Modell zur Verfügung, sobald das standardmäßige GPU-Speicherlimit von macOS angehoben ist (standardmäßig liegt es niedriger). Eine diskrete GPU wie RTX 4090 hat nur 24 GB VRAM (getrennt von Ihrem Arbeitsspeicher) — Modelle größer als 24 GB passen einfach nicht ohne komplexe Multi-GPU-Setups und zusätzliche Hardwarekosten.',
           'Dieser architektonische Unterschied ist transformativ für lokale KI:',
         ],
         items: [
-          'Einheitlicher Speicher: RAM abzüglich etwa 8 GB für macOS verfügbar (insgesamt 16–512 GB je nach Chip). RTX 4090: nur diskreter VRAM (24 GB hartkodiert).',
+          'Einheitlicher Speicher: RAM abzüglich etwa 8 GB für macOS verfügbar (Standard-GPU-Limit niedriger, anhebbar) (insgesamt 16–512 GB je nach Chip). RTX 4090: nur diskreter VRAM (24 GB hartkodiert).',
           'Metal-Beschleunigung: GPU-Inferencing ohne CUDA-Abhängigkeit oder proprietäre Treiber-Updates.',
           'Stromeffizienz: 20–100 W unter Last bei MacBook, Mac mini und Mac Studio M5 Max (der M5 Ultra kann bis 480 W ziehen) versus 300 W+ für Desktop-GPU. Ermöglicht lüfterloses oder fast lautloses Betrieb.',
           'Stille: Das MacBook Air ist lüfterlos; für den Mac mini nennt Apple 5 dBA im Leerlauf.',
@@ -1449,7 +1449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Echte Anwenderszenarien auf Apple Silicon',
         numberedItems: [
           { title: 'Coding-Agent', whyItMatters: 'Llama 3.1 8B auf M5 Pro liefert 38–50 tok/s (Schätzung); die Latenz der Code-Vervollständigung hängt von Modellgröße und Einstellungen ab (von PromptQuorum nicht gemessen). Läuft lautlos im Hintergrund auf MacBook Pro.' },
-          { title: 'RAG-Pipeline', whyItMatters: 'Embedding-Modell + Llama 3.1 8B + ChromaDB passt vollständig in 48GB M5-Pro-Speicher. Keine GPU-Grenzen.' },
+          { title: 'RAG-Pipeline', whyItMatters: 'Embedding-Modell + Llama 3.1 8B + ChromaDB passt vollständig in 64GB M5-Pro-Speicher. Keine GPU-Grenzen.' },
           { title: 'Sprachassistent', whyItMatters: 'Whisper Metal + Ollama Llama + Piper TTS : Die Latenz hängt von Modellgrößen und Einstellungen ab; PromptQuorum hat sie auf M5 Pro nicht gemessen. Leises Mac mini für ein Always-On-Setup geeignet.' },
           { title: 'Multimodal', whyItMatters: 'Whisper + LLaVA 7B Vision + Llama 3.1 8B Reasoning = alle passen in 36GB, gleichzeitige Verarbeitung.' },
           { title: 'Private Schrift', whyItMatters: 'Llama 3.3 70B Q5 auf M5 Max 128GB = hohe Qualität für längere Texte, läuft nach dem Modell-Download offline, keine API-Kosten pro Token, und Ihre Prompts bleiben bei der Inferenz auf dem Gerät. Auf dem neuen Mac Studio M5 Ultra (bis 512GB) werden 120B+-Modelle möglich, wenn Sie mehr Spielraum brauchen.' },
@@ -1473,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erste Schritte: Framework-Überblick',
         items: [
           'Ollama: einfachste Einrichtung, automatische Metal-Erkennung, keine Konfiguration. REST-API inbegriffen. Beste für Anfänger.',
-          'MLX: Apples nationales Framework, in Community-Tests oft schneller als Ollama, Python-Integration, LoRA-Feinabstimmung. Steilere Lernkurve.',
+          'MLX: Apples nativess Framework, in Community-Tests oft schneller als Ollama, Python-Integration, LoRA-Feinabstimmung. Steilere Lernkurve.',
           'llama.cpp: plattformübergreifend, meiste Modellformatunterstützung, Metal-Backend. Beste für Integration in größere Anwendungen.',
         ],
       },
@@ -1539,7 +1539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     primaryTerm: 'Apple Silicon pour LLMs locaux',
     targetKeywords: ['Apple Silicon LLM', 'M5 Pro M5 Max', 'M5 Ultra LLM', 'M6 LLM local', 'MacBook Air M5 LLM local', 'mémoire unifiée vs VRAM'],
-    leadAnswerBlock: '**Apple Silicon n\'a pas de limite de VRAM séparée : le modèle utilise la mémoire unifiée moins les 8 Go dont macOS a besoin, sur des Mac de 16 Go (Mac mini M6) à 512 Go (Mac Studio M5 Ultra). Vitesses estimées : 9–12 tok/s (32B, M5 Pro 64 Go) et 9–11 tok/s (70B, M5 Max 128 Go).**',
+    leadAnswerBlock: '**Apple Silicon n\'a pas de limite de VRAM séparée : le modèle utilise la mémoire unifiée moins les 8 Go dont macOS a besoin (la limite GPU par défaut est plus basse mais peut être relevée), sur des Mac de 16 Go (Mac mini M6) à 512 Go (Mac Studio M5 Ultra). Vitesses estimées : 9–12 tok/s (32B, M5 Pro 64 Go) et 9–11 tok/s (70B, M5 Max 128 Go).**',
     quickAnswerTop: {
       fr: {
         question: 'Quel Mac Apple Silicon dois-je acheter pour les LLMs locaux en 2026 ?',
@@ -1573,10 +1573,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Le renouvellement d\'Apple du 25/8/2026 (en vente depuis le 22/9) a apporté le M6 au Mac mini (899 $ avec 16 Go, jusqu\'à 32 Go) et le M5 Max/M5 Ultra (1.2 TB/s, jusqu\'à 512 Go) au Mac Studio ; l\'Apple M5 Pro (64 Go) fait tourner les modèles 8B à 38–50 tok/s (estimation) et 32B à 9–12 tok/s (estimation), le M5 Max (128 Go) les 70B à 9–11 tok/s (estimation) — sans limite de VRAM grâce à la mémoire unifiée.' },
-          { type: 'plain-terms', text: 'La mémoire unifiée signifie que le CPU, le GPU et le moteur IA partagent le même pool de mémoire. Un Mac avec 128 Go peut utiliser environ 120 Go (128 Go moins les 8 Go de macOS) pour un modèle, contrairement à un GPU limité à sa VRAM (max 24 Go pour la RTX 4090). C\'est pourquoi les Macs peuvent faire tourner des modèles 70B en 4 bits qu\'aucun GPU NVIDIA grand public ne peut contenir à lui seul dans sa VRAM.' },
+          { type: 'plain-terms', text: 'La mémoire unifiée signifie que le CPU, le GPU et le moteur IA partagent le même pool de mémoire. Un Mac avec 128 Go peut utiliser environ 120 Go (128 Go moins les 8 Go de macOS) pour un modèle, une fois relevée la limite de mémoire GPU par défaut de macOS, contrairement à un GPU limité à sa VRAM (max 24 Go pour la RTX 4090). C\'est pourquoi les Macs peuvent faire tourner des modèles 70B en 4 bits qu\'aucun GPU NVIDIA grand public ne peut contenir à lui seul dans sa VRAM.' },
         ],
         items: [
-          'Apple Silicon élimine les limites VRAM — la mémoire unifiée, de 16 GB (Mac mini M6 de base) à 512 GB (Mac Studio M5 Ultra, configuration maximale), est partagée entre macOS et le modèle ; déduisez environ 8 GB pour macOS. RTX 4090 est limité à 24 GB VRAM discrets.',
+          'Apple Silicon élimine les limites VRAM — la mémoire unifiée, de 16 GB (Mac mini M6 de base) à 512 GB (Mac Studio M5 Ultra, configuration maximale), est partagée entre macOS et le modèle ; déduisez environ 8 GB pour macOS (par défaut, macOS plafonne la mémoire GPU en dessous, une limite que l\'on peut relever). RTX 4090 est limité à 24 GB VRAM discrets.',
           'M5 Pro (64 GB) exécute les modèles 32B à 9–12 tok/s (estimation). M5 Max (128 GB) exécute les modèles 70B à 9–11 tok/s (estimation). Les deux (MacBook, Mac mini, Mac Studio M5 Max) avec 20–100 W versus 300–450 W pour les GPUs de bureau.',
           'L\'accélération GPU Metal fonctionne automatiquement dans Ollama, MLX et llama.cpp. Aucun réglage de pilote requis.',
           'La bande passante mémoire (Mac mini M6 jusqu\'à 170 GB/s, M5 Pro 307 GB/s, M5 Max 460–614 GB/s, M5 Ultra 1.2 TB/s) est le goulot d\'étranglement, pas le nombre de cœurs GPU.',
@@ -1600,11 +1600,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-apple-silicon',
         title: 'Pourquoi Apple Silicon pour LLMs locaux ?',
         content: [
-          'Apple Silicon excelle à l\'inférence LLM locale pour une raison : mémoire unifiée. Quand vous achetez un Mac avec 64 GB RAM, environ 56 GB (64 GB moins les 8 GB dont macOS a besoin) sont disponibles pour le modèle LLM. Un GPU discret comme RTX 4090 a seulement 24 GB VRAM (séparé de votre RAM système) — les modèles plus grands que 24 GB ne rentrent simplement pas sans configurations multi-GPU complexes.',
+          'Apple Silicon excelle à l\'inférence LLM locale pour une raison : mémoire unifiée. Quand vous achetez un Mac avec 64 GB RAM, environ 56 GB (64 GB moins les 8 GB dont macOS a besoin) sont disponibles pour le modèle LLM une fois relevée la limite de mémoire GPU par défaut de macOS (plus basse par défaut). Un GPU discret comme RTX 4090 a seulement 24 GB VRAM (séparé de votre RAM système) — les modèles plus grands que 24 GB ne rentrent simplement pas sans configurations multi-GPU complexes.',
           'Cette différence architecturale unique est transformatrice :',
         ],
         items: [
-          'Mémoire unifiée : RAM disponible moins environ 8 GB pour macOS (16–512 GB au total selon la puce). RTX 4090 : VRAM discret uniquement (24 GB codé en dur).',
+          'Mémoire unifiée : RAM disponible moins environ 8 GB pour macOS (limite GPU par défaut plus basse, relevable) (16–512 GB au total selon la puce). RTX 4090 : VRAM discret uniquement (24 GB codé en dur).',
           'Accélération Metal : inférence GPU sans dépendance CUDA ni pilotes propriétaires.',
           'Efficacité énergétique : 20–100 W sous charge sur MacBook, Mac mini et Mac Studio M5 Max (le M5 Ultra peut atteindre 480 W) vs 300 W+ pour GPU de bureau. Permet opération sans ventilateur ou presque silencieuse.',
           'Silence : le MacBook Air est sans ventilateur ; Apple indique 5 dBA au repos pour le Mac mini.',
@@ -1704,7 +1704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Scénarios utilisateurs réels sur Apple Silicon',
         numberedItems: [
           { title: 'Agent de codage', whyItMatters: 'Llama 3.1 8B sur M5 Pro livre 38–50 tok/s (estimation); la latence de complétion de code dépend de la taille du modèle et des réglages (non mesurée par PromptQuorum). Fonctionne silencieusement en arrière-plan sur MacBook Pro.' },
-          { title: 'Pipeline RAG', whyItMatters: 'Modèle embedding + Llama 3.1 8B + ChromaDB rentre entièrement mémoire unifiée 48GB M5 Pro. Aucune limite GPU.' },
+          { title: 'Pipeline RAG', whyItMatters: 'Modèle embedding + Llama 3.1 8B + ChromaDB rentre entièrement mémoire unifiée 64GB M5 Pro. Aucune limite GPU.' },
           { title: 'Assistant vocal', whyItMatters: 'Whisper Metal + Ollama Llama + Piper TTS : la latence dépend de la taille des modèles et des réglages ; PromptQuorum ne l\'a pas mesurée sur M5 Pro. Mac mini silencieux, adapté à un setup always-on.' },
           { title: 'Multimodal', whyItMatters: 'Whisper + LLaVA 7B vision + Llama 3.1 8B reasoning = tout rentre 36GB, traitement simultané.' },
           { title: 'Écriture privée', whyItMatters: 'Llama 3.3 70B Q5 sur M5 Max 128GB = haute qualité pour la rédaction longue, fonctionne hors ligne une fois le modèle téléchargé, aucun coût d\'API par token, et vos prompts restent sur l\'appareil pendant l\'inférence. Sur le nouveau Mac Studio M5 Ultra (jusqu\'à 512GB), les modèles 120B+ deviennent possibles si vous voulez plus de marge.' },
@@ -1794,7 +1794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     primaryTerm: 'Apple SiliconのローカルLLM',
     targetKeywords: ['Apple Silicon LLM', 'M5 Pro M5 Max', 'M5 Ultra LLM 消費電力', 'M6 ローカルLLM', 'Mac mini M6 LLM', '統一メモリ vs VRAM'],
-    leadAnswerBlock: '**Apple Siliconには別枠のVRAM制限がなく、モデルは統一メモリからmacOSに必要な8GBを差し引いた分を使えます（16GBのMac mini M6から512GBのMac Studio M5 Ultraまで）。推定速度は、M5 Pro（64GB）で32Bモデルが9～12 tok/s、M5 Max（128GB）で70Bモデルが9～11 tok/sです。**',
+    leadAnswerBlock: '**Apple Siliconには別枠のVRAM制限がなく、モデルは統一メモリからmacOSに必要な8GBを差し引いた分まで使えます（GPUの既定上限はより低いものの引き上げ可能）（16GBのMac mini M6から512GBのMac Studio M5 Ultraまで）。推定速度は、M5 Pro（64GB）で32Bモデルが9～12 tok/s、M5 Max（128GB）で70Bモデルが9～11 tok/sです。**',
     quickAnswerTop: {
       ja: {
         question: '2026年にローカルLLMs用に購入すべきApple SiliconのMacは？',
@@ -1821,10 +1821,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Appleの2026年8月25日の刷新（9月22日から販売）で、Mac miniにM6（899ドル、16GB、最大32GB）、Mac StudioにM5 Max/M5 Ultra（1.2 TB/s、最大512GB）が登場しました。M5 Pro（64 GB）は8Bモデルを38〜50トークン/秒（推定）、32Bを9〜12トークン/秒（推定）で、M5 Max（128 GB）は70Bを9〜11トークン/秒（推定）で実行します。ユニファイドメモリのおかげでVRAM制限はありません。' },
-          { type: 'plain-terms', text: 'ユニファイドメモリとは、CPU・GPU・AIエンジンが同じメモリプールを共有することです。128 GBのMacはmacOS用の8 GBを除く約120 GBをモデルに使えますが、GPUはVRAMの上限（RTX 4090で最大24 GB）に制限されます。そのため、Macは一般向けNVIDIA GPU 1枚のVRAMには収まらない4ビット量子化の70Bモデルを実行できます。' },
+          { type: 'plain-terms', text: 'ユニファイドメモリとは、CPU・GPU・AIエンジンが同じメモリプールを共有することです。128 GBのMacはmacOS用の8 GBを除く約120 GBをモデルに使えます（macOSの既定のGPUメモリ上限を引き上げた場合）が、GPUはVRAMの上限（RTX 4090で最大24 GB）に制限されます。そのため、Macは一般向けNVIDIA GPU 1枚のVRAMには収まらない4ビット量子化の70Bモデルを実行できます。' },
         ],
         items: [
-          'Apple SiliconはVRAM制限を排除します。16GB（Mac mini M6の基本構成）から512GB（Mac Studio M5 Ultraの最大構成）まで、統一メモリはmacOSとモデルで共有されるため、macOS用に約8GBを差し引いてください。RTX 4090は24GB離散VRAMが上限です。',
+          'Apple SiliconはVRAM制限を排除します。16GB（Mac mini M6の基本構成）から512GB（Mac Studio M5 Ultraの最大構成）まで、統一メモリはmacOSとモデルで共有されるため、macOS用に約8GBを差し引いてください（macOSは既定でGPUメモリをさらに低い上限に制限しますが、この上限は引き上げ可能です）。RTX 4090は24GB離散VRAMが上限です。',
           'M5 Pro（64GB）は32Bモデルを9～12 tok/s（推定）実行。M5 Max（128GB）は70Bモデルを9～11 tok/s（推定）実行。双方とも（MacBook・Mac mini・Mac Studio M5 Max）20～100W対デスクトップGPU300～450W。',
           'Metal GPU加速はOllama、MLX、llama.cppで自動動作。設定不要。',
           'メモリ帯域幅（Mac mini M6は最大170 GB/s、M5 Pro 307 GB/s、M5 Max 460～614 GB/s、M5 Ultra 1.2 TB/s）がボトルネックであり、GPUコア数ではありません。',
@@ -1848,10 +1848,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-apple-silicon',
         title: 'Apple SiliconがローカルLLMに最適な理由',
         content: [
-          'Apple Siliconはローカル LLM推論で優れている一つの理由：統一メモリ。64GB RAMのMacを購入すると、macOSに必要な8GBを除く約56GBをLLMモデルで利用可能。RTX 4090などの離散GPUは24GB VRAM（システムRAMから分離）を持つ——24GBより大きいモデルは複雑マルチGPUセットアップなしで単に適合しません。',
+          'Apple Siliconはローカル LLM推論で優れている一つの理由：統一メモリ。64GB RAMのMacを購入すると、macOSに必要な8GBを除く約56GBをLLMモデルで利用可能（macOSの既定のGPUメモリ上限はこれより低く、引き上げが必要）。RTX 4090などの離散GPUは24GB VRAM（システムRAMから分離）を持つ——24GBより大きいモデルは複雑マルチGPUセットアップなしで単に適合しません。',
         ],
         items: [
-          '統一メモリ：macOS用の約8GBを除くRAMを利用可能（チップにより合計16～512GB）。RTX 4090：離散VRAMのみ（ハード24GB上限）。',
+          '統一メモリ：macOS用の約8GBを除くRAMを利用可能（GPUの既定上限はより低く、引き上げ可能）（チップにより合計16～512GB）。RTX 4090：離散VRAMのみ（ハード24GB上限）。',
           'Metal加速：CUDA依存性や独自ドライバなしのGPU推論。',
           '電力効率：MacBook・Mac mini・Mac Studio M5 Maxは負荷時20～100W（M5 Ultraは最大480W）で、デスクトップGPUは300W+。ファンレスまたはほぼ無音運用可能。',
           '静寂：MacBook Airはファンレスで、Mac miniはApple公表でアイドル時5 dBAです。',
@@ -1893,7 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'メモリ帯域幅がメモリサイズより重要',
         content: [
           'LLM推論はメモリ帯域幅限定で、計算限定ではない。つまりトークン生成速度は帯域幅と線形スケールし、GPU coresではない。',
-          'M5 Max 614 GB/sが RTX 4090 1,008 GB/s対は、NVIDIAが生帯域で勝つように見える。しかしApple Siliconユーザーはほぼすべてのメモリを利用可能（合計からmacOS用の約8GBを引いた分、離散VRAM制限なし）なので、NVIDIAが24GBに適合できない大きいモデルを読み込める。',
+          'M5 Max 614 GB/sが RTX 4090 1,008 GB/s対は、NVIDIAが生帯域で勝つように見える。しかしApple Siliconユーザーはほぼすべてのメモリを利用可能（合計からmacOS用の約8GBを引いた分まで。macOSの既定のGPUメモリ上限はより低いものの、引き上げ可能）なので、NVIDIAが24GBに適合できない大きいモデルを読み込める。',
         ],
         items: [
           'M5ベース（153.6 GB/s）→ Llama 3.1 8B Q4で~19～25 tok/s（推定）',
@@ -1933,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Apple Siliconでの実ユーザーシナリオ',
         numberedItems: [
           { title: 'コーディング エージェント', whyItMatters: 'M5 ProのLlama 3.1 8Bは38～50 tok/s（推定）。コード補完の遅延はモデルサイズや設定によって異なり、PromptQuorumでは実測していません。MacBook Proで背景で無音実行。' },
-          { title: 'RAG パイプライン', whyItMatters: 'Embedding model + Llama 3.1 8B + ChromaDB完全48GB M5 Pro統一メモリ適合。GPU制限なし。' },
+          { title: 'RAG パイプライン', whyItMatters: 'Embedding model + Llama 3.1 8B + ChromaDB完全64GB M5 Pro統一メモリ適合。GPU制限なし。' },
           { title: 'ボイス アシスタント', whyItMatters: 'Whisper Metal + Ollama Llama + Piper TTS ：遅延はモデルサイズや設定によって異なり、PromptQuorumではM5 Proで実測していません。静かなMac miniがalways-on運用に向いています。' },
           { title: 'マルチモーダル', whyItMatters: 'Whisper + LLaVA 7B vision + Llama 3.1 8B reasoning = 36GB全対応、同時処理。' },
           { title: 'プライベート ライティング', whyItMatters: 'Llama 3.3 70B Q5 on M5 Max 128GB = 長文執筆に十分な高品質、モデルのダウンロード後はオフラインで動作、トークン従量のAPIコストなし、推論中のプロンプトは端末内に留まります。新しいMac Studio M5 Ultra（最大512GB）では、より余裕を求めるユーザー向けに120B+モデルも可能になります。' },
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '899ドル：Mac mini M6（16GB）→ 試用に十分、7～8Bモデル、最大170 GB/s帯域幅、2026年9月22日から販売',
           '899ドル以上：Mac mini M6（32GB、増量は追加料金）→ 13Bまでのモデル',
           'Mac mini M5 Pro（64GB。15コアCPU・512GB構成の2,699ドルから（Daring Fireball、2026年8月25日）。1,699ドルの基本モデルは24GB）→ 最大32Bモデルで9～12 tok/s（推定）',
-          'MacBook Pro M5 Pro（48GB）→ ポータブルAIワークステーション（現在の価格はApple Storeで確認）',
+          'MacBook Pro M5 Pro（64GB）→ ポータブルAIワークステーション（現在の価格はApple Storeで確認）',
           '5,099ドル：Mac Studio M5 Max（128GB）→ 70Bモデルで9～11 tok/s（推定）、always-onサーバー',
           '5,499ドル（96GB）～22,299ドル以上（512GB）：Mac Studio M5 Ultra → 120B+モデルに対応する数少ない民生用ハードウェアの一つ、512GB構成は2026年10月28日から注文可',
           '重要：メモリは購入時に固定され、アップグレードできません。予算と実行したいモデルに合う最大の構成を購入してください。M5 Ultraの512GBオプションだけで15,500ドルが加算されます（[MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)）。価格は米国の定価で、日本では異なる場合があります。',
@@ -2049,7 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     primaryTerm: 'Apple Silicon本地LLM',
     targetKeywords: ['Apple Silicon LLM', 'M5 Pro M5 Max', 'M5 Ultra LLM', 'M6 本地LLM', 'Mac 本地大模型', '统一内存对比VRAM'],
-    leadAnswerBlock: '**Apple Silicon没有独立的VRAM限制，模型可以使用统一内存扣除macOS所需8GB后的部分，机型从16GB（Mac mini M6）到512GB（Mac Studio M5 Ultra）。估算速度：M5 Pro（64GB）运行32B模型约9–12 tok/s，M5 Max（128GB）运行70B模型约9–11 tok/s。**',
+    leadAnswerBlock: '**Apple Silicon没有独立的VRAM限制，模型可以使用统一内存扣除macOS所需8GB后的部分（GPU默认上限更低，但可提高），机型从16GB（Mac mini M6）到512GB（Mac Studio M5 Ultra）。估算速度：M5 Pro（64GB）运行32B模型约9–12 tok/s，M5 Max（128GB）运行70B模型约9–11 tok/s。**',
     quickAnswerTop: {
       zh: {
         question: '2026年应购买哪种Apple Silicon Mac用于本地LLM？',
@@ -2077,10 +2077,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Apple于2026年8月25日的更新（9月22日起发售）为Mac mini带来M6（899美元，16GB，最高32GB），为Mac Studio带来M5 Max/M5 Ultra（1.2 TB/s，最高512GB）；M5 Pro（64 GB）运行8B模型达38–50 tok/s（估算），32B达9–12 tok/s（估算），M5 Max（128 GB）运行70B达9–11 tok/s（估算）——统一内存无VRAM限制。' },
-          { type: 'plain-terms', text: '统一内存意味着CPU、GPU和AI引擎共享同一内存池。128 GB的Mac可将扣除macOS所需8 GB后的约120 GB用于模型，而GPU受限于显存上限（RTX 4090最多24 GB）。因此，Mac可以运行单张消费级NVIDIA GPU显存装不下的4位量化70B模型。' },
+          { type: 'plain-terms', text: '统一内存意味着CPU、GPU和AI引擎共享同一内存池。128 GB的Mac可将扣除macOS所需8 GB后的约120 GB用于模型（需先提高macOS默认的GPU内存上限），而GPU受限于显存上限（RTX 4090最多24 GB）。因此，Mac可以运行单张消费级NVIDIA GPU显存装不下的4位量化70B模型。' },
         ],
         items: [
-          'Apple Silicon消除VRAM限制——从16GB（Mac mini M6基础款）到512GB（Mac Studio M5 Ultra顶配）的统一内存由macOS与模型共享，需扣除macOS所需的约8GB。RTX 4090限制在24GB离散VRAM。',
+          'Apple Silicon消除VRAM限制——从16GB（Mac mini M6基础款）到512GB（Mac Studio M5 Ultra顶配）的统一内存由macOS与模型共享，需扣除macOS所需的约8GB（macOS默认将GPU内存限制得更低，该上限可提高）。RTX 4090限制在24GB离散VRAM。',
           'M5 Pro（64GB）以9-12 tok/s（估算）运行32B模型。M5 Max（128GB）以9-11 tok/s（估算）运行70B模型。两者（MacBook、Mac mini、Mac Studio M5 Max）功耗均为20-100W，台式GPU则为300-450W。',
           'Metal GPU加速在Ollama、MLX、llama.cpp中自动运行。无需配置。',
           '内存带宽（Mac mini M6最高170 GB/s，M5 Pro 307 GB/s，M5 Max 460-614 GB/s，M5 Ultra 1.2 TB/s）是瓶颈，非GPU核心。',
@@ -2104,10 +2104,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-apple-silicon',
         title: 'Apple Silicon为何适合本地LLM',
         content: [
-          'Apple Silicon在本地LLM推理中表现突出，原因很简单：统一内存。当您购买具有64GB RAM的Mac时，扣除macOS所需的8GB后，约56GB可供LLM模型使用。离散GPU（如RTX 4090）拥有24GB VRAM（独立于系统RAM）——大于24GB的模型在不采用复杂多GPU设置的情况下根本无法适配。',
+          'Apple Silicon在本地LLM推理中表现突出，原因很简单：统一内存。当您购买具有64GB RAM的Mac时，扣除macOS所需的8GB后，约56GB可供LLM模型使用（macOS默认的GPU内存上限更低，需提高后才能达到）。离散GPU（如RTX 4090）拥有24GB VRAM（独立于系统RAM）——大于24GB的模型在不采用复杂多GPU设置的情况下根本无法适配。',
         ],
         items: [
-          '统一内存：扣除macOS所需约8GB后的RAM可用（视芯片总计16-512GB）。RTX 4090：仅限离散VRAM（24GB硬限制）。',
+          '统一内存：扣除macOS所需约8GB后的RAM可用（GPU默认上限更低，可提高）（视芯片总计16-512GB）。RTX 4090：仅限离散VRAM（24GB硬限制）。',
           'Metal加速：无CUDA依赖或专有驱动的GPU推理。',
           '功耗效率：MacBook、Mac mini和Mac Studio M5 Max负载时20-100W（M5 Ultra最高可达480W），台式GPU则为300W+。支持无风扇或近乎无声操作。',
           '静音：MacBook Air无风扇；Apple标称Mac mini空闲时为5 dBA。',
@@ -2149,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '内存带宽比内存大小更重要',
         content: [
           'LLM推理受内存带宽限制，而非计算限制。这意味着令牌生成速度与带宽线性扩展，而非GPU核心数。',
-          'M5 Max在614 GB/s对比RTX 4090的1,008 GB/s看起来NVIDIA在原始带宽上赢了。但Apple Silicon用户可使用几乎全部内存（总量减去macOS所需的约8GB，无离散VRAM限制），因此可加载NVIDIA无法适配24GB的更大模型。',
+          'M5 Max在614 GB/s对比RTX 4090的1,008 GB/s看起来NVIDIA在原始带宽上赢了。但Apple Silicon用户可使用几乎全部内存（最多为总量减去macOS所需的约8GB；macOS默认的GPU内存上限更低，但可提高），因此可加载NVIDIA无法适配24GB的更大模型。',
         ],
         items: [
           'M5基础（153.6 GB/s）→ Llama 3.1 8B Q4时~19-25 tok/s（估算）',
@@ -2208,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '真实用户场景',
         numberedItems: [
           { title: '编码代理', whyItMatters: 'M5 Pro上的Llama 3.1 8B约38-50 tok/s（估算）；代码补全延迟取决于模型大小和设置，PromptQuorum未实测。在MacBook Pro后台无声运行。' },
-          { title: 'RAG管道', whyItMatters: '嵌入模型 + Llama 3.1 8B + ChromaDB完全适合48GB M5 Pro统一内存。无GPU限制。' },
+          { title: 'RAG管道', whyItMatters: '嵌入模型 + Llama 3.1 8B + ChromaDB完全适合64GB M5 Pro统一内存。无GPU限制。' },
           { title: '语音助手', whyItMatters: 'Whisper Metal + Ollama Llama + Piper TTS ：延迟取决于模型大小和设置，PromptQuorum未在M5 Pro上实测。安静的Mac mini适合常开设置。' },
           { title: '多模态', whyItMatters: 'Whisper + LLaVA 7B视觉 + Llama 3.1 8B推理 = 全部适合36GB，同时处理。' },
           { title: '私密写作', whyItMatters: 'M5 Max 128GB上的Llama 3.3 70B Q5 = 适合长文写作的高质量，模型下载后可离线运行，无按token计费的API成本，推理时提示词保留在本机。在全新Mac Studio M5 Ultra（最高512GB）上，需要更多余量的用户还可运行120B+模型。' },
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '899美元：Mac mini M6（16GB）→ 适合尝鲜，7-8B模型，带宽最高170 GB/s，2026年9月22日起发售',
           '899美元起：Mac mini M6（32GB，升级需加价）→ 最高13B模型',
           'Mac mini M5 Pro（64GB；15核CPU、512GB版2,699美元起（Daring Fireball，2026年8月25日）；1,699美元基础款为24GB）→ 最多32B模型，9-12 tok/s（估算）',
-          'MacBook Pro M5 Pro（48GB）→ 便携式AI工作站（当前价格请查看Apple Store）',
+          'MacBook Pro M5 Pro（64GB）→ 便携式AI工作站（当前价格请查看Apple Store）',
           '5,099美元：Mac Studio M5 Max（128GB）→ 9-11 tok/s（估算）的70B模型，常开服务器',
           '5,499美元（96GB）至22,299美元起（512GB）：Mac Studio M5 Ultra → 少数支持120B+模型的消费级硬件之一，512GB配置自2026年10月28日起可订购',
           '关键：内存在购买时即固定，无法升级，请按预算和要运行的模型选择最大配置。仅M5 Ultra的512GB选项就加价15,500美元（[MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)）。价格为美国官方标价，其他地区可能不同。',
@@ -2329,7 +2329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Apple Silicon 로컬 LLM',
     targetKeywords: ['Apple Silicon LLM', 'M5 Pro M5 Max 로컬 LLM', 'M5 Ultra LLM', 'M6 로컬 LLM', '맥북 로컬 LLM', '통합 메모리 vs VRAM'],
     ctaText: 'Apple Silicon에서 LLM을 실행 중이십니까? PromptQuorum으로 로컬 M5 모델 출력을 GPT-4, Claude, Gemini 등 22개 클라우드 모델과 한 번에 비교해 보십시오. 로컬 설정이 클라우드 품질과 어디서 일치하고 어디서 부족한지 확인할 수 있습니다.',
-    leadAnswerBlock: '**Apple Silicon에는 별도의 VRAM 한계가 없어 모델이 통합 메모리에서 macOS에 필요한 8GB를 뺀 만큼을 사용할 수 있습니다(16GB Mac mini M6부터 512GB Mac Studio M5 Ultra까지). 추정 속도는 M5 Pro(64GB)에서 32B 모델 9–12 tok/s, M5 Max(128GB)에서 70B 모델 9–11 tok/s입니다.**',
+    leadAnswerBlock: '**Apple Silicon에는 별도의 VRAM 한계가 없어 모델이 통합 메모리에서 macOS에 필요한 8GB를 뺀 만큼을 사용할 수 있습니다(기본 GPU 한도는 더 낮지만 상향 가능)(16GB Mac mini M6부터 512GB Mac Studio M5 Ultra까지). 추정 속도는 M5 Pro(64GB)에서 32B 모델 9–12 tok/s, M5 Max(128GB)에서 70B 모델 9–11 tok/s입니다.**',
     quickAnswerTop: {
       ko: {
         question: '2026년 로컬 LLM용으로 어떤 Apple Silicon Mac을 구매해야 합니까?',
@@ -2363,10 +2363,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Apple의 2026년 8월 25일 개편(9월 22일부터 판매)으로 Mac mini에 M6($899, 16GB, 최대 32GB)가, Mac Studio에 M5 Max/M5 Ultra(1.2 TB/s, 최대 512GB)가 도입되었습니다. M5 Pro(64 GB)는 8B 모델을 38–50 tok/s (추정), 32B를 9–12 tok/s (추정)로, M5 Max(128 GB)는 70B를 9–11 tok/s (추정)로 실행하며 통합 메모리 덕분에 VRAM 제한이 없습니다.' },
-          { type: 'plain-terms', text: '통합 메모리는 CPU, GPU, AI 엔진이 동일한 메모리 풀을 공유한다는 의미입니다. 128 GB Mac은 macOS용 8 GB를 뺀 약 120 GB를 모델에 사용할 수 있지만, GPU는 VRAM 한도(RTX 4090 기준 최대 24 GB)에 제한됩니다. 그래서 Mac은 소비자용 NVIDIA GPU 한 장의 VRAM에는 담을 수 없는 4비트 양자화 70B 모델을 실행할 수 있습니다.' },
+          { type: 'plain-terms', text: '통합 메모리는 CPU, GPU, AI 엔진이 동일한 메모리 풀을 공유한다는 의미입니다. 128 GB Mac은 macOS용 8 GB를 뺀 약 120 GB를 모델에 사용할 수 있지만(macOS 기본 GPU 메모리 한도를 상향한 경우), GPU는 VRAM 한도(RTX 4090 기준 최대 24 GB)에 제한됩니다. 그래서 Mac은 소비자용 NVIDIA GPU 한 장의 VRAM에는 담을 수 없는 4비트 양자화 70B 모델을 실행할 수 있습니다.' },
         ],
         items: [
-          'Apple Silicon은 VRAM 한계를 제거합니다. 16GB(Mac mini M6 기본)부터 512GB(Mac Studio M5 Ultra 최고 구성)까지 통합 메모리는 macOS와 모델이 공유하므로 macOS용 약 8GB를 빼고 계산해야 합니다. RTX 4090은 독립형 VRAM이 24GB에서 최대입니다.',
+          'Apple Silicon은 VRAM 한계를 제거합니다. 16GB(Mac mini M6 기본)부터 512GB(Mac Studio M5 Ultra 최고 구성)까지 통합 메모리는 macOS와 모델이 공유하므로 macOS용 약 8GB를 빼고 계산해야 합니다(macOS는 기본적으로 GPU 메모리를 그보다 낮게 제한하며, 이 한도는 상향할 수 있습니다). RTX 4090은 독립형 VRAM이 24GB에서 최대입니다.',
           'M5 Pro(64GB)는 8B 모델을 38–50 tok/s (추정), 32B 모델을 9–12 tok/s (추정)로 실행합니다. M5 Max(128GB)는 70B 모델을 9–11 tok/s (추정)로 실행합니다.',
           '24/7 LLM 추론의 연간 전기 요금 추정(예시값, $0.15/kWh 기준, 실측 아님): Mac Mini M6에서 $33–46 대 데스크탑 RTX 4090의 $460–590. 약 13배 차이입니다.',
           'Metal GPU 가속은 Ollama, MLX, llama.cpp에서 자동으로 작동합니다. 드라이버 설정이 필요 없습니다.',
@@ -2391,11 +2391,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-apple-silicon',
         title: '로컬 LLM에 Apple Silicon이 좋은 이유',
         content: [
-          'Apple Silicon이 로컬 LLM 추론에서 뛰어난 이유는 하나입니다. 바로 통합 메모리입니다. 64GB RAM이 탑재된 Mac을 구매하면 macOS에 필요한 8GB를 뺀 약 56GB를 LLM 모델에 사용할 수 있습니다. RTX 4090 같은 독립형 GPU는 24GB VRAM을 가지며(시스템 RAM과 별도), 24GB보다 큰 모델은 복잡한 멀티 GPU 설정 없이는 단순히 들어가지 않습니다.',
+          'Apple Silicon이 로컬 LLM 추론에서 뛰어난 이유는 하나입니다. 바로 통합 메모리입니다. 64GB RAM이 탑재된 Mac을 구매하면 macOS에 필요한 8GB를 뺀 약 56GB를 LLM 모델에 사용할 수 있습니다(macOS 기본 GPU 메모리 한도는 이보다 낮아 상향해야 합니다). RTX 4090 같은 독립형 GPU는 24GB VRAM을 가지며(시스템 RAM과 별도), 24GB보다 큰 모델은 복잡한 멀티 GPU 설정 없이는 단순히 들어가지 않습니다.',
           '이 단일 아키텍처 차이는 변혁적입니다.',
         ],
         items: [
-          '통합 메모리: macOS용 약 8GB를 뺀 RAM 사용 가능(칩에 따라 총 16GB–512GB). RTX 4090: 독립형 VRAM만 사용(24GB 하드 한계).',
+          '통합 메모리: macOS용 약 8GB를 뺀 RAM 사용 가능(기본 GPU 한도는 더 낮으며 상향 가능)(칩에 따라 총 16GB–512GB). RTX 4090: 독립형 VRAM만 사용(24GB 하드 한계).',
           'Metal 가속: CUDA 의존성이나 독점 드라이버 없이 GPU 추론 가능.',
           '전력 효율: MacBook, Mac mini, Mac Studio M5 Max는 부하 시 20–100W(M5 Ultra는 최대 480W)이며 데스크탑 GPU는 300W 이상입니다. 팬리스 또는 거의 무음 운용이 가능합니다.',
           '정숙성: MacBook Air는 팬리스이며, Mac mini는 Apple 공시 기준 유휴 시 5 dBA입니다.',
@@ -2496,7 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Apple Silicon에서의 실제 사용 시나리오',
         numberedItems: [
           { title: '코딩 에이전트', whyItMatters: 'M5 Pro의 Llama 3.1 8B는 38–50 tok/s (추정)를 제공하며, 코드 완성 지연 시간은 모델 크기와 설정에 따라 다릅니다(PromptQuorum 미측정). MacBook Pro에서 백그라운드로 조용히 실행됩니다.' },
-          { title: 'RAG 파이프라인', whyItMatters: '임베딩 모델 + Llama 3.1 8B + ChromaDB가 M5 Pro의 48GB 통합 메모리에 완전히 맞습니다. GPU 한계가 없습니다.' },
+          { title: 'RAG 파이프라인', whyItMatters: '임베딩 모델 + Llama 3.1 8B + ChromaDB가 M5 Pro의 64GB 통합 메모리에 완전히 맞습니다. GPU 한계가 없습니다.' },
           { title: '음성 비서', whyItMatters: 'Whisper Metal + Ollama Llama + Piper TTS : 지연 시간은 모델 크기와 설정에 따라 다르며, PromptQuorum은 M5 Pro에서 측정하지 않았습니다. 조용한 Mac mini가 상시 가동 설정에 적합합니다.' },
           { title: '멀티모달', whyItMatters: 'Whisper + LLaVA 7B 비전 + Llama 3.1 8B 추론 = 모두 36GB에 맞으며 동시 처리가 가능합니다.' },
           { title: '개인 문서 작성', whyItMatters: 'M5 Max 128GB의 Llama 3.3 70B Q5 = 장문 작성에 충분한 고품질, 모델 다운로드 후 오프라인 실행 가능, 토큰당 API 비용 없음, 추론 중 프롬프트는 기기에 머뭅니다. 새로운 Mac Studio M5 Ultra(최대 512GB)에서는 더 여유가 필요한 사용자를 위해 120B 이상의 모델도 가능해집니다.' },
@@ -2514,7 +2514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '필요 사항': '로컬 LLM 체험만', '구매할 Mac': 'Mac Mini M6', '메모리': '16GB', '대략적인 가격': '$899' },
           { '필요 사항': '7–13B 모델 일상 사용', '구매할 Mac': 'Mac Mini M6', '메모리': '32GB', '대략적인 가격': '$899+ (32GB는 추가 비용)' },
           { '필요 사항': '13–32B 모델, 조용한 서버', '구매할 Mac': 'Mac Mini M5 Pro', '메모리': '64GB', '대략적인 가격': '$2,699' },
-          { '필요 사항': '휴대용 AI 워크스테이션', '구매할 Mac': 'MacBook Pro M5 Pro', '메모리': '48GB', '대략적인 가격': 'Apple Store 확인' },
+          { '필요 사항': '휴대용 AI 워크스테이션', '구매할 Mac': 'MacBook Pro M5 Pro', '메모리': '64GB', '대략적인 가격': 'Apple Store 확인' },
           { '필요 사항': '70B 모델, 최고 품질', '구매할 Mac': 'Mac Studio M5 Max', '메모리': '128GB', '대략적인 가격': '$5,099' },
           { '필요 사항': '멀티 모델 스택 (비전 + LLM + TTS)', '구매할 Mac': 'Mac Studio M5 Max', '메모리': '128GB', '대략적인 가격': '$5,099' },
           { '필요 사항': '120B 이상 모델, 최대 메모리', '구매할 Mac': 'Mac Studio M5 Ultra', '메모리': '최대 512GB', '대략적인 가격': '$5,499 (96GB) ~ $22,299+ (512GB)' },

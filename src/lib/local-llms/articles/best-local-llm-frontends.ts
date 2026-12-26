@@ -27,7 +27,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       seoTitle: 'Best Local LLM Frontends & Chat UIs 2026: 8 Compared',
       intro: `A frontend is the chat interface for your local LLM -- Ollama or LM Studio runs the model, but a frontend provides the polished UI. Ollama itself now ships a basic desktop chat app for macOS and Windows, so a separate frontend mainly adds RAG, multi-user access, mobile apps, or coding tools. Open WebUI has the most features (RAG, multimodal, multi-user) and ${st.en('open-webui')} GitHub stars, Enchanted UI is a native macOS/iOS/visionOS app, and Jan AI handles offline desktop use across Windows, macOS, and Linux. This guide compares 8 frontends by features, setup time, license, and use case.`,
       metaDescription: `Compare 8 local LLM frontends and chat UIs for Ollama: Open WebUI (${st.en('open-webui', 'k')} stars, RAG), Enchanted UI, Jan AI, lightweight picks. GUI, Linux, licenses, setup.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-en.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       next_refresh_due: '2027-06-12',
@@ -53,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: 'Sources', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `The slide deck below covers 8 local LLM frontends -- Open WebUI (${st.en('open-webui')} stars, RAG), the Ollama desktop app, Enchanted UI (native Apple app), Jan AI (desktop), Continue.dev (code) -- with feature comparison table, license notes, setup guide, regional compliance context (EU/GDPR, Japan, China), and 5 common mistakes. Download the PDF as a Local LLM Frontend reference card.`,
+      gammaDescription: `The slide deck below covers 8 local LLM frontends -- Open WebUI (${st.en('open-webui')} stars, RAG), the Ollama desktop app, Enchanted UI (native Apple app), Jan AI (desktop), Continue.dev (code, discontinued) -- with feature comparison table, license notes, setup guide, regional compliance context (EU/GDPR, Japan, China), and 5 common mistakes. Download the PDF as a Local LLM Frontend reference card.`,
       quickAnswerTop: {
         en: {
           question: 'What is the best frontend for running local LLMs in 2026?',
@@ -192,8 +191,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Top 8 Local LLM Frontends: Feature Comparison',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-en.webp',
-          imageCaption: 'Choose your local LLM frontend by use case -- all options connect to the same Ollama API.',
           rows: [
             { 'Frontend': 'Open WebUI', 'Type': 'Web app (Docker/pip)', 'Best For': 'Feature-rich, RAG, teams', 'Setup Time': '5 min (with Docker)', 'RAM Required': '12 GB+', 'Open Source': 'Source-available (branding clause)' },
             { 'Frontend': 'Ollama desktop app', 'Type': 'Native app (macOS/Windows)', 'Best For': 'Basic chat, nothing extra to install', 'Setup Time': '~2 min', 'RAM Required': '8 GB+', 'Open Source': 'Yes (MIT repo)' },
@@ -413,7 +410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Best Local RAG Tools](/local-llms/best-local-rag-tools) -- Deep dive into Open WebUI RAG and other document-based LLM tools.',
             '[Cherry Studio Review](/local-llms/cherry-studio-ai-desktop-client) -- Free multi-provider desktop client with built-in knowledge bases and MCP support.',
             '[Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) -- How to use the API directly from code.',
-            '[Local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor) -- Setup Continue.dev and VS Code integrations.',
+            '[Local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor) -- VS Code integrations.',
             `[Local LLM Software Directory](/directory) -- ${TOTAL_APP_COUNT} tools across runtimes, desktop apps, RAG, coding, and agents, each with description, licence, and link.`,
             '[Hollama](/power-local-llm/hollama-review) — Small open-source chat interface for Ollama and OpenAI-compatible servers, in the browser, as a desktop app or in Docker.',
             '[Ollama Client](/power-local-llm/ollama-client-review) — Free MIT browser extension for Chrome, Edge, Brave and Firefox that chats with local models from Ollama, LM Studio or llama.cpp, with files, RAG and optional web search.',
@@ -564,7 +561,6 @@ schema: {
       seoTitle: 'Lokale LLM-Frontends 2026: 8 Ollama-Frontends im Vergleich',
       intro: `Ein Frontend ist die Chat-Oberfläche für Ihr lokales LLM -- Ollama oder LM Studio führt das Modell aus, das Frontend liefert die komfortable Benutzeroberfläche. Ollama selbst enthält inzwischen eine einfache Desktop-Chat-App für macOS und Windows; ein separates Frontend bringt daher vor allem RAG, Mehrbenutzerzugriff, mobile Apps oder Coding-Werkzeuge. Open WebUI bietet die meisten Funktionen (RAG, multimodal, Mehrbenutzerbetrieb) und über ${st.de('open-webui', 'bare')} GitHub-Sterne, Enchanted UI ist eine native macOS/iOS/visionOS-App, und Jan AI deckt den Offline-Desktop-Einsatz unter Windows, macOS und Linux ab. Dieser Leitfaden vergleicht 8 Frontends nach Funktionen, Einrichtungszeit, Lizenz und Anwendungsfall.`,
       metaDescription: `8 Ollama-Frontends im Vergleich: Open WebUI (${st.de('open-webui')} Sterne, RAG), Ollama-Desktop-App, Enchanted UI (Apple-App), Jan AI (offline). Lizenzen, Setup.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-de.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**Ein Frontend ist die Chat-Oberfläche für Ihr lokales LLM -- Ollama oder LM Studio führt das Modell aus, das Frontend liefert die komfortable Benutzeroberfläche. Ollama selbst enthält inzwischen eine einfache Desktop-Chat-App für macOS und Windows; ein separates Frontend bringt daher vor allem RAG, Mehrbenutzerzugriff, mobile Apps oder Coding-Werkzeuge. Open WebUI bietet die meisten Funktionen (RAG, multimodal, Mehrbenutzerbetrieb) und über ${st.de('open-webui', 'bare')} GitHub-Sterne, Enchanted UI ist eine native macOS/iOS/visionOS-App, und Jan AI deckt den Offline-Desktop-Einsatz unter Windows, macOS und Linux ab.**`,
@@ -588,7 +584,7 @@ schema: {
         { label: 'Quellen', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `Die Folien unten behandeln 8 lokale LLM-Frontends -- Open WebUI (${st.de('open-webui')} Sterne, RAG), die Ollama-Desktop-App, Enchanted UI (native Apple-App), Jan AI (Desktop), Continue.dev (Code) -- mit Funktionsvergleichstabelle, Lizenzhinweisen, Einrichtungsanleitung, regionalem Compliance-Kontext (DSGVO, BSI, Japan, China) und 5 häufigen Fehlern. Laden Sie das PDF als Referenzkarte für lokale LLM-Frontends herunter.`,
+      gammaDescription: `Die Folien unten behandeln 8 lokale LLM-Frontends -- Open WebUI (${st.de('open-webui')} Sterne, RAG), die Ollama-Desktop-App, Enchanted UI (native Apple-App), Jan AI (Desktop), Continue.dev (Code, eingestellt) -- mit Funktionsvergleichstabelle, Lizenzhinweisen, Einrichtungsanleitung, regionalem Compliance-Kontext (DSGVO, BSI, Japan, China) und 5 häufigen Fehlern. Laden Sie das PDF als Referenzkarte für lokale LLM-Frontends herunter.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -608,8 +604,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Top 8 lokale LLM-Frontends: Funktionsvergleich',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-de.webp',
-          imageCaption: 'Wählen Sie Ihr lokales LLM-Frontend nach Anwendungsfall -- alle Optionen nutzen dieselbe Ollama-API.',
           rows: [
             { 'Frontend': 'Open WebUI', 'Typ': 'Web-App (Docker/pip)', 'Beste Wahl für': 'Funktionsreich, RAG, Teams', 'Einrichtungszeit': '5 Min. (mit Docker)', 'RAM erforderlich': '12 GB+', 'Open Source': 'Source-available (Branding-Klausel)' },
             { 'Frontend': 'Ollama-Desktop-App', 'Typ': 'Native App (macOS/Windows)', 'Beste Wahl für': 'Einfacher Chat, nichts extra zu installieren', 'Einrichtungszeit': '~2 Min.', 'RAM erforderlich': '8 GB+', 'Open Source': 'Ja (MIT-Repo)' },
@@ -837,7 +831,7 @@ schema: {
             '[Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools) -- Vertiefung zu Open WebUI RAG und anderen dokumentbasierten LLM-Tools.',
             '[Cherry-Studio-Testbericht](/de/local-llms/cherry-studio-ai-desktop-client) -- Kostenloser Desktop-Client für mehrere Anbieter mit eingebauten Wissensdatenbanken und MCP-Unterstützung.',
             '[Lokale LLMs mit OpenAI-kompatibler API](/de/local-llms/local-llm-openai-compatible-api) -- Die API direkt aus Code verwenden.',
-            '[Lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor) -- Continue.dev und VS-Code-Integrationen einrichten.',
+            '[Lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor) -- VS-Code-Integrationen einrichten.',
             `[Verzeichnis lokaler LLM-Software](/de/directory) -- ${TOTAL_APP_COUNT} Tools für Runtimes, Desktop-Apps, RAG, Coding und Agenten, jeweils mit Beschreibung, Lizenz und Link.`,
             '[Hollama](/de/power-local-llm/hollama-review) — Kleine quelloffene Chat-Oberfläche für Ollama und OpenAI-kompatible Server: im Browser, als Desktop-App oder in Docker.',
             '[Ollama Client](/de/power-local-llm/ollama-client-review) — Kostenlose MIT-Browser-Erweiterung für Chrome, Edge, Brave und Firefox, die mit lokalen Modellen von Ollama, LM Studio oder llama.cpp chattet, mit Dateien, RAG und optionaler Websuche.',
@@ -1001,7 +995,6 @@ schema: {
       seoTitle: 'Meilleures interfaces Ollama et LLM locaux 2026 : 8 outils',
       intro: `Un frontend est l\'interface de chat de votre LLM local : Ollama ou LM Studio exécute le modèle, le frontend fournit l\'interface soignée. Ollama propose désormais lui-même une application de chat de base pour macOS et Windows ; un frontend séparé apporte donc surtout le RAG, l\'accès multi-utilisateurs, des applications mobiles ou des outils de programmation. Open WebUI offre le plus de fonctionnalités (RAG, multimodal, multi-utilisateurs) et compte plus de ${st.fr('open-webui', 'bare')} étoiles GitHub, Enchanted UI est une application native macOS/iOS/visionOS, et Jan AI couvre l\'usage hors ligne sur Windows, macOS et Linux. Ce guide compare 8 interfaces selon les fonctionnalités, le temps de configuration, la licence et le cas d\'usage.`,
       metaDescription: `Comparez 8 interfaces pour Ollama : Open WebUI (${st.fr('open-webui', 'k')} étoiles, RAG), app de bureau Ollama, Enchanted UI (Apple), Jan AI (hors ligne). Licences et guide.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-fr.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**Un frontend est l\'interface de chat de votre LLM local : Ollama ou LM Studio exécute le modèle, le frontend fournit l\'interface soignée. Ollama propose désormais lui-même une application de chat de base pour macOS et Windows ; un frontend séparé apporte donc surtout le RAG, l\'accès multi-utilisateurs, des applications mobiles ou des outils de programmation. Open WebUI offre le plus de fonctionnalités (RAG, multimodal, multi-utilisateurs) et compte plus de ${st.fr('open-webui', 'bare')} étoiles GitHub, Enchanted UI est une application native macOS/iOS/visionOS, et Jan AI couvre l\'usage hors ligne sur Windows, macOS et Linux.**`,
@@ -1025,7 +1018,7 @@ schema: {
         { label: 'Sources', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `La présentation ci-dessous couvre 8 interfaces LLM locales -- Open WebUI (${st.fr('open-webui')} étoiles, RAG), l\'app de bureau Ollama, Enchanted UI (app native Apple), Jan AI (bureau), Continue.dev (code) -- avec tableau comparatif, notes sur les licences, guide de configuration, contexte réglementaire régional (UE/RGPD, Japon, Chine) et 5 erreurs courantes. Téléchargez le PDF comme fiche de référence sur les interfaces LLM locales.`,
+      gammaDescription: `La présentation ci-dessous couvre 8 interfaces LLM locales -- Open WebUI (${st.fr('open-webui')} étoiles, RAG), l\'app de bureau Ollama, Enchanted UI (app native Apple), Jan AI (bureau), Continue.dev (code, abandonné) -- avec tableau comparatif, notes sur les licences, guide de configuration, contexte réglementaire régional (UE/RGPD, Japon, Chine) et 5 erreurs courantes. Téléchargez le PDF comme fiche de référence sur les interfaces LLM locales.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -1045,8 +1038,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Top 8 des interfaces LLM locales : comparaison des fonctionnalités',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-fr.webp',
-          imageCaption: 'Choisissez votre interface LLM locale selon l\'usage -- toutes se connectent à la même API Ollama.',
           rows: [
             { 'Interface': 'Open WebUI', 'Type': 'App web (Docker/pip)', 'Idéal pour': 'Riche en fonctions, RAG, équipes', 'Mise en route': '5 min (avec Docker)', 'RAM requise': '12 Go+', 'Open source': 'Source disponible (clause de marque)' },
             { 'Interface': 'App de bureau Ollama', 'Type': 'App native (macOS/Windows)', 'Idéal pour': 'Chat de base, rien à installer en plus', 'Mise en route': '~2 min', 'RAM requise': '8 Go+', 'Open source': 'Oui (dépôt MIT)' },
@@ -1266,7 +1257,7 @@ schema: {
             '[Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) -- Analyse approfondie du RAG d\'Open WebUI et d\'autres outils LLM basés sur les documents.',
             '[Avis sur Cherry Studio](/fr/local-llms/cherry-studio-ai-desktop-client) -- Client de bureau multi-fournisseurs gratuit avec bases de connaissances intégrées et support MCP.',
             '[API locale compatible OpenAI pour LLM](/fr/local-llms/local-llm-openai-compatible-api) -- Comment utiliser l\'API directement depuis le code.',
-            '[LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) -- Configurer Continue.dev et les intégrations VS Code.',
+            '[LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) -- Les intégrations VS Code.',
             `[Annuaire des logiciels LLM locaux](/fr/directory) -- ${TOTAL_APP_COUNT} outils couvrant moteurs d'exécution, applications de bureau, RAG, programmation et agents, chacun avec description, licence et lien.`,
             '[Hollama](/fr/power-local-llm/hollama-review) — Petite interface de discussion open source pour Ollama et les serveurs compatibles OpenAI : navigateur, application de bureau ou Docker.',
             '[Ollama Client](/fr/power-local-llm/ollama-client-review) — Extension de navigateur MIT gratuite pour Chrome, Edge, Brave et Firefox qui discute avec des modèles locaux d’Ollama, LM Studio ou llama.cpp, avec fichiers, RAG et recherche web facultative.',
@@ -1420,7 +1411,6 @@ schema: {
       seoTitle: 'ローカルLLMフロントエンド2026：Ollama対応8種を比較',
       intro: `フロントエンドはローカルLLM用のチャットUIです。モデルを動かすのはOllamaやLM Studioで、フロントエンドは使いやすい画面を提供します。Ollama自体もmacOSとWindows向けに基本的なデスクトップチャットアプリを提供しているため、別途フロントエンドを入れる主な理由は、RAG、マルチユーザー対応、モバイルアプリ、コーディング支援のいずれかです。Open WebUIは機能が最も多く（RAG、マルチモーダル、マルチユーザー）、GitHubスターは${st.ja('open-webui', 'bare')}以上。Enchanted UIはmacOS/iOS/visionOSのネイティブアプリ、Jan AIはWindows・macOS・Linuxでのオフライン利用に向いています。本ガイドでは8つのフロントエンドを、機能・セットアップ時間・ライセンス・用途で比較します。`,
       metaDescription: `Ollama対応フロントエンド8種を比較：Open WebUI（${st.ja('open-webui', 'k')}スター・RAG）、Ollamaデスクトップアプリ、Enchanted UI（Apple向け）、Jan AI（オフライン）。ライセンスも解説。`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-ja.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**フロントエンドはローカルLLM用のチャットUIです。モデルを動かすのはOllamaやLM Studioで、フロントエンドは使いやすい画面を提供します。Ollama自体もmacOSとWindows向けに基本的なデスクトップチャットアプリを提供しているため、別途フロントエンドを入れる主な理由は、RAG、マルチユーザー対応、モバイルアプリ、コーディング支援のいずれかです。Open WebUIは機能が最も多く（RAG、マルチモーダル、マルチユーザー）、GitHubスターは${st.ja('open-webui', 'bare')}以上。Enchanted UIはmacOS/iOS/visionOSのネイティブアプリ、Jan AIはWindows・macOS・Linuxでのオフライン利用に向いています。**`,
@@ -1444,7 +1434,7 @@ schema: {
         { label: '出典', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `このスライドデッキは8つのローカルLLMフロントエンドを取り上げます -- Open WebUI（${st.ja('open-webui')}スター、RAG）、Ollamaデスクトップアプリ、Enchanted UI（Apple向けネイティブアプリ）、Jan AI（デスクトップ）、Continue.dev（コード）-- 機能比較表、ライセンスの注意点、セットアップガイド、地域別コンプライアンスの背景（日本・METI）、5つのよくある間違いを含みます。ローカルLLMフロントエンドのリファレンスカードとしてPDFをダウンロードできます。`,
+      gammaDescription: `このスライドデッキは8つのローカルLLMフロントエンドを取り上げます -- Open WebUI（${st.ja('open-webui')}スター、RAG）、Ollamaデスクトップアプリ、Enchanted UI（Apple向けネイティブアプリ）、Jan AI（デスクトップ）、Continue.dev（コード、開発終了）-- 機能比較表、ライセンスの注意点、セットアップガイド、地域別コンプライアンスの背景（日本・METI）、5つのよくある間違いを含みます。ローカルLLMフロントエンドのリファレンスカードとしてPDFをダウンロードできます。`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -1464,8 +1454,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'ローカルLLMフロントエンド8選：機能比較',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-ja.webp',
-          imageCaption: '用途でローカルLLMフロントエンドを選びましょう -- どの選択肢も同じOllama APIに接続します。',
           rows: [
             { 'フロントエンド': 'Open WebUI', 'タイプ': 'Webアプリ（Docker/pip）', '最適な用途': '多機能・RAG・チーム向け', 'セットアップ時間': '5分（Docker使用時）', '必要RAM': '12 GB以上', 'オープンソース': 'ソース公開（ブランディング条項）' },
             { 'フロントエンド': 'Ollamaデスクトップアプリ', 'タイプ': 'ネイティブアプリ（macOS/Windows）', '最適な用途': '基本チャット（追加インストール不要）', 'セットアップ時間': '約2分', '必要RAM': '8 GB以上', 'オープンソース': 'はい（MITのリポジトリ）' },
@@ -1682,7 +1670,7 @@ schema: {
             '[ベストローカルRAGツール](/ja/local-llms/best-local-rag-tools) -- Open WebUIのRAGとその他のドキュメントベースLLMツールの詳細。',
             '[Cherry Studioレビュー](/ja/local-llms/cherry-studio-ai-desktop-client) -- 内蔵ナレッジベースとMCPに対応した、無料のマルチプロバイダー対応デスクトップクライアント。',
             '[ローカルLLMのOpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) -- コードからAPIを直接使う方法。',
-            '[VS CodeとCursorで使うローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor) -- Continue.devとVS Code連携のセットアップ。',
+            '[VS CodeとCursorで使うローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor) -- VS Code連携のセットアップ。',
             `[ローカルLLMソフトウェアディレクトリ](/ja/directory) -- ランタイム、デスクトップアプリ、RAG、コーディング、エージェントにわたる${TOTAL_APP_COUNT}のツールを、説明・ライセンス・リンク付きで掲載。`,
             '[Hollama](/ja/power-local-llm/hollama-review) — OllamaとOpenAI互換サーバー向けの小さなオープンソースのチャット画面。ブラウザ、デスクトップアプリ、Dockerで利用可能。',
             '[Ollama Client](/ja/power-local-llm/ollama-client-review) — Chrome、Edge、Brave、Firefox向けの無料MIT拡張機能。Ollama・LM Studio・llama.cppのローカルモデルとチャットし、ファイル、RAG、任意のウェブ検索に対応。',
@@ -1836,7 +1824,6 @@ schema: {
       seoTitle: '2026年Ollama与本地LLM前端对比：8款工具',
       intro: `前端是本地LLM的聊天界面——由Ollama或LM Studio运行模型，前端则提供精致的UI。Ollama自身现已为macOS和Windows提供基础的桌面聊天应用，因此单独的前端主要增加RAG、多用户访问、移动应用或编程工具。Open WebUI功能最丰富（RAG、多模态、多用户），拥有${st.zh('open-webui')} GitHub星；Enchanted UI是macOS/iOS/visionOS原生应用；Jan AI支持Windows、macOS和Linux上的离线桌面使用。本指南按功能、设置时间、许可证和使用场景比较8个前端。`,
       metaDescription: `8款Ollama前端对比：Open WebUI（${st.zh('open-webui', 'k')}星、RAG）、Ollama桌面应用、Enchanted UI（Apple原生）、Jan AI（离线），含许可证与设置指南。`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-zh.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**前端是本地LLM的聊天界面——由Ollama或LM Studio运行模型，前端则提供精致的UI。Ollama自身现已为macOS和Windows提供基础的桌面聊天应用，因此单独的前端主要增加RAG、多用户访问、移动应用或编程工具。Open WebUI功能最丰富（RAG、多模态、多用户），拥有${st.zh('open-webui')} GitHub星；Enchanted UI是macOS/iOS/visionOS原生应用；Jan AI支持Windows、macOS和Linux上的离线桌面使用。**`,
@@ -1860,7 +1847,7 @@ schema: {
         { label: '来源', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `幻灯片对比8个本地LLM前端 -- Open WebUI（${st.zh('open-webui')}星、RAG）、Ollama桌面应用、Enchanted UI（Apple原生应用）、Jan AI（桌面）、Continue.dev（代码）-- 包含功能对比表、许可证说明、设置指南、地域合规背景（中国数据安全法、亚太跨境数据、企业部署）和5个常见错误。下载PDF作为本地LLM前端参考卡。`,
+      gammaDescription: `幻灯片对比8个本地LLM前端 -- Open WebUI（${st.zh('open-webui')}星、RAG）、Ollama桌面应用、Enchanted UI（Apple原生应用）、Jan AI（桌面）、Continue.dev（代码，已停止开发）-- 包含功能对比表、许可证说明、设置指南、地域合规背景（中国数据安全法、亚太跨境数据、企业部署）和5个常见错误。下载PDF作为本地LLM前端参考卡。`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -1880,8 +1867,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: '8大本地LLM前端：功能对比',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-zh.webp',
-          imageCaption: '按使用场景选择本地LLM前端 -- 所有选项都连接到同一个Ollama API。',
           rows: [
             { '前端': 'Open WebUI', '类型': 'Web应用（Docker/pip）', '最适用途': '功能丰富、RAG、团队', '设置时间': '5分钟（含Docker）', '所需RAM': '12 GB+', '开源情况': '源码可见（含品牌条款）' },
             { '前端': 'Ollama桌面应用', '类型': '原生应用（macOS/Windows）', '最适用途': '基础聊天，无需额外安装', '设置时间': '约2分钟', '所需RAM': '8 GB+', '开源情况': '是（MIT仓库）' },
@@ -2100,7 +2085,7 @@ schema: {
             '[最佳本地RAG工具](/zh/local-llms/best-local-rag-tools) -- 深入了解Open WebUI RAG及其他基于文档的LLM工具。',
             '[Cherry Studio评测](/zh/local-llms/cherry-studio-ai-desktop-client) -- 内置知识库和MCP支持的免费多提供商桌面客户端。',
             '[本地LLM的OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) -- 如何在代码中直接使用API。',
-            '[本地LLM与VS Code和Cursor](/zh/local-llms/local-llms-with-vscode-cursor) -- 设置Continue.dev和VS Code集成。',
+            '[本地LLM与VS Code和Cursor](/zh/local-llms/local-llms-with-vscode-cursor) -- VS Code集成。',
             `[本地LLM软件目录](/zh/directory) -- 涵盖运行时、桌面应用、RAG、编程和智能体的${TOTAL_APP_COUNT}款工具，每款均附说明、许可证和链接。`,
             '[Hollama](/zh/power-local-llm/hollama-review) — 面向 Ollama 和 OpenAI 兼容服务的小型开源聊天界面，可在浏览器、桌面应用或 Docker 中使用。',
             '[Ollama Client](/zh/power-local-llm/ollama-client-review) — 适用于 Chrome、Edge、Brave 和 Firefox 的免费 MIT 扩展，可与 Ollama、LM Studio 或 llama.cpp 的本地模型聊天，支持文件、RAG 和可选网页搜索。',
@@ -2255,7 +2240,6 @@ schema: {
       seoTitle: 'Frontends para Ollama y LLMs locales 2026: 8 comparados',
       intro: `Un frontend es la interfaz de chat de tu LLM local: Ollama o LM Studio ejecutan el modelo, pero el frontend proporciona la interfaz visual. Ollama ya incluye una app de chat básica para macOS y Windows, así que un frontend aparte aporta sobre todo RAG, acceso multiusuario, apps móviles o herramientas de programación. Open WebUI tiene más funciones (RAG, multimodal, multiusuario) y más de ${st.es('open-webui', 'bare')} estrellas en GitHub, Enchanted UI es una app nativa de macOS/iOS/visionOS y Jan AI cubre el uso de escritorio sin conexión en Windows, macOS y Linux. Esta guía compara 8 frontends según sus funciones, tiempo de configuración, licencia y caso de uso.`,
       metaDescription: `Compara 8 frontends para Ollama: Open WebUI (${st.es('open-webui', 'k')} estrellas, RAG), app de Ollama, Enchanted UI (app nativa Apple) y Jan AI. Licencias y guía.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-es.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**Un frontend es la interfaz de chat de tu LLM local: Ollama o LM Studio ejecutan el modelo, pero el frontend proporciona la interfaz visual. Ollama ya incluye una app de chat básica para macOS y Windows, así que un frontend aparte aporta sobre todo RAG, acceso multiusuario, apps móviles o herramientas de programación. Open WebUI tiene más funciones (RAG, multimodal, multiusuario) y más de ${st.es('open-webui', 'bare')} estrellas en GitHub, Enchanted UI es una app nativa de macOS/iOS/visionOS y Jan AI cubre el uso de escritorio sin conexión en Windows, macOS y Linux.**`,
@@ -2280,7 +2264,7 @@ schema: {
         { label: 'Fuentes', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `La presentación cubre 8 frontends para LLMs locales -- Open WebUI (más de ${st.es('open-webui', 'bare')} estrellas, RAG), la app de escritorio de Ollama, Enchanted UI (app nativa Apple), Jan AI (escritorio) y Continue.dev (código) -- con tabla comparativa de funciones, notas de licencia, guía de configuración, contexto regional de cumplimiento (UE/RGPD, Japón, China) y 5 errores comunes. Descarga el PDF como tarjeta de referencia de frontends para LLMs locales.`,
+      gammaDescription: `La presentación cubre 8 frontends para LLMs locales -- Open WebUI (más de ${st.es('open-webui', 'bare')} estrellas, RAG), la app de escritorio de Ollama, Enchanted UI (app nativa Apple), Jan AI (escritorio) y Continue.dev (código, descontinuado) -- con tabla comparativa de funciones, notas de licencia, guía de configuración, contexto regional de cumplimiento (UE/RGPD, Japón, China) y 5 errores comunes. Descarga el PDF como tarjeta de referencia de frontends para LLMs locales.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -2300,8 +2284,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Los 8 mejores frontends para LLMs locales: comparativa de funciones',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-es.webp',
-          imageCaption: 'Elige tu frontend para LLM local según el caso de uso: todas las opciones se conectan a la misma API de Ollama.',
           rows: [
             { 'Frontend': 'Open WebUI', 'Tipo': 'App web (Docker/pip)', 'Ideal para': 'Funciones avanzadas, RAG, equipos', 'Tiempo de config.': '5 min (con Docker)', 'RAM necesaria': '12 GB+', 'Código abierto': 'Código visible (cláusula de marca)' },
             { 'Frontend': 'App de escritorio de Ollama', 'Tipo': 'App nativa (macOS/Windows)', 'Ideal para': 'Chat básico, sin instalar nada más', 'Tiempo de config.': '~2 min', 'RAM necesaria': '8 GB+', 'Código abierto': 'Sí (repo MIT)' },
@@ -2521,7 +2503,7 @@ schema: {
             '[Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) -- Análisis detallado del RAG de Open WebUI y otras herramientas de LLM basadas en documentos.',
             '[Reseña de Cherry Studio](/es/local-llms/cherry-studio-ai-desktop-client) -- Cliente de escritorio multiproveedor gratuito con bases de conocimiento integradas y soporte MCP.',
             '[API local compatible con OpenAI para LLMs](/es/local-llms/local-llm-openai-compatible-api) -- Cómo usar la API directamente desde código.',
-            '[LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor) -- Configuración de Continue.dev e integraciones con VS Code.',
+            '[LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor) -- Integraciones con VS Code.',
             `[Directorio de software para LLMs locales](/es/directory) -- ${TOTAL_APP_COUNT} herramientas entre runtimes, apps de escritorio, RAG, programación y agentes, cada una con descripción, licencia y enlace.`,
             '[Hollama](/es/power-local-llm/hollama-review) — Pequeña interfaz de chat de código abierto para Ollama y servidores compatibles con OpenAI: navegador, app de escritorio o Docker.',
             '[Ollama Client](/es/power-local-llm/ollama-client-review) — Extensión de navegador MIT gratuita para Chrome, Edge, Brave y Firefox que chatea con modelos locales de Ollama, LM Studio o llama.cpp, con archivos, RAG y búsqueda web opcional.',
@@ -2676,7 +2658,6 @@ schema: {
       seoTitle: 'أفضل واجهات Ollama وLLM المحلية 2026: مقارنة 8 أدوات',
       intro: `الواجهة هي نافذة الدردشة التي تتعامل بها مع نموذج LLM المحلي -- يشغّل Ollama أو LM Studio النموذج، وتوفّر الواجهة تجربة الاستخدام المصقولة. يأتي Ollama نفسه الآن مع تطبيق دردشة مكتبي أساسي لأنظمة macOS وWindows، لذا تضيف الواجهة المستقلة في الغالب RAG أو الوصول متعدد المستخدمين أو تطبيقات الجوال أو أدوات البرمجة. يملك Open WebUI أكثر الميزات (RAG، متعددة الوسائط، متعددة المستخدمين) وأكثر من ${st.ar('open-webui', 'bare')} نجمة على GitHub، وEnchanted UI تطبيق أصلي لأنظمة macOS وiOS وvisionOS، وJan AI يغطي الاستخدام المكتبي دون اتصال على Windows وmacOS وLinux. يقارن هذا الدليل 8 واجهات حسب الميزات وزمن الإعداد والترخيص وحالة الاستخدام.`,
       metaDescription: `قارن 8 واجهات لـ Ollama: Open WebUI (أكثر من ${st.ar('open-webui', 'bare')} نجمة، RAG)، تطبيق Ollama المكتبي، Enchanted UI، Jan AI (دون اتصال). التراخيص ودليل الإعداد.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-ar.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       next_refresh_due: '2027-06-12',
@@ -2702,7 +2683,7 @@ schema: {
         { label: 'المصادر', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `يغطي العرض التقديمي أدناه 8 واجهات لنماذج LLM المحلية -- Open WebUI (أكثر من ${st.ar('open-webui', 'bare')} نجمة، RAG)، وتطبيق Ollama المكتبي، وEnchanted UI (تطبيق Apple أصلي)، وJan AI (مكتبي)، وContinue.dev (للبرمجة) -- مع جدول مقارنة للميزات، وملاحظات التراخيص، ودليل الإعداد، وسياق الامتثال الإقليمي (الاتحاد الأوروبي/GDPR واليابان والصين)، و5 أخطاء شائعة. حمّل ملف PDF كبطاقة مرجعية لواجهات نماذج LLM المحلية.`,
+      gammaDescription: `يغطي العرض التقديمي أدناه 8 واجهات لنماذج LLM المحلية -- Open WebUI (أكثر من ${st.ar('open-webui', 'bare')} نجمة، RAG)، وتطبيق Ollama المكتبي، وEnchanted UI (تطبيق Apple أصلي)، وJan AI (مكتبي)، وContinue.dev (للبرمجة، توقف تطويره) -- مع جدول مقارنة للميزات، وملاحظات التراخيص، ودليل الإعداد، وسياق الامتثال الإقليمي (الاتحاد الأوروبي/GDPR واليابان والصين)، و5 أخطاء شائعة. حمّل ملف PDF كبطاقة مرجعية لواجهات نماذج LLM المحلية.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -2722,8 +2703,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'أفضل 8 واجهات لنماذج LLM المحلية: مقارنة الميزات',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-ar.webp',
-          imageCaption: 'اختر واجهتك لنموذج LLM المحلي حسب حالة الاستخدام -- تتصل جميع الخيارات بنفس واجهة API من Ollama.',
           rows: [
             { 'الواجهة': 'Open WebUI', 'النوع': 'تطبيق ويب (Docker/pip)', 'الأنسب لـ': 'الميزات الغنية، RAG، الفرق', 'زمن الإعداد': '5 دقائق (مع Docker)', 'الذاكرة المطلوبة': '12 GB+', 'مفتوح المصدر': 'مصدر متاح (بند العلامة التجارية)' },
             { 'الواجهة': 'تطبيق Ollama المكتبي', 'النوع': 'تطبيق أصلي (macOS/Windows)', 'الأنسب لـ': 'دردشة أساسية دون تثبيت إضافي', 'زمن الإعداد': '~2 دقيقة', 'الذاكرة المطلوبة': '8 GB+', 'مفتوح المصدر': 'نعم (مستودع MIT)' },
@@ -2943,7 +2922,7 @@ schema: {
             '[أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) -- تحليل معمّق لـ RAG في Open WebUI وأدوات LLM الأخرى المعتمدة على المستندات.',
             '[مراجعة Cherry Studio](/ar/local-llms/cherry-studio-ai-desktop-client) -- عميل مكتبي مجاني متعدد المزودين مع قواعد معرفة مدمجة ودعم MCP.',
             '[API محلي متوافق مع OpenAI لنماذج LLM](/ar/local-llms/local-llm-openai-compatible-api) -- كيفية استخدام الـ API مباشرة من الكود.',
-            '[نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor) -- إعداد Continue.dev وتكاملات VS Code.',
+            '[نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor) -- تكاملات VS Code.',
             `[دليل برامج LLM المحلية](/ar/directory) -- ${TOTAL_APP_COUNT} أداة عبر بيئات التشغيل والتطبيقات المكتبية وRAG والبرمجة والوكلاء، لكل منها وصف وترخيص ورابط.`,
             '[Hollama](/ar/power-local-llm/hollama-review) — واجهة محادثة صغيرة مفتوحة المصدر لخوادم Ollama والمتوافقة مع OpenAI، في المتصفح أو كتطبيق مكتبي أو عبر Docker.',
             '[Ollama Client](/ar/power-local-llm/ollama-client-review) — إضافة مجانية بترخيص MIT لـ Chrome وEdge وBrave وFirefox تدردش مع نماذج محلية من Ollama أو LM Studio أو llama.cpp مع ملفات وRAG وبحث ويب اختياري.',
@@ -3098,7 +3077,6 @@ schema: {
       seoTitle: 'Melhores frontends Ollama e LLMs locais 2026: 8 comparados',
       intro: `Um frontend é a interface de chat do seu LLM local: o Ollama ou o LM Studio executa o modelo, e o frontend oferece a interface visual. O próprio Ollama agora inclui um app de chat básico para macOS e Windows, então um frontend separado serve principalmente para RAG, acesso multiusuário, apps móveis ou ferramentas de programação. O Open WebUI tem mais recursos (RAG, multimodal, multiusuário) e mais de ${st.pt('open-webui', 'bare')} estrelas no GitHub, o Enchanted UI é um app nativo para macOS/iOS/visionOS e o Jan AI cobre o uso offline no desktop em Windows, macOS e Linux. Este guia compara 8 frontends por recursos, tempo de configuração, licença e caso de uso.`,
       metaDescription: `Compare 8 frontends para Ollama: Open WebUI (${st.pt('open-webui', 'k')} estrelas, RAG), app do Ollama, Enchanted UI (app Apple nativo), Jan AI (offline). Licenças e guia.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-pt.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       next_refresh_due: '2027-06-12',
@@ -3124,7 +3102,7 @@ schema: {
         { label: 'Fontes', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `A apresentação abaixo cobre 8 frontends para LLMs locais -- Open WebUI (mais de ${st.pt('open-webui', 'bare')} estrelas, RAG), o app desktop do Ollama, Enchanted UI (app Apple nativo), Jan AI (desktop), Continue.dev (código) -- com tabela comparativa de recursos, notas sobre licenças, guia de configuração, contexto regional de conformidade (Brasil/LGPD, UE/RGPD) e 5 erros comuns. Baixe o PDF como cartão de referência de frontends para LLMs locais.`,
+      gammaDescription: `A apresentação abaixo cobre 8 frontends para LLMs locais -- Open WebUI (mais de ${st.pt('open-webui', 'bare')} estrelas, RAG), o app desktop do Ollama, Enchanted UI (app Apple nativo), Jan AI (desktop), Continue.dev (código, descontinuado) -- com tabela comparativa de recursos, notas sobre licenças, guia de configuração, contexto regional de conformidade (Brasil/LGPD, UE/RGPD) e 5 erros comuns. Baixe o PDF como cartão de referência de frontends para LLMs locais.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -3144,8 +3122,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Os 8 principais frontends para LLMs locais: comparativo de recursos',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-pt.webp',
-          imageCaption: 'Escolha seu frontend para LLM local pelo caso de uso -- todas as opções se conectam à mesma API do Ollama.',
           rows: [
             { 'Frontend': 'Open WebUI', 'Tipo': 'App web (Docker/pip)', 'Ideal para': 'Muitos recursos, RAG, equipes', 'Tempo de setup': '5 min (com Docker)', 'RAM necessária': '12 GB+', 'Código aberto': 'Código disponível (cláusula de marca)' },
             { 'Frontend': 'App desktop do Ollama', 'Tipo': 'App nativo (macOS/Windows)', 'Ideal para': 'Chat básico, sem instalar nada extra', 'Tempo de setup': '~2 min', 'RAM necessária': '8 GB+', 'Código aberto': 'Sim (repositório MIT)' },
@@ -3363,7 +3339,7 @@ schema: {
             '[Melhores ferramentas de RAG local](/pt/local-llms/best-local-rag-tools) -- Aprofundamento no RAG do Open WebUI e em outras ferramentas de LLM baseadas em documentos.',
             '[Análise do Cherry Studio](/pt/local-llms/cherry-studio-ai-desktop-client) -- Cliente desktop gratuito e multiprovedor, com bases de conhecimento integradas e suporte a MCP.',
             '[API local de LLM compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) -- Como usar a API diretamente do código.',
-            '[LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) -- Configuração do Continue.dev e integrações com o VS Code.',
+            '[LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) -- Integrações com o VS Code.',
             `[Diretório de software para LLMs locais](/pt/directory) -- ${TOTAL_APP_COUNT} ferramentas entre runtimes, apps desktop, RAG, programação e agentes, cada uma com descrição, licença e link.`,
             '[Best Local LLM Frontends (English)](/local-llms/best-local-llm-frontends) — versão em inglês deste guia',
             '[Hollama](/pt/power-local-llm/hollama-review) — Pequena interface de chat de código aberto para Ollama e servidores compatíveis com OpenAI: navegador, app de desktop ou Docker.',
@@ -3519,7 +3495,6 @@ schema: {
       seoTitle: 'Ollama 프론트엔드 8종 비교 2026: Open WebUI 외',
       intro: `프론트엔드는 로컬 LLM을 위한 채팅 인터페이스입니다. Ollama 또는 LM Studio가 모델을 실행하고, 프론트엔드는 다듬어진 UI를 제공합니다. Ollama 자체도 이제 macOS와 Windows용 기본 데스크톱 채팅 앱을 제공하므로, 별도 프론트엔드는 주로 RAG, 다중 사용자 접근, 모바일 앱, 코딩 도구를 추가할 때 의미가 있습니다. Open WebUI는 기능이 가장 많고(RAG, 멀티모달, 다중 사용자) GitHub 스타가 ${st.ko('open-webui', 'bare')}개 이상이며, Enchanted UI는 네이티브 macOS/iOS/visionOS 앱이고, Jan AI는 Windows, macOS, Linux에서 오프라인 데스크톱 사용을 지원합니다. 이 가이드는 8개 프론트엔드를 기능, 설정 시간, 라이선스, 용도별로 비교합니다.`,
       metaDescription: 'Open WebUI(RAG), Ollama 데스크톱 앱, Enchanted UI, Jan AI 등 로컬 LLM 프론트엔드 8종을 기능, 라이선스, 설정 시간으로 비교합니다.',
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-ko.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       next_refresh_due: '2027-06-12',
@@ -3545,7 +3520,7 @@ schema: {
         { label: '출처', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `아래 슬라이드 덱은 로컬 LLM 프론트엔드 8종 -- Open WebUI(GitHub 스타 ${st.ko('open-webui', 'bare')}개 이상, RAG), Ollama 데스크톱 앱, Enchanted UI(네이티브 Apple 앱), Jan AI(데스크톱), Continue.dev(코딩) -- 을 다루며, 기능 비교표, 라이선스 안내, 설정 가이드, 지역별 규정 준수 맥락(EU/GDPR, 일본, 중국), 흔한 실수 5가지를 포함합니다. PDF를 로컬 LLM 프론트엔드 참고 카드로 내려받으십시오.`,
+      gammaDescription: `아래 슬라이드 덱은 로컬 LLM 프론트엔드 8종 -- Open WebUI(GitHub 스타 ${st.ko('open-webui', 'bare')}개 이상, RAG), Ollama 데스크톱 앱, Enchanted UI(네이티브 Apple 앱), Jan AI(데스크톱), Continue.dev(코딩, 개발 중단) -- 을 다루며, 기능 비교표, 라이선스 안내, 설정 가이드, 지역별 규정 준수 맥락(EU/GDPR, 일본, 중국), 흔한 실수 5가지를 포함합니다. PDF를 로컬 LLM 프론트엔드 참고 카드로 내려받으십시오.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -3565,8 +3540,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: '상위 8개 로컬 LLM 프론트엔드: 기능 비교',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-ko.webp',
-          imageCaption: '용도에 맞춰 로컬 LLM 프론트엔드를 고르십시오 -- 모든 옵션이 동일한 Ollama API에 연결됩니다.',
           rows: [
             { '프론트엔드': 'Open WebUI', '유형': '웹 앱(Docker/pip)', '추천 용도': '다기능, RAG, 팀', '설정 시간': '5분(Docker 사용 시)', '필요 RAM': '12 GB+', '오픈소스 여부': '소스 공개(브랜딩 조항)' },
             { '프론트엔드': 'Ollama 데스크톱 앱', '유형': '네이티브 앱(macOS/Windows)', '추천 용도': '기본 채팅, 추가 설치 불필요', '설정 시간': '약 2분', '필요 RAM': '8 GB+', '오픈소스 여부': '예(MIT 저장소)' },
@@ -3786,7 +3759,7 @@ schema: {
             '[최고의 로컬 RAG 도구](/ko/local-llms/best-local-rag-tools) -- Open WebUI RAG와 기타 문서 기반 LLM 도구 심층 분석.',
             '[Cherry Studio 리뷰](/ko/local-llms/cherry-studio-ai-desktop-client) -- 지식 베이스와 MCP를 지원하는 무료 다중 공급자 데스크톱 클라이언트.',
             '[로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) -- 코드에서 API를 직접 사용하는 방법.',
-            '[VS Code 및 Cursor와 함께 쓰는 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor) -- Continue.dev와 VS Code 연동 설정.',
+            '[VS Code 및 Cursor와 함께 쓰는 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor) -- VS Code 연동 설정.',
             `[로컬 LLM 소프트웨어 디렉터리](/ko/directory) -- 런타임, 데스크톱 앱, RAG, 코딩, 에이전트 전반의 도구 ${TOTAL_APP_COUNT}개를 설명, 라이선스, 링크와 함께 정리했습니다.`,
             '[Hollama](/ko/power-local-llm/hollama-review) — Ollama와 OpenAI 호환 서버용 작은 오픈소스 채팅 화면. 브라우저, 데스크톱 앱, Docker로 사용.',
             '[Ollama Client](/ko/power-local-llm/ollama-client-review) — Chrome, Edge, Brave, Firefox용 무료 MIT 확장. Ollama·LM Studio·llama.cpp의 로컬 모델과 대화하며 파일, RAG, 선택형 웹 검색을 지원.',

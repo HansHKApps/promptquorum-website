@@ -13,7 +13,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-en.webp',
     title: 'Drafting Novels and Screenplays With Local LLMs: 100K+ Word Workflow Guide (2026)',
     seoTitle: 'Local LLM Screenwriting & Novel Drafting Guide 2026',
     intro:
@@ -344,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is the maximum context window I can use reliably?',
-            a: 'Models list 128K to 1M tokens, but PromptQuorum recommends planning around about 32K tokens (~24,000 words) per generation, because long-context research finds that models use the middle of long inputs less reliably. That is a conservative planning rule, not a measured limit for every model, so test yours. The session document technique keeps the working context under 4,000–6,000 tokens, so every generation call stays well inside that range.',
+            a: 'Models list 128K to 1M tokens, but PromptQuorum recommends planning around about 32K tokens (~24,000 words) per generation, because long-context research finds that models use the middle of long inputs less reliably. That is a conservative planning rule, not a measured limit for every model, so test yours. The session document technique keeps the working context under about 4,000 tokens, so every generation call stays well inside that range.',
           },
           {
             q: 'How do I stop the model from changing my character\'s voice mid-novel?',
@@ -426,7 +425,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-es.webp',
     title: 'Redactar novelas y guiones con LLMs locales: guía de flujo de trabajo para más de 100.000 palabras',
     seoTitle: 'LLM local para guiones y novelas sin conexión 2026',
     intro:
@@ -756,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es la ventana de contexto máxima que puedo usar de forma confiable?',
-            a: 'Los modelos anuncian de 128K a 1M tokens, pero PromptQuorum recomienda planificar en torno a 32K tokens (~24.000 palabras) por generación, porque la investigación sobre contextos largos indica que los modelos usan con menos fiabilidad el medio de entradas largas. Es una regla de planificación prudente, no un límite medido para todos los modelos, así que prueba el tuyo. La técnica del documento de sesión mantiene el contexto de trabajo por debajo de 4.000–6.000 tokens, de modo que cada llamada de generación queda bien dentro de ese rango.',
+            a: 'Los modelos anuncian de 128K a 1M tokens, pero PromptQuorum recomienda planificar en torno a 32K tokens (~24.000 palabras) por generación, porque la investigación sobre contextos largos indica que los modelos usan con menos fiabilidad el medio de entradas largas. Es una regla de planificación prudente, no un límite medido para todos los modelos, así que prueba el tuyo. La técnica del documento de sesión mantiene el contexto de trabajo por debajo de unos 4.000 tokens, de modo que cada llamada de generación queda bien dentro de ese rango.',
           },
           {
             q: '¿Cómo evito que el modelo cambie la voz de mi personaje a mitad de la novela?',
@@ -852,7 +850,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-de.webp',
     title: 'Romane und Drehbücher mit lokalen LLMs verfassen: Workflow-Leitfaden für 100K+ Wörter',
     seoTitle: 'Lokales LLM-Drehbuch- & Romanschreiben offline 2026',
     intro:
@@ -1182,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist das maximale Kontextfenster, das ich zuverlässig verwenden kann?',
-            a: 'Modelle geben 128K bis 1M Token an, doch PromptQuorum empfiehlt, pro Generierung etwa 32.000 Token (~24.000 Wörter) einzuplanen, weil Forschung zu langen Kontexten zeigt, dass Modelle die Mitte langer Eingaben weniger zuverlässig nutzen. Das ist eine vorsichtige Planungsregel, kein gemessenes Limit für jedes Modell — das eigene Modell also testen. Die Session-Dokument-Technik hält den Arbeitskontext unter 4.000–6.000 Token, sodass jeder Generierungsaufruf deutlich innerhalb dieses Bereichs bleibt.',
+            a: 'Modelle geben 128K bis 1M Token an, doch PromptQuorum empfiehlt, pro Generierung etwa 32.000 Token (~24.000 Wörter) einzuplanen, weil Forschung zu langen Kontexten zeigt, dass Modelle die Mitte langer Eingaben weniger zuverlässig nutzen. Das ist eine vorsichtige Planungsregel, kein gemessenes Limit für jedes Modell — das eigene Modell also testen. Die Session-Dokument-Technik hält den Arbeitskontext unter etwa 4.000 Token, sodass jeder Generierungsaufruf deutlich innerhalb dieses Bereichs bleibt.',
           },
           {
             q: 'Wie verhindere ich, dass das Modell die Stimme meines Charakters ändert?',
@@ -1264,7 +1261,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-fr.webp',
     title: 'Rédiger des romans et des scénarios avec des LLM locaux : guide de workflow 100 000+ mots',
     seoTitle: 'Scénarios et romans avec un LLM local hors ligne 2026',
     intro:
@@ -1594,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle est la fenêtre de contexte maximale utilisable de façon fiable ?',
-            a: 'Les modèles annoncent de 128K à 1M tokens, mais PromptQuorum recommande de prévoir environ 32 000 tokens (~24 000 mots) par génération, car la recherche sur les contextes longs montre que les modèles exploitent moins fiablement le milieu des longues entrées. C\'est une règle de planification prudente, non une limite mesurée pour chaque modèle — il faut tester le sien. La technique du document de session garde le contexte de travail sous 4 000–6 000 tokens, de sorte que chaque appel de génération reste bien dans cette plage.',
+            a: 'Les modèles annoncent de 128K à 1M tokens, mais PromptQuorum recommande de prévoir environ 32 000 tokens (~24 000 mots) par génération, car la recherche sur les contextes longs montre que les modèles exploitent moins fiablement le milieu des longues entrées. C\'est une règle de planification prudente, non une limite mesurée pour chaque modèle — il faut tester le sien. La technique du document de session garde le contexte de travail sous environ 4 000 tokens, de sorte que chaque appel de génération reste bien dans cette plage.',
           },
           {
             q: 'Comment empêcher le modèle de changer la voix de mon personnage en cours de roman ?',
@@ -1676,7 +1672,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-ja.webp',
     title: 'ローカルLLMで小説・脚本を執筆する：10万語以上のワークフロー完全ガイド',
     seoTitle: '小説執筆におすすめのローカルLLMモデルと長編ワークフロー',
     intro:
@@ -2010,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '信頼できる最大のコンテキストウィンドウはどれくらいですか？',
-            a: 'モデルは128Kから262,144トークンを掲げていますが、PromptQuorumは1回の生成あたり約32,000トークン（〜24,000語）で計画することを勧めます。長いコンテキストの研究では、モデルは長い入力の中間を使う信頼性が下がると報告されているためです。これは慎重な計画ルールであり、すべてのモデルについて測定された上限ではないため、ご自身のモデルで試してください。セッションドキュメント技術は作業コンテキストを4,000〜6,000トークン未満に保つので、どの生成呼び出しもその範囲内に十分収まります。',
+            a: 'モデルは128Kから262,144トークンを掲げていますが、PromptQuorumは1回の生成あたり約32,000トークン（〜24,000語）で計画することを勧めます。長いコンテキストの研究では、モデルは長い入力の中間を使う信頼性が下がると報告されているためです。これは慎重な計画ルールであり、すべてのモデルについて測定された上限ではないため、ご自身のモデルで試してください。セッションドキュメント技術は作業コンテキストを約4,000トークン未満に保つので、どの生成呼び出しもその範囲内に十分収まります。',
           },
           {
             q: '小説の途中でモデルがキャラクターの声を変えるのを防ぐには？',
@@ -2088,7 +2083,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-zh.webp',
     title: '使用本地LLM创作小说与剧本：10万字以上工作流完整指南',
     seoTitle: '使用本地LLM创作小说与剧本：长篇工作流完整指南',
     intro:
@@ -2422,7 +2416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我可以可靠地使用的最大上下文窗口是多少？',
-            a: '模型标称128K至1M token，但PromptQuorum建议每次生成按约32K token（约24,000字）规划，因为长上下文研究表明模型对长输入中间部分的利用可靠性较低。这是保守的规划规则，而非对每个模型实测的上限，因此请测试你自己的模型。会话文档技术把工作上下文控制在4,000–6,000 token以内，因此每次生成调用都远低于这一范围。',
+            a: '模型标称128K至1M token，但PromptQuorum建议每次生成按约32K token（约24,000字）规划，因为长上下文研究表明模型对长输入中间部分的利用可靠性较低。这是保守的规划规则，而非对每个模型实测的上限，因此请测试你自己的模型。会话文档技术把工作上下文控制在约4,000 token以内，因此每次生成调用都远低于这一范围。',
           },
           {
             q: '如何防止模型在小说中途改变角色的声音？',
@@ -2500,7 +2494,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-pt.webp',
     title: 'Redigir romances e roteiros com LLMs locais: guia de fluxo de trabalho para mais de 100.000 palavras',
     seoTitle: 'LLM local para roteiros e romances sem conexão 2026',
     intro:
@@ -2830,7 +2823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é a janela de contexto máxima que eu posso usar de forma confiável?',
-            a: 'Os modelos anunciam de 128K a 1M tokens, mas a PromptQuorum recomenda planejar cerca de 32K tokens (~24.000 palavras) por geração, porque pesquisas sobre contextos longos mostram que os modelos usam com menos confiabilidade o meio de entradas longas. É uma regra de planejamento prudente, não um limite medido para todos os modelos, então teste o seu. A técnica do documento de sessão mantém o contexto de trabalho abaixo de 4.000–6.000 tokens, de modo que cada chamada de geração fica bem dentro dessa faixa.',
+            a: 'Os modelos anunciam de 128K a 1M tokens, mas a PromptQuorum recomenda planejar cerca de 32K tokens (~24.000 palavras) por geração, porque pesquisas sobre contextos longos mostram que os modelos usam com menos confiabilidade o meio de entradas longas. É uma regra de planejamento prudente, não um limite medido para todos os modelos, então teste o seu. A técnica do documento de sessão mantém o contexto de trabalho abaixo de cerca de 4.000 tokens, de modo que cada chamada de geração fica bem dentro dessa faixa.',
           },
           {
             q: 'Como eu evito que o modelo mude a voz do meu personagem no meio do romance?',
@@ -2925,7 +2918,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-ar.webp',
     title: 'صياغة الروايات والسيناريوهات بالنماذج اللغوية المحلية: دليل سير العمل لأكثر من 100,000 كلمة',
     seoTitle: 'كتابة الروايات والسيناريوهات بـ⁨LLM⁩ محلي ⁨2026⁩',
     intro:
@@ -3255,7 +3247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما الحد الأقصى لنافذة السياق التي يمكنني استخدامها بشكل موثوق؟',
-            a: 'تعلن النماذج عن 128K إلى 1M رمز، لكن PromptQuorum توصي بالتخطيط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد، لأن أبحاث السياقات الطويلة تُظهر أن النماذج تستخدم منتصف المدخلات الطويلة بموثوقية أقل. هذه قاعدة تخطيط حذرة وليست حداً مقيساً لكل نموذج، لذا اختبر نموذجك. تُبقي تقنية وثيقة الجلسة سياق العمل دون 4,000–6,000 رمز، فيبقى كل استدعاء توليد ضمن هذا النطاق بهامش واسع.',
+            a: 'تعلن النماذج عن 128K إلى 1M رمز، لكن PromptQuorum توصي بالتخطيط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد، لأن أبحاث السياقات الطويلة تُظهر أن النماذج تستخدم منتصف المدخلات الطويلة بموثوقية أقل. هذه قاعدة تخطيط حذرة وليست حداً مقيساً لكل نموذج، لذا اختبر نموذجك. تُبقي تقنية وثيقة الجلسة سياق العمل دون نحو 4,000 رمز، فيبقى كل استدعاء توليد ضمن هذا النطاق بهامش واسع.',
           },
           {
             q: 'كيف أمنع النموذج من تغيير صوت شخصيتي في منتصف الرواية؟',
@@ -3350,7 +3342,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-ko.webp',
     title: '로컬 LLM으로 소설과 시나리오 집필하기: 10만 단어 이상을 위한 워크플로 가이드',
     seoTitle: '로컬 LLM 시나리오·소설 오프라인 집필 가이드 2026',
     intro:
@@ -3680,7 +3671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '신뢰할 수 있게 사용할 수 있는 최대 컨텍스트 윈도는 얼마입니까?',
-            a: '모델은 128K에서 262,144 토큰을 내세우지만, PromptQuorum은 긴 컨텍스트 연구에서 모델이 긴 입력의 중간을 덜 안정적으로 활용한다고 보고되어 있으므로 1회 생성당 약 32K 토큰(~24,000 단어)으로 계획할 것을 권장합니다. 이는 보수적인 계획 규칙이며 모든 모델에 대해 측정된 한계가 아니므로, 사용하는 모델을 직접 시험하십시오. 세션 문서 기법은 작업 컨텍스트를 4,000–6,000 토큰 미만으로 유지하므로 모든 생성 호출이 이 범위 안에 충분히 들어갑니다.',
+            a: '모델은 128K에서 262,144 토큰을 내세우지만, PromptQuorum은 긴 컨텍스트 연구에서 모델이 긴 입력의 중간을 덜 안정적으로 활용한다고 보고되어 있으므로 1회 생성당 약 32K 토큰(~24,000 단어)으로 계획할 것을 권장합니다. 이는 보수적인 계획 규칙이며 모든 모델에 대해 측정된 한계가 아니므로, 사용하는 모델을 직접 시험하십시오. 세션 문서 기법은 작업 컨텍스트를 약 4,000 토큰 미만으로 유지하므로 모든 생성 호출이 이 범위 안에 충분히 들어갑니다.',
           },
           {
             q: '소설 중간에 모델이 인물의 목소리를 바꾸는 것을 어떻게 방지합니까?',

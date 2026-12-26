@@ -248,7 +248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Phone RAM', 'Model size (4-bit)', 'Example models', 'What to expect'],
         rows: [
-          { 'Phone RAM': '4 GB', 'Model size (4-bit)': '0.5 to 1B', 'Example models': 'Qwen3 0.6B, Gemma 3 1B', 'What to expect': 'Short answers, simple tasks' },
+          { 'Phone RAM': '4 GB', 'Model size (4-bit)': '0.5 to 1B', 'Example models': 'Qwen3 0.6B, Gemma 3 1B (older, but small files)', 'What to expect': 'Short answers, simple tasks' },
           { 'Phone RAM': '6 GB', 'Model size (4-bit)': '1 to 2B', 'Example models': 'Qwen3 1.7B, SmolLM2 1.7B', 'What to expect': 'Usable chat, basic summaries' },
           { 'Phone RAM': '8 GB', 'Model size (4-bit)': '3 to 4B', 'Example models': 'Phi-4 Mini, Qwen3 4B', 'What to expect': 'Best balance on most phones' },
           { 'Phone RAM': '12 GB', 'Model size (4-bit)': '4 to 8B (tight)', 'Example models': 'Gemma 4 E4B, Llama 3.1 8B', 'What to expect': '7 to 8B only with small context' },
@@ -1194,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Telefon-RAM', 'Modellgröße (4-Bit)', 'Beispielmodelle', 'Was Sie erwarten können'],
         rows: [
-          { 'Telefon-RAM': '4 GB', 'Modellgröße (4-Bit)': '0,5 bis 1B', 'Beispielmodelle': 'Qwen3 0.6B, Gemma 3 1B', 'Was Sie erwarten können': 'Kurze Antworten, einfache Aufgaben' },
+          { 'Telefon-RAM': '4 GB', 'Modellgröße (4-Bit)': '0,5 bis 1B', 'Beispielmodelle': 'Qwen3 0.6B, Gemma 3 1B (älter, aber kleine Dateien)', 'Was Sie erwarten können': 'Kurze Antworten, einfache Aufgaben' },
           { 'Telefon-RAM': '6 GB', 'Modellgröße (4-Bit)': '1 bis 2B', 'Beispielmodelle': 'Qwen3 1.7B, SmolLM2 1.7B', 'Was Sie erwarten können': 'Brauchbarer Chat, einfache Zusammenfassungen' },
           { 'Telefon-RAM': '8 GB', 'Modellgröße (4-Bit)': '3 bis 4B', 'Beispielmodelle': 'Phi-4 Mini, Qwen3 4B', 'Was Sie erwarten können': 'Beste Balance auf den meisten Telefonen' },
           { 'Telefon-RAM': '12 GB', 'Modellgröße (4-Bit)': '4 bis 8B (knapp)', 'Beispielmodelle': 'Gemma 4 E4B, Llama 3.1 8B', 'Was Sie erwarten können': '7 bis 8B nur mit kleinem Kontext' },
@@ -2140,7 +2140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['RAM du téléphone', 'Taille du modèle (4 bits)', 'Exemples de modèles', 'À quoi s\'attendre'],
         rows: [
-          { 'RAM du téléphone': '4 GB', 'Taille du modèle (4 bits)': '0.5 à 1B', 'Exemples de modèles': 'Qwen3 0.6B, Gemma 3 1B', 'À quoi s\'attendre': 'Réponses courtes, tâches simples' },
+          { 'RAM du téléphone': '4 GB', 'Taille du modèle (4 bits)': '0.5 à 1B', 'Exemples de modèles': 'Qwen3 0.6B, Gemma 3 1B (plus anciens, mais fichiers légers)', 'À quoi s\'attendre': 'Réponses courtes, tâches simples' },
           { 'RAM du téléphone': '6 GB', 'Taille du modèle (4 bits)': '1 à 2B', 'Exemples de modèles': 'Qwen3 1.7B, SmolLM2 1.7B', 'À quoi s\'attendre': 'Chat utilisable, résumés de base' },
           { 'RAM du téléphone': '8 GB', 'Taille du modèle (4 bits)': '3 à 4B', 'Exemples de modèles': 'Phi-4 Mini, Qwen3 4B', 'À quoi s\'attendre': 'Meilleur équilibre sur la plupart des téléphones' },
           { 'RAM du téléphone': '12 GB', 'Taille du modèle (4 bits)': '4 à 8B (juste)', 'Exemples de modèles': 'Gemma 4 E4B, Llama 3.1 8B', 'À quoi s\'attendre': '7 à 8B seulement avec un petit contexte' },
@@ -3086,7 +3086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['スマホのRAM', 'モデルサイズ（4ビット）', 'モデル例', '期待できること'],
         rows: [
-          { 'スマホのRAM': '4 GB', 'モデルサイズ（4ビット）': '0.5〜1B', 'モデル例': 'Qwen3 0.6B、Gemma 3 1B', '期待できること': '短い回答、単純なタスク' },
+          { 'スマホのRAM': '4 GB', 'モデルサイズ（4ビット）': '0.5〜1B', 'モデル例': 'Qwen3 0.6B、Gemma 3 1B（旧世代だが小容量）', '期待できること': '短い回答、単純なタスク' },
           { 'スマホのRAM': '6 GB', 'モデルサイズ（4ビット）': '1〜2B', 'モデル例': 'Qwen3 1.7B、SmolLM2 1.7B', '期待できること': '使えるチャット、基本的な要約' },
           { 'スマホのRAM': '8 GB', 'モデルサイズ（4ビット）': '3〜4B', 'モデル例': 'Phi-4 Mini、Qwen3 4B', '期待できること': '多くのスマホで最もバランスが良い' },
           { 'スマホのRAM': '12 GB', 'モデルサイズ（4ビット）': '4〜8B（ぎりぎり）', 'モデル例': 'Gemma 4 E4B、Llama 3.1 8B', '期待できること': '7〜8Bは小さなコンテキストでのみ' },
@@ -4032,7 +4032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['手机内存', '模型大小（4-bit）', '示例模型', '预期表现'],
         rows: [
-          { '手机内存': '4 GB', '模型大小（4-bit）': '0.5 至 1B', '示例模型': 'Qwen3 0.6B, Gemma 3 1B', '预期表现': '回答简短，适合简单任务' },
+          { '手机内存': '4 GB', '模型大小（4-bit）': '0.5 至 1B', '示例模型': 'Qwen3 0.6B, Gemma 3 1B（较旧，但文件小）', '预期表现': '回答简短，适合简单任务' },
           { '手机内存': '6 GB', '模型大小（4-bit）': '1 至 2B', '示例模型': 'Qwen3 1.7B, SmolLM2 1.7B', '预期表现': '可用的聊天，基础摘要' },
           { '手机内存': '8 GB', '模型大小（4-bit）': '3 至 4B', '示例模型': 'Phi-4 Mini, Qwen3 4B', '预期表现': '多数手机上的最佳平衡' },
           { '手机内存': '12 GB', '模型大小（4-bit）': '4 至 8B（吃紧）', '示例模型': 'Gemma 4 E4B, Llama 3.1 8B', '预期表现': '7 至 8B 只能配小上下文' },
@@ -4978,7 +4978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['RAM del teléfono', 'Tamaño del modelo (4 bits)', 'Modelos de ejemplo', 'Qué esperar'],
         rows: [
-          { 'RAM del teléfono': '4 GB', 'Tamaño del modelo (4 bits)': '0.5 a 1B', 'Modelos de ejemplo': 'Qwen3 0.6B, Gemma 3 1B', 'Qué esperar': 'Respuestas cortas, tareas simples' },
+          { 'RAM del teléfono': '4 GB', 'Tamaño del modelo (4 bits)': '0.5 a 1B', 'Modelos de ejemplo': 'Qwen3 0.6B, Gemma 3 1B (más antiguos, pero ligeros)', 'Qué esperar': 'Respuestas cortas, tareas simples' },
           { 'RAM del teléfono': '6 GB', 'Tamaño del modelo (4 bits)': '1 a 2B', 'Modelos de ejemplo': 'Qwen3 1.7B, SmolLM2 1.7B', 'Qué esperar': 'Chat utilizable, resúmenes básicos' },
           { 'RAM del teléfono': '8 GB', 'Tamaño del modelo (4 bits)': '3 a 4B', 'Modelos de ejemplo': 'Phi-4 Mini, Qwen3 4B', 'Qué esperar': 'El mejor equilibrio en la mayoría de los teléfonos' },
           { 'RAM del teléfono': '12 GB', 'Tamaño del modelo (4 bits)': '4 a 8B (justo)', 'Modelos de ejemplo': 'Gemma 4 E4B, Llama 3.1 8B', 'Qué esperar': '7 a 8B solo con contexto pequeño' },
@@ -5924,7 +5924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['RAM do celular', 'Tamanho do modelo (4 bits)', 'Modelos de exemplo', 'O que esperar'],
         rows: [
-          { 'RAM do celular': '4 GB', 'Tamanho do modelo (4 bits)': '0.5 a 1B', 'Modelos de exemplo': 'Qwen3 0.6B, Gemma 3 1B', 'O que esperar': 'Respostas curtas, tarefas simples' },
+          { 'RAM do celular': '4 GB', 'Tamanho do modelo (4 bits)': '0.5 a 1B', 'Modelos de exemplo': 'Qwen3 0.6B, Gemma 3 1B (mais antigos, mas leves)', 'O que esperar': 'Respostas curtas, tarefas simples' },
           { 'RAM do celular': '6 GB', 'Tamanho do modelo (4 bits)': '1 a 2B', 'Modelos de exemplo': 'Qwen3 1.7B, SmolLM2 1.7B', 'O que esperar': 'Chat utilizável, resumos básicos' },
           { 'RAM do celular': '8 GB', 'Tamanho do modelo (4 bits)': '3 a 4B', 'Modelos de exemplo': 'Phi-4 Mini, Qwen3 4B', 'O que esperar': 'Melhor equilíbrio na maioria dos celulares' },
           { 'RAM do celular': '12 GB', 'Tamanho do modelo (4 bits)': '4 a 8B (apertado)', 'Modelos de exemplo': 'Gemma 4 E4B, Llama 3.1 8B', 'O que esperar': '7 a 8B só com contexto pequeno' },
@@ -6870,7 +6870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['ذاكرة الهاتف', 'حجم النموذج (4 بتات)', 'نماذج مثال', 'ما يمكن توقعه'],
         rows: [
-          { 'ذاكرة الهاتف': '4 غيغابايت', 'حجم النموذج (4 بتات)': '0.5 إلى 1B', 'نماذج مثال': 'Qwen3 0.6B وGemma 3 1B', 'ما يمكن توقعه': 'إجابات قصيرة ومهام بسيطة' },
+          { 'ذاكرة الهاتف': '4 غيغابايت', 'حجم النموذج (4 بتات)': '0.5 إلى 1B', 'نماذج مثال': 'Qwen3 0.6B وGemma 3 1B (أقدم لكن ملفاتها صغيرة)', 'ما يمكن توقعه': 'إجابات قصيرة ومهام بسيطة' },
           { 'ذاكرة الهاتف': '6 غيغابايت', 'حجم النموذج (4 بتات)': '1 إلى 2B', 'نماذج مثال': 'Qwen3 1.7B وSmolLM2 1.7B', 'ما يمكن توقعه': 'دردشة صالحة للاستخدام وملخصات أساسية' },
           { 'ذاكرة الهاتف': '8 غيغابايت', 'حجم النموذج (4 بتات)': '3 إلى 4B', 'نماذج مثال': 'Phi-4 Mini وQwen3 4B', 'ما يمكن توقعه': 'أفضل توازن على معظم الهواتف' },
           { 'ذاكرة الهاتف': '12 غيغابايت', 'حجم النموذج (4 بتات)': '4 إلى 8B (ضيّق)', 'نماذج مثال': 'Gemma 4 E4B وLlama 3.1 8B', 'ما يمكن توقعه': '7 إلى 8B بسياق صغير فقط' },
@@ -7816,7 +7816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['스마트폰 RAM', '모델 크기(4비트)', '예시 모델', '기대할 수 있는 것'],
         rows: [
-          { '스마트폰 RAM': '4 GB', '모델 크기(4비트)': '0.5~1B', '예시 모델': 'Qwen3 0.6B, Gemma 3 1B', '기대할 수 있는 것': '짧은 답변, 간단한 작업' },
+          { '스마트폰 RAM': '4 GB', '모델 크기(4비트)': '0.5~1B', '예시 모델': 'Qwen3 0.6B, Gemma 3 1B (이전 세대, 파일 크기 작음)', '기대할 수 있는 것': '짧은 답변, 간단한 작업' },
           { '스마트폰 RAM': '6 GB', '모델 크기(4비트)': '1~2B', '예시 모델': 'Qwen3 1.7B, SmolLM2 1.7B', '기대할 수 있는 것': '쓸 만한 채팅, 기본 요약' },
           { '스마트폰 RAM': '8 GB', '모델 크기(4비트)': '3~4B', '예시 모델': 'Phi-4 Mini, Qwen3 4B', '기대할 수 있는 것': '대부분의 스마트폰에서 최적의 균형' },
           { '스마트폰 RAM': '12 GB', '모델 크기(4비트)': '4~8B(빠듯함)', '예시 모델': 'Gemma 4 E4B, Llama 3.1 8B', '기대할 수 있는 것': '7~8B는 작은 컨텍스트에서만' },

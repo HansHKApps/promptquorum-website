@@ -31,7 +31,7 @@
   <circle cx="500" cy="120" r="22" fill="#6750A4"/>
   <text font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle" x="500" y="128">3</text>
   <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#1C1B1F" text-anchor="middle" x="500" y="163">Pick Use Case</text>
-  <text font-family="'SF Mono',Monaco,monospace" font-size="10" fill="#49454F" text-anchor="middle" x="500" y="180">Speed → SmolLM 2</text>
+  <text font-family="'SF Mono',Monaco,monospace" font-size="10" fill="#49454F" text-anchor="middle" x="500" y="180">Fast 1.7B → SmolLM 2</text>
   <text font-family="'SF Mono',Monaco,monospace" font-size="10" fill="#49454F" text-anchor="middle" x="500" y="193">Multilingual → Qwen3</text>
 
   <!-- Arrow 3 -->
