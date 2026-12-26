@@ -369,6 +369,8 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_local_video_generation_apps_for_windows } from './articles/best-local-video-generation-apps-for-windows'
+import { article as a_best_local_video_generation_apps_for_mac } from './articles/best-local-video-generation-apps-for-mac'
 import { article as a_best_local_rag_frameworks_for_linux } from './articles/best-local-rag-frameworks-for-linux'
 import { article as a_best_local_rag_frameworks_for_windows } from './articles/best-local-rag-frameworks-for-windows'
 import { article as a_best_local_rag_frameworks_for_mac } from './articles/best-local-rag-frameworks-for-mac'
@@ -1682,6 +1684,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-local-video-generation-apps-for-windows': a_best_local_video_generation_apps_for_windows,
+  'best-local-video-generation-apps-for-mac': a_best_local_video_generation_apps_for_mac,
   'best-local-rag-frameworks-for-linux': a_best_local_rag_frameworks_for_linux,
   'best-local-rag-frameworks-for-windows': a_best_local_rag_frameworks_for_windows,
   'best-local-rag-frameworks-for-mac': a_best_local_rag_frameworks_for_mac,
