@@ -121,4 +121,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-offline-translation-apps-for-mac': { cats: ['translation'], plat: 'mac', exclude: ['inboxly', 'transub'] },
   'best-offline-translation-apps-for-windows': { cats: ['translation'], plat: 'win', exclude: ['rikai-translate'] },
   'best-offline-translation-apps-open-source': { cats: ['translation'], openSource: true, exclude: ['rikai-translate', 'dodari'] },
+  'local-ai-computer-use-agents-compared': { cats: ['computer-browser-agents'], columns: ['interfaces'] },
 }
