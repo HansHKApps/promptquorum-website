@@ -94,7 +94,7 @@ export const copy: ListCopy = {
       role: 'Android-Spracheingabe für andere Tastaturen',
       bestFor: 'Android',
       why: '**FUTO Voice Input ist eine kostenlose Android-App, die anderen Tastaturen und Apps Spracheingabe hinzufügt.** Laut Hersteller führt sie ihre Sprachmodelle auf dem Smartphone aus; im Eintrag stehen 17 Sprachen sowie Whisper-, Parakeet- und asr4all-Modelle. Auf der Website des Herstellers gibt es außerdem eine Lizenz zum einmaligen Kauf, die auch für FUTO Keyboard gilt.',
-      skip: 'Verzichten Sie darauf, wenn Sie eine iPhone-App brauchen oder sie gewerblich nutzen: Die FUTO Source First License ist quellverfügbar mit Einschränkungen für die nicht-kommerzielle Nutzung, lesen Sie sie also zuerst.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine iPhone-App brauchen oder sie gewerblich nutzen: Die FUTO Source First License ist quellverfügbar, erlaubt die Nutzung aber nur für nicht-kommerzielle Zwecke, lesen Sie sie also zuerst.',
     },
     {
       slug: 'hex',
@@ -125,7 +125,7 @@ export const copy: ListCopy = {
   method: {
     title: 'So haben wir ausgewählt',
     content: [
-      'Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der App-Bewertung daher nicht widersprechen.',
+      'Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der Rezension der App daher nicht widersprechen.',
       'Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.',
       'Eine App erscheint nur mit eigener PromptQuorum-Rezension; die im Betriebssystem eingebaute Diktierfunktion steht nicht im Verzeichnis und wird hier nicht behandelt. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.',
     ],
@@ -137,7 +137,7 @@ export const copy: ListCopy = {
       '**Annehmen, „lokal“ heiße, nichts verlasse das Gerät.** Prüfen Sie die Spalte „Ausführung“ und die Engine-Einstellung: VoiceInk steht etwa als Hybrid im Eintrag, und hyprwhspr führt Cloud-Engines als optional auf.',
       '**Offline gehen, bevor das Modell geladen ist.** Lokale Apps holen ein Sprachmodell meist beim ersten Start; laden Sie es herunter, solange Sie online sind.',
       '**Eine Beta oder Vorschau für eine fertige App halten.** Die Hersteller führen Blitztext für Windows als Beta und die Hex-Version für Android als Vorschau.',
-      '**Die Lizenz überspringen.** FUTO Voice Input ist quellverfügbar mit Einschränkungen für die nicht-kommerzielle Nutzung, und die kompilierte VoiceInk-App steht unter einer kommerziellen Lizenz; lesen Sie die Lizenz, bevor Sie eine der beiden beruflich nutzen.',
+      '**Die Lizenz überspringen.** FUTO Voice Input ist quellverfügbar, erlaubt die Nutzung aber nur für nicht-kommerzielle Zwecke, und die kompilierte VoiceInk-App steht unter einer kommerziellen Lizenz; lesen Sie die Lizenz, bevor Sie eine der beiden beruflich nutzen.',
     ],
   },
   faq: {

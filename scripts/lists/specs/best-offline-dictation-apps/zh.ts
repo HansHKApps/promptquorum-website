@@ -94,7 +94,7 @@ export const copy: ListCopy = {
       role: '为其他键盘提供的安卓语音输入',
       bestFor: '安卓',
       why: '**FUTO Voice Input 是一款免费的安卓应用，可为其他键盘和应用增加语音转文字。** 据开发者称，它在手机上运行语音模型；记录中列出17种语言，以及 Whisper、Parakeet 和 asr4all 模型。开发者网站还提供一次性付费的许可证，同样适用于 FUTO Keyboard。',
-      skip: '如果你需要 iPhone 应用，或用于商业用途，请跳过它：其 FUTO Source First License 公开源代码，但对非商业使用有限制，请先阅读。',
+      skip: '如果你需要 iPhone 应用，或用于商业用途，请跳过它：其 FUTO Source First License 公开源代码，但仅允许非商业使用，请先阅读。',
     },
     {
       slug: 'hex',
@@ -137,7 +137,7 @@ export const copy: ListCopy = {
       '**以为“本地”就是没有任何内容离开设备。** 请查看“运行方式”一列和引擎设置：例如 VoiceInk 被标为混合型，hyprwhspr 把云端引擎列为可选。',
       '**模型还没下载就断网。** 本地应用通常在首次使用时获取语音模型，请在联网时先下载好。',
       '**把测试版或预览版当成成熟应用。** 开发者把 Windows 版 Blitztext 标为测试版，把安卓版 Hex 标为预览版。',
-      '**不看许可证。** FUTO Voice Input 公开源代码但对非商业使用有限制，编译好的 VoiceInk 应用采用商业许可证；在工作中使用前请先阅读许可证。',
+      '**不看许可证。** FUTO Voice Input 公开源代码但仅允许非商业使用，编译好的 VoiceInk 应用采用商业许可证；在工作中使用前请先阅读许可证。',
     ],
   },
   faq: {

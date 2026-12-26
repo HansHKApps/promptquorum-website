@@ -94,7 +94,7 @@ export const copy: ListCopy = {
       role: 'saisie vocale Android pour d’autres claviers',
       bestFor: 'Android',
       why: '**FUTO Voice Input est une application Android gratuite qui ajoute la saisie vocale à d’autres claviers et applications.** Selon l’éditeur, elle exécute ses modèles vocaux sur le téléphone ; sa fiche indique 17 langues et des modèles Whisper, Parakeet et asr4all. Le site de l’éditeur propose aussi l’achat d’une licence unique, valable également pour FUTO Keyboard.',
-      skip: 'Passez votre chemin si vous avez besoin d’une application pour iPhone ou d’un usage professionnel : sa FUTO Source First License donne accès au code source avec des limites pour l’usage non commercial ; lisez-la d’abord.',
+      skip: 'Passez votre chemin si vous avez besoin d’une application pour iPhone ou d’un usage professionnel : sa FUTO Source First License donne accès au code source, mais limite l’usage à des fins non commerciales ; lisez-la d’abord.',
     },
     {
       slug: 'hex',
@@ -137,7 +137,7 @@ export const copy: ListCopy = {
       '**Croire que « local » signifie que rien ne quitte l’appareil.** Vérifiez la colonne « Exécution » et le réglage du moteur : VoiceInk, par exemple, est indiqué comme Hybride, et hyprwhspr présente les moteurs cloud comme optionnels.',
       '**Passer hors ligne avant le téléchargement du modèle.** Les applications locales récupèrent en général un modèle vocal au premier lancement ; téléchargez-le tant que vous êtes en ligne.',
       '**Prendre une bêta ou un aperçu pour une application aboutie.** Les éditeurs présentent Blitztext pour Windows comme une bêta et la version Android de Hex comme un aperçu.',
-      '**Ignorer la licence.** FUTO Voice Input donne accès au code source avec des limites pour l’usage non commercial, et l’application VoiceInk compilée est sous licence commerciale ; lisez la licence avant d’utiliser l’une ou l’autre au travail.',
+      '**Ignorer la licence.** FUTO Voice Input donne accès au code source, mais limite l’usage à des fins non commerciales, et l’application VoiceInk compilée est sous licence commerciale ; lisez la licence avant d’utiliser l’une ou l’autre au travail.',
     ],
   },
   faq: {

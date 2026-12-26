@@ -23,4 +23,8 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-search-apps': { cats: ['local-search'] },
   'best-local-mcp-servers': { cats: ['mcp-servers-skills'] },
   'best-local-ai-agents': { cats: ['autonomous-agents'] },
+  'best-offline-translation-apps': { cats: ['translation'] },
+  'best-local-ai-notes-apps': { cats: ['notes-integrations'] },
+  'best-local-computer-use-agents': { cats: ['computer-browser-agents'] },
+  'best-local-ai-code-assistants': { cats: ['code-assistants-ide-plugins'] },
 }

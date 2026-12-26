@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'Offline-Speech-to-Text-Apps',
   targetKeywords: ['speech to text offline', 'audio offline transkribieren', 'spracherkennung offline app', 'lokale transkription', 'whisper app', 'transkription app', 'open source speech to text'],
-  leadAnswerBlock: '**Für die meisten Menschen ist Vibe die richtige Wahl: kostenlos, für Windows, macOS und Linux und transkribiert Audio- und Videodateien auf Ihrem eigenen Computer. Auf iPhone und iPad greifen Sie zu Aiko (kostenpflichtig, Einmalpreis) oder Private Transcriber Offline (kostenlos); Entwickler sehen sich WhisperX oder Whisper.cpp an.**',
+  leadAnswerBlock: '**Für die meisten Menschen empfiehlt sich Vibe: kostenlos, für Windows, macOS und Linux und transkribiert Audio- und Videodateien auf Ihrem eigenen Computer. Auf iPhone und iPad greifen Sie zu Aiko (kostenpflichtig, Einmalpreis) oder Private Transcriber Offline (kostenlos); Entwickler sehen sich WhisperX oder Whisper.cpp an.**',
   quickAnswer: {
     question: 'Welche ist die beste Offline-Speech-to-Text-App?',
     answer: 'Das hängt vom Gerät ab. Vibe ist die kostenlose Allround-Wahl für Windows, macOS und Linux. Aiko und Private Transcriber Offline decken iPhone und iPad ab. Buzz passt, wenn Sie Untertiteldateien brauchen; WhisperX oder Whisper.cpp, wenn Sie die Transkription aus eigenem Code aufrufen möchten.',
@@ -124,7 +124,7 @@ export const copy: ListCopy = {
   method: {
     title: 'So haben wir ausgewählt',
     content: [
-      'Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der App-Bewertung daher nicht widersprechen.',
+      'Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der Rezension der App daher nicht widersprechen.',
       'Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.',
       'Eine App erscheint nur mit eigener PromptQuorum-Rezension. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.',
     ],

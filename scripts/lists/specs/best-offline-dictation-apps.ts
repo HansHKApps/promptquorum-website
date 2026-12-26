@@ -105,7 +105,7 @@ export const en: ListCopy = {
       role: 'Android Voice Input for Other Keyboards',
       bestFor: 'Android',
       why: '**FUTO Voice Input is a free Android app that adds speech-to-text to other keyboards and apps.** According to its maker it runs its speech models on the phone; its record lists 17 languages and Whisper, Parakeet and asr4all models. The maker’s site also offers a one-time licence purchase, which also covers FUTO Keyboard.',
-      skip: 'Skip it if you need an iPhone app, or if your use is commercial: its FUTO Source First License is source-available with non-commercial use limits, so read it first.',
+      skip: 'Skip it if you need an iPhone app, or if your use is commercial: its FUTO Source First License is source-available and allows non-commercial use only, so read it first.',
     },
     {
       slug: 'hex',
@@ -148,7 +148,7 @@ export const en: ListCopy = {
       '**Assuming “local” means nothing leaves the device.** Check the Runs column and the engine setting: VoiceInk, for example, is listed as Hybrid, and hyprwhspr lists cloud engines as optional.',
       '**Going offline before the model is downloaded.** Local apps usually fetch a speech model on first use, so download it while you are online.',
       '**Treating a beta or preview as a finished app.** The makers list Blitztext for Windows as a beta and the Hex build for Android as a preview.',
-      '**Skipping the licence.** FUTO Voice Input is source-available with non-commercial use limits, and the compiled VoiceInk app is under a commercial licence; read the licence before you use either at work.',
+      '**Skipping the licence.** FUTO Voice Input is source-available and allows non-commercial use only, and the compiled VoiceInk app is under a commercial licence; read the licence before you use either at work.',
     ],
   },
   faq: {

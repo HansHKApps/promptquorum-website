@@ -94,7 +94,7 @@ export const copy: ListCopy = {
       role: 'entrada de voz para Android com outros teclados',
       bestFor: 'Android',
       why: '**O FUTO Voice Input é um app gratuito para Android que adiciona voz para texto a outros teclados e apps.** Segundo o desenvolvedor, ele executa os modelos de voz no celular; o registro lista 17 idiomas e modelos Whisper, Parakeet e asr4all. O site do desenvolvedor também oferece a compra de uma licença de pagamento único, válida também para o FUTO Keyboard.',
-      skip: 'Deixe de lado se você precisa de um app para iPhone ou vai usá-lo comercialmente: a FUTO Source First License dá acesso ao código-fonte com limites para o uso não comercial, então leia antes.',
+      skip: 'Deixe de lado se você precisa de um app para iPhone ou vai usá-lo comercialmente: a FUTO Source First License dá acesso ao código-fonte, mas limita o uso a fins não comerciais, então leia antes.',
     },
     {
       slug: 'hex',
@@ -137,7 +137,7 @@ export const copy: ListCopy = {
       '**Achar que “local” significa que nada sai do dispositivo.** Confira a coluna “Execução” e a configuração do motor: o VoiceInk, por exemplo, aparece como Híbrido, e o hyprwhspr apresenta os motores de nuvem como opcionais.',
       '**Ficar offline antes de baixar o modelo.** Apps locais costumam buscar um modelo de voz no primeiro uso; baixe-o enquanto você tem internet.',
       '**Tratar uma beta ou prévia como app finalizado.** Os desenvolvedores apresentam o Blitztext para Windows como beta e a versão do Hex para Android como prévia.',
-      '**Pular a licença.** O FUTO Voice Input dá acesso ao código-fonte com limites para o uso não comercial, e o app compilado do VoiceInk tem licença comercial; leia a licença antes de usar qualquer um dos dois no trabalho.',
+      '**Pular a licença.** O FUTO Voice Input dá acesso ao código-fonte, mas limita o uso a fins não comerciais, e o app compilado do VoiceInk tem licença comercial; leia a licença antes de usar qualquer um dos dois no trabalho.',
     ],
   },
   faq: {

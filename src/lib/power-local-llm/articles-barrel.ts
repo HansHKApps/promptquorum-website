@@ -369,6 +369,10 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_local_ai_code_assistants } from './articles/best-local-ai-code-assistants'
+import { article as a_best_local_computer_use_agents } from './articles/best-local-computer-use-agents'
+import { article as a_best_local_ai_notes_apps } from './articles/best-local-ai-notes-apps'
+import { article as a_best_offline_translation_apps } from './articles/best-offline-translation-apps'
 import { article as a_best_local_ai_agents } from './articles/best-local-ai-agents'
 import { article as a_best_local_mcp_servers } from './articles/best-local-mcp-servers'
 import { article as a_best_local_ai_search_apps } from './articles/best-local-ai-search-apps'
@@ -1582,6 +1586,10 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-local-ai-code-assistants': a_best_local_ai_code_assistants,
+  'best-local-computer-use-agents': a_best_local_computer_use_agents,
+  'best-local-ai-notes-apps': a_best_local_ai_notes_apps,
+  'best-offline-translation-apps': a_best_offline_translation_apps,
   'best-local-ai-agents': a_best_local_ai_agents,
   'best-local-mcp-servers': a_best_local_mcp_servers,
   'best-local-ai-search-apps': a_best_local_ai_search_apps,

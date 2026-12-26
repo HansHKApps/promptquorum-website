@@ -94,7 +94,7 @@ export const copy: ListCopy = {
       role: '다른 키보드에서 쓰는 Android 음성 입력',
       bestFor: 'Android',
       why: '**FUTO Voice Input은 다른 키보드와 앱에 음성 텍스트 변환을 더해 주는 무료 Android 앱입니다.** 제작사에 따르면 음성 모델을 스마트폰에서 실행하며, 기록에는 17개 언어와 Whisper, Parakeet, asr4all 모델이 나와 있습니다. 제작사 사이트에서는 FUTO Keyboard에서도 쓸 수 있는 일회성 라이선스 구매도 제공합니다.',
-      skip: 'iPhone 앱이 필요하거나 상업적으로 쓸 계획이라면 건너뛰십시오. FUTO Source First License는 소스를 볼 수 있지만 비상업적 사용에 제한이 있으므로 먼저 읽어 보십시오.',
+      skip: 'iPhone 앱이 필요하거나 상업적으로 쓸 계획이라면 건너뛰십시오. FUTO Source First License는 소스를 볼 수 있지만 비상업적 사용으로만 제한되므로 먼저 읽어 보십시오.',
     },
     {
       slug: 'hex',
@@ -137,7 +137,7 @@ export const copy: ListCopy = {
       '**"로컬"이면 아무것도 기기를 떠나지 않는다고 생각하는 것.** "실행 방식" 열과 엔진 설정을 확인하십시오. 예를 들어 VoiceInk는 하이브리드로 표시되고, hyprwhspr는 클라우드 엔진을 선택 사항으로 밝히고 있습니다.',
       '**모델을 내려받기 전에 오프라인으로 전환하는 것.** 로컬 앱은 보통 처음 쓸 때 음성 모델을 가져오므로 온라인일 때 미리 내려받으십시오.',
       '**베타나 미리보기를 완성된 앱으로 여기는 것.** 제작사는 Windows용 Blitztext를 베타로, Android용 Hex를 미리보기로 표시합니다.',
-      '**라이선스를 건너뛰는 것.** FUTO Voice Input은 소스를 볼 수 있지만 비상업적 사용에 제한이 있고, 컴파일된 VoiceInk 앱은 상용 라이선스입니다. 업무에 쓰기 전에 라이선스를 읽으십시오.',
+      '**라이선스를 건너뛰는 것.** FUTO Voice Input은 소스를 볼 수 있지만 비상업적 사용으로만 제한되고, 컴파일된 VoiceInk 앱은 상용 라이선스입니다. 업무에 쓰기 전에 라이선스를 읽으십시오.',
     ],
   },
   faq: {

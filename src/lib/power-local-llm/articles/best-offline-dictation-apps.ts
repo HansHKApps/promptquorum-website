@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FUTO Voice Input is a free Android app that adds speech-to-text to other keyboards and apps.** According to its maker it runs its speech models on the phone; its record lists 17 languages and Whisper, Parakeet and asr4all models. The maker’s site also offers a one-time licence purchase, which also covers FUTO Keyboard.`,
           `${factsLine('futo-voice-input', 'en', LABELS.en)}`,
-          `Skip it if you need an iPhone app, or if your use is commercial: its FUTO Source First License is source-available with non-commercial use limits, so read it first.`,
+          `Skip it if you need an iPhone app, or if your use is commercial: its FUTO Source First License is source-available and allows non-commercial use only, so read it first.`,
         ],
       },
       pick_hex: {
@@ -660,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Assuming “local” means nothing leaves the device.** Check the Runs column and the engine setting: VoiceInk, for example, is listed as Hybrid, and hyprwhspr lists cloud engines as optional.`,
           `**Going offline before the model is downloaded.** Local apps usually fetch a speech model on first use, so download it while you are online.`,
           `**Treating a beta or preview as a finished app.** The makers list Blitztext for Windows as a beta and the Hex build for Android as a preview.`,
-          `**Skipping the licence.** FUTO Voice Input is source-available with non-commercial use limits, and the compiled VoiceInk app is under a commercial licence; read the licence before you use either at work.`,
+          `**Skipping the licence.** FUTO Voice Input is source-available and allows non-commercial use only, and the compiled VoiceInk app is under a commercial licence; read the licence before you use either at work.`,
         ],
       },
       faq: {
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FUTO Voice Input ist eine kostenlose Android-App, die anderen Tastaturen und Apps Spracheingabe hinzufügt.** Laut Hersteller führt sie ihre Sprachmodelle auf dem Smartphone aus; im Eintrag stehen 17 Sprachen sowie Whisper-, Parakeet- und asr4all-Modelle. Auf der Website des Herstellers gibt es außerdem eine Lizenz zum einmaligen Kauf, die auch für FUTO Keyboard gilt.`,
           `${factsLine('futo-voice-input', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine iPhone-App brauchen oder sie gewerblich nutzen: Die FUTO Source First License ist quellverfügbar mit Einschränkungen für die nicht-kommerzielle Nutzung, lesen Sie sie also zuerst.`,
+          `Verzichten Sie darauf, wenn Sie eine iPhone-App brauchen oder sie gewerblich nutzen: Die FUTO Source First License ist quellverfügbar, erlaubt die Nutzung aber nur für nicht-kommerzielle Zwecke, lesen Sie sie also zuerst.`,
         ],
       },
       pick_hex: {
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: `So haben wir ausgewählt`,
         content: [
-          `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der App-Bewertung daher nicht widersprechen.`,
+          `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der Rezension der App daher nicht widersprechen.`,
           `Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.`,
           `Eine App erscheint nur mit eigener PromptQuorum-Rezension; die im Betriebssystem eingebaute Diktierfunktion steht nicht im Verzeichnis und wird hier nicht behandelt. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.`,
         ],
@@ -929,7 +929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Annehmen, „lokal“ heiße, nichts verlasse das Gerät.** Prüfen Sie die Spalte „Ausführung“ und die Engine-Einstellung: VoiceInk steht etwa als Hybrid im Eintrag, und hyprwhspr führt Cloud-Engines als optional auf.`,
           `**Offline gehen, bevor das Modell geladen ist.** Lokale Apps holen ein Sprachmodell meist beim ersten Start; laden Sie es herunter, solange Sie online sind.`,
           `**Eine Beta oder Vorschau für eine fertige App halten.** Die Hersteller führen Blitztext für Windows als Beta und die Hex-Version für Android als Vorschau.`,
-          `**Die Lizenz überspringen.** FUTO Voice Input ist quellverfügbar mit Einschränkungen für die nicht-kommerzielle Nutzung, und die kompilierte VoiceInk-App steht unter einer kommerziellen Lizenz; lesen Sie die Lizenz, bevor Sie eine der beiden beruflich nutzen.`,
+          `**Die Lizenz überspringen.** FUTO Voice Input ist quellverfügbar, erlaubt die Nutzung aber nur für nicht-kommerzielle Zwecke, und die kompilierte VoiceInk-App steht unter einer kommerziellen Lizenz; lesen Sie die Lizenz, bevor Sie eine der beiden beruflich nutzen.`,
         ],
       },
       faq: {
@@ -1145,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FUTO Voice Input est une application Android gratuite qui ajoute la saisie vocale à d’autres claviers et applications.** Selon l’éditeur, elle exécute ses modèles vocaux sur le téléphone ; sa fiche indique 17 langues et des modèles Whisper, Parakeet et asr4all. Le site de l’éditeur propose aussi l’achat d’une licence unique, valable également pour FUTO Keyboard.`,
           `${factsLine('futo-voice-input', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous avez besoin d’une application pour iPhone ou d’un usage professionnel : sa FUTO Source First License donne accès au code source avec des limites pour l’usage non commercial ; lisez-la d’abord.`,
+          `Passez votre chemin si vous avez besoin d’une application pour iPhone ou d’un usage professionnel : sa FUTO Source First License donne accès au code source, mais limite l’usage à des fins non commerciales ; lisez-la d’abord.`,
         ],
       },
       pick_hex: {
@@ -1198,7 +1198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Croire que « local » signifie que rien ne quitte l’appareil.** Vérifiez la colonne « Exécution » et le réglage du moteur : VoiceInk, par exemple, est indiqué comme Hybride, et hyprwhspr présente les moteurs cloud comme optionnels.`,
           `**Passer hors ligne avant le téléchargement du modèle.** Les applications locales récupèrent en général un modèle vocal au premier lancement ; téléchargez-le tant que vous êtes en ligne.`,
           `**Prendre une bêta ou un aperçu pour une application aboutie.** Les éditeurs présentent Blitztext pour Windows comme une bêta et la version Android de Hex comme un aperçu.`,
-          `**Ignorer la licence.** FUTO Voice Input donne accès au code source avec des limites pour l’usage non commercial, et l’application VoiceInk compilée est sous licence commerciale ; lisez la licence avant d’utiliser l’une ou l’autre au travail.`,
+          `**Ignorer la licence.** FUTO Voice Input donne accès au code source, mais limite l’usage à des fins non commerciales, et l’application VoiceInk compilée est sous licence commerciale ; lisez la licence avant d’utiliser l’une ou l’autre au travail.`,
         ],
       },
       faq: {
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FUTO Voice Inputは、他のキーボードやアプリに音声入力を追加する、無料のAndroidアプリです。** 提供元によると音声モデルはスマートフォン上で動作し、記録には17言語と、Whisper、Parakeet、asr4allのモデルが載っています。提供元のサイトには、FUTO Keyboardでも有効な、1回払いのライセンス購入も用意されています。`,
           `${factsLine('futo-voice-input', 'ja', LABELS.ja)}`,
-          `iPhoneのアプリが必要な場合や、商用で使う場合は見送ってください。FUTO Source First Licenseはソースが公開されていて、非商用利用に制限があるため、先に読んでください。`,
+          `iPhoneのアプリが必要な場合や、商用で使う場合は見送ってください。FUTO Source First Licenseはソースは公開されていますが、利用は非商用に限られているため、先に読んでください。`,
         ],
       },
       pick_hex: {
@@ -1467,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**「ローカル」なら何も端末の外に出ないと思い込むこと。** 「動作環境」の列とエンジン設定を確認してください。たとえばVoiceInkはハイブリッドとされ、hyprwhsprはクラウドのエンジンを任意としています。`,
           `**モデルをダウンロードする前にオフラインにすること。** ローカルのアプリは初回に音声モデルを取得するのが一般的です。オンラインのうちにダウンロードしてください。`,
           `**ベータ版やプレビュー版を完成品だと思うこと。** 提供元は、WindowsのBlitztextをベータ版、Android版のHexをプレビュー版としています。`,
-          `**ライセンスを読まないこと。** FUTO Voice Inputはソースが公開されていて非商用利用に制限があり、コンパイル済みのVoiceInkは商用ライセンスです。仕事で使う前にライセンスを読んでください。`,
+          `**ライセンスを読まないこと。** FUTO Voice Inputはソースは公開されていますが利用は非商用に限られ、コンパイル済みのVoiceInkは商用ライセンスです。仕事で使う前にライセンスを読んでください。`,
         ],
       },
       faq: {
@@ -1683,7 +1683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FUTO Voice Input 是一款免费的安卓应用，可为其他键盘和应用增加语音转文字。** 据开发者称，它在手机上运行语音模型；记录中列出17种语言，以及 Whisper、Parakeet 和 asr4all 模型。开发者网站还提供一次性付费的许可证，同样适用于 FUTO Keyboard。`,
           `${factsLine('futo-voice-input', 'zh', LABELS.zh)}`,
-          `如果你需要 iPhone 应用，或用于商业用途，请跳过它：其 FUTO Source First License 公开源代码，但对非商业使用有限制，请先阅读。`,
+          `如果你需要 iPhone 应用，或用于商业用途，请跳过它：其 FUTO Source First License 公开源代码，但仅允许非商业使用，请先阅读。`,
         ],
       },
       pick_hex: {
@@ -1736,7 +1736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**以为“本地”就是没有任何内容离开设备。** 请查看“运行方式”一列和引擎设置：例如 VoiceInk 被标为混合型，hyprwhspr 把云端引擎列为可选。`,
           `**模型还没下载就断网。** 本地应用通常在首次使用时获取语音模型，请在联网时先下载好。`,
           `**把测试版或预览版当成成熟应用。** 开发者把 Windows 版 Blitztext 标为测试版，把安卓版 Hex 标为预览版。`,
-          `**不看许可证。** FUTO Voice Input 公开源代码但对非商业使用有限制，编译好的 VoiceInk 应用采用商业许可证；在工作中使用前请先阅读许可证。`,
+          `**不看许可证。** FUTO Voice Input 公开源代码但仅允许非商业使用，编译好的 VoiceInk 应用采用商业许可证；在工作中使用前请先阅读许可证。`,
         ],
       },
       faq: {
@@ -1952,7 +1952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FUTO Voice Input es una app gratuita para Android que añade voz a texto a otros teclados y apps.** Según su desarrollador, ejecuta sus modelos de voz en el teléfono; su registro indica 17 idiomas y modelos Whisper, Parakeet y asr4all. El sitio del desarrollador también ofrece comprar una licencia de pago único, válida también para FUTO Keyboard.`,
           `${factsLine('futo-voice-input', 'es', LABELS.es)}`,
-          `Descártala si necesitas una app para iPhone o si la usarás con fines comerciales: su FUTO Source First License da acceso al código fuente con límites para el uso no comercial, así que léela antes.`,
+          `Descártala si necesitas una app para iPhone o si la usarás con fines comerciales: su FUTO Source First License da acceso al código fuente, pero limita el uso a fines no comerciales, así que léela antes.`,
         ],
       },
       pick_hex: {
@@ -2005,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Suponer que «local» significa que nada sale del dispositivo.** Revisa la columna «Ejecución» y el ajuste del motor: VoiceInk, por ejemplo, figura como Híbrida, y hyprwhspr presenta los motores en la nube como opcionales.`,
           `**Quedarte sin conexión antes de descargar el modelo.** Las apps locales suelen obtener un modelo de voz en el primer uso; descárgalo mientras tienes conexión.`,
           `**Tomar una beta o un avance por una app terminada.** Los desarrolladores presentan Blitztext para Windows como beta y la versión de Hex para Android como avance.`,
-          `**Saltarte la licencia.** FUTO Voice Input da acceso al código fuente con límites para el uso no comercial, y la app compilada de VoiceInk tiene una licencia comercial; lee la licencia antes de usar cualquiera de las dos en el trabajo.`,
+          `**Saltarte la licencia.** FUTO Voice Input da acceso al código fuente, pero limita el uso a fines no comerciales, y la app compilada de VoiceInk tiene una licencia comercial; lee la licencia antes de usar cualquiera de las dos en el trabajo.`,
         ],
       },
       faq: {
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O FUTO Voice Input é um app gratuito para Android que adiciona voz para texto a outros teclados e apps.** Segundo o desenvolvedor, ele executa os modelos de voz no celular; o registro lista 17 idiomas e modelos Whisper, Parakeet e asr4all. O site do desenvolvedor também oferece a compra de uma licença de pagamento único, válida também para o FUTO Keyboard.`,
           `${factsLine('futo-voice-input', 'pt', LABELS.pt)}`,
-          `Deixe de lado se você precisa de um app para iPhone ou vai usá-lo comercialmente: a FUTO Source First License dá acesso ao código-fonte com limites para o uso não comercial, então leia antes.`,
+          `Deixe de lado se você precisa de um app para iPhone ou vai usá-lo comercialmente: a FUTO Source First License dá acesso ao código-fonte, mas limita o uso a fins não comerciais, então leia antes.`,
         ],
       },
       pick_hex: {
@@ -2274,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Achar que “local” significa que nada sai do dispositivo.** Confira a coluna “Execução” e a configuração do motor: o VoiceInk, por exemplo, aparece como Híbrido, e o hyprwhspr apresenta os motores de nuvem como opcionais.`,
           `**Ficar offline antes de baixar o modelo.** Apps locais costumam buscar um modelo de voz no primeiro uso; baixe-o enquanto você tem internet.`,
           `**Tratar uma beta ou prévia como app finalizado.** Os desenvolvedores apresentam o Blitztext para Windows como beta e a versão do Hex para Android como prévia.`,
-          `**Pular a licença.** O FUTO Voice Input dá acesso ao código-fonte com limites para o uso não comercial, e o app compilado do VoiceInk tem licença comercial; leia a licença antes de usar qualquer um dos dois no trabalho.`,
+          `**Pular a licença.** O FUTO Voice Input dá acesso ao código-fonte, mas limita o uso a fins não comerciais, e o app compilado do VoiceInk tem licença comercial; leia a licença antes de usar qualquer um dos dois no trabalho.`,
         ],
       },
       faq: {
@@ -2490,7 +2490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FUTO Voice Input تطبيق Android مجاني يضيف تحويل الكلام إلى نص إلى لوحات المفاتيح والتطبيقات الأخرى.** وفق الجهة المطورة يشغّل نماذج الصوت على الهاتف؛ ويذكر سجله 17 لغة ونماذج Whisper وParakeet وasr4all. ويعرض موقع الجهة المطورة أيضًا شراء ترخيص بدفعة واحدة يصلح كذلك لـ FUTO Keyboard.`,
           `${factsLine('futo-voice-input', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تحتاج تطبيقًا لـ iPhone أو ستستخدمه تجاريًا: فترخيصه FUTO Source First License يتيح الاطلاع على الشيفرة المصدرية مع قيود على الاستخدام غير التجاري، فاقرأه أولًا.`,
+          `تجاوزه إذا كنت تحتاج تطبيقًا لـ iPhone أو ستستخدمه تجاريًا: فترخيصه FUTO Source First License يتيح الاطلاع على الشيفرة المصدرية لكنه يقصر الاستخدام على الأغراض غير التجارية، فاقرأه أولًا.`,
         ],
       },
       pick_hex: {
@@ -2543,7 +2543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**افتراض أن «محلي» يعني ألا يغادر شيء الجهاز.** تحقق من عمود «التشغيل» وإعداد المحرك: فـ VoiceInk مثلًا مصنَّف هجينًا، وhyprwhspr يذكر المحركات السحابية على أنها اختيارية.`,
           `**قطع الاتصال قبل تنزيل النموذج.** تجلب التطبيقات المحلية نموذج الصوت عادةً عند أول استخدام، فنزّله وأنت متصل.`,
           `**اعتبار النسخة التجريبية أو المعاينة تطبيقًا مكتملًا.** تصنّف الجهات المطورة Blitztext لنظام Windows نسخة تجريبية، ونسخة Hex لنظام Android معاينة.`,
-          `**تجاهل الترخيص.** FUTO Voice Input يتيح الاطلاع على الشيفرة المصدرية مع قيود على الاستخدام غير التجاري، وتطبيق VoiceInk المجمَّع بترخيص تجاري؛ فاقرأ الترخيص قبل استخدام أيٍّ منهما في العمل.`,
+          `**تجاهل الترخيص.** FUTO Voice Input يتيح الاطلاع على الشيفرة المصدرية لكنه يقصر الاستخدام على الأغراض غير التجارية، وتطبيق VoiceInk المجمَّع بترخيص تجاري؛ فاقرأ الترخيص قبل استخدام أيٍّ منهما في العمل.`,
         ],
       },
       faq: {
@@ -2759,7 +2759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FUTO Voice Input은 다른 키보드와 앱에 음성 텍스트 변환을 더해 주는 무료 Android 앱입니다.** 제작사에 따르면 음성 모델을 스마트폰에서 실행하며, 기록에는 17개 언어와 Whisper, Parakeet, asr4all 모델이 나와 있습니다. 제작사 사이트에서는 FUTO Keyboard에서도 쓸 수 있는 일회성 라이선스 구매도 제공합니다.`,
           `${factsLine('futo-voice-input', 'ko', LABELS.ko)}`,
-          `iPhone 앱이 필요하거나 상업적으로 쓸 계획이라면 건너뛰십시오. FUTO Source First License는 소스를 볼 수 있지만 비상업적 사용에 제한이 있으므로 먼저 읽어 보십시오.`,
+          `iPhone 앱이 필요하거나 상업적으로 쓸 계획이라면 건너뛰십시오. FUTO Source First License는 소스를 볼 수 있지만 비상업적 사용으로만 제한되므로 먼저 읽어 보십시오.`,
         ],
       },
       pick_hex: {
@@ -2812,7 +2812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**"로컬"이면 아무것도 기기를 떠나지 않는다고 생각하는 것.** "실행 방식" 열과 엔진 설정을 확인하십시오. 예를 들어 VoiceInk는 하이브리드로 표시되고, hyprwhspr는 클라우드 엔진을 선택 사항으로 밝히고 있습니다.`,
           `**모델을 내려받기 전에 오프라인으로 전환하는 것.** 로컬 앱은 보통 처음 쓸 때 음성 모델을 가져오므로 온라인일 때 미리 내려받으십시오.`,
           `**베타나 미리보기를 완성된 앱으로 여기는 것.** 제작사는 Windows용 Blitztext를 베타로, Android용 Hex를 미리보기로 표시합니다.`,
-          `**라이선스를 건너뛰는 것.** FUTO Voice Input은 소스를 볼 수 있지만 비상업적 사용에 제한이 있고, 컴파일된 VoiceInk 앱은 상용 라이선스입니다. 업무에 쓰기 전에 라이선스를 읽으십시오.`,
+          `**라이선스를 건너뛰는 것.** FUTO Voice Input은 소스를 볼 수 있지만 비상업적 사용으로만 제한되고, 컴파일된 VoiceInk 앱은 상용 라이선스입니다. 업무에 쓰기 전에 라이선스를 읽으십시오.`,
         ],
       },
       faq: {

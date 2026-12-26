@@ -94,7 +94,7 @@ export const copy: ListCopy = {
       role: 'entrada de voz para Android con otros teclados',
       bestFor: 'Android',
       why: '**FUTO Voice Input es una app gratuita para Android que añade voz a texto a otros teclados y apps.** Según su desarrollador, ejecuta sus modelos de voz en el teléfono; su registro indica 17 idiomas y modelos Whisper, Parakeet y asr4all. El sitio del desarrollador también ofrece comprar una licencia de pago único, válida también para FUTO Keyboard.',
-      skip: 'Descártala si necesitas una app para iPhone o si la usarás con fines comerciales: su FUTO Source First License da acceso al código fuente con límites para el uso no comercial, así que léela antes.',
+      skip: 'Descártala si necesitas una app para iPhone o si la usarás con fines comerciales: su FUTO Source First License da acceso al código fuente, pero limita el uso a fines no comerciales, así que léela antes.',
     },
     {
       slug: 'hex',
@@ -137,7 +137,7 @@ export const copy: ListCopy = {
       '**Suponer que «local» significa que nada sale del dispositivo.** Revisa la columna «Ejecución» y el ajuste del motor: VoiceInk, por ejemplo, figura como Híbrida, y hyprwhspr presenta los motores en la nube como opcionales.',
       '**Quedarte sin conexión antes de descargar el modelo.** Las apps locales suelen obtener un modelo de voz en el primer uso; descárgalo mientras tienes conexión.',
       '**Tomar una beta o un avance por una app terminada.** Los desarrolladores presentan Blitztext para Windows como beta y la versión de Hex para Android como avance.',
-      '**Saltarte la licencia.** FUTO Voice Input da acceso al código fuente con límites para el uso no comercial, y la app compilada de VoiceInk tiene una licencia comercial; lee la licencia antes de usar cualquiera de las dos en el trabajo.',
+      '**Saltarte la licencia.** FUTO Voice Input da acceso al código fuente, pero limita el uso a fines no comerciales, y la app compilada de VoiceInk tiene una licencia comercial; lee la licencia antes de usar cualquiera de las dos en el trabajo.',
     ],
   },
   faq: {
