@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Speed (7B Q4_0)": "75.6 tok/s",
             "Observed US price": "Used $310–350 sold",
           },
-          { GPU: "RTX 5070", VRAM: "12 GB", "Speed (7B Q4_0)": "127.5 tok/s", "Observed US price": "From $725 / Amazon $990" },
+          { GPU: "RTX 5070", VRAM: "12 GB", "Speed (7B Q4_0)": "127.5 tok/s", "Observed US price": "From $919 / Amazon $990" },
           {
             GPU: "RTX 5060 Ti",
             VRAM: "16 GB",
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5070",
             VRAM: "12 GB",
             "Velocidad (7B Q4_0)": "127.5 tok/s",
-            "Precio observado (EE. UU.)": "Desde $725 / Amazon $990",
+            "Precio observado (EE. UU.)": "Desde $919 / Amazon $990",
           },
           {
             GPU: "RTX 5060 Ti",
@@ -1038,7 +1038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "السرعة (7B Q4_0)": "75.6 tok/s",
             "السعر المرصود (أمريكا)": "مستعملة، بيعت $310–350",
           },
-          { GPU: "RTX 5070", VRAM: "12 GB", "السرعة (7B Q4_0)": "127.5 tok/s", "السعر المرصود (أمريكا)": "جديدة من $725 / Amazon $990" },
+          { GPU: "RTX 5070", VRAM: "12 GB", "السرعة (7B Q4_0)": "127.5 tok/s", "السعر المرصود (أمريكا)": "جديدة من $919 / Amazon $990" },
           {
             GPU: "RTX 5060 Ti",
             VRAM: "16 GB",
@@ -1506,7 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5070",
             VRAM: "12 GB",
             "Velocidade (7B Q4_0)": "127.5 tok/s",
-            "Preço observado (EUA)": "A partir de $725 / Amazon $990",
+            "Preço observado (EUA)": "A partir de $919 / Amazon $990",
           },
           {
             GPU: "RTX 5060 Ti",
@@ -1975,7 +1975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             GPU: "RTX 5070",
             VRAM: "12 GB",
             "Tempo (7B Q4_0)": "127,5 Token/s",
-            "Beobachteter US-Preis": "Ab 725 $ / Amazon 990 $",
+            "Beobachteter US-Preis": "Ab 919 $ / Amazon 990 $",
           },
           {
             GPU: "RTX 5060 Ti",
@@ -2440,7 +2440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Vitesse (7B Q4_0)": "75.6 tok/s",
             "Prix observé (É.-U.)": "Occasion vendue 310–350 $",
           },
-          { GPU: "RTX 5070", VRAM: "12 Go", "Vitesse (7B Q4_0)": "127.5 tok/s", "Prix observé (É.-U.)": "Dès 725 $ / Amazon 990 $" },
+          { GPU: "RTX 5070", VRAM: "12 Go", "Vitesse (7B Q4_0)": "127.5 tok/s", "Prix observé (É.-U.)": "Dès 919 $ / Amazon 990 $" },
           {
             GPU: "RTX 5060 Ti",
             VRAM: "16 Go",
@@ -2888,7 +2888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           { GPU: "RTX 3060", VRAM: "12 GB", "速度（7B Q4_0）": "75.6 tok/s", "観測価格（米国）": "中古成約 $310–350" },
-          { GPU: "RTX 5070", VRAM: "12 GB", "速度（7B Q4_0）": "127.5 tok/s", "観測価格（米国）": "新品最安$725／Amazon $990" },
+          { GPU: "RTX 5070", VRAM: "12 GB", "速度（7B Q4_0）": "127.5 tok/s", "観測価格（米国）": "新品最安$919／Amazon $990" },
           { GPU: "RTX 5060 Ti", VRAM: "16 GB", "速度（7B Q4_0）": "90.9 tok/s", "観測価格（米国）": "新品最安$829／Amazon $769.99" },
           { GPU: "RTX 5070 Ti", VRAM: "16 GB", "速度（7B Q4_0）": "176.9 tok/s", "観測価格（米国）": "新品最安$1,399／Amazon $1,777.16" },
           { GPU: "RTX 5080", VRAM: "16 GB", "速度（7B Q4_0）": "182.0 tok/s", "観測価格（米国）": "新品最安$1,999／Amazon $2,395" },
@@ -3306,7 +3306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           { GPU: "RTX 3060", "显存": "12 GB", "速度（7B Q4_0）": "75.6 tok/s", "观测美国价格": "二手成交$310–350" },
-          { GPU: "RTX 5070", "显存": "12 GB", "速度（7B Q4_0）": "127.5 tok/s", "观测美国价格": "全新起$725／亚马逊$990" },
+          { GPU: "RTX 5070", "显存": "12 GB", "速度（7B Q4_0）": "127.5 tok/s", "观测美国价格": "全新起$919／亚马逊$990" },
           { GPU: "RTX 5060 Ti", "显存": "16 GB", "速度（7B Q4_0）": "90.9 tok/s", "观测美国价格": "全新起$829／亚马逊$769.99" },
           { GPU: "RTX 5070 Ti", "显存": "16 GB", "速度（7B Q4_0）": "176.9 tok/s", "观测美国价格": "全新起$1,399／亚马逊$1,777.16" },
           { GPU: "RTX 5080", "显存": "16 GB", "速度（7B Q4_0）": "182.0 tok/s", "观测美国价格": "全新起$1,999／亚马逊$2,395" },
@@ -3719,7 +3719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           { GPU: "RTX 3060", VRAM: "12 GB", "속도(7B Q4_0)": "75.6 tok/s", "관측 가격(미국)": "중고 낙찰 $310–350" },
-          { GPU: "RTX 5070", VRAM: "12 GB", "속도(7B Q4_0)": "127.5 tok/s", "관측 가격(미국)": "신품 최저 $725 / Amazon $990" },
+          { GPU: "RTX 5070", VRAM: "12 GB", "속도(7B Q4_0)": "127.5 tok/s", "관측 가격(미국)": "신품 최저 $919 / Amazon $990" },
           { GPU: "RTX 5060 Ti", VRAM: "16 GB", "속도(7B Q4_0)": "90.9 tok/s", "관측 가격(미국)": "신품 최저 $829 / Amazon $769.99" },
           { GPU: "RTX 5070 Ti", VRAM: "16 GB", "속도(7B Q4_0)": "176.9 tok/s", "관측 가격(미국)": "신품 최저 $1,399 / Amazon $1,777.16" },
           { GPU: "RTX 5080", VRAM: "16 GB", "속도(7B Q4_0)": "182.0 tok/s", "관측 가격(미국)": "신품 최저 $1,999 / Amazon $2,395" },

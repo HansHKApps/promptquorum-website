@@ -212,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is a cloud GPU always cheaper for occasional use?",
-            "a": "For a few hours a month, yes: 10 hours on a Lambda A100 40 GB costs $19.90 and needs no hardware purchase. Break-even only matters once you use a GPU for hundreds of hours."
+            "a": "For a few hours a month, yes: 10 hours on a Lambda A100 40 GB costs $19.90 and needs no hardware purchase. Break-even only matters once you use a GPU for thousands of hours."
           },
           {
             "q": "Which cloud price should I compare my GPU against?",
@@ -281,7 +281,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AWS EC2 g4dn.2xlarge price listing (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), third-party index, read 23 December 2026",
           "[aliteq: Vast.ai review](https://aliteq.com/vast-ai-review), third-party affiliate review site (its page says it earns a commission through referral links), hourly feed of 18 December 2026, read 23 December 2026",
           "NVIDIA specifications: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) and [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), read 23 December 2026",
-          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), RTX 3090, 4090 and 5090 new and used price ranges for the purchase-price examples (page dated 27 November 2026), read 23 December 2026",
+          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), used RTX 3090 sold-listing median for the purchase-price example (page dated 27 November 2026), read 23 December 2026",
+          "[Tom’s Hardware: GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices), RTX 4090 and RTX 5090 new prices, 21 December 2026",
           "[NoctHost: GPU LLM speed table](https://nocthost.com/gpu-llm-speed), third-party vendor benchmark, measured 15 November 2026, read 23 December 2026"
         ]
       }
@@ -332,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Is a cloud GPU always cheaper for occasional use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For a few hours a month, yes: 10 hours on a Lambda A100 40 GB costs $19.90 and needs no hardware purchase. Break-even only matters once you use a GPU for hundreds of hours."
+            "text": "For a few hours a month, yes: 10 hours on a Lambda A100 40 GB costs $19.90 and needs no hardware purchase. Break-even only matters once you use a GPU for thousands of hours."
           }
         },
         {
@@ -618,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Una GPU en la nube siempre sale más barata para un uso ocasional?",
-            "a": "Para unas pocas horas al mes, sí: 10 horas en una A100 de 40 GB en Lambda cuestan 19,90 $ y no requieren comprar hardware. El punto de equilibrio solo importa cuando usas una GPU durante cientos de horas."
+            "a": "Para unas pocas horas al mes, sí: 10 horas en una A100 de 40 GB en Lambda cuestan 19,90 $ y no requieren comprar hardware. El punto de equilibrio solo importa cuando usas una GPU durante miles de horas."
           },
           {
             "q": "¿Con qué precio de la nube debo comparar mi GPU?",
@@ -687,7 +688,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Lista de precios de AWS EC2 g4dn.2xlarge (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), índice de terceros, leída el 23 de diciembre de 2026",
           "[aliteq: reseña de Vast.ai](https://aliteq.com/vast-ai-review), sitio de reseñas de terceros con enlaces de afiliado (su página dice que gana una comisión por ellos), feed horario del 18 de diciembre de 2026, leído el 23 de diciembre de 2026",
           "Especificaciones de NVIDIA: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) y [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), leídas el 23 de diciembre de 2026",
-          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), rangos de precios de RTX 3090, 4090 y 5090 nuevas y usadas para los ejemplos de precio de compra (página fechada el 27 de noviembre de 2026), leída el 23 de diciembre de 2026",
+          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), mediana de ventas de RTX 3090 usadas para el ejemplo de precio de compra (página fechada el 27 de noviembre de 2026), leída el 23 de diciembre de 2026",
+          "[Tom’s Hardware: GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices), precios nuevos de RTX 4090 y RTX 5090, 21 de diciembre de 2026",
           "[NoctHost: tabla de velocidad de GPU para LLM](https://nocthost.com/gpu-llm-speed), benchmark de proveedor de terceros, medido el 15 de noviembre de 2026, leído el 23 de diciembre de 2026"
         ]
       }
@@ -738,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Una GPU en la nube siempre sale más barata para un uso ocasional?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Para unas pocas horas al mes, sí: 10 horas en una A100 de 40 GB en Lambda cuestan 19,90 $ y no requieren comprar hardware. El punto de equilibrio solo importa cuando usas una GPU durante cientos de horas."
+            "text": "Para unas pocas horas al mes, sí: 10 horas en una A100 de 40 GB en Lambda cuestan 19,90 $ y no requieren comprar hardware. El punto de equilibrio solo importa cuando usas una GPU durante miles de horas."
           }
         },
         {
@@ -1024,7 +1026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل GPU السحابية أرخص دائمًا للاستخدام العرضي؟",
-            "a": "لبضع ساعات في الشهر، نعم: 10 ساعات على A100 40 GB لدى Lambda تكلّف 19.90 دولارًا ولا تتطلب شراء عتاد. ولا يهم التعادل إلا حين تستخدم GPU مئات الساعات."
+            "a": "لبضع ساعات في الشهر، نعم: 10 ساعات على A100 40 GB لدى Lambda تكلّف 19.90 دولارًا ولا تتطلب شراء عتاد. ولا يهم التعادل إلا حين تستخدم GPU آلاف الساعات."
           },
           {
             "q": "بأي سعر سحابي يجب أن أقارن وحدة GPU الخاصة بي؟",
@@ -1093,7 +1095,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[قائمة أسعار AWS EC2 g4dn.2xlarge (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge)، فهرس من جهة خارجية، قُرئت في 23 ديسمبر 2026",
           "[aliteq: مراجعة Vast.ai](https://aliteq.com/vast-ai-review)، موقع مراجعات خارجي بروابط إحالة (تذكر صفحته أنه يكسب عمولة منها)، بيانات ساعية بتاريخ 18 ديسمبر 2026، قُرئت في 23 ديسمبر 2026",
           "مواصفات NVIDIA: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/) و[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) و[RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/)، قُرئت في 23 ديسمبر 2026",
-          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، نطاقات أسعار RTX 3090 وRTX 4090 وRTX 5090 الجديدة والمستعملة لأمثلة سعر الشراء (الصفحة مؤرخة في 27 نوفمبر 2026)، قُرئت في 23 ديسمبر 2026",
+          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، وسيط مبيعات RTX 3090 المستعملة لمثال سعر الشراء (الصفحة مؤرخة في 27 نوفمبر 2026)، قُرئت في 23 ديسمبر 2026",
+          "[Tom’s Hardware: GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices)، أسعار الجديد لبطاقتي RTX 4090 وRTX 5090، 21 ديسمبر 2026",
           "[NoctHost: جدول سرعة GPU لنماذج LLM](https://nocthost.com/gpu-llm-speed)، اختبار أداء من مزوّد خارجي، أُجري القياس في 15 نوفمبر 2026، وقُرئ في 23 ديسمبر 2026"
         ]
       }
@@ -1144,7 +1147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "هل GPU السحابية أرخص دائمًا للاستخدام العرضي؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "لبضع ساعات في الشهر، نعم: 10 ساعات على A100 40 GB لدى Lambda تكلّف 19.90 دولارًا ولا تتطلب شراء عتاد. ولا يهم التعادل إلا حين تستخدم GPU مئات الساعات."
+            "text": "لبضع ساعات في الشهر، نعم: 10 ساعات على A100 40 GB لدى Lambda تكلّف 19.90 دولارًا ولا تتطلب شراء عتاد. ولا يهم التعادل إلا حين تستخدم GPU آلاف الساعات."
           }
         },
         {
@@ -1430,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Uma GPU na nuvem é sempre mais barata para uso ocasional?",
-            "a": "Para poucas horas por mês, sim: 10 horas em uma A100 de 40 GB na Lambda custam US$ 19,90 e não exigem compra de hardware. O ponto de equilíbrio só importa quando você usa uma GPU por centenas de horas."
+            "a": "Para poucas horas por mês, sim: 10 horas em uma A100 de 40 GB na Lambda custam US$ 19,90 e não exigem compra de hardware. O ponto de equilíbrio só importa quando você usa uma GPU por milhares de horas."
           },
           {
             "q": "Com qual preço da nuvem devo comparar minha GPU?",
@@ -1499,7 +1502,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Lista de preços do AWS EC2 g4dn.2xlarge (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), índice de terceiros, lida em 23 de dezembro de 2026",
           "[aliteq: análise da Vast.ai](https://aliteq.com/vast-ai-review), site de análises de terceiros com links de afiliado (a página diz que ganha comissão por eles), feed horário de 18 de dezembro de 2026, lido em 23 de dezembro de 2026",
           "Especificações da NVIDIA: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) e [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), lidas em 23 de dezembro de 2026",
-          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), faixas de preço de RTX 3090, 4090 e 5090 novas e usadas para os exemplos de preço de compra (página datada de 27 de novembro de 2026), lida em 23 de dezembro de 2026",
+          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), mediana de vendas de RTX 3090 usadas para o exemplo de preço de compra (página datada de 27 de novembro de 2026), lida em 23 de dezembro de 2026",
+          "[Tom’s Hardware: GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices), preços novos da RTX 4090 e da RTX 5090, 21 de dezembro de 2026",
           "[NoctHost: tabela de velocidade de GPU para LLM](https://nocthost.com/gpu-llm-speed), benchmark de fornecedor de terceiros, medido em 15 de novembro de 2026, lido em 23 de dezembro de 2026"
         ]
       }
@@ -1550,7 +1554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Uma GPU na nuvem é sempre mais barata para uso ocasional?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Para poucas horas por mês, sim: 10 horas em uma A100 de 40 GB na Lambda custam US$ 19,90 e não exigem compra de hardware. O ponto de equilíbrio só importa quando você usa uma GPU por centenas de horas."
+            "text": "Para poucas horas por mês, sim: 10 horas em uma A100 de 40 GB na Lambda custam US$ 19,90 e não exigem compra de hardware. O ponto de equilíbrio só importa quando você usa uma GPU por milhares de horas."
           }
         },
         {
@@ -1836,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist eine Cloud-GPU bei gelegentlicher Nutzung immer günstiger?",
-            "a": "Bei wenigen Stunden im Monat ja: 10 Stunden auf einer Lambda A100 40 GB kosten 19,90 $ und erfordern keinen Hardwarekauf. Der Break-even spielt erst eine Rolle, wenn Sie eine GPU hunderte Stunden nutzen."
+            "a": "Bei wenigen Stunden im Monat ja: 10 Stunden auf einer Lambda A100 40 GB kosten 19,90 $ und erfordern keinen Hardwarekauf. Der Break-even spielt erst eine Rolle, wenn Sie eine GPU Tausende Stunden nutzen."
           },
           {
             "q": "Mit welchem Cloud-Preis sollte ich meine GPU vergleichen?",
@@ -1905,7 +1909,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AWS EC2 g4dn.2xlarge Preisliste (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), Drittanbieter-Index, gelesen am 23. Dezember 2026",
           "[aliteq: Vast.ai-Bewertung](https://aliteq.com/vast-ai-review), Bewertungsseite eines Dritten mit Affiliate-Links (laut eigener Seite mit Provision), stündlicher Feed vom 18. Dezember 2026, gelesen am 23. Dezember 2026",
           "NVIDIA-Spezifikationen: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) und [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), gelesen am 23. Dezember 2026",
-          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), Preisspannen für neue und gebrauchte RTX 3090, 4090 und 5090 für die Kaufpreis-Beispiele (Seite datiert auf den 27. November 2026), gelesen am 23. Dezember 2026",
+          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), Verkaufsmedian gebrauchter RTX 3090 für das Kaufpreis-Beispiel (Seite datiert auf den 27. November 2026), gelesen am 23. Dezember 2026",
+          "[Tom’s Hardware: GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices), Neupreise für RTX 4090 und RTX 5090, 21. Dezember 2026",
           "[NoctHost: GPU-LLM-Geschwindigkeitstabelle](https://nocthost.com/gpu-llm-speed), Hersteller-Benchmark eines Drittanbieters, gemessen am 15. November 2026, gelesen am 23. Dezember 2026"
         ]
       }
@@ -1956,7 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Ist eine Cloud-GPU bei gelegentlicher Nutzung immer günstiger?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bei wenigen Stunden im Monat ja: 10 Stunden auf einer Lambda A100 40 GB kosten 19,90 $ und erfordern keinen Hardwarekauf. Der Break-even spielt erst eine Rolle, wenn Sie eine GPU hunderte Stunden nutzen."
+            "text": "Bei wenigen Stunden im Monat ja: 10 Stunden auf einer Lambda A100 40 GB kosten 19,90 $ und erfordern keinen Hardwarekauf. Der Break-even spielt erst eine Rolle, wenn Sie eine GPU Tausende Stunden nutzen."
           }
         },
         {
@@ -2243,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "たまにしか使わないなら、クラウドGPUは常に安いですか？",
-            "a": "月に数時間なら安いです。LambdaのA100 40GBで10時間使っても19.90ドルで、ハードウェアの購入は不要です。損益分岐が意味を持つのは、GPUを数百時間使う場合からです。"
+            "a": "月に数時間なら安いです。LambdaのA100 40GBで10時間使っても19.90ドルで、ハードウェアの購入は不要です。損益分岐が意味を持つのは、GPUを数千時間使う場合からです。"
           },
           {
             "q": "自分のGPUはどのクラウド料金と比べればよいですか？",
@@ -2313,7 +2318,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[aliteq：Vast.aiのレビュー](https://aliteq.com/vast-ai-review)、第三者のアフィリエイト型レビューサイト（紹介リンクで手数料を得るとページに記載）、2026年12月18日の時間別フィード、2026年12月23日に読み取った",
           "[価格.com：RTX 4090の検索結果](https://search.kakaku.com/RTX%204090/)、2026年12月23日に読み取った",
           "NVIDIAの仕様：[GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)、[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)、[RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/)、2026年12月23日に読み取った",
-          "[InsiderLLM：NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、購入価格の例に使ったRTX 3090・4090・5090の新品・中古の価格帯（ページの日付は2026年11月27日）、2026年12月23日に読み取った",
+          "[InsiderLLM：NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、購入価格の例に使った中古RTX 3090の売却済み中央値（ページの日付は2026年11月27日）、2026年12月23日に読み取った",
+          "[Tom’s Hardware: GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices)、RTX 4090とRTX 5090の新品価格、2026年12月21日",
           "[NoctHost：GPU LLM速度表](https://nocthost.com/gpu-llm-speed)、第三者のベンダーベンチマーク、2026年11月15日測定、2026年12月23日に読み取った"
         ]
       }
@@ -2364,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "たまにしか使わないなら、クラウドGPUは常に安いですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "月に数時間なら安いです。LambdaのA100 40GBで10時間使っても19.90ドルで、ハードウェアの購入は不要です。損益分岐が意味を持つのは、GPUを数百時間使う場合からです。"
+            "text": "月に数時間なら安いです。LambdaのA100 40GBで10時間使っても19.90ドルで、ハードウェアの購入は不要です。損益分岐が意味を持つのは、GPUを数千時間使う場合からです。"
           }
         },
         {
@@ -2650,7 +2656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Un GPU cloud est-il toujours moins cher pour un usage occasionnel ?",
-            "a": "Pour quelques heures par mois, oui : 10 heures sur un A100 40 Go chez Lambda coûtent 19,90 $ et ne demandent aucun achat de matériel. Le seuil de rentabilité n'a d'importance qu'à partir de centaines d'heures d'usage d'un GPU."
+            "a": "Pour quelques heures par mois, oui : 10 heures sur un A100 40 Go chez Lambda coûtent 19,90 $ et ne demandent aucun achat de matériel. Le seuil de rentabilité n'a d'importance qu'à partir de milliers d'heures d'usage d'un GPU."
           },
           {
             "q": "Avec quel prix cloud dois-je comparer mon GPU ?",
@@ -2719,7 +2725,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Liste de prix AWS EC2 g4dn.2xlarge (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), index tiers, lu le 23 décembre 2026",
           "[aliteq : avis sur Vast.ai](https://aliteq.com/vast-ai-review), site d'avis tiers à liens d'affiliation (sa page indique percevoir une commission), flux horaire du 18 décembre 2026, lu le 23 décembre 2026",
           "Spécifications NVIDIA : [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) et [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), lues le 23 décembre 2026",
-          "[InsiderLLM : NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fourchettes de prix RTX 3090, 4090 et 5090 neuves et d'occasion pour les exemples de prix d'achat (page datée du 27 novembre 2026), lue le 23 décembre 2026",
+          "[InsiderLLM : NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), médiane des ventes de RTX 3090 d'occasion pour l'exemple de prix d'achat (page datée du 27 novembre 2026), lue le 23 décembre 2026",
+          "[Tom’s Hardware: GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices), prix neufs des RTX 4090 et RTX 5090, 21 décembre 2026",
           "[NoctHost : tableau de vitesse GPU LLM](https://nocthost.com/gpu-llm-speed), benchmark de fournisseur tiers, mesuré le 15 novembre 2026, lu le 23 décembre 2026"
         ]
       }
@@ -2770,7 +2777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Un GPU cloud est-il toujours moins cher pour un usage occasionnel ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pour quelques heures par mois, oui : 10 heures sur un A100 40 Go chez Lambda coûtent 19,90 $ et ne demandent aucun achat de matériel. Le seuil de rentabilité n'a d'importance qu'à partir de centaines d'heures d'usage d'un GPU."
+            "text": "Pour quelques heures par mois, oui : 10 heures sur un A100 40 Go chez Lambda coûtent 19,90 $ et ne demandent aucun achat de matériel. Le seuil de rentabilité n'a d'importance qu'à partir de milliers d'heures d'usage d'un GPU."
           }
         },
         {
@@ -3056,7 +3063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "偶尔使用时，云GPU总是更便宜吗？",
-            "a": "每月只用几个小时的话，是的：在Lambda的A100 40 GB上用10小时只需19.90美元，无需购买硬件。只有当你使用GPU达到数百小时，回本时间才有意义。"
+            "a": "每月只用几个小时的话，是的：在Lambda的A100 40 GB上用10小时只需19.90美元，无需购买硬件。只有当你使用GPU达到数千小时，回本时间才有意义。"
           },
           {
             "q": "我的GPU应该对比哪个云端价格？",
@@ -3125,7 +3132,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AWS EC2 g4dn.2xlarge价格列表（Vantage）](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge)，第三方索引，读取于2026年12月23日",
           "[aliteq：Vast.ai评测](https://aliteq.com/vast-ai-review)，第三方评测网站（其页面称通过推荐链接获得佣金），2026年12月18日的按小时数据，读取于2026年12月23日",
           "NVIDIA规格：[GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)、[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)和[RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/)，读取于2026年12月23日",
-          "[InsiderLLM：NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，用于购买价格示例的RTX 3090、4090和5090新品与二手价格区间（页面日期为2026年11月27日），读取于2026年12月23日",
+          "[InsiderLLM：NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，用于购买价格示例的二手RTX 3090成交中位价（页面日期为2026年11月27日），读取于2026年12月23日",
+          "[Tom’s Hardware: GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices)，RTX 4090与RTX 5090全新价格，2026年12月21日",
           "[NoctHost：GPU LLM速度表](https://nocthost.com/gpu-llm-speed)，第三方厂商基准测试，测量于2026年11月15日，读取于2026年12月23日"
         ]
       }
@@ -3176,7 +3184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "偶尔使用时，云GPU总是更便宜吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "每月只用几个小时的话，是的：在Lambda的A100 40 GB上用10小时只需19.90美元，无需购买硬件。只有当你使用GPU达到数百小时，回本时间才有意义。"
+            "text": "每月只用几个小时的话，是的：在Lambda的A100 40 GB上用10小时只需19.90美元，无需购买硬件。只有当你使用GPU达到数千小时，回本时间才有意义。"
           }
         },
         {
@@ -3463,7 +3471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "가끔 쓴다면 클라우드 GPU가 항상 더 쌉니까?",
-            "a": "한 달에 몇 시간이라면 그렇습니다. Lambda의 A100 40 GB로 10시간을 써도 19.90달러이고 하드웨어를 살 필요가 없습니다. 손익분기가 의미를 갖는 것은 GPU를 수백 시간 쓰는 경우부터입니다."
+            "a": "한 달에 몇 시간이라면 그렇습니다. Lambda의 A100 40 GB로 10시간을 써도 19.90달러이고 하드웨어를 살 필요가 없습니다. 손익분기가 의미를 갖는 것은 GPU를 수천 시간 쓰는 경우부터입니다."
           },
           {
             "q": "내 GPU는 어떤 클라우드 가격과 비교해야 합니까?",
@@ -3533,7 +3541,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[aliteq: Vast.ai 리뷰](https://aliteq.com/vast-ai-review), 제3자 제휴형 리뷰 사이트(페이지에 추천 링크로 수수료를 받는다고 밝힘), 2026년 12월 18일 시간별 피드, 2026년 12월 23일에 읽음",
           "[다나와: RTX 4090 검색 결과](https://search.danawa.com/dsearch.php?query=RTX+4090), 2026년 12월 23일에 읽음",
           "NVIDIA 사양: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), 2026년 12월 23일에 읽음",
-          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 구매 가격 예시에 쓴 RTX 3090·4090·5090의 신품·중고 가격대(페이지 날짜 2026년 11월 27일), 2026년 12월 23일에 읽음",
+          "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 구매 가격 예시에 쓴 중고 RTX 3090 판매 완료 중앙값(페이지 날짜 2026년 11월 27일), 2026년 12월 23일에 읽음",
+          "[Tom’s Hardware: GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices), RTX 4090과 RTX 5090 신품 가격, 2026년 12월 21일",
           "[NoctHost: GPU LLM 속도표](https://nocthost.com/gpu-llm-speed), 제3자 업체 벤치마크, 2026년 11월 15일 측정, 2026년 12월 23일에 읽음"
         ]
       }
@@ -3584,7 +3593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "가끔 쓴다면 클라우드 GPU가 항상 더 쌉니까?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "한 달에 몇 시간이라면 그렇습니다. Lambda의 A100 40 GB로 10시간을 써도 19.90달러이고 하드웨어를 살 필요가 없습니다. 손익분기가 의미를 갖는 것은 GPU를 수백 시간 쓰는 경우부터입니다."
+            "text": "한 달에 몇 시간이라면 그렇습니다. Lambda의 A100 40 GB로 10시간을 써도 19.90달러이고 하드웨어를 살 필요가 없습니다. 손익분기가 의미를 갖는 것은 GPU를 수천 시간 쓰는 경우부터입니다."
           }
         },
         {

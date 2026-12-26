@@ -13,8 +13,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateLinks: [
       { url: 'https://www.amazon.com/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB on Amazon' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB on Newegg' },
-      { url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB on Amazon' },
-      { url: 'https://www.newegg.com/p/pl?d=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB on Newegg' },
+      { url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB on Amazon' },
+      { url: 'https://www.newegg.com/p/pl?d=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB on Newegg' },
       { url: 'https://www.amazon.com/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB on Amazon' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB on Newegg' },
     ],
@@ -433,7 +433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateLinks: [
       { url: 'https://www.amazon.es/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB en Amazon.es' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB en Newegg' },
-      { url: 'https://www.amazon.es/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB en Amazon.es' },
+      { url: 'https://www.amazon.es/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB en Amazon.es' },
       { url: 'https://www.amazon.es/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB en Amazon.es' },
     ],
     freshness_tier: 'monthly',
@@ -807,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateLinks: [
       { url: 'https://www.amazon.ae/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB على Amazon.ae' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB على Newegg' },
-      { url: 'https://www.amazon.ae/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB على Amazon.ae' },
+      { url: 'https://www.amazon.ae/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB على Amazon.ae' },
       { url: 'https://www.amazon.ae/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB على Amazon.ae' },
     ],
     freshness_tier: 'monthly',
@@ -1175,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateLinks: [
       { url: 'https://www.amazon.com.br/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB na Amazon.com.br' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB na Newegg' },
-      { url: 'https://www.amazon.com.br/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB na Amazon.com.br' },
+      { url: 'https://www.amazon.com.br/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB na Amazon.com.br' },
       { url: 'https://www.amazon.com.br/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB na Amazon.com.br' },
     ],
     freshness_tier: 'monthly',
@@ -1608,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateLinks: [
       { url: 'https://www.amazon.de/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB bei Amazon.de' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB bei Newegg' },
-      { url: 'https://www.amazon.de/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB bei Amazon.de' },
+      { url: 'https://www.amazon.de/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB bei Amazon.de' },
       { url: 'https://www.amazon.de/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB bei Amazon.de' },
     ],
     freshness_tier: 'monthly',
@@ -1986,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateLinks: [
       { url: 'https://www.amazon.fr/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB sur Amazon.fr' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB sur Newegg' },
-      { url: 'https://www.amazon.fr/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB sur Amazon.fr' },
+      { url: 'https://www.amazon.fr/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB sur Amazon.fr' },
       { url: 'https://www.amazon.fr/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB sur Amazon.fr' },
     ],
     freshness_tier: 'monthly',
@@ -2371,10 +2371,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateLinks: [
       { url: 'https://www.amazon.co.jp/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB（Amazon.co.jp）' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB（Newegg）' },
-      { url: 'https://www.amazon.co.jp/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB（Amazon.co.jp）' },
+      { url: 'https://www.amazon.co.jp/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB（Amazon.co.jp）' },
       { url: 'https://www.amazon.co.jp/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB（Amazon.co.jp）' },
       { url: 'https://kakaku.com/search_results/RTX%203060%2012GB/', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', label: '価格.comで「RTX 3060 12GB」の最安値を確認' },
-      { url: 'https://kakaku.com/search_results/RTX%205060%20Ti%2016GB/', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', label: '価格.comで「RTX 5060 Ti 16GB」の最安値を確認', priceRange: '618-850' },
+      { url: 'https://kakaku.com/search_results/RTX%205060%20Ti%2016GB/', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', label: '価格.comで「RTX 5060 Ti 16GB」の最安値を確認', priceRange: '770-850' },
       {
         url: 'https://kakaku.com/search_results/RTX%204070%20Super%2012GB/',
         productName: 'NVIDIA RTX 4070 Super 12GB',
@@ -2804,7 +2804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateLinks: [
       { url: 'https://search.jd.com/Search?keyword=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB（京东）' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB（Newegg）' },
-      { url: 'https://search.jd.com/Search?keyword=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB（京东）' },
+      { url: 'https://search.jd.com/Search?keyword=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB（京东）' },
       { url: 'https://search.jd.com/Search?keyword=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB（京东）' },
     ],
     designSkin: 'hub',
@@ -3149,7 +3149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateLinks: [
       { url: 'https://www.amazon.com/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB (Amazon)' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '310-350', label: 'RTX 3060 12GB (Newegg)' },
-      { url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '618-850', label: 'RTX 5060 Ti 16GB (Amazon)' },
+      { url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB (Amazon)' },
       { url: 'https://www.amazon.com/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB (Amazon)' },
       { url: 'https://search.danawa.com/dsearch.php?query=RTX%203060%2012GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', label: '다나와에서 \'RTX 3060 12GB\' 최저가 확인' },
       {
@@ -3157,7 +3157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         productName: 'NVIDIA RTX 5060 Ti 16GB',
         productCategory: 'gpu',
         label: '다나와에서 \'RTX 5060 Ti 16GB\' 최저가 확인',
-        priceRange: '618-850',
+        priceRange: '770-850',
       },
       {
         url: 'https://search.danawa.com/dsearch.php?query=RTX%204070%20Super%2012GB',

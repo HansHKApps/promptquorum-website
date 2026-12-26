@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**Metric: card price divided by generation speed ($ per tok/s) on the same 7B test.** This is not a cost per million tokens; it ignores electricity, resale value and other models.',
             '**Used, sold listings:** RTX 4090 $2,575-3,010 / 186.2 tok/s = ~$14-16 per tok/s (median ~$15); RTX 5090 $5,660-6,200 / 290.0 tok/s = ~$20-21 (median ~$21). US eBay sold listings excluding shipping ([InsiderLLM tracker, updated 2026-11-27](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)); 4090 sample October 2026, 5090 sample 6-25 November 2026.',
-            '**New, lowest asking price on 21 December 2026:** RTX 4090 $4,799 / 186.2 = ~$26 per tok/s; RTX 5090 $6,999 / 290.0 = ~$24. Each price is the single lowest qualifying listing, not a typical price or a completed sale, and [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) says the 4090 figure may not be current.',
+            '**New, lowest asking price on 21 December 2026:** RTX 4090 $4,799 / 186.2 = ~$26 per tok/s; RTX 5090 $6,999 / 290.0 = ~$24. Each price is the single lowest qualifying listing, not a typical price or a completed sale.',
             '**New, Amazon US on 7 November 2026:** RTX 4090 $4,799.99 / 186.2 = ~$26 per tok/s; RTX 5090 $7,799.98 / 290.0 = ~$27. These are the cheapest new in-stock listings [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) recorded that day.',
             '**Do not mix these groups.** Sold prices, marketplace asking prices and one retailer\'s listings measure different things. Dividing a used sold 4090 price against a new 5090 listing, for example, would not compare like with like.',
             '**Verdict: used, the 4090 costs less per tok/s on the 7B test; new, the two are close.** Used sold listings give ~$14-16 (4090) vs ~$20-21 (5090). On new prices the 5090 was slightly lower on 21 December (~$24 vs ~$26) and the 4090 slightly lower on Amazon US on 7 November (~$26 vs ~$27). Treat this as indicative: other models, quantization and batch sizes change the speed ratio, the two used samples cover different periods, and prices move.',
@@ -156,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Sources',
           items: [
             '[InsiderLLM: NVIDIA GPU price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (updated 2026-11-27): MSRP and US eBay sold prices for used RTX 4090 (October 2026) and RTX 5090 (6-25 November 2026)',
-            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) (October 2026): lowest new asking prices on 21 December 2026',
+            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices): lowest new asking prices on 21 December 2026',
             '[GeekyInc: best graphics cards](https://www.geekyinc.com/best-graphics-cards-2026/): cheapest new in-stock Amazon US listings, 7 November 2026',
             '[llama.cpp CUDA scoreboard, discussion #15013](https://github.com/ggml-org/llama.cpp/discussions/15013): developer-reported Llama 2 7B Q4_0 results (not PromptQuorum measurements)',
             '[NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/): memory, power and system power requirements',
@@ -361,7 +361,7 @@ schema: {
           items: [
             '**Métrica: precio de la tarjeta dividido por la velocidad de generación ($ por tok/s) en la misma prueba de 7B.** No es un coste por millón de tokens; ignora electricidad, valor de reventa y otros modelos.',
             '**Usadas, ventas realizadas:** RTX 4090 $2.575-3.010 / 186.2 tok/s = ~$14-16 por tok/s (mediana ~$15); RTX 5090 $5.660-6.200 / 290.0 tok/s = ~$20-21 (mediana ~$21). Ventas en eBay EE. UU. sin envío ([rastreador de InsiderLLM, actualizado 2026-11-27](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)); muestra de la 4090 de octubre de 2026 y de la 5090 del 6 al 25 de noviembre de 2026.',
-            '**Nuevas, precio de oferta más bajo el 21 de diciembre de 2026:** RTX 4090 $4.799 / 186.2 = ~$26 por tok/s; RTX 5090 $6.999 / 290.0 = ~$24. Cada precio es el único anuncio válido más barato, no un precio típico ni una venta, y [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) advierte de que la cifra de la 4090 puede no estar vigente.',
+            '**Nuevas, precio de oferta más bajo el 21 de diciembre de 2026:** RTX 4090 $4.799 / 186.2 = ~$26 por tok/s; RTX 5090 $6.999 / 290.0 = ~$24. Cada precio es el único anuncio válido más barato, no un precio típico ni una venta.',
             '**Nuevas, Amazon EE. UU. el 7 de noviembre de 2026:** RTX 4090 $4.799,99 / 186.2 = ~$26 por tok/s; RTX 5090 $7.799,98 / 290.0 = ~$27. Son los anuncios nuevos y en stock más baratos que [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) registró ese día.',
             '**No mezcles estos grupos.** Los precios de venta, los precios de oferta de un mercado y los anuncios de una sola tienda miden cosas distintas. Enfrentar, por ejemplo, el precio de venta de una 4090 usada con un anuncio de una 5090 nueva no sería comparar en igualdad de condiciones.',
             '**Veredicto: usada, la 4090 cuesta menos por tok/s en la prueba 7B; nueva, ambas están cerca.** Las ventas de usadas dan ~$14-16 (4090) frente a ~$20-21 (5090). En precios nuevos, la 5090 fue algo más barata el 21 de diciembre (~$24 frente a ~$26) y la 4090 en Amazon EE. UU. el 7 de noviembre (~$26 frente a ~$27). Tómalo como orientación: otros modelos, cuantizaciones y tamaños de lote cambian la relación de velocidad, las dos muestras de usadas cubren periodos distintos y los precios se mueven.',
@@ -421,7 +421,7 @@ schema: {
           title: 'Fuentes',
           items: [
             '[InsiderLLM: rastreador de precios de GPU NVIDIA](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (actualizado 2026-11-27): PVP y precios de venta en eBay EE. UU. de RTX 4090 usadas (octubre de 2026) y RTX 5090 usadas (6-25 de noviembre de 2026)',
-            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) (octubre de 2026): precios de oferta más bajos de tarjetas nuevas el 21 de diciembre de 2026',
+            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices): precios de oferta más bajos de tarjetas nuevas el 21 de diciembre de 2026',
             '[GeekyInc: mejores tarjetas gráficas](https://www.geekyinc.com/best-graphics-cards-2026/): anuncios nuevos en stock más baratos de Amazon EE. UU., 7 de noviembre de 2026',
             '[Tabla de resultados CUDA de llama.cpp, discusión #15013](https://github.com/ggml-org/llama.cpp/discussions/15013): resultados de Llama 2 7B Q4_0 reportados por desarrolladores (no son mediciones de PromptQuorum)',
             '[NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/): memoria, potencia y requisitos de potencia del sistema',
@@ -636,7 +636,7 @@ schema: {
           items: [
             '**المقياس: سعر البطاقة مقسومًا على سرعة التوليد (دولار لكل tok/s) في اختبار 7B نفسه.** وهو ليس تكلفة لكل مليون token؛ فهو يتجاهل الكهرباء وقيمة إعادة البيع والنماذج الأخرى.',
             '**المستعملة، مبيعات فعلية:** RTX 4090 ‏$2,575-3,010 / 186.2 tok/s = ~$14-16 لكل tok/s (بالوسيط ~$15)؛ وRTX 5090 ‏$5,660-6,200 / 290.0 tok/s = ~$20-21 (بالوسيط ~$21). مبيعات eBay الأمريكية دون الشحن ([متتبع InsiderLLM (محدَّث 2026-11-27)](https://insiderllm.com/guides/nvidia-gpu-prices-rising/))؛ عينة 4090 من أكتوبر 2026 وعينة 5090 من 6-25 نوفمبر 2026.',
-            '**الجديدة، أدنى سعر معروض في 21 ديسمبر 2026:** RTX 4090 ‏$4,799 / 186.2 = ~$26 لكل tok/s؛ وRTX 5090 ‏$6,999 / 290.0 = ~$24. كل سعر هو أرخص إعلان واحد مستوفٍ للشروط، وليس سعرًا معتادًا ولا عملية بيع، ويقول [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) إن رقم 4090 قد لا يكون محدَّثًا.',
+            '**الجديدة، أدنى سعر معروض في 21 ديسمبر 2026:** RTX 4090 ‏$4,799 / 186.2 = ~$26 لكل tok/s؛ وRTX 5090 ‏$6,999 / 290.0 = ~$24. كل سعر هو أرخص إعلان واحد مستوفٍ للشروط، وليس سعرًا معتادًا ولا عملية بيع.',
             '**الجديدة، Amazon الأمريكي في 7 نوفمبر 2026:** RTX 4090 ‏$4,799.99 / 186.2 = ~$26 لكل tok/s؛ وRTX 5090 ‏$7,799.98 / 290.0 = ~$27. وهذه أرخص إعلانات الجديد المتوفر في المخزون التي سجّلها [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) في ذلك اليوم.',
             '**لا تخلط بين هذه المجموعات.** أسعار البيع وأسعار العرض في سوق إلكترونية وإعلانات متجر واحد تقيس أشياء مختلفة. فمقارنة سعر بيع 4090 مستعملة بإعلان 5090 جديدة مثلًا ليست مقارنة بشروط متماثلة.',
             '**الحكم: مستعملةً تكلّف 4090 أقل لكل tok/s في اختبار 7B، وجديدةً البطاقتان متقاربتان.** تعطي مبيعات المستعمل نحو $14-16 (4090) مقابل نحو $20-21 (5090). وفي أسعار الجديد كانت 5090 أقل قليلًا في 21 ديسمبر (نحو $24 مقابل نحو $26)، وكانت 4090 أقل قليلًا على Amazon الأمريكي في 7 نوفمبر (نحو $26 مقابل نحو $27). اعتبر هذا مؤشرًا فقط: فالنماذج والتكميم وأحجام الدفعات الأخرى تغير نسبة السرعة، وعينتا المستعمل من فترتين مختلفتين، والأسعار تتغير.',
@@ -696,7 +696,7 @@ schema: {
           title: 'المصادر',
           items: [
             '[InsiderLLM: متتبع أسعار بطاقات NVIDIA](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (محدَّث 2026-11-27): MSRP وأسعار البيع في eBay الأمريكي لبطاقات RTX 4090 المستعملة (أكتوبر 2026) وRTX 5090 المستعملة (6-25 نوفمبر 2026)',
-            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) (أكتوبر 2026): أدنى أسعار العرض للبطاقات الجديدة في 21 ديسمبر 2026',
+            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices): أدنى أسعار العرض للبطاقات الجديدة في 21 ديسمبر 2026',
             '[GeekyInc: أفضل بطاقات الرسوم](https://www.geekyinc.com/best-graphics-cards-2026/): أرخص إعلانات الجديد المتوفر في Amazon الأمريكي، 7 نوفمبر 2026',
             '[لوحة نتائج llama.cpp CUDA، النقاش #15013](https://github.com/ggml-org/llama.cpp/discussions/15013): نتائج Llama 2 7B Q4_0 التي أبلغ عنها مطورون (وليست قياسات من PromptQuorum)',
             '[NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/): الذاكرة والطاقة ومتطلبات طاقة النظام',
@@ -911,7 +911,7 @@ schema: {
           items: [
             '**Kennzahl: Kartenpreis geteilt durch Generierungsgeschwindigkeit ($ pro Token/s) im selben 7B-Test.** Das sind keine Kosten pro Million Token; Strom, Wiederverkaufswert und andere Modelle bleiben unberücksichtigt.',
             '**Gebraucht, tatsächliche Verkäufe:** RTX 4090 $2.575-3.010 / 186,2 Token/s = ~$14-16 pro Token/s (Median ~$15); RTX 5090 $5.660-6.200 / 290,0 Token/s = ~$20-21 (Median ~$21). US-eBay-Verkäufe ohne Versand ([InsiderLLM-Tracker, aktualisiert am 2026-11-27](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)); 4090-Stichprobe Oktober 2026, 5090-Stichprobe 6.–25. November 2026.',
-            '**Neu, niedrigster Angebotspreis am 21. Dezember 2026:** RTX 4090 $4.799 / 186,2 = ~$26 pro Token/s; RTX 5090 $6.999 / 290,0 = ~$24. Jeder Preis ist das einzelne niedrigste passende Angebot, kein typischer Preis und kein Verkauf; laut [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) ist der 4090-Wert womöglich nicht mehr aktuell.',
+            '**Neu, niedrigster Angebotspreis am 21. Dezember 2026:** RTX 4090 $4.799 / 186,2 = ~$26 pro Token/s; RTX 5090 $6.999 / 290,0 = ~$24. Jeder Preis ist das einzelne niedrigste passende Angebot, kein typischer Preis und kein Verkauf.',
             '**Neu, Amazon US am 7. November 2026:** RTX 4090 $4.799,99 / 186,2 = ~$26 pro Token/s; RTX 5090 $7.799,98 / 290,0 = ~$27. Das sind die günstigsten neuen, vorrätigen Angebote, die [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) an diesem Tag erfasst hat.',
             '**Vermischen Sie diese Gruppen nicht.** Verkaufspreise, Angebotspreise eines Marktplatzes und die Angebote eines einzelnen Händlers messen Verschiedenes. Den Verkaufspreis einer gebrauchten 4090 etwa einem neuen 5090-Angebot gegenüberzustellen, wäre kein Vergleich unter gleichen Bedingungen.',
             '**Fazit: Gebraucht kostet die 4090 im 7B-Test pro Token/s weniger; neu liegen beide nah beieinander.** Gebrauchtverkäufe ergeben ~$14-16 (4090) gegenüber ~$20-21 (5090). Bei Neupreisen lag am 21. Dezember die 5090 leicht günstiger (~$24 gegenüber ~$26), bei Amazon US am 7. November die 4090 (~$26 gegenüber ~$27). Das ist nur ein Anhaltspunkt: Andere Modelle, Quantisierung und Batch-Größen ändern das Tempoverhältnis, die beiden Gebraucht-Stichproben stammen aus verschiedenen Zeiträumen, und Preise bewegen sich.',
@@ -971,7 +971,7 @@ schema: {
           title: 'Quellen',
           items: [
             '[InsiderLLM: Preis-Tracker für NVIDIA-GPUs](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (aktualisiert am 2026-11-27): UVP und US-eBay-Verkaufspreise gebrauchter RTX 4090 (Oktober 2026) und RTX 5090 (6.–25. November 2026)',
-            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) (Oktober 2026): niedrigste Neuangebotspreise am 21. Dezember 2026',
+            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices): niedrigste Neuangebotspreise am 21. Dezember 2026',
             '[GeekyInc: Best Graphics Cards](https://www.geekyinc.com/best-graphics-cards-2026/): günstigste neue, vorrätige Angebote bei Amazon US, 7. November 2026',
             '[llama.cpp-CUDA-Ergebnisliste, Diskussion #15013](https://github.com/ggml-org/llama.cpp/discussions/15013): von Entwicklern gemeldete Llama-2-7B-Q4_0-Ergebnisse (keine PromptQuorum-Messungen)',
             '[NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/): Speicher, Leistungsaufnahme und Anforderungen an die Systemleistung',
@@ -1176,7 +1176,7 @@ schema: {
           items: [
             '**Indicateur : prix de la carte divisé par la vitesse de génération ($ par tok/s) sur le même test 7B.** Ce n\'est pas un coût par million de tokens ; il ignore l\'électricité, la valeur de revente et les autres modèles.',
             '**Occasion, ventes réalisées :** RTX 4090 2 575-3 010 $ / 186.2 tok/s = ~14-16 $ par tok/s (médiane ~15 $) ; RTX 5090 5 660-6 200 $ / 290.0 tok/s = ~20-21 $ (médiane ~21 $). Ventes eBay US hors frais de port ([suivi InsiderLLM, mis à jour le 2026-11-27](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)) ; échantillon 4090 d\'octobre 2026, échantillon 5090 du 6 au 25 novembre 2026.',
-            '**Neuf, prix demandé le plus bas au 21 décembre 2026 :** RTX 4090 4 799 $ / 186.2 = ~26 $ par tok/s ; RTX 5090 6 999 $ / 290.0 = ~24 $. Chaque prix correspond à la seule annonce éligible la moins chère, ni un prix courant ni une vente, et [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) précise que le chiffre de la 4090 n\'est peut-être plus à jour.',
+            '**Neuf, prix demandé le plus bas au 21 décembre 2026 :** RTX 4090 4 799 $ / 186.2 = ~26 $ par tok/s ; RTX 5090 6 999 $ / 290.0 = ~24 $. Chaque prix correspond à la seule annonce éligible la moins chère, ni un prix courant ni une vente.',
             '**Neuf, Amazon US au 7 novembre 2026 :** RTX 4090 4 799,99 $ / 186.2 = ~26 $ par tok/s ; RTX 5090 7 799,98 $ / 290.0 = ~27 $. Ce sont les annonces neuves en stock les moins chères relevées par [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) ce jour-là.',
             '**Ne mélangez pas ces groupes.** Les prix de vente, les prix demandés sur une place de marché et les annonces d\'un seul revendeur mesurent des choses différentes. Opposer par exemple le prix de vente d\'une 4090 d\'occasion à une annonce de 5090 neuve ne serait pas une comparaison à conditions égales.',
             '**Verdict : d’occasion, la 4090 coûte moins par tok/s au test 7B ; en neuf, les deux sont proches.** Les ventes d’occasion donnent ~$14-16 (4090) contre ~$20-21 (5090). En neuf, la 5090 était légèrement moins chère le 21 décembre (~$24 contre ~$26) et la 4090 sur Amazon US le 7 novembre (~$26 contre ~$27). Ce n’est qu’une indication : d’autres modèles, quantifications et tailles de lot changent le rapport de vitesse, les deux échantillons d’occasion couvrent des périodes différentes et les prix bougent.',
@@ -1236,7 +1236,7 @@ schema: {
           title: 'Sources',
           items: [
             '[InsiderLLM : suivi des prix des GPU NVIDIA](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mis à jour le 2026-11-27) : PDSF et prix de vente eBay US des RTX 4090 d\'occasion (octobre 2026) et RTX 5090 d\'occasion (6-25 novembre 2026)',
-            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) (octobre 2026) : prix neufs demandés les plus bas au 21 décembre 2026',
+            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) : prix neufs demandés les plus bas au 21 décembre 2026',
             '[GeekyInc : meilleures cartes graphiques](https://www.geekyinc.com/best-graphics-cards-2026/) : annonces neuves en stock les moins chères sur Amazon US, 7 novembre 2026',
             '[Tableau de résultats CUDA de llama.cpp, discussion #15013](https://github.com/ggml-org/llama.cpp/discussions/15013) : résultats Llama 2 7B Q4_0 rapportés par des développeurs (pas des mesures PromptQuorum)',
             '[NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) : mémoire, puissance et exigences de puissance système',
@@ -1451,7 +1451,7 @@ schema: {
           items: [
             '**指標: 同じ7Bテストでのカード価格÷生成速度(1 tok/sあたりのドル)です。** 100万トークンあたりのコストではなく、電気代、再販価値、他のモデルは考慮していません。',
             '**中古（落札実績）：** RTX 4090は$2,575-3,010 / 186.2 tok/s = 約$14-16 / tok/s（中央値で約$15）、RTX 5090は$5,660-6,200 / 290.0 tok/s = 約$20-21（中央値で約$21）です。米国eBayの落札（送料除く、[InsiderLLMトラッカー（2026-11-27更新）](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）で、4090は2026年10月、5090は2026年11月6〜25日の標本です。',
-            '**新品（2026年12月21日の最安出品価格）：** RTX 4090は$4,799 / 186.2 = 約$26 / tok/s、RTX 5090は$6,999 / 290.0 = 約$24です。各価格は条件に合う出品のうち最も安い1件で、一般的な価格でも成約価格でもありません。[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)は4090の値が。',
+            '**新品（2026年12月21日の最安出品価格）：** RTX 4090は$4,799 / 186.2 = 約$26 / tok/s、RTX 5090は$6,999 / 290.0 = 約$24です。各価格は条件に合う出品のうち最も安い1件で、一般的な価格でも成約価格でもありません。',
             '**新品（2026年11月7日の米国Amazon）：** RTX 4090は$4,799.99 / 186.2 = 約$26 / tok/s、RTX 5090は$7,799.98 / 290.0 = 約$27です。[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)がその日に記録した、在庫のある新品の最安出品です。',
             '**これらのグループは混ぜないでください。** 落札価格、マーケットプレイスの出品価格、1つの小売店の掲載価格は、それぞれ別のものを測っています。たとえば中古4090の落札価格と新品5090の出品価格を比べても、同じ条件の比較にはなりません。',
             '**結論：中古では7Bテストで4090の方が1 tok/sあたり安く、新品では僅差です。** 中古落札では約$14-16（4090）対約$20-21（5090）です。新品では12月21日は5090がやや安く（約$24対約$26）、11月7日の米Amazonでは4090がやや安くなっていました（約$26対約$27）。目安として扱ってください。モデル、量子化、バッチサイズが変われば速度比も変わり、2つの中古サンプルは期間が異なり、価格も動きます。',
@@ -1511,7 +1511,7 @@ schema: {
           title: '出典',
           items: [
             '[InsiderLLM: NVIDIA GPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（2026-11-27更新）: MSRPと、中古RTX 4090（2026年10月）および中古RTX 5090（2026年11月6〜25日）の米国eBay落札価格',
-            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)（2026年10月）: 2026年12月21日時点の新品最安出品価格',
+            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices): 2026年12月21日時点の新品最安出品価格',
             '[GeekyInc: おすすめグラフィックカード](https://www.geekyinc.com/best-graphics-cards-2026/): 2026年11月7日の米国Amazonで在庫のある新品の最安出品',
             '[llama.cpp CUDAスコアボード、ディスカッション#15013](https://github.com/ggml-org/llama.cpp/discussions/15013): 開発者が報告したLlama 2 7B Q4_0の結果（PromptQuorumの測定値ではありません）',
             '[NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/): メモリ、消費電力、システム電力要件',
@@ -1726,7 +1726,7 @@ schema: {
           items: [
             '**指标：同一7B测试中的显卡价格除以生成速度（每tok/s的美元数）。** 这不是每百万token的成本；它不含电费、转售价值和其他模型。',
             '**二手，实际成交：** RTX 4090为$2,575-3,010 / 186.2 tok/s = 约$14-16 / tok/s（按中位数约$15）；RTX 5090为$5,660-6,200 / 290.0 tok/s = 约$20-21（按中位数约$21）。美国eBay成交价，不含运费（[InsiderLLM价格追踪（2026-11-27更新）](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）；4090样本为2026年10月，5090样本为2026年11月6日至25日。',
-            '**新卡，2026年12月21日最低挂牌价：** RTX 4090为$4,799 / 186.2 = 约$26 / tok/s；RTX 5090为$6,999 / 290.0 = 约$24。每个价格只是符合条件的最低一条挂牌，既非典型价格也非成交价，且[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)称4090的数字可能已过时。',
+            '**新卡，2026年12月21日最低挂牌价：** RTX 4090为$4,799 / 186.2 = 约$26 / tok/s；RTX 5090为$6,999 / 290.0 = 约$24。每个价格只是符合条件的最低一条挂牌，既非典型价格也非成交价。',
             '**新卡，2026年11月7日美国Amazon：** RTX 4090为$4,799.99 / 186.2 = 约$26 / tok/s；RTX 5090为$7,799.98 / 290.0 = 约$27。这是[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)当天记录的最便宜的有货新品挂牌。',
             '**不要混用这几组价格。** 成交价、交易平台的挂牌价和单一零售商的标价衡量的是不同的东西。例如，拿二手4090的成交价去比全新5090的挂牌价，就不是同条件比较。',
             '**结论：二手按7B测试4090每tok/s更便宜；全新两者接近。** 二手成交价约$14-16（4090）对约$20-21（5090）。全新价格方面，12月21日5090略低（约$24对约$26），11月7日美国Amazon则是4090略低（约$26对约$27）。仅供参考：其他模型、量化和批大小会改变速度比，两个二手样本覆盖的时间段不同，价格也在变动。',
@@ -1786,7 +1786,7 @@ schema: {
           title: '来源',
           items: [
             '[InsiderLLM：NVIDIA显卡价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（2026-11-27更新）：MSRP，以及二手RTX 4090（2026年10月）和二手RTX 5090（2026年11月6日至25日）的美国eBay成交价',
-            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)（2026年10月）：2026年12月21日的新卡最低挂牌价',
+            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)：2026年12月21日的新卡最低挂牌价',
             '[GeekyInc：最佳显卡](https://www.geekyinc.com/best-graphics-cards-2026/)：2026年11月7日美国Amazon最便宜的有货新品挂牌',
             '[llama.cpp CUDA成绩榜，讨论#15013](https://github.com/ggml-org/llama.cpp/discussions/15013)：开发者报告的Llama 2 7B Q4_0结果（不是PromptQuorum的测量结果）',
             '[NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)：显存、功耗和系统功率要求',
@@ -2001,7 +2001,7 @@ schema: {
           items: [
             '**Métrica: preço da placa dividido pela velocidade de geração ($ por tok/s) no mesmo teste de 7B.** Não é custo por milhão de tokens; ignora eletricidade, valor de revenda e outros modelos.',
             '**Usadas, vendas concluídas:** RTX 4090 $2.575-3.010 / 186.2 tok/s = ~$14-16 por tok/s (mediana ~$15); RTX 5090 $5.660-6.200 / 290.0 tok/s = ~$20-21 (mediana ~$21). Vendas no eBay dos EUA sem frete ([rastreador da InsiderLLM, atualizado em 2026-11-27](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)); amostra da 4090 de outubro de 2026 e da 5090 de 6 a 25 de novembro de 2026.',
-            '**Novas, menor preço pedido em 21 de dezembro de 2026:** RTX 4090 $4.799 / 186.2 = ~$26 por tok/s; RTX 5090 $6.999 / 290.0 = ~$24. Cada preço é o único anúncio válido mais barato, não um preço típico nem uma venda, e [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) avisa que o valor da 4090 pode não estar atualizado.',
+            '**Novas, menor preço pedido em 21 de dezembro de 2026:** RTX 4090 $4.799 / 186.2 = ~$26 por tok/s; RTX 5090 $6.999 / 290.0 = ~$24. Cada preço é o único anúncio válido mais barato, não um preço típico nem uma venda.',
             '**Novas, Amazon dos EUA em 7 de novembro de 2026:** RTX 4090 $4.799,99 / 186.2 = ~$26 por tok/s; RTX 5090 $7.799,98 / 290.0 = ~$27. São os anúncios novos em estoque mais baratos que [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) registrou naquele dia.',
             '**Não misture esses grupos.** Preços de venda, preços pedidos em um marketplace e anúncios de uma única loja medem coisas diferentes. Colocar, por exemplo, o preço de venda de uma 4090 usada contra um anúncio de 5090 nova não seria comparar em condições iguais.',
             '**Veredito: usada, a 4090 custa menos por tok/s no teste 7B; nova, as duas ficam próximas.** As vendas de usadas dão ~$14-16 (4090) contra ~$20-21 (5090). Nos preços novos, a 5090 ficou um pouco mais barata em 21 de dezembro (~$24 contra ~$26) e a 4090 na Amazon EUA em 7 de novembro (~$26 contra ~$27). Considere indicativo: outros modelos, quantizações e tamanhos de lote mudam a relação de velocidade, as duas amostras de usadas cobrem períodos diferentes e os preços mudam.',
@@ -2061,7 +2061,7 @@ schema: {
           title: 'Fontes',
           items: [
             '[InsiderLLM: rastreador de preços de GPUs NVIDIA](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (atualizado em 2026-11-27): MSRP e preços de venda no eBay dos EUA de RTX 4090 usadas (outubro de 2026) e RTX 5090 usadas (6-25 de novembro de 2026)',
-            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) (outubro de 2026): menores preços pedidos por placas novas em 21 de dezembro de 2026',
+            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices): menores preços pedidos por placas novas em 21 de dezembro de 2026',
             '[GeekyInc: melhores placas de vídeo](https://www.geekyinc.com/best-graphics-cards-2026/): anúncios novos em estoque mais baratos da Amazon dos EUA, 7 de novembro de 2026',
             '[Tabela de resultados CUDA do llama.cpp, discussão #15013](https://github.com/ggml-org/llama.cpp/discussions/15013): resultados de Llama 2 7B Q4_0 relatados por desenvolvedores (não são medições da PromptQuorum)',
             '[NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/): memória, potência e requisitos de potência do sistema',
@@ -2276,7 +2276,7 @@ schema: {
           items: [
             '**지표: 같은 7B 테스트에서 카드 가격을 생성 속도로 나눈 값(tok/s당 달러)입니다.** 100만 토큰당 비용이 아니며, 전기료·재판매 가치·다른 모델은 반영하지 않습니다.',
             '**중고, 실제 낙찰:** RTX 4090 $2,575~3,010 / 186.2 tok/s = 약 $14~16 / tok/s(중앙값 기준 약 $15), RTX 5090 $5,660~6,200 / 290.0 tok/s = 약 $20~21(중앙값 기준 약 $21). 배송비를 제외한 미국 eBay 낙찰가이며([InsiderLLM 트래커(2026-11-27 갱신)](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)), 4090 표본은 2026년 10월, 5090 표본은 2026년 11월 6~25일입니다.',
-            '**신품, 2026년 12월 21일 최저 호가:** RTX 4090 $4,799 / 186.2 = 약 $26 / tok/s, RTX 5090 $6,999 / 290.0 = 약 $24. 각 가격은 조건에 맞는 매물 중 가장 낮은 한 건일 뿐 일반적인 가격이나 거래 성사 가격이 아니며, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)는 4090 수치가.',
+            '**신품, 2026년 12월 21일 최저 호가:** RTX 4090 $4,799 / 186.2 = 약 $26 / tok/s, RTX 5090 $6,999 / 290.0 = 약 $24. 각 가격은 조건에 맞는 매물 중 가장 낮은 한 건일 뿐 일반적인 가격이나 거래 성사 가격이 아니며, ',
             '**신품, 2026년 11월 7일 미국 Amazon:** RTX 4090 $4,799.99 / 186.2 = 약 $26 / tok/s, RTX 5090 $7,799.98 / 290.0 = 약 $27. [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)가 그날 기록한 재고 있는 신품 최저가 매물입니다.',
             '**이 그룹들을 섞지 마십시오.** 낙찰가, 마켓플레이스 호가, 한 판매점의 표시 가격은 서로 다른 것을 측정합니다. 예를 들어 중고 4090 낙찰가를 신품 5090 매물가와 맞세우면 같은 조건의 비교가 아닙니다.',
             '**결론: 중고는 7B 테스트 기준 4090이 tok/s당 더 저렴하고, 신품은 두 카드가 비슷합니다.** 중고 낙찰가는 약 $14~16(4090) 대 약 $20~21(5090)입니다. 신품은 12월 21일에는 5090이 약간 저렴했고(약 $24 대 약 $26), 11월 7일 미국 Amazon에서는 4090이 약간 저렴했습니다(약 $26 대 약 $27). 참고용으로만 보십시오. 다른 모델, 양자화, 배치 크기에서는 속도 비율이 달라지고, 두 중고 표본은 기간이 다르며, 가격은 변합니다.',
@@ -2336,7 +2336,7 @@ schema: {
           title: '출처',
           items: [
             '[InsiderLLM: NVIDIA GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(2026-11-27 갱신): MSRP, 중고 RTX 4090(2026년 10월)과 중고 RTX 5090(2026년 11월 6~25일)의 미국 eBay 낙찰가',
-            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)(2026년 10월): 2026년 12월 21일 신품 최저 호가',
+            '[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices): 2026년 12월 21일 신품 최저 호가',
             '[GeekyInc: 추천 그래픽 카드](https://www.geekyinc.com/best-graphics-cards-2026/): 2026년 11월 7일 미국 Amazon의 재고 있는 신품 최저가 매물',
             '[llama.cpp CUDA 스코어보드, 토론 #15013](https://github.com/ggml-org/llama.cpp/discussions/15013): 개발자가 보고한 Llama 2 7B Q4_0 결과(PromptQuorum 측정값이 아님)',
             '[NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/): 메모리, 전력, 시스템 전력 요구 사항',
