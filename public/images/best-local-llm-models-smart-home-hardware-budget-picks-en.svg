@@ -27,9 +27,9 @@
   <text x="400" y="150" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">Mini PC</text>
   <text x="400" y="168" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">(CPU Only)</text>
   <line x1="300" y1="182" x2="500" y2="182" stroke="#F7F2FA" stroke-width="1"/>
-  <text x="400" y="210" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Qwen3 4B</text>
+  <text x="400" y="210" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Qwen3.5 4B</text>
   <text x="400" y="228" font-size="11" fill="#49454F" text-anchor="middle">or</text>
-  <text x="400" y="246" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Phi-4-mini</text>
+  <text x="400" y="246" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Qwen3 4B, Phi-4-mini</text>
   <text x="400" y="278" font-size="11" fill="#79747E" text-anchor="middle">Responsive</text>
   <text x="400" y="294" font-size="11" fill="#79747E" text-anchor="middle">default</text>
 
@@ -39,9 +39,11 @@
   <text x="660" y="150" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">Mini PC</text>
   <text x="660" y="168" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">+ GPU / NPU</text>
   <line x1="560" y1="182" x2="760" y2="182" stroke="#F7F2FA" stroke-width="1"/>
-  <text x="660" y="220" font-family="'SF Mono', Monaco, monospace" font-size="13" font-weight="700" fill="#34A853" text-anchor="middle">Qwen3 8B</text>
+  <text x="660" y="210" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="700" fill="#34A853" text-anchor="middle">Qwen3.5 9B</text>
+  <text x="660" y="228" font-size="11" fill="#49454F" text-anchor="middle">or</text>
+  <text x="660" y="246" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="700" fill="#34A853" text-anchor="middle">Qwen3 8B</text>
   <text x="660" y="278" font-size="11" fill="#79747E" text-anchor="middle">More capable,</text>
   <text x="660" y="294" font-size="11" fill="#79747E" text-anchor="middle">low latency</text>
 
-  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="11.5" fill="#49454F" text-anchor="middle">Pi and CPU-only hosts run 4B models (Llama 3.2 3B, Qwen3 4B, Phi-4-mini); a GPU or NPU unlocks Qwen3 8B at low latency.</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="11.5" fill="#49454F" text-anchor="middle">Pi: Llama 3.2 3B or Qwen3 4B. CPU-only: Qwen3.5 4B, Qwen3 4B, Phi-4-mini. GPU/NPU: Qwen3.5 9B or Qwen3 8B.</text>
 <text x="792" y="395" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>
