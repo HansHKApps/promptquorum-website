@@ -142189,5 +142189,20 @@
       "t14": "2027-01-08",
       "t28": "2027-01-22"
     }
+  },
+  {
+    "id": "0a2b900b-7462-4b26-ae8a-1c62b220172e",
+    "slug": "/local-llms/best-ai-coding-assistant-local-llm",
+    "date": "2026-12-26T10:50:36.346Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
+        "new": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared"
+      }
+    ],
+    "reason": "Audit fix F0405-F0417: discontinued tool removed from H1 and body, product status updated",
+    "baseline": null,
+    "deployedAt": null
   }
 ]

@@ -13,3 +13,19 @@ ikea-matter-ecosystem-guide-2027, best-local-llm-benchmarking-tool), record as d
 refresh guide (section D): propose diff only. One helper at a time; main session does the fixing.
 
 ## Progress
+
+## Unit 0: coding assistant page
+F0405 FIXED
+F0406 FIXED
+F0407 FIXED
+F0408 FIXED
+F0409 FIXED
+F0410 FIXED
+F0411 FIXED
+F0412 FIXED
+F0413 FIXED
+F0414 FIXED
+F0415 FIXED
+F0416 FIXED
+F0417 FIXED
+Unit 0 note: dateModified NOT moved (stays 2026-12-20): 232-line claim-check (Step 0.6) not completed line by line.
