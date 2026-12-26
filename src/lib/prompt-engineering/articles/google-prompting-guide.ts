@@ -117,7 +117,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Use clear safety and quality constraints, such as banned content, citation requirements, or length limits.',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Pro Tip', text: 'The single highest-impact technique from Google\'s guide is few-shot examples. In PromptQuorum testing, adding just 2–3 examples to a prompt reduced format errors by more than 50% across all models. If you only have time for one technique, invest in examples.' },
+          { type: 'pro-tip', label: 'Pro Tip', text: 'Google\'s prompt design guide recommends always including few-shot examples in your prompts. If you only have time for one technique, invest in examples.' },
         ],
       },
       techniques: {
@@ -387,7 +387,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Nutze klare Safety- und Quality-Constraints wie verbotene Inhalte, Zitieranforderungen oder Längenbegrenzungen.',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Pro-Tipp', text: 'Die einzeln wirksamste Technik aus Googles Guide sind Few-Shot-Beispiele. In PromptQuorum-Tests reduzierte das Hinzufügen von nur 2–3 Beispielen zu einem Prompt Format-Fehler um mehr als 50% auf allen Modellen. Wenn du nur Zeit für eine Technik hast, investiere in Beispiele.' },
+          { type: 'pro-tip', label: 'Pro-Tipp', text: 'Googles Leitfaden zum Prompt-Design empfiehlt, Prompts immer mit Few-Shot-Beispielen zu versehen. Wenn du nur Zeit für eine Technik hast, investiere in Beispiele.' },
         ],
       },
       techniques: {
@@ -657,7 +657,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Utilisez des contraintes claires de sécurité et de qualité, comme le contenu interdit, les exigences de citation ou les limites de longueur.',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Conseil Pro', text: 'La technique la plus impactante du Guide Google est les exemples few-shot. Dans les tests de PromptQuorum, l\'ajout de seulement 2–3 exemples à un prompt a réduit les erreurs de format de plus de 50% sur tous les modèles. Si vous n\'avez du temps que pour une technique, investissez dans les exemples.' },
+          { type: 'pro-tip', label: 'Conseil Pro', text: 'Le guide de conception de prompts de Google recommande de toujours inclure des exemples few-shot dans vos prompts. Si vous n’avez du temps que pour une technique, investissez dans les exemples.' },
         ],
       },
       techniques: {
@@ -889,7 +889,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldr: { id: 'key-takeaways', isTldr: true, title: '重要ポイント', items: ['**Googleガイドは明確さ、構造、明示的な制約を優先します。**タスク、オーディエンス、出力フォーマット、安全ルールを定めます。', '**5つの中核原則は: 明確さ（正確に求めること）、例（説明より実例）、ロール（専門知識を割り当て）、制約（境界を設定）、構造（タスク分解）です。**', '**これらの原則は全モダンモデル—Gemini 3.1 Pro、GPT-5.6、Claude Opus 5、ローカルモデル（Ollama、LM Studio）で機能します。** モデル非依存です。', '**Googleガイドは低レベルの技術フレームワークで、CO-STAR、SPECS、RISEN、TRACEなどの高レベルフレームワークと組み合わせて使う設計です。** その代わりではなく、中に使用してください。', '**Googleガイドの構造化プロンプトは入力トークンの10–20%を追加しますが、エラー率を40–60%削減し、全体コストを低下させます。**', '**PromptQuorumはGoogleガイドを再利用可能フレームワークとして統合。フィールドを一度埋めて、Gemini、GPT-5.6、Claude、ローカルモデルへ並列送信。**', '**Googleガイドをfew-shot例、段階的推論、明示的な出力フォーマットと組み合わせ、モデル動作を最大コントロール。**'] },
       whatIsGoogle: { id: 'what-is-google', title: 'Googleプロンプト作成ガイドとは', content: ['**Googleプロンプト作成ガイドはGeminiと他の大規模言語モデルをpromptするパターンと最良実践の集合です。巧さではなく、明確さ、構造、安全性に焦点を合わせます。** ガイドはGoogle DeepMindの研究を、専門家以外でも従えるルールに翻訳します。ロール定義、コンテキスト提供、出力制約、推論・コーディング・データ抽出などのタスク処理をカバー。', '実務では、ガイドはpromptレシピの検索ツール。各レシピは指示の言い方、避けるべきことを示し、例を追加してモデル動作を予測可能にします。これらパターンはGemini 3.1 Proだけでなく、[GPT-5.6](https://openai.com)、Claude Opus 5、[Ollama](https://ollama.com)などのローカルモデルでも有効です。基礎となる考え方が一般的だから。'] },
-      corePrinciples: { id: 'core-principles', title: '中核原則', content: ['**Googleガイドの中核原則は明確さ、制約、反復的改善を中心に回ります。巧い言い方ではなく。** 重点は、モデルに評価しやすい方法で求めることにあります。これら原則はGemini 3.1 Pro、GPT-5.6、Claude Opus 5、オープンソースモデルで検証済み。', 'よくあるテーマ:'], items: ['タスク、オーディエンス、出力フォーマットについて明示的。モデルに推測させるな。', '可能なら代表的な例を提供。モデルがパターンを真似できるように。', '複雑なタスクをステップに分割し、答える前に推論をもとめる。', '明確な安全・品質の制約を使用—禁止内容、引用要件、長さ制限など。'], callouts: [{ type: 'pro-tip', label: 'Pro Tip', text: 'Googleガイドからの最単一影響力のある技術はfew-shot例です。PromptQuorum測定では、promptへの2–3例追加で、全モデルでフォーマットエラーが50%以上削減。時間が一つの技術だけなら、例に投資してください。' }] },
+      corePrinciples: { id: 'core-principles', title: '中核原則', content: ['**Googleガイドの中核原則は明確さ、制約、反復的改善を中心に回ります。巧い言い方ではなく。** 重点は、モデルに評価しやすい方法で求めることにあります。これら原則はGemini 3.1 Pro、GPT-5.6、Claude Opus 5、オープンソースモデルで検証済み。', 'よくあるテーマ:'], items: ['タスク、オーディエンス、出力フォーマットについて明示的。モデルに推測させるな。', '可能なら代表的な例を提供。モデルがパターンを真似できるように。', '複雑なタスクをステップに分割し、答える前に推論をもとめる。', '明確な安全・品質の制約を使用—禁止内容、引用要件、長さ制限など。'], callouts: [{ type: 'pro-tip', label: 'Pro Tip', text: 'Googleのプロンプト設計ガイドは、プロンプトに必ずfew-shot例を含めることを推奨しています。一つの手法にしか時間をかけられないなら、例に投資してください。' }] },
       techniques: { id: 'techniques', title: '強調される技術', content: ['**Googleガイドは、研究から要件、製品コピーまで領域に適用できる反復的技術セットを強調します。** 版間でのネーミング・強調の変動があるかもしれないが、基礎的考えは一貫し、モデルファミリーで証明済み。', 'よくある技術:'], items: ['Role prompting: 具体的エキスパート（例：データアナリスト、製品マネージャー）として「振る舞う」をモデルに要求。', 'ステップバイステップ推論: 最終答の前に中間ステップ・説明をリクエスト。', '[Few-shot prompting](/ja/prompt-engineering/zero-shot-vs-few-shot): 動作を固定するため複数の入力–出力例を提供。', '構造化出力: 定義済みフォーマット（箇条書き、表、JSON）での応答をリクエスト。', '反復的改善: モデル自身の出力を改定・強化用の入力として再利用。'] },
       badVsGood: { id: 'bad-vs-good', title: '例：悪い vs 良いprompt', content: ['**Googleスタイルpromptingの影響は、同じタスクの非構造化promptと比較すると最もわかりやすい。** 以下は製品説明者の簡単な例。', '**[悪いPrompt]**', '"我々の新しいAI機能をユーザーに説明しろ。"', '**[Googleガイドに従う良いPrompt]**', '"あなたは非技術ユーザー向けに執筆する製品教育者です。タスク: マネージャー向けに週間customer-supportチケットを1ページレポートに自動圧縮する、我々の新しいAI機能を説明。オーディエンス: 時間がない、技術背景が限定のサポートリーダー。要件: 短い文で平易言語を使用。導入、主要利点の3つbullet、短い結論段落で構造化。「革新的」「ゲームチェンジャー」などのhypeワードなし。250-300語で説明保持。Output: 各セクションにH2見出しのMarkdown。"', 'この「良い」版はGoogleの推奨に従い、ロール、オーディエンス、構造、制約、フォーマットを、すべてのモダンモデルが確実に従える方法で定義。'] },
       howPQImplements: { id: 'how-pq-implements', title: 'PromptQuorum実装', content: ['**PromptQuorumはマルチモデルAIディスパッチツールで、Googleプロンプトガイドを再利用可能フレームワークとしてパッケージ化。ユーザーはこれら最良実践を暗記なしに適用できます。** PromptQuorumでGoogleプロンプトガイドフレームワークを選ぶと、アプリはガイドのアイデアを反映したフィールド—タスク、ロール、オーディエンス、構造、制約、例—を露出し、単一の高品質promptに結合。', 'PromptQuorumで以下ができます:'], items: ['ガイド準拠フィールド一度記入し、Gemini 3.1 Pro、GPT-5.6、Claude Opus 5、[Ollama](https://ollama.com)またはLM Studioのローカルモデルへ並列送信。', 'Googleスタイルpromptテンプレートを説明者、コードレビュー、構造化サマリーなど再現的ワークフロー用に保存。', '異なるモデルが同じGoogleベース構造でどう応答するか比較し、各タスク最適providerを選択。'] },
@@ -1165,7 +1165,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Usa restricciones claras de seguridad y calidad, como contenido prohibido, requisitos de citas o límites de longitud.',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Consejo profesional', text: 'La técnica de mayor impacto en la guía de Google son los ejemplos few-shot. En las pruebas de PromptQuorum, añadir solo 2–3 ejemplos a un prompt redujo los errores de formato en más del 50% en todos los modelos. Si solo tienes tiempo para una técnica, invierte en ejemplos.' },
+          { type: 'pro-tip', label: 'Consejo profesional', text: 'La guía de diseño de prompts de Google recomienda incluir siempre ejemplos few-shot en los prompts. Si solo tienes tiempo para una técnica, invierte en ejemplos.' },
         ],
       },
       techniques: {
@@ -1440,7 +1440,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Use restrições claras de segurança e qualidade, como conteúdo proibido, requisitos de citação ou limites de tamanho.',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Dica profissional', text: 'A técnica de maior impacto do guia do Google são os exemplos few-shot. Nos testes do PromptQuorum, adicionar apenas 2–3 exemplos a um prompt reduziu os erros de formato em mais de 50% em todos os modelos. Se você só tiver tempo para uma técnica, invista em exemplos.' },
+          { type: 'pro-tip', label: 'Dica profissional', text: 'O guia de design de prompts do Google recomenda sempre incluir exemplos few-shot nos prompts. Se você só tiver tempo para uma técnica, invista em exemplos.' },
         ],
       },
       techniques: {
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'استخدم قيود واضحة للسلامة والجودة، مثل المحتوى المحظور ومتطلبات الاستشهاد أو حدود الطول.',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'نصيحة احترافية', text: 'التقنية الأكثر تأثيراً في دليل Google هي أمثلة few-shot. في اختبارات PromptQuorum، أدى إضافة 2–3 أمثلة فقط إلى مطالبة ما إلى تقليل أخطاء التنسيق بأكثر من 50٪ عبر جميع النماذج. إذا كان لديك وقت لتقنية واحدة فقط، استثمر في الأمثلة.' },
+          { type: 'pro-tip', label: 'نصيحة احترافية', text: 'يوصي دليل Google لتصميم المطالبات بتضمين أمثلة few-shot دائماً في المطالبات. إذا كان لديك وقت لتقنية واحدة فقط، فاستثمر في الأمثلة.' },
         ],
       },
       techniques: {
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '금지 콘텐츠, 인용 요구사항, 길이 제한 등 명확한 안전 및 품질 제약을 사용하십시오.',
         ],
         callouts: [
-          { type: 'pro-tip', label: '프로 팁', text: 'Google 가이드에서 가장 효과적인 단일 기법은 퓨샷 예시입니다. PromptQuorum 테스트에서 프롬프트에 예시를 2–3개만 추가해도 모든 모델에서 형식 오류가 50% 이상 감소하였습니다. 한 가지 기법에만 투자할 수 있다면, 예시에 투자하십시오.' },
+          { type: 'pro-tip', label: '프로 팁', text: 'Google의 프롬프트 설계 가이드는 프롬프트에 항상 퓨샷 예시를 포함할 것을 권장합니다. 한 가지 기법에만 투자할 수 있다면, 예시에 투자하십시오.' },
         ],
       },
       techniques: {

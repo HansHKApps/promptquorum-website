@@ -108,3 +108,12 @@ Unit status 12-26 ~13:00: packet 3 PASS, merged 7dc86ba75. Packets 2,4 in check;
 12-26 ~14:00: packet 5 merged (756790c14, not deployed), held IDE plugins page changed back first. Packet 6 in second check, 7 and 8 being fixed. Packets 1 and 2 unmerged.
 12-26: packet 6 (branch session/top200-p6) NOT MERGED after two rounds: all round-1 items closed; one older HIGH risk item left in public/presentations/llm-quantization-explained-static.html (unsourced MMLU loss figures, exact fix in check-p6.md). Worktree removed, branch kept.
 12-26: extra round (owner approved): packets 1 and 2 PASS, merged. Packet 6 FAIL again (one deck bullet in six languages, exact lines in check-p6.md), left unmerged. Packets 7, 8 in check, 9 waiting for check, 10 being fixed.
+12-26: packets 1-5 all merged (last bfd435e17, not deployed). 6 unmerged. 7, 8 in round 2; 9, 10 in first check; 11-17 not started.
+12-26: packet 10 (branch session/top200-p10) NOT MERGED after two rounds: one new item N4 (two zh sentences, gmktec), fixed afterwards but not re-checked. Tool-calling page held out separately (branch top200-p10-toolcalling). Packets 1-5, 7-9 merged; 11, 12, 13 being fixed.
+12-26: packet 10 passed the re-check (owner approved) and is merged, without the tool-calling page.
+12-26 ~14:45: packets 1-5, 7-10 merged. 11, 12, 15 being fixed; 13, 14 in check; 16, 17 not started. Owner limit: 5 helpers. Japan GPU price page needs a full price re-check (RTX 3060 now far above the table).
+12-26 ~15:00: packets 1-5, 7-10, 13 merged. 11, 15 in check; 12, 14, 16 being fixed; 17 not started.
+12-26 ~15:30: link broken by packet 2 (hardware guide -> GPU buying guide) fixed on main e6d4128bf. Packet 12 helper skipped git hooks on its last two commits (check covers it). 11, 12, 15 in check; 14, 16 being fixed; 17 not started.
+12-26 ~15:45: packets 1-5, 7-11, 13 merged. 12, 15 in check; 14 in second check; 16, 17 being fixed. Disk 39 GB.
+12-26: all 17 packets fixed; 1-5, 7-16 merged; 17 in check; 6 unmerged. Now: sections A-H (branches top200-sabc, top200-sefh, top200-sg; D proposal in this folder).
+12-26: packet 17 merged. All packets merged except 6 (one deck bullet).
