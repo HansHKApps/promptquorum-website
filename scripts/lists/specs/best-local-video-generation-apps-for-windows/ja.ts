@@ -5,7 +5,7 @@ export const copy: ListCopy = {
   seoTitle: 'Windows向けローカル動画生成AIアプリ8選と選び方',
   metaDescription: 'Windows PCで動画を作れるローカル動画生成AIアプリ8本を紹介します。Amuse、ComfyUI、LTX Desktopなどを、GPUとVRAMの条件つきで比較します。',
   twitterDescription: 'Windows PCで動画を生成するならどのアプリがよいか。グラフィックスカード、VRAM、インストール方法で選んだ8本を、各開発元が示す条件とアプリ記録の情報つきで紹介します。',
-  intro: 'Windows PCで動画クリップを生成する主な方法は、{app:amuse}、{app:comfyui}、{app:ltx-desktop}、{app:mix-studio}、{app:locally-uncensored}、{app:iv-studio}、{app:guaardvark}、{app:friedrichai}の8本でカバーできます。このリストは、お使いのグラフィックスカード、そのVRAM、インストール方法に合うアプリを選べるようにするもので、独自の最低要件は設けず、各開発元が示す条件をそのまま引用します。ほかのOSは[全システム向けリスト](/power-local-llm/best-local-video-generation-apps)と[Mac向けリスト](/power-local-llm/best-local-video-generation-apps-for-mac)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはオンラインモデルを呼び出すものも含め、レビュー済みのWindows向け動画生成アプリ全{N}本を並べています。',
+  intro: 'Windows PCで動画クリップを生成する主な方法は、{app:amuse}、{app:comfyui}、{app:ltx-desktop}、{app:mix-studio}、{app:locally-uncensored}、{app:iv-studio}、{app:guaardvark}、{app:friedrichai}の8本でカバーできます。このリストは、お使いのグラフィックスカード、そのVRAM、インストール方法に合うアプリを選べるようにするもので、独自の最低要件は設けず、各開発元が示す条件をそのまま引用します。ほかのOSは[全システム向けリスト](/power-local-llm/best-local-video-generation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはオンラインモデルを呼び出すものも含め、レビュー済みのWindows向け動画生成アプリ全{N}本を並べています。',
   audience: 'テキストや静止画から短い動画クリップを生成したいWindows PCユーザーで、グラフィックスカード、VRAM、インストール方法に合うアプリを探している方',
   readTime: '9分で読める',
   primaryTerm: 'Windows ローカル 動画生成AI アプリ',
@@ -19,7 +19,7 @@ export const copy: ListCopy = {
       'ノードグラフ：ComfyUI（無料、GPL-3.0）。ComfyUI上の簡単な画面：Mix Studio（無料、GPL-3.0）。',
       'VRAM 24 GB以上のNVIDIAカードでLTXモデルを使う：LTX Desktop（無料、アプリはApache-2.0）。',
       'ComfyUIをまとめて設定するインストーラー：Locally Uncensored（フリーミアム、AGPL-3.0）。自分のComfyUIまたはクラウドで使う映像制作スタジオ：IV Studio（無料、アプリはMIT）。',
-      'WSL2またはDocker Desktop経由の総合スタジオ：Guaardvark（無料、MIT）。無料の動画アドオンがつく有料のSteamアプリ：FriedrichAI。Macの場合は[Mac向けリスト](/power-local-llm/best-local-video-generation-apps-for-mac)をご覧ください。',
+      'WSL2またはDocker Desktop経由の総合スタジオ：Guaardvark（無料、MIT）。無料の動画アドオンがつく有料のSteamアプリ：FriedrichAI。',
     ],
   },
   tldr: {
@@ -36,7 +36,7 @@ export const copy: ListCopy = {
   },
   which: {
     title: 'まずGPUとVRAMで絞り、次にインストール方法で選ぶ',
-    text: '**まずグラフィックスカードとそのVRAMを確認し、そのうえでインストール方法と求める操作性で選んでください。** 各行は最初に試すアプリを示します。ほかのOSは[全システム向けリスト](/power-local-llm/best-local-video-generation-apps)と[Mac向けリスト](/power-local-llm/best-local-video-generation-apps-for-mac)をご覧ください。',
+    text: '**まずグラフィックスカードとそのVRAMを確認し、そのうえでインストール方法と求める操作性で選んでください。** 各行は最初に試すアプリを示します。ほかのOSは[全システム向けリスト](/power-local-llm/best-local-video-generation-apps)をご覧ください。',
     items: [
       '**NVIDIA、AMD、Intelのグラフィックスに対応と記載するWindowsアプリ：**{app:amuse}。サイトは動画と大きなモデルにVRAM 16 GB以上を推奨しています。**ノードグラフと多くの動画モデル：**デスクトップアプリComfy Desktopを使う{app:comfyui}。',
       '**NVIDIAカードでLTXモデルを使いたい：**{app:ltx-desktop}。READMEはWindowsでCUDA対応でVRAM 24 GB以上のNVIDIA GPU、64 GBのRAM、100 GB以上の空きディスク容量を挙げています。',
@@ -178,7 +178,6 @@ export const copy: ListCopy = {
       '[ローカルAIアプリ ディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリ別に絞り込めます。',
       '[ローカル画像・動画・ビジョンツール比較](/power-local-llm/local-llm-images-video-compared)：画像・動画生成ツールとビジョン・OCRツールを、用途ごとに比較するガイドです。',
       '[ローカル動画生成AIアプリおすすめ](/power-local-llm/best-local-video-generation-apps)：Windows、Mac、Linux向けの親リストです。',
-      '[Mac向けローカル動画生成AIアプリおすすめ](/power-local-llm/best-local-video-generation-apps-for-mac)：Apple siliconのMac向けの姉妹リストです。',
       '[ローカル画像生成AIアプリおすすめ](/power-local-llm/best-local-image-generation-apps)：静止画向けの隣接リストで、Windows、Mac、Linux向けのおすすめを掲載しています。',
       '[Windows向けローカルAI動画編集アプリおすすめ](/power-local-llm/best-local-ai-video-editing-apps-for-windows)と[ローカルAI動画編集アプリおすすめ](/power-local-llm/best-local-ai-video-editing-apps)：生成したクリップのカットと仕上げ向けの隣接リストです。',
       '[Windows向けローカルAI音楽・音声アプリおすすめ](/power-local-llm/best-local-ai-music-audio-apps-for-windows)と[ローカルAI音楽・音声アプリおすすめ](/power-local-llm/best-local-ai-music-audio-apps)：一部の動画アプリが作る歌や音のための隣接リストです。',

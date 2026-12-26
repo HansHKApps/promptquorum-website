@@ -5,7 +5,7 @@ export const copy: ListCopy = {
   seoTitle: 'Meilleures applis vidéo IA locales pour Windows : 8 choix',
   metaDescription: 'Huit applis locales de vidéo par IA pour PC Windows : Amuse, ComfyUI, LTX Desktop, Mix Studio, avec les chiffres de GPU et de VRAM des éditeurs.',
   twitterDescription: 'Quelle application choisir pour générer de la vidéo sur un PC Windows ? Huit choix selon la carte graphique, la VRAM et le mode d’installation, avec les limites des éditeurs et les fiches du répertoire.',
-  intro: 'Huit applications couvrent les principales façons de générer des clips vidéo sur un PC Windows : {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} et {app:friedrichai}. Cette liste vous indique laquelle choisir selon votre carte graphique, sa VRAM et votre mode d’installation, et cite les limites annoncées par chaque éditeur plutôt qu’un minimum maison ; pour les autres systèmes, voyez la [liste pour tous les systèmes](/power-local-llm/best-local-video-generation-apps) et la [liste pour Mac](/power-local-llm/best-local-video-generation-apps-for-mac). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} applications Windows dotées d’un avis PromptQuorum pour la génération vidéo, y compris celles qui appellent des modèles en ligne.',
+  intro: 'Huit applications couvrent les principales façons de générer des clips vidéo sur un PC Windows : {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} et {app:friedrichai}. Cette liste vous indique laquelle choisir selon votre carte graphique, sa VRAM et votre mode d’installation, et cite les limites annoncées par chaque éditeur plutôt qu’un minimum maison ; pour les autres systèmes, voyez la [liste pour tous les systèmes](/power-local-llm/best-local-video-generation-apps). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} applications Windows dotées d’un avis PromptQuorum pour la génération vidéo, y compris celles qui appellent des modèles en ligne.',
   audience: 'Utilisateurs de PC Windows qui veulent générer de courts clips vidéo à partir d’un texte ou d’une image fixe et cherchent une application adaptée à leur carte graphique, à sa VRAM et à leur mode d’installation',
   readTime: '9 min de lecture',
   primaryTerm: 'générateur vidéo IA local Windows',
@@ -19,7 +19,7 @@ export const copy: ListCopy = {
       'Graphes de nœuds : ComfyUI (gratuit, GPL-3.0). Une interface plus simple sur ComfyUI : Mix Studio (gratuit, GPL-3.0).',
       'Les modèles LTX sur une carte NVIDIA avec 24 Go de VRAM ou plus : LTX Desktop (gratuit, application sous Apache-2.0).',
       'Un installateur qui configure ComfyUI pour vous : Locally Uncensored (freemium, AGPL-3.0). Un studio de film sur votre propre ComfyUI ou dans le cloud : IV Studio (gratuit, application sous MIT).',
-      'Un studio complet via WSL2 ou Docker Desktop : Guaardvark (gratuit, MIT). Une application Steam payante avec un module vidéo gratuit : FriedrichAI. Un Mac à la place : voir la [liste pour Mac](/power-local-llm/best-local-video-generation-apps-for-mac).',
+      'Un studio complet via WSL2 ou Docker Desktop : Guaardvark (gratuit, MIT). Une application Steam payante avec un module vidéo gratuit : FriedrichAI.',
     ],
   },
   tldr: {
@@ -36,7 +36,7 @@ export const copy: ListCopy = {
   },
   which: {
     title: 'Choisir d’abord selon le GPU et la VRAM, puis le mode d’installation',
-    text: '**Vérifiez d’abord votre carte graphique et sa VRAM, puis choisissez selon la façon dont vous voulez installer l’application et le degré de contrôle souhaité.** Chaque ligne nomme l’application à essayer en premier ; pour les autres systèmes, voyez la [liste pour tous les systèmes](/power-local-llm/best-local-video-generation-apps) et la [liste pour Mac](/power-local-llm/best-local-video-generation-apps-for-mac).',
+    text: '**Vérifiez d’abord votre carte graphique et sa VRAM, puis choisissez selon la façon dont vous voulez installer l’application et le degré de contrôle souhaité.** Chaque ligne nomme l’application à essayer en premier ; pour les autres systèmes, voyez la [liste pour tous les systèmes](/power-local-llm/best-local-video-generation-apps).',
     items: [
       '**Une application native Windows qui annonce les GPU NVIDIA, AMD et Intel :** {app:amuse}, dont le site recommande 16 Go de VRAM ou plus pour la vidéo et les modèles plus grands. **Des graphes de nœuds et de nombreux modèles vidéo :** {app:comfyui} avec son application Comfy Desktop.',
       '**Les modèles LTX sur une carte NVIDIA :** {app:ltx-desktop} ; son README indique pour Windows un GPU NVIDIA avec CUDA et 24 Go de VRAM ou plus, 64 Go de RAM et 100 Go ou plus d’espace disque libre.',
@@ -178,7 +178,6 @@ export const copy: ListCopy = {
       '[Répertoire d’applications d’IA locale](/directory) : parcourez toutes les applications d’IA locale et filtrez par catégorie.',
       '[Outils locaux d’image, de vidéo et de vision comparés](/power-local-llm/local-llm-images-video-compared) : le guide qui compare les outils de génération d’images et de vidéo aux outils de vision et d’OCR, une tâche à la fois.',
       '[Meilleures applications locales de génération vidéo par IA](/power-local-llm/best-local-video-generation-apps) : la liste principale avec des choix pour Windows, Mac et Linux.',
-      '[Meilleures applications locales de génération vidéo par IA pour Mac](/power-local-llm/best-local-video-generation-apps-for-mac) : la liste sœur pour les Mac Apple silicon.',
       '[Meilleures applications locales de génération d’images par IA](/power-local-llm/best-local-image-generation-apps) : la liste voisine pour les images fixes, avec des choix pour Windows, Mac et Linux.',
       '[Meilleures applications locales de montage vidéo par IA pour Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) et [Meilleures applications locales de montage vidéo par IA](/power-local-llm/best-local-ai-video-editing-apps) : les listes voisines pour couper et finaliser des clips une fois générés.',
       '[Meilleures applications locales de musique et d’audio par IA pour Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) et [Meilleures applications locales de musique et d’audio par IA](/power-local-llm/best-local-ai-music-audio-apps) : les listes voisines pour les chansons et le son, que certaines applications vidéo produisent aussi.',

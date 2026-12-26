@@ -17,7 +17,7 @@ export const en: ListCopy = {
   seoTitle: 'Best Local AI Video Generator Apps for Windows: 8 Picks',
   metaDescription: 'Eight local AI video generator apps for Windows PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio and more, with the makers’ own GPU and VRAM figures.',
   twitterDescription: 'Which app should you pick to generate video on a Windows PC? Eight picks by graphics card, VRAM and install route, with the makers’ own limits and facts from the app records.',
-  intro: 'Eight apps cover the main ways to generate video clips on a Windows PC: {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} and {app:friedrichai}. This list tells you which one to pick for your graphics card, its VRAM and your install route, and it quotes each maker’s own limits instead of a minimum of its own; for other systems see the [list for every system](/power-local-llm/best-local-video-generation-apps) and the [Mac list](/power-local-llm/best-local-video-generation-apps-for-mac). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} reviewed Windows apps for video generation, including ones that call online models.',
+  intro: 'Eight apps cover the main ways to generate video clips on a Windows PC: {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} and {app:friedrichai}. This list tells you which one to pick for your graphics card, its VRAM and your install route, and it quotes each maker’s own limits instead of a minimum of its own; for other systems see the [list for every system](/power-local-llm/best-local-video-generation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} reviewed Windows apps for video generation, including ones that call online models.',
   audience: 'Windows PC owners who want to generate short video clips from text or still images and need an app that fits their graphics card, its VRAM and their install route',
   readTime: '9 min read',
   primaryTerm: 'best local ai video generator for windows',
@@ -31,7 +31,7 @@ export const en: ListCopy = {
       'Node graphs: ComfyUI (free, GPL-3.0). A simpler interface on top of ComfyUI: Mix Studio (free, GPL-3.0).',
       'The LTX models on an NVIDIA card with 24 GB or more of VRAM: LTX Desktop (free, Apache-2.0 app).',
       'One installer that sets up ComfyUI for you: Locally Uncensored (freemium, AGPL-3.0). A film studio on your own ComfyUI or the cloud: IV Studio (free, MIT app).',
-      'A full studio through WSL2 or Docker Desktop: Guaardvark (free, MIT). A paid Steam app with a free video add-on: FriedrichAI. A Mac instead: see the [Mac list](/power-local-llm/best-local-video-generation-apps-for-mac).',
+      'A full studio through WSL2 or Docker Desktop: Guaardvark (free, MIT). A paid Steam app with a free video add-on: FriedrichAI.',
     ],
   },
   tldr: {
@@ -48,7 +48,7 @@ export const en: ListCopy = {
   },
   which: {
     title: 'Pick by GPU and VRAM First, Then by Install Route',
-    text: '**Check your graphics card and its VRAM first, then choose by how you want to install the app and how much control you want.** Each line names the app to try first; for other systems see the [list for every system](/power-local-llm/best-local-video-generation-apps) and the [Mac list](/power-local-llm/best-local-video-generation-apps-for-mac).',
+    text: '**Check your graphics card and its VRAM first, then choose by how you want to install the app and how much control you want.** Each line names the app to try first; for other systems see the [list for every system](/power-local-llm/best-local-video-generation-apps).',
     items: [
       '**A Windows-native app that lists NVIDIA, AMD and Intel GPUs:** {app:amuse}, whose site recommends 16 GB or more of VRAM for video and larger models. **Node graphs and many video models:** {app:comfyui} through its Comfy Desktop app.',
       '**The LTX models on an NVIDIA card:** {app:ltx-desktop}; its README lists an NVIDIA GPU with CUDA and 24 GB or more of VRAM on Windows, 64 GB of RAM and 100 GB or more of free disk space.',
@@ -190,7 +190,6 @@ export const en: ListCopy = {
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local Image, Video & Vision Tools Compared](/power-local-llm/local-llm-images-video-compared): the guide that compares image and video generation tools with vision and OCR tools, one job at a time.',
       '[Best Local AI Video Generator Apps](/power-local-llm/best-local-video-generation-apps): the parent list with picks for Windows, Mac and Linux.',
-      '[Best Local AI Video Generator Apps for Mac](/power-local-llm/best-local-video-generation-apps-for-mac): the sibling list for Apple silicon Macs.',
       '[Best Local AI Image Generator Apps](/power-local-llm/best-local-image-generation-apps): the neighbour list for still images, with picks for Windows, Mac and Linux.',
       '[Best Local AI Video Editing Apps for Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) and [Best Local AI Video Editing Apps](/power-local-llm/best-local-ai-video-editing-apps): the neighbour lists for cutting and finishing clips after you generate them.',
       '[Best Local AI Music and Audio Apps for Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) and [Best Local AI Music and Audio Apps](/power-local-llm/best-local-ai-music-audio-apps): the neighbour lists for songs and sound, which some video apps also make.',

@@ -5,7 +5,7 @@ export const copy: ListCopy = {
   seoTitle: 'Windows용 로컬 AI 영상 생성 앱 8선: GPU·VRAM 기준',
   metaDescription: 'Windows PC에서 쓸 로컬 AI 영상 생성 앱 8개를 소개합니다. Amuse, ComfyUI, LTX Desktop 등 개발사가 밝힌 GPU와 VRAM 조건을 정리했습니다.',
   twitterDescription: 'Windows PC에서 영상을 만들려면 어떤 앱을 골라야 할까요? 그래픽카드, VRAM, 설치 방식에 따라 고른 8개 앱과 개발사가 밝힌 조건, 앱 기록의 정보를 정리했습니다.',
-  intro: 'Windows PC에서 영상 클립을 만드는 주요 방법은 8개 앱으로 정리됩니다. {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark}, {app:friedrichai}입니다. 이 목록은 그래픽카드, 그 VRAM, 설치 방식에 맞는 앱을 안내하며, 자체 최소 사양 대신 각 개발사가 밝힌 조건을 그대로 인용합니다. 다른 운영체제는 [전체 운영체제용 목록](/power-local-llm/best-local-video-generation-apps)과 [Mac용 목록](/power-local-llm/best-local-video-generation-apps-for-mac)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 디렉터리의 각 앱 기록에서 가져왔으며, 마지막 표에는 온라인 모델을 호출하는 앱을 포함해 리뷰가 있는 영상 생성용 Windows 앱 {N}개가 정리되어 있습니다.',
+  intro: 'Windows PC에서 영상 클립을 만드는 주요 방법은 8개 앱으로 정리됩니다. {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark}, {app:friedrichai}입니다. 이 목록은 그래픽카드, 그 VRAM, 설치 방식에 맞는 앱을 안내하며, 자체 최소 사양 대신 각 개발사가 밝힌 조건을 그대로 인용합니다. 다른 운영체제는 [전체 운영체제용 목록](/power-local-llm/best-local-video-generation-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 디렉터리의 각 앱 기록에서 가져왔으며, 마지막 표에는 온라인 모델을 호출하는 앱을 포함해 리뷰가 있는 영상 생성용 Windows 앱 {N}개가 정리되어 있습니다.',
   audience: '텍스트나 정지 이미지에서 짧은 영상 클립을 만들고 싶고, 자신의 그래픽카드, VRAM, 설치 방식에 맞는 앱이 필요한 Windows PC 사용자',
   readTime: '9분 읽기',
   primaryTerm: 'Windows용 로컬 AI 영상 생성 앱',
@@ -19,7 +19,7 @@ export const copy: ListCopy = {
       '노드 그래프: ComfyUI (무료, GPL-3.0). ComfyUI 위의 더 단순한 인터페이스: Mix Studio (무료, GPL-3.0).',
       'VRAM 24 GB 이상인 NVIDIA 카드의 LTX 모델: LTX Desktop (무료, 앱은 Apache-2.0).',
       'ComfyUI를 대신 설정해 주는 설치 프로그램: Locally Uncensored (freemium, AGPL-3.0). 내 ComfyUI나 클라우드 위의 영화 제작 스튜디오: IV Studio (무료, 앱은 MIT).',
-      'WSL2나 Docker Desktop으로 쓰는 풀 스튜디오: Guaardvark (무료, MIT). 무료 영상 애드온이 있는 유료 Steam 앱: FriedrichAI. Mac이라면 [Mac용 목록](/power-local-llm/best-local-video-generation-apps-for-mac)을 보십시오.',
+      'WSL2나 Docker Desktop으로 쓰는 풀 스튜디오: Guaardvark (무료, MIT). 무료 영상 애드온이 있는 유료 Steam 앱: FriedrichAI.',
     ],
   },
   tldr: {
@@ -36,7 +36,7 @@ export const copy: ListCopy = {
   },
   which: {
     title: 'GPU와 VRAM을 먼저 보고, 그다음 설치 방식으로 고르십시오',
-    text: '**먼저 그래픽카드와 VRAM을 확인한 뒤, 앱을 어떻게 설치하고 싶은지와 얼마나 세밀하게 제어하고 싶은지에 따라 고르십시오.** 각 줄은 가장 먼저 써 볼 앱을 알려 줍니다. 다른 운영체제는 [전체 운영체제용 목록](/power-local-llm/best-local-video-generation-apps)과 [Mac용 목록](/power-local-llm/best-local-video-generation-apps-for-mac)을 참고하십시오.',
+    text: '**먼저 그래픽카드와 VRAM을 확인한 뒤, 앱을 어떻게 설치하고 싶은지와 얼마나 세밀하게 제어하고 싶은지에 따라 고르십시오.** 각 줄은 가장 먼저 써 볼 앱을 알려 줍니다. 다른 운영체제는 [전체 운영체제용 목록](/power-local-llm/best-local-video-generation-apps)을 참고하십시오.',
     items: [
       '**NVIDIA, AMD, Intel GPU 지원을 밝힌 Windows 네이티브 앱:** {app:amuse}. 사이트는 영상과 더 큰 모델에 VRAM 16 GB 이상을 권장합니다. **노드 그래프와 다양한 영상 모델:** Comfy Desktop 앱을 통한 {app:comfyui}.',
       '**NVIDIA 카드의 LTX 모델:** {app:ltx-desktop}. README는 Windows에서 CUDA를 지원하고 VRAM 24 GB 이상인 NVIDIA GPU, RAM 64 GB, 여유 디스크 공간 100 GB 이상을 제시합니다.',
@@ -178,7 +178,6 @@ export const copy: ListCopy = {
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 보십시오.',
       '[로컬 이미지·영상·비전 도구 비교](/power-local-llm/local-llm-images-video-compared): 이미지 및 영상 생성 도구를 비전과 OCR 도구와 작업별로 비교하는 가이드.',
       '[로컬 AI 영상 생성 앱 추천](/power-local-llm/best-local-video-generation-apps): Windows, Mac, Linux 선택지가 있는 메인 목록.',
-      '[Mac용 로컬 AI 영상 생성 앱 추천](/power-local-llm/best-local-video-generation-apps-for-mac): Apple silicon Mac용 자매 목록.',
       '[로컬 AI 이미지 생성 앱 추천](/power-local-llm/best-local-image-generation-apps): Windows, Mac, Linux 선택지가 있는 정지 이미지용 인접 목록.',
       '[Windows용 로컬 AI 영상 편집 앱 추천](/power-local-llm/best-local-ai-video-editing-apps-for-windows)과 [로컬 AI 영상 편집 앱 추천](/power-local-llm/best-local-ai-video-editing-apps): 생성한 클립을 자르고 마무리하는 인접 목록.',
       '[Windows용 로컬 AI 음악·오디오 앱 추천](/power-local-llm/best-local-ai-music-audio-apps-for-windows)과 [로컬 AI 음악·오디오 앱 추천](/power-local-llm/best-local-ai-music-audio-apps): 일부 영상 앱도 만드는 노래와 소리용 인접 목록.',

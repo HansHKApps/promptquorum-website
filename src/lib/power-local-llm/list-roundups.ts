@@ -138,6 +138,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-rag-frameworks-for-mac': { cats: ['rag-frameworks'], plat: 'mac', include: ['privategpt', 'langchain'], exclude: ['longmemory', 'vane'] },
   'best-local-rag-frameworks-for-windows': { cats: ['rag-frameworks'], plat: 'win', include: ['privategpt', 'langchain'], exclude: ['longmemory', 'vane'] },
   'best-local-rag-frameworks-for-linux': { cats: ['rag-frameworks'], plat: 'linux', include: ['privategpt', 'langchain', 'ragflow'], exclude: ['longmemory', 'vane'] },
-  'best-local-video-generation-apps-for-mac': { cats: ['video-generation'], plat: 'mac', include: ['comfyui', 'draw-things', 'mlx-studio'], exclude: ['loci-ai', 'open-generative-ai', 'iv-studio', 'cozyclay'] },
   'best-local-video-generation-apps-for-windows': { cats: ['video-generation'], plat: 'win', include: ['comfyui', 'friedrichai'], exclude: ['loci-ai', 'cozyclay'] },
 }

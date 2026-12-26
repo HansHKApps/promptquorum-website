@@ -5,7 +5,7 @@ export const copy: ListCopy = {
   seoTitle: 'Beste lokale KI-Videogenerator-Apps für Windows: 8 Tipps',
   metaDescription: 'Acht lokale KI-Videogenerator-Apps für Windows-PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio u. a., mit den GPU- und VRAM-Angaben der Hersteller.',
   twitterDescription: 'Welche App passt, um auf einem Windows-PC Videos zu erzeugen? Acht Empfehlungen nach Grafikkarte, VRAM und Installationsweg, mit den Grenzen der Hersteller und Angaben aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, auf einem Windows-PC Videoclips zu erzeugen: {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} und {app:friedrichai}. Diese Liste sagt Ihnen, welche App zu Grafikkarte, VRAM und Installationsweg passt, und nennt die Grenzen der Hersteller statt eines eigenen Mindestwerts; für andere Systeme gibt es die [Liste für alle Systeme](/power-local-llm/best-local-video-generation-apps) und die [Mac-Liste](/power-local-llm/best-local-video-generation-apps-for-mac). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} rezensierten Windows-Apps für Videogenerierung auf, auch solche, die Online-Modelle aufrufen.',
+  intro: 'Acht Apps decken die wichtigsten Wege ab, auf einem Windows-PC Videoclips zu erzeugen: {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} und {app:friedrichai}. Diese Liste sagt Ihnen, welche App zu Grafikkarte, VRAM und Installationsweg passt, und nennt die Grenzen der Hersteller statt eines eigenen Mindestwerts; für andere Systeme gibt es die [Liste für alle Systeme](/power-local-llm/best-local-video-generation-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} rezensierten Windows-Apps für Videogenerierung auf, auch solche, die Online-Modelle aufrufen.',
   audience: 'Windows-PC-Nutzer, die kurze Videoclips aus Text oder Standbildern erzeugen möchten und eine App brauchen, die zu Grafikkarte, VRAM und Installationsweg passt',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'lokaler KI-Videogenerator Windows',
@@ -19,7 +19,7 @@ export const copy: ListCopy = {
       'Knoten-Graphen: ComfyUI (kostenlos, GPL-3.0). Einfachere Oberfläche auf ComfyUI: Mix Studio (kostenlos, GPL-3.0).',
       'Die LTX-Modelle auf einer NVIDIA-Karte mit mindestens 24 GB VRAM: LTX Desktop (kostenlos, App unter Apache-2.0).',
       'Ein Installer, der ComfyUI für Sie einrichtet: Locally Uncensored (Freemium, AGPL-3.0). Ein Filmstudio auf eigenem ComfyUI oder in der Cloud: IV Studio (kostenlos, App unter MIT).',
-      'Ein Rundum-Studio über WSL2 oder Docker Desktop: Guaardvark (kostenlos, MIT). Eine kostenpflichtige Steam-App mit kostenlosem Video-Zusatz: FriedrichAI. Stattdessen ein Mac: siehe die [Mac-Liste](/power-local-llm/best-local-video-generation-apps-for-mac).',
+      'Ein Rundum-Studio über WSL2 oder Docker Desktop: Guaardvark (kostenlos, MIT). Eine kostenpflichtige Steam-App mit kostenlosem Video-Zusatz: FriedrichAI.',
     ],
   },
   tldr: {
@@ -36,7 +36,7 @@ export const copy: ListCopy = {
   },
   which: {
     title: 'Erst nach GPU und VRAM wählen, dann nach Installationsweg',
-    text: '**Prüfen Sie zuerst Grafikkarte und VRAM und wählen Sie dann danach, wie Sie die App installieren möchten und wie viel Kontrolle Sie wollen.** Jede Zeile nennt die App, die Sie zuerst ausprobieren sollten; für andere Systeme gibt es die [Liste für alle Systeme](/power-local-llm/best-local-video-generation-apps) und die [Mac-Liste](/power-local-llm/best-local-video-generation-apps-for-mac).',
+    text: '**Prüfen Sie zuerst Grafikkarte und VRAM und wählen Sie dann danach, wie Sie die App installieren möchten und wie viel Kontrolle Sie wollen.** Jede Zeile nennt die App, die Sie zuerst ausprobieren sollten; für andere Systeme gibt es die [Liste für alle Systeme](/power-local-llm/best-local-video-generation-apps).',
     items: [
       '**Eine Windows-native App, die NVIDIA-, AMD- und Intel-GPUs nennt:** {app:amuse}, deren Website für Video und größere Modelle mindestens 16 GB VRAM empfiehlt. **Knoten-Graphen und viele Videomodelle:** {app:comfyui} mit der Desktop-App Comfy Desktop.',
       '**Die LTX-Modelle auf einer NVIDIA-Karte:** {app:ltx-desktop}; die README nennt für Windows eine NVIDIA-GPU mit CUDA und mindestens 24 GB VRAM, 64 GB RAM und mindestens 100 GB freien Speicherplatz.',
@@ -178,7 +178,6 @@ export const copy: ListCopy = {
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale Bild-, Video- und Vision-Werkzeuge im Vergleich](/power-local-llm/local-llm-images-video-compared): der Leitfaden, der Werkzeuge für Bild- und Videogenerierung mit Vision- und OCR-Werkzeugen vergleicht, eine Aufgabe nach der anderen.',
       '[Beste lokale KI-Videogenerator-Apps](/power-local-llm/best-local-video-generation-apps): die übergeordnete Liste mit Empfehlungen für Windows, Mac und Linux.',
-      '[Beste lokale KI-Videogenerator-Apps für den Mac](/power-local-llm/best-local-video-generation-apps-for-mac): die Schwesterliste für Macs mit Apple Silicon.',
       '[Beste lokale KI-Bildgenerator-Apps](/power-local-llm/best-local-image-generation-apps): die Nachbarliste für Standbilder, mit Empfehlungen für Windows, Mac und Linux.',
       '[Beste lokale KI-Videoschnitt-Apps für Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) und [Beste lokale KI-Videoschnitt-Apps](/power-local-llm/best-local-ai-video-editing-apps): die Nachbarlisten zum Schneiden und Fertigstellen von Clips nach dem Erzeugen.',
       '[Beste lokale KI-Musik- und Audio-Apps für Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) und [Beste lokale KI-Musik- und Audio-Apps](/power-local-llm/best-local-ai-music-audio-apps): die Nachbarlisten für Songs und Ton, die manche Video-Apps ebenfalls erzeugen.',

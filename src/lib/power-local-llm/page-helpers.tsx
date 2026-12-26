@@ -2270,7 +2270,6 @@ const HUB_THEMES: Array<{
       'animatediff-video-generation-guide',
       'local-llm-images-video-compared',
       'best-local-video-generation-apps-for-windows',
-      'best-local-video-generation-apps-for-mac',
       'local-ai-photo-libraries-compared',
       'best-local-ai-photo-libraries-for-windows',
       'best-local-photo-editing-upscaling-apps-for-windows',

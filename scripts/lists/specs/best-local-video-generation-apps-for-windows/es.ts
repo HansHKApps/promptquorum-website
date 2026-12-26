@@ -5,7 +5,7 @@ export const copy: ListCopy = {
   seoTitle: 'Mejores apps de vídeo IA local para Windows: 8 opciones',
   metaDescription: 'Ocho apps locales de vídeo con IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio y más, con las cifras de GPU y VRAM que da cada creador.',
   twitterDescription: '¿Qué app elegir para generar vídeo en un PC con Windows? Ocho opciones según la tarjeta gráfica, la VRAM y la forma de instalar, con los límites de los creadores y datos de las fichas.',
-  intro: 'Ocho apps cubren las formas principales de generar clips de vídeo en un PC con Windows: {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} y {app:friedrichai}. Esta lista te dice cuál elegir según tu tarjeta gráfica, su VRAM y cómo quieras instalar, y cita los límites que da cada creador en lugar de un mínimo propio; para otros sistemas tienes la [lista para todos los sistemas](/power-local-llm/best-local-video-generation-apps) y la [lista para Mac](/power-local-llm/best-local-video-generation-apps-for-mac). El precio, las plataformas, la licencia y la última actualización salen de la ficha de cada app en el directorio, y la tabla final reúne las {N} apps de Windows con reseña para generar vídeo, incluidas las que llaman a modelos en línea.',
+  intro: 'Ocho apps cubren las formas principales de generar clips de vídeo en un PC con Windows: {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} y {app:friedrichai}. Esta lista te dice cuál elegir según tu tarjeta gráfica, su VRAM y cómo quieras instalar, y cita los límites que da cada creador en lugar de un mínimo propio; para otros sistemas tienes la [lista para todos los sistemas](/power-local-llm/best-local-video-generation-apps). El precio, las plataformas, la licencia y la última actualización salen de la ficha de cada app en el directorio, y la tabla final reúne las {N} apps de Windows con reseña para generar vídeo, incluidas las que llaman a modelos en línea.',
   audience: 'Usuarios de un PC con Windows que quieren generar clips de vídeo cortos a partir de texto o de imágenes fijas y necesitan una app que encaje con su tarjeta gráfica, su VRAM y su forma de instalar',
   readTime: '9 min de lectura',
   primaryTerm: 'generador de vídeo con IA local para Windows',
@@ -19,7 +19,7 @@ export const copy: ListCopy = {
       'Grafos de nodos: ComfyUI (gratis, GPL-3.0). Interfaz más sencilla sobre ComfyUI: Mix Studio (gratis, GPL-3.0).',
       'Los modelos LTX en una tarjeta NVIDIA de 24 GB de VRAM o más: LTX Desktop (gratis, app con Apache-2.0).',
       'Un instalador que configura ComfyUI por ti: Locally Uncensored (freemium, AGPL-3.0). Un estudio de cine sobre tu propio ComfyUI o la nube: IV Studio (gratis, app con MIT).',
-      'Un estudio completo mediante WSL2 o Docker Desktop: Guaardvark (gratis, MIT). Una app de pago de Steam con un complemento de vídeo gratuito: FriedrichAI. Un Mac en su lugar: mira la [lista para Mac](/power-local-llm/best-local-video-generation-apps-for-mac).',
+      'Un estudio completo mediante WSL2 o Docker Desktop: Guaardvark (gratis, MIT). Una app de pago de Steam con un complemento de vídeo gratuito: FriedrichAI.',
     ],
   },
   tldr: {
@@ -36,7 +36,7 @@ export const copy: ListCopy = {
   },
   which: {
     title: 'Elige primero por GPU y VRAM, después por la forma de instalar',
-    text: '**Comprueba primero tu tarjeta gráfica y su VRAM, y elige después según cómo quieras instalar la app y cuánto control necesites.** Cada línea nombra la app que conviene probar primero; para otros sistemas tienes la [lista para todos los sistemas](/power-local-llm/best-local-video-generation-apps) y la [lista para Mac](/power-local-llm/best-local-video-generation-apps-for-mac).',
+    text: '**Comprueba primero tu tarjeta gráfica y su VRAM, y elige después según cómo quieras instalar la app y cuánto control necesites.** Cada línea nombra la app que conviene probar primero; para otros sistemas tienes la [lista para todos los sistemas](/power-local-llm/best-local-video-generation-apps).',
     items: [
       '**Una app nativa de Windows que indica compatibilidad con GPU NVIDIA, AMD e Intel:** {app:amuse}, cuya web recomienda 16 GB de VRAM o más para vídeo y modelos más grandes. **Grafos de nodos y muchos modelos de vídeo:** {app:comfyui} con su app Comfy Desktop.',
       '**Los modelos LTX en una tarjeta NVIDIA:** {app:ltx-desktop}; su README indica en Windows una GPU NVIDIA con CUDA y 24 GB de VRAM o más, 64 GB de RAM y 100 GB o más de espacio libre en disco.',
@@ -178,7 +178,6 @@ export const copy: ListCopy = {
       '[Directorio de apps de IA local](/directory): explora todas las apps de IA local y filtra por categoría.',
       '[Herramientas locales de imagen, vídeo y visión comparadas](/power-local-llm/local-llm-images-video-compared): la guía que compara las herramientas de generación de imagen y vídeo con las de visión y OCR, una tarea cada vez.',
       '[Mejores apps locales de generación de vídeo con IA](/power-local-llm/best-local-video-generation-apps): la lista principal con opciones para Windows, Mac y Linux.',
-      '[Mejores apps locales de generación de vídeo con IA para Mac](/power-local-llm/best-local-video-generation-apps-for-mac): la lista hermana para Mac con Apple silicon.',
       '[Mejores apps locales de generación de imágenes con IA](/power-local-llm/best-local-image-generation-apps): la lista vecina para imágenes fijas, con opciones para Windows, Mac y Linux.',
       '[Mejores apps locales de edición de vídeo con IA para Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) y [Mejores apps locales de edición de vídeo con IA](/power-local-llm/best-local-ai-video-editing-apps): las listas vecinas para cortar y rematar clips después de generarlos.',
       '[Mejores apps locales de música y audio con IA para Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) y [Mejores apps locales de música y audio con IA](/power-local-llm/best-local-ai-music-audio-apps): las listas vecinas para canciones y sonido, que algunas apps de vídeo también crean.',

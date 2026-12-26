@@ -5,7 +5,7 @@ export const copy: ListCopy = {
   seoTitle: 'Windows 本地 AI 视频生成应用推荐：8 款，含显存要求',
   metaDescription: '在 Windows PC 上本地生成视频的 8 款应用：Amuse、ComfyUI、LTX Desktop、Mix Studio 等，附厂商给出的显卡与显存要求。',
   twitterDescription: '想在 Windows PC 上生成视频，该选哪款应用？按显卡、显存和安装方式选出 8 款，附厂商自己给出的限制和应用记录中的信息。',
-  intro: '在 Windows PC 上生成视频片段，主要有 8 款应用可选：{app:amuse}、{app:comfyui}、{app:ltx-desktop}、{app:mix-studio}、{app:locally-uncensored}、{app:iv-studio}、{app:guaardvark} 和 {app:friedrichai}。本列表帮你按显卡、显存和安装方式挑选，只引用各厂商自己给出的限制，不设自定义的最低配置；其他系统请看[全系统列表](/power-local-llm/best-local-video-generation-apps)和 [Mac 列表](/power-local-llm/best-local-video-generation-apps-for-mac)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出全部 {N} 款已评测的 Windows 视频生成应用，其中也包括调用在线模型的应用。',
+  intro: '在 Windows PC 上生成视频片段，主要有 8 款应用可选：{app:amuse}、{app:comfyui}、{app:ltx-desktop}、{app:mix-studio}、{app:locally-uncensored}、{app:iv-studio}、{app:guaardvark} 和 {app:friedrichai}。本列表帮你按显卡、显存和安装方式挑选，只引用各厂商自己给出的限制，不设自定义的最低配置；其他系统请看[全系统列表](/power-local-llm/best-local-video-generation-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出全部 {N} 款已评测的 Windows 视频生成应用，其中也包括调用在线模型的应用。',
   audience: '想用文字或静态图片生成短视频片段，并需要一款适配自己显卡、显存和安装方式的应用的 Windows PC 用户',
   readTime: '阅读约9分钟',
   primaryTerm: 'Windows 本地 AI 视频生成',
@@ -19,7 +19,7 @@ export const copy: ListCopy = {
       '节点图：ComfyUI（免费，GPL-3.0）。ComfyUI 上更简单的界面：Mix Studio（免费，GPL-3.0）。',
       '在显存 24 GB 以上的 NVIDIA 显卡上运行 LTX 模型：LTX Desktop（免费，应用为 Apache-2.0）。',
       '帮你配置好 ComfyUI 的安装程序：Locally Uncensored（免费增值，AGPL-3.0）。基于自己的 ComfyUI 或云端的影片制作工作室：IV Studio（免费，应用为 MIT）。',
-      '通过 WSL2 或 Docker Desktop 使用的综合工作室：Guaardvark（免费，MIT）。带免费视频附加组件的付费 Steam 应用：FriedrichAI。如果用 Mac，请看 [Mac 列表](/power-local-llm/best-local-video-generation-apps-for-mac)。',
+      '通过 WSL2 或 Docker Desktop 使用的综合工作室：Guaardvark（免费，MIT）。带免费视频附加组件的付费 Steam 应用：FriedrichAI。',
     ],
   },
   tldr: {
@@ -36,7 +36,7 @@ export const copy: ListCopy = {
   },
   which: {
     title: '先看显卡和显存，再看安装方式',
-    text: '**先确认显卡和显存，再按安装方式和想要的控制程度来选。** 每一行给出建议先试的应用；其他系统请看[全系统列表](/power-local-llm/best-local-video-generation-apps)和 [Mac 列表](/power-local-llm/best-local-video-generation-apps-for-mac)。',
+    text: '**先确认显卡和显存，再按安装方式和想要的控制程度来选。** 每一行给出建议先试的应用；其他系统请看[全系统列表](/power-local-llm/best-local-video-generation-apps)。',
     items: [
       '**列出 NVIDIA、AMD 和 Intel 显卡支持的 Windows 原生应用：**{app:amuse}，其网站建议视频和较大的模型使用 16 GB 以上显存。**节点图和多种视频模型：**通过桌面应用 Comfy Desktop 使用 {app:comfyui}。',
       '**在 NVIDIA 显卡上运行 LTX 模型：**{app:ltx-desktop}；其 README 在 Windows 上列出支持 CUDA、显存 24 GB 以上的 NVIDIA 显卡、64 GB 内存和 100 GB 以上的可用磁盘空间。',
@@ -178,7 +178,6 @@ export const copy: ListCopy = {
       '[本地 AI 应用目录](/directory)：浏览全部本地 AI 应用，并按类别筛选。',
       '[本地图像、视频与视觉工具对比](/power-local-llm/local-llm-images-video-compared)：逐项对比图像和视频生成工具与视觉、OCR 工具的指南。',
       '[本地 AI 视频生成应用推荐](/power-local-llm/best-local-video-generation-apps)：涵盖 Windows、Mac 和 Linux 的总列表。',
-      '[Mac 本地 AI 视频生成应用推荐](/power-local-llm/best-local-video-generation-apps-for-mac)：面向 Apple 芯片 Mac 的姊妹列表。',
       '[本地 AI 图片生成应用推荐](/power-local-llm/best-local-image-generation-apps)：静态图片方面的相邻列表，涵盖 Windows、Mac 和 Linux。',
       '[Windows 本地 AI 视频剪辑应用推荐](/power-local-llm/best-local-ai-video-editing-apps-for-windows)和[本地 AI 视频剪辑应用推荐](/power-local-llm/best-local-ai-video-editing-apps)：生成之后剪辑和收尾片段的相邻列表。',
       '[Windows 本地 AI 音乐与音频应用推荐](/power-local-llm/best-local-ai-music-audio-apps-for-windows)和[本地 AI 音乐与音频应用推荐](/power-local-llm/best-local-ai-music-audio-apps)：部分视频应用也会生成的歌曲和声音方面的相邻列表。',

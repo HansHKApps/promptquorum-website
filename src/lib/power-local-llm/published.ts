@@ -378,7 +378,6 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-ai-video-editing-compared',
   'best-offline-speech-to-text-apps',
   'best-local-video-generation-apps-for-windows',
-  'best-local-video-generation-apps-for-mac',
   'best-local-rag-frameworks-for-linux',
   'best-local-rag-frameworks-for-windows',
   'best-local-rag-frameworks-for-mac',
