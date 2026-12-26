@@ -2066,6 +2066,8 @@ const HUB_THEMES: Array<{
       'elevenlabs-vs-local-tts-piper-xtts',
       'voice-ai-writers-cloud-vs-local',
       'local-llm-voice-audio-compared',
+      'best-local-ai-meeting-notes-apps-open-source',
+      'best-local-ai-meeting-notes-apps-for-windows',
       'best-local-ai-meeting-notes-apps-for-mac',
       'best-local-ai-meeting-notes-apps-for-iphone',
       'best-offline-dictation-apps-for-windows',
