@@ -33,4 +33,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-text-to-speech-apps': { cats: ['text-to-speech'] },
   'best-local-ocr-apps': { cats: ['ocr-document-parsing'], include: ['snow-shot', 'stranslate', 'ollama-vision-models'] },
   'best-local-ai-photo-libraries': { cats: ['photo-libraries'] },
+  'best-local-subtitle-dubbing-apps': { cats: ['subtitles-dubbing'] },
+  'best-local-ai-workflow-builders': { cats: ['workflow-node-builders'] },
+  'best-local-ai-writing-apps': { cats: ['writing-email'] },
 }

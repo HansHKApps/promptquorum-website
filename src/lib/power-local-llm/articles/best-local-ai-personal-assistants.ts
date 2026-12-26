@@ -482,14 +482,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**For most people on a Mac, Windows or Linux computer, start with Rowboat: it is free, open source and turns your email and meetings into notes you keep as files. Pick Khoj for your own notes and documents, Sentient OS on an Apple silicon Mac, Taskuary for one task list from mail and chat, and Jenny on Android.**`,
+    leadAnswerBlock: `**On a Mac, Windows or Linux computer, start with Rowboat: it is free, open source and turns your email and meetings into notes you keep as files. Pick Khoj for notes, Sentient OS on an Apple silicon Mac, Taskuary for one task list and Jenny on Android.**`,
     quickAnswerTop: {
       en: {
         question: `What is the best local AI personal assistant?`,
         answer: `It depends on what you want handled and where it should run. Rowboat is the all-round desktop pick for mail and meetings, Khoj fits notes and documents, and Sentient OS fits an Apple silicon Mac. Nekoni, QwenPaw and Tater run on your own computer or server, and Jenny runs on an Android phone.`,
         bullets: [
           `Mail and meetings on Mac, Windows or Linux: Rowboat (free, Apache-2.0).`,
-          `Notes and documents: Khoj (free, AGPL-3.0). Apple silicon Mac: Sentient OS (free, AGPL-3.0).`,
+          `Notes and documents: Khoj (free, AGPL-3.0). Apple silicon Mac: Sentient OS (open source, AGPL-3.0).`,
           `One task list from mail, chat and tickets: Taskuary (free, MIT). Assistant in your chat apps: QwenPaw (free, Apache-2.0).`,
           `Phone and home: Jenny on Android, Nekoni with an iPhone app, Tater with voice satellites for your home.`,
         ],
@@ -551,34 +551,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Rowboat is a free, open-source assistant that turns your email and meetings into linked Markdown notes on your computer and uses them to draft replies and run background tasks.** It connects Gmail, Calendar and Drive, and you choose a local model through Ollama, LM Studio or Rapid-MLX, or a hosted one. Desktop apps exist for Mac, Windows and Linux.`,
           `${factsLine('rowboat', 'en', LABELS.en)}`,
-          `Skip it if you want no hosted part at all: its shared Spaces feature uses hosted servers, and a hosted model receives the text you send it. Skip it also if you only want to search your own notes; Khoj is built for that.`,
+          `Skip it if you want no hosted part at all: the [README](https://github.com/rowboatlabs/rowboat) says its shared Spaces come with a hosted server, and a hosted model receives the text you send it. Skip it also if you only want to search your own notes; Khoj is built for that.`,
         ],
       },
       pick_khoj: {
         id: 'pick-khoj',
         title: `${toolOf('khoj').name}: Second Brain for Your Notes and Documents`,
         content: [
-          `**Khoj is a free, open-source app that lets you chat with and search your own notes and documents.** It syncs with Obsidian and Notion and works with a local model through Ollama or with a cloud one. You host it yourself on Mac, Windows or Linux and use it in the browser, Obsidian or Emacs.`,
+          `**Khoj is a free, open-source app that lets you chat with and search your own notes and documents.** You open it in the browser, Obsidian or Emacs, and it can index Markdown, PDF, Word and Notion content. It works with a local model through Ollama or with a cloud one, and you host it yourself on Mac, Windows or Linux.`,
           `${factsLine('khoj', 'en', LABELS.en)}`,
-          `Skip it if you want a hosted service or an assistant that works in your mail and calendar. Its review says the paid cloud version was discontinued, so you host it yourself, and its focus is notes and documents.`,
+          `Skip it if you want a hosted service or an assistant that works in your mail and calendar. The [README](https://github.com/khoj-ai/khoj) says Khoj Cloud is no longer available and that Khoj is self-hosted only, and its focus is notes and documents.`,
         ],
       },
       pick_sentient_os: {
         id: 'pick-sentient-os',
         title: `${toolOf('sentient-os').name}: On-Device Assistant for Apple Silicon Macs`,
         content: [
-          `**Sentient OS is a free, open-source Mac app that reads your Apple Mail, Calendar, Notes, iMessage, WhatsApp and files to draft replies and handle small tasks.** A built-in model does the first reading on the Mac, and for heavier work you choose a larger local model through LM Studio or Ollama, or a hosted one. It needs an Apple silicon Mac with macOS 15.4 or later.`,
+          `**Sentient OS is an open-source Mac app that reads your Apple Mail, Calendar, Notes, iMessage, WhatsApp and files to draft replies and keep a knowledge base as Markdown files on your Mac.** A built-in model does the first reading on the Mac, and for other work you can choose a ChatGPT or Claude plan, an API provider or a compatible local model. It needs an Apple silicon Mac with macOS 15.4 or later.`,
           `${factsLine('sentient-os', 'en', LABELS.en)}`,
-          `Skip it if you use Windows, Linux or an Intel Mac. According to its review, some features such as summarizing, proofreading and voice dictation use separate cloud services, so read its data section before you connect private messages.`,
+          `Skip it if you use Linux or an Intel Mac, since the maker’s [site](https://sentient-os.ai) lists Windows only as alpha. The [README](https://github.com/Sentient-OS-Labs/sentient-os) says some features, such as summaries, proofreading and voice dictation, use cloud services, and describes a free-for-life offer for its next 1,000 users, so check both before you connect private messages.`,
         ],
       },
       pick_taskuary: {
         id: 'pick-taskuary',
         title: `${toolOf('taskuary').name}: One Task List From Mail, Chat and Tickets`,
         content: [
-          `**Taskuary is a free, MIT-licensed app that gathers your email, chat and tickets into one task list on your own computer, where agents prepare drafts and you approve what gets sent.** It reads Gmail and Outlook, chat such as Teams, WhatsApp and Telegram, and GitHub issues, and it can work with a local model through Ollama or LM Studio. The inbox and reports run on Windows, macOS and Linux.`,
+          `**Taskuary is a free, MIT-licensed app that gathers your email, chat and tickets into one task list on your own computer, where agents prepare drafts and you approve what gets sent.** The maker’s [site](https://taskuary.com) lists Outlook, Gmail, Slack, Teams and WhatsApp as connectors, the [README](https://github.com/ldbumble/taskuary) names GitHub issues as a source, and you can choose a local model. The inbox and reports run on Windows, macOS and Linux.`,
           `${factsLine('taskuary', 'en', LABELS.en)}`,
-          `Skip it if you want agents on Linux: its documentation says they run on Windows and macOS only. It reaches into your accounts, so its review advises starting with a mailbox you can afford to expose.`,
+          `Skip it if you want agents on Linux: the [README](https://github.com/ldbumble/taskuary) says running agents requires Windows or macOS. It also warns that a coding agent on a connected GitHub or GitLab repository can push, comment and merge pull requests without asking unless you set that connection to read.`,
         ],
       },
       pick_qwenpaw: {
@@ -587,16 +587,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QwenPaw is a free, Apache-2.0 assistant you run yourself, with long-term memory, skills and access through chat apps.** It connects to channels such as Discord, Telegram, WeChat, DingTalk and iMessage, and it can run a model locally through its built-in runtime, Ollama or LM Studio. You install it with pip, a script or Docker, or try the beta desktop app for Windows and macOS.`,
           `${factsLine('qwenpaw', 'en', LABELS.en)}`,
-          `Skip it if you want a finished installer app: the desktop app is in beta, and according to the review its macOS build is not notarized.`,
+          `Skip it if you want a finished installer app: the [README](https://github.com/agentscope-ai/QwenPaw) says the desktop app is in beta and that its macOS build is not notarized, so Gatekeeper may warn you.`,
         ],
       },
       pick_nekoni: {
         id: 'pick-nekoni',
         title: `${toolOf('nekoni').name}: Self-Hosted Assistant You Reach From an iPhone`,
         content: [
-          `**Nekoni is a free, MIT-licensed assistant that runs on your own Mac or Linux computer with Ollama, and you chat with it from an iPhone app or a browser.** It can answer questions about your documents and run scheduled prompts, and the project describes the phone link as direct and encrypted. Setup is one terminal command that installs Docker, Ollama and a default model.`,
+          `**Nekoni is a free, MIT-licensed assistant that runs on your own Mac or Linux computer with Ollama, and you chat with it from an iPhone app or a browser.** It can answer questions about your documents and run scheduled prompts, and the project describes the phone link as direct and encrypted. Setup is one terminal command that installs its dependencies, pulls a default model and starts the agent.`,
           `${factsLine('nekoni', 'en', LABELS.en)}`,
-          `Skip it if you use Windows without WSL2 or want an Android app: Windows works only through WSL2, and the website lists Android as coming soon. According to its review it appears to come from one developer, so check its recent activity before you rely on it.`,
+          `Skip it if you use Windows without WSL2 or want an Android app: the [README](https://github.com/nekonihq/nekoni) supports Windows only through WSL2, and the [website](https://nekoni.dev) lists Android as coming soon. Neither the website nor the README names an author, so check the repository’s activity before you rely on it.`,
         ],
       },
       pick_jenny: {
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Jenny is a free, open-source Android agent that keeps its memory and files on your phone and works on schedules.** You connect your own API key or a model server you run, such as Ollama or LM Studio. It needs Android 8.0 or later and is installed from the maker’s GitHub releases.`,
           `${factsLine('jenny', 'en', LABELS.en)}`,
-          `Skip it if you use an iPhone, because the maker offers no iPhone version, or if you prefer to install from an app store. It is a one-person project, and its review suggests trying it on a spare phone first.`,
+          `Skip it if you use an iPhone, because the maker’s [site](https://jenny.flagdizero.com) says it is not for iOS users. The site also warns that provider API keys are stored in plain text in its workspace config and that prompt injection is not solved, and it suggests trying it on a spare phone first.`,
         ],
       },
       pick_tater: {
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Tater is a free, AGPL-3.0 assistant for your home that runs on your own computer or server with a language model you host.** You chat with it in a browser, a Mac app or a phone companion app, and voice satellites let you talk to it from other rooms. It also connects to Home Assistant, HomeKit, Discord and Telegram.`,
           `${factsLine('tater', 'en', LABELS.en)}`,
-          `Skip it if you want a Windows installer, since its sources list none. According to its documentation, login runs over plain HTTP on your network, so use HTTPS or a VPN away from home. The Mac app needs an Apple silicon Mac, and model files carry their own licences.`,
+          `Skip it if you want a Windows installer, since the [README](https://github.com/TaterTotterson/tater) mentions none. The maker’s [accounts guide](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md) says login runs over plain HTTP on your local network and advises HTTPS or a secure VPN outside your home. The Mac app needs an Apple silicon Mac, and model files carry their own licences.`,
         ],
       },
       picksTable: {
@@ -670,8 +670,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Which assistants can read my email and calendar?`, a: `Rowboat connects Gmail, Calendar and Drive, Sentient OS reads Apple Mail and Calendar, and Taskuary reads Gmail and Outlook. The table also lists ${reviewLink('open-assistant', 'en')} (mail, calendar and files), ${reviewLink('gaia', 'en')} (mail, calendar and workflows) and ${reviewLink('inbox-zero', 'en')} (email); check where each one runs and what its licence allows first.` },
           { q: `Which assistants can I run on my own server?`, a: `Nekoni, QwenPaw and Tater are built to run on your own computer or server, and you can host Khoj yourself too. The Runs column lists Nekoni and Tater as Local, QwenPaw and Khoj as Hybrid. A server that reaches your accounts needs a VPN or a sign-in layer in front of it; Tater’s documentation, for example, says its login runs over plain HTTP on your network.` },
           { q: `Which assistants work on a phone?`, a: `Jenny runs on the phone itself, on Android. Nekoni has an iPhone app and Tater a phone companion app; both connect to an assistant that runs on your own computer or server. ${reviewLink('home-assistant-assist', 'en')} adds voice control for a Home Assistant home, and the table lists every tagged app that shows iOS or Android under Platforms.` },
-          { q: `Does a local AI assistant send my data anywhere?`, a: `It can. The Runs column shows Local or Hybrid, and a hybrid assistant can use a hosted model, which receives the text you send it, or cloud services for single features. Read the data section of the app’s review before you connect real mail or messages.` },
-          { q: `What hardware does a local AI assistant need?`, a: `Most picks state no fixed minimum, because the model you choose decides it; a few, such as Sentient OS and Khoj, give a figure for their built-in model or for the app itself. If you connect a hosted model with your own key, the model work moves to that provider.` },
+          { q: `Does a local AI assistant send my data anywhere?`, a: `It can. The Runs column shows Local or Hybrid, and a hybrid assistant can use a hosted model, which receives the text you send it, or cloud services for single features. Read the maker’s privacy policy or data notes before you connect real mail or messages.` },
+          { q: `What hardware does a local AI assistant need?`, a: `Most picks state no fixed minimum, because the model you choose decides it; a few, such as Sentient OS, give a figure for their built-in model. If you connect a hosted model with your own key, the model work moves to that provider.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
         ],
       },
@@ -750,14 +750,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Für die meisten Menschen am Mac, unter Windows oder Linux ist Rowboat der passende Einstieg: kostenlos, Open Source und es macht aus Ihren Mails und Meetings Notizen, die Sie als Dateien behalten. Khoj passt zu den eigenen Notizen und Dokumenten, Sentient OS zu einem Mac mit Apple Silicon, Taskuary zu einer gemeinsamen Aufgabenliste aus Mail und Chat und Jenny zu Android.**`,
+    leadAnswerBlock: `**Am Mac, unter Windows oder Linux starten Sie mit Rowboat: kostenlos, Open Source, und es macht aus Ihren Mails und Meetings Notizen, die Sie als Dateien behalten. Khoj passt zu eigenen Notizen, Sentient OS zu einem Apple-Silicon-Mac, Taskuary zu einer Aufgabenliste und Jenny zu Android.**`,
     quickAnswerTop: {
       de: {
         question: `Welcher ist der beste lokale KI-Assistent?`,
         answer: `Das hängt davon ab, was er erledigen soll und wo er laufen soll. Rowboat ist die Allround-Wahl für Mail und Meetings am Desktop, Khoj passt zu Notizen und Dokumenten, Sentient OS zu einem Mac mit Apple Silicon. Nekoni, QwenPaw und Tater laufen auf Ihrem eigenen Computer oder Server, Jenny auf einem Android-Smartphone.`,
         bullets: [
           `Mail und Meetings unter macOS, Windows oder Linux: Rowboat (kostenlos, Apache-2.0).`,
-          `Notizen und Dokumente: Khoj (kostenlos, AGPL-3.0). Mac mit Apple Silicon: Sentient OS (kostenlos, AGPL-3.0).`,
+          `Notizen und Dokumente: Khoj (kostenlos, AGPL-3.0). Mac mit Apple Silicon: Sentient OS (Open Source, AGPL-3.0).`,
           `Eine Aufgabenliste aus Mail, Chat und Tickets: Taskuary (kostenlos, MIT). Assistent in Ihren Chat-Apps: QwenPaw (kostenlos, Apache-2.0).`,
           `Smartphone und Zuhause: Jenny unter Android, Nekoni mit iPhone-App, Tater mit Sprach-Satelliten für Ihr Zuhause.`,
         ],
@@ -819,34 +819,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Rowboat ist ein kostenloser Open-Source-Assistent, der Ihre Mails und Meetings in verlinkte Markdown-Notizen auf Ihrem Computer verwandelt und damit Antworten entwirft und Hintergrundaufgaben erledigt.** Er verbindet Gmail, Kalender und Drive, und Sie wählen ein lokales Modell über Ollama, LM Studio oder Rapid-MLX oder ein gehostetes. Desktop-Apps gibt es für Mac, Windows und Linux.`,
           `${factsLine('rowboat', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie gar keinen gehosteten Anteil wollen: Die gemeinsame Funktion Spaces nutzt gehostete Server, und ein gehostetes Modell erhält den Text, den Sie ihm senden. Auch wenn Sie nur Ihre eigenen Notizen durchsuchen möchten, ist Khoj dafür gebaut.`,
+          `Verzichten Sie darauf, wenn Sie gar keinen gehosteten Anteil wollen: Laut [README](https://github.com/rowboatlabs/rowboat) bekommen Sie mit Ihrem ersten Space einen gehosteten Server, und ein gehostetes Modell erhält den Text, den Sie ihm senden. Auch wenn Sie nur Ihre eigenen Notizen durchsuchen möchten, ist Khoj dafür gebaut.`,
         ],
       },
       pick_khoj: {
         id: 'pick-khoj',
         title: `${toolOf('khoj').name}: Zweites Gehirn für Notizen und Dokumente`,
         content: [
-          `**Khoj ist eine kostenlose Open-Source-App, mit der Sie Ihre eigenen Notizen und Dokumente befragen und durchsuchen.** Sie synchronisiert mit Obsidian und Notion und arbeitet mit einem lokalen Modell über Ollama oder mit einem Cloud-Modell. Sie hosten sie selbst auf Mac, Windows oder Linux und nutzen sie im Browser, in Obsidian oder in Emacs.`,
+          `**Khoj ist eine kostenlose Open-Source-App, mit der Sie Ihre eigenen Notizen und Dokumente befragen und durchsuchen.** Sie öffnen sie im Browser, in Obsidian oder in Emacs, und sie kann Markdown, PDF, Word und Notion-Inhalte indexieren. Sie arbeitet mit einem lokalen Modell über Ollama oder mit einem Cloud-Modell, und Sie hosten sie selbst auf Mac, Windows oder Linux.`,
           `${factsLine('khoj', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie einen gehosteten Dienst oder einen Assistenten für Mail und Kalender suchen. Laut Rezension wurde die kostenpflichtige Cloud-Version eingestellt, Sie hosten Khoj also selbst, und der Schwerpunkt liegt auf Notizen und Dokumenten.`,
+          `Verzichten Sie darauf, wenn Sie einen gehosteten Dienst oder einen Assistenten für Mail und Kalender suchen. Laut [README](https://github.com/khoj-ai/khoj) gibt es Khoj Cloud nicht mehr und Khoj ist nur selbst gehostet nutzbar; der Schwerpunkt liegt auf Notizen und Dokumenten.`,
         ],
       },
       pick_sentient_os: {
         id: 'pick-sentient-os',
         title: `${toolOf('sentient-os').name}: Assistent auf dem Gerät für Macs mit Apple Silicon`,
         content: [
-          `**Sentient OS ist eine kostenlose Open-Source-Mac-App, die Ihre Apple-Mail, den Kalender, Notizen, iMessage, WhatsApp und Dateien liest, um Antworten zu entwerfen und kleine Aufgaben zu übernehmen.** Ein eingebautes Modell erledigt das erste Lesen auf dem Mac; für schwerere Arbeit wählen Sie ein größeres lokales Modell über LM Studio oder Ollama oder ein gehostetes. Voraussetzung ist ein Mac mit Apple Silicon und macOS 15.4 oder neuer.`,
+          `**Sentient OS ist eine Open-Source-Mac-App, die Ihre Apple-Mail, den Kalender, Notizen, iMessage, WhatsApp und Dateien liest, um Antworten zu entwerfen und eine Wissensbasis als Markdown-Dateien auf Ihrem Mac zu führen.** Ein eingebautes Modell erledigt das erste Lesen auf dem Mac; für andere Arbeit können Sie ein ChatGPT- oder Claude-Abo, einen API-Anbieter oder ein kompatibles lokales Modell wählen. Voraussetzung ist ein Mac mit Apple Silicon und macOS 15.4 oder neuer.`,
           `${factsLine('sentient-os', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Windows, Linux oder einen Intel-Mac nutzen. Laut Rezension greifen einige Funktionen wie Zusammenfassen, Korrekturlesen und Sprachdiktat auf separate Cloud-Dienste zurück; lesen Sie den Datenabschnitt, bevor Sie private Nachrichten anbinden.`,
+          `Verzichten Sie darauf, wenn Sie Linux oder einen Intel-Mac nutzen, denn die [Website](https://sentient-os.ai) des Herstellers führt Windows nur als Alpha. Laut [README](https://github.com/Sentient-OS-Labs/sentient-os) nutzen einige Funktionen wie Zusammenfassen, Korrekturlesen und Sprachdiktat Cloud-Dienste; zudem beschreibt es dort ein Angebot „kostenlos auf Lebenszeit“ für die nächsten 1.000 Nutzer. Prüfen Sie beides, bevor Sie private Nachrichten anbinden.`,
         ],
       },
       pick_taskuary: {
         id: 'pick-taskuary',
         title: `${toolOf('taskuary').name}: Eine Aufgabenliste aus Mail, Chat und Tickets`,
         content: [
-          `**Taskuary ist eine kostenlose App unter MIT-Lizenz, die Ihre Mails, Chats und Tickets auf Ihrem eigenen Computer zu einer Aufgabenliste bündelt; Agenten bereiten Entwürfe vor, und Sie bestätigen, was gesendet wird.** Sie liest Gmail und Outlook, Chats wie Teams, WhatsApp und Telegram sowie GitHub-Issues und kann mit einem lokalen Modell über Ollama oder LM Studio arbeiten. Posteingang und Berichte laufen unter Windows, macOS und Linux.`,
+          `**Taskuary ist eine kostenlose App unter MIT-Lizenz, die Ihre Mails, Chats und Tickets auf Ihrem eigenen Computer zu einer Aufgabenliste bündelt; Agenten bereiten Entwürfe vor, und Sie bestätigen, was gesendet wird.** Die [Website](https://taskuary.com) des Herstellers nennt Outlook, Gmail, Slack, Teams und WhatsApp als Anbindungen, die [README](https://github.com/ldbumble/taskuary) nennt GitHub-Issues als Quelle, und Sie können ein lokales Modell wählen. Posteingang und Berichte laufen unter Windows, macOS und Linux.`,
           `${factsLine('taskuary', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Agenten unter Linux wollen: Laut Dokumentation laufen sie nur unter Windows und macOS. Die App greift auf Ihre Konten zu; die Rezension rät deshalb, mit einem Postfach zu beginnen, dessen Offenlegung Sie verkraften.`,
+          `Verzichten Sie darauf, wenn Sie Agenten unter Linux wollen: Laut [README](https://github.com/ldbumble/taskuary) setzt der Betrieb von Agenten Windows oder macOS voraus. Außerdem warnt sie, dass ein Coding-Agent in einem angebundenen GitHub- oder GitLab-Repository ohne Rückfrage pushen, kommentieren und Pull Requests mergen kann, solange Sie die Verbindung nicht auf Lesen stellen.`,
         ],
       },
       pick_qwenpaw: {
@@ -855,16 +855,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QwenPaw ist ein kostenloser Assistent unter Apache-2.0, den Sie selbst betreiben, mit Langzeitgedächtnis, Skills und Zugang über Chat-Apps.** Er verbindet sich mit Kanälen wie Discord, Telegram, WeChat, DingTalk und iMessage und kann ein Modell lokal über die eingebaute Laufzeit, Ollama oder LM Studio ausführen. Sie installieren ihn mit pip, einem Skript oder Docker oder probieren die Beta-Desktop-App für Windows und macOS.`,
           `${factsLine('qwenpaw', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine fertige Installer-App wollen: Die Desktop-App ist eine Beta, und laut Rezension ist ihr macOS-Build nicht notarisiert.`,
+          `Verzichten Sie darauf, wenn Sie eine fertige Installer-App wollen: Laut [README](https://github.com/agentscope-ai/QwenPaw) ist die Desktop-App eine Beta und ihr macOS-Build nicht notarisiert, sodass Gatekeeper warnen kann.`,
         ],
       },
       pick_nekoni: {
         id: 'pick-nekoni',
         title: `${toolOf('nekoni').name}: Selbst gehosteter Assistent, den Sie vom iPhone erreichen`,
         content: [
-          `**Nekoni ist ein kostenloser Assistent unter MIT-Lizenz, der mit Ollama auf Ihrem eigenen Mac- oder Linux-Computer läuft; Sie chatten mit ihm über eine iPhone-App oder einen Browser.** Er kann Fragen zu Ihren Dokumenten beantworten und geplante Prompts ausführen, und das Projekt beschreibt die Verbindung zum Smartphone als direkt und verschlüsselt. Die Einrichtung ist ein Terminal-Befehl, der Docker, Ollama und ein Standardmodell installiert.`,
+          `**Nekoni ist ein kostenloser Assistent unter MIT-Lizenz, der mit Ollama auf Ihrem eigenen Mac- oder Linux-Computer läuft; Sie chatten mit ihm über eine iPhone-App oder einen Browser.** Er kann Fragen zu Ihren Dokumenten beantworten und geplante Prompts ausführen, und das Projekt beschreibt die Verbindung zum Smartphone als direkt und verschlüsselt. Die Einrichtung ist ein Terminal-Befehl, der die Abhängigkeiten installiert, ein Standardmodell lädt und den Agenten startet.`,
           `${factsLine('nekoni', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Windows ohne WSL2 nutzen oder eine Android-App wollen: Unter Windows geht es nur über WSL2, und die Website nennt Android „bald verfügbar“. Laut Rezension scheint es von einem einzelnen Entwickler zu stammen; prüfen Sie die jüngste Aktivität, bevor Sie sich darauf verlassen.`,
+          `Verzichten Sie darauf, wenn Sie Windows ohne WSL2 nutzen oder eine Android-App wollen: Laut [README](https://github.com/nekonihq/nekoni) geht es unter Windows nur über WSL2, und die [Website](https://nekoni.dev) nennt Android „bald verfügbar“. Weder die Website noch die README nennt einen Autor; prüfen Sie die Aktivität im Repository, bevor Sie sich darauf verlassen.`,
         ],
       },
       pick_jenny: {
@@ -873,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Jenny ist ein kostenloser Open-Source-Agent für Android, der sein Gedächtnis und seine Dateien auf Ihrem Smartphone behält und nach Zeitplan arbeitet.** Sie verbinden Ihren eigenen API-Schlüssel oder einen Modellserver, den Sie selbst betreiben, etwa Ollama oder LM Studio. Sie braucht Android 8.0 oder neuer und wird aus den GitHub-Releases des Herstellers installiert.`,
           `${factsLine('jenny', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie ein iPhone nutzen, denn der Hersteller bietet keine iPhone-Version, oder wenn Sie lieber über einen App-Store installieren. Es ist ein Ein-Personen-Projekt, und die Rezension empfiehlt, es zuerst auf einem Zweitgerät auszuprobieren.`,
+          `Verzichten Sie darauf, wenn Sie ein iPhone nutzen, denn laut [Website](https://jenny.flagdizero.com) des Herstellers ist sie nicht für iOS-Nutzer gedacht. Die Website warnt außerdem, dass API-Schlüssel der Anbieter im Klartext in der Workspace-Konfiguration liegen und Prompt Injection nicht gelöst ist, und empfiehlt, sie zuerst auf einem Zweitgerät auszuprobieren.`,
         ],
       },
       pick_tater: {
@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Tater ist ein kostenloser Assistent für Ihr Zuhause unter AGPL-3.0, der auf Ihrem eigenen Computer oder Server mit einem Sprachmodell läuft, das Sie selbst betreiben.** Sie chatten mit ihm im Browser, in einer Mac-App oder in einer Begleit-App fürs Smartphone, und über Sprach-Satelliten sprechen Sie ihn aus anderen Räumen an. Er verbindet sich außerdem mit Home Assistant, HomeKit, Discord und Telegram.`,
           `${factsLine('tater', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie einen Windows-Installer wollen, denn die Quellen nennen keinen. Laut Dokumentation läuft der Login im eigenen Netz über unverschlüsseltes HTTP; nutzen Sie außerhalb des Hauses HTTPS oder ein VPN. Die Mac-App braucht einen Mac mit Apple Silicon, und Modelldateien haben eigene Lizenzen.`,
+          `Verzichten Sie darauf, wenn Sie einen Windows-Installer wollen, denn die [README](https://github.com/TaterTotterson/tater) nennt keinen. Laut [Konten-Anleitung](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md) des Herstellers läuft der Login im eigenen Netz über unverschlüsseltes HTTP; sie rät außerhalb des Hauses zu HTTPS oder einem sicheren VPN. Die Mac-App braucht einen Mac mit Apple Silicon, und Modelldateien haben eigene Lizenzen.`,
         ],
       },
       picksTable: {
@@ -913,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: `So haben wir ausgewählt`,
         content: [
-          `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der App-Bewertung daher nicht widersprechen.`,
+          `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der Rezension der App daher nicht widersprechen.`,
           `Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage dazu, wie gut ein Assistent Aufgaben erledigt oder wie schnell er ist.`,
           `Eine App erscheint nur mit eigener PromptQuorum-Rezension. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“. Die Kategorie enthält auch Coding-Agenten und reine Chat-Clients; diese Liste lässt sie weg und wählt Assistenten, die auf Ihre eigenen Mails, Notizen, Dateien oder Ihr Zuhause wirken.`,
         ],
@@ -938,8 +938,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Welche Assistenten können meine Mails und meinen Kalender lesen?`, a: `Rowboat verbindet Gmail, Kalender und Drive, Sentient OS liest Apple Mail und Kalender, und Taskuary liest Gmail und Outlook. Die Tabelle führt außerdem ${reviewLink('open-assistant', 'de')} (Mail, Kalender und Dateien), ${reviewLink('gaia', 'de')} (Mail, Kalender und Workflows) und ${reviewLink('inbox-zero', 'de')} (E-Mail) auf; prüfen Sie zuerst, wo sie laufen und was ihre Lizenz erlaubt.` },
           { q: `Welche Assistenten kann ich auf meinem eigenen Server betreiben?`, a: `Nekoni, QwenPaw und Tater sind für den Betrieb auf Ihrem eigenen Computer oder Server gedacht, und auch Khoj können Sie selbst hosten. Die Spalte „Ausführung“ führt Nekoni und Tater als Lokal, QwenPaw und Khoj als Hybrid. Ein Server, der auf Ihre Konten zugreift, braucht ein VPN oder eine Anmeldeschicht davor; bei Tater etwa läuft der Login laut Dokumentation im eigenen Netz über unverschlüsseltes HTTP.` },
           { q: `Welche Assistenten laufen auf dem Smartphone?`, a: `Jenny läuft auf dem Smartphone selbst, unter Android. Nekoni hat eine iPhone-App und Tater eine Begleit-App fürs Smartphone; beide verbinden sich mit einem Assistenten, der auf Ihrem eigenen Computer oder Server läuft. ${reviewLink('home-assistant-assist', 'de')} bringt Sprachsteuerung in ein Home-Assistant-Zuhause, und die Tabelle führt jede markierte App auf, die unter „Plattformen“ iOS oder Android nennt.` },
-          { q: `Schickt ein lokaler KI-Assistent meine Daten irgendwohin?`, a: `Das kann vorkommen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und ein hybrider Assistent kann ein gehostetes Modell nutzen, das den gesendeten Text erhält, oder Cloud-Dienste für einzelne Funktionen. Lesen Sie den Datenabschnitt in der Rezension der App, bevor Sie echte Mails oder Nachrichten anbinden.` },
-          { q: `Welche Hardware braucht ein lokaler KI-Assistent?`, a: `Die meisten Empfehlungen nennen kein festes Minimum, weil das gewählte Modell es bestimmt; einige, etwa Sentient OS und Khoj, geben eine Zahl für ihr eingebautes Modell oder für die App selbst an. Binden Sie mit eigenem Schlüssel ein gehostetes Modell an, verlagert sich die Modellarbeit zu diesem Anbieter.` },
+          { q: `Schickt ein lokaler KI-Assistent meine Daten irgendwohin?`, a: `Das kann vorkommen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und ein hybrider Assistent kann ein gehostetes Modell nutzen, das den gesendeten Text erhält, oder Cloud-Dienste für einzelne Funktionen. Lesen Sie die Datenschutzerklärung oder die Datenhinweise des Herstellers, bevor Sie echte Mails oder Nachrichten anbinden.` },
+          { q: `Welche Hardware braucht ein lokaler KI-Assistent?`, a: `Die meisten Empfehlungen nennen kein festes Minimum, weil das gewählte Modell es bestimmt; einige, etwa Sentient OS, geben eine Zahl für ihr eingebautes Modell an. Binden Sie mit eigenem Schlüssel ein gehostetes Modell an, verlagert sich die Modellarbeit zu diesem Anbieter.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
         ],
       },
@@ -1018,14 +1018,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pour la plupart des gens sur Mac, Windows ou Linux, commencez par Rowboat : gratuit, open source, il transforme vos e-mails et réunions en notes que vous gardez sous forme de fichiers. Choisissez Khoj pour vos notes et documents, Sentient OS sur un Mac Apple silicon, Taskuary pour une liste de tâches unique issue des e-mails et du chat, et Jenny sur Android.**`,
+    leadAnswerBlock: `**Sur Mac, Windows ou Linux, commencez par Rowboat : gratuit, open source, il transforme vos e-mails et réunions en notes enregistrées en fichiers. Choisissez Khoj pour vos notes, Sentient OS sur un Mac Apple silicon, Taskuary pour une liste de tâches unique et Jenny sur Android.**`,
     quickAnswerTop: {
       fr: {
         question: `Quel est le meilleur assistant personnel d’IA locale ?`,
         answer: `Cela dépend de ce qu’il doit gérer et de l’endroit où il doit tourner. Rowboat est le choix polyvalent pour les e-mails et les réunions sur ordinateur, Khoj convient aux notes et documents, Sentient OS à un Mac Apple silicon. Nekoni, QwenPaw et Tater tournent sur votre propre ordinateur ou serveur, Jenny sur un téléphone Android.`,
         bullets: [
           `E-mails et réunions sur Mac, Windows ou Linux : Rowboat (gratuit, Apache-2.0).`,
-          `Notes et documents : Khoj (gratuit, AGPL-3.0). Mac Apple silicon : Sentient OS (gratuit, AGPL-3.0).`,
+          `Notes et documents : Khoj (gratuit, AGPL-3.0). Mac Apple silicon : Sentient OS (open source, AGPL-3.0).`,
           `Une liste de tâches issue des e-mails, du chat et des tickets : Taskuary (gratuit, MIT). Un assistant dans vos applis de chat : QwenPaw (gratuit, Apache-2.0).`,
           `Téléphone et maison : Jenny sous Android, Nekoni avec une appli iPhone, Tater avec des satellites vocaux pour la maison.`,
         ],
@@ -1087,34 +1087,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Rowboat est un assistant open source gratuit qui transforme vos e-mails et réunions en notes Markdown reliées sur votre ordinateur, puis s’en sert pour rédiger des réponses et lancer des tâches de fond.** Il se connecte à Gmail, Agenda et Drive, et vous choisissez un modèle local via Ollama, LM Studio ou Rapid-MLX, ou un modèle hébergé. Des applications de bureau existent pour Mac, Windows et Linux.`,
           `${factsLine('rowboat', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous ne voulez aucune partie hébergée : sa fonction Spaces, partagée, utilise des serveurs hébergés, et un modèle hébergé reçoit le texte que vous lui envoyez. Passez aussi votre chemin si vous voulez seulement fouiller vos notes ; Khoj est fait pour cela.`,
+          `Passez votre chemin si vous ne voulez aucune partie hébergée : d’après le [README](https://github.com/rowboatlabs/rowboat), vous obtenez un serveur hébergé avec votre premier Space, et un modèle hébergé reçoit le texte que vous lui envoyez. Passez aussi votre chemin si vous voulez seulement fouiller vos notes ; Khoj est fait pour cela.`,
         ],
       },
       pick_khoj: {
         id: 'pick-khoj',
         title: `${toolOf('khoj').name}: Second cerveau pour vos notes et documents`,
         content: [
-          `**Khoj est une application open source gratuite qui permet de discuter avec vos notes et documents et de les parcourir.** Elle se synchronise avec Obsidian et Notion et fonctionne avec un modèle local via Ollama ou avec un modèle cloud. Vous l’hébergez vous-même sur Mac, Windows ou Linux et l’utilisez dans le navigateur, Obsidian ou Emacs.`,
+          `**Khoj est une application open source gratuite qui permet de discuter avec vos notes et documents et de les parcourir.** Vous l’ouvrez dans le navigateur, Obsidian ou Emacs, et elle peut indexer du Markdown, des PDF, des fichiers Word et du contenu Notion. Elle fonctionne avec un modèle local via Ollama ou avec un modèle cloud, et vous l’hébergez vous-même sur Mac, Windows ou Linux.`,
           `${factsLine('khoj', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un service hébergé ou un assistant qui travaille sur vos e-mails et votre agenda. D’après l’avis PromptQuorum, la version cloud payante a été arrêtée : vous l’hébergez donc vous-même, et elle se concentre sur les notes et documents.`,
+          `Passez votre chemin si vous voulez un service hébergé ou un assistant qui travaille sur vos e-mails et votre agenda. D’après le [README](https://github.com/khoj-ai/khoj), Khoj Cloud n’est plus disponible et Khoj ne s’utilise qu’en auto-hébergement ; elle se concentre sur les notes et documents.`,
         ],
       },
       pick_sentient_os: {
         id: 'pick-sentient-os',
         title: `${toolOf('sentient-os').name}: Assistant sur l’appareil pour Mac Apple silicon`,
         content: [
-          `**Sentient OS est une application Mac open source gratuite qui lit votre Apple Mail, Calendrier, Notes, iMessage, WhatsApp et vos fichiers pour rédiger des réponses et prendre en charge de petites tâches.** Un modèle intégré fait la première lecture sur le Mac ; pour le travail plus lourd, vous choisissez un modèle local plus grand via LM Studio ou Ollama, ou un modèle hébergé. Il faut un Mac Apple silicon sous macOS 15.4 ou plus récent.`,
+          `**Sentient OS est une application Mac open source qui lit votre Apple Mail, Calendrier, Notes, iMessage, WhatsApp et vos fichiers pour rédiger des réponses et tenir une base de connaissances en fichiers Markdown sur votre Mac.** Un modèle intégré fait la première lecture sur le Mac ; pour le reste, vous pouvez choisir un abonnement ChatGPT ou Claude, un fournisseur d’API ou un modèle local compatible. Il faut un Mac Apple silicon sous macOS 15.4 ou plus récent.`,
           `${factsLine('sentient-os', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous utilisez Windows, Linux ou un Mac Intel. D’après l’avis PromptQuorum, certaines fonctions comme le résumé, la relecture et la dictée vocale passent par des services cloud distincts ; lisez sa section sur les données avant de connecter des messages privés.`,
+          `Passez votre chemin si vous utilisez Linux ou un Mac Intel, car le [site](https://sentient-os.ai) de l’éditeur ne présente Windows qu’en alpha. D’après le [README](https://github.com/Sentient-OS-Labs/sentient-os), certaines fonctions comme le résumé, la relecture et la dictée vocale utilisent des services cloud ; il y décrit aussi une offre « gratuit à vie » pour ses 1 000 prochains utilisateurs. Vérifiez les deux avant de connecter des messages privés.`,
         ],
       },
       pick_taskuary: {
         id: 'pick-taskuary',
         title: `${toolOf('taskuary').name}: Une liste de tâches issue des e-mails, du chat et des tickets`,
         content: [
-          `**Taskuary est une application gratuite sous licence MIT qui réunit vos e-mails, discussions et tickets en une seule liste de tâches sur votre ordinateur ; des agents préparent des brouillons et vous validez ce qui part.** Elle lit Gmail et Outlook, des chats comme Teams, WhatsApp et Telegram, ainsi que les issues GitHub, et peut travailler avec un modèle local via Ollama ou LM Studio. La boîte de réception et les rapports tournent sous Windows, macOS et Linux.`,
+          `**Taskuary est une application gratuite sous licence MIT qui réunit vos e-mails, discussions et tickets en une seule liste de tâches sur votre ordinateur ; des agents préparent des brouillons et vous validez ce qui part.** Le [site](https://taskuary.com) de l’éditeur cite Outlook, Gmail, Slack, Teams et WhatsApp comme connecteurs, le [README](https://github.com/ldbumble/taskuary) nomme les issues GitHub comme source, et vous pouvez choisir un modèle local. La boîte de réception et les rapports tournent sous Windows, macOS et Linux.`,
           `${factsLine('taskuary', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez des agents sous Linux : sa documentation indique qu’ils ne tournent que sous Windows et macOS. Elle accède à vos comptes ; l’avis PromptQuorum conseille donc de commencer par une boîte mail dont l’exposition ne vous coûterait pas trop.`,
+          `Passez votre chemin si vous voulez des agents sous Linux : d’après le [README](https://github.com/ldbumble/taskuary), l’exécution des agents exige Windows ou macOS. Il avertit aussi qu’un agent de code sur un dépôt GitHub ou GitLab connecté peut pousser, commenter et fusionner des pull requests sans demander, sauf si vous réglez cette connexion en lecture.`,
         ],
       },
       pick_qwenpaw: {
@@ -1123,16 +1123,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QwenPaw est un assistant gratuit sous Apache-2.0 que vous exécutez vous-même, avec mémoire à long terme, compétences et accès par des applis de chat.** Il se connecte à des canaux comme Discord, Telegram, WeChat, DingTalk et iMessage, et peut exécuter un modèle en local via son moteur intégré, Ollama ou LM Studio. Vous l’installez avec pip, un script ou Docker, ou vous essayez l’appli de bureau en bêta pour Windows et macOS.`,
           `${factsLine('qwenpaw', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une appli avec installateur finalisé : l’appli de bureau est en bêta et, selon l’avis PromptQuorum, sa version macOS n’est pas notariée.`,
+          `Passez votre chemin si vous voulez une appli avec installateur finalisé : d’après le [README](https://github.com/agentscope-ai/QwenPaw), l’appli de bureau est en bêta et sa version macOS n’est pas notariée, si bien que Gatekeeper peut vous avertir.`,
         ],
       },
       pick_nekoni: {
         id: 'pick-nekoni',
         title: `${toolOf('nekoni').name}: Assistant auto-hébergé accessible depuis un iPhone`,
         content: [
-          `**Nekoni est un assistant gratuit sous licence MIT qui tourne avec Ollama sur votre propre Mac ou ordinateur Linux, et avec lequel vous discutez depuis une appli iPhone ou un navigateur.** Il peut répondre à des questions sur vos documents et lancer des invites planifiées, et le projet décrit la liaison avec le téléphone comme directe et chiffrée. L’installation tient en une commande de terminal qui installe Docker, Ollama et un modèle par défaut.`,
+          `**Nekoni est un assistant gratuit sous licence MIT qui tourne avec Ollama sur votre propre Mac ou ordinateur Linux, et avec lequel vous discutez depuis une appli iPhone ou un navigateur.** Il peut répondre à des questions sur vos documents et lancer des invites planifiées, et le projet décrit la liaison avec le téléphone comme directe et chiffrée. L’installation tient en une commande de terminal qui installe les dépendances, télécharge un modèle par défaut et démarre l’agent.`,
           `${factsLine('nekoni', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous êtes sous Windows sans WSL2 ou si vous voulez une appli Android : sous Windows, cela ne marche que via WSL2, et le site annonce Android comme « bientôt disponible ». Selon l’avis PromptQuorum, il semble venir d’un seul développeur ; vérifiez son activité récente avant de vous y fier.`,
+          `Passez votre chemin si vous êtes sous Windows sans WSL2 ou si vous voulez une appli Android : d’après le [README](https://github.com/nekonihq/nekoni), Windows n’est pris en charge que via WSL2, et le [site](https://nekoni.dev) annonce Android comme « bientôt disponible ». Ni le site ni le README ne nomment d’auteur ; vérifiez l’activité du dépôt avant de vous y fier.`,
         ],
       },
       pick_jenny: {
@@ -1141,7 +1141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Jenny est un agent Android open source gratuit qui garde sa mémoire et ses fichiers sur votre téléphone et travaille selon un planning.** Vous connectez votre propre clé d’API ou un serveur de modèles que vous exploitez, comme Ollama ou LM Studio. Il faut Android 8.0 ou plus récent, et l’installation se fait depuis les versions GitHub de l’éditeur.`,
           `${factsLine('jenny', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous avez un iPhone, car l’éditeur ne propose pas de version iPhone, ou si vous préférez installer depuis une boutique d’applications. C’est un projet d’une seule personne, et l’avis PromptQuorum conseille de l’essayer d’abord sur un téléphone de rechange.`,
+          `Passez votre chemin si vous avez un iPhone, car le [site](https://jenny.flagdizero.com) de l’éditeur indique qu’elle n’est pas destinée aux utilisateurs iOS. Le site avertit aussi que les clés d’API des fournisseurs sont stockées en clair dans la configuration de l’espace de travail et que l’injection de prompt n’est pas résolue, et il conseille de l’essayer d’abord sur un téléphone de rechange.`,
         ],
       },
       pick_tater: {
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Tater est un assistant gratuit pour votre maison, sous AGPL-3.0, qui tourne sur votre propre ordinateur ou serveur avec un modèle de langage que vous hébergez.** Vous discutez avec lui dans un navigateur, une appli Mac ou une appli compagnon sur téléphone, et des satellites vocaux permettent de lui parler depuis d’autres pièces. Il se connecte aussi à Home Assistant, HomeKit, Discord et Telegram.`,
           `${factsLine('tater', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un installateur Windows, car ses sources n’en citent aucun. Selon sa documentation, la connexion passe en HTTP non chiffré sur votre réseau ; utilisez HTTPS ou un VPN hors de chez vous. L’appli Mac demande un Mac Apple silicon, et les fichiers de modèles ont leurs propres licences.`,
+          `Passez votre chemin si vous voulez un installateur Windows, car le [README](https://github.com/TaterTotterson/tater) n’en mentionne aucun. D’après le [guide des comptes](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md) de l’éditeur, la connexion passe en HTTP non chiffré sur votre réseau local ; il conseille HTTPS ou un VPN sûr hors de chez vous. L’appli Mac demande un Mac Apple silicon, et les fichiers de modèles ont leurs propres licences.`,
         ],
       },
       picksTable: {
@@ -1206,8 +1206,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quels assistants peuvent lire mes e-mails et mon agenda ?`, a: `Rowboat se connecte à Gmail, Agenda et Drive, Sentient OS lit Apple Mail et Calendrier, et Taskuary lit Gmail et Outlook. Le tableau recense aussi ${reviewLink('open-assistant', 'fr')} (e-mails, agenda et fichiers), ${reviewLink('gaia', 'fr')} (e-mails, agenda et workflows) et ${reviewLink('inbox-zero', 'fr')} (e-mail) ; vérifiez d’abord où chacun tourne et ce que sa licence permet.` },
           { q: `Quels assistants puis-je faire tourner sur mon propre serveur ?`, a: `Nekoni, QwenPaw et Tater sont conçus pour tourner sur votre propre ordinateur ou serveur, et vous pouvez aussi héberger Khoj vous-même. La colonne « Exécution » classe Nekoni et Tater en Local, QwenPaw et Khoj en Hybride. Un serveur qui accède à vos comptes a besoin d’un VPN ou d’une couche de connexion devant lui ; pour Tater, par exemple, la documentation indique que la connexion passe en HTTP non chiffré sur votre réseau.` },
           { q: `Quels assistants fonctionnent sur un téléphone ?`, a: `Jenny tourne sur le téléphone lui-même, sous Android. Nekoni a une appli iPhone et Tater une appli compagnon pour téléphone ; toutes deux se connectent à un assistant qui tourne sur votre propre ordinateur ou serveur. ${reviewLink('home-assistant-assist', 'fr')} ajoute la commande vocale à une maison Home Assistant, et le tableau recense chaque application étiquetée qui affiche iOS ou Android sous « Plateformes ».` },
-          { q: `Un assistant d’IA locale envoie-t-il mes données quelque part ?`, a: `Cela peut arriver. La colonne « Exécution » indique Local ou Hybride, et un assistant hybride peut utiliser un modèle hébergé, qui reçoit le texte envoyé, ou des services cloud pour des fonctions isolées. Lisez la section sur les données de l’avis sur l’application avant de connecter de vrais e-mails ou messages.` },
-          { q: `De quel matériel un assistant d’IA locale a-t-il besoin ?`, a: `La plupart des choix n’indiquent aucun minimum fixe, car c’est le modèle choisi qui le détermine ; quelques-uns, comme Sentient OS et Khoj, donnent un chiffre pour leur modèle intégré ou pour l’application elle-même. Si vous connectez un modèle hébergé avec votre propre clé, le travail du modèle se déplace chez ce fournisseur.` },
+          { q: `Un assistant d’IA locale envoie-t-il mes données quelque part ?`, a: `Cela peut arriver. La colonne « Exécution » indique Local ou Hybride, et un assistant hybride peut utiliser un modèle hébergé, qui reçoit le texte envoyé, ou des services cloud pour des fonctions isolées. Lisez la politique de confidentialité ou les notes sur les données de l’éditeur avant de connecter de vrais e-mails ou messages.` },
+          { q: `De quel matériel un assistant d’IA locale a-t-il besoin ?`, a: `La plupart des choix n’indiquent aucun minimum fixe, car c’est le modèle choisi qui le détermine ; quelques-uns, comme Sentient OS, donnent un chiffre pour leur modèle intégré. Si vous connectez un modèle hébergé avec votre propre clé, le travail du modèle se déplace chez ce fournisseur.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `PromptQuorum n’a, au moment de la rédaction, aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.` },
         ],
       },
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `何を任せたいか、どこで動かしたいかによって変わります。パソコンでメールと会議を扱うならRowboatが万能な選択で、ノートと文書にはKhoj、Apple siliconのMacにはSentient OSが合います。Nekoni、QwenPaw、Taterは自分のパソコンやサーバーで動き、JennyはAndroidスマートフォンで動きます。`,
         bullets: [
           `Mac、Windows、Linuxでメールと会議：Rowboat（無料、Apache-2.0）。`,
-          `ノートと文書：Khoj（無料、AGPL-3.0）。Apple siliconのMac：Sentient OS（無料、AGPL-3.0）。`,
+          `ノートと文書：Khoj（無料、AGPL-3.0）。Apple siliconのMac：Sentient OS（オープンソース、AGPL-3.0）。`,
           `メール、チャット、チケットを1つのタスクリストに：Taskuary（無料、MIT）。チャットアプリから使うアシスタント：QwenPaw（無料、Apache-2.0）。`,
           `スマートフォンと自宅：AndroidならJenny、iPhoneアプリがあるNekoni、自宅用の音声サテライトがあるTater。`,
         ],
@@ -1355,34 +1355,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Rowboatは、メールと会議を、パソコン上でリンクされたMarkdownのノートに変え、返信の下書きやバックグラウンドのタスクに使う、無料のオープンソースアシスタントです。** Gmail、カレンダー、Driveに接続し、Ollama、LM Studio、Rapid-MLXを通じたローカルモデルか、ホスト型モデルを選べます。Mac、Windows、Linux向けのデスクトップアプリがあります。`,
           `${factsLine('rowboat', 'ja', LABELS.ja)}`,
-          `ホスト型の部分をまったく使いたくない場合は見送ってください。共有機能のSpacesはホスト型サーバーを使い、ホスト型モデルは送信したテキストを受け取ります。自分のノートを検索したいだけなら、Khojがそのために作られています。`,
+          `ホスト型の部分をまったく使いたくない場合は見送ってください。[README](https://github.com/rowboatlabs/rowboat)によると、最初のSpaceにはホスト型サーバーが付き、ホスト型モデルは送信したテキストを受け取ります。自分のノートを検索したいだけなら、Khojがそのために作られています。`,
         ],
       },
       pick_khoj: {
         id: 'pick-khoj',
         title: `${toolOf('khoj').name}: ノートと文書のためのセカンドブレイン`,
         content: [
-          `**Khojは、自分のノートと文書に質問したり検索したりできる、無料のオープンソースアプリです。** ObsidianやNotionと同期し、Ollama経由のローカルモデルでもクラウドモデルでも動きます。Mac、Windows、Linuxに自分でホストし、ブラウザ、Obsidian、Emacsから使います。`,
+          `**Khojは、自分のノートと文書に質問したり検索したりできる、無料のオープンソースアプリです。** ブラウザ、Obsidian、Emacsから使い、Markdown、PDF、Word、Notionの内容を索引化できます。Ollama経由のローカルモデルでもクラウドモデルでも動き、Mac、Windows、Linuxに自分でホストします。`,
           `${factsLine('khoj', 'ja', LABELS.ja)}`,
-          `ホスト型サービスや、メールと予定を扱うアシスタントが欲しい場合は見送ってください。レビューによると有料のクラウド版は終了しているため自分でホストする必要があり、中心はノートと文書です。`,
+          `ホスト型サービスや、メールと予定を扱うアシスタントが欲しい場合は見送ってください。[README](https://github.com/khoj-ai/khoj)によると、Khoj Cloudはすでに提供されておらず、Khojは自己ホスト専用で、中心はノートと文書です。`,
         ],
       },
       pick_sentient_os: {
         id: 'pick-sentient-os',
         title: `${toolOf('sentient-os').name}: Apple silicon Mac向けのオンデバイスアシスタント`,
         content: [
-          `**Sentient OSは、AppleのMail、カレンダー、メモ、iMessage、WhatsApp、ファイルを読み、返信の下書きや小さなタスクを引き受ける、無料のオープンソースMacアプリです。** 内蔵モデルがMac上で最初の読み取りを行い、重い作業にはLM StudioやOllamaを通じたより大きなローカルモデルか、ホスト型モデルを選べます。Apple siliconのMacとmacOS 15.4以降が必要です。`,
+          `**Sentient OSは、AppleのMail、カレンダー、メモ、iMessage、WhatsApp、ファイルを読み、返信の下書きを作り、知識ベースをMac上のMarkdownファイルとして保持するオープンソースMacアプリです。** 内蔵モデルがMac上で最初の読み取りを行い、それ以外の作業にはChatGPTまたはClaudeのプラン、APIプロバイダー、対応するローカルモデルを選べます。Apple siliconのMacとmacOS 15.4以降が必要です。`,
           `${factsLine('sentient-os', 'ja', LABELS.ja)}`,
-          `Windows、Linux、Intel Macを使っている場合は見送ってください。レビューによると、要約、校正、音声入力などの一部の機能は別のクラウドサービスを使うため、私的なメッセージを接続する前にデータの項目を読んでください。`,
+          `Linux、Intel Macを使っている場合は見送ってください。提供元の[サイト](https://sentient-os.ai)はWindowsをアルファ版としています。[README](https://github.com/Sentient-OS-Labs/sentient-os)は、要約、校正、音声入力などの一部の機能がクラウドサービスを使うと記しており、次の1,000人のユーザーに「無料で一生」の提供があるとも説明しています。私的なメッセージを接続する前に両方を確認してください。`,
         ],
       },
       pick_taskuary: {
         id: 'pick-taskuary',
         title: `${toolOf('taskuary').name}: メール、チャット、チケットを1つのタスクリストに`,
         content: [
-          `**Taskuaryは、メール、チャット、チケットを自分のパソコン上の1つのタスクリストにまとめ、エージェントが下書きを用意し、送信する内容は自分で承認する、MITライセンスの無料アプリです。** GmailとOutlook、Teams・WhatsApp・Telegramなどのチャット、GitHubのissueを読み取り、Ollama、LM Studio経由のローカルモデルでも動きます。受信トレイとレポートはWindows、macOS、Linuxで動作します。`,
+          `**Taskuaryは、メール、チャット、チケットを自分のパソコン上の1つのタスクリストにまとめ、エージェントが下書きを用意し、送信する内容は自分で承認する、MITライセンスの無料アプリです。** 提供元の[サイト](https://taskuary.com)はOutlook、Gmail、Slack、Teams、WhatsAppをコネクターとして挙げ、[README](https://github.com/ldbumble/taskuary)はGitHubのissueを情報源として挙げており、ローカルモデルも選べます。受信トレイとレポートはWindows、macOS、Linuxで動作します。`,
           `${factsLine('taskuary', 'ja', LABELS.ja)}`,
-          `Linuxでエージェントを使いたい場合は見送ってください。ドキュメントによると、エージェントはWindowsとmacOSでのみ動作します。アカウントに広くアクセスするため、レビューは、公開されても耐えられるメールボックスから始めることを勧めています。`,
+          `Linuxでエージェントを使いたい場合は見送ってください。[README](https://github.com/ldbumble/taskuary)によると、エージェントの実行にはWindowsまたはmacOSが必要です。また、接続したGitHubやGitLabのリポジトリ上のコーディングエージェントは、接続を読み取り専用にしない限り、確認なしでプッシュ、コメント、プルリクエストのマージができると警告しています。`,
         ],
       },
       pick_qwenpaw: {
@@ -1391,16 +1391,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QwenPawは、長期記憶、スキル、チャットアプリからのアクセスを備え、自分で動かせるApache-2.0ライセンスの無料アシスタントです。** Discord、Telegram、WeChat、DingTalk、iMessageなどのチャネルに接続でき、内蔵ランタイム、Ollama、LM Studioでモデルをローカル実行できます。pip、スクリプト、Dockerでインストールするか、WindowsとmacOS向けのベータ版デスクトップアプリを試せます。`,
           `${factsLine('qwenpaw', 'ja', LABELS.ja)}`,
-          `完成したインストーラー版のアプリが欲しい場合は見送ってください。デスクトップアプリはベータ版で、レビューによるとmacOS版は公証されていません。`,
+          `完成したインストーラー版のアプリが欲しい場合は見送ってください。[README](https://github.com/agentscope-ai/QwenPaw)によると、デスクトップアプリはベータ版で、macOS版は公証されていないため、Gatekeeperが警告を出すことがあります。`,
         ],
       },
       pick_nekoni: {
         id: 'pick-nekoni',
         title: `${toolOf('nekoni').name}: iPhoneから使うセルフホスト型アシスタント`,
         content: [
-          `**Nekoniは、自分のMacやLinuxのパソコンでOllamaとともに動き、iPhoneアプリやブラウザから会話できる、MITライセンスの無料アシスタントです。** 文書への質問やスケジュールされたプロンプトの実行ができ、プロジェクトはスマートフォンとの接続を直接かつ暗号化されたものと説明しています。セットアップは、Docker、Ollama、既定のモデルを入れるターミナルコマンド1つです。`,
+          `**Nekoniは、自分のMacやLinuxのパソコンでOllamaとともに動き、iPhoneアプリやブラウザから会話できる、MITライセンスの無料アシスタントです。** 文書への質問やスケジュールされたプロンプトの実行ができ、プロジェクトはスマートフォンとの接続を直接かつ暗号化されたものと説明しています。セットアップは、依存関係を入れ、既定のモデルを取得してエージェントを起動するターミナルコマンド1つです。`,
           `${factsLine('nekoni', 'ja', LABELS.ja)}`,
-          `WSL2なしのWindowsを使っている場合や、Androidアプリが欲しい場合は見送ってください。Windowsで動くのはWSL2経由のみで、Androidは公式サイトで近日公開とされています。レビューによると開発者は1人のようです。頼る前に最近の更新状況を確認してください。`,
+          `WSL2なしのWindowsを使っている場合や、Androidアプリが欲しい場合は見送ってください。[README](https://github.com/nekonihq/nekoni)によるとWindowsで動くのはWSL2経由のみで、Androidは[公式サイト](https://nekoni.dev)で近日公開とされています。公式サイトにもREADMEにも作者名が書かれていないため、頼る前にリポジトリの更新状況を確認してください。`,
         ],
       },
       pick_jenny: {
@@ -1409,7 +1409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Jennyは、記憶とファイルをスマートフォン上に保持し、スケジュールに従って動く、無料のオープンソースAndroidエージェントです。** 自分のAPIキーか、OllamaやLM Studioのように自分で動かすモデルサーバーを接続します。Android 8.0以降が必要で、提供元のGitHubリリースからインストールします。`,
           `${factsLine('jenny', 'ja', LABELS.ja)}`,
-          `iPhoneを使っている場合は見送ってください。提供元はiPhone版を出していません。アプリストアからインストールしたい場合も同様です。1人で開発されているプロジェクトで、レビューはまず予備のスマートフォンで試すことを勧めています。`,
+          `iPhoneを使っている場合は見送ってください。提供元の[サイト](https://jenny.flagdizero.com)は、iOSユーザー向けではないとしています。同サイトは、プロバイダーのAPIキーがワークスペース設定に平文で保存されることと、プロンプトインジェクションが解決されていないことも警告し、まず予備のスマートフォンで試すことを勧めています。`,
         ],
       },
       pick_tater: {
@@ -1418,7 +1418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Taterは、自分のパソコンやサーバー上で、自分でホストする言語モデルとともに動く、AGPL-3.0ライセンスの無料の自宅向けアシスタントです。** ブラウザ、Macアプリ、スマートフォン用のコンパニオンアプリから会話でき、音声サテライトを使えば別の部屋からも話しかけられます。Home Assistant、HomeKit、Discord、Telegramにも接続します。`,
           `${factsLine('tater', 'ja', LABELS.ja)}`,
-          `Windows用のインストーラーが欲しい場合は見送ってください。情報源には記載がありません。ドキュメントによると、ネットワーク内のログインは暗号化されないHTTPで行われるため、外出先ではHTTPSかVPNを使ってください。MacアプリにはApple siliconのMacが必要で、モデルファイルにはそれぞれのライセンスがあります。`,
+          `Windows用のインストーラーが欲しい場合は見送ってください。[README](https://github.com/TaterTotterson/tater)には記載がありません。提供元の[アカウントガイド](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md)によると、ローカルネットワーク内のログインは暗号化されないHTTPで行われ、外出先ではHTTPSか安全なVPNを使うよう勧めています。MacアプリにはApple siliconのMacが必要で、モデルファイルにはそれぞれのライセンスがあります。`,
         ],
       },
       picksTable: {
@@ -1474,8 +1474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `メールと予定を読めるアシスタントはどれですか。`, a: `RowboatはGmail、カレンダー、Driveに接続し、Sentient OSはAppleのMailとカレンダーを読み、TaskuaryはGmailとOutlookを読みます。表には${reviewLink('open-assistant', 'ja')}（メール、予定、ファイル）、${reviewLink('gaia', 'ja')}（メール、予定、ワークフロー）、${reviewLink('inbox-zero', 'ja')}（メール）も載っています。使う前に、それぞれの動作場所とライセンスの条件を確認してください。` },
           { q: `自分のサーバーで動かせるアシスタントはどれですか。`, a: `Nekoni、QwenPaw、Taterは自分のパソコンやサーバーで動かす設計で、Khojも自分でホストできます。「動作環境」の列では、NekoniとTaterがローカル、QwenPawとKhojがハイブリッドです。アカウントに触れるサーバーには、VPNやログインの層を前段に置く必要があります。たとえばTaterは、ドキュメントによるとネットワーク内のログインが暗号化されないHTTPで行われます。` },
           { q: `スマートフォンで使えるアシスタントはどれですか。`, a: `JennyはAndroidスマートフォン上で動きます。NekoniにはiPhoneアプリ、Taterにはスマートフォン用のコンパニオンアプリがあり、どちらも自分のパソコンやサーバーで動くアシスタントに接続します。${reviewLink('home-assistant-assist', 'ja')}はHome Assistantを使う自宅に音声操作を加え、表には「プラットフォーム」にiOSまたはAndroidと表示されるタグ付きアプリをすべて載せています。` },
-          { q: `ローカルAIアシスタントはデータをどこかに送りますか。`, a: `送る場合があります。「動作環境」の列にローカルかハイブリッドかが出て、ハイブリッドのアシスタントは、送信したテキストを受け取るホスト型モデルや、個別の機能のためのクラウドサービスを使えます。実際のメールやメッセージを接続する前に、アプリのレビューのデータの項目を読んでください。` },
-          { q: `ローカルAIアシスタントにはどんなハードウェアが必要ですか。`, a: `ほとんどの候補は固定の最小要件を示していません。選んだモデルで決まるためです。Sentient OSやKhojのように、内蔵モデルやアプリ自体の数値を示すものもあります。自分のキーでホスト型モデルを接続する場合、モデルの処理はその提供元に移ります。` },
+          { q: `ローカルAIアシスタントはデータをどこかに送りますか。`, a: `送る場合があります。「動作環境」の列にローカルかハイブリッドかが出て、ハイブリッドのアシスタントは、送信したテキストを受け取るホスト型モデルや、個別の機能のためのクラウドサービスを使えます。実際のメールやメッセージを接続する前に、提供元のプライバシーポリシーやデータに関する説明を読んでください。` },
+          { q: `ローカルAIアシスタントにはどんなハードウェアが必要ですか。`, a: `ほとんどの候補は固定の最小要件を示していません。選んだモデルで決まるためです。Sentient OSのように、内蔵モデルの数値を示すものもあります。自分のキーでホスト型モデルを接続する場合、モデルの処理はその提供元に移ります。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクで報酬が発生することはありません。` },
         ],
       },
@@ -1561,7 +1561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `取决于你想让它处理什么，以及要在哪里运行。Rowboat 是电脑上处理邮件和会议的全能之选，Khoj 适合笔记和文档，Sentient OS 适合 Apple silicon 的 Mac。Nekoni、QwenPaw 和 Tater 运行在你自己的电脑或服务器上，Jenny 运行在 Android 手机上。`,
         bullets: [
           `Mac、Windows、Linux 上的邮件和会议：Rowboat（免费，Apache-2.0）。`,
-          `笔记和文档：Khoj（免费，AGPL-3.0）。Apple silicon 的 Mac：Sentient OS（免费，AGPL-3.0）。`,
+          `笔记和文档：Khoj（免费，AGPL-3.0）。Apple silicon 的 Mac：Sentient OS（开源，AGPL-3.0）。`,
           `把邮件、聊天和工单汇成一张任务清单：Taskuary（免费，MIT）。在聊天应用里使用的助手：QwenPaw（免费，Apache-2.0）。`,
           `手机和家庭：Android 选 Jenny，要 iPhone 应用选 Nekoni，要家用语音卫星选 Tater。`,
         ],
@@ -1623,34 +1623,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Rowboat 是一款免费的开源助手，把你的邮件和会议整理成本机上相互链接的 Markdown 笔记，并用它们起草回复、执行后台任务。** 它可连接 Gmail、日历和 Drive，你可以通过 Ollama、LM Studio 或 Rapid-MLX 选用本地模型，也可以选用托管模型。提供 Mac、Windows 和 Linux 桌面应用。`,
           `${factsLine('rowboat', 'zh', LABELS.zh)}`,
-          `如果你完全不想要托管部分，请跳过：其共享功能 Spaces 使用托管服务器，托管模型会收到你发送的文本。如果只想检索自己的笔记，Khoj 正是为此而设计。`,
+          `如果你完全不想要托管部分，请跳过：根据其 [README](https://github.com/rowboatlabs/rowboat)，你的第一个 Space 会附带托管服务器，托管模型会收到你发送的文本。如果只想检索自己的笔记，Khoj 正是为此而设计。`,
         ],
       },
       pick_khoj: {
         id: 'pick-khoj',
         title: `${toolOf('khoj').name}: 用于笔记和文档的第二大脑`,
         content: [
-          `**Khoj 是一款免费的开源应用，可以对你自己的笔记和文档提问并检索。** 它能与 Obsidian 和 Notion 同步，可搭配通过 Ollama 运行的本地模型，也可搭配云端模型。你在 Mac、Windows 或 Linux 上自行托管，并在浏览器、Obsidian 或 Emacs 中使用。`,
+          `**Khoj 是一款免费的开源应用，可以对你自己的笔记和文档提问并检索。** 你可以在浏览器、Obsidian 或 Emacs 中使用它，它能为 Markdown、PDF、Word 和 Notion 内容建立索引。它可搭配通过 Ollama 运行的本地模型，也可搭配云端模型，你在 Mac、Windows 或 Linux 上自行托管。`,
           `${factsLine('khoj', 'zh', LABELS.zh)}`,
-          `如果你想要托管服务，或要处理邮件和日历的助手，请跳过。其评测称付费云版本已停止，因此需要自己托管，而且它的重点是笔记和文档。`,
+          `如果你想要托管服务，或要处理邮件和日历的助手，请跳过。其 [README](https://github.com/khoj-ai/khoj) 称 Khoj Cloud 已不再提供，Khoj 只能自行托管，而且它的重点是笔记和文档。`,
         ],
       },
       pick_sentient_os: {
         id: 'pick-sentient-os',
         title: `${toolOf('sentient-os').name}: 适用于 Apple silicon Mac 的设备端助手`,
         content: [
-          `**Sentient OS 是一款免费的开源 Mac 应用，读取你的苹果邮件、日历、备忘录、iMessage、WhatsApp 和文件，用来起草回复并处理小任务。** 内置模型在 Mac 上完成第一轮阅读；更重的工作可通过 LM Studio 或 Ollama 选用更大的本地模型，或选用托管模型。需要 Apple silicon 的 Mac 和 macOS 15.4 或更新版本。`,
+          `**Sentient OS 是一款开源 Mac 应用，读取你的苹果邮件、日历、备忘录、iMessage、WhatsApp 和文件，用来起草回复，并在你的 Mac 上以 Markdown 文件保存知识库。** 内置模型在 Mac 上完成第一轮阅读；其他工作可选用 ChatGPT 或 Claude 套餐、API 服务商或兼容的本地模型。需要 Apple silicon 的 Mac 和 macOS 15.4 或更新版本。`,
           `${factsLine('sentient-os', 'zh', LABELS.zh)}`,
-          `如果你使用 Windows、Linux 或 Intel Mac，请跳过。其评测称，摘要、校对和语音听写等部分功能会使用单独的云服务，连接私人消息前请先读它的数据部分。`,
+          `如果你使用 Linux 或 Intel Mac，请跳过，开发者的[官网](https://sentient-os.ai)把 Windows 版标为 alpha。其 [README](https://github.com/Sentient-OS-Labs/sentient-os) 称，摘要、校对和语音听写等部分功能会使用云服务，并说明接下来的 1,000 名用户可享“终身免费”优惠；连接私人消息前请两者都看一下。`,
         ],
       },
       pick_taskuary: {
         id: 'pick-taskuary',
         title: `${toolOf('taskuary').name}: 把邮件、聊天和工单汇成一张任务清单`,
         content: [
-          `**Taskuary 是一款采用 MIT 许可证的免费应用，在你自己的电脑上把邮件、聊天和工单汇成一张任务清单，由代理准备草稿，发送什么由你批准。** 它能读取 Gmail 和 Outlook、Teams、WhatsApp、Telegram 等聊天以及 GitHub issue，也可通过 Ollama 或 LM Studio 使用本地模型。收件箱和报告可在 Windows、macOS 和 Linux 上运行。`,
+          `**Taskuary 是一款采用 MIT 许可证的免费应用，在你自己的电脑上把邮件、聊天和工单汇成一张任务清单，由代理准备草稿，发送什么由你批准。** 开发者的[官网](https://taskuary.com)列出 Outlook、Gmail、Slack、Teams 和 WhatsApp 作为连接器，[README](https://github.com/ldbumble/taskuary) 把 GitHub issue 列为来源，你也可以选用本地模型。收件箱和报告可在 Windows、macOS 和 Linux 上运行。`,
           `${factsLine('taskuary', 'zh', LABELS.zh)}`,
-          `如果你想在 Linux 上运行代理，请跳过：文档称代理只能在 Windows 和 macOS 上运行。它会访问你的账户，因此评测建议先用一个即使暴露也承受得起的邮箱开始。`,
+          `如果你想在 Linux 上运行代理，请跳过：[README](https://github.com/ldbumble/taskuary) 称运行代理需要 Windows 或 macOS。它还警告：已连接的 GitHub 或 GitLab 仓库上的编程代理，除非你把该连接设为只读，否则可以不经询问推送、评论并合并 pull request。`,
         ],
       },
       pick_qwenpaw: {
@@ -1659,16 +1659,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QwenPaw 是一款采用 Apache-2.0 许可证的免费助手，由你自己运行，具备长期记忆、技能，并可通过聊天应用访问。** 它可连接 Discord、Telegram、微信、钉钉和 iMessage 等渠道，并能通过内置运行时、Ollama 或 LM Studio 在本地运行模型。你可以用 pip、脚本或 Docker 安装，也可以试用适用于 Windows 和 macOS 的测试版桌面应用。`,
           `${factsLine('qwenpaw', 'zh', LABELS.zh)}`,
-          `如果你想要成熟的安装包应用，请跳过：桌面应用仍是测试版，评测称其 macOS 版本未经公证。`,
+          `如果你想要成熟的安装包应用，请跳过：根据 [README](https://github.com/agentscope-ai/QwenPaw)，桌面应用仍是测试版，其 macOS 版本未经公证，因此 Gatekeeper 可能会发出警告。`,
         ],
       },
       pick_nekoni: {
         id: 'pick-nekoni',
         title: `${toolOf('nekoni').name}: 可从 iPhone 访问的自托管助手`,
         content: [
-          `**Nekoni 是一款采用 MIT 许可证的免费助手，通过 Ollama 运行在你自己的 Mac 或 Linux 电脑上，你可以用 iPhone 应用或浏览器与它聊天。** 它可以回答关于你文档的问题并运行定时提示，项目称手机连接是直连且加密的。安装只需一条终端命令，会装好 Docker、Ollama 和一个默认模型。`,
+          `**Nekoni 是一款采用 MIT 许可证的免费助手，通过 Ollama 运行在你自己的 Mac 或 Linux 电脑上，你可以用 iPhone 应用或浏览器与它聊天。** 它可以回答关于你文档的问题并运行定时提示，项目称手机连接是直连且加密的。安装只需一条终端命令，会装好依赖项、下载一个默认模型并启动代理。`,
           `${factsLine('nekoni', 'zh', LABELS.zh)}`,
-          `如果你用的是没有 WSL2 的 Windows，或想要 Android 应用，请跳过：Windows 上只能通过 WSL2 运行，官网把 Android 标为“即将推出”。评测称它似乎出自一位开发者，依赖它之前请先查看近期更新情况。`,
+          `如果你用的是没有 WSL2 的 Windows，或想要 Android 应用，请跳过：根据 [README](https://github.com/nekonihq/nekoni)，Windows 上只能通过 WSL2 运行，[官网](https://nekoni.dev)把 Android 标为“即将推出”。官网和 README 都没有写明作者，依赖它之前请先查看仓库的更新情况。`,
         ],
       },
       pick_jenny: {
@@ -1677,7 +1677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Jenny 是一款免费的开源 Android 代理，把记忆和文件保存在手机上，并按计划执行任务。** 你可以接入自己的 API 密钥，或接入自己运行的模型服务器，例如 Ollama 或 LM Studio。需要 Android 8.0 或更新版本，从开发者的 GitHub 发布页安装。`,
           `${factsLine('jenny', 'zh', LABELS.zh)}`,
-          `如果你用 iPhone，请跳过，开发者没有提供 iPhone 版本；如果你更想从应用商店安装，也请跳过。这是个人项目，评测建议先在备用手机上试用。`,
+          `如果你用 iPhone，请跳过，开发者的[官网](https://jenny.flagdizero.com)称它不适合 iOS 用户。官网还警告，服务商的 API 密钥以明文保存在工作区配置中，提示词注入问题尚未解决，并建议先在备用手机上试用。`,
         ],
       },
       pick_tater: {
@@ -1686,7 +1686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Tater 是一款采用 AGPL-3.0 许可证的免费家庭助手，运行在你自己的电脑或服务器上，使用由你自己托管的语言模型。** 你可以在浏览器、Mac 应用或手机配套应用里与它聊天，语音卫星设备则让你在其他房间也能对它说话。它还能连接 Home Assistant、HomeKit、Discord 和 Telegram。`,
           `${factsLine('tater', 'zh', LABELS.zh)}`,
-          `如果你想要 Windows 安装包，请跳过，资料来源中没有提到。文档称，局域网内的登录通过未加密的 HTTP 进行，离开家时请使用 HTTPS 或 VPN。Mac 应用需要 Apple silicon 的 Mac，模型文件有各自的许可证。`,
+          `如果你想要 Windows 安装包，请跳过，[README](https://github.com/TaterTotterson/tater) 中没有提到。开发者的[账户指南](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md)称，局域网内的登录通过未加密的 HTTP 进行，并建议离开家时使用 HTTPS 或安全的 VPN。Mac 应用需要 Apple silicon 的 Mac，模型文件有各自的许可证。`,
         ],
       },
       picksTable: {
@@ -1742,8 +1742,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `哪些助手能读取我的邮件和日历？`, a: `Rowboat 连接 Gmail、日历和 Drive，Sentient OS 读取苹果邮件和日历，Taskuary 读取 Gmail 和 Outlook。表格里还有 ${reviewLink('open-assistant', 'zh')}（邮件、日历和文件）、${reviewLink('gaia', 'zh')}（邮件、日历和工作流）和 ${reviewLink('inbox-zero', 'zh')}（电子邮件）；使用前请先确认各自的运行位置和许可证允许的用途。` },
           { q: `哪些助手可以运行在我自己的服务器上？`, a: `Nekoni、QwenPaw 和 Tater 都设计为运行在你自己的电脑或服务器上，Khoj 也可以自行托管。“运行方式”一列把 Nekoni 和 Tater 标为本地，把 QwenPaw 和 Khoj 标为混合。能访问你账户的服务器，前面需要有 VPN 或登录层；例如 Tater 的文档称，其局域网内的登录通过未加密的 HTTP 进行。` },
           { q: `哪些助手可以在手机上使用？`, a: `Jenny 直接运行在 Android 手机上。Nekoni 有 iPhone 应用，Tater 有手机配套应用，两者都连接到运行在你自己电脑或服务器上的助手。${reviewLink('home-assistant-assist', 'zh')} 为使用 Home Assistant 的家庭加入语音控制，表格列出了所有“平台”一列显示 iOS 或 Android 的带标签应用。` },
-          { q: `本地 AI 助手会把我的数据发到别处吗？`, a: `有可能。“运行方式”一列显示本地或混合，混合型助手可以使用会收到所发文本的托管模型，或为个别功能调用云服务。连接真实邮件或消息之前，请先读应用评测中的数据部分。` },
-          { q: `本地 AI 助手需要什么硬件？`, a: `多数推荐没有给出固定的最低配置，因为取决于你选的模型；Sentient OS 和 Khoj 等少数应用给出了内置模型或应用本身的数字。如果你用自己的密钥接入托管模型，模型的计算就转移到该服务商那里。` },
+          { q: `本地 AI 助手会把我的数据发到别处吗？`, a: `有可能。“运行方式”一列显示本地或混合，混合型助手可以使用会收到所发文本的托管模型，或为个别功能调用云服务。连接真实邮件或消息之前，请先读开发者的隐私政策或数据说明。` },
+          { q: `本地 AI 助手需要什么硬件？`, a: `多数推荐没有给出固定的最低配置，因为取决于你选的模型；Sentient OS 等少数应用给出了内置模型的数字。如果你用自己的密钥接入托管模型，模型的计算就转移到该服务商那里。` },
           { q: `PromptQuorum 会从这些链接赚钱吗？`, a: `截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会产生佣金。` },
         ],
       },
@@ -1822,14 +1822,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para la mayoría de las personas con Mac, Windows o Linux, empieza por Rowboat: es gratis, de código abierto y convierte tu correo y tus reuniones en notas que conservas como archivos. Elige Khoj para tus notas y documentos, Sentient OS en un Mac con Apple silicon, Taskuary para una lista única de tareas del correo y el chat, y Jenny en Android.**`,
+    leadAnswerBlock: `**Con Mac, Windows o Linux, empieza por Rowboat: es gratis, de código abierto y convierte tu correo y reuniones en notas que guardas como archivos. Elige Khoj para notas, Sentient OS en un Mac con Apple silicon, Taskuary para una lista única de tareas y Jenny en Android.**`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es el mejor asistente personal de IA local?`,
         answer: `Depende de lo que quieras que haga y de dónde deba funcionar. Rowboat es la opción versátil para correo y reuniones en el ordenador, Khoj encaja con notas y documentos y Sentient OS con un Mac Apple silicon. Nekoni, QwenPaw y Tater funcionan en tu propio ordenador o servidor, y Jenny en un móvil Android.`,
         bullets: [
           `Correo y reuniones en Mac, Windows o Linux: Rowboat (gratis, Apache-2.0).`,
-          `Notas y documentos: Khoj (gratis, AGPL-3.0). Mac con Apple silicon: Sentient OS (gratis, AGPL-3.0).`,
+          `Notas y documentos: Khoj (gratis, AGPL-3.0). Mac con Apple silicon: Sentient OS (código abierto, AGPL-3.0).`,
           `Una lista de tareas del correo, el chat y los tickets: Taskuary (gratis, MIT). Un asistente en tus apps de chat: QwenPaw (gratis, Apache-2.0).`,
           `Móvil y hogar: Jenny en Android, Nekoni con app para iPhone, Tater con satélites de voz para tu casa.`,
         ],
@@ -1891,34 +1891,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Rowboat es un asistente de código abierto y gratuito que convierte tu correo y tus reuniones en notas Markdown enlazadas en tu ordenador y las usa para redactar respuestas y ejecutar tareas en segundo plano.** Se conecta a Gmail, Calendar y Drive, y eliges un modelo local con Ollama, LM Studio o Rapid-MLX, o uno alojado. Hay apps de escritorio para Mac, Windows y Linux.`,
           `${factsLine('rowboat', 'es', LABELS.es)}`,
-          `Descártalo si no quieres ninguna parte alojada: su función compartida Spaces usa servidores alojados, y un modelo alojado recibe el texto que le envías. Descártalo también si solo quieres buscar en tus propias notas; Khoj está hecho para eso.`,
+          `Descártalo si no quieres ninguna parte alojada: según el [README](https://github.com/rowboatlabs/rowboat), con tu primer Space obtienes un servidor alojado, y un modelo alojado recibe el texto que le envías. Descártalo también si solo quieres buscar en tus propias notas; Khoj está hecho para eso.`,
         ],
       },
       pick_khoj: {
         id: 'pick-khoj',
         title: `${toolOf('khoj').name}: Segundo cerebro para tus notas y documentos`,
         content: [
-          `**Khoj es una app de código abierto y gratuita que te permite conversar con tus propias notas y documentos y buscar en ellos.** Se sincroniza con Obsidian y Notion y funciona con un modelo local mediante Ollama o con uno en la nube. La alojas tú mismo en Mac, Windows o Linux y la usas en el navegador, en Obsidian o en Emacs.`,
+          `**Khoj es una app de código abierto y gratuita que te permite conversar con tus propias notas y documentos y buscar en ellos.** La abres en el navegador, en Obsidian o en Emacs, y puede indexar Markdown, PDF, Word y contenido de Notion. Funciona con un modelo local mediante Ollama o con uno en la nube, y la alojas tú mismo en Mac, Windows o Linux.`,
           `${factsLine('khoj', 'es', LABELS.es)}`,
-          `Descártalo si quieres un servicio alojado o un asistente que trabaje con tu correo y tu calendario. Según su reseña, la versión de pago en la nube se discontinuó, así que la alojas tú, y su foco son las notas y los documentos.`,
+          `Descártalo si quieres un servicio alojado o un asistente que trabaje con tu correo y tu calendario. Según su [README](https://github.com/khoj-ai/khoj), Khoj Cloud ya no está disponible y Khoj solo se usa autoalojado; su foco son las notas y los documentos.`,
         ],
       },
       pick_sentient_os: {
         id: 'pick-sentient-os',
         title: `${toolOf('sentient-os').name}: Asistente en el dispositivo para Mac con Apple silicon`,
         content: [
-          `**Sentient OS es una app de Mac de código abierto y gratuita que lee tu Apple Mail, Calendario, Notas, iMessage, WhatsApp y archivos para redactar respuestas y encargarse de tareas pequeñas.** Un modelo integrado hace la primera lectura en el Mac; para el trabajo más pesado eliges un modelo local mayor mediante LM Studio u Ollama, o uno alojado. Necesita un Mac con Apple silicon y macOS 15.4 o posterior.`,
+          `**Sentient OS es una app de Mac de código abierto que lee tu Apple Mail, Calendario, Notas, iMessage, WhatsApp y archivos para redactar respuestas y mantener una base de conocimiento en archivos Markdown en tu Mac.** Un modelo integrado hace la primera lectura en el Mac; para lo demás puedes elegir un plan de ChatGPT o Claude, un proveedor de API o un modelo local compatible. Necesita un Mac con Apple silicon y macOS 15.4 o posterior.`,
           `${factsLine('sentient-os', 'es', LABELS.es)}`,
-          `Descártalo si usas Windows, Linux o un Mac con Intel. Según su reseña, algunas funciones como resumir, corregir y el dictado por voz usan servicios en la nube aparte; lee su sección de datos antes de conectar mensajes privados.`,
+          `Descártalo si usas Linux o un Mac con Intel, porque el [sitio web](https://sentient-os.ai) del fabricante indica Windows solo como alfa. Según su [README](https://github.com/Sentient-OS-Labs/sentient-os), algunas funciones como resumir, corregir y el dictado por voz usan servicios en la nube; además, describe una oferta «gratis de por vida» para sus próximos 1.000 usuarios. Comprueba ambas cosas antes de conectar mensajes privados.`,
         ],
       },
       pick_taskuary: {
         id: 'pick-taskuary',
         title: `${toolOf('taskuary').name}: Una lista de tareas del correo, el chat y los tickets`,
         content: [
-          `**Taskuary es una app gratuita con licencia MIT que reúne tu correo, tus chats y tus tickets en una sola lista de tareas en tu ordenador, donde los agentes preparan borradores y tú apruebas lo que se envía.** Lee Gmail y Outlook, chats como Teams, WhatsApp y Telegram, e issues de GitHub, y puede trabajar con un modelo local mediante Ollama o LM Studio. La bandeja de entrada y los informes funcionan en Windows, macOS y Linux.`,
+          `**Taskuary es una app gratuita con licencia MIT que reúne tu correo, tus chats y tus tickets en una sola lista de tareas en tu ordenador, donde los agentes preparan borradores y tú apruebas lo que se envía.** El [sitio web](https://taskuary.com) del fabricante cita Outlook, Gmail, Slack, Teams y WhatsApp como conectores, el [README](https://github.com/ldbumble/taskuary) nombra los issues de GitHub como fuente, y puedes elegir un modelo local. La bandeja de entrada y los informes funcionan en Windows, macOS y Linux.`,
           `${factsLine('taskuary', 'es', LABELS.es)}`,
-          `Descártalo si quieres agentes en Linux: su documentación dice que solo funcionan en Windows y macOS. Llega a tus cuentas, así que su reseña aconseja empezar con un buzón cuya exposición puedas permitirte.`,
+          `Descártalo si quieres agentes en Linux: según el [README](https://github.com/ldbumble/taskuary), ejecutar agentes requiere Windows o macOS. También advierte de que un agente de código en un repositorio de GitHub o GitLab conectado puede hacer push, comentar y fusionar pull requests sin preguntar, salvo que pongas esa conexión en solo lectura.`,
         ],
       },
       pick_qwenpaw: {
@@ -1927,16 +1927,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QwenPaw es un asistente gratuito con licencia Apache-2.0 que ejecutas tú mismo, con memoria a largo plazo, habilidades y acceso mediante apps de chat.** Se conecta a canales como Discord, Telegram, WeChat, DingTalk e iMessage, y puede ejecutar un modelo en local con su motor integrado, Ollama o LM Studio. Lo instalas con pip, un script o Docker, o pruebas la app de escritorio en beta para Windows y macOS.`,
           `${factsLine('qwenpaw', 'es', LABELS.es)}`,
-          `Descártalo si quieres una app con instalador terminado: la app de escritorio está en beta y, según la reseña, su versión para macOS no está notarizada.`,
+          `Descártalo si quieres una app con instalador terminado: según el [README](https://github.com/agentscope-ai/QwenPaw), la app de escritorio está en beta y su versión para macOS no está notarizada, así que Gatekeeper puede avisarte.`,
         ],
       },
       pick_nekoni: {
         id: 'pick-nekoni',
         title: `${toolOf('nekoni').name}: Asistente autoalojado al que llegas desde el iPhone`,
         content: [
-          `**Nekoni es un asistente gratuito con licencia MIT que funciona con Ollama en tu propio Mac u ordenador Linux, y con el que chateas desde una app de iPhone o un navegador.** Puede responder preguntas sobre tus documentos y ejecutar prompts programados, y el proyecto describe el enlace con el teléfono como directo y cifrado. La instalación es un solo comando de terminal que instala Docker, Ollama y un modelo por defecto.`,
+          `**Nekoni es un asistente gratuito con licencia MIT que funciona con Ollama en tu propio Mac u ordenador Linux, y con el que chateas desde una app de iPhone o un navegador.** Puede responder preguntas sobre tus documentos y ejecutar prompts programados, y el proyecto describe el enlace con el teléfono como directo y cifrado. La instalación es un solo comando de terminal que instala las dependencias, descarga un modelo por defecto e inicia el agente.`,
           `${factsLine('nekoni', 'es', LABELS.es)}`,
-          `Descártalo si usas Windows sin WSL2 o quieres una app de Android: en Windows solo funciona con WSL2, y el sitio web indica Android como «próximamente». Según su reseña, parece venir de un solo desarrollador; comprueba su actividad reciente antes de depender de él.`,
+          `Descártalo si usas Windows sin WSL2 o quieres una app de Android: según el [README](https://github.com/nekonihq/nekoni), en Windows solo funciona con WSL2, y el [sitio web](https://nekoni.dev) indica Android como «próximamente». Ni el sitio web ni el README nombran a ningún autor; comprueba la actividad del repositorio antes de depender de él.`,
         ],
       },
       pick_jenny: {
@@ -1945,7 +1945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Jenny es un agente de código abierto y gratuito para Android que guarda su memoria y sus archivos en tu móvil y trabaja con horarios programados.** Conectas tu propia clave de API o un servidor de modelos que ejecutes tú, como Ollama o LM Studio. Necesita Android 8.0 o posterior y se instala desde las versiones de GitHub del fabricante.`,
           `${factsLine('jenny', 'es', LABELS.es)}`,
-          `Descártalo si usas un iPhone, porque el fabricante no ofrece versión para iPhone, o si prefieres instalar desde una tienda de apps. Es un proyecto de una sola persona, y su reseña sugiere probarlo primero en un móvil de repuesto.`,
+          `Descártalo si usas un iPhone, porque el [sitio web](https://jenny.flagdizero.com) del fabricante dice que no es para usuarios de iOS. El sitio también advierte de que las claves de API de los proveedores se guardan en texto plano en la configuración del espacio de trabajo y de que la inyección de prompts no está resuelta, y sugiere probarlo primero en un móvil de repuesto.`,
         ],
       },
       pick_tater: {
@@ -1954,7 +1954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Tater es un asistente gratuito para tu hogar con licencia AGPL-3.0 que funciona en tu propio ordenador o servidor con un modelo de lenguaje que alojas tú.** Chateas con él en un navegador, en una app de Mac o en una app complementaria para el móvil, y los satélites de voz te permiten hablarle desde otras habitaciones. También se conecta a Home Assistant, HomeKit, Discord y Telegram.`,
           `${factsLine('tater', 'es', LABELS.es)}`,
-          `Descártalo si quieres un instalador para Windows, porque sus fuentes no citan ninguno. Según su documentación, el inicio de sesión va por HTTP sin cifrar en tu red; usa HTTPS o una VPN fuera de casa. La app de Mac necesita un Mac con Apple silicon, y los archivos de modelos tienen sus propias licencias.`,
+          `Descártalo si quieres un instalador para Windows, porque el [README](https://github.com/TaterTotterson/tater) no menciona ninguno. Según la [guía de cuentas](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md) del fabricante, el inicio de sesión va por HTTP sin cifrar en tu red local; recomienda HTTPS o una VPN segura fuera de casa. La app de Mac necesita un Mac con Apple silicon, y los archivos de modelos tienen sus propias licencias.`,
         ],
       },
       picksTable: {
@@ -2010,8 +2010,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Qué asistentes pueden leer mi correo y mi calendario?`, a: `Rowboat se conecta a Gmail, Calendar y Drive, Sentient OS lee Apple Mail y Calendario, y Taskuary lee Gmail y Outlook. La tabla incluye además ${reviewLink('open-assistant', 'es')} (correo, calendario y archivos), ${reviewLink('gaia', 'es')} (correo, calendario y flujos de trabajo) e ${reviewLink('inbox-zero', 'es')} (correo); comprueba antes dónde se ejecuta cada uno y qué permite su licencia.` },
           { q: `¿Qué asistentes puedo ejecutar en mi propio servidor?`, a: `Nekoni, QwenPaw y Tater están pensados para funcionar en tu propio ordenador o servidor, y también puedes alojar Khoj tú mismo. La columna «Ejecución» marca Nekoni y Tater como Local, y QwenPaw y Khoj como Híbrido. Un servidor que accede a tus cuentas necesita una VPN o una capa de acceso por delante; en Tater, por ejemplo, la documentación dice que el inicio de sesión va por HTTP sin cifrar en tu red.` },
           { q: `¿Qué asistentes funcionan en un móvil?`, a: `Jenny funciona en el propio móvil, con Android. Nekoni tiene una app para iPhone y Tater una app complementaria para el teléfono; ambas se conectan a un asistente que funciona en tu propio ordenador o servidor. ${reviewLink('home-assistant-assist', 'es')} añade control por voz a un hogar con Home Assistant, y la tabla incluye todas las apps etiquetadas que muestran iOS o Android en «Plataformas».` },
-          { q: `¿Un asistente de IA local envía mis datos a algún sitio?`, a: `Puede hacerlo. La columna «Ejecución» muestra Local o Híbrido, y un asistente híbrido puede usar un modelo alojado, que recibe el texto enviado, o servicios en la nube para funciones concretas. Lee la sección de datos de la reseña de la app antes de conectar correo o mensajes reales.` },
-          { q: `¿Qué hardware necesita un asistente de IA local?`, a: `La mayoría de las opciones no indican un mínimo fijo, porque lo decide el modelo que elijas; algunas, como Sentient OS y Khoj, dan una cifra para su modelo integrado o para la propia app. Si conectas un modelo alojado con tu propia clave, el trabajo del modelo pasa a ese proveedor.` },
+          { q: `¿Un asistente de IA local envía mis datos a algún sitio?`, a: `Puede hacerlo. La columna «Ejecución» muestra Local o Híbrido, y un asistente híbrido puede usar un modelo alojado, que recibe el texto enviado, o servicios en la nube para funciones concretas. Lee la política de privacidad o las notas sobre datos del fabricante antes de conectar correo o mensajes reales.` },
+          { q: `¿Qué hardware necesita un asistente de IA local?`, a: `La mayoría de las opciones no indican un mínimo fijo, porque lo decide el modelo que elijas; algunas, como Sentient OS, dan una cifra para su modelo integrado. Si conectas un modelo alojado con tu propia clave, el trabajo del modelo pasa a ese proveedor.` },
           { q: `¿PromptQuorum gana dinero con estos enlaces?`, a: `PromptQuorum no tiene, en el momento de escribir esto, ninguna relación de afiliación con las apps de esta página, y ningún enlace de aquí genera comisión.` },
         ],
       },
@@ -2090,14 +2090,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para a maioria das pessoas com Mac, Windows ou Linux, comece pelo Rowboat: ele é gratuito, de código aberto e transforma seus e-mails e reuniões em notas que você guarda como arquivos. Escolha o Khoj para suas notas e documentos, o Sentient OS em um Mac com Apple silicon, o Taskuary para uma lista única de tarefas de e-mail e chat, e o Jenny no Android.**`,
+    leadAnswerBlock: `**Em Mac, Windows ou Linux, comece pelo Rowboat: gratuito e de código aberto, transforma e-mails e reuniões em notas guardadas como arquivos. Escolha o Khoj para notas, o Sentient OS em um Mac com Apple silicon, o Taskuary para uma lista de tarefas e o Jenny no Android.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor assistente pessoal de IA local?`,
         answer: `Depende do que você quer que ele faça e de onde deve rodar. O Rowboat é a opção versátil para e-mail e reuniões no computador, o Khoj serve para notas e documentos e o Sentient OS para um Mac com Apple silicon. Nekoni, QwenPaw e Tater rodam no seu próprio computador ou servidor, e o Jenny em um celular Android.`,
         bullets: [
           `E-mail e reuniões no Mac, Windows ou Linux: Rowboat (gratuito, Apache-2.0).`,
-          `Notas e documentos: Khoj (gratuito, AGPL-3.0). Mac com Apple silicon: Sentient OS (gratuito, AGPL-3.0).`,
+          `Notas e documentos: Khoj (gratuito, AGPL-3.0). Mac com Apple silicon: Sentient OS (código aberto, AGPL-3.0).`,
           `Uma lista de tarefas de e-mail, chat e tickets: Taskuary (gratuito, MIT). Um assistente nos seus apps de chat: QwenPaw (gratuito, Apache-2.0).`,
           `Celular e casa: Jenny no Android, Nekoni com app para iPhone, Tater com satélites de voz para a sua casa.`,
         ],
@@ -2159,34 +2159,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Rowboat é um assistente gratuito e de código aberto que transforma seus e-mails e reuniões em notas Markdown interligadas no seu computador e as usa para redigir respostas e executar tarefas em segundo plano.** Ele se conecta ao Gmail, à Agenda e ao Drive, e você escolhe um modelo local pelo Ollama, LM Studio ou Rapid-MLX, ou um modelo hospedado. Há apps de desktop para Mac, Windows e Linux.`,
           `${factsLine('rowboat', 'pt', LABELS.pt)}`,
-          `Descarte se você não quer nenhuma parte hospedada: o recurso compartilhado Spaces usa servidores hospedados, e um modelo hospedado recebe o texto que você envia. Descarte também se só quer pesquisar nas suas notas; o Khoj foi feito para isso.`,
+          `Descarte se você não quer nenhuma parte hospedada: segundo o [README](https://github.com/rowboatlabs/rowboat), você recebe um servidor hospedado com o seu primeiro Space, e um modelo hospedado recebe o texto que você envia. Descarte também se só quer pesquisar nas suas notas; o Khoj foi feito para isso.`,
         ],
       },
       pick_khoj: {
         id: 'pick-khoj',
         title: `${toolOf('khoj').name}: Segundo cérebro para suas notas e documentos`,
         content: [
-          `**O Khoj é um app gratuito e de código aberto que permite conversar com suas notas e documentos e pesquisar neles.** Ele sincroniza com o Obsidian e o Notion e funciona com um modelo local pelo Ollama ou com um modelo na nuvem. Você o hospeda por conta própria no Mac, Windows ou Linux e o usa no navegador, no Obsidian ou no Emacs.`,
+          `**O Khoj é um app gratuito e de código aberto que permite conversar com suas notas e documentos e pesquisar neles.** Você o abre no navegador, no Obsidian ou no Emacs, e ele pode indexar Markdown, PDF, Word e conteúdo do Notion. Ele funciona com um modelo local pelo Ollama ou com um modelo na nuvem, e você o hospeda por conta própria no Mac, Windows ou Linux.`,
           `${factsLine('khoj', 'pt', LABELS.pt)}`,
-          `Descarte se você quer um serviço hospedado ou um assistente que trabalhe com seu e-mail e sua agenda. Segundo a análise, a versão paga na nuvem foi descontinuada, então você mesmo o hospeda, e o foco são notas e documentos.`,
+          `Descarte se você quer um serviço hospedado ou um assistente que trabalhe com seu e-mail e sua agenda. Segundo o [README](https://github.com/khoj-ai/khoj), o Khoj Cloud não está mais disponível e o Khoj só roda hospedado por você; o foco são notas e documentos.`,
         ],
       },
       pick_sentient_os: {
         id: 'pick-sentient-os',
         title: `${toolOf('sentient-os').name}: Assistente no dispositivo para Macs com Apple silicon`,
         content: [
-          `**O Sentient OS é um app de Mac gratuito e de código aberto que lê seu Apple Mail, Calendário, Notas, iMessage, WhatsApp e arquivos para redigir respostas e cuidar de tarefas pequenas.** Um modelo embutido faz a primeira leitura no Mac; para o trabalho mais pesado, você escolhe um modelo local maior pelo LM Studio ou Ollama, ou um modelo hospedado. Ele exige um Mac com Apple silicon e macOS 15.4 ou posterior.`,
+          `**O Sentient OS é um app de Mac de código aberto que lê seu Apple Mail, Calendário, Notas, iMessage, WhatsApp e arquivos para redigir respostas e manter uma base de conhecimento em arquivos Markdown no seu Mac.** Um modelo embutido faz a primeira leitura no Mac; para o resto, você pode escolher um plano do ChatGPT ou do Claude, um provedor de API ou um modelo local compatível. Ele exige um Mac com Apple silicon e macOS 15.4 ou posterior.`,
           `${factsLine('sentient-os', 'pt', LABELS.pt)}`,
-          `Descarte se você usa Windows, Linux ou um Mac Intel. Segundo a análise, algumas funções, como resumir, revisar e ditado por voz, usam serviços de nuvem separados; leia a seção de dados antes de conectar mensagens privadas.`,
+          `Descarte se você usa Linux ou um Mac Intel, porque o [site](https://sentient-os.ai) do fabricante lista o Windows só como alfa. Segundo o [README](https://github.com/Sentient-OS-Labs/sentient-os), algumas funções, como resumir, revisar e ditado por voz, usam serviços de nuvem; além disso, descreve uma oferta “grátis para sempre” para os próximos 1.000 usuários. Confira os dois antes de conectar mensagens privadas.`,
         ],
       },
       pick_taskuary: {
         id: 'pick-taskuary',
         title: `${toolOf('taskuary').name}: Uma lista de tarefas de e-mail, chat e tickets`,
         content: [
-          `**O Taskuary é um app gratuito com licença MIT que reúne seus e-mails, chats e tickets em uma só lista de tarefas no seu computador, onde agentes preparam rascunhos e você aprova o que é enviado.** Ele lê Gmail e Outlook, chats como Teams, WhatsApp e Telegram e issues do GitHub, e pode trabalhar com um modelo local pelo Ollama ou LM Studio. A caixa de entrada e os relatórios funcionam no Windows, macOS e Linux.`,
+          `**O Taskuary é um app gratuito com licença MIT que reúne seus e-mails, chats e tickets em uma só lista de tarefas no seu computador, onde agentes preparam rascunhos e você aprova o que é enviado.** O [site](https://taskuary.com) do fabricante cita Outlook, Gmail, Slack, Teams e WhatsApp como conectores, o [README](https://github.com/ldbumble/taskuary) nomeia as issues do GitHub como fonte, e você pode escolher um modelo local. A caixa de entrada e os relatórios funcionam no Windows, macOS e Linux.`,
           `${factsLine('taskuary', 'pt', LABELS.pt)}`,
-          `Descarte se você quer agentes no Linux: a documentação diz que eles só rodam no Windows e no macOS. Ele chega às suas contas, por isso a análise recomenda começar por uma caixa de e-mail cuja exposição você possa suportar.`,
+          `Descarte se você quer agentes no Linux: segundo o [README](https://github.com/ldbumble/taskuary), rodar agentes exige Windows ou macOS. Ele também avisa que um agente de código em um repositório GitHub ou GitLab conectado pode fazer push, comentar e mesclar pull requests sem perguntar, a menos que você defina essa conexão como somente leitura.`,
         ],
       },
       pick_qwenpaw: {
@@ -2195,16 +2195,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O QwenPaw é um assistente gratuito com licença Apache-2.0 que você mesmo executa, com memória de longo prazo, habilidades e acesso por apps de chat.** Ele se conecta a canais como Discord, Telegram, WeChat, DingTalk e iMessage e pode executar um modelo localmente pelo motor embutido, pelo Ollama ou pelo LM Studio. Você o instala com pip, um script ou Docker, ou testa o app de desktop em beta para Windows e macOS.`,
           `${factsLine('qwenpaw', 'pt', LABELS.pt)}`,
-          `Descarte se você quer um app com instalador pronto: o app de desktop está em beta e, segundo a análise, a versão para macOS não é notarizada.`,
+          `Descarte se você quer um app com instalador pronto: segundo o [README](https://github.com/agentscope-ai/QwenPaw), o app de desktop está em beta e a versão para macOS não é notarizada, então o Gatekeeper pode avisar você.`,
         ],
       },
       pick_nekoni: {
         id: 'pick-nekoni',
         title: `${toolOf('nekoni').name}: Assistente auto-hospedado que você acessa pelo iPhone`,
         content: [
-          `**O Nekoni é um assistente gratuito com licença MIT que roda com o Ollama no seu próprio Mac ou computador Linux, e você conversa com ele por um app de iPhone ou pelo navegador.** Ele pode responder perguntas sobre seus documentos e executar prompts agendados, e o projeto descreve a ligação com o celular como direta e criptografada. A instalação é um único comando de terminal que instala Docker, Ollama e um modelo padrão.`,
+          `**O Nekoni é um assistente gratuito com licença MIT que roda com o Ollama no seu próprio Mac ou computador Linux, e você conversa com ele por um app de iPhone ou pelo navegador.** Ele pode responder perguntas sobre seus documentos e executar prompts agendados, e o projeto descreve a ligação com o celular como direta e criptografada. A instalação é um único comando de terminal que instala as dependências, baixa um modelo padrão e inicia o agente.`,
           `${factsLine('nekoni', 'pt', LABELS.pt)}`,
-          `Descarte se você usa Windows sem WSL2 ou quer um app de Android: no Windows só funciona via WSL2, e o site lista o Android como “em breve”. Segundo a análise, parece vir de um único desenvolvedor; confira a atividade recente antes de depender dele.`,
+          `Descarte se você usa Windows sem WSL2 ou quer um app de Android: segundo o [README](https://github.com/nekonihq/nekoni), no Windows só funciona via WSL2, e o [site](https://nekoni.dev) lista o Android como “em breve”. Nem o site nem o README nomeiam um autor; confira a atividade do repositório antes de depender dele.`,
         ],
       },
       pick_jenny: {
@@ -2213,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Jenny é um agente gratuito e de código aberto para Android que guarda memória e arquivos no seu celular e trabalha em horários programados.** Você conecta sua própria chave de API ou um servidor de modelos que você mesmo executa, como o Ollama ou o LM Studio. Ele exige Android 8.0 ou posterior e é instalado a partir das versões do GitHub do fabricante.`,
           `${factsLine('jenny', 'pt', LABELS.pt)}`,
-          `Descarte se você usa iPhone, porque o fabricante não oferece versão para iPhone, ou se prefere instalar por uma loja de apps. É um projeto de uma só pessoa, e a análise sugere testá-lo primeiro em um celular reserva.`,
+          `Descarte se você usa iPhone, porque o [site](https://jenny.flagdizero.com) do fabricante diz que ele não é para usuários de iOS. O site também avisa que as chaves de API dos provedores ficam em texto simples na configuração do workspace e que a injeção de prompt não está resolvida, e sugere experimentá-lo primeiro em um celular reserva.`,
         ],
       },
       pick_tater: {
@@ -2222,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Tater é um assistente gratuito para a sua casa, com licença AGPL-3.0, que roda no seu próprio computador ou servidor com um modelo de linguagem que você mesmo hospeda.** Você conversa com ele no navegador, em um app para Mac ou em um app complementar para o celular, e satélites de voz permitem falar com ele de outros cômodos. Ele também se conecta ao Home Assistant, HomeKit, Discord e Telegram.`,
           `${factsLine('tater', 'pt', LABELS.pt)}`,
-          `Descarte se você quer um instalador para Windows, porque as fontes não citam nenhum. Segundo a documentação, o login na sua rede passa por HTTP sem criptografia; use HTTPS ou uma VPN fora de casa. O app para Mac exige um Mac com Apple silicon, e os arquivos de modelo têm licenças próprias.`,
+          `Descarte se você quer um instalador para Windows, porque o [README](https://github.com/TaterTotterson/tater) não menciona nenhum. Segundo o [guia de contas](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md) do fabricante, o login na sua rede local passa por HTTP sem criptografia; ele recomenda HTTPS ou uma VPN segura fora de casa. O app para Mac exige um Mac com Apple silicon, e os arquivos de modelo têm licenças próprias.`,
         ],
       },
       picksTable: {
@@ -2278,8 +2278,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quais assistentes conseguem ler meu e-mail e minha agenda?`, a: `O Rowboat se conecta ao Gmail, à Agenda e ao Drive, o Sentient OS lê o Apple Mail e o Calendário, e o Taskuary lê Gmail e Outlook. A tabela também inclui ${reviewLink('open-assistant', 'pt')} (e-mail, agenda e arquivos), ${reviewLink('gaia', 'pt')} (e-mail, agenda e fluxos de trabalho) e ${reviewLink('inbox-zero', 'pt')} (e-mail); confira antes onde cada um roda e o que a licença permite.` },
           { q: `Quais assistentes posso rodar no meu próprio servidor?`, a: `Nekoni, QwenPaw e Tater foram feitos para rodar no seu próprio computador ou servidor, e você também pode hospedar o Khoj por conta própria. A coluna “Execução” lista Nekoni e Tater como Local, QwenPaw e Khoj como Híbrido. Um servidor que acessa suas contas precisa de uma VPN ou de uma camada de login na frente; no Tater, por exemplo, a documentação diz que o login na sua rede passa por HTTP sem criptografia.` },
           { q: `Quais assistentes funcionam em um celular?`, a: `O Jenny roda no próprio celular, no Android. O Nekoni tem um app de iPhone e o Tater um app complementar para o celular; ambos se conectam a um assistente que roda no seu próprio computador ou servidor. ${reviewLink('home-assistant-assist', 'pt')} adiciona controle por voz a uma casa com Home Assistant, e a tabela lista todos os apps marcados que mostram iOS ou Android em “Plataformas”.` },
-          { q: `Um assistente de IA local envia meus dados para algum lugar?`, a: `Pode enviar. A coluna “Execução” mostra Local ou Híbrido, e um assistente híbrido pode usar um modelo hospedado, que recebe o texto enviado, ou serviços de nuvem para funções específicas. Leia a seção de dados da análise do app antes de conectar e-mails ou mensagens reais.` },
-          { q: `Que hardware um assistente de IA local exige?`, a: `A maioria das opções não informa um mínimo fixo, porque o modelo escolhido é que decide; algumas, como o Sentient OS e o Khoj, dão um número para o modelo embutido ou para o próprio app. Se você conecta um modelo hospedado com sua própria chave, o trabalho do modelo passa para esse provedor.` },
+          { q: `Um assistente de IA local envia meus dados para algum lugar?`, a: `Pode enviar. A coluna “Execução” mostra Local ou Híbrido, e um assistente híbrido pode usar um modelo hospedado, que recebe o texto enviado, ou serviços de nuvem para funções específicas. Leia a política de privacidade ou as notas sobre dados do fabricante antes de conectar e-mails ou mensagens reais.` },
+          { q: `Que hardware um assistente de IA local exige?`, a: `A maioria das opções não informa um mínimo fixo, porque o modelo escolhido é que decide; algumas, como o Sentient OS, dão um número para o modelo embutido. Se você conecta um modelo hospedado com sua própria chave, o trabalho do modelo passa para esse provedor.` },
           { q: `O PromptQuorum ganha dinheiro com esses links?`, a: `O PromptQuorum não tem, no momento da redação, nenhuma relação de afiliado com os apps desta página, e nenhum link aqui gera comissão.` },
         ],
       },
@@ -2365,7 +2365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `يعتمد ذلك على ما تريد إسناده إليه وعلى مكان تشغيله. Rowboat هو الخيار الشامل لسطح المكتب للبريد والاجتماعات، وKhoj يناسب الملاحظات والمستندات، وSentient OS يناسب حاسوب Mac بمعالج Apple silicon. أما Nekoni وQwenPaw وTater فتعمل على حاسوبك أو خادمك، وJenny يعمل على هاتف Android.`,
         bullets: [
           `البريد والاجتماعات على Mac أو Windows أو Linux: Rowboat (مجاني، Apache-2.0).`,
-          `الملاحظات والمستندات: Khoj (مجاني، AGPL-3.0). حاسوب Mac بمعالج Apple silicon: Sentient OS (مجاني، AGPL-3.0).`,
+          `الملاحظات والمستندات: Khoj (مجاني، AGPL-3.0). حاسوب Mac بمعالج Apple silicon: Sentient OS (مفتوح المصدر، AGPL-3.0).`,
           `قائمة مهام واحدة من البريد والمحادثات والتذاكر: Taskuary (مجاني، MIT). مساعد داخل تطبيقات المحادثة: QwenPaw (مجاني، Apache-2.0).`,
           `الهاتف والمنزل: Jenny على Android، وNekoni مع تطبيق لـiPhone، وTater مع أجهزة صوتية للمنزل.`,
         ],
@@ -2427,34 +2427,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Rowboat مساعد مجاني ومفتوح المصدر يحوّل بريدك واجتماعاتك إلى ملاحظات Markdown مترابطة على حاسوبك، ويستخدمها لصياغة الردود وتشغيل مهام في الخلفية.** يتصل بـGmail والتقويم وDrive، وتختار نموذجًا محليًا عبر Ollama أو LM Studio أو Rapid-MLX، أو نموذجًا مستضافًا. تتوفر تطبيقات سطح المكتب لأنظمة Mac وWindows وLinux.`,
           `${factsLine('rowboat', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت لا تريد أي جزء مستضاف: ميزة المساحات المشتركة (Spaces) فيه تستخدم خوادم مستضافة، والنموذج المستضاف يتلقى النص الذي ترسله إليه. وتجاوزه أيضًا إذا أردت البحث في ملاحظاتك فقط؛ فـKhoj مصمم لذلك.`,
+          `تجاوزه إذا كنت لا تريد أي جزء مستضاف: بحسب [README](https://github.com/rowboatlabs/rowboat) تحصل على خادم مستضاف مع أول مساحة (Space) لك، والنموذج المستضاف يتلقى النص الذي ترسله إليه. وتجاوزه أيضًا إذا أردت البحث في ملاحظاتك فقط؛ فـKhoj مصمم لذلك.`,
         ],
       },
       pick_khoj: {
         id: 'pick-khoj',
         title: `${toolOf('khoj').name}: عقل ثانٍ لملاحظاتك ومستنداتك`,
         content: [
-          `**Khoj تطبيق مجاني ومفتوح المصدر يتيح لك الدردشة مع ملاحظاتك ومستنداتك والبحث فيها.** يتزامن مع Obsidian وNotion ويعمل مع نموذج محلي عبر Ollama أو مع نموذج سحابي. تستضيفه بنفسك على Mac أو Windows أو Linux وتستخدمه في المتصفح أو Obsidian أو Emacs.`,
+          `**Khoj تطبيق مجاني ومفتوح المصدر يتيح لك الدردشة مع ملاحظاتك ومستنداتك والبحث فيها.** تستخدمه في المتصفح أو Obsidian أو Emacs، ويمكنه فهرسة ملفات Markdown وPDF وWord ومحتوى Notion. يعمل مع نموذج محلي عبر Ollama أو مع نموذج سحابي، وتستضيفه بنفسك على Mac أو Windows أو Linux.`,
           `${factsLine('khoj', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت خدمة مستضافة أو مساعدًا يعمل في بريدك وتقويمك. تذكر مراجعته أن النسخة السحابية المدفوعة أُوقفت، لذا تستضيفه بنفسك، ويركّز على الملاحظات والمستندات.`,
+          `تجاوزه إذا أردت خدمة مستضافة أو مساعدًا يعمل في بريدك وتقويمك. يذكر [README](https://github.com/khoj-ai/khoj) أن Khoj Cloud لم يعد متاحًا وأن Khoj يُستضاف ذاتيًا فقط، ويركّز على الملاحظات والمستندات.`,
         ],
       },
       pick_sentient_os: {
         id: 'pick-sentient-os',
         title: `${toolOf('sentient-os').name}: مساعد على الجهاز لحواسيب Mac بمعالج Apple silicon`,
         content: [
-          `**Sentient OS تطبيق Mac مجاني ومفتوح المصدر يقرأ Apple Mail والتقويم والملاحظات وiMessage وWhatsApp وملفاتك ليصوغ الردود وينجز مهام صغيرة.** يتولى نموذج مدمج القراءة الأولى على الحاسوب، وللأعمال الأثقل تختار نموذجًا محليًا أكبر عبر LM Studio أو Ollama، أو نموذجًا مستضافًا. يتطلب حاسوب Mac بمعالج Apple silicon ونظام macOS 15.4 أو أحدث.`,
+          `**Sentient OS تطبيق Mac مفتوح المصدر يقرأ Apple Mail والتقويم والملاحظات وiMessage وWhatsApp وملفاتك ليصوغ الردود ويحتفظ بقاعدة معرفة كملفات Markdown على حاسوبك.** يتولى نموذج مدمج القراءة الأولى على الحاسوب، ولبقية الأعمال يمكنك اختيار اشتراك ChatGPT أو Claude أو مزوّد API أو نموذجًا محليًا متوافقًا. يتطلب حاسوب Mac بمعالج Apple silicon ونظام macOS 15.4 أو أحدث.`,
           `${factsLine('sentient-os', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تستخدم Windows أو Linux أو حاسوب Mac بمعالج Intel. وبحسب مراجعته، تستخدم بعض الميزات مثل التلخيص والتدقيق اللغوي والإملاء الصوتي خدمات سحابية منفصلة، فاقرأ قسم البيانات فيها قبل ربط رسائلك الخاصة.`,
+          `تجاوزه إذا كنت تستخدم Linux أو حاسوب Mac بمعالج Intel، إذ يذكر [موقع](https://sentient-os.ai) المطوّر أن إصدار Windows في مرحلة ألفا. وبحسب [README](https://github.com/Sentient-OS-Labs/sentient-os) تستخدم بعض الميزات مثل التلخيص والتدقيق اللغوي والإملاء الصوتي خدمات سحابية، ويصف عرض «مجاني مدى الحياة» للمستخدمين الـ1000 التاليين؛ فتحقق من الأمرين قبل ربط رسائلك الخاصة.`,
         ],
       },
       pick_taskuary: {
         id: 'pick-taskuary',
         title: `${toolOf('taskuary').name}: قائمة مهام واحدة من البريد والمحادثات والتذاكر`,
         content: [
-          `**Taskuary تطبيق مجاني بترخيص MIT يجمع بريدك ومحادثاتك وتذاكرك في قائمة مهام واحدة على حاسوبك، حيث يعدّ الوكلاء المسودات وأنت توافق على ما يُرسل.** يقرأ Gmail وOutlook، ومحادثات مثل Teams وWhatsApp وTelegram، وقضايا GitHub، ويمكنه العمل مع نموذج محلي عبر Ollama أو LM Studio. يعمل صندوق الوارد والتقارير على Windows وmacOS وLinux.`,
+          `**Taskuary تطبيق مجاني بترخيص MIT يجمع بريدك ومحادثاتك وتذاكرك في قائمة مهام واحدة على حاسوبك، حيث يعدّ الوكلاء المسودات وأنت توافق على ما يُرسل.** يذكر [موقع](https://taskuary.com) المطوّر Outlook وGmail وSlack وTeams وWhatsApp موصّلات، ويذكر [README](https://github.com/ldbumble/taskuary) قضايا GitHub مصدرًا، ويمكنك اختيار نموذج محلي. يعمل صندوق الوارد والتقارير على Windows وmacOS وLinux.`,
           `${factsLine('taskuary', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت وكلاء على Linux: تذكر وثائقه أنهم يعملون على Windows وmacOS فقط. وهو يصل إلى حساباتك، لذا تنصح مراجعته بالبدء بصندوق بريد يمكنك تحمّل تعريضه.`,
+          `تجاوزه إذا أردت وكلاء على Linux: يذكر [README](https://github.com/ldbumble/taskuary) أن تشغيل الوكلاء يتطلب Windows أو macOS. ويحذّر أيضًا من أن وكيل البرمجة على مستودع GitHub أو GitLab متصل يستطيع الدفع والتعليق ودمج طلبات السحب دون سؤال، ما لم تضبط هذا الاتصال على القراءة فقط.`,
         ],
       },
       pick_qwenpaw: {
@@ -2463,16 +2463,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QwenPaw مساعد مجاني بترخيص Apache-2.0 تشغّله بنفسك، بذاكرة طويلة المدى ومهارات ووصول عبر تطبيقات المحادثة.** يتصل بقنوات مثل Discord وTelegram وWeChat وDingTalk وiMessage، ويمكنه تشغيل نموذج محليًا عبر بيئة التشغيل المدمجة أو Ollama أو LM Studio. تثبّته عبر pip أو سكربت أو Docker، أو تجرّب تطبيق سطح المكتب التجريبي لنظامي Windows وmacOS.`,
           `${factsLine('qwenpaw', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت تطبيقًا بمثبّت جاهز: تطبيق سطح المكتب في مرحلة تجريبية، وبحسب المراجعة فإن نسخة macOS غير موثّقة (notarized).`,
+          `تجاوزه إذا أردت تطبيقًا بمثبّت جاهز: بحسب [README](https://github.com/agentscope-ai/QwenPaw) فإن تطبيق سطح المكتب في مرحلة تجريبية ونسخة macOS غير موثّقة (notarized)، فقد يحذّرك Gatekeeper.`,
         ],
       },
       pick_nekoni: {
         id: 'pick-nekoni',
         title: `${toolOf('nekoni').name}: مساعد ذاتي الاستضافة تصل إليه من iPhone`,
         content: [
-          `**Nekoni مساعد مجاني بترخيص MIT يعمل على حاسوب Mac أو Linux لديك مع Ollama، وتدردش معه من تطبيق iPhone أو من المتصفح.** يمكنه الإجابة عن أسئلة حول مستنداتك وتشغيل أوامر مجدولة، ويصف المشروع اتصال الهاتف بأنه مباشر ومشفّر. الإعداد أمر واحد في الطرفية يثبّت Docker وOllama ونموذجًا افتراضيًا.`,
+          `**Nekoni مساعد مجاني بترخيص MIT يعمل على حاسوب Mac أو Linux لديك مع Ollama، وتدردش معه من تطبيق iPhone أو من المتصفح.** يمكنه الإجابة عن أسئلة حول مستنداتك وتشغيل أوامر مجدولة، ويصف المشروع اتصال الهاتف بأنه مباشر ومشفّر. الإعداد أمر واحد في الطرفية يثبّت المتطلبات وينزّل نموذجًا افتراضيًا ويشغّل الوكيل.`,
           `${factsLine('nekoni', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تستخدم Windows دون WSL2 أو تريد تطبيق Android: يعمل Windows عبر WSL2 فقط، ويذكر الموقع أن Android قادم قريبًا. وبحسب مراجعته يبدو أنه من تطوير شخص واحد، فتحقق من نشاطه الأخير قبل الاعتماد عليه.`,
+          `تجاوزه إذا كنت تستخدم Windows دون WSL2 أو تريد تطبيق Android: بحسب [README](https://github.com/nekonihq/nekoni) يعمل Windows عبر WSL2 فقط، ويذكر [الموقع](https://nekoni.dev) أن Android قادم قريبًا. ولا يذكر الموقع ولا README اسم مؤلف، فتحقق من نشاط المستودع قبل الاعتماد عليه.`,
         ],
       },
       pick_jenny: {
@@ -2481,7 +2481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Jenny وكيل Android مجاني ومفتوح المصدر يحتفظ بذاكرته وملفاته على هاتفك ويعمل وفق جداول زمنية.** تربطه بمفتاح API الخاص بك أو بخادم نموذج تشغّله بنفسك مثل Ollama أو LM Studio. يتطلب Android 8.0 أو أحدث، ويُثبَّت من إصدارات المطوّر على GitHub.`,
           `${factsLine('jenny', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تستخدم iPhone لأن المطوّر لا يقدّم نسخة له، أو إذا كنت تفضّل التثبيت من متجر تطبيقات. إنه مشروع يديره شخص واحد، وتقترح مراجعته تجربته أولًا على هاتف احتياطي.`,
+          `تجاوزه إذا كنت تستخدم iPhone لأن [موقع](https://jenny.flagdizero.com) المطوّر يذكر أنه ليس لمستخدمي iOS. ويحذّر الموقع أيضًا من أن مفاتيح API الخاصة بالمزوّدين تُخزَّن كنص عادي في إعدادات مساحة العمل وأن حقن الأوامر لم يُحلّ، ويقترح تجربته أولًا على هاتف احتياطي.`,
         ],
       },
       pick_tater: {
@@ -2490,7 +2490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Tater مساعد منزلي مجاني بترخيص AGPL-3.0 يعمل على حاسوبك أو خادمك مع نموذج لغوي تستضيفه بنفسك.** تدردش معه في المتصفح أو في تطبيق Mac أو في تطبيق مرافق على الهاتف، وتتيح لك الأجهزة الصوتية الحديث إليه من غرف أخرى. ويتصل أيضًا بـHome Assistant وHomeKit وDiscord وTelegram.`,
           `${factsLine('tater', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت مثبّتًا لنظام Windows، إذ لا تذكر مصادره أيًّا منها. وبحسب وثائقه، يجري تسجيل الدخول عبر HTTP العادي على شبكتك، فاستخدم HTTPS أو VPN خارج المنزل. يتطلب تطبيق Mac حاسوبًا بمعالج Apple silicon، ولملفات النماذج تراخيصها الخاصة.`,
+          `تجاوزه إذا أردت مثبّتًا لنظام Windows، إذ لا يذكر [README](https://github.com/TaterTotterson/tater) أيًّا منها. وبحسب [دليل الحسابات](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md) لدى المطوّر، يجري تسجيل الدخول عبر HTTP غير المشفّر على شبكتك المحلية، وهو ينصح باستخدام HTTPS أو VPN آمن خارج المنزل. يتطلب تطبيق Mac حاسوبًا بمعالج Apple silicon، ولملفات النماذج تراخيصها الخاصة.`,
         ],
       },
       picksTable: {
@@ -2546,8 +2546,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `أي المساعدين يستطيع قراءة بريدي وتقويمي؟`, a: `يتصل Rowboat بـGmail والتقويم وDrive، ويقرأ Sentient OS تطبيقي Apple Mail والتقويم، ويقرأ Taskuary حسابات Gmail وOutlook. ويسرد الجدول أيضًا ${reviewLink('open-assistant', 'ar')} (البريد والتقويم والملفات) و${reviewLink('gaia', 'ar')} (البريد والتقويم وسير العمل) و${reviewLink('inbox-zero', 'ar')} (البريد الإلكتروني)؛ تحقق أولًا من مكان تشغيل كل منها وما يسمح به ترخيصه.` },
           { q: `أي المساعدين يمكنني تشغيله على خادمي الخاص؟`, a: `صُمم Nekoni وQwenPaw وTater للعمل على حاسوبك أو خادمك، ويمكنك أيضًا استضافة Khoj بنفسك. يصنّف عمود التشغيل Nekoni وTater «محليين» وQwenPaw وKhoj «هجينين». يحتاج الخادم الذي يصل إلى حساباتك إلى VPN أو طبقة تسجيل دخول أمامه؛ فمثلًا تذكر وثائق Tater أن تسجيل الدخول فيه يجري عبر HTTP العادي على شبكتك.` },
           { q: `أي المساعدين يعمل على الهاتف؟`, a: `يعمل Jenny على الهاتف نفسه، على Android. لدى Nekoni تطبيق لـiPhone ولدى Tater تطبيق مرافق للهاتف؛ وكلاهما يتصل بمساعد يعمل على حاسوبك أو خادمك. ويضيف ${reviewLink('home-assistant-assist', 'ar')} التحكم الصوتي لمنزل يستخدم Home Assistant، ويسرد الجدول كل تطبيق موسوم يظهر iOS أو Android في عمود المنصات.` },
-          { q: `هل يرسل مساعد الذكاء الاصطناعي المحلي بياناتي إلى مكان ما؟`, a: `قد يفعل. يعرض عمود التشغيل «محلي» أو «هجين»، وقد يستخدم المساعد الهجين نموذجًا مستضافًا يتلقى النص الذي ترسله إليه، أو خدمات سحابية لميزات منفردة. اقرأ قسم البيانات في مراجعة التطبيق قبل ربط بريد أو رسائل حقيقية.` },
-          { q: `ما العتاد الذي يحتاجه مساعد الذكاء الاصطناعي المحلي؟`, a: `لا يذكر معظم الخيارات حدًا أدنى ثابتًا لأن النموذج الذي تختاره هو الذي يحدده؛ وبعضها مثل Sentient OS وKhoj يذكر رقمًا للنموذج المدمج أو للتطبيق نفسه. إذا ربطت نموذجًا مستضافًا بمفتاحك الخاص فإن عمل النموذج ينتقل إلى ذلك المزوّد.` },
+          { q: `هل يرسل مساعد الذكاء الاصطناعي المحلي بياناتي إلى مكان ما؟`, a: `قد يفعل. يعرض عمود التشغيل «محلي» أو «هجين»، وقد يستخدم المساعد الهجين نموذجًا مستضافًا يتلقى النص الذي ترسله إليه، أو خدمات سحابية لميزات منفردة. اقرأ سياسة الخصوصية أو ملاحظات البيانات لدى المطوّر قبل ربط بريد أو رسائل حقيقية.` },
+          { q: `ما العتاد الذي يحتاجه مساعد الذكاء الاصطناعي المحلي؟`, a: `لا يذكر معظم الخيارات حدًا أدنى ثابتًا لأن النموذج الذي تختاره هو الذي يحدده؛ وبعضها مثل Sentient OS يذكر رقمًا للنموذج المدمج. إذا ربطت نموذجًا مستضافًا بمفتاحك الخاص فإن عمل النموذج ينتقل إلى ذلك المزوّد.` },
           { q: `هل تكسب PromptQuorum مالًا من هذه الروابط؟`, a: `حتى وقت الكتابة، لا تربط PromptQuorum أي علاقة تسويق بالعمولة بتطبيقات هذه الصفحة، ولا يدرّ أي رابط هنا عمولة.` },
         ],
       },
@@ -2633,7 +2633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `무엇을 맡기고 어디에서 실행하느냐에 따라 다릅니다. Rowboat은 메일과 회의를 다루는 데스크톱용 기본 선택이고, Khoj는 메모와 문서에, Sentient OS는 Apple silicon Mac에 맞습니다. Nekoni, QwenPaw, Tater는 내 컴퓨터나 서버에서 실행되며, Jenny는 Android 휴대폰에서 실행됩니다.`,
         bullets: [
           `Mac, Windows, Linux의 메일과 회의: Rowboat (무료, Apache-2.0).`,
-          `메모와 문서: Khoj (무료, AGPL-3.0). Apple silicon Mac: Sentient OS (무료, AGPL-3.0).`,
+          `메모와 문서: Khoj (무료, AGPL-3.0). Apple silicon Mac: Sentient OS (오픈소스, AGPL-3.0).`,
           `메일, 채팅, 티켓을 한 작업 목록으로: Taskuary (무료, MIT). 채팅 앱 속 비서: QwenPaw (무료, Apache-2.0).`,
           `휴대폰과 집: Android는 Jenny, iPhone 앱은 Nekoni, 집 안 음성 위성은 Tater.`,
         ],
@@ -2695,34 +2695,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Rowboat은 메일과 회의를 내 컴퓨터의 서로 연결된 Markdown 메모로 바꾸고, 이를 바탕으로 답장 초안을 쓰고 백그라운드 작업을 실행하는 무료 오픈소스 비서입니다.** Gmail, 캘린더, Drive에 연결되며, Ollama, LM Studio, Rapid-MLX의 로컬 모델이나 호스팅 모델을 고를 수 있습니다. Mac, Windows, Linux용 데스크톱 앱이 있습니다.`,
           `${factsLine('rowboat', 'ko', LABELS.ko)}`,
-          `호스팅 요소를 전혀 원하지 않는다면 건너뛰십시오. 공유 기능 Spaces는 호스팅 서버를 쓰고, 호스팅 모델은 보내는 텍스트를 받습니다. 내 메모만 검색하고 싶다면 그 용도로 만든 Khoj가 낫습니다.`,
+          `호스팅 요소를 전혀 원하지 않는다면 건너뛰십시오. [README](https://github.com/rowboatlabs/rowboat)에 따르면 첫 Space와 함께 호스팅 서버가 제공되고, 호스팅 모델은 보내는 텍스트를 받습니다. 내 메모만 검색하고 싶다면 그 용도로 만든 Khoj가 낫습니다.`,
         ],
       },
       pick_khoj: {
         id: 'pick-khoj',
         title: `${toolOf('khoj').name}: 메모와 문서를 위한 세컨드 브레인`,
         content: [
-          `**Khoj는 내 메모와 문서를 검색하고 그것과 대화할 수 있는 무료 오픈소스 앱입니다.** Obsidian, Notion과 동기화되며, Ollama의 로컬 모델이나 클라우드 모델과 함께 쓸 수 있습니다. Mac, Windows, Linux에서 직접 호스팅하고 브라우저, Obsidian, Emacs에서 사용합니다.`,
+          `**Khoj는 내 메모와 문서를 검색하고 그것과 대화할 수 있는 무료 오픈소스 앱입니다.** 브라우저, Obsidian, Emacs에서 사용하며 Markdown, PDF, Word, Notion 내용을 색인할 수 있습니다. Ollama의 로컬 모델이나 클라우드 모델과 함께 쓸 수 있고, Mac, Windows, Linux에서 직접 호스팅합니다.`,
           `${factsLine('khoj', 'ko', LABELS.ko)}`,
-          `호스팅 서비스나 메일과 캘린더에서 일하는 비서를 원한다면 건너뛰십시오. 리뷰에 따르면 유료 클라우드 버전은 종료되어 직접 호스팅해야 하며, 초점은 메모와 문서에 있습니다.`,
+          `호스팅 서비스나 메일과 캘린더에서 일하는 비서를 원한다면 건너뛰십시오. [README](https://github.com/khoj-ai/khoj)에 따르면 Khoj Cloud는 더 이상 제공되지 않고 Khoj는 직접 호스팅 전용이며, 초점은 메모와 문서에 있습니다.`,
         ],
       },
       pick_sentient_os: {
         id: 'pick-sentient-os',
         title: `${toolOf('sentient-os').name}: Apple silicon Mac용 기기 내 비서`,
         content: [
-          `**Sentient OS는 Apple Mail, 캘린더, 메모, iMessage, WhatsApp, 파일을 읽어 답장 초안을 쓰고 작은 작업을 처리하는 무료 오픈소스 Mac 앱입니다.** 내장 모델이 Mac에서 첫 읽기를 맡고, 무거운 작업에는 LM Studio나 Ollama의 더 큰 로컬 모델이나 호스팅 모델을 고를 수 있습니다. Apple silicon Mac과 macOS 15.4 이상이 필요합니다.`,
+          `**Sentient OS는 Apple Mail, 캘린더, 메모, iMessage, WhatsApp, 파일을 읽어 답장 초안을 쓰고 지식 베이스를 Mac에 Markdown 파일로 보관하는 오픈소스 Mac 앱입니다.** 내장 모델이 Mac에서 첫 읽기를 맡고, 그 밖의 작업에는 ChatGPT나 Claude 요금제, API 제공업체, 호환되는 로컬 모델을 고를 수 있습니다. Apple silicon Mac과 macOS 15.4 이상이 필요합니다.`,
           `${factsLine('sentient-os', 'ko', LABELS.ko)}`,
-          `Windows, Linux, Intel Mac을 쓴다면 건너뛰십시오. 리뷰에 따르면 요약, 교정, 음성 받아쓰기 같은 일부 기능은 별도의 클라우드 서비스를 쓰므로, 개인 메시지를 연결하기 전에 데이터 항목을 읽으십시오.`,
+          `Linux나 Intel Mac을 쓴다면 건너뛰십시오. 개발자의 [웹사이트](https://sentient-os.ai)는 Windows를 알파로 표시합니다. [README](https://github.com/Sentient-OS-Labs/sentient-os)는 요약, 교정, 음성 받아쓰기 같은 일부 기능이 클라우드 서비스를 쓴다고 밝히고, 다음 1,000명의 사용자에게 평생 무료 혜택을 제공한다고도 설명합니다. 개인 메시지를 연결하기 전에 둘 다 확인하십시오.`,
         ],
       },
       pick_taskuary: {
         id: 'pick-taskuary',
         title: `${toolOf('taskuary').name}: 메일, 채팅, 티켓을 한 작업 목록으로`,
         content: [
-          `**Taskuary는 메일, 채팅, 티켓을 내 컴퓨터의 한 작업 목록으로 모으고, 에이전트가 초안을 준비하면 보낼 내용을 직접 승인하는 MIT 라이선스 무료 앱입니다.** Gmail과 Outlook, Teams, WhatsApp, Telegram 같은 채팅, GitHub 이슈를 읽고 Ollama나 LM Studio의 로컬 모델과 함께 쓸 수 있습니다. 받은편지함과 보고서는 Windows, macOS, Linux에서 실행됩니다.`,
+          `**Taskuary는 메일, 채팅, 티켓을 내 컴퓨터의 한 작업 목록으로 모으고, 에이전트가 초안을 준비하면 보낼 내용을 직접 승인하는 MIT 라이선스 무료 앱입니다.** 개발자의 [웹사이트](https://taskuary.com)는 Outlook, Gmail, Slack, Teams, WhatsApp을 커넥터로 들고, [README](https://github.com/ldbumble/taskuary)는 GitHub 이슈를 소스로 꼽으며, 로컬 모델을 고를 수 있습니다. 받은편지함과 보고서는 Windows, macOS, Linux에서 실행됩니다.`,
           `${factsLine('taskuary', 'ko', LABELS.ko)}`,
-          `Linux에서 에이전트를 쓰려면 건너뛰십시오. 문서에 따르면 에이전트는 Windows와 macOS에서만 실행됩니다. 내 계정에 접근하는 앱이므로, 노출되어도 감당할 수 있는 메일함으로 시작하라고 리뷰는 권합니다.`,
+          `Linux에서 에이전트를 쓰려면 건너뛰십시오. [README](https://github.com/ldbumble/taskuary)에 따르면 에이전트 실행에는 Windows 또는 macOS가 필요합니다. 또한 연결한 GitHub나 GitLab 저장소의 코딩 에이전트는 해당 연결을 읽기 전용으로 설정하지 않으면 묻지 않고 푸시, 댓글, 풀 리퀘스트 병합을 할 수 있다고 경고합니다.`,
         ],
       },
       pick_qwenpaw: {
@@ -2731,16 +2731,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QwenPaw는 직접 실행하는 Apache-2.0 라이선스 무료 비서로, 장기 기억, 스킬, 채팅 앱을 통한 접근을 갖췄습니다.** Discord, Telegram, WeChat, DingTalk, iMessage 같은 채널에 연결되고, 내장 런타임, Ollama, LM Studio로 모델을 로컬에서 실행할 수 있습니다. pip, 스크립트, Docker로 설치하거나 Windows와 macOS용 베타 데스크톱 앱을 써 볼 수 있습니다.`,
           `${factsLine('qwenpaw', 'ko', LABELS.ko)}`,
-          `완성된 설치형 앱을 원한다면 건너뛰십시오. 데스크톱 앱은 베타이며, 리뷰에 따르면 macOS 빌드는 공증(notarization)을 받지 않았습니다.`,
+          `완성된 설치형 앱을 원한다면 건너뛰십시오. [README](https://github.com/agentscope-ai/QwenPaw)에 따르면 데스크톱 앱은 베타이며 macOS 빌드는 공증(notarization)을 받지 않아 Gatekeeper가 경고할 수 있습니다.`,
         ],
       },
       pick_nekoni: {
         id: 'pick-nekoni',
         title: `${toolOf('nekoni').name}: iPhone에서 접속하는 자체 호스팅 비서`,
         content: [
-          `**Nekoni는 Ollama와 함께 내 Mac이나 Linux 컴퓨터에서 실행되는 MIT 라이선스 무료 비서로, iPhone 앱이나 브라우저에서 대화합니다.** 문서에 관한 질문에 답하고 예약된 프롬프트를 실행할 수 있으며, 프로젝트는 휴대폰 연결이 직접 연결이고 암호화되어 있다고 설명합니다. 설치는 Docker, Ollama, 기본 모델을 설치하는 터미널 명령 한 줄입니다.`,
+          `**Nekoni는 Ollama와 함께 내 Mac이나 Linux 컴퓨터에서 실행되는 MIT 라이선스 무료 비서로, iPhone 앱이나 브라우저에서 대화합니다.** 문서에 관한 질문에 답하고 예약된 프롬프트를 실행할 수 있으며, 프로젝트는 휴대폰 연결이 직접 연결이고 암호화되어 있다고 설명합니다. 설치는 필요한 구성 요소를 설치하고, 기본 모델을 받아 에이전트를 시작하는 터미널 명령 한 줄입니다.`,
           `${factsLine('nekoni', 'ko', LABELS.ko)}`,
-          `WSL2 없는 Windows를 쓰거나 Android 앱을 원한다면 건너뛰십시오. Windows는 WSL2로만 동작하고, 웹사이트는 Android를 곧 제공 예정이라고 안내합니다. 리뷰에 따르면 개발자 한 명의 프로젝트로 보이므로, 의존하기 전에 최근 활동을 확인하십시오.`,
+          `WSL2 없는 Windows를 쓰거나 Android 앱을 원한다면 건너뛰십시오. [README](https://github.com/nekonihq/nekoni)에 따르면 Windows는 WSL2로만 동작하고, [웹사이트](https://nekoni.dev)는 Android를 곧 제공 예정이라고 안내합니다. 웹사이트와 README 어디에도 작성자가 나와 있지 않으므로, 의존하기 전에 저장소의 활동을 확인하십시오.`,
         ],
       },
       pick_jenny: {
@@ -2749,7 +2749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Jenny는 기억과 파일을 휴대폰에 보관하고 일정에 따라 작업하는 무료 오픈소스 Android 에이전트입니다.** 내 API 키나 Ollama, LM Studio처럼 직접 운영하는 모델 서버를 연결합니다. Android 8.0 이상이 필요하며 개발자의 GitHub 릴리스에서 설치합니다.`,
           `${factsLine('jenny', 'ko', LABELS.ko)}`,
-          `iPhone을 쓴다면 건너뛰십시오. 개발자가 iPhone 버전을 제공하지 않습니다. 앱 스토어에서 설치하고 싶은 경우도 마찬가지입니다. 1인 프로젝트이며, 리뷰는 먼저 여분의 휴대폰에서 써 볼 것을 권합니다.`,
+          `iPhone을 쓴다면 건너뛰십시오. 개발자의 [웹사이트](https://jenny.flagdizero.com)가 iOS 사용자용이 아니라고 밝히고 있습니다. 이 웹사이트는 제공업체 API 키가 워크스페이스 설정에 평문으로 저장되며 프롬프트 인젝션은 해결되지 않았다고도 경고하고, 먼저 여분의 휴대폰에서 써 볼 것을 권합니다.`,
         ],
       },
       pick_tater: {
@@ -2758,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Tater는 직접 호스팅하는 언어 모델과 함께 내 컴퓨터나 서버에서 실행되는 AGPL-3.0 라이선스 무료 홈 비서입니다.** 브라우저, Mac 앱, 휴대폰 동반 앱에서 대화하고, 음성 위성으로 다른 방에서도 말을 걸 수 있습니다. Home Assistant, HomeKit, Discord, Telegram에도 연결됩니다.`,
           `${factsLine('tater', 'ko', LABELS.ko)}`,
-          `Windows 설치 프로그램을 원한다면 건너뛰십시오. 참고한 자료에는 없습니다. 문서에 따르면 로그인은 네트워크에서 일반 HTTP로 이루어지므로 집 밖에서는 HTTPS나 VPN을 쓰십시오. Mac 앱은 Apple silicon Mac이 필요하고, 모델 파일에는 각자의 라이선스가 있습니다.`,
+          `Windows 설치 프로그램을 원한다면 건너뛰십시오. [README](https://github.com/TaterTotterson/tater)에는 언급이 없습니다. 개발자의 [계정 가이드](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md)에 따르면 로그인은 로컬 네트워크에서 암호화되지 않은 HTTP로 이루어지며, 집 밖에서는 HTTPS나 안전한 VPN을 쓰라고 권합니다. Mac 앱은 Apple silicon Mac이 필요하고, 모델 파일에는 각자의 라이선스가 있습니다.`,
         ],
       },
       picksTable: {
@@ -2814,8 +2814,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `어떤 비서가 내 메일과 캘린더를 읽을 수 있습니까?`, a: `Rowboat은 Gmail, 캘린더, Drive에 연결되고, Sentient OS는 Apple Mail과 캘린더를 읽으며, Taskuary는 Gmail과 Outlook을 읽습니다. 표에는 ${reviewLink('open-assistant', 'ko')} (메일, 캘린더, 파일), ${reviewLink('gaia', 'ko')} (메일, 캘린더, 워크플로), ${reviewLink('inbox-zero', 'ko')} (이메일)도 있으니, 먼저 각각의 실행 위치와 라이선스가 허용하는 범위를 확인하십시오.` },
           { q: `내 서버에서 실행할 수 있는 비서는 무엇입니까?`, a: `Nekoni, QwenPaw, Tater는 내 컴퓨터나 서버에서 실행하도록 만들어졌고, Khoj도 직접 호스팅할 수 있습니다. 실행 방식 열에서 Nekoni와 Tater는 로컬, QwenPaw와 Khoj는 하이브리드입니다. 내 계정에 접근하는 서버에는 앞에 VPN이나 로그인 계층이 필요합니다. 예를 들어 Tater 문서는 로그인이 네트워크에서 일반 HTTP로 이루어진다고 밝힙니다.` },
           { q: `휴대폰에서 쓸 수 있는 비서는 무엇입니까?`, a: `Jenny는 Android 휴대폰 자체에서 실행됩니다. Nekoni에는 iPhone 앱이, Tater에는 휴대폰 동반 앱이 있으며, 둘 다 내 컴퓨터나 서버에서 실행되는 비서에 연결됩니다. ${reviewLink('home-assistant-assist', 'ko')}는 Home Assistant를 쓰는 집에 음성 제어를 더하며, 표에는 플랫폼 열에 iOS나 Android가 표시된 태그된 앱이 모두 나옵니다.` },
-          { q: `로컬 AI 비서가 내 데이터를 어딘가로 보냅니까?`, a: `보낼 수 있습니다. 실행 방식 열에 로컬 또는 하이브리드가 표시되며, 하이브리드 비서는 보내는 텍스트를 받는 호스팅 모델이나 개별 기능을 위한 클라우드 서비스를 쓸 수 있습니다. 실제 메일이나 메시지를 연결하기 전에 앱 리뷰의 데이터 항목을 읽으십시오.` },
-          { q: `로컬 AI 비서에는 어떤 하드웨어가 필요합니까?`, a: `대부분의 추천은 고정된 최소 사양을 밝히지 않습니다. 고르는 모델이 사양을 좌우하기 때문입니다. Sentient OS와 Khoj처럼 일부는 내장 모델이나 앱 자체에 대한 수치를 제시합니다. 내 키로 호스팅 모델을 연결하면 모델 연산은 그 제공업체로 넘어갑니다.` },
+          { q: `로컬 AI 비서가 내 데이터를 어딘가로 보냅니까?`, a: `보낼 수 있습니다. 실행 방식 열에 로컬 또는 하이브리드가 표시되며, 하이브리드 비서는 보내는 텍스트를 받는 호스팅 모델이나 개별 기능을 위한 클라우드 서비스를 쓸 수 있습니다. 실제 메일이나 메시지를 연결하기 전에 개발자의 개인정보 처리방침이나 데이터 안내를 읽으십시오.` },
+          { q: `로컬 AI 비서에는 어떤 하드웨어가 필요합니까?`, a: `대부분의 추천은 고정된 최소 사양을 밝히지 않습니다. 고르는 모델이 사양을 좌우하기 때문입니다. Sentient OS처럼 일부는 내장 모델에 대한 수치를 제시합니다. 내 키로 호스팅 모델을 연결하면 모델 연산은 그 제공업체로 넘어갑니다.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `작성 시점 기준으로 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },
         ],
       },

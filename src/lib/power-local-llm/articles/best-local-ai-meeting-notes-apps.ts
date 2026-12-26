@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**For most people, install Yogurt: it is free, MIT-licensed and, according to its maker, records, transcribes and summarizes meetings on your own Mac, Windows PC or Linux computer with no bot in the call.** On an iPhone pick Clearminutes, on Android Viska, for a paid Mac or Windows app with a one-time option talat, and for a shared server Diariz. This list is for meeting notes; for typing by voice see the [dictation list](/power-local-llm/best-offline-dictation-apps), and for plain recordings the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**For most people, install Yogurt: it is free, MIT-licensed and, according to its maker, records, transcribes and summarizes meetings on your own Mac, Windows PC or Linux computer with no bot in the call.** On an iPhone pick Clearminutes, on Android Viska, for a shared server Diariz.`,
     quickAnswerTop: {
       en: {
         question: `What is the best local AI meeting notes app?`,
@@ -551,72 +551,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yogurt',
         title: `${toolOf('yogurt').name}: Free All-Round App for Mac, Windows and Linux`,
         content: [
-          `**Yogurt is a free, MIT-licensed meeting notes app that records your microphone and the sound playing on your computer, with no bot in the call.** According to its maker it transcribes with Parakeet or Whisper and writes summaries with a local open-weight model, and its README says no account is needed. It runs on Mac, Windows and Linux, and an iPhone app is in public beta.`,
+          `**Yogurt is a free, MIT-licensed meeting notes app that records your microphone and the sound playing on your computer, with no bot in the call.** According to its maker it transcribes with Parakeet or Whisper and writes summaries with a local open-weight model, and its [README](https://github.com/FrigadeHQ/yogurt) says no account is needed. It runs on Mac, Windows and Linux, and the maker’s [site](https://yogurt.so) says its iPhone app is in public beta.`,
           `${factsLine('yogurt', 'en', LABELS.en)}`,
-          `Skip it if your computer has less than 8 GB of memory, which its README names as the minimum, or if you need a finished iPhone app, because that version is a public beta. Its optional AI-app access is off by default, and the README says there is no per-app token, so any app running under your account can read while access is on.`,
+          `Skip it if your computer has less than 8 GB of memory, which its README names as the minimum, or if you need a finished iPhone app, because that version is a public beta. Its optional AI-app access is off by default, and the [README](https://github.com/FrigadeHQ/yogurt) says there is no per-app token, so any app running under your account can read while access is on.`,
         ],
       },
       pick_meetily: {
         id: 'pick-meetily',
         title: `${toolOf('meetily').name}: Open-Source App With Local Summaries Through Ollama`,
         content: [
-          `**Meetily is an MIT-licensed meeting assistant for Windows, Apple Silicon Macs and x86_64 Linux that captures system audio with no meeting bot.** It transcribes with Whisper or Parakeet and, by default, writes the summary with a local model through Ollama; cloud providers are an optional replacement for the summary step.`,
+          `**Meetily is an MIT-licensed meeting assistant for Windows, Apple Silicon Macs and Linux that captures system audio with no meeting bot.** It transcribes with Whisper or Parakeet and, according to its [README](https://github.com/Zackriya-Solutions/meetily), writes the summary with a local model through Ollama, with cloud providers as an optional alternative for that step.`,
           `${factsLine('meetily', 'en', LABELS.en)}`,
-          `Skip it if you want speaker identification without paying, because the maker lists it in the paid Pro tier. The default summary path also needs Ollama installed, and the Mac build is for Apple Silicon only.`,
+          `Skip it if you want speaker identification without paying, because the maker’s [site](https://meetily.ai) lists it in the paid Pro tier. The recommended summary path also needs Ollama installed, and the Mac build is for Apple Silicon only.`,
         ],
       },
       pick_stenoai: {
         id: 'pick-stenoai',
         title: `${toolOf('stenoai').name}: Free App for Apple Silicon Macs With Local Summaries`,
         content: [
-          `**StenoAI is a free, MIT-licensed notes app for Apple Silicon Macs that records microphone and system audio, transcribes with Parakeet or Whisper and writes the summary with a local Ollama model.** No bot joins the call, and the maker says the default setup runs these steps on the Mac. Windows and Linux builds exist as alpha releases.`,
+          `**StenoAI is a free, MIT-licensed notes app for Apple Silicon Macs that records microphone and system audio, transcribes with Parakeet or Whisper and writes the summary with a local Ollama model.** No bot joins the call, and its [README](https://github.com/ruzin/stenoai) says the default setup runs these steps on the Mac. Windows and Linux builds exist as alpha releases.`,
           `${factsLine('stenoai', 'en', LABELS.en)}`,
-          `Skip it if you use Windows or Linux and want a finished app, because those builds are alpha, or an Intel Mac, which current versions do not support. The documentation says anonymous usage analytics are on until you turn them off in Settings.`,
+          `Skip it if you use Windows or Linux and want a finished app, because those builds are alpha, or an Intel Mac, which current versions do not support. The [privacy policy](https://stenoai.co/privacy/) says anonymous usage analytics are enabled by default and can be turned off in Settings.`,
         ],
       },
       pick_anarlog: {
         id: 'pick-anarlog',
         title: `${toolOf('anarlog').name}: Open-Source Notepad With a Local or Cloud Choice for Each Step`,
         content: [
-          `**Anarlog is an open-source meeting notepad, formerly Hyprnote: you type notes during the call, it records your computer’s audio without joining as a bot, and afterwards it writes an editable summary.** Per its README, transcription and summaries can each run on your device, through a provider you choose or through optional Anarlog Cloud, and notes and transcripts are kept in a local database.`,
+          `**Anarlog is an open-source meeting notepad, formerly Hyprnote: you type notes during the call, it records your computer’s audio without joining as a bot, and afterwards it writes an editable summary.** Per its [README](https://github.com/fastrepl/anarlog), transcription and summaries can each run on your device, through a provider you choose or through optional Anarlog Cloud, and notes and transcripts are kept in a local database.`,
           `${factsLine('anarlog', 'en', LABELS.en)}`,
-          `Skip it if you want every step on your own computer without checking settings: its record lists it as Hybrid, and live on-device transcription is for supported Apple Silicon Macs. The Windows and Linux builds are marked beta.`,
+          `Skip it if you want every step on your own computer without checking settings: the [README](https://github.com/fastrepl/anarlog) says transcription is your choice of on-device models, a local server, your own API key or optional Anarlog Cloud, and live on-device transcription needs a supported Apple Silicon Mac. The Windows and Linux builds are marked beta.`,
         ],
       },
       pick_talat: {
         id: 'pick-talat',
         title: `${toolOf('talat').name}: Paid Bot-Free App for Mac and Windows With a One-Time Option`,
         content: [
-          `**talat records both sides of a call on a Mac or Windows PC without a bot, and per its maker it transcribes, labels speakers and writes summaries on the same computer.** It starts with a free trial and then needs a licence, which is a subscription or a one-time purchase.`,
+          `**talat records both sides of a call on a Mac or Windows PC without a bot, and per its [site](https://talat.app) it transcribes, labels speakers and writes summaries on the same computer.** It starts with a free trial and then needs a licence, which is a subscription or a one-time purchase.`,
           `${factsLine('talat', 'en', LABELS.en)}`,
-          `Skip it if you want a free or open-source app: it is closed source and paid after the trial, and the Mac app needs Apple silicon. Its privacy policy lists a diagnostic ping and three optional features, a cloud summary model, sync and remote MCP access, that can send data off the device.`,
+          `Skip it if you want a free app or open-source code: the [site](https://talat.app) sells it as a subscription or a one-time purchase after a free trial and names no open-source licence, and the Mac app needs Apple silicon. The [privacy policy](https://talat.app/privacy) lists a diagnostic ping and three optional features that stay off until you enable them, a cloud summary model, sync and remote MCP access, which can send data off the device.`,
         ],
       },
       pick_clearminutes: {
         id: 'pick-clearminutes',
         title: `${toolOf('clearminutes').name}: iPhone and iPad Recorder With Mac and Windows Apps`,
         content: [
-          `**Clearminutes is a meeting recorder for iPhone and iPad with Mac and Windows apps, and per its maker it transcribes and summarizes on the device with no bot in the call.** The free plan has unlimited transcription and caps AI summaries each month, while Pro is a subscription and the website also lists a one-time desktop purchase.`,
+          `**Clearminutes is a meeting recorder for iPhone and iPad with Mac and Windows apps, and per its [site](https://clearminutes.app) it transcribes and summarizes on the device with no bot in the call.** The free plan has unlimited transcription and caps AI summaries each month, while Pro is a subscription and the website also lists a one-time desktop purchase.`,
           `${factsLine('clearminutes', 'en', LABELS.en)}`,
-          `Skip it if you want open source or a Linux app, because it is closed source and Linux is only listed as coming soon. If you rely on AI summaries every day you will meet the free-plan cap and need Pro.`,
+          `Skip it if you want open source or a Linux app, because the [site](https://clearminutes.app) names no open-source licence and lists Linux only as coming soon. If you rely on AI summaries every day you will meet the free-plan cap and need Pro.`,
         ],
       },
       pick_viska: {
         id: 'pick-viska',
         title: `${toolOf('viska').name}: Paid iPhone and Android App With a One-Time Price`,
         content: [
-          `**Viska is a paid voice-notes and meeting-transcription app for iPhone, iPad and Android that, per its maker, transcribes with Whisper and answers questions about the transcript with a local language model on the phone.** It is a one-time purchase with no subscription, the models are downloaded once, and the maker says it works offline afterwards.`,
+          `**Viska is a paid voice-notes and meeting-transcription app for iPhone, iPad and Android that, per its [site](https://viskalocal.com), transcribes with Whisper and answers questions about the transcript with a local language model on the phone.** It is a one-time purchase with no subscription, the models are downloaded once, and the maker says it works offline afterwards.`,
           `${factsLine('viska', 'en', LABELS.en)}`,
-          `Skip it if you want a computer app or a free trial, because its record lists phones only and the maker lists no trial. The maker advises an iPhone 14 or newer, or an Android phone with 8 GB of RAM or more, and calls the Android edition slower.`,
+          `Skip it if you want a computer app or a free trial, because the [site](https://viskalocal.com) lists phone apps only and says there is no trial. The maker advises an iPhone 14 or newer, or an Android phone with 8 GB of RAM or more, and calls the Android edition slower.`,
         ],
       },
       pick_diariz: {
         id: 'pick-diariz',
         title: `${toolOf('diariz').name}: Self-Hosted Server for Teams With Speaker Labels`,
         content: [
-          `**Diariz is a self-hosted, multi-user meeting transcription server that you run yourself with Docker.** It transcribes with WhisperX, labels speakers with pyannote and writes minutes and chat answers through any OpenAI-compatible model endpoint you set, such as a local Ollama server. Its source is AGPL-3.0, and a commercial licence is offered.`,
+          `**Diariz is a self-hosted, multi-user meeting transcription server that you run yourself with Docker.** It transcribes with WhisperX, labels speakers with pyannote and writes minutes and chat answers through any OpenAI-compatible model endpoint you set, such as a local Ollama server. Its source is AGPL-3.0, and the [site](https://diariz.app) offers a commercial licence.`,
           `${factsLine('diariz', 'en', LABELS.en)}`,
-          `Skip it if you want a one-click desktop app, because setup is a Docker Compose install and the maker names an NVIDIA graphics card for the transcription worker. Summary text goes to whichever model endpoint you configure, so a hosted one would receive it.`,
+          `Skip it if you want a one-click desktop app, because setup is a Docker Compose install, the [README](https://github.com/kenhayward/Diariz) lists the NVIDIA Container Toolkit for the transcription worker and the [site](https://diariz.app) says it runs on a GPU or CPU. Summary text goes to whichever model endpoint you configure, so a hosted one would receive it.`,
         ],
       },
       picksTable: {
@@ -660,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Recording without telling people.** A bot-free app shows nobody that it is recording, so tell participants and get consent where the law requires it. This page is not legal advice.`,
           `**Skipping the free-plan limits.** Meetily lists speaker identification in its paid Pro tier and the Clearminutes free plan caps AI summaries each month; read the review before you rely on either for a regular meeting.`,
           `**Choosing by the longest platform list.** Phone versions can be betas or companions: the Yogurt iPhone app is a public beta, and talat’s phone apps need a licence. Check each pick’s line before you plan around a phone.`,
-          `**Skipping the fine print on privacy and updates.** Some apps list online parts: the StenoAI documentation says anonymous usage analytics start switched on, and the talat privacy policy lists a diagnostic ping. Check the update date too, because an app with no update for months may be unmaintained.`,
+          `**Skipping the fine print on privacy and updates.** Some apps list online parts: the StenoAI [privacy policy](https://stenoai.co/privacy/) says anonymous usage analytics are enabled by default, and the talat privacy policy lists a diagnostic ping. Check the update date too, because an app with no update for months may be unmaintained.`,
         ],
       },
       faq: {
@@ -668,9 +668,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best local AI meeting notes app?`, a: `For most people, Yogurt: it is free, MIT-licensed and runs on Mac, Windows and Linux. Meetily and StenoAI write summaries with a local Ollama model, Anarlog suits people who type their own notes and talat is the paid option with a one-time purchase; on phones pick Clearminutes or Viska, and for a shared server Diariz. The right pick depends on your device and on whether you want a free app or a paid one.` },
-          { q: `Which meeting notes apps do not join the call as a bot?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat and Clearminutes record on your own device with no bot in the call, according to their makers. ${reviewLink('vexa', 'en')} is the opposite: it sends a bot into Google Meet, Microsoft Teams or Zoom and you host it yourself, and its documentation says the quickstart uses a hosted speech-to-text token unless you point it at your own service.` },
+          { q: `Which meeting notes apps do not join the call as a bot?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat and Clearminutes record on your own device with no bot in the call, according to their makers. ${reviewLink('vexa', 'en')} is the opposite: it sends a bot into Google Meet, Microsoft Teams or Zoom and you host it yourself, and its [README](https://github.com/Vexa-ai/vexa) says the quickstart uses a hosted speech-to-text token unless you point it at your own service.` },
           { q: `Which meeting notes apps work on an iPhone or an Android phone?`, a: `Clearminutes covers iPhone and iPad with Mac and Windows apps, and Viska covers iPhone, iPad and Android. Yogurt has an iPhone app in public beta, and talat’s phone apps need a licence. The table at the end lists every tagged app that shows iOS or Android under Platforms.` },
-          { q: `Which of these meeting notes apps are free?`, a: `Yogurt and StenoAI are listed as free, and Diariz is free under AGPL-3.0 with a commercial licence offered. Meetily, Anarlog and Clearminutes are freemium, with a free edition or plan and a paid tier. talat and Viska are paid, and talat starts with a free trial; check each review for limits.` },
+          { q: `Which of these meeting notes apps are free?`, a: `Yogurt and StenoAI are free and MIT-licensed according to their makers, and Diariz is free to self-host under AGPL-3.0 with a commercial licence offered. Meetily, Anarlog and Clearminutes are freemium, with a free edition or plan and a paid tier. talat and Viska are paid, and talat starts with a free trial; check each review for limits.` },
           { q: `Do local meeting notes apps need the internet?`, a: `Usually once: local apps download speech and summary models on first use, and after that the main steps can run without a connection, according to the makers. The Runs column shows Local or Hybrid, and a Hybrid app such as Anarlog can send audio or text to a provider you choose. To check your own setup, switch the network off after the download and record a short test meeting.` },
           { q: `Do I need to tell people I am recording?`, a: `Often, but it depends on where you and the participants are: rules on recording calls differ by country, and some require everyone to agree. A bot-free app shows nobody that it is recording, so tell participants and get consent where the law requires it. PromptQuorum gives no legal advice; check the rules that apply to you.` },
           { q: `What is the difference between meeting notes, dictation and speech-to-text?`, a: `A meeting-notes app records a call or a room and returns a transcript plus a summary, notes or action items. Dictation types what you say into another app as you speak, and speech-to-text turns an existing recording into a transcript. Many apps do more than one, so see the [dictation list](/power-local-llm/best-offline-dictation-apps) and the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps) for those jobs.` },
@@ -754,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Für die meisten Menschen empfiehlt sich Yogurt: kostenlos, MIT-lizenziert und, laut Hersteller, nimmt es Meetings auf Ihrem Mac, Windows-PC oder Linux-Rechner auf, transkribiert und fasst sie zusammen, ohne Bot im Gespräch.** Auf dem iPhone greifen Sie zu Clearminutes, unter Android zu Viska, für eine kostenpflichtige Mac- oder Windows-App mit Einmalkauf zu talat und für einen gemeinsamen Server zu Diariz. Diese Liste gilt für Meeting-Notizen; zum Tippen per Sprache siehe die [Diktier-Liste](/de/power-local-llm/best-offline-dictation-apps), für reine Aufnahmen die [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**Für die meisten Menschen empfiehlt sich Yogurt: kostenlos, MIT-lizenziert und, laut Hersteller, nimmt es Meetings auf Ihrem Mac, Windows-PC oder Linux-Rechner auf, transkribiert und fasst sie zusammen, ohne Bot im Gespräch.** Auf dem iPhone greifen Sie zu Clearminutes, unter Android zu Viska, für einen gemeinsamen Server zu Diariz.`,
     quickAnswerTop: {
       de: {
         question: `Welche ist die beste lokale KI-App für Meeting-Notizen?`,
@@ -822,72 +822,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yogurt',
         title: `${toolOf('yogurt').name}: Kostenlose Allround-App für Mac, Windows und Linux`,
         content: [
-          `**Yogurt ist eine kostenlose Meeting-Notizen-App unter MIT-Lizenz, die Ihr Mikrofon und den Ton Ihres Computers aufnimmt, ohne Bot im Gespräch.** Laut Hersteller transkribiert sie mit Parakeet oder Whisper und schreibt Zusammenfassungen mit einem lokalen Open-Weight-Modell; laut README ist kein Konto nötig. Sie läuft unter Mac, Windows und Linux, und eine iPhone-App ist in der öffentlichen Beta.`,
+          `**Yogurt ist eine kostenlose Meeting-Notizen-App unter MIT-Lizenz, die Ihr Mikrofon und den Ton Ihres Computers aufnimmt, ohne Bot im Gespräch.** Laut Hersteller transkribiert sie mit Parakeet oder Whisper und schreibt Zusammenfassungen mit einem lokalen Open-Weight-Modell; laut [README](https://github.com/FrigadeHQ/yogurt) ist kein Konto nötig. Sie läuft unter Mac, Windows und Linux, und laut [Website des Herstellers](https://yogurt.so) ist die iPhone-App in der öffentlichen Beta.`,
           `${factsLine('yogurt', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Ihr Computer weniger als 8 GB Arbeitsspeicher hat, den die README als Minimum nennt, oder wenn Sie eine fertige iPhone-App brauchen, denn diese Version ist eine öffentliche Beta. Der optionale KI-App-Zugriff ist standardmäßig ausgeschaltet; laut README gibt es kein Token pro App, sodass bei eingeschaltetem Zugriff jede App unter Ihrem Benutzerkonto lesen kann.`,
+          `Verzichten Sie darauf, wenn Ihr Computer weniger als 8 GB Arbeitsspeicher hat, den die README als Minimum nennt, oder wenn Sie eine fertige iPhone-App brauchen, denn diese Version ist eine öffentliche Beta. Der optionale KI-App-Zugriff ist standardmäßig ausgeschaltet; laut [README](https://github.com/FrigadeHQ/yogurt) gibt es kein Token pro App, sodass bei eingeschaltetem Zugriff jede App unter Ihrem Benutzerkonto lesen kann.`,
         ],
       },
       pick_meetily: {
         id: 'pick-meetily',
         title: `${toolOf('meetily').name}: Open-Source-App mit lokalen Zusammenfassungen über Ollama`,
         content: [
-          `**Meetily ist ein MIT-lizenzierter Meeting-Assistent für Windows, Macs mit Apple Silicon und x86_64-Linux, der den Systemton ohne Meeting-Bot aufnimmt.** Er transkribiert mit Whisper oder Parakeet und schreibt die Zusammenfassung standardmäßig mit einem lokalen Modell über Ollama; Cloud-Anbieter sind ein optionaler Ersatz für diesen Schritt.`,
+          `**Meetily ist ein MIT-lizenzierter Meeting-Assistent für Windows, Macs mit Apple Silicon und Linux, der den Systemton ohne Meeting-Bot aufnimmt.** Er transkribiert mit Whisper oder Parakeet und schreibt die Zusammenfassung laut [README](https://github.com/Zackriya-Solutions/meetily) mit einem lokalen Modell über Ollama; Cloud-Anbieter sind dafür eine optionale Alternative.`,
           `${factsLine('meetily', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Sprechererkennung ohne Bezahlung wollen, denn der Hersteller führt sie in der kostenpflichtigen Pro-Stufe. Der Standardweg für Zusammenfassungen setzt außerdem installiertes Ollama voraus, und die Mac-Version gibt es nur für Apple Silicon.`,
+          `Verzichten Sie darauf, wenn Sie Sprechererkennung ohne Bezahlung wollen, denn der Hersteller führt sie auf seiner [Website](https://meetily.ai) in der kostenpflichtigen Pro-Stufe. Der empfohlene Weg für Zusammenfassungen setzt außerdem installiertes Ollama voraus, und die Mac-Version gibt es nur für Apple Silicon.`,
         ],
       },
       pick_stenoai: {
         id: 'pick-stenoai',
         title: `${toolOf('stenoai').name}: Kostenlose App für Macs mit Apple Silicon mit lokalen Zusammenfassungen`,
         content: [
-          `**StenoAI ist eine kostenlose Notiz-App unter MIT-Lizenz für Macs mit Apple Silicon, die Mikrofon und Systemton aufnimmt, mit Parakeet oder Whisper transkribiert und die Zusammenfassung mit einem lokalen Ollama-Modell schreibt.** Kein Bot tritt dem Gespräch bei, und laut Hersteller laufen diese Schritte in der Standardeinstellung auf dem Mac. Für Windows und Linux gibt es Alpha-Versionen.`,
+          `**StenoAI ist eine kostenlose Notiz-App unter MIT-Lizenz für Macs mit Apple Silicon, die Mikrofon und Systemton aufnimmt, mit Parakeet oder Whisper transkribiert und die Zusammenfassung mit einem lokalen Ollama-Modell schreibt.** Kein Bot tritt dem Gespräch bei, und laut [README](https://github.com/ruzin/stenoai) laufen diese Schritte in der Standardeinstellung auf dem Mac. Für Windows und Linux gibt es Alpha-Versionen.`,
           `${factsLine('stenoai', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Windows oder Linux nutzen und eine fertige App wollen, denn diese Versionen sind Alpha, oder wenn Sie einen Intel-Mac haben, den aktuelle Versionen nicht unterstützen. Laut Dokumentation ist die anonyme Nutzungsstatistik eingeschaltet, bis Sie sie in den Einstellungen ausschalten.`,
+          `Verzichten Sie darauf, wenn Sie Windows oder Linux nutzen und eine fertige App wollen, denn diese Versionen sind Alpha, oder wenn Sie einen Intel-Mac haben, den aktuelle Versionen nicht unterstützen. Laut [Datenschutzerklärung](https://stenoai.co/privacy/) ist die anonyme Nutzungsstatistik standardmäßig eingeschaltet und lässt sich in den Einstellungen ausschalten.`,
         ],
       },
       pick_anarlog: {
         id: 'pick-anarlog',
         title: `${toolOf('anarlog').name}: Open-Source-Notizblock mit lokaler oder Cloud-Wahl für jeden Schritt`,
         content: [
-          `**Anarlog ist ein quelloffener Meeting-Notizblock, früher Hyprnote: Sie tippen während des Gesprächs Notizen, er nimmt den Ton Ihres Computers auf, ohne als Bot beizutreten, und schreibt danach eine bearbeitbare Zusammenfassung.** Laut README können Transkription und Zusammenfassung jeweils auf Ihrem Gerät, bei einem Anbieter Ihrer Wahl oder über die optionale Anarlog Cloud laufen, und Notizen und Transkripte liegen in einer lokalen Datenbank.`,
+          `**Anarlog ist ein quelloffener Meeting-Notizblock, früher Hyprnote: Sie tippen während des Gesprächs Notizen, er nimmt den Ton Ihres Computers auf, ohne als Bot beizutreten, und schreibt danach eine bearbeitbare Zusammenfassung.** Laut [README](https://github.com/fastrepl/anarlog) können Transkription und Zusammenfassung jeweils auf Ihrem Gerät, bei einem Anbieter Ihrer Wahl oder über die optionale Anarlog Cloud laufen, und Notizen und Transkripte liegen in einer lokalen Datenbank.`,
           `${factsLine('anarlog', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie jeden Schritt auf dem eigenen Computer haben möchten, ohne Einstellungen zu prüfen: Im Eintrag steht sie als Hybrid, und die lokale Live-Transkription gibt es auf unterstützten Macs mit Apple Silicon. Die Windows- und Linux-Versionen sind als Beta gekennzeichnet.`,
+          `Verzichten Sie darauf, wenn Sie jeden Schritt auf dem eigenen Computer haben möchten, ohne Einstellungen zu prüfen: Laut [README](https://github.com/fastrepl/anarlog) wählen Sie für die Transkription zwischen Modellen auf dem Gerät, einem lokalen Server, einem eigenen API-Schlüssel oder der optionalen Anarlog Cloud, und die lokale Live-Transkription braucht einen unterstützten Mac mit Apple Silicon. Die Windows- und Linux-Versionen sind als Beta gekennzeichnet.`,
         ],
       },
       pick_talat: {
         id: 'pick-talat',
         title: `${toolOf('talat').name}: Kostenpflichtige App ohne Bot für Mac und Windows mit Einmalkauf-Option`,
         content: [
-          `**talat nimmt beide Seiten eines Gesprächs auf einem Mac oder Windows-PC ohne Bot auf und transkribiert, kennzeichnet Sprecher und schreibt Zusammenfassungen laut Hersteller auf demselben Computer.** Es beginnt mit einer kostenlosen Testphase und braucht danach eine Lizenz, entweder als Abo oder als Einmalkauf.`,
+          `**talat nimmt beide Seiten eines Gesprächs auf einem Mac oder Windows-PC ohne Bot auf und transkribiert, kennzeichnet Sprecher und schreibt Zusammenfassungen laut [Hersteller-Website](https://talat.app) auf demselben Computer.** Es beginnt mit einer kostenlosen Testphase und braucht danach eine Lizenz, entweder als Abo oder als Einmalkauf.`,
           `${factsLine('talat', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine kostenlose oder quelloffene App wollen: Sie ist Closed Source und nach der Testphase kostenpflichtig, und die Mac-App braucht Apple Silicon. Die Datenschutzerklärung nennt einen Diagnose-Ping und drei optionale Funktionen, ein Cloud-Modell für Zusammenfassungen, Synchronisierung und Remote-MCP-Zugriff, die Daten vom Gerät senden können.`,
+          `Verzichten Sie darauf, wenn Sie eine kostenlose App oder offenen Quellcode wollen: Die [Website](https://talat.app) bietet sie nach einer kostenlosen Testphase als Abo oder Einmalkauf an und nennt keine Open-Source-Lizenz, und die Mac-App braucht Apple Silicon. Die [Datenschutzerklärung](https://talat.app/privacy) nennt einen Diagnose-Ping und drei optionale Funktionen (ein Cloud-Modell für Zusammenfassungen, Synchronisierung und Remote-MCP-Zugriff), die bis zum Einschalten ausgeschaltet bleiben und Daten vom Gerät senden können.`,
         ],
       },
       pick_clearminutes: {
         id: 'pick-clearminutes',
         title: `${toolOf('clearminutes').name}: Aufnahme-App für iPhone und iPad mit Mac- und Windows-Apps`,
         content: [
-          `**Clearminutes ist eine Aufnahme-App für iPhone und iPad mit Apps für Mac und Windows und transkribiert und fasst laut Hersteller auf dem Gerät zusammen, ohne Bot im Gespräch.** Der kostenlose Tarif bietet unbegrenzte Transkription und begrenzt die KI-Zusammenfassungen pro Monat, während Pro ein Abo ist und die Website zusätzlich einen Einmalkauf für den Desktop nennt.`,
+          `**Clearminutes ist eine Aufnahme-App für iPhone und iPad mit Apps für Mac und Windows und transkribiert und fasst laut [Hersteller-Website](https://clearminutes.app) auf dem Gerät zusammen, ohne Bot im Gespräch.** Der kostenlose Tarif bietet unbegrenzte Transkription und begrenzt die KI-Zusammenfassungen pro Monat, während Pro ein Abo ist und die Website zusätzlich einen Einmalkauf für den Desktop nennt.`,
           `${factsLine('clearminutes', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Open Source oder eine Linux-App wollen, denn sie ist Closed Source, und Linux steht nur als „demnächst“. Wer täglich auf KI-Zusammenfassungen angewiesen ist, stößt an die Grenze des kostenlosen Tarifs und braucht Pro.`,
+          `Verzichten Sie darauf, wenn Sie Open Source oder eine Linux-App wollen, denn die [Website](https://clearminutes.app) nennt keine Open-Source-Lizenz, und Linux steht dort nur als „demnächst“. Wer täglich auf KI-Zusammenfassungen angewiesen ist, stößt an die Grenze des kostenlosen Tarifs und braucht Pro.`,
         ],
       },
       pick_viska: {
         id: 'pick-viska',
         title: `${toolOf('viska').name}: Kostenpflichtige iPhone- und Android-App mit Einmalpreis`,
         content: [
-          `**Viska ist eine kostenpflichtige App für Sprachnotizen und Meeting-Transkription auf iPhone, iPad und Android, die laut Hersteller mit Whisper transkribiert und Fragen zum Transkript mit einem lokalen Sprachmodell auf dem Smartphone beantwortet.** Sie ist ein Einmalkauf ohne Abo, die Modelle werden einmal heruntergeladen, und danach funktioniert sie laut Hersteller offline.`,
+          `**Viska ist eine kostenpflichtige App für Sprachnotizen und Meeting-Transkription auf iPhone, iPad und Android, die laut [Hersteller-Website](https://viskalocal.com) mit Whisper transkribiert und Fragen zum Transkript mit einem lokalen Sprachmodell auf dem Smartphone beantwortet.** Sie ist ein Einmalkauf ohne Abo, die Modelle werden einmal heruntergeladen, und danach funktioniert sie laut Hersteller offline.`,
           `${factsLine('viska', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine Computer-App oder eine kostenlose Testphase wollen, denn im Eintrag stehen nur Smartphones, und der Hersteller nennt keine Testphase. Er empfiehlt ein iPhone 14 oder neuer bzw. ein Android-Gerät mit mindestens 8 GB RAM und nennt die Android-Version langsamer.`,
+          `Verzichten Sie darauf, wenn Sie eine Computer-App oder eine kostenlose Testphase wollen, denn die [Website](https://viskalocal.com) listet nur Smartphone-Apps und sagt, es gebe keine Testphase. Der Hersteller empfiehlt ein iPhone 14 oder neuer bzw. ein Android-Gerät mit mindestens 8 GB RAM und nennt die Android-Version langsamer.`,
         ],
       },
       pick_diariz: {
         id: 'pick-diariz',
         title: `${toolOf('diariz').name}: Selbst gehosteter Server für Teams mit Sprecherkennzeichnung`,
         content: [
-          `**Diariz ist ein selbst gehosteter Mehrbenutzer-Server für Meeting-Transkription, den Sie mit Docker selbst betreiben.** Er transkribiert mit WhisperX, kennzeichnet Sprecher mit pyannote und schreibt Protokolle und Chat-Antworten über jeden OpenAI-kompatiblen Modell-Endpunkt Ihrer Wahl, etwa einen lokalen Ollama-Server. Der Quellcode steht unter AGPL-3.0, und eine kommerzielle Lizenz wird angeboten.`,
+          `**Diariz ist ein selbst gehosteter Mehrbenutzer-Server für Meeting-Transkription, den Sie mit Docker selbst betreiben.** Er transkribiert mit WhisperX, kennzeichnet Sprecher mit pyannote und schreibt Protokolle und Chat-Antworten über jeden OpenAI-kompatiblen Modell-Endpunkt Ihrer Wahl, etwa einen lokalen Ollama-Server. Der Quellcode steht unter AGPL-3.0, und die [Website](https://diariz.app) bietet eine kommerzielle Lizenz an.`,
           `${factsLine('diariz', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine Desktop-App mit einem Klick wollen, denn die Einrichtung ist eine Docker-Compose-Installation, und der Hersteller nennt für den Transkriptions-Worker eine NVIDIA-Grafikkarte. Der Text der Zusammenfassung geht an den Modell-Endpunkt, den Sie einstellen; ein gehosteter Endpunkt würde ihn also erhalten.`,
+          `Verzichten Sie darauf, wenn Sie eine Desktop-App mit einem Klick wollen, denn die Einrichtung ist eine Docker-Compose-Installation, die [README](https://github.com/kenhayward/Diariz) nennt für den Transkriptions-Worker das NVIDIA Container Toolkit, und die [Website](https://diariz.app) sagt, es laufe auf GPU oder CPU. Der Text der Zusammenfassung geht an den Modell-Endpunkt, den Sie einstellen; ein gehosteter Endpunkt würde ihn also erhalten.`,
         ],
       },
       picksTable: {
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Aufnehmen, ohne es den Beteiligten zu sagen.** Eine App ohne Bot zeigt niemandem, dass sie aufnimmt; informieren Sie daher die Teilnehmenden und holen Sie die Einwilligung ein, wo das Gesetz sie verlangt. Diese Seite ist keine Rechtsberatung.`,
           `**Die Grenzen des kostenlosen Tarifs übersehen.** Meetily führt die Sprechererkennung in seiner kostenpflichtigen Pro-Stufe, und der kostenlose Tarif von Clearminutes begrenzt die KI-Zusammenfassungen pro Monat; lesen Sie die Rezension, bevor Sie sich für ein regelmäßiges Meeting darauf verlassen.`,
           `**Nach der längsten Plattformliste wählen.** Smartphone-Versionen können Betas oder Begleiter sein: Die iPhone-App von Yogurt ist eine öffentliche Beta, und die Smartphone-Apps von talat brauchen eine Lizenz. Prüfen Sie die Zeile der jeweiligen Empfehlung, bevor Sie um ein Smartphone herum planen.`,
-          `**Das Kleingedruckte zu Datenschutz und Updates überspringen.** Manche Apps nennen Online-Anteile: Die StenoAI-Dokumentation sagt, dass anonyme Nutzungsstatistik eingeschaltet startet, und die Datenschutzerklärung von talat nennt einen Diagnose-Ping. Prüfen Sie auch das Update-Datum, denn eine App ohne Update seit Monaten wird möglicherweise nicht mehr gepflegt.`,
+          `**Das Kleingedruckte zu Datenschutz und Updates überspringen.** Manche Apps nennen Online-Anteile: Die [Datenschutzerklärung von StenoAI](https://stenoai.co/privacy/) sagt, dass anonyme Nutzungsstatistik standardmäßig eingeschaltet ist, und die Datenschutzerklärung von talat nennt einen Diagnose-Ping. Prüfen Sie auch das Update-Datum, denn eine App ohne Update seit Monaten wird möglicherweise nicht mehr gepflegt.`,
         ],
       },
       faq: {
@@ -939,9 +939,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welche ist die beste lokale KI-App für Meeting-Notizen?`, a: `Für die meisten Menschen ist es Yogurt: kostenlos, MIT-lizenziert und für Mac, Windows und Linux verfügbar. Meetily und StenoAI schreiben Zusammenfassungen mit einem lokalen Ollama-Modell, Anarlog passt zu Menschen, die selbst mitschreiben, und talat ist die kostenpflichtige Option mit Einmalkauf; auf Smartphones nehmen Sie Clearminutes oder Viska, für einen gemeinsamen Server Diariz. Die richtige Wahl hängt vom Gerät ab und davon, ob Sie eine kostenlose oder eine kostenpflichtige App möchten.` },
-          { q: `Welche Apps für Meeting-Notizen treten dem Gespräch nicht als Bot bei?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat und Clearminutes nehmen laut ihren Herstellern auf Ihrem eigenen Gerät auf, ohne Bot im Gespräch. ${reviewLink('vexa', 'de')} ist das Gegenteil: Es schickt einen Bot in Google Meet, Microsoft Teams oder Zoom und wird von Ihnen selbst gehostet; laut Dokumentation nutzt der Schnellstart ein gehostetes Speech-to-Text-Token, sofern Sie ihn nicht auf einen eigenen Dienst richten.` },
+          { q: `Welche Apps für Meeting-Notizen treten dem Gespräch nicht als Bot bei?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat und Clearminutes nehmen laut ihren Herstellern auf Ihrem eigenen Gerät auf, ohne Bot im Gespräch. ${reviewLink('vexa', 'de')} ist das Gegenteil: Es schickt einen Bot in Google Meet, Microsoft Teams oder Zoom und wird von Ihnen selbst gehostet; laut [README](https://github.com/Vexa-ai/vexa) nutzt der Schnellstart ein gehostetes Speech-to-Text-Token, sofern Sie ihn nicht auf einen eigenen Dienst richten.` },
           { q: `Welche Apps für Meeting-Notizen laufen auf dem iPhone oder auf Android?`, a: `Clearminutes deckt iPhone und iPad mit Apps für Mac und Windows ab, und Viska deckt iPhone, iPad und Android ab. Yogurt hat eine iPhone-App in der öffentlichen Beta, und die Smartphone-Apps von talat brauchen eine Lizenz. Die Tabelle am Ende führt jede markierte App auf, die unter „Plattformen“ iOS oder Android nennt.` },
-          { q: `Welche dieser Apps für Meeting-Notizen sind kostenlos?`, a: `Yogurt und StenoAI sind als kostenlos eingetragen, und Diariz ist unter AGPL-3.0 kostenlos, mit angebotener kommerzieller Lizenz. Meetily, Anarlog und Clearminutes sind Freemium, mit kostenloser Edition bzw. kostenlosem Tarif und kostenpflichtiger Stufe. talat und Viska sind kostenpflichtig, und talat beginnt mit einer kostenlosen Testphase; lesen Sie in der jeweiligen Rezension nach, welche Grenzen es gibt.` },
+          { q: `Welche dieser Apps für Meeting-Notizen sind kostenlos?`, a: `Yogurt und StenoAI sind laut ihren Herstellern kostenlos und MIT-lizenziert, und Diariz lässt sich unter AGPL-3.0 kostenlos selbst hosten, mit angebotener kommerzieller Lizenz. Meetily, Anarlog und Clearminutes sind Freemium, mit kostenloser Edition bzw. kostenlosem Tarif und kostenpflichtiger Stufe. talat und Viska sind kostenpflichtig, und talat beginnt mit einer kostenlosen Testphase; lesen Sie in der jeweiligen Rezension nach, welche Grenzen es gibt.` },
           { q: `Brauchen lokale Apps für Meeting-Notizen Internet?`, a: `Meist einmal: Lokale Apps laden beim ersten Start Sprach- und Zusammenfassungsmodelle herunter, danach können die Hauptschritte laut Herstellern ohne Verbindung laufen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App wie Anarlog kann Audio oder Text an einen Anbieter Ihrer Wahl senden. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das Netzwerk aus und nehmen Sie ein kurzes Test-Meeting auf.` },
           { q: `Muss ich den Beteiligten sagen, dass ich aufnehme?`, a: `Oft ja, aber das hängt davon ab, wo Sie und die Teilnehmenden sich befinden: Die Regeln für das Aufzeichnen von Gesprächen unterscheiden sich je nach Land, und manche verlangen die Zustimmung aller. Eine App ohne Bot zeigt niemandem, dass sie aufnimmt; informieren Sie daher die Teilnehmenden und holen Sie die Einwilligung ein, wo das Gesetz sie verlangt. PromptQuorum gibt keine Rechtsberatung; prüfen Sie die für Sie geltenden Regeln.` },
           { q: `Was ist der Unterschied zwischen Meeting-Notizen, Diktat und Speech-to-Text?`, a: `Eine Meeting-App nimmt ein Gespräch oder einen Raum auf und liefert ein Transkript samt Zusammenfassung, Notizen oder Aufgaben. Diktat tippt das Gesagte beim Sprechen in eine andere App, und Speech-to-Text verwandelt eine vorhandene Aufnahme in ein Transkript. Viele Apps können mehr als eines; für diese Aufgaben sehen Sie in die [Diktier-Liste](/de/power-local-llm/best-offline-dictation-apps) und die [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps).` },
@@ -1025,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pour la plupart des gens, installez Yogurt : il est gratuit, sous licence MIT et, d’après son éditeur, enregistre, transcrit et résume vos réunions sur votre Mac, votre PC Windows ou votre ordinateur Linux, sans bot dans l’appel.** Sur iPhone, choisissez Clearminutes, sur Android Viska, pour une application payante Mac ou Windows avec option d’achat unique talat, et pour un serveur partagé Diariz. Cette liste concerne les notes de réunion ; pour dicter par la voix, voir la [liste des applications de dictée](/fr/power-local-llm/best-offline-dictation-apps), et pour de simples enregistrements la [liste de transcription audio](/fr/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**Pour la plupart des gens, installez Yogurt : il est gratuit, sous licence MIT et, d’après son éditeur, enregistre, transcrit et résume vos réunions sur votre Mac, votre PC Windows ou votre ordinateur Linux, sans bot dans l’appel.** Sur iPhone, choisissez Clearminutes, sur Android Viska, pour un serveur Diariz.`,
     quickAnswerTop: {
       fr: {
         question: `Quelle est la meilleure application d’IA locale pour les notes de réunion ?`,
@@ -1093,72 +1093,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yogurt',
         title: `${toolOf('yogurt').name}: Application gratuite et polyvalente pour Mac, Windows et Linux`,
         content: [
-          `**Yogurt est une application gratuite de notes de réunion, sous licence MIT, qui enregistre votre micro et le son diffusé par votre ordinateur, sans bot dans l’appel.** D’après son éditeur, elle transcrit avec Parakeet ou Whisper et rédige les résumés avec un modèle local à poids ouverts, et son README indique qu’aucun compte n’est nécessaire. Elle fonctionne sur Mac, Windows et Linux, et une application iPhone est en bêta publique.`,
+          `**Yogurt est une application gratuite de notes de réunion, sous licence MIT, qui enregistre votre micro et le son diffusé par votre ordinateur, sans bot dans l’appel.** D’après son éditeur, elle transcrit avec Parakeet ou Whisper et rédige les résumés avec un modèle local à poids ouverts, et son [README](https://github.com/FrigadeHQ/yogurt) indique qu’aucun compte n’est nécessaire. Elle fonctionne sur Mac, Windows et Linux, et, d’après le [site de l’éditeur](https://yogurt.so), l’application iPhone est en bêta publique.`,
           `${factsLine('yogurt', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si votre ordinateur a moins de 8 Go de mémoire, minimum indiqué dans son README, ou si vous voulez une application iPhone aboutie, car cette version est une bêta publique. Son accès facultatif pour les applications d’IA est désactivé par défaut ; d’après le README, il n’y a pas de jeton par application, donc toute application exécutée sous votre compte peut lire tant que l’accès est activé.`,
+          `Passez votre chemin si votre ordinateur a moins de 8 Go de mémoire, minimum indiqué dans son README, ou si vous voulez une application iPhone aboutie, car cette version est une bêta publique. Son accès facultatif pour les applications d’IA est désactivé par défaut ; d’après le [README](https://github.com/FrigadeHQ/yogurt), il n’y a pas de jeton par application, donc toute application exécutée sous votre compte peut lire tant que l’accès est activé.`,
         ],
       },
       pick_meetily: {
         id: 'pick-meetily',
         title: `${toolOf('meetily').name}: Application open source avec résumés locaux via Ollama`,
         content: [
-          `**Meetily est un assistant de réunion sous licence MIT pour Windows, les Mac Apple Silicon et Linux x86_64, qui capte le son du système sans bot de réunion.** Il transcrit avec Whisper ou Parakeet et rédige par défaut le résumé avec un modèle local via Ollama ; les fournisseurs cloud sont un remplacement facultatif pour cette étape.`,
+          `**Meetily est un assistant de réunion sous licence MIT pour Windows, les Mac Apple Silicon et Linux, qui capte le son du système sans bot de réunion.** Il transcrit avec Whisper ou Parakeet et, d’après son [README](https://github.com/Zackriya-Solutions/meetily), rédige le résumé avec un modèle local via Ollama ; les fournisseurs cloud sont une alternative facultative pour cette étape.`,
           `${factsLine('meetily', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez l’identification des locuteurs sans payer, car l’éditeur la place dans le niveau Pro payant. Le chemin de résumé par défaut suppose aussi qu’Ollama soit installé, et la version Mac ne concerne que l’Apple Silicon.`,
+          `Passez votre chemin si vous voulez l’identification des locuteurs sans payer, car le [site de l’éditeur](https://meetily.ai) la place dans le niveau Pro payant. Le chemin de résumé recommandé suppose aussi qu’Ollama soit installé, et la version Mac ne concerne que l’Apple Silicon.`,
         ],
       },
       pick_stenoai: {
         id: 'pick-stenoai',
         title: `${toolOf('stenoai').name}: Application gratuite pour Mac Apple Silicon avec résumés locaux`,
         content: [
-          `**StenoAI est une application de notes gratuite, sous licence MIT, pour les Mac Apple Silicon : elle enregistre le micro et le son du système, transcrit avec Parakeet ou Whisper et rédige le résumé avec un modèle Ollama local.** Aucun bot ne rejoint l’appel, et l’éditeur indique que ces étapes s’exécutent sur le Mac dans la configuration par défaut. Des versions alpha existent pour Windows et Linux.`,
+          `**StenoAI est une application de notes gratuite, sous licence MIT, pour les Mac Apple Silicon : elle enregistre le micro et le son du système, transcrit avec Parakeet ou Whisper et rédige le résumé avec un modèle Ollama local.** Aucun bot ne rejoint l’appel, et, d’après son [README](https://github.com/ruzin/stenoai), ces étapes s’exécutent sur le Mac dans la configuration par défaut. Des versions alpha existent pour Windows et Linux.`,
           `${factsLine('stenoai', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous utilisez Windows ou Linux et voulez une application aboutie, car ces versions sont en alpha, ou si vous avez un Mac Intel, que les versions actuelles ne prennent pas en charge. D’après la documentation, les statistiques d’usage anonymes sont activées tant que vous ne les désactivez pas dans les réglages.`,
+          `Passez votre chemin si vous utilisez Windows ou Linux et voulez une application aboutie, car ces versions sont en alpha, ou si vous avez un Mac Intel, que les versions actuelles ne prennent pas en charge. D’après la [politique de confidentialité](https://stenoai.co/privacy/), les statistiques d’usage anonymes sont activées par défaut et peuvent être désactivées dans les réglages.`,
         ],
       },
       pick_anarlog: {
         id: 'pick-anarlog',
         title: `${toolOf('anarlog').name}: Bloc-notes open source avec choix local ou cloud pour chaque étape`,
         content: [
-          `**Anarlog est un bloc-notes de réunion open source, anciennement Hyprnote : vous tapez vos notes pendant l’appel, il enregistre le son de votre ordinateur sans rejoindre l’appel comme bot, puis rédige un résumé modifiable.** D’après son README, la transcription et les résumés peuvent chacun s’exécuter sur votre appareil, chez un fournisseur de votre choix ou via Anarlog Cloud en option, et les notes et transcriptions sont conservées dans une base locale.`,
+          `**Anarlog est un bloc-notes de réunion open source, anciennement Hyprnote : vous tapez vos notes pendant l’appel, il enregistre le son de votre ordinateur sans rejoindre l’appel comme bot, puis rédige un résumé modifiable.** D’après son [README](https://github.com/fastrepl/anarlog), la transcription et les résumés peuvent chacun s’exécuter sur votre appareil, chez un fournisseur de votre choix ou via Anarlog Cloud en option, et les notes et transcriptions sont conservées dans une base locale.`,
           `${factsLine('anarlog', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez chaque étape sur votre propre ordinateur sans vérifier les réglages : sa fiche la classe comme Hybride, et la transcription locale en direct concerne les Mac Apple Silicon pris en charge. Les versions Windows et Linux sont signalées comme bêta.`,
+          `Passez votre chemin si vous voulez chaque étape sur votre propre ordinateur sans vérifier les réglages : d’après son [README](https://github.com/fastrepl/anarlog), vous choisissez pour la transcription entre des modèles sur l’appareil, un serveur local, votre propre clé d’API ou Anarlog Cloud en option, et la transcription locale en direct exige un Mac Apple Silicon pris en charge. Les versions Windows et Linux sont signalées comme bêta.`,
         ],
       },
       pick_talat: {
         id: 'pick-talat',
         title: `${toolOf('talat').name}: Application payante sans bot pour Mac et Windows, avec option d’achat unique`,
         content: [
-          `**talat enregistre les deux côtés d’un appel sur un Mac ou un PC Windows sans bot et, d’après son éditeur, transcrit, identifie les locuteurs et rédige les résumés sur le même ordinateur.** Elle commence par un essai gratuit, puis demande une licence, sous forme d’abonnement ou d’achat unique.`,
+          `**talat enregistre les deux côtés d’un appel sur un Mac ou un PC Windows sans bot et, d’après son [site](https://talat.app), transcrit, identifie les locuteurs et rédige les résumés sur le même ordinateur.** Elle commence par un essai gratuit, puis demande une licence, sous forme d’abonnement ou d’achat unique.`,
           `${factsLine('talat', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application gratuite ou open source : elle est propriétaire et payante après l’essai, et l’application Mac exige un Apple Silicon. Sa politique de confidentialité mentionne un ping de diagnostic et trois fonctions facultatives, un modèle cloud pour les résumés, la synchronisation et l’accès MCP à distance, qui peuvent envoyer des données hors de l’appareil.`,
+          `Passez votre chemin si vous voulez une application gratuite ou du code ouvert : le [site](https://talat.app) la propose en abonnement ou en achat unique après un essai gratuit et n’indique aucune licence open source, et l’application Mac exige un Apple Silicon. Sa [politique de confidentialité](https://talat.app/privacy) mentionne un ping de diagnostic et trois fonctions facultatives, désactivées tant que vous ne les activez pas, un modèle cloud pour les résumés, la synchronisation et l’accès MCP à distance, qui peuvent envoyer des données hors de l’appareil.`,
         ],
       },
       pick_clearminutes: {
         id: 'pick-clearminutes',
         title: `${toolOf('clearminutes').name}: Enregistreur pour iPhone et iPad avec applications Mac et Windows`,
         content: [
-          `**Clearminutes est un enregistreur de réunions pour iPhone et iPad, avec des applications Mac et Windows, et, d’après son éditeur, il transcrit et résume sur l’appareil, sans bot dans l’appel.** La formule gratuite offre une transcription illimitée et plafonne chaque mois les résumés par IA, tandis que Pro est un abonnement et que le site indique aussi un achat unique pour le bureau.`,
+          `**Clearminutes est un enregistreur de réunions pour iPhone et iPad, avec des applications Mac et Windows, et, d’après son [site](https://clearminutes.app), il transcrit et résume sur l’appareil, sans bot dans l’appel.** La formule gratuite offre une transcription illimitée et plafonne chaque mois les résumés par IA, tandis que Pro est un abonnement et que le site indique aussi un achat unique pour le bureau.`,
           `${factsLine('clearminutes', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez de l’open source ou une application Linux, car elle est propriétaire et Linux n’est annoncé que comme « bientôt ». Si vous comptez chaque jour sur les résumés par IA, vous atteindrez le plafond de la formule gratuite et aurez besoin de Pro.`,
+          `Passez votre chemin si vous voulez de l’open source ou une application Linux, car le [site](https://clearminutes.app) n’indique aucune licence open source et n’annonce Linux que comme « bientôt ». Si vous comptez chaque jour sur les résumés par IA, vous atteindrez le plafond de la formule gratuite et aurez besoin de Pro.`,
         ],
       },
       pick_viska: {
         id: 'pick-viska',
         title: `${toolOf('viska').name}: Application payante iPhone et Android à prix unique`,
         content: [
-          `**Viska est une application payante de notes vocales et de transcription de réunions pour iPhone, iPad et Android qui, d’après son éditeur, transcrit avec Whisper et répond aux questions sur la transcription avec un modèle de langage local sur le téléphone.** Il s’agit d’un achat unique sans abonnement, les modèles sont téléchargés une fois, et l’éditeur indique qu’elle fonctionne ensuite hors ligne.`,
+          `**Viska est une application payante de notes vocales et de transcription de réunions pour iPhone, iPad et Android qui, d’après son [site](https://viskalocal.com), transcrit avec Whisper et répond aux questions sur la transcription avec un modèle de langage local sur le téléphone.** Il s’agit d’un achat unique sans abonnement, les modèles sont téléchargés une fois, et l’éditeur indique qu’elle fonctionne ensuite hors ligne.`,
           `${factsLine('viska', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application pour ordinateur ou un essai gratuit, car sa fiche ne liste que des téléphones et l’éditeur n’indique aucun essai. Il conseille un iPhone 14 ou plus récent, ou un téléphone Android avec au moins 8 Go de RAM, et juge l’édition Android plus lente.`,
+          `Passez votre chemin si vous voulez une application pour ordinateur ou un essai gratuit, car le [site](https://viskalocal.com) ne liste que des applications pour téléphone et indique qu’il n’y a pas d’essai. L’éditeur conseille un iPhone 14 ou plus récent, ou un téléphone Android avec au moins 8 Go de RAM, et juge l’édition Android plus lente.`,
         ],
       },
       pick_diariz: {
         id: 'pick-diariz',
         title: `${toolOf('diariz').name}: Serveur auto-hébergé pour équipes avec étiquettes de locuteurs`,
         content: [
-          `**Diariz est un serveur multi-utilisateurs de transcription de réunions, auto-hébergé, que vous exploitez vous-même avec Docker.** Il transcrit avec WhisperX, identifie les locuteurs avec pyannote et rédige comptes rendus et réponses de chat via n’importe quel point d’accès de modèle compatible OpenAI que vous configurez, par exemple un serveur Ollama local. Son code source est sous AGPL-3.0, et une licence commerciale est proposée.`,
+          `**Diariz est un serveur multi-utilisateurs de transcription de réunions, auto-hébergé, que vous exploitez vous-même avec Docker.** Il transcrit avec WhisperX, identifie les locuteurs avec pyannote et rédige comptes rendus et réponses de chat via n’importe quel point d’accès de modèle compatible OpenAI que vous configurez, par exemple un serveur Ollama local. Son code source est sous AGPL-3.0, et le [site](https://diariz.app) propose une licence commerciale.`,
           `${factsLine('diariz', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application de bureau en un clic, car l’installation passe par Docker Compose et l’éditeur indique une carte graphique NVIDIA pour le worker de transcription. Le texte du résumé part vers le point d’accès de modèle que vous configurez ; un point d’accès hébergé le recevrait donc.`,
+          `Passez votre chemin si vous voulez une application de bureau en un clic, car l’installation passe par Docker Compose, le [README](https://github.com/kenhayward/Diariz) indique le NVIDIA Container Toolkit pour le worker de transcription et le [site](https://diariz.app) annonce un fonctionnement sur GPU ou CPU. Le texte du résumé part vers le point d’accès de modèle que vous configurez ; un point d’accès hébergé le recevrait donc.`,
         ],
       },
       picksTable: {
@@ -1202,7 +1202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Enregistrer sans prévenir les participants.** Une application sans bot ne montre à personne qu’elle enregistre : informez donc les participants et recueillez leur consentement là où la loi l’exige. Cette page ne constitue pas un conseil juridique.`,
           `**Ignorer les limites de la formule gratuite.** Meetily place l’identification des locuteurs dans son niveau Pro payant, et la formule gratuite de Clearminutes plafonne chaque mois les résumés par IA ; lisez l’avis avant de vous y fier pour une réunion régulière.`,
           `**Choisir selon la plus longue liste de plateformes.** Les versions pour téléphone peuvent être des bêtas ou des applications compagnons : l’application iPhone de Yogurt est une bêta publique, et celles de talat pour téléphone exigent une licence. Vérifiez la ligne de chaque choix avant de bâtir votre organisation autour d’un téléphone.`,
-          `**Négliger les petites lignes sur la confidentialité et les mises à jour.** Certaines applications mentionnent des parties en ligne : la documentation de StenoAI indique que les statistiques d’usage anonymes sont activées au départ, et la politique de confidentialité de talat mentionne un ping de diagnostic. Vérifiez aussi la date de mise à jour, car une application sans mise à jour depuis des mois n’est peut-être plus maintenue.`,
+          `**Négliger les petites lignes sur la confidentialité et les mises à jour.** Certaines applications mentionnent des parties en ligne : la [politique de confidentialité de StenoAI](https://stenoai.co/privacy/) indique que les statistiques d’usage anonymes sont activées par défaut, et la politique de confidentialité de talat mentionne un ping de diagnostic. Vérifiez aussi la date de mise à jour, car une application sans mise à jour depuis des mois n’est peut-être plus maintenue.`,
         ],
       },
       faq: {
@@ -1210,9 +1210,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quelle est la meilleure application d’IA locale pour les notes de réunion ?`, a: `Pour la plupart des gens, Yogurt : elle est gratuite, sous licence MIT et fonctionne sur Mac, Windows et Linux. Meetily et StenoAI rédigent les résumés avec un modèle Ollama local, Anarlog convient à ceux qui prennent leurs propres notes et talat est l’option payante avec achat unique ; sur téléphone, choisissez Clearminutes ou Viska, et pour un serveur partagé Diariz. Le bon choix dépend de votre appareil et du fait que vous souhaitiez une application gratuite ou payante.` },
-          { q: `Quelles applications de notes de réunion ne rejoignent pas l’appel comme un bot ?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat et Clearminutes enregistrent sur votre propre appareil, sans bot dans l’appel, d’après leurs éditeurs. ${reviewLink('vexa', 'fr')} fait l’inverse : il envoie un bot dans Google Meet, Microsoft Teams ou Zoom et vous l’hébergez vous-même ; d’après sa documentation, le démarrage rapide utilise un jeton de transcription hébergé, sauf si vous le pointez vers votre propre service.` },
+          { q: `Quelles applications de notes de réunion ne rejoignent pas l’appel comme un bot ?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat et Clearminutes enregistrent sur votre propre appareil, sans bot dans l’appel, d’après leurs éditeurs. ${reviewLink('vexa', 'fr')} fait l’inverse : il envoie un bot dans Google Meet, Microsoft Teams ou Zoom et vous l’hébergez vous-même ; d’après son [README](https://github.com/Vexa-ai/vexa), le démarrage rapide utilise un jeton de transcription hébergé, sauf si vous le pointez vers votre propre service.` },
           { q: `Quelles applications de notes de réunion fonctionnent sur iPhone ou sur un téléphone Android ?`, a: `Clearminutes couvre l’iPhone et l’iPad avec des applications Mac et Windows, et Viska couvre l’iPhone, l’iPad et Android. Yogurt propose une application iPhone en bêta publique, et celles de talat pour téléphone exigent une licence. Le tableau final recense toutes les applications étiquetées qui affichent iOS ou Android sous Plateformes.` },
-          { q: `Lesquelles de ces applications de notes de réunion sont gratuites ?`, a: `Yogurt et StenoAI sont indiquées comme gratuites, et Diariz est gratuit sous AGPL-3.0, avec une licence commerciale proposée. Meetily, Anarlog et Clearminutes sont freemium, avec une édition ou une formule gratuite et un niveau payant. talat et Viska sont payantes, et talat commence par un essai gratuit ; consultez chaque avis pour connaître les limites.` },
+          { q: `Lesquelles de ces applications de notes de réunion sont gratuites ?`, a: `Yogurt et StenoAI sont gratuites et sous licence MIT d’après leurs éditeurs, et Diariz est gratuit à auto-héberger sous AGPL-3.0, avec une licence commerciale proposée. Meetily, Anarlog et Clearminutes sont freemium, avec une édition ou une formule gratuite et un niveau payant. talat et Viska sont payantes, et talat commence par un essai gratuit ; consultez chaque avis pour connaître les limites.` },
           { q: `Les applications locales de notes de réunion ont-elles besoin d’internet ?`, a: `Généralement une fois : les applications locales téléchargent des modèles de voix et de résumé au premier lancement, puis les étapes principales peuvent fonctionner sans connexion, d’après les éditeurs. La colonne Exécution indique Local ou Hybride, et une application hybride comme Anarlog peut envoyer de l’audio ou du texte à un fournisseur de votre choix. Pour vérifier votre propre installation, coupez le réseau après le téléchargement et enregistrez une courte réunion d’essai.` },
           { q: `Dois-je prévenir les gens que j’enregistre ?`, a: `Souvent, mais cela dépend de l’endroit où vous et les participants vous trouvez : les règles sur l’enregistrement des appels diffèrent selon les pays, et certaines exigent l’accord de tous. Une application sans bot ne montre à personne qu’elle enregistre : informez donc les participants et recueillez leur consentement là où la loi l’exige. PromptQuorum ne donne pas de conseil juridique ; vérifiez les règles qui s’appliquent à vous.` },
           { q: `Quelle est la différence entre notes de réunion, dictée et transcription audio ?`, a: `Une application de notes de réunion enregistre un appel ou une salle et renvoie une transcription accompagnée d’un résumé, de notes ou d’actions à mener. La dictée saisit ce que vous dites dans une autre application au fur et à mesure, et la transcription audio transforme un enregistrement existant en texte. Beaucoup d’applications font plusieurs de ces tâches ; voir la [liste des applications de dictée](/fr/power-local-llm/best-offline-dictation-apps) et la [liste de transcription audio](/fr/power-local-llm/best-offline-speech-to-text-apps).` },
@@ -1296,7 +1296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**ほとんどの方には Yogurt をおすすめします。無料でMITライセンスであり、開発元によれば、Mac、Windows、Linuxのパソコン上で会議を録音・文字起こし・要約し、通話にボットが参加することもありません。** iPhoneでは Clearminutes、Androidでは Viska、買い切りの選択肢があるMac・Windows向け有料アプリなら talat、共有サーバーなら Diariz を選んでください。このリストは議事録・会議メモ向けです。音声入力は[音声入力アプリのリスト](/ja/power-local-llm/best-offline-dictation-apps)、単なる録音の文字起こしは[音声文字起こしアプリのリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。`,
+    leadAnswerBlock: `**ほとんどの方には Yogurt をおすすめします。無料でMITライセンスであり、開発元によれば、Mac、Windows、Linuxのパソコン上で会議を録音・文字起こし・要約し、通話にボットが参加することもありません。** iPhoneでは Clearminutes、Androidでは Viska、共有サーバーなら Diariz を選んでください。`,
     quickAnswerTop: {
       ja: {
         question: `議事録に向いている最も良いローカルAIアプリはどれですか。`,
@@ -1364,72 +1364,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yogurt',
         title: `${toolOf('yogurt').name}: Mac・Windows・Linuxで使える無料の万能アプリ`,
         content: [
-          `**Yogurt は無料でMITライセンスの議事録アプリで、マイクとパソコンから流れる音を録音し、通話にボットは参加しません。** 開発元によれば、ParakeetまたはWhisperで文字起こしし、ローカルのオープンウェイトモデルで要約を作成します。READMEにはアカウント不要とあります。Mac、Windows、Linuxで動作し、iPhoneアプリは公開ベータです。`,
+          `**Yogurt は無料でMITライセンスの議事録アプリで、マイクとパソコンから流れる音を録音し、通話にボットは参加しません。** 開発元によれば、ParakeetまたはWhisperで文字起こしし、ローカルのオープンウェイトモデルで要約を作成します。[README](https://github.com/FrigadeHQ/yogurt)にはアカウント不要とあります。Mac、Windows、Linuxで動作し、開発元の[サイト](https://yogurt.so)によれば、iPhoneアプリは公開ベータです。`,
           `${factsLine('yogurt', 'ja', LABELS.ja)}`,
-          `パソコンのメモリが8 GB未満の場合（READMEが最低条件として挙げています）や、完成したiPhoneアプリが必要な場合は向きません。iPhone版は公開ベータです。AIアプリ向けの任意のアクセス機能は初期状態でオフで、READMEによればアプリごとのトークンはなく、アクセスがオンの間はお使いのアカウントで動作するどのアプリでも読み取れます。`,
+          `パソコンのメモリが8 GB未満の場合（READMEが最低条件として挙げています）や、完成したiPhoneアプリが必要な場合は向きません。iPhone版は公開ベータです。AIアプリ向けの任意のアクセス機能は初期状態でオフで、[README](https://github.com/FrigadeHQ/yogurt)によればアプリごとのトークンはなく、アクセスがオンの間はお使いのアカウントで動作するどのアプリでも読み取れます。`,
         ],
       },
       pick_meetily: {
         id: 'pick-meetily',
         title: `${toolOf('meetily').name}: Ollamaでローカル要約を行うオープンソースアプリ`,
         content: [
-          `**Meetily はMITライセンスの会議アシスタントで、Windows、Apple Silicon搭載Mac、x86_64のLinuxに対応し、会議ボットなしでシステム音声を取得します。** WhisperまたはParakeetで文字起こしし、要約はデフォルトでOllama経由のローカルモデルが作成します。クラウドのプロバイダーは、この要約の手順を置き換える任意の選択肢です。`,
+          `**Meetily はMITライセンスの会議アシスタントで、Windows、Apple Silicon搭載Mac、Linuxに対応し、会議ボットなしでシステム音声を取得します。** WhisperまたはParakeetで文字起こしし、[README](https://github.com/Zackriya-Solutions/meetily)によれば、要約はOllama経由のローカルモデルが作成します。クラウドのプロバイダーは、この要約の手順の任意の代替手段です。`,
           `${factsLine('meetily', 'ja', LABELS.ja)}`,
-          `話者の識別を無料で使いたい場合は向きません。開発元は有料のProプランの機能として挙げています。デフォルトの要約にはOllamaのインストールが必要で、Mac版はApple Silicon専用です。`,
+          `話者の識別を無料で使いたい場合は向きません。開発元の[サイト](https://meetily.ai)は有料のProプランの機能として挙げています。推奨される要約の方法にはOllamaのインストールが必要で、Mac版はApple Silicon専用です。`,
         ],
       },
       pick_stenoai: {
         id: 'pick-stenoai',
         title: `${toolOf('stenoai').name}: ローカル要約に対応するApple Silicon搭載Mac向けの無料アプリ`,
         content: [
-          `**StenoAI はApple Silicon搭載Mac向けの無料でMITライセンスのメモアプリで、マイクとシステム音声を録音し、ParakeetまたはWhisperで文字起こしして、ローカルのOllamaモデルで要約を作成します。** 通話にボットは参加せず、開発元によれば、デフォルト設定ではこれらの処理はMac上で行われます。WindowsとLinux向けにはアルファ版があります。`,
+          `**StenoAI はApple Silicon搭載Mac向けの無料でMITライセンスのメモアプリで、マイクとシステム音声を録音し、ParakeetまたはWhisperで文字起こしして、ローカルのOllamaモデルで要約を作成します。** 通話にボットは参加せず、[README](https://github.com/ruzin/stenoai)によれば、デフォルト設定ではこれらの処理はMac上で行われます。WindowsとLinux向けにはアルファ版があります。`,
           `${factsLine('stenoai', 'ja', LABELS.ja)}`,
-          `WindowsやLinuxで完成したアプリが必要な場合は向きません。これらはアルファ版です。現行バージョンが対応していないIntel Macも対象外です。ドキュメントによれば、匿名の利用状況の収集は、設定でオフにするまで有効です。`,
+          `WindowsやLinuxで完成したアプリが必要な場合は向きません。これらはアルファ版です。現行バージョンが対応していないIntel Macも対象外です。[プライバシーポリシー](https://stenoai.co/privacy/)によれば、匿名の利用状況の収集は初期状態で有効で、設定でオフにできます。`,
         ],
       },
       pick_anarlog: {
         id: 'pick-anarlog',
         title: `${toolOf('anarlog').name}: 手順ごとにローカルかクラウドを選べるオープンソースのノートパッド`,
         content: [
-          `**Anarlog は旧名 Hyprnote のオープンソースの会議用ノートパッドです。通話中に自分でメモを入力すると、ボットとして参加せずにパソコンの音声を録音し、あとで編集できる要約を作成します。** READMEによれば、文字起こしと要約はそれぞれ、自分の端末、選んだプロバイダー、または任意の Anarlog Cloud のいずれかで実行でき、メモと文字起こしはローカルのデータベースに保存されます。`,
+          `**Anarlog は旧名 Hyprnote のオープンソースの会議用ノートパッドです。通話中に自分でメモを入力すると、ボットとして参加せずにパソコンの音声を録音し、あとで編集できる要約を作成します。** [README](https://github.com/fastrepl/anarlog)によれば、文字起こしと要約はそれぞれ、自分の端末、選んだプロバイダー、または任意の Anarlog Cloud のいずれかで実行でき、メモと文字起こしはローカルのデータベースに保存されます。`,
           `${factsLine('anarlog', 'ja', LABELS.ja)}`,
-          `すべての手順を設定の確認なしで自分のパソコン内に収めたい場合は向きません。記録上はハイブリッドで、ローカルのライブ文字起こしは対応するApple Silicon搭載Mac向けです。WindowsとLinuxのビルドはベータとされています。`,
+          `すべての手順を設定の確認なしで自分のパソコン内に収めたい場合は向きません。[README](https://github.com/fastrepl/anarlog)によれば、文字起こしは端末上のモデル、ローカルサーバー、自分のAPIキー、任意の Anarlog Cloud から選べ、ローカルのライブ文字起こしには対応するApple Silicon搭載Macが必要です。WindowsとLinuxのビルドはベータとされています。`,
         ],
       },
       pick_talat: {
         id: 'pick-talat',
         title: `${toolOf('talat').name}: 買い切りの選択肢があるMac・Windows向けのボットなし有料アプリ`,
         content: [
-          `**talat はMacまたはWindowsパソコンで通話の双方の音声をボットなしで録音し、開発元によれば、同じパソコン上で文字起こし、話者ラベルの付与、要約を行います。** 無料のお試し期間から始まり、その後はライセンスが必要です。ライセンスはサブスクリプションか買い切りです。`,
+          `**talat はMacまたはWindowsパソコンで通話の双方の音声をボットなしで録音し、開発元の[サイト](https://talat.app)によれば、同じパソコン上で文字起こし、話者ラベルの付与、要約を行います。** 無料のお試し期間から始まり、その後はライセンスが必要です。ライセンスはサブスクリプションか買い切りです。`,
           `${factsLine('talat', 'ja', LABELS.ja)}`,
-          `無料やオープンソースのアプリを求める場合は向きません。クローズドソースで、お試し期間のあとは有料です。Mac版にはApple Siliconが必要です。プライバシーポリシーには、診断用のpingと、データが端末の外に出る可能性のある3つの任意機能（要約用のクラウドモデル、同期、リモートMCPアクセス）が記載されています。`,
+          `無料のアプリやオープンソースのコードを求める場合は向きません。[サイト](https://talat.app)では無料のお試しのあと、サブスクリプションまたは買い切りで提供され、オープンソースライセンスの記載はありません。Mac版にはApple Siliconが必要です。[プライバシーポリシー](https://talat.app/privacy)には、診断用のpingと、有効にするまでオフで、データが端末の外に出る可能性のある3つの任意機能（要約用のクラウドモデル、同期、リモートMCPアクセス）が記載されています。`,
         ],
       },
       pick_clearminutes: {
         id: 'pick-clearminutes',
         title: `${toolOf('clearminutes').name}: MacとWindowsのアプリも備えたiPhone・iPad向けレコーダー`,
         content: [
-          `**Clearminutes はiPhoneとiPad向けの会議レコーダーで、MacとWindows向けのアプリもあり、開発元によれば、端末上で文字起こしと要約を行い、通話にボットは参加しません。** 無料プランは文字起こしが無制限で、AI要約には月ごとの上限があります。Proはサブスクリプションで、公式サイトにはデスクトップ向けの買い切りも掲載されています。`,
+          `**Clearminutes はiPhoneとiPad向けの会議レコーダーで、MacとWindows向けのアプリもあり、開発元の[サイト](https://clearminutes.app)によれば、端末上で文字起こしと要約を行い、通話にボットは参加しません。** 無料プランは文字起こしが無制限で、AI要約には月ごとの上限があります。Proはサブスクリプションで、公式サイトにはデスクトップ向けの買い切りも掲載されています。`,
           `${factsLine('clearminutes', 'ja', LABELS.ja)}`,
-          `オープンソースやLinux版を求める場合は向きません。クローズドソースで、Linuxは「近日公開」とされているだけです。AI要約を毎日使う場合は無料プランの上限に達するため、Proが必要になります。`,
+          `オープンソースやLinux版を求める場合は向きません。[サイト](https://clearminutes.app)にオープンソースライセンスの記載はなく、Linuxは「近日公開」とされているだけです。AI要約を毎日使う場合は無料プランの上限に達するため、Proが必要になります。`,
         ],
       },
       pick_viska: {
         id: 'pick-viska',
         title: `${toolOf('viska').name}: 買い切り価格のiPhone・Android向け有料アプリ`,
         content: [
-          `**Viska はiPhone、iPad、Android向けの有料の音声メモ・会議文字起こしアプリで、開発元によれば、Whisperで文字起こしし、文字起こしへの質問にはスマホ上のローカル言語モデルが答えます。** サブスクリプションのない買い切りで、モデルは一度ダウンロードするだけで、その後はオフラインで動作すると開発元は説明しています。`,
+          `**Viska はiPhone、iPad、Android向けの有料の音声メモ・会議文字起こしアプリで、開発元の[サイト](https://viskalocal.com)によれば、Whisperで文字起こしし、文字起こしへの質問にはスマホ上のローカル言語モデルが答えます。** サブスクリプションのない買い切りで、モデルは一度ダウンロードするだけで、その後はオフラインで動作すると開発元は説明しています。`,
           `${factsLine('viska', 'ja', LABELS.ja)}`,
-          `パソコン用アプリや無料のお試しを求める場合は向きません。記録上はスマホのみで、開発元は無料のお試しを挙げていません。開発元はiPhone 14以降、またはRAM 8 GB以上のAndroid端末を推奨し、Android版は動作が遅いとしています。`,
+          `パソコン用アプリや無料のお試しを求める場合は向きません。[サイト](https://viskalocal.com)にはスマホ向けアプリしか掲載されておらず、無料のお試しはないと明記されています。開発元はiPhone 14以降、またはRAM 8 GB以上のAndroid端末を推奨し、Android版は動作が遅いとしています。`,
         ],
       },
       pick_diariz: {
         id: 'pick-diariz',
         title: `${toolOf('diariz').name}: 話者ラベル付きでチームが使えるセルフホストのサーバー`,
         content: [
-          `**Diariz は、Dockerで自分で運用するセルフホスト型のマルチユーザー会議文字起こしサーバーです。** WhisperXで文字起こしし、pyannoteで話者にラベルを付け、議事録やチャットの回答は、設定した任意のOpenAI互換モデルのエンドポイント（ローカルのOllamaサーバーなど）で作成します。ソースコードはAGPL-3.0で、商用ライセンスも提供されています。`,
+          `**Diariz は、Dockerで自分で運用するセルフホスト型のマルチユーザー会議文字起こしサーバーです。** WhisperXで文字起こしし、pyannoteで話者にラベルを付け、議事録やチャットの回答は、設定した任意のOpenAI互換モデルのエンドポイント（ローカルのOllamaサーバーなど）で作成します。ソースコードはAGPL-3.0で、[サイト](https://diariz.app)では商用ライセンスも提供されています。`,
           `${factsLine('diariz', 'ja', LABELS.ja)}`,
-          `ワンクリックで使えるデスクトップアプリを求める場合は向きません。セットアップはDocker Composeによるインストールで、開発元は文字起こしのワーカーにNVIDIAのグラフィックカードを挙げています。要約のテキストは設定したモデルのエンドポイントに送られるため、ホスト型のエンドポイントなら、そこに届きます。`,
+          `ワンクリックで使えるデスクトップアプリを求める場合は向きません。セットアップはDocker Composeによるインストールで、[README](https://github.com/kenhayward/Diariz)は文字起こしのワーカーにNVIDIA Container Toolkitを挙げ、[サイト](https://diariz.app)はGPUまたはCPUで動作するとしています。要約のテキストは設定したモデルのエンドポイントに送られるため、ホスト型のエンドポイントなら、そこに届きます。`,
         ],
       },
       picksTable: {
@@ -1473,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**参加者に知らせずに録音する。** ボットなしのアプリは録音していることを誰にも知らせないため、法律が求める場合は参加者に伝えて同意を得てください。このページは法的助言ではありません。`,
           `**無料プランの制限を見落とす。** Meetily は話者の識別を有料のProプランに置き、Clearminutes の無料プランはAI要約に月ごとの上限があります。定例会議で頼る前にレビューをお読みください。`,
           `**対応プラットフォームの数だけで選ぶ。** スマホ版はベータ版や補助的なアプリの場合があります。Yogurt のiPhoneアプリは公開ベータで、talat のスマホアプリにはライセンスが必要です。スマホを前提に計画する前に、各候補の説明を確認してください。`,
-          `**プライバシーと更新に関する細かい記載を読み飛ばす。** オンラインで動く部分を挙げているアプリもあります。StenoAI のドキュメントは匿名の利用状況の収集が初期状態で有効だと述べ、talat のプライバシーポリシーは診断用のpingを挙げています。更新日も確認してください。数か月更新がないアプリは、メンテナンスされていない可能性があります。`,
+          `**プライバシーと更新に関する細かい記載を読み飛ばす。** オンラインで動く部分を挙げているアプリもあります。StenoAI の[プライバシーポリシー](https://stenoai.co/privacy/)は匿名の利用状況の収集が初期状態で有効だと述べ、talat のプライバシーポリシーは診断用のpingを挙げています。更新日も確認してください。数か月更新がないアプリは、メンテナンスされていない可能性があります。`,
         ],
       },
       faq: {
@@ -1481,9 +1481,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `議事録に向いている最も良いローカルAIアプリはどれですか。`, a: `ほとんどの方には Yogurt です。無料でMITライセンスで、Mac、Windows、Linuxで動作します。Meetily と StenoAI はローカルのOllamaモデルで要約を作成し、Anarlog は自分でメモを取る人に向き、talat は買い切りの選択肢がある有料アプリです。スマホなら Clearminutes か Viska、共有サーバーなら Diariz を選んでください。最適な選択は端末と、無料か有料かの希望によって変わります。` },
-          { q: `通話にボットとして参加しない議事録アプリはどれですか。`, a: `Yogurt、Meetily、StenoAI、Anarlog、talat、Clearminutes は、各開発元によれば、自分の端末で録音し、通話にボットは参加しません。${reviewLink('vexa', 'ja')} はその逆で、Google Meet、Microsoft Teams、Zoom にボットを送り込み、自分でホストします。ドキュメントによれば、クイックスタートはホスト型の音声文字起こしのトークンを使い、自前のサービスを指定した場合のみ別になります。` },
+          { q: `通話にボットとして参加しない議事録アプリはどれですか。`, a: `Yogurt、Meetily、StenoAI、Anarlog、talat、Clearminutes は、各開発元によれば、自分の端末で録音し、通話にボットは参加しません。${reviewLink('vexa', 'ja')} はその逆で、Google Meet、Microsoft Teams、Zoom にボットを送り込み、自分でホストします。[README](https://github.com/Vexa-ai/vexa)によれば、クイックスタートはホスト型の音声文字起こしのトークンを使い、自前のサービスを指定した場合のみ別になります。` },
           { q: `iPhoneやAndroidで使える議事録アプリはどれですか。`, a: `Clearminutes はiPhoneとiPadに対応し、MacとWindowsのアプリもあります。Viska はiPhone、iPad、Androidに対応します。Yogurt のiPhoneアプリは公開ベータで、talat のスマホアプリにはライセンスが必要です。日本語の会議では、Clearminutes のWebサイトは文字起こしの対応言語に日本語を挙げていますが、Viska のサイトの言語一覧には日本語がありません。末尾の表には、プラットフォームにiOSまたはAndroidと表示されているタグ付きアプリすべてを掲載しています。` },
-          { q: `これらの議事録アプリのうち無料のものはどれですか。`, a: `Yogurt と StenoAI は無料として記録されており、Diariz はAGPL-3.0で無料、商用ライセンスも提供されています。Meetily、Anarlog、Clearminutes はフリーミアムで、無料版または無料プランと有料プランがあります。talat と Viska は有料で、talat は無料のお試しから始まります。制限は各レビューでご確認ください。` },
+          { q: `これらの議事録アプリのうち無料のものはどれですか。`, a: `Yogurt と StenoAI は、各開発元によれば無料でMITライセンスです。Diariz はAGPL-3.0でセルフホストなら無料で、商用ライセンスも提供されています。Meetily、Anarlog、Clearminutes はフリーミアムで、無料版または無料プランと有料プランがあります。talat と Viska は有料で、talat は無料のお試しから始まります。制限は各レビューでご確認ください。` },
           { q: `ローカルの議事録アプリにインターネットは必要ですか。`, a: `多くは1回だけです。ローカルのアプリは初回に音声認識と要約のモデルをダウンロードし、その後は主要な手順を接続なしで実行できると各開発元は説明しています。「動作環境」列にはローカルかハイブリッドかが表示され、Anarlog のようなハイブリッドのアプリは、選んだプロバイダーに音声やテキストを送ることがあります。自分の環境を確かめるには、ダウンロード後にネットワークを切って、短いテスト会議を録音してください。` },
           { q: `録音していることを参加者に伝える必要がありますか。`, a: `多くの場合は必要ですが、ご自身と参加者がどこにいるかによって変わります。通話の録音に関するルールは国によって異なり、全員の同意を求めるところもあります。ボットなしのアプリは録音していることを誰にも知らせないため、法律が求める場合は参加者に伝えて同意を得てください。PromptQuorumは法的助言を行いません。ご自身に適用されるルールをご確認ください。` },
           { q: `議事録、音声入力、音声文字起こしの違いは何ですか。`, a: `議事録アプリは通話や会議室の音声を録音し、文字起こしに要約、メモ、対応事項を添えて返します。音声入力は話すそばから別のアプリに文字を入力し、音声文字起こしは既存の録音を文字に変えます。多くのアプリは複数の用途をこなします。それらの用途は[音声入力アプリのリスト](/ja/power-local-llm/best-offline-dictation-apps)と[音声文字起こしアプリのリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。` },
@@ -1567,7 +1567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**大多数人请安装 Yogurt：它免费、采用 MIT 许可证，据开发者介绍，可在你自己的 Mac、Windows 电脑或 Linux 电脑上录音、转写并总结会议，通话中不会出现机器人。** iPhone 上选 Clearminutes，安卓上选 Viska，想要提供一次性买断的 Mac 或 Windows 付费应用选 talat，需要共享服务器则选 Diariz。这份清单针对会议纪要；想用语音输入文字，请看[听写应用清单](/zh/power-local-llm/best-offline-dictation-apps)，单纯的录音请看[语音转文字应用清单](/zh/power-local-llm/best-offline-speech-to-text-apps)。`,
+    leadAnswerBlock: `**大多数人请安装 Yogurt：它免费、采用 MIT 许可证，据开发者介绍，可在你自己的 Mac、Windows 电脑或 Linux 电脑上录音、转写并总结会议，通话中不会出现机器人。** iPhone 上选 Clearminutes，安卓上选 Viska，需要共享服务器则选 Diariz。`,
     quickAnswerTop: {
       zh: {
         question: `最好的本地AI会议纪要应用是哪一款？`,
@@ -1635,72 +1635,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yogurt',
         title: `${toolOf('yogurt').name}: 适用于 Mac、Windows 和 Linux 的免费全能应用`,
         content: [
-          `**Yogurt 是一款免费、采用 MIT 许可证的会议纪要应用，可录下你的麦克风和电脑播放的声音，通话中不会出现机器人。** 据开发者介绍，它用 Parakeet 或 Whisper 转写，并用本地开放权重模型生成总结；其 README 说明无需账号。它可在 Mac、Windows 和 Linux 上运行，iPhone 应用处于公开测试阶段。`,
+          `**Yogurt 是一款免费、采用 MIT 许可证的会议纪要应用，可录下你的麦克风和电脑播放的声音，通话中不会出现机器人。** 据开发者介绍，它用 Parakeet 或 Whisper 转写，并用本地开放权重模型生成总结；其 [README](https://github.com/FrigadeHQ/yogurt) 说明无需账号。它可在 Mac、Windows 和 Linux 上运行，据开发者[官网](https://yogurt.so)，iPhone 应用处于公开测试阶段。`,
           `${factsLine('yogurt', 'zh', LABELS.zh)}`,
-          `如果你的电脑内存不足 8 GB（README 给出的最低要求），或者需要一款成熟的 iPhone 应用，就不太合适，因为 iPhone 版仍是公开测试版。它可选的 AI 应用访问功能默认关闭；据 README，没有按应用区分的令牌，开启期间在你账户下运行的任何应用都可以读取。`,
+          `如果你的电脑内存不足 8 GB（README 给出的最低要求），或者需要一款成熟的 iPhone 应用，就不太合适，因为 iPhone 版仍是公开测试版。它可选的 AI 应用访问功能默认关闭；据 [README](https://github.com/FrigadeHQ/yogurt)，没有按应用区分的令牌，开启期间在你账户下运行的任何应用都可以读取。`,
         ],
       },
       pick_meetily: {
         id: 'pick-meetily',
         title: `${toolOf('meetily').name}: 通过 Ollama 在本地生成总结的开源应用`,
         content: [
-          `**Meetily 是一款采用 MIT 许可证的会议助手，支持 Windows、Apple Silicon Mac 和 x86_64 Linux，无需会议机器人即可捕获系统音频。** 它用 Whisper 或 Parakeet 转写，默认通过 Ollama 用本地模型生成总结；云服务商可作为这一步的可选替代。`,
+          `**Meetily 是一款采用 MIT 许可证的会议助手，支持 Windows、Apple Silicon Mac 和 Linux，无需会议机器人即可捕获系统音频。** 它用 Whisper 或 Parakeet 转写，据其 [README](https://github.com/Zackriya-Solutions/meetily)，通过 Ollama 用本地模型生成总结；云服务商可作为这一步的可选替代。`,
           `${factsLine('meetily', 'zh', LABELS.zh)}`,
-          `如果你想免费使用说话人识别，就不太合适，因为开发者把它列在付费 Pro 档里。默认的总结路径还需要先装好 Ollama，Mac 版只支持 Apple Silicon。`,
+          `如果你想免费使用说话人识别，就不太合适，因为开发者在[官网](https://meetily.ai)把它列在付费 Pro 档里。推荐的总结路径还需要先装好 Ollama，Mac 版只支持 Apple Silicon。`,
         ],
       },
       pick_stenoai: {
         id: 'pick-stenoai',
         title: `${toolOf('stenoai').name}: 带本地总结的免费 Apple Silicon Mac 应用`,
         content: [
-          `**StenoAI 是一款面向 Apple Silicon Mac 的免费、MIT 许可证笔记应用，可录下麦克风和系统音频，用 Parakeet 或 Whisper 转写，并用本地 Ollama 模型生成总结。** 通话中不会有机器人加入，开发者表示默认设置下这些步骤都在 Mac 上运行。Windows 和 Linux 提供 Alpha 版本。`,
+          `**StenoAI 是一款面向 Apple Silicon Mac 的免费、MIT 许可证笔记应用，可录下麦克风和系统音频，用 Parakeet 或 Whisper 转写，并用本地 Ollama 模型生成总结。** 通话中不会有机器人加入，据其 [README](https://github.com/ruzin/stenoai)，默认设置下这些步骤都在 Mac 上运行。Windows 和 Linux 提供 Alpha 版本。`,
           `${factsLine('stenoai', 'zh', LABELS.zh)}`,
-          `如果你用 Windows 或 Linux 并且想要成熟的应用，就不太合适，因为这些版本还是 Alpha；当前版本也不支持 Intel Mac。文档说明，匿名使用统计默认开启，需要你在设置里手动关闭。`,
+          `如果你用 Windows 或 Linux 并且想要成熟的应用，就不太合适，因为这些版本还是 Alpha；当前版本也不支持 Intel Mac。据其[隐私政策](https://stenoai.co/privacy/)，匿名使用统计默认开启，可以在设置里关闭。`,
         ],
       },
       pick_anarlog: {
         id: 'pick-anarlog',
         title: `${toolOf('anarlog').name}: 每一步都能选本地或云端的开源记事本`,
         content: [
-          `**Anarlog 是一款开源会议记事本，前身是 Hyprnote：通话中你自己输入笔记，它录下电脑的音频但不以机器人身份加入，之后生成可编辑的总结。** 据其 README，转写和总结可以各自在你的设备上、在你选的服务商那里，或通过可选的 Anarlog Cloud 运行，笔记和转写保存在本地数据库中。`,
+          `**Anarlog 是一款开源会议记事本，前身是 Hyprnote：通话中你自己输入笔记，它录下电脑的音频但不以机器人身份加入，之后生成可编辑的总结。** 据其 [README](https://github.com/fastrepl/anarlog)，转写和总结可以各自在你的设备上、在你选的服务商那里，或通过可选的 Anarlog Cloud 运行，笔记和转写保存在本地数据库中。`,
           `${factsLine('anarlog', 'zh', LABELS.zh)}`,
-          `如果你想让每一步都留在自己的电脑上、又不想检查设置，就不太合适：它在记录中标为混合型，本地实时转写适用于受支持的 Apple Silicon Mac。Windows 和 Linux 版本标注为测试版。`,
+          `如果你想让每一步都留在自己的电脑上、又不想检查设置，就不太合适：据其 [README](https://github.com/fastrepl/anarlog)，转写可在设备上的模型、本地服务器、你自己的 API 密钥或可选的 Anarlog Cloud 之间选择，本地实时转写需要受支持的 Apple Silicon Mac。Windows 和 Linux 版本标注为测试版。`,
         ],
       },
       pick_talat: {
         id: 'pick-talat',
         title: `${toolOf('talat').name}: 不拉机器人、提供一次性买断选项的 Mac 和 Windows 付费应用`,
         content: [
-          `**talat 在 Mac 或 Windows 电脑上录下通话双方的声音，不使用机器人，据开发者介绍，转写、说话人标注和总结都在同一台电脑上完成。** 它先提供免费试用，之后需要许可证，可选订阅或一次性买断。`,
+          `**talat 在 Mac 或 Windows 电脑上录下通话双方的声音，不使用机器人，据其[官网](https://talat.app)，转写、说话人标注和总结都在同一台电脑上完成。** 它先提供免费试用，之后需要许可证，可选订阅或一次性买断。`,
           `${factsLine('talat', 'zh', LABELS.zh)}`,
-          `如果你想要免费或开源的应用，就不太合适：它是闭源的，试用期后需付费，Mac 版还需要 Apple Silicon。其隐私政策列出了一个诊断 ping 和三项可选功能（云端总结模型、同步和远程 MCP 访问），这些可能把数据送出设备。`,
+          `如果你想要免费应用或开源代码，就不太合适：[官网](https://talat.app)在免费试用之后以订阅或一次性买断方式出售，并未标明任何开源许可证，Mac 版还需要 Apple Silicon。其[隐私政策](https://talat.app/privacy)列出了一个诊断 ping 和三项在你启用之前保持关闭的可选功能（云端总结模型、同步和远程 MCP 访问），这些可能把数据送出设备。`,
         ],
       },
       pick_clearminutes: {
         id: 'pick-clearminutes',
         title: `${toolOf('clearminutes').name}: 带 Mac 和 Windows 应用的 iPhone 与 iPad 录音应用`,
         content: [
-          `**Clearminutes 是一款面向 iPhone 和 iPad 的会议录音应用，另有 Mac 和 Windows 应用，据开发者介绍，它在设备上完成转写和总结，通话中没有机器人。** 免费计划的转写不限量，AI 总结每月有上限，Pro 是订阅制，官网还列出了桌面版的一次性买断。`,
+          `**Clearminutes 是一款面向 iPhone 和 iPad 的会议录音应用，另有 Mac 和 Windows 应用，据其[官网](https://clearminutes.app)，它在设备上完成转写和总结，通话中没有机器人。** 免费计划的转写不限量，AI 总结每月有上限，Pro 是订阅制，官网还列出了桌面版的一次性买断。`,
           `${factsLine('clearminutes', 'zh', LABELS.zh)}`,
-          `如果你想要开源或 Linux 应用，就不太合适，因为它是闭源的，Linux 版只标注为“即将推出”。如果你每天都依赖 AI 总结，会碰到免费计划的上限，需要升级 Pro。`,
+          `如果你想要开源或 Linux 应用，就不太合适，因为[官网](https://clearminutes.app)未标明任何开源许可证，Linux 版也只标注为“即将推出”。如果你每天都依赖 AI 总结，会碰到免费计划的上限，需要升级 Pro。`,
         ],
       },
       pick_viska: {
         id: 'pick-viska',
         title: `${toolOf('viska').name}: 一次性买断的 iPhone 和安卓付费应用`,
         content: [
-          `**Viska 是一款面向 iPhone、iPad 和安卓的付费语音笔记与会议转写应用，据开发者介绍，它用 Whisper 转写，并用手机上的本地语言模型回答关于转写内容的问题。** 它是一次性买断，没有订阅，模型只需下载一次，开发者表示之后可离线使用。`,
+          `**Viska 是一款面向 iPhone、iPad 和安卓的付费语音笔记与会议转写应用，据其[官网](https://viskalocal.com)，它用 Whisper 转写，并用手机上的本地语言模型回答关于转写内容的问题。** 它是一次性买断，没有订阅，模型只需下载一次，开发者表示之后可离线使用。`,
           `${factsLine('viska', 'zh', LABELS.zh)}`,
-          `如果你想要电脑端应用或免费试用，就不太合适，因为它的记录里只有手机平台，开发者也没有提供试用。开发者建议使用 iPhone 14 或更新机型，或 RAM 在 8 GB 以上的安卓手机，并称安卓版更慢。`,
+          `如果你想要电脑端应用或免费试用，就不太合适，因为[官网](https://viskalocal.com)只列出手机应用，并明确说明没有试用。开发者建议使用 iPhone 14 或更新机型，或 RAM 在 8 GB 以上的安卓手机，并称安卓版更慢。`,
         ],
       },
       pick_diariz: {
         id: 'pick-diariz',
         title: `${toolOf('diariz').name}: 带说话人标签、面向团队的自托管服务器`,
         content: [
-          `**Diariz 是一款自托管的多用户会议转写服务器，你用 Docker 自己运行。** 它用 WhisperX 转写，用 pyannote 标注说话人，并通过你配置的任意兼容 OpenAI 的模型端点（例如本地 Ollama 服务器）生成纪要和对话回答。源代码采用 AGPL-3.0，并提供商业许可证。`,
+          `**Diariz 是一款自托管的多用户会议转写服务器，你用 Docker 自己运行。** 它用 WhisperX 转写，用 pyannote 标注说话人，并通过你配置的任意兼容 OpenAI 的模型端点（例如本地 Ollama 服务器）生成纪要和对话回答。源代码采用 AGPL-3.0，[官网](https://diariz.app)还提供商业许可证。`,
           `${factsLine('diariz', 'zh', LABELS.zh)}`,
-          `如果你想要一键安装的桌面应用，就不太合适，因为部署方式是 Docker Compose，开发者为转写 worker 指明了 NVIDIA 显卡。总结文本会发往你配置的模型端点，所以托管型端点会收到这些文本。`,
+          `如果你想要一键安装的桌面应用，就不太合适，因为部署方式是 Docker Compose，[README](https://github.com/kenhayward/Diariz) 为转写 worker 列出了 NVIDIA Container Toolkit，而[官网](https://diariz.app)称它可在 GPU 或 CPU 上运行。总结文本会发往你配置的模型端点，所以托管型端点会收到这些文本。`,
         ],
       },
       picksTable: {
@@ -1744,7 +1744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**不告知参与者就录音。** 不拉机器人的应用不会让任何人知道正在录音，所以在法律要求的情况下，请告知参与者并取得同意。本页不构成法律意见。`,
           `**忽略免费计划的限制。** Meetily 把说话人识别放在付费 Pro 档里，Clearminutes 的免费计划对 AI 总结设有每月上限；在把它们用于例会之前，请先读评测。`,
           `**只按平台列表最长来选。** 手机版可能是测试版或配套应用：Yogurt 的 iPhone 应用是公开测试版，talat 的手机应用需要许可证。围绕手机做安排之前，请先看每款推荐的说明。`,
-          `**忽略隐私和更新方面的细则。** 有些应用写明了联网的部分：StenoAI 的文档说匿名使用统计默认开启，talat 的隐私政策列出了诊断 ping。也请看更新日期，几个月没有更新的应用可能已经停止维护。`,
+          `**忽略隐私和更新方面的细则。** 有些应用写明了联网的部分：StenoAI 的[隐私政策](https://stenoai.co/privacy/)说匿名使用统计默认开启，talat 的隐私政策列出了诊断 ping。也请看更新日期，几个月没有更新的应用可能已经停止维护。`,
         ],
       },
       faq: {
@@ -1752,9 +1752,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `最好的本地AI会议纪要应用是哪一款？`, a: `对大多数人来说是 Yogurt：免费、采用 MIT 许可证，可在 Mac、Windows 和 Linux 上运行。Meetily 和 StenoAI 用本地 Ollama 模型生成总结，Anarlog 适合自己记笔记的人，talat 是提供一次性买断的付费选项；手机上选 Clearminutes 或 Viska，需要共享服务器则选 Diariz。合适的选择取决于你的设备，以及你想要免费还是付费的应用。` },
-          { q: `哪些会议纪要应用不会以机器人身份加入通话？`, a: `据各开发者介绍，Yogurt、Meetily、StenoAI、Anarlog、talat 和 Clearminutes 都在你自己的设备上录音，通话中没有机器人。${reviewLink('vexa', 'zh')} 则相反：它会派机器人进入 Google Meet、Microsoft Teams 或 Zoom，由你自己托管；据其文档，快速入门使用托管的语音转文字令牌，除非你把它指向自己的服务。` },
+          { q: `哪些会议纪要应用不会以机器人身份加入通话？`, a: `据各开发者介绍，Yogurt、Meetily、StenoAI、Anarlog、talat 和 Clearminutes 都在你自己的设备上录音，通话中没有机器人。${reviewLink('vexa', 'zh')} 则相反：它会派机器人进入 Google Meet、Microsoft Teams 或 Zoom，由你自己托管；据其 [README](https://github.com/Vexa-ai/vexa)，快速入门使用托管的语音转文字令牌，除非你把它指向自己的服务。` },
           { q: `哪些会议纪要应用可以在 iPhone 或安卓手机上使用？`, a: `Clearminutes 覆盖 iPhone 和 iPad，另有 Mac 和 Windows 应用；Viska 覆盖 iPhone、iPad 和安卓。Yogurt 的 iPhone 应用处于公开测试阶段，talat 的手机应用需要许可证。文末表格列出了所有在“平台”中显示 iOS 或安卓的带标签应用。` },
-          { q: `这些会议纪要应用中哪些是免费的？`, a: `Yogurt 和 StenoAI 记录为免费，Diariz 在 AGPL-3.0 下免费，并提供商业许可证。Meetily、Anarlog 和 Clearminutes 是免费增值，有免费版或免费计划，另有付费档。talat 和 Viska 是付费的，talat 从免费试用开始；限制请查看各应用的评测。` },
+          { q: `这些会议纪要应用中哪些是免费的？`, a: `据各开发者介绍，Yogurt 和 StenoAI 免费且采用 MIT 许可证；Diariz 在 AGPL-3.0 下可免费自托管，并提供商业许可证。Meetily、Anarlog 和 Clearminutes 是免费增值，有免费版或免费计划，另有付费档。talat 和 Viska 是付费的，talat 从免费试用开始；限制请查看各应用的评测。` },
           { q: `本地会议纪要应用需要联网吗？`, a: `通常只需要一次：本地应用在首次使用时下载语音和总结模型，据各开发者介绍，之后主要步骤可以在没有网络的情况下运行。“运行方式”一列显示本地或混合，像 Anarlog 这样的混合型应用可能把音频或文本发给你选的服务商。想验证自己的设置，请在下载完成后断开网络，录一场简短的测试会议。` },
           { q: `我需要告诉别人我在录音吗？`, a: `多数情况下需要，但取决于你和参与者所在的地方：各国对通话录音的规定不同，有些要求所有人都同意。不拉机器人的应用不会让任何人知道正在录音，所以在法律要求的情况下，请告知参与者并取得同意。PromptQuorum 不提供法律意见；请确认适用于你的规则。` },
           { q: `会议纪要、听写和语音转文字有什么区别？`, a: `会议纪要应用会录下一次通话或一间会议室里的声音，并返回转写以及总结、笔记或待办事项。听写是边说边把内容输入到另一个应用里，语音转文字则是把已有录音转成文字。很多应用能完成不止一项；这些任务请看[听写应用清单](/zh/power-local-llm/best-offline-dictation-apps)和[语音转文字应用清单](/zh/power-local-llm/best-offline-speech-to-text-apps)。` },
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para la mayoría de las personas, instala Yogurt: es gratuita, tiene licencia MIT y, según su desarrollador, graba, transcribe y resume reuniones en tu Mac, tu PC con Windows o tu equipo Linux, sin ningún bot en la llamada.** En iPhone elige Clearminutes, en Android Viska, para una app de pago en Mac o Windows con opción de compra única talat, y para un servidor compartido Diariz. Esta lista es para notas de reuniones; para escribir con la voz mira la [lista de dictado](/es/power-local-llm/best-offline-dictation-apps), y para grabaciones sueltas la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**Para la mayoría de las personas, instala Yogurt: es gratuita, tiene licencia MIT y, según su desarrollador, graba, transcribe y resume reuniones en tu Mac, tu PC con Windows o tu equipo Linux, sin bot en la llamada.** En iPhone elige Clearminutes, en Android Viska, para un servidor Diariz.`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es la mejor app de IA local para notas de reuniones?`,
@@ -1906,72 +1906,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yogurt',
         title: `${toolOf('yogurt').name}: App gratuita y versátil para Mac, Windows y Linux`,
         content: [
-          `**Yogurt es una app gratuita de notas de reuniones con licencia MIT que graba tu micrófono y el sonido de tu equipo, sin ningún bot en la llamada.** Según su desarrollador transcribe con Parakeet o Whisper y redacta los resúmenes con un modelo local de pesos abiertos, y su README dice que no hace falta cuenta. Funciona en Mac, Windows y Linux, y una app para iPhone está en beta pública.`,
+          `**Yogurt es una app gratuita de notas de reuniones con licencia MIT que graba tu micrófono y el sonido de tu equipo, sin ningún bot en la llamada.** Según su desarrollador transcribe con Parakeet o Whisper y redacta los resúmenes con un modelo local de pesos abiertos, y su [README](https://github.com/FrigadeHQ/yogurt) dice que no hace falta cuenta. Funciona en Mac, Windows y Linux, y, según el [sitio del desarrollador](https://yogurt.so), la app para iPhone está en beta pública.`,
           `${factsLine('yogurt', 'es', LABELS.es)}`,
-          `Descártala si tu equipo tiene menos de 8 GB de memoria, el mínimo que indica su README, o si necesitas una app de iPhone terminada, porque esa versión es una beta pública. Su acceso opcional para apps de IA está desactivado por defecto; según el README, no hay un token por app, así que cualquier app que se ejecute con tu cuenta puede leer mientras el acceso esté activado.`,
+          `Descártala si tu equipo tiene menos de 8 GB de memoria, el mínimo que indica su README, o si necesitas una app de iPhone terminada, porque esa versión es una beta pública. Su acceso opcional para apps de IA está desactivado por defecto; según el [README](https://github.com/FrigadeHQ/yogurt), no hay un token por app, así que cualquier app que se ejecute con tu cuenta puede leer mientras el acceso esté activado.`,
         ],
       },
       pick_meetily: {
         id: 'pick-meetily',
         title: `${toolOf('meetily').name}: App de código abierto con resúmenes locales mediante Ollama`,
         content: [
-          `**Meetily es un asistente de reuniones con licencia MIT para Windows, Mac con Apple Silicon y Linux x86_64 que captura el sonido del sistema sin bot de reunión.** Transcribe con Whisper o Parakeet y, por defecto, redacta el resumen con un modelo local a través de Ollama; los proveedores en la nube son un reemplazo opcional para ese paso.`,
+          `**Meetily es un asistente de reuniones con licencia MIT para Windows, Mac con Apple Silicon y Linux que captura el sonido del sistema sin bot de reunión.** Transcribe con Whisper o Parakeet y, según su [README](https://github.com/Zackriya-Solutions/meetily), redacta el resumen con un modelo local a través de Ollama; los proveedores en la nube son una alternativa opcional para ese paso.`,
           `${factsLine('meetily', 'es', LABELS.es)}`,
-          `Descártala si quieres identificar hablantes sin pagar, porque el desarrollador lo incluye en el nivel Pro de pago. El camino de resumen por defecto también necesita Ollama instalado, y la versión para Mac es solo para Apple Silicon.`,
+          `Descártala si quieres identificar hablantes sin pagar, porque el [sitio del desarrollador](https://meetily.ai) lo incluye en el nivel Pro de pago. El camino de resumen recomendado también necesita Ollama instalado, y la versión para Mac es solo para Apple Silicon.`,
         ],
       },
       pick_stenoai: {
         id: 'pick-stenoai',
         title: `${toolOf('stenoai').name}: App gratuita para Mac con Apple Silicon con resúmenes locales`,
         content: [
-          `**StenoAI es una app de notas gratuita con licencia MIT para Mac con Apple Silicon que graba micrófono y sonido del sistema, transcribe con Parakeet o Whisper y redacta el resumen con un modelo local de Ollama.** Ningún bot se une a la llamada, y el desarrollador dice que, con la configuración por defecto, esos pasos se ejecutan en el Mac. Hay versiones alfa para Windows y Linux.`,
+          `**StenoAI es una app de notas gratuita con licencia MIT para Mac con Apple Silicon que graba micrófono y sonido del sistema, transcribe con Parakeet o Whisper y redacta el resumen con un modelo local de Ollama.** Ningún bot se une a la llamada, y, según su [README](https://github.com/ruzin/stenoai), con la configuración por defecto esos pasos se ejecutan en el Mac. Hay versiones alfa para Windows y Linux.`,
           `${factsLine('stenoai', 'es', LABELS.es)}`,
-          `Descártala si usas Windows o Linux y quieres una app terminada, porque esas versiones están en alfa, o si tienes un Mac con Intel, que las versiones actuales no admiten. Según la documentación, las estadísticas de uso anónimas vienen activadas hasta que las desactives en los ajustes.`,
+          `Descártala si usas Windows o Linux y quieres una app terminada, porque esas versiones están en alfa, o si tienes un Mac con Intel, que las versiones actuales no admiten. Según su [política de privacidad](https://stenoai.co/privacy/), las estadísticas de uso anónimas vienen activadas por defecto y se pueden desactivar en los ajustes.`,
         ],
       },
       pick_anarlog: {
         id: 'pick-anarlog',
         title: `${toolOf('anarlog').name}: Bloc de notas de código abierto con elección local o nube en cada paso`,
         content: [
-          `**Anarlog es un bloc de notas de reuniones de código abierto, antes llamado Hyprnote: escribes notas durante la llamada, graba el audio de tu equipo sin unirse como bot y después redacta un resumen editable.** Según su README, la transcripción y los resúmenes pueden ejecutarse cada uno en tu dispositivo, con un proveedor que elijas o con Anarlog Cloud opcional, y las notas y transcripciones se guardan en una base de datos local.`,
+          `**Anarlog es un bloc de notas de reuniones de código abierto, antes llamado Hyprnote: escribes notas durante la llamada, graba el audio de tu equipo sin unirse como bot y después redacta un resumen editable.** Según su [README](https://github.com/fastrepl/anarlog), la transcripción y los resúmenes pueden ejecutarse cada uno en tu dispositivo, con un proveedor que elijas o con Anarlog Cloud opcional, y las notas y transcripciones se guardan en una base de datos local.`,
           `${factsLine('anarlog', 'es', LABELS.es)}`,
-          `Descártala si quieres cada paso en tu propio equipo sin revisar ajustes: su registro la marca como Híbrida, y la transcripción local en directo es para Mac con Apple Silicon compatibles. Las versiones de Windows y Linux figuran como beta.`,
+          `Descártala si quieres cada paso en tu propio equipo sin revisar ajustes: según su [README](https://github.com/fastrepl/anarlog), eliges para la transcripción entre modelos en el dispositivo, un servidor local, tu propia clave de API o Anarlog Cloud opcional, y la transcripción local en directo requiere un Mac con Apple Silicon compatible. Las versiones de Windows y Linux figuran como beta.`,
         ],
       },
       pick_talat: {
         id: 'pick-talat',
         title: `${toolOf('talat').name}: App de pago sin bot para Mac y Windows con opción de compra única`,
         content: [
-          `**talat graba ambos lados de una llamada en un Mac o un PC con Windows sin bot y, según su desarrollador, transcribe, etiqueta hablantes y redacta resúmenes en el mismo equipo.** Empieza con una prueba gratuita y después requiere una licencia, que puede ser una suscripción o una compra única.`,
+          `**talat graba ambos lados de una llamada en un Mac o un PC con Windows sin bot y, según su [sitio web](https://talat.app), transcribe, etiqueta hablantes y redacta resúmenes en el mismo equipo.** Empieza con una prueba gratuita y después requiere una licencia, que puede ser una suscripción o una compra única.`,
           `${factsLine('talat', 'es', LABELS.es)}`,
-          `Descártala si quieres una app gratuita o de código abierto: es de código cerrado y de pago tras la prueba, y la app de Mac necesita Apple Silicon. Su política de privacidad menciona un ping de diagnóstico y tres funciones opcionales, un modelo de resúmenes en la nube, la sincronización y el acceso MCP remoto, que pueden enviar datos fuera del dispositivo.`,
+          `Descártala si quieres una app gratuita o código abierto: el [sitio web](https://talat.app) la ofrece como suscripción o compra única tras una prueba gratuita y no indica ninguna licencia de código abierto, y la app de Mac necesita Apple Silicon. Su [política de privacidad](https://talat.app/privacy) menciona un ping de diagnóstico y tres funciones opcionales, desactivadas hasta que las actives, un modelo de resúmenes en la nube, la sincronización y el acceso MCP remoto, que pueden enviar datos fuera del dispositivo.`,
         ],
       },
       pick_clearminutes: {
         id: 'pick-clearminutes',
         title: `${toolOf('clearminutes').name}: Grabadora para iPhone y iPad con apps para Mac y Windows`,
         content: [
-          `**Clearminutes es una grabadora de reuniones para iPhone y iPad con apps para Mac y Windows y, según su desarrollador, transcribe y resume en el dispositivo, sin bot en la llamada.** El plan gratuito ofrece transcripción ilimitada y limita cada mes los resúmenes con IA, mientras que Pro es una suscripción y el sitio web menciona además una compra única para el escritorio.`,
+          `**Clearminutes es una grabadora de reuniones para iPhone y iPad con apps para Mac y Windows y, según su [sitio web](https://clearminutes.app), transcribe y resume en el dispositivo, sin bot en la llamada.** El plan gratuito ofrece transcripción ilimitada y limita cada mes los resúmenes con IA, mientras que Pro es una suscripción y el sitio web menciona además una compra única para el escritorio.`,
           `${factsLine('clearminutes', 'es', LABELS.es)}`,
-          `Descártala si quieres código abierto o una app para Linux, porque es de código cerrado y Linux solo figura como «próximamente». Si dependes cada día de los resúmenes con IA, llegarás al tope del plan gratuito y necesitarás Pro.`,
+          `Descártala si quieres código abierto o una app para Linux, porque el [sitio web](https://clearminutes.app) no indica ninguna licencia de código abierto y Linux solo figura allí como «próximamente». Si dependes cada día de los resúmenes con IA, llegarás al tope del plan gratuito y necesitarás Pro.`,
         ],
       },
       pick_viska: {
         id: 'pick-viska',
         title: `${toolOf('viska').name}: App de pago para iPhone y Android con precio único`,
         content: [
-          `**Viska es una app de pago de notas de voz y transcripción de reuniones para iPhone, iPad y Android que, según su desarrollador, transcribe con Whisper y responde preguntas sobre la transcripción con un modelo de lenguaje local en el móvil.** Es una compra única sin suscripción, los modelos se descargan una vez y, según el desarrollador, después funciona sin conexión.`,
+          `**Viska es una app de pago de notas de voz y transcripción de reuniones para iPhone, iPad y Android que, según su [sitio web](https://viskalocal.com), transcribe con Whisper y responde preguntas sobre la transcripción con un modelo de lenguaje local en el móvil.** Es una compra única sin suscripción, los modelos se descargan una vez y, según el desarrollador, después funciona sin conexión.`,
           `${factsLine('viska', 'es', LABELS.es)}`,
-          `Descártala si quieres una app para ordenador o una prueba gratuita, porque su registro solo lista móviles y el desarrollador no menciona ninguna prueba. Recomienda un iPhone 14 o más reciente, o un móvil Android con 8 GB de RAM o más, y describe la edición de Android como más lenta.`,
+          `Descártala si quieres una app para ordenador o una prueba gratuita, porque el [sitio web](https://viskalocal.com) solo lista apps para móvil y dice que no hay prueba. El desarrollador recomienda un iPhone 14 o más reciente, o un móvil Android con 8 GB de RAM o más, y describe la edición de Android como más lenta.`,
         ],
       },
       pick_diariz: {
         id: 'pick-diariz',
         title: `${toolOf('diariz').name}: Servidor autoalojado para equipos con etiquetas de hablante`,
         content: [
-          `**Diariz es un servidor multiusuario de transcripción de reuniones, autoalojado, que ejecutas tú mismo con Docker.** Transcribe con WhisperX, etiqueta a los hablantes con pyannote y redacta actas y respuestas de chat a través de cualquier endpoint de modelo compatible con OpenAI que configures, por ejemplo un servidor local de Ollama. Su código fuente es AGPL-3.0 y se ofrece una licencia comercial.`,
+          `**Diariz es un servidor multiusuario de transcripción de reuniones, autoalojado, que ejecutas tú mismo con Docker.** Transcribe con WhisperX, etiqueta a los hablantes con pyannote y redacta actas y respuestas de chat a través de cualquier endpoint de modelo compatible con OpenAI que configures, por ejemplo un servidor local de Ollama. Su código fuente es AGPL-3.0 y el [sitio web](https://diariz.app) ofrece una licencia comercial.`,
           `${factsLine('diariz', 'es', LABELS.es)}`,
-          `Descártala si quieres una app de escritorio con un clic, porque la instalación es con Docker Compose y el desarrollador indica una tarjeta gráfica NVIDIA para el worker de transcripción. El texto del resumen va al endpoint de modelo que configures, así que uno alojado lo recibiría.`,
+          `Descártala si quieres una app de escritorio con un clic, porque la instalación es con Docker Compose, el [README](https://github.com/kenhayward/Diariz) indica el NVIDIA Container Toolkit para el worker de transcripción y el [sitio web](https://diariz.app) dice que funciona con GPU o CPU. El texto del resumen va al endpoint de modelo que configures, así que uno alojado lo recibiría.`,
         ],
       },
       picksTable: {
@@ -2015,7 +2015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Grabar sin avisar a los participantes.** Una app sin bot no muestra a nadie que está grabando, así que avisa a los participantes y pide su consentimiento donde la ley lo exija. Esta página no es asesoramiento jurídico.`,
           `**Pasar por alto los límites del plan gratuito.** Meetily incluye la identificación de hablantes en su nivel Pro de pago, y el plan gratuito de Clearminutes limita cada mes los resúmenes con IA; lee la reseña antes de depender de cualquiera de los dos para una reunión habitual.`,
           `**Elegir por la lista de plataformas más larga.** Las versiones para móvil pueden ser betas o apps complementarias: la app de iPhone de Yogurt es una beta pública, y las apps de móvil de talat requieren una licencia. Revisa la línea de cada opción antes de organizarte en torno a un móvil.`,
-          `**Saltarse la letra pequeña sobre privacidad y actualizaciones.** Algunas apps mencionan partes en línea: la documentación de StenoAI dice que las estadísticas de uso anónimas empiezan activadas, y la política de privacidad de talat menciona un ping de diagnóstico. Revisa también la fecha de actualización, porque una app sin actualizar desde hace meses puede estar abandonada.`,
+          `**Saltarse la letra pequeña sobre privacidad y actualizaciones.** Algunas apps mencionan partes en línea: la [política de privacidad de StenoAI](https://stenoai.co/privacy/) dice que las estadísticas de uso anónimas vienen activadas por defecto, y la política de privacidad de talat menciona un ping de diagnóstico. Revisa también la fecha de actualización, porque una app sin actualizar desde hace meses puede estar abandonada.`,
         ],
       },
       faq: {
@@ -2023,9 +2023,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es la mejor app de IA local para notas de reuniones?`, a: `Para la mayoría, Yogurt: es gratuita, tiene licencia MIT y funciona en Mac, Windows y Linux. Meetily y StenoAI redactan los resúmenes con un modelo local de Ollama, Anarlog encaja con quien toma sus propias notas y talat es la opción de pago con compra única; en móviles elige Clearminutes o Viska, y para un servidor compartido Diariz. La elección correcta depende de tu dispositivo y de si prefieres una app gratuita o de pago.` },
-          { q: `¿Qué apps de notas de reuniones no se unen a la llamada como bot?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat y Clearminutes graban en tu propio dispositivo, sin bot en la llamada, según sus desarrolladores. ${reviewLink('vexa', 'es')} es lo contrario: envía un bot a Google Meet, Microsoft Teams o Zoom y lo alojas tú mismo; según su documentación, el inicio rápido usa un token de voz a texto alojado, salvo que lo dirijas a tu propio servicio.` },
+          { q: `¿Qué apps de notas de reuniones no se unen a la llamada como bot?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat y Clearminutes graban en tu propio dispositivo, sin bot en la llamada, según sus desarrolladores. ${reviewLink('vexa', 'es')} es lo contrario: envía un bot a Google Meet, Microsoft Teams o Zoom y lo alojas tú mismo; según su [README](https://github.com/Vexa-ai/vexa), el inicio rápido usa un token de voz a texto alojado, salvo que lo dirijas a tu propio servicio.` },
           { q: `¿Qué apps de notas de reuniones funcionan en iPhone o en un móvil Android?`, a: `Clearminutes cubre iPhone y iPad con apps para Mac y Windows, y Viska cubre iPhone, iPad y Android. Yogurt tiene una app de iPhone en beta pública, y las apps de móvil de talat requieren una licencia. La tabla final reúne todas las apps etiquetadas que muestran iOS o Android en Plataformas.` },
-          { q: `¿Cuáles de estas apps de notas de reuniones son gratuitas?`, a: `Yogurt y StenoAI figuran como gratuitas, y Diariz es gratuito con AGPL-3.0, con una licencia comercial disponible. Meetily, Anarlog y Clearminutes son freemium, con una edición o un plan gratuito y un nivel de pago. talat y Viska son de pago, y talat empieza con una prueba gratuita; revisa cada reseña para conocer los límites.` },
+          { q: `¿Cuáles de estas apps de notas de reuniones son gratuitas?`, a: `Yogurt y StenoAI son gratuitas y tienen licencia MIT según sus desarrolladores, y Diariz es gratuito para autoalojar con AGPL-3.0, con una licencia comercial disponible. Meetily, Anarlog y Clearminutes son freemium, con una edición o un plan gratuito y un nivel de pago. talat y Viska son de pago, y talat empieza con una prueba gratuita; revisa cada reseña para conocer los límites.` },
           { q: `¿Las apps locales de notas de reuniones necesitan internet?`, a: `Normalmente una vez: las apps locales descargan modelos de voz y de resumen al primer uso y después los pasos principales pueden funcionar sin conexión, según los desarrolladores. La columna Ejecución muestra Local o Híbrido, y una app híbrida como Anarlog puede enviar audio o texto a un proveedor que elijas. Para comprobar tu propia configuración, apaga la red tras la descarga y graba una reunión de prueba breve.` },
           { q: `¿Tengo que avisar a las personas de que estoy grabando?`, a: `A menudo sí, pero depende de dónde estéis tú y los participantes: las normas sobre grabar llamadas varían según el país, y algunas exigen el acuerdo de todos. Una app sin bot no muestra a nadie que está grabando, así que avisa a los participantes y pide su consentimiento donde la ley lo exija. PromptQuorum no ofrece asesoramiento jurídico; consulta las normas que se aplican a tu caso.` },
           { q: `¿Qué diferencia hay entre notas de reuniones, dictado y voz a texto?`, a: `Una app de notas de reuniones graba una llamada o una sala y devuelve una transcripción junto con un resumen, notas o tareas. El dictado escribe lo que dices en otra app mientras hablas, y la voz a texto convierte una grabación existente en una transcripción. Muchas apps hacen más de una cosa; para esas tareas mira la [lista de dictado](/es/power-local-llm/best-offline-dictation-apps) y la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps).` },
@@ -2109,7 +2109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para a maioria das pessoas, instale o Yogurt: ele é gratuito, tem licença MIT e, segundo o desenvolvedor, grava, transcreve e resume reuniões no seu Mac, PC com Windows ou computador Linux, sem bot na chamada.** No iPhone escolha o Clearminutes, no Android o Viska, para um app pago de Mac ou Windows com opção de compra única o talat, e para um servidor compartilhado o Diariz. Esta lista é para notas de reunião; para digitar com a voz veja a [lista de ditado](/pt/power-local-llm/best-offline-dictation-apps), e para gravações avulsas a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**Para a maioria das pessoas, instale o Yogurt: ele é gratuito, tem licença MIT e, segundo o desenvolvedor, grava, transcreve e resume reuniões no seu Mac, PC com Windows ou computador Linux, sem bot na chamada.** No iPhone escolha Clearminutes, no Android Viska, para um servidor Diariz.`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app de IA local para notas de reunião?`,
@@ -2177,72 +2177,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yogurt',
         title: `${toolOf('yogurt').name}: App gratuito e versátil para Mac, Windows e Linux`,
         content: [
-          `**O Yogurt é um app gratuito de notas de reunião com licença MIT que grava seu microfone e o som do seu computador, sem bot na chamada.** Segundo o desenvolvedor, ele transcreve com Parakeet ou Whisper e escreve os resumos com um modelo local de pesos abertos, e o README diz que não é preciso ter conta. Ele roda em Mac, Windows e Linux, e um app para iPhone está em beta público.`,
+          `**O Yogurt é um app gratuito de notas de reunião com licença MIT que grava seu microfone e o som do seu computador, sem bot na chamada.** Segundo o desenvolvedor, ele transcreve com Parakeet ou Whisper e escreve os resumos com um modelo local de pesos abertos, e o [README](https://github.com/FrigadeHQ/yogurt) diz que não é preciso ter conta. Ele roda em Mac, Windows e Linux, e, segundo o [site do desenvolvedor](https://yogurt.so), o app para iPhone está em beta público.`,
           `${factsLine('yogurt', 'pt', LABELS.pt)}`,
-          `Fique de fora se o seu computador tiver menos de 8 GB de memória, o mínimo que o README indica, ou se você precisa de um app de iPhone pronto, porque essa versão é um beta público. O acesso opcional para apps de IA vem desativado por padrão; segundo o README, não há token por app, então qualquer app executado na sua conta pode ler enquanto o acesso estiver ativado.`,
+          `Fique de fora se o seu computador tiver menos de 8 GB de memória, o mínimo que o README indica, ou se você precisa de um app de iPhone pronto, porque essa versão é um beta público. O acesso opcional para apps de IA vem desativado por padrão; segundo o [README](https://github.com/FrigadeHQ/yogurt), não há token por app, então qualquer app executado na sua conta pode ler enquanto o acesso estiver ativado.`,
         ],
       },
       pick_meetily: {
         id: 'pick-meetily',
         title: `${toolOf('meetily').name}: App de código aberto com resumos locais via Ollama`,
         content: [
-          `**O Meetily é um assistente de reuniões com licença MIT para Windows, Macs com Apple Silicon e Linux x86_64 que captura o som do sistema sem bot de reunião.** Ele transcreve com Whisper ou Parakeet e, por padrão, escreve o resumo com um modelo local via Ollama; provedores na nuvem são uma substituição opcional para essa etapa.`,
+          `**O Meetily é um assistente de reuniões com licença MIT para Windows, Macs com Apple Silicon e Linux que captura o som do sistema sem bot de reunião.** Ele transcreve com Whisper ou Parakeet e, segundo o [README](https://github.com/Zackriya-Solutions/meetily), escreve o resumo com um modelo local via Ollama; provedores na nuvem são uma alternativa opcional para essa etapa.`,
           `${factsLine('meetily', 'pt', LABELS.pt)}`,
-          `Fique de fora se quiser identificação de falantes sem pagar, porque o desenvolvedor a coloca no nível Pro pago. O caminho padrão de resumo também exige o Ollama instalado, e a versão para Mac é só para Apple Silicon.`,
+          `Fique de fora se quiser identificação de falantes sem pagar, porque o [site do desenvolvedor](https://meetily.ai) a coloca no nível Pro pago. O caminho recomendado de resumo também exige o Ollama instalado, e a versão para Mac é só para Apple Silicon.`,
         ],
       },
       pick_stenoai: {
         id: 'pick-stenoai',
         title: `${toolOf('stenoai').name}: App gratuito para Macs com Apple Silicon com resumos locais`,
         content: [
-          `**O StenoAI é um app de notas gratuito com licença MIT para Macs com Apple Silicon que grava microfone e som do sistema, transcreve com Parakeet ou Whisper e escreve o resumo com um modelo local do Ollama.** Nenhum bot entra na chamada, e o desenvolvedor diz que, na configuração padrão, essas etapas rodam no Mac. Existem versões alfa para Windows e Linux.`,
+          `**O StenoAI é um app de notas gratuito com licença MIT para Macs com Apple Silicon que grava microfone e som do sistema, transcreve com Parakeet ou Whisper e escreve o resumo com um modelo local do Ollama.** Nenhum bot entra na chamada, e, segundo o [README](https://github.com/ruzin/stenoai), na configuração padrão essas etapas rodam no Mac. Existem versões alfa para Windows e Linux.`,
           `${factsLine('stenoai', 'pt', LABELS.pt)}`,
-          `Fique de fora se usa Windows ou Linux e quer um app pronto, porque essas versões estão em alfa, ou se tem um Mac com Intel, que as versões atuais não suportam. Segundo a documentação, as estatísticas de uso anônimas começam ativadas até você desativá-las nas configurações.`,
+          `Fique de fora se usa Windows ou Linux e quer um app pronto, porque essas versões estão em alfa, ou se tem um Mac com Intel, que as versões atuais não suportam. Segundo a [política de privacidade](https://stenoai.co/privacy/), as estatísticas de uso anônimas vêm ativadas por padrão e podem ser desativadas nas configurações.`,
         ],
       },
       pick_anarlog: {
         id: 'pick-anarlog',
         title: `${toolOf('anarlog').name}: Bloco de notas de código aberto com escolha local ou nuvem em cada etapa`,
         content: [
-          `**O Anarlog é um bloco de notas de reuniões de código aberto, antes chamado Hyprnote: você digita notas durante a chamada, ele grava o áudio do seu computador sem entrar como bot e depois escreve um resumo editável.** Segundo o README, a transcrição e os resumos podem rodar cada um no seu dispositivo, em um provedor de sua escolha ou no Anarlog Cloud opcional, e notas e transcrições ficam em um banco de dados local.`,
+          `**O Anarlog é um bloco de notas de reuniões de código aberto, antes chamado Hyprnote: você digita notas durante a chamada, ele grava o áudio do seu computador sem entrar como bot e depois escreve um resumo editável.** Segundo o [README](https://github.com/fastrepl/anarlog), a transcrição e os resumos podem rodar cada um no seu dispositivo, em um provedor de sua escolha ou no Anarlog Cloud opcional, e notas e transcrições ficam em um banco de dados local.`,
           `${factsLine('anarlog', 'pt', LABELS.pt)}`,
-          `Fique de fora se quer cada etapa no seu próprio computador sem conferir configurações: o registro o marca como Híbrido, e a transcrição local ao vivo é para Macs com Apple Silicon compatíveis. As versões para Windows e Linux são marcadas como beta.`,
+          `Fique de fora se quer cada etapa no seu próprio computador sem conferir configurações: segundo o [README](https://github.com/fastrepl/anarlog), você escolhe para a transcrição entre modelos no dispositivo, um servidor local, sua própria chave de API ou o Anarlog Cloud opcional, e a transcrição local ao vivo exige um Mac com Apple Silicon compatível. As versões para Windows e Linux são marcadas como beta.`,
         ],
       },
       pick_talat: {
         id: 'pick-talat',
         title: `${toolOf('talat').name}: App pago sem bot para Mac e Windows com opção de compra única`,
         content: [
-          `**O talat grava os dois lados de uma chamada em um Mac ou PC com Windows sem bot e, segundo o desenvolvedor, transcreve, identifica falantes e escreve resumos no mesmo computador.** Ele começa com um teste gratuito e depois exige uma licença, que pode ser uma assinatura ou uma compra única.`,
+          `**O talat grava os dois lados de uma chamada em um Mac ou PC com Windows sem bot e, segundo o [site](https://talat.app), transcreve, identifica falantes e escreve resumos no mesmo computador.** Ele começa com um teste gratuito e depois exige uma licença, que pode ser uma assinatura ou uma compra única.`,
           `${factsLine('talat', 'pt', LABELS.pt)}`,
-          `Fique de fora se quer um app gratuito ou de código aberto: ele é de código fechado e pago após o teste, e o app de Mac exige Apple Silicon. A política de privacidade cita um ping de diagnóstico e três recursos opcionais, um modelo de resumo na nuvem, a sincronização e o acesso MCP remoto, que podem enviar dados para fora do dispositivo.`,
+          `Fique de fora se quer um app gratuito ou código aberto: o [site](https://talat.app) o oferece como assinatura ou compra única após um teste gratuito e não cita nenhuma licença de código aberto, e o app de Mac exige Apple Silicon. A [política de privacidade](https://talat.app/privacy) cita um ping de diagnóstico e três recursos opcionais, desativados até você ativá-los, um modelo de resumo na nuvem, a sincronização e o acesso MCP remoto, que podem enviar dados para fora do dispositivo.`,
         ],
       },
       pick_clearminutes: {
         id: 'pick-clearminutes',
         title: `${toolOf('clearminutes').name}: Gravador para iPhone e iPad com apps para Mac e Windows`,
         content: [
-          `**O Clearminutes é um gravador de reuniões para iPhone e iPad com apps para Mac e Windows e, segundo o desenvolvedor, transcreve e resume no dispositivo, sem bot na chamada.** O plano gratuito tem transcrição ilimitada e limita por mês os resumos com IA, enquanto o Pro é uma assinatura e o site também cita uma compra única para o desktop.`,
+          `**O Clearminutes é um gravador de reuniões para iPhone e iPad com apps para Mac e Windows e, segundo o [site](https://clearminutes.app), transcreve e resume no dispositivo, sem bot na chamada.** O plano gratuito tem transcrição ilimitada e limita por mês os resumos com IA, enquanto o Pro é uma assinatura e o site também cita uma compra única para o desktop.`,
           `${factsLine('clearminutes', 'pt', LABELS.pt)}`,
-          `Fique de fora se quer código aberto ou um app para Linux, porque ele é de código fechado e o Linux só aparece como “em breve”. Se você depende todo dia dos resumos com IA, vai chegar ao limite do plano gratuito e precisar do Pro.`,
+          `Fique de fora se quer código aberto ou um app para Linux, porque o [site](https://clearminutes.app) não cita nenhuma licença de código aberto e o Linux só aparece lá como “em breve”. Se você depende todo dia dos resumos com IA, vai chegar ao limite do plano gratuito e precisar do Pro.`,
         ],
       },
       pick_viska: {
         id: 'pick-viska',
         title: `${toolOf('viska').name}: App pago para iPhone e Android com preço único`,
         content: [
-          `**O Viska é um app pago de notas de voz e transcrição de reuniões para iPhone, iPad e Android que, segundo o desenvolvedor, transcreve com Whisper e responde perguntas sobre a transcrição com um modelo de linguagem local no celular.** É uma compra única, sem assinatura, os modelos são baixados uma vez e, segundo o desenvolvedor, depois ele funciona offline.`,
+          `**O Viska é um app pago de notas de voz e transcrição de reuniões para iPhone, iPad e Android que, segundo o [site](https://viskalocal.com), transcreve com Whisper e responde perguntas sobre a transcrição com um modelo de linguagem local no celular.** É uma compra única, sem assinatura, os modelos são baixados uma vez e, segundo o desenvolvedor, depois ele funciona offline.`,
           `${factsLine('viska', 'pt', LABELS.pt)}`,
-          `Fique de fora se quer um app para computador ou um teste gratuito, porque o registro lista só celulares e o desenvolvedor não cita teste. Ele recomenda um iPhone 14 ou mais novo, ou um Android com 8 GB de RAM ou mais, e descreve a edição para Android como mais lenta.`,
+          `Fique de fora se quer um app para computador ou um teste gratuito, porque o [site](https://viskalocal.com) lista só apps para celular e diz que não há teste. O desenvolvedor recomenda um iPhone 14 ou mais novo, ou um Android com 8 GB de RAM ou mais, e descreve a edição para Android como mais lenta.`,
         ],
       },
       pick_diariz: {
         id: 'pick-diariz',
         title: `${toolOf('diariz').name}: Servidor auto-hospedado para equipes com rótulos de falante`,
         content: [
-          `**O Diariz é um servidor multiusuário de transcrição de reuniões, auto-hospedado, que você mesmo executa com Docker.** Ele transcreve com WhisperX, rotula falantes com pyannote e escreve atas e respostas de chat por meio de qualquer endpoint de modelo compatível com OpenAI que você configurar, por exemplo um servidor local do Ollama. O código-fonte é AGPL-3.0, e uma licença comercial é oferecida.`,
+          `**O Diariz é um servidor multiusuário de transcrição de reuniões, auto-hospedado, que você mesmo executa com Docker.** Ele transcreve com WhisperX, rotula falantes com pyannote e escreve atas e respostas de chat por meio de qualquer endpoint de modelo compatível com OpenAI que você configurar, por exemplo um servidor local do Ollama. O código-fonte é AGPL-3.0, e o [site](https://diariz.app) oferece uma licença comercial.`,
           `${factsLine('diariz', 'pt', LABELS.pt)}`,
-          `Fique de fora se quer um app de desktop de um clique, porque a instalação é com Docker Compose e o desenvolvedor indica uma placa de vídeo NVIDIA para o worker de transcrição. O texto do resumo vai para o endpoint de modelo que você configurar, então um endpoint hospedado o receberia.`,
+          `Fique de fora se quer um app de desktop de um clique, porque a instalação é com Docker Compose, o [README](https://github.com/kenhayward/Diariz) indica o NVIDIA Container Toolkit para o worker de transcrição e o [site](https://diariz.app) diz que roda em GPU ou CPU. O texto do resumo vai para o endpoint de modelo que você configurar, então um endpoint hospedado o receberia.`,
         ],
       },
       picksTable: {
@@ -2286,7 +2286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Gravar sem avisar os participantes.** Um app sem bot não mostra a ninguém que está gravando, então avise os participantes e peça consentimento onde a lei exigir. Esta página não é aconselhamento jurídico.`,
           `**Ignorar os limites do plano gratuito.** O Meetily coloca a identificação de falantes no nível Pro pago, e o plano gratuito do Clearminutes limita por mês os resumos com IA; leia a análise antes de depender de qualquer um dos dois em uma reunião recorrente.`,
           `**Escolher pela maior lista de plataformas.** Versões para celular podem ser betas ou apps complementares: o app de iPhone do Yogurt é um beta público, e os apps de celular do talat exigem uma licença. Confira a linha de cada opção antes de se organizar em torno de um celular.`,
-          `**Pular as letras miúdas sobre privacidade e atualizações.** Alguns apps citam partes online: a documentação do StenoAI diz que as estatísticas de uso anônimas começam ativadas, e a política de privacidade do talat cita um ping de diagnóstico. Confira também a data de atualização, porque um app sem atualização há meses pode estar abandonado.`,
+          `**Pular as letras miúdas sobre privacidade e atualizações.** Alguns apps citam partes online: a [política de privacidade do StenoAI](https://stenoai.co/privacy/) diz que as estatísticas de uso anônimas vêm ativadas por padrão, e a política de privacidade do talat cita um ping de diagnóstico. Confira também a data de atualização, porque um app sem atualização há meses pode estar abandonado.`,
         ],
       },
       faq: {
@@ -2294,9 +2294,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é o melhor app de IA local para notas de reunião?`, a: `Para a maioria, o Yogurt: é gratuito, tem licença MIT e roda em Mac, Windows e Linux. O Meetily e o StenoAI escrevem os resumos com um modelo local do Ollama, o Anarlog serve para quem faz as próprias notas e o talat é a opção paga com compra única; em celulares escolha o Clearminutes ou o Viska, e para um servidor compartilhado o Diariz. A escolha certa depende do seu dispositivo e de você preferir um app gratuito ou pago.` },
-          { q: `Quais apps de notas de reunião não entram na chamada como bot?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat e Clearminutes gravam no seu próprio dispositivo, sem bot na chamada, segundo os desenvolvedores. O ${reviewLink('vexa', 'pt')} é o oposto: ele envia um bot ao Google Meet, Microsoft Teams ou Zoom e você mesmo o hospeda; segundo a documentação, o início rápido usa um token de voz para texto hospedado, a menos que você o aponte para um serviço próprio.` },
+          { q: `Quais apps de notas de reunião não entram na chamada como bot?`, a: `Yogurt, Meetily, StenoAI, Anarlog, talat e Clearminutes gravam no seu próprio dispositivo, sem bot na chamada, segundo os desenvolvedores. O ${reviewLink('vexa', 'pt')} é o oposto: ele envia um bot ao Google Meet, Microsoft Teams ou Zoom e você mesmo o hospeda; segundo o [README](https://github.com/Vexa-ai/vexa), o início rápido usa um token de voz para texto hospedado, a menos que você o aponte para um serviço próprio.` },
           { q: `Quais apps de notas de reunião funcionam no iPhone ou em um celular Android?`, a: `O Clearminutes cobre iPhone e iPad com apps para Mac e Windows, e o Viska cobre iPhone, iPad e Android. O Yogurt tem um app de iPhone em beta público, e os apps de celular do talat exigem uma licença. A tabela final reúne todos os apps etiquetados que mostram iOS ou Android em Plataformas.` },
-          { q: `Quais destes apps de notas de reunião são gratuitos?`, a: `Yogurt e StenoAI constam como gratuitos, e o Diariz é gratuito sob AGPL-3.0, com licença comercial oferecida. Meetily, Anarlog e Clearminutes são freemium, com uma edição ou plano gratuito e um nível pago. talat e Viska são pagos, e o talat começa com um teste gratuito; consulte cada análise para saber os limites.` },
+          { q: `Quais destes apps de notas de reunião são gratuitos?`, a: `Yogurt e StenoAI são gratuitos e têm licença MIT, segundo os desenvolvedores, e o Diariz é gratuito para auto-hospedar sob AGPL-3.0, com licença comercial oferecida. Meetily, Anarlog e Clearminutes são freemium, com uma edição ou plano gratuito e um nível pago. talat e Viska são pagos, e o talat começa com um teste gratuito; consulte cada análise para saber os limites.` },
           { q: `Os apps locais de notas de reunião precisam de internet?`, a: `Geralmente uma vez: os apps locais baixam modelos de voz e de resumo no primeiro uso e depois as etapas principais podem rodar sem conexão, segundo os desenvolvedores. A coluna Execução mostra Local ou Híbrido, e um app híbrido como o Anarlog pode enviar áudio ou texto a um provedor de sua escolha. Para conferir a sua própria configuração, desligue a rede depois do download e grave uma reunião de teste curta.` },
           { q: `Preciso avisar as pessoas de que estou gravando?`, a: `Muitas vezes sim, mas depende de onde você e os participantes estão: as regras sobre gravar chamadas variam de país para país, e algumas exigem o acordo de todos. Um app sem bot não mostra a ninguém que está gravando, então avise os participantes e peça consentimento onde a lei exigir. O PromptQuorum não dá aconselhamento jurídico; confira as regras que se aplicam a você.` },
           { q: `Qual é a diferença entre notas de reunião, ditado e voz para texto?`, a: `Um app de notas de reunião grava uma chamada ou uma sala e devolve uma transcrição com um resumo, notas ou tarefas. O ditado digita o que você diz em outro app enquanto fala, e a voz para texto transforma uma gravação existente em transcrição. Muitos apps fazem mais de uma coisa; para essas tarefas veja a [lista de ditado](/pt/power-local-llm/best-offline-dictation-apps) e a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps).` },
@@ -2380,7 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**لمعظم الناس، ثبّت Yogurt: مجاني وبترخيص MIT، وبحسب مطوّره يسجّل الاجتماعات ويفرّغها ويلخّصها على حاسوب Mac أو Windows أو Linux لديك، دون روبوت داخل المكالمة.** على iPhone اختر Clearminutes، وعلى Android اختر Viska، ولتطبيق مدفوع لنظامي Mac وWindows مع خيار الشراء لمرة واحدة اختر talat، ولخادم مشترك اختر Diariz. هذه القائمة لمحاضر الاجتماعات؛ وللكتابة بالصوت راجع [قائمة الإملاء](/ar/power-local-llm/best-offline-dictation-apps)، وللتسجيلات المجردة [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**لمعظم الناس، ثبّت Yogurt: مجاني وبترخيص MIT، وبحسب مطوّره يسجّل الاجتماعات ويفرّغها ويلخّصها على حاسوب Mac أو Windows أو Linux لديك، دون روبوت داخل المكالمة.** على iPhone اختر Clearminutes، وعلى Android اختر Viska، ولخادم مشترك اختر Diariz.`,
     quickAnswerTop: {
       ar: {
         question: `ما أفضل تطبيق محاضر اجتماعات بالذكاء الاصطناعي المحلي؟`,
@@ -2448,72 +2448,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yogurt',
         title: `${toolOf('yogurt').name}: تطبيق مجاني شامل لأنظمة Mac وWindows وLinux`,
         content: [
-          `**Yogurt تطبيق مجاني لمحاضر الاجتماعات بترخيص MIT، يسجّل الميكروفون والصوت الصادر من حاسوبك دون روبوت داخل المكالمة.** وبحسب مطوّره يفرّغ الصوت بنموذج Parakeet أو Whisper ويكتب الملخصات بنموذج محلي مفتوح الأوزان، ويذكر ملف README أنه لا يحتاج حسابًا. يعمل على Mac وWindows وLinux، وتطبيق iPhone في مرحلة تجريبية عامة.`,
+          `**Yogurt تطبيق مجاني لمحاضر الاجتماعات بترخيص MIT، يسجّل الميكروفون والصوت الصادر من حاسوبك دون روبوت داخل المكالمة.** وبحسب مطوّره يفرّغ الصوت بنموذج Parakeet أو Whisper ويكتب الملخصات بنموذج محلي مفتوح الأوزان، ويذكر ملف [README](https://github.com/FrigadeHQ/yogurt) أنه لا يحتاج حسابًا. يعمل على Mac وWindows وLinux، وبحسب [موقع المطوّر](https://yogurt.so) فإن تطبيق iPhone في مرحلة تجريبية عامة.`,
           `${factsLine('yogurt', 'ar', LABELS.ar)}`,
-          `تجاوزه إن كان حاسوبك أقل من 8 GB من الذاكرة، وهو الحد الأدنى في ملف README، أو إن احتجت تطبيق iPhone مكتملًا، لأن هذا الإصدار تجريبي عام. الوصول الاختياري لتطبيقات الذكاء الاصطناعي متوقف افتراضيًا؛ وبحسب README لا يوجد رمز مميّز لكل تطبيق، لذا يستطيع أي تطبيق يعمل تحت حسابك القراءة ما دام الوصول مفعّلًا.`,
+          `تجاوزه إن كان حاسوبك أقل من 8 GB من الذاكرة، وهو الحد الأدنى في ملف README، أو إن احتجت تطبيق iPhone مكتملًا، لأن هذا الإصدار تجريبي عام. الوصول الاختياري لتطبيقات الذكاء الاصطناعي متوقف افتراضيًا؛ وبحسب [README](https://github.com/FrigadeHQ/yogurt) لا يوجد رمز مميّز لكل تطبيق، لذا يستطيع أي تطبيق يعمل تحت حسابك القراءة ما دام الوصول مفعّلًا.`,
         ],
       },
       pick_meetily: {
         id: 'pick-meetily',
         title: `${toolOf('meetily').name}: تطبيق مفتوح المصدر بملخصات محلية عبر Ollama`,
         content: [
-          `**Meetily مساعد اجتماعات بترخيص MIT لأنظمة Windows وMac بمعالج Apple Silicon وLinux بمعمارية x86_64، يلتقط صوت النظام دون روبوت اجتماعات.** يفرّغ الصوت بنموذج Whisper أو Parakeet، ويكتب الملخص افتراضيًا بنموذج محلي عبر Ollama؛ ومزوّدو السحابة بديل اختياري لهذه الخطوة.`,
+          `**Meetily مساعد اجتماعات بترخيص MIT لأنظمة Windows وMac بمعالج Apple Silicon وLinux، يلتقط صوت النظام دون روبوت اجتماعات.** يفرّغ الصوت بنموذج Whisper أو Parakeet، ويكتب الملخص بحسب ملف [README](https://github.com/Zackriya-Solutions/meetily) بنموذج محلي عبر Ollama؛ ومزوّدو السحابة بديل اختياري لهذه الخطوة.`,
           `${factsLine('meetily', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت تمييز المتحدثين دون دفع، لأن المطوّر يضعه في مستوى Pro المدفوع. كما يتطلب مسار الملخص الافتراضي تثبيت Ollama، وإصدار Mac مخصص لمعالجات Apple Silicon فقط.`,
+          `تجاوزه إن أردت تمييز المتحدثين دون دفع، لأن [موقع المطوّر](https://meetily.ai) يضعه في مستوى Pro المدفوع. كما يتطلب مسار الملخص الموصى به تثبيت Ollama، وإصدار Mac مخصص لمعالجات Apple Silicon فقط.`,
         ],
       },
       pick_stenoai: {
         id: 'pick-stenoai',
         title: `${toolOf('stenoai').name}: تطبيق مجاني لأجهزة Mac بمعالج Apple Silicon بملخصات محلية`,
         content: [
-          `**StenoAI تطبيق ملاحظات مجاني بترخيص MIT لأجهزة Mac بمعالج Apple Silicon، يسجّل الميكروفون وصوت النظام، ويفرّغ الصوت بنموذج Parakeet أو Whisper، ويكتب الملخص بنموذج Ollama محلي.** لا ينضم أي روبوت إلى المكالمة، ويقول المطوّر إن هذه الخطوات تعمل على جهاز Mac في الإعداد الافتراضي. وتتوفر إصدارات ألفا لنظامي Windows وLinux.`,
+          `**StenoAI تطبيق ملاحظات مجاني بترخيص MIT لأجهزة Mac بمعالج Apple Silicon، يسجّل الميكروفون وصوت النظام، ويفرّغ الصوت بنموذج Parakeet أو Whisper، ويكتب الملخص بنموذج Ollama محلي.** لا ينضم أي روبوت إلى المكالمة، وبحسب ملف [README](https://github.com/ruzin/stenoai) تعمل هذه الخطوات على جهاز Mac في الإعداد الافتراضي. وتتوفر إصدارات ألفا لنظامي Windows وLinux.`,
           `${factsLine('stenoai', 'ar', LABELS.ar)}`,
-          `تجاوزه إن كنت تستخدم Windows أو Linux وتريد تطبيقًا مكتملًا، لأن هذين الإصدارين في مرحلة ألفا، أو إن كان لديك Mac بمعالج Intel، إذ لا تدعمه الإصدارات الحالية. وبحسب التوثيق فإحصاءات الاستخدام المجهولة مفعّلة حتى توقفها من الإعدادات.`,
+          `تجاوزه إن كنت تستخدم Windows أو Linux وتريد تطبيقًا مكتملًا، لأن هذين الإصدارين في مرحلة ألفا، أو إن كان لديك Mac بمعالج Intel، إذ لا تدعمه الإصدارات الحالية. وبحسب [سياسة الخصوصية](https://stenoai.co/privacy/) فإحصاءات الاستخدام المجهولة مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات.`,
         ],
       },
       pick_anarlog: {
         id: 'pick-anarlog',
         title: `${toolOf('anarlog').name}: دفتر ملاحظات مفتوح المصدر مع اختيار المحلي أو السحابة لكل خطوة`,
         content: [
-          `**Anarlog دفتر ملاحظات مفتوح المصدر للاجتماعات، كان اسمه Hyprnote: تكتب ملاحظاتك أثناء المكالمة، فيسجّل صوت حاسوبك دون الانضمام كروبوت، ثم يكتب ملخصًا قابلًا للتحرير.** وبحسب ملف README يمكن تشغيل التفريغ والملخصات كلٌّ على جهازك أو لدى مزوّد تختاره أو عبر Anarlog Cloud الاختياري، وتُحفظ الملاحظات والتفريغات في قاعدة بيانات محلية.`,
+          `**Anarlog دفتر ملاحظات مفتوح المصدر للاجتماعات، كان اسمه Hyprnote: تكتب ملاحظاتك أثناء المكالمة، فيسجّل صوت حاسوبك دون الانضمام كروبوت، ثم يكتب ملخصًا قابلًا للتحرير.** وبحسب ملف [README](https://github.com/fastrepl/anarlog) يمكن تشغيل التفريغ والملخصات كلٌّ على جهازك أو لدى مزوّد تختاره أو عبر Anarlog Cloud الاختياري، وتُحفظ الملاحظات والتفريغات في قاعدة بيانات محلية.`,
           `${factsLine('anarlog', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت كل خطوة على حاسوبك دون مراجعة الإعدادات: فسجله يصنّفه هجينًا، والتفريغ المحلي المباشر مخصص لأجهزة Mac المدعومة بمعالج Apple Silicon. وإصدارا Windows وLinux موسومان بالتجريبي.`,
+          `تجاوزه إن أردت كل خطوة على حاسوبك دون مراجعة الإعدادات: فبحسب ملف [README](https://github.com/fastrepl/anarlog) تختار للتفريغ بين نماذج على جهازك وخادم محلي ومفتاح API خاص بك أو Anarlog Cloud الاختياري، ويحتاج التفريغ المحلي المباشر إلى جهاز Mac مدعوم بمعالج Apple Silicon. وإصدارا Windows وLinux موسومان بالتجريبي.`,
         ],
       },
       pick_talat: {
         id: 'pick-talat',
         title: `${toolOf('talat').name}: تطبيق مدفوع بلا روبوت لنظامي Mac وWindows مع خيار الشراء لمرة واحدة`,
         content: [
-          `**يسجّل talat جانبي المكالمة على Mac أو حاسوب Windows دون روبوت، وبحسب مطوّره يفرّغ الصوت ويميّز المتحدثين ويكتب الملخصات على الحاسوب نفسه.** يبدأ بفترة تجريبية مجانية ثم يحتاج إلى ترخيص، إما اشتراكًا وإما شراءً لمرة واحدة.`,
+          `**يسجّل talat جانبي المكالمة على Mac أو حاسوب Windows دون روبوت، وبحسب [موقع مطوّره](https://talat.app) يفرّغ الصوت ويميّز المتحدثين ويكتب الملخصات على الحاسوب نفسه.** يبدأ بفترة تجريبية مجانية ثم يحتاج إلى ترخيص، إما اشتراكًا وإما شراءً لمرة واحدة.`,
           `${factsLine('talat', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت تطبيقًا مجانيًا أو مفتوح المصدر: فهو مغلق المصدر ومدفوع بعد الفترة التجريبية، وتطبيق Mac يحتاج إلى Apple Silicon. وتذكر سياسة الخصوصية فحص تشخيص (ping) وثلاث ميزات اختيارية، هي نموذج سحابي للملخصات والمزامنة والوصول البعيد عبر MCP، قد ترسل بيانات خارج الجهاز.`,
+          `تجاوزه إن أردت تطبيقًا مجانيًا أو شيفرة مفتوحة: فـ[الموقع](https://talat.app) يعرضه باشتراك أو بشراء لمرة واحدة بعد فترة تجريبية مجانية ولا يذكر أي ترخيص مفتوح المصدر، وتطبيق Mac يحتاج إلى Apple Silicon. وتذكر [سياسة الخصوصية](https://talat.app/privacy) فحص تشخيص (ping) وثلاث ميزات اختيارية تبقى متوقفة حتى تفعّلها، هي نموذج سحابي للملخصات والمزامنة والوصول البعيد عبر MCP، قد ترسل بيانات خارج الجهاز.`,
         ],
       },
       pick_clearminutes: {
         id: 'pick-clearminutes',
         title: `${toolOf('clearminutes').name}: مسجّل لأجهزة iPhone وiPad مع تطبيقين لنظامي Mac وWindows`,
         content: [
-          `**Clearminutes مسجّل اجتماعات لأجهزة iPhone وiPad مع تطبيقين لنظامي Mac وWindows، وبحسب مطوّره يفرّغ ويلخّص على الجهاز دون روبوت في المكالمة.** تتيح الخطة المجانية تفريغًا غير محدود وتضع حدًا شهريًا لملخصات الذكاء الاصطناعي، بينما Pro اشتراك، ويذكر الموقع أيضًا شراءً لمرة واحدة لنسخة سطح المكتب.`,
+          `**Clearminutes مسجّل اجتماعات لأجهزة iPhone وiPad مع تطبيقين لنظامي Mac وWindows، وبحسب [موقعه](https://clearminutes.app) يفرّغ ويلخّص على الجهاز دون روبوت في المكالمة.** تتيح الخطة المجانية تفريغًا غير محدود وتضع حدًا شهريًا لملخصات الذكاء الاصطناعي، بينما Pro اشتراك، ويذكر الموقع أيضًا شراءً لمرة واحدة لنسخة سطح المكتب.`,
           `${factsLine('clearminutes', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت مفتوح المصدر أو تطبيق Linux، لأنه مغلق المصدر وLinux مذكور فيه «قريبًا» فقط. وإن اعتمدت يوميًا على ملخصات الذكاء الاصطناعي فستبلغ حد الخطة المجانية وتحتاج إلى Pro.`,
+          `تجاوزه إن أردت مفتوح المصدر أو تطبيق Linux، لأن [موقعه](https://clearminutes.app) لا يذكر ترخيصًا مفتوح المصدر وLinux مذكور فيه «قريبًا» فقط. وإن اعتمدت يوميًا على ملخصات الذكاء الاصطناعي فستبلغ حد الخطة المجانية وتحتاج إلى Pro.`,
         ],
       },
       pick_viska: {
         id: 'pick-viska',
         title: `${toolOf('viska').name}: تطبيق مدفوع لأجهزة iPhone وAndroid بسعر لمرة واحدة`,
         content: [
-          `**Viska تطبيق مدفوع للملاحظات الصوتية وتفريغ الاجتماعات لأجهزة iPhone وiPad وAndroid، وبحسب مطوّره يفرّغ الصوت بنموذج Whisper ويجيب عن أسئلة حول التفريغ بنموذج لغوي محلي على الهاتف.** هو شراء لمرة واحدة دون اشتراك، وتُنزَّل النماذج مرة واحدة، ويقول المطوّر إنه يعمل بعد ذلك دون اتصال.`,
+          `**Viska تطبيق مدفوع للملاحظات الصوتية وتفريغ الاجتماعات لأجهزة iPhone وiPad وAndroid، وبحسب [موقعه](https://viskalocal.com) يفرّغ الصوت بنموذج Whisper ويجيب عن أسئلة حول التفريغ بنموذج لغوي محلي على الهاتف.** هو شراء لمرة واحدة دون اشتراك، وتُنزَّل النماذج مرة واحدة، ويقول المطوّر إنه يعمل بعد ذلك دون اتصال.`,
           `${factsLine('viska', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت تطبيقًا للحاسوب أو فترة تجريبية مجانية، لأن سجله يذكر الهواتف فقط ولا يذكر المطوّر فترة تجريبية. ويوصي المطوّر بهاتف iPhone 14 أو أحدث، أو بهاتف Android بذاكرة 8 GB أو أكثر، ويصف إصدار Android بأنه أبطأ.`,
+          `تجاوزه إن أردت تطبيقًا للحاسوب أو فترة تجريبية مجانية، لأن [الموقع](https://viskalocal.com) يعرض تطبيقات الهواتف فقط ويذكر أنه لا توجد فترة تجريبية. ويوصي المطوّر بهاتف iPhone 14 أو أحدث، أو بهاتف Android بذاكرة 8 GB أو أكثر، ويصف إصدار Android بأنه أبطأ.`,
         ],
       },
       pick_diariz: {
         id: 'pick-diariz',
         title: `${toolOf('diariz').name}: خادم مستضاف ذاتيًا للفرق مع تمييز المتحدثين`,
         content: [
-          `**Diariz خادم متعدد المستخدمين لتفريغ الاجتماعات، مستضاف ذاتيًا، تشغّله بنفسك عبر Docker.** يفرّغ الصوت بنموذج WhisperX ويميّز المتحدثين بـ pyannote، ويكتب المحاضر وإجابات المحادثة عبر أي نقطة نهاية لنموذج متوافقة مع OpenAI تضبطها، مثل خادم Ollama محلي. شيفرته المصدرية بترخيص AGPL-3.0، ويُعرض ترخيص تجاري.`,
+          `**Diariz خادم متعدد المستخدمين لتفريغ الاجتماعات، مستضاف ذاتيًا، تشغّله بنفسك عبر Docker.** يفرّغ الصوت بنموذج WhisperX ويميّز المتحدثين بـ pyannote، ويكتب المحاضر وإجابات المحادثة عبر أي نقطة نهاية لنموذج متوافقة مع OpenAI تضبطها، مثل خادم Ollama محلي. شيفرته المصدرية بترخيص AGPL-3.0، ويعرض [موقعه](https://diariz.app) ترخيصًا تجاريًا.`,
           `${factsLine('diariz', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت تطبيق سطح مكتب بنقرة واحدة، لأن الإعداد يتم بتثبيت Docker Compose ويذكر المطوّر بطاقة رسومات NVIDIA لعامل التفريغ. ويُرسَل نص الملخص إلى نقطة نهاية النموذج التي تضبطها، فإن كانت مستضافة لدى طرف آخر استلمته.`,
+          `تجاوزه إن أردت تطبيق سطح مكتب بنقرة واحدة، لأن الإعداد يتم بتثبيت Docker Compose ويذكر [README](https://github.com/kenhayward/Diariz) أداة NVIDIA Container Toolkit لعامل التفريغ، ويقول [الموقع](https://diariz.app) إنه يعمل على GPU أو CPU. ويُرسَل نص الملخص إلى نقطة نهاية النموذج التي تضبطها، فإن كانت مستضافة لدى طرف آخر استلمته.`,
         ],
       },
       picksTable: {
@@ -2557,7 +2557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**التسجيل دون إخبار المشاركين.** لا يُظهر التطبيق الذي بلا روبوت لأحد أنه يسجّل، فأخبر المشاركين واحصل على موافقتهم حيث يشترط القانون ذلك. هذه الصفحة ليست استشارة قانونية.`,
           `**إغفال حدود الخطة المجانية.** يضع Meetily تمييز المتحدثين في مستوى Pro المدفوع، وتضع الخطة المجانية في Clearminutes حدًا شهريًا لملخصات الذكاء الاصطناعي؛ فاقرأ المراجعة قبل الاعتماد على أيٍّ منهما في اجتماع دوري.`,
           `**الاختيار حسب أطول قائمة منصات.** قد تكون إصدارات الهاتف تجريبية أو تطبيقات مرافقة: تطبيق iPhone من Yogurt تجريبي عام، وتطبيقا الهاتف من talat يحتاجان إلى ترخيص. راجع سطر كل خيار قبل أن تبني خطتك حول الهاتف.`,
-          `**تخطّي التفاصيل الدقيقة عن الخصوصية والتحديثات.** تذكر بعض التطبيقات أجزاءً تعمل عبر الإنترنت: يقول توثيق StenoAI إن إحصاءات الاستخدام المجهولة تبدأ مفعّلة، وتذكر سياسة الخصوصية في talat فحص تشخيص (ping). وراجع تاريخ التحديث أيضًا، فقد لا يكون التطبيق الذي لم يُحدَّث منذ أشهر مصانًا.`,
+          `**تخطّي التفاصيل الدقيقة عن الخصوصية والتحديثات.** تذكر بعض التطبيقات أجزاءً تعمل عبر الإنترنت: تقول [سياسة الخصوصية في StenoAI](https://stenoai.co/privacy/) إن إحصاءات الاستخدام المجهولة مفعّلة افتراضيًا، وتذكر سياسة الخصوصية في talat فحص تشخيص (ping). وراجع تاريخ التحديث أيضًا، فقد لا يكون التطبيق الذي لم يُحدَّث منذ أشهر مصانًا.`,
         ],
       },
       faq: {
@@ -2565,9 +2565,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل تطبيق محاضر اجتماعات بالذكاء الاصطناعي المحلي؟`, a: `لمعظم الناس Yogurt: مجاني وبترخيص MIT ويعمل على Mac وWindows وLinux. يكتب Meetily وStenoAI الملخصات بنموذج Ollama محلي، ويناسب Anarlog من يدوّن ملاحظاته بنفسه، وtalat هو الخيار المدفوع مع شراء لمرة واحدة؛ وعلى الهواتف اختر Clearminutes أو Viska، ولخادم مشترك اختر Diariz. يعتمد الاختيار الصحيح على جهازك وعلى رغبتك في تطبيق مجاني أو مدفوع.` },
-          { q: `أي تطبيقات محاضر الاجتماعات لا تنضم إلى المكالمة كروبوت؟`, a: `يسجّل Yogurt وMeetily وStenoAI وAnarlog وtalat وClearminutes على جهازك دون روبوت داخل المكالمة، بحسب مطوّريها. أما ${reviewLink('vexa', 'ar')} فهو العكس: يرسل روبوتًا إلى Google Meet أو Microsoft Teams أو Zoom وتستضيفه بنفسك؛ وبحسب توثيقه يستخدم البدء السريع رمزًا مستضافًا لتحويل الكلام إلى نص ما لم توجّهه إلى خدمتك الخاصة.` },
+          { q: `أي تطبيقات محاضر الاجتماعات لا تنضم إلى المكالمة كروبوت؟`, a: `يسجّل Yogurt وMeetily وStenoAI وAnarlog وtalat وClearminutes على جهازك دون روبوت داخل المكالمة، بحسب مطوّريها. أما ${reviewLink('vexa', 'ar')} فهو العكس: يرسل روبوتًا إلى Google Meet أو Microsoft Teams أو Zoom وتستضيفه بنفسك؛ وبحسب [README](https://github.com/Vexa-ai/vexa) الخاص به يستخدم البدء السريع رمزًا مستضافًا لتحويل الكلام إلى نص ما لم توجّهه إلى خدمتك الخاصة.` },
           { q: `أي تطبيقات محاضر الاجتماعات تعمل على iPhone أو هاتف Android؟`, a: `يغطي Clearminutes أجهزة iPhone وiPad مع تطبيقين لنظامي Mac وWindows، ويغطي Viska أجهزة iPhone وiPad وAndroid. ولدى Yogurt تطبيق iPhone في مرحلة تجريبية عامة، وتطبيقا الهاتف من talat يحتاجان إلى ترخيص. ويسرد الجدول الأخير كل تطبيق موسوم يعرض iOS أو Android تحت «المنصات».` },
-          { q: `أي تطبيقات محاضر الاجتماعات هذه مجانية؟`, a: `Yogurt وStenoAI مسجلان كمجانيين، وDiariz مجاني بترخيص AGPL-3.0 مع ترخيص تجاري معروض. أما Meetily وAnarlog وClearminutes فمجانية جزئيًا، بإصدار أو خطة مجانية ومستوى مدفوع. وtalat وViska مدفوعان، ويبدأ talat بفترة تجريبية مجانية؛ راجع كل مراجعة لمعرفة الحدود.` },
+          { q: `أي تطبيقات محاضر الاجتماعات هذه مجانية؟`, a: `بحسب مطوّريهما، Yogurt وStenoAI مجانيان وبترخيص MIT، وDiariz مجاني للاستضافة الذاتية بترخيص AGPL-3.0 مع ترخيص تجاري معروض. أما Meetily وAnarlog وClearminutes فمجانية جزئيًا، بإصدار أو خطة مجانية ومستوى مدفوع. وtalat وViska مدفوعان، ويبدأ talat بفترة تجريبية مجانية؛ راجع كل مراجعة لمعرفة الحدود.` },
           { q: `هل تحتاج تطبيقات محاضر الاجتماعات المحلية إلى الإنترنت؟`, a: `عادة مرة واحدة: تنزّل التطبيقات المحلية نماذج الصوت والملخصات عند أول استخدام، وبعد ذلك يمكن أن تعمل الخطوات الرئيسية دون اتصال، بحسب المطوّرين. يعرض عمود «التشغيل» محلي أو هجين، وقد يرسل تطبيق هجين مثل Anarlog الصوت أو النص إلى مزوّد تختاره. وللتحقق من إعدادك، افصل الشبكة بعد التنزيل وسجّل اجتماعًا تجريبيًا قصيرًا.` },
           { q: `هل يجب أن أخبر الناس بأنني أسجّل؟`, a: `في كثير من الأحيان نعم، لكن ذلك يعتمد على مكان وجودك ووجود المشاركين: تختلف قواعد تسجيل المكالمات من بلد إلى آخر، وبعضها يشترط موافقة الجميع. ولا يُظهر التطبيق الذي بلا روبوت لأحد أنه يسجّل، فأخبر المشاركين واحصل على موافقتهم حيث يشترط القانون ذلك. لا تقدّم PromptQuorum استشارة قانونية؛ فراجع القواعد التي تنطبق عليك.` },
           { q: `ما الفرق بين محاضر الاجتماعات والإملاء وتحويل الكلام إلى نص؟`, a: `يسجّل تطبيق محاضر الاجتماعات مكالمة أو قاعة اجتماع ويعيد تفريغًا مع ملخص أو ملاحظات أو مهامّ. أما الإملاء فيكتب ما تقوله في تطبيق آخر أثناء حديثك، وتحويل الكلام إلى نص يحوّل تسجيلًا موجودًا إلى تفريغ. وتؤدي تطبيقات كثيرة أكثر من مهمة؛ ولتلك المهام راجع [قائمة الإملاء](/ar/power-local-llm/best-offline-dictation-apps) و[قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps).` },
@@ -2651,7 +2651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**대부분의 사용자에게는 Yogurt를 추천합니다. 무료이고 MIT 라이선스이며, 개발사에 따르면 Mac, Windows, Linux 컴퓨터에서 회의를 녹음하고 받아쓰고 요약하며 통화에 봇이 들어오지 않습니다.** iPhone에서는 Clearminutes, Android에서는 Viska, 1회 결제 옵션이 있는 Mac·Windows 유료 앱을 원하면 talat, 공유 서버가 필요하면 Diariz를 고르십시오. 이 목록은 회의록용입니다. 목소리로 입력하려면 [받아쓰기 앱 목록](/ko/power-local-llm/best-offline-dictation-apps)을, 단순 녹음은 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오.`,
+    leadAnswerBlock: `**대부분의 사용자에게는 Yogurt를 추천합니다. 무료이고 MIT 라이선스이며, 개발사에 따르면 Mac, Windows, Linux 컴퓨터에서 회의를 녹음하고 받아쓰고 요약하며 통화에 봇이 들어오지 않습니다.** iPhone에서는 Clearminutes, Android에서는 Viska, 공유 서버가 필요하면 Diariz를 고르십시오.`,
     quickAnswerTop: {
       ko: {
         question: `가장 좋은 로컬 AI 회의록 앱은 무엇입니까?`,
@@ -2719,72 +2719,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yogurt',
         title: `${toolOf('yogurt').name}: Mac, Windows, Linux에서 쓰는 무료 만능 앱`,
         content: [
-          `**Yogurt는 무료이며 MIT 라이선스인 회의록 앱으로, 마이크와 컴퓨터에서 나오는 소리를 녹음하며 통화에 봇이 들어오지 않습니다.** 개발사에 따르면 Parakeet 또는 Whisper로 받아쓰고 로컬 오픈 웨이트 모델로 요약을 작성하며, README는 계정이 필요 없다고 설명합니다. Mac, Windows, Linux에서 실행되고 iPhone 앱은 공개 베타입니다.`,
+          `**Yogurt는 무료이며 MIT 라이선스인 회의록 앱으로, 마이크와 컴퓨터에서 나오는 소리를 녹음하며 통화에 봇이 들어오지 않습니다.** 개발사에 따르면 Parakeet 또는 Whisper로 받아쓰고 로컬 오픈 웨이트 모델로 요약을 작성하며, [README](https://github.com/FrigadeHQ/yogurt)는 계정이 필요 없다고 설명합니다. Mac, Windows, Linux에서 실행되고 개발사 [웹사이트](https://yogurt.so)에 따르면 iPhone 앱은 공개 베타입니다.`,
           `${factsLine('yogurt', 'ko', LABELS.ko)}`,
-          `컴퓨터 메모리가 8 GB 미만이라면(README가 최소 사양으로 밝힙니다) 맞지 않고, 완성된 iPhone 앱이 필요한 경우에도 그렇습니다. iPhone 버전은 공개 베타입니다. 선택 사항인 AI 앱 접근 기능은 기본적으로 꺼져 있고, README에 따르면 앱별 토큰이 없어 접근을 켜 두는 동안에는 내 계정으로 실행되는 어떤 앱이든 읽을 수 있습니다.`,
+          `컴퓨터 메모리가 8 GB 미만이라면(README가 최소 사양으로 밝힙니다) 맞지 않고, 완성된 iPhone 앱이 필요한 경우에도 그렇습니다. iPhone 버전은 공개 베타입니다. 선택 사항인 AI 앱 접근 기능은 기본적으로 꺼져 있고, [README](https://github.com/FrigadeHQ/yogurt)에 따르면 앱별 토큰이 없어 접근을 켜 두는 동안에는 내 계정으로 실행되는 어떤 앱이든 읽을 수 있습니다.`,
         ],
       },
       pick_meetily: {
         id: 'pick-meetily',
         title: `${toolOf('meetily').name}: Ollama로 로컬 요약을 만드는 오픈소스 앱`,
         content: [
-          `**Meetily는 MIT 라이선스의 회의 도우미로, Windows, Apple Silicon Mac, x86_64 Linux를 지원하며 회의 봇 없이 시스템 소리를 가져옵니다.** Whisper 또는 Parakeet로 받아쓰고, 요약은 기본값으로 Ollama를 통한 로컬 모델이 작성합니다. 클라우드 제공업체는 이 단계를 대신하는 선택 사항입니다.`,
+          `**Meetily는 MIT 라이선스의 회의 도우미로, Windows, Apple Silicon Mac, Linux를 지원하며 회의 봇 없이 시스템 소리를 가져옵니다.** Whisper 또는 Parakeet로 받아쓰고, [README](https://github.com/Zackriya-Solutions/meetily)에 따르면 요약은 Ollama를 통한 로컬 모델이 작성합니다. 클라우드 제공업체는 이 단계의 선택 가능한 대안입니다.`,
           `${factsLine('meetily', 'ko', LABELS.ko)}`,
-          `화자 식별을 무료로 쓰고 싶다면 맞지 않습니다. 개발사는 이 기능을 유료 Pro 등급에 둡니다. 기본 요약 경로는 Ollama가 설치되어 있어야 하며, Mac 버전은 Apple Silicon 전용입니다.`,
+          `화자 식별을 무료로 쓰고 싶다면 맞지 않습니다. 개발사 [웹사이트](https://meetily.ai)는 이 기능을 유료 Pro 등급에 둡니다. 권장 요약 경로는 Ollama가 설치되어 있어야 하며, Mac 버전은 Apple Silicon 전용입니다.`,
         ],
       },
       pick_stenoai: {
         id: 'pick-stenoai',
         title: `${toolOf('stenoai').name}: 로컬 요약을 쓰는 Apple Silicon Mac용 무료 앱`,
         content: [
-          `**StenoAI는 Apple Silicon Mac용 무료 MIT 라이선스 메모 앱으로, 마이크와 시스템 소리를 녹음하고 Parakeet 또는 Whisper로 받아쓰며 로컬 Ollama 모델로 요약을 작성합니다.** 통화에 봇이 들어오지 않으며, 개발사에 따르면 기본 설정에서는 이 단계들이 Mac에서 실행됩니다. Windows와 Linux용 알파 버전이 있습니다.`,
+          `**StenoAI는 Apple Silicon Mac용 무료 MIT 라이선스 메모 앱으로, 마이크와 시스템 소리를 녹음하고 Parakeet 또는 Whisper로 받아쓰며 로컬 Ollama 모델로 요약을 작성합니다.** 통화에 봇이 들어오지 않으며, [README](https://github.com/ruzin/stenoai)에 따르면 기본 설정에서는 이 단계들이 Mac에서 실행됩니다. Windows와 Linux용 알파 버전이 있습니다.`,
           `${factsLine('stenoai', 'ko', LABELS.ko)}`,
-          `Windows나 Linux에서 완성된 앱이 필요하다면 맞지 않습니다. 해당 버전은 알파입니다. 현재 버전이 지원하지 않는 Intel Mac도 마찬가지입니다. 문서에 따르면 익명 사용 통계는 설정에서 끄기 전까지 켜져 있습니다.`,
+          `Windows나 Linux에서 완성된 앱이 필요하다면 맞지 않습니다. 해당 버전은 알파입니다. 현재 버전이 지원하지 않는 Intel Mac도 마찬가지입니다. [개인정보처리방침](https://stenoai.co/privacy/)에 따르면 익명 사용 통계는 기본적으로 켜져 있으며 설정에서 끌 수 있습니다.`,
         ],
       },
       pick_anarlog: {
         id: 'pick-anarlog',
         title: `${toolOf('anarlog').name}: 단계마다 로컬과 클라우드를 고를 수 있는 오픈소스 메모장`,
         content: [
-          `**Anarlog는 이전 이름이 Hyprnote인 오픈소스 회의 메모장입니다. 통화 중에 직접 메모를 입력하면 봇으로 참여하지 않고 컴퓨터의 소리를 녹음하고, 이후 편집할 수 있는 요약을 작성합니다.** README에 따르면 받아쓰기와 요약은 각각 내 기기, 내가 고른 제공업체, 선택 사항인 Anarlog Cloud 중 한 곳에서 실행할 수 있으며, 메모와 받아쓴 내용은 로컬 데이터베이스에 저장됩니다.`,
+          `**Anarlog는 이전 이름이 Hyprnote인 오픈소스 회의 메모장입니다. 통화 중에 직접 메모를 입력하면 봇으로 참여하지 않고 컴퓨터의 소리를 녹음하고, 이후 편집할 수 있는 요약을 작성합니다.** [README](https://github.com/fastrepl/anarlog)에 따르면 받아쓰기와 요약은 각각 내 기기, 내가 고른 제공업체, 선택 사항인 Anarlog Cloud 중 한 곳에서 실행할 수 있으며, 메모와 받아쓴 내용은 로컬 데이터베이스에 저장됩니다.`,
           `${factsLine('anarlog', 'ko', LABELS.ko)}`,
-          `설정을 확인하지 않고 모든 단계를 내 컴퓨터 안에서 처리하고 싶다면 맞지 않습니다. 기록상 하이브리드이며, 로컬 실시간 받아쓰기는 지원되는 Apple Silicon Mac용입니다. Windows와 Linux 빌드는 베타로 표시되어 있습니다.`,
+          `설정을 확인하지 않고 모든 단계를 내 컴퓨터 안에서 처리하고 싶다면 맞지 않습니다. [README](https://github.com/fastrepl/anarlog)에 따르면 받아쓰기는 기기 내 모델, 로컬 서버, 내 API 키, 선택 사항인 Anarlog Cloud 중에서 고를 수 있고, 로컬 실시간 받아쓰기에는 지원되는 Apple Silicon Mac이 필요합니다. Windows와 Linux 빌드는 베타로 표시되어 있습니다.`,
         ],
       },
       pick_talat: {
         id: 'pick-talat',
         title: `${toolOf('talat').name}: 1회 결제 옵션이 있는 Mac·Windows용 봇 없는 유료 앱`,
         content: [
-          `**talat은 Mac 또는 Windows PC에서 통화의 양쪽 소리를 봇 없이 녹음하며, 개발사에 따르면 같은 컴퓨터에서 받아쓰기, 화자 구분, 요약을 처리합니다.** 무료 체험으로 시작하고 이후에는 라이선스가 필요하며, 구독 또는 1회 결제 중에서 고를 수 있습니다.`,
+          `**talat은 Mac 또는 Windows PC에서 통화의 양쪽 소리를 봇 없이 녹음하며, 개발사 [웹사이트](https://talat.app)에 따르면 같은 컴퓨터에서 받아쓰기, 화자 구분, 요약을 처리합니다.** 무료 체험으로 시작하고 이후에는 라이선스가 필요하며, 구독 또는 1회 결제 중에서 고를 수 있습니다.`,
           `${factsLine('talat', 'ko', LABELS.ko)}`,
-          `무료 또는 오픈소스 앱을 원한다면 맞지 않습니다. 비공개 소스이며 체험 후에는 유료이고, Mac 앱은 Apple Silicon이 필요합니다. 개인정보처리방침에는 진단용 ping과, 데이터가 기기 밖으로 나갈 수 있는 세 가지 선택 기능(요약용 클라우드 모델, 동기화, 원격 MCP 접근)이 나와 있습니다.`,
+          `무료 앱이나 오픈소스 코드를 원한다면 맞지 않습니다. [웹사이트](https://talat.app)는 무료 체험 후 구독 또는 1회 결제로 판매하며 오픈소스 라이선스를 밝히지 않고, Mac 앱은 Apple Silicon이 필요합니다. [개인정보처리방침](https://talat.app/privacy)에는 진단용 ping과, 켜기 전까지 꺼져 있고 데이터가 기기 밖으로 나갈 수 있는 세 가지 선택 기능(요약용 클라우드 모델, 동기화, 원격 MCP 접근)이 나와 있습니다.`,
         ],
       },
       pick_clearminutes: {
         id: 'pick-clearminutes',
         title: `${toolOf('clearminutes').name}: Mac·Windows 앱도 있는 iPhone·iPad용 녹음 앱`,
         content: [
-          `**Clearminutes는 iPhone과 iPad용 회의 녹음 앱으로 Mac과 Windows 앱도 있으며, 개발사에 따르면 기기에서 받아쓰고 요약하고 통화에 봇이 들어오지 않습니다.** 무료 플랜은 받아쓰기가 무제한이고 AI 요약에는 월별 한도가 있으며, Pro는 구독이고 웹사이트에는 데스크톱용 1회 결제도 나와 있습니다.`,
+          `**Clearminutes는 iPhone과 iPad용 회의 녹음 앱으로 Mac과 Windows 앱도 있으며, 개발사 [웹사이트](https://clearminutes.app)에 따르면 기기에서 받아쓰고 요약하고 통화에 봇이 들어오지 않습니다.** 무료 플랜은 받아쓰기가 무제한이고 AI 요약에는 월별 한도가 있으며, Pro는 구독이고 웹사이트에는 데스크톱용 1회 결제도 나와 있습니다.`,
           `${factsLine('clearminutes', 'ko', LABELS.ko)}`,
-          `오픈소스나 Linux 앱을 원한다면 맞지 않습니다. 비공개 소스이며 Linux는 "출시 예정"으로만 표시되어 있습니다. AI 요약을 매일 쓴다면 무료 플랜의 한도에 닿아 Pro가 필요해집니다.`,
+          `오픈소스나 Linux 앱을 원한다면 맞지 않습니다. [웹사이트](https://clearminutes.app)는 오픈소스 라이선스를 밝히지 않으며 Linux는 "출시 예정"으로만 표시되어 있습니다. AI 요약을 매일 쓴다면 무료 플랜의 한도에 닿아 Pro가 필요해집니다.`,
         ],
       },
       pick_viska: {
         id: 'pick-viska',
         title: `${toolOf('viska').name}: 1회 결제 가격의 iPhone·Android용 유료 앱`,
         content: [
-          `**Viska는 iPhone, iPad, Android용 유료 음성 메모 및 회의 받아쓰기 앱으로, 개발사에 따르면 Whisper로 받아쓰고 받아쓴 내용에 대한 질문에는 스마트폰의 로컬 언어 모델이 답합니다.** 구독 없는 1회 결제이며 모델은 한 번만 내려받고, 개발사는 이후 오프라인에서 작동한다고 밝힙니다.`,
+          `**Viska는 iPhone, iPad, Android용 유료 음성 메모 및 회의 받아쓰기 앱으로, 개발사 [웹사이트](https://viskalocal.com)에 따르면 Whisper로 받아쓰고 받아쓴 내용에 대한 질문에는 스마트폰의 로컬 언어 모델이 답합니다.** 구독 없는 1회 결제이며 모델은 한 번만 내려받고, 개발사는 이후 오프라인에서 작동한다고 밝힙니다.`,
           `${factsLine('viska', 'ko', LABELS.ko)}`,
-          `컴퓨터용 앱이나 무료 체험을 원한다면 맞지 않습니다. 기록에는 스마트폰만 올라 있고 개발사는 체험판을 제공하지 않습니다. 개발사는 iPhone 14 이상 또는 RAM 8 GB 이상의 Android 기기를 권장하며 Android 버전이 더 느리다고 설명합니다.`,
+          `컴퓨터용 앱이나 무료 체험을 원한다면 맞지 않습니다. [웹사이트](https://viskalocal.com)에는 스마트폰 앱만 올라 있으며 체험판은 없다고 밝힙니다. 개발사는 iPhone 14 이상 또는 RAM 8 GB 이상의 Android 기기를 권장하며 Android 버전이 더 느리다고 설명합니다.`,
         ],
       },
       pick_diariz: {
         id: 'pick-diariz',
         title: `${toolOf('diariz').name}: 화자 구분을 갖춘 팀용 자체 호스팅 서버`,
         content: [
-          `**Diariz는 Docker로 직접 운영하는 자체 호스팅 다중 사용자 회의 받아쓰기 서버입니다.** WhisperX로 받아쓰고 pyannote로 화자를 구분하며, 회의록과 채팅 답변은 설정한 OpenAI 호환 모델 엔드포인트(예: 로컬 Ollama 서버)로 작성합니다. 소스 코드는 AGPL-3.0이며 상업용 라이선스도 제공됩니다.`,
+          `**Diariz는 Docker로 직접 운영하는 자체 호스팅 다중 사용자 회의 받아쓰기 서버입니다.** WhisperX로 받아쓰고 pyannote로 화자를 구분하며, 회의록과 채팅 답변은 설정한 OpenAI 호환 모델 엔드포인트(예: 로컬 Ollama 서버)로 작성합니다. 소스 코드는 AGPL-3.0이며 [웹사이트](https://diariz.app)에서 상업용 라이선스도 제공합니다.`,
           `${factsLine('diariz', 'ko', LABELS.ko)}`,
-          `한 번에 설치되는 데스크톱 앱을 원한다면 맞지 않습니다. 설치는 Docker Compose 방식이고, 개발사는 받아쓰기 worker에 NVIDIA 그래픽 카드를 명시합니다. 요약 텍스트는 설정한 모델 엔드포인트로 전송되므로 호스팅형 엔드포인트라면 그곳이 받게 됩니다.`,
+          `한 번에 설치되는 데스크톱 앱을 원한다면 맞지 않습니다. 설치는 Docker Compose 방식이고, [README](https://github.com/kenhayward/Diariz)는 받아쓰기 worker에 NVIDIA Container Toolkit를 명시하며 [웹사이트](https://diariz.app)는 GPU 또는 CPU에서 실행된다고 밝힙니다. 요약 텍스트는 설정한 모델 엔드포인트로 전송되므로 호스팅형 엔드포인트라면 그곳이 받게 됩니다.`,
         ],
       },
       picksTable: {
@@ -2828,7 +2828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**참석자에게 알리지 않고 녹음하기.** 봇 없는 앱은 녹음 중이라는 사실을 아무에게도 알리지 않으므로 법이 요구하는 경우 참석자에게 알리고 동의를 받으십시오. 이 페이지는 법률 자문이 아닙니다.`,
           `**무료 플랜의 제한 놓치기.** Meetily는 화자 식별을 유료 Pro 등급에 두고, Clearminutes 무료 플랜은 AI 요약에 월별 한도가 있습니다. 정기 회의에 의존하기 전에 리뷰를 읽으십시오.`,
           `**플랫폼 목록이 가장 긴 앱으로 고르기.** 스마트폰 버전은 베타이거나 보조 앱일 수 있습니다. Yogurt의 iPhone 앱은 공개 베타이고, talat의 스마트폰 앱은 라이선스가 필요합니다. 스마트폰을 기준으로 계획하기 전에 각 추천 항목의 설명을 확인하십시오.`,
-          `**개인정보와 업데이트에 관한 세부 내용 건너뛰기.** 일부 앱은 온라인으로 동작하는 부분을 밝힙니다. StenoAI 문서는 익명 사용 통계가 켜진 채로 시작한다고 설명하고, talat 개인정보처리방침은 진단용 ping을 밝힙니다. 업데이트 날짜도 확인하십시오. 몇 달째 업데이트가 없는 앱은 관리되지 않을 수 있습니다.`,
+          `**개인정보와 업데이트에 관한 세부 내용 건너뛰기.** 일부 앱은 온라인으로 동작하는 부분을 밝힙니다. StenoAI [개인정보처리방침](https://stenoai.co/privacy/)은 익명 사용 통계가 기본적으로 켜져 있다고 설명하고, talat 개인정보처리방침은 진단용 ping을 밝힙니다. 업데이트 날짜도 확인하십시오. 몇 달째 업데이트가 없는 앱은 관리되지 않을 수 있습니다.`,
         ],
       },
       faq: {
@@ -2836,9 +2836,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `가장 좋은 로컬 AI 회의록 앱은 무엇입니까?`, a: `대부분의 사용자에게는 Yogurt입니다. 무료이고 MIT 라이선스이며 Mac, Windows, Linux에서 실행됩니다. Meetily와 StenoAI는 로컬 Ollama 모델로 요약을 작성하고, Anarlog는 직접 메모하는 사람에게 맞으며, talat은 1회 결제가 가능한 유료 옵션입니다. 스마트폰에서는 Clearminutes나 Viska, 공유 서버에는 Diariz를 고르십시오. 알맞은 선택은 기기와 무료 앱을 원하는지 유료 앱을 원하는지에 따라 달라집니다.` },
-          { q: `통화에 봇으로 들어오지 않는 회의록 앱은 무엇입니까?`, a: `개발사에 따르면 Yogurt, Meetily, StenoAI, Anarlog, talat, Clearminutes는 내 기기에서 녹음하며 통화에 봇이 없습니다. ${reviewLink('vexa', 'ko')}는 반대로 Google Meet, Microsoft Teams, Zoom에 봇을 보내며 직접 호스팅합니다. 문서에 따르면 빠른 시작은 호스팅된 음성 텍스트 변환 토큰을 사용하며, 자체 서비스를 지정해야 달라집니다.` },
+          { q: `통화에 봇으로 들어오지 않는 회의록 앱은 무엇입니까?`, a: `개발사에 따르면 Yogurt, Meetily, StenoAI, Anarlog, talat, Clearminutes는 내 기기에서 녹음하며 통화에 봇이 없습니다. ${reviewLink('vexa', 'ko')}는 반대로 Google Meet, Microsoft Teams, Zoom에 봇을 보내며 직접 호스팅합니다. [README](https://github.com/Vexa-ai/vexa)에 따르면 빠른 시작은 호스팅된 음성 텍스트 변환 토큰을 사용하며, 자체 서비스를 지정해야 달라집니다.` },
           { q: `iPhone이나 Android 스마트폰에서 쓸 수 있는 회의록 앱은 무엇입니까?`, a: `Clearminutes는 iPhone과 iPad를 지원하고 Mac과 Windows 앱도 있으며, Viska는 iPhone, iPad, Android를 지원합니다. Yogurt의 iPhone 앱은 공개 베타이고, talat의 스마트폰 앱은 라이선스가 필요합니다. 한국어 회의라면 먼저 언어 지원을 확인하십시오. Clearminutes와 Viska의 웹사이트 언어 목록에는 한국어가 없습니다. 마지막 표에는 플랫폼에 iOS 또는 Android가 표시된 태그 앱이 모두 들어 있습니다.` },
-          { q: `이 회의록 앱 중 무료인 것은 무엇입니까?`, a: `Yogurt와 StenoAI는 무료로 기록되어 있고, Diariz는 AGPL-3.0으로 무료이며 상업용 라이선스도 제공됩니다. Meetily, Anarlog, Clearminutes는 프리미엄으로, 무료 에디션 또는 플랜과 유료 등급이 있습니다. talat과 Viska는 유료이며 talat은 무료 체험으로 시작합니다. 제한 사항은 각 리뷰에서 확인하십시오.` },
+          { q: `이 회의록 앱 중 무료인 것은 무엇입니까?`, a: `Yogurt와 StenoAI는 개발사에 따르면 무료이며 MIT 라이선스이고, Diariz는 AGPL-3.0으로 직접 호스팅하면 무료이며 상업용 라이선스도 제공됩니다. Meetily, Anarlog, Clearminutes는 프리미엄으로, 무료 에디션 또는 플랜과 유료 등급이 있습니다. talat과 Viska는 유료이며 talat은 무료 체험으로 시작합니다. 제한 사항은 각 리뷰에서 확인하십시오.` },
           { q: `로컬 회의록 앱에도 인터넷이 필요합니까?`, a: `대개 한 번 필요합니다. 로컬 앱은 처음 사용할 때 음성 인식 모델과 요약 모델을 내려받고, 이후 주요 단계는 연결 없이 실행될 수 있다고 각 개발사는 밝힙니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시되며, Anarlog 같은 하이브리드 앱은 내가 고른 제공업체로 오디오나 텍스트를 보낼 수 있습니다. 내 환경을 확인하려면 내려받은 뒤 네트워크를 끄고 짧은 테스트 회의를 녹음해 보십시오.` },
           { q: `녹음 중이라는 것을 참석자에게 알려야 합니까?`, a: `대부분 그렇지만 나와 참석자가 어디에 있는지에 따라 다릅니다. 통화 녹음 규정은 나라마다 다르며 모든 참석자의 동의를 요구하는 곳도 있습니다. 봇 없는 앱은 녹음 중이라는 사실을 아무에게도 알리지 않으므로 법이 요구하는 경우 참석자에게 알리고 동의를 받으십시오. PromptQuorum은 법률 자문을 제공하지 않으므로 본인에게 적용되는 규정을 확인하십시오.` },
           { q: `회의록, 받아쓰기, 음성 텍스트 변환은 무엇이 다릅니까?`, a: `회의록 앱은 통화나 회의실의 소리를 녹음해 받아쓴 내용과 요약, 메모, 할 일을 돌려줍니다. 받아쓰기는 말하는 대로 다른 앱에 글자를 입력하고, 음성 텍스트 변환은 이미 있는 녹음을 텍스트로 바꿉니다. 여러 가지를 함께 하는 앱도 많으므로 해당 용도는 [받아쓰기 앱 목록](/ko/power-local-llm/best-offline-dictation-apps)과 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.` },
