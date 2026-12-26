@@ -113,3 +113,4 @@ Unit status 12-26 ~13:00: packet 3 PASS, merged 7dc86ba75. Packets 2,4 in check;
 12-26: packet 10 passed the re-check (owner approved) and is merged, without the tool-calling page.
 12-26 ~14:45: packets 1-5, 7-10 merged. 11, 12, 15 being fixed; 13, 14 in check; 16, 17 not started. Owner limit: 5 helpers. Japan GPU price page needs a full price re-check (RTX 3060 now far above the table).
 12-26 ~15:00: packets 1-5, 7-10, 13 merged. 11, 15 in check; 12, 14, 16 being fixed; 17 not started.
+12-26 ~15:30: link broken by packet 2 (hardware guide -> GPU buying guide) fixed on main e6d4128bf. Packet 12 helper skipped git hooks on its last two commits (check covers it). 11, 12, 15 in check; 14, 16 being fixed; 17 not started.
