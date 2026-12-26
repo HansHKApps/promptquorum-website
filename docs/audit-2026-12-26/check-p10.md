@@ -99,3 +99,11 @@ Round 2 commit 0a9723f41. The tool-calling article and deck are out of the packe
 - Parse check: both changed .ts files, 0 errors.
 - Held pages (pairs[].hold) and protected pages: none in the net diff.
 - risk-checker (EN+DE read in full, other languages on changed passages): best-laptops-local-llm.ts PASS, gmktec-g3-plus-local-ai-review.ts PASS; 0 CRITICAL, 0 HIGH. The pre-scan's R16 hit on the gmktec reviewRating is an older, disclosed editorial rating and is not counted. Pattern audit, not legal advice.
+
+# Check packet 10, N4 re-check (2026-12-26)
+
+Verdict: **PASS**
+
+- Commit 2c40a1f42: zh lines 2089 and 2454 are correct Chinese; nothing else changed.
+- Parse check: 0 errors. No other sentence in the file has the same error (line 2113 `商店价为` has no `将` and is correct).
+- risk-checker criteria, those two lines only: PASS (dated, attributed store price; 0 CRITICAL, 0 HIGH). Pattern audit, not legal advice.
