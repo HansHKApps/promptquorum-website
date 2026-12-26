@@ -142204,5 +142204,20 @@
     "reason": "Audit fix F0405-F0417: discontinued tool removed from H1 and body, product status updated",
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "f08a0f32-9566-4d46-a656-5001ec84816b",
+    "slug": "/smart-home/local-ai-security-camera",
+    "date": "2026-12-26T12:55:26.607Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Frigate runs private AI camera detection locally with no cloud or subscription. Detector choices, Frigate+ cost ($50/yr), best cameras and Home Assistant setup.",
+        "new": "Frigate runs private AI camera detection locally with no cloud or subscription. Detector choices, Frigate+ cost ($50/yr), camera criteria and Home Assistant setup."
+      }
+    ],
+    "reason": "audit F0562: meta description promised best cameras the page does not name",
+    "baseline": null,
+    "deployedAt": null
   }
 ]

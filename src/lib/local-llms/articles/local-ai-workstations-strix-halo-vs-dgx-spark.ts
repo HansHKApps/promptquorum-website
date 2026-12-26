@@ -117,7 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Architecture': 'Intel Panther Lake (Core Ultra X9 388H)', 'Memory': 'Up to 96 GB, 153.6 GB/s', 'Main advantage': 'New Arc graphics and NPU', 'Main limitation': 'Less memory and bandwidth than both rivals' },
           { 'Architecture': 'NVIDIA RTX Spark', 'Memory': 'Up to 128 GB LPDDR5X (unified)', 'Main advantage': 'Windows 11 with a Blackwell GPU and CUDA', 'Main limitation': 'Arm CPU; bandwidth not listed on NVIDIA\'s product page; no independent head-to-head found' },
         ],
-        note: 'Spark figures are from NVIDIA\'s product page; Intel figures are from NanoReview\'s spec database. The 192 GB PRO 495 bandwidth is not stated by Framework or AMD in the sources we read; the 256-bit bus at 8533 MT/s works out to roughly 273 GB/s by arithmetic, which we have not seen independently measured. RTX Spark figures are from NVIDIA\'s product page and blog.',
+        note: 'Spark figures are from NVIDIA\'s product page; Intel figures are from NanoReview\'s spec database. For the 192 GB PRO 495, [Framework\'s pre-order announcement](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) states 273 GB/s, which matches a 256-bit bus at 8533 MT/s; we have not seen it independently measured. RTX Spark figures are from NVIDIA\'s product page and blog.',
       },
       shortlist: {
         id: 'shortlist',
@@ -130,7 +130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Framework Desktop 192GB',
             tagline: 'Most memory, modular and repairable',
             verdict:
-              'Ryzen AI Max+ PRO 495 with 192 GB of LPDDR5X-8533 in a 4.5 L case, offered as a DIY Edition or pre-built with Fedora. Framework opened pre-orders on 30 September 2026 for one batch only, with first shipments expected in November. On December 12, 2026, Framework\'s European store showed batches 1 and 2 as shipped and a December batch 3 out of stock. The PRO 495 configuration has an open PCIe x4 slot and supports USB4 and PCIe clustering.',
+              'Ryzen AI Max+ PRO 495 with 192 GB of LPDDR5X-8533 in a 4.5 L case, offered as a DIY Edition or pre-built with Fedora. Framework opened pre-orders on 30 September 2026 for one initial batch, with first shipments expected in November; later batches followed. On December 12, 2026, Framework\'s European store showed batches 1 and 2 as shipped and a December batch 3 out of stock. The PRO 495 configuration has an open PCIe x4 slot and supports USB4 and PCIe clustering.',
             pros: [
               'More memory than a DGX Spark in a standard, repairable chassis',
               'Open PCIe slot and a documented DIY path',
@@ -297,7 +297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'intel',
         title: 'Where Intel Stands',
         content: [
-          '**Intel\'s Panther Lake platform is worth watching but is not yet a large-model machine.** The Core Ultra X9 388H with Arc B390 graphics supports up to 96 GB at 153.6 GB/s according to NanoReview, against 192 GB at 256 GB/s for the PRO 495. HotHardware found the Arc B390 ahead of Strix Halo in some OpenVINO workloads, while Strix Halo led in ONNX. Those results compare against the 395, not the PRO 495.',
+          '**Intel\'s Panther Lake platform is worth watching but is not yet a large-model machine.** The Core Ultra X9 388H with Arc B390 graphics supports up to 96 GB at 153.6 GB/s according to NanoReview, against 192 GB at 273 GB/s (Framework\'s figure) for the PRO 495. HotHardware found the Arc B390 ahead of Strix Halo in some OpenVINO workloads, while Strix Halo led in ONNX. Those results compare against the 395, not the PRO 495.',
           'The HP Z2 Mini G1i is a different design again: an Intel workstation with a discrete NVIDIA RTX 4000 SFF Ada card, which means dedicated GPU memory rather than one large shared pool. It belongs in a broader workstation comparison, not in this one.',
         ],
       },
@@ -510,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Architektur': 'Intel Panther Lake (Core Ultra X9 388H)', 'Speicher': 'Bis zu 96 GB, 153,6 GB/s', 'Hauptvorteil': 'Neue Arc-Grafik und NPU', 'Hauptnachteil': 'Weniger Speicher und Bandbreite als beide Konkurrenten' },
           { 'Architektur': 'NVIDIA RTX Spark', 'Speicher': 'Bis zu 128 GB LPDDR5X (Unified)', 'Hauptvorteil': 'Windows 11 mit Blackwell-GPU und CUDA', 'Hauptnachteil': 'Arm-CPU; Bandbreite nicht auf NVIDIAs Produktseite; kein unabhängiger Direktvergleich gefunden' },
         ],
-        note: 'Die Spark-Angaben stammen von der Produktseite von NVIDIA, die Intel-Angaben aus der Spezifikationsdatenbank von NanoReview. Die Bandbreite des 192-GB-PRO-495 nennen Framework und AMD in den von uns gelesenen Quellen nicht; der 256-Bit-Bus bei 8533 MT/s ergibt rechnerisch etwa 273 GB/s, was wir nirgends unabhängig gemessen gesehen haben. Die Angaben zur RTX Spark stammen von NVIDIAs Produktseite und Blog.',
+        note: 'Die Spark-Angaben stammen von der Produktseite von NVIDIA, die Intel-Angaben aus der Spezifikationsdatenbank von NanoReview. Für den 192-GB-PRO-495 nennt die [Vorbestellungs-Ankündigung von Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) 273 GB/s, passend zu einem 256-Bit-Bus bei 8533 MT/s; unabhängig gemessen haben wir den Wert nirgends gesehen. Die Angaben zur RTX Spark stammen von NVIDIAs Produktseite und Blog.',
       },
       shortlist: {
         id: 'shortlist',
@@ -523,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Framework Desktop 192GB',
             tagline: 'Meiste Speicher, modular und reparierbar',
             verdict:
-              'Ryzen AI Max+ PRO 495 mit 192 GB LPDDR5X-8533 in einem 4,5-Liter-Gehäuse, erhältlich als DIY Edition oder vorkonfektioniert mit Fedora. Framework hat am 30. September 2026 Vorbestellungen für nur eine Charge geöffnet; die ersten Auslieferungen werden im November erwartet. Am 12. Dezember 2026 zeigte der europäische Framework-Shop die Chargen 1 und 2 als versendet und die Dezember-Charge 3 als ausverkauft. Die PRO-495-Konfiguration hat einen offenen PCIe-x4-Steckplatz und unterstützt USB4- und PCIe-Clustering.',
+              'Ryzen AI Max+ PRO 495 mit 192 GB LPDDR5X-8533 in einem 4,5-Liter-Gehäuse, erhältlich als DIY Edition oder vorkonfektioniert mit Fedora. Framework hat am 30. September 2026 Vorbestellungen für eine erste Charge geöffnet; die ersten Auslieferungen wurden für November erwartet, weitere Chargen folgten. Am 12. Dezember 2026 zeigte der europäische Framework-Shop die Chargen 1 und 2 als versendet und die Dezember-Charge 3 als ausverkauft. Die PRO-495-Konfiguration hat einen offenen PCIe-x4-Steckplatz und unterstützt USB4- und PCIe-Clustering.',
             pros: [
               'Mehr Speicher als eine DGX Spark in einem Standardgehäuse, das sich reparieren lässt',
               'Offener PCIe-Steckplatz und ein dokumentierter DIY-Weg',
@@ -690,7 +690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'intel',
         title: 'Wo Intel steht',
         content: [
-          '**Die Plattform Panther Lake von Intel ist beobachtenswert, aber noch keine Maschine für große Modelle.** Der Core Ultra X9 388H mit Arc-B390-Grafik unterstützt laut NanoReview bis zu 96 GB bei 153,6 GB/s, gegenüber 192 GB bei 256 GB/s beim PRO 495. HotHardware sah die Arc B390 in einigen OpenVINO-Workloads vor Strix Halo, während Strix Halo bei ONNX vorn lag. Diese Ergebnisse vergleichen mit dem 395, nicht mit dem PRO 495.',
+          '**Die Plattform Panther Lake von Intel ist beobachtenswert, aber noch keine Maschine für große Modelle.** Der Core Ultra X9 388H mit Arc-B390-Grafik unterstützt laut NanoReview bis zu 96 GB bei 153,6 GB/s, gegenüber 192 GB bei 273 GB/s (Angabe von Framework) beim PRO 495. HotHardware sah die Arc B390 in einigen OpenVINO-Workloads vor Strix Halo, während Strix Halo bei ONNX vorn lag. Diese Ergebnisse vergleichen mit dem 395, nicht mit dem PRO 495.',
           'Der HP Z2 Mini G1i ist wieder ein anderes Design: eine Intel-Workstation mit einer dedizierten NVIDIA RTX 4000 SFF Ada, also mit eigenem GPU-Speicher statt einem großen gemeinsamen Pool. Er gehört in einen breiteren Workstation-Vergleich, nicht in diesen.',
         ],
       },
@@ -903,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Architecture': 'Intel Panther Lake (Core Ultra X9 388H)', 'Mémoire': "Jusqu'à 96 Go, 153.6 Go/s", 'Atout principal': "Nouveaux graphiques Arc et NPU", 'Limite principale': "Moins de mémoire et de bande passante que les deux rivaux" },
           { 'Architecture': 'NVIDIA RTX Spark', 'Mémoire': 'Jusqu\'à 128 Go de LPDDR5X (unifiée)', 'Atout principal': 'Windows 11 avec GPU Blackwell et CUDA', 'Limite principale': 'CPU Arm ; bande passante absente de la page NVIDIA ; aucun duel indépendant trouvé' },
         ],
-        note: "Les chiffres du Spark proviennent de la page produit de NVIDIA ; ceux d'Intel, de la base de spécifications de NanoReview. La bande passante du PRO 495 192 Go n'est indiquée ni par Framework ni par AMD dans les sources que nous avons lues ; le bus de 256 bits à 8533 MT/s donne environ 273 Go/s par calcul, valeur que nous n'avons pas vue mesurée de façon indépendante.",
+        note: "Les chiffres du Spark proviennent de la page produit de NVIDIA ; ceux d'Intel, de la base de spécifications de NanoReview. Pour le PRO 495 192 Go, [l'annonce de précommande de Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) indique 273 Go/s, ce qui correspond à un bus de 256 bits à 8533 MT/s ; nous n'avons pas vu cette valeur mesurée de façon indépendante.",
       },
       shortlist: {
         id: 'shortlist',
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Framework Desktop 192GB',
             tagline: "Le plus de mémoire, modulaire et réparable",
             verdict:
-              "Ryzen AI Max+ PRO 495 avec 192 Go de LPDDR5X-8533 dans un boîtier de 4,5 L, proposé en édition DIY ou monté avec Fedora. Framework a ouvert les précommandes le 30 septembre 2026 pour un seul lot, avec des premières livraisons attendues en novembre. Le 12 décembre 2026, la boutique européenne de Framework affichait les lots 1 et 2 comme expédiés et le lot 3 de décembre en rupture. La configuration PRO 495 dispose d'un emplacement PCIe x4 libre et prend en charge le clustering USB4 et PCIe.",
+              "Ryzen AI Max+ PRO 495 avec 192 Go de LPDDR5X-8533 dans un boîtier de 4,5 L, proposé en édition DIY ou monté avec Fedora. Framework a ouvert les précommandes le 30 septembre 2026 pour un premier lot, avec des premières livraisons attendues en novembre ; d'autres lots ont suivi. Le 12 décembre 2026, la boutique européenne de Framework affichait les lots 1 et 2 comme expédiés et le lot 3 de décembre en rupture. La configuration PRO 495 dispose d'un emplacement PCIe x4 libre et prend en charge le clustering USB4 et PCIe.",
             pros: [
               "Plus de mémoire qu'un DGX Spark dans un châssis standard et réparable",
               "Emplacement PCIe libre et parcours DIY documenté",
@@ -1083,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'intel',
         title: 'Où en est Intel',
         content: [
-          "**La plateforme Panther Lake d'Intel mérite d'être surveillée, mais n'est pas encore une machine pour grands modèles.** Le Core Ultra X9 388H avec graphiques Arc B390 prend en charge jusqu'à 96 Go à 153.6 Go/s selon NanoReview, contre 192 Go à 256 Go/s pour le PRO 495. HotHardware a trouvé l'Arc B390 devant Strix Halo dans certaines charges OpenVINO, tandis que Strix Halo menait en ONNX. Ces résultats comparent avec le 395, pas avec le PRO 495.",
+          "**La plateforme Panther Lake d'Intel mérite d'être surveillée, mais n'est pas encore une machine pour grands modèles.** Le Core Ultra X9 388H avec graphiques Arc B390 prend en charge jusqu'à 96 Go à 153.6 Go/s selon NanoReview, contre 192 Go à 273 Go/s (chiffre de Framework) pour le PRO 495. HotHardware a trouvé l'Arc B390 devant Strix Halo dans certaines charges OpenVINO, tandis que Strix Halo menait en ONNX. Ces résultats comparent avec le 395, pas avec le PRO 495.",
           "Le HP Z2 Mini G1i est encore une autre conception : une station Intel avec une carte NVIDIA RTX 4000 SFF Ada dédiée, donc une mémoire GPU dédiée plutôt qu'un grand pool partagé. Il relève d'un comparatif plus large de stations de travail, pas de celui-ci.",
         ],
       },
@@ -1296,7 +1296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'アーキテクチャ': 'Intel Panther Lake（Core Ultra X9 388H）', 'メモリ': '最大96GB、153.6GB/s', '主な利点': '新しいArcグラフィックスとNPU', '主な制約': 'メモリ量と帯域幅が両競合より小さい' },
           { 'アーキテクチャ': 'NVIDIA RTX Spark', 'メモリ': '最大128GBのLPDDR5X（ユニファイド）', '主な利点': 'Blackwell GPUとCUDAを備えたWindows 11', '主な制約': 'Arm CPU。帯域幅はNVIDIAの製品ページに記載なし。独立した直接比較は未確認' },
         ],
-        note: 'Sparkの数値はNVIDIAの製品ページ、Intelの数値はNanoReviewのスペックデータベースによるものです。192GB版PRO 495の帯域幅は、確認した情報源ではFrameworkもAMDも明記していません。8533MT/sの256ビットバスから計算すると約273GB/sになりますが、独立した実測値は確認していません。RTX Sparkの情報はNVIDIAの製品ページとブログに基づきます。',
+        note: 'Sparkの数値はNVIDIAの製品ページ、Intelの数値はNanoReviewのスペックデータベースによるものです。192GB版PRO 495については、[Frameworkの予約告知](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)が273GB/sとしており、8533MT/sの256ビットバスと一致します。独立した実測値は確認していません。RTX Sparkの情報はNVIDIAの製品ページとブログに基づきます。',
       },
       shortlist: {
         id: 'shortlist',
@@ -1309,7 +1309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Framework Desktop 192GB',
             tagline: '最大メモリ、モジュール式で修理しやすい',
             verdict:
-              'Ryzen AI Max+ PRO 495に192GBのLPDDR5X-8533を組み合わせた4.5Lのケースで、DIY EditionまたはFedora搭載の完成品として提供されます。Frameworkは2026年9月30日に1バッチ限定の予約受付を開始し、初回出荷は11月の見込みです。2026年12月12日時点のFramework欧州ストアでは、バッチ1と2は出荷済み、12月のバッチ3は在庫切れと表示されていました。PRO 495構成にはオープンなPCIe x4スロットがあり、USB4とPCIeによるクラスタリングに対応します。',
+              'Ryzen AI Max+ PRO 495に192GBのLPDDR5X-8533を組み合わせた4.5Lのケースで、DIY EditionまたはFedora搭載の完成品として提供されます。Frameworkは2026年9月30日に最初の1バッチの予約受付を開始し、初回出荷は11月の見込みとされました。その後、追加のバッチが続きました。2026年12月12日時点のFramework欧州ストアでは、バッチ1と2は出荷済み、12月のバッチ3は在庫切れと表示されていました。PRO 495構成にはオープンなPCIe x4スロットがあり、USB4とPCIeによるクラスタリングに対応します。',
             pros: [
               '標準的で修理しやすい筐体に、DGX Sparkを上回るメモリを搭載',
               'オープンなPCIeスロットと、文書化されたDIY手順',
@@ -1689,7 +1689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '架构': 'Intel Panther Lake (Core Ultra X9 388H)', '内存': '最高96 GB，153.6 GB/s', '主要优势': '全新Arc显卡与NPU', '主要限制': '内存与带宽均不及两个对手' },
           { '架构': 'NVIDIA RTX Spark', '内存': '最高128 GB LPDDR5X（统一内存）', '主要优势': 'Windows 11，配Blackwell GPU和CUDA', '主要限制': 'Arm CPU；NVIDIA产品页未列带宽；未找到独立对比测试' },
         ],
-        note: 'Spark的数据来自NVIDIA产品页面；Intel的数据来自NanoReview规格数据库。在我们阅读的来源中，Framework和AMD都没有给出192 GB PRO 495的带宽；按256位总线、8533 MT/s计算约为273 GB/s，这是算术推算，我们没有看到独立实测。RTX Spark数据来自NVIDIA产品页和博客。',
+        note: 'Spark的数据来自NVIDIA产品页面；Intel的数据来自NanoReview规格数据库。对于192 GB PRO 495，[Framework的预订公告](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)给出273 GB/s，与256位总线、8533 MT/s一致；我们没有看到独立实测。RTX Spark数据来自NVIDIA产品页和博客。',
       },
       shortlist: {
         id: 'shortlist',
@@ -1702,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Framework Desktop 192GB',
             tagline: '内存最大，模块化且易维修',
             verdict:
-              '搭载Ryzen AI Max+ PRO 495和192 GB LPDDR5X-8533，机身容积4.5升，提供DIY版或预装Fedora的整机版。Framework于2026年9月30日开放预订，仅限一个批次，预计11月开始首批发货。2026年12月12日，Framework欧洲商店显示第1、2批已发货，12月的第3批缺货。PRO 495配置带有一个开放的PCIe x4插槽，支持USB4和PCIe互联。',
+              '搭载Ryzen AI Max+ PRO 495和192 GB LPDDR5X-8533，机身容积4.5升，提供DIY版或预装Fedora的整机版。Framework于2026年9月30日开放首个批次的预订，预计11月开始首批发货，之后又推出了后续批次。2026年12月12日，Framework欧洲商店显示第1、2批已发货，12月的第3批缺货。PRO 495配置带有一个开放的PCIe x4插槽，支持USB4和PCIe互联。',
             pros: [
               '内存比DGX Spark更大，且采用标准、易维修的机箱',
               '开放的PCIe插槽，以及有文档记录的DIY路径',
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'intel',
         title: 'Intel的现状',
         content: [
-          '**Intel的Panther Lake平台值得关注，但目前还不是大模型机器。** 据NanoReview，搭载Arc B390显卡的Core Ultra X9 388H最高支持96 GB、153.6 GB/s，而PRO 495为192 GB、256 GB/s。HotHardware发现，在部分OpenVINO负载中Arc B390领先于Strix Halo，而在ONNX中Strix Halo领先。这些结果是与395对比的，不是与PRO 495对比。',
+          '**Intel的Panther Lake平台值得关注，但目前还不是大模型机器。** 据NanoReview，搭载Arc B390显卡的Core Ultra X9 388H最高支持96 GB、153.6 GB/s，而PRO 495为192 GB、273 GB/s（Framework公布值）。HotHardware发现，在部分OpenVINO负载中Arc B390领先于Strix Halo，而在ONNX中Strix Halo领先。这些结果是与395对比的，不是与PRO 495对比。',
           'HP Z2 Mini G1i是另一种设计：一台搭载独立NVIDIA RTX 4000 SFF Ada显卡的Intel工作站，这意味着使用专用显存，而不是一大块共享内存。它应当放在更广泛的工作站对比中，而不属于本篇。',
         ],
       },
@@ -2082,7 +2082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Arquitectura': 'Intel Panther Lake (Core Ultra X9 388H)', 'Memoria': 'Hasta 96 GB, 153.6 GB/s', 'Ventaja principal': 'Nuevos gráficos Arc y NPU', 'Limitación principal': 'Menos memoria y ancho de banda que ambos rivales' },
           { 'Arquitectura': 'NVIDIA RTX Spark', 'Memoria': 'Hasta 128 GB LPDDR5X (unificada)', 'Ventaja principal': 'Windows 11 con GPU Blackwell y CUDA', 'Limitación principal': 'CPU Arm; NVIDIA no indica el ancho de banda; no hallamos comparativa independiente' },
         ],
-        note: 'Las cifras de la Spark proceden de la página de producto de NVIDIA; las de Intel, de la base de datos de especificaciones de NanoReview. Ni Framework ni AMD indican el ancho de banda del PRO 495 de 192 GB en las fuentes que leímos; el bus de 256 bits a 8533 MT/s da aproximadamente 273 GB/s por aritmética, algo que no hemos visto medido de forma independiente. Las cifras de RTX Spark proceden de la página de producto y el blog de NVIDIA.',
+        note: 'Las cifras de la Spark proceden de la página de producto de NVIDIA; las de Intel, de la base de datos de especificaciones de NanoReview. Para el PRO 495 de 192 GB, [el anuncio de reserva de Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) indica 273 GB/s, coherente con un bus de 256 bits a 8533 MT/s; no lo hemos visto medido de forma independiente. Las cifras de RTX Spark proceden de la página de producto y el blog de NVIDIA.',
       },
       shortlist: {
         id: 'shortlist',
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Framework Desktop 192GB',
             tagline: 'La que más memoria tiene, modular y reparable',
             verdict:
-              'Ryzen AI Max+ PRO 495 con 192 GB de LPDDR5X-8533 en una caja de 4.5 L, disponible como DIY Edition o premontado con Fedora. Framework abrió las reservas el 30 de septiembre de 2026 para un único lote, con los primeros envíos previstos para noviembre. El 12 de diciembre de 2026, la tienda europea de Framework mostraba los lotes 1 y 2 como enviados y el lote 3 de diciembre agotado. La configuración PRO 495 tiene una ranura PCIe x4 libre y admite clustering por USB4 y PCIe.',
+              'Ryzen AI Max+ PRO 495 con 192 GB de LPDDR5X-8533 en una caja de 4.5 L, disponible como DIY Edition o premontado con Fedora. Framework abrió las reservas el 30 de septiembre de 2026 para un primer lote, con los primeros envíos previstos para noviembre; después llegaron más lotes. El 12 de diciembre de 2026, la tienda europea de Framework mostraba los lotes 1 y 2 como enviados y el lote 3 de diciembre agotado. La configuración PRO 495 tiene una ranura PCIe x4 libre y admite clustering por USB4 y PCIe.',
             pros: [
               'Más memoria que una DGX Spark en un chasis estándar y reparable',
               'Ranura PCIe libre y una vía DIY documentada',
@@ -2262,7 +2262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'intel',
         title: 'Dónde está Intel',
         content: [
-          '**La plataforma Panther Lake de Intel merece vigilarse, pero todavía no es una máquina para modelos grandes.** El Core Ultra X9 388H con gráficos Arc B390 admite hasta 96 GB a 153.6 GB/s según NanoReview, frente a 192 GB a 256 GB/s del PRO 495. HotHardware encontró el Arc B390 por delante de Strix Halo en algunas cargas de OpenVINO, mientras que Strix Halo lideró en ONNX. Esos resultados comparan con el 395, no con el PRO 495.',
+          '**La plataforma Panther Lake de Intel merece vigilarse, pero todavía no es una máquina para modelos grandes.** El Core Ultra X9 388H con gráficos Arc B390 admite hasta 96 GB a 153.6 GB/s según NanoReview, frente a 192 GB a 273 GB/s (cifra de Framework) del PRO 495. HotHardware encontró el Arc B390 por delante de Strix Halo en algunas cargas de OpenVINO, mientras que Strix Halo lideró en ONNX. Esos resultados comparan con el 395, no con el PRO 495.',
           'El HP Z2 Mini G1i es otro diseño distinto: una estación Intel con una tarjeta NVIDIA RTX 4000 SFF Ada dedicada, es decir, memoria de GPU dedicada en lugar de un gran conjunto compartido. Pertenece a una comparación más amplia de estaciones de trabajo, no a esta.',
         ],
       },
@@ -2475,7 +2475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Arquitetura': 'Intel Panther Lake (Core Ultra X9 388H)', 'Memória': 'Até 96 GB, 153.6 GB/s', 'Principal vantagem': 'Novos gráficos Arc e NPU', 'Principal limitação': 'Menos memória e largura de banda que os dois rivais' },
           { 'Arquitetura': 'NVIDIA RTX Spark', 'Memória': 'Até 128 GB LPDDR5X (unificada)', 'Principal vantagem': 'Windows 11 com GPU Blackwell e CUDA', 'Principal limitação': 'CPU Arm; a NVIDIA não informa a largura de banda; sem comparação independente' },
         ],
-        note: 'Os números do Spark vêm da página de produto da NVIDIA; os da Intel vêm do banco de dados de especificações da NanoReview. A largura de banda do PRO 495 de 192 GB não é informada pela Framework nem pela AMD nas fontes que lemos; o barramento de 256 bits a 8533 MT/s resulta em cerca de 273 GB/s por cálculo aritmético, valor que não vimos medido de forma independente. Os dados da RTX Spark vêm da página de produto e do blog da NVIDIA.',
+        note: 'Os números do Spark vêm da página de produto da NVIDIA; os da Intel vêm do banco de dados de especificações da NanoReview. Para o PRO 495 de 192 GB, [o anúncio de pré-venda da Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) informa 273 GB/s, coerente com um barramento de 256 bits a 8533 MT/s; não vimos esse valor medido de forma independente. Os dados da RTX Spark vêm da página de produto e do blog da NVIDIA.',
       },
       shortlist: {
         id: 'shortlist',
@@ -2488,7 +2488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Framework Desktop 192GB',
             tagline: 'Mais memória, modular e reparável',
             verdict:
-              'Ryzen AI Max+ PRO 495 com 192 GB de LPDDR5X-8533 em um gabinete de 4.5 L, oferecido como DIY Edition ou pré-montado com Fedora. A Framework abriu as pré-encomendas em 30 de setembro de 2026 para um único lote, com as primeiras remessas previstas para novembro. Em 12 de dezembro de 2026, a loja europeia da Framework mostrava os lotes 1 e 2 como enviados e o lote 3 de dezembro esgotado. A configuração PRO 495 tem um slot PCIe x4 livre e suporta clustering por USB4 e PCIe.',
+              'Ryzen AI Max+ PRO 495 com 192 GB de LPDDR5X-8533 em um gabinete de 4.5 L, oferecido como DIY Edition ou pré-montado com Fedora. A Framework abriu as pré-encomendas em 30 de setembro de 2026 para um primeiro lote, com as primeiras remessas previstas para novembro; depois vieram outros lotes. Em 12 de dezembro de 2026, a loja europeia da Framework mostrava os lotes 1 e 2 como enviados e o lote 3 de dezembro esgotado. A configuração PRO 495 tem um slot PCIe x4 livre e suporta clustering por USB4 e PCIe.',
             pros: [
               'Mais memória que um DGX Spark em um gabinete padrão e reparável',
               'Slot PCIe livre e um caminho DIY documentado',
@@ -2655,7 +2655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'intel',
         title: 'Onde a Intel está',
         content: [
-          '**A plataforma Panther Lake da Intel merece acompanhamento, mas ainda não é uma máquina para modelos grandes.** O Core Ultra X9 388H com gráficos Arc B390 suporta até 96 GB a 153.6 GB/s segundo a NanoReview, contra 192 GB a 256 GB/s do PRO 495. A HotHardware encontrou o Arc B390 à frente do Strix Halo em algumas cargas OpenVINO, enquanto o Strix Halo liderou em ONNX. Esses resultados comparam com o 395, não com o PRO 495.',
+          '**A plataforma Panther Lake da Intel merece acompanhamento, mas ainda não é uma máquina para modelos grandes.** O Core Ultra X9 388H com gráficos Arc B390 suporta até 96 GB a 153.6 GB/s segundo a NanoReview, contra 192 GB a 273 GB/s (dado da Framework) do PRO 495. A HotHardware encontrou o Arc B390 à frente do Strix Halo em algumas cargas OpenVINO, enquanto o Strix Halo liderou em ONNX. Esses resultados comparam com o 395, não com o PRO 495.',
           'O HP Z2 Mini G1i é outro design: uma workstation Intel com uma placa NVIDIA RTX 4000 SFF Ada dedicada, o que significa memória de GPU dedicada em vez de um grande bloco compartilhado. Ele pertence a uma comparação mais ampla de workstations, não a esta.',
         ],
       },
@@ -2868,7 +2868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'البنية': 'Intel Panther Lake (Core Ultra X9 388H)', 'الذاكرة': 'حتى 96 GB، 153.6 GB/s', 'الميزة الرئيسية': 'رسومات Arc جديدة ووحدة NPU', 'القيد الرئيسي': 'ذاكرة وعرض نطاق أقل من المنافسَين' },
           { 'البنية': 'NVIDIA RTX Spark', 'الذاكرة': 'حتى 128 GB من LPDDR5X (موحدة)', 'الميزة الرئيسية': 'Windows 11 مع GPU Blackwell وCUDA', 'القيد الرئيسي': 'معالج Arm؛ عرض النطاق غير مذكور لدى NVIDIA؛ لم نجد مقارنة مستقلة' },
         ],
-        note: 'أرقام Spark من صفحة منتج NVIDIA؛ وأرقام Intel من قاعدة مواصفات NanoReview. لم تذكر Framework ولا AMD عرض النطاق الترددي لطراز PRO 495 بذاكرة 192 GB في المصادر التي قرأناها؛ والناقل بعرض 256 بت عند 8533 MT/s يعطي حسابيًا نحو 273 GB/s، ولم نرَ هذا الرقم مقيسًا بشكل مستقل. أرقام RTX Spark من صفحة منتج NVIDIA ومدونتها.',
+        note: 'أرقام Spark من صفحة منتج NVIDIA؛ وأرقام Intel من قاعدة مواصفات NanoReview. بالنسبة إلى PRO 495 بذاكرة 192 GB، يذكر [إعلان الطلب المسبق من Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) سرعة 273 GB/s، وهو ما يتوافق مع ناقل بعرض 256 بت عند 8533 MT/s؛ ولم نرَ هذا الرقم مقيسًا بشكل مستقل. أرقام RTX Spark من صفحة منتج NVIDIA ومدونتها.',
       },
       shortlist: {
         id: 'shortlist',
@@ -2881,7 +2881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Framework Desktop 192GB',
             tagline: 'أكثر ذاكرة، وقابل للتعديل والإصلاح',
             verdict:
-              'شريحة Ryzen AI Max+ PRO 495 مع 192 GB من LPDDR5X-8533 في هيكل بسعة 4.5 L، متاح بإصدار DIY أو مجمّعًا مسبقًا مع Fedora. فتحت Framework الطلب المسبق في 30 سبتمبر 2026 لدفعة واحدة فقط، مع توقع أولى الشحنات في نوفمبر. في 12 ديسمبر 2026 أظهر متجر Framework الأوروبي أن الدفعتين 1 و2 شُحنتا وأن الدفعة 3 في ديسمبر نافدة. يتضمن إعداد PRO 495 فتحة PCIe x4 مفتوحة ويدعم الربط عبر USB4 وPCIe.',
+              'شريحة Ryzen AI Max+ PRO 495 مع 192 GB من LPDDR5X-8533 في هيكل بسعة 4.5 L، متاح بإصدار DIY أو مجمّعًا مسبقًا مع Fedora. فتحت Framework الطلب المسبق في 30 سبتمبر 2026 لدفعة أولى، مع توقع أولى الشحنات في نوفمبر، ثم تلتها دفعات لاحقة. في 12 ديسمبر 2026 أظهر متجر Framework الأوروبي أن الدفعتين 1 و2 شُحنتا وأن الدفعة 3 في ديسمبر نافدة. يتضمن إعداد PRO 495 فتحة PCIe x4 مفتوحة ويدعم الربط عبر USB4 وPCIe.',
             pros: [
               'ذاكرة أكبر من DGX Spark في هيكل قياسي قابل للإصلاح',
               'فتحة PCIe مفتوحة ومسار DIY موثّق',
@@ -3048,7 +3048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'intel',
         title: 'موقف Intel',
         content: [
-          '**منصة Panther Lake من Intel تستحق المتابعة لكنها ليست بعد جهازًا للنماذج الكبيرة.** تدعم Core Ultra X9 388H برسومات Arc B390 حتى 96 GB بسرعة 153.6 GB/s بحسب NanoReview، مقابل 192 GB بسرعة 256 GB/s لـPRO 495. وجدت HotHardware أن Arc B390 يتقدم على Strix Halo في بعض أحمال OpenVINO، بينما تقدّم Strix Halo في ONNX. تقارن هذه النتائج مع الشريحة 395 وليس PRO 495.',
+          '**منصة Panther Lake من Intel تستحق المتابعة لكنها ليست بعد جهازًا للنماذج الكبيرة.** تدعم Core Ultra X9 388H برسومات Arc B390 حتى 96 GB بسرعة 153.6 GB/s بحسب NanoReview، مقابل 192 GB بسرعة 273 GB/s (رقم Framework) لـPRO 495. وجدت HotHardware أن Arc B390 يتقدم على Strix Halo في بعض أحمال OpenVINO، بينما تقدّم Strix Halo في ONNX. تقارن هذه النتائج مع الشريحة 395 وليس PRO 495.',
           'يمثّل HP Z2 Mini G1i تصميمًا مختلفًا من جديد: محطة عمل Intel ببطاقة NVIDIA RTX 4000 SFF Ada منفصلة، أي ذاكرة رسومات مخصصة بدل مجموعة مشتركة كبيرة واحدة. مكانه في مقارنة محطات عمل أوسع، لا في هذه المقارنة.',
         ],
       },
@@ -3274,7 +3274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Framework Desktop 192GB',
             tagline: '최대 메모리, 모듈식이며 수리 가능',
             verdict:
-              '4.5L 케이스에 LPDDR5X-8533 192GB를 탑재한 Ryzen AI Max+ PRO 495 기기로, DIY Edition 또는 Fedora가 설치된 완제품으로 제공됩니다. Framework는 2026년 9월 30일에 단일 배치에 한해 사전 주문을 시작했으며, 첫 출하는 11월로 예상됩니다. 2026년 12월 12일 Framework 유럽 스토어에는 1·2차 배치가 출하 완료, 12월 3차 배치는 품절로 표시되었습니다. PRO 495 구성에는 개방형 PCIe x4 슬롯이 있으며 USB4와 PCIe 클러스터링을 지원합니다.',
+              '4.5L 케이스에 LPDDR5X-8533 192GB를 탑재한 Ryzen AI Max+ PRO 495 기기로, DIY Edition 또는 Fedora가 설치된 완제품으로 제공됩니다. Framework는 2026년 9월 30일에 첫 배치의 사전 주문을 시작했으며 첫 출하는 11월로 예상되었고, 이후 추가 배치가 이어졌습니다. 2026년 12월 12일 Framework 유럽 스토어에는 1·2차 배치가 출하 완료, 12월 3차 배치는 품절로 표시되었습니다. PRO 495 구성에는 개방형 PCIe x4 슬롯이 있으며 USB4와 PCIe 클러스터링을 지원합니다.',
             pros: [
               '표준 수리 가능 섀시에서 DGX Spark보다 많은 메모리',
               '개방형 PCIe 슬롯과 문서화된 DIY 경로',
@@ -3441,7 +3441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'intel',
         title: 'Intel의 현재 위치',
         content: [
-          '**Intel의 Panther Lake 플랫폼은 지켜볼 가치가 있지만 아직 대형 모델용 기기는 아닙니다.** NanoReview에 따르면 Arc B390 그래픽을 갖춘 Core Ultra X9 388H는 153.6 GB/s에서 최대 96GB를 지원하며, PRO 495는 256 GB/s에서 192GB입니다. HotHardware는 일부 OpenVINO 워크로드에서 Arc B390이 Strix Halo보다 앞서고 ONNX에서는 Strix Halo가 앞선다고 확인했습니다. 이 결과는 PRO 495가 아니라 395와 비교한 것입니다.',
+          '**Intel의 Panther Lake 플랫폼은 지켜볼 가치가 있지만 아직 대형 모델용 기기는 아닙니다.** NanoReview에 따르면 Arc B390 그래픽을 갖춘 Core Ultra X9 388H는 153.6 GB/s에서 최대 96GB를 지원하며, PRO 495는 273 GB/s(Framework 발표치)에서 192GB입니다. HotHardware는 일부 OpenVINO 워크로드에서 Arc B390이 Strix Halo보다 앞서고 ONNX에서는 Strix Halo가 앞선다고 확인했습니다. 이 결과는 PRO 495가 아니라 395와 비교한 것입니다.',
           'HP Z2 Mini G1i는 또 다른 설계입니다. 별도의 NVIDIA RTX 4000 SFF Ada 카드를 갖춘 Intel 워크스테이션으로, 하나의 큰 공유 풀이 아니라 전용 GPU 메모리를 사용한다는 뜻입니다. 이 기기는 이 비교가 아니라 더 넓은 워크스테이션 비교에 속합니다.',
         ],
       },
