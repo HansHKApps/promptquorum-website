@@ -107,7 +107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Balcony Solar in the Gulf & MENA](/balcony-solar/balcony-solar-gulf-mena) — dedicated UAE and Saudi Arabia regulatory coverage (both excluded from this page for that reason)',
           '[Is Balcony Solar Legal? A Country-by-Country Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — global legal tracker',
-          '[Is Balcony Solar Legal in Japan? 2027 Status Report](/balcony-solar/balcony-solar-japan-status-2027) — another emerging market with no dedicated rules yet',
+          '[Is Balcony Solar Legal in Japan? 2027 Status Report](/balcony-solar/balcony-solar-japan-status) — another emerging market with no dedicated rules yet',
         ],
       },
     },
@@ -205,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Balkonkraftwerk am Golf & in der MENA-Region](/de/balcony-solar/balcony-solar-gulf-mena) — dedizierte regulatorische Berichterstattung zu den VAE und Saudi-Arabien (beide deshalb von dieser Seite ausgeschlossen)',
           '[Ist ein Balkonkraftwerk legal? Ein Länderleitfaden](/de/balcony-solar/is-balcony-solar-legal-country-guide) — globaler Rechts-Tracker',
-          '[Ist ein Balkonkraftwerk in Japan legal? Statusbericht 2027](/de/balcony-solar/balcony-solar-japan-status-2027) — ein weiterer aufstrebender Markt ohne eigene Regeln bisher',
+          '[Ist ein Balkonkraftwerk in Japan legal? Statusbericht 2027](/de/balcony-solar/balcony-solar-japan-status) — ein weiterer aufstrebender Markt ohne eigene Regeln bisher',
         ],
       },
     },
@@ -303,7 +303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Energía solar de balcón en el Golfo y MENA](/es/balcony-solar/balcony-solar-gulf-mena) — cobertura regulatoria dedicada de los EAU y Arabia Saudí (ambos excluidos de esta página por esa razón)',
           '[¿Es legal la energía solar de balcón? Guía país por país](/es/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador legal global',
-          '[¿Es legal la energía solar de balcón en Japón? Informe de estado 2027](/es/balcony-solar/balcony-solar-japan-status-2027) — otro mercado emergente sin normas dedicadas todavía',
+          '[¿Es legal la energía solar de balcón en Japón? Informe de estado 2027](/es/balcony-solar/balcony-solar-japan-status) — otro mercado emergente sin normas dedicadas todavía',
         ],
       },
     },
@@ -401,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Le solaire de balcon dans le Golfe et la région MENA](/fr/balcony-solar/balcony-solar-gulf-mena) — couverture réglementaire dédiée aux Émirats arabes unis et à l\'Arabie saoudite (tous deux exclus de cette page pour cette raison)',
           '[Le solaire de balcon est-il légal ? Un guide pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — suivi juridique mondial',
-          '[Le solaire de balcon est-il légal au Japon ? Rapport de situation 2027](/fr/balcony-solar/balcony-solar-japan-status-2027) — un autre marché émergent sans règles dédiées pour l\'instant',
+          '[Le solaire de balcon est-il légal au Japon ? Rapport de situation 2027](/fr/balcony-solar/balcony-solar-japan-status) — un autre marché émergent sans règles dédiées pour l\'instant',
         ],
       },
     },
@@ -499,7 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[الطاقة الشمسية على الشرفات في الخليج ومنطقة الشرق الأوسط وشمال إفريقيا](/ar/balcony-solar/balcony-solar-gulf-mena) — تغطية تنظيمية مخصصة للإمارات العربية المتحدة والمملكة العربية السعودية (كلاهما مستبعد من هذه الصفحة لهذا السبب)',
           '[هل الطاقة الشمسية على الشرفات قانونية؟ دليل حسب الدولة](/ar/balcony-solar/is-balcony-solar-legal-country-guide) — أداة تتبع قانونية عالمية',
-          '[هل الطاقة الشمسية على الشرفات قانونية في اليابان؟ تقرير حالة 2027](/ar/balcony-solar/balcony-solar-japan-status-2027) — سوق ناشئ آخر بلا قواعد مخصصة حتى الآن',
+          '[هل الطاقة الشمسية على الشرفات قانونية في اليابان؟ تقرير حالة 2027](/ar/balcony-solar/balcony-solar-japan-status) — سوق ناشئ آخر بلا قواعد مخصصة حتى الآن',
         ],
       },
     },
@@ -597,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[湾岸・MENA地域のバルコニー太陽光](/ja/balcony-solar/balcony-solar-gulf-mena) — UAEとサウジアラビアに特化した規制情報（両国はこの理由で本ページから除外）',
           '[バルコニー太陽光は合法か？国別ガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide) — グローバルな法規制トラッカー',
-          '[日本でバルコニー太陽光は合法か？2027年ステータスレポート](/ja/balcony-solar/balcony-solar-japan-status-2027) — こちらもまだ専用ルールのない新興市場',
+          '[日本でバルコニー太陽光は合法か？2027年ステータスレポート](/ja/balcony-solar/balcony-solar-japan-status) — こちらもまだ専用ルールのない新興市場',
         ],
       },
     },
@@ -695,7 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[걸프·MENA 지역의 발코니 태양광](/ko/balcony-solar/balcony-solar-gulf-mena) — 아랍에미리트와 사우디아라비아에 특화된 규제 정보(두 나라 모두 이런 이유로 이 페이지에서 제외됨)',
           '[발코니 태양광은 합법인가? 국가별 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 글로벌 법률 추적기',
-          '[일본에서 발코니 태양광은 합법인가? 2027년 현황 보고서](/ko/balcony-solar/balcony-solar-japan-status-2027) — 아직 전용 규정이 없는 또 다른 신흥 시장',
+          '[일본에서 발코니 태양광은 합법인가? 2027년 현황 보고서](/ko/balcony-solar/balcony-solar-japan-status) — 아직 전용 규정이 없는 또 다른 신흥 시장',
         ],
       },
     },
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Energia solar de varanda no Golfo e no MENA](/pt/balcony-solar/balcony-solar-gulf-mena) — cobertura regulatória dedicada aos Emirados Árabes Unidos e à Arábia Saudita (ambos excluídos desta página por esse motivo)',
           '[A energia solar de varanda é legal? Um guia por país](/pt/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador legal global',
-          '[A energia solar de varanda é legal no Japão? Relatório de status 2027](/pt/balcony-solar/balcony-solar-japan-status-2027) — outro mercado emergente ainda sem regras dedicadas',
+          '[A energia solar de varanda é legal no Japão? Relatório de status 2027](/pt/balcony-solar/balcony-solar-japan-status) — outro mercado emergente ainda sem regras dedicadas',
         ],
       },
     },
@@ -891,7 +891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[海湾及中东北非地区的阳台太阳能](/zh/balcony-solar/balcony-solar-gulf-mena) — 阿联酋和沙特阿拉伯的专门监管报道（两地因此被排除在本页之外）',
           '[阳台太阳能合法吗？国别指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide) — 全球法规追踪',
-          '[日本的阳台太阳能合法吗？2027年状态报告](/zh/balcony-solar/balcony-solar-japan-status-2027) — 另一个尚无专门规则的新兴市场',
+          '[日本的阳台太阳能合法吗？2027年状态报告](/zh/balcony-solar/balcony-solar-japan-status) — 另一个尚无专门规则的新兴市场',
         ],
       },
     },

@@ -199,7 +199,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-can-build',
         title: 'What Can You Actually Build?',
         content: [
-          'A Pi 5 local-LLM setup fits private home-assistant experiments, home-automation integrations (see our guide to <a href="/power-local-llm/build-local-voice-assistant-2026">building a local voice assistant</a> for realistic latency expectations on Pi-class hardware), simple document classification, and always-on offline services that do not need fast responses.',
+          'A Pi 5 local-LLM setup fits private home-assistant experiments, home-automation integrations (see our guide to <a href="/power-local-llm/build-local-voice-assistant">building a local voice assistant</a> for realistic latency expectations on Pi-class hardware), simple document classification, and always-on offline services that do not need fast responses.',
         ],
       },
       bottomLine: {
@@ -227,7 +227,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Is a Raspberry Pi 5 good for a voice assistant with a local LLM?',
-            a: 'Only with a very small model and realistic latency expectations — see our guide to <a href="/power-local-llm/build-local-voice-assistant-2026">building a local voice assistant</a>, which covers the CPU-only Pi 5 as one of several hardware tiers alongside faster mini PC, GPU, and Mac options.',
+            a: 'Only with a very small model and realistic latency expectations — see our guide to <a href="/power-local-llm/build-local-voice-assistant">building a local voice assistant</a>, which covers the CPU-only Pi 5 as one of several hardware tiers alongside faster mini PC, GPU, and Mac options.',
           },
           {
             q: 'What is the minimum RAM for any local LLM on a Pi 5?',
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Best Local LLM for 6 GB VRAM](/prompt-bites/best-local-llm-6gb-vram) — a genuinely practical low-budget GPU alternative',
           '[How Much RAM Does a 7B Model Need?](/prompt-bites/how-much-ram-for-7b-model) — why 7B is a stretch for a Pi 5 CPU',
           '[Best Mini PC for an Always-On Ollama Server](/prompt-bites/best-mini-pc-for-ollama-server-always-on) — a more practical always-on alternative',
-          '[Build a Local Voice Assistant](/power-local-llm/build-local-voice-assistant-2026) — realistic latency across Pi, mini PC, and GPU hardware tiers',
+          '[Build a Local Voice Assistant](/power-local-llm/build-local-voice-assistant) — realistic latency across Pi, mini PC, and GPU hardware tiers',
         ],
       },
       sources: {
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-can-build',
         title: 'ماذا يمكنك أن تبني فعليًا؟',
         content: [
-          'يناسب إعداد LLM محلي على Pi 5 تجارب المساعد المنزلي الخاص، وتكاملات الأتمتة المنزلية (راجع دليلنا حول <a href="/power-local-llm/build-local-voice-assistant-2026">بناء مساعد صوتي محلي</a> لمعرفة توقعات زمن استجابة واقعية على عتاد من فئة Pi)، وتصنيف المستندات البسيط، والخدمات غير المتصلة بالإنترنت الدائمة التي لا تحتاج استجابات سريعة.',
+          'يناسب إعداد LLM محلي على Pi 5 تجارب المساعد المنزلي الخاص، وتكاملات الأتمتة المنزلية (راجع دليلنا حول <a href="/power-local-llm/build-local-voice-assistant">بناء مساعد صوتي محلي</a> لمعرفة توقعات زمن استجابة واقعية على عتاد من فئة Pi)، وتصنيف المستندات البسيط، والخدمات غير المتصلة بالإنترنت الدائمة التي لا تحتاج استجابات سريعة.',
         ],
       },
       bottomLine: {
@@ -498,7 +498,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل Raspberry Pi 5 جيد لتشغيل مساعد صوتي مع LLM محلي؟',
-            a: 'فقط بنموذج صغير جدًا وتوقعات زمن استجابة واقعية — راجع دليلنا حول <a href="/power-local-llm/build-local-voice-assistant-2026">بناء مساعد صوتي محلي</a>، الذي يغطي جهاز Pi 5 المعتمد على المعالج فقط كإحدى عدة فئات عتاد إلى جانب خيارات mini PC وGPU وMac الأسرع.',
+            a: 'فقط بنموذج صغير جدًا وتوقعات زمن استجابة واقعية — راجع دليلنا حول <a href="/power-local-llm/build-local-voice-assistant">بناء مساعد صوتي محلي</a>، الذي يغطي جهاز Pi 5 المعتمد على المعالج فقط كإحدى عدة فئات عتاد إلى جانب خيارات mini PC وGPU وMac الأسرع.',
           },
           {
             q: 'ما الحد الأدنى من RAM لأي LLM محلي على Pi 5؟',
@@ -526,7 +526,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[أفضل LLM محلي لذاكرة VRAM سعة 6 GB](/prompt-bites/best-local-llm-6gb-vram) — بديل GPU بميزانية منخفضة عملي فعليًا',
           '[كم RAM يحتاجه نموذج 7B؟](/prompt-bites/how-much-ram-for-7b-model) — لماذا يُعد 7B ثقيلًا على معالج Pi 5',
           '[أفضل جهاز mini PC لخادم Ollama دائم التشغيل](/prompt-bites/best-mini-pc-for-ollama-server-always-on) — بديل دائم التشغيل أكثر عملية',
-          '[بناء مساعد صوتي محلي](/power-local-llm/build-local-voice-assistant-2026) — زمن استجابة واقعي عبر فئات عتاد Pi وmini PC وGPU',
+          '[بناء مساعد صوتي محلي](/power-local-llm/build-local-voice-assistant) — زمن استجابة واقعي عبر فئات عتاد Pi وmini PC وGPU',
         ],
       },
       sources: {
@@ -741,7 +741,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-can-build',
         title: 'Was kann man wirklich damit bauen?',
         content: [
-          'Ein lokales LLM-Setup auf dem Pi 5 eignet sich für private Assistenten-Experimente, Hausautomation-Integrationen (siehe unseren Leitfaden zum <a href="/de/power-local-llm/build-local-voice-assistant-2026">Bau eines lokalen Sprachassistenten</a> für realistische Latenzerwartungen auf Pi-Klasse-Hardware), einfache Dokumentenklassifikation und dauerhaft laufende Offline-Dienste, die keine schnellen Antworten brauchen.',
+          'Ein lokales LLM-Setup auf dem Pi 5 eignet sich für private Assistenten-Experimente, Hausautomation-Integrationen (siehe unseren Leitfaden zum <a href="/de/power-local-llm/build-local-voice-assistant">Bau eines lokalen Sprachassistenten</a> für realistische Latenzerwartungen auf Pi-Klasse-Hardware), einfache Dokumentenklassifikation und dauerhaft laufende Offline-Dienste, die keine schnellen Antworten brauchen.',
         ],
       },
       bottomLine: {
@@ -769,7 +769,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Ist ein Raspberry Pi 5 gut für einen Sprachassistenten mit lokalem LLM?',
-            a: 'Nur mit einem sehr kleinen Modell und realistischen Latenzerwartungen — siehe unseren Leitfaden zum <a href="/de/power-local-llm/build-local-voice-assistant-2026">Bau eines lokalen Sprachassistenten</a>, der den reinen CPU-Pi-5-Betrieb als eine von mehreren Hardware-Stufen neben schnelleren Mini-PC-, GPU- und Mac-Optionen behandelt.',
+            a: 'Nur mit einem sehr kleinen Modell und realistischen Latenzerwartungen — siehe unseren Leitfaden zum <a href="/de/power-local-llm/build-local-voice-assistant">Bau eines lokalen Sprachassistenten</a>, der den reinen CPU-Pi-5-Betrieb als eine von mehreren Hardware-Stufen neben schnelleren Mini-PC-, GPU- und Mac-Optionen behandelt.',
           },
           {
             q: 'Was ist das minimale RAM für ein lokales LLM auf einem Pi 5?',
@@ -797,7 +797,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Bestes lokales LLM für 6 GB VRAM](/de/prompt-bites/best-local-llm-6gb-vram) — eine wirklich praktische Low-Budget-GPU-Alternative',
           '[Wie viel RAM braucht ein 7B-Modell?](/de/prompt-bites/how-much-ram-for-7b-model) — warum 7B für eine Pi-5-CPU grenzwertig ist',
           '[Bester Mini-PC für einen dauerhaft laufenden Ollama-Server](/de/prompt-bites/best-mini-pc-for-ollama-server-always-on) — eine praktischere, dauerhaft laufende Alternative',
-          '[Einen lokalen Sprachassistenten bauen](/de/power-local-llm/build-local-voice-assistant-2026) — realistische Latenz über Pi-, Mini-PC- und GPU-Hardwarestufen hinweg',
+          '[Einen lokalen Sprachassistenten bauen](/de/power-local-llm/build-local-voice-assistant) — realistische Latenz über Pi-, Mini-PC- und GPU-Hardwarestufen hinweg',
         ],
       },
       sources: {
@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-can-build',
         title: '¿Qué Puedes Construir Realmente?',
         content: [
-          'Un montaje de LLM local en la Pi 5 encaja con experimentos de asistente doméstico privado, integraciones de automatización del hogar (consulta nuestra guía para <a href="/es/power-local-llm/build-local-voice-assistant-2026">construir un asistente de voz local</a> para expectativas realistas de latencia en hardware de clase Pi), clasificación sencilla de documentos y servicios sin conexión siempre encendidos que no necesitan respuestas rápidas.',
+          'Un montaje de LLM local en la Pi 5 encaja con experimentos de asistente doméstico privado, integraciones de automatización del hogar (consulta nuestra guía para <a href="/es/power-local-llm/build-local-voice-assistant">construir un asistente de voz local</a> para expectativas realistas de latencia en hardware de clase Pi), clasificación sencilla de documentos y servicios sin conexión siempre encendidos que no necesitan respuestas rápidas.',
         ],
       },
       bottomLine: {
@@ -1040,7 +1040,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Es buena una Raspberry Pi 5 para un asistente de voz con un LLM local?',
-            a: 'Solo con un modelo muy pequeño y expectativas de latencia realistas — consulta nuestra guía para <a href="/es/power-local-llm/build-local-voice-assistant-2026">construir un asistente de voz local</a>, que cubre la Pi 5 solo con CPU como uno de varios niveles de hardware junto a opciones más rápidas de mini PC, GPU y Mac.',
+            a: 'Solo con un modelo muy pequeño y expectativas de latencia realistas — consulta nuestra guía para <a href="/es/power-local-llm/build-local-voice-assistant">construir un asistente de voz local</a>, que cubre la Pi 5 solo con CPU como uno de varios niveles de hardware junto a opciones más rápidas de mini PC, GPU y Mac.',
           },
           {
             q: '¿Cuál es la RAM mínima para cualquier LLM local en una Pi 5?',
@@ -1068,7 +1068,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Mejor LLM Local para 6 GB de VRAM](/es/prompt-bites/best-local-llm-6gb-vram) — una alternativa de GPU económica genuinamente práctica',
           '[¿Cuánta RAM Necesita un Modelo de 7B?](/es/prompt-bites/how-much-ram-for-7b-model) — por qué 7B le queda grande a la CPU de una Pi 5',
           '[Mejor Mini PC para un Servidor Ollama Siempre Encendido](/es/prompt-bites/best-mini-pc-for-ollama-server-always-on) — una alternativa siempre encendida más práctica',
-          '[Construir un Asistente de Voz Local](/es/power-local-llm/build-local-voice-assistant-2026) — latencia realista entre niveles de hardware Pi, mini PC y GPU',
+          '[Construir un Asistente de Voz Local](/es/power-local-llm/build-local-voice-assistant) — latencia realista entre niveles de hardware Pi, mini PC y GPU',
         ],
       },
       sources: {
@@ -1283,7 +1283,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-can-build',
         title: 'Que peut-on vraiment construire ?',
         content: [
-          'Une installation de LLM local sur Pi 5 convient à des expériences d\'assistant domestique privé, des intégrations domotiques (voir notre guide pour <a href="/fr/power-local-llm/build-local-voice-assistant-2026">construire un assistant vocal local</a> pour des attentes de latence réalistes sur du matériel de classe Pi), de la classification de documents simple, et des services hors ligne fonctionnant en permanence qui n\'ont pas besoin de réponses rapides.',
+          'Une installation de LLM local sur Pi 5 convient à des expériences d\'assistant domestique privé, des intégrations domotiques (voir notre guide pour <a href="/fr/power-local-llm/build-local-voice-assistant">construire un assistant vocal local</a> pour des attentes de latence réalistes sur du matériel de classe Pi), de la classification de documents simple, et des services hors ligne fonctionnant en permanence qui n\'ont pas besoin de réponses rapides.',
         ],
       },
       bottomLine: {
@@ -1311,7 +1311,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Un Raspberry Pi 5 convient-il pour un assistant vocal avec un LLM local ?',
-            a: 'Seulement avec un très petit modèle et des attentes de latence réalistes — voir notre guide pour <a href="/fr/power-local-llm/build-local-voice-assistant-2026">construire un assistant vocal local</a>, qui traite le Pi 5 CPU seul comme l\'un des plusieurs niveaux de matériel, aux côtés d\'options mini PC, GPU et Mac plus rapides.',
+            a: 'Seulement avec un très petit modèle et des attentes de latence réalistes — voir notre guide pour <a href="/fr/power-local-llm/build-local-voice-assistant">construire un assistant vocal local</a>, qui traite le Pi 5 CPU seul comme l\'un des plusieurs niveaux de matériel, aux côtés d\'options mini PC, GPU et Mac plus rapides.',
           },
           {
             q: 'Quelle est la RAM minimale pour un LLM local sur un Pi 5 ?',
@@ -1339,7 +1339,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Meilleur LLM local pour 6 Go de VRAM](/fr/prompt-bites/best-local-llm-6gb-vram) — une alternative GPU réellement pratique à petit budget',
           '[De combien de RAM un modèle 7B a-t-il besoin ?](/fr/prompt-bites/how-much-ram-for-7b-model) — pourquoi le 7B est limite pour le CPU d’un Pi 5',
           '[Meilleur mini PC pour un serveur Ollama permanent](/fr/prompt-bites/best-mini-pc-for-ollama-server-always-on) — une alternative permanente plus pratique',
-          '[Construire un assistant vocal local](/fr/power-local-llm/build-local-voice-assistant-2026) — latence réaliste selon les niveaux de matériel Pi, mini PC et GPU',
+          '[Construire un assistant vocal local](/fr/power-local-llm/build-local-voice-assistant) — latence réaliste selon les niveaux de matériel Pi, mini PC et GPU',
         ],
       },
       sources: {
@@ -1554,7 +1554,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-can-build',
         title: '実際に何が作れるか?',
         content: [
-          'Pi 5のローカルLLM構成は、プライベートなホームアシスタント実験、家庭内自動化との連携(Pi級ハードウェアでの現実的な遅延を知るには<a href="/ja/power-local-llm/build-local-voice-assistant-2026">ローカル音声アシスタントの構築ガイド</a>を参照)、簡単な文書分類、高速な応答を必要としない常時稼働のオフラインサービスに適しています。',
+          'Pi 5のローカルLLM構成は、プライベートなホームアシスタント実験、家庭内自動化との連携(Pi級ハードウェアでの現実的な遅延を知るには<a href="/ja/power-local-llm/build-local-voice-assistant">ローカル音声アシスタントの構築ガイド</a>を参照)、簡単な文書分類、高速な応答を必要としない常時稼働のオフラインサービスに適しています。',
         ],
       },
       bottomLine: {
@@ -1582,7 +1582,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Raspberry Pi 5はローカルLLMを使った音声アシスタントに向いていますか?',
-            a: '非常に小さいモデルと現実的な遅延の期待を持てば可能です — より高速なミニPC、GPU、Macの選択肢と並んでPi 5のCPUのみの運用を複数のハードウェア階層の1つとして扱う<a href="/ja/power-local-llm/build-local-voice-assistant-2026">ローカル音声アシスタントの構築ガイド</a>をご覧ください。',
+            a: '非常に小さいモデルと現実的な遅延の期待を持てば可能です — より高速なミニPC、GPU、Macの選択肢と並んでPi 5のCPUのみの運用を複数のハードウェア階層の1つとして扱う<a href="/ja/power-local-llm/build-local-voice-assistant">ローカル音声アシスタントの構築ガイド</a>をご覧ください。',
           },
           {
             q: 'Pi 5でどんなローカルLLMにも必要な最小RAMは?',
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[6GB VRAMに最適なローカルLLM](/ja/prompt-bites/best-local-llm-6gb-vram) — 本当に実用的な低予算GPU代替案',
           '[7Bモデルにはどれだけのメモリが必要?](/ja/prompt-bites/how-much-ram-for-7b-model) — Pi 5のCPUで7Bが厳しい理由',
           '[常時稼働Ollamaサーバーに最適なミニPC](/ja/prompt-bites/best-mini-pc-for-ollama-server-always-on) — より実用的な常時稼働の代替案',
-          '[ローカル音声アシスタントを構築する](/ja/power-local-llm/build-local-voice-assistant-2026) — Pi・ミニPC・GPUの各ハードウェア階層での現実的な遅延',
+          '[ローカル音声アシスタントを構築する](/ja/power-local-llm/build-local-voice-assistant) — Pi・ミニPC・GPUの各ハードウェア階層での現実的な遅延',
         ],
       },
       sources: {
@@ -1825,7 +1825,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-can-build',
         title: '실제로 무엇을 만들 수 있는가?',
         content: [
-          'Pi 5 로컬 LLM 구성은 사적인 홈 비서 실험, 홈 오토메이션 통합(Pi급 하드웨어에서의 현실적인 지연 시간 기대치를 알아보려면 <a href="/ko/power-local-llm/build-local-voice-assistant-2026">로컬 음성 비서 구축 가이드</a> 참조), 간단한 문서 분류, 빠른 응답이 필요 없는 상시 가동 오프라인 서비스에 적합합니다.',
+          'Pi 5 로컬 LLM 구성은 사적인 홈 비서 실험, 홈 오토메이션 통합(Pi급 하드웨어에서의 현실적인 지연 시간 기대치를 알아보려면 <a href="/ko/power-local-llm/build-local-voice-assistant">로컬 음성 비서 구축 가이드</a> 참조), 간단한 문서 분류, 빠른 응답이 필요 없는 상시 가동 오프라인 서비스에 적합합니다.',
         ],
       },
       bottomLine: {
@@ -1853,7 +1853,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Raspberry Pi 5는 로컬 LLM을 갖춘 음성 비서에 좋습니까?',
-            a: '매우 작은 모델과 현실적인 지연 시간 기대치가 있을 때만 가능합니다 — 더 빠른 미니 PC, GPU, Mac 옵션과 나란히 CPU 전용 Pi 5를 여러 하드웨어 등급 중 하나로 다루는 <a href="/ko/power-local-llm/build-local-voice-assistant-2026">로컬 음성 비서 구축 가이드</a>를 참조하십시오.',
+            a: '매우 작은 모델과 현실적인 지연 시간 기대치가 있을 때만 가능합니다 — 더 빠른 미니 PC, GPU, Mac 옵션과 나란히 CPU 전용 Pi 5를 여러 하드웨어 등급 중 하나로 다루는 <a href="/ko/power-local-llm/build-local-voice-assistant">로컬 음성 비서 구축 가이드</a>를 참조하십시오.',
           },
           {
             q: 'Pi 5에서 어떤 로컬 LLM이든 실행하는 데 필요한 최소 RAM은 얼마입니까?',
@@ -1881,7 +1881,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[6GB VRAM을 위한 최적의 로컬 LLM](/ko/prompt-bites/best-local-llm-6gb-vram) — 진정으로 실용적인 저예산 GPU 대안',
           '[7B 모델에는 얼마나 많은 RAM이 필요한가?](/ko/prompt-bites/how-much-ram-for-7b-model) — Pi 5 CPU에 7B가 버거운 이유',
           '[상시 가동 Ollama 서버를 위한 최적의 미니 PC](/ko/prompt-bites/best-mini-pc-for-ollama-server-always-on) — 더 실용적인 상시 가동 대안',
-          '[로컬 음성 비서 구축하기](/ko/power-local-llm/build-local-voice-assistant-2026) — Pi, 미니 PC, GPU 하드웨어 등급 전반의 현실적인 지연 시간',
+          '[로컬 음성 비서 구축하기](/ko/power-local-llm/build-local-voice-assistant) — Pi, 미니 PC, GPU 하드웨어 등급 전반의 현실적인 지연 시간',
         ],
       },
       sources: {
@@ -2096,7 +2096,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-can-build',
         title: 'O Que Você Pode Realmente Construir?',
         content: [
-          'Uma configuração de LLM local no Pi 5 serve para experimentos de assistente doméstico privado, integrações de automação residencial (veja nosso guia para <a href="/pt/power-local-llm/build-local-voice-assistant-2026">construir um assistente de voz local</a> para expectativas realistas de latência em hardware classe Pi), classificação simples de documentos e serviços offline sempre ligados que não precisam de respostas rápidas.',
+          'Uma configuração de LLM local no Pi 5 serve para experimentos de assistente doméstico privado, integrações de automação residencial (veja nosso guia para <a href="/pt/power-local-llm/build-local-voice-assistant">construir um assistente de voz local</a> para expectativas realistas de latência em hardware classe Pi), classificação simples de documentos e serviços offline sempre ligados que não precisam de respostas rápidas.',
         ],
       },
       bottomLine: {
@@ -2124,7 +2124,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Um Raspberry Pi 5 é bom para rodar um assistente de voz com LLM local?',
-            a: 'Apenas com um modelo muito pequeno e expectativas realistas de latência — veja nosso guia para <a href="/pt/power-local-llm/build-local-voice-assistant-2026">construir um assistente de voz local</a>, que aborda o Pi 5 somente com CPU como um dos vários níveis de hardware ao lado de opções mais rápidas de mini PC, GPU e Mac.',
+            a: 'Apenas com um modelo muito pequeno e expectativas realistas de latência — veja nosso guia para <a href="/pt/power-local-llm/build-local-voice-assistant">construir um assistente de voz local</a>, que aborda o Pi 5 somente com CPU como um dos vários níveis de hardware ao lado de opções mais rápidas de mini PC, GPU e Mac.',
           },
           {
             q: 'Qual é a RAM mínima para qualquer LLM local em um Pi 5?',
@@ -2152,7 +2152,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Melhor LLM Local para 6 GB de VRAM](/pt/prompt-bites/best-local-llm-6gb-vram) — uma alternativa de GPU de baixo orçamento genuinamente prática',
           '[Quanta RAM um Modelo de 7B Precisa?](/pt/prompt-bites/how-much-ram-for-7b-model) — por que 7B é pesado demais para a CPU de um Pi 5',
           '[Melhor Mini PC para um Servidor Ollama Sempre Ligado](/pt/prompt-bites/best-mini-pc-for-ollama-server-always-on) — uma alternativa mais prática sempre ligada',
-          '[Construir um Assistente de Voz Local](/pt/power-local-llm/build-local-voice-assistant-2026) — latência realista entre os níveis de hardware Pi, mini PC e GPU',
+          '[Construir um Assistente de Voz Local](/pt/power-local-llm/build-local-voice-assistant) — latência realista entre os níveis de hardware Pi, mini PC e GPU',
         ],
       },
       sources: {
@@ -2367,7 +2367,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-can-build',
         title: '实际能构建什么？',
         content: [
-          'Pi 5 本地 LLM 方案适合私人家庭助手实验、家庭自动化集成（关于 Pi 级硬件上现实的延迟预期，参见我们的<a href="/zh/power-local-llm/build-local-voice-assistant-2026">本地语音助手搭建指南</a>）、简单的文档分类，以及不需要快速响应的常开离线服务。',
+          'Pi 5 本地 LLM 方案适合私人家庭助手实验、家庭自动化集成（关于 Pi 级硬件上现实的延迟预期，参见我们的<a href="/zh/power-local-llm/build-local-voice-assistant">本地语音助手搭建指南</a>）、简单的文档分类，以及不需要快速响应的常开离线服务。',
         ],
       },
       bottomLine: {
@@ -2395,7 +2395,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Raspberry Pi 5 适合搭配本地 LLM 运行语音助手吗？',
-            a: '只有在使用非常小的模型和现实的延迟预期下才可行——参见我们的<a href="/zh/power-local-llm/build-local-voice-assistant-2026">本地语音助手搭建指南</a>，其中将仅用 CPU 的 Pi 5 列为多个硬件等级之一，与更快的迷你 PC、GPU 和 Mac 选项并列。',
+            a: '只有在使用非常小的模型和现实的延迟预期下才可行——参见我们的<a href="/zh/power-local-llm/build-local-voice-assistant">本地语音助手搭建指南</a>，其中将仅用 CPU 的 Pi 5 列为多个硬件等级之一，与更快的迷你 PC、GPU 和 Mac 选项并列。',
           },
           {
             q: 'Pi 5 上运行任何本地 LLM 的最低内存要求是多少？',
@@ -2423,7 +2423,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[6 GB 显存的最佳本地 LLM](/zh/prompt-bites/best-local-llm-6gb-vram) — 真正实用的低预算 GPU 替代方案',
           '[7B 模型需要多少内存？](/zh/prompt-bites/how-much-ram-for-7b-model) — 为什么 7B 对 Pi 5 的 CPU 来说很吃力',
           '[常开 Ollama 服务器的最佳迷你 PC](/zh/prompt-bites/best-mini-pc-for-ollama-server-always-on) — 更实用的常开替代方案',
-          '[搭建本地语音助手](/zh/power-local-llm/build-local-voice-assistant-2026) — Pi、迷你 PC 和 GPU 各硬件等级的真实延迟表现',
+          '[搭建本地语音助手](/zh/power-local-llm/build-local-voice-assistant) — Pi、迷你 PC 和 GPU 各硬件等级的真实延迟表现',
         ],
       },
       sources: {

@@ -42,7 +42,7 @@
 - /balcony-solar/plug-in-balcony-solar-uk-rules
 - Is Plug-In Solar Legal in the UK? 2026 Rules
 - The British rules for plug-in kits
-- /balcony-solar/balcony-solar-japan-status-2027
+- /balcony-solar/balcony-solar-japan-status
 - Japan Plug-In Balcony Solar: Is It Legal? 2027 Status
 - Status of plug-in solar in Japan
 - /balcony-solar/balcony-solar-legal-us-states
@@ -110,7 +110,7 @@
 - /es/balcony-solar/plug-in-balcony-solar-uk-rules
 - ¿Es legal la solar enchufable en Reino Unido? Normas 2026
 - Las normas británicas para kits enchufables
-- /es/balcony-solar/balcony-solar-japan-status-2027
+- /es/balcony-solar/balcony-solar-japan-status
 - ¿Es legal la energía solar de balcón en Japón? 2027
 - Situación de la solar enchufable en Japón
 - /es/balcony-solar/balcony-solar-legal-us-states
@@ -183,7 +183,7 @@
 - /pt/balcony-solar/plug-in-balcony-solar-uk-rules
 - Solar plug-in é legal no Reino Unido? Regras de 2026
 - As regras britânicas para kits plug-in
-- /pt/balcony-solar/balcony-solar-japan-status-2027
+- /pt/balcony-solar/balcony-solar-japan-status
 - A energia solar de varanda é legal no Japão? 2027
 - Situação da solar plug-in no Japão
 - /pt/balcony-solar/balcony-solar-legal-us-states
@@ -250,7 +250,7 @@
 - /ar/balcony-solar/plug-in-balcony-solar-uk-rules
 - هل الطاقة الشمسية بالقابس قانونية في بريطانيا؟ قواعد 2026
 - القواعد البريطانية للمجموعات القابلة للتوصيل
-- /ar/balcony-solar/balcony-solar-japan-status-2027
+- /ar/balcony-solar/balcony-solar-japan-status
 - هل الطاقة الشمسية للشرفات قانونية في اليابان؟ 2027
 - وضع الطاقة الشمسية القابلة للتوصيل في اليابان
 - /ar/balcony-solar/balcony-solar-legal-us-states
@@ -306,7 +306,7 @@
 - ドイツのBalkonkraftwerkルール：2026年完全ガイド
 - /ja/balcony-solar/plug-in-balcony-solar-uk-rules
 - 英国でプラグインソーラーは合法？2026年のルール
-- /ja/balcony-solar/balcony-solar-japan-status-2027
+- /ja/balcony-solar/balcony-solar-japan-status
 - 日本でバルコニーソーラーは合法?2027年ステータスレポート
 - /ja/balcony-solar/balcony-solar-legal-us-states
 - バルコニーソーラーは自分の州で合法? 米国州別ガイド
@@ -358,7 +358,7 @@
 - /zh/balcony-solar/balkonkraftwerk-germany-rules
 - 德国Balkonkraftwerk规定：2026年完整指南
 - /zh/balcony-solar/plug-in-balcony-solar-uk-rules
-- /zh/balcony-solar/balcony-solar-japan-status-2027
+- /zh/balcony-solar/balcony-solar-japan-status
 - 日本的阳台光伏合法吗？2027年现状报告与REI路线图
 - /zh/balcony-solar/balcony-solar-legal-us-states
 - **阳台套件的购买规模小于屋顶系统,因为硬件更小且无需屋顶施工;以下数字来自所列来源。** 节省多少取决于当地电价、光伏板的日照,以及你的用电与白天时段的重合程度。
@@ -420,7 +420,7 @@
 - /fr/balcony-solar/plug-in-balcony-solar-uk-rules
 - Le solaire plug-in est-il légal au Royaume-Uni ? Règles 2026
 - Les règles britanniques pour les kits enfichables
-- /fr/balcony-solar/balcony-solar-japan-status-2027
+- /fr/balcony-solar/balcony-solar-japan-status
 - Le solaire de balcon est-il légal au Japon ? Bilan 2027
 - Situation du solaire enfichable au Japon
 - /fr/balcony-solar/balcony-solar-legal-us-states
@@ -476,7 +476,7 @@
 - 독일 Balkonkraftwerk 규정: 2026년 완전 가이드
 - /ko/balcony-solar/plug-in-balcony-solar-uk-rules
 - 영국에서 플러그인 태양광은 합법입니까? 2026년 규정
-- /ko/balcony-solar/balcony-solar-japan-status-2027
+- /ko/balcony-solar/balcony-solar-japan-status
 - 일본에서 발코니 태양광은 합법인가? 2027년 현황 보고서
 - /ko/balcony-solar/balcony-solar-legal-us-states
 - 내 주에서 발코니 태양광이 합법인가요? 미국 주별 가이드
@@ -544,7 +544,7 @@
 - /de/balcony-solar/plug-in-balcony-solar-uk-rules
 - Ist Plug-in-Solar in Großbritannien legal? Regeln 2026
 - Die britischen Regeln für Steckersolar-Sets
-- /de/balcony-solar/balcony-solar-japan-status-2027
+- /de/balcony-solar/balcony-solar-japan-status
 - Ist ein Balkonkraftwerk in Japan legal? Statusbericht 2027
 - Stand von Steckersolar in Japan
 - /de/balcony-solar/balcony-solar-legal-us-states

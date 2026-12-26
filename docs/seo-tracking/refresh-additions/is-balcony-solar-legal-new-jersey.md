@@ -20,7 +20,7 @@
 - **New Jersey\'s average residential electricity price was 24.64¢/kWh in September 2026 (preliminary), against 13.41¢ in Utah, according to the [U.S. Energy Information Administration](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a).** The third-party site [Plug-In Solar U
 - Certification is the other gate. We found no complete plug-in kit with an independently confirmed UL 3700 system listing. APsystems states that its EZ1 micro-inverter is CSA-certified to UL 3700, a vendor claim we could not check.
 - EcoFlow\'s STREAM Ultra is a storage-inclusive option, but at our last check EcoFlow\'s US page listed it as out of stock, with restock given as March 2027, and did not name New Jersey among its plug-in installation states.
-- **Want to compare hardware before the law starts?** See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
+- **Want to compare hardware before the law starts?** See the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
 - The Garden State Balcony Solar Act is signed but takes effect March 1, 2027. Until then, your utility\'s current connection rules apply, so ask your utility before plugging anything in.
 - Not with a blanket ban once the law is in effect. Landlords cannot ban it for tenants who pay the electric bill, and HOAs and condo associations cannot ban it on the outside of your unit. Reasonable size and placement rules are allowed.
 - Each device may be at most 1,200W, and all devices at one service address (or dwelling unit) together may not exceed 1,200W.
@@ -51,7 +51,7 @@
 - **Der durchschnittliche Strompreis für Privathaushalte in New Jersey lag laut [U.S. Energy Information Administration](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) im September 2026 bei 24,64 Cent/kWh (vorläufig), in Utah bei 13,41 Cent.** Die private Website [Plug-In 
 - Die zweite Hürde ist die Zertifizierung. Wir haben kein vollständiges Steckersolar-Set mit unabhängig bestätigter UL-3700-Systemlistung gefunden. APsystems gibt an, sein Mikrowechselrichter EZ1 sei von CSA nach UL 3700 zertifiziert; diese Herstellerangabe konnten wir nicht prüfen.
 - EcoFlows STREAM Ultra ist eine Option mit Speicher, doch bei unserer letzten Prüfung führte die US-Seite von EcoFlow sie als nicht vorrätig, mit Nachlieferung im März 2027, und nannte New Jersey nicht unter den Staaten für die Steckerinstallation.
-- **Möchten Sie Hardware schon vor dem Start vergleichen?** Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonkraftwerke</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-v
+- **Möchten Sie Hardware schon vor dem Start vergleichen?** Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonkraftwerke</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-v
 - Der Garden State Balcony Solar Act ist unterzeichnet, gilt aber erst ab 1. März 2027. Bis dahin gelten die aktuellen Anschlussregeln des Netzbetreibers; fragen Sie ihn, bevor Sie etwas einstecken.
 - Nach Inkrafttreten nicht pauschal. Vermieter dürfen es Mietern, die den Strom selbst zahlen, nicht verbieten, und HOAs und Eigentümergemeinschaften nicht an der Außenseite Ihrer Einheit. Angemessene Regeln zu Größe und Platzierung sind zulässig.
 - Jedes Gerät darf höchstens 1.200 W haben, und alle Geräte an einer Anschlussadresse (oder in einer Wohneinheit) zusammen höchstens 1.200 W.
@@ -81,7 +81,7 @@
 - **El precio medio de la electricidad residencial en Nueva Jersey fue de 24.64 ¢/kWh en septiembre de 2026 (preliminar), frente a 13.41 ¢ en Utah, según la [Administración de Información Energética de EE. UU.](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)** El sitio priv
 - La certificación es el otro requisito. No encontramos ningún kit enchufable completo con un listado de sistema UL 3700 confirmado de forma independiente. APsystems afirma que su microinversor EZ1 tiene certificación CSA según UL 3700, una afirmación del fabricante que no pudimos verificar.
 - El STREAM Ultra de EcoFlow es una opción con almacenamiento, pero en nuestra última revisión la página estadounidense de EcoFlow lo mostraba agotado, con reposición indicada para marzo de 2027, y no incluía a Nueva Jersey entre sus estados de instalación enchufable.
-- **¿Quieres comparar equipos antes de que empiece la ley?** Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar
+- **¿Quieres comparar equipos antes de que empiece la ley?** Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar
 - La ley está firmada, pero entra en vigor el 1 de marzo de 2027. Hasta entonces rigen las normas de conexión actuales de tu compañía eléctrica; pregúntale antes de enchufar nada.
 - No con una prohibición general una vez vigente la ley. El arrendador no puede prohibirlo a inquilinos que pagan la luz, y las HOA y asociaciones de condominios no pueden prohibirlo en el exterior de tu vivienda. Se permiten reglas razonables de tamaño y ubicación.
 - Cada dispositivo puede tener como máximo 1200 W, y todos los de un mismo domicilio (o vivienda) juntos no pueden superar 1200 W.
@@ -113,7 +113,7 @@
 - **Le prix moyen de l\'électricité résidentielle dans le New Jersey était de 24,64 ¢/kWh en septembre 2026 (provisoire), contre 13,41 ¢ dans l\'Utah, selon l\'[agence américaine d\'information sur l\'énergie (EIA)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a).** Le site
 - La certification est l\'autre condition. Nous n\'avons trouvé aucun kit enfichable complet avec un listage système UL 3700 confirmé de manière indépendante. APsystems indique que son micro-onduleur EZ1 est certifié CSA selon UL 3700, une affirmation du fabricant que nous n\'avons pas pu vérifier.
 - Le STREAM Ultra d\'EcoFlow est une option avec stockage, mais lors de notre dernière vérification la page américaine d\'EcoFlow l\'affichait en rupture de stock, avec un réapprovisionnement annoncé pour mars 2027, et ne citait pas le New Jersey parmi ses États d\'installation enfichable.
-- **Envie de comparer le matériel avant l\'entrée en vigueur ?** Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">meilleures batteries domestiques américaines actuelles pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/
+- **Envie de comparer le matériel avant l\'entrée en vigueur ?** Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">meilleures batteries domestiques américaines actuelles pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/
 - La loi est signée mais n\'entre en vigueur que le 1er mars 2027. D\'ici là, les règles de raccordement actuelles de votre fournisseur s\'appliquent : demandez-lui avant de brancher quoi que ce soit.
 - Pas par une interdiction générale une fois la loi en vigueur. Le bailleur ne peut pas l\'interdire à un locataire qui paie l\'électricité, et les copropriétés ne peuvent pas l\'interdire à l\'extérieur de votre logement. Des règles raisonnables de taille et d\'emplacement sont permises.
 - Chaque appareil est limité à 1 200 W, et tous les appareils d\'une même adresse (ou d\'un même logement) ne peuvent pas dépasser 1 200 W au total.
@@ -138,7 +138,7 @@
 - **[米国エネルギー情報局（EIA）](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)によると、2026年9月のニュージャージー州の住宅用電気料金は平均24.64セント/kWh（速報値）、ユタ州は13.41セントでした。** 民間サイトの[Plug-In Solar US](https://pluginsolarus.com/learn/new-jersey-s2368-garden-state-balcony-solar-act)は、800Wシステムの発電量を年間約1,094kWhと推定し
 - もう一つの条件は認証です。UL 3700のシステムリスティングが第三者に確認された完成品キットは見つかりませんでした。APsystemsはマイクロインバーターEZ1がCSAによるUL 3700認証を取得したと述べていますが、このメーカーの説明は確認できていません。
 - EcoFlowのSTREAM Ultraは蓄電池を含む選択肢ですが、当社の直近の確認では、EcoFlowの米国ページは在庫切れ（再入荷は2027年3月）と表示しており、プラグイン設置の対象州にニュージャージー州を挙げていません。
-- **施行前に製品を比べたい方へ。** <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国家庭用蓄電池の最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧く
+- **施行前に製品を比べたい方へ。** <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">バルコニーソーラー向け米国家庭用蓄電池の最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧く
 - 法律は署名済みですが、施行は2027年3月1日です。それまでは電力会社の現行の接続ルールが適用されるため、接続する前に確認してください。
 - ニュージャージー州でHOAや家主はバルコニーソーラーを禁止できますか？
 - 施行後は一律禁止できません。家主は電気代を払う賃借人の利用を禁止できず、HOAやコンドミニアム組合は住戸の外側への設置を禁止できません。大きさや位置の合理的なルールは認められます。
@@ -160,7 +160,7 @@
 - **据[美国能源信息署(EIA)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)，2026年9月新泽西州住宅平均电价为每千瓦时24.64美分（初步数据），犹他州为13.41美分。** 民间网站[Plug-In Solar US](https://pluginsolarus.com/learn/new-jersey-s2368-garden-state-balcony-solar-act)估计800瓦系统年发电约1,094千瓦时。若全部自用，按EIA电价约合每年270美元（本站计算；Prom
 - 另一道门槛是认证。我们未发现任何经独立确认、取得UL 3700系统列名的完整插电套件。APsystems称其微型逆变器EZ1已获得CSA按UL 3700的认证，这是厂商说法，我们未能核实。
 - EcoFlow的STREAM Ultra是带储能的选择，但在本站最近一次核查时，EcoFlow美国页面显示缺货，补货时间标为2027年3月，且未将新泽西州列入插电安装州。
-- **想在法案生效前比较硬件？** 请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通产品链接，并不代表任
+- **想在法案生效前比较硬件？** 请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通产品链接，并不代表任
 - 法案已签署，但2027年3月1日才生效。在此之前适用电力公司现行的接入规定，接入任何设备前请先咨询。
 - 法案生效后不能一律禁止。房东不得禁止自付电费的租户使用，业主协会和公寓协会不得禁止在您房屋外部安装。关于尺寸和位置的合理规定是允许的。
 - 单台设备最多1,200瓦，同一用电地址（或居住单元）的所有设备合计也不得超过1,200瓦。
@@ -188,7 +188,7 @@
 - **O preço médio da energia residencial em Nova Jersey foi de 24,64 ¢/kWh em setembro de 2026 (preliminar), contra 13,41 ¢ em Utah, segundo a [Administração de Informação de Energia dos EUA](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a).** O site privado [Plug-In Solar U
 - A certificação é o outro requisito. Não encontramos nenhum kit plug-in completo com listagem de sistema UL 3700 confirmada de forma independente. A APsystems afirma que seu microinversor EZ1 tem certificação CSA conforme a UL 3700, alegação do fabricante que não conseguimos verificar.
 - O STREAM Ultra da EcoFlow é uma opção com armazenamento, mas na nossa última verificação a página da EcoFlow nos EUA o mostrava fora de estoque, com reposição indicada para março de 2027, e não citava Nova Jersey entre os estados de instalação plug-in.
-- **Quer comparar equipamentos antes de a lei começar?** Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendações atuais de baterias domésticas nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-ank
+- **Quer comparar equipamentos antes de a lei começar?** Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">recomendações atuais de baterias domésticas nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-ank
 - A lei foi sancionada, mas vale a partir de 1º de março de 2027. Até lá, valem as regras atuais de conexão da distribuidora; consulte-a antes de ligar qualquer coisa.
 - Não com uma proibição geral depois que a lei valer. O locador não pode proibir inquilinos que pagam a energia, e HOAs e associações de condomínio não podem proibir na parte externa da sua unidade. Regras razoáveis de tamanho e posição são permitidas.
 - Cada aparelho pode ter no máximo 1.200 W, e todos os aparelhos de um mesmo endereço (ou unidade) juntos não podem passar de 1.200 W.
@@ -218,7 +218,7 @@
 - **بلغ متوسط سعر الكهرباء السكنية في نيوجيرسي 24.64 سنتًا لكل كيلوواط ساعة في سبتمبر 2026 (بيانات أولية) مقابل 13.41 سنتًا في يوتا، بحسب [إدارة معلومات الطاقة الأمريكية](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a).** ويقدّر موقع [Plug-In Solar US](https://pluginsolarus
 - الاعتماد هو الشرط الآخر. لم نعثر على أي مجموعة كاملة تعمل بالقابس ولها إدراج نظام UL 3700 مؤكد بشكل مستقل. وتذكر APsystems أن عاكسها المصغر EZ1 معتمد من CSA وفق UL 3700، وهو ادعاء من الشركة لم نتمكن من التحقق منه.
 - يمثل EcoFlow STREAM Ultra خيارًا مع تخزين، لكن عند آخر تحقق لنا أظهرته صفحة EcoFlow الأمريكية غير متوفر مع ذكر إعادة التوفير في مارس 2027، ولم تذكر نيوجيرسي ضمن ولايات التركيب بالقابس.
-- **هل تريد مقارنة الأجهزة قبل بدء سريان القانون؟** اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل بطاريات المنازل الأمريكية الحالية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
+- **هل تريد مقارنة الأجهزة قبل بدء سريان القانون؟** اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">أفضل بطاريات المنازل الأمريكية الحالية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
 - القانون موقَّع لكنه يسري من 1 مارس 2027. وحتى ذلك الحين تسري قواعد التوصيل الحالية، فاسأل شركة الكهرباء قبل توصيل أي جهاز.
 - ليس بحظر شامل بعد سريان القانون. لا يحق للمؤجر منع مستأجر يدفع فاتورة الكهرباء، ولا لجمعيات الملاك حظره على الجزء الخارجي من وحدتك. القواعد المعقولة للحجم والموضع مسموحة.
 - لا يتجاوز الجهاز الواحد 1,200 واط، ولا يتجاوز مجموع الأجهزة في العنوان الواحد (أو الوحدة) 1,200 واط.
@@ -242,7 +242,7 @@
 - **[미국 에너지정보청(EIA)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)에 따르면 2026년 9월 뉴저지주 주거용 전기 요금은 평균 kWh당 24.64센트(잠정치), 유타주는 13.41센트였습니다.** 민간 사이트 [Plug-In Solar US](https://pluginsolarus.com/learn/new-jersey-s2368-garden-state-balcony-solar-act)는 800W 시스템의 연간 발전량을 약 1,094
 - 또 다른 관문은 인증입니다. UL 3700 시스템 등재가 독립적으로 확인된 완제품 키트는 찾지 못했습니다. APsystems는 마이크로인버터 EZ1이 CSA의 UL 3700 인증을 받았다고 밝히고 있으나, 이 제조사 주장은 확인하지 못했습니다.
 - EcoFlow의 STREAM Ultra는 저장장치를 포함한 선택지이지만, 마지막 확인 시점에 EcoFlow 미국 페이지는 품절(재입고 2027년 3월)로 표시했고 플러그인 설치 대상 주에 뉴저지주를 넣지 않았습니다.
-- **시행 전에 제품을 비교하고 싶으신가요?** <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 최신 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 
+- **시행 전에 제품을 비교하고 싶으신가요?** <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 최신 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 
 - 법은 서명되었지만 2027년 3월 1일부터 시행됩니다. 그전까지는 전력회사의 현행 접속 규정이 적용되므로 연결하기 전에 문의하십시오.
 - 시행 후에는 일괄 금지할 수 없습니다. 임대인은 전기요금을 내는 세입자의 사용을 금지할 수 없고, HOA와 콘도 협회는 세대 외부 설치를 금지할 수 없습니다. 크기와 위치에 관한 합리적인 규칙은 허용됩니다.
 - 기기 1대는 최대 1,200W이며, 한 주소(또는 세대)의 모든 기기 합계도 1,200W를 넘을 수 없습니다.

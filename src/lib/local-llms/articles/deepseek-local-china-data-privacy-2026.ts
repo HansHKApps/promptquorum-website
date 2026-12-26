@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Run DeepSeek Offline 2026: Self-Hosted Setup](/power-local-llm/deepseek-offline-china-self-hosted-2026) — the practical offline deployment and how to verify it',
           '[Best Local Reasoning Model 2026: DeepSeek-R1 Ranked](/local-llms/best-local-reasoning-model-deepseek-r1) — choose the open-weight distill to self-host',
           '[Is DeepSeek GDPR Safe?](/prompt-bites/is-deepseek-gdpr-safe) — the focused compliance question in brief',
-          '[DeepSeek-R1 vs the Distills](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — what the open-weight distills keep and lose versus the full model',
+          '[DeepSeek-R1 vs the Distills](/power-local-llm/deepseek-r1-vs-distills-explained) — what the open-weight distills keep and lose versus the full model',
         ],
       },
       sources: {
@@ -480,7 +480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[DeepSeek offline betreiben 2026: Setup im Selbstbetrieb](/power-local-llm/deepseek-offline-china-self-hosted-2026) — die praktische Offline-Bereitstellung und ihre Überprüfung',
           '[Bestes lokales Reasoning-Modell 2026: DeepSeek-R1 im Ranking](/local-llms/best-local-reasoning-model-deepseek-r1) — die offene Distillation für den Selbstbetrieb wählen',
           '[Ist DeepSeek DSGVO-konform?](/prompt-bites/is-deepseek-gdpr-safe) — die fokussierte Compliance-Frage in Kürze',
-          '[DeepSeek-R1 vs. die Distillationen](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — was die offenen Distillationen gegenüber dem vollen Modell behalten und verlieren',
+          '[DeepSeek-R1 vs. die Distillationen](/power-local-llm/deepseek-r1-vs-distills-explained) — was die offenen Distillationen gegenüber dem vollen Modell behalten und verlieren',
         ],
       },
       sources: {
@@ -735,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Exécuter DeepSeek hors ligne 2026 : configuration auto-hébergée](/power-local-llm/deepseek-offline-china-self-hosted-2026) — le déploiement hors ligne pratique et sa vérification',
           '[Meilleur modèle de raisonnement local 2026 : DeepSeek-R1 classé](/local-llms/best-local-reasoning-model-deepseek-r1) — choisir la distillation à poids ouverts à auto-héberger',
           '[DeepSeek est-il conforme au RGPD ?](/prompt-bites/is-deepseek-gdpr-safe) — la question de conformité ciblée en bref',
-          '[DeepSeek-R1 vs les distillations](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — ce que les distillations à poids ouverts conservent et perdent face au modèle complet',
+          '[DeepSeek-R1 vs les distillations](/power-local-llm/deepseek-r1-vs-distills-explained) — ce que les distillations à poids ouverts conservent et perdent face au modèle complet',
         ],
       },
       sources: {
@@ -990,7 +990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[DeepSeekをオフラインで動かす2026：自己ホスト構成](/power-local-llm/deepseek-offline-china-self-hosted-2026) — 実践的なオフラインのデプロイとその検証方法',
           '[最良のローカル推論モデル2026：DeepSeek-R1ランキング](/local-llms/best-local-reasoning-model-deepseek-r1) — 自己ホストするオープンウェイトの蒸留モデルを選ぶ',
           '[DeepSeekはGDPR上安全か？](/prompt-bites/is-deepseek-gdpr-safe) — 絞り込んだコンプライアンスの論点を手短に',
-          '[DeepSeek-R1対蒸留モデル](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — オープンウェイトの蒸留モデルがフルモデルに対して何を保ち、何を失うか',
+          '[DeepSeek-R1対蒸留モデル](/power-local-llm/deepseek-r1-vs-distills-explained) — オープンウェイトの蒸留モデルがフルモデルに対して何を保ち、何を失うか',
         ],
       },
       sources: {
@@ -1245,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[离线运行 DeepSeek 2026：自托管部署](/power-local-llm/deepseek-offline-china-self-hosted-2026) — 实用的离线部署及其验证方法',
           '[2026 最佳本地推理模型：DeepSeek-R1 排名](/local-llms/best-local-reasoning-model-deepseek-r1) — 选择要自托管的开放权重蒸馏模型',
           '[DeepSeek 是否符合 GDPR？](/prompt-bites/is-deepseek-gdpr-safe) — 聚焦的合规问题简述',
-          '[DeepSeek-R1 对比蒸馏模型](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — 开放权重蒸馏模型相比完整模型保留了什么、失去了什么',
+          '[DeepSeek-R1 对比蒸馏模型](/power-local-llm/deepseek-r1-vs-distills-explained) — 开放权重蒸馏模型相比完整模型保留了什么、失去了什么',
         ],
       },
       sources: {
@@ -1500,7 +1500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ejecutar DeepSeek sin conexión 2026: configuración autohospedada](/power-local-llm/deepseek-offline-china-self-hosted-2026) — el despliegue práctico sin conexión y cómo verificarlo',
           '[Mejor modelo de razonamiento local 2026: DeepSeek-R1 clasificado](/local-llms/best-local-reasoning-model-deepseek-r1) — elige la destilación de pesos abiertos para autohospedar',
           '[¿Es DeepSeek seguro de cara al RGPD?](/prompt-bites/is-deepseek-gdpr-safe) — la cuestión de cumplimiento enfocada, en breve',
-          '[DeepSeek-R1 vs las destilaciones](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — qué conservan y pierden las destilaciones de pesos abiertos frente al modelo completo',
+          '[DeepSeek-R1 vs las destilaciones](/power-local-llm/deepseek-r1-vs-distills-explained) — qué conservan y pierden las destilaciones de pesos abiertos frente al modelo completo',
         ],
       },
       sources: {
@@ -1755,7 +1755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Rodar DeepSeek Offline 2026: configuração auto-hospedada](/power-local-llm/deepseek-offline-china-self-hosted-2026) — a implantação offline prática e como verificá-la',
           '[Melhor modelo de raciocínio local 2026: DeepSeek-R1 ranqueado](/local-llms/best-local-reasoning-model-deepseek-r1) — escolha a distilação de pesos abertos para auto-hospedar',
           '[O DeepSeek é seguro para a LGPD?](/prompt-bites/is-deepseek-gdpr-safe) — a questão focada de conformidade em resumo',
-          '[DeepSeek-R1 vs. as distilações](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — o que as distilações de pesos abertos mantêm e perdem em relação ao modelo completo',
+          '[DeepSeek-R1 vs. as distilações](/power-local-llm/deepseek-r1-vs-distills-explained) — o que as distilações de pesos abertos mantêm e perdem em relação ao modelo completo',
         ],
       },
       sources: {
@@ -2010,7 +2010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[تشغيل DeepSeek دون اتصال 2026: إعداد الاستضافة الذاتية](/power-local-llm/deepseek-offline-china-self-hosted-2026) — النشر العملي دون اتصال وكيفية التحقق منه',
           '[أفضل نموذج استدلال محلي 2026: DeepSeek-R1 مُصنَّفًا](/local-llms/best-local-reasoning-model-deepseek-r1) — اختر تقطير الأوزان المفتوحة للاستضافة الذاتية',
           '[هل DeepSeek آمن للخصوصية؟](/prompt-bites/is-deepseek-gdpr-safe) — سؤال الامتثال المركّز باختصار',
-          '[DeepSeek-R1 مقابل التقطيرات](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — ما الذي تحتفظ به تقطيرات الأوزان المفتوحة وتفقده مقارنة بالنموذج الكامل',
+          '[DeepSeek-R1 مقابل التقطيرات](/power-local-llm/deepseek-r1-vs-distills-explained) — ما الذي تحتفظ به تقطيرات الأوزان المفتوحة وتفقده مقارنة بالنموذج الكامل',
         ],
       },
       sources: {
@@ -2265,7 +2265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[DeepSeek 오프라인 실행 2026: 자체 호스팅 구성](/ko/power-local-llm/deepseek-offline-china-self-hosted-2026) — 실용적 오프라인 배포와 검증 방법',
           '[최고의 로컬 추론 모델 2026: DeepSeek-R1 순위](/ko/local-llms/best-local-reasoning-model-deepseek-r1) — 자체 호스팅할 오픈 가중치 디스틸 선택',
           '[DeepSeek는 개인정보 보호에 안전합니까?](/ko/prompt-bites/is-deepseek-gdpr-safe) — 규제 준수 질문을 간결하게',
-          '[DeepSeek-R1 vs 디스틸](/ko/power-local-llm/deepseek-r1-vs-distills-explained-2026) — 오픈 가중치 디스틸이 전체 모델 대비 무엇을 유지하고 잃는가',
+          '[DeepSeek-R1 vs 디스틸](/ko/power-local-llm/deepseek-r1-vs-distills-explained) — 오픈 가중치 디스틸이 전체 모델 대비 무엇을 유지하고 잃는가',
         ],
       },
       sources: {

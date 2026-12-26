@@ -57,7 +57,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           itemHeadings: true,
           id: 'q2-q3-2026-releases',
           title: 'Which Local LLM Models Were Released in Q2–Q3 2026?',
-          content: 'Eleven releases moved past the Q1 2026 wave and are the main locally runnable releases since then -- our editorial picks are Qwen3.8-27B for best overall use, Kimi K2.6 and Laguna XS 2.1 for coding, and gpt-oss:20b for small-footprint reasoning; GLM-5.2 is one of the large open-weights releases. Benchmark figures on this page are developer-reported, from the model cards linked under Sources. See [Best Local LLMs 2026](/local-llms/best-local-llms-2026) for full current rankings, [Top Open Source Models on Ollama](/local-llms/top-open-source-models-ollama) for the latest Ollama-library additions, and [GLM-5.2: Open-Weights at the Frontier](/local-llms/glm-5-2-open-weights-frontier-2026) for the GLM-5.2 deep dive.',
+          content: 'Eleven releases moved past the Q1 2026 wave and are the main locally runnable releases since then -- our editorial picks are Qwen3.8-27B for best overall use, Kimi K2.6 and Laguna XS 2.1 for coding, and gpt-oss:20b for small-footprint reasoning; GLM-5.2 is one of the large open-weights releases. Benchmark figures on this page are developer-reported, from the model cards linked under Sources. See [Best Local LLMs 2026](/local-llms/best-local-llms) for full current rankings, [Top Open Source Models on Ollama](/local-llms/top-open-source-models-ollama) for the latest Ollama-library additions, and [GLM-5.2: Open-Weights at the Frontier](/local-llms/glm-5-2-open-weights-frontier) for the GLM-5.2 deep dive.',
           rows: [
             { 'Model': 'Qwen3.8-27B', 'Released': 'August 14, 2026', 'Developer': 'Alibaba', 'Key Feature': 'Native vision-language, 89.2% GPQA Diamond, 262K context (expandable to 1M) -- our pick to replace Qwen3.6-27B as best overall local model; RAM grew from ~17 GB to ~24 GB', 'Ollama': 'ollama pull qwen3.8:27b' },
             { 'Model': 'Laguna XS 2.1', 'Released': 'July 2, 2026', 'Developer': 'Poolside', 'Key Feature': 'Agentic, long-horizon coding -- 33B total / 3B active MoE, 256K context, SWE-bench Verified 70.9%; OpenMDW-1.1 licence', 'Ollama': 'ollama pull laguna-xs-2.1' },
@@ -119,7 +119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related',
           title: 'Related Reading',
           items: [
-            '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) -- current rankings of the top 5 models by task, hardware, and quality including all 2026 releases.',
+            '[Best Local LLMs 2026](/local-llms/best-local-llms) -- current rankings of the top 5 models by task, hardware, and quality including all 2026 releases.',
             '[LLM Quantization Explained](/local-llms/llm-quantization-explained) -- understand Q4_K_M vs Q5_K_M when downloading new model releases.',
             '[Qwen vs Llama vs Mistral](/local-llms/qwen-vs-llama-vs-mistral) -- full benchmark comparison of the three main model families with latest 2026 data.',
             '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- check if your hardware supports the latest model releases before downloading.',
@@ -162,7 +162,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         'headline': 'Local LLM Model Updates 2026: Every Major Open-Weight Release This Year',
-        'url': 'https://www.promptquorum.com/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/local-llms/local-llm-model-updates',
         'datePublished': '2026-04-04',
         'dateModified': '2026-12-12',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -371,7 +371,7 @@ schema: {
           itemHeadings: true,
           id: 'q2-q3-2026-releases',
           title: '¿Qué modelos LLM locales se lanzaron en el Q2–Q3 2026?',
-          content: 'Once lanzamientos superaron la ola del Q1 2026 y son los principales lanzamientos ejecutables localmente desde entonces: nuestra selección es Qwen3.8-27B para uso general (GLM-5.2 es uno de los grandes lanzamientos open-weights), Kimi K2.6 y Laguna XS 2.1 para programación y gpt-oss:20b para razonamiento con poca memoria. Las cifras de benchmark de esta página son las publicadas por los desarrolladores en las fichas de modelo enlazadas en Fuentes. Consulta [Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) para las clasificaciones actuales completas y [GLM-5.2: Open-Weights a la vanguardia](/es/local-llms/glm-5-2-open-weights-frontier-2026) para un análisis en profundidad de GLM-5.2.',
+          content: 'Once lanzamientos superaron la ola del Q1 2026 y son los principales lanzamientos ejecutables localmente desde entonces: nuestra selección es Qwen3.8-27B para uso general (GLM-5.2 es uno de los grandes lanzamientos open-weights), Kimi K2.6 y Laguna XS 2.1 para programación y gpt-oss:20b para razonamiento con poca memoria. Las cifras de benchmark de esta página son las publicadas por los desarrolladores en las fichas de modelo enlazadas en Fuentes. Consulta [Mejores LLM locales 2026](/es/local-llms/best-local-llms) para las clasificaciones actuales completas y [GLM-5.2: Open-Weights a la vanguardia](/es/local-llms/glm-5-2-open-weights-frontier) para un análisis en profundidad de GLM-5.2.',
           rows: [
             { 'Modelo': 'Qwen3.8-27B', 'Lanzamiento': '14 de agosto de 2026', 'Desarrollador': 'Alibaba', 'Característica clave': 'Visión-lenguaje nativa, 89.2% GPQA Diamond, contexto de 262K (ampliable a 1M) -- nuestra elección para sustituir a Qwen3.6-27B como mejor modelo local general; la RAM pasó de ~17 GB a ~24 GB', 'Ollama': 'ollama pull qwen3.8:27b' },
             { 'Modelo': 'Laguna XS 2.1', 'Lanzamiento': '2 de julio de 2026', 'Desarrollador': 'Poolside', 'Característica clave': 'Programación agéntica de largo horizonte -- MoE de 33B totales / 3B activos, contexto de 256K, SWE-bench Verified 70.9%; licencia OpenMDW-1.1', 'Ollama': 'ollama pull laguna-xs-2.1' },
@@ -433,7 +433,7 @@ schema: {
           id: 'related',
           title: 'Lectura relacionada',
           items: [
-            '[Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) -- clasificaciones actuales de los 5 mejores modelos por tarea, hardware y calidad, incluyendo todos los lanzamientos de 2026.',
+            '[Mejores LLM locales 2026](/es/local-llms/best-local-llms) -- clasificaciones actuales de los 5 mejores modelos por tarea, hardware y calidad, incluyendo todos los lanzamientos de 2026.',
             '[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) -- entiende Q4_K_M vs Q5_K_M al descargar nuevos lanzamientos de modelos.',
             '[Qwen vs Llama vs Mistral](/es/local-llms/qwen-vs-llama-vs-mistral) -- comparación completa de benchmarks de las tres principales familias de modelos con datos más recientes de 2026.',
             '[Guía de hardware LLM local](/es/local-llms/local-llm-hardware-guide) -- comprueba si tu hardware soporta los últimos lanzamientos de modelos antes de descargarlos.',
@@ -475,7 +475,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         'headline': 'Actualizaciones de modelos LLM locales 2026: Todos los lanzamientos open-weight importantes del año',
-        'url': 'https://www.promptquorum.com/es/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/es/local-llms/local-llm-model-updates',
         'datePublished': '2026-04-04',
         'dateModified': '2026-12-12',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -502,7 +502,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
         'name': 'Principales lanzamientos de LLM locales 2026',
-        'url': 'https://www.promptquorum.com/es/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/es/local-llms/local-llm-model-updates',
         'numberOfItems': 4,
         'itemListElement': [
           {
@@ -637,7 +637,7 @@ schema: {
           itemHeadings: true,
           id: 'q2-q3-2026-releases',
           title: 'أي نماذج LLM محلية صدرت في الربعين الثاني والثالث 2026؟',
-          content: 'تجاوزت أحد عشر إصداراً موجة الربع الأول 2026 وهي أبرز الإصدارات القابلة للتشغيل محلياً منذ ذلك الحين، واختيارنا هو Qwen3.8-27B للاستخدام العام (وGLM-5.2 أحد الإصدارات الكبيرة مفتوحة الأوزان)، وKimi K2.6 وLaguna XS 2.1 للبرمجة، وgpt-oss:20b للاستدلال بذاكرة صغيرة. أرقام القياس في هذه الصفحة هي ما نشره المطوّرون في بطاقات النماذج المدرجة في المصادر. راجع [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) للتصنيفات الحالية الكاملة و[GLM-5.2: نماذج مفتوحة الأوزان في الصدارة](/ar/local-llms/glm-5-2-open-weights-frontier-2026) لتحليل معمّق حول GLM-5.2.',
+          content: 'تجاوزت أحد عشر إصداراً موجة الربع الأول 2026 وهي أبرز الإصدارات القابلة للتشغيل محلياً منذ ذلك الحين، واختيارنا هو Qwen3.8-27B للاستخدام العام (وGLM-5.2 أحد الإصدارات الكبيرة مفتوحة الأوزان)، وKimi K2.6 وLaguna XS 2.1 للبرمجة، وgpt-oss:20b للاستدلال بذاكرة صغيرة. أرقام القياس في هذه الصفحة هي ما نشره المطوّرون في بطاقات النماذج المدرجة في المصادر. راجع [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) للتصنيفات الحالية الكاملة و[GLM-5.2: نماذج مفتوحة الأوزان في الصدارة](/ar/local-llms/glm-5-2-open-weights-frontier) لتحليل معمّق حول GLM-5.2.',
           rows: [
             { 'النموذج': 'Qwen3.8-27B', 'الإصدار': '14 أغسطس 2026', 'المطوّر': 'Alibaba', 'الميزة الرئيسية': 'رؤية ولغة أصيلتان، 89.2% في GPQA Diamond، سياق 262K (قابل للتوسيع إلى 1M) -- اختيارنا ليحل محل Qwen3.6-27B كأفضل نموذج محلي عموماً؛ ارتفعت الذاكرة المطلوبة من نحو 17 GB إلى نحو 24 GB', 'Ollama': 'ollama pull qwen3.8:27b' },
             { 'النموذج': 'Laguna XS 2.1', 'الإصدار': '2 يوليو 2026', 'المطوّر': 'Poolside', 'الميزة الرئيسية': 'برمجة وكيلية بعيدة المدى -- MoE بإجمالي 33B / 3B نشط، سياق 256K، SWE-bench Verified 70.9%؛ ترخيص OpenMDW-1.1', 'Ollama': 'ollama pull laguna-xs-2.1' },
@@ -699,7 +699,7 @@ schema: {
           id: 'related',
           title: 'قراءة ذات صلة',
           items: [
-            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) -- تصنيفات حالية لأفضل 5 نماذج حسب المهمة والعتاد والجودة، تشمل جميع إصدارات 2026.',
+            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) -- تصنيفات حالية لأفضل 5 نماذج حسب المهمة والعتاد والجودة، تشمل جميع إصدارات 2026.',
             '[شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) -- افهم Q4_K_M مقابل Q5_K_M عند تنزيل إصدارات نماذج جديدة.',
             '[Qwen مقابل Llama مقابل Mistral](/ar/local-llms/qwen-vs-llama-vs-mistral) -- مقارنة اختبارات كاملة لعائلات النماذج الرئيسية الثلاث بأحدث بيانات 2026.',
             '[دليل عتاد LLM المحلي](/ar/local-llms/local-llm-hardware-guide) -- تحقق مما إذا كان عتادك يدعم أحدث إصدارات النماذج قبل تنزيلها.',
@@ -741,7 +741,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         'headline': 'تحديثات نماذج LLM المحلية 2026: جميع الإصدارات مفتوحة الأوزان المهمة في العام',
-        'url': 'https://www.promptquorum.com/ar/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/ar/local-llms/local-llm-model-updates',
         'datePublished': '2026-04-04',
         'dateModified': '2026-12-12',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -768,7 +768,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
         'name': 'أبرز إصدارات نماذج LLM المحلية 2026',
-        'url': 'https://www.promptquorum.com/ar/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/ar/local-llms/local-llm-model-updates',
         'numberOfItems': 4,
         'itemListElement': [
           {
@@ -890,7 +890,7 @@ schema: {
         '@type': 'TechArticle',
         'headline': 'Atualizações de modelos LLM locais 2026: Todos os grandes lançamentos open-weight do ano',
         'description': 'Rastreamento de atualizações de LLM local 2026: GLM-5.2, Qwen3.6, Gemma 4 e todos os grandes lançamentos open-weight com especificações, benchmarks e status no Ollama.',
-        'url': 'https://www.promptquorum.com/pt/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/pt/local-llms/local-llm-model-updates',
         'inLanguage': 'pt-BR',
         'datePublished': '2026-04-04',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -919,7 +919,7 @@ schema: {
           itemHeadings: true,
           id: 'q2-q3-2026-releases',
           title: 'Quais modelos LLM locais foram lançados no T2–T3 2026?',
-          content: 'Onze lançamentos superaram a onda do T1 2026 e são os principais lançamentos executáveis localmente desde então: Qwen3.8-27B como nossa escolha para uso geral, GLM-5.2 entre os grandes lançamentos open-weights, Kimi K2.6 e Laguna XS 2.1 para programação e gpt-oss:20b para raciocínio com pouca memória. Os números de benchmark desta página são os publicados pelos desenvolvedores nos cartões de modelo listados em Fontes. Veja [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) para o ranking completo atual e [GLM-5.2: Open-Weights na Fronteira](/pt/local-llms/glm-5-2-open-weights-frontier-2026) para uma análise aprofundada do GLM-5.2.',
+          content: 'Onze lançamentos superaram a onda do T1 2026 e são os principais lançamentos executáveis localmente desde então: Qwen3.8-27B como nossa escolha para uso geral, GLM-5.2 entre os grandes lançamentos open-weights, Kimi K2.6 e Laguna XS 2.1 para programação e gpt-oss:20b para raciocínio com pouca memória. Os números de benchmark desta página são os publicados pelos desenvolvedores nos cartões de modelo listados em Fontes. Veja [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) para o ranking completo atual e [GLM-5.2: Open-Weights na Fronteira](/pt/local-llms/glm-5-2-open-weights-frontier) para uma análise aprofundada do GLM-5.2.',
           rows: [
             { 'Modelo': 'Qwen3.8-27B', 'Lançamento': '14 de agosto de 2026', 'Desenvolvedor': 'Alibaba', 'Característica principal': 'Visão-linguagem nativa, 89,2% GPQA Diamond, contexto de 262K (expansível a 1M) -- nossa escolha para substituir o Qwen3.6-27B como melhor modelo local geral; a RAM subiu de ~17 GB para ~24 GB', 'Ollama': 'ollama pull qwen3.8:27b' },
             { 'Modelo': 'Laguna XS 2.1', 'Lançamento': '2 de julho de 2026', 'Desenvolvedor': 'Poolside', 'Característica principal': 'Programação agêntica de longo horizonte -- MoE de 33B totais / 3B ativos, contexto de 256K, SWE-bench Verified 70,9%; licença OpenMDW-1.1', 'Ollama': 'ollama pull laguna-xs-2.1' },
@@ -981,7 +981,7 @@ schema: {
           id: 'related',
           title: 'Leitura relacionada',
           items: [
-            '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) -- ranking atual dos 5 principais modelos por tarefa, hardware e qualidade, incluindo os lançamentos de 2026.',
+            '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) -- ranking atual dos 5 principais modelos por tarefa, hardware e qualidade, incluindo os lançamentos de 2026.',
             '[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) -- entenda Q4_K_M vs Q5_K_M ao baixar novos modelos.',
             '[Qwen vs Llama vs Mistral](/pt/local-llms/qwen-vs-llama-vs-mistral) -- comparação de benchmarks das três principais famílias de modelos com dados de 2026.',
             '[Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) -- veja se o seu hardware suporta os modelos mais recentes antes de baixar.',
@@ -1206,7 +1206,7 @@ schema: {
           itemHeadings: true,
           id: 'q2-q3-2026-releases',
           title: '2026年Q2～Q3にリリースされたローカルLLMモデルは？',
-          content: 'Q1 2026の波を超えた11のリリースが、それ以降にローカル実行できる主なモデルです。当サイトの推奨は総合ではQwen3.8-27B（GLM-5.2は大型オープンウェイトの一つ）、コーディングではKimi K2.6とLaguna XS 2.1、省メモリの推論ではgpt-oss:20bです。本ページのベンチマーク値は、出典に掲載したモデルカードの開発元公表値です。最新の総合ランキングは [ベストローカルLLM2026](/ja/local-llms/best-local-llms-2026)、GLM-5.2の詳細解説は [GLM-5.2：フロンティアに立つオープンウェイト](/ja/local-llms/glm-5-2-open-weights-frontier-2026) を参照してください。',
+          content: 'Q1 2026の波を超えた11のリリースが、それ以降にローカル実行できる主なモデルです。当サイトの推奨は総合ではQwen3.8-27B（GLM-5.2は大型オープンウェイトの一つ）、コーディングではKimi K2.6とLaguna XS 2.1、省メモリの推論ではgpt-oss:20bです。本ページのベンチマーク値は、出典に掲載したモデルカードの開発元公表値です。最新の総合ランキングは [ベストローカルLLM2026](/ja/local-llms/best-local-llms)、GLM-5.2の詳細解説は [GLM-5.2：フロンティアに立つオープンウェイト](/ja/local-llms/glm-5-2-open-weights-frontier) を参照してください。',
           rows: [
             { 'モデル': 'Qwen3.8-27B', 'リリース': '2026年8月14日', '開発': 'Alibaba', '主要機能': 'ネイティブなビジョン言語対応、GPQA Diamond 89.2%、262Kコンテキスト（1Mまで拡張可）-- 当サイトが選ぶ総合ベストとしてQwen3.6-27Bに代わる。必要RAMは約17GBから約24GBに増加', 'Ollama': 'ollama pull qwen3.8:27b' },
             { 'モデル': 'Laguna XS 2.1', 'リリース': '2026年7月2日', '開発': 'Poolside', '主要機能': 'エージェント型の長期コーディング -- MoE（総計33B／アクティブ3B）、256Kコンテキスト、SWE-bench Verified 70.9%、OpenMDW-1.1ライセンス', 'Ollama': 'ollama pull laguna-xs-2.1' },
@@ -1268,7 +1268,7 @@ schema: {
           id: 'related',
           title: '関連資料',
           items: [
-            '[ベストローカルLLM2026](/ja/local-llms/best-local-llms-2026) -- 2026年すべてのリリースを含むタスク、ハードウェア、品質別のトップ5モデルの現在ランキング。',
+            '[ベストローカルLLM2026](/ja/local-llms/best-local-llms) -- 2026年すべてのリリースを含むタスク、ハードウェア、品質別のトップ5モデルの現在ランキング。',
             '[LLM量子化の説明](/ja/local-llms/llm-quantization-explained) -- 新しいモデルリリースをダウンロードするときの Q4_K_M vs Q5_K_M を理解します。',
             '[Qwen vs Llama vs Mistral](/ja/local-llms/qwen-vs-llama-vs-mistral) -- 最新の2026年データを含む3つの主要モデルファミリーの完全なベンチマーク比較。',
             '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) -- ダウンロード前に、ハードウェアが最新のモデルリリースをサポートするかチェックしてください。',
@@ -1308,7 +1308,7 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'url': 'https://www.promptquorum.com/ja/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/ja/local-llms/local-llm-model-updates',
         'headline': 'ローカルLLMモデルアップデート2026年：すべての大型オープンウェイトリリース',
         'description': 'ローカルLLMモデルアップデート2026：Gemma 3、Llama 4 Scout、DeepSeek-R1 を含むすべての大型オープンウェイトリリース、仕様、ベンチマーク、Ollama 対応。2026年4月更新。',
         'datePublished': '2026-04-04',
@@ -1329,7 +1329,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
         'name': '2026年 ローカルLLM主要リリース',
-        'url': 'https://www.promptquorum.com/ja/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/ja/local-llms/local-llm-model-updates',
         'numberOfItems': 4,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'GLM-5.2', 'description': '2026年6月 Z.ai リリース。開発元公表値でSWE-bench Pro 62.1。MITライセンス。まだOllamaライブラリに未収録。' },
@@ -1450,7 +1450,7 @@ schema: {
           itemHeadings: true,
           id: 'q2-q3-2026-releases',
           title: 'Welche lokalen LLM-Modelle wurden in Q2–Q3 2026 veröffentlicht?',
-          content: 'Elf Releases haben die Q1-2026-Welle überholt und sind seither die wichtigsten lokal lauffähigen Releases: nach unserer Auswahl Qwen3.8-27B für den allgemeinen Einsatz (GLM-5.2 ist einer der großen Open-Weights-Releases), Kimi K2.6 und Laguna XS 2.1 für Coding sowie gpt-oss:20b für Reasoning mit kleinem Speicherbedarf. Benchmark-Werte auf dieser Seite sind Entwicklerangaben aus den unter Quellen verlinkten Modellkarten. Siehe [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) für das vollständige aktuelle Ranking und [GLM-5.2: Open-Weights an der Frontier](/de/local-llms/glm-5-2-open-weights-frontier-2026) für die GLM-5.2-Tiefenanalyse.',
+          content: 'Elf Releases haben die Q1-2026-Welle überholt und sind seither die wichtigsten lokal lauffähigen Releases: nach unserer Auswahl Qwen3.8-27B für den allgemeinen Einsatz (GLM-5.2 ist einer der großen Open-Weights-Releases), Kimi K2.6 und Laguna XS 2.1 für Coding sowie gpt-oss:20b für Reasoning mit kleinem Speicherbedarf. Benchmark-Werte auf dieser Seite sind Entwicklerangaben aus den unter Quellen verlinkten Modellkarten. Siehe [Beste lokale LLMs 2026](/de/local-llms/best-local-llms) für das vollständige aktuelle Ranking und [GLM-5.2: Open-Weights an der Frontier](/de/local-llms/glm-5-2-open-weights-frontier) für die GLM-5.2-Tiefenanalyse.',
           rows: [
             { 'Modell': 'Qwen3.8-27B', 'Veröffentlicht': '14. August 2026', 'Entwickler': 'Alibaba', 'Wichtigstes Feature': 'Native Vision-Language-Fähigkeit, 89,2 % GPQA Diamond, 262K Kontext (erweiterbar auf 1M) -- unsere Wahl als Nachfolger von Qwen3.6-27B für das beste lokale Gesamtmodell; der RAM-Bedarf stieg von ~17 GB auf ~24 GB', 'Ollama': 'ollama pull qwen3.8:27b' },
             { 'Modell': 'Laguna XS 2.1', 'Veröffentlicht': '2. Juli 2026', 'Entwickler': 'Poolside', 'Wichtigstes Feature': 'Agentisches Coding mit langem Horizont -- MoE mit 33B gesamt / 3B aktiv, 256K Kontext, SWE-bench Verified 70,9 %; OpenMDW-1.1-Lizenz', 'Ollama': 'ollama pull laguna-xs-2.1' },
@@ -1512,7 +1512,7 @@ schema: {
           id: 'related',
           title: 'Weiterführendes Material',
           items: [
-            '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) -- aktuelle Rankings der Top 5 Modelle nach Task, Hardware und Qualität, einschließlich aller 2026 Releases.',
+            '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) -- aktuelle Rankings der Top 5 Modelle nach Task, Hardware und Qualität, einschließlich aller 2026 Releases.',
             '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) -- verstehen Sie Q4_K_M vs. Q5_K_M beim Herunterladen neuer Modell-Releases.',
             '[Qwen vs. Llama vs. Mistral](/de/local-llms/qwen-vs-llama-vs-mistral) -- vollständiger Benchmark-Vergleich der drei Hauptmodellfamilien mit neuesten 2026 Daten.',
             '[Lokaler LLM Hardware-Leitfaden](/de/local-llms/local-llm-hardware-guide) -- überprüfen Sie, ob Ihre Hardware die neuesten Modell-Releases unterstützt, bevor Sie sie herunterladen.',
@@ -1555,7 +1555,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         'headline': 'Lokale LLM-Modell-Updates 2026: Alle großen Open-Weight-Releases dieses Jahr',
-        'url': 'https://www.promptquorum.com/de/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/de/local-llms/local-llm-model-updates',
         'datePublished': '2026-04-04',
         'dateModified': '2026-12-12',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1574,7 +1574,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
         'name': 'Große lokale LLM-Releases 2026',
-        'url': 'https://www.promptquorum.com/de/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/de/local-llms/local-llm-model-updates',
         'numberOfItems': 4,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'GLM-5.2', 'description': 'Juni 2026 von Z.ai veröffentlicht. Laut Entwickler 62,1 in SWE-bench Pro. MIT-Lizenz. Noch nicht in der Ollama-Bibliothek.' },
@@ -1685,7 +1685,7 @@ schema: {
           itemHeadings: true,
           id: 'q2-q3-2026-releases',
           title: '2026年Q2-Q3发布了哪些本地LLM？',
-          content: '11款发布已超越Q1 2026浪潮，是此后主要的本地可运行模型：本站的选择是：综合使用首选Qwen3.8-27B（GLM-5.2是大型开源权重发布之一），编程首选Kimi K2.6与Laguna XS 2.1，小内存推理首选gpt-oss:20b。本页基准数据均为开发者在“来源”所列模型卡中公布的数值。完整的最新排名参见[2026最佳本地LLM](/zh/local-llms/best-local-llms-2026)，GLM-5.2深度解析参见[GLM-5.2：站上前沿的开源权重模型](/zh/local-llms/glm-5-2-open-weights-frontier-2026)。',
+          content: '11款发布已超越Q1 2026浪潮，是此后主要的本地可运行模型：本站的选择是：综合使用首选Qwen3.8-27B（GLM-5.2是大型开源权重发布之一），编程首选Kimi K2.6与Laguna XS 2.1，小内存推理首选gpt-oss:20b。本页基准数据均为开发者在“来源”所列模型卡中公布的数值。完整的最新排名参见[2026最佳本地LLM](/zh/local-llms/best-local-llms)，GLM-5.2深度解析参见[GLM-5.2：站上前沿的开源权重模型](/zh/local-llms/glm-5-2-open-weights-frontier)。',
           rows: [
             { '模型': 'Qwen3.8-27B', '发布': '2026年8月14日', '开发者': 'Alibaba', '关键特性': '原生视觉语言，GPQA Diamond 89.2%，262K上下文（可扩展至1M）-- 取代Qwen3.6-27B，是本站评选的综合最佳本地模型；所需内存从约17 GB增至约24 GB', 'Ollama': 'ollama pull qwen3.8:27b' },
             { '模型': 'Laguna XS 2.1', '发布': '2026年7月2日', '开发者': 'Poolside', '关键特性': '智能体式长周期编程 -- MoE（总计33B／激活3B），256K上下文，SWE-bench Verified 70.9%；OpenMDW-1.1许可证', 'Ollama': 'ollama pull laguna-xs-2.1' },
@@ -1745,7 +1745,7 @@ schema: {
           id: 'related',
           title: '相关阅读',
           items: [
-            '[2026最佳本地LLM](/zh/local-llms/best-local-llms-2026) -- 按任务、硬件和质量排名前5模型的当前排序。',
+            '[2026最佳本地LLM](/zh/local-llms/best-local-llms) -- 按任务、硬件和质量排名前5模型的当前排序。',
             '[LLM量子化解释](/zh/local-llms/llm-quantization-explained) -- 下载新模型发布时理解Q4_K_M与Q5_K_M。',
             '[Qwen vs Llama vs Mistral](/zh/local-llms/qwen-vs-llama-vs-mistral) -- 三大模型家族的完整基准对比，含最新2026数据。',
             '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) -- 拉取最新模型发布前检查硬件是否支持。',
@@ -1791,7 +1791,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         'headline': '本地LLM模型更新2026：所有重大开源权重发布',
-        'url': 'https://www.promptquorum.com/zh/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/zh/local-llms/local-llm-model-updates',
         'datePublished': '2026-04-04',
         'dateModified': '2026-12-12',
         'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
@@ -1813,7 +1813,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
         'name': '2026年重大本地LLM发布',
-        'url': 'https://www.promptquorum.com/zh/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/zh/local-llms/local-llm-model-updates',
         'numberOfItems': 4,
         'itemListElement': [
           {
@@ -1986,7 +1986,7 @@ schema: {
           itemHeadings: true,
           id: 'q2-q3-2026-releases',
           title: 'Quels modèles LLM locaux ont été publiés en Q2–Q3 2026 ?',
-          content: 'Onze releases ont dépassé la vague du Q1 2026 et sont depuis les principales sorties exécutables localement : selon notre sélection, Qwen3.8-27B pour un usage généraliste (GLM-5.2 compte parmi les grandes sorties open-weights), Kimi K2.6 et Laguna XS 2.1 pour le code, et gpt-oss:20b pour le raisonnement à faible empreinte mémoire. Les chiffres de benchmark de cette page sont ceux publiés par les développeurs dans les fiches de modèle listées dans les sources. Voir [Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) pour le classement actuel complet et [GLM-5.2 : Open-Weights à la pointe](/fr/local-llms/glm-5-2-open-weights-frontier-2026) pour l\'analyse approfondie de GLM-5.2.',
+          content: 'Onze releases ont dépassé la vague du Q1 2026 et sont depuis les principales sorties exécutables localement : selon notre sélection, Qwen3.8-27B pour un usage généraliste (GLM-5.2 compte parmi les grandes sorties open-weights), Kimi K2.6 et Laguna XS 2.1 pour le code, et gpt-oss:20b pour le raisonnement à faible empreinte mémoire. Les chiffres de benchmark de cette page sont ceux publiés par les développeurs dans les fiches de modèle listées dans les sources. Voir [Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) pour le classement actuel complet et [GLM-5.2 : Open-Weights à la pointe](/fr/local-llms/glm-5-2-open-weights-frontier) pour l\'analyse approfondie de GLM-5.2.',
           rows: [
             { 'Modèle': 'Qwen3.8-27B', 'Publié': '14 août 2026', 'Développeur': 'Alibaba', 'Caractéristique clé': 'Vision-langage native, 89.2 % GPQA Diamond, contexte de 262K (extensible à 1M) -- notre choix pour remplacer Qwen3.6-27B comme meilleur modèle local généraliste ; la RAM est passée d\'environ 17 GB à environ 24 GB', 'Ollama': 'ollama pull qwen3.8:27b' },
             { 'Modèle': 'Laguna XS 2.1', 'Publié': '2 juillet 2026', 'Développeur': 'Poolside', 'Caractéristique clé': 'Codage agentique à long horizon -- MoE de 33B au total / 3B actifs, contexte de 256K, SWE-bench Verified 70.9 % ; licence OpenMDW-1.1', 'Ollama': 'ollama pull laguna-xs-2.1' },
@@ -2048,7 +2048,7 @@ schema: {
           id: 'related',
           title: 'Lectures connexes',
           items: [
-            '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) -- classements actuels des 5 meilleurs modèles par tâche, matériel et qualité incluant toutes les releases 2026.',
+            '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) -- classements actuels des 5 meilleurs modèles par tâche, matériel et qualité incluant toutes les releases 2026.',
             '[Quantification LLM expliquée](/fr/local-llms/llm-quantization-explained) -- comprenez Q4_K_M vs Q5_K_M lors du téléchargement de nouvelles releases de modèles.',
             '[Qwen vs Llama vs Mistral](/fr/local-llms/qwen-vs-llama-vs-mistral) -- comparaison complète de benchmark des trois principales familles de modèles avec données 2026 les plus récentes.',
             '[Guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide) -- vérifiez si votre matériel supporte les dernières releases de modèles avant de les télécharger.',
@@ -2090,7 +2090,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         'headline': 'Mises à jour des LLM locaux 2026 : Chaque release open-weight majeure de l\'année',
-        'url': 'https://www.promptquorum.com/fr/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/fr/local-llms/local-llm-model-updates',
         'datePublished': '2026-04-04',
         'dateModified': '2026-12-12',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -2109,7 +2109,7 @@ schema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
         'name': 'Releases LLM locaux majeurs 2026',
-        'url': 'https://www.promptquorum.com/fr/local-llms/local-llm-model-updates-2026',
+        'url': 'https://www.promptquorum.com/fr/local-llms/local-llm-model-updates',
         'numberOfItems': 4,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'GLM-5.2', 'description': 'Publié juin 2026 par Z.ai. SWE-bench Pro 62,1 selon le développeur. Licence MIT. Pas encore dans la bibliothèque Ollama.' },
@@ -2224,7 +2224,7 @@ schema: {
           itemHeadings: true,
           id: 'q2-q3-2026-releases',
           title: '2026년 Q2~Q3에 출시된 로컬 LLM 모델은 무엇입니까?',
-          content: '11개의 출시 모델이 2026년 Q1의 물결을 넘어서며 그 이후 로컬에서 실행할 수 있는 주요 출시 모델입니다. 편집부의 선택은 종합 용도에 Qwen3.8-27B(GLM-5.2는 대형 오픈 웨이트 출시작 중 하나), 코딩에는 Kimi K2.6과 Laguna XS 2.1, 적은 메모리의 추론에는 gpt-oss:20b입니다. 이 페이지의 벤치마크 수치는 출처에 있는 모델 카드에서 개발사가 발표한 값입니다. 전체 최신 순위는 [최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms-2026)을, GLM-5.2 심층 분석은 [GLM-5.2: 최첨단의 오픈 웨이트 모델](/ko/local-llms/glm-5-2-open-weights-frontier-2026)을 참조하십시오.',
+          content: '11개의 출시 모델이 2026년 Q1의 물결을 넘어서며 그 이후 로컬에서 실행할 수 있는 주요 출시 모델입니다. 편집부의 선택은 종합 용도에 Qwen3.8-27B(GLM-5.2는 대형 오픈 웨이트 출시작 중 하나), 코딩에는 Kimi K2.6과 Laguna XS 2.1, 적은 메모리의 추론에는 gpt-oss:20b입니다. 이 페이지의 벤치마크 수치는 출처에 있는 모델 카드에서 개발사가 발표한 값입니다. 전체 최신 순위는 [최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms)을, GLM-5.2 심층 분석은 [GLM-5.2: 최첨단의 오픈 웨이트 모델](/ko/local-llms/glm-5-2-open-weights-frontier)을 참조하십시오.',
           rows: [
             { '모델': 'Qwen3.8-27B', '출시': '2026년 8월 14일', '개발사': 'Alibaba', '주요 특징': '네이티브 비전-언어 지원, GPQA Diamond 89.2%, 262K 컨텍스트(1M까지 확장 가능) -- 편집부가 꼽은 종합 로컬 모델로 Qwen3.6-27B를 대체. 필요 RAM이 약 17 GB에서 약 24 GB로 증가', 'Ollama': 'ollama pull qwen3.8:27b' },
             { '모델': 'Laguna XS 2.1', '출시': '2026년 7월 2일', '개발사': 'Poolside', '주요 특징': '에이전트형 장기 코딩 -- MoE(총 33B / 활성 3B), 256K 컨텍스트, SWE-bench Verified 70.9%, OpenMDW-1.1 라이선스', 'Ollama': 'ollama pull laguna-xs-2.1' },
@@ -2286,7 +2286,7 @@ schema: {
           id: 'related',
           title: '관련 자료',
           items: [
-            '[최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms-2026) -- 2026년 전체 출시 모델을 포함한 작업, 하드웨어, 품질별 상위 5개 모델의 현재 순위.',
+            '[최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms) -- 2026년 전체 출시 모델을 포함한 작업, 하드웨어, 품질별 상위 5개 모델의 현재 순위.',
             '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) -- 새 모델 출시 버전 다운로드 시 Q4_K_M 대비 Q5_K_M 이해.',
             '[Qwen vs Llama vs Mistral](/ko/local-llms/qwen-vs-llama-vs-mistral) -- 최신 2026년 데이터를 포함한 세 주요 모델 패밀리의 전체 벤치마크 비교.',
             '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) -- 다운로드 전에 하드웨어가 최신 모델 출시를 지원하는지 확인.',

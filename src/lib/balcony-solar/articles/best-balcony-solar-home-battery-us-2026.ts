@@ -342,7 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
         logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
       },
-      url: 'https://www.promptquorum.com/balcony-solar/best-balcony-solar-home-battery-us-2026',
+      url: 'https://www.promptquorum.com/balcony-solar/best-balcony-solar-home-battery-us',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -360,7 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/balcony-solar/best-balcony-solar-home-battery-us-2026',
+        '@id': 'https://www.promptquorum.com/balcony-solar/best-balcony-solar-home-battery-us',
       },
     },
     itemListSchema: {
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
         logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
       },
-      url: 'https://www.promptquorum.com/de/balcony-solar/best-balcony-solar-home-battery-us-2026',
+      url: 'https://www.promptquorum.com/de/balcony-solar/best-balcony-solar-home-battery-us',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/de/balcony-solar/best-balcony-solar-home-battery-us-2026',
+        '@id': 'https://www.promptquorum.com/de/balcony-solar/best-balcony-solar-home-battery-us',
       },
     },
     itemListSchema: {
@@ -1281,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
         logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
       },
-      url: 'https://www.promptquorum.com/fr/balcony-solar/best-balcony-solar-home-battery-us-2026',
+      url: 'https://www.promptquorum.com/fr/balcony-solar/best-balcony-solar-home-battery-us',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       inLanguage: 'fr',
       educationalLevel: 'Intermediate',
@@ -1300,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/fr/balcony-solar/best-balcony-solar-home-battery-us-2026',
+        '@id': 'https://www.promptquorum.com/fr/balcony-solar/best-balcony-solar-home-battery-us',
       },
     },
     itemListSchema: {
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
         logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
       },
-      url: 'https://www.promptquorum.com/ja/balcony-solar/best-balcony-solar-home-battery-us-2026',
+      url: 'https://www.promptquorum.com/ja/balcony-solar/best-balcony-solar-home-battery-us',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -1777,7 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ja',
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/ja/balcony-solar/best-balcony-solar-home-battery-us-2026',
+        '@id': 'https://www.promptquorum.com/ja/balcony-solar/best-balcony-solar-home-battery-us',
       },
     },
     itemListSchema: {
@@ -2235,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
         logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
       },
-      url: 'https://www.promptquorum.com/zh/balcony-solar/best-balcony-solar-home-battery-us-2026',
+      url: 'https://www.promptquorum.com/zh/balcony-solar/best-balcony-solar-home-battery-us',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -2253,7 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/zh/balcony-solar/best-balcony-solar-home-battery-us-2026',
+        '@id': 'https://www.promptquorum.com/zh/balcony-solar/best-balcony-solar-home-battery-us',
       },
     },
     itemListSchema: {
@@ -2703,7 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
         logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
       },
-      url: 'https://www.promptquorum.com/es/balcony-solar/best-balcony-solar-home-battery-us-2026',
+      url: 'https://www.promptquorum.com/es/balcony-solar/best-balcony-solar-home-battery-us',
       inLanguage: 'es',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       educationalLevel: 'Intermediate',
@@ -2722,7 +2722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/es/balcony-solar/best-balcony-solar-home-battery-us-2026',
+        '@id': 'https://www.promptquorum.com/es/balcony-solar/best-balcony-solar-home-battery-us',
       },
     },
     itemListSchema: {
@@ -3180,7 +3180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
         logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
       },
-      url: 'https://www.promptquorum.com/pt/balcony-solar/best-balcony-solar-home-battery-us-2026',
+      url: 'https://www.promptquorum.com/pt/balcony-solar/best-balcony-solar-home-battery-us',
       inLanguage: 'pt-BR',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       educationalLevel: 'Intermediate',
@@ -3199,7 +3199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/pt/balcony-solar/best-balcony-solar-home-battery-us-2026',
+        '@id': 'https://www.promptquorum.com/pt/balcony-solar/best-balcony-solar-home-battery-us',
       },
     },
     itemListSchema: {
@@ -3657,7 +3657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
         logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
       },
-      url: 'https://www.promptquorum.com/ar/balcony-solar/best-balcony-solar-home-battery-us-2026',
+      url: 'https://www.promptquorum.com/ar/balcony-solar/best-balcony-solar-home-battery-us',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -3675,7 +3675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/ar/balcony-solar/best-balcony-solar-home-battery-us-2026',
+        '@id': 'https://www.promptquorum.com/ar/balcony-solar/best-balcony-solar-home-battery-us',
       },
     },
     itemListSchema: {
@@ -4131,7 +4131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         url: 'https://www.promptquorum.com',
         logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
       },
-      url: 'https://www.promptquorum.com/ko/balcony-solar/best-balcony-solar-home-battery-us-2026',
+      url: 'https://www.promptquorum.com/ko/balcony-solar/best-balcony-solar-home-battery-us',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -4149,7 +4149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/ko/balcony-solar/best-balcony-solar-home-battery-us-2026',
+        '@id': 'https://www.promptquorum.com/ko/balcony-solar/best-balcony-solar-home-battery-us',
       },
     },
     itemListSchema: {

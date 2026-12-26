@@ -335,7 +335,7 @@
 - **トップオープンウェイトモデル**：Z.ai GLM-5.2（2026年6月）-- 独立系ベンチマーク Artificial Analysis Intelligence Index v4.1 で51ポイント、オープンウェイトモデル第1位・総合4位、MITライセンス。
 - **総合ベストのローカルモデル**：Alibaba Qwen3.8-27B -- GPQA Diamond 89.2%、ネイティブなビジョン言語対応、262Kコンテキスト（1Mまで拡張可）、Qwen3.6-27Bの後継。
 - ローカル実行可能モデルとフロンティアクラウドモデルの品質ギャップは、約18～24か月相当の能力に縮小。
-- Q1 2026の波を超えた11のリリースが、ローカル実行可能モデルの最新状態を定義しています。総合ではQwen3.8-27B、純粋な能力ではGLM-5.2、コーディングではKimi K2.6とLaguna XS 2.1、省メモリの推論ではgpt-oss:20bが主役です。最新の総合ランキングは [ベストローカルLLM2026](/ja/local-llms/best-local-llms-2026)、GLM-5.2の詳細解説は [GLM-5.2：フロンティアに立つオープンウェイト](/ja/local-llms/glm-5-2-open-weights-frontier-2026) を参照して
+- Q1 2026の波を超えた11のリリースが、ローカル実行可能モデルの最新状態を定義しています。総合ではQwen3.8-27B、純粋な能力ではGLM-5.2、コーディングではKimi K2.6とLaguna XS 2.1、省メモリの推論ではgpt-oss:20bが主役です。最新の総合ランキングは [ベストローカルLLM2026](/ja/local-llms/best-local-llms)、GLM-5.2の詳細解説は [GLM-5.2：フロンティアに立つオープンウェイト](/ja/local-llms/glm-5-2-open-weights-frontier) を参照して
 - ネイティブなビジョン言語対応、GPQA Diamond 89.2%、262Kコンテキスト（1Mまで拡張可）-- 総合ベストのローカルモデルとしてQwen3.6-27Bに代わる。必要RAMは約17GBから約24GBに増加
 - エージェント型の長期コーディング -- MoE（総計33B／アクティブ3B）、256Kコンテキスト、SWE-bench Verified 70.9%、OpenMDW-1.1ライセンス
 - ollama pull laguna-xs-2.1
@@ -395,7 +395,7 @@
 - **顶级开源权重模型**：Z.ai GLM-5.2（2026年6月）-- 在独立基准Artificial Analysis Intelligence Index v4.1中获得51分，开源权重模型第1名、总榜第4名；MIT许可。
 - **最佳综合本地模型**：Alibaba Qwen3.8-27B -- GPQA Diamond达89.2%，原生视觉语言，262K上下文（可扩展至1M），为Qwen3.6-27B的继任者。
 - 本地运行模型与前沿云API的质量差距已缩小至约18-24个月相当的能力。
-- 11款发布已超越Q1 2026浪潮，定义了当前本地可运行模型的技术前沿：综合使用首选Qwen3.8-27B，原始能力首选GLM-5.2，编程首选Kimi K2.6与Laguna XS 2.1，小内存推理首选gpt-oss:20b。完整的最新排名参见[2026最佳本地LLM](/zh/local-llms/best-local-llms-2026)，GLM-5.2深度解析参见[GLM-5.2：站上前沿的开源权重模型](/zh/local-llms/glm-5-2-open-weights-frontier-2026)。
+- 11款发布已超越Q1 2026浪潮，定义了当前本地可运行模型的技术前沿：综合使用首选Qwen3.8-27B，原始能力首选GLM-5.2，编程首选Kimi K2.6与Laguna XS 2.1，小内存推理首选gpt-oss:20b。完整的最新排名参见[2026最佳本地LLM](/zh/local-llms/best-local-llms)，GLM-5.2深度解析参见[GLM-5.2：站上前沿的开源权重模型](/zh/local-llms/glm-5-2-open-weights-frontier)。
 - 原生视觉语言，GPQA Diamond 89.2%，262K上下文（可扩展至1M）-- 取代Qwen3.6-27B成为综合最佳本地模型；所需内存从约17 GB增至约24 GB
 - 智能体式长周期编程 -- MoE（总计33B／激活3B），256K上下文，SWE-bench Verified 70.9%；OpenMDW-1.1许可证
 - ollama pull laguna-xs-2.1
@@ -455,7 +455,7 @@
 - **최고의 오픈 웨이트 모델**: Z.ai GLM-5.2 (2026년 6월) -- 독립 벤치마크인 Artificial Analysis Intelligence Index v4.1에서 51점을 기록, 오픈 웨이트 모델 1위이자 전체 4위, MIT 라이선스.
 - **최고의 종합 로컬 모델**: Alibaba Qwen3.8-27B -- GPQA Diamond 89.2%, 네이티브 비전-언어 지원, 262K 컨텍스트(1M까지 확장 가능), Qwen3.6-27B의 후속 모델입니다.
 - 로컬에서 실행 가능한 모델과 최첨단 클라우드 모델 사이의 품질 격차는 약 18~24개월의 성능 차이로 좁혀졌습니다.
-- 11개의 출시 모델이 2026년 Q1의 물결을 넘어서며 로컬에서 실행 가능한 모델의 현재 최첨단 기술 수준을 정의하고 있습니다. 종합 용도에는 Qwen3.8-27B, 순수 성능에는 GLM-5.2, 코딩에는 Kimi K2.6과 Laguna XS 2.1, 적은 메모리의 추론에는 gpt-oss:20b가 앞서 있습니다. 전체 최신 순위는 [최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms-2026)을, GLM-5.2 심층 분석은 [GLM-5.2: 최첨단의 오픈 웨이트 모델](/ko/local-llms/g
+- 11개의 출시 모델이 2026년 Q1의 물결을 넘어서며 로컬에서 실행 가능한 모델의 현재 최첨단 기술 수준을 정의하고 있습니다. 종합 용도에는 Qwen3.8-27B, 순수 성능에는 GLM-5.2, 코딩에는 Kimi K2.6과 Laguna XS 2.1, 적은 메모리의 추론에는 gpt-oss:20b가 앞서 있습니다. 전체 최신 순위는 [최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms)을, GLM-5.2 심층 분석은 [GLM-5.2: 최첨단의 오픈 웨이트 모델](/ko/local-llms/g
 - 네이티브 비전-언어 지원, GPQA Diamond 89.2%, 262K 컨텍스트(1M까지 확장 가능) -- 종합 최고의 로컬 모델로 Qwen3.6-27B를 대체. 필요 RAM이 약 17 GB에서 약 24 GB로 증가
 - 에이전트형 장기 코딩 -- MoE(총 33B / 활성 3B), 256K 컨텍스트, SWE-bench Verified 70.9%, OpenMDW-1.1 라이선스
 - ollama pull laguna-xs-2.1

@@ -360,7 +360,7 @@ for chunk in voice.synthesize("Streamed audio, chunk by chunk."):
         items: [
           '[Local TTS & Voice Cloning Licenses: Piper, XTTS v2, F5-TTS and Coqui](/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — the licensing deep dive across all major local TTS engines.',
           '[ElevenLabs vs Piper vs XTTS v2](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — the cloud-vs-local comparison for readers deciding whether to self-host.',
-          '[Build a Fully Offline Voice Assistant in 2026](/power-local-llm/build-local-voice-assistant-2026) — connect Piper to a local LLM and a Whisper-based STT engine into a complete voice pipeline.',
+          '[Build a Fully Offline Voice Assistant in 2026](/power-local-llm/build-local-voice-assistant) — connect Piper to a local LLM and a Whisper-based STT engine into a complete voice pipeline.',
           '[Whisper.cpp Review](/power-local-llm/whisper-cpp-review) — the local speech-to-text counterpart, reviewed in the same depth.',
           '[faster-whisper Review](/power-local-llm/faster-whisper-review) — the CTranslate2-based speech-to-text alternative, reviewed in the same depth.',
           '[Piper vs Kokoro TTS](/power-local-llm/piper-vs-kokoro-tts) — a side-by-side look at two local text-to-speech options.',
@@ -753,7 +753,7 @@ for chunk in voice.synthesize("Streamed audio, chunk by chunk."):
         items: [
           '[Lokale TTS- und Voice-Cloning-Lizenzen: Piper, XTTS v2, F5-TTS und Coqui](/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — der Lizenz-Deep-Dive über alle wichtigen lokalen TTS-Engines.',
           '[ElevenLabs vs. Piper vs. XTTS v2](/de/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — der Cloud-vs-lokal-Vergleich für alle, die über Self-Hosting entscheiden.',
-          '[Einen vollständig offline Sprachassistenten bauen 2026](/de/power-local-llm/build-local-voice-assistant-2026) — Piper mit einem lokalen LLM und einer Whisper-basierten STT-Engine zu einer vollständigen Sprachpipeline verbinden.',
+          '[Einen vollständig offline Sprachassistenten bauen 2026](/de/power-local-llm/build-local-voice-assistant) — Piper mit einem lokalen LLM und einer Whisper-basierten STT-Engine zu einer vollständigen Sprachpipeline verbinden.',
           '[Whisper.cpp-Rezension](/de/power-local-llm/whisper-cpp-review) — das lokale Spracherkennungs-Gegenstück, im selben Detailgrad getestet.',
           '[faster-whisper-Rezension](/de/power-local-llm/faster-whisper-review) — die CTranslate2-basierte Spracherkennungs-Alternative, im selben Detailgrad getestet.',
           '[Piper vs. Kokoro TTS](/de/power-local-llm/piper-vs-kokoro-tts) — zwei lokale Sprachsynthese-Optionen im Vergleich.',
@@ -1146,7 +1146,7 @@ for chunk in voice.synthesize("Streamed audio, chunk by chunk."):
         items: [
           '[Licences TTS et clonage vocal local : Piper, XTTS v2, F5-TTS et Coqui](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — le comparatif de licences pour tous les principaux moteurs TTS locaux.',
           '[ElevenLabs vs Piper vs XTTS v2](/fr/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — le comparatif cloud contre local pour choisir de s\'auto-héberger ou non.',
-          '[Construire un assistant vocal entièrement hors ligne en 2026](/fr/power-local-llm/build-local-voice-assistant-2026) — connecter Piper à un LLM local et à un moteur STT basé sur Whisper pour un pipeline vocal complet.',
+          '[Construire un assistant vocal entièrement hors ligne en 2026](/fr/power-local-llm/build-local-voice-assistant) — connecter Piper à un LLM local et à un moteur STT basé sur Whisper pour un pipeline vocal complet.',
           '[Avis Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — l\'équivalent local en reconnaissance vocale, examiné avec le même niveau de détail.',
           '[Avis faster-whisper](/fr/power-local-llm/faster-whisper-review) — l\'alternative de reconnaissance vocale basée sur CTranslate2, examinée avec le même niveau de détail.',
           '[Piper ou Kokoro TTS](/fr/power-local-llm/piper-vs-kokoro-tts) — deux options de synthèse vocale locale comparées.',
@@ -1539,7 +1539,7 @@ for chunk in voice.synthesize("Streamed audio, chunk by chunk."):
         items: [
           '[Licencias de TTS y clonación de voz local: Piper, XTTS v2, F5-TTS y Coqui](/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — el análisis de licencias de todos los motores TTS locales principales.',
           '[ElevenLabs vs Piper vs XTTS v2](/es/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — la comparativa nube contra local para decidir si autohospedar.',
-          '[Construir un asistente de voz totalmente offline en 2026](/es/power-local-llm/build-local-voice-assistant-2026) — conectar Piper con un LLM local y un motor STT basado en Whisper para un pipeline de voz completo.',
+          '[Construir un asistente de voz totalmente offline en 2026](/es/power-local-llm/build-local-voice-assistant) — conectar Piper con un LLM local y un motor STT basado en Whisper para un pipeline de voz completo.',
           '[Análisis de Whisper.cpp](/es/power-local-llm/whisper-cpp-review) — el equivalente local de reconocimiento de voz, analizado con el mismo nivel de detalle.',
           '[Análisis de faster-whisper](/es/power-local-llm/faster-whisper-review) — la alternativa de reconocimiento de voz basada en CTranslate2, analizada con el mismo nivel de detalle.',
           '[Piper frente a Kokoro TTS](/es/power-local-llm/piper-vs-kokoro-tts) — dos opciones de síntesis de voz local comparadas.',
@@ -1932,7 +1932,7 @@ for chunk in voice.synthesize("Streamed audio, chunk by chunk."):
         items: [
           '[ローカルTTSと声のクローンのライセンス:Piper、XTTS v2、F5-TTS、Coqui](/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 主要なローカルTTSエンジン全体のライセンス比較。',
           '[ElevenLabs対Piper対XTTS v2](/ja/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — 自前ホスティングを検討する読者向けのクラウド対ローカル比較。',
-          '[2026年版・完全オフライン音声アシスタントの構築](/ja/power-local-llm/build-local-voice-assistant-2026) — Piperをローカルなら LLMおよびWhisperベースのSTTエンジンとつなぎ、完全な音声パイプラインを構築する方法。',
+          '[2026年版・完全オフライン音声アシスタントの構築](/ja/power-local-llm/build-local-voice-assistant) — Piperをローカルなら LLMおよびWhisperベースのSTTエンジンとつなぎ、完全な音声パイプラインを構築する方法。',
           '[Whisper.cppレビュー](/ja/power-local-llm/whisper-cpp-review) — 同じ深さで解説したローカル音声認識の対となる記事。',
           '[faster-whisperレビュー](/ja/power-local-llm/faster-whisper-review) — 同じ深さで解説したCTranslate2ベースの音声認識の代替。',
           '[Piper対Kokoro TTS](/ja/power-local-llm/piper-vs-kokoro-tts) — 2つのローカル音声合成の比較。',
@@ -2326,7 +2326,7 @@ for chunk in voice.synthesize("Streamed audio, chunk by chunk."):
         items: [
           '[Licenças de TTS e clonagem de voz local: Piper, XTTS v2, F5-TTS e Coqui](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — a análise de licenças de todos os principais mecanismos TTS locais.',
           '[ElevenLabs vs Piper vs XTTS v2](/pt/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — a comparação nuvem vs local para quem está decidindo se deve se autoalojar.',
-          '[Construir um assistente de voz totalmente offline em 2026](/pt/power-local-llm/build-local-voice-assistant-2026) — conectar o Piper a um LLM local e a um mecanismo STT baseado em Whisper em um pipeline de voz completo.',
+          '[Construir um assistente de voz totalmente offline em 2026](/pt/power-local-llm/build-local-voice-assistant) — conectar o Piper a um LLM local e a um mecanismo STT baseado em Whisper em um pipeline de voz completo.',
           '[Análise do Whisper.cpp](/pt/power-local-llm/whisper-cpp-review) — o equivalente local de reconhecimento de voz, analisado com o mesmo nível de detalhe.',
           '[Análise do faster-whisper](/pt/power-local-llm/faster-whisper-review) — a alternativa de reconhecimento de voz baseada em CTranslate2, analisada com o mesmo nível de detalhe.',
           '[Piper ou Kokoro TTS](/pt/power-local-llm/piper-vs-kokoro-tts) — duas opções de síntese de voz local comparadas.',
@@ -2719,7 +2719,7 @@ for chunk in voice.synthesize("Streamed audio, chunk by chunk."):
         items: [
           '[رخص TTS المحلي والاستنساخ الصوتي: Piper وXTTS v2 وF5-TTS وCoqui](/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — مقارنة الرخص عبر أهم محركات TTS المحلية.',
           '[ElevenLabs مقابل Piper مقابل XTTS v2](/ar/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — مقارنة السحابة مقابل المحلي لمن يقرر الاستضافة الذاتية.',
-          '[بناء مساعد صوتي غير متصل بالكامل في 2026](/ar/power-local-llm/build-local-voice-assistant-2026) — ربط Piper بنموذج لغوي محلي ومحرك تعرف صوتي قائم على Whisper لإنشاء خط أنابيب صوتي كامل.',
+          '[بناء مساعد صوتي غير متصل بالكامل في 2026](/ar/power-local-llm/build-local-voice-assistant) — ربط Piper بنموذج لغوي محلي ومحرك تعرف صوتي قائم على Whisper لإنشاء خط أنابيب صوتي كامل.',
           '[مراجعة Whisper.cpp](/ar/power-local-llm/whisper-cpp-review) — نظير التعرف الصوتي المحلي، بنفس مستوى التفصيل.',
           '[مراجعة faster-whisper](/ar/power-local-llm/faster-whisper-review) — بديل التعرف الصوتي المعتمد على CTranslate2، بنفس مستوى التفصيل.',
           '[Piper مقابل Kokoro TTS](/ar/power-local-llm/piper-vs-kokoro-tts) — مقارنة بين خيارين محليين لتحويل النص إلى كلام.',
@@ -3112,7 +3112,7 @@ for chunk in voice.synthesize("Streamed audio, chunk by chunk."):
         items: [
           '[本地TTS与语音克隆许可证:Piper、XTTS v2、F5-TTS与Coqui](/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) —— 覆盖所有主要本地TTS引擎的许可证深度对比。',
           '[ElevenLabs对比Piper对比XTTS v2](/zh/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) —— 面向决定是否自行托管的读者的云端与本地对比。',
-          '[2026年打造完全离线的语音助手](/zh/power-local-llm/build-local-voice-assistant-2026) —— 将Piper与本地LLM及基于Whisper的STT引擎连接,构建完整语音流程。',
+          '[2026年打造完全离线的语音助手](/zh/power-local-llm/build-local-voice-assistant) —— 将Piper与本地LLM及基于Whisper的STT引擎连接,构建完整语音流程。',
           '[Whisper.cpp评测](/zh/power-local-llm/whisper-cpp-review) —— 同等深度的本地语音识别对应产品评测。',
           '[faster-whisper评测](/zh/power-local-llm/faster-whisper-review) —— 同等深度评测的基于CTranslate2的语音识别替代方案。',
           '[Piper与Kokoro TTS对比](/zh/power-local-llm/piper-vs-kokoro-tts) — 两种本地语音合成方案的比较。',
@@ -3506,7 +3506,7 @@ for chunk in voice.synthesize("Streamed audio, chunk by chunk."):
         items: [
           '[로컬 TTS 및 음성 클로닝 라이선스: Piper, XTTS v2, F5-TTS, Coqui](/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 주요 로컬 TTS 엔진 전체를 다루는 라이선스 비교.',
           '[ElevenLabs 대 Piper 대 XTTS v2](/ko/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — 자체 호스팅 여부를 결정하려는 독자를 위한 클라우드 대 로컬 비교.',
-          '[2026년 완전 오프라인 음성 비서 구축하기](/ko/power-local-llm/build-local-voice-assistant-2026) — Piper를 로컬 LLM 및 Whisper 기반 STT 엔진과 연결해 완전한 음성 파이프라인을 구축하는 방법.',
+          '[2026년 완전 오프라인 음성 비서 구축하기](/ko/power-local-llm/build-local-voice-assistant) — Piper를 로컬 LLM 및 Whisper 기반 STT 엔진과 연결해 완전한 음성 파이프라인을 구축하는 방법.',
           '[Whisper.cpp 리뷰](/ko/power-local-llm/whisper-cpp-review) — 동일한 깊이로 다룬 로컬 음성 인식 대응 제품 리뷰.',
           '[faster-whisper 리뷰](/ko/power-local-llm/faster-whisper-review) — 동일한 깊이로 다룬 CTranslate2 기반 음성 인식 대안.',
           '[Piper 대 Kokoro TTS](/ko/power-local-llm/piper-vs-kokoro-tts) — 두 로컬 음성 합성 옵션 비교.',

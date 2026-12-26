@@ -197,15 +197,15 @@ Priority: P1 181, P2 42, P3 476
 | P1 | /power-local-llm/obscurify-review | Obscurify.ai obscurify.ai | 1041 | 0.48% | 5.8 | obscurify ai; obscurify.ai; obscurify | 95% |
 | P1 | /power-local-llm/openrag-review | OpenRAG openr.ag | 1016 | 0.20% | 20.3 | openrag; open rag; open rag review | 62% |
 | P2 | /local-llms/apple-silicon-m5-local-llm | Apple https://www.apple.com/mac-studio/ | 53223 | 0.47% | 6.6 | m5; m5 llm; m5? | 1% |
-| P2 | /local-llms/apple-silicon-local-llm-guide-2026 | Apple https://www.apple.com/mac/ | 16354 | 0.62% | 7.8 | apple silicon llm; local llm apple silicon; apple silicon | 2% |
+| P2 | /local-llms/apple-silicon-local-llm-guide | Apple https://www.apple.com/mac/ | 16354 | 0.62% | 7.8 | apple silicon llm; local llm apple silicon; apple silicon | 2% |
 | P2 | /power-local-llm/rowboat-review | Rowboat rowboatlabs.com | 7129 | 0.01% | 6.3 | rowboat ai; rowboat github | 3% |
 | P2 | /power-local-llm/lemonade-review | Lemonade lemonade-server.ai | 6980 | 0.36% | 8.1 | lemonade llm; lemonade ai; lemonade local ai | 7% |
 | P2 | /power-local-llm/windsurf-review | Windsurf devin.ai/desktop | 6458 | 0.19% | 6.1 | windsurf; windsurf ai; windsurf (by codeium) | 7% |
-| P2 | /local-llms/run-qwen-locally-guide-2026 | Qwen (Alibaba) https://github.com/QwenLM | 6132 | 0.34% | 9.2 | qwen local; qwen; qwen local llm | 10% |
+| P2 | /local-llms/run-qwen-locally-guide | Qwen (Alibaba) https://github.com/QwenLM | 6132 | 0.34% | 9.2 | qwen local; qwen; qwen local llm | 10% |
 | P2 | /power-local-llm/stable-diffusion-review | Stable Diffusion stability.ai/stable-diffusion | 5681 | 0.09% | 10.0 | stable diffusion local llm; stable diffusion; stable diffusion review | 8% |
 | P2 | /prompt-bites/deepseek-v3-local-hardware-requirements | DeepSeek https://www.deepseek.com | 4972 | 0.28% | 7.2 | deepseek; deepseek v3 hardware requirements; deepseek? | 6% |
 | P2 | /power-local-llm/openai-edge-tts-review | openai-edge-tts github.com/travisvn/openai-edge-tts | 4853 | 0.21% | 8.3 | openai-edge-tts; openai edge tts | 5% |
-| P2 | /local-llms/run-qwen-vl-locally-2026 | Qwen (Alibaba) https://github.com/QwenLM | 4708 | 0.32% | 6.6 | qwen; qwen? | 2% |
+| P2 | /local-llms/run-qwen-vl-locally | Qwen (Alibaba) https://github.com/QwenLM | 4708 | 0.32% | 6.6 | qwen; qwen? | 2% |
 | P2 | /prompt-bites/ollama-latest-version | Ollama https://github.com/ollama/ollama/releases | 4486 | 0.07% | 10.0 | ollama latest version; ollama; ollama download latest version | 4% |
 | P2 | /power-local-llm/sourcegraph-cody-review | Sourcegraph Cody sourcegraph.com/cody | 4302 | 0.00% | 5.9 | sourcegraph cody; sourcegraph cody pricing | 6% |
 | P2 | /local-llms/ollama-command-guide | Ollama https://docs.ollama.com/cli | 3562 | 0.22% | 11.5 | — | 0% |
@@ -228,7 +228,7 @@ Priority: P1 181, P2 42, P3 476
 | P2 | /power-local-llm/sglang-explained | SGLang github.com/sgl-project/sglang | 1398 | 0.07% | 14.7 | sglang; sglang llm; sg lang | 16% |
 | P2 | /power-local-llm/dograh-review | dograh dograh.com | 1363 | 0.66% | 9.4 | dograh; dograh ai; dograh github | 26% |
 | P2 | /power-local-llm/claude-code-local-review | claude-code-local github.com/nicedreamzapp/claude-code-local | 1359 | 0.88% | 9.5 | claude code local; claude-code-local; claude code-local github | 14% |
-| P2 | /local-llms/qwen-local-deployment-guide-2026 | Qwen (Alibaba) https://github.com/QwenLM | 1300 | 0.08% | 13.1 | qwen | 2% |
+| P2 | /local-llms/qwen-local-deployment-guide | Qwen (Alibaba) https://github.com/QwenLM | 1300 | 0.08% | 13.1 | qwen | 2% |
 | P2 | /power-local-llm/autogen-review | AutoGen github.com/microsoft/autogen | 1299 | 0.00% | 9.0 | autogen review | 12% |
 | P2 | /power-local-llm/chroma-review | Chroma trychroma.com | 1254 | 0.16% | 15.5 | chroma review; chroma local; chroma | 5% |
 | P2 | /power-local-llm/vllm-explained | vLLM github.com/vllm-project/vllm | 1236 | 0.00% | 14.7 | vllm; vllm explained; v llm | 9% |
@@ -240,7 +240,7 @@ Priority: P1 181, P2 42, P3 476
 | P2 | /power-local-llm/asus-mini-pc-local-ai | ASUS https://www.asus.com | 1035 | 0.97% | 7.0 | — | 0% |
 | P3 | /power-local-llm/locally-uncensored-review | Locally Uncensored locallyuncensored.com | 48774 | 1.15% | 5.9 | locally uncensored; locally uncensored github; locally uncensored review | 79% |
 | P3 | /local-llms/amd-ryzen-ai-halo-local-ai-workstation | AMD https://www.amd.com | 8695 | 1.00% | 6.8 | ryzen ai halo price; ryzen halo price; ryzen halo ai price | 17% |
-| P3 | /local-llms/m5-pro-max-llm-benchmarks-2026 | Apple https://www.apple.com/macbook-pro/ | 5895 | 1.49% | 6.1 | m5 max llm; m5 max; m5 max? | 2% |
+| P3 | /local-llms/m5-pro-max-llm-benchmarks | Apple https://www.apple.com/macbook-pro/ | 5895 | 1.49% | 6.1 | m5 max llm; m5 max; m5 max? | 2% |
 | P3 | /smart-home/home-assistant-ollama-integration | Home Assistant (Open Home Foundation) https://www.home-assistant.io | 5078 | 1.42% | 6.8 | home assistant ollama integration; home assistant; home assistant local llm | 8% |
 | P3 | /smart-home/home-assistant-energy-dashboard-guide | Home Assistant (Open Home Foundation) https://www.home-assistant.io | 4496 | 1.16% | 14.3 | home assistant | 0% |
 | P3 | /local-llms/galaxy-s26-local-ai-on-device-2026 | Samsung https://www.samsung.com/global/galaxy/ | 4391 | 1.66% | 5.3 | galaxy s26; galaxy ai s26 | 1% |
@@ -262,7 +262,7 @@ Priority: P1 181, P2 42, P3 476
 | P3 | /power-local-llm/splash-review | Splash github.com/incoai/splash | 932 | 0.64% | 6.1 | splash ai; splash llm; splash local ai | 48% |
 | P3 | /power-local-llm/langflow-visual-ai-orchestration-review | Langflow www.langflow.org | 924 | 0.32% | 8.8 | langflow; langflow ai; lang flow | 29% |
 | P3 | /power-local-llm/coqui-tts-review | Coqui TTS github.com/idiap/coqui-ai-TTS | 922 | 0.00% | 12.1 | coqui tts; coquitts; coqui-tts | 74% |
-| P3 | /local-llms/qwen-gdpr-privacy-manifesto-2026 | Qwen (Alibaba) https://github.com/QwenLM | 911 | 0.66% | 8.7 | qwen | 3% |
+| P3 | /local-llms/qwen-gdpr-privacy-manifesto | Qwen (Alibaba) https://github.com/QwenLM | 911 | 0.66% | 8.7 | qwen | 3% |
 | P3 | /power-local-llm/llava-review | LLaVA llava-vl.github.io | 911 | 0.00% | 16.9 | llava; llava ai; llava github | 24% |
 | P3 | /power-local-llm/reactive-resume-review | Reactive Resume rxresu.me | 911 | 0.22% | 13.8 | reactive resume; reactive resume github; github reactive resume | 71% |
 | P3 | /prompt-bites/deepseek-r1-distill-vram-cheatsheet | DeepSeek https://www.deepseek.com | 910 | 0.11% | 8.0 | deepseek?; deepseek; deepseek?? | 16% |
@@ -281,7 +281,7 @@ Priority: P1 181, P2 42, P3 476
 | P3 | /power-local-llm/anarlog-review | Anarlog anarlog.so | 821 | 0.61% | 7.3 | anarlog; anarlog github; anarlog review | 95% |
 | P3 | /power-local-llm/haystack-deepset-rag-framework-review | Haystack haystack.deepset.ai | 819 | 0.00% | 12.5 | haystack llm; haystack review; haystack ai | 33% |
 | P3 | /power-local-llm/labelme-review | Labelme labelme.io | 807 | 0.12% | 16.5 | labelme; label me; labelme software | 89% |
-| P3 | /local-llms/glm-5-2-open-weights-frontier-2026 | Z.ai https://z.ai | 806 | 0.00% | 7.9 | — | 0% |
+| P3 | /local-llms/glm-5-2-open-weights-frontier | Z.ai https://z.ai | 806 | 0.00% | 7.9 | — | 0% |
 | P3 | /power-local-llm/logseq-review | Logseq logseq.com | 797 | 0.25% | 10.7 | logseq review; logseq; logseq llm | 25% |
 | P3 | /power-local-llm/open-paper-review | Open Paper openpaper.ai | 793 | 0.38% | 6.9 | open paper ai; open paper; openpaper ai | 88% |
 | P3 | /power-local-llm/macwhisper-review | MacWhisper macwhisper.com | 791 | 0.38% | 14.7 | macwhisper review; macwhisper local; mac whisper price | 29% |
@@ -347,7 +347,7 @@ Priority: P1 181, P2 42, P3 476
 | P3 | /power-local-llm/diffusionbear-review | DiffusionBear www.diffusionbear.com | 424 | 0.24% | 43.0 | diffusionbear; diffusion bear | 63% |
 | P3 | /power-local-llm/transcriptionsuite-review | TranscriptionSuite transcriptionsuite.app | 424 | 0.71% | 20.9 | transcriptionsuite; transcription suite | 84% |
 | P3 | /power-local-llm/hyperlink-nexa-review | Hyperlink (Nexa AI) www.producthunt.com/products/hyperlink-by-nexa-ai | 422 | 4.74% | 7.7 | hyperlink ai; hyperlink nexa ai; hyperlink software | 65% |
-| P3 | /smart-home/eu-data-act-smart-home-2027 | European Union https://eur-lex.europa.eu/eli/reg/2023/2854/oj | 420 | 0.24% | 9.8 | — | 0% |
+| P3 | /smart-home/eu-data-act-smart-home | European Union https://eur-lex.europa.eu/eli/reg/2023/2854/oj | 420 | 0.24% | 9.8 | — | 0% |
 | P3 | /power-local-llm/evershelf-review | EverShelf evershelf.site | 418 | 0.24% | 9.9 | evershelf; evershelf app | 89% |
 | P3 | /power-local-llm/blinko-review | Blinko blinko.space | 413 | 0.24% | 9.8 | blinko; blinko app; blinko ai | 38% |
 | P3 | /power-local-llm/lmdeploy-review | LMDeploy github.com/InternLM/lmdeploy | 407 | 0.00% | 9.9 | lmdeploy; lmdeploy github | 56% |
@@ -506,7 +506,7 @@ Priority: P1 181, P2 42, P3 476
 | P3 | /power-local-llm/librephotos-review | LibrePhotos docs.librephotos.com | 35 | 0.00% | 7.5 | — | 0% |
 | P3 | /power-local-llm/open-felix-review | Open Felix openfelix.com | 34 | 2.94% | 14.1 | — | 0% |
 | P3 | /power-local-llm/intentkit-review | IntentKit github.com/crestalnetwork/intentkit | 33 | 0.00% | 8.9 | — | 0% |
-| P3 | /local-llms/qwen-local-gdpr-setup-guide-2026 | Qwen (Alibaba) https://github.com/QwenLM | 32 | 0.00% | 5.8 | — | 0% |
+| P3 | /local-llms/qwen-local-gdpr-setup-guide | Qwen (Alibaba) https://github.com/QwenLM | 32 | 0.00% | 5.8 | — | 0% |
 | P3 | /power-local-llm/compactifai-app-review | CompactifAI APP multiversecomputing.com/compactifai-app | 32 | 0.00% | 10.1 | — | 0% |
 | P3 | /prompt-bites/is-balcony-solar-legal-virginia | State of Virginia (law text) https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra | 31 | 0.00% | 22.9 | balcony solar virginia | 10% |
 | P3 | /power-local-llm/open-notebook-review | Open Notebook www.open-notebook.ai | 29 | 0.00% | 10.9 | open notebook; open notebook review | 57% |

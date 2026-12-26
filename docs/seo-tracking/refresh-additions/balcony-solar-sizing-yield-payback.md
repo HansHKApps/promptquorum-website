@@ -96,7 +96,7 @@
 - Which tools can I use for my own estimate?
 - The EU\'s PVGIS and the NLR PVWatts calculator give yield for your address, tilt and direction, and the HTW Berlin Stecker-Solar-Simulator and the co2online Balkonkraftwerk calculator estimate payback for Germany. Enter your own tariff, kit price and share of self-used power, and compare more than o
 - [Is balcony solar worth it?](/balcony-solar/balcony-solar-payback-worth-it) — a worked payback example with self-consumption
-- [Balcony solar in Japan](/balcony-solar/balcony-solar-japan-status-2027) — the Tokyo study in detail
+- [Balcony solar in Japan](/balcony-solar/balcony-solar-japan-status) — the Tokyo study in detail
 - [Balcony solar in South Korea](/balcony-solar/balcony-solar-south-korea) — national plan, grant and local subsidies
 - [Balkonkraftwerk rules in Germany](/balcony-solar/balkonkraftwerk-germany-rules) — power limits and registration
 - [Best balcony solar kits](/balcony-solar/best-balcony-solar-kits-2026) — kit comparison by market
@@ -225,7 +225,7 @@
 - ¿Qué herramientas puedo usar para mi propia estimación?
 - El PVGIS de la UE y la calculadora PVWatts del NLR dan el rendimiento para tu dirección, inclinación y orientación, y el Stecker-Solar-Simulator de la HTW Berlín y la calculadora de Balkonkraftwerk de co2online estiman la amortización para Alemania. Introduce tu propia tarifa, el precio del kit y la
 - [¿Vale la pena la energía solar de balcón?](/es/balcony-solar/balcony-solar-payback-worth-it) — un ejemplo de amortización calculado con autoconsumo
-- [Energía solar de balcón en Japón](/es/balcony-solar/balcony-solar-japan-status-2027) — el estudio de Tokio en detalle
+- [Energía solar de balcón en Japón](/es/balcony-solar/balcony-solar-japan-status) — el estudio de Tokio en detalle
 - [Energía solar de balcón en Corea del Sur](/es/balcony-solar/balcony-solar-south-korea) — plan nacional, ayuda y subvenciones locales
 - [Normas del Balkonkraftwerk en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — límites de potencia y registro
 - [Mejores kits solares de balcón](/es/balcony-solar/best-balcony-solar-kits-2026) — comparativa de kits por mercado
@@ -351,7 +351,7 @@
 - Quais ferramentas posso usar para a minha própria estimativa?
 - O PVGIS da UE e a calculadora PVWatts da NLR dão o rendimento para o seu endereço, inclinação e orientação, e o Stecker-Solar-Simulator da HTW Berlim e a calculadora de Balkonkraftwerk da co2online estimam o retorno para a Alemanha. Informe a sua tarifa, o preço do kit e a parcela que você mesmo con
 - [Vale a pena a energia solar de varanda?](/pt/balcony-solar/balcony-solar-payback-worth-it) — um exemplo de retorno calculado com autoconsumo
-- [Energia solar de varanda no Japão](/pt/balcony-solar/balcony-solar-japan-status-2027) — o estudo de Tóquio em detalhe
+- [Energia solar de varanda no Japão](/pt/balcony-solar/balcony-solar-japan-status) — o estudo de Tóquio em detalhe
 - [Energia solar de varanda na Coreia do Sul](/pt/balcony-solar/balcony-solar-south-korea) — plano nacional, subsídio e incentivos locais
 - [Regras do Balkonkraftwerk na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — limites de potência e registro
 - [Melhores kits solares de varanda](/pt/balcony-solar/best-balcony-solar-kits-2026) — comparação de kits por mercado
@@ -471,7 +471,7 @@
 - ما الأدوات التي يمكنني استخدامها لتقديري الخاص؟
 - تعطي أداة PVGIS الأوروبية وحاسبة PVWatts من NLR الإنتاج لعنوانك وميلك واتجاهك، ويقدّر Stecker-Solar-Simulator من جامعة HTW برلين وحاسبة Balkonkraftwerk من co2online الاسترداد لألمانيا. أدخل تعرفتك وسعر المجموعة وحصة الاستهلاك الذاتي، وقارن بين أكثر من أداة.
 - [هل تستحق الطاقة الشمسية للشرفات العناء؟](/ar/balcony-solar/balcony-solar-payback-worth-it) — مثال محسوب على الاسترداد مع الاستهلاك الذاتي
-- [الطاقة الشمسية للشرفات في اليابان](/ar/balcony-solar/balcony-solar-japan-status-2027) — دراسة طوكيو بالتفصيل
+- [الطاقة الشمسية للشرفات في اليابان](/ar/balcony-solar/balcony-solar-japan-status) — دراسة طوكيو بالتفصيل
 - [الطاقة الشمسية للشرفات في كوريا الجنوبية](/ar/balcony-solar/balcony-solar-south-korea) — الخطة الوطنية والدعم والمنح المحلية
 - [قواعد Balkonkraftwerk في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — حدود القدرة والتسجيل
 - [أفضل مجموعات الطاقة الشمسية للشرفات](/ar/balcony-solar/best-balcony-solar-kits-2026) — مقارنة المجموعات حسب السوق
@@ -534,7 +534,7 @@
 - 単純な回収期間には、割引、パネルの経年劣化、インバーターの交換、料金改定を含めていません。韓国の値は報道された事業の数値(木浦市、2026年9月11日、edaily、2026年5月19日)で、補助金なしの結果はPromptQuorumの計算です。米国の行はEnergySage自身の例を再掲したものです。
 - **回収期間は、システム費用をそれが置き換える電力の年間価値で割ったものです。キット価格のほか、重要な入力値は発電量と電気料金の2つです。** 2026年12月23日に読み取った参考値は次のとおりです。ドイツの家庭の平均は[BDEWの秋の分析で2026年のこれまでの平均37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(ページ日付2026年10月28日)、米国の家庭向け平均は[EIAの月次データで2026年10月が18.64セント/kWh](https://www.eia.gov
 - 発電量については、国の平均に頼る前に、ご自身の住所・傾斜・向きで計算してください。EUの[PVGISツール](https://re.jrc.ec.europa.eu/pvg_tools/en/)とNLRの[PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)はkWpあたりの発電量を、ベルリン工科経済大学(HTW Berlin)の[Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)は自給率と回収期間を出力します(
-- **蓄電池を加えると回収が改善するのは、電力会社の余剰電力の買取単価が購入単価を大きく下回る場合です。共通の基準値はないため、ご自身の購入単価と買取単価を比べてください。** 蓄電池がない場合、日中に自宅の使用量を超えた余剰は、低い対価か無償で系統に流れるのが一般的です。現行の機器と米国の州ごとの法的制約は[蓄電池ガイド](/ja/balcony-solar/best-balcony-solar-batteries-2026)をご覧ください。
+- **蓄電池を加えると回収が改善するのは、電力会社の余剰電力の買取単価が購入単価を大きく下回る場合です。共通の基準値はないため、ご自身の購入単価と買取単価を比べてください。** 蓄電池がない場合、日中に自宅の使用量を超えた余剰は、低い対価か無償で系統に流れるのが一般的です。現行の機器と米国の州ごとの法的制約は[蓄電池ガイド](/ja/balcony-solar/best-balcony-solar-batteries)をご覧ください。
 - 東京都の調査では、230Wパネル1枚に蓄電池を加えると、設置費用は¥217,340から¥537,340に、単純な回収期間は南向き60°で29.2年から54.4年に延びました(南向き90°では39.9年から73.6年)。これは固有の価格・料金の前提を置いた1つのモデルです。一般的なケースは[蓄電池は必要か](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)をご覧ください。
 - 日照の多い気候では、ドイツよりどれだけ発電量が増えますか?
 - PromptQuorumが2026年11月20日に実行したPVGISの試算(1kWp、傾斜35°、真南向き、損失14%、PVGIS-SARAH3データ)では、キプロスのニコシアが年約1,630kWh/kWp、シュトゥットガルト付近が約1,130kWh/kWpで、約44%多い結果でした。垂直の手すり設置はどちらの地点でも発電量が下がるため、予測ではなく相対的な比較としてご覧ください。
@@ -550,7 +550,7 @@
 - 2026年12月23日に読み取った出典が示すのは差であり、固定の割合ではありません。東京都の調査は、230Wパネル1枚で南向き60°の年333kWhに対し南向き90°で245kWhとモデル化しており、約26%少なくなります(PromptQuorumの計算)。Verbraucherzentraleの垂直400Wパネル(約280kWh、700kWh/kWp)は、傾斜35°のシュトゥットガルトのPVGIS値約1,130kWh/kWpをかなり下回りますが、手法が異なります。日陰やバルコニーの奥行きでも結果は変わります。
 - EUのPVGISとNLRのPVWattsは、住所・傾斜・向きごとの発電量を出せます。HTW BerlinのStecker-Solar-Simulatorとco2onlineのBalkonkraftwerk計算機は、ドイツ向けの回収期間を見積もります。ご自身の電気料金、キット価格、自家消費の割合を入力し、複数のツールを見比べてください。
 - [バルコニーソーラーは元が取れる?](/ja/balcony-solar/balcony-solar-payback-worth-it) — 自家消費を含む回収期間の計算例
-- [日本のバルコニーソーラー](/ja/balcony-solar/balcony-solar-japan-status-2027) — 東京都の調査を詳しく解説
+- [日本のバルコニーソーラー](/ja/balcony-solar/balcony-solar-japan-status) — 東京都の調査を詳しく解説
 - [韓国のバルコニーソーラー](/ja/balcony-solar/balcony-solar-south-korea) — 国の計画、補助金、自治体の支援
 - [ドイツのBalkonkraftwerkルール](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 出力上限と届出
 - [おすすめバルコニーソーラーキット](/ja/balcony-solar/best-balcony-solar-kits-2026) — 市場別のキット比較
@@ -607,7 +607,7 @@
 - 简单回本周期不考虑折现、组件衰减、逆变器更换和电价变化。韩国数值是媒体报道的项目数据(木浦市,2026年9月11日;edaily,2026年5月19日),无补贴的结果是PromptQuorum的计算。美国一行重复了EnergySage自己的示例。
 - **回本周期等于系统成本除以它所替代电力的年价值;因此除套件价格外,重要的两项数据是你的发电量和你的电价。** 读取于2026年12月23日的参考值:德国家庭平均电价为[BDEW秋季分析中2026年至今的37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(页面日期2026年10月28日),美国居民平均电价为[EIA月度数据中2026年10月的18.64美分/kWh](https://www.eia.gov/electricity/monthly/epm_table_grapher
 - 在发电量方面,依赖国家平均值之前,请先用计算器按你自己的地址、倾角和朝向计算:欧盟的[PVGIS工具](https://re.jrc.ec.europa.eu/pvg_tools/en/)和NLR的[PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)计算器可给出每kWp发电量,柏林应用技术大学(HTW Berlin)的[Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)则输出自给率和回本周期(其方法说明是Pr
-- **当电力公司对上网余电的付费明显低于购电价时,加装电池才会明显改善回本;并不存在统一的临界值,请对比你自己的购电价和余电收购价。** 没有电池时,白天超出你当时用电量的余电通常以很低或为零的补偿送入电网;当前的设备及其在美国的州级法律限制,请参阅[电池选购指南](/zh/balcony-solar/best-balcony-solar-batteries-2026)。
+- **当电力公司对上网余电的付费明显低于购电价时,加装电池才会明显改善回本;并不存在统一的临界值,请对比你自己的购电价和余电收购价。** 没有电池时,白天超出你当时用电量的余电通常以很低或为零的补偿送入电网;当前的设备及其在美国的州级法律限制,请参阅[电池选购指南](/zh/balcony-solar/best-balcony-solar-batteries)。
 - 在东京都的研究中,为一块230W组件加装电池,安装成本由¥217,340升至¥537,340,朝南60°的简单回本周期由29.2年延长到54.4年(朝南90°由39.9年到73.6年)。这只是一个带有自己价格和电价假设的模型;一般情形请参阅[你需要电池吗](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)。
 - 在PromptQuorum于2026年11月20日做的PVGIS计算中(1kWp,倾角35°,朝南,损耗14%,PVGIS-SARAH3数据),塞浦路斯尼科西亚年发电约1,630kWh/kWp,斯图加特附近约1,130kWh/kWp,多约44%。两地垂直栏杆安装的发电量都更低,请把它当作相对比较,而不是预测。
 - 没有。2026年12月23日,PromptQuorum读取到了德国和塞浦路斯(PVGIS)、日本(东京都研究)的发电量数值,以及作为媒体报道估算的韩国和美国;西班牙、葡萄牙、巴西、墨西哥和海湾地区没有读取到。一座城市不是全国平均值;请用PVGIS或PVWatts计算你自己的地址。
@@ -619,7 +619,7 @@
 - 读取于2026年12月23日的来源显示的是差距,而不是固定百分比。东京都的研究对一块230W组件建模,朝南90°年发电245kWh,朝南60°为333kWh,约少26%(PromptQuorum的计算)。Verbraucherzentrale的垂直400W组件(约280kWh,即700kWh/kWp)明显低于PVGIS给出的斯图加特35°约1,130kWh/kWp,但两者方法不同。遮挡和阳台进深也会改变结果。
 - 欧盟的PVGIS和NLR的PVWatts可按你的地址、倾角和朝向给出发电量;HTW Berlin的Stecker-Solar-Simulator和co2online的Balkonkraftwerk计算器可估算德国的回本周期。请输入你自己的电价、套件价格和自用比例,并比较多个工具。
 - [阳台光伏值得装吗?](/zh/balcony-solar/balcony-solar-payback-worth-it) — 含自用比例的回本算例
-- [日本的阳台光伏](/zh/balcony-solar/balcony-solar-japan-status-2027) — 东京都研究详解
+- [日本的阳台光伏](/zh/balcony-solar/balcony-solar-japan-status) — 东京都研究详解
 - [韩国的阳台光伏](/zh/balcony-solar/balcony-solar-south-korea) — 国家计划、补贴和地方支持
 - [德国Balkonkraftwerk规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 功率上限与登记
 - [最佳阳台光伏套件](/zh/balcony-solar/best-balcony-solar-kits-2026) — 按市场对比套件
@@ -740,7 +740,7 @@
 - Quels outils puis-je utiliser pour ma propre estimation ?
 - Le PVGIS de l\'UE et le calculateur PVWatts du NLR donnent le rendement pour votre adresse, votre inclinaison et votre orientation, et le Stecker-Solar-Simulator de la HTW Berlin ainsi que le calculateur Balkonkraftwerk de co2online estiment l\'amortissement pour l\'Allemagne. Saisissez votre propre
 - [Un panneau solaire de balcon est-il rentable ?](/fr/balcony-solar/balcony-solar-payback-worth-it) — un exemple d\'amortissement chiffré avec autoconsommation
-- [Panneau solaire de balcon au Japon](/fr/balcony-solar/balcony-solar-japan-status-2027) — l\'étude de Tokyo en détail
+- [Panneau solaire de balcon au Japon](/fr/balcony-solar/balcony-solar-japan-status) — l\'étude de Tokyo en détail
 - [Panneau solaire de balcon en Corée du Sud](/fr/balcony-solar/balcony-solar-south-korea) — plan national, aide et subventions locales
 - [Règles du Balkonkraftwerk en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules) — limites de puissance et déclaration
 - [Les meilleurs kits solaires de balcon](/fr/balcony-solar/best-balcony-solar-kits-2026) — comparatif de kits par marché
@@ -806,7 +806,7 @@
 - 직접 투자회수 기간을 계산할 때 어떤 입력값을 써야 합니까?
 - **투자회수 기간은 시스템 비용을 그것이 대체하는 전력의 연간 가치로 나눈 값입니다. 따라서 키트 가격 다음으로 중요한 입력값은 발전량과 전기요금 두 가지입니다.** 2026년 12월 23일에 읽은 참고값은 다음과 같습니다. 독일 가정 평균은 [BDEW 가을 분석의 2026년 현재까지 평균 37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(페이지 날짜 2026년 10월 28일), 미국 주택용 평균은 [EIA 월간 자료의 2026년 1
 - 발전량은 국가 평균에 의존하기 전에 본인의 주소, 경사, 방향으로 계산해 보십시오. EU의 [PVGIS 도구](https://re.jrc.ec.europa.eu/pvg_tools/en/)와 NLR의 [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)는 kWp당 발전량을, 베를린 HTW의 [Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)는 자급률과 투자회수 기간을 출력합니다
-- **배터리가 투자회수를 개선하는 경우는 전력회사가 잉여 전력에 지급하는 단가가 구매 단가보다 크게 낮을 때입니다. 보편적인 기준값은 없으므로 본인의 구매 단가와 매입 단가를 비교하십시오.** 배터리가 없으면 낮에 집의 사용량을 넘는 잉여 전력은 낮은 보상 또는 무보상으로 계통에 흘러가는 것이 일반적입니다. 현행 제품과 미국 주별 법적 제약은 [배터리 구매 가이드](/ko/balcony-solar/best-balcony-solar-batteries-2026)를 참고하십시오.
+- **배터리가 투자회수를 개선하는 경우는 전력회사가 잉여 전력에 지급하는 단가가 구매 단가보다 크게 낮을 때입니다. 보편적인 기준값은 없으므로 본인의 구매 단가와 매입 단가를 비교하십시오.** 배터리가 없으면 낮에 집의 사용량을 넘는 잉여 전력은 낮은 보상 또는 무보상으로 계통에 흘러가는 것이 일반적입니다. 현행 제품과 미국 주별 법적 제약은 [배터리 구매 가이드](/ko/balcony-solar/best-balcony-solar-batteries)를 참고하십시오.
 - 도쿄도 연구에서 230W 모듈 1장에 배터리를 더하면 설치 비용은 ¥217,340에서 ¥537,340으로, 단순 투자회수 기간은 남향 60°에서 29.2년에서 54.4년으로 늘었습니다(남향 90°에서는 39.9년에서 73.6년). 이는 고유의 가격·요금 가정을 둔 하나의 모델입니다. 일반적인 경우는 [배터리가 필요한가](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)를 참고하십시오.
 - 일조가 좋은 기후는 독일보다 발전량이 얼마나 더 많습니까?
 - PromptQuorum이 2026년 11월 20일에 한 PVGIS 계산(1kWp, 경사 35°, 정남향, 손실 14%, PVGIS-SARAH3 데이터)에서 키프로스 니코시아는 연간 약 1,630kWh/kWp, 슈투트가르트 부근은 약 1,130kWh/kWp로 약 44% 더 많았습니다. 수직 난간 설치는 두 곳 모두 발전량이 더 적으므로, 예측이 아니라 상대 비교로 보십시오.
@@ -824,7 +824,7 @@
 - 직접 추정할 때 어떤 도구를 쓸 수 있습니까?
 - EU의 PVGIS와 NLR의 PVWatts는 주소, 경사, 방향별 발전량을 제공하고, HTW 베를린의 Stecker-Solar-Simulator와 co2online의 Balkonkraftwerk 계산기는 독일의 투자회수 기간을 추정합니다. 본인의 전기요금, 키트 가격, 직접 소비 비율을 넣고 도구를 두 가지 이상 비교하십시오.
 - [베란다 태양광은 본전을 뽑을 수 있을까?](/ko/balcony-solar/balcony-solar-payback-worth-it) — 직접 소비를 반영한 투자회수 계산 예시
-- [일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status-2027) — 도쿄도 연구 자세히 보기
+- [일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status) — 도쿄도 연구 자세히 보기
 - [한국의 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea) — 국가 계획, 보조금, 지자체 지원
 - [독일의 Balkonkraftwerk 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 출력 상한과 신고
 - [베란다 태양광 키트 추천](/ko/balcony-solar/best-balcony-solar-kits-2026) — 시장별 키트 비교
@@ -943,7 +943,7 @@
 - Welche Werkzeuge kann ich für meine eigene Schätzung nutzen?
 - Das PVGIS der EU und der PVWatts-Rechner der NLR liefern den Ertrag für Ihre Adresse, Neigung und Ausrichtung, und der Stecker-Solar-Simulator der HTW Berlin sowie der Balkonkraftwerk-Rechner von co2online schätzen die Amortisation für Deutschland. Geben Sie Ihren eigenen Tarif, Kitpreis und Eigenve
 - [Lohnt sich ein Balkonkraftwerk?](/de/balcony-solar/balcony-solar-payback-worth-it) — ein durchgerechnetes Amortisationsbeispiel mit Eigenverbrauch
-- [Balkonkraftwerk in Japan](/de/balcony-solar/balcony-solar-japan-status-2027) — die Tokioter Studie im Detail
+- [Balkonkraftwerk in Japan](/de/balcony-solar/balcony-solar-japan-status) — die Tokioter Studie im Detail
 - [Balkonkraftwerk in Südkorea](/de/balcony-solar/balcony-solar-south-korea) — nationaler Plan, Zuschuss und lokale Förderungen
 - [Balkonkraftwerk-Regeln in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules) — Leistungsgrenzen und Anmeldung
 - [Die besten Balkonkraftwerk-Kits](/de/balcony-solar/best-balcony-solar-kits-2026) — Kit-Vergleich nach Markt
@@ -1049,7 +1049,7 @@
 - Which tools can I use for my own estimate?
 - The EU\'s PVGIS and the NLR PVWatts calculator give yield for your address, tilt and direction, and the HTW Berlin Stecker-Solar-Simulator and the co2online Balkonkraftwerk calculator estimate payback for Germany. Enter your own tariff, kit price and share of self-used power, and compare more than o
 - [Is balcony solar worth it?](/balcony-solar/balcony-solar-payback-worth-it) — a worked payback example with self-consumption
-- [Balcony solar in Japan](/balcony-solar/balcony-solar-japan-status-2027) — the Tokyo study in detail
+- [Balcony solar in Japan](/balcony-solar/balcony-solar-japan-status) — the Tokyo study in detail
 - [Balcony solar in South Korea](/balcony-solar/balcony-solar-south-korea) — national plan, grant and local subsidies
 - [Balkonkraftwerk rules in Germany](/balcony-solar/balkonkraftwerk-germany-rules) — power limits and registration
 - [Best balcony solar kits](/balcony-solar/best-balcony-solar-kits-2026) — kit comparison by market
@@ -1178,7 +1178,7 @@
 - ¿Qué herramientas puedo usar para mi propia estimación?
 - El PVGIS de la UE y la calculadora PVWatts del NLR dan el rendimiento para tu dirección, inclinación y orientación, y el Stecker-Solar-Simulator de la HTW Berlín y la calculadora de Balkonkraftwerk de co2online estiman la amortización para Alemania. Introduce tu propia tarifa, el precio del kit y la
 - [¿Vale la pena la energía solar de balcón?](/es/balcony-solar/balcony-solar-payback-worth-it) — un ejemplo de amortización calculado con autoconsumo
-- [Energía solar de balcón en Japón](/es/balcony-solar/balcony-solar-japan-status-2027) — el estudio de Tokio en detalle
+- [Energía solar de balcón en Japón](/es/balcony-solar/balcony-solar-japan-status) — el estudio de Tokio en detalle
 - [Energía solar de balcón en Corea del Sur](/es/balcony-solar/balcony-solar-south-korea) — plan nacional, ayuda y subvenciones locales
 - [Normas del Balkonkraftwerk en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — límites de potencia y registro
 - [Mejores kits solares de balcón](/es/balcony-solar/best-balcony-solar-kits-2026) — comparativa de kits por mercado
@@ -1304,7 +1304,7 @@
 - Quais ferramentas posso usar para a minha própria estimativa?
 - O PVGIS da UE e a calculadora PVWatts da NLR dão o rendimento para o seu endereço, inclinação e orientação, e o Stecker-Solar-Simulator da HTW Berlim e a calculadora de Balkonkraftwerk da co2online estimam o retorno para a Alemanha. Informe a sua tarifa, o preço do kit e a parcela que você mesmo con
 - [Vale a pena a energia solar de varanda?](/pt/balcony-solar/balcony-solar-payback-worth-it) — um exemplo de retorno calculado com autoconsumo
-- [Energia solar de varanda no Japão](/pt/balcony-solar/balcony-solar-japan-status-2027) — o estudo de Tóquio em detalhe
+- [Energia solar de varanda no Japão](/pt/balcony-solar/balcony-solar-japan-status) — o estudo de Tóquio em detalhe
 - [Energia solar de varanda na Coreia do Sul](/pt/balcony-solar/balcony-solar-south-korea) — plano nacional, subsídio e incentivos locais
 - [Regras do Balkonkraftwerk na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — limites de potência e registro
 - [Melhores kits solares de varanda](/pt/balcony-solar/best-balcony-solar-kits-2026) — comparação de kits por mercado
@@ -1424,7 +1424,7 @@
 - ما الأدوات التي يمكنني استخدامها لتقديري الخاص؟
 - تعطي أداة PVGIS الأوروبية وحاسبة PVWatts من NLR الإنتاج لعنوانك وميلك واتجاهك، ويقدّر Stecker-Solar-Simulator من جامعة HTW برلين وحاسبة Balkonkraftwerk من co2online الاسترداد لألمانيا. أدخل تعرفتك وسعر المجموعة وحصة الاستهلاك الذاتي، وقارن بين أكثر من أداة.
 - [هل تستحق الطاقة الشمسية للشرفات العناء؟](/ar/balcony-solar/balcony-solar-payback-worth-it) — مثال محسوب على الاسترداد مع الاستهلاك الذاتي
-- [الطاقة الشمسية للشرفات في اليابان](/ar/balcony-solar/balcony-solar-japan-status-2027) — دراسة طوكيو بالتفصيل
+- [الطاقة الشمسية للشرفات في اليابان](/ar/balcony-solar/balcony-solar-japan-status) — دراسة طوكيو بالتفصيل
 - [الطاقة الشمسية للشرفات في كوريا الجنوبية](/ar/balcony-solar/balcony-solar-south-korea) — الخطة الوطنية والدعم والمنح المحلية
 - [قواعد Balkonkraftwerk في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — حدود القدرة والتسجيل
 - [أفضل مجموعات الطاقة الشمسية للشرفات](/ar/balcony-solar/best-balcony-solar-kits-2026) — مقارنة المجموعات حسب السوق
@@ -1487,7 +1487,7 @@
 - 単純な回収期間には、割引、パネルの経年劣化、インバーターの交換、料金改定を含めていません。韓国の値は報道された事業の数値(木浦市、2026年9月11日、edaily、2026年5月19日)で、補助金なしの結果はPromptQuorumの計算です。米国の行はEnergySage自身の例を再掲したものです。
 - **回収期間は、システム費用をそれが置き換える電力の年間価値で割ったものです。キット価格のほか、重要な入力値は発電量と電気料金の2つです。** 2026年12月23日に読み取った参考値は次のとおりです。ドイツの家庭の平均は[BDEWの秋の分析で2026年のこれまでの平均37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(ページ日付2026年10月28日)、米国の家庭向け平均は[EIAの月次データで2026年10月が18.64セント/kWh](https://www.eia.gov
 - 発電量については、国の平均に頼る前に、ご自身の住所・傾斜・向きで計算してください。EUの[PVGISツール](https://re.jrc.ec.europa.eu/pvg_tools/en/)とNLRの[PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)はkWpあたりの発電量を、ベルリン工科経済大学(HTW Berlin)の[Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)は自給率と回収期間を出力します(
-- **蓄電池を加えると回収が改善するのは、電力会社の余剰電力の買取単価が購入単価を大きく下回る場合です。共通の基準値はないため、ご自身の購入単価と買取単価を比べてください。** 蓄電池がない場合、日中に自宅の使用量を超えた余剰は、低い対価か無償で系統に流れるのが一般的です。現行の機器と米国の州ごとの法的制約は[蓄電池ガイド](/ja/balcony-solar/best-balcony-solar-batteries-2026)をご覧ください。
+- **蓄電池を加えると回収が改善するのは、電力会社の余剰電力の買取単価が購入単価を大きく下回る場合です。共通の基準値はないため、ご自身の購入単価と買取単価を比べてください。** 蓄電池がない場合、日中に自宅の使用量を超えた余剰は、低い対価か無償で系統に流れるのが一般的です。現行の機器と米国の州ごとの法的制約は[蓄電池ガイド](/ja/balcony-solar/best-balcony-solar-batteries)をご覧ください。
 - 東京都の調査では、230Wパネル1枚に蓄電池を加えると、設置費用は¥217,340から¥537,340に、単純な回収期間は南向き60°で29.2年から54.4年に延びました(南向き90°では39.9年から73.6年)。これは固有の価格・料金の前提を置いた1つのモデルです。一般的なケースは[蓄電池は必要か](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)をご覧ください。
 - 日照の多い気候では、ドイツよりどれだけ発電量が増えますか?
 - PromptQuorumが2026年11月20日に実行したPVGISの試算(1kWp、傾斜35°、真南向き、損失14%、PVGIS-SARAH3データ)では、キプロスのニコシアが年約1,630kWh/kWp、シュトゥットガルト付近が約1,130kWh/kWpで、約44%多い結果でした。垂直の手すり設置はどちらの地点でも発電量が下がるため、予測ではなく相対的な比較としてご覧ください。
@@ -1503,7 +1503,7 @@
 - 2026年12月23日に読み取った出典が示すのは差であり、固定の割合ではありません。東京都の調査は、230Wパネル1枚で南向き60°の年333kWhに対し南向き90°で245kWhとモデル化しており、約26%少なくなります(PromptQuorumの計算)。Verbraucherzentraleの垂直400Wパネル(約280kWh、700kWh/kWp)は、傾斜35°のシュトゥットガルトのPVGIS値約1,130kWh/kWpをかなり下回りますが、手法が異なります。日陰やバルコニーの奥行きでも結果は変わります。
 - EUのPVGISとNLRのPVWattsは、住所・傾斜・向きごとの発電量を出せます。HTW BerlinのStecker-Solar-Simulatorとco2onlineのBalkonkraftwerk計算機は、ドイツ向けの回収期間を見積もります。ご自身の電気料金、キット価格、自家消費の割合を入力し、複数のツールを見比べてください。
 - [バルコニーソーラーは元が取れる?](/ja/balcony-solar/balcony-solar-payback-worth-it) — 自家消費を含む回収期間の計算例
-- [日本のバルコニーソーラー](/ja/balcony-solar/balcony-solar-japan-status-2027) — 東京都の調査を詳しく解説
+- [日本のバルコニーソーラー](/ja/balcony-solar/balcony-solar-japan-status) — 東京都の調査を詳しく解説
 - [韓国のバルコニーソーラー](/ja/balcony-solar/balcony-solar-south-korea) — 国の計画、補助金、自治体の支援
 - [ドイツのBalkonkraftwerkルール](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 出力上限と届出
 - [おすすめバルコニーソーラーキット](/ja/balcony-solar/best-balcony-solar-kits-2026) — 市場別のキット比較
@@ -1560,7 +1560,7 @@
 - 简单回本周期不考虑折现、组件衰减、逆变器更换和电价变化。韩国数值是媒体报道的项目数据(木浦市,2026年9月11日;edaily,2026年5月19日),无补贴的结果是PromptQuorum的计算。美国一行重复了EnergySage自己的示例。
 - **回本周期等于系统成本除以它所替代电力的年价值;因此除套件价格外,重要的两项数据是你的发电量和你的电价。** 读取于2026年12月23日的参考值:德国家庭平均电价为[BDEW秋季分析中2026年至今的37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(页面日期2026年10月28日),美国居民平均电价为[EIA月度数据中2026年10月的18.64美分/kWh](https://www.eia.gov/electricity/monthly/epm_table_grapher
 - 在发电量方面,依赖国家平均值之前,请先用计算器按你自己的地址、倾角和朝向计算:欧盟的[PVGIS工具](https://re.jrc.ec.europa.eu/pvg_tools/en/)和NLR的[PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)计算器可给出每kWp发电量,柏林应用技术大学(HTW Berlin)的[Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)则输出自给率和回本周期(其方法说明是Pr
-- **当电力公司对上网余电的付费明显低于购电价时,加装电池才会明显改善回本;并不存在统一的临界值,请对比你自己的购电价和余电收购价。** 没有电池时,白天超出你当时用电量的余电通常以很低或为零的补偿送入电网;当前的设备及其在美国的州级法律限制,请参阅[电池选购指南](/zh/balcony-solar/best-balcony-solar-batteries-2026)。
+- **当电力公司对上网余电的付费明显低于购电价时,加装电池才会明显改善回本;并不存在统一的临界值,请对比你自己的购电价和余电收购价。** 没有电池时,白天超出你当时用电量的余电通常以很低或为零的补偿送入电网;当前的设备及其在美国的州级法律限制,请参阅[电池选购指南](/zh/balcony-solar/best-balcony-solar-batteries)。
 - 在东京都的研究中,为一块230W组件加装电池,安装成本由¥217,340升至¥537,340,朝南60°的简单回本周期由29.2年延长到54.4年(朝南90°由39.9年到73.6年)。这只是一个带有自己价格和电价假设的模型;一般情形请参阅[你需要电池吗](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)。
 - 在PromptQuorum于2026年11月20日做的PVGIS计算中(1kWp,倾角35°,朝南,损耗14%,PVGIS-SARAH3数据),塞浦路斯尼科西亚年发电约1,630kWh/kWp,斯图加特附近约1,130kWh/kWp,多约44%。两地垂直栏杆安装的发电量都更低,请把它当作相对比较,而不是预测。
 - 没有。2026年12月23日,PromptQuorum读取到了德国和塞浦路斯(PVGIS)、日本(东京都研究)的发电量数值,以及作为媒体报道估算的韩国和美国;西班牙、葡萄牙、巴西、墨西哥和海湾地区没有读取到。一座城市不是全国平均值;请用PVGIS或PVWatts计算你自己的地址。
@@ -1572,7 +1572,7 @@
 - 读取于2026年12月23日的来源显示的是差距,而不是固定百分比。东京都的研究对一块230W组件建模,朝南90°年发电245kWh,朝南60°为333kWh,约少26%(PromptQuorum的计算)。Verbraucherzentrale的垂直400W组件(约280kWh,即700kWh/kWp)明显低于PVGIS给出的斯图加特35°约1,130kWh/kWp,但两者方法不同。遮挡和阳台进深也会改变结果。
 - 欧盟的PVGIS和NLR的PVWatts可按你的地址、倾角和朝向给出发电量;HTW Berlin的Stecker-Solar-Simulator和co2online的Balkonkraftwerk计算器可估算德国的回本周期。请输入你自己的电价、套件价格和自用比例,并比较多个工具。
 - [阳台光伏值得装吗?](/zh/balcony-solar/balcony-solar-payback-worth-it) — 含自用比例的回本算例
-- [日本的阳台光伏](/zh/balcony-solar/balcony-solar-japan-status-2027) — 东京都研究详解
+- [日本的阳台光伏](/zh/balcony-solar/balcony-solar-japan-status) — 东京都研究详解
 - [韩国的阳台光伏](/zh/balcony-solar/balcony-solar-south-korea) — 国家计划、补贴和地方支持
 - [德国Balkonkraftwerk规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 功率上限与登记
 - [最佳阳台光伏套件](/zh/balcony-solar/best-balcony-solar-kits-2026) — 按市场对比套件
@@ -1693,7 +1693,7 @@
 - Quels outils puis-je utiliser pour ma propre estimation ?
 - Le PVGIS de l\'UE et le calculateur PVWatts du NLR donnent le rendement pour votre adresse, votre inclinaison et votre orientation, et le Stecker-Solar-Simulator de la HTW Berlin ainsi que le calculateur Balkonkraftwerk de co2online estiment l\'amortissement pour l\'Allemagne. Saisissez votre propre
 - [Un panneau solaire de balcon est-il rentable ?](/fr/balcony-solar/balcony-solar-payback-worth-it) — un exemple d\'amortissement chiffré avec autoconsommation
-- [Panneau solaire de balcon au Japon](/fr/balcony-solar/balcony-solar-japan-status-2027) — l\'étude de Tokyo en détail
+- [Panneau solaire de balcon au Japon](/fr/balcony-solar/balcony-solar-japan-status) — l\'étude de Tokyo en détail
 - [Panneau solaire de balcon en Corée du Sud](/fr/balcony-solar/balcony-solar-south-korea) — plan national, aide et subventions locales
 - [Règles du Balkonkraftwerk en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules) — limites de puissance et déclaration
 - [Les meilleurs kits solaires de balcon](/fr/balcony-solar/best-balcony-solar-kits-2026) — comparatif de kits par marché
@@ -1759,7 +1759,7 @@
 - 직접 투자회수 기간을 계산할 때 어떤 입력값을 써야 합니까?
 - **투자회수 기간은 시스템 비용을 그것이 대체하는 전력의 연간 가치로 나눈 값입니다. 따라서 키트 가격 다음으로 중요한 입력값은 발전량과 전기요금 두 가지입니다.** 2026년 12월 23일에 읽은 참고값은 다음과 같습니다. 독일 가정 평균은 [BDEW 가을 분석의 2026년 현재까지 평균 37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(페이지 날짜 2026년 10월 28일), 미국 주택용 평균은 [EIA 월간 자료의 2026년 1
 - 발전량은 국가 평균에 의존하기 전에 본인의 주소, 경사, 방향으로 계산해 보십시오. EU의 [PVGIS 도구](https://re.jrc.ec.europa.eu/pvg_tools/en/)와 NLR의 [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)는 kWp당 발전량을, 베를린 HTW의 [Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)는 자급률과 투자회수 기간을 출력합니다
-- **배터리가 투자회수를 개선하는 경우는 전력회사가 잉여 전력에 지급하는 단가가 구매 단가보다 크게 낮을 때입니다. 보편적인 기준값은 없으므로 본인의 구매 단가와 매입 단가를 비교하십시오.** 배터리가 없으면 낮에 집의 사용량을 넘는 잉여 전력은 낮은 보상 또는 무보상으로 계통에 흘러가는 것이 일반적입니다. 현행 제품과 미국 주별 법적 제약은 [배터리 구매 가이드](/ko/balcony-solar/best-balcony-solar-batteries-2026)를 참고하십시오.
+- **배터리가 투자회수를 개선하는 경우는 전력회사가 잉여 전력에 지급하는 단가가 구매 단가보다 크게 낮을 때입니다. 보편적인 기준값은 없으므로 본인의 구매 단가와 매입 단가를 비교하십시오.** 배터리가 없으면 낮에 집의 사용량을 넘는 잉여 전력은 낮은 보상 또는 무보상으로 계통에 흘러가는 것이 일반적입니다. 현행 제품과 미국 주별 법적 제약은 [배터리 구매 가이드](/ko/balcony-solar/best-balcony-solar-batteries)를 참고하십시오.
 - 도쿄도 연구에서 230W 모듈 1장에 배터리를 더하면 설치 비용은 ¥217,340에서 ¥537,340으로, 단순 투자회수 기간은 남향 60°에서 29.2년에서 54.4년으로 늘었습니다(남향 90°에서는 39.9년에서 73.6년). 이는 고유의 가격·요금 가정을 둔 하나의 모델입니다. 일반적인 경우는 [배터리가 필요한가](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)를 참고하십시오.
 - 일조가 좋은 기후는 독일보다 발전량이 얼마나 더 많습니까?
 - PromptQuorum이 2026년 11월 20일에 한 PVGIS 계산(1kWp, 경사 35°, 정남향, 손실 14%, PVGIS-SARAH3 데이터)에서 키프로스 니코시아는 연간 약 1,630kWh/kWp, 슈투트가르트 부근은 약 1,130kWh/kWp로 약 44% 더 많았습니다. 수직 난간 설치는 두 곳 모두 발전량이 더 적으므로, 예측이 아니라 상대 비교로 보십시오.
@@ -1777,7 +1777,7 @@
 - 직접 추정할 때 어떤 도구를 쓸 수 있습니까?
 - EU의 PVGIS와 NLR의 PVWatts는 주소, 경사, 방향별 발전량을 제공하고, HTW 베를린의 Stecker-Solar-Simulator와 co2online의 Balkonkraftwerk 계산기는 독일의 투자회수 기간을 추정합니다. 본인의 전기요금, 키트 가격, 직접 소비 비율을 넣고 도구를 두 가지 이상 비교하십시오.
 - [베란다 태양광은 본전을 뽑을 수 있을까?](/ko/balcony-solar/balcony-solar-payback-worth-it) — 직접 소비를 반영한 투자회수 계산 예시
-- [일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status-2027) — 도쿄도 연구 자세히 보기
+- [일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status) — 도쿄도 연구 자세히 보기
 - [한국의 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea) — 국가 계획, 보조금, 지자체 지원
 - [독일의 Balkonkraftwerk 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 출력 상한과 신고
 - [베란다 태양광 키트 추천](/ko/balcony-solar/best-balcony-solar-kits-2026) — 시장별 키트 비교
@@ -1896,7 +1896,7 @@
 - Welche Werkzeuge kann ich für meine eigene Schätzung nutzen?
 - Das PVGIS der EU und der PVWatts-Rechner der NLR liefern den Ertrag für Ihre Adresse, Neigung und Ausrichtung, und der Stecker-Solar-Simulator der HTW Berlin sowie der Balkonkraftwerk-Rechner von co2online schätzen die Amortisation für Deutschland. Geben Sie Ihren eigenen Tarif, Kitpreis und Eigenve
 - [Lohnt sich ein Balkonkraftwerk?](/de/balcony-solar/balcony-solar-payback-worth-it) — ein durchgerechnetes Amortisationsbeispiel mit Eigenverbrauch
-- [Balkonkraftwerk in Japan](/de/balcony-solar/balcony-solar-japan-status-2027) — die Tokioter Studie im Detail
+- [Balkonkraftwerk in Japan](/de/balcony-solar/balcony-solar-japan-status) — die Tokioter Studie im Detail
 - [Balkonkraftwerk in Südkorea](/de/balcony-solar/balcony-solar-south-korea) — nationaler Plan, Zuschuss und lokale Förderungen
 - [Balkonkraftwerk-Regeln in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules) — Leistungsgrenzen und Anmeldung
 - [Die besten Balkonkraftwerk-Kits](/de/balcony-solar/best-balcony-solar-kits-2026) — Kit-Vergleich nach Markt

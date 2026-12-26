@@ -424,7 +424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reins Review](/power-local-llm/reins-review) — an iPhone and iPad chat app for your own Ollama or LM Studio server that can also run MLX models.",
           "[Enchanted Review](/power-local-llm/enchanted-review) — a free, Apache-2.0 Ollama client for iPhone and Mac.",
           "[LM Mini Review](/power-local-llm/lm-mini-review) — an iPhone and iPad chat app with on-device models and a connection to your own server.",
-          "[Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone-2026) — the roundup of iPhone apps this review belongs to.",
+          "[Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone) — the roundup of iPhone apps this review belongs to.",
           "[Local LLM Software Directory](/directory) — the full catalogue of local AI tools."
         ]
       }
@@ -854,7 +854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reins-Rezension](/de/power-local-llm/reins-review) — eine Chat-App für iPhone und iPad für Ihren eigenen Ollama- oder LM-Studio-Server, die auch MLX-Modelle ausführen kann.",
           "[Enchanted-Rezension](/de/power-local-llm/enchanted-review) — ein kostenloser Ollama-Client unter Apache 2.0 für iPhone und Mac.",
           "[LM-Mini-Rezension](/de/power-local-llm/lm-mini-review) — eine Chat-App für iPhone und iPad mit Modellen auf dem Gerät und Anbindung an Ihren eigenen Server.",
-          "[Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026) — die Übersicht der iPhone-Apps, zu der diese Rezension gehört.",
+          "[Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone) — die Übersicht der iPhone-Apps, zu der diese Rezension gehört.",
           "[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Tools."
         ]
       }
@@ -1274,7 +1274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reseña de Reins](/es/power-local-llm/reins-review) — una app de chat para iPhone y iPad para tu propio servidor Ollama o LM Studio que también puede ejecutar modelos MLX.",
           "[Reseña de Enchanted](/es/power-local-llm/enchanted-review) — un cliente gratuito de Ollama con licencia Apache 2.0 para iPhone y Mac.",
           "[Reseña de LM Mini](/es/power-local-llm/lm-mini-review) — una app de chat para iPhone y iPad con modelos en el dispositivo y conexión a tu propio servidor.",
-          "[Mejores apps de LLM locales para iPhone](/es/power-local-llm/best-local-llm-apps-iphone-2026) — la recopilación de apps para iPhone a la que pertenece esta reseña.",
+          "[Mejores apps de LLM locales para iPhone](/es/power-local-llm/best-local-llm-apps-iphone) — la recopilación de apps para iPhone a la que pertenece esta reseña.",
           "[Directorio de software de LLM locales](/es/directory) — el catálogo completo de herramientas de IA local."
         ]
       }
@@ -1694,7 +1694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Test de l\'application Reins](/fr/power-local-llm/reins-review) — une appli de chat pour iPhone et iPad destinée à votre propre serveur Ollama ou LM Studio, qui peut aussi exécuter des modèles MLX.",
           "[Test d’Enchanted](/fr/power-local-llm/enchanted-review) — un client Ollama gratuit sous licence Apache 2.0 pour iPhone et Mac.",
           "[Test de LM Mini](/fr/power-local-llm/lm-mini-review) — une appli de chat pour iPhone et iPad avec des modèles sur l’appareil et une connexion à votre propre serveur.",
-          "[Meilleures applis de LLM locaux pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama des applis iPhone auquel appartient ce test.",
+          "[Meilleures applis de LLM locaux pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) — le panorama des applis iPhone auquel appartient ce test.",
           "[Annuaire des logiciels de LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale."
         ]
       }
@@ -2120,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reinsレビュー](/ja/power-local-llm/reins-review) — 自分のOllamaまたはLM Studioサーバー向けのiPhone・iPadチャットアプリで、MLXモデルも実行できます。",
           "[Enchantedレビュー](/ja/power-local-llm/enchanted-review) — iPhoneとMac向けの、Apache 2.0の無料Ollamaクライアントです。",
           "[LM Miniレビュー](/ja/power-local-llm/lm-mini-review) — 端末上のモデルと自分のサーバーへの接続に対応するiPhone・iPadチャットアプリです。",
-          "[iPhone向けローカルLLMアプリのおすすめ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — このレビューが属するiPhoneアプリの一覧記事です。",
+          "[iPhone向けローカルLLMアプリのおすすめ](/ja/power-local-llm/best-local-llm-apps-iphone) — このレビューが属するiPhoneアプリの一覧記事です。",
           "[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの全カタログです。"
         ]
       }
@@ -2540,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Análise do Reins](/pt/power-local-llm/reins-review) — um app de chat para iPhone e iPad para o seu próprio servidor Ollama ou LM Studio que também pode executar modelos MLX.",
           "[Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um cliente gratuito do Ollama sob licença Apache 2.0 para iPhone e Mac.",
           "[Análise do LM Mini](/pt/power-local-llm/lm-mini-review) — um app de chat para iPhone e iPad com modelos no aparelho e conexão com o seu próprio servidor.",
-          "[Melhores apps de LLM locais para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama de apps para iPhone a que esta análise pertence.",
+          "[Melhores apps de LLM locais para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone) — o panorama de apps para iPhone a que esta análise pertence.",
           "[Diretório de software de LLM locais](/pt/directory) — o catálogo completo de ferramentas de IA local."
         ]
       }
@@ -2960,7 +2960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[مراجعة Reins](/ar/power-local-llm/reins-review) — تطبيق دردشة لـ iPhone وiPad لخادم Ollama أو LM Studio الخاص بك ويمكنه أيضًا تشغيل نماذج MLX.",
           "[مراجعة Enchanted](/ar/power-local-llm/enchanted-review) — عميل Ollama مجاني بترخيص Apache 2.0 لـ iPhone وMac.",
           "[مراجعة LM Mini](/ar/power-local-llm/lm-mini-review) — تطبيق دردشة لـ iPhone وiPad بنماذج على الجهاز واتصال بخادمك الخاص.",
-          "[أفضل تطبيقات LLM المحلية لـ iPhone](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — ملخص تطبيقات iPhone الذي تنتمي إليه هذه المراجعة.",
+          "[أفضل تطبيقات LLM المحلية لـ iPhone](/ar/power-local-llm/best-local-llm-apps-iphone) — ملخص تطبيقات iPhone الذي تنتمي إليه هذه المراجعة.",
           "[دليل برامج LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلي."
         ]
       }
@@ -3380,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reins 评测](/zh/power-local-llm/reins-review) — 面向你自己的 Ollama 或 LM Studio 服务器的 iPhone 和 iPad 聊天应用，也可运行 MLX 模型。",
           "[Enchanted 评测](/zh/power-local-llm/enchanted-review) — 适用于 iPhone 和 Mac 的免费 Ollama 客户端，采用 Apache 2.0 许可证。",
           "[LM Mini 评测](/zh/power-local-llm/lm-mini-review) — 带有设备端模型并可连接你自己服务器的 iPhone 和 iPad 聊天应用。",
-          "[iPhone 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 本评测所属的 iPhone 应用汇总。",
+          "[iPhone 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-iphone) — 本评测所属的 iPhone 应用汇总。",
           "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。"
         ]
       }
@@ -3806,7 +3806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reins 리뷰](/ko/power-local-llm/reins-review) — 직접 운영하는 Ollama 또는 LM Studio 서버용 iPhone·iPad 채팅 앱으로, MLX 모델도 실행할 수 있습니다.",
           "[Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — iPhone과 Mac용 무료 Ollama 클라이언트로, Apache 2.0 라이선스입니다.",
           "[LM Mini 리뷰](/ko/power-local-llm/lm-mini-review) — 기기 내 모델과 자신의 서버 연결을 지원하는 iPhone·iPad 채팅 앱입니다.",
-          "[iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — 이 리뷰가 속한 iPhone 앱 모음 글입니다.",
+          "[iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — 이 리뷰가 속한 iPhone 앱 모음 글입니다.",
           "[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구의 전체 카탈로그입니다."
         ]
       }

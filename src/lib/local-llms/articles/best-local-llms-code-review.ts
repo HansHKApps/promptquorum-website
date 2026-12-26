@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM Quantization Explained](/local-llms/llm-quantization-explained) -- what Q4_K_M and other levels mean for file size",
           "[How to Run 70B Models on Consumer Hardware](/local-llms/70b-models-consumer-hardware) -- memory needs for 70B-class models",
           "[Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) -- connect a local model to editors and CI",
-          "[Best Local LLMs 2026](/local-llms/best-local-llms-2026) -- models across all task types",
+          "[Best Local LLMs 2026](/local-llms/best-local-llms) -- models across all task types",
           "[Troubleshooting Local LLM Setup](/local-llms/troubleshooting-local-llm-setup) -- fixing out-of-memory errors"
         ]
       },
@@ -686,7 +686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) -- qué significan Q4_K_M y otros niveles para el tamaño de archivo",
           "[Cómo ejecutar modelos de 70B en hardware de consumo](/es/local-llms/70b-models-consumer-hardware) -- necesidades de memoria de modelos de clase 70B",
           "[LLM local con API compatible con OpenAI](/es/local-llms/local-llm-openai-compatible-api) -- conectar un modelo local a editores y CI",
-          "[Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) -- modelos para todo tipo de tareas",
+          "[Mejores LLM locales 2026](/es/local-llms/best-local-llms) -- modelos para todo tipo de tareas",
           "[Solución de problemas de LLM local](/es/local-llms/troubleshooting-local-llm-setup) -- resolver errores de memoria insuficiente"
         ]
       },
@@ -1157,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[شرح تكميم نماذج LLM](/ar/local-llms/llm-quantization-explained) -- ما تعنيه Q4_K_M وغيرها من المستويات لحجم الملف",
           "[تشغيل نماذج 70B على عتاد استهلاكي](/ar/local-llms/70b-models-consumer-hardware) -- احتياجات الذاكرة لنماذج فئة 70B",
           "[LLM محلي بواجهة متوافقة مع OpenAI](/ar/local-llms/local-llm-openai-compatible-api) -- ربط نموذج محلي بالمحررات وCI",
-          "[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) -- نماذج لجميع أنواع المهام",
+          "[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) -- نماذج لجميع أنواع المهام",
           "[استكشاف أخطاء إعداد LLM المحلي](/ar/local-llms/troubleshooting-local-llm-setup) -- إصلاح أخطاء نفاد الذاكرة"
         ]
       },
@@ -1628,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) -- was Q4_K_M und andere Stufen für die Dateigröße bedeuten",
           "[70B-Modelle auf Consumer-Hardware ausführen](/de/local-llms/70b-models-consumer-hardware) -- Speicherbedarf für Modelle der 70B-Klasse",
           "[Lokale LLM mit OpenAI-kompatibler API](/de/local-llms/local-llm-openai-compatible-api) -- ein lokales Modell mit Editoren und CI verbinden",
-          "[Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) -- Modelle für alle Aufgabentypen",
+          "[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) -- Modelle für alle Aufgabentypen",
           "[Fehlerbehebung beim lokalen LLM-Setup](/de/local-llms/troubleshooting-local-llm-setup) -- Out-of-Memory-Fehler beheben"
         ]
       },
@@ -2099,7 +2099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[La quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained) -- ce que Q4_K_M et les autres niveaux changent à la taille des fichiers",
           "[Exécuter des modèles 70B sur du matériel grand public](/fr/local-llms/70b-models-consumer-hardware) -- besoins en mémoire des modèles de classe 70B",
           "[LLM local avec API compatible OpenAI](/fr/local-llms/local-llm-openai-compatible-api) -- relier un modèle local aux éditeurs et à la CI",
-          "[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) -- modèles pour tous les types de tâches",
+          "[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) -- modèles pour tous les types de tâches",
           "[Dépannage d’une installation de LLM local](/fr/local-llms/troubleshooting-local-llm-setup) -- résoudre les erreurs de mémoire insuffisante"
         ]
       },
@@ -2570,7 +2570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM量子化の解説](/ja/local-llms/llm-quantization-explained) -- Q4_K_Mなどのレベルがファイルサイズに与える影響",
           "[一般向けハードウェアで70Bモデルを動かす](/ja/local-llms/70b-models-consumer-hardware) -- 70B級モデルのメモリ要件",
           "[ローカルLLMのOpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) -- ローカルモデルをエディタやCIにつなぐ",
-          "[ベストローカルLLM 2026](/ja/local-llms/best-local-llms-2026) -- 用途別のモデル一覧",
+          "[ベストローカルLLM 2026](/ja/local-llms/best-local-llms) -- 用途別のモデル一覧",
           "[ローカルLLMセットアップのトラブルシューティング](/ja/local-llms/troubleshooting-local-llm-setup) -- メモリ不足エラーの解決"
         ]
       },
@@ -3041,7 +3041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM量化详解](/zh/local-llms/llm-quantization-explained) -- Q4_K_M等量化等级对文件大小的影响",
           "[在消费级硬件上运行70B模型](/zh/local-llms/70b-models-consumer-hardware) -- 70B级模型的内存需求",
           "[本地LLM的OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) -- 把本地模型接入编辑器和CI",
-          "[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026) -- 覆盖各类任务的模型",
+          "[2026年最佳本地LLM](/zh/local-llms/best-local-llms) -- 覆盖各类任务的模型",
           "[本地LLM配置故障排查](/zh/local-llms/troubleshooting-local-llm-setup) -- 解决内存不足错误"
         ]
       },
@@ -3512,7 +3512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Quantização de LLMs explicada](/pt/local-llms/llm-quantization-explained) -- o que Q4_K_M e outros níveis significam para o tamanho do arquivo",
           "[Como rodar modelos de 70B em hardware de consumo](/pt/local-llms/70b-models-consumer-hardware) -- necessidades de memória de modelos da classe 70B",
           "[LLM local com API compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) -- conectar um modelo local a editores e CI",
-          "[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) -- modelos para todos os tipos de tarefa",
+          "[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) -- modelos para todos os tipos de tarefa",
           "[Solução de problemas de LLM local](/pt/local-llms/troubleshooting-local-llm-setup) -- corrigir erros de memória insuficiente"
         ]
       },
@@ -3983,7 +3983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) -- Q4_K_M 등 수준이 파일 크기에 미치는 영향",
           "[일반 소비자용 하드웨어에서 70B 모델 실행하기](/ko/local-llms/70b-models-consumer-hardware) -- 70B급 모델의 메모리 요구 사항",
           "[로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) -- 로컬 모델을 에디터와 CI에 연결",
-          "[최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms-2026) -- 모든 작업 유형별 모델",
+          "[최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms) -- 모든 작업 유형별 모델",
           "[로컬 LLM 설정 문제 해결](/ko/local-llms/troubleshooting-local-llm-setup) -- 메모리 부족 오류 해결"
         ]
       },

@@ -88,7 +88,7 @@
 - [SmolChat](https://github.com/shubham0204/SmolChat-Android) and [OfflineLLM](https://github.com/jegly/OfflineLLM): READMEs, used for the comparison.
 - [Loci on the App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) and [Private LLM](https://privatellm.app/en): comparison.
 - [Loci AI Review](/power-local-llm/loci-ai-review-offline-local-ai): a cross-platform alternative.
-- [Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android-2026): the Android roundup.
+- [Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android): the Android roundup.
 - [Best Mobile LLM Models](/power-local-llm/mobile-llm-models-phi4-gemma-smollm): which models fit on a phone.
 - [Run a Local LLM on Your Tablet](/power-local-llm/run-ai-on-tablet-ipad-android): tablet guide.
 - [Local LLM Software Directory](/directory): more local LLM tools.
@@ -187,7 +187,7 @@
 - [SmolChat](https://github.com/shubham0204/SmolChat-Android) und [OfflineLLM](https://github.com/jegly/OfflineLLM): READMEs für den Vergleich.
 - [Loci im App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) und [Private LLM](https://privatellm.app/en): Vergleich.
 - [Loci-AI-Rezension](/de/power-local-llm/loci-ai-review-offline-local-ai): eine plattformübergreifende Alternative.
-- [Die besten Apps für lokale LLMs auf Android](/de/power-local-llm/best-local-llm-apps-android-2026): der Android-Überblick.
+- [Die besten Apps für lokale LLMs auf Android](/de/power-local-llm/best-local-llm-apps-android): der Android-Überblick.
 - [Die besten mobilen LLM-Modelle](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm): welche Modelle aufs Telefon passen.
 - [Lokale LLMs auf dem Tablet](/de/power-local-llm/run-ai-on-tablet-ipad-android): Tablet-Anleitung.
 - [Verzeichnis für lokale LLM-Software](/de/directory): weitere Werkzeuge.
@@ -295,7 +295,7 @@
 - [SmolChat](https://github.com/shubham0204/SmolChat-Android) et [OfflineLLM](https://github.com/jegly/OfflineLLM) : README utilisés pour la comparaison.
 - [Loci sur l\'App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) et [Private LLM](https://privatellm.app/en) : comparaison.
 - [Test de Loci AI](/fr/power-local-llm/loci-ai-review-offline-local-ai) : une alternative multiplateforme.
-- [Les meilleures applications de LLM locaux sur Android](/fr/power-local-llm/best-local-llm-apps-android-2026) : le tour d\'horizon Android.
+- [Les meilleures applications de LLM locaux sur Android](/fr/power-local-llm/best-local-llm-apps-android) : le tour d\'horizon Android.
 - [Les meilleurs modèles LLM mobiles](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) : quels modèles tiennent sur un téléphone.
 - [LLM local sur tablette](/fr/power-local-llm/run-ai-on-tablet-ipad-android) : guide tablette.
 - [Annuaire des logiciels de LLM locaux](/fr/directory) : d\'autres outils.
@@ -368,7 +368,7 @@
 - [SmolChat](https://github.com/shubham0204/SmolChat-Android)と[OfflineLLM](https://github.com/jegly/OfflineLLM):比較に使ったREADME。
 - [App StoreのLoci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748)と[Private LLM](https://privatellm.app/en):比較。
 - [Loci AIレビュー](/ja/power-local-llm/loci-ai-review-offline-local-ai):複数OS対応の代替アプリ。
-- [Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026):Androidアプリのまとめ。
+- [Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android):Androidアプリのまとめ。
 - [モバイル向けLLMモデル](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm):スマートフォンで動くモデル。
 - [タブレットでローカルLLM](/ja/power-local-llm/run-ai-on-tablet-ipad-android):タブレット向けガイド。
 - [ローカルLLMソフトウェア一覧](/ja/directory):その他のツール。
@@ -438,7 +438,7 @@
 - [SmolChat](https://github.com/shubham0204/SmolChat-Android) 与 [OfflineLLM](https://github.com/jegly/OfflineLLM):对比所用 README。
 - [App Store 上的 Loci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) 与 [Private LLM](https://privatellm.app/en):对比。
 - [Loci AI 评测](/zh/power-local-llm/loci-ai-review-offline-local-ai):跨平台替代方案。
-- [Android 本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-android-2026):Android 应用汇总。
+- [Android 本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-android):Android 应用汇总。
 - [移动端 LLM 模型](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm):哪些模型能装进手机。
 - [在平板上运行本地 LLM](/zh/power-local-llm/run-ai-on-tablet-ipad-android):平板指南。
 - [本地 LLM 软件目录](/zh/directory):更多工具。
@@ -540,7 +540,7 @@
 - [SmolChat](https://github.com/shubham0204/SmolChat-Android) y [OfflineLLM](https://github.com/jegly/OfflineLLM): README usados en la comparación.
 - [Loci en el App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) y [Private LLM](https://privatellm.app/en): comparación.
 - [Reseña de Loci AI](/es/power-local-llm/loci-ai-review-offline-local-ai): alternativa multiplataforma.
-- [Las mejores apps de LLM locales para Android](/es/power-local-llm/best-local-llm-apps-android-2026): el panorama Android.
+- [Las mejores apps de LLM locales para Android](/es/power-local-llm/best-local-llm-apps-android): el panorama Android.
 - [Los mejores modelos LLM móviles](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm): qué modelos caben en un teléfono.
 - [LLM local en tablet](/es/power-local-llm/run-ai-on-tablet-ipad-android): guía para tablets.
 - [Directorio de software LLM local](/es/directory): más herramientas.
@@ -640,7 +640,7 @@
 - [SmolChat](https://github.com/shubham0204/SmolChat-Android) e [OfflineLLM](https://github.com/jegly/OfflineLLM): READMEs usados na comparação.
 - [Loci na App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) e [Private LLM](https://privatellm.app/en): comparação.
 - [Análise do Loci AI](/pt/power-local-llm/loci-ai-review-offline-local-ai): alternativa multiplataforma.
-- [Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android-2026): o panorama Android.
+- [Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android): o panorama Android.
 - [Melhores modelos LLM para celular](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm): quais modelos cabem no celular.
 - [LLM local no tablet](/pt/power-local-llm/run-ai-on-tablet-ipad-android): guia para tablets.
 - [Diretório de software de LLM local](/pt/directory): mais ferramentas.
@@ -736,7 +736,7 @@
 - [SmolChat](https://github.com/shubham0204/SmolChat-Android) و[OfflineLLM](https://github.com/jegly/OfflineLLM): ملفات README المستخدمة في المقارنة.
 - [Loci على App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) و[Private LLM](https://privatellm.app/en): للمقارنة.
 - [مراجعة Loci AI](/ar/power-local-llm/loci-ai-review-offline-local-ai): بديل متعدد المنصات.
-- [أفضل تطبيقات النماذج اللغوية المحلية على Android](/ar/power-local-llm/best-local-llm-apps-android-2026): جولة على تطبيقات Android.
+- [أفضل تطبيقات النماذج اللغوية المحلية على Android](/ar/power-local-llm/best-local-llm-apps-android): جولة على تطبيقات Android.
 - [أفضل نماذج LLM للهواتف](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm): أي النماذج تناسب الهاتف.
 - [نماذج محلية على الجهاز اللوحي](/ar/power-local-llm/run-ai-on-tablet-ipad-android): دليل الأجهزة اللوحية.
 - [دليل برمجيات النماذج المحلية](/ar/directory): أدوات أخرى.
@@ -818,7 +818,7 @@
 - [SmolChat](https://github.com/shubham0204/SmolChat-Android)과 [OfflineLLM](https://github.com/jegly/OfflineLLM): 비교에 사용한 README.
 - [App Store의 Loci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748)와 [Private LLM](https://privatellm.app/en): 비교.
 - [Loci AI 리뷰](/ko/power-local-llm/loci-ai-review-offline-local-ai): 여러 플랫폼을 지원하는 대안.
-- [Android용 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026): Android 앱 모음.
+- [Android용 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android): Android 앱 모음.
 - [모바일 LLM 모델](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm): 휴대전화에 들어가는 모델.
 - [태블릿에서 로컬 LLM 실행](/ko/power-local-llm/run-ai-on-tablet-ipad-android): 태블릿 안내.
 - [로컬 LLM 소프트웨어 디렉터리](/ko/directory): 다른 도구.

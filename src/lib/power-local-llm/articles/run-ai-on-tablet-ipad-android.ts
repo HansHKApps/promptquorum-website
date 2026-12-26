@@ -153,7 +153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ipad-on-device',
         title: 'iPad: On-Device Inference',
         content:
-          '**iPad Pro M5 is the iPad best suited to 7B–8B models.** Apple raised the base RAM on the M5 iPad Pro to 12 GB (16 GB on the 1 TB/2 TB storage tiers), up from 8 GB on the base M4 iPad Pro, and increased memory bandwidth to 153 GB/s from 120 GB/s — LLM inference on Apple Silicon is memory-bandwidth-bound, so this translates directly into faster generation. iPad Air M4 (12 GB, up from 8 GB on the M3 Air) now runs 3B–4B models comfortably instead of merely adequately. The iPad Air M3 (8 GB) and other 8 GB iPads are limited to 1B–3B models at Q4. [iPhone with 8 GB RAM also runs small models](/power-local-llm/best-local-llm-apps-iphone-2026) through LLM Farm.',
+          '**iPad Pro M5 is the iPad best suited to 7B–8B models.** Apple raised the base RAM on the M5 iPad Pro to 12 GB (16 GB on the 1 TB/2 TB storage tiers), up from 8 GB on the base M4 iPad Pro, and increased memory bandwidth to 153 GB/s from 120 GB/s — LLM inference on Apple Silicon is memory-bandwidth-bound, so this translates directly into faster generation. iPad Air M4 (12 GB, up from 8 GB on the M3 Air) now runs 3B–4B models comfortably instead of merely adequately. The iPad Air M3 (8 GB) and other 8 GB iPads are limited to 1B–3B models at Q4. [iPhone with 8 GB RAM also runs small models](/power-local-llm/best-local-llm-apps-iphone) through LLM Farm.',
         items: [
           '**PocketPal AI** (free, open-source MIT, iOS + Android): runs GGUF models through llama.cpp, downloads models from Hugging Face inside the app or imports files, and includes a built-in benchmark so you can measure your own tablet\'s tokens per second. Last upstream update: 2026-10-19. See the [PocketPal AI review](/power-local-llm/pocketpal-ai-review).',
           '**Locally AI** (free with paid options, closed-source, iPhone/iPad/Mac): runs open models through Apple\'s MLX framework, built for Apple Silicon. Last App Store update: 2026-11-04. See the [Locally AI review](/power-local-llm/locally-ai-review).',
@@ -177,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'android-on-device',
         title: 'Android: On-Device Inference',
         content:
-          '**Android on-device inference uses [Termux + Ollama](/power-local-llm/best-local-llm-apps-android-2026) — Termux is a Linux terminal emulator that runs Ollama natively on Android.** This is more technical than the iPad app experience but gives access to the full Ollama ecosystem.',
+          '**Android on-device inference uses [Termux + Ollama](/power-local-llm/best-local-llm-apps-android) — Termux is a Linux terminal emulator that runs Ollama natively on Android.** This is more technical than the iPad app experience but gives access to the full Ollama ecosystem.',
         numberedItems: [
           'Install Termux from F-Droid (not the Play Store version — the Play Store build is outdated and lacks required packages).',
           'In Termux: `pkg update && pkg upgrade`',
@@ -240,7 +240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Model Recommendations by Device',
         content:
-          '**Model choice is determined by available RAM — not by preference.** The table below maps device RAM to the largest model that runs at real-time speed (over 8 tokens/sec). For the model layer specifically, see [Best Mobile LLM Models in 2026](/power-local-llm/mobile-llm-models-phi4-gemma-smollm). For the broader model landscape across all hardware tiers, see [Best Local LLMs in 2026](/local-llms/best-local-llms-2026).',
+          '**Model choice is determined by available RAM — not by preference.** The table below maps device RAM to the largest model that runs at real-time speed (over 8 tokens/sec). For the model layer specifically, see [Best Mobile LLM Models in 2026](/power-local-llm/mobile-llm-models-phi4-gemma-smollm). For the broader model landscape across all hardware tiers, see [Best Local LLMs in 2026](/local-llms/best-local-llms).',
         columns: ['Device / RAM', 'Recommended Model', 'Speed', 'Best for'],
         rows: [
           { 'Device / RAM': 'iPad Air M4 (12 GB)', 'Recommended Model': 'Phi-4 Mini Q4 / Llama 3.2 3B Q4', 'Speed': '~18–20 tok/sec', 'Best for': 'Writing assistance, summarization' },
@@ -428,8 +428,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Locally AI Review](/power-local-llm/locally-ai-review) — MLX-based on-device chat for iPad and iPhone.',
           '[Google AI Edge Gallery Review](/power-local-llm/google-ai-edge-gallery-review) — Google\'s on-device Gemma app for iOS and Android.',
           '[LLM Farm Review](/power-local-llm/llm-farm-review) — why the app is no longer on the App Store and what building from source involves.',
-          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — sister Cat 6 guide focused on iPhone-specific app picks and setup.',
-          '[Best Local LLM Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android-2026) — sister Cat 6 guide for Android app picks beyond Termux + Ollama.',
+          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone) — sister Cat 6 guide focused on iPhone-specific app picks and setup.',
+          '[Best Local LLM Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android) — sister Cat 6 guide for Android app picks beyond Termux + Ollama.',
           '[Best Mobile LLM Models in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — model layer companion: which mobile model to pick for which task.',
           '[Build a Local Voice Assistant on Your Phone](/power-local-llm/voice-assistant-local-mobile-offline) — sister Cat 6 build guide for offline mobile voice assistance.',
           '[Easiest Local AI App for Windows, Mac, and Linux](/power-local-llm/easiest-local-ai-app-windows-mac-linux) — the desktop equivalent for users setting up local AI on a Mac or PC.',
@@ -439,7 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All: Full Comparison](/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — desktop app comparison that complements the tablet guide.',
           '[Local AI Agents with MCP 2026](/power-local-llm/local-ai-agents-with-mcp) — connecting a tablet to an MCP-enabled local agent setup on your home machine.',
           '[Best Laptops for Local LLM](/local-llms/best-laptops-local-llm) — hardware sizing guide for the home machine that pairs with a tablet via remote connection.',
-          '[Best Local LLMs in 2026](/local-llms/best-local-llms-2026) — broader model landscape across all hardware tiers, including non-mobile.',
+          '[Best Local LLMs in 2026](/local-llms/best-local-llms) — broader model landscape across all hardware tiers, including non-mobile.',
         ],
       },
     },
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ipad-on-device',
         title: 'iPad: Lokale Inferenz',
         content:
-          '**iPad Pro M5 ist das iPad, das sich am besten für 7B–8B-Modelle eignet.** Apple hat den Basis-RAM des M5 iPad Pro auf 12 GB angehoben (16 GB bei den 1 TB/2 TB-Speicherstufen), gegenüber 8 GB beim Basis-M4-iPad-Pro, und die Speicherbandbreite von 120 GB/s auf 153 GB/s erhöht — LLM-Inferenz auf Apple Silicon ist speicherbandbreiten-limitiert, was sich direkt in schnellerer Generierung niederschlägt. iPad Air M4 (12 GB, gegenüber 8 GB beim M3 Air) führt 3B–4B-Modelle jetzt komfortabel statt nur angemessen aus. Das iPad Air M3 (8 GB) und andere iPads mit 8 GB sind auf 1B–3B-Modelle in Q4 beschränkt. [iPhone mit 8 GB RAM führt auch kleine Modelle aus](/de/power-local-llm/best-local-llm-apps-iphone-2026).',
+          '**iPad Pro M5 ist das iPad, das sich am besten für 7B–8B-Modelle eignet.** Apple hat den Basis-RAM des M5 iPad Pro auf 12 GB angehoben (16 GB bei den 1 TB/2 TB-Speicherstufen), gegenüber 8 GB beim Basis-M4-iPad-Pro, und die Speicherbandbreite von 120 GB/s auf 153 GB/s erhöht — LLM-Inferenz auf Apple Silicon ist speicherbandbreiten-limitiert, was sich direkt in schnellerer Generierung niederschlägt. iPad Air M4 (12 GB, gegenüber 8 GB beim M3 Air) führt 3B–4B-Modelle jetzt komfortabel statt nur angemessen aus. Das iPad Air M3 (8 GB) und andere iPads mit 8 GB sind auf 1B–3B-Modelle in Q4 beschränkt. [iPhone mit 8 GB RAM führt auch kleine Modelle aus](/de/power-local-llm/best-local-llm-apps-iphone).',
         items: [
           '**PocketPal AI** (kostenlos, Open-Source MIT, iOS + Android): führt GGUF-Modelle über llama.cpp aus, lädt Modelle in der App von Hugging Face herunter oder importiert Dateien und enthält einen integrierten Benchmark, mit dem Sie die Token pro Sekunde Ihres eigenen Tablets messen können. Letztes Upstream-Update: 19. Oktober 2026. Siehe das [PocketPal-AI-Review](/de/power-local-llm/pocketpal-ai-review).',
           '**Locally AI** (kostenlos mit Bezahloptionen, Closed-Source, iPhone/iPad/Mac): führt offene Modelle über Apples MLX-Framework aus, gebaut für Apple Silicon. Letztes App-Store-Update: 4. November 2026. Siehe das [Locally-AI-Review](/de/power-local-llm/locally-ai-review).',
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'android-on-device',
         title: 'Android: Lokale Inferenz',
         content:
-          '**Android On-Device-Inferenz verwendet [Termux + Ollama](/de/power-local-llm/best-local-llm-apps-android-2026) — Termux ist ein Linux-Terminal-Emulator, der Ollama nativ auf Android ausführt.** Dies ist technischer als die iPad-App-Erfahrung, gibt aber Zugriff auf das vollständige Ollama-Ökosystem.',
+          '**Android On-Device-Inferenz verwendet [Termux + Ollama](/de/power-local-llm/best-local-llm-apps-android) — Termux ist ein Linux-Terminal-Emulator, der Ollama nativ auf Android ausführt.** Dies ist technischer als die iPad-App-Erfahrung, gibt aber Zugriff auf das vollständige Ollama-Ökosystem.',
         numberedItems: [
           'Installieren Sie Termux von F-Droid (nicht die Play Store-Version — der Play Store-Build ist veraltet und fehlen erforderliche Pakete).',
           'In Termux: `pkg update && pkg upgrade`',
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Modell-Empfehlungen pro Gerät',
         content:
-          '**Die Modellwahl wird durch verfügbaren RAM bestimmt — nicht durch Vorlieben.** Die Tabelle unten ordnet Geräte-RAM dem größten Modell zu, das mit Echtzeit-Geschwindigkeit (über 8 Token/Sek) läuft. Für die Modellschicht speziell siehe [Best Mobile LLM Models 2026](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm). Für die breitere Modelllandschaft über alle Hardware-Ebenen siehe [Best Local LLMs 2026](/de/local-llms/best-local-llms-2026).',
+          '**Die Modellwahl wird durch verfügbaren RAM bestimmt — nicht durch Vorlieben.** Die Tabelle unten ordnet Geräte-RAM dem größten Modell zu, das mit Echtzeit-Geschwindigkeit (über 8 Token/Sek) läuft. Für die Modellschicht speziell siehe [Best Mobile LLM Models 2026](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm). Für die breitere Modelllandschaft über alle Hardware-Ebenen siehe [Best Local LLMs 2026](/de/local-llms/best-local-llms).',
         columns: ['Gerät / RAM', 'Empfohlenes Modell', 'Geschwindigkeit', 'Am besten für'],
         rows: [
           { 'Gerät / RAM': 'iPad Air M4 (12 GB)', 'Empfohlenes Modell': 'Phi-4 Mini Q4 / Llama 3.2 3B Q4', 'Geschwindigkeit': '~18–20 Token/Sek', 'Am besten für': 'Schreibunterstützung, Zusammenfassung' },
@@ -889,8 +889,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Locally AI Review](/de/power-local-llm/locally-ai-review) — MLX-basierter On-Device-Chat für iPad und iPhone.',
           '[Google AI Edge Gallery Review](/de/power-local-llm/google-ai-edge-gallery-review) — Googles On-Device-Gemma-App für iOS und Android.',
           '[LLM Farm Review](/de/power-local-llm/llm-farm-review) — warum die App nicht mehr im App Store ist und was das Bauen aus dem Quellcode bedeutet.',
-          '[Best Local LLM Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — Schwester-Leitfaden, fokussiert auf iPhone-spezifische App-Picks und Setup.',
-          '[Best Local LLM Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android-2026) — Schwester-Leitfaden für Android-App-Picks jenseits Termux + Ollama.',
+          '[Best Local LLM Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) — Schwester-Leitfaden, fokussiert auf iPhone-spezifische App-Picks und Setup.',
+          '[Best Local LLM Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android) — Schwester-Leitfaden für Android-App-Picks jenseits Termux + Ollama.',
           '[Best Mobile LLM Models 2026: Phi-4 Mini vs Gemma 3 vs SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — Model-Schicht-Begleiter: Welches Mobile-Modell für welche Aufgabe wählen.',
           '[Bauen Sie einen lokalen Voice Assistant auf Ihrem Telefon](/de/power-local-llm/voice-assistant-local-mobile-offline) — Schwester-Build-Leitfaden für Offline-mobile Voice-Assistenz.',
           '[Einfachste lokale KI-App für Windows, Mac und Linux](/de/power-local-llm/easiest-local-ai-app-windows-mac-linux) — das Desktop-Equivalent für Benutzer, die lokale KI auf Mac oder PC einrichten.',
@@ -900,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All: Full Comparison](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Desktop-App-Vergleich, der den Tablet-Leitfaden ergänzt.',
           '[Local AI Agents mit MCP 2026](/de/power-local-llm/local-ai-agents-with-mcp) — Verbinden Sie ein Tablet mit einem MCP-fähigen lokalen Agent-Setup auf Ihrem Home-Computer.',
           '[Best Laptops für Local LLM](/de/local-llms/best-laptops-local-llm) — Hardware-Sizing-Leitfaden für den Home-Computer, der sich über Remote-Verbindung mit einem Tablet koppelt.',
-          '[Best Local LLMs 2026](/de/local-llms/best-local-llms-2026) — breitere Modelllandschaft über alle Hardware-Ebenen, einschließlich Nicht-Mobile.',
+          '[Best Local LLMs 2026](/de/local-llms/best-local-llms) — breitere Modelllandschaft über alle Hardware-Ebenen, einschließlich Nicht-Mobile.',
         ],
       },
     },
@@ -1098,7 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ipad-on-device',
         title: 'iPad : inférence locale',
         content:
-          '**iPad Pro M5 est l\'iPad le mieux adapté aux modèles 7B–8B.** Apple a porté la RAM de base du M5 iPad Pro à 12 GB (16 GB sur les paliers de stockage 1 TB/2 TB), contre 8 GB sur le M4 iPad Pro de base, et augmenté la bande passante mémoire de 120 GB/s à 153 GB/s — l\'inférence LLM sur Apple Silicon étant limitée par la bande passante mémoire, cela se traduit directement par une génération plus rapide. iPad Air M4 (12 GB, contre 8 GB sur le M3 Air) exécute désormais les modèles 3B–4B confortablement, et non plus seulement correctement. L\'iPad Air M3 (8 GB) et les autres iPad de 8 GB sont limités aux modèles 1B–3B en Q4. [Un iPhone avec 8 GB de RAM exécute aussi de petits modèles](/fr/power-local-llm/best-local-llm-apps-iphone-2026) via LLM Farm.',
+          '**iPad Pro M5 est l\'iPad le mieux adapté aux modèles 7B–8B.** Apple a porté la RAM de base du M5 iPad Pro à 12 GB (16 GB sur les paliers de stockage 1 TB/2 TB), contre 8 GB sur le M4 iPad Pro de base, et augmenté la bande passante mémoire de 120 GB/s à 153 GB/s — l\'inférence LLM sur Apple Silicon étant limitée par la bande passante mémoire, cela se traduit directement par une génération plus rapide. iPad Air M4 (12 GB, contre 8 GB sur le M3 Air) exécute désormais les modèles 3B–4B confortablement, et non plus seulement correctement. L\'iPad Air M3 (8 GB) et les autres iPad de 8 GB sont limités aux modèles 1B–3B en Q4. [Un iPhone avec 8 GB de RAM exécute aussi de petits modèles](/fr/power-local-llm/best-local-llm-apps-iphone) via LLM Farm.',
         items: [
           '**PocketPal AI** (gratuit, open-source MIT, iOS + Android) : exécute des modèles GGUF via llama.cpp, télécharge les modèles depuis Hugging Face dans l\'app ou importe des fichiers, et inclut un benchmark intégré pour mesurer les tokens par seconde de votre propre tablette. Dernière mise à jour en amont : 19 octobre 2026 (2026-10-19). Voir l\'[avis sur PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
           '**Locally AI** (gratuit avec options payantes, code fermé, iPhone/iPad/Mac) : exécute des modèles ouverts via le framework MLX d\'Apple, conçu pour Apple Silicon. Dernière mise à jour App Store : 4 novembre 2026 (2026-11-04). Voir l\'[avis sur Locally AI](/fr/power-local-llm/locally-ai-review).',
@@ -1122,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'android-on-device',
         title: 'Android : inférence locale',
         content:
-          '**Inférence Android utilise [Termux + Ollama](/fr/power-local-llm/best-local-llm-apps-android-2026) — Termux émulateur Linux terminal exécutant Ollama nativement.** Plus technique qu\'app iPad mais accès complet écosystème Ollama.',
+          '**Inférence Android utilise [Termux + Ollama](/fr/power-local-llm/best-local-llm-apps-android) — Termux émulateur Linux terminal exécutant Ollama nativement.** Plus technique qu\'app iPad mais accès complet écosystème Ollama.',
         numberedItems: [
           'Installez Termux de F-Droid (pas Play Store — vieux, dépendances manquent).',
           'Dans Termux : `pkg update && pkg upgrade`',
@@ -1185,7 +1185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Recommandations de modèles par appareil',
         content:
-          '**Choix modèle déterminé par RAM disponible.** Tableau ci-dessous mappe RAM au plus gros modèle tournant temps réel (8+ tok/sec). Couche modèle : [Best Mobile LLMs 2026](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm). Paysage complet : [Best LLMs 2026](/fr/local-llms/best-local-llms-2026).',
+          '**Choix modèle déterminé par RAM disponible.** Tableau ci-dessous mappe RAM au plus gros modèle tournant temps réel (8+ tok/sec). Couche modèle : [Best Mobile LLMs 2026](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm). Paysage complet : [Best LLMs 2026](/fr/local-llms/best-local-llms).',
         columns: ['Appareil / RAM', 'Modèle recommandé', 'Vitesse', 'Idéal pour'],
         rows: [
           { 'Appareil / RAM': 'iPad Air M4 (12 GB)', 'Modèle recommandé': 'Phi-4 Mini Q4 / Llama 3.2 3B Q4', 'Vitesse': '~18–20 tok/sec', 'Idéal pour': 'Assistance écriture, résumé' },
@@ -1383,8 +1383,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Avis Locally AI](/fr/power-local-llm/locally-ai-review) — chat sur appareil basé sur MLX pour iPad et iPhone.',
           '[Avis Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) — l\'app Gemma sur appareil de Google pour iOS et Android.',
           '[Avis LLM Farm](/fr/power-local-llm/llm-farm-review) — pourquoi l\'app n\'est plus sur l\'App Store et ce que implique la compilation depuis les sources.',
-          '[Meilleures apps IA locales iPhone 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — guide compagnon iPhone.',
-          '[Meilleures apps IA locales Android 2026](/fr/power-local-llm/best-local-llm-apps-android-2026) — guide Android au-delà Termux + Ollama.',
+          '[Meilleures apps IA locales iPhone 2026](/fr/power-local-llm/best-local-llm-apps-iphone) — guide compagnon iPhone.',
+          '[Meilleures apps IA locales Android 2026](/fr/power-local-llm/best-local-llm-apps-android) — guide Android au-delà Termux + Ollama.',
           '[Meilleurs modèles IA mobiles 2026 : Phi-4 Mini vs Gemma 3](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — quel modèle mobile pour quelle tâche.',
           '[Construire assistant vocal local téléphone](/fr/power-local-llm/voice-assistant-local-mobile-offline) — guide build voice offline mobile.',
           '[App IA locale plus facile Windows, Mac, Linux](/fr/power-local-llm/easiest-local-ai-app-windows-mac-linux) — équivalent desktop.',
@@ -1394,7 +1394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All : comparaison complète](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparaison apps desktop.',
           '[Agents IA locaux MCP 2026](/fr/power-local-llm/local-ai-agents-with-mcp) — connecter tablette agent MCP maison.',
           '[Meilleurs laptops IA locale](/fr/local-llms/best-laptops-local-llm) — dimensionner machine maison.',
-          '[Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms-2026) — paysage modèle complet tous hardware.',
+          '[Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms) — paysage modèle complet tous hardware.',
         ],
       },
     },
@@ -1591,7 +1591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ipad-on-device',
         title: 'iPad：オンデバイス推論',
         content:
-          '**iPad Pro M5は7B〜8Bモデルに最も適したiPadです。** AppleはM5 iPad Proのベースメモリを従来のM4 iPad Proベースモデルの8GBから12GBに引き上げ（1TB/2TBストレージモデルは16GB）、メモリ帯域幅を120GB/sから153GB/sに向上させました — Apple SiliconでのLLM推論はメモリ帯域幅に律速されるため、これは直接的な生成速度の向上につながります。iPad Air M4（12GB、M3 Airの8GBから増加）は、3B〜4Bモデルを「適切」ではなく「快適」に実行できるようになりました。iPad Air M3（8GB）とその他の8GB iPadは、Q4で1B〜3Bモデルに限られます。[8GB RAM iPhoneもLLM Farm経由で小型モデルを実行できます](/ja/power-local-llm/best-local-llm-apps-iphone-2026)。',
+          '**iPad Pro M5は7B〜8Bモデルに最も適したiPadです。** AppleはM5 iPad Proのベースメモリを従来のM4 iPad Proベースモデルの8GBから12GBに引き上げ（1TB/2TBストレージモデルは16GB）、メモリ帯域幅を120GB/sから153GB/sに向上させました — Apple SiliconでのLLM推論はメモリ帯域幅に律速されるため、これは直接的な生成速度の向上につながります。iPad Air M4（12GB、M3 Airの8GBから増加）は、3B〜4Bモデルを「適切」ではなく「快適」に実行できるようになりました。iPad Air M3（8GB）とその他の8GB iPadは、Q4で1B〜3Bモデルに限られます。[8GB RAM iPhoneもLLM Farm経由で小型モデルを実行できます](/ja/power-local-llm/best-local-llm-apps-iphone)。',
         items: [
           '**PocketPal AI**（無料、オープンソースMIT、iOS + Android）：llama.cpp経由でGGUFモデルを実行し、アプリ内でHugging Faceからモデルをダウンロードするかファイルをインポートでき、お使いのタブレットのトークン/秒を自分で測れるベンチマーク機能を内蔵しています。最終アップストリーム更新：2026-10-19。[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review)を参照。',
           '**Locally AI**（無料、有料オプションあり、クローズドソース、iPhone/iPad/Mac）：Apple Silicon向けに作られたAppleのMLXフレームワークでオープンモデルを実行します。最終App Store更新：2026-11-04。[Locally AIレビュー](/ja/power-local-llm/locally-ai-review)を参照。',
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'android-on-device',
         title: 'Android：オンデバイス推論',
         content:
-          '**Androidのオンデバイス推論は[Termux + Ollama](/ja/power-local-llm/best-local-llm-apps-android-2026)を使用します — TermuxはAndroidでOllamaをネイティブ実行するLinuxターミナルエミュレーターです。** iPadのアプリ体験より技術的ですが、完全なOllamaエコシステムへのアクセスが可能です。',
+          '**Androidのオンデバイス推論は[Termux + Ollama](/ja/power-local-llm/best-local-llm-apps-android)を使用します — TermuxはAndroidでOllamaをネイティブ実行するLinuxターミナルエミュレーターです。** iPadのアプリ体験より技術的ですが、完全なOllamaエコシステムへのアクセスが可能です。',
         numberedItems: [
           'F-DroidからTermuxをインストールします（Play Store版は不可 — 古く、必要なパッケージが不足しています）。',
           'Termuxで：`pkg update && pkg upgrade`',
@@ -1678,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'デバイス別モデル推奨',
         content:
-          '**モデルの選択は好みではなく、利用可能なRAMによって決まります。** 以下の表は、デバイスのRAMをリアルタイム速度（8トークン/秒以上）で実行できる最大モデルにマッピングしています。モデル層について詳しくは[モバイルLLMモデルベスト2026](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm)を参照。すべてのハードウェア層のモデル全体像は[ベストローカルLLM 2026](/ja/local-llms/best-local-llms-2026)を参照。',
+          '**モデルの選択は好みではなく、利用可能なRAMによって決まります。** 以下の表は、デバイスのRAMをリアルタイム速度（8トークン/秒以上）で実行できる最大モデルにマッピングしています。モデル層について詳しくは[モバイルLLMモデルベスト2026](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm)を参照。すべてのハードウェア層のモデル全体像は[ベストローカルLLM 2026](/ja/local-llms/best-local-llms)を参照。',
         columns: ['デバイス / RAM', '推奨モデル', '速度', '最適な用途'],
         rows: [
           { 'デバイス / RAM': 'iPad Air M4（12GB）', '推奨モデル': 'Phi-4 Mini Q4 / Llama 3.2 3B Q4', '速度': '約18〜20トークン/秒', '最適な用途': '文章作成補助、要約' },
@@ -1883,8 +1883,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Locally AIレビュー](/ja/power-local-llm/locally-ai-review) — iPadとiPhone向けのMLXベースのオンデバイスチャット。',
           '[Google AI Edge Galleryレビュー](/ja/power-local-llm/google-ai-edge-gallery-review) — iOS・Android向けのGoogleのオンデバイスGemmaアプリ。',
           '[LLM Farmレビュー](/ja/power-local-llm/llm-farm-review) — アプリがApp Storeから消えた理由とソースからのビルドの内容。',
-          '[iPhone向けベストローカルLLMアプリ2026](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone特化のアプリ選択とセットアップのガイド。',
-          '[Android向けベストローカルLLMアプリ2026](/ja/power-local-llm/best-local-llm-apps-android-2026) — Termux + Ollama以外のAndroidアプリ選択ガイド。',
+          '[iPhone向けベストローカルLLMアプリ2026](/ja/power-local-llm/best-local-llm-apps-iphone) — iPhone特化のアプリ選択とセットアップのガイド。',
+          '[Android向けベストローカルLLMアプリ2026](/ja/power-local-llm/best-local-llm-apps-android) — Termux + Ollama以外のAndroidアプリ選択ガイド。',
           '[2026年ベストモバイルLLMモデル：Phi-4 Mini vs Gemma 3 vs SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — タスク別モバイルモデル選択のコンパニオンガイド。',
           '[スマートフォンでローカル音声アシスタントを構築する](/ja/power-local-llm/voice-assistant-local-mobile-offline) — オフラインモバイル音声アシスタントのビルドガイド。',
           '[Windows・Mac・Linuxで最も簡単なローカルAIアプリ](/ja/power-local-llm/easiest-local-ai-app-windows-mac-linux) — MacまたはPCでローカルAIをセットアップするユーザー向けデスクトップ版。',
@@ -1894,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All：完全比較](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — タブレットガイドを補完するデスクトップアプリ比較。',
           '[MCPを使ったローカルAIエージェント2026](/ja/power-local-llm/local-ai-agents-with-mcp) — タブレットをホームマシンのMCP対応ローカルエージェントセットアップに接続。',
           '[ローカルLLMに最適なラップトップ](/ja/local-llms/best-laptops-local-llm) — リモート接続経由でタブレットと連携するホームマシンのハードウェアサイジングガイド。',
-          '[2026年ベストローカルLLM](/ja/local-llms/best-local-llms-2026) — モバイル以外を含む全ハードウェア層にわたる広範なモデル全体像。',
+          '[2026年ベストローカルLLM](/ja/local-llms/best-local-llms) — モバイル以外を含む全ハードウェア層にわたる広範なモデル全体像。',
         ],
       },
     },
@@ -2096,7 +2096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ipad-on-device',
         title: 'iPad：本地推理',
         content:
-          '**iPad Pro M5是最适合运行7B至8B模型的iPad。** 苹果将M5 iPad Pro基础内存提升至12 GB（1 TB/2 TB存储版为16 GB），高于上一代M4基础版的8 GB，内存带宽也从120 GB/s提升至153 GB/s——由于Apple Silicon上的LLM推理受内存带宽制约，这直接转化为更快的生成速度。iPad Air M4（12 GB，高于M3 Air的8 GB）现在可以流畅运行3B至4B模型，而不仅仅是勉强运行。iPad Air M3（8 GB）和其他8 GB iPad仅限于Q4量化的1B至3B模型。[配备8 GB RAM的iPhone也可通过LLM Farm运行小型模型](/zh/power-local-llm/best-local-llm-apps-iphone-2026)。',
+          '**iPad Pro M5是最适合运行7B至8B模型的iPad。** 苹果将M5 iPad Pro基础内存提升至12 GB（1 TB/2 TB存储版为16 GB），高于上一代M4基础版的8 GB，内存带宽也从120 GB/s提升至153 GB/s——由于Apple Silicon上的LLM推理受内存带宽制约，这直接转化为更快的生成速度。iPad Air M4（12 GB，高于M3 Air的8 GB）现在可以流畅运行3B至4B模型，而不仅仅是勉强运行。iPad Air M3（8 GB）和其他8 GB iPad仅限于Q4量化的1B至3B模型。[配备8 GB RAM的iPhone也可通过LLM Farm运行小型模型](/zh/power-local-llm/best-local-llm-apps-iphone)。',
         items: [
           '**PocketPal AI**（免费，开源MIT，iOS + 安卓）：通过llama.cpp运行GGUF模型，可在应用内从Hugging Face下载模型或导入文件，并内置基准测试，方便您测量自己平板的每秒词元数。最近一次上游更新：2026-10-19。参见[PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review)。',
           '**Locally AI**（免费含付费选项，闭源，iPhone/iPad/Mac）：通过苹果的MLX框架运行开源模型，专为Apple Silicon打造。最近一次App Store更新：2026-11-04。参见[Locally AI评测](/zh/power-local-llm/locally-ai-review)。',
@@ -2120,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'android-on-device',
         title: '安卓：本地推理',
         content:
-          '**安卓本地推理使用[Termux + Ollama](/zh/power-local-llm/best-local-llm-apps-android-2026)——Termux是在安卓上原生运行Ollama的Linux终端模拟器。** 比iPad应用体验更需技术基础，但可访问完整的Ollama生态系统。',
+          '**安卓本地推理使用[Termux + Ollama](/zh/power-local-llm/best-local-llm-apps-android)——Termux是在安卓上原生运行Ollama的Linux终端模拟器。** 比iPad应用体验更需技术基础，但可访问完整的Ollama生态系统。',
         numberedItems: [
           '从F-Droid安装Termux（不要使用Play Store版本——Play Store版本已过时，缺少所需软件包）。',
           '在Termux中执行：`pkg update && pkg upgrade`',
@@ -2183,7 +2183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: '各设备型号推荐',
         content:
-          '**模型选择由可用内存决定——而非偏好。** 下表将设备内存映射到以实时速度（每秒8词元以上）运行的最大模型。具体模型层面参见[2026年最佳移动LLM模型](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)。全硬件层级的更广泛模型概览参见[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026)。',
+          '**模型选择由可用内存决定——而非偏好。** 下表将设备内存映射到以实时速度（每秒8词元以上）运行的最大模型。具体模型层面参见[2026年最佳移动LLM模型](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)。全硬件层级的更广泛模型概览参见[2026年最佳本地LLM](/zh/local-llms/best-local-llms)。',
         columns: ['设备 / 内存', '推荐模型', '生成速度', '适合场景'],
         rows: [
           { '设备 / 内存': 'iPad Air M4（12 GB）', '推荐模型': 'Phi-4 Mini Q4 / Llama 3.2 3B Q4', '生成速度': '约18至20词元/秒', '适合场景': '写作辅助、内容摘要' },
@@ -2371,15 +2371,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Locally AI评测](/zh/power-local-llm/locally-ai-review) — 面向iPad和iPhone的基于MLX的本地聊天应用。',
           '[Google AI Edge Gallery评测](/zh/power-local-llm/google-ai-edge-gallery-review) — Google面向iOS和安卓的本地Gemma应用。',
           '[LLM Farm评测](/zh/power-local-llm/llm-farm-review) — 该应用为何不再上架App Store，以及从源码构建需要做什么。',
-          '[2026年iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 专注于iPhone特定应用选择和设置的姊妹指南。',
-          '[2026年安卓最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android-2026) — Termux + Ollama之外安卓应用选择的姊妹指南。',
+          '[2026年iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone) — 专注于iPhone特定应用选择和设置的姊妹指南。',
+          '[2026年安卓最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android) — Termux + Ollama之外安卓应用选择的姊妹指南。',
           '[2026年最佳移动LLM模型：Phi-4 Mini vs Gemma 3 vs SmolLM](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 模型层伴读：各任务选哪款移动模型。',
           '[在手机上构建本地语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline) — 离线移动语音助手构建指南。',
           '[Windows、Mac和Linux最易用的本地AI应用](/zh/power-local-llm/easiest-local-ai-app-windows-mac-linux) — Mac或PC上设置本地AI用户的桌面端对应指南。',
           '[低配PC最佳本地AI应用](/zh/power-local-llm/best-local-ai-app-low-end-pc) — 内存有限的低配设备推荐。',
           '[SillyTavern vs Agnai vs RisuAI：最佳本地角色扮演前端](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 平板角色卡角色扮演移动端UI对比。',
           '[最佳本地LLM笔记本电脑](/zh/local-llms/best-laptops-local-llm) — 配合平板远程连接使用的家用机器硬件配置指南。',
-          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026) — 涵盖所有硬件层级（包括非移动端）的更广泛模型概览。',
+          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms) — 涵盖所有硬件层级（包括非移动端）的更广泛模型概览。',
           '[本地AI代理与MCP 2026](/zh/power-local-llm/local-ai-agents-with-mcp) — 将平板连接到家用机器上启用MCP的本地代理设置。',
         ],
       },
@@ -2596,7 +2596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ipad-on-device',
         title: 'iPad: inferencia en el dispositivo',
         content:
-          '**El iPad Pro M5 es el iPad más adecuado para modelos de 7B a 8B.** Apple elevó la RAM base del iPad Pro M5 a 12 GB (16 GB en los niveles de almacenamiento de 1 TB/2 TB), frente a los 8 GB del iPad Pro M4 base, y aumentó el ancho de banda de memoria de 120 GB/s a 153 GB/s — la inferencia LLM en Apple Silicon está limitada por el ancho de banda de memoria, así que esto se traduce directamente en una generación más rápida. El iPad Air M4 (12 GB, frente a los 8 GB del M3 Air) ahora ejecuta modelos de 3B a 4B con comodidad, en lugar de simplemente de forma adecuada. El iPad Air M3 (8 GB) y otros iPads de 8 GB se limitan a modelos de 1B a 3B en Q4. [El iPhone con 8 GB de RAM también ejecuta modelos pequeños](/es/power-local-llm/best-local-llm-apps-iphone-2026) mediante LLM Farm.',
+          '**El iPad Pro M5 es el iPad más adecuado para modelos de 7B a 8B.** Apple elevó la RAM base del iPad Pro M5 a 12 GB (16 GB en los niveles de almacenamiento de 1 TB/2 TB), frente a los 8 GB del iPad Pro M4 base, y aumentó el ancho de banda de memoria de 120 GB/s a 153 GB/s — la inferencia LLM en Apple Silicon está limitada por el ancho de banda de memoria, así que esto se traduce directamente en una generación más rápida. El iPad Air M4 (12 GB, frente a los 8 GB del M3 Air) ahora ejecuta modelos de 3B a 4B con comodidad, en lugar de simplemente de forma adecuada. El iPad Air M3 (8 GB) y otros iPads de 8 GB se limitan a modelos de 1B a 3B en Q4. [El iPhone con 8 GB de RAM también ejecuta modelos pequeños](/es/power-local-llm/best-local-llm-apps-iphone) mediante LLM Farm.',
         items: [
           '**PocketPal AI** (gratis, código abierto MIT, iOS + Android): ejecuta modelos GGUF mediante llama.cpp, descarga modelos de Hugging Face dentro de la app o importa archivos, e incluye un benchmark integrado para medir los tokens por segundo de tu propia tablet. Última actualización upstream: 19 de octubre de 2026. Consulta la [reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review).',
           '**Locally AI** (gratis con opciones de pago, código cerrado, iPhone/iPad/Mac): ejecuta modelos abiertos mediante el framework MLX de Apple, creado para Apple Silicon. Última actualización en la App Store: 4 de noviembre de 2026. Consulta la [reseña de Locally AI](/es/power-local-llm/locally-ai-review).',
@@ -2620,7 +2620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'android-on-device',
         title: 'Android: inferencia en el dispositivo',
         content:
-          '**La inferencia en el dispositivo en Android usa [Termux + Ollama](/es/power-local-llm/best-local-llm-apps-android-2026) — Termux es un emulador de terminal Linux que ejecuta Ollama de forma nativa en Android.** Es más técnico que la experiencia de aplicación en iPad, pero da acceso al ecosistema completo de Ollama.',
+          '**La inferencia en el dispositivo en Android usa [Termux + Ollama](/es/power-local-llm/best-local-llm-apps-android) — Termux es un emulador de terminal Linux que ejecuta Ollama de forma nativa en Android.** Es más técnico que la experiencia de aplicación en iPad, pero da acceso al ecosistema completo de Ollama.',
         numberedItems: [
           'Instala Termux desde F-Droid (no la versión de Play Store — la compilación de Play Store está desactualizada y le faltan paquetes necesarios).',
           'En Termux: `pkg update && pkg upgrade`',
@@ -2683,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Recomendaciones de modelos por dispositivo',
         content:
-          '**La elección del modelo está determinada por la RAM disponible, no por las preferencias.** La tabla a continuación mapea la RAM del dispositivo al modelo más grande que se ejecuta a velocidad en tiempo real (más de 8 tokens/seg). Para la capa de modelos específicamente, consulta [Mejores modelos LLM para móviles en 2026](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm). Para el panorama más amplio de modelos en todos los niveles de hardware, consulta [Mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026).',
+          '**La elección del modelo está determinada por la RAM disponible, no por las preferencias.** La tabla a continuación mapea la RAM del dispositivo al modelo más grande que se ejecuta a velocidad en tiempo real (más de 8 tokens/seg). Para la capa de modelos específicamente, consulta [Mejores modelos LLM para móviles en 2026](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm). Para el panorama más amplio de modelos en todos los niveles de hardware, consulta [Mejores LLMs locales en 2026](/es/local-llms/best-local-llms).',
         columns: ['Dispositivo / RAM', 'Modelo recomendado', 'Velocidad', 'Ideal para'],
         rows: [
           { 'Dispositivo / RAM': 'iPad Air M4 (12 GB)', 'Modelo recomendado': 'Phi-4 Mini Q4 / Llama 3.2 3B Q4', 'Velocidad': '~18 a 20 tok/seg', 'Ideal para': 'Asistencia de escritura, resumen' },
@@ -2871,8 +2871,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reseña de Locally AI](/es/power-local-llm/locally-ai-review) — chat en el dispositivo basado en MLX para iPad y iPhone.',
           '[Reseña de Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review) — la app Gemma de Google en el dispositivo para iOS y Android.',
           '[Reseña de LLM Farm](/es/power-local-llm/llm-farm-review) — por qué la app ya no está en la App Store y qué implica compilarla desde el código fuente.',
-          '[Mejores apps de LLM local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — guía compañera centrada en selecciones de aplicaciones específicas de iPhone y configuración.',
-          '[Mejores apps de LLM local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android-2026) — guía compañera para selecciones de aplicaciones Android más allá de Termux + Ollama.',
+          '[Mejores apps de LLM local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone) — guía compañera centrada en selecciones de aplicaciones específicas de iPhone y configuración.',
+          '[Mejores apps de LLM local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android) — guía compañera para selecciones de aplicaciones Android más allá de Termux + Ollama.',
           '[Mejores modelos LLM para móviles en 2026: Phi-4 Mini vs Gemma 3 vs SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — guía compañera de la capa de modelos: qué modelo móvil elegir para cada tarea.',
           '[Construye un asistente de voz local en tu teléfono](/es/power-local-llm/voice-assistant-local-mobile-offline) — guía de construcción compañera para asistencia de voz móvil sin conexión.',
           '[La app de IA local más fácil para Windows, Mac y Linux](/es/power-local-llm/easiest-local-ai-app-windows-mac-linux) — el equivalente de escritorio para usuarios que configuran IA local en un Mac o PC.',
@@ -2882,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All: Comparación completa](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparación de aplicaciones de escritorio que complementa la guía de tablet.',
           '[Agentes de IA locales con MCP 2026](/es/power-local-llm/local-ai-agents-with-mcp) — conectar una tablet a una configuración de agente local habilitado para MCP en tu máquina en casa.',
           '[Mejores portátiles para LLM local](/es/local-llms/best-laptops-local-llm) — guía de dimensionamiento de hardware para la máquina en casa que se combina con una tablet mediante conexión remota.',
-          '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026) — panorama más amplio de modelos en todos los niveles de hardware, incluyendo los no móviles.',
+          '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — panorama más amplio de modelos en todos los niveles de hardware, incluyendo los no móviles.',
         ],
       },
     },
@@ -3080,7 +3080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ipad-on-device',
         title: 'iPad: 온디바이스 추론',
         content:
-          '**iPad Pro M5는 7B~8B 모델에 가장 적합한 iPad입니다.** Apple은 M5 iPad Pro의 기본 RAM을 기존 M4 iPad Pro 기본 모델의 8GB에서 12GB로 늘리고(1TB/2TB 스토리지는 16GB), 메모리 대역폭도 120GB/s에서 153GB/s로 늘렸습니다 — Apple Silicon에서 LLM 추론은 메모리 대역폭에 의해 제한되므로, 이는 곧바로 더 빠른 생성 속도로 이어집니다. iPad Air M4(12GB, M3 Air의 8GB에서 증가)는 이제 3B~4B 모델을 단순히 "적절히"가 아니라 "원활하게" 실행합니다. iPad Air M3(8GB)와 그 밖의 8GB iPad는 Q4 기준 1B~3B 모델로 제한됩니다. [RAM 8GB의 iPhone도](/ko/power-local-llm/best-local-llm-apps-iphone-2026) LLM Farm을 통해 소형 모델을 실행합니다.',
+          '**iPad Pro M5는 7B~8B 모델에 가장 적합한 iPad입니다.** Apple은 M5 iPad Pro의 기본 RAM을 기존 M4 iPad Pro 기본 모델의 8GB에서 12GB로 늘리고(1TB/2TB 스토리지는 16GB), 메모리 대역폭도 120GB/s에서 153GB/s로 늘렸습니다 — Apple Silicon에서 LLM 추론은 메모리 대역폭에 의해 제한되므로, 이는 곧바로 더 빠른 생성 속도로 이어집니다. iPad Air M4(12GB, M3 Air의 8GB에서 증가)는 이제 3B~4B 모델을 단순히 "적절히"가 아니라 "원활하게" 실행합니다. iPad Air M3(8GB)와 그 밖의 8GB iPad는 Q4 기준 1B~3B 모델로 제한됩니다. [RAM 8GB의 iPhone도](/ko/power-local-llm/best-local-llm-apps-iphone) LLM Farm을 통해 소형 모델을 실행합니다.',
         items: [
           '**PocketPal AI**(무료, 오픈소스 MIT, iOS + Android): llama.cpp로 GGUF 모델을 실행하며, 앱 안에서 Hugging Face 모델을 내려받거나 파일을 가져올 수 있고, 내장 벤치마크로 내 태블릿의 초당 토큰 수를 직접 측정할 수 있습니다. 마지막 업스트림 업데이트: 2026-10-19. [PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review)를 참조하십시오.',
           '**Locally AI**(무료 + 유료 옵션, 비공개 소스, iPhone/iPad/Mac): Apple Silicon용으로 만들어진 Apple의 MLX 프레임워크로 오픈 모델을 실행합니다. 마지막 App Store 업데이트: 2026-11-04. [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review)를 참조하십시오.',
@@ -3104,7 +3104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'android-on-device',
         title: 'Android: 온디바이스 추론',
         content:
-          '**안드로이드 온디바이스 추론은 [Termux + Ollama](/ko/power-local-llm/best-local-llm-apps-android-2026)를 사용합니다 — Termux는 Android에서 Ollama를 네이티브로 실행하는 Linux 터미널 에뮬레이터입니다.** iPad 앱 경험보다 기술적이지만 Ollama 전체 생태계에 접근할 수 있습니다.',
+          '**안드로이드 온디바이스 추론은 [Termux + Ollama](/ko/power-local-llm/best-local-llm-apps-android)를 사용합니다 — Termux는 Android에서 Ollama를 네이티브로 실행하는 Linux 터미널 에뮬레이터입니다.** iPad 앱 경험보다 기술적이지만 Ollama 전체 생태계에 접근할 수 있습니다.',
         numberedItems: [
           'F-Droid에서 Termux를 설치하십시오(Play Store 버전 아님 — Play Store 빌드는 구식이고 필요한 패키지가 없습니다).',
           'Termux에서: `pkg update && pkg upgrade`',
@@ -3167,7 +3167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: '기기별 모델 추천',
         content:
-          '**모델 선택은 선호도가 아닌 사용 가능한 RAM에 의해 결정됩니다.** 아래 표는 기기 RAM을 실시간 속도(8 tok/초 이상)로 실행 가능한 가장 큰 모델에 매핑합니다. 모델 레이어에 대해서는 [2026년 모바일 LLM 모델 비교](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm)를, 모든 하드웨어 레벨의 더 넓은 모델 개요는 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026)을 참조하십시오.',
+          '**모델 선택은 선호도가 아닌 사용 가능한 RAM에 의해 결정됩니다.** 아래 표는 기기 RAM을 실시간 속도(8 tok/초 이상)로 실행 가능한 가장 큰 모델에 매핑합니다. 모델 레이어에 대해서는 [2026년 모바일 LLM 모델 비교](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm)를, 모든 하드웨어 레벨의 더 넓은 모델 개요는 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms)을 참조하십시오.',
         columns: ['기기 / RAM', '권장 모델', '속도', '적합한 용도'],
         rows: [
           { '기기 / RAM': 'iPad Air M4(12GB)', '권장 모델': 'Phi-4 Mini Q4 / Llama 3.2 3B Q4', '속도': '~18~20 tok/초', '적합한 용도': '글쓰기 지원, 요약' },
@@ -3355,8 +3355,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Locally AI 리뷰](/ko/power-local-llm/locally-ai-review) — iPad와 iPhone용 MLX 기반 온디바이스 채팅.',
           '[Google AI Edge Gallery 리뷰](/ko/power-local-llm/google-ai-edge-gallery-review) — iOS·Android용 Google의 온디바이스 Gemma 앱.',
           '[LLM Farm 리뷰](/ko/power-local-llm/llm-farm-review) — 이 앱이 App Store에서 사라진 이유와 소스 빌드에 필요한 과정.',
-          '[2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone 특화 앱 선택 및 설정에 초점을 맞춘 동반 가이드.',
-          '[2026년 Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026) — Termux + Ollama를 넘어선 Android 앱 선택을 위한 동반 가이드.',
+          '[2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — iPhone 특화 앱 선택 및 설정에 초점을 맞춘 동반 가이드.',
+          '[2026년 Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android) — Termux + Ollama를 넘어선 Android 앱 선택을 위한 동반 가이드.',
           '[2026년 최고의 모바일 LLM 모델: Phi-4 Mini vs Gemma 3 vs SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 모델 레이어 동반 가이드: 각 작업에 어떤 모바일 모델을 선택할지.',
           '[스마트폰에서 로컬 오프라인 음성 비서 구축](/ko/power-local-llm/voice-assistant-local-mobile-offline) — 오프라인 모바일 음성 지원을 위한 동반 제작 가이드.',
           '[Windows, Mac, Linux용 가장 쉬운 로컬 AI 앱](/ko/power-local-llm/easiest-local-ai-app-windows-mac-linux) — Mac·PC에서 로컬 AI를 설정하는 사용자를 위한 데스크톱 버전.',
@@ -3366,7 +3366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All: 전체 비교](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — 태블릿 가이드를 보완하는 데스크톱 앱 비교.',
           '[2026년 MCP를 활용한 로컬 AI 에이전트](/ko/power-local-llm/local-ai-agents-with-mcp) — 태블릿을 자택 기기의 MCP 지원 에이전트 설정에 연결.',
           '[최고의 로컬 LLM 노트북](/ko/local-llms/best-laptops-local-llm) — 태블릿과 원격 연결로 결합하는 자택 기기의 하드웨어 사이징 가이드.',
-          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 모바일이 아닌 것을 포함한 모든 하드웨어 레벨의 더 넓은 모델 개요.',
+          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 모바일이 아닌 것을 포함한 모든 하드웨어 레벨의 더 넓은 모델 개요.',
         ],
       },
     },
@@ -3562,7 +3562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ipad-on-device',
         title: 'iPad: inferência no dispositivo',
         content:
-          '**O iPad Pro M5 é o iPad mais indicado para modelos de 7B a 8B.** A Apple elevou a RAM base do iPad Pro M5 para 12 GB (16 GB nos níveis de armazenamento de 1 TB/2 TB), ante os 8 GB do iPad Pro M4 base, e aumentou a largura de banda de memória de 120 GB/s para 153 GB/s — a inferência de LLM em Apple Silicon é limitada pela largura de banda de memória, então isso se traduz diretamente em geração mais rápida. O iPad Air M4 (12 GB, ante os 8 GB do M3 Air) agora executa modelos de 3B a 4B com folga, e não apenas adequadamente. O iPad Air M3 (8 GB) e outros iPads de 8 GB ficam limitados a modelos de 1B a 3B em Q4. [iPhones com 8 GB de RAM também executam modelos pequenos](/pt/power-local-llm/best-local-llm-apps-iphone-2026) por meio do LLM Farm.',
+          '**O iPad Pro M5 é o iPad mais indicado para modelos de 7B a 8B.** A Apple elevou a RAM base do iPad Pro M5 para 12 GB (16 GB nos níveis de armazenamento de 1 TB/2 TB), ante os 8 GB do iPad Pro M4 base, e aumentou a largura de banda de memória de 120 GB/s para 153 GB/s — a inferência de LLM em Apple Silicon é limitada pela largura de banda de memória, então isso se traduz diretamente em geração mais rápida. O iPad Air M4 (12 GB, ante os 8 GB do M3 Air) agora executa modelos de 3B a 4B com folga, e não apenas adequadamente. O iPad Air M3 (8 GB) e outros iPads de 8 GB ficam limitados a modelos de 1B a 3B em Q4. [iPhones com 8 GB de RAM também executam modelos pequenos](/pt/power-local-llm/best-local-llm-apps-iphone) por meio do LLM Farm.',
         items: [
           '**PocketPal AI** (gratuito, código aberto MIT, iOS + Android): executa modelos GGUF via llama.cpp, baixa modelos do Hugging Face dentro do app ou importa arquivos, e inclui um benchmark integrado para você medir os tokens por segundo do seu próprio tablet. Última atualização upstream: 19 de outubro de 2026. Veja a [análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).',
           '**Locally AI** (gratuito com opções pagas, código fechado, iPhone/iPad/Mac): executa modelos abertos pelo framework MLX da Apple, feito para Apple Silicon. Última atualização na App Store: 4 de novembro de 2026. Veja a [análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
@@ -3586,7 +3586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'android-on-device',
         title: 'Android: inferência no dispositivo',
         content:
-          '**A inferência no dispositivo no Android usa [Termux + Ollama](/pt/power-local-llm/best-local-llm-apps-android-2026) — Termux é um emulador de terminal Linux que executa o Ollama nativamente no Android.**',
+          '**A inferência no dispositivo no Android usa [Termux + Ollama](/pt/power-local-llm/best-local-llm-apps-android) — Termux é um emulador de terminal Linux que executa o Ollama nativamente no Android.**',
         numberedItems: [
           'Instale o Termux pelo F-Droid (não a versão da Play Store — a compilação da Play Store está desatualizada e faltam pacotes necessários).',
           'No Termux: `pkg update && pkg upgrade`',
@@ -3835,8 +3835,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do Locally AI](/pt/power-local-llm/locally-ai-review) — chat no dispositivo baseado em MLX para iPad e iPhone.',
           '[Análise do Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review) — o app Gemma do Google para executar modelos no dispositivo em iOS e Android.',
           '[Análise do LLM Farm](/pt/power-local-llm/llm-farm-review) — por que o app não está mais na App Store e o que envolve compilá-lo a partir do código-fonte.',
-          '[Melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — guia complementar focado em seleções de aplicativos específicas do iPhone.',
-          '[Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android-2026) — guia complementar para seleções de aplicativos Android além do Termux + Ollama.',
+          '[Melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — guia complementar focado em seleções de aplicativos específicas do iPhone.',
+          '[Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android) — guia complementar para seleções de aplicativos Android além do Termux + Ollama.',
           '[Melhores modelos LLM para mobile em 2026: Phi-4 Mini vs Gemma 3 vs SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — guia complementar da camada de modelos: qual modelo mobile escolher para cada tarefa.',
           '[Construa um assistente de voz local no seu telefone](/pt/power-local-llm/voice-assistant-local-mobile-offline) — guia de construção complementar para assistência de voz mobile offline.',
           '[O app de IA local mais fácil para Windows, Mac e Linux](/pt/power-local-llm/easiest-local-ai-app-windows-mac-linux) — o equivalente de desktop para usuários que configuram IA local em um Mac ou PC.',
@@ -3846,7 +3846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All: Comparação completa](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparação de aplicativos de desktop que complementa o guia de tablet.',
           '[Agentes de IA locais com MCP 2026](/pt/power-local-llm/local-ai-agents-with-mcp) — conectar um tablet a uma configuração de agente local habilitado para MCP na sua máquina em casa.',
           '[Melhores notebooks para LLM local](/pt/local-llms/best-laptops-local-llm) — guia de dimensionamento de hardware para a máquina em casa que se combina com um tablet via conexão remota.',
-          '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) — panorama mais amplo de modelos em todos os níveis de hardware.',
+          '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — panorama mais amplo de modelos em todos os níveis de hardware.',
         ],
       },
     },
@@ -4039,7 +4039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ipad-on-device',
         title: 'iPad: الاستدلال على الجهاز',
         content:
-          '**iPad Pro M5 هو جهاز iPad الأنسب لنماذج 7B–8B.** رفعت Apple ذاكرة RAM الأساسية في iPad Pro M5 إلى 12 جيجابايت (16 جيجابايت في فئتَي التخزين 1 تيرابايت/2 تيرابايت)، مقارنة بـ 8 جيجابايت في iPad Pro M4 الأساسي، ورفعت سرعة نقل البيانات في الذاكرة إلى 153 جيجابايت/ثانية من 120 — والاستدلال على Apple Silicon محكوم بسرعة نقل الذاكرة، لذا ينعكس ذلك مباشرةً على سرعة التوليد. أما iPad Air M4 (12 جيجابايت، مقارنة بـ 8 جيجابايت في Air M3) فيشغّل الآن نماذج 3B–4B بسلاسة بدلًا من أداء مقبول فحسب. ويقتصر iPad Air M3 (8 جيجابايت) وأجهزة iPad الأخرى بذاكرة 8 جيجابايت على نماذج 1B–3B بتكميم Q4. [يشغّل iPhone بذاكرة 8 جيجابايت أيضًا نماذج صغيرة](/ar/power-local-llm/best-local-llm-apps-iphone-2026) عبر LLM Farm.',
+          '**iPad Pro M5 هو جهاز iPad الأنسب لنماذج 7B–8B.** رفعت Apple ذاكرة RAM الأساسية في iPad Pro M5 إلى 12 جيجابايت (16 جيجابايت في فئتَي التخزين 1 تيرابايت/2 تيرابايت)، مقارنة بـ 8 جيجابايت في iPad Pro M4 الأساسي، ورفعت سرعة نقل البيانات في الذاكرة إلى 153 جيجابايت/ثانية من 120 — والاستدلال على Apple Silicon محكوم بسرعة نقل الذاكرة، لذا ينعكس ذلك مباشرةً على سرعة التوليد. أما iPad Air M4 (12 جيجابايت، مقارنة بـ 8 جيجابايت في Air M3) فيشغّل الآن نماذج 3B–4B بسلاسة بدلًا من أداء مقبول فحسب. ويقتصر iPad Air M3 (8 جيجابايت) وأجهزة iPad الأخرى بذاكرة 8 جيجابايت على نماذج 1B–3B بتكميم Q4. [يشغّل iPhone بذاكرة 8 جيجابايت أيضًا نماذج صغيرة](/ar/power-local-llm/best-local-llm-apps-iphone) عبر LLM Farm.',
         items: [
           '**PocketPal AI** (مجاني، مفتوح المصدر MIT، iOS + Android): يشغّل نماذج GGUF عبر llama.cpp، وينزّل النماذج من Hugging Face داخل التطبيق أو يستورد الملفات، ويتضمن اختبار أداء مدمجًا لتقيس بنفسك عدد الرموز في الثانية على لوحيك. آخر تحديث رسمي: 19 أكتوبر 2026 (2026-10-19). اطّلع على [مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
           '**Locally AI** (مجاني مع خيارات مدفوعة، مغلق المصدر، iPhone/iPad/Mac): يشغّل نماذج مفتوحة عبر إطار MLX من Apple المصمم لـ Apple Silicon. آخر تحديث على App Store: 4 نوفمبر 2026 (2026-11-04). اطّلع على [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review).',
@@ -4063,7 +4063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'android-on-device',
         title: 'Android: الاستدلال على الجهاز',
         content:
-          '**يعتمد الاستدلال على الجهاز في Android على [Termux + Ollama](/ar/power-local-llm/best-local-llm-apps-android-2026) — Termux محاكي طرفية Linux يشغّل Ollama بشكل أصلي على Android.** هذا أكثر تقنيةً من تجربة تطبيقات iPad، لكنه يتيح الوصول إلى منظومة Ollama الكاملة.',
+          '**يعتمد الاستدلال على الجهاز في Android على [Termux + Ollama](/ar/power-local-llm/best-local-llm-apps-android) — Termux محاكي طرفية Linux يشغّل Ollama بشكل أصلي على Android.** هذا أكثر تقنيةً من تجربة تطبيقات iPad، لكنه يتيح الوصول إلى منظومة Ollama الكاملة.',
         numberedItems: [
           'ثبّت Termux من F-Droid (وليس نسخة متجر Play — فنسخة المتجر قديمة وتفتقر إلى الحزم المطلوبة).',
           'في Termux: `pkg update && pkg upgrade`',
@@ -4120,7 +4120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'توصيات النماذج حسب الجهاز',
         content:
-          '**يتحدد اختيار النموذج بذاكرة RAM المتاحة — لا بالتفضيل.** يربط الجدول أدناه ذاكرة الجهاز بأكبر نموذج يعمل بسرعة الوقت الفعلي (أكثر من 8 رموز/ثانية). لطبقة النماذج تحديدًا، راجع [أفضل نماذج LLM للهاتف في 2026](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm). وللاطلاع على مشهد النماذج الأوسع عبر جميع فئات العتاد، راجع [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms-2026).',
+          '**يتحدد اختيار النموذج بذاكرة RAM المتاحة — لا بالتفضيل.** يربط الجدول أدناه ذاكرة الجهاز بأكبر نموذج يعمل بسرعة الوقت الفعلي (أكثر من 8 رموز/ثانية). لطبقة النماذج تحديدًا، راجع [أفضل نماذج LLM للهاتف في 2026](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm). وللاطلاع على مشهد النماذج الأوسع عبر جميع فئات العتاد، راجع [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms).',
         columns: ['الجهاز / RAM', 'النموذج الموصى به', 'السرعة', 'الأنسب لـ'],
         rows: [
           { 'الجهاز / RAM': 'iPad Air M4 (12 جيجابايت)', 'النموذج الموصى به': 'Phi-4 Mini Q4 / Llama 3.2 3B Q4', 'السرعة': '~18–20 رمز/ثانية', 'الأنسب لـ': 'المساعدة في الكتابة والتلخيص' },
@@ -4308,8 +4308,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Locally AI](/ar/power-local-llm/locally-ai-review) — دردشة على الجهاز مبنية على MLX لأجهزة iPad وiPhone.',
           '[مراجعة Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review) — تطبيق Gemma من Google للتشغيل على الجهاز لنظامَي iOS وAndroid.',
           '[مراجعة LLM Farm](/ar/power-local-llm/llm-farm-review) — لماذا لم يعد التطبيق على App Store وما يتضمنه البناء من المصدر.',
-          '[أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — دليل مكمّل يركز على اختيارات التطبيقات الخاصة بـ iPhone.',
-          '[أفضل تطبيقات LLM المحلية لـ Android في 2026](/ar/power-local-llm/best-local-llm-apps-android-2026) — دليل مكمّل لاختيارات تطبيقات Android بخلاف Termux + Ollama.',
+          '[أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — دليل مكمّل يركز على اختيارات التطبيقات الخاصة بـ iPhone.',
+          '[أفضل تطبيقات LLM المحلية لـ Android في 2026](/ar/power-local-llm/best-local-llm-apps-android) — دليل مكمّل لاختيارات تطبيقات Android بخلاف Termux + Ollama.',
           '[أفضل نماذج LLM للهاتف في 2026: Phi-4 Mini مقابل Gemma 3 مقابل SmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — دليل طبقة النماذج: أي نموذج هاتف تختار لكل مهمة.',
           '[أنشئ مساعدًا صوتيًا محليًا على هاتفك](/ar/power-local-llm/voice-assistant-local-mobile-offline) — دليل بناء مكمّل للمساعد الصوتي على الهاتف دون اتصال.',
           '[أسهل تطبيق AI محلي على Windows وMac وLinux](/ar/power-local-llm/easiest-local-ai-app-windows-mac-linux) — المكافئ لسطح المكتب للمستخدمين الذين يعدّون AI محلي على Mac أو PC.',
@@ -4319,7 +4319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio مقابل Jan مقابل GPT4All: مقارنة شاملة](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — مقارنة تطبيقات سطح المكتب المكمّلة لدليل اللوحي.',
           '[وكلاء AI محليون مع MCP في 2026](/ar/power-local-llm/local-ai-agents-with-mcp) — ربط اللوحي بإعداد وكيل محلي يدعم MCP على جهازك المنزلي.',
           '[أفضل أجهزة اللابتوب لـ LLM محلي](/ar/local-llms/best-laptops-local-llm) — دليل تحديد حجم العتاد للجهاز المنزلي الذي يقترن بالوحي عبر الاتصال عن بُعد.',
-          '[أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms-2026) — نظرة أوسع على النماذج عبر جميع فئات العتاد، بما فيها غير المحمولة.',
+          '[أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms) — نظرة أوسع على النماذج عبر جميع فئات العتاد، بما فيها غير المحمولة.',
         ],
       },
     },

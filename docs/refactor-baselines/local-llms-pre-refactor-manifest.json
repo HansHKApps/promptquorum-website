@@ -2835,7 +2835,7 @@
     "fetched_at": "2026-05-03T11:30:06.878Z"
   },
   {
-    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools-2026",
+    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools",
     "sha": "9c13d6c6a35769bccfe0bcdffb2f378afa89af0b390a9d0981a27e3e5ca27550",
     "tier": 1,
     "http_status": 200,
@@ -2844,7 +2844,7 @@
     "fetched_at": "2026-05-03T11:30:06.958Z"
   },
   {
-    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools-2026?lang=de",
+    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools?lang=de",
     "sha": "0562f8da238aace6d0524f63dbffe828785814af0462d4c3f5ba5856ab95e606",
     "tier": 1,
     "http_status": 200,
@@ -2853,7 +2853,7 @@
     "fetched_at": "2026-05-03T11:30:07.062Z"
   },
   {
-    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools-2026?lang=fr",
+    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools?lang=fr",
     "sha": "cbdb558f72bd23160d80b0d76bb26005de242f2c591e795596b73924ca758d92",
     "tier": 1,
     "http_status": 200,
@@ -2862,7 +2862,7 @@
     "fetched_at": "2026-05-03T11:30:07.252Z"
   },
   {
-    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools-2026?lang=ja",
+    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools?lang=ja",
     "sha": "df76a2609fbf0bd73bc2797780d5fde89c8a44a452940a275207ef777eec4cae",
     "tier": 1,
     "http_status": 200,
@@ -2871,7 +2871,7 @@
     "fetched_at": "2026-05-03T11:30:07.273Z"
   },
   {
-    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools-2026?lang=zh",
+    "url": "https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-tools?lang=zh",
     "sha": "435aa9406033eb191915c02b5e428357d92c5dcc3fd84ffc0353e6dcac4b5918",
     "tier": 1,
     "http_status": 200,
@@ -5805,7 +5805,7 @@
     "fetched_at": "2026-05-03T11:30:33.305Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/best-local-llms-2026",
+    "url": "https://www.promptquorum.com/local-llms/best-local-llms",
     "sha": "39852dcf7bd53ea0c42a344919ae46a0bc57029013b64a33e96ddc75eefdcaec",
     "tier": 2,
     "http_status": 200,
@@ -5814,7 +5814,7 @@
     "fetched_at": "2026-05-03T11:30:33.349Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/best-local-llms-2026?lang=de",
+    "url": "https://www.promptquorum.com/local-llms/best-local-llms?lang=de",
     "sha": "39e800dc825e11e9deaa70c6dde7ab6c0e6fa254316c6485fe07ac16951aedfb",
     "tier": 2,
     "http_status": 200,
@@ -5823,7 +5823,7 @@
     "fetched_at": "2026-05-03T11:30:33.489Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/best-local-llms-2026?lang=fr",
+    "url": "https://www.promptquorum.com/local-llms/best-local-llms?lang=fr",
     "sha": "4236141a9af6e60397647cbe9170fef83c8ec0443dbe6600bfb6e37eebd72138",
     "tier": 2,
     "http_status": 200,
@@ -5832,7 +5832,7 @@
     "fetched_at": "2026-05-03T11:30:33.577Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/best-local-llms-2026?lang=ja",
+    "url": "https://www.promptquorum.com/local-llms/best-local-llms?lang=ja",
     "sha": "b45f1a1860a83cf69ebdd977ec2f44346879096dae546934edd378c789a69946",
     "tier": 2,
     "http_status": 200,
@@ -5841,7 +5841,7 @@
     "fetched_at": "2026-05-03T11:30:33.714Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/best-local-llms-2026?lang=zh",
+    "url": "https://www.promptquorum.com/local-llms/best-local-llms?lang=zh",
     "sha": "1c83e4a60fc91444fe7f8db594468fe70f83df041ca45b234ca6a4fb007c4871",
     "tier": 2,
     "http_status": 200,
@@ -6255,7 +6255,7 @@
     "fetched_at": "2026-05-03T11:30:37.447Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates-2026",
+    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates",
     "sha": "a4833ec92fc8137799c3e051129ba41fe47cfd4b66316d8bed3caac1ee0970db",
     "tier": 2,
     "http_status": 200,
@@ -6264,7 +6264,7 @@
     "fetched_at": "2026-05-03T11:30:37.448Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates-2026?lang=de",
+    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates?lang=de",
     "sha": "e4cbb276a69256095963012f1b0c3ba9a76c78b9e41960cd1b2c2c0acb43c5ae",
     "tier": 2,
     "http_status": 200,
@@ -6273,7 +6273,7 @@
     "fetched_at": "2026-05-03T11:30:37.448Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates-2026?lang=fr",
+    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates?lang=fr",
     "sha": "37ea5c97ef6f108b1056bd652dc0dfce34e0ade02360dfb0261a44dd67f1864a",
     "tier": 2,
     "http_status": 200,
@@ -6282,7 +6282,7 @@
     "fetched_at": "2026-05-03T11:30:37.546Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates-2026?lang=ja",
+    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates?lang=ja",
     "sha": "04a91a761bfd05c112af8228300e997a3e8090551b7945f7ca61b4ed6dac0111",
     "tier": 2,
     "http_status": 200,
@@ -6291,7 +6291,7 @@
     "fetched_at": "2026-05-03T11:30:38.190Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates-2026?lang=zh",
+    "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates?lang=zh",
     "sha": "6f1173d83f727e8b6d454a99ce7605fd457d44f1512a3fa6c8c72b2bf7df9bdd",
     "tier": 2,
     "http_status": 200,
@@ -7200,7 +7200,7 @@
     "fetched_at": "2026-05-03T11:30:45.587Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-rag-2026",
+    "url": "https://www.promptquorum.com/local-llms/local-rag",
     "sha": "073eb8341637b0e11ac5c75c914f781be2b5aaeeace21d2f15037f42dfed41c5",
     "tier": 2,
     "http_status": 200,
@@ -7209,7 +7209,7 @@
     "fetched_at": "2026-05-03T11:30:45.716Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-rag-2026?lang=de",
+    "url": "https://www.promptquorum.com/local-llms/local-rag?lang=de",
     "sha": "d6145dfaca0c246798bf3f4fb79551b3aff84b6d0c9f0820b2d5b001ebf18c28",
     "tier": 2,
     "http_status": 200,
@@ -7218,7 +7218,7 @@
     "fetched_at": "2026-05-03T11:30:45.743Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-rag-2026?lang=fr",
+    "url": "https://www.promptquorum.com/local-llms/local-rag?lang=fr",
     "sha": "bb68ff566182160227185f45b7705d6d53ad1600ae293800857b5322637a0d0d",
     "tier": 2,
     "http_status": 200,
@@ -7227,7 +7227,7 @@
     "fetched_at": "2026-05-03T11:30:45.878Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-rag-2026?lang=ja",
+    "url": "https://www.promptquorum.com/local-llms/local-rag?lang=ja",
     "sha": "35b266e938bdabf239ac5352852f9d2f2b69b4cef7c53ab982c0e5fb7bcaf425",
     "tier": 2,
     "http_status": 200,
@@ -7236,7 +7236,7 @@
     "fetched_at": "2026-05-03T11:30:45.934Z"
   },
   {
-    "url": "https://www.promptquorum.com/local-llms/local-rag-2026?lang=zh",
+    "url": "https://www.promptquorum.com/local-llms/local-rag?lang=zh",
     "sha": "357bae16fa152628107033b825876941f8d7482f00ba908be89bfe24b7dfd80a",
     "tier": 2,
     "http_status": 200,

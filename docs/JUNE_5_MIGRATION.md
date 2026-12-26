@@ -19,13 +19,13 @@ On **May 8, 2026**, the Power Local LLM cluster was published with 16 articles +
 
 ```typescript
 // EN block (correct for EN links)
-'/power-local-llm/local-llm-with-obsidian-2026'
+'/power-local-llm/local-llm-with-obsidian'
 
 // DE/FR/JA/ZH blocks (old pattern — triggers 301 redirect)
-'/power-local-llm/local-llm-with-obsidian-2026?lang=de'
-'/power-local-llm/local-llm-with-obsidian-2026?lang=fr'
-'/power-local-llm/local-llm-with-obsidian-2026?lang=ja'
-'/power-local-llm/local-llm-with-obsidian-2026?lang=zh'
+'/power-local-llm/local-llm-with-obsidian?lang=de'
+'/power-local-llm/local-llm-with-obsidian?lang=fr'
+'/power-local-llm/local-llm-with-obsidian?lang=ja'
+'/power-local-llm/local-llm-with-obsidian?lang=zh'
 ```
 
 **Why this wasn't fixed immediately:** Retroactively fixing link patterns in 17 translated files would require re-doing translations in June when ALL clusters migrate. Fixing twice = waste.

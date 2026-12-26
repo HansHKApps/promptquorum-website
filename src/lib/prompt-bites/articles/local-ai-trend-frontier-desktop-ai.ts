@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "Who Does Frontier-Class Desktop Compute Actually Matter For?",
         content: [
           "**This hardware tier matters for power users and small teams doing serious local AI work, not the average hobbyist running a chat assistant.** The relevant buyer already hits a hard capacity wall on a high-end gaming GPU - needing to load a 100B+ parameter open-weight model, fine-tune on private data, or run several large models side by side for research or product development.",
-          "For context on what actually fits inside a single-GPU workstation today and where that ceiling sits, see PromptQuorum's [local LLM workstation build guide](/local-llms/local-llm-workstation-build), [best workstation builds for local AI](/power-local-llm/best-workstation-build-local-ai-2026), and [local AI workstation buying guide](/power-local-llm/local-ai-workstation-build-guide) — all three cover the conventional gaming-GPU tier this new category sits above.",
+          "For context on what actually fits inside a single-GPU workstation today and where that ceiling sits, see PromptQuorum's [local LLM workstation build guide](/local-llms/local-llm-workstation-build), [best workstation builds for local AI](/power-local-llm/best-workstation-build-local-ai), and [local AI workstation buying guide](/power-local-llm/local-ai-workstation-build-guide) — all three cover the conventional gaming-GPU tier this new category sits above.",
         ],
         items: [
           "**Best for:** independent researchers and small AI teams running local fine-tuning or evaluation on open-weight models too large for a single gaming GPU.",
@@ -154,7 +154,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "How Does This Fit Between a Gaming GPU and a Server Rack?",
         content: [
           "**Treat this desktop tier as a distinct middle rung, not a replacement for either end of the spectrum.** A single high-end gaming GPU remains the cheapest entry point for models up to roughly 30B parameters. A multi-GPU server rack remains the right choice for production inference serving many users. The unified-memory desktop sits between them: one machine with 128 GB to 512 GB of addressable memory, at a price that rose in 2026.",
-          "Even at 512 GB, the largest open-weight frontier models do not fit a single desktop unit - see PromptQuorum's [analysis of frontier-scale open-weight models](/local-llms/glm-5-2-open-weights-frontier-2026), which covers GLM-5.2, the predecessor of GLM-5.3, for why that gap persists.",
+          "Even at 512 GB, the largest open-weight frontier models do not fit a single desktop unit - see PromptQuorum's [analysis of frontier-scale open-weight models](/local-llms/glm-5-2-open-weights-frontier), which covers GLM-5.2, the predecessor of GLM-5.3, for why that gap persists.",
         ],
         columns: ["Tier", "Best For", "Typical Cost Tier"],
         rows: [
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "Für wen ist Desktop-Rechenleistung auf Höchstleistungsniveau wirklich relevant?",
         content: [
           "**Diese Hardware-Stufe ist für Power-User und kleine Teams mit ernsthafter lokaler KI-Arbeit relevant, nicht für den durchschnittlichen Hobbyisten mit einem Chat-Assistenten.** Die relevante Zielgruppe stößt bereits an eine harte Kapazitätsgrenze bei einer High-End-Gaming-GPU – sie muss ein offenes Modell mit über 100 Mrd. Parametern laden, mit privaten Daten fine-tunen oder mehrere große Modelle parallel für Forschung oder Produktentwicklung betreiben.",
-          'Was heute tatsächlich in eine Single-GPU-Workstation passt und wo diese Grenze liegt, zeigen der [PromptQuorum-Leitfaden zum lokalen LLM-Workstation-Build](/de/local-llms/local-llm-workstation-build), der [Leitfaden zu den besten Workstation-Builds für lokale KI](/de/power-local-llm/best-workstation-build-local-ai-2026) und der [Kaufratgeber für lokale KI-Workstations](/de/power-local-llm/local-ai-workstation-build-guide) — alle drei behandeln die gewöhnliche Gaming-GPU-Stufe, über der diese neue Kategorie angesiedelt ist.',
+          'Was heute tatsächlich in eine Single-GPU-Workstation passt und wo diese Grenze liegt, zeigen der [PromptQuorum-Leitfaden zum lokalen LLM-Workstation-Build](/de/local-llms/local-llm-workstation-build), der [Leitfaden zu den besten Workstation-Builds für lokale KI](/de/power-local-llm/best-workstation-build-local-ai) und der [Kaufratgeber für lokale KI-Workstations](/de/power-local-llm/local-ai-workstation-build-guide) — alle drei behandeln die gewöhnliche Gaming-GPU-Stufe, über der diese neue Kategorie angesiedelt ist.',
         ],
         items: [
           "**Am besten geeignet für:** unabhängige Forschende und kleine KI-Teams, die lokales Fine-Tuning oder Evaluierung mit offenen Modellen durchführen, die für eine einzelne Gaming-GPU zu groß sind.",
@@ -374,7 +374,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "Wie fügt sich das zwischen Gaming-GPU und Server-Rack ein?",
         content: [
           "**Betrachten Sie diese Desktop-Stufe als eigenständige Zwischenstufe, nicht als Ersatz für eines der beiden Enden des Spektrums.** Eine einzelne High-End-Gaming-GPU bleibt der günstigste Einstieg für Modelle bis etwa 30 Mrd. Parameter. Ein Multi-GPU-Server-Rack bleibt die richtige Wahl für Produktions-Inferenz mit vielen Nutzern. Der Desktop mit Unified Memory liegt dazwischen: eine Maschine mit 128 bis 512 GB adressierbarem Speicher, zu einem Preis, der 2026 gestiegen ist.",
-          "Selbst mit 512 GB passen die größten offenen Frontier-Modelle nicht auf eine einzelne Desktop-Einheit – siehe die [Analyse offener Modelle auf Höchstleistungsniveau von PromptQuorum](/de/local-llms/glm-5-2-open-weights-frontier-2026), die GLM-5.2, den Vorgänger von GLM-5.3, behandelt und erklärt, warum diese Lücke bestehen bleibt.",
+          "Selbst mit 512 GB passen die größten offenen Frontier-Modelle nicht auf eine einzelne Desktop-Einheit – siehe die [Analyse offener Modelle auf Höchstleistungsniveau von PromptQuorum](/de/local-llms/glm-5-2-open-weights-frontier), die GLM-5.2, den Vorgänger von GLM-5.3, behandelt und erklärt, warum diese Lücke bestehen bleibt.",
         ],
         columns: ["Stufe", "Am besten geeignet für", "Typische Kostenklasse"],
         rows: [
@@ -579,7 +579,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "Pour qui la puissance de calcul de pointe sur le bureau compte-t-elle vraiment ?",
         content: [
           "**Ce niveau de matériel concerne les utilisateurs avancés et les petites équipes qui font un vrai travail d'IA en local, pas l'amateur moyen qui utilise un assistant de chat.** L'acheteur concerné se heurte déjà à un mur de capacité sur un GPU gaming haut de gamme : il doit charger un modèle ouvert de plus de 100 Md de paramètres, affiner sur des données privées ou faire tourner plusieurs gros modèles côte à côte pour la recherche ou le développement de produits.",
-          "Pour savoir ce qui tient réellement aujourd'hui dans une station de travail à GPU unique et où se situe ce plafond, consultez le [guide de construction de station de travail LLM locale](/fr/local-llms/local-llm-workstation-build), le [guide des meilleures configurations de station de travail pour l'IA locale](/fr/power-local-llm/best-workstation-build-local-ai-2026) et le [guide d'achat de station de travail IA locale](/fr/power-local-llm/local-ai-workstation-build-guide) — les trois couvrent la catégorie GPU grand public classique au-dessus de laquelle se situe cette nouvelle catégorie.",
+          "Pour savoir ce qui tient réellement aujourd'hui dans une station de travail à GPU unique et où se situe ce plafond, consultez le [guide de construction de station de travail LLM locale](/fr/local-llms/local-llm-workstation-build), le [guide des meilleures configurations de station de travail pour l'IA locale](/fr/power-local-llm/best-workstation-build-local-ai) et le [guide d'achat de station de travail IA locale](/fr/power-local-llm/local-ai-workstation-build-guide) — les trois couvrent la catégorie GPU grand public classique au-dessus de laquelle se situe cette nouvelle catégorie.",
         ],
         items: [
           "**Idéal pour :** les chercheurs indépendants et petites équipes IA qui font de l'affinage ou de l'évaluation locale de modèles ouverts trop grands pour un seul GPU gaming.",
@@ -594,7 +594,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "Comment cela s'insère-t-il entre un GPU gaming et un rack de serveurs ?",
         content: [
           "**Considérez ce niveau de bureau comme un échelon intermédiaire distinct, et non comme un remplacement de l'une ou l'autre extrémité.** Un seul GPU gaming haut de gamme reste le point d'entrée le moins cher pour des modèles allant jusqu'à environ 30 Md de paramètres. Un rack de serveurs multi-GPU reste le bon choix pour l'inférence de production au service de nombreux utilisateurs. Le bureau à mémoire unifiée se place entre les deux : une machine avec 128 à 512 Go de mémoire adressable, à un prix qui a monté en 2026.",
-          "Même à 512 Go, les plus grands modèles ouverts de pointe ne tiennent pas sur une seule machine de bureau - voir l'[analyse des modèles ouverts de pointe de PromptQuorum](/fr/local-llms/glm-5-2-open-weights-frontier-2026), qui traite de GLM-5.2, prédécesseur de GLM-5.3, pour comprendre pourquoi cet écart persiste.",
+          "Même à 512 Go, les plus grands modèles ouverts de pointe ne tiennent pas sur une seule machine de bureau - voir l'[analyse des modèles ouverts de pointe de PromptQuorum](/fr/local-llms/glm-5-2-open-weights-frontier), qui traite de GLM-5.2, prédécesseur de GLM-5.3, pour comprendre pourquoi cet écart persiste.",
         ],
         columns: ["Niveau", "Idéal pour", "Niveau de coût typique"],
         rows: [
@@ -799,7 +799,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "フロンティア級のデスクトップ計算能力は、実際に誰にとって重要ですか?",
         content: [
           "**このハードウェア層が重要なのは、本格的なローカルAI作業を行うパワーユーザーと小規模チームであり、チャットアシスタントを使う一般的な愛好家ではありません。**対象となる購入者は、高性能ゲーミングGPUですでに容量の壁にぶつかっています。1000億パラメータ超のオープンウェイトモデルを読み込む、プライベートデータでファインチューニングする、研究や製品開発のために複数の大型モデルを並行して動かす、といったケースです。",
-          '今日、単一GPUのワークステーションに実際に何が収まり、その上限がどこにあるかについては、[ローカルLLMワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)、[ローカルAI向け最適ワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026)、[ローカルAIワークステーション購入ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)をご覧ください——いずれも、この新しいカテゴリーが上回る通常のゲーミングGPU階層を扱っています。',
+          '今日、単一GPUのワークステーションに実際に何が収まり、その上限がどこにあるかについては、[ローカルLLMワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)、[ローカルAI向け最適ワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai)、[ローカルAIワークステーション購入ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)をご覧ください——いずれも、この新しいカテゴリーが上回る通常のゲーミングGPU階層を扱っています。',
         ],
         items: [
           "**向いている人:**ゲーミングGPU1枚には大きすぎるオープンウェイトモデルで、ローカルのファインチューニングや評価を行う独立研究者や小規模AIチーム。",
@@ -814,7 +814,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "ゲーミングGPUとサーバーラックの間で、これはどう位置づけられますか?",
         content: [
           "**このデスクトップ層は、スペクトルの両端のどちらかを置き換えるものではなく、独立した中間の段として捉えてください。**高性能ゲーミングGPU1枚は、約300億パラメータまでのモデルを動かす最も安価な入口です。マルチGPUサーバーラックは、多数のユーザーに対応する本番推論に適した選択肢です。ユニファイドメモリのデスクトップはその中間にあり、128〜512 GBのアドレス可能なメモリを持つ1台のマシンですが、価格は2026年に上昇しました。",
-          "512 GBであっても、最大級のオープンウェイト・フロンティアモデルは1台のデスクトップに収まりません。その差が続く理由については、GLM-5.3の前世代であるGLM-5.2を扱った[フロンティア級オープンウェイトモデルの分析](/ja/local-llms/glm-5-2-open-weights-frontier-2026)をご覧ください。",
+          "512 GBであっても、最大級のオープンウェイト・フロンティアモデルは1台のデスクトップに収まりません。その差が続く理由については、GLM-5.3の前世代であるGLM-5.2を扱った[フロンティア級オープンウェイトモデルの分析](/ja/local-llms/glm-5-2-open-weights-frontier)をご覧ください。",
         ],
         columns: ["層", "最適な用途", "一般的なコスト帯"],
         rows: [
@@ -1019,7 +1019,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "前沿级桌面算力对谁真正重要?",
         content: [
           "**这一硬件级别适合认真做本地AI工作的高级用户和小团队,而不是只用聊天助手的普通爱好者。**目标买家已在高端游戏显卡上遇到容量瓶颈:需要加载1000亿参数以上的开放权重模型、用私有数据微调,或为研究和产品开发并行运行多个大型模型。",
-          '关于当前单GPU工作站实际能容纳什么、以及这一上限在哪里,请参阅 PromptQuorum 的[本地LLM工作站搭建指南](/zh/local-llms/local-llm-workstation-build)、[本地AI最佳工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)和[本地AI工作站购买指南](/zh/power-local-llm/local-ai-workstation-build-guide)——这三篇都涵盖了这一新品类之上所处的普通游戏GPU层级。',
+          '关于当前单GPU工作站实际能容纳什么、以及这一上限在哪里,请参阅 PromptQuorum 的[本地LLM工作站搭建指南](/zh/local-llms/local-llm-workstation-build)、[本地AI最佳工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai)和[本地AI工作站购买指南](/zh/power-local-llm/local-ai-workstation-build-guide)——这三篇都涵盖了这一新品类之上所处的普通游戏GPU层级。',
         ],
         items: [
           "**最适合:**在单张游戏显卡装不下的开放权重模型上做本地微调或评测的独立研究者和小型AI团队。",
@@ -1034,7 +1034,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "它在游戏显卡与服务器机架之间处于什么位置?",
         content: [
           "**请把这一桌面级别视为独立的中间一档,而不是两端中任何一端的替代品。**单张高端游戏显卡仍是运行约300亿参数以内模型最便宜的入门方案;多GPU服务器机架仍是为大量用户提供生产推理的正确选择。统一内存桌面设备介于两者之间:仍是一台机器,拥有128至512 GB可寻址内存,但2026年价格已上涨。",
-          "即使有512 GB,最大的开放权重前沿模型也装不进一台桌面设备——请参阅[PromptQuorum 对前沿规模开放权重模型的分析](/zh/local-llms/glm-5-2-open-weights-frontier-2026),该文涵盖 GLM-5.3 的前代 GLM-5.2,解释了这一差距为何持续存在。",
+          "即使有512 GB,最大的开放权重前沿模型也装不进一台桌面设备——请参阅[PromptQuorum 对前沿规模开放权重模型的分析](/zh/local-llms/glm-5-2-open-weights-frontier),该文涵盖 GLM-5.3 的前代 GLM-5.2,解释了这一差距为何持续存在。",
         ],
         columns: ["级别", "最适合", "典型成本档位"],
         rows: [
@@ -1239,7 +1239,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "¿Para quién importa de verdad la potencia de cálculo de vanguardia en el escritorio?",
         content: [
           "**Este nivel de hardware importa a usuarios avanzados y equipos pequeños que hacen trabajo serio de IA local, no al aficionado medio que usa un asistente de chat.** El comprador relevante ya choca con un muro de capacidad en una GPU gaming de gama alta: necesita cargar un modelo abierto de más de 100 mil millones de parámetros, ajustar con datos privados o ejecutar varios modelos grandes en paralelo para investigación o desarrollo de producto.",
-          'Para saber qué cabe realmente hoy en una estación de trabajo de una sola GPU y dónde se encuentra ese límite, consulta la [guía de construcción de estación de trabajo LLM local](/es/local-llms/local-llm-workstation-build), la [guía de las mejores estaciones de trabajo para IA local](/es/power-local-llm/best-workstation-build-local-ai-2026) y la [guía de compra de estación de trabajo de IA local](/es/power-local-llm/local-ai-workstation-build-guide) — las tres cubren el nivel convencional de GPU para videojuegos sobre el cual se sitúa esta nueva categoría.',
+          'Para saber qué cabe realmente hoy en una estación de trabajo de una sola GPU y dónde se encuentra ese límite, consulta la [guía de construcción de estación de trabajo LLM local](/es/local-llms/local-llm-workstation-build), la [guía de las mejores estaciones de trabajo para IA local](/es/power-local-llm/best-workstation-build-local-ai) y la [guía de compra de estación de trabajo de IA local](/es/power-local-llm/local-ai-workstation-build-guide) — las tres cubren el nivel convencional de GPU para videojuegos sobre el cual se sitúa esta nueva categoría.',
         ],
         items: [
           "**Ideal para:** investigadores independientes y equipos pequeños de IA que hacen ajuste fino o evaluación local de modelos abiertos demasiado grandes para una sola GPU gaming.",
@@ -1254,7 +1254,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "¿Cómo encaja esto entre una GPU gaming y un rack de servidores?",
         content: [
           "**Considera este nivel de escritorio como un peldaño intermedio propio, no como un sustituto de ninguno de los extremos.** Una sola GPU gaming de gama alta sigue siendo la entrada más barata para modelos de hasta unos 30 mil millones de parámetros. Un rack de servidores multi-GPU sigue siendo la opción correcta para inferencia en producción con muchos usuarios. El escritorio de memoria unificada queda en medio: una sola máquina con 128 a 512 GB de memoria direccionable, a un precio que subió en 2026.",
-          "Incluso con 512 GB, los mayores modelos abiertos de vanguardia no caben en un solo escritorio; consulta el [análisis de PromptQuorum sobre modelos abiertos de escala de vanguardia](/es/local-llms/glm-5-2-open-weights-frontier-2026), que trata GLM-5.2, el predecesor de GLM-5.3, para entender por qué persiste esa brecha.",
+          "Incluso con 512 GB, los mayores modelos abiertos de vanguardia no caben en un solo escritorio; consulta el [análisis de PromptQuorum sobre modelos abiertos de escala de vanguardia](/es/local-llms/glm-5-2-open-weights-frontier), que trata GLM-5.2, el predecesor de GLM-5.3, para entender por qué persiste esa brecha.",
         ],
         columns: ["Nivel", "Ideal para", "Nivel de coste típico"],
         rows: [
@@ -1459,7 +1459,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "Para quem a computação de ponta no desktop realmente importa?",
         content: [
           "**Este nível de hardware importa para usuários avançados e equipes pequenas que fazem trabalho sério de IA local, não para o entusiasta comum que usa um assistente de chat.** O comprador relevante já bate em um limite rígido de capacidade em uma placa de vídeo gamer de ponta: precisa carregar um modelo aberto com mais de 100 bilhões de parâmetros, fazer ajuste fino com dados privados ou rodar vários modelos grandes lado a lado para pesquisa ou desenvolvimento de produto.",
-          'Para saber o que realmente cabe hoje em uma estação de trabalho de GPU única e onde fica esse teto, veja o [guia de montagem de estação de trabalho para LLM local](/pt/local-llms/local-llm-workstation-build), o [guia das melhores montagens de estação de trabalho para IA local](/pt/power-local-llm/best-workstation-build-local-ai-2026) e o [guia de compra de estação de trabalho de IA local](/pt/power-local-llm/local-ai-workstation-build-guide) — os três cobrem o nível convencional de GPU de jogos acima do qual essa nova categoria se posiciona.',
+          'Para saber o que realmente cabe hoje em uma estação de trabalho de GPU única e onde fica esse teto, veja o [guia de montagem de estação de trabalho para LLM local](/pt/local-llms/local-llm-workstation-build), o [guia das melhores montagens de estação de trabalho para IA local](/pt/power-local-llm/best-workstation-build-local-ai) e o [guia de compra de estação de trabalho de IA local](/pt/power-local-llm/local-ai-workstation-build-guide) — os três cobrem o nível convencional de GPU de jogos acima do qual essa nova categoria se posiciona.',
         ],
         items: [
           "**Ideal para:** pesquisadores independentes e equipes pequenas de IA que fazem ajuste fino ou avaliação local de modelos abertos grandes demais para uma única placa de vídeo gamer.",
@@ -1474,7 +1474,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "Como isso se encaixa entre uma placa de vídeo gamer e um rack de servidores?",
         content: [
           "**Trate este nível de desktop como um degrau intermediário distinto, e não como substituto de nenhuma das pontas.** Uma única placa de vídeo gamer de ponta continua sendo a entrada mais barata para modelos de até cerca de 30 bilhões de parâmetros. Um rack de servidores multi-GPU continua sendo a escolha certa para inferência em produção atendendo muitos usuários. O desktop de memória unificada fica no meio: uma máquina só, com 128 a 512 GB de memória endereçável, a um preço que subiu em 2026.",
-          "Mesmo com 512 GB, os maiores modelos abertos de ponta não cabem em um único desktop - veja a [análise da PromptQuorum sobre modelos abertos em escala de ponta](/pt/local-llms/glm-5-2-open-weights-frontier-2026), que trata do GLM-5.2, antecessor do GLM-5.3, e explica por que essa lacuna persiste.",
+          "Mesmo com 512 GB, os maiores modelos abertos de ponta não cabem em um único desktop - veja a [análise da PromptQuorum sobre modelos abertos em escala de ponta](/pt/local-llms/glm-5-2-open-weights-frontier), que trata do GLM-5.2, antecessor do GLM-5.3, e explica por que essa lacuna persiste.",
         ],
         columns: ["Nível", "Ideal para", "Faixa de custo típica"],
         rows: [
@@ -1680,7 +1680,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "لمن تهمّ القدرة الحاسوبية المتقدمة على سطح المكتب فعلاً؟",
         content: [
           "**تهمّ هذه الفئة من العتاد المستخدمين المتقدمين والفرق الصغيرة التي تعمل بجدية على الذكاء الاصطناعي المحلي، لا الهاوي العادي الذي يستخدم مساعد دردشة.** فالمشتري المعني يصطدم أصلاً بحد صارم للسعة على بطاقة ألعاب عالية الأداء: يحتاج إلى تحميل نموذج مفتوح يتجاوز 100 مليار معامل، أو الضبط الدقيق على بيانات خاصة، أو تشغيل عدة نماذج كبيرة جنباً إلى جنب للبحث أو تطوير المنتجات.",
-          'لمعرفة ما يناسب فعليًا محطة عمل بمعالج رسومات واحد اليوم وأين يقع هذا الحد، راجع [دليلنا لبناء محطة عمل نماذج لغوية محلية](/ar/local-llms/local-llm-workstation-build)، و[دليلنا لأفضل تصاميم محطات العمل للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-workstation-build-local-ai-2026)، و[دليل شراء محطة عمل الذكاء الاصطناعي المحلي](/ar/power-local-llm/local-ai-workstation-build-guide) — تغطي الثلاثة جميعًا مستوى معالج رسومات الألعاب التقليدي الذي تقع هذه الفئة الجديدة فوقه.',
+          'لمعرفة ما يناسب فعليًا محطة عمل بمعالج رسومات واحد اليوم وأين يقع هذا الحد، راجع [دليلنا لبناء محطة عمل نماذج لغوية محلية](/ar/local-llms/local-llm-workstation-build)، و[دليلنا لأفضل تصاميم محطات العمل للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-workstation-build-local-ai)، و[دليل شراء محطة عمل الذكاء الاصطناعي المحلي](/ar/power-local-llm/local-ai-workstation-build-guide) — تغطي الثلاثة جميعًا مستوى معالج رسومات الألعاب التقليدي الذي تقع هذه الفئة الجديدة فوقه.',
         ],
         items: [
           "**الأنسب لـ:** الباحثين المستقلين وفرق الذكاء الاصطناعي الصغيرة التي تجري ضبطاً دقيقاً أو تقييماً محلياً لنماذج مفتوحة أكبر من أن تتسع في بطاقة ألعاب واحدة.",
@@ -1695,7 +1695,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "أين تقع هذه الفئة بين بطاقة الألعاب ورف الخوادم؟",
         content: [
           "**اعتبر هذه الفئة المكتبية درجة وسطى مستقلة، لا بديلاً لأي من طرفي الطيف.** تظل بطاقة ألعاب واحدة عالية الأداء أرخص مدخل للنماذج حتى نحو 30 مليار معامل. ويظل رف الخوادم متعدد وحدات GPU الخيار الصحيح للاستدلال في الإنتاج لخدمة مستخدمين كثيرين. وتقع المحطة المكتبية بذاكرة موحدة بينهما: جهاز واحد بذاكرة قابلة للعنونة من 128 إلى 512 GB، بسعر ارتفع في 2026.",
-          "حتى مع 512 GB، لا تتسع أكبر النماذج المفتوحة المتقدمة في جهاز مكتبي واحد - راجع [تحليلنا للنماذج المفتوحة بالحجم المتقدم](/ar/local-llms/glm-5-2-open-weights-frontier-2026) الذي يتناول GLM-5.2، سلف GLM-5.3، لمعرفة سبب استمرار هذه الفجوة.",
+          "حتى مع 512 GB، لا تتسع أكبر النماذج المفتوحة المتقدمة في جهاز مكتبي واحد - راجع [تحليلنا للنماذج المفتوحة بالحجم المتقدم](/ar/local-llms/glm-5-2-open-weights-frontier) الذي يتناول GLM-5.2، سلف GLM-5.3، لمعرفة سبب استمرار هذه الفجوة.",
         ],
         columns: ["الفئة", "الأنسب لـ", "فئة التكلفة النموذجية"],
         rows: [
@@ -1900,7 +1900,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "프론티어급 데스크톱 컴퓨팅은 실제로 누구에게 중요합니까?",
         content: [
           "**이 하드웨어 계층은 본격적인 로컬 AI 작업을 하는 파워 유저와 소규모 팀에게 중요하며, 채팅 어시스턴트를 쓰는 평범한 애호가에게는 해당하지 않습니다.** 해당 구매자는 이미 고성능 게이밍 GPU에서 용량의 벽에 부딪힙니다. 1,000억 파라미터 이상의 오픈 웨이트 모델을 불러오거나, 비공개 데이터로 파인튜닝하거나, 연구와 제품 개발을 위해 여러 대형 모델을 동시에 실행해야 하기 때문입니다.",
-          '오늘날 단일 GPU 워크스테이션에 실제로 무엇이 들어맞고 그 한계가 어디에 있는지는 [로컬 LLM 워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build), [로컬 AI를 위한 최적 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026), [로컬 AI 워크스테이션 구매 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참고하세요 — 세 문서 모두 이 새로운 카테고리가 위치하는 상위 지점인 일반 게이밍 GPU 계층을 다룹니다.',
+          '오늘날 단일 GPU 워크스테이션에 실제로 무엇이 들어맞고 그 한계가 어디에 있는지는 [로컬 LLM 워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build), [로컬 AI를 위한 최적 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai), [로컬 AI 워크스테이션 구매 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참고하세요 — 세 문서 모두 이 새로운 카테고리가 위치하는 상위 지점인 일반 게이밍 GPU 계층을 다룹니다.',
         ],
         items: [
           "**적합한 경우:** 게이밍 GPU 한 장에는 너무 큰 오픈 웨이트 모델로 로컬 파인튜닝이나 평가를 수행하는 독립 연구자와 소규모 AI 팀.",
@@ -1915,7 +1915,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: "게이밍 GPU와 서버 랙 사이에서 이 계층은 어디에 위치합니까?",
         content: [
           "**이 데스크톱 계층은 양 끝 중 어느 쪽의 대체재가 아니라 별도의 중간 단계로 보십시오.** 고성능 게이밍 GPU 한 장은 약 300억 파라미터까지의 모델을 위한 가장 저렴한 진입점으로 남습니다. 멀티 GPU 서버 랙은 다수의 사용자를 위한 프로덕션 추론에 적합한 선택으로 남습니다. 통합 메모리 데스크톱은 그 사이에 있습니다. 128~512 GB의 주소 지정 가능한 메모리를 가진 한 대의 기기이며, 가격은 2026년에 올랐습니다.",
-          "512 GB에서도 가장 큰 오픈 웨이트 프론티어 모델은 데스크톱 한 대에 들어가지 않습니다. 이 격차가 지속되는 이유는 GLM-5.3의 이전 버전인 GLM-5.2를 다룬 [프론티어 규모 오픈 웨이트 모델 분석](/ko/local-llms/glm-5-2-open-weights-frontier-2026)을 참고하십시오.",
+          "512 GB에서도 가장 큰 오픈 웨이트 프론티어 모델은 데스크톱 한 대에 들어가지 않습니다. 이 격차가 지속되는 이유는 GLM-5.3의 이전 버전인 GLM-5.2를 다룬 [프론티어 규모 오픈 웨이트 모델 분석](/ko/local-llms/glm-5-2-open-weights-frontier)을 참고하십시오.",
         ],
         columns: ["계층", "적합한 용도", "일반적인 비용대"],
         rows: [

@@ -361,8 +361,8 @@
 - 이를 다룬 자료는 찾지 못했습니다. 같은 계통·안전 문제가 적용되고 이를 처리해 줄 지정 시공업체도 없으므로, 한전과 아파트 관리사무소에 먼저 규정을 확인하시기 바랍니다.
 - 기후에너지환경부는 2026년 1월부터 가정용 베란다 태양광 패널(1 kW 이하) 설치 시 1회당 1만 원 지급을 발표했습니다. 현재도 적용되는지 확인하시기 바랍니다.
 - [베란다 태양광은 합법일까? 국가별 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 한국을 다른 나라와 비교
-- [일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status-2027) — 규제 상황이 다른 인접 시장
-- [중국의 베란다 태양광](/ko/balcony-solar/balcony-solar-china-2027) — 최대 태양광 제조 시장과 그 베란다 규정
+- [일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status) — 규제 상황이 다른 인접 시장
+- [중국의 베란다 태양광](/ko/balcony-solar/balcony-solar-china) — 최대 태양광 제조 시장과 그 베란다 규정
 - [베란다 태양광 설치 가이드](/ko/balcony-solar/balcony-solar-mounting-guide) — 난간, 벽, 바닥 방식과 풍하중
 - [베란다 태양광을 전력망 운영사에 등록하는 방법](/ko/balcony-solar/how-to-register-balcony-solar) — 다른 나라의 등록 절차
 - 베란다 태양광 보조금 2026: 국가 지원, 지자체 신청, 관리 동의와 한전 규정

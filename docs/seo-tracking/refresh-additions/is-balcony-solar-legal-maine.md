@@ -35,7 +35,7 @@
 - The Law Accepts Three Certification Routes; Product Reports Differ
 - <strong>The chaptered text defines an eligible system by three alternatives: listed or certified under UL 3700 and other applicable UL standards or the National Electrical Code for plug-in systems; listed or certified under a comparable standard from a nationally recognized testing laboratory; or co
 - UL Solutions announced its UL 3700-based testing and certification program on January 8, 2026 without naming certified products. On April 16, 2026, pv magazine USA reported that APsystems and CraftStrom said their products were available to Maine residents, and that EcoFlow planned to sell its STREA
-- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
+- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
 - Above 420 W, a Notice Goes to Your Utility Within 30 Days
 - <strong>Subsection 5 requires a customer with a system above 420 W to notify the utility in a form prescribed by the commission within 30 days of installation.</strong> The notice must include at least the service address, the inverter capacity and a statement of compliance, and the text says a util
 - Versant Power\'s balcony solar page, read on 23 December 2026, says the form is on the Maine Public Utilities Commission\'s Plug-In Solar page and can be emailed or mailed to Versant, which says it does not install, inspect or approve plug-in systems and may disconnect service if one creates a safet
@@ -58,7 +58,7 @@
 - PromptQuorum has no measurement. NRCM (April 9, 2026) cites the Maine Office of the Public Advocate for nearly 20 percent off an average household\'s electricity bill with a 1,200 W system; this is an advocacy group\'s report of an agency estimate, and actual savings depend on use and sunlight.
 - [Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview
 - [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares
-- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
+- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks
 - [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison
 - [Maine Legislature: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — bill history, signing on April 6, 2026, read 23 December 2026
 - [Maine Legislature: chaptered law, Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — full three-page text, read 23 December 2026
@@ -115,7 +115,7 @@
 - Das Gesetz lässt drei Zertifizierungswege zu; Produktberichte weichen ab
 - <strong>Der veröffentlichte Gesetzestext definiert ein zulässiges System über drei Alternativen: nach UL 3700 und weiteren einschlägigen UL-Normen oder dem National Electrical Code für Steckersysteme gelistet oder zertifiziert; nach einem vergleichbaren Standard eines national anerkannten Prüflabors
 - UL Solutions kündigte am 8. Januar 2026 sein auf UL 3700 basierendes Prüf- und Zertifizierungsprogramm an, ohne zertifizierte Produkte zu nennen. Am 16. April 2026 berichtete pv magazine USA, APsystems und CraftStrom hätten erklärt, ihre Produkte seien für Einwohner von Maine erhältlich, und EcoFlow
-- Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
+- Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
 - Über 420 W geht binnen 30 Tagen eine Meldung an den Versorger
 - <strong>Absatz 5 verlangt von Kunden mit einem System über 420 W, den Versorger binnen 30 Tagen nach der Installation in einem von der Commission vorgeschriebenen Formular zu informieren.</strong> Die Meldung muss mindestens Anschlussadresse, Wechselrichterleistung und eine Konformitätserklärung ent
 - Die Seite von Versant Power zu Balkonsolar, gelesen am 23. Dezember 2026, nennt das Formular auf der Seite „Plug-In Solar“ der Maine Public Utilities Commission; es kann per E-Mail oder Post an Versant gesendet werden. Versant gibt an, Steckersysteme weder zu installieren, zu prüfen noch zu genehmig
@@ -140,7 +140,7 @@
 - PromptQuorum hat nichts gemessen. NRCM (9. April 2026) nennt unter Berufung auf das Office of the Public Advocate von Maine fast 20 Prozent weniger Stromkosten für einen Durchschnittshaushalt mit einem 1.200-W-System; das ist die Wiedergabe einer Schätzung einer Behörde durch eine Interessengruppe, 
 - [Steckersolar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states) -- Überblick über alle Bundesstaaten
 - [Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah) -- Vergleich mit Utahs HB 340
-- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) -- Heimbatterie-Empfehlungen
+- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us) -- Heimbatterie-Empfehlungen
 - [EcoFlow vs. Anker vs. Zendure](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- Ökosystem-Vergleich
 - [Legislative von Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — Verlauf, Unterzeichnung am 6. April 2026, gelesen am 23. Dezember 2026
 - [Legislative von Maine: Gesetz Public Law 2025, Chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — vollständiger dreiseitiger Text, gelesen am 23. Dezember 2026
@@ -192,7 +192,7 @@
 - La loi admet trois voies de certification ; les informations sur les produits divergent
 - <strong>Le texte promulgué définit un système éligible par trois voies alternatives : listé ou certifié selon UL 3700 et d\'autres normes UL applicables ou le National Electrical Code pour les systèmes enfichables ; listé ou certifié selon une norme comparable d\'un laboratoire d\'essai reconnu au n
 - UL Solutions a annoncé le 8 janvier 2026 son programme d\'essais et de certification fondé sur UL 3700, sans nommer de produit certifié. Le 16 avril 2026, pv magazine USA a rapporté qu\'APsystems et CraftStrom disaient que leurs produits étaient disponibles pour les habitants du Maine, et qu\'EcoFlo
-- Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar"
+- Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar"
 - Au-delà de 420 W, une notification est due au fournisseur sous 30 jours
 - <strong>Le paragraphe 5 exige d\'un client dont le système dépasse 420 W qu\'il informe le fournisseur, dans un formulaire prescrit par la Commission, dans les 30 jours suivant l\'installation.</strong> La notification doit comporter au moins l\'adresse de service, la capacité de l\'onduleur et une 
 - La page de Versant Power sur le solaire de balcon, lue le 23 décembre 2026, indique que le formulaire se trouve sur la page « Plug-In Solar » de la Maine Public Utilities Commission et peut être envoyé par e-mail ou par courrier à Versant, qui déclare ne pas installer, inspecter ni approuver les sys
@@ -215,7 +215,7 @@
 - PromptQuorum n\'a rien mesuré. NRCM (9 avril 2026) cite le Office of the Public Advocate du Maine pour près de 20 % de moins sur la facture d\'électricité d\'un ménage moyen avec un système de 1 200 W ; il s\'agit du compte rendu, par un groupe de défense, d\'une estimation d\'un organisme public, e
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states) -- aperçu État par État
 - [Le solaire de balcon est-il légal dans l\'Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah) -- comparaison avec la loi HB 340 de l\'Utah
-- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) -- sélection de batteries domestiques
+- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us) -- sélection de batteries domestiques
 - [EcoFlow vs. Anker vs. Zendure](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparaison d\'écosystèmes
 - [Législature du Maine : LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — historique, signature le 6 avril 2026, lu le 23 décembre 2026
 - [Législature du Maine : loi Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texte complet de trois pages, lu le 23 décembre 2026
@@ -256,7 +256,7 @@
 - 法律は3つの認証ルートを認め、製品の報道は食い違う
 - <strong>成立した条文は、適格なシステムを3つの選択肢で定めています。プラグイン式システム向けのUL 3700およびその他の該当するUL規格または全米電気規定で登録・認証されたもの、全国認定試験機関による同等の規格で登録・認証されたもの、または電気技師審査会が規則で採用した全米電気規定に沿って構成されたものです。</strong>二次的な報道の中にはUL 3700を必須とするものがあります。pv magazine USA（2026年4月16日）はこの選択肢に触れており、NRCM（2026年4月9日）は、秋にはUL 3700への適合をうたう製品に注意するよう勧めています。
 - UL Solutionsは2026年1月8日にUL 3700に基づく試験・認証プログラムを発表しましたが、認証済み製品の名前は挙げていません。pv magazine USAは2026年4月16日、APsystemsとCraftStromが自社製品はメイン州の住民が入手できると述べたこと、EcoFlowは法律の施行と同時にSTREAMマイクロインバーターをメイン州で販売する予定で、STREAM UltraについてはULと認証の件で連絡を取っていると述べたことを報じました。2026年12月17日には、Hoymilesが、決められた部品の組み合わせについてCSA GroupからシステムレベルのUL 
-- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれ
+- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれ
 - <strong>第5項は、420Wを超えるシステムの顧客に対し、設置後30日以内に、委員会が定める様式で電力会社へ届け出ることを求めています。</strong>届出には、少なくとも住所、インバーターの容量、条文を満たしているとの陳述を含める必要があり、条文によれば、電力会社は条件に合うシステムの設置を拒否できません。
 - Versant Powerのバルコニーソーラーのページ（2026年12月23日に読み取り）によると、様式はメイン州公益事業委員会の「Plug-In Solar」のページにあり、Versantへメールまたは郵送で提出できます。Versantは、プラグイン式システムの設置・検査・承認は行わず、安全上の危険が生じた場合は供給を止めることがあるとしています。PromptQuorumは委員会のページを読み取れず（HTTP 403）、2026年12月23日の検索ではCentral Maine Powerのプラグイン式ソーラーのページを見つけられませんでした。どの様式と宛先を使うかは電力会社に尋ねてください
 - 条文が扱うのは他人所有の構造物で、賃貸契約の条項ではない
@@ -277,7 +277,7 @@
 - PromptQuorumは測定していません。NRCM（2026年4月9日）は、メイン州の公益事業担当官事務所（Office of the Public Advocate）の見積もりとして、1,200Wのシステムで平均的な世帯の電気料金が20%近く下がるとしています。これは州機関の見積もりを擁護団体が伝えたもので、実際の節約額は使用量と日照によります。
 - [米国の州別プラグイン式ソーラー法](/ja/balcony-solar/balcony-solar-legal-us-states) -- 州ごとの概要
 - [ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah) -- ユタ州HB 340との比較
-- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家庭用蓄電池の候補
+- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us) -- 家庭用蓄電池の候補
 - [EcoFlow・Anker・Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- エコシステム比較
 - [メイン州議会：LD 1730（SP 676）、Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 経過、2026年4月6日の署名（2026年12月23日に読み取り）
 - [メイン州議会：成立した法律 Public Law 2025, chapter 644（PDF）](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 3ページの全文（2026年12月23日に読み取り）
@@ -316,7 +316,7 @@
 - <strong>不是法律或电气方面的建议。</strong>本文概述了2026年12月23日读取的公开文件。请核对现行法规，并在依赖前询问您的电力公司、持证电工或律师。
 - <strong>成文法案文本以三种备选方式界定符合条件的系统：按UL 3700及其他适用的UL标准或针对插电式系统的《美国国家电气规范》列名或认证；按全国认可测试实验室的同等标准列名或认证；或按电工审查委员会通过规则采用的《美国国家电气规范》配置。</strong>一些二手报道称UL 3700为必需；pv magazine USA（2026年4月16日）提到了这些备选方式，NRCM（2026年4月9日）则建议买家在秋季留意标明符合UL 3700的产品。
 - UL Solutions于2026年1月8日宣布了基于UL 3700的测试与认证计划，但未列出已认证产品。pv magazine USA于2026年4月16日报道，APsystems和CraftStrom表示其产品可供缅因州居民购买，EcoFlow计划在法律生效时在缅因州销售其STREAM微型逆变器，并已就STREAM Ultra与UL联系认证事宜。2026年12月17日，该刊报道了Hoymiles的说法：CSA Group为一组限定的组件签发了系统级UL 3700证书，这种配置可能需要对主配电盘施工。PromptQuorum未核实任何证书或产品供货情况，且2026年12月23日无法读取Eco
-- 硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。
+- 硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。
 - <strong>第5款要求系统超过420瓦的客户，在安装后30天内按委员会规定的表格通知电力公司。</strong>通知至少须包含服务地址、逆变器容量和符合本条规定的声明，按文本，电力公司不得拒绝符合规定的系统的安装。
 - Versant Power的阳台太阳能页面（2026年12月23日读取）称，表格位于缅因州公用事业委员会的“Plug-In Solar”页面，可通过电子邮件或邮寄方式发给Versant；Versant表示其不安装、检查或批准插电式系统，若系统造成安全隐患，可能中止供电。PromptQuorum无法读取委员会页面（HTTP 403），2026年12月23日的搜索中也没有找到Central Maine Power关于插电式太阳能的页面；请向您的电力公司询问所用的表格和地址。
 - <strong>第8款适用于在非自有建筑上或其中安装或运行符合条件系统的客户：不得损害建筑结构的完整性，不得违反州或地方的建筑、消防或分区规定，拆除时客户须恢复建筑原状。</strong>PromptQuorum读取的三页成文法案文本未提及租约、房东同意或业主协会（HOA）。
@@ -333,7 +333,7 @@
 - PromptQuorum未做测量。NRCM（2026年4月9日）引用缅因州公共倡导办公室（Office of the Public Advocate）的估算，称使用1,200瓦系统可使普通家庭的电费下降近20%；这是倡导团体转述的政府机构估算，实际节省取决于用电量和日照。
 - [美国各州插电式太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states) -- 各州概览
 - [犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah) -- 与犹他州HB 340的对比
-- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家用电池推荐
+- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us) -- 家用电池推荐
 - [EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 生态系统对比
 - [缅因州议会：LD 1730（SP 676），Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 进展记录、2026年4月6日签署，读取于2026年12月23日
 - [缅因州议会：成文法律 Public Law 2025, chapter 644（PDF）](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 三页全文，读取于2026年12月23日
@@ -387,7 +387,7 @@
 - La ley admite tres vías de certificación; los informes sobre productos difieren
 - <strong>El texto promulgado define un sistema elegible por tres alternativas: listado o certificado según UL 3700 y otras normas UL aplicables o el National Electrical Code para sistemas enchufables; listado o certificado según una norma comparable de un laboratorio de pruebas reconocido a nivel nac
 - UL Solutions anunció el 8 de enero de 2026 su programa de pruebas y certificación basado en UL 3700, sin nombrar productos certificados. El 16 de abril de 2026, pv magazine USA informó de que APsystems y CraftStrom dijeron que sus productos estaban disponibles para residentes de Maine, y de que EcoF
-- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
+- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
 - Sobre 420 W, el aviso a la eléctrica se da en 30 días
 - <strong>El apartado 5 exige que el cliente con un sistema de más de 420 W avise a la eléctrica, en un formulario prescrito por la Comisión, en los 30 días siguientes a la instalación.</strong> El aviso debe incluir al menos la dirección de servicio, la capacidad del inversor y una declaración de cum
 - La página de Versant Power sobre solar de balcón, leída el 23 de diciembre de 2026, indica que el formulario está en la página «Plug-In Solar» de la Maine Public Utilities Commission y puede enviarse por correo electrónico o postal a Versant, que afirma que no instala, inspecciona ni aprueba sistema
@@ -414,7 +414,7 @@
 - PromptQuorum no ha medido nada. NRCM (9 de abril de 2026) cita a la Office of the Public Advocate de Maine para casi un 20 % menos en la factura eléctrica de un hogar medio con un sistema de 1.200 W; es el relato de un grupo de defensa sobre una estimación de un organismo público, y el ahorro real d
 - [Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado
 - [¿Es legal el solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah) -- comparación con la HB 340 de Utah
-- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) -- selección de baterías domésticas
+- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us) -- selección de baterías domésticas
 - [EcoFlow vs. Anker vs. Zendure](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparativa de ecosistemas
 - [Legislatura de Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — historial, firma el 6 de abril de 2026, leído el 23 de diciembre de 2026
 - [Legislatura de Maine: ley Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texto completo de tres páginas, leído el 23 de diciembre de 2026
@@ -467,7 +467,7 @@
 - A lei admite três vias de certificação; os relatos sobre produtos divergem
 - <strong>O texto promulgado define um sistema elegível por três alternativas: listado ou certificado conforme a UL 3700 e outras normas UL aplicáveis ou o National Electrical Code para sistemas plug-in; listado ou certificado conforme uma norma comparável de um laboratório de testes reconhecido nacio
 - A UL Solutions anunciou em 8 de janeiro de 2026 seu programa de testes e certificação baseado na UL 3700, sem citar produtos certificados. Em 16 de abril de 2026, a pv magazine USA relatou que APsystems e CraftStrom disseram que seus produtos estavam disponíveis para moradores do Maine, e que a EcoF
-- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
+- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
 - Acima de 420 W, o aviso à concessionária é feito em 30 dias
 - <strong>O item 5 exige que o cliente com um sistema acima de 420 W avise a concessionária, em formulário prescrito pela Comissão, em até 30 dias após a instalação.</strong> O aviso deve incluir pelo menos o endereço de serviço, a capacidade do inversor e uma declaração de conformidade, e, segundo o 
 - A página da Versant Power sobre solar de varanda, lida em 23 de dezembro de 2026, diz que o formulário está na página «Plug-In Solar» da Maine Public Utilities Commission e pode ser enviado por e-mail ou correio à Versant, que afirma não instalar, inspecionar nem aprovar sistemas plug-in e poder cor
@@ -494,7 +494,7 @@
 - A PromptQuorum não mediu nada. A NRCM (9 de abril de 2026) cita o Office of the Public Advocate do Maine para quase 20 % a menos na conta de luz de uma residência média com um sistema de 1.200 W; é o relato de um grupo de defesa sobre uma estimativa de um órgão público, e a economia real depende do 
 - [Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado
 - [O solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah) -- comparação com a HB 340 de Utah
-- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) -- seleção de baterias residenciais
+- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us) -- seleção de baterias residenciais
 - [EcoFlow vs. Anker vs. Zendure](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparação de ecossistemas
 - [Legislatura do Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — histórico, sanção em 6 de abril de 2026, lido em 23 de dezembro de 2026
 - [Legislatura do Maine: lei Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texto completo de três páginas, lido em 23 de dezembro de 2026
@@ -546,7 +546,7 @@
 - يقبل القانون ثلاثة مسارات للاعتماد وتختلف تقارير المنتجات
 - <strong>يعرّف النص الصادر النظام المؤهل بثلاثة بدائل: مدرج أو معتمد وفق UL 3700 ومعايير UL الأخرى المنطبقة أو National Electrical Code للأنظمة القابلة للتوصيل؛ أو مدرج أو معتمد وفق معيار مماثل من مختبر اختبار معتمد وطنيًا؛ أو مهيأ وفق National Electrical Code الذي اعتمده مجلس فحص الكهربائيين بقاعدة.
 - أعلنت UL Solutions في 8 يناير 2026 برنامج الاختبار والاعتماد المبني على UL 3700 دون ذكر منتجات معتمدة. وفي 16 أبريل 2026 أفادت pv magazine USA بأن APsystems وCraftStrom قالتا إن منتجاتهما متاحة لسكان مين، وبأن EcoFlow تخطط لبيع العاكس الدقيق STREAM في مين فور سريان القانون وهي على اتصال مع UL بشأن S
-- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:un
+- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:un
 - فوق 420 واط يُرسل إخطار إلى شركة الكهرباء خلال 30 يومًا
 - <strong>تشترط الفقرة 5 على العميل الذي لديه نظام فوق 420 واط إخطار شركة الكهرباء، بنموذج تحدده اللجنة، خلال 30 يومًا من التركيب.</strong> ويجب أن يتضمن الإخطار على الأقل عنوان الخدمة وسعة العاكس وإقرارًا بالامتثال، وبحسب النص لا يجوز لشركة الكهرباء رفض تركيب نظام مطابق.
 - تذكر صفحة Versant Power عن الطاقة الشمسية للشرفات، التي قُرئت في 23 ديسمبر 2026، أن النموذج موجود في صفحة «Plug-In Solar» التابعة للجنة المرافق العامة في مين ويمكن إرساله إلى Versant بالبريد الإلكتروني أو العادي؛ وتقول Versant إنها لا تركّب الأنظمة القابلة للتوصيل ولا تفحصها ولا توافق عليها، وإنها ق
@@ -573,7 +573,7 @@
 - لم تُجرِ PromptQuorum أي قياس. تنقل NRCM (9 أبريل 2026) عن مكتب المدافع العام في مين (Office of the Public Advocate) انخفاضًا يقارب 20 في المئة في فاتورة الكهرباء لمنزل متوسط مع نظام 1,200 واط؛ وهذا نقل من جهة مناصرة لتقدير جهة حكومية، ويعتمد التوفير الفعلي على الاستهلاك وأشعة الشمس.
 - [قوانين الطاقة الشمسية القابلة للتوصيل حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) -- نظرة عامة ولاية بولاية
 - [هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah) -- مقارنة مع HB 340 في يوتا
-- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) -- ترشيحات بطاريات المنازل
+- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us) -- ترشيحات بطاريات المنازل
 - [EcoFlow مقابل Anker مقابل Zendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- مقارنة المنظومات
 - [الهيئة التشريعية في مين: LD 1730 (SP 676)، Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — السجل، التوقيع في 6 أبريل 2026، قُرئ في 23 ديسمبر 2026
 - [الهيئة التشريعية في مين: القانون الصادر Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — النص الكامل من ثلاث صفحات، قُرئ في 23 ديسمبر 2026
@@ -617,7 +617,7 @@
 - 법은 세 가지 인증 경로를 인정하며 제품 보도는 엇갈립니다
 - <strong>확정된 조문은 적격 시스템을 세 가지 대안으로 정의합니다. 플러그인 시스템용 UL 3700 및 기타 해당 UL 규격 또는 미국 전기 규정에 따라 등재·인증된 것, 전국 공인 시험기관의 동등한 규격으로 등재·인증된 것, 또는 전기기사 심사위원회가 규칙으로 채택한 미국 전기 규정에 따라 구성된 것입니다.</strong> 일부 2차 보도는 UL 3700을 필수로 설명합니다. pv magazine USA(2026년 4월 16일)는 이 대안을 언급했고, NRCM(2026년 4월 9일)은 가을에 UL 3700 적합을 내세우는 제
 - UL Solutions는 2026년 1월 8일 UL 3700 기반 시험·인증 프로그램을 발표했지만 인증된 제품을 거명하지 않았습니다. pv magazine USA는 2026년 4월 16일 APsystems와 CraftStrom이 자사 제품을 메인주 주민이 구입할 수 있다고 밝혔고, EcoFlow는 법 시행과 동시에 STREAM 마이크로인버터를 메인주에서 판매할 계획이며 STREAM Ultra는 UL과 인증 문제로 연락 중이라고 밝혔다고 보도했습니다. 2026년 12월 17일에는 Hoymiles가 정해진 부품 조합에 대해 CSA Gr
-- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한
+- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한
 - 420W 초과는 30일 이내에 전력회사에 통보합니다
 - <strong>제5항은 420W를 넘는 시스템을 설치한 고객이 설치 후 30일 이내에 위원회가 정한 양식으로 전력회사에 통보하도록 요구합니다.</strong> 통보에는 최소한 서비스 주소, 인버터 용량, 조문을 충족한다는 진술이 포함되어야 하며, 조문에 따르면 전력회사는 규정에 맞는 시스템의 설치를 거부할 수 없습니다.
 - Versant Power의 발코니 태양광 페이지(2026년 12월 23일에 읽음)는 양식이 메인주 공공시설위원회의 "Plug-In Solar" 페이지에 있으며 Versant에 이메일이나 우편으로 보낼 수 있다고 안내합니다. Versant는 플러그인 시스템을 설치·검사·승인하지 않으며 안전상 위험이 생기면 공급을 끊을 수 있다고 밝힙니다. PromptQuorum은 위원회 페이지를 읽지 못했고(HTTP 403), 2026년 12월 23일 검색에서 Central Maine Power의 플러그인 태양광 페이지를 찾지 못했습니다. 어떤 양식
@@ -639,7 +639,7 @@
 - PromptQuorum은 측정한 바가 없습니다. NRCM(2026년 4월 9일)은 메인주 공익옹호관실(Office of the Public Advocate)의 추정을 인용해 1,200W 시스템이 평균 가구의 전기요금을 20% 가까이 줄일 수 있다고 합니다. 이는 옹호 단체가 전한 기관 추정치이며, 실제 절약액은 사용량과 일조량에 따라 달라집니다.
 - [미국 주별 플러그인 태양광 법](/ko/balcony-solar/balcony-solar-legal-us-states) -- 주별 개요
 - [유타주에서 발코니 태양광이 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah) -- 유타주 HB 340과의 비교
-- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 가정용 배터리 추천
+- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us) -- 가정용 배터리 추천
 - [EcoFlow vs. Anker vs. Zendure](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 생태계 비교
 - [메인주 의회: LD 1730(SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 경과, 2026년 4월 6일 서명, 2026년 12월 23일에 읽음
 - [메인주 의회: 확정 법률 Public Law 2025, chapter 644(PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 3쪽 전문, 2026년 12월 23일에 읽음
@@ -693,7 +693,7 @@
 - The Law Accepts Three Certification Routes; Product Reports Differ
 - <strong>The chaptered text defines an eligible system by three alternatives: listed or certified under UL 3700 and other applicable UL standards or the National Electrical Code for plug-in systems; listed or certified under a comparable standard from a nationally recognized testing laboratory; or co
 - UL Solutions announced its UL 3700-based testing and certification program on January 8, 2026 without naming certified products. On April 16, 2026, pv magazine USA reported that APsystems and CraftStrom said their products were available to Maine residents, and that EcoFlow planned to sell its STREA
-- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
+- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
 - Above 420 W, a Notice Goes to Your Utility Within 30 Days
 - <strong>Subsection 5 requires a customer with a system above 420 W to notify the utility in a form prescribed by the commission within 30 days of installation.</strong> The notice must include at least the service address, the inverter capacity and a statement of compliance, and the text says a util
 - Versant Power\'s balcony solar page, read on 23 December 2026, says the form is on the Maine Public Utilities Commission\'s Plug-In Solar page and can be emailed or mailed to Versant, which says it does not install, inspect or approve plug-in systems and may disconnect service if one creates a safet
@@ -716,7 +716,7 @@
 - PromptQuorum has no measurement. NRCM (April 9, 2026) cites the Maine Office of the Public Advocate for nearly 20 percent off an average household\'s electricity bill with a 1,200 W system; this is an advocacy group\'s report of an agency estimate, and actual savings depend on use and sunlight.
 - [Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview
 - [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares
-- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
+- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks
 - [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison
 - [Maine Legislature: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — bill history, signing on April 6, 2026, read 23 December 2026
 - [Maine Legislature: chaptered law, Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — full three-page text, read 23 December 2026
@@ -773,7 +773,7 @@
 - Das Gesetz lässt drei Zertifizierungswege zu; Produktberichte weichen ab
 - <strong>Der veröffentlichte Gesetzestext definiert ein zulässiges System über drei Alternativen: nach UL 3700 und weiteren einschlägigen UL-Normen oder dem National Electrical Code für Steckersysteme gelistet oder zertifiziert; nach einem vergleichbaren Standard eines national anerkannten Prüflabors
 - UL Solutions kündigte am 8. Januar 2026 sein auf UL 3700 basierendes Prüf- und Zertifizierungsprogramm an, ohne zertifizierte Produkte zu nennen. Am 16. April 2026 berichtete pv magazine USA, APsystems und CraftStrom hätten erklärt, ihre Produkte seien für Einwohner von Maine erhältlich, und EcoFlow
-- Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
+- Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
 - Über 420 W geht binnen 30 Tagen eine Meldung an den Versorger
 - <strong>Absatz 5 verlangt von Kunden mit einem System über 420 W, den Versorger binnen 30 Tagen nach der Installation in einem von der Commission vorgeschriebenen Formular zu informieren.</strong> Die Meldung muss mindestens Anschlussadresse, Wechselrichterleistung und eine Konformitätserklärung ent
 - Die Seite von Versant Power zu Balkonsolar, gelesen am 23. Dezember 2026, nennt das Formular auf der Seite „Plug-In Solar“ der Maine Public Utilities Commission; es kann per E-Mail oder Post an Versant gesendet werden. Versant gibt an, Steckersysteme weder zu installieren, zu prüfen noch zu genehmig
@@ -798,7 +798,7 @@
 - PromptQuorum hat nichts gemessen. NRCM (9. April 2026) nennt unter Berufung auf das Office of the Public Advocate von Maine fast 20 Prozent weniger Stromkosten für einen Durchschnittshaushalt mit einem 1.200-W-System; das ist die Wiedergabe einer Schätzung einer Behörde durch eine Interessengruppe, 
 - [Steckersolar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states) -- Überblick über alle Bundesstaaten
 - [Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah) -- Vergleich mit Utahs HB 340
-- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) -- Heimbatterie-Empfehlungen
+- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us) -- Heimbatterie-Empfehlungen
 - [EcoFlow vs. Anker vs. Zendure](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- Ökosystem-Vergleich
 - [Legislative von Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — Verlauf, Unterzeichnung am 6. April 2026, gelesen am 23. Dezember 2026
 - [Legislative von Maine: Gesetz Public Law 2025, Chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — vollständiger dreiseitiger Text, gelesen am 23. Dezember 2026
@@ -850,7 +850,7 @@
 - La loi admet trois voies de certification ; les informations sur les produits divergent
 - <strong>Le texte promulgué définit un système éligible par trois voies alternatives : listé ou certifié selon UL 3700 et d\'autres normes UL applicables ou le National Electrical Code pour les systèmes enfichables ; listé ou certifié selon une norme comparable d\'un laboratoire d\'essai reconnu au n
 - UL Solutions a annoncé le 8 janvier 2026 son programme d\'essais et de certification fondé sur UL 3700, sans nommer de produit certifié. Le 16 avril 2026, pv magazine USA a rapporté qu\'APsystems et CraftStrom disaient que leurs produits étaient disponibles pour les habitants du Maine, et qu\'EcoFlo
-- Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar"
+- Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar"
 - Au-delà de 420 W, une notification est due au fournisseur sous 30 jours
 - <strong>Le paragraphe 5 exige d\'un client dont le système dépasse 420 W qu\'il informe le fournisseur, dans un formulaire prescrit par la Commission, dans les 30 jours suivant l\'installation.</strong> La notification doit comporter au moins l\'adresse de service, la capacité de l\'onduleur et une 
 - La page de Versant Power sur le solaire de balcon, lue le 23 décembre 2026, indique que le formulaire se trouve sur la page « Plug-In Solar » de la Maine Public Utilities Commission et peut être envoyé par e-mail ou par courrier à Versant, qui déclare ne pas installer, inspecter ni approuver les sys
@@ -873,7 +873,7 @@
 - PromptQuorum n\'a rien mesuré. NRCM (9 avril 2026) cite le Office of the Public Advocate du Maine pour près de 20 % de moins sur la facture d\'électricité d\'un ménage moyen avec un système de 1 200 W ; il s\'agit du compte rendu, par un groupe de défense, d\'une estimation d\'un organisme public, e
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states) -- aperçu État par État
 - [Le solaire de balcon est-il légal dans l\'Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah) -- comparaison avec la loi HB 340 de l\'Utah
-- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) -- sélection de batteries domestiques
+- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us) -- sélection de batteries domestiques
 - [EcoFlow vs. Anker vs. Zendure](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparaison d\'écosystèmes
 - [Législature du Maine : LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — historique, signature le 6 avril 2026, lu le 23 décembre 2026
 - [Législature du Maine : loi Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texte complet de trois pages, lu le 23 décembre 2026
@@ -914,7 +914,7 @@
 - 法律は3つの認証ルートを認め、製品の報道は食い違う
 - <strong>成立した条文は、適格なシステムを3つの選択肢で定めています。プラグイン式システム向けのUL 3700およびその他の該当するUL規格または全米電気規定で登録・認証されたもの、全国認定試験機関による同等の規格で登録・認証されたもの、または電気技師審査会が規則で採用した全米電気規定に沿って構成されたものです。</strong>二次的な報道の中にはUL 3700を必須とするものがあります。pv magazine USA（2026年4月16日）はこの選択肢に触れており、NRCM（2026年4月9日）は、秋にはUL 3700への適合をうたう製品に注意するよう勧めています。
 - UL Solutionsは2026年1月8日にUL 3700に基づく試験・認証プログラムを発表しましたが、認証済み製品の名前は挙げていません。pv magazine USAは2026年4月16日、APsystemsとCraftStromが自社製品はメイン州の住民が入手できると述べたこと、EcoFlowは法律の施行と同時にSTREAMマイクロインバーターをメイン州で販売する予定で、STREAM UltraについてはULと認証の件で連絡を取っていると述べたことを報じました。2026年12月17日には、Hoymilesが、決められた部品の組み合わせについてCSA GroupからシステムレベルのUL 
-- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれ
+- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれ
 - <strong>第5項は、420Wを超えるシステムの顧客に対し、設置後30日以内に、委員会が定める様式で電力会社へ届け出ることを求めています。</strong>届出には、少なくとも住所、インバーターの容量、条文を満たしているとの陳述を含める必要があり、条文によれば、電力会社は条件に合うシステムの設置を拒否できません。
 - Versant Powerのバルコニーソーラーのページ（2026年12月23日に読み取り）によると、様式はメイン州公益事業委員会の「Plug-In Solar」のページにあり、Versantへメールまたは郵送で提出できます。Versantは、プラグイン式システムの設置・検査・承認は行わず、安全上の危険が生じた場合は供給を止めることがあるとしています。PromptQuorumは委員会のページを読み取れず（HTTP 403）、2026年12月23日の検索ではCentral Maine Powerのプラグイン式ソーラーのページを見つけられませんでした。どの様式と宛先を使うかは電力会社に尋ねてください
 - 条文が扱うのは他人所有の構造物で、賃貸契約の条項ではない
@@ -935,7 +935,7 @@
 - PromptQuorumは測定していません。NRCM（2026年4月9日）は、メイン州の公益事業担当官事務所（Office of the Public Advocate）の見積もりとして、1,200Wのシステムで平均的な世帯の電気料金が20%近く下がるとしています。これは州機関の見積もりを擁護団体が伝えたもので、実際の節約額は使用量と日照によります。
 - [米国の州別プラグイン式ソーラー法](/ja/balcony-solar/balcony-solar-legal-us-states) -- 州ごとの概要
 - [ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah) -- ユタ州HB 340との比較
-- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家庭用蓄電池の候補
+- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us) -- 家庭用蓄電池の候補
 - [EcoFlow・Anker・Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- エコシステム比較
 - [メイン州議会：LD 1730（SP 676）、Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 経過、2026年4月6日の署名（2026年12月23日に読み取り）
 - [メイン州議会：成立した法律 Public Law 2025, chapter 644（PDF）](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 3ページの全文（2026年12月23日に読み取り）
@@ -974,7 +974,7 @@
 - <strong>不是法律或电气方面的建议。</strong>本文概述了2026年12月23日读取的公开文件。请核对现行法规，并在依赖前询问您的电力公司、持证电工或律师。
 - <strong>成文法案文本以三种备选方式界定符合条件的系统：按UL 3700及其他适用的UL标准或针对插电式系统的《美国国家电气规范》列名或认证；按全国认可测试实验室的同等标准列名或认证；或按电工审查委员会通过规则采用的《美国国家电气规范》配置。</strong>一些二手报道称UL 3700为必需；pv magazine USA（2026年4月16日）提到了这些备选方式，NRCM（2026年4月9日）则建议买家在秋季留意标明符合UL 3700的产品。
 - UL Solutions于2026年1月8日宣布了基于UL 3700的测试与认证计划，但未列出已认证产品。pv magazine USA于2026年4月16日报道，APsystems和CraftStrom表示其产品可供缅因州居民购买，EcoFlow计划在法律生效时在缅因州销售其STREAM微型逆变器，并已就STREAM Ultra与UL联系认证事宜。2026年12月17日，该刊报道了Hoymiles的说法：CSA Group为一组限定的组件签发了系统级UL 3700证书，这种配置可能需要对主配电盘施工。PromptQuorum未核实任何证书或产品供货情况，且2026年12月23日无法读取Eco
-- 硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。
+- 硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。
 - <strong>第5款要求系统超过420瓦的客户，在安装后30天内按委员会规定的表格通知电力公司。</strong>通知至少须包含服务地址、逆变器容量和符合本条规定的声明，按文本，电力公司不得拒绝符合规定的系统的安装。
 - Versant Power的阳台太阳能页面（2026年12月23日读取）称，表格位于缅因州公用事业委员会的“Plug-In Solar”页面，可通过电子邮件或邮寄方式发给Versant；Versant表示其不安装、检查或批准插电式系统，若系统造成安全隐患，可能中止供电。PromptQuorum无法读取委员会页面（HTTP 403），2026年12月23日的搜索中也没有找到Central Maine Power关于插电式太阳能的页面；请向您的电力公司询问所用的表格和地址。
 - <strong>第8款适用于在非自有建筑上或其中安装或运行符合条件系统的客户：不得损害建筑结构的完整性，不得违反州或地方的建筑、消防或分区规定，拆除时客户须恢复建筑原状。</strong>PromptQuorum读取的三页成文法案文本未提及租约、房东同意或业主协会（HOA）。
@@ -991,7 +991,7 @@
 - PromptQuorum未做测量。NRCM（2026年4月9日）引用缅因州公共倡导办公室（Office of the Public Advocate）的估算，称使用1,200瓦系统可使普通家庭的电费下降近20%；这是倡导团体转述的政府机构估算，实际节省取决于用电量和日照。
 - [美国各州插电式太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states) -- 各州概览
 - [犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah) -- 与犹他州HB 340的对比
-- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家用电池推荐
+- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us) -- 家用电池推荐
 - [EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 生态系统对比
 - [缅因州议会：LD 1730（SP 676），Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 进展记录、2026年4月6日签署，读取于2026年12月23日
 - [缅因州议会：成文法律 Public Law 2025, chapter 644（PDF）](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 三页全文，读取于2026年12月23日
@@ -1045,7 +1045,7 @@
 - La ley admite tres vías de certificación; los informes sobre productos difieren
 - <strong>El texto promulgado define un sistema elegible por tres alternativas: listado o certificado según UL 3700 y otras normas UL aplicables o el National Electrical Code para sistemas enchufables; listado o certificado según una norma comparable de un laboratorio de pruebas reconocido a nivel nac
 - UL Solutions anunció el 8 de enero de 2026 su programa de pruebas y certificación basado en UL 3700, sin nombrar productos certificados. El 16 de abril de 2026, pv magazine USA informó de que APsystems y CraftStrom dijeron que sus productos estaban disponibles para residentes de Maine, y de que EcoF
-- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
+- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
 - Sobre 420 W, el aviso a la eléctrica se da en 30 días
 - <strong>El apartado 5 exige que el cliente con un sistema de más de 420 W avise a la eléctrica, en un formulario prescrito por la Comisión, en los 30 días siguientes a la instalación.</strong> El aviso debe incluir al menos la dirección de servicio, la capacidad del inversor y una declaración de cum
 - La página de Versant Power sobre solar de balcón, leída el 23 de diciembre de 2026, indica que el formulario está en la página «Plug-In Solar» de la Maine Public Utilities Commission y puede enviarse por correo electrónico o postal a Versant, que afirma que no instala, inspecciona ni aprueba sistema
@@ -1072,7 +1072,7 @@
 - PromptQuorum no ha medido nada. NRCM (9 de abril de 2026) cita a la Office of the Public Advocate de Maine para casi un 20 % menos en la factura eléctrica de un hogar medio con un sistema de 1.200 W; es el relato de un grupo de defensa sobre una estimación de un organismo público, y el ahorro real d
 - [Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado
 - [¿Es legal el solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah) -- comparación con la HB 340 de Utah
-- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) -- selección de baterías domésticas
+- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us) -- selección de baterías domésticas
 - [EcoFlow vs. Anker vs. Zendure](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparativa de ecosistemas
 - [Legislatura de Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — historial, firma el 6 de abril de 2026, leído el 23 de diciembre de 2026
 - [Legislatura de Maine: ley Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texto completo de tres páginas, leído el 23 de diciembre de 2026
@@ -1125,7 +1125,7 @@
 - A lei admite três vias de certificação; os relatos sobre produtos divergem
 - <strong>O texto promulgado define um sistema elegível por três alternativas: listado ou certificado conforme a UL 3700 e outras normas UL aplicáveis ou o National Electrical Code para sistemas plug-in; listado ou certificado conforme uma norma comparável de um laboratório de testes reconhecido nacio
 - A UL Solutions anunciou em 8 de janeiro de 2026 seu programa de testes e certificação baseado na UL 3700, sem citar produtos certificados. Em 16 de abril de 2026, a pv magazine USA relatou que APsystems e CraftStrom disseram que seus produtos estavam disponíveis para moradores do Maine, e que a EcoF
-- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
+- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
 - Acima de 420 W, o aviso à concessionária é feito em 30 dias
 - <strong>O item 5 exige que o cliente com um sistema acima de 420 W avise a concessionária, em formulário prescrito pela Comissão, em até 30 dias após a instalação.</strong> O aviso deve incluir pelo menos o endereço de serviço, a capacidade do inversor e uma declaração de conformidade, e, segundo o 
 - A página da Versant Power sobre solar de varanda, lida em 23 de dezembro de 2026, diz que o formulário está na página «Plug-In Solar» da Maine Public Utilities Commission e pode ser enviado por e-mail ou correio à Versant, que afirma não instalar, inspecionar nem aprovar sistemas plug-in e poder cor
@@ -1152,7 +1152,7 @@
 - A PromptQuorum não mediu nada. A NRCM (9 de abril de 2026) cita o Office of the Public Advocate do Maine para quase 20 % a menos na conta de luz de uma residência média com um sistema de 1.200 W; é o relato de um grupo de defesa sobre uma estimativa de um órgão público, e a economia real depende do 
 - [Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado
 - [O solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah) -- comparação com a HB 340 de Utah
-- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) -- seleção de baterias residenciais
+- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us) -- seleção de baterias residenciais
 - [EcoFlow vs. Anker vs. Zendure](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparação de ecossistemas
 - [Legislatura do Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — histórico, sanção em 6 de abril de 2026, lido em 23 de dezembro de 2026
 - [Legislatura do Maine: lei Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texto completo de três páginas, lido em 23 de dezembro de 2026
@@ -1204,7 +1204,7 @@
 - يقبل القانون ثلاثة مسارات للاعتماد وتختلف تقارير المنتجات
 - <strong>يعرّف النص الصادر النظام المؤهل بثلاثة بدائل: مدرج أو معتمد وفق UL 3700 ومعايير UL الأخرى المنطبقة أو National Electrical Code للأنظمة القابلة للتوصيل؛ أو مدرج أو معتمد وفق معيار مماثل من مختبر اختبار معتمد وطنيًا؛ أو مهيأ وفق National Electrical Code الذي اعتمده مجلس فحص الكهربائيين بقاعدة.
 - أعلنت UL Solutions في 8 يناير 2026 برنامج الاختبار والاعتماد المبني على UL 3700 دون ذكر منتجات معتمدة. وفي 16 أبريل 2026 أفادت pv magazine USA بأن APsystems وCraftStrom قالتا إن منتجاتهما متاحة لسكان مين، وبأن EcoFlow تخطط لبيع العاكس الدقيق STREAM في مين فور سريان القانون وهي على اتصال مع UL بشأن S
-- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:un
+- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:un
 - فوق 420 واط يُرسل إخطار إلى شركة الكهرباء خلال 30 يومًا
 - <strong>تشترط الفقرة 5 على العميل الذي لديه نظام فوق 420 واط إخطار شركة الكهرباء، بنموذج تحدده اللجنة، خلال 30 يومًا من التركيب.</strong> ويجب أن يتضمن الإخطار على الأقل عنوان الخدمة وسعة العاكس وإقرارًا بالامتثال، وبحسب النص لا يجوز لشركة الكهرباء رفض تركيب نظام مطابق.
 - تذكر صفحة Versant Power عن الطاقة الشمسية للشرفات، التي قُرئت في 23 ديسمبر 2026، أن النموذج موجود في صفحة «Plug-In Solar» التابعة للجنة المرافق العامة في مين ويمكن إرساله إلى Versant بالبريد الإلكتروني أو العادي؛ وتقول Versant إنها لا تركّب الأنظمة القابلة للتوصيل ولا تفحصها ولا توافق عليها، وإنها ق
@@ -1231,7 +1231,7 @@
 - لم تُجرِ PromptQuorum أي قياس. تنقل NRCM (9 أبريل 2026) عن مكتب المدافع العام في مين (Office of the Public Advocate) انخفاضًا يقارب 20 في المئة في فاتورة الكهرباء لمنزل متوسط مع نظام 1,200 واط؛ وهذا نقل من جهة مناصرة لتقدير جهة حكومية، ويعتمد التوفير الفعلي على الاستهلاك وأشعة الشمس.
 - [قوانين الطاقة الشمسية القابلة للتوصيل حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) -- نظرة عامة ولاية بولاية
 - [هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah) -- مقارنة مع HB 340 في يوتا
-- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) -- ترشيحات بطاريات المنازل
+- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us) -- ترشيحات بطاريات المنازل
 - [EcoFlow مقابل Anker مقابل Zendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- مقارنة المنظومات
 - [الهيئة التشريعية في مين: LD 1730 (SP 676)، Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — السجل، التوقيع في 6 أبريل 2026، قُرئ في 23 ديسمبر 2026
 - [الهيئة التشريعية في مين: القانون الصادر Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — النص الكامل من ثلاث صفحات، قُرئ في 23 ديسمبر 2026
@@ -1275,7 +1275,7 @@
 - 법은 세 가지 인증 경로를 인정하며 제품 보도는 엇갈립니다
 - <strong>확정된 조문은 적격 시스템을 세 가지 대안으로 정의합니다. 플러그인 시스템용 UL 3700 및 기타 해당 UL 규격 또는 미국 전기 규정에 따라 등재·인증된 것, 전국 공인 시험기관의 동등한 규격으로 등재·인증된 것, 또는 전기기사 심사위원회가 규칙으로 채택한 미국 전기 규정에 따라 구성된 것입니다.</strong> 일부 2차 보도는 UL 3700을 필수로 설명합니다. pv magazine USA(2026년 4월 16일)는 이 대안을 언급했고, NRCM(2026년 4월 9일)은 가을에 UL 3700 적합을 내세우는 제
 - UL Solutions는 2026년 1월 8일 UL 3700 기반 시험·인증 프로그램을 발표했지만 인증된 제품을 거명하지 않았습니다. pv magazine USA는 2026년 4월 16일 APsystems와 CraftStrom이 자사 제품을 메인주 주민이 구입할 수 있다고 밝혔고, EcoFlow는 법 시행과 동시에 STREAM 마이크로인버터를 메인주에서 판매할 계획이며 STREAM Ultra는 UL과 인증 문제로 연락 중이라고 밝혔다고 보도했습니다. 2026년 12월 17일에는 Hoymiles가 정해진 부품 조합에 대해 CSA Gr
-- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한
+- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한
 - 420W 초과는 30일 이내에 전력회사에 통보합니다
 - <strong>제5항은 420W를 넘는 시스템을 설치한 고객이 설치 후 30일 이내에 위원회가 정한 양식으로 전력회사에 통보하도록 요구합니다.</strong> 통보에는 최소한 서비스 주소, 인버터 용량, 조문을 충족한다는 진술이 포함되어야 하며, 조문에 따르면 전력회사는 규정에 맞는 시스템의 설치를 거부할 수 없습니다.
 - Versant Power의 발코니 태양광 페이지(2026년 12월 23일에 읽음)는 양식이 메인주 공공시설위원회의 "Plug-In Solar" 페이지에 있으며 Versant에 이메일이나 우편으로 보낼 수 있다고 안내합니다. Versant는 플러그인 시스템을 설치·검사·승인하지 않으며 안전상 위험이 생기면 공급을 끊을 수 있다고 밝힙니다. PromptQuorum은 위원회 페이지를 읽지 못했고(HTTP 403), 2026년 12월 23일 검색에서 Central Maine Power의 플러그인 태양광 페이지를 찾지 못했습니다. 어떤 양식
@@ -1297,7 +1297,7 @@
 - PromptQuorum은 측정한 바가 없습니다. NRCM(2026년 4월 9일)은 메인주 공익옹호관실(Office of the Public Advocate)의 추정을 인용해 1,200W 시스템이 평균 가구의 전기요금을 20% 가까이 줄일 수 있다고 합니다. 이는 옹호 단체가 전한 기관 추정치이며, 실제 절약액은 사용량과 일조량에 따라 달라집니다.
 - [미국 주별 플러그인 태양광 법](/ko/balcony-solar/balcony-solar-legal-us-states) -- 주별 개요
 - [유타주에서 발코니 태양광이 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah) -- 유타주 HB 340과의 비교
-- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 가정용 배터리 추천
+- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us) -- 가정용 배터리 추천
 - [EcoFlow vs. Anker vs. Zendure](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 생태계 비교
 - [메인주 의회: LD 1730(SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 경과, 2026년 4월 6일 서명, 2026년 12월 23일에 읽음
 - [메인주 의회: 확정 법률 Public Law 2025, chapter 644(PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 3쪽 전문, 2026년 12월 23일에 읽음
@@ -1351,7 +1351,7 @@
 - The Law Accepts Three Certification Routes; Product Reports Differ
 - <strong>The chaptered text defines an eligible system by three alternatives: listed or certified under UL 3700 and other applicable UL standards or the National Electrical Code for plug-in systems; listed or certified under a comparable standard from a nationally recognized testing laboratory; or co
 - UL Solutions announced its UL 3700-based testing and certification program on January 8, 2026 without naming certified products. On April 16, 2026, pv magazine USA reported that APsystems and CraftStrom said their products were available to Maine residents, and that EcoFlow planned to sell its STREA
-- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
+- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
 - Above 420 W, a Notice Goes to Your Utility Within 30 Days
 - <strong>Subsection 5 requires a customer with a system above 420 W to notify the utility in a form prescribed by the commission within 30 days of installation.</strong> The notice must include at least the service address, the inverter capacity and a statement of compliance, and the text says a util
 - Versant Power\'s balcony solar page, read on 23 December 2026, says the form sits on the state utility regulator\'s plug-in solar page and can be emailed or mailed to Versant, which says it does not install, inspect or approve plug-in systems and may disconnect service if one creates a safety hazard
@@ -1374,7 +1374,7 @@
 - PromptQuorum has no measurement. NRCM (April 9, 2026) cites the Maine Office of the Public Advocate for nearly 20 percent off an average household\'s electricity bill with a 1,200 W system; this is an advocacy group\'s report of an agency estimate, and actual savings depend on use and sunlight.
 - [Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview
 - [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares
-- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
+- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks
 - [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison
 - [Maine Legislature: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — bill history, signing on April 6, 2026, read 23 December 2026
 - [Maine Legislature: chaptered law, Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — full three-page text, read 23 December 2026
@@ -1431,7 +1431,7 @@
 - Das Gesetz lässt drei Zertifizierungswege zu; Produktberichte weichen ab
 - <strong>Der veröffentlichte Gesetzestext definiert ein zulässiges System über drei Alternativen: nach UL 3700 und weiteren einschlägigen UL-Normen oder dem National Electrical Code für Steckersysteme gelistet oder zertifiziert; nach einem vergleichbaren Standard eines national anerkannten Prüflabors
 - UL Solutions kündigte am 8. Januar 2026 sein auf UL 3700 basierendes Prüf- und Zertifizierungsprogramm an, ohne zertifizierte Produkte zu nennen. Am 16. April 2026 berichtete pv magazine USA, APsystems und CraftStrom hätten erklärt, ihre Produkte seien für Einwohner von Maine erhältlich, und EcoFlow
-- Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
+- Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
 - Über 420 W geht binnen 30 Tagen eine Meldung an den Versorger
 - <strong>Absatz 5 verlangt von Kunden mit einem System über 420 W, den Versorger binnen 30 Tagen nach der Installation in einem von der Commission vorgeschriebenen Formular zu informieren.</strong> Die Meldung muss mindestens Anschlussadresse, Wechselrichterleistung und eine Konformitätserklärung ent
 - Die Seite von Versant Power zu Balkonsolar, gelesen am 23. Dezember 2026, nennt das Formular auf der Seite „Plug-In Solar“ der Maine Public Utilities Commission; es kann per E-Mail oder Post an Versant gesendet werden. Versant gibt an, Steckersysteme weder zu installieren, zu prüfen noch zu genehmig
@@ -1456,7 +1456,7 @@
 - PromptQuorum hat nichts gemessen. NRCM (9. April 2026) nennt unter Berufung auf das Office of the Public Advocate von Maine fast 20 Prozent weniger Stromkosten für einen Durchschnittshaushalt mit einem 1.200-W-System; das ist die Wiedergabe einer Schätzung einer Behörde durch eine Interessengruppe, 
 - [Steckersolar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states) -- Überblick über alle Bundesstaaten
 - [Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah) -- Vergleich mit Utahs HB 340
-- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) -- Heimbatterie-Empfehlungen
+- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us) -- Heimbatterie-Empfehlungen
 - [EcoFlow vs. Anker vs. Zendure](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- Ökosystem-Vergleich
 - [Legislative von Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — Verlauf, Unterzeichnung am 6. April 2026, gelesen am 23. Dezember 2026
 - [Legislative von Maine: Gesetz Public Law 2025, Chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — vollständiger dreiseitiger Text, gelesen am 23. Dezember 2026
@@ -1508,7 +1508,7 @@
 - La loi admet trois voies de certification ; les informations sur les produits divergent
 - <strong>Le texte promulgué définit un système éligible par trois voies alternatives : listé ou certifié selon UL 3700 et d\'autres normes UL applicables ou le National Electrical Code pour les systèmes enfichables ; listé ou certifié selon une norme comparable d\'un laboratoire d\'essai reconnu au n
 - UL Solutions a annoncé le 8 janvier 2026 son programme d\'essais et de certification fondé sur UL 3700, sans nommer de produit certifié. Le 16 avril 2026, pv magazine USA a rapporté qu\'APsystems et CraftStrom disaient que leurs produits étaient disponibles pour les habitants du Maine, et qu\'EcoFlo
-- Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar"
+- Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar"
 - Au-delà de 420 W, une notification est due au fournisseur sous 30 jours
 - <strong>Le paragraphe 5 exige d\'un client dont le système dépasse 420 W qu\'il informe le fournisseur, dans un formulaire prescrit par la Commission, dans les 30 jours suivant l\'installation.</strong> La notification doit comporter au moins l\'adresse de service, la capacité de l\'onduleur et une 
 - La page de Versant Power sur le solaire de balcon, lue le 23 décembre 2026, indique que le formulaire se trouve sur la page « Plug-In Solar » de la Maine Public Utilities Commission et peut être envoyé par e-mail ou par courrier à Versant, qui déclare ne pas installer, inspecter ni approuver les sys
@@ -1531,7 +1531,7 @@
 - PromptQuorum n\'a rien mesuré. NRCM (9 avril 2026) cite le Office of the Public Advocate du Maine pour près de 20 % de moins sur la facture d\'électricité d\'un ménage moyen avec un système de 1 200 W ; il s\'agit du compte rendu, par un groupe de défense, d\'une estimation d\'un organisme public, e
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states) -- aperçu État par État
 - [Le solaire de balcon est-il légal dans l\'Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah) -- comparaison avec la loi HB 340 de l\'Utah
-- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) -- sélection de batteries domestiques
+- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us) -- sélection de batteries domestiques
 - [EcoFlow vs. Anker vs. Zendure](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparaison d\'écosystèmes
 - [Législature du Maine : LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — historique, signature le 6 avril 2026, lu le 23 décembre 2026
 - [Législature du Maine : loi Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texte complet de trois pages, lu le 23 décembre 2026
@@ -1572,7 +1572,7 @@
 - 法律は3つの認証ルートを認め、製品の報道は食い違う
 - <strong>成立した条文は、適格なシステムを3つの選択肢で定めています。プラグイン式システム向けのUL 3700およびその他の該当するUL規格または全米電気規定で登録・認証されたもの、全国認定試験機関による同等の規格で登録・認証されたもの、または電気技師審査会が規則で採用した全米電気規定に沿って構成されたものです。</strong>二次的な報道の中にはUL 3700を必須とするものがあります。pv magazine USA（2026年4月16日）はこの選択肢に触れており、NRCM（2026年4月9日）は、秋にはUL 3700への適合をうたう製品に注意するよう勧めています。
 - UL Solutionsは2026年1月8日にUL 3700に基づく試験・認証プログラムを発表しましたが、認証済み製品の名前は挙げていません。pv magazine USAは2026年4月16日、APsystemsとCraftStromが自社製品はメイン州の住民が入手できると述べたこと、EcoFlowは法律の施行と同時にSTREAMマイクロインバーターをメイン州で販売する予定で、STREAM UltraについてはULと認証の件で連絡を取っていると述べたことを報じました。2026年12月17日には、Hoymilesが、決められた部品の組み合わせについてCSA GroupからシステムレベルのUL 
-- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれ
+- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれ
 - <strong>第5項は、420Wを超えるシステムの顧客に対し、設置後30日以内に、委員会が定める様式で電力会社へ届け出ることを求めています。</strong>届出には、少なくとも住所、インバーターの容量、条文を満たしているとの陳述を含める必要があり、条文によれば、電力会社は条件に合うシステムの設置を拒否できません。
 - Versant Powerのバルコニーソーラーのページ（2026年12月23日に読み取り）によると、様式はメイン州公益事業委員会の「Plug-In Solar」のページにあり、Versantへメールまたは郵送で提出できます。Versantは、プラグイン式システムの設置・検査・承認は行わず、安全上の危険が生じた場合は供給を止めることがあるとしています。PromptQuorumは委員会のページを読み取れず（HTTP 403）、2026年12月23日の検索ではCentral Maine Powerのプラグイン式ソーラーのページを見つけられませんでした。どの様式と宛先を使うかは電力会社に尋ねてください
 - 条文が扱うのは他人所有の構造物で、賃貸契約の条項ではない
@@ -1593,7 +1593,7 @@
 - PromptQuorumは測定していません。NRCM（2026年4月9日）は、メイン州の公益事業担当官事務所（Office of the Public Advocate）の見積もりとして、1,200Wのシステムで平均的な世帯の電気料金が20%近く下がるとしています。これは州機関の見積もりを擁護団体が伝えたもので、実際の節約額は使用量と日照によります。
 - [米国の州別プラグイン式ソーラー法](/ja/balcony-solar/balcony-solar-legal-us-states) -- 州ごとの概要
 - [ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah) -- ユタ州HB 340との比較
-- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家庭用蓄電池の候補
+- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us) -- 家庭用蓄電池の候補
 - [EcoFlow・Anker・Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- エコシステム比較
 - [メイン州議会：LD 1730（SP 676）、Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 経過、2026年4月6日の署名（2026年12月23日に読み取り）
 - [メイン州議会：成立した法律 Public Law 2025, chapter 644（PDF）](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 3ページの全文（2026年12月23日に読み取り）
@@ -1632,7 +1632,7 @@
 - <strong>不是法律或电气方面的建议。</strong>本文概述了2026年12月23日读取的公开文件。请核对现行法规，并在依赖前询问您的电力公司、持证电工或律师。
 - <strong>成文法案文本以三种备选方式界定符合条件的系统：按UL 3700及其他适用的UL标准或针对插电式系统的《美国国家电气规范》列名或认证；按全国认可测试实验室的同等标准列名或认证；或按电工审查委员会通过规则采用的《美国国家电气规范》配置。</strong>一些二手报道称UL 3700为必需；pv magazine USA（2026年4月16日）提到了这些备选方式，NRCM（2026年4月9日）则建议买家在秋季留意标明符合UL 3700的产品。
 - UL Solutions于2026年1月8日宣布了基于UL 3700的测试与认证计划，但未列出已认证产品。pv magazine USA于2026年4月16日报道，APsystems和CraftStrom表示其产品可供缅因州居民购买，EcoFlow计划在法律生效时在缅因州销售其STREAM微型逆变器，并已就STREAM Ultra与UL联系认证事宜。2026年12月17日，该刊报道了Hoymiles的说法：CSA Group为一组限定的组件签发了系统级UL 3700证书，这种配置可能需要对主配电盘施工。PromptQuorum未核实任何证书或产品供货情况，且2026年12月23日无法读取Eco
-- 硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。
+- 硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。
 - <strong>第5款要求系统超过420瓦的客户，在安装后30天内按委员会规定的表格通知电力公司。</strong>通知至少须包含服务地址、逆变器容量和符合本条规定的声明，按文本，电力公司不得拒绝符合规定的系统的安装。
 - Versant Power的阳台太阳能页面（2026年12月23日读取）称，表格位于缅因州公用事业委员会的“Plug-In Solar”页面，可通过电子邮件或邮寄方式发给Versant；Versant表示其不安装、检查或批准插电式系统，若系统造成安全隐患，可能中止供电。PromptQuorum无法读取委员会页面（HTTP 403），2026年12月23日的搜索中也没有找到Central Maine Power关于插电式太阳能的页面；请向您的电力公司询问所用的表格和地址。
 - <strong>第8款适用于在非自有建筑上或其中安装或运行符合条件系统的客户：不得损害建筑结构的完整性，不得违反州或地方的建筑、消防或分区规定，拆除时客户须恢复建筑原状。</strong>PromptQuorum读取的三页成文法案文本未提及租约、房东同意或业主协会（HOA）。
@@ -1649,7 +1649,7 @@
 - PromptQuorum未做测量。NRCM（2026年4月9日）引用缅因州公共倡导办公室（Office of the Public Advocate）的估算，称使用1,200瓦系统可使普通家庭的电费下降近20%；这是倡导团体转述的政府机构估算，实际节省取决于用电量和日照。
 - [美国各州插电式太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states) -- 各州概览
 - [犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah) -- 与犹他州HB 340的对比
-- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家用电池推荐
+- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us) -- 家用电池推荐
 - [EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 生态系统对比
 - [缅因州议会：LD 1730（SP 676），Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 进展记录、2026年4月6日签署，读取于2026年12月23日
 - [缅因州议会：成文法律 Public Law 2025, chapter 644（PDF）](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 三页全文，读取于2026年12月23日
@@ -1703,7 +1703,7 @@
 - La ley admite tres vías de certificación; los informes sobre productos difieren
 - <strong>El texto promulgado define un sistema elegible por tres alternativas: listado o certificado según UL 3700 y otras normas UL aplicables o el National Electrical Code para sistemas enchufables; listado o certificado según una norma comparable de un laboratorio de pruebas reconocido a nivel nac
 - UL Solutions anunció el 8 de enero de 2026 su programa de pruebas y certificación basado en UL 3700, sin nombrar productos certificados. El 16 de abril de 2026, pv magazine USA informó de que APsystems y CraftStrom dijeron que sus productos estaban disponibles para residentes de Maine, y de que EcoF
-- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
+- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
 - Sobre 420 W, el aviso a la eléctrica se da en 30 días
 - <strong>El apartado 5 exige que el cliente con un sistema de más de 420 W avise a la eléctrica, en un formulario prescrito por la Comisión, en los 30 días siguientes a la instalación.</strong> El aviso debe incluir al menos la dirección de servicio, la capacidad del inversor y una declaración de cum
 - La página de Versant Power sobre solar de balcón, leída el 23 de diciembre de 2026, indica que el formulario está en la página «Plug-In Solar» de la Maine Public Utilities Commission y puede enviarse por correo electrónico o postal a Versant, que afirma que no instala, inspecciona ni aprueba sistema
@@ -1730,7 +1730,7 @@
 - PromptQuorum no ha medido nada. NRCM (9 de abril de 2026) cita a la Office of the Public Advocate de Maine para casi un 20 % menos en la factura eléctrica de un hogar medio con un sistema de 1.200 W; es el relato de un grupo de defensa sobre una estimación de un organismo público, y el ahorro real d
 - [Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado
 - [¿Es legal el solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah) -- comparación con la HB 340 de Utah
-- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) -- selección de baterías domésticas
+- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us) -- selección de baterías domésticas
 - [EcoFlow vs. Anker vs. Zendure](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparativa de ecosistemas
 - [Legislatura de Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — historial, firma el 6 de abril de 2026, leído el 23 de diciembre de 2026
 - [Legislatura de Maine: ley Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texto completo de tres páginas, leído el 23 de diciembre de 2026
@@ -1783,7 +1783,7 @@
 - A lei admite três vias de certificação; os relatos sobre produtos divergem
 - <strong>O texto promulgado define um sistema elegível por três alternativas: listado ou certificado conforme a UL 3700 e outras normas UL aplicáveis ou o National Electrical Code para sistemas plug-in; listado ou certificado conforme uma norma comparável de um laboratório de testes reconhecido nacio
 - A UL Solutions anunciou em 8 de janeiro de 2026 seu programa de testes e certificação baseado na UL 3700, sem citar produtos certificados. Em 16 de abril de 2026, a pv magazine USA relatou que APsystems e CraftStrom disseram que seus produtos estavam disponíveis para moradores do Maine, e que a EcoF
-- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
+- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
 - Acima de 420 W, o aviso à concessionária é feito em 30 dias
 - <strong>O item 5 exige que o cliente com um sistema acima de 420 W avise a concessionária, em formulário prescrito pela Comissão, em até 30 dias após a instalação.</strong> O aviso deve incluir pelo menos o endereço de serviço, a capacidade do inversor e uma declaração de conformidade, e, segundo o 
 - A página da Versant Power sobre solar de varanda, lida em 23 de dezembro de 2026, diz que o formulário está na página «Plug-In Solar» da Maine Public Utilities Commission e pode ser enviado por e-mail ou correio à Versant, que afirma não instalar, inspecionar nem aprovar sistemas plug-in e poder cor
@@ -1810,7 +1810,7 @@
 - A PromptQuorum não mediu nada. A NRCM (9 de abril de 2026) cita o Office of the Public Advocate do Maine para quase 20 % a menos na conta de luz de uma residência média com um sistema de 1.200 W; é o relato de um grupo de defesa sobre uma estimativa de um órgão público, e a economia real depende do 
 - [Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado
 - [O solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah) -- comparação com a HB 340 de Utah
-- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) -- seleção de baterias residenciais
+- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us) -- seleção de baterias residenciais
 - [EcoFlow vs. Anker vs. Zendure](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparação de ecossistemas
 - [Legislatura do Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — histórico, sanção em 6 de abril de 2026, lido em 23 de dezembro de 2026
 - [Legislatura do Maine: lei Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texto completo de três páginas, lido em 23 de dezembro de 2026
@@ -1862,7 +1862,7 @@
 - يقبل القانون ثلاثة مسارات للاعتماد وتختلف تقارير المنتجات
 - <strong>يعرّف النص الصادر النظام المؤهل بثلاثة بدائل: مدرج أو معتمد وفق UL 3700 ومعايير UL الأخرى المنطبقة أو National Electrical Code للأنظمة القابلة للتوصيل؛ أو مدرج أو معتمد وفق معيار مماثل من مختبر اختبار معتمد وطنيًا؛ أو مهيأ وفق National Electrical Code الذي اعتمده مجلس فحص الكهربائيين بقاعدة.
 - أعلنت UL Solutions في 8 يناير 2026 برنامج الاختبار والاعتماد المبني على UL 3700 دون ذكر منتجات معتمدة. وفي 16 أبريل 2026 أفادت pv magazine USA بأن APsystems وCraftStrom قالتا إن منتجاتهما متاحة لسكان مين، وبأن EcoFlow تخطط لبيع العاكس الدقيق STREAM في مين فور سريان القانون وهي على اتصال مع UL بشأن S
-- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:un
+- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:un
 - فوق 420 واط يُرسل إخطار إلى شركة الكهرباء خلال 30 يومًا
 - <strong>تشترط الفقرة 5 على العميل الذي لديه نظام فوق 420 واط إخطار شركة الكهرباء، بنموذج تحدده اللجنة، خلال 30 يومًا من التركيب.</strong> ويجب أن يتضمن الإخطار على الأقل عنوان الخدمة وسعة العاكس وإقرارًا بالامتثال، وبحسب النص لا يجوز لشركة الكهرباء رفض تركيب نظام مطابق.
 - تذكر صفحة Versant Power عن الطاقة الشمسية للشرفات، التي قُرئت في 23 ديسمبر 2026، أن النموذج موجود في صفحة «Plug-In Solar» التابعة للجنة المرافق العامة في مين ويمكن إرساله إلى Versant بالبريد الإلكتروني أو العادي؛ وتقول Versant إنها لا تركّب الأنظمة القابلة للتوصيل ولا تفحصها ولا توافق عليها، وإنها ق
@@ -1889,7 +1889,7 @@
 - لم تُجرِ PromptQuorum أي قياس. تنقل NRCM (9 أبريل 2026) عن مكتب المدافع العام في مين (Office of the Public Advocate) انخفاضًا يقارب 20 في المئة في فاتورة الكهرباء لمنزل متوسط مع نظام 1,200 واط؛ وهذا نقل من جهة مناصرة لتقدير جهة حكومية، ويعتمد التوفير الفعلي على الاستهلاك وأشعة الشمس.
 - [قوانين الطاقة الشمسية القابلة للتوصيل حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) -- نظرة عامة ولاية بولاية
 - [هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah) -- مقارنة مع HB 340 في يوتا
-- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) -- ترشيحات بطاريات المنازل
+- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us) -- ترشيحات بطاريات المنازل
 - [EcoFlow مقابل Anker مقابل Zendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- مقارنة المنظومات
 - [الهيئة التشريعية في مين: LD 1730 (SP 676)، Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — السجل، التوقيع في 6 أبريل 2026، قُرئ في 23 ديسمبر 2026
 - [الهيئة التشريعية في مين: القانون الصادر Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — النص الكامل من ثلاث صفحات، قُرئ في 23 ديسمبر 2026
@@ -1933,7 +1933,7 @@
 - 법은 세 가지 인증 경로를 인정하며 제품 보도는 엇갈립니다
 - <strong>확정된 조문은 적격 시스템을 세 가지 대안으로 정의합니다. 플러그인 시스템용 UL 3700 및 기타 해당 UL 규격 또는 미국 전기 규정에 따라 등재·인증된 것, 전국 공인 시험기관의 동등한 규격으로 등재·인증된 것, 또는 전기기사 심사위원회가 규칙으로 채택한 미국 전기 규정에 따라 구성된 것입니다.</strong> 일부 2차 보도는 UL 3700을 필수로 설명합니다. pv magazine USA(2026년 4월 16일)는 이 대안을 언급했고, NRCM(2026년 4월 9일)은 가을에 UL 3700 적합을 내세우는 제
 - UL Solutions는 2026년 1월 8일 UL 3700 기반 시험·인증 프로그램을 발표했지만 인증된 제품을 거명하지 않았습니다. pv magazine USA는 2026년 4월 16일 APsystems와 CraftStrom이 자사 제품을 메인주 주민이 구입할 수 있다고 밝혔고, EcoFlow는 법 시행과 동시에 STREAM 마이크로인버터를 메인주에서 판매할 계획이며 STREAM Ultra는 UL과 인증 문제로 연락 중이라고 밝혔다고 보도했습니다. 2026년 12월 17일에는 Hoymiles가 정해진 부품 조합에 대해 CSA Gr
-- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한
+- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한
 - 420W 초과는 30일 이내에 전력회사에 통보합니다
 - <strong>제5항은 420W를 넘는 시스템을 설치한 고객이 설치 후 30일 이내에 위원회가 정한 양식으로 전력회사에 통보하도록 요구합니다.</strong> 통보에는 최소한 서비스 주소, 인버터 용량, 조문을 충족한다는 진술이 포함되어야 하며, 조문에 따르면 전력회사는 규정에 맞는 시스템의 설치를 거부할 수 없습니다.
 - Versant Power의 발코니 태양광 페이지(2026년 12월 23일에 읽음)는 양식이 메인주 공공시설위원회의 "Plug-In Solar" 페이지에 있으며 Versant에 이메일이나 우편으로 보낼 수 있다고 안내합니다. Versant는 플러그인 시스템을 설치·검사·승인하지 않으며 안전상 위험이 생기면 공급을 끊을 수 있다고 밝힙니다. PromptQuorum은 위원회 페이지를 읽지 못했고(HTTP 403), 2026년 12월 23일 검색에서 Central Maine Power의 플러그인 태양광 페이지를 찾지 못했습니다. 어떤 양식
@@ -1955,7 +1955,7 @@
 - PromptQuorum은 측정한 바가 없습니다. NRCM(2026년 4월 9일)은 메인주 공익옹호관실(Office of the Public Advocate)의 추정을 인용해 1,200W 시스템이 평균 가구의 전기요금을 20% 가까이 줄일 수 있다고 합니다. 이는 옹호 단체가 전한 기관 추정치이며, 실제 절약액은 사용량과 일조량에 따라 달라집니다.
 - [미국 주별 플러그인 태양광 법](/ko/balcony-solar/balcony-solar-legal-us-states) -- 주별 개요
 - [유타주에서 발코니 태양광이 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah) -- 유타주 HB 340과의 비교
-- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 가정용 배터리 추천
+- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us) -- 가정용 배터리 추천
 - [EcoFlow vs. Anker vs. Zendure](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 생태계 비교
 - [메인주 의회: LD 1730(SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 경과, 2026년 4월 6일 서명, 2026년 12월 23일에 읽음
 - [메인주 의회: 확정 법률 Public Law 2025, chapter 644(PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 3쪽 전문, 2026년 12월 23일에 읽음
@@ -2009,7 +2009,7 @@
 - The Law Accepts Three Certification Routes; Product Reports Differ
 - <strong>The chaptered text defines an eligible system by three alternatives: listed or certified under UL 3700 and other applicable UL standards or the National Electrical Code for plug-in systems; listed or certified under a comparable standard from a nationally recognized testing laboratory; or co
 - UL Solutions announced its UL 3700-based testing and certification program on January 8, 2026 without naming certified products. On April 16, 2026, pv magazine USA reported that APsystems and CraftStrom said their products were available to Maine residents, and that EcoFlow planned to sell its STREA
-- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
+- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
 - Above 420 W, a Notice Goes to Your Utility Within 30 Days
 - <strong>Subsection 5 requires a customer with a system above 420 W to notify the utility in a form prescribed by the commission within 30 days of installation.</strong> The notice must include at least the service address, the inverter capacity and a statement of compliance, and the text says a util
 - Versant Power\'s balcony solar page, read on 23 December 2026, says the form sits on the state utility regulator\'s plug-in solar page and can be emailed or mailed to Versant, which states that it neither installs, inspects nor signs off on plug-in systems, and that it can cut service when a system 
@@ -2032,7 +2032,7 @@
 - PromptQuorum has no measurement. NRCM (April 9, 2026) cites the Maine Office of the Public Advocate for nearly 20 percent off an average household\'s electricity bill with a 1,200 W system; this is an advocacy group\'s report of an agency estimate, and actual savings depend on use and sunlight.
 - [Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview
 - [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares
-- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
+- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks
 - [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison
 - [Maine Legislature: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — bill history, signing on April 6, 2026, read 23 December 2026
 - [Maine Legislature: chaptered law, Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — full three-page text, read 23 December 2026
@@ -2089,7 +2089,7 @@
 - Das Gesetz lässt drei Zertifizierungswege zu; Produktberichte weichen ab
 - <strong>Der veröffentlichte Gesetzestext definiert ein zulässiges System über drei Alternativen: nach UL 3700 und weiteren einschlägigen UL-Normen oder dem National Electrical Code für Steckersysteme gelistet oder zertifiziert; nach einem vergleichbaren Standard eines national anerkannten Prüflabors
 - UL Solutions kündigte am 8. Januar 2026 sein auf UL 3700 basierendes Prüf- und Zertifizierungsprogramm an, ohne zertifizierte Produkte zu nennen. Am 16. April 2026 berichtete pv magazine USA, APsystems und CraftStrom hätten erklärt, ihre Produkte seien für Einwohner von Maine erhältlich, und EcoFlow
-- Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
+- Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
 - Über 420 W geht binnen 30 Tagen eine Meldung an den Versorger
 - <strong>Absatz 5 verlangt von Kunden mit einem System über 420 W, den Versorger binnen 30 Tagen nach der Installation in einem von der Commission vorgeschriebenen Formular zu informieren.</strong> Die Meldung muss mindestens Anschlussadresse, Wechselrichterleistung und eine Konformitätserklärung ent
 - Die Seite von Versant Power zu Balkonsolar, gelesen am 23. Dezember 2026, nennt das Formular auf der Seite „Plug-In Solar“ der Maine Public Utilities Commission; es kann per E-Mail oder Post an Versant gesendet werden. Versant gibt an, Steckersysteme weder zu installieren, zu prüfen noch zu genehmig
@@ -2114,7 +2114,7 @@
 - PromptQuorum hat nichts gemessen. NRCM (9. April 2026) nennt unter Berufung auf das Office of the Public Advocate von Maine fast 20 Prozent weniger Stromkosten für einen Durchschnittshaushalt mit einem 1.200-W-System; das ist die Wiedergabe einer Schätzung einer Behörde durch eine Interessengruppe, 
 - [Steckersolar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states) -- Überblick über alle Bundesstaaten
 - [Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah) -- Vergleich mit Utahs HB 340
-- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) -- Heimbatterie-Empfehlungen
+- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us) -- Heimbatterie-Empfehlungen
 - [EcoFlow vs. Anker vs. Zendure](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- Ökosystem-Vergleich
 - [Legislative von Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — Verlauf, Unterzeichnung am 6. April 2026, gelesen am 23. Dezember 2026
 - [Legislative von Maine: Gesetz Public Law 2025, Chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — vollständiger dreiseitiger Text, gelesen am 23. Dezember 2026
@@ -2166,7 +2166,7 @@
 - La loi admet trois voies de certification ; les informations sur les produits divergent
 - <strong>Le texte promulgué définit un système éligible par trois voies alternatives : listé ou certifié selon UL 3700 et d\'autres normes UL applicables ou le National Electrical Code pour les systèmes enfichables ; listé ou certifié selon une norme comparable d\'un laboratoire d\'essai reconnu au n
 - UL Solutions a annoncé le 8 janvier 2026 son programme d\'essais et de certification fondé sur UL 3700, sans nommer de produit certifié. Le 16 avril 2026, pv magazine USA a rapporté qu\'APsystems et CraftStrom disaient que leurs produits étaient disponibles pour les habitants du Maine, et qu\'EcoFlo
-- Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar"
+- Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar"
 - Au-delà de 420 W, une notification est due au fournisseur sous 30 jours
 - <strong>Le paragraphe 5 exige d\'un client dont le système dépasse 420 W qu\'il informe le fournisseur, dans un formulaire prescrit par la Commission, dans les 30 jours suivant l\'installation.</strong> La notification doit comporter au moins l\'adresse de service, la capacité de l\'onduleur et une 
 - La page de Versant Power sur le solaire de balcon, lue le 23 décembre 2026, indique que le formulaire se trouve sur la page « Plug-In Solar » de la Maine Public Utilities Commission et peut être envoyé par e-mail ou par courrier à Versant, qui déclare ne pas installer, inspecter ni approuver les sys
@@ -2189,7 +2189,7 @@
 - PromptQuorum n\'a rien mesuré. NRCM (9 avril 2026) cite le Office of the Public Advocate du Maine pour près de 20 % de moins sur la facture d\'électricité d\'un ménage moyen avec un système de 1 200 W ; il s\'agit du compte rendu, par un groupe de défense, d\'une estimation d\'un organisme public, e
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states) -- aperçu État par État
 - [Le solaire de balcon est-il légal dans l\'Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah) -- comparaison avec la loi HB 340 de l\'Utah
-- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) -- sélection de batteries domestiques
+- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us) -- sélection de batteries domestiques
 - [EcoFlow vs. Anker vs. Zendure](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparaison d\'écosystèmes
 - [Législature du Maine : LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — historique, signature le 6 avril 2026, lu le 23 décembre 2026
 - [Législature du Maine : loi Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texte complet de trois pages, lu le 23 décembre 2026
@@ -2230,7 +2230,7 @@
 - 法律は3つの認証ルートを認め、製品の報道は食い違う
 - <strong>成立した条文は、適格なシステムを3つの選択肢で定めています。プラグイン式システム向けのUL 3700およびその他の該当するUL規格または全米電気規定で登録・認証されたもの、全国認定試験機関による同等の規格で登録・認証されたもの、または電気技師審査会が規則で採用した全米電気規定に沿って構成されたものです。</strong>二次的な報道の中にはUL 3700を必須とするものがあります。pv magazine USA（2026年4月16日）はこの選択肢に触れており、NRCM（2026年4月9日）は、秋にはUL 3700への適合をうたう製品に注意するよう勧めています。
 - UL Solutionsは2026年1月8日にUL 3700に基づく試験・認証プログラムを発表しましたが、認証済み製品の名前は挙げていません。pv magazine USAは2026年4月16日、APsystemsとCraftStromが自社製品はメイン州の住民が入手できると述べたこと、EcoFlowは法律の施行と同時にSTREAMマイクロインバーターをメイン州で販売する予定で、STREAM UltraについてはULと認証の件で連絡を取っていると述べたことを報じました。2026年12月17日には、Hoymilesが、決められた部品の組み合わせについてCSA GroupからシステムレベルのUL 
-- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれ
+- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれ
 - <strong>第5項は、420Wを超えるシステムの顧客に対し、設置後30日以内に、委員会が定める様式で電力会社へ届け出ることを求めています。</strong>届出には、少なくとも住所、インバーターの容量、条文を満たしているとの陳述を含める必要があり、条文によれば、電力会社は条件に合うシステムの設置を拒否できません。
 - Versant Powerのバルコニーソーラーのページ（2026年12月23日に読み取り）によると、様式はメイン州公益事業委員会の「Plug-In Solar」のページにあり、Versantへメールまたは郵送で提出できます。Versantは、プラグイン式システムの設置・検査・承認は行わず、安全上の危険が生じた場合は供給を止めることがあるとしています。PromptQuorumは委員会のページを読み取れず（HTTP 403）、2026年12月23日の検索ではCentral Maine Powerのプラグイン式ソーラーのページを見つけられませんでした。どの様式と宛先を使うかは電力会社に尋ねてください
 - 条文が扱うのは他人所有の構造物で、賃貸契約の条項ではない
@@ -2251,7 +2251,7 @@
 - PromptQuorumは測定していません。NRCM（2026年4月9日）は、メイン州の公益事業担当官事務所（Office of the Public Advocate）の見積もりとして、1,200Wのシステムで平均的な世帯の電気料金が20%近く下がるとしています。これは州機関の見積もりを擁護団体が伝えたもので、実際の節約額は使用量と日照によります。
 - [米国の州別プラグイン式ソーラー法](/ja/balcony-solar/balcony-solar-legal-us-states) -- 州ごとの概要
 - [ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah) -- ユタ州HB 340との比較
-- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家庭用蓄電池の候補
+- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us) -- 家庭用蓄電池の候補
 - [EcoFlow・Anker・Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- エコシステム比較
 - [メイン州議会：LD 1730（SP 676）、Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 経過、2026年4月6日の署名（2026年12月23日に読み取り）
 - [メイン州議会：成立した法律 Public Law 2025, chapter 644（PDF）](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 3ページの全文（2026年12月23日に読み取り）
@@ -2290,7 +2290,7 @@
 - <strong>不是法律或电气方面的建议。</strong>本文概述了2026年12月23日读取的公开文件。请核对现行法规，并在依赖前询问您的电力公司、持证电工或律师。
 - <strong>成文法案文本以三种备选方式界定符合条件的系统：按UL 3700及其他适用的UL标准或针对插电式系统的《美国国家电气规范》列名或认证；按全国认可测试实验室的同等标准列名或认证；或按电工审查委员会通过规则采用的《美国国家电气规范》配置。</strong>一些二手报道称UL 3700为必需；pv magazine USA（2026年4月16日）提到了这些备选方式，NRCM（2026年4月9日）则建议买家在秋季留意标明符合UL 3700的产品。
 - UL Solutions于2026年1月8日宣布了基于UL 3700的测试与认证计划，但未列出已认证产品。pv magazine USA于2026年4月16日报道，APsystems和CraftStrom表示其产品可供缅因州居民购买，EcoFlow计划在法律生效时在缅因州销售其STREAM微型逆变器，并已就STREAM Ultra与UL联系认证事宜。2026年12月17日，该刊报道了Hoymiles的说法：CSA Group为一组限定的组件签发了系统级UL 3700证书，这种配置可能需要对主配电盘施工。PromptQuorum未核实任何证书或产品供货情况，且2026年12月23日无法读取Eco
-- 硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。
+- 硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。
 - <strong>第5款要求系统超过420瓦的客户，在安装后30天内按委员会规定的表格通知电力公司。</strong>通知至少须包含服务地址、逆变器容量和符合本条规定的声明，按文本，电力公司不得拒绝符合规定的系统的安装。
 - Versant Power的阳台太阳能页面（2026年12月23日读取）称，表格位于缅因州公用事业委员会的“Plug-In Solar”页面，可通过电子邮件或邮寄方式发给Versant；Versant表示其不安装、检查或批准插电式系统，若系统造成安全隐患，可能中止供电。PromptQuorum无法读取委员会页面（HTTP 403），2026年12月23日的搜索中也没有找到Central Maine Power关于插电式太阳能的页面；请向您的电力公司询问所用的表格和地址。
 - <strong>第8款适用于在非自有建筑上或其中安装或运行符合条件系统的客户：不得损害建筑结构的完整性，不得违反州或地方的建筑、消防或分区规定，拆除时客户须恢复建筑原状。</strong>PromptQuorum读取的三页成文法案文本未提及租约、房东同意或业主协会（HOA）。
@@ -2307,7 +2307,7 @@
 - PromptQuorum未做测量。NRCM（2026年4月9日）引用缅因州公共倡导办公室（Office of the Public Advocate）的估算，称使用1,200瓦系统可使普通家庭的电费下降近20%；这是倡导团体转述的政府机构估算，实际节省取决于用电量和日照。
 - [美国各州插电式太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states) -- 各州概览
 - [犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah) -- 与犹他州HB 340的对比
-- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家用电池推荐
+- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us) -- 家用电池推荐
 - [EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 生态系统对比
 - [缅因州议会：LD 1730（SP 676），Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 进展记录、2026年4月6日签署，读取于2026年12月23日
 - [缅因州议会：成文法律 Public Law 2025, chapter 644（PDF）](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 三页全文，读取于2026年12月23日
@@ -2361,7 +2361,7 @@
 - La ley admite tres vías de certificación; los informes sobre productos difieren
 - <strong>El texto promulgado define un sistema elegible por tres alternativas: listado o certificado según UL 3700 y otras normas UL aplicables o el National Electrical Code para sistemas enchufables; listado o certificado según una norma comparable de un laboratorio de pruebas reconocido a nivel nac
 - UL Solutions anunció el 8 de enero de 2026 su programa de pruebas y certificación basado en UL 3700, sin nombrar productos certificados. El 16 de abril de 2026, pv magazine USA informó de que APsystems y CraftStrom dijeron que sus productos estaban disponibles para residentes de Maine, y de que EcoF
-- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
+- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
 - Sobre 420 W, el aviso a la eléctrica se da en 30 días
 - <strong>El apartado 5 exige que el cliente con un sistema de más de 420 W avise a la eléctrica, en un formulario prescrito por la Comisión, en los 30 días siguientes a la instalación.</strong> El aviso debe incluir al menos la dirección de servicio, la capacidad del inversor y una declaración de cum
 - La página de Versant Power sobre solar de balcón, leída el 23 de diciembre de 2026, indica que el formulario está en la página «Plug-In Solar» de la Maine Public Utilities Commission y puede enviarse por correo electrónico o postal a Versant, que afirma que no instala, inspecciona ni aprueba sistema
@@ -2388,7 +2388,7 @@
 - PromptQuorum no ha medido nada. NRCM (9 de abril de 2026) cita a la Office of the Public Advocate de Maine para casi un 20 % menos en la factura eléctrica de un hogar medio con un sistema de 1.200 W; es el relato de un grupo de defensa sobre una estimación de un organismo público, y el ahorro real d
 - [Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado
 - [¿Es legal el solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah) -- comparación con la HB 340 de Utah
-- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) -- selección de baterías domésticas
+- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us) -- selección de baterías domésticas
 - [EcoFlow vs. Anker vs. Zendure](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparativa de ecosistemas
 - [Legislatura de Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — historial, firma el 6 de abril de 2026, leído el 23 de diciembre de 2026
 - [Legislatura de Maine: ley Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texto completo de tres páginas, leído el 23 de diciembre de 2026
@@ -2441,7 +2441,7 @@
 - A lei admite três vias de certificação; os relatos sobre produtos divergem
 - <strong>O texto promulgado define um sistema elegível por três alternativas: listado ou certificado conforme a UL 3700 e outras normas UL aplicáveis ou o National Electrical Code para sistemas plug-in; listado ou certificado conforme uma norma comparável de um laboratório de testes reconhecido nacio
 - A UL Solutions anunciou em 8 de janeiro de 2026 seu programa de testes e certificação baseado na UL 3700, sem citar produtos certificados. Em 16 de abril de 2026, a pv magazine USA relatou que APsystems e CraftStrom disseram que seus produtos estavam disponíveis para moradores do Maine, e que a EcoF
-- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
+- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
 - Acima de 420 W, o aviso à concessionária é feito em 30 dias
 - <strong>O item 5 exige que o cliente com um sistema acima de 420 W avise a concessionária, em formulário prescrito pela Comissão, em até 30 dias após a instalação.</strong> O aviso deve incluir pelo menos o endereço de serviço, a capacidade do inversor e uma declaração de conformidade, e, segundo o 
 - A página da Versant Power sobre solar de varanda, lida em 23 de dezembro de 2026, diz que o formulário está na página «Plug-In Solar» da Maine Public Utilities Commission e pode ser enviado por e-mail ou correio à Versant, que afirma não instalar, inspecionar nem aprovar sistemas plug-in e poder cor
@@ -2468,7 +2468,7 @@
 - A PromptQuorum não mediu nada. A NRCM (9 de abril de 2026) cita o Office of the Public Advocate do Maine para quase 20 % a menos na conta de luz de uma residência média com um sistema de 1.200 W; é o relato de um grupo de defesa sobre uma estimativa de um órgão público, e a economia real depende do 
 - [Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado
 - [O solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah) -- comparação com a HB 340 de Utah
-- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) -- seleção de baterias residenciais
+- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us) -- seleção de baterias residenciais
 - [EcoFlow vs. Anker vs. Zendure](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparação de ecossistemas
 - [Legislatura do Maine: LD 1730 (SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — histórico, sanção em 6 de abril de 2026, lido em 23 de dezembro de 2026
 - [Legislatura do Maine: lei Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — texto completo de três páginas, lido em 23 de dezembro de 2026
@@ -2520,7 +2520,7 @@
 - يقبل القانون ثلاثة مسارات للاعتماد وتختلف تقارير المنتجات
 - <strong>يعرّف النص الصادر النظام المؤهل بثلاثة بدائل: مدرج أو معتمد وفق UL 3700 ومعايير UL الأخرى المنطبقة أو National Electrical Code للأنظمة القابلة للتوصيل؛ أو مدرج أو معتمد وفق معيار مماثل من مختبر اختبار معتمد وطنيًا؛ أو مهيأ وفق National Electrical Code الذي اعتمده مجلس فحص الكهربائيين بقاعدة.
 - أعلنت UL Solutions في 8 يناير 2026 برنامج الاختبار والاعتماد المبني على UL 3700 دون ذكر منتجات معتمدة. وفي 16 أبريل 2026 أفادت pv magazine USA بأن APsystems وCraftStrom قالتا إن منتجاتهما متاحة لسكان مين، وبأن EcoFlow تخطط لبيع العاكس الدقيق STREAM في مين فور سريان القانون وهي على اتصال مع UL بشأن S
-- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:un
+- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:un
 - فوق 420 واط يُرسل إخطار إلى شركة الكهرباء خلال 30 يومًا
 - <strong>تشترط الفقرة 5 على العميل الذي لديه نظام فوق 420 واط إخطار شركة الكهرباء، بنموذج تحدده اللجنة، خلال 30 يومًا من التركيب.</strong> ويجب أن يتضمن الإخطار على الأقل عنوان الخدمة وسعة العاكس وإقرارًا بالامتثال، وبحسب النص لا يجوز لشركة الكهرباء رفض تركيب نظام مطابق.
 - تذكر صفحة Versant Power عن الطاقة الشمسية للشرفات، التي قُرئت في 23 ديسمبر 2026، أن النموذج موجود في صفحة «Plug-In Solar» التابعة للجنة المرافق العامة في مين ويمكن إرساله إلى Versant بالبريد الإلكتروني أو العادي؛ وتقول Versant إنها لا تركّب الأنظمة القابلة للتوصيل ولا تفحصها ولا توافق عليها، وإنها ق
@@ -2547,7 +2547,7 @@
 - لم تُجرِ PromptQuorum أي قياس. تنقل NRCM (9 أبريل 2026) عن مكتب المدافع العام في مين (Office of the Public Advocate) انخفاضًا يقارب 20 في المئة في فاتورة الكهرباء لمنزل متوسط مع نظام 1,200 واط؛ وهذا نقل من جهة مناصرة لتقدير جهة حكومية، ويعتمد التوفير الفعلي على الاستهلاك وأشعة الشمس.
 - [قوانين الطاقة الشمسية القابلة للتوصيل حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) -- نظرة عامة ولاية بولاية
 - [هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah) -- مقارنة مع HB 340 في يوتا
-- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) -- ترشيحات بطاريات المنازل
+- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us) -- ترشيحات بطاريات المنازل
 - [EcoFlow مقابل Anker مقابل Zendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- مقارنة المنظومات
 - [الهيئة التشريعية في مين: LD 1730 (SP 676)، Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — السجل، التوقيع في 6 أبريل 2026، قُرئ في 23 ديسمبر 2026
 - [الهيئة التشريعية في مين: القانون الصادر Public Law 2025, chapter 644 (PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — النص الكامل من ثلاث صفحات، قُرئ في 23 ديسمبر 2026
@@ -2591,7 +2591,7 @@
 - 법은 세 가지 인증 경로를 인정하며 제품 보도는 엇갈립니다
 - <strong>확정된 조문은 적격 시스템을 세 가지 대안으로 정의합니다. 플러그인 시스템용 UL 3700 및 기타 해당 UL 규격 또는 미국 전기 규정에 따라 등재·인증된 것, 전국 공인 시험기관의 동등한 규격으로 등재·인증된 것, 또는 전기기사 심사위원회가 규칙으로 채택한 미국 전기 규정에 따라 구성된 것입니다.</strong> 일부 2차 보도는 UL 3700을 필수로 설명합니다. pv magazine USA(2026년 4월 16일)는 이 대안을 언급했고, NRCM(2026년 4월 9일)은 가을에 UL 3700 적합을 내세우는 제
 - UL Solutions는 2026년 1월 8일 UL 3700 기반 시험·인증 프로그램을 발표했지만 인증된 제품을 거명하지 않았습니다. pv magazine USA는 2026년 4월 16일 APsystems와 CraftStrom이 자사 제품을 메인주 주민이 구입할 수 있다고 밝혔고, EcoFlow는 법 시행과 동시에 STREAM 마이크로인버터를 메인주에서 판매할 계획이며 STREAM Ultra는 UL과 인증 문제로 연락 중이라고 밝혔다고 보도했습니다. 2026년 12월 17일에는 Hoymiles가 정해진 부품 조합에 대해 CSA Gr
-- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한
+- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한
 - 420W 초과는 30일 이내에 전력회사에 통보합니다
 - <strong>제5항은 420W를 넘는 시스템을 설치한 고객이 설치 후 30일 이내에 위원회가 정한 양식으로 전력회사에 통보하도록 요구합니다.</strong> 통보에는 최소한 서비스 주소, 인버터 용량, 조문을 충족한다는 진술이 포함되어야 하며, 조문에 따르면 전력회사는 규정에 맞는 시스템의 설치를 거부할 수 없습니다.
 - Versant Power의 발코니 태양광 페이지(2026년 12월 23일에 읽음)는 양식이 메인주 공공시설위원회의 "Plug-In Solar" 페이지에 있으며 Versant에 이메일이나 우편으로 보낼 수 있다고 안내합니다. Versant는 플러그인 시스템을 설치·검사·승인하지 않으며 안전상 위험이 생기면 공급을 끊을 수 있다고 밝힙니다. PromptQuorum은 위원회 페이지를 읽지 못했고(HTTP 403), 2026년 12월 23일 검색에서 Central Maine Power의 플러그인 태양광 페이지를 찾지 못했습니다. 어떤 양식
@@ -2613,7 +2613,7 @@
 - PromptQuorum은 측정한 바가 없습니다. NRCM(2026년 4월 9일)은 메인주 공익옹호관실(Office of the Public Advocate)의 추정을 인용해 1,200W 시스템이 평균 가구의 전기요금을 20% 가까이 줄일 수 있다고 합니다. 이는 옹호 단체가 전한 기관 추정치이며, 실제 절약액은 사용량과 일조량에 따라 달라집니다.
 - [미국 주별 플러그인 태양광 법](/ko/balcony-solar/balcony-solar-legal-us-states) -- 주별 개요
 - [유타주에서 발코니 태양광이 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah) -- 유타주 HB 340과의 비교
-- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 가정용 배터리 추천
+- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us) -- 가정용 배터리 추천
 - [EcoFlow vs. Anker vs. Zendure](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 생태계 비교
 - [메인주 의회: LD 1730(SP 676), Chapter 644](https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1730&PID=1456&snum=132) — 경과, 2026년 4월 6일 서명, 2026년 12월 23일에 읽음
 - [메인주 의회: 확정 법률 Public Law 2025, chapter 644(PDF)](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132) — 3쪽 전문, 2026년 12월 23일에 읽음

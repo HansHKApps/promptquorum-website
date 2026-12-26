@@ -31,7 +31,7 @@
 - [MLX vs Ollama vs llama.cpp: quick comparison](/prompt-bites/mlx-vs-ollama-vs-llamacpp)
 - [Convert an Ollama model to MLX](/prompt-bites/convert-ollama-model-to-mlx)
 - [Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)
-- [Apple Silicon local LLM guide](/local-llms/apple-silicon-local-llm-guide-2026)
+- [Apple Silicon local LLM guide](/local-llms/apple-silicon-local-llm-guide)
 - [Ollama latest version: what\'s new?](/prompt-bites/ollama-latest-version)
 - [Ollama: MLX preview announcement](https://ollama.com/blog/mlx) — version 0.19, benchmark figures, M5 support
 - [Ollama release notes](https://github.com/ollama/ollama/releases) — MLX default in 0.40.0 and later changes
@@ -64,7 +64,7 @@
 - [MLX vs Ollama vs llama.cpp: Kurzvergleich](/de/prompt-bites/mlx-vs-ollama-vs-llamacpp)
 - [Ollama-Modell nach MLX konvertieren](/de/prompt-bites/convert-ollama-model-to-mlx)
 - [Ollama vs LM Studio](/de/prompt-bites/ollama-vs-lm-studio)
-- [Leitfaden: lokale LLMs auf Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide-2026)
+- [Leitfaden: lokale LLMs auf Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide)
 - [Ollama neueste Version: Was ist neu?](/de/prompt-bites/ollama-latest-version)
 - [Ollama: Ankündigung der MLX-Vorschau](https://ollama.com/blog/mlx) — Version 0.19, Benchmarkwerte, M5-Unterstützung
 - [Ollama Release Notes](https://github.com/ollama/ollama/releases) — MLX als Standard ab 0.40.0 und spätere Änderungen
@@ -96,7 +96,7 @@
 - [MLX vs Ollama vs llama.cpp : comparaison rapide](/fr/prompt-bites/mlx-vs-ollama-vs-llamacpp)
 - [Convertir un modèle Ollama vers MLX](/fr/prompt-bites/convert-ollama-model-to-mlx)
 - [Ollama vs LM Studio](/fr/prompt-bites/ollama-vs-lm-studio)
-- [Guide des LLM locaux sur Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide-2026)
+- [Guide des LLM locaux sur Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide)
 - [Ollama dernière version : quoi de neuf ?](/fr/prompt-bites/ollama-latest-version)
 - [Ollama : annonce de la préversion MLX](https://ollama.com/blog/mlx) — version 0.19, chiffres du benchmark, prise en charge M5
 - [Notes de version d\'Ollama](https://github.com/ollama/ollama/releases) — MLX par défaut depuis 0.40.0 et évolutions suivantes
@@ -125,7 +125,7 @@
 - [MLX vs Ollama vs llama.cpp：簡単比較](/ja/prompt-bites/mlx-vs-ollama-vs-llamacpp)
 - [OllamaのモデルをMLXに変換する](/ja/prompt-bites/convert-ollama-model-to-mlx)
 - [Ollama vs LM Studio](/ja/prompt-bites/ollama-vs-lm-studio)
-- [Apple SiliconのローカルLLMガイド](/ja/local-llms/apple-silicon-local-llm-guide-2026)
+- [Apple SiliconのローカルLLMガイド](/ja/local-llms/apple-silicon-local-llm-guide)
 - [Ollama最新バージョン：新機能は？](/ja/prompt-bites/ollama-latest-version)
 - [Ollama：MLXプレビューの発表](https://ollama.com/blog/mlx) — バージョン0.19、ベンチマーク値、M5対応
 - [Ollamaのリリースノート](https://github.com/ollama/ollama/releases) — 0.40.0からのMLX標準化とその後の変更
@@ -154,7 +154,7 @@
 - [MLX vs Ollama vs llama.cpp：快速对比](/zh/prompt-bites/mlx-vs-ollama-vs-llamacpp)
 - [将 Ollama 模型转换为 MLX](/zh/prompt-bites/convert-ollama-model-to-mlx)
 - [Ollama vs LM Studio](/zh/prompt-bites/ollama-vs-lm-studio)
-- [Apple Silicon 本地 LLM 指南](/zh/local-llms/apple-silicon-local-llm-guide-2026)
+- [Apple Silicon 本地 LLM 指南](/zh/local-llms/apple-silicon-local-llm-guide)
 - [Ollama 最新版本：有什么新功能？](/zh/prompt-bites/ollama-latest-version)
 - [Ollama：MLX 预览版公告](https://ollama.com/blog/mlx) — 0.19 版、基准数据、M5 支持
 - [Ollama 发行说明](https://github.com/ollama/ollama/releases) — 0.40.0 起默认使用 MLX 及之后的变化
@@ -188,7 +188,7 @@
 - [MLX vs Ollama vs llama.cpp: comparação rápida](/pt/prompt-bites/mlx-vs-ollama-vs-llamacpp)
 - [Converter um modelo do Ollama para MLX](/pt/prompt-bites/convert-ollama-model-to-mlx)
 - [Ollama vs LM Studio](/pt/prompt-bites/ollama-vs-lm-studio)
-- [Guia de LLMs locais no Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide-2026)
+- [Guia de LLMs locais no Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide)
 - [Ollama última versão: o que há de novo?](/pt/prompt-bites/ollama-latest-version)
 - [Ollama: anúncio da prévia do MLX](https://ollama.com/blog/mlx) — versão 0.19, números do benchmark, suporte ao M5
 - [Notas de versão do Ollama](https://github.com/ollama/ollama/releases) — MLX como padrão a partir da 0.40.0 e mudanças posteriores
@@ -222,7 +222,7 @@
 - [MLX vs Ollama vs llama.cpp: comparación rápida](/es/prompt-bites/mlx-vs-ollama-vs-llamacpp)
 - [Convertir un modelo de Ollama a MLX](/es/prompt-bites/convert-ollama-model-to-mlx)
 - [Ollama vs LM Studio](/es/prompt-bites/ollama-vs-lm-studio)
-- [Guía de LLM locales en Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide-2026)
+- [Guía de LLM locales en Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide)
 - [Ollama última versión: ¿qué hay de nuevo?](/es/prompt-bites/ollama-latest-version)
 - [Ollama: anuncio de la vista previa de MLX](https://ollama.com/blog/mlx) — versión 0.19, cifras del benchmark, compatibilidad con M5
 - [Notas de versión de Ollama](https://github.com/ollama/ollama/releases) — MLX por defecto desde la 0.40.0 y cambios posteriores
@@ -252,7 +252,7 @@
 - [MLX مقابل Ollama مقابل llama.cpp: مقارنة سريعة](/ar/prompt-bites/mlx-vs-ollama-vs-llamacpp)
 - [تحويل نموذج Ollama إلى MLX](/ar/prompt-bites/convert-ollama-model-to-mlx)
 - [Ollama مقابل LM Studio](/ar/prompt-bites/ollama-vs-lm-studio)
-- [دليل النماذج المحلية على Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide-2026)
+- [دليل النماذج المحلية على Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide)
 - [أحدث إصدار من Ollama: ما الجديد؟](/ar/prompt-bites/ollama-latest-version)
 - [Ollama: إعلان معاينة MLX](https://ollama.com/blog/mlx) — الإصدار 0.19 وأرقام الاختبار ودعم M5
 - [ملاحظات إصدارات Ollama](https://github.com/ollama/ollama/releases) — MLX افتراضياً منذ 0.40.0 والتغييرات اللاحقة

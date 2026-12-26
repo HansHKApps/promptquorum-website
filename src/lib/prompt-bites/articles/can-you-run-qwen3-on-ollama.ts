@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Developers wanting to run Qwen 3 models locally',
-    parentArticle: '/local-llms/run-qwen-locally-guide-2026',
+    parentArticle: '/local-llms/run-qwen-locally-guide',
     siblingBites: ['which-ollama-models-support-vision', 'ollama-128k-context-models'],
     is_living_page: false,
     quickAnswerTop: {
@@ -61,7 +61,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Which Qwen 3 Size to Pick',
         content: [
           '<strong>Pick by available VRAM: on an 8 GB graphics card, the 8B model at Q4_K_M is the practical choice.</strong> The download sizes below come from the Ollama library; the VRAM figures are planning estimates, because the context window needs memory on top of the weights.',
-          'For coding, 14B is the step up from 8B and needs a 12 GB card. Qwen3-Coder is a separate model family on Ollama. For more detail, see the [guide to running Qwen locally](/local-llms/run-qwen-locally-guide-2026).',
+          'For coding, 14B is the step up from 8B and needs a 12 GB card. Qwen3-Coder is a separate model family on Ollama. For more detail, see the [guide to running Qwen locally](/local-llms/run-qwen-locally-guide).',
           'Ollama lists a 40K context window for most sizes and 256K for 4B, 30B and 235B. By default Ollama uses only 4k context below 24 GiB of VRAM; raise it in the app settings or with <code>OLLAMA_CONTEXT_LENGTH</code> ([context length docs](https://docs.ollama.com/context-length)).',
         ],
         columns: ['VRAM (estimate)', 'Qwen 3 Size', 'Download', 'Best For'],
@@ -112,7 +112,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Related Guides',
         items: [
           '[The best Ollama models right now](/prompt-bites/best-ollama-models-right-now)',
-          '[Guide to running Qwen locally](/local-llms/run-qwen-locally-guide-2026)',
+          '[Guide to running Qwen locally](/local-llms/run-qwen-locally-guide)',
           '[How much VRAM a local LLM needs](/local-llms/how-much-vram-local-llm)',
         ],
       },
@@ -170,7 +170,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Die richtige Qwen 3-Größe wählen',
         content: [
           '<strong>Wählen Sie nach verfügbarem VRAM: Auf einer Grafikkarte mit 8 GB ist das 8B-Modell in Q4_K_M die praktische Wahl.</strong> Die Downloadgrößen unten stammen aus der Ollama-Bibliothek; die VRAM-Angaben sind Planungsschätzungen, denn das Kontextfenster braucht zusätzlich Speicher.',
-          'Für Programmieraufgaben ist 14B die nächste Stufe nach 8B und braucht eine 12-GB-Karte. Qwen3-Coder ist bei Ollama eine eigene Modellfamilie. Mehr dazu im [Leitfaden zum lokalen Ausführen von Qwen](/de/local-llms/run-qwen-locally-guide-2026).',
+          'Für Programmieraufgaben ist 14B die nächste Stufe nach 8B und braucht eine 12-GB-Karte. Qwen3-Coder ist bei Ollama eine eigene Modellfamilie. Mehr dazu im [Leitfaden zum lokalen Ausführen von Qwen](/de/local-llms/run-qwen-locally-guide).',
           'Ollama gibt für die meisten Größen ein Kontextfenster von 40K an, für 4B, 30B und 235B 256K. Standardmäßig nutzt Ollama unter 24 GiB VRAM nur 4k Kontext; erhöhen Sie ihn in den App-Einstellungen oder mit <code>OLLAMA_CONTEXT_LENGTH</code> ([Dokumentation zur Kontextlänge](https://docs.ollama.com/context-length)).',
         ],
         columns: ['VRAM (Schätzung)', 'Qwen 3-Größe', 'Download', 'Geeignet für'],
@@ -221,7 +221,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Verwandte Anleitungen',
         items: [
           '[Die besten Ollama-Modelle aktuell](/de/prompt-bites/best-ollama-models-right-now)',
-          '[Leitfaden: Qwen lokal ausführen](/de/local-llms/run-qwen-locally-guide-2026)',
+          '[Leitfaden: Qwen lokal ausführen](/de/local-llms/run-qwen-locally-guide)',
           '[Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm)',
         ],
       },
@@ -279,7 +279,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Quelle taille de Qwen 3 choisir',
         content: [
           '<strong>Choisissez selon la VRAM disponible : sur une carte graphique de 8 Go, le 8B en Q4_K_M est le choix pratique.</strong> Les tailles de téléchargement viennent de la bibliothèque Ollama ; les valeurs de VRAM sont des estimations, car la fenêtre de contexte consomme de la mémoire en plus.',
-          'Pour le code, le 14B est le palier au-dessus du 8B et demande une carte de 12 Go. Qwen3-Coder est une famille distincte sur Ollama. Voir le [guide pour exécuter Qwen localement](/fr/local-llms/run-qwen-locally-guide-2026).',
+          'Pour le code, le 14B est le palier au-dessus du 8B et demande une carte de 12 Go. Qwen3-Coder est une famille distincte sur Ollama. Voir le [guide pour exécuter Qwen localement](/fr/local-llms/run-qwen-locally-guide).',
           'Ollama indique une fenêtre de contexte de 40K pour la plupart des tailles et de 256K pour les 4B, 30B et 235B. Par défaut, sous 24 Gio de VRAM, Ollama n\'utilise que 4k de contexte ; augmentez-le dans les réglages de l\'application ou avec <code>OLLAMA_CONTEXT_LENGTH</code> ([documentation sur le contexte](https://docs.ollama.com/context-length)).',
         ],
         columns: ['VRAM (estimation)', 'Taille Qwen 3', 'Téléchargement', 'Idéal pour'],
@@ -330,7 +330,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Guides associés',
         items: [
           '[Les meilleurs modèles Ollama du moment](/fr/prompt-bites/best-ollama-models-right-now)',
-          '[Guide : exécuter Qwen localement](/fr/local-llms/run-qwen-locally-guide-2026)',
+          '[Guide : exécuter Qwen localement](/fr/local-llms/run-qwen-locally-guide)',
           '[Quelle VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm)',
         ],
       },
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Qwen 3 のサイズ選択',
         content: [
           '<strong>利用できる VRAM で選びます。8 GB のグラフィックカードなら Q4_K_M の 8B が実用的です。</strong>下の表のダウンロードサイズは Ollama ライブラリの値です。VRAM はコンテキスト分のメモリも必要なため、あくまで目安です。',
-          'コーディングでは 14B が 8B の次の段階で、12 GB のカードが必要です。Qwen3-Coder は Ollama では別のモデルファミリーです。詳しくは[Qwen をローカルで実行するガイド](/ja/local-llms/run-qwen-locally-guide-2026)をご覧ください。',
+          'コーディングでは 14B が 8B の次の段階で、12 GB のカードが必要です。Qwen3-Coder は Ollama では別のモデルファミリーです。詳しくは[Qwen をローカルで実行するガイド](/ja/local-llms/run-qwen-locally-guide)をご覧ください。',
           'Ollama の表示では、コンテキスト長は多くのサイズが 40K、4B、30B、235B が 256K です。ただし VRAM が 24 GiB 未満の場合、Ollama の既定値は 4k です。アプリの設定か <code>OLLAMA_CONTEXT_LENGTH</code> で増やせます（[コンテキスト長のドキュメント](https://docs.ollama.com/context-length)）。',
         ],
         columns: ['VRAM（目安）', 'Qwen 3 サイズ', 'ダウンロード', '用途'],
@@ -439,7 +439,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '関連ガイド',
         items: [
           '[現在のおすすめ Ollama モデル](/ja/prompt-bites/best-ollama-models-right-now)',
-          '[Qwen をローカルで実行するガイド](/ja/local-llms/run-qwen-locally-guide-2026)',
+          '[Qwen をローカルで実行するガイド](/ja/local-llms/run-qwen-locally-guide)',
           '[ローカル LLM に必要な VRAM](/ja/local-llms/how-much-vram-local-llm)',
         ],
       },
@@ -497,7 +497,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '选择哪个Qwen 3规格',
         content: [
           '<strong>按可用VRAM选择：8 GB显卡上，Q4_K_M的8B模型是实用之选。</strong>下表的下载大小来自Ollama模型库；VRAM为规划估算值，因为上下文窗口还要额外占用内存。',
-          '写代码时，14B是8B之上的下一档，需要12 GB显卡。Qwen3-Coder在Ollama上是独立的模型系列。详见[本地运行Qwen指南](/zh/local-llms/run-qwen-locally-guide-2026)。',
+          '写代码时，14B是8B之上的下一档，需要12 GB显卡。Qwen3-Coder在Ollama上是独立的模型系列。详见[本地运行Qwen指南](/zh/local-llms/run-qwen-locally-guide)。',
           'Ollama标注多数规格的上下文窗口为40K，4B、30B和235B为256K。但在VRAM低于24 GiB时，Ollama默认只用4k上下文；可在应用设置中调高，或使用<code>OLLAMA_CONTEXT_LENGTH</code>（[上下文长度文档](https://docs.ollama.com/context-length)）。',
         ],
         columns: ['VRAM（估算）', 'Qwen 3规格', '下载大小', '适用场景'],
@@ -548,7 +548,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '相关指南',
         items: [
           '[当前值得用的Ollama模型](/zh/prompt-bites/best-ollama-models-right-now)',
-          '[本地运行Qwen指南](/zh/local-llms/run-qwen-locally-guide-2026)',
+          '[本地运行Qwen指南](/zh/local-llms/run-qwen-locally-guide)',
           '[本地LLM需要多少VRAM](/zh/local-llms/how-much-vram-local-llm)',
         ],
       },
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Qual tamanho do Qwen 3 escolher',
         content: [
           '<strong>Escolha pela VRAM disponível: em uma placa de vídeo de 8 GB, o 8B em Q4_K_M é a opção prática.</strong> Os tamanhos de download vêm da biblioteca do Ollama; os valores de VRAM são estimativas, porque a janela de contexto consome memória além dos pesos.',
-          'Para programar, o 14B é o degrau acima do 8B e pede uma placa de 12 GB. O Qwen3-Coder é uma família separada no Ollama. Mais detalhes no [guia para executar Qwen localmente](/pt/local-llms/run-qwen-locally-guide-2026).',
+          'Para programar, o 14B é o degrau acima do 8B e pede uma placa de 12 GB. O Qwen3-Coder é uma família separada no Ollama. Mais detalhes no [guia para executar Qwen localmente](/pt/local-llms/run-qwen-locally-guide).',
           'O Ollama informa janela de contexto de 40K para a maioria dos tamanhos e de 256K para 4B, 30B e 235B. Por padrão, com menos de 24 GiB de VRAM o Ollama usa apenas 4k de contexto; aumente nas configurações do app ou com <code>OLLAMA_CONTEXT_LENGTH</code> ([documentação sobre contexto](https://docs.ollama.com/context-length)).',
         ],
         columns: ['VRAM (estimativa)', 'Tamanho do Qwen 3', 'Download', 'Ideal para'],
@@ -657,7 +657,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Guias relacionados',
         items: [
           '[Os melhores modelos do Ollama agora](/pt/prompt-bites/best-ollama-models-right-now)',
-          '[Guia para executar Qwen localmente](/pt/local-llms/run-qwen-locally-guide-2026)',
+          '[Guia para executar Qwen localmente](/pt/local-llms/run-qwen-locally-guide)',
           '[De quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm)',
         ],
       },
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Qué tamaño de Qwen 3 elegir',
         content: [
           '<strong>Elige según la VRAM disponible: en una tarjeta gráfica de 8 GB, el 8B en Q4_K_M es la opción práctica.</strong> Los tamaños de descarga proceden de la biblioteca de Ollama; las cifras de VRAM son estimaciones, porque la ventana de contexto consume memoria adicional.',
-          'Para programar, el 14B es el escalón siguiente al 8B y necesita una tarjeta de 12 GB. Qwen3-Coder es una familia aparte en Ollama. Más detalles en la [guía para ejecutar Qwen en local](/es/local-llms/run-qwen-locally-guide-2026).',
+          'Para programar, el 14B es el escalón siguiente al 8B y necesita una tarjeta de 12 GB. Qwen3-Coder es una familia aparte en Ollama. Más detalles en la [guía para ejecutar Qwen en local](/es/local-llms/run-qwen-locally-guide).',
           'Ollama indica una ventana de contexto de 40K para la mayoría de tamaños y de 256K para 4B, 30B y 235B. Por defecto, con menos de 24 GiB de VRAM Ollama usa solo 4k de contexto; auméntalo en los ajustes de la app o con <code>OLLAMA_CONTEXT_LENGTH</code> ([documentación sobre el contexto](https://docs.ollama.com/context-length)).',
         ],
         columns: ['VRAM (estimada)', 'Tamaño de Qwen 3', 'Descarga', 'Ideal para'],
@@ -766,7 +766,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Guías relacionadas',
         items: [
           '[Los mejores modelos de Ollama ahora](/es/prompt-bites/best-ollama-models-right-now)',
-          '[Guía para ejecutar Qwen en local](/es/local-llms/run-qwen-locally-guide-2026)',
+          '[Guía para ejecutar Qwen en local](/es/local-llms/run-qwen-locally-guide)',
           '[Cuánta VRAM necesita un LLM local](/es/local-llms/how-much-vram-local-llm)',
         ],
       },
@@ -824,7 +824,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'اختيار حجم Qwen 3 المناسب',
         content: [
           '<strong>اختر حسب VRAM المتاحة: على بطاقة رسوميات بسعة 8 GB يكون نموذج 8B بتكميم Q4_K_M الخيار العملي.</strong> أحجام التنزيل أدناه من مكتبة Ollama، أما أرقام VRAM فتقديرات للتخطيط لأن نافذة السياق تستهلك ذاكرة إضافية.',
-          'للبرمجة، 14B هو الدرجة التالية بعد 8B ويحتاج بطاقة 12 GB. أما Qwen3-Coder فعائلة نماذج منفصلة على Ollama. التفاصيل في [دليل تشغيل Qwen محليًا](/ar/local-llms/run-qwen-locally-guide-2026).',
+          'للبرمجة، 14B هو الدرجة التالية بعد 8B ويحتاج بطاقة 12 GB. أما Qwen3-Coder فعائلة نماذج منفصلة على Ollama. التفاصيل في [دليل تشغيل Qwen محليًا](/ar/local-llms/run-qwen-locally-guide).',
           'يذكر Ollama نافذة سياق 40K لمعظم الأحجام و256K لأحجام 4B و30B و235B. لكنه يستخدم افتراضيًا 4k فقط عندما تقل VRAM عن 24 GiB؛ ارفع القيمة من إعدادات التطبيق أو عبر <code>OLLAMA_CONTEXT_LENGTH</code> ([توثيق طول السياق](https://docs.ollama.com/context-length)).',
         ],
         columns: ['VRAM (تقدير)', 'حجم Qwen 3', 'التنزيل', 'الأفضل لـ'],
@@ -875,7 +875,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'أدلة ذات صلة',
         items: [
           '[أفضل نماذج Ollama حاليًا](/ar/prompt-bites/best-ollama-models-right-now)',
-          '[دليل تشغيل Qwen محليًا](/ar/local-llms/run-qwen-locally-guide-2026)',
+          '[دليل تشغيل Qwen محليًا](/ar/local-llms/run-qwen-locally-guide)',
           '[كم يحتاج النموذج المحلي من VRAM](/ar/local-llms/how-much-vram-local-llm)',
         ],
       },
@@ -940,7 +940,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '적합한 Qwen 3 크기 선택 방법',
         content: [
           '<strong>사용 가능한 VRAM에 맞춰 고르십시오. 8 GB 그래픽 카드에서는 Q4_K_M 양자화의 8B 모델이 실용적입니다.</strong> 아래 다운로드 크기는 Ollama 라이브러리 기준이며, VRAM 값은 컨텍스트 창이 추가 메모리를 쓰기 때문에 계획용 추정치입니다.',
-          '코딩에는 14B가 8B 다음 단계이며 12 GB 카드가 필요합니다. Qwen3-Coder는 Ollama에서 별도의 모델 제품군입니다. 자세한 내용은 [Qwen 로컬 실행 가이드](/ko/local-llms/run-qwen-locally-guide-2026)를 참조하십시오.',
+          '코딩에는 14B가 8B 다음 단계이며 12 GB 카드가 필요합니다. Qwen3-Coder는 Ollama에서 별도의 모델 제품군입니다. 자세한 내용은 [Qwen 로컬 실행 가이드](/ko/local-llms/run-qwen-locally-guide)를 참조하십시오.',
           'Ollama는 대부분 크기의 컨텍스트 창을 40K, 4B·30B·235B는 256K로 표시합니다. 다만 VRAM이 24 GiB 미만이면 Ollama의 기본 컨텍스트는 4k입니다. 앱 설정이나 <code>OLLAMA_CONTEXT_LENGTH</code>로 늘릴 수 있습니다([컨텍스트 길이 문서](https://docs.ollama.com/context-length)).',
         ],
         columns: ['VRAM (추정)', 'Qwen 3 크기', '다운로드', '최적 용도'],
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '관련 가이드',
         items: [
           '[Ollama 최적 모델 추천](/ko/prompt-bites/best-ollama-models-right-now)',
-          '[Qwen 로컬 실행 가이드](/ko/local-llms/run-qwen-locally-guide-2026)',
+          '[Qwen 로컬 실행 가이드](/ko/local-llms/run-qwen-locally-guide)',
           '[로컬 LLM에 필요한 VRAM 용량](/ko/local-llms/how-much-vram-local-llm)',
         ],
       },

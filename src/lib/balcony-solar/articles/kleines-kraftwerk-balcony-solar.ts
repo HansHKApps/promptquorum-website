@@ -484,7 +484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Kleines Kraftwerkを創業したのは誰ですか?', a: 'ADAC(2026年9月9日のプレスリリース)によると、Markus StruckとSebastian Hirtが2022年にニーダーザクセン州Achimで創業しました。法的表示に記載の業務執行者はMarkus Struckです。' },
           { q: 'Kleines Kraftwerkはドイツの会社ですか?', a: 'はい。法人はKleines Kraftwerk DE GmbHで、Amtsgericht WalsrodeにHRB 210570で登記され、本社はニーダーザクセン州Achimです。' },
           { q: 'Kleines Kraftwerkはオーストリアやスイスに配送しますか?', a: '当サイトが読んだショップのページに、ドイツ国外の配送先は記載されていません。フッターはドイツとEURのみで、[利用規約](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen)は決済画面に表示される配送地域を参照しています。決済画面は試していません。' },
-          { q: 'Kleines Kraftwerkは日本に配送しますか?', a: 'ショップにはドイツ国外の配送先の記載がありません。キットはドイツの系統と規則に合わせた設計でもあり、日本では周波数や電圧、系統連系の規則が異なります。日本の状況は[日本のバルコニーソーラー事情](/ja/balcony-solar/balcony-solar-japan-status-2027)をご覧ください。' },
+          { q: 'Kleines Kraftwerkは日本に配送しますか?', a: 'ショップにはドイツ国外の配送先の記載がありません。キットはドイツの系統と規則に合わせた設計でもあり、日本では周波数や電圧、系統連系の規則が異なります。日本の状況は[日本のバルコニーソーラー事情](/ja/balcony-solar/balcony-solar-japan-status)をご覧ください。' },
           { q: 'Kleines Kraftwerkが自社で作っているものは何ですか?', a: '自社製品は取付システムで、ドイツで開発・製造しています。蓄電池はAnker SOLIX製、インバーターHMS-800-2WBはHoymiles製です。' },
           { q: '顧客の評価はどうですか?', a: '[Trusted Shopsのプロフィール](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html)は5点満点中4.54です。Trusted Shopsは、プロフィールの要約をAIシステムが顧客レビューから自動生成したものと表示しています。これは意見の要約であり、当サイトが確認した事実ではありません。判断の前に、配送やサービスに関するものを含め、個々のレビューをお読みください。' },
           { q: 'Kleines Kraftwerkのキットは登録が必要ですか?', a: 'はい。ドイツのプラグイン式ソーラー機器はすべてBundesnetzagenturのMarktstammdatenregisterに登録が必要です。2 kW・800 VAの上限内で固定価格買取(FIT)を請求しなければ、系統運用者への別途の届出は不要です。' },

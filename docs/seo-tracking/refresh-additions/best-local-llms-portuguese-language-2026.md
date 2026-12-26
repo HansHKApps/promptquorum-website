@@ -73,7 +73,7 @@
 - It can write both. Name the variant in your prompt, for example "português do Brasil", and check the output for você forms and Brazilian vocabulary.
 - Portuguese is one of the eight languages Meta officially supports for Llama 3.1. The 8B model is a 4.9 GB download in Ollama. Test its PT-BR style on your own prompts.
 - Install Ollama from [ollama.com](https://ollama.com), then run `ollama run qwen3:8b`. See the [Ollama installation guide](/local-llms/how-to-install-ollama).
-- It can help: prompts are processed on your machine and not sent to a cloud provider. It does not make you LGPD compliant by itself. See the [LGPD article](/local-llms/local-llm-lgpd-compliance-brazil-2026). This is not legal advice.
+- It can help: prompts are processed on your machine and not sent to a cloud provider. It does not make you LGPD compliant by itself. See the [LGPD article](/local-llms/local-llm-lgpd-compliance-brazil). This is not legal advice.
 - PoETa v2 has 44 tasks, 12 of them native Portuguese. Maritaca AI is among its authors. Testing with your own PT-BR tasks is still necessary.
 - Can Qwen3 write formal Brazilian business Portuguese?
 - Ask for it explicitly with "escreva em português formal do Brasil", then review the result before sending it.
@@ -176,7 +176,7 @@
 - Portugiesisch ist eine der acht Sprachen, die Meta für Llama 3.1 offiziell unterstützt. Das 8B-Modell ist in Ollama 4,9 GB groß. Testen Sie den PT-BR-Stil mit eigenen Prompts.
 - Wie installiere ich Ollama für brasilianisches Portugiesisch?
 - Installieren Sie Ollama von [ollama.com](https://ollama.com) und führen Sie `ollama run qwen3:8b` aus. Siehe die [Ollama-Installationsanleitung](/de/local-llms/how-to-install-ollama).
-- Es kann helfen: Prompts werden auf Ihrem Rechner verarbeitet und nicht an einen Cloud-Anbieter geschickt. Allein dadurch sind Sie nicht LGPD-konform. Siehe den [LGPD-Artikel](/de/local-llms/local-llm-lgpd-compliance-brazil-2026). Dies ist keine Rechtsberatung.
+- Es kann helfen: Prompts werden auf Ihrem Rechner verarbeitet und nicht an einen Cloud-Anbieter geschickt. Allein dadurch sind Sie nicht LGPD-konform. Siehe den [LGPD-Artikel](/de/local-llms/local-llm-lgpd-compliance-brazil). Dies ist keine Rechtsberatung.
 - PoETa v2 umfasst 44 Aufgaben, 12 davon ursprünglich portugiesisch. Maritaca AI gehört zu den Autoren. Eigene PT-BR-Tests bleiben nötig.
 - Kann Qwen3 förmliches brasilianisches Geschäftsportugiesisch schreiben?
 - Fordern Sie es ausdrücklich mit "escreva em português formal do Brasil" an und prüfen Sie das Ergebnis vor dem Versand.
@@ -186,11 +186,11 @@
 - Es kann helfen, weil Prompts auf eigener Infrastruktur bleiben. Ob DSGVO oder LGPD gelten und was sie verlangen, hängt vom Einzelfall ab; lassen Sie das prüfen.
 - Welche Datenschutzpflichten gelten bei KI für portugiesischsprachige Nutzer?
 - Für Daten von Personen in Brasilien kann die LGPD (Lei Geral de Proteção de Dados) gelten. Lokaler Betrieb verringert die Weitergabe an Dritte, ersetzt aber weder Rechtsgrundlage noch Dokumentation. Dies ist keine Rechtsberatung.
-- [LGPD-Konformität mit lokalen LLMs (Brasilien 2026)](/de/local-llms/local-llm-lgpd-compliance-brazil-2026) — Wie lokale LLMs die LGPD-Datenkonformität vereinfachen
+- [LGPD-Konformität mit lokalen LLMs (Brasilien 2026)](/de/local-llms/local-llm-lgpd-compliance-brazil) — Wie lokale LLMs die LGPD-Datenkonformität vereinfachen
 - [Mehrsprachige lokale LLMs](/de/local-llms/multilingual-local-llms) — Leitfaden zum Betrieb von LLMs in mehreren Sprachen
 - [Was sind lokale LLMs?](/de/local-llms/what-are-local-llms)
 - [So installieren Sie Ollama](/de/local-llms/how-to-install-ollama)
-- [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026)
+- [Beste lokale LLMs 2026](/de/local-llms/best-local-llms)
 - Ollama. "qwen3" — [ollama.com](https://ollama.com/library/qwen3) — Ollama-Downloadgrößen
 - Ollama. "qwen3.5" — [ollama.com](https://ollama.com/library/qwen3.5) — Ollama-Downloadgröße und Sprachenzahl
 - Ollama. "qwen3.8" — [ollama.com](https://ollama.com/library/qwen3.8) — Ollama-Downloadgröße
@@ -279,7 +279,7 @@
 - ¿Cómo instalo Ollama para usar portugués brasileño?
 - Instala Ollama desde [ollama.com](https://ollama.com) y ejecuta `ollama run qwen3:8b`. Consulta la [guía de instalación de Ollama](/es/local-llms/how-to-install-ollama).
 - ¿Un LLM local ayuda con el cumplimiento de la LGPD?
-- Puede ayudar: los prompts se procesan en tu equipo y no se envían a un proveedor de nube. Por sí solo no te hace cumplir la LGPD. Consulta el [artículo sobre la LGPD](/es/local-llms/local-llm-lgpd-compliance-brazil-2026). Esto no es asesoramiento legal.
+- Puede ayudar: los prompts se procesan en tu equipo y no se envían a un proveedor de nube. Por sí solo no te hace cumplir la LGPD. Consulta el [artículo sobre la LGPD](/es/local-llms/local-llm-lgpd-compliance-brazil). Esto no es asesoramiento legal.
 - PoETa v2 tiene 44 tareas, 12 originales en portugués. Maritaca AI figura entre sus autores. Aun así hacen falta pruebas propias en PT-BR.
 - ¿Puede Qwen3 redactar portugués formal de negocios?
 - Pídelo de forma explícita con "escreva em português formal do Brasil" y revisa el resultado antes de enviarlo.
@@ -379,7 +379,7 @@
 - Comment installer Ollama pour le portugais brésilien ?
 - Installez Ollama depuis [ollama.com](https://ollama.com), puis exécutez `ollama run qwen3:8b`. Voir le [guide d\'installation d\'Ollama](/fr/local-llms/how-to-install-ollama).
 - Un LLM local aide-t-il à la conformité LGPD ?
-- Il peut aider : les prompts sont traités sur votre machine et ne partent pas chez un fournisseur cloud. Cela ne suffit pas à vous rendre conforme à la LGPD. Voir l\'[article sur la LGPD](/fr/local-llms/local-llm-lgpd-compliance-brazil-2026). Ceci ne constitue pas un conseil juridique.
+- Il peut aider : les prompts sont traités sur votre machine et ne partent pas chez un fournisseur cloud. Cela ne suffit pas à vous rendre conforme à la LGPD. Voir l\'[article sur la LGPD](/fr/local-llms/local-llm-lgpd-compliance-brazil). Ceci ne constitue pas un conseil juridique.
 - PoETa v2 compte 44 tâches, dont 12 natives en portugais. Maritaca AI figure parmi ses auteurs. Des tests sur vos propres tâches en PT-BR restent nécessaires.
 - Qwen3 peut-il rédiger un portugais professionnel formel ?
 - Demandez-le explicitement avec "escreva em português formal do Brasil", puis relisez avant envoi.
@@ -456,7 +456,7 @@
 - ポルトガル語はMetaがLlama 3.1で公式対応する8言語の一つです。8BモデルはOllamaで4.9 GBです。PT-BRの文体は自分のプロンプトで確認してください。
 - ブラジルポルトガル語用にOllamaを入れるには？
 - [ollama.com](https://ollama.com)からインストールし、`ollama run qwen3:8b`を実行します。[Ollamaのインストールガイド](/ja/local-llms/how-to-install-ollama)もご覧ください。
-- 役立つ場合があります。プロンプトは自分の端末で処理され、クラウド事業者に送られません。ただし、それだけでLGPDに準拠するわけではありません。[LGPDの記事](/ja/local-llms/local-llm-lgpd-compliance-brazil-2026)をご覧ください。これは法的助言ではありません。
+- 役立つ場合があります。プロンプトは自分の端末で処理され、クラウド事業者に送られません。ただし、それだけでLGPDに準拠するわけではありません。[LGPDの記事](/ja/local-llms/local-llm-lgpd-compliance-brazil)をご覧ください。これは法的助言ではありません。
 - PoETa v2は44タスクで、うち12はポルトガル語で作られたものです。著者にはMaritaca AIも含まれます。自分のPT-BRタスクでの確認も必要です。
 - Qwen3は正式なビジネス向けポルトガル語を書けますか？
 - "escreva em português formal do Brasil"と明示的に依頼し、送信前に必ず確認してください。
@@ -528,7 +528,7 @@
 - 两种都能写。在提示词中指明变体，如"português do Brasil"，并检查 você 形式和巴西词汇。
 - 葡萄牙语是 Meta 为 Llama 3.1 官方支持的八种语言之一。8B 模型在 Ollama 中为 4.9 GB。请用自己的提示词检验 PT-BR 风格。
 - 从 [ollama.com](https://ollama.com) 安装 Ollama，然后运行 `ollama run qwen3:8b`。参见 [Ollama 安装指南](/zh/local-llms/how-to-install-ollama)。
-- 可能有帮助：提示词在你的设备上处理，不发送给云服务商。但这本身并不代表符合 LGPD。参见 [LGPD 文章](/zh/local-llms/local-llm-lgpd-compliance-brazil-2026)。本文不构成法律建议。
+- 可能有帮助：提示词在你的设备上处理，不发送给云服务商。但这本身并不代表符合 LGPD。参见 [LGPD 文章](/zh/local-llms/local-llm-lgpd-compliance-brazil)。本文不构成法律建议。
 - PoETa v2 含 44 个任务，其中 12 个原生为葡萄牙语。Maritaca AI 是其作者之一。仍需用自己的 PT-BR 任务测试。
 - 请明确要求"escreva em português formal do Brasil"，发送前先审阅结果。
 - Tucano 是波恩大学研究人员发布的一系列小型开放葡萄牙语模型。2026 年 3 月的 [Tucano 2](https://arxiv.org/abs/2603.03543) 参数量为 5 亿到 37 亿。
@@ -619,7 +619,7 @@
 - Como instalo o Ollama para usar português do Brasil?
 - Instale o Ollama em [ollama.com](https://ollama.com) e execute `ollama run qwen3:8b`. Veja o [guia de instalação do Ollama](/pt/local-llms/how-to-install-ollama).
 - Um LLM local ajuda na conformidade com a LGPD?
-- Pode ajudar: os prompts são processados na sua máquina e não vão para um provedor de nuvem. Isso sozinho não garante conformidade com a LGPD. Veja o [artigo sobre a LGPD](/pt/local-llms/local-llm-lgpd-compliance-brazil-2026). Isto não é aconselhamento jurídico.
+- Pode ajudar: os prompts são processados na sua máquina e não vão para um provedor de nuvem. Isso sozinho não garante conformidade com a LGPD. Veja o [artigo sobre a LGPD](/pt/local-llms/local-llm-lgpd-compliance-brazil). Isto não é aconselhamento jurídico.
 - O PoETa v2 tem 44 tarefas, 12 delas originais em português. A Maritaca AI está entre os autores. Testes com as suas tarefas em PT-BR continuam necessários.
 - O Qwen3 escreve português formal para negócios?
 - Peça explicitamente com "escreva em português formal do Brasil" e revise o resultado antes de enviar.
@@ -713,7 +713,7 @@
 - البرتغالية إحدى اللغات الثماني التي تدعمها Meta رسميًا في Llama 3.1. حجم نموذج 8B في Ollama هو 4.9 GB. اختبر أسلوب PT-BR بمطالباتك.
 - ثبّت Ollama من [ollama.com](https://ollama.com) ثم شغّل `ollama run qwen3:8b`. راجع [دليل تثبيت Ollama](/ar/local-llms/how-to-install-ollama).
 - هل يساعد LLM المحلي في الامتثال لـ LGPD؟
-- قد يساعد: تُعالج المطالبات على جهازك ولا تُرسل إلى مزود سحابي. لكن ذلك وحده لا يجعلك ممتثلًا لـ LGPD. راجع [مقال LGPD](/ar/local-llms/local-llm-lgpd-compliance-brazil-2026). هذا ليس استشارة قانونية.
+- قد يساعد: تُعالج المطالبات على جهازك ولا تُرسل إلى مزود سحابي. لكن ذلك وحده لا يجعلك ممتثلًا لـ LGPD. راجع [مقال LGPD](/ar/local-llms/local-llm-lgpd-compliance-brazil). هذا ليس استشارة قانونية.
 - ما المقياس الذي يختبر نماذج LLM بالبرتغالية؟
 - يضم PoETa v2 ‏44 مهمة، منها 12 أصلية بالبرتغالية، وMaritaca AI من مؤلفيه. ويبقى الاختبار على مهامك بـ PT-BR ضروريًا.
 - هل يستطيع Qwen3 كتابة برتغالية أعمال رسمية؟
@@ -793,7 +793,7 @@
 - 브라질 포르투갈어용으로 Ollama를 어떻게 설치합니까?
 - [ollama.com](https://ollama.com)에서 설치한 뒤 `ollama run qwen3:8b`를 실행합니다. [Ollama 설치 가이드](/ko/local-llms/how-to-install-ollama)를 참고하십시오.
 - 로컬 LLM이 LGPD 준수에 도움이 됩니까?
-- 도움이 될 수 있습니다. 프롬프트가 내 기기에서 처리되고 클라우드 업체로 전송되지 않습니다. 다만 그것만으로 LGPD를 준수하게 되는 것은 아닙니다. [LGPD 글](/ko/local-llms/local-llm-lgpd-compliance-brazil-2026)을 참고하십시오. 이는 법률 자문이 아닙니다.
+- 도움이 될 수 있습니다. 프롬프트가 내 기기에서 처리되고 클라우드 업체로 전송되지 않습니다. 다만 그것만으로 LGPD를 준수하게 되는 것은 아닙니다. [LGPD 글](/ko/local-llms/local-llm-lgpd-compliance-brazil)을 참고하십시오. 이는 법률 자문이 아닙니다.
 - 포르투갈어 LLM을 평가하는 벤치마크는 무엇입니까?
 - PoETa v2는 44개 과제이며 12개는 원래 포르투갈어로 작성되었습니다. Maritaca AI도 저자에 포함됩니다. 직접 만든 PT-BR 과제 시험도 필요합니다.
 - Qwen3로 격식 있는 업무용 포르투갈어를 쓸 수 있습니까?

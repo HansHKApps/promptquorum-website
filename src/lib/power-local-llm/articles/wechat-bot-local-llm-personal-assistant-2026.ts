@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'WeChat Bot with Local LLM: Build a Private AI Personal Assistant (2026)',
       description: 'Run a WeChat assistant on a local LLM: Tencent\'s official ClawBot with Ollama, or the archived WeChatFerry hook. Setup, account risks, hardware prices.',
-      url: 'https://www.promptquorum.com/power-local-llm/wechat-bot-local-llm-personal-assistant-2026',
+      url: 'https://www.promptquorum.com/power-local-llm/wechat-bot-local-llm-personal-assistant',
       inLanguage: 'en',
       author: authorPerson(),
       datePublished: '2026-05-26',
@@ -389,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     relatedReading: {
       items: [
-        '[WeChat Local LLM Integration Guide — 3 Integration Patterns](/power-local-llm/wechat-local-llm-integration-2026) — webhook, WeChatFerry, and mini-PC server patterns for developers',
+        '[WeChat Local LLM Integration Guide — 3 Integration Patterns](/power-local-llm/wechat-local-llm-integration) — webhook, WeChatFerry, and mini-PC server patterns for developers',
         '[Local AI Agents with MCP 2026](/power-local-llm/local-ai-agents-with-mcp) — extend your local LLM with tool-calling and automation beyond WeChat',
         '[GMKtec G3 Plus Review](/smart-home/gmktec-g3-plus-local-ai-review) — the budget hardware option, full spec breakdown',
         '[Minisforum UM890 Pro Review](/smart-home/minisforum-um890-pro-local-ai-review) — the recommended hardware option, full spec breakdown',
@@ -749,10 +749,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'Testen und als Dienst ausführen', text: 'Mit einer Selbstnachricht testen, dann per NSSM als Windows-Hintergrunddienst ausführen' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'WeChat-Bot mit lokalem LLM: Ein privater KI-Assistent (2026)', description: 'WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise.', url: 'https://www.promptquorum.com/de/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'de', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'WeChat-Bot mit lokalem LLM: Ein privater KI-Assistent (2026)', description: 'WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise.', url: 'https://www.promptquorum.com/de/power-local-llm/wechat-bot-local-llm-personal-assistant', inLanguage: 'de', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
-        '[WeChat Lokale LLM Integration — 3 Integrationsmuster](/de/power-local-llm/wechat-local-llm-integration-2026) — Webhook-, WeChatFerry- und Mini-PC-Server-Muster für Entwickler',
+        '[WeChat Lokale LLM Integration — 3 Integrationsmuster](/de/power-local-llm/wechat-local-llm-integration) — Webhook-, WeChatFerry- und Mini-PC-Server-Muster für Entwickler',
         '[Lokale KI-Agenten mit MCP 2026](/de/power-local-llm/local-ai-agents-with-mcp) — lokales LLM mit Tool-Calling und Automatisierung erweitern',
         '[GMKtec G3 Plus Test](/de/smart-home/gmktec-g3-plus-local-ai-review) — die Budget-Hardware-Option, vollständige Spezifikationen',
         '[Minisforum UM890 Pro Test](/de/smart-home/minisforum-um890-pro-local-ai-review) — die empfohlene Hardware-Option, vollständige Spezifikationen',
@@ -1094,10 +1094,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'Tester et exécuter en service', text: "Tester avec un message à soi-même, puis exécuter comme service Windows en arrière-plan via NSSM" },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot WeChat avec LLM local : un assistant IA privé (2026)', description: 'Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel.', url: 'https://www.promptquorum.com/fr/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'fr', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot WeChat avec LLM local : un assistant IA privé (2026)', description: 'Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel.', url: 'https://www.promptquorum.com/fr/power-local-llm/wechat-bot-local-llm-personal-assistant', inLanguage: 'fr', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
-        '[Intégration WeChat LLM local — 3 modèles d\'intégration](/fr/power-local-llm/wechat-local-llm-integration-2026) — modèles webhook, WeChatFerry et serveur mini-PC pour développeurs',
+        '[Intégration WeChat LLM local — 3 modèles d\'intégration](/fr/power-local-llm/wechat-local-llm-integration) — modèles webhook, WeChatFerry et serveur mini-PC pour développeurs',
         '[Agents IA locaux avec MCP 2026](/fr/power-local-llm/local-ai-agents-with-mcp) — étendre votre LLM local avec appel d\'outils et automatisation au-delà de WeChat',
         '[Test du GMKtec G3 Plus](/fr/smart-home/gmktec-g3-plus-local-ai-review) — l\'option matérielle économique, spécifications complètes',
         '[Test du Minisforum UM890 Pro](/fr/smart-home/minisforum-um890-pro-local-ai-review) — l\'option matérielle recommandée, spécifications complètes',
@@ -1439,10 +1439,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'テストしてサービスとして実行', text: '自分宛のメッセージでテストし、NSSM経由でWindowsバックグラウンドサービスとして実行' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'ローカルLLMでWeChatボットを構築：プライベートAIパーソナルアシスタント（2026）', description: 'ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。', url: 'https://www.promptquorum.com/ja/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'ja', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'ローカルLLMでWeChatボットを構築：プライベートAIパーソナルアシスタント（2026）', description: 'ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。', url: 'https://www.promptquorum.com/ja/power-local-llm/wechat-bot-local-llm-personal-assistant', inLanguage: 'ja', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
-        '[WeChatローカルLLM統合ガイド——3つの統合パターン](/ja/power-local-llm/wechat-local-llm-integration-2026) — 開発者向けのWebhook、WeChatFerry、ミニPCサーバーパターン',
+        '[WeChatローカルLLM統合ガイド——3つの統合パターン](/ja/power-local-llm/wechat-local-llm-integration) — 開発者向けのWebhook、WeChatFerry、ミニPCサーバーパターン',
         '[MCPによるローカルAIエージェント2026](/ja/power-local-llm/local-ai-agents-with-mcp) — WeChatを超えてツール呼び出しと自動化でローカルLLMを拡張',
         '[GMKtec G3 Plusレビュー](/ja/smart-home/gmktec-g3-plus-local-ai-review) — 予算重視のハードウェア選択肢、完全な仕様一覧',
         '[Minisforum UM890 Proレビュー](/ja/smart-home/minisforum-um890-pro-local-ai-review) — 推奨ハードウェア選択肢、完全な仕様一覧',
@@ -1784,10 +1784,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: '测试并作为服务运行', text: '发送自测消息进行测试，然后通过NSSM作为Windows后台服务运行' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: '用本地LLM打造微信机器人：2026年私人AI助手构建指南', description: '用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。', url: 'https://www.promptquorum.com/zh/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'zh', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: '用本地LLM打造微信机器人：2026年私人AI助手构建指南', description: '用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。', url: 'https://www.promptquorum.com/zh/power-local-llm/wechat-bot-local-llm-personal-assistant', inLanguage: 'zh', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
-        '[微信本地LLM集成指南——3种集成模式](/zh/power-local-llm/wechat-local-llm-integration-2026) — 面向开发者的webhook、WeChatFerry和迷你主机服务器模式',
+        '[微信本地LLM集成指南——3种集成模式](/zh/power-local-llm/wechat-local-llm-integration) — 面向开发者的webhook、WeChatFerry和迷你主机服务器模式',
         '[基于MCP的本地AI智能体2026](/zh/power-local-llm/local-ai-agents-with-mcp) — 用工具调用和自动化拓展你的本地LLM，超越微信本身',
         '[GMKtec G3 Plus评测](/zh/smart-home/gmktec-g3-plus-local-ai-review) — 预算硬件选项，完整规格解析',
         '[Minisforum UM890 Pro评测](/zh/smart-home/minisforum-um890-pro-local-ai-review) — 推荐硬件选项，完整规格解析',
@@ -2129,10 +2129,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'Probar y ejecutar como servicio', text: 'Prueba con un mensaje a ti mismo, luego ejecútalo como servicio de Windows en segundo plano mediante NSSM' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot de WeChat con LLM local: crea un asistente de IA privado (2026)', description: 'Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.', url: 'https://www.promptquorum.com/es/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'es', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot de WeChat con LLM local: crea un asistente de IA privado (2026)', description: 'Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.', url: 'https://www.promptquorum.com/es/power-local-llm/wechat-bot-local-llm-personal-assistant', inLanguage: 'es', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
-        '[Guía de integración de WeChat con LLM local — 3 patrones de integración](/es/power-local-llm/wechat-local-llm-integration-2026) — patrones de webhook, WeChatFerry y servidor mini PC para desarrolladores',
+        '[Guía de integración de WeChat con LLM local — 3 patrones de integración](/es/power-local-llm/wechat-local-llm-integration) — patrones de webhook, WeChatFerry y servidor mini PC para desarrolladores',
         '[Agentes de IA locales con MCP 2026](/es/power-local-llm/local-ai-agents-with-mcp) — amplía tu LLM local con llamadas a herramientas y automatización más allá de WeChat',
         '[Reseña del GMKtec G3 Plus](/es/smart-home/gmktec-g3-plus-local-ai-review) — la opción de hardware económica, especificaciones completas',
         '[Reseña del Minisforum UM890 Pro](/es/smart-home/minisforum-um890-pro-local-ai-review) — la opción de hardware recomendada, especificaciones completas',
@@ -2474,10 +2474,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: '테스트 및 서비스로 실행', text: '자신에게 보내는 메시지로 테스트한 뒤 NSSM으로 Windows 백그라운드 서비스로 실행' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: '로컬 LLM으로 위챗 봇 만들기: 프라이빗 AI 개인 비서 구축 (2026)', description: '로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다.', url: 'https://www.promptquorum.com/ko/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'ko', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: '로컬 LLM으로 위챗 봇 만들기: 프라이빗 AI 개인 비서 구축 (2026)', description: '로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다.', url: 'https://www.promptquorum.com/ko/power-local-llm/wechat-bot-local-llm-personal-assistant', inLanguage: 'ko', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
-        '[위챗 로컬 LLM 통합 가이드 — 3가지 통합 패턴](/ko/power-local-llm/wechat-local-llm-integration-2026) — 개발자를 위한 웹훅, WeChatFerry, 미니PC 서버 패턴',
+        '[위챗 로컬 LLM 통합 가이드 — 3가지 통합 패턴](/ko/power-local-llm/wechat-local-llm-integration) — 개발자를 위한 웹훅, WeChatFerry, 미니PC 서버 패턴',
         '[MCP를 활용한 로컬 AI 에이전트 2026](/ko/power-local-llm/local-ai-agents-with-mcp) — 위챗을 넘어 도구 호출과 자동화로 로컬 LLM을 확장',
         '[GMKtec G3 Plus 리뷰](/ko/smart-home/gmktec-g3-plus-local-ai-review) — 예산형 하드웨어 옵션, 전체 사양',
         '[Minisforum UM890 Pro 리뷰](/ko/smart-home/minisforum-um890-pro-local-ai-review) — 추천 하드웨어 옵션, 전체 사양',
@@ -2819,10 +2819,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'Testar e rodar como serviço', text: 'Teste com uma mensagem para si mesmo, depois rode como serviço do Windows em segundo plano via NSSM' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot do WeChat com LLM local: crie um assistente de IA privado (2026)', description: 'Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.', url: 'https://www.promptquorum.com/pt/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'pt-BR', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot do WeChat com LLM local: crie um assistente de IA privado (2026)', description: 'Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.', url: 'https://www.promptquorum.com/pt/power-local-llm/wechat-bot-local-llm-personal-assistant', inLanguage: 'pt-BR', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
-        '[Guia de integração do WeChat com LLM local — 3 padrões de integração](/pt/power-local-llm/wechat-local-llm-integration-2026) — padrões de webhook, WeChatFerry e servidor mini PC para desenvolvedores',
+        '[Guia de integração do WeChat com LLM local — 3 padrões de integração](/pt/power-local-llm/wechat-local-llm-integration) — padrões de webhook, WeChatFerry e servidor mini PC para desenvolvedores',
         '[Agentes de IA locais com MCP 2026](/pt/power-local-llm/local-ai-agents-with-mcp) — amplie seu LLM local com chamadas de ferramentas e automação além do WeChat',
         '[Análise do GMKtec G3 Plus](/pt/smart-home/gmktec-g3-plus-local-ai-review) — a opção de hardware econômica, especificações completas',
         '[Análise do Minisforum UM890 Pro](/pt/smart-home/minisforum-um890-pro-local-ai-review) — a opção de hardware recomendada, especificações completas',
@@ -3164,10 +3164,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'الاختبار والتشغيل كخدمة', text: 'اختبر برسالة موجّهة لنفسك، ثم شغّله كخدمة Windows في الخلفية عبر NSSM' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'بوت WeChat بنموذج LLM محلي: بناء مساعد ذكاء اصطناعي شخصي خاص (2026)', description: 'مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة.', url: 'https://www.promptquorum.com/ar/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'ar', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'بوت WeChat بنموذج LLM محلي: بناء مساعد ذكاء اصطناعي شخصي خاص (2026)', description: 'مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة.', url: 'https://www.promptquorum.com/ar/power-local-llm/wechat-bot-local-llm-personal-assistant', inLanguage: 'ar', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
-        '[دليل تكامل WeChat مع LLM محلي — 3 أنماط تكامل](/ar/power-local-llm/wechat-local-llm-integration-2026) — أنماط webhook وWeChatFerry وخادم الجهاز المصغّر للمطورين',
+        '[دليل تكامل WeChat مع LLM محلي — 3 أنماط تكامل](/ar/power-local-llm/wechat-local-llm-integration) — أنماط webhook وWeChatFerry وخادم الجهاز المصغّر للمطورين',
         '[وكلاء الذكاء الاصطناعي المحليون باستخدام MCP 2026](/ar/power-local-llm/local-ai-agents-with-mcp) — وسّع نموذج LLM المحلي الخاص بك باستدعاء الأدوات والأتمتة بما يتجاوز WeChat',
         '[مراجعة GMKtec G3 Plus](/ar/smart-home/gmktec-g3-plus-local-ai-review) — خيار الأجهزة الاقتصادي، المواصفات الكاملة',
         '[مراجعة Minisforum UM890 Pro](/ar/smart-home/minisforum-um890-pro-local-ai-review) — خيار الأجهزة الموصى به، المواصفات الكاملة',

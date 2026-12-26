@@ -365,7 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Loci AI Review: Private Offline AI on iPhone, Android, iPad and Mac](/power-local-llm/loci-ai-review-offline-local-ai) — a cross-platform on-device AI app to compare against Arbiter.',
-          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — the iPhone app roundup, including PocketPal AI, Private LLM, and Apple Intelligence.',
+          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone) — the iPhone app roundup, including PocketPal AI, Private LLM, and Apple Intelligence.',
           '[Best Mobile LLM Models in 2026: Phi-4 Mini vs Gemma 4 vs SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — model-layer companion covering the same model families Arbiter supports.',
           '[Run a Local LLM on Your Tablet: iPad and Android (2026)](/power-local-llm/run-ai-on-tablet-ipad-android) — device-focused guide for on-device and remote inference on tablets.',
           '[Local LLM Software Directory 2026](/directory) — comprehensive app and tool directory for all platforms.',
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Lektüre',
         items: [
           '[Loci-AI-Rezension: Private Offline-KI auf iPhone, Android, iPad und Mac](/de/power-local-llm/loci-ai-review-offline-local-ai) — eine plattformübergreifende On-Device-KI-App zum Vergleich mit Arbiter.',
-          '[Die besten Local-LLM-Apps fürs iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — der iPhone-App-Überblick, inklusive PocketPal AI, Private LLM und Apple Intelligence.',
+          '[Die besten Local-LLM-Apps fürs iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) — der iPhone-App-Überblick, inklusive PocketPal AI, Private LLM und Apple Intelligence.',
           '[Die besten mobilen LLM-Modelle 2026: Phi-4 Mini vs Gemma 4 vs SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — der modellseitige Begleitartikel zu denselben Modellfamilien, die Arbiter unterstützt.',
           '[Ein lokales LLM auf Ihrem Tablet ausführen: iPad und Android (2026)](/de/power-local-llm/run-ai-on-tablet-ipad-android) — geräteorientierter Leitfaden für On-Device- und Remote-Inferenz auf Tablets.',
           '[Local LLM Software-Verzeichnis 2026](/de/directory) — umfassendes App- und Tool-Verzeichnis für alle Plattformen.',
@@ -1175,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pour aller plus loin',
         items: [
           '[Avis Loci : IA privée hors ligne sur iPhone, Android, iPad et Mac](/fr/power-local-llm/loci-ai-review-offline-local-ai) — une application d\'IA sur l\'appareil multiplateforme à comparer avec Arbiter.',
-          '[Meilleures applications LLM locales pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le comparatif d\'applications iPhone, avec PocketPal AI, Private LLM et Apple Intelligence.',
+          '[Meilleures applications LLM locales pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone) — le comparatif d\'applications iPhone, avec PocketPal AI, Private LLM et Apple Intelligence.',
           '[Meilleurs modèles LLM mobiles en 2026 : Phi-4 Mini vs Gemma 4 vs SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — le guide des modèles complémentaire, couvrant les mêmes familles de modèles qu\'Arbiter prend en charge.',
           '[Exécuter un LLM local sur votre tablette : iPad et Android (2026)](/fr/power-local-llm/run-ai-on-tablet-ipad-android) — guide centré sur les appareils pour l\'inférence sur l\'appareil et à distance sur tablette.',
           '[Répertoire des logiciels LLM locaux 2026](/fr/directory) — répertoire complet d\'applications et d\'outils pour toutes les plateformes.',
@@ -1580,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Reseña de Loci AI: IA privada offline en iPhone, Android, iPad y Mac](/es/power-local-llm/loci-ai-review-offline-local-ai) — una app de IA en el dispositivo multiplataforma para comparar con Arbiter.',
-          '[Las mejores apps de LLM local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el resumen de apps para iPhone, incluyendo PocketPal AI, Private LLM y Apple Intelligence.',
+          '[Las mejores apps de LLM local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone) — el resumen de apps para iPhone, incluyendo PocketPal AI, Private LLM y Apple Intelligence.',
           '[Los mejores modelos LLM móviles en 2026: Phi-4 Mini vs Gemma 4 vs SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — guía complementaria a nivel de modelo que cubre las mismas familias de modelos que soporta Arbiter.',
           '[Ejecuta un LLM local en tu tablet: iPad y Android (2026)](/es/power-local-llm/run-ai-on-tablet-ipad-android) — guía centrada en dispositivos para inferencia en el dispositivo y remota en tablets.',
           '[Directorio de software de LLM local 2026](/es/directory) — directorio completo de apps y herramientas para todas las plataformas.',
@@ -1985,7 +1985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leitura Relacionada',
         items: [
           '[Análise do Loci AI: IA Offline Privada no iPhone, Android, iPad e Mac](/pt/power-local-llm/loci-ai-review-offline-local-ai) — um app de IA no dispositivo multiplataforma para comparar com o Arbiter.',
-          '[Melhores Apps de LLM Local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o comparativo de apps para iPhone, incluindo PocketPal AI, Private LLM e Apple Intelligence.',
+          '[Melhores Apps de LLM Local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — o comparativo de apps para iPhone, incluindo PocketPal AI, Private LLM e Apple Intelligence.',
           '[Melhores Modelos de LLM Móveis em 2026: Phi-4 Mini vs Gemma 4 vs SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — conteúdo complementar sobre a camada de modelos, cobrindo as mesmas famílias de modelos suportadas pelo Arbiter.',
           '[Rode um LLM Local no Seu Tablet: iPad e Android (2026)](/pt/power-local-llm/run-ai-on-tablet-ipad-android) — guia focado em dispositivos para inferência local e remota em tablets.',
           '[Diretório de Software de LLM Local 2026](/pt/directory) — diretório completo de apps e ferramentas para todas as plataformas.',
@@ -2390,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[Lociレビュー:iPhone、Android、iPad、Macで使えるプライベートオフラインAI](/ja/power-local-llm/loci-ai-review-offline-local-ai) — Arbiterと比較するためのクロスプラットフォーム対応オンデバイスAIアプリ。',
-          '[2026年版iPhone向けローカルLLMアプリ総まとめ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — PocketPal AI、Private LLM、Apple Intelligenceを含むiPhoneアプリ総合ガイド。',
+          '[2026年版iPhone向けローカルLLMアプリ総まとめ](/ja/power-local-llm/best-local-llm-apps-iphone) — PocketPal AI、Private LLM、Apple Intelligenceを含むiPhoneアプリ総合ガイド。',
           '[2026年版モバイルLLMモデル比較:Phi-4 Mini vs Gemma 4 vs SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — Arbiterが対応するのと同じモデルファミリーを扱う、モデルレイヤーの関連記事。',
           '[タブレットでローカルLLMを実行する方法:iPadとAndroid(2026年版)](/ja/power-local-llm/run-ai-on-tablet-ipad-android) — タブレットにおけるオンデバイス・リモート推論に焦点を当てたデバイス別ガイド。',
           '[2026年版ローカルLLMソフトウェアディレクトリ](/ja/directory) — 全プラットフォームを網羅した総合アプリ・ツールディレクトリ。',
@@ -2794,7 +2794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Loci AI 评测：iPhone、Android、iPad 和 Mac 上的私密离线 AI](/zh/power-local-llm/loci-ai-review-offline-local-ai) —— 一款可与 Arbiter 对比的跨平台设备端 AI 应用。',
-          '[2026 年 iPhone 最佳本地大模型应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) —— iPhone 应用综合盘点，包括 PocketPal AI、Private LLM 和 Apple Intelligence。',
+          '[2026 年 iPhone 最佳本地大模型应用](/zh/power-local-llm/best-local-llm-apps-iphone) —— iPhone 应用综合盘点，包括 PocketPal AI、Private LLM 和 Apple Intelligence。',
           '[2026 年最佳移动端 LLM 模型：Phi-4 Mini 对比 Gemma 4 对比 SmolLM](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm) —— 模型层面的配套文章，涵盖 Arbiter 支持的相同模型系列。',
           '[在平板上运行本地大模型：iPad 与 Android（2026）](/zh/power-local-llm/run-ai-on-tablet-ipad-android) —— 聚焦设备端与远程推理的平板指南。',
           '[2026 年本地大模型软件目录](/zh/directory) —— 覆盖所有平台的综合应用与工具目录。',
@@ -3198,7 +3198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[مراجعة Loci AI: ذكاء اصطناعي خاص وغير متصل على آيفون وأندرويد وآيباد وMac](/ar/power-local-llm/loci-ai-review-offline-local-ai) — تطبيق ذكاء اصطناعي على الجهاز عبر منصات متعددة للمقارنة مع Arbiter.',
-          '[أفضل تطبيقات LLM المحلية لآيفون في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — دليل شامل لتطبيقات آيفون، يتضمن PocketPal AI وPrivate LLM وApple Intelligence.',
+          '[أفضل تطبيقات LLM المحلية لآيفون في 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — دليل شامل لتطبيقات آيفون، يتضمن PocketPal AI وPrivate LLM وApple Intelligence.',
           '[أفضل نماذج LLM للجوال في 2026: Phi-4 Mini مقابل Gemma 4 مقابل SmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — دليل مكمّل على مستوى النماذج يغطي نفس عائلات النماذج التي يدعمها Arbiter.',
           '[تشغيل LLM محلي على جهازك اللوحي: iPad وأندرويد (2026)](/ar/power-local-llm/run-ai-on-tablet-ipad-android) — دليل مركّز على الأجهزة للاستدلال على الجهاز وعن بُعد على الأجهزة اللوحية.',
           '[دليل برمجيات LLM المحلية 2026](/ar/directory) — دليل شامل للتطبيقات والأدوات لجميع المنصات.',
@@ -3602,7 +3602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 콘텐츠',
         items: [
           '[Loci AI 리뷰: 아이폰, Android, 아이패드, Mac용 프라이빗 오프라인 AI](/ko/power-local-llm/loci-ai-review-offline-local-ai) — Arbiter와 비교할 크로스 플랫폼 온디바이스 AI 앱.',
-          '[2026년 아이폰용 베스트 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — PocketPal AI, Private LLM, Apple Intelligence를 포함한 아이폰 앱 총정리.',
+          '[2026년 아이폰용 베스트 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — PocketPal AI, Private LLM, Apple Intelligence를 포함한 아이폰 앱 총정리.',
           '[2026년 베스트 모바일 LLM 모델: Phi-4 Mini 대 Gemma 4 대 SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — Arbiter가 지원하는 것과 동일한 모델 계열을 다루는 모델 계층 보완 자료.',
           '[태블릿에서 로컬 LLM 실행하기: 아이패드와 Android (2026)](/ko/power-local-llm/run-ai-on-tablet-ipad-android) — 태블릿의 온디바이스 및 원격 추론을 다루는 기기 중심 가이드.',
           '[2026년 로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 모든 플랫폼을 아우르는 종합 앱 및 도구 디렉터리.',

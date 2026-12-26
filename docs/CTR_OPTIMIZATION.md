@@ -51,7 +51,7 @@ numbers, specific model names, and task-outcome hooks.
 | `/local-llms/long-context-local-llms` | 0.48% | — | 🔧 | 2026-06-14 |
 | `/local-llms/how-much-vram-local-llm` | 0.06% | — | 🔧 | 2026-06-14 |
 | `/local-llms/local-llm-security-privacy-checklist` | 0.48% | — | 🔧 | 2026-06-14 |
-| `/local-llms/run-qwen-locally-guide-2026` | 0.48% | — | 🔧 | 2026-06-14 |
+| `/local-llms/run-qwen-locally-guide` | 0.48% | — | 🔧 | 2026-06-14 |
 
 ### Deploy log
 
@@ -79,9 +79,9 @@ dateModified bumped to 2026-06-14; lastFactChecked unchanged (snippet fix only).
 | `/es/local-llms/mobile-local-llms` | 0.1% | 2,004 | 7.3 | Mejores Apps LLM 2026: MLC LLM, PocketPal y Ollama iOS | 🔧 | 2026-06-14 | 2026-06-28 |
 | `/es/local-llms/best-cpu-only-llm` | 0.1% | 1,499 | 3.8 | 5 LLMs sin GPU 2026: Phi-4 Mini, Gemma 3, Llama 3.2 | 🔧 | 2026-06-14 | 2026-06-28 |
 | `/es/local-llms/apple-silicon-m5-local-llm` | 0.2% | 865 | 9.2 | M5 Pro vs M5 Max 2026: Apple Silicon para IA Local | 🔧 | 2026-06-14 | 2026-06-28 |
-| `/es/local-llms/best-local-llms-2026` | 0% | 632 | 7.2 | Mejores LLMs Locales 2026: Llama 70B, Qwen3, Mistral | 🔧 | 2026-06-14 | 2026-06-28 |
+| `/es/local-llms/best-local-llms` | 0% | 632 | 7.2 | Mejores LLMs Locales 2026: Llama 70B, Qwen3, Mistral | 🔧 | 2026-06-14 | 2026-06-28 |
 | `/es/local-llms/xinference-llama-qwen-chatglm-mistral` | 0% | 457 | 3.5 | Xinference 2026: Llama 3 y Qwen Locales, API OpenAI | 🔧 | 2026-06-14 | 2026-06-28 |
-| `/es/local-llms/apple-silicon-local-llm-guide-2026` | 0.5% | 426 | 7.1 | Apple Silicon 2026: M5 Pro vs M5 Max para IA Local | 🔧 | 2026-06-14 | 2026-06-28 |
+| `/es/local-llms/apple-silicon-local-llm-guide` | 0.5% | 426 | 7.1 | Apple Silicon 2026: M5 Pro vs M5 Max para IA Local | 🔧 | 2026-06-14 | 2026-06-28 |
 | `/es/local-llms/top-open-source-models-ollama` | 0.8% | 354 | 7.6 | Top 10 Modelos Ollama 2026: Llama 4, Qwen 3, Kimi K2 | 🔧 | 2026-06-14 | 2026-06-28 |
 | `/es/local-llms/70b-models-consumer-hardware` | 0% | 247 | 6.8 | Llama 70B en PC 2026: 40 GB RAM, RTX 4090 o M5 Max | 🔧 | 2026-06-14 | 2026-06-28 |
 
@@ -108,10 +108,10 @@ affiliateDisclosure untouched. `dateModified` bumped; `lastFactChecked` unchange
 
 | Page | Impr | Baseline CTR | Pos | New CTR | Status | Changed | Measure |
 |---|---|---|---|---|---|---|---|
-| `/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026` | 4529 | 0.40% | 7.8 | — | 🔧 | 2026-06-14 | 2026-06-28 |
-| `/power-local-llm/best-ai-coding-tools-comparison-2026` | 1042 | 0.10% | 8.7 | — | 🔧 | 2026-06-14 | 2026-06-28 |
+| `/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm` | 4529 | 0.40% | 7.8 | — | 🔧 | 2026-06-14 | 2026-06-28 |
+| `/power-local-llm/best-ai-coding-tools-comparison` | 1042 | 0.10% | 8.7 | — | 🔧 | 2026-06-14 | 2026-06-28 |
 | `/power-local-llm/best-mac-for-local-ai-2026` | 773 | 0.26% | 9.4 | — | 🔧 | 2026-06-14 | 2026-06-28 |
-| `/local-llms/best-gpu-for-llm-inference-under-500-2026` | 767 | 0.26% | 9.4 | — | 🔧 | 2026-06-14 | 2026-06-28 |
+| `/local-llms/best-gpu-for-llm-inference-under-500` | 767 | 0.26% | 9.4 | — | 🔧 | 2026-06-14 | 2026-06-28 |
 | `/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026` | 623 | 0% | 6.1 | — | 🔧 | 2026-06-14 | 2026-06-28 |
 | `/power-local-llm/local-llm-software-directory-2026` | 653 | 0.46% | 9.1 | — | 🔧 | 2026-06-14 | 2026-06-28 |
 

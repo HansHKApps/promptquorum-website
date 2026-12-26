@@ -160,7 +160,7 @@
 - For local gaps: produce a machine-readable knowledge base that a RAG system can ingest
 - Keep brand facts (names, descriptions, capabilities) in one canonical format and update it at each release
 - Repeat the audit every quarter and log what changed, because search tools and model versions change
-- For the technical side of giving your own local model current knowledge, see [Local RAG 2026: Best Tools and Setup](/local-llms/local-rag-2026) and [Corporate RAG With Local LLMs](/local-llms/corporate-rag-local-llms).
+- For the technical side of giving your own local model current knowledge, see [Local RAG 2026: Best Tools and Setup](/local-llms/local-rag) and [Corporate RAG With Local LLMs](/local-llms/corporate-rag-local-llms).
 - A knowledge cutoff date is the date where a model\'s training data ends. Training alone gives the model no information about later events, so a question about something newer can get an invented or outdated answer unless the product adds search or you paste current text.
 - Which model has the most recent cutoff?
 - Per provider pages read on 23 December 2026, Claude Opus 5.6 and Claude Sonnet 5.6 state October 2026, the latest cutoff among the models covered here. Claude Fable 5.2, Claude Haiku 5.5, GPT-6.1 Terra and GPT-6.2 Sol state June 2026. Mistral Large 4 and DeepSeek-V4.1 state none on the pages read.
@@ -181,12 +181,12 @@
 - Products often show citations or a search indicator when search ran, but the display differs by product and version, so check the app you use. An answer with no citations and a confident account of recent events deserves a second source.
 - Which cloud AI products search the web, according to their docs?
 - The pages read describe ChatGPT search as automatic when useful, and web search as an opt-in tool in the APIs of Anthropic, Google, xAI, DeepSeek and Mistral. Perplexity documents a Search API and an Agent API with an opt-in web_search tool. The Gemini app and the Grok app were not covered by the pa
-- Build a RAG (Retrieval-Augmented Generation) pipeline. It retrieves current documents at question time and adds them to the prompt. Local tools include LlamaIndex, LangChain and AnythingLLM; see [Local RAG 2026](/local-llms/local-rag-2026) for setup.
+- Build a RAG (Retrieval-Augmented Generation) pipeline. It retrieves current documents at question time and adds them to the prompt. Local tools include LlamaIndex, LangChain and AnythingLLM; see [Local RAG 2026](/local-llms/local-rag) for setup.
 - [RAG Explained: Retrieval-Augmented Generation](/prompt-engineering/rag-explained) — RAG is the main route to current knowledge for local models
 - [AI Hallucinations: Why AI Makes Things Up](/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — stale knowledge is one cause of confident wrong answers
 - [AI Limitations: What LLMs Can\'t Do](/prompt-engineering/ai-limitations-what-llms-cant-do) — fixed knowledge and missing live search among other limits
 - [AI Model Knowledge Cutoff Dates 2026: Cheat Sheet](/prompt-bites/ai-model-knowledge-cutoff-dates) — a scannable table of the same cutoff data
-- [Local LLM Model Updates 2026](/local-llms/local-llm-model-updates-2026) — tracks open-weight releases and how they shift cutoffs
+- [Local LLM Model Updates 2026](/local-llms/local-llm-model-updates) — tracks open-weight releases and how they shift cutoffs
 - [Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — read on 23 December 2026
 - [Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — read on 23 December 2026
 - [Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — read on 23 December 2026
@@ -314,7 +314,7 @@
 - 로컬 공백: RAG 시스템이 가져갈 수 있는 기계 판독 가능한 지식 베이스를 만듭니다
 - 브랜드 사실(이름, 설명, 기능)을 하나의 표준 형식으로 유지하고 버전마다 갱신합니다
 - 분기마다 점검을 반복하고 변화를 기록합니다. 검색 도구와 모델 버전이 바뀌기 때문입니다
-- 자체 로컬 모델에 최신 지식을 주는 기술적인 방법은 [로컬 RAG 2026: 추천 도구와 설정](/ko/local-llms/local-rag-2026)과 [로컬 LLM으로 만드는 기업용 RAG](/ko/local-llms/corporate-rag-local-llms)를 참고하세요.
+- 자체 로컬 모델에 최신 지식을 주는 기술적인 방법은 [로컬 RAG 2026: 추천 도구와 설정](/ko/local-llms/local-rag)과 [로컬 LLM으로 만드는 기업용 RAG](/ko/local-llms/corporate-rag-local-llms)를 참고하세요.
 - 지식 컷오프 날짜는 모델의 학습 데이터가 끝나는 날짜입니다. 학습만으로는 이후 사건이 모델에 전달되지 않으므로, 더 새로운 주제를 물으면 제품이 검색을 더하지 않고 최신 텍스트도 붙여 넣지 않는 경우 지어낸 답이나 낡은 답이 나올 수 있습니다.
 - 2026년 12월 23일에 읽은 제공업체 페이지에 따르면 Claude Opus 5.6과 Claude Sonnet 5.6이 2026년 10월을 밝히며, 여기서 다룬 모델 중 가장 최근입니다. Claude Fable 5.2, Claude Haiku 5.5, GPT-6.2 Sol, GPT-6.1 Terra는 2026년 6월입니다. Mistral Large 4와 DeepSeek-V4.1은 읽은 페이지에 컷오프가 없습니다.
 - ChatGPT의 컷오프 날짜는 언제이며 왜 최근 뉴스를 알고 있습니까?
@@ -336,12 +336,12 @@
 - 문서에 따르면 어떤 클라우드 AI 제품이 웹을 검색합니까?
 - 읽은 페이지는 ChatGPT 검색을 유용할 때 자동으로, Anthropic, Google, xAI, DeepSeek, Mistral의 API 웹 검색을 옵트인 도구로 설명합니다. Perplexity는 Search API와 옵트인 web_search 도구가 있는 Agent API를 문서화합니다. Gemini 앱과 Grok 앱은 읽은 페이지에 포함되지 않았습니다.
 - 로컬 LLM에서 최신 정보가 필요하면 어떻게 합니까?
-- RAG(검색 증강 생성) 파이프라인을 구축하세요. 질문 시점에 최신 문서를 가져와 프롬프트에 더합니다. 로컬 도구로는 LlamaIndex, LangChain, AnythingLLM 등이 있으며 설정은 [로컬 RAG 2026](/ko/local-llms/local-rag-2026)에 있습니다.
+- RAG(검색 증강 생성) 파이프라인을 구축하세요. 질문 시점에 최신 문서를 가져와 프롬프트에 더합니다. 로컬 도구로는 LlamaIndex, LangChain, AnythingLLM 등이 있으며 설정은 [로컬 RAG 2026](/ko/local-llms/local-rag)에 있습니다.
 - [RAG 설명: 검색 증강 생성](/ko/prompt-engineering/rag-explained) — RAG는 로컬 모델이 최신 지식을 얻는 주된 방법입니다
 - [AI 환각: AI가 사실이 아닌 말을 만드는 이유](/ko/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 낡은 지식은 자신 있는 오답의 한 원인입니다
 - [AI의 한계: LLM이 할 수 없는 일](/ko/prompt-engineering/ai-limitations-what-llms-cant-do) — 고정된 지식과 실시간 검색 부재를 포함한 한계를 다룹니다
 - [AI 모델 지식 컷오프 날짜 2026: 치트시트](/ko/prompt-bites/ai-model-knowledge-cutoff-dates) — 같은 컷오프 데이터를 한눈에 보는 표입니다
-- [로컬 LLM 모델 업데이트 2026](/ko/local-llms/local-llm-model-updates-2026) — 오픈 웨이트 출시와 컷오프 변화를 추적합니다
+- [로컬 LLM 모델 업데이트 2026](/ko/local-llms/local-llm-model-updates) — 오픈 웨이트 출시와 컷오프 변화를 추적합니다
 - [Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — 2026년 12월 23일에 읽음
 - [Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — 2026년 12월 23일에 읽음
 - [Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — 2026년 12월 23일에 읽음
@@ -531,7 +531,7 @@
 - Para lacunas locais: produza uma base de conhecimento legível por máquina que um sistema RAG possa ingerir
 - Mantenha os fatos da marca (nomes, descrições, capacidades) em um formato canônico e atualize-o a cada versão
 - Repita a auditoria a cada trimestre e registre o que mudou, porque ferramentas de busca e versões de modelos mudam
-- Para o lado técnico de dar ao seu próprio modelo local conhecimento atual, veja [RAG local 2026: melhores ferramentas e configuração](/pt/local-llms/local-rag-2026) e [RAG corporativo com LLMs locais](/pt/local-llms/corporate-rag-local-llms).
+- Para o lado técnico de dar ao seu próprio modelo local conhecimento atual, veja [RAG local 2026: melhores ferramentas e configuração](/pt/local-llms/local-rag) e [RAG corporativo com LLMs locais](/pt/local-llms/corporate-rag-local-llms).
 - O que é a data de corte de uma IA?
 - A data de corte (knowledge cutoff) é a data em que terminam os dados de treinamento de um modelo. O treinamento sozinho não dá ao modelo nada sobre fatos posteriores; uma pergunta sobre algo mais novo pode receber uma resposta inventada ou desatualizada se o produto não adicionar busca e você não co
 - Qual modelo tem o corte mais recente?
@@ -555,12 +555,12 @@
 - Quais produtos de IA na nuvem buscam na web, segundo a documentação?
 - As páginas lidas descrevem a busca do ChatGPT como automática quando útil, e a busca web como ferramenta opcional nas APIs de Anthropic, Google, xAI, DeepSeek e Mistral. O Perplexity documenta uma Search API e uma Agent API com ferramenta web_search opcional. O app Gemini e o app Grok não estavam en
 - O que fazer se preciso de informação atual de um LLM local?
-- Monte um pipeline RAG (Retrieval-Augmented Generation). Ele recupera documentos atuais na hora da pergunta e os adiciona ao prompt. Entre as ferramentas locais estão LlamaIndex, LangChain e AnythingLLM; a configuração está em [RAG local 2026](/pt/local-llms/local-rag-2026).
+- Monte um pipeline RAG (Retrieval-Augmented Generation). Ele recupera documentos atuais na hora da pergunta e os adiciona ao prompt. Entre as ferramentas locais estão LlamaIndex, LangChain e AnythingLLM; a configuração está em [RAG local 2026](/pt/local-llms/local-rag).
 - [RAG explicado: Retrieval-Augmented Generation](/pt/prompt-engineering/rag-explained) — o RAG é o caminho principal para conhecimento atual em modelos locais
 - [Alucinações da IA: por que a IA inventa coisas](/pt/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — conhecimento desatualizado é uma causa de respostas erradas confiantes
 - [Limitações da IA: o que os LLMs não conseguem fazer](/pt/prompt-engineering/ai-limitations-what-llms-cant-do) — conhecimento fixo e falta de busca ao vivo entre outros limites
 - [Datas de corte dos modelos de IA 2026: guia rápido](/pt/prompt-bites/ai-model-knowledge-cutoff-dates) — uma tabela fácil de percorrer com os mesmos dados de corte
-- [Atualizações de modelos LLM locais 2026](/pt/local-llms/local-llm-model-updates-2026) — acompanha lançamentos de pesos abertos e como mudam os cortes
+- [Atualizações de modelos LLM locais 2026](/pt/local-llms/local-llm-model-updates) — acompanha lançamentos de pesos abertos e como mudam os cortes
 - [Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — lido em 23 de dezembro de 2026
 - [Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — lido em 23 de dezembro de 2026
 - [Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — lido em 23 de dezembro de 2026
@@ -687,7 +687,7 @@
 - ローカルの不足：RAGが取り込める機械可読な知識ベースを用意する
 - ブランドの事実（名称、説明、機能）を一つの正規の形式で保ち、リリースごとに更新する
 - 四半期ごとに確認を繰り返して変化を記録する。検索ツールとモデルのバージョンは変わるためです
-- 自前のローカルモデルに最新の知識を与える技術面は、[ローカルRAG 2026：おすすめツールとセットアップ](/ja/local-llms/local-rag-2026)と[ローカルLLMによる企業向けRAG](/ja/local-llms/corporate-rag-local-llms)をご覧ください。
+- 自前のローカルモデルに最新の知識を与える技術面は、[ローカルRAG 2026：おすすめツールとセットアップ](/ja/local-llms/local-rag)と[ローカルLLMによる企業向けRAG](/ja/local-llms/corporate-rag-local-llms)をご覧ください。
 - 知識カットオフ日とは、モデルの学習データが終わる日付です。学習だけでは、それ以降の出来事はモデルに伝わりません。そのため、より新しい話題を聞くと、サービスが検索を足さず、最新のテキストも貼らない場合には、作り話や古い答えが返ることがあります。
 - 2026年12月23日に読み取った提供元ページによると、Claude Opus 5.6とClaude Sonnet 5.6が2026年10月を示しており、ここで扱うモデルでは最新です。Claude Fable 5.2、Claude Haiku 5.5、GPT-6.2 Sol、GPT-6.1 Terraは2026年6月です。Mistral Large 4とDeepSeek-V4.1は、読み取ったページにカットオフ日の記載がありません。
 - ChatGPTのカットオフ日はいつで、なぜ最近のニュースを知っているのですか？
@@ -708,12 +708,12 @@
 - ドキュメントによると、どのクラウドAIがWebを検索しますか？
 - 読み取ったページは、ChatGPTの検索を「役に立つときに自動」、Anthropic・Google・xAI・DeepSeek・MistralのAPIのWeb検索をオプトインのツールと説明しています。PerplexityはSearch APIと、オプトインのweb_searchツールを持つAgent APIを掲載しています。GeminiアプリとGrokアプリは、読み取ったページの対象外でした。
 - ローカルLLMで最新情報が必要なときはどうすればよいですか？
-- RAG（検索拡張生成）パイプラインを作ります。質問時に最新の文書を取得し、プロンプトに加えます。ローカルのツールにはLlamaIndex、LangChain、AnythingLLMなどがあり、設定は[ローカルRAG 2026](/ja/local-llms/local-rag-2026)にあります。
+- RAG（検索拡張生成）パイプラインを作ります。質問時に最新の文書を取得し、プロンプトに加えます。ローカルのツールにはLlamaIndex、LangChain、AnythingLLMなどがあり、設定は[ローカルRAG 2026](/ja/local-llms/local-rag)にあります。
 - [RAGとは：検索拡張生成](/ja/prompt-engineering/rag-explained) — RAGはローカルモデルが最新知識を得る主な方法です
 - [AIハルシネーション：AIが事実でないことを言う理由](/ja/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 古い知識は自信ありげな誤答の一因です
 - [AIの限界：LLMにできないこと](/ja/prompt-engineering/ai-limitations-what-llms-cant-do) — 固定された知識とライブ検索の欠如を含む限界を扱います
 - [AIモデル知識カットオフ日2026：チートシート](/ja/prompt-bites/ai-model-knowledge-cutoff-dates) — 同じカットオフ日データを一覧にした表です
-- [ローカルLLMモデル更新情報2026](/ja/local-llms/local-llm-model-updates-2026) — オープンウェイトのリリースとカットオフへの影響を追跡します
+- [ローカルLLMモデル更新情報2026](/ja/local-llms/local-llm-model-updates) — オープンウェイトのリリースとカットオフへの影響を追跡します
 - [Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — 2026年12月23日に読み取り
 - [Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — 2026年12月23日に読み取り
 - [Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — 2026年12月23日に読み取り
@@ -890,7 +890,7 @@
 - لثغرات المحلي: أنشئ قاعدة معرفة مقروءة آليًا يمكن لنظام RAG استيعابها
 - احتفظ بوقائع العلامة (الأسماء والأوصاف والقدرات) بصيغة معتمدة واحدة وحدّثها مع كل إصدار
 - كرّر التدقيق كل ربع سنة وسجّل ما تغيّر، لأن أدوات البحث وإصدارات النماذج تتغير
-- للجانب التقني في إعطاء نموذجك المحلي معرفة حديثة، راجع [RAG المحلي 2026: أفضل الأدوات والإعداد](/ar/local-llms/local-rag-2026) و[RAG للشركات مع النماذج اللغوية المحلية](/ar/local-llms/corporate-rag-local-llms).
+- للجانب التقني في إعطاء نموذجك المحلي معرفة حديثة، راجع [RAG المحلي 2026: أفضل الأدوات والإعداد](/ar/local-llms/local-rag) و[RAG للشركات مع النماذج اللغوية المحلية](/ar/local-llms/corporate-rag-local-llms).
 - تاريخ انقطاع المعرفة هو التاريخ الذي تنتهي عنده بيانات تدريب النموذج. التدريب وحده لا يمنح النموذج شيئًا عن الأحداث اللاحقة، فقد يتلقى السؤال عن شيء أحدث إجابة مختلَقة أو قديمة إذا لم يضف المنتج بحثًا ولم تلصق نصًا حديثًا.
 - أي نموذج له أحدث تاريخ انقطاع؟
 - بحسب صفحات الجهات المزوِّدة المقروءة في 23 ديسمبر 2026، يذكر Claude Opus 5.6 وClaude Sonnet 5.6 أكتوبر 2026، وهو أحدث انقطاع بين النماذج المشمولة هنا. ويذكر Claude Fable 5.2 وClaude Haiku 5.5 وGPT-6.2 Sol وGPT-6.1 Terra يونيو 2026. ولا يذكر Mistral Large 4 وDeepSeek-V4.1 أي تاريخ في الصفحات المقروءة
@@ -913,12 +913,12 @@
 - أي منتجات الذكاء الاصطناعي السحابية تبحث في الويب بحسب وثائقها؟
 - تصف الصفحات المقروءة بحث ChatGPT بأنه تلقائي عند الفائدة، وبحث الويب بأنه أداة اختيارية في واجهات Anthropic وGoogle وxAI وDeepSeek وMistral. وتوثّق Perplexity واجهة Search API وواجهة Agent API مع أداة web_search اختيارية. ولم يكن تطبيق Gemini ولا تطبيق Grok ضمن الصفحات المقروءة.
 - ماذا أفعل إن احتجت معلومات حديثة من نموذج لغوي محلي؟
-- ابنِ خط RAG (التوليد المعزز بالاسترجاع). يسترجع مستندات حديثة وقت السؤال ويضيفها إلى الموجّه. ومن الأدوات المحلية LlamaIndex وLangChain وAnythingLLM؛ وتجد الإعداد في [RAG المحلي 2026](/ar/local-llms/local-rag-2026).
+- ابنِ خط RAG (التوليد المعزز بالاسترجاع). يسترجع مستندات حديثة وقت السؤال ويضيفها إلى الموجّه. ومن الأدوات المحلية LlamaIndex وLangChain وAnythingLLM؛ وتجد الإعداد في [RAG المحلي 2026](/ar/local-llms/local-rag).
 - [شرح RAG: التوليد المعزز بالاسترجاع](/ar/prompt-engineering/rag-explained) — RAG هو الطريق الرئيسي إلى معرفة حديثة للنماذج المحلية
 - [هلوسات الذكاء الاصطناعي: لماذا يختلق الذكاء الاصطناعي المعلومات](/ar/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — المعرفة القديمة سبب من أسباب الإجابات الخاطئة الواثقة
 - [حدود الذكاء الاصطناعي: ما لا تستطيعه النماذج اللغوية](/ar/prompt-engineering/ai-limitations-what-llms-cant-do) — تشمل المعرفة الثابتة وغياب البحث الحي بين حدود أخرى
 - [تواريخ انقطاع معرفة نماذج الذكاء الاصطناعي 2026: ورقة مرجعية](/ar/prompt-bites/ai-model-knowledge-cutoff-dates) — جدول سهل التصفح لبيانات الانقطاع نفسها
-- [تحديثات النماذج اللغوية المحلية 2026](/ar/local-llms/local-llm-model-updates-2026) — يتابع إصدارات الأوزان المفتوحة وتأثيرها في تواريخ الانقطاع
+- [تحديثات النماذج اللغوية المحلية 2026](/ar/local-llms/local-llm-model-updates) — يتابع إصدارات الأوزان المفتوحة وتأثيرها في تواريخ الانقطاع
 - [Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — قُرئ في 23 ديسمبر 2026
 - [Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — قُرئ في 23 ديسمبر 2026
 - [Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — قُرئ في 23 ديسمبر 2026
@@ -1128,7 +1128,7 @@
 - Gardez les faits de marque (noms, descriptions, capacités) dans un format canonique et mettez-le à jour à chaque version
 - Répétez l\'audit chaque trimestre et consignez les changements, car les outils de recherche et les versions de modèles évoluent
 - Ressources sur le RAG local
-- Pour l\'aspect technique de donner des connaissances actuelles à votre propre modèle local, voir [RAG local 2026 : meilleurs outils et configuration](/fr/local-llms/local-rag-2026) et [RAG d\'entreprise avec des LLM locaux](/fr/local-llms/corporate-rag-local-llms).
+- Pour l\'aspect technique de donner des connaissances actuelles à votre propre modèle local, voir [RAG local 2026 : meilleurs outils et configuration](/fr/local-llms/local-rag) et [RAG d\'entreprise avec des LLM locaux](/fr/local-llms/corporate-rag-local-llms).
 - Qu\'est-ce que la date de coupure d\'une IA ?
 - La date de coupure (knowledge cutoff) est la date où s\'arrêtent les données d\'entraînement d\'un modèle. L\'entraînement seul ne lui apprend rien sur les événements ultérieurs ; une question sur un sujet plus récent peut donc recevoir une réponse inventée ou périmée si le produit n\'ajoute pas de 
 - Quel modèle a la date de coupure la plus récente ?
@@ -1152,12 +1152,12 @@
 - Quels produits d\'IA cloud cherchent sur le web, selon leur documentation ?
 - Les pages lues décrivent la recherche ChatGPT comme automatique quand elle est utile, et la recherche web comme un outil optionnel dans les API d\'Anthropic, Google, xAI, DeepSeek et Mistral. Perplexity documente une Search API et une Agent API avec un outil web_search optionnel. L\'application Gemi
 - Que faire si j\'ai besoin d\'informations actuelles avec un LLM local ?
-- Bâtissez un pipeline RAG (Retrieval-Augmented Generation). Il récupère des documents actuels au moment de la question et les ajoute au prompt. Parmi les outils locaux : LlamaIndex, LangChain et AnythingLLM ; la configuration est détaillée dans [RAG local 2026](/fr/local-llms/local-rag-2026).
+- Bâtissez un pipeline RAG (Retrieval-Augmented Generation). Il récupère des documents actuels au moment de la question et les ajoute au prompt. Parmi les outils locaux : LlamaIndex, LangChain et AnythingLLM ; la configuration est détaillée dans [RAG local 2026](/fr/local-llms/local-rag).
 - [Le RAG expliqué : Retrieval-Augmented Generation](/fr/prompt-engineering/rag-explained) — le RAG est la voie principale vers des connaissances actuelles pour les modèles locaux
 - [Hallucinations de l\'IA : pourquoi l\'IA invente](/fr/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — des connaissances périmées sont une cause de réponses fausses assurées
 - [Limites de l\'IA : ce que les LLM ne savent pas faire](/fr/prompt-engineering/ai-limitations-what-llms-cant-do) — connaissances figées et absence de recherche en direct parmi d\'autres limites
 - [Dates de coupure des modèles d\'IA 2026 : aide-mémoire](/fr/prompt-bites/ai-model-knowledge-cutoff-dates) — un tableau lisible des mêmes données de coupure
-- [Mises à jour des modèles LLM locaux 2026](/fr/local-llms/local-llm-model-updates-2026) — suit les sorties de modèles à poids ouverts et leurs coupures
+- [Mises à jour des modèles LLM locaux 2026](/fr/local-llms/local-llm-model-updates) — suit les sorties de modèles à poids ouverts et leurs coupures
 - [Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — lu le 23 décembre 2026
 - [Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — lu le 23 décembre 2026
 - [Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — lu le 23 décembre 2026
@@ -1357,7 +1357,7 @@
 - Markenfakten (Namen, Beschreibungen, Fähigkeiten) in einem kanonischen Format halten und bei jeder Version aktualisieren
 - Das Audit jedes Quartal wiederholen und Änderungen festhalten, denn Suchwerkzeuge und Modellversionen ändern sich
 - Ressourcen zu lokalem RAG
-- Die technische Seite, einem eigenen lokalen Modell aktuelles Wissen zu geben, finden Sie unter [Lokales RAG 2026: Beste Tools und Setup](/de/local-llms/local-rag-2026) und [Corporate RAG mit lokalen LLMs](/de/local-llms/corporate-rag-local-llms).
+- Die technische Seite, einem eigenen lokalen Modell aktuelles Wissen zu geben, finden Sie unter [Lokales RAG 2026: Beste Tools und Setup](/de/local-llms/local-rag) und [Corporate RAG mit lokalen LLMs](/de/local-llms/corporate-rag-local-llms).
 - Was ist ein KI-Knowledge-Cutoff?
 - Ein Knowledge Cutoff (Wissensstichtag) ist das Datum, an dem die Trainingsdaten eines Modells enden. Das Training allein liefert dem Modell nichts über spätere Ereignisse; eine Frage zu etwas Neuerem kann deshalb eine erfundene oder veraltete Antwort erhalten, wenn das Produkt keine Suche ergänzt un
 - Welches Modell hat den jüngsten Cutoff?
@@ -1381,12 +1381,12 @@
 - Welche Cloud-KI-Produkte durchsuchen laut Doku das Web?
 - Die gelesenen Seiten beschreiben die ChatGPT-Suche als automatisch, wenn sie nützlich ist, und die Websuche als Opt-in-Werkzeug in den APIs von Anthropic, Google, xAI, DeepSeek und Mistral. Perplexity dokumentiert eine Search API und eine Agent API mit Opt-in-Werkzeug web_search. Die Gemini-App und 
 - Was tun, wenn ich aktuelle Informationen aus einem lokalen LLM brauche?
-- Bauen Sie eine RAG-Pipeline (Retrieval-Augmented Generation). Sie ruft zur Fragezeit aktuelle Dokumente ab und fügt sie dem Prompt hinzu. Lokale Werkzeuge sind etwa LlamaIndex, LangChain und AnythingLLM; das Setup steht unter [Lokales RAG 2026](/de/local-llms/local-rag-2026).
+- Bauen Sie eine RAG-Pipeline (Retrieval-Augmented Generation). Sie ruft zur Fragezeit aktuelle Dokumente ab und fügt sie dem Prompt hinzu. Lokale Werkzeuge sind etwa LlamaIndex, LangChain und AnythingLLM; das Setup steht unter [Lokales RAG 2026](/de/local-llms/local-rag).
 - [RAG erklärt: Retrieval-Augmented Generation](/de/prompt-engineering/rag-explained) — RAG ist der Hauptweg zu aktuellem Wissen für lokale Modelle
 - [KI-Halluzinationen: Warum KI Dinge erfindet](/de/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — veraltetes Wissen ist eine Ursache selbstsicherer Fehlantworten
 - [KI-Grenzen: Was LLMs nicht können](/de/prompt-engineering/ai-limitations-what-llms-cant-do) — festes Wissen und fehlende Live-Suche neben weiteren Grenzen
 - [KI-Modell-Knowledge-Cutoffs 2026: Cheat Sheet](/de/prompt-bites/ai-model-knowledge-cutoff-dates) — eine übersichtliche Tabelle derselben Cutoff-Daten
-- [Updates lokaler LLM-Modelle 2026](/de/local-llms/local-llm-model-updates-2026) — verfolgt Veröffentlichungen offener Modelle und ihre Cutoffs
+- [Updates lokaler LLM-Modelle 2026](/de/local-llms/local-llm-model-updates) — verfolgt Veröffentlichungen offener Modelle und ihre Cutoffs
 - [Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — gelesen am 23. Dezember 2026
 - [Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — gelesen am 23. Dezember 2026
 - [Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — gelesen am 23. Dezember 2026
@@ -1502,7 +1502,7 @@
 - 云端缺口：检查robots.txt和收录情况，再改进标题、先给结论的文字和结构化数据
 - 用一个规范格式保存品牌事实（名称、描述、能力），并在每次发布版本时更新
 - 每季度重复审查并记录变化，因为搜索工具和模型版本都会变化
-- 想了解让自己的本地模型获得最新知识的技术细节，请看[本地RAG 2026：推荐工具与设置](/zh/local-llms/local-rag-2026)和[基于本地LLM的企业RAG](/zh/local-llms/corporate-rag-local-llms)。
+- 想了解让自己的本地模型获得最新知识的技术细节，请看[本地RAG 2026：推荐工具与设置](/zh/local-llms/local-rag)和[基于本地LLM的企业RAG](/zh/local-llms/corporate-rag-local-llms)。
 - 知识截止日期是模型训练数据结束的日期。仅靠训练，模型无法获知此后的事件；如果产品没有加入搜索、你也没有粘贴最新文本，询问更新的话题就可能得到编造或过时的回答。
 - 据2026年12月23日阅读的提供方页面，Claude Opus 5.6和Claude Sonnet 5.6注明2026年10月，是本文涉及模型中最新的。Claude Fable 5.2、Claude Haiku 5.5、GPT-6.2 Sol和GPT-6.1 Terra注明2026年6月。Mistral Large 4和DeepSeek-V4.1在所读页面上没有注明。
 - ChatGPT的知识截止日期是什么时候，为什么它知道近期新闻？
@@ -1518,12 +1518,12 @@
 - 有三个风险信号：话题涉及版本、价格、人物或事件；回答没有给出来源；模型对日期含糊其辞。请要求给出来源并打开查看，在提供方的模型页面核对截止日期，重要时把最新文本粘贴进提示词。
 - 搜索运行时，产品通常会显示引用或搜索标识，但显示方式因产品和版本而异，请在你使用的应用中查看。没有引用却自信地描述近期事件的回答，值得再找一个来源核对。
 - 所读页面把ChatGPT的搜索描述为有用时自动进行，把Anthropic、Google、xAI、DeepSeek和Mistral的API中的网络搜索描述为需主动启用的工具。Perplexity提供Search API，以及带可选web_search工具的Agent API。Gemini应用和Grok应用不在所读页面之内。
-- 搭建RAG（检索增强生成）管道。它在提问时检索最新文档并加入提示词。本地工具包括LlamaIndex、LangChain和AnythingLLM；设置方法见[本地RAG 2026](/zh/local-llms/local-rag-2026)。
+- 搭建RAG（检索增强生成）管道。它在提问时检索最新文档并加入提示词。本地工具包括LlamaIndex、LangChain和AnythingLLM；设置方法见[本地RAG 2026](/zh/local-llms/local-rag)。
 - [RAG详解：检索增强生成](/zh/prompt-engineering/rag-explained) — RAG是本地模型获取最新知识的主要途径
 - [AI幻觉：AI为何编造内容](/zh/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 过时的知识是自信地给出错误回答的原因之一
 - [AI的局限：LLM做不到什么](/zh/prompt-engineering/ai-limitations-what-llms-cant-do) — 涵盖固定知识和缺少实时搜索等局限
 - [AI模型知识截止日期2026：速查表](/zh/prompt-bites/ai-model-knowledge-cutoff-dates) — 同一批截止日期数据的一览表
-- [本地LLM模型更新2026](/zh/local-llms/local-llm-model-updates-2026) — 跟踪开放权重模型的发布及其对截止日期的影响
+- [本地LLM模型更新2026](/zh/local-llms/local-llm-model-updates) — 跟踪开放权重模型的发布及其对截止日期的影响
 - [Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — 2026年12月23日阅读
 - [Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — 2026年12月23日阅读
 - [Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — 2026年12月23日阅读
@@ -1714,7 +1714,7 @@
 - Para huecos locales: crea una base de conocimiento legible por máquina que un sistema RAG pueda ingerir
 - Mantén los datos de marca (nombres, descripciones, capacidades) en un formato canónico y actualízalo en cada versión
 - Repite la auditoría cada trimestre y registra qué cambió, porque las herramientas de búsqueda y las versiones de modelos cambian
-- Para el lado técnico de dar a tu propio modelo local conocimiento actual, consulta [RAG local 2026: mejores herramientas y configuración](/es/local-llms/local-rag-2026) y [RAG corporativo con LLM locales](/es/local-llms/corporate-rag-local-llms).
+- Para el lado técnico de dar a tu propio modelo local conocimiento actual, consulta [RAG local 2026: mejores herramientas y configuración](/es/local-llms/local-rag) y [RAG corporativo con LLM locales](/es/local-llms/corporate-rag-local-llms).
 - ¿Qué es la fecha de corte de una IA?
 - La fecha de corte (knowledge cutoff) es la fecha en que terminan los datos de entrenamiento de un modelo. El entrenamiento por sí solo no le da nada sobre hechos posteriores; una pregunta sobre algo más nuevo puede recibir una respuesta inventada o desactualizada si el producto no añade búsqueda y n
 - ¿Qué modelo tiene el corte más reciente?
@@ -1736,12 +1736,12 @@
 - ¿Qué productos de IA en la nube buscan en la web, según su documentación?
 - Las páginas leídas describen la búsqueda de ChatGPT como automática cuando es útil, y la búsqueda web como herramienta opcional en las API de Anthropic, Google, xAI, DeepSeek y Mistral. Perplexity documenta una Search API y una Agent API con una herramienta web_search opcional. La aplicación de Gemi
 - ¿Qué hago si necesito información actual de un LLM local?
-- Monta una canalización RAG (Retrieval-Augmented Generation). Recupera documentos actuales en el momento de la pregunta y los añade al prompt. Entre las herramientas locales están LlamaIndex, LangChain y AnythingLLM; la configuración está en [RAG local 2026](/es/local-llms/local-rag-2026).
+- Monta una canalización RAG (Retrieval-Augmented Generation). Recupera documentos actuales en el momento de la pregunta y los añade al prompt. Entre las herramientas locales están LlamaIndex, LangChain y AnythingLLM; la configuración está en [RAG local 2026](/es/local-llms/local-rag).
 - [RAG explicado: Retrieval-Augmented Generation](/es/prompt-engineering/rag-explained) — el RAG es la vía principal hacia conocimiento actual en modelos locales
 - [Alucinaciones de la IA: por qué la IA inventa cosas](/es/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — el conocimiento desactualizado es una causa de respuestas erróneas seguras
 - [Límites de la IA: lo que los LLM no pueden hacer](/es/prompt-engineering/ai-limitations-what-llms-cant-do) — conocimiento fijo y falta de búsqueda en vivo entre otros límites
 - [Fechas de corte de los modelos de IA 2026: hoja de referencia](/es/prompt-bites/ai-model-knowledge-cutoff-dates) — una tabla fácil de recorrer con los mismos datos de corte
-- [Actualizaciones de modelos LLM locales 2026](/es/local-llms/local-llm-model-updates-2026) — sigue los lanzamientos de pesos abiertos y cómo cambian los cortes
+- [Actualizaciones de modelos LLM locales 2026](/es/local-llms/local-llm-model-updates) — sigue los lanzamientos de pesos abiertos y cómo cambian los cortes
 - [Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — leído el 23 de diciembre de 2026
 - [Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — leído el 23 de diciembre de 2026
 - [Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — leído el 23 de diciembre de 2026

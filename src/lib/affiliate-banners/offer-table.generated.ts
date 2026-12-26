@@ -198,7 +198,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "dev-ai-tools",
   "topics": "AI coding tools, code review",
-  "page": "/power-local-llm/best-ai-coding-tools-comparison-2026",
+  "page": "/power-local-llm/best-ai-coding-tools-comparison",
   "picture": "code-assistants"
  },
  {
@@ -432,7 +432,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "vpn",
   "topics": "VPN for AI downloads, privacy, China",
-  "page": "/power-local-llm/best-vpn-ai-privacy-local-llm-2026",
+  "page": "/power-local-llm/best-vpn-ai-privacy-local-llm",
   "picture": "vpn"
  },
  {
@@ -522,7 +522,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "ai-courses",
   "topics": "AI courses and certificates",
-  "page": "/power-local-llm/best-ai-courses-certifications-2026",
+  "page": "/power-local-llm/best-ai-courses-certifications",
   "picture": "ai-courses"
  },
  {
@@ -540,7 +540,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "affiliate-tools",
   "topics": "affiliate networks and tracking tools",
-  "page": "/power-local-llm/best-affiliate-tools-ai-developers-2026",
+  "page": "/power-local-llm/best-affiliate-tools-ai-developers",
   "picture": "affiliate-tools"
  },
  {
@@ -576,7 +576,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "smart-thermostat",
   "topics": "smart thermostats",
-  "page": "/smart-home/best-smart-thermostats-local-ai-2027",
+  "page": "/smart-home/best-smart-thermostats-local-ai",
   "picture": "smart-thermostat"
  },
  {
@@ -648,7 +648,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "gpu-24gb",
   "topics": "24 GB GPUs for 30B-class models",
-  "page": "/power-local-llm/best-gpu-buying-guide-local-llm-2026",
+  "page": "/power-local-llm/best-gpu-buying-guide-local-llm",
   "picture": "gpu-24gb"
  }
 ]

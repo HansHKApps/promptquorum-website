@@ -70,7 +70,7 @@
 - How do we ensure data never touches the cloud?
 - Run the whole chain on your own infrastructure: model, embeddings, vector database and logs. Block outbound connections with firewall rules, turn off telemetry and cloud features, and verify with network monitoring.
 - No single certificate makes an LLM deployment compliant. Depending on industry and customers, companies use ISO 27001 certification or a SOC 2 report; GDPR and HIPAA are legal duties you must meet either way.
-- Rented GPUs in EU data centers are one option: see [EU cloud GPU providers](/local-llms/eu-cloud-gpu-gdpr-2026). EU location alone does not make processing compliant; you need a data processing agreement and a check of possible third-country access.
+- Rented GPUs in EU data centers are one option: see [EU cloud GPU providers](/local-llms/eu-cloud-gpu-gdpr). EU location alone does not make processing compliant; you need a data processing agreement and a check of possible third-country access.
 - Technically yes, but the document text then goes to the cloud provider. If the data is sensitive, use a local embedding model such as nomic-embed-text.
 - Ollama and vLLM offer OpenAI-compatible APIs. Change base_url from api.openai.com to http://localhost:11434/v1 (Ollama) or http://localhost:8000/v1 (vLLM), then re-test prompts, because a different model answers differently.
 - Does GDPR still apply to local LLMs?
@@ -181,7 +181,7 @@
 - Solo por costo, divide tu costo local anual por el precio API por token. Con 30.000 $ al año (supuesto) y 4 $ por millón son 7.500 millones de tokens. El control de datos puede justificarlo con volúmenes mucho menores.
 - Ejecuta toda la cadena en tu infraestructura: modelo, embeddings, base vectorial y registros. Bloquea las conexiones salientes con el firewall, desactiva telemetría y funciones en la nube y compruébalo con monitorización de red.
 - Ningún certificado hace conforme por sí solo un despliegue de LLM. Según el sector y los clientes se usa ISO 27001 o un informe SOC 2; GDPR y HIPAA obligan en cualquier caso cuando aplican.
-- Las GPU alquiladas en centros de datos de la UE son una opción: consulta los [proveedores de GPU en la nube en la UE](/es/local-llms/eu-cloud-gpu-gdpr-2026). La ubicación no basta: hacen falta un contrato de encargo y revisar posibles accesos desde terceros países.
+- Las GPU alquiladas en centros de datos de la UE son una opción: consulta los [proveedores de GPU en la nube en la UE](/es/local-llms/eu-cloud-gpu-gdpr). La ubicación no basta: hacen falta un contrato de encargo y revisar posibles accesos desde terceros países.
 - Técnicamente sí, pero entonces el texto de los documentos va al proveedor. Con datos sensibles usa un modelo de embeddings local como nomic-embed-text.
 - Ollama y vLLM ofrecen APIs compatibles con OpenAI. Cambia base_url de api.openai.com a http://localhost:11434/v1 (Ollama) o http://localhost:8000/v1 (vLLM) y vuelve a probar los prompts.
 - ¿Se aplica el GDPR a los LLMs locales?
@@ -319,7 +319,7 @@
 - ما شهادات الامتثال التي نحتاجها؟
 - لا توجد شهادة واحدة تجعل نشر LLM متوافقًا. بحسب القطاع والعملاء تُستخدم شهادة ISO 27001 أو تقرير SOC 2، أما الالتزامات القانونية فتسري في كل الأحوال.
 - ماذا لو احتجنا توسع السحابة مع الامتثال لـ GDPR؟
-- استئجار GPU في مراكز بيانات أوروبية خيار متاح: راجع [مزودي GPU السحابية في أوروبا](/ar/local-llms/eu-cloud-gpu-gdpr-2026). الموقع وحده لا يكفي، إذ يلزم اتفاق معالجة بيانات ومراجعة إمكانية الوصول من دول أخرى.
+- استئجار GPU في مراكز بيانات أوروبية خيار متاح: راجع [مزودي GPU السحابية في أوروبا](/ar/local-llms/eu-cloud-gpu-gdpr). الموقع وحده لا يكفي، إذ يلزم اتفاق معالجة بيانات ومراجعة إمكانية الوصول من دول أخرى.
 - هل يمكن استخدام تضمينات سحابية مع LLM محلي؟
 - ممكن تقنيًا، لكن نص المستندات سيُرسل إلى المزود. للبيانات الحساسة استخدم نموذج تضمين محليًا مثل nomic-embed-text.
 - كيف ننتقل من واجهات API السحابية إلى المحلية؟
@@ -453,7 +453,7 @@
 - Quais certificações de conformidade precisamos?
 - Nenhum certificado sozinho torna uma implantação de LLM conforme. Conforme o setor e os clientes usa-se ISO 27001 ou um relatório SOC 2; LGPD e GDPR valem de qualquer forma quando aplicáveis.
 - E se precisarmos da escala da nuvem com conformidade GDPR?
-- GPUs alugadas em data centers da UE são uma opção: veja os [provedores de GPU em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr-2026). A localização não basta: é preciso um contrato de tratamento de dados e avaliar acessos de outros países.
+- GPUs alugadas em data centers da UE são uma opção: veja os [provedores de GPU em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr). A localização não basta: é preciso um contrato de tratamento de dados e avaliar acessos de outros países.
 - Podemos usar embeddings em nuvem com LLMs locais?
 - Tecnicamente sim, mas o texto dos documentos vai para o provedor. Com dados sensíveis, use um modelo de embeddings local como o nomic-embed-text.
 - Como migrar de APIs em nuvem para local?
@@ -569,7 +569,7 @@
 - Die ganze Kette selbst betreiben: Modell, Embeddings, Vektordatenbank und Protokolle. Ausgehende Verbindungen per Firewall blockieren, Telemetrie und Cloud-Funktionen abschalten und mit Netzwerküberwachung prüfen.
 - Kein einzelnes Zertifikat macht einen LLM-Betrieb konform. Je nach Branche und Kunden werden ISO 27001, BSI-Grundschutz oder ein SOC-2-Bericht verlangt; die DSGVO gilt in jedem Fall.
 - Was tun, wenn wir Cloud-Skalierung und DSGVO-Konformität brauchen?
-- Gemietete GPUs in EU-Rechenzentren sind eine Option: siehe [EU-Cloud-GPU-Anbieter](/de/local-llms/eu-cloud-gpu-gdpr-2026). Der EU-Standort allein macht die Verarbeitung nicht konform; nötig sind ein Auftragsverarbeitungsvertrag und eine Prüfung möglicher Drittlandzugriffe.
+- Gemietete GPUs in EU-Rechenzentren sind eine Option: siehe [EU-Cloud-GPU-Anbieter](/de/local-llms/eu-cloud-gpu-gdpr). Der EU-Standort allein macht die Verarbeitung nicht konform; nötig sind ein Auftragsverarbeitungsvertrag und eine Prüfung möglicher Drittlandzugriffe.
 - Technisch ja, dann geht der Dokumenttext aber an den Cloud-Anbieter. Bei sensiblen Daten nutzen Sie ein lokales Embedding-Modell wie nomic-embed-text.
 - Ollama und vLLM bieten OpenAI-kompatible APIs. Ändern Sie base_url von api.openai.com auf http://localhost:11434/v1 (Ollama) oder http://localhost:8000/v1 (vLLM) und testen Sie die Prompts neu, denn ein anderes Modell antwortet anders.
 - Ja. Auch die lokale Verarbeitung personenbezogener Daten braucht Rechtsgrundlage, Sicherheitsmaßnahmen, Löschregeln und Dokumentation. Lokaler Betrieb erspart nur den KI-Anbieter als Auftragsverarbeiter.
@@ -701,7 +701,7 @@
 - Quelles certifications de conformité faut-il ?
 - Aucun certificat unique ne rend un déploiement LLM conforme. Selon le secteur et les clients, on utilise ISO 27001 ou un rapport SOC 2 ; le RGPD s\'applique dans tous les cas.
 - Et s\'il nous faut l\'échelle du cloud avec le RGPD ?
-- Des GPU loués dans des centres de données de l\'UE sont une option : voir les [fournisseurs de GPU cloud en UE](/fr/local-llms/eu-cloud-gpu-gdpr-2026). La localisation seule ne rend pas conforme : il faut un contrat de sous-traitance et examiner l\'accès possible depuis des pays tiers.
+- Des GPU loués dans des centres de données de l\'UE sont une option : voir les [fournisseurs de GPU cloud en UE](/fr/local-llms/eu-cloud-gpu-gdpr). La localisation seule ne rend pas conforme : il faut un contrat de sous-traitance et examiner l\'accès possible depuis des pays tiers.
 - Peut-on utiliser des embeddings cloud avec un LLM local ?
 - Techniquement oui, mais le texte des documents part alors chez le fournisseur. Pour des données sensibles, utilisez un modèle d\'embeddings local comme nomic-embed-text.
 - Comment migrer d\'une API cloud vers le local ?
@@ -805,7 +805,7 @@
 - モデル、埋め込み、ベクトルDB、ログまで全体を自社基盤で動かします。ファイアウォールで外向き通信を遮断し、テレメトリとクラウド機能を無効にして、通信監視で確認します。
 - 1つの認証でLLM導入が適合になることはありません。業種や取引先に応じてISO 27001認証やSOC 2報告書が使われます。法的義務は認証の有無にかかわらず適用されます。
 - クラウドの規模とGDPR対応の両方が必要な場合は?
-- EU内のデータセンターでGPUを借りる方法があります。[EUのクラウドGPU事業者](/ja/local-llms/eu-cloud-gpu-gdpr-2026)を参照してください。所在地だけでは適合にならず、委託契約と第三国からのアクセスの確認が必要です。
+- EU内のデータセンターでGPUを借りる方法があります。[EUのクラウドGPU事業者](/ja/local-llms/eu-cloud-gpu-gdpr)を参照してください。所在地だけでは適合にならず、委託契約と第三国からのアクセスの確認が必要です。
 - 技術的には可能ですが、文書の本文が事業者に送られます。機密データならnomic-embed-textなどのローカル埋め込みモデルを使ってください。
 - OllamaとvLLMはOpenAI互換APIを提供します。base_urlをapi.openai.comからhttp://localhost:11434/v1(Ollama)またはhttp://localhost:8000/v1(vLLM)に変え、プロンプトを再テストします。
 - 適用されます。ローカル処理でも法的根拠、安全管理措置、保存期間、記録が必要です。なくなるのはAI事業者という処理委託先だけです。
@@ -895,7 +895,7 @@
 - 仅看成本:用每年本地支出除以API的单Token价格。假设每年30,000美元、每百万4美元,则为75亿Token。若目的是数据控制,用量小得多也可能值得。
 - 让整个链路都在自有基础设施上运行:模型、向量嵌入、向量数据库和日志。用防火墙阻断出站连接,关闭遥测和云端功能,并用网络监控核实。
 - 没有任何单一证书能让LLM部署自动合规。视行业和客户要求,常见的是ISO 27001认证或SOC 2报告;法律义务无论有无认证都适用。
-- 可以租用欧盟数据中心的GPU,参见[欧盟云GPU服务商](/zh/local-llms/eu-cloud-gpu-gdpr-2026)。仅位于欧盟并不等于合规,还需要数据处理协议,并评估第三国访问的可能。
+- 可以租用欧盟数据中心的GPU,参见[欧盟云GPU服务商](/zh/local-llms/eu-cloud-gpu-gdpr)。仅位于欧盟并不等于合规,还需要数据处理协议,并评估第三国访问的可能。
 - 技术上可以,但文档内容会发给云服务商。敏感数据请使用nomic-embed-text等本地嵌入模型。
 - Ollama和vLLM提供OpenAI兼容API。把base_url从api.openai.com改为http://localhost:11434/v1(Ollama)或http://localhost:8000/v1(vLLM),并重新测试提示词。
 - 需要。本地处理个人数据仍需合法依据、安全措施、保存期限和记录。本地运行只是少了AI供应商这一受托处理方。
@@ -986,7 +986,7 @@
 - 비용만 보면 연간 로컬 비용을 토큰당 API 가격으로 나눕니다. 연 30,000달러(가정)와 100만당 4달러라면 75억 토큰입니다. 데이터 통제가 목적이면 훨씬 적은 사용량에도 타당할 수 있습니다.
 - 모델, 임베딩, 벡터 데이터베이스, 로그까지 전체를 자체 인프라에서 운영합니다. 방화벽으로 외부 연결을 막고 원격 측정과 클라우드 기능을 끈 뒤 네트워크 모니터링으로 확인하십시오.
 - 인증서 하나로 LLM 배포가 규정을 준수하게 되지는 않습니다. 업종과 고객에 따라 ISO 27001 인증이나 SOC 2 보고서를 사용하며, 법적 의무는 인증과 무관하게 적용됩니다.
-- EU 데이터센터의 GPU를 임대하는 방법이 있습니다. [EU 클라우드 GPU 제공업체](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참고하십시오. 위치만으로는 준수가 되지 않으며 처리 위탁 계약과 제3국 접근 검토가 필요합니다.
+- EU 데이터센터의 GPU를 임대하는 방법이 있습니다. [EU 클라우드 GPU 제공업체](/ko/local-llms/eu-cloud-gpu-gdpr)를 참고하십시오. 위치만으로는 준수가 되지 않으며 처리 위탁 계약과 제3국 접근 검토가 필요합니다.
 - 기술적으로 가능하지만 문서 내용이 업체로 전송됩니다. 민감한 데이터에는 nomic-embed-text 같은 로컬 임베딩 모델을 사용하십시오.
 - Ollama와 vLLM은 OpenAI 호환 API를 제공합니다. base_url을 api.openai.com에서 http://localhost:11434/v1(Ollama) 또는 http://localhost:8000/v1(vLLM)로 바꾸고 프롬프트를 다시 시험하십시오.
 - 적용됩니다. 로컬에서 개인정보를 처리해도 법적 근거, 보안 조치, 보존 기간, 기록이 필요합니다. 없어지는 것은 AI 업체라는 수탁자뿐입니다.

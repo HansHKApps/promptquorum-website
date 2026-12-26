@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Beginner',
     audience: 'Android users running LLMs on their phone',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-frontend-for-ollama', 'jan-vs-lm-studio'],
     is_living_page: false,
     quickAnswerTop: {
@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'The Three Options',
         content: [
-          '<strong>Looking for the technical deep-dive?</strong> For performance benchmarks, NPU speed data on real Android phones, and all 6 apps compared — see our <a href="/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">in-depth Android local-LLM technical guide</a>. This page gives the quick "which app to install" answer.',
+          '<strong>Looking for the technical deep-dive?</strong> For performance benchmarks, NPU speed data on real Android phones, and all 6 apps compared — see our <a href="/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">in-depth Android local-LLM technical guide</a>. This page gives the quick "which app to install" answer.',
           '**Three practical ways to run a local LLM on Android are PocketPal AI, Termux with Ollama, and MLC Chat.** After the model download, chat runs on the phone with no API key and no internet connection.',
           `<a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> is an open-source (MIT) app by the developer a-ghorbani, not a Hugging Face product. It runs GGUF models with llama.cpp, lists GPU (OpenCL on Adreno) and Qualcomm Hexagon NPU paths on Android, and adds models from Hugging Face or local storage. An optional one-time PocketPal Plus purchase adds hands-free voice and a local API server. Web search or a remote server, if you turn them on, send data off the phone. Last update: ${formatDisplayDate('2026-12-10', 'en')}.`,
           `<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> is a terminal app. Its maintainers recommend F-Droid or GitHub, because the Google Play build is experimental and has missing features. The Termux <code>ollama</code> package is built with a Vulkan backend; whether it uses your phone's GPU depends on chip and driver, and PromptQuorum has not tested that. Last Termux update: ${formatDisplayDate('2026-12-11', 'en')}.`,
@@ -71,7 +71,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           `**Start with PocketPal AI if this is your first setup.** Move to Termux + Ollama if you want commands, scripts or a local API. Choose MLC Chat only if you accept a sideloaded APK and an app that has not been updated since ${formatDisplayDate('2024-09-27', 'en')}.`,
           '**Pick the model by your phone\'s RAM.** As a rule of thumb, use models up to about 1.7B below 6 GB RAM, 3B models from 6 GB and 7B models from 8 GB. Ollama download sizes: qwen3:0.6b 0.52 GB, gemma3:1b 0.81 GB, llama3.2:1b 1.32 GB, qwen3:1.7b 1.36 GB, llama3.2:3b 2.02 GB.',
           'Speed depends on the chip, the app and the model size, and long sessions drain the battery and warm the phone.',
-          'Want the technical deep-dive — performance benchmarks, NPU speeds on real phones, and quantization trade-offs? See our <a href="/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">in-depth Android local-LLM technical guide</a>.',
+          'Want the technical deep-dive — performance benchmarks, NPU speeds on real phones, and quantization trade-offs? See our <a href="/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">in-depth Android local-LLM technical guide</a>.',
           'For Japan-specific app options with Xperia and AQUOS device support, see our <a href="/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">best Android LLM apps for Japan guide</a>.',
           `Two more free, open-source options: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> is Google's experimental beta for Android 12 and up, with its own model list and custom model loading (last update ${formatDisplayDate('2026-12-12', 'en')}). <a href="https://github.com/shubham0204/SmolChat-Android" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">SmolChat</a> runs GGUF models on the device (last update ${formatDisplayDate('2026-12-03', 'en')}). PromptQuorum has not tested SmolChat for this page.`,
         ],
@@ -166,7 +166,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Die drei Optionen',
         content: [
-          '<strong>Technischen Tiefen-Dive gesucht?</strong> Benchmarks, NPU-Geschwindigkeitsdaten auf echten Geräten und alle 6 Android-LLM-Apps im Vergleich: <a href="/de/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">ausführlicher technischer Android-LLM-Leitfaden</a>. Diese Seite liefert die schnelle Installationsempfehlung.',
+          '<strong>Technischen Tiefen-Dive gesucht?</strong> Benchmarks, NPU-Geschwindigkeitsdaten auf echten Geräten und alle 6 Android-LLM-Apps im Vergleich: <a href="/de/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">ausführlicher technischer Android-LLM-Leitfaden</a>. Diese Seite liefert die schnelle Installationsempfehlung.',
           '**Drei praktische Wege für ein lokales LLM auf Android sind PocketPal AI, Termux mit Ollama und MLC Chat.** Nach dem Modell-Download läuft der Chat auf dem Handy ohne API-Key und ohne Internet.',
           `<a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> ist eine Open-Source-App (MIT) des Entwicklers a-ghorbani, kein Produkt von Hugging Face. Sie führt GGUF-Modelle mit llama.cpp aus, nennt für Android GPU- (OpenCL auf Adreno) und Qualcomm-Hexagon-NPU-Pfade und lädt Modelle von Hugging Face oder aus dem Speicher. Ein optionaler Einmalkauf, PocketPal Plus, ergänzt freihändige Sprache und einen lokalen API-Server. Websuche oder ein entfernter Server senden, wenn Sie sie aktivieren, Daten vom Handy weg. Letztes Update: ${formatDisplayDate('2026-12-10', 'de')}.`,
           `<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> ist eine Terminal-App. Die Maintainer empfehlen F-Droid oder GitHub, weil die Google-Play-Version experimentell ist und Funktionen fehlen. Das Termux-Paket <code>ollama</code> wird mit Vulkan-Backend gebaut; ob es die GPU Ihres Handys nutzt, hängt von Chip und Treiber ab, und PromptQuorum hat das nicht getestet. Letztes Termux-Update: ${formatDisplayDate('2026-12-11', 'de')}.`,
@@ -187,7 +187,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           `**Beginnen Sie mit PocketPal AI, wenn es Ihr erstes Setup ist.** Wechseln Sie zu Termux + Ollama, wenn Sie Befehle, Skripte oder eine lokale API wollen. MLC Chat nur, wenn Sie eine seitlich installierte APK und eine App ohne Update seit dem ${formatDisplayDate('2024-09-27', 'de')} akzeptieren.`,
           '**Wählen Sie das Modell nach dem RAM Ihres Handys.** Faustregel: Modelle bis etwa 1.7B unter 6 GB RAM, 3B ab 6 GB, 7B ab 8 GB. Ollama-Downloadgrößen: qwen3:0.6b 0,52 GB, gemma3:1b 0,81 GB, llama3.2:1b 1,32 GB, qwen3:1.7b 1,36 GB, llama3.2:3b 2,02 GB.',
           'Die Geschwindigkeit hängt von Chip, App und Modellgröße ab; lange Sitzungen kosten Akku und erwärmen das Handy.',
-          'Ausführliche Benchmarks, NPU-Daten auf echten Android-Geräten und Quantisierungsvergleiche gewünscht? Dann der <a href="/de/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">technische Android-LLM-Tiefen-Leitfaden</a>.',
+          'Ausführliche Benchmarks, NPU-Daten auf echten Android-Geräten und Quantisierungsvergleiche gewünscht? Dann der <a href="/de/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">technische Android-LLM-Tiefen-Leitfaden</a>.',
           'Für Japan-spezifische App-Optionen mit Xperia- und AQUOS-Geräteunterstützung, lesen Sie unseren <a href="/de/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">Leitfaden für die besten Android-LLM-Apps in Japan</a>.',
           `Zwei weitere kostenlose Open-Source-Optionen: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> ist Googles experimentelle Beta für Android ab Version 12, mit eigener Modellliste und eigenem Modellimport (letztes Update ${formatDisplayDate('2026-12-12', 'de')}). <a href="https://github.com/shubham0204/SmolChat-Android" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">SmolChat</a> führt GGUF-Modelle auf dem Gerät aus (letztes Update ${formatDisplayDate('2026-12-03', 'de')}). PromptQuorum hat SmolChat für diese Seite nicht getestet.`,
         ],
@@ -282,7 +282,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Les trois options',
         content: [
-          '<strong>Besoin de la comparaison technique complète ?</strong> Benchmarks NPU sur des téléphones réels et 6 apps Android comparées : <a href="/fr/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guide technique Android LLM approfondi</a>. Cette page donne la réponse rapide "quelle app installer".',
+          '<strong>Besoin de la comparaison technique complète ?</strong> Benchmarks NPU sur des téléphones réels et 6 apps Android comparées : <a href="/fr/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">guide technique Android LLM approfondi</a>. Cette page donne la réponse rapide "quelle app installer".',
           '**Trois façons pratiques d\'exécuter un LLM local sur Android : PocketPal AI, Termux avec Ollama et MLC Chat.** Après le téléchargement du modèle, la conversation tourne sur le téléphone, sans clé API ni connexion.',
           `<a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> est une application open source (MIT) du développeur a-ghorbani, pas un produit Hugging Face. Elle exécute des modèles GGUF avec llama.cpp, indique des voies GPU (OpenCL sur Adreno) et NPU Qualcomm Hexagon sur Android, et ajoute des modèles depuis Hugging Face ou le stockage local. Un achat unique facultatif, PocketPal Plus, ajoute la voix mains libres et un serveur API local. La recherche web ou un serveur distant, si vous les activez, envoient des données hors du téléphone. Dernière mise à jour : ${formatDisplayDate('2026-12-10', 'fr')}.`,
           `<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> est une application terminal. Ses mainteneurs recommandent F-Droid ou GitHub, car la version Google Play est expérimentale et incomplète. Le paquet Termux <code>ollama</code> est compilé avec un backend Vulkan ; son usage du GPU dépend de la puce et du pilote, et PromptQuorum ne l'a pas testé. Dernière mise à jour de Termux : ${formatDisplayDate('2026-12-11', 'fr')}.`,
@@ -303,7 +303,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           `**Commencez par PocketPal AI pour une première installation.** Passez à Termux + Ollama si vous voulez des commandes, des scripts ou une API locale. Choisissez MLC Chat seulement si vous acceptez une APK installée à la main et une application sans mise à jour depuis le ${formatDisplayDate('2024-09-27', 'fr')}.`,
           '**Choisissez le modèle selon la RAM du téléphone.** Règle pratique : jusqu\'à environ 1.7B sous 6 Go de RAM, 3B à partir de 6 Go, 7B à partir de 8 Go. Tailles de téléchargement Ollama : qwen3:0.6b 0.52 Go, gemma3:1b 0.81 Go, llama3.2:1b 1.32 Go, qwen3:1.7b 1.36 Go, llama3.2:3b 2.02 Go.',
           'La vitesse dépend de la puce, de l\'application et de la taille du modèle ; les longues sessions vident la batterie et chauffent le téléphone.',
-          'Benchmarks techniques, données NPU sur matériel Android réel et compromis de quantisation : <a href="/fr/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guide technique Android LLM approfondi</a>.',
+          'Benchmarks techniques, données NPU sur matériel Android réel et compromis de quantisation : <a href="/fr/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">guide technique Android LLM approfondi</a>.',
           'Pour des options d\'applications spécifiques au Japon avec les appareils Xperia et AQUOS, consultez notre <a href="/fr/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">guide des meilleures apps LLM Android pour le Japon</a>.',
           `Deux autres options gratuites et open source : <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> est la bêta expérimentale de Google pour Android 12 et plus, avec sa liste de modèles et l'import de modèles (mise à jour : ${formatDisplayDate('2026-12-12', 'fr')}). <a href="https://github.com/shubham0204/SmolChat-Android" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">SmolChat</a> exécute des modèles GGUF sur l'appareil (mise à jour : ${formatDisplayDate('2026-12-03', 'fr')}). PromptQuorum n'a pas testé SmolChat pour cette page.`,
         ],
@@ -398,7 +398,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '3つの選択肢',
         content: [
-          '<strong>技術的な詳細が必要ですか？</strong> 実機ベンチマーク、NPU 速度データ、6 つの Android LLM アプリ比較は、<a href="/ja/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">詳細な Android LLM テクニカルガイド</a>をご覧ください。このページは「どのアプリをインストールすべきか」の素早い回答です。',
+          '<strong>技術的な詳細が必要ですか？</strong> 実機ベンチマーク、NPU 速度データ、6 つの Android LLM アプリ比較は、<a href="/ja/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">詳細な Android LLM テクニカルガイド</a>をご覧ください。このページは「どのアプリをインストールすべきか」の素早い回答です。',
           '**AndroidでローカルLLMを実行する実用的な方法は、PocketPal AI、Termux + Ollama、MLC Chatの3つです。** モデルのダウンロード後は、APIキーもインターネット接続も不要で端末上で会話できます。',
           `<a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a>は開発者a-ghorbani氏によるオープンソース（MIT）アプリで、Hugging Faceの製品ではありません。llama.cppでGGUFモデルを実行し、AndroidではGPU（AdrenoのOpenCL）とQualcomm Hexagon NPUの経路を掲げています。モデルはHugging Faceや端末内ストレージから追加できます。任意の買い切りPocketPal Plusでハンズフリー音声とローカルAPIサーバーが加わります。Web検索やリモートサーバーを有効にすると、データは端末外へ送信されます。最終更新：${formatDisplayDate('2026-12-10', 'ja')}。`,
           `<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a>はターミナルアプリです。Google Play版は試験的で機能が欠けるため、開発元はF-DroidかGitHubを推奨しています。Termuxの<code>ollama</code>パッケージはVulkanバックエンド付きでビルドされていますが、GPUが使われるかはチップとドライバー次第で、PromptQuorumは検証していません。Termuxの最終更新：${formatDisplayDate('2026-12-11', 'ja')}。`,
@@ -419,7 +419,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           `**初めてならPocketPal AIから始めてください。** コマンド、スクリプト、ローカルAPIが必要になったらTermux + Ollamaへ。MLC Chatは、APKを手動で入れること、${formatDisplayDate('2024-09-27', 'ja')}以降更新がないことを受け入れる場合のみ選んでください。`,
           '**モデルは端末のRAMで選びます。** 目安は、RAM6GB未満なら1.7B程度まで、6GB以上で3B、8GB以上で7Bです。Ollamaのダウンロードサイズ：qwen3:0.6b 0.52 GB、gemma3:1b 0.81 GB、llama3.2:1b 1.32 GB、qwen3:1.7b 1.36 GB、llama3.2:3b 2.02 GB。',
           '速度はチップ、アプリ、モデルサイズで変わります。長時間の利用はバッテリーを消費し、端末が熱くなります。',
-          'パフォーマンスベンチマーク、NPU データ、量子化の比較が必要な方へ：<a href="/ja/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">詳細な Android LLM テクニカルガイド</a>。',
+          'パフォーマンスベンチマーク、NPU データ、量子化の比較が必要な方へ：<a href="/ja/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">詳細な Android LLM テクニカルガイド</a>。',
           'XperiaやAQUOSデバイスへの日本固有のアプリについては、<a href="/ja/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">日本のAndroid向けベストLLMアプリガイド</a>をご覧ください。',
           `ほかにも無料のオープンソースの選択肢が2つあります。<a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a>はAndroid 12以降向けのGoogleの試験的ベータで、独自のモデル一覧とモデル読み込みに対応します（最終更新：${formatDisplayDate('2026-12-12', 'ja')}）。<a href="https://github.com/shubham0204/SmolChat-Android" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">SmolChat</a>はGGUFモデルを端末上で実行します（最終更新：${formatDisplayDate('2026-12-03', 'ja')}）。PromptQuorumはこのページのためにSmolChatを検証していません。`,
         ],
@@ -514,7 +514,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '三种选择',
         content: [
-          '<strong>需要技术深度分析？</strong> 真实手机性能基准、NPU 速度数据和 6 款 Android LLM 应用对比，请参阅<a href="/zh/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">深度 Android LLM 技术指南</a>。本页提供"安装哪款应用"的快速答案。',
+          '<strong>需要技术深度分析？</strong> 真实手机性能基准、NPU 速度数据和 6 款 Android LLM 应用对比，请参阅<a href="/zh/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">深度 Android LLM 技术指南</a>。本页提供"安装哪款应用"的快速答案。',
           '**在 Android 上运行本地 LLM 的三种实用方式是 PocketPal AI、Termux + Ollama 和 MLC Chat。** 模型下载完成后，对话在手机上运行，无需 API 密钥和网络。',
           `<a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> 是开发者 a-ghorbani 的开源应用（MIT），并非 Hugging Face 的产品。它用 llama.cpp 运行 GGUF 模型，在 Android 上列出 GPU（Adreno 的 OpenCL）和高通 Hexagon NPU 路径，可从 Hugging Face 或本地存储添加模型。可选的一次性购买 PocketPal Plus 增加免提语音和本地 API 服务器。如果开启网络搜索或远程服务器，数据会离开手机。最后更新：${formatDisplayDate('2026-12-10', 'zh')}。`,
           `<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> 是一款终端应用。由于 Google Play 版本尚属实验性质且功能缺失，维护者推荐使用 F-Droid 或 GitHub 版本。Termux 的 <code>ollama</code> 软件包带有 Vulkan 后端，能否使用手机 GPU 取决于芯片和驱动，PromptQuorum 未做过测试。Termux 最后更新：${formatDisplayDate('2026-12-11', 'zh')}。`,
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           `**如果是第一次设置，请从 PocketPal AI 开始。** 需要命令、脚本或本地 API 时再用 Termux + Ollama。只有在接受手动安装 APK 且应用自 ${formatDisplayDate('2024-09-27', 'zh')} 起未更新的情况下，才选择 MLC Chat。`,
           '**按手机内存选模型。** 经验法则：内存低于 6 GB 用约 1.7B 以内的模型，6 GB 起用 3B，8 GB 起用 7B。Ollama 下载大小：qwen3:0.6b 0.52 GB、gemma3:1b 0.81 GB、llama3.2:1b 1.32 GB、qwen3:1.7b 1.36 GB、llama3.2:3b 2.02 GB。',
           '速度取决于芯片、应用和模型大小；长时间使用会耗电并使手机发热。',
-          '技术深度分析——真实 Android 硬件上的 NPU 基准与量子化权衡：<a href="/zh/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">深度 Android LLM 技术指南</a>。',
+          '技术深度分析——真实 Android 硬件上的 NPU 基准与量子化权衡：<a href="/zh/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">深度 Android LLM 技术指南</a>。',
           '如需Xperia和AQUOS设备的日本专用应用选项，请参阅我们的<a href="/zh/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">日本Android最佳LLM应用指南</a>。',
           `另外两个免费开源选择：<a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> 是 Google 面向 Android 12 及以上的实验性测试版，有自己的模型列表并支持加载自定义模型（最后更新 ${formatDisplayDate('2026-12-12', 'zh')}）。<a href="https://github.com/shubham0204/SmolChat-Android" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">SmolChat</a> 在设备上运行 GGUF 模型（最后更新 ${formatDisplayDate('2026-12-03', 'zh')}）。PromptQuorum 未为本页测试过 SmolChat。`,
         ],
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Principiante',
     audience: 'Usuarios Android ejecutando LLMs en su teléfono',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-frontend-for-ollama', 'jan-vs-lm-studio'],
     is_living_page: false,
     quickAnswerTop: {
@@ -637,7 +637,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Las tres opciones',
         content: [
-          '<strong>¿Quieres el análisis técnico completo?</strong> Benchmarks de rendimiento, datos de NPU en teléfonos reales y 6 apps Android comparadas: <a href="/es/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guía técnica profunda de Android LLM</a>. Esta página te da la respuesta rápida "qué app instalar".',
+          '<strong>¿Quieres el análisis técnico completo?</strong> Benchmarks de rendimiento, datos de NPU en teléfonos reales y 6 apps Android comparadas: <a href="/es/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">guía técnica profunda de Android LLM</a>. Esta página te da la respuesta rápida "qué app instalar".',
           '**Tres formas prácticas de ejecutar un LLM local en Android son PocketPal AI, Termux con Ollama y MLC Chat.** Tras descargar el modelo, el chat se ejecuta en el teléfono sin clave API ni conexión.',
           `<a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> es una app de código abierto (MIT) del desarrollador a-ghorbani, no un producto de Hugging Face. Ejecuta modelos GGUF con llama.cpp, indica rutas de GPU (OpenCL en Adreno) y NPU Qualcomm Hexagon en Android, y añade modelos desde Hugging Face o el almacenamiento local. Una compra única opcional, PocketPal Plus, añade voz manos libres y un servidor API local. La búsqueda web o un servidor remoto, si los activas, envían datos fuera del teléfono. Última actualización: ${formatDisplayDate('2026-12-10', 'es')}.`,
           `<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> es una app de terminal. Sus responsables recomiendan F-Droid o GitHub, porque la versión de Google Play es experimental y le faltan funciones. El paquete <code>ollama</code> de Termux se compila con backend Vulkan; que use la GPU depende del chip y del controlador, y PromptQuorum no lo ha probado. Última actualización de Termux: ${formatDisplayDate('2026-12-11', 'es')}.`,
@@ -658,7 +658,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           `**Empieza con PocketPal AI si es tu primera instalación.** Pasa a Termux + Ollama si quieres comandos, scripts o una API local. Elige MLC Chat solo si aceptas instalar un APK a mano y una app sin actualizaciones desde el ${formatDisplayDate('2024-09-27', 'es')}.`,
           '**Elige el modelo según la RAM del móvil.** Regla práctica: hasta unos 1.7B con menos de 6 GB de RAM, 3B desde 6 GB y 7B desde 8 GB. Tamaños de descarga en Ollama: qwen3:0.6b 0,52 GB, gemma3:1b 0,81 GB, llama3.2:1b 1,32 GB, qwen3:1.7b 1,36 GB, llama3.2:3b 2,02 GB.',
           'La velocidad depende del chip, la app y el tamaño del modelo; las sesiones largas gastan batería y calientan el teléfono.',
-          'Para análisis técnico profundo — benchmarks de NPU, datos de hardware Android real y comparativas de cuantización: <a href="/es/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guía técnica profunda de Android LLM</a>.',
+          'Para análisis técnico profundo — benchmarks de NPU, datos de hardware Android real y comparativas de cuantización: <a href="/es/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">guía técnica profunda de Android LLM</a>.',
           'Para opciones específicas de Japón con dispositivos Xperia y AQUOS, consulta la <a href="/es/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">guía de las mejores apps LLM de Android para Japón</a>.',
           `Otras dos opciones gratuitas y de código abierto: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> es la beta experimental de Google para Android 12 o superior, con su lista de modelos y carga de modelos propios (actualizada el ${formatDisplayDate('2026-12-12', 'es')}). <a href="https://github.com/shubham0204/SmolChat-Android" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">SmolChat</a> ejecuta modelos GGUF en el dispositivo (actualizada el ${formatDisplayDate('2026-12-03', 'es')}). PromptQuorum no ha probado SmolChat para esta página.`,
         ],
@@ -728,7 +728,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Principiante',
     audience: 'Usuários de Android executando LLMs no telefone',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-frontend-for-ollama', 'jan-vs-lm-studio'],
     is_living_page: false,
     quickAnswerTop: {
@@ -760,7 +760,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'As três opções',
         content: [
-          '<strong>Quer a análise técnica completa?</strong> Benchmarks de desempenho, dados de NPU em celulares reais e 6 apps Android comparados: <a href="/pt/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guia técnico detalhado de Android LLM</a>. Esta página fornece a resposta rápida "qual app instalar".',
+          '<strong>Quer a análise técnica completa?</strong> Benchmarks de desempenho, dados de NPU em celulares reais e 6 apps Android comparados: <a href="/pt/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">guia técnico detalhado de Android LLM</a>. Esta página fornece a resposta rápida "qual app instalar".',
           '**Três formas práticas de rodar um LLM local no Android são PocketPal AI, Termux com Ollama e MLC Chat.** Depois de baixar o modelo, o chat roda no celular sem chave de API e sem internet.',
           `<a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> é um app de código aberto (MIT) do desenvolvedor a-ghorbani, não um produto do Hugging Face. Roda modelos GGUF com llama.cpp, lista caminhos de GPU (OpenCL em Adreno) e NPU Qualcomm Hexagon no Android, e adiciona modelos do Hugging Face ou do armazenamento. Uma compra única opcional, PocketPal Plus, acrescenta voz sem as mãos e um servidor de API local. Busca na web ou um servidor remoto, se ativados, enviam dados para fora do celular. Última atualização: ${formatDisplayDate('2026-12-10', 'pt')}.`,
           `<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> é um app de terminal. Os mantenedores recomendam o F-Droid ou o GitHub, porque a versão do Google Play é experimental e tem recursos ausentes. O pacote <code>ollama</code> do Termux é compilado com backend Vulkan; o uso da GPU depende do chip e do driver, e o PromptQuorum não testou isso. Última atualização do Termux: ${formatDisplayDate('2026-12-11', 'pt')}.`,
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           `**Comece pelo PocketPal AI se for sua primeira instalação.** Passe para Termux + Ollama se quiser comandos, scripts ou uma API local. Escolha o MLC Chat só se aceitar instalar um APK manualmente e um app sem atualização desde ${formatDisplayDate('2024-09-27', 'pt')}.`,
           '**Escolha o modelo pela RAM do celular.** Regra prática: até cerca de 1.7B com menos de 6 GB de RAM, 3B a partir de 6 GB e 7B a partir de 8 GB. Tamanhos de download no Ollama: qwen3:0.6b 0,52 GB, gemma3:1b 0,81 GB, llama3.2:1b 1,32 GB, qwen3:1.7b 1,36 GB, llama3.2:3b 2,02 GB.',
           'A velocidade depende do chip, do app e do tamanho do modelo; sessões longas gastam bateria e esquentam o celular.',
-          'Para análise técnica aprofundada — benchmarks de NPU, dados de hardware Android real e comparações de quantização: <a href="/pt/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guia técnico detalhado de Android LLM</a>.',
+          'Para análise técnica aprofundada — benchmarks de NPU, dados de hardware Android real e comparações de quantização: <a href="/pt/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">guia técnico detalhado de Android LLM</a>.',
           'Para opções específicas do Japão com aparelhos Xperia e AQUOS, veja o <a href="/pt/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">guia dos melhores apps de LLM para Android no Japão</a>.',
           `Outras duas opções grátis e de código aberto: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> é o beta experimental do Google para Android 12 ou superior, com lista própria de modelos e carregamento de modelos próprios (atualizado em ${formatDisplayDate('2026-12-12', 'pt')}). <a href="https://github.com/shubham0204/SmolChat-Android" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">SmolChat</a> roda modelos GGUF no aparelho (atualizado em ${formatDisplayDate('2026-12-03', 'pt')}). O PromptQuorum não testou o SmolChat para esta página.`,
         ],
@@ -851,7 +851,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'مبتدئ',
     audience: 'مستخدمو Android الذين يشغّلون النماذج اللغوية الكبيرة على هواتفهم',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-frontend-for-ollama', 'jan-vs-lm-studio'],
     is_living_page: false,
     quickAnswerTop: {
@@ -883,7 +883,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'الخيارات الثلاثة',
         content: [
-          '<strong>هل تريد التحليل التقني المعمّق؟</strong> بيانات NPU وقياسات الأداء على هواتف حقيقية و6 تطبيقات مقارنة: <a href="/ar/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">دليل Android LLM التقني المفصّل</a>. هذه الصفحة تقدّم الإجابة السريعة "أيّ تطبيق تثبّت؟".',
+          '<strong>هل تريد التحليل التقني المعمّق؟</strong> بيانات NPU وقياسات الأداء على هواتف حقيقية و6 تطبيقات مقارنة: <a href="/ar/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">دليل Android LLM التقني المفصّل</a>. هذه الصفحة تقدّم الإجابة السريعة "أيّ تطبيق تثبّت؟".',
           '**ثلاث طرق عملية لتشغيل نموذج لغوي محلي على Android هي PocketPal AI وTermux مع Ollama وMLC Chat.** بعد تنزيل النموذج تجري المحادثة على الهاتف دون مفتاح API أو اتصال بالإنترنت.',
           `<a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a> تطبيق مفتوح المصدر (MIT) للمطوّر a-ghorbani، وليس من منتجات Hugging Face. يشغّل نماذج GGUF عبر llama.cpp، ويذكر مسارين على Android للمعالج الرسومي (OpenCL على Adreno) ووحدة Qualcomm Hexagon NPU، ويضيف النماذج من Hugging Face أو من التخزين المحلي. ويضيف شراء اختياري لمرة واحدة، PocketPal Plus، الصوت دون استخدام اليدين وخادم API محليًا. أما البحث على الويب أو الخادم البعيد فيرسلان البيانات خارج الهاتف إن فعّلتهما. آخر تحديث: ${formatDisplayDate('2026-12-10', 'ar')}.`,
           `<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a> تطبيق طرفية. يوصي القائمون عليه بـ F-Droid أو GitHub لأن نسخة Google Play تجريبية وتنقصها مزايا. وتُبنى حزمة <code>ollama</code> في Termux مع واجهة Vulkan، لكن استخدامها لمعالج الرسوم يعتمد على الشريحة وبرنامج التشغيل، ولم يختبر PromptQuorum ذلك. آخر تحديث لـ Termux: ${formatDisplayDate('2026-12-11', 'ar')}.`,
@@ -904,7 +904,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           `**ابدأ بـ PocketPal AI إن كان هذا أول إعداد لك.** انتقل إلى Termux + Ollama إذا أردت الأوامر أو النصوص البرمجية أو واجهة API محلية. ولا تختر MLC Chat إلا إذا قبلت تثبيت APK يدويًا وتطبيقًا بلا تحديث منذ ${formatDisplayDate('2024-09-27', 'ar')}.`,
           '**اختر النموذج حسب ذاكرة هاتفك.** قاعدة تقريبية: حتى نحو 1.7B لأقل من 6 GB من الذاكرة، و3B ابتداءً من 6 GB، و7B ابتداءً من 8 GB. أحجام التنزيل في Ollama: ‏qwen3:0.6b 0.52 GB، ‏gemma3:1b 0.81 GB، ‏llama3.2:1b 1.32 GB، ‏qwen3:1.7b 1.36 GB، ‏llama3.2:3b 2.02 GB.',
           'تعتمد السرعة على الشريحة والتطبيق وحجم النموذج، وتستنزف الجلسات الطويلة البطارية وترفع حرارة الهاتف.',
-          'للتحليل التقني المعمّق — بيانات NPU وقياسات الأداء على أجهزة Android حقيقية: <a href="/ar/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">دليل Android LLM التقني المفصّل</a>.',
+          'للتحليل التقني المعمّق — بيانات NPU وقياسات الأداء على أجهزة Android حقيقية: <a href="/ar/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">دليل Android LLM التقني المفصّل</a>.',
           'لخيارات خاصة باليابان وأجهزة Xperia وAQUOS راجع <a href="/ar/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">دليل أفضل تطبيقات النماذج على Android في اليابان</a>.',
           `خياران آخران مجانيان مفتوحا المصدر: <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a> نسخة تجريبية من Google لنظام Android 12 فأحدث، بقائمة نماذج خاصة وتحميل نماذجك (آخر تحديث ${formatDisplayDate('2026-12-12', 'ar')}). ويشغّل <a href="https://github.com/shubham0204/SmolChat-Android" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">SmolChat</a> نماذج GGUF على الجهاز (آخر تحديث ${formatDisplayDate('2026-12-03', 'ar')}). لم يختبر PromptQuorum تطبيق SmolChat لهذه الصفحة.`,
         ],
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: '초급',
     audience: 'Android 기기에서 LLM을 실행하는 사용자',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-frontend-for-ollama', 'jan-vs-lm-studio'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1051,7 +1051,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '세 가지 선택지',
         content: [
-          '<strong>기술적인 상세 분석이 필요하신가요?</strong> 실제 스마트폰 벤치마크, NPU 속도 데이터, 6개 Android LLM 앱 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">심층 Android LLM 기술 가이드</a>를 참조하세요. 이 페이지는 "어떤 앱을 설치할지" 빠른 답변을 제공합니다.',
+          '<strong>기술적인 상세 분석이 필요하신가요?</strong> 실제 스마트폰 벤치마크, NPU 속도 데이터, 6개 Android LLM 앱 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">심층 Android LLM 기술 가이드</a>를 참조하세요. 이 페이지는 "어떤 앱을 설치할지" 빠른 답변을 제공합니다.',
           '**Android에서 로컬 LLM을 실행하는 실용적인 방법은 PocketPal AI, Termux + Ollama, MLC Chat의 세 가지입니다.** 모델을 내려받은 뒤에는 API 키나 인터넷 연결 없이 휴대폰에서 대화할 수 있습니다.',
           `<a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PocketPal AI</a>는 개발자 a-ghorbani의 오픈 소스(MIT) 앱이며 Hugging Face 제품이 아닙니다. llama.cpp로 GGUF 모델을 실행하고, Android에서는 GPU(Adreno의 OpenCL)와 Qualcomm Hexagon NPU 경로를 안내합니다. 모델은 Hugging Face나 내부 저장소에서 추가합니다. 선택형 일회성 구매인 PocketPal Plus는 핸즈프리 음성과 로컬 API 서버를 더합니다. 웹 검색이나 원격 서버를 켜면 데이터가 휴대폰 밖으로 전송됩니다. 최근 업데이트: ${formatDisplayDate('2026-12-10', 'ko')}.`,
           `<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Termux</a>는 터미널 앱입니다. Google Play 버전은 실험적이고 기능이 빠져 있어 개발자들은 F-Droid나 GitHub를 권장합니다. Termux의 <code>ollama</code> 패키지는 Vulkan 백엔드로 빌드되지만, GPU 사용 여부는 칩과 드라이버에 따라 다르며 PromptQuorum은 이를 테스트하지 않았습니다. Termux 최근 업데이트: ${formatDisplayDate('2026-12-11', 'ko')}.`,
@@ -1072,7 +1072,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           `**처음 설정하신다면 PocketPal AI로 시작하시기 바랍니다.** 명령, 스크립트, 로컬 API가 필요하면 Termux + Ollama로 넘어가십시오. MLC Chat은 APK 수동 설치와 ${formatDisplayDate('2024-09-27', 'ko')} 이후 업데이트가 없는 점을 받아들일 때만 선택하시기 바랍니다.`,
           '**휴대폰 RAM에 맞춰 모델을 고르십시오.** 경험칙은 RAM 6GB 미만이면 약 1.7B까지, 6GB부터 3B, 8GB부터 7B입니다. Ollama 다운로드 크기: qwen3:0.6b 0.52 GB, gemma3:1b 0.81 GB, llama3.2:1b 1.32 GB, qwen3:1.7b 1.36 GB, llama3.2:3b 2.02 GB.',
           '속도는 칩, 앱, 모델 크기에 따라 다르며, 오래 사용하면 배터리가 소모되고 휴대폰이 뜨거워집니다.',
-          '실제 기기 속도 벤치마크, NPU 데이터, 양자화 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">심층 Android LLM 기술 가이드</a>를 참조하시기 바랍니다.',
+          '실제 기기 속도 벤치마크, NPU 데이터, 양자화 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">심층 Android LLM 기술 가이드</a>를 참조하시기 바랍니다.',
           'Xperia와 AQUOS 기기를 포함한 일본용 앱 선택지는 <a href="/ko/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">일본 Android LLM 앱 가이드</a>를 참조하시기 바랍니다.',
           `그 밖의 무료 오픈 소스 선택지 두 가지가 있습니다. <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a>는 Android 12 이상을 위한 Google의 실험적 베타로, 자체 모델 목록과 사용자 모델 불러오기를 지원합니다(최근 업데이트 ${formatDisplayDate('2026-12-12', 'ko')}). <a href="https://github.com/shubham0204/SmolChat-Android" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">SmolChat</a>은 GGUF 모델을 기기에서 실행합니다(최근 업데이트 ${formatDisplayDate('2026-12-03', 'ko')}). PromptQuorum은 이 페이지를 위해 SmolChat을 테스트하지 않았습니다.`,
         ],
@@ -1130,7 +1130,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Ollama 최고의 프론트엔드 비교](/ko/prompt-bites/best-frontend-for-ollama)',
           '[Jan vs LM Studio 비교](/ko/prompt-bites/jan-vs-lm-studio)',
-          '[Android LLM 심층 기술 가이드 — NPU 속도, 벤치마크, 6개 앱 비교](/ko/power-local-llm/best-local-llm-apps-android-2026)',
+          '[Android LLM 심층 기술 가이드 — NPU 속도, 벤치마크, 6개 앱 비교](/ko/power-local-llm/best-local-llm-apps-android)',
         ],
       },
     },

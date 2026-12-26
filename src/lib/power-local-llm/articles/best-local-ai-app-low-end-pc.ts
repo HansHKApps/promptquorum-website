@@ -443,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Easiest Local AI App for Each OS: Windows, Mac, Linux Picks](/power-local-llm/easiest-local-ai-app-windows-mac-linux) — many low-end PC users are on older Windows; this guide picks one app per OS.',
-          '[Best Local LLM Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android-2026) — natural alternative for low-end users with a recent Android phone.',
+          '[Best Local LLM Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android) — natural alternative for low-end users with a recent Android phone.',
           '[Replace Zapier With Local AI Agents](/power-local-llm/replace-zapier-with-local-ai-agents) — practical workflow automation for budget users on the same hardware.',
           '[LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026](/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — head-to-head if you also want to consider LM Studio.',
           '[Best Budget GPUs for Local LLMs](/local-llms/best-budget-gpus-local-llm) — when you are ready to upgrade out of CPU-only territory.',
@@ -920,7 +920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Lektüre',
         items: [
           '[Einfachste lokale KI-App pro Betriebssystem: Windows-, Mac-, Linux-Empfehlungen](/de/power-local-llm/easiest-local-ai-app-windows-mac-linux) — viele Low-End-PC-Nutzer sind auf älterem Windows; dieser Leitfaden wählt eine App pro OS.',
-          '[Beste lokale LLM-Apps für Android in 2026](/de/power-local-llm/best-local-llm-apps-android-2026) — natürliche Alternative für Low-End-Nutzer mit einem aktuellen Android-Smartphone.',
+          '[Beste lokale LLM-Apps für Android in 2026](/de/power-local-llm/best-local-llm-apps-android) — natürliche Alternative für Low-End-Nutzer mit einem aktuellen Android-Smartphone.',
           '[Zapier durch lokale KI-Agenten ersetzen](/de/power-local-llm/replace-zapier-with-local-ai-agents) — praktische Workflow-Automatisierung für Budget-Nutzer auf derselben Hardware.',
           '[LM Studio vs Jan vs GPT4All: Welche lokale KI-App gewinnt 2026](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Direktvergleich, falls Sie auch LM Studio in Erwägung ziehen.',
           '[Beste Budget-GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm) — wenn Sie bereit sind, das CPU-only-Territorium zu verlassen.',
@@ -1231,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[App d\'IA locale la plus simple par OS : recommandations Windows, Mac, Linux](/fr/power-local-llm/easiest-local-ai-app-windows-mac-linux) — beaucoup d\'utilisateurs de PC modestes sont sur Windows ancien ; ce guide choisit une app par OS.',
-          '[Meilleures apps LLM locales pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android-2026) — alternative naturelle pour les utilisateurs modestes avec un smartphone Android récent.',
+          '[Meilleures apps LLM locales pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android) — alternative naturelle pour les utilisateurs modestes avec un smartphone Android récent.',
           '[Remplacer Zapier par des agents IA locaux](/fr/power-local-llm/replace-zapier-with-local-ai-agents) — automatisation de workflow pratique pour les utilisateurs au budget serré sur le même matériel.',
           '[LM Studio vs Jan vs GPT4All : quelle app IA locale gagne en 2026](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — face-à-face si vous voulez aussi considérer LM Studio.',
           '[Meilleurs GPU à petit budget pour LLM locaux](/fr/local-llms/best-budget-gpus-local-llm) — pour quand vous serez prêt à sortir du territoire CPU seul.',
@@ -1537,7 +1537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[OS別最簡ローカルAIアプリ：Windows、Mac、Linuxの推奨](/ja/power-local-llm/easiest-local-ai-app-windows-mac-linux) — ロースペックPCユーザーの多くは旧Windows使用、このガイドはOSごとに1つ選定。',
-          '[2026年Android向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026) — 最新Android端末を持つロースペックユーザーの自然な代替肢。',
+          '[2026年Android向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android) — 最新Android端末を持つロースペックユーザーの自然な代替肢。',
           '[ローカルAIエージェントでZapierを置き換える](/ja/power-local-llm/replace-zapier-with-local-ai-agents) — 同じハードウェア上の予算ユーザー向け実用的ワークフロー自動化。',
           '[LM Studio vs Jan vs GPT4All：2026年に勝つローカルAIアプリは](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — LM Studioも候補に入れる場合の直接比較。',
           '[ローカルLLM向けベスト予算GPU](/ja/local-llms/best-budget-gpus-local-llm) — CPU専用領域から脱却する準備ができた時に。',
@@ -1843,7 +1843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[各操作系统最简本地AI应用：Windows、Mac、Linux推荐](/zh/power-local-llm/easiest-local-ai-app-windows-mac-linux) — 许多低配PC用户使用旧Windows，本指南为每个OS选择一个应用。',
-          '[2026年Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android-2026) — 拥有近期Android手机的低配用户的自然替代。',
+          '[2026年Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android) — 拥有近期Android手机的低配用户的自然替代。',
           '[用本地AI代理替代Zapier](/zh/power-local-llm/replace-zapier-with-local-ai-agents) — 同硬件上预算用户的实用工作流自动化。',
           '[LM Studio vs Jan vs GPT4All：2026年哪个本地AI应用胜出](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — 如果还想考虑LM Studio的正面对决。',
           '[本地LLM最佳预算GPU](/zh/local-llms/best-budget-gpus-local-llm) — 准备好走出CPU专用领域时。',
@@ -2331,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[App de IA local más sencilla por SO: recomendaciones Windows, Mac y Linux](/es/power-local-llm/easiest-local-ai-app-windows-mac-linux) — muchos usuarios de PC de gama baja están en Windows antiguo; esta guía elige una app por SO.',
-          '[Mejores apps LLM locales para Android en 2026](/es/power-local-llm/best-local-llm-apps-android-2026) — alternativa natural para usuarios con recursos limitados que tienen un smartphone Android reciente.',
+          '[Mejores apps LLM locales para Android en 2026](/es/power-local-llm/best-local-llm-apps-android) — alternativa natural para usuarios con recursos limitados que tienen un smartphone Android reciente.',
           '[Reemplaza Zapier con agentes de IA local](/es/power-local-llm/replace-zapier-with-local-ai-agents) — automatización de flujos de trabajo práctica para usuarios con presupuesto ajustado en el mismo hardware.',
           '[LM Studio vs Jan vs GPT4All: cuál gana en 2026](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparativa directa si también quieres considerar LM Studio.',
           '[Mejores GPUs económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm) — para cuando estés listo para salir del territorio solo CPU.',
@@ -2852,7 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leitura relacionada',
         items: [
           '[App de IA local mais simples para cada SO: recomendações Windows, Mac e Linux](/pt/power-local-llm/easiest-local-ai-app-windows-mac-linux) — muitos usuários de PC de baixo desempenho estão em Windows antigo; este guia escolhe um app por SO.',
-          '[Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android-2026) — alternativa natural para usuários com recursos limitados que têm um smartphone Android recente.',
+          '[Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android) — alternativa natural para usuários com recursos limitados que têm um smartphone Android recente.',
           '[Substitua o Zapier por agentes de IA local](/pt/power-local-llm/replace-zapier-with-local-ai-agents) — automação de fluxos de trabalho prática para usuários com orçamento apertado no mesmo hardware.',
           '[LM Studio vs Jan vs GPT4All: qual vence em 2026](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparativo direto se você também quiser considerar o LM Studio.',
           '[Melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm) — para quando você estiver pronto para sair do território só CPU.',
@@ -3373,7 +3373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءة ذات صلة',
         items: [
           '[أبسط تطبيق ذكاء اصطناعي محلي لكل نظام تشغيل: توصيات Windows وMac وLinux](/ar/power-local-llm/easiest-local-ai-app-windows-mac-linux) — كثير من مستخدمي الأجهزة الضعيفة على Windows قديم؛ هذا الدليل يختار تطبيقاً لكل نظام تشغيل.',
-          '[أفضل تطبيقات LLM المحلي لنظام Android في 2026](/ar/power-local-llm/best-local-llm-apps-android-2026) — بديل طبيعي للمستخدمين ذوي الموارد المحدودة الذين لديهم هاتف Android حديث.',
+          '[أفضل تطبيقات LLM المحلي لنظام Android في 2026](/ar/power-local-llm/best-local-llm-apps-android) — بديل طبيعي للمستخدمين ذوي الموارد المحدودة الذين لديهم هاتف Android حديث.',
           '[استبدل Zapier بعملاء الذكاء الاصطناعي المحلي](/ar/power-local-llm/replace-zapier-with-local-ai-agents) — أتمتة سير العمل العملية للمستخدمين ذوي الميزانية المحدودة على نفس الأجهزة.',
           '[LM Studio مقابل Jan مقابل GPT4All: أيها يفوز في 2026](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — مقارنة مباشرة إذا أردت أيضاً النظر في LM Studio.',
           '[أفضل وحدات معالجة الرسومات الاقتصادية للنماذج اللغوية المحلية](/ar/local-llms/best-budget-gpus-local-llm) — عندما تكون مستعداً للخروج من منطقة CPU فقط.',
@@ -3691,7 +3691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽기',
         items: [
           '[모든 OS에서 가장 쉬운 로컬 AI 앱](/ko/power-local-llm/easiest-local-ai-app-windows-mac-linux)',
-          '[2026년 Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026)',
+          '[2026년 Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android)',
           '[Zapier를 로컬 AI 에이전트로 교체](/ko/power-local-llm/replace-zapier-with-local-ai-agents)',
           '[LM Studio vs Jan vs GPT4All: 2026년 최고의 로컬 AI 앱은](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — LM Studio도 함께 고려하고 싶을 때의 직접 비교',
           '[로컬 LLM용 최고의 가성비 GPU](/ko/local-llms/best-budget-gpus-local-llm) — CPU 전용 환경에서 벗어날 준비가 되었을 때',

@@ -399,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Private LLM Review](/power-local-llm/private-llm-review) — a paid, more established Apple-only alternative with a much larger model library.',
           '[PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — the free, open-source alternative with manual GGUF import.',
-          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — the full iPhone app roundup.',
+          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone) — the full iPhone app roundup.',
           '[Locally AI Review](/power-local-llm/locally-ai-review) — a free Apple MLX-based alternative.',
           '[The Complete Local LLM Software Directory](/directory) — a broader directory of local-LLM tools across platforms.',
         ],
@@ -813,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Private-LLM-Rezension](/de/power-local-llm/private-llm-review) — eine kostenpflichtige, etabliertere reine Apple-Alternative mit deutlich größerer Modellbibliothek.',
           '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — die kostenlose Open-Source-Alternative mit manuellem GGUF-Import.',
-          '[Die besten lokalen LLM-Apps fürs iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026) — die vollständige iPhone-App-Übersicht.',
+          '[Die besten lokalen LLM-Apps fürs iPhone](/de/power-local-llm/best-local-llm-apps-iphone) — die vollständige iPhone-App-Übersicht.',
           '[Locally-AI-Rezension](/de/power-local-llm/locally-ai-review) — eine kostenlose Apple-MLX-basierte Alternative.',
           '[Das vollständige lokale LLM-Software-Verzeichnis](/de/directory) — ein umfassenderes Verzeichnis lokaler LLM-Tools über Plattformen hinweg.',
         ],
@@ -1226,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Avis Private LLM](/fr/power-local-llm/private-llm-review) — une alternative payante et plus établie, exclusivement Apple, avec une bibliothèque de modèles bien plus large.',
           '[Avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — l\'alternative gratuite et open source avec import manuel de GGUF.',
-          '[Meilleures applications LLM locales pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama complet des applications iPhone.',
+          '[Meilleures applications LLM locales pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone) — le panorama complet des applications iPhone.',
           '[Avis Locally AI](/fr/power-local-llm/locally-ai-review) — une alternative gratuite basée sur Apple MLX.',
           '[Le répertoire complet des logiciels LLM locaux](/fr/directory) — un répertoire plus large d\'outils LLM locaux multiplateformes.',
         ],
@@ -1638,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Private LLMレビュー](/ja/power-local-llm/private-llm-review) — はるかに大規模なモデルライブラリを持つ、有料でより確立されたApple専用の代替アプリ。',
           '[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — 手動でGGUFをインポートする無料のオープンソース代替アプリ。',
-          '[2026年版 iPhone向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — iPhoneアプリの完全な比較一覧。',
+          '[2026年版 iPhone向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone) — iPhoneアプリの完全な比較一覧。',
           '[Locally AIレビュー](/ja/power-local-llm/locally-ai-review) — Apple MLXベースの無料の代替アプリ。',
           '[完全なローカルLLMソフトウェアディレクトリ](/ja/directory) — プラットフォームを横断するローカルLLMツールのより広範なディレクトリ。',
         ],
@@ -2052,7 +2052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Private LLM评测](/zh/power-local-llm/private-llm-review) — 一款付费、更成熟的纯苹果替代方案,拥有更大的模型库。',
           '[PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review) — 免费开源的替代方案,需要手动导入GGUF。',
-          '[2026年iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 完整的iPhone应用汇总。',
+          '[2026年iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone) — 完整的iPhone应用汇总。',
           '[Locally AI评测](/zh/power-local-llm/locally-ai-review) — 基于Apple MLX的免费替代方案。',
           '[完整的本地LLM软件目录](/zh/directory) — 跨平台本地LLM工具的更广泛目录。',
         ],
@@ -2464,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reseña de Private LLM](/es/power-local-llm/private-llm-review) — una alternativa de pago y más establecida, exclusiva de Apple, con una biblioteca de modelos mucho más grande.',
           '[Reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — la alternativa gratuita y de código abierto con importación manual de GGUF.',
-          '[Las mejores apps de LLM local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el resumen completo de apps para iPhone.',
+          '[Las mejores apps de LLM local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone) — el resumen completo de apps para iPhone.',
           '[Reseña de Locally AI](/es/power-local-llm/locally-ai-review) — una alternativa gratuita basada en Apple MLX.',
           '[El directorio completo de software LLM local](/es/directory) — un directorio más amplio de herramientas LLM locales en todas las plataformas.',
         ],
@@ -2876,7 +2876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do Private LLM](/pt/power-local-llm/private-llm-review) — uma alternativa paga e mais estabelecida, exclusiva da Apple, com uma biblioteca de modelos muito maior.',
           '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — a alternativa gratuita e de código aberto com importação manual de GGUF.',
-          '[Os melhores aplicativos de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama completo de aplicativos para iPhone.',
+          '[Os melhores aplicativos de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — o panorama completo de aplicativos para iPhone.',
           '[Análise do Locally AI](/pt/power-local-llm/locally-ai-review) — uma alternativa gratuita baseada no Apple MLX.',
           '[O diretório completo de software de LLM local](/pt/directory) — um diretório mais amplo de ferramentas de LLM local em todas as plataformas.',
         ],
@@ -3288,7 +3288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة Private LLM](/ar/power-local-llm/private-llm-review) — بديل مدفوع وأكثر رسوخًا وحصري لآبل بمكتبة نماذج أكبر بكثير.',
           '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — البديل المجاني ومفتوح المصدر مع استيراد GGUF يدوي.',
-          '[أفضل تطبيقات LLM المحلية لآيفون في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — الاستعراض الكامل لتطبيقات آيفون.',
+          '[أفضل تطبيقات LLM المحلية لآيفون في 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — الاستعراض الكامل لتطبيقات آيفون.',
           '[مراجعة Locally AI](/ar/power-local-llm/locally-ai-review) — بديل مجاني قائم على Apple MLX.',
           '[الدليل الكامل لبرمجيات LLM المحلية](/ar/directory) — دليل أوسع لأدوات LLM المحلية عبر المنصات.',
         ],
@@ -3700,7 +3700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Private LLM 리뷰](/ko/power-local-llm/private-llm-review) — 훨씬 더 큰 모델 라이브러리를 갖춘 유료이며 더 확립된 애플 전용 대안.',
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — 수동 GGUF 가져오기가 필요한 무료 오픈소스 대안.',
-          '[2026년 아이폰용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — 전체 아이폰 앱 종합 정리.',
+          '[2026년 아이폰용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — 전체 아이폰 앱 종합 정리.',
           '[Locally AI 리뷰](/ko/power-local-llm/locally-ai-review) — Apple MLX 기반의 무료 대안.',
           '[완전한 로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 플랫폼 전반의 로컬 LLM 도구에 대한 더 광범위한 디렉터리.',
         ],

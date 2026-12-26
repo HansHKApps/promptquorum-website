@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Apple M5 family', 'Apple Silicon', 'NVIDIA GPU'],
     educationalLevel: 'Intermediate',
     audience: 'Developers choosing between MLX, Ollama, and llama.cpp for local inference',
-    parentArticle: '/local-llms/apple-silicon-local-llm-guide-2026',
+    parentArticle: '/local-llms/apple-silicon-local-llm-guide',
     siblingBites: ['ollama-vs-lm-studio', 'convert-ollama-model-to-mlx', 'ollama-mlx-apple-silicon'],
     is_living_page: false,
     quickAnswerTop: {
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Apple M5 family', 'Apple Silicon', 'NVIDIA GPU'],
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores escolhendo entre MLX, Ollama e llama.cpp para inferência local',
-    parentArticle: '/local-llms/apple-silicon-local-llm-guide-2026',
+    parentArticle: '/local-llms/apple-silicon-local-llm-guide',
     siblingBites: ['ollama-vs-lm-studio', 'convert-ollama-model-to-mlx', 'ollama-mlx-apple-silicon'],
     is_living_page: false,
     quickAnswerTop: {
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Apple M5 family', 'Apple Silicon', 'NVIDIA GPU'],
     educationalLevel: 'Intermedio',
     audience: 'Desarrolladores eligiendo entre MLX, Ollama y llama.cpp para inferencia local',
-    parentArticle: '/local-llms/apple-silicon-local-llm-guide-2026',
+    parentArticle: '/local-llms/apple-silicon-local-llm-guide',
     siblingBites: ['ollama-vs-lm-studio', 'convert-ollama-model-to-mlx', 'ollama-mlx-apple-silicon'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1072,7 +1072,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Apple M5 family', 'Apple Silicon', 'NVIDIA GPU'],
     educationalLevel: 'Intermedio',
     audience: 'المطورون الذين يختارون بين MLX وOllama وllama.cpp للاستنتاج المحلي',
-    parentArticle: '/local-llms/apple-silicon-local-llm-guide-2026',
+    parentArticle: '/local-llms/apple-silicon-local-llm-guide',
     siblingBites: ['ollama-vs-lm-studio', 'convert-ollama-model-to-mlx', 'ollama-mlx-apple-silicon'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1221,7 +1221,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Apple M5 family', 'Apple Silicon', 'NVIDIA GPU'],
     educationalLevel: '중급',
     audience: '로컬 추론을 위해 MLX, Ollama, llama.cpp 중에서 선택하는 개발자',
-    parentArticle: '/local-llms/apple-silicon-local-llm-guide-2026',
+    parentArticle: '/local-llms/apple-silicon-local-llm-guide',
     siblingBites: ['ollama-vs-lm-studio', 'convert-ollama-model-to-mlx', 'ollama-mlx-apple-silicon'],
     is_living_page: false,
     targetKeywords: [
@@ -1346,7 +1346,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ollama vs LM Studio: 어떤 것을 선택해야 합니까?](/ko/prompt-bites/ollama-vs-lm-studio)',
           '[Ollama 모델을 MLX로 변환하는 방법](/ko/prompt-bites/convert-ollama-model-to-mlx)',
           '[Apple Silicon에서 Ollama와 MLX 비교](/ko/prompt-bites/ollama-mlx-apple-silicon)',
-          '[Apple Silicon 로컬 LLM 완전 가이드 2026](/ko/local-llms/apple-silicon-local-llm-guide-2026)',
+          '[Apple Silicon 로컬 LLM 완전 가이드 2026](/ko/local-llms/apple-silicon-local-llm-guide)',
           '[Strix Halo + Ollama + Vulkan: 성능 가이드](/ko/prompt-bites/strix-halo-ollama-vulkan) -- Strix Halo 가이드',
           '[Radeon 6800M 로컬 LLM: 완전 설치 가이드](/ko/prompt-bites/radeon-6800m-local-llm) -- Radeon GPU 가이드',
           '[Ollama는 Apple Silicon에서 MLX를 지원합니까?](/ko/prompt-bites/ollama-mlx-apple-silicon) -- Ollama의 MLX',

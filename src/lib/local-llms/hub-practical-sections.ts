@@ -82,7 +82,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['8 GB', 'Llama 3.2 3B + nomic-embed-text', '~3.6 GB'],
         ['16 GB', '7–8B model', '~8.4–9.6 GB'],
       ],
-      outro: 'Figures are estimates from the VRAM formula, not benchmarks. Full setup: [local RAG guide](/local-llms/local-rag-2026) and [best local RAG tools](/local-llms/best-local-rag-tools).',
+      outro: 'Figures are estimates from the VRAM formula, not benchmarks. Full setup: [local RAG guide](/local-llms/local-rag) and [best local RAG tools](/local-llms/best-local-rag-tools).',
     },
   ],
   de: [
@@ -129,7 +129,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['8 GB', 'Llama 3.2 3B + nomic-embed-text', '~3,6 GB'],
         ['16 GB', '7–8B-Modell', '~8,4–9,6 GB'],
       ],
-      outro: 'Die Werte sind Schätzungen aus der VRAM-Formel, keine Benchmarks. Komplette Einrichtung: [Local-RAG-Guide](/local-llms/local-rag-2026) und [beste lokale RAG-Tools](/local-llms/best-local-rag-tools).',
+      outro: 'Die Werte sind Schätzungen aus der VRAM-Formel, keine Benchmarks. Komplette Einrichtung: [Local-RAG-Guide](/local-llms/local-rag) und [beste lokale RAG-Tools](/local-llms/best-local-rag-tools).',
     },
   ],
   fr: [
@@ -176,7 +176,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['8 Go', 'Llama 3.2 3B + nomic-embed-text', '~3,6 Go'],
         ['16 Go', 'Modèle 7–8B', '~8,4–9,6 Go'],
       ],
-      outro: 'Ces chiffres sont des estimations tirées de la formule VRAM, pas des benchmarks. Installation complète : [guide du RAG local](/local-llms/local-rag-2026) et [meilleurs outils RAG locaux](/local-llms/best-local-rag-tools).',
+      outro: 'Ces chiffres sont des estimations tirées de la formule VRAM, pas des benchmarks. Installation complète : [guide du RAG local](/local-llms/local-rag) et [meilleurs outils RAG locaux](/local-llms/best-local-rag-tools).',
     },
   ],
   es: [
@@ -223,7 +223,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['8 GB', 'Llama 3.2 3B + nomic-embed-text', '~3,6 GB'],
         ['16 GB', 'Modelo de 7–8B', '~8,4–9,6 GB'],
       ],
-      outro: 'Las cifras son estimaciones de la fórmula de VRAM, no benchmarks. Configuración completa: [guía de RAG local](/local-llms/local-rag-2026) y [mejores herramientas RAG locales](/local-llms/best-local-rag-tools).',
+      outro: 'Las cifras son estimaciones de la fórmula de VRAM, no benchmarks. Configuración completa: [guía de RAG local](/local-llms/local-rag) y [mejores herramientas RAG locales](/local-llms/best-local-rag-tools).',
     },
   ],
   pt: [
@@ -270,7 +270,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['8 GB', 'Llama 3.2 3B + nomic-embed-text', '~3,6 GB'],
         ['16 GB', 'Modelo de 7–8B', '~8,4–9,6 GB'],
       ],
-      outro: 'Os valores são estimativas da fórmula de VRAM, não benchmarks. Configuração completa: [guia de RAG local](/local-llms/local-rag-2026) e [melhores ferramentas de RAG local](/local-llms/best-local-rag-tools).',
+      outro: 'Os valores são estimativas da fórmula de VRAM, não benchmarks. Configuração completa: [guia de RAG local](/local-llms/local-rag) e [melhores ferramentas de RAG local](/local-llms/best-local-rag-tools).',
     },
   ],
   ja: [
@@ -285,7 +285,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['70B', 'Q5', '約50 GB', '48 GBカード1枚では不足'],
         ['70B', 'Q8', '約74 GB', 'マルチGPU構成'],
       ],
-      outro: 'VRAMが足りない場合は、[24GB VRAMで70Bモデルを動かす方法](/local-llms/run-70b-models-24gb-vram)と[VRAM完全ガイド](/local-llms/how-much-vram-local-llm)をご覧ください。ハードウェアを選ぶ段階では、[ミニPC比較](/local-llms/best-mini-pcs-local-llm)、[AMDミニPC比較](/local-llms/best-amd-mini-pc-local-llm-2026)、[バジェットGPUガイド](/local-llms/best-budget-gpus-local-llm)も参考になります。',
+      outro: 'VRAMが足りない場合は、[24GB VRAMで70Bモデルを動かす方法](/local-llms/run-70b-models-24gb-vram)と[VRAM完全ガイド](/local-llms/how-much-vram-local-llm)をご覧ください。ハードウェアを選ぶ段階では、[ミニPC比較](/local-llms/best-mini-pcs-local-llm)、[AMDミニPC比較](/local-llms/best-amd-mini-pc-local-llm)、[バジェットGPUガイド](/local-llms/best-budget-gpus-local-llm)も参考になります。',
     },
     {
       id: 'quantization-16gb',
@@ -317,7 +317,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['8 GB', 'Llama 3.2 3B ＋ nomic-embed-text', '約3.6 GB'],
         ['16 GB', '7〜8Bモデル', '約8.4〜9.6 GB'],
       ],
-      outro: '数値はVRAMの計算式による推定で、ベンチマークではありません。詳しい構築手順は[ローカルRAGガイド](/local-llms/local-rag-2026)と[おすすめローカルRAGツール](/local-llms/best-local-rag-tools)をご覧ください。',
+      outro: '数値はVRAMの計算式による推定で、ベンチマークではありません。詳しい構築手順は[ローカルRAGガイド](/local-llms/local-rag)と[おすすめローカルRAGツール](/local-llms/best-local-rag-tools)をご覧ください。',
     },
   ],
   zh: [
@@ -364,7 +364,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['8 GB', 'Llama 3.2 3B + nomic-embed-text', '约3.6 GB'],
         ['16 GB', '7–8B模型', '约8.4–9.6 GB'],
       ],
-      outro: '以上数字由显存公式估算，并非基准测试结果。完整搭建见[本地RAG指南](/local-llms/local-rag-2026)和[最佳本地RAG工具](/local-llms/best-local-rag-tools)。',
+      outro: '以上数字由显存公式估算，并非基准测试结果。完整搭建见[本地RAG指南](/local-llms/local-rag)和[最佳本地RAG工具](/local-llms/best-local-rag-tools)。',
     },
   ],
   ko: [
@@ -411,7 +411,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['8 GB', 'Llama 3.2 3B + nomic-embed-text', '약 3.6 GB'],
         ['16 GB', '7–8B 모델', '약 8.4–9.6 GB'],
       ],
-      outro: '수치는 VRAM 공식으로 추정한 값이며 벤치마크가 아닙니다. 전체 구성은 [로컬 RAG 가이드](/local-llms/local-rag-2026)와 [최고의 로컬 RAG 도구](/local-llms/best-local-rag-tools)를 참고하세요.',
+      outro: '수치는 VRAM 공식으로 추정한 값이며 벤치마크가 아닙니다. 전체 구성은 [로컬 RAG 가이드](/local-llms/local-rag)와 [최고의 로컬 RAG 도구](/local-llms/best-local-rag-tools)를 참고하세요.',
     },
   ],
   ar: [
@@ -458,7 +458,7 @@ export const HUB_PRACTICAL_SECTIONS: Record<string, HubPracticalSection[]> = {
         ['⁨8 GB⁩', '⁨Llama 3.2 3B + nomic-embed-text⁩', '⁨~3.6 GB⁩'],
         ['⁨16 GB⁩', 'نموذج ⁨7–8B⁩', '⁨~8.4–9.6 GB⁩'],
       ],
-      outro: 'الأرقام تقديرات من معادلة ⁨VRAM⁩ وليست قياسات أداء. الإعداد الكامل: [دليل ⁨RAG⁩ المحلي](/local-llms/local-rag-2026) و[أفضل أدوات ⁨RAG⁩ المحلية](/local-llms/best-local-rag-tools).',
+      outro: 'الأرقام تقديرات من معادلة ⁨VRAM⁩ وليست قياسات أداء. الإعداد الكامل: [دليل ⁨RAG⁩ المحلي](/local-llms/local-rag) و[أفضل أدوات ⁨RAG⁩ المحلية](/local-llms/best-local-rag-tools).',
     },
   ],
 }

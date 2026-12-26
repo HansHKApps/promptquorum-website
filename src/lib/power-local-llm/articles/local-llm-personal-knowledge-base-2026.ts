@@ -237,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'For a deep-dive on the plugin layer of this architecture (which 5 plugins, configuration steps, vault scale numbers), see the [Obsidian + Local LLM plugin guide](/power-local-llm/local-llm-with-obsidian-2026). This page covers the architecture; the plugin guide covers the configuration.',
+            text: 'For a deep-dive on the plugin layer of this architecture (which 5 plugins, configuration steps, vault scale numbers), see the [Obsidian + Local LLM plugin guide](/power-local-llm/local-llm-with-obsidian). This page covers the architecture; the plugin guide covers the configuration.',
           },
         ],
       },
@@ -468,11 +468,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Obsidian + Local LLM: 5 Plugins That Turn Your Vault Into a Second Brain (2026)](/power-local-llm/local-llm-with-obsidian-2026) — deep-dive on the plugin layer of Architecture A.',
+          '[Obsidian + Local LLM: 5 Plugins That Turn Your Vault Into a Second Brain (2026)](/power-local-llm/local-llm-with-obsidian) — deep-dive on the plugin layer of Architecture A.',
           '[Local LLM with Logseq and Joplin](/power-local-llm/local-llm-with-logseq-and-joplin) — alternative storage layers for the PKB if Obsidian is not your preference.',
           '[Chat With 1000+ PDFs Locally: Scaling RAG Beyond Toy Examples](/power-local-llm/chat-with-1000-pdfs-locally) — scaling the RAG layer past 1,000 items, applies to all three architectures.',
           '[Build Local RAG on Your PDFs in 30 Minutes (Ollama + AnythingLLM)](/power-local-llm/local-rag-on-your-pdfs-step-by-step) — RAG implementation walkthrough for the retrieval layer used in Architecture B.',
-          '[Best Embedding Models for Local RAG (2026)](/power-local-llm/best-embedding-models-local-rag-2026) — embedding model selection (nomic-embed-text vs mxbai-embed-large vs bge-m3) for any of the three architectures.',
+          '[Best Embedding Models for Local RAG (2026)](/power-local-llm/best-embedding-models-local-rag) — embedding model selection (nomic-embed-text vs mxbai-embed-large vs bge-m3) for any of the three architectures.',
           '[RAG Explained](/prompt-engineering/rag-explained) — concept authority for the retrieval layer.',
           '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — hardware sizing for 16 GB floor, 32 GB recommended past 10K items, home server past 100K.',
           '[Local LLM Software Directory 2026](/directory) — directory listings for Ollama, ChromaDB, AnythingLLM, Obsidian, and other components in the stack.',
@@ -714,7 +714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Eine Vertiefung der Plugin-Schicht dieser Architektur (welche 5 Plugins, Konfigurationsschritte, Vault-Skalierungswerte) finden Sie im [Obsidian + Local LLM Plugin-Guide](/de/power-local-llm/local-llm-with-obsidian-2026). Diese Seite behandelt die Architektur; der Plugin-Guide behandelt die Konfiguration.',
+            text: 'Eine Vertiefung der Plugin-Schicht dieser Architektur (welche 5 Plugins, Konfigurationsschritte, Vault-Skalierungswerte) finden Sie im [Obsidian + Local LLM Plugin-Guide](/de/power-local-llm/local-llm-with-obsidian). Diese Seite behandelt die Architektur; der Plugin-Guide behandelt die Konfiguration.',
           },
         ],
       },
@@ -954,11 +954,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Lektüre',
         items: [
-          '[Obsidian + Local LLM: 5 Plugins, die Ihren Vault zum Second Brain machen (2026)](/de/power-local-llm/local-llm-with-obsidian-2026) — Vertiefung der Plugin-Schicht von Architektur A.',
+          '[Obsidian + Local LLM: 5 Plugins, die Ihren Vault zum Second Brain machen (2026)](/de/power-local-llm/local-llm-with-obsidian) — Vertiefung der Plugin-Schicht von Architektur A.',
           '[Lokales LLM mit Logseq und Joplin](/de/power-local-llm/local-llm-with-logseq-and-joplin) — alternative Speicherschichten für die PKB, falls Obsidian nicht Ihre Wahl ist.',
           '[Chat mit 1000+ PDFs lokal: RAG über Spielzeugbeispiele hinaus skalieren](/de/power-local-llm/chat-with-1000-pdfs-locally) — Skalierung der RAG-Schicht über 1.000 Elemente, gilt für alle drei Architekturen.',
           '[Lokales RAG für Ihre PDFs in 30 Minuten (Ollama + AnythingLLM)](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step) — RAG-Implementierungs-Walkthrough für die in Architektur B verwendete Retrieval-Schicht.',
-          '[Beste Embedding-Modelle für lokales RAG (2026)](/de/power-local-llm/best-embedding-models-local-rag-2026) — Embedding-Modell-Auswahl (nomic-embed-text vs mxbai-embed-large vs bge-m3) für jede der drei Architekturen.',
+          '[Beste Embedding-Modelle für lokales RAG (2026)](/de/power-local-llm/best-embedding-models-local-rag) — Embedding-Modell-Auswahl (nomic-embed-text vs mxbai-embed-large vs bge-m3) für jede der drei Architekturen.',
           '[RAG erklärt](/de/prompt-engineering/rag-explained) — konzeptionelle Grundlage der Retrieval-Schicht.',
           '[Lokales LLM Hardware-Guide](/de/local-llms/local-llm-hardware-guide) — Hardware-Sizing für 16-GB-Untergrenze, 32 GB ab 10K Elementen, Heimserver ab 100K.',
           '[Lokales LLM Software-Verzeichnis 2026](/de/directory) — Verzeichnislisten für Ollama, ChromaDB, AnythingLLM, Obsidian und weitere Komponenten des Stacks.',
@@ -1200,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Pour un approfondissement de la couche plugin de cette architecture (quels 5 plugins, étapes de configuration, valeurs d\'échelle de vault), voir le [guide des plugins Obsidian + LLM local](/fr/power-local-llm/local-llm-with-obsidian-2026). Cette page couvre l\'architecture ; le guide des plugins couvre la configuration.',
+            text: 'Pour un approfondissement de la couche plugin de cette architecture (quels 5 plugins, étapes de configuration, valeurs d\'échelle de vault), voir le [guide des plugins Obsidian + LLM local](/fr/power-local-llm/local-llm-with-obsidian). Cette page couvre l\'architecture ; le guide des plugins couvre la configuration.',
           },
         ],
       },
@@ -1432,11 +1432,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Obsidian + LLM local : 5 plugins qui transforment votre vault en second cerveau (2026)](/fr/power-local-llm/local-llm-with-obsidian-2026) — approfondissement de la couche plugin de l\'Architecture A.',
+          '[Obsidian + LLM local : 5 plugins qui transforment votre vault en second cerveau (2026)](/fr/power-local-llm/local-llm-with-obsidian) — approfondissement de la couche plugin de l\'Architecture A.',
           '[LLM local avec Logseq et Joplin](/fr/power-local-llm/local-llm-with-logseq-and-joplin) — couches de stockage alternatives pour la PKB si Obsidian n\'est pas votre choix.',
           '[Chatter avec 1000+ PDF localement : RAG au-delà des exemples jouets](/fr/power-local-llm/chat-with-1000-pdfs-locally) — mise à l\'échelle de la couche RAG au-delà de 1 000 éléments, valable pour les trois architectures.',
           '[RAG local sur vos PDF en 30 minutes (Ollama + AnythingLLM)](/fr/power-local-llm/local-rag-on-your-pdfs-step-by-step) — tutoriel d\'implémentation RAG pour la couche de récupération de l\'Architecture B.',
-          '[Meilleurs modèles d\'embedding pour le RAG local (2026)](/fr/power-local-llm/best-embedding-models-local-rag-2026) — choix du modèle d\'embedding (nomic-embed-text vs mxbai-embed-large vs bge-m3) pour chacune des trois architectures.',
+          '[Meilleurs modèles d\'embedding pour le RAG local (2026)](/fr/power-local-llm/best-embedding-models-local-rag) — choix du modèle d\'embedding (nomic-embed-text vs mxbai-embed-large vs bge-m3) pour chacune des trois architectures.',
           '[RAG expliqué](/fr/prompt-engineering/rag-explained) — autorité conceptuelle pour la couche de récupération.',
           '[Guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide) — dimensionnement matériel pour seuil 16 Go, 32 Go au-delà de 10K, serveur domestique au-delà de 100K.',
           '[Annuaire logiciels LLM local 2026](/fr/directory) — listes pour Ollama, ChromaDB, AnythingLLM, Obsidian et autres composants du stack.',
@@ -1678,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'このアーキテクチャのプラグインレイヤーの詳細 (どの5つのプラグイン、設定手順、vault規模の数値) については、[Obsidian + ローカルLLMプラグインガイド](/ja/power-local-llm/local-llm-with-obsidian-2026) を参照してください。このページはアーキテクチャをカバーし、プラグインガイドは設定をカバーします。',
+            text: 'このアーキテクチャのプラグインレイヤーの詳細 (どの5つのプラグイン、設定手順、vault規模の数値) については、[Obsidian + ローカルLLMプラグインガイド](/ja/power-local-llm/local-llm-with-obsidian) を参照してください。このページはアーキテクチャをカバーし、プラグインガイドは設定をカバーします。',
           },
         ],
       },
@@ -1910,11 +1910,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Obsidian + ローカルLLM: vaultをセカンドブレインに変える5つのプラグイン (2026)](/ja/power-local-llm/local-llm-with-obsidian-2026) — アーキテクチャAのプラグインレイヤーの詳細。',
+          '[Obsidian + ローカルLLM: vaultをセカンドブレインに変える5つのプラグイン (2026)](/ja/power-local-llm/local-llm-with-obsidian) — アーキテクチャAのプラグインレイヤーの詳細。',
           '[LogseqとJoplinでのローカルLLM](/ja/power-local-llm/local-llm-with-logseq-and-joplin) — Obsidianが選択でない場合のPKBの代替ストレージレイヤー。',
           '[1000+ PDFをローカルでチャット: おもちゃの例を超えてRAGをスケーリング](/ja/power-local-llm/chat-with-1000-pdfs-locally) — 1,000アイテムを超えるRAGレイヤーのスケーリング、3つすべてのアーキテクチャに適用。',
           '[30分でPDFのローカルRAG (Ollama + AnythingLLM)](/ja/power-local-llm/local-rag-on-your-pdfs-step-by-step) — アーキテクチャBで使用される検索レイヤーのRAG実装ウォークスルー。',
-          '[ローカルRAGに最適なEmbeddingモデル (2026)](/ja/power-local-llm/best-embedding-models-local-rag-2026) — 3つのアーキテクチャそれぞれのEmbeddingモデル選択 (nomic-embed-text vs mxbai-embed-large vs bge-m3)。',
+          '[ローカルRAGに最適なEmbeddingモデル (2026)](/ja/power-local-llm/best-embedding-models-local-rag) — 3つのアーキテクチャそれぞれのEmbeddingモデル選択 (nomic-embed-text vs mxbai-embed-large vs bge-m3)。',
           '[RAG解説](/ja/prompt-engineering/rag-explained) — 検索レイヤーの概念的な権威。',
           '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — 16 GB最低、10K以上で32 GB、100K以上でホームサーバーのハードウェアサイジング。',
           '[ローカルLLMソフトウェアディレクトリ 2026](/ja/directory) — Ollama、ChromaDB、AnythingLLM、Obsidian、その他のスタックコンポーネントのディレクトリリスト。',
@@ -2156,7 +2156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '关于此架构插件层的深入探讨 (哪 5 个插件、配置步骤、vault 规模数值),请参阅 [Obsidian + 本地 LLM 插件指南](/zh/power-local-llm/local-llm-with-obsidian-2026)。本页面涵盖架构;插件指南涵盖配置。',
+            text: '关于此架构插件层的深入探讨 (哪 5 个插件、配置步骤、vault 规模数值),请参阅 [Obsidian + 本地 LLM 插件指南](/zh/power-local-llm/local-llm-with-obsidian)。本页面涵盖架构;插件指南涵盖配置。',
           },
         ],
       },
@@ -2388,11 +2388,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Obsidian + 本地 LLM:将您的 vault 变成第二大脑的 5 个插件 (2026)](/zh/power-local-llm/local-llm-with-obsidian-2026) — 架构 A 的插件层深入探讨。',
+          '[Obsidian + 本地 LLM:将您的 vault 变成第二大脑的 5 个插件 (2026)](/zh/power-local-llm/local-llm-with-obsidian) — 架构 A 的插件层深入探讨。',
           '[Logseq 和 Joplin 的本地 LLM](/zh/power-local-llm/local-llm-with-logseq-and-joplin) — 如果 Obsidian 不是您的选择,PKB 的替代存储层。',
           '[本地与 1000+ PDF 聊天:将 RAG 扩展到玩具示例之外](/zh/power-local-llm/chat-with-1000-pdfs-locally) — 将 RAG 层扩展到 1,000 条目以上,适用于所有三种架构。',
           '[30 分钟内为 PDF 构建本地 RAG (Ollama + AnythingLLM)](/zh/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 架构 B 中使用的检索层 RAG 实现演练。',
-          '[本地 RAG 的最佳嵌入模型 (2026)](/zh/power-local-llm/best-embedding-models-local-rag-2026) — 三种架构每种的嵌入模型选择 (nomic-embed-text vs mxbai-embed-large vs bge-m3)。',
+          '[本地 RAG 的最佳嵌入模型 (2026)](/zh/power-local-llm/best-embedding-models-local-rag) — 三种架构每种的嵌入模型选择 (nomic-embed-text vs mxbai-embed-large vs bge-m3)。',
           '[RAG 解释](/zh/prompt-engineering/rag-explained) — 检索层的概念权威。',
           '[本地 LLM 硬件指南](/zh/local-llms/local-llm-hardware-guide) — 16 GB 门槛、10K 以上 32 GB、100K 以上家庭服务器的硬件规格。',
           '[本地 LLM 软件目录 2026](/zh/directory) — Ollama、ChromaDB、AnythingLLM、Obsidian 和技术栈其他组件的目录列表。',
@@ -2634,7 +2634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para un análisis profundo de la capa de plugins de esta arquitectura (qué 5 plugins, pasos de configuración, números de escala del vault), consulta la [guía de plugins Obsidian + LLM local](/es/power-local-llm/local-llm-with-obsidian-2026). Esta página cubre la arquitectura; la guía de plugins cubre la configuración.',
+            text: 'Para un análisis profundo de la capa de plugins de esta arquitectura (qué 5 plugins, pasos de configuración, números de escala del vault), consulta la [guía de plugins Obsidian + LLM local](/es/power-local-llm/local-llm-with-obsidian). Esta página cubre la arquitectura; la guía de plugins cubre la configuración.',
           },
         ],
       },
@@ -2865,11 +2865,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Obsidian + LLM local: 5 plugins que convierten tu vault en un segundo cerebro (2026)](/es/power-local-llm/local-llm-with-obsidian-2026) — análisis profundo de la capa de plugins de la Arquitectura A.',
+          '[Obsidian + LLM local: 5 plugins que convierten tu vault en un segundo cerebro (2026)](/es/power-local-llm/local-llm-with-obsidian) — análisis profundo de la capa de plugins de la Arquitectura A.',
           '[LLM local con Logseq y Joplin](/es/power-local-llm/local-llm-with-logseq-and-joplin) — capas de almacenamiento alternativas para la PKB si Obsidian no es tu preferencia.',
           '[Chatea con más de 1000 PDFs localmente: escalando RAG más allá de ejemplos de juguete](/es/power-local-llm/chat-with-1000-pdfs-locally) — escalado de la capa RAG más allá de 1.000 elementos, aplicable a las tres arquitecturas.',
           '[RAG local en tus PDFs en 30 minutos (Ollama + AnythingLLM)](/es/power-local-llm/local-rag-on-your-pdfs-step-by-step) — tutorial de implementación RAG para la capa de recuperación utilizada en la Arquitectura B.',
-          '[Mejores modelos de embedding para RAG local (2026)](/es/power-local-llm/best-embedding-models-local-rag-2026) — selección de modelo de embedding (nomic-embed-text vs mxbai-embed-large vs bge-m3) para cada una de las tres arquitecturas.',
+          '[Mejores modelos de embedding para RAG local (2026)](/es/power-local-llm/best-embedding-models-local-rag) — selección de modelo de embedding (nomic-embed-text vs mxbai-embed-large vs bge-m3) para cada una de las tres arquitecturas.',
           '[RAG explicado](/es/prompt-engineering/rag-explained) — referencia conceptual para la capa de recuperación.',
           '[Guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide) — dimensionamiento de hardware para el mínimo de 16 GB, 32 GB recomendado a partir de 10K elementos, servidor doméstico a partir de 100K.',
           '[Directorio de software LLM local 2026](/es/directory) — listados de directorio para Ollama, ChromaDB, AnythingLLM, Obsidian y otros componentes del stack.',
@@ -2884,7 +2884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Construye una base de conocimiento personal con IA local: guía de stack 2026',
       description: 'Base de conocimiento personal con IA local 2026: 3 arquitecturas comparadas (Obsidian, AnythingLLM, Python + ChromaDB). Escala a más de 100.000 elementos. Captura, RAG, sincronización, backup.',
-      url: 'https://www.promptquorum.com/es/power-local-llm/local-llm-personal-knowledge-base-2026',
+      url: 'https://www.promptquorum.com/es/power-local-llm/local-llm-personal-knowledge-base',
       inLanguage: 'es',
       datePublished: '2026-05-24',
       dateModified: '2026-12-13',
@@ -3125,7 +3125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para uma análise profunda da camada de plugins desta arquitetura (quais 5 plugins, passos de configuração, números de escala do vault), veja o [guia de plugins Obsidian + LLM local](/pt/power-local-llm/local-llm-with-obsidian-2026). Esta página cobre a arquitetura; o guia de plugins cobre a configuração.',
+            text: 'Para uma análise profunda da camada de plugins desta arquitetura (quais 5 plugins, passos de configuração, números de escala do vault), veja o [guia de plugins Obsidian + LLM local](/pt/power-local-llm/local-llm-with-obsidian). Esta página cobre a arquitetura; o guia de plugins cobre a configuração.',
           },
         ],
       },
@@ -3356,11 +3356,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Obsidian + LLM local: 5 plugins que transformam seu vault em um segundo cérebro (2026)](/pt/power-local-llm/local-llm-with-obsidian-2026) — análise profunda da camada de plugins da Arquitetura A.',
+          '[Obsidian + LLM local: 5 plugins que transformam seu vault em um segundo cérebro (2026)](/pt/power-local-llm/local-llm-with-obsidian) — análise profunda da camada de plugins da Arquitetura A.',
           '[LLM local com Logseq e Joplin](/pt/power-local-llm/local-llm-with-logseq-and-joplin) — camadas de armazenamento alternativas para a PKB se o Obsidian não for a sua preferência.',
           '[Converse com mais de 1000 PDFs localmente: escalando RAG além de exemplos de brinquedo](/pt/power-local-llm/chat-with-1000-pdfs-locally) — escalonamento da camada RAG além de 1.000 elementos, aplicável às três arquiteturas.',
           '[RAG local nos seus PDFs em 30 minutos (Ollama + AnythingLLM)](/pt/power-local-llm/local-rag-on-your-pdfs-step-by-step) — tutorial de implementação RAG para a camada de recuperação usada na Arquitetura B.',
-          '[Melhores modelos de embedding para RAG local (2026)](/pt/power-local-llm/best-embedding-models-local-rag-2026) — seleção de modelo de embedding (nomic-embed-text vs mxbai-embed-large vs bge-m3) para cada uma das três arquiteturas.',
+          '[Melhores modelos de embedding para RAG local (2026)](/pt/power-local-llm/best-embedding-models-local-rag) — seleção de modelo de embedding (nomic-embed-text vs mxbai-embed-large vs bge-m3) para cada uma das três arquiteturas.',
           '[RAG explicado](/pt/prompt-engineering/rag-explained) — referência conceitual para a camada de recuperação.',
           '[Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) — dimensionamento de hardware para o mínimo de 16 GB, 32 GB recomendado a partir de 10K elementos, servidor doméstico a partir de 100K.',
           '[Diretório de software LLM local 2026](/pt/directory) — listagens de diretório para Ollama, ChromaDB, AnythingLLM, Obsidian e outros componentes do stack.',
@@ -3375,7 +3375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Construa uma base de conhecimento pessoal com IA local: guia de stack 2026',
       description: 'Base de conhecimento pessoal com IA local 2026: 3 arquiteturas comparadas (Obsidian, AnythingLLM, Python + ChromaDB). Escala para mais de 100.000 elementos. Captura, RAG, sincronização, backup.',
-      url: 'https://www.promptquorum.com/pt/power-local-llm/local-llm-personal-knowledge-base-2026',
+      url: 'https://www.promptquorum.com/pt/power-local-llm/local-llm-personal-knowledge-base',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-24',
       dateModified: '2026-12-13',
@@ -3615,7 +3615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'للاطلاع على تحليل معمّق لطبقة الإضافات في هذه البنية (أي 5 إضافات وخطوات التهيئة وأرقام التوسع لـ vault)، راجع [دليل إضافات Obsidian + LLM المحلي](/ar/power-local-llm/local-llm-with-obsidian-2026). هذه الصفحة تغطي البنية؛ دليل الإضافات يغطي الإعداد.',
+            text: 'للاطلاع على تحليل معمّق لطبقة الإضافات في هذه البنية (أي 5 إضافات وخطوات التهيئة وأرقام التوسع لـ vault)، راجع [دليل إضافات Obsidian + LLM المحلي](/ar/power-local-llm/local-llm-with-obsidian). هذه الصفحة تغطي البنية؛ دليل الإضافات يغطي الإعداد.',
           },
         ],
       },
@@ -3846,11 +3846,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[Obsidian + LLM محلي: 5 إضافات تحوّل vault إلى عقل ثانٍ (2026)](/ar/power-local-llm/local-llm-with-obsidian-2026) — تحليل معمّق لطبقة الإضافات في البنية A.',
+          '[Obsidian + LLM محلي: 5 إضافات تحوّل vault إلى عقل ثانٍ (2026)](/ar/power-local-llm/local-llm-with-obsidian) — تحليل معمّق لطبقة الإضافات في البنية A.',
           '[LLM محلي مع Logseq وJoplin](/ar/power-local-llm/local-llm-with-logseq-and-joplin) — طبقات تخزين بديلة لـ PKB إذا لم يكن Obsidian خيارك المفضّل.',
           '[تحادث مع أكثر من 1000 PDF محلياً: توسيع RAG فوق الأمثلة التجريبية](/ar/power-local-llm/chat-with-1000-pdfs-locally) — توسيع طبقة RAG فوق 1,000 عنصر، قابل للتطبيق على البنى الثلاث.',
           '[RAG محلي على PDFs في 30 دقيقة (Ollama + AnythingLLM)](/ar/power-local-llm/local-rag-on-your-pdfs-step-by-step) — برنامج تعليمي لتطبيق RAG لطبقة الاسترداد المستخدمة في البنية B.',
-          '[أفضل نماذج التضمين لـ RAG المحلي (2026)](/ar/power-local-llm/best-embedding-models-local-rag-2026) — اختيار نموذج التضمين (nomic-embed-text مقابل mxbai-embed-large مقابل bge-m3) لكل من البنى الثلاث.',
+          '[أفضل نماذج التضمين لـ RAG المحلي (2026)](/ar/power-local-llm/best-embedding-models-local-rag) — اختيار نموذج التضمين (nomic-embed-text مقابل mxbai-embed-large مقابل bge-m3) لكل من البنى الثلاث.',
           '[RAG موضّح](/ar/prompt-engineering/rag-explained) — مرجع مفاهيمي لطبقة الاسترداد.',
           '[دليل أجهزة LLM المحلي](/ar/local-llms/local-llm-hardware-guide) — تحجيم الأجهزة للحد الأدنى 16 جيجابايت و32 جيجابايت موصى من 10K عنصر وخادم منزلي من 100K.',
           '[دليل برامج LLM المحلية 2026](/ar/directory) — قوائم الدليل لـ Ollama وChromaDB وAnythingLLM وObsidian وغيرها من مكونات الحزمة.',
@@ -3865,7 +3865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'بناء قاعدة معرفة شخصية بالذكاء الاصطناعي المحلي: دليل الحزمة 2026',
       description: 'قاعدة معرفة شخصية بالذكاء الاصطناعي المحلي 2026: 3 بنى مقارنة (Obsidian وAnythingLLM وPython + ChromaDB). تتسع لأكثر من 100,000 عنصر. الالتقاط وRAG والمزامنة والنسخ الاحتياطي.',
-      url: 'https://www.promptquorum.com/ar/power-local-llm/local-llm-personal-knowledge-base-2026',
+      url: 'https://www.promptquorum.com/ar/power-local-llm/local-llm-personal-knowledge-base',
       inLanguage: 'ar',
       datePublished: '2026-05-08',
       dateModified: '2026-12-13',
@@ -4105,7 +4105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '이 아키텍처의 플러그인 레이어 심층 분석(5개 플러그인, 설정 단계, vault 확장 수치)은 [Obsidian + 로컬 LLM 플러그인 가이드](/ko/power-local-llm/local-llm-with-obsidian-2026)를 참조하십시오. 이 페이지는 아키텍처를 다루고 플러그인 가이드는 설정을 다룹니다.',
+            text: '이 아키텍처의 플러그인 레이어 심층 분석(5개 플러그인, 설정 단계, vault 확장 수치)은 [Obsidian + 로컬 LLM 플러그인 가이드](/ko/power-local-llm/local-llm-with-obsidian)를 참조하십시오. 이 페이지는 아키텍처를 다루고 플러그인 가이드는 설정을 다룹니다.',
           },
         ],
       },
@@ -4336,11 +4336,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽기',
         items: [
-          '[Obsidian + 로컬 LLM: vault를 세컨드 브레인으로 만드는 5개 플러그인(2026)](/ko/power-local-llm/local-llm-with-obsidian-2026) — 아키텍처 A의 플러그인 레이어 심층 분석.',
+          '[Obsidian + 로컬 LLM: vault를 세컨드 브레인으로 만드는 5개 플러그인(2026)](/ko/power-local-llm/local-llm-with-obsidian) — 아키텍처 A의 플러그인 레이어 심층 분석.',
           '[로컬 LLM과 Logseq 및 Joplin](/ko/power-local-llm/local-llm-with-logseq-and-joplin) — Obsidian이 선호하지 않는 경우 PKB의 대체 저장 레이어.',
           '[1000개 이상 PDF와 로컬로 채팅하기: 토이 예제 이상으로 RAG 확장](/ko/power-local-llm/chat-with-1000-pdfs-locally) — 1,000개 항목 이상으로 RAG 레이어 확장, 세 가지 아키텍처 모두에 적용 가능.',
           '[30분 만에 PDF에서 로컬 RAG(Ollama + AnythingLLM)](/ko/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 아키텍처 B에서 사용하는 검색 레이어를 위한 RAG 구현 튜토리얼.',
-          '[로컬 RAG를 위한 최선의 임베딩 모델(2026)](/ko/power-local-llm/best-embedding-models-local-rag-2026) — 세 가지 아키텍처 각각에 대한 임베딩 모델 선택(nomic-embed-text vs mxbai-embed-large vs bge-m3).',
+          '[로컬 RAG를 위한 최선의 임베딩 모델(2026)](/ko/power-local-llm/best-embedding-models-local-rag) — 세 가지 아키텍처 각각에 대한 임베딩 모델 선택(nomic-embed-text vs mxbai-embed-large vs bge-m3).',
           '[RAG 설명](/ko/prompt-engineering/rag-explained) — 검색 레이어의 개념적 참조.',
           '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — 최소 16 GB, 10K 항목 이상에서 32 GB 권장, 100K 이상에서 홈 서버를 위한 하드웨어 사이징.',
           '[로컬 LLM 소프트웨어 디렉토리 2026](/ko/directory) — Ollama, ChromaDB, AnythingLLM, Obsidian 및 기타 스택 구성 요소의 디렉토리 목록.',
@@ -4355,7 +4355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: '로컬 AI로 개인 지식 베이스 구축하기: 2026 스택 가이드',
       description: '로컬 AI 개인 지식 베이스 2026: 3가지 아키텍처 비교(Obsidian, AnythingLLM, Python + ChromaDB). 100,000개 이상 항목으로 확장. 캡처, RAG, 동기화, 백업.',
-      url: 'https://www.promptquorum.com/ko/power-local-llm/local-llm-personal-knowledge-base-2026',
+      url: 'https://www.promptquorum.com/ko/power-local-llm/local-llm-personal-knowledge-base',
       inLanguage: 'ko',
       datePublished: '2026-05-08',
       dateModified: '2026-12-13',

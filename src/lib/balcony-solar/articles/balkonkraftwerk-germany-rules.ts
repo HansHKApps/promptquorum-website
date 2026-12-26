@@ -77,7 +77,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Registration: Marktstammdatenregister',
         content: [
           '**A single Marktstammdatenregister (MaStR) entry is the only registration step required — no separate grid-operator notification is needed.** § 8 EEG 2023 text states no additional Netzbetreiber notification can be demanded beyond MaStR; the grid operator is informed automatically via MaStR data-sharing.',
-          '**Law change ahead:** the Bundesrat let the amended Renewable Energy Sources Act (EEG 2027) pass on 18 December 2026; most of it takes effect on 1 January 2027, once signed and published. New plug-in devices up to 2 kW and 800 VA get no feed-in tariff, and the definition then includes a battery behind the same inverter. This page will be reviewed against the published text; see [battery storage rules](/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**Law change ahead:** the Bundesrat let the amended Renewable Energy Sources Act (EEG 2027) pass on 18 December 2026; most of it takes effect on 1 January 2027, once signed and published. New plug-in devices up to 2 kW and 800 VA get no feed-in tariff, and the definition then includes a battery behind the same inverter. This page will be reviewed against the published text; see [battery storage rules](/balcony-solar/balcony-solar-battery-storage-standard).',
         ],
       },
       deadlines: {
@@ -145,7 +145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[The 800W Balcony Solar Standard: EU Harmonization Explained (2027)](/balcony-solar/eu-800w-balcony-solar-standard-2027) — the EU-wide 800W harmonization story (Greece, the EPBD) this Germany-specific guide references rather than repeats',
+          '[The 800W Balcony Solar Standard: EU Harmonization Explained (2027)](/balcony-solar/eu-800w-balcony-solar-standard) — the EU-wide 800W harmonization story (Greece, the EPBD) this Germany-specific guide references rather than repeats',
         ],
       },
     },
@@ -232,7 +232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Registro: Marktstammdatenregister',
         content: [
           '**Solo se requiere una única entrada en el Marktstammdatenregister (MaStR) — no es necesaria ninguna notificación adicional a la operadora de red.** El texto del § 8 EEG 2023 establece que no puede exigirse ninguna notificación adicional al Netzbetreiber más allá del MaStR; la operadora de red se informa automáticamente mediante el intercambio de datos del MaStR.',
-          '**Cambio legal a la vista:** el Bundesrat dio paso a la ley de energías renovables modificada (EEG 2027) el 18 de diciembre de 2026; la mayor parte entra en vigor el 1 de enero de 2027, una vez firmada y publicada. Los nuevos dispositivos enchufables de hasta 2 kW y 800 VA no reciben tarifa de inyección, y la definición incluirá una batería tras el mismo inversor. Esta página se revisará con el texto publicado; consulta las [reglas sobre baterías](/es/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**Cambio legal a la vista:** el Bundesrat dio paso a la ley de energías renovables modificada (EEG 2027) el 18 de diciembre de 2026; la mayor parte entra en vigor el 1 de enero de 2027, una vez firmada y publicada. Los nuevos dispositivos enchufables de hasta 2 kW y 800 VA no reciben tarifa de inyección, y la definición incluirá una batería tras el mismo inversor. Esta página se revisará con el texto publicado; consulta las [reglas sobre baterías](/es/balcony-solar/balcony-solar-battery-storage-standard).',
         ],
       },
       deadlines: {
@@ -300,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[El estándar de 800 W para energía solar de balcón: la armonización de la UE explicada (2027)](/es/balcony-solar/eu-800w-balcony-solar-standard-2027) — la historia de la armonización de 800 W en toda la UE (Grecia, la EPBD) a la que remite esta guía específica de Alemania, sin repetirla',
+          '[El estándar de 800 W para energía solar de balcón: la armonización de la UE explicada (2027)](/es/balcony-solar/eu-800w-balcony-solar-standard) — la historia de la armonización de 800 W en toda la UE (Grecia, la EPBD) a la que remite esta guía específica de Alemania, sin repetirla',
         ],
       },
     },
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Registro: Marktstammdatenregister',
         content: [
           '**É necessário apenas um único registro no Marktstammdatenregister (MaStR) — nenhuma notificação separada à operadora de rede é exigida.** O texto do § 8 EEG 2023 estabelece que nenhuma notificação adicional ao Netzbetreiber pode ser exigida além do MaStR; a operadora de rede é informada automaticamente por meio do compartilhamento de dados do MaStR.',
-          '**Mudança na lei à vista:** o Bundesrat deixou passar a lei de energias renováveis alterada (EEG 2027) em 18 de dezembro de 2026; a maior parte entra em vigor em 1º de janeiro de 2027, após assinatura e publicação. Novos dispositivos plug-in de até 2 kW e 800 VA não recebem tarifa de injeção, e a definição passa a incluir uma bateria atrás do mesmo inversor. Esta página será revista com o texto publicado; veja as [regras para baterias](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**Mudança na lei à vista:** o Bundesrat deixou passar a lei de energias renováveis alterada (EEG 2027) em 18 de dezembro de 2026; a maior parte entra em vigor em 1º de janeiro de 2027, após assinatura e publicação. Novos dispositivos plug-in de até 2 kW e 800 VA não recebem tarifa de injeção, e a definição passa a incluir uma bateria atrás do mesmo inversor. Esta página será revista com o texto publicado; veja as [regras para baterias](/pt/balcony-solar/balcony-solar-battery-storage-standard).',
         ],
       },
       deadlines: {
@@ -456,7 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[O padrão de 800 W para energia solar de varanda: a harmonização da UE explicada (2027)](/pt/balcony-solar/eu-800w-balcony-solar-standard-2027) — a história da harmonização de 800 W em toda a UE (Grécia, a EPBD) que este guia específico da Alemanha referencia em vez de repetir',
+          '[O padrão de 800 W para energia solar de varanda: a harmonização da UE explicada (2027)](/pt/balcony-solar/eu-800w-balcony-solar-standard) — a história da harmonização de 800 W em toda a UE (Grécia, a EPBD) que este guia específico da Alemanha referencia em vez de repetir',
         ],
       },
     },
@@ -544,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'التسجيل: Marktstammdatenregister',
         content: [
           '**يُشترط فقط إدخال واحد في Marktstammdatenregister (MaStR) — ولا حاجة لأي إخطار منفصل لمشغل الشبكة.** ينص نص § 8 EEG 2023 على أنه لا يمكن طلب أي إخطار إضافي لـ Netzbetreiber بخلاف MaStR؛ إذ يُبلَّغ مشغل الشبكة تلقائيًا عبر مشاركة بيانات MaStR.',
-          '**تعديل قانوني مرتقب:** مرّر Bundesrat قانون الطاقة المتجددة المعدّل (EEG 2027) في 18 ديسمبر 2026، ويدخل معظمه حيز التنفيذ في 1 يناير 2027 بعد التوقيع والنشر. لا تحصل الأجهزة الجديدة حتى 2 kW و800 VA على تعرفة تغذية، ويشمل التعريف حينها بطارية خلف العاكس نفسه. ستُراجَع هذه الصفحة وفق النص المنشور؛ انظر [قواعد التخزين](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**تعديل قانوني مرتقب:** مرّر Bundesrat قانون الطاقة المتجددة المعدّل (EEG 2027) في 18 ديسمبر 2026، ويدخل معظمه حيز التنفيذ في 1 يناير 2027 بعد التوقيع والنشر. لا تحصل الأجهزة الجديدة حتى 2 kW و800 VA على تعرفة تغذية، ويشمل التعريف حينها بطارية خلف العاكس نفسه. ستُراجَع هذه الصفحة وفق النص المنشور؛ انظر [قواعد التخزين](/ar/balcony-solar/balcony-solar-battery-storage-standard).',
         ],
       },
       deadlines: {
@@ -612,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[معيار 800 واط للطاقة الشمسية على الشرفات: شرح التوحيد الأوروبي (2027)](/ar/balcony-solar/eu-800w-balcony-solar-standard-2027) — قصة التوحيد الأوروبي لمعيار 800 واط (اليونان، توجيه EPBD) التي يشير إليها هذا الدليل الخاص بألمانيا دون تكرارها',
+          '[معيار 800 واط للطاقة الشمسية على الشرفات: شرح التوحيد الأوروبي (2027)](/ar/balcony-solar/eu-800w-balcony-solar-standard) — قصة التوحيد الأوروبي لمعيار 800 واط (اليونان، توجيه EPBD) التي يشير إليها هذا الدليل الخاص بألمانيا دون تكرارها',
         ],
       },
     },
@@ -700,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '登録：Marktstammdatenregister',
         content: [
           '**単一のMarktstammdatenregister（MaStR）エントリーが必要な唯一の登録手順であり、別途配電事業者への通知は不要です。** §8 EEG 2023のテキストは、MaStRを超えるNetzbetreiberへの追加通知を要求できないと定めており、配電事業者はMaStRのデータ共有を通じて自動的に通知されます。',
-          '**法改正の予定：** 連邦参議院は2026年12月18日に改正再生可能エネルギー法（EEG 2027）を通過させました。署名と公布を経て、大部分が2027年1月1日に施行されます。2 kW・800 VAまでの新しいプラグイン機器には固定買取価格がなく、定義には同じインバーターの後段の蓄電池も含まれます。このページは公布された条文に基づいて見直します。[蓄電池のルール](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027)もご覧ください。',
+          '**法改正の予定：** 連邦参議院は2026年12月18日に改正再生可能エネルギー法（EEG 2027）を通過させました。署名と公布を経て、大部分が2027年1月1日に施行されます。2 kW・800 VAまでの新しいプラグイン機器には固定買取価格がなく、定義には同じインバーターの後段の蓄電池も含まれます。このページは公布された条文に基づいて見直します。[蓄電池のルール](/ja/balcony-solar/balcony-solar-battery-storage-standard)もご覧ください。',
         ],
       },
       deadlines: {
@@ -768,7 +768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[800W バルコニー太陽光基準：EU調和の解説（2027年）](/ja/balcony-solar/eu-800w-balcony-solar-standard-2027) — このドイツ特化ガイドが繰り返さず参照している、EU全体での800W統一化の経緯（ギリシャ、EPBD）',
+          '[800W バルコニー太陽光基準：EU調和の解説（2027年）](/ja/balcony-solar/eu-800w-balcony-solar-standard) — このドイツ特化ガイドが繰り返さず参照している、EU全体での800W統一化の経緯（ギリシャ、EPBD）',
         ],
       },
     },
@@ -856,7 +856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '注册：Marktstammdatenregister',
         content: [
           '**唯一需要的注册步骤是单一的Marktstammdatenregister（MaStR）条目——无需另行通知配电运营商。** §8 EEG 2023文本规定，除MaStR之外不得要求任何额外的Netzbetreiber通知；配电运营商会通过MaStR的数据共享自动获知。',
-          '**法律即将变更：**联邦参议院于2026年12月18日放行修订后的《可再生能源法》（EEG 2027）；大部分条款在签署和公布后于2027年1月1日生效。不超过2 kW和800 VA的新插拔式设备没有上网电价，届时定义还包括同一逆变器后的电池。本页将依据公布的文本复核；参见[储能规则](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027)。',
+          '**法律即将变更：**联邦参议院于2026年12月18日放行修订后的《可再生能源法》（EEG 2027）；大部分条款在签署和公布后于2027年1月1日生效。不超过2 kW和800 VA的新插拔式设备没有上网电价，届时定义还包括同一逆变器后的电池。本页将依据公布的文本复核；参见[储能规则](/zh/balcony-solar/balcony-solar-battery-storage-standard)。',
         ],
       },
       deadlines: {
@@ -924,7 +924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[800瓦阳台太阳能标准：欧盟统一进程解析（2027年）](/zh/balcony-solar/eu-800w-balcony-solar-standard-2027) ——本篇德国专题指南所引用而非重复展开的欧盟范围800瓦统一进程（希腊、EPBD指令）',
+          '[800瓦阳台太阳能标准：欧盟统一进程解析（2027年）](/zh/balcony-solar/eu-800w-balcony-solar-standard) ——本篇德国专题指南所引用而非重复展开的欧盟范围800瓦统一进程（希腊、EPBD指令）',
         ],
       },
     },
@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Enregistrement : Marktstammdatenregister',
         content: [
           '**Une seule entrée au Marktstammdatenregister (MaStR) est la seule étape d\'enregistrement requise — aucune notification distincte à l\'opérateur de réseau n\'est nécessaire.** Le texte du § 8 EEG 2023 stipule qu\'aucune notification supplémentaire au Netzbetreiber ne peut être exigée au-delà du MaStR ; l\'opérateur de réseau est informé automatiquement via le partage de données du MaStR.',
-          '**Changement de loi en vue :** le Bundesrat a laissé passer la loi modifiée sur les énergies renouvelables (EEG 2027) le 18 décembre 2026 ; l\'essentiel entre en vigueur le 1er janvier 2027, après signature et publication. Les nouveaux appareils enfichables jusqu\'à 2 kW et 800 VA ne reçoivent pas de tarif d\'injection, et la définition inclura une batterie derrière le même onduleur. Cette page sera revue à partir du texte publié ; voir les [règles sur les batteries](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**Changement de loi en vue :** le Bundesrat a laissé passer la loi modifiée sur les énergies renouvelables (EEG 2027) le 18 décembre 2026 ; l\'essentiel entre en vigueur le 1er janvier 2027, après signature et publication. Les nouveaux appareils enfichables jusqu\'à 2 kW et 800 VA ne reçoivent pas de tarif d\'injection, et la définition inclura une batterie derrière le même onduleur. Cette page sera revue à partir du texte publié ; voir les [règles sur les batteries](/fr/balcony-solar/balcony-solar-battery-storage-standard).',
         ],
       },
       deadlines: {
@@ -1080,7 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures connexes',
         items: [
-          '[La norme des 800 W pour le solaire de balcon : l\'harmonisation européenne expliquée (2027)](/fr/balcony-solar/eu-800w-balcony-solar-standard-2027) — l\'histoire de l\'harmonisation à 800 W à l\'échelle de l\'UE (Grèce, DPEB) que ce guide propre à l\'Allemagne évoque sans la reprendre en détail',
+          '[La norme des 800 W pour le solaire de balcon : l\'harmonisation européenne expliquée (2027)](/fr/balcony-solar/eu-800w-balcony-solar-standard) — l\'histoire de l\'harmonisation à 800 W à l\'échelle de l\'UE (Grèce, DPEB) que ce guide propre à l\'Allemagne évoque sans la reprendre en détail',
         ],
       },
     },
@@ -1168,7 +1168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '등록: Marktstammdatenregister',
         content: [
           '**단일 Marktstammdatenregister(MaStR) 항목이 필요한 유일한 등록 단계이며, 별도의 배전사업자 통지는 필요하지 않습니다.** §8 EEG 2023 조문은 MaStR을 넘어서는 추가 Netzbetreiber 통지를 요구할 수 없다고 명시하고 있습니다. 배전사업자는 MaStR 데이터 공유를 통해 자동으로 통보받습니다.',
-          '**법 개정 예정:** 연방상원은 2026년 12월 18일 개정 재생에너지법(EEG 2027)을 통과시켰습니다. 대부분은 서명·공포 후 2027년 1월 1일 시행됩니다. 2 kW·800 VA 이하의 새 플러그인 장치에는 발전차액 지원 단가가 없으며, 정의에는 같은 인버터 뒤의 배터리도 포함됩니다. 이 페이지는 공포된 조문에 맞춰 다시 검토합니다. [저장장치 규정](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027)을 참고하세요.',
+          '**법 개정 예정:** 연방상원은 2026년 12월 18일 개정 재생에너지법(EEG 2027)을 통과시켰습니다. 대부분은 서명·공포 후 2027년 1월 1일 시행됩니다. 2 kW·800 VA 이하의 새 플러그인 장치에는 발전차액 지원 단가가 없으며, 정의에는 같은 인버터 뒤의 배터리도 포함됩니다. 이 페이지는 공포된 조문에 맞춰 다시 검토합니다. [저장장치 규정](/ko/balcony-solar/balcony-solar-battery-storage-standard)을 참고하세요.',
         ],
       },
       deadlines: {
@@ -1236,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[800W 발코니 태양광 표준: EU 조화 정책 설명 (2027년)](/ko/balcony-solar/eu-800w-balcony-solar-standard-2027) — 이 독일 특화 가이드가 반복하지 않고 참조하는 EU 전역의 800W 표준 통일 과정(그리스, EPBD)',
+          '[800W 발코니 태양광 표준: EU 조화 정책 설명 (2027년)](/ko/balcony-solar/eu-800w-balcony-solar-standard) — 이 독일 특화 가이드가 반복하지 않고 참조하는 EU 전역의 800W 표준 통일 과정(그리스, EPBD)',
         ],
       },
     },
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Anmeldung: Marktstammdatenregister',
         content: [
           '**Als einziger Anmeldeschritt ist ein Eintrag im Marktstammdatenregister (MaStR) erforderlich — eine separate Meldung beim Netzbetreiber ist nicht nötig.** Der Gesetzestext des § 8 EEG 2023 stellt klar, dass über den MaStR-Eintrag hinaus keine zusätzliche Meldung beim Netzbetreiber verlangt werden darf. Der Netzbetreiber wird automatisch über die Datenweitergabe des MaStR informiert. Die Anmeldung über mastr.bnetza.de ist in der Regel in weniger als 10 Minuten abgeschlossen.',
-          '**Gesetzesänderung steht an:** Der Bundesrat hat das geänderte Erneuerbare-Energien-Gesetz (EEG 2027) am 18. Dezember 2026 passieren lassen; der größte Teil tritt nach Unterzeichnung und Verkündung am 1. Januar 2027 in Kraft. Neue Steckersolargeräte bis 2 kW und 800 VA erhalten keine Einspeisevergütung, und die Definition umfasst dann auch eine Batterie hinter demselben Wechselrichter. Diese Seite wird anhand des verkündeten Textes überprüft; siehe [Regeln für Speicher](/de/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**Gesetzesänderung steht an:** Der Bundesrat hat das geänderte Erneuerbare-Energien-Gesetz (EEG 2027) am 18. Dezember 2026 passieren lassen; der größte Teil tritt nach Unterzeichnung und Verkündung am 1. Januar 2027 in Kraft. Neue Steckersolargeräte bis 2 kW und 800 VA erhalten keine Einspeisevergütung, und die Definition umfasst dann auch eine Batterie hinter demselben Wechselrichter. Diese Seite wird anhand des verkündeten Textes überprüft; siehe [Regeln für Speicher](/de/balcony-solar/balcony-solar-battery-storage-standard).',
         ],
       },
       deadlines: {
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Der 800-Watt-Balkonkraftwerk-Standard: EU-Harmonisierung erklärt (2027)](/de/balcony-solar/eu-800w-balcony-solar-standard-2027) — die EU-weite Harmonisierung auf 800 Watt (Griechenland, EPBD), auf die dieser Deutschland-Ratgeber verweist, ohne sie hier erneut auszuführen',
+          '[Der 800-Watt-Balkonkraftwerk-Standard: EU-Harmonisierung erklärt (2027)](/de/balcony-solar/eu-800w-balcony-solar-standard) — die EU-weite Harmonisierung auf 800 Watt (Griechenland, EPBD), auf die dieser Deutschland-Ratgeber verweist, ohne sie hier erneut auszuführen',
         ],
       },
     },

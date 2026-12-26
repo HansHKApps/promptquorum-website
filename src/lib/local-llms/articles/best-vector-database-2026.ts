@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatIsVectorDb: {
         id: 'what-is-vector-db',
         title: 'What a vector database actually is',
-        content: '**A vector database stores the high-dimensional numeric embeddings an embedding model produces and answers nearest-neighbour queries against them, which is the retrieval step at the centre of any RAG pipeline.** You hand it a query vector and it returns the stored vectors closest to it, usually with the original text and metadata attached.\n\nOrdinary databases can technically do this and will fall over doing it at scale, because exact nearest-neighbour search over millions of high-dimensional vectors is expensive. These engines use approximate indexes — HNSW in all four cases — that trade a small amount of recall for a very large speedup. That trade is the entire reason the category exists.\n\nThe practical consequence is that the interesting differences between these four are not "can it find similar vectors" — they all can. They are how well metadata filtering composes with the vector index, how mature hybrid search is, what it costs at your volume, and whether you can run it yourself. For the retrieval pipeline that sits around this, see [building local RAG](/local-llms/local-rag-2026).',
+        content: '**A vector database stores the high-dimensional numeric embeddings an embedding model produces and answers nearest-neighbour queries against them, which is the retrieval step at the centre of any RAG pipeline.** You hand it a query vector and it returns the stored vectors closest to it, usually with the original text and metadata attached.\n\nOrdinary databases can technically do this and will fall over doing it at scale, because exact nearest-neighbour search over millions of high-dimensional vectors is expensive. These engines use approximate indexes — HNSW in all four cases — that trade a small amount of recall for a very large speedup. That trade is the entire reason the category exists.\n\nThe practical consequence is that the interesting differences between these four are not "can it find similar vectors" — they all can. They are how well metadata filtering composes with the vector index, how mature hybrid search is, what it costs at your volume, and whether you can run it yourself. For the retrieval pipeline that sits around this, see [building local RAG](/local-llms/local-rag).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -381,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '### Japan',
           'Auditable data paths are a common goal in AI governance, and a vector store is an awkward fit for that because embeddings are hard to inspect: you cannot read an index and see what it contains the way you can read a table. The practical response is to keep the source documents and their identifiers alongside the vectors so the index is reconstructible and explicable, which all four support through payload or metadata. Deletion is the sharper issue — an individual exercising a deletion right needs their vectors removed, not just the source row, so verify your engine supports deletion by metadata filter rather than by vector ID alone before you build on it.',
           '### China',
-          'Under the Data Security Law (数据安全法) and the CAC rules on cross-border transfers, the compliance problem is sending an index built from mainland user documents to a foreign managed provider, not the vector database itself. Depending on the sector and the data involved, Chinese rules on cross-border transfers may require keeping the index on domestic infrastructure; confirm with counsel. Self-hosted Qdrant, Weaviate or Chroma are all workable here since all three are free to run on your own hardware, and Pinecone has no self-hosted version, so data stays in your own environment only through its Enterprise BYOC option — see [running local LLMs in China](/local-llms/deepseek-local-china-data-privacy-2026) for the wider data residency picture.',
+          'Under the Data Security Law (数据安全法) and the CAC rules on cross-border transfers, the compliance problem is sending an index built from mainland user documents to a foreign managed provider, not the vector database itself. Depending on the sector and the data involved, Chinese rules on cross-border transfers may require keeping the index on domestic infrastructure; confirm with counsel. Self-hosted Qdrant, Weaviate or Chroma are all workable here since all three are free to run on your own hardware, and Pinecone has no self-hosted version, so data stays in your own environment only through its Enterprise BYOC option — see [running local LLMs in China](/local-llms/deepseek-local-china-data-privacy) for the wider data residency picture.',
         ],
         note: 'Self-host the vector store in any market where the source documents cannot leave your jurisdiction. Three of the four are free to run on your own hardware, so residency is rarely the expensive constraint here.',
       },
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related reading',
         items: [
-          '[Building local RAG](/local-llms/local-rag-2026) — the retrieval pipeline that sits around whichever engine you pick',
+          '[Building local RAG](/local-llms/local-rag) — the retrieval pipeline that sits around whichever engine you pick',
           '[Best local RAG tools](/local-llms/best-local-rag-tools) — the surrounding tooling for document ingestion and chunking',
           '[Corporate RAG with local LLMs](/local-llms/corporate-rag-local-llms) — the procurement and compliance context for a self-hosted index',
           '[Best LLM API gateway](/local-llms/best-llm-api-gateway) — routing the embedding and completion calls your pipeline makes',
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatIsVectorDb: {
         id: 'what-is-vector-db',
         title: 'Was eine Vektordatenbank tatsächlich ist',
-        content: '**Eine Vektordatenbank speichert die hochdimensionalen numerischen Embeddings, die ein Embedding-Modell erzeugt, und beantwortet darauf Nearest-Neighbour-Abfragen — genau der Abrufschritt, der im Zentrum jeder RAG-Pipeline steht.** Sie übergeben einen Abfragevektor und erhalten die gespeicherten Vektoren zurück, die ihm am nächsten liegen, üblicherweise samt Originaltext und Metadaten.\n\nGewöhnliche Datenbanken können das prinzipiell auch und gehen dabei in die Knie, denn exakte Nearest-Neighbour-Suche über Millionen hochdimensionaler Vektoren ist teuer. Diese Engines nutzen approximative Indizes — in allen vier Fällen HNSW —, die etwas Trefferquote gegen sehr viel Geschwindigkeit tauschen. Dieser Tausch ist der ganze Grund, warum es die Kategorie gibt.\n\nDie praktische Folge: Die interessanten Unterschiede sind nicht, ob ähnliche Vektoren gefunden werden — das können alle vier. Es geht darum, wie gut Metadatenfilterung mit dem Vektorindex zusammenspielt, wie reif die hybride Suche ist, was es bei Ihrem Volumen kostet und ob Sie es selbst betreiben können. Zur Pipeline drumherum siehe [lokales RAG aufbauen](/de/local-llms/local-rag-2026).',
+        content: '**Eine Vektordatenbank speichert die hochdimensionalen numerischen Embeddings, die ein Embedding-Modell erzeugt, und beantwortet darauf Nearest-Neighbour-Abfragen — genau der Abrufschritt, der im Zentrum jeder RAG-Pipeline steht.** Sie übergeben einen Abfragevektor und erhalten die gespeicherten Vektoren zurück, die ihm am nächsten liegen, üblicherweise samt Originaltext und Metadaten.\n\nGewöhnliche Datenbanken können das prinzipiell auch und gehen dabei in die Knie, denn exakte Nearest-Neighbour-Suche über Millionen hochdimensionaler Vektoren ist teuer. Diese Engines nutzen approximative Indizes — in allen vier Fällen HNSW —, die etwas Trefferquote gegen sehr viel Geschwindigkeit tauschen. Dieser Tausch ist der ganze Grund, warum es die Kategorie gibt.\n\nDie praktische Folge: Die interessanten Unterschiede sind nicht, ob ähnliche Vektoren gefunden werden — das können alle vier. Es geht darum, wie gut Metadatenfilterung mit dem Vektorindex zusammenspielt, wie reif die hybride Suche ist, was es bei Ihrem Volumen kostet und ob Sie es selbst betreiben können. Zur Pipeline drumherum siehe [lokales RAG aufbauen](/de/local-llms/local-rag).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -969,7 +969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '### Japan',
           'Auditierbare Datenwege sind in der KI-Governance ein verbreitetes Ziel, und ein Vektorspeicher passt dazu unbequem, weil Embeddings schwer zu prüfen sind: Man kann einen Index nicht lesen und sehen, was darin steht, wie man eine Tabelle liest. Die praktische Antwort ist, die Quelldokumente und ihre Kennungen neben den Vektoren zu halten, damit der Index rekonstruierbar und erklärbar bleibt — das unterstützen alle vier über Payload oder Metadaten. Schärfer ist die Löschung: Wer ein Löschrecht ausübt, braucht die Entfernung seiner Vektoren, nicht nur der Quellzeile. Prüfen Sie daher, ob Ihre Engine das Löschen über einen Metadatenfilter und nicht nur über die Vektor-ID unterstützt, bevor Sie darauf bauen.',
           '### China',
-          'Unter dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Übermittlung besteht das Compliance-Problem darin, einen aus Festland-Nutzerdokumenten gebildeten Index an einen ausländischen verwalteten Anbieter zu senden, nicht in der Vektordatenbank selbst. Je nach Branche und Datenart können die chinesischen Regeln zur grenzüberschreitenden Übermittlung verlangen, dass der Index auf inländischer Infrastruktur liegt; klären Sie das mit Rechtsberatung. Qdrant, Weaviate und Chroma sind hier alle im Selbstbetrieb praktikabel, da alle drei kostenlos auf eigener Hardware laufen; Pinecone hat dagegen keine selbst betriebene Variante, sodass Daten nur über die BYOC-Option der Enterprise-Stufe in Ihrer eigenen Umgebung bleiben — siehe [lokale LLMs in China betreiben](/de/local-llms/deepseek-local-china-data-privacy-2026) für das größere Bild der Datenresidenz.',
+          'Unter dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Übermittlung besteht das Compliance-Problem darin, einen aus Festland-Nutzerdokumenten gebildeten Index an einen ausländischen verwalteten Anbieter zu senden, nicht in der Vektordatenbank selbst. Je nach Branche und Datenart können die chinesischen Regeln zur grenzüberschreitenden Übermittlung verlangen, dass der Index auf inländischer Infrastruktur liegt; klären Sie das mit Rechtsberatung. Qdrant, Weaviate und Chroma sind hier alle im Selbstbetrieb praktikabel, da alle drei kostenlos auf eigener Hardware laufen; Pinecone hat dagegen keine selbst betriebene Variante, sodass Daten nur über die BYOC-Option der Enterprise-Stufe in Ihrer eigenen Umgebung bleiben — siehe [lokale LLMs in China betreiben](/de/local-llms/deepseek-local-china-data-privacy) für das größere Bild der Datenresidenz.',
         ],
         note: 'Betreiben Sie den Vektorspeicher in jedem Markt selbst, in dem die Quelldokumente Ihre Rechtsordnung nicht verlassen dürfen. Drei der vier laufen kostenlos auf eigener Hardware, Residenz ist hier also selten die teure Beschränkung.',
       },
@@ -1092,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Lokales RAG aufbauen](/de/local-llms/local-rag-2026) — die Abrufpipeline rund um die gewählte Engine',
+          '[Lokales RAG aufbauen](/de/local-llms/local-rag) — die Abrufpipeline rund um die gewählte Engine',
           '[Beste lokale RAG-Werkzeuge](/de/local-llms/best-local-rag-tools) — das Umfeld für Dokumentaufnahme und Chunking',
           '[Unternehmens-RAG mit lokalen LLMs](/de/local-llms/corporate-rag-local-llms) — der Beschaffungs- und Compliance-Kontext eines selbst betriebenen Index',
           '[Bestes LLM-API-Gateway](/de/local-llms/best-llm-api-gateway) — die Embedding- und Completion-Aufrufe Ihrer Pipeline steuern',
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatIsVectorDb: {
         id: 'what-is-vector-db',
         title: 'Qué es realmente una base de datos vectorial',
-        content: '**Una base de datos vectorial almacena los embeddings numéricos de alta dimensión que produce un modelo de embeddings y responde consultas de vecinos más cercanos sobre ellos, que es el paso de recuperación en el centro de cualquier pipeline RAG.** Usted le entrega un vector de consulta y le devuelve los vectores almacenados más próximos, normalmente con el texto original y los metadatos adjuntos.\n\nLas bases de datos convencionales pueden hacerlo técnicamente y se hunden al intentarlo a escala, porque la búsqueda exacta de vecinos más cercanos sobre millones de vectores de alta dimensión es cara. Estos motores usan índices aproximados —HNSW en los cuatro casos— que cambian un poco de exhaustividad por una aceleración enorme. Ese intercambio es toda la razón de ser de la categoría.\n\nLa consecuencia práctica es que las diferencias interesantes entre los cuatro no son «¿encuentra vectores similares?»: todos pueden. Son cómo de bien se combina el filtrado por metadatos con el índice vectorial, cómo de madura es la búsqueda híbrida, qué cuesta a su volumen y si puede ejecutarlo usted. Para el pipeline que rodea a todo esto, véase [construir RAG local](/es/local-llms/local-rag-2026).',
+        content: '**Una base de datos vectorial almacena los embeddings numéricos de alta dimensión que produce un modelo de embeddings y responde consultas de vecinos más cercanos sobre ellos, que es el paso de recuperación en el centro de cualquier pipeline RAG.** Usted le entrega un vector de consulta y le devuelve los vectores almacenados más próximos, normalmente con el texto original y los metadatos adjuntos.\n\nLas bases de datos convencionales pueden hacerlo técnicamente y se hunden al intentarlo a escala, porque la búsqueda exacta de vecinos más cercanos sobre millones de vectores de alta dimensión es cara. Estos motores usan índices aproximados —HNSW en los cuatro casos— que cambian un poco de exhaustividad por una aceleración enorme. Ese intercambio es toda la razón de ser de la categoría.\n\nLa consecuencia práctica es que las diferencias interesantes entre los cuatro no son «¿encuentra vectores similares?»: todos pueden. Son cómo de bien se combina el filtrado por metadatos con el índice vectorial, cómo de madura es la búsqueda híbrida, qué cuesta a su volumen y si puede ejecutarlo usted. Para el pipeline que rodea a todo esto, véase [construir RAG local](/es/local-llms/local-rag).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1565,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '### Japón',
           'Las rutas de datos auditables son un objetivo habitual en la gobernanza de IA, y un almacén vectorial encaja mal en eso porque los embeddings son difíciles de inspeccionar: no puede leer un índice y ver qué contiene como lee una tabla. La respuesta práctica es mantener los documentos de origen y sus identificadores junto a los vectores para que el índice sea reconstruible y explicable, algo que los cuatro admiten mediante carga útil o metadatos. El punto más delicado es el borrado: quien ejerce un derecho de supresión necesita que se eliminen sus vectores, no solo la fila de origen, así que verifique que su motor admite el borrado por filtro de metadatos y no únicamente por identificador de vector antes de construir sobre él.',
           '### China',
-          'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencias transfronterizas, el problema de cumplimiento es enviar a un proveedor gestionado extranjero un índice construido con documentos de usuarios del continente, no la base de datos vectorial en sí. Según el sector y los datos implicados, las normas chinas sobre transferencias transfronterizas pueden exigir que el índice resida en infraestructura nacional; confírmelo con asesoría jurídica. Qdrant, Weaviate y Chroma autoalojados son viables aquí, ya que los tres son gratuitos de ejecutar en hardware propio, y Pinecone no tiene versión autoalojada, así que los datos permanecen en su propio entorno solo con su opción BYOC de Enterprise — véase [ejecutar LLM locales en China](/es/local-llms/deepseek-local-china-data-privacy-2026) para el panorama más amplio de residencia de datos.',
+          'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencias transfronterizas, el problema de cumplimiento es enviar a un proveedor gestionado extranjero un índice construido con documentos de usuarios del continente, no la base de datos vectorial en sí. Según el sector y los datos implicados, las normas chinas sobre transferencias transfronterizas pueden exigir que el índice resida en infraestructura nacional; confírmelo con asesoría jurídica. Qdrant, Weaviate y Chroma autoalojados son viables aquí, ya que los tres son gratuitos de ejecutar en hardware propio, y Pinecone no tiene versión autoalojada, así que los datos permanecen en su propio entorno solo con su opción BYOC de Enterprise — véase [ejecutar LLM locales en China](/es/local-llms/deepseek-local-china-data-privacy) para el panorama más amplio de residencia de datos.',
         ],
         note: 'Autoaloje el almacén vectorial en cualquier mercado donde los documentos de origen no puedan salir de su jurisdicción. Tres de los cuatro son gratuitos de ejecutar en hardware propio, así que la residencia rara vez es aquí la restricción cara.',
       },
@@ -1680,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Construir RAG local](/es/local-llms/local-rag-2026) — el pipeline de recuperación que rodea al motor que elija',
+          '[Construir RAG local](/es/local-llms/local-rag) — el pipeline de recuperación que rodea al motor que elija',
           '[Mejores herramientas de RAG local](/es/local-llms/best-local-rag-tools) — el utillaje para ingesta y troceado de documentos',
           '[RAG corporativo con LLM locales](/es/local-llms/corporate-rag-local-llms) — el contexto de compras y cumplimiento tras un índice autoalojado',
           '[Mejor gateway de API para LLM](/es/local-llms/best-llm-api-gateway) — enrutar las llamadas de embeddings y completado que hace su pipeline',
@@ -1880,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatIsVectorDb: {
         id: 'what-is-vector-db',
         title: 'Ce qu est reellement une base vectorielle',
-        content: '**Une base de donnees vectorielle stocke les plongements numeriques en haute dimension produits par un modele d embeddings et repond a des requetes de plus proches voisins, ce qui constitue l etape de recuperation au coeur de toute chaine RAG.** Vous lui transmettez un vecteur de requete et elle renvoie les vecteurs stockes les plus proches, generalement accompagnes du texte d origine et des metadonnees.\n\nLes bases classiques peuvent techniquement le faire et s effondrent a l echelle, car la recherche exacte des plus proches voisins sur des millions de vecteurs en haute dimension coute cher. Ces moteurs utilisent des index approximatifs — HNSW dans les quatre cas — qui echangent un peu de rappel contre une acceleration considerable. Cet echange est toute la raison d etre de la categorie.\n\nLa consequence pratique est que les differences interessantes entre ces quatre ne portent pas sur « sait-il trouver des vecteurs similaires » : tous le savent. Elles portent sur la facon dont le filtrage par metadonnees se combine a l index vectoriel, sur la maturite de la recherche hybride, sur le cout a votre volume et sur la possibilite de l exploiter vous-meme. Pour la chaine qui entoure tout cela, voyez [construire un RAG local](/fr/local-llms/local-rag-2026).',
+        content: '**Une base de donnees vectorielle stocke les plongements numeriques en haute dimension produits par un modele d embeddings et repond a des requetes de plus proches voisins, ce qui constitue l etape de recuperation au coeur de toute chaine RAG.** Vous lui transmettez un vecteur de requete et elle renvoie les vecteurs stockes les plus proches, generalement accompagnes du texte d origine et des metadonnees.\n\nLes bases classiques peuvent techniquement le faire et s effondrent a l echelle, car la recherche exacte des plus proches voisins sur des millions de vecteurs en haute dimension coute cher. Ces moteurs utilisent des index approximatifs — HNSW dans les quatre cas — qui echangent un peu de rappel contre une acceleration considerable. Cet echange est toute la raison d etre de la categorie.\n\nLa consequence pratique est que les differences interessantes entre ces quatre ne portent pas sur « sait-il trouver des vecteurs similaires » : tous le savent. Elles portent sur la facon dont le filtrage par metadonnees se combine a l index vectoriel, sur la maturite de la recherche hybride, sur le cout a votre volume et sur la possibilite de l exploiter vous-meme. Pour la chaine qui entoure tout cela, voyez [construire un RAG local](/fr/local-llms/local-rag).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2153,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '### Japon',
           'Des chemins de données auditables sont un objectif courant de la gouvernance de l\'IA, et un magasin vectoriel s y prete mal, car les plongements sont difficiles a inspecter : on ne lit pas un index pour voir ce qu il contient comme on lit une table. La reponse pratique consiste a conserver les documents sources et leurs identifiants a cote des vecteurs, afin que l index reste reconstructible et explicable, ce que les quatre permettent via la charge utile ou les metadonnees. Le point le plus delicat est l effacement : une personne exercant un droit a la suppression a besoin que ses vecteurs soient retires, et pas seulement la ligne source. Verifiez donc que votre moteur prend en charge la suppression par filtre de metadonnees et non uniquement par identifiant de vecteur avant de construire dessus.',
           '### Chine',
-          'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC sur les transferts transfrontaliers, le probleme de conformite est d envoyer a un fournisseur gere etranger un index construit a partir de documents d utilisateurs de Chine continentale, et non la base vectorielle en elle-meme. Selon le secteur et les données concernées, les règles chinoises sur les transferts transfrontaliers peuvent exiger que l\'index réside sur une infrastructure nationale ; confirmez-le avec un conseil juridique. Qdrant, Weaviate et Chroma auto-heberges conviennent tous ici, puisque les trois sont gratuits a executer sur votre propre materiel, et Pinecone n\'a pas de version auto-hébergée, si bien que les données ne restent dans votre propre environnement que via son option BYOC d\'Enterprise — voyez [executer des LLM locaux en Chine](/fr/local-llms/deepseek-local-china-data-privacy-2026) pour le tableau plus large de la residence des donnees.',
+          'Sous la loi sur la securite des donnees (数据安全法) et les regles de la CAC sur les transferts transfrontaliers, le probleme de conformite est d envoyer a un fournisseur gere etranger un index construit a partir de documents d utilisateurs de Chine continentale, et non la base vectorielle en elle-meme. Selon le secteur et les données concernées, les règles chinoises sur les transferts transfrontaliers peuvent exiger que l\'index réside sur une infrastructure nationale ; confirmez-le avec un conseil juridique. Qdrant, Weaviate et Chroma auto-heberges conviennent tous ici, puisque les trois sont gratuits a executer sur votre propre materiel, et Pinecone n\'a pas de version auto-hébergée, si bien que les données ne restent dans votre propre environnement que via son option BYOC d\'Enterprise — voyez [executer des LLM locaux en Chine](/fr/local-llms/deepseek-local-china-data-privacy) pour le tableau plus large de la residence des donnees.',
         ],
         note: 'Auto-hebergez le magasin vectoriel sur tout marche ou les documents sources ne peuvent pas quitter votre juridiction. Trois des quatre sont gratuits a executer sur votre propre materiel : la residence est donc rarement ici la contrainte couteuse.',
       },
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complementaires',
         items: [
-          '[Construire un RAG local](/fr/local-llms/local-rag-2026) — la chaine de recuperation qui entoure le moteur que vous choisirez',
+          '[Construire un RAG local](/fr/local-llms/local-rag) — la chaine de recuperation qui entoure le moteur que vous choisirez',
           '[Meilleurs outils de RAG local](/fr/local-llms/best-local-rag-tools) — l outillage d ingestion et de decoupage des documents',
           '[RAG d entreprise avec des LLM locaux](/fr/local-llms/corporate-rag-local-llms) — le contexte achats et conformite derriere un index auto-heberge',
           '[Meilleure passerelle d API LLM](/fr/local-llms/best-llm-api-gateway) — router les appels d embeddings et de completion de votre chaine',
@@ -2468,7 +2468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatIsVectorDb: {
         id: 'what-is-vector-db',
         title: 'O que é de fato um banco vetorial',
-        content: '**Um banco de dados vetorial armazena os embeddings numéricos de alta dimensão que um modelo de embeddings produz e responde consultas de vizinhos mais próximos sobre eles, que é o passo de recuperação no centro de qualquer pipeline RAG.** Você entrega um vetor de consulta e ele devolve os vetores armazenados mais próximos, normalmente com o texto original e os metadados junto.\n\nBancos comuns tecnicamente conseguem fazer isso e desabam ao tentar em escala, porque busca exata de vizinhos mais próximos sobre milhões de vetores de alta dimensão é cara. Esses motores usam índices aproximados — HNSW nos quatro casos — que trocam um pouco de abrangência por uma aceleração enorme. Essa troca é a razão inteira de a categoria existir.\n\nA consequência prática é que as diferenças interessantes entre os quatro não são "consegue achar vetores semelhantes": todos conseguem. São o quanto a filtragem por metadados se combina com o índice vetorial, o quanto a busca híbrida está madura, o que custa no seu volume e se você pode operá-lo. Para o pipeline que envolve tudo isso, veja [construir RAG local](/pt/local-llms/local-rag-2026).',
+        content: '**Um banco de dados vetorial armazena os embeddings numéricos de alta dimensão que um modelo de embeddings produz e responde consultas de vizinhos mais próximos sobre eles, que é o passo de recuperação no centro de qualquer pipeline RAG.** Você entrega um vetor de consulta e ele devolve os vetores armazenados mais próximos, normalmente com o texto original e os metadados junto.\n\nBancos comuns tecnicamente conseguem fazer isso e desabam ao tentar em escala, porque busca exata de vizinhos mais próximos sobre milhões de vetores de alta dimensão é cara. Esses motores usam índices aproximados — HNSW nos quatro casos — que trocam um pouco de abrangência por uma aceleração enorme. Essa troca é a razão inteira de a categoria existir.\n\nA consequência prática é que as diferenças interessantes entre os quatro não são "consegue achar vetores semelhantes": todos conseguem. São o quanto a filtragem por metadados se combina com o índice vetorial, o quanto a busca híbrida está madura, o que custa no seu volume e se você pode operá-lo. Para o pipeline que envolve tudo isso, veja [construir RAG local](/pt/local-llms/local-rag).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2720,7 +2720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '### Japão',
           'Caminhos de dados auditáveis são um objetivo comum na governança de IA, e um repositório vetorial se encaixa mal nisso porque embeddings são difíceis de inspecionar: não dá para ler um índice e ver o que ele contém como se lê uma tabela. A resposta prática é manter os documentos de origem e seus identificadores ao lado dos vetores, para que o índice seja reconstruível e explicável, algo que os quatro suportam via payload ou metadados. O ponto mais delicado é a exclusão: quem exerce um direito de eliminação precisa que seus vetores sejam removidos, não apenas a linha de origem, então verifique se o seu motor suporta exclusão por filtro de metadados e não só por identificador de vetor antes de construir sobre ele.',
           '### China',
-          'Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC sobre transferências transfronteiriças, o problema de conformidade é enviar a um fornecedor gerenciado estrangeiro um índice construído a partir de documentos de usuários do continente, não o banco vetorial em si. Dependendo do setor e dos dados envolvidos, as regras chinesas sobre transferências transfronteiriças podem exigir que o índice fique em infraestrutura nacional; confirme com assessoria jurídica. Qdrant, Weaviate e Chroma auto-hospedados são todos viáveis aqui, já que os três são gratuitos para rodar em hardware próprio, e o Pinecone não tem versão auto-hospedada, então os dados ficam no seu próprio ambiente só com a opção BYOC do Enterprise — veja [executar LLMs locais na China](/pt/local-llms/deepseek-local-china-data-privacy-2026) para o quadro mais amplo de residência de dados.',
+          'Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC sobre transferências transfronteiriças, o problema de conformidade é enviar a um fornecedor gerenciado estrangeiro um índice construído a partir de documentos de usuários do continente, não o banco vetorial em si. Dependendo do setor e dos dados envolvidos, as regras chinesas sobre transferências transfronteiriças podem exigir que o índice fique em infraestrutura nacional; confirme com assessoria jurídica. Qdrant, Weaviate e Chroma auto-hospedados são todos viáveis aqui, já que os três são gratuitos para rodar em hardware próprio, e o Pinecone não tem versão auto-hospedada, então os dados ficam no seu próprio ambiente só com a opção BYOC do Enterprise — veja [executar LLMs locais na China](/pt/local-llms/deepseek-local-china-data-privacy) para o quadro mais amplo de residência de dados.',
         ],
         note: 'Auto-hospede o repositório vetorial em qualquer mercado em que os documentos de origem não possam sair da sua jurisdição. Três dos quatro são gratuitos para rodar em hardware próprio, então residência raramente é aqui a restrição cara.',
       },
@@ -2833,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Construir RAG local](/pt/local-llms/local-rag-2026) — o pipeline de recuperação que envolve o motor que você escolher',
+          '[Construir RAG local](/pt/local-llms/local-rag) — o pipeline de recuperação que envolve o motor que você escolher',
           '[Melhores ferramentas de RAG local](/pt/local-llms/best-local-rag-tools) — o ferramental para ingestão e fatiamento de documentos',
           '[RAG corporativo com LLMs locais](/pt/local-llms/corporate-rag-local-llms) — o contexto de compras e conformidade por trás de um índice auto-hospedado',
           '[Melhor gateway de API para LLM](/pt/local-llms/best-llm-api-gateway) — rotear as chamadas de embeddings e completude que seu pipeline faz',
@@ -3033,7 +3033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatIsVectorDb: {
         id: 'what-is-vector-db',
         title: 'ベクトルデータベースとは何か',
-        content: '**ベクトルデータベースは、埋め込みモデルが生成する高次元の数値ベクトルを保存し、それらに対する最近傍クエリに答えます。これがあらゆるRAGパイプラインの中心にある取得の工程です。** クエリベクトルを渡すと、最も近い保存済みベクトルが返り、通常は元のテキストとメタデータが付いてきます。\n\n通常のデータベースでも原理的には可能ですが、規模が大きくなると破綻します。数百万件の高次元ベクトルに対する厳密な最近傍探索は高くつくからです。これらのエンジンは近似インデックス——4製品ともHNSW——を使い、わずかな再現率と引き換えに非常に大きな高速化を得ます。このトレードオフこそ、この分野が存在する理由のすべてです。\n\n実務上の帰結として、4製品の興味深い違いは「似たベクトルを見つけられるか」ではありません。それはどれもできます。違いは、メタデータのフィルタリングがベクトルインデックスとどれだけうまく噛み合うか、ハイブリッド検索がどれだけ成熟しているか、あなたの規模でいくらかかるか、そして自分で運用できるかです。この周囲にあるパイプラインについては[ローカルRAGを構築する](/ja/local-llms/local-rag-2026)をご覧ください。',
+        content: '**ベクトルデータベースは、埋め込みモデルが生成する高次元の数値ベクトルを保存し、それらに対する最近傍クエリに答えます。これがあらゆるRAGパイプラインの中心にある取得の工程です。** クエリベクトルを渡すと、最も近い保存済みベクトルが返り、通常は元のテキストとメタデータが付いてきます。\n\n通常のデータベースでも原理的には可能ですが、規模が大きくなると破綻します。数百万件の高次元ベクトルに対する厳密な最近傍探索は高くつくからです。これらのエンジンは近似インデックス——4製品ともHNSW——を使い、わずかな再現率と引き換えに非常に大きな高速化を得ます。このトレードオフこそ、この分野が存在する理由のすべてです。\n\n実務上の帰結として、4製品の興味深い違いは「似たベクトルを見つけられるか」ではありません。それはどれもできます。違いは、メタデータのフィルタリングがベクトルインデックスとどれだけうまく噛み合うか、ハイブリッド検索がどれだけ成熟しているか、あなたの規模でいくらかかるか、そして自分で運用できるかです。この周囲にあるパイプラインについては[ローカルRAGを構築する](/ja/local-llms/local-rag)をご覧ください。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3306,7 +3306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '### 日本',
           '監査可能なデータ経路はAIガバナンスで広く目標とされていますが、ベクトルストアはそれと折り合いが悪い面があります。埋め込みは点検しにくく、テーブルを読むようにインデックスを読んで中身を確かめることができないからです。実務的な答えは、元文書とその識別子をベクトルの隣に保持し、インデックスを再構成でき説明できる状態に保つことで、4製品ともペイロードやメタデータで対応できます。より鋭い論点は削除です。削除の権利を行使する人には、元の行だけでなく該当するベクトルの除去が必要になります。構築の前に、ベクトルIDだけでなくメタデータのフィルタによる削除に対応しているかを確認してください。',
           '### 中国',
-          'データセキュリティ法（数据安全法）とCACの越境移転規則の下では、コンプライアンス上の問題はベクトルデータベース自体ではなく、本土の利用者文書から作られたインデックスを国外のマネージド事業者へ送ることにあります。業種や扱うデータによっては、中国の越境移転規則により、インデックスを国内インフラに置くことが求められる場合があります。専門家に確認してください。Qdrant、Weaviate、Chromaはいずれも自己ホストで実行可能で、3つとも自前のハードウェアなら無料で動きます。Pineconeには自己ホスト版がなく、データを自社環境に置けるのはEnterpriseのBYOCを使う場合です。データ所在地の全体像については[中国でローカルLLMを動かす](/ja/local-llms/deepseek-local-china-data-privacy-2026)をご覧ください。',
+          'データセキュリティ法（数据安全法）とCACの越境移転規則の下では、コンプライアンス上の問題はベクトルデータベース自体ではなく、本土の利用者文書から作られたインデックスを国外のマネージド事業者へ送ることにあります。業種や扱うデータによっては、中国の越境移転規則により、インデックスを国内インフラに置くことが求められる場合があります。専門家に確認してください。Qdrant、Weaviate、Chromaはいずれも自己ホストで実行可能で、3つとも自前のハードウェアなら無料で動きます。Pineconeには自己ホスト版がなく、データを自社環境に置けるのはEnterpriseのBYOCを使う場合です。データ所在地の全体像については[中国でローカルLLMを動かす](/ja/local-llms/deepseek-local-china-data-privacy)をご覧ください。',
         ],
         note: '元文書が管轄外に出せない市場では、ベクトルストアを自己ホストしてください。4つのうち3つは自前のハードウェアで無料で動くため、ここでは所在地が高くつく制約になることはまれです。',
       },
@@ -3421,7 +3421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[ローカルRAGを構築する](/ja/local-llms/local-rag-2026) — 選んだエンジンを取り巻く取得のパイプライン',
+          '[ローカルRAGを構築する](/ja/local-llms/local-rag) — 選んだエンジンを取り巻く取得のパイプライン',
           '[最適なローカルRAGツール](/ja/local-llms/best-local-rag-tools) — 文書の取り込みとチャンク分割まわりの道具立て',
           '[ローカルLLMによる企業RAG](/ja/local-llms/corporate-rag-local-llms) — 自己ホストのインデックスの背景にある調達とコンプライアンスの文脈',
           '[最適なLLM APIゲートウェイ](/ja/local-llms/best-llm-api-gateway) — パイプラインが行う埋め込みと生成の呼び出しの経路制御',
@@ -3621,7 +3621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatIsVectorDb: {
         id: 'what-is-vector-db',
         title: '向量数据库到底是什么',
-        content: '**向量数据库存储嵌入模型生成的高维数值向量，并对其回答最近邻查询，而这正是任何 RAG 流水线核心的检索环节。** 你交给它一个查询向量，它返回距离最近的已存向量，通常还附带原文与元数据。\n\n普通数据库技术上也能做，但一到规模就撑不住，因为对数百万条高维向量做精确最近邻搜索代价高昂。这些引擎使用近似索引——四者都是 HNSW——用一点召回率换取极大的提速。这个取舍就是这个品类存在的全部理由。\n\n实际后果是，这四者之间有意思的差别不是「能不能找到相似向量」——它们都能。差别在于元数据过滤与向量索引的配合程度、混合检索的成熟度、在你的量级上要花多少钱，以及你能否自己运行它。关于围绕它的整条流水线，见[构建本地 RAG](/zh/local-llms/local-rag-2026)。',
+        content: '**向量数据库存储嵌入模型生成的高维数值向量，并对其回答最近邻查询，而这正是任何 RAG 流水线核心的检索环节。** 你交给它一个查询向量，它返回距离最近的已存向量，通常还附带原文与元数据。\n\n普通数据库技术上也能做，但一到规模就撑不住，因为对数百万条高维向量做精确最近邻搜索代价高昂。这些引擎使用近似索引——四者都是 HNSW——用一点召回率换取极大的提速。这个取舍就是这个品类存在的全部理由。\n\n实际后果是，这四者之间有意思的差别不是「能不能找到相似向量」——它们都能。差别在于元数据过滤与向量索引的配合程度、混合检索的成熟度、在你的量级上要花多少钱，以及你能否自己运行它。关于围绕它的整条流水线，见[构建本地 RAG](/zh/local-llms/local-rag)。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3894,7 +3894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '### 日本',
           '可审计的数据路径是人工智能治理中常见的目标，而向量存储在这方面并不顺手，因为嵌入难以检视：你无法像读一张表那样读索引看里面有什么。务实的做法是把源文档及其标识符与向量并存，让索引可重建、可解释——这一点四者都能通过负载或元数据支持。更尖锐的问题是删除：行使删除权的个人需要其向量被移除，而不只是源数据行。因此在动工之前，请确认你的引擎支持按元数据过滤删除，而不仅仅是按向量 ID 删除。',
           '### 中国',
-          '在《数据安全法》与网信办的跨境传输规则之下，合规问题在于把由内地用户文档构建的索引发往境外托管厂商，而不在于向量数据库本身。视行业和所涉数据而定，中国关于跨境传输的规则可能要求索引保留在境内基础设施上；请向法律顾问确认。自托管的 Qdrant、Weaviate 与 Chroma 在这里都可行，因为三者在自有硬件上运行均为免费；而 Pinecone 没有自托管版本，只有使用 Enterprise 的 BYOC 选项才能让数据留在你自己的环境中——数据驻留的整体图景，见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy-2026)。',
+          '在《数据安全法》与网信办的跨境传输规则之下，合规问题在于把由内地用户文档构建的索引发往境外托管厂商，而不在于向量数据库本身。视行业和所涉数据而定，中国关于跨境传输的规则可能要求索引保留在境内基础设施上；请向法律顾问确认。自托管的 Qdrant、Weaviate 与 Chroma 在这里都可行，因为三者在自有硬件上运行均为免费；而 Pinecone 没有自托管版本，只有使用 Enterprise 的 BYOC 选项才能让数据留在你自己的环境中——数据驻留的整体图景，见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy)。',
         ],
         note: '在任何源文档不得离开司法辖区的市场，都请自托管向量存储。四者中有三者在自有硬件上免费运行，因此驻留在这里很少成为昂贵的约束。',
       },
@@ -4009,7 +4009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[构建本地 RAG](/zh/local-llms/local-rag-2026)——围绕你所选引擎的那条检索流水线',
+          '[构建本地 RAG](/zh/local-llms/local-rag)——围绕你所选引擎的那条检索流水线',
           '[最佳本地 RAG 工具](/zh/local-llms/best-local-rag-tools)——文档摄取与切分环节的配套工具',
           '[用本地 LLM 做企业 RAG](/zh/local-llms/corporate-rag-local-llms)——自托管索引背后的采购与合规背景',
           '[最佳 LLM API 网关](/zh/local-llms/best-llm-api-gateway)——为流水线发出的嵌入与生成调用做路由',
@@ -4209,7 +4209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatIsVectorDb: {
         id: 'what-is-vector-db',
         title: 'ما قاعدة البيانات المتجهية فعليًا',
-        content: '**تخزّن قاعدة البيانات المتجهية التضمينات الرقمية عالية الأبعاد التي ينتجها نموذج التضمين، وتجيب عن استعلامات أقرب الجيران عليها، وهي خطوة الاسترجاع التي تقع في قلب أي مسار استرجاع معزز بالتوليد.** تسلّمها متجه استعلام فتعيد إليك أقرب المتجهات المخزّنة، ومعها عادةً النص الأصلي والبيانات الوصفية.\n\nتستطيع قواعد البيانات العادية فعل ذلك من حيث المبدأ، لكنها تنهار عند التوسّع، لأن البحث الدقيق عن أقرب الجيران بين ملايين المتجهات عالية الأبعاد مكلف. وتستخدم هذه المحركات فهارس تقريبية — HNSW في الحالات الأربع — تقايض قليلًا من الاستدعاء بتسريع هائل. وهذه المقايضة هي كل سبب وجود هذه الفئة.\n\nوالنتيجة العملية أن الفروق المثيرة للاهتمام بين الأربعة ليست «هل يجد متجهات متشابهة» — فكلها تفعل. بل هي مدى انسجام التصفية بالبيانات الوصفية مع الفهرس المتجهي، ونضج البحث الهجين، والكلفة عند حجمك، وإمكانية تشغيله بنفسك. وللاطلاع على المسار المحيط بذلك كله، انظر [بناء استرجاع معزز محلي](/ar/local-llms/local-rag-2026).',
+        content: '**تخزّن قاعدة البيانات المتجهية التضمينات الرقمية عالية الأبعاد التي ينتجها نموذج التضمين، وتجيب عن استعلامات أقرب الجيران عليها، وهي خطوة الاسترجاع التي تقع في قلب أي مسار استرجاع معزز بالتوليد.** تسلّمها متجه استعلام فتعيد إليك أقرب المتجهات المخزّنة، ومعها عادةً النص الأصلي والبيانات الوصفية.\n\nتستطيع قواعد البيانات العادية فعل ذلك من حيث المبدأ، لكنها تنهار عند التوسّع، لأن البحث الدقيق عن أقرب الجيران بين ملايين المتجهات عالية الأبعاد مكلف. وتستخدم هذه المحركات فهارس تقريبية — HNSW في الحالات الأربع — تقايض قليلًا من الاستدعاء بتسريع هائل. وهذه المقايضة هي كل سبب وجود هذه الفئة.\n\nوالنتيجة العملية أن الفروق المثيرة للاهتمام بين الأربعة ليست «هل يجد متجهات متشابهة» — فكلها تفعل. بل هي مدى انسجام التصفية بالبيانات الوصفية مع الفهرس المتجهي، ونضج البحث الهجين، والكلفة عند حجمك، وإمكانية تشغيله بنفسك. وللاطلاع على المسار المحيط بذلك كله، انظر [بناء استرجاع معزز محلي](/ar/local-llms/local-rag).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -4461,7 +4461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '### اليابان',
           'مسارات البيانات القابلة للتدقيق هدف شائع في حوكمة الذكاء الاصطناعي، ومخزن المتجهات لا يلائم ذلك تمامًا لأن التضمينات صعبة الفحص: لا يمكنك قراءة فهرس ورؤية ما يحويه كما تقرأ جدولًا. والاستجابة العملية هي الاحتفاظ بمستندات المصدر ومعرّفاتها إلى جانب المتجهات ليبقى الفهرس قابلًا لإعادة البناء والتفسير، وهو ما تدعمه الأربعة عبر الحمولة أو البيانات الوصفية. أما المسألة الأدق فهي الحذف: فمن يمارس حق المحو يحتاج إلى إزالة متجهاته لا سطر المصدر وحده، لذا تحقّق من أن محركك يدعم الحذف عبر مرشّح البيانات الوصفية لا عبر معرّف المتجه فقط قبل أن تبني عليه.',
           '### الصين',
-          'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء الإلكتروني بشأن النقل عبر الحدود، تكمن مشكلة الامتثال في إرسال فهرس مبني من مستندات مستخدمي البر الرئيسي إلى مزوّد مُدار أجنبي، لا في قاعدة البيانات المتجهية نفسها. وبحسب القطاع والبيانات المعنية، قد تتطلب القواعد الصينية بشأن النقل عبر الحدود أن يبقى الفهرس على بنية تحتية محلية؛ تأكد من ذلك مع مستشار قانوني. وQdrant وWeaviate وChroma باستضافة ذاتية جميعها عملية هنا، إذ تعمل الثلاثة مجانًا على عتادك الخاص، أما Pinecone فلا توجد منه نسخة ذاتية الاستضافة، ولا تبقى البيانات في بيئتك إلا عبر خيار BYOC في طبقة Enterprise — انظر [تشغيل نماذج اللغة محليًا في الصين](/ar/local-llms/deepseek-local-china-data-privacy-2026) للصورة الأوسع عن مقر البيانات.',
+          'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء الإلكتروني بشأن النقل عبر الحدود، تكمن مشكلة الامتثال في إرسال فهرس مبني من مستندات مستخدمي البر الرئيسي إلى مزوّد مُدار أجنبي، لا في قاعدة البيانات المتجهية نفسها. وبحسب القطاع والبيانات المعنية، قد تتطلب القواعد الصينية بشأن النقل عبر الحدود أن يبقى الفهرس على بنية تحتية محلية؛ تأكد من ذلك مع مستشار قانوني. وQdrant وWeaviate وChroma باستضافة ذاتية جميعها عملية هنا، إذ تعمل الثلاثة مجانًا على عتادك الخاص، أما Pinecone فلا توجد منه نسخة ذاتية الاستضافة، ولا تبقى البيانات في بيئتك إلا عبر خيار BYOC في طبقة Enterprise — انظر [تشغيل نماذج اللغة محليًا في الصين](/ar/local-llms/deepseek-local-china-data-privacy) للصورة الأوسع عن مقر البيانات.',
         ],
         note: 'استضف مخزن المتجهات ذاتيًا في أي سوق لا يجوز فيه لمستندات المصدر مغادرة نطاقك القضائي. فثلاثة من الأربعة تعمل مجانًا على عتادك الخاص، ونادرًا ما يكون مقر البيانات هنا هو القيد المكلف.',
       },
@@ -4574,7 +4574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[بناء استرجاع معزز محلي](/ar/local-llms/local-rag-2026) — مسار الاسترجاع المحيط بالمحرك الذي تختاره',
+          '[بناء استرجاع معزز محلي](/ar/local-llms/local-rag) — مسار الاسترجاع المحيط بالمحرك الذي تختاره',
           '[أفضل أدوات الاسترجاع المعزز المحلي](/ar/local-llms/best-local-rag-tools) — أدوات استيعاب المستندات وتقطيعها',
           '[الاسترجاع المعزز في الشركات بنماذج محلية](/ar/local-llms/corporate-rag-local-llms) — سياق المشتريات والامتثال وراء فهرس مستضاف ذاتيًا',
           '[أفضل بوابة واجهات برمجية لنماذج اللغة](/ar/local-llms/best-llm-api-gateway) — توجيه نداءات التضمين والتوليد التي يجريها مسارك',
@@ -4774,7 +4774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whatIsVectorDb: {
         id: 'what-is-vector-db',
         title: '벡터 데이터베이스란 무엇인가',
-        content: '**벡터 데이터베이스는 임베딩 모델이 만들어내는 고차원 수치 임베딩을 저장하고 그에 대한 최근접 이웃 질의에 답합니다. 이것이 모든 RAG 파이프라인의 중심에 있는 검색 단계입니다.** 질의 벡터를 건네면 가장 가까운 저장 벡터들이 돌아오며, 보통 원문과 메타데이터가 함께 붙어 옵니다.\n\n일반 데이터베이스도 원리상 가능하지만 규모가 커지면 무너집니다. 수백만 개의 고차원 벡터에 대한 정확한 최근접 이웃 탐색은 비싸기 때문입니다. 이 엔진들은 근사 인덱스 — 넷 다 HNSW — 를 써서 약간의 재현율과 아주 큰 속도를 맞바꿉니다. 이 맞교환이 이 분야가 존재하는 이유 전부입니다.\n\n실무적 귀결은, 넷 사이의 흥미로운 차이가 "비슷한 벡터를 찾을 수 있는가"가 아니라는 점입니다. 그건 넷 다 합니다. 차이는 메타데이터 필터링이 벡터 인덱스와 얼마나 잘 맞물리는지, 하이브리드 검색이 얼마나 성숙했는지, 당신의 규모에서 얼마가 드는지, 그리고 직접 운영할 수 있는지입니다. 이를 둘러싼 파이프라인은 [로컬 RAG 구축하기](/ko/local-llms/local-rag-2026)를 보세요.',
+        content: '**벡터 데이터베이스는 임베딩 모델이 만들어내는 고차원 수치 임베딩을 저장하고 그에 대한 최근접 이웃 질의에 답합니다. 이것이 모든 RAG 파이프라인의 중심에 있는 검색 단계입니다.** 질의 벡터를 건네면 가장 가까운 저장 벡터들이 돌아오며, 보통 원문과 메타데이터가 함께 붙어 옵니다.\n\n일반 데이터베이스도 원리상 가능하지만 규모가 커지면 무너집니다. 수백만 개의 고차원 벡터에 대한 정확한 최근접 이웃 탐색은 비싸기 때문입니다. 이 엔진들은 근사 인덱스 — 넷 다 HNSW — 를 써서 약간의 재현율과 아주 큰 속도를 맞바꿉니다. 이 맞교환이 이 분야가 존재하는 이유 전부입니다.\n\n실무적 귀결은, 넷 사이의 흥미로운 차이가 "비슷한 벡터를 찾을 수 있는가"가 아니라는 점입니다. 그건 넷 다 합니다. 차이는 메타데이터 필터링이 벡터 인덱스와 얼마나 잘 맞물리는지, 하이브리드 검색이 얼마나 성숙했는지, 당신의 규모에서 얼마가 드는지, 그리고 직접 운영할 수 있는지입니다. 이를 둘러싼 파이프라인은 [로컬 RAG 구축하기](/ko/local-llms/local-rag)를 보세요.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -5026,7 +5026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '### 일본',
           '감사 가능한 데이터 경로는 AI 거버넌스에서 흔한 목표인데, 벡터 저장소는 그와 잘 맞지 않는 면이 있습니다. 임베딩은 들여다보기 어렵고, 표를 읽듯 인덱스를 읽어 무엇이 들었는지 확인할 수 없기 때문입니다. 실무적인 대응은 원본 문서와 그 식별자를 벡터 옆에 함께 보관해 인덱스를 재구성 가능하고 설명 가능한 상태로 두는 것이며, 넷 다 페이로드나 메타데이터로 지원합니다. 더 날카로운 쟁점은 삭제입니다. 삭제권을 행사하는 사람에게는 원본 행뿐 아니라 해당 벡터의 제거가 필요하므로, 구축 전에 벡터 ID뿐 아니라 메타데이터 필터로도 삭제가 되는지 확인하세요.',
           '### 중국',
-          '데이터보안법(数据安全法)과 국가인터넷정보판공실의 국경 간 이전 규정 아래에서 컴플라이언스 문제는 벡터 데이터베이스 자체가 아니라, 본토 사용자 문서로 구축한 인덱스를 해외 매니지드 사업자에게 보내는 데 있습니다. 업종과 관련 데이터에 따라 중국의 국경 간 이전 규정이 인덱스를 국내 인프라에 둘 것을 요구할 수 있으므로 법률 전문가와 확인하세요. 자체 호스팅 Qdrant, Weaviate, Chroma 모두 여기서 실행 가능한데 셋 다 자체 하드웨어에서 무료로 돌아가기 때문이며, Pinecone은 자체 호스팅 버전이 없어, Enterprise의 BYOC 옵션을 쓸 때만 데이터가 자체 환경에 남습니다. 데이터 소재지의 큰 그림은 [중국에서 로컬 LLM 실행하기](/ko/local-llms/deepseek-local-china-data-privacy-2026)를 보세요.',
+          '데이터보안법(数据安全法)과 국가인터넷정보판공실의 국경 간 이전 규정 아래에서 컴플라이언스 문제는 벡터 데이터베이스 자체가 아니라, 본토 사용자 문서로 구축한 인덱스를 해외 매니지드 사업자에게 보내는 데 있습니다. 업종과 관련 데이터에 따라 중국의 국경 간 이전 규정이 인덱스를 국내 인프라에 둘 것을 요구할 수 있으므로 법률 전문가와 확인하세요. 자체 호스팅 Qdrant, Weaviate, Chroma 모두 여기서 실행 가능한데 셋 다 자체 하드웨어에서 무료로 돌아가기 때문이며, Pinecone은 자체 호스팅 버전이 없어, Enterprise의 BYOC 옵션을 쓸 때만 데이터가 자체 환경에 남습니다. 데이터 소재지의 큰 그림은 [중국에서 로컬 LLM 실행하기](/ko/local-llms/deepseek-local-china-data-privacy)를 보세요.',
         ],
         note: '원본 문서가 관할권을 벗어날 수 없는 시장이라면 어디서든 벡터 저장소를 자체 호스팅하세요. 넷 중 셋은 자체 하드웨어에서 무료로 돌아가므로, 여기서 소재지가 값비싼 제약이 되는 일은 드뭅니다.',
       },
@@ -5139,7 +5139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '함께 읽기',
         items: [
-          '[로컬 RAG 구축하기](/ko/local-llms/local-rag-2026) — 어떤 엔진을 고르든 그것을 둘러싼 검색 파이프라인',
+          '[로컬 RAG 구축하기](/ko/local-llms/local-rag) — 어떤 엔진을 고르든 그것을 둘러싼 검색 파이프라인',
           '[최고의 로컬 RAG 도구](/ko/local-llms/best-local-rag-tools) — 문서 수집과 청킹을 위한 도구들',
           '[로컬 LLM으로 하는 기업 RAG](/ko/local-llms/corporate-rag-local-llms) — 자체 호스팅 인덱스 뒤에 있는 구매와 컴플라이언스 맥락',
           '[최고의 LLM API 게이트웨이](/ko/local-llms/best-llm-api-gateway) — 파이프라인이 보내는 임베딩·생성 호출의 라우팅',

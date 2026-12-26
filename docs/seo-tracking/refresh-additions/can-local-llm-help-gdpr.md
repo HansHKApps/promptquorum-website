@@ -34,7 +34,7 @@
 - **Model origin:** the EDPB expects deployers to assess that a model was not built by unlawfully processing personal data ([Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)).
 - No. GDPR applies whenever you process personal data, with or without AI. A local LLM can remove the third-country transfer for inference. Lawful basis, records, data minimisation, security and data subject rights remain.
 - Which local model should I start with for GDPR-sensitive work?
-- Qwen3 14B via Ollama is a practical first choice on a 12 GB graphics card: a 9.3 GB download under Apache 2.0. With 8 GB, try Qwen3 8B. The model does not decide compliance; your processing does. Setup steps are in the <a href="/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:
+- Qwen3 14B via Ollama is a practical first choice on a 12 GB graphics card: a 9.3 GB download under Apache 2.0. With 8 GB, try Qwen3 8B. The model does not decide compliance; your processing does. Setup steps are in the <a href="/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:
 - Can I use Ollama in a company that has to follow GDPR?
 - Yes, if you configure it. Ollama states that it does not see prompts or data when you run models locally. Turn off cloud features, note the Ollama and model versions in your records, manage app updates (the macOS and Windows apps download them automatically) and restrict network access.
 - Is a local LLM enough for processing medical or legal data?
@@ -45,10 +45,10 @@
 - No API is compliant by itself. With a cloud API you need a processor contract (Article 28), a transfer basis if data leaves the EU, and suitable retention settings. The self-hosted route is an API on your own server: Ollama offers an OpenAI-compatible endpoint.
 - Does the EU AI Act change anything if the model runs locally?
 - Local hosting does not change the risk class. An AI system used for hiring or staff evaluation can be high-risk under Annex III. Regulation (EU) 2026/1744 moved those obligations to 2 December 2027.
-- [Qwen GDPR setup guide](/local-llms/qwen-local-gdpr-setup-guide-2026)
+- [Qwen GDPR setup guide](/local-llms/qwen-local-gdpr-setup-guide)
 - [Is Qwen GDPR compliant?](/prompt-bites/is-qwen-gdpr-compliant)
 - [Is DeepSeek GDPR safe?](/prompt-bites/is-deepseek-gdpr-safe)
-- [GDPR risk comparison for LLMs](/local-llms/gdpr-llm-risk-comparison-2026)
+- [GDPR risk comparison for LLMs](/local-llms/gdpr-llm-risk-comparison)
 - [GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [EDPB Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)
 - [Ollama FAQ](https://docs.ollama.com/faq)
@@ -100,7 +100,7 @@
 - Habe ich mit einem lokalen LLM keine DSGVO-Pflichten mehr?
 - Doch. Die DSGVO gilt immer, wenn personenbezogene Daten verarbeitet werden, mit oder ohne KI. Ein lokales LLM kann den Drittlandtransfer bei der Inferenz vermeiden. Rechtsgrundlage, Verzeichnis, Datenminimierung, Sicherheit und Betroffenenrechte bleiben.
 - Mit welchem lokalen Modell sollte ich bei sensiblen Daten beginnen?
-- Qwen3 14B über Ollama ist auf einer 12-GB-Grafikkarte ein praktischer Einstieg: 9,3 GB Download, Apache 2.0. Bei 8 GB eignet sich Qwen3 8B. Über die Konformität entscheidet nicht das Modell, sondern Ihre Verarbeitung. Schritte im <a href="/de/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-
+- Qwen3 14B über Ollama ist auf einer 12-GB-Grafikkarte ein praktischer Einstieg: 9,3 GB Download, Apache 2.0. Bei 8 GB eignet sich Qwen3 8B. Über die Konformität entscheidet nicht das Modell, sondern Ihre Verarbeitung. Schritte im <a href="/de/local-llms/qwen-local-gdpr-setup-guide" class="text-
 - Kann ich Ollama in einem DSGVO-pflichtigen Unternehmen einsetzen?
 - Ja, mit passender Konfiguration. Ollama gibt an, bei lokaler Ausführung weder Prompts noch Daten zu sehen. Schalten Sie Cloud-Funktionen ab, dokumentieren Sie Ollama- und Modellversionen, steuern Sie Updates (die Apps für macOS und Windows laden sie automatisch) und beschränken Sie den Netzzugriff.
 - Reicht ein lokales LLM für medizinische oder juristische Daten?
@@ -112,10 +112,10 @@
 - Ändert die EU-KI-Verordnung etwas, wenn das Modell lokal läuft?
 - Lokales Hosting ändert die Risikoklasse nicht. KI zur Einstellung oder Bewertung von Beschäftigten kann nach Anhang III hochriskant sein. Die Verordnung (EU) 2026/1744 hat diese Pflichten auf den 2. Dezember 2027 verschoben.
 - Weiterführende Anleitungen
-- [Qwen-DSGVO-Einrichtungsleitfaden](/de/local-llms/qwen-local-gdpr-setup-guide-2026)
+- [Qwen-DSGVO-Einrichtungsleitfaden](/de/local-llms/qwen-local-gdpr-setup-guide)
 - [Ist Qwen DSGVO-konform?](/de/prompt-bites/is-qwen-gdpr-compliant)
 - [Ist DeepSeek DSGVO-sicher?](/de/prompt-bites/is-deepseek-gdpr-safe)
-- [DSGVO-Risikovergleich für LLMs](/de/local-llms/gdpr-llm-risk-comparison-2026)
+- [DSGVO-Risikovergleich für LLMs](/de/local-llms/gdpr-llm-risk-comparison)
 - [GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [EDPB Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)
 - [Ollama FAQ](https://docs.ollama.com/faq)
@@ -168,7 +168,7 @@
 - Un LLM local supprime-t-il toutes mes obligations RGPD ?
 - Non. Le RGPD s\'applique dès que vous traitez des données personnelles, avec ou sans IA. Un LLM local peut éviter le transfert hors UE pour l\'inférence. Base légale, registre, minimisation, sécurité et droits des personnes demeurent.
 - Par quel modèle local commencer pour des données sensibles ?
-- Qwen3 14B via Ollama est un premier choix pratique sur une carte de 12 Go : 9,3 Go à télécharger, licence Apache 2.0. Avec 8 Go, essayez Qwen3 8B. La conformité dépend de votre traitement, pas du modèle. Les étapes sont dans le <a href="/fr/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-pr
+- Qwen3 14B via Ollama est un premier choix pratique sur une carte de 12 Go : 9,3 Go à télécharger, licence Apache 2.0. Avec 8 Go, essayez Qwen3 8B. La conformité dépend de votre traitement, pas du modèle. Les étapes sont dans le <a href="/fr/local-llms/qwen-local-gdpr-setup-guide" class="text-pr
 - Puis-je utiliser Ollama dans une entreprise soumise au RGPD ?
 - Oui, avec la bonne configuration. Ollama indique ne voir ni les prompts ni les données quand les modèles tournent en local. Désactivez les fonctions cloud, notez les versions d\'Ollama et des modèles, maîtrisez les mises à jour (les applications macOS et Windows les téléchargent automatiquement) et 
 - Un LLM local suffit-il pour des données médicales ou juridiques ?
@@ -179,10 +179,10 @@
 - Aucune API n\'est conforme à elle seule. Avec une API cloud, il faut un contrat de sous-traitance (article 28), une base de transfert si les données quittent l\'UE et des réglages de conservation adaptés. L\'option auto-hébergée est une API sur votre serveur : Ollama propose un point d\'accès compat
 - Le règlement européen sur l\'IA change-t-il quelque chose en local ?
 - L\'hébergement local ne change pas la classe de risque. Une IA utilisée pour recruter ou évaluer des salariés peut être à haut risque selon l\'annexe III. Le règlement (UE) 2026/1744 a reporté ces obligations au 2 décembre 2027.
-- [Guide de configuration RGPD pour Qwen](/fr/local-llms/qwen-local-gdpr-setup-guide-2026)
+- [Guide de configuration RGPD pour Qwen](/fr/local-llms/qwen-local-gdpr-setup-guide)
 - [Qwen est-il conforme au RGPD ?](/fr/prompt-bites/is-qwen-gdpr-compliant)
 - [DeepSeek est-il sûr au regard du RGPD ?](/fr/prompt-bites/is-deepseek-gdpr-safe)
-- [Comparatif des risques RGPD des LLM](/fr/local-llms/gdpr-llm-risk-comparison-2026)
+- [Comparatif des risques RGPD des LLM](/fr/local-llms/gdpr-llm-risk-comparison)
 - [GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [EDPB Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)
 - [Ollama FAQ](https://docs.ollama.com/faq)
@@ -226,7 +226,7 @@
 - ローカルLLMを使えばGDPRの義務はなくなりますか？
 - いいえ。AIの有無にかかわらず、個人データを処理すればGDPRが適用されます。ローカルLLMは推論時の第三国移転を避けられますが、適法な根拠、記録、データ最小化、安全管理、本人の権利は残ります。
 - 機微なデータを扱うなら、どのモデルから始めるべきですか？
-- 12 GBのカードならOllamaのQwen3 14Bが現実的です。ダウンロードは9.3 GB、Apache 2.0です。8 GBならQwen3 8Bを試してください。準拠を左右するのはモデルではなく処理方法です。手順は<a href="/ja/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen GDPR設定ガイド</a>をご覧ください。
+- 12 GBのカードならOllamaのQwen3 14Bが現実的です。ダウンロードは9.3 GB、Apache 2.0です。8 GBならQwen3 8Bを試してください。準拠を左右するのはモデルではなく処理方法です。手順は<a href="/ja/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen GDPR設定ガイド</a>をご覧ください。
 - GDPRが適用される企業でOllamaを使えますか？
 - 設定すれば使えます。Ollamaは、ローカル実行時にはプロンプトやデータを見ないと説明しています。クラウド機能を無効にし、Ollamaとモデルのバージョンを記録し、更新を管理し（macOS版とWindows版は自動でダウンロードします）、ネットワークアクセスを制限してください。
 - 医療や法務のデータにはローカルLLMで十分ですか？
@@ -236,10 +236,10 @@
 - APIそれ自体で準拠になるものはありません。クラウドAPIでは、処理者との契約（第28条）、EU外に出る場合の移転根拠、適切な保存設定が必要です。自社ホストなら自社サーバー上のAPIになり、OllamaはOpenAI互換のエンドポイントを提供します。
 - モデルがローカルで動けばEU AI法の扱いは変わりますか？
 - ローカル運用でもリスク区分は変わりません。採用や人事評価に使うAIは附属書IIIの高リスクに当たる場合があります。規則(EU) 2026/1744により、その義務の適用は2027年12月2日に延期されました。
-- [Qwen GDPR設定ガイド](/ja/local-llms/qwen-local-gdpr-setup-guide-2026)
+- [Qwen GDPR設定ガイド](/ja/local-llms/qwen-local-gdpr-setup-guide)
 - [QwenはGDPRに準拠していますか？](/ja/prompt-bites/is-qwen-gdpr-compliant)
 - [DeepSeekはGDPR上安全ですか？](/ja/prompt-bites/is-deepseek-gdpr-safe)
-- [LLMのGDPRリスク比較](/ja/local-llms/gdpr-llm-risk-comparison-2026)
+- [LLMのGDPRリスク比較](/ja/local-llms/gdpr-llm-risk-comparison)
 - [GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [EDPB Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)
 - [Ollama FAQ](https://docs.ollama.com/faq)
@@ -280,16 +280,16 @@
 - **数据主体权利与告知：**告知处理情况，并能答复查阅和删除请求。
 - **模型来源：**EDPB要求部署方评估模型是否并非通过非法处理个人数据开发（[第28/2024号意见](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)）。
 - 不是。只要处理个人数据，无论是否使用AI，GDPR都适用。本地LLM可避免推理环节的第三国传输，但合法依据、记录、数据最小化、安全和数据主体权利依旧存在。
-- 12 GB显卡上通过Ollama运行Qwen3 14B是务实的起点：下载9.3 GB，Apache 2.0许可。8 GB可试Qwen3 8B。是否合规取决于您的处理方式，而非模型。步骤见<a href="/zh/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen GDPR配置指南</a>。
+- 12 GB显卡上通过Ollama运行Qwen3 14B是务实的起点：下载9.3 GB，Apache 2.0许可。8 GB可试Qwen3 8B。是否合规取决于您的处理方式，而非模型。步骤见<a href="/zh/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen GDPR配置指南</a>。
 - 配置得当即可。Ollama表示，在本地运行时不会看到提示词或数据。请关闭云功能，记录Ollama和模型版本，管理应用更新（macOS和Windows版会自动下载更新），并限制网络访问。
 - 不够。它可以避免传输，但健康数据除第6条依据外还需第9条例外，职业保密义务可能适用，并且常常需要数据保护影响评估。
 - 有可能。EDPB认为，除非模型已匿名化，开发阶段的非法处理可能影响后续使用的合法性。请阅读模型卡和技术报告，记录您的评估，不要认为开放许可证就解决了问题。PromptQuorum未审计过任何模型的训练数据。
 - 没有哪个API本身就合规。使用云API需要处理者合同（第28条）、数据离开欧盟时的传输依据以及合适的保存设置。自托管则是在自己服务器上提供API：Ollama提供兼容OpenAI的接口。
 - 本地部署不改变风险类别。用于招聘或员工评估的AI系统可能属于附件三的高风险系统。(EU) 2026/1744号条例将这些义务推迟至2027年12月2日。
-- [Qwen GDPR配置指南](/zh/local-llms/qwen-local-gdpr-setup-guide-2026)
+- [Qwen GDPR配置指南](/zh/local-llms/qwen-local-gdpr-setup-guide)
 - [Qwen符合GDPR吗？](/zh/prompt-bites/is-qwen-gdpr-compliant)
 - [DeepSeek符合GDPR吗？](/zh/prompt-bites/is-deepseek-gdpr-safe)
-- [LLM的GDPR风险比较](/zh/local-llms/gdpr-llm-risk-comparison-2026)
+- [LLM的GDPR风险比较](/zh/local-llms/gdpr-llm-risk-comparison)
 - [GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [EDPB Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)
 - [Ollama FAQ](https://docs.ollama.com/faq)
@@ -341,7 +341,7 @@
 - Usar um LLM local significa que não tenho obrigações sob o RGPD?
 - Não. O RGPD se aplica sempre que você trata dados pessoais, com ou sem IA. Um LLM local pode evitar a transferência internacional na inferência. Base legal, registro, minimização, segurança e direitos dos titulares permanecem.
 - Com qual modelo local começar para dados sensíveis?
-- O Qwen3 14B via Ollama é uma primeira opção prática em placa de 12 GB: download de 9,3 GB, licença Apache 2.0. Com 8 GB, teste o Qwen3 8B. A conformidade depende do seu tratamento, não do modelo. Veja o <a href="/pt/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">gu
+- O Qwen3 14B via Ollama é uma primeira opção prática em placa de 12 GB: download de 9,3 GB, licença Apache 2.0. Com 8 GB, teste o Qwen3 8B. A conformidade depende do seu tratamento, não do modelo. Veja o <a href="/pt/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">gu
 - Posso usar o Ollama em uma empresa sujeita ao RGPD?
 - Sim, com a configuração adequada. O Ollama afirma não ver prompts nem dados quando os modelos rodam localmente. Desative os recursos em nuvem, registre as versões do Ollama e dos modelos, controle as atualizações (os apps para macOS e Windows as baixam automaticamente) e restrinja o acesso à rede.
 - Um LLM local basta para dados médicos ou jurídicos?
@@ -352,10 +352,10 @@
 - Nenhuma API é conforme por si só. Numa API em nuvem, você precisa de contrato de operador (Artigo 28), base de transferência se os dados saírem da UE e retenção adequada. A alternativa auto-hospedada é uma API no seu servidor: o Ollama oferece um endpoint compatível com a OpenAI.
 - O Regulamento de IA da UE muda algo se o modelo roda localmente?
 - Hospedar localmente não muda a classe de risco. IA usada para contratar ou avaliar funcionários pode ser de alto risco pelo Anexo III. O Regulamento (UE) 2026/1744 adiou essas obrigações para 2 de dezembro de 2027.
-- [Guia de configuração do Qwen para o RGPD](/pt/local-llms/qwen-local-gdpr-setup-guide-2026)
+- [Guia de configuração do Qwen para o RGPD](/pt/local-llms/qwen-local-gdpr-setup-guide)
 - [O Qwen é compatível com o RGPD?](/pt/prompt-bites/is-qwen-gdpr-compliant)
 - [O DeepSeek é seguro sob o RGPD?](/pt/prompt-bites/is-deepseek-gdpr-safe)
-- [Comparativo de riscos do RGPD para LLMs](/pt/local-llms/gdpr-llm-risk-comparison-2026)
+- [Comparativo de riscos do RGPD para LLMs](/pt/local-llms/gdpr-llm-risk-comparison)
 - [GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [EDPB Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)
 - [Ollama FAQ](https://docs.ollama.com/faq)
@@ -407,7 +407,7 @@
 - ¿Usar un LLM local me libera de las obligaciones del RGPD?
 - No. El RGPD se aplica siempre que tratas datos personales, con o sin IA. Un LLM local puede evitar la transferencia a terceros países en la inferencia. Siguen la base jurídica, el registro, la minimización, la seguridad y los derechos de las personas.
 - ¿Con qué modelo local empiezo para datos sensibles?
-- Qwen3 14B con Ollama es una primera opción práctica en una gráfica de 12 GB: descarga de 9,3 GB, licencia Apache 2.0. Con 8 GB, prueba Qwen3 8B. El cumplimiento depende de tu tratamiento, no del modelo. Los pasos están en la <a href="/es/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-prima
+- Qwen3 14B con Ollama es una primera opción práctica en una gráfica de 12 GB: descarga de 9,3 GB, licencia Apache 2.0. Con 8 GB, prueba Qwen3 8B. El cumplimiento depende de tu tratamiento, no del modelo. Los pasos están en la <a href="/es/local-llms/qwen-local-gdpr-setup-guide" class="text-prima
 - ¿Puedo usar Ollama en una empresa sujeta al RGPD?
 - Sí, si lo configuras. Ollama afirma que no ve los prompts ni los datos cuando los modelos se ejecutan en local. Desactiva las funciones en la nube, anota las versiones de Ollama y de los modelos, controla las actualizaciones (las apps de macOS y Windows las descargan automáticamente) y limita el acc
 - ¿Basta un LLM local para datos médicos o legales?
@@ -418,10 +418,10 @@
 - Ninguna API cumple por sí sola. Con una API en la nube necesitas contrato de encargado (Artículo 28), base de transferencia si los datos salen de la UE y ajustes de conservación adecuados. La vía autoalojada es una API en tu servidor: Ollama ofrece un endpoint compatible con OpenAI.
 - ¿Cambia algo el Reglamento de IA de la UE si el modelo es local?
 - El alojamiento local no cambia la clase de riesgo. Una IA usada para contratar o evaluar personal puede ser de alto riesgo según el Anexo III. El Reglamento (UE) 2026/1744 aplazó esas obligaciones al 2 de diciembre de 2027.
-- [Guía de configuración de Qwen para el RGPD](/es/local-llms/qwen-local-gdpr-setup-guide-2026)
+- [Guía de configuración de Qwen para el RGPD](/es/local-llms/qwen-local-gdpr-setup-guide)
 - [¿Cumple Qwen el RGPD?](/es/prompt-bites/is-qwen-gdpr-compliant)
 - [¿Es seguro DeepSeek según el RGPD?](/es/prompt-bites/is-deepseek-gdpr-safe)
-- [Comparativa de riesgos RGPD de los LLM](/es/local-llms/gdpr-llm-risk-comparison-2026)
+- [Comparativa de riesgos RGPD de los LLM](/es/local-llms/gdpr-llm-risk-comparison)
 - [GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [EDPB Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)
 - [Ollama FAQ](https://docs.ollama.com/faq)
@@ -467,7 +467,7 @@
 - هل يعني استخدام نموذج محلي أنه لا التزامات عليّ بموجب GDPR؟
 - لا. تنطبق GDPR كلما عالجت بيانات شخصية، بذكاء اصطناعي أو دونه. قد يغني النموذج المحلي عن النقل إلى دولة ثالثة عند الاستدلال، لكن الأساس القانوني والسجل وتقليل البيانات والأمن وحقوق الأفراد تبقى.
 - بأي نموذج محلي أبدأ مع البيانات الحساسة؟
-- يُعد Qwen3 14B عبر Ollama خيارًا أول عمليًا على بطاقة 12 GB: تنزيل 9.3 GB برخصة Apache 2.0. ومع 8 GB جرّب Qwen3 8B. الامتثال تحدده طريقة المعالجة لا النموذج. الخطوات في <a href="/ar/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">دليل إعداد Qwen للامتثال لـ GDPR</a>
+- يُعد Qwen3 14B عبر Ollama خيارًا أول عمليًا على بطاقة 12 GB: تنزيل 9.3 GB برخصة Apache 2.0. ومع 8 GB جرّب Qwen3 8B. الامتثال تحدده طريقة المعالجة لا النموذج. الخطوات في <a href="/ar/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">دليل إعداد Qwen للامتثال لـ GDPR</a>
 - هل يمكنني استخدام Ollama في شركة خاضعة لـ GDPR؟
 - نعم، بإعداد مناسب. يذكر Ollama أنه لا يرى المطالبات ولا البيانات عند التشغيل المحلي. أوقف المزايا السحابية، ووثّق إصدارات Ollama والنماذج، وتحكم في التحديثات (تطبيقا macOS وWindows ينزّلانها تلقائيًا)، وقيّد الوصول الشبكي.
 - هل يكفي نموذج محلي للبيانات الطبية أو القانونية؟
@@ -478,10 +478,10 @@
 - لا توجد واجهة ممتثلة بمفردها. في الواجهة السحابية تحتاج إلى عقد معالِج (المادة 28)، وأساس للنقل إن خرجت البيانات من الاتحاد، وإعدادات حفظ مناسبة. والبديل المستضاف ذاتيًا واجهة على خادمك: يوفر Ollama نقطة اتصال متوافقة مع OpenAI.
 - هل يغيّر قانون الذكاء الاصطناعي الأوروبي شيئًا إذا كان النموذج محليًا؟
 - الاستضافة المحلية لا تغيّر فئة المخاطر. فالذكاء الاصطناعي المستخدم في التوظيف أو تقييم الموظفين قد يكون عالي المخاطر وفق الملحق الثالث. وقد أجّلت اللائحة (EU) 2026/1744 هذه الالتزامات إلى 2 ديسمبر 2027.
-- [دليل إعداد Qwen للامتثال لـ GDPR](/ar/local-llms/qwen-local-gdpr-setup-guide-2026)
+- [دليل إعداد Qwen للامتثال لـ GDPR](/ar/local-llms/qwen-local-gdpr-setup-guide)
 - [هل يمتثل Qwen لـ GDPR؟](/ar/prompt-bites/is-qwen-gdpr-compliant)
 - [هل DeepSeek آمن في ظل GDPR؟](/ar/prompt-bites/is-deepseek-gdpr-safe)
-- [مقارنة مخاطر GDPR لنماذج LLM](/ar/local-llms/gdpr-llm-risk-comparison-2026)
+- [مقارنة مخاطر GDPR لنماذج LLM](/ar/local-llms/gdpr-llm-risk-comparison)
 - [GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [EDPB Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)
 - [Ollama FAQ](https://docs.ollama.com/faq)
@@ -525,7 +525,7 @@
 - 로컬 LLM을 쓰면 GDPR 의무가 없어집니까?
 - 아닙니다. AI 사용 여부와 관계없이 개인정보를 처리하면 GDPR이 적용됩니다. 로컬 LLM은 추론 단계의 제3국 이전을 피할 수 있지만 적법 근거, 기록, 데이터 최소화, 보안, 정보주체 권리는 남습니다.
 - 민감한 데이터에는 어떤 로컬 모델로 시작해야 합니까?
-- 12 GB 카드에서는 Ollama의 Qwen3 14B가 실용적인 첫 선택입니다. 다운로드 9.3 GB, Apache 2.0입니다. 8 GB라면 Qwen3 8B를 시도하십시오. 준수 여부는 모델이 아니라 처리 방식이 결정합니다. 절차는 <a href="/ko/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen GDPR 설정 가이드</a>를 참조하십시오.
+- 12 GB 카드에서는 Ollama의 Qwen3 14B가 실용적인 첫 선택입니다. 다운로드 9.3 GB, Apache 2.0입니다. 8 GB라면 Qwen3 8B를 시도하십시오. 준수 여부는 모델이 아니라 처리 방식이 결정합니다. 절차는 <a href="/ko/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen GDPR 설정 가이드</a>를 참조하십시오.
 - GDPR 적용 기업에서 Ollama를 사용할 수 있습니까?
 - 설정을 갖추면 가능합니다. Ollama는 로컬 실행 시 프롬프트나 데이터를 보지 않는다고 밝힙니다. 클라우드 기능을 끄고, Ollama와 모델 버전을 기록하며, 업데이트를 관리하고(macOS와 Windows 앱은 자동으로 내려받습니다), 네트워크 접근을 제한하십시오.
 - 의료나 법률 데이터에는 로컬 LLM으로 충분합니까?
@@ -536,9 +536,9 @@
 - API 자체만으로 준수가 되는 것은 없습니다. 클라우드 API에는 프로세서 계약(제28조), 데이터가 EU를 벗어날 때의 이전 근거, 적절한 보관 설정이 필요합니다. 자체 호스팅은 내 서버의 API이며 Ollama는 OpenAI 호환 엔드포인트를 제공합니다.
 - 모델을 로컬에서 실행하면 EU AI 법의 적용이 달라집니까?
 - 로컬 호스팅은 위험 등급을 바꾸지 않습니다. 채용이나 직원 평가에 쓰는 AI는 부속서 III의 고위험에 해당할 수 있습니다. 규정 (EU) 2026/1744는 해당 의무를 2027년 12월 2일로 연기했습니다.
-- [Qwen GDPR 설정 가이드](/ko/local-llms/qwen-local-gdpr-setup-guide-2026)
+- [Qwen GDPR 설정 가이드](/ko/local-llms/qwen-local-gdpr-setup-guide)
 - [Qwen은 GDPR을 준수합니까?](/ko/prompt-bites/is-qwen-gdpr-compliant)
-- [LLM GDPR 위험 비교](/ko/local-llms/gdpr-llm-risk-comparison-2026)
+- [LLM GDPR 위험 비교](/ko/local-llms/gdpr-llm-risk-comparison)
 - [GDPR (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [EDPB Opinion 28/2024](https://www.edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf)
 - [Ollama FAQ](https://docs.ollama.com/faq)

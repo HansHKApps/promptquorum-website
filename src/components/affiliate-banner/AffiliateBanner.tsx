@@ -156,7 +156,7 @@ const ROUTING_ON = bannerRoutingOn()
 /** These VPN pages carry picture cards next to each provider's text instead (owner 2026-12-05), so no inline VPN banner here.
  *  The ProtonVPN side panels are separate (AffiliateSidePanels) and stay. */
 const NO_INLINE_VPN_BANNER_PAGES: ReadonlySet<string> = new Set([
-  '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
+  '/power-local-llm/best-vpn-ai-privacy-local-llm',
   '/prompt-bites/best-vpn-downloading-ai-models',
 ])
 

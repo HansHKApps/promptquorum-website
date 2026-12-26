@@ -111,7 +111,7 @@
 - Kleines Kraftwerkのベランダ太陽光キットで名前が挙がる部品供給元の図:Anker SOLIXの蓄電池とHoymilesのインバーター。
 - ショップは蓄電にAnker SOLIX(Solarbank 3 Pro、Solarbank 4 Pro、Solarbank Max、増設用バッテリーBP2700は699 €)、インバーターにHoymilesを挙げています。Anker SOLIXはADACのリリースにも記載があります。XLキットの500 Wp TopConモジュールはSunProの名称で販売され、BCとABCのモジュール版もあります。保証は完成システムに25年の自社保証、製品保証は25年(TopCon 500 W)と30年(BC 480 W)、出力保証は両方とも30年です。
 - 当サイトが読んだショップのページに、ドイツ国外の配送先は記載されていません。フッターはドイツとEURのみで、[利用規約](https://kleineskraftwerk.de/pages/allgemeine-geschaftsbedingungen)は決済画面に表示される配送地域を参照しています。決済画面は試していません。
-- ショップにはドイツ国外の配送先の記載がありません。キットはドイツの系統と規則に合わせた設計でもあり、日本では周波数や電圧、系統連系の規則が異なります。日本の状況は[日本のバルコニーソーラー事情](/ja/balcony-solar/balcony-solar-japan-status-2027)をご覧ください。
+- ショップにはドイツ国外の配送先の記載がありません。キットはドイツの系統と規則に合わせた設計でもあり、日本では周波数や電圧、系統連系の規則が異なります。日本の状況は[日本のバルコニーソーラー事情](/ja/balcony-solar/balcony-solar-japan-status)をご覧ください。
 - 自社製品は取付システムで、ドイツで開発・製造しています。蓄電池はAnker SOLIX製、インバーターHMS-800-2WBはHoymiles製です。
 - [Trusted Shopsのプロフィール](https://www.trustedshops.de/bewertung/info_XD3B6DCA273FCBA459DFE911522B51AA2.html)は5点満点中4.54です。Trusted Shopsは、プロフィールの要約をAIシステムが顧客レビューから自動生成したものと表示しています。これは意見の要約であり、当サイトが確認した事実ではありません。判断の前に、配送やサービスに関するものを含め、個々のレビューをお読みください。
 - Kleines Kraftwerkの納期はどのくらいですか?

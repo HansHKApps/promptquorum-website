@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[How much VRAM a local LLM needs](/local-llms/how-much-vram-local-llm)",
           "[LLM quantization in plain terms](/local-llms/llm-quantization-explained)",
           "[Running 70B models on 24 GB of VRAM](/local-llms/run-70b-models-24gb-vram)",
-          "[Apple Silicon guide for local LLMs](/local-llms/apple-silicon-local-llm-guide-2026)",
+          "[Apple Silicon guide for local LLMs](/local-llms/apple-silicon-local-llm-guide)",
           "[MLX LM on the Mac](/power-local-llm/mlx-lm-explained)"
         ]
       },
@@ -936,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm)",
           "[LLM-Quantisierung verständlich erklärt](/de/local-llms/llm-quantization-explained)",
           "[70B-Modelle mit 24 GB VRAM betreiben](/de/local-llms/run-70b-models-24gb-vram)",
-          "[Apple-Silicon-Ratgeber für lokale LLMs](/de/local-llms/apple-silicon-local-llm-guide-2026)",
+          "[Apple-Silicon-Ratgeber für lokale LLMs](/de/local-llms/apple-silicon-local-llm-guide)",
           "[MLX LM auf dem Mac](/de/power-local-llm/mlx-lm-explained)"
         ]
       },
@@ -1431,7 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Cuánta VRAM necesita un LLM local](/es/local-llms/how-much-vram-local-llm)",
           "[La cuantización de LLM en palabras sencillas](/es/local-llms/llm-quantization-explained)",
           "[Ejecutar modelos 70B con 24 GB de VRAM](/es/local-llms/run-70b-models-24gb-vram)",
-          "[Guía de Apple Silicon para LLM locales](/es/local-llms/apple-silicon-local-llm-guide-2026)",
+          "[Guía de Apple Silicon para LLM locales](/es/local-llms/apple-silicon-local-llm-guide)",
           "[MLX LM en el Mac](/es/power-local-llm/mlx-lm-explained)"
         ]
       },
@@ -1926,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Combien de VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm)",
           "[La quantification des LLM expliquée simplement](/fr/local-llms/llm-quantization-explained)",
           "[Faire tourner des modèles 70B avec 24 Go de VRAM](/fr/local-llms/run-70b-models-24gb-vram)",
-          "[Guide Apple Silicon pour les LLM locaux](/fr/local-llms/apple-silicon-local-llm-guide-2026)",
+          "[Guide Apple Silicon pour les LLM locaux](/fr/local-llms/apple-silicon-local-llm-guide)",
           "[MLX LM sur Mac](/fr/power-local-llm/mlx-lm-explained)"
         ]
       },
@@ -2421,7 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)",
           "[LLM量子化の基本](/ja/local-llms/llm-quantization-explained)",
           "[24 GB VRAMで70Bモデルを動かす](/ja/local-llms/run-70b-models-24gb-vram)",
-          "[ローカルLLMのためのApple Siliconガイド](/ja/local-llms/apple-silicon-local-llm-guide-2026)",
+          "[ローカルLLMのためのApple Siliconガイド](/ja/local-llms/apple-silicon-local-llm-guide)",
           "[MacのMLX LM](/ja/power-local-llm/mlx-lm-explained)"
         ]
       },
@@ -2916,7 +2916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[本地大模型需要多少显存](/zh/local-llms/how-much-vram-local-llm)",
           "[通俗理解大模型量化](/zh/local-llms/llm-quantization-explained)",
           "[用 24 GB 显存运行 70B 模型](/zh/local-llms/run-70b-models-24gb-vram)",
-          "[本地大模型的 Apple Silicon 指南](/zh/local-llms/apple-silicon-local-llm-guide-2026)",
+          "[本地大模型的 Apple Silicon 指南](/zh/local-llms/apple-silicon-local-llm-guide)",
           "[Mac 上的 MLX LM](/zh/power-local-llm/mlx-lm-explained)"
         ]
       },
@@ -3411,7 +3411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm)",
           "[Quantização de LLM em termos simples](/pt/local-llms/llm-quantization-explained)",
           "[Rodar modelos 70B com 24 GB de VRAM](/pt/local-llms/run-70b-models-24gb-vram)",
-          "[Guia de Apple Silicon para LLMs locais](/pt/local-llms/apple-silicon-local-llm-guide-2026)",
+          "[Guia de Apple Silicon para LLMs locais](/pt/local-llms/apple-silicon-local-llm-guide)",
           "[MLX LM no Mac](/pt/power-local-llm/mlx-lm-explained)"
         ]
       },
@@ -3906,7 +3906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[كم من VRAM يحتاج النموذج المحلي](/ar/local-llms/how-much-vram-local-llm)",
           "[تكميم النماذج اللغوية ببساطة](/ar/local-llms/llm-quantization-explained)",
           "[تشغيل نماذج 70B بذاكرة 24 GB](/ar/local-llms/run-70b-models-24gb-vram)",
-          "[دليل Apple Silicon للنماذج المحلية](/ar/local-llms/apple-silicon-local-llm-guide-2026)",
+          "[دليل Apple Silicon للنماذج المحلية](/ar/local-llms/apple-silicon-local-llm-guide)",
           "[MLX LM على Mac](/ar/power-local-llm/mlx-lm-explained)"
         ]
       },
@@ -4401,7 +4401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)",
           "[쉽게 설명하는 LLM 양자화](/ko/local-llms/llm-quantization-explained)",
           "[24 GB VRAM으로 70B 모델 실행하기](/ko/local-llms/run-70b-models-24gb-vram)",
-          "[로컬 LLM을 위한 Apple Silicon 가이드](/ko/local-llms/apple-silicon-local-llm-guide-2026)",
+          "[로컬 LLM을 위한 Apple Silicon 가이드](/ko/local-llms/apple-silicon-local-llm-guide)",
           "[Mac의 MLX LM](/ko/power-local-llm/mlx-lm-explained)"
         ]
       },

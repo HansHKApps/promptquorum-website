@@ -109,7 +109,7 @@ All 30 articles below follow these patterns.
 - **H1:** What Is the Latest Ollama Version?
 - **Mobile pattern:** Definition lookup / one-number answer
 - **Target queries:** "what is the latest version of ollama" (105 imp), "ollama latest version may 2026" (465 imp)
-- **Parent:** `/local-llms/local-llm-model-updates-2026`
+- **Parent:** `/local-llms/local-llm-model-updates`
 - **Mobile score:** 4/5
 - **Brief:** Living page. "As of May 2026, Ollama version X.Y.Z." Updated monthly. Top 3 changes. How to update command.
 
@@ -134,7 +134,7 @@ All 30 articles below follow these patterns.
 - **H1:** Can You Run Qwen 3 on Ollama?
 - **Mobile pattern:** Yes/No + Because
 - **Target queries:** "ollama library qwen3 models 2026" (71 imp), "ollama library qwen3 model sizes" (69 imp)
-- **Parent:** `/local-llms/run-qwen-locally-guide-2026`
+- **Parent:** `/local-llms/run-qwen-locally-guide`
 - **Mobile score:** 4/5 (reframed from reference to yes/no)
 - **Brief:** "Yes — Ollama supports all Qwen 3 sizes from 0.6B to 72B." Table: size, VRAM at Q4, recommended hardware.
 
@@ -157,7 +157,7 @@ Every 3-way comparison has been swapped for a 2-way comparison.
 - **H1:** Qwen Coder vs DeepSeek Coder: Which Is Better?
 - **Mobile pattern:** 2-way comparison
 - **Target queries:** "qwen2.5-coder vs deepseek-coder 2026" (34 imp), "qwen2.5-coder vs deepseek-coder-v2" (33 imp)
-- **Parent:** `/local-llms/qwen-coder-vs-deepseek-mistral-local-2026`
+- **Parent:** `/local-llms/qwen-coder-vs-deepseek-mistral-local`
 - **Mobile score:** 5/5
 - **Brief:** Head-to-head: coding benchmark, VRAM, speed, tool-calling support. Verdict: Qwen for Python/TS, DeepSeek for broader language coverage.
 - **Replaces:** Old C1 (LM Studio API guide — desktop)
@@ -183,7 +183,7 @@ Every 3-way comparison has been swapped for a 2-way comparison.
 - **H1:** Best Local LLM Apps for Android?
 - **Mobile pattern:** Best-for-constraint (on a MOBILE device!)
 - **Target queries:** "best local llm apps for android 2026" (63 imp, pos 2.5), "best llm for android" (1 imp, 1 click, 100% CTR)
-- **Parent:** `/power-local-llm/best-local-llm-apps-android-2026`
+- **Parent:** `/power-local-llm/best-local-llm-apps-android`
 - **Mobile score:** 5/5 — literally a mobile query about mobile
 - **Brief:** Top 3 Android apps for running LLMs. Table: app, models supported, RAM needed, offline?, verdict.
 - **Replaces:** Old C4 (LM Studio system requirements — desktop)
@@ -272,7 +272,7 @@ Every 3-way comparison has been swapped for a 2-way comparison.
 - **H1:** Can You Run RAG on a Laptop with 2 GB RAM?
 - **Mobile pattern:** Yes/No + Because
 - **Target queries:** "local rag on laptop 2gb ram 2026" (4,838 imp — reframed to mobile yes/no)
-- **Parent:** `/local-llms/local-rag-2026`
+- **Parent:** `/local-llms/local-rag`
 - **Mobile score:** 4/5 (reframed)
 - **Brief:** "No — 2 GB is not enough for useful RAG. Minimum: 8 GB RAM + SSD." What you CAN do: tiny embedding models for search-only. Honest redirect to alternatives.
 

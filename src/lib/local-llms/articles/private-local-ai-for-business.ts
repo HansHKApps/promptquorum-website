@@ -1799,7 +1799,7 @@ de: {
             '[On-Prem Air-Gapped LLMs](/pt/local-llms/on-prem-air-gapped-local-llm) — Para ambientes com requisitos de segurança máxima',
             '[Multi-GPU LLMs Locais 2026](/pt/local-llms/multi-gpu-local-llms) — Escalar inferência on-premises com múltiplas GPUs',
             '[Agentes de IA Local vs Nuvem 2026](/pt/local-llms/local-vs-cloud-agents) — Análise de custo, velocidade e privacidade para agentes empresariais',
-            '[RAG Local 2026](/pt/local-llms/local-rag-2026) — Sistemas de Q&A sobre documentos empresariais on-premises',
+            '[RAG Local 2026](/pt/local-llms/local-rag) — Sistemas de Q&A sobre documentos empresariais on-premises',
             '[Melhores LLMs locais para escrita profissional em 2026: e-mails, propostas e voz da marca](/pt/local-llms/best-local-llms-business-writing) -- melhores LLMs locais para escrita empresarial',
           ],
         },

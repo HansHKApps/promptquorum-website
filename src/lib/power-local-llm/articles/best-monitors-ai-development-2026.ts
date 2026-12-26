@@ -497,7 +497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Run local LLMs on a laptop without a desktop](/local-llms/local-llm-on-laptop) — the laptop setup an external developer monitor pairs with for AI work.',
-          '[Choose a GPU for local LLMs across four budget tiers](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — the companion hardware buying guide for the machine behind the screen.',
+          '[Choose a GPU for local LLMs across four budget tiers](/power-local-llm/best-gpu-buying-guide-local-llm) — the companion hardware buying guide for the machine behind the screen.',
           '[Compare laptops for running local LLMs](/local-llms/best-laptops-local-llm) — laptop options to dock to a monitor for a full AI development desk.',
           '[Weigh a laptop against a desktop for local LLM work](/local-llms/laptop-vs-desktop-local-llm) — the platform decision that shapes which monitor and connectivity you need.',
         ],
@@ -988,7 +988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Ejecutar LLM locales en un portátil sin un escritorio](/es/local-llms/local-llm-on-laptop) — la configuración de portátil con la que se combina un monitor externo para trabajo de IA.',
-          '[Elegir una GPU para LLM locales en cuatro niveles de presupuesto](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — la guía de compra de hardware complementaria para la máquina detrás de la pantalla.',
+          '[Elegir una GPU para LLM locales en cuatro niveles de presupuesto](/es/power-local-llm/best-gpu-buying-guide-local-llm) — la guía de compra de hardware complementaria para la máquina detrás de la pantalla.',
           '[Comparar portátiles para ejecutar LLM locales](/es/local-llms/best-laptops-local-llm) — opciones de portátiles para conectar a un monitor para un escritorio de desarrollo de IA completo.',
           '[Comparar un portátil con un escritorio para trabajo con LLM local](/es/local-llms/laptop-vs-desktop-local-llm) — la decisión de plataforma que determina qué monitor y conectividad necesitas.',
         ],
@@ -1496,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Lektüre',
         items: [
           '[Lokale LLMs auf einem Notebook ohne Desktop ausführen](/de/local-llms/local-llm-on-laptop) — der Notebook-Aufbau, mit dem ein externer Entwickler-Monitor für KI-Arbeit zusammenpasst.',
-          '[Eine GPU für lokale LLMs über vier Budget-Stufen auswählen](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — der begleitende Hardware-Kaufratgeber für die Maschine hinter dem Bildschirm.',
+          '[Eine GPU für lokale LLMs über vier Budget-Stufen auswählen](/de/power-local-llm/best-gpu-buying-guide-local-llm) — der begleitende Hardware-Kaufratgeber für die Maschine hinter dem Bildschirm.',
           '[Notebooks für den Betrieb lokaler LLMs vergleichen](/de/local-llms/best-laptops-local-llm) — Notebook-Optionen zum Andocken an einen Monitor für einen vollständigen KI-Entwicklungs-Schreibtisch.',
           '[Notebook gegen Desktop für lokale LLM-Arbeit abwägen](/de/local-llms/laptop-vs-desktop-local-llm) — die Plattform-Entscheidung, die prägt, welchen Monitor und welche Anschlüsse Sie brauchen.',
         ],
@@ -1987,7 +1987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Exécuter des LLM locaux sur un portable sans ordinateur de bureau](/fr/local-llms/local-llm-on-laptop) — la configuration portable à laquelle un moniteur externe de développeur s\'associe pour le travail IA.',
-          '[Choisir un GPU pour les LLM locaux selon quatre paliers de budget](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — le guide d\'achat de matériel compagnon pour la machine derrière l\'écran.',
+          '[Choisir un GPU pour les LLM locaux selon quatre paliers de budget](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — le guide d\'achat de matériel compagnon pour la machine derrière l\'écran.',
           '[Comparer les portables pour exécuter des LLM locaux](/fr/local-llms/best-laptops-local-llm) — les options de portables à docker à un moniteur pour un bureau de développement IA complet.',
           '[Comparer un portable à un ordinateur de bureau pour le travail LLM local](/fr/local-llms/laptop-vs-desktop-local-llm) — la décision de plateforme qui façonne le moniteur et la connectique dont vous avez besoin.',
         ],
@@ -2478,7 +2478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[デスクトップなしでノートPCでローカルLLMを動かす](/ja/local-llms/local-llm-on-laptop) — 外部の開発者向けモニターがAI作業のために組み合わさるノートPC構成。',
-          '[4つの予算帯でローカルLLM向けのGPUを選ぶ](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 画面の背後のマシンに向けた、付随するハードウェア購入ガイド。',
+          '[4つの予算帯でローカルLLM向けのGPUを選ぶ](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — 画面の背後のマシンに向けた、付随するハードウェア購入ガイド。',
           '[ローカルLLMを動かすためのノートPCを比較する](/ja/local-llms/best-laptops-local-llm) — 完全なAI開発デスクのためにモニターへドッキングするノートPCの選択肢。',
           '[ローカルLLM作業でノートPCとデスクトップを比較検討する](/ja/local-llms/laptop-vs-desktop-local-llm) — どのモニターと接続性が必要かを左右するプラットフォームの判断。',
         ],
@@ -2969,7 +2969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '延伸阅读',
         items: [
           '[在不用台式机的情况下用笔记本运行本地 LLM](/zh/local-llms/local-llm-on-laptop) — 外接开发者显示器为 AI 工作搭配的笔记本配置。',
-          '[在四个预算档位中为本地 LLM 选择 GPU](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 屏幕背后那台机器的配套硬件选购指南。',
+          '[在四个预算档位中为本地 LLM 选择 GPU](/zh/power-local-llm/best-gpu-buying-guide-local-llm) — 屏幕背后那台机器的配套硬件选购指南。',
           '[比较用于运行本地 LLM 的笔记本](/zh/local-llms/best-laptops-local-llm) — 可对接显示器以组成完整 AI 开发桌面的笔记本选项。',
           '[权衡笔记本与台式机用于本地 LLM 工作](/zh/local-llms/laptop-vs-desktop-local-llm) — 决定你需要哪种显示器和接口的平台选择。',
         ],
@@ -3460,7 +3460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Executar LLMs locais em um laptop sem um desktop](/pt/local-llms/local-llm-on-laptop) — a configuração de laptop com a qual um monitor externo se combina para trabalho de IA.',
-          '[Escolher uma GPU para LLMs locais em quatro níveis de orçamento](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — o guia de compra de hardware complementar para a máquina por trás da tela.',
+          '[Escolher uma GPU para LLMs locais em quatro níveis de orçamento](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — o guia de compra de hardware complementar para a máquina por trás da tela.',
           '[Comparar laptops para executar LLMs locais](/pt/local-llms/best-laptops-local-llm) — opções de laptops para conectar a um monitor para uma mesa de desenvolvimento de IA completa.',
           '[Comparar um laptop com um desktop para trabalho com LLM local](/pt/local-llms/laptop-vs-desktop-local-llm) — a decisão de plataforma que determina qual monitor e conectividade você precisa.',
         ],
@@ -3965,7 +3965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءة ذات صلة',
         items: [
           '[تشغيل نماذج LLM المحلية على حاسوب محمول بدون حاسوب مكتبي](/ar/local-llms/local-llm-on-laptop) — إعداد الحاسوب المحمول الذي تُكمّله شاشة خارجية لعمل الذكاء الاصطناعي.',
-          '[اختيار GPU لنماذج LLM المحلية في أربعة مستويات ميزانية](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — دليل شراء الأجهزة التكميلي للجهاز خلف الشاشة.',
+          '[اختيار GPU لنماذج LLM المحلية في أربعة مستويات ميزانية](/ar/power-local-llm/best-gpu-buying-guide-local-llm) — دليل شراء الأجهزة التكميلي للجهاز خلف الشاشة.',
           '[مقارنة أجهزة الحاسوب المحمول لتشغيل نماذج LLM المحلية](/ar/local-llms/best-laptops-local-llm) — خيارات الحاسوب المحمول للتوصيل بشاشة لمكتب تطوير ذكاء اصطناعي كامل.',
           '[مقارنة الحاسوب المحمول مع المكتبي لعمل LLM المحلي](/ar/local-llms/laptop-vs-desktop-local-llm) — قرار المنصة الذي يحدد أي شاشة واتصالية تحتاجها.',
         ],
@@ -4469,7 +4469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 자료',
         items: [
           '[데스크탑 없이 노트북에서 로컬 LLM 실행](/ko/local-llms/local-llm-on-laptop) — AI 작업을 위한 외부 모니터와 결합되는 노트북 설정.',
-          '[네 가지 예산 수준의 로컬 LLM을 위한 GPU 선택](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 화면 뒤의 기계를 위한 보완적인 하드웨어 구매 가이드.',
+          '[네 가지 예산 수준의 로컬 LLM을 위한 GPU 선택](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — 화면 뒤의 기계를 위한 보완적인 하드웨어 구매 가이드.',
           '[로컬 LLM 실행을 위한 노트북 비교](/ko/local-llms/best-laptops-local-llm) — 완전한 AI 개발 데스크탑을 위한 모니터에 연결할 노트북 옵션.',
           '[로컬 LLM 작업을 위한 노트북 대 데스크탑 비교](/ko/local-llms/laptop-vs-desktop-local-llm) — 필요한 모니터와 연결성을 결정하는 플랫폼 결정.',
         ],

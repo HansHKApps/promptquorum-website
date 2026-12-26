@@ -428,8 +428,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Phantasm Review](/power-local-llm/phantasm-review) — a free iPhone chat client for your own Ollama, vLLM or llama.cpp server.",
           "[Enchanted Review](/power-local-llm/enchanted-review) — a free, Apache-2.0 Ollama client for iPhone and Mac.",
           "[LibreChat Review](/power-local-llm/librechat-review-2026) — a self-hosted chat server that Conduit can connect to in beta.",
-          "[Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone-2026) — the roundup this review belongs to.",
-          "[Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android-2026) — the Android roundup this review belongs to.",
+          "[Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone) — the roundup this review belongs to.",
+          "[Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android) — the Android roundup this review belongs to.",
           "[Local LLM Software Directory](/directory) — the full catalogue of local AI tools."
         ]
       }
@@ -854,8 +854,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Phantasm-Rezension](/de/power-local-llm/phantasm-review) — ein kostenloser iPhone-Chat-Client für Ihren eigenen Ollama-, vLLM- oder llama.cpp-Server.",
           "[Enchanted-Rezension](/de/power-local-llm/enchanted-review) — ein kostenloser Ollama-Client unter Apache 2.0 für iPhone und Mac.",
           "[LibreChat-Rezension](/de/power-local-llm/librechat-review-2026) — ein selbst gehosteter Chat-Server, den Conduit als Beta anbinden kann.",
-          "[Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026) — der Vergleich, zu dem diese Rezension gehört.",
-          "[Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android-2026) — der Android-Vergleich, zu dem diese Rezension gehört.",
+          "[Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone) — der Vergleich, zu dem diese Rezension gehört.",
+          "[Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android) — der Android-Vergleich, zu dem diese Rezension gehört.",
           "[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Tools."
         ]
       }
@@ -1280,8 +1280,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reseña de Phantasm](/es/power-local-llm/phantasm-review) — un cliente de chat gratuito para iPhone para tu propio servidor Ollama, vLLM o llama.cpp.",
           "[Reseña de Enchanted](/es/power-local-llm/enchanted-review) — un cliente de Ollama gratuito y con licencia Apache 2.0 para iPhone y Mac.",
           "[Reseña de LibreChat](/es/power-local-llm/librechat-review-2026) — un servidor de chat autoalojado al que Conduit puede conectarse en beta.",
-          "[Mejores apps de LLM locales para iPhone](/es/power-local-llm/best-local-llm-apps-iphone-2026) — la comparativa a la que pertenece esta reseña.",
-          "[Mejores apps de LLM locales para Android](/es/power-local-llm/best-local-llm-apps-android-2026) — la comparativa de Android a la que pertenece esta reseña.",
+          "[Mejores apps de LLM locales para iPhone](/es/power-local-llm/best-local-llm-apps-iphone) — la comparativa a la que pertenece esta reseña.",
+          "[Mejores apps de LLM locales para Android](/es/power-local-llm/best-local-llm-apps-android) — la comparativa de Android a la que pertenece esta reseña.",
           "[Directorio de software de LLM locales](/es/directory) — el catálogo completo de herramientas de IA local."
         ]
       }
@@ -1706,8 +1706,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Test de Phantasm](/fr/power-local-llm/phantasm-review) — un client de chat gratuit pour iPhone destiné à votre propre serveur Ollama, vLLM ou llama.cpp.",
           "[Test d’Enchanted](/fr/power-local-llm/enchanted-review) — un client Ollama gratuit sous licence Apache 2.0 pour iPhone et Mac.",
           "[Test de LibreChat](/fr/power-local-llm/librechat-review-2026) — un serveur de chat auto-hébergé auquel Conduit peut se connecter en bêta.",
-          "[Meilleures applis de LLM locaux pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le comparatif auquel appartient ce test.",
-          "[Meilleures applis de LLM locaux pour Android](/fr/power-local-llm/best-local-llm-apps-android-2026) — le comparatif Android auquel appartient ce test.",
+          "[Meilleures applis de LLM locaux pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) — le comparatif auquel appartient ce test.",
+          "[Meilleures applis de LLM locaux pour Android](/fr/power-local-llm/best-local-llm-apps-android) — le comparatif Android auquel appartient ce test.",
           "[Annuaire des logiciels de LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale."
         ]
       }
@@ -2132,8 +2132,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Phantasmレビュー](/ja/power-local-llm/phantasm-review) — 自分のOllama・vLLM・llama.cppサーバー向けの無料iPhoneチャットクライアント。",
           "[Enchantedレビュー](/ja/power-local-llm/enchanted-review) — iPhoneとMac向けの無料のApache 2.0 Ollamaクライアント。",
           "[LibreChatレビュー](/ja/power-local-llm/librechat-review-2026) — Conduitがベータで接続できるセルフホストのチャットサーバー。",
-          "[iPhone向けローカルLLMアプリ比較](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — このレビューが属する比較記事。",
-          "[Android向けローカルLLMアプリ比較](/ja/power-local-llm/best-local-llm-apps-android-2026) — このレビューが属するAndroid向けの比較記事。",
+          "[iPhone向けローカルLLMアプリ比較](/ja/power-local-llm/best-local-llm-apps-iphone) — このレビューが属する比較記事。",
+          "[Android向けローカルLLMアプリ比較](/ja/power-local-llm/best-local-llm-apps-android) — このレビューが属するAndroid向けの比較記事。",
           "[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの全カタログ。"
         ]
       }
@@ -2558,8 +2558,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Análise do Phantasm](/pt/power-local-llm/phantasm-review) — um cliente de chat gratuito para iPhone para o seu próprio servidor Ollama, vLLM ou llama.cpp.",
           "[Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um cliente de Ollama gratuito, com licença Apache 2.0, para iPhone e Mac.",
           "[Análise do LibreChat](/pt/power-local-llm/librechat-review-2026) — um servidor de chat hospedado por você ao qual o Conduit pode se conectar em beta.",
-          "[Melhores apps de LLM local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o comparativo a que esta análise pertence.",
-          "[Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android-2026) — o comparativo para Android a que esta análise pertence.",
+          "[Melhores apps de LLM local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone) — o comparativo a que esta análise pertence.",
+          "[Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android) — o comparativo para Android a que esta análise pertence.",
           "[Diretório de software de LLM local](/pt/directory) — o catálogo completo de ferramentas de IA local."
         ]
       }
@@ -2984,8 +2984,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[مراجعة Phantasm](/ar/power-local-llm/phantasm-review) — عميل دردشة مجاني لـ iPhone لخادم Ollama أو vLLM أو llama.cpp الخاص بك.",
           "[مراجعة Enchanted](/ar/power-local-llm/enchanted-review) — عميل Ollama مجاني بترخيص Apache 2.0 لـ iPhone وMac.",
           "[مراجعة LibreChat](/ar/power-local-llm/librechat-review-2026) — خادم دردشة مستضاف ذاتيًا يمكن لـ Conduit الاتصال به بصيغة تجريبية.",
-          "[أفضل تطبيقات النماذج المحلية لـ iPhone](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — المقارنة الشاملة التي تنتمي إليها هذه المراجعة.",
-          "[أفضل تطبيقات النماذج المحلية لـ Android](/ar/power-local-llm/best-local-llm-apps-android-2026) — مقارنة Android الشاملة التي تنتمي إليها هذه المراجعة.",
+          "[أفضل تطبيقات النماذج المحلية لـ iPhone](/ar/power-local-llm/best-local-llm-apps-iphone) — المقارنة الشاملة التي تنتمي إليها هذه المراجعة.",
+          "[أفضل تطبيقات النماذج المحلية لـ Android](/ar/power-local-llm/best-local-llm-apps-android) — مقارنة Android الشاملة التي تنتمي إليها هذه المراجعة.",
           "[دليل برمجيات النماذج المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية."
         ]
       }
@@ -3410,8 +3410,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Phantasm 评测](/zh/power-local-llm/phantasm-review) — 面向自建 Ollama、vLLM 或 llama.cpp 服务器的免费 iPhone 聊天客户端。",
           "[Enchanted 评测](/zh/power-local-llm/enchanted-review) — 面向 iPhone 和 Mac 的免费 Apache-2.0 Ollama 客户端。",
           "[LibreChat 评测](/zh/power-local-llm/librechat-review-2026) — Conduit 以测试版支持连接的自建聊天服务器。",
-          "[iPhone 本地大模型应用推荐](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 本评测所属的综合对比。",
-          "[Android 本地大模型应用推荐](/zh/power-local-llm/best-local-llm-apps-android-2026) — 本评测所属的 Android 综合对比。",
+          "[iPhone 本地大模型应用推荐](/zh/power-local-llm/best-local-llm-apps-iphone) — 本评测所属的综合对比。",
+          "[Android 本地大模型应用推荐](/zh/power-local-llm/best-local-llm-apps-android) — 本评测所属的 Android 综合对比。",
           "[本地大模型软件目录](/zh/directory) — 本地 AI 工具的完整目录。"
         ]
       }
@@ -3836,8 +3836,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Phantasm 리뷰](/ko/power-local-llm/phantasm-review) — 직접 운영하는 Ollama·vLLM·llama.cpp 서버용 무료 iPhone 채팅 클라이언트.",
           "[Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — iPhone과 Mac용 무료 Apache 2.0 Ollama 클라이언트.",
           "[LibreChat 리뷰](/ko/power-local-llm/librechat-review-2026) — Conduit이 베타로 연결할 수 있는 자체 호스팅 채팅 서버.",
-          "[iPhone용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — 이 리뷰가 속한 종합 비교 글.",
-          "[Android용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-android-2026) — 이 리뷰가 속한 Android 종합 비교 글.",
+          "[iPhone용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-iphone) — 이 리뷰가 속한 종합 비교 글.",
+          "[Android용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-android) — 이 리뷰가 속한 Android 종합 비교 글.",
           "[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구 전체 목록."
         ]
       }

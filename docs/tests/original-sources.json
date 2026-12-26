@@ -36,7 +36,7 @@
     "Ollama"
    ]
   ],
-  "/local-llms/glm-5-2-open-weights-frontier-2026": [
+  "/local-llms/glm-5-2-open-weights-frontier": [
    "Z.ai",
    "https://z.ai",
    [
@@ -50,14 +50,14 @@
     "M5"
    ]
   ],
-  "/local-llms/apple-silicon-local-llm-guide-2026": [
+  "/local-llms/apple-silicon-local-llm-guide": [
    "Apple",
    "https://www.apple.com/mac/",
    [
     "Apple Silicon"
    ]
   ],
-  "/local-llms/m5-pro-max-llm-benchmarks-2026": [
+  "/local-llms/m5-pro-max-llm-benchmarks": [
    "Apple",
    "https://www.apple.com/macbook-pro/",
    [
@@ -134,35 +134,35 @@
     "Minisforum MS-S1 Max"
    ]
   ],
-  "/local-llms/run-qwen-locally-guide-2026": [
+  "/local-llms/run-qwen-locally-guide": [
    "Qwen (Alibaba)",
    "https://github.com/QwenLM",
    [
     "Qwen"
    ]
   ],
-  "/local-llms/run-qwen-vl-locally-2026": [
+  "/local-llms/run-qwen-vl-locally": [
    "Qwen (Alibaba)",
    "https://github.com/QwenLM",
    [
     "Qwen"
    ]
   ],
-  "/local-llms/qwen-local-deployment-guide-2026": [
+  "/local-llms/qwen-local-deployment-guide": [
    "Qwen (Alibaba)",
    "https://github.com/QwenLM",
    [
     "Qwen"
    ]
   ],
-  "/local-llms/qwen-local-gdpr-setup-guide-2026": [
+  "/local-llms/qwen-local-gdpr-setup-guide": [
    "Qwen (Alibaba)",
    "https://github.com/QwenLM",
    [
     "Qwen"
    ]
   ],
-  "/local-llms/qwen-gdpr-privacy-manifesto-2026": [
+  "/local-llms/qwen-gdpr-privacy-manifesto": [
    "Qwen (Alibaba)",
    "https://github.com/QwenLM",
    [
@@ -520,7 +520,7 @@
     "Thread 1.4"
    ]
   ],
-  "/smart-home/eu-data-act-smart-home-2027": [
+  "/smart-home/eu-data-act-smart-home": [
    "European Union",
    "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
    [

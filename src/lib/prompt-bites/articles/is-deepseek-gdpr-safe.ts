@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'DPOs, CISOs, and developers in GDPR-regulated organisations evaluating DeepSeek',
-    parentArticle: '/local-llms/gdpr-llm-risk-comparison-2026',
+    parentArticle: '/local-llms/gdpr-llm-risk-comparison',
     siblingBites: ['is-qwen-gdpr-compliant', 'can-local-llm-help-gdpr'],
     is_living_page: false,
     leadAnswerBlock: '**In PromptQuorum\'s assessment, the DeepSeek API is among the highest-risk options for GDPR-regulated data: DeepSeek\'s privacy policy says it stores personal data in China, and the EU has no adequacy decision for China.** Local open-weight models send no prompts to DeepSeek.',
@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Which LLM is safest for GDPR-regulated data?',
-            a: 'In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">full GDPR LLM risk comparison</a> for a structured decision tool.',
+            a: 'In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">full GDPR LLM risk comparison</a> for a structured decision tool.',
           },
         ],
       },
@@ -271,7 +271,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welches LLM ist für DSGVO-regulierte Daten am sichersten?',
-            a: 'Nach Einschätzung von PromptQuorum entsteht das geringste Transferrisiko bei jedem lokal betriebenen Open-Weight-Modell ohne externe API-Aufrufe (Qwen, Llama oder DeepSeek-Gewichte). Die Transparenz bei Trainingsdaten unterscheidet sich je Modell; vergleichen Sie die Modellkarten. Ein strukturiertes Entscheidungswerkzeug bietet der <a href="/de/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">vollständige DSGVO-LLM-Risikovergleich</a>.',
+            a: 'Nach Einschätzung von PromptQuorum entsteht das geringste Transferrisiko bei jedem lokal betriebenen Open-Weight-Modell ohne externe API-Aufrufe (Qwen, Llama oder DeepSeek-Gewichte). Die Transparenz bei Trainingsdaten unterscheidet sich je Modell; vergleichen Sie die Modellkarten. Ein strukturiertes Entscheidungswerkzeug bietet der <a href="/de/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">vollständige DSGVO-LLM-Risikovergleich</a>.',
           },
         ],
       },
@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quel LLM est le plus sûr pour les données réglementées RGPD ?',
-            a: 'Selon l\'évaluation de PromptQuorum, le risque de transfert le plus faible vient de tout modèle open-weight exécuté en local sans appel API externe (poids Qwen, Llama ou DeepSeek). La transparence sur les données d\'entraînement varie selon le modèle : comparez les fiches modèles. Consultez la <a href="/fr/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">comparaison complète des risques RGPD des LLMs</a> pour un outil de décision structuré.',
+            a: 'Selon l\'évaluation de PromptQuorum, le risque de transfert le plus faible vient de tout modèle open-weight exécuté en local sans appel API externe (poids Qwen, Llama ou DeepSeek). La transparence sur les données d\'entraînement varie selon le modèle : comparez les fiches modèles. Consultez la <a href="/fr/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">comparaison complète des risques RGPD des LLMs</a> pour un outil de décision structuré.',
           },
         ],
       },
@@ -489,7 +489,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GDPR規制対象データに最も安全なLLMはどれですか？',
-            a: 'PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。',
+            a: 'PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。',
           },
         ],
       },
@@ -598,7 +598,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GDPR监管数据最安全的LLM是哪个？',
-            a: 'PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。',
+            a: 'PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。',
           },
         ],
       },
@@ -707,7 +707,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual LLM é o mais seguro para dados regulados pelo RGPD?',
-            a: 'Na avaliação da PromptQuorum, o menor risco de transferência vem de qualquer modelo de pesos abertos executado localmente, sem chamadas a APIs externas (pesos de Qwen, Llama ou DeepSeek). A transparência sobre dados de treinamento varia conforme o modelo, então compare as fichas. Consulte a <a href="/pt/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">comparação completa de riscos RGPD entre LLMs</a> para uma ferramenta de decisão estruturada.',
+            a: 'Na avaliação da PromptQuorum, o menor risco de transferência vem de qualquer modelo de pesos abertos executado localmente, sem chamadas a APIs externas (pesos de Qwen, Llama ou DeepSeek). A transparência sobre dados de treinamento varia conforme o modelo, então compare as fichas. Consulte a <a href="/pt/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">comparação completa de riscos RGPD entre LLMs</a> para uma ferramenta de decisão estruturada.',
           },
         ],
       },
@@ -816,7 +816,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué LLM es el más seguro para datos regulados por el RGPD?',
-            a: 'Según la valoración de PromptQuorum, el menor riesgo de transferencia procede de cualquier modelo de pesos abiertos ejecutado en local sin llamadas a API externas (pesos de Qwen, Llama o DeepSeek). La transparencia sobre los datos de entrenamiento varía según el modelo, así que compara las fichas. Consulta la <a href="/es/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">comparación completa de riesgos RGPD entre LLMs</a> para una herramienta de decisión estructurada.',
+            a: 'Según la valoración de PromptQuorum, el menor riesgo de transferencia procede de cualquier modelo de pesos abiertos ejecutado en local sin llamadas a API externas (pesos de Qwen, Llama o DeepSeek). La transparencia sobre los datos de entrenamiento varía según el modelo, así que compara las fichas. Consulta la <a href="/es/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">comparación completa de riesgos RGPD entre LLMs</a> para una herramienta de decisión estructurada.',
           },
         ],
       },
@@ -925,7 +925,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟',
-            a: 'بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">مقارنة مخاطر GDPR الكاملة بين النماذج اللغوية</a> للحصول على أداة قرار منظمة.',
+            a: 'بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">مقارنة مخاطر GDPR الكاملة بين النماذج اللغوية</a> للحصول على أداة قرار منظمة.',
           },
         ],
       },
@@ -1080,14 +1080,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GDPR 규제 데이터에 가장 안전한 LLM은 무엇입니까?',
-            a: 'PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.',
+            a: 'PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.',
           },
         ],
       },
       relatedReading: {
         title: '관련 읽을거리',
         items: [
-          '[LLM GDPR 위험 비교 2026](/ko/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[LLM GDPR 위험 비교 2026](/ko/local-llms/gdpr-llm-risk-comparison)',
           '[Qwen은 GDPR에 안전합니까?](/ko/prompt-bites/is-qwen-gdpr-compliant)',
           '[로컬 LLM이 GDPR 준수에 도움이 됩니까?](/ko/prompt-bites/can-local-llm-help-gdpr)',
           '[Ollama 로컬 설치 가이드](/ko/local-llms/run-first-local-llm)',

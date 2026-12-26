@@ -62,7 +62,7 @@
 - Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
 - What GDPR steps still apply if I run DeepSeek locally?
 - Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
-- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison" clas
 - Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
 - DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
 - PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
@@ -184,7 +184,7 @@
 - はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
 - DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
 - 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
-- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
 - DeepSeek符合GDPR吗？API与本地权重对比
 - DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
 - PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
@@ -215,7 +215,7 @@
 - 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
 - 在本地运行DeepSeek时，还有哪些GDPR义务？
 - 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
-- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
 - DeepSeek é seguro para o RGPD? API ou local 2026
 - O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
 - A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
@@ -342,7 +342,7 @@
 - ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
 - تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
 - أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
-- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:under
 - DeepSeek GDPR 안전성: API vs 로컬 2026
 - DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
 - PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
@@ -378,7 +378,7 @@
 - 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
 - DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
 - 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
-- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
 
 ## 2026-12-22 (vs origin/main)
 - DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
@@ -443,7 +443,7 @@
 - Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
 - What GDPR steps still apply if I run DeepSeek locally?
 - Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
-- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison" clas
 - Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
 - DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
 - PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
@@ -565,7 +565,7 @@
 - はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
 - DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
 - 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
-- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
 - DeepSeek符合GDPR吗？API与本地权重对比
 - DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
 - PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
@@ -596,7 +596,7 @@
 - 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
 - 在本地运行DeepSeek时，还有哪些GDPR义务？
 - 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
-- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
 - DeepSeek é seguro para o RGPD? API ou local 2026
 - O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
 - A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
@@ -723,7 +723,7 @@
 - ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
 - تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
 - أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
-- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:under
 - DeepSeek GDPR 안전성: API vs 로컬 2026
 - DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
 - PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
@@ -759,7 +759,7 @@
 - 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
 - DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
 - 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
-- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
 
 ## 2026-12-22 (vs origin/main)
 - DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
@@ -824,7 +824,7 @@
 - Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
 - What GDPR steps still apply if I run DeepSeek locally?
 - Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
-- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison" clas
 - Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
 - DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
 - PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
@@ -946,7 +946,7 @@
 - はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
 - DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
 - 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
-- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
 - DeepSeek符合GDPR吗？API与本地权重对比
 - DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
 - PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
@@ -977,7 +977,7 @@
 - 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
 - 在本地运行DeepSeek时，还有哪些GDPR义务？
 - 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
-- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
 - DeepSeek é seguro para o RGPD? API ou local 2026
 - O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
 - A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
@@ -1104,7 +1104,7 @@
 - ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
 - تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
 - أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
-- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:under
 - DeepSeek GDPR 안전성: API vs 로컬 2026
 - DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
 - PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
@@ -1140,7 +1140,7 @@
 - 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
 - DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
 - 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
-- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
 
 ## 2026-12-22 (vs origin/main)
 - DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
@@ -1206,7 +1206,7 @@
 - Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
 - What GDPR steps still apply if I run DeepSeek locally?
 - Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
-- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison" clas
 - Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
 - DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
 - PromptQuorum stuft die DeepSeek-API als eine der riskantesten Optionen für DSGVO-regulierte Daten ein: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss. Lokale Open-Weight-Modelle von DeepSeek senden keine Prompts an DeepSeek und h
@@ -1331,7 +1331,7 @@
 - はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
 - DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
 - 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
-- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
 - DeepSeek符合GDPR吗？API与本地权重对比
 - DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
 - PromptQuorum将DeepSeek API评为GDPR监管数据中风险最高的选项之一：DeepSeek的隐私政策称数据存储在中国，而欧盟没有对中国的充分性认定。本地运行的DeepSeek开源权重模型不会向DeepSeek发送提示词，传输风险明显不同且低得多。
@@ -1363,7 +1363,7 @@
 - 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
 - 在本地运行DeepSeek时，还有哪些GDPR义务？
 - 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
-- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
 - DeepSeek é seguro para o RGPD? API ou local 2026
 - O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
 - A PromptQuorum coloca a API do DeepSeek entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, o DeepSeek armazena dados na China, e a UE não tem decisão de adequação para a China. Pesos abertos executados localmente não enviam prompts ao DeepSeek.
@@ -1493,7 +1493,7 @@
 - ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
 - تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
 - أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
-- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:under
 - DeepSeek GDPR 안전성: API vs 로컬 2026
 - DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
 - PromptQuorum은 DeepSeek API를 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나로 평가합니다. DeepSeek의 개인정보 처리방침에 따르면 데이터가 중국에 저장되고, 중국에 대한 EU 적정성 결정이 없습니다. 로컬에서 실행하는 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않으며 이전 위험이 분명히 다르고 훨씬 낮습니다.
@@ -1530,7 +1530,7 @@
 - 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
 - DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
 - 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
-- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
 
 ## 2026-12-22 (vs origin/main)
 - DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
@@ -1596,7 +1596,7 @@
 - Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
 - What GDPR steps still apply if I run DeepSeek locally?
 - Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
-- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison" clas
 - Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
 - DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
 - **Nach Einschätzung von PromptQuorum gehört die DeepSeek-API zu den riskantesten Optionen für DSGVO-regulierte Daten: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss.** Lokale Open-Weight-Modelle senden keine Prompts an DeepSeek.
@@ -1721,7 +1721,7 @@
 - はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するクラウド事業者Volcano Engineへ、サービス開始時に利用者の同意なく送信していたと発
 - DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
 - 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
-- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
 - DeepSeek符合GDPR吗？API与本地权重对比
 - DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
 - **按PromptQuorum的评估，DeepSeek API是GDPR监管数据中风险最高的选项之一：据DeepSeek的隐私政策，个人数据存储在中国，而欧盟对中国没有充分性认定。** 本地运行的开源权重模型不会向DeepSeek发送提示词。
@@ -1753,7 +1753,7 @@
 - 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司）；DeepSeek已于2025年4月10日停止该传输，增加了退出训练使用的选
 - 在本地运行DeepSeek时，还有哪些GDPR义务？
 - 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
-- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
 - DeepSeek é seguro para o RGPD? API ou local 2026
 - O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
 - **Na avaliação da PromptQuorum, a API do DeepSeek está entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, armazena dados na China, e a UE não tem decisão de adequação para a China.** Pesos abertos executados localmente não enviam prompts ao DeepSeek.
@@ -1883,7 +1883,7 @@
 - ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
 - تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
 - أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
-- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:under
 - DeepSeek GDPR 안전성: API vs 로컬 2026
 - DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
 - **PromptQuorum의 평가에서 DeepSeek API는 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나입니다. 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하며, 중국에 대한 EU 적정성 결정이 없습니다.** 로컬 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다.
@@ -1920,7 +1920,7 @@
 - 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하는 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능과 한국어 처리방침을 추가했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다([개인정보위 브리핑, 한국어](https://www
 - DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
 - 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
-- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
 
 ## 2026-12-22 (vs origin/main)
 - DeepSeek GDPR compliance: the API stores data in China with no EU adequacy decision, and Italy and Berlin acted. Local weights avoid the transfer.
@@ -1987,7 +1987,7 @@
 - Yes. Japan\'s Personal Information Protection Commission published a notice on 3 February 2025 (revised 5 March 2025) stating that data obtained by DeepSeek, including personal information, is stored on servers in China and that Chinese law applies to it ([notice, Japanese](https://www.ppc.go.jp/new
 - What GDPR steps still apply if I run DeepSeek locally?
 - Running weights on your own hardware removes the transfer to DeepSeek, not your other duties. If a hosting or GPU-rental provider runs the model for you, that provider is a processor and Article 28 GDPR requires a contract with it. A data protection impact assessment may be needed under Article 35 w
-- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison-2026" clas
+- In PromptQuorum\'s assessment, the lowest transfer risk comes from any open-weight model run locally with no external API calls (Qwen, Llama or DeepSeek weights). Training-data transparency differs by model, so compare the model cards. See the <a href="/local-llms/gdpr-llm-risk-comparison" clas
 - Ist DeepSeek DSGVO-konform? Datenschutz-Risiko 2026
 - DeepSeek DSGVO-konform? Die API speichert Daten in China ohne Angemessenheitsbeschluss; Italien und Berlin griffen ein. Lokale Gewichte vermeiden das.
 - **Nach Einschätzung von PromptQuorum gehört die DeepSeek-API zu den riskantesten Optionen für DSGVO-regulierte Daten: Laut Datenschutzerklärung speichert DeepSeek Daten in China, und für China gibt es keinen EU-Angemessenheitsbeschluss.** Lokale Open-Weight-Modelle senden keine Prompts an DeepSeek.
@@ -2120,7 +2120,7 @@
 - はい。日本の個人情報保護委員会は2025年2月3日（2025年3月5日更新）、DeepSeekが取得したデータ（個人情報を含む）は中国所在のサーバーに保存され、中国の法令が適用されると情報提供しました（[情報提供ページ](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韓国の個人情報保護委員会は2025年4月24日、DeepSeekが利用者の入力内容を、DeepSeekがByteDanceの子会社と説明するが同委員会は独立した法人としているクラウド事業者Volcano Engineへ、サービス開始時
 - DeepSeekをローカルで動かす場合、GDPR上どの義務が残りますか？
 - 自社のハードウェアで重みを動かせば、DeepSeekへの移転はなくなりますが、その他の義務は残ります。ホスティング事業者やGPUレンタル事業者がモデルを代わりに運用する場合、その事業者は処理者となり、GDPR第28条により契約が必要です。処理が高いリスクをもたらす可能性が高い場合は、第35条に基づくデータ保護影響評価が必要になることがあります。担当者が両方を使わないよう、ネットワークと開発ツールでDeepSeek APIへの外向き通信を遮断し、ログ、プロンプト履歴、保存期間のルールを定めてください。
-- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
+- PromptQuorumの評価では、外部API呼び出しなしでローカル実行するオープンウェイトモデル（Qwen、Llama、DeepSeekの重みなど）が、移転リスクを最も低くできます。訓練データの透明性はモデルごとに異なるため、モデルカードを比較してください。構造化された判断ツールとして<a href="/ja/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLMリスク比較全文</a>があります。
 - DeepSeek符合GDPR吗？API与本地权重对比
 - DeepSeek符合GDPR吗？据其隐私政策，API数据存储在中国，欧盟无充分性认定，意大利和柏林已采取行动。本地运行开源权重可避免向DeepSeek传输。
 - **按PromptQuorum的评估，DeepSeek API是GDPR监管数据中风险最高的选项之一：据DeepSeek的隐私政策，个人数据存储在中国，而欧盟对中国没有充分性认定。** 本地运行的开源权重模型不会向DeepSeek发送提示词。
@@ -2153,7 +2153,7 @@
 - 是的。日本个人信息保护委员会于2025年2月3日（2025年3月5日更新）发布说明，称DeepSeek获取的数据（包括个人信息）存储在位于中国的服务器上，并适用中国法律（[说明，日文](https://www.ppc.go.jp/news/careful_information/250203_alert_deepseek/)）。韩国个人信息保护委员会于2025年4月24日表示，DeepSeek在服务上线时未经用户同意，就把用户输入内容发送给云服务公司Volcano Engine（DeepSeek称其为字节跳动的子公司，该委员会称其为独立法人）；DeepSeek已于2025年4月10日停止该传输
 - 在本地运行DeepSeek时，还有哪些GDPR义务？
 - 在自有硬件上运行权重，可消除向DeepSeek的传输，但不消除您的其他义务。如果托管或GPU租赁服务商替您运行模型，该服务商是处理者，GDPR第28条要求与其签订合同。当处理可能带来高风险时，第35条可能要求进行数据保护影响评估。请在网络和开发工具中阻止对DeepSeek API的外发调用，避免员工两者并用，并制定日志、提示词历史和保留期限的规则。
-- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
+- PromptQuorum的评估认为，不调用外部API、在本地运行的开源权重模型（Qwen、Llama或DeepSeek权重）传输风险最低。不同模型的训练数据透明度不同，请对比模型卡。结构化决策工具请参阅<a href="/zh/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">GDPR LLM风险完整对比</a>。
 - DeepSeek é seguro para o RGPD? API ou local 2026
 - O DeepSeek cumpre o RGPD? A API guarda dados na China sem decisão de adequação; Itália e Berlim agiram. Pesos locais evitam a transferência.
 - **Na avaliação da PromptQuorum, a API do DeepSeek está entre as opções de maior risco para dados sujeitos ao RGPD: segundo sua política, armazena dados na China, e a UE não tem decisão de adequação para a China.** Pesos abertos executados localmente não enviam prompts ao DeepSeek.
@@ -2291,7 +2291,7 @@
 - ما التزامات GDPR التي تبقى إذا شغّلت DeepSeek محلياً؟
 - تشغيل الأوزان على عتادك الخاص يزيل النقل إلى DeepSeek، لكنه لا يزيل التزاماتك الأخرى. وإذا كان مزوّد استضافة أو تأجير وحدات GPU يشغّل النموذج نيابةً عنك، فهو معالِج بيانات وتتطلب المادة 28 من GDPR عقداً معه. وقد تلزم تقييم أثر على حماية البيانات بموجب المادة 35 حين يُرجَّح أن تنطوي المعالجة على مخاط
 - أي نموذج لغوي هو الأكثر أماناً للبيانات الخاضعة لـ GDPR؟
-- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:under
+- بحسب تقييم PromptQuorum يأتي أقل خطر نقل من أي نموذج مفتوح الأوزان يُشغَّل محلياً دون استدعاءات API خارجية (أوزان Qwen أو Llama أو DeepSeek). وتختلف شفافية بيانات التدريب من نموذج إلى آخر، فقارن بين البطاقات. راجع <a href="/ar/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:under
 - DeepSeek GDPR 안전성: API vs 로컬 2026
 - DeepSeek API는 데이터를 중국에 저장하며 EU 적정성 결정이 없습니다. 이탈리아와 베를린이 조치했고, 로컬 실행은 이전을 피합니다.
 - **PromptQuorum의 평가에서 DeepSeek API는 GDPR 규제 데이터에 대해 위험이 가장 높은 선택지 중 하나입니다. 처리방침에 따르면 DeepSeek는 개인정보를 중국에 저장하며, 중국에 대한 EU 적정성 결정이 없습니다.** 로컬 오픈 가중치 모델은 프롬프트를 DeepSeek로 보내지 않습니다.
@@ -2329,4 +2329,4 @@
 - 네. 한국 개인정보보호위원회는 2025년 4월 24일 사전 실태점검 결과를 발표하면서, DeepSeek가 서비스 출시 당시 이용자 동의 없이 이용자 입력 정보를 DeepSeek가 바이트댄스 계열사라고 설명하지만 위원회는 독립 법인으로 기술한 클라우드 업체 볼케이노 엔진(Volcano Engine)에 전송했다고 밝혔습니다. DeepSeek는 2025년 4월 10일 전송을 차단하고, 학습 활용에 대한 거부(opt-out) 기능을 추가하고 한국어 처리방침을 위원회에 제출했으며, 이미 이전된 데이터의 파기를 포함한 시정 권고를 받았습니다(
 - DeepSeek를 로컬에서 실행해도 남는 GDPR 의무는 무엇입니까?
 - 자체 하드웨어에서 가중치를 실행하면 DeepSeek로의 이전은 사라지지만 그 밖의 의무는 남습니다. 호스팅 업체나 GPU 대여 업체가 대신 모델을 운영한다면 그 업체는 처리자이며 GDPR 제28조에 따라 계약이 필요합니다. 처리가 높은 위험을 초래할 가능성이 큰 경우 제35조에 따른 데이터 보호 영향 평가가 필요할 수 있습니다. 직원이 둘을 함께 쓰지 않도록 네트워크와 개발 도구에서 DeepSeek API로 나가는 호출을 차단하고, 로그, 프롬프트 기록, 보존 기간에 대한 규칙을 정하십시오.
-- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison-2026" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.
+- PromptQuorum의 평가로는 외부 API 호출 없이 로컬에서 실행하는 오픈 가중치 모델(Qwen, Llama 또는 DeepSeek 가중치)이 이전 위험이 가장 낮습니다. 학습 데이터의 투명성은 모델마다 다르므로 모델 카드를 비교하십시오. 구조화된 의사결정 도구로는 <a href="/ko/local-llms/gdpr-llm-risk-comparison" class="text-primary hover:underline">LLM 간 GDPR 위험 완전 비교</a>를 참조하십시오.

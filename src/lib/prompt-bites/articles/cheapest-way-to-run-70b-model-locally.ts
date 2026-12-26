@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliatePage: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
-    parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
+    parentArticle: '/power-local-llm/best-workstation-build-local-ai',
     leadAnswerBlock: '<strong>The cheapest way to run a 70B Q4 model locally depends on the speed you need and the hardware you already own. Among the routes priced here, the cheapest way to get 48 GB of GPU memory is two used Tesla P40 cards, about $570 for the cards, but they are slow and old. Two used RTX 3090s cost $3,000–3,450 for the cards alone: they are the faster build, not the cheap one.</strong> A complete 64 GB mini PC, the GMKtec EVO-X2, was listed at $2,199.99. If your PC already has 64 GB of RAM, running on the CPU needs no new hardware, at roughly 1–2 tok/s (estimate). For occasional use, consider renting a 48 GB cloud GPU, listed from $0.69 an hour.',
     toc: [
       { label: '70B Options: Price vs Speed', anchor: '#comparison' },
@@ -322,7 +322,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
-    parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
+    parentArticle: '/power-local-llm/best-workstation-build-local-ai',
     leadAnswerBlock: '<strong>Der günstigste Weg, ein 70B-Q4-Modell lokal zu betreiben, hängt davon ab, wie schnell es sein soll und welche Hardware Sie schon haben. Unter den hier bepreisten Wegen kommen Sie mit zwei gebrauchten Tesla P40 am günstigsten an 48 GB GPU-Speicher: rund 570 $ für die Karten – allerdings sind sie langsam und alt. Zwei gebrauchte RTX 3090 kosten allein als Karten 3.000–3.450 $: Das ist der schnellere Aufbau, nicht der billige.</strong> Ein kompletter Mini-PC mit 64 GB, der GMKtec EVO-X2, war für 2.199,99 $ gelistet. Hat Ihr PC bereits 64 GB RAM, brauchen Sie für den CPU-Betrieb keine neue Hardware – bei grob 1–2 Tok/s (Schätzung). Bei gelegentlicher Nutzung lohnt der Blick auf eine gemietete 48-GB-Cloud-GPU, gelistet ab 0,69 $ pro Stunde.',
     toc: [
       { label: '70B-Optionen: Preis und Tempo', anchor: '#comparison' },
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
-    parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
+    parentArticle: '/power-local-llm/best-workstation-build-local-ai',
     leadAnswerBlock: '<strong>La façon la moins chère de faire tourner un modèle 70B Q4 en local dépend de la vitesse voulue et du matériel que vous possédez déjà. Parmi les solutions chiffrées ici, deux Tesla P40 d\'occasion offrent les 48 Go de mémoire GPU les moins chers, environ 570 $ pour les cartes, mais elles sont lentes et anciennes. Deux RTX 3090 d\'occasion coûtent 3 000–3 450 $ pour les seules cartes : c\'est le montage rapide, pas le montage économique.</strong> Un mini PC complet de 64 Go, le GMKtec EVO-X2, était affiché à 2 199,99 $. Si votre PC dispose déjà de 64 Go de RAM, l\'exécution sur CPU ne demande aucun achat, à environ 1–2 tok/s (estimation). Pour un usage occasionnel, envisagez de louer un GPU cloud de 48 Go, affiché à partir de 0,69 $ de l\'heure.',
     toc: [
       { label: 'Options 70B : prix et vitesse', anchor: '#comparison' },
@@ -924,7 +924,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
-    parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
+    parentArticle: '/power-local-llm/best-workstation-build-local-ai',
     leadAnswerBlock: '<strong>70B Q4モデルをローカルで最も安く動かす方法は、必要な速度と手持ちのハードウェアで変わります。このページで価格を確認した方法のうち、48GBのGPUメモリを最も安くそろえられるのは中古Tesla P40 2枚で、カード代は約570ドルです。ただし低速で旧世代です。中古RTX 3090 2枚はカードだけで3,000〜3,450ドルかかります。速い構成であって、安い構成ではありません。</strong> 64GBの完成品ミニPCであるGMKtec EVO-X2は2,199.99ドルで掲載されていました。お使いのPCにすでに64GBのRAMがあれば、CPU実行に追加の購入は不要です（約1〜2 tok/s、推定値）。たまに使う程度なら、1時間0.69ドルから掲載されている48GBクラウドGPUのレンタルを検討してください。',
     toc: [
       { label: '70Bの選択肢：価格と速度', anchor: '#comparison' },
@@ -1200,7 +1200,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
-    parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
+    parentArticle: '/power-local-llm/best-workstation-build-local-ai',
     leadAnswerBlock: '<strong>La forma más barata de ejecutar un modelo 70B Q4 en local depende de la velocidad que necesites y del hardware que ya tengas. Entre las vías con precio en esta página, la forma más barata de conseguir 48 GB de memoria de GPU son dos Tesla P40 de segunda mano, unos 570 $ por las tarjetas, pero son lentas y antiguas. Dos RTX 3090 de segunda mano cuestan 3.000–3.450 $ solo en tarjetas: son el montaje rápido, no el barato.</strong> Un mini PC completo de 64 GB, el GMKtec EVO-X2, figuraba a 2.199,99 $. Si tu PC ya tiene 64 GB de RAM, usar la CPU no requiere comprar nada, a unos 1–2 tok/s (estimación). Para un uso ocasional, valora alquilar una GPU en la nube de 48 GB, listada desde 0,69 $ por hora.',
     toc: [
       { label: 'Opciones 70B: precio y velocidad', anchor: '#comparison' },
@@ -1501,7 +1501,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
-    parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
+    parentArticle: '/power-local-llm/best-workstation-build-local-ai',
     leadAnswerBlock: '<strong>本地运行70B Q4模型哪种方式最便宜，取决于您需要的速度和已有的硬件。在本页核过价格的方案中，凑齐48GB显存最便宜的是两张二手Tesla P40，显卡约570美元，但速度慢、型号老。两张二手RTX 3090仅显卡就要3,000–3,450美元：它是更快的方案，而不是省钱的方案。</strong> 64GB整机迷你主机GMKtec EVO-X2标价2,199.99美元。如果您的电脑已有64GB内存，用CPU运行无需添置硬件，速度约1–2 tok/s（估算）。偶尔使用的话，可以考虑租用标价每小时0.69美元起的48GB云GPU。',
     toc: [
       { label: '70B方案：价格与速度', anchor: '#comparison' },
@@ -1751,7 +1751,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
-    parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
+    parentArticle: '/power-local-llm/best-workstation-build-local-ai',
     leadAnswerBlock: '<strong>A forma mais barata de rodar um modelo 70B Q4 localmente depende da velocidade que você precisa e do hardware que já tem. Entre os caminhos cotados nesta página, o jeito mais barato de conseguir 48 GB de memória de GPU são duas Tesla P40 usadas, cerca de US$ 570 pelas placas, mas elas são lentas e antigas. Duas RTX 3090 usadas custam US$ 3.000–3.450 só em placas: são a montagem rápida, não a barata.</strong> Um mini PC completo de 64 GB, o GMKtec EVO-X2, aparecia por US$ 2.199,99. Se o seu PC já tem 64 GB de RAM, rodar na CPU não exige comprar nada, a cerca de 1–2 tok/s (estimativa). Para uso ocasional, considere alugar uma GPU na nuvem de 48 GB, anunciada a partir de US$ 0,69 por hora. Os preços são em dólar; no Brasil podem variar bastante por causa de impostos de importação.',
     toc: [
       { label: 'Opções 70B: preço e velocidade', anchor: '#comparison' },
@@ -2052,7 +2052,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
-    parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
+    parentArticle: '/power-local-llm/best-workstation-build-local-ai',
     leadAnswerBlock: '<strong>تتوقف أرخص طريقة لتشغيل نموذج 70B بصيغة Q4 محليًا على السرعة التي تحتاجها والعتاد الذي تملكه. من بين الطرق المسعّرة في هذه الصفحة، أرخص طريقة للحصول على 48 جيجابايت من ذاكرة GPU هي بطاقتا Tesla P40 مستعملتان، بنحو 570 دولارًا للبطاقتين، لكنهما بطيئتان وقديمتان. أما بطاقتا RTX 3090 المستعملتان فتكلّفان 3,000–3,450 دولارًا للبطاقتين وحدهما: إنه التجميع الأسرع لا الأرخص.</strong> وكان الحاسوب المصغّر الكامل GMKtec EVO-X2 بذاكرة 64 جيجابايت معروضًا بـ2,199.99 دولارًا. وإذا كان في حاسوبك 64 جيجابايت من RAM بالفعل، فلا يتطلب التشغيل على المعالج أي عتاد جديد، بسرعة تقارب 1–2 رمز/ثانية (تقدير). وللاستخدام المتقطع، فكّر في استئجار GPU سحابي بسعة 48 جيجابايت معروض ابتداءً من 0.69 دولار في الساعة.',
     toc: [
       { label: 'خيارات 70B: السعر والسرعة', anchor: '#comparison' },
@@ -2353,7 +2353,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
-    parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
+    parentArticle: '/power-local-llm/best-workstation-build-local-ai',
     leadAnswerBlock: '<strong>70B Q4 모델을 로컬에서 가장 저렴하게 실행하는 방법은 필요한 속도와 이미 보유한 하드웨어에 따라 달라집니다. 이 페이지에서 가격을 확인한 방법 중 48GB GPU 메모리를 가장 싸게 마련하는 길은 중고 Tesla P40 2장으로, 카드 가격이 약 570달러입니다. 다만 느리고 오래된 카드입니다. 중고 RTX 3090 2장은 카드만 3,000~3,450달러가 듭니다. 더 빠른 구성이지 저렴한 구성은 아닙니다.</strong> 64GB 완제품 미니 PC인 GMKtec EVO-X2는 2,199.99달러에 등록되어 있었습니다. PC에 이미 64GB RAM이 있다면 CPU 실행에는 새 하드웨어가 필요 없으며, 속도는 약 1~2 tok/s(추정)입니다. 가끔 사용한다면 시간당 0.69달러부터 등록된 48GB 클라우드 GPU 대여를 고려해 보십시오.',
     toc: [
       { label: '70B 선택지: 가격과 속도', anchor: '#comparison' },

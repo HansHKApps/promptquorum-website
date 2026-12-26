@@ -720,7 +720,7 @@
 - لبعض نماذج المكتبة وسوم MLX صريحة، مثل `ollama run gemma4:12b-mlx`
 - REST API وأوامر النماذج: `ollama pull`، `ollama list`، `ollama rm`
 - قيد: لا تدريب ولا ضبط دقيق للنماذج
-- مثالي لـ: المبتدئين ومستخدمي API و[التكامل مع Whisper](/ar/power-local-llm/build-local-voice-assistant-2026)
+- مثالي لـ: المبتدئين ومستخدمي API و[التكامل مع Whisper](/ar/power-local-llm/build-local-voice-assistant)
 - النماذج المتوافقة مع Ollama (أمثلة)
 - Llama 3.1 وLlama 3.2 وLlama 3.3
 - Ministral 3 ونماذج Mistral وMixtral
@@ -837,7 +837,7 @@
 - Alguns modelos da biblioteca têm tags MLX explícitas, por exemplo `ollama run gemma4:12b-mlx`
 - API REST e comandos de modelos: `ollama pull`, `ollama list`, `ollama rm`
 - Limitação: sem treinamento nem fine-tuning
-- Ideal para: iniciantes, usuários de API, [integração com Whisper](/pt/power-local-llm/build-local-voice-assistant-2026)
+- Ideal para: iniciantes, usuários de API, [integração com Whisper](/pt/power-local-llm/build-local-voice-assistant)
 - # Instalar o Ollama no Mac\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Baixar e executar um modelo\nollama run llama3.1:8b\n\n# Usar a API REST\ncurl http://localhost:11434/api/generate -d \'{"model": "llama3.1:8b", "prompt": "Olá, como vai?"}\'
 - Modelos compatíveis com o Ollama (exemplos)
 - Llama 3.1, Llama 3.2, Llama 3.3
@@ -913,7 +913,7 @@
 - Ollama: servidor de API embutido. O llama-server também serve.
 - mlx-lm: entre as três, a opção com treino LoRA.
 - llama.cpp: o mesmo código no Mac, Linux e Windows.
-- [Assistente de voz](/pt/power-local-llm/build-local-voice-assistant-2026)
+- [Assistente de voz](/pt/power-local-llm/build-local-voice-assistant)
 - Um modelo em formato MLX, no Ollama ou no mlx-lm. Meça no seu Mac.
 - llama.cpp: qualquer arquivo GGUF.
 - Quando NÃO usar cada framework
@@ -991,7 +991,7 @@
 - Ollama에 따르면 M5, M5 Pro, M5 Max에서 MLX 엔진이 새 GPU Neural Accelerators를 사용합니다([블로그](https://ollama.com/blog/mlx))
 - 일부 라이브러리 모델에는 MLX 전용 태그가 있습니다. 예: `ollama run gemma4:12b-mlx`
 - REST API와 모델 명령: `ollama pull`, `ollama list`, `ollama rm`
-- 최적 용도: 초보자, API 사용자, [Whisper 통합](/ko/power-local-llm/build-local-voice-assistant-2026)
+- 최적 용도: 초보자, API 사용자, [Whisper 통합](/ko/power-local-llm/build-local-voice-assistant)
 - Llama 3.1, Llama 3.2, Llama 3.3
 - Ministral 3, Mistral 및 Mixtral 계열
 - Qwen3, Qwen3.5 및 이후 Qwen 버전
@@ -1041,7 +1041,7 @@
 - Ollama: 내장 API 서버. llama-server도 가능합니다.
 - mlx-lm: 세 가지 중 LoRA 학습이 가능한 선택지.
 - llama.cpp: Mac, Linux, Windows에서 동일한 코드.
-- [음성 어시스턴트](/ko/power-local-llm/build-local-voice-assistant-2026)
+- [음성 어시스턴트](/ko/power-local-llm/build-local-voice-assistant)
 - Ollama 또는 mlx-lm에서 MLX 포맷 모델을 쓰고 본인의 Mac에서 측정하십시오.
 - • 자신의 Python 코드에서 모델 내부를 다루려는 경우
 - **mlx-lm을 사용하지 말아야 할 경우:**
@@ -1073,9 +1073,9 @@
 - • Ollama 0.40.22(2026년 12월 5일), MLX 0.32.5(2026년 11월 25일), MLX LM 0.32.2(2026년 10월 16일), llama.cpp 1.1.1(2026년 12월 4일). 각 프로젝트의 GitHub 릴리스 페이지 기준
 - • 세 가지 모두 자주 바뀌므로 세부 사항에 의존하기 전에 릴리스 페이지를 확인하십시오
 - • 벤치마크 수치는 제3자 또는 공급사 수치이며 PromptQuorum은 테스트하지 않았습니다
-- [로컬 LLM을 위한 Apple Silicon: 완전 가이드](/ko/local-llms/apple-silicon-local-llm-guide-2026)
-- [M5 Pro vs M5 Max 벤치마크 2026](/ko/local-llms/m5-pro-max-llm-benchmarks-2026)
+- [로컬 LLM을 위한 Apple Silicon: 완전 가이드](/ko/local-llms/apple-silicon-local-llm-guide)
+- [M5 Pro vs M5 Max 벤치마크 2026](/ko/local-llms/m5-pro-max-llm-benchmarks)
 - [Mac에서 Ollama: 완전 설치 가이드](/ko/local-llms/ollama-on-mac-apple-silicon-setup-2026)
 - [로컬 LLM에 통합 메모리는 얼마나 필요합니까?](/ko/local-llms/how-much-unified-memory-for-local-llm)
-- [Apple Silicon을 위한 최고의 LLM 모델](/ko/local-llms/best-models-apple-silicon-2026)
+- [Apple Silicon을 위한 최고의 LLM 모델](/ko/local-llms/best-models-apple-silicon)
 - [Apple Silicon M5 Max에서 70B 모델 실행하기](/ko/local-llms/running-70b-models-apple-silicon-m5-max)

@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Quivr Review](/power-local-llm/quivr-self-hosted-knowledge-assistant-review) — background on Quivr; its [repository](https://github.com/The-Vibe-Company/quivr) now describes an engine for search and alerts over incoming documents.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI: Best Local RAG in 2026](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — base context for choosing the desktop RAG platform before scaling.',
-          '[Best Embedding Models for Local RAG in 2026](/power-local-llm/best-embedding-models-local-rag-2026) — embedder choice is the single most consequential decision before indexing 10,000 documents.',
+          '[Best Embedding Models for Local RAG in 2026](/power-local-llm/best-embedding-models-local-rag) — embedder choice is the single most consequential decision before indexing 10,000 documents.',
           '[Local RAG for Private Business Data](/power-local-llm/local-rag-for-private-business-data) — natural escalation when personal-scale RAG meets enterprise compliance requirements.',
           '[RAGFlow: Deep Document Understanding & Citations](/power-local-llm/ragflow-document-understanding-rag-review) — for collections dominated by scanned contracts and tables, not plain text, RAGFlow\'s layout-aware parsing is worth the heavier setup.',
           '[Build Local RAG on Your PDFs in 30 Minutes (Ollama + AnythingLLM)](/power-local-llm/local-rag-on-your-pdfs-step-by-step) — the entry-level setup before you hit the scaling cliff.',
@@ -1085,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Quivr im Test](/de/power-local-llm/quivr-self-hosted-knowledge-assistant-review) — Hintergrund zu Quivr; das [Repository](https://github.com/The-Vibe-Company/quivr) beschreibt inzwischen eine Engine für Suche und Benachrichtigungen über eingehende Dokumente.',
           '[AnythingLLM vs. PrivateGPT vs. Open WebUI: Best Local RAG in 2026](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) – Basis-Kontext zum Wählen der Desktop-RAG-Plattform vor Skalierung.',
-          '[Best Embedding Models for Local RAG in 2026](/de/power-local-llm/best-embedding-models-local-rag-2026) – Embedding-Wahl ist die einzelne wichtigste Entscheidung vor Indexierung von 10.000 Dokumenten.',
+          '[Best Embedding Models for Local RAG in 2026](/de/power-local-llm/best-embedding-models-local-rag) – Embedding-Wahl ist die einzelne wichtigste Entscheidung vor Indexierung von 10.000 Dokumenten.',
           '[Local RAG for Private Business Data](/de/power-local-llm/local-rag-for-private-business-data) – natürliche Eskalation, wenn persönliche-Skalen-RAG Enterprise-Compliance-Anforderungen trifft.',
           '[RAGFlow: Tiefes Dokumentenverständnis & Zitate](/de/power-local-llm/ragflow-document-understanding-rag-review) – für Sammlungen aus gescannten Verträgen und Tabellen statt reinem Text lohnt sich RAGFlows layoutbewusstes Parsing trotz aufwändigerem Setup.',
           '[Build Local RAG on Your PDFs in 30 Minutes (Ollama + AnythingLLM)](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step) – das Eintritts-Level-Setup, bevor Sie die Skalierungs-Klippe treffen.',
@@ -1675,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Test de Quivr](/fr/power-local-llm/quivr-self-hosted-knowledge-assistant-review) — contexte sur Quivr ; son [dépôt](https://github.com/The-Vibe-Company/quivr) décrit désormais un moteur de recherche et d\'alertes sur les documents entrants.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI : Meilleur RAG local en 2026](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) – contexte base pour choisir plateforme RAG desktop avant évolution.',
-          '[Meilleurs modèles embedding pour RAG local en 2026](/fr/power-local-llm/best-embedding-models-local-rag-2026) – choix embedder décision seule plus importante avant indexation 10.000 documents.',
+          '[Meilleurs modèles embedding pour RAG local en 2026](/fr/power-local-llm/best-embedding-models-local-rag) – choix embedder décision seule plus importante avant indexation 10.000 documents.',
           '[RAG local pour données business privées](/fr/power-local-llm/local-rag-for-private-business-data) – escalade naturelle quand RAG scale-personnel rencontre exigences compliance enterprise.',
           '[RAGFlow : compréhension approfondie des documents et citations](/fr/power-local-llm/ragflow-document-understanding-rag-review) – pour des collections dominées par des contrats scannés et des tableaux plutôt que du texte brut, l\'analyse sensible à la mise en page de RAGFlow vaut l\'installation plus lourde.',
           '[Construisez RAG local sur vos PDF en 30 minutes (Ollama + AnythingLLM)](/fr/power-local-llm/local-rag-on-your-pdfs-step-by-step) – setup level-entrée avant vous hittez falaise évolution.',
@@ -2265,7 +2265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Quivrレビュー](/ja/power-local-llm/quivr-self-hosted-knowledge-assistant-review) — Quivrの背景情報。現在の[リポジトリ](https://github.com/The-Vibe-Company/quivr)は、受信文書の検索とアラートを行うエンジンと説明しています。',
           '[AnythingLLM vs PrivateGPT vs Open WebUI : 2026年ベストローカルRAG](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) – スケーリング前に desktop RAG platform 選択のベース文脈。',
-          '[2026年ローカルRAGベスト埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026) – Embedder 選択は10,000ドキュメント索引前の最単独重要決定。',
+          '[2026年ローカルRAGベスト埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag) – Embedder 選択は10,000ドキュメント索引前の最単独重要決定。',
           '[Private ビジネスデータ向けローカルRAG](/ja/power-local-llm/local-rag-for-private-business-data) – personal-scale RAG がenterprise compliance 要件に出会う自然エスカレーション。',
           '[RAGFlow：深い文書理解と引用](/ja/power-local-llm/ragflow-document-understanding-rag-review) – スキャン契約書や表が中心のコレクションでは、プレーンテキストと違いRAGFlowのレイアウト認識解析がセットアップの重さに見合う価値を持つ。',
           '[30分で PDF にローカルRAG 構築（Ollama+AnythingLLM）](/ja/power-local-llm/local-rag-on-your-pdfs-step-by-step) – スケーリング cliff 前の entry-level setup。',
@@ -2855,7 +2855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Quivr 评测](/zh/power-local-llm/quivr-self-hosted-knowledge-assistant-review) — Quivr 背景介绍；其[代码仓库](https://github.com/The-Vibe-Company/quivr)现在描述的是一个对新进文档做搜索和提醒的引擎。',
           '[AnythingLLM vs PrivateGPT vs Open WebUI：2026年本地RAG选型](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 在扩展之前，先了解如何选择桌面端RAG平台的基础背景。',
-          '[2026年本地RAG最佳Embedding模型](/zh/power-local-llm/best-embedding-models-local-rag-2026) — 在索引10000个文档之前，embedder的选择是最关键的一步决策。',
+          '[2026年本地RAG最佳Embedding模型](/zh/power-local-llm/best-embedding-models-local-rag) — 在索引10000个文档之前，embedder的选择是最关键的一步决策。',
           '[面向私有企业数据的本地RAG](/zh/power-local-llm/local-rag-for-private-business-data) — 当个人规模的RAG遇上企业合规要求时的自然升级路径。',
           '[RAGFlow：深度文档理解与引用](/zh/power-local-llm/ragflow-document-understanding-rag-review) — 对于以扫描合同和表格为主而非纯文本的文档集合,RAGFlow的版面感知解析值得更重的部署成本。',
           '[30分钟在你的PDF上搭建本地RAG（Ollama + AnythingLLM）](/zh/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 触及扩展悬崖之前的入门级搭建方案。',
@@ -3445,7 +3445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análisis de Quivr](/es/power-local-llm/quivr-self-hosted-knowledge-assistant-review) — contexto sobre Quivr; su [repositorio](https://github.com/The-Vibe-Company/quivr) describe ahora un motor de búsqueda y alertas sobre documentos entrantes.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI: El mejor RAG local en 2026](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — contexto base para elegir la plataforma RAG de escritorio antes de escalar.',
-          '[Los mejores modelos de embedding para RAG local en 2026](/es/power-local-llm/best-embedding-models-local-rag-2026) — la elección del embedder es la decisión individual más importante antes de indexar 10.000 documentos.',
+          '[Los mejores modelos de embedding para RAG local en 2026](/es/power-local-llm/best-embedding-models-local-rag) — la elección del embedder es la decisión individual más importante antes de indexar 10.000 documentos.',
           '[RAG local para datos empresariales privados](/es/power-local-llm/local-rag-for-private-business-data) — escalada natural cuando el RAG a escala personal se encuentra con requisitos de cumplimiento empresarial.',
           '[RAGFlow: comprensión profunda de documentos y citas](/es/power-local-llm/ragflow-document-understanding-rag-review) — para colecciones dominadas por contratos escaneados y tablas en lugar de texto plano, el análisis sensible al diseño de RAGFlow vale la instalación más pesada.',
           '[Construye RAG local en tus PDFs en 30 minutos (Ollama + AnythingLLM)](/es/power-local-llm/local-rag-on-your-pdfs-step-by-step) — la configuración de nivel básico antes de llegar al precipicio de escalado.',
@@ -4031,7 +4031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Quivr 리뷰](/ko/power-local-llm/quivr-self-hosted-knowledge-assistant-review) — Quivr 배경 설명. 현재 [저장소](https://github.com/The-Vibe-Company/quivr)는 들어오는 문서를 검색하고 알림을 보내는 엔진이라고 설명합니다.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI: 2026년 최고의 로컬 RAG](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 확장하기 전에 데스크톱 RAG 플랫폼을 선택하기 위한 기본 컨텍스트.',
-          '[2026년 로컬 RAG를 위한 최고의 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026) — 임베더 선택은 10,000개 문서를 인덱싱하기 전에 가장 중요한 단일 결정입니다.',
+          '[2026년 로컬 RAG를 위한 최고의 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag) — 임베더 선택은 10,000개 문서를 인덱싱하기 전에 가장 중요한 단일 결정입니다.',
           '[프라이빗 기업 데이터를 위한 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data) — 개인 규모 RAG가 기업 규정 준수 요구사항을 만날 때의 자연스러운 확장.',
           '[RAGFlow: 깊이 있는 문서 이해와 인용](/ko/power-local-llm/ragflow-document-understanding-rag-review) — 순수 텍스트가 아닌 스캔 계약서와 표가 주를 이루는 컬렉션이라면, RAGFlow의 레이아웃 인식 분석은 더 무거운 설치를 감수할 가치가 있습니다.',
           '[30분에 PDF에서 로컬 RAG 구축하기 (Ollama + AnythingLLM)](/ko/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 확장 절벽에 도달하기 전의 기본 수준 설정.',
@@ -4617,7 +4617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do Quivr](/pt/power-local-llm/quivr-self-hosted-knowledge-assistant-review) — contexto sobre o Quivr; o [repositório](https://github.com/The-Vibe-Company/quivr) hoje descreve um mecanismo de busca e alertas sobre documentos recebidos.',
           '[AnythingLLM vs PrivateGPT vs Open WebUI: O melhor RAG local em 2026](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — contexto base para escolher a plataforma RAG de desktop antes de escalar.',
-          '[Os melhores modelos de embedding para RAG local em 2026](/pt/power-local-llm/best-embedding-models-local-rag-2026) — a escolha do embedder é a decisão individual mais importante antes de indexar 10.000 documentos.',
+          '[Os melhores modelos de embedding para RAG local em 2026](/pt/power-local-llm/best-embedding-models-local-rag) — a escolha do embedder é a decisão individual mais importante antes de indexar 10.000 documentos.',
           '[RAG local para dados empresariais privados](/pt/power-local-llm/local-rag-for-private-business-data) — escalonamento natural quando o RAG em escala pessoal encontra requisitos de conformidade empresarial.',
           '[RAGFlow: compreensão profunda de documentos e citações](/pt/power-local-llm/ragflow-document-understanding-rag-review) — para coleções dominadas por contratos escaneados e tabelas em vez de texto simples, a análise sensível ao layout do RAGFlow compensa a instalação mais pesada.',
           '[Construa RAG local nos seus PDFs em 30 minutos (Ollama + AnythingLLM)](/pt/power-local-llm/local-rag-on-your-pdfs-step-by-step) — a configuração de nível básico antes de atingir o penhasco de escalonamento.',
@@ -5203,7 +5203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة Quivr](/ar/power-local-llm/quivr-self-hosted-knowledge-assistant-review) — خلفية عن Quivr؛ ويصف [مستودعه](https://github.com/The-Vibe-Company/quivr) الآن محركاً للبحث والتنبيهات في المستندات الواردة.',
           '[AnythingLLM مقابل PrivateGPT مقابل Open WebUI: أفضل RAG محلي في 2026](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — السياق الأساسي لاختيار منصة RAG لسطح المكتب قبل التوسع.',
-          '[أفضل نماذج التضمين لـ RAG المحلي في 2026](/ar/power-local-llm/best-embedding-models-local-rag-2026) — اختيار أداة التضمين هو القرار الفردي الأهم قبل فهرسة 10,000 مستند.',
+          '[أفضل نماذج التضمين لـ RAG المحلي في 2026](/ar/power-local-llm/best-embedding-models-local-rag) — اختيار أداة التضمين هو القرار الفردي الأهم قبل فهرسة 10,000 مستند.',
           '[RAG محلي للبيانات التجارية الخاصة](/ar/power-local-llm/local-rag-for-private-business-data) — التوسع الطبيعي حين يلتقي RAG على نطاق شخصي بمتطلبات امتثال مؤسسية.',
           '[RAGFlow: فهم عميق للمستندات واستشهادات موثوقة](/ar/power-local-llm/ragflow-document-understanding-rag-review) — لمجموعات تهيمن عليها العقود الممسوحة ضوئيًا والجداول بدلًا من النص العادي، يستحق تحليل RAGFlow الواعي بالتخطيط إعدادًا أثقل.',
           '[بناء RAG محلي على ملفات PDF الخاصة بك في 30 دقيقة (Ollama + AnythingLLM)](/ar/power-local-llm/local-rag-on-your-pdfs-step-by-step) — إعداد المستوى الأساسي قبل الوصول إلى منحدر التوسع.',

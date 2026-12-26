@@ -377,11 +377,11 @@ Article exists but is linked with the wrong cluster prefix. Fix: update the href
 | Live 404 URL | Correct URL | Found on |
 |---|---|---|
 | `/prompt-engineering/prompt-engineering-for-local-models` | `/local-llms/prompt-engineering-for-local-models` | `/prompt-engineering/5-building-blocks-every-prompt-needs` |
-| `/local-llms/local-rag-for-private-business-data` | `/power-local-llm/local-rag-for-private-business-data` | `/local-llms/best-models-apple-silicon-2026` |
+| `/local-llms/local-rag-for-private-business-data` | `/power-local-llm/local-rag-for-private-business-data` | `/local-llms/best-models-apple-silicon` |
 | `/power-local-llm/how-to-install-ollama` | `/local-llms/how-to-install-ollama` | `/power-local-llm/easiest-local-ai-app-windows-mac-linux` |
 | `/prompt-bites/sillytavern-vs-agnai-vs-risuai-roleplay` | `/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay` | `/prompt-bites/sillytavern-chinese-roleplay-setup` |
 | `/prompt-bites/best-local-llm-creative-writing-2026` | `/power-local-llm/best-local-llm-creative-writing-2026` | `/prompt-bites/sillytavern-chinese-roleplay-setup` |
-| `/pt/best-pe-tools-2026` | `/pt/prompt-engineering/best-prompt-engineering-tools-2026` | `/prompt-engineering/best-prompt-engineering-tools-2026` |
+| `/pt/best-pe-tools-2026` | `/pt/prompt-engineering/best-prompt-engineering-tools` | `/prompt-engineering/best-prompt-engineering-tools` |
 | `/ko/prompt-engineering-for-local-models` | `/ko/local-llms/prompt-engineering-for-local-models` | `/ko/prompt-engineering/5-building-blocks-every-prompt-needs` |
 | `/de/prompt-engineering-for-local-models` | `/de/local-llms/prompt-engineering-for-local-models` | `/de/prompt-engineering/5-building-blocks-every-prompt-needs` |
 

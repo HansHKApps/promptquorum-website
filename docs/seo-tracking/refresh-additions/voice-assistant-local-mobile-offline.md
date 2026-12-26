@@ -141,7 +141,7 @@
 - What smartphone includes offline voice assistant functions for privacy?
 - Recent iPhones handle basic Siri commands such as timers and app launches offline, and Android phones can offer on-device speech recognition. Neither is a full offline conversation. For that, add a local app such as Layla, or build the stack above, on a phone with enough memory, and test it in airpl
 - No. Whisper is a speech recognition model: it turns audio into text and does not answer questions. In a local voice assistant it feeds its transcript to a separate LLM, for example Phi-4 Mini running in Ollama or a phone app.
-- [Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026): apps such as PocketPal AI and Private LLM for the iPhone path.
+- [Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone): apps such as PocketPal AI and Private LLM for the iPhone path.
 - Ein vollständig offline arbeitender Sprachassistent auf iPhone oder Android besteht aus drei Komponenten: Whisper (oder On-Device-Diktat) für die Spracherkennung, ein lokales LLM für die Antwort und Piper oder die Systemstimme für die Ausgabe. PromptQuorum schätzt 0,8–1,5 Sekunden vom Sprechende bis
 - Bauen Sie einen Sprachassistenten, der offline läuft: On-Device-Spracherkennung + lokales LLM + Piper oder Systemstimme. Einrichtung für iPhone und Android mit geschätzter Latenz und Akkulast.
 - **Ein vollständig offline arbeitender Sprachassistent braucht drei Komponenten: Whisper Small oder Medium (oder On-Device-Diktat) für die Spracherkennung, ein lokales LLM mit 3B–4B (Phi-4 Mini oder Gemma 3 4B) für die Antwort und Piper TTS oder die Systemstimme für die Ausgabe.** Auf dem iPhone ist 
@@ -270,7 +270,7 @@
 - Welches Smartphone hat Offline-Sprachassistentenfunktionen für den Datenschutz?
 - Aktuelle iPhones erledigen einfache Siri-Befehle wie Timer und App-Start offline, und Android-Telefone können On-Device-Spracherkennung anbieten. Beides ist kein vollwertiges Offline-Gespräch. Dafür installieren Sie eine lokale App wie Layla oder bauen die obige Kette auf einem Telefon mit genug Spe
 - Nein. Whisper ist ein Spracherkennungsmodell: Es wandelt Audio in Text und beantwortet keine Fragen. In einem lokalen Sprachassistenten gibt es das Transkript an ein separates LLM weiter, etwa Phi-4 Mini in Ollama oder in einer Telefon-App.
-- [Best Local LLM Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026): Apps wie PocketPal AI und Private LLM für den iPhone-Weg.
+- [Best Local LLM Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone): Apps wie PocketPal AI und Private LLM für den iPhone-Weg.
 - Un assistant vocal entièrement hors ligne sur iPhone ou Android empile trois composants : Whisper (ou la dictée sur l\'appareil) pour la reconnaissance vocale, un LLM local pour la réponse et Piper ou la voix système pour la sortie. PromptQuorum estime 0,8 à 1,5 seconde entre la fin de la phrase et 
 - Créez un assistant vocal qui fonctionne hors ligne : reconnaissance vocale sur l\'appareil + LLM local + Piper ou voix système. Configuration iPhone et Android, latence et batterie estimées.
 - **Un assistant vocal entièrement hors ligne demande trois composants : Whisper Small ou Medium (ou la dictée sur l\'appareil) pour la reconnaissance vocale, un LLM local de 3B à 4B (Phi-4 Mini ou Gemma 3 4B) pour la réponse, et Piper TTS ou la voix système pour le son.** Sur iPhone, un parcours prat
@@ -400,7 +400,7 @@
 - Quel smartphone propose des fonctions d\'assistant vocal hors ligne pour la confidentialité ?
 - Les iPhone récents traitent hors ligne des commandes Siri simples comme les minuteurs et l\'ouverture d\'apps, et les téléphones Android peuvent proposer la reconnaissance vocale sur l\'appareil. Aucun des deux n\'est une vraie conversation hors ligne. Pour cela, ajoutez une app locale comme Layla o
 - Non. Whisper est un modèle de reconnaissance vocale : il transforme l\'audio en texte et ne répond pas aux questions. Dans un assistant vocal local, il transmet sa transcription à un LLM séparé, par exemple Phi-4 Mini dans Ollama ou dans une app du téléphone.
-- [Best Local LLM Apps pour iPhone 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) : des apps comme PocketPal AI et Private LLM pour le parcours iPhone.
+- [Best Local LLM Apps pour iPhone 2026](/fr/power-local-llm/best-local-llm-apps-iphone) : des apps comme PocketPal AI et Private LLM pour le parcours iPhone.
 - iPhoneやAndroidで完全にオフラインで動く音声アシスタントは、3つの要素でできています。音声認識のWhisper（または端末内の音声入力）、応答を作るローカルLLM、読み上げのPiperまたはシステム音声です。PromptQuorumは、ハイエンド機で話し終えてから最初の音が出るまでを0.8〜1.5秒と推定しています。このガイドではiPhone（Private LLM＋ショートカット）、Android（LaylaまたはTermux＋whisper.cpp）、ハイブリッド（端末で認識＋自宅のOllama）の構成を、遅延と電池の推定値とともに説明します。
 - オフラインで動く音声アシスタントを作る方法。端末内の音声認識＋ローカルLLM＋Piperまたはシステム音声。iPhoneとAndroidの設定と、遅延と電池の推定値。
 - **完全オフラインの音声アシスタントには3つの要素が必要です。音声認識のWhisper SmallかMedium（または端末内の音声入力）、応答用の3B〜4BのローカルLLM（Phi-4 MiniやGemma 3 4B）、音声出力のPiper TTSかシステム音声です。** iPhoneでは、質問を音声入力してPrivate LLMに送り、返答を読み上げるショートカットが実用的です。AndroidではLaylaがローカルチャット、音声入力、読み上げをまとめて提供し、Termux＋whisper.cpp＋Ollamaで自分で組むこともできます。大きなモデルを使うなら、端末で文字起こしをして、テキ
@@ -517,7 +517,7 @@
 - プライバシーのためのオフライン音声アシスタント機能があるスマホは？
 - 最近のiPhoneはタイマーやアプリ起動などの基本的なSiriの指示をオフラインで処理し、Androidは端末内の音声認識を提供できます。どちらも完全なオフライン会話ではありません。そのためには、Laylaのようなローカルアプリを入れるか、十分なメモリのある端末で上記の構成を組み、機内モードで確認してください。
 - いいえ。Whisperは音声を文字にする音声認識モデルで、質問には答えません。ローカル音声アシスタントでは、文字起こしを別のLLM（Ollamaやスマホアプリ上のPhi-4 Miniなど）に渡します。
-- [iPhone向けローカルLLMアプリ（2026年版）](/ja/power-local-llm/best-local-llm-apps-iphone-2026)：iPhone構成で使うPocketPal AIやPrivate LLMなどのアプリ。
+- [iPhone向けローカルLLMアプリ（2026年版）](/ja/power-local-llm/best-local-llm-apps-iphone)：iPhone構成で使うPocketPal AIやPrivate LLMなどのアプリ。
 - 在iPhone或Android上完全离线运行的语音助手由三部分组成：用Whisper（或设备端听写）做语音识别，用本地LLM生成回答，用Piper或系统语音朗读。PromptQuorum估计，在旗舰手机上从说完话到听到第一个声音约0.8–1.5秒。本指南介绍iPhone（Private LLM＋快捷指令）、Android（Layla或Termux＋whisper.cpp）和混合方案（手机识别＋家中的Ollama），延迟和耗电数字均为估计值。
 - 搭建可离线运行的语音助手：设备端语音识别＋本地LLM＋Piper或系统语音。包含iPhone和Android设置，以及估计的延迟和耗电。
 - **完全离线的语音助手需要三个组件：用Whisper Small或Medium（或设备端听写）识别语音，用3B–4B的本地LLM（Phi-4 Mini或Gemma 3 4B）生成回答，用Piper TTS或系统语音输出声音。** 在iPhone上，实用的做法是一个快捷指令：听写问题、发送给Private LLM、朗读回答。在Android上，Layla集成了本地聊天、语音输入和朗读，也可以用Termux＋whisper.cpp＋Ollama自行搭建。想用更大的模型可以走混合方案：手机转写，再把文字发给运行Ollama的Mac或PC。模型下载完成后，设备端步骤无需联网。
@@ -625,7 +625,7 @@
 - 核心部分是普通应用，但快捷指令操作可能变化，Android也可能收紧Termux的后台限制。iOS 27或Android 17这类大版本更新后，请重新做一次飞行模式测试。
 - 近期iPhone可以离线处理计时器、打开应用等基本Siri指令，Android手机可提供设备端语音识别，但两者都不是完整的离线对话。要实现对话，请安装Layla这类本地应用，或在内存足够的手机上搭建上述方案，并在飞行模式下测试。
 - 不是。Whisper是语音识别模型：把音频转成文字，不回答问题。在本地语音助手中，它把转写结果交给另一个LLM，例如Ollama或手机应用中的Phi-4 Mini。
-- [2026年iPhone本地LLM应用推荐](/zh/power-local-llm/best-local-llm-apps-iphone-2026)：适用于iPhone方案的PocketPal AI、Private LLM等应用。
+- [2026年iPhone本地LLM应用推荐](/zh/power-local-llm/best-local-llm-apps-iphone)：适用于iPhone方案的PocketPal AI、Private LLM等应用。
 - Un asistente de voz totalmente sin conexión en iPhone o Android combina tres componentes: Whisper (o el dictado en el dispositivo) para reconocer la voz, un LLM local para la respuesta y Piper o la voz del sistema para hablar. PromptQuorum estima entre 0,8 y 1,5 segundos desde que terminas de hablar
 - Crea un asistente de voz que funciona sin conexión: reconocimiento en el dispositivo + LLM local + Piper o voz del sistema. Configuración para iPhone y Android, con latencia y batería estimadas.
 - **Un asistente de voz totalmente sin conexión necesita tres componentes: Whisper Small o Medium (o el dictado en el dispositivo) para reconocer la voz, un LLM local de 3B a 4B (Phi-4 Mini o Gemma 3 4B) para la respuesta y Piper TTS o la voz del sistema para el audio.** En iPhone, una vía práctica es
@@ -751,7 +751,7 @@
 - ¿Qué smartphone incluye funciones de asistente de voz sin conexión para la privacidad?
 - Los iPhone recientes resuelven sin conexión órdenes básicas de Siri, como temporizadores y abrir apps, y los móviles Android pueden ofrecer reconocimiento de voz en el dispositivo. Ninguno es una conversación completa sin conexión. Para eso, añade una app local como Layla o monta la cadena anterior 
 - No. Whisper es un modelo de reconocimiento de voz: convierte audio en texto y no responde preguntas. En un asistente de voz local entrega la transcripción a un LLM aparte, por ejemplo Phi-4 Mini en Ollama o en una app del móvil.
-- [Best Local LLM Apps para iPhone 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026): apps como PocketPal AI y Private LLM para la vía iPhone.
+- [Best Local LLM Apps para iPhone 2026](/es/power-local-llm/best-local-llm-apps-iphone): apps como PocketPal AI y Private LLM para la vía iPhone.
 - iPhone이나 Android에서 완전히 오프라인으로 동작하는 음성 비서는 세 가지로 구성됩니다. 음성 인식용 Whisper(또는 기기 내 받아쓰기), 답변을 만드는 로컬 LLM, 그리고 읽어 주는 Piper 또는 시스템 음성입니다. PromptQuorum은 플래그십 휴대폰에서 말이 끝난 뒤 첫 소리까지 0.8–1.5초로 추정합니다. 이 가이드는 iPhone(Private LLM + 단축어), Android(Layla 또는 Termux + whisper.cpp), 하이브리드(휴대폰 인식 + 집의 Ollama) 구성을 지연과 배터리 
 - 오프라인에서 동작하는 음성 비서 만들기: 기기 내 음성 인식 + 로컬 LLM + Piper 또는 시스템 음성. iPhone과 Android 설정, 지연과 배터리 추정치를 담았습니다.
 - **완전한 오프라인 음성 비서에는 세 가지가 필요합니다. 음성 인식용 Whisper Small 또는 Medium(또는 기기 내 받아쓰기), 답변용 3B–4B 로컬 LLM(Phi-4 Mini 또는 Gemma 3 4B), 음성 출력용 Piper TTS 또는 시스템 음성입니다.** iPhone에서는 질문을 받아써 Private LLM에 보내고 답을 읽어 주는 단축어가 실용적입니다. Android에서는 Layla가 로컬 채팅, 음성 입력, 읽어 주기를 함께 제공하며, Termux + whisper.cpp + Ollama로 직접 구성할 수도
@@ -866,7 +866,7 @@
 - 개인정보 보호를 위한 오프라인 음성 비서 기능이 있는 스마트폰은?
 - 최신 iPhone은 타이머, 앱 실행 같은 기본 Siri 명령을 오프라인으로 처리하고, Android 휴대폰은 기기 내 음성 인식을 제공할 수 있습니다. 둘 다 완전한 오프라인 대화는 아닙니다. 대화를 원하면 Layla 같은 로컬 앱을 설치하거나 메모리가 충분한 휴대폰에 위 구성을 만들고 비행기 모드에서 시험하십시오.
 - 아닙니다. Whisper는 음성을 텍스트로 바꾸는 음성 인식 모델이며 질문에 답하지 않습니다. 로컬 음성 비서에서는 받아쓴 글을 Ollama나 휴대폰 앱의 Phi-4 Mini 같은 별도 LLM에 전달합니다.
-- [2026년 iPhone용 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026): iPhone 구성에 쓰는 PocketPal AI, Private LLM 등의 앱.
+- [2026년 iPhone용 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone): iPhone 구성에 쓰는 PocketPal AI, Private LLM 등의 앱.
 - Um assistente de voz totalmente offline no iPhone ou no Android combina três componentes: Whisper (ou o ditado no aparelho) para reconhecer a fala, um LLM local para a resposta e Piper ou a voz do sistema para falar. A PromptQuorum estima de 0,8 a 1,5 segundo do fim da fala até o primeiro som em cel
 - Monte um assistente de voz que funciona offline: reconhecimento no aparelho + LLM local + Piper ou voz do sistema. Configuração para iPhone e Android, com latência e bateria estimadas.
 - **Um assistente de voz totalmente offline precisa de três componentes: Whisper Small ou Medium (ou o ditado no aparelho) para reconhecer a fala, um LLM local de 3B a 4B (Phi-4 Mini ou Gemma 3 4B) para a resposta e Piper TTS ou a voz do sistema para o áudio.** No iPhone, um caminho prático é um atalh
@@ -993,7 +993,7 @@
 - Qual smartphone tem funções de assistente de voz offline para privacidade?
 - iPhones recentes atendem offline comandos básicos da Siri, como timers e abrir apps, e celulares Android podem oferecer reconhecimento de fala no aparelho. Nenhum é uma conversa completa offline. Para isso, adicione um app local como o Layla ou monte a cadeia acima em um celular com memória suficien
 - Não. O Whisper é um modelo de reconhecimento de fala: transforma áudio em texto e não responde perguntas. Em um assistente de voz local, ele entrega a transcrição a um LLM separado, por exemplo o Phi-4 Mini no Ollama ou em um app do celular.
-- [Best Local LLM Apps para iPhone 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026): apps como PocketPal AI e Private LLM para o caminho do iPhone.
+- [Best Local LLM Apps para iPhone 2026](/pt/power-local-llm/best-local-llm-apps-iphone): apps como PocketPal AI e Private LLM para o caminho do iPhone.
 - يتكون المساعد الصوتي الذي يعمل دون اتصال على iPhone أو Android من ثلاثة أجزاء: Whisper (أو الإملاء على الجهاز) للتعرّف على الكلام، ونموذج LLM محلي للإجابة، وPiper أو صوت النظام للنطق. تقدّر PromptQuorum أن أول صوت يصل بعد 0.8–1.5 ثانية من انتهاء كلامك على الهواتف الرائدة. يغطي هذا الدليل مسار iPhone
 - Whisper STT محلي + LLM على الجهاز + Piper TTS أو صوت النظام على iPhone وAndroid، مع مسار هجين عبر Ollama. زمن الاستجابة والبطارية والخصوصية.
 - أنشئ مساعدًا صوتيًا يعمل دون اتصال: تعرّف على الكلام على الجهاز مع LLM محلي وPiper أو صوت النظام. إعداد iPhone وAndroid مع تقديرات للتأخير والبطارية.
@@ -1121,4 +1121,4 @@
 - أي هاتف ذكي يتضمن وظائف مساعد صوتي دون اتصال لحماية الخصوصية؟
 - تنفّذ هواتف iPhone الحديثة أوامر Siri الأساسية مثل المؤقتات وفتح التطبيقات دون اتصال، ويمكن لهواتف Android توفير التعرّف على الكلام على الجهاز. ولا يمثل أي منهما محادثة كاملة دون اتصال. لذلك أضف تطبيقًا محليًا مثل Layla أو ركّب السلسلة أعلاه على هاتف بذاكرة كافية واختبرها في وضع الطيران.
 - لا. Whisper نموذج للتعرّف على الكلام: يحوّل الصوت إلى نص ولا يجيب عن الأسئلة. في المساعد الصوتي المحلي يسلّم النص إلى نموذج LLM منفصل، مثل Phi-4 Mini داخل Ollama أو تطبيق على الهاتف.
-- [أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026): تطبيقات مثل PocketPal AI وPrivate LLM لمسار iPhone.
+- [أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone): تطبيقات مثل PocketPal AI وPrivate LLM لمسار iPhone.

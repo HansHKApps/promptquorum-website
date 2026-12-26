@@ -100,7 +100,7 @@
 - [Running Local AI on the Galaxy S26](/local-llms/galaxy-s26-local-ai-on-device-2026) -- what Galaxy AI runs locally
 - [Mobile Local LLMs](/local-llms/mobile-local-llms) -- apps and model sizes for phones
 - [Apple On-Device AI vs Local LLMs](/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence and your own models
-- [HBM Memory and On-Device AI](/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- why memory matters
+- [HBM Memory and On-Device AI](/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- why memory matters
 - [Local LLM Security and Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) -- what to check before trusting a setup
 - [Apple: Siri AI release, supported devices and regions](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: more Siri AI languages](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -194,7 +194,7 @@
 - [갤럭시 S26의 로컬 AI](/ko/local-llms/galaxy-s26-local-ai-on-device-2026) -- 갤럭시 AI가 기기에서 실행하는 것
 - [모바일 로컬 LLM](/ko/local-llms/mobile-local-llms) -- 앱과 모델 크기
 - [애플 온디바이스 AI vs 로컬 LLM](/ko/local-llms/apple-on-device-ai-vs-local-llms) -- 애플 인텔리전스와 내 모델
-- [HBM 메모리와 온디바이스 AI](/ko/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- 메모리가 중요한 이유
+- [HBM 메모리와 온디바이스 AI](/ko/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- 메모리가 중요한 이유
 - [로컬 LLM 보안 및 개인정보 점검표](/ko/local-llms/local-llm-security-privacy-checklist) -- 신뢰하기 전 점검
 - [Apple: Siri AI 출시, 지원 기기와 지역](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: Siri AI 지원 언어 추가](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -307,7 +307,7 @@
 - [IA local en el Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device-2026) -- qué ejecuta Galaxy AI en local
 - [LLM locales en el móvil](/es/local-llms/mobile-local-llms) -- apps y tamaños de modelos
 - [IA local de Apple frente a LLM locales](/es/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence y tus modelos
-- [Memoria HBM e IA en el dispositivo](/es/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- por qué importa la memoria
+- [Memoria HBM e IA en el dispositivo](/es/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- por qué importa la memoria
 - [Checklist de seguridad y privacidad de LLM locales](/es/local-llms/local-llm-security-privacy-checklist) -- qué revisar antes de confiar
 - [Apple: lanzamiento de Siri AI, dispositivos y regiones](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: más idiomas para Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -397,7 +397,7 @@
 - [Galaxy S26でのローカルAI](/ja/local-llms/galaxy-s26-local-ai-on-device-2026) -- Galaxy AIが端末内で実行する処理
 - [モバイルでのローカルLLM](/ja/local-llms/mobile-local-llms) -- アプリとモデルサイズ
 - [AppleのオンデバイスAIとローカルLLM](/ja/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligenceと自分のモデル
-- [HBMメモリーとオンデバイスAI](/ja/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- メモリーが重要な理由
+- [HBMメモリーとオンデバイスAI](/ja/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- メモリーが重要な理由
 - [ローカルLLMのセキュリティとプライバシー確認項目](/ja/local-llms/local-llm-security-privacy-checklist) -- 信頼する前の確認
 - [Apple：Siri AIの提供開始、対応端末と地域](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple：Siri AIの対応言語追加](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -488,7 +488,7 @@
 - [Galaxy S26 上的本地 AI](/zh/local-llms/galaxy-s26-local-ai-on-device-2026) -- Galaxy AI 在本地运行什么
 - [手机本地 LLM](/zh/local-llms/mobile-local-llms) -- 应用与模型大小
 - [Apple 端侧 AI 与本地 LLM](/zh/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence 与自有模型
-- [HBM 内存与端侧 AI](/zh/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- 内存为何重要
+- [HBM 内存与端侧 AI](/zh/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- 内存为何重要
 - [本地 LLM 安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist) -- 信任前应检查什么
 - [Apple：Siri AI 发布、支持设备与地区](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple：Siri AI 新增语言](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -602,7 +602,7 @@
 - [IA local no Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device-2026) -- o que o Galaxy AI roda no aparelho
 - [LLMs locais no celular](/pt/local-llms/mobile-local-llms) -- apps e tamanhos de modelos
 - [IA da Apple no aparelho vs LLMs locais](/pt/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence e seus modelos
-- [Memória HBM e IA no aparelho](/pt/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- por que a memória importa
+- [Memória HBM e IA no aparelho](/pt/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- por que a memória importa
 - [Checklist de segurança e privacidade de LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) -- o que conferir antes de confiar
 - [Apple: lançamento da Siri AI, aparelhos e regiões](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: mais idiomas para a Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -715,7 +715,7 @@
 - [الذكاء الاصطناعي المحلي على Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device-2026) -- ما يشغّله Galaxy AI محليًا
 - [النماذج المحلية على الهاتف](/ar/local-llms/mobile-local-llms) -- التطبيقات وأحجام النماذج
 - [ذكاء Apple على الجهاز مقابل النماذج المحلية](/ar/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence ونماذجك
-- [ذاكرة HBM والذكاء على الجهاز](/ar/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- لماذا تهم الذاكرة
+- [ذاكرة HBM والذكاء على الجهاز](/ar/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- لماذا تهم الذاكرة
 - [قائمة فحص أمان وخصوصية النماذج المحلية](/ar/local-llms/local-llm-security-privacy-checklist) -- ما تتحقق منه قبل الثقة
 - [Apple: إطلاق Siri AI والأجهزة والمناطق](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: لغات جديدة لـ Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -829,7 +829,7 @@
 - [Lokale KI auf dem Galaxy S26](/de/local-llms/galaxy-s26-local-ai-on-device-2026) -- was Galaxy AI lokal ausführt
 - [Mobile lokale LLMs](/de/local-llms/mobile-local-llms) -- Apps und Modellgrößen für Telefone
 - [Apples On-Device-KI vs. lokale LLMs](/de/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence und eigene Modelle
-- [HBM-Speicher und On-Device-KI](/de/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- warum Speicher zählt
+- [HBM-Speicher und On-Device-KI](/de/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- warum Speicher zählt
 - [Checkliste Sicherheit und Datenschutz für lokale LLMs](/de/local-llms/local-llm-security-privacy-checklist) -- was Sie vorher prüfen sollten
 - [Apple: Start von Siri AI, Geräte und Regionen](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: weitere Sprachen für Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -947,7 +947,7 @@
 - [L\'IA locale sur le Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device-2026) -- ce que Galaxy AI exécute en local
 - [LLM locaux sur mobile](/fr/local-llms/mobile-local-llms) -- applications et tailles de modèles
 - [IA embarquée d\'Apple ou LLM locaux](/fr/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence et vos modèles
-- [Mémoire HBM et IA embarquée](/fr/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- pourquoi la mémoire compte
+- [Mémoire HBM et IA embarquée](/fr/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- pourquoi la mémoire compte
 - [Checklist sécurité et confidentialité des LLM locaux](/fr/local-llms/local-llm-security-privacy-checklist) -- à vérifier avant de faire confiance
 - [Apple : lancement de Siri AI, appareils et régions](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple : nouvelles langues pour Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -1063,7 +1063,7 @@
 - [Running Local AI on the Galaxy S26](/local-llms/galaxy-s26-local-ai-on-device-2026) -- what Galaxy AI runs locally
 - [Mobile Local LLMs](/local-llms/mobile-local-llms) -- apps and model sizes for phones
 - [Apple On-Device AI vs Local LLMs](/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence and your own models
-- [HBM Memory and On-Device AI](/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- why memory matters
+- [HBM Memory and On-Device AI](/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- why memory matters
 - [Local LLM Security and Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) -- what to check before trusting a setup
 - [Apple: Siri AI release, supported devices and regions](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: more Siri AI languages](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -1158,7 +1158,7 @@
 - [갤럭시 S26의 로컬 AI](/ko/local-llms/galaxy-s26-local-ai-on-device-2026) -- 갤럭시 AI가 기기에서 실행하는 것
 - [모바일 로컬 LLM](/ko/local-llms/mobile-local-llms) -- 앱과 모델 크기
 - [애플 온디바이스 AI vs 로컬 LLM](/ko/local-llms/apple-on-device-ai-vs-local-llms) -- 애플 인텔리전스와 내 모델
-- [HBM 메모리와 온디바이스 AI](/ko/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- 메모리가 중요한 이유
+- [HBM 메모리와 온디바이스 AI](/ko/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- 메모리가 중요한 이유
 - [로컬 LLM 보안 및 개인정보 점검표](/ko/local-llms/local-llm-security-privacy-checklist) -- 신뢰하기 전 점검
 - [Apple: Siri AI 출시, 지원 기기와 지역](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: Siri AI 지원 언어 추가](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -1273,7 +1273,7 @@
 - [IA local en el Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device-2026) -- qué ejecuta Galaxy AI en local
 - [LLM locales en el móvil](/es/local-llms/mobile-local-llms) -- apps y tamaños de modelos
 - [IA local de Apple frente a LLM locales](/es/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence y tus modelos
-- [Memoria HBM e IA en el dispositivo](/es/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- por qué importa la memoria
+- [Memoria HBM e IA en el dispositivo](/es/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- por qué importa la memoria
 - [Checklist de seguridad y privacidad de LLM locales](/es/local-llms/local-llm-security-privacy-checklist) -- qué revisar antes de confiar
 - [Apple: lanzamiento de Siri AI, dispositivos y regiones](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: más idiomas para Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -1364,7 +1364,7 @@
 - [Galaxy S26でのローカルAI](/ja/local-llms/galaxy-s26-local-ai-on-device-2026) -- Galaxy AIが端末内で実行する処理
 - [モバイルでのローカルLLM](/ja/local-llms/mobile-local-llms) -- アプリとモデルサイズ
 - [AppleのオンデバイスAIとローカルLLM](/ja/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligenceと自分のモデル
-- [HBMメモリーとオンデバイスAI](/ja/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- メモリーが重要な理由
+- [HBMメモリーとオンデバイスAI](/ja/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- メモリーが重要な理由
 - [ローカルLLMのセキュリティとプライバシー確認項目](/ja/local-llms/local-llm-security-privacy-checklist) -- 信頼する前の確認
 - [Apple：Siri AIの提供開始、対応端末と地域](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple：Siri AIの対応言語追加](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -1456,7 +1456,7 @@
 - [Galaxy S26 上的本地 AI](/zh/local-llms/galaxy-s26-local-ai-on-device-2026) -- Galaxy AI 在本地运行什么
 - [手机本地 LLM](/zh/local-llms/mobile-local-llms) -- 应用与模型大小
 - [Apple 端侧 AI 与本地 LLM](/zh/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence 与自有模型
-- [HBM 内存与端侧 AI](/zh/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- 内存为何重要
+- [HBM 内存与端侧 AI](/zh/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- 内存为何重要
 - [本地 LLM 安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist) -- 信任前应检查什么
 - [Apple：Siri AI 发布、支持设备与地区](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple：Siri AI 新增语言](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -1572,7 +1572,7 @@
 - [IA local no Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device-2026) -- o que o Galaxy AI roda no aparelho
 - [LLMs locais no celular](/pt/local-llms/mobile-local-llms) -- apps e tamanhos de modelos
 - [IA da Apple no aparelho vs LLMs locais](/pt/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence e seus modelos
-- [Memória HBM e IA no aparelho](/pt/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- por que a memória importa
+- [Memória HBM e IA no aparelho](/pt/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- por que a memória importa
 - [Checklist de segurança e privacidade de LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) -- o que conferir antes de confiar
 - [Apple: lançamento da Siri AI, aparelhos e regiões](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: mais idiomas para a Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -1687,7 +1687,7 @@
 - [الذكاء الاصطناعي المحلي على Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device-2026) -- ما يشغّله Galaxy AI محليًا
 - [النماذج المحلية على الهاتف](/ar/local-llms/mobile-local-llms) -- التطبيقات وأحجام النماذج
 - [ذكاء Apple على الجهاز مقابل النماذج المحلية](/ar/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence ونماذجك
-- [ذاكرة HBM والذكاء على الجهاز](/ar/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- لماذا تهم الذاكرة
+- [ذاكرة HBM والذكاء على الجهاز](/ar/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- لماذا تهم الذاكرة
 - [قائمة فحص أمان وخصوصية النماذج المحلية](/ar/local-llms/local-llm-security-privacy-checklist) -- ما تتحقق منه قبل الثقة
 - [Apple: إطلاق Siri AI والأجهزة والمناطق](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: لغات جديدة لـ Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -1803,7 +1803,7 @@
 - [Lokale KI auf dem Galaxy S26](/de/local-llms/galaxy-s26-local-ai-on-device-2026) -- was Galaxy AI lokal ausführt
 - [Mobile lokale LLMs](/de/local-llms/mobile-local-llms) -- Apps und Modellgrößen für Telefone
 - [Apples On-Device-KI vs. lokale LLMs](/de/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence und eigene Modelle
-- [HBM-Speicher und On-Device-KI](/de/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- warum Speicher zählt
+- [HBM-Speicher und On-Device-KI](/de/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- warum Speicher zählt
 - [Checkliste Sicherheit und Datenschutz für lokale LLMs](/de/local-llms/local-llm-security-privacy-checklist) -- was Sie vorher prüfen sollten
 - [Apple: Start von Siri AI, Geräte und Regionen](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple: weitere Sprachen für Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
@@ -1923,7 +1923,7 @@
 - [L\'IA locale sur le Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device-2026) -- ce que Galaxy AI exécute en local
 - [LLM locaux sur mobile](/fr/local-llms/mobile-local-llms) -- applications et tailles de modèles
 - [IA embarquée d\'Apple ou LLM locaux](/fr/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence et vos modèles
-- [Mémoire HBM et IA embarquée](/fr/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026) -- pourquoi la mémoire compte
+- [Mémoire HBM et IA embarquée](/fr/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- pourquoi la mémoire compte
 - [Checklist sécurité et confidentialité des LLM locaux](/fr/local-llms/local-llm-security-privacy-checklist) -- à vérifier avant de faire confiance
 - [Apple : lancement de Siri AI, appareils et régions](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
 - [Apple : nouvelles langues pour Siri AI](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)

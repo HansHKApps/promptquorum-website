@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliatePage: true,
     publishDate: '2026-05-26',
     dateModified: '2026-12-23',
-    parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
+    parentArticle: '/local-llms/cloud-gpu-rental-comparison',
     leadAnswerBlock: '**For QLoRA fine-tuning of Llama 3.1 8B or Qwen3 14B in 2026, an RTX 4090 24GB on Runpod Secure Cloud at $0.89/hr or an RTX A6000 48GB at $0.69/hr both stay under $1/hour. Vast.ai RTX 3090 (24 GB) listings are a marketplace option for 7B runs; their rates were not verified for this update. Runpod rates are from Runpod\'s pricing page, read on 23 December 2026; a typical fine-tuning run costs roughly $1.78–$3.56 at the RTX 4090 rate.**',
     quickAnswerTop: {
       question: 'What is the cheapest cloud GPU for fine-tuning a local LLM?',
@@ -218,7 +218,7 @@ schema: { '@type': 'TechArticle', headline: 'Best Cloud GPU for LLM Fine-Tuning 
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-12-23',
-    parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
+    parentArticle: '/local-llms/cloud-gpu-rental-comparison',
     leadAnswerBlock: '**Für QLoRA-Fine-Tuning von Llama 3.1 8B oder Qwen3 14B 2026 bleiben eine RTX 4090 24GB auf Runpod Secure Cloud für 0,89 $/Std. oder eine RTX A6000 48GB für 0,69 $/Std. unter 1 $/Stunde. Vast.ai-Angebote für die RTX 3090 (24 GB) sind eine Marktplatz-Option für 7B-Läufe; ihre Preise wurden für diese Aktualisierung nicht verifiziert. Die Runpod-Preise stammen von Runpods Preisseite, gelesen am 23. Dezember 2026; ein typischer Fine-Tuning-Lauf kostet beim RTX-4090-Preis etwa 1,78–3,56 $.**',
     quickAnswerTop: {
       question: 'Was ist die günstigste Cloud-GPU für Fine-Tuning eines lokalen LLMs?',
@@ -419,7 +419,7 @@ schema: { '@type': 'TechArticle', headline: 'Cloud-GPU für LLM-Fine-Tuning unte
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-12-23',
-    parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
+    parentArticle: '/local-llms/cloud-gpu-rental-comparison',
     leadAnswerBlock: '**Pour fine-tuner Llama 3.1 8B ou Qwen3 14B avec QLoRA en 2026, une RTX 4090 24 Go sur Runpod Secure Cloud à 0,89 $/h ou une RTX A6000 48 Go à 0,69 $/h restent sous 1 $/heure. Les offres RTX 3090 (24 Go) de Vast.ai sont une option de marketplace pour les runs 7B ; leurs tarifs n\'ont pas été vérifiés pour cette mise à jour. Les tarifs Runpod proviennent de la page de tarifs de Runpod, lue le 23 décembre 2026 ; un run type coûte environ 1,78–3,56 $ au tarif de la RTX 4090.**',
     quickAnswerTop: {
       question: 'Quel est le GPU cloud le moins cher pour fine-tuner un LLM local ?',
@@ -620,7 +620,7 @@ schema: { '@type': 'TechArticle', headline: 'Meilleur GPU cloud pour fine-tuner 
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-12-23',
-    parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
+    parentArticle: '/local-llms/cloud-gpu-rental-comparison',
     leadAnswerBlock: '**2026年にQLoRAでLlama 3.1 8BまたはQwen3 14Bをファインチューニングするなら、Runpod Secure CloudのRTX 4090 24GB（0.89ドル/時）またはRTX A6000 48GB（0.69ドル/時）で時間1ドルを下回ります。Vast.aiのRTX 3090（24GB）はマーケットプレイスの選択肢ですが、料金は今回の更新では未確認です。Runpodの料金は2026年12月23日に読み取ったRunpod料金ページに基づきます。一般的な実行は、RTX 4090の料金で約1.78〜3.56ドルです。**',
     quickAnswerTop: {
       question: 'ローカルLLMのファインチューニングに最安のクラウドGPUは何ですか？',
@@ -821,7 +821,7 @@ schema: { '@type': 'TechArticle', headline: 'LLMファインチューニング�
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-12-23',
-    parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
+    parentArticle: '/local-llms/cloud-gpu-rental-comparison',
     leadAnswerBlock: '**2026年用QLoRA微调Llama 3.1 8B或Qwen3 14B，Runpod Secure Cloud上的RTX 4090 24GB（0.89美元/小时）或RTX A6000 48GB（0.69美元/小时）都低于每小时1美元。Vast.ai上的RTX 3090（24GB）是适合7B任务的市场选项，但其价格未在本次更新中核实。Runpod价格取自2026年12月23日读取的Runpod定价页面；按RTX 4090的价格，典型微调运行约需1.78–3.56美元。**',
     quickAnswerTop: {
       question: '微调本地LLM最便宜的云GPU是什么？',
@@ -1022,7 +1022,7 @@ schema: { '@type': 'TechArticle', headline: '2026年LLM微调云GPU（每小时�
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-12-23',
-    parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
+    parentArticle: '/local-llms/cloud-gpu-rental-comparison',
     leadAnswerBlock: '**Para fine-tuning con QLoRA de Llama 3.1 8B o Qwen3 14B en 2026, una RTX 4090 24GB en Runpod Secure Cloud a $0.89/hora o una RTX A6000 48GB a $0.69/hora quedan por debajo de $1/hora. Las ofertas de RTX 3090 (24 GB) en Vast.ai son una opción de marketplace para ejecuciones de 7B; sus tarifas no se verificaron en esta actualización. Las tarifas de Runpod provienen de la página de precios de Runpod, leída el 23 de diciembre de 2026; una ejecución típica cuesta unos $1.78–$3.56 a la tarifa de la RTX 4090.**',
     quickAnswerTop: {
       question: '¿Cuál es la GPU cloud más barata para fine-tuning de un LLM local?',
@@ -1223,7 +1223,7 @@ schema: { '@type': 'TechArticle', headline: 'Mejor GPU cloud para fine-tuning de
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-12-23',
-    parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
+    parentArticle: '/local-llms/cloud-gpu-rental-comparison',
     leadAnswerBlock: '**Para fine-tuning com QLoRA de Llama 3.1 8B ou Qwen3 14B em 2026, uma RTX 4090 24GB no Runpod Secure Cloud a $0,89/hora ou uma RTX A6000 48GB a $0,69/hora ficam abaixo de $1/hora. As ofertas de RTX 3090 (24 GB) na Vast.ai são uma opção de marketplace para execuções de 7B; as tarifas não foram verificadas nesta atualização. As tarifas da Runpod vêm da página de preços da Runpod, lida em 23 de dezembro de 2026; uma execução típica custa cerca de $1,78–$3,56 à tarifa da RTX 4090.**',
     quickAnswerTop: {
       question: 'Qual é a GPU cloud mais barata para fine-tuning de um LLM local?',
@@ -1424,7 +1424,7 @@ schema: { '@type': 'TechArticle', headline: 'Melhor GPU cloud para fine-tuning d
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-12-23',
-    parentArticle: '/ar/local-llms/cloud-gpu-rental-comparison-2026',
+    parentArticle: '/ar/local-llms/cloud-gpu-rental-comparison',
     leadAnswerBlock: '**للضبط الدقيق لـ Llama 3.1 8B أو Qwen3 14B بـ QLoRA في 2026، يبقى كلٌّ من RTX 4090 24GB على Runpod Secure Cloud بـ0.89 دولار/ساعة وRTX A6000 48GB بـ0.69 دولار/ساعة أقل من دولار/ساعة. وتُعدّ عروض RTX 3090 (24 GB) على Vast.ai خيارًا من السوق لتشغيلات 7B، لكن أسعارها لم يتم التحقق منها في هذا التحديث. وتأتي أسعار Runpod من صفحة الأسعار الخاصة بها، التي قُرئت في 23 ديسمبر 2026؛ وتكلف جلسة الضبط النموذجية نحو 1.78–3.56 دولار بسعر RTX 4090.**',
     quickAnswerTop: {
       question: 'ما أرخص معالج رسومات سحابي للضبط الدقيق للنماذج اللغوية الكبيرة المحلية؟',
@@ -1625,7 +1625,7 @@ schema: { '@type': 'TechArticle', headline: 'أفضل معالج رسومات س
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-12-23',
-    parentArticle: '/local-llms/cloud-gpu-rental-comparison-2026',
+    parentArticle: '/local-llms/cloud-gpu-rental-comparison',
     leadAnswerBlock: '**2026년 QLoRA로 Llama 3.1 8B 또는 Qwen3 14B를 파인튜닝한다면 Runpod Secure Cloud의 RTX 4090 24GB($0.89/시간)나 RTX A6000 48GB($0.69/시간) 모두 시간당 $1을 밑돕니다. Vast.ai의 RTX 3090(24GB)은 마켓플레이스 선택지이지만, 요금은 이번 업데이트에서 확인하지 못했습니다. Runpod 요금은 2026년 12월 23일에 읽은 Runpod 요금 페이지 기준이며, 일반적인 실행은 RTX 4090 요금으로 약 $1.78–$3.56입니다.**',
     quickAnswerTop: {
       question: '로컬 LLM 파인튜닝을 위한 가장 저렴한 클라우드 GPU는 무엇입니까?',

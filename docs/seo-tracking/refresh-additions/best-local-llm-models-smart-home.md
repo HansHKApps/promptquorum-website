@@ -25,7 +25,7 @@
 - Controlling a home does not need a giant model — it needs one that responds fast and reliably outputs structured commands the hub can execute. Small models in the 3B to 9B range do this well and run on modest hardware. For wider model rankings see the best local LLMs guide; this guide focuses on the
 - Qwen3.5 (4B, 9B) and Qwen3 (4B, 8B) from Alibaba and Gemma 4 (Google) are the main candidates here
 - Qwen3, Qwen3.5, Gemma 4, Phi-4-mini, and Llama 3.2 carry the tools tag on Ollama; Gemma 3 does not
-- For wider model rankings and mechanics, see the [best local LLMs guide](/local-llms/best-local-llms-2026)
+- For wider model rankings and mechanics, see the [best local LLMs guide](/local-llms/best-local-llms)
 - **Pick a model with tool support: the Home Assistant Ollama integration can only control devices with such models, and it uses `qwen3:4b-instruct` by default.** Use a 4B model on light hardware and an 8B–9B model when you have a GPU or NPU. Tool support does not guarantee reliable actions, so test w
 - **Qwen3.5 4B (Alibaba):** a current 4B model with tool and thinking support; it scores 81.1% on the assist set of the [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) — `qwen3.5:4b`.
 - **Qwen3.5 9B (Alibaba):** the default `qwen3.5` tag, with tool support; PromptQuorum has not tested it for home control — `qwen3.5:9b`.
@@ -38,7 +38,7 @@
 - Larger current model; GPU
 - 67.0% leaderboard assist score
 - Mid-size; 83.5% assist score
-- Footprints are approximate and depend on quantization — for VRAM and quantization depth, see the [best local LLMs guide](/local-llms/best-local-llms-2026).
+- Footprints are approximate and depend on quantization — for VRAM and quantization depth, see the [best local LLMs guide](/local-llms/best-local-llms).
 - Download size of local models for smart home control: Qwen3 4B and Phi-4-mini about 2.5 GB, Gemma 3 4B about 3.4 GB (chat only), Qwen3 8B about 5 GB.
 - **Raspberry Pi / low-power:** Qwen3 4B or Llama 3.2 3B, accepting slower responses.
 - **Mini PC with GPU/NPU:** Qwen3.5 9B or Qwen3 8B for more capability at acceptable latency; Gemma 4 26B-A4B if you have 24 GB-class memory — see [best mini PCs for Home Assistant + local AI](/smart-home/best-mini-pc-home-assistant-local-ai).
@@ -47,7 +47,7 @@
 - Release v0.5.2 requires Home Assistant 2026.5.0 or newer; see the [project repository](https://github.com/acon96/home-llm) before installing, because it documents breaking changes between versions.
 - **The public [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) tests models against the Home Assistant LLM API, and it is a direct comparison for this task.** The scores below come from its assist set of 460 tasks. Runs use different dates and
 - A second reference is a [community build log](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860), where its author scored Nemotron Bolt E4B at 107 of 165 and Gemma 4 26B-A4B at 118 of 165 on a private live-setup test.
-- For deep model rankings and mechanics, see [best local LLMs 2026](/local-llms/best-local-llms-2026).
+- For deep model rankings and mechanics, see [best local LLMs 2026](/local-llms/best-local-llms).
 - A 3B model such as Llama 3.2 3B is a practical starting point on low-power hardware, trading some understanding for speed. A 4B model like Qwen3 4B or Qwen3.5 4B is the better balance if your hardware allows it.
 - On Ollama, Qwen3, Qwen3.5, Gemma 4, Phi-4-mini, and Llama 3.2 carry the tools tag, which Home Assistant requires for device control. Gemma 3 does not carry it. A tools tag does not guarantee reliable actions, so test your own commands.
 - A 3B or 4B model with tool support, such as Llama 3.2 3B or Qwen3 4B, is a practical upper limit on a Raspberry Pi, and responses will be slower than on a mini PC. For a snappier assistant, a mini PC with a GPU or NPU is the better host.
@@ -59,7 +59,7 @@
 - The [Home Assistant Ollama integration](https://www.home-assistant.io/integrations/ollama/) uses qwen3:4b-instruct by default and needs a model with tool support to control devices. On the public Home LLM Leaderboard assist set, Gemma 4 26B-A4B scores 86.3%, Gemma 4 12B 83.5%, Qwen3 8B 82.8% and Qwe
 - How do I use a local LLM with Home Assistant, and what hardware does it need?
 - Add the Ollama integration, point it at your Ollama server, pick a tool-capable model and expose only the entities the assistant needs. The default context window is 8192 tokens; a larger one uses more memory. One [community build log](https://community.home-assistant.io/t/my-journey-to-a-reliable-a
-- [Best Local LLMs 2026](/local-llms/best-local-llms-2026) — wider model rankings
+- [Best Local LLMs 2026](/local-llms/best-local-llms) — wider model rankings
 - A 3B model such as Llama 3.2 3B is a practical starting point on low-power hardware, trading some understanding for speed. A 4B model like Qwen3 4B or Qwen3.5 4B is the better balance if your hardware allows it.
 - No for 4B models, which run on CPU or an integrated GPU. A GPU or NPU mainly lets you run an 8B model such as Qwen3 8B at low latency for better understanding. Match the model to your hardware.
 - On Ollama, Qwen3, Qwen3.5, Gemma 4, Phi-4-mini, and Llama 3.2 carry the tools tag, which Home Assistant requires for device control. Gemma 3 does not carry it. A tools tag does not guarantee reliable actions, so test your own commands.
@@ -78,7 +78,7 @@
 - التحكم في المنزل لا يحتاج نموذجًا ضخمًا — بل يحتاج نموذجًا يستجيب بسرعة ويصدر أوامر منظمة يمكن للمركز تنفيذها. النماذج الصغيرة في نطاق 3B إلى 9B تؤدي هذا بشكل جيد وتعمل على أجهزة متواضعة. للاطلاع على تصنيفات أوسع راجع دليل أفضل النماذج المحلية؛ يركز هذا الدليل على التحكم المنزلي.
 - المرشحون الرئيسيون هنا هم Qwen3.5 (4B و9B) وQwen3 (4B و8B) من Alibaba وGemma 4 من Google
 - تحمل Qwen3 وQwen3.5 وGemma 4 وPhi-4-mini وLlama 3.2 وسم tools في Ollama؛ أما Gemma 3 فلا
-- لتصنيفات أوسع، راجع [دليل أفضل النماذج المحلية](/ar/local-llms/best-local-llms-2026)
+- لتصنيفات أوسع، راجع [دليل أفضل النماذج المحلية](/ar/local-llms/best-local-llms)
 - **اختر نموذجًا يدعم الأدوات: لا يتحكم تكامل Ollama في Home Assistant بالأجهزة إلا بهذه النماذج، والافتراضي هو `qwen3:4b-instruct`.** استخدم نموذج 4B على الأجهزة الخفيفة و8B–9B مع GPU أو NPU. دعم الأدوات لا يضمن إجراءات موثوقة، فاختبر بأوامرك.
 - **Qwen3.5 4B (Alibaba):** نموذج 4B حالي يدعم الأدوات وthinking؛ يسجل 81.1% في مجموعة assist ضمن [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) — `qwen3.5:4b`.
 - **Qwen3.5 9B (Alibaba):** الوسم الافتراضي `qwen3.5` مع دعم الأدوات؛ لم تختبره PromptQuorum للتحكم المنزلي — `qwen3.5:9b`.
@@ -88,7 +88,7 @@
 - **Qwen3 8B (Alibaba):** 82.8% في مجموعة assist، خيار متين مع GPU أو NPU — `qwen3:8b`.
 - محادثة فقط: بلا وسم tools
 - حجم متوسط؛ 83.5% في assist
-- البصمات تقريبية وتعتمد على التكميم — لتفاصيل VRAM والتكميم راجع [دليل أفضل النماذج المحلية](/ar/local-llms/best-local-llms-2026).
+- البصمات تقريبية وتعتمد على التكميم — لتفاصيل VRAM والتكميم راجع [دليل أفضل النماذج المحلية](/ar/local-llms/best-local-llms).
 - حجم تنزيل النماذج المحلية للمنزل الذكي: Qwen3 4B وPhi-4-mini نحو 2.5 GB، وGemma 3 4B نحو 3.4 GB (محادثة فقط)، وQwen3 8B نحو 5 GB.
 - **Raspberry Pi / منخفض الطاقة:** Qwen3 4B أو Llama 3.2 3B، مع قبول استجابات أبطأ.
 - **Mini PC مع GPU/NPU:** Qwen3.5 9B أو Qwen3 8B لقدرة أكبر بزمن استجابة مقبول؛ وGemma 4 26B-A4B إن توفرت ذاكرة من فئة 24 GB — راجع [أفضل mini PCs لـ Home Assistant + ذكاء اصطناعي محلي](/ar/smart-home/best-mini-pc-home-assistant-local-ai).
@@ -97,7 +97,7 @@
 - يتطلب الإصدار v0.5.2 نسخة Home Assistant 2026.5.0 أو أحدث؛ راجع [مستودع المشروع](https://github.com/acon96/home-llm) قبل التثبيت لأنه يوثق تغييرات غير متوافقة بين الإصدارات.
 - **يختبر [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) العلني النماذج عبر واجهة LLM في Home Assistant، وهو مقارنة مباشرة لهذه المهمة.** الدرجات أدناه من مجموعة assist التي تضم 460 مهمة. تختلف تواريخ الاختبارات وإصدارات Home Assistant، وهامش
 - مرجع آخر هو [سجل بناء مجتمعي](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860)، سجل كاتبه في اختبار خاص على نظامه 107 من 165 مع Nemotron Bolt E4B و118 من 165 مع Gemma 4 26B-A4B.
-- لتصنيفات النماذج العميقة والميكانيكا، راجع [أفضل النماذج اللغوية المحلية 2026](/ar/local-llms/best-local-llms-2026).
+- لتصنيفات النماذج العميقة والميكانيكا، راجع [أفضل النماذج اللغوية المحلية 2026](/ar/local-llms/best-local-llms).
 - نموذج 3B مثل Llama 3.2 3B نقطة بداية عملية على الأجهزة منخفضة الطاقة مع فهم أقل قليلًا. ونموذج 4B مثل Qwen3 4B أو Qwen3.5 4B أفضل توازنًا إن سمح جهازك.
 - في Ollama تحمل Qwen3 وQwen3.5 وGemma 4 وPhi-4-mini وLlama 3.2 وسم tools الذي يشترطه Home Assistant للتحكم بالأجهزة. أما Gemma 3 فلا. الوسم لا يضمن إجراءات موثوقة، فاختبر أوامرك.
 - على Raspberry Pi يكون نموذج 3B أو 4B يدعم الأدوات، مثل Llama 3.2 3B أو Qwen3 4B، حدًا عمليًا، وتكون الاستجابة أبطأ من الحاسوب المصغر. لمساعد أسرع يناسبك حاسوب مصغر مع GPU أو NPU.
@@ -109,7 +109,7 @@
 - يستخدم [تكامل Ollama في Home Assistant](https://www.home-assistant.io/integrations/ollama/) النموذج qwen3:4b-instruct افتراضيًا ويحتاج إلى نموذج يدعم الأدوات للتحكم بالأجهزة. في مجموعة assist ضمن Home LLM Leaderboard يسجل Gemma 4 26B-A4B نسبة 86.3%، وGemma 4 12B نسبة 83.5%، وQwen3 8B نسبة 82.8%، وQw
 - كيف أستخدم نموذج LLM محليًا مع Home Assistant، وما الأجهزة المطلوبة؟
 - أضف تكامل Ollama ووجّهه إلى خادمك، واختر نموذجًا يدعم الأدوات، واكشف الكيانات الضرورية فقط. نافذة السياق الافتراضية 8192 token، وزيادتها تستهلك ذاكرة أكثر. يذكر [سجل مجتمعي](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860) نحو 3 ثوان
-- [أفضل النماذج اللغوية المحلية 2026](/ar/local-llms/best-local-llms-2026) — تصنيفات نماذج أوسع
+- [أفضل النماذج اللغوية المحلية 2026](/ar/local-llms/best-local-llms) — تصنيفات نماذج أوسع
 - نموذج 3B مثل Llama 3.2 3B نقطة بداية عملية على الأجهزة منخفضة الطاقة مع فهم أقل قليلًا. ونموذج 4B مثل Qwen3 4B أو Qwen3.5 4B أفضل توازنًا إن سمح جهازك.
 - لا لنماذج 4B التي تعمل على CPU أو GPU متكاملة. GPU أو NPU تتيح لك أساسًا تشغيل نموذج 8B مثل Qwen3 8B بزمن استجابة منخفض لفهم أفضل. طابق النموذج مع جهازك.
 - في Ollama تحمل Qwen3 وQwen3.5 وGemma 4 وPhi-4-mini وLlama 3.2 وسم tools الذي يشترطه Home Assistant للتحكم بالأجهزة. أما Gemma 3 فلا. الوسم لا يضمن إجراءات موثوقة، فاختبر أوامرك.
@@ -128,7 +128,7 @@
 - Ein Zuhause zu steuern braucht kein riesiges Modell – es braucht eines, das schnell antwortet und zuverlässig strukturierte Befehle ausgibt, die der Hub ausführen kann. Kleine Modelle im Bereich 3B bis 9B tun das gut und laufen auf bescheidener Hardware. Breitere Modell-Rankings finden Sie im Leitfa
 - Qwen3.5 (4B, 9B) und Qwen3 (4B, 8B) von Alibaba sowie Gemma 4 (Google) sind hier die wichtigsten Kandidaten
 - Qwen3, Qwen3.5, Gemma 4, Phi-4-mini und Llama 3.2 tragen bei Ollama das Tools-Tag, Gemma 3 nicht
-- Breitere Modell-Rankings und Hintergründe: [Leitfaden zu den besten lokalen LLMs](/de/local-llms/best-local-llms-2026)
+- Breitere Modell-Rankings und Hintergründe: [Leitfaden zu den besten lokalen LLMs](/de/local-llms/best-local-llms)
 - **Wählen Sie ein Modell mit Tool-Unterstützung: Nur damit kann die Ollama-Integration von Home Assistant Geräte steuern, standardmäßig mit `qwen3:4b-instruct`.** Nutzen Sie ein 4B-Modell auf leichter Hardware und ein 8B–9B-Modell mit GPU oder NPU. Tool-Unterstützung garantiert keine zuverlässigen Ak
 - **Qwen3.5 4B (Alibaba):** ein aktuelles 4B-Modell mit Tool- und Thinking-Unterstützung; es erreicht 81,1 % im Assist-Test des [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) – `qwen3.5:4b`.
 - **Qwen3.5 9B (Alibaba):** der Standard-Tag `qwen3.5` mit Tool-Unterstützung; PromptQuorum hat es nicht für die Heimsteuerung getestet – `qwen3.5:9b`.
@@ -140,7 +140,7 @@
 - 82,8 % Assist-Test; GPU/NPU
 - Größeres aktuelles Modell; GPU
 - Mittelklasse; 83,5 % im Assist-Test
-- Die Bedarfe sind ungefähr und hängen von der Quantisierung ab – mehr zu VRAM und Quantisierung im [Leitfaden zu den besten lokalen LLMs](/de/local-llms/best-local-llms-2026).
+- Die Bedarfe sind ungefähr und hängen von der Quantisierung ab – mehr zu VRAM und Quantisierung im [Leitfaden zu den besten lokalen LLMs](/de/local-llms/best-local-llms).
 - Downloadgröße lokaler Modelle für die Smart-Home-Steuerung: Qwen3 4B und Phi-4-mini etwa 2,5 GB, Gemma 3 4B etwa 3,4 GB (nur Chat), Qwen3 8B etwa 5 GB.
 - **Raspberry Pi / stromsparend:** Qwen3 4B oder Llama 3.2 3B, langsamere Antworten in Kauf nehmend.
 - **Mini-PC mit GPU/NPU:** Qwen3.5 9B oder Qwen3 8B für mehr Leistungsfähigkeit bei akzeptabler Latenz; Gemma 4 26B-A4B bei 24-GB-Speicherklasse – siehe [beste Mini-PCs für Home Assistant + lokale KI](/de/smart-home/best-mini-pc-home-assistant-local-ai).
@@ -149,7 +149,7 @@
 - Version v0.5.2 verlangt Home Assistant 2026.5.0 oder neuer; lesen Sie vor der Installation das [Projekt-Repository](https://github.com/acon96/home-llm), da es Breaking Changes zwischen Versionen dokumentiert.
 - **Das öffentliche [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) testet Modelle gegen die LLM-API von Home Assistant und ist ein direkter Vergleich für diese Aufgabe.** Die Werte unten stammen aus dem Assist-Test mit 460 Aufgaben. Die Läufe
 - Eine zweite Referenz ist ein [Community-Baulog](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860): Der Autor kam in einem privaten Test am eigenen System auf 107 von 165 Punkten mit Nemotron Bolt E4B und 118 von 165 mit Gemma 4 26B-A4
-- Für tiefe Modell-Rankings und -Mechanik siehe [beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026).
+- Für tiefe Modell-Rankings und -Mechanik siehe [beste lokale LLMs 2026](/de/local-llms/best-local-llms).
 - Ein 3B-Modell wie Llama 3.2 3B ist auf stromsparender Hardware ein praktischer Einstieg und tauscht etwas Verständnis gegen Tempo. Ein 4B-Modell wie Qwen3 4B oder Qwen3.5 4B ist die bessere Balance, wenn Ihre Hardware es erlaubt.
 - Bei Ollama tragen Qwen3, Qwen3.5, Gemma 4, Phi-4-mini und Llama 3.2 das Tools-Tag, das Home Assistant für die Gerätesteuerung verlangt. Gemma 3 hat es nicht. Das Tag garantiert keine zuverlässigen Aktionen, testen Sie eigene Befehle.
 - Ein 3B- oder 4B-Modell mit Tool-Unterstützung wie Llama 3.2 3B oder Qwen3 4B ist auf einem Raspberry Pi eine praktische Obergrenze, und die Antworten sind langsamer als auf einem Mini-PC. Für einen flotteren Assistenten ist ein Mini-PC mit GPU oder NPU der bessere Host.
@@ -161,7 +161,7 @@
 - Die [Ollama-Integration von Home Assistant](https://www.home-assistant.io/integrations/ollama/) nutzt standardmäßig qwen3:4b-instruct und braucht für die Gerätesteuerung ein Modell mit Tool-Unterstützung. Im Assist-Test des Home LLM Leaderboard erreicht Gemma 4 26B-A4B 86,3 %, Gemma 4 12B 83,5 %, Qw
 - Wie nutze ich ein lokales LLM mit Home Assistant, und welche Hardware braucht es?
 - Fügen Sie die Ollama-Integration hinzu, verbinden Sie Ihren Ollama-Server, wählen Sie ein Modell mit Tool-Unterstützung und geben Sie nur die nötigen Entitäten frei. Das Kontextfenster beträgt standardmäßig 8192 Token; ein größeres braucht mehr Speicher. Ein [Community-Baulog](https://community.home
-- [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) – breitere Modell-Rankings
+- [Beste lokale LLMs 2026](/de/local-llms/best-local-llms) – breitere Modell-Rankings
 - Ein 3B-Modell wie Llama 3.2 3B ist auf stromsparender Hardware ein praktischer Einstieg und tauscht etwas Verständnis gegen Tempo. Ein 4B-Modell wie Qwen3 4B oder Qwen3.5 4B ist die bessere Balance, wenn Ihre Hardware es erlaubt.
 - Nein für 4B-Modelle, die auf CPU oder einer integrierten GPU laufen. Eine GPU oder NPU lässt Sie vor allem ein 8B-Modell wie Qwen3 8B bei niedriger Latenz für besseres Verständnis betreiben. Passen Sie das Modell an Ihre Hardware an.
 - Bei Ollama tragen Qwen3, Qwen3.5, Gemma 4, Phi-4-mini und Llama 3.2 das Tools-Tag, das Home Assistant für die Gerätesteuerung verlangt. Gemma 3 hat es nicht. Das Tag garantiert keine zuverlässigen Aktionen, testen Sie eigene Befehle.
@@ -180,7 +180,7 @@
 - Controlar un hogar no necesita un modelo gigante — necesita uno que responda rápido y emita de forma fiable comandos estructurados que el hub pueda ejecutar. Los modelos pequeños en el rango de 3B a 9B lo hacen bien y corren en hardware modesto. Para rankings de modelos más amplios, consulta la guía
 - Qwen3.5 (4B, 9B) y Qwen3 (4B, 8B) de Alibaba y Gemma 4 (Google) son aquí los principales candidatos
 - Qwen3, Qwen3.5, Gemma 4, Phi-4-mini y Llama 3.2 tienen la etiqueta tools en Ollama; Gemma 3 no
-- Para rankings más amplios, consulta la [guía de los mejores LLM locales](/es/local-llms/best-local-llms-2026)
+- Para rankings más amplios, consulta la [guía de los mejores LLM locales](/es/local-llms/best-local-llms)
 - **Elige un modelo con soporte de herramientas: la integración de Ollama en Home Assistant solo controla dispositivos con esos modelos y usa `qwen3:4b-instruct` por defecto.** Usa un modelo 4B en hardware ligero y uno 8B–9B si tienes GPU o NPU. El soporte de herramientas no garantiza acciones fiables
 - **Qwen3.5 4B (Alibaba):** un modelo 4B actual con herramientas y modo thinking; logra un 81.1 % en el conjunto assist del [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) — `qwen3.5:4b`.
 - **Qwen3.5 9B (Alibaba):** la etiqueta `qwen3.5` por defecto, con soporte de herramientas; PromptQuorum no lo ha probado para el control del hogar — `qwen3.5:9b`.
@@ -193,7 +193,7 @@
 - Modelo actual más grande; GPU
 - 67.0 % en el conjunto assist
 - Tamaño medio; 83.5 % en assist
-- Las huellas son aproximadas y dependen de la cuantización — para VRAM y cuantización, consulta la [guía de los mejores LLM locales](/es/local-llms/best-local-llms-2026).
+- Las huellas son aproximadas y dependen de la cuantización — para VRAM y cuantización, consulta la [guía de los mejores LLM locales](/es/local-llms/best-local-llms).
 - Tamaño de descarga de modelos locales para el control del hogar: Qwen3 4B y Phi-4-mini unos 2.5 GB, Gemma 3 4B unos 3.4 GB (solo chat), Qwen3 8B unos 5 GB.
 - **Raspberry Pi / bajo consumo:** Qwen3 4B o Llama 3.2 3B, aceptando respuestas más lentas.
 - **Mini PC con GPU/NPU:** Qwen3.5 9B o Qwen3 8B para más capacidad con latencia aceptable; Gemma 4 26B-A4B si tienes memoria de clase 24 GB — consulta [mejores mini PC para Home Assistant + IA local](/es/smart-home/best-mini-pc-home-assistant-local-ai).
@@ -202,7 +202,7 @@
 - La versión v0.5.2 requiere Home Assistant 2026.5.0 o posterior; revisa el [repositorio del proyecto](https://github.com/acon96/home-llm) antes de instalar, porque documenta cambios incompatibles entre versiones.
 - **El [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md), público, prueba modelos con la API de LLM de Home Assistant y es una comparación directa para esta tarea.** Las cifras de abajo son de su conjunto assist de 460 tareas. Las ejecuciones ti
 - Otra referencia es un [registro de montaje de la comunidad](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860), cuyo autor obtuvo 107 de 165 con Nemotron Bolt E4B y 118 de 165 con Gemma 4 26B-A4B en una prueba privada en su instalación
-- Para rankings y mecánica de modelos profundos, consulta [mejores LLM locales 2026](/es/local-llms/best-local-llms-2026).
+- Para rankings y mecánica de modelos profundos, consulta [mejores LLM locales 2026](/es/local-llms/best-local-llms).
 - Un modelo 3B como Llama 3.2 3B es un punto de partida práctico en hardware de bajo consumo, a cambio de algo de comprensión. Un 4B como Qwen3 4B o Qwen3.5 4B ofrece mejor equilibrio si tu hardware lo permite.
 - En Ollama, Qwen3, Qwen3.5, Gemma 4, Phi-4-mini y Llama 3.2 tienen la etiqueta tools, que Home Assistant exige para controlar dispositivos. Gemma 3 no la tiene. La etiqueta no garantiza acciones fiables, así que prueba tus comandos.
 - Un modelo 3B o 4B con herramientas, como Llama 3.2 3B o Qwen3 4B, es un límite práctico en una Raspberry Pi, con respuestas más lentas que en un mini PC. Para un asistente más ágil, es mejor un mini PC con GPU o NPU.
@@ -214,7 +214,7 @@
 - La [integración de Ollama en Home Assistant](https://www.home-assistant.io/integrations/ollama/) usa qwen3:4b-instruct por defecto y necesita un modelo con herramientas para controlar dispositivos. En el conjunto assist del Home LLM Leaderboard, Gemma 4 26B-A4B logra un 86.3 %, Gemma 4 12B un 83.5 %
 - ¿Cómo uso un LLM local con Home Assistant y qué hardware necesita?
 - Añade la integración de Ollama, conéctala a tu servidor, elige un modelo con herramientas y expón solo las entidades necesarias. La ventana de contexto por defecto es de 8192 tokens; una mayor usa más memoria. Un [registro de la comunidad](https://community.home-assistant.io/t/my-journey-to-a-reliab
-- [Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) — rankings de modelos más amplios
+- [Mejores LLM locales 2026](/es/local-llms/best-local-llms) — rankings de modelos más amplios
 - Un modelo 3B como Llama 3.2 3B es un punto de partida práctico en hardware de bajo consumo, a cambio de algo de comprensión. Un 4B como Qwen3 4B o Qwen3.5 4B ofrece mejor equilibrio si tu hardware lo permite.
 - No para modelos 4B, que corren en CPU o una GPU integrada. Una GPU o NPU principalmente te permite ejecutar un modelo 8B como Qwen3 8B con baja latencia para mejor comprensión. Ajusta el modelo a tu hardware.
 - En Ollama, Qwen3, Qwen3.5, Gemma 4, Phi-4-mini y Llama 3.2 tienen la etiqueta tools, que Home Assistant exige para controlar dispositivos. Gemma 3 no la tiene. La etiqueta no garantiza acciones fiables, así que prueba tus comandos.
@@ -235,7 +235,7 @@
 - 홈 제어에는 거대한 모델이 필요하지 않습니다. 빠르게 응답하고 허브가 실행할 수 있는 구조화된 명령을 안정적으로 출력하는 모델이 필요합니다. 3B~9B 범위의 소형 모델이 이를 잘 수행하고 평범한 하드웨어에서 실행됩니다. 더 폭넓은 모델 순위는 최고의 로컬 LLM 가이드를 참조하십시오. 이 가이드는 홈 제어에 집중합니다.
 - 여기서 주요 후보는 Alibaba의 Qwen3.5(4B, 9B)와 Qwen3(4B, 8B), 그리고 Google의 Gemma 4입니다
 - Ollama에서 Qwen3, Qwen3.5, Gemma 4, Phi-4-mini, Llama 3.2에는 tools 태그가 있고 Gemma 3에는 없습니다
-- 더 폭넓은 순위는 [최고의 로컬 LLM 가이드](/ko/local-llms/best-local-llms-2026)를 참조하십시오
+- 더 폭넓은 순위는 [최고의 로컬 LLM 가이드](/ko/local-llms/best-local-llms)를 참조하십시오
 - **도구 호출을 지원하는 모델을 선택하십시오. Home Assistant의 Ollama 통합은 이런 모델로만 기기를 제어하며 기본값은 `qwen3:4b-instruct`입니다.** 가벼운 하드웨어에는 4B, GPU나 NPU가 있으면 8B~9B를 사용합니다. 도구 지원이 동작의 신뢰성을 보장하지는 않으므로 직접 명령으로 테스트하십시오.
 - **Qwen3.5 4B(Alibaba):** 도구와 thinking을 지원하는 현행 4B 모델로, [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)의 assist 세트에서 81.1%를 기록합니다 — `qwen3.5:4b`.
 - **Qwen3.5 9B(Alibaba):** 기본 `qwen3.5` 태그이며 도구를 지원합니다. PromptQuorum은 홈 제어용으로 테스트하지 않았습니다 — `qwen3.5:9b`.
@@ -244,7 +244,7 @@
 - **Qwen3 4B(Alibaba):** 2.5 GB로 가벼운 도구 지원 모델이며, `qwen3:4b-instruct` 버전이 통합의 기본값입니다 — `qwen3:4b`.
 - **Qwen3 8B(Alibaba):** assist 세트에서 82.8%로, GPU나 NPU가 있으면 무난한 선택입니다 — `qwen3:8b`.
 - 대화 전용: Ollama tools 태그 없음
-- 풋프린트는 근사치이며 양자화에 따라 달라집니다. VRAM과 양자화는 [최고의 로컬 LLM 가이드](/ko/local-llms/best-local-llms-2026)를 참조하십시오.
+- 풋프린트는 근사치이며 양자화에 따라 달라집니다. VRAM과 양자화는 [최고의 로컬 LLM 가이드](/ko/local-llms/best-local-llms)를 참조하십시오.
 - 스마트 홈용 로컬 모델의 다운로드 크기: Qwen3 4B와 Phi-4-mini 약 2.5 GB, Gemma 3 4B 약 3.4 GB(대화 전용), Qwen3 8B 약 5 GB.
 - **Raspberry Pi / 저전력:** 느린 응답을 감수하고 Qwen3 4B 또는 Llama 3.2 3B.
 - **GPU/NPU 탑재 미니 PC:** 허용 가능한 지연 시간에서 더 높은 성능을 위해 Qwen3.5 9B 또는 Qwen3 8B, 24 GB급 메모리가 있다면 Gemma 4 26B-A4B — [Home Assistant + 로컬 AI를 위한 최고의 미니 PC](/ko/smart-home/best-mini-pc-home-assistant-local-ai) 참조.
@@ -253,7 +253,7 @@
 - v0.5.2 버전에는 Home Assistant 2026.5.0 이상이 필요합니다. 버전 간 호환성이 깨지는 변경이 문서화되어 있으므로 설치 전에 [프로젝트 저장소](https://github.com/acon96/home-llm)를 확인하십시오.
 - **공개된 [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)는 Home Assistant LLM API로 모델을 평가하며, 이 작업을 직접 비교할 수 있는 자료입니다.** 아래 점수는 460개 과제의 assist 세트 결과입니다. 실행 시점과 Home Assistant 버전이 다르고 몇 점의 오차가 있습니다. PromptQuorum은 재현하지 않았습니다.
 - 또 다른 참고 자료는 [커뮤니티 구축 기록](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860)입니다. 작성자는 자신의 환경에서 비공개 테스트로 Nemotron Bolt E4B 165점 중 107점, Gemma 4 26B-A4B 118점을 보고했습니다.
-- 깊은 모델 순위와 메커니즘은 [최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms-2026)를 참조하십시오.
+- 깊은 모델 순위와 메커니즘은 [최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms)를 참조하십시오.
 - 저전력 하드웨어에서는 Llama 3.2 3B 같은 3B 모델이 실용적인 출발점이며, 이해력은 다소 낮아집니다. 하드웨어가 허용하면 Qwen3 4B나 Qwen3.5 4B 같은 4B 모델이 더 균형 잡힌 선택입니다.
 - Ollama에서 Qwen3, Qwen3.5, Gemma 4, Phi-4-mini, Llama 3.2에는 Home Assistant 기기 제어에 필요한 tools 태그가 있습니다. Gemma 3에는 없습니다. 태그가 신뢰성을 보장하지는 않으므로 직접 테스트하십시오.
 - Raspberry Pi에서는 Llama 3.2 3B나 Qwen3 4B 같은 도구 지원 3B~4B 모델이 실용적인 상한이며 미니 PC보다 응답이 느립니다. 더 빠른 비서를 원하면 GPU나 NPU가 있는 미니 PC가 낫습니다.
@@ -265,7 +265,7 @@
 - [Home Assistant의 Ollama 통합](https://www.home-assistant.io/integrations/ollama/)은 기본으로 qwen3:4b-instruct를 사용하며 기기 제어에는 도구 지원 모델이 필요합니다. Home LLM Leaderboard assist 세트에서 Gemma 4 26B-A4B 86.3%, Gemma 4 12B 83.5%, Qwen3 8B 82.8%, Qwen3.5 4B 81.1%입니다. 메모리에 맞는 모델을 고른 뒤 응답 시간을 확인하십시오.
 - Home Assistant에서 로컬 LLM을 어떻게 사용하며 어떤 하드웨어가 필요합니까?
 - Ollama 통합을 추가해 서버를 지정하고, 도구 지원 모델을 선택한 뒤 필요한 엔터티만 노출합니다. 기본 컨텍스트 창은 8192 토큰이며 늘리면 메모리를 더 씁니다. 한 [커뮤니티 기록](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860)은 RTX 3050 8 GB에서 4B 모델이 프롬프트 캐시 후 응답당 약 3초라고 전합니다.
-- [최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms-2026) — 더 폭넓은 모델 순위
+- [최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms) — 더 폭넓은 모델 순위
 - 저전력 하드웨어에서는 Llama 3.2 3B 같은 3B 모델이 실용적인 출발점이며, 이해력은 다소 낮아집니다. 하드웨어가 허용하면 Qwen3 4B나 Qwen3.5 4B 같은 4B 모델이 더 균형 잡힌 선택입니다.
 - CPU 또는 내장 GPU에서 실행되는 4B 모델에는 필요하지 않습니다. GPU 또는 NPU는 주로 더 나은 이해를 위해 낮은 지연 시간으로 Qwen3 8B 같은 8B 모델을 실행할 수 있게 합니다. 하드웨어에 맞는 모델을 선택하십시오.
 - Ollama에서 Qwen3, Qwen3.5, Gemma 4, Phi-4-mini, Llama 3.2에는 Home Assistant 기기 제어에 필요한 tools 태그가 있습니다. Gemma 3에는 없습니다. 태그가 신뢰성을 보장하지는 않으므로 직접 테스트하십시오.
@@ -285,7 +285,7 @@
 - Contrôler une maison ne nécessite pas un modèle géant — il en faut un qui réponde vite et émette de façon fiable des commandes structurées que le hub peut exécuter. Les petits modèles de 3B à 9B le font bien et tournent sur du matériel modeste. Pour des classements de modèles plus larges, consultez 
 - Qwen3.5 (4B, 9B) et Qwen3 (4B, 8B) d\'Alibaba ainsi que Gemma 4 (Google) sont les principaux candidats ici
 - Qwen3, Qwen3.5, Gemma 4, Phi-4-mini et Llama 3.2 portent le tag tools sur Ollama ; Gemma 3 non
-- Pour des classements plus larges, voir le [guide des meilleurs LLM locaux](/fr/local-llms/best-local-llms-2026)
+- Pour des classements plus larges, voir le [guide des meilleurs LLM locaux](/fr/local-llms/best-local-llms)
 - **Choisissez un modèle avec support des outils : l\'intégration Ollama de Home Assistant ne pilote les appareils qu\'avec ces modèles, et utilise `qwen3:4b-instruct` par défaut.** Prenez un modèle 4B sur matériel léger et un 8B–9B avec GPU ou NPU. Le support des outils ne garantit pas des actions fi
 - **Qwen3.5 4B (Alibaba) :** un modèle 4B actuel avec outils et mode thinking ; il obtient 81.1 % sur le jeu assist du [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) — `qwen3.5:4b`.
 - **Qwen3.5 9B (Alibaba) :** le tag `qwen3.5` par défaut, avec support des outils ; PromptQuorum ne l\'a pas testé pour la domotique — `qwen3.5:9b`.
@@ -297,7 +297,7 @@
 - 82.8 % en assist ; GPU/NPU
 - Modèle actuel plus grand ; GPU
 - Taille moyenne ; 83.5 % en assist
-- Les empreintes sont approximatives et dépendent de la quantification — pour la VRAM et la quantification, voir le [guide des meilleurs LLM locaux](/fr/local-llms/best-local-llms-2026).
+- Les empreintes sont approximatives et dépendent de la quantification — pour la VRAM et la quantification, voir le [guide des meilleurs LLM locaux](/fr/local-llms/best-local-llms).
 - Taille de téléchargement des modèles locaux pour la domotique : Qwen3 4B et Phi-4-mini environ 2.5 Go, Gemma 3 4B environ 3.4 Go (chat seul), Qwen3 8B environ 5 Go.
 - **Raspberry Pi / basse consommation :** Qwen3 4B ou Llama 3.2 3B, en acceptant des réponses plus lentes.
 - **Mini-PC avec GPU/NPU :** Qwen3.5 9B ou Qwen3 8B pour plus de capacités à latence acceptable ; Gemma 4 26B-A4B avec une mémoire de classe 24 Go — voir [meilleurs mini-PC pour Home Assistant + IA locale](/fr/smart-home/best-mini-pc-home-assistant-local-ai).
@@ -306,7 +306,7 @@
 - La version v0.5.2 exige Home Assistant 2026.5.0 ou plus récent ; consultez le [dépôt du projet](https://github.com/acon96/home-llm) avant d\'installer, car il documente des changements incompatibles entre versions.
 - **Le [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md), public, teste les modèles avec l\'API LLM de Home Assistant et constitue une comparaison directe pour cette tâche.** Les scores ci-dessous viennent de son jeu assist de 460 tâches. Les es
 - Autre référence : un [journal de montage communautaire](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860), dont l\'auteur obtient 107 sur 165 avec Nemotron Bolt E4B et 118 sur 165 avec Gemma 4 26B-A4B sur un test privé en conditions r
-- Pour des classements et une mécanique de modèles approfondis, voir [meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026).
+- Pour des classements et une mécanique de modèles approfondis, voir [meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms).
 - Un modèle 3B comme Llama 3.2 3B est un point de départ pratique sur matériel basse consommation, au prix d\'une compréhension un peu moindre. Un 4B comme Qwen3 4B ou Qwen3.5 4B offre un meilleur équilibre si votre matériel le permet.
 - Sur Ollama, Qwen3, Qwen3.5, Gemma 4, Phi-4-mini et Llama 3.2 portent le tag tools, que Home Assistant exige pour piloter les appareils. Gemma 3 ne l\'a pas. Ce tag ne garantit pas des actions fiables, testez vos propres commandes.
 - Un modèle 3B ou 4B avec support des outils, comme Llama 3.2 3B ou Qwen3 4B, est une limite pratique sur Raspberry Pi, avec des réponses plus lentes que sur un mini PC. Pour un assistant plus vif, un mini PC avec GPU ou NPU est préférable.
@@ -318,7 +318,7 @@
 - L\'[intégration Ollama de Home Assistant](https://www.home-assistant.io/integrations/ollama/) utilise qwen3:4b-instruct par défaut et exige un modèle avec support des outils pour piloter les appareils. Sur le jeu assist du Home LLM Leaderboard, Gemma 4 26B-A4B obtient 86.3 %, Gemma 4 12B 83.5 %, Qwe
 - Comment utiliser un LLM local avec Home Assistant, et quel matériel faut-il ?
 - Ajoutez l\'intégration Ollama, reliez-la à votre serveur, choisissez un modèle avec support des outils et n\'exposez que les entités utiles. La fenêtre de contexte par défaut est de 8192 tokens ; une plus grande consomme plus de mémoire. Un [journal communautaire](https://community.home-assistant.io
-- [Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) — classements de modèles plus larges
+- [Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) — classements de modèles plus larges
 - Un modèle 3B comme Llama 3.2 3B est un point de départ pratique sur matériel basse consommation, au prix d\'une compréhension un peu moindre. Un 4B comme Qwen3 4B ou Qwen3.5 4B offre un meilleur équilibre si votre matériel le permet.
 - Non pour les modèles 4B, qui tournent sur CPU ou un GPU intégré. Un GPU ou un NPU vous permet surtout d\'exécuter un modèle 8B comme Qwen3 8B à faible latence pour une meilleure compréhension. Adaptez le modèle à votre matériel.
 - Sur Ollama, Qwen3, Qwen3.5, Gemma 4, Phi-4-mini et Llama 3.2 portent le tag tools, que Home Assistant exige pour piloter les appareils. Gemma 3 ne l\'a pas. Ce tag ne garantit pas des actions fiables, testez vos propres commandes.
@@ -339,7 +339,7 @@
 - 家を制御するのに巨大なモデルは要りません——素早く応答し、ハブが実行できる構造化された命令を確実に出力するものが要ります。3B〜9B の小型モデルはこれをうまくこなし、控えめなハードウェアで動きます。より広いモデルランキングは「最適なローカルLLM」ガイドをご覧ください。本ガイドは家庭制御に絞っています。
 - ここでの主な候補は、AlibabaのQwen3.5（4B、9B）とQwen3（4B、8B）、そしてGoogleのGemma 4です
 - OllamaではQwen3、Qwen3.5、Gemma 4、Phi-4-mini、Llama 3.2にtoolsタグがあり、Gemma 3にはありません
-- より広いランキングは[最適なローカルLLMガイド](/ja/local-llms/best-local-llms-2026)をご覧ください
+- より広いランキングは[最適なローカルLLMガイド](/ja/local-llms/best-local-llms)をご覧ください
 - **ツール対応のモデルを選びます。Home AssistantのOllama連携が機器を操作できるのは対応モデルだけで、既定は`qwen3:4b-instruct`です。** 軽量ハードウェアでは4B、GPUやNPUがあれば8B〜9Bを使います。ツール対応でも動作が確実とは限らないため、自分の命令で試してください。
 - **Qwen3.5 4B（Alibaba）：** ツールとthinkingに対応する現行の4Bモデル。[Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)のassistセットで81.1%です — `qwen3.5:4b`。
 - **Qwen3.5 9B（Alibaba）：** 既定の`qwen3.5`タグで、ツールに対応します。PromptQuorumは家庭制御でのテストをしていません — `qwen3.5:9b`。
@@ -347,7 +347,7 @@
 - **Gemma 3 4B（Google）：** 140以上の言語に対応する4Bモデルですが、Ollamaにtoolsタグがありません。公式連携では会話はできても機器は操作できません — `gemma3:4b`。
 - **Qwen3 4B（Alibaba）：** 2.5 GBと軽いツール対応モデル。`qwen3:4b-instruct`版が連携の既定です — `qwen3:4b`。
 - **Qwen3 8B（Alibaba）：** assistセットで82.8%。GPUやNPUがあれば手堅い選択です — `qwen3:8b`。
-- サイズは概算で量子化に依存します。VRAMと量子化の詳細は[最適なローカルLLMガイド](/ja/local-llms/best-local-llms-2026)をご覧ください。
+- サイズは概算で量子化に依存します。VRAMと量子化の詳細は[最適なローカルLLMガイド](/ja/local-llms/best-local-llms)をご覧ください。
 - スマートホーム向けローカルモデルのダウンロードサイズ：Qwen3 4BとPhi-4-miniは約2.5 GB、Gemma 3 4Bは約3.4 GB（会話のみ）、Qwen3 8Bは約5 GB。
 - **Raspberry Pi / 低消費電力：** Qwen3 4BまたはLlama 3.2 3B。応答の遅さは許容します。
 - **GPU/NPU搭載ミニPC：** 許容できる遅延でより高い能力を求めるならQwen3.5 9BまたはQwen3 8B。24 GBクラスのメモリがあればGemma 4 26B-A4B — [Home Assistant＋ローカルAIに最適なミニPC](/ja/smart-home/best-mini-pc-home-assistant-local-ai)を参照。
@@ -356,7 +356,7 @@
 - v0.5.2にはHome Assistant 2026.5.0以降が必要です。バージョン間の非互換変更が記載されているため、導入前に[プロジェクトのリポジトリ](https://github.com/acon96/home-llm)を確認してください。
 - **公開されている[Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md)は、Home AssistantのLLM APIに対してモデルを評価するもので、この用途で直接比較できる資料です。** 下の数値は460タスクのassistセットのものです。実行時期やHome Assistantのバージョンは異なり、数ポイントの誤差があります。PromptQuorumは再現していません。
 - もう一つの参考は[コミュニティの構築記録](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860)です。筆者は自身の環境の非公開テストで、Nemotron Bolt E4Bが165中107、Gemma 4 26B-A4Bが165中118と報告しています。
-- 深いモデルのランキングと仕組みは[最適なローカルLLM 2026](/ja/local-llms/best-local-llms-2026)を参照してください。
+- 深いモデルのランキングと仕組みは[最適なローカルLLM 2026](/ja/local-llms/best-local-llms)を参照してください。
 - 低消費電力ハードウェアでは、Llama 3.2 3Bのような3Bモデルが実用的な出発点です。理解力は少し下がります。余裕があれば、Qwen3 4BやQwen3.5 4Bのような4Bモデルのほうがバランスに優れます。
 - OllamaではQwen3、Qwen3.5、Gemma 4、Phi-4-mini、Llama 3.2にtoolsタグがあり、Home Assistantの機器操作に必要です。Gemma 3にはありません。タグがあっても動作が確実とは限らないため、自分の命令で試してください。
 - Raspberry Piでは、Llama 3.2 3BやQwen3 4Bのようなツール対応の3B〜4Bモデルが実用上の上限で、応答はミニPCより遅くなります。より軽快にしたい場合は、GPUやNPU付きのミニPCが適しています。
@@ -368,7 +368,7 @@
 - [Home AssistantのOllama連携](https://www.home-assistant.io/integrations/ollama/)は既定でqwen3:4b-instructを使い、機器操作にはツール対応モデルが必要です。Home LLM Leaderboardのassistセットでは、Gemma 4 26B-A4Bが86.3%、Gemma 4 12Bが83.5%、Qwen3 8Bが82.8%、Qwen3.5 4Bが81.1%です。メモリに収まるものを選び、応答時間を確認してください。
 - Home AssistantでローカルLLMを使うには？必要なハードウェアは？
 - Ollama連携を追加してサーバーを指定し、ツール対応モデルを選んで、必要なエンティティだけを公開します。コンテキスト長の既定は8192トークンで、増やすとメモリを多く使います。ある[コミュニティの記録](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860)では、RTX 3050 8 GBの4Bモデルでプロンプトキャッシュ後の応答は約3秒です。
-- [最適なローカルLLM 2026](/ja/local-llms/best-local-llms-2026) — より広いモデルランキング
+- [最適なローカルLLM 2026](/ja/local-llms/best-local-llms) — より広いモデルランキング
 - 低消費電力ハードウェアでは、Llama 3.2 3Bのような3Bモデルが実用的な出発点です。理解力は少し下がります。余裕があれば、Qwen3 4BやQwen3.5 4Bのような4Bモデルのほうがバランスに優れます。
 - CPU や統合 GPU で動く 4B モデルには不要です。GPU や NPU は主に、より良い理解のために Qwen3 8B のような 8B モデルを低レイテンシで動かせるようにします。モデルをハードウェアに合わせましょう。
 - OllamaではQwen3、Qwen3.5、Gemma 4、Phi-4-mini、Llama 3.2にtoolsタグがあり、Home Assistantの機器操作に必要です。Gemma 3にはありません。タグがあっても動作が確実とは限らないため、自分の命令で試してください。
@@ -388,7 +388,7 @@
 - Controlar um lar não precisa de um modelo gigante — precisa de um que responda rápido e emita de forma confiável comandos estruturados que o hub possa executar. Modelos pequenos na faixa de 3B a 9B fazem isso bem e rodam em hardware modesto. Para rankings de modelos mais amplos, veja o guia dos melh
 - Qwen3.5 (4B, 9B) e Qwen3 (4B, 8B) da Alibaba e Gemma 4 (Google) são os principais candidatos aqui
 - Qwen3, Qwen3.5, Gemma 4, Phi-4-mini e Llama 3.2 têm a tag tools no Ollama; o Gemma 3 não
-- Para rankings mais amplos, veja o [guia dos melhores LLMs locais](/pt/local-llms/best-local-llms-2026)
+- Para rankings mais amplos, veja o [guia dos melhores LLMs locais](/pt/local-llms/best-local-llms)
 - **Escolha um modelo com suporte a ferramentas: a integração do Ollama no Home Assistant só controla dispositivos com esses modelos e usa `qwen3:4b-instruct` por padrão.** Use um modelo 4B em hardware leve e um 8B–9B com GPU ou NPU. O suporte a ferramentas não garante ações confiáveis, então teste co
 - **Qwen3.5 4B (Alibaba):** um modelo 4B atual com ferramentas e modo thinking; marca 81.1% no conjunto assist do [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) — `qwen3.5:4b`.
 - **Qwen3.5 9B (Alibaba):** a tag `qwen3.5` padrão, com suporte a ferramentas; a PromptQuorum não o testou para controle residencial — `qwen3.5:9b`.
@@ -398,7 +398,7 @@
 - **Qwen3 8B (Alibaba):** 82.8% no conjunto assist, uma escolha sólida com GPU ou NPU — `qwen3:8b`.
 - Só chat: sem tag tools no Ollama
 - Porte médio; 83.5% no assist
-- Os tamanhos são aproximados e dependem da quantização — para VRAM e quantização, veja o [guia dos melhores LLMs locais](/pt/local-llms/best-local-llms-2026).
+- Os tamanhos são aproximados e dependem da quantização — para VRAM e quantização, veja o [guia dos melhores LLMs locais](/pt/local-llms/best-local-llms).
 - Tamanho de download de modelos locais para controle da casa: Qwen3 4B e Phi-4-mini cerca de 2.5 GB, Gemma 3 4B cerca de 3.4 GB (só chat), Qwen3 8B cerca de 5 GB.
 - **Raspberry Pi / baixo consumo:** Qwen3 4B ou Llama 3.2 3B, aceitando respostas mais lentas.
 - **Mini PC com GPU/NPU:** Qwen3.5 9B ou Qwen3 8B para mais capacidade com latência aceitável; Gemma 4 26B-A4B se tiver memória da classe de 24 GB — veja [melhores mini PCs para Home Assistant + IA local](/pt/smart-home/best-mini-pc-home-assistant-local-ai).
@@ -407,7 +407,7 @@
 - A versão v0.5.2 exige Home Assistant 2026.5.0 ou mais novo; consulte o [repositório do projeto](https://github.com/acon96/home-llm) antes de instalar, pois ele documenta mudanças incompatíveis entre versões.
 - **O [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md), público, testa modelos com a API de LLM do Home Assistant e é uma comparação direta para essa tarefa.** As notas abaixo vêm do conjunto assist de 460 tarefas. As execuções têm datas e vers
 - Outra referência é um [registro de montagem da comunidade](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860), cujo autor obteve 107 de 165 com o Nemotron Bolt E4B e 118 de 165 com o Gemma 4 26B-A4B em um teste privado na própria insta
-- Para rankings e mecânica de modelos profundos, veja [melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026).
+- Para rankings e mecânica de modelos profundos, veja [melhores LLMs locais 2026](/pt/local-llms/best-local-llms).
 - Um modelo 3B como o Llama 3.2 3B é um ponto de partida prático em hardware de baixo consumo, com um pouco menos de compreensão. Um 4B como Qwen3 4B ou Qwen3.5 4B equilibra melhor, se o hardware permitir.
 - No Ollama, Qwen3, Qwen3.5, Gemma 4, Phi-4-mini e Llama 3.2 têm a tag tools, que o Home Assistant exige para controlar dispositivos. O Gemma 3 não tem. A tag não garante ações confiáveis, então teste seus comandos.
 - Um modelo 3B ou 4B com ferramentas, como Llama 3.2 3B ou Qwen3 4B, é um limite prático em uma Raspberry Pi, com respostas mais lentas que em um mini PC. Para um assistente mais ágil, um mini PC com GPU ou NPU é melhor.
@@ -419,7 +419,7 @@
 - A [integração do Ollama no Home Assistant](https://www.home-assistant.io/integrations/ollama/) usa qwen3:4b-instruct por padrão e precisa de um modelo com ferramentas para controlar dispositivos. No conjunto assist do Home LLM Leaderboard, o Gemma 4 26B-A4B marca 86.3%, o Gemma 4 12B 83.5%, o Qwen3 
 - Como usar um LLM local com o Home Assistant e qual hardware é preciso?
 - Adicione a integração do Ollama, conecte seu servidor, escolha um modelo com ferramentas e exponha só as entidades necessárias. A janela de contexto padrão é de 8192 tokens; uma maior usa mais memória. Um [registro da comunidade](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enj
-- [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) — rankings de modelos mais amplos
+- [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) — rankings de modelos mais amplos
 - Um modelo 3B como o Llama 3.2 3B é um ponto de partida prático em hardware de baixo consumo, com um pouco menos de compreensão. Um 4B como Qwen3 4B ou Qwen3.5 4B equilibra melhor, se o hardware permitir.
 - Não para modelos 4B, que rodam em CPU ou uma GPU integrada. Uma GPU ou NPU principalmente permite rodar um modelo 8B como o Qwen3 8B com baixa latência para melhor compreensão. Ajuste o modelo ao seu hardware.
 - No Ollama, Qwen3, Qwen3.5, Gemma 4, Phi-4-mini e Llama 3.2 têm a tag tools, que o Home Assistant exige para controlar dispositivos. O Gemma 3 não tem. A tag não garante ações confiáveis, então teste seus comandos.
@@ -439,7 +439,7 @@
 - 控制一个家并不需要巨型模型——它需要一个响应快、能可靠输出中枢可执行的结构化命令的模型。3B 到 9B 的小型模型在这方面表现良好，并能在普通硬件上运行。更广泛的模型排名请参阅最佳本地 LLM 指南；本指南专注于家庭控制。
 - 这里的主要候选是 Alibaba 的 Qwen3.5（4B、9B）和 Qwen3（4B、8B），以及 Google 的 Gemma 4
 - 在 Ollama 上，Qwen3、Qwen3.5、Gemma 4、Phi-4-mini 和 Llama 3.2 带有 tools 标签，Gemma 3 没有
-- 更广泛的模型排名见[最佳本地 LLM 指南](/zh/local-llms/best-local-llms-2026)
+- 更广泛的模型排名见[最佳本地 LLM 指南](/zh/local-llms/best-local-llms)
 - **请选择支持工具调用的模型：Home Assistant 的 Ollama 集成只能用这类模型控制设备，默认是 `qwen3:4b-instruct`。** 轻量硬件用 4B 模型，有 GPU 或 NPU 时用 8B–9B。支持工具并不保证动作可靠，请用你自己的命令测试。
 - **Qwen3.5 4B（Alibaba）：** 当前的 4B 模型，支持工具和 thinking；在 [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) 的 assist 测试集上得分 81.1% — `qwen3.5:4b`。
 - **Qwen3.5 9B（Alibaba）：** 默认的 `qwen3.5` 标签，支持工具调用；PromptQuorum 未在家庭控制场景测试过 — `qwen3.5:9b`。
@@ -447,7 +447,7 @@
 - **Gemma 3 4B（Google）：** 支持 140 多种语言的 4B 模型，但 Ollama 未标注 tools 标签；通过官方集成只能对话，不能控制设备 — `gemma3:4b`。
 - **Qwen3 4B（Alibaba）：** 仅 2.5 GB、支持工具的轻量模型；`qwen3:4b-instruct` 是该集成的默认版本 — `qwen3:4b`。
 - **Qwen3 8B（Alibaba）：** assist 测试集得分 82.8%，有 GPU 或 NPU 时是稳妥之选 — `qwen3:8b`。
-- 占用为近似值，取决于量化——VRAM 和量化细节见[最佳本地 LLM 指南](/zh/local-llms/best-local-llms-2026)。
+- 占用为近似值，取决于量化——VRAM 和量化细节见[最佳本地 LLM 指南](/zh/local-llms/best-local-llms)。
 - 智能家居本地模型的下载大小：Qwen3 4B 和 Phi-4-mini 约 2.5 GB，Gemma 3 4B 约 3.4 GB（仅对话），Qwen3 8B 约 5 GB。
 - **Raspberry Pi / 低功耗：** Qwen3 4B 或 Llama 3.2 3B，接受更慢的响应。
 - **带 GPU/NPU 的迷你主机：** 用 Qwen3.5 9B 或 Qwen3 8B 在可接受的延迟下获得更强的能力；若有 24 GB 级内存可用 Gemma 4 26B-A4B — 参见 [Home Assistant + 本地 AI 的最佳迷你 PC](/zh/smart-home/best-mini-pc-home-assistant-local-ai)。
@@ -456,7 +456,7 @@
 - v0.5.2 版本要求 Home Assistant 2026.5.0 或更高；安装前请查看[项目仓库](https://github.com/acon96/home-llm)，其中记录了版本之间的破坏性变更。
 - **公开的 [Home LLM Leaderboard](https://github.com/allenporter/home-assistant-datasets/blob/main/reports/README.md) 用 Home Assistant 的 LLM API 测试模型，可作为该任务的直接对比资料。** 下表分数来自其包含 460 个任务的 assist 测试集。各次测试的时间和 Home Assistant 版本不同，误差约几分。PromptQuorum 未复现这些结果。
 - 另一个参考是一篇[社区搭建记录](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860)：作者在自家环境的私有测试中，Nemotron Bolt E4B 得 107/165，Gemma 4 26B-A4B 得 118/165。
-- 关于深入的模型排名与机制，参见[2026 最佳本地 LLM](/zh/local-llms/best-local-llms-2026)。
+- 关于深入的模型排名与机制，参见[2026 最佳本地 LLM](/zh/local-llms/best-local-llms)。
 - 在低功耗硬件上，Llama 3.2 3B 这类 3B 模型是实用的起点，理解能力略有取舍。硬件允许时，Qwen3 4B 或 Qwen3.5 4B 这类 4B 模型更均衡。
 - 在 Ollama 上，Qwen3、Qwen3.5、Gemma 4、Phi-4-mini 和 Llama 3.2 带有 tools 标签，Home Assistant 控制设备需要它。Gemma 3 没有。标签不保证动作可靠，请用自己的命令测试。
 - 在 Raspberry Pi 上，Llama 3.2 3B 或 Qwen3 4B 这类支持工具的 3B 至 4B 模型是实用上限，响应比迷你主机慢。想要更快的助手，带 GPU 或 NPU 的迷你主机更合适。
@@ -468,7 +468,7 @@
 - [Home Assistant 的 Ollama 集成](https://www.home-assistant.io/integrations/ollama/)默认使用 qwen3:4b-instruct，控制设备需要支持工具的模型。在 Home LLM Leaderboard 的 assist 测试集上，Gemma 4 26B-A4B 得 86.3%，Gemma 4 12B 得 83.5%，Qwen3 8B 得 82.8%，Qwen3.5 4B 得 81.1%。选一个内存装得下的，再检查响应时间。
 - 如何在 Home Assistant 中使用本地 LLM？需要什么硬件？
 - 添加 Ollama 集成并指向你的服务器，选择支持工具的模型，只暴露助手需要的实体。默认上下文窗口为 8192 token，调大会占用更多内存。一篇[社区记录](https://community.home-assistant.io/t/my-journey-to-a-reliable-and-enjoyable-locally-hosted-voice-assistant/944860)称，在 RTX 3050 8 GB 上运行 4B 模型，提示词缓存后每次回复约 3 秒。
-- [2026 最佳本地 LLM](/zh/local-llms/best-local-llms-2026) — 更广泛的模型排名
+- [2026 最佳本地 LLM](/zh/local-llms/best-local-llms) — 更广泛的模型排名
 - 在低功耗硬件上，Llama 3.2 3B 这类 3B 模型是实用的起点，理解能力略有取舍。硬件允许时，Qwen3 4B 或 Qwen3.5 4B 这类 4B 模型更均衡。
 - 4B 模型不需要，它们在 CPU 或集成 GPU 上运行。GPU 或 NPU 主要让你以低延迟运行像 Qwen3 8B 这样的 8B 模型以获得更好理解。把模型匹配到你的硬件。
 - 在 Ollama 上，Qwen3、Qwen3.5、Gemma 4、Phi-4-mini 和 Llama 3.2 带有 tools 标签，Home Assistant 控制设备需要它。Gemma 3 没有。标签不保证动作可靠，请用自己的命令测试。

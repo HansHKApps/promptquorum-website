@@ -509,7 +509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Local LLM with Obsidian](/power-local-llm/local-llm-with-obsidian-2026) — full Obsidian + Ollama setup for note-taking and Q&A over your vault.',
+          '[Local LLM with Obsidian](/power-local-llm/local-llm-with-obsidian) — full Obsidian + Ollama setup for note-taking and Q&A over your vault.',
           '[Copilot for Obsidian Review](/power-local-llm/copilot-for-obsidian-review) — the Copilot plugin used in the Notion AI replacement workflow.',
           '[Obsidian and Logseq AI Plugins Compared](/power-local-llm/obsidian-logseq-ai-plugins) — plugin options for local AI in note-taking apps.',
           '[Small Local LLM Models](/local-llms/small-local-llm-models) — current small models for 4–8 GB machines, relevant to local grammar correction.',
@@ -1026,7 +1026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[LLM local con Obsidian](/es/power-local-llm/local-llm-with-obsidian-2026) — configuración completa de Obsidian + Ollama para tomar notas y hacer preguntas y respuestas sobre tu vault.',
+          '[LLM local con Obsidian](/es/power-local-llm/local-llm-with-obsidian) — configuración completa de Obsidian + Ollama para tomar notas y hacer preguntas y respuestas sobre tu vault.',
           '[Reseña de Copilot para Obsidian](/es/power-local-llm/copilot-for-obsidian-review) — el plugin Copilot usado en el flujo de reemplazo de Notion AI.',
           '[Plugins de IA para Obsidian y Logseq comparados](/es/power-local-llm/obsidian-logseq-ai-plugins) — opciones de plugins para IA local en apps de toma de notas.',
           '[Modelos LLM locales pequeños](/es/local-llms/small-local-llm-models) — modelos pequeños actuales para equipos de 4–8 GB, relevantes para la corrección gramatical en local.',
@@ -1556,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[LLM local com Obsidian](/pt/power-local-llm/local-llm-with-obsidian-2026) — setup completo de Obsidian + Ollama para anotações e perguntas e respostas sobre o seu vault.',
+          '[LLM local com Obsidian](/pt/power-local-llm/local-llm-with-obsidian) — setup completo de Obsidian + Ollama para anotações e perguntas e respostas sobre o seu vault.',
           '[Análise do Copilot for Obsidian](/pt/power-local-llm/copilot-for-obsidian-review) — o plugin Copilot usado no fluxo de substituição do Notion AI.',
           '[Plugins de IA para Obsidian e Logseq comparados](/pt/power-local-llm/obsidian-logseq-ai-plugins) — opções de plugins de IA local em apps de anotações.',
           '[Modelos de LLM locais pequenos](/pt/local-llms/small-local-llm-models) — modelos pequenos atuais para máquinas de 4–8 GB, relevantes para correção gramatical local.',
@@ -2094,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Lokales LLM mit Obsidian](/de/power-local-llm/local-llm-with-obsidian-2026) — vollständige Einrichtung von Obsidian + Ollama für Notizen und Q&A über Ihren Vault.',
+          '[Lokales LLM mit Obsidian](/de/power-local-llm/local-llm-with-obsidian) — vollständige Einrichtung von Obsidian + Ollama für Notizen und Q&A über Ihren Vault.',
           '[Test: Copilot for Obsidian](/de/power-local-llm/copilot-for-obsidian-review) — das Copilot-Plugin aus dem Notion-AI-Ersatz-Workflow.',
           '[Obsidian- und Logseq-KI-Plugins im Vergleich](/de/power-local-llm/obsidian-logseq-ai-plugins) — Plugin-Optionen für lokale KI in Notiz-Apps.',
           '[Kleine lokale LLM-Modelle](/de/local-llms/small-local-llm-models) — aktuelle kleine Modelle für 4–8-GB-Rechner, relevant für lokale Grammatikkorrektur.',
@@ -2611,7 +2611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Pour aller plus loin',
         items: [
-          '[LLM local avec Obsidian](/fr/power-local-llm/local-llm-with-obsidian-2026) — configuration complète Obsidian + Ollama pour la prise de notes et les Q&R sur votre coffre.',
+          '[LLM local avec Obsidian](/fr/power-local-llm/local-llm-with-obsidian) — configuration complète Obsidian + Ollama pour la prise de notes et les Q&R sur votre coffre.',
           '[Test de Copilot for Obsidian](/fr/power-local-llm/copilot-for-obsidian-review) — le plugin Copilot utilisé dans le flux de remplacement de Notion AI.',
           '[Plugins IA Obsidian et Logseq comparés](/fr/power-local-llm/obsidian-logseq-ai-plugins) — options de plugins pour l\'IA locale dans les apps de prise de notes.',
           '[Petits modèles LLM locaux](/fr/local-llms/small-local-llm-models) — modèles récents pour machines de 4 à 8 Go, utiles pour la correction grammaticale locale.',
@@ -3128,7 +3128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Obsidianで使うローカルLLM](/ja/power-local-llm/local-llm-with-obsidian-2026) — メモ取りとVaultへのQ&Aのための、ObsidianとOllamaの完全セットアップ。',
+          '[Obsidianで使うローカルLLM](/ja/power-local-llm/local-llm-with-obsidian) — メモ取りとVaultへのQ&Aのための、ObsidianとOllamaの完全セットアップ。',
           '[Copilot for Obsidianレビュー](/ja/power-local-llm/copilot-for-obsidian-review) — Notion AI代替のワークフローで使うCopilotプラグイン。',
           '[ObsidianとLogseqのAIプラグイン比較](/ja/power-local-llm/obsidian-logseq-ai-plugins) — メモアプリでローカルAIを使うためのプラグインの選択肢。',
           '[小型ローカルLLMモデル](/ja/local-llms/small-local-llm-models) — 4〜8 GBのマシン向けの最新の小型モデル、ローカル文法修正に関連。',
@@ -3645,7 +3645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[Obsidian 搭配本地 LLM](/zh/power-local-llm/local-llm-with-obsidian-2026) — 用于笔记与仓库问答的完整 Obsidian + Ollama 部署。',
+          '[Obsidian 搭配本地 LLM](/zh/power-local-llm/local-llm-with-obsidian) — 用于笔记与仓库问答的完整 Obsidian + Ollama 部署。',
           '[Copilot for Obsidian 评测](/zh/power-local-llm/copilot-for-obsidian-review) — Notion AI 替代工作流中使用的 Copilot 插件。',
           '[Obsidian 与 Logseq AI 插件对比](/zh/power-local-llm/obsidian-logseq-ai-plugins) — 笔记应用中本地 AI 的插件选择。',
           '[小型本地 LLM 模型](/zh/local-llms/small-local-llm-models) — 适合 4–8 GB 设备的当前小模型，与本地语法纠错相关。',
@@ -4162,7 +4162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءة ذات صلة',
         items: [
-          '[نموذج LLM محلي مع Obsidian](/ar/power-local-llm/local-llm-with-obsidian-2026) — إعداد Obsidian + Ollama كاملًا لتدوين الملاحظات والأسئلة والأجوبة عن مخزنك.',
+          '[نموذج LLM محلي مع Obsidian](/ar/power-local-llm/local-llm-with-obsidian) — إعداد Obsidian + Ollama كاملًا لتدوين الملاحظات والأسئلة والأجوبة عن مخزنك.',
           '[مراجعة Copilot for Obsidian](/ar/power-local-llm/copilot-for-obsidian-review) — إضافة Copilot المستخدمة في سير عمل استبدال Notion AI.',
           '[مقارنة إضافات الذكاء الاصطناعي في Obsidian وLogseq](/ar/power-local-llm/obsidian-logseq-ai-plugins) — خيارات الإضافات للذكاء الاصطناعي المحلي في تطبيقات تدوين الملاحظات.',
           '[نماذج LLM المحلية الصغيرة](/ar/local-llms/small-local-llm-models) — النماذج الصغيرة الحالية لأجهزة 4–8 جيجابايت، ذات صلة بالتصحيح النحوي المحلي.',
@@ -4692,7 +4692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[Obsidian과 로컬 LLM](/ko/power-local-llm/local-llm-with-obsidian-2026) — 메모 작성과 vault Q&A를 위한 Obsidian + Ollama 전체 설정.',
+          '[Obsidian과 로컬 LLM](/ko/power-local-llm/local-llm-with-obsidian) — 메모 작성과 vault Q&A를 위한 Obsidian + Ollama 전체 설정.',
           '[Copilot for Obsidian 리뷰](/ko/power-local-llm/copilot-for-obsidian-review) — Notion AI 대체 워크플로우에 사용하는 Copilot 플러그인.',
           '[Obsidian과 Logseq AI 플러그인 비교](/ko/power-local-llm/obsidian-logseq-ai-plugins) — 메모 앱에서 로컬 AI를 위한 플러그인 옵션.',
           '[소형 로컬 LLM 모델](/ko/local-llms/small-local-llm-models) — 4–8 GB 기기용 최신 소형 모델, 로컬 문법 교정과 관련.',

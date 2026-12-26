@@ -219,7 +219,7 @@
 - [Grundlagen: Kontextfenster erklärt](/de/prompt-engineering/context-windows-explained-why-ai-forgets) — warum die Länge des System Prompts Platz im Kontextfenster belegt
 - [Techniken: Prompt Chaining](/de/prompt-engineering/prompt-chaining) — mehrstufige Abläufe, in denen jeder Schritt eigene Prompts hat
 - [Prompt-Qualität bewerten](/de/prompt-engineering/how-to-evaluate-prompt-quality) — die Wirkung von System und User Prompts systematisch messen
-- [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools-2026) — Test- und Versionierungswerkzeuge zum Iterieren von System Prompts
+- [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools) — Test- und Versionierungswerkzeuge zum Iterieren von System Prompts
 - [Intelligentere Hausautomation mit einem lokalen LLM](/de/smart-home/ai-automations-local-llm) — wie System Prompts die verfügbaren Steuerungsaktionen in einem realen Ollama-und-Home-Assistant-Aufbau festlegen
 - Ein System Prompt ist eine Reihe dauerhafter Anweisungen, die festlegen, wie sich ein Sprachmodell in einer Konversation verhält. Bei der API-Nutzung sendet die Anwendung ihn mit jeder Anfrage mit; er legt Rolle, Einschränkungen, Ausgabeformat und Kommunikationsstil des Modells fest.
 - Ein User Prompt ist die Eingabe pro Anfrage — die konkrete Aufgabe, Frage oder Anweisung für diese eine Interaktion. Er wird vom Endnutzer geschrieben und ändert sich mit jeder Anfrage. Das Modell liest ihn innerhalb der Rolle und der Regeln, die der System Prompt vorgibt.
@@ -392,7 +392,7 @@
 - [Fundamentos: ventanas de contexto explicadas](/es/prompt-engineering/context-windows-explained-why-ai-forgets) — por qué la longitud del system prompt ocupa espacio en la ventana de contexto
 - [Técnicas: encadenamiento de prompts](/es/prompt-engineering/prompt-chaining) — flujos de varios pasos en los que cada paso tiene sus propios prompts
 - [Cómo evaluar la calidad de un prompt](/es/prompt-engineering/how-to-evaluate-prompt-quality) — mide de forma sistemática la eficacia de system y user prompts
-- [Mejores herramientas de ingeniería de prompts 2026](/es/prompt-engineering/best-prompt-engineering-tools-2026) — herramientas de prueba y versionado para iterar system prompts
+- [Mejores herramientas de ingeniería de prompts 2026](/es/prompt-engineering/best-prompt-engineering-tools) — herramientas de prueba y versionado para iterar system prompts
 - [Automatizaciones del hogar más inteligentes con un LLM local](/es/smart-home/ai-automations-local-llm) — cómo los system prompts definen las acciones de control disponibles en una instalación real de Ollama y Home Assistant
 - Un system prompt es un conjunto de instrucciones permanentes que definen cómo se comporta un modelo de lenguaje a lo largo de una conversación. En el uso de la API, la aplicación lo envía con cada petición y especifica el rol, las restricciones, el formato de salida y el estilo de comunicación del m
 - Un user prompt es la entrada de cada petición: la tarea, pregunta o instrucción concreta de esa única interacción. Lo escribe el usuario final y cambia con cada petición. El modelo lo lee dentro del rol y las reglas que fija el system prompt.
@@ -523,7 +523,7 @@
 - [基础：上下文窗口详解](/zh/prompt-engineering/context-windows-explained-why-ai-forgets) — 为什么系统提示词的长度会占用上下文窗口
 - [技巧：提示词链](/zh/prompt-engineering/prompt-chaining) — 每一步都有各自提示词的多步工作流
 - [如何评估提示词质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality) — 系统地衡量系统提示词和用户提示词的效果
-- [2026 年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools-2026) — 用于迭代系统提示词的测试和版本管理工具
+- [2026 年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools) — 用于迭代系统提示词的测试和版本管理工具
 - [用本地大模型打造更智能的家居自动化](/zh/smart-home/ai-automations-local-llm) — 在真实的 Ollama + Home Assistant 部署中，系统提示词如何定义可用的家居控制动作
 - 系统提示词是一组长期有效的指令，规定语言模型在一次对话中的行为。通过 API 使用时，应用会随每次请求发送它，它规定模型的角色、限制、输出格式和沟通风格。
 - 用户提示词是每次请求的输入，即这一次交互的具体任务、问题或指令。它由最终用户撰写，每次请求都会变化。模型在系统提示词设定的角色和规则内读取它。
@@ -678,7 +678,7 @@
 - [Fundamentos: janelas de contexto explicadas](/pt/prompt-engineering/context-windows-explained-why-ai-forgets) — por que o tamanho do system prompt ocupa espaço na janela de contexto
 - [Técnicas: encadeamento de prompts](/pt/prompt-engineering/prompt-chaining) — fluxos de várias etapas em que cada etapa tem seus próprios prompts
 - [Como avaliar a qualidade de um prompt](/pt/prompt-engineering/how-to-evaluate-prompt-quality) — meça de forma sistemática a eficácia de system e user prompts
-- [Melhores ferramentas de engenharia de prompts 2026](/pt/prompt-engineering/best-prompt-engineering-tools-2026) — ferramentas de teste e versionamento para iterar system prompts
+- [Melhores ferramentas de engenharia de prompts 2026](/pt/prompt-engineering/best-prompt-engineering-tools) — ferramentas de teste e versionamento para iterar system prompts
 - [Automações residenciais mais inteligentes com um LLM local](/pt/smart-home/ai-automations-local-llm) — como os system prompts definem as ações de controle disponíveis em uma instalação real com Ollama e Home Assistant
 - Um system prompt é um conjunto de instruções permanentes que definem como um modelo de linguagem se comporta ao longo de uma conversa. No uso da API, a aplicação o envia a cada requisição e ele especifica o papel, as restrições, o formato de saída e o estilo de comunicação do modelo.
 - Um user prompt é a entrada de cada requisição: a tarefa, pergunta ou instrução específica daquela única interação. É escrito pelo usuário final e muda a cada requisição. O modelo o lê dentro do papel e das regras que o system prompt define.
@@ -843,7 +843,7 @@
 - [Fondamentaux : les fenêtres de contexte expliquées](/fr/prompt-engineering/context-windows-explained-why-ai-forgets) — pourquoi la longueur du prompt système occupe de la place dans la fenêtre de contexte
 - [Techniques : le chaînage de prompts](/fr/prompt-engineering/prompt-chaining) — des flux en plusieurs étapes où chaque étape a ses propres prompts
 - [Comment évaluer la qualité d'un prompt](/fr/prompt-engineering/how-to-evaluate-prompt-quality) — mesurez systématiquement l'efficacité des prompts système et utilisateur
-- [Meilleurs outils d'ingénierie de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools-2026) — outils de test et de gestion de versions pour itérer sur les prompts système
+- [Meilleurs outils d'ingénierie de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools) — outils de test et de gestion de versions pour itérer sur les prompts système
 - [Des automatisations domestiques plus intelligentes avec un LLM local](/fr/smart-home/ai-automations-local-llm) — comment les prompts système définissent les actions de contrôle disponibles dans une installation réelle Ollama et Home Assistant
 - Un prompt système est un ensemble d'instructions permanentes qui définissent le comportement d'un modèle de langage tout au long d'une conversation. Avec l'API, l'application l'envoie à chaque requête et il précise le rôle, les contraintes, le format de sortie et le style de communication du modèle.
 - Un prompt utilisateur est la saisie propre à chaque requête : la tâche, la question ou l'instruction précise de cette seule interaction. L'utilisateur final l'écrit et il change à chaque requête. Le modèle le lit dans le rôle et les règles que fixe le prompt système.
@@ -985,7 +985,7 @@
 - [基礎：コンテキストウィンドウの解説](/ja/prompt-engineering/context-windows-explained-why-ai-forgets) — システムプロンプトの長さがコンテキストウィンドウを使う理由
 - [テクニック：プロンプトチェーン](/ja/prompt-engineering/prompt-chaining) — 各ステップが独自のプロンプトを持つ多段階のワークフロー
 - [プロンプトの品質を評価する方法](/ja/prompt-engineering/how-to-evaluate-prompt-quality) — システムプロンプトとユーザープロンプトの効果を体系的に測る
-- [2026年のおすすめプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools-2026) — システムプロンプトを繰り返し改善するためのテストとバージョン管理のツール
+- [2026年のおすすめプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools) — システムプロンプトを繰り返し改善するためのテストとバージョン管理のツール
 - [ローカルLLMでもっと賢いホームオートメーション](/ja/smart-home/ai-automations-local-llm) — 実際のOllamaとHome Assistantの構成で、システムプロンプトが使える操作をどう定めるか
 - システムプロンプトは、言語モデルが会話全体でどう振る舞うかを定める、継続的な指示のまとまりです。API利用では、アプリケーションがリクエストごとに送り、モデルの役割、制約、出力形式、コミュニケーションスタイルを指定します。
 - ユーザープロンプトは、リクエストごとの入力であり、その1回のやり取りのための具体的なタスク、質問、指示です。エンドユーザーが書き、リクエストごとに変わります。モデルは、システムプロンプトが定める役割とルールの中でこれを読みます。
@@ -1144,7 +1144,7 @@
 - [الأساسيات: نوافذ السياق مشروحة](/ar/prompt-engineering/context-windows-explained-why-ai-forgets) — لماذا يشغل طول System Prompt مساحة من نافذة السياق
 - [التقنيات: ربط الأوامر المتسلسل](/ar/prompt-engineering/prompt-chaining) — سير عمل متعدد الخطوات لكل خطوة فيه أوامرها الخاصة
 - [كيف تقيّم جودة الأمر](/ar/prompt-engineering/how-to-evaluate-prompt-quality) — قِس فاعلية System Prompt وUser Prompt بصورة منهجية
-- [أفضل أدوات هندسة الأوامر 2026](/ar/prompt-engineering/best-prompt-engineering-tools-2026) — أدوات الاختبار وإدارة الإصدارات لتكرار تحسين System Prompts
+- [أفضل أدوات هندسة الأوامر 2026](/ar/prompt-engineering/best-prompt-engineering-tools) — أدوات الاختبار وإدارة الإصدارات لتكرار تحسين System Prompts
 - [أتمتة منزلية أذكى بنموذج LLM محلي](/ar/smart-home/ai-automations-local-llm) — كيف تحدد System Prompts إجراءات التحكم المنزلي المتاحة في إعداد حقيقي يعتمد Ollama وHome Assistant
 - System Prompt هو مجموعة من التعليمات الدائمة التي تحدد كيف يتصرف نموذج لغوي طوال المحادثة. عند استخدام API يرسله التطبيق مع كل طلب، ويحدد دور النموذج وقيوده وصيغة مخرجاته وأسلوب تواصله.
 - User Prompt هو مدخل كل طلب، أي المهمة أو السؤال أو التعليمة المحددة لهذا التفاعل الواحد. يكتبه المستخدم النهائي ويتغير مع كل طلب. ويقرؤه النموذج ضمن الدور والقواعد التي يضعها System Prompt.
@@ -1287,7 +1287,7 @@
 - [기초: 컨텍스트 윈도우 설명](/ko/prompt-engineering/context-windows-explained-why-ai-forgets) — 시스템 프롬프트 길이가 컨텍스트 윈도우를 차지하는 이유
 - [기법: 프롬프트 체이닝](/ko/prompt-engineering/prompt-chaining) — 각 단계가 자체 프롬프트를 갖는 다단계 워크플로
 - [프롬프트 품질을 평가하는 방법](/ko/prompt-engineering/how-to-evaluate-prompt-quality) — 시스템 프롬프트와 사용자 프롬프트의 효과를 체계적으로 측정하기
-- [2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools-2026) — 시스템 프롬프트를 반복 개선하기 위한 테스트와 버전 관리 도구
+- [2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools) — 시스템 프롬프트를 반복 개선하기 위한 테스트와 버전 관리 도구
 - [로컬 LLM으로 더 똑똑한 스마트홈 자동화](/ko/smart-home/ai-automations-local-llm) — 실제 Ollama와 Home Assistant 구성에서 시스템 프롬프트가 사용 가능한 제어 동작을 정하는 방식
 - 시스템 프롬프트는 대화 전체에서 언어 모델이 어떻게 동작할지를 정하는 지속적인 지침의 묶음입니다. API를 쓸 때는 애플리케이션이 요청마다 함께 전송하며, 모델의 역할, 제약, 출력 형식, 소통 방식을 지정합니다.
 - 사용자 프롬프트는 요청별 입력으로, 그 한 번의 상호작용을 위한 구체적인 작업, 질문, 지시입니다. 최종 사용자가 작성하며 요청마다 달라집니다. 모델은 시스템 프롬프트가 정한 역할과 규칙 안에서 이를 읽습니다.
@@ -1555,7 +1555,7 @@
 - [Grundlagen: Kontextfenster erklärt](/de/prompt-engineering/context-windows-explained-why-ai-forgets) — warum die Länge des System Prompts Platz im Kontextfenster belegt
 - [Techniken: Prompt Chaining](/de/prompt-engineering/prompt-chaining) — mehrstufige Abläufe, in denen jeder Schritt eigene Prompts hat
 - [Prompt-Qualität bewerten](/de/prompt-engineering/how-to-evaluate-prompt-quality) — die Wirkung von System und User Prompts systematisch messen
-- [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools-2026) — Test- und Versionierungswerkzeuge zum Iterieren von System Prompts
+- [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools) — Test- und Versionierungswerkzeuge zum Iterieren von System Prompts
 - [Intelligentere Hausautomation mit einem lokalen LLM](/de/smart-home/ai-automations-local-llm) — wie System Prompts die verfügbaren Steuerungsaktionen in einem realen Ollama-und-Home-Assistant-Aufbau festlegen
 - Ein System Prompt ist eine Reihe dauerhafter Anweisungen, die festlegen, wie sich ein Sprachmodell in einer Konversation verhält. Bei der API-Nutzung sendet die Anwendung ihn mit jeder Anfrage mit; er legt Rolle, Einschränkungen, Ausgabeformat und Kommunikationsstil des Modells fest.
 - Ein User Prompt ist die Eingabe pro Anfrage — die konkrete Aufgabe, Frage oder Anweisung für diese eine Interaktion. Er wird vom Endnutzer geschrieben und ändert sich mit jeder Anfrage. Das Modell liest ihn innerhalb der Rolle und der Regeln, die der System Prompt vorgibt.
@@ -1728,7 +1728,7 @@
 - [Fundamentos: ventanas de contexto explicadas](/es/prompt-engineering/context-windows-explained-why-ai-forgets) — por qué la longitud del system prompt ocupa espacio en la ventana de contexto
 - [Técnicas: encadenamiento de prompts](/es/prompt-engineering/prompt-chaining) — flujos de varios pasos en los que cada paso tiene sus propios prompts
 - [Cómo evaluar la calidad de un prompt](/es/prompt-engineering/how-to-evaluate-prompt-quality) — mide de forma sistemática la eficacia de system y user prompts
-- [Mejores herramientas de ingeniería de prompts 2026](/es/prompt-engineering/best-prompt-engineering-tools-2026) — herramientas de prueba y versionado para iterar system prompts
+- [Mejores herramientas de ingeniería de prompts 2026](/es/prompt-engineering/best-prompt-engineering-tools) — herramientas de prueba y versionado para iterar system prompts
 - [Automatizaciones del hogar más inteligentes con un LLM local](/es/smart-home/ai-automations-local-llm) — cómo los system prompts definen las acciones de control disponibles en una instalación real de Ollama y Home Assistant
 - Un system prompt es un conjunto de instrucciones permanentes que definen cómo se comporta un modelo de lenguaje a lo largo de una conversación. En el uso de la API, la aplicación lo envía con cada petición y especifica el rol, las restricciones, el formato de salida y el estilo de comunicación del m
 - Un user prompt es la entrada de cada petición: la tarea, pregunta o instrucción concreta de esa única interacción. Lo escribe el usuario final y cambia con cada petición. El modelo lo lee dentro del rol y las reglas que fija el system prompt.
@@ -1859,7 +1859,7 @@
 - [基础：上下文窗口详解](/zh/prompt-engineering/context-windows-explained-why-ai-forgets) — 为什么系统提示词的长度会占用上下文窗口
 - [技巧：提示词链](/zh/prompt-engineering/prompt-chaining) — 每一步都有各自提示词的多步工作流
 - [如何评估提示词质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality) — 系统地衡量系统提示词和用户提示词的效果
-- [2026 年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools-2026) — 用于迭代系统提示词的测试和版本管理工具
+- [2026 年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools) — 用于迭代系统提示词的测试和版本管理工具
 - [用本地大模型打造更智能的家居自动化](/zh/smart-home/ai-automations-local-llm) — 在真实的 Ollama + Home Assistant 部署中，系统提示词如何定义可用的家居控制动作
 - 系统提示词是一组长期有效的指令，规定语言模型在一次对话中的行为。通过 API 使用时，应用会随每次请求发送它，它规定模型的角色、限制、输出格式和沟通风格。
 - 用户提示词是每次请求的输入，即这一次交互的具体任务、问题或指令。它由最终用户撰写，每次请求都会变化。模型在系统提示词设定的角色和规则内读取它。
@@ -2014,7 +2014,7 @@
 - [Fundamentos: janelas de contexto explicadas](/pt/prompt-engineering/context-windows-explained-why-ai-forgets) — por que o tamanho do system prompt ocupa espaço na janela de contexto
 - [Técnicas: encadeamento de prompts](/pt/prompt-engineering/prompt-chaining) — fluxos de várias etapas em que cada etapa tem seus próprios prompts
 - [Como avaliar a qualidade de um prompt](/pt/prompt-engineering/how-to-evaluate-prompt-quality) — meça de forma sistemática a eficácia de system e user prompts
-- [Melhores ferramentas de engenharia de prompts 2026](/pt/prompt-engineering/best-prompt-engineering-tools-2026) — ferramentas de teste e versionamento para iterar system prompts
+- [Melhores ferramentas de engenharia de prompts 2026](/pt/prompt-engineering/best-prompt-engineering-tools) — ferramentas de teste e versionamento para iterar system prompts
 - [Automações residenciais mais inteligentes com um LLM local](/pt/smart-home/ai-automations-local-llm) — como os system prompts definem as ações de controle disponíveis em uma instalação real com Ollama e Home Assistant
 - Um system prompt é um conjunto de instruções permanentes que definem como um modelo de linguagem se comporta ao longo de uma conversa. No uso da API, a aplicação o envia a cada requisição e ele especifica o papel, as restrições, o formato de saída e o estilo de comunicação do modelo.
 - Um user prompt é a entrada de cada requisição: a tarefa, pergunta ou instrução específica daquela única interação. É escrito pelo usuário final e muda a cada requisição. O modelo o lê dentro do papel e das regras que o system prompt define.
@@ -2179,7 +2179,7 @@
 - [Fondamentaux : les fenêtres de contexte expliquées](/fr/prompt-engineering/context-windows-explained-why-ai-forgets) — pourquoi la longueur du prompt système occupe de la place dans la fenêtre de contexte
 - [Techniques : le chaînage de prompts](/fr/prompt-engineering/prompt-chaining) — des flux en plusieurs étapes où chaque étape a ses propres prompts
 - [Comment évaluer la qualité d'un prompt](/fr/prompt-engineering/how-to-evaluate-prompt-quality) — mesurez systématiquement l'efficacité des prompts système et utilisateur
-- [Meilleurs outils d'ingénierie de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools-2026) — outils de test et de gestion de versions pour itérer sur les prompts système
+- [Meilleurs outils d'ingénierie de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools) — outils de test et de gestion de versions pour itérer sur les prompts système
 - [Des automatisations domestiques plus intelligentes avec un LLM local](/fr/smart-home/ai-automations-local-llm) — comment les prompts système définissent les actions de contrôle disponibles dans une installation réelle Ollama et Home Assistant
 - Un prompt système est un ensemble d'instructions permanentes qui définissent le comportement d'un modèle de langage tout au long d'une conversation. Avec l'API, l'application l'envoie à chaque requête et il précise le rôle, les contraintes, le format de sortie et le style de communication du modèle.
 - Un prompt utilisateur est la saisie propre à chaque requête : la tâche, la question ou l'instruction précise de cette seule interaction. L'utilisateur final l'écrit et il change à chaque requête. Le modèle le lit dans le rôle et les règles que fixe le prompt système.
@@ -2321,7 +2321,7 @@
 - [基礎：コンテキストウィンドウの解説](/ja/prompt-engineering/context-windows-explained-why-ai-forgets) — システムプロンプトの長さがコンテキストウィンドウを使う理由
 - [テクニック：プロンプトチェーン](/ja/prompt-engineering/prompt-chaining) — 各ステップが独自のプロンプトを持つ多段階のワークフロー
 - [プロンプトの品質を評価する方法](/ja/prompt-engineering/how-to-evaluate-prompt-quality) — システムプロンプトとユーザープロンプトの効果を体系的に測る
-- [2026年のおすすめプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools-2026) — システムプロンプトを繰り返し改善するためのテストとバージョン管理のツール
+- [2026年のおすすめプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools) — システムプロンプトを繰り返し改善するためのテストとバージョン管理のツール
 - [ローカルLLMでもっと賢いホームオートメーション](/ja/smart-home/ai-automations-local-llm) — 実際のOllamaとHome Assistantの構成で、システムプロンプトが使える操作をどう定めるか
 - システムプロンプトは、言語モデルが会話全体でどう振る舞うかを定める、継続的な指示のまとまりです。API利用では、アプリケーションがリクエストごとに送り、モデルの役割、制約、出力形式、コミュニケーションスタイルを指定します。
 - ユーザープロンプトは、リクエストごとの入力であり、その1回のやり取りのための具体的なタスク、質問、指示です。エンドユーザーが書き、リクエストごとに変わります。モデルは、システムプロンプトが定める役割とルールの中でこれを読みます。
@@ -2480,7 +2480,7 @@
 - [الأساسيات: نوافذ السياق مشروحة](/ar/prompt-engineering/context-windows-explained-why-ai-forgets) — لماذا يشغل طول System Prompt مساحة من نافذة السياق
 - [التقنيات: ربط الأوامر المتسلسل](/ar/prompt-engineering/prompt-chaining) — سير عمل متعدد الخطوات لكل خطوة فيه أوامرها الخاصة
 - [كيف تقيّم جودة الأمر](/ar/prompt-engineering/how-to-evaluate-prompt-quality) — قِس فاعلية System Prompt وUser Prompt بصورة منهجية
-- [أفضل أدوات هندسة الأوامر 2026](/ar/prompt-engineering/best-prompt-engineering-tools-2026) — أدوات الاختبار وإدارة الإصدارات لتكرار تحسين System Prompts
+- [أفضل أدوات هندسة الأوامر 2026](/ar/prompt-engineering/best-prompt-engineering-tools) — أدوات الاختبار وإدارة الإصدارات لتكرار تحسين System Prompts
 - [أتمتة منزلية أذكى بنموذج LLM محلي](/ar/smart-home/ai-automations-local-llm) — كيف تحدد System Prompts إجراءات التحكم المنزلي المتاحة في إعداد حقيقي يعتمد Ollama وHome Assistant
 - System Prompt هو مجموعة من التعليمات الدائمة التي تحدد كيف يتصرف نموذج لغوي طوال المحادثة. عند استخدام API يرسله التطبيق مع كل طلب، ويحدد دور النموذج وقيوده وصيغة مخرجاته وأسلوب تواصله.
 - User Prompt هو مدخل كل طلب، أي المهمة أو السؤال أو التعليمة المحددة لهذا التفاعل الواحد. يكتبه المستخدم النهائي ويتغير مع كل طلب. ويقرؤه النموذج ضمن الدور والقواعد التي يضعها System Prompt.
@@ -2623,7 +2623,7 @@
 - [기초: 컨텍스트 윈도우 설명](/ko/prompt-engineering/context-windows-explained-why-ai-forgets) — 시스템 프롬프트 길이가 컨텍스트 윈도우를 차지하는 이유
 - [기법: 프롬프트 체이닝](/ko/prompt-engineering/prompt-chaining) — 각 단계가 자체 프롬프트를 갖는 다단계 워크플로
 - [프롬프트 품질을 평가하는 방법](/ko/prompt-engineering/how-to-evaluate-prompt-quality) — 시스템 프롬프트와 사용자 프롬프트의 효과를 체계적으로 측정하기
-- [2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools-2026) — 시스템 프롬프트를 반복 개선하기 위한 테스트와 버전 관리 도구
+- [2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools) — 시스템 프롬프트를 반복 개선하기 위한 테스트와 버전 관리 도구
 - [로컬 LLM으로 더 똑똑한 스마트홈 자동화](/ko/smart-home/ai-automations-local-llm) — 실제 Ollama와 Home Assistant 구성에서 시스템 프롬프트가 사용 가능한 제어 동작을 정하는 방식
 - 시스템 프롬프트는 대화 전체에서 언어 모델이 어떻게 동작할지를 정하는 지속적인 지침의 묶음입니다. API를 쓸 때는 애플리케이션이 요청마다 함께 전송하며, 모델의 역할, 제약, 출력 형식, 소통 방식을 지정합니다.
 - 사용자 프롬프트는 요청별 입력으로, 그 한 번의 상호작용을 위한 구체적인 작업, 질문, 지시입니다. 최종 사용자가 작성하며 요청마다 달라집니다. 모델은 시스템 프롬프트가 정한 역할과 규칙 안에서 이를 읽습니다.
@@ -2891,7 +2891,7 @@
 - [Grundlagen: Kontextfenster erklärt](/de/prompt-engineering/context-windows-explained-why-ai-forgets) — warum die Länge des System Prompts Platz im Kontextfenster belegt
 - [Techniken: Prompt Chaining](/de/prompt-engineering/prompt-chaining) — mehrstufige Abläufe, in denen jeder Schritt eigene Prompts hat
 - [Prompt-Qualität bewerten](/de/prompt-engineering/how-to-evaluate-prompt-quality) — die Wirkung von System und User Prompts systematisch messen
-- [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools-2026) — Test- und Versionierungswerkzeuge zum Iterieren von System Prompts
+- [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools) — Test- und Versionierungswerkzeuge zum Iterieren von System Prompts
 - [Intelligentere Hausautomation mit einem lokalen LLM](/de/smart-home/ai-automations-local-llm) — wie System Prompts die verfügbaren Steuerungsaktionen in einem realen Ollama-und-Home-Assistant-Aufbau festlegen
 - Ein System Prompt ist eine Reihe dauerhafter Anweisungen, die festlegen, wie sich ein Sprachmodell in einer Konversation verhält. Bei der API-Nutzung sendet die Anwendung ihn mit jeder Anfrage mit; er legt Rolle, Einschränkungen, Ausgabeformat und Kommunikationsstil des Modells fest.
 - Ein User Prompt ist die Eingabe pro Anfrage — die konkrete Aufgabe, Frage oder Anweisung für diese eine Interaktion. Er wird vom Endnutzer geschrieben und ändert sich mit jeder Anfrage. Das Modell liest ihn innerhalb der Rolle und der Regeln, die der System Prompt vorgibt.
@@ -3064,7 +3064,7 @@
 - [Fundamentos: ventanas de contexto explicadas](/es/prompt-engineering/context-windows-explained-why-ai-forgets) — por qué la longitud del system prompt ocupa espacio en la ventana de contexto
 - [Técnicas: encadenamiento de prompts](/es/prompt-engineering/prompt-chaining) — flujos de varios pasos en los que cada paso tiene sus propios prompts
 - [Cómo evaluar la calidad de un prompt](/es/prompt-engineering/how-to-evaluate-prompt-quality) — mide de forma sistemática la eficacia de system y user prompts
-- [Mejores herramientas de ingeniería de prompts 2026](/es/prompt-engineering/best-prompt-engineering-tools-2026) — herramientas de prueba y versionado para iterar system prompts
+- [Mejores herramientas de ingeniería de prompts 2026](/es/prompt-engineering/best-prompt-engineering-tools) — herramientas de prueba y versionado para iterar system prompts
 - [Automatizaciones del hogar más inteligentes con un LLM local](/es/smart-home/ai-automations-local-llm) — cómo los system prompts definen las acciones de control disponibles en una instalación real de Ollama y Home Assistant
 - Un system prompt es un conjunto de instrucciones permanentes que definen cómo se comporta un modelo de lenguaje a lo largo de una conversación. En el uso de la API, la aplicación lo envía con cada petición y especifica el rol, las restricciones, el formato de salida y el estilo de comunicación del m
 - Un user prompt es la entrada de cada petición: la tarea, pregunta o instrucción concreta de esa única interacción. Lo escribe el usuario final y cambia con cada petición. El modelo lo lee dentro del rol y las reglas que fija el system prompt.
@@ -3195,7 +3195,7 @@
 - [基础：上下文窗口详解](/zh/prompt-engineering/context-windows-explained-why-ai-forgets) — 为什么系统提示词的长度会占用上下文窗口
 - [技巧：提示词链](/zh/prompt-engineering/prompt-chaining) — 每一步都有各自提示词的多步工作流
 - [如何评估提示词质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality) — 系统地衡量系统提示词和用户提示词的效果
-- [2026 年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools-2026) — 用于迭代系统提示词的测试和版本管理工具
+- [2026 年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools) — 用于迭代系统提示词的测试和版本管理工具
 - [用本地大模型打造更智能的家居自动化](/zh/smart-home/ai-automations-local-llm) — 在真实的 Ollama + Home Assistant 部署中，系统提示词如何定义可用的家居控制动作
 - 系统提示词是一组长期有效的指令，规定语言模型在一次对话中的行为。通过 API 使用时，应用会随每次请求发送它，它规定模型的角色、限制、输出格式和沟通风格。
 - 用户提示词是每次请求的输入，即这一次交互的具体任务、问题或指令。它由最终用户撰写，每次请求都会变化。模型在系统提示词设定的角色和规则内读取它。
@@ -3350,7 +3350,7 @@
 - [Fundamentos: janelas de contexto explicadas](/pt/prompt-engineering/context-windows-explained-why-ai-forgets) — por que o tamanho do system prompt ocupa espaço na janela de contexto
 - [Técnicas: encadeamento de prompts](/pt/prompt-engineering/prompt-chaining) — fluxos de várias etapas em que cada etapa tem seus próprios prompts
 - [Como avaliar a qualidade de um prompt](/pt/prompt-engineering/how-to-evaluate-prompt-quality) — meça de forma sistemática a eficácia de system e user prompts
-- [Melhores ferramentas de engenharia de prompts 2026](/pt/prompt-engineering/best-prompt-engineering-tools-2026) — ferramentas de teste e versionamento para iterar system prompts
+- [Melhores ferramentas de engenharia de prompts 2026](/pt/prompt-engineering/best-prompt-engineering-tools) — ferramentas de teste e versionamento para iterar system prompts
 - [Automações residenciais mais inteligentes com um LLM local](/pt/smart-home/ai-automations-local-llm) — como os system prompts definem as ações de controle disponíveis em uma instalação real com Ollama e Home Assistant
 - Um system prompt é um conjunto de instruções permanentes que definem como um modelo de linguagem se comporta ao longo de uma conversa. No uso da API, a aplicação o envia a cada requisição e ele especifica o papel, as restrições, o formato de saída e o estilo de comunicação do modelo.
 - Um user prompt é a entrada de cada requisição: a tarefa, pergunta ou instrução específica daquela única interação. É escrito pelo usuário final e muda a cada requisição. O modelo o lê dentro do papel e das regras que o system prompt define.
@@ -3515,7 +3515,7 @@
 - [Fondamentaux : les fenêtres de contexte expliquées](/fr/prompt-engineering/context-windows-explained-why-ai-forgets) — pourquoi la longueur du prompt système occupe de la place dans la fenêtre de contexte
 - [Techniques : le chaînage de prompts](/fr/prompt-engineering/prompt-chaining) — des flux en plusieurs étapes où chaque étape a ses propres prompts
 - [Comment évaluer la qualité d'un prompt](/fr/prompt-engineering/how-to-evaluate-prompt-quality) — mesurez systématiquement l'efficacité des prompts système et utilisateur
-- [Meilleurs outils d'ingénierie de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools-2026) — outils de test et de gestion de versions pour itérer sur les prompts système
+- [Meilleurs outils d'ingénierie de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools) — outils de test et de gestion de versions pour itérer sur les prompts système
 - [Des automatisations domestiques plus intelligentes avec un LLM local](/fr/smart-home/ai-automations-local-llm) — comment les prompts système définissent les actions de contrôle disponibles dans une installation réelle Ollama et Home Assistant
 - Un prompt système est un ensemble d'instructions permanentes qui définissent le comportement d'un modèle de langage tout au long d'une conversation. Avec l'API, l'application l'envoie à chaque requête et il précise le rôle, les contraintes, le format de sortie et le style de communication du modèle.
 - Un prompt utilisateur est la saisie propre à chaque requête : la tâche, la question ou l'instruction précise de cette seule interaction. L'utilisateur final l'écrit et il change à chaque requête. Le modèle le lit dans le rôle et les règles que fixe le prompt système.
@@ -3657,7 +3657,7 @@
 - [基礎：コンテキストウィンドウの解説](/ja/prompt-engineering/context-windows-explained-why-ai-forgets) — システムプロンプトの長さがコンテキストウィンドウを使う理由
 - [テクニック：プロンプトチェーン](/ja/prompt-engineering/prompt-chaining) — 各ステップが独自のプロンプトを持つ多段階のワークフロー
 - [プロンプトの品質を評価する方法](/ja/prompt-engineering/how-to-evaluate-prompt-quality) — システムプロンプトとユーザープロンプトの効果を体系的に測る
-- [2026年のおすすめプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools-2026) — システムプロンプトを繰り返し改善するためのテストとバージョン管理のツール
+- [2026年のおすすめプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools) — システムプロンプトを繰り返し改善するためのテストとバージョン管理のツール
 - [ローカルLLMでもっと賢いホームオートメーション](/ja/smart-home/ai-automations-local-llm) — 実際のOllamaとHome Assistantの構成で、システムプロンプトが使える操作をどう定めるか
 - システムプロンプトは、言語モデルが会話全体でどう振る舞うかを定める、継続的な指示のまとまりです。API利用では、アプリケーションがリクエストごとに送り、モデルの役割、制約、出力形式、コミュニケーションスタイルを指定します。
 - ユーザープロンプトは、リクエストごとの入力であり、その1回のやり取りのための具体的なタスク、質問、指示です。エンドユーザーが書き、リクエストごとに変わります。モデルは、システムプロンプトが定める役割とルールの中でこれを読みます。
@@ -3816,7 +3816,7 @@
 - [الأساسيات: نوافذ السياق مشروحة](/ar/prompt-engineering/context-windows-explained-why-ai-forgets) — لماذا يشغل طول System Prompt مساحة من نافذة السياق
 - [التقنيات: ربط الأوامر المتسلسل](/ar/prompt-engineering/prompt-chaining) — سير عمل متعدد الخطوات لكل خطوة فيه أوامرها الخاصة
 - [كيف تقيّم جودة الأمر](/ar/prompt-engineering/how-to-evaluate-prompt-quality) — قِس فاعلية System Prompt وUser Prompt بصورة منهجية
-- [أفضل أدوات هندسة الأوامر 2026](/ar/prompt-engineering/best-prompt-engineering-tools-2026) — أدوات الاختبار وإدارة الإصدارات لتكرار تحسين System Prompts
+- [أفضل أدوات هندسة الأوامر 2026](/ar/prompt-engineering/best-prompt-engineering-tools) — أدوات الاختبار وإدارة الإصدارات لتكرار تحسين System Prompts
 - [أتمتة منزلية أذكى بنموذج LLM محلي](/ar/smart-home/ai-automations-local-llm) — كيف تحدد System Prompts إجراءات التحكم المنزلي المتاحة في إعداد حقيقي يعتمد Ollama وHome Assistant
 - System Prompt هو مجموعة من التعليمات الدائمة التي تحدد كيف يتصرف نموذج لغوي طوال المحادثة. عند استخدام API يرسله التطبيق مع كل طلب، ويحدد دور النموذج وقيوده وصيغة مخرجاته وأسلوب تواصله.
 - User Prompt هو مدخل كل طلب، أي المهمة أو السؤال أو التعليمة المحددة لهذا التفاعل الواحد. يكتبه المستخدم النهائي ويتغير مع كل طلب. ويقرؤه النموذج ضمن الدور والقواعد التي يضعها System Prompt.
@@ -3959,7 +3959,7 @@
 - [기초: 컨텍스트 윈도우 설명](/ko/prompt-engineering/context-windows-explained-why-ai-forgets) — 시스템 프롬프트 길이가 컨텍스트 윈도우를 차지하는 이유
 - [기법: 프롬프트 체이닝](/ko/prompt-engineering/prompt-chaining) — 각 단계가 자체 프롬프트를 갖는 다단계 워크플로
 - [프롬프트 품질을 평가하는 방법](/ko/prompt-engineering/how-to-evaluate-prompt-quality) — 시스템 프롬프트와 사용자 프롬프트의 효과를 체계적으로 측정하기
-- [2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools-2026) — 시스템 프롬프트를 반복 개선하기 위한 테스트와 버전 관리 도구
+- [2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools) — 시스템 프롬프트를 반복 개선하기 위한 테스트와 버전 관리 도구
 - [로컬 LLM으로 더 똑똑한 스마트홈 자동화](/ko/smart-home/ai-automations-local-llm) — 실제 Ollama와 Home Assistant 구성에서 시스템 프롬프트가 사용 가능한 제어 동작을 정하는 방식
 - 시스템 프롬프트는 대화 전체에서 언어 모델이 어떻게 동작할지를 정하는 지속적인 지침의 묶음입니다. API를 쓸 때는 애플리케이션이 요청마다 함께 전송하며, 모델의 역할, 제약, 출력 형식, 소통 방식을 지정합니다.
 - 사용자 프롬프트는 요청별 입력으로, 그 한 번의 상호작용을 위한 구체적인 작업, 질문, 지시입니다. 최종 사용자가 작성하며 요청마다 달라집니다. 모델은 시스템 프롬프트가 정한 역할과 규칙 안에서 이를 읽습니다.
@@ -4231,7 +4231,7 @@
 - [Grundlagen: Kontextfenster erklärt](/de/prompt-engineering/context-windows-explained-why-ai-forgets) — warum die Länge des System Prompts Platz im Kontextfenster belegt
 - [Techniken: Prompt Chaining](/de/prompt-engineering/prompt-chaining) — mehrstufige Abläufe, in denen jeder Schritt eigene Prompts hat
 - [Prompt-Qualität bewerten](/de/prompt-engineering/how-to-evaluate-prompt-quality) — die Wirkung von System und User Prompts systematisch messen
-- [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools-2026) — Test- und Versionierungswerkzeuge zum Iterieren von System Prompts
+- [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools) — Test- und Versionierungswerkzeuge zum Iterieren von System Prompts
 - [Intelligentere Hausautomation mit einem lokalen LLM](/de/smart-home/ai-automations-local-llm) — wie System Prompts die verfügbaren Steuerungsaktionen in einem realen Ollama-und-Home-Assistant-Aufbau festlegen
 - Was ist der Unterschied zwischen einem System Prompt und einem User Prompt?
 - Ein System Prompt ist eine Reihe dauerhafter Anweisungen, die Rolle, Einschränkungen und Ausgabeformat des Modells für eine ganze Konversation festlegen und meist einmal von Entwicklern geschrieben werden. Ein User Prompt ist die Aufgabe oder Frage für eine einzelne Anfrage, vom Endnutzer geschriebe
@@ -4406,7 +4406,7 @@
 - [Fundamentos: ventanas de contexto explicadas](/es/prompt-engineering/context-windows-explained-why-ai-forgets) — por qué la longitud del system prompt ocupa espacio en la ventana de contexto
 - [Técnicas: encadenamiento de prompts](/es/prompt-engineering/prompt-chaining) — flujos de varios pasos en los que cada paso tiene sus propios prompts
 - [Cómo evaluar la calidad de un prompt](/es/prompt-engineering/how-to-evaluate-prompt-quality) — mide de forma sistemática la eficacia de system y user prompts
-- [Mejores herramientas de ingeniería de prompts 2026](/es/prompt-engineering/best-prompt-engineering-tools-2026) — herramientas de prueba y versionado para iterar system prompts
+- [Mejores herramientas de ingeniería de prompts 2026](/es/prompt-engineering/best-prompt-engineering-tools) — herramientas de prueba y versionado para iterar system prompts
 - [Automatizaciones del hogar más inteligentes con un LLM local](/es/smart-home/ai-automations-local-llm) — cómo los system prompts definen las acciones de control disponibles en una instalación real de Ollama y Home Assistant
 - Un system prompt es un conjunto de instrucciones permanentes que fija el rol, las restricciones y el formato de salida del modelo en toda una conversación, y que suelen escribir los desarrolladores una sola vez. Un user prompt es la tarea o pregunta de una sola petición, escrita por el usuario final
 - Un system prompt es un conjunto de instrucciones permanentes que definen cómo se comporta un modelo de lenguaje a lo largo de una conversación. En el uso de la API, la aplicación lo envía con cada petición y especifica el rol, las restricciones, el formato de salida y el estilo de comunicación del m
@@ -4538,7 +4538,7 @@
 - [基础：上下文窗口详解](/zh/prompt-engineering/context-windows-explained-why-ai-forgets) — 为什么系统提示词的长度会占用上下文窗口
 - [技巧：提示词链](/zh/prompt-engineering/prompt-chaining) — 每一步都有各自提示词的多步工作流
 - [如何评估提示词质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality) — 系统地衡量系统提示词和用户提示词的效果
-- [2026 年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools-2026) — 用于迭代系统提示词的测试和版本管理工具
+- [2026 年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools) — 用于迭代系统提示词的测试和版本管理工具
 - [用本地大模型打造更智能的家居自动化](/zh/smart-home/ai-automations-local-llm) — 在真实的 Ollama + Home Assistant 部署中，系统提示词如何定义可用的家居控制动作
 - 系统提示词是一组长期有效的指令，为整个对话设定模型的角色、限制和输出格式，通常由开发者写一次。用户提示词是单次请求的任务或问题，由最终用户撰写，每次都不同。系统提示词为每一条用户提示词提供框架。
 - 系统提示词是一组长期有效的指令，规定语言模型在一次对话中的行为。通过 API 使用时，应用会随每次请求发送它，它规定模型的角色、限制、输出格式和沟通风格。
@@ -4694,7 +4694,7 @@
 - [Fundamentos: janelas de contexto explicadas](/pt/prompt-engineering/context-windows-explained-why-ai-forgets) — por que o tamanho do system prompt ocupa espaço na janela de contexto
 - [Técnicas: encadeamento de prompts](/pt/prompt-engineering/prompt-chaining) — fluxos de várias etapas em que cada etapa tem seus próprios prompts
 - [Como avaliar a qualidade de um prompt](/pt/prompt-engineering/how-to-evaluate-prompt-quality) — meça de forma sistemática a eficácia de system e user prompts
-- [Melhores ferramentas de engenharia de prompts 2026](/pt/prompt-engineering/best-prompt-engineering-tools-2026) — ferramentas de teste e versionamento para iterar system prompts
+- [Melhores ferramentas de engenharia de prompts 2026](/pt/prompt-engineering/best-prompt-engineering-tools) — ferramentas de teste e versionamento para iterar system prompts
 - [Automações residenciais mais inteligentes com um LLM local](/pt/smart-home/ai-automations-local-llm) — como os system prompts definem as ações de controle disponíveis em uma instalação real com Ollama e Home Assistant
 - Qual é a diferença entre um system prompt e um user prompt?
 - Um system prompt é um conjunto de instruções permanentes que define o papel, as restrições e o formato de saída do modelo em toda uma conversa, geralmente escrito uma só vez pelos desenvolvedores. Um user prompt é a tarefa ou pergunta de uma única requisição, escrita pelo usuário final e diferente a
@@ -4861,7 +4861,7 @@
 - [Fondamentaux : les fenêtres de contexte expliquées](/fr/prompt-engineering/context-windows-explained-why-ai-forgets) — pourquoi la longueur du prompt système occupe de la place dans la fenêtre de contexte
 - [Techniques : le chaînage de prompts](/fr/prompt-engineering/prompt-chaining) — des flux en plusieurs étapes où chaque étape a ses propres prompts
 - [Comment évaluer la qualité d'un prompt](/fr/prompt-engineering/how-to-evaluate-prompt-quality) — mesurez systématiquement l'efficacité des prompts système et utilisateur
-- [Meilleurs outils d'ingénierie de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools-2026) — outils de test et de gestion de versions pour itérer sur les prompts système
+- [Meilleurs outils d'ingénierie de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools) — outils de test et de gestion de versions pour itérer sur les prompts système
 - [Des automatisations domestiques plus intelligentes avec un LLM local](/fr/smart-home/ai-automations-local-llm) — comment les prompts système définissent les actions de contrôle disponibles dans une installation réelle Ollama et Home Assistant
 - Quelle est la différence entre un prompt système et un prompt utilisateur ?
 - Un prompt système est un ensemble d'instructions permanentes qui fixe le rôle, les contraintes et le format de sortie du modèle pour toute une conversation, généralement écrit une seule fois par les développeurs. Un prompt utilisateur est la tâche ou la question d'une seule requête, écrite par l'uti
@@ -5005,7 +5005,7 @@
 - [基礎：コンテキストウィンドウの解説](/ja/prompt-engineering/context-windows-explained-why-ai-forgets) — システムプロンプトの長さがコンテキストウィンドウを使う理由
 - [テクニック：プロンプトチェーン](/ja/prompt-engineering/prompt-chaining) — 各ステップが独自のプロンプトを持つ多段階のワークフロー
 - [プロンプトの品質を評価する方法](/ja/prompt-engineering/how-to-evaluate-prompt-quality) — システムプロンプトとユーザープロンプトの効果を体系的に測る
-- [2026年のおすすめプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools-2026) — システムプロンプトを繰り返し改善するためのテストとバージョン管理のツール
+- [2026年のおすすめプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools) — システムプロンプトを繰り返し改善するためのテストとバージョン管理のツール
 - [ローカルLLMでもっと賢いホームオートメーション](/ja/smart-home/ai-automations-local-llm) — 実際のOllamaとHome Assistantの構成で、システムプロンプトが使える操作をどう定めるか
 - システムプロンプトとユーザープロンプトの違いは何ですか。
 - システムプロンプトは、会話全体でのモデルの役割、制約、出力形式を定める継続的な指示のまとまりで、通常は開発者が一度書きます。ユーザープロンプトは、1回のリクエストのためのタスクや質問で、エンドユーザーが書き、毎回異なります。システムプロンプトは、各ユーザープロンプトの枠組みになります。
@@ -5166,7 +5166,7 @@
 - [الأساسيات: نوافذ السياق مشروحة](/ar/prompt-engineering/context-windows-explained-why-ai-forgets) — لماذا يشغل طول System Prompt مساحة من نافذة السياق
 - [التقنيات: ربط الأوامر المتسلسل](/ar/prompt-engineering/prompt-chaining) — سير عمل متعدد الخطوات لكل خطوة فيه أوامرها الخاصة
 - [كيف تقيّم جودة الأمر](/ar/prompt-engineering/how-to-evaluate-prompt-quality) — قِس فاعلية System Prompt وUser Prompt بصورة منهجية
-- [أفضل أدوات هندسة الأوامر 2026](/ar/prompt-engineering/best-prompt-engineering-tools-2026) — أدوات الاختبار وإدارة الإصدارات لتكرار تحسين System Prompts
+- [أفضل أدوات هندسة الأوامر 2026](/ar/prompt-engineering/best-prompt-engineering-tools) — أدوات الاختبار وإدارة الإصدارات لتكرار تحسين System Prompts
 - [أتمتة منزلية أذكى بنموذج LLM محلي](/ar/smart-home/ai-automations-local-llm) — كيف تحدد System Prompts إجراءات التحكم المنزلي المتاحة في إعداد حقيقي يعتمد Ollama وHome Assistant
 - System Prompt مجموعة من التعليمات الدائمة تحدد دور النموذج وقيوده وصيغة مخرجاته طوال المحادثة، ويكتبه المطورون عادةً مرة واحدة. أما User Prompt فهو مهمة أو سؤال لطلب واحد، يكتبه المستخدم النهائي ويختلف في كل مرة. ويشكّل System Prompt الإطار الذي يُقرأ فيه كل User Prompt.
 - System Prompt هو مجموعة من التعليمات الدائمة التي تحدد كيف يتصرف نموذج لغوي طوال المحادثة. عند استخدام API يرسله التطبيق مع كل طلب، ويحدد دور النموذج وقيوده وصيغة مخرجاته وأسلوب تواصله.
@@ -5310,7 +5310,7 @@
 - [기초: 컨텍스트 윈도우 설명](/ko/prompt-engineering/context-windows-explained-why-ai-forgets) — 시스템 프롬프트 길이가 컨텍스트 윈도우를 차지하는 이유
 - [기법: 프롬프트 체이닝](/ko/prompt-engineering/prompt-chaining) — 각 단계가 자체 프롬프트를 갖는 다단계 워크플로
 - [프롬프트 품질을 평가하는 방법](/ko/prompt-engineering/how-to-evaluate-prompt-quality) — 시스템 프롬프트와 사용자 프롬프트의 효과를 체계적으로 측정하기
-- [2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools-2026) — 시스템 프롬프트를 반복 개선하기 위한 테스트와 버전 관리 도구
+- [2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools) — 시스템 프롬프트를 반복 개선하기 위한 테스트와 버전 관리 도구
 - [로컬 LLM으로 더 똑똑한 스마트홈 자동화](/ko/smart-home/ai-automations-local-llm) — 실제 Ollama와 Home Assistant 구성에서 시스템 프롬프트가 사용 가능한 제어 동작을 정하는 방식
 - 시스템 프롬프트와 사용자 프롬프트의 차이는 무엇입니까?
 - 시스템 프롬프트는 대화 전체에서 모델의 역할, 제약, 출력 형식을 정하는 지속적인 지침의 묶음이며, 보통 개발자가 한 번 작성합니다. 사용자 프롬프트는 한 번의 요청을 위한 작업이나 질문으로, 최종 사용자가 작성하며 매번 다릅니다. 시스템 프롬프트는 각 사용자 프롬프트의 틀이 됩니다.

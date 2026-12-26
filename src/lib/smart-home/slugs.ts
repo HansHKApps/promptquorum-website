@@ -13,7 +13,7 @@ export const SMART_HOME_SLUG_TO_KEY: Record<string, string> = {
   'history-of-smart-home-technology':              'history-of-smart-home-technology',
   'smart-home-ecosystems-compared':                'smart-home-ecosystems-compared',
   'smart-home-protocols-explained':                'smart-home-protocols-explained',
-  'best-smart-home-devices-2026':                  'best-smart-home-devices-2026',
+  'best-smart-home-devices':                  'best-smart-home-devices-2026',
   'smart-home-for-beginners-where-to-start':       'smart-home-for-beginners-where-to-start',
   'smart-home-privacy-risks':                      'smart-home-privacy-risks',
 
@@ -58,7 +58,7 @@ export const SMART_HOME_SLUG_TO_KEY: Record<string, string> = {
   // Category 6 — 2027 Protocols & Regulation (SH-30–33) — SPEC LOCKED, not yet authored
   'matter-1-6-explained':                          'matter-1-6-explained',
   'thread-14-wifi-7-routers-guide':                'thread-14-wifi-7-routers-guide',
-  'eu-data-act-smart-home-2027':                   'eu-data-act-smart-home-2027',
+  'eu-data-act-smart-home':                   'eu-data-act-smart-home-2027',
   'ikea-matter-ecosystem-guide-2027':              'ikea-matter-ecosystem-guide-2027',
 
   // Category 7 — Advanced Local AI (SH-34–38) — SPEC LOCKED, not yet authored
@@ -70,10 +70,10 @@ export const SMART_HOME_SLUG_TO_KEY: Record<string, string> = {
 
   // Category 8 — Buyer's Guides (SH-39–45) — SPEC LOCKED, not yet authored
   'best-local-security-cameras-2027':              'best-local-security-cameras-2027',
-  'best-smart-locks-local-control-2027':           'best-smart-locks-local-control-2027',
-  'best-smart-thermostats-local-ai-2027':          'best-smart-thermostats-local-ai-2027',
+  'best-smart-locks-local-control':           'best-smart-locks-local-control-2027',
+  'best-smart-thermostats-local-ai':          'best-smart-thermostats-local-ai-2027',
   'best-zigbee-thread-dongles-2027':               'best-zigbee-thread-dongles-2027',
   'best-smart-home-hubs-2027':                     'best-smart-home-hubs-2027',
   'nvidia-jetson-orin-nano-smart-home-review':     'nvidia-jetson-orin-nano-smart-home-review',
-  'best-energy-monitoring-smart-plugs-2027':       'best-energy-monitoring-smart-plugs-2027',
+  'best-energy-monitoring-smart-plugs':       'best-energy-monitoring-smart-plugs-2027',
 }

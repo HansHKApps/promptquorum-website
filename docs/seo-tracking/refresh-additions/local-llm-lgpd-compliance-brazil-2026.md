@@ -49,7 +49,7 @@
 - Yes, more easily since January 2026: ANPD Resolution 32/2026 recognizes the EU and EEA as providing adequate protection, so no extra transfer tool is needed for that step. Other LGPD duties still apply, and the decision does not cover the United States.
 - How fast must a data breach be reported?
 - Under ANPD Resolution 15/2024, the general deadline is three business days once the controller knows personal data was affected, when the incident may cause relevant risk or damage. Both the ANPD and the people affected are notified. Small-scale agents get double the time. Local systems are covered 
-- [Best Local LLMs for Brazilian Portuguese (2026)](/local-llms/best-local-llms-portuguese-language-2026) — Which models handle PT-BR and how to run them
+- [Best Local LLMs for Brazilian Portuguese (2026)](/local-llms/best-local-llms-portuguese-language) — Which models handle PT-BR and how to run them
 - FGV Direito Rio, Center for Technology and Society. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
 - Brazil. [LGPD, Lei nº 13.709/2018, consolidated text](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) and [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
 - ANPD. [Resolution 19/2024 on international transfers](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [Resolution 32/2026 on EU adequacy](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-d
@@ -132,7 +132,7 @@
 - Sim, com mais facilidade desde janeiro de 2026: a Resolução CD/ANPD nº 32/2026 reconhece a UE e o EEE como tendo proteção adequada, sem necessidade de outro instrumento de transferência nessa etapa. As demais obrigações da LGPD continuam, e a decisão não abrange os Estados Unidos.
 - Em quanto tempo um incidente de dados deve ser comunicado?
 - Pela Resolução CD/ANPD nº 15/2024, o prazo geral é de três dias úteis a partir do momento em que o controlador sabe que dados pessoais foram afetados, quando o incidente puder causar risco ou dano relevante. Comunica-se a ANPD e os titulares. Agentes de pequeno porte têm prazo em dobro. Sistemas loc
-- [Melhores LLMs Locais para Português Brasileiro (2026)](/pt/local-llms/best-local-llms-portuguese-language-2026) — Quais modelos lidam com PT-BR e como rodá-los
+- [Melhores LLMs Locais para Português Brasileiro (2026)](/pt/local-llms/best-local-llms-portuguese-language) — Quais modelos lidam com PT-BR e como rodá-los
 - FGV Direito Rio, Centro de Tecnologia e Sociedade. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
 - Brasil. [LGPD, Lei nº 13.709/2018, texto atualizado](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) e [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
 - ANPD. [Resolução nº 19/2024 (transferência internacional)](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [Resolução nº 32/2026 (adequação da UE)](https://www.gov.br/anpd/pt-br/centrais-de-conteud
@@ -209,7 +209,7 @@
 - Ja, seit Januar 2026 einfacher: Die ANPD-Resolution 32/2026 erkennt EU und EWR als angemessen an, sodass für diesen Schritt kein weiteres Übermittlungsinstrument nötig ist. Die übrigen LGPD-Pflichten bleiben, und der Beschluss erfasst die Vereinigten Staaten nicht.
 - Wie schnell muss ein Datenschutzvorfall gemeldet werden?
 - Nach der ANPD-Resolution 15/2024 gilt allgemein eine Frist von drei Werktagen, sobald der Verantwortliche weiß, dass personenbezogene Daten betroffen sind, und der Vorfall ein relevantes Risiko oder einen Schaden verursachen kann. Informiert werden ANPD und Betroffene. Kleine Akteure haben die doppe
-- [Beste lokale LLMs für brasilianisches Portugiesisch (2026)](/de/local-llms/best-local-llms-portuguese-language-2026) — Welche Modelle mit PT-BR umgehen und wie man sie betreibt
+- [Beste lokale LLMs für brasilianisches Portugiesisch (2026)](/de/local-llms/best-local-llms-portuguese-language) — Welche Modelle mit PT-BR umgehen und wie man sie betreibt
 - FGV Direito Rio, Center for Technology and Society. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
 - Brasilien. [LGPD, Lei nº 13.709/2018, konsolidierter Text](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) und [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.htm
 - ANPD. [Resolution 19/2024 zu internationalen Übermittlungen](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [Resolution 32/2026 zur EU-Angemessenheit](https://www.gov.br/anpd/pt-br/centrais-de-con
@@ -292,7 +292,7 @@
 - Sí, con más facilidad desde enero de 2026: la Resolución 32/2026 de la ANPD reconoce a la UE y el EEE como adecuados, sin necesidad de otro instrumento de transferencia en ese paso. Las demás obligaciones de la LGPD siguen vigentes y la decisión no abarca Estados Unidos.
 - ¿En qué plazo hay que notificar una brecha de datos?
 - Según la Resolución 15/2024 de la ANPD, el plazo general es de tres días hábiles desde que el responsable sabe que se han afectado datos personales, cuando el incidente pueda causar un riesgo o daño relevante. Se avisa a la ANPD y a los afectados. Los pequeños agentes tienen el doble de plazo. Tambi
-- [Mejores LLMs locales para portugués brasileño (2026)](/es/local-llms/best-local-llms-portuguese-language-2026) — Qué modelos manejan PT-BR y cómo ejecutarlos
+- [Mejores LLMs locales para portugués brasileño (2026)](/es/local-llms/best-local-llms-portuguese-language) — Qué modelos manejan PT-BR y cómo ejecutarlos
 - FGV Direito Rio, Centro de Tecnología y Sociedad. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
 - Brasil. [LGPD, Lei nº 13.709/2018, texto consolidado](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) y [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
 - ANPD. [Resolución 19/2024 sobre transferencias internacionales](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [Resolución 32/2026 de adecuación de la UE](https://www.gov.br/anpd/pt-br/centrais-de
@@ -368,7 +368,7 @@
 - Oui, plus facilement depuis janvier 2026 : la résolution 32/2026 de l\'ANPD reconnaît l\'UE et l\'EEE comme adéquats, sans autre instrument de transfert pour cette étape. Les autres obligations LGPD demeurent, et la décision ne couvre pas les États-Unis.
 - Dans quel délai faut-il signaler une violation de données ?
 - Selon la résolution 15/2024 de l\'ANPD, le délai général est de trois jours ouvrés dès que le responsable sait que des données personnelles sont touchées, lorsque l\'incident peut causer un risque ou un dommage important. L\'ANPD et les personnes concernées sont informées. Les petits acteurs dispose
-- [Meilleurs LLM locaux pour le portugais brésilien (2026)](/fr/local-llms/best-local-llms-portuguese-language-2026) — Quels modèles gèrent le PT-BR et comment les exécuter
+- [Meilleurs LLM locaux pour le portugais brésilien (2026)](/fr/local-llms/best-local-llms-portuguese-language) — Quels modèles gèrent le PT-BR et comment les exécuter
 - FGV Direito Rio, Center for Technology and Society. Luca Belli et al., [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
 - Brésil. [LGPD, Lei nº 13.709/2018, texte consolidé](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) et [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
 - ANPD. [Résolution 19/2024 sur les transferts internationaux](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [résolution 32/2026 d\'adéquation de l\'UE](https://www.gov.br/anpd/pt-br/centrais-de-co
@@ -424,7 +424,7 @@
 - 構造は共通で、データ主体の権利、適法な根拠の要件、国際移転の制限があります。LGPDの制裁金はブラジルでの売上高の最大2%、違反1件あたりR$ 5,000万が上限です。GDPRの上位区分はより高く、最大2,000万ユーロまたは全世界年間売上高の4%です。
 - はい。2026年1月から容易になりました。ANPD決議32/2026はEUとEEAを十分な保護水準と認めており、この移転に追加の手段は不要です。その他のLGPD上の義務は残り、米国は対象外です。
 - ANPD決議15/2024では、個人データに影響があると管理者が知ってから原則3営業日以内です（重大なリスクや損害が生じうる場合）。ANPDと本人の双方に通知します。小規模事業者は期限が2倍です。ローカルのシステムも対象です。
-- [ブラジルポルトガル語向けの最良のローカルLLM（2026）](/ja/local-llms/best-local-llms-portuguese-language-2026) — どのモデルがPT-BRに対応し、どう実行するか
+- [ブラジルポルトガル語向けの最良のローカルLLM（2026）](/ja/local-llms/best-local-llms-portuguese-language) — どのモデルがPT-BRに対応し、どう実行するか
 - FGV Direito Rio, Center for Technology and Society。Luca Belli他、[IA Generativa e LGPD（PDF）](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf)、2025
 - ブラジル。[LGPD（Lei nº 13.709/2018）現行条文](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)、[Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
 - ANPD。[国際移転に関する決議19/2024](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024)、[EU十分性に関する決議32/2026](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/resolu
@@ -479,7 +479,7 @@
 - 两者结构相似：数据主体权利、必须有合法依据、限制跨境传输。LGPD罚款最高为在巴西营业额的2%，每项违规上限R$ 5000万。GDPR最高档更高：最高2000万欧元或全球年营业额的4%。
 - 可以，2026年1月起更为简便：ANPD第32/2026号决议认定欧盟和欧洲经济区具有充分保护水平，这一步无需其他传输工具。LGPD的其他义务仍然适用，且该决定不包括美国。
 - 依ANPD第15/2024号决议，当事件可能造成重大风险或损害时，控制者在得知个人数据受影响后一般须在三个工作日内通知ANPD和当事人。小型主体期限加倍。本地系统同样适用。
-- [面向巴西葡萄牙语的最佳本地 LLM（2026）](/zh/local-llms/best-local-llms-portuguese-language-2026) — 哪些模型能处理 PT-BR以及如何运行它们
+- [面向巴西葡萄牙语的最佳本地 LLM（2026）](/zh/local-llms/best-local-llms-portuguese-language) — 哪些模型能处理 PT-BR以及如何运行它们
 - FGV Direito Rio, Center for Technology and Society。Luca Belli等，[IA Generativa e LGPD（PDF）](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf)，2025
 - 巴西。[LGPD（Lei nº 13.709/2018）现行文本](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html)与[Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
 - ANPD。[关于国际传输的第19/2024号决议](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024)、[关于欧盟充分性的第32/2026号决议](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/reso
@@ -549,7 +549,7 @@
 - نعم، وبسهولة أكبر منذ يناير 2026: يعترف قرار ANPD رقم 32/2026 بأن الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية يوفران حماية ملائمة، فلا حاجة إلى أداة نقل إضافية لهذه الخطوة. وتبقى بقية التزامات LGPD، ولا يشمل القرار الولايات المتحدة.
 - ما المهلة للإبلاغ عن خرق البيانات؟
 - وفق قرار ANPD رقم 15/2024، المهلة العامة ثلاثة أيام عمل من علم المتحكم بتأثر بيانات شخصية، إذا كان الحادث قد يسبب خطرًا أو ضررًا معتبرًا. يُبلَّغ كل من ANPD والمتأثرين. ولصغار الجهات ضعف المهلة. ويشمل ذلك الأنظمة المحلية.
-- [أفضل نماذج LLM المحلية للبرتغالية البرازيلية (2026)](/ar/local-llms/best-local-llms-portuguese-language-2026) — أي النماذج تتعامل مع PT-BR وكيفية تشغيلها
+- [أفضل نماذج LLM المحلية للبرتغالية البرازيلية (2026)](/ar/local-llms/best-local-llms-portuguese-language) — أي النماذج تتعامل مع PT-BR وكيفية تشغيلها
 - FGV Direito Rio, Center for Technology and Society. Luca Belli وآخرون، [IA Generativa e LGPD (PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf)، 2025
 - البرازيل. [LGPD (Lei nº 13.709/2018) النص المحدَّث](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) و[Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
 - ANPD. [القرار 19/2024 بشأن النقل الدولي](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024) و[القرار 32/2026 بشأن ملاءمة الاتحاد الأوروبي](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-docu
@@ -609,7 +609,7 @@
 - 브라질의 개인정보를 EU로 보낼 수 있습니까?
 - 예. 2026년 1월부터 더 쉬워졌습니다. ANPD 결의 32/2026은 EU와 EEA를 적정한 보호 수준으로 인정하므로 이 단계에 추가 이전 수단이 필요 없습니다. 다른 LGPD 의무는 그대로이며 미국은 포함되지 않습니다.
 - ANPD 결의 15/2024에 따르면 상당한 위험이나 피해를 일으킬 수 있는 사고의 일반 기한은 컨트롤러가 개인정보가 영향받았음을 안 때부터 3영업일입니다. ANPD와 당사자 모두에게 알립니다. 소규모 주체는 기한이 두 배입니다. 로컬 시스템도 대상입니다.
-- [브라질 포르투갈어를 위한 최고의 로컬 LLM (2026)](/ko/local-llms/best-local-llms-portuguese-language-2026) — 어떤 모델이 PT-BR을 처리하며 어떻게 실행하는가
+- [브라질 포르투갈어를 위한 최고의 로컬 LLM (2026)](/ko/local-llms/best-local-llms-portuguese-language) — 어떤 모델이 PT-BR을 처리하며 어떻게 실행하는가
 - FGV Direito Rio, Center for Technology and Society. Luca Belli 외, [IA Generativa e LGPD(PDF)](https://portal.fgv.br/sites/default/files/uploads/cartilha-ia-generativa.pdf), 2025
 - 브라질. [LGPD(Lei nº 13.709/2018) 현행 조문](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html) 및 [Lei nº 15.352/2026](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15352-25-fevereiro-2026-798731-publicacaooriginal-178208-pl.html)
 - ANPD. [국제 이전에 관한 결의 19/2024](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024), [EU 적정성에 관한 결의 32/2026](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionai

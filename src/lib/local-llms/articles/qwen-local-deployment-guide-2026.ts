@@ -86,7 +86,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       datePublished: '2026-05-26',
       dateModified: '2026-12-13',
       inLanguage: 'en',
-      url: 'https://www.promptquorum.com/local-llms/qwen-local-deployment-guide-2026',
+      url: 'https://www.promptquorum.com/local-llms/qwen-local-deployment-guide',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/', url: 'https://www.promptquorum.com' },
       audience: { '@type': 'Audience', audienceType: 'Developers and researchers running Qwen3 models locally' },
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
@@ -136,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Does Qwen2.5-VL work for Chinese document OCR?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Yes — Qwen2.5-VL 7B runs through Ollama (`ollama pull qwen2.5vl:7b`, a 6.0 GB download), accepts text and image input, and can read Chinese, Japanese, and Korean text in scanned documents; test it on your own scans, since accuracy depends on scan quality. The newer Qwen3-VL is available as `qwen3-vl:8b` (6.2 GB). See the full guide at /local-llms/run-qwen-vl-locally-2026.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Yes — Qwen2.5-VL 7B runs through Ollama (`ollama pull qwen2.5vl:7b`, a 6.0 GB download), accepts text and image input, and can read Chinese, Japanese, and Korean text in scanned documents; test it on your own scans, since accuracy depends on scan quality. The newer Qwen3-VL is available as `qwen3-vl:8b` (6.2 GB). See the full guide at /local-llms/run-qwen-vl-locally.' },
         },
       ],
     },
@@ -174,7 +174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Sub-family', 'Sizes available', 'Primary use', 'Ollama tag prefix'],
         tableFormat: true,
-        note: 'Qwen 3.6 27B (released April 2026) is the new flagship pick — a dense model with a 256K context window that runs in ~17 GB of VRAM at Q4_K_M via `ollama run qwen3.6:27b`. Qwen2.5 remains a long-established family with broad Ollama and GGUF coverage. See [best local LLMs 2026](/local-llms/best-local-llms-2026) for a broader model comparison.',
+        note: 'Qwen 3.6 27B (released April 2026) is the new flagship pick — a dense model with a 256K context window that runs in ~17 GB of VRAM at Q4_K_M via `ollama run qwen3.6:27b`. Qwen2.5 remains a long-established family with broad Ollama and GGUF coverage. See [best local LLMs 2026](/local-llms/best-local-llms) for a broader model comparison.',
       },
       hardwareTiers: {
         id: 'hardware-tiers',
@@ -310,7 +310,7 @@ curl http://localhost:11434/v1/chat/completions \\
         content: [
           '**Running Qwen3 locally keeps inference prompts on your own hardware, so no inference data is sent to a cloud API — which avoids that cross-border transfer for the inference layer.** Cloud-based LLM APIs require sending prompts to servers abroad, which can raise cross-border data transfer questions under China\'s Data Security Law (DSL) and related rules. Whether your overall setup complies depends on your data, your purposes and your own legal assessment; this is not legal advice.',
           'Qwen3 comes from Alibaba\'s Qwen team, and the Qwen3-8B model card cites support for 100+ languages and dialects. We see it as a candidate for Simplified Chinese, Traditional Chinese, Classical Chinese, and mixed-language (Chinese/English) documents; test it on your own material.',
-          '**For enterprise deployments in China**: a Qwen3 setup with no internet connection at inference time sends no inference data to an outside provider. Which rules apply, including CAC rules on generative AI, depends on your use case and should be confirmed with legal counsel. The model runs entirely on local compute. See [running AI fully offline](/power-local-llm/local-ai-behind-firewall-offline-2026) for a complete offline setup guide.',
+          '**For enterprise deployments in China**: a Qwen3 setup with no internet connection at inference time sends no inference data to an outside provider. Which rules apply, including CAC rules on generative AI, depends on your use case and should be confirmed with legal counsel. The model runs entirely on local compute. See [running AI fully offline](/power-local-llm/local-ai-behind-firewall-offline) for a complete offline setup guide.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Qwen3 can run without an internet connection after download, so inference data need not leave your machine, which can reduce cross-border transfer of inference data (compliance under China\'s Data Security Law still depends on your use case).' },
@@ -445,7 +445,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { q: 'What Ollama command do I use for Qwen?', a: 'For the flagship, run `ollama run qwen3.6:27b` (~17 GB VRAM). For Qwen3, use `ollama pull qwen3:8b`. For Qwen2.5, use `ollama pull qwen2.5:7b` for 7B, `ollama pull qwen2.5:14b` for 14B, `ollama pull qwen2.5:32b` for 32B, or `ollama pull qwen2.5-coder:32b` for the coding variant. Always use explicit size tags.' },
           { q: 'Is Qwen good for Chinese-language tasks?', a: 'The Qwen3-8B model card cites support for 100+ languages and dialects (see the card). It is a strong candidate for Chinese-language local AI; test it on your own documents.' },
           { q: 'What quantization should I use for Qwen3?', a: 'Q4_K_M is the recommended default — it cuts VRAM by ~55% versus FP16 with small quality loss on benchmarks. Use Q8_0 if you have spare VRAM and want near-FP16 quality. Avoid Q2_K for Chinese-language use.' },
-          { q: 'Does Qwen2.5-VL work for Chinese document OCR?', a: 'Yes — Qwen2.5-VL 7B runs through Ollama (`ollama pull qwen2.5vl:7b`, a 6.0 GB download), accepts text and image input, and can read Chinese, Japanese, and Korean text in scanned documents; test it on your own scans. The newer Qwen3-VL is `qwen3-vl:8b`. See the full guide at /local-llms/run-qwen-vl-locally-2026.' },
+          { q: 'Does Qwen2.5-VL work for Chinese document OCR?', a: 'Yes — Qwen2.5-VL 7B runs through Ollama (`ollama pull qwen2.5vl:7b`, a 6.0 GB download), accepts text and image input, and can read Chinese, Japanese, and Korean text in scanned documents; test it on your own scans. The newer Qwen3-VL is `qwen3-vl:8b`. See the full guide at /local-llms/run-qwen-vl-locally.' },
         ],
       },
       sources: {
@@ -469,8 +469,8 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[How to Run Qwen 3 Locally in 2026](/local-llms/run-qwen-locally-guide-2026) — Single-model setup guide for Qwen 3.6 27B with Ollama and LM Studio — a short path to a working Qwen instance.',
-          '[Run Qwen2.5-VL and Qwen3-VL Locally 2026](/local-llms/run-qwen-vl-locally-2026) — Full guide to Qwen2.5-VL and Qwen3-VL — Ollama tags, sizes, licences, CJK document OCR and image Q&A on consumer hardware.',
+          '[How to Run Qwen 3 Locally in 2026](/local-llms/run-qwen-locally-guide) — Single-model setup guide for Qwen 3.6 27B with Ollama and LM Studio — a short path to a working Qwen instance.',
+          '[Run Qwen2.5-VL and Qwen3-VL Locally 2026](/local-llms/run-qwen-vl-locally) — Full guide to Qwen2.5-VL and Qwen3-VL — Ollama tags, sizes, licences, CJK document OCR and image Q&A on consumer hardware.',
           '[Qwen vs Llama vs Mistral 2026](/local-llms/qwen-vs-llama-vs-mistral) — Head-to-head benchmark comparison of Qwen 3.6 27B, Llama 4 Scout, and Mistral Small 3.1 on MMLU, SWE-bench, and MATH.',
           '[LLM Quantization Explained](/local-llms/llm-quantization-explained) — What Q4_K_M, Q8_0, and IQ4_XS mean — how they affect VRAM, speed, and output quality.',
           '[DeepSeek vs Qwen Local Comparison 2026](/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — Full head-to-head: DeepSeek-R1-Distill-Qwen-32B vs Qwen3 32B on coding, reasoning, Chinese, and creative writing — with Mac vs NVIDIA breakdowns.',
@@ -521,7 +521,7 @@ curl http://localhost:11434/v1/chat/completions \\
       datePublished: '2026-05-26',
       dateModified: '2026-12-13',
       inLanguage: 'es',
-      url: 'https://www.promptquorum.com/es/local-llms/qwen-local-deployment-guide-2026',
+      url: 'https://www.promptquorum.com/es/local-llms/qwen-local-deployment-guide',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -632,7 +632,7 @@ curl http://localhost:11434/v1/chat/completions \\
         ],
         columns: ['Subfamilia', 'Tamaños disponibles', 'Uso principal', 'Prefijo de etiqueta Ollama'],
         tableFormat: true,
-        note: 'Qwen 3.6 27B (lanzado en abril de 2026) es la nueva recomendación insignia — un modelo denso con ventana de contexto de 256K que funciona con ~17 GB de VRAM en Q4_K_M mediante `ollama run qwen3.6:27b`. Qwen2.5 sigue siendo una familia consolidada, con amplia cobertura en Ollama y GGUF. Consulta [los mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) para una comparación más amplia.',
+        note: 'Qwen 3.6 27B (lanzado en abril de 2026) es la nueva recomendación insignia — un modelo denso con ventana de contexto de 256K que funciona con ~17 GB de VRAM en Q4_K_M mediante `ollama run qwen3.6:27b`. Qwen2.5 sigue siendo una familia consolidada, con amplia cobertura en Ollama y GGUF. Consulta [los mejores LLM locales 2026](/es/local-llms/best-local-llms) para una comparación más amplia.',
       },
       hardwareTiers: {
         id: 'hardware-tiers',
@@ -768,7 +768,7 @@ curl http://localhost:11434/v1/chat/completions \\
         content: [
           '**Ejecutar Qwen3 en local mantiene los prompts de inferencia en tu propio hardware, de modo que no se envían datos de inferencia a una API en la nube y se evita esa transferencia internacional en la capa de inferencia.** Las API de LLM en la nube exigen enviar prompts a servidores externos, lo que puede activar los requisitos del RGPD y de las leyes latinoamericanas sobre tratamiento de datos y transferencias internacionales. Que tu configuración en conjunto cumpla la normativa depende de tus datos, tus finalidades y tu propia valoración jurídica; esto no es asesoramiento legal.',
           'Qwen3 es obra del equipo Qwen de Alibaba, y la ficha de Qwen3-8B indica soporte para más de 100 idiomas y dialectos. Lo vemos como candidato para documentos en chino simplificado, chino tradicional y textos mixtos (chino/español/inglés); pruébalo con tu propio material.',
-          '**Para despliegues en empresas hispanohablantes**: una configuración de Qwen3 sin conexión a internet durante la inferencia no envía datos de inferencia a proveedores externos. Qué exigen los marcos de España (RGPD/AEPD), México (LFPDPPP), Argentina (Ley 25.326) u otros países depende de tu caso de uso; confírmalo con asesoría jurídica. El modelo corre íntegramente en hardware local, por lo que, salvo que actives servicios en la nube u otras herramientas conectadas, ningún proveedor externo recibe los datos de entrada o salida de la inferencia. Consulta [ejecutar IA completamente sin conexión](/es/power-local-llm/local-ai-behind-firewall-offline-2026) para una guía completa de configuración aislada.',
+          '**Para despliegues en empresas hispanohablantes**: una configuración de Qwen3 sin conexión a internet durante la inferencia no envía datos de inferencia a proveedores externos. Qué exigen los marcos de España (RGPD/AEPD), México (LFPDPPP), Argentina (Ley 25.326) u otros países depende de tu caso de uso; confírmalo con asesoría jurídica. El modelo corre íntegramente en hardware local, por lo que, salvo que actives servicios en la nube u otras herramientas conectadas, ningún proveedor externo recibe los datos de entrada o salida de la inferencia. Consulta [ejecutar IA completamente sin conexión](/es/power-local-llm/local-ai-behind-firewall-offline) para una guía completa de configuración aislada.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Qwen3 puede funcionar sin conexión a internet después de la descarga, por lo que los datos de inferencia no tienen que salir de tu máquina, lo que reduce el riesgo de transferencia transfronteriza de datos bajo el RGPD y las leyes latinoamericanas (el cumplimiento sigue dependiendo de tu caso de uso).' },
@@ -927,8 +927,8 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'related-reading',
         title: 'Lectura relacionada',
         items: [
-          '[Cómo ejecutar Qwen 3 en local en 2026](/es/local-llms/run-qwen-locally-guide-2026) — Guía de configuración de un solo modelo para Qwen 3.6 27B con Ollama y LM Studio — un camino corto para tener una instancia de Qwen funcionando.',
-          '[Ejecutar Qwen2.5-VL y Qwen3-VL en local en 2026](/es/local-llms/run-qwen-vl-locally-2026) — Guía completa de Qwen2.5-VL y Qwen3-VL — etiquetas de Ollama, tamaños, licencias, OCR de documentos CJK y preguntas sobre imágenes en hardware de consumo.',
+          '[Cómo ejecutar Qwen 3 en local en 2026](/es/local-llms/run-qwen-locally-guide) — Guía de configuración de un solo modelo para Qwen 3.6 27B con Ollama y LM Studio — un camino corto para tener una instancia de Qwen funcionando.',
+          '[Ejecutar Qwen2.5-VL y Qwen3-VL en local en 2026](/es/local-llms/run-qwen-vl-locally) — Guía completa de Qwen2.5-VL y Qwen3-VL — etiquetas de Ollama, tamaños, licencias, OCR de documentos CJK y preguntas sobre imágenes en hardware de consumo.',
           '[Qwen vs Llama vs Mistral 2026](/es/local-llms/qwen-vs-llama-vs-mistral) — Comparación de benchmarks de Qwen 3.6 27B, Llama 4 Scout y Mistral Small 3.1 en MMLU, SWE-bench y MATH.',
           '[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) — Qué significan Q4_K_M, Q8_0 e IQ4_XS — cómo afectan a la VRAM, la velocidad y la calidad de salida.',
           '[Comparación local DeepSeek vs Qwen 2026](/es/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — Comparación completa: DeepSeek-R1-Distill-Qwen-32B vs Qwen3 32B en programación, razonamiento, chino y escritura creativa — con desglose Mac vs NVIDIA.',
@@ -979,7 +979,7 @@ curl http://localhost:11434/v1/chat/completions \\
       datePublished: '2026-05-26',
       dateModified: '2026-12-13',
       inLanguage: 'ar',
-      url: 'https://www.promptquorum.com/ar/local-llms/qwen-local-deployment-guide-2026',
+      url: 'https://www.promptquorum.com/ar/local-llms/qwen-local-deployment-guide',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1034,7 +1034,7 @@ curl http://localhost:11434/v1/chat/completions \\
         ],
         columns: ['العائلة الفرعية', 'الأحجام المتاحة', 'الاستخدام الرئيسي', 'بادئة وسم Ollama'],
         tableFormat: true,
-        note: 'Qwen 3.6 27B (صدر في أبريل 2026) هو الاختيار الرائد الجديد — نموذج كثيف بنافذة سياق 256K يعمل بـ ~17 GB من VRAM عند Q4_K_M عبر `ollama run qwen3.6:27b`. تظل Qwen2.5 عائلة راسخة بتغطية واسعة في Ollama وGGUF. راجع [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) لمقارنة أوسع.',
+        note: 'Qwen 3.6 27B (صدر في أبريل 2026) هو الاختيار الرائد الجديد — نموذج كثيف بنافذة سياق 256K يعمل بـ ~17 GB من VRAM عند Q4_K_M عبر `ollama run qwen3.6:27b`. تظل Qwen2.5 عائلة راسخة بتغطية واسعة في Ollama وGGUF. راجع [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) لمقارنة أوسع.',
       },
       hardwareTiers: {
         id: 'hardware-tiers',
@@ -1170,7 +1170,7 @@ curl http://localhost:11434/v1/chat/completions \\
         content: [
           '**تشغيل Qwen3 محليًا يُبقي أوامر الاستدلال على جهازك، فلا تُرسل بيانات الاستدلال إلى واجهة API سحابية، وبذلك يُتجنَّب هذا النقل الدولي في طبقة الاستدلال.** تتطلب واجهات API لنماذج LLM السحابية إرسال الأوامر إلى خوادم خارجية، مما قد يُفعّل متطلبات GDPR وقوانين حماية البيانات في الخليج بشأن معالجة البيانات والنقل الدولي. ويعتمد امتثال إعدادك ككل على بياناتك وأغراضك وتقييمك القانوني؛ وهذا ليس استشارة قانونية.',
           'Qwen3 من تطوير فريق Qwen التابع لـ Alibaba، وتذكر بطاقة Qwen3-8B دعم أكثر من 100 لغة ولهجة. ونراه مرشحًا للمستندات بالصينية المبسّطة والتقليدية والنصوص المختلطة (صينية/عربية/إنجليزية)؛ جرّبه على موادك الخاصة.',
-          '**لعمليات النشر في الشركات الناطقة بالعربية**: إعداد Qwen3 دون اتصال بالإنترنت أثناء الاستدلال لا يرسل بيانات الاستدلال إلى مزوّد خارجي. أما ما تتطلبه الأطر التنظيمية في السعودية (PDPL) والإمارات (قانون حماية البيانات) ودول الخليج الأخرى فيعتمد على حالة الاستخدام، ويُنصح بتأكيده مع مستشار قانوني. يعمل النموذج بالكامل على أجهزة محلية — ولا يصل أي طرف ثالث إلى بيانات الإدخال أو الإخراج ما لم تفعّل خدمات سحابية أو أدوات متصلة. راجع [تشغيل الذكاء الاصطناعي دون اتصال بالكامل](/ar/power-local-llm/local-ai-behind-firewall-offline-2026) للحصول على دليل كامل للإعداد المعزول.',
+          '**لعمليات النشر في الشركات الناطقة بالعربية**: إعداد Qwen3 دون اتصال بالإنترنت أثناء الاستدلال لا يرسل بيانات الاستدلال إلى مزوّد خارجي. أما ما تتطلبه الأطر التنظيمية في السعودية (PDPL) والإمارات (قانون حماية البيانات) ودول الخليج الأخرى فيعتمد على حالة الاستخدام، ويُنصح بتأكيده مع مستشار قانوني. يعمل النموذج بالكامل على أجهزة محلية — ولا يصل أي طرف ثالث إلى بيانات الإدخال أو الإخراج ما لم تفعّل خدمات سحابية أو أدوات متصلة. راجع [تشغيل الذكاء الاصطناعي دون اتصال بالكامل](/ar/power-local-llm/local-ai-behind-firewall-offline) للحصول على دليل كامل للإعداد المعزول.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'يمكن تشغيل Qwen3 دون اتصال بالإنترنت بعد التنزيل، فلا حاجة لأن تغادر بيانات الاستدلال جهازك، مما يقلّل مخاطر نقل البيانات عبر الحدود بموجب GDPR وقوانين الخليج (ويظل الامتثال معتمدًا على حالة استخدامك).' },
@@ -1329,8 +1329,8 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[كيفية تشغيل Qwen 3 محليًا في 2026](/ar/local-llms/run-qwen-locally-guide-2026) — دليل إعداد نموذج واحد لـ Qwen 3.6 27B مع Ollama وLM Studio — طريق قصير لتشغيل نسخة Qwen.',
-          '[تشغيل Qwen2.5-VL وQwen3-VL محليًا في 2026](/ar/local-llms/run-qwen-vl-locally-2026) — دليل كامل لـ Qwen2.5-VL وQwen3-VL — وسوم Ollama والأحجام والتراخيص وOCR للمستندات CJK والأسئلة عن الصور على الأجهزة الاستهلاكية.',
+          '[كيفية تشغيل Qwen 3 محليًا في 2026](/ar/local-llms/run-qwen-locally-guide) — دليل إعداد نموذج واحد لـ Qwen 3.6 27B مع Ollama وLM Studio — طريق قصير لتشغيل نسخة Qwen.',
+          '[تشغيل Qwen2.5-VL وQwen3-VL محليًا في 2026](/ar/local-llms/run-qwen-vl-locally) — دليل كامل لـ Qwen2.5-VL وQwen3-VL — وسوم Ollama والأحجام والتراخيص وOCR للمستندات CJK والأسئلة عن الصور على الأجهزة الاستهلاكية.',
           '[Qwen مقابل Llama مقابل Mistral 2026](/ar/local-llms/qwen-vs-llama-vs-mistral) — مقارنة معايير Qwen 3.6 27B وLlama 4 Scout وMistral Small 3.1 في MMLU وSWE-bench وMATH.',
           '[تكميم نماذج LLM موضّحًا](/ar/local-llms/llm-quantization-explained) — ماذا يعني Q4_K_M وQ8_0 وIQ4_XS — كيف تؤثر في VRAM والسرعة وجودة المخرجات.',
           '[مقارنة محلية DeepSeek مقابل Qwen 2026](/ar/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — مقارنة كاملة: DeepSeek-R1-Distill-Qwen-32B مقابل Qwen3 32B في البرمجة والاستدلال والصينية والكتابة الإبداعية — مع تفصيل Mac مقابل NVIDIA.',
@@ -1381,7 +1381,7 @@ curl http://localhost:11434/v1/chat/completions \\
       datePublished: '2026-05-26',
       dateModified: '2026-12-13',
       inLanguage: 'pt-BR',
-      url: 'https://www.promptquorum.com/pt/local-llms/qwen-local-deployment-guide-2026',
+      url: 'https://www.promptquorum.com/pt/local-llms/qwen-local-deployment-guide',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1730,8 +1730,8 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Como executar o Qwen 3 localmente em 2026](/pt/local-llms/run-qwen-locally-guide-2026) — Guia de configuração de modelo único para o Qwen 3.6 27B com Ollama e LM Studio.',
-          '[Executar o Qwen2.5-VL e o Qwen3-VL localmente em 2026](/pt/local-llms/run-qwen-vl-locally-2026) — Guia completo do Qwen2.5-VL e do Qwen3-VL — tags do Ollama, tamanhos, licenças, OCR de documentos CJK e perguntas sobre imagens em hardware de consumo.',
+          '[Como executar o Qwen 3 localmente em 2026](/pt/local-llms/run-qwen-locally-guide) — Guia de configuração de modelo único para o Qwen 3.6 27B com Ollama e LM Studio.',
+          '[Executar o Qwen2.5-VL e o Qwen3-VL localmente em 2026](/pt/local-llms/run-qwen-vl-locally) — Guia completo do Qwen2.5-VL e do Qwen3-VL — tags do Ollama, tamanhos, licenças, OCR de documentos CJK e perguntas sobre imagens em hardware de consumo.',
           '[Qwen vs Llama vs Mistral 2026](/pt/local-llms/qwen-vs-llama-vs-mistral) — Comparação de benchmarks do Qwen 3.6 27B, Llama 4 Scout e Mistral Small 3.1.',
           '[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) — O que significam Q4_K_M, Q8_0 e IQ4_XS — como afetam a VRAM, velocidade e qualidade de saída.',
         ],
@@ -1781,7 +1781,7 @@ curl http://localhost:11434/v1/chat/completions \\
       datePublished: '2026-05-26',
       dateModified: '2026-12-13',
       inLanguage: 'fr',
-      url: 'https://www.promptquorum.com/fr/local-llms/qwen-local-deployment-guide-2026',
+      url: 'https://www.promptquorum.com/fr/local-llms/qwen-local-deployment-guide',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       proficiencyLevel: 'Intermediate',
@@ -2042,7 +2042,7 @@ curl http://localhost:11434/v1/chat/completions \\
         content: [
           '**Déployer Qwen3 en local garde les prompts d\'inférence sur votre propre matériel : aucune donnée d\'inférence n\'est envoyée à une API cloud, ce qui évite ce transfert pour la couche d\'inférence.** Les API LLM cloud exigent l\'envoi de prompts vers des serveurs externes, ce qui peut déclencher l\'article 28 du RGPD (sous-traitant) et potentiellement les articles 44 et suivants (transferts hors UE). La conformité de l\'ensemble de votre dispositif dépend de vos données, de vos finalités et de votre propre analyse juridique ; ceci ne constitue pas un conseil juridique.',
           'Qwen3 est développé par l\'équipe Qwen d\'Alibaba, et la fiche de Qwen3-8B indique la prise en charge de plus de 100 langues et dialectes. Nous le voyons comme un candidat pour le chinois simplifié, le traditionnel et les documents mixtes chinois/anglais/français ; testez-le sur vos propres documents.',
-          '**Pour les déploiements professionnels** : pour les données personnelles sensibles dans les secteurs réglementés (médical, juridique, financier), le traitement local peut réduire l\'exposition aux transferts de données, mais la conformité dépend de votre cas d\'usage et doit être confirmée avec un conseil juridique. Un déploiement Qwen3 sans connexion internet pendant l\'inférence n\'envoie en principe aucune donnée d\'inférence à des tiers, tant que vous n\'activez pas de services cloud ou d\'outils connectés. Guide complet pour les setups hors ligne : [IA locale entièrement hors ligne](/fr/power-local-llm/local-ai-behind-firewall-offline-2026).',
+          '**Pour les déploiements professionnels** : pour les données personnelles sensibles dans les secteurs réglementés (médical, juridique, financier), le traitement local peut réduire l\'exposition aux transferts de données, mais la conformité dépend de votre cas d\'usage et doit être confirmée avec un conseil juridique. Un déploiement Qwen3 sans connexion internet pendant l\'inférence n\'envoie en principe aucune donnée d\'inférence à des tiers, tant que vous n\'activez pas de services cloud ou d\'outils connectés. Guide complet pour les setups hors ligne : [IA locale entièrement hors ligne](/fr/power-local-llm/local-ai-behind-firewall-offline).',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Qwen3 peut fonctionner sans connexion internet après téléchargement : les données d\'inférence n\'ont pas à quitter votre appareil, ce qui réduit les risques de transfert transfrontalier sous le RGPD (la conformité dépend de votre cas d\'usage).' },
@@ -2203,8 +2203,8 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'related-reading',
         title: 'Articles associés',
         items: [
-          '[Exécuter Qwen 3 en local 2026](/fr/local-llms/run-qwen-locally-guide-2026) — Guide setup pour un seul modèle : Qwen 3.6 27B avec Ollama et LM Studio.',
-          '[Qwen2.5-VL et Qwen3-VL en local 2026](/fr/local-llms/run-qwen-vl-locally-2026) — Guide complet Qwen2.5-VL et Qwen3-VL — tags Ollama, tailles, licences, OCR de documents CJK et questions sur images sur matériel grand public.',
+          '[Exécuter Qwen 3 en local 2026](/fr/local-llms/run-qwen-locally-guide) — Guide setup pour un seul modèle : Qwen 3.6 27B avec Ollama et LM Studio.',
+          '[Qwen2.5-VL et Qwen3-VL en local 2026](/fr/local-llms/run-qwen-vl-locally) — Guide complet Qwen2.5-VL et Qwen3-VL — tags Ollama, tailles, licences, OCR de documents CJK et questions sur images sur matériel grand public.',
           '[Qwen vs Llama vs Mistral 2026](/fr/local-llms/qwen-vs-llama-vs-mistral) — Comparaison benchmark : Qwen 3.6 27B, Llama 4 Scout et Mistral Small 3.1.',
           '[Quantification LLM expliquée](/fr/local-llms/llm-quantization-explained) — Q4_K_M, Q8_0 et IQ4_XS — impact sur le VRAM, la vitesse et la qualité.',
           '[DeepSeek vs Qwen local 2026](/fr/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — Comparaison complète : DeepSeek-R1-Distill-Qwen-32B vs Qwen3 32B sur le code, le raisonnement et les langues.',
@@ -2255,7 +2255,7 @@ curl http://localhost:11434/v1/chat/completions \\
       datePublished: '2026-05-26',
       dateModified: '2026-12-13',
       inLanguage: 'de',
-      url: 'https://www.promptquorum.com/de/local-llms/qwen-local-deployment-guide-2026',
+      url: 'https://www.promptquorum.com/de/local-llms/qwen-local-deployment-guide',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       proficiencyLevel: 'Intermediate',
@@ -2311,7 +2311,7 @@ curl http://localhost:11434/v1/chat/completions \\
         ],
         columns: ['Teilfamilie', 'Verfügbare Größen', 'Hauptanwendung', 'Ollama-Tag-Präfix'],
         tableFormat: true,
-        note: 'Qwen 3.6 27B (veröffentlicht im April 2026) ist das neue Flagship-Modell — ein dichtes Modell mit 256K-Kontextfenster, das mit ~17 GB VRAM in Q4_K_M über `ollama run qwen3.6:27b` läuft. Qwen2.5 bleibt eine etablierte Familie mit breiter Ollama- und GGUF-Abdeckung. Siehe [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) für einen umfassenderen Modellvergleich.',
+        note: 'Qwen 3.6 27B (veröffentlicht im April 2026) ist das neue Flagship-Modell — ein dichtes Modell mit 256K-Kontextfenster, das mit ~17 GB VRAM in Q4_K_M über `ollama run qwen3.6:27b` läuft. Qwen2.5 bleibt eine etablierte Familie mit breiter Ollama- und GGUF-Abdeckung. Siehe [Beste lokale LLMs 2026](/de/local-llms/best-local-llms) für einen umfassenderen Modellvergleich.',
       },
       hardwareTiers: {
         id: 'hardware-tiers',
@@ -2447,7 +2447,7 @@ curl http://localhost:11434/v1/chat/completions \\
         content: [
           '**Der lokale Betrieb von Qwen3 bedeutet, dass die Prompts auf der eigenen Hardware bleiben — es gehen keine Inferenzdaten an eine Cloud-API, es entsteht kein Drittlandtransfer über eine Cloud-API; die DSGVO und das IT-Sicherheitsrecht gelten für Ihre Verarbeitung aber weiterhin.** Cloud-basierte LLM-APIs erfordern die Übermittlung von Prompts an externe Server im Ausland, was DSGVO Art. 28 (Auftragsverarbeitung) und ggf. Art. 44 ff. (Drittlandübermittlung) auslösen kann.',
           'Qwen3 stammt vom Qwen-Team bei Alibaba; die Modellkarte von Qwen3-8B nennt Unterstützung für über 100 Sprachen und Dialekte. Aus unserer Sicht ist es ein Kandidat für Vereinfachtes Chinesisch, Traditionelles Chinesisch und gemischtsprachige Dokumente (Chinesisch/Englisch/Deutsch); testen Sie es mit Ihrem eigenen Material.',
-          '**Für Unternehmensdeployments im DACH-Raum**: Ein Qwen3-Setup ohne Internetverbindung während der Inferenz übermittelt keine Inferenzdaten an externe Anbieter; welche Pflichten nach der DSGVO gelten, hängt weiterhin von Ihrem Anwendungsfall ab (keine Rechtsberatung). Das Modell läuft ausschließlich auf lokaler Hardware — kein Drittanbieter erhält Zugriff auf Eingabe- oder Ausgabedaten, solange Sie keine vernetzten Dienste aktivieren. Vollständige Anleitung für Setups ohne Internetverbindung: [KI vollständig offline betreiben](/de/power-local-llm/local-ai-behind-firewall-offline-2026).',
+          '**Für Unternehmensdeployments im DACH-Raum**: Ein Qwen3-Setup ohne Internetverbindung während der Inferenz übermittelt keine Inferenzdaten an externe Anbieter; welche Pflichten nach der DSGVO gelten, hängt weiterhin von Ihrem Anwendungsfall ab (keine Rechtsberatung). Das Modell läuft ausschließlich auf lokaler Hardware — kein Drittanbieter erhält Zugriff auf Eingabe- oder Ausgabedaten, solange Sie keine vernetzten Dienste aktivieren. Vollständige Anleitung für Setups ohne Internetverbindung: [KI vollständig offline betreiben](/de/power-local-llm/local-ai-behind-firewall-offline).',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Qwen3 kann nach dem Download ohne Internetverbindung laufen — Inferenzdaten müssen Ihr Gerät nicht verlassen, wodurch das Risiko einer Drittlandübermittlung von Inferenzdaten sinkt (die Einhaltung der DSGVO hängt weiterhin von Ihrem Anwendungsfall ab).' },
@@ -2612,8 +2612,8 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Qwen 3 lokal betreiben 2026](/de/local-llms/run-qwen-locally-guide-2026) — Einzelmodell-Setup-Guide für Qwen 3.6 27B mit Ollama und LM Studio — ein kurzer Weg zu einer funktionierenden Qwen-Instanz.',
-          '[Qwen2.5-VL und Qwen3-VL lokal betreiben 2026](/de/local-llms/run-qwen-vl-locally-2026) — Vollständiger Guide zu Qwen2.5-VL und Qwen3-VL — Ollama-Tags, Größen, Lizenzen, CJK-Dokument-OCR und Bild-Q&A auf Consumer-Hardware.',
+          '[Qwen 3 lokal betreiben 2026](/de/local-llms/run-qwen-locally-guide) — Einzelmodell-Setup-Guide für Qwen 3.6 27B mit Ollama und LM Studio — ein kurzer Weg zu einer funktionierenden Qwen-Instanz.',
+          '[Qwen2.5-VL und Qwen3-VL lokal betreiben 2026](/de/local-llms/run-qwen-vl-locally) — Vollständiger Guide zu Qwen2.5-VL und Qwen3-VL — Ollama-Tags, Größen, Lizenzen, CJK-Dokument-OCR und Bild-Q&A auf Consumer-Hardware.',
           '[Qwen vs. Llama vs. Mistral 2026](/de/local-llms/qwen-vs-llama-vs-mistral) — Benchmark-Vergleich von Qwen 3.6 27B, Llama 4 Scout und Mistral Small 3.1 auf MMLU, SWE-bench und MATH.',
           '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) — Was Q4_K_M, Q8_0 und IQ4_XS bedeuten — wie sie VRAM, Geschwindigkeit und Ausgabequalität beeinflussen.',
           '[DeepSeek vs. Qwen Lokal-Vergleich 2026](/de/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — Vollständiger Vergleich: DeepSeek-R1-Distill-Qwen-32B vs. Qwen3 32B bei Coding, Reasoning, Chinesisch und kreativem Schreiben — mit Mac-vs.-NVIDIA-Aufschlüsselung.',
@@ -2664,7 +2664,7 @@ curl http://localhost:11434/v1/chat/completions \\
       datePublished: '2026-05-26',
       dateModified: '2026-12-13',
       inLanguage: 'ja',
-      url: 'https://www.promptquorum.com/ja/local-llms/qwen-local-deployment-guide-2026',
+      url: 'https://www.promptquorum.com/ja/local-llms/qwen-local-deployment-guide',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -2935,7 +2935,7 @@ curl http://localhost:11434/v1/chat/completions \\
         content: [
           '**Qwen3をローカルで運用すると、推論データをクラウドAPIに送信せずに済みます** — クラウドAPIと異なり、推論時に外部ネットワーク通信が不要なためです。経済産業省（METI）の「AI事業者ガイドライン」が扱うデータガバナンスの観点で検討しやすい構成ですが、適合するかどうかは用途や運用体制によります。法的助言ではありませんので、専門家にご確認ください。',
           'Qwen3-8Bのモデルカードには100以上の言語と方言への対応が記載されています。医療・法律・金融などの日本語専門文書での精度は文書によって異なるため、ご自身の資料で検証してください。Qwen2.5-VL 7Bは日本語ドキュメントのOCRにも使えるローカルビジョンモデルです。',
-          '**アジア太平洋地域の規制環境** — 日本の個人情報保護法では、個人データの安全管理措置が求められます。ローカルLLMはデータを自社環境内で処理できるため、検討材料の一つになり得ますが、適合性は用途や運用体制によります（法的助言ではありません。専門家にご確認ください）。他の国・地域でも国境を越えるデータ移転の検討に影響し得ますが、要件は国や用途により異なります。完全オフライン構成のガイドは[完全オフラインでAIを動かす](/ja/power-local-llm/local-ai-behind-firewall-offline-2026)をご覧ください。',
+          '**アジア太平洋地域の規制環境** — 日本の個人情報保護法では、個人データの安全管理措置が求められます。ローカルLLMはデータを自社環境内で処理できるため、検討材料の一つになり得ますが、適合性は用途や運用体制によります（法的助言ではありません。専門家にご確認ください）。他の国・地域でも国境を越えるデータ移転の検討に影響し得ますが、要件は国や用途により異なります。完全オフライン構成のガイドは[完全オフラインでAIを動かす](/ja/power-local-llm/local-ai-behind-firewall-offline)をご覧ください。',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Qwen3はダウンロード後にインターネット接続なしで動作させることができ、推論データを社外に出さずに済むため、METIのAIガバナンスガイドラインへの対応を検討しやすくなります（適合性は用途によります）。' },
@@ -3097,8 +3097,8 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Qwen 3をローカルで動かす2026年版ガイド](/ja/local-llms/run-qwen-locally-guide-2026)：OllamaとLM StudioでQwen 3.6 27Bをセットアップする単一モデルガイド。',
-          '[Qwen2.5-VLとQwen3-VLをローカルで動かす2026年版](/ja/local-llms/run-qwen-vl-locally-2026)：Qwen2.5-VLとQwen3-VLの完全ガイド — Ollamaタグ、サイズ、ライセンス、CJKドキュメントOCR、画像Q&A。',
+          '[Qwen 3をローカルで動かす2026年版ガイド](/ja/local-llms/run-qwen-locally-guide)：OllamaとLM StudioでQwen 3.6 27Bをセットアップする単一モデルガイド。',
+          '[Qwen2.5-VLとQwen3-VLをローカルで動かす2026年版](/ja/local-llms/run-qwen-vl-locally)：Qwen2.5-VLとQwen3-VLの完全ガイド — Ollamaタグ、サイズ、ライセンス、CJKドキュメントOCR、画像Q&A。',
           '[Qwen vs Llama vs Mistral 2026](/ja/local-llms/qwen-vs-llama-vs-mistral)：Qwen 3.6 27B、Llama 4 Scout、Mistral Small 3.1のMMLU・SWE-bench・MATH比較。',
           '[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)：Q4_K_M・Q8_0・IQ4_XSの意味 — VRAMと速度と品質への影響。',
           '[DeepSeek vs Qwenローカル比較2026](/ja/power-local-llm/deepseek-vs-qwen-local-comparison-2026)：DeepSeek-R1-Distill-Qwen-32B vs Qwen3 32Bの全面比較：コーディング・推論・中国語・クリエイティブライティング。Mac vs NVIDIAの詳細付き。',
@@ -3149,7 +3149,7 @@ curl http://localhost:11434/v1/chat/completions \\
       datePublished: '2026-05-26',
       dateModified: '2026-12-13',
       inLanguage: 'zh',
-      url: 'https://www.promptquorum.com/zh/local-llms/qwen-local-deployment-guide-2026',
+      url: 'https://www.promptquorum.com/zh/local-llms/qwen-local-deployment-guide',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -3412,7 +3412,7 @@ curl http://localhost:11434/v1/chat/completions \\
         content: [
           '**本地运行Qwen3可将推理提示词保留在自己的硬件上，不向云端API发送推理数据，从而在推理环节避免跨境传输。** 基于云端的LLM API需要将提示词发送至境外服务器，可能引发《数据安全法》（DSL）等规定下的数据出境问题。整体方案是否合规取决于您的数据、处理目的和自身的法律评估；本文不构成法律建议。',
           'Qwen3由阿里巴巴Qwen团队开发，Qwen3-8B模型卡称支持100多种语言和方言；我们认为它可作为简体中文、繁体中文及中英混合文档本地部署的候选，请用您自己的资料测试。',
-          '**受监管行业（金融、医疗、法律）的企业部署方案**：推理时无互联网连接的Qwen3部署可为合规评估提供支持，但是否符合国家互联网信息办公室（CAC）关于生成式AI服务的管理规定取决于具体用途，建议咨询法律专业人士。模型完全在本地算力上运行。**亚太地区数据跨境**：各国和地区对数据跨境传输的规定各不相同，本地LLM推理可减少向境外服务传输数据的环节，具体合规要求请咨询法律专业人士。**金融/医疗/法律企业方案**：大型银行、医院、律所如需在内网处理敏感数据，在防火墙内部署Qwen3可作为内部AI治理评估的参考方案之一，但不构成合规保证，具体要求请咨询法律专业人士。完整的离线部署指南请参阅[完全离线运行AI](/zh/power-local-llm/local-ai-behind-firewall-offline-2026)。',
+          '**受监管行业（金融、医疗、法律）的企业部署方案**：推理时无互联网连接的Qwen3部署可为合规评估提供支持，但是否符合国家互联网信息办公室（CAC）关于生成式AI服务的管理规定取决于具体用途，建议咨询法律专业人士。模型完全在本地算力上运行。**亚太地区数据跨境**：各国和地区对数据跨境传输的规定各不相同，本地LLM推理可减少向境外服务传输数据的环节，具体合规要求请咨询法律专业人士。**金融/医疗/法律企业方案**：大型银行、医院、律所如需在内网处理敏感数据，在防火墙内部署Qwen3可作为内部AI治理评估的参考方案之一，但不构成合规保证，具体要求请咨询法律专业人士。完整的离线部署指南请参阅[完全离线运行AI](/zh/power-local-llm/local-ai-behind-firewall-offline)。',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Qwen3下载后可在无互联网连接的情况下运行，推理数据无需离开本机，从而降低《数据安全法》下的跨境数据传输风险（是否合规仍取决于具体用途）。' },
@@ -3573,8 +3573,8 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[2026年本地运行Qwen 3指南](/zh/local-llms/run-qwen-locally-guide-2026)：Qwen 3.6 27B单模型设置指南，使用Ollama和LM Studio——快速启动Qwen实例的一种方法。',
-          '[2026年本地运行Qwen2.5-VL与Qwen3-VL](/zh/local-llms/run-qwen-vl-locally-2026)：Qwen2.5-VL与Qwen3-VL完整指南——Ollama标签、尺寸、许可证、CJK文档OCR和图像问答。',
+          '[2026年本地运行Qwen 3指南](/zh/local-llms/run-qwen-locally-guide)：Qwen 3.6 27B单模型设置指南，使用Ollama和LM Studio——快速启动Qwen实例的一种方法。',
+          '[2026年本地运行Qwen2.5-VL与Qwen3-VL](/zh/local-llms/run-qwen-vl-locally)：Qwen2.5-VL与Qwen3-VL完整指南——Ollama标签、尺寸、许可证、CJK文档OCR和图像问答。',
           '[Qwen vs Llama vs Mistral 2026](/zh/local-llms/qwen-vs-llama-vs-mistral)：Qwen 3.6 27B、Llama 4 Scout和Mistral Small 3.1在MMLU、SWE-bench和MATH上的基准对比。',
           '[LLM量化解析](/zh/local-llms/llm-quantization-explained)：Q4_K_M、Q8_0和IQ4_XS的含义——对显存、速度和输出质量的影响。',
           '[DeepSeek vs Qwen本地对比2026](/zh/power-local-llm/deepseek-vs-qwen-local-comparison-2026)：完整对比：DeepSeek-R1-Distill-Qwen-32B vs Qwen3 32B在代码、推理、中文和创意写作上的表现——含Mac vs NVIDIA详细分析。',
@@ -3659,7 +3659,7 @@ curl http://localhost:11434/v1/chat/completions \\
       datePublished: '2026-05-26',
       dateModified: '2026-12-13',
       inLanguage: 'ko',
-      url: 'https://www.promptquorum.com/ko/local-llms/qwen-local-deployment-guide-2026',
+      url: 'https://www.promptquorum.com/ko/local-llms/qwen-local-deployment-guide',
       author: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       proficiencyLevel: 'Intermediate',
@@ -3707,7 +3707,7 @@ curl http://localhost:11434/v1/chat/completions \\
         {
           '@type': 'Question',
           name: 'Qwen2.5-VL이 중국어 문서 OCR에 효과적입니까?',
-          acceptedAnswer: { '@type': 'Answer', text: '그렇습니다 — Qwen2.5-VL 7B는 Ollama(`ollama pull qwen2.5vl:7b`, 다운로드 6.0 GB)로 실행되며 텍스트와 이미지를 입력받아 스캔 문서의 중국어, 일본어, 한국어 텍스트를 읽을 수 있습니다. 정확도는 스캔 품질에 따라 달라지므로 직접 가진 스캔본으로 테스트하십시오. 더 새로운 Qwen3-VL은 `qwen3-vl:8b`(6.2 GB)입니다. 전체 가이드는 /ko/local-llms/run-qwen-vl-locally-2026에서 확인하십시오.' },
+          acceptedAnswer: { '@type': 'Answer', text: '그렇습니다 — Qwen2.5-VL 7B는 Ollama(`ollama pull qwen2.5vl:7b`, 다운로드 6.0 GB)로 실행되며 텍스트와 이미지를 입력받아 스캔 문서의 중국어, 일본어, 한국어 텍스트를 읽을 수 있습니다. 정확도는 스캔 품질에 따라 달라지므로 직접 가진 스캔본으로 테스트하십시오. 더 새로운 Qwen3-VL은 `qwen3-vl:8b`(6.2 GB)입니다. 전체 가이드는 /ko/local-llms/run-qwen-vl-locally에서 확인하십시오.' },
         },
       ],
     },
@@ -3745,7 +3745,7 @@ curl http://localhost:11434/v1/chat/completions \\
         ],
         columns: ['하위 패밀리', '제공 크기', '주요 용도', 'Ollama 태그 접두사'],
         tableFormat: true,
-        note: 'Qwen 3.6 27B(2026년 4월 출시)는 새로운 플래그십 모델입니다 — 256K 컨텍스트 창을 갖춘 밀집 모델로 `ollama run qwen3.6:27b`를 통해 Q4_K_M 기준 약 17GB의 VRAM으로 실행됩니다. Qwen2.5는 자리 잡은 패밀리로, Ollama와 GGUF를 폭넓게 지원합니다. 더 넓은 모델 비교는 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026)을 참조하십시오.',
+        note: 'Qwen 3.6 27B(2026년 4월 출시)는 새로운 플래그십 모델입니다 — 256K 컨텍스트 창을 갖춘 밀집 모델로 `ollama run qwen3.6:27b`를 통해 Q4_K_M 기준 약 17GB의 VRAM으로 실행됩니다. Qwen2.5는 자리 잡은 패밀리로, Ollama와 GGUF를 폭넓게 지원합니다. 더 넓은 모델 비교는 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms)을 참조하십시오.',
       },
       hardwareTiers: {
         id: 'hardware-tiers',
@@ -3881,7 +3881,7 @@ curl http://localhost:11434/v1/chat/completions \\
         content: [
           '**Qwen3를 로컬에서 실행하면 추론용 프롬프트가 자신의 하드웨어에 머물러 클라우드 API로 추론 데이터가 전송되지 않으므로, 추론 단계에서는 해당 국경 간 전송을 피할 수 있습니다.** 클라우드 기반 LLM API는 프롬프트를 해외 서버로 전송해야 하며, 이는 중국 데이터 보안법(DSL) 등에 따른 국경 간 데이터 전송 문제를 일으킬 수 있습니다. 전체 구성이 규정을 준수하는지는 데이터, 목적, 그리고 자체 법률 검토에 달려 있으며, 이는 법률 자문이 아닙니다.',
           'Qwen3는 Alibaba의 Qwen 팀이 만든 모델이며, Qwen3-8B 모델 카드는 100개 이상의 언어와 방언 지원을 명시합니다. 저희는 간체·번체 중국어와 혼합 언어(중국어/영어) 문서의 후보로 보지만, 직접 보유한 자료로 테스트하십시오.',
-          '**중국 내 엔터프라이즈 배포의 경우**: 추론 시 인터넷 연결이 없는 Qwen3 설정은 추론 데이터를 외부 제공자에게 보내지 않습니다. 생성형 AI에 관한 CAC 규정을 포함해 어떤 규정이 적용되는지는 사용 사례에 따라 다르므로 법률 전문가와 확인하십시오. 모델은 전적으로 로컬 컴퓨팅에서 실행됩니다. 인터넷 차단 환경의 전체 설정 가이드는 [완전 오프라인 AI 실행](/ko/power-local-llm/local-ai-behind-firewall-offline-2026)을 참조하십시오.',
+          '**중국 내 엔터프라이즈 배포의 경우**: 추론 시 인터넷 연결이 없는 Qwen3 설정은 추론 데이터를 외부 제공자에게 보내지 않습니다. 생성형 AI에 관한 CAC 규정을 포함해 어떤 규정이 적용되는지는 사용 사례에 따라 다르므로 법률 전문가와 확인하십시오. 모델은 전적으로 로컬 컴퓨팅에서 실행됩니다. 인터넷 차단 환경의 전체 설정 가이드는 [완전 오프라인 AI 실행](/ko/power-local-llm/local-ai-behind-firewall-offline)을 참조하십시오.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Qwen3는 다운로드 후 인터넷 연결 없이 실행할 수 있어 추론 데이터가 기기를 떠날 필요가 없으며, 중국 데이터 보안법에 따른 국경 간 데이터 전송 위험을 줄여 줍니다(준수 여부는 여전히 사용 사례에 달려 있습니다).' },
@@ -4016,7 +4016,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { q: 'Qwen에 사용할 Ollama 명령어는 무엇입니까?', a: '플래그십 모델은 `ollama run qwen3.6:27b`(약 17GB VRAM)를 사용하십시오. Qwen3는 `ollama pull qwen3:8b`를 사용하십시오. Qwen2.5는 7B는 `ollama pull qwen2.5:7b`, 14B는 `ollama pull qwen2.5:14b`, 32B는 `ollama pull qwen2.5:32b`, 코딩 변형은 `ollama pull qwen2.5-coder:32b`를 사용하십시오. 항상 명시적 크기 태그를 사용하십시오.' },
           { q: 'Qwen은 중국어 작업에 적합합니까?', a: 'Qwen3-8B 모델 카드는 100개 이상의 언어와 방언 지원을 명시합니다(자세한 내용은 카드 참조). 중국어 로컬 AI에 유력한 후보이므로 직접 보유한 문서로 테스트하십시오.' },
           { q: 'Qwen3에 어떤 양자화를 사용해야 합니까?', a: 'Q4_K_M이 권장 기본값입니다 — FP16 대비 VRAM을 약 55% 줄이면서 벤치마크 품질 손실이 작습니다. 여유 VRAM이 있고 FP16에 가까운 품질을 원한다면 Q8_0을 사용하십시오. 중국어 용도에는 Q2_K를 피하십시오.' },
-          { q: 'Qwen2.5-VL이 중국어 문서 OCR에 효과적입니까?', a: '그렇습니다 — Qwen2.5-VL 7B는 Ollama(`ollama pull qwen2.5vl:7b`, 다운로드 6.0 GB)로 실행되며 텍스트와 이미지를 입력받아 스캔 문서의 중국어, 일본어, 한국어 텍스트를 읽을 수 있습니다. 직접 가진 스캔본으로 테스트하십시오. 더 새로운 Qwen3-VL은 `qwen3-vl:8b`입니다. 전체 가이드는 /ko/local-llms/run-qwen-vl-locally-2026에서 확인하십시오.' },
+          { q: 'Qwen2.5-VL이 중국어 문서 OCR에 효과적입니까?', a: '그렇습니다 — Qwen2.5-VL 7B는 Ollama(`ollama pull qwen2.5vl:7b`, 다운로드 6.0 GB)로 실행되며 텍스트와 이미지를 입력받아 스캔 문서의 중국어, 일본어, 한국어 텍스트를 읽을 수 있습니다. 직접 가진 스캔본으로 테스트하십시오. 더 새로운 Qwen3-VL은 `qwen3-vl:8b`입니다. 전체 가이드는 /ko/local-llms/run-qwen-vl-locally에서 확인하십시오.' },
         ],
       },
       sources: {
@@ -4040,8 +4040,8 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[2026년 Qwen 3를 로컬에서 실행하는 방법](/ko/local-llms/run-qwen-locally-guide-2026) — Ollama와 LM Studio를 사용한 Qwen 3.6 27B 단일 모델 설정 가이드 — 작동하는 Qwen 인스턴스를 빠르게 구축하는 방법.',
-          '[2026년 Qwen2.5-VL·Qwen3-VL 로컬 실행](/ko/local-llms/run-qwen-vl-locally-2026) — Qwen2.5-VL·Qwen3-VL 전체 가이드 — Ollama 태그, 크기, 라이선스, CJK 문서 OCR, 이미지 Q&A.',
+          '[2026년 Qwen 3를 로컬에서 실행하는 방법](/ko/local-llms/run-qwen-locally-guide) — Ollama와 LM Studio를 사용한 Qwen 3.6 27B 단일 모델 설정 가이드 — 작동하는 Qwen 인스턴스를 빠르게 구축하는 방법.',
+          '[2026년 Qwen2.5-VL·Qwen3-VL 로컬 실행](/ko/local-llms/run-qwen-vl-locally) — Qwen2.5-VL·Qwen3-VL 전체 가이드 — Ollama 태그, 크기, 라이선스, CJK 문서 OCR, 이미지 Q&A.',
           '[2026년 Qwen vs Llama vs Mistral](/ko/local-llms/qwen-vs-llama-vs-mistral) — MMLU, SWE-bench, MATH에서 Qwen 3.6 27B, Llama 4 Scout, Mistral Small 3.1의 헤드투헤드 벤치마크 비교.',
           '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — Q4_K_M, Q8_0, IQ4_XS의 의미 — VRAM, 속도, 출력 품질에 미치는 영향.',
           '[2026년 DeepSeek vs Qwen 로컬 비교](/ko/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — 코딩, 추론, 중국어, 창의적 글쓰기에서 DeepSeek-R1-Distill-Qwen-32B vs Qwen3 32B 전체 비교 — Mac vs NVIDIA 세부 분석 포함.',

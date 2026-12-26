@@ -135,7 +135,7 @@
 - [EcoFlow vs. Anker vs. Zendure: Balcony Solar Ecosystem Compared](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — local control and store status brand by brand
 - [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) — when storage pays back and when it does not
 - [Is Plug-In (Balcony) Solar Legal in My State? US State Guide](/balcony-solar/balcony-solar-legal-us-states) — state-by-state rules for plug-in solar
-- [Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — German storage rules and entry prices
+- [Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard) — German storage rules and entry prices
 - [Best Mini PCs for Home Assistant + Local AI](/smart-home/best-mini-pc-home-assistant-local-ai) — local monitoring and automation hardware
 - Balcony Solar Batteries Compared (2026): US Stock, Prices, Local Control
 - Balcony solar batteries compared: EcoFlow STREAM Ultra, BigBlue POWAFREE H1, Zendure and Anker, with US stock, listed prices and documented local control.
@@ -286,7 +286,7 @@
 - [EcoFlow vs. Anker vs. Zendure: comparativa del ecosistema de energía solar de balcón](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — control local y estado de las tiendas, marca por marca
 - [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) — cuándo se amortiza el almacenamiento y cuándo no
 - [¿Es legal el balcony solar en mi estado? Guía estado por estado en EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) — normas estatales para la energía solar enchufable
-- [Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — normas alemanas de almacenamiento y precios de entrada
+- [Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard) — normas alemanas de almacenamiento y precios de entrada
 - [Mejores Mini PC para Home Assistant + IA Local (2026)](/es/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitorización y automatización
 - Baterías solares de balcón comparadas (2026): stock en EE. UU., precios y control local
 - Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado.
@@ -433,7 +433,7 @@
 - [EcoFlow vs. Anker vs. Zendure: comparativo do ecossistema de energia solar de varanda](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — controle local e status das lojas, marca por marca
 - [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) — quando o armazenamento se paga e quando não
 - [A energia solar de varanda é legal no meu estado? Guia estado a estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) — regras estaduais para energia solar plug-in
-- [Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras alemãs de armazenamento e preços de entrada
+- [Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard) — regras alemãs de armazenamento e preços de entrada
 - [Melhores Mini PCs para Home Assistant + IA Local (2026)](/pt/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitoramento e automação
 - Baterias solares de varanda comparadas (2026): estoque nos EUA, preços e controle local
 - Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado.
@@ -578,7 +578,7 @@
 - [EcoFlow مقابل Anker مقابل Zendure: مقارنة نظام الطاقة الشمسية للشرفة](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — التحكم المحلي وحالة المتاجر علامةً علامةً
 - [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) — متى يُجدي التخزين ومتى لا يُجدي
 - [هل الطاقة الشمسية للشرفات قانونية في ولايتي؟ دليل الولايات الأمريكية واحدة تلو الأخرى](/ar/balcony-solar/balcony-solar-legal-us-states) — قواعد الولايات للطاقة الشمسية بالتوصيل المباشر
-- [بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين الألمانية وأسعار الدخول
+- [بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard) — قواعد التخزين الألمانية وأسعار الدخول
 - [أفضل Mini PCs لـ Home Assistant + الذكاء الاصطناعي المحلي (2026)](/ar/smart-home/best-mini-pc-home-assistant-local-ai) — عتاد محلي للمراقبة والأتمتة
 - مقارنة بطاريات الطاقة الشمسية للشرفة (2026): المخزون في أمريكا والأسعار والتحكم المحلي
 - مقارنة بطاريات الطاقة الشمسية للشرفة: EcoFlow وBigBlue وZendure وAnker، مع المخزون في الولايات المتحدة والأسعار المعروضة والتحكم المحلي الموثّق.
@@ -700,7 +700,7 @@
 - [EcoFlow vs. Anker vs. Zendure：バルコニーソーラーのエコシステム比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — ブランド別のローカル制御とストアの状況
 - [バルコニーソーラーにバッテリーは必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar) — 蓄電が元を取れる場合とそうでない場合
 - [バルコニーソーラーは自分の州で合法? 米国州別ガイド](/ja/balcony-solar/balcony-solar-legal-us-states) — プラグイン式太陽光の州別規則
-- [2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — ドイツの蓄電規則と入門価格
+- [2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard) — ドイツの蓄電規則と入門価格
 - [Home Assistant + ローカルAIにおすすめのミニPC（2026）](/ja/smart-home/best-mini-pc-home-assistant-local-ai) — 監視と自動化のためのローカルハードウェア
 - バルコニーソーラー用バッテリー比較（2026）：米国の在庫・価格・ローカル制御
 - バルコニーソーラー用バッテリーを比較。EcoFlow、BigBlue、Zendure、Ankerについて、米国での在庫、掲載価格、メーカーが記載するローカル制御を整理しました。
@@ -805,7 +805,7 @@
 - [EcoFlow vs. Anker vs. Zendure：阳台光伏储能生态系统对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 按品牌查看本地控制与商店状态
 - [阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar) — 储能何时回本，何时不回本
 - [阳台光伏在我所在的州合法吗?美国各州指南](/zh/balcony-solar/balcony-solar-legal-us-states) — 各州的插电式光伏规则
-- [2027年阳台光伏电池：储能会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 德国储能规则与入门价格
+- [2027年阳台光伏电池：储能会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard) — 德国储能规则与入门价格
 - [Home Assistant + 本地 AI 的最佳迷你 PC（2026）](/zh/smart-home/best-mini-pc-home-assistant-local-ai) — 本地监控与自动化硬件
 - 阳台光伏电池对比（2026）：美国库存、价格与本地控制
 - 阳台光伏电池对比：EcoFlow、BigBlue、Zendure 和 Anker 的美国库存、标价，以及各厂商文档中说明的本地控制方式，并说明是否真的需要电池。
@@ -952,7 +952,7 @@
 - [EcoFlow vs. Anker vs. Zendure : comparatif de l\'écosystème solaire de balcon](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — contrôle local et état des boutiques, marque par marque
 - [Avez-vous besoin d\'une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) — quand le stockage s\'amortit et quand il ne s\'amortit pas
 - [Le solaire de balcon est-il légal dans mon État ? Guide État par État aux États-Unis](/fr/balcony-solar/balcony-solar-legal-us-states) — règles des États pour le solaire plug-in
-- [Batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles allemandes de stockage et prix d\'entrée
+- [Batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard) — règles allemandes de stockage et prix d\'entrée
 - [Meilleurs Mini-PC pour Home Assistant + IA Locale (2026)](/fr/smart-home/best-mini-pc-home-assistant-local-ai) — matériel local de supervision et d\'automatisation
 - Batteries solaires de balcon comparées (2026) : stock aux États-Unis, prix et contrôle local
 - Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté.
@@ -1079,7 +1079,7 @@
 - [EcoFlow vs. Anker vs. Zendure: 발코니 태양광 생태계 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 브랜드별 로컬 제어와 스토어 상태
 - [발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) — 저장 장치가 비용을 회수하는 경우와 그렇지 않은 경우
 - [내 주에서 발코니 태양광이 합법인가요? 미국 주별 가이드](/ko/balcony-solar/balcony-solar-legal-us-states) — 플러그인 태양광의 주별 규정
-- [2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 독일의 저장 규정과 진입 가격
+- [2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard) — 독일의 저장 규정과 진입 가격
 - [Home Assistant + 로컬 AI 미니 PC 추천 (2026)](/ko/smart-home/best-mini-pc-home-assistant-local-ai) — 모니터링과 자동화를 위한 로컬 하드웨어
 - 발코니 태양광 배터리 비교(2026): 미국 재고, 가격, 로컬 제어
 - 발코니 태양광 배터리 비교: EcoFlow, BigBlue, Zendure, Anker의 미국 재고, 표시 가격, 제조사가 문서로 밝힌 로컬 제어를 정리했습니다.
@@ -1225,7 +1225,7 @@
 - [EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — lokale Steuerung und Shopstatus Marke für Marke
 - [Brauchen Sie einen Speicher für Balkonsolar?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) — wann sich Speicher lohnt und wann nicht
 - [Ist Balkonkraftwerk in meinem Bundesstaat legal? US-Leitfaden nach Bundesstaaten](/de/balcony-solar/balcony-solar-legal-us-states) — Regeln der Bundesstaaten für Steckersolar
-- [Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — deutsche Speicherregeln und Einstiegspreise
+- [Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard) — deutsche Speicherregeln und Einstiegspreise
 - [Beste Mini-PCs für Home Assistant + lokale KI (2026)](/de/smart-home/best-mini-pc-home-assistant-local-ai) — lokale Hardware für Überwachung und Automatisierung
 - Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand, Preise und lokale Steuerung
 - Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung.
@@ -1371,7 +1371,7 @@
 - [EcoFlow vs. Anker vs. Zendure: Balcony Solar Ecosystem Compared](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — local control and store status brand by brand
 - [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) — when storage pays back and when it does not
 - [Is Plug-In (Balcony) Solar Legal in My State? US State Guide](/balcony-solar/balcony-solar-legal-us-states) — state-by-state rules for plug-in solar
-- [Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — German storage rules and entry prices
+- [Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard) — German storage rules and entry prices
 - [Best Mini PCs for Home Assistant + Local AI](/smart-home/best-mini-pc-home-assistant-local-ai) — local monitoring and automation hardware
 - Balcony Solar Batteries Compared (2026): US Stock, Prices, Local Control
 - Balcony solar batteries compared: EcoFlow STREAM Ultra, BigBlue POWAFREE H1, Zendure and Anker, with US stock, listed prices and documented local control.
@@ -1522,7 +1522,7 @@
 - [EcoFlow vs. Anker vs. Zendure: comparativa del ecosistema de energía solar de balcón](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — control local y estado de las tiendas, marca por marca
 - [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) — cuándo se amortiza el almacenamiento y cuándo no
 - [¿Es legal el balcony solar en mi estado? Guía estado por estado en EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) — normas estatales para la energía solar enchufable
-- [Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — normas alemanas de almacenamiento y precios de entrada
+- [Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard) — normas alemanas de almacenamiento y precios de entrada
 - [Mejores Mini PC para Home Assistant + IA Local (2026)](/es/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitorización y automatización
 - Baterías solares de balcón comparadas (2026): stock, precios y control local
 - Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado.
@@ -1669,7 +1669,7 @@
 - [EcoFlow vs. Anker vs. Zendure: comparativo do ecossistema de energia solar de varanda](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — controle local e status das lojas, marca por marca
 - [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) — quando o armazenamento se paga e quando não
 - [A energia solar de varanda é legal no meu estado? Guia estado a estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) — regras estaduais para energia solar plug-in
-- [Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras alemãs de armazenamento e preços de entrada
+- [Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard) — regras alemãs de armazenamento e preços de entrada
 - [Melhores Mini PCs para Home Assistant + IA Local (2026)](/pt/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitoramento e automação
 - Baterias solares de varanda comparadas (2026): estoque nos EUA, preços e controle local
 - Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado.
@@ -1814,7 +1814,7 @@
 - [EcoFlow مقابل Anker مقابل Zendure: مقارنة نظام الطاقة الشمسية للشرفة](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — التحكم المحلي وحالة المتاجر علامةً علامةً
 - [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) — متى يُجدي التخزين ومتى لا يُجدي
 - [هل الطاقة الشمسية للشرفات قانونية في ولايتي؟ دليل الولايات الأمريكية واحدة تلو الأخرى](/ar/balcony-solar/balcony-solar-legal-us-states) — قواعد الولايات للطاقة الشمسية بالتوصيل المباشر
-- [بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين الألمانية وأسعار الدخول
+- [بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard) — قواعد التخزين الألمانية وأسعار الدخول
 - [أفضل Mini PCs لـ Home Assistant + الذكاء الاصطناعي المحلي (2026)](/ar/smart-home/best-mini-pc-home-assistant-local-ai) — عتاد محلي للمراقبة والأتمتة
 - مقارنة بطاريات الطاقة الشمسية للشرفة (2026): المخزون في أمريكا والأسعار والتحكم المحلي
 - مقارنة بطاريات الطاقة الشمسية للشرفة: EcoFlow وBigBlue وZendure وAnker، مع المخزون في الولايات المتحدة والأسعار المعروضة والتحكم المحلي الموثّق.
@@ -1936,7 +1936,7 @@
 - [EcoFlow vs. Anker vs. Zendure：バルコニーソーラーのエコシステム比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — ブランド別のローカル制御とストアの状況
 - [バルコニーソーラーにバッテリーは必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar) — 蓄電が元を取れる場合とそうでない場合
 - [バルコニーソーラーは自分の州で合法? 米国州別ガイド](/ja/balcony-solar/balcony-solar-legal-us-states) — プラグイン式太陽光の州別規則
-- [2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — ドイツの蓄電規則と入門価格
+- [2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard) — ドイツの蓄電規則と入門価格
 - [Home Assistant + ローカルAIにおすすめのミニPC（2026）](/ja/smart-home/best-mini-pc-home-assistant-local-ai) — 監視と自動化のためのローカルハードウェア
 - バルコニーソーラー用バッテリー比較（2026）：米国の在庫・価格・ローカル制御
 - バルコニーソーラー用バッテリーを比較。EcoFlow、BigBlue、Zendure、Ankerについて、米国での在庫、掲載価格、メーカーが記載するローカル制御を整理しました。
@@ -2041,7 +2041,7 @@
 - [EcoFlow vs. Anker vs. Zendure：阳台光伏储能生态系统对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 按品牌查看本地控制与商店状态
 - [阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar) — 储能何时回本，何时不回本
 - [阳台光伏在我所在的州合法吗?美国各州指南](/zh/balcony-solar/balcony-solar-legal-us-states) — 各州的插电式光伏规则
-- [2027年阳台光伏电池：储能会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 德国储能规则与入门价格
+- [2027年阳台光伏电池：储能会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard) — 德国储能规则与入门价格
 - [Home Assistant + 本地 AI 的最佳迷你 PC（2026）](/zh/smart-home/best-mini-pc-home-assistant-local-ai) — 本地监控与自动化硬件
 - 阳台光伏电池对比（2026）：美国库存、价格与本地控制
 - 阳台光伏电池对比：EcoFlow、BigBlue、Zendure 和 Anker 的美国库存、标价，以及各厂商文档中说明的本地控制方式，并说明是否真的需要电池。
@@ -2188,7 +2188,7 @@
 - [EcoFlow vs. Anker vs. Zendure : comparatif de l\'écosystème solaire de balcon](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — contrôle local et état des boutiques, marque par marque
 - [Avez-vous besoin d\'une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) — quand le stockage s\'amortit et quand il ne s\'amortit pas
 - [Le solaire de balcon est-il légal dans mon État ? Guide État par État aux États-Unis](/fr/balcony-solar/balcony-solar-legal-us-states) — règles des États pour le solaire plug-in
-- [Batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles allemandes de stockage et prix d\'entrée
+- [Batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard) — règles allemandes de stockage et prix d\'entrée
 - [Meilleurs Mini-PC pour Home Assistant + IA Locale (2026)](/fr/smart-home/best-mini-pc-home-assistant-local-ai) — matériel local de supervision et d\'automatisation
 - Batteries solaires de balcon comparées (2026) : stock aux États-Unis, prix et contrôle local
 - Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté.
@@ -2315,7 +2315,7 @@
 - [EcoFlow vs. Anker vs. Zendure: 발코니 태양광 생태계 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 브랜드별 로컬 제어와 스토어 상태
 - [발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) — 저장 장치가 비용을 회수하는 경우와 그렇지 않은 경우
 - [내 주에서 발코니 태양광이 합법인가요? 미국 주별 가이드](/ko/balcony-solar/balcony-solar-legal-us-states) — 플러그인 태양광의 주별 규정
-- [2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 독일의 저장 규정과 진입 가격
+- [2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard) — 독일의 저장 규정과 진입 가격
 - [Home Assistant + 로컬 AI 미니 PC 추천 (2026)](/ko/smart-home/best-mini-pc-home-assistant-local-ai) — 모니터링과 자동화를 위한 로컬 하드웨어
 - 발코니 태양광 배터리 비교(2026): 재고와 로컬 제어
 - 발코니 태양광 배터리 비교: EcoFlow, BigBlue, Zendure, Anker의 미국 재고, 표시 가격, 제조사가 문서로 밝힌 로컬 제어를 정리했습니다.
@@ -2461,7 +2461,7 @@
 - [EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — lokale Steuerung und Shopstatus Marke für Marke
 - [Brauchen Sie einen Speicher für Balkonsolar?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) — wann sich Speicher lohnt und wann nicht
 - [Ist Balkonkraftwerk in meinem Bundesstaat legal? US-Leitfaden nach Bundesstaaten](/de/balcony-solar/balcony-solar-legal-us-states) — Regeln der Bundesstaaten für Steckersolar
-- [Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — deutsche Speicherregeln und Einstiegspreise
+- [Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard) — deutsche Speicherregeln und Einstiegspreise
 - [Beste Mini-PCs für Home Assistant + lokale KI (2026)](/de/smart-home/best-mini-pc-home-assistant-local-ai) — lokale Hardware für Überwachung und Automatisierung
 - Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand, Preise und lokale Steuerung
 - Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung.
@@ -2609,7 +2609,7 @@
 - [EcoFlow vs. Anker vs. Zendure: Balcony Solar Ecosystem Compared](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — local control and store status brand by brand
 - [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) — when storage pays back and when it does not
 - [Is Plug-In (Balcony) Solar Legal in My State? US State Guide](/balcony-solar/balcony-solar-legal-us-states) — state-by-state rules for plug-in solar
-- [Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — German storage rules and entry prices
+- [Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard) — German storage rules and entry prices
 - [Best Mini PCs for Home Assistant + Local AI](/smart-home/best-mini-pc-home-assistant-local-ai) — local monitoring and automation hardware
 - Balcony Solar Batteries Compared (2026): US Stock, Prices, Local Control
 - Balcony solar batteries compared: EcoFlow STREAM Ultra, BigBlue POWAFREE H1, Zendure and Anker, with US stock, listed prices and documented local control.
@@ -2762,7 +2762,7 @@
 - [EcoFlow vs. Anker vs. Zendure: comparativa del ecosistema de energía solar de balcón](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — control local y estado de las tiendas, marca por marca
 - [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) — cuándo se amortiza el almacenamiento y cuándo no
 - [¿Es legal el balcony solar en mi estado? Guía estado por estado en EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) — normas estatales para la energía solar enchufable
-- [Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — normas alemanas de almacenamiento y precios de entrada
+- [Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard) — normas alemanas de almacenamiento y precios de entrada
 - [Mejores Mini PC para Home Assistant + IA Local (2026)](/es/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitorización y automatización
 - Baterías solares de balcón comparadas (2026): stock y precios
 - Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado.
@@ -2911,7 +2911,7 @@
 - [EcoFlow vs. Anker vs. Zendure: comparativo do ecossistema de energia solar de varanda](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — controle local e status das lojas, marca por marca
 - [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) — quando o armazenamento se paga e quando não
 - [A energia solar de varanda é legal no meu estado? Guia estado a estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) — regras estaduais para energia solar plug-in
-- [Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras alemãs de armazenamento e preços de entrada
+- [Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard) — regras alemãs de armazenamento e preços de entrada
 - [Melhores Mini PCs para Home Assistant + IA Local (2026)](/pt/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitoramento e automação
 - Baterias solares de varanda comparadas (2026): estoque e preços
 - Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado.
@@ -3058,7 +3058,7 @@
 - [EcoFlow مقابل Anker مقابل Zendure: مقارنة نظام الطاقة الشمسية للشرفة](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — التحكم المحلي وحالة المتاجر علامةً علامةً
 - [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) — متى يُجدي التخزين ومتى لا يُجدي
 - [هل الطاقة الشمسية للشرفات قانونية في ولايتي؟ دليل الولايات الأمريكية واحدة تلو الأخرى](/ar/balcony-solar/balcony-solar-legal-us-states) — قواعد الولايات للطاقة الشمسية بالتوصيل المباشر
-- [بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين الألمانية وأسعار الدخول
+- [بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard) — قواعد التخزين الألمانية وأسعار الدخول
 - [أفضل Mini PCs لـ Home Assistant + الذكاء الاصطناعي المحلي (2026)](/ar/smart-home/best-mini-pc-home-assistant-local-ai) — عتاد محلي للمراقبة والأتمتة
 - مقارنة بطاريات الطاقة الشمسية للشرفة (2026): المخزون في أمريكا والأسعار والتحكم المحلي
 - مقارنة بطاريات الطاقة الشمسية للشرفة: EcoFlow وBigBlue وZendure وAnker، مع المخزون في الولايات المتحدة والأسعار المعروضة والتحكم المحلي الموثّق.
@@ -3180,7 +3180,7 @@
 - [EcoFlow vs. Anker vs. Zendure：バルコニーソーラーのエコシステム比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — ブランド別のローカル制御とストアの状況
 - [バルコニーソーラーにバッテリーは必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar) — 蓄電が元を取れる場合とそうでない場合
 - [バルコニーソーラーは自分の州で合法? 米国州別ガイド](/ja/balcony-solar/balcony-solar-legal-us-states) — プラグイン式太陽光の州別規則
-- [2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — ドイツの蓄電規則と入門価格
+- [2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard) — ドイツの蓄電規則と入門価格
 - [Home Assistant + ローカルAIにおすすめのミニPC（2026）](/ja/smart-home/best-mini-pc-home-assistant-local-ai) — 監視と自動化のためのローカルハードウェア
 - バルコニーソーラー用バッテリー比較（2026）：米国の在庫・価格・ローカル制御
 - バルコニーソーラー用バッテリーを比較。EcoFlow、BigBlue、Zendure、Ankerについて、米国での在庫、掲載価格、メーカーが記載するローカル制御を整理しました。
@@ -3284,7 +3284,7 @@
 - [EcoFlow vs. Anker vs. Zendure：阳台光伏储能生态系统对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 按品牌查看本地控制与商店状态
 - [阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar) — 储能何时回本，何时不回本
 - [阳台光伏在我所在的州合法吗?美国各州指南](/zh/balcony-solar/balcony-solar-legal-us-states) — 各州的插电式光伏规则
-- [2027年阳台光伏电池：储能会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 德国储能规则与入门价格
+- [2027年阳台光伏电池：储能会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard) — 德国储能规则与入门价格
 - [Home Assistant + 本地 AI 的最佳迷你 PC（2026）](/zh/smart-home/best-mini-pc-home-assistant-local-ai) — 本地监控与自动化硬件
 - 阳台光伏电池对比（2026）：美国库存、价格与本地控制
 - 阳台光伏电池对比：EcoFlow、BigBlue、Zendure 和 Anker 的美国库存、标价，以及各厂商文档中说明的本地控制方式，并说明是否真的需要电池。
@@ -3433,7 +3433,7 @@
 - [EcoFlow vs. Anker vs. Zendure : comparatif de l\'écosystème solaire de balcon](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — contrôle local et état des boutiques, marque par marque
 - [Avez-vous besoin d\'une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) — quand le stockage s\'amortit et quand il ne s\'amortit pas
 - [Le solaire de balcon est-il légal dans mon État ? Guide État par État aux États-Unis](/fr/balcony-solar/balcony-solar-legal-us-states) — règles des États pour le solaire plug-in
-- [Batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles allemandes de stockage et prix d\'entrée
+- [Batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard) — règles allemandes de stockage et prix d\'entrée
 - [Meilleurs Mini-PC pour Home Assistant + IA Locale (2026)](/fr/smart-home/best-mini-pc-home-assistant-local-ai) — matériel local de supervision et d\'automatisation
 - Batteries solaires de balcon comparées (2026) : stock US et prix
 - Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté.
@@ -3560,7 +3560,7 @@
 - [EcoFlow vs. Anker vs. Zendure: 발코니 태양광 생태계 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 브랜드별 로컬 제어와 스토어 상태
 - [발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) — 저장 장치가 비용을 회수하는 경우와 그렇지 않은 경우
 - [내 주에서 발코니 태양광이 합법인가요? 미국 주별 가이드](/ko/balcony-solar/balcony-solar-legal-us-states) — 플러그인 태양광의 주별 규정
-- [2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 독일의 저장 규정과 진입 가격
+- [2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard) — 독일의 저장 규정과 진입 가격
 - [Home Assistant + 로컬 AI 미니 PC 추천 (2026)](/ko/smart-home/best-mini-pc-home-assistant-local-ai) — 모니터링과 자동화를 위한 로컬 하드웨어
 - 발코니 태양광 배터리 비교(2026): 재고와 로컬 제어
 - 발코니 태양광 배터리 비교: EcoFlow, BigBlue, Zendure, Anker의 미국 재고, 표시 가격, 제조사가 문서로 밝힌 로컬 제어를 정리했습니다.
@@ -3708,7 +3708,7 @@
 - [EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — lokale Steuerung und Shopstatus Marke für Marke
 - [Brauchen Sie einen Speicher für Balkonsolar?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) — wann sich Speicher lohnt und wann nicht
 - [Ist Balkonkraftwerk in meinem Bundesstaat legal? US-Leitfaden nach Bundesstaaten](/de/balcony-solar/balcony-solar-legal-us-states) — Regeln der Bundesstaaten für Steckersolar
-- [Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — deutsche Speicherregeln und Einstiegspreise
+- [Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard) — deutsche Speicherregeln und Einstiegspreise
 - [Beste Mini-PCs für Home Assistant + lokale KI (2026)](/de/smart-home/best-mini-pc-home-assistant-local-ai) — lokale Hardware für Überwachung und Automatisierung
 - Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand und Preise
 - Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung.

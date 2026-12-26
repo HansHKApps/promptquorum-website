@@ -238,7 +238,7 @@ for filename, review in reviews:
           id: 'rag',
           content: [
             '**Best stack: LlamaIndex + Ollama/vLLM + Qdrant + FastAPI UI**',
-            'Why this stack: [LlamaIndex](/local-llms/local-rag-2026) handles chunking + retrieval. Qdrant is fast, local, private. Ollama provides embeddings (free) or use vLLM for LLM inference.',
+            'Why this stack: [LlamaIndex](/local-llms/local-rag) handles chunking + retrieval. Qdrant is fast, local, private. Ollama provides embeddings (free) or use vLLM for LLM inference.',
           ],
           numberedItems: [
             'Install LlamaIndex (`pip install llama-index`).',
@@ -324,7 +324,7 @@ for filename, review in reviews:
           items: [
             '[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) — IDE choice for your coding stack (Cursor, Continue.dev, Cody).',
             '[Best Local LLMs for Coding 2026](/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeek-Coder HumanEval rankings.',
-            '[Local RAG Setup 2026](/local-llms/local-rag-2026) — Complete LlamaIndex + Qdrant + Ollama implementation guide.',
+            '[Local RAG Setup 2026](/local-llms/local-rag) — Complete LlamaIndex + Qdrant + Ollama implementation guide.',
             '[Local LLM Agents with LangGraph](/local-llms/local-ai-agents-langgraph-ollama) — Agent workflow framework with step-by-step examples.',
             '[Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) — Backend comparison: CLI vs GUI, speed, batch processing.',
             '[Open WebUI vs SillyTavern](/local-llms/open-webui-vs-sillytavern) — Chat UI comparison: professional vs roleplay.',
@@ -523,7 +523,7 @@ for filename, review in reviews:
           id: 'rag',
           content: [
             '**Mejor stack: LlamaIndex + Ollama/vLLM + Qdrant + FastAPI UI**',
-            'Por qué este stack: [LlamaIndex](/es/local-llms/local-rag-2026) gestiona el chunking y la recuperación. Qdrant es rápido, local y privado. Ollama proporciona embeddings (gratuito) o usa vLLM para la inferencia LLM.',
+            'Por qué este stack: [LlamaIndex](/es/local-llms/local-rag) gestiona el chunking y la recuperación. Qdrant es rápido, local y privado. Ollama proporciona embeddings (gratuito) o usa vLLM para la inferencia LLM.',
           ],
           numberedItems: [
             'Instala LlamaIndex (`pip install llama-index`).',
@@ -609,7 +609,7 @@ for filename, review in reviews:
           items: [
             '[Mejor asistente de código IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) — Elección de IDE para tu stack de código (Cursor, Continue.dev, Cody).',
             '[Mejores LLM locales para código 2026](/es/local-llms/best-local-llms-for-coding) — Rankings HumanEval: Qwen3-Coder vs DeepSeek-Coder.',
-            '[Configuración RAG local 2026](/es/local-llms/local-rag-2026) — Guía completa de implementación con LlamaIndex + Qdrant + Ollama.',
+            '[Configuración RAG local 2026](/es/local-llms/local-rag) — Guía completa de implementación con LlamaIndex + Qdrant + Ollama.',
             '[Agentes LLM locales con LangGraph](/es/local-llms/local-ai-agents-langgraph-ollama) — Framework de workflows de agentes con ejemplos paso a paso.',
             '[Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio) — Comparativa de backends: CLI vs GUI, velocidad, procesamiento por lotes.',
             '[Open WebUI vs SillyTavern](/es/local-llms/open-webui-vs-sillytavern) — Comparativa de UI de chat: profesional vs roleplay.',
@@ -817,7 +817,7 @@ for filename, review in reviews:
           id: 'rag',
           content: [
             '**أفضل منظومة: LlamaIndex + Ollama/vLLM + Qdrant + واجهة FastAPI**',
-            'لماذا هذه المنظومة: يدير [LlamaIndex](/ar/local-llms/local-rag-2026) التقطيع والاسترجاع. Qdrant سريع، ومحلي، وخاص. يوفّر Ollama embeddings (مجاناً) أو استخدم vLLM لاستدلال LLM.',
+            'لماذا هذه المنظومة: يدير [LlamaIndex](/ar/local-llms/local-rag) التقطيع والاسترجاع. Qdrant سريع، ومحلي، وخاص. يوفّر Ollama embeddings (مجاناً) أو استخدم vLLM لاستدلال LLM.',
           ],
           numberedItems: [
             'ثبّت LlamaIndex (`pip install llama-index`).',
@@ -903,7 +903,7 @@ for filename, review in reviews:
           items: [
             '[أفضل مساعد برمجي بالذكاء الاصطناعي لنموذج LLM محلي](/ar/local-llms/best-ai-coding-assistant-local-llm) — اختيار IDE لمنظومة البرمجة لديك (Cursor، Continue.dev، Cody).',
             '[أفضل نماذج LLM المحلية للبرمجة 2026](/ar/local-llms/best-local-llms-for-coding) — تصنيفات HumanEval: Qwen3-Coder مقابل DeepSeek-Coder.',
-            '[تهيئة RAG محلي 2026](/ar/local-llms/local-rag-2026) — دليل تنفيذ شامل مع LlamaIndex + Qdrant + Ollama.',
+            '[تهيئة RAG محلي 2026](/ar/local-llms/local-rag) — دليل تنفيذ شامل مع LlamaIndex + Qdrant + Ollama.',
             '[وكلاء LLM محليون مع LangGraph](/ar/local-llms/local-ai-agents-langgraph-ollama) — إطار عمل سير عمل الوكلاء مع أمثلة خطوة بخطوة.',
             '[Ollama مقابل LM Studio](/ar/local-llms/ollama-vs-lm-studio) — مقارنة الخلفيات: CLI مقابل GUI، السرعة، معالجة الدفعات.',
             '[Open WebUI مقابل SillyTavern](/ar/local-llms/open-webui-vs-sillytavern) — مقارنة واجهات الدردشة: احترافية مقابل تقمّص أدوار.',
@@ -1254,7 +1254,7 @@ for filename, review in reviews:
           id: 'rag',
           content: [
             '**Bester Stack: LlamaIndex + Ollama/vLLM + Qdrant + FastAPI UI**',
-            'Warum dieser Stack: [LlamaIndex](/de/local-llms/local-rag-2026) übernimmt Chunking + Retrieval. Qdrant ist schnell, lokal und privat. Ollama liefert Embeddings (kostenlos) oder vLLM für LLM-Inferenz nutzen.',
+            'Warum dieser Stack: [LlamaIndex](/de/local-llms/local-rag) übernimmt Chunking + Retrieval. Qdrant ist schnell, lokal und privat. Ollama liefert Embeddings (kostenlos) oder vLLM für LLM-Inferenz nutzen.',
           ],
           numberedItems: [
             'LlamaIndex installieren (`pip install llama-index`).',
@@ -1343,7 +1343,7 @@ for filename, review in reviews:
           items: [
             '[Beste KI-Coding-Assistenten für lokale LLM](/de/local-llms/best-ai-coding-assistant-local-llm) — IDE-Wahl für Ihren Coding-Stack (Cursor, Continue.dev, Cody).',
             '[Beste lokale LLMs für Coding 2026](/de/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs. DeepSeek-Coder HumanEval-Rankings.',
-            '[Lokales RAG einrichten 2026](/de/local-llms/local-rag-2026) — Vollständige Implementierungsanleitung: LlamaIndex + Qdrant + Ollama.',
+            '[Lokales RAG einrichten 2026](/de/local-llms/local-rag) — Vollständige Implementierungsanleitung: LlamaIndex + Qdrant + Ollama.',
             '[Lokale LLM-Agenten mit LangGraph](/de/local-llms/local-ai-agents-langgraph-ollama) — Agenten-Workflow-Framework mit Schritt-für-Schritt-Beispielen.',
             '[Ollama vs. LM Studio](/de/local-llms/ollama-vs-lm-studio) — Backend-Vergleich: CLI vs. GUI, Geschwindigkeit, Batch-Verarbeitung.',
             '[Open WebUI vs. SillyTavern](/de/local-llms/open-webui-vs-sillytavern) — Chat-UI-Vergleich: professionell vs. Rollenspiel.',
@@ -1543,7 +1543,7 @@ for filename, review in reviews:
           id: 'rag',
           content: [
             '**Stack recommandé : LlamaIndex + Ollama/vLLM + Qdrant + FastAPI UI**',
-            'Pourquoi ce stack : [LlamaIndex](/fr/local-llms/local-rag-2026) gère le découpage et la récupération. Qdrant est rapide, local et privé. Ollama fournit les embeddings (gratuit) ou utilisez vLLM pour l\'inférence LLM.',
+            'Pourquoi ce stack : [LlamaIndex](/fr/local-llms/local-rag) gère le découpage et la récupération. Qdrant est rapide, local et privé. Ollama fournit les embeddings (gratuit) ou utilisez vLLM pour l\'inférence LLM.',
           ],
           numberedItems: [
             'Installez LlamaIndex (`pip install llama-index`).',
@@ -1630,7 +1630,7 @@ for filename, review in reviews:
           items: [
             '[Meilleur assistant IA de code pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) — Choix IDE pour votre stack de codage (Cursor, Continue.dev, Cody).',
             '[Meilleurs LLM locaux pour le coding 2026](/fr/local-llms/best-local-llms-for-coding) — Classements HumanEval : Qwen3-Coder vs DeepSeek-Coder.',
-            '[Configuration RAG local 2026](/fr/local-llms/local-rag-2026) — Guide complet LlamaIndex + Qdrant + Ollama.',
+            '[Configuration RAG local 2026](/fr/local-llms/local-rag) — Guide complet LlamaIndex + Qdrant + Ollama.',
             '[Agents LLM locaux avec LangGraph](/fr/local-llms/local-ai-agents-langgraph-ollama) — Framework de workflows agents avec exemples étape par étape.',
             '[Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio) — Comparaison des backends : CLI vs GUI, vitesse, traitement par lots.',
             '[Open WebUI vs SillyTavern](/fr/local-llms/open-webui-vs-sillytavern) — Comparaison d\'interfaces : professionnel vs roleplay.',
@@ -1828,7 +1828,7 @@ for filename, review in reviews:
           id: 'rag',
           content: [
             '**推奨スタック： LlamaIndex + Ollama/vLLM + Qdrant + FastAPI UI**',
-            '[LlamaIndex](/ja/local-llms/local-rag-2026)がチャンク分割・検索を歋当。Qdrantは高速・ローカル・プライベート。Ollamaで埋め込みを生成（無料）、またはvLLMでLLM推論。',
+            '[LlamaIndex](/ja/local-llms/local-rag)がチャンク分割・検索を歋当。Qdrantは高速・ローカル・プライベート。Ollamaで埋め込みを生成（無料）、またはvLLMでLLM推論。',
           ],
           numberedItems: [
             'LlamaIndexをインストール：`pip install llama-index`',
@@ -1915,7 +1915,7 @@ for filename, review in reviews:
           items: [
             '[ローカルLLM向け最高のAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) — コーディングスタック用IDE選択（Cursor、Continue.dev、Cody）。',
             '[コーディング向きローカルLLM 2026](/ja/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeek-CoderのHumanEvalランキング。',
-            '[ローカルRAG設定 2026](/ja/local-llms/local-rag-2026) — LlamaIndex + Qdrant + Ollamaの完全実装ガイド。',
+            '[ローカルRAG設定 2026](/ja/local-llms/local-rag) — LlamaIndex + Qdrant + Ollamaの完全実装ガイド。',
             '[ローカルLLMエージェント（LangGraph）](/ja/local-llms/local-ai-agents-langgraph-ollama) — ステップごとのエージェントワークフローフレームワーク。',
             '[Ollama vs LM Studio](/ja/local-llms/ollama-vs-lm-studio) — バックエンド比較：CLI vs GUI、速度、バッチ処理。',
             '[Open WebUI vs SillyTavern](/ja/local-llms/open-webui-vs-sillytavern) — チャットUI比較：プロフェッショナル vs ロールプレイ。',
@@ -2113,7 +2113,7 @@ for filename, review in reviews:
           id: 'rag',
           content: [
             '**推荐堆栈： LlamaIndex + Ollama/vLLM + Qdrant + FastAPI UI**',
-            '[LlamaIndex](/zh/local-llms/local-rag-2026)负责分块与检索。Qdrant高速、本地、隐私。Ollama免费生成Embedding，或用vLLM做LLM推理。',
+            '[LlamaIndex](/zh/local-llms/local-rag)负责分块与检索。Qdrant高速、本地、隐私。Ollama免费生成Embedding，或用vLLM做LLM推理。',
           ],
           numberedItems: [
             '安装LlamaIndex：`pip install llama-index`',
@@ -2200,7 +2200,7 @@ for filename, review in reviews:
           items: [
             '[本地LLM最佳AI编码助手](/zh/local-llms/best-ai-coding-assistant-local-llm) — 编码栈的IDE选择（Cursor、Continue.dev、Cody）。',
             '[编程最佳本地LLM 2026](/zh/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeek-Coder HumanEval排名。',
-            '[本地RAG配置 2026](/zh/local-llms/local-rag-2026) — LlamaIndex + Qdrant + Ollama完整实现指南。',
+            '[本地RAG配置 2026](/zh/local-llms/local-rag) — LlamaIndex + Qdrant + Ollama完整实现指南。',
             '[LangGraph本地LLM智能体](/zh/local-llms/local-ai-agents-langgraph-ollama) — 逐步示例的智能体工作流框架。',
             '[Ollama vs LM Studio](/zh/local-llms/ollama-vs-lm-studio) — 后端对比：CLI vs GUI、速度、批量处理。',
             '[Open WebUI vs SillyTavern](/zh/local-llms/open-webui-vs-sillytavern) — 聊天界面对比：专业与角色扮演。',
@@ -2428,7 +2428,7 @@ for filename, review in reviews:
       id: 'rag',
       content: [
         '**최적 스택: LlamaIndex + Ollama/vLLM + Qdrant + FastAPI UI**',
-        '이 스택을 선택하는 이유: [LlamaIndex](/ko/local-llms/local-rag-2026)는 청킹 + 검색을 처리합니다. Qdrant는 빠르고, 로컬에서 실행되며, 프라이버시를 보호합니다. Ollama는 임베딩을 무료로 제공하거나 vLLM을 LLM 추론에 사용할 수 있습니다.',
+        '이 스택을 선택하는 이유: [LlamaIndex](/ko/local-llms/local-rag)는 청킹 + 검색을 처리합니다. Qdrant는 빠르고, 로컬에서 실행되며, 프라이버시를 보호합니다. Ollama는 임베딩을 무료로 제공하거나 vLLM을 LLM 추론에 사용할 수 있습니다.',
       ],
       numberedItems: [
         'LlamaIndex 설치(`pip install llama-index`).',
@@ -2514,7 +2514,7 @@ for filename, review in reviews:
       items: [
         '[로컬 LLM을 위한 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) — 코딩 스택을 위한 IDE 선택(Cursor, Continue.dev, Cody).',
         '[2026년 코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) — Qwen3-Coder 대 DeepSeek-Coder HumanEval 순위.',
-        '[2026년 로컬 RAG 설정](/ko/local-llms/local-rag-2026) — LlamaIndex + Qdrant + Ollama 완전 구현 가이드.',
+        '[2026년 로컬 RAG 설정](/ko/local-llms/local-rag) — LlamaIndex + Qdrant + Ollama 완전 구현 가이드.',
         '[LangGraph로 로컬 LLM 에이전트 구축](/ko/local-llms/local-ai-agents-langgraph-ollama) — 단계별 예시가 포함된 에이전트 워크플로 프레임워크.',
         '[Ollama 대 LM Studio](/ko/local-llms/ollama-vs-lm-studio) — 백엔드 비교: CLI 대 GUI, 속도, 배치 처리.',
         '[Open WebUI 대 SillyTavern](/ko/local-llms/open-webui-vs-sillytavern) — 채팅 UI 비교: 전문적 vs 롤플레이.',

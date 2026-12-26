@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — the iOS roundup, comparing installable alternatives to LLM Farm.',
+          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone) — the iOS roundup, comparing installable alternatives to LLM Farm.',
           '[PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — a free, open-source, tap-to-install alternative for iPhone, iPad, and Android.',
           '[Private LLM Review](/power-local-llm/private-llm-review) — a paid, closed-source, Apple-only alternative with a large curated model catalog.',
           '[Enclave AI Review](/power-local-llm/enclave-ai-review) — an Apple-only alternative with Siri and Shortcuts automation.',
@@ -966,7 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Best Local LLM Apps for iPhone in 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — die iOS-Übersicht mit direkt installierbaren Alternativen zu LLM Farm.',
+          '[Best Local LLM Apps for iPhone in 2026](/de/power-local-llm/best-local-llm-apps-iphone) — die iOS-Übersicht mit direkt installierbaren Alternativen zu LLM Farm.',
           '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — eine kostenlose, quelloffene, direkt installierbare Alternative für iPhone, iPad und Android.',
           '[Private-LLM-Rezension](/de/power-local-llm/private-llm-review) — eine kostenpflichtige, Closed-Source-Alternative nur für Apple mit großem kuratiertem Modellkatalog.',
           '[Enclave-AI-Rezension](/de/power-local-llm/enclave-ai-review) — eine reine Apple-Alternative mit Siri- und Shortcuts-Automatisierung.',
@@ -1466,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Best Local LLM Apps for iPhone in 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le comparatif iOS, avec des alternatives installables à LLM Farm.',
+          '[Best Local LLM Apps for iPhone in 2026](/fr/power-local-llm/best-local-llm-apps-iphone) — le comparatif iOS, avec des alternatives installables à LLM Farm.',
           '[Avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — une alternative gratuite, open source et installable directement pour iPhone, iPad et Android.',
           '[Avis Private LLM](/fr/power-local-llm/private-llm-review) — une alternative payante, closed source, réservée à Apple, avec un large catalogue de modèles.',
           '[Avis Enclave AI](/fr/power-local-llm/enclave-ai-review) — une alternative réservée à Apple avec automatisation Siri et Raccourcis.',
@@ -1966,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Best Local LLM Apps for iPhone in 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el comparativo de iOS, con alternativas instalables a LLM Farm.',
+          '[Best Local LLM Apps for iPhone in 2026](/es/power-local-llm/best-local-llm-apps-iphone) — el comparativo de iOS, con alternativas instalables a LLM Farm.',
           '[Análisis de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — una alternativa gratuita, de código abierto e instalable directamente para iPhone, iPad y Android.',
           '[Análisis de Private LLM](/es/power-local-llm/private-llm-review) — una alternativa de pago, de código cerrado, exclusiva de Apple, con un amplio catálogo de modelos.',
           '[Análisis de Enclave AI](/es/power-local-llm/enclave-ai-review) — una alternativa exclusiva de Apple con automatización de Siri y Atajos.',
@@ -2466,7 +2466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Best Local LLM Apps for iPhone in 2026](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — LLM Farmのインストール可能な代替アプリを比較したiOS向けまとめ記事。',
+          '[Best Local LLM Apps for iPhone in 2026](/ja/power-local-llm/best-local-llm-apps-iphone) — LLM Farmのインストール可能な代替アプリを比較したiOS向けまとめ記事。',
           '[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — iPhone、iPad、Android向けの無料でオープンソース、ワンタップインストール可能な代替アプリ。',
           '[Private LLMレビュー](/ja/power-local-llm/private-llm-review) — Apple専用の有料でクローズドソースの代替アプリで、大規模な厳選モデルカタログを持つ。',
           '[Enclave AIレビュー](/ja/power-local-llm/enclave-ai-review) — SiriとShortcutsのオートメーションを備えたApple専用の代替アプリ。',
@@ -2966,7 +2966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Best Local LLM Apps for iPhone in 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o comparativo de iOS, com alternativas instaláveis ao LLM Farm.',
+          '[Best Local LLM Apps for iPhone in 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — o comparativo de iOS, com alternativas instaláveis ao LLM Farm.',
           '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — uma alternativa gratuita, de código aberto e instalável diretamente para iPhone, iPad e Android.',
           '[Análise do Private LLM](/pt/power-local-llm/private-llm-review) — uma alternativa paga, de código fechado, exclusiva da Apple, com um amplo catálogo de modelos.',
           '[Análise do Enclave AI](/pt/power-local-llm/enclave-ai-review) — uma alternativa exclusiva da Apple com automação via Siri e Atalhos.',
@@ -3466,7 +3466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Best Local LLM Apps for iPhone in 2026](/zh/power-local-llm/best-local-llm-apps-iphone-2026)——iOS 应用汇总,比较了 LLM Farm 的可安装替代方案。',
+          '[Best Local LLM Apps for iPhone in 2026](/zh/power-local-llm/best-local-llm-apps-iphone)——iOS 应用汇总,比较了 LLM Farm 的可安装替代方案。',
           '[PocketPal AI 评测](/zh/power-local-llm/pocketpal-ai-review)——一款面向 iPhone、iPad 和 Android 的免费、开源、可直接安装的替代方案。',
           '[Private LLM 评测](/zh/power-local-llm/private-llm-review)——一款仅限苹果平台的付费闭源替代方案,拥有庞大的精选模型目录。',
           '[Enclave AI 评测](/zh/power-local-llm/enclave-ai-review)——一款仅限苹果平台的替代方案,具备 Siri 和快捷指令自动化功能。',
@@ -3966,7 +3966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[Best Local LLM Apps for iPhone in 2026](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — LLM Farm의 설치 가능한 대안들을 비교한 iOS 앱 모음.',
+          '[Best Local LLM Apps for iPhone in 2026](/ko/power-local-llm/best-local-llm-apps-iphone) — LLM Farm의 설치 가능한 대안들을 비교한 iOS 앱 모음.',
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — 아이폰, 아이패드, 안드로이드용 무료, 오픈소스, 탭 한 번으로 설치 가능한 대안.',
           '[Private LLM 리뷰](/ko/power-local-llm/private-llm-review) — 방대한 엄선된 모델 카탈로그를 갖춘, 애플 전용 유료 폐쇄형 소스 대안.',
           '[Enclave AI 리뷰](/ko/power-local-llm/enclave-ai-review) — Siri 및 단축어 자동화를 갖춘 애플 전용 대안.',
@@ -4466,7 +4466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[Best Local LLM Apps for iPhone in 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — مقارنة تطبيقات iOS، بما فيها بدائل قابلة للتثبيت لـLLM Farm.',
+          '[Best Local LLM Apps for iPhone in 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — مقارنة تطبيقات iOS، بما فيها بدائل قابلة للتثبيت لـLLM Farm.',
           '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — بديل مجاني ومفتوح المصدر وقابل للتثبيت مباشرة لأجهزة iPhone وiPad وAndroid.',
           '[مراجعة Private LLM](/ar/power-local-llm/private-llm-review) — بديل مدفوع ومغلق المصدر مقتصر على منتجات Apple بكتالوج واسع من النماذج المُنتقاة.',
           '[مراجعة Enclave AI](/ar/power-local-llm/enclave-ai-review) — بديل مقتصر على منتجات Apple يتضمن أتمتة عبر Siri والاختصارات.',

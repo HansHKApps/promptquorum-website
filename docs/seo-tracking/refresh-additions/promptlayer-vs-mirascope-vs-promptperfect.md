@@ -19,7 +19,7 @@
 - Common alternatives: Pydantic AI, Instructor or LangChain for Mirascope; Langfuse, LangSmith or Braintrust for PromptLayer.
 - **PromptLayer, Mirascope and PromptPerfect addressed three different problems.** PromptLayer records your LLM requests and manages prompt templates. Mirascope is a library that turns LLM calls into typed functions. PromptPerfect took a prompt and returned a rewritten version, until the service ended
 - The difference is the stage of work. PromptLayer shows how each prompt version behaves in use. Mirascope structures the code that sends the prompt. PromptPerfect edited the wording of the prompt itself.
-- For a broader ranking, see [Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools-2026). For evaluation and CI/CD tools, see [Braintrust vs PromptHub vs Vellum vs Promptfoo](/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- For a broader ranking, see [Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools). For evaluation and CI/CD tools, see [Braintrust vs PromptHub vs Vellum vs Promptfoo](/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
 - PromptLayer is a hosted prompt platform, Mirascope is a code library, and PromptPerfect was a prompt rewriter that has shut down.
 - PromptLayer is the logbook (what did the model get and return?), Mirascope is the toolbox for writing the code, and PromptPerfect was the editing assistant that is no longer offered.
 - **This comparison covers five criteria: primary use case, integration method, provider support, observability and pricing.** It is based on vendor documentation, pricing pages and public repositories, not on hands-on testing.
@@ -125,7 +125,7 @@
 - Gängige Alternativen: Pydantic AI, Instructor oder LangChain statt Mirascope; Langfuse, LangSmith oder Braintrust statt PromptLayer.
 - **PromptLayer, Mirascope und PromptPerfect lösten drei verschiedene Probleme.** PromptLayer zeichnet LLM-Anfragen auf und verwaltet Prompt-Vorlagen. Mirascope ist eine Bibliothek, die LLM-Aufrufe zu typisierten Funktionen macht. PromptPerfect nahm einen Prompt entgegen und gab eine umgeschriebene Ve
 - Der Unterschied liegt in der Arbeitsphase. PromptLayer zeigt, wie sich jede Prompt-Version im Einsatz verhält. Mirascope strukturiert den Code, der den Prompt sendet. PromptPerfect bearbeitete die Formulierung selbst.
-- Eine breitere Übersicht bietet [Best Prompt Engineering Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools-2026). Zu Evaluation und CI/CD siehe [Braintrust vs PromptHub vs Vellum vs Promptfoo](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- Eine breitere Übersicht bietet [Best Prompt Engineering Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools). Zu Evaluation und CI/CD siehe [Braintrust vs PromptHub vs Vellum vs Promptfoo](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
 - PromptLayer ist eine gehostete Prompt-Plattform, Mirascope eine Code-Bibliothek, und PromptPerfect war ein Prompt-Umschreiber, der eingestellt wurde.
 - PromptLayer ist das Logbuch (was ging ans Modell, was kam zurück?), Mirascope der Werkzeugkasten für den Code, und PromptPerfect war der Lektor, den es nicht mehr gibt.
 - **Der Vergleich umfasst fünf Kriterien: Hauptanwendung, Integration, Anbieter-Unterstützung, Observability und Preis.** Er beruht auf Herstellerdokumentation, Preisseiten und öffentlichen Repositorys, nicht auf eigenen Tests.
@@ -234,7 +234,7 @@
 - Alternativas habituales: Pydantic AI, Instructor o LangChain frente a Mirascope; Langfuse, LangSmith o Braintrust frente a PromptLayer.
 - **PromptLayer, Mirascope y PromptPerfect abordaban tres problemas distintos.** PromptLayer registra tus solicitudes a modelos y gestiona plantillas de prompts. Mirascope es una biblioteca que convierte las llamadas LLM en funciones tipadas. PromptPerfect recibía un prompt y devolvía una versión rees
 - La diferencia está en la fase de trabajo. PromptLayer muestra cómo se comporta cada versión en uso. Mirascope estructura el código que envía el prompt. PromptPerfect editaba la redacción del propio prompt.
-- Para una clasificación más amplia, consulta [Best Prompt Engineering Tools 2026](/es/prompt-engineering/best-prompt-engineering-tools-2026). Para evaluación y CI/CD, consulta [Braintrust vs PromptHub vs Vellum vs Promptfoo](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- Para una clasificación más amplia, consulta [Best Prompt Engineering Tools 2026](/es/prompt-engineering/best-prompt-engineering-tools). Para evaluación y CI/CD, consulta [Braintrust vs PromptHub vs Vellum vs Promptfoo](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
 - PromptLayer es una plataforma alojada de prompts, Mirascope es una biblioteca de código y PromptPerfect era un reescritor de prompts que ya cerró.
 - PromptLayer es la bitácora (qué recibió el modelo y qué respondió), Mirascope es la caja de herramientas para el código y PromptPerfect era el corrector que ya no se ofrece.
 - **La comparativa usa cinco criterios: caso de uso principal, integración, proveedores compatibles, observabilidad y precio.** Se basa en documentación, páginas de precios y repositorios públicos, no en pruebas propias.
@@ -340,7 +340,7 @@
 - بدائل شائعة: Pydantic AI أو Instructor أو LangChain بدلاً من Mirascope؛ وLangfuse أو LangSmith أو Braintrust بدلاً من PromptLayer.
 - **تعالج PromptLayer وMirascope وPromptPerfect ثلاث مشكلات مختلفة.** تسجّل PromptLayer طلباتك إلى النماذج وتدير قوالب الموجّهات. وMirascope مكتبة تحوّل استدعاءات LLM إلى دوال محددة الأنواع. أما PromptPerfect فكانت تستقبل موجّهاً وتعيد صياغته، إلى أن انتهت الخدمة عام 2026.
 - يكمن الفرق في مرحلة العمل. تُظهر PromptLayer أداء كل إصدار أثناء الاستخدام، وتنظّم Mirascope الشيفرة التي ترسل الموجّه، وكانت PromptPerfect تعدّل صياغة الموجّه نفسه.
-- لتصنيف أوسع راجع [Best Prompt Engineering Tools 2026](/ar/prompt-engineering/best-prompt-engineering-tools-2026)، ولأدوات التقييم وCI/CD راجع [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- لتصنيف أوسع راجع [Best Prompt Engineering Tools 2026](/ar/prompt-engineering/best-prompt-engineering-tools)، ولأدوات التقييم وCI/CD راجع [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
 - PromptLayer منصة موجّهات مستضافة، وMirascope مكتبة برمجية، وPromptPerfect أداة إعادة صياغة توقفت عن العمل.
 - PromptLayer هي دفتر السجلات (ماذا استقبل النموذج وبماذا رد؟)، وMirascope صندوق أدوات لكتابة الشيفرة، وPromptPerfect كانت المحرر المساعد الذي لم يعد متاحاً.
 - **تعتمد المقارنة خمسة معايير: الاستخدام الأساسي وطريقة الدمج ودعم المزودين والمراقبة والسعر.** وهي مبنية على وثائق الشركات وصفحات الأسعار والمستودعات العامة، لا على اختبار عملي.
@@ -440,7 +440,7 @@
 - Alternativas comuns: Pydantic AI, Instructor ou LangChain no lugar do Mirascope; Langfuse, LangSmith ou Braintrust no lugar do PromptLayer.
 - **PromptLayer, Mirascope e PromptPerfect tratavam de três problemas diferentes.** O PromptLayer registra suas requisições e gerencia modelos de prompt. O Mirascope é uma biblioteca que transforma chamadas LLM em funções tipadas. O PromptPerfect recebia um prompt e devolvia uma versão reescrita, até 
 - A diferença está na etapa do trabalho. O PromptLayer mostra como cada versão se comporta em uso. O Mirascope estrutura o código que envia o prompt. O PromptPerfect editava a redação do prompt.
-- Para um ranking mais amplo, veja [Best Prompt Engineering Tools 2026](/pt/prompt-engineering/best-prompt-engineering-tools-2026). Para avaliação e CI/CD, veja [Braintrust vs PromptHub vs Vellum vs Promptfoo](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- Para um ranking mais amplo, veja [Best Prompt Engineering Tools 2026](/pt/prompt-engineering/best-prompt-engineering-tools). Para avaliação e CI/CD, veja [Braintrust vs PromptHub vs Vellum vs Promptfoo](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
 - O PromptLayer é uma plataforma hospedada de prompts, o Mirascope é uma biblioteca de código e o PromptPerfect era um reescritor de prompts que foi encerrado.
 - O PromptLayer é o diário de bordo (o que o modelo recebeu e respondeu?), o Mirascope é a caixa de ferramentas do código e o PromptPerfect era o revisor que não existe mais.
 - **A comparação usa cinco critérios: caso de uso principal, integração, provedores compatíveis, observabilidade e preço.** Ela se baseia em documentação, páginas de preço e repositórios públicos, não em testes próprios.
@@ -548,7 +548,7 @@
 - Alternatives courantes : Pydantic AI, Instructor ou LangChain pour Mirascope ; Langfuse, LangSmith ou Braintrust pour PromptLayer.
 - **PromptLayer, Mirascope et PromptPerfect répondaient à trois problèmes distincts.** PromptLayer enregistre vos requêtes LLM et gère les modèles de prompts. Mirascope est une bibliothèque qui transforme les appels LLM en fonctions typées. PromptPerfect recevait un prompt et en renvoyait une version 
 - La différence tient à l’étape de travail. PromptLayer montre comment chaque version se comporte en usage réel. Mirascope structure le code qui envoie le prompt. PromptPerfect retouchait la formulation du prompt.
-- Pour un classement plus large, voir [Best Prompt Engineering Tools 2026](/fr/prompt-engineering/best-prompt-engineering-tools-2026). Pour l’évaluation et la CI/CD, voir [Braintrust vs PromptHub vs Vellum vs Promptfoo](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
+- Pour un classement plus large, voir [Best Prompt Engineering Tools 2026](/fr/prompt-engineering/best-prompt-engineering-tools). Pour l’évaluation et la CI/CD, voir [Braintrust vs PromptHub vs Vellum vs Promptfoo](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).
 - PromptLayer est une plateforme de prompts hébergée, Mirascope une bibliothèque de code, et PromptPerfect un outil de réécriture qui a fermé.
 - PromptLayer est le journal de bord (qu’a reçu et répondu le modèle ?), Mirascope la boîte à outils pour le code, et PromptPerfect le relecteur qui n’existe plus.
 - **Ce comparatif porte sur cinq critères : usage principal, intégration, fournisseurs pris en charge, observabilité et prix.** Il repose sur la documentation, les pages tarifaires et les dépôts publics, et non sur des essais de notre part.
@@ -652,7 +652,7 @@
 - 主な代替：Mirascopeの代わりはPydantic AI、Instructor、LangChain。PromptLayerの代わりはLangfuse、LangSmith、Braintrust。
 - **PromptLayer、Mirascope、PromptPerfectは、それぞれ別の課題に対応するツールです。** PromptLayerはLLMへのリクエストを記録し、プロンプトテンプレートを管理します。MirascopeはLLM呼び出しを型付き関数にするライブラリです。PromptPerfectは入力したプロンプトを書き換えて返すサービスでしたが、2026年に終了しました。
 - 違いは作業の段階にあります。PromptLayerは各バージョンが実運用でどう動くかを示します。Mirascopeはプロンプトを送るコードを整理します。PromptPerfectはプロンプトの文面そのものを直していました。
-- より広い比較は[Best Prompt Engineering Tools 2026](/ja/prompt-engineering/best-prompt-engineering-tools-2026)、評価とCI/CDは[Braintrust vs PromptHub vs Vellum vs Promptfoo](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)をご覧ください。
+- より広い比較は[Best Prompt Engineering Tools 2026](/ja/prompt-engineering/best-prompt-engineering-tools)、評価とCI/CDは[Braintrust vs PromptHub vs Vellum vs Promptfoo](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)をご覧ください。
 - PromptLayerはホスト型のプロンプト基盤、Mirascopeはコードライブラリ、PromptPerfectは終了したプロンプト書き換えサービスです。
 - PromptLayerは記録帳（モデルに何を送り、何が返ったか）、Mirascopeはコードを書く道具箱、PromptPerfectは提供を終えた添削係です。
 - **比較の軸は、主な用途、導入方法、対応プロバイダー、可観測性、料金の5つです。** 各社のドキュメント、料金ページ、公開リポジトリに基づくもので、実機テストではありません。
@@ -747,7 +747,7 @@
 - 常见替代：Mirascope 可换 Pydantic AI、Instructor 或 LangChain；PromptLayer 可换 Langfuse、LangSmith 或 Braintrust。
 - **PromptLayer、Mirascope 和 PromptPerfect 针对三个不同的问题。** PromptLayer 记录 LLM 请求并管理提示词模板。Mirascope 是把 LLM 调用写成类型化函数的库。PromptPerfect 接收提示词并返回改写版本，该服务已于 2026 年结束。
 - 区别在于所处的工作阶段。PromptLayer 展示各版本提示词在实际使用中的表现，Mirascope 组织发送提示词的代码，PromptPerfect 修改的是提示词措辞本身。
-- 更全面的排名见 [Best Prompt Engineering Tools 2026](/zh/prompt-engineering/best-prompt-engineering-tools-2026)，评估与 CI/CD 工具见 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)。
+- 更全面的排名见 [Best Prompt Engineering Tools 2026](/zh/prompt-engineering/best-prompt-engineering-tools)，评估与 CI/CD 工具见 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)。
 - PromptLayer 是托管提示词平台，Mirascope 是代码库，PromptPerfect 是已停止服务的提示词改写工具。
 - PromptLayer 像记录本（模型收到了什么、回了什么），Mirascope 像写代码的工具箱，PromptPerfect 则是已经下线的改稿助手。
 - **本对比使用五个标准：主要用途、接入方式、服务商支持、可观测性和价格。** 内容依据厂商文档、定价页面和公开代码仓库，并非实测。
@@ -839,7 +839,7 @@
 - 대표적인 대안: Mirascope 대신 Pydantic AI, Instructor, LangChain. PromptLayer 대신 Langfuse, LangSmith, Braintrust.
 - **PromptLayer, Mirascope, PromptPerfect는 서로 다른 세 가지 문제를 다룹니다.** PromptLayer는 LLM 요청을 기록하고 프롬프트 템플릿을 관리합니다. Mirascope는 LLM 호출을 타입이 지정된 함수로 만드는 라이브러리입니다. PromptPerfect는 프롬프트를 받아 다시 써 주는 서비스였으며 2026년에 종료되었습니다.
 - 차이는 작업 단계에 있습니다. PromptLayer는 각 버전이 실제 사용에서 어떻게 동작하는지 보여 줍니다. Mirascope는 프롬프트를 보내는 코드를 구조화합니다. PromptPerfect는 프롬프트 문장 자체를 고쳤습니다.
-- 더 넓은 순위는 [Best Prompt Engineering Tools 2026](/ko/prompt-engineering/best-prompt-engineering-tools-2026), 평가와 CI/CD 도구는 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)를 참고하십시오.
+- 더 넓은 순위는 [Best Prompt Engineering Tools 2026](/ko/prompt-engineering/best-prompt-engineering-tools), 평가와 CI/CD 도구는 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)를 참고하십시오.
 - PromptLayer는 호스팅 프롬프트 플랫폼, Mirascope는 코드 라이브러리, PromptPerfect는 종료된 프롬프트 재작성 서비스입니다.
 - PromptLayer는 기록장(모델이 무엇을 받고 무엇을 답했는가), Mirascope는 코드를 짜는 도구 상자, PromptPerfect는 이제 제공되지 않는 교정 도우미였습니다.
 - **비교 기준은 주요 용도, 연동 방식, 지원 제공업체, 관측성, 가격의 다섯 가지입니다.** 공식 문서, 가격 페이지, 공개 저장소를 근거로 했으며 직접 테스트한 결과가 아닙니다.

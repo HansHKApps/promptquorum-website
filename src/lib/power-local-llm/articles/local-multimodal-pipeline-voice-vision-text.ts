@@ -233,7 +233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'tip',
-            text: 'Alternative VLM: [Qwen3-VL 8B](/power-local-llm/local-vision-models-llava-ollama-2026) (6.2 GB download on Ollama) — Qwen\'s model card lists OCR for 32 languages; compare it with Gemma 4 E4B on your own documents. Worth testing if you process Chinese, Japanese, or Korean documents.',
+            text: 'Alternative VLM: [Qwen3-VL 8B](/power-local-llm/local-vision-models-llava-ollama) (6.2 GB download on Ollama) — Qwen\'s model card lists OCR for 32 languages; compare it with Gemma 4 E4B on your own documents. Worth testing if you process Chinese, Japanese, or Korean documents.',
           },
         ],
       },
@@ -579,9 +579,9 @@ if __name__ == "__main__":
         title: 'Related Reading',
         items: [
           '[Local Speech-to-Text 2026: Whisper.cpp vs faster-whisper](/power-local-llm/local-whisper-stt-comparison) — STT component deep dive.',
-          '[Local Vision Models 2026: LLaVA, Llama 3.2 Vision, and Ollama](/power-local-llm/local-vision-models-llava-ollama-2026) — Vision component deep dive.',
+          '[Local Vision Models 2026: LLaVA, Llama 3.2 Vision, and Ollama](/power-local-llm/local-vision-models-llava-ollama) — Vision component deep dive.',
           '[Local TTS and Voice Cloning 2026](/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — TTS component deep dive.',
-          '[Build a Fully Offline Voice Assistant in 2026](/power-local-llm/build-local-voice-assistant-2026) — The voice-only version (simpler, voice + LLM + TTS without vision).',
+          '[Build a Fully Offline Voice Assistant in 2026](/power-local-llm/build-local-voice-assistant) — The voice-only version (simpler, voice + LLM + TTS without vision).',
           '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — Hardware selection for multi-model pipelines.',
           '[LLM Quantization Explained](/local-llms/llm-quantization-explained) — Fitting multiple models into limited VRAM via quantization.',
           '[pyVideoTrans Review](/power-local-llm/pyvideotrans-review) — a ready-made pipeline that chains speech recognition, subtitle translation, text-to-speech and video merging, with local or cloud engines; PromptQuorum has not tested it.',
@@ -698,7 +698,7 @@ if __name__ == "__main__":
         note: 'Größen aus der Speichertabelle der whisper.cpp-README und den Download-Größen der Ollama-Bibliothek, gelesen am 23. Dezember 2026. Es sind vom Hersteller gelistete Größen, die addiert wurden, kein gemessener VRAM; PromptQuorum hat den VRAM nicht gemessen. Die Spanne für Gemma 4 E4B (6,6–9,5 GB) ist die Spanne, die Ollama für den Tag gemma4:e4b listet; die Gesamtsumme nutzt den 6,6-GB-Build als untere Grenze.',
         callouts: [
           { type: 'tip', text: 'Nutzen Sie Qwen3-VL 8B statt getrenntem Gemma 4 E4B + Qwen3 8B, um die summierte Größe auf etwa 10 GB zu senken. Qwen3-VL übernimmt Bildbeschreibung und Textreasoning in einem Modell, ein separates VLM entfällt.' },
-          { type: 'tip', text: 'Alternatives VLM: [Qwen3-VL 8B](/de/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB Download bei Ollama) — laut Modellkarte von Qwen mit OCR für 32 Sprachen; vergleichen Sie es mit Gemma 4 E4B an Ihren eigenen Dokumenten. Einen Versuch wert bei chinesischen, japanischen oder koreanischen Dokumenten.' },
+          { type: 'tip', text: 'Alternatives VLM: [Qwen3-VL 8B](/de/power-local-llm/local-vision-models-llava-ollama) (6,2 GB Download bei Ollama) — laut Modellkarte von Qwen mit OCR für 32 Sprachen; vergleichen Sie es mit Gemma 4 E4B an Ihren eigenen Dokumenten. Einen Versuch wert bei chinesischen, japanischen oder koreanischen Dokumenten.' },
         ],
       },
       hardwareTiers: {
@@ -1028,9 +1028,9 @@ if __name__ == "__main__":
         title: 'Weiterführende Lektüre',
         items: [
           '[Lokale Spracherkennung 2026: Whisper.cpp vs. faster-whisper](/de/power-local-llm/local-whisper-stt-comparison) — STT-Komponente im Detail.',
-          '[Lokale Vision-Modelle 2026: LLaVA, Llama 3.2 Vision und Ollama](/de/power-local-llm/local-vision-models-llava-ollama-2026) — Vision-Komponente im Detail.',
+          '[Lokale Vision-Modelle 2026: LLaVA, Llama 3.2 Vision und Ollama](/de/power-local-llm/local-vision-models-llava-ollama) — Vision-Komponente im Detail.',
           '[Lokales TTS und Voice Cloning 2026](/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — TTS-Komponente im Detail.',
-          '[Vollständig offline: Sprachassistenten selbst entwickeln 2026](/de/power-local-llm/build-local-voice-assistant-2026) — Die reine Sprachversion (einfacher, ohne Vision).',
+          '[Vollständig offline: Sprachassistenten selbst entwickeln 2026](/de/power-local-llm/build-local-voice-assistant) — Die reine Sprachversion (einfacher, ohne Vision).',
           '[Hardware-Guide für lokale LLMs](/de/local-llms/local-llm-hardware-guide) — Hardware-Auswahl für Multi-Modell-Pipelines.',
           '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) — Mehrere Modelle durch Quantisierung in begrenztem VRAM unterbringen.',
           '[pyVideoTrans Rezension](/de/power-local-llm/pyvideotrans-review) — eine fertige Pipeline, die Spracherkennung, Untertitelübersetzung, Text-zu-Sprache und Video-Zusammenführung verkettet, mit lokalen oder Cloud-Engines; PromptQuorum hat sie nicht getestet.',
@@ -1147,7 +1147,7 @@ if __name__ == "__main__":
         note: 'Tailles tirées du tableau de mémoire du README de whisper.cpp et des tailles de téléchargement de la bibliothèque Ollama, lues le 23 décembre 2026. Ce sont des tailles indiquées par les éditeurs et additionnées, pas de la VRAM mesurée ; PromptQuorum n\'a pas mesuré la VRAM. La fourchette de Gemma 4 E4B (6,6–9,5 Go) est celle qu\'Ollama indique pour le tag gemma4:e4b ; le total prend le build de 6,6 Go comme borne basse.',
         callouts: [
           { type: 'tip', text: 'Utilisez Qwen3-VL 8B à la place de Gemma 4 E4B + Qwen3 8B séparés pour ramener la taille additionnée à environ 10 Go. Qwen3-VL gère la description d\'images et le raisonnement textuel dans un seul modèle, sans VLM distinct.' },
-          { type: 'tip', text: 'VLM alternatif : [Qwen3-VL 8B](/fr/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 Go à télécharger sur Ollama) — la fiche de Qwen indique l\'OCR pour 32 langues ; comparez-le à Gemma 4 E4B sur vos propres documents. À essayer si vous traitez des documents en chinois, japonais ou coréen.' },
+          { type: 'tip', text: 'VLM alternatif : [Qwen3-VL 8B](/fr/power-local-llm/local-vision-models-llava-ollama) (6,2 Go à télécharger sur Ollama) — la fiche de Qwen indique l\'OCR pour 32 langues ; comparez-le à Gemma 4 E4B sur vos propres documents. À essayer si vous traitez des documents en chinois, japonais ou coréen.' },
         ],
       },
       hardwareTiers: {
@@ -1477,9 +1477,9 @@ if __name__ == "__main__":
         title: 'Lecture complémentaire',
         items: [
           '[Reconnaissance vocale locale 2026 : Whisper.cpp vs faster-whisper](/fr/power-local-llm/local-whisper-stt-comparison) — Analyse approfondie du composant STT.',
-          '[Modèles de vision locaux 2026 : LLaVA, Llama 3.2 Vision et Ollama](/fr/power-local-llm/local-vision-models-llava-ollama-2026) — Analyse approfondie du composant vision.',
+          '[Modèles de vision locaux 2026 : LLaVA, Llama 3.2 Vision et Ollama](/fr/power-local-llm/local-vision-models-llava-ollama) — Analyse approfondie du composant vision.',
           '[TTS local et clonage vocal 2026](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — Analyse approfondie du composant TTS.',
-          '[Construire un assistant vocal entièrement hors ligne en 2026](/fr/power-local-llm/build-local-voice-assistant-2026) — La version voix uniquement (plus simple, sans vision).',
+          '[Construire un assistant vocal entièrement hors ligne en 2026](/fr/power-local-llm/build-local-voice-assistant) — La version voix uniquement (plus simple, sans vision).',
           '[Guide matériel pour LLMs locaux](/fr/local-llms/local-llm-hardware-guide) — Sélection du matériel pour les pipelines multi-modèles.',
           '[Quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained) — Faire tenir plusieurs modèles dans une VRAM limitée grâce à la quantification.',
           '[Avis sur pyVideoTrans](/fr/power-local-llm/pyvideotrans-review) — une chaîne prête à l\'emploi qui enchaîne reconnaissance vocale, traduction des sous-titres, synthèse vocale et fusion vidéo, avec des moteurs locaux ou cloud ; PromptQuorum ne l\'a pas testée.',
@@ -1596,7 +1596,7 @@ if __name__ == "__main__":
         note: 'サイズは、whisper.cpp READMEのメモリ表とOllamaライブラリのダウンロードサイズ（2026年12月23日に読み取った）によるものです。提供元が記載したサイズを足し合わせたもので、実測のVRAMではなく、PromptQuorumはVRAMを測定していません。Gemma 4 E4Bの範囲（6.6〜9.5 GB）はOllamaがgemma4:e4bタグに記載する範囲で、合計の下限には6.6 GBのビルドを使っています。',
         callouts: [
           { type: 'tip', text: 'Gemma 4 E4BとQwen3 8Bを別々に使う代わりにQwen3-VL 8Bを使うと、サイズの合計を約10 GBに抑えられます。Qwen3-VLは画像の説明とテキスト推論を1つのモデルで担当するため、別のVLMは不要です。' },
-          { type: 'tip', text: '代替のVLM：[Qwen3-VL 8B](/ja/power-local-llm/local-vision-models-llava-ollama-2026)（Ollamaで6.2 GBのダウンロード）。Qwenのモデルカードには32言語のOCRが記載されています。自分のドキュメントでGemma 4 E4Bと比べてください。中国語、日本語、韓国語のドキュメントを扱うなら試す価値があります。' },
+          { type: 'tip', text: '代替のVLM：[Qwen3-VL 8B](/ja/power-local-llm/local-vision-models-llava-ollama)（Ollamaで6.2 GBのダウンロード）。Qwenのモデルカードには32言語のOCRが記載されています。自分のドキュメントでGemma 4 E4Bと比べてください。中国語、日本語、韓国語のドキュメントを扱うなら試す価値があります。' },
         ],
       },
       hardwareTiers: {
@@ -1926,9 +1926,9 @@ if __name__ == "__main__":
         title: '関連記事',
         items: [
           '[ローカル音声認識2026：Whisper.cpp vs faster-whisper](/ja/power-local-llm/local-whisper-stt-comparison) — STTコンポーネントの詳細解説。',
-          '[ローカルビジョンモデル2026：LLaVA、Llama 3.2 Vision、Ollama](/ja/power-local-llm/local-vision-models-llava-ollama-2026) — ビジョンコンポーネントの詳細解説。',
+          '[ローカルビジョンモデル2026：LLaVA、Llama 3.2 Vision、Ollama](/ja/power-local-llm/local-vision-models-llava-ollama) — ビジョンコンポーネントの詳細解説。',
           '[ローカルTTSと音声クローニング2026](/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — TTSコンポーネントの詳細解説。',
-          '[2026年：完全オフライン音声アシスタントの構築](/ja/power-local-llm/build-local-voice-assistant-2026) — 音声のみのバージョン（ビジョンなし、よりシンプル）。',
+          '[2026年：完全オフライン音声アシスタントの構築](/ja/power-local-llm/build-local-voice-assistant) — 音声のみのバージョン（ビジョンなし、よりシンプル）。',
           '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — マルチモデルパイプライン向けハードウェア選択。',
           '[LLM量子化の解説](/ja/local-llms/llm-quantization-explained) — 量子化で限られたVRAMに複数のモデルを収める方法。',
           '[pyVideoTransレビュー](/ja/power-local-llm/pyvideotrans-review) — 音声認識、字幕翻訳、音声合成、動画の結合を一続きにした既成のパイプライン。ローカルまたはクラウドのエンジンを使います。PromptQuorumはテストしていません。',
@@ -2045,7 +2045,7 @@ if __name__ == "__main__":
         note: '大小来自 whisper.cpp README 的内存表和 Ollama 库的下载大小，读取于2026年12月23日。这些是厂商列出的大小相加的结果，不是实测显存；PromptQuorum 未测量显存。Gemma 4 E4B 的范围（6.6–9.5 GB）是 Ollama 为 gemma4:e4b 标签列出的范围；合计的下限按 6.6 GB 的版本计算。',
         callouts: [
           { type: 'tip', text: '用 Qwen3-VL 8B 代替分开的 Gemma 4 E4B + Qwen3 8B，可把大小之和降到约 10 GB。Qwen3-VL 在一个模型里完成图像描述和文本推理，不再需要单独的视觉语言模型。' },
-          { type: 'tip', text: '替代的视觉语言模型：[Qwen3-VL 8B](/zh/power-local-llm/local-vision-models-llava-ollama-2026)（Ollama 下载 6.2 GB）。Qwen 的模型卡列出 32 种语言的 OCR；请用自己的文档与 Gemma 4 E4B 对比。如果要处理中文、日文或韩文文档，值得一试。' },
+          { type: 'tip', text: '替代的视觉语言模型：[Qwen3-VL 8B](/zh/power-local-llm/local-vision-models-llava-ollama)（Ollama 下载 6.2 GB）。Qwen 的模型卡列出 32 种语言的 OCR；请用自己的文档与 Gemma 4 E4B 对比。如果要处理中文、日文或韩文文档，值得一试。' },
         ],
       },
       hardwareTiers: {
@@ -2375,9 +2375,9 @@ if __name__ == "__main__":
         title: '相关阅读',
         items: [
           '[本地语音识别2026：Whisper.cpp vs faster-whisper](/zh/power-local-llm/local-whisper-stt-comparison) — STT组件深度解析。',
-          '[本地视觉模型2026：LLaVA、Llama 3.2 Vision和Ollama](/zh/power-local-llm/local-vision-models-llava-ollama-2026) — 视觉组件深度解析。',
+          '[本地视觉模型2026：LLaVA、Llama 3.2 Vision和Ollama](/zh/power-local-llm/local-vision-models-llava-ollama) — 视觉组件深度解析。',
           '[本地TTS与语音克隆2026](/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — TTS组件深度解析。',
-          '[2026年构建完全离线语音助手](/zh/power-local-llm/build-local-voice-assistant-2026) — 纯语音版本（更简单，无视觉）。',
+          '[2026年构建完全离线语音助手](/zh/power-local-llm/build-local-voice-assistant) — 纯语音版本（更简单，无视觉）。',
           '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) — 多模型流水线的硬件选择。',
           '[LLM 量化详解](/zh/local-llms/llm-quantization-explained) — 通过量化在有限显存中容纳多个模型。',
           '[pyVideoTrans点评](/zh/power-local-llm/pyvideotrans-review) — 现成的流程，把语音识别、字幕翻译、文本转语音和视频合成串联起来，可使用本地或云端引擎；PromptQuorum 没有测试过。',
@@ -2561,7 +2561,7 @@ if __name__ == "__main__":
         note: 'Los tamaños proceden de la tabla de memoria del README de whisper.cpp y de los tamaños de descarga de la biblioteca de Ollama, leídos el 23 de diciembre de 2026. Son tamaños indicados por los fabricantes y sumados, no VRAM medida; PromptQuorum no midió la VRAM. El intervalo de Gemma 4 E4B (6,6–9,5 GB) es el que Ollama indica para la etiqueta gemma4:e4b; el total usa la compilación de 6,6 GB como límite inferior.',
         callouts: [
           { type: 'tip', text: 'Usa Qwen3-VL 8B en lugar de Gemma 4 E4B + Qwen3 8B por separado para reducir la suma de tamaños a unos 10 GB. Qwen3-VL gestiona la descripción de imágenes y el razonamiento con texto en un solo modelo, sin necesidad de un VLM aparte.' },
-          { type: 'tip', text: 'VLM alternativo: [Qwen3-VL 8B](/es/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB de descarga en Ollama). La ficha de Qwen indica OCR para 32 idiomas; compáralo con Gemma 4 E4B en tus propios documentos. Vale la pena probarlo si procesas documentos en chino, japonés o coreano.' },
+          { type: 'tip', text: 'VLM alternativo: [Qwen3-VL 8B](/es/power-local-llm/local-vision-models-llava-ollama) (6,2 GB de descarga en Ollama). La ficha de Qwen indica OCR para 32 idiomas; compáralo con Gemma 4 E4B en tus propios documentos. Vale la pena probarlo si procesas documentos en chino, japonés o coreano.' },
         ],
       },
       hardwareTiers: {
@@ -2896,9 +2896,9 @@ if __name__ == "__main__":
         title: 'Lectura relacionada',
         items: [
           '[Reconocimiento de voz local 2026: Whisper.cpp vs faster-whisper](/es/power-local-llm/local-whisper-stt-comparison) — Análisis detallado del componente STT.',
-          '[Modelos de visión locales 2026: LLaVA, Llama 3.2 Vision y Ollama](/es/power-local-llm/local-vision-models-llava-ollama-2026) — Análisis detallado del componente de visión.',
+          '[Modelos de visión locales 2026: LLaVA, Llama 3.2 Vision y Ollama](/es/power-local-llm/local-vision-models-llava-ollama) — Análisis detallado del componente de visión.',
           '[TTS local y clonación de voz 2026](/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — Análisis detallado del componente TTS.',
-          '[Cómo construir un asistente de voz completamente offline en 2026](/es/power-local-llm/build-local-voice-assistant-2026) — La versión solo de voz (más simple, voz + LLM + TTS sin visión).',
+          '[Cómo construir un asistente de voz completamente offline en 2026](/es/power-local-llm/build-local-voice-assistant) — La versión solo de voz (más simple, voz + LLM + TTS sin visión).',
           '[Guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide) — Selección de hardware para pipelines multi-modelo.',
           '[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) — Cómo encajar múltiples modelos en VRAM limitada mediante cuantización.',
           '[Reseña de pyVideoTrans](/es/power-local-llm/pyvideotrans-review) — un flujo listo para usar que encadena reconocimiento de voz, traducción de subtítulos, texto a voz y fusión de vídeo, con motores locales o en la nube; PromptQuorum no lo ha probado.',
@@ -3082,7 +3082,7 @@ if __name__ == "__main__":
         note: 'Os tamanhos vêm da tabela de memória do README do whisper.cpp e dos tamanhos de download da biblioteca do Ollama, lidos em 23 de dezembro de 2026. São tamanhos listados pelos fabricantes e somados, não VRAM medida; a PromptQuorum não mediu a VRAM. A faixa do Gemma 4 E4B (6,6–9,5 GB) é a que o Ollama lista para a tag gemma4:e4b; o total usa o build de 6,6 GB como limite inferior.',
         callouts: [
           { type: 'tip', text: 'Use o Qwen3-VL 8B no lugar de Gemma 4 E4B + Qwen3 8B separados para reduzir a soma dos tamanhos para cerca de 10 GB. O Qwen3-VL cuida da descrição de imagens e do raciocínio com texto em um só modelo, sem precisar de um VLM à parte.' },
-          { type: 'tip', text: 'VLM alternativo: [Qwen3-VL 8B](/pt/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB de download no Ollama). O model card da Qwen indica OCR para 32 idiomas; compare-o com o Gemma 4 E4B nos seus próprios documentos. Vale testar se você processa documentos em chinês, japonês ou coreano.' },
+          { type: 'tip', text: 'VLM alternativo: [Qwen3-VL 8B](/pt/power-local-llm/local-vision-models-llava-ollama) (6,2 GB de download no Ollama). O model card da Qwen indica OCR para 32 idiomas; compare-o com o Gemma 4 E4B nos seus próprios documentos. Vale testar se você processa documentos em chinês, japonês ou coreano.' },
         ],
       },
       hardwareTiers: {
@@ -3417,9 +3417,9 @@ if __name__ == "__main__":
         title: 'Leitura relacionada',
         items: [
           '[Reconhecimento de voz local 2026: Whisper.cpp vs faster-whisper](/pt/power-local-llm/local-whisper-stt-comparison) — Análise detalhada do componente STT.',
-          '[Modelos de visão locais 2026: LLaVA, Llama 3.2 Vision e Ollama](/pt/power-local-llm/local-vision-models-llava-ollama-2026) — Análise detalhada do componente de visão.',
+          '[Modelos de visão locais 2026: LLaVA, Llama 3.2 Vision e Ollama](/pt/power-local-llm/local-vision-models-llava-ollama) — Análise detalhada do componente de visão.',
           '[TTS local e clonagem de voz 2026](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — Análise detalhada do componente TTS.',
-          '[Como construir um assistente de voz totalmente offline em 2026](/pt/power-local-llm/build-local-voice-assistant-2026) — A versão só de voz (mais simples, voz + LLM + TTS sem visão).',
+          '[Como construir um assistente de voz totalmente offline em 2026](/pt/power-local-llm/build-local-voice-assistant) — A versão só de voz (mais simples, voz + LLM + TTS sem visão).',
           '[Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) — Seleção de hardware para pipelines multi-modelo.',
           '[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) — Como encaixar múltiplos modelos em VRAM limitada via quantização.',
           '[Análise do pyVideoTrans](/pt/power-local-llm/pyvideotrans-review) — um fluxo pronto que encadeia reconhecimento de fala, tradução de legendas, texto para voz e junção de vídeo, com mecanismos locais ou na nuvem; a PromptQuorum não o testou.',
@@ -3605,7 +3605,7 @@ if __name__ == "__main__":
         note: 'الأحجام مأخوذة من جدول الذاكرة في README الخاص بـ whisper.cpp ومن أحجام التنزيل في مكتبة Ollama، قُرئت في 23 ديسمبر 2026. وهي أحجام ذكرتها الجهات المطوِّرة وجُمعت، وليست VRAM مقيسة؛ ولم تقس PromptQuorum ذاكرة VRAM. نطاق Gemma 4 E4B (6.6–9.5 غيغابايت) هو النطاق الذي تذكره Ollama للوسم gemma4:e4b؛ ويعتمد المجموع على إصدار 6.6 غيغابايت حدًّا أدنى.',
         callouts: [
           { type: 'tip', text: 'استخدم Qwen3-VL 8B بدلًا من Gemma 4 E4B وQwen3 8B المنفصلين لخفض مجموع الأحجام إلى نحو 10 غيغابايت. يتولى Qwen3-VL وصف الصور والاستدلال النصي في نموذج واحد، فلا حاجة إلى نموذج رؤية منفصل.' },
-          { type: 'tip', text: 'نموذج رؤية بديل: [Qwen3-VL 8B](/ar/power-local-llm/local-vision-models-llava-ollama-2026) (تنزيل 6.2 غيغابايت على Ollama). تذكر بطاقة نموذج Qwen دعم OCR لـ 32 لغة؛ قارنه بـ Gemma 4 E4B على مستنداتك. يستحق التجربة إن عالجت مستندات صينية أو يابانية أو كورية.' },
+          { type: 'tip', text: 'نموذج رؤية بديل: [Qwen3-VL 8B](/ar/power-local-llm/local-vision-models-llava-ollama) (تنزيل 6.2 غيغابايت على Ollama). تذكر بطاقة نموذج Qwen دعم OCR لـ 32 لغة؛ قارنه بـ Gemma 4 E4B على مستنداتك. يستحق التجربة إن عالجت مستندات صينية أو يابانية أو كورية.' },
         ],
       },
       hardwareTiers: {
@@ -3940,9 +3940,9 @@ if __name__ == "__main__":
         title: 'مزيد من القراءة',
         items: [
           '[التعرف على الكلام المحلي 2026: Whisper.cpp مقابل faster-whisper](/ar/power-local-llm/local-whisper-stt-comparison) — تحليل معمّق لمكوِّن STT.',
-          '[نماذج الرؤية المحلية 2026: LLaVA وLlama 3.2 Vision وOllama](/ar/power-local-llm/local-vision-models-llava-ollama-2026) — تحليل معمّق لمكوِّن الرؤية.',
+          '[نماذج الرؤية المحلية 2026: LLaVA وLlama 3.2 Vision وOllama](/ar/power-local-llm/local-vision-models-llava-ollama) — تحليل معمّق لمكوِّن الرؤية.',
           '[TTS المحلي واستنساخ الصوت 2026](/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — تحليل معمّق لمكوِّن TTS.',
-          '[بناء مساعد صوتي يعمل بالكامل دون اتصال في 2026](/ar/power-local-llm/build-local-voice-assistant-2026) — النسخة الصوتية فقط (أبسط، صوت + LLM + TTS بدون رؤية).',
+          '[بناء مساعد صوتي يعمل بالكامل دون اتصال في 2026](/ar/power-local-llm/build-local-voice-assistant) — النسخة الصوتية فقط (أبسط، صوت + LLM + TTS بدون رؤية).',
           '[دليل أجهزة LLM المحلي](/ar/local-llms/local-llm-hardware-guide) — اختيار الأجهزة لخطوط الأنابيب متعددة النماذج.',
           '[شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) — ملاءمة نماذج متعددة في VRAM محدودة عبر التكميم.',
           '[مراجعة pyVideoTrans](/ar/power-local-llm/pyvideotrans-review) — مسار جاهز يربط بين التعرف على الكلام وترجمة الترجمات وتحويل النص إلى كلام ودمج الفيديو، بمحركات محلية أو سحابية؛ ولم تختبره PromptQuorum.',
@@ -4135,7 +4135,7 @@ if __name__ == "__main__":
         note: '크기는 whisper.cpp README의 메모리 표와 Ollama 라이브러리의 다운로드 크기에서 가져왔으며 2026년 12월 23일에 읽었습니다. 제공처가 표시한 크기를 더한 값이며 측정한 VRAM이 아닙니다. PromptQuorum은 VRAM을 측정하지 않았습니다. Gemma 4 E4B의 범위(6.6–9.5 GB)는 Ollama가 gemma4:e4b 태그에 표시하는 범위이며, 합계의 하한에는 6.6 GB 빌드를 사용했습니다.',
         callouts: [
           { type: 'tip', text: 'Gemma 4 E4B와 Qwen3 8B를 따로 쓰는 대신 Qwen3-VL 8B를 쓰면 크기의 합을 약 10 GB로 줄일 수 있습니다. Qwen3-VL은 이미지 설명과 텍스트 추론을 한 모델에서 처리하므로 별도의 VLM이 필요 없습니다.' },
-          { type: 'tip', text: '대체 VLM: [Qwen3-VL 8B](/ko/power-local-llm/local-vision-models-llava-ollama-2026)(Ollama 다운로드 6.2 GB). Qwen의 모델 카드에는 32개 언어 OCR이 적혀 있으니, 직접 가진 문서로 Gemma 4 E4B와 비교해 보십시오. 중국어, 일본어, 한국어 문서를 다룬다면 시험해 볼 만합니다.' },
+          { type: 'tip', text: '대체 VLM: [Qwen3-VL 8B](/ko/power-local-llm/local-vision-models-llava-ollama)(Ollama 다운로드 6.2 GB). Qwen의 모델 카드에는 32개 언어 OCR이 적혀 있으니, 직접 가진 문서로 Gemma 4 E4B와 비교해 보십시오. 중국어, 일본어, 한국어 문서를 다룬다면 시험해 볼 만합니다.' },
         ],
       },
       hardwareTiers: {
@@ -4470,9 +4470,9 @@ if __name__ == "__main__":
         title: '관련 읽을거리',
         items: [
           '[로컬 음성 인식 2026: Whisper.cpp vs faster-whisper](/ko/power-local-llm/local-whisper-stt-comparison) — STT 컴포넌트 심층 분석.',
-          '[로컬 비전 모델 2026: LLaVA, Llama 3.2 Vision, Ollama](/ko/power-local-llm/local-vision-models-llava-ollama-2026) — 비전 컴포넌트 심층 분석.',
+          '[로컬 비전 모델 2026: LLaVA, Llama 3.2 Vision, Ollama](/ko/power-local-llm/local-vision-models-llava-ollama) — 비전 컴포넌트 심층 분석.',
           '[로컬 TTS 및 음성 클로닝 2026](/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — TTS 컴포넌트 심층 분석.',
-          '[2026년 완전 오프라인 음성 어시스턴트 구축](/ko/power-local-llm/build-local-voice-assistant-2026) — 음성 전용 버전(더 간단, 비전 없이 음성 + LLM + TTS).',
+          '[2026년 완전 오프라인 음성 어시스턴트 구축](/ko/power-local-llm/build-local-voice-assistant) — 음성 전용 버전(더 간단, 비전 없이 음성 + LLM + TTS).',
           '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — 다중 모델 파이프라인을 위한 하드웨어 선택.',
           '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — 양자화를 통해 제한된 VRAM에 여러 모델 맞추는 방법.',
           '[pyVideoTrans 리뷰](/ko/power-local-llm/pyvideotrans-review) — 음성 인식, 자막 번역, 텍스트 음성 변환, 영상 병합을 하나로 이은 기성 파이프라인으로, 로컬 또는 클라우드 엔진을 사용합니다. PromptQuorum은 테스트하지 않았습니다.',

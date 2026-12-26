@@ -21,7 +21,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'anythingllm-review':                          'anythingllm-review',
   'anythingllm-vs-privategpt-vs-openwebui-rag':  'anythingllm-vs-privategpt-vs-openwebui-rag',
   'local-rag-on-your-pdfs-step-by-step':         'local-rag-on-your-pdfs-step-by-step',
-  'best-embedding-models-local-rag-2026':        'best-embedding-models-local-rag-2026',
+  'best-embedding-models-local-rag':        'best-embedding-models-local-rag-2026',
   'chat-with-1000-pdfs-locally':                 'chat-with-1000-pdfs-locally',
   'local-rag-for-private-business-data':         'local-rag-for-private-business-data',
 
@@ -72,9 +72,9 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'backyard-ai-review-local-roleplay':      'backyard-ai-review-local-roleplay-2026',
 
   // Category 6 — Mobile & Edge LLMs
-  'best-local-llm-apps-iphone-2026':             'best-local-llm-apps-iphone-2026',
+  'best-local-llm-apps-iphone':             'best-local-llm-apps-iphone-2026',
   'local-ai-on-iphone-guide':                    'local-ai-on-iphone-guide',
-  'best-local-llm-apps-android-2026':            'best-local-llm-apps-android-2026',
+  'best-local-llm-apps-android':            'best-local-llm-apps-android-2026',
   'local-ai-on-android-guide':                   'local-ai-on-android-guide',
   'best-local-llm-apps-mac':                     'best-local-llm-apps-mac',
   'local-llm-app-alternatives':                  'local-llm-app-alternatives',
@@ -84,11 +84,11 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'voice-assistant-local-mobile-offline':        'voice-assistant-local-mobile-offline',
 
   // Category 7 — Productivity & Knowledge Tools
-  'local-llm-with-obsidian-2026':                'local-llm-with-obsidian-2026',
+  'local-llm-with-obsidian':                'local-llm-with-obsidian-2026',
   'local-llm-with-logseq-and-joplin':            'local-llm-with-logseq-and-joplin',
   // AI plugins for Obsidian and Logseq — evergreen feature comparison — 2026-09-05
   'obsidian-logseq-ai-plugins':                  'obsidian-logseq-ai-plugins',
-  'local-llm-personal-knowledge-base-2026':      'local-llm-personal-knowledge-base-2026',
+  'local-llm-personal-knowledge-base':      'local-llm-personal-knowledge-base-2026',
   'local-llm-email-and-calendar-automation':     'local-llm-email-and-calendar-automation',
   'replace-grammarly-notion-ai-with-local':      'replace-grammarly-notion-ai-with-local',
 
@@ -96,47 +96,47 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'enterprise-llm-inference-servers-vllm-tgi-nim': 'enterprise-llm-inference-servers-vllm-tgi-nim-2026',
 
   // Category 10 — Hardware Buying Guides
-  'best-gpu-buying-guide-local-llm-2026':        'best-gpu-buying-guide-local-llm-2026',
+  'best-gpu-buying-guide-local-llm':        'best-gpu-buying-guide-local-llm-2026',
   'rtx-3090-local-llm-buy-or-rent':              'rtx-3090-local-llm-buy-or-rent',
   'best-mac-for-local-ai-2026':                  'best-mac-for-local-ai-2026',
   'asus-mini-pc-local-ai':                  'asus-mini-pc-local-ai-2026',
   'olares-one-local-ai-review':             'olares-one-local-ai-review',
   'local-llm-electricity-cost-balcony-solar': 'local-llm-electricity-cost-balcony-solar-2026',
   'local-ai-workstation-build-guide':       'local-ai-workstation-build-guide',
-  'best-vpn-ai-privacy-local-llm-2026':          'best-vpn-ai-privacy-local-llm-2026',
+  'best-vpn-ai-privacy-local-llm':          'best-vpn-ai-privacy-local-llm-2026',
   'best-nas-storage-local-ai-models-2026':       'best-nas-storage-local-ai-models-2026',
-  'best-ai-coding-tools-comparison-2026':        'best-ai-coding-tools-comparison-2026',
+  'best-ai-coding-tools-comparison':        'best-ai-coding-tools-comparison-2026',
   'best-monitors-ai-development-2026':           'best-monitors-ai-development-2026',
   'best-laptop-for-local-llm':                       'best-laptop-for-local-llm',
-  'best-ai-courses-certifications-2026':         'best-ai-courses-certifications-2026',
-  'best-affiliate-tools-ai-developers-2026':     'best-affiliate-tools-ai-developers-2026',
-  'apple-mlx-vs-nvidia-cuda-local-llm-2026':     'apple-mlx-vs-nvidia-cuda-local-llm-2026',
+  'best-ai-courses-certifications':         'best-ai-courses-certifications-2026',
+  'best-affiliate-tools-ai-developers':     'best-affiliate-tools-ai-developers-2026',
+  'apple-mlx-vs-nvidia-cuda-local-llm':     'apple-mlx-vs-nvidia-cuda-local-llm-2026',
   'cursor-vs-windsurf-vs-copilot-cline':    'cursor-vs-windsurf-vs-copilot-cline-2026',
   'pinecone-vs-weaviate-vs-qdrant-vs-chroma': 'pinecone-vs-weaviate-vs-qdrant-vs-chroma-2026',
 
   // Commercial Sprint 2026-05-26 — 6 new revenue pages
-  'qwen-local-deployment-complete-guide-2026':   'qwen-local-deployment-complete-guide-2026',
+  'qwen-local-deployment-complete-guide':   'qwen-local-deployment-complete-guide-2026',
   // China Sprint 2026-05-26
   'deepseek-vs-qwen-local-comparison-2026':      'deepseek-vs-qwen-local-comparison-2026',
   'deepseek-vs-qwen-coding-local-2026':          'deepseek-vs-qwen-coding-local-2026',
-  'best-workstation-build-local-ai-2026':        'best-workstation-build-local-ai-2026',
+  'best-workstation-build-local-ai':        'best-workstation-build-local-ai-2026',
   'best-local-llm-ide-plugins-2026':             'best-local-llm-ide-plugins-2026',
   'best-rag-tools-for-business-documents':  'best-rag-tools-for-business-documents',
   'enterprise-rag-vector-database-deployment-guide': 'enterprise-rag-vector-database-deployment-guide-2026',
-  'wechat-bot-local-llm-personal-assistant-2026': 'wechat-bot-local-llm-personal-assistant-2026',
-  'local-ai-behind-firewall-offline-2026':        'local-ai-behind-firewall-offline-2026',
-  'wechat-local-llm-integration-2026':            'wechat-local-llm-integration-2026',
+  'wechat-bot-local-llm-personal-assistant': 'wechat-bot-local-llm-personal-assistant-2026',
+  'local-ai-behind-firewall-offline':        'local-ai-behind-firewall-offline-2026',
+  'wechat-local-llm-integration':            'wechat-local-llm-integration-2026',
 
   // Category 9 — Voice, Speech & Multimodal
   'elevenlabs-vs-local-tts-piper-xtts':          'elevenlabs-vs-local-tts-piper-xtts',
   'voice-ai-writers-cloud-vs-local': 'voice-ai-writers-cloud-vs-local',
   'local-whisper-stt-comparison':           'local-whisper-stt-comparison',
-  'local-vision-models-llava-ollama-2026':        'local-vision-models-llava-ollama-2026',
+  'local-vision-models-llava-ollama':        'local-vision-models-llava-ollama-2026',
   'local-tts-voice-cloning-piper-coqui-xtts':    'local-tts-voice-cloning-piper-coqui-xtts',
-  'build-local-voice-assistant-2026':             'build-local-voice-assistant-2026',
+  'build-local-voice-assistant':             'build-local-voice-assistant-2026',
   'local-multimodal-pipeline-voice-vision-text':  'local-multimodal-pipeline-voice-vision-text',
   // DeepSeek Series 2026-06-19
-  'deepseek-r1-vs-distills-explained-2026':       'deepseek-r1-vs-distills-explained-2026',
+  'deepseek-r1-vs-distills-explained':       'deepseek-r1-vs-distills-explained-2026',
   'deepseek-offline-china-self-hosted-2026':      'deepseek-offline-china-self-hosted-2026',
 
   // Category 11 — Image & Video Generation

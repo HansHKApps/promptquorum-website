@@ -402,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Local RAG 2026: Build Document Q&A Systems Without Cloud APIs](/local-llms/local-rag-2026) — the full RAG pipeline this vector database choice feeds into, including chunking strategy',
+          '[Local RAG 2026: Build Document Q&A Systems Without Cloud APIs](/local-llms/local-rag) — the full RAG pipeline this vector database choice feeds into, including chunking strategy',
           '[RAG Explained](/prompt-engineering/rag-explained) — what retrieval-augmented generation is and why it needs a vector database in the first place',
           '[Prompt Engineering vs RAG](/prompt-engineering/prompt-engineering-vs-rag-decision) — when better prompts are enough and when you actually need retrieval',
           '[Best RAG Tools for Business Documents (2026)](/power-local-llm/best-rag-tools-for-business-documents) — higher-level RAG tooling that sits on top of a vector database like the ones compared here',
@@ -824,7 +824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Literatur',
         items: [
-          '[Lokales RAG 2026: Dokument-Q&A-Systeme ohne Cloud-APIs bauen](/de/local-llms/local-rag-2026) — die vollständige RAG-Pipeline, in die diese Vektordatenbank-Wahl einfließt, inklusive Chunking-Strategie',
+          '[Lokales RAG 2026: Dokument-Q&A-Systeme ohne Cloud-APIs bauen](/de/local-llms/local-rag) — die vollständige RAG-Pipeline, in die diese Vektordatenbank-Wahl einfließt, inklusive Chunking-Strategie',
           '[RAG erklärt](/de/prompt-engineering/rag-explained) — was Retrieval-Augmented Generation ist und warum es eine Vektordatenbank braucht',
           '[Prompt Engineering vs RAG](/de/prompt-engineering/prompt-engineering-vs-rag-decision) — wann bessere Prompts reichen und wann Sie wirklich Retrieval brauchen',
           '[Beste RAG-Tools für Geschäftsdokumente (2026)](/de/power-local-llm/best-rag-tools-for-business-documents) — höherstufige RAG-Tools, die auf einer Vektordatenbank wie den hier verglichenen aufbauen',
@@ -1213,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[RAG local 2026 : construire des systèmes de questions-réponses documentaires sans API cloud](/fr/local-llms/local-rag-2026) — le pipeline RAG complet alimenté par ce choix de base de données vectorielle, y compris la stratégie de chunking',
+          '[RAG local 2026 : construire des systèmes de questions-réponses documentaires sans API cloud](/fr/local-llms/local-rag) — le pipeline RAG complet alimenté par ce choix de base de données vectorielle, y compris la stratégie de chunking',
           '[Le RAG expliqué](/fr/prompt-engineering/rag-explained) — ce qu\'est le retrieval-augmented generation et pourquoi il nécessite une base de données vectorielle',
           '[Prompt engineering vs RAG](/fr/prompt-engineering/prompt-engineering-vs-rag-decision) — quand de meilleurs prompts suffisent et quand vous avez réellement besoin de retrieval',
           '[Meilleurs outils RAG pour documents d\'entreprise (2026)](/fr/power-local-llm/best-rag-tools-for-business-documents) — des outils RAG de plus haut niveau qui reposent sur une base de données vectorielle comme celles comparées ici',
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[RAG Local 2026: construye sistemas de preguntas y respuestas sobre documentos sin APIs cloud](/es/local-llms/local-rag-2026) — el pipeline RAG completo que alimenta esta elección de base de datos vectorial, incluida la estrategia de chunking',
+          '[RAG Local 2026: construye sistemas de preguntas y respuestas sobre documentos sin APIs cloud](/es/local-llms/local-rag) — el pipeline RAG completo que alimenta esta elección de base de datos vectorial, incluida la estrategia de chunking',
           '[RAG explicado](/es/prompt-engineering/rag-explained) — qué es retrieval-augmented generation y por qué necesita una base de datos vectorial',
           '[Prompt engineering vs RAG](/es/prompt-engineering/prompt-engineering-vs-rag-decision) — cuándo bastan mejores prompts y cuándo realmente necesitas retrieval',
           '[Mejores herramientas RAG para documentos empresariales (2026)](/es/power-local-llm/best-rag-tools-for-business-documents) — herramientas RAG de más alto nivel que se apoyan en una base de datos vectorial como las comparadas aquí',
@@ -1991,7 +1991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[ローカルRAG 2026：クラウドAPIなしで文書Q&Aシステムを構築する](/ja/local-llms/local-rag-2026) — チャンキング戦略を含む、このベクトルデータベース選択が組み込まれる完全なRAGパイプライン',
+          '[ローカルRAG 2026：クラウドAPIなしで文書Q&Aシステムを構築する](/ja/local-llms/local-rag) — チャンキング戦略を含む、このベクトルデータベース選択が組み込まれる完全なRAGパイプライン',
           '[RAGの解説](/ja/prompt-engineering/rag-explained) — retrieval-augmented generationとは何か、なぜベクトルデータベースが必要なのか',
           '[プロンプトエンジニアリング vs RAG](/ja/prompt-engineering/prompt-engineering-vs-rag-decision) — より良いプロンプトで十分な場合と、本当にretrievalが必要な場合',
           '[ビジネス文書向け最良のRAGツール（2026年）](/ja/power-local-llm/best-rag-tools-for-business-documents) — ここで比較したようなベクトルデータベースの上に構築される、より高レベルなRAGツール',
@@ -2380,7 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[本地RAG 2026：无需云端API构建文档问答系统](/zh/local-llms/local-rag-2026) — 这个向量数据库选择所服务的完整RAG流水线，包括分块策略',
+          '[本地RAG 2026：无需云端API构建文档问答系统](/zh/local-llms/local-rag) — 这个向量数据库选择所服务的完整RAG流水线，包括分块策略',
           '[RAG详解](/zh/prompt-engineering/rag-explained) — 什么是检索增强生成，以及为什么它需要向量数据库',
           '[提示工程 vs RAG](/zh/prompt-engineering/prompt-engineering-vs-rag-decision) — 什么时候更好的提示就够了，什么时候真正需要检索',
           '[面向企业文档的最佳RAG工具（2026）](/zh/power-local-llm/best-rag-tools-for-business-documents) — 建立在本文所比较的向量数据库之上的更高层级RAG工具',
@@ -2769,7 +2769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[RAG Local 2026: construa sistemas de perguntas e respostas sobre documentos sem APIs de nuvem](/pt/local-llms/local-rag-2026) — o pipeline RAG completo que essa escolha de banco de dados vetorial alimenta, incluindo a estratégia de chunking',
+          '[RAG Local 2026: construa sistemas de perguntas e respostas sobre documentos sem APIs de nuvem](/pt/local-llms/local-rag) — o pipeline RAG completo que essa escolha de banco de dados vetorial alimenta, incluindo a estratégia de chunking',
           '[RAG explicado](/pt/prompt-engineering/rag-explained) — o que é retrieval-augmented generation e por que ele precisa de um banco de dados vetorial',
           '[Prompt engineering vs RAG](/pt/prompt-engineering/prompt-engineering-vs-rag-decision) — quando prompts melhores bastam e quando você realmente precisa de retrieval',
           '[Melhores ferramentas RAG para documentos empresariais (2026)](/pt/power-local-llm/best-rag-tools-for-business-documents) — ferramentas RAG de nível mais alto que se apoiam em um banco de dados vetorial como os comparados aqui',
@@ -3158,7 +3158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[RAG المحلي 2026: بناء أنظمة أسئلة وأجوبة للمستندات دون واجهات برمجة سحابية](/ar/local-llms/local-rag-2026) — أنبوب RAG الكامل الذي يغذيه اختيار قاعدة البيانات المتجهية هذا، بما في ذلك استراتيجية التقطيع (chunking)',
+          '[RAG المحلي 2026: بناء أنظمة أسئلة وأجوبة للمستندات دون واجهات برمجة سحابية](/ar/local-llms/local-rag) — أنبوب RAG الكامل الذي يغذيه اختيار قاعدة البيانات المتجهية هذا، بما في ذلك استراتيجية التقطيع (chunking)',
           '[شرح RAG](/ar/prompt-engineering/rag-explained) — ما هو retrieval-augmented generation ولماذا يحتاج إلى قاعدة بيانات متجهية',
           '[هندسة الأوامر مقابل RAG](/ar/prompt-engineering/prompt-engineering-vs-rag-decision) — متى تكفي أوامر أفضل ومتى تحتاج فعلياً إلى الاسترجاع',
           '[أفضل أدوات RAG لمستندات الأعمال (2026)](/ar/power-local-llm/best-rag-tools-for-business-documents) — أدوات RAG ذات مستوى أعلى تعتمد على قاعدة بيانات متجهية مثل تلك المقارنة هنا',
@@ -3547,7 +3547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 콘텐츠',
         items: [
-          '[로컬 RAG 2026: 클라우드 API 없이 문서 Q&A 시스템 구축하기](/ko/local-llms/local-rag-2026) — 청킹 전략을 포함해 이 벡터 데이터베이스 선택이 반영되는 전체 RAG 파이프라인',
+          '[로컬 RAG 2026: 클라우드 API 없이 문서 Q&A 시스템 구축하기](/ko/local-llms/local-rag) — 청킹 전략을 포함해 이 벡터 데이터베이스 선택이 반영되는 전체 RAG 파이프라인',
           '[RAG 설명](/ko/prompt-engineering/rag-explained) — retrieval-augmented generation이 무엇이며 왜 벡터 데이터베이스가 필요한지',
           '[프롬프트 엔지니어링 vs RAG](/ko/prompt-engineering/prompt-engineering-vs-rag-decision) — 더 나은 프롬프트로 충분한 경우와 실제로 검색이 필요한 경우',
           '[비즈니스 문서를 위한 최고의 RAG 도구(2026)](/ko/power-local-llm/best-rag-tools-for-business-documents) — 여기서 비교한 벡터 데이터베이스 위에 구축되는 더 상위 수준의 RAG 도구',

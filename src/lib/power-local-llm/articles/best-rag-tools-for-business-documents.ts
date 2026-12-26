@@ -353,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'The rows above are PromptQuorum planning estimates, not vendor specifications and not measured. For comparison, RAGFlow\'s documentation (read on 23 December 2026) lists 4 CPU cores, 16 GB RAM and 50 GB free disk as its recommended starting configuration, before any local model.',
           '**Need an inexpensive RAG server?** See the [best mini PCs for local LLMs](/local-llms/best-mini-pcs-local-llm).',
-          '**Need GPU acceleration for larger models or more concurrent users?** See the [GPU buying guide for local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+          '**Need GPU acceleration for larger models or more concurrent users?** See the [GPU buying guide for local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**Need a complete workstation build?** See the [local AI workstation build guide](/power-local-llm/local-ai-workstation-build-guide).',
           '**Prefer a quiet Mac-based server?** See the [best Mac for local AI](/power-local-llm/best-mac-for-local-ai-2026).',
         ],
@@ -432,12 +432,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Corpus: 'Mixed global corpus', 'Starting point': 'Benchmark 2-3 embedding models before deployment' },
         ],
         items: [
-          'See [Best Local Embedding Models for RAG](/power-local-llm/best-embedding-models-local-rag-2026) for a full current comparison rather than treating this table as exhaustive.',
+          'See [Best Local Embedding Models for RAG](/power-local-llm/best-embedding-models-local-rag) for a full current comparison rather than treating this table as exhaustive.',
           'Japanese example: the Ruri v3 model card (cl-nagoya, read on 23 December 2026) describes a Japanese text-embedding model with sequences up to 8,192 tokens and an average JMTEB score of 77.24 for the 310m size; BGE-M3\'s model card lists support for 100+ languages and up to 8,192 tokens.',
           'Korean example: Allganize\'s RAG-Evaluation-Dataset-KO on Hugging Face (read on 23 December 2026) has 300 rows across five domains (finance, public, medical, law, commerce) under an MIT licence; use it to test retrieval on Korean text before relying on a tool.',
         ],
         affiliateLinks: [
-          { label: 'Compare embedding models →', url: '/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
+          { label: 'Compare embedding models →', url: '/power-local-llm/best-embedding-models-local-rag', productName: 'Embedding models', productCategory: 'Guide' },
         ],
       },
       costComparison: {
@@ -455,10 +455,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify and LlamaIndex can be self-hosted at no licence fee, under the conditions in the comparison table. Hosted options read on 23 December 2026: AnythingLLM Cloud at $50 per month (bring your own LLM API key) or $99 per month (72-hour support SLA); Dify Cloud Professional at $590 and Team at $1,590 per workspace per year.',
-          'Run your own numbers with the [local AI cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026), and see the [best mini PCs for local LLMs](/local-llms/best-mini-pcs-local-llm) for hardware options.',
+          'Run your own numbers with the [local AI cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent), and see the [best mini PCs for local LLMs](/local-llms/best-mini-pcs-local-llm) for hardware options.',
         ],
         affiliateLinks: [
-          { label: 'Calculate local vs cloud cost →', url: '/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
+          { label: 'Calculate local vs cloud cost →', url: '/local-llms/local-llm-cost-calculator-build-vs-rent', productName: 'Cost calculator', productCategory: 'Tool' },
         ],
       },
       recommendedStack: {
@@ -555,15 +555,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — the deeper head-to-head this guide links out to',
           '[RAGFlow: Deep Document Understanding & Citations](/power-local-llm/ragflow-document-understanding-rag-review) — full review of the layout-aware parsing and citation traceability that, in PromptQuorum\'s reading, make RAGFlow a good fit for complex documents.',
-          '[Best Workstation Build for Local AI (2026): Three Budget Tiers](/power-local-llm/best-workstation-build-local-ai-2026) — hardware foundation for running large RAG models locally',
+          '[Best Workstation Build for Local AI (2026): Three Budget Tiers](/power-local-llm/best-workstation-build-local-ai) — hardware foundation for running large RAG models locally',
           '[Local AI Workstation Build Guide](/power-local-llm/local-ai-workstation-build-guide) — full custom build for department/enterprise-scale RAG',
           '[Best Mini PCs for Local LLMs](/local-llms/best-mini-pcs-local-llm) — the cheapest way to run a solo/small-team RAG server',
-          '[Best GPU Buying Guide for Local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — GPU requirements for larger embedding and inference workloads',
-          '[Best Local Embedding Models for RAG](/power-local-llm/best-embedding-models-local-rag-2026) — the embedding-model layer for multilingual or specialized corpora',
+          '[Best GPU Buying Guide for Local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm) — GPU requirements for larger embedding and inference workloads',
+          '[Best Local Embedding Models for RAG](/power-local-llm/best-embedding-models-local-rag) — the embedding-model layer for multilingual or specialized corpora',
           '[Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) — verify a deployment is actually private, not just local',
-          '[Local AI Cost Calculator: Build vs Rent](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — run your own local-vs-cloud numbers',
+          '[Local AI Cost Calculator: Build vs Rent](/local-llms/local-llm-cost-calculator-build-vs-rent) — run your own local-vs-cloud numbers',
           '[Local LLM Software Directory 2026](/directory) — the full directory of local LLM tools including RAG-ready options',
-          '[Qwen Local Deployment: Complete Production Guide](/power-local-llm/qwen-local-deployment-complete-guide-2026) — deploy a Qwen-family model as the LLM backend for your RAG stack',
+          '[Qwen Local Deployment: Complete Production Guide](/power-local-llm/qwen-local-deployment-complete-guide) — deploy a Qwen-family model as the LLM backend for your RAG stack',
           '[txtai Review: The Embedded Vector Database That Skips the Server](/power-local-llm/txtai-embedded-vector-database-review) — for developers who want RAG built into one Python library instead of a separate document-chat platform.',
           '[Flowise Review: Visual LangChain Workflow Builder Is Discontinued](/power-local-llm/flowise-ai-visual-workflow-builder-review) — the repository was archived on 13 August 2026; what that means if you are evaluating Flowise for RAG or agent prototyping.',
           '[Haystack Review: deepset\'s RAG Framework vs. LangChain and LlamaIndex](/power-local-llm/haystack-deepset-rag-framework-review) — a code-first Python framework built around explicit Pipeline and Component abstractions, for teams that want RAG as a measurable engineering problem.',
@@ -993,7 +993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Die Zeilen oben sind Planungsschätzungen von PromptQuorum, keine Herstellerangaben und nicht gemessen. Zum Vergleich: Die Dokumentation von RAGFlow (gelesen am 23. Dezember 2026) nennt 4 CPU-Kerne, 16 GB RAM und 50 GB freien Speicherplatz als empfohlene Startkonfiguration, bevor ein lokales Modell läuft.',
           '**Brauchen Sie einen kostengünstigen RAG-Server?** Siehe die [besten Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm).',
-          '**Brauchen Sie GPU-Beschleunigung für größere Modelle oder mehr gleichzeitige Nutzer?** Siehe den [GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+          '**Brauchen Sie GPU-Beschleunigung für größere Modelle oder mehr gleichzeitige Nutzer?** Siehe den [GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**Brauchen Sie einen kompletten Workstation-Build?** Siehe den [Leitfaden für den Bau einer lokalen KI-Workstation](/de/power-local-llm/local-ai-workstation-build-guide).',
           '**Bevorzugen Sie einen leisen Mac-basierten Server?** Siehe den [besten Mac für lokale KI](/de/power-local-llm/best-mac-for-local-ai-2026).',
         ],
@@ -1072,12 +1072,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Korpus: 'Gemischter globaler Korpus', Ausgangspunkt: '2-3 Embedding-Modelle vor dem Einsatz benchmarken' },
         ],
         items: [
-          'Für einen vollständigen aktuellen Vergleich siehe [Beste lokale Embedding-Modelle für RAG](/de/power-local-llm/best-embedding-models-local-rag-2026), statt diese Tabelle als erschöpfend zu betrachten.',
+          'Für einen vollständigen aktuellen Vergleich siehe [Beste lokale Embedding-Modelle für RAG](/de/power-local-llm/best-embedding-models-local-rag), statt diese Tabelle als erschöpfend zu betrachten.',
           'Japanisches Beispiel: Die Modellkarte von Ruri v3 (cl-nagoya, gelesen am 23. Dezember 2026) beschreibt ein japanisches Text-Embedding-Modell mit Sequenzen bis 8.192 Token und einem durchschnittlichen JMTEB-Wert von 77,24 für die Größe 310m; die Modellkarte von BGE-M3 nennt Unterstützung für über 100 Sprachen und bis zu 8.192 Token.',
           'Koreanisches Beispiel: Der Datensatz RAG-Evaluation-Dataset-KO von Allganize auf Hugging Face (gelesen am 23. Dezember 2026) hat 300 Zeilen aus fünf Bereichen (Finanzen, öffentlicher Sektor, Medizin, Recht, Handel) unter MIT-Lizenz; testen Sie damit das Retrieval auf koreanischem Text, bevor Sie sich auf ein Tool verlassen.',
         ],
         affiliateLinks: [
-          { label: 'Embedding-Modelle vergleichen →', url: '/de/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding-Modelle', productCategory: 'Leitfaden' },
+          { label: 'Embedding-Modelle vergleichen →', url: '/de/power-local-llm/best-embedding-models-local-rag', productName: 'Embedding-Modelle', productCategory: 'Leitfaden' },
         ],
       },
       costComparison: {
@@ -1095,10 +1095,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify und LlamaIndex lassen sich ohne Lizenzgebühr selbst hosten, unter den Bedingungen der Vergleichstabelle. Gehostete Optionen, gelesen am 23. Dezember 2026: AnythingLLM Cloud für 50 US-Dollar pro Monat (eigener LLM-API-Schlüssel) oder 99 US-Dollar pro Monat (72-Stunden-Support-SLA); Dify Cloud Professional mit 590 US-Dollar und Team mit 1.590 US-Dollar pro Workspace und Jahr.',
-          'Berechnen Sie Ihre eigenen Zahlen mit dem [lokalen KI-Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) und sehen Sie sich die [besten Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm) für Hardware-Optionen an.',
+          'Berechnen Sie Ihre eigenen Zahlen mit dem [lokalen KI-Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent) und sehen Sie sich die [besten Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm) für Hardware-Optionen an.',
         ],
         affiliateLinks: [
-          { label: 'Lokale vs. Cloud-Kosten berechnen →', url: '/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Kostenrechner', productCategory: 'Werkzeug' },
+          { label: 'Lokale vs. Cloud-Kosten berechnen →', url: '/de/local-llms/local-llm-cost-calculator-build-vs-rent', productName: 'Kostenrechner', productCategory: 'Werkzeug' },
         ],
       },
       recommendedStack: {
@@ -1203,15 +1203,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs. PrivateGPT vs. Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — der tiefere Direktvergleich, auf den dieser Leitfaden verweist',
           '[RAGFlow: Tiefes Dokumentenverständnis & Zitate](/de/power-local-llm/ragflow-document-understanding-rag-review) — vollständige Rezension zum layoutbewussten Parsing und zur Zitat-Nachvollziehbarkeit, die RAGFlow aus PromptQuorums Sicht zu einer passenden Wahl für komplexe Dokumente machen.',
-          '[Beste Workstation für lokale KI (2026): Drei Budgetstufen](/de/power-local-llm/best-workstation-build-local-ai-2026) — Hardware-Grundlage für den Betrieb großer RAG-Modelle lokal',
+          '[Beste Workstation für lokale KI (2026): Drei Budgetstufen](/de/power-local-llm/best-workstation-build-local-ai) — Hardware-Grundlage für den Betrieb großer RAG-Modelle lokal',
           '[Leitfaden für den Bau einer lokalen KI-Workstation](/de/power-local-llm/local-ai-workstation-build-guide) — kompletter individueller Build für RAG im Abteilungs-/Enterprise-Maßstab',
           '[Beste Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm) — der günstigste Weg, einen Solo-/Kleinteam-RAG-Server zu betreiben',
-          '[Bester GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — GPU-Anforderungen für größere Embedding- und Inferenz-Workloads',
-          '[Beste lokale Embedding-Modelle für RAG](/de/power-local-llm/best-embedding-models-local-rag-2026) — die Embedding-Modell-Ebene für mehrsprachige oder spezialisierte Korpora',
+          '[Bester GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm) — GPU-Anforderungen für größere Embedding- und Inferenz-Workloads',
+          '[Beste lokale Embedding-Modelle für RAG](/de/power-local-llm/best-embedding-models-local-rag) — die Embedding-Modell-Ebene für mehrsprachige oder spezialisierte Korpora',
           '[Sicherheits- und Datenschutz-Checkliste für lokale LLMs](/de/local-llms/local-llm-security-privacy-checklist) — prüfen, ob ein Deployment wirklich privat ist, nicht nur lokal',
-          '[Lokaler KI-Kostenrechner: Bauen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — Ihre eigenen Lokal-vs.-Cloud-Zahlen berechnen',
+          '[Lokaler KI-Kostenrechner: Bauen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent) — Ihre eigenen Lokal-vs.-Cloud-Zahlen berechnen',
           '[Lokales LLM-Software-Verzeichnis 2026](/de/directory) — das vollständige Verzeichnis lokaler LLM-Tools einschließlich RAG-fähiger Optionen',
-          '[Qwen Lokales Deployment: Vollständiger Produktionsleitfaden](/de/power-local-llm/qwen-local-deployment-complete-guide-2026) — ein Modell der Qwen-Familie als LLM-Backend für Ihren RAG-Stack bereitstellen',
+          '[Qwen Lokales Deployment: Vollständiger Produktionsleitfaden](/de/power-local-llm/qwen-local-deployment-complete-guide) — ein Modell der Qwen-Familie als LLM-Backend für Ihren RAG-Stack bereitstellen',
           '[txtai-Rezension: Vektordatenbank ohne separaten Server](/de/power-local-llm/txtai-embedded-vector-database-review) — für Entwickler, die RAG in einer einzigen Python-Bibliothek statt in einer separaten Dokumenten-Chat-Plattform wollen.',
           '[Flowise-Rezension: Visueller LangChain-Workflow-Builder ist eingestellt](/de/power-local-llm/flowise-ai-visual-workflow-builder-review) — das Repository wurde am 13. August 2026 archiviert; was das bedeutet, falls Sie Flowise für RAG- oder Agenten-Prototyping evaluieren.',
           '[Haystack-Rezension: RAG-Framework vs. LangChain und LlamaIndex](/de/power-local-llm/haystack-deepset-rag-framework-review) — ein code-first-Python-Framework mit expliziter Pipeline-/Component-Architektur für messbare RAG-Qualität.',
@@ -1641,7 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Les lignes ci-dessus sont des estimations de planification de PromptQuorum, pas des spécifications de fabricant ni des mesures. À titre de comparaison, la documentation de RAGFlow (lue le 23 décembre 2026) indique 4 cœurs de processeur, 16 Go de RAM et 50 Go d\'espace disque libre comme configuration de départ recommandée, avant tout modèle local.',
           '**Besoin d\'un serveur RAG abordable ?** Voir les [meilleurs mini PC pour LLM locaux](/fr/local-llms/best-mini-pcs-local-llm).',
-          '**Besoin d\'accélération GPU pour de plus grands modèles ou plus d\'utilisateurs simultanés ?** Voir le [guide d\'achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+          '**Besoin d\'accélération GPU pour de plus grands modèles ou plus d\'utilisateurs simultanés ?** Voir le [guide d\'achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**Besoin d\'une station de travail complète ?** Voir le [guide de construction d\'une station de travail IA locale](/fr/power-local-llm/local-ai-workstation-build-guide).',
           '**Vous préférez un serveur Mac silencieux ?** Voir le [meilleur Mac pour l\'IA locale](/fr/power-local-llm/best-mac-for-local-ai-2026).',
         ],
@@ -1720,12 +1720,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Corpus: 'Corpus mondial mixte', 'Point de départ': 'Comparer 2-3 modèles d\'embedding avant déploiement' },
         ],
         items: [
-          'Voir les [meilleurs modèles d\'embedding locaux pour le RAG](/fr/power-local-llm/best-embedding-models-local-rag-2026) pour un comparatif actuel complet plutôt que de considérer ce tableau comme exhaustif.',
+          'Voir les [meilleurs modèles d\'embedding locaux pour le RAG](/fr/power-local-llm/best-embedding-models-local-rag) pour un comparatif actuel complet plutôt que de considérer ce tableau comme exhaustif.',
           'Exemple japonais : la fiche du modèle Ruri v3 (cl-nagoya, lue le 23 décembre 2026) décrit un modèle d\'embedding de texte japonais acceptant des séquences jusqu\'à 8 192 jetons, avec un score JMTEB moyen de 77,24 pour la taille 310m ; la fiche de BGE-M3 indique la prise en charge de plus de 100 langues et jusqu\'à 8 192 jetons.',
           'Exemple coréen : le jeu RAG-Evaluation-Dataset-KO d\'Allganize sur Hugging Face (lu le 23 décembre 2026) compte 300 lignes réparties sur cinq domaines (finance, secteur public, médecine, droit, commerce) sous licence MIT ; utilisez-le pour tester la récupération sur du texte coréen avant de vous fier à un outil.',
         ],
         affiliateLinks: [
-          { label: 'Comparer les modèles d\'embedding →', url: '/fr/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
+          { label: 'Comparer les modèles d\'embedding →', url: '/fr/power-local-llm/best-embedding-models-local-rag', productName: 'Embedding models', productCategory: 'Guide' },
         ],
       },
       costComparison: {
@@ -1743,10 +1743,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Logiciel : AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify et LlamaIndex peuvent être auto-hébergés sans frais de licence, aux conditions du tableau comparatif. Options hébergées, lues le 23 décembre 2026 : AnythingLLM Cloud à 50 dollars US par mois (vous apportez votre clé API de LLM) ou 99 dollars US par mois (SLA de support sous 72 heures) ; Dify Cloud Professional à 590 dollars US et Team à 1 590 dollars US par espace de travail et par an.',
-          'Calculez vos propres chiffres avec le [calculateur de coût IA locale](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) et consultez les [meilleurs mini PC pour LLM locaux](/fr/local-llms/best-mini-pcs-local-llm) pour les options matérielles.',
+          'Calculez vos propres chiffres avec le [calculateur de coût IA locale](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) et consultez les [meilleurs mini PC pour LLM locaux](/fr/local-llms/best-mini-pcs-local-llm) pour les options matérielles.',
         ],
         affiliateLinks: [
-          { label: 'Calculer le coût local vs cloud →', url: '/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
+          { label: 'Calculer le coût local vs cloud →', url: '/fr/local-llms/local-llm-cost-calculator-build-vs-rent', productName: 'Cost calculator', productCategory: 'Tool' },
         ],
       },
       recommendedStack: {
@@ -1843,15 +1843,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — le comparatif approfondi vers lequel ce guide renvoie',
           '[RAGFlow : compréhension approfondie des documents et citations](/fr/power-local-llm/ragflow-document-understanding-rag-review) — avis détaillé sur l\'analyse sensible à la mise en page et la traçabilité des citations qui, selon PromptQuorum, font de RAGFlow un bon choix pour les documents complexes.',
-          '[Meilleure configuration de station de travail pour l\'IA locale (2026) : trois budgets](/fr/power-local-llm/best-workstation-build-local-ai-2026) — la base matérielle pour exécuter de grands modèles RAG en local',
+          '[Meilleure configuration de station de travail pour l\'IA locale (2026) : trois budgets](/fr/power-local-llm/best-workstation-build-local-ai) — la base matérielle pour exécuter de grands modèles RAG en local',
           '[Guide de construction d\'une station de travail IA locale](/fr/power-local-llm/local-ai-workstation-build-guide) — construction complète sur mesure pour un RAG à l\'échelle service/entreprise',
           '[Meilleurs mini PC pour LLM locaux](/fr/local-llms/best-mini-pcs-local-llm) — la façon la moins chère d\'exécuter un serveur RAG solo/petite équipe',
-          '[Meilleur guide d\'achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — exigences GPU pour de plus grandes charges d\'embedding et d\'inférence',
-          '[Meilleurs modèles d\'embedding locaux pour le RAG](/fr/power-local-llm/best-embedding-models-local-rag-2026) — la couche modèle d\'embedding pour corpus multilingues ou spécialisés',
+          '[Meilleur guide d\'achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — exigences GPU pour de plus grandes charges d\'embedding et d\'inférence',
+          '[Meilleurs modèles d\'embedding locaux pour le RAG](/fr/power-local-llm/best-embedding-models-local-rag) — la couche modèle d\'embedding pour corpus multilingues ou spécialisés',
           '[Checklist sécurité et confidentialité des LLM locaux](/fr/local-llms/local-llm-security-privacy-checklist) — vérifier qu\'un déploiement est réellement privé, pas seulement local',
-          '[Calculateur de coût IA locale : construire ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — calculer vos propres chiffres local vs cloud',
+          '[Calculateur de coût IA locale : construire ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) — calculer vos propres chiffres local vs cloud',
           '[Répertoire de logiciels LLM locaux 2026](/fr/directory) — le répertoire complet des outils LLM locaux, options RAG incluses',
-          '[Déploiement local de Qwen : guide complet de production 2026](/fr/power-local-llm/qwen-local-deployment-complete-guide-2026) — déployer un modèle de la famille Qwen comme backend LLM pour votre stack RAG',
+          '[Déploiement local de Qwen : guide complet de production 2026](/fr/power-local-llm/qwen-local-deployment-complete-guide) — déployer un modèle de la famille Qwen comme backend LLM pour votre stack RAG',
           '[txtai : la base vectorielle embarquée, sans serveur à déployer](/fr/power-local-llm/txtai-embedded-vector-database-review) — pour les développeurs qui veulent le RAG intégré dans une seule bibliothèque Python plutôt qu\'une plateforme de chat documentaire séparée.',
           '[Avis sur Flowise : le constructeur visuel de workflows LangChain est abandonné](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review) — le dépôt a été archivé le 13 août 2026 ; ce que cela signifie si vous évaluez Flowise pour prototyper du RAG ou des agents.',
           '[Haystack de deepset : pipelines RAG en Python](/fr/power-local-llm/haystack-deepset-rag-framework-review) — un framework Python code-first à l\'architecture Pipeline/Component explicite, pour un RAG mesurable en production.',
@@ -2281,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '上の表はPromptQuorumの計画用の目安であり、ベンダーの仕様でも実測値でもありません。比較のため、RAGFlowのドキュメント（2026年12月23日に読み取り）はローカルモデルを除いた推奨の開始構成としてCPU 4コア、RAM 16GB、空きディスク50GBを挙げています。',
           '**手頃な価格のRAGサーバーが必要ですか？** [ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm)をご覧ください。',
-          '**より大きなモデルや同時接続ユーザーが多い場合のGPUアクセラレーションが必要ですか？** [ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026)をご覧ください。',
+          '**より大きなモデルや同時接続ユーザーが多い場合のGPUアクセラレーションが必要ですか？** [ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm)をご覧ください。',
           '**完全なワークステーション構築が必要ですか？** [ローカルAIワークステーション構築ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)をご覧ください。',
           '**静音なMacベースのサーバーをお探しですか？** [ローカルAI向けベストMac](/ja/power-local-llm/best-mac-for-local-ai-2026)をご覧ください。',
         ],
@@ -2360,12 +2360,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'コーパス': '混合されたグローバルコーパス', '出発点': '導入前に2～3個の埋め込みモデルをベンチマークする' },
         ],
         items: [
-          'このテーブルを網羅的なものとして扱わず、最新の全体比較については[ローカル埋め込みモデルRAG向けベスト](/ja/power-local-llm/best-embedding-models-local-rag-2026)を参照してください。',
+          'このテーブルを網羅的なものとして扱わず、最新の全体比較については[ローカル埋め込みモデルRAG向けベスト](/ja/power-local-llm/best-embedding-models-local-rag)を参照してください。',
           '日本語の例：Ruri v3のモデルカード（cl-nagoya、2026年12月23日に読み取り）は、最大8,192トークンの系列長を扱える日本語テキスト埋め込みモデルで、310mサイズのJMTEB平均スコアは77.24と説明しています。BGE-M3のモデルカードは100以上の言語と最大8,192トークンへの対応を記載しています。',
           '韓国語の例：HuggingFace上のAllganizeのRAG-Evaluation-Dataset-KOは、金融・公共・医療・法律・商取引の5分野300行で、MITライセンスです。ツールを信頼する前に、韓国語テキストでの検索を試すために使えます。',
         ],
         affiliateLinks: [
-          { label: '埋め込みモデルを比較する →', url: '/ja/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
+          { label: '埋め込みモデルを比較する →', url: '/ja/power-local-llm/best-embedding-models-local-rag', productName: 'Embedding models', productCategory: 'Guide' },
         ],
       },
       costComparison: {
@@ -2383,10 +2383,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'ソフトウェア：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndexはライセンス料なしでセルフホストできます（比較表の条件に従う）。ホスティング版は2026年12月23日に読み取った時点で、AnythingLLM Cloudが月額50米ドル（自分のLLM APIキーを持ち込む）または月額99米ドル（72時間サポートSLA）、Dify CloudはProfessionalがワークスペース1つにつき年額590米ドル、Teamが年額1,590米ドルです。',
-          '[ローカルAIコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)で自社の数値を計算し、ハードウェアの選択肢は[ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm)を参照してください。',
+          '[ローカルAIコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)で自社の数値を計算し、ハードウェアの選択肢は[ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm)を参照してください。',
         ],
         affiliateLinks: [
-          { label: 'ローカル対クラウドのコストを計算する →', url: '/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
+          { label: 'ローカル対クラウドのコストを計算する →', url: '/ja/local-llms/local-llm-cost-calculator-build-vs-rent', productName: 'Cost calculator', productCategory: 'Tool' },
         ],
       },
       recommendedStack: {
@@ -2483,15 +2483,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM対PrivateGPT対Open WebUI](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 本ガイドがリンクしているより詳細な比較記事',
           '[RAGFlow：深い文書理解と引用](/ja/power-local-llm/ragflow-document-understanding-rag-review) — 複雑な文書にRAGFlowが適する理由となる、レイアウト認識解析と引用の追跡性を詳しく解説するレビュー。',
-          '[ローカルAI最適ワークステーション構築（2026年）：3つの予算ティア](/ja/power-local-llm/best-workstation-build-local-ai-2026) — 大規模なRAGモデルをローカルで実行するためのハードウェア基盤',
+          '[ローカルAI最適ワークステーション構築（2026年）：3つの予算ティア](/ja/power-local-llm/best-workstation-build-local-ai) — 大規模なRAGモデルをローカルで実行するためのハードウェア基盤',
           '[ローカルAIワークステーション構築ガイド](/ja/power-local-llm/local-ai-workstation-build-guide) — 部門／エンタープライズ規模のRAG向けフルカスタムビルド',
           '[ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm) — 個人／小規模チーム向けRAGサーバーを最も安く実行する方法',
-          '[ローカルLLM向けベストGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — より大きな埋め込み・推論ワークロード向けGPU要件',
-          '[ローカル埋め込みモデルRAG向けベスト](/ja/power-local-llm/best-embedding-models-local-rag-2026) — 多言語または専門コーパス向けの埋め込みモデル層',
+          '[ローカルLLM向けベストGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — より大きな埋め込み・推論ワークロード向けGPU要件',
+          '[ローカル埋め込みモデルRAG向けベスト](/ja/power-local-llm/best-embedding-models-local-rag) — 多言語または専門コーパス向けの埋め込みモデル層',
           '[ローカルLLMセキュリティ＆プライバシーチェックリスト](/ja/local-llms/local-llm-security-privacy-checklist) — 展開が単にローカルであるだけでなく、実際にプライベートであることを確認する',
-          '[ローカルAIコスト計算ツール：構築か賃借か](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — ローカル対クラウドの独自の数値を計算する',
+          '[ローカルAIコスト計算ツール：構築か賃借か](/ja/local-llms/local-llm-cost-calculator-build-vs-rent) — ローカル対クラウドの独自の数値を計算する',
           '[ローカルLLMソフトウェアディレクトリ2026](/ja/directory) — RAG対応オプションを含むローカルLLMツールの完全ディレクトリ',
-          '[Qwenローカルデプロイ完全ガイド](/ja/power-local-llm/qwen-local-deployment-complete-guide-2026) — RAGスタックのLLMバックエンドとしてQwenファミリーモデルをデプロイする',
+          '[Qwenローカルデプロイ完全ガイド](/ja/power-local-llm/qwen-local-deployment-complete-guide) — RAGスタックのLLMバックエンドとしてQwenファミリーモデルをデプロイする',
           '[txtaiレビュー：サーバー不要の組み込みベクトルDB](/ja/power-local-llm/txtai-embedded-vector-database-review) — 別のドキュメントチャットプラットフォームではなく、1つのPythonライブラリにRAGを組み込みたい開発者向け。',
           '[Flowiseレビュー：ビジュアルLangChainワークフロービルダーは提供終了](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review) — リポジトリは2026年8月13日にアーカイブされました。RAGやエージェントのプロトタイピングでFlowiseを検討している場合に、それが意味すること。',
           '[Haystack(deepset)レビュー：PythonでRAG検索パイプラインを構築](/ja/power-local-llm/haystack-deepset-rag-framework-review) — 明示的なPipeline/Component設計を持つコードファーストのPythonフレームワーク、本番でのRAG品質測定に向く。',
@@ -2910,7 +2910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '上表是PromptQuorum的规划估算，不是厂商规格，也不是实测值。作为对照，RAGFlow文档（2026年12月23日读取）给出的推荐起步配置为4个CPU核心、16 GB内存和50 GB可用磁盘，且未计入任何本地模型。',
           '**想要一台经济实惠的RAG服务器？** 参见[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm)。',
-          '**需要为更大模型或更多并发用户提供GPU加速？** 参见[本地LLM最佳GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026)。',
+          '**需要为更大模型或更多并发用户提供GPU加速？** 参见[本地LLM最佳GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm)。',
           '**需要完整的工作站构建方案？** 参见[本地AI工作站构建指南](/zh/power-local-llm/local-ai-workstation-build-guide)。',
           '**偏好安静的Mac服务器？** 参见[本地AI最佳Mac选择](/zh/power-local-llm/best-mac-for-local-ai-2026)。',
         ],
@@ -2989,12 +2989,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '语料类型': '混合全球语料', '起点推荐': '部署前基准测试2–3款嵌入模型' },
         ],
         items: [
-          '不要把此表当作详尽清单，完整对比参见[本地RAG最佳嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026)。',
+          '不要把此表当作详尽清单，完整对比参见[本地RAG最佳嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag)。',
           '日语示例：Ruri v3模型卡（cl-nagoya，2026年12月23日读取）介绍了一款日语文本嵌入模型，序列长度最多8,192个token，310m规模的JMTEB平均得分为77.24；BGE-M3模型卡列出支持100多种语言和最多8,192个token。',
           '韩语示例：Allganize在Hugging Face上的RAG-Evaluation-Dataset-KO（2026年12月23日读取）包含300行数据，覆盖金融、公共、医疗、法律、商业五个领域，采用MIT许可证；可用它在依赖某款工具之前测试韩语文本的检索效果。',
         ],
         affiliateLinks: [
-          { label: '对比嵌入模型 →', url: '/zh/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
+          { label: '对比嵌入模型 →', url: '/zh/power-local-llm/best-embedding-models-local-rag', productName: 'Embedding models', productCategory: 'Guide' },
         ],
       },
       costComparison: {
@@ -3012,10 +3012,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '软件：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify和LlamaIndex可免许可费自行托管，但须遵守对比表中的条件。托管选项（2026年12月23日读取）：AnythingLLM Cloud每月50美元（自带LLM API密钥）或每月99美元（72小时支持SLA）；Dify Cloud的Professional为每工作区每年590美元，Team为每工作区每年1,590美元。',
-          '使用[本地AI成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)算出你自己的数字，硬件选项参见[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm)。',
+          '使用[本地AI成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)算出你自己的数字，硬件选项参见[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm)。',
         ],
         affiliateLinks: [
-          { label: '计算本地与云端成本 →', url: '/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
+          { label: '计算本地与云端成本 →', url: '/zh/local-llms/local-llm-cost-calculator-build-vs-rent', productName: 'Cost calculator', productCategory: 'Tool' },
         ],
       },
       recommendedStack: {
@@ -3112,15 +3112,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) —— 本指南延伸链接到的深度对比文章',
           '[RAGFlow：深度文档理解与引用](/zh/power-local-llm/ragflow-document-understanding-rag-review) —— 详细评测版面感知解析与引用可追溯性，这正是RAGFlow适合处理复杂文档的原因。',
-          '[2026年本地AI最佳工作站配置：三档预算方案](/zh/power-local-llm/best-workstation-build-local-ai-2026) —— 本地运行大型RAG模型的硬件基础',
+          '[2026年本地AI最佳工作站配置：三档预算方案](/zh/power-local-llm/best-workstation-build-local-ai) —— 本地运行大型RAG模型的硬件基础',
           '[本地AI工作站构建指南](/zh/power-local-llm/local-ai-workstation-build-guide) —— 面向部门/企业级RAG的完整定制构建方案',
           '[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm) —— 运行个人/小团队RAG服务器最省钱的方式',
-          '[本地LLM最佳GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) —— 更大嵌入与推理负载所需的GPU配置',
-          '[本地RAG最佳嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026) —— 面向多语言或特定领域语料的嵌入模型层',
+          '[本地LLM最佳GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm) —— 更大嵌入与推理负载所需的GPU配置',
+          '[本地RAG最佳嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag) —— 面向多语言或特定领域语料的嵌入模型层',
           '[本地LLM安全与隐私检查清单](/zh/local-llms/local-llm-security-privacy-checklist) —— 核实部署是否真正私密，而不只是"本地"',
-          '[本地AI成本计算器：自建还是租用](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) —— 算出属于你自己的本地对云端成本数字',
+          '[本地AI成本计算器：自建还是租用](/zh/local-llms/local-llm-cost-calculator-build-vs-rent) —— 算出属于你自己的本地对云端成本数字',
           '[2026年本地LLM软件目录](/zh/directory) —— 包含RAG就绪选项的本地LLM工具完整目录',
-          '[Qwen本地部署完整生产指南](/zh/power-local-llm/qwen-local-deployment-complete-guide-2026) —— 将Qwen系列模型部署为你RAG技术栈的LLM后端',
+          '[Qwen本地部署完整生产指南](/zh/power-local-llm/qwen-local-deployment-complete-guide) —— 将Qwen系列模型部署为你RAG技术栈的LLM后端',
           '[txtai评测：无需服务器的嵌入式向量数据库](/zh/power-local-llm/txtai-embedded-vector-database-review) —— 为希望将RAG内置于单一Python库、而非独立文档聊天平台的开发者准备。',
           '[Flowise评测：可视化LangChain工作流构建器已停止维护](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review) — 该仓库已于2026年8月13日归档；如果你正在评估将Flowise用于RAG或智能体原型开发，这意味着什么。',
           '[Haystack RAG框架评测：deepset出品的Python生产级检索管道](/zh/power-local-llm/haystack-deepset-rag-framework-review) — 一个基于显式Pipeline/Component架构的code-first Python框架，适合需要可衡量RAG质量的团队。',
@@ -3554,7 +3554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Las filas anteriores son estimaciones de planificación de PromptQuorum, no especificaciones de fabricante ni mediciones. Como referencia, la documentación de RAGFlow (leída el 23 de diciembre de 2026) indica 4 núcleos de CPU, 16 GB de RAM y 50 GB de disco libre como configuración de partida recomendada, antes de cualquier modelo local.',
           '**¿Necesitas un servidor RAG económico?** Consulta los [mejores mini PC para LLM locales](/es/local-llms/best-mini-pcs-local-llm).',
-          '**¿Necesitas aceleración por GPU para modelos más grandes o más usuarios simultáneos?** Consulta la [guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+          '**¿Necesitas aceleración por GPU para modelos más grandes o más usuarios simultáneos?** Consulta la [guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**¿Necesitas una estación de trabajo completa?** Consulta la [guía de construcción de estaciones de trabajo de IA local](/es/power-local-llm/local-ai-workstation-build-guide).',
           '**¿Prefieres un servidor silencioso basado en Mac?** Consulta el [mejor Mac para IA local](/es/power-local-llm/best-mac-for-local-ai-2026).',
         ],
@@ -3633,12 +3633,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Corpus: 'Corpus global mixto', 'Punto de partida': 'Compara 2-3 modelos de embedding antes del despliegue' },
         ],
         items: [
-          'Consulta los [mejores modelos de embedding local para RAG](/es/power-local-llm/best-embedding-models-local-rag-2026) para una comparativa completa y actualizada en lugar de tratar esta tabla como exhaustiva.',
+          'Consulta los [mejores modelos de embedding local para RAG](/es/power-local-llm/best-embedding-models-local-rag) para una comparativa completa y actualizada en lugar de tratar esta tabla como exhaustiva.',
           'Ejemplo japonés: la ficha del modelo Ruri v3 (cl-nagoya, leída el 23 de diciembre de 2026) describe un modelo de embedding de texto japonés que admite secuencias de hasta 8.192 tokens, con una puntuación media JMTEB de 77,24 para el tamaño 310m; la ficha de BGE-M3 indica compatibilidad con más de 100 idiomas y hasta 8.192 tokens.',
           'Ejemplo coreano: el conjunto RAG-Evaluation-Dataset-KO de Allganize en Hugging Face (leído el 23 de diciembre de 2026) tiene 300 filas repartidas en cinco ámbitos (finanzas, sector público, medicina, derecho, comercio) con licencia MIT; úsalo para probar la recuperación en texto coreano antes de fiarte de una herramienta.',
         ],
         affiliateLinks: [
-          { label: 'Comparar modelos de embedding →', url: '/es/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
+          { label: 'Comparar modelos de embedding →', url: '/es/power-local-llm/best-embedding-models-local-rag', productName: 'Embedding models', productCategory: 'Guide' },
         ],
       },
       costComparison: {
@@ -3656,10 +3656,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify y LlamaIndex se pueden autoalojar sin coste de licencia, con las condiciones de la tabla comparativa. Opciones alojadas, leídas el 23 de diciembre de 2026: AnythingLLM Cloud a 50 dólares estadounidenses al mes (con tu clave de API de LLM) o 99 dólares estadounidenses al mes (SLA de soporte de 72 horas); Dify Cloud Professional a 590 dólares estadounidenses y Team a 1.590 dólares estadounidenses por espacio de trabajo y año.',
-          'Calcula tus propias cifras con la [calculadora de costes de IA local](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) y consulta los [mejores mini PC para LLM locales](/es/local-llms/best-mini-pcs-local-llm) para las opciones de hardware.',
+          'Calcula tus propias cifras con la [calculadora de costes de IA local](/es/local-llms/local-llm-cost-calculator-build-vs-rent) y consulta los [mejores mini PC para LLM locales](/es/local-llms/best-mini-pcs-local-llm) para las opciones de hardware.',
         ],
         affiliateLinks: [
-          { label: 'Calcular el coste local frente al de la nube →', url: '/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
+          { label: 'Calcular el coste local frente al de la nube →', url: '/es/local-llms/local-llm-cost-calculator-build-vs-rent', productName: 'Cost calculator', productCategory: 'Tool' },
         ],
       },
       recommendedStack: {
@@ -3756,15 +3756,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM frente a PrivateGPT frente a Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — la comparativa directa más detallada a la que enlaza esta guía',
           '[RAGFlow: comprensión profunda de documentos y citas](/es/power-local-llm/ragflow-document-understanding-rag-review) — reseña completa del análisis sensible al diseño y la trazabilidad de citas que hacen de RAGFlow la mejor opción para documentos complejos.',
-          '[Mejor construcción de estación de trabajo para IA local (2026): tres niveles de presupuesto](/es/power-local-llm/best-workstation-build-local-ai-2026) — la base de hardware para ejecutar grandes modelos RAG en local',
+          '[Mejor construcción de estación de trabajo para IA local (2026): tres niveles de presupuesto](/es/power-local-llm/best-workstation-build-local-ai) — la base de hardware para ejecutar grandes modelos RAG en local',
           '[Guía de construcción de estaciones de trabajo de IA local](/es/power-local-llm/local-ai-workstation-build-guide) — construcción personalizada completa para RAG a escala de departamento/empresa',
           '[Mejores mini PC para LLM locales](/es/local-llms/best-mini-pcs-local-llm) — la forma más económica de ejecutar un servidor RAG individual/de equipo pequeño',
-          '[Mejor guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — requisitos de GPU para cargas de trabajo más grandes de embedding e inferencia',
-          '[Mejores modelos de embedding local para RAG](/es/power-local-llm/best-embedding-models-local-rag-2026) — la capa de modelo de embedding para corpus multilingües o especializados',
+          '[Mejor guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm) — requisitos de GPU para cargas de trabajo más grandes de embedding e inferencia',
+          '[Mejores modelos de embedding local para RAG](/es/power-local-llm/best-embedding-models-local-rag) — la capa de modelo de embedding para corpus multilingües o especializados',
           '[Lista de verificación de seguridad y privacidad de LLM locales](/es/local-llms/local-llm-security-privacy-checklist) — verifica que un despliegue sea realmente privado, no solo local',
-          '[Calculadora de costes de IA local: construir frente a alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — calcula tus propias cifras de local frente a nube',
+          '[Calculadora de costes de IA local: construir frente a alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent) — calcula tus propias cifras de local frente a nube',
           '[Directorio de software de LLM local 2026](/es/directory) — el directorio completo de herramientas de LLM local, incluidas las opciones listas para RAG',
-          '[Despliegue local de Qwen: guía completa de producción](/es/power-local-llm/qwen-local-deployment-complete-guide-2026) — despliega un modelo de la familia Qwen como backend LLM para tu stack RAG',
+          '[Despliegue local de Qwen: guía completa de producción](/es/power-local-llm/qwen-local-deployment-complete-guide) — despliega un modelo de la familia Qwen como backend LLM para tu stack RAG',
           '[txtai: la base de datos vectorial embebida que no necesita servidor](/es/power-local-llm/txtai-embedded-vector-database-review) — para desarrolladores que quieren RAG integrado en una sola biblioteca Python en lugar de una plataforma de chat documental separada.',
           '[Análisis de Flowise: el constructor visual de flujos LangChain está descontinuado](/es/power-local-llm/flowise-ai-visual-workflow-builder-review) — el repositorio se archivó el 13 de agosto de 2026; qué significa si estás evaluando Flowise para prototipar RAG o agentes.',
           '[Haystack de deepset: framework Python para RAG en producción](/es/power-local-llm/haystack-deepset-rag-framework-review) — un framework code-first con arquitectura Pipeline/Component explícita, para RAG medible en producción.',
@@ -4194,7 +4194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'As linhas acima são estimativas de planejamento do PromptQuorum, não especificações de fabricante nem medições. Como referência, a documentação do RAGFlow (lida em 23 de dezembro de 2026) indica 4 núcleos de CPU, 16 GB de RAM e 50 GB de disco livre como configuração inicial recomendada, antes de qualquer modelo local.',
           '**Precisa de um servidor RAG de baixo custo?** Veja os [melhores mini PCs para LLMs locais](/pt/local-llms/best-mini-pcs-local-llm).',
-          '**Precisa de aceleração por GPU para modelos maiores ou mais usuários simultâneos?** Veja o [guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+          '**Precisa de aceleração por GPU para modelos maiores ou mais usuários simultâneos?** Veja o [guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**Precisa de uma estação de trabalho completa?** Veja o [guia de montagem de estação de trabalho de IA local](/pt/power-local-llm/local-ai-workstation-build-guide).',
           '**Prefere um servidor Mac silencioso?** Veja o [melhor Mac para IA local](/pt/power-local-llm/best-mac-for-local-ai-2026).',
         ],
@@ -4273,12 +4273,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Corpus': 'Corpus global misto', 'Ponto de partida': 'Benchmark de 2–3 modelos antes de implantar' },
         ],
         items: [
-          'Veja [Melhores Modelos de Embedding Locais para RAG](/pt/power-local-llm/best-embedding-models-local-rag-2026) para uma comparação atual completa, em vez de tratar esta tabela como definitiva.',
+          'Veja [Melhores Modelos de Embedding Locais para RAG](/pt/power-local-llm/best-embedding-models-local-rag) para uma comparação atual completa, em vez de tratar esta tabela como definitiva.',
           'Exemplo japonês: a ficha do modelo Ruri v3 (cl-nagoya, lida em 23 de dezembro de 2026) descreve um modelo de embedding de texto japonês que aceita sequências de até 8.192 tokens, com pontuação média JMTEB de 77,24 no tamanho 310m; a ficha do BGE-M3 indica suporte a mais de 100 idiomas e até 8.192 tokens.',
           'Exemplo coreano: o conjunto RAG-Evaluation-Dataset-KO da Allganize no Hugging Face (lido em 23 de dezembro de 2026) tem 300 linhas distribuídas em cinco áreas (finanças, setor público, medicina, direito, comércio) com licença MIT; use-o para testar a recuperação em texto coreano antes de confiar em uma ferramenta.',
         ],
         affiliateLinks: [
-          { label: 'Compare modelos de embedding →', url: '/pt/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
+          { label: 'Compare modelos de embedding →', url: '/pt/power-local-llm/best-embedding-models-local-rag', productName: 'Embedding models', productCategory: 'Guide' },
         ],
       },
       costComparison: {
@@ -4296,10 +4296,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify e LlamaIndex podem ser auto-hospedados sem custo de licença, nas condições da tabela comparativa. Opções hospedadas, lidas em 23 de dezembro de 2026: AnythingLLM Cloud a US$ 50 por mês (com sua chave de API de LLM) ou US$ 99 por mês (SLA de suporte de 72 horas); Dify Cloud Professional a US$ 590 e Team a US$ 1.590 por espaço de trabalho por ano. Esses valores não foram convertidos para reais; o valor final depende do câmbio e da cobrança do fornecedor.',
-          'Calcule seus próprios números com a [calculadora de custo de IA local](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) e veja os [melhores mini PCs para LLMs locais](/pt/local-llms/best-mini-pcs-local-llm) para as opções de hardware. No Brasil, tributos de importação podem encarecer o hardware importado; compare os preços no varejo nacional antes de fechar um orçamento.',
+          'Calcule seus próprios números com a [calculadora de custo de IA local](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) e veja os [melhores mini PCs para LLMs locais](/pt/local-llms/best-mini-pcs-local-llm) para as opções de hardware. No Brasil, tributos de importação podem encarecer o hardware importado; compare os preços no varejo nacional antes de fechar um orçamento.',
         ],
         affiliateLinks: [
-          { label: 'Calcule o custo local vs. nuvem →', url: '/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
+          { label: 'Calcule o custo local vs. nuvem →', url: '/pt/local-llms/local-llm-cost-calculator-build-vs-rent', productName: 'Cost calculator', productCategory: 'Tool' },
         ],
       },
       recommendedStack: {
@@ -4396,15 +4396,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — o comparativo mais aprofundado para o qual este guia remete',
           '[RAGFlow: compreensão profunda de documentos e citações](/pt/power-local-llm/ragflow-document-understanding-rag-review) — avaliação completa da análise sensível ao layout e da rastreabilidade de citações que tornam o RAGFlow a escolha certa para documentos complexos.',
-          '[Melhor Estação de Trabalho para IA Local (2026): Três Faixas de Orçamento](/pt/power-local-llm/best-workstation-build-local-ai-2026) — a base de hardware para rodar grandes modelos RAG localmente',
+          '[Melhor Estação de Trabalho para IA Local (2026): Três Faixas de Orçamento](/pt/power-local-llm/best-workstation-build-local-ai) — a base de hardware para rodar grandes modelos RAG localmente',
           '[Guia de Montagem de Estação de Trabalho de IA Local](/pt/power-local-llm/local-ai-workstation-build-guide) — montagem personalizada completa para RAG em escala de departamento/empresa',
           '[Melhores Mini PCs para LLMs Locais](/pt/local-llms/best-mini-pcs-local-llm) — a forma mais barata de rodar um servidor RAG individual/para pequenas equipes',
-          '[Melhor Guia de Compra de GPU para LLMs Locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — requisitos de GPU para cargas de trabalho maiores de embedding e inferência',
-          '[Melhores Modelos de Embedding Locais para RAG](/pt/power-local-llm/best-embedding-models-local-rag-2026) — a camada de modelo de embedding para corpora multilíngues ou especializados',
+          '[Melhor Guia de Compra de GPU para LLMs Locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — requisitos de GPU para cargas de trabalho maiores de embedding e inferência',
+          '[Melhores Modelos de Embedding Locais para RAG](/pt/power-local-llm/best-embedding-models-local-rag) — a camada de modelo de embedding para corpora multilíngues ou especializados',
           '[Lista de Verificação de Segurança e Privacidade de LLMs Locais](/pt/local-llms/local-llm-security-privacy-checklist) — verifique se uma implantação é realmente privada, não apenas local',
-          '[Calculadora de Custo de IA Local: Montar vs. Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — calcule seus próprios números de local vs. nuvem',
+          '[Calculadora de Custo de IA Local: Montar vs. Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) — calcule seus próprios números de local vs. nuvem',
           '[Diretório de Software LLM Local 2026](/pt/directory) — o diretório completo de ferramentas de LLM local, incluindo opções prontas para RAG',
-          '[Implantação Local do Qwen: Guia Completo de Produção](/pt/power-local-llm/qwen-local-deployment-complete-guide-2026) — implante um modelo da família Qwen como backend de LLM para o seu stack RAG',
+          '[Implantação Local do Qwen: Guia Completo de Produção](/pt/power-local-llm/qwen-local-deployment-complete-guide) — implante um modelo da família Qwen como backend de LLM para o seu stack RAG',
           '[txtai: o banco de dados vetorial embutido que dispensa servidor](/pt/power-local-llm/txtai-embedded-vector-database-review) — para desenvolvedores que querem RAG embutido em uma única biblioteca Python em vez de uma plataforma de chat documental separada.',
           '[Análise do Flowise: o construtor visual de fluxos LangChain foi descontinuado](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review) — o repositório foi arquivado em 13 de agosto de 2026; o que isso significa se você está avaliando o Flowise para prototipar RAG ou agentes.',
           '[Haystack da deepset: framework Python para RAG em produção](/pt/power-local-llm/haystack-deepset-rag-framework-review) — um framework code-first com arquitetura Pipeline/Component explícita, para RAG mensurável em produção.',
@@ -4838,7 +4838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الصفوف أعلاه تقديرات تخطيطية من PromptQuorum، وليست مواصفات من الشركات المصنعة ولا قياسات. وللمقارنة، تذكر وثائق RAGFlow (قُرئت في 23 ديسمبر 2026) 4 أنوية معالج و16 جيجابايت RAM و50 جيجابايت من مساحة القرص الحرة كإعداد أولي موصى به، قبل أي نموذج محلي.',
           '**تحتاج خادم RAG غير مكلف؟** انظر [أفضل أجهزة الكمبيوتر المصغرة للنماذج اللغوية المحلية](/ar/local-llms/best-mini-pcs-local-llm).',
-          '**تحتاج تسريع GPU لنماذج أكبر أو مزيد من المستخدمين المتزامنين؟** انظر [دليل شراء GPU للنماذج اللغوية المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+          '**تحتاج تسريع GPU لنماذج أكبر أو مزيد من المستخدمين المتزامنين؟** انظر [دليل شراء GPU للنماذج اللغوية المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**تحتاج بناء محطة عمل كاملة؟** انظر [دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/local-ai-workstation-build-guide).',
           '**تفضّل خادم Mac هادئاً؟** انظر [أفضل جهاز Mac للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-mac-for-local-ai-2026).',
         ],
@@ -4917,12 +4917,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المجموعة': 'مجموعة عالمية مختلطة', 'نقطة البداية': 'قارن بين 2-3 نماذج تضمين قبل النشر' },
         ],
         items: [
-          'انظر [أفضل نماذج التضمين المحلية لـ RAG](/ar/power-local-llm/best-embedding-models-local-rag-2026) لمقارنة شاملة وحديثة بدلاً من التعامل مع هذا الجدول كقائمة نهائية.',
+          'انظر [أفضل نماذج التضمين المحلية لـ RAG](/ar/power-local-llm/best-embedding-models-local-rag) لمقارنة شاملة وحديثة بدلاً من التعامل مع هذا الجدول كقائمة نهائية.',
           'مثال ياباني: تصف بطاقة نموذج Ruri v3 (cl-nagoya، قُرئت في 23 ديسمبر 2026) نموذج تضمين نصوص يابانية يقبل تسلسلات حتى 8,192 رمزاً، بمتوسط درجة JMTEB قدره 77.24 للحجم 310m؛ وتذكر بطاقة BGE-M3 دعم أكثر من 100 لغة وحتى 8,192 رمزاً.',
           'مثال كوري: تضم مجموعة RAG-Evaluation-Dataset-KO من Allganize على Hugging Face (قُرئت في 23 ديسمبر 2026) 300 صف موزعة على خمسة مجالات (المالية، القطاع العام، الطب، القانون، التجارة) بترخيص MIT؛ استخدمها لاختبار الاسترجاع على نص كوري قبل الاعتماد على أداة.',
         ],
         affiliateLinks: [
-          { label: 'قارن نماذج التضمين ←', url: '/ar/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
+          { label: 'قارن نماذج التضمين ←', url: '/ar/power-local-llm/best-embedding-models-local-rag', productName: 'Embedding models', productCategory: 'Guide' },
         ],
       },
       costComparison: {
@@ -4940,10 +4940,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'البرنامج: يمكن استضافة AnythingLLM وRAGFlow وOnyx وOpen WebUI وDify وLlamaIndex ذاتياً دون رسوم ترخيص، بشروط جدول المقارنة. الخيارات المُستضافة، قُرئت في 23 ديسمبر 2026: AnythingLLM Cloud بسعر 50 دولاراً أمريكياً شهرياً (مع مفتاح API الخاص بك للنموذج اللغوي) أو 99 دولاراً أمريكياً شهرياً (اتفاقية مستوى خدمة للدعم خلال 72 ساعة)؛ وDify Cloud خطة Professional بسعر 590 دولاراً أمريكياً وخطة Team بسعر 1,590 دولاراً أمريكياً لكل مساحة عمل سنوياً.',
-          'احسب أرقامك الخاصة باستخدام [حاسبة تكلفة الذكاء الاصطناعي المحلي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026)، وانظر [أفضل أجهزة الكمبيوتر المصغرة للنماذج اللغوية المحلية](/ar/local-llms/best-mini-pcs-local-llm) لخيارات الأجهزة.',
+          'احسب أرقامك الخاصة باستخدام [حاسبة تكلفة الذكاء الاصطناعي المحلي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent)، وانظر [أفضل أجهزة الكمبيوتر المصغرة للنماذج اللغوية المحلية](/ar/local-llms/best-mini-pcs-local-llm) لخيارات الأجهزة.',
         ],
         affiliateLinks: [
-          { label: 'احسب تكلفة محلي مقابل سحابي ←', url: '/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
+          { label: 'احسب تكلفة محلي مقابل سحابي ←', url: '/ar/local-llms/local-llm-cost-calculator-build-vs-rent', productName: 'Cost calculator', productCategory: 'Tool' },
         ],
       },
       recommendedStack: {
@@ -5040,15 +5040,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM مقابل PrivateGPT مقابل Open WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — المقارنة المباشرة الأعمق التي يُحيل إليها هذا الدليل',
           '[RAGFlow: فهم عميق للمستندات واستشهادات موثوقة](/ar/power-local-llm/ragflow-document-understanding-rag-review) — مراجعة كاملة للتحليل الواعي بالتخطيط وقابلية تتبع الاستشهادات التي تجعل RAGFlow الخيار الأنسب للمستندات المعقدة.',
-          '[أفضل بناء محطة عمل للذكاء الاصطناعي المحلي (2026): ثلاث فئات ميزانية](/ar/power-local-llm/best-workstation-build-local-ai-2026) — الأساس المادي لتشغيل نماذج RAG الكبيرة محلياً',
+          '[أفضل بناء محطة عمل للذكاء الاصطناعي المحلي (2026): ثلاث فئات ميزانية](/ar/power-local-llm/best-workstation-build-local-ai) — الأساس المادي لتشغيل نماذج RAG الكبيرة محلياً',
           '[دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/local-ai-workstation-build-guide) — بناء مخصص كامل لـ RAG على مستوى قسم/مؤسسة',
           '[أفضل أجهزة الكمبيوتر المصغرة للنماذج اللغوية المحلية](/ar/local-llms/best-mini-pcs-local-llm) — أرخص طريقة لتشغيل خادم RAG فردي/لفريق صغير',
-          '[أفضل دليل شراء GPU للنماذج اللغوية المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — متطلبات GPU لأعباء عمل التضمين والاستدلال الأكبر',
-          '[أفضل نماذج التضمين المحلية لـ RAG](/ar/power-local-llm/best-embedding-models-local-rag-2026) — طبقة نموذج التضمين للمجموعات متعددة اللغات أو المتخصصة',
+          '[أفضل دليل شراء GPU للنماذج اللغوية المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm) — متطلبات GPU لأعباء عمل التضمين والاستدلال الأكبر',
+          '[أفضل نماذج التضمين المحلية لـ RAG](/ar/power-local-llm/best-embedding-models-local-rag) — طبقة نموذج التضمين للمجموعات متعددة اللغات أو المتخصصة',
           '[قائمة التحقق من أمان وخصوصية النماذج اللغوية المحلية](/ar/local-llms/local-llm-security-privacy-checklist) — تحقق من أن النشر خاص فعلياً، لا محلياً فقط',
-          '[حاسبة تكلفة الذكاء الاصطناعي المحلي: البناء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — احسب أرقامك الخاصة لمقارنة المحلي بالسحابي',
+          '[حاسبة تكلفة الذكاء الاصطناعي المحلي: البناء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) — احسب أرقامك الخاصة لمقارنة المحلي بالسحابي',
           '[دليل برامج النماذج اللغوية المحلية 2026](/ar/directory) — الدليل الكامل لأدوات النماذج اللغوية المحلية بما في ذلك خيارات جاهزة لـ RAG',
-          '[نشر Qwen محلياً: دليل الإنتاج الكامل](/ar/power-local-llm/qwen-local-deployment-complete-guide-2026) — انشر نموذجاً من عائلة Qwen كخلفية النموذج اللغوي لمكدس RAG الخاص بك',
+          '[نشر Qwen محلياً: دليل الإنتاج الكامل](/ar/power-local-llm/qwen-local-deployment-complete-guide) — انشر نموذجاً من عائلة Qwen كخلفية النموذج اللغوي لمكدس RAG الخاص بك',
           '[مراجعة txtai: قاعدة بيانات متجهية مضمّنة بلا خادم](/ar/power-local-llm/txtai-embedded-vector-database-review) — لمطوّري Python الذين يريدون RAG مدمجاً في مكتبة واحدة بدلاً من منصة محادثة مستندات منفصلة.',
           '[مراجعة Flowise: أداة البناء المرئي لسير عمل LangChain توقفت](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review) — أُرشِف المستودع في 13 أغسطس 2026؛ ماذا يعني ذلك إذا كنت تُقيّم Flowise لبناء نماذج أولية لـ RAG أو الوكلاء.',
           '[مراجعة Haystack من deepset: إطار عمل Python لـ RAG الإنتاجي](/ar/power-local-llm/haystack-deepset-rag-framework-review) — إطار عمل يعتمد الشيفرة أولًا ببنية Pipeline/Component صريحة، لجودة RAG قابلة للقياس.',
@@ -5478,7 +5478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '위 행은 PromptQuorum의 계획용 추정치이며 제조사 사양이나 측정값이 아닙니다. 참고로 RAGFlow 문서(2026년 12월 23일에 읽음)는 로컬 모델 이전의 권장 시작 사양으로 CPU 4코어, RAM 16GB, 여유 디스크 50GB를 제시합니다.',
           '**저렴한 RAG 서버가 필요하십니까?** [로컬 LLM용 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.',
-          '**더 큰 모델이나 더 많은 동시 사용자를 위한 GPU 가속이 필요하십니까?** [로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026)를 참고하십시오.',
+          '**더 큰 모델이나 더 많은 동시 사용자를 위한 GPU 가속이 필요하십니까?** [로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm)를 참고하십시오.',
           '**완전한 워크스테이션 구성이 필요하십니까?** [로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참고하십시오.',
           '**조용한 Mac 기반 서버를 선호하십니까?** [로컬 AI용 최고의 Mac](/ko/power-local-llm/best-mac-for-local-ai-2026)을 참고하십시오.',
         ],
@@ -5557,12 +5557,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '코퍼스': '혼합 글로벌 코퍼스', '시작점': '배포 전 임베딩 모델 2~3개 벤치마크' },
         ],
         items: [
-          '이 표를 완전한 목록으로 간주하지 말고, 최신 전체 비교는 [로컬 RAG용 최고의 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026)을 참고하십시오.',
+          '이 표를 완전한 목록으로 간주하지 말고, 최신 전체 비교는 [로컬 RAG용 최고의 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag)을 참고하십시오.',
           '한국어 예시: Hugging Face의 Allganize RAG-Evaluation-Dataset-KO(2026년 12월 23일에 읽음)는 금융, 공공, 의료, 법률, 상거래 5개 도메인에 걸친 300개 행으로 구성되며 MIT 라이선스입니다. 도구를 신뢰하기 전에 한국어 텍스트의 검색 품질을 시험하는 데 사용하십시오.',
           '일본어 예시: Ruri v3(cl-nagoya)의 모델 카드(2026년 12월 23일에 읽음)는 최대 8,192토큰 시퀀스를 받는 일본어 텍스트 임베딩 모델로 설명하며, 310m 크기의 JMTEB 평균 점수는 77.24입니다. BGE-M3 모델 카드는 100개 이상의 언어와 최대 8,192토큰을 지원한다고 밝힙니다.',
         ],
         affiliateLinks: [
-          { label: '임베딩 모델 비교하기 →', url: '/ko/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
+          { label: '임베딩 모델 비교하기 →', url: '/ko/power-local-llm/best-embedding-models-local-rag', productName: 'Embedding models', productCategory: 'Guide' },
         ],
       },
       costComparison: {
@@ -5580,10 +5580,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '소프트웨어: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex는 비교표의 조건에 따라 라이선스 비용 없이 자체 호스팅할 수 있습니다. 호스팅 옵션(2026년 12월 23일에 읽음): AnythingLLM Cloud 월 50 미국 달러(직접 LLM API 키 사용) 또는 월 99 미국 달러(72시간 지원 SLA), Dify Cloud Professional 590 미국 달러와 Team 1,590 미국 달러(워크스페이스당 연). 원화로 환산하지 않은 공급업체 청구 가격입니다.',
-          '[로컬 AI 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)로 직접 계산해 보고, 하드웨어 옵션은 [로컬 LLM용 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.',
+          '[로컬 AI 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)로 직접 계산해 보고, 하드웨어 옵션은 [로컬 LLM용 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.',
         ],
         affiliateLinks: [
-          { label: '로컬 vs 클라우드 비용 계산하기 →', url: '/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
+          { label: '로컬 vs 클라우드 비용 계산하기 →', url: '/ko/local-llms/local-llm-cost-calculator-build-vs-rent', productName: 'Cost calculator', productCategory: 'Tool' },
         ],
       },
       recommendedStack: {
@@ -5680,15 +5680,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 이 가이드가 연결하는 더 심층적인 정면 비교',
           '[RAGFlow: 깊이 있는 문서 이해와 인용](/ko/power-local-llm/ragflow-document-understanding-rag-review) — 복잡한 문서에 RAGFlow가 적합한 이유가 되는 레이아웃 인식 분석과 인용 추적성을 다루는 전체 리뷰.',
-          '[로컬 AI 최고의 워크스테이션 빌드 (2026): 세 가지 예산 등급](/ko/power-local-llm/best-workstation-build-local-ai-2026) — 대형 RAG 모델을 로컬에서 실행하기 위한 하드웨어 기반',
+          '[로컬 AI 최고의 워크스테이션 빌드 (2026): 세 가지 예산 등급](/ko/power-local-llm/best-workstation-build-local-ai) — 대형 RAG 모델을 로컬에서 실행하기 위한 하드웨어 기반',
           '[로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/local-ai-workstation-build-guide) — 부서/엔터프라이즈 규모 RAG를 위한 완전한 맞춤 빌드',
           '[로컬 LLM용 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm) — 개인/소규모 팀 RAG 서버를 실행하는 가장 저렴한 방법',
-          '[로컬 LLM 최적 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 대형 임베딩 및 추론 워크로드를 위한 GPU 요구사항',
-          '[로컬 RAG용 최고의 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026) — 다국어 또는 특화 코퍼스를 위한 임베딩 모델 계층',
+          '[로컬 LLM 최적 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — 대형 임베딩 및 추론 워크로드를 위한 GPU 요구사항',
+          '[로컬 RAG용 최고의 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag) — 다국어 또는 특화 코퍼스를 위한 임베딩 모델 계층',
           '[로컬 LLM 보안 및 프라이버시 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist) — 배포가 로컬일 뿐 아니라 실제로 프라이빗한지 검증하기',
-          '[로컬 AI 비용 계산기: 구축 vs 임대](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 직접 로컬 대 클라우드 수치 계산하기',
+          '[로컬 AI 비용 계산기: 구축 vs 임대](/ko/local-llms/local-llm-cost-calculator-build-vs-rent) — 직접 로컬 대 클라우드 수치 계산하기',
           '[로컬 LLM 소프트웨어 디렉토리 2026](/ko/directory) — RAG 지원 옵션을 포함한 로컬 LLM 도구 전체 디렉토리',
-          '[Qwen 로컬 배포 완전 가이드 2026: 프로덕션 서버 구축](/ko/power-local-llm/qwen-local-deployment-complete-guide-2026) — RAG 스택의 LLM 백엔드로 Qwen 계열 모델 배포하기',
+          '[Qwen 로컬 배포 완전 가이드 2026: 프로덕션 서버 구축](/ko/power-local-llm/qwen-local-deployment-complete-guide) — RAG 스택의 LLM 백엔드로 Qwen 계열 모델 배포하기',
           '[txtai 리뷰: 서버 없는 임베디드 벡터 DB](/ko/power-local-llm/txtai-embedded-vector-database-review) — 별도 문서 챗 플랫폼 대신 하나의 Python 라이브러리에 RAG를 내장하고 싶은 개발자를 위한 선택지.',
           '[Flowise 리뷰: 비주얼 LangChain 워크플로 빌더는 서비스 종료](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review) — 저장소는 2026년 8월 13일에 보관 처리(archived)되었습니다. RAG나 에이전트 프로토타이핑에 Flowise를 검토 중이라면 이것이 의미하는 바.',
           '[Haystack(deepset) 리뷰: 프로덕션 RAG를 위한 Python 프레임워크](/ko/power-local-llm/haystack-deepset-rag-framework-review) — 명시적인 Pipeline/Component 아키텍처를 갖춘 code-first Python 프레임워크, 측정 가능한 RAG 품질을 위한 선택.',

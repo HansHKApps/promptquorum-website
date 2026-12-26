@@ -18,6 +18,6 @@ has /balcony-solar/hoymiles-microinverter-balcony-solar not legal or electrical 
 lacks /balcony-solar/hoymiles-microinverter-balcony-solar T/GEA
 has /blog/promptquorum-desktop-app-beta hello@promptquorum.com
 lacks /blog/promptquorum-desktop-app-beta hanskuepper@
-has /balcony-solar/balcony-solar-brazil-status-2027 53.65
+has /balcony-solar/balcony-solar-brazil-status 53.65
 has /balcony-solar/balcony-solar-sizing-yield-payback 1130
 lacks /balcony-solar/balcony-solar-sizing-yield-payback untraceable

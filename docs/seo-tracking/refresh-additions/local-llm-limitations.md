@@ -1541,7 +1541,7 @@
 - Can I run a 70B model on my laptop?
 - Usually not. A 70B model needs about 40–48 GB at Q4 (estimate), so a 16 GB laptop is too small. Laptops with 64 GB or more of unified memory can load it, but speed depends on the chip. A 7–8B or 13B model is the practical choice on most laptops.
 - Which local LLMs are best?
-- There is no single best model. Open-weight families include Llama, Qwen, Mistral, Gemma and gpt-oss. Pick a size that fits your memory, then test it on your own tasks. See our [overview of local LLMs](/local-llms/best-local-llms-2026).
+- There is no single best model. Open-weight families include Llama, Qwen, Mistral, Gemma and gpt-oss. Pick a size that fits your memory, then test it on your own tasks. See our [overview of local LLMs](/local-llms/best-local-llms).
 - Can I use a local LLM offline?
 - Yes. After you have downloaded the app and the model, inference runs on your machine without an internet connection. Web search, cloud models and updates still need a connection.
 - What is the maximum context window of a local LLM?
@@ -1749,7 +1749,7 @@
 - ¿Puedo ejecutar un modelo 70B en mi portátil?
 - Normalmente no. Un 70B necesita unos 40–48 GB en Q4 (estimación), así que un portátil de 16 GB se queda corto. Los portátiles con 64 GB o más de memoria unificada pueden cargarlo, aunque la velocidad depende del chip. En la mayoría, un modelo 7–8B o 13B es la opción práctica.
 - ¿Cuáles son los mejores LLM locales?
-- No hay un único mejor modelo. Entre las familias de pesos abiertos están Llama, Qwen, Mistral, Gemma y gpt-oss. Elige un tamaño que quepa en tu memoria y pruébalo con tus tareas. Consulta nuestro [resumen de LLM locales](/es/local-llms/best-local-llms-2026).
+- No hay un único mejor modelo. Entre las familias de pesos abiertos están Llama, Qwen, Mistral, Gemma y gpt-oss. Elige un tamaño que quepa en tu memoria y pruébalo con tus tareas. Consulta nuestro [resumen de LLM locales](/es/local-llms/best-local-llms).
 - ¿Puedo usar un LLM local sin conexión?
 - Sí. Una vez descargados la aplicación y el modelo, la inferencia funciona en tu equipo sin internet. La búsqueda web, los modelos en la nube y las actualizaciones siguen necesitando conexión.
 - ¿Cuál es la ventana de contexto máxima en local?
@@ -1937,7 +1937,7 @@
 - نموذج تشغّله على حاسوبك أو خادمك بدل واجهة عامة فتتحكم في وجهة البيانات. ولفريق عمل تُضاف إدارة الوصول والتحديثات والمراقبة وذاكرة رسومية كافية.
 - هل يمكنني تشغيل نموذج 70B على حاسوبي المحمول؟
 - غالبًا لا. يحتاج نموذج 70B إلى نحو 40–48 GB بتكميم Q4 (تقدير)، لذا لا يكفي حاسوب بذاكرة 16 GB. يمكن لأجهزة بذاكرة موحّدة 64 GB أو أكثر تحميله، لكن السرعة تعتمد على المعالج. والخيار العملي على معظم الأجهزة هو نموذج 7–8B أو 13B.
-- لا يوجد نموذج واحد هو الأفضل. من عائلات النماذج المفتوحة الأوزان Llama وQwen وMistral وGemma وgpt-oss. اختر حجمًا تتسع له ذاكرتك ثم جرّبه على مهامك. راجع [نظرة على النماذج المحلية](/ar/local-llms/best-local-llms-2026).
+- لا يوجد نموذج واحد هو الأفضل. من عائلات النماذج المفتوحة الأوزان Llama وQwen وMistral وGemma وgpt-oss. اختر حجمًا تتسع له ذاكرتك ثم جرّبه على مهامك. راجع [نظرة على النماذج المحلية](/ar/local-llms/best-local-llms).
 - هل يمكنني استخدام نموذج محلي دون إنترنت؟
 - نعم. بعد تنزيل التطبيق والنموذج يجري الاستدلال على جهازك دون اتصال. أما البحث في الويب والنماذج السحابية والتحديثات فتحتاج إلى اتصال.
 - ما أقصى نافذة سياق محليًا؟
@@ -2155,7 +2155,7 @@
 - Posso rodar um modelo 70B no meu notebook?
 - Em geral, não. Um 70B precisa de cerca de 40–48 GB em Q4 (estimativa), então um notebook de 16 GB não basta. Notebooks com 64 GB ou mais de memória unificada conseguem carregá-lo, mas a velocidade depende do chip. Na maioria, um modelo 7–8B ou 13B é a escolha prática.
 - Quais são os melhores LLMs locais?
-- Não existe um único melhor modelo. Entre as famílias de pesos abertos estão Llama, Qwen, Mistral, Gemma e gpt-oss. Escolha um tamanho que caiba na sua memória e teste nas suas tarefas. Veja nosso [panorama de LLMs locais](/pt/local-llms/best-local-llms-2026).
+- Não existe um único melhor modelo. Entre as famílias de pesos abertos estão Llama, Qwen, Mistral, Gemma e gpt-oss. Escolha um tamanho que caiba na sua memória e teste nas suas tarefas. Veja nosso [panorama de LLMs locais](/pt/local-llms/best-local-llms).
 - Posso usar um LLM local offline?
 - Sim. Depois de baixar o aplicativo e o modelo, a inferência roda na sua máquina sem internet. Busca na web, modelos na nuvem e atualizações continuam exigindo conexão.
 - Qual é a janela de contexto máxima local?
@@ -2375,7 +2375,7 @@
 - Sie betreiben das Modell auf eigenem Rechner oder Server statt über eine öffentliche API und bestimmen, wohin Daten fließen. Für ein Team kommen Zugriffskontrolle, Updates, Überwachung und genug GPU-Speicher für mehrere Nutzer hinzu.
 - Meist nicht. Ein 70B-Modell braucht bei Q4 etwa 40–48 GB (Schätzwert), ein Laptop mit 16 GB ist also zu klein. Laptops mit 64 GB oder mehr gemeinsamem Speicher können es laden, das Tempo hängt aber vom Chip ab. Auf den meisten Laptops sind 7–8B- oder 13B-Modelle die praktische Wahl.
 - Welche lokalen LLMs sind am besten?
-- Ein bestes Modell gibt es nicht. Zu den Open-Weight-Familien zählen Llama, Qwen, Mistral, Gemma und gpt-oss. Wählen Sie eine Größe, die in Ihren Speicher passt, und testen Sie mit eigenen Aufgaben. Siehe unsere [Übersicht lokaler LLMs](/de/local-llms/best-local-llms-2026).
+- Ein bestes Modell gibt es nicht. Zu den Open-Weight-Familien zählen Llama, Qwen, Mistral, Gemma und gpt-oss. Wählen Sie eine Größe, die in Ihren Speicher passt, und testen Sie mit eigenen Aufgaben. Siehe unsere [Übersicht lokaler LLMs](/de/local-llms/best-local-llms).
 - Kann ich ein lokales LLM offline nutzen?
 - Ja. Nach dem Download von App und Modell läuft die Inferenz auf Ihrem Rechner ohne Internet. Websuche, Cloud-Modelle und Updates brauchen weiterhin eine Verbindung.
 - Wie groß ist das maximale Kontextfenster lokal?
@@ -2597,7 +2597,7 @@
 - Puis-je exécuter un modèle 70B sur mon portable ?
 - En général non. Un 70B demande environ 40–48 Go en Q4 (estimation) : un portable de 16 Go est trop juste. Les portables avec 64 Go ou plus de mémoire unifiée peuvent le charger, mais la vitesse dépend de la puce. Sur la plupart des portables, un modèle 7–8B ou 13B est le choix pratique.
 - Quels sont les meilleurs LLM locaux ?
-- Il n'y a pas de meilleur modèle unique. Parmi les familles open weight : Llama, Qwen, Mistral, Gemma et gpt-oss. Choisissez une taille adaptée à votre mémoire, puis testez sur vos tâches. Voir notre [panorama des LLM locaux](/fr/local-llms/best-local-llms-2026).
+- Il n'y a pas de meilleur modèle unique. Parmi les familles open weight : Llama, Qwen, Mistral, Gemma et gpt-oss. Choisissez une taille adaptée à votre mémoire, puis testez sur vos tâches. Voir notre [panorama des LLM locaux](/fr/local-llms/best-local-llms).
 - Puis-je utiliser un LLM local hors ligne ?
 - Oui. Une fois l'application et le modèle téléchargés, l'inférence tourne sur votre machine sans Internet. La recherche web, les modèles cloud et les mises à jour demandent toujours une connexion.
 - Quelle est la fenêtre de contexte maximale en local ?
@@ -2719,7 +2719,7 @@
 - APIでは入力が事業者に送られ、事業者がモデルを動かしてトークン課金します。ローカルは課金がなくオフラインで使えますが、モデルは小さく、保守は自分で行います。
 - 公開APIではなく自分のPCやサーバーで動かすモデルで、データの行き先を自分で管理できます。チームで使う場合は、アクセス管理、更新、監視、十分なGPUメモリが必要です。
 - 通常は難しいです。70BモデルはQ4で約40〜48 GB必要なため（目安）、16 GBのノートでは足りません。ユニファイドメモリ64 GB以上のノートなら読み込めますが、速度はチップ次第です。多くのノートでは7〜8Bや13Bが現実的です。
-- 唯一の最適なモデルはありません。オープンウェイトにはLlama、Qwen、Mistral、Gemma、gpt-ossなどがあります。メモリに収まるサイズを選び、自分の作業で試してください。[ローカルLLMの一覧](/ja/local-llms/best-local-llms-2026)も参照してください。
+- 唯一の最適なモデルはありません。オープンウェイトにはLlama、Qwen、Mistral、Gemma、gpt-ossなどがあります。メモリに収まるサイズを選び、自分の作業で試してください。[ローカルLLMの一覧](/ja/local-llms/best-local-llms)も参照してください。
 - はい。アプリとモデルをダウンロードした後は、インターネットなしで推論できます。Web検索、クラウドモデル、更新には接続が必要です。
 - ローカルLLMの最大コンテキストはどのくらいですか？
 - モデルとメモリによります。Llama 3.1は最大128Kトークンに対応しますが、Ollamaの初期値はVRAM 24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256kです。現行のクラウド最上位モデルは約100万トークンです。
@@ -2817,7 +2817,7 @@
 - 使用API时，提示词发给服务商，由其运行模型并按token计费。本地运行没有token账单、可离线，但模型更小，且需自行维护。
 - 在自己的电脑或服务器上运行模型而不是调用公共API，数据去向由您掌控。供团队使用时还需访问控制、更新、监控以及足够的显存。
 - 通常不行。70B模型在Q4下约需40–48 GB（估算），16 GB笔记本不够。统一内存64 GB及以上的笔记本可以加载，但速度取决于芯片。多数笔记本更适合7–8B或13B模型。
-- 没有唯一的最佳模型。开放权重系列包括Llama、Qwen、Mistral、Gemma和gpt-oss。选择内存装得下的大小，再用自己的任务测试。可参阅[本地LLM概览](/zh/local-llms/best-local-llms-2026)。
+- 没有唯一的最佳模型。开放权重系列包括Llama、Qwen、Mistral、Gemma和gpt-oss。选择内存装得下的大小，再用自己的任务测试。可参阅[本地LLM概览](/zh/local-llms/best-local-llms)。
 - 可以。应用和模型下载完成后，推理在本机运行，无需联网。网页搜索、云端模型和更新仍需连接。
 - 取决于模型和内存。Llama 3.1最高支持128K token，但Ollama默认值为：显存低于24 GiB时4k，24–48 GiB时32k，48 GiB及以上256k。当前云端旗舰模型约为100万token。
 - 不需要。小模型可在CPU上运行，但较慢：7B模型约每秒10–25个token（估算）。GPU或Apple Silicon会让对话流畅得多。
@@ -2935,7 +2935,7 @@
 - 공개 API 대신 내 컴퓨터나 서버에서 모델을 실행해 데이터 흐름을 직접 통제하는 방식입니다. 팀에서 쓰려면 접근 제어, 업데이트, 모니터링, 충분한 GPU 메모리가 필요합니다.
 - 노트북에서 70B 모델을 실행할 수 있습니까?
 - 대개는 어렵습니다. 70B 모델은 Q4에서 약 40~48GB가 필요하므로(추정) 16GB 노트북으로는 부족합니다. 통합 메모리 64GB 이상인 노트북은 불러올 수 있지만 속도는 칩에 따라 다릅니다. 대부분의 노트북에서는 7~8B 또는 13B 모델이 현실적입니다.
-- 하나뿐인 최고의 모델은 없습니다. 오픈 웨이트 계열로는 Llama, Qwen, Mistral, Gemma, gpt-oss 등이 있습니다. 메모리에 맞는 크기를 골라 직접 작업으로 시험해 보십시오. [로컬 LLM 개요](/ko/local-llms/best-local-llms-2026)도 참고하십시오.
+- 하나뿐인 최고의 모델은 없습니다. 오픈 웨이트 계열로는 Llama, Qwen, Mistral, Gemma, gpt-oss 등이 있습니다. 메모리에 맞는 크기를 골라 직접 작업으로 시험해 보십시오. [로컬 LLM 개요](/ko/local-llms/best-local-llms)도 참고하십시오.
 - 네. 앱과 모델을 내려받은 뒤에는 인터넷 없이 내 컴퓨터에서 추론합니다. 웹 검색, 클라우드 모델, 업데이트에는 연결이 필요합니다.
 - 로컬 LLM의 최대 컨텍스트 윈도우는 얼마입니까?
 - 모델과 메모리에 따라 다릅니다. Llama 3.1은 최대 128K 토큰을 지원하지만 Ollama 기본값은 VRAM 24GiB 미만에서 4k, 24~48GiB에서 32k, 48GiB 이상에서 256k입니다. 현재 클라우드 주력 모델은 약 100만 토큰을 제공합니다.

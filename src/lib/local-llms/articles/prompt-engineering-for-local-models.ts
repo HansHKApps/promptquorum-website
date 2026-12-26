@@ -175,7 +175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "How Do You Get Reliable JSON From a Local Model?",
         "content": [
           "**Pass a JSON schema in Ollama’s `format` field instead of only asking for JSON in the prompt.** Ollama’s documentation says a schema in `format` constrains the response to that structure, and recommends also passing the schema as a string in the prompt to ground the model, plus a low temperature such as 0 for more deterministic output.",
-          "llama.cpp offers the same idea through `--json-schema` in llama-cli, and LM Studio lists structured output in its developer docs. Check that your model, version and endpoint support it. For retrieval pipelines that need structured extraction, see [local RAG](/local-llms/local-rag-2026).",
+          "llama.cpp offers the same idea through `--json-schema` in llama-cli, and LM Studio lists structured output in its developer docs. Check that your model, version and endpoint support it. For retrieval pipelines that need structured extraction, see [local RAG](/local-llms/local-rag).",
           "A schema fixes the shape of the answer, not the correctness of its values. Validate the content in your own code."
         ],
         "callouts": [
@@ -329,7 +329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Chain-of-Thought Prompting Explained](/prompt-engineering/chain-of-thought-prompting) -- Structured reasoning for better outputs.",
           "[Fine-Tuning Local LLMs With LoRA](/local-llms/fine-tuning-local-llms-lora) -- When to adapt models beyond prompt engineering.",
-          "[Local RAG 2026: Retrieval-Augmented Generation](/local-llms/local-rag-2026) -- Add document retrieval to your prompts.",
+          "[Local RAG 2026: Retrieval-Augmented Generation](/local-llms/local-rag) -- Add document retrieval to your prompts.",
           "[Local AI Agents With LangGraph & Ollama](/local-llms/local-ai-agents-langgraph-ollama) -- Agents use prompting internally for tool selection.",
           "[How to Install Ollama](/local-llms/how-to-install-ollama) -- Set up your local LLM environment.",
           "[Best Open-Source Local LLMs 2026](/local-llms/top-open-source-models-ollama) -- Choose a model for your prompting needs."
@@ -719,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Wie erhalten Sie zuverlässiges JSON von einem lokalen Modell?",
         "content": [
           "**Übergeben Sie ein JSON-Schema im `format`-Feld von Ollama, statt nur im Prompt um JSON zu bitten.** Laut Ollama-Dokumentation beschränkt ein Schema in `format` die Antwort auf diese Struktur; empfohlen wird außerdem, das Schema als String im Prompt mitzugeben, damit das Modell sich daran orientiert, sowie eine niedrige Temperatur wie 0 für deterministischere Ausgaben.",
-          "llama.cpp bietet dieselbe Idee über `--json-schema` in llama-cli, und LM Studio führt strukturierte Ausgabe in seiner Entwickler-Doku auf. Prüfen Sie, ob Ihr Modell, Ihre Version und Ihr Endpunkt dies unterstützen. Für Retrieval-Pipelines mit strukturierter Extraktion siehe [lokales RAG](/de/local-llms/local-rag-2026).",
+          "llama.cpp bietet dieselbe Idee über `--json-schema` in llama-cli, und LM Studio führt strukturierte Ausgabe in seiner Entwickler-Doku auf. Prüfen Sie, ob Ihr Modell, Ihre Version und Ihr Endpunkt dies unterstützen. Für Retrieval-Pipelines mit strukturierter Extraktion siehe [lokales RAG](/de/local-llms/local-rag).",
           "Ein Schema legt die Form der Antwort fest, nicht die Richtigkeit der Werte. Validieren Sie den Inhalt in Ihrem eigenen Code."
         ],
         "callouts": [
@@ -881,7 +881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Chain-of-Thought-Prompting erklärt](/de/prompt-engineering/chain-of-thought-prompting) -- Strukturiertes Schlussfolgern für bessere Ausgaben.",
           "[Lokale LLMs mit LoRA feintunen](/de/local-llms/fine-tuning-local-llms-lora) -- Wann Anpassung über Prompt Engineering hinausgeht.",
-          "[Lokales RAG 2026: Retrieval-Augmented Generation](/de/local-llms/local-rag-2026) -- Dokumentenabruf zu Ihren Prompts hinzufügen.",
+          "[Lokales RAG 2026: Retrieval-Augmented Generation](/de/local-llms/local-rag) -- Dokumentenabruf zu Ihren Prompts hinzufügen.",
           "[Lokale KI-Agenten mit LangGraph & Ollama](/de/local-llms/local-ai-agents-langgraph-ollama) -- Agenten nutzen Prompting intern zur Werkzeugwahl.",
           "[Ollama installieren](/de/local-llms/how-to-install-ollama) -- Ihre lokale LLM-Umgebung einrichten.",
           "[Beste Open-Source-LLMs für lokalen Einsatz 2026](/de/local-llms/top-open-source-models-ollama) -- Ein Modell für Ihre Prompting-Aufgaben wählen."
@@ -1287,7 +1287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Comment obtenir du JSON fiable d’un modèle local ?",
         "content": [
           "**Transmettez un schéma JSON dans le champ `format` d’Ollama plutôt que de demander seulement du JSON dans le prompt.** La documentation d’Ollama indique qu’un schéma dans `format` contraint la réponse à cette structure et recommande aussi de passer le schéma sous forme de chaîne dans le prompt pour guider le modèle, avec une température basse comme 0 pour une sortie plus déterministe.",
-          "llama.cpp propose la même idée via `--json-schema` dans llama-cli, et LM Studio mentionne la sortie structurée dans sa documentation développeur. Vérifiez que votre modèle, votre version et votre point d’accès la prennent en charge. Pour les pipelines de récupération qui extraient des données structurées, voir [RAG local](/fr/local-llms/local-rag-2026).",
+          "llama.cpp propose la même idée via `--json-schema` dans llama-cli, et LM Studio mentionne la sortie structurée dans sa documentation développeur. Vérifiez que votre modèle, votre version et votre point d’accès la prennent en charge. Pour les pipelines de récupération qui extraient des données structurées, voir [RAG local](/fr/local-llms/local-rag).",
           "Un schéma fixe la forme de la réponse, pas l’exactitude de ses valeurs. Validez le contenu dans votre propre code."
         ],
         "callouts": [
@@ -1452,7 +1452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Le prompting par chaîne de pensée expliqué](/fr/prompt-engineering/chain-of-thought-prompting) -- Raisonnement structuré pour de meilleures sorties.",
           "[Affiner des LLM locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora) -- Quand adapter un modèle au-delà du prompt engineering.",
-          "[RAG local 2026 : génération augmentée par récupération](/fr/local-llms/local-rag-2026) -- Ajouter la récupération de documents à vos prompts.",
+          "[RAG local 2026 : génération augmentée par récupération](/fr/local-llms/local-rag) -- Ajouter la récupération de documents à vos prompts.",
           "[Agents IA locaux avec LangGraph et Ollama](/fr/local-llms/local-ai-agents-langgraph-ollama) -- Les agents utilisent le prompting en interne pour choisir les outils.",
           "[Installer Ollama](/fr/local-llms/how-to-install-ollama) -- Configurer votre environnement LLM local.",
           "[Meilleurs LLM open source locaux 2026](/fr/local-llms/top-open-source-models-ollama) -- Choisir un modèle pour vos besoins de prompting."
@@ -1842,7 +1842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Cómo obtener JSON fiable de un modelo local?",
         "content": [
           "**Pasa un esquema JSON en el campo `format` de Ollama en lugar de pedir JSON solo en el prompt.** La documentación de Ollama dice que un esquema en `format` restringe la respuesta a esa estructura, y recomienda además pasar el esquema como cadena en el prompt para orientar al modelo, junto con una temperatura baja como 0 para una salida más determinista.",
-          "llama.cpp ofrece la misma idea con `--json-schema` en llama-cli, y LM Studio incluye la salida estructurada en su documentación para desarrolladores. Comprueba que tu modelo, versión y endpoint la admitan. Para pipelines de recuperación con extracción estructurada, consulta [RAG local](/es/local-llms/local-rag-2026).",
+          "llama.cpp ofrece la misma idea con `--json-schema` en llama-cli, y LM Studio incluye la salida estructurada en su documentación para desarrolladores. Comprueba que tu modelo, versión y endpoint la admitan. Para pipelines de recuperación con extracción estructurada, consulta [RAG local](/es/local-llms/local-rag).",
           "Un esquema fija la forma de la respuesta, no la corrección de sus valores. Valida el contenido en tu propio código."
         ],
         "callouts": [
@@ -1996,7 +1996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Cadena de pensamiento explicada](/es/prompt-engineering/chain-of-thought-prompting) -- Razonamiento estructurado para mejores salidas.",
           "[Fine-tuning de LLMs locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora) -- Cuándo adaptar modelos más allá del prompt engineering.",
-          "[RAG local 2026: generación aumentada por recuperación](/es/local-llms/local-rag-2026) -- Añade recuperación de documentos a tus prompts.",
+          "[RAG local 2026: generación aumentada por recuperación](/es/local-llms/local-rag) -- Añade recuperación de documentos a tus prompts.",
           "[Agentes de IA locales con LangGraph y Ollama](/es/local-llms/local-ai-agents-langgraph-ollama) -- Los agentes usan prompting internamente para elegir herramientas.",
           "[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- Configura tu entorno de LLM local.",
           "[Mejores LLMs open source locales 2026](/es/local-llms/top-open-source-models-ollama) -- Elige un modelo para tus necesidades de prompting."
@@ -2386,7 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Como obter JSON confiável de um modelo local?",
         "content": [
           "**Passe um esquema JSON no campo `format` do Ollama em vez de apenas pedir JSON no prompt.** A documentação do Ollama diz que um esquema em `format` restringe a resposta a essa estrutura e recomenda também passar o esquema como string no prompt para orientar o modelo, além de temperatura baixa, como 0, para saída mais determinística.",
-          "O llama.cpp oferece a mesma ideia com `--json-schema` no llama-cli, e o LM Studio lista saída estruturada em sua documentação para desenvolvedores. Verifique se seu modelo, versão e endpoint dão suporte. Para pipelines de recuperação com extração estruturada, veja [RAG local](/pt/local-llms/local-rag-2026).",
+          "O llama.cpp oferece a mesma ideia com `--json-schema` no llama-cli, e o LM Studio lista saída estruturada em sua documentação para desenvolvedores. Verifique se seu modelo, versão e endpoint dão suporte. Para pipelines de recuperação com extração estruturada, veja [RAG local](/pt/local-llms/local-rag).",
           "Um esquema fixa o formato da resposta, não a correção dos valores. Valide o conteúdo no seu próprio código."
         ],
         "callouts": [
@@ -2540,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Cadeia de raciocínio explicada](/pt/prompt-engineering/chain-of-thought-prompting) -- Raciocínio estruturado para saídas melhores.",
           "[Fine-tuning de LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) -- Quando adaptar modelos além do prompt engineering.",
-          "[RAG local 2026: geração aumentada por recuperação](/pt/local-llms/local-rag-2026) -- Adicione recuperação de documentos aos seus prompts.",
+          "[RAG local 2026: geração aumentada por recuperação](/pt/local-llms/local-rag) -- Adicione recuperação de documentos aos seus prompts.",
           "[Agentes de IA locais com LangGraph e Ollama](/pt/local-llms/local-ai-agents-langgraph-ollama) -- Agentes usam prompting internamente para escolher ferramentas.",
           "[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Configure seu ambiente de LLM local.",
           "[Melhores LLMs open source locais 2026](/pt/local-llms/top-open-source-models-ollama) -- Escolha um modelo para suas necessidades de prompting."
@@ -2930,7 +2930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "كيف تحصل على JSON موثوق من نموذج محلي؟",
         "content": [
           "**مرّر مخطط JSON في حقل `format` في Ollama بدلًا من طلب JSON في الأمر فقط.** تذكر وثائق Ollama أن المخطط في `format` يقيّد الإجابة بتلك البنية، وتوصي بتمرير المخطط أيضًا كنص في الأمر لتوجيه النموذج، مع درجة حرارة منخفضة مثل 0 لمخرجات أكثر حتمية.",
-          "يوفّر llama.cpp الفكرة نفسها عبر `--json-schema` في llama-cli، ويذكر LM Studio المخرجات المنظّمة في وثائق المطورين. تحقق من أن نموذجك وإصدارك ونقطة النهاية تدعمها. لخطوط الاسترجاع التي تحتاج استخراجًا منظّمًا راجع [RAG المحلي](/ar/local-llms/local-rag-2026).",
+          "يوفّر llama.cpp الفكرة نفسها عبر `--json-schema` في llama-cli، ويذكر LM Studio المخرجات المنظّمة في وثائق المطورين. تحقق من أن نموذجك وإصدارك ونقطة النهاية تدعمها. لخطوط الاسترجاع التي تحتاج استخراجًا منظّمًا راجع [RAG المحلي](/ar/local-llms/local-rag).",
           "المخطط يثبّت شكل الإجابة لا صحة قيمها. تحقق من المحتوى في شيفرتك أنت."
         ],
         "callouts": [
@@ -3084,7 +3084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[شرح أوامر سلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting) -- استدلال منظّم لمخرجات أفضل.",
           "[ضبط نماذج LLM المحلية بـ LoRA](/ar/local-llms/fine-tuning-local-llms-lora) -- متى تتجاوز تكييف النماذج هندسة الأوامر.",
-          "[RAG المحلي 2026: التوليد المعزز بالاسترجاع](/ar/local-llms/local-rag-2026) -- أضف استرجاع المستندات إلى أوامرك.",
+          "[RAG المحلي 2026: التوليد المعزز بالاسترجاع](/ar/local-llms/local-rag) -- أضف استرجاع المستندات إلى أوامرك.",
           "[وكلاء الذكاء الاصطناعي المحليون مع LangGraph وOllama](/ar/local-llms/local-ai-agents-langgraph-ollama) -- يستخدم الوكلاء كتابة الأوامر داخليًا لاختيار الأدوات.",
           "[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- أعدّ بيئة LLM المحلية لديك.",
           "[أفضل نماذج LLM مفتوحة المصدر محليًا 2026](/ar/local-llms/top-open-source-models-ollama) -- اختر نموذجًا يناسب احتياجاتك."
@@ -3474,7 +3474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ローカルモデルから信頼できるJSONを得るには？",
         "content": [
           "**プロンプトでJSONを頼むだけでなく、OllamaのformatフィールドにJSONスキーマを渡します。** Ollamaのドキュメントによれば、`format`のスキーマは応答をその構造に制約します。また、モデルを導くためスキーマを文字列としてプロンプトにも含めること、より決定的な出力のためtemperatureを0程度に下げることが推奨されています。",
-          "llama.cppはllama-cliの`--json-schema`で同様のことができ、LM Studioも開発者ドキュメントで構造化出力を扱っています。お使いのモデル、バージョン、エンドポイントが対応しているか確認してください。構造化抽出が必要な検索パイプラインは[ローカルRAG](/ja/local-llms/local-rag-2026)を参照してください。",
+          "llama.cppはllama-cliの`--json-schema`で同様のことができ、LM Studioも開発者ドキュメントで構造化出力を扱っています。お使いのモデル、バージョン、エンドポイントが対応しているか確認してください。構造化抽出が必要な検索パイプラインは[ローカルRAG](/ja/local-llms/local-rag)を参照してください。",
           "スキーマが保証するのは応答の形であり、値の正しさではありません。内容は自分のコードで検証してください。"
         ],
         "callouts": [
@@ -3637,7 +3637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Chain-of-Thoughtプロンプティング解説](/ja/prompt-engineering/chain-of-thought-prompting) -- より良い出力のための構造化された推論。",
           "[LoRAでローカルLLMをファインチューニング](/ja/local-llms/fine-tuning-local-llms-lora) -- プロンプト設計を超えてモデルを適応させる場面。",
-          "[ローカルRAG 2026：検索拡張生成](/ja/local-llms/local-rag-2026) -- プロンプトに文書検索を加える。",
+          "[ローカルRAG 2026：検索拡張生成](/ja/local-llms/local-rag) -- プロンプトに文書検索を加える。",
           "[LangGraphとOllamaによるローカルAIエージェント](/ja/local-llms/local-ai-agents-langgraph-ollama) -- エージェントは内部でプロンプトを使ってツールを選ぶ。",
           "[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) -- ローカルLLM環境を整える。",
           "[ローカル向けオープンソースLLM 2026](/ja/local-llms/top-open-source-models-ollama) -- 用途に合うモデルを選ぶ。"
@@ -4027,7 +4027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "如何从本地模型获得可靠的JSON？",
         "content": [
           "**在Ollama的`format`字段传入JSON schema，而不是只在提示词里要求输出JSON。** Ollama文档指出，`format`中的schema会把响应约束到该结构；并建议同时把schema作为字符串放进提示词来引导模型，再配合0之类的低温度获得更确定的输出。",
-          "llama.cpp在llama-cli中通过`--json-schema`提供同样的能力，LM Studio的开发者文档也列有结构化输出。请确认你的模型、版本和端点支持它。需要结构化抽取的检索流程见[本地RAG](/zh/local-llms/local-rag-2026)。",
+          "llama.cpp在llama-cli中通过`--json-schema`提供同样的能力，LM Studio的开发者文档也列有结构化输出。请确认你的模型、版本和端点支持它。需要结构化抽取的检索流程见[本地RAG](/zh/local-llms/local-rag)。",
           "schema保证的是回答的形状，而不是取值是否正确。请在自己的代码中校验内容。"
         ],
         "callouts": [
@@ -4191,7 +4191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[思维链提示词详解](/zh/prompt-engineering/chain-of-thought-prompting) -- 用结构化推理获得更好的输出。",
           "[用LoRA微调本地LLM](/zh/local-llms/fine-tuning-local-llms-lora) -- 何时需要在提示词工程之外调整模型。",
-          "[本地RAG 2026：检索增强生成](/zh/local-llms/local-rag-2026) -- 为提示词加入文档检索。",
+          "[本地RAG 2026：检索增强生成](/zh/local-llms/local-rag) -- 为提示词加入文档检索。",
           "[使用LangGraph和Ollama的本地AI智能体](/zh/local-llms/local-ai-agents-langgraph-ollama) -- 智能体在内部用提示词选择工具。",
           "[如何安装Ollama](/zh/local-llms/how-to-install-ollama) -- 搭建本地LLM环境。",
           "[2026本地开源LLM推荐](/zh/local-llms/top-open-source-models-ollama) -- 为你的提示词需求选择模型。"
@@ -4581,7 +4581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "로컬 모델에서 신뢰할 수 있는 JSON을 얻으려면?",
         "content": [
           "**프롬프트에서 JSON만 요청하지 말고 Ollama의 `format` 필드에 JSON 스키마를 전달하세요.** Ollama 문서에 따르면 `format`의 스키마는 응답을 그 구조로 제한합니다. 또한 모델을 안내하도록 스키마를 문자열로 프롬프트에도 넣고, 더 결정적인 출력을 위해 0 같은 낮은 temperature를 쓰라고 권장합니다.",
-          "llama.cpp는 llama-cli의 `--json-schema`로 같은 기능을 제공하고, LM Studio도 개발자 문서에 구조화된 출력을 다룹니다. 사용하는 모델, 버전, 엔드포인트가 지원하는지 확인하세요. 구조화된 추출이 필요한 검색 파이프라인은 [로컬 RAG](/ko/local-llms/local-rag-2026)를 참고하세요.",
+          "llama.cpp는 llama-cli의 `--json-schema`로 같은 기능을 제공하고, LM Studio도 개발자 문서에 구조화된 출력을 다룹니다. 사용하는 모델, 버전, 엔드포인트가 지원하는지 확인하세요. 구조화된 추출이 필요한 검색 파이프라인은 [로컬 RAG](/ko/local-llms/local-rag)를 참고하세요.",
           "스키마는 응답의 형태를 고정할 뿐 값의 정확성을 보장하지 않습니다. 내용은 자신의 코드에서 검증하세요."
         ],
         "callouts": [
@@ -4735,7 +4735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Chain-of-Thought 프롬프팅 설명](/ko/prompt-engineering/chain-of-thought-prompting) -- 더 나은 출력을 위한 구조화된 추론.",
           "[LoRA로 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora) -- 프롬프트 엔지니어링을 넘어 모델을 조정할 때.",
-          "[로컬 RAG 2026: 검색 증강 생성](/ko/local-llms/local-rag-2026) -- 프롬프트에 문서 검색을 더하기.",
+          "[로컬 RAG 2026: 검색 증강 생성](/ko/local-llms/local-rag) -- 프롬프트에 문서 검색을 더하기.",
           "[LangGraph와 Ollama로 만드는 로컬 AI 에이전트](/ko/local-llms/local-ai-agents-langgraph-ollama) -- 에이전트는 내부적으로 프롬프트로 도구를 고릅니다.",
           "[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- 로컬 LLM 환경 준비하기.",
           "[2026 로컬 오픈소스 LLM 추천](/ko/local-llms/top-open-source-models-ollama) -- 프롬프트 용도에 맞는 모델 고르기."

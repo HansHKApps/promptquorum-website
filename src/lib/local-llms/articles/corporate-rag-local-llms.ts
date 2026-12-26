@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Related Reading',
           items: [
-            '[Local RAG 2026](/local-llms/local-rag-2026) -- Complete RAG implementation guide.',
+            '[Local RAG 2026](/local-llms/local-rag) -- Complete RAG implementation guide.',
             '[Scaling Local LLMs Enterprise](/local-llms/scaling-local-llms-enterprise) -- Multi-user infrastructure.',
             '[Why Enterprises Use Local LLMs](/local-llms/why-enterprises-use-local-llms) -- Business case.',
             '[Enterprise Compliance Local LLMs](/local-llms/enterprise-compliance-local-llms) -- Compliance for document handling.',
@@ -428,7 +428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Lecturas relacionadas',
           items: [
-            '[RAG local 2026](/es/local-llms/local-rag-2026) -- Guía completa de implementación de RAG.',
+            '[RAG local 2026](/es/local-llms/local-rag) -- Guía completa de implementación de RAG.',
             '[Escalado de LLMs locales en empresas](/es/local-llms/scaling-local-llms-enterprise) -- Infraestructura multiusuario.',
             '[Por qué las empresas usan LLMs locales](/es/local-llms/why-enterprises-use-local-llms) -- Caso de negocio.',
             '[Cumplimiento empresarial con LLMs locales](/es/local-llms/enterprise-compliance-local-llms) -- Cumplimiento en la gestión de documentos.',
@@ -649,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'قراءات ذات صلة',
           items: [
-            '[RAG محلي 2026](/ar/local-llms/local-rag-2026) -- دليل تنفيذ RAG كامل.',
+            '[RAG محلي 2026](/ar/local-llms/local-rag) -- دليل تنفيذ RAG كامل.',
             '[توسيع نماذج LLM المحلية في المؤسسات](/ar/local-llms/scaling-local-llms-enterprise) -- بنية تحتية متعددة المستخدمين.',
             '[لماذا تستخدم المؤسسات نماذج LLM المحلية](/ar/local-llms/why-enterprises-use-local-llms) -- الجدوى التجارية.',
             '[الامتثال المؤسسي بنماذج LLM المحلية](/ar/local-llms/enterprise-compliance-local-llms) -- الامتثال في إدارة المستندات.',
@@ -871,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Leituras relacionadas',
           items: [
-            '[RAG local 2026](/pt/local-llms/local-rag-2026) -- Guia completo de implementação de RAG.',
+            '[RAG local 2026](/pt/local-llms/local-rag) -- Guia completo de implementação de RAG.',
             '[Escalando LLMs locais em empresas](/pt/local-llms/scaling-local-llms-enterprise) -- Infraestrutura multiusuário.',
             '[Por que empresas usam LLMs locais](/pt/local-llms/why-enterprises-use-local-llms) -- Caso de negócio.',
             '[Conformidade empresarial com LLMs locais](/pt/local-llms/enterprise-compliance-local-llms) -- Conformidade no gerenciamento de documentos.',
@@ -1102,7 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Weiterführende Ressourcen',
           items: [
-            '[Lokales RAG 2026](/de/local-llms/local-rag-2026) -- Vollständiger RAG-Implementierungsleitfaden.',
+            '[Lokales RAG 2026](/de/local-llms/local-rag) -- Vollständiger RAG-Implementierungsleitfaden.',
             '[Skalierung lokaler LLMs Enterprise](/de/local-llms/scaling-local-llms-enterprise) -- Multi-Nutzer-Infrastruktur.',
             '[Warum Unternehmen lokale LLMs verwenden](/de/local-llms/why-enterprises-use-local-llms) -- Geschäftsfall.',
             '[Enterprise-Compliance lokale LLMs](/de/local-llms/enterprise-compliance-local-llms) -- Compliance für Dokumentverarbeitung.',
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Lectures connexes',
           items: [
-            '[RAG local 2026](/fr/local-llms/local-rag-2026) -- Guide complet implémentation RAG.',
+            '[RAG local 2026](/fr/local-llms/local-rag) -- Guide complet implémentation RAG.',
             '[Mise à l\'échelle LLMs locaux entreprise](/fr/local-llms/scaling-local-llms-enterprise) -- Infrastructure multi-utilisateurs.',
             '[Pourquoi entreprises utilisent LLMs locaux](/fr/local-llms/why-enterprises-use-local-llms) -- Cas commercial.',
             '[Conformité entreprise LLMs locaux](/fr/local-llms/enterprise-compliance-local-llms) -- Conformité traitement documentaire.',
@@ -1546,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: '関連資料',
           items: [
-            '[ローカルRAG2026](/ja/local-llms/local-rag-2026) -- 完全なRAG実装ガイド。',
+            '[ローカルRAG2026](/ja/local-llms/local-rag) -- 完全なRAG実装ガイド。',
             '[ローカルLLMスケーリングエンタープライズ](/ja/local-llms/scaling-local-llms-enterprise) -- マルチユーザーインフラストラクチャ。',
             '[企業がローカルLLMを使用する理由](/ja/local-llms/why-enterprises-use-local-llms) -- ビジネスケース。',
             '[エンタープライズコンプライアンスローカルLLM](/ja/local-llms/enterprise-compliance-local-llms) -- ドキュメント処理のコンプライアンス。',
@@ -1768,7 +1768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: '相关阅读',
           items: [
-            '[本地RAG 2026](/zh/local-llms/local-rag-2026) -- 完整RAG实现指南。',
+            '[本地RAG 2026](/zh/local-llms/local-rag) -- 完整RAG实现指南。',
             '[扩展本地LLM企业](/zh/local-llms/scaling-local-llms-enterprise) -- 多用户基础设施。',
             '[企业为什么使用本地LLM](/zh/local-llms/why-enterprises-use-local-llms) -- 业务案例。',
             '[企业合规本地LLM](/zh/local-llms/enterprise-compliance-local-llms) -- 文档处理合规性。',
@@ -1989,7 +1989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: '관련 자료',
           items: [
-            '[로컬 RAG 2026](/ko/local-llms/local-rag-2026) -- 완전한 RAG 구현 가이드.',
+            '[로컬 RAG 2026](/ko/local-llms/local-rag) -- 완전한 RAG 구현 가이드.',
             '[로컬 LLM 엔터프라이즈 확장](/ko/local-llms/scaling-local-llms-enterprise) -- 다중 사용자 인프라.',
             '[기업이 로컬 LLM을 사용하는 이유](/ko/local-llms/why-enterprises-use-local-llms) -- 비즈니스 사례.',
             '[엔터프라이즈 컴플라이언스 로컬 LLM](/ko/local-llms/enterprise-compliance-local-llms) -- 문서 처리를 위한 컴플라이언스.',

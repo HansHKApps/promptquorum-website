@@ -62,7 +62,7 @@
 - Where can I download a local AI app for free?
 - From the official sites: gpt4all.io, jan.ai, atomic.chat, msty.ai, anythingllm.com and lmstudio.ai. All six have a free version. The app is only part of the download: a starter model adds about 1–3 GB, and a graphics card is not required.
 - Is there local AI for Android and iPhone?
-- Yes. Atomic Chat runs models on both iPhone and Android, and AnythingLLM Mobile runs them on Android. Use small models (about 1B–3B) on a phone. See our guides for [iPhone](/power-local-llm/best-local-llm-apps-iphone-2026) and [Android](/power-local-llm/best-local-llm-apps-android-2026).
+- Yes. Atomic Chat runs models on both iPhone and Android, and AnythingLLM Mobile runs them on Android. Use small models (about 1B–3B) on a phone. See our guides for [iPhone](/power-local-llm/best-local-llm-apps-iphone) and [Android](/power-local-llm/best-local-llm-apps-android).
 - Atomic Chat or LM Studio: which should a beginner choose?
 - Choose Atomic Chat if you want open source and matching iPhone and Android apps. Choose LM Studio if you want a detailed in-app model search and MLX support on an Apple Silicon Mac. LM Studio is closed source; both are free.
 - Best for absolute beginners. Runs on a 5-year-old 8 GB RAM laptop with no GPU. MIT-licensed open source. Telemetry off by default. Caveat: no update since 27 May 2025.
@@ -133,7 +133,7 @@
 - Wo kann ich eine lokale KI-App kostenlos herunterladen?
 - Auf den offiziellen Seiten gpt4all.io, jan.ai, atomic.chat, msty.ai, anythingllm.com und lmstudio.ai. Alle sechs haben eine kostenlose Version. Dazu kommt ein Startmodell mit etwa 1–3 GB; eine Grafikkarte ist nicht nötig.
 - Gibt es eine Offline-KI-App für Android und iPhone?
-- Ja. Atomic Chat führt Modelle auf iPhone und Android aus, AnythingLLM Mobile auf Android. Nutzen Sie am Telefon kleine Modelle (etwa 1B–3B). Siehe unsere Übersichten für [iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026) und [Android](/de/power-local-llm/best-local-llm-apps-android-2026).
+- Ja. Atomic Chat führt Modelle auf iPhone und Android aus, AnythingLLM Mobile auf Android. Nutzen Sie am Telefon kleine Modelle (etwa 1B–3B). Siehe unsere Übersichten für [iPhone](/de/power-local-llm/best-local-llm-apps-iphone) und [Android](/de/power-local-llm/best-local-llm-apps-android).
 - Atomic Chat oder LM Studio: Was sollten Einsteiger wählen?
 - Atomic Chat, wenn Sie Open Source und passende iPhone- und Android-Apps wollen. LM Studio, wenn Sie eine ausführliche Modellsuche und MLX auf einem Mac mit Apple Silicon wollen. LM Studio ist proprietär; beide sind kostenlos.
 - Für absolute Anfänger. Läuft auf einem 5 Jahre alten Laptop mit 8 GB RAM ohne GPU. Open Source (MIT). Telemetrie standardmäßig aus. Einschränkung: seit 27. Mai 2025 kein Update.
@@ -202,7 +202,7 @@
 - Où télécharger gratuitement une app d\'IA locale ?
 - Sur les sites officiels : gpt4all.io, jan.ai, atomic.chat, msty.ai, anythingllm.com, lmstudio.ai. Les six ont une version gratuite. Ajoutez un modèle de départ d\'environ 1–3 Go ; une carte graphique n\'est pas nécessaire.
 - Existe-t-il une IA locale pour Android et iPhone ?
-- Oui. Atomic Chat exécute des modèles sur iPhone et Android, AnythingLLM Mobile sur Android. Sur téléphone, prenez de petits modèles (environ 1B–3B). Voir nos guides [iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) et [Android](/fr/power-local-llm/best-local-llm-apps-android-2026).
+- Oui. Atomic Chat exécute des modèles sur iPhone et Android, AnythingLLM Mobile sur Android. Sur téléphone, prenez de petits modèles (environ 1B–3B). Voir nos guides [iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) et [Android](/fr/power-local-llm/best-local-llm-apps-android).
 - Atomic Chat ou LM Studio : lequel pour débuter ?
 - Atomic Chat si vous voulez l\'open source et des apps iPhone et Android assorties. LM Studio si vous voulez une recherche de modèles détaillée et MLX sur un Mac Apple Silicon. LM Studio est propriétaire ; les deux sont gratuites.
 - Pour les débutants absolus. Fonctionne sur un portable de 5 ans avec 8 Go de RAM sans GPU. Open source (MIT). Télémétrie désactivée par défaut. Réserve : aucune mise à jour depuis le 27 mai 2025.
@@ -269,7 +269,7 @@
 - ローカルAIアプリはどこから無料でダウンロードできますか？
 - 公式サイト（gpt4all.io, jan.ai, atomic.chat, msty.ai, anythingllm.com, lmstudio.ai）です。6つとも無料版があります。別途1〜3GB程度の初期モデルが必要です。グラフィックボードは不要です。
 - AndroidやiPhoneで使えるローカルAIはありますか？
-- あります。Atomic ChatはiPhoneとAndroid、AnythingLLM MobileはAndroidでモデルを動かします。スマホでは小型モデル（1B〜3B程度）を使いましょう。[iPhone](/ja/power-local-llm/best-local-llm-apps-iphone-2026)と[Android](/ja/power-local-llm/best-local-llm-apps-android-2026)の解説もご覧ください。
+- あります。Atomic ChatはiPhoneとAndroid、AnythingLLM MobileはAndroidでモデルを動かします。スマホでは小型モデル（1B〜3B程度）を使いましょう。[iPhone](/ja/power-local-llm/best-local-llm-apps-iphone)と[Android](/ja/power-local-llm/best-local-llm-apps-android)の解説もご覧ください。
 - Atomic ChatとLM Studio、初心者はどちら？
 - オープンソースとiPhone・Android両対応を重視するならAtomic Chat、詳しいモデル検索とApple Silicon MacでのMLXが欲しいならLM Studioです。LM Studioはプロプライエタリで、どちらも無料です。
 - 完全な初心者向け。GPUなしの5年前の8GBノートPCで動作。MITのオープンソース。テレメトリーは既定でオフ。ただし2025年5月27日以降更新なし。
@@ -335,7 +335,7 @@
 - 并非自动如此。本地应用不会让对话经过服务商的在线过滤，但模型保留训练形成的行为，仍可能拒绝请求。模型许可条款和法律依然适用。
 - 请到官网：gpt4all.io, jan.ai, atomic.chat, msty.ai, anythingllm.com, lmstudio.ai。六款都有免费版。另需下载约1–3GB的入门模型；不需要独立显卡。
 - 有适用于Android和iPhone的本地AI吗？
-- 有。Atomic Chat可在iPhone和Android上运行模型，AnythingLLM Mobile支持Android。手机上请用小模型（约1B–3B）。参见我们的[iPhone](/zh/power-local-llm/best-local-llm-apps-iphone-2026)和[Android](/zh/power-local-llm/best-local-llm-apps-android-2026)指南。
+- 有。Atomic Chat可在iPhone和Android上运行模型，AnythingLLM Mobile支持Android。手机上请用小模型（约1B–3B）。参见我们的[iPhone](/zh/power-local-llm/best-local-llm-apps-iphone)和[Android](/zh/power-local-llm/best-local-llm-apps-android)指南。
 - 新手选Atomic Chat还是LM Studio？
 - 想要开源和iPhone、Android都有的应用，选Atomic Chat。想要详细的模型搜索和Apple Silicon Mac上的MLX支持，选LM Studio。LM Studio为专有软件，两者都免费。
 - 适合完全的新手。可在5年前无独显的8GB笔记本上运行。MIT开源。遥测默认关闭。但自2025年5月27日起未再更新。
@@ -403,7 +403,7 @@
 - ¿Dónde descargar gratis una IA local?
 - En los sitios oficiales: gpt4all.io, jan.ai, atomic.chat, msty.ai, anythingllm.com, lmstudio.ai. Las seis apps tienen versión gratuita. A la app hay que sumar un modelo inicial de 1–3 GB aproximadamente; no hace falta tarjeta gráfica.
 - ¿Hay IA local para Android y iPhone?
-- Sí. Atomic Chat ejecuta modelos en iPhone y Android, y AnythingLLM Mobile en Android. En el móvil usa modelos pequeños (1B–3B aproximadamente). Consulta nuestras guías de [iPhone](/es/power-local-llm/best-local-llm-apps-iphone-2026) y [Android](/es/power-local-llm/best-local-llm-apps-android-2026).
+- Sí. Atomic Chat ejecuta modelos en iPhone y Android, y AnythingLLM Mobile en Android. En el móvil usa modelos pequeños (1B–3B aproximadamente). Consulta nuestras guías de [iPhone](/es/power-local-llm/best-local-llm-apps-iphone) y [Android](/es/power-local-llm/best-local-llm-apps-android).
 - ¿Atomic Chat o LM Studio para empezar?
 - Atomic Chat si quieres código abierto y apps equivalentes en iPhone y Android. LM Studio si quieres un buscador de modelos detallado y MLX en un Mac con Apple Silicon. LM Studio es propietaria; ambas son gratuitas.
 - Para principiantes absolutos. Funciona en un portátil de 5 años con 8 GB de RAM sin GPU. Código abierto (MIT). Telemetría desactivada por defecto. Salvedad: sin actualizaciones desde el 27 de mayo de 2025.
@@ -471,7 +471,7 @@
 - Onde baixar uma IA local de graça?
 - Nos sites oficiais: gpt4all.io, jan.ai, atomic.chat, msty.ai, anythingllm.com, lmstudio.ai. Os seis apps têm versão gratuita. Some um modelo inicial de cerca de 1–3 GB; não é preciso placa de vídeo.
 - Existe IA local para Android e iPhone?
-- Sim. O Atomic Chat roda modelos em iPhone e Android, e o AnythingLLM Mobile no Android. No celular use modelos pequenos (cerca de 1B–3B). Veja nossos guias de [iPhone](/pt/power-local-llm/best-local-llm-apps-iphone-2026) e [Android](/pt/power-local-llm/best-local-llm-apps-android-2026).
+- Sim. O Atomic Chat roda modelos em iPhone e Android, e o AnythingLLM Mobile no Android. No celular use modelos pequenos (cerca de 1B–3B). Veja nossos guias de [iPhone](/pt/power-local-llm/best-local-llm-apps-iphone) e [Android](/pt/power-local-llm/best-local-llm-apps-android).
 - Atomic Chat ou LM Studio para começar?
 - Atomic Chat se você quer código aberto e apps equivalentes para iPhone e Android. LM Studio se quer uma busca de modelos detalhada e MLX em um Mac com Apple Silicon. O LM Studio é proprietário; ambos são gratuitos.
 - Para iniciantes absolutos. Roda em um notebook de 5 anos com 8 GB de RAM sem GPU. Código aberto (MIT). Telemetria desativada por padrão. Ressalva: sem atualizações desde 27 de maio de 2025.
@@ -539,7 +539,7 @@
 - من أين أنزّل تطبيق ذكاء اصطناعي محلي مجانًا؟
 - من المواقع الرسمية: gpt4all.io, jan.ai, atomic.chat, msty.ai, anythingllm.com, lmstudio.ai. للتطبيقات الستة نسخة مجانية. ويضاف إليها نموذج أولي بحجم 1–3 GB تقريبًا، ولا تلزم بطاقة رسوميات.
 - هل يوجد ذكاء اصطناعي محلي لـ Android وiPhone؟
-- نعم. يشغّل Atomic Chat النماذج على iPhone وAndroid، وAnythingLLM Mobile على Android. استخدم على الهاتف نماذج صغيرة (نحو 1B–3B). راجع دليلي [iPhone](/ar/power-local-llm/best-local-llm-apps-iphone-2026) و[Android](/ar/power-local-llm/best-local-llm-apps-android-2026).
+- نعم. يشغّل Atomic Chat النماذج على iPhone وAndroid، وAnythingLLM Mobile على Android. استخدم على الهاتف نماذج صغيرة (نحو 1B–3B). راجع دليلي [iPhone](/ar/power-local-llm/best-local-llm-apps-iphone) و[Android](/ar/power-local-llm/best-local-llm-apps-android).
 - Atomic Chat أم LM Studio للمبتدئ؟
 - اختر Atomic Chat إن أردت مفتوح المصدر وتطبيقين لـ iPhone وAndroid، واختر LM Studio إن أردت بحثًا مفصلًا عن النماذج ودعم MLX على Mac بمعالج Apple Silicon. LM Studio احتكاري، وكلاهما مجاني.
 - للمبتدئين تمامًا. يعمل على حاسوب عمره خمس سنوات بذاكرة 8 GB دون GPU. مفتوح المصدر (MIT). القياس عن بُعد معطّل افتراضيًا. تنبيه: لا تحديث منذ 27 مايو 2025.
@@ -606,7 +606,7 @@
 - 로컬 AI 앱은 어디에서 무료로 내려받습니까?
 - 공식 사이트(gpt4all.io, jan.ai, atomic.chat, msty.ai, anythingllm.com, lmstudio.ai)에서 받으십시오. 여섯 앱 모두 무료 버전이 있습니다. 별도로 약 1~3GB의 시작 모델이 필요하며 그래픽 카드는 필수가 아닙니다.
 - Android와 iPhone용 로컬 AI가 있습니까?
-- 있습니다. Atomic Chat은 iPhone과 Android에서, AnythingLLM Mobile은 Android에서 모델을 실행합니다. 휴대폰에서는 작은 모델(약 1B~3B)을 사용하십시오. [iPhone](/ko/power-local-llm/best-local-llm-apps-iphone-2026) 및 [Android](/ko/power-local-llm/best-local-llm-apps-android-2026) 안내를 참고하십시오.
+- 있습니다. Atomic Chat은 iPhone과 Android에서, AnythingLLM Mobile은 Android에서 모델을 실행합니다. 휴대폰에서는 작은 모델(약 1B~3B)을 사용하십시오. [iPhone](/ko/power-local-llm/best-local-llm-apps-iphone) 및 [Android](/ko/power-local-llm/best-local-llm-apps-android) 안내를 참고하십시오.
 - 초보자는 Atomic Chat과 LM Studio 중 무엇을 골라야 합니까?
 - 오픈 소스와 iPhone·Android 앱이 모두 필요하면 Atomic Chat, 상세한 모델 검색과 Apple Silicon Mac의 MLX 지원이 필요하면 LM Studio입니다. LM Studio는 독점 소프트웨어이며 둘 다 무료입니다.
 - 완전 초보자용. GPU 없는 5년 된 8GB 노트북에서 실행. MIT 오픈 소스. 원격 측정 기본 꺼짐. 단, 2025년 5월 27일 이후 업데이트 없음.

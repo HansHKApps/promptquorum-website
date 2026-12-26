@@ -99,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Quick Facts',
           items: ['**RTX 4090 rated power:** 450 W (card alone)', '**NVIDIA required system power for RTX 4090:** 850 W; 1000 W leaves more headroom', '**Around the clock at 450 W and $0.12/kWh:** about $39/month (card alone)', '**M5 Max Mac Studio, Apple’s figures:** 7 W idle, 200 W maximum, whole system', '**Rated maximums compared:** 450 W (card alone) vs 200 W (whole Mac), about 2.25×; this is not energy per token', '**Temperature:** check the limit your own card reports'],
           callouts: [
-            { type: 'tip', text: 'Apple’s published figures do not show a 10× efficiency gap. Efficiency means energy per generated token, which also depends on speed, and we have not measured it. See [Apple MLX vs NVIDIA CUDA](/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026).' },
+            { type: 'tip', text: 'Apple’s published figures do not show a 10× efficiency gap. Efficiency means energy per generated token, which also depends on speed, and we have not measured it. See [Apple MLX vs NVIDIA CUDA](/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm).' },
           ],
         },
         commonMistakes: {
@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[LLM Quantization Explained](/local-llms/llm-quantization-explained) — Reduce VRAM and power via quantization.',
             '[Mac vs Windows vs Linux for Local LLMs](/local-llms/mac-vs-windows-vs-linux-local-llm) — OS power consumption and efficiency comparison.',
             '[Mac Mini as Local AI Server](/local-llms/mac-mini-m5-local-ai-server) — setting up an always-on local LLM server on a Mac mini.',
-            '[M5 Pro vs M5 Max for Local LLMs: Specs and Speed Estimates](/local-llms/m5-pro-max-llm-benchmarks-2026) — estimated (not measured) tok/s by model size, calculated from memory bandwidth and model file size',
+            '[M5 Pro vs M5 Max for Local LLMs: Specs and Speed Estimates](/local-llms/m5-pro-max-llm-benchmarks) — estimated (not measured) tok/s by model size, calculated from memory bandwidth and model file size',
             '[Whisper on Apple Silicon](/local-llms/apple-silicon-whisper-metal-benchmark) — local speech-to-text on Mac.',
           ],
         },
@@ -361,7 +361,7 @@ schema: {
           title: 'Datos rápidos',
           items: ['**Potencia nominal de la RTX 4090:** 450 W (solo tarjeta)', '**Potencia de sistema que indica NVIDIA para la RTX 4090:** 850 W; 1000 W dejan más margen', '**450 W en continuo a $0.12/kWh:** unos $39/mes (solo tarjeta)', '**Mac Studio M5 Max según Apple:** 7 W en reposo, 200 W máx., sistema completo', '**Cifras publicadas comparadas:** 450 W (solo tarjeta) frente a 200 W (Mac completo), unas 2,25 veces; no es energía por token', '**Temperatura:** consulta el límite que informa tu tarjeta'],
           callouts: [
-            { type: 'tip', text: 'Las cifras publicadas por Apple no muestran una diferencia de eficiencia de 10×. La eficiencia es la energía por token generado, que también depende de la velocidad, y no la hemos medido. Consulta [Apple MLX vs NVIDIA CUDA](/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026).' },
+            { type: 'tip', text: 'Las cifras publicadas por Apple no muestran una diferencia de eficiencia de 10×. La eficiencia es la energía por token generado, que también depende de la velocidad, y no la hemos medido. Consulta [Apple MLX vs NVIDIA CUDA](/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm).' },
           ],
         },
         commonMistakes: {
@@ -431,7 +431,7 @@ schema: {
             '[Cuantización LLM explicada](/es/local-llms/llm-quantization-explained) — Reduce VRAM y potencia mediante cuantización.',
             '[Mac vs Windows vs Linux para LLMs locales](/es/local-llms/mac-vs-windows-vs-linux-local-llm) — Comparación de consumo energético y eficiencia por sistema operativo.',
             '[Mac Mini como servidor de IA local](/es/local-llms/mac-mini-m5-local-ai-server) — cómo montar un servidor LLM local siempre activo en un Mac mini.',
-            '[M5 Pro vs M5 Max para LLM locales: especificaciones y velocidades estimadas](/es/local-llms/m5-pro-max-llm-benchmarks-2026) — tok/s estimados (no medidos) por tamaño de modelo, calculados a partir del ancho de banda y el tamaño del archivo',
+            '[M5 Pro vs M5 Max para LLM locales: especificaciones y velocidades estimadas](/es/local-llms/m5-pro-max-llm-benchmarks) — tok/s estimados (no medidos) por tamaño de modelo, calculados a partir del ancho de banda y el tamaño del archivo',
             '[Whisper en Apple Silicon](/es/local-llms/apple-silicon-whisper-metal-benchmark) — transcripción local en Mac.',
           ],
         },
@@ -625,7 +625,7 @@ schema: {
           title: 'حقائق سريعة',
           items: ['**القدرة الاسمية لبطاقة RTX 4090:** ‏450W (البطاقة وحدها)', '**قدرة النظام المطلوبة لبطاقة RTX 4090 حسب NVIDIA:** ‏850W، و1000W تمنح هامشًا أكبر', '**450W على مدار الساعة بسعر 0.12$/kWh:** نحو 39$ شهريًا (البطاقة فقط)', '**Mac Studio M5 Max حسب Apple:** ‏7W خمول و200W حد أقصى للنظام الكامل', '**مقارنة القيم المنشورة:** ‏450W (البطاقة وحدها) مقابل 200W (جهاز Mac كاملًا)، نحو 2.25 ضعف؛ وهذا ليس طاقة لكل token', '**الحرارة:** تحقق من الحد الذي تبلغ عنه بطاقتك'],
           callouts: [
-            { type: 'tip', text: 'لا تُظهر أرقام Apple المنشورة فارق كفاءة بمقدار 10 أضعاف. الكفاءة هي الطاقة لكل token مولّد، وتعتمد أيضًا على السرعة، ولم نقسها. راجع [Apple MLX مقابل NVIDIA CUDA](/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026).' },
+            { type: 'tip', text: 'لا تُظهر أرقام Apple المنشورة فارق كفاءة بمقدار 10 أضعاف. الكفاءة هي الطاقة لكل token مولّد، وتعتمد أيضًا على السرعة، ولم نقسها. راجع [Apple MLX مقابل NVIDIA CUDA](/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm).' },
           ],
         },
         commonMistakes: {
@@ -695,7 +695,7 @@ schema: {
             '[شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) — قلّل VRAM والطاقة عبر التكميم.',
             '[Mac مقابل Windows مقابل Linux لنماذج LLM المحلية](/ar/local-llms/mac-vs-windows-vs-linux-local-llm) — مقارنة استهلاك الطاقة والكفاءة حسب نظام التشغيل.',
             '[Mac Mini كخادم ذكاء اصطناعي محلي](/ar/local-llms/mac-mini-m5-local-ai-server) — إعداد خادم LLM محلي دائم التشغيل على Mac mini.',
-            '[M5 Pro مقابل M5 Max لنماذج LLM المحلية: المواصفات والسرعات التقديرية](/ar/local-llms/m5-pro-max-llm-benchmarks-2026) — تقديرات tok/s حسب حجم النموذج (غير مقاسة)، محسوبة من عرض نطاق الذاكرة وحجم ملف النموذج',
+            '[M5 Pro مقابل M5 Max لنماذج LLM المحلية: المواصفات والسرعات التقديرية](/ar/local-llms/m5-pro-max-llm-benchmarks) — تقديرات tok/s حسب حجم النموذج (غير مقاسة)، محسوبة من عرض نطاق الذاكرة وحجم ملف النموذج',
             '[Whisper على Apple Silicon](/ar/local-llms/apple-silicon-whisper-metal-benchmark) — تحويل الكلام إلى نص محليًا على Mac.',
           ],
         },
@@ -984,7 +984,7 @@ schema: {
           title: 'Schnelle Fakten',
           items: ['**Nennleistung RTX 4090:** 450 W (nur Karte)', '**Von NVIDIA genannte Systemleistung für die RTX 4090:** 850 W; 1000 W bieten mehr Reserve', '**Dauerbetrieb mit 450 W bei €0,35/kWh:** rund €113/Monat (nur Karte)', '**Mac Studio M5 Max laut Apple:** 7 W Leerlauf, maximal 200 W, Gesamtsystem', '**Vergleich der Angaben:** 450 W (nur Karte) vs. 200 W (ganzer Mac), etwa 2,25-fach; das ist keine Energie pro Token', '**Temperatur:** Prüfe den Grenzwert, den deine Karte meldet'],
           callouts: [
-            { type: 'tip', text: 'Apples veröffentlichte Werte zeigen keinen zehnfachen Effizienzabstand. Effizienz bedeutet Energie pro erzeugtem Token; sie hängt auch von der Geschwindigkeit ab, und wir haben sie nicht gemessen. Siehe [Apple MLX vs. NVIDIA CUDA](/de/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026).' },
+            { type: 'tip', text: 'Apples veröffentlichte Werte zeigen keinen zehnfachen Effizienzabstand. Effizienz bedeutet Energie pro erzeugtem Token; sie hängt auch von der Geschwindigkeit ab, und wir haben sie nicht gemessen. Siehe [Apple MLX vs. NVIDIA CUDA](/de/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm).' },
           ],
         },
         commonMistakes: {
@@ -1060,7 +1060,7 @@ schema: {
             '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) — Reduziere VRAM und Stromverbrauch durch Quantisierung.',
             '[Mac vs Windows vs Linux für lokale LLMs](/de/local-llms/mac-vs-windows-vs-linux-local-llm) — Stromverbrauch des Betriebssystems und Effizienzvergleich.',
             '[Mac Mini als lokaler KI-Server](/de/local-llms/mac-mini-m5-local-ai-server) — einen dauerhaft laufenden lokalen LLM-Server auf einem Mac mini einrichten.',
-            '[M5 Pro vs. M5 Max für lokale LLMs: Spezifikationen und Geschwindigkeitsschätzungen](/de/local-llms/m5-pro-max-llm-benchmarks-2026) — geschätzte (nicht gemessene) tok/s je Modellgröße, berechnet aus Speicherbandbreite und Modelldateigröße',
+            '[M5 Pro vs. M5 Max für lokale LLMs: Spezifikationen und Geschwindigkeitsschätzungen](/de/local-llms/m5-pro-max-llm-benchmarks) — geschätzte (nicht gemessene) tok/s je Modellgröße, berechnet aus Speicherbandbreite und Modelldateigröße',
             '[Whisper auf Apple Silicon](/de/local-llms/apple-silicon-whisper-metal-benchmark) — lokale Spracherkennung auf dem Mac.',
           ],
         },
@@ -1256,7 +1256,7 @@ schema: {
           title: 'Faits rapides',
           items: ['**Puissance nominale RTX 4090 :** 450 W (carte seule)', '**Puissance système requise selon NVIDIA pour la RTX 4090 :** 850 W ; 1000 W laissent plus de marge', '**450 W en continu à 0,30 €/kWh :** environ 97 €/mois (carte seule)', '**Mac Studio M5 Max selon Apple :** 7 W au repos, 200 W max, système complet', '**Valeurs publiées comparées :** 450 W (carte seule) contre 200 W (Mac complet), environ 2,25× ; ce n’est pas une énergie par token', '**Température :** vérifiez la limite signalée par votre carte'],
           callouts: [
-            { type: 'tip', text: 'Les chiffres publiés par Apple ne montrent pas un écart d’efficacité de 10×. L’efficacité correspond à l’énergie par token généré, qui dépend aussi de la vitesse ; nous ne l’avons pas mesurée. Voir [Apple MLX vs NVIDIA CUDA](/fr/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026).' },
+            { type: 'tip', text: 'Les chiffres publiés par Apple ne montrent pas un écart d’efficacité de 10×. L’efficacité correspond à l’énergie par token généré, qui dépend aussi de la vitesse ; nous ne l’avons pas mesurée. Voir [Apple MLX vs NVIDIA CUDA](/fr/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm).' },
           ],
         },
         commonMistakes: {
@@ -1324,7 +1324,7 @@ schema: {
             '[Quantification LLM expliquée](/fr/local-llms/llm-quantization-explained) — Réduisez VRAM et la puissance via quantification.',
             '[Mac vs Windows vs Linux pour LLMs locaux](/fr/local-llms/mac-vs-windows-vs-linux-local-llm) — Comparaison de la consommation d\'électricité du système d\'exploitation et d\'efficacité.',
             '[Mac Mini comme serveur IA local](/fr/local-llms/mac-mini-m5-local-ai-server) — mettre en place un serveur LLM local permanent sur un Mac mini.',
-            '[M5 Pro vs M5 Max pour les LLM locaux : caractéristiques et vitesses estimées](/fr/local-llms/m5-pro-max-llm-benchmarks-2026) — tok/s estimés (non mesurés) selon la taille du modèle, calculés à partir de la bande passante mémoire et de la taille du fichier',
+            '[M5 Pro vs M5 Max pour les LLM locaux : caractéristiques et vitesses estimées](/fr/local-llms/m5-pro-max-llm-benchmarks) — tok/s estimés (non mesurés) selon la taille du modèle, calculés à partir de la bande passante mémoire et de la taille du fichier',
             '[Whisper sur Apple Silicon](/fr/local-llms/apple-silicon-whisper-metal-benchmark) — transcription locale sur Mac.',
           ],
         },
@@ -1545,7 +1545,7 @@ schema: {
             '[LLM量化详解](/zh/local-llms/llm-quantization-explained) — 功耗 & VRAM削减',
             '[Mac vs Windows vs Linux 本地LLM](/zh/local-llms/mac-vs-windows-vs-linux-local-llm) — 系统对比',
             '[Mac Mini 作为本地 AI 服务器](/zh/local-llms/mac-mini-m5-local-ai-server) — 在 Mac mini 上搭建常开的本地 LLM 服务器。',
-            '[本地 LLM：M5 Pro 与 M5 Max 规格和速度估算](/zh/local-llms/m5-pro-max-llm-benchmarks-2026) — 按模型大小估算的 tok/s（非实测），根据内存带宽和模型文件大小计算',
+            '[本地 LLM：M5 Pro 与 M5 Max 规格和速度估算](/zh/local-llms/m5-pro-max-llm-benchmarks) — 按模型大小估算的 tok/s（非实测），根据内存带宽和模型文件大小计算',
             '[Apple Silicon 上的 Whisper](/zh/local-llms/apple-silicon-whisper-metal-benchmark) — Mac 上的本地语音转文字。',
           ],
         },
@@ -1990,7 +1990,7 @@ schema: {
           title: '빠른 팩트',
           items: ['**RTX 4090 정격 전력:** 450W (카드 단독)', '**RTX 4090의 NVIDIA 필요 시스템 전력:** 850W, 1000W는 여유가 더 큼', '**450W를 $0.12/kWh로 상시 가동:** 월 약 $39 (카드만)', '**Apple 공개 M5 Max Mac Studio:** 유휴 7W, 최대 200W, 시스템 전체', '**공개값 비교:** 450W(카드만) 대 200W(Mac 전체), 약 2.25배. 토큰당 에너지가 아닙니다', '**온도:** 사용 중인 카드가 알려 주는 한계값을 확인'],
           callouts: [
-            { type: 'tip', text: 'Apple의 공개 수치는 10배의 효율 격차를 보여주지 않습니다. 효율은 생성 토큰당 에너지이며 속도에도 좌우되는데, 측정하지 않았습니다. [Apple MLX vs NVIDIA CUDA](/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026)를 참고하세요.' },
+            { type: 'tip', text: 'Apple의 공개 수치는 10배의 효율 격차를 보여주지 않습니다. 효율은 생성 토큰당 에너지이며 속도에도 좌우되는데, 측정하지 않았습니다. [Apple MLX vs NVIDIA CUDA](/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm)를 참고하세요.' },
           ],
         },
         commonMistakes: {
@@ -2060,7 +2060,7 @@ schema: {
             '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — 양자화를 통한 VRAM 및 전력 절감.',
             '[로컬 LLM에서 Mac vs Windows vs Linux](/ko/local-llms/mac-vs-windows-vs-linux-local-llm) — OS 전력 소비 및 효율성 비교.',
             '[로컬 AI 서버로서의 Mac Mini](/ko/local-llms/mac-mini-m5-local-ai-server) — Mac mini에 상시 가동 로컬 LLM 서버를 구성하는 방법.',
-            '[로컬 LLM용 M5 Pro vs M5 Max: 사양과 속도 추정치](/ko/local-llms/m5-pro-max-llm-benchmarks-2026) — 모델 크기별 tok/s 추정치(실측 아님). 메모리 대역폭과 모델 파일 크기로 계산',
+            '[로컬 LLM용 M5 Pro vs M5 Max: 사양과 속도 추정치](/ko/local-llms/m5-pro-max-llm-benchmarks) — 모델 크기별 tok/s 추정치(실측 아님). 메모리 대역폭과 모델 파일 크기로 계산',
             '[Apple Silicon의 Whisper](/ko/local-llms/apple-silicon-whisper-metal-benchmark) — Mac에서의 로컬 음성 인식.',
           ],
         },

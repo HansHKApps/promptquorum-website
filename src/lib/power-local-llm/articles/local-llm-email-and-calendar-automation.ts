@@ -282,7 +282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Model Recommendations for Email and Calendar Tasks',
         content:
-          '**Email and calendar automation tasks favour small, fast models over large, capable ones.** Drafting a business email reply, generating a meeting agenda, or summarising an inbox does not require Llama 3.3 70B — it requires a model that is fast enough to feel interactive and coherent enough to produce usable business text. For the broader model landscape across all use cases, see [Best Local LLMs in 2026](/local-llms/best-local-llms-2026).',
+          '**Email and calendar automation tasks favour small, fast models over large, capable ones.** Drafting a business email reply, generating a meeting agenda, or summarising an inbox does not require Llama 3.3 70B — it requires a model that is fast enough to feel interactive and coherent enough to produce usable business text. For the broader model landscape across all use cases, see [Best Local LLMs in 2026](/local-llms/best-local-llms).',
         columns: ['Task', 'Recommended Model', 'VRAM (Q4)', 'Why'],
         rows: [
           { 'Task': 'Email reply drafting', 'Recommended Model': 'Qwen3 14B', 'VRAM (Q4)': '~9 GB', 'Why': 'Best balance of business-writing quality and generation speed; handles formal and casual registers' },
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local AI Agents with MCP 2026](/power-local-llm/local-ai-agents-with-mcp) — MCP (Model Context Protocol) for connecting local LLMs to email clients, calendars, and other tools as agent contexts.',
           '[Autonomous Local Agents: What Actually Works](/power-local-llm/autonomous-local-agents-actually-work) — honest assessment of what local AI agents can and cannot do in 2026.',
           '[Replace Grammarly and Notion AI With Local Models](/power-local-llm/replace-grammarly-notion-ai-with-local) — adjacent SaaS-replacement pattern for writing tools, complementing the email/calendar replacement here.',
-          '[Best Local LLMs in 2026](/local-llms/best-local-llms-2026) — broader model authority for picking the chat model behind any of these three setups.',
+          '[Best Local LLMs in 2026](/local-llms/best-local-llms) — broader model authority for picking the chat model behind any of these three setups.',
           '[Zero-Shot vs Few-Shot Prompting](/prompt-engineering/zero-shot-vs-few-shot) — when to include example emails in the prompt and when to withhold them for better generalisation.',
           '[Local LLM Software Directory 2026](/directory) — directory listings for Ollama, n8n, Thunderbird, and other components in this stack.',
         ],
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Modellempfehlungen für E-Mail- und Kalenderaufgaben',
         content:
-          '**E-Mail- und Kalenderautomisierungsaufgaben bevorzugen kleine, schnelle Modelle gegenüber großen, leistungsstarken.** Das Entwerfen einer geschäftlichen E-Mail-Antwort, das Generieren einer Besprechungsagenda oder das Zusammenfassen eines Posteingangs erfordert nicht Llama 3.3 70B — es erfordert ein Modell, das schnell genug ist, um sich interaktiv anzufühlen und kohärent genug, um brauchbaren Geschäftstext zu erzeugen. Für die umfassendere Modelllandschaft über alle Anwendungsfälle hinweg, siehe [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms-2026).',
+          '**E-Mail- und Kalenderautomisierungsaufgaben bevorzugen kleine, schnelle Modelle gegenüber großen, leistungsstarken.** Das Entwerfen einer geschäftlichen E-Mail-Antwort, das Generieren einer Besprechungsagenda oder das Zusammenfassen eines Posteingangs erfordert nicht Llama 3.3 70B — es erfordert ein Modell, das schnell genug ist, um sich interaktiv anzufühlen und kohärent genug, um brauchbaren Geschäftstext zu erzeugen. Für die umfassendere Modelllandschaft über alle Anwendungsfälle hinweg, siehe [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms).',
         columns: ['Aufgabe', 'Empfohlenes Modell', 'VRAM (Q4)', 'Warum'],
         rows: [
           { 'Aufgabe': 'E-Mail-Antwort-Entwurf', 'Empfohlenes Modell': 'Qwen3 14B', 'VRAM (Q4)': '~9 GB', 'Warum': 'Beste Balance von Geschäftsschreib-Qualität und Generierungsgeschwindigkeit; verarbeitet formale und ungezwungene Register' },
@@ -853,7 +853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Lokale KI-Agenten mit MCP 2026](/de/power-local-llm/local-ai-agents-with-mcp) — MCP (Model Context Protocol) zum Verbinden lokaler LLMs mit E-Mail-Clients, Kalendern und anderen Tools als Agent-Kontexte.',
           '[Autonome lokale Agenten: Was wirklich funktioniert](/de/power-local-llm/autonomous-local-agents-actually-work) — ehrliche Bewertung dessen, was lokale KI-Agenten 2026 können und nicht können.',
           '[Grammarly und Notion AI durch lokale Modelle ersetzen](/de/power-local-llm/replace-grammarly-notion-ai-with-local) — benachbarte SaaS-Ersatz-Muster für Schreib-Tools, ergänzend zur E-Mail/Kalender-Ersetzung hier.',
-          '[Beste lokale LLMs in 2026](/de/local-llms/best-local-llms-2026) — umfassendere Modell-Autorität zum Auswählen des Chat-Modells hinter einem dieser drei Setups.',
+          '[Beste lokale LLMs in 2026](/de/local-llms/best-local-llms) — umfassendere Modell-Autorität zum Auswählen des Chat-Modells hinter einem dieser drei Setups.',
           '[Zero-Shot vs Few-Shot Prompting](/de/prompt-engineering/zero-shot-vs-few-shot) — wann Beispiel-E-Mails im Prompt einzubeziehen sind und wann nicht für bessere Generalisierung.',
           '[Lokales LLM-Software-Verzeichnis 2026](/de/directory) — Verzeichnislistungen für Ollama, n8n, Thunderbird und andere Komponenten in diesem Stack.',
         ],
@@ -1136,7 +1136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Recommandations de modèles pour tâches e-mail et calendaire',
         content:
-          '**Les tâches d\'automatisation e-mail et calendaire favorisent les petits modèles rapides plutôt que les grands modèles puissants.** Rédiger une réponse e-mail professionnelle, générer un agenda ou résumer une boîte aux lettres ne nécessite pas Llama 3.3 70B — cela nécessite un modèle assez rapide pour se sentir interactif et cohérent pour produire du texte professionnel utilisable. Pour le paysage de modèle plus large dans tous les cas d\'usage, voir [Meilleurs LLMs locaux en 2026](/fr/local-llms/best-local-llms-2026).',
+          '**Les tâches d\'automatisation e-mail et calendaire favorisent les petits modèles rapides plutôt que les grands modèles puissants.** Rédiger une réponse e-mail professionnelle, générer un agenda ou résumer une boîte aux lettres ne nécessite pas Llama 3.3 70B — cela nécessite un modèle assez rapide pour se sentir interactif et cohérent pour produire du texte professionnel utilisable. Pour le paysage de modèle plus large dans tous les cas d\'usage, voir [Meilleurs LLMs locaux en 2026](/fr/local-llms/best-local-llms).',
         columns: ['Tâche', 'Modèle recommandé', 'VRAM (Q4)', 'Pourquoi'],
         rows: [
           { 'Tâche': 'Rédaction brouillon e-mail', 'Modèle recommandé': 'Qwen3 14B', 'VRAM (Q4)': '~9 GB', 'Pourquoi': 'Meilleur équilibre qualité d\'écriture professionnelle et vitesse de génération ; gère registres formel et décontracté' },
@@ -1266,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Agents IA locaux avec MCP 2026](/fr/power-local-llm/local-ai-agents-with-mcp) — MCP (Model Context Protocol) pour connecter les LLMs locaux aux clients e-mail, calendriers et autres outils comme contextes d\'agent.',
           '[Agents locaux autonomes : ce qui marche vraiment](/fr/power-local-llm/autonomous-local-agents-actually-work) — évaluation honnête de ce que les agents IA locaux peuvent et ne peuvent pas faire en 2026.',
           '[Remplacer Grammarly et Notion AI par des modèles locaux](/fr/power-local-llm/replace-grammarly-notion-ai-with-local) — schéma de remplacement SaaS adjacent pour outils d\'écriture, complétant le remplacement e-mail/calendrier ici.',
-          '[Meilleurs LLMs locaux en 2026](/fr/local-llms/best-local-llms-2026) — autorité de modèle plus large pour choisir le modèle de chat derrière l\'un de ces trois configurations.',
+          '[Meilleurs LLMs locaux en 2026](/fr/local-llms/best-local-llms) — autorité de modèle plus large pour choisir le modèle de chat derrière l\'un de ces trois configurations.',
           '[Prompting Zero-Shot vs Few-Shot](/fr/prompt-engineering/zero-shot-vs-few-shot) — quand inclure des exemples d\'e-mail dans le prompt et quand les retenir pour meilleure généralisation.',
           '[Répertoire logiciels LLM locaux 2026](/fr/directory) — listes de répertoire pour Ollama, n8n, Thunderbird et autres composants de cette pile.',
         ],
@@ -1549,7 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Recomendaciones de modelos para tareas de email y calendario',
         content:
-          '**Las tareas de automatización de email y calendario favorecen los modelos pequeños y rápidos sobre los grandes y potentes.** Redactar una respuesta de email de negocios, generar una agenda de reunión o resumir una bandeja de entrada no requiere Llama 3.3 70B — requiere un modelo que sea lo suficientemente rápido para sentirse interactivo y lo suficientemente coherente para producir texto empresarial utilizable. Para el panorama más amplio de modelos en todos los casos de uso, consulta [Mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026).',
+          '**Las tareas de automatización de email y calendario favorecen los modelos pequeños y rápidos sobre los grandes y potentes.** Redactar una respuesta de email de negocios, generar una agenda de reunión o resumir una bandeja de entrada no requiere Llama 3.3 70B — requiere un modelo que sea lo suficientemente rápido para sentirse interactivo y lo suficientemente coherente para producir texto empresarial utilizable. Para el panorama más amplio de modelos en todos los casos de uso, consulta [Mejores LLMs locales en 2026](/es/local-llms/best-local-llms).',
         columns: ['Tarea', 'Modelo recomendado', 'VRAM (Q4)', 'Por qué'],
         rows: [
           { 'Tarea': 'Redacción de borradores de respuesta de email', 'Modelo recomendado': 'Qwen3 14B', 'VRAM (Q4)': '~9 GB', 'Por qué': 'Mejor equilibrio entre calidad de escritura empresarial y velocidad de generación; gestiona registros formal e informal' },
@@ -1679,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Agentes de IA locales con MCP 2026](/es/power-local-llm/local-ai-agents-with-mcp) — MCP (Model Context Protocol) para conectar LLMs locales a clientes de email, calendarios y otras herramientas como contextos de agente.',
           '[Agentes locales autónomos: lo que realmente funciona](/es/power-local-llm/autonomous-local-agents-actually-work) — evaluación honesta de lo que los agentes de IA locales pueden y no pueden hacer en 2026.',
           '[Reemplazar Grammarly y Notion AI con modelos locales](/es/power-local-llm/replace-grammarly-notion-ai-with-local) — patrón adyacente de sustitución de SaaS para herramientas de escritura, complementando la sustitución de email/calendario aquí.',
-          '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026) — autoridad de modelo más amplia para elegir el modelo de chat detrás de cualquiera de estas tres configuraciones.',
+          '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — autoridad de modelo más amplia para elegir el modelo de chat detrás de cualquiera de estas tres configuraciones.',
           '[Prompting Zero-Shot vs Few-Shot](/es/prompt-engineering/zero-shot-vs-few-shot) — cuándo incluir emails de ejemplo en el prompt y cuándo omitirlos para una mejor generalización.',
           '[Directorio de software de LLM local 2026](/es/directory) — listados de directorio para Ollama, n8n, Thunderbird y otros componentes en esta pila.',
         ],
@@ -1965,7 +1965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Recomendações de modelos para tarefas de e-mail e calendário',
         content:
-          '**As tarefas de automação de e-mail e calendário favorecem modelos pequenos e rápidos em vez de grandes e capazes.** Redigir uma resposta de e-mail de negócios, gerar uma pauta de reunião ou resumir uma caixa de entrada não exige o Llama 3.3 70B — exige um modelo rápido o suficiente para parecer interativo e coerente o suficiente para produzir texto empresarial utilizável. Para o panorama mais amplo de modelos em todos os casos de uso, veja [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026).',
+          '**As tarefas de automação de e-mail e calendário favorecem modelos pequenos e rápidos em vez de grandes e capazes.** Redigir uma resposta de e-mail de negócios, gerar uma pauta de reunião ou resumir uma caixa de entrada não exige o Llama 3.3 70B — exige um modelo rápido o suficiente para parecer interativo e coerente o suficiente para produzir texto empresarial utilizável. Para o panorama mais amplo de modelos em todos os casos de uso, veja [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms).',
         columns: ['Tarefa', 'Modelo recomendado', 'VRAM (Q4)', 'Por quê'],
         rows: [
           { 'Tarefa': 'Redação de rascunhos de resposta de e-mail', 'Modelo recomendado': 'Qwen3 14B', 'VRAM (Q4)': '~9 GB', 'Por quê': 'Melhor equilíbrio entre qualidade de escrita empresarial e velocidade de geração; lida com registros formal e informal' },
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Agentes de IA locais com MCP 2026](/pt/power-local-llm/local-ai-agents-with-mcp) — MCP (Model Context Protocol) para conectar LLMs locais a clientes de e-mail, calendários e outras ferramentas como contextos de agente.',
           '[Agentes locais autônomos: o que realmente funciona](/pt/power-local-llm/autonomous-local-agents-actually-work) — avaliação honesta do que os agentes de IA locais podem e não podem fazer em 2026.',
           '[Substitua Grammarly e Notion AI por modelos locais](/pt/power-local-llm/replace-grammarly-notion-ai-with-local) — padrão adjacente de substituição de SaaS para ferramentas de escrita, complementando a substituição de e-mail/calendário aqui.',
-          '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) — autoridade de modelo mais ampla para escolher o modelo de chat por trás de qualquer uma dessas três configurações.',
+          '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — autoridade de modelo mais ampla para escolher o modelo de chat por trás de qualquer uma dessas três configurações.',
           '[Prompting Zero-Shot vs Few-Shot](/pt/prompt-engineering/zero-shot-vs-few-shot) — quando incluir e-mails de exemplo no prompt e quando omiti-los para melhor generalização.',
           '[Diretório de software de LLM local 2026](/pt/directory) — listagens de diretório para Ollama, n8n, Thunderbird e outros componentes desta pilha.',
         ],
@@ -2380,7 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'メール・カレンダータスク用モデル推奨',
         content:
-          '**メール・カレンダー自動化タスクは大型の強力モデルより小型の高速モデルを優先します。** ビジネス email 返信作成、会議アジェンダ生成、受信トレイ要約には Llama 3.3 70B は不要——interactive に感じ、使用可能なビジネステキストを生成できるほど高速で一貫性があるモデルが必要。すべての use cases 上の broader モデルランドスケープについて、[2026 年のベスト ローカル LLMs](/ja/local-llms/best-local-llms-2026) を参照。',
+          '**メール・カレンダー自動化タスクは大型の強力モデルより小型の高速モデルを優先します。** ビジネス email 返信作成、会議アジェンダ生成、受信トレイ要約には Llama 3.3 70B は不要——interactive に感じ、使用可能なビジネステキストを生成できるほど高速で一貫性があるモデルが必要。すべての use cases 上の broader モデルランドスケープについて、[2026 年のベスト ローカル LLMs](/ja/local-llms/best-local-llms) を参照。',
         columns: ['タスク', '推奨モデル', 'VRAM (Q4)', 'なぜ'],
         rows: [
           { 'タスク': 'Email 返信ドラフト作成', '推奨モデル': 'Qwen3 14B', 'VRAM (Q4)': '~9 GB', 'なぜ': 'ビジネス writing quality と生成速度の最良バランス；フォーマルと casual registers を処理' },
@@ -2537,7 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ローカル AI エージェント、MCP 2026](/ja/power-local-llm/local-ai-agents-with-mcp) — local LLMs を email clients、calendars、他の tools に接続するための MCP (Model Context Protocol)。',
           '[自律ローカル エージェント：実際に動くもの](/ja/power-local-llm/autonomous-local-agents-actually-work) — 2026年、ローカル AI エージェントが出来・出来ないことの正直な評価。',
           '[Grammarly と Notion AI をローカルモデルで置換](/ja/power-local-llm/replace-grammarly-notion-ai-with-local) — writing tools のための adjacent SaaS-replacement pattern、email/calendar replacement を complement。',
-          '[2026年のベストローカル LLMs](/ja/local-llms/best-local-llms-2026) — これら 3 つの setups のいずれか後ろの chat モデルを pick するための broader モデル authority。',
+          '[2026年のベストローカル LLMs](/ja/local-llms/best-local-llms) — これら 3 つの setups のいずれか後ろの chat モデルを pick するための broader モデル authority。',
           '[Zero-Shot vs Few-Shot Prompting](/ja/prompt-engineering/zero-shot-vs-few-shot) — prompt に email examples を include いつ vs better generalization のため hold いつ。',
           '[ローカル LLM ソフトウェア ディレクトリ 2026](/ja/directory) — このstack のコンポーネント、Ollama、n8n、Thunderbird などのためのディレクトリ listings。',
         ],
@@ -2820,7 +2820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '电子邮件和日历任务的模型推荐',
         content:
-          '**电子邮件和日历自动化任务倾向于小型快速模型而不是大型强大的模型。** 起草商业电子邮件回复、生成会议议程或汇总收件箱不需要Llama 3.3 70B——它需要一个足够快以感到交互的模型和足够连贯以生成可用商业文本的模型。对于所有用例中更广泛的模型景观，请参阅[2026年最佳本地LLMs](/zh/local-llms/best-local-llms-2026)。',
+          '**电子邮件和日历自动化任务倾向于小型快速模型而不是大型强大的模型。** 起草商业电子邮件回复、生成会议议程或汇总收件箱不需要Llama 3.3 70B——它需要一个足够快以感到交互的模型和足够连贯以生成可用商业文本的模型。对于所有用例中更广泛的模型景观，请参阅[2026年最佳本地LLMs](/zh/local-llms/best-local-llms)。',
         columns: ['任务', '推荐模型', 'VRAM (Q4)', '为什么'],
         rows: [
           { '任务': '电子邮件回复起草', '推荐模型': 'Qwen3 14B', 'VRAM (Q4)': '~9GB', '为什么': '商业写作质量和生成速度的最佳平衡；处理正式和随意的语气' },
@@ -2950,7 +2950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[本地AI代理，MCP 2026](/zh/power-local-llm/local-ai-agents-with-mcp) — MCP（模型背景协议）将本地LLM连接到电子邮件客户端、日历和其他工具作为代理背景。',
           '[自主本地代理：实际有效的](/zh/power-local-llm/autonomous-local-agents-actually-work) — 2026年，本地AI代理能做和不能做的诚实评估。',
           '[用本地模型替换Grammarly和Notion AI](/zh/power-local-llm/replace-grammarly-notion-ai-with-local) — 写作工具的相邻SaaS替换模式，补充电子邮件/日历替换。',
-          '[2026年最佳本地LLMs](/zh/local-llms/best-local-llms-2026) — 这三个设置之一后面的聊天模型选择的更广泛模型权威。',
+          '[2026年最佳本地LLMs](/zh/local-llms/best-local-llms) — 这三个设置之一后面的聊天模型选择的更广泛模型权威。',
           '[零样本对比少样本提示](/zh/prompt-engineering/zero-shot-vs-few-shot) — 何时在提示中包含电子邮件示例与何时保留以获得更好的泛化。',
           '[本地LLM软件目录2026](/zh/directory) — 此堆栈的组件目录列表，Ollama、n8n、Thunderbird等。',
         ],
@@ -3233,7 +3233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'توصيات النماذج لمهام البريد الإلكتروني والتقويم',
         content:
-          '**تُفضّل مهام أتمتة البريد الإلكتروني والتقويم النماذج الأصغر والأسرع على الكبيرة والأقوى.** صياغة رد بريد إلكتروني تجاري، وإنشاء جدول أعمال اجتماع، وتلخيص صندوق وارد — لا تتطلب Llama 3.3 70B؛ تتطلب نموذجاً سريعاً بما يكفي ليبدو تفاعلياً ومتسقاً بما يكفي لإنتاج نص تجاري قابل للاستخدام. للاطلاع على مشهد النماذج الأشمل عبر جميع حالات الاستخدام، راجع [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026).',
+          '**تُفضّل مهام أتمتة البريد الإلكتروني والتقويم النماذج الأصغر والأسرع على الكبيرة والأقوى.** صياغة رد بريد إلكتروني تجاري، وإنشاء جدول أعمال اجتماع، وتلخيص صندوق وارد — لا تتطلب Llama 3.3 70B؛ تتطلب نموذجاً سريعاً بما يكفي ليبدو تفاعلياً ومتسقاً بما يكفي لإنتاج نص تجاري قابل للاستخدام. للاطلاع على مشهد النماذج الأشمل عبر جميع حالات الاستخدام، راجع [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms).',
         columns: ['المهمة', 'النموذج الموصى به', 'VRAM (Q4)', 'السبب'],
         rows: [
           { 'المهمة': 'صياغة مسودات ردود البريد الإلكتروني', 'النموذج الموصى به': 'Qwen3 14B', 'VRAM (Q4)': '~9 جيجابايت', 'السبب': 'أفضل توازن بين جودة كتابة الأعمال وسرعة التوليد؛ يتعامل مع الأسلوبين الرسمي وغير الرسمي' },
@@ -3363,7 +3363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[وكلاء الذكاء الاصطناعي المحلية مع MCP 2026](/ar/power-local-llm/local-ai-agents-with-mcp) — MCP (بروتوكول سياق النماذج) لربط نماذج LLM المحلية بعملاء البريد الإلكتروني والتقويمات وأدوات أخرى كسياقات وكيل.',
           '[الوكلاء المحليون المستقلون: ما يعمل فعلاً](/ar/power-local-llm/autonomous-local-agents-actually-work) — تقييم صادق لما يمكن وما لا يمكن لوكلاء الذكاء الاصطناعي المحلية فعله في 2026.',
           '[استبدال Grammarly وNotion AI بنماذج محلية](/ar/power-local-llm/replace-grammarly-notion-ai-with-local) — نمط استبدال SaaS المجاور لأدوات الكتابة، يُكمّل استبدال البريد الإلكتروني/التقويم هنا.',
-          '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) — المرجع الأشمل للنماذج لاختيار نموذج الدردشة خلف أي من هذه الإعدادات الثلاثة.',
+          '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) — المرجع الأشمل للنماذج لاختيار نموذج الدردشة خلف أي من هذه الإعدادات الثلاثة.',
           '[الموجّه الصفري مقابل الموجّه القليل الأمثلة](/ar/prompt-engineering/zero-shot-vs-few-shot) — متى تُضمّن أمثلة البريد الإلكتروني في الموجّه ومتى تحذفها لتعميم أفضل.',
           '[دليل برامج LLM المحلية 2026](/ar/directory) — قوائم الدليل لمكونات هذه الحزمة: Ollama وn8n وThunderbird وغيرها.',
         ],
@@ -3646,7 +3646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '이메일 및 캘린더 작업을 위한 모델 권장 사항',
         content:
-          '**이메일 및 캘린더 자동화 작업은 크고 강력한 모델보다 작고 빠른 모델을 선호합니다.** 업무 이메일 답장 초안 작성, 회의 안건 생성, 받은 편지함 요약에는 Llama 3.3 70B가 필요하지 않습니다. 대화형으로 느껴질 만큼 충분히 빠르고 사용 가능한 업무 텍스트를 생성할 만큼 충분히 일관된 모델이 필요합니다. 모든 사용 사례에 걸친 더 넓은 모델 환경에 대해서는 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026)을 참조하십시오.',
+          '**이메일 및 캘린더 자동화 작업은 크고 강력한 모델보다 작고 빠른 모델을 선호합니다.** 업무 이메일 답장 초안 작성, 회의 안건 생성, 받은 편지함 요약에는 Llama 3.3 70B가 필요하지 않습니다. 대화형으로 느껴질 만큼 충분히 빠르고 사용 가능한 업무 텍스트를 생성할 만큼 충분히 일관된 모델이 필요합니다. 모든 사용 사례에 걸친 더 넓은 모델 환경에 대해서는 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms)을 참조하십시오.',
         columns: ['작업', '권장 모델', 'VRAM (Q4)', '이유'],
         rows: [
           { '작업': '이메일 답장 초안 작성', '권장 모델': 'Qwen3 14B', 'VRAM (Q4)': '약 9 GB', '이유': '업무 작성 품질과 생성 속도의 최적 균형; 격식체와 비격식체 모두 처리' },
@@ -3776,7 +3776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[2026년 MCP를 활용한 로컬 AI 에이전트](/ko/power-local-llm/local-ai-agents-with-mcp) — 이메일 클라이언트, 캘린더, 기타 에이전트 컨텍스트 도구에 로컬 LLM을 연결하기 위한 MCP (Model Context Protocol).',
           '[자율 로컬 에이전트: 실제로 작동하는 것들](/ko/power-local-llm/autonomous-local-agents-actually-work) — 2026년에 로컬 AI 에이전트가 할 수 있는 것과 할 수 없는 것에 대한 솔직한 평가.',
           '[Grammarly와 Notion AI를 로컬 모델로 대체하기](/ko/power-local-llm/replace-grammarly-notion-ai-with-local) — 이메일/캘린더 대체를 보완하는 작성 도구를 위한 인접 SaaS 대체 패턴.',
-          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 이 세 가지 설정 뒤의 채팅 모델 선택을 위한 더 넓은 모델 권위.',
+          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 이 세 가지 설정 뒤의 채팅 모델 선택을 위한 더 넓은 모델 권위.',
           '[Zero-Shot 대 Few-Shot 프롬프팅](/ko/prompt-engineering/zero-shot-vs-few-shot) — 프롬프트에 이메일 예시를 포함할 때와 더 나은 일반화를 위해 생략할 때.',
           '[2026년 로컬 LLM 소프트웨어 디렉토리](/ko/directory) — 이 스택의 Ollama, n8n, Thunderbird 및 기타 구성 요소에 대한 디렉토리 목록.',
         ],

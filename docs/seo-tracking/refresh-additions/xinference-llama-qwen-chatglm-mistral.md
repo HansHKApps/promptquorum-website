@@ -79,7 +79,7 @@
 - [vLLM pooling models](https://docs.vllm.ai/en/latest/models/pooling_models/): embedding and rerank endpoints
 - [Llama.cpp vs Ollama vs vLLM: which inference engine](/local-llms/llamacpp-vs-ollama-vs-vllm)
 - [How to install Ollama](/local-llms/how-to-install-ollama)
-- [Qwen local deployment guide](/local-llms/qwen-local-deployment-guide-2026)
+- [Qwen local deployment guide](/local-llms/qwen-local-deployment-guide)
 - [OpenAI-compatible API for local LLMs](/local-llms/local-llm-openai-compatible-api)
 - [Local LLM developer stack](/local-llms/local-llm-developer-stack)
 - Xinference (Xorbits Inference) es un servidor de código abierto que ejecuta Llama 3, Qwen, GLM-4 (ChatGLM), Mistral y muchas otras familias de modelos detrás de una API compatible con OpenAI. Frente a Ollama, apunta a instalaciones que necesitan varios tipos de modelo (chat, embeddings, reranking) y
@@ -175,7 +175,7 @@
 - [Modelos pooling de vLLM](https://docs.vllm.ai/en/latest/models/pooling_models/): endpoints de embeddings y rerank
 - [Llama.cpp, Ollama o vLLM: qué motor de inferencia](/es/local-llms/llamacpp-vs-ollama-vs-vllm)
 - [Cómo instalar Ollama](/es/local-llms/how-to-install-ollama)
-- [Guía de despliegue local de Qwen](/es/local-llms/qwen-local-deployment-guide-2026)
+- [Guía de despliegue local de Qwen](/es/local-llms/qwen-local-deployment-guide)
 - [API compatible con OpenAI para LLM locales](/es/local-llms/local-llm-openai-compatible-api)
 - [Stack de desarrollo para LLM locales](/es/local-llms/local-llm-developer-stack)
 - Xinference (Xorbits Inference) خادم مفتوح المصدر يشغّل Llama 3 وQwen وGLM-4 (ChatGLM) وMistral وعائلات نماذج كثيرة أخرى خلف API متوافقة مع OpenAI. مقارنةً بـ Ollama، يستهدف البيئات التي تحتاج عدة أنواع من النماذج (محادثة وembeddings وreranking) موزعة على وحدات GPU أو أجهزة. يغطي هذا الدليل أسماء الن
@@ -266,7 +266,7 @@
 - [نماذج pooling في vLLM](https://docs.vllm.ai/en/latest/models/pooling_models/): مسارات embeddings وrerank
 - [Llama.cpp أم Ollama أم vLLM: أي محرك استدلال](/ar/local-llms/llamacpp-vs-ollama-vs-vllm)
 - [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)
-- [دليل نشر Qwen محليًا](/ar/local-llms/qwen-local-deployment-guide-2026)
+- [دليل نشر Qwen محليًا](/ar/local-llms/qwen-local-deployment-guide)
 - [API متوافقة مع OpenAI لنماذج LLM المحلية](/ar/local-llms/local-llm-openai-compatible-api)
 - [حزمة المطوّر لنماذج LLM المحلية](/ar/local-llms/local-llm-developer-stack)
 - O Xinference (Xorbits Inference) é um servidor de código aberto que roda Llama 3, Qwen, GLM-4 (ChatGLM), Mistral e muitas outras famílias de modelos por trás de uma API compatível com OpenAI. Em comparação com o Ollama, atende instalações que precisam de vários tipos de modelo (chat, embeddings, rer
@@ -367,7 +367,7 @@
 - [Modelos pooling do vLLM](https://docs.vllm.ai/en/latest/models/pooling_models/): endpoints de embeddings e rerank
 - [Llama.cpp, Ollama ou vLLM: qual motor de inferência](/pt/local-llms/llamacpp-vs-ollama-vs-vllm)
 - [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama)
-- [Guia de implantação local do Qwen](/pt/local-llms/qwen-local-deployment-guide-2026)
+- [Guia de implantação local do Qwen](/pt/local-llms/qwen-local-deployment-guide)
 - [API compatível com OpenAI para LLMs locais](/pt/local-llms/local-llm-openai-compatible-api)
 - [Stack de desenvolvimento para LLMs locais](/pt/local-llms/local-llm-developer-stack)
 - Xinference (Xorbits Inference) ist ein Open-Source-Server, der Llama 3, Qwen, GLM-4 (ChatGLM), Mistral und viele weitere Modellfamilien hinter einer OpenAI-kompatiblen API betreibt. Im Vergleich zu Ollama richtet er sich an Setups, die mehrere Modelltypen (Chat, Embedding, Rerank) brauchen und sie ü
@@ -461,7 +461,7 @@
 - [vLLM Pooling-Modelle](https://docs.vllm.ai/en/latest/models/pooling_models/): Embedding- und Rerank-Endpunkte
 - [Llama.cpp, Ollama oder vLLM: welche Inferenz-Engine](/de/local-llms/llamacpp-vs-ollama-vs-vllm)
 - [Ollama installieren](/de/local-llms/how-to-install-ollama)
-- [Qwen lokal bereitstellen](/de/local-llms/qwen-local-deployment-guide-2026)
+- [Qwen lokal bereitstellen](/de/local-llms/qwen-local-deployment-guide)
 - [OpenAI-kompatible API für lokale LLMs](/de/local-llms/local-llm-openai-compatible-api)
 - [Entwickler-Stack für lokale LLMs](/de/local-llms/local-llm-developer-stack)
 - Xinference (Xorbits Inference) est un serveur open source qui exécute Llama 3, Qwen, GLM-4 (ChatGLM), Mistral et de nombreuses autres familles derrière une API compatible OpenAI. Face à Ollama, il vise les installations qui ont besoin de plusieurs types de modèles (chat, embeddings, reranking) répar
@@ -562,7 +562,7 @@
 - [Modèles pooling de vLLM](https://docs.vllm.ai/en/latest/models/pooling_models/) : embeddings et rerank
 - [Llama.cpp, Ollama ou vLLM : quel moteur d\'inférence](/fr/local-llms/llamacpp-vs-ollama-vs-vllm)
 - [Comment installer Ollama](/fr/local-llms/how-to-install-ollama)
-- [Déployer Qwen en local](/fr/local-llms/qwen-local-deployment-guide-2026)
+- [Déployer Qwen en local](/fr/local-llms/qwen-local-deployment-guide)
 - [API compatible OpenAI pour LLM locaux](/fr/local-llms/local-llm-openai-compatible-api)
 - [La stack développeur pour LLM locaux](/fr/local-llms/local-llm-developer-stack)
 - Xinference（Xorbits Inference）は、Llama 3、Qwen、GLM-4（ChatGLM）、Mistralなど多くのモデルファミリーをOpenAI互換APIで提供するオープンソースのサーバーです。Ollamaと比べると、チャット、Embedding、Rerankといった複数の種類のモデルをGPUや複数台に分けて動かす構成向けです。このガイドではモデル名、インストール、ログイン、起動コマンド、Ollama・vLLMとの違いを解説します。対象は2026年12月5日公開のXinference 5.0.0です。
@@ -637,7 +637,7 @@
 - [vLLMのPoolingモデル](https://docs.vllm.ai/en/latest/models/pooling_models/)：EmbeddingとRerank
 - [Llama.cpp・Ollama・vLLMの推論エンジン比較](/ja/local-llms/llamacpp-vs-ollama-vs-vllm)
 - [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)
-- [Qwenのローカル導入ガイド](/ja/local-llms/qwen-local-deployment-guide-2026)
+- [Qwenのローカル導入ガイド](/ja/local-llms/qwen-local-deployment-guide)
 - [ローカルLLMのOpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api)
 - [ローカルLLM開発スタック](/ja/local-llms/local-llm-developer-stack)
 - Xinference（Xorbits Inference）是一个开源服务器，通过OpenAI兼容API运行Llama 3、Qwen、GLM-4（ChatGLM）、Mistral等多种模型系列。与Ollama相比，它更适合需要同时使用多类模型（对话、Embedding、Rerank），并分布到多块GPU或多台机器的场景。本指南介绍模型名称、安装、登录、启动命令，以及与Ollama和vLLM的区别。内容基于2026年12月5日发布的Xinference 5.0.0。
@@ -706,7 +706,7 @@
 - [vLLM Pooling模型](https://docs.vllm.ai/en/latest/models/pooling_models/)：Embedding与Rerank接口
 - [Llama.cpp、Ollama与vLLM推理引擎对比](/zh/local-llms/llamacpp-vs-ollama-vs-vllm)
 - [如何安装Ollama](/zh/local-llms/how-to-install-ollama)
-- [Qwen本地部署指南](/zh/local-llms/qwen-local-deployment-guide-2026)
+- [Qwen本地部署指南](/zh/local-llms/qwen-local-deployment-guide)
 - [本地LLM的OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api)
 - [本地LLM开发者技术栈](/zh/local-llms/local-llm-developer-stack)
 - Xinference(Xorbits Inference)는 Llama 3, Qwen, GLM-4(ChatGLM), Mistral 등 여러 모델 패밀리를 OpenAI 호환 API로 제공하는 오픈소스 서버입니다. Ollama와 비교하면 채팅, 임베딩, 리랭크처럼 여러 종류의 모델을 GPU나 여러 대의 컴퓨터에 나눠 운영하는 환경에 맞습니다. 이 가이드는 모델 이름, 설치, 로그인, 실행 명령, Ollama·vLLM과의 차이를 다룹니다. 기준 버전은 2026년 12월 5일에 공개된 Xinference 5.0.0입니다.
@@ -778,6 +778,6 @@
 - [vLLM Pooling 모델](https://docs.vllm.ai/en/latest/models/pooling_models/): 임베딩과 리랭크
 - [Llama.cpp, Ollama, vLLM 추론 엔진 비교](/ko/local-llms/llamacpp-vs-ollama-vs-vllm)
 - [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)
-- [Qwen 로컬 배포 가이드](/ko/local-llms/qwen-local-deployment-guide-2026)
+- [Qwen 로컬 배포 가이드](/ko/local-llms/qwen-local-deployment-guide)
 - [로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api)
 - [로컬 LLM 개발자 스택](/ko/local-llms/local-llm-developer-stack)

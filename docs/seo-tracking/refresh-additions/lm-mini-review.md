@@ -309,7 +309,7 @@
 - [Reseña de Locally AI](/es/power-local-llm/locally-ai-review) — la app móvil oficial de LM Studio, con LM Link a tu ordenador.
 - [Reseña de Chapper](/es/power-local-llm/chapper-review) — un cliente freemium para iPhone y iPad para servidores LM Studio y Ollama.
 - [Reseña de Ollama](/es/power-local-llm/ollama-review) — el servidor de modelos local que puede usar LM Mini.
-- [Las mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — la guía más amplia para iPhone.
+- [Las mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone) — la guía más amplia para iPhone.
 - [Reseña de Phantasm](/es/power-local-llm/phantasm-review) — un cliente de chat gratuito para iPhone para tu propio servidor Ollama, vLLM o llama.cpp, sin cuenta según el desarrollador.
 - Avis sur LM Mini : appli de chat pour iPhone avec IA sur l’appareil et sur votre serveur
 - Avis sur LM Mini : IA sur l’appareil et serveur perso
@@ -517,7 +517,7 @@
 - [Chapperレビュー](/ja/power-local-llm/chapper-review) — LM StudioとOllamaのサーバー向けのフリーミアムなiPhone・iPadクライアント。
 - [Enchantedレビュー](/ja/power-local-llm/enchanted-review) — iPhoneとMac向けの無料のApache 2.0ライセンスのOllamaクライアント。
 - [AnythingLLM Mobileレビュー](/ja/power-local-llm/anythingllm-mobile-review) — ローカルのAnythingLLMワークスペース用のモバイルクライアント。
-- [2026年版 iPhone向けローカルLLMアプリおすすめ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone向けのより広い一覧。
+- [2026年版 iPhone向けローカルLLMアプリおすすめ](/ja/power-local-llm/best-local-llm-apps-iphone) — iPhone向けのより広い一覧。
 - [Phantasmレビュー](/ja/power-local-llm/phantasm-review) — 自分のOllama、vLLM、llama.cppサーバー向けの無料のiPhoneチャットクライアント。開発者によればアカウント不要。
 - O LM Mini é um app de chat gratuito para iPhone, iPad, Android e Mac do desenvolvedor Sultan Haider. Segundo a página na App Store, ele pode executar modelos no aparelho, conectar-se ao LM Studio, Ollama, Jan AI ou oMLX no seu próprio computador ou acessar esse computador remotamente. O desenvolvedo
 - Análise do LM Mini: app de chat para iPhone, iPad, Android e Mac com modelos no aparelho e LM Studio ou Ollama. Núcleo MIT, plano Pro e privacidade.
@@ -627,7 +627,7 @@
 - [Análise do Chapper](/pt/power-local-llm/chapper-review) — um cliente freemium para iPhone e iPad para servidores LM Studio e Ollama.
 - [Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um cliente Ollama gratuito sob a licença Apache 2.0 para iPhone e Mac.
 - [Análise do Private Mind](/pt/power-local-llm/private-mind-review) — um app de chat offline gratuito sob a licença MIT para iPhone e Android.
-- [Os melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama mais amplo para iPhone.
+- [Os melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — o panorama mais amplo para iPhone.
 - LM Mini تطبيق دردشة مجاني لأجهزة iPhone وiPad وAndroid وMac من المطوّر Sultan Haider. بحسب صفحته في App Store يمكنه تشغيل النماذج على الجهاز، أو الاتصال بـ LM Studio أو Ollama أو Jan AI أو oMLX على حاسوبك الخاص، أو الوصول إلى ذلك الحاسوب عن بُعد. ينشر المطوّر النواة بترخيص MIT ويُبقي ميزات Pro مغلقة
 - مراجعة LM Mini: تطبيق دردشة لأجهزة iPhone وiPad وAndroid وMac بنماذج على الجهاز وربط مع LM Studio وOllama. نواة MIT وفئة Pro وسياسات الخصوصية.
 - مراجعة LM Mini: تطبيق دردشة يجمع نماذج على الجهاز وخادم LM Studio أو Ollama الخاص بك وواجهات سحابية اختيارية. النواة بترخيص MIT بحسب مطوّره وميزات Pro مغلقة. أين تعمل محادثاتك وما لم يُتحقق منه.
@@ -737,7 +737,7 @@
 - [مراجعة Private Mind](/ar/power-local-llm/private-mind-review) — تطبيق دردشة دون اتصال مجاني بترخيص MIT لأجهزة iPhone وAndroid.
 - [مراجعة AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review) — عميل للجوال لمساحة AnythingLLM المحلية.
 - [مراجعة Ollama](/ar/power-local-llm/ollama-review) — خادم النماذج المحلي الذي يمكن لـ LM Mini استخدامه.
-- [أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — الدليل الأوسع لأجهزة iPhone.
+- [أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — الدليل الأوسع لأجهزة iPhone.
 - LM Mini 是开发者 Sultan Haider 推出的免费聊天应用，适用于 iPhone、iPad、Android 和 Mac。根据其 App Store 页面，它可以在设备上运行模型，可以连接你自己电脑上的 LM Studio、Ollama、Jan AI 或 oMLX，也可以远程访问那台电脑。开发者以 MIT 许可证发布核心部分，Pro 功能不公开。1.11.1 版于 2026 年 12 月 20 日发布。本评测基于各应用商店页面、开发者的网站和 GitHub 仓库以及两份隐私政策，均于 2026 年 12 月 22 日读取。
 - LM Mini 评测：适用于 iPhone、iPad、Android 和 Mac 的聊天应用，支持设备端模型以及与 LM Studio、Ollama 的连接。MIT 核心、Pro 档位与隐私政策对比。
 - LM Mini 评测：一款把设备端模型、你自己的 LM Studio 或 Ollama 服务器和可选云端 API 结合起来的聊天应用。据开发者称核心采用 MIT 许可证，Pro 功能不公开。你的聊天在哪里运行，哪些内容未核实。
@@ -827,7 +827,7 @@
 - [Private Mind 评测](/zh/power-local-llm/private-mind-review) — 面向 iPhone 和 Android 的免费 MIT 许可证离线聊天应用。
 - [AnythingLLM Mobile 评测](/zh/power-local-llm/anythingllm-mobile-review) — 本地 AnythingLLM 工作区的移动客户端。
 - [Ollama 评测](/zh/power-local-llm/ollama-review) — LM Mini 可使用的本地模型服务器。
-- [2026 年 iPhone 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 范围更广的 iPhone 汇总。
+- [2026 年 iPhone 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-iphone) — 范围更广的 iPhone 汇总。
 - [Phantasm 评测](/zh/power-local-llm/phantasm-review) — 面向你自己的 Ollama、vLLM 或 llama.cpp 服务器的免费 iPhone 聊天客户端，据开发者称无需账户。
 - LM Mini는 개발자 Sultan Haider가 만든 iPhone, iPad, Android, Mac용 무료 채팅 앱입니다. App Store 소개 페이지에 따르면 기기에서 모델을 직접 실행하거나, 내 컴퓨터의 LM Studio, Ollama, Jan AI, oMLX에 연결하거나, 그 컴퓨터에 원격으로 접속할 수 있습니다. 개발자는 핵심 부분을 MIT 라이선스로 공개하고 Pro 기능은 비공개로 유지합니다. 버전 1.11.1은 2026년 12월 20일에 나왔습니다. 이 리뷰는 각 스토어 소개 페이지, 개발자 웹사이트와 GitHub 
 - LM Mini 리뷰: 기기 내 모델과 LM Studio·Ollama 연결을 지원하는 채팅 앱. MIT 코어, Pro 등급, 개인정보 방침.
@@ -920,4 +920,4 @@
 - [Chapper 리뷰](/ko/power-local-llm/chapper-review) — LM Studio와 Ollama 서버용 부분 무료 iPhone·iPad 클라이언트.
 - [Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — iPhone과 Mac용 무료 Apache 2.0 라이선스 Ollama 클라이언트.
 - [Ollama 리뷰](/ko/power-local-llm/ollama-review) — LM Mini가 쓸 수 있는 로컬 모델 서버.
-- [2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — 더 넓은 iPhone 모음.
+- [2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — 더 넓은 iPhone 모음.

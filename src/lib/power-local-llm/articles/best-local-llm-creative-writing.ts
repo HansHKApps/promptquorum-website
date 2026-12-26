@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Rin Chat Review](/power-local-llm/rin-chat-review) — a free, closed-source Windows and Linux desktop app that opens SillyTavern character cards and adds game-master dice.',
-          '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) — the authoritative model landscape guide for coding, reasoning, and general use.',
+          '[Best Local LLMs 2026](/local-llms/best-local-llms) — the authoritative model landscape guide for coding, reasoning, and general use.',
           '[Best Local LLMs for Creative Writing in 2026](/local-llms/best-local-llms-for-creative-writing) — a broader model roundup for fiction, poetry, and long-form writing.',
           "[Backyard AI Review: Local AI Character Chat and Roleplay (shut down)](/power-local-llm/backyard-ai-review-local-roleplay) — service shut down; the review explains what happened.",
           '[SillyTavern vs Agnai vs RisuAI: Best Local Roleplay Frontend](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — head-to-head comparison of the roleplay-focused frontends.',
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Rin Chat Rezension](/de/power-local-llm/rin-chat-review) — kostenlose Desktop-App (Closed Source) für Windows und Linux, die SillyTavern-Charakterkarten öffnet und Würfel für Spielleiter ergänzt.',
-          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) — der maßgebliche Überblick über Coding, Reasoning und allgemeine Nutzung.',
+          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) — der maßgebliche Überblick über Coding, Reasoning und allgemeine Nutzung.',
           '[Beste lokale LLMs für kreatives Schreiben 2026](/de/local-llms/best-local-llms-for-creative-writing) — ein breiterer Modellüberblick für Belletristik, Lyrik und Langform.',
           "[Backyard AI Review: Lokaler KI-Charakter-Chat und Roleplay (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
           '[SillyTavern vs Agnai vs RisuAI: Beste lokale Roleplay-Oberfläche](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — Direktvergleich der Roleplay-Oberflächen.',
@@ -1726,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Test de Rin Chat](/fr/power-local-llm/rin-chat-review) — application de bureau gratuite et propriétaire pour Windows et Linux, qui ouvre les cartes de personnage SillyTavern et ajoute des dés de maître du jeu.',
-          '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) — le guide de référence du paysage des modèles pour le code, le raisonnement et l\'usage général.',
+          '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) — le guide de référence du paysage des modèles pour le code, le raisonnement et l\'usage général.',
           '[Meilleurs LLM locaux pour l\'écriture créative en 2026](/fr/local-llms/best-local-llms-for-creative-writing) — un panorama plus large pour la fiction, la poésie et l\'écriture longue.',
           "[Test de Backyard AI : chat de personnages et jeu de rôle IA en local (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.",
           '[SillyTavern vs Agnai vs RisuAI : meilleure interface locale de jeu de rôle](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — comparatif direct des interfaces orientées jeu de rôle.',
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[Rin Chat レビュー](/ja/power-local-llm/rin-chat-review) — SillyTavernのキャラクターカードを開け、ゲームマスター用ダイスを備えた、Windows・Linux向けの無料のクローズドソースのデスクトップアプリ。',
-          '[ベストローカルLLM 2026](/ja/local-llms/best-local-llms-2026) — コーディング、推論、汎用向けの決定版モデルガイド。',
+          '[ベストローカルLLM 2026](/ja/local-llms/best-local-llms) — コーディング、推論、汎用向けの決定版モデルガイド。',
           '[2026年創作向けベストローカルLLM](/ja/local-llms/best-local-llms-for-creative-writing) — 小説、詩、長編執筆向けの幅広いモデル一覧。',
           "[Backyard AIレビュー：ローカルAIキャラクターチャットとロールプレイ (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.",
           '[SillyTavern vs Agnai vs RisuAI：ベストなローカルロールプレイ用フロントエンド](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — ロールプレイ向けフロントエンドの直接比較。',
@@ -2882,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Rin Chat评测](/zh/power-local-llm/rin-chat-review) — 适用于 Windows 和 Linux 的免费闭源桌面应用，可直接打开 SillyTavern 角色卡，并提供游戏主持人骰子。',
-          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026) — 涵盖编程、推理和通用用途的权威模型全景指南。',
+          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms) — 涵盖编程、推理和通用用途的权威模型全景指南。',
           '[2026年创意写作最佳本地LLM](/zh/local-llms/best-local-llms-for-creative-writing) — 面向小说、诗歌和长篇写作的更广泛模型汇总。',
           "[Backyard AI评测：本地AI角色聊天与角色扮演 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.",
           '[SillyTavern vs Agnai vs RisuAI：最佳本地角色扮演前端](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 角色扮演类前端的横向对比。',
@@ -3460,7 +3460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Reseña de Rin Chat](/es/power-local-llm/rin-chat-review) — app de escritorio gratuita y de código cerrado para Windows y Linux que abre las tarjetas de personaje de SillyTavern y añade dados de director de juego.',
-          '[Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) — la guía de referencia del panorama de modelos para programación, razonamiento y uso general.',
+          '[Mejores LLM locales 2026](/es/local-llms/best-local-llms) — la guía de referencia del panorama de modelos para programación, razonamiento y uso general.',
           '[Mejores LLM locales para escritura creativa en 2026](/es/local-llms/best-local-llms-for-creative-writing) — un resumen más amplio de modelos para ficción, poesía y escritura de largo aliento.',
           "[Reseña de Backyard AI: chat de personajes y rol con IA local (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.",
           '[SillyTavern vs Agnai vs RisuAI: mejor interfaz local de rol](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — comparativa directa de las interfaces orientadas al rol.',
@@ -4038,7 +4038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Análise do Rin Chat](/pt/power-local-llm/rin-chat-review) — app de desktop gratuito e de código fechado para Windows e Linux que abre os cartões de personagem do SillyTavern e adiciona dados de mestre de jogo.',
-          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) — o guia de referência do panorama de modelos para programação, raciocínio e uso geral.',
+          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) — o guia de referência do panorama de modelos para programação, raciocínio e uso geral.',
           '[Melhores LLMs locais para escrita criativa em 2026](/pt/local-llms/best-local-llms-for-creative-writing) — um panorama mais amplo de modelos para ficção, poesia e escrita de longo fôlego.',
           "[Análise do Backyard AI: chat de personagens e RPG com IA local (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.",
           '[SillyTavern vs Agnai vs RisuAI: melhor interface local de RPG](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — comparação direta das interfaces voltadas a RPG.',
@@ -4616,7 +4616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[مراجعة Rin Chat](/ar/power-local-llm/rin-chat-review) — تطبيق مكتبي مجاني مغلق المصدر لويندوز ولينكس يفتح بطاقات شخصيات SillyTavern ويضيف زهر مدير اللعبة.',
-          '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) — الدليل المرجعي لمشهد النماذج للبرمجة والاستدلال والاستخدام العام.',
+          '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) — الدليل المرجعي لمشهد النماذج للبرمجة والاستدلال والاستخدام العام.',
           '[أفضل نماذج LLM المحلية للكتابة الإبداعية في 2026](/ar/local-llms/best-local-llms-for-creative-writing) — حصر أوسع للنماذج للخيال والشعر والكتابة الطويلة.',
           "[مراجعة Backyard AI: دردشة الشخصيات ولعب الأدوار بالذكاء الاصطناعي المحلي (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.",
           '[SillyTavern مقابل Agnai مقابل RisuAI: أفضل واجهة محلية للعب الأدوار](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — مقارنة مباشرة بين الواجهات الموجَّهة للعب الأدوار.',
@@ -5194,7 +5194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[Rin Chat 리뷰](/ko/power-local-llm/rin-chat-review) — SillyTavern 캐릭터 카드를 열고 게임 마스터용 주사위를 더한 Windows·Linux용 무료 비공개 소스 데스크톱 앱입니다.',
-          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 코딩, 추론, 일반 용도를 아우르는 대표 모델 가이드.',
+          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 코딩, 추론, 일반 용도를 아우르는 대표 모델 가이드.',
           '[2026년 창작 글쓰기를 위한 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-creative-writing) — 소설, 시, 장편 글쓰기를 위한 더 폭넓은 모델 정리.',
           "[Backyard AI 리뷰: 로컬 AI 캐릭터 채팅과 롤플레이 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           '[SillyTavern vs Agnai vs RisuAI: 최고의 로컬 롤플레이 프런트엔드](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 롤플레이 중심 프런트엔드의 직접 비교.',

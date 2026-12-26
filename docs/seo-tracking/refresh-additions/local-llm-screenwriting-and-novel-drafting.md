@@ -553,7 +553,7 @@
 - [novelmage.com](https://novelmage.com/)
 - Kostenpflichtige Desktop-App; verbindet sich mit Ollama und LM Studio
 - Romanautoren, die Figuren und Orte verfolgen und lokal arbeiten wollen
-- Eine einfache Integration zum Einstieg: Obsidian + das Copilot-Plugin, das auf Ollama zeigt. Session-Dokument und Manuskriptkapitel im selben Vault, Generierung direkt in derselben App ohne Kontextwechsel. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian-2026) für de
+- Eine einfache Integration zum Einstieg: Obsidian + das Copilot-Plugin, das auf Ollama zeigt. Session-Dokument und Manuskriptkapitel im selben Vault, Generierung direkt in derselben App ohne Kontextwechsel. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian) für de
 - **Langform-Drafting hat andere Modellanforderungen als Kurzformfiktion.** Kontextadhärenz, konsistente Instruktionsbefolgung über lange Sitzungen und die Fähigkeit, die Stimme über mehrere Generierungsaufrufe beizubehalten, sind die entscheidenden Faktoren. Die Zeilen unten sind Ausgangspunkte aus d
 - Qwen3.8-27B oder Gemma 4 31B
 - Qwen3.8-27B oder Llama 3.3 70B
@@ -602,7 +602,7 @@
 - [novelmage.com](https://novelmage.com/)
 - Application de bureau payante ; se connecte à Ollama et LM Studio
 - Romanciers qui suivent personnages et lieux avec un modèle local
-- Une intégration simple pour commencer : Obsidian + le plugin Copilot pointant vers Ollama. Le document de session, les chapitres du manuscrit et la génération dans la même appli sans changement de contexte. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian-2026) pour l
+- Une intégration simple pour commencer : Obsidian + le plugin Copilot pointant vers Ollama. Le document de session, les chapitres du manuscrit et la génération dans la même appli sans changement de contexte. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian) pour l
 - **Le long format a des exigences différentes de la fiction courte.** L\'adhérence au contexte, la cohérence du suivi des instructions sur des sessions longues et la capacité à maintenir la voix sur plusieurs appels de génération sont les facteurs décisifs. Les lignes ci-dessous sont des points de dé
 - Qwen3.8-27B ou Gemma 4 31B
 - Qwen3.8-27B ou Llama 3.3 70B
@@ -650,7 +650,7 @@
 - [novelmage.com](https://novelmage.com/)
 - 有料のデスクトップアプリ。OllamaとLM Studioに接続
 - キャラクターや場所を追跡しながらローカルモデルで書きたい小説家
-- 始めやすいシンプルな統合：ObsidianにOllamaを向けたCopilotプラグイン。セッションドキュメントはObsidianノートに、原稿の章は同じVaultに、コンテキストを切り替えることなく同じアプリで直接生成できます。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian-2026)を参照。
+- 始めやすいシンプルな統合：ObsidianにOllamaを向けたCopilotプラグイン。セッションドキュメントはObsidianノートに、原稿の章は同じVaultに、コンテキストを切り替えることなく同じアプリで直接生成できます。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian)を参照。
 - **長編執筆には短編フィクションとは異なるモデル要件があります。** コンテキスト遵守性、長いセッションにわたる命令追随の一貫性、複数の生成呼び出しにわたって声を維持する能力が意思決定に関連する要素です。以下の行は各モデルカードに基づく出発点であり、PromptQuorumはこれらのモデルを小説向けに評価していません。公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しないため、自分のシーンで2つの候補を試してください。Command A+（総パラメータ2,180億、アクティブ250億、Apache 2.0）やMistral Large 4（総パラメータ1兆、Mistral
 - Qwen3.8-27BまたはGemma 4 31B
 - Qwen3.8-27BまたはLlama 3.3 70B
@@ -694,7 +694,7 @@
 - 希望在一个应用里管理结构、人物并使用本地AI的作者
 - [novelmage.com](https://novelmage.com/)
 - 付费桌面应用；可连接Ollama和LM Studio
-- 一个便于上手的简单集成：Obsidian＋指向Ollama的Copilot插件。会话文档在Obsidian笔记中，手稿章节在同一个Vault中，无需切换上下文即可在同一应用中直接生成。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian-2026)深度指南。
+- 一个便于上手的简单集成：Obsidian＋指向Ollama的Copilot插件。会话文档在Obsidian笔记中，手稿章节在同一个Vault中，无需切换上下文即可在同一应用中直接生成。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian)深度指南。
 - **长篇写作与短篇小说的模型要求不同。** 上下文遵循性、跨长会话的指令跟随一致性，以及跨多次生成调用维持声音的能力，是决策相关因素。下面各行是取自各模型卡的起点；PromptQuorum未针对小说写作评测这些模型，公开的创意写作排行榜对模型的排名也互不一致，因此请用自己的一个场景测试两个候选模型。Command A+（总参数2,180亿，激活250亿，Apache 2.0）和Mistral Large 4（总参数1万亿，Mistral Ecosystem Open-Weight许可）等服务器级开源模型超出了消费级硬件的范围。关于所有使用场景的更广泛模型概览，参见[本地LLM最佳选择2026]
 - Qwen3.8-27B或Llama 3.3 70B
 - 基于Seed-OSS-36B；Nous Research称其对齐总体中立、拒答率较低；Apache-2.0许可证；混合推理模式
@@ -787,7 +787,7 @@
 - [novelmage.com](https://novelmage.com/)
 - تطبيق سطح مكتب مدفوع؛ يتصل بـ Ollama وLM Studio
 - الروائيون الذين يتتبعون الشخصيات والأماكن بنموذج محلي
-- من طرق التكامل البسيطة للبدء Obsidian + إضافة Copilot موجَّهة لـ Ollama. وثيقة جلستك تعيش في ملاحظة Obsidian، وفصول مخطوطتك تعيش في نفس المستودع، وتولِّد مباشرة في نفس التطبيق دون تبديل السياق. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian-2026) للدليل ال
+- من طرق التكامل البسيطة للبدء Obsidian + إضافة Copilot موجَّهة لـ Ollama. وثيقة جلستك تعيش في ملاحظة Obsidian، وفصول مخطوطتك تعيش في نفس المستودع، وتولِّد مباشرة في نفس التطبيق دون تبديل السياق. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian) للدليل ال
 - **للكتابة الطويلة متطلبات نماذج مختلفة عن الخيال القصير.** الالتزام بالسياق والاتساق في اتباع التعليمات عبر جلسات ممتدة والقدرة على الحفاظ على الصوت عبر استدعاءات توليد متعددة هي العوامل الحاسمة. الصفوف أدناه نقاط انطلاق مأخوذة من بطاقة كل نموذج؛ لم تقيّم PromptQuorum هذه النماذج للخيال، وتصنّف لوحا
 - Qwen3.8-27B أو Gemma 4 31B
 - Qwen3.8-27B أو Llama 3.3 70B
@@ -839,7 +839,7 @@
 - [novelmage.com](https://novelmage.com/)
 - 유료 데스크톱 앱; Ollama와 LM Studio에 연결
 - 인물·장소를 추적하며 로컬 모델로 쓰려는 소설가
-- 시작하기에 간단한 통합은 Ollama를 가리키는 Obsidian + Copilot 플러그인입니다. 세션 문서는 Obsidian 노트에 있고, 원고 챕터는 동일한 vault에 있으며, 컨텍스트 전환 없이 동일한 앱에서 직접 생성합니다. Copilot 플러그인은 선택한 텍스트 또는 현재 노트를 Ollama에 전달하고 인라인으로 완성을 반환합니다. 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian-2026)을 참조하십시오.
+- 시작하기에 간단한 통합은 Ollama를 가리키는 Obsidian + Copilot 플러그인입니다. 세션 문서는 Obsidian 노트에 있고, 원고 챕터는 동일한 vault에 있으며, 컨텍스트 전환 없이 동일한 앱에서 직접 생성합니다. Copilot 플러그인은 선택한 텍스트 또는 현재 노트를 Ollama에 전달하고 인라인으로 완성을 반환합니다. 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian)을 참조하십시오.
 - **장문 집필은 단편 소설과 다른 모델 요구 사항을 가집니다.** 컨텍스트 준수, 긴 세션에 걸친 일관된 지시 따르기, 여러 생성 호출에 걸쳐 목소리를 유지하는 능력이 결정적 요소입니다. 아래 행은 각 모델 카드에서 가져온 출발점이며, PromptQuorum은 이 모델들을 소설용으로 평가하지 않았습니다. 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다르므로, 본인의 장면으로 두 후보를 시험하십시오. Command A+(총 파라미터 2,180억 개, 활성 250억 개, Apache 2.0)와 Mistral Large 4(총 1조 
 - Qwen3.8-27B 또는 Gemma 4 31B
 - Qwen3.8-27B 또는 Llama 3.3 70B
@@ -996,7 +996,7 @@
 - [novelmage.com](https://novelmage.com/)
 - Kostenpflichtige Desktop-App; verbindet sich mit Ollama und LM Studio
 - Romanautoren, die Figuren und Orte verfolgen und lokal arbeiten wollen
-- Eine einfache Integration zum Einstieg: Obsidian + das Copilot-Plugin, das auf Ollama zeigt. Session-Dokument und Manuskriptkapitel im selben Vault, Generierung direkt in derselben App ohne Kontextwechsel. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian-2026) für de
+- Eine einfache Integration zum Einstieg: Obsidian + das Copilot-Plugin, das auf Ollama zeigt. Session-Dokument und Manuskriptkapitel im selben Vault, Generierung direkt in derselben App ohne Kontextwechsel. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian) für de
 - **Langform-Drafting hat andere Modellanforderungen als Kurzformfiktion.** Kontextadhärenz, konsistente Instruktionsbefolgung über lange Sitzungen und die Fähigkeit, die Stimme über mehrere Generierungsaufrufe beizubehalten, sind die entscheidenden Faktoren. Die Zeilen unten sind Ausgangspunkte aus d
 - Qwen3.8-27B oder Gemma 4 31B
 - Qwen3.8-27B oder Llama 3.3 70B
@@ -1045,7 +1045,7 @@
 - [novelmage.com](https://novelmage.com/)
 - Application de bureau payante ; se connecte à Ollama et LM Studio
 - Romanciers qui suivent personnages et lieux avec un modèle local
-- Une intégration simple pour commencer : Obsidian + le plugin Copilot pointant vers Ollama. Le document de session, les chapitres du manuscrit et la génération dans la même appli sans changement de contexte. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian-2026) pour l
+- Une intégration simple pour commencer : Obsidian + le plugin Copilot pointant vers Ollama. Le document de session, les chapitres du manuscrit et la génération dans la même appli sans changement de contexte. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian) pour l
 - **Le long format a des exigences différentes de la fiction courte.** L\'adhérence au contexte, la cohérence du suivi des instructions sur des sessions longues et la capacité à maintenir la voix sur plusieurs appels de génération sont les facteurs décisifs. Les lignes ci-dessous sont des points de dé
 - Qwen3.8-27B ou Gemma 4 31B
 - Qwen3.8-27B ou Llama 3.3 70B
@@ -1093,7 +1093,7 @@
 - [novelmage.com](https://novelmage.com/)
 - 有料のデスクトップアプリ。OllamaとLM Studioに接続
 - キャラクターや場所を追跡しながらローカルモデルで書きたい小説家
-- 始めやすいシンプルな統合：ObsidianにOllamaを向けたCopilotプラグイン。セッションドキュメントはObsidianノートに、原稿の章は同じVaultに、コンテキストを切り替えることなく同じアプリで直接生成できます。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian-2026)を参照。
+- 始めやすいシンプルな統合：ObsidianにOllamaを向けたCopilotプラグイン。セッションドキュメントはObsidianノートに、原稿の章は同じVaultに、コンテキストを切り替えることなく同じアプリで直接生成できます。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian)を参照。
 - **長編執筆には短編フィクションとは異なるモデル要件があります。** コンテキスト遵守性、長いセッションにわたる命令追随の一貫性、複数の生成呼び出しにわたって声を維持する能力が意思決定に関連する要素です。以下の行は各モデルカードに基づく出発点であり、PromptQuorumはこれらのモデルを小説向けに評価していません。公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しないため、自分のシーンで2つの候補を試してください。Command A+（総パラメータ2,180億、アクティブ250億、Apache 2.0）やMistral Large 4（総パラメータ1兆、Mistral
 - Qwen3.8-27BまたはGemma 4 31B
 - Qwen3.8-27BまたはLlama 3.3 70B
@@ -1137,7 +1137,7 @@
 - 希望在一个应用里管理结构、人物并使用本地AI的作者
 - [novelmage.com](https://novelmage.com/)
 - 付费桌面应用；可连接Ollama和LM Studio
-- 一个便于上手的简单集成：Obsidian＋指向Ollama的Copilot插件。会话文档在Obsidian笔记中，手稿章节在同一个Vault中，无需切换上下文即可在同一应用中直接生成。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian-2026)深度指南。
+- 一个便于上手的简单集成：Obsidian＋指向Ollama的Copilot插件。会话文档在Obsidian笔记中，手稿章节在同一个Vault中，无需切换上下文即可在同一应用中直接生成。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian)深度指南。
 - **长篇写作与短篇小说的模型要求不同。** 上下文遵循性、跨长会话的指令跟随一致性，以及跨多次生成调用维持声音的能力，是决策相关因素。下面各行是取自各模型卡的起点；PromptQuorum未针对小说写作评测这些模型，公开的创意写作排行榜对模型的排名也互不一致，因此请用自己的一个场景测试两个候选模型。Command A+（总参数2,180亿，激活250亿，Apache 2.0）和Mistral Large 4（总参数1万亿，Mistral Ecosystem Open-Weight许可）等服务器级开源模型超出了消费级硬件的范围。关于所有使用场景的更广泛模型概览，参见[本地LLM最佳选择2026]
 - Qwen3.8-27B或Llama 3.3 70B
 - 基于Seed-OSS-36B；Nous Research称其对齐总体中立、拒答率较低；Apache-2.0许可证；混合推理模式
@@ -1230,7 +1230,7 @@
 - [novelmage.com](https://novelmage.com/)
 - تطبيق سطح مكتب مدفوع؛ يتصل بـ Ollama وLM Studio
 - الروائيون الذين يتتبعون الشخصيات والأماكن بنموذج محلي
-- تكامل بسيط للبدء هو Obsidian + إضافة Copilot موجَّهة لـ Ollama. وثيقة جلستك تعيش في ملاحظة Obsidian، وفصول مخطوطتك تعيش في نفس المستودع، وتولِّد مباشرة في نفس التطبيق دون تبديل السياق. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian-2026) للدليل التفصيلي.
+- تكامل بسيط للبدء هو Obsidian + إضافة Copilot موجَّهة لـ Ollama. وثيقة جلستك تعيش في ملاحظة Obsidian، وفصول مخطوطتك تعيش في نفس المستودع، وتولِّد مباشرة في نفس التطبيق دون تبديل السياق. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian) للدليل التفصيلي.
 - **للكتابة الطويلة متطلبات نماذج مختلفة عن الخيال القصير.** الالتزام بالسياق والاتساق في اتباع التعليمات عبر جلسات ممتدة والقدرة على الحفاظ على الصوت عبر استدعاءات توليد متعددة هي العوامل الحاسمة. الصفوف أدناه نقاط انطلاق مأخوذة من بطاقة كل نموذج؛ لم تقيّم PromptQuorum هذه النماذج للخيال، وتصنّف لوحا
 - Qwen3.8-27B أو Gemma 4 31B
 - Qwen3.8-27B أو Llama 3.3 70B
@@ -1282,7 +1282,7 @@
 - [novelmage.com](https://novelmage.com/)
 - 유료 데스크톱 앱; Ollama와 LM Studio에 연결
 - 인물·장소를 추적하며 로컬 모델로 쓰려는 소설가
-- 시작하기에 간단한 통합은 Ollama를 가리키는 Obsidian + Copilot 플러그인입니다. 세션 문서는 Obsidian 노트에 있고, 원고 챕터는 동일한 vault에 있으며, 컨텍스트 전환 없이 동일한 앱에서 직접 생성합니다. Copilot 플러그인은 선택한 텍스트 또는 현재 노트를 Ollama에 전달하고 인라인으로 완성을 반환합니다. 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian-2026)을 참조하십시오.
+- 시작하기에 간단한 통합은 Ollama를 가리키는 Obsidian + Copilot 플러그인입니다. 세션 문서는 Obsidian 노트에 있고, 원고 챕터는 동일한 vault에 있으며, 컨텍스트 전환 없이 동일한 앱에서 직접 생성합니다. Copilot 플러그인은 선택한 텍스트 또는 현재 노트를 Ollama에 전달하고 인라인으로 완성을 반환합니다. 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian)을 참조하십시오.
 - **장문 집필은 단편 소설과 다른 모델 요구 사항을 가집니다.** 컨텍스트 준수, 긴 세션에 걸친 일관된 지시 따르기, 여러 생성 호출에 걸쳐 목소리를 유지하는 능력이 결정적 요소입니다. 아래 행은 각 모델 카드에서 가져온 출발점이며, PromptQuorum은 이 모델들을 소설용으로 평가하지 않았습니다. 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다르므로, 본인의 장면으로 두 후보를 시험하십시오. Command A+(총 파라미터 2,180억 개, 활성 250억 개, Apache 2.0)와 Mistral Large 4(총 1조 
 - Qwen3.8-27B 또는 Gemma 4 31B
 - Qwen3.8-27B 또는 Llama 3.3 70B

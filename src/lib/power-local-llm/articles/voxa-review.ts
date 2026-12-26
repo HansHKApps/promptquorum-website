@@ -187,7 +187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'You need a fully local, zero-configuration voice assistant — the project\'s setup steps use a cloud provider API key (Gemini Live), and local-only operation requires you to set up the self-hosted daemon yourself',
               'You want a mobile app rather than a desktop tool — Voxa targets Windows, macOS, and Linux desktop, not iOS or Android',
-              'You need a fully documented, end-to-end open-source voice pipeline (speech-to-text, LLM, text-to-speech) with every component specified — see [Build a Local Voice Assistant on Your Phone](/power-local-llm/voice-assistant-local-mobile-offline) or [Build a Local Voice Assistant: Full Guide](/power-local-llm/build-local-voice-assistant-2026) for that kind of fully specified pipeline',
+              'You need a fully documented, end-to-end open-source voice pipeline (speech-to-text, LLM, text-to-speech) with every component specified — see [Build a Local Voice Assistant on Your Phone](/power-local-llm/voice-assistant-local-mobile-offline) or [Build a Local Voice Assistant: Full Guide](/power-local-llm/build-local-voice-assistant) for that kind of fully specified pipeline',
             ],
           },
         ],
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Build a Local Voice Assistant: Full Guide (2026)](/power-local-llm/build-local-voice-assistant-2026) — a fully specified open-source voice pipeline (speech-to-text, local LLM, text-to-speech) for readers who want every component documented.',
+          '[Build a Local Voice Assistant: Full Guide (2026)](/power-local-llm/build-local-voice-assistant) — a fully specified open-source voice pipeline (speech-to-text, local LLM, text-to-speech) for readers who want every component documented.',
           '[Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud)](/power-local-llm/voice-assistant-local-mobile-offline) — the mobile-focused counterpart, with latency and battery figures.',
           '[Local Whisper STT Comparison 2026](/power-local-llm/local-whisper-stt-comparison) — for readers comparing local speech-to-text options rather than a hybrid cloud/local app like Voxa.',
           '[Local TTS and Voice Cloning: Piper, Coqui, XTTS](/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — local text-to-speech options for a fully offline voice pipeline.',
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'ein vollständig lokaler, einrichtungsfreier Sprachassistent gewünscht wird — die Einrichtungsschritte des Projekts verwenden einen Cloud-API-Schlüssel (Gemini Live), und rein lokaler Betrieb erfordert die eigene Einrichtung des selbst gehosteten Daemons',
               'eine mobile App statt eines Desktop-Tools gewünscht wird — Voxa zielt auf Windows-, macOS- und Linux-Desktop, nicht auf iOS oder Android',
-              'eine vollständig dokumentierte End-to-End-Open-Source-Sprachpipeline (Speech-to-Text, LLM, Text-to-Speech) mit jeder spezifizierten Komponente gewünscht wird — siehe [Einen lokalen Sprachassistenten auf dem Smartphone bauen](/de/power-local-llm/voice-assistant-local-mobile-offline) oder [Einen lokalen Sprachassistenten bauen: Vollständige Anleitung](/de/power-local-llm/build-local-voice-assistant-2026) für eine solche vollständig spezifizierte Pipeline',
+              'eine vollständig dokumentierte End-to-End-Open-Source-Sprachpipeline (Speech-to-Text, LLM, Text-to-Speech) mit jeder spezifizierten Komponente gewünscht wird — siehe [Einen lokalen Sprachassistenten auf dem Smartphone bauen](/de/power-local-llm/voice-assistant-local-mobile-offline) oder [Einen lokalen Sprachassistenten bauen: Vollständige Anleitung](/de/power-local-llm/build-local-voice-assistant) für eine solche vollständig spezifizierte Pipeline',
             ],
           },
         ],
@@ -529,7 +529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Einen lokalen Sprachassistenten bauen: Vollständige Anleitung (2026)](/de/power-local-llm/build-local-voice-assistant-2026) — eine vollständig spezifizierte Open-Source-Sprachpipeline (Speech-to-Text, lokales LLM, Text-to-Speech) für Leser, die jede Komponente dokumentiert haben möchten.',
+          '[Einen lokalen Sprachassistenten bauen: Vollständige Anleitung (2026)](/de/power-local-llm/build-local-voice-assistant) — eine vollständig spezifizierte Open-Source-Sprachpipeline (Speech-to-Text, lokales LLM, Text-to-Speech) für Leser, die jede Komponente dokumentiert haben möchten.',
           '[Einen lokalen Sprachassistenten auf dem Smartphone bauen: Whisper + lokales LLM (ohne Cloud)](/de/power-local-llm/voice-assistant-local-mobile-offline) — das mobile Gegenstück, mit Latenz- und Akkuwerten.',
           '[Vergleich lokaler Whisper-STT-Optionen 2026](/de/power-local-llm/local-whisper-stt-comparison) — für Leser, die lokale Speech-to-Text-Optionen statt einer hybriden Cloud/lokal-App wie Voxa vergleichen möchten.',
           '[Lokale TTS und Voice Cloning: Piper, Coqui, XTTS](/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — lokale Text-to-Speech-Optionen für eine vollständig offline nutzbare Sprachpipeline.',
@@ -723,7 +723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'un assistant vocal entièrement local, sans aucune configuration, est nécessaire — les étapes d\'installation du projet utilisent une clé API cloud (Gemini Live), et un fonctionnement purement local exige de configurer soi-même le démon auto-hébergé',
               'une application mobile est recherchée plutôt qu\'un outil de bureau — Voxa cible le bureau Windows, macOS et Linux, pas iOS ou Android',
-              'une pipeline vocale open source de bout en bout, entièrement documentée (reconnaissance vocale, LLM, synthèse vocale), avec chaque composant spécifié, est recherchée — voir [Construire un assistant vocal local sur son téléphone](/fr/power-local-llm/voice-assistant-local-mobile-offline) ou [Construire un assistant vocal local : guide complet](/fr/power-local-llm/build-local-voice-assistant-2026) pour ce type de pipeline entièrement spécifiée',
+              'une pipeline vocale open source de bout en bout, entièrement documentée (reconnaissance vocale, LLM, synthèse vocale), avec chaque composant spécifié, est recherchée — voir [Construire un assistant vocal local sur son téléphone](/fr/power-local-llm/voice-assistant-local-mobile-offline) ou [Construire un assistant vocal local : guide complet](/fr/power-local-llm/build-local-voice-assistant) pour ce type de pipeline entièrement spécifiée',
             ],
           },
         ],
@@ -797,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'À lire aussi',
         items: [
-          '[Construire un assistant vocal local : guide complet (2026)](/fr/power-local-llm/build-local-voice-assistant-2026) — une pipeline vocale open source entièrement spécifiée (reconnaissance vocale, LLM local, synthèse vocale) pour les lecteurs qui veulent chaque composant documenté.',
+          '[Construire un assistant vocal local : guide complet (2026)](/fr/power-local-llm/build-local-voice-assistant) — une pipeline vocale open source entièrement spécifiée (reconnaissance vocale, LLM local, synthèse vocale) pour les lecteurs qui veulent chaque composant documenté.',
           '[Construire un assistant vocal local sur son téléphone : Whisper + LLM local (sans cloud)](/fr/power-local-llm/voice-assistant-local-mobile-offline) — le pendant mobile, avec des chiffres de latence et d\'autonomie.',
           '[Comparatif des options Whisper STT locales 2026](/fr/power-local-llm/local-whisper-stt-comparison) — pour les lecteurs comparant des options de reconnaissance vocale locale plutôt qu\'une application hybride cloud/locale comme Voxa.',
           '[Synthèse vocale et clonage de voix locaux : Piper, Coqui, XTTS](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — options de synthèse vocale locale pour une pipeline vocale entièrement hors ligne.',
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'necesitas un asistente de voz totalmente local, sin configuración — los pasos de configuración del proyecto usan una clave API en la nube (Gemini Live), y el funcionamiento exclusivamente local requiere que configures tú mismo el daemon autoalojado',
               'buscas una app móvil en lugar de una herramienta de escritorio — Voxa está orientado a Windows, macOS y Linux de escritorio, no a iOS ni Android',
-              'necesitas una canalización de voz de código abierto completamente documentada de extremo a extremo (reconocimiento de voz, LLM, síntesis de voz) con cada componente especificado — consulta [Construye un asistente de voz local en tu teléfono](/es/power-local-llm/voice-assistant-local-mobile-offline) o [Construye un asistente de voz local: guía completa](/es/power-local-llm/build-local-voice-assistant-2026) para ese tipo de canalización totalmente especificada',
+              'necesitas una canalización de voz de código abierto completamente documentada de extremo a extremo (reconocimiento de voz, LLM, síntesis de voz) con cada componente especificado — consulta [Construye un asistente de voz local en tu teléfono](/es/power-local-llm/voice-assistant-local-mobile-offline) o [Construye un asistente de voz local: guía completa](/es/power-local-llm/build-local-voice-assistant) para ese tipo de canalización totalmente especificada',
             ],
           },
         ],
@@ -1065,7 +1065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Construye un asistente de voz local: guía completa (2026)](/es/power-local-llm/build-local-voice-assistant-2026) — una canalización de voz de código abierto totalmente especificada (reconocimiento de voz, LLM local, síntesis de voz) para quienes quieren cada componente documentado.',
+          '[Construye un asistente de voz local: guía completa (2026)](/es/power-local-llm/build-local-voice-assistant) — una canalización de voz de código abierto totalmente especificada (reconocimiento de voz, LLM local, síntesis de voz) para quienes quieren cada componente documentado.',
           '[Construye un asistente de voz local en tu teléfono: Whisper + LLM local (sin nube)](/es/power-local-llm/voice-assistant-local-mobile-offline) — la contraparte móvil, con cifras de latencia y batería.',
           '[Comparativa de opciones locales de Whisper STT 2026](/es/power-local-llm/local-whisper-stt-comparison) — para quienes comparan opciones de reconocimiento de voz local en lugar de una app híbrida nube/local como Voxa.',
           '[TTS local y clonación de voz: Piper, Coqui, XTTS](/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — opciones de síntesis de voz local para una canalización de voz totalmente sin conexión.',
@@ -1259,7 +1259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'você precisa de um assistente de voz totalmente local, sem configuração — as etapas de configuração do projeto usam uma chave de API em nuvem (Gemini Live), e o funcionamento exclusivamente local exige que você mesmo configure o daemon auto-hospedado',
               'você procura um app móvel em vez de uma ferramenta de desktop — o Voxa é voltado para desktop Windows, macOS e Linux, não para iOS ou Android',
-              'você precisa de um pipeline de voz de código aberto totalmente documentado, de ponta a ponta (reconhecimento de voz, LLM, síntese de voz), com cada componente especificado — veja [Construa um assistente de voz local no seu celular](/pt/power-local-llm/voice-assistant-local-mobile-offline) ou [Construa um assistente de voz local: guia completo](/pt/power-local-llm/build-local-voice-assistant-2026) para esse tipo de pipeline totalmente especificado',
+              'você precisa de um pipeline de voz de código aberto totalmente documentado, de ponta a ponta (reconhecimento de voz, LLM, síntese de voz), com cada componente especificado — veja [Construa um assistente de voz local no seu celular](/pt/power-local-llm/voice-assistant-local-mobile-offline) ou [Construa um assistente de voz local: guia completo](/pt/power-local-llm/build-local-voice-assistant) para esse tipo de pipeline totalmente especificado',
             ],
           },
         ],
@@ -1333,7 +1333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Construa um assistente de voz local: guia completo (2026)](/pt/power-local-llm/build-local-voice-assistant-2026) — um pipeline de voz de código aberto totalmente especificado (reconhecimento de voz, LLM local, síntese de voz) para quem quer cada componente documentado.',
+          '[Construa um assistente de voz local: guia completo (2026)](/pt/power-local-llm/build-local-voice-assistant) — um pipeline de voz de código aberto totalmente especificado (reconhecimento de voz, LLM local, síntese de voz) para quem quer cada componente documentado.',
           '[Construa um assistente de voz local no seu celular: Whisper + LLM local (sem nuvem)](/pt/power-local-llm/voice-assistant-local-mobile-offline) — o equivalente para dispositivos móveis, com números de latência e bateria.',
           '[Comparativo de opções locais de Whisper STT 2026](/pt/power-local-llm/local-whisper-stt-comparison) — para quem compara opções de reconhecimento de voz local em vez de um app híbrido nuvem/local como o Voxa.',
           '[TTS local e clonagem de voz: Piper, Coqui, XTTS](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — opções de síntese de voz local para um pipeline de voz totalmente offline.',
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               '追加設定不要で完全にローカルな音声アシスタントが必要な場合 — プロジェクトのセットアップ手順はクラウドAPIキー（Gemini Live）を使用しており、完全にローカルな運用には自分自身でセルフホスト型デーモンを設定する必要がある',
               'デスクトップツールではなくモバイルアプリを探している場合 — Voxaが対象とするのはWindows・macOS・Linuxのデスクトップであり、iOSやAndroidではない',
-              '各コンポーネントが明記された、完全に文書化されたエンドツーエンドのオープンソース音声パイプライン（音声認識・LLM・音声合成）が必要な場合 — そのような完全に仕様化されたパイプラインについては[スマートフォンでローカル音声アシスタントを構築する](/ja/power-local-llm/voice-assistant-local-mobile-offline)や[ローカル音声アシスタントを構築する：完全ガイド](/ja/power-local-llm/build-local-voice-assistant-2026)を参照',
+              '各コンポーネントが明記された、完全に文書化されたエンドツーエンドのオープンソース音声パイプライン（音声認識・LLM・音声合成）が必要な場合 — そのような完全に仕様化されたパイプラインについては[スマートフォンでローカル音声アシスタントを構築する](/ja/power-local-llm/voice-assistant-local-mobile-offline)や[ローカル音声アシスタントを構築する：完全ガイド](/ja/power-local-llm/build-local-voice-assistant)を参照',
             ],
           },
         ],
@@ -1601,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[ローカル音声アシスタントを構築する：完全ガイド（2026年）](/ja/power-local-llm/build-local-voice-assistant-2026) — すべてのコンポーネントが文書化された、完全に仕様化されたオープンソース音声パイプライン（音声認識、ローカルLLM、音声合成）。',
+          '[ローカル音声アシスタントを構築する：完全ガイド（2026年）](/ja/power-local-llm/build-local-voice-assistant) — すべてのコンポーネントが文書化された、完全に仕様化されたオープンソース音声パイプライン（音声認識、ローカルLLM、音声合成）。',
           '[スマートフォンでローカル音声アシスタントを構築する：Whisper + ローカルLLM（クラウド不要）](/ja/power-local-llm/voice-assistant-local-mobile-offline) — レイテンシとバッテリーの数値を含む、モバイル向けの対をなす記事。',
           '[ローカルWhisper STT比較2026](/ja/power-local-llm/local-whisper-stt-comparison) — Voxaのようなクラウド/ローカルのハイブリッドアプリではなく、ローカルの音声認識オプションを比較したい読者向け。',
           '[ローカルTTSと音声クローニング：Piper、Coqui、XTTS](/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 完全にオフラインな音声パイプラインのためのローカル音声合成オプション。',
@@ -1795,7 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               '需要零配置、完全本地的语音助手——该项目的设置步骤使用云端API密钥（Gemini Live），纯本地运行需要用户自行配置自托管守护进程',
               '寻找的是移动应用而非桌面工具——Voxa面向Windows、macOS和Linux桌面，而非iOS或Android',
-              '需要每个组件都明确说明的、完全文档化的端到端开源语音管线（语音转文本、LLM、文本转语音）——可参阅[在手机上搭建本地语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline)或[搭建本地语音助手：完整指南](/zh/power-local-llm/build-local-voice-assistant-2026)，了解这类完全明确说明的管线',
+              '需要每个组件都明确说明的、完全文档化的端到端开源语音管线（语音转文本、LLM、文本转语音）——可参阅[在手机上搭建本地语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline)或[搭建本地语音助手：完整指南](/zh/power-local-llm/build-local-voice-assistant)，了解这类完全明确说明的管线',
             ],
           },
         ],
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[搭建本地语音助手：完整指南（2026年）](/zh/power-local-llm/build-local-voice-assistant-2026) — 一套完全说明的开源语音管线（语音转文本、本地LLM、文本转语音），适合希望每个组件都有文档记录的读者。',
+          '[搭建本地语音助手：完整指南（2026年）](/zh/power-local-llm/build-local-voice-assistant) — 一套完全说明的开源语音管线（语音转文本、本地LLM、文本转语音），适合希望每个组件都有文档记录的读者。',
           '[在手机上搭建本地语音助手：Whisper + 本地LLM（无需云端）](/zh/power-local-llm/voice-assistant-local-mobile-offline) — 面向移动端的对应文章，附有延迟和电池数据。',
           '[本地Whisper语音识别对比2026](/zh/power-local-llm/local-whisper-stt-comparison) — 适合想比较本地语音识别选项，而非Voxa这类云端/本地混合应用的读者。',
           '[本地文本转语音与声音克隆：Piper、Coqui、XTTS](/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 用于完全离线语音管线的本地文本转语音选项。',
@@ -2063,7 +2063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'كنت تحتاج إلى مساعد صوتي محلي بالكامل وبلا أي تهيئة — تستخدم خطوات الإعداد في المشروع مفتاح API سحابياً (Gemini Live)، ويتطلب التشغيل المحلي حصرياً تهيئة الخدمة الخلفية ذاتية الاستضافة بنفسك',
               'كنت تبحث عن تطبيق للهاتف المحمول وليس أداة لسطح المكتب — يستهدف Voxa سطح مكتب Windows وmacOS وLinux، وليس iOS أو Android',
-              'كنت تحتاج إلى خط أنابيب صوتي مفتوح المصدر موثق بالكامل من طرف إلى طرف (تحويل الصوت إلى نص، نموذج لغوي، تحويل النص إلى صوت) مع تحديد كل مكوّن — راجع [بناء مساعد صوتي محلي على هاتفك](/ar/power-local-llm/voice-assistant-local-mobile-offline) أو [بناء مساعد صوتي محلي: دليل كامل](/ar/power-local-llm/build-local-voice-assistant-2026) لهذا النوع من خطوط الأنابيب المحددة بالكامل',
+              'كنت تحتاج إلى خط أنابيب صوتي مفتوح المصدر موثق بالكامل من طرف إلى طرف (تحويل الصوت إلى نص، نموذج لغوي، تحويل النص إلى صوت) مع تحديد كل مكوّن — راجع [بناء مساعد صوتي محلي على هاتفك](/ar/power-local-llm/voice-assistant-local-mobile-offline) أو [بناء مساعد صوتي محلي: دليل كامل](/ar/power-local-llm/build-local-voice-assistant) لهذا النوع من خطوط الأنابيب المحددة بالكامل',
             ],
           },
         ],
@@ -2137,7 +2137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[بناء مساعد صوتي محلي: دليل كامل (2026)](/ar/power-local-llm/build-local-voice-assistant-2026) — خط أنابيب صوتي مفتوح المصدر محدد بالكامل (تحويل الصوت إلى نص، نموذج لغوي محلي، تحويل النص إلى صوت) للقراء الراغبين في توثيق كل مكوّن.',
+          '[بناء مساعد صوتي محلي: دليل كامل (2026)](/ar/power-local-llm/build-local-voice-assistant) — خط أنابيب صوتي مفتوح المصدر محدد بالكامل (تحويل الصوت إلى نص، نموذج لغوي محلي، تحويل النص إلى صوت) للقراء الراغبين في توثيق كل مكوّن.',
           '[بناء مساعد صوتي محلي على هاتفك: Whisper + نموذج لغوي محلي (بلا سحابة)](/ar/power-local-llm/voice-assistant-local-mobile-offline) — النظير الموجّه للهواتف المحمولة، مع أرقام زمن الاستجابة والبطارية.',
           '[مقارنة خيارات Whisper المحلية لتحويل الصوت إلى نص 2026](/ar/power-local-llm/local-whisper-stt-comparison) — للقراء الذين يقارنون خيارات تحويل الصوت إلى نص المحلية بدلاً من تطبيق هجين سحابي/محلي مثل Voxa.',
           '[تحويل النص إلى صوت واستنساخ الصوت محلياً: Piper وCoqui وXTTS](/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — خيارات تحويل نص إلى صوت محلية لخط أنابيب صوتي يعمل دون اتصال بالكامل.',
@@ -2331,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               '완전히 로컬이면서 설정이 전혀 필요 없는 음성 어시스턴트가 필요한 경우 — 프로젝트의 설정 단계는 클라우드 API 키(Gemini Live)를 사용하며, 로컬 전용 운영을 하려면 셀프 호스팅 데몬을 직접 설정해야 함',
               '데스크톱 도구가 아니라 모바일 앱을 찾고 있는 경우 — Voxa는 iOS나 Android가 아니라 Windows, macOS, Linux 데스크톱을 대상으로 함',
-              '모든 구성 요소가 명시된, 완전히 문서화된 종단 간 오픈소스 음성 파이프라인(음성 인식, LLM, 음성 합성)이 필요한 경우 — 이런 완전히 명시된 파이프라인에 대해서는 [휴대폰에서 로컬 음성 어시스턴트 구축하기](/ko/power-local-llm/voice-assistant-local-mobile-offline) 또는 [로컬 음성 어시스턴트 구축: 완전 가이드](/ko/power-local-llm/build-local-voice-assistant-2026)를 참고',
+              '모든 구성 요소가 명시된, 완전히 문서화된 종단 간 오픈소스 음성 파이프라인(음성 인식, LLM, 음성 합성)이 필요한 경우 — 이런 완전히 명시된 파이프라인에 대해서는 [휴대폰에서 로컬 음성 어시스턴트 구축하기](/ko/power-local-llm/voice-assistant-local-mobile-offline) 또는 [로컬 음성 어시스턴트 구축: 완전 가이드](/ko/power-local-llm/build-local-voice-assistant)를 참고',
             ],
           },
         ],
@@ -2405,7 +2405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[로컬 음성 어시스턴트 구축: 완전 가이드(2026년)](/ko/power-local-llm/build-local-voice-assistant-2026) — 모든 구성 요소가 문서화되기를 원하는 독자를 위한, 완전히 명시된 오픈소스 음성 파이프라인(음성 인식, 로컬 LLM, 음성 합성).',
+          '[로컬 음성 어시스턴트 구축: 완전 가이드(2026년)](/ko/power-local-llm/build-local-voice-assistant) — 모든 구성 요소가 문서화되기를 원하는 독자를 위한, 완전히 명시된 오픈소스 음성 파이프라인(음성 인식, 로컬 LLM, 음성 합성).',
           '[휴대폰에서 로컬 음성 어시스턴트 구축하기: Whisper + 로컬 LLM(클라우드 불필요)](/ko/power-local-llm/voice-assistant-local-mobile-offline) — 지연 시간과 배터리 수치를 포함한 모바일 중심의 대응편.',
           '[로컬 Whisper STT 비교 2026](/ko/power-local-llm/local-whisper-stt-comparison) — Voxa와 같은 클라우드/로컬 하이브리드 앱이 아니라 로컬 음성 인식 옵션을 비교하려는 독자를 위한 글.',
           '[로컬 TTS 및 음성 클로닝: Piper, Coqui, XTTS](/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 완전히 오프라인인 음성 파이프라인을 위한 로컬 텍스트 음성 변환 옵션.',

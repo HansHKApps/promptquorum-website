@@ -338,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reins Review](/power-local-llm/reins-review) — another iPhone client for your own server.',
           '[Local AI on iPhone](/power-local-llm/local-ai-on-iphone-guide) — what works on a phone and what does not.',
-          '[Best Local AI Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone-2026) — the wider roundup.',
+          '[Best Local AI Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone) — the wider roundup.',
           '[The Complete Local LLM Software Directory](/directory) — more local AI tools.',
         ],
       },
@@ -673,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reins Rezension](/de/power-local-llm/reins-review) — ein weiterer iPhone-Client für den eigenen Server.',
           '[Lokale KI auf dem iPhone](/de/power-local-llm/local-ai-on-iphone-guide) — was auf dem Telefon geht und was nicht.',
-          '[Die besten Apps für lokale KI auf dem iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026) — der größere Überblick.',
+          '[Die besten Apps für lokale KI auf dem iPhone](/de/power-local-llm/best-local-llm-apps-iphone) — der größere Überblick.',
           '[Das komplette Verzeichnis lokaler LLM-Software](/de/directory) — weitere Werkzeuge für lokale KI.',
         ],
       },
@@ -1008,7 +1008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reseña de Reins](/es/power-local-llm/reins-review) — otro cliente de iPhone para tu servidor.',
           '[IA local en el iPhone](/es/power-local-llm/local-ai-on-iphone-guide) — qué funciona en el teléfono y qué no.',
-          '[Las mejores apps de IA local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el panorama más amplio.',
+          '[Las mejores apps de IA local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone) — el panorama más amplio.',
           '[El directorio completo de software LLM local](/es/directory) — más herramientas de IA local.',
         ],
       },
@@ -1343,7 +1343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Test de l\'application Reins](/fr/power-local-llm/reins-review) — un autre client iPhone pour votre serveur.',
           '[L’IA locale sur iPhone](/fr/power-local-llm/local-ai-on-iphone-guide) — ce qui marche sur le téléphone ou non.',
-          '[Les meilleures applis d’IA locale pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama complet.',
+          '[Les meilleures applis d’IA locale pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) — le panorama complet.',
           '[L’annuaire complet des logiciels LLM locaux](/fr/directory) — d’autres outils d’IA locale.',
         ],
       },
@@ -1678,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reinsレビュー](/ja/power-local-llm/reins-review) — 自分のサーバー向けの別のiPhoneクライアント。',
           '[iPhoneのローカルAI](/ja/power-local-llm/local-ai-on-iphone-guide) — スマホでできることとできないこと。',
-          '[iPhone向けローカルAIアプリのおすすめ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — より広い比較。',
+          '[iPhone向けローカルAIアプリのおすすめ](/ja/power-local-llm/best-local-llm-apps-iphone) — より広い比較。',
           '[ローカルLLMソフトウェア総合ディレクトリ](/ja/directory) — ほかのローカルAIツール。',
         ],
       },
@@ -2013,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do Reins](/pt/power-local-llm/reins-review) — outro cliente de iPhone para o seu servidor.',
           '[IA local no iPhone](/pt/power-local-llm/local-ai-on-iphone-guide) — o que funciona no telefone e o que não.',
-          '[Melhores apps de IA local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama mais amplo.',
+          '[Melhores apps de IA local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone) — o panorama mais amplo.',
           '[O diretório completo de software LLM local](/pt/directory) — mais ferramentas de IA local.',
         ],
       },
@@ -2348,7 +2348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة Reins](/ar/power-local-llm/reins-review) — عميل آخر على iPhone لخادمك.',
           '[الذكاء الاصطناعي المحلي على iPhone](/ar/power-local-llm/local-ai-on-iphone-guide) — ما يعمل على الهاتف وما لا يعمل.',
-          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لـ iPhone](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — استعراض أوسع.',
+          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لـ iPhone](/ar/power-local-llm/best-local-llm-apps-iphone) — استعراض أوسع.',
           '[الدليل الكامل لبرمجيات LLM المحلية](/ar/directory) — مزيد من أدوات الذكاء الاصطناعي المحلي.',
         ],
       },
@@ -2683,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reins评测](/zh/power-local-llm/reins-review) — 另一款连接自建服务器的iPhone客户端。',
           '[iPhone上的本地AI](/zh/power-local-llm/local-ai-on-iphone-guide) — 手机能做什么、不能做什么。',
-          '[iPhone本地AI应用推荐](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 更全面的盘点。',
+          '[iPhone本地AI应用推荐](/zh/power-local-llm/best-local-llm-apps-iphone) — 更全面的盘点。',
           '[本地LLM软件完整目录](/zh/directory) — 更多本地AI工具。',
         ],
       },
@@ -3018,7 +3018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reins 리뷰](/ko/power-local-llm/reins-review) — 자체 서버용 또 다른 iPhone 클라이언트.',
           '[iPhone의 로컬 AI](/ko/power-local-llm/local-ai-on-iphone-guide) — 휴대폰에서 되는 것과 안 되는 것.',
-          '[iPhone 로컬 AI 앱 추천](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — 더 넓은 비교.',
+          '[iPhone 로컬 AI 앱 추천](/ko/power-local-llm/best-local-llm-apps-iphone) — 더 넓은 비교.',
           '[로컬 LLM 소프트웨어 전체 디렉터리](/ko/directory) — 더 많은 로컬 AI 도구.',
         ],
       },

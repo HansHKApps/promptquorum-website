@@ -47,7 +47,7 @@
 - The Section Names No Certification Standard
 - <strong>Section 7-321 requires certification by UL or an equivalent nationally recognized testing laboratory and does not name a standard such as UL 1741 or UL 3700.</strong> PromptQuorum found no source that lists which kits on sale meet this wording and has not read any certificate. pv magazine US
 - EcoFlow\'s US page for the STREAM Ultra (read on 22 December 2026) lists USD 1,499 (regular price USD 1,599), shows several bundles as sold out and states that plug-in solar installation of the product is currently permitted in Utah, Maryland, Connecticut and Colorado. Its footnotes also say that, b
-- <strong>Ready to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary 
+- <strong>Ready to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary 
 - The Section Does Not Mention Leases or HOAs, and the Documents Read Do Not Address Codes
 - <strong>Section 7-321 does not mention landlords, leases, tenants or homeowners\' associations.</strong> PromptQuorum read the section in the Chapter text on 22 December 2026 and did not research Maryland property or condominium law, so ask your landlord, HOA or an attorney before installing.
 - None of the documents PromptQuorum read for this page (the Chapter, the fiscal and policy note, the Commission page, the BGE and Potomac Edison documents) says whether state or local electrical, building or fire codes apply to these devices or who inspects them. BGE\'s document adds that in an emerg
@@ -73,7 +73,7 @@
 - [Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview
 - [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares
 - [Is Balcony Solar Legal in Connecticut?](/prompt-bites/is-balcony-solar-legal-connecticut) -- how Connecticut PA 26-127 compares
-- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
+- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks
 - [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison
 - [Maryland General Assembly: HB 1532 bill page](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — status, Chapter 353, effective date field, read on 22 December 2026
 - [Chapter 353 of 2026 (PDF)](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — section 7-321, Sections 22 and 23, Governor\'s approval on May 12, 2026, read on 22 December 2026
@@ -135,7 +135,7 @@
 - EcoFlow STREAM Ultra Preis bei Amazon ansehen
 - <strong>Abschnitt 7-321 verlangt eine Zertifizierung durch UL oder ein gleichwertiges bundesweit anerkanntes Prüflabor und nennt keinen Standard wie UL 1741 oder UL 3700.</strong> PromptQuorum hat keine Quelle gefunden, die auflistet, welche angebotenen Kits diesen Wortlaut erfüllen, und hat kein Ze
 - Die US-Seite von EcoFlow zum STREAM Ultra (gelesen am 22. Dezember 2026) führt 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar) auf, zeigt mehrere Bundles als ausverkauft und nennt die Installation des Produkts als Steckersolar-Gerät derzeit in Utah, Maryland, Connecticut und Colorado zulässig. Ihr
-- <strong>Bereit, Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-bal
+- <strong>Bereit, Hardware zu vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-bal
 - Der Abschnitt nennt weder Mietverträge noch Eigentümergemeinschaften, und die gelesenen Dokumente äußern sich nicht zu Bauvorschriften
 - <strong>Abschnitt 7-321 erwähnt weder Vermieter noch Mietverträge, Mieter oder Eigentümergemeinschaften (HOAs).</strong> PromptQuorum hat den Abschnitt am 22. Dezember 2026 im Text des Chapters gelesen und das Miet- und Eigentumsrecht von Maryland nicht recherchiert; fragen Sie daher vor der Install
 - Keines der Dokumente, die PromptQuorum für diese Seite gelesen hat (das Chapter, die Fiscal and Policy Note, die Seite der Commission, die Dokumente von BGE und Potomac Edison), sagt, ob bundesstaatliche oder lokale Elektro-, Bau- oder Brandschutzvorschriften für diese Geräte gelten oder wer sie prü
@@ -161,7 +161,7 @@
 - [Steckersolar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states) -- Überblick Bundesstaat für Bundesstaat
 - [Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah) -- Vergleich mit Utahs HB 340
 - [Ist Balkonsolar in Connecticut legal?](/de/prompt-bites/is-balcony-solar-legal-connecticut) -- Vergleich mit Connecticuts PA 26-127
-- [Die besten Heimbatterien für Balkonsolar in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) -- Empfehlungen für Heimbatterien
+- [Die besten Heimbatterien für Balkonsolar in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us) -- Empfehlungen für Heimbatterien
 - [EcoFlow vs. Anker vs. Zendure](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- Vergleich der Ökosysteme
 - [Maryland General Assembly: Seite zu HB 1532](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — Status, Chapter 353, Feld zum Inkrafttreten, gelesen am 22. Dezember 2026
 - [Chapter 353 von 2026 (PDF)](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — Abschnitt 7-321, Sections 22 und 23, Genehmigung des Gouverneurs am 12. Mai 2026, gelesen am 22. Dezember 2026
@@ -223,7 +223,7 @@
 - Voir le prix de l\'EcoFlow STREAM Ultra sur Amazon
 - <strong>La section 7-321 exige une certification par UL ou un laboratoire d\'essai équivalent reconnu au niveau national, et ne nomme aucune norme comme UL 1741 ou UL 3700.</strong> PromptQuorum n\'a trouvé aucune source indiquant quels kits en vente répondent à ce libellé et n\'a lu aucun certifica
 - La page américaine d\'EcoFlow pour le STREAM Ultra (lue le 22 décembre 2026) indique 1 499 dollars (prix habituel 1 599 dollars), affiche plusieurs lots comme épuisés et indique que l\'installation du produit en solaire enfichable est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut 
-- <strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recommandations actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-
+- <strong>Prêt à comparer le matériel ?</strong> Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">recommandations actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-
 - La section ne mentionne ni baux ni copropriétés, et les documents lus ne traitent pas des codes du bâtiment
 - <strong>La section 7-321 ne mentionne ni propriétaires bailleurs, ni baux, ni locataires, ni associations de copropriétaires (HOA).</strong> PromptQuorum a lu la section dans le texte du Chapter le 22 décembre 2026 et n\'a pas recherché le droit du bail ni de la propriété du Maryland ; interrogez do
 - Aucun des documents que PromptQuorum a lus pour cette page (le Chapter, la Fiscal and Policy Note, la page de la Commission, les documents de BGE et de Potomac Edison) ne dit si des codes d\'électricité, de construction ou de sécurité incendie de l\'État ou des collectivités s\'appliquent à ces appa
@@ -251,7 +251,7 @@
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states) -- aperçu État par État
 - [Le solaire de balcon est-il légal dans l\'Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah) -- comparaison avec la HB 340 de l\'Utah
 - [Le solaire de balcon est-il légal dans le Connecticut ?](/fr/prompt-bites/is-balcony-solar-legal-connecticut) -- comparaison avec la PA 26-127 du Connecticut
-- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) -- recommandations de batteries domestiques
+- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us) -- recommandations de batteries domestiques
 - [EcoFlow, Anker et Zendure comparés](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparaison des écosystèmes
 - [Maryland General Assembly : page du HB 1532](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — statut, Chapter 353, champ d\'entrée en vigueur, lu le 22 décembre 2026
 - [Chapter 353 de 2026 (PDF)](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — section 7-321, Sections 22 et 23, approbation du gouverneur le 12 mai 2026, lu le 22 décembre 2026
@@ -299,7 +299,7 @@
 - AmazonでEcoFlow STREAM Ultraの価格を見る
 - <strong>第7-321条はULまたは同等の全国的に認められた試験機関による認証を求めており、UL 1741やUL 3700のような規格名は挙げていません。</strong>PromptQuorumは、どの販売中のキットがこの文言を満たすかを示す資料を見つけられず、認証書も読み取っていません。pv magazine USAは2026年12月17日に、Hoymilesが自社のプラグイン式キットについて、一緒に使う定義済みの部品群に対してCSA Groupが発行した、システムレベルで初のUL 3700認証を取得したと述べていると報じました。これは同社の主張であり、PromptQuorumは認証
 - EcoFlowの米国向けSTREAM Ultraのページ（2026年12月22日に読み取ったもの）は、1,499米ドル（通常価格1,599米ドル）を掲載し、複数のセットを売り切れと表示し、この製品のプラグイン式ソーラーとしての設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると記しています。同ページの脚注は、ユタ州のH.B. 340により、この製品の販売とプラグアンドプレイ設置はユタ州内に限られること、購入者が適用される法令を順守する責任を単独で負うことも述べています。これらはメーカーの主張であり、ページ上の2つの記述は互いに一致していません。掲載があることは、製品が
-- <strong>ハードウェアを比較しますか？</strong><a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker、Zendureの比
+- <strong>ハードウェアを比較しますか？</strong><a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker、Zendureの比
 - 第7-321条は賃貸契約とHOAに触れておらず、読み取った資料は建築規則にも触れていません
 - <strong>第7-321条は、家主、賃貸契約、賃借人、住宅所有者協会（HOA）のいずれにも触れていません。</strong>PromptQuorumは2026年12月22日にChapterの条文で第7-321条を読み取りましたが、メリーランド州の賃貸法や不動産法は調べていません。設置前に、家主、HOA、または弁護士に確認してください。
 - PromptQuorumがこのページのために読み取った資料（Chapter、Fiscal and Policy Note、委員会のページ、BGEおよびPotomac Edisonの資料）のいずれも、州や地域の電気、建築、消防の規則がこれらの機器に適用されるか、誰が検査するかを述べていません。BGEの資料は、バルコニーソーラー設備で緊急事態が起きた場合は9-1-1に電話するよう付け加えています。地域の建築・消防の担当部署と電気工事士に確認してください。
@@ -325,7 +325,7 @@
 - [米国の州別プラグイン式ソーラー法](/ja/balcony-solar/balcony-solar-legal-us-states) -- 州ごとの概要
 - [ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah) -- ユタ州のHB 340との比較
 - [コネチカット州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-connecticut) -- コネチカット州のPA 26-127との比較
-- [米国向けバルコニーソーラー用ホームバッテリーのおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) -- ホームバッテリーの推奨
+- [米国向けバルコニーソーラー用ホームバッテリーのおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us) -- ホームバッテリーの推奨
 - [EcoFlow、Anker、Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- エコシステムの比較
 - [メリーランド州議会：HB 1532のページ](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — 状況、Chapter 353、施行日の欄、2026年12月22日に読み取った
 - [2026年Chapter 353（PDF）](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — 第7-321条、第22条と第23条、2026年5月12日の知事の承認、2026年12月22日に読み取った
@@ -372,7 +372,7 @@
 - 在Amazon查看EcoFlow STREAM Ultra价格
 - <strong>第7-321条要求经UL或同等的全国认可检测实验室认证，但没有指明UL 1741或UL 3700之类的标准。</strong>PromptQuorum没有找到列出哪些在售套件符合这一措辞的来源，也没有阅读任何证书。pv magazine USA于2026年12月17日报道称，Hoymiles表示其插电式套件取得了首个系统级UL 3700认证，由CSA Group针对一组必须配合使用的指定部件签发；这是该公司的说法，PromptQuorum没有看到证书。
 - EcoFlow美国产品页面（2026年12月22日阅读）将STREAM Ultra标价为1,499美元（原价1,599美元），多个套装显示为售罄，并称该产品的插电式安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准。同一页面还在脚注中说明，由于犹他州H.B. 340的限制，该产品仅可在犹他州销售和即插即用安装，买家须自行负责遵守适用的法律法规。这些是厂商的说法，页面上的两处说法互相不一致；列出该产品并不意味着它符合第7-321条。
-- <strong>想比较硬件？</strong>可参考<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家庭电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统比较</a>。这只是产品链接，
+- <strong>想比较硬件？</strong>可参考<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">美国阳台太阳能家庭电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow对比Anker对比Zendure生态系统比较</a>。这只是产品链接，
 - 第7-321条没有提到租约和HOA，所读文件也未涉及建筑规范
 - <strong>第7-321条没有提到房东、租约、租户或房主协会（HOA）。</strong>PromptQuorum于2026年12月22日在Chapter文本中阅读了该条，没有研究马里兰州的租赁法和不动产法；因此，请在安装前询问你的房东、HOA或律师。
 - PromptQuorum为本页阅读的文件（Chapter、Fiscal and Policy Note、委员会页面、BGE和Potomac Edison的资料）都没有说明州或地方的电气、建筑或消防规范是否适用于这些设备，也没有说明由谁来检查。BGE的资料补充说，如果阳台太阳能装置发生紧急情况，请拨打9-1-1。请询问当地的建筑或消防部门以及电工。
@@ -392,7 +392,7 @@
 - [美国各州插电式太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states) -- 逐州概览
 - [犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah) -- 与犹他州HB 340的比较
 - [康涅狄格州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-connecticut) -- 与康涅狄格州PA 26-127的比较
-- [美国阳台太阳能最佳家庭电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家庭电池推荐
+- [美国阳台太阳能最佳家庭电池](/zh/balcony-solar/best-balcony-solar-home-battery-us) -- 家庭电池推荐
 - [EcoFlow对比Anker对比Zendure](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 生态系统比较
 - [马里兰州议会：HB 1532页面](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — 状态、Chapter 353、生效日期栏（2026年12月22日阅读）
 - [2026年Chapter 353（PDF）](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — 第7-321条、第22条和第23条、州长2026年5月12日批准（2026年12月22日阅读）
@@ -454,7 +454,7 @@
 - Ver el precio del EcoFlow STREAM Ultra en Amazon
 - <strong>La sección 7-321 exige certificación de UL o de un laboratorio de pruebas equivalente de reconocimiento nacional, y no nombra ninguna norma como UL 1741 o UL 3700.</strong> PromptQuorum no encontró ninguna fuente que indique qué kits a la venta cumplen esa redacción y no leyó ningún certific
 - La página estadounidense de EcoFlow para el STREAM Ultra (leída el 22 de diciembre de 2026) indica 1.499 dólares (precio habitual 1.599 dólares), muestra varios paquetes como agotados y señala que la instalación del producto como solar enchufable está permitida actualmente en Utah, Maryland, Connect
-- <strong>¿Listo para comparar hardware?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-v
+- <strong>¿Listo para comparar hardware?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-v
 - La sección no menciona contratos de alquiler ni HOA, y los documentos leídos no tratan los códigos de construcción
 - <strong>La sección 7-321 no menciona a arrendadores, contratos de alquiler, inquilinos ni asociaciones de propietarios (HOA).</strong> PromptQuorum leyó la sección en el texto del Chapter el 22 de diciembre de 2026 y no investigó el derecho de alquiler ni de propiedad de Maryland; por eso, consulta 
 - Ninguno de los documentos que PromptQuorum leyó para esta página (el Chapter, la Fiscal and Policy Note, la página de la Commission, los documentos de BGE y de Potomac Edison) dice si los códigos eléctricos, de construcción o de seguridad contra incendios estatales o locales se aplican a estos dispo
@@ -481,7 +481,7 @@
 - [Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado
 - [¿Es legal la energía solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah) -- comparación con la HB 340 de Utah
 - [¿Es legal la energía solar de balcón en Connecticut?](/es/prompt-bites/is-balcony-solar-legal-connecticut) -- comparación con la PA 26-127 de Connecticut
-- [Las mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) -- recomendaciones de baterías domésticas
+- [Las mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us) -- recomendaciones de baterías domésticas
 - [EcoFlow frente a Anker frente a Zendure](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparación de ecosistemas
 - [Maryland General Assembly: página del HB 1532](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — estado, Chapter 353, campo de entrada en vigor, leído el 22 de diciembre de 2026
 - [Chapter 353 de 2026 (PDF)](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — sección 7-321, Secciones 22 y 23, aprobación del gobernador el 12 de mayo de 2026, leído el 22 de diciembre de 2026
@@ -542,7 +542,7 @@
 - Ver o preço do EcoFlow STREAM Ultra na Amazon
 - <strong>A seção 7-321 exige certificação pela UL ou por um laboratório de testes equivalente de reconhecimento nacional e não nomeia nenhuma norma como UL 1741 ou UL 3700.</strong> A PromptQuorum não encontrou nenhuma fonte que informe quais kits à venda atendem a essa redação e não leu nenhum certi
 - A página americana da EcoFlow para o STREAM Ultra (lida em 22 de dezembro de 2026) informa 1.499 dólares (preço regular de 1.599 dólares), mostra vários pacotes como esgotados e diz que a instalação do produto como solar plug-in é atualmente permitida em Utah, Maryland, Connecticut e Colorado. As no
-- <strong>Pronto para comparar hardware?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendações atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure
+- <strong>Pronto para comparar hardware?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">recomendações atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure
 - A seção não menciona contratos de aluguel nem HOAs, e os documentos lidos não tratam de códigos de obras
 - <strong>A seção 7-321 não menciona locadores, contratos de aluguel, locatários nem associações de proprietários (HOAs).</strong> A PromptQuorum leu a seção no texto do Chapter em 22 de dezembro de 2026 e não pesquisou o direito de locação nem de propriedade de Maryland; por isso, pergunte ao seu loc
 - Nenhum dos documentos que a PromptQuorum leu para esta página (o Chapter, a Fiscal and Policy Note, a página da Commission, os documentos da BGE e da Potomac Edison) diz se códigos elétricos, de obras ou de segurança contra incêndio estaduais ou locais se aplicam a esses dispositivos, nem quem os fi
@@ -570,7 +570,7 @@
 - [Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) -- visão geral estado a estado
 - [A energia solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah) -- comparação com a HB 340 de Utah
 - [A energia solar de varanda é legal em Connecticut?](/pt/prompt-bites/is-balcony-solar-legal-connecticut) -- comparação com a PA 26-127 de Connecticut
-- [As melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) -- recomendações de baterias residenciais
+- [As melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us) -- recomendações de baterias residenciais
 - [EcoFlow versus Anker versus Zendure](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparação de ecossistemas
 - [Maryland General Assembly: página do HB 1532](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — situação, Chapter 353, campo de início de vigência, lido em 22 de dezembro de 2026
 - [Chapter 353 de 2026 (PDF)](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — seção 7-321, Seções 22 e 23, aprovação do governador em 12 de maio de 2026, lido em 22 de dezembro de 2026
@@ -631,7 +631,7 @@
 - اطّلع على سعر EcoFlow STREAM Ultra على Amazon
 - <strong>تشترط المادة 7-321 اعتمادًا من UL أو مختبر اختبار معادل معترف به وطنيًا، ولا تسمّي معيارًا مثل UL 1741 أو UL 3700.</strong> لم تجد PromptQuorum مصدرًا يذكر أي المجموعات المعروضة للبيع تستوفي هذه الصياغة، ولم تقرأ أي شهادة. وأفادت pv magazine USA في 17 ديسمبر 2026 بأن Hoymiles تقول إن مجموعته
 - تدرج صفحة منتج EcoFlow الأمريكية لجهاز STREAM Ultra (قُرئت في 22 ديسمبر 2026) سعره 1,499 دولارًا أمريكيًا (السعر المعتاد 1,599 دولارًا) مع عرض عدة حزم على أنها نفدت، وتذكر أن التركيب القابل للتوصيل لهذا المنتج مسموح حاليًا في يوتا وماريلاند وكونيتيكت وكولورادو. وتذكر حواشيها أيضًا أنه بسبب القانون H
-- <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل اختيارات بطاريات المنزل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
+- <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">أفضل اختيارات بطاريات المنزل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
 - لا تذكر المادة 7-321 عقود الإيجار ولا جمعيات الملاك، ولا تتناول الوثائق المقروءة مدونات البناء
 - <strong>لا تذكر المادة 7-321 المؤجّرين ولا عقود الإيجار ولا المستأجرين ولا جمعيات الملاك (HOA).</strong> قرأت PromptQuorum المادة في نص Chapter في 22 ديسمبر 2026 ولم تبحث في قانون الإيجار أو الملكية العقارية في ماريلاند؛ لذا اسأل مؤجّرك أو جمعية الملاك أو محاميًا قبل التركيب.
 - لا توضح أي من الوثائق التي قرأتها PromptQuorum لهذه الصفحة (Chapter وFiscal and Policy Note وصفحة اللجنة ووثائق BGE وPotomac Edison) ما إذا كانت مدونات الكهرباء أو البناء أو السلامة من الحريق على مستوى الولاية أو المحليات تنطبق على هذه الأجهزة، ولا من يفحصها. وتضيف وثيقة BGE أنه في حالة طارئة تتعلق 
@@ -659,7 +659,7 @@
 - [قوانين الطاقة الشمسية القابلة للتوصيل في الولايات الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) -- نظرة عامة ولاية بولاية
 - [هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah) -- مقارنة مع HB 340 في يوتا
 - [هل الطاقة الشمسية للشرفات قانونية في كونيتيكت؟](/ar/prompt-bites/is-balcony-solar-legal-connecticut) -- مقارنة مع PA 26-127 في كونيتيكت
-- [أفضل بطاريات المنزل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) -- توصيات بطاريات المنزل
+- [أفضل بطاريات المنزل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us) -- توصيات بطاريات المنزل
 - [EcoFlow مقابل Anker مقابل Zendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- مقارنة بين الأنظمة المتكاملة
 - [الجمعية العامة لماريلاند: صفحة HB 1532](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — الحالة وChapter 353 وحقل تاريخ السريان، قُرئت في 22 ديسمبر 2026
 - [Chapter 353 لسنة 2026 (PDF)](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — المادة 7-321 والمادتان 22 و23 واعتماد الحاكم في 12 مايو 2026، قُرئ في 22 ديسمبر 2026
@@ -709,7 +709,7 @@
 - Amazon에서 EcoFlow STREAM Ultra 가격 보기
 - <strong>제7-321조는 UL 또는 동등한 전국 공인 시험기관의 인증을 요구하며, UL 1741이나 UL 3700 같은 규격은 명시하지 않습니다.</strong> PromptQuorum은 판매 중인 어떤 키트가 이 문구를 충족하는지 알려 주는 자료를 찾지 못했고, 어떤 인증서도 읽지 않았습니다. pv magazine USA는 2026년 12월 17일에, Hoymiles가 자사 플러그인 키트가 함께 사용해야 하는 정해진 부품군에 대해 CSA Group이 발급한 최초의 시스템 수준 UL 3700 인증을 받았다고 밝혔다고 보도했습니
 - EcoFlow 미국 STREAM Ultra 페이지(2026년 12월 22일에 읽은 내용)는 1,499달러(정가 1,599달러)를 표시하고, 여러 번들을 품절로 표시하며, 이 제품의 플러그인 태양광 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 밝힙니다. 각주는 유타주 H.B. 340 때문에 이 제품의 판매와 플러그앤플레이 설치가 유타주에서만 가능하며 구매자가 적용되는 법규를 준수할 책임을 전적으로 진다고도 밝힙니다. 이는 제조사의 주장이며, 페이지의 두 진술은 서로 일치하지 않습니다. 목록에 있다고 해서 제품이 제
-- <strong>하드웨어를 비교해 보시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 현재 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow 대 Anker 대 Z
+- <strong>하드웨어를 비교해 보시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 현재 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow 대 Anker 대 Z
 - 제7-321조는 임대 계약과 HOA를 언급하지 않으며, 읽은 문서는 건축 규정도 다루지 않습니다
 - <strong>제7-321조는 임대인, 임대 계약, 임차인, 주택소유자협회(HOA)를 언급하지 않습니다.</strong> PromptQuorum은 2026년 12월 22일에 Chapter의 조문에서 이 조항을 읽었으며 메릴랜드주의 임대법이나 부동산법은 조사하지 않았습니다. 설치 전에 임대인, HOA 또는 변호사에게 문의하십시오.
 - PromptQuorum이 이 페이지를 위해 읽은 문서(Chapter, Fiscal and Policy Note, 위원회 페이지, BGE와 Potomac Edison 자료) 가운데 어느 것도 주 또는 지역의 전기, 건축, 소방 규정이 이런 기기에 적용되는지, 누가 검사하는지 밝히지 않습니다. BGE 자료는 발코니 태양광 설비에 관한 긴급 상황에서는 9-1-1에 전화하라고 덧붙입니다. 지역 건축 또는 소방 담당 부서와 전기 기술자에게 문의하십시오.
@@ -736,7 +736,7 @@
 - [미국 주별 플러그인 태양광 법](/ko/balcony-solar/balcony-solar-legal-us-states) -- 주별 개요
 - [유타주에서 발코니 태양광은 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah) -- 유타주 HB 340과 비교
 - [코네티컷주에서 발코니 태양광은 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-connecticut) -- 코네티컷주 PA 26-127과 비교
-- [미국 발코니 태양광용 최고의 홈 배터리](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 홈 배터리 추천
+- [미국 발코니 태양광용 최고의 홈 배터리](/ko/balcony-solar/best-balcony-solar-home-battery-us) -- 홈 배터리 추천
 - [EcoFlow 대 Anker 대 Zendure](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 생태계 비교
 - [메릴랜드 주의회: HB 1532 페이지](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS) — 상태, Chapter 353, 시행일 항목, 2026년 12월 22일에 읽은 내용
 - [2026년 Chapter 353(PDF)](https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf) — 제7-321조, 제22조와 제23조, 2026년 5월 12일 주지사 승인, 2026년 12월 22일에 읽은 내용

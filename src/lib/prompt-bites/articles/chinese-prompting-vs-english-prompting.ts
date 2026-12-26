@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '相关阅读',
         items: [
           '[SillyTavern中文角色扮演设置](/zh/prompt-bites/sillytavern-chinese-roleplay-setup) — Qwen3 + SillyTavern：中文角色卡配置与提示词优化。',
-          '[Qwen本地部署指南2026](/zh/local-llms/qwen-local-deployment-guide-2026) — 为中文创作场景优化本地Qwen3部署的完整指南。',
+          '[Qwen本地部署指南2026](/zh/local-llms/qwen-local-deployment-guide) — 为中文创作场景优化本地Qwen3部署的完整指南。',
         ],
       },
     },

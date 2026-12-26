@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) -- Overall ranking across all use cases',
+          '[Best Local LLMs 2026](/local-llms/best-local-llms) -- Overall ranking across all use cases',
           '[How Much VRAM Do Local LLMs Need?](/local-llms/how-much-vram-local-llm) -- Calculate memory requirements for any model and quantization',
           '[Local LLM Fine-Tuning Guide](/local-llms/fine-tuning-local-llms-lora) -- How LoRA fine-tuning works on consumer hardware',
           '[Ollama vs LM Studio Comparison](/local-llms/ollama-vs-lm-studio) -- Which tool suits creative workflows',
@@ -1110,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) -- Ranking general para todos los usos',
+          '[Mejores LLM locales 2026](/es/local-llms/best-local-llms) -- Ranking general para todos los usos',
           '[¿Cuánta VRAM necesitan los LLM locales?](/es/local-llms/how-much-vram-local-llm) -- Calcula los requisitos de memoria de cualquier modelo y cuantización',
           '[Guía de fine-tuning de LLM locales](/es/local-llms/fine-tuning-local-llms-lora) -- Cómo funciona el fine-tuning con LoRA en hardware de consumo',
           '[Ollama frente a LM Studio](/es/local-llms/ollama-vs-lm-studio) -- Qué herramienta encaja con flujos creativos',
@@ -1649,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) -- ترتيب عام لجميع الاستخدامات',
+          '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) -- ترتيب عام لجميع الاستخدامات',
           '[كم VRAM تحتاج نماذج LLM المحلية؟](/ar/local-llms/how-much-vram-local-llm) -- احسب متطلبات الذاكرة لأي نموذج وتكميم',
           '[دليل الضبط الدقيق لنماذج LLM المحلية](/ar/local-llms/fine-tuning-local-llms-lora) -- كيف يعمل الضبط الدقيق بـ LoRA على عتاد استهلاكي',
           '[مقارنة Ollama وLM Studio](/ar/local-llms/ollama-vs-lm-studio) -- أي أداة تناسب مسارات العمل الإبداعية',
@@ -2188,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) -- Ranking geral para todos os usos',
+          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) -- Ranking geral para todos os usos',
           '[Quanta VRAM os LLMs locais precisam?](/pt/local-llms/how-much-vram-local-llm) -- Calcule a memória necessária para qualquer modelo e quantização',
           '[Guia de fine-tuning de LLMs locais](/pt/local-llms/fine-tuning-local-llms-lora) -- Como o fine-tuning com LoRA funciona em hardware de consumo',
           '[Ollama versus LM Studio](/pt/local-llms/ollama-vs-lm-studio) -- Qual ferramenta combina com fluxos criativos',
@@ -2732,7 +2732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) -- Gesamtranking über alle Einsatzzwecke',
+          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) -- Gesamtranking über alle Einsatzzwecke',
           '[Wie viel VRAM brauchen lokale LLMs?](/de/local-llms/how-much-vram-local-llm) -- Speicherbedarf für jedes Modell und jede Quantisierung berechnen',
           '[Leitfaden: LLM-Fine-Tuning lokal](/de/local-llms/fine-tuning-local-llms-lora) -- Wie LoRA-Fine-Tuning auf Consumer-Hardware funktioniert',
           '[Ollama vs. LM Studio im Vergleich](/de/local-llms/ollama-vs-lm-studio) -- Welches Tool zu kreativen Workflows passt',
@@ -3271,7 +3271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) -- Classement général tous usages',
+          '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) -- Classement général tous usages',
           '[De combien de VRAM les LLM locaux ont-ils besoin ?](/fr/local-llms/how-much-vram-local-llm) -- Calculer la mémoire requise pour tout modèle et toute quantification',
           '[Guide du fine-tuning de LLM local](/fr/local-llms/fine-tuning-local-llms-lora) -- Comment fonctionne le fine-tuning LoRA sur du matériel grand public',
           '[Ollama ou LM Studio](/fr/local-llms/ollama-vs-lm-studio) -- Quel outil convient aux usages créatifs',
@@ -3818,7 +3818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[2026年のベストローカルLLM](/ja/local-llms/best-local-llms-2026) -- 全用途の総合ランキング',
+          '[2026年のベストローカルLLM](/ja/local-llms/best-local-llms) -- 全用途の総合ランキング',
           '[ローカルLLMに必要なVRAMはどれくらい？](/ja/local-llms/how-much-vram-local-llm) -- モデルと量子化ごとのメモリ要件を計算',
           '[ローカルLLMのファインチューニングガイド](/ja/local-llms/fine-tuning-local-llms-lora) -- 一般向けハードウェアでのLoRAファインチューニングの仕組み',
           '[OllamaとLM Studioの比較](/ja/local-llms/ollama-vs-lm-studio) -- 創作ワークフローに合うツール',
@@ -4357,7 +4357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026) -- 覆盖所有用途的综合排名',
+          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms) -- 覆盖所有用途的综合排名',
           '[本地LLM需要多少显存？](/zh/local-llms/how-much-vram-local-llm) -- 计算任意模型和量化方式的内存需求',
           '[本地LLM微调指南](/zh/local-llms/fine-tuning-local-llms-lora) -- LoRA微调在消费级硬件上如何运作',
           '[Ollama与LM Studio对比](/zh/local-llms/ollama-vs-lm-studio) -- 哪个工具更适合创作工作流',
@@ -4908,7 +4908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
-          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) -- 모든 용도의 종합 순위',
+          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) -- 모든 용도의 종합 순위',
           '[로컬 LLM에는 VRAM이 얼마나 필요한가요?](/ko/local-llms/how-much-vram-local-llm) -- 모델과 양자화별 메모리 요구량 계산',
           '[로컬 LLM 파인튜닝 가이드](/ko/local-llms/fine-tuning-local-llms-lora) -- 일반 소비자용 하드웨어에서 LoRA 파인튜닝이 작동하는 방식',
           '[Ollama와 LM Studio 비교](/ko/local-llms/ollama-vs-lm-studio) -- 창작 워크플로에 맞는 도구',

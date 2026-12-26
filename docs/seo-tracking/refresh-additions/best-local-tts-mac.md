@@ -72,7 +72,7 @@
 - [Kokoro-README auf GitHub](https://github.com/hexgrad/kokoro) — die MPS-Fallback-Einstellung für Apple Silicon.
 - [kokoro-onnx auf GitHub](https://github.com/thewh1teagle/kokoro-onnx) — Community-Weg für Kokoro über ONNX Runtime.
 - [Apple Support: Systemstimme auf dem Mac ändern](https://support.apple.com/de-de/guide/mac-help/mchlp2290/mac) — eingebaute Stimmen.
-- [Apple-Silicon-Leitfaden für lokale LLMs](/de/local-llms/apple-silicon-local-llm-guide-2026) — Speicherstufen, Metal-GPU-Beschleunigung und Mac-Auswahl für lokale KI über TTS hinaus.
+- [Apple-Silicon-Leitfaden für lokale LLMs](/de/local-llms/apple-silicon-local-llm-guide) — Speicherstufen, Metal-GPU-Beschleunigung und Mac-Auswahl für lokale KI über TTS hinaus.
 - [MLX vs. Ollama vs. llama.cpp auf Mac](/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — dasselbe MLX-Framework, das dieser Leitfaden für Kokoro behandelt, erklärt für lokale Sprachmodelle.
 - La plupart des comparatifs « meilleur TTS local » traitent tous les Mac de la même façon, mais Apple Silicon change quel moteur a réellement du sens. [Piper](/fr/power-local-llm/piper-tts-review) tourne entièrement sur le CPU et ne touche jamais le GPU — sur un Mac Apple Silicon ou Intel, il se comp
 - Utilisez Kokoro-82M (via le projet communautaire mlx-audio) si vous voulez un moteur TTS local qui tourne via le GPU Metal d\'Apple Silicon en utilisant le framework MLX d\'Apple — il est petit (82 millions de paramètres), sous licence Apache-2.0, et disponible en variantes quantifiées pour réduire 
@@ -106,7 +106,7 @@
 - [README de Kokoro sur GitHub](https://github.com/hexgrad/kokoro) — le réglage de repli MPS pour Apple Silicon.
 - [kokoro-onnx sur GitHub](https://github.com/thewh1teagle/kokoro-onnx) — voie communautaire ONNX Runtime pour Kokoro.
 - [Assistance Apple : changer la voix de votre Mac](https://support.apple.com/fr-fr/guide/mac-help/mchlp2290/mac) — voix intégrées.
-- [Guide LLM local Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide-2026) — niveaux de mémoire, accélération GPU Metal et choix de Mac pour l\'IA locale au-delà du TTS.
+- [Guide LLM local Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide) — niveaux de mémoire, accélération GPU Metal et choix de Mac pour l\'IA locale au-delà du TTS.
 - [MLX vs. Ollama vs. llama.cpp sur Mac](/fr/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — le même framework MLX couvert ici pour Kokoro, expliqué pour les modèles de langage locaux.
 - La mayoría de las comparativas de "mejor TTS local" tratan todos los Mac igual, pero Apple Silicon cambia qué motor tiene realmente sentido. [Piper](/es/power-local-llm/piper-tts-review) corre completamente en la CPU y nunca toca la GPU — en un Mac Apple Silicon o uno Intel, rinde más o menos igual.
 - Usa Kokoro-82M (vía el proyecto comunitario mlx-audio) si quieres un motor TTS local que corra en la GPU Metal de Apple Silicon usando el framework MLX propio de Apple — es pequeño (82 millones de parámetros), con licencia Apache-2.0, y disponible en variantes cuantizadas para menor uso de memoria. 
@@ -140,7 +140,7 @@
 - [README de Kokoro en GitHub](https://github.com/hexgrad/kokoro) — el ajuste de respaldo MPS para Apple Silicon.
 - [kokoro-onnx en GitHub](https://github.com/thewh1teagle/kokoro-onnx) — vía comunitaria ONNX Runtime para Kokoro.
 - [Soporte de Apple: cambiar la voz del Mac](https://support.apple.com/es-es/guide/mac-help/mchlp2290/mac) — voces integradas.
-- [Guía de LLM local para Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide-2026) — niveles de memoria, aceleración de GPU Metal y elección de Mac para IA local más allá del TTS.
+- [Guía de LLM local para Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide) — niveles de memoria, aceleración de GPU Metal y elección de Mac para IA local más allá del TTS.
 - [MLX vs. Ollama vs. llama.cpp en Mac](/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — el mismo framework MLX cubierto aquí para Kokoro, explicado para modelos de lenguaje locales.
 - A maioria dos comparativos de "melhor TTS local" trata todo Mac da mesma forma, mas o Apple Silicon muda qual mecanismo realmente faz sentido. O [Piper](/pt/power-local-llm/piper-tts-review) roda inteiramente na CPU e nunca toca na GPU — em um Mac Apple Silicon ou em um Intel, o desempenho é parecid
 - Use o Kokoro-82M (via o projeto comunitário mlx-audio) se você quer um mecanismo de TTS local que roda na GPU Metal do Apple Silicon usando o framework MLX da própria Apple — ele é pequeno (82 milhões de parâmetros), licenciado sob Apache-2.0, e disponível em variantes quantizadas para menor uso de 
@@ -174,7 +174,7 @@
 - [README do Kokoro no GitHub](https://github.com/hexgrad/kokoro) — o ajuste de fallback MPS para Apple Silicon.
 - [kokoro-onnx no GitHub](https://github.com/thewh1teagle/kokoro-onnx) — caminho comunitário ONNX Runtime para o Kokoro.
 - [Suporte da Apple: mudar a voz do Mac](https://support.apple.com/pt-br/guide/mac-help/mchlp2290/mac) — vozes integradas.
-- [Guia de LLM local para Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide-2026) — níveis de memória, aceleração de GPU Metal e escolha de Mac para IA local além do TTS.
+- [Guia de LLM local para Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide) — níveis de memória, aceleração de GPU Metal e escolha de Mac para IA local além do TTS.
 - [MLX vs. Ollama vs. llama.cpp no Mac](/pt/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — o mesmo framework MLX coberto aqui para o Kokoro, explicado para modelos de linguagem locais.
 - 「ベストなローカルTTS」比較記事の多くは、どのMacでも同じように扱いますが、Apple Siliconによって実際に理にかなうエンジンは変わります。[Piper](/ja/power-local-llm/piper-tts-review)はすべてCPU上で動作し、GPUには一切触れません — Apple SiliconのMacでもIntel Macでも、性能はほぼ同じです。[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)は、コミュニティプロジェクトである[mlx-audio](https://github.com/Blaizzy
 - Apple SiliconのMetal GPUを、Apple自身のMLXフレームワークを使って動かすローカルTTSエンジンが欲しいなら、Kokoro-82M(コミュニティのmlx-audioプロジェクト経由)を使ってください。小型(8200万パラメータ)でApache-2.0ライセンスであり、メモリ使用量を抑えるための量子化バリアントも用意されています。Apple SiliconでもIntelでも同じように動作する、可能な限りシンプルなセットアップが欲しいなら、Piperを使ってください。設計上CPUのみで動作し、Raspberry Piでもリアルタイムで動くように作られています。短い音声サン
@@ -204,7 +204,7 @@
 - [GitHubのKokoro README](https://github.com/hexgrad/kokoro) — Apple Silicon向けのMPSフォールバック設定。
 - [GitHubのkokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) — KokoroをONNX Runtimeで動かすコミュニティ版。
 - [Appleサポート: Macの読み上げ音声を変更する](https://support.apple.com/ja-jp/guide/mac-help/mchlp2290/mac) — 標準の音声。
-- [Apple Silicon local LLMガイド](/ja/local-llms/apple-silicon-local-llm-guide-2026) — メモリ階層、Metal GPUアクセラレーション、TTS以外のローカルAI向けのMac選び。
+- [Apple Silicon local LLMガイド](/ja/local-llms/apple-silicon-local-llm-guide) — メモリ階層、Metal GPUアクセラレーション、TTS以外のローカルAI向けのMac選び。
 - [MLX vs. Ollama vs. llama.cpp on Mac](/ja/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — このガイドがKokoroで扱っているのと同じMLXフレームワークを、ローカル言語モデル向けに解説。
 - 大多数"最佳本地 TTS"横评把每台 Mac 都一视同仁,但 Apple Silicon 实际上改变了哪个引擎才真正划算。[Piper](/zh/power-local-llm/piper-tts-review) 完全在 CPU 上运行,从不触碰 GPU —— 无论是在 Apple Silicon Mac 还是 Intel Mac 上,表现都差不多。[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) 可以通过社区项目 [mlx-audio](https://github.com/Blaizzy/mlx-audio),经由 Apple 
 - 如果你想要一个通过 Apple 自家 MLX 框架、真正跑在 Apple Silicon Metal GPU 上的本地 TTS 引擎,使用 Kokoro-82M(通过社区 mlx-audio 项目)——它体积小(8200 万参数)、采用 Apache-2.0 许可,并提供量化版本以降低内存占用。如果你想要在任何 Mac(无论 Apple Silicon 还是 Intel)上表现一致、尽可能简单的安装方式,使用 Piper——它在设计上只用 CPU,并且被设计为即使在 Raspberry Pi 上也能实时运行。只有在你特别需要从一段短音频样本克隆声音时才使用 XTTS v2——但要知道,它在 A
@@ -233,7 +233,7 @@
 - [GitHub 上的 Kokoro README](https://github.com/hexgrad/kokoro) —— Apple Silicon 的 MPS 回退设置。
 - [GitHub 上的 kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) —— 社区的 ONNX Runtime 运行方式。
 - [Apple 支持:更改 Mac 朗读文本的声音](https://support.apple.com/zh-cn/guide/mac-help/mchlp2290/mac) —— 自带声音。
-- [Apple Silicon 本地 LLM 指南](/zh/local-llms/apple-silicon-local-llm-guide-2026) —— 内存分级、Metal GPU 加速,以及 TTS 之外本地 AI 的 Mac 选购建议。
+- [Apple Silicon 本地 LLM 指南](/zh/local-llms/apple-silicon-local-llm-guide) —— 内存分级、Metal GPU 加速,以及 TTS 之外本地 AI 的 Mac 选购建议。
 - [MLX 对比 Ollama 对比 llama.cpp(Mac 版)](/zh/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) —— 本指南在 Kokoro 上涉及的同一个 MLX 框架,针对本地语言模型的解读。
 - تتعامل معظم مقالات "أفضل TTS محلي" مع كل جهاز Mac بالطريقة نفسها، لكن Apple Silicon يغيّر فعليًا أي محرك يكون منطقيًا. يعمل [Piper](/ar/power-local-llm/piper-tts-review) بالكامل على المعالج CPU ولا يلمس وحدة معالجة الرسومات GPU إطلاقًا — يعمل بأداء متقارب سواء على جهاز Mac بمعالج Apple Silicon أو بم
 - استخدم Kokoro-82M (عبر مشروع المجتمع mlx-audio) إذا أردت محرك TTS محليًا يعمل عبر وحدة GPU من نوع Metal الخاصة بمعالجات Apple Silicon باستخدام إطار عمل MLX الخاص بشركة Apple — فهو صغير الحجم (82 مليون معامل)، ومرخّص بموجب Apache-2.0، ومتوفر بصيغ مُكمَّمة (quantized) لتقليل استهلاك الذاكرة. استخدم Pi
@@ -266,7 +266,7 @@
 - [ملف README الخاص بـ Kokoro على GitHub](https://github.com/hexgrad/kokoro) — إعداد الرجوع في MPS على Apple Silicon.
 - [kokoro-onnx على GitHub](https://github.com/thewh1teagle/kokoro-onnx) — طريق مجتمعي لتشغيل Kokoro عبر ONNX Runtime.
 - [دعم Apple: تغيير صوت قراءة النص على Mac](https://support.apple.com/guide/mac-help/mchlp2290/mac) — الأصوات المدمجة.
-- [دليل نماذج اللغة المحلية على Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide-2026) — مستويات الذاكرة، وتسريع GPU من نوع Metal، واختيار جهاز Mac للذكاء الاصطناعي المحلي بما يتجاوز TTS.
+- [دليل نماذج اللغة المحلية على Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide) — مستويات الذاكرة، وتسريع GPU من نوع Metal، واختيار جهاز Mac للذكاء الاصطناعي المحلي بما يتجاوز TTS.
 - [MLX مقابل Ollama مقابل llama.cpp على Mac](/ar/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — إطار عمل MLX نفسه الذي يتناوله هذا الدليل بالنسبة لـ Kokoro، مشروحًا لنماذج اللغة المحلية.
 - 대부분의 "최고의 로컬 TTS" 비교 글은 모든 Mac을 동일하게 취급하지만, Apple Silicon에 따라 실제로 어떤 엔진이 적합한지가 달라집니다. [Piper](/ko/power-local-llm/piper-tts-review)는 전적으로 CPU에서 실행되며 GPU를 전혀 사용하지 않습니다 — Apple Silicon Mac에서든 Intel Mac에서든 성능이 거의 동일합니다. [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)은 커뮤니티 프로젝트인 [mlx-audio](htt
 - Apple의 자체 MLX 프레임워크를 사용해 Apple Silicon의 Metal GPU로 실행되는 로컬 TTS 엔진을 원한다면 Kokoro-82M(커뮤니티 mlx-audio 프로젝트 경유)을 사용하십시오. 크기가 작고(8,200만 파라미터) Apache-2.0 라이선스이며, 메모리 사용량을 줄이기 위한 양자화 변형도 제공됩니다. Apple Silicon과 Intel에서 동일하게 작동하는 가능한 한 간단한 설정을 원한다면 Piper를 사용하십시오. 설계상 CPU로만 작동하며 Raspberry Pi에서도 실시간으로 실행되도록 만들어졌
@@ -297,5 +297,5 @@
 - [GitHub의 Kokoro README](https://github.com/hexgrad/kokoro) — Apple Silicon용 MPS 폴백 설정.
 - [GitHub의 kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) — Kokoro를 ONNX Runtime으로 실행하는 커뮤니티 경로.
 - [Apple 지원: Mac이 텍스트를 읽는 음성 변경](https://support.apple.com/ko-kr/guide/mac-help/mchlp2290/mac) — 내장 음성.
-- [Apple Silicon 로컬 LLM 가이드](/ko/local-llms/apple-silicon-local-llm-guide-2026) — TTS를 넘어선 로컬 AI를 위한 메모리 계층, Metal GPU 가속, Mac 선택.
+- [Apple Silicon 로컬 LLM 가이드](/ko/local-llms/apple-silicon-local-llm-guide) — TTS를 넘어선 로컬 AI를 위한 메모리 계층, Metal GPU 가속, Mac 선택.
 - [Mac에서의 MLX 대 Ollama 대 llama.cpp](/ko/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — 이 가이드가 Kokoro에 대해 다루는 것과 동일한 MLX 프레임워크를 로컬 언어 모델 관점에서 설명합니다.

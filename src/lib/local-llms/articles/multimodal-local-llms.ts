@@ -122,7 +122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Related Reading',
           items: [
             '[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) -- Vision can help code understanding.',
-            '[Local RAG 2026](/local-llms/local-rag-2026) -- Combine vision with RAG for document processing.',
+            '[Local RAG 2026](/local-llms/local-rag) -- Combine vision with RAG for document processing.',
           ],
         },
         sources: {
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Lecturas relacionadas',
           items: [
             '[Mejores LLMs locales para programación](/es/local-llms/best-local-llms-for-coding) -- La visión puede ayudar a entender el código.',
-            '[RAG local 2026](/es/local-llms/local-rag-2026) -- Combina visión con RAG para el procesamiento de documentos.',
+            '[RAG local 2026](/es/local-llms/local-rag) -- Combina visión con RAG para el procesamiento de documentos.',
           ],
         },
         sources: {
@@ -389,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'قراءات ذات صلة',
           items: [
             '[أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) -- يمكن للرؤية المساعدة في فهم الشيفرة.',
-            '[RAG محلي 2026](/ar/local-llms/local-rag-2026) -- ادمج الرؤية مع RAG لمعالجة المستندات.',
+            '[RAG محلي 2026](/ar/local-llms/local-rag) -- ادمج الرؤية مع RAG لمعالجة المستندات.',
           ],
         },
         sources: {
@@ -530,7 +530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Weiterführende Literatur',
           items: [
             '[Best Local LLMs for Coding](/de/local-llms/best-local-llms-for-coding) -- Vision kann bei Code-Verständnis helfen.',
-            '[Local RAG 2026](/de/local-llms/local-rag-2026) -- Kombinieren Sie Vision mit RAG für Dokumentenverarbeitung.',
+            '[Local RAG 2026](/de/local-llms/local-rag) -- Kombinieren Sie Vision mit RAG für Dokumentenverarbeitung.',
           ],
         },
         sources: {
@@ -658,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Lectures complémentaires',
           items: [
             '[Meilleurs LLMs locaux pour coding](/fr/local-llms/best-local-llms-for-coding) -- Vision peut aider compréhension code.',
-            '[RAG local 2026](/fr/local-llms/local-rag-2026) -- Combinez vision avec RAG pour traitement documents.',
+            '[RAG local 2026](/fr/local-llms/local-rag) -- Combinez vision avec RAG pour traitement documents.',
           ],
         },
         sources: {
@@ -786,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '関連記事',
           items: [
             '[コーディング用最適なローカルLLM](/ja/local-llms/best-local-llms-for-coding) -- ビジョンはコード理解に役立ちます。',
-            '[ローカルRAG 2026](/ja/local-llms/local-rag-2026) -- ビジョンをRAGと組み合わせてドキュメント処理。',
+            '[ローカルRAG 2026](/ja/local-llms/local-rag) -- ビジョンをRAGと組み合わせてドキュメント処理。',
           ],
         },
         sources: {
@@ -914,7 +914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '相关阅读',
           items: [
             '[编码最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) -- 视觉可以帮助代码理解。',
-            '[本地RAG 2026](/zh/local-llms/local-rag-2026) -- 将视觉与RAG结合进行文档处理。',
+            '[本地RAG 2026](/zh/local-llms/local-rag) -- 将视觉与RAG结合进行文档处理。',
           ],
         },
         sources: {
@@ -1041,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Leituras relacionadas',
           items: [
             '[Melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding) -- A visão pode ajudar a entender o código.',
-            '[RAG local 2026](/pt/local-llms/local-rag-2026) -- Combine visão com RAG para o processamento de documentos.',
+            '[RAG local 2026](/pt/local-llms/local-rag) -- Combine visão com RAG para o processamento de documentos.',
           ],
         },
         sources: {
@@ -1181,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '관련 자료',
           items: [
             '[코딩에 최적화된 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) -- 비전은 코드 이해에 도움이 될 수 있습니다.',
-            '[로컬 RAG 2026](/ko/local-llms/local-rag-2026) -- 문서 처리를 위해 비전과 RAG를 결합하십시오.',
+            '[로컬 RAG 2026](/ko/local-llms/local-rag) -- 문서 처리를 위해 비전과 RAG를 결합하십시오.',
           ],
         },
         sources: {

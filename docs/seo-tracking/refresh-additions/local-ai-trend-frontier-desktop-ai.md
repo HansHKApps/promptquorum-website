@@ -37,9 +37,9 @@
 - **A DRAM shortage, not weak demand, turned the forecast into a price increase.** TrendForce's September 30, 2026 outlook expected conventional DRAM contract prices to rise another 10-15% quarter on quarter in the fourth quarter of 2026 and NAND 15-20% ([TrendForce](https://www.trendforce.com/pressce
 - The effects are visible in list prices: the Mac Studio with M5 Max starts at $2,499 where the previous Mac Studio started at [$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/), and The Register attributes the DGX Spark increase to memory costs. 
 - NVIDIA's RTX 5090 MSRP is still $1,999, but a [BuySellRAM survey](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) of asking prices on December 10-11, 2026 found retailers asking $7,099.99 and the cheapest new resale listing at $6,519.91.
-- For context on what actually fits inside a single-GPU workstation today and where that ceiling sits, see PromptQuorum's [local LLM workstation build guide](/local-llms/local-llm-workstation-build), [best workstation builds for local AI](/power-local-llm/best-workstation-build-local-ai-2026), and [lo
+- For context on what actually fits inside a single-GPU workstation today and where that ceiling sits, see PromptQuorum's [local LLM workstation build guide](/local-llms/local-llm-workstation-build), [best workstation builds for local AI](/power-local-llm/best-workstation-build-local-ai), and [lo
 - **Not for:** production services with many concurrent users, or anyone who needs Kimi K3.1 Pro or DeepSeek V4 Pro - that workload still needs a multi-GPU server or cluster.
-- Even at 512 GB, the largest open-weight frontier models do not fit a single desktop unit - see PromptQuorum's [analysis of frontier-scale open-weight models](/local-llms/glm-5-2-open-weights-frontier-2026), which covers GLM-5.2, the predecessor of GLM-5.3, for why that gap persists.
+- Even at 512 GB, the largest open-weight frontier models do not fit a single desktop unit - see PromptQuorum's [analysis of frontier-scale open-weight models](/local-llms/glm-5-2-open-weights-frontier), which covers GLM-5.2, the predecessor of GLM-5.3, for why that gap persists.
 - RTX 5090: $1,999 MSRP, asked $6,500-7,100
 - $2,499 to $22,299+ (US prices)
 - No. Apple (Mac Studio M5 Ultra), NVIDIA (DGX Spark and partner GB10 systems) and AMD (Ryzen AI Max+ 395 and PRO 495 mini PCs) all ship unified-memory desktops. Their memory sizes, bandwidth and prices differ, so compare the specific configuration, not the category.
@@ -167,7 +167,7 @@
 - Le prix public conseillé de la RTX 5090 de NVIDIA reste de 1 999 $, mais une [enquête BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) sur les prix demandés les 10 et 11 décembre 2026 a relevé des revendeurs à 7 099,99 $ et l'offre de revente neuve la moins chère à 6 5
 - Pour savoir ce qui tient réellement aujourd'hui dans une station de travail à GPU unique et où se situe ce plafond, consultez le [guide de construction de station de travail LLM locale](/fr/local-llms/local-llm-workstation-build), le [guide des meilleures configurations de station de travail pour l'
 - **Pas pour :** les services de production avec de nombreux utilisateurs simultanés, ni pour qui a besoin de Kimi K3.1 Pro ou DeepSeek V4 Pro : cette charge exige toujours un serveur multi-GPU ou un cluster.
-- Même à 512 Go, les plus grands modèles ouverts de pointe ne tiennent pas sur une seule machine de bureau - voir l'[analyse des modèles ouverts de pointe de PromptQuorum](/fr/local-llms/glm-5-2-open-weights-frontier-2026), qui traite de GLM-5.2, prédécesseur de GLM-5.3, pour comprendre pourquoi cet é
+- Même à 512 Go, les plus grands modèles ouverts de pointe ne tiennent pas sur une seule machine de bureau - voir l'[analyse des modèles ouverts de pointe de PromptQuorum](/fr/local-llms/glm-5-2-open-weights-frontier), qui traite de GLM-5.2, prédécesseur de GLM-5.3, pour comprendre pourquoi cet é
 - De 2 499 $ à 22 299 $+ (prix US)
 - Que signifie « de pointe » pour un modèle ?
 - Le Frontier Model Forum décrit l'IA de pointe comme les modèles à usage général qui constituent l'état de l'art, un ensemble qui évolue avec les progrès du domaine ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Les modèles ouverts de classe « pointe » sont donc les modèles ou
@@ -271,7 +271,7 @@
 - 影响体现在标价上:搭载 M5 Max 的 Mac Studio 起价$2,499,而上一代 Mac Studio 起价为[$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/),The Register 将 DGX Spark 的涨价归因于内存成本。据一份[价格汇总](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)(12月3日更新,并注明亚马逊此后已调价),128 GB 的 St
 - 英伟达 RTX 5090 的建议零售价仍为$1,999,但 [BuySellRAM 的调查](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)显示,2026年12月10-11日零售商报价为$7,099.99,最便宜的全新转售挂牌价为$6,519.91。
 - **不适合:**有大量并发用户的生产服务,或需要 Kimi K3.1 Pro、DeepSeek V4 Pro 的用户——这类负载仍需要多GPU服务器或集群。
-- 即使有512 GB,最大的开放权重前沿模型也装不进一台桌面设备——请参阅[PromptQuorum 对前沿规模开放权重模型的分析](/zh/local-llms/glm-5-2-open-weights-frontier-2026),该文涵盖 GLM-5.3 的前代 GLM-5.2,解释了这一差距为何持续存在。
+- 即使有512 GB,最大的开放权重前沿模型也装不进一台桌面设备——请参阅[PromptQuorum 对前沿规模开放权重模型的分析](/zh/local-llms/glm-5-2-open-weights-frontier),该文涵盖 GLM-5.3 的前代 GLM-5.2,解释了这一差距为何持续存在。
 - 前沿模型论坛(Frontier Model Forum)把前沿AI描述为构成当前最先进水平的通用模型,这一集合会随该领域的进展而变化([Frontier Model Forum](https://www.frontiermodelforum.org/about-us))。因此,前沿级开放权重模型就是最接近最佳封闭模型的开放模型,Epoch AI 以月数来衡量这一距离。这个词没有固定的参数量标准。
 - 512 GB 的 Mac Studio 能运行 GLM-5.3、DeepSeek V4 Pro 或 Kimi K3.1 Pro 吗?
 - 只能运行 GLM-5.3(或7630亿参数的 DeepSeek V4.1 Flash),而且很勉强。据 Macworld 2026年10月28日报道,512 GB 配置起价至少$22,299。按 PromptQuorum 的粗略计算,7530亿参数模型的4位权重约占380 GB,留给上下文缓存的空间有限。DeepSeek V4 Pro(1.6万亿参数)、Amazon Ergo(1.1万亿)和 Kimi K3.1 Pro(2.8万亿)大得多,需要多GPU服务器或集群。如此重度的量化还可能降低质量。
@@ -610,7 +610,7 @@
 - NVIDIA's RTX 5090 MSRP is still $1,999, but a [BuySellRAM survey](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) of asking prices on December 10-11, 2026 found retailers asking $7,099.99 and the cheapest new resale listing at $6,519.91.
 - Who Does Frontier-Class Desktop Compute Actually Matter For?
 - **This hardware tier matters for power users and small teams doing serious local AI work, not the average hobbyist running a chat assistant.** The relevant buyer already hits a hard capacity wall on a high-end gaming GPU - needing to load a 100B+ parameter open-weight model, fine-tune on private dat
-- For context on what actually fits inside a single-GPU workstation today and where that ceiling sits, see PromptQuorum's [local LLM workstation build guide](/local-llms/local-llm-workstation-build), [best workstation builds for local AI](/power-local-llm/best-workstation-build-local-ai-2026), and [lo
+- For context on what actually fits inside a single-GPU workstation today and where that ceiling sits, see PromptQuorum's [local LLM workstation build guide](/local-llms/local-llm-workstation-build), [best workstation builds for local AI](/power-local-llm/best-workstation-build-local-ai), and [lo
 - **Best for:** independent researchers and small AI teams running local fine-tuning or evaluation on open-weight models too large for a single gaming GPU.
 - **Best for:** privacy-focused engineering teams that need a large model's weights and inference entirely on-premises for compliance reasons.
 - **Best for:** developers prototyping against a model like DeepSeek V4 Flash or gpt-oss-120b before deciding whether to rent dedicated cloud GPU capacity.
@@ -618,7 +618,7 @@
 - **Not for:** production services with many concurrent users, or anyone who needs Kimi K3.1 Pro or DeepSeek V4 Pro - that workload still needs a multi-GPU server or cluster.
 - How Does This Fit Between a Gaming GPU and a Server Rack?
 - **Treat this desktop tier as a distinct middle rung, not a replacement for either end of the spectrum.** A single high-end gaming GPU remains the cheapest entry point for models up to roughly 30B parameters. A multi-GPU server rack remains the right choice for production inference serving many users
-- Even at 512 GB, the largest open-weight frontier models do not fit a single desktop unit - see PromptQuorum's [analysis of frontier-scale open-weight models](/local-llms/glm-5-2-open-weights-frontier-2026), which covers GLM-5.2, the predecessor of GLM-5.3, for why that gap persists.
+- Even at 512 GB, the largest open-weight frontier models do not fit a single desktop unit - see PromptQuorum's [analysis of frontier-scale open-weight models](/local-llms/glm-5-2-open-weights-frontier), which covers GLM-5.2, the predecessor of GLM-5.3, for why that gap persists.
 - Models up to ~30B that fit one GPU
 - RTX 5090: $1,999 MSRP, asked $6,500-7,100
 - 100B-700B models, quantized, offline
@@ -749,7 +749,7 @@
 - **Nicht geeignet für:** Produktionsdienste mit vielen gleichzeitigen Nutzern oder alle, die Kimi K3.1 Pro oder DeepSeek V4 Pro benötigen – dieses Lastprofil braucht weiterhin einen Multi-GPU-Server oder Cluster.
 - Wie fügt sich das zwischen Gaming-GPU und Server-Rack ein?
 - **Betrachten Sie diese Desktop-Stufe als eigenständige Zwischenstufe, nicht als Ersatz für eines der beiden Enden des Spektrums.** Eine einzelne High-End-Gaming-GPU bleibt der günstigste Einstieg für Modelle bis etwa 30 Mrd. Parameter. Ein Multi-GPU-Server-Rack bleibt die richtige Wahl für Produktio
-- Selbst mit 512 GB passen die größten offenen Frontier-Modelle nicht auf eine einzelne Desktop-Einheit – siehe die [Analyse offener Modelle auf Höchstleistungsniveau von PromptQuorum](/de/local-llms/glm-5-2-open-weights-frontier-2026), die GLM-5.2, den Vorgänger von GLM-5.3, behandelt und erklärt, wa
+- Selbst mit 512 GB passen die größten offenen Frontier-Modelle nicht auf eine einzelne Desktop-Einheit – siehe die [Analyse offener Modelle auf Höchstleistungsniveau von PromptQuorum](/de/local-llms/glm-5-2-open-weights-frontier), die GLM-5.2, den Vorgänger von GLM-5.3, behandelt und erklärt, wa
 - Modelle bis ~30B auf einer GPU
 - RTX 5090: UVP $1.999, Straße höher
 - Desktop mit Unified Memory
@@ -881,7 +881,7 @@
 - **Pas pour :** les services de production avec de nombreux utilisateurs simultanés, ni pour qui a besoin de Kimi K3.1 Pro ou DeepSeek V4 Pro : cette charge exige toujours un serveur multi-GPU ou un cluster.
 - Comment cela s'insère-t-il entre un GPU gaming et un rack de serveurs ?
 - **Considérez ce niveau de bureau comme un échelon intermédiaire distinct, et non comme un remplacement de l'une ou l'autre extrémité.** Un seul GPU gaming haut de gamme reste le point d'entrée le moins cher pour des modèles allant jusqu'à environ 30 Md de paramètres. Un rack de serveurs multi-GPU re
-- Même à 512 Go, les plus grands modèles ouverts de pointe ne tiennent pas sur une seule machine de bureau - voir l'[analyse des modèles ouverts de pointe de PromptQuorum](/fr/local-llms/glm-5-2-open-weights-frontier-2026), qui traite de GLM-5.2, prédécesseur de GLM-5.3, pour comprendre pourquoi cet é
+- Même à 512 Go, les plus grands modèles ouverts de pointe ne tiennent pas sur une seule machine de bureau - voir l'[analyse des modèles ouverts de pointe de PromptQuorum](/fr/local-llms/glm-5-2-open-weights-frontier), qui traite de GLM-5.2, prédécesseur de GLM-5.3, pour comprendre pourquoi cet é
 - Modèles jusqu'à ~30B sur un GPU
 - RTX 5090 : PDSF 1 999 $, rue plus cher
 - 100B–700B, quantifiés, hors ligne
@@ -989,7 +989,7 @@
 - NVIDIA RTX 5090の希望小売価格は依然$1,999ですが、[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)による2026年12月10〜11日の提示価格の調査では、小売店の提示が$7,099.99、新品の再販出品の最安が$6,519.91でした。
 - フロンティア級のデスクトップ計算能力は、実際に誰にとって重要ですか?
 - **このハードウェア層が重要なのは、本格的なローカルAI作業を行うパワーユーザーと小規模チームであり、チャットアシスタントを使う一般的な愛好家ではありません。**対象となる購入者は、高性能ゲーミングGPUですでに容量の壁にぶつかっています。1000億パラメータ超のオープンウェイトモデルを読み込む、プライベートデータでファインチューニングする、研究や製品開発のために複数の大型モデルを並行して動かす、といったケースです。
-- 今日、単一GPUのワークステーションに実際に何が収まり、その上限がどこにあるかについては、[ローカルLLMワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)、[ローカルAI向け最適ワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026)、[ローカルAIワークステーション購入ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)をご覧ください——いずれも、この新しいカテゴリーが上
+- 今日、単一GPUのワークステーションに実際に何が収まり、その上限がどこにあるかについては、[ローカルLLMワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)、[ローカルAI向け最適ワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai)、[ローカルAIワークステーション購入ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)をご覧ください——いずれも、この新しいカテゴリーが上
 - **向いている人:**ゲーミングGPU1枚には大きすぎるオープンウェイトモデルで、ローカルのファインチューニングや評価を行う独立研究者や小規模AIチーム。
 - **向いている人:**コンプライアンス上の理由から、大型モデルの重みと推論を完全にオンプレミスに置く必要があるプライバシー重視のエンジニアリングチーム。
 - **向いている人:**専用クラウドGPUをレンタルするか決める前に、DeepSeek V4 Flashやgpt-oss-120bのようなモデルでプロトタイプを作る開発者。
@@ -997,7 +997,7 @@
 - **向いていない人:**多数の同時ユーザーがいる本番サービス、またはKimi K3.1 ProやDeepSeek V4 Proが必要な人。このワークロードは依然としてマルチGPUサーバーかクラスターが必要です。
 - ゲーミングGPUとサーバーラックの間で、これはどう位置づけられますか?
 - **このデスクトップ層は、スペクトルの両端のどちらかを置き換えるものではなく、独立した中間の段として捉えてください。**高性能ゲーミングGPU1枚は、約300億パラメータまでのモデルを動かす最も安価な入口です。マルチGPUサーバーラックは、多数のユーザーに対応する本番推論に適した選択肢です。ユニファイドメモリのデスクトップはその中間にあり、128〜512 GBのアドレス可能なメモリを持つ1台のマシンですが、価格は2026年に上昇しました。
-- 512 GBであっても、最大級のオープンウェイト・フロンティアモデルは1台のデスクトップに収まりません。その差が続く理由については、GLM-5.3の前世代であるGLM-5.2を扱った[フロンティア級オープンウェイトモデルの分析](/ja/local-llms/glm-5-2-open-weights-frontier-2026)をご覧ください。
+- 512 GBであっても、最大級のオープンウェイト・フロンティアモデルは1台のデスクトップに収まりません。その差が続く理由については、GLM-5.3の前世代であるGLM-5.2を扱った[フロンティア級オープンウェイトモデルの分析](/ja/local-llms/glm-5-2-open-weights-frontier)をご覧ください。
 - RTX 5090:MSRP $1,999、実売は高め
 - 迷ったら、まず従来型のゲーミングGPUワークステーションから始め、ときどきクラウドGPUをレンタルするだけではワークロードに対して十分に安く解決できない容量の壁にぶつかってから、ユニファイドメモリのデスクトップに移行してください。
 - ほとんどのローカルLLMユーザーにとって、これはゲーミングGPUワークステーションに取って代わりますか?
@@ -1087,14 +1087,14 @@
 - 影响体现在标价上:搭载 M5 Max 的 Mac Studio 起价$2,499,而上一代 Mac Studio 起价为[$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/),The Register 将 DGX Spark 的涨价归因于内存成本。据一份[价格汇总](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)(12月3日更新,并注明亚马逊此后已调价),128 GB 的 St
 - 英伟达 RTX 5090 的建议零售价仍为$1,999,但 [BuySellRAM 的调查](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)显示,2026年12月10-11日零售商报价为$7,099.99,最便宜的全新转售挂牌价为$6,519.91。
 - **这一硬件级别适合认真做本地AI工作的高级用户和小团队,而不是只用聊天助手的普通爱好者。**目标买家已在高端游戏显卡上遇到容量瓶颈:需要加载1000亿参数以上的开放权重模型、用私有数据微调,或为研究和产品开发并行运行多个大型模型。
-- 关于当前单GPU工作站实际能容纳什么、以及这一上限在哪里,请参阅 PromptQuorum 的[本地LLM工作站搭建指南](/zh/local-llms/local-llm-workstation-build)、[本地AI最佳工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)和[本地AI工作站购买指南](/zh/power-local-llm/local-ai-workstation-build-guide)——这三篇都涵盖了这一新品类之上所处的普通游戏GPU层级。
+- 关于当前单GPU工作站实际能容纳什么、以及这一上限在哪里,请参阅 PromptQuorum 的[本地LLM工作站搭建指南](/zh/local-llms/local-llm-workstation-build)、[本地AI最佳工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai)和[本地AI工作站购买指南](/zh/power-local-llm/local-ai-workstation-build-guide)——这三篇都涵盖了这一新品类之上所处的普通游戏GPU层级。
 - **最适合:**在单张游戏显卡装不下的开放权重模型上做本地微调或评测的独立研究者和小型AI团队。
 - **最适合:**出于合规原因,必须将大型模型权重和推理完全保留在本地的注重隐私的工程团队。
 - **最适合:**在决定是否租用专用云GPU之前,用 DeepSeek V4 Flash 或 gpt-oss-120b 等模型做原型验证的开发者。
 - **不适合:**运行较小模型做聊天或编码辅助的普通本地LLM用户——在这一规模上,传统游戏显卡工作站更便宜、更简单。
 - **不适合:**有大量并发用户的生产服务,或需要 Kimi K3.1 Pro、DeepSeek V4 Pro 的用户——这类负载仍需要多GPU服务器或集群。
 - **请把这一桌面级别视为独立的中间一档,而不是两端中任何一端的替代品。**单张高端游戏显卡仍是运行约300亿参数以内模型最便宜的入门方案;多GPU服务器机架仍是为大量用户提供生产推理的正确选择。统一内存桌面设备介于两者之间:仍是一台机器,拥有128至512 GB可寻址内存,但2026年价格已上涨。
-- 即使有512 GB,最大的开放权重前沿模型也装不进一台桌面设备——请参阅[PromptQuorum 对前沿规模开放权重模型的分析](/zh/local-llms/glm-5-2-open-weights-frontier-2026),该文涵盖 GLM-5.3 的前代 GLM-5.2,解释了这一差距为何持续存在。
+- 即使有512 GB,最大的开放权重前沿模型也装不进一台桌面设备——请参阅[PromptQuorum 对前沿规模开放权重模型的分析](/zh/local-llms/glm-5-2-open-weights-frontier),该文涵盖 GLM-5.3 的前代 GLM-5.2,解释了这一差距为何持续存在。
 - 如果拿不准,请先从传统游戏显卡工作站开始;只有遇到偶尔租用云GPU也无法以足够低成本解决的容量瓶颈时,再转向统一内存桌面设备。
 - 不会。大多数本地LLM用户运行的模型能装进单张高端游戏显卡,在这一范围内传统工作站更简单。只有遇到容量瓶颈时(例如1000亿参数以上的模型),统一内存桌面级别才有意义。
 - 桌面设备是一次性购买,可以把模型和请求保留在本地硬件上,没有按小时计费,前提是您的软件和网络设置不会把数据发送出去。租用云GPU没有前期成本,但按小时计费,且数据会发送给服务商。Mac Studio M5 Ultra 起价$5,499,128 GB DGX Spark 为$6,950,盈亏平衡点取决于您的负载有多稳定。
@@ -1209,7 +1209,7 @@
 - **No es para:** servicios de producción con muchos usuarios simultáneos, ni para quien necesite Kimi K3.1 Pro o DeepSeek V4 Pro: esa carga sigue requiriendo un servidor multi-GPU o un clúster.
 - ¿Cómo encaja esto entre una GPU gaming y un rack de servidores?
 - **Considera este nivel de escritorio como un peldaño intermedio propio, no como un sustituto de ninguno de los extremos.** Una sola GPU gaming de gama alta sigue siendo la entrada más barata para modelos de hasta unos 30 mil millones de parámetros. Un rack de servidores multi-GPU sigue siendo la opc
-- Incluso con 512 GB, los mayores modelos abiertos de vanguardia no caben en un solo escritorio; consulta el [análisis de PromptQuorum sobre modelos abiertos de escala de vanguardia](/es/local-llms/glm-5-2-open-weights-frontier-2026), que trata GLM-5.2, el predecesor de GLM-5.3, para entender por qué 
+- Incluso con 512 GB, los mayores modelos abiertos de vanguardia no caben en un solo escritorio; consulta el [análisis de PromptQuorum sobre modelos abiertos de escala de vanguardia](/es/local-llms/glm-5-2-open-weights-frontier), que trata GLM-5.2, el predecesor de GLM-5.3, para entender por qué 
 - Modelos de hasta ~30B en una GPU
 - RTX 5090: PVP $1.999, calle más alto
 - Escritorio de memoria unificada
@@ -1352,7 +1352,7 @@
 - **Não é para:** serviços de produção com muitos usuários simultâneos, nem para quem precisa do Kimi K3.1 Pro ou do DeepSeek V4 Pro: essa carga ainda exige um servidor multi-GPU ou cluster.
 - Como isso se encaixa entre uma placa de vídeo gamer e um rack de servidores?
 - **Trate este nível de desktop como um degrau intermediário distinto, e não como substituto de nenhuma das pontas.** Uma única placa de vídeo gamer de ponta continua sendo a entrada mais barata para modelos de até cerca de 30 bilhões de parâmetros. Um rack de servidores multi-GPU continua sendo a esc
-- Mesmo com 512 GB, os maiores modelos abertos de ponta não cabem em um único desktop - veja a [análise da PromptQuorum sobre modelos abertos em escala de ponta](/pt/local-llms/glm-5-2-open-weights-frontier-2026), que trata do GLM-5.2, antecessor do GLM-5.3, e explica por que essa lacuna persiste.
+- Mesmo com 512 GB, os maiores modelos abertos de ponta não cabem em um único desktop - veja a [análise da PromptQuorum sobre modelos abertos em escala de ponta](/pt/local-llms/glm-5-2-open-weights-frontier), que trata do GLM-5.2, antecessor do GLM-5.3, e explica por que essa lacuna persiste.
 - Modelos de até ~30B em uma GPU
 - RTX 5090: sugerido US$ 1.999, rua mais alto
 - Desktop de memória unificada
@@ -1474,7 +1474,7 @@
 - ما زال السعر المقترح لبطاقة NVIDIA RTX 5090 هو 1,999 دولار، لكن [مسح BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) للأسعار المطلوبة في 10 و11 ديسمبر 2026 وجد تجار تجزئة يطلبون 7,099.99 دولار، وأرخص عرض إعادة بيع جديد بسعر 6,519.91 دولار.
 - لمن تهمّ القدرة الحاسوبية المتقدمة على سطح المكتب فعلاً؟
 - **تهمّ هذه الفئة من العتاد المستخدمين المتقدمين والفرق الصغيرة التي تعمل بجدية على الذكاء الاصطناعي المحلي، لا الهاوي العادي الذي يستخدم مساعد دردشة.** فالمشتري المعني يصطدم أصلاً بحد صارم للسعة على بطاقة ألعاب عالية الأداء: يحتاج إلى تحميل نموذج مفتوح يتجاوز 100 مليار معامل، أو الضبط الدقيق على بيا
-- لمعرفة ما يناسب فعليًا محطة عمل بمعالج رسومات واحد اليوم وأين يقع هذا الحد، راجع [دليلنا لبناء محطة عمل نماذج لغوية محلية](/ar/local-llms/local-llm-workstation-build)، و[دليلنا لأفضل تصاميم محطات العمل للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-workstation-build-local-ai-2026)، و[دليل شراء مح
+- لمعرفة ما يناسب فعليًا محطة عمل بمعالج رسومات واحد اليوم وأين يقع هذا الحد، راجع [دليلنا لبناء محطة عمل نماذج لغوية محلية](/ar/local-llms/local-llm-workstation-build)، و[دليلنا لأفضل تصاميم محطات العمل للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-workstation-build-local-ai)، و[دليل شراء مح
 - **الأنسب لـ:** الباحثين المستقلين وفرق الذكاء الاصطناعي الصغيرة التي تجري ضبطاً دقيقاً أو تقييماً محلياً لنماذج مفتوحة أكبر من أن تتسع في بطاقة ألعاب واحدة.
 - **الأنسب لـ:** فرق الهندسة المهتمة بالخصوصية التي تحتاج إلى إبقاء أوزان نموذج كبير والاستدلال عليه داخل المنشأة بالكامل لأسباب الامتثال.
 - **الأنسب لـ:** المطورين الذين يبنون نماذج أولية على نموذج مثل DeepSeek V4 Flash أو gpt-oss-120b قبل أن يقرروا استئجار سعة GPU سحابية مخصصة.
@@ -1482,7 +1482,7 @@
 - **غير مناسب لـ:** خدمات الإنتاج ذات المستخدمين المتزامنين الكثيرين، أو من يحتاج إلى Kimi K3.1 Pro أو DeepSeek V4 Pro - فهذا الحمل لا يزال يتطلب خادماً متعدد وحدات GPU أو مجموعة خوادم.
 - أين تقع هذه الفئة بين بطاقة الألعاب ورف الخوادم؟
 - **اعتبر هذه الفئة المكتبية درجة وسطى مستقلة، لا بديلاً لأي من طرفي الطيف.** تظل بطاقة ألعاب واحدة عالية الأداء أرخص مدخل للنماذج حتى نحو 30 مليار معامل. ويظل رف الخوادم متعدد وحدات GPU الخيار الصحيح للاستدلال في الإنتاج لخدمة مستخدمين كثيرين. وتقع المحطة المكتبية بذاكرة موحدة بينهما: جهاز واحد بذاكر
-- حتى مع 512 GB، لا تتسع أكبر النماذج المفتوحة المتقدمة في جهاز مكتبي واحد - راجع [تحليلنا للنماذج المفتوحة بالحجم المتقدم](/ar/local-llms/glm-5-2-open-weights-frontier-2026) الذي يتناول GLM-5.2، سلف GLM-5.3، لمعرفة سبب استمرار هذه الفجوة.
+- حتى مع 512 GB، لا تتسع أكبر النماذج المفتوحة المتقدمة في جهاز مكتبي واحد - راجع [تحليلنا للنماذج المفتوحة بالحجم المتقدم](/ar/local-llms/glm-5-2-open-weights-frontier) الذي يتناول GLM-5.2، سلف GLM-5.3، لمعرفة سبب استمرار هذه الفجوة.
 - نماذج حتى ~30B في بطاقة واحدة
 - RTX 5090: إرشادي $1,999، السوق أعلى
 - نماذج 100B–700B مكمّمة، دون اتصال
@@ -1595,7 +1595,7 @@
 - NVIDIA RTX 5090의 권장 소비자가는 여전히 $1,999이지만, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)의 2026년 12월 10~11일 호가 조사에서는 소매점이 $7,099.99를 요구했고 가장 싼 새 제품 중고 판매 매물은 $6,519.91이었습니다.
 - 프론티어급 데스크톱 컴퓨팅은 실제로 누구에게 중요합니까?
 - **이 하드웨어 계층은 본격적인 로컬 AI 작업을 하는 파워 유저와 소규모 팀에게 중요하며, 채팅 어시스턴트를 쓰는 평범한 애호가에게는 해당하지 않습니다.** 해당 구매자는 이미 고성능 게이밍 GPU에서 용량의 벽에 부딪힙니다. 1,000억 파라미터 이상의 오픈 웨이트 모델을 불러오거나, 비공개 데이터로 파인튜닝하거나, 연구와 제품 개발을 위해 여러 대형 모델을 동시에 실행해야 하기 때문입니다.
-- 오늘날 단일 GPU 워크스테이션에 실제로 무엇이 들어맞고 그 한계가 어디에 있는지는 [로컬 LLM 워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build), [로컬 AI를 위한 최적 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026), [로컬 AI 워크스테이션 구매 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참고하세요 — 세 문서 모두 이 새로
+- 오늘날 단일 GPU 워크스테이션에 실제로 무엇이 들어맞고 그 한계가 어디에 있는지는 [로컬 LLM 워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build), [로컬 AI를 위한 최적 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai), [로컬 AI 워크스테이션 구매 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참고하세요 — 세 문서 모두 이 새로
 - **적합한 경우:** 게이밍 GPU 한 장에는 너무 큰 오픈 웨이트 모델로 로컬 파인튜닝이나 평가를 수행하는 독립 연구자와 소규모 AI 팀.
 - **적합한 경우:** 컴플라이언스상의 이유로 대형 모델의 가중치와 추론을 전부 온프레미스에 두어야 하는 개인정보 중시 엔지니어링 팀.
 - **적합한 경우:** 전용 클라우드 GPU 용량을 임대할지 결정하기 전에 DeepSeek V4 Flash나 gpt-oss-120b 같은 모델로 프로토타입을 만드는 개발자.
@@ -1603,7 +1603,7 @@
 - **적합하지 않은 경우:** 동시 사용자가 많은 프로덕션 서비스, 또는 Kimi K3.1 Pro나 DeepSeek V4 Pro가 필요한 경우. 이 워크로드는 여전히 멀티 GPU 서버나 클러스터가 필요합니다.
 - 게이밍 GPU와 서버 랙 사이에서 이 계층은 어디에 위치합니까?
 - **이 데스크톱 계층은 양 끝 중 어느 쪽의 대체재가 아니라 별도의 중간 단계로 보십시오.** 고성능 게이밍 GPU 한 장은 약 300억 파라미터까지의 모델을 위한 가장 저렴한 진입점으로 남습니다. 멀티 GPU 서버 랙은 다수의 사용자를 위한 프로덕션 추론에 적합한 선택으로 남습니다. 통합 메모리 데스크톱은 그 사이에 있습니다. 128~512 GB의 주소 지정 가능한 메모리를 가진 한 대의 기기이며, 가격은 2026년에 올랐습니다.
-- 512 GB에서도 가장 큰 오픈 웨이트 프론티어 모델은 데스크톱 한 대에 들어가지 않습니다. 이 격차가 지속되는 이유는 GLM-5.3의 이전 버전인 GLM-5.2를 다룬 [프론티어 규모 오픈 웨이트 모델 분석](/ko/local-llms/glm-5-2-open-weights-frontier-2026)을 참고하십시오.
+- 512 GB에서도 가장 큰 오픈 웨이트 프론티어 모델은 데스크톱 한 대에 들어가지 않습니다. 이 격차가 지속되는 이유는 GLM-5.3의 이전 버전인 GLM-5.2를 다룬 [프론티어 규모 오픈 웨이트 모델 분석](/ko/local-llms/glm-5-2-open-weights-frontier)을 참고하십시오.
 - RTX 5090: 권장가 $1,999, 실거래가 높음
 - 확신이 없다면 기존 게이밍 GPU 워크스테이션으로 시작하고, 가끔 클라우드 GPU를 임대하는 것으로는 워크로드에 충분히 저렴하게 해결되지 않는 용량의 벽에 부딪혔을 때에만 통합 메모리 데스크톱으로 옮기십시오.
 - 이것이 대부분의 로컬 LLM 사용자에게 게이밍 GPU 워크스테이션을 대체합니까?

@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Related Reading',
           items: [
-            '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) -- full model rankings including the models recommended for business writing',
+            '[Best Local LLMs 2026](/local-llms/best-local-llms) -- full model rankings including the models recommended for business writing',
             '[Best Local LLMs for Creative Writing](/local-llms/best-local-llms-for-creative-writing) -- fiction, poetry and long-form picks by memory tier',
             '[Local LLMs vs Cloud APIs](/local-llms/local-llms-vs-cloud-apis) -- privacy and cost comparison for business writing',
             '[Best Beginner Local LLM Models](/local-llms/best-beginner-local-llm-models) -- smaller models if 8 GB of memory is all you have',
@@ -453,7 +453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Lecturas relacionadas',
           items: [
-            '[Mejores LLMs locales 2026](/es/local-llms/best-local-llms-2026) -- ranking completo de modelos, incluidos los recomendados para redacción profesional',
+            '[Mejores LLMs locales 2026](/es/local-llms/best-local-llms) -- ranking completo de modelos, incluidos los recomendados para redacción profesional',
             '[Mejores LLMs locales para escritura creativa](/es/local-llms/best-local-llms-for-creative-writing) -- ficción, poesía y textos largos por nivel de memoria',
             '[LLMs locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis) -- comparación de privacidad y coste para la redacción profesional',
             '[Mejores modelos LLM locales para principiantes](/es/local-llms/best-beginner-local-llm-models) -- modelos más pequeños si solo tienes 8 GB de memoria',
@@ -681,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'قراءات ذات صلة',
           items: [
-            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) -- ترتيب كامل للنماذج يشمل الموصى بها للكتابة المهنية',
+            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) -- ترتيب كامل للنماذج يشمل الموصى بها للكتابة المهنية',
             '[أفضل نماذج LLM المحلية للكتابة الإبداعية](/ar/local-llms/best-local-llms-for-creative-writing) -- توصيات للقصص والشعر والنصوص الطويلة بحسب فئة الذاكرة',
             '[نماذج LLM المحلية مقابل واجهات برمجة التطبيقات السحابية](/ar/local-llms/local-llms-vs-cloud-apis) -- مقارنة الخصوصية والتكلفة للكتابة المهنية',
             '[أفضل نماذج LLM المحلية للمبتدئين](/ar/local-llms/best-beginner-local-llm-models) -- نماذج أصغر إذا كانت ذاكرتك 8 GB فقط',
@@ -909,7 +909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Leituras relacionadas',
           items: [
-            '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) -- ranking completo de modelos, incluindo os recomendados para escrita profissional',
+            '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) -- ranking completo de modelos, incluindo os recomendados para escrita profissional',
             '[Melhores LLMs locais para escrita criativa](/pt/local-llms/best-local-llms-for-creative-writing) -- ficção, poesia e textos longos por faixa de memória',
             '[LLMs locais vs. APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis) -- comparação de privacidade e custo para escrita profissional',
             '[Melhores modelos LLM locais para iniciantes](/pt/local-llms/best-beginner-local-llm-models) -- modelos menores se você tem apenas 8 GB de memória',
@@ -1136,7 +1136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Weiterführende Lektüre',
           items: [
-            '[Die besten lokalen LLMs 2026](/de/local-llms/best-local-llms-2026) -- vollständiges Modellranking mit den für Geschäftstexte empfohlenen Modellen',
+            '[Die besten lokalen LLMs 2026](/de/local-llms/best-local-llms) -- vollständiges Modellranking mit den für Geschäftstexte empfohlenen Modellen',
             '[Die besten lokalen LLMs zum kreativen Schreiben](/de/local-llms/best-local-llms-for-creative-writing) -- Empfehlungen für Prosa, Lyrik und lange Texte nach Speicherstufe',
             '[Lokale LLMs vs. Cloud-APIs](/de/local-llms/local-llms-vs-cloud-apis) -- Datenschutz- und Kostenvergleich für Geschäftstexte',
             '[Beste Einsteiger-Lokalmodelle](/de/local-llms/best-beginner-local-llm-models) -- kleinere Modelle, falls Sie nur 8 GB Speicher haben',
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Lectures complémentaires',
           items: [
-            '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) -- classement complet des modèles, dont ceux recommandés pour la rédaction pro',
+            '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) -- classement complet des modèles, dont ceux recommandés pour la rédaction pro',
             '[Meilleurs LLM locaux pour l\'écriture créative](/fr/local-llms/best-local-llms-for-creative-writing) -- fiction, poésie et textes longs par palier de mémoire',
             '[LLM locaux ou API cloud](/fr/local-llms/local-llms-vs-cloud-apis) -- comparaison confidentialité et coût pour la rédaction pro',
             '[Meilleurs modèles LLM locaux pour débutants](/fr/local-llms/best-beginner-local-llm-models) -- modèles plus petits si vous n\'avez que 8 Go de mémoire',
@@ -1590,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: '関連記事',
           items: [
-            '[2026年ベストローカルLLM](/ja/local-llms/best-local-llms-2026) -- ビジネス文書向けに推奨するモデルを含む総合ランキング',
+            '[2026年ベストローカルLLM](/ja/local-llms/best-local-llms) -- ビジネス文書向けに推奨するモデルを含む総合ランキング',
             '[クリエイティブライティング向けベストローカルLLM](/ja/local-llms/best-local-llms-for-creative-writing) -- 小説・詩・長文向けのメモリ別おすすめ',
             '[ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis) -- ビジネス文書におけるプライバシーとコストの比較',
             '[初心者向けベストローカルLLMモデル](/ja/local-llms/best-beginner-local-llm-models) -- メモリが8 GBしかない場合の小型モデル',
@@ -1817,7 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: '相关阅读',
           items: [
-            '[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026) -- 完整模型榜单，包含商务写作推荐的模型',
+            '[2026年最佳本地LLM](/zh/local-llms/best-local-llms) -- 完整模型榜单，包含商务写作推荐的模型',
             '[创意写作最佳本地LLM](/zh/local-llms/best-local-llms-for-creative-writing) -- 按内存档位划分的小说、诗歌和长文推荐',
             '[本地LLM与云端API对比](/zh/local-llms/local-llms-vs-cloud-apis) -- 商务写作的隐私与成本对比',
             '[新手最佳本地LLM模型](/zh/local-llms/best-beginner-local-llm-models) -- 只有8 GB内存时的小型模型',
@@ -2046,7 +2046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: '관련 글',
           items: [
-            '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) -- 비즈니스 문서용 추천 모델을 포함한 전체 모델 순위',
+            '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) -- 비즈니스 문서용 추천 모델을 포함한 전체 모델 순위',
             '[창작 글쓰기용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-creative-writing) -- 소설, 시, 장문을 위한 메모리 구간별 추천',
             '[로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis) -- 비즈니스 문서 작성의 개인정보 보호와 비용 비교',
             '[초보자를 위한 최고의 로컬 LLM 모델](/ko/local-llms/best-beginner-local-llm-models) -- 메모리가 8 GB뿐일 때의 작은 모델',

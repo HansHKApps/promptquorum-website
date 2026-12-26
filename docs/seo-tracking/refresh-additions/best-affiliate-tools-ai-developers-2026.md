@@ -123,7 +123,7 @@
 - Staff reply of 7 July 2026, read on 23 December 2026.
 - https://www.gesetze-im-internet.de/uwg_2004/__5a.html
 - German text on identifying commercial purpose, read on 23 December 2026.
-- [Best AI Courses and Certifications (2026)](/power-local-llm/best-ai-courses-certifications-2026) — Courses that also have affiliate programs.
+- [Best AI Courses and Certifications (2026)](/power-local-llm/best-ai-courses-certifications) — Courses that also have affiliate programs.
 - Seven affiliate and referral programs with terms PromptQuorum read, or saw excerpts of, on 23 December 2026.
 - Excerpts list 100% on the one-month offer, 40% on one- and two-year offers, 30% on renewals; the page itself was not readable.
 - 15–45% baseline on eligible purchases within 30 days of a click.
@@ -270,7 +270,7 @@
 - Deutscher Gesetzestext zum Kenntlichmachen des kommerziellen Zwecks, gelesen am 23. Dezember 2026.
 - https://www.gesetze-im-internet.de/ustg_1980/__19.html
 - Deutscher Gesetzestext zur Kleinunternehmerregelung, gelesen am 23. Dezember 2026.
-- [Beste KI-Kurse und Zertifizierungen (2026)](/de/power-local-llm/best-ai-courses-certifications-2026) — Kurse, zu denen es ebenfalls Affiliate-Programme gibt.
+- [Beste KI-Kurse und Zertifizierungen (2026)](/de/power-local-llm/best-ai-courses-certifications) — Kurse, zu denen es ebenfalls Affiliate-Programme gibt.
 - [Runpod-Bewertung](/de/power-local-llm/runpod-review) — Runpods GPU-Cloud im Detail rezensiert.
 - Sieben Affiliate- und Empfehlungsprogramme, deren Bedingungen PromptQuorum am 23. Dezember 2026 gelesen oder als Auszug gesehen hat.
 - Auszüge nennen 100 % beim Ein-Monats-Angebot, 40 % bei Ein- und Zwei-Jahres-Angeboten, 30 % bei Verlängerungen; die Seite selbst war nicht lesbar.
@@ -426,8 +426,8 @@
 - https://forum.cursor.com/t/maxed-out-referrals-what-to-do-now/165017
 - Forum Cursor : plafond de parrainage et programme d\'affiliation
 - Réponse d\'un membre de l\'équipe du 7 juillet 2026, lue le 23 décembre 2026.
-- [Comparatif des meilleurs outils de code IA (2026)](/fr/power-local-llm/best-ai-coding-tools-comparison-2026) — Cursor, Copilot et Continue.dev avec comparaisons de fonctions et de prix.
-- [Meilleures formations et certifications IA (2026)](/fr/power-local-llm/best-ai-courses-certifications-2026) — Des cours qui disposent aussi de programmes d\'affiliation.
+- [Comparatif des meilleurs outils de code IA (2026)](/fr/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot et Continue.dev avec comparaisons de fonctions et de prix.
+- [Meilleures formations et certifications IA (2026)](/fr/power-local-llm/best-ai-courses-certifications) — Des cours qui disposent aussi de programmes d\'affiliation.
 - [avis sur Runpod](/fr/power-local-llm/runpod-review) — Le cloud GPU de Runpod examiné en détail.
 - Sept programmes d\'affiliation et de parrainage dont PromptQuorum a lu les conditions, ou vu des extraits, le 23 décembre 2026.
 - Programme d\'affiliation NordVPN
@@ -552,9 +552,9 @@
 - https://forum.cursor.com/t/maxed-out-referrals-what-to-do-now/165017
 - Cursorフォーラム：紹介の上限とアフィリエイトプログラム
 - 2026年7月7日のスタッフの返信を2026年12月23日に読み取った。
-- [AIコーディングツール比較（2026年）](/ja/power-local-llm/best-ai-coding-tools-comparison-2026) — Cursor、Copilot、Continue.devの機能と価格の比較。
-- [おすすめAIコース・資格（2026年）](/ja/power-local-llm/best-ai-courses-certifications-2026) — アフィリエイトプログラムのあるコースも紹介します。
-- [AIプライバシーとローカルLLM向けVPNおすすめ（2026年）](/ja/power-local-llm/best-vpn-ai-privacy-local-llm-2026) — AIデベロッパー向けにNordVPN、ProtonVPN、Mullvadを比較。
+- [AIコーディングツール比較（2026年）](/ja/power-local-llm/best-ai-coding-tools-comparison) — Cursor、Copilot、Continue.devの機能と価格の比較。
+- [おすすめAIコース・資格（2026年）](/ja/power-local-llm/best-ai-courses-certifications) — アフィリエイトプログラムのあるコースも紹介します。
+- [AIプライバシーとローカルLLM向けVPNおすすめ（2026年）](/ja/power-local-llm/best-vpn-ai-privacy-local-llm) — AIデベロッパー向けにNordVPN、ProtonVPN、Mullvadを比較。
 - [クラウドGPUレンタルガイド（2026年）](/ja/power-local-llm/best-cloud-gpu-providers) — Runpod、Vast.ai、Clore.ai、Novita AIなどの比較。
 - [Runpodレビュー](/ja/power-local-llm/runpod-review) — RunpodのGPUクラウドの詳しいレビュー。
 - AIデベロッパー向けアフィリエイトプログラム（2026年）
@@ -660,8 +660,8 @@
 - 接受、费用和付款条款，读取于2026年12月23日。
 - https://forum.cursor.com/t/maxed-out-referrals-what-to-do-now/165017
 - 员工2026年7月7日的回复，读取于2026年12月23日。
-- [最佳AI课程与认证（2026）](/zh/power-local-llm/best-ai-courses-certifications-2026) — 同样设有联盟计划的课程。
-- [AI隐私与本地LLM最佳VPN（2026）](/zh/power-local-llm/best-vpn-ai-privacy-local-llm-2026) — 面向AI开发者的NordVPN、ProtonVPN和Mullvad对比。
+- [最佳AI课程与认证（2026）](/zh/power-local-llm/best-ai-courses-certifications) — 同样设有联盟计划的课程。
+- [AI隐私与本地LLM最佳VPN（2026）](/zh/power-local-llm/best-vpn-ai-privacy-local-llm) — 面向AI开发者的NordVPN、ProtonVPN和Mullvad对比。
 - [云GPU租用指南（2026）](/zh/power-local-llm/best-cloud-gpu-providers) — Runpod、Vast.ai、Clore.ai、Novita AI等的对比。
 - [Runpod评测](/zh/power-local-llm/runpod-review) — Runpod GPU云的详细点评。
 - PromptQuorum于2026年12月23日读取条款或看到摘录的七个联盟与推荐计划。
@@ -813,9 +813,9 @@
 - https://forum.cursor.com/t/maxed-out-referrals-what-to-do-now/165017
 - Foro de Cursor: límite de referidos y programa de afiliados
 - Respuesta de un miembro del equipo del 7 de julio de 2026, leída el 23 de diciembre de 2026.
-- [Comparativa de las mejores herramientas de código IA (2026)](/es/power-local-llm/best-ai-coding-tools-comparison-2026) — Cursor, Copilot y Continue.dev con comparativas de funciones y precios.
-- [Mejores cursos y certificaciones de IA (2026)](/es/power-local-llm/best-ai-courses-certifications-2026) — Cursos que también tienen programas de afiliados.
-- [Mejor VPN para privacidad con IA y LLMs locales (2026)](/es/power-local-llm/best-vpn-ai-privacy-local-llm-2026) — NordVPN, ProtonVPN y Mullvad comparados para desarrolladores de IA.
+- [Comparativa de las mejores herramientas de código IA (2026)](/es/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot y Continue.dev con comparativas de funciones y precios.
+- [Mejores cursos y certificaciones de IA (2026)](/es/power-local-llm/best-ai-courses-certifications) — Cursos que también tienen programas de afiliados.
+- [Mejor VPN para privacidad con IA y LLMs locales (2026)](/es/power-local-llm/best-vpn-ai-privacy-local-llm) — NordVPN, ProtonVPN y Mullvad comparados para desarrolladores de IA.
 - [reseña de Runpod](/es/power-local-llm/runpod-review) — La nube de GPU de Runpod reseñada en detalle.
 - Programas de afiliados para desarrolladores de IA (2026)
 - Siete programas de afiliados y referidos cuyas condiciones PromptQuorum leyó, o de las que vio extractos, el 23 de diciembre de 2026.
@@ -967,8 +967,8 @@
 - https://forum.cursor.com/t/maxed-out-referrals-what-to-do-now/165017
 - Fórum da Cursor: limite de indicações e programa de afiliados
 - Resposta de um membro da equipe de 7 de julho de 2026, lida em 23 de dezembro de 2026.
-- [Melhores cursos e certificações de IA (2026)](/pt/power-local-llm/best-ai-courses-certifications-2026) — Cursos que também têm programas de afiliados.
-- [Melhor VPN para privacidade com IA e LLMs locais (2026)](/pt/power-local-llm/best-vpn-ai-privacy-local-llm-2026) — NordVPN, ProtonVPN e Mullvad comparados para desenvolvedores de IA.
+- [Melhores cursos e certificações de IA (2026)](/pt/power-local-llm/best-ai-courses-certifications) — Cursos que também têm programas de afiliados.
+- [Melhor VPN para privacidade com IA e LLMs locais (2026)](/pt/power-local-llm/best-vpn-ai-privacy-local-llm) — NordVPN, ProtonVPN e Mullvad comparados para desenvolvedores de IA.
 - [Guia de aluguel de GPU na nuvem (2026)](/pt/power-local-llm/best-cloud-gpu-providers) — Runpod, Vast.ai, Clore.ai, Novita AI e mais comparados.
 - [análise da Runpod](/pt/power-local-llm/runpod-review) — A GPU em nuvem da Runpod analisada em detalhe.
 - Programas de afiliados para desenvolvedores de IA (2026)
@@ -1112,9 +1112,9 @@
 - https://forum.cursor.com/t/maxed-out-referrals-what-to-do-now/165017
 - منتدى Cursor: حد الإحالات وبرنامج الشراكة
 - رد أحد الموظفين بتاريخ 7 يوليو 2026، قُرئ في 23 ديسمبر 2026.
-- [مقارنة أفضل أدوات برمجة الذكاء الاصطناعي (2026)](/ar/power-local-llm/best-ai-coding-tools-comparison-2026) — Cursor وCopilot وContinue.dev مع مقارنات الميزات والأسعار.
-- [أفضل الدورات وشهادات الذكاء الاصطناعي (2026)](/ar/power-local-llm/best-ai-courses-certifications-2026) — دورات لها برامج شراكة أيضاً.
-- [أفضل شبكة VPN للخصوصية مع الذكاء الاصطناعي ونماذج اللغة المحلية (2026)](/ar/power-local-llm/best-vpn-ai-privacy-local-llm-2026) — مقارنة NordVPN وProtonVPN وMullvad لمطوّري الذكاء الاصطناعي.
+- [مقارنة أفضل أدوات برمجة الذكاء الاصطناعي (2026)](/ar/power-local-llm/best-ai-coding-tools-comparison) — Cursor وCopilot وContinue.dev مع مقارنات الميزات والأسعار.
+- [أفضل الدورات وشهادات الذكاء الاصطناعي (2026)](/ar/power-local-llm/best-ai-courses-certifications) — دورات لها برامج شراكة أيضاً.
+- [أفضل شبكة VPN للخصوصية مع الذكاء الاصطناعي ونماذج اللغة المحلية (2026)](/ar/power-local-llm/best-vpn-ai-privacy-local-llm) — مقارنة NordVPN وProtonVPN وMullvad لمطوّري الذكاء الاصطناعي.
 - [دليل تأجير GPU السحابي (2026)](/ar/power-local-llm/best-cloud-gpu-providers) — مقارنة Runpod وVast.ai وClore.ai وNovita AI وغيرها.
 - [مراجعة Runpod](/ar/power-local-llm/runpod-review) — مراجعة مفصلة لسحابة GPU لدى Runpod.
 - برامج الشراكة لمطوّري الذكاء الاصطناعي (2026)
@@ -1238,9 +1238,9 @@
 - https://forum.cursor.com/t/maxed-out-referrals-what-to-do-now/165017
 - Cursor 포럼: 추천 상한과 제휴 프로그램
 - 2026년 7월 7일 직원 답변을 2026년 12월 23일에 읽었습니다.
-- [최고의 AI 코드 도구 비교 (2026)](/ko/power-local-llm/best-ai-coding-tools-comparison-2026) — Cursor, Copilot, Continue.dev의 기능과 가격 비교.
-- [최고의 AI 강좌 및 자격증 (2026)](/ko/power-local-llm/best-ai-courses-certifications-2026) — 제휴 프로그램이 있는 강좌도 소개합니다.
-- [AI 개인 정보 보호 및 로컬 LLM을 위한 최고의 VPN (2026)](/ko/power-local-llm/best-vpn-ai-privacy-local-llm-2026) — AI 개발자를 위한 NordVPN, ProtonVPN, Mullvad 비교.
+- [최고의 AI 코드 도구 비교 (2026)](/ko/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot, Continue.dev의 기능과 가격 비교.
+- [최고의 AI 강좌 및 자격증 (2026)](/ko/power-local-llm/best-ai-courses-certifications) — 제휴 프로그램이 있는 강좌도 소개합니다.
+- [AI 개인 정보 보호 및 로컬 LLM을 위한 최고의 VPN (2026)](/ko/power-local-llm/best-vpn-ai-privacy-local-llm) — AI 개발자를 위한 NordVPN, ProtonVPN, Mullvad 비교.
 - [클라우드 GPU 임대 가이드 (2026)](/ko/power-local-llm/best-cloud-gpu-providers) — Runpod, Vast.ai, Clore.ai, Novita AI 등 비교.
 - [Runpod 리뷰](/ko/power-local-llm/runpod-review) — Runpod GPU 클라우드 상세 리뷰.
 - AI 개발자를 위한 제휴 프로그램 (2026)

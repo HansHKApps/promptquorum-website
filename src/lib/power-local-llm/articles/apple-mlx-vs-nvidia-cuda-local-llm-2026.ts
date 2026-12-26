@@ -82,7 +82,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Why This Comparison Matters in 2026',
-        content: '[Apple Silicon](/local-llms/apple-silicon-local-llm-guide-2026) M5 chips offer up to 128GB of unified memory on M5 Max and up to 512GB on M5 Ultra, enough to hold large models on one machine. NVIDIA\'s RTX 5090 has 32GB of GDDR7 VRAM and sells new in US retail at about $4,500–4,700 against a $1,999 MSRP ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), checked 2026-11-27). The two architectures compete to run the same open-weight models.',
+        content: '[Apple Silicon](/local-llms/apple-silicon-local-llm-guide) M5 chips offer up to 128GB of unified memory on M5 Max and up to 512GB on M5 Ultra, enough to hold large models on one machine. NVIDIA\'s RTX 5090 has 32GB of GDDR7 VRAM and sells new in US retail at about $4,500–4,700 against a $1,999 MSRP ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), checked 2026-11-27). The two architectures compete to run the same open-weight models.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'In 2026, Apple Silicon and NVIDIA discrete GPUs represent two completely different hardware philosophies for running large language models locally.' },
           { type: 'plain-terms', text: 'With Apple, your CPU, GPU, and RAM share the same memory pool — a 128GB Mac Studio can load a 70B model in one shot. NVIDIA uses separate VRAM; a single RTX 4090 (24GB) cannot fit a 70B model at all.' },
@@ -488,7 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LLM Quantization Explained](/local-llms/llm-quantization-explained) — Q4_K_M, Q8_0, and other quantization formats explained.',
           '[How Much VRAM for Local LLMs](/local-llms/how-much-vram-local-llm) — VRAM requirements by model size.',
           '[Best Budget GPUs for Local LLMs](/local-llms/best-budget-gpus-local-llm) — RTX 3060 12GB and cheaper options.',
-          '[Apple Silicon Local LLM Guide 2026](/local-llms/apple-silicon-local-llm-guide-2026) — M1 to M5 Max setup guide.',
+          '[Apple Silicon Local LLM Guide 2026](/local-llms/apple-silicon-local-llm-guide) — M1 to M5 Max setup guide.',
           '[LM Studio vs Jan vs GPT4All 2026](/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Desktop GUI app comparison.',
           '[GPU vs CPU vs Apple Silicon](/local-llms/gpu-vs-cpu-vs-apple-silicon) — Three-way hardware overview.',
           '[Fine-Tuning Local LLMs with LoRA](/local-llms/fine-tuning-local-llms-lora) — LoRA training on consumer hardware.',
@@ -700,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Warum dieser Vergleich 2026 wichtig ist',
-        content: '[Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide-2026) M5 bietet bis zu 128GB Unified Memory beim M5 Max und bis zu 512GB beim M5 Ultra, genug für große Modelle auf einem Gerät. NVIDIAs RTX 5090 hat 32GB GDDR7 VRAM und kostet neu im US-Handel rund $4.500–4.700 bei einer UVP von $1.999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), geprüft am 27.11.2026). Beide Architekturen konkurrieren um dieselben Open-Weight-Modelle.',
+        content: '[Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide) M5 bietet bis zu 128GB Unified Memory beim M5 Max und bis zu 512GB beim M5 Ultra, genug für große Modelle auf einem Gerät. NVIDIAs RTX 5090 hat 32GB GDDR7 VRAM und kostet neu im US-Handel rund $4.500–4.700 bei einer UVP von $1.999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), geprüft am 27.11.2026). Beide Architekturen konkurrieren um dieselben Open-Weight-Modelle.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Im Jahr 2026 repräsentieren Apple Silicon und NVIDIA Discrete GPUs zwei völlig unterschiedliche Hardware-Philosophien für den lokalen Betrieb großer Sprachmodelle.' },
           { type: 'plain-terms', text: 'Bei Apple teilen sich CPU, GPU und RAM denselben Speicher-Pool — ein Mac Studio mit 128GB kann ein 70B Modell auf einmal laden. NVIDIA nutzt separaten VRAM; eine einzelne RTX 4090 (24GB) kann ein 70B Modell überhaupt nicht laden.' },
@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) — Q4_K_M, Q8_0 und andere Quantisierungsformate.',
           '[VRAM-Bedarf für lokale LLMs](/de/local-llms/how-much-vram-local-llm) — VRAM-Anforderungen nach Modellgröße.',
           '[Günstige GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm) — RTX 3060 12GB und günstigere Optionen.',
-          '[Apple Silicon Leitfaden 2026](/de/local-llms/apple-silicon-local-llm-guide-2026) — M1 bis M5 Max Einrichtungsanleitung.',
+          '[Apple Silicon Leitfaden 2026](/de/local-llms/apple-silicon-local-llm-guide) — M1 bis M5 Max Einrichtungsanleitung.',
           '[LM Studio vs Jan vs GPT4All 2026](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Desktop-App-Vergleich.',
           '[GPU vs CPU vs Apple Silicon](/de/local-llms/gpu-vs-cpu-vs-apple-silicon) — Dreifacher Hardware-Vergleich.',
           '[Fine-Tuning mit LoRA](/de/local-llms/fine-tuning-local-llms-lora) — LoRA-Training auf Consumer-Hardware.',
@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Pourquoi cette comparaison est importante en 2026',
-        content: '[Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide-2026) M5 propose jusqu\'à 128Go de mémoire unifiée sur M5 Max et jusqu\'à 512Go sur M5 Ultra, de quoi héberger de grands modèles sur une seule machine. La RTX 5090 de NVIDIA a 32Go de VRAM GDDR7 et se vend neuve aux États-Unis autour de $4,500–4,700, contre un prix conseillé de $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consulté le 27/11/2026). Les deux architectures se disputent les mêmes modèles à poids ouverts.',
+        content: '[Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide) M5 propose jusqu\'à 128Go de mémoire unifiée sur M5 Max et jusqu\'à 512Go sur M5 Ultra, de quoi héberger de grands modèles sur une seule machine. La RTX 5090 de NVIDIA a 32Go de VRAM GDDR7 et se vend neuve aux États-Unis autour de $4,500–4,700, contre un prix conseillé de $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consulté le 27/11/2026). Les deux architectures se disputent les mêmes modèles à poids ouverts.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'En 2026, Apple Silicon et les GPU discrets NVIDIA représentent deux philosophies matérielles complètement différentes pour faire tourner des grands modèles de langage en local.' },
           { type: 'plain-terms', text: 'Avec Apple, CPU, GPU et RAM partagent le même pool mémoire — un Mac Studio 128Go peut charger un modèle 70B d\'un coup. NVIDIA utilise une VRAM séparée ; une seule RTX 4090 (24Go) ne peut pas du tout charger un modèle 70B.' },
@@ -1588,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LLM Quantification expliquée](/fr/local-llms/llm-quantization-explained) — Formats Q4_K_M, Q8_0 et autres expliqués.',
           '[Combien de VRAM pour les LLMs locaux ?](/fr/local-llms/how-much-vram-local-llm) — Besoins VRAM par taille de modèle.',
           '[Meilleures GPUs économiques pour LLMs locaux](/fr/local-llms/best-budget-gpus-local-llm) — RTX 3060 12Go et options moins chères.',
-          '[Guide Apple Silicon 2026](/fr/local-llms/apple-silicon-local-llm-guide-2026) — Guide de configuration M1 à M5 Max.',
+          '[Guide Apple Silicon 2026](/fr/local-llms/apple-silicon-local-llm-guide) — Guide de configuration M1 à M5 Max.',
           '[LM Studio vs Jan vs GPT4All 2026](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Comparaison des applications GUI.',
           '[GPU vs CPU vs Apple Silicon](/fr/local-llms/gpu-vs-cpu-vs-apple-silicon) — Vue d\'ensemble matérielle en trois voies.',
           '[Fine-Tuning avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora) — Entraînement LoRA sur matériel grand public.',
@@ -1760,7 +1760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '2026年にこの比較が重要な理由',
-        content: '[Apple Silicon](/ja/local-llms/apple-silicon-local-llm-guide-2026)のM5世代は、M5 Maxで最大128GB、M5 Ultraで最大512GBのユニファイドメモリを選べ、大型モデルを1台に載せられます。NVIDIAのRTX 5090は32GBのGDDR7 VRAMを搭載し、米国の新品小売価格はMSRP $1,999に対して約$4,500〜4,700です（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、2026年11月27日確認）。2つのアーキテクチャは同じオープンウェイトモデルの実行を競っています。',
+        content: '[Apple Silicon](/ja/local-llms/apple-silicon-local-llm-guide)のM5世代は、M5 Maxで最大128GB、M5 Ultraで最大512GBのユニファイドメモリを選べ、大型モデルを1台に載せられます。NVIDIAのRTX 5090は32GBのGDDR7 VRAMを搭載し、米国の新品小売価格はMSRP $1,999に対して約$4,500〜4,700です（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、2026年11月27日確認）。2つのアーキテクチャは同じオープンウェイトモデルの実行を競っています。',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026年、Apple SiliconとNVIDIA Discrete GPUはローカルで大規模言語モデルを実行するための二つの全く異なるハードウェア哲学を代表しています。' },
           { type: 'plain-terms', text: 'Appleでは、CPU、GPU、RAMが同じメモリプールを共有—128GBのMac Studioは一度に70Bモデルをロードできます。NVIDIAは別のVRAMを使用；単一のRTX 4090（24GB）は70Bモデルを全くロードできません。' },
@@ -2205,7 +2205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LLM量子化の解説](/ja/local-llms/llm-quantization-explained) — Q4_K_M、Q8_0などの量子化形式の説明。',
           '[ローカルLLMに必要なVRAM量](/ja/local-llms/how-much-vram-local-llm) — モデルサイズ別のVRAM要件。',
           '[ローカルLLM向け低価格GPU](/ja/local-llms/best-budget-gpus-local-llm) — RTX 3060 12GBと低価格オプション。',
-          '[Apple Silicon LLMガイド2026](/ja/local-llms/apple-silicon-local-llm-guide-2026) — M1からM5 Maxのセットアップガイド。',
+          '[Apple Silicon LLMガイド2026](/ja/local-llms/apple-silicon-local-llm-guide) — M1からM5 Maxのセットアップガイド。',
           '[LM Studio vs Jan vs GPT4All 2026](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — デスクトップGUIアプリ比較。',
           '[GPU vs CPU vs Apple Silicon](/ja/local-llms/gpu-vs-cpu-vs-apple-silicon) — 3種類のハードウェアの概要。',
           '[LoRAによるファインチューニング](/ja/local-llms/fine-tuning-local-llms-lora) — コンシューマーハードウェアでのLoRAトレーニング。',
@@ -2441,7 +2441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '为什么2026年这个对比很重要',
-        content: '[Apple Silicon](/zh/local-llms/apple-silicon-local-llm-guide-2026) M5系列中，M5 Max最高可配128GB统一内存，M5 Ultra最高512GB，单机即可容纳大型模型。NVIDIA RTX 5090配备32GB GDDR7显存，美国新品零售价约$4,500–4,700，而MSRP为$1,999（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，2026-11-27查阅）。两种架构在运行同样的开放权重模型上展开竞争。',
+        content: '[Apple Silicon](/zh/local-llms/apple-silicon-local-llm-guide) M5系列中，M5 Max最高可配128GB统一内存，M5 Ultra最高512GB，单机即可容纳大型模型。NVIDIA RTX 5090配备32GB GDDR7显存，美国新品零售价约$4,500–4,700，而MSRP为$1,999（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，2026-11-27查阅）。两种架构在运行同样的开放权重模型上展开竞争。',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026年，Apple Silicon和NVIDIA独立GPU代表了本地运行大型语言模型的两种截然不同的硬件理念。' },
           { type: 'plain-terms', text: '使用Apple时，CPU、GPU和RAM共享同一内存池——128GB的Mac Studio可以一次性加载70B模型。NVIDIA使用独立VRAM；单张RTX 4090（24GB）根本无法加载70B模型。' },
@@ -2837,7 +2837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LLM量化说明](/zh/local-llms/llm-quantization-explained) — Q4_K_M、Q8_0等量化格式说明。',
           '[本地LLM需要多少VRAM？](/zh/local-llms/how-much-vram-local-llm) — 按模型大小划分的VRAM需求。',
           '[本地LLM最佳预算GPU](/zh/local-llms/best-budget-gpus-local-llm) — RTX 3060 12GB及更便宜的选项。',
-          '[Apple Silicon本地LLM指南2026](/zh/local-llms/apple-silicon-local-llm-guide-2026) — M1到M5 Max安装指南。',
+          '[Apple Silicon本地LLM指南2026](/zh/local-llms/apple-silicon-local-llm-guide) — M1到M5 Max安装指南。',
           '[LM Studio vs Jan vs GPT4All 2026](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — 桌面GUI应用比较。',
           '[GPU vs CPU vs Apple Silicon](/zh/local-llms/gpu-vs-cpu-vs-apple-silicon) — 三路硬件概述。',
           '[使用LoRA微调本地LLM](/zh/local-llms/fine-tuning-local-llms-lora) — 消费级硬件上的LoRA训练。',
@@ -2933,7 +2933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Por qué esta comparativa importa en 2026',
-        content: '[Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide-2026) M5 ofrece hasta 128GB de memoria unificada en M5 Max y hasta 512GB en M5 Ultra, suficiente para alojar modelos grandes en un solo equipo. La RTX 5090 de NVIDIA tiene 32GB de VRAM GDDR7 y se vende nueva en tiendas de EE. UU. por unos $4,500–4,700, frente a un PVP de $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado el 27/11/2026). Ambas arquitecturas compiten por los mismos modelos de pesos abiertos.',
+        content: '[Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide) M5 ofrece hasta 128GB de memoria unificada en M5 Max y hasta 512GB en M5 Ultra, suficiente para alojar modelos grandes en un solo equipo. La RTX 5090 de NVIDIA tiene 32GB de VRAM GDDR7 y se vende nueva en tiendas de EE. UU. por unos $4,500–4,700, frente a un PVP de $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado el 27/11/2026). Ambas arquitecturas compiten por los mismos modelos de pesos abiertos.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'En 2026, Apple Silicon y las GPU discretas de NVIDIA representan dos filosofías de hardware completamente distintas para correr grandes modelos de lenguaje en local.' },
           { type: 'plain-terms', text: 'Con Apple, CPU, GPU y RAM comparten el mismo pool de memoria — un Mac Studio de 128GB puede cargar un modelo de 70B de una sola vez. NVIDIA usa VRAM separada; una sola RTX 4090 (24GB) no puede cargar un modelo de 70B en absoluto.' },
@@ -3333,7 +3333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Cuantización de LLMs explicada](/es/local-llms/llm-quantization-explained) — Formatos Q4_K_M, Q8_0 y otros explicados.',
           '[Cuánta VRAM necesitas para LLMs locales](/es/local-llms/how-much-vram-local-llm) — Requisitos de VRAM por tamaño de modelo.',
           '[Las mejores GPU económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm) — RTX 3060 12GB y opciones más económicas.',
-          '[Guía de Apple Silicon para LLMs locales 2026](/es/local-llms/apple-silicon-local-llm-guide-2026) — Guía de configuración de M1 a M5 Max.',
+          '[Guía de Apple Silicon para LLMs locales 2026](/es/local-llms/apple-silicon-local-llm-guide) — Guía de configuración de M1 a M5 Max.',
           '[LM Studio vs Jan vs GPT4All 2026](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Comparativa de aplicaciones GUI de escritorio.',
           '[GPU vs CPU vs Apple Silicon](/es/local-llms/gpu-vs-cpu-vs-apple-silicon) — Panorama de hardware en tres vías.',
           '[Fine-Tuning de LLMs locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora) — Entrenamiento LoRA en hardware de consumidor.',
@@ -3457,7 +3457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Apple MLX vs NVIDIA CUDA para LLMs locales: ¿Qué sistema elegir en 2026?',
       description: 'Apple M5 Max vs RTX 4090/5090 para LLMs locales: datos de benchmark, costo total por tamaño de modelo, consumo eléctrico y recomendaciones claras por caso de uso para 2026.',
-      url: 'https://www.promptquorum.com/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026',
+      url: 'https://www.promptquorum.com/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm',
       inLanguage: 'es',
       datePublished: '2026-05-24',
       dateModified: '2026-11-27',
@@ -3543,7 +3543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Por que esta comparação importa em 2026',
-        content: 'O [Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide-2026) M5 oferece até 128GB de memória unificada no M5 Max e até 512GB no M5 Ultra, o suficiente para modelos grandes em uma única máquina. A RTX 5090 da NVIDIA tem 32GB de VRAM GDDR7 e é vendida nova no varejo dos EUA por cerca de $4,500–4,700, ante um preço sugerido de $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado em 27/11/2026). As duas arquiteturas disputam os mesmos modelos de pesos abertos.',
+        content: 'O [Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide) M5 oferece até 128GB de memória unificada no M5 Max e até 512GB no M5 Ultra, o suficiente para modelos grandes em uma única máquina. A RTX 5090 da NVIDIA tem 32GB de VRAM GDDR7 e é vendida nova no varejo dos EUA por cerca de $4,500–4,700, ante um preço sugerido de $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), consultado em 27/11/2026). As duas arquiteturas disputam os mesmos modelos de pesos abertos.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Em 2026, o Apple Silicon e as GPUs discretas da NVIDIA representam duas filosofias de hardware completamente diferentes para rodar grandes modelos de linguagem localmente.' },
           { type: 'plain-terms', text: 'Com a Apple, CPU, GPU e RAM compartilham o mesmo pool de memória — um Mac Studio de 128GB pode carregar um modelo de 70B de uma só vez. A NVIDIA usa VRAM separada; uma única RTX 4090 (24GB) não consegue carregar um modelo de 70B de jeito nenhum.' },
@@ -3943,7 +3943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Quantização de LLMs explicada](/pt/local-llms/llm-quantization-explained) — Formatos Q4_K_M, Q8_0 e outros explicados.',
           '[Quanta VRAM para LLMs locais](/pt/local-llms/how-much-vram-local-llm) — Requisitos de VRAM por tamanho de modelo.',
           '[As melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm) — RTX 3060 12GB e opções mais econômicas.',
-          '[Guia de Apple Silicon para LLMs locais 2026](/pt/local-llms/apple-silicon-local-llm-guide-2026) — Guia de configuração do M1 ao M5 Max.',
+          '[Guia de Apple Silicon para LLMs locais 2026](/pt/local-llms/apple-silicon-local-llm-guide) — Guia de configuração do M1 ao M5 Max.',
           '[LM Studio vs Jan vs GPT4All 2026](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Comparativo de aplicativos GUI de desktop.',
           '[GPU vs CPU vs Apple Silicon](/pt/local-llms/gpu-vs-cpu-vs-apple-silicon) — Panorama de hardware em três frentes.',
           '[Fine-Tuning de LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) — Treinamento LoRA em hardware de consumidor.',
@@ -4067,7 +4067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Apple MLX vs NVIDIA CUDA para LLMs locais: qual sistema escolher em 2026?',
       description: 'Apple M5 Max vs RTX 4090/5090 para LLMs locais: dados de benchmark, custo total por tamanho de modelo, consumo de energia e recomendações claras por caso de uso para 2026.',
-      url: 'https://www.promptquorum.com/pt/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026',
+      url: 'https://www.promptquorum.com/pt/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-24',
       dateModified: '2026-11-27',
@@ -4153,7 +4153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'لماذا تهم هذه المقارنة في 2026',
-        content: 'توفر شرائح [Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide-2026) M5 ذاكرة موحّدة تصل إلى 128GB في M5 Max وإلى 512GB في M5 Ultra، وهي كافية لاستضافة نماذج كبيرة على جهاز واحد. ولدى RTX 5090 من NVIDIA ذاكرة GDDR7 بسعة 32GB، وتُباع جديدة في المتاجر الأمريكية بنحو $4,500–4,700 مقابل سعر موصى به قدره $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، اطُّلع عليه في 2026-11-27). تتنافس المعماريتان على تشغيل النماذج مفتوحة الأوزان نفسها.',
+        content: 'توفر شرائح [Apple Silicon](/ar/local-llms/apple-silicon-local-llm-guide) M5 ذاكرة موحّدة تصل إلى 128GB في M5 Max وإلى 512GB في M5 Ultra، وهي كافية لاستضافة نماذج كبيرة على جهاز واحد. ولدى RTX 5090 من NVIDIA ذاكرة GDDR7 بسعة 32GB، وتُباع جديدة في المتاجر الأمريكية بنحو $4,500–4,700 مقابل سعر موصى به قدره $1,999 ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، اطُّلع عليه في 2026-11-27). تتنافس المعماريتان على تشغيل النماذج مفتوحة الأوزان نفسها.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'في 2026 يمثّل Apple Silicon وحدات GPU المنفصلة من NVIDIA فلسفتَي عتاد مختلفتَين تمامًا لتشغيل نماذج اللغة الكبيرة محليًا.' },
           { type: 'plain-terms', text: 'مع Apple تتشارك CPU وGPU والذاكرة العشوائية مجموعة ذاكرة واحدة — يستطيع Mac Studio بذاكرة 128GB تحميل نموذج 70B دفعةً واحدة. أما NVIDIA فتستخدم VRAM منفصلة؛ لا تستطيع RTX 4090 المفردة (24GB) تحميل نموذج 70B إطلاقًا.' },
@@ -4554,7 +4554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[تكميم نماذج اللغة الكبيرة شرح](/ar/local-llms/llm-quantization-explained) — تنسيقات Q4_K_M وQ8_0 وغيرها موضّحة.',
           '[كم VRAM تحتاج لنماذج اللغة الكبيرة المحلية](/ar/local-llms/how-much-vram-local-llm) — متطلبات VRAM حسب حجم النموذج.',
           '[أفضل لوحات GPU الاقتصادية لنماذج اللغة الكبيرة المحلية](/ar/local-llms/best-budget-gpus-local-llm) — RTX 3060 12GB والخيارات الأقل تكلفةً.',
-          '[دليل Apple Silicon لنماذج اللغة الكبيرة المحلية 2026](/ar/local-llms/apple-silicon-local-llm-guide-2026) — دليل الإعداد من M1 إلى M5 Max.',
+          '[دليل Apple Silicon لنماذج اللغة الكبيرة المحلية 2026](/ar/local-llms/apple-silicon-local-llm-guide) — دليل الإعداد من M1 إلى M5 Max.',
           '[LM Studio مقابل Jan مقابل GPT4All 2026](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — مقارنة تطبيقات الواجهة الرسومية لسطح المكتب.',
           '[GPU مقابل CPU مقابل Apple Silicon](/ar/local-llms/gpu-vs-cpu-vs-apple-silicon) — نظرة عامة على العتاد في ثلاثة محاور.',
           '[الضبط الدقيق لنماذج اللغة الكبيرة المحلية بـLoRA](/ar/local-llms/fine-tuning-local-llms-lora) — تدريب LoRA على عتاد المستهلكين.',
@@ -4678,7 +4678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Apple MLX مقابل NVIDIA CUDA لنماذج اللغة الكبيرة المحلية: أيهما تختار في 2026؟',
       description: 'Apple M5 Max مقابل RTX 4090/5090 لنماذج اللغة الكبيرة المحلية: بيانات المعايير، التكلفة الإجمالية حسب حجم النموذج، استهلاك الطاقة، وتوصيات واضحة لكل حالة استخدام 2026.',
-      url: 'https://www.promptquorum.com/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026',
+      url: 'https://www.promptquorum.com/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm',
       inLanguage: 'ar',
       datePublished: '2026-05-24',
       dateModified: '2026-11-27',
@@ -4764,7 +4764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '2026년에 이 비교가 중요한 이유',
-        content: '[Apple Silicon](/ko/local-llms/apple-silicon-local-llm-guide-2026) M5 계열은 M5 Max에서 최대 128GB, M5 Ultra에서 최대 512GB의 통합 메모리를 제공해 대형 모델을 한 대에 담을 수 있습니다. NVIDIA RTX 5090은 32GB GDDR7 VRAM을 탑재했으며 미국 신품 소매가는 MSRP $1,999 대비 약 $4,500–4,700입니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 2026-11-27 확인). 두 아키텍처는 동일한 오픈 웨이트 모델 실행을 두고 경쟁합니다.',
+        content: '[Apple Silicon](/ko/local-llms/apple-silicon-local-llm-guide) M5 계열은 M5 Max에서 최대 128GB, M5 Ultra에서 최대 512GB의 통합 메모리를 제공해 대형 모델을 한 대에 담을 수 있습니다. NVIDIA RTX 5090은 32GB GDDR7 VRAM을 탑재했으며 미국 신품 소매가는 MSRP $1,999 대비 약 $4,500–4,700입니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 2026-11-27 확인). 두 아키텍처는 동일한 오픈 웨이트 모델 실행을 두고 경쟁합니다.',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026년 현재, Apple Silicon과 NVIDIA 이산 GPU는 로컬에서 대규모 언어 모델을 실행하기 위한 두 가지 완전히 다른 하드웨어 철학을 나타냅니다.' },
           { type: 'plain-terms', text: 'Apple에서는 CPU, GPU, RAM이 동일한 메모리 풀을 공유합니다 — 128GB Mac Studio는 70B 모델을 한 번에 로드할 수 있습니다. NVIDIA는 별도의 VRAM을 사용합니다; 단일 RTX 4090(24GB)은 70B 모델을 전혀 로드할 수 없습니다.' },
@@ -5210,7 +5210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — Q4_K_M, Q8_0 및 기타 형식 설명.',
           '[로컬 LLM에 필요한 VRAM 용량](/ko/local-llms/how-much-vram-local-llm) — 모델 크기별 VRAM 요구 사항.',
           '[로컬 LLM을 위한 최고의 저예산 GPU](/ko/local-llms/best-budget-gpus-local-llm) — RTX 3060 12GB 및 더 저렴한 옵션.',
-          '[Apple Silicon 로컬 LLM 가이드 2026](/ko/local-llms/apple-silicon-local-llm-guide-2026) — M1~M5 Max 설정 가이드.',
+          '[Apple Silicon 로컬 LLM 가이드 2026](/ko/local-llms/apple-silicon-local-llm-guide) — M1~M5 Max 설정 가이드.',
           '[LM Studio vs Jan vs GPT4All 2026](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — 데스크탑 GUI 앱 비교.',
           '[GPU vs CPU vs Apple Silicon](/ko/local-llms/gpu-vs-cpu-vs-apple-silicon) — 3가지 하드웨어 전망.',
           '[LoRA를 이용한 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora) — 소비자 하드웨어에서의 LoRA 학습.',
@@ -5248,7 +5248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Apple MLX vs NVIDIA CUDA 로컬 LLM: 2026년에 어떤 시스템을 선택해야 합니까?',
       description: '로컬 LLM을 위한 Apple M5 Max vs RTX 4090/5090: 벤치마크 데이터, 모델 크기별 총 비용, 전력 소비 및 2026년 사용 사례별 명확한 권장 사항.',
-      url: 'https://www.promptquorum.com/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026',
+      url: 'https://www.promptquorum.com/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm',
       inLanguage: 'ko',
       datePublished: '2026-05-24',
       dateModified: '2026-11-27',
@@ -5262,7 +5262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: '홈', item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: 'Apple MLX vs NVIDIA CUDA 로컬 LLM 2026', item: 'https://www.promptquorum.com/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026' },
+        { '@type': 'ListItem', position: 3, name: 'Apple MLX vs NVIDIA CUDA 로컬 LLM 2026', item: 'https://www.promptquorum.com/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm' },
       ],
     },
   },

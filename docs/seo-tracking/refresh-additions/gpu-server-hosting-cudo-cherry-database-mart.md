@@ -223,7 +223,7 @@
 - [Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — der Hub, zu dem diese Seite gehört
 - [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) — Preisvergleich pro Stunde
 - [Runpod vs. Vast.ai Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — zwei Stunden-Marktplätze
-- [Kaufen-oder-Mieten-Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — ab wann sich Mieten nicht mehr lohnt
+- [Kaufen-oder-Mieten-Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent) — ab wann sich Mieten nicht mehr lohnt
 - [Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm) — Modellgröße zur Karte passend wählen
 - Dedizierter GPU-Server mieten 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) und LumaDock
 - Ein Vergleich von vier GPU-Server-Hostern anhand ihrer offiziellen Seiten, gelesen am 23. Dezember 2026. CUDO Compute gibt an, die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen zu haben; Cherry Servers listet eine A100 80GB ab 2,160 $ pro Stunde; Database Mart (auch als GPU Mart verka
@@ -355,7 +355,7 @@
 - [GPU cloud de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU cloud régional à l\'heure
 - [Coût du GPU cloud par heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) — comparaison des prix horaires
 - [Runpod contre Vast.ai : tarifs](/fr/prompt-bites/runpod-vs-vastai-pricing) — deux places de marché à l\'heure
-- [Calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quand la location cesse d\'être rentable
+- [Calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) — quand la location cesse d\'être rentable
 - [Combien de VRAM faut-il pour un LLM local](/fr/local-llms/how-much-vram-local-llm) — adapter la taille du modèle à une carte
 - [Comment installer Ollama](/fr/local-llms/how-to-install-ollama) — exécuter un modèle sur un serveur loué
 - [vLLM expliqué](/fr/power-local-llm/vllm-explained) — servir un modèle comme une API
@@ -496,7 +496,7 @@
 - [GPU cloud de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU en la nube regional por hora
 - [Coste de GPU en la nube por hora](/es/prompt-bites/cloud-gpu-cost-per-hour) — comparación de precios por hora
 - [Runpod frente a Vast.ai: precios](/es/prompt-bites/runpod-vs-vastai-pricing) — dos marketplaces por hora
-- [Calculadora comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — cuándo alquilar deja de compensar
+- [Calculadora comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent) — cuándo alquilar deja de compensar
 - Alojamiento de servidores GPU dedicados en 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) y LumaDock
 - Una comparación de cuatro hosts de servidores GPU a partir de sus páginas web, leídas el 23 de diciembre de 2026. CUDO Compute indica que cerró su plataforma pública bajo demanda el 31 de marzo de 2026; Cherry Servers lista una A100 80GB desde 2,160 $ la hora; Database Mart (también vendido como GPU
 - 専用GPUサーバーホスティング2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）、LumaDock
@@ -622,7 +622,7 @@
 - [おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — このページが属するハブ
 - [Vultr、DigitalOcean、UpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 時間課金の地域GPUクラウド
 - [RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — 時間課金の2つのマーケットプレイス
-- [購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — レンタルが割に合わなくなる境目
+- [購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent) — レンタルが割に合わなくなる境目
 - [ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm) — モデルの大きさに合うカードを選ぶ
 - [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — レンタルサーバーでモデルを動かす
 - 専用GPUサーバーホスティング2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）、LumaDock
@@ -743,7 +743,7 @@
 - [最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 本页所属的枢纽页
 - [Vultr、DigitalOcean 和 UpCloud 的 GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 按小时的地区 GPU 云
 - [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 按小时价格对比
-- [购买与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 租用何时不再划算
+- [购买与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent) — 租用何时不再划算
 - [本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm) — 让模型大小匹配显卡
 - [vLLM 详解](/zh/power-local-llm/vllm-explained) — 把模型作为 API 提供
 - GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）与 LumaDock
@@ -875,7 +875,7 @@
 - [Vultr, DigitalOcean, UpCloud의 GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 시간 단위 지역 GPU 클라우드
 - [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 시간 단위 가격 비교
 - [Runpod 대 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 시간 단위 마켓플레이스 두 곳
-- [구매 대 임대 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 임대가 더 이상 이득이 아닌 시점
+- [구매 대 임대 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent) — 임대가 더 이상 이득이 아닌 시점
 - [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 임대 서버에서 모델 실행하기
 - [vLLM 설명](/ko/power-local-llm/vllm-explained) — 모델을 API로 제공하기
 - 전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart(GPU Mart), LumaDock
@@ -1013,7 +1013,7 @@
 - [Melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — o hub a que esta página pertence
 - [GPU cloud da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU na nuvem regional por hora
 - [Runpod vs Vast.ai: preços](/pt/prompt-bites/runpod-vs-vastai-pricing) — dois marketplaces por hora
-- [Calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quando alugar deixa de compensar
+- [Calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) — quando alugar deixa de compensar
 - [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm) — ajuste o tamanho do modelo a uma placa
 - Hospedagem de servidores GPU dedicados em 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) e LumaDock
 - Uma comparação de quatro hosts de servidores GPU a partir de suas páginas web, lidas em 23 de dezembro de 2026. A CUDO Compute informa que encerrou a plataforma pública sob demanda em 31 de março de 2026; a Cherry Servers lista uma A100 80GB desde US$ 2,160 por hora; a Database Mart (também vendida 
@@ -1148,7 +1148,7 @@
 - [GPU السحابي لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU سحابي إقليمي بالساعة
 - [تكلفة GPU السحابي بالساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) — مقارنة الأسعار بالساعة
 - [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — سوقان بالساعة
-- [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — متى يتوقف الإيجار عن الجدوى
+- [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) — متى يتوقف الإيجار عن الجدوى
 - [كم VRAM يحتاج LLM محلي](/ar/local-llms/how-much-vram-local-llm) — طابِق حجم النموذج مع البطاقة
 - [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — شغّل نموذجًا على خادم مستأجر
 - [شرح vLLM](/ar/power-local-llm/vllm-explained) — قدّم نموذجًا كواجهة برمجية
@@ -1379,7 +1379,7 @@
 - [Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — der Hub, zu dem diese Seite gehört
 - [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) — Preisvergleich pro Stunde
 - [Runpod vs. Vast.ai Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — zwei Stunden-Marktplätze
-- [Kaufen-oder-Mieten-Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — ab wann sich Mieten nicht mehr lohnt
+- [Kaufen-oder-Mieten-Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent) — ab wann sich Mieten nicht mehr lohnt
 - [Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm) — Modellgröße zur Karte passend wählen
 - Dedizierter GPU-Server mieten 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) und LumaDock
 - Ein Vergleich von vier GPU-Server-Hostern anhand ihrer offiziellen Seiten, gelesen am 23. Dezember 2026. CUDO Compute gibt an, die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen zu haben; Cherry Servers listet eine A100 80GB ab 2,160 $ pro Stunde; Database Mart (auch als GPU Mart verka
@@ -1511,7 +1511,7 @@
 - [GPU cloud de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU cloud régional à l\'heure
 - [Coût du GPU cloud par heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) — comparaison des prix horaires
 - [Runpod contre Vast.ai : tarifs](/fr/prompt-bites/runpod-vs-vastai-pricing) — deux places de marché à l\'heure
-- [Calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quand la location cesse d\'être rentable
+- [Calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) — quand la location cesse d\'être rentable
 - [Combien de VRAM faut-il pour un LLM local](/fr/local-llms/how-much-vram-local-llm) — adapter la taille du modèle à une carte
 - [Comment installer Ollama](/fr/local-llms/how-to-install-ollama) — exécuter un modèle sur un serveur loué
 - [vLLM expliqué](/fr/power-local-llm/vllm-explained) — servir un modèle comme une API
@@ -1652,7 +1652,7 @@
 - [GPU cloud de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU en la nube regional por hora
 - [Coste de GPU en la nube por hora](/es/prompt-bites/cloud-gpu-cost-per-hour) — comparación de precios por hora
 - [Runpod frente a Vast.ai: precios](/es/prompt-bites/runpod-vs-vastai-pricing) — dos marketplaces por hora
-- [Calculadora comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — cuándo alquilar deja de compensar
+- [Calculadora comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent) — cuándo alquilar deja de compensar
 - Alojamiento de servidores GPU dedicados en 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) y LumaDock
 - Una comparación de cuatro hosts de servidores GPU a partir de sus páginas web, leídas el 23 de diciembre de 2026. CUDO Compute indica que cerró su plataforma pública bajo demanda el 31 de marzo de 2026; Cherry Servers lista una A100 80GB desde 2,160 $ la hora; Database Mart (también vendido como GPU
 - 専用GPUサーバーホスティング2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）、LumaDock
@@ -1778,7 +1778,7 @@
 - [おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — このページが属するハブ
 - [Vultr、DigitalOcean、UpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 時間課金の地域GPUクラウド
 - [RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — 時間課金の2つのマーケットプレイス
-- [購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — レンタルが割に合わなくなる境目
+- [購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent) — レンタルが割に合わなくなる境目
 - [ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm) — モデルの大きさに合うカードを選ぶ
 - [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — レンタルサーバーでモデルを動かす
 - 専用GPUサーバーホスティング2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）、LumaDock
@@ -1899,7 +1899,7 @@
 - [最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 本页所属的枢纽页
 - [Vultr、DigitalOcean 和 UpCloud 的 GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 按小时的地区 GPU 云
 - [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 按小时价格对比
-- [购买与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 租用何时不再划算
+- [购买与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent) — 租用何时不再划算
 - [本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm) — 让模型大小匹配显卡
 - [vLLM 详解](/zh/power-local-llm/vllm-explained) — 把模型作为 API 提供
 - GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）与 LumaDock
@@ -2031,7 +2031,7 @@
 - [Vultr, DigitalOcean, UpCloud의 GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 시간 단위 지역 GPU 클라우드
 - [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 시간 단위 가격 비교
 - [Runpod 대 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 시간 단위 마켓플레이스 두 곳
-- [구매 대 임대 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 임대가 더 이상 이득이 아닌 시점
+- [구매 대 임대 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent) — 임대가 더 이상 이득이 아닌 시점
 - [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 임대 서버에서 모델 실행하기
 - [vLLM 설명](/ko/power-local-llm/vllm-explained) — 모델을 API로 제공하기
 - 전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart(GPU Mart), LumaDock
@@ -2169,7 +2169,7 @@
 - [Melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — o hub a que esta página pertence
 - [GPU cloud da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU na nuvem regional por hora
 - [Runpod vs Vast.ai: preços](/pt/prompt-bites/runpod-vs-vastai-pricing) — dois marketplaces por hora
-- [Calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quando alugar deixa de compensar
+- [Calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) — quando alugar deixa de compensar
 - [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm) — ajuste o tamanho do modelo a uma placa
 - Hospedagem de servidores GPU dedicados em 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) e LumaDock
 - Uma comparação de quatro hosts de servidores GPU a partir de suas páginas web, lidas em 23 de dezembro de 2026. A CUDO Compute informa que encerrou a plataforma pública sob demanda em 31 de março de 2026; a Cherry Servers lista uma A100 80GB desde US$ 2,160 por hora; a Database Mart (também vendida 
@@ -2304,7 +2304,7 @@
 - [GPU السحابي لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU سحابي إقليمي بالساعة
 - [تكلفة GPU السحابي بالساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) — مقارنة الأسعار بالساعة
 - [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — سوقان بالساعة
-- [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — متى يتوقف الإيجار عن الجدوى
+- [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) — متى يتوقف الإيجار عن الجدوى
 - [كم VRAM يحتاج LLM محلي](/ar/local-llms/how-much-vram-local-llm) — طابِق حجم النموذج مع البطاقة
 - [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — شغّل نموذجًا على خادم مستأجر
 - [شرح vLLM](/ar/power-local-llm/vllm-explained) — قدّم نموذجًا كواجهة برمجية
@@ -2535,7 +2535,7 @@
 - [Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — der Hub, zu dem diese Seite gehört
 - [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) — Preisvergleich pro Stunde
 - [Runpod vs. Vast.ai Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — zwei Stunden-Marktplätze
-- [Kaufen-oder-Mieten-Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — ab wann sich Mieten nicht mehr lohnt
+- [Kaufen-oder-Mieten-Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent) — ab wann sich Mieten nicht mehr lohnt
 - [Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm) — Modellgröße zur Karte passend wählen
 - GPU-Server mieten 2026: CUDO, Cherry Servers, Database Mart
 - Ein Vergleich von vier GPU-Server-Hostern anhand ihrer offiziellen Seiten, gelesen am 23. Dezember 2026. CUDO Compute gibt an, die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen zu haben; Cherry Servers listet eine A100 80GB ab 2,160 $ pro Stunde; Database Mart (auch als GPU Mart verka
@@ -2667,7 +2667,7 @@
 - [GPU cloud de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU cloud régional à l\'heure
 - [Coût du GPU cloud par heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) — comparaison des prix horaires
 - [Runpod contre Vast.ai : tarifs](/fr/prompt-bites/runpod-vs-vastai-pricing) — deux places de marché à l\'heure
-- [Calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quand la location cesse d\'être rentable
+- [Calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) — quand la location cesse d\'être rentable
 - [Combien de VRAM faut-il pour un LLM local](/fr/local-llms/how-much-vram-local-llm) — adapter la taille du modèle à une carte
 - [Comment installer Ollama](/fr/local-llms/how-to-install-ollama) — exécuter un modèle sur un serveur loué
 - [vLLM expliqué](/fr/power-local-llm/vllm-explained) — servir un modèle comme une API
@@ -2808,7 +2808,7 @@
 - [GPU cloud de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU en la nube regional por hora
 - [Coste de GPU en la nube por hora](/es/prompt-bites/cloud-gpu-cost-per-hour) — comparación de precios por hora
 - [Runpod frente a Vast.ai: precios](/es/prompt-bites/runpod-vs-vastai-pricing) — dos marketplaces por hora
-- [Calculadora comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — cuándo alquilar deja de compensar
+- [Calculadora comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent) — cuándo alquilar deja de compensar
 - Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart
 - Una comparación de cuatro hosts de servidores GPU a partir de sus páginas web, leídas el 23 de diciembre de 2026. CUDO Compute indica que cerró su plataforma pública bajo demanda el 31 de marzo de 2026; Cherry Servers lista una A100 80GB desde 2,160 $ la hora; Database Mart (también vendido como GPU
 - 専用GPUサーバーホスティング2026：CUDO、Cherry Servers、Database Mart
@@ -2934,7 +2934,7 @@
 - [おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — このページが属するハブ
 - [Vultr、DigitalOcean、UpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 時間課金の地域GPUクラウド
 - [RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — 時間課金の2つのマーケットプレイス
-- [購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — レンタルが割に合わなくなる境目
+- [購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent) — レンタルが割に合わなくなる境目
 - [ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm) — モデルの大きさに合うカードを選ぶ
 - [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — レンタルサーバーでモデルを動かす
 - 専用GPUサーバーホスティング2026：CUDO、Cherry Servers、Database Mart
@@ -3055,7 +3055,7 @@
 - [最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 本页所属的枢纽页
 - [Vultr、DigitalOcean 和 UpCloud 的 GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 按小时的地区 GPU 云
 - [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 按小时价格对比
-- [购买与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 租用何时不再划算
+- [购买与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent) — 租用何时不再划算
 - [本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm) — 让模型大小匹配显卡
 - [vLLM 详解](/zh/power-local-llm/vllm-explained) — 把模型作为 API 提供
 - GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart
@@ -3187,7 +3187,7 @@
 - [Vultr, DigitalOcean, UpCloud의 GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 시간 단위 지역 GPU 클라우드
 - [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 시간 단위 가격 비교
 - [Runpod 대 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 시간 단위 마켓플레이스 두 곳
-- [구매 대 임대 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 임대가 더 이상 이득이 아닌 시점
+- [구매 대 임대 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent) — 임대가 더 이상 이득이 아닌 시점
 - [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 임대 서버에서 모델 실행하기
 - [vLLM 설명](/ko/power-local-llm/vllm-explained) — 모델을 API로 제공하기
 - 전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart
@@ -3326,7 +3326,7 @@
 - [Melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — o hub a que esta página pertence
 - [GPU cloud da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU na nuvem regional por hora
 - [Runpod vs Vast.ai: preços](/pt/prompt-bites/runpod-vs-vastai-pricing) — dois marketplaces por hora
-- [Calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quando alugar deixa de compensar
+- [Calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) — quando alugar deixa de compensar
 - [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm) — ajuste o tamanho do modelo a uma placa
 - Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart
 - Uma comparação de quatro hosts de servidores GPU a partir de suas páginas web, lidas em 23 de dezembro de 2026. A CUDO Compute informa que encerrou a plataforma pública sob demanda em 31 de março de 2026; a Cherry Servers lista uma A100 80GB desde US$ 2,160 por hora; a Database Mart (também vendida 
@@ -3461,7 +3461,7 @@
 - [GPU السحابي لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU سحابي إقليمي بالساعة
 - [تكلفة GPU السحابي بالساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) — مقارنة الأسعار بالساعة
 - [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — سوقان بالساعة
-- [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — متى يتوقف الإيجار عن الجدوى
+- [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) — متى يتوقف الإيجار عن الجدوى
 - [كم VRAM يحتاج LLM محلي](/ar/local-llms/how-much-vram-local-llm) — طابِق حجم النموذج مع البطاقة
 - [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — شغّل نموذجًا على خادم مستأجر
 - [شرح vLLM](/ar/power-local-llm/vllm-explained) — قدّم نموذجًا كواجهة برمجية

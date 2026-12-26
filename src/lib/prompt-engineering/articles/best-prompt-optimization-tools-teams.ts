@@ -77,7 +77,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Prompt optimization is the systematic process of improving AI prompts through structured iteration, variant testing, and output measurement — distinct from one-off prompt writing.** When one engineer tweaks a prompt and shares it verbally, improvements are not reproducible or comparable. When a team adopts systematic optimization, all engineers edit the same prompt library, compare variants against the same test dataset, and track which changes actually improve quality.',
           'What makes team optimization different from individual work: shared prompt libraries that multiple engineers edit simultaneously, review workflows that prevent unauthorized changes to production prompts, A/B experiments that measure real-world impact, and audit trails for compliance. Individual prompt tweaking is fast but fragile; team optimization is slower to set up but scales.',
           'This guide distinguishes prompt optimization (making prompts better) from prompt management (organizing and deploying them) and from prompt evaluation (measuring quality). Most teams need tooling across all three categories. For multi-model comparison during optimization, [PromptQuorum](/features) dispatches one prompt to 25+ AI providers simultaneously — useful for teams validating whether prompt changes generalize across models.',
-          'For a broader comparison of all prompt engineering tools (not just optimization-focused), see [Best Prompt Engineering Tools 2026: Ranked by Use Case](/prompt-engineering/best-prompt-engineering-tools-2026). That guide covers discovery, research, and general-purpose tools.',
+          'For a broader comparison of all prompt engineering tools (not just optimization-focused), see [Best Prompt Engineering Tools 2026: Ranked by Use Case](/prompt-engineering/best-prompt-engineering-tools). That guide covers discovery, research, and general-purpose tools.',
         ],
       },
       evaluationCriteria: {
@@ -423,7 +423,7 @@ tests:
           },
           {
             title: 'Best Prompt Engineering Tools 2026: Ranked by Use Case',
-            url: '/prompt-engineering/best-prompt-engineering-tools-2026',
+            url: '/prompt-engineering/best-prompt-engineering-tools',
           },
           {
             title: 'Best Prompt Management Platforms 2026',
@@ -629,7 +629,7 @@ tests:
           "**Prompt-Optimierung ist der systematische Prozess, KI-Prompts durch strukturierte Iteration, Varianten-Tests und Output-Messung zu verbessern — im Unterschied zum einmaligen Prompt-Schreiben.** Wenn eine Person einen Prompt anpasst und mündlich weitergibt, sind Verbesserungen weder reproduzierbar noch vergleichbar. Mit systematischer Optimierung bearbeiten alle dieselbe Prompt-Bibliothek, vergleichen Varianten am selben Testdatensatz und verfolgen, welche Änderungen die Qualität wirklich verbessern.",
           "Team-Optimierung unterscheidet sich von Einzelarbeit durch gemeinsame Prompt-Bibliotheken, die mehrere Personen gleichzeitig bearbeiten, Review-Workflows gegen unbefugte Änderungen an Produktions-Prompts, A/B-Experimente zur Wirkungsmessung und Audit-Trails für Compliance. Einzelnes Prompt-Tuning ist schnell, aber fragil; Team-Optimierung ist aufwendiger einzurichten, skaliert aber.",
           "Dieser Leitfaden trennt Prompt-Optimierung (Prompts verbessern) von Prompt-Management (organisieren und bereitstellen) und Prompt-Evaluation (Qualität messen). Die meisten Teams brauchen Werkzeuge in allen drei Kategorien. Für den modellübergreifenden Vergleich während der Optimierung sendet [PromptQuorum](/de/features) einen Prompt gleichzeitig an 25+ KI-Anbieter — nützlich, um zu prüfen, ob Prompt-Änderungen über Modelle hinweg tragen.",
-          "Einen breiteren Überblick über Prompt-Engineering-Tools (nicht nur Optimierung) finden Sie unter [Best Prompt Engineering Tools 2026: Nach Anwendungsfall bewertet](/de/prompt-engineering/best-prompt-engineering-tools-2026).",
+          "Einen breiteren Überblick über Prompt-Engineering-Tools (nicht nur Optimierung) finden Sie unter [Best Prompt Engineering Tools 2026: Nach Anwendungsfall bewertet](/de/prompt-engineering/best-prompt-engineering-tools).",
         ],
       },
       evaluationCriteria: {
@@ -967,7 +967,7 @@ tests:
           '[Grundlagen der Prompt-Optimierung: Ein praktischer Leitfaden](/de/prompt-engineering/fundamentals-of-prompt-optimization) — Grundkonzepte der Optimierung vor der Werkzeugauswahl',
           '[So bewerten Sie die Prompt-Qualität: Metriken und Methoden](/de/prompt-engineering/how-to-evaluate-prompt-quality) — Erstellen Sie den Bewertungs-Datensatz, den Ihr Team benötigt',
           '[Manuelle vs. automatisierte Prompt-Optimierung: Wann sollte man was nutzen](/de/prompt-engineering/manual-vs-automated-prompt-optimization) — Framework zur Entscheidung, wann automatisiert werden soll',
-          '[Best Prompt Engineering Tools 2026: Nach Anwendungsfall bewertet](/de/prompt-engineering/best-prompt-engineering-tools-2026) — umfassenderer Werkzeug-Überblick über nur Optimierung',
+          '[Best Prompt Engineering Tools 2026: Nach Anwendungsfall bewertet](/de/prompt-engineering/best-prompt-engineering-tools) — umfassenderer Werkzeug-Überblick über nur Optimierung',
           '[Best Prompt Management Platforms 2026](/de/prompt-engineering/best-prompt-management-platforms) — Versionierungs- und Bereitstellungs-Tools',
           '[So testen Sie Prompts über mehrere Modelle hinweg](/de/prompt-engineering/how-to-test-prompts-across-models) — Multi-Modell-Test-Methodik',
         ],
@@ -1114,7 +1114,7 @@ tests:
           '**La optimización de prompts es el proceso sistemático de mejorar los prompts de IA mediante iteración estructurada, testing de variantes y medición del output — distinto de la escritura puntual de prompts.** Cuando un ingeniero ajusta un prompt y lo comparte verbalmente, las mejoras no son reproducibles ni comparables. Cuando un equipo adopta la optimización sistemática, todos los ingenieros editan la misma biblioteca de prompts, comparan variantes contra el mismo dataset de test y rastrean qué cambios mejoran realmente la calidad.',
           'Lo que hace que la optimización en equipo sea diferente del trabajo individual: bibliotecas de prompts compartidas que múltiples ingenieros editan simultáneamente, flujos de revisión que evitan cambios no autorizados en los prompts de producción, experimentos A/B que miden el impacto en el mundo real y trazas de auditoría para cumplimiento. El ajuste individual de prompts es rápido pero frágil; la optimización en equipo es más lenta de configurar pero escala.',
           'Esta guía distingue la optimización de prompts (hacer prompts mejores) de la gestión de prompts (organizar y desplegar) y de la evaluación de prompts (medir calidad). La mayoría de equipos necesita herramientas para las tres categorías. Para comparación multi-modelo durante la optimización, [PromptQuorum](/es/features) despacha un prompt a 25+ proveedores de IA simultáneamente — útil para equipos que validan si los cambios de prompt se generalizan entre modelos.',
-          'Para una comparación más amplia de todas las herramientas de prompt engineering (no solo las orientadas a optimización), consulta [Mejores herramientas de prompt engineering 2026: clasificadas por caso de uso](/es/prompt-engineering/best-prompt-engineering-tools-2026).',
+          'Para una comparación más amplia de todas las herramientas de prompt engineering (no solo las orientadas a optimización), consulta [Mejores herramientas de prompt engineering 2026: clasificadas por caso de uso](/es/prompt-engineering/best-prompt-engineering-tools).',
         ],
       },
       evaluationCriteria: {
@@ -1460,7 +1460,7 @@ tests:
           },
           {
             title: 'Mejores herramientas de prompt engineering 2026: clasificadas por caso de uso',
-            url: '/es/prompt-engineering/best-prompt-engineering-tools-2026',
+            url: '/es/prompt-engineering/best-prompt-engineering-tools',
           },
           {
             title: 'Mejores plataformas de gestión de prompts 2026',
@@ -1623,7 +1623,7 @@ tests:
           '**A otimização de prompts é o processo sistemático de melhorar os prompts de IA por meio de iteração estruturada, testes de variantes e medição da saída — diferente da escrita pontual de prompts.** Quando um engenheiro ajusta um prompt e o compartilha verbalmente, as melhorias não são reproduzíveis nem comparáveis. Quando uma equipe adota a otimização sistemática, todos os engenheiros editam a mesma biblioteca de prompts, comparam variantes contra o mesmo dataset de teste e rastreiam quais mudanças realmente melhoram a qualidade.',
           'O que torna a otimização em equipe diferente do trabalho individual: bibliotecas de prompts compartilhadas que múltiplos engenheiros editam simultaneamente, fluxos de revisão que evitam mudanças não autorizadas nos prompts de produção, experimentos A/B que medem o impacto no mundo real e trilhas de auditoria para conformidade. O ajuste individual de prompts é rápido mas frágil; a otimização em equipe é mais lenta de configurar, mas escala.',
           'Este guia distingue a otimização de prompts (tornar prompts melhores) do gerenciamento de prompts (organizar e implantar) e da avaliação de prompts (medir qualidade). A maioria das equipes precisa de ferramentas para as três categorias. Para comparação multi-modelo durante a otimização, [PromptQuorum](/pt/features) despacha um prompt para 25+ fornecedores de IA simultaneamente — útil para equipes que validam se as mudanças de prompt se generalizam entre modelos.',
-          'Para uma comparação mais ampla de todas as ferramentas de prompt engineering (não apenas as orientadas a otimização), consulte [Melhores ferramentas de prompt engineering 2026: classificadas por caso de uso](/pt/prompt-engineering/best-prompt-engineering-tools-2026).',
+          'Para uma comparação mais ampla de todas as ferramentas de prompt engineering (não apenas as orientadas a otimização), consulte [Melhores ferramentas de prompt engineering 2026: classificadas por caso de uso](/pt/prompt-engineering/best-prompt-engineering-tools).',
         ],
       },
       evaluationCriteria: {
@@ -1969,7 +1969,7 @@ tests:
           },
           {
             title: 'Melhores ferramentas de prompt engineering 2026: classificadas por caso de uso',
-            url: '/pt/prompt-engineering/best-prompt-engineering-tools-2026',
+            url: '/pt/prompt-engineering/best-prompt-engineering-tools',
           },
           {
             title: 'Melhores plataformas de gerenciamento de prompts 2026',
@@ -2138,7 +2138,7 @@ tests:
           "**L'optimisation de prompts est le processus systématique d'amélioration des prompts d'IA par itération structurée, tests de variantes et mesure des sorties — distinct de l'écriture ponctuelle d'un prompt.** Quand une personne ajuste un prompt et le transmet à l'oral, les améliorations ne sont ni reproductibles ni comparables. Avec une optimisation systématique, tous modifient la même bibliothèque de prompts, comparent les variantes sur le même jeu de test et suivent les changements qui améliorent réellement la qualité.",
           "Ce qui distingue l'optimisation en équipe du travail individuel : des bibliothèques de prompts partagées modifiées par plusieurs personnes, des workflows de relecture qui empêchent les changements non autorisés sur les prompts de production, des expériences A/B qui mesurent l'impact réel et des pistes d'audit pour la conformité. L'ajustement individuel est rapide mais fragile ; l'optimisation d'équipe est plus longue à mettre en place mais passe à l'échelle.",
           "Ce guide distingue l'optimisation de prompts (les améliorer) de la gestion de prompts (les organiser et les déployer) et de l'évaluation (mesurer la qualité). La plupart des équipes ont besoin d'outils dans ces trois catégories. Pour la comparaison entre modèles pendant l'optimisation, [PromptQuorum](/fr/features) envoie un prompt à plus de 25 fournisseurs d'IA simultanément — utile pour vérifier que les changements de prompt se généralisent d'un modèle à l'autre.",
-          "Pour un panorama plus large des outils de prompt engineering (au-delà de l'optimisation), consultez [Best Prompt Engineering Tools 2026 : classés par cas d'usage](/fr/prompt-engineering/best-prompt-engineering-tools-2026).",
+          "Pour un panorama plus large des outils de prompt engineering (au-delà de l'optimisation), consultez [Best Prompt Engineering Tools 2026 : classés par cas d'usage](/fr/prompt-engineering/best-prompt-engineering-tools).",
         ],
       },
       evaluationCriteria: {
@@ -2459,7 +2459,7 @@ tests:
           "[Fondamentaux de l'optimisation de prompts : guide pratique](/fr/prompt-engineering/fundamentals-of-prompt-optimization) — concepts de base avant de choisir un outil",
           "[Comment évaluer la qualité des prompts : métriques et méthodes](/fr/prompt-engineering/how-to-evaluate-prompt-quality) — constituez le dataset d'évaluation dont votre équipe a besoin",
           "[Optimisation de prompts manuelle ou automatisée : quand utiliser chacune](/fr/prompt-engineering/manual-vs-automated-prompt-optimization) — cadre pour décider quand automatiser",
-          "[Best Prompt Engineering Tools 2026 : classés par cas d'usage](/fr/prompt-engineering/best-prompt-engineering-tools-2026) — panorama plus large que l'optimisation seule",
+          "[Best Prompt Engineering Tools 2026 : classés par cas d'usage](/fr/prompt-engineering/best-prompt-engineering-tools) — panorama plus large que l'optimisation seule",
           "[Best Prompt Management Platforms 2026](/fr/prompt-engineering/best-prompt-management-platforms) — outils de versionnage et de déploiement",
           "[Comment tester des prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — méthodologie de test multi-modèle",
         ],
@@ -2612,7 +2612,7 @@ tests:
           "**プロンプト最適化とは、構造化された反復、バリアントテスト、出力測定によってAIプロンプトを体系的に改善するプロセスであり、一度きりのプロンプト作成とは異なります。**1人のエンジニアがプロンプトを調整して口頭で共有すると、改善は再現も比較もできません。体系的な最適化を採用すれば、全員が同じプロンプトライブラリを編集し、同じテストデータセットでバリアントを比較し、品質を本当に高めた変更を追跡できます。",
           "チームでの最適化が個人作業と異なる点は、複数のエンジニアが同時に編集する共有プロンプトライブラリ、本番プロンプトへの無断変更を防ぐレビューワークフロー、実際の影響を測るA/B実験、コンプライアンスのための監査証跡です。個人での調整は速いものの脆く、チームでの最適化は準備に時間がかかるものの拡張できます。",
           "本ガイドは、プロンプト最適化（改善）、プロンプト管理（整理とデプロイ）、プロンプト評価（品質測定）を区別しています。多くのチームには3分類すべてのツールが必要です。最適化中のモデル間比較には、[PromptQuorum](/ja/features)が1つのプロンプトを25以上のAIプロバイダーへ同時に送信します。プロンプトの変更がモデルをまたいで通用するかの確認に役立ちます。",
-          "最適化に限らないプロンプトエンジニアリングツール全般の比較は、[Best Prompt Engineering Tools 2026：用途別ランキング](/ja/prompt-engineering/best-prompt-engineering-tools-2026)をご覧ください。",
+          "最適化に限らないプロンプトエンジニアリングツール全般の比較は、[Best Prompt Engineering Tools 2026：用途別ランキング](/ja/prompt-engineering/best-prompt-engineering-tools)をご覧ください。",
         ],
       },
       evaluationCriteria: {
@@ -2933,7 +2933,7 @@ tests:
           "[プロンプト最適化の基礎：実践ガイド](/ja/prompt-engineering/fundamentals-of-prompt-optimization) — ツールを選ぶ前に押さえたい最適化の基本概念",
           "[プロンプト品質の評価方法：指標と手法](/ja/prompt-engineering/how-to-evaluate-prompt-quality) — チームに必要な評価データセットの作り方",
           "[手動と自動のプロンプト最適化：使い分けの目安](/ja/prompt-engineering/manual-vs-automated-prompt-optimization) — いつ自動化するかを決めるフレームワーク",
-          "[Best Prompt Engineering Tools 2026：用途別ランキング](/ja/prompt-engineering/best-prompt-engineering-tools-2026) — 最適化に限らないツール全般の比較",
+          "[Best Prompt Engineering Tools 2026：用途別ランキング](/ja/prompt-engineering/best-prompt-engineering-tools) — 最適化に限らないツール全般の比較",
           "[Best Prompt Management Platforms 2026](/ja/prompt-engineering/best-prompt-management-platforms) — バージョン管理とデプロイのツール",
           "[複数モデルでプロンプトをテストする方法](/ja/prompt-engineering/how-to-test-prompts-across-models) — マルチモデルテストの方法論",
         ],
@@ -3080,7 +3080,7 @@ tests:
           '**提示优化是通过结构化迭代、变体测试和输出测量来系统性改进AI提示的过程 — 不同于一次性提示编写。** 当一个工程师调整提示并口头分享时，改进无法重现或对比。当团队采纳系统化优化时，所有工程师编辑同一提示库、针对同一测试数据集对比变体、跟踪哪些变化真正改善质量。',
           '团队优化与个人工作的区别：多个工程师同时编辑的共享提示库、防止未授权更改生产提示的审查工作流、衡量真实影响的A/B实验、合规性审计日志。个人提示调整速度快但脆弱；团队优化初期设置慢但可扩展。',
           '本指南区分提示优化(使提示更好)、提示管理(组织和部署提示)和提示评估(测量质量)。大多数团队需要这三个类别的工具。',
-          '如需更宽泛的所有提示工程工具对比(非仅优化工具)，请参阅[2026年最佳提示工程工具：按使用场景排名](/zh/prompt-engineering/best-prompt-engineering-tools-2026)。该指南涵盖发现、研究和通用工具。',
+          '如需更宽泛的所有提示工程工具对比(非仅优化工具)，请参阅[2026年最佳提示工程工具：按使用场景排名](/zh/prompt-engineering/best-prompt-engineering-tools)。该指南涵盖发现、研究和通用工具。',
         ],
       },
       evaluationCriteria: {
@@ -3435,7 +3435,7 @@ tests:
           },
           {
             title: '2026年最佳提示工程工具：按使用场景排名',
-            url: '/zh/prompt-engineering/best-prompt-engineering-tools-2026',
+            url: '/zh/prompt-engineering/best-prompt-engineering-tools',
           },
           {
             title: '2026年最佳提示管理平台',
@@ -3594,7 +3594,7 @@ tests:
           '**تحسين التعليمات هو العملية المنهجية لتحسين تعليمات الذكاء الاصطناعي من خلال التكرار المنظم واختبار المتغيرات وقياس المخرجات — وهو مختلف عن كتابة التعليمات المتفرقة.** عندما يضبط مهندس تعليمةً ويشاركها شفهياً، لا يكون التحسين قابلاً للتكرار أو المقارنة. حين يتبنى فريق التحسين المنهجي، يتمكن جميع المهندسين من تحرير نفس مكتبة التعليمات ومقارنة المتغيرات على نفس مجموعة بيانات الاختبار وتتبع التغييرات التي تُحسّن الجودة فعلاً.',
           'ما يجعل التحسين الجماعي مختلفاً عن العمل الفردي: مكتبات تعليمات مشتركة يحررها مهندسون متعددون في آنٍ واحد، وسير عمل مراجعة تمنع التغييرات غير المصرح بها على تعليمات الإنتاج، وتجارب A/B تقيس الأثر في العالم الحقيقي، ومسارات مراجعة للامتثال. ضبط التعليمات الفردي سريع لكنه هش؛ التحسين الجماعي أبطأ في الإعداد لكنه قابل للتوسع.',
           'يُميّز هذا الدليل بين تحسين التعليمات (جعل التعليمات أفضل) وإدارة التعليمات (تنظيمها ونشرها) وتقييم التعليمات (قياس الجودة). معظم الفرق تحتاج أدوات للفئات الثلاث. للمقارنة بين النماذج أثناء التحسين، يُرسل [PromptQuorum](/ar/features) تعليمةً واحدة إلى 25+ مزود ذكاء اصطناعي في آنٍ واحد — مفيد للفرق التي تتحقق من تعميم تغييرات التعليمات عبر النماذج.',
-          'للاطلاع على مقارنة أشمل لجميع أدوات prompt engineering (ليس فقط المتعلقة بالتحسين)، راجع [أفضل أدوات prompt engineering 2026: مصنّفة حسب حالة الاستخدام](/ar/prompt-engineering/best-prompt-engineering-tools-2026).',
+          'للاطلاع على مقارنة أشمل لجميع أدوات prompt engineering (ليس فقط المتعلقة بالتحسين)، راجع [أفضل أدوات prompt engineering 2026: مصنّفة حسب حالة الاستخدام](/ar/prompt-engineering/best-prompt-engineering-tools).',
         ],
       },
       evaluationCriteria: {
@@ -3940,7 +3940,7 @@ tests:
           },
           {
             title: 'أفضل أدوات prompt engineering 2026: مصنّفة حسب حالة الاستخدام',
-            url: '/ar/prompt-engineering/best-prompt-engineering-tools-2026',
+            url: '/ar/prompt-engineering/best-prompt-engineering-tools',
           },
           {
             title: 'أفضل منصات إدارة التعليمات 2026',
@@ -4102,7 +4102,7 @@ tests:
           '**프롬프트 최적화는 구조화된 반복, 변형 테스트, 출력 측정을 통해 AI 프롬프트를 체계적으로 개선하는 프로세스입니다 — 즉흥적인 프롬프트 작성과는 다릅니다.** 엔지니어가 프롬프트를 조정하고 구두로 공유할 때 개선 사항은 재현하거나 비교할 수 없습니다. 팀이 체계적인 최적화를 채택하면 모든 엔지니어가 동일한 프롬프트 라이브러리를 편집하고, 동일한 테스트 데이터셋을 기준으로 변형을 비교하며, 어떤 변경이 실제로 품질을 향상시키는지 추적합니다.',
           '팀 최적화가 개인 작업과 다른 점: 여러 엔지니어가 동시에 편집하는 공유 프롬프트 라이브러리, 프로덕션 프롬프트의 무단 변경을 방지하는 검토 워크플로, 실제 영향을 측정하는 A/B 실험, 컴플라이언스를 위한 감사 추적. 개인적인 프롬프트 조정은 빠르지만 취약합니다; 팀 최적화는 설정에 시간이 더 걸리지만 확장 가능합니다.',
           '이 가이드는 프롬프트 최적화(프롬프트를 더 좋게 만들기)와 프롬프트 관리(구성 및 배포), 프롬프트 평가(품질 측정)를 구별합니다. 대부분의 팀은 세 가지 범주 모두에 도구가 필요합니다. 최적화 중 다중 모델 비교를 위해 [PromptQuorum](/ko/features)은 프롬프트를 25개 이상의 AI 공급업체에 동시에 전송합니다 — 프롬프트 변경이 모델 전반에 걸쳐 일반화되는지 검증하는 팀에 유용합니다.',
-          '최적화 중심 도구만이 아닌 모든 프롬프트 엔지니어링 도구의 광범위한 비교는 [최고의 프롬프트 엔지니어링 도구 2026: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools-2026)를 참조하십시오.',
+          '최적화 중심 도구만이 아닌 모든 프롬프트 엔지니어링 도구의 광범위한 비교는 [최고의 프롬프트 엔지니어링 도구 2026: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools)를 참조하십시오.',
         ],
       },
       evaluationCriteria: {
@@ -4437,7 +4437,7 @@ tests:
           '[프롬프트 최적화 기초: 실용 가이드](/ko/prompt-engineering/fundamentals-of-prompt-optimization)',
           '[프롬프트 품질 평가 방법: 지표와 방법론](/ko/prompt-engineering/how-to-evaluate-prompt-quality)',
           '[수동 vs 자동 프롬프트 최적화: 각각 언제 사용할까](/ko/prompt-engineering/manual-vs-automated-prompt-optimization)',
-          '[최고의 프롬프트 엔지니어링 도구 2026: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[최고의 프롬프트 엔지니어링 도구 2026: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools)',
           '[최고의 프롬프트 관리 플랫폼 2026](/ko/prompt-engineering/best-prompt-management-platforms)',
           '[모델 간 프롬프트 테스트 방법](/ko/prompt-engineering/how-to-test-prompts-across-models)',
         ],

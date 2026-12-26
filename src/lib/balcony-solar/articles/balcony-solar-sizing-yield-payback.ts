@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'with-vs-without-battery',
         title: 'With vs. Without Battery',
         content: [
-          '**Adding a battery improves payback economics specifically when your utility pays significantly less for exported surplus than it charges for imported power — there is no single universal threshold, so compare your own import price with your export credit.** Without a battery, any daytime surplus beyond your active usage typically exports to the grid at low or no compensation; see the [battery buyer\'s guide](/balcony-solar/best-balcony-solar-batteries-2026) for current hardware options and their state-legality constraints in the US specifically.',
+          '**Adding a battery improves payback economics specifically when your utility pays significantly less for exported surplus than it charges for imported power — there is no single universal threshold, so compare your own import price with your export credit.** Without a battery, any daytime surplus beyond your active usage typically exports to the grid at low or no compensation; see the [battery buyer\'s guide](/balcony-solar/best-balcony-solar-batteries) for current hardware options and their state-legality constraints in the US specifically.',
           'In the Tokyo Metropolitan Government study, adding a battery to one 230 W module raised the installed cost from ¥217,340 to ¥537,340 and the simple payback from 29.2 to 54.4 years at 60° south (39.9 to 73.6 years at 90° south). That is one model with its own price and tariff assumptions; see [do you need a battery](/balcony-solar/do-you-need-a-battery-balcony-solar) for the general case.',
         ],
       },
@@ -183,7 +183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Is balcony solar worth it?](/balcony-solar/balcony-solar-payback-worth-it) — a worked payback example with self-consumption',
-          '[Balcony solar in Japan](/balcony-solar/balcony-solar-japan-status-2027) — the Tokyo study in detail',
+          '[Balcony solar in Japan](/balcony-solar/balcony-solar-japan-status) — the Tokyo study in detail',
           '[Balcony solar in South Korea](/balcony-solar/balcony-solar-south-korea) — national plan, grant and local subsidies',
           '[Balkonkraftwerk rules in Germany](/balcony-solar/balkonkraftwerk-germany-rules) — power limits and registration',
           '[Best balcony solar kits](/balcony-solar/best-balcony-solar-kits-2026) — kit comparison by market',
@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'with-vs-without-battery',
         title: 'Con y sin batería',
         content: [
-          '**Añadir una batería mejora la amortización sobre todo cuando tu compañía paga por el excedente vertido bastante menos de lo que cobra por la electricidad que compras; no hay un umbral universal, así que compara tu precio de compra con lo que te compensan por el excedente.** Sin batería, el excedente diurno que supera tu consumo del momento suele verterse a la red con una compensación baja o nula; consulta la [guía de compra de baterías](/es/balcony-solar/best-balcony-solar-batteries-2026) para ver el equipamiento actual y sus restricciones legales en Estados Unidos.',
+          '**Añadir una batería mejora la amortización sobre todo cuando tu compañía paga por el excedente vertido bastante menos de lo que cobra por la electricidad que compras; no hay un umbral universal, así que compara tu precio de compra con lo que te compensan por el excedente.** Sin batería, el excedente diurno que supera tu consumo del momento suele verterse a la red con una compensación baja o nula; consulta la [guía de compra de baterías](/es/balcony-solar/best-balcony-solar-batteries) para ver el equipamiento actual y sus restricciones legales en Estados Unidos.',
           'En el estudio del Gobierno Metropolitano de Tokio, añadir una batería a un módulo de 230 W elevó el coste instalado de ¥217.340 a ¥537.340 y la amortización simple de 29,2 a 54,4 años a 60° sur (de 39,9 a 73,6 años a 90° sur). Es un modelo con sus propios supuestos de precio y tarifa; consulta [¿necesitas una batería?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) para el caso general.',
         ],
       },
@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[¿Vale la pena la energía solar de balcón?](/es/balcony-solar/balcony-solar-payback-worth-it) — un ejemplo de amortización calculado con autoconsumo',
-          '[Energía solar de balcón en Japón](/es/balcony-solar/balcony-solar-japan-status-2027) — el estudio de Tokio en detalle',
+          '[Energía solar de balcón en Japón](/es/balcony-solar/balcony-solar-japan-status) — el estudio de Tokio en detalle',
           '[Energía solar de balcón en Corea del Sur](/es/balcony-solar/balcony-solar-south-korea) — plan nacional, ayuda y subvenciones locales',
           '[Normas del Balkonkraftwerk en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — límites de potencia y registro',
           '[Mejores kits solares de balcón](/es/balcony-solar/best-balcony-solar-kits-2026) — comparativa de kits por mercado',
@@ -554,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'with-vs-without-battery',
         title: 'Com e sem bateria',
         content: [
-          '**Acrescentar uma bateria melhora o retorno principalmente quando a sua distribuidora paga pelo excedente exportado bem menos do que cobra pela energia comprada; não há um limite universal, então compare o seu preço de compra com o crédito pela energia exportada.** Sem bateria, o excedente diurno que passa do seu consumo do momento costuma ir para a rede com compensação baixa ou nula; veja o [guia de compra de baterias](/pt/balcony-solar/best-balcony-solar-batteries-2026) para os equipamentos atuais e suas restrições legais nos Estados Unidos.',
+          '**Acrescentar uma bateria melhora o retorno principalmente quando a sua distribuidora paga pelo excedente exportado bem menos do que cobra pela energia comprada; não há um limite universal, então compare o seu preço de compra com o crédito pela energia exportada.** Sem bateria, o excedente diurno que passa do seu consumo do momento costuma ir para a rede com compensação baixa ou nula; veja o [guia de compra de baterias](/pt/balcony-solar/best-balcony-solar-batteries) para os equipamentos atuais e suas restrições legais nos Estados Unidos.',
           'No estudo do Governo Metropolitano de Tóquio, acrescentar uma bateria a um módulo de 230 W elevou o custo instalado de ¥217.340 para ¥537.340 e o retorno simples de 29,2 para 54,4 anos a 60° sul (de 39,9 para 73,6 anos a 90° sul). É um modelo com premissas próprias de preço e tarifa; veja [você precisa de bateria?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) para o caso geral.',
         ],
       },
@@ -578,7 +578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Vale a pena a energia solar de varanda?](/pt/balcony-solar/balcony-solar-payback-worth-it) — um exemplo de retorno calculado com autoconsumo',
-          '[Energia solar de varanda no Japão](/pt/balcony-solar/balcony-solar-japan-status-2027) — o estudo de Tóquio em detalhe',
+          '[Energia solar de varanda no Japão](/pt/balcony-solar/balcony-solar-japan-status) — o estudo de Tóquio em detalhe',
           '[Energia solar de varanda na Coreia do Sul](/pt/balcony-solar/balcony-solar-south-korea) — plano nacional, subsídio e incentivos locais',
           '[Regras do Balkonkraftwerk na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — limites de potência e registro',
           '[Melhores kits solares de varanda](/pt/balcony-solar/best-balcony-solar-kits-2026) — comparação de kits por mercado',
@@ -752,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'with-vs-without-battery',
         title: 'مع بطارية وبدونها',
         content: [
-          '**تحسّن البطارية اقتصاديات الاسترداد خصوصًا حين تدفع شركة الكهرباء مقابل الفائض المصدَّر أقل بكثير مما تتقاضاه على الكهرباء المشتراة؛ ولا يوجد حد عام ثابت، لذا قارن سعر الشراء لديك بما يُحتسب لك مقابل التصدير.** وبدون بطارية، يُصدَّر عادةً فائض النهار الذي يزيد على استهلاكك الفعلي إلى الشبكة بتعويض منخفض أو بلا تعويض؛ راجع [دليل شراء البطاريات](/ar/balcony-solar/best-balcony-solar-batteries-2026) لمعرفة الأجهزة الحالية وقيودها القانونية في الولايات المتحدة.',
+          '**تحسّن البطارية اقتصاديات الاسترداد خصوصًا حين تدفع شركة الكهرباء مقابل الفائض المصدَّر أقل بكثير مما تتقاضاه على الكهرباء المشتراة؛ ولا يوجد حد عام ثابت، لذا قارن سعر الشراء لديك بما يُحتسب لك مقابل التصدير.** وبدون بطارية، يُصدَّر عادةً فائض النهار الذي يزيد على استهلاكك الفعلي إلى الشبكة بتعويض منخفض أو بلا تعويض؛ راجع [دليل شراء البطاريات](/ar/balcony-solar/best-balcony-solar-batteries) لمعرفة الأجهزة الحالية وقيودها القانونية في الولايات المتحدة.',
           'في دراسة حكومة طوكيو الكبرى، رفعت إضافة بطارية إلى وحدة 230 W التكلفة المركّبة من 217,340 ينًا إلى 537,340 ينًا ومدة الاسترداد البسيطة من 29.2 إلى 54.4 سنة عند 60° جنوبًا (ومن 39.9 إلى 73.6 سنة عند 90° جنوبًا). هذا نموذج واحد بافتراضات سعر وتعرفة خاصة به؛ راجع [هل تحتاج إلى بطارية؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) للحالة العامة.',
         ],
       },
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[هل تستحق الطاقة الشمسية للشرفات العناء؟](/ar/balcony-solar/balcony-solar-payback-worth-it) — مثال محسوب على الاسترداد مع الاستهلاك الذاتي',
-          '[الطاقة الشمسية للشرفات في اليابان](/ar/balcony-solar/balcony-solar-japan-status-2027) — دراسة طوكيو بالتفصيل',
+          '[الطاقة الشمسية للشرفات في اليابان](/ar/balcony-solar/balcony-solar-japan-status) — دراسة طوكيو بالتفصيل',
           '[الطاقة الشمسية للشرفات في كوريا الجنوبية](/ar/balcony-solar/balcony-solar-south-korea) — الخطة الوطنية والدعم والمنح المحلية',
           '[قواعد Balkonkraftwerk في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — حدود القدرة والتسجيل',
           '[أفضل مجموعات الطاقة الشمسية للشرفات](/ar/balcony-solar/best-balcony-solar-kits-2026) — مقارنة المجموعات حسب السوق',
@@ -950,7 +950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'with-vs-without-battery',
         title: '蓄電池ありとなし',
         content: [
-          '**蓄電池を加えると回収が改善するのは、電力会社の余剰電力の買取単価が購入単価を大きく下回る場合です。共通の基準値はないため、ご自身の購入単価と買取単価を比べてください。** 蓄電池がない場合、日中に自宅の使用量を超えた余剰は、低い対価か無償で系統に流れるのが一般的です。現行の機器と米国の州ごとの法的制約は[蓄電池ガイド](/ja/balcony-solar/best-balcony-solar-batteries-2026)をご覧ください。',
+          '**蓄電池を加えると回収が改善するのは、電力会社の余剰電力の買取単価が購入単価を大きく下回る場合です。共通の基準値はないため、ご自身の購入単価と買取単価を比べてください。** 蓄電池がない場合、日中に自宅の使用量を超えた余剰は、低い対価か無償で系統に流れるのが一般的です。現行の機器と米国の州ごとの法的制約は[蓄電池ガイド](/ja/balcony-solar/best-balcony-solar-batteries)をご覧ください。',
           '東京都の調査では、230Wパネル1枚に蓄電池を加えると、設置費用は¥217,340から¥537,340に、単純な回収期間は南向き60°で29.2年から54.4年に延びました(南向き90°では39.9年から73.6年)。これは固有の価格・料金の前提を置いた1つのモデルです。一般的なケースは[蓄電池は必要か](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)をご覧ください。',
         ],
       },
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[バルコニーソーラーは元が取れる?](/ja/balcony-solar/balcony-solar-payback-worth-it) — 自家消費を含む回収期間の計算例',
-          '[日本のバルコニーソーラー](/ja/balcony-solar/balcony-solar-japan-status-2027) — 東京都の調査を詳しく解説',
+          '[日本のバルコニーソーラー](/ja/balcony-solar/balcony-solar-japan-status) — 東京都の調査を詳しく解説',
           '[韓国のバルコニーソーラー](/ja/balcony-solar/balcony-solar-south-korea) — 国の計画、補助金、自治体の支援',
           '[ドイツのBalkonkraftwerkルール](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 出力上限と届出',
           '[おすすめバルコニーソーラーキット](/ja/balcony-solar/best-balcony-solar-kits-2026) — 市場別のキット比較',
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'with-vs-without-battery',
         title: '有电池与无电池',
         content: [
-          '**当电力公司对上网余电的付费明显低于购电价时,加装电池才会明显改善回本;并不存在统一的临界值,请对比你自己的购电价和余电收购价。** 没有电池时,白天超出你当时用电量的余电通常以很低或为零的补偿送入电网;当前的设备及其在美国的州级法律限制,请参阅[电池选购指南](/zh/balcony-solar/best-balcony-solar-batteries-2026)。',
+          '**当电力公司对上网余电的付费明显低于购电价时,加装电池才会明显改善回本;并不存在统一的临界值,请对比你自己的购电价和余电收购价。** 没有电池时,白天超出你当时用电量的余电通常以很低或为零的补偿送入电网;当前的设备及其在美国的州级法律限制,请参阅[电池选购指南](/zh/balcony-solar/best-balcony-solar-batteries)。',
           '在东京都的研究中,为一块230W组件加装电池,安装成本由¥217,340升至¥537,340,朝南60°的简单回本周期由29.2年延长到54.4年(朝南90°由39.9年到73.6年)。这只是一个带有自己价格和电价假设的模型;一般情形请参阅[你需要电池吗](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)。',
         ],
       },
@@ -1172,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[阳台光伏值得装吗?](/zh/balcony-solar/balcony-solar-payback-worth-it) — 含自用比例的回本算例',
-          '[日本的阳台光伏](/zh/balcony-solar/balcony-solar-japan-status-2027) — 东京都研究详解',
+          '[日本的阳台光伏](/zh/balcony-solar/balcony-solar-japan-status) — 东京都研究详解',
           '[韩国的阳台光伏](/zh/balcony-solar/balcony-solar-south-korea) — 国家计划、补贴和地方支持',
           '[德国Balkonkraftwerk规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 功率上限与登记',
           '[最佳阳台光伏套件](/zh/balcony-solar/best-balcony-solar-kits-2026) — 按市场对比套件',
@@ -1346,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'with-vs-without-battery',
         title: 'Avec ou sans batterie',
         content: [
-          '**Ajouter une batterie améliore l\'économie de l\'amortissement surtout lorsque votre fournisseur rémunère le surplus injecté nettement moins que le prix de l\'électricité achetée ; il n\'existe pas de seuil universel, comparez donc votre prix d\'achat et votre rachat du surplus.** Sans batterie, le surplus diurne qui dépasse votre consommation du moment est généralement injecté dans le réseau avec une rémunération faible ou nulle ; voir le [guide d\'achat des batteries](/fr/balcony-solar/best-balcony-solar-batteries-2026) pour le matériel actuel et ses contraintes légales aux États-Unis en particulier.',
+          '**Ajouter une batterie améliore l\'économie de l\'amortissement surtout lorsque votre fournisseur rémunère le surplus injecté nettement moins que le prix de l\'électricité achetée ; il n\'existe pas de seuil universel, comparez donc votre prix d\'achat et votre rachat du surplus.** Sans batterie, le surplus diurne qui dépasse votre consommation du moment est généralement injecté dans le réseau avec une rémunération faible ou nulle ; voir le [guide d\'achat des batteries](/fr/balcony-solar/best-balcony-solar-batteries) pour le matériel actuel et ses contraintes légales aux États-Unis en particulier.',
           'Dans l\'étude de l\'administration métropolitaine de Tokyo, l\'ajout d\'une batterie à un module de 230 W a fait passer le coût installé de ¥217 340 à ¥537 340 et l\'amortissement simple de 29,2 à 54,4 ans à 60° sud (de 39,9 à 73,6 ans à 90° sud). C\'est un modèle avec ses propres hypothèses de prix et de tarif ; voir [faut-il une batterie](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) pour le cas général.',
         ],
       },
@@ -1370,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Un panneau solaire de balcon est-il rentable ?](/fr/balcony-solar/balcony-solar-payback-worth-it) — un exemple d\'amortissement chiffré avec autoconsommation',
-          '[Panneau solaire de balcon au Japon](/fr/balcony-solar/balcony-solar-japan-status-2027) — l\'étude de Tokyo en détail',
+          '[Panneau solaire de balcon au Japon](/fr/balcony-solar/balcony-solar-japan-status) — l\'étude de Tokyo en détail',
           '[Panneau solaire de balcon en Corée du Sud](/fr/balcony-solar/balcony-solar-south-korea) — plan national, aide et subventions locales',
           '[Règles du Balkonkraftwerk en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules) — limites de puissance et déclaration',
           '[Les meilleurs kits solaires de balcon](/fr/balcony-solar/best-balcony-solar-kits-2026) — comparatif de kits par marché',
@@ -1544,7 +1544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'with-vs-without-battery',
         title: '배터리 유무',
         content: [
-          '**배터리가 투자회수를 개선하는 경우는 전력회사가 잉여 전력에 지급하는 단가가 구매 단가보다 크게 낮을 때입니다. 보편적인 기준값은 없으므로 본인의 구매 단가와 매입 단가를 비교하십시오.** 배터리가 없으면 낮에 집의 사용량을 넘는 잉여 전력은 낮은 보상 또는 무보상으로 계통에 흘러가는 것이 일반적입니다. 현행 제품과 미국 주별 법적 제약은 [배터리 구매 가이드](/ko/balcony-solar/best-balcony-solar-batteries-2026)를 참고하십시오.',
+          '**배터리가 투자회수를 개선하는 경우는 전력회사가 잉여 전력에 지급하는 단가가 구매 단가보다 크게 낮을 때입니다. 보편적인 기준값은 없으므로 본인의 구매 단가와 매입 단가를 비교하십시오.** 배터리가 없으면 낮에 집의 사용량을 넘는 잉여 전력은 낮은 보상 또는 무보상으로 계통에 흘러가는 것이 일반적입니다. 현행 제품과 미국 주별 법적 제약은 [배터리 구매 가이드](/ko/balcony-solar/best-balcony-solar-batteries)를 참고하십시오.',
           '도쿄도 연구에서 230W 모듈 1장에 배터리를 더하면 설치 비용은 ¥217,340에서 ¥537,340으로, 단순 투자회수 기간은 남향 60°에서 29.2년에서 54.4년으로 늘었습니다(남향 90°에서는 39.9년에서 73.6년). 이는 고유의 가격·요금 가정을 둔 하나의 모델입니다. 일반적인 경우는 [배터리가 필요한가](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)를 참고하십시오.',
         ],
       },
@@ -1568,7 +1568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 글',
         items: [
           '[베란다 태양광은 본전을 뽑을 수 있을까?](/ko/balcony-solar/balcony-solar-payback-worth-it) — 직접 소비를 반영한 투자회수 계산 예시',
-          '[일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status-2027) — 도쿄도 연구 자세히 보기',
+          '[일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status) — 도쿄도 연구 자세히 보기',
           '[한국의 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea) — 국가 계획, 보조금, 지자체 지원',
           '[독일의 Balkonkraftwerk 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 출력 상한과 신고',
           '[베란다 태양광 키트 추천](/ko/balcony-solar/best-balcony-solar-kits-2026) — 시장별 키트 비교',
@@ -1742,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'with-vs-without-battery',
         title: 'Mit und ohne Batterie',
         content: [
-          '**Eine Batterie verbessert die Wirtschaftlichkeit vor allem dann, wenn Ihr Versorger für eingespeisten Überschuss deutlich weniger zahlt, als er für Bezugsstrom verlangt; eine allgemeingültige Schwelle gibt es nicht, vergleichen Sie also Ihren Bezugspreis mit Ihrer Einspeisevergütung.** Ohne Batterie wird tagsüber erzeugter Überschuss, der Ihren aktuellen Verbrauch übersteigt, in der Regel gar nicht oder nur gering vergütet ins Netz eingespeist; aktuelle Geräte und ihre rechtlichen Grenzen in den USA finden Sie im [Batterie-Ratgeber](/de/balcony-solar/best-balcony-solar-batteries-2026).',
+          '**Eine Batterie verbessert die Wirtschaftlichkeit vor allem dann, wenn Ihr Versorger für eingespeisten Überschuss deutlich weniger zahlt, als er für Bezugsstrom verlangt; eine allgemeingültige Schwelle gibt es nicht, vergleichen Sie also Ihren Bezugspreis mit Ihrer Einspeisevergütung.** Ohne Batterie wird tagsüber erzeugter Überschuss, der Ihren aktuellen Verbrauch übersteigt, in der Regel gar nicht oder nur gering vergütet ins Netz eingespeist; aktuelle Geräte und ihre rechtlichen Grenzen in den USA finden Sie im [Batterie-Ratgeber](/de/balcony-solar/best-balcony-solar-batteries).',
           'In der Studie der Tokioter Stadtverwaltung erhöhte eine Batterie für ein 230-W-Modul die Installationskosten von ¥217.340 auf ¥537.340 und die einfache Amortisationszeit bei 60° Süd von 29,2 auf 54,4 Jahre (bei 90° Süd von 39,9 auf 73,6 Jahre). Das ist ein Modell mit eigenen Preis- und Tarifannahmen; den allgemeinen Fall behandelt [Brauchen Sie eine Batterie?](/de/balcony-solar/do-you-need-a-battery-balcony-solar).',
         ],
       },
@@ -1766,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Lohnt sich ein Balkonkraftwerk?](/de/balcony-solar/balcony-solar-payback-worth-it) — ein durchgerechnetes Amortisationsbeispiel mit Eigenverbrauch',
-          '[Balkonkraftwerk in Japan](/de/balcony-solar/balcony-solar-japan-status-2027) — die Tokioter Studie im Detail',
+          '[Balkonkraftwerk in Japan](/de/balcony-solar/balcony-solar-japan-status) — die Tokioter Studie im Detail',
           '[Balkonkraftwerk in Südkorea](/de/balcony-solar/balcony-solar-south-korea) — nationaler Plan, Zuschuss und lokale Förderungen',
           '[Balkonkraftwerk-Regeln in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules) — Leistungsgrenzen und Anmeldung',
           '[Die besten Balkonkraftwerk-Kits](/de/balcony-solar/best-balcony-solar-kits-2026) — Kit-Vergleich nach Markt',

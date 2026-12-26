@@ -2516,7 +2516,7 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
           items: [
             '/prompt-engineering/how-to-evaluate-prompt-quality',
             '/blog/prompt-optimization-market-overview-2026',
-            '/prompt-engineering/best-prompt-engineering-tools-2026',
+            '/prompt-engineering/best-prompt-engineering-tools',
             '/prompt-engineering/prompt-optimization',
             '/prompt-engineering/enterprise-data-privacy',
             '/prompt-engineering/ai-model-comparison',
@@ -2890,7 +2890,7 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
           items: [
             '/ar/prompt-engineering/how-to-evaluate-prompt-quality',
             '/ar/blog/prompt-optimization-market-overview-2026',
-            '/ar/prompt-engineering/best-prompt-engineering-tools-2026',
+            '/ar/prompt-engineering/best-prompt-engineering-tools',
             '/ar/prompt-engineering/prompt-optimization',
             '/ar/prompt-engineering/enterprise-data-privacy',
             '/ar/prompt-engineering/ai-model-comparison',
@@ -4809,7 +4809,7 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
           items: [
             '/prompt-engineering/how-to-evaluate-prompt-quality',
             '/blog/prompt-optimization-market-overview-2026',
-            '/prompt-engineering/best-prompt-engineering-tools-2026',
+            '/prompt-engineering/best-prompt-engineering-tools',
             '/prompt-engineering/prompt-optimization',
             '/prompt-engineering/enterprise-data-privacy',
             '/prompt-engineering/ai-model-comparison',
@@ -5186,7 +5186,7 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
           items: [
             '/prompt-engineering/how-to-evaluate-prompt-quality',
             '/blog/prompt-optimization-market-overview-2026',
-            '/prompt-engineering/best-prompt-engineering-tools-2026',
+            '/prompt-engineering/best-prompt-engineering-tools',
             '/prompt-engineering/prompt-optimization',
             '/prompt-engineering/enterprise-data-privacy',
             '/prompt-engineering/ai-model-comparison',
@@ -26372,10 +26372,10 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
         relatedReading: {
           title: 'Related Reading',
           items: [
-            '[Qwen vs Claude vs DeepSeek: Local LLM Comparison](/local-llms/qwen-vs-claude-vs-deepseek-local-2026)',
-            '[How to Run Qwen Locally: Installation and Setup Guide](/local-llms/run-qwen-locally-guide-2026)',
-            '[Qwen Coder vs DeepSeek vs Mistral: Benchmarks](/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
-            '[Local LLMs Privacy Manifesto](/local-llms/qwen-gdpr-privacy-manifesto-2026)',
+            '[Qwen vs Claude vs DeepSeek: Local LLM Comparison](/local-llms/qwen-vs-claude-vs-deepseek-local)',
+            '[How to Run Qwen Locally: Installation and Setup Guide](/local-llms/run-qwen-locally-guide)',
+            '[Qwen Coder vs DeepSeek vs Mistral: Benchmarks](/local-llms/qwen-coder-vs-deepseek-mistral-local)',
+            '[Local LLMs Privacy Manifesto](/local-llms/qwen-gdpr-privacy-manifesto)',
             '[Local LLMs Hub](/local-llms)',
           ],
         },
@@ -26553,10 +26553,10 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
         relatedReading: {
           title: 'Lecturas relacionadas',
           items: [
-            '[Qwen vs Claude vs DeepSeek: comparativa de LLM locales](/es/local-llms/qwen-vs-claude-vs-deepseek-local-2026)',
-            '[Cómo ejecutar Qwen en local: guía de instalación y configuración](/es/local-llms/run-qwen-locally-guide-2026)',
-            '[Qwen Coder vs DeepSeek vs Mistral: benchmarks](/es/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
-            '[Manifiesto de privacidad de los LLM locales](/es/local-llms/qwen-gdpr-privacy-manifesto-2026)',
+            '[Qwen vs Claude vs DeepSeek: comparativa de LLM locales](/es/local-llms/qwen-vs-claude-vs-deepseek-local)',
+            '[Cómo ejecutar Qwen en local: guía de instalación y configuración](/es/local-llms/run-qwen-locally-guide)',
+            '[Qwen Coder vs DeepSeek vs Mistral: benchmarks](/es/local-llms/qwen-coder-vs-deepseek-mistral-local)',
+            '[Manifiesto de privacidad de los LLM locales](/es/local-llms/qwen-gdpr-privacy-manifesto)',
             '[Hub de LLM locales](/es/local-llms)',
           ],
         },
@@ -26736,10 +26736,10 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
         relatedReading: {
           title: 'قراءات ذات صلة',
           items: [
-            '[Qwen مقابل Claude مقابل DeepSeek: مقارنة نماذج LLM المحلية](/ar/local-llms/qwen-vs-claude-vs-deepseek-local-2026)',
-            '[كيفية تشغيل Qwen محليًا: دليل التثبيت والإعداد](/ar/local-llms/run-qwen-locally-guide-2026)',
-            '[Qwen Coder مقابل DeepSeek مقابل Mistral: اختبارات الأداء](/ar/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
-            '[بيان خصوصية نماذج LLM المحلية](/ar/local-llms/qwen-gdpr-privacy-manifesto-2026)',
+            '[Qwen مقابل Claude مقابل DeepSeek: مقارنة نماذج LLM المحلية](/ar/local-llms/qwen-vs-claude-vs-deepseek-local)',
+            '[كيفية تشغيل Qwen محليًا: دليل التثبيت والإعداد](/ar/local-llms/run-qwen-locally-guide)',
+            '[Qwen Coder مقابل DeepSeek مقابل Mistral: اختبارات الأداء](/ar/local-llms/qwen-coder-vs-deepseek-mistral-local)',
+            '[بيان خصوصية نماذج LLM المحلية](/ar/local-llms/qwen-gdpr-privacy-manifesto)',
             '[مركز نماذج LLM المحلية](/ar/local-llms)',
           ],
         },
@@ -26919,10 +26919,10 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
         relatedReading: {
           title: 'Weiterführende Lektüre',
           items: [
-            '[Qwen vs. Claude vs. DeepSeek: Lokaler LLM-Vergleich](/de/local-llms/qwen-vs-claude-vs-deepseek-local-2026)',
-            '[Qwen lokal betreiben: Installations- und Einrichtungsleitfaden](/de/local-llms/run-qwen-locally-guide-2026)',
-            '[Qwen Coder vs. DeepSeek vs. Mistral: Benchmarks](/de/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
-            '[Lokale LLMs Datenschutz-Manifest](/de/local-llms/qwen-gdpr-privacy-manifesto-2026)',
+            '[Qwen vs. Claude vs. DeepSeek: Lokaler LLM-Vergleich](/de/local-llms/qwen-vs-claude-vs-deepseek-local)',
+            '[Qwen lokal betreiben: Installations- und Einrichtungsleitfaden](/de/local-llms/run-qwen-locally-guide)',
+            '[Qwen Coder vs. DeepSeek vs. Mistral: Benchmarks](/de/local-llms/qwen-coder-vs-deepseek-mistral-local)',
+            '[Lokale LLMs Datenschutz-Manifest](/de/local-llms/qwen-gdpr-privacy-manifesto)',
             '[Lokale LLMs Hub](/de/local-llms)',
           ],
         },
@@ -27102,10 +27102,10 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
         relatedReading: {
           title: 'Pour aller plus loin',
           items: [
-            '[Qwen vs Claude vs DeepSeek : comparatif LLM local](/fr/local-llms/qwen-vs-claude-vs-deepseek-local-2026)',
-            '[Exécuter Qwen en local : guide d\'installation et de configuration](/fr/local-llms/run-qwen-locally-guide-2026)',
-            '[Qwen Coder vs DeepSeek vs Mistral : benchmarks](/fr/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
-            '[Manifeste vie privée des LLM locaux](/fr/local-llms/qwen-gdpr-privacy-manifesto-2026)',
+            '[Qwen vs Claude vs DeepSeek : comparatif LLM local](/fr/local-llms/qwen-vs-claude-vs-deepseek-local)',
+            '[Exécuter Qwen en local : guide d\'installation et de configuration](/fr/local-llms/run-qwen-locally-guide)',
+            '[Qwen Coder vs DeepSeek vs Mistral : benchmarks](/fr/local-llms/qwen-coder-vs-deepseek-mistral-local)',
+            '[Manifeste vie privée des LLM locaux](/fr/local-llms/qwen-gdpr-privacy-manifesto)',
             '[Hub LLM locaux](/fr/local-llms)',
           ],
         },
@@ -27285,10 +27285,10 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
         relatedReading: {
           title: '関連記事',
           items: [
-            '[Qwen vs Claude vs DeepSeek：ローカルLLM比較](/ja/local-llms/qwen-vs-claude-vs-deepseek-local-2026)',
-            '[Qwenをローカルで実行する：インストールと設定ガイド](/ja/local-llms/run-qwen-locally-guide-2026)',
-            '[Qwen Coder vs DeepSeek vs Mistral：ベンチマーク](/ja/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
-            '[ローカルLLMプライバシーマニフェスト](/ja/local-llms/qwen-gdpr-privacy-manifesto-2026)',
+            '[Qwen vs Claude vs DeepSeek：ローカルLLM比較](/ja/local-llms/qwen-vs-claude-vs-deepseek-local)',
+            '[Qwenをローカルで実行する：インストールと設定ガイド](/ja/local-llms/run-qwen-locally-guide)',
+            '[Qwen Coder vs DeepSeek vs Mistral：ベンチマーク](/ja/local-llms/qwen-coder-vs-deepseek-mistral-local)',
+            '[ローカルLLMプライバシーマニフェスト](/ja/local-llms/qwen-gdpr-privacy-manifesto)',
             '[ローカルLLMハブ](/ja/local-llms)',
           ],
         },
@@ -27468,10 +27468,10 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
         relatedReading: {
           title: '延伸阅读',
           items: [
-            '[Qwen vs Claude vs DeepSeek：本地LLM对比](/zh/local-llms/qwen-vs-claude-vs-deepseek-local-2026)',
-            '[如何在本地运行Qwen：安装与配置指南](/zh/local-llms/run-qwen-locally-guide-2026)',
-            '[Qwen Coder vs DeepSeek vs Mistral：基准测试](/zh/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
-            '[本地LLM隐私宣言](/zh/local-llms/qwen-gdpr-privacy-manifesto-2026)',
+            '[Qwen vs Claude vs DeepSeek：本地LLM对比](/zh/local-llms/qwen-vs-claude-vs-deepseek-local)',
+            '[如何在本地运行Qwen：安装与配置指南](/zh/local-llms/run-qwen-locally-guide)',
+            '[Qwen Coder vs DeepSeek vs Mistral：基准测试](/zh/local-llms/qwen-coder-vs-deepseek-mistral-local)',
+            '[本地LLM隐私宣言](/zh/local-llms/qwen-gdpr-privacy-manifesto)',
             '[本地LLM中心](/zh/local-llms)',
           ],
         },
@@ -27651,10 +27651,10 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
         relatedReading: {
           title: 'Leituras Relacionadas',
           items: [
-            '[Qwen vs Claude vs DeepSeek: Comparação de LLM Local](/local-llms/qwen-vs-claude-vs-deepseek-local-2026)',
-            '[Como Executar o Qwen Localmente: Guia de Instalação e Configuração](/local-llms/run-qwen-locally-guide-2026)',
-            '[Qwen Coder vs DeepSeek vs Mistral: Benchmarks](/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
-            '[Manifesto de Privacidade de LLMs Locais](/local-llms/qwen-gdpr-privacy-manifesto-2026)',
+            '[Qwen vs Claude vs DeepSeek: Comparação de LLM Local](/local-llms/qwen-vs-claude-vs-deepseek-local)',
+            '[Como Executar o Qwen Localmente: Guia de Instalação e Configuração](/local-llms/run-qwen-locally-guide)',
+            '[Qwen Coder vs DeepSeek vs Mistral: Benchmarks](/local-llms/qwen-coder-vs-deepseek-mistral-local)',
+            '[Manifesto de Privacidade de LLMs Locais](/local-llms/qwen-gdpr-privacy-manifesto)',
             '[Hub de LLMs Locais](/local-llms)',
           ],
         },
@@ -27834,10 +27834,10 @@ export const blogContent: Record<string, Partial<Record<Language, BlogPost>>> = 
         relatedReading: {
           title: '관련 읽기 자료',
           items: [
-            '[Qwen vs Claude vs DeepSeek: 로컬 LLM 비교](/local-llms/qwen-vs-claude-vs-deepseek-local-2026)',
-            '[로컬에서 Qwen 실행하기: 설치 및 설정 가이드](/local-llms/run-qwen-locally-guide-2026)',
-            '[Qwen Coder vs DeepSeek vs Mistral: 벤치마크](/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
-            '[로컬 LLM 개인정보 선언문](/local-llms/qwen-gdpr-privacy-manifesto-2026)',
+            '[Qwen vs Claude vs DeepSeek: 로컬 LLM 비교](/local-llms/qwen-vs-claude-vs-deepseek-local)',
+            '[로컬에서 Qwen 실행하기: 설치 및 설정 가이드](/local-llms/run-qwen-locally-guide)',
+            '[Qwen Coder vs DeepSeek vs Mistral: 벤치마크](/local-llms/qwen-coder-vs-deepseek-mistral-local)',
+            '[로컬 LLM 개인정보 선언문](/local-llms/qwen-gdpr-privacy-manifesto)',
             '[로컬 LLM 허브](/local-llms)',
           ],
         },

@@ -354,12 +354,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[Ollama Vision Models (2026)](/power-local-llm/ollama-vision-models-review) -- a dedicated, practical guide to running image-capable models through Ollama, including real CLI/API syntax.',
             '[How to Install Ollama](/local-llms/how-to-install-ollama) -- set up Ollama and pull your first model from this list in under 5 minutes',
-            '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) -- full benchmark rankings across all open-weight models including 70B tier',
+            '[Best Local LLMs 2026](/local-llms/best-local-llms) -- full benchmark rankings across all open-weight models including 70B tier',
             '[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) -- deeper comparison of Qwen3.8 / Qwen2.5-Coder 32B, DeepSeek-Coder, and Starcoder2',
             '[LLM Quantization Explained](/local-llms/llm-quantization-explained) -- how to choose between Q4_K_M and Q8_0 for the models in this list',
             '[Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) -- which tool to use for running these models depending on your workflow',
             '[Best Local LLM Frontends](/local-llms/best-local-llm-frontends) -- Open WebUI, Jan AI, and other interfaces that connect to any model in this list',
-          '[Local LLM Model Updates 2026](/local-llms/local-llm-model-updates-2026) -- full timeline of every major open-weight release this year with Ollama availability dates.',
+          '[Local LLM Model Updates 2026](/local-llms/local-llm-model-updates) -- full timeline of every major open-weight release this year with Ollama availability dates.',
           ],
         },
         nextSteps: {
@@ -966,12 +966,12 @@ schema: {
           items: [
             '[Modelos de visión de Ollama (2026)](/es/power-local-llm/ollama-vision-models-review) -- una guía práctica y dedicada para ejecutar modelos con capacidad de imagen mediante Ollama, con sintaxis real de CLI/API.',
             '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- configura Ollama y descarga tu primer modelo de esta lista en menos de 5 minutos',
-            '[Mejores LLMs locales 2026](/es/local-llms/best-local-llms-2026) -- ranking completo de benchmarks entre todos los modelos de peso abierto incluyendo el nivel 70B',
+            '[Mejores LLMs locales 2026](/es/local-llms/best-local-llms) -- ranking completo de benchmarks entre todos los modelos de peso abierto incluyendo el nivel 70B',
             '[Mejores LLMs locales para programación](/es/local-llms/best-local-llms-for-coding) -- comparación más profunda de Qwen3.8 / Qwen2.5-Coder 32B, DeepSeek-Coder y Starcoder2',
             '[Cuantización de LLMs explicada](/es/local-llms/llm-quantization-explained) -- cómo elegir entre Q4_K_M y Q8_0 para los modelos de esta lista',
             '[Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio) -- qué herramienta usar para ejecutar estos modelos según tu flujo de trabajo',
             '[Mejores frontends de LLM local](/es/local-llms/best-local-llm-frontends) -- Open WebUI, Jan AI y otras interfaces que se conectan a cualquier modelo de esta lista',
-          '[Actualizaciones de Modelos LLM Locales 2026](/es/local-llms/local-llm-model-updates-2026) -- cronología completa de todos los lanzamientos principales de peso abierto con fechas de disponibilidad en Ollama.',
+          '[Actualizaciones de Modelos LLM Locales 2026](/es/local-llms/local-llm-model-updates) -- cronología completa de todos los lanzamientos principales de peso abierto con fechas de disponibilidad en Ollama.',
           ],
         },
         nextSteps: {
@@ -1567,12 +1567,12 @@ schema: {
           items: [
             '[Modelos de visão do Ollama (2026)](/pt/power-local-llm/ollama-vision-models-review) -- guia prático para rodar modelos com imagens no Ollama, com sintaxe real de CLI/API.',
             '[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- instale o Ollama e baixe seu primeiro modelo desta lista em menos de 5 minutos',
-            '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) -- ranking completo de benchmarks de todos os modelos de pesos abertos',
+            '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) -- ranking completo de benchmarks de todos os modelos de pesos abertos',
             '[Melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding) -- comparação mais profunda de Qwen3.8, Devstral Small 2 e Laguna XS 2.1',
             '[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) -- como escolher entre Q4_K_M e Q8_0 para os modelos desta lista',
             '[Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio) -- qual ferramenta usar conforme o seu fluxo de trabalho',
             '[Melhores interfaces para LLM local](/pt/local-llms/best-local-llm-frontends) -- Open WebUI, Jan AI e outras interfaces que se conectam a qualquer modelo desta lista',
-            '[Atualizações de modelos de LLM local em 2026](/pt/local-llms/local-llm-model-updates-2026) -- linha do tempo de todos os grandes lançamentos de pesos abertos do ano.',
+            '[Atualizações de modelos de LLM local em 2026](/pt/local-llms/local-llm-model-updates) -- linha do tempo de todos os grandes lançamentos de pesos abertos do ano.',
           ],
         },
         nextSteps: {
@@ -2001,7 +2001,7 @@ ollama run -m deepseek-r1:7b "Lösen Sie 2^10"
             '[Wie installieren Sie Ollama auf Windows/Mac](/de/local-llms/how-to-install-ollama) -- Schritt-für-Schritt-Installations- und Umgebungskonfiguration.',
             '[Hardware für lokale LLMs: GPU-Anforderungen](/de/local-llms/local-llm-hardware-guide) -- Welche GPU, RAM und Speicher für Ihr Modell erforderlich ist.',
             '[Troubleshooting: Ollama-Fehler und Lösungen](/de/local-llms/troubleshooting-local-llm-setup) -- CUDA, MPS, CPU-Fallback und häufige Fehler.',
-          '[Lokale LLM-Modell-Updates 2026](/de/local-llms/local-llm-model-updates-2026) -- vollständige Zeitleiste aller wichtigen Open-Weight-Releases mit Ollama-Verfügbarkeitsdaten.',
+          '[Lokale LLM-Modell-Updates 2026](/de/local-llms/local-llm-model-updates) -- vollständige Zeitleiste aller wichtigen Open-Weight-Releases mit Ollama-Verfügbarkeitsdaten.',
           ],
         },
         sources: {
@@ -2577,7 +2577,7 @@ ollama run -m deepseek-r1:7b "Résoudre 2^10"
             '[Comment installer Ollama sur Windows/Mac](/fr/local-llms/how-to-install-ollama) -- Configuration d\'installation étape par étape et configuration d\'environnement.',
             '[Matériel pour les modèles locaux: Exigences GPU](/fr/local-llms/local-llm-hardware-guide) -- Quelle GPU, RAM et stockage il faut pour votre modèle.',
             '[Dépannage : Erreurs Ollama et solutions](/fr/local-llms/troubleshooting-local-llm-setup) -- CUDA, MPS, fallback CPU et erreurs courantes.',
-          '[Mises à jour des modèles LLM locaux 2026](/fr/local-llms/local-llm-model-updates-2026) -- chronologie complète de toutes les versions majeures open-weight avec dates de disponibilité sur Ollama.',
+          '[Mises à jour des modèles LLM locaux 2026](/fr/local-llms/local-llm-model-updates) -- chronologie complète de toutes les versions majeures open-weight avec dates de disponibilité sur Ollama.',
           ],
         },
         sources: {
@@ -3169,7 +3169,7 @@ ollama run -m deepseek-r1:7b "2^10を解く"
             '[Ollama Windows/Mac インストール方法](/ja/local-llms/how-to-install-ollama) -- ステップバイステップ・環境設定。',
             '[ローカルLLM ハードウェアガイド GPU要件](/ja/local-llms/local-llm-hardware-guide) -- どのGPU・RAM・ストレージがモデルに必須。',
             '[トラブル：Ollama エラーと解策](/ja/local-llms/troubleshooting-local-llm-setup) -- CUDA・MPS・CPU落とし穴・一般エラー。',
-          '[ローカルLLMモデル更新情報2026](/ja/local-llms/local-llm-model-updates-2026) -- Ollama対応日付付きの主要オープンウェイトリリース完全タイムライン。',
+          '[ローカルLLMモデル更新情報2026](/ja/local-llms/local-llm-model-updates) -- Ollama対応日付付きの主要オープンウェイトリリース完全タイムライン。',
           ],
         },
         sources: {
@@ -3713,7 +3713,7 @@ schema: {
             '[LLM量子化完全指南：Q4_K_M vs IQ3_M](/zh/local-llms/llm-quantization-explained)',
             '[Prompt Engineering框架：RTF框架](/zh/prompt-engineering/rtf-framework)',
             '[AI代码审查指南](/zh/prompt-engineering/ai-code-review)',
-          '[本地LLM模型更新2026](/zh/local-llms/local-llm-model-updates-2026) -- 包含Ollama可用日期的所有主要开权重发布完整时间线。',
+          '[本地LLM模型更新2026](/zh/local-llms/local-llm-model-updates) -- 包含Ollama可用日期的所有主要开权重发布完整时间线。',
           ],
         },
         sources: {
@@ -4194,12 +4194,12 @@ schema: {
           items: [
             '[Ollama 비전 모델(2026)](/ko/power-local-llm/ollama-vision-models-review) -- Ollama로 이미지 지원 모델을 실행하는 실용 가이드, 실제 CLI/API 문법 포함.',
             '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- Ollama를 설정하고 이 목록에서 첫 번째 모델을 5분 이내에 Pull하는 방법',
-            '[2026년 최고 로컬 LLM](/ko/local-llms/best-local-llms-2026) -- 70B 티어를 포함한 모든 오픈 웨이트 모델의 전체 벤치마크 순위',
+            '[2026년 최고 로컬 LLM](/ko/local-llms/best-local-llms) -- 70B 티어를 포함한 모든 오픈 웨이트 모델의 전체 벤치마크 순위',
             '[코딩 최고 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) -- Qwen3.8 / Qwen2.5-Coder 32B, DeepSeek-Coder, Starcoder2의 심층 비교',
             '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) -- 이 목록의 모델에 대해 Q4_K_M과 Q8_0 중 선택하는 방법',
             '[Ollama vs LM Studio](/ko/local-llms/ollama-vs-lm-studio) -- 워크플로에 따라 이러한 모델 실행에 사용할 도구',
             '[최고 로컬 LLM 프론트엔드](/ko/local-llms/best-local-llm-frontends) -- 이 목록의 모든 모델에 연결되는 Open WebUI, Jan AI 및 기타 인터페이스',
-          '[로컬 LLM 모델 업데이트 2026](/ko/local-llms/local-llm-model-updates-2026) -- Ollama 가용 날짜가 포함된 올해 모든 주요 오픈 웨이트 출시 완전한 타임라인.',
+          '[로컬 LLM 모델 업데이트 2026](/ko/local-llms/local-llm-model-updates) -- Ollama 가용 날짜가 포함된 올해 모든 주요 오픈 웨이트 출시 완전한 타임라인.',
         ],
         },
         nextSteps: {
@@ -4600,12 +4600,12 @@ schema: {
           items: [
             '[نماذج رؤية Ollama (2026)](/ar/power-local-llm/ollama-vision-models-review) -- دليل عملي مخصص لتشغيل نماذج قادرة على معالجة الصور عبر Ollama، مع صيغة CLI/API فعلية.',
             '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- إعداد Ollama وتنزيل أول نموذج من هذه القائمة في أقل من 5 دقائق',
-            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) -- ترتيب معياري كامل عبر جميع النماذج مفتوحة الأوزان بما في ذلك فئة 70B',
+            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) -- ترتيب معياري كامل عبر جميع النماذج مفتوحة الأوزان بما في ذلك فئة 70B',
             '[أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) -- مقارنة أعمق لـ Qwen3.8 / Qwen2.5-Coder 32B وDeepSeek-Coder وStarcoder2',
             '[شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) -- كيفية الاختيار بين Q4_K_M وQ8_0 للنماذج في هذه القائمة',
             '[Ollama مقابل LM Studio](/ar/local-llms/ollama-vs-lm-studio) -- أي أداة تستخدم لتشغيل هذه النماذج حسب تدفق عملك',
             '[أفضل واجهات LLM المحلية](/ar/local-llms/best-local-llm-frontends) -- Open WebUI وJan AI وواجهات أخرى تتصل بأي نموذج في هذه القائمة',
-          '[تحديثات نماذج LLM المحلية 2026](/ar/local-llms/local-llm-model-updates-2026) -- الجدول الزمني الكامل لجميع الإصدارات الرئيسية مفتوحة الأوزان مع تواريخ توفر Ollama.',
+          '[تحديثات نماذج LLM المحلية 2026](/ar/local-llms/local-llm-model-updates) -- الجدول الزمني الكامل لجميع الإصدارات الرئيسية مفتوحة الأوزان مع تواريخ توفر Ollama.',
           ],
         },
         nextSteps: {

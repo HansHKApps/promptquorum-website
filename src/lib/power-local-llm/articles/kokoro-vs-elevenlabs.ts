@@ -826,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'A deep dive into open-source TTS licensing and model deployment considerations for voice cloning.'
           },
           {
-            url: '/power-local-llm/build-local-voice-assistant-2026',
+            url: '/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: 'A complete guide to combining local speech recognition, an LLM, and TTS for a private voice assistant.'
           },
@@ -1672,7 +1672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Ein tiefer Einblick in Open-Source-TTS-Lizenzierung und Modell-Bereitstellungsüberlegungen für Stimmenklonen.'
           },
           {
-            url: '/de/power-local-llm/build-local-voice-assistant-2026',
+            url: '/de/power-local-llm/build-local-voice-assistant',
             title: 'Einen vollständig offline Sprachassistenten bauen: Whisper + LLM + Piper',
             description: 'Ein vollständiger Leitfaden zur Kombination von lokaler Spracherkennung, einem LLM und TTS für einen privaten Sprachassistenten.'
           },
@@ -2518,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Une analyse approfondie des licences TTS open source et des considérations de déploiement de modèle pour le clonage vocal.'
           },
           {
-            url: '/fr/power-local-llm/build-local-voice-assistant-2026',
+            url: '/fr/power-local-llm/build-local-voice-assistant',
             title: 'Construire un assistant vocal entièrement hors ligne : Whisper + LLM + Piper',
             description: 'Un guide complet pour combiner reconnaissance vocale locale, un LLM et TTS pour un assistant vocal privé.'
           },
@@ -3364,7 +3364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Un análisis profundo de las licencias de TTS de código abierto y las consideraciones de despliegue de modelos para la clonación de voz.'
           },
           {
-            url: '/es/power-local-llm/build-local-voice-assistant-2026',
+            url: '/es/power-local-llm/build-local-voice-assistant',
             title: 'Construir un asistente de voz totalmente sin conexión: Whisper + LLM + Piper',
             description: 'Una guía completa para combinar reconocimiento de voz local, un LLM y TTS para un asistente de voz privado.'
           },
@@ -4210,7 +4210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'オープンソースTTSライセンスと音声クローン向けモデルデプロイの考慮事項の詳細解説。'
           },
           {
-            url: '/ja/power-local-llm/build-local-voice-assistant-2026',
+            url: '/ja/power-local-llm/build-local-voice-assistant',
             title: '完全オフライン音声アシスタントの構築:Whisper + LLM + Piper',
             description: 'プライベートな音声アシスタントのために、ローカル音声認識、LLM、TTSを組み合わせる完全ガイド。'
           },
@@ -5056,7 +5056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: '深入探讨开源TTS许可证和语音克隆的模型部署考量。'
           },
           {
-            url: '/zh/power-local-llm/build-local-voice-assistant-2026',
+            url: '/zh/power-local-llm/build-local-voice-assistant',
             title: '构建完全离线的语音助手:Whisper + LLM + Piper',
             description: '结合本地语音识别、LLM和TTS打造私密语音助手的完整指南。'
           },
@@ -5902,7 +5902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Um mergulho profundo nas licenças de TTS de código aberto e considerações de implantação de modelos para clonagem de voz.'
           },
           {
-            url: '/pt/power-local-llm/build-local-voice-assistant-2026',
+            url: '/pt/power-local-llm/build-local-voice-assistant',
             title: 'Construa um assistente de voz totalmente offline: Whisper + LLM + Piper',
             description: 'Um guia completo para combinar reconhecimento de voz local, um LLM e TTS para um assistente de voz privado.'
           },
@@ -6748,7 +6748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'استعراض متعمق لتراخيص TTS مفتوحة المصدر واعتبارات نشر النماذج للاستنساخ الصوتي.'
           },
           {
-            url: '/ar/power-local-llm/build-local-voice-assistant-2026',
+            url: '/ar/power-local-llm/build-local-voice-assistant',
             title: 'بناء مساعد صوتي غير متصل بالكامل: Whisper + LLM + Piper',
             description: 'دليل كامل للجمع بين التعرف الصوتي المحلي ونموذج لغوي كبير وTTS لبناء مساعد صوتي خاص.'
           },
@@ -7594,7 +7594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: '오픈소스 TTS 라이선스와 음성 복제를 위한 모델 배포 고려 사항에 대한 심층 분석입니다.'
           },
           {
-            url: '/ko/power-local-llm/build-local-voice-assistant-2026',
+            url: '/ko/power-local-llm/build-local-voice-assistant',
             title: '완전 오프라인 음성 비서 구축하기: Whisper + LLM + Piper',
             description: '개인용 음성 비서를 위해 로컬 음성 인식, LLM, TTS를 결합하는 완전한 가이드입니다.'
           },

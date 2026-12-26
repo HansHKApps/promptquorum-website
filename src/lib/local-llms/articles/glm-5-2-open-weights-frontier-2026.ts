@@ -331,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Used GPUs for Local LLMs](/local-llms/used-gpus-for-local-llms) — GPU options when you need real inference capacity.',
           '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — match your hardware to the model class you want to run.',
           '[Apple Silicon M5 for Local LLMs](/local-llms/apple-silicon-m5-local-llm) — unified-memory options for larger models.',
-          '[Local LLM Model Updates 2026](/local-llms/local-llm-model-updates-2026) — open-weight releases tracked this year.',
+          '[Local LLM Model Updates 2026](/local-llms/local-llm-model-updates) — open-weight releases tracked this year.',
         ],
       },
       faqSection: {
@@ -714,7 +714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[وحدات GPU المستعملة للنماذج المحلية](/ar/local-llms/used-gpus-for-local-llms) — خيارات GPU عند الحاجة إلى سعة استدلال حقيقية.',
           '[دليل عتاد النماذج المحلية](/ar/local-llms/local-llm-hardware-guide) — طابق عتادك مع فئة النموذج التي تريد تشغيلها.',
           '[Apple Silicon M5 للنماذج المحلية](/ar/local-llms/apple-silicon-m5-local-llm) — خيارات الذاكرة الموحدة للنماذج الأكبر.',
-          '[تحديثات نماذج LLM المحلية 2026](/ar/local-llms/local-llm-model-updates-2026) — إصدارات الأوزان المفتوحة التي تابعناها هذا العام.',
+          '[تحديثات نماذج LLM المحلية 2026](/ar/local-llms/local-llm-model-updates) — إصدارات الأوزان المفتوحة التي تابعناها هذا العام.',
         ],
       },
       faqSection: {
@@ -1097,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Gebrauchte GPUs für lokale LLMs](/de/local-llms/used-gpus-for-local-llms) — GPU-Optionen, wenn Sie echte Inferenzkapazität brauchen.',
           '[Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide) — Hardware zur gewünschten Modellklasse passend wählen.',
           '[Apple Silicon M5 für lokale LLMs](/de/local-llms/apple-silicon-m5-local-llm) — Unified-Memory-Optionen für größere Modelle.',
-          '[Updates lokaler LLM-Modelle 2026](/de/local-llms/local-llm-model-updates-2026) — in diesem Jahr verfolgte Open-Weight-Releases.',
+          '[Updates lokaler LLM-Modelle 2026](/de/local-llms/local-llm-model-updates) — in diesem Jahr verfolgte Open-Weight-Releases.',
         ],
       },
       faqSection: {
@@ -1488,7 +1488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU usadas para LLM locales](/es/local-llms/used-gpus-for-local-llms) — opciones de GPU cuando necesitas capacidad real de inferencia.',
           '[Guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide) — ajusta tu hardware a la clase de modelo que quieres ejecutar.',
           '[Apple Silicon M5 para LLM locales](/es/local-llms/apple-silicon-m5-local-llm) — opciones de memoria unificada para modelos más grandes.',
-          '[Novedades de modelos LLM locales 2026](/es/local-llms/local-llm-model-updates-2026) — lanzamientos de pesos abiertos de este año.',
+          '[Novedades de modelos LLM locales 2026](/es/local-llms/local-llm-model-updates) — lanzamientos de pesos abiertos de este año.',
         ],
       },
       faqSection: {
@@ -1871,7 +1871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU d\'occasion pour LLM locaux](/fr/local-llms/used-gpus-for-local-llms) — options de GPU quand il faut une vraie capacité d\'inférence.',
           '[Guide matériel des LLM locaux](/fr/local-llms/local-llm-hardware-guide) — adapter son matériel à la classe de modèle visée.',
           '[Apple Silicon M5 pour LLM locaux](/fr/local-llms/apple-silicon-m5-local-llm) — options de mémoire unifiée pour les grands modèles.',
-          '[Mises à jour des modèles LLM locaux 2026](/fr/local-llms/local-llm-model-updates-2026) — publications de poids ouverts suivies cette année.',
+          '[Mises à jour des modèles LLM locaux 2026](/fr/local-llms/local-llm-model-updates) — publications de poids ouverts suivies cette année.',
         ],
       },
       faqSection: {
@@ -2254,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ローカルLLM向け中古GPU](/ja/local-llms/used-gpus-for-local-llms) — 実用的な推論容量が必要なときのGPUの選択肢。',
           '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — 動かしたいモデル規模に合わせたハードウェア選び。',
           '[ローカルLLM向けApple Silicon M5](/ja/local-llms/apple-silicon-m5-local-llm) — 大型モデル向けのユニファイドメモリの選択肢。',
-          '[ローカルLLMモデル更新情報 2026](/ja/local-llms/local-llm-model-updates-2026) — 今年追跡したオープンウェイトの公開一覧。',
+          '[ローカルLLMモデル更新情報 2026](/ja/local-llms/local-llm-model-updates) — 今年追跡したオープンウェイトの公開一覧。',
         ],
       },
       faqSection: {
@@ -2637,7 +2637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[로컬 LLM용 중고 GPU](/ko/local-llms/used-gpus-for-local-llms) — 실제 추론 용량이 필요할 때의 GPU 선택지.',
           '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — 실행하려는 모델 등급에 맞는 하드웨어 선택.',
           '[로컬 LLM용 Apple Silicon M5](/ko/local-llms/apple-silicon-m5-local-llm) — 더 큰 모델을 위한 통합 메모리 옵션.',
-          '[로컬 LLM 모델 업데이트 2026](/ko/local-llms/local-llm-model-updates-2026) — 올해 추적한 오픈 가중치 출시.',
+          '[로컬 LLM 모델 업데이트 2026](/ko/local-llms/local-llm-model-updates) — 올해 추적한 오픈 가중치 출시.',
         ],
       },
       faqSection: {
@@ -3020,7 +3020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPUs usadas para LLMs locais](/pt/local-llms/used-gpus-for-local-llms) — opções de GPU quando você precisa de capacidade real de inferência.',
           '[Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) — combine seu hardware com a classe de modelo desejada.',
           '[Apple Silicon M5 para LLMs locais](/pt/local-llms/apple-silicon-m5-local-llm) — opções de memória unificada para modelos maiores.',
-          '[Atualizações de modelos LLM locais 2026](/pt/local-llms/local-llm-model-updates-2026) — lançamentos de pesos abertos acompanhados neste ano.',
+          '[Atualizações de modelos LLM locais 2026](/pt/local-llms/local-llm-model-updates) — lançamentos de pesos abertos acompanhados neste ano.',
         ],
       },
       faqSection: {
@@ -3403,7 +3403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[本地LLM二手GPU](/zh/local-llms/used-gpus-for-local-llms) — 需要真实推理能力时的GPU选择。',
           '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) — 按想运行的模型规模匹配硬件。',
           '[面向本地LLM的Apple Silicon M5](/zh/local-llms/apple-silicon-m5-local-llm) — 运行更大模型的统一内存方案。',
-          '[本地LLM模型更新 2026](/zh/local-llms/local-llm-model-updates-2026) — 今年跟踪的开放权重发布。',
+          '[本地LLM模型更新 2026](/zh/local-llms/local-llm-model-updates) — 今年跟踪的开放权重发布。',
         ],
       },
       faqSection: {

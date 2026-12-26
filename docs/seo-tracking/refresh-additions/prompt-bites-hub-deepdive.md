@@ -7,4 +7,4 @@
 - /ko/local-llms/best-budget-gpus-local-llm
 - /ko/local-llms/how-much-vram-local-llm
 - /ko/prompt-engineering/co-star-framework
-- /ko/local-llms/qwen-gdpr-privacy-manifesto-2026
+- /ko/local-llms/qwen-gdpr-privacy-manifesto

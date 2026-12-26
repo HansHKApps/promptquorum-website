@@ -96,8 +96,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Portable solar generation devices up to 1,200 W
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — News report of 26 September 2026 (Korean): 80% support, 500 W per household
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Page dated 9 December 2026 (Japanese): grid-connection steps and portable power station route
-- [Balcony Solar Batteries: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — German storage rules, entry prices and tariff-arbitrage evidence to weigh alongside this decision framework
-- [Balcony Solar Batteries Compared](/balcony-solar/best-balcony-solar-batteries-2026) — vendor-stated prices and specifications for four battery families
+- [Balcony Solar Batteries: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard) — German storage rules, entry prices and tariff-arbitrage evidence to weigh alongside this decision framework
+- [Balcony Solar Batteries Compared](/balcony-solar/best-balcony-solar-batteries) — vendor-stated prices and specifications for four battery families
 - [Balcony Solar Sizing, Yield and Payback](/balcony-solar/balcony-solar-sizing-yield-payback) — how to size the kit that feeds a battery
 - [Balkonkraftwerk: Germany's Balcony Solar Rules](/balcony-solar/balkonkraftwerk-germany-rules) — registration and limits for systems without storage
 - A balcony solar battery is optional. Costs, size, safety and registration as stated by German consumer bodies, plus a payback example. Not tested.
@@ -212,8 +212,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositivos solares portátiles de hasta 1.200 W (en inglés)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Noticia del 26 de septiembre de 2026 (en coreano): 80 % de ayuda, 500 W por hogar
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Actualizado el 9 de diciembre de 2026 (en japonés): pasos de conexión a la red y vía de la estación de energía portátil
-- [Baterías para solar de balcón: ¿se vuelve estándar el almacenamiento?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — normas alemanas de almacenamiento, precios de entrada y pruebas de arbitraje tarifario para valorar junto a este marco de decisión
-- [Baterías para solar de balcón comparadas](/es/balcony-solar/best-balcony-solar-batteries-2026) — precios y especificaciones indicados por los fabricantes de cuatro familias de baterías
+- [Baterías para solar de balcón: ¿se vuelve estándar el almacenamiento?](/es/balcony-solar/balcony-solar-battery-storage-standard) — normas alemanas de almacenamiento, precios de entrada y pruebas de arbitraje tarifario para valorar junto a este marco de decisión
+- [Baterías para solar de balcón comparadas](/es/balcony-solar/best-balcony-solar-batteries) — precios y especificaciones indicados por los fabricantes de cuatro familias de baterías
 - [Solar de balcón: dimensionado, producción y amortización](/es/balcony-solar/balcony-solar-sizing-yield-payback) — cómo dimensionar el equipo que alimenta una batería
 - [Balkonkraftwerk: las normas alemanas del solar de balcón](/es/balcony-solar/balkonkraftwerk-germany-rules) — registro y límites para sistemas sin almacenamiento
 - [Mejor hardware para una casa inteligente local](/es/smart-home/best-hardware-for-local-smart-home) — Pi frente a mini PC, NAS y servidor: la batería como parte de tu infraestructura doméstica local
@@ -336,8 +336,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositivos solares portáteis de até 1.200 W (em inglês)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Reportagem de 26 de setembro de 2026 (em coreano): 80 % de apoio, 500 W por residência
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Atualizado em 9 de dezembro de 2026 (em japonês): etapas de conexão à rede e via da estação de energia portátil
-- [Baterias para solar de varanda: o armazenamento está virando padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras alemãs de armazenamento, preços de entrada e indícios de arbitragem tarifária para pesar junto a esta estrutura de decisão
-- [Baterias para solar de varanda comparadas](/pt/balcony-solar/best-balcony-solar-batteries-2026) — preços e especificações informados pelos fabricantes de quatro famílias de baterias
+- [Baterias para solar de varanda: o armazenamento está virando padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard) — regras alemãs de armazenamento, preços de entrada e indícios de arbitragem tarifária para pesar junto a esta estrutura de decisão
+- [Baterias para solar de varanda comparadas](/pt/balcony-solar/best-balcony-solar-batteries) — preços e especificações informados pelos fabricantes de quatro famílias de baterias
 - [Solar de varanda: dimensionamento, produção e retorno](/pt/balcony-solar/balcony-solar-sizing-yield-payback) — como dimensionar o kit que alimenta uma bateria
 - [Balkonkraftwerk: as regras alemãs do solar de varanda](/pt/balcony-solar/balkonkraftwerk-germany-rules) — registro e limites para sistemas sem armazenamento
 - [Melhor hardware para uma casa inteligente local](/pt/smart-home/best-hardware-for-local-smart-home) — Pi, mini PC, NAS ou servidor: a bateria como parte da sua infraestrutura doméstica local
@@ -451,8 +451,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — أجهزة شمسية محمولة حتى 1200 واط (بالإنجليزية)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — تقرير إخباري بتاريخ 26 سبتمبر 2026 (بالكورية): دعم 80%، 500 واط لكل أسرة
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — حُدّثت في 9 ديسمبر 2026 (باليابانية): خطوات الربط بالشبكة ومسار محطة الطاقة المحمولة
-- [بطاريات الشرفة الشمسية: هل يصبح التخزين معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين الألمانية وأسعار الدخول وأدلة المراجحة التعرفية لتوازنها مع إطار القرار هذا
-- [مقارنة بطاريات الشرفة الشمسية](/ar/balcony-solar/best-balcony-solar-batteries-2026) — الأسعار والمواصفات التي تذكرها الشركات لأربع عائلات من البطاريات
+- [بطاريات الشرفة الشمسية: هل يصبح التخزين معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard) — قواعد التخزين الألمانية وأسعار الدخول وأدلة المراجحة التعرفية لتوازنها مع إطار القرار هذا
+- [مقارنة بطاريات الشرفة الشمسية](/ar/balcony-solar/best-balcony-solar-batteries) — الأسعار والمواصفات التي تذكرها الشركات لأربع عائلات من البطاريات
 - [الطاقة الشمسية للشرفة: تحديد الحجم والإنتاج والاسترداد](/ar/balcony-solar/balcony-solar-sizing-yield-payback) — كيف تحدد حجم المجموعة التي تغذّي البطارية
 - [Balkonkraftwerk: قواعد ألمانيا للطاقة الشمسية للشرفة](/ar/balcony-solar/balkonkraftwerk-germany-rules) — التسجيل والحدود للأنظمة دون تخزين
 - [أفضل عتاد لمنزل ذكي محلي](/ar/smart-home/best-hardware-for-local-smart-home) — Pi مقابل حاسوب مصغّر وNAS وخادم: البطارية جزءًا من بنيتك المنزلية المحلية
@@ -502,7 +502,7 @@
 - pv magazine（2026年9月18日）は、ボーフム地方裁判所とオスナブリュック地方裁判所が、線路過負荷保護なしで960W超のモジュール出力を接続する特定のプラグイン蓄電機器の販売と、プラグアンドプレイとしての宣伝を業者に禁じたと報じています。原告のIndielux社はボーフムの決定は確定したと述べています。PromptQuorumは決定文を読んでおらず、この記事は原告の説明を伝えるものです。
 - 設置場所について、Verbraucherzentrale Niedersachsenは、ガレージ、家事室、屋根のあるバルコニーなど、保護され換気された場所を勧め、凍結や大きな温度変化がセルの劣化を早めうると述べています。ADACは、極端な暑さや寒さから守られ、雨・ひょう・雪が直接当たらなければ、バッテリーボックスは一年中屋外に置けるとしています。Ankerのページは、IEC 60730の認証を受けたバッテリー管理システムと防爆弁を記載していますが、PromptQuorumはこれらの主張を検証していません。
 - **ドイツでは、蓄電の登録に関する案内が資料によって異なります。** Bundesnetzagentur（2026年12月23日に読み取った）は、インバーター出力800VA、モジュール2,000Wの上限内のプラグイン機器はMarktstammdatenregisterへの登録のみで系統事業者への届出は不要としており、このページに蓄電への言及はありません。Verbraucherzentrale（2026年10月21日）は、蓄電は引き続き系統事業者へ届け出る必要があるとしています。ADAC（2026年12月2日）は、2024年5月以降は系統事業者への別途登録は不要だが、多くの事業者が交流側結合の蓄
-- Bundesrat（2026年12月18日）は改正EEGを通し、主に2027年1月1日に施行されると述べています。委員会文書（Bundestag Drucksache 21/9691）は、プラグインソーラー機器に、ある場合は同じインバーターの後ろで動く蓄電機器を含めると定義しています。PromptQuorumは公布された法律を読んでおらず、製品規格は引き続き蓄電を対象外としています。[バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027)も参照してください。
+- Bundesrat（2026年12月18日）は改正EEGを通し、主に2027年1月1日に施行されると述べています。委員会文書（Bundestag Drucksache 21/9691）は、プラグインソーラー機器に、ある場合は同じインバーターの後ろで動く蓄電機器を含めると定義しています。PromptQuorumは公布された法律を読んでおらず、製品規格は引き続き蓄電を対象外としています。[バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard)も参照してください。
 - 米国では、メイン州の法律（Title 35-A、§3475、2026年12月23日に読み取った）が、輸出容量1,200ワット以下で、UL 3700の掲載・認証を受けたか、National Electrical Codeに従って構成されたプラグイン太陽光およびプラグインバッテリーのシステムを対象としています。供給先1か所あたりインバーター合計420Wまでは顧客が自分で設置でき、それを超えて1,200Wまでは、免許を持つ電気工事士、専用の単一コンセント回路、30日以内の電力会社への通知が必要です。[メイン州でバルコニーソーラーは合法か？](/ja/prompt-bites/is-balcony-s
 - ユタ州の成立版HB 340（2025年5月7日施行）は、「portable solar generation device」を1,200ワット以下の移動可能な太陽光発電装置と定義しています。PromptQuorumが読んだ本文には、バッテリーや蓄電への言及はありませんでした。[ユタ州でバルコニーソーラーは合法か？](/ja/prompt-bites/is-balcony-solar-legal-utah)を参照してください。
 - **蓄電機器そのものへの補助金はまれです。** ADACは、州や自治体によっては設置場所とモジュール出力に応じてプラグインソーラーに50〜500ユーロを支給するが、バッテリー自体への補助金はまれで、購入前の申請が必要なプログラムもあるとしています。IBBは、ベルリンのSolarPLUSがプラグイン機器の蓄電を対象外とし、プラグインソーラーの新規申請を受け付けていないと述べています。米国では、IRS（2026年11月23日更新のページ）が、Residential Clean Energy Creditは2025年12月31日より後に使用開始した設備には使えないとしています。
@@ -549,8 +549,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 1,200Wまでの可搬型太陽光発電装置（英語）
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026年9月26日の報道（韓国語）：80%補助、1世帯500W
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 2026年12月9日更新：系統連系の手順とポータブル電源の経路
-- [バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — ドイツの蓄電規則、エントリー価格、料金差益の根拠。この判断の枠組みと併せて検討できます
-- [バルコニーソーラー用バッテリー比較](/ja/balcony-solar/best-balcony-solar-batteries-2026) — 4つのバッテリー系統についてメーカーが示す価格と仕様
+- [バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard) — ドイツの蓄電規則、エントリー価格、料金差益の根拠。この判断の枠組みと併せて検討できます
+- [バルコニーソーラー用バッテリー比較](/ja/balcony-solar/best-balcony-solar-batteries) — 4つのバッテリー系統についてメーカーが示す価格と仕様
 - [バルコニーソーラーの容量・発電量・回収](/ja/balcony-solar/balcony-solar-sizing-yield-payback) — バッテリーに電気を送るキットの容量の決め方
 - [Balkonkraftwerk：ドイツのバルコニーソーラー規則](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 蓄電なしのシステムの登録と上限
 - [ローカルスマートホームに最適なハードウェア](/ja/smart-home/best-hardware-for-local-smart-home) — Pi、ミニPC、NAS、サーバーの比較：ローカルな家庭インフラの一部としてのバッテリー
@@ -597,7 +597,7 @@
 - pv magazine（2026年9月18日）报道，波鸿和奥斯纳布吕克的地方法院禁止经销商销售某些接入超过960瓦组件功率却没有线路过载保护的插电式储能设备，也禁止将其宣传为即插即用。原告Indielux称波鸿的裁决已生效；PromptQuorum没有读过裁决文书，该报道转述的是原告的说法。
 - 关于放置，Verbraucherzentrale Niedersachsen建议选择受保护、通风的地方，如车库、杂物间或有顶的阳台，并称霜冻和大幅温差会加速电芯老化。ADAC称，电池箱如果避开极端高温和严寒、不直接淋到雨、冰雹或雪，可以全年放在室外。Anker的页面标注了通过IEC 60730认证的电池管理系统和防爆阀；这些说法PromptQuorum没有核实。
 - **在德国，不同来源对储能登记的指引不一致。** Bundesnetzagentur（读取于2026年12月23日）称，在800 VA逆变器功率和2000瓦组件的限值内，插电式设备只需登记到Marktstammdatenregister，不必通知电网运营商；该页面没有提到储能。Verbraucherzentrale（2026年10月21日）称，储能仍须向电网运营商报告。ADAC（2026年12月2日）称，自2024年5月起不再需要单独向电网运营商登记，但许多运营商会另行检查交流耦合的储能。
-- Bundesrat（2026年12月18日）让修订后的EEG通过，并称大部分于2027年1月1日生效。委员会文本（Bundestag Drucksache 21/9691）把插电式光伏设备定义为包括（如有）在同一逆变器后运行的储能单元。PromptQuorum没有读到已公布的法律文本，而产品标准仍把储能排除在外。参见[阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027)。
+- Bundesrat（2026年12月18日）让修订后的EEG通过，并称大部分于2027年1月1日生效。委员会文本（Bundestag Drucksache 21/9691）把插电式光伏设备定义为包括（如有）在同一逆变器后运行的储能单元。PromptQuorum没有读到已公布的法律文本，而产品标准仍把储能排除在外。参见[阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard)。
 - 在美国，缅因州法规（Title 35-A，§3475，读取于2026年12月23日）涵盖出口容量不超过1200瓦、列入或认证为UL 3700或按National Electrical Code配置的插电式光伏和插电式电池系统。每个服务地址合计不超过420瓦的逆变器功率可由用户自行安装；超过后至1200瓦，需要持证电工、专用的单插座回路，并在30天内通知供电公司。参见[缅因州的阳台光伏合法吗？](/zh/prompt-bites/is-balcony-solar-legal-maine)。
 - 犹他州已通过的HB 340（2025年5月7日生效）把“portable solar generation device”定义为不超过1200瓦的可移动光伏装置；PromptQuorum读到的文本中没有提到电池或储能。参见[犹他州的阳台光伏合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah)。
 - **针对储能设备本身的补贴很少见。** ADAC称，一些州和市镇按所在地和组件功率为插电式光伏提供50至500欧元，电池本身的补贴很少见，有些项目须在购买前申请。IBB称，柏林的SolarPLUS项目不包含插电式设备的储能，并且不再受理新的插电式光伏申请。在美国，IRS（页面更新于2026年11月23日）称，Residential Clean Energy Credit不适用于2025年12月31日之后投入使用的资产。
@@ -638,8 +638,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 不超过1200瓦的可移动光伏装置（英语）
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026年9月26日报道（韩语）：补贴80%，每户500瓦
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 更新于2026年12月9日（日语）：并网步骤与便携电源路径
-- [阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 德国储能规则、入门价格和电价套利证据，可与本页的决策框架一起权衡
-- [阳台光伏电池对比](/zh/balcony-solar/best-balcony-solar-batteries-2026) — 四个电池系列的厂商标称价格与规格
+- [阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard) — 德国储能规则、入门价格和电价套利证据，可与本页的决策框架一起权衡
+- [阳台光伏电池对比](/zh/balcony-solar/best-balcony-solar-batteries) — 四个电池系列的厂商标称价格与规格
 - [阳台光伏的容量、发电量与回本](/zh/balcony-solar/balcony-solar-sizing-yield-payback) — 如何确定给电池供电的套装容量
 - [Balkonkraftwerk：德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 无储能系统的登记与限值
 - [本地智能家居的最佳硬件](/zh/smart-home/best-hardware-for-local-smart-home) — Pi、迷你PC、NAS与服务器对比：电池作为本地家庭基础设施的一部分
@@ -753,8 +753,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositifs solaires portables jusqu'à 1 200 W (en anglais)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Article du 26 septembre 2026 (en coréen) : 80 % d'aide, 500 W par foyer
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Mis à jour le 9 décembre 2026 (en japonais) : étapes de raccordement au réseau et voie de la station d'énergie portable
-- [Batteries pour solaire de balcon : le stockage devient-il la norme ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles allemandes du stockage, prix d'entrée et indices d'arbitrage tarifaire à peser avec ce cadre de décision
-- [Batteries pour solaire de balcon comparées](/fr/balcony-solar/best-balcony-solar-batteries-2026) — prix et caractéristiques annoncés par les fabricants pour quatre familles de batteries
+- [Batteries pour solaire de balcon : le stockage devient-il la norme ?](/fr/balcony-solar/balcony-solar-battery-storage-standard) — règles allemandes du stockage, prix d'entrée et indices d'arbitrage tarifaire à peser avec ce cadre de décision
+- [Batteries pour solaire de balcon comparées](/fr/balcony-solar/best-balcony-solar-batteries) — prix et caractéristiques annoncés par les fabricants pour quatre familles de batteries
 - [Solaire de balcon : dimensionnement, production et rentabilité](/fr/balcony-solar/balcony-solar-sizing-yield-payback) — comment dimensionner le kit qui alimente une batterie
 - [Balkonkraftwerk : les règles allemandes du solaire de balcon](/fr/balcony-solar/balkonkraftwerk-germany-rules) — déclaration et limites pour les systèmes sans stockage
 - [Meilleur matériel pour une maison connectée locale](/fr/smart-home/best-hardware-for-local-smart-home) — Pi, mini-PC, NAS ou serveur : la batterie dans votre infrastructure domestique locale
@@ -849,8 +849,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 1,200W 이하 이동형 태양광 장치(영어)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026년 9월 26일 보도(한국어): 80% 지원, 가구당 500W
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 2026년 12월 9일 갱신(일본어): 계통 연계 절차와 휴대용 전원 장치 경로
-- [발코니 태양광 배터리: 저장 장치가 표준이 될까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 이 판단 틀과 함께 따져 볼 독일 저장 장치 규칙, 입문 가격, 요금 차익 근거
-- [발코니 태양광 배터리 비교](/ko/balcony-solar/best-balcony-solar-batteries-2026) — 배터리 네 계열에 대해 제조사가 밝힌 가격과 사양
+- [발코니 태양광 배터리: 저장 장치가 표준이 될까?](/ko/balcony-solar/balcony-solar-battery-storage-standard) — 이 판단 틀과 함께 따져 볼 독일 저장 장치 규칙, 입문 가격, 요금 차익 근거
+- [발코니 태양광 배터리 비교](/ko/balcony-solar/best-balcony-solar-batteries) — 배터리 네 계열에 대해 제조사가 밝힌 가격과 사양
 - [발코니 태양광의 용량, 발전량, 투자 회수](/ko/balcony-solar/balcony-solar-sizing-yield-payback) — 배터리에 전기를 보내는 키트의 용량을 정하는 방법
 - [Balkonkraftwerk: 독일의 발코니 태양광 규칙](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 저장 장치 없는 시스템의 등록과 한도
 - [로컬 스마트홈에 가장 좋은 하드웨어](/ko/smart-home/best-hardware-for-local-smart-home) — Pi, 미니 PC, NAS, 서버 비교: 로컬 가정 인프라의 일부로서의 배터리
@@ -966,8 +966,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Portable solar generation devices bis 1.200 W (Englisch)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Zeitungsbericht vom 26. September 2026 (Koreanisch): 80 % Förderung, 500 W je Haushalt
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Aktualisiert am 9. Dezember 2026 (Japanisch): Netzanschluss-Schritte und Weg über Powerstation
-- [Balkonsolar-Speicher: Werden Speicher zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — deutsche Speicherregeln, Einstiegspreise und Belege zur Tarifarbitrage, die Sie neben diesem Entscheidungsrahmen abwägen sollten
-- [Balkonsolar-Speicher im Vergleich](/de/balcony-solar/best-balcony-solar-batteries-2026) — herstellerseitige Preise und Daten für vier Speicherfamilien
+- [Balkonsolar-Speicher: Werden Speicher zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard) — deutsche Speicherregeln, Einstiegspreise und Belege zur Tarifarbitrage, die Sie neben diesem Entscheidungsrahmen abwägen sollten
+- [Balkonsolar-Speicher im Vergleich](/de/balcony-solar/best-balcony-solar-batteries) — herstellerseitige Preise und Daten für vier Speicherfamilien
 - [Balkonsolar: Dimensionierung, Ertrag und Amortisation](/de/balcony-solar/balcony-solar-sizing-yield-payback) — wie Sie das Set dimensionieren, das einen Speicher speist
 - [Balkonkraftwerk: Die deutschen Regeln für Balkonsolar](/de/balcony-solar/balkonkraftwerk-germany-rules) — Anmeldung und Grenzwerte für Systeme ohne Speicher
 - [Beste Hardware für ein lokales Smart Home](/de/smart-home/best-hardware-for-local-smart-home) — Pi vs. Mini-PC vs. NAS vs. Server: der Speicher als Teil Ihrer lokalen Haus-Infrastruktur
@@ -1073,8 +1073,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Portable solar generation devices up to 1,200 W
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — News report of 26 September 2026 (Korean): 80% support, 500 W per household
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Page dated 9 December 2026 (Japanese): grid-connection steps and portable power station route
-- [Balcony Solar Batteries: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — German storage rules, entry prices and tariff-arbitrage evidence to weigh alongside this decision framework
-- [Balcony Solar Batteries Compared](/balcony-solar/best-balcony-solar-batteries-2026) — vendor-stated prices and specifications for four battery families
+- [Balcony Solar Batteries: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard) — German storage rules, entry prices and tariff-arbitrage evidence to weigh alongside this decision framework
+- [Balcony Solar Batteries Compared](/balcony-solar/best-balcony-solar-batteries) — vendor-stated prices and specifications for four battery families
 - [Balcony Solar Sizing, Yield and Payback](/balcony-solar/balcony-solar-sizing-yield-payback) — how to size the kit that feeds a battery
 - [Balkonkraftwerk: Germany's Balcony Solar Rules](/balcony-solar/balkonkraftwerk-germany-rules) — registration and limits for systems without storage
 - A balcony solar battery is optional. Costs, size, safety and registration as stated by German consumer bodies, plus a payback example. Not tested.
@@ -1189,8 +1189,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositivos solares portátiles de hasta 1.200 W (en inglés)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Noticia del 26 de septiembre de 2026 (en coreano): 80 % de ayuda, 500 W por hogar
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Actualizado el 9 de diciembre de 2026 (en japonés): pasos de conexión a la red y vía de la estación de energía portátil
-- [Baterías para solar de balcón: ¿se vuelve estándar el almacenamiento?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — normas alemanas de almacenamiento, precios de entrada y pruebas de arbitraje tarifario para valorar junto a este marco de decisión
-- [Baterías para solar de balcón comparadas](/es/balcony-solar/best-balcony-solar-batteries-2026) — precios y especificaciones indicados por los fabricantes de cuatro familias de baterías
+- [Baterías para solar de balcón: ¿se vuelve estándar el almacenamiento?](/es/balcony-solar/balcony-solar-battery-storage-standard) — normas alemanas de almacenamiento, precios de entrada y pruebas de arbitraje tarifario para valorar junto a este marco de decisión
+- [Baterías para solar de balcón comparadas](/es/balcony-solar/best-balcony-solar-batteries) — precios y especificaciones indicados por los fabricantes de cuatro familias de baterías
 - [Solar de balcón: dimensionado, producción y amortización](/es/balcony-solar/balcony-solar-sizing-yield-payback) — cómo dimensionar el equipo que alimenta una batería
 - [Balkonkraftwerk: las normas alemanas del solar de balcón](/es/balcony-solar/balkonkraftwerk-germany-rules) — registro y límites para sistemas sin almacenamiento
 - [Mejor hardware para una casa inteligente local](/es/smart-home/best-hardware-for-local-smart-home) — Pi frente a mini PC, NAS y servidor: la batería como parte de tu infraestructura doméstica local
@@ -1313,8 +1313,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositivos solares portáteis de até 1.200 W (em inglês)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Reportagem de 26 de setembro de 2026 (em coreano): 80 % de apoio, 500 W por residência
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Atualizado em 9 de dezembro de 2026 (em japonês): etapas de conexão à rede e via da estação de energia portátil
-- [Baterias para solar de varanda: o armazenamento está virando padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras alemãs de armazenamento, preços de entrada e indícios de arbitragem tarifária para pesar junto a esta estrutura de decisão
-- [Baterias para solar de varanda comparadas](/pt/balcony-solar/best-balcony-solar-batteries-2026) — preços e especificações informados pelos fabricantes de quatro famílias de baterias
+- [Baterias para solar de varanda: o armazenamento está virando padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard) — regras alemãs de armazenamento, preços de entrada e indícios de arbitragem tarifária para pesar junto a esta estrutura de decisão
+- [Baterias para solar de varanda comparadas](/pt/balcony-solar/best-balcony-solar-batteries) — preços e especificações informados pelos fabricantes de quatro famílias de baterias
 - [Solar de varanda: dimensionamento, produção e retorno](/pt/balcony-solar/balcony-solar-sizing-yield-payback) — como dimensionar o kit que alimenta uma bateria
 - [Balkonkraftwerk: as regras alemãs do solar de varanda](/pt/balcony-solar/balkonkraftwerk-germany-rules) — registro e limites para sistemas sem armazenamento
 - [Melhor hardware para uma casa inteligente local](/pt/smart-home/best-hardware-for-local-smart-home) — Pi, mini PC, NAS ou servidor: a bateria como parte da sua infraestrutura doméstica local
@@ -1428,8 +1428,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — أجهزة شمسية محمولة حتى 1200 واط (بالإنجليزية)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — تقرير إخباري بتاريخ 26 سبتمبر 2026 (بالكورية): دعم 80%، 500 واط لكل أسرة
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — حُدّثت في 9 ديسمبر 2026 (باليابانية): خطوات الربط بالشبكة ومسار محطة الطاقة المحمولة
-- [بطاريات الشرفة الشمسية: هل يصبح التخزين معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين الألمانية وأسعار الدخول وأدلة المراجحة التعرفية لتوازنها مع إطار القرار هذا
-- [مقارنة بطاريات الشرفة الشمسية](/ar/balcony-solar/best-balcony-solar-batteries-2026) — الأسعار والمواصفات التي تذكرها الشركات لأربع عائلات من البطاريات
+- [بطاريات الشرفة الشمسية: هل يصبح التخزين معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard) — قواعد التخزين الألمانية وأسعار الدخول وأدلة المراجحة التعرفية لتوازنها مع إطار القرار هذا
+- [مقارنة بطاريات الشرفة الشمسية](/ar/balcony-solar/best-balcony-solar-batteries) — الأسعار والمواصفات التي تذكرها الشركات لأربع عائلات من البطاريات
 - [الطاقة الشمسية للشرفة: تحديد الحجم والإنتاج والاسترداد](/ar/balcony-solar/balcony-solar-sizing-yield-payback) — كيف تحدد حجم المجموعة التي تغذّي البطارية
 - [Balkonkraftwerk: قواعد ألمانيا للطاقة الشمسية للشرفة](/ar/balcony-solar/balkonkraftwerk-germany-rules) — التسجيل والحدود للأنظمة دون تخزين
 - [أفضل عتاد لمنزل ذكي محلي](/ar/smart-home/best-hardware-for-local-smart-home) — Pi مقابل حاسوب مصغّر وNAS وخادم: البطارية جزءًا من بنيتك المنزلية المحلية
@@ -1479,7 +1479,7 @@
 - pv magazine（2026年9月18日）は、ボーフム地方裁判所とオスナブリュック地方裁判所が、線路過負荷保護なしで960W超のモジュール出力を接続する特定のプラグイン蓄電機器の販売と、プラグアンドプレイとしての宣伝を業者に禁じたと報じています。原告のIndielux社はボーフムの決定は確定したと述べています。PromptQuorumは決定文を読んでおらず、この記事は原告の説明を伝えるものです。
 - 設置場所について、Verbraucherzentrale Niedersachsenは、ガレージ、家事室、屋根のあるバルコニーなど、保護され換気された場所を勧め、凍結や大きな温度変化がセルの劣化を早めうると述べています。ADACは、極端な暑さや寒さから守られ、雨・ひょう・雪が直接当たらなければ、バッテリーボックスは一年中屋外に置けるとしています。Ankerのページは、IEC 60730の認証を受けたバッテリー管理システムと防爆弁を記載していますが、PromptQuorumはこれらの主張を検証していません。
 - **ドイツでは、蓄電の登録に関する案内が資料によって異なります。** Bundesnetzagentur（2026年12月23日に読み取った）は、インバーター出力800VA、モジュール2,000Wの上限内のプラグイン機器はMarktstammdatenregisterへの登録のみで系統事業者への届出は不要としており、このページに蓄電への言及はありません。Verbraucherzentrale（2026年10月21日）は、蓄電は引き続き系統事業者へ届け出る必要があるとしています。ADAC（2026年12月2日）は、2024年5月以降は系統事業者への別途登録は不要だが、多くの事業者が交流側結合の蓄
-- Bundesrat（2026年12月18日）は改正EEGを通し、主に2027年1月1日に施行されると述べています。委員会文書（Bundestag Drucksache 21/9691）は、プラグインソーラー機器に、ある場合は同じインバーターの後ろで動く蓄電機器を含めると定義しています。PromptQuorumは公布された法律を読んでおらず、製品規格は引き続き蓄電を対象外としています。[バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027)も参照してください。
+- Bundesrat（2026年12月18日）は改正EEGを通し、主に2027年1月1日に施行されると述べています。委員会文書（Bundestag Drucksache 21/9691）は、プラグインソーラー機器に、ある場合は同じインバーターの後ろで動く蓄電機器を含めると定義しています。PromptQuorumは公布された法律を読んでおらず、製品規格は引き続き蓄電を対象外としています。[バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard)も参照してください。
 - 米国では、メイン州の法律（Title 35-A、§3475、2026年12月23日に読み取った）が、輸出容量1,200ワット以下で、UL 3700の掲載・認証を受けたか、National Electrical Codeに従って構成されたプラグイン太陽光およびプラグインバッテリーのシステムを対象としています。供給先1か所あたりインバーター合計420Wまでは顧客が自分で設置でき、それを超えて1,200Wまでは、免許を持つ電気工事士、専用の単一コンセント回路、30日以内の電力会社への通知が必要です。[メイン州でバルコニーソーラーは合法か？](/ja/prompt-bites/is-balcony-s
 - ユタ州の成立版HB 340（2025年5月7日施行）は、「portable solar generation device」を1,200ワット以下の移動可能な太陽光発電装置と定義しています。PromptQuorumが読んだ本文には、バッテリーや蓄電への言及はありませんでした。[ユタ州でバルコニーソーラーは合法か？](/ja/prompt-bites/is-balcony-solar-legal-utah)を参照してください。
 - **蓄電機器そのものへの補助金はまれです。** ADACは、州や自治体によっては設置場所とモジュール出力に応じてプラグインソーラーに50〜500ユーロを支給するが、バッテリー自体への補助金はまれで、購入前の申請が必要なプログラムもあるとしています。IBBは、ベルリンのSolarPLUSがプラグイン機器の蓄電を対象外とし、プラグインソーラーの新規申請を受け付けていないと述べています。米国では、IRS（2026年11月23日更新のページ）が、Residential Clean Energy Creditは2025年12月31日より後に使用開始した設備には使えないとしています。
@@ -1526,8 +1526,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 1,200Wまでの可搬型太陽光発電装置（英語）
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026年9月26日の報道（韓国語）：80%補助、1世帯500W
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 2026年12月9日更新：系統連系の手順とポータブル電源の経路
-- [バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — ドイツの蓄電規則、エントリー価格、料金差益の根拠。この判断の枠組みと併せて検討できます
-- [バルコニーソーラー用バッテリー比較](/ja/balcony-solar/best-balcony-solar-batteries-2026) — 4つのバッテリー系統についてメーカーが示す価格と仕様
+- [バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard) — ドイツの蓄電規則、エントリー価格、料金差益の根拠。この判断の枠組みと併せて検討できます
+- [バルコニーソーラー用バッテリー比較](/ja/balcony-solar/best-balcony-solar-batteries) — 4つのバッテリー系統についてメーカーが示す価格と仕様
 - [バルコニーソーラーの容量・発電量・回収](/ja/balcony-solar/balcony-solar-sizing-yield-payback) — バッテリーに電気を送るキットの容量の決め方
 - [Balkonkraftwerk：ドイツのバルコニーソーラー規則](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 蓄電なしのシステムの登録と上限
 - [ローカルスマートホームに最適なハードウェア](/ja/smart-home/best-hardware-for-local-smart-home) — Pi、ミニPC、NAS、サーバーの比較：ローカルな家庭インフラの一部としてのバッテリー
@@ -1574,7 +1574,7 @@
 - pv magazine（2026年9月18日）报道，波鸿和奥斯纳布吕克的地方法院禁止经销商销售某些接入超过960瓦组件功率却没有线路过载保护的插电式储能设备，也禁止将其宣传为即插即用。原告Indielux称波鸿的裁决已生效；PromptQuorum没有读过裁决文书，该报道转述的是原告的说法。
 - 关于放置，Verbraucherzentrale Niedersachsen建议选择受保护、通风的地方，如车库、杂物间或有顶的阳台，并称霜冻和大幅温差会加速电芯老化。ADAC称，电池箱如果避开极端高温和严寒、不直接淋到雨、冰雹或雪，可以全年放在室外。Anker的页面标注了通过IEC 60730认证的电池管理系统和防爆阀；这些说法PromptQuorum没有核实。
 - **在德国，不同来源对储能登记的指引不一致。** Bundesnetzagentur（读取于2026年12月23日）称，在800 VA逆变器功率和2000瓦组件的限值内，插电式设备只需登记到Marktstammdatenregister，不必通知电网运营商；该页面没有提到储能。Verbraucherzentrale（2026年10月21日）称，储能仍须向电网运营商报告。ADAC（2026年12月2日）称，自2024年5月起不再需要单独向电网运营商登记，但许多运营商会另行检查交流耦合的储能。
-- Bundesrat（2026年12月18日）让修订后的EEG通过，并称大部分于2027年1月1日生效。委员会文本（Bundestag Drucksache 21/9691）把插电式光伏设备定义为包括（如有）在同一逆变器后运行的储能单元。PromptQuorum没有读到已公布的法律文本，而产品标准仍把储能排除在外。参见[阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027)。
+- Bundesrat（2026年12月18日）让修订后的EEG通过，并称大部分于2027年1月1日生效。委员会文本（Bundestag Drucksache 21/9691）把插电式光伏设备定义为包括（如有）在同一逆变器后运行的储能单元。PromptQuorum没有读到已公布的法律文本，而产品标准仍把储能排除在外。参见[阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard)。
 - 在美国，缅因州法规（Title 35-A，§3475，读取于2026年12月23日）涵盖出口容量不超过1200瓦、列入或认证为UL 3700或按National Electrical Code配置的插电式光伏和插电式电池系统。每个服务地址合计不超过420瓦的逆变器功率可由用户自行安装；超过后至1200瓦，需要持证电工、专用的单插座回路，并在30天内通知供电公司。参见[缅因州的阳台光伏合法吗？](/zh/prompt-bites/is-balcony-solar-legal-maine)。
 - 犹他州已通过的HB 340（2025年5月7日生效）把“portable solar generation device”定义为不超过1200瓦的可移动光伏装置；PromptQuorum读到的文本中没有提到电池或储能。参见[犹他州的阳台光伏合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah)。
 - **针对储能设备本身的补贴很少见。** ADAC称，一些州和市镇按所在地和组件功率为插电式光伏提供50至500欧元，电池本身的补贴很少见，有些项目须在购买前申请。IBB称，柏林的SolarPLUS项目不包含插电式设备的储能，并且不再受理新的插电式光伏申请。在美国，IRS（页面更新于2026年11月23日）称，Residential Clean Energy Credit不适用于2025年12月31日之后投入使用的资产。
@@ -1615,8 +1615,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 不超过1200瓦的可移动光伏装置（英语）
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026年9月26日报道（韩语）：补贴80%，每户500瓦
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 更新于2026年12月9日（日语）：并网步骤与便携电源路径
-- [阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 德国储能规则、入门价格和电价套利证据，可与本页的决策框架一起权衡
-- [阳台光伏电池对比](/zh/balcony-solar/best-balcony-solar-batteries-2026) — 四个电池系列的厂商标称价格与规格
+- [阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard) — 德国储能规则、入门价格和电价套利证据，可与本页的决策框架一起权衡
+- [阳台光伏电池对比](/zh/balcony-solar/best-balcony-solar-batteries) — 四个电池系列的厂商标称价格与规格
 - [阳台光伏的容量、发电量与回本](/zh/balcony-solar/balcony-solar-sizing-yield-payback) — 如何确定给电池供电的套装容量
 - [Balkonkraftwerk：德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 无储能系统的登记与限值
 - [本地智能家居的最佳硬件](/zh/smart-home/best-hardware-for-local-smart-home) — Pi、迷你PC、NAS与服务器对比：电池作为本地家庭基础设施的一部分
@@ -1730,8 +1730,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositifs solaires portables jusqu'à 1 200 W (en anglais)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Article du 26 septembre 2026 (en coréen) : 80 % d'aide, 500 W par foyer
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Mis à jour le 9 décembre 2026 (en japonais) : étapes de raccordement au réseau et voie de la station d'énergie portable
-- [Batteries pour solaire de balcon : le stockage devient-il la norme ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles allemandes du stockage, prix d'entrée et indices d'arbitrage tarifaire à peser avec ce cadre de décision
-- [Batteries pour solaire de balcon comparées](/fr/balcony-solar/best-balcony-solar-batteries-2026) — prix et caractéristiques annoncés par les fabricants pour quatre familles de batteries
+- [Batteries pour solaire de balcon : le stockage devient-il la norme ?](/fr/balcony-solar/balcony-solar-battery-storage-standard) — règles allemandes du stockage, prix d'entrée et indices d'arbitrage tarifaire à peser avec ce cadre de décision
+- [Batteries pour solaire de balcon comparées](/fr/balcony-solar/best-balcony-solar-batteries) — prix et caractéristiques annoncés par les fabricants pour quatre familles de batteries
 - [Solaire de balcon : dimensionnement, production et rentabilité](/fr/balcony-solar/balcony-solar-sizing-yield-payback) — comment dimensionner le kit qui alimente une batterie
 - [Balkonkraftwerk : les règles allemandes du solaire de balcon](/fr/balcony-solar/balkonkraftwerk-germany-rules) — déclaration et limites pour les systèmes sans stockage
 - [Meilleur matériel pour une maison connectée locale](/fr/smart-home/best-hardware-for-local-smart-home) — Pi, mini-PC, NAS ou serveur : la batterie dans votre infrastructure domestique locale
@@ -1826,8 +1826,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 1,200W 이하 이동형 태양광 장치(영어)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026년 9월 26일 보도(한국어): 80% 지원, 가구당 500W
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 2026년 12월 9일 갱신(일본어): 계통 연계 절차와 휴대용 전원 장치 경로
-- [발코니 태양광 배터리: 저장 장치가 표준이 될까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 이 판단 틀과 함께 따져 볼 독일 저장 장치 규칙, 입문 가격, 요금 차익 근거
-- [발코니 태양광 배터리 비교](/ko/balcony-solar/best-balcony-solar-batteries-2026) — 배터리 네 계열에 대해 제조사가 밝힌 가격과 사양
+- [발코니 태양광 배터리: 저장 장치가 표준이 될까?](/ko/balcony-solar/balcony-solar-battery-storage-standard) — 이 판단 틀과 함께 따져 볼 독일 저장 장치 규칙, 입문 가격, 요금 차익 근거
+- [발코니 태양광 배터리 비교](/ko/balcony-solar/best-balcony-solar-batteries) — 배터리 네 계열에 대해 제조사가 밝힌 가격과 사양
 - [발코니 태양광의 용량, 발전량, 투자 회수](/ko/balcony-solar/balcony-solar-sizing-yield-payback) — 배터리에 전기를 보내는 키트의 용량을 정하는 방법
 - [Balkonkraftwerk: 독일의 발코니 태양광 규칙](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 저장 장치 없는 시스템의 등록과 한도
 - [로컬 스마트홈에 가장 좋은 하드웨어](/ko/smart-home/best-hardware-for-local-smart-home) — Pi, 미니 PC, NAS, 서버 비교: 로컬 가정 인프라의 일부로서의 배터리
@@ -1943,8 +1943,8 @@
 - [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Portable solar generation devices bis 1.200 W (Englisch)
 - [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Zeitungsbericht vom 26. September 2026 (Koreanisch): 80 % Förderung, 500 W je Haushalt
 - [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Aktualisiert am 9. Dezember 2026 (Japanisch): Netzanschluss-Schritte und Weg über Powerstation
-- [Balkonsolar-Speicher: Werden Speicher zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — deutsche Speicherregeln, Einstiegspreise und Belege zur Tarifarbitrage, die Sie neben diesem Entscheidungsrahmen abwägen sollten
-- [Balkonsolar-Speicher im Vergleich](/de/balcony-solar/best-balcony-solar-batteries-2026) — herstellerseitige Preise und Daten für vier Speicherfamilien
+- [Balkonsolar-Speicher: Werden Speicher zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard) — deutsche Speicherregeln, Einstiegspreise und Belege zur Tarifarbitrage, die Sie neben diesem Entscheidungsrahmen abwägen sollten
+- [Balkonsolar-Speicher im Vergleich](/de/balcony-solar/best-balcony-solar-batteries) — herstellerseitige Preise und Daten für vier Speicherfamilien
 - [Balkonsolar: Dimensionierung, Ertrag und Amortisation](/de/balcony-solar/balcony-solar-sizing-yield-payback) — wie Sie das Set dimensionieren, das einen Speicher speist
 - [Balkonkraftwerk: Die deutschen Regeln für Balkonsolar](/de/balcony-solar/balkonkraftwerk-germany-rules) — Anmeldung und Grenzwerte für Systeme ohne Speicher
 - [Beste Hardware für ein lokales Smart Home](/de/smart-home/best-hardware-for-local-smart-home) — Pi vs. Mini-PC vs. NAS vs. Server: der Speicher als Teil Ihrer lokalen Haus-Infrastruktur

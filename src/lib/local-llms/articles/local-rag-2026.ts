@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Best Local RAG Tools](/local-llms/best-local-rag-tools) — Vector databases and frameworks.',
           '[Local RAG on Your PDFs, Step by Step](/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Build it step by step.',
-          '[Best Embedding Models for Local RAG](/power-local-llm/best-embedding-models-local-rag-2026) — Compare models for retrieval.',
+          '[Best Embedding Models for Local RAG](/power-local-llm/best-embedding-models-local-rag) — Compare models for retrieval.',
           '[Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) — Expose RAG as an API.',
           '[Fine-Tuning Local LLMs with LoRA](/local-llms/fine-tuning-local-llms-lora) — Combine fine-tuning with RAG.',
           '[Prompt Engineering Guide](/prompt-engineering) — Improve your prompts for RAG.',
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Mejores herramientas de RAG local](/es/local-llms/best-local-rag-tools) — Bases vectoriales y frameworks.',
           '[RAG local con tus PDF, paso a paso](/es/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Móntalo paso a paso.',
-          '[Mejores modelos de embedding para RAG local](/es/power-local-llm/best-embedding-models-local-rag-2026) — Compara modelos para la recuperación.',
+          '[Mejores modelos de embedding para RAG local](/es/power-local-llm/best-embedding-models-local-rag) — Compara modelos para la recuperación.',
           '[API compatible con OpenAI para LLM locales](/es/local-llms/local-llm-openai-compatible-api) — Publica tu RAG como API.',
           '[Fine-tuning de LLM locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora) — Combina fine-tuning y RAG.',
           '[Guía de prompt engineering](/es/prompt-engineering) — Mejora tus prompts para RAG.',
@@ -810,7 +810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[أفضل أدوات RAG المحلي](/ar/local-llms/best-local-rag-tools) — قواعد متجهية وأطر عمل.',
           '[RAG محلي على ملفات PDF خطوة بخطوة](/ar/power-local-llm/local-rag-on-your-pdfs-step-by-step) — ابنِه خطوة بخطوة.',
-          '[أفضل نماذج embedding لـ RAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag-2026) — قارن نماذج الاسترجاع.',
+          '[أفضل نماذج embedding لـ RAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag) — قارن نماذج الاسترجاع.',
           '[واجهة متوافقة مع OpenAI للنماذج المحلية](/ar/local-llms/local-llm-openai-compatible-api) — اعرض RAG كواجهة API.',
           '[ضبط نماذج LLM المحلية بـ LoRA](/ar/local-llms/fine-tuning-local-llms-lora) — ادمج fine-tuning مع RAG.',
           '[دليل هندسة المطالبات](/ar/prompt-engineering) — حسّن مطالباتك لـ RAG.',
@@ -1085,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Melhores ferramentas de RAG local](/pt/local-llms/best-local-rag-tools) — Bancos vetoriais e frameworks.',
           '[RAG local nos seus PDFs, passo a passo](/pt/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Monte passo a passo.',
-          '[Melhores modelos de embedding para RAG local](/pt/power-local-llm/best-embedding-models-local-rag-2026) — Compare modelos para recuperação.',
+          '[Melhores modelos de embedding para RAG local](/pt/power-local-llm/best-embedding-models-local-rag) — Compare modelos para recuperação.',
           '[API compatível com OpenAI para LLMs locais](/pt/local-llms/local-llm-openai-compatible-api) — Exponha seu RAG como API.',
           '[Fine-tuning de LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) — Combine fine-tuning e RAG.',
           '[Guia de prompt engineering](/pt/prompt-engineering) — Melhore seus prompts para RAG.',
@@ -1360,7 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools) — Vektordatenbanken und Frameworks.',
           '[Lokales RAG auf Ihren PDFs, Schritt für Schritt](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Schritt für Schritt aufbauen.',
-          '[Beste Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag-2026) — Modelle für den Abruf vergleichen.',
+          '[Beste Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag) — Modelle für den Abruf vergleichen.',
           '[OpenAI-kompatible API für lokale LLMs](/de/local-llms/local-llm-openai-compatible-api) — RAG als API bereitstellen.',
           '[Lokale LLMs mit LoRA feintunen](/de/local-llms/fine-tuning-local-llms-lora) — Fine-Tuning mit RAG kombinieren.',
           '[Leitfaden Prompt Engineering](/de/prompt-engineering) — Prompts für RAG verbessern.',
@@ -1635,7 +1635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Meilleurs outils de RAG local](/fr/local-llms/best-local-rag-tools) — Bases vectorielles et frameworks.',
           '[RAG local sur vos PDF, pas à pas](/fr/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Construisez-le pas à pas.',
-          '[Meilleurs modèles d\'embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag-2026) — Comparez les modèles de recherche.',
+          '[Meilleurs modèles d\'embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag) — Comparez les modèles de recherche.',
           '[API compatible OpenAI pour LLM locaux](/fr/local-llms/local-llm-openai-compatible-api) — Exposez votre RAG en API.',
           '[Fine-tuning de LLM locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora) — Combinez fine-tuning et RAG.',
           '[Guide de prompt engineering](/fr/prompt-engineering) — Améliorez vos prompts pour le RAG.',
@@ -1910,7 +1910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[ローカルRAGのおすすめツール](/ja/local-llms/best-local-rag-tools) — ベクターDBとフレームワーク。',
           '[PDFで作るローカルRAG手順](/ja/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 手順に沿って構築する。',
-          '[ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026) — 検索用モデルを比較する。',
+          '[ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag) — 検索用モデルを比較する。',
           '[ローカルLLMのOpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) — RAGをAPIとして公開する。',
           '[LoRAによるローカルLLMのfine-tuning](/ja/local-llms/fine-tuning-local-llms-lora) — fine-tuningとRAGを組み合わせる。',
           '[プロンプトエンジニアリングガイド](/ja/prompt-engineering) — RAG向けのプロンプトを改善する。',
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[最佳本地RAG工具](/zh/local-llms/best-local-rag-tools) — 向量数据库与框架。',
           '[用PDF分步搭建本地RAG](/zh/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 按步骤动手搭建。',
-          '[本地RAG嵌入模型推荐](/zh/power-local-llm/best-embedding-models-local-rag-2026) — 比较用于检索的模型。',
+          '[本地RAG嵌入模型推荐](/zh/power-local-llm/best-embedding-models-local-rag) — 比较用于检索的模型。',
           '[本地LLM的OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) — 把RAG作为API提供。',
           '[用LoRA微调本地LLM](/zh/local-llms/fine-tuning-local-llms-lora) — 结合fine-tuning与RAG。',
           '[提示工程指南](/zh/prompt-engineering) — 改进用于RAG的提示词。',
@@ -2460,7 +2460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[최고의 로컬 RAG 도구](/ko/local-llms/best-local-rag-tools) — 벡터 데이터베이스와 프레임워크.',
           '[PDF로 단계별 로컬 RAG 구축](/ko/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 단계별로 구축하기.',
-          '[로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026) — 검색용 모델 비교.',
+          '[로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag) — 검색용 모델 비교.',
           '[로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) — RAG를 API로 제공하기.',
           '[LoRA로 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora) — fine-tuning과 RAG 결합.',
           '[프롬프트 엔지니어링 가이드](/ko/prompt-engineering) — RAG용 프롬프트 개선.',

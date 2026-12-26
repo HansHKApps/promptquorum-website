@@ -40,7 +40,7 @@
 - By the sizes read on 23 December 2026, the separate-model stack adds up to about 16 GB: Whisper large (3.9 GB) + Gemma 4 E4B (6.6 GB) + Qwen3 8B (5.2 GB); Piper TTS runs on the CPU.
 - You can cut the summed size to about 10 GB by using Qwen3-VL 8B (6.2 GB) as both the vision model and the text model — it handles photos and conversation in one model, while Whisper still does voice and Piper still does speech output.
 - Use Qwen3-VL 8B instead of separate Gemma 4 E4B + Qwen3 8B to cut the summed size to about 10 GB. Qwen3-VL handles both image description and text reasoning in one model, eliminating the need for a separate VLM.
-- Alternative VLM: [Qwen3-VL 8B](/power-local-llm/local-vision-models-llava-ollama-2026) (6.2 GB download on Ollama) — Qwen\'s model card lists OCR for 32 languages; compare it with Gemma 4 E4B on your own documents. Worth testing if you process Chinese, Japanese, or Korean documents.
+- Alternative VLM: [Qwen3-VL 8B](/power-local-llm/local-vision-models-llava-ollama) (6.2 GB download on Ollama) — Qwen\'s model card lists OCR for 32 languages; compare it with Gemma 4 E4B on your own documents. Worth testing if you process Chinese, Japanese, or Korean documents.
 - Five hardware configurations, ordered by capability and memory. The "Can Run" column applies the model sizes read on 23 December 2026 (see Quick Facts); PromptQuorum did not test these configurations.
 - Whisper small + Qwen3-VL 8B as one model (about 7 GB by listed sizes)
 - Whisper large + Qwen3-VL 8B (about 10 GB); separate Gemma 4 E4B + Qwen3 8B (about 16 GB) only by swapping models in and out
@@ -151,7 +151,7 @@
 - Die summierte Größe sinkt auf etwa 10 GB, wenn Sie Qwen3-VL 8B (6,2 GB) als Vision- und Textmodell zugleich nutzen — es verarbeitet Fotos und Unterhaltung in einem Modell, während Whisper weiter die Sprache und Piper die Sprachausgabe übernimmt.
 - Gesamt (getrennte Modelle)
 - Nutzen Sie Qwen3-VL 8B statt getrenntem Gemma 4 E4B + Qwen3 8B, um die summierte Größe auf etwa 10 GB zu senken. Qwen3-VL übernimmt Bildbeschreibung und Textreasoning in einem Modell, ein separates VLM entfällt.
-- Alternatives VLM: [Qwen3-VL 8B](/de/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB Download bei Ollama) — laut Modellkarte von Qwen mit OCR für 32 Sprachen; vergleichen Sie es mit Gemma 4 E4B an Ihren eigenen Dokumenten. Einen Versuch wert bei chinesischen, japanischen oder koreanisc
+- Alternatives VLM: [Qwen3-VL 8B](/de/power-local-llm/local-vision-models-llava-ollama) (6,2 GB Download bei Ollama) — laut Modellkarte von Qwen mit OCR für 32 Sprachen; vergleichen Sie es mit Gemma 4 E4B an Ihren eigenen Dokumenten. Einen Versuch wert bei chinesischen, japanischen oder koreanisc
 - Fünf Hardware-Konfigurationen, nach Leistungsfähigkeit und Speicher geordnet. Die Spalte „Kann ausführen“ wendet die am 23. Dezember 2026 gelesenen Modellgrößen an (siehe Kurzfakten); PromptQuorum hat diese Konfigurationen nicht getestet.
 - Whisper small + Qwen3-VL 8B als ein Modell (etwa 7 GB nach angegebenen Größen)
 - Whisper large + Qwen3-VL 8B (etwa 10 GB); getrennte Modelle Gemma 4 E4B + Qwen3 8B (etwa 16 GB) nur durch Ein- und Auslagern
@@ -299,7 +299,7 @@
 - D\'après les tailles lues le 23 décembre 2026, la pile à modèles séparés s\'additionne à environ 16 Go : Whisper large (3,9 Go) + Gemma 4 E4B (6,6 Go) + Qwen3 8B (5,2 Go) ; Piper TTS tourne sur le CPU.
 - Vous pouvez ramener la taille additionnée à environ 10 Go en utilisant Qwen3-VL 8B (6,2 Go) comme modèle de vision et de texte à la fois — il gère photos et conversation dans un seul modèle, tandis que Whisper traite toujours la voix et Piper la sortie vocale.
 - Utilisez Qwen3-VL 8B à la place de Gemma 4 E4B + Qwen3 8B séparés pour ramener la taille additionnée à environ 10 Go. Qwen3-VL gère la description d\'images et le raisonnement textuel dans un seul modèle, sans VLM distinct.
-- VLM alternatif : [Qwen3-VL 8B](/fr/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 Go à télécharger sur Ollama) — la fiche de Qwen indique l\'OCR pour 32 langues ; comparez-le à Gemma 4 E4B sur vos propres documents. À essayer si vous traitez des documents en chinois, japonais ou coréen.
+- VLM alternatif : [Qwen3-VL 8B](/fr/power-local-llm/local-vision-models-llava-ollama) (6,2 Go à télécharger sur Ollama) — la fiche de Qwen indique l\'OCR pour 32 langues ; comparez-le à Gemma 4 E4B sur vos propres documents. À essayer si vous traitez des documents en chinois, japonais ou coréen.
 - Cinq configurations matérielles, classées par capacité et mémoire. La colonne « Peut exécuter » applique les tailles de modèles lues le 23 décembre 2026 (voir Faits rapides) ; PromptQuorum n\'a pas testé ces configurations.
 - Whisper small + Qwen3-VL 8B en un seul modèle (environ 7 Go d\'après les tailles indiquées)
 - Whisper large + Qwen3-VL 8B (environ 10 Go) ; Gemma 4 E4B + Qwen3 8B séparés (environ 16 Go) seulement en échangeant les modèles
@@ -445,7 +445,7 @@
 - 2026年12月23日に読み取ったサイズでは、別々のモデルを使うスタックの合計は約16 GBです。Whisper large（3.9 GB）＋Gemma 4 E4B（6.6 GB）＋Qwen3 8B（5.2 GB）で、Piper TTSはCPUで動きます。
 - Qwen3-VL 8B（6.2 GB）をビジョンモデルとテキストモデルの両方に使えば、合計は約10 GBに下がります。写真と会話を1つのモデルで処理し、音声はWhisper、音声出力はPiperが引き続き担当します。
 - Gemma 4 E4BとQwen3 8Bを別々に使う代わりにQwen3-VL 8Bを使うと、サイズの合計を約10 GBに抑えられます。Qwen3-VLは画像の説明とテキスト推論を1つのモデルで担当するため、別のVLMは不要です。
-- 代替のVLM：[Qwen3-VL 8B](/ja/power-local-llm/local-vision-models-llava-ollama-2026)（Ollamaで6.2 GBのダウンロード）。Qwenのモデルカードには32言語のOCRが記載されています。自分のドキュメントでGemma 4 E4Bと比べてください。中国語、日本語、韓国語のドキュメントを扱うなら試す価値があります。
+- 代替のVLM：[Qwen3-VL 8B](/ja/power-local-llm/local-vision-models-llava-ollama)（Ollamaで6.2 GBのダウンロード）。Qwenのモデルカードには32言語のOCRが記載されています。自分のドキュメントでGemma 4 E4Bと比べてください。中国語、日本語、韓国語のドキュメントを扱うなら試す価値があります。
 - 能力とメモリの順に並べた5つのハードウェア構成です。「実行可能」の列は、2026年12月23日に読み取ったモデルサイズ（クイックファクト参照）を当てはめたものです。PromptQuorumはこれらの構成をテストしていません。
 - Whisper small＋Qwen3-VL 8Bを1モデルで（記載サイズで約7 GB）
 - Whisper large＋Qwen3-VL 8B（約10 GB）。Gemma 4 E4B＋Qwen3 8Bを分ける構成（約16 GB）はモデルの入れ替えが前提
@@ -589,7 +589,7 @@
 - 按2026年12月23日读取的大小，分开模型的堆栈合计约 16 GB：Whisper large（3.9 GB）+ Gemma 4 E4B（6.6 GB）+ Qwen3 8B（5.2 GB）；Piper TTS 在 CPU 上运行。
 - 如果用 Qwen3-VL 8B（6.2 GB）同时作为视觉模型和文本模型，合计可降到约 10 GB：它在一个模型里处理照片和对话，语音仍由 Whisper 负责，语音输出仍由 Piper 负责。
 - 用 Qwen3-VL 8B 代替分开的 Gemma 4 E4B + Qwen3 8B，可把大小之和降到约 10 GB。Qwen3-VL 在一个模型里完成图像描述和文本推理，不再需要单独的视觉语言模型。
-- 替代的视觉语言模型：[Qwen3-VL 8B](/zh/power-local-llm/local-vision-models-llava-ollama-2026)（Ollama 下载 6.2 GB）。Qwen 的模型卡列出 32 种语言的 OCR；请用自己的文档与 Gemma 4 E4B 对比。如果要处理中文、日文或韩文文档，值得一试。
+- 替代的视觉语言模型：[Qwen3-VL 8B](/zh/power-local-llm/local-vision-models-llava-ollama)（Ollama 下载 6.2 GB）。Qwen 的模型卡列出 32 种语言的 OCR；请用自己的文档与 Gemma 4 E4B 对比。如果要处理中文、日文或韩文文档，值得一试。
 - 五种硬件配置，按能力和内存排序。“可运行”一列套用了2026年12月23日读取的模型大小（见快速概览）；PromptQuorum 未测试这些配置。
 - Whisper small + Qwen3-VL 8B 作为一个模型（按列出的大小约 7 GB）
 - Whisper large + Qwen3-VL 8B（约 10 GB）；分开的 Gemma 4 E4B + Qwen3 8B（约 16 GB）只能靠换入换出模型
@@ -750,7 +750,7 @@
 - Imagen → descripción en texto
 - Texto → respuesta en texto
 - Usa Qwen3-VL 8B en lugar de Gemma 4 E4B + Qwen3 8B por separado para reducir la suma de tamaños a unos 10 GB. Qwen3-VL gestiona la descripción de imágenes y el razonamiento con texto en un solo modelo, sin necesidad de un VLM aparte.
-- VLM alternativo: [Qwen3-VL 8B](/es/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB de descarga en Ollama). La ficha de Qwen indica OCR para 32 idiomas; compáralo con Gemma 4 E4B en tus propios documentos. Vale la pena probarlo si procesas documentos en chino, japonés o coreano.
+- VLM alternativo: [Qwen3-VL 8B](/es/power-local-llm/local-vision-models-llava-ollama) (6,2 GB de descarga en Ollama). La ficha de Qwen indica OCR para 32 idiomas; compáralo con Gemma 4 E4B en tus propios documentos. Vale la pena probarlo si procesas documentos en chino, japonés o coreano.
 - Cinco configuraciones de hardware, ordenadas por capacidad y memoria. La columna «Puede ejecutar» aplica los tamaños de modelos leídos el 23 de diciembre de 2026 (véase Datos rápidos); PromptQuorum no probó estas configuraciones.
 - Whisper small + Qwen3-VL 8B como un solo modelo (unos 7 GB según los tamaños indicados)
 - Whisper large + Qwen3-VL 8B (unos 10 GB); Gemma 4 E4B + Qwen3 8B por separado (unos 16 GB) solo intercambiando modelos
@@ -905,7 +905,7 @@
 - Imagem → descrição em texto
 - Texto → resposta em texto
 - Use o Qwen3-VL 8B no lugar de Gemma 4 E4B + Qwen3 8B separados para reduzir a soma dos tamanhos para cerca de 10 GB. O Qwen3-VL cuida da descrição de imagens e do raciocínio com texto em um só modelo, sem precisar de um VLM à parte.
-- VLM alternativo: [Qwen3-VL 8B](/pt/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB de download no Ollama). O model card da Qwen indica OCR para 32 idiomas; compare-o com o Gemma 4 E4B nos seus próprios documentos. Vale testar se você processa documentos em chinês, japonês ou coreano.
+- VLM alternativo: [Qwen3-VL 8B](/pt/power-local-llm/local-vision-models-llava-ollama) (6,2 GB de download no Ollama). O model card da Qwen indica OCR para 32 idiomas; compare-o com o Gemma 4 E4B nos seus próprios documentos. Vale testar se você processa documentos em chinês, japonês ou coreano.
 - Cinco configurações de hardware, ordenadas por capacidade e memória. A coluna "Pode executar" aplica os tamanhos de modelos lidos em 23 de dezembro de 2026 (veja Fatos rápidos); a PromptQuorum não testou estas configurações.
 - Whisper small + Qwen3-VL 8B como um só modelo (cerca de 7 GB pelos tamanhos listados)
 - Whisper large + Qwen3-VL 8B (cerca de 10 GB); Gemma 4 E4B + Qwen3 8B separados (cerca de 16 GB) só trocando modelos
@@ -1047,7 +1047,7 @@
 - بحسب الأحجام التي قُرئت في 23 ديسمبر 2026، يبلغ مجموع مجموعة النماذج المنفصلة نحو 16 غيغابايت: Whisper large (3.9 غيغابايت) + Gemma 4 E4B (6.6 غيغابايت) + Qwen3 8B (5.2 غيغابايت)؛ ويعمل Piper TTS على وحدة المعالجة المركزية.
 - يمكنك خفض المجموع إلى نحو 10 غيغابايت باستخدام Qwen3-VL 8B (6.2 غيغابايت) نموذجَ رؤية ونموذجًا نصيًا معًا؛ فهو يعالج الصور والمحادثة في نموذج واحد، بينما يواصل Whisper الصوت ويواصل Piper إخراج الكلام.
 - استخدم Qwen3-VL 8B بدلًا من Gemma 4 E4B وQwen3 8B المنفصلين لخفض مجموع الأحجام إلى نحو 10 غيغابايت. يتولى Qwen3-VL وصف الصور والاستدلال النصي في نموذج واحد، فلا حاجة إلى نموذج رؤية منفصل.
-- نموذج رؤية بديل: [Qwen3-VL 8B](/ar/power-local-llm/local-vision-models-llava-ollama-2026) (تنزيل 6.2 غيغابايت على Ollama). تذكر بطاقة نموذج Qwen دعم OCR لـ 32 لغة؛ قارنه بـ Gemma 4 E4B على مستنداتك. يستحق التجربة إن عالجت مستندات صينية أو يابانية أو كورية.
+- نموذج رؤية بديل: [Qwen3-VL 8B](/ar/power-local-llm/local-vision-models-llava-ollama) (تنزيل 6.2 غيغابايت على Ollama). تذكر بطاقة نموذج Qwen دعم OCR لـ 32 لغة؛ قارنه بـ Gemma 4 E4B على مستنداتك. يستحق التجربة إن عالجت مستندات صينية أو يابانية أو كورية.
 - خمسة إعدادات للأجهزة مرتبة بحسب القدرة والذاكرة. يطبّق عمود "ما يمكن تشغيله" أحجام النماذج التي قُرئت في 23 ديسمبر 2026 (انظر حقائق سريعة)؛ ولم تختبر PromptQuorum هذه الإعدادات.
 - Whisper small + Qwen3-VL 8B كنموذج واحد (نحو 7 غيغابايت بحسب الأحجام المذكورة)
 - Whisper large + Qwen3-VL 8B (نحو 10 غيغابايت)؛ أما Gemma 4 E4B وQwen3 8B المنفصلان (نحو 16 غيغابايت) فبتبديل النماذج فقط
@@ -1189,7 +1189,7 @@
 - 2026년 12월 23일에 읽은 크기로 보면 모델을 나눈 스택의 합은 약 16 GB입니다. Whisper large(3.9 GB) + Gemma 4 E4B(6.6 GB) + Qwen3 8B(5.2 GB)이며, Piper TTS는 CPU에서 실행됩니다.
 - Qwen3-VL 8B(6.2 GB)를 비전 모델과 텍스트 모델로 함께 쓰면 합을 약 10 GB로 줄일 수 있습니다. 사진과 대화를 한 모델에서 처리하고, 음성은 계속 Whisper가, 음성 출력은 Piper가 맡습니다.
 - Gemma 4 E4B와 Qwen3 8B를 따로 쓰는 대신 Qwen3-VL 8B를 쓰면 크기의 합을 약 10 GB로 줄일 수 있습니다. Qwen3-VL은 이미지 설명과 텍스트 추론을 한 모델에서 처리하므로 별도의 VLM이 필요 없습니다.
-- 대체 VLM: [Qwen3-VL 8B](/ko/power-local-llm/local-vision-models-llava-ollama-2026)(Ollama 다운로드 6.2 GB). Qwen의 모델 카드에는 32개 언어 OCR이 적혀 있으니, 직접 가진 문서로 Gemma 4 E4B와 비교해 보십시오. 중국어, 일본어, 한국어 문서를 다룬다면 시험해 볼 만합니다.
+- 대체 VLM: [Qwen3-VL 8B](/ko/power-local-llm/local-vision-models-llava-ollama)(Ollama 다운로드 6.2 GB). Qwen의 모델 카드에는 32개 언어 OCR이 적혀 있으니, 직접 가진 문서로 Gemma 4 E4B와 비교해 보십시오. 중국어, 일본어, 한국어 문서를 다룬다면 시험해 볼 만합니다.
 - 능력과 메모리 순으로 정렬한 다섯 가지 하드웨어 구성입니다. "실행 가능" 열에는 2026년 12월 23일에 읽은 모델 크기(빠른 사실 참조)를 적용했으며, PromptQuorum은 이 구성들을 시험하지 않았습니다.
 - Whisper small + Qwen3-VL 8B를 한 모델로(표시된 크기로 약 7 GB)
 - Whisper large + Qwen3-VL 8B(약 10 GB). Gemma 4 E4B + Qwen3 8B를 나누는 구성(약 16 GB)은 모델을 교체할 때만
@@ -1330,7 +1330,7 @@
 - By the sizes read on 23 December 2026, the separate-model stack adds up to about 16 GB: Whisper large (3.9 GB) + Gemma 4 E4B (6.6 GB) + Qwen3 8B (5.2 GB); Piper TTS runs on the CPU.
 - You can cut the summed size to about 10 GB by using Qwen3-VL 8B (6.2 GB) as both the vision model and the text model — it handles photos and conversation in one model, while Whisper still does voice and Piper still does speech output.
 - Use Qwen3-VL 8B instead of separate Gemma 4 E4B + Qwen3 8B to cut the summed size to about 10 GB. Qwen3-VL handles both image description and text reasoning in one model, eliminating the need for a separate VLM.
-- Alternative VLM: [Qwen3-VL 8B](/power-local-llm/local-vision-models-llava-ollama-2026) (6.2 GB download on Ollama) — Qwen\'s model card lists OCR for 32 languages; compare it with Gemma 4 E4B on your own documents. Worth testing if you process Chinese, Japanese, or Korean documents.
+- Alternative VLM: [Qwen3-VL 8B](/power-local-llm/local-vision-models-llava-ollama) (6.2 GB download on Ollama) — Qwen\'s model card lists OCR for 32 languages; compare it with Gemma 4 E4B on your own documents. Worth testing if you process Chinese, Japanese, or Korean documents.
 - Five hardware configurations, ordered by capability and memory. The "Can Run" column applies the model sizes read on 23 December 2026 (see Quick Facts); PromptQuorum did not test these configurations.
 - Whisper small + Qwen3-VL 8B as one model (about 7 GB by listed sizes)
 - Whisper large + Qwen3-VL 8B (about 10 GB); separate Gemma 4 E4B + Qwen3 8B (about 16 GB) only by swapping models in and out
@@ -1441,7 +1441,7 @@
 - Die summierte Größe sinkt auf etwa 10 GB, wenn Sie Qwen3-VL 8B (6,2 GB) als Vision- und Textmodell zugleich nutzen — es verarbeitet Fotos und Unterhaltung in einem Modell, während Whisper weiter die Sprache und Piper die Sprachausgabe übernimmt.
 - Gesamt (getrennte Modelle)
 - Nutzen Sie Qwen3-VL 8B statt getrenntem Gemma 4 E4B + Qwen3 8B, um die summierte Größe auf etwa 10 GB zu senken. Qwen3-VL übernimmt Bildbeschreibung und Textreasoning in einem Modell, ein separates VLM entfällt.
-- Alternatives VLM: [Qwen3-VL 8B](/de/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB Download bei Ollama) — laut Modellkarte von Qwen mit OCR für 32 Sprachen; vergleichen Sie es mit Gemma 4 E4B an Ihren eigenen Dokumenten. Einen Versuch wert bei chinesischen, japanischen oder koreanisc
+- Alternatives VLM: [Qwen3-VL 8B](/de/power-local-llm/local-vision-models-llava-ollama) (6,2 GB Download bei Ollama) — laut Modellkarte von Qwen mit OCR für 32 Sprachen; vergleichen Sie es mit Gemma 4 E4B an Ihren eigenen Dokumenten. Einen Versuch wert bei chinesischen, japanischen oder koreanisc
 - Fünf Hardware-Konfigurationen, nach Leistungsfähigkeit und Speicher geordnet. Die Spalte „Kann ausführen“ wendet die am 23. Dezember 2026 gelesenen Modellgrößen an (siehe Kurzfakten); PromptQuorum hat diese Konfigurationen nicht getestet.
 - Whisper small + Qwen3-VL 8B als ein Modell (etwa 7 GB nach angegebenen Größen)
 - Whisper large + Qwen3-VL 8B (etwa 10 GB); getrennte Modelle Gemma 4 E4B + Qwen3 8B (etwa 16 GB) nur durch Ein- und Auslagern
@@ -1589,7 +1589,7 @@
 - D\'après les tailles lues le 23 décembre 2026, la pile à modèles séparés s\'additionne à environ 16 Go : Whisper large (3,9 Go) + Gemma 4 E4B (6,6 Go) + Qwen3 8B (5,2 Go) ; Piper TTS tourne sur le CPU.
 - Vous pouvez ramener la taille additionnée à environ 10 Go en utilisant Qwen3-VL 8B (6,2 Go) comme modèle de vision et de texte à la fois — il gère photos et conversation dans un seul modèle, tandis que Whisper traite toujours la voix et Piper la sortie vocale.
 - Utilisez Qwen3-VL 8B à la place de Gemma 4 E4B + Qwen3 8B séparés pour ramener la taille additionnée à environ 10 Go. Qwen3-VL gère la description d\'images et le raisonnement textuel dans un seul modèle, sans VLM distinct.
-- VLM alternatif : [Qwen3-VL 8B](/fr/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 Go à télécharger sur Ollama) — la fiche de Qwen indique l\'OCR pour 32 langues ; comparez-le à Gemma 4 E4B sur vos propres documents. À essayer si vous traitez des documents en chinois, japonais ou coréen.
+- VLM alternatif : [Qwen3-VL 8B](/fr/power-local-llm/local-vision-models-llava-ollama) (6,2 Go à télécharger sur Ollama) — la fiche de Qwen indique l\'OCR pour 32 langues ; comparez-le à Gemma 4 E4B sur vos propres documents. À essayer si vous traitez des documents en chinois, japonais ou coréen.
 - Cinq configurations matérielles, classées par capacité et mémoire. La colonne « Peut exécuter » applique les tailles de modèles lues le 23 décembre 2026 (voir Faits rapides) ; PromptQuorum n\'a pas testé ces configurations.
 - Whisper small + Qwen3-VL 8B en un seul modèle (environ 7 Go d\'après les tailles indiquées)
 - Whisper large + Qwen3-VL 8B (environ 10 Go) ; Gemma 4 E4B + Qwen3 8B séparés (environ 16 Go) seulement en échangeant les modèles
@@ -1735,7 +1735,7 @@
 - 2026年12月23日に読み取ったサイズでは、別々のモデルを使うスタックの合計は約16 GBです。Whisper large（3.9 GB）＋Gemma 4 E4B（6.6 GB）＋Qwen3 8B（5.2 GB）で、Piper TTSはCPUで動きます。
 - Qwen3-VL 8B（6.2 GB）をビジョンモデルとテキストモデルの両方に使えば、合計は約10 GBに下がります。写真と会話を1つのモデルで処理し、音声はWhisper、音声出力はPiperが引き続き担当します。
 - Gemma 4 E4BとQwen3 8Bを別々に使う代わりにQwen3-VL 8Bを使うと、サイズの合計を約10 GBに抑えられます。Qwen3-VLは画像の説明とテキスト推論を1つのモデルで担当するため、別のVLMは不要です。
-- 代替のVLM：[Qwen3-VL 8B](/ja/power-local-llm/local-vision-models-llava-ollama-2026)（Ollamaで6.2 GBのダウンロード）。Qwenのモデルカードには32言語のOCRが記載されています。自分のドキュメントでGemma 4 E4Bと比べてください。中国語、日本語、韓国語のドキュメントを扱うなら試す価値があります。
+- 代替のVLM：[Qwen3-VL 8B](/ja/power-local-llm/local-vision-models-llava-ollama)（Ollamaで6.2 GBのダウンロード）。Qwenのモデルカードには32言語のOCRが記載されています。自分のドキュメントでGemma 4 E4Bと比べてください。中国語、日本語、韓国語のドキュメントを扱うなら試す価値があります。
 - 能力とメモリの順に並べた5つのハードウェア構成です。「実行可能」の列は、2026年12月23日に読み取ったモデルサイズ（クイックファクト参照）を当てはめたものです。PromptQuorumはこれらの構成をテストしていません。
 - Whisper small＋Qwen3-VL 8Bを1モデルで（記載サイズで約7 GB）
 - Whisper large＋Qwen3-VL 8B（約10 GB）。Gemma 4 E4B＋Qwen3 8Bを分ける構成（約16 GB）はモデルの入れ替えが前提
@@ -1879,7 +1879,7 @@
 - 按2026年12月23日读取的大小，分开模型的堆栈合计约 16 GB：Whisper large（3.9 GB）+ Gemma 4 E4B（6.6 GB）+ Qwen3 8B（5.2 GB）；Piper TTS 在 CPU 上运行。
 - 如果用 Qwen3-VL 8B（6.2 GB）同时作为视觉模型和文本模型，合计可降到约 10 GB：它在一个模型里处理照片和对话，语音仍由 Whisper 负责，语音输出仍由 Piper 负责。
 - 用 Qwen3-VL 8B 代替分开的 Gemma 4 E4B + Qwen3 8B，可把大小之和降到约 10 GB。Qwen3-VL 在一个模型里完成图像描述和文本推理，不再需要单独的视觉语言模型。
-- 替代的视觉语言模型：[Qwen3-VL 8B](/zh/power-local-llm/local-vision-models-llava-ollama-2026)（Ollama 下载 6.2 GB）。Qwen 的模型卡列出 32 种语言的 OCR；请用自己的文档与 Gemma 4 E4B 对比。如果要处理中文、日文或韩文文档，值得一试。
+- 替代的视觉语言模型：[Qwen3-VL 8B](/zh/power-local-llm/local-vision-models-llava-ollama)（Ollama 下载 6.2 GB）。Qwen 的模型卡列出 32 种语言的 OCR；请用自己的文档与 Gemma 4 E4B 对比。如果要处理中文、日文或韩文文档，值得一试。
 - 五种硬件配置，按能力和内存排序。“可运行”一列套用了2026年12月23日读取的模型大小（见快速概览）；PromptQuorum 未测试这些配置。
 - Whisper small + Qwen3-VL 8B 作为一个模型（按列出的大小约 7 GB）
 - Whisper large + Qwen3-VL 8B（约 10 GB）；分开的 Gemma 4 E4B + Qwen3 8B（约 16 GB）只能靠换入换出模型
@@ -2040,7 +2040,7 @@
 - Imagen → descripción en texto
 - Texto → respuesta en texto
 - Usa Qwen3-VL 8B en lugar de Gemma 4 E4B + Qwen3 8B por separado para reducir la suma de tamaños a unos 10 GB. Qwen3-VL gestiona la descripción de imágenes y el razonamiento con texto en un solo modelo, sin necesidad de un VLM aparte.
-- VLM alternativo: [Qwen3-VL 8B](/es/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB de descarga en Ollama). La ficha de Qwen indica OCR para 32 idiomas; compáralo con Gemma 4 E4B en tus propios documentos. Vale la pena probarlo si procesas documentos en chino, japonés o coreano.
+- VLM alternativo: [Qwen3-VL 8B](/es/power-local-llm/local-vision-models-llava-ollama) (6,2 GB de descarga en Ollama). La ficha de Qwen indica OCR para 32 idiomas; compáralo con Gemma 4 E4B en tus propios documentos. Vale la pena probarlo si procesas documentos en chino, japonés o coreano.
 - Cinco configuraciones de hardware, ordenadas por capacidad y memoria. La columna «Puede ejecutar» aplica los tamaños de modelos leídos el 23 de diciembre de 2026 (véase Datos rápidos); PromptQuorum no probó estas configuraciones.
 - Whisper small + Qwen3-VL 8B como un solo modelo (unos 7 GB según los tamaños indicados)
 - Whisper large + Qwen3-VL 8B (unos 10 GB); Gemma 4 E4B + Qwen3 8B por separado (unos 16 GB) solo intercambiando modelos
@@ -2195,7 +2195,7 @@
 - Imagem → descrição em texto
 - Texto → resposta em texto
 - Use o Qwen3-VL 8B no lugar de Gemma 4 E4B + Qwen3 8B separados para reduzir a soma dos tamanhos para cerca de 10 GB. O Qwen3-VL cuida da descrição de imagens e do raciocínio com texto em um só modelo, sem precisar de um VLM à parte.
-- VLM alternativo: [Qwen3-VL 8B](/pt/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB de download no Ollama). O model card da Qwen indica OCR para 32 idiomas; compare-o com o Gemma 4 E4B nos seus próprios documentos. Vale testar se você processa documentos em chinês, japonês ou coreano.
+- VLM alternativo: [Qwen3-VL 8B](/pt/power-local-llm/local-vision-models-llava-ollama) (6,2 GB de download no Ollama). O model card da Qwen indica OCR para 32 idiomas; compare-o com o Gemma 4 E4B nos seus próprios documentos. Vale testar se você processa documentos em chinês, japonês ou coreano.
 - Cinco configurações de hardware, ordenadas por capacidade e memória. A coluna "Pode executar" aplica os tamanhos de modelos lidos em 23 de dezembro de 2026 (veja Fatos rápidos); a PromptQuorum não testou estas configurações.
 - Whisper small + Qwen3-VL 8B como um só modelo (cerca de 7 GB pelos tamanhos listados)
 - Whisper large + Qwen3-VL 8B (cerca de 10 GB); Gemma 4 E4B + Qwen3 8B separados (cerca de 16 GB) só trocando modelos
@@ -2337,7 +2337,7 @@
 - بحسب الأحجام التي قُرئت في 23 ديسمبر 2026، يبلغ مجموع مجموعة النماذج المنفصلة نحو 16 غيغابايت: Whisper large (3.9 غيغابايت) + Gemma 4 E4B (6.6 غيغابايت) + Qwen3 8B (5.2 غيغابايت)؛ ويعمل Piper TTS على وحدة المعالجة المركزية.
 - يمكنك خفض المجموع إلى نحو 10 غيغابايت باستخدام Qwen3-VL 8B (6.2 غيغابايت) نموذجَ رؤية ونموذجًا نصيًا معًا؛ فهو يعالج الصور والمحادثة في نموذج واحد، بينما يواصل Whisper الصوت ويواصل Piper إخراج الكلام.
 - استخدم Qwen3-VL 8B بدلًا من Gemma 4 E4B وQwen3 8B المنفصلين لخفض مجموع الأحجام إلى نحو 10 غيغابايت. يتولى Qwen3-VL وصف الصور والاستدلال النصي في نموذج واحد، فلا حاجة إلى نموذج رؤية منفصل.
-- نموذج رؤية بديل: [Qwen3-VL 8B](/ar/power-local-llm/local-vision-models-llava-ollama-2026) (تنزيل 6.2 غيغابايت على Ollama). تذكر بطاقة نموذج Qwen دعم OCR لـ 32 لغة؛ قارنه بـ Gemma 4 E4B على مستنداتك. يستحق التجربة إن عالجت مستندات صينية أو يابانية أو كورية.
+- نموذج رؤية بديل: [Qwen3-VL 8B](/ar/power-local-llm/local-vision-models-llava-ollama) (تنزيل 6.2 غيغابايت على Ollama). تذكر بطاقة نموذج Qwen دعم OCR لـ 32 لغة؛ قارنه بـ Gemma 4 E4B على مستنداتك. يستحق التجربة إن عالجت مستندات صينية أو يابانية أو كورية.
 - خمسة إعدادات للأجهزة مرتبة بحسب القدرة والذاكرة. يطبّق عمود "ما يمكن تشغيله" أحجام النماذج التي قُرئت في 23 ديسمبر 2026 (انظر حقائق سريعة)؛ ولم تختبر PromptQuorum هذه الإعدادات.
 - Whisper small + Qwen3-VL 8B كنموذج واحد (نحو 7 غيغابايت بحسب الأحجام المذكورة)
 - Whisper large + Qwen3-VL 8B (نحو 10 غيغابايت)؛ أما Gemma 4 E4B وQwen3 8B المنفصلان (نحو 16 غيغابايت) فبتبديل النماذج فقط
@@ -2479,7 +2479,7 @@
 - 2026년 12월 23일에 읽은 크기로 보면 모델을 나눈 스택의 합은 약 16 GB입니다. Whisper large(3.9 GB) + Gemma 4 E4B(6.6 GB) + Qwen3 8B(5.2 GB)이며, Piper TTS는 CPU에서 실행됩니다.
 - Qwen3-VL 8B(6.2 GB)를 비전 모델과 텍스트 모델로 함께 쓰면 합을 약 10 GB로 줄일 수 있습니다. 사진과 대화를 한 모델에서 처리하고, 음성은 계속 Whisper가, 음성 출력은 Piper가 맡습니다.
 - Gemma 4 E4B와 Qwen3 8B를 따로 쓰는 대신 Qwen3-VL 8B를 쓰면 크기의 합을 약 10 GB로 줄일 수 있습니다. Qwen3-VL은 이미지 설명과 텍스트 추론을 한 모델에서 처리하므로 별도의 VLM이 필요 없습니다.
-- 대체 VLM: [Qwen3-VL 8B](/ko/power-local-llm/local-vision-models-llava-ollama-2026)(Ollama 다운로드 6.2 GB). Qwen의 모델 카드에는 32개 언어 OCR이 적혀 있으니, 직접 가진 문서로 Gemma 4 E4B와 비교해 보십시오. 중국어, 일본어, 한국어 문서를 다룬다면 시험해 볼 만합니다.
+- 대체 VLM: [Qwen3-VL 8B](/ko/power-local-llm/local-vision-models-llava-ollama)(Ollama 다운로드 6.2 GB). Qwen의 모델 카드에는 32개 언어 OCR이 적혀 있으니, 직접 가진 문서로 Gemma 4 E4B와 비교해 보십시오. 중국어, 일본어, 한국어 문서를 다룬다면 시험해 볼 만합니다.
 - 능력과 메모리 순으로 정렬한 다섯 가지 하드웨어 구성입니다. "실행 가능" 열에는 2026년 12월 23일에 읽은 모델 크기(빠른 사실 참조)를 적용했으며, PromptQuorum은 이 구성들을 시험하지 않았습니다.
 - Whisper small + Qwen3-VL 8B를 한 모델로(표시된 크기로 약 7 GB)
 - Whisper large + Qwen3-VL 8B(약 10 GB). Gemma 4 E4B + Qwen3 8B를 나누는 구성(약 16 GB)은 모델을 교체할 때만

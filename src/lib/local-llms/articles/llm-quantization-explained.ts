@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '[VRAM Calculator for Local LLMs](/local-llms/vram-calculator-local-llm) -- Interactive calculator: compute exact VRAM for Q4/Q5/Q8 quantized models.',
             '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- GPU, CPU, and RAM requirements for quantized models at every size.',
-            '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) -- Top-ranked GGUF models by task with Q4_K_M download links.',
+            '[Best Local LLMs 2026](/local-llms/best-local-llms) -- Top-ranked GGUF models by task with Q4_K_M download links.',
             '[How to Install Ollama](/local-llms/how-to-install-ollama) -- Step-by-step setup to run Q4_K_M models with Ollama.',
             '[Long Context Local LLMs](/local-llms/long-context-local-llms) -- Models with 32K-128K context and their quantized RAM requirements.',
             '[Troubleshooting Local LLM Setup](/local-llms/troubleshooting-local-llm-setup) -- Fix VRAM errors, slow inference, and quantization load failures.',
@@ -1198,7 +1198,7 @@ schema: {
           items: [
             '[Calculadora de VRAM para LLMs locales](/es/local-llms/vram-calculator-local-llm) — Calculadora interactiva: calcula la VRAM exacta para modelos cuantizados Q4/Q5/Q8.',
             '[Guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide) — Requisitos de GPU, CPU y RAM para modelos cuantizados de todos los tamaños.',
-            '[Mejores LLMs locales 2026](/es/local-llms/best-local-llms-2026) — Modelos GGUF mejor valorados por tarea con enlaces de descarga Q4_K_M.',
+            '[Mejores LLMs locales 2026](/es/local-llms/best-local-llms) — Modelos GGUF mejor valorados por tarea con enlaces de descarga Q4_K_M.',
             '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) — Configuración paso a paso para ejecutar modelos Q4_K_M con Ollama.',
             '[LLMs locales de contexto largo](/es/local-llms/long-context-local-llms) — Modelos con contexto de 32K-128K y sus requisitos de RAM cuantizada.',
             '[Solución de problemas de configuración de LLM local](/es/local-llms/troubleshooting-local-llm-setup) — Soluciona errores de VRAM, inferencia lenta y fallos de carga de cuantización.',
@@ -1897,7 +1897,7 @@ schema: {
           items: [
             '[حاسبة VRAM لنماذج LLM المحلية](/ar/local-llms/vram-calculator-local-llm) — حاسبة تفاعلية: احسب VRAM الدقيقة للنماذج المكمَّمة Q4/Q5/Q8.',
             '[دليل عتاد تشغيل LLM محلياً](/ar/local-llms/local-llm-hardware-guide) — متطلبات GPU وCPU وRAM للنماذج المكمَّمة بجميع الأحجام.',
-            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) — أعلى نماذج GGUF تقييماً حسب المهمة مع روابط تنزيل Q4_K_M.',
+            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) — أعلى نماذج GGUF تقييماً حسب المهمة مع روابط تنزيل Q4_K_M.',
             '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — إعداد خطوة بخطوة لتشغيل نماذج Q4_K_M مع Ollama.',
             '[نماذج LLM المحلية ذات السياق الطويل](/ar/local-llms/long-context-local-llms) — نماذج بسياق 32K-128K ومتطلبات RAM المكمَّمة لها.',
             '[استكشاف أخطاء إعداد LLM المحلي وإصلاحها](/ar/local-llms/troubleshooting-local-llm-setup) — أصلح أخطاء VRAM والاستدلال البطيء وفشل تحميل التكميم.',
@@ -2780,7 +2780,7 @@ schema: {
           items: [
             '[Calculadora de VRAM para LLMs locais](/pt/local-llms/vram-calculator-local-llm) — Calculadora interativa para VRAM exata com modelos Q4/Q5/Q8.',
             '[Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) — Requisitos de GPU, CPU e RAM para modelos quantizados em cada tamanho.',
-            '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) — Modelos GGUF mais bem avaliados por tarefa com links de download Q4_K_M.',
+            '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) — Modelos GGUF mais bem avaliados por tarefa com links de download Q4_K_M.',
             '[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) — Configuração passo a passo para executar modelos Q4_K_M com Ollama.',
             '[LLMs locais de contexto longo](/pt/local-llms/long-context-local-llms) — Modelos com contexto de 32K-128K e seus requisitos de RAM quantizada.',
             '[Solução de problemas de configuração de LLM local](/pt/local-llms/troubleshooting-local-llm-setup) — Corrija erros de VRAM, inferência lenta e falhas de carregamento de quantização.',
@@ -6359,7 +6359,7 @@ schema: {
           items: [
             '[로컬 LLM용 VRAM 계산기](/ko/local-llms/vram-calculator-local-llm) — Q4/Q5/Q8 양자화 모델의 정확한 VRAM을 계산하는 인터랙티브 계산기.',
             '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — 모든 크기에서 양자화 모델을 위한 GPU, CPU, RAM 요구 사항.',
-            '[최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms-2026) — Q4_K_M 다운로드 링크를 포함한 작업별 상위 GGUF 모델.',
+            '[최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms) — Q4_K_M 다운로드 링크를 포함한 작업별 상위 GGUF 모델.',
             '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — Ollama로 Q4_K_M 모델을 실행하기 위한 단계별 설정.',
             '[긴 컨텍스트 로컬 LLM](/ko/local-llms/long-context-local-llms) — 32K–128K 컨텍스트를 가진 모델과 양자화된 RAM 요구 사항.',
             '[로컬 LLM 설정 문제 해결](/ko/local-llms/troubleshooting-local-llm-setup) — VRAM 오류, 느린 추론, 양자화 로드 실패 수정.',

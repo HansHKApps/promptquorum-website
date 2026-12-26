@@ -50,7 +50,7 @@ The Phase 2 static triage flagged 163 "broken slugs." The live crawl found 243 b
 - `308` https://www.promptquorum.com/prompt-engineering/risen-framework → https://www.promptquorum.com/frameworks/risen
 - `308` https://www.promptquorum.com/prompt-engineering/trace-framework → https://www.promptquorum.com/frameworks/trace
 - `308` https://www.promptquorum.com/prompt-engineering/rtf-framework → https://www.promptquorum.com/frameworks/rtf
-- `ERROR` https://www.promptquorum.com/ja/local-llms/deepseek-local-china-data-privacy-2026
+- `ERROR` https://www.promptquorum.com/ja/local-llms/deepseek-local-china-data-privacy
 
 ## 2. Broken Internal Links (Live 404/5xx)
 
@@ -122,8 +122,8 @@ The Phase 2 static triage flagged 163 "broken slugs." The live crawl found 243 b
 | 404 | /prompt-engineering/tool-use-and-function-calling | /prompt-engineering/control-the-output |
 | 404 | /prompt-engineering/llm-as-judge-evaluation | /prompt-engineering/best-prompt-testing-evaluation-tools |
 | 404 | /prompt-engineering/ci-cd-for-prompts | /prompt-engineering/best-prompt-testing-evaluation-tools |
-| 308 | /presentations/best-prompt-engineering-tools-2026-static.html?lang=en&amp;print=1 | /prompt-engineering/best-prompt-engineering-tools-2026 |
-| 404 | /pt/prompt-engineering/best-pe-tools-2026 | /prompt-engineering/best-prompt-engineering-tools-2026 |
+| 308 | /presentations/best-prompt-engineering-tools-2026-static.html?lang=en&amp;print=1 | /prompt-engineering/best-prompt-engineering-tools |
+| 404 | /pt/prompt-engineering/best-pe-tools-2026 | /prompt-engineering/best-prompt-engineering-tools |
 | 404 | /prompt-engineering/frameworks | /prompt-engineering/prompt-engineering-vs-fine-tuning |
 | 404 | /prompt-engineering/how-to-write-effective-prompts | /prompt-engineering/prompt-engineering-vs-fine-tuning |
 | 404 | /prompt-engineering/retrieval-augmented-generation | /prompt-engineering/prompt-engineering-vs-fine-tuning |
@@ -205,7 +205,7 @@ The Phase 2 static triage flagged 163 "broken slugs." The live crawl found 243 b
 - `404` [https://huggingface.co/collections/Fimbulvetr](https://huggingface.co/collections/Fimbulvetr) — found on `/local-llms/best-local-llms-for-creative-writing`
 - `405` [https://ollama.com/library/gpt-oss](https://ollama.com/library/gpt-oss) — found on `/local-llms/top-open-source-models-ollama`
 - `405` [https://ollama.com/library/devstral](https://ollama.com/library/devstral) — found on `/local-llms/top-open-source-models-ollama`
-- `404` [https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) — found on `/local-llms/local-llm-model-updates-2026`
+- `404` [https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) — found on `/local-llms/local-llm-model-updates`
 - `404` [http://localhost:11434/v1](http://localhost:11434/v1) — found on `/local-llms/local-llm-openai-compatible-api`
 - `404` [http://localhost:11434/v1%60](http://localhost:11434/v1%60) — found on `/local-llms/local-llm-openai-compatible-api`
 - `405` [http://localhost:11434/v1/chat/completions](http://localhost:11434/v1/chat/completions) — found on `/local-llms/local-llm-openai-compatible-api`
@@ -213,7 +213,7 @@ The Phase 2 static triage flagged 163 "broken slugs." The live crawl found 243 b
 - `405` [http://localhost:11434/v1/embeddings](http://localhost:11434/v1/embeddings) — found on `/local-llms/local-llm-openai-compatible-api`
 - `405` [http://localhost:11434/v1/models](http://localhost:11434/v1/models) — found on `/local-llms/local-llm-openai-compatible-api`
 - `404` [https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) — found on `/local-llms/gpu-vs-cpu-vs-apple-silicon`
-- `404` [https://ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) — found on `/local-llms/local-llm-model-updates-2026`
+- `404` [https://ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) — found on `/local-llms/local-llm-model-updates`
 - `503` [https://www.eia.gov/electricity/](https://www.eia.gov/electricity/) — found on `/local-llms/local-llm-power-consumption`
 - `404` [https://www.apple.com/mac/m3/](https://www.apple.com/mac/m3/) — found on `/local-llms/gpu-vs-cpu-vs-apple-silicon`
 - `405` [https://www.techpowerup.com/gpu-specs/](https://www.techpowerup.com/gpu-specs/) — found on `/local-llms/laptop-vs-desktop-local-llm`
@@ -249,7 +249,7 @@ These links resolve via a redirect — update source hrefs to point at the final
 - `308` /prompt-engineering/trace-framework → /frameworks/trace (on `/prompt-engineering/rag-explained`)
 - `308` /prompt-engineering/ai-hallucinations-how-to-stop → /prompt-engineering/ai-hallucinations-why-ai-makes-things-up (on `/prompt-engineering/build-quality-checks`)
 - `308` /presentations/write-better-code-with-ai-static.html?lang=en&amp;print=1 → /presentations/write-better-code-with-ai-static.html?amp%3Bprint=1 (on `/prompt-engineering/write-better-code-with-ai`)
-- `308` /presentations/best-prompt-engineering-tools-2026-static.html?lang=en&amp;print=1 → /presentations/best-prompt-engineering-tools-2026-static.html?amp%3Bprint=1 (on `/prompt-engineering/best-prompt-engineering-tools-2026`)
+- `308` /presentations/best-prompt-engineering-tools-2026-static.html?lang=en&amp;print=1 → /presentations/best-prompt-engineering-tools-2026-static.html?amp%3Bprint=1 (on `/prompt-engineering/best-prompt-engineering-tools`)
 - `308` /presentations/how-to-reduce-prompt-brittleness-static.html?lang=en&amp;print=1 → /presentations/how-to-reduce-prompt-brittleness-static.html?amp%3Bprint=1 (on `/prompt-engineering/how-to-reduce-prompt-brittleness`)
 - `308` /presentations/local-llms-vs-cloud-apis-static.html?lang=en&amp;print=1 → /presentations/local-llms-vs-cloud-apis-static.html?amp%3Bprint=1 (on `/local-llms/local-llms-vs-cloud-apis`)
 - `308` /presentations/local-llms-hub-static.html?lang=en&amp;print=1 → /presentations/local-llms-hub-static.html?amp%3Bprint=1 (on `/local-llms`)
@@ -375,7 +375,7 @@ A locale-leak is a link on a /xx/ page pointing to an EN cluster URL (missing /{
 - `/ko/prompt-bites` → `/local-llms/best-budget-gpus-local-llm`
 - `/ko/prompt-bites` → `/local-llms/how-much-vram-local-llm`
 - `/ko/prompt-bites` → `/prompt-engineering/co-star-framework`
-- `/ko/prompt-bites` → `/local-llms/qwen-gdpr-privacy-manifesto-2026`
+- `/ko/prompt-bites` → `/local-llms/qwen-gdpr-privacy-manifesto`
 
 ---
 

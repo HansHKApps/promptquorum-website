@@ -56,7 +56,7 @@
 - pv magazine USA reported on December 17, 2026 that Hoymiles says it holds the first UL 3700 certification at the system level for a plug-in kit, issued by CSA Group, covering HiFlow Pro microinverters (360 to 500 W AC), a 200 W module, a Kedu inline GFCI and, where there is no dedicated branch circu
 - NH Business Review reported that older homes face overload risk and described "breaker masking," where a plug-in device feeds a shared circuit so the breaker may not trip; it said an electrician-installed dedicated branch circuit, a power control system or oversized wiring can prevent it. The statut
 - The EcoFlow STREAM Ultra, linked here as an example product, was listed on EcoFlow\'s US page on 22 December 2026 at $1,499 on sale ($1,599 regular), shown as sold out and as a pre-order item. The page lists Utah, Maryland, Connecticut and Colorado as states where installation is currently permitted
-- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
+- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
 - New Hampshire\'s Residential Rate Is the Third Highest of the States Covered Here
 - <strong>The U.S. Energy Information Administration lists New Hampshire\'s average residential electricity price at 29.24 cents per kWh for October 2026 (preliminary data, Electric Power Monthly Table 5.6.A, released December 22, 2026), against 12.78 for Utah and 18.64 for the U.S. average.</strong> 
 - Savings depend on sunlight and use, and none of the figures below is a PromptQuorum measurement. NH Business Review reported that a 1,200 W system produces about 3.6 to 4.8 kWh per day in optimal sunlight. At 29.24 cents that is about $1.05 to $1.40 a day (3.6 × 0.2924 and 4.8 × 0.2924), or roughly 
@@ -81,7 +81,7 @@
 - [Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview
 - [Is Balcony Solar Legal in Connecticut?](/prompt-bites/is-balcony-solar-legal-connecticut) -- a neighboring New England law
 - [Is Balcony Solar Legal in Vermont?](/prompt-bites/is-balcony-solar-legal-vermont) -- another New England law
-- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
+- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks
 - [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison
 - [New Hampshire Liberty Alliance: SB 540 chaptered text](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — third-party copy of Chapter 262, read 22 December 2026; the General Court\'s own site returned an empty reply
 - [New Hampshire Liberty Alliance: SB 540 docket](https://bills.nhliberty.org/bills/2026/SB540) — signing and committee history, read 22 December 2026
@@ -152,7 +152,7 @@
 - pv magazine USA berichtete am 17. Dezember 2026, Hoymiles gebe an, die erste Zertifizierung nach UL 3700 auf Systemebene für ein Plug-in-Set zu besitzen, ausgestellt von der CSA Group, für HiFlow-Pro-Mikrowechselrichter (360 bis 500 W AC), ein 200-W-Modul, einen Kedu-Inline-GFCI und, wo kein eigener
 - NH Business Review berichtete, ältere Häuser seien einem Überlastrisiko ausgesetzt, und beschrieb „Breaker Masking“: Ein Plug-in-Gerät speist in einen gemeinsamen Stromkreis ein, sodass der Schutzschalter möglicherweise nicht auslöst; verhindern lasse sich das durch einen eigenen, von einer Elektrof
 - Das EcoFlow STREAM Ultra, hier als Beispielprodukt verlinkt, war am 22. Dezember 2026 auf der US-Seite von EcoFlow mit 1.499 US-Dollar im Angebot (1.599 US-Dollar regulär) gelistet, als ausverkauft und als Vorbestellung gekennzeichnet. Die Seite nennt Utah, Maryland, Connecticut und Colorado als Sta
-- Hardware-Optionen finden Sie bei den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary h
+- Hardware-Optionen finden Sie bei den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary h
 - New Hampshires Haushaltsstrompreis ist der dritthöchste der hier behandelten Staaten
 - <strong>Die US-Energiebehörde EIA nennt für New Hampshire einen durchschnittlichen Haushaltsstrompreis von 29,24 Cent je kWh im Oktober 2026 (vorläufige Daten, Electric Power Monthly Table 5.6.A, veröffentlicht am 22. Dezember 2026), gegenüber 12,78 in Utah und 18,64 im US-Durchschnitt.</strong> Das
 - Die Ersparnis hängt von Sonneneinstrahlung und Nutzung ab, und keine der folgenden Angaben stammt aus einer Messung von PromptQuorum. NH Business Review berichtete, ein 1.200-W-System erzeuge bei optimaler Sonne etwa 3,6 bis 4,8 kWh am Tag. Bei 29,24 Cent sind das etwa 1,05 bis 1,40 US-Dollar am Tag
@@ -178,7 +178,7 @@
 - [Plug-in-Solar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states) -- Überblick nach Bundesstaaten
 - [Ist Balkonsolar in Connecticut legal?](/de/prompt-bites/is-balcony-solar-legal-connecticut) -- ein Gesetz im Nachbarstaat
 - [Ist Balkonsolar in Vermont legal?](/de/prompt-bites/is-balcony-solar-legal-vermont) -- ein weiteres Gesetz in Neuengland
-- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) -- Heimbatterie-Empfehlungen
+- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us) -- Heimbatterie-Empfehlungen
 - [EcoFlow, Anker und Zendure im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- Ökosystem-Vergleich
 - [New Hampshire Liberty Alliance: SB 540, Gesetzestext](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — Fremdkopie von Chapter 262, gelesen am 22. Dezember 2026; die Website des General Court lieferte eine leere Antwort
 - [New Hampshire Liberty Alliance: SB 540, Verlauf](https://bills.nhliberty.org/bills/2026/SB540) — Unterzeichnung und Ausschussverlauf, gelesen am 22. Dezember 2026
@@ -248,7 +248,7 @@
 - pv magazine USA a rapporté le 17 décembre 2026 que Hoymiles affirme détenir la première certification UL 3700 au niveau système pour un kit enfichable, délivrée par CSA Group, couvrant des micro-onduleurs HiFlow Pro (360 à 500 W CA), un module de 200 W, un disjoncteur différentiel en ligne Kedu et, 
 - NH Business Review a rapporté que les maisons anciennes présentent un risque de surcharge et décrit le « breaker masking » : un appareil enfichable injecte dans un circuit partagé, si bien que le disjoncteur peut ne pas déclencher ; un circuit dédié posé par un électricien, un système de contrôle de
 - L’EcoFlow STREAM Ultra, lié ici comme produit d’exemple, figurait le 22 décembre 2026 sur la page américaine d’EcoFlow à 1 499 dollars US en promotion (1 599 dollars US au tarif normal), indiqué comme épuisé et en précommande. La page cite l’Utah, le Maryland, le Connecticut et le Colorado comme Éta
-- Pour le matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">meilleures batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
+- Pour le matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">meilleures batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
 - Le tarif résidentiel du New Hampshire est le troisième plus élevé des États traités ici
 - <strong>L’Energy Information Administration américaine donne pour le New Hampshire un prix résidentiel moyen de 29,24 cents par kWh en octobre 2026 (données préliminaires, Electric Power Monthly, Table 5.6.A, publiée le 22 décembre 2026), contre 12,78 dans l’Utah et 18,64 pour la moyenne américaine.
 - Les économies dépendent de l’ensoleillement et de l’usage, et aucun chiffre ci-dessous ne provient d’une mesure de PromptQuorum. NH Business Review a rapporté qu’un système de 1 200 W produit environ 3,6 à 4,8 kWh par jour sous un ensoleillement optimal. À 29,24 cents, cela fait environ 1,05 à 1,40 
@@ -273,7 +273,7 @@
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states) -- aperçu État par État
 - [Le solaire de balcon est-il légal au Connecticut ?](/fr/prompt-bites/is-balcony-solar-legal-connecticut) -- une loi dans un État voisin
 - [Le solaire de balcon est-il légal au Vermont ?](/fr/prompt-bites/is-balcony-solar-legal-vermont) -- une autre loi de Nouvelle-Angleterre
-- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) -- sélection de batteries
+- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us) -- sélection de batteries
 - [EcoFlow, Anker et Zendure comparés](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparaison d’écosystèmes
 - [New Hampshire Liberty Alliance : SB 540, texte](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — copie tierce du Chapter 262, lue le 22 décembre 2026 ; le site du General Court a renvoyé une réponse vide
 - [New Hampshire Liberty Alliance : SB 540, historique](https://bills.nhliberty.org/bills/2026/SB540) — signature et parcours en commission, lus le 22 décembre 2026
@@ -331,12 +331,12 @@
 - pv magazine USAは2026年12月17日、Hoymilesが、プラグイン式キットとして初のシステムレベルのUL 3700認証をCSA Groupから受けたと述べていると伝えました。対象はHiFlow Proマイクロインバーター（交流360～500W）、200Wのモジュール、Keduのインライン漏電遮断器、専用の分岐回路がない場合はEastronのBCOC機器です。同記事は、APsystemsとMango Powerがマイクロインバーター単体の認証を持ち、Bright Saverは販売前にこのキットを審査する予定で、納品は2027年第1四半期だと伝えています。これらはメーカーの主張
 - NH Business Reviewは、古い住宅は過負荷の危険があると伝え、「ブレーカーマスキング」を説明しました。プラグイン式機器が共有回路に電力を流すため、ブレーカーが作動しない可能性があるというもので、電気工事士が設置する専用の分岐回路、電力制御システム、または太いケーブルで防げるとしています。条文の保険に関する注意書きは、未認証のシステムの接続や、州の建築基準またはメーカーの指示に従わない接続は「需要家の住宅保険または賃貸保険の補償に影響する可能性がある」としています。
 - 例示として紹介するEcoFlow STREAM Ultraは、2026年12月22日にEcoFlow米国ページで、セール価格1,499米ドル（通常価格1,599米ドル）で、売り切れおよび予約注文として表示されていました。このページは、設置が現在認められている州としてユタ、メリーランド、コネチカット、コロラドを挙げる一方、別の箇所では製品は「ユタでのみ販売およびプラグアンドプレイ設置が可能」としています。ニューハンプシャー州についての記載はなく、この掲載は製品が同州で認証または許可されているという主張ではありません。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
-- ハードウェアについては、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国のバルコニーソーラー向け家庭用蓄電池の最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker、Zendureのエコシステム比較</a>をご覧ください。これ
+- ハードウェアについては、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国のバルコニーソーラー向け家庭用蓄電池の最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker、Zendureのエコシステム比較</a>をご覧ください。これ
 - ニューハンプシャー州の家庭用電気料金は本ページで扱う州で3番目に高い
 - <strong>米国エネルギー情報局（EIA）は、ニューハンプシャー州の2026年10月の家庭用電気料金の平均を1kWhあたり29.24セントとしており（速報値、Electric Power Monthly表5.6.A、2026年12月22日公開）、ユタ州の12.78セント、米国平均の18.64セントを上回ります。</strong>ユタ州の約2.3倍（29.24÷12.78＝2.29）、米国平均の約1.6倍（29.24÷18.64＝1.57）です。2025年10月の確定値は27.22セントで、2.02セント、率にして7.4％上がりました。PromptQuorumの州別シリーズの11州の中では、
 - 節約額は日照と使い方によって決まり、以下の数字にPromptQuorumが測定したものはありません。NH Business Reviewは、1,200Wのシステムが最適な日照で1日およそ3.6～4.8kWhを発電すると伝えました。29.24セントなら1日およそ1.05～1.40米ドル（3.6×0.2924と4.8×0.2924）、365日でおよそ384～512米ドルですが、これは毎日が最適な日照で、発電した1kWhがすべて電力会社から買う1kWhの代わりになるという前提の上限です。Bright Saverのニューハンプシャー州のページは、EIAの2026年平均28.1セントを使い、180Wのキ
 - NH Business Reviewは、Amazonのプラグイン式パネルは「100米ドルから数百米ドルまで」と伝え、EcoFlowのページは1,499米ドルです。Burgessは、系統に送った電力にはクレジットがない可能性があるため、システムは家庭の基礎的な電力消費量より小さくするよう勧めています。
-- 日本の状況は異なります。ISEP（環境エネルギー政策研究所）の2026年4月14日のレポートは、日本では市民によるプラグイン式の太陽光発電が5層の規制で事実上禁止されていると述べています。日経COMEMOの記事（2025年8月30日）は、日本では有資格の電気工事士による配線工事と一般送配電事業者への接続申請が必要で、「コンセントに差し込むだけ」の利用は想定されていないと伝えています。PromptQuorumは日本の現行の規則そのものは読んでいません。詳しくは<a href="/ja/balcony-solar/balcony-solar-japan-status-2027" class="te
+- 日本の状況は異なります。ISEP（環境エネルギー政策研究所）の2026年4月14日のレポートは、日本では市民によるプラグイン式の太陽光発電が5層の規制で事実上禁止されていると述べています。日経COMEMOの記事（2025年8月30日）は、日本では有資格の電気工事士による配線工事と一般送配電事業者への接続申請が必要で、「コンセントに差し込むだけ」の利用は想定されていないと伝えています。PromptQuorumは日本の現行の規則そのものは読んでいません。詳しくは<a href="/ja/balcony-solar/balcony-solar-japan-status" class="te
 - ニューハンプシャー州のベランダソーラーに関するクイックアンサー
 - ニューハンプシャー州で今、ベランダソーラーは合法ですか？
 - SB 540は署名済みで、成立した条文は多くの規定を2027年1月1日に始めます。ドーバー市の通知は、エネルギー省を引いて、同省が全米で認められた規格を証明するまで使用は合法ではないとしています。PromptQuorumはその証明の通知を見つけられていません。これは法的助言ではありません。
@@ -357,8 +357,8 @@
 - [米国の州別プラグイン式太陽光の法律](/ja/balcony-solar/balcony-solar-legal-us-states) -- 州別の概要
 - [コネチカット州でベランダソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-connecticut) -- 隣接州の法律
 - [バーモント州でベランダソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-vermont) -- ニューイングランドのもう1つの法律
-- [日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status-2027) -- 日本の状況
-- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家庭用蓄電池の選択肢
+- [日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status) -- 日本の状況
+- [米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us) -- 家庭用蓄電池の選択肢
 - [EcoFlow、Anker、Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- エコシステム比較
 - [New Hampshire Liberty Alliance：SB 540 成立した条文](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — 第262章の第三者による写し、2026年12月22日に読み取り。州議会のサイトは空の応答を返した
 - [New Hampshire Liberty Alliance：SB 540 議案の経過](https://bills.nhliberty.org/bills/2026/SB540) — 署名と委員会の経過、2026年12月22日に読み取り
@@ -411,7 +411,7 @@
 - pv magazine USA于2026年12月17日报道，Hoymiles称其获得了首个即插即用套装的系统级UL 3700认证，由CSA Group颁发，涵盖HiFlow Pro微型逆变器（360至500瓦交流）、一块200瓦组件、一个Kedu串联式漏电保护器，以及在没有专用分支回路时的一个Eastron BCOC设备。报道还称，APsystems和Mango Power持有微型逆变器级别的认证，Bright Saver计划在销售前评估该套装，预计2027年第一季度交付。这些是厂商的说法；PromptQuorum没有看到任何证书，也未予核实。
 - NH Business Review报道称，老房子面临过载风险，并介绍了“断路器掩蔽”（breaker masking）：即插即用设备向共用回路馈电，断路器可能不会跳闸；由电工安装专用分支回路、使用功率控制系统或加粗导线可以避免。法规的保险提示称，连接未列入名录的系统，或不按州建筑规范或厂商说明连接，“可能影响客户的房主保险或租户保险保障”。
 - 作为示例产品链接的EcoFlow STREAM Ultra，于2026年12月22日在EcoFlow美国页面上以1,499美元的促销价（常规价1,599美元）列出，标示为售罄和预订商品。该页面把犹他州、马里兰州、康涅狄格州和科罗拉多州列为目前允许安装的州，另一处则称该产品“仅在犹他州销售和进行即插即用安装”。页面没有提到新罕布什尔州，这一列出并不表示该产品已在新罕布什尔州获得认证或许可。中国的价格可能不同。
-- 关于硬件选择，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家用电池最新推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通的产品链接，并不表示任何套装已在新罕布什
+- 关于硬件选择，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">美国阳台太阳能家用电池最新推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通的产品链接，并不表示任何套装已在新罕布什
 - <strong>美国能源信息署（EIA）列出新罕布什尔州2026年10月的居民平均电价为每千瓦时29.24美分（初步数据，《电力月报》表5.6.A，2026年12月22日发布），犹他州为12.78美分，美国平均为18.64美分。</strong>约为犹他州的2.3倍（29.24÷12.78＝2.29），约为美国平均的1.6倍（29.24÷18.64＝1.57）。2025年10月的最终数据为27.22美分，因此电价上涨了2.02美分，即7.4%。在PromptQuorum各州系列的11个州中，只有加利福尼亚州（32.78）和缅因州（30.44）更高。
 - 节省金额取决于日照和用电方式，以下数字均非PromptQuorum的测量。NH Business Review报道称，1,200瓦系统在最佳日照下每天约发电3.6至4.8千瓦时。按29.24美分计算，约合每天1.05至1.40美元（3.6×0.2924和4.8×0.2924），365天约384至512美元，这是一个上限，假设每天都是最佳日照，且每一千瓦时都替代了向电力公司购买的一千瓦时。Bright Saver的新罕布什尔州页面按EIA 2026年平均28.1美分估算，180瓦套装每年约270千瓦时、76美元，360瓦套装为152美元。
 - NH Business Review称，亚马逊上的即插即用面板“低至100美元，高至数百美元”，EcoFlow页面列出的价格为1,499美元。Burgess建议把系统规模定在家庭基础用电量以下，因为回馈电网的电量可能得不到抵扣。
@@ -427,7 +427,7 @@
 - [美国各州即插即用太阳能法规](/zh/balcony-solar/balcony-solar-legal-us-states) -- 各州概览
 - [康涅狄格州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-connecticut) -- 邻州的一项法规
 - [佛蒙特州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-vermont) -- 新英格兰的另一项法规
-- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家用电池推荐
+- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us) -- 家用电池推荐
 - [EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 生态系统对比
 - [New Hampshire Liberty Alliance：SB 540通过的文本](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — 第262章的第三方副本，于2026年12月22日阅读；州议会网站返回空响应
 - [New Hampshire Liberty Alliance：SB 540议案进程](https://bills.nhliberty.org/bills/2026/SB540) — 签署和委员会进程，于2026年12月22日阅读
@@ -498,7 +498,7 @@
 - pv magazine USA informó el 17 de diciembre de 2026 de que Hoymiles dice tener la primera certificación UL 3700 a nivel de sistema para un kit enchufable, emitida por CSA Group, que abarca microinversores HiFlow Pro (de 360 a 500 W CA), un módulo de 200 W, un interruptor diferencial en línea Kedu y, 
 - NH Business Review informó de que las casas antiguas corren riesgo de sobrecarga y describió el «breaker masking»: un dispositivo enchufable alimenta un circuito compartido, de modo que el interruptor puede no saltar; un circuito derivado dedicado instalado por un electricista, un sistema de control
 - El EcoFlow STREAM Ultra, enlazado aquí como producto de ejemplo, figuraba el 22 de diciembre de 2026 en la página estadounidense de EcoFlow a 1.499 dólares estadounidenses en oferta (1.599 dólares estadounidenses de precio habitual), como agotado y como producto en reserva. La página cita Utah, Mary
-- Para opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">mejores baterías domésticas de EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="t
+- Para opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">mejores baterías domésticas de EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="t
 - La tarifa residencial de New Hampshire es la tercera más alta de los estados tratados aquí
 - <strong>La Administración de Información Energética de EE. UU. (EIA) indica para New Hampshire un precio residencial medio de 29,24 centavos por kWh en octubre de 2026 (datos preliminares, Electric Power Monthly, Tabla 5.6.A, publicada el 22 de diciembre de 2026), frente a 12,78 en Utah y 18,64 de m
 - El ahorro depende de la luz solar y del uso, y ninguna de las cifras siguientes procede de una medición de PromptQuorum. NH Business Review informó de que un sistema de 1.200 W genera aproximadamente de 3,6 a 4,8 kWh al día con luz solar óptima. A 29,24 centavos son unos 1,05 a 1,40 dólares estadoun
@@ -524,7 +524,7 @@
 - [Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) -- resumen por estados
 - [¿Es legal la energía solar de balcón en Connecticut?](/es/prompt-bites/is-balcony-solar-legal-connecticut) -- una ley de un estado vecino
 - [¿Es legal la energía solar de balcón en Vermont?](/es/prompt-bites/is-balcony-solar-legal-vermont) -- otra ley de Nueva Inglaterra
-- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) -- selección de baterías
+- [Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us) -- selección de baterías
 - [EcoFlow, Anker y Zendure comparados](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparación de ecosistemas
 - [New Hampshire Liberty Alliance: SB 540, texto promulgado](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — copia de terceros del Chapter 262, leído el 22 de diciembre de 2026; el sitio del General Court devolvió una respuesta vacía
 - [New Hampshire Liberty Alliance: SB 540, historial](https://bills.nhliberty.org/bills/2026/SB540) — firma y trámite en comisión, leído el 22 de diciembre de 2026
@@ -595,7 +595,7 @@
 - A pv magazine USA noticiou em 17 de dezembro de 2026 que a Hoymiles diz ter a primeira certificação UL 3700 em nível de sistema para um kit plug-in, emitida pela CSA Group, abrangendo microinversores HiFlow Pro (360 a 500 W CA), um módulo de 200 W, um disjuntor diferencial em linha Kedu e, onde não 
 - A NH Business Review noticiou que casas antigas correm risco de sobrecarga e descreveu o «breaker masking»: um dispositivo plug-in alimenta um circuito compartilhado, de modo que o disjuntor pode não desarmar; um circuito derivado dedicado instalado por um eletricista, um sistema de controle de potê
 - O EcoFlow STREAM Ultra, vinculado aqui como produto de exemplo, constava em 22 de dezembro de 2026 na página americana da EcoFlow a 1.499 dólares americanos em promoção (1.599 dólares americanos no preço normal), como esgotado e como item em pré-venda. A página cita Utah, Maryland, Connecticut e Col
-- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">melhores baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
+- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">melhores baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary ho
 - A tarifa residencial de New Hampshire é a terceira mais alta entre os estados tratados aqui
 - <strong>A Administração de Informação de Energia dos EUA (EIA) indica para New Hampshire um preço residencial médio de 29,24 centavos por kWh em outubro de 2026 (dados preliminares, Electric Power Monthly, Tabela 5.6.A, divulgada em 22 de dezembro de 2026), contra 12,78 em Utah e 18,64 da média naci
 - A economia depende da luz solar e do uso, e nenhum dos números a seguir vem de uma medição da PromptQuorum. A NH Business Review noticiou que um sistema de 1.200 W gera cerca de 3,6 a 4,8 kWh por dia com luz solar ideal. A 29,24 centavos, isso dá cerca de 1,05 a 1,40 dólar americano por dia (3,6 × 0
@@ -620,7 +620,7 @@
 - [Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) -- visão geral por estado
 - [A energia solar de varanda é legal em Connecticut?](/pt/prompt-bites/is-balcony-solar-legal-connecticut) -- uma lei de um estado vizinho
 - [A energia solar de varanda é legal em Vermont?](/pt/prompt-bites/is-balcony-solar-legal-vermont) -- outra lei da Nova Inglaterra
-- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) -- seleção de baterias
+- [Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us) -- seleção de baterias
 - [EcoFlow, Anker e Zendure comparados](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparação de ecossistemas
 - [New Hampshire Liberty Alliance: SB 540, texto promulgado](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — cópia de terceiros do Chapter 262, lida em 22 de dezembro de 2026; o site do General Court devolveu uma resposta vazia
 - [New Hampshire Liberty Alliance: SB 540, histórico](https://bills.nhliberty.org/bills/2026/SB540) — sanção e tramitação em comissão, lidos em 22 de dezembro de 2026
@@ -690,7 +690,7 @@
 - نقلت pv magazine USA في 17 ديسمبر 2026 أن Hoymiles تقول إنها تحمل أول اعتماد UL 3700 على مستوى النظام لطقم بالقابس، صادرًا عن CSA Group، ويشمل عواكس HiFlow Pro الدقيقة (360 إلى 500 واط AC) ولوحًا بقدرة 200 واط وقاطع تسرب Kedu مدمجًا وجهاز Eastron BCOC حيث لا توجد دائرة فرعية مخصصة. ويضيف التقرير أن 
 - نقلت NH Business Review أن المنازل القديمة تواجه خطر الحمل الزائد، ووصفت «breaker masking»: جهاز بالقابس يغذي دائرة مشتركة بحيث قد لا يفصل القاطع؛ ويمكن تجنب ذلك بدائرة فرعية مخصصة يركّبها كهربائي أو بنظام للتحكم في القدرة أو بموصلات أكبر من اللازم. ويقول تنبيه التأمين في القانون إن توصيل أنظمة غير 
 - كان EcoFlow STREAM Ultra، المرتبط هنا كمنتج مثال، مدرجًا في 22 ديسمبر 2026 في صفحة EcoFlow الأمريكية بسعر 1,499 دولارًا أمريكيًا في العرض (1,599 دولارًا أمريكيًا السعر المعتاد)، ومعروضًا على أنه نافد وكمنتج بطلب مسبق. وتذكر الصفحة يوتا وميريلاند وكونيتيكت وكولورادو كولايات يُسمح فيها حاليًا بالتركيب
-- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل بطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">مقارن
+- لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">أفضل بطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">مقارن
 - سعر الكهرباء السكني في نيو هامبشاير هو ثالث أعلى سعر بين الولايات المشمولة هنا
 - <strong>تورد إدارة معلومات الطاقة الأمريكية (EIA) متوسط سعر الكهرباء السكني في نيو هامبشاير عند 29.24 سنتًا للكيلوواط ساعة في أكتوبر 2026 (بيانات أولية، Electric Power Monthly، الجدول 5.6.A، صدر في 22 ديسمبر 2026)، مقابل 12.78 في يوتا و18.64 كمتوسط وطني.</strong> وهذا نحو 2.3 ضعف سعر يوتا (29.24 ÷ 1
 - يعتمد التوفير على أشعة الشمس والاستخدام، ولا يأتي أي من الأرقام التالية من قياس أجرته PromptQuorum. نقلت NH Business Review أن نظامًا بقدرة 1,200 واط يولد نحو 3.6 إلى 4.8 كيلوواط ساعة يوميًا في ظروف أشعة شمس مثالية. وبسعر 29.24 سنتًا يعادل ذلك نحو 1.05 إلى 1.40 دولار أمريكي يوميًا (3.6 × 0.2924 و4.8
@@ -716,7 +716,7 @@
 - [قوانين الطاقة الشمسية بالقابس حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) -- نظرة عامة حسب الولايات
 - [هل الطاقة الشمسية للشرفات قانونية في كونيتيكت؟](/ar/prompt-bites/is-balcony-solar-legal-connecticut) -- قانون في ولاية مجاورة
 - [هل الطاقة الشمسية للشرفات قانونية في فيرمونت؟](/ar/prompt-bites/is-balcony-solar-legal-vermont) -- قانون آخر في نيو إنجلاند
-- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) -- اختيارات البطاريات
+- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us) -- اختيارات البطاريات
 - [مقارنة EcoFlow وAnker وZendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- مقارنة المنظومات
 - [New Hampshire Liberty Alliance: SB 540، النص الصادر](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — نسخة من جهة خارجية للفصل 262، قُرئت في 22 ديسمبر 2026؛ أعاد موقع General Court ردًا فارغًا
 - [New Hampshire Liberty Alliance: SB 540، سجل المراحل](https://bills.nhliberty.org/bills/2026/SB540) — التوقيع ومراحل اللجان، قُرئ في 22 ديسمبر 2026
@@ -777,7 +777,7 @@
 - pv magazine USA는 2026년 12월 17일, Hoymiles가 플러그인 키트로는 처음으로 시스템 수준의 UL 3700 인증을 CSA Group으로부터 받았다고 말한다고 보도했습니다. 대상은 HiFlow Pro 마이크로인버터(교류 360~500W), 200W 모듈, Kedu 인라인 누전 차단기, 전용 분기 회로가 없을 때의 Eastron BCOC 기기입니다. 같은 보도는 APsystems와 Mango Power가 마이크로인버터 수준의 인증을 갖고 있고 Bright Saver가 판매 전에 이 키트를 검토할 계획이며 인도는 
 - NH Business Review는 오래된 주택이 과부하 위험에 놓인다고 보도하고 "브레이커 마스킹"을 설명했습니다. 플러그인 기기가 공용 회로로 전력을 보내 차단기가 작동하지 않을 수 있다는 것이며, 전기 기사가 설치한 전용 분기 회로, 전력 제어 시스템, 굵은 전선으로 막을 수 있다고 합니다. 조문의 보험 안내는 인증되지 않은 시스템을 연결하거나 주 건축 기준 또는 제조사 지침을 따르지 않고 연결하면 "고객의 주택 보험 또는 임차인 보험의 보장에 영향을 줄 수 있다"고 합니다.
 - 예시 제품으로 연결한 EcoFlow STREAM Ultra는 2026년 12월 22일 EcoFlow 미국 페이지에서 할인가 1,499 USD(정가 1,599 USD)로 표시되었고 품절 및 예약 주문으로 표시되었습니다. 이 페이지는 설치가 현재 허용되는 주로 유타, 메릴랜드, 코네티컷, 콜로라도를 들고 다른 곳에서는 제품이 "유타에서만 판매 및 플러그 앤 플레이 설치가 가능하다"고 합니다. 뉴햄프셔주에 관한 표시는 없으며, 이 목록은 제품이 뉴햄프셔주에서 인증되었거나 허용된다는 주장이 아닙니다. 가격은 미국 달러 기준이며, 한국에서의
-- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 참고하십시오. 단순한 제
+- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 참고하십시오. 단순한 제
 - 뉴햄프셔주의 주택용 전기요금은 이 시리즈에서 다루는 주 가운데 세 번째로 높다
 - <strong>미국 에너지정보청(EIA)은 뉴햄프셔주의 2026년 10월 주택용 전기요금 평균을 kWh당 29.24센트로 집계했으며(잠정 자료, Electric Power Monthly 표 5.6.A, 2026년 12월 22일 공개), 유타주의 12.78센트와 미국 평균 18.64센트보다 높습니다.</strong> 유타주의 약 2.3배(29.24÷12.78=2.29), 미국 평균의 약 1.6배(29.24÷18.64=1.57)입니다. 2025년 10월 확정치는 27.22였으므로 2.02센트, 7.4% 올랐습니다. PromptQuoru
 - 절감액은 일조량과 사용 방식에 달려 있으며, 아래 수치 가운데 PromptQuorum이 직접 측정한 것은 없습니다. NH Business Review는 1,200W 시스템이 최적의 일조 조건에서 하루 약 3.6~4.8kWh를 발전한다고 보도했습니다. 29.24센트로 계산하면 하루 약 1.05~1.40 USD(3.6×0.2924, 4.8×0.2924), 365일 기준 약 384~512 USD이며, 이는 매일 최적의 일조를 가정하고 발전한 1kWh가 모두 전력회사에서 사는 1kWh를 대체한다고 가정한 상한입니다. Bright Saver
@@ -802,7 +802,7 @@
 - [코네티컷주에서 발코니 태양광은 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-connecticut) -- 이웃 주의 법
 - [버몬트주에서 발코니 태양광은 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-vermont) -- 뉴잉글랜드의 또 다른 법
 - [한국의 발코니 태양광 현황](/ko/balcony-solar/balcony-solar-south-korea) -- 한국의 상황
-- [미국 발코니 태양광용 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 가정용 배터리 선택지
+- [미국 발코니 태양광용 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us) -- 가정용 배터리 선택지
 - [EcoFlow, Anker, Zendure 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 생태계 비교
 - [New Hampshire Liberty Alliance: SB 540 확정 조문](https://bills.nhliberty.org/bills/2026/SB540/revision/52678) — 제262장의 제3자 사본, 2026년 12월 22일에 읽음. 주 의회 사이트는 빈 응답을 돌려줌
 - [New Hampshire Liberty Alliance: SB 540 진행 경과](https://bills.nhliberty.org/bills/2026/SB540) — 서명과 위원회 경과, 2026년 12월 22일에 읽음

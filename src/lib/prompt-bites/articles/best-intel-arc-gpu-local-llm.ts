@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Best GPU Under $300 for Local LLMs](/prompt-bites/best-gpu-under-300-local-llm): the Arc B570 under that line, the used RTX 3060 12GB just above it',
           '[MLX vs Ollama vs llama.cpp](/prompt-bites/mlx-vs-ollama-vs-llamacpp): how the inference engines differ',
-          '[GPU Buying Guide for Local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm-2026): options across other budgets',
+          '[GPU Buying Guide for Local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm): options across other budgets',
         ],
       },
     },
@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[أفضل بطاقة تحت 300 دولار للنماذج المحلية](/ar/prompt-bites/best-gpu-under-300-local-llm): بطاقة Arc B570 تحت الحد، وRTX 3060 12GB المستعملة فوقه بقليل',
           '[MLX مقابل Ollama مقابل llama.cpp](/ar/prompt-bites/mlx-vs-ollama-vs-llamacpp): الفروق بين محركات الاستدلال',
-          '[دليل شراء بطاقات الرسومات للنماذج المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026): خيارات لميزانيات أخرى',
+          '[دليل شراء بطاقات الرسومات للنماذج المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm): خيارات لميزانيات أخرى',
         ],
       },
     },
@@ -475,7 +475,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Beste GPU unter 300 $ für lokale LLMs](/de/prompt-bites/best-gpu-under-300-local-llm): die Arc B570 darunter, die gebrauchte RTX 3060 12GB knapp darüber',
           '[MLX vs. Ollama vs. llama.cpp](/de/prompt-bites/mlx-vs-ollama-vs-llamacpp): wie sich die Inferenz-Engines unterscheiden',
-          '[GPU-Kaufberatung für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026): Optionen für andere Budgets',
+          '[GPU-Kaufberatung für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm): Optionen für andere Budgets',
         ],
       },
     },
@@ -634,7 +634,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Mejor GPU por menos de $300 para LLM locales](/es/prompt-bites/best-gpu-under-300-local-llm): la Arc B570 por debajo y la RTX 3060 12GB usada justo por encima',
           '[MLX vs Ollama vs llama.cpp](/es/prompt-bites/mlx-vs-ollama-vs-llamacpp): diferencias entre motores de inferencia',
-          '[Guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026): opciones para otros presupuestos',
+          '[Guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm): opciones para otros presupuestos',
         ],
       },
     },
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Meilleur GPU à moins de 300 $ pour les LLM locaux](/fr/prompt-bites/best-gpu-under-300-local-llm) : l’Arc B570 sous ce seuil, la RTX 3060 12 Go d’occasion juste au-dessus',
           '[MLX vs Ollama vs llama.cpp](/fr/prompt-bites/mlx-vs-ollama-vs-llamacpp) : les différences entre moteurs d’inférence',
-          '[Guide d’achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) : les options pour d’autres budgets',
+          '[Guide d’achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm) : les options pour d’autres budgets',
         ],
       },
     },
@@ -937,7 +937,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[300ドル以下のローカルLLM向けGPU](/ja/prompt-bites/best-gpu-under-300-local-llm)：300ドル以下のArc B570と、少し超える中古RTX 3060 12GB',
           '[MLX・Ollama・llama.cppの比較](/ja/prompt-bites/mlx-vs-ollama-vs-llamacpp)：推論エンジンの違い',
-          '[ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026)：ほかの予算の選択肢',
+          '[ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm)：ほかの予算の選択肢',
         ],
       },
     },
@@ -1087,7 +1087,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[300달러 이하 로컬 LLM GPU](/ko/prompt-bites/best-gpu-under-300-local-llm): 기준선 아래의 Arc B570, 조금 위의 중고 RTX 3060 12GB',
           '[MLX, Ollama, llama.cpp 비교](/ko/prompt-bites/mlx-vs-ollama-vs-llamacpp): 추론 엔진의 차이',
-          '[로컬 LLM GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026): 다른 예산의 선택지',
+          '[로컬 LLM GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm): 다른 예산의 선택지',
         ],
       },
     },
@@ -1246,7 +1246,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Melhor GPU abaixo de US$ 300 para LLMs locais](/pt/prompt-bites/best-gpu-under-300-local-llm): a Arc B570 abaixo desse valor e a RTX 3060 12GB usada um pouco acima',
           '[MLX vs Ollama vs llama.cpp](/pt/prompt-bites/mlx-vs-ollama-vs-llamacpp): como os motores de inferência diferem',
-          '[Guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026): opções para outros orçamentos',
+          '[Guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm): opções para outros orçamentos',
         ],
       },
     },
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[300美元以内本地LLM显卡](/zh/prompt-bites/best-gpu-under-300-local-llm)：300美元以内的Arc B570，以及略超预算的二手RTX 3060 12GB',
           '[MLX、Ollama与llama.cpp对比](/zh/prompt-bites/mlx-vs-ollama-vs-llamacpp)：推理引擎有何不同',
-          '[本地LLM显卡购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026)：其他预算的选择',
+          '[本地LLM显卡购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm)：其他预算的选择',
         ],
       },
     },

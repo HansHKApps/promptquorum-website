@@ -199,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "What if we need cloud scale but must meet GDPR?",
-            "a": "See our [EU cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr-2026) for providers and the transfer questions to ask. Transfers and processor terms still need a legal assessment."
+            "a": "See our [EU cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr) for providers and the transfer questions to ask. Transfers and processor terms still need a legal assessment."
           }
         ]
       },
@@ -316,7 +316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "What if we need cloud scale but must meet GDPR?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "See our [EU cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr-2026) for providers and the transfer questions to ask. Transfers and processor terms still need a legal assessment."
+            "text": "See our [EU cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr) for providers and the transfer questions to ask. Transfers and processor terms still need a legal assessment."
           }
         }
       ]
@@ -540,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Y si necesitamos escala en la nube pero debemos cumplir el RGPD?",
-            "a": "Consulta nuestra [comparativa de GPU en la nube de la UE](/es/local-llms/eu-cloud-gpu-gdpr-2026) con proveedores y las preguntas de transferencia que conviene hacer. Las transferencias y los términos de encargado siguen requiriendo una evaluación jurídica."
+            "a": "Consulta nuestra [comparativa de GPU en la nube de la UE](/es/local-llms/eu-cloud-gpu-gdpr) con proveedores y las preguntas de transferencia que conviene hacer. Las transferencias y los términos de encargado siguen requiriendo una evaluación jurídica."
           }
         ]
       },
@@ -657,7 +657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Y si necesitamos escala en la nube pero debemos cumplir el RGPD?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Consulta nuestra [comparativa de GPU en la nube de la UE](/es/local-llms/eu-cloud-gpu-gdpr-2026) con proveedores y las preguntas de transferencia que conviene hacer. Las transferencias y los términos de encargado siguen requiriendo una evaluación jurídica."
+            "text": "Consulta nuestra [comparativa de GPU en la nube de la UE](/es/local-llms/eu-cloud-gpu-gdpr) con proveedores y las preguntas de transferencia que conviene hacer. Las transferencias y los términos de encargado siguen requiriendo una evaluación jurídica."
           }
         }
       ]
@@ -881,7 +881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ماذا لو احتجنا إلى نطاق سحابي لكن يجب الالتزام بـ GDPR؟",
-            "a": "راجع [مقارنة وحدات GPU السحابية في الاتحاد الأوروبي](/ar/local-llms/eu-cloud-gpu-gdpr-2026) للاطلاع على المزودين وأسئلة النقل المطلوب طرحها. ما زال النقل وشروط المعالجة يتطلبان تقييمًا قانونيًا."
+            "a": "راجع [مقارنة وحدات GPU السحابية في الاتحاد الأوروبي](/ar/local-llms/eu-cloud-gpu-gdpr) للاطلاع على المزودين وأسئلة النقل المطلوب طرحها. ما زال النقل وشروط المعالجة يتطلبان تقييمًا قانونيًا."
           }
         ]
       },
@@ -1000,7 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "ماذا لو احتجنا إلى نطاق سحابي لكن يجب الالتزام بـ GDPR؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "راجع [مقارنة وحدات GPU السحابية في الاتحاد الأوروبي](/ar/local-llms/eu-cloud-gpu-gdpr-2026) للاطلاع على المزودين وأسئلة النقل المطلوب طرحها. ما زال النقل وشروط المعالجة يتطلبان تقييمًا قانونيًا."
+            "text": "راجع [مقارنة وحدات GPU السحابية في الاتحاد الأوروبي](/ar/local-llms/eu-cloud-gpu-gdpr) للاطلاع على المزودين وأسئلة النقل المطلوب طرحها. ما زال النقل وشروط المعالجة يتطلبان تقييمًا قانونيًا."
           }
         }
       ]
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "E se precisarmos de escala em nuvem mas tivermos de atender ao GDPR?",
-            "a": "Veja nossa [comparação de GPUs em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr-2026) com provedores e as perguntas de transferência a fazer. Transferências e termos de operador ainda exigem avaliação jurídica."
+            "a": "Veja nossa [comparação de GPUs em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr) com provedores e as perguntas de transferência a fazer. Transferências e termos de operador ainda exigem avaliação jurídica."
           }
         ]
       },
@@ -1342,7 +1342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "E se precisarmos de escala em nuvem mas tivermos de atender ao GDPR?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Veja nossa [comparação de GPUs em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr-2026) com provedores e as perguntas de transferência a fazer. Transferências e termos de operador ainda exigem avaliação jurídica."
+            "text": "Veja nossa [comparação de GPUs em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr) com provedores e as perguntas de transferência a fazer. Transferências e termos de operador ainda exigem avaliação jurídica."
           }
         }
       ]
@@ -1567,7 +1567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Was, wenn wir Cloud-Skalierung brauchen, aber die DSGVO einhalten müssen?",
-            "a": "Siehe unseren [Vergleich von EU-Cloud-GPUs](/de/local-llms/eu-cloud-gpu-gdpr-2026) mit Anbietern und den Fragen zur Übermittlung. Übermittlungen und Auftragsverarbeitung brauchen weiterhin eine rechtliche Prüfung."
+            "a": "Siehe unseren [Vergleich von EU-Cloud-GPUs](/de/local-llms/eu-cloud-gpu-gdpr) mit Anbietern und den Fragen zur Übermittlung. Übermittlungen und Auftragsverarbeitung brauchen weiterhin eine rechtliche Prüfung."
           }
         ]
       },
@@ -1683,7 +1683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Was, wenn wir Cloud-Skalierung brauchen, aber die DSGVO einhalten müssen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Siehe unseren [Vergleich von EU-Cloud-GPUs](/de/local-llms/eu-cloud-gpu-gdpr-2026) mit Anbietern und den Fragen zur Übermittlung. Übermittlungen und Auftragsverarbeitung brauchen weiterhin eine rechtliche Prüfung."
+            "text": "Siehe unseren [Vergleich von EU-Cloud-GPUs](/de/local-llms/eu-cloud-gpu-gdpr) mit Anbietern und den Fragen zur Übermittlung. Übermittlungen und Auftragsverarbeitung brauchen weiterhin eine rechtliche Prüfung."
           }
         }
       ]
@@ -1907,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Et si nous avons besoin d'échelle en nuage tout en respectant le RGPD ?",
-            "a": "Consultez notre [comparatif des GPU en nuage dans l'UE](/fr/local-llms/eu-cloud-gpu-gdpr-2026) pour les fournisseurs et les questions de transfert à poser. Transferts et clauses de sous-traitance exigent toujours une analyse juridique."
+            "a": "Consultez notre [comparatif des GPU en nuage dans l'UE](/fr/local-llms/eu-cloud-gpu-gdpr) pour les fournisseurs et les questions de transfert à poser. Transferts et clauses de sous-traitance exigent toujours une analyse juridique."
           }
         ]
       },
@@ -2023,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Et si nous avons besoin d'échelle en nuage tout en respectant le RGPD ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Consultez notre [comparatif des GPU en nuage dans l'UE](/fr/local-llms/eu-cloud-gpu-gdpr-2026) pour les fournisseurs et les questions de transfert à poser. Transferts et clauses de sous-traitance exigent toujours une analyse juridique."
+            "text": "Consultez notre [comparatif des GPU en nuage dans l'UE](/fr/local-llms/eu-cloud-gpu-gdpr) pour les fournisseurs et les questions de transfert à poser. Transferts et clauses de sous-traitance exigent toujours une analyse juridique."
           }
         }
       ]
@@ -2247,7 +2247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "クラウドの規模が必要だが、GDPRも満たす必要がある場合は?",
-            "a": "[EUクラウドGPU比較](/ja/local-llms/eu-cloud-gpu-gdpr-2026)で、提供者と確認すべき移転上の論点を参照してください。移転や処理者条項には、引き続き法的な評価が必要です。"
+            "a": "[EUクラウドGPU比較](/ja/local-llms/eu-cloud-gpu-gdpr)で、提供者と確認すべき移転上の論点を参照してください。移転や処理者条項には、引き続き法的な評価が必要です。"
           }
         ]
       },
@@ -2362,7 +2362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "クラウドの規模が必要だが、GDPRも満たす必要がある場合は?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "[EUクラウドGPU比較](/ja/local-llms/eu-cloud-gpu-gdpr-2026)で、提供者と確認すべき移転上の論点を参照してください。移転や処理者条項には、引き続き法的な評価が必要です。"
+            "text": "[EUクラウドGPU比較](/ja/local-llms/eu-cloud-gpu-gdpr)で、提供者と確認すべき移転上の論点を参照してください。移転や処理者条項には、引き続き法的な評価が必要です。"
           }
         }
       ]
@@ -2586,7 +2586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "需要云端规模但又必须满足 GDPR,怎么办?",
-            "a": "请参阅我们的[欧盟云 GPU 对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026),了解服务商以及应提出的传输问题。传输和处理者条款仍需要法律评估。"
+            "a": "请参阅我们的[欧盟云 GPU 对比](/zh/local-llms/eu-cloud-gpu-gdpr),了解服务商以及应提出的传输问题。传输和处理者条款仍需要法律评估。"
           }
         ]
       },
@@ -2701,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "需要云端规模但又必须满足 GDPR,怎么办?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "请参阅我们的[欧盟云 GPU 对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026),了解服务商以及应提出的传输问题。传输和处理者条款仍需要法律评估。"
+            "text": "请参阅我们的[欧盟云 GPU 对比](/zh/local-llms/eu-cloud-gpu-gdpr),了解服务商以及应提出的传输问题。传输和处理者条款仍需要法律评估。"
           }
         }
       ]
@@ -2925,7 +2925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "클라우드 규모가 필요하지만 GDPR도 충족해야 한다면?",
-            "a": "공급자와 물어볼 이전 관련 질문은 [EU 클라우드 GPU 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참고하십시오. 이전과 처리자 조건에는 여전히 법적 평가가 필요합니다."
+            "a": "공급자와 물어볼 이전 관련 질문은 [EU 클라우드 GPU 비교](/ko/local-llms/eu-cloud-gpu-gdpr)를 참고하십시오. 이전과 처리자 조건에는 여전히 법적 평가가 필요합니다."
           }
         ]
       },
@@ -3042,7 +3042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "클라우드 규모가 필요하지만 GDPR도 충족해야 한다면?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "공급자와 물어볼 이전 관련 질문은 [EU 클라우드 GPU 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참고하십시오. 이전과 처리자 조건에는 여전히 법적 평가가 필요합니다."
+            "text": "공급자와 물어볼 이전 관련 질문은 [EU 클라우드 GPU 비교](/ko/local-llms/eu-cloud-gpu-gdpr)를 참고하십시오. 이전과 처리자 조건에는 여전히 법적 평가가 필요합니다."
           }
         }
       ]

@@ -218,7 +218,7 @@
 - [Maid Test](/de/power-local-llm/maid-review): offene App für lokale GGUF oder entfernte Anbieter.
 - [RikkaHub Test](/de/power-local-llm/rikkahub-review): ein Android-Client für mehrere Anbieter.
 - [LiteLLM Test](/de/power-local-llm/litellm-review): der serverseitige Weg zu einem Endpunkt.
-- [Beste lokale LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android-2026): die Übersicht.
+- [Beste lokale LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android): die Übersicht.
 - Ollama Local AI, análisis: ahora es AI Workspace, LLM & Terminal
 - Ollama Local AI: ahora AI Workspace para Android
 - Ollama Local AI, una app de Android independiente y de terceros, figura ahora en Google Play como [AI Workspace: LLM & Terminal](https://play.google.com/store/apps/details?id=com.llmproxy) (mismo paquete com.llmproxy, desarrollador FreeRouter Team). No es el software Ollama ni la hace el proyecto Ol
@@ -333,7 +333,7 @@
 - [Análisis de Maid](/es/power-local-llm/maid-review): app abierta para GGUF local o remoto.
 - [Análisis de RikkaHub](/es/power-local-llm/rikkahub-review): cliente Android multiproveedor.
 - [Análisis de LiteLLM](/es/power-local-llm/litellm-review): la vía en servidor hacia un único endpoint.
-- [Mejores apps de LLM local para Android 2026](/es/power-local-llm/best-local-llm-apps-android-2026): el panorama.
+- [Mejores apps de LLM local para Android 2026](/es/power-local-llm/best-local-llm-apps-android): el panorama.
 - Ollama Local AI avis : devenu AI Workspace, LLM & Terminal
 - Avis Ollama Local AI : devenu AI Workspace sur Android
 - Ollama Local AI, application Android tierce et indépendante, figure désormais sur Google Play sous le nom [AI Workspace: LLM & Terminal](https://play.google.com/store/apps/details?id=com.llmproxy) (même paquet com.llmproxy, développeur FreeRouter Team). Ce n\'est ni le logiciel Ollama ni une applica
@@ -445,7 +445,7 @@
 - [Avis Maid](/fr/power-local-llm/maid-review) : application ouverte pour GGUF local ou fournisseurs distants.
 - [Avis RikkaHub](/fr/power-local-llm/rikkahub-review) : client Android multi-fournisseurs.
 - [Avis LiteLLM](/fr/power-local-llm/litellm-review) : la voie côté serveur vers un seul point d\'accès.
-- [Meilleures apps LLM locales Android 2026](/fr/power-local-llm/best-local-llm-apps-android-2026) : le panorama.
+- [Meilleures apps LLM locales Android 2026](/fr/power-local-llm/best-local-llm-apps-android) : le panorama.
 - Ollama Local AI レビュー：現在はAI Workspace
 - Ollama Local AI レビュー：改名と機能
 - 独立した第三者製AndroidアプリのOllama Local AIは、現在Google Playで[AI Workspace: LLM & Terminal](https://play.google.com/store/apps/details?id=com.llmproxy)という名称で掲載されています（パッケージは同じcom.llmproxy、開発者はFreeRouter Team）。OllamaのソフトウェアでもOllamaプロジェクト製でもありません。掲載内容は、自分のOllamaサーバーとクラウドAI向けのクライアント、LANルーター兼プロキシ、MCPとエージェント、Linuxター
@@ -538,7 +538,7 @@
 - [Maidレビュー](/ja/power-local-llm/maid-review)：ローカルGGUFと遠隔接続に対応。
 - [RikkaHubレビュー](/ja/power-local-llm/rikkahub-review)：複数事業者対応のAndroidクライアント。
 - [LiteLLMレビュー](/ja/power-local-llm/litellm-review)：サーバー側で窓口を一本化する方法。
-- [2026年版Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026)：まとめ。
+- [2026年版Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android)：まとめ。
 - Ollama Local AI: análise do app, agora AI Workspace
 - Análise Ollama Local AI: agora AI Workspace no Android
 - O Ollama Local AI, um app Android independente e de terceiros, agora aparece no Google Play como [AI Workspace: LLM & Terminal](https://play.google.com/store/apps/details?id=com.llmproxy) (mesmo pacote com.llmproxy, desenvolvedor FreeRouter Team). Não é o software Ollama nem é feito pelo projeto Oll
@@ -648,7 +648,7 @@
 - [Análise do Maid](/pt/power-local-llm/maid-review): app aberto para GGUF local ou remoto.
 - [Análise do RikkaHub](/pt/power-local-llm/rikkahub-review): cliente Android com vários provedores.
 - [Análise do LiteLLM](/pt/power-local-llm/litellm-review): o caminho no servidor para um único endpoint.
-- [Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android-2026): o panorama.
+- [Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android): o panorama.
 - مراجعة Ollama Local AI: أصبح الآن AI Workspace
 - مراجعة Ollama Local AI: أصبح AI Workspace
 - تطبيق Ollama Local AI، وهو تطبيق أندرويد مستقل من طرف ثالث، مدرج الآن في Google Play باسم [AI Workspace: LLM & Terminal](https://play.google.com/store/apps/details?id=com.llmproxy) (الحزمة نفسها com.llmproxy والمطوّر FreeRouter Team). وهو ليس برنامج Ollama ولا من إنتاج مشروع Ollama. تصف الصفحة عميلا
@@ -754,7 +754,7 @@
 - [مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review): محادثة مفتوحة المصدر على الجهاز.
 - [مراجعة Maid](/ar/power-local-llm/maid-review): تطبيق مفتوح للنماذج المحلية أو البعيدة.
 - [مراجعة LiteLLM](/ar/power-local-llm/litellm-review): توحيد الواجهة على الخادم.
-- [أفضل تطبيقات النماذج المحلية لأندرويد 2026](/ar/power-local-llm/best-local-llm-apps-android-2026): نظرة أوسع.
+- [أفضل تطبيقات النماذج المحلية لأندرويد 2026](/ar/power-local-llm/best-local-llm-apps-android): نظرة أوسع.
 - Ollama Local AI 评测：现已更名为 AI Workspace
 - Ollama Local AI 评测：改名后的功能
 - 独立第三方 Android 应用 Ollama Local AI 现在在 Google Play 上名为 [AI Workspace: LLM & Terminal](https://play.google.com/store/apps/details?id=com.llmproxy)（包名仍为 com.llmproxy，开发者 FreeRouter Team）。它不是 Ollama 软件，也并非 Ollama 项目出品。当前页面描述的是：连接自有 Ollama 服务器和云端 AI 的客户端、局域网路由与代理、MCP 与智能体、Linux 终端和应用构建器。本文依据该页面、开发者的隐私政策和网
@@ -844,7 +844,7 @@
 - [Maid 评测](/zh/power-local-llm/maid-review)：支持本地 GGUF 或远程服务的开源应用。
 - [RikkaHub 评测](/zh/power-local-llm/rikkahub-review)：多服务商 Android 客户端。
 - [LiteLLM 评测](/zh/power-local-llm/litellm-review)：在服务器端统一接口的做法。
-- [2026 年 Android 本地 LLM 应用推荐](/zh/power-local-llm/best-local-llm-apps-android-2026)：更全面的汇总。
+- [2026 年 Android 本地 LLM 应用推荐](/zh/power-local-llm/best-local-llm-apps-android)：更全面的汇总。
 - Ollama Local AI 리뷰: 이제 AI Workspace로 이름 변경
 - Ollama Local AI 리뷰: AI Workspace로 변경
 - 독립적인 서드파티 Android 앱 Ollama Local AI는 현재 Google Play에 [AI Workspace: LLM & Terminal](https://play.google.com/store/apps/details?id=com.llmproxy)이라는 이름으로 등록되어 있습니다(패키지는 동일한 com.llmproxy, 개발자 FreeRouter Team). Ollama 소프트웨어가 아니며 Ollama 프로젝트가 만든 것도 아닙니다. 현재 설명은 자체 Ollama 서버와 클라우드 AI용 클라이언트, LAN 라우터·프록시, 
@@ -940,4 +940,4 @@
 - [Maid 리뷰](/ko/power-local-llm/maid-review): 로컬 GGUF 또는 원격 공급자용 앱.
 - [RikkaHub 리뷰](/ko/power-local-llm/rikkahub-review): 여러 공급자를 지원하는 Android 클라이언트.
 - [LiteLLM 리뷰](/ko/power-local-llm/litellm-review): 서버에서 창구를 하나로 만드는 방법.
-- [2026년 Android 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-android-2026): 전체 정리.
+- [2026년 Android 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-android): 전체 정리.

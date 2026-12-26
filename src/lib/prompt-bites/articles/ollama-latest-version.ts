@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Beginner',
     audience: 'Developers keeping Ollama up to date',
-    parentArticle: '/local-llms/local-llm-model-updates-2026',
+    parentArticle: '/local-llms/local-llm-model-updates',
     siblingBites: ['best-ollama-models-right-now', 'can-you-run-qwen3-on-ollama'],
     is_living_page: true,
     quickAnswerTop: {
@@ -56,7 +56,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Updating keeps your downloaded models, but check your free disk space first.</strong> After the v0.40 model upgrade, Ollama keeps the original copy as a backup so you can downgrade safely. The <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2 release notes</a> say a future release will remove these backups automatically and give a command to remove them now.',
           'If you are several versions behind, run <code>ollama list</code> before updating to note your current models. This takes a few seconds and lets you check afterwards that they all still run.',
-          'For a complete changelog of what each Ollama release changed and which model families benefit, see the <a href="/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">local LLM model updates guide for 2026</a>.',
+          'For a complete changelog of what each Ollama release changed and which model families benefit, see the <a href="/local-llms/local-llm-model-updates" class="text-primary hover:underline">local LLM model updates guide for 2026</a>.',
         ],
         columns: ['Platform', 'Update Method', 'Notes'],
         rows: [
@@ -146,7 +146,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Ein Update behält Ihre Modelle, prüfen Sie aber vorher den freien Speicherplatz.</strong> Nach der Modellaktualisierung seit v0.40 bewahrt Ollama die Originalkopie als Backup auf, damit ein Downgrade möglich bleibt. Laut den <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">Release-Notes zu v0.40.2</a> entfernt eine spätere Version diese Backups automatisch; dort steht auch ein Befehl zum sofortigen Löschen.',
           'Wenn Sie mehrere Versionen zurückliegen, notieren Sie vor dem Update mit <code>ollama list</code> Ihre Modelle. Das dauert wenige Sekunden, und Sie können danach prüfen, ob alle noch laufen.',
-          'Für ein vollständiges Changelog der Änderungen je Ollama-Release und welche Modellfamilien davon profitieren, lesen Sie den <a href="/de/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">Leitfaden zu lokalen LLM-Modell-Updates 2026</a>.',
+          'Für ein vollständiges Changelog der Änderungen je Ollama-Release und welche Modellfamilien davon profitieren, lesen Sie den <a href="/de/local-llms/local-llm-model-updates" class="text-primary hover:underline">Leitfaden zu lokalen LLM-Modell-Updates 2026</a>.',
         ],
         columns: ['Plattform', 'Updatemethode', 'Hinweise'],
         rows: [
@@ -236,7 +236,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>La mise à jour conserve vos modèles, mais vérifiez d’abord l’espace disque libre.</strong> Après la mise à niveau des modèles introduite avec la v0.40, Ollama garde la copie d’origine en sauvegarde pour permettre un retour en arrière. Les <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">notes de la v0.40.2</a> indiquent qu’une future version supprimera ces sauvegardes automatiquement et donnent une commande pour le faire dès maintenant.',
           'Si vous avez plusieurs versions de retard, lancez <code>ollama list</code> avant la mise à jour pour noter vos modèles. Cela prend quelques secondes et permet de vérifier ensuite qu’ils fonctionnent tous.',
-          'Pour un journal complet des modifications de chaque release Ollama et des familles de modèles concernées, consultez le <a href="/fr/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">guide des mises à jour de modèles LLM locaux 2026</a>.',
+          'Pour un journal complet des modifications de chaque release Ollama et des familles de modèles concernées, consultez le <a href="/fr/local-llms/local-llm-model-updates" class="text-primary hover:underline">guide des mises à jour de modèles LLM locaux 2026</a>.',
         ],
         columns: ['Plateforme', 'Méthode de mise à jour', 'Remarques'],
         rows: [
@@ -326,7 +326,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>更新してもモデルは残りますが、先に空き容量を確認してください。</strong>v0.40以降のモデル更新後、Ollamaはダウングレードできるように元のコピーをバックアップとして保持します。<a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2のリリースノート</a>によると、将来の版でこのバックアップは自動削除される予定で、今すぐ削除するコマンドも掲載されています。',
           '何世代も古い版を使っている場合は、更新前に<code>ollama list</code>でモデルを控えておきましょう。数秒で済み、更新後にすべて動くか確認できます。',
-          '各Ollamaリリースの変更内容と恩恵を受けるモデルファミリーの詳細については、<a href="/ja/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">2026年ローカルLLMモデル更新ガイド</a>をご覧ください。',
+          '各Ollamaリリースの変更内容と恩恵を受けるモデルファミリーの詳細については、<a href="/ja/local-llms/local-llm-model-updates" class="text-primary hover:underline">2026年ローカルLLMモデル更新ガイド</a>をご覧ください。',
         ],
         columns: ['プラットフォーム', '更新方法', '備考'],
         rows: [
@@ -416,7 +416,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>更新会保留已下载的模型，但请先检查剩余磁盘空间。</strong>v0.40的模型升级完成后，Ollama会保留原始副本作为备份，以便安全降级。<a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2发布说明</a>称，未来版本会自动删除这些备份，并给出了立即删除的命令。',
           '如果落后了多个版本，更新前先运行<code>ollama list</code>记录现有模型。只需几秒钟，更新后即可逐一确认它们是否仍能运行。',
-          '有关每个Ollama版本更改内容及受益模型系列的完整变更日志，请参阅<a href="/zh/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">2026年本地LLM模型更新指南</a>。',
+          '有关每个Ollama版本更改内容及受益模型系列的完整变更日志，请参阅<a href="/zh/local-llms/local-llm-model-updates" class="text-primary hover:underline">2026年本地LLM模型更新指南</a>。',
         ],
         columns: ['平台', '更新方式', '备注'],
         rows: [
@@ -506,7 +506,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>A atualização mantém seus modelos, mas verifique antes o espaço livre em disco.</strong> Depois da atualização de modelos introduzida com a v0.40, o Ollama guarda a cópia original como backup para permitir voltar à versão anterior. As <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">notas da v0.40.2</a> dizem que uma versão futura removerá esses backups automaticamente e trazem um comando para removê-los agora.',
           'Se você está várias versões atrás, execute <code>ollama list</code> antes de atualizar para anotar seus modelos. Leva poucos segundos e permite conferir depois se todos continuam funcionando.',
-          'Para um registro completo de mudanças de cada lançamento do Ollama e quais famílias de modelos se beneficiam, consulte o <a href="/pt/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">guia de atualizações de modelos LLM locais para 2026</a>.',
+          'Para um registro completo de mudanças de cada lançamento do Ollama e quais famílias de modelos se beneficiam, consulte o <a href="/pt/local-llms/local-llm-model-updates" class="text-primary hover:underline">guia de atualizações de modelos LLM locais para 2026</a>.',
         ],
         columns: ['Plataforma', 'Método de atualização', 'Notas'],
         rows: [
@@ -596,7 +596,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Actualizar conserva tus modelos, pero comprueba antes el espacio libre en disco.</strong> Tras la actualización de modelos introducida con la v0.40, Ollama guarda la copia original como respaldo para poder volver atrás. Las <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">notas de la v0.40.2</a> dicen que una versión futura borrará estas copias automáticamente e incluyen un comando para borrarlas ya.',
           'Si llevas varias versiones de retraso, ejecuta <code>ollama list</code> antes de actualizar para anotar tus modelos. Son unos segundos y así puedes comprobar después que todos siguen funcionando.',
-          'Para un registro de cambios completo de cada lanzamiento de Ollama y qué familias de modelos se benefician, consulta la <a href="/es/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">guía de actualizaciones de modelos LLM locales para 2026</a>.',
+          'Para un registro de cambios completo de cada lanzamiento de Ollama y qué familias de modelos se benefician, consulta la <a href="/es/local-llms/local-llm-model-updates" class="text-primary hover:underline">guía de actualizaciones de modelos LLM locales para 2026</a>.',
         ],
         columns: ['Plataforma', 'Método de actualización', 'Notas'],
         rows: [
@@ -686,7 +686,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>التحديث يحافظ على نماذجك، لكن تحقق أولاً من المساحة الحرة على القرص.</strong> بعد ترقية النماذج التي بدأت مع v0.40، يحتفظ Ollama بالنسخة الأصلية احتياطياً لتتمكن من الرجوع بأمان. تذكر <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">ملاحظات الإصدار v0.40.2</a> أن إصداراً لاحقاً سيحذف هذه النسخ تلقائياً، وتتضمن أمراً لحذفها الآن.',
           'إذا كنت متأخراً بعدة إصدارات، فشغّل <code>ollama list</code> قبل التحديث لتسجيل نماذجك. يستغرق ذلك ثوانيَ، ويتيح لك التأكد بعدها من أنها ما زالت تعمل.',
-          'للاطلاع على سجل التغييرات الكامل لكل إصدار من Ollama وما تستفيد منه عائلات النماذج، راجع <a href="/ar/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">دليل تحديثات نماذج LLM المحلية لعام 2026</a>.',
+          'للاطلاع على سجل التغييرات الكامل لكل إصدار من Ollama وما تستفيد منه عائلات النماذج، راجع <a href="/ar/local-llms/local-llm-model-updates" class="text-primary hover:underline">دليل تحديثات نماذج LLM المحلية لعام 2026</a>.',
         ],
         columns: ['المنصة', 'طريقة التحديث', 'ملاحظات'],
         rows: [
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>업데이트해도 모델은 유지되지만, 먼저 디스크 여유 공간을 확인하십시오.</strong> v0.40의 모델 업그레이드 후 Ollama는 안전하게 다운그레이드할 수 있도록 원본을 백업으로 보관합니다. <a href="https://github.com/ollama/ollama/releases/tag/v0.40.2" class="text-primary hover:underline">v0.40.2 릴리스 노트</a>에 따르면 이후 버전에서 이 백업을 자동으로 삭제할 예정이며, 지금 삭제하는 명령도 안내되어 있습니다.',
           '여러 버전이 뒤처져 있다면 업데이트 전에 <code>ollama list</code>로 현재 모델을 기록해 두십시오. 몇 초면 되고, 업데이트 후 모두 실행되는지 확인할 수 있습니다.',
-          '각 Ollama 릴리스의 변경 내용과 혜택을 받는 모델 계열에 대한 전체 변경 로그는 <a href="/ko/local-llms/local-llm-model-updates-2026" class="text-primary hover:underline">2026년 로컬 LLM 모델 업데이트 가이드</a>를 참조하십시오.',
+          '각 Ollama 릴리스의 변경 내용과 혜택을 받는 모델 계열에 대한 전체 변경 로그는 <a href="/ko/local-llms/local-llm-model-updates" class="text-primary hover:underline">2026년 로컬 LLM 모델 업데이트 가이드</a>를 참조하십시오.',
         ],
         columns: ['플랫폼', '업데이트 방법', '참고 사항'],
         rows: [

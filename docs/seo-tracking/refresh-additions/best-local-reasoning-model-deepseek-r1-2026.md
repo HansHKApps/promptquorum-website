@@ -374,7 +374,7 @@
 - 上下文也占显存：显存低于 24 GiB 时 Ollama 默认 4k token，32B 文件加 32K 缓存会超过 24 GB（见配置提示）。
 - 每个蒸馏模型一条命令即可安装，例如 `ollama run deepseek-r1:14b`；DeepSeek 推荐温度 0.6，原始蒸馏模型不使用系统提示。
 - R1 已不是 DeepSeek 的当前一代（当前是 DeepSeek-V4）；R1 蒸馏模型是独立发布的开放权重，仍可本地运行。本页只排序推理能力；编程请看 DeepSeek 与 Qwen 本地编程指南。
-- 容易混淆的一点：DeepSeek-V3 是聊天模型，DeepSeek-R1 是推理模型。两者架构同源，但针对不同任务调优，现在都已是上一代；V4-Flash 的模型卡在一个模型里列出了三种推理强度模式（Non-think、Think High、Think Max）。要在自己的硬件上逐步解题，R1 蒸馏模型仍是实用的选择。蒸馏保留和丢失了什么，PromptQuorum 在 [DeepSeek-R1 与蒸馏模型对比](/zh/power-local-llm/deepseek-r1-vs-distills-explained-2026) 中有说明。
+- 容易混淆的一点：DeepSeek-V3 是聊天模型，DeepSeek-R1 是推理模型。两者架构同源，但针对不同任务调优，现在都已是上一代；V4-Flash 的模型卡在一个模型里列出了三种推理强度模式（Non-think、Think High、Think Max）。要在自己的硬件上逐步解题，R1 蒸馏模型仍是实用的选择。蒸馏保留和丢失了什么，PromptQuorum 在 [DeepSeek-R1 与蒸馏模型对比](/zh/power-local-llm/deepseek-r1-vs-distills-explained) 中有说明。
 - DeepSeek 发布了 6 个 R1 官方蒸馏模型，每个都是用完整 671B R1 生成的推理轨迹微调一个现有开源基础模型得到的。基础模型分别是 Qwen2.5-Math（1.5B、7B）、Llama-3.1（8B）、Qwen2.5（14B、32B）和 Llama-3.3-70B-Instruct（70B）。文件大小为 Ollama 的 Q4_K_M 下载大小；列出更大显存的指南通常按 8 位或 16 位权重、或较长上下文计算。
 - 在 Ollama 中，标签 `deepseek-r1:8b` 对应 DeepSeek-R1-0528-Qwen3-8B（5.2 GB，MIT，基于 Qwen3-8B-Base）；Llama 8B 蒸馏模型是 `deepseek-r1:8b-llama-distill-q4_K_M`（4.9 GB）。许可证以 DeepSeek 模型卡所述为准；商用前请阅读模型卡和基础模型的许可证。本文不构成法律意见。
 - DeepSeek-R1 蒸馏模型的显存档位：1.5B 可用 4 GB 或 CPU，7B 和 8B 需要 8 GB，14B 需要 16 GB，32B 在短上下文下需要 24 GB，70B 需要两张 GPU 共 48 GB。

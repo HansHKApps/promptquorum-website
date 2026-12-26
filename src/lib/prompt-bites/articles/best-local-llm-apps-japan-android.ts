@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Xperia 1 VI', 'Xperia 5 V', 'Xperia 10 VI', 'Samsung Galaxy S24'],
     educationalLevel: 'Intermediate',
     audience: 'Android users in Japan running local LLMs',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-ollama-models-4gb-vram', 'best-local-llm-apps-android'],
     is_living_page: false,
     quickAnswerTop: {
@@ -130,7 +130,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Qwen3.5 4B (qwen3.5:4b, 3.3–4.0 GB in Ollama) is the lightweight pick for mid-range phones. [Ollama](https://ollama.com/library/qwen3.5) lists Qwen3.5 as supporting 201 languages and dialects but does not rate Japanese separately, so test it on your own prompts. It can fit in 6 GB RAM but is tight; 8 GB is more comfortable.',
           'Llama-3-ELYZA-JP-8B is a Japanese-adapted Llama 3 8B from ELYZA. The Q4_K_M GGUF is 4.92 GB ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) under the Meta Llama 3 Community License, so plan on 8 GB RAM. Use it for Japanese writing and instruction-following where a Japanese-specific model is preferred. It replaces the older "ELYZA-7B" name used on this page earlier.',
           'Qwen3.5 9B (qwen3.5:9b, 6.6–7.6 GB in Ollama) is the multilingual pick for Japanese, Chinese and English in one conversation. Plan on 12 GB RAM or more; it will be slow on phones. It replaces Qwen3 8B, which this page recommended before.',
-          'Rinna 3.6B (MIT licence, 2023) is Japanese-native but is published as Transformers weights rather than an official GGUF, so it does not load in these apps without a community conversion. Japanese text usually needs more tokens than English for the same content, so expect fewer tokens per second than English benchmarks suggest. For CPU-only picks see <a href="/local-llms/best-cpu-only-llm" class="text-primary hover:underline">best CPU-only LLMs</a>; for the full app comparison see the <a href="/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">best local LLM apps for Android guide</a>.',
+          'Rinna 3.6B (MIT licence, 2023) is Japanese-native but is published as Transformers weights rather than an official GGUF, so it does not load in these apps without a community conversion. Japanese text usually needs more tokens than English for the same content, so expect fewer tokens per second than English benchmarks suggest. For CPU-only picks see <a href="/local-llms/best-cpu-only-llm" class="text-primary hover:underline">best CPU-only LLMs</a>; for the full app comparison see the <a href="/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">best local LLM apps for Android guide</a>.',
         ],
       },
       termux: {
@@ -185,7 +185,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Run a local LLM on Xperia](/prompt-bites/run-local-llm-on-xperia-japan)',
           '[Best Ollama models for 4 GB VRAM](/prompt-bites/best-ollama-models-4gb-vram)',
-          '[Best local LLM apps for Android](/power-local-llm/best-local-llm-apps-android-2026)',
+          '[Best local LLM apps for Android](/power-local-llm/best-local-llm-apps-android)',
           '[Best CPU-only LLMs](/local-llms/best-cpu-only-llm)',
           '[MLC Chat review](/power-local-llm/mlc-chat-review)',
         ],
@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Xperia 1 VI', 'Xperia 5 V', 'Xperia 10 VI', 'Samsung Galaxy S24'],
     educationalLevel: 'Intermediate',
     audience: 'Android-Nutzer in Japan, die lokale LLMs betreiben',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-ollama-models-4gb-vram', 'best-local-llm-apps-android'],
     is_living_page: false,
     quickAnswerTop: {
@@ -280,7 +280,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 GB in Ollama) ist die leichte Wahl für Mittelklasse-Smartphones. [Ollama](https://ollama.com/library/qwen3.5) nennt für Qwen3.5 Unterstützung für 201 Sprachen und Dialekte, bewertet Japanisch aber nicht separat — testen Sie es mit eigenen Prompts. Mit 6 GB RAM ist es knapp; 8 GB sind komfortabler.',
           'Llama-3-ELYZA-JP-8B ist ein auf Japanisch angepasstes Llama 3 8B von ELYZA. Das Q4_K_M-GGUF ist 4,92 GB groß ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) und steht unter der Meta Llama 3 Community License; rechnen Sie mit 8 GB RAM. Einsatz für japanisches Schreiben und Instruktionsbefolgung, wenn ein japanspezifisches Modell gewünscht ist. Es ersetzt den früher auf dieser Seite genannten Namen „ELYZA-7B“.',
           'Qwen3.5 9B (qwen3.5:9b, 6,6–7,6 GB in Ollama) ist die mehrsprachige Wahl für Japanisch, Chinesisch und Englisch in einem Gespräch. Rechnen Sie mit 12 GB RAM oder mehr; auf Smartphones ist es langsam. Es ersetzt Qwen3 8B, das diese Seite zuvor empfohlen hat.',
-          'Rinna 3.6B (MIT-Lizenz, 2023) ist japanisch-nativ, wird aber als Transformers-Gewichte statt als offizielles GGUF veröffentlicht und lädt daher ohne Community-Konvertierung nicht in diesen Apps. Japanischer Text braucht meist mehr Tokens als englischer für denselben Inhalt, daher sind weniger Tokens pro Sekunde zu erwarten, als englische Benchmarks nahelegen. CPU-only-Empfehlungen finden Sie unter <a href="/de/local-llms/best-cpu-only-llm" class="text-primary hover:underline">beste CPU-only LLMs</a>; den vollständigen App-Vergleich im <a href="/de/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">Leitfaden für die besten lokalen LLM-Apps für Android</a>.',
+          'Rinna 3.6B (MIT-Lizenz, 2023) ist japanisch-nativ, wird aber als Transformers-Gewichte statt als offizielles GGUF veröffentlicht und lädt daher ohne Community-Konvertierung nicht in diesen Apps. Japanischer Text braucht meist mehr Tokens als englischer für denselben Inhalt, daher sind weniger Tokens pro Sekunde zu erwarten, als englische Benchmarks nahelegen. CPU-only-Empfehlungen finden Sie unter <a href="/de/local-llms/best-cpu-only-llm" class="text-primary hover:underline">beste CPU-only LLMs</a>; den vollständigen App-Vergleich im <a href="/de/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">Leitfaden für die besten lokalen LLM-Apps für Android</a>.',
         ],
       },
       termux: {
@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Lokales LLM auf dem Xperia ausführen](/de/prompt-bites/run-local-llm-on-xperia-japan)',
           '[Beste Ollama-Modelle für 4 GB VRAM](/de/prompt-bites/best-ollama-models-4gb-vram)',
-          '[Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android-2026)',
+          '[Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android)',
           '[Beste CPU-only LLMs](/de/local-llms/best-cpu-only-llm)',
           '[MLC-Chat-Test](/de/power-local-llm/mlc-chat-review)',
         ],
@@ -357,7 +357,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Xperia 1 VI', 'Xperia 5 V', 'Xperia 10 VI', 'Samsung Galaxy S24'],
     educationalLevel: 'Intermediate',
     audience: 'Utilisateurs Android au Japon utilisant des LLM locaux',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-ollama-models-4gb-vram', 'best-local-llm-apps-android'],
     is_living_page: false,
     quickAnswerTop: {
@@ -430,7 +430,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 Go dans Ollama) est le choix léger pour les téléphones milieu de gamme. [Ollama](https://ollama.com/library/qwen3.5) indique que Qwen3.5 prend en charge 201 langues et dialectes sans évaluer le japonais séparément ; testez-le avec vos propres prompts. Il tient dans 6 Go de RAM, mais de justesse ; 8 Go sont plus confortables.',
           'Llama-3-ELYZA-JP-8B est un Llama 3 8B adapté au japonais par ELYZA. Le GGUF Q4_K_M pèse 4,92 Go ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) sous la Meta Llama 3 Community License ; prévoyez 8 Go de RAM. Utilisez-le pour la rédaction en japonais et le suivi d\'instructions lorsqu\'un modèle spécifique au japonais est préféré. Il remplace le nom « ELYZA-7B » employé auparavant sur cette page.',
           'Qwen3.5 9B (qwen3.5:9b, 6,6–7,6 Go dans Ollama) est le choix multilingue pour le japonais, le chinois et l\'anglais dans une même conversation. Prévoyez 12 Go de RAM ou plus ; il sera lent sur téléphone. Il remplace Qwen3 8B, recommandé auparavant par cette page.',
-          'Rinna 3.6B (licence MIT, 2023) est natif japonais mais publié en poids Transformers plutôt qu\'en GGUF officiel ; il ne se charge donc pas dans ces apps sans conversion communautaire. Le texte japonais exige généralement plus de tokens que l\'anglais pour le même contenu : prévoyez moins de tokens par seconde que ne le suggèrent les benchmarks en anglais. Pour les modèles CPU seul, voir <a href="/fr/local-llms/best-cpu-only-llm" class="text-primary hover:underline">meilleurs LLM CPU seul</a> ; pour le comparatif complet des apps, voir le <a href="/fr/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guide des meilleures apps LLM locales pour Android</a>.',
+          'Rinna 3.6B (licence MIT, 2023) est natif japonais mais publié en poids Transformers plutôt qu\'en GGUF officiel ; il ne se charge donc pas dans ces apps sans conversion communautaire. Le texte japonais exige généralement plus de tokens que l\'anglais pour le même contenu : prévoyez moins de tokens par seconde que ne le suggèrent les benchmarks en anglais. Pour les modèles CPU seul, voir <a href="/fr/local-llms/best-cpu-only-llm" class="text-primary hover:underline">meilleurs LLM CPU seul</a> ; pour le comparatif complet des apps, voir le <a href="/fr/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">guide des meilleures apps LLM locales pour Android</a>.',
         ],
       },
       termux: {
@@ -485,7 +485,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Exécuter un LLM local sur Xperia](/fr/prompt-bites/run-local-llm-on-xperia-japan)',
           '[Meilleurs modèles Ollama pour 4 Go de VRAM](/fr/prompt-bites/best-ollama-models-4gb-vram)',
-          '[Meilleures apps LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android-2026)',
+          '[Meilleures apps LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android)',
           '[Meilleurs LLM CPU seul](/fr/local-llms/best-cpu-only-llm)',
           '[Test de MLC Chat](/fr/power-local-llm/mlc-chat-review)',
         ],
@@ -507,7 +507,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Xperia 1 VI', 'Xperia 5 V', 'Xperia 10 VI', 'Samsung Galaxy S24'],
     educationalLevel: 'Intermediate',
     audience: 'ローカルLLMを利用する日本のAndroidユーザー',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-ollama-models-4gb-vram', 'best-local-llm-apps-android'],
     is_living_page: false,
     quickAnswerTop: {
@@ -576,7 +576,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Qwen3.5 4B（qwen3.5:4b、Ollamaで3.3〜4.0 GB）はミドルレンジ端末向けの軽量な選択肢です。[Ollama](https://ollama.com/library/qwen3.5)はQwen3.5が201の言語と方言に対応するとしていますが、日本語の品質を個別には示していないため、自分のプロンプトで試してください。6 GBのRAMでは余裕が少なく、8 GBあると快適です。',
           'Llama-3-ELYZA-JP-8Bは、ELYZAがLlama 3 8Bを日本語向けに適応させたモデルです。Q4_K_MのGGUFは4.92 GB（[Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)）で、Meta Llama 3 Community Licenseに基づきます。目安は8 GBのRAMです。日本語特化モデルを使いたい日本語の文章作成や指示追従に向いています。このページで以前使っていた「ELYZA-7B」に代わるものです。',
           'Qwen3.5 9B（qwen3.5:9b、Ollamaで6.6〜7.6 GB）は、日本語・中国語・英語を1つの会話で扱う多言語向けの選択肢です。目安は12 GB以上のRAMで、スマートフォンでは動作が遅くなります。このページで以前推奨していたQwen3 8Bに代わるものです。',
-          'Rinna 3.6B（MITライセンス、2023年）は日本語ネイティブですが、公式GGUFではなくTransformers形式の重みで公開されているため、コミュニティによる変換なしではこれらのアプリで読み込めません。日本語は同じ内容でも英語よりトークン数が多くなる傾向があり、英語のベンチマークより毎秒トークン数は低くなります。CPUのみの選択肢は<a href="/ja/local-llms/best-cpu-only-llm" class="text-primary hover:underline">CPUのみで動くおすすめLLM</a>、アプリ全体の比較は<a href="/ja/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">Android向けローカルLLMアプリのガイド</a>を参照してください。',
+          'Rinna 3.6B（MITライセンス、2023年）は日本語ネイティブですが、公式GGUFではなくTransformers形式の重みで公開されているため、コミュニティによる変換なしではこれらのアプリで読み込めません。日本語は同じ内容でも英語よりトークン数が多くなる傾向があり、英語のベンチマークより毎秒トークン数は低くなります。CPUのみの選択肢は<a href="/ja/local-llms/best-cpu-only-llm" class="text-primary hover:underline">CPUのみで動くおすすめLLM</a>、アプリ全体の比較は<a href="/ja/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">Android向けローカルLLMアプリのガイド</a>を参照してください。',
         ],
       },
       termux: {
@@ -631,7 +631,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[XperiaでローカルLLMを動かす](/ja/prompt-bites/run-local-llm-on-xperia-japan)',
           '[4 GB VRAMに最適なOllamaモデル](/ja/prompt-bites/best-ollama-models-4gb-vram)',
-          '[Android向けおすすめローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026)',
+          '[Android向けおすすめローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android)',
           '[CPUのみで動くおすすめLLM](/ja/local-llms/best-cpu-only-llm)',
           '[MLC Chatレビュー](/ja/power-local-llm/mlc-chat-review)',
         ],
@@ -653,7 +653,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Xperia 1 VI', 'Xperia 5 V', 'Xperia 10 VI', 'Samsung Galaxy S24'],
     educationalLevel: 'Intermediate',
     audience: 'Usuarios de Android en Japón que ejecutan LLM locales',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-ollama-models-4gb-vram', 'best-local-llm-apps-android'],
     is_living_page: false,
     quickAnswerTop: {
@@ -726,7 +726,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 GB en Ollama) es la opción ligera para móviles de gama media. [Ollama](https://ollama.com/library/qwen3.5) indica que Qwen3.5 admite 201 idiomas y dialectos, pero no valora el japonés por separado; pruébalo con tus propios prompts. Cabe en 6 GB de RAM, pero justo; 8 GB son más cómodos.',
           'Llama-3-ELYZA-JP-8B es un Llama 3 8B adaptado al japonés por ELYZA. El GGUF Q4_K_M pesa 4,92 GB ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) bajo la Meta Llama 3 Community License; cuenta con 8 GB de RAM. Úsalo para redacción en japonés y seguimiento de instrucciones cuando prefieras un modelo específico para japonés. Sustituye al nombre «ELYZA-7B» que esta página usaba antes.',
           'Qwen3.5 9B (qwen3.5:9b, 6,6–7,6 GB en Ollama) es la opción multilingüe para japonés, chino e inglés en una misma conversación. Cuenta con 12 GB de RAM o más; irá lento en móviles. Sustituye a Qwen3 8B, que esta página recomendaba antes.',
-          'Rinna 3.6B (licencia MIT, 2023) es nativo en japonés, pero se publica como pesos de Transformers y no como GGUF oficial, así que no se carga en estas apps sin una conversión de la comunidad. El texto en japonés suele requerir más tokens que el inglés para el mismo contenido, así que espera menos tokens por segundo de los que sugieren los benchmarks en inglés. Para opciones solo CPU, consulta <a href="/es/local-llms/best-cpu-only-llm" class="text-primary hover:underline">los mejores LLM solo CPU</a>; para la comparativa completa de apps, la <a href="/es/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guía de las mejores apps de LLM local para Android</a>.',
+          'Rinna 3.6B (licencia MIT, 2023) es nativo en japonés, pero se publica como pesos de Transformers y no como GGUF oficial, así que no se carga en estas apps sin una conversión de la comunidad. El texto en japonés suele requerir más tokens que el inglés para el mismo contenido, así que espera menos tokens por segundo de los que sugieren los benchmarks en inglés. Para opciones solo CPU, consulta <a href="/es/local-llms/best-cpu-only-llm" class="text-primary hover:underline">los mejores LLM solo CPU</a>; para la comparativa completa de apps, la <a href="/es/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">guía de las mejores apps de LLM local para Android</a>.',
         ],
       },
       termux: {
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Ejecutar un LLM local en Xperia](/es/prompt-bites/run-local-llm-on-xperia-japan)',
           '[Mejores modelos de Ollama para 4 GB de VRAM](/es/prompt-bites/best-ollama-models-4gb-vram)',
-          '[Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android-2026)',
+          '[Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android)',
           '[Mejores LLM solo CPU](/es/local-llms/best-cpu-only-llm)',
           '[Reseña de MLC Chat](/es/power-local-llm/mlc-chat-review)',
         ],
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Xperia 1 VI', 'Xperia 5 V', 'Xperia 10 VI', 'Samsung Galaxy S24'],
     educationalLevel: 'Intermediate',
     audience: 'Usuários de Android no Japão que executam LLMs locais',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-ollama-models-4gb-vram', 'best-local-llm-apps-android'],
     is_living_page: false,
     quickAnswerTop: {
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'O Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 GB no Ollama) é a opção leve para celulares intermediários. O [Ollama](https://ollama.com/library/qwen3.5) informa que o Qwen3.5 oferece suporte a 201 idiomas e dialetos, mas não avalia o japonês separadamente; teste com seus próprios prompts. Cabe em 6 GB de RAM, mas no limite; 8 GB são mais confortáveis.',
           'O Llama-3-ELYZA-JP-8B é um Llama 3 8B adaptado ao japonês pela ELYZA. O GGUF Q4_K_M tem 4,92 GB ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) sob a Meta Llama 3 Community License; conte com 8 GB de RAM. Use-o para redação em japonês e seguimento de instruções quando preferir um modelo específico para japonês. Ele substitui o nome "ELYZA-7B" usado antes nesta página.',
           'O Qwen3.5 9B (qwen3.5:9b, 6,6–7,6 GB no Ollama) é a opção multilíngue para japonês, chinês e inglês numa mesma conversa. Conte com 12 GB de RAM ou mais; ele ficará lento em celulares. Substitui o Qwen3 8B, que esta página recomendava antes.',
-          'O Rinna 3.6B (licença MIT, 2023) é nativo em japonês, mas é publicado como pesos Transformers, não como GGUF oficial, então não carrega nestes apps sem uma conversão da comunidade. O texto em japonês costuma exigir mais tokens que o inglês para o mesmo conteúdo, então espere menos tokens por segundo do que sugerem os benchmarks em inglês. Para opções só com CPU, veja <a href="/pt/local-llms/best-cpu-only-llm" class="text-primary hover:underline">melhores LLMs só com CPU</a>; para a comparação completa de apps, veja o <a href="/pt/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guia dos melhores apps de LLM local para Android</a>.',
+          'O Rinna 3.6B (licença MIT, 2023) é nativo em japonês, mas é publicado como pesos Transformers, não como GGUF oficial, então não carrega nestes apps sem uma conversão da comunidade. O texto em japonês costuma exigir mais tokens que o inglês para o mesmo conteúdo, então espere menos tokens por segundo do que sugerem os benchmarks em inglês. Para opções só com CPU, veja <a href="/pt/local-llms/best-cpu-only-llm" class="text-primary hover:underline">melhores LLMs só com CPU</a>; para a comparação completa de apps, veja o <a href="/pt/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">guia dos melhores apps de LLM local para Android</a>.',
         ],
       },
       termux: {
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Executar um LLM local no Xperia](/pt/prompt-bites/run-local-llm-on-xperia-japan)',
           '[Melhores modelos Ollama para 4 GB de VRAM](/pt/prompt-bites/best-ollama-models-4gb-vram)',
-          '[Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android-2026)',
+          '[Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android)',
           '[Melhores LLMs só com CPU](/pt/local-llms/best-cpu-only-llm)',
           '[Análise do MLC Chat](/pt/power-local-llm/mlc-chat-review)',
         ],
@@ -953,7 +953,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Xperia 1 VI', 'Xperia 5 V', 'Xperia 10 VI', 'Samsung Galaxy S24'],
     educationalLevel: 'Intermediate',
     audience: 'مستخدمو Android في اليابان الذين يشغّلون النماذج اللغوية الكبيرة المحلية',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-ollama-models-4gb-vram', 'best-local-llm-apps-android'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1026,7 +1026,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Qwen3.5 4B (qwen3.5:4b، من 3.3 إلى 4.0 جيجابايت في Ollama) هو الخيار الخفيف للهواتف المتوسطة. يذكر [Ollama](https://ollama.com/library/qwen3.5) أن Qwen3.5 يدعم 201 لغة ولهجة دون تقييم الياباني على حدة، فجرّبه بطلباتك الخاصة. يمكن أن يتسع في 6 جيجابايت RAM لكن بهامش ضيق؛ و8 جيجابايت أكثر راحة.',
           'Llama-3-ELYZA-JP-8B نموذج Llama 3 8B كيّفته ELYZA للغة اليابانية. ملف GGUF بصيغة Q4_K_M حجمه 4.92 جيجابايت ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) ضمن رخصة Meta Llama 3 Community License، فخطّط لـ 8 جيجابايت RAM. استخدمه للكتابة باليابانية واتباع التعليمات عندما تفضّل نموذجاً مخصصاً لليابانية. وهو يحل محل الاسم «ELYZA-7B» الذي استخدمته هذه الصفحة سابقاً.',
           'Qwen3.5 9B (qwen3.5:9b، من 6.6 إلى 7.6 جيجابايت في Ollama) هو الخيار متعدد اللغات لليابانية والصينية والإنجليزية في محادثة واحدة. خطّط لـ 12 جيجابايت RAM أو أكثر؛ وسيكون بطيئاً على الهواتف. وهو يحل محل Qwen3 8B الذي أوصت به هذه الصفحة سابقاً.',
-          'Rinna 3.6B (رخصة MIT، 2023) نموذج ياباني أصلي لكنه منشور بأوزان Transformers وليس بصيغة GGUF رسمية، لذا لا يُحمَّل في هذه التطبيقات دون تحويل من المجتمع. يحتاج النص الياباني عادةً إلى رموز أكثر من الإنجليزي للمحتوى نفسه، فتوقّع عدد رموز في الثانية أقل مما توحي به المقاييس الإنجليزية. لخيارات المعالج فقط راجع <a href="/ar/local-llms/best-cpu-only-llm" class="text-primary hover:underline">أفضل نماذج LLM للمعالج فقط</a>، وللمقارنة الكاملة بين التطبيقات راجع <a href="/ar/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">دليل أفضل تطبيقات LLM المحلية لـ Android</a>.',
+          'Rinna 3.6B (رخصة MIT، 2023) نموذج ياباني أصلي لكنه منشور بأوزان Transformers وليس بصيغة GGUF رسمية، لذا لا يُحمَّل في هذه التطبيقات دون تحويل من المجتمع. يحتاج النص الياباني عادةً إلى رموز أكثر من الإنجليزي للمحتوى نفسه، فتوقّع عدد رموز في الثانية أقل مما توحي به المقاييس الإنجليزية. لخيارات المعالج فقط راجع <a href="/ar/local-llms/best-cpu-only-llm" class="text-primary hover:underline">أفضل نماذج LLM للمعالج فقط</a>، وللمقارنة الكاملة بين التطبيقات راجع <a href="/ar/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">دليل أفضل تطبيقات LLM المحلية لـ Android</a>.',
         ],
       },
       termux: {
@@ -1081,7 +1081,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[تشغيل نموذج LLM محلي على Xperia](/ar/prompt-bites/run-local-llm-on-xperia-japan)',
           '[أفضل نماذج Ollama لذاكرة 4 جيجابايت VRAM](/ar/prompt-bites/best-ollama-models-4gb-vram)',
-          '[أفضل تطبيقات LLM المحلية لـ Android](/ar/power-local-llm/best-local-llm-apps-android-2026)',
+          '[أفضل تطبيقات LLM المحلية لـ Android](/ar/power-local-llm/best-local-llm-apps-android)',
           '[أفضل نماذج LLM للمعالج فقط](/ar/local-llms/best-cpu-only-llm)',
           '[مراجعة MLC Chat](/ar/power-local-llm/mlc-chat-review)',
         ],
@@ -1103,7 +1103,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Xperia 1 VI', 'Xperia 5 V', 'Xperia 10 VI', 'Samsung Galaxy S24'],
     educationalLevel: 'Intermediate',
     audience: '在日本使用本地LLM的Android用户',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-ollama-models-4gb-vram', 'best-local-llm-apps-android'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1165,7 +1165,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Qwen3.5 4B（qwen3.5:4b，在Ollama中为3.3–4.0 GB）是中端手机的轻量之选。[Ollama](https://ollama.com/library/qwen3.5)称Qwen3.5支持201种语言和方言，但未单独评估日语质量，请用自己的提示词测试。6 GB内存可以装下但比较吃紧，8 GB更从容。',
           'Llama-3-ELYZA-JP-8B是ELYZA对Llama 3 8B做日语适配后的模型。Q4_K_M的GGUF为4.92 GB（[Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)），遵循Meta Llama 3 Community License，建议8 GB内存。当您更倾向于日语专用模型时，可用于日语写作和指令遵循。它取代了本页此前使用的“ELYZA-7B”这一名称。',
           'Qwen3.5 9B（qwen3.5:9b，在Ollama中为6.6–7.6 GB）是在同一对话中处理日语、中文和英语的多语言之选。建议12 GB或更多内存，在手机上运行会较慢。它取代了本页此前推荐的Qwen3 8B。',
-          'Rinna 3.6B（MIT许可证，2023年）是日语原生模型，但以Transformers权重而非官方GGUF发布，因此没有社区转换版就无法在这些应用中加载。日语文本通常比英语需要更多token，因此每秒token数会低于英语基准测试的结果。纯CPU方案见<a href="/zh/local-llms/best-cpu-only-llm" class="text-primary hover:underline">最佳纯CPU LLM</a>；完整的应用对比见<a href="/zh/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">Android最佳本地LLM应用指南</a>。',
+          'Rinna 3.6B（MIT许可证，2023年）是日语原生模型，但以Transformers权重而非官方GGUF发布，因此没有社区转换版就无法在这些应用中加载。日语文本通常比英语需要更多token，因此每秒token数会低于英语基准测试的结果。纯CPU方案见<a href="/zh/local-llms/best-cpu-only-llm" class="text-primary hover:underline">最佳纯CPU LLM</a>；完整的应用对比见<a href="/zh/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">Android最佳本地LLM应用指南</a>。',
         ],
       },
       termux: {
@@ -1220,7 +1220,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[在Xperia上运行本地LLM](/zh/prompt-bites/run-local-llm-on-xperia-japan)',
           '[适合4 GB显存的最佳Ollama模型](/zh/prompt-bites/best-ollama-models-4gb-vram)',
-          '[Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android-2026)',
+          '[Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android)',
           '[最佳纯CPU LLM](/zh/local-llms/best-cpu-only-llm)',
           '[MLC Chat评测](/zh/power-local-llm/mlc-chat-review)',
         ],
@@ -1242,7 +1242,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['Xperia 1 VI', 'Xperia 5 V', 'Xperia 10 VI', 'Samsung Galaxy S24'],
     educationalLevel: 'Intermediate',
     audience: '일본에서 로컬 LLM을 실행하는 Android 사용자',
-    parentArticle: '/power-local-llm/best-local-llm-apps-android-2026',
+    parentArticle: '/power-local-llm/best-local-llm-apps-android',
     siblingBites: ['best-ollama-models-4gb-vram', 'best-local-llm-apps-android'],
     is_living_page: false,
     targetKeywords: [
@@ -1354,7 +1354,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Qwen3.5 4B(qwen3.5:4b, Ollama에서 3.3–4.0 GB)는 중급 스마트폰을 위한 가벼운 선택입니다. [Ollama](https://ollama.com/library/qwen3.5)는 Qwen3.5가 201개 언어와 방언을 지원한다고 밝히지만 일본어 품질을 따로 평가하지는 않으므로, 직접 프롬프트로 테스트하십시오. RAM 6 GB에 들어갈 수 있지만 빠듯하며, 8 GB가 더 여유롭습니다.',
           'Llama-3-ELYZA-JP-8B는 ELYZA가 Llama 3 8B를 일본어에 맞게 조정한 모델입니다. Q4_K_M GGUF는 4.92 GB([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF))이며 Meta Llama 3 Community License를 따릅니다. RAM 8 GB를 기준으로 하십시오. 일본어 전용 모델을 선호할 때 일본어 작문과 지시 수행에 사용하십시오. 이 페이지에서 이전에 쓰던 “ELYZA-7B”를 대체합니다.',
           'Qwen3.5 9B(qwen3.5:9b, Ollama에서 6.6–7.6 GB)는 한 대화에서 일본어, 중국어, 영어를 함께 다루는 다국어 선택지입니다. RAM 12 GB 이상을 기준으로 하며, 스마트폰에서는 느립니다. 이 페이지에서 이전에 추천하던 Qwen3 8B를 대체합니다.',
-          'Rinna 3.6B(MIT 라이선스, 2023년)는 일본어 네이티브 모델이지만 공식 GGUF가 아니라 Transformers 가중치로 공개되어 있어, 커뮤니티 변환본 없이는 이 앱들에서 불러올 수 없습니다. 일본어는 같은 내용도 영어보다 토큰이 더 많이 필요한 편이어서 영어 벤치마크보다 초당 토큰 수가 낮게 나옵니다. CPU 전용 모델은 <a href="/ko/local-llms/best-cpu-only-llm" class="text-primary hover:underline">최고의 CPU 전용 LLM</a>, 전체 앱 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">Android 최고의 로컬 LLM 앱 가이드</a>를 참조하십시오.',
+          'Rinna 3.6B(MIT 라이선스, 2023년)는 일본어 네이티브 모델이지만 공식 GGUF가 아니라 Transformers 가중치로 공개되어 있어, 커뮤니티 변환본 없이는 이 앱들에서 불러올 수 없습니다. 일본어는 같은 내용도 영어보다 토큰이 더 많이 필요한 편이어서 영어 벤치마크보다 초당 토큰 수가 낮게 나옵니다. CPU 전용 모델은 <a href="/ko/local-llms/best-cpu-only-llm" class="text-primary hover:underline">최고의 CPU 전용 LLM</a>, 전체 앱 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">Android 최고의 로컬 LLM 앱 가이드</a>를 참조하십시오.',
         ],
       },
       termux: {
@@ -1409,7 +1409,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Xperia에서 로컬 LLM 실행하기](/ko/prompt-bites/run-local-llm-on-xperia-japan)',
           '[4 GB VRAM에 최적인 Ollama 모델](/ko/prompt-bites/best-ollama-models-4gb-vram)',
-          '[Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026)',
+          '[Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android)',
           '[최고의 CPU 전용 LLM](/ko/local-llms/best-cpu-only-llm)',
           '[MLC Chat 리뷰](/ko/power-local-llm/mlc-chat-review)',
         ],

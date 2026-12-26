@@ -328,7 +328,7 @@
 - **처음 설정하신다면 PocketPal AI로 시작하시기 바랍니다.** 명령, 스크립트, 로컬 API가 필요하면 Termux + Ollama로 넘어가십시오. MLC Chat은 APK 수동 설치와 ${formatDisplayDate('2024-09-27', 'ko')} 이후 업데이트가 없는 점을 받아들일 때만 선택하시기 바랍니다.
 - **휴대폰 RAM에 맞춰 모델을 고르십시오.** 경험칙은 RAM 6GB 미만이면 약 1.7B까지, 6GB부터 3B, 8GB부터 7B입니다. Ollama 다운로드 크기: qwen3:0.6b 0.52 GB, gemma3:1b 0.81 GB, llama3.2:1b 1.32 GB, qwen3:1.7b 1.36 GB, llama3.2:3b 2.02 GB.
 - 속도는 칩, 앱, 모델 크기에 따라 다르며, 오래 사용하면 배터리가 소모되고 휴대폰이 뜨거워집니다.
-- 실제 기기 속도 벤치마크, NPU 데이터, 양자화 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">심층 Android LLM 기술 가이드</a>를 참조하시기 바랍니다.
+- 실제 기기 속도 벤치마크, NPU 데이터, 양자화 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android" class="text-primary hover:underline">심층 Android LLM 기술 가이드</a>를 참조하시기 바랍니다.
 - Xperia와 AQUOS 기기를 포함한 일본용 앱 선택지는 <a href="/ko/prompt-bites/best-local-llm-apps-japan-android" class="text-primary hover:underline">일본 Android LLM 앱 가이드</a>를 참조하시기 바랍니다.
 - 그 밖의 무료 오픈 소스 선택지 두 가지가 있습니다. <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Google AI Edge Gallery</a>는 Android 12 이상을 위한 Google의 실험적 베타로, 자체 모델 목록과 사용자 모델 불러오기를 지원합니다(최근 업데이트 ${formatDisplayDate('2026-12-12', 'ko')
 - 모델 크기별 RAM: Android 휴대폰에 필요한 용량

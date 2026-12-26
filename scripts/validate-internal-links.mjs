@@ -99,6 +99,9 @@ function readRedirectSources() {
   const re = /source:\s*'([^']+)'/g
   let m
   while ((m = re.exec(src))) set.add(m[1].replace(/\/$/, ''))
+  // Tuple lists ['/cluster/old', '/cluster/new'] (YEAR_SLUG_REDIRECTS): the first entry is a redirect source.
+  const tup = /^\s*\['(\/[^']+)',\s*'\/[^']+'\],?\s*(?:\/\/.*)?$/gm
+  while ((m = tup.exec(src))) set.add(m[1].replace(/\/$/, ''))
   return set
 }
 

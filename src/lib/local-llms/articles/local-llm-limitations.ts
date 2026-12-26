@@ -617,7 +617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Which local LLMs are best?",
-              "a": "There is no single best model. Open-weight families include Llama, Qwen, Mistral, Gemma and gpt-oss. Pick a size that fits your memory, then test it on your own tasks. See our [overview of local LLMs](/local-llms/best-local-llms-2026)."
+              "a": "There is no single best model. Open-weight families include Llama, Qwen, Mistral, Gemma and gpt-oss. Pick a size that fits your memory, then test it on your own tasks. See our [overview of local LLMs](/local-llms/best-local-llms)."
             },
             {
               "q": "Can I use a local LLM offline?",
@@ -686,7 +686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Understand what local LLMs are and how they run on your hardware](/local-llms/what-are-local-llms) -- Core concepts, architecture, and key differences from cloud models",
             "[Compare local LLMs vs cloud APIs: when to use each approach](/local-llms/local-llms-vs-cloud-apis) -- Trade-off analysis, cost comparison, and decision guidance",
             "[Find the best beginner-friendly local LLM models for limited hardware](/local-llms/best-beginner-local-llm-models) -- Model recommendations, VRAM requirements, and setup options",
-            "[Explore the best local LLMs available in 2026](/local-llms/best-local-llms-2026) -- Top models, benchmark scores, and performance comparisons"
+            "[Explore the best local LLMs available in 2026](/local-llms/best-local-llms) -- Top models, benchmark scores, and performance comparisons"
           ]
         }
       }
@@ -1297,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "¿Cuáles son los mejores LLM locales?",
-              "a": "No hay un único mejor modelo. Entre las familias de pesos abiertos están Llama, Qwen, Mistral, Gemma y gpt-oss. Elige un tamaño que quepa en tu memoria y pruébalo con tus tareas. Consulta nuestro [resumen de LLM locales](/es/local-llms/best-local-llms-2026)."
+              "a": "No hay un único mejor modelo. Entre las familias de pesos abiertos están Llama, Qwen, Mistral, Gemma y gpt-oss. Elige un tamaño que quepa en tu memoria y pruébalo con tus tareas. Consulta nuestro [resumen de LLM locales](/es/local-llms/best-local-llms)."
             },
             {
               "q": "¿Puedo usar un LLM local sin conexión?",
@@ -1366,7 +1366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Entender qué son los LLMs locales y cómo funcionan en tu hardware](/es/local-llms/what-are-local-llms) — Conceptos básicos, arquitectura y diferencias clave con los modelos en la nube",
             "[Comparar LLMs locales vs APIs en la nube: cuándo usar cada enfoque](/es/local-llms/local-llms-vs-cloud-apis) — Análisis de compensaciones, comparación de costos y guía de decisión",
             "[Encontrar los mejores modelos de LLM local para principiantes con hardware limitado](/es/local-llms/best-beginner-local-llm-models) — Recomendaciones de modelos, requisitos de VRAM y opciones de configuración",
-            "[Explorar los mejores LLMs locales disponibles en 2026](/es/local-llms/best-local-llms-2026) — Los mejores modelos, puntuaciones de benchmarks y comparaciones de rendimiento"
+            "[Explorar los mejores LLMs locales disponibles en 2026](/es/local-llms/best-local-llms) — Los mejores modelos, puntuaciones de benchmarks y comparaciones de rendimiento"
           ]
         }
       }
@@ -1977,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "ما أفضل النماذج المحلية؟",
-              "a": "لا يوجد نموذج واحد هو الأفضل. من عائلات النماذج المفتوحة الأوزان Llama وQwen وMistral وGemma وgpt-oss. اختر حجمًا تتسع له ذاكرتك ثم جرّبه على مهامك. راجع [نظرة على النماذج المحلية](/ar/local-llms/best-local-llms-2026)."
+              "a": "لا يوجد نموذج واحد هو الأفضل. من عائلات النماذج المفتوحة الأوزان Llama وQwen وMistral وGemma وgpt-oss. اختر حجمًا تتسع له ذاكرتك ثم جرّبه على مهامك. راجع [نظرة على النماذج المحلية](/ar/local-llms/best-local-llms)."
             },
             {
               "q": "هل يمكنني استخدام نموذج محلي دون إنترنت؟",
@@ -2046,7 +2046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[فهم ماهية نماذج LLM المحلية وكيف تعمل على أجهزتك](/ar/local-llms/what-are-local-llms) — المفاهيم الأساسية والبنية والاختلافات الرئيسية عن نماذج السحابة",
             "[مقارنة نماذج LLM المحلية مقابل واجهات API السحابية: متى تستخدم كل نهج](/ar/local-llms/local-llms-vs-cloud-apis) — تحليل المقايضات، ومقارنة التكلفة، ودليل القرار",
             "[إيجاد أفضل نماذج LLM المحلية للمبتدئين بأجهزة محدودة](/ar/local-llms/best-beginner-local-llm-models) — توصيات النماذج، ومتطلبات VRAM، وخيارات الإعداد",
-            "[استكشاف أفضل نماذج LLM المحلية المتاحة في 2026](/ar/local-llms/best-local-llms-2026) — أفضل النماذج، والدرجات القياسية، ومقارنات الأداء"
+            "[استكشاف أفضل نماذج LLM المحلية المتاحة في 2026](/ar/local-llms/best-local-llms) — أفضل النماذج، والدرجات القياسية، ومقارنات الأداء"
           ]
         }
       }
@@ -2651,7 +2651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Quais são os melhores LLMs locais?",
-              "a": "Não existe um único melhor modelo. Entre as famílias de pesos abertos estão Llama, Qwen, Mistral, Gemma e gpt-oss. Escolha um tamanho que caiba na sua memória e teste nas suas tarefas. Veja nosso [panorama de LLMs locais](/pt/local-llms/best-local-llms-2026)."
+              "a": "Não existe um único melhor modelo. Entre as famílias de pesos abertos estão Llama, Qwen, Mistral, Gemma e gpt-oss. Escolha um tamanho que caiba na sua memória e teste nas suas tarefas. Veja nosso [panorama de LLMs locais](/pt/local-llms/best-local-llms)."
             },
             {
               "q": "Posso usar um LLM local offline?",
@@ -2719,7 +2719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "items": [
             "[Entender o que são LLMs locais e como funcionam no seu hardware](/pt/local-llms/what-are-local-llms) — Conceitos básicos, arquitetura e diferenças em relação a modelos na nuvem",
             "[Comparar LLMs locais vs APIs na nuvem: quando usar cada abordagem](/pt/local-llms/local-llms-vs-cloud-apis) — Análise de trade-offs, comparação de custos e guia de decisão",
-            "[Explorar os melhores LLMs locais disponíveis em 2026](/pt/local-llms/best-local-llms-2026) — Melhores modelos, pontuações de benchmark e comparações de desempenho"
+            "[Explorar os melhores LLMs locais disponíveis em 2026](/pt/local-llms/best-local-llms) — Melhores modelos, pontuações de benchmark e comparações de desempenho"
           ]
         }
       }
@@ -3339,7 +3339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Welche lokalen LLMs sind am besten?",
-              "a": "Ein bestes Modell gibt es nicht. Zu den Open-Weight-Familien zählen Llama, Qwen, Mistral, Gemma und gpt-oss. Wählen Sie eine Größe, die in Ihren Speicher passt, und testen Sie mit eigenen Aufgaben. Siehe unsere [Übersicht lokaler LLMs](/de/local-llms/best-local-llms-2026)."
+              "a": "Ein bestes Modell gibt es nicht. Zu den Open-Weight-Familien zählen Llama, Qwen, Mistral, Gemma und gpt-oss. Wählen Sie eine Größe, die in Ihren Speicher passt, und testen Sie mit eigenen Aufgaben. Siehe unsere [Übersicht lokaler LLMs](/de/local-llms/best-local-llms)."
             },
             {
               "q": "Kann ich ein lokales LLM offline nutzen?",
@@ -4028,7 +4028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Quels sont les meilleurs LLM locaux ?",
-              "a": "Il n'y a pas de meilleur modèle unique. Parmi les familles open weight : Llama, Qwen, Mistral, Gemma et gpt-oss. Choisissez une taille adaptée à votre mémoire, puis testez sur vos tâches. Voir notre [panorama des LLM locaux](/fr/local-llms/best-local-llms-2026)."
+              "a": "Il n'y a pas de meilleur modèle unique. Parmi les familles open weight : Llama, Qwen, Mistral, Gemma et gpt-oss. Choisissez une taille adaptée à votre mémoire, puis testez sur vos tâches. Voir notre [panorama des LLM locaux](/fr/local-llms/best-local-llms)."
             },
             {
               "q": "Puis-je utiliser un LLM local hors ligne ?",
@@ -4717,7 +4717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "おすすめのローカルLLMはどれですか？",
-              "a": "唯一の最適なモデルはありません。オープンウェイトにはLlama、Qwen、Mistral、Gemma、gpt-ossなどがあります。メモリに収まるサイズを選び、自分の作業で試してください。[ローカルLLMの一覧](/ja/local-llms/best-local-llms-2026)も参照してください。"
+              "a": "唯一の最適なモデルはありません。オープンウェイトにはLlama、Qwen、Mistral、Gemma、gpt-ossなどがあります。メモリに収まるサイズを選び、自分の作業で試してください。[ローカルLLMの一覧](/ja/local-llms/best-local-llms)も参照してください。"
             },
             {
               "q": "ローカルLLMはオフラインで使えますか？",
@@ -5406,7 +5406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "哪些本地LLM最好？",
-              "a": "没有唯一的最佳模型。开放权重系列包括Llama、Qwen、Mistral、Gemma和gpt-oss。选择内存装得下的大小，再用自己的任务测试。可参阅[本地LLM概览](/zh/local-llms/best-local-llms-2026)。"
+              "a": "没有唯一的最佳模型。开放权重系列包括Llama、Qwen、Mistral、Gemma和gpt-oss。选择内存装得下的大小，再用自己的任务测试。可参阅[本地LLM概览](/zh/local-llms/best-local-llms)。"
             },
             {
               "q": "本地LLM可以离线使用吗？",
@@ -6086,7 +6086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "어떤 로컬 LLM이 가장 좋습니까?",
-              "a": "하나뿐인 최고의 모델은 없습니다. 오픈 웨이트 계열로는 Llama, Qwen, Mistral, Gemma, gpt-oss 등이 있습니다. 메모리에 맞는 크기를 골라 직접 작업으로 시험해 보십시오. [로컬 LLM 개요](/ko/local-llms/best-local-llms-2026)도 참고하십시오."
+              "a": "하나뿐인 최고의 모델은 없습니다. 오픈 웨이트 계열로는 Llama, Qwen, Mistral, Gemma, gpt-oss 등이 있습니다. 메모리에 맞는 크기를 골라 직접 작업으로 시험해 보십시오. [로컬 LLM 개요](/ko/local-llms/best-local-llms)도 참고하십시오."
             },
             {
               "q": "로컬 LLM을 오프라인에서 쓸 수 있습니까?",
@@ -6155,7 +6155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[로컬 LLM이 무엇이며 하드웨어에서 어떻게 실행되는지 이해하기](/ko/local-llms/what-are-local-llms) -- 핵심 개념, 아키텍처 및 클라우드 모델과의 주요 차이점",
             "[로컬 LLM vs 클라우드 API 비교: 각 방식의 사용 시기](/ko/local-llms/local-llms-vs-cloud-apis) -- 트레이드오프 분석, 비용 비교 및 결정 안내",
             "[제한된 하드웨어를 위한 입문자 친화적 최고의 로컬 LLM 모델 찾기](/ko/local-llms/best-beginner-local-llm-models) -- 모델 추천, VRAM 요구사항 및 설정 옵션",
-            "[2026년 사용 가능한 최고의 로컬 LLM 탐색하기](/ko/local-llms/best-local-llms-2026) -- 상위 모델, 벤치마크 점수 및 성능 비교"
+            "[2026년 사용 가능한 최고의 로컬 LLM 탐색하기](/ko/local-llms/best-local-llms) -- 상위 모델, 벤치마크 점수 및 성능 비교"
           ]
         }
       }

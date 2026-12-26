@@ -32,8 +32,8 @@ const DEFAULT_PATHS = [
   '/power-local-llm/llamatik-review',
   '/power-local-llm/secret-ai-review',
   '/power-local-llm/tokforge-review',
-  '/local-llms/qwen-local-deployment-guide-2026',
-  '/power-local-llm/local-vision-models-llava-ollama-2026',
+  '/local-llms/qwen-local-deployment-guide',
+  '/power-local-llm/local-vision-models-llava-ollama',
   '/prompt-engineering/how-to-reduce-prompt-brittleness',
   '/frameworks/co-star',
 ]

@@ -319,7 +319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Related Reading",
         "items": [
-          "[Best Local AI Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone apps side by side.",
+          "[Best Local AI Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone) — iPhone apps side by side.",
           "[Local LLM Chat Assistants Compared](/power-local-llm/local-llm-chat-assistants-compared) — chat and assistant apps side by side.",
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
@@ -638,7 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Die besten lokalen KI-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone-Apps nebeneinander.",
+          "[Die besten lokalen KI-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone) — iPhone-Apps nebeneinander.",
           "[Lokale KI-Chat-Assistenten im Vergleich](/de/power-local-llm/local-llm-chat-assistants-compared) — Chat- und Assistenten-Apps nebeneinander.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
@@ -957,7 +957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lecturas relacionadas",
         "items": [
-          "[Las mejores apps de IA local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone-2026) — apps de iPhone una al lado de otra.",
+          "[Las mejores apps de IA local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone) — apps de iPhone una al lado de otra.",
           "[Asistentes de chat de IA local comparados](/es/power-local-llm/local-llm-chat-assistants-compared) — apps de chat y asistentes una al lado de otra.",
           "[Directorio de apps de IA local](/es/directory) — más herramientas de IA local."
         ]
@@ -1276,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Meilleures applications d’IA locale pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — applications iPhone côte à côte.",
+          "[Meilleures applications d’IA locale pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) — applications iPhone côte à côte.",
           "[Assistants de chat IA locaux comparés](/fr/power-local-llm/local-llm-chat-assistants-compared) — applications de chat et d’assistants côte à côte.",
           "[Annuaire des applications d’IA locale](/fr/directory) — plus d’outils d’IA locale."
         ]
@@ -1595,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "関連記事",
         "items": [
-          "[iPhoneで使えるローカルAIアプリ ベスト](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — iPhoneアプリの比較。",
+          "[iPhoneで使えるローカルAIアプリ ベスト](/ja/power-local-llm/best-local-llm-apps-iphone) — iPhoneアプリの比較。",
           "[ローカルAIチャットアシスタント比較](/ja/power-local-llm/local-llm-chat-assistants-compared) — チャットとアシスタントのアプリを並べて比較。",
           "[ローカルAIアプリディレクトリ](/ja/directory) — そのほかのローカルAIツール。"
         ]
@@ -1914,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "相关阅读",
         "items": [
-          "[iPhone 最佳本地 AI 应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone 应用并排对比。",
+          "[iPhone 最佳本地 AI 应用](/zh/power-local-llm/best-local-llm-apps-iphone) — iPhone 应用并排对比。",
           "[本地 AI 聊天助手对比](/zh/power-local-llm/local-llm-chat-assistants-compared) — 聊天和助手应用并排对比。",
           "[本地 AI 应用目录](/zh/directory) — 更多本地 AI 工具。"
         ]
@@ -2233,7 +2233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Leituras relacionadas",
         "items": [
-          "[Melhores apps de IA local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — apps de iPhone lado a lado.",
+          "[Melhores apps de IA local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone) — apps de iPhone lado a lado.",
           "[Assistentes de chat de IA local comparados](/pt/power-local-llm/local-llm-chat-assistants-compared) — apps de chat e assistentes lado a lado.",
           "[Diretório de apps de IA local](/pt/directory) — mais ferramentas de IA local."
         ]
@@ -2552,7 +2552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "قراءات ذات صلة",
         "items": [
-          "[أفضل تطبيقات الذكاء الاصطناعي المحلي لأجهزة iPhone](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — تطبيقات iPhone جنبًا إلى جنب.",
+          "[أفضل تطبيقات الذكاء الاصطناعي المحلي لأجهزة iPhone](/ar/power-local-llm/best-local-llm-apps-iphone) — تطبيقات iPhone جنبًا إلى جنب.",
           "[مقارنة مساعدات الدردشة بالذكاء الاصطناعي المحلي](/ar/power-local-llm/local-llm-chat-assistants-compared) — تطبيقات الدردشة والمساعدات جنبًا إلى جنب.",
           "[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory) — مزيد من أدوات الذكاء الاصطناعي المحلي."
         ]
@@ -2871,7 +2871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "관련 글",
         "items": [
-          "[iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone 앱 비교.",
+          "[iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — iPhone 앱 비교.",
           "[로컬 AI 채팅 어시스턴트 비교](/ko/power-local-llm/local-llm-chat-assistants-compared) — 채팅·어시스턴트 앱 나란히 비교.",
           "[로컬 AI 앱 디렉터리](/ko/directory) — 더 많은 로컬 AI 도구."
         ]

@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**When answers are wrong, look at retrieval first.** Vector search matches meaning, while keyword search (BM25) catches exact terms such as error codes or product names. Hybrid search runs both and merges the results.',
             'A reranker is a second model that rescores the top candidates so that the best passages reach the prompt. In [Anthropic\'s own tests](https://www.anthropic.com/news/contextual-retrieval) (September 2024), adding short context to each chunk, plus BM25 and reranking, reduced failed retrievals by 67%. That figure measures retrieval failures on Anthropic\'s test sets, not hallucinations, and your results will differ.',
-            'Measure retrieval and answers separately: check whether the right passage is in the top results, then whether the answer follows it. For embedding choices, see [Best Embedding Models for Local RAG](/power-local-llm/best-embedding-models-local-rag-2026).',
+            'Measure retrieval and answers separately: check whether the right passage is in the top results, then whether the answer follows it. For embedding choices, see [Best Embedding Models for Local RAG](/power-local-llm/best-embedding-models-local-rag).',
           ],
         },
         keepingCurrent: {
@@ -299,7 +299,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Chain-of-Thought Prompting](/prompt-engineering/chain-of-thought-prompting) — combine chain-of-thought with RAG for complex multi-step reasoning over retrieved documents',
             '[Prompt Injection & Security](/prompt-engineering/prompt-injection-and-security) — indirect prompt injection via retrieved documents is the primary RAG security risk',
             '[Open Source vs Proprietary LLMs](/prompt-engineering/open-source-vs-proprietary-llms) — choosing between cloud and local LLMs for the generation stage of your RAG pipeline',
-            '[Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools-2026) — testing and evaluation tools for RAG pipelines including Braintrust, Arize, and LangSmith',
+            '[Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools) — testing and evaluation tools for RAG pipelines including Braintrust, Arize, and LangSmith',
             '[AI Limitations — What LLMs Can\'t Do](/prompt-engineering/ai-limitations-what-llms-cant-do) — understanding why RAG is necessary to overcome LLM knowledge cutoff and hallucination limits',
             '[Build Quality Checks](/prompt-engineering/build-quality-checks) — validation patterns for RAG output including hallucination detection and source verification',
             '[RAG Explicado (Português)](/pt/prompt-engineering/rag-explained) — versão em português deste guia',
@@ -578,7 +578,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Bei falschen Antworten prüfen Sie zuerst den Abruf.** Die Vektorsuche findet Bedeutung, die Stichwortsuche (BM25) exakte Begriffe wie Fehlercodes oder Produktnamen. Die hybride Suche nutzt beide und führt die Treffer zusammen.',
             'Ein Reranker ist ein zweites Modell, das die besten Kandidaten neu bewertet, damit die passendsten Abschnitte im Prompt landen. In [eigenen Tests von Anthropic](https://www.anthropic.com/news/contextual-retrieval) (September 2024) senkten Kontextzusätze je Chunk zusammen mit BM25 und Reranking die fehlgeschlagenen Abrufe um 67%. Die Zahl misst Abruffehler in Anthropics Testdaten, nicht Halluzinationen, und Ihre Ergebnisse werden abweichen.',
-            'Messen Sie Abruf und Antwort getrennt: erst, ob der richtige Abschnitt unter den Top-Treffern ist, dann, ob die Antwort ihm folgt. Zur Wahl des Embedding-Modells siehe [Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag-2026).',
+            'Messen Sie Abruf und Antwort getrennt: erst, ob der richtige Abschnitt unter den Top-Treffern ist, dann, ob die Antwort ihm folgt. Zur Wahl des Embedding-Modells siehe [Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag).',
           ],
         },
         keepingCurrent: {
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Si las respuestas fallan, revisa primero la recuperación.** La búsqueda vectorial capta el significado; la búsqueda por palabras clave (BM25) encuentra términos exactos como códigos de error o nombres de producto. La búsqueda híbrida combina ambas.',
             'Un reordenador (reranker) es un segundo modelo que puntúa de nuevo los mejores candidatos para que lleguen al prompt los pasajes más útiles. En [pruebas propias de Anthropic](https://www.anthropic.com/news/contextual-retrieval) (septiembre de 2024), añadir contexto a cada fragmento, junto con BM25 y reordenación, redujo en un 67% las recuperaciones fallidas. La cifra mide fallos de recuperación en sus datos de prueba, no alucinaciones, y tus resultados serán distintos.',
-            'Mide por separado la recuperación y la respuesta: primero si el pasaje correcto aparece arriba y después si la respuesta lo respeta. Sobre modelos de embeddings, consulta [modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag-2026).',
+            'Mide por separado la recuperación y la respuesta: primero si el pasaje correcto aparece arriba y después si la respuesta lo respeta. Sobre modelos de embeddings, consulta [modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag).',
           ],
         },
         keepingCurrent: {
@@ -1214,7 +1214,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**عند خطأ الإجابات، افحص الاسترجاع أولاً.** البحث المتجهي يلتقط المعنى، والبحث بالكلمات المفتاحية (BM25) يلتقط المصطلحات الدقيقة مثل رموز الأخطاء وأسماء المنتجات. والبحث الهجين يجمع بينهما.',
             'مُعيد الترتيب نموذج ثانٍ يعيد تقييم أفضل المرشحين لتصل المقاطع الأنسب إلى البرومبت. في [اختبارات Anthropic الخاصة](https://www.anthropic.com/news/contextual-retrieval) (سبتمبر 2024) أدت إضافة سياق قصير لكل شظية مع BM25 وإعادة الترتيب إلى خفض حالات فشل الاسترجاع بنسبة 67٪. يقيس الرقم فشل الاسترجاع على بيانات اختبارها لا الهلوسة، وستختلف نتائجك.',
-            'قِس الاسترجاع والإجابة كلاً على حدة: هل المقطع الصحيح في الصدارة، ثم هل تلتزم الإجابة به. لنماذج التضمين راجع [نماذج التضمين لـ RAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag-2026).',
+            'قِس الاسترجاع والإجابة كلاً على حدة: هل المقطع الصحيح في الصدارة، ثم هل تلتزم الإجابة به. لنماذج التضمين راجع [نماذج التضمين لـ RAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag).',
           ],
         },
         keepingCurrent: {
@@ -1516,7 +1516,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Se as respostas estiverem erradas, olhe primeiro a recuperação.** A busca vetorial capta o sentido; a busca por palavra-chave (BM25) acha termos exatos, como códigos de erro ou nomes de produto. A busca híbrida combina as duas.',
             'Um reranker é um segundo modelo que reavalia os melhores candidatos para que os trechos mais úteis entrem no prompt. Em [testes da própria Anthropic](https://www.anthropic.com/news/contextual-retrieval) (setembro de 2024), adicionar contexto a cada fragmento, com BM25 e reranking, reduziu em 67% as recuperações falhas. O número mede falhas de recuperação nos dados de teste deles, não alucinações, e os seus resultados serão diferentes.',
-            'Meça recuperação e resposta separadamente: primeiro se o trecho certo aparece no topo, depois se a resposta o segue. Sobre embeddings, veja [modelos de embeddings para RAG local](/pt/power-local-llm/best-embedding-models-local-rag-2026).',
+            'Meça recuperação e resposta separadamente: primeiro se o trecho certo aparece no topo, depois se a resposta o segue. Sobre embeddings, veja [modelos de embeddings para RAG local](/pt/power-local-llm/best-embedding-models-local-rag).',
           ],
         },
         keepingCurrent: {
@@ -1826,7 +1826,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Quand les réponses sont fausses, regardez d\'abord la récupération.** La recherche vectorielle saisit le sens ; la recherche par mots-clés (BM25) retrouve les termes exacts comme un code d\'erreur ou un nom de produit. La recherche hybride combine les deux.',
             'Un reranker est un second modèle qui renote les meilleurs candidats pour que les passages les plus utiles entrent dans le prompt. Dans les [tests d\'Anthropic](https://www.anthropic.com/news/contextual-retrieval) (septembre 2024), ajouter du contexte à chaque fragment, avec BM25 et reranking, a réduit de 67 % les échecs de récupération. Ce chiffre porte sur la récupération dans leurs jeux de test, pas sur les hallucinations, et vos résultats différeront.',
-            'Mesurez séparément la récupération et la réponse : d\'abord la présence du bon passage en tête, puis la fidélité de la réponse. Pour les embeddings, voir [les modèles d\'embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag-2026).',
+            'Mesurez séparément la récupération et la réponse : d\'abord la présence du bon passage en tête, puis la fidélité de la réponse. Pour les embeddings, voir [les modèles d\'embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag).',
           ],
         },
         keepingCurrent: {
@@ -2141,7 +2141,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**回答がおかしいときは、まず検索を確認します。** ベクトル検索は意味を、キーワード検索（BM25）はエラーコードや製品名などの正確な語を拾います。ハイブリッド検索は両方を使います。',
             'リランカーは上位候補を採点し直す第2のモデルで、より適切な箇所をプロンプトに入れます。[Anthropic社の自社テスト](https://www.anthropic.com/news/contextual-retrieval)（2024年9月）では、各チャンクに短い文脈を付け、BM25とリランキングを併用すると検索失敗が67%減りました。これは同社のテストデータでの検索失敗の数値で、ハルシネーションの削減率ではありません。結果は環境で変わります。',
-            '検索と回答は分けて測ります。まず正しい箇所が上位にあるか、次に回答がそれに沿うかを確認します。埋め込みモデルは[ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026)をご覧ください。',
+            '検索と回答は分けて測ります。まず正しい箇所が上位にあるか、次に回答がそれに沿うかを確認します。埋め込みモデルは[ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag)をご覧ください。',
           ],
         },
         keepingCurrent: {
@@ -2465,7 +2465,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**答案出错时，先检查检索。** 向量搜索匹配语义，关键词搜索（BM25）能抓住错误码、产品名等精确词。混合搜索同时使用两者并合并结果。',
             '重排序器是第二个模型，对靠前的候选重新打分，让最合适的段落进入提示词。在[Anthropic自己的测试](https://www.anthropic.com/news/contextual-retrieval)中（2024年9月），为每个分块补充简短上下文，并结合BM25和重排序，使检索失败减少了67%。该数字衡量的是其测试数据上的检索失败，不是幻觉，你的结果会不同。',
-            '检索和答案要分开衡量：先看正确段落是否排在前面，再看答案是否忠于它。嵌入模型选择见[本地RAG嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026)。',
+            '检索和答案要分开衡量：先看正确段落是否排在前面，再看答案是否忠于它。嵌入模型选择见[本地RAG嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag)。',
           ],
         },
         keepingCurrent: {
@@ -2788,7 +2788,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**답이 틀리면 먼저 검색을 점검하십시오.** 벡터 검색은 의미를, 키워드 검색(BM25)은 오류 코드나 제품명 같은 정확한 용어를 잡습니다. 하이브리드 검색은 둘을 함께 사용합니다.',
             '리랭커는 상위 후보를 다시 채점하는 두 번째 모델로, 가장 알맞은 구절이 프롬프트에 들어가게 합니다. [Anthropic의 자체 테스트](https://www.anthropic.com/news/contextual-retrieval)(2024년 9월)에서는 청크마다 짧은 맥락을 붙이고 BM25와 리랭킹을 함께 쓰자 검색 실패가 67% 줄었습니다. 이는 해당 테스트 데이터의 검색 실패 수치이며 환각 감소율이 아니고, 결과는 환경마다 다릅니다.',
-            '검색과 답변은 따로 측정하십시오. 먼저 올바른 구절이 상위에 있는지, 다음으로 답이 그것을 따르는지 확인합니다. 임베딩 모델은 [로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026)을 참고하십시오.',
+            '검색과 답변은 따로 측정하십시오. 먼저 올바른 구절이 상위에 있는지, 다음으로 답이 그것을 따르는지 확인합니다. 임베딩 모델은 [로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag)을 참고하십시오.',
           ],
         },
         keepingCurrent: {
@@ -2835,7 +2835,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Chain-of-Thought 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting) — 검색된 문서에서 복잡한 다단계 추론을 위해 chain-of-thought와 RAG를 결합',
             '[프롬프트 인젝션 및 보안](/ko/prompt-engineering/prompt-injection-and-security) — 검색된 문서를 통한 간접 프롬프트 인젝션이 주요 RAG 보안 위험',
             '[오픈소스 대 독점 LLM](/ko/prompt-engineering/open-source-vs-proprietary-llms) — RAG 파이프라인의 생성 단계를 위한 클라우드 대 로컬 LLM 선택',
-            '[2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools-2026) — Braintrust, Arize, LangSmith를 포함한 RAG 파이프라인 테스트 및 평가 도구',
+            '[2026년 최고의 프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools) — Braintrust, Arize, LangSmith를 포함한 RAG 파이프라인 테스트 및 평가 도구',
             '[AI 한계 — LLM이 할 수 없는 것](/ko/prompt-engineering/ai-limitations-what-llms-cant-do) — LLM 지식 차단 및 환각 한계를 극복하기 위해 RAG가 필요한 이유 이해',
             '[빌드 품질 검사](/ko/prompt-engineering/build-quality-checks) — 환각 감지 및 소스 검증을 포함한 RAG 출력 검증 패턴',
             '[RAG Explicado (Português)](/pt/prompt-engineering/rag-explained) — 이 가이드의 포르투갈어 버전',

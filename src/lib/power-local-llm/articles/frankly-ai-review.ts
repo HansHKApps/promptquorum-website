@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Private Mind Review](/power-local-llm/private-mind-review) — a free, MIT-licensed offline chat app.",
           "[LM Mini Review](/power-local-llm/lm-mini-review) — an iPhone chat app that also connects to your own model server.",
           "[LLM Hub Review](/power-local-llm/llm-hub-review) — an Android and iOS on-device chat app.",
-          "[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — the broader iPhone roundup."
+          "[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone) — the broader iPhone roundup."
         ]
       }
     },
@@ -716,7 +716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Private-Mind-Rezension](/de/power-local-llm/private-mind-review) — eine kostenlose Offline-Chat-App unter MIT-Lizenz.",
           "[LM-Mini-Rezension](/de/power-local-llm/lm-mini-review) — eine iPhone-Chat-App, die sich auch mit Ihrem eigenen Modellserver verbindet.",
           "[LLM-Hub-Rezension](/de/power-local-llm/llm-hub-review) — eine Chat-App für Android und iOS mit Modellen auf dem Gerät.",
-          "[Die besten lokalen LLM-Apps für das iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — die breitere iPhone-Übersicht."
+          "[Die besten lokalen LLM-Apps für das iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) — die breitere iPhone-Übersicht."
         ]
       }
     }
@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reseña de Private Mind](/es/power-local-llm/private-mind-review) — una app de chat sin conexión gratuita con licencia MIT.",
           "[Reseña de LM Mini](/es/power-local-llm/lm-mini-review) — una app de chat para iPhone que también se conecta a tu propio servidor de modelos.",
           "[Reseña de LLM Hub](/es/power-local-llm/llm-hub-review) — una app de chat para Android e iOS con modelos en el dispositivo.",
-          "[Las mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el panorama más amplio para iPhone."
+          "[Las mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone) — el panorama más amplio para iPhone."
         ]
       }
     }
@@ -1358,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Test de Private Mind](/fr/power-local-llm/private-mind-review) — une appli de chat hors ligne gratuite sous licence MIT.",
           "[Test de LM Mini](/fr/power-local-llm/lm-mini-review) — une appli de chat iPhone qui se connecte aussi à votre propre serveur de modèles.",
           "[Test de LLM Hub](/fr/power-local-llm/llm-hub-review) — une appli de chat Android et iOS avec modèles sur l’appareil.",
-          "[Les meilleures applis LLM locales pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama iPhone plus large."
+          "[Les meilleures applis LLM locales pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone) — le panorama iPhone plus large."
         ]
       }
     }
@@ -1679,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Private Mindレビュー](/ja/power-local-llm/private-mind-review) — MITライセンスの無料オフラインチャットアプリ。",
           "[LM Miniレビュー](/ja/power-local-llm/lm-mini-review) — 自分のモデルサーバーにも接続できるiPhone向けチャットアプリ。",
           "[LLM Hubレビュー](/ja/power-local-llm/llm-hub-review) — 端末内モデルを使うAndroid・iOS向けチャットアプリ。",
-          "[2026年版 iPhone向けローカルLLMアプリ ベスト](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone向けのより広い比較記事。"
+          "[2026年版 iPhone向けローカルLLMアプリ ベスト](/ja/power-local-llm/best-local-llm-apps-iphone) — iPhone向けのより広い比較記事。"
         ]
       }
     }
@@ -2000,7 +2000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Análise do Private Mind](/pt/power-local-llm/private-mind-review) — um app de chat offline gratuito com licença MIT.",
           "[Análise do LM Mini](/pt/power-local-llm/lm-mini-review) — um app de chat para iPhone que também se conecta ao seu próprio servidor de modelos.",
           "[Análise do LLM Hub](/pt/power-local-llm/llm-hub-review) — um app de chat para Android e iOS com modelos no aparelho.",
-          "[Melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama mais amplo para iPhone."
+          "[Melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — o panorama mais amplo para iPhone."
         ]
       }
     }
@@ -2321,7 +2321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[مراجعة Private Mind](/ar/power-local-llm/private-mind-review) — تطبيق دردشة مجاني دون اتصال بترخيص MIT.",
           "[مراجعة LM Mini](/ar/power-local-llm/lm-mini-review) — تطبيق دردشة لـ iPhone يتصل أيضاً بخادم النماذج الخاص بك.",
           "[مراجعة LLM Hub](/ar/power-local-llm/llm-hub-review) — تطبيق دردشة لنظامي Android وiOS بنماذج على الجهاز.",
-          "[أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — الجولة الأوسع لتطبيقات iPhone."
+          "[أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — الجولة الأوسع لتطبيقات iPhone."
         ]
       }
     }
@@ -2642,7 +2642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Private Mind 评测](/zh/power-local-llm/private-mind-review) — 采用 MIT 许可证的免费离线聊天应用。",
           "[LM Mini 评测](/zh/power-local-llm/lm-mini-review) — 也能连接你自己模型服务器的 iPhone 聊天应用。",
           "[LLM Hub 评测](/zh/power-local-llm/llm-hub-review) — 使用设备端模型的 Android 和 iOS 聊天应用。",
-          "[2026 年 iPhone 本地 LLM 应用推荐](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 更全面的 iPhone 应用盘点。"
+          "[2026 年 iPhone 本地 LLM 应用推荐](/zh/power-local-llm/best-local-llm-apps-iphone) — 更全面的 iPhone 应用盘点。"
         ]
       }
     }
@@ -2963,7 +2963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Private Mind 리뷰](/ko/power-local-llm/private-mind-review) — MIT 라이선스의 무료 오프라인 채팅 앱.",
           "[LM Mini 리뷰](/ko/power-local-llm/lm-mini-review) — 직접 운영하는 모델 서버에도 연결되는 iPhone 채팅 앱.",
           "[LLM Hub 리뷰](/ko/power-local-llm/llm-hub-review) — 온디바이스 모델을 쓰는 Android·iOS 채팅 앱.",
-          "[2026년 iPhone용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone용 더 넓은 비교 글."
+          "[2026년 iPhone용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-iphone) — iPhone용 더 넓은 비교 글."
         ]
       }
     }

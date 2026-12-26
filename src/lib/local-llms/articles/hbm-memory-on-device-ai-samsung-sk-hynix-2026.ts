@@ -240,7 +240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': authorPerson(),
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'en',
-      'url': 'https://www.promptquorum.com/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+      'url': 'https://www.promptquorum.com/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix',
       'articleBody': 'Memory bandwidth, not compute TOPS, usually limits local LLM speed. A 64-bit LPDDR5X design peaks at 85.6 GB/s; one HBM3E stack reaches about 1.2 TB/s, 14x more.',
 
       'proficiencyLevel': 'Advanced',
@@ -492,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': authorPerson(),
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'ko',
-      'url': 'https://www.promptquorum.com/ko/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+      'url': 'https://www.promptquorum.com/ko/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix',
       'articleBody': '로컬 LLM 속도를 제한하는 것은 보통 TOPS보다 메모리 대역폭입니다. 64비트 LPDDR5X 설계는 최대 85.6 GB/s, HBM3E 스택 하나는 약 1.2 TB/s로 14배입니다.'
     },
     faqSchema: {
@@ -746,7 +746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': authorPerson(),
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'es',
-      'url': 'https://www.promptquorum.com/es/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+      'url': 'https://www.promptquorum.com/es/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix',
       'articleBody': 'El ancho de banda de memoria, más que los TOPS, suele limitar la velocidad de un LLM local. Un diseño LPDDR5X de 64 bits llega a 85.6 GB/s; una pila HBM3E a unos 1.2 TB/s, 14 veces más.'
     },
     faqSchema: {
@@ -1000,7 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': authorPerson(),
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'de',
-      'url': 'https://www.promptquorum.com/de/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+      'url': 'https://www.promptquorum.com/de/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix',
       'articleBody': 'Meist begrenzt die Speicherbandbreite, nicht die Rechenleistung, das Tempo lokaler LLMs. Ein 64-Bit-Design mit LPDDR5X erreicht höchstens 85,6 GB/s; ein HBM3E-Stack rund 1,2 TB/s, das 14-Fache.'
     },
     faqSchema: {
@@ -1254,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': authorPerson(),
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'fr',
-      'url': 'https://www.promptquorum.com/fr/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+      'url': 'https://www.promptquorum.com/fr/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix',
       'articleBody': 'La bande passante mémoire, plus que les TOPS, limite généralement la vitesse d’un LLM local. Une conception LPDDR5X 64 bits plafonne à 85.6 GB/s ; une pile HBM3E atteint environ 1.2 TB/s, 14 fois plus.'
     },
     faqSchema: {
@@ -1508,7 +1508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': authorPerson(),
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'ja',
-      'url': 'https://www.promptquorum.com/ja/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+      'url': 'https://www.promptquorum.com/ja/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix',
       'articleBody': 'ローカルLLMの速度を主に制限するのはTOPSではなくメモリ帯域幅です。64ビットのLPDDR5Xは最大85.6 GB/s、HBM3E 1スタックは約1.2 TB/sで14倍です。'
     },
     faqSchema: {
@@ -1762,7 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': authorPerson(),
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'zh',
-      'url': 'https://www.promptquorum.com/zh/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+      'url': 'https://www.promptquorum.com/zh/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix',
       'articleBody': '限制本地 LLM 速度的通常是内存带宽而非 TOPS。64 位 LPDDR5X 设计峰值为 85.6 GB/s；单个 HBM3E 堆栈约 1.2 TB/s，是前者的 14 倍。'
     },
     faqSchema: {
@@ -2016,7 +2016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': authorPerson(),
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'pt',
-      'url': 'https://www.promptquorum.com/pt/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+      'url': 'https://www.promptquorum.com/pt/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix',
       'articleBody': 'O que costuma limitar a velocidade de um LLM local é a largura de banda, mais que os TOPS. Um projeto LPDDR5X de 64 bits chega a 85.6 GB/s; uma pilha HBM3E a cerca de 1.2 TB/s, 14 vezes mais.'
     },
     faqSchema: {
@@ -2270,7 +2270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': authorPerson(),
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'ar',
-      'url': 'https://www.promptquorum.com/ar/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+      'url': 'https://www.promptquorum.com/ar/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix',
       'articleBody': 'ما يحدّ سرعة LLM المحلي عادةً هو عرض نطاق الذاكرة أكثر من TOPS. تصميم LPDDR5X بعرض 64 بت يبلغ 85.6 GB/s، ورزمة HBM3E نحو 1.2 TB/s، أي 14 ضعفاً.'
     },
     faqSchema: {

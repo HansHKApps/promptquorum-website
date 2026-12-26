@@ -750,7 +750,7 @@ Not counted by the script (strings under 25 characters): two JA section headings
 - Wechselrichter defekt: Was gilt bei Gewährleistung?
 - Gegenüber dem Verkäufer verjähren Mängelansprüche bei neu gekaufter Ware nach § 438 BGB in der Regel zwei Jahre nach Lieferung. Beim Kauf als Verbraucher von einem Unternehmer wird nach § 477 BGB vermutet, dass ein Mangel, der sich innerhalb eines Jahres zeigt, schon bei Übergabe vorlag, sofern das 
 - [§ 438 BGB: Verjährung der Mängelansprüche](https://www.gesetze-im-internet.de/bgb/__438.html) und [§ 477 BGB: Beweislastumkehr](https://www.gesetze-im-internet.de/bgb/__477.html), geprüft am 18.12.2026
-- 日本でのコンセント接続：自然エネルギー財団の2026年6月の報告書によると、現行制度は太陽光発電を家庭用コンセントに直接接続する形を想定しておらず、専用配線と電気工事士による施工が前提です。電力会社との系統連系の手続きをしていない機器をコンセントに挿している場合は、プラグを抜いたままにし、再接続する前に電力会社と電気工事士に相談してください（[日本の制度の現状](/ja/balcony-solar/balcony-solar-japan-status-2027)）。
+- 日本でのコンセント接続：自然エネルギー財団の2026年6月の報告書によると、現行制度は太陽光発電を家庭用コンセントに直接接続する形を想定しておらず、専用配線と電気工事士による施工が前提です。電力会社との系統連系の手続きをしていない機器をコンセントに挿している場合は、プラグを抜いたままにし、再接続する前に電力会社と電気工事士に相談してください（[日本の制度の現状](/ja/balcony-solar/balcony-solar-japan-status)）。
 - 接続の手続きと工事が済んだ構成でも、テーブルタップは使わないでください。ドイツの消費者団体Verbraucherzentraleは、プラグ式太陽光でのテーブルタップ使用は危険で、規格でも認められていないとしています。
 - 系統連系の手続きが済んだ構成で、プラグ、ケーブル、コンセントが乾いていて損傷がなければ、交流側のプラグを抜き、数分待ってから差し直せます。その後は再起動の待ち時間を見込んでください。再起動のために直流コネクタを外さず、不具合が再発したら作業を中止してください。
 - ポータブル電源につないだソーラーパネルで充電できないときは？

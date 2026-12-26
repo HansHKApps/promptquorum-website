@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['RTX 3060 12 GB', '24 GB GPU'],
     educationalLevel: 'Intermediate',
     audience: 'Developers choosing between Qwen Coder and DeepSeek Coder locally',
-    parentArticle: '/local-llms/qwen-coder-vs-deepseek-mistral-local-2026',
+    parentArticle: '/local-llms/qwen-coder-vs-deepseek-mistral-local',
     siblingBites: ['ollama-vs-lm-studio', 'best-frontend-for-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -70,7 +70,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Pick Qwen3-Coder 30B if you have a 24 GB GPU or a Mac with 32 GB or more of unified memory for the 19 GB download plus context (macOS keeps about 8 GB).</strong> It is the most capable option here that still runs on consumer hardware, it ships under Apache 2.0, and its <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a> documents tool calling with OpenAI-compatible tool definitions, which suits coding agents.',
           '<strong>Pick Qwen2.5-Coder 14B or DeepSeek-Coder-V2 16B if you are limited to 12 GB.</strong> Choose Qwen2.5-Coder for general coding and Apache 2.0 licensing. Choose DeepSeek-Coder-V2 for codebases that mix less common languages: its <a href="https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a> lists 338 languages, while the Qwen2.5-Coder announcement cites 40+ for the 32B model.',
           'Context: DeepSeek-Coder-V2 16B lists the longer window on Ollama (160K, against 32K for Qwen2.5-Coder), which helps when you paste large files for review. Usable context is capped by the VRAM left for the KV cache, so set a window you can actually fit. To choose a runtime first, see <a href="/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>.',
-          'For the wider comparison including Mistral, read the <a href="/local-llms/qwen-coder-vs-deepseek-mistral-local-2026" class="text-primary hover:underline">Qwen Coder vs DeepSeek vs Mistral guide</a>; for a ranked list of local coding models, see <a href="/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Best Local Coding Models</a>.',
+          'For the wider comparison including Mistral, read the <a href="/local-llms/qwen-coder-vs-deepseek-mistral-local" class="text-primary hover:underline">Qwen Coder vs DeepSeek vs Mistral guide</a>; for a ranked list of local coding models, see <a href="/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Best Local Coding Models</a>.',
         ],
       },
       faq: {
@@ -111,7 +111,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Related Reading',
         items: [
-          '[Qwen Coder vs DeepSeek vs Mistral: full guide](/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
+          '[Qwen Coder vs DeepSeek vs Mistral: full guide](/local-llms/qwen-coder-vs-deepseek-mistral-local)',
           '[Best Local Coding Models](/power-local-llm/best-local-coding-models-2026)',
           '[Ollama vs LM Studio](/prompt-bites/ollama-vs-lm-studio)',
           '[Best Frontend for Ollama](/prompt-bites/best-frontend-for-ollama)',
@@ -179,7 +179,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Wählen Sie Qwen3-Coder 30B, wenn Sie eine 24-GB-GPU oder einen Mac mit 32 GB oder mehr Unified Memory für den 19-GB-Download plus Kontext haben (macOS belegt etwa 8 GB).</strong> Es ist hier die leistungsfähigste Option, die noch auf Consumer-Hardware läuft, steht unter Apache 2.0, und die <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Model Card</a> dokumentiert Tool Calling mit OpenAI-kompatiblen Tool-Definitionen, was zu Coding-Agenten passt.',
           '<strong>Wählen Sie Qwen2.5-Coder 14B oder DeepSeek-Coder-V2 16B, wenn Sie auf 12 GB beschränkt sind.</strong> Qwen2.5-Coder passt für allgemeines Coding und Apache-2.0-Lizenz. DeepSeek-Coder-V2 passt für Codebasen mit selteneren Sprachen: Die <a href="https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Model Card</a> nennt 338 Sprachen, während die Qwen2.5-Coder-Ankündigung für das 32B-Modell 40+ angibt.',
           'Kontext: DeepSeek-Coder-V2 16B nennt auf Ollama das längere Fenster (160K gegenüber 32K bei Qwen2.5-Coder), was beim Einfügen großer Dateien zur Prüfung hilft. Der nutzbare Kontext wird durch den für den KV-Cache verbleibenden VRAM begrenzt; wählen Sie also ein Fenster, das tatsächlich passt. Zur Wahl der Laufzeitumgebung siehe <a href="/de/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs. LM Studio</a>.',
-          'Für den breiteren Vergleich inklusive Mistral lesen Sie den <a href="/de/local-llms/qwen-coder-vs-deepseek-mistral-local-2026" class="text-primary hover:underline">Leitfaden Qwen Coder vs. DeepSeek vs. Mistral</a>; für eine Rangliste lokaler Coding-Modelle siehe <a href="/de/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Beste lokale Coding-Modelle</a>.',
+          'Für den breiteren Vergleich inklusive Mistral lesen Sie den <a href="/de/local-llms/qwen-coder-vs-deepseek-mistral-local" class="text-primary hover:underline">Leitfaden Qwen Coder vs. DeepSeek vs. Mistral</a>; für eine Rangliste lokaler Coding-Modelle siehe <a href="/de/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Beste lokale Coding-Modelle</a>.',
         ],
       },
       faq: {
@@ -220,7 +220,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Weiterführende Artikel',
         items: [
-          '[Qwen Coder vs. DeepSeek vs. Mistral: vollständiger Leitfaden](/de/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
+          '[Qwen Coder vs. DeepSeek vs. Mistral: vollständiger Leitfaden](/de/local-llms/qwen-coder-vs-deepseek-mistral-local)',
           '[Beste lokale Coding-Modelle](/de/power-local-llm/best-local-coding-models-2026)',
           '[Ollama vs. LM Studio](/de/prompt-bites/ollama-vs-lm-studio)',
           '[Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama)',
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Elige Qwen3-Coder 30B si tienes una GPU de 24 GB o un Mac con 32 GB o más de memoria unificada para los 19 GB de descarga más el contexto (macOS reserva unos 8 GB).</strong> Es la opción más capaz de esta comparación que aún corre en hardware de consumo, se publica con Apache 2.0 y su <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a> documenta la llamada a herramientas con definiciones compatibles con OpenAI, útil para agentes de código.',
           '<strong>Elige Qwen2.5-Coder 14B o DeepSeek-Coder-V2 16B si estás limitado a 12 GB.</strong> Qwen2.5-Coder encaja para programación general y licencia Apache 2.0. DeepSeek-Coder-V2 encaja para bases de código con lenguajes poco comunes: su <a href="https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a> cita 338 lenguajes, mientras que el anuncio de Qwen2.5-Coder cita más de 40 para el modelo de 32B.',
           'Contexto: DeepSeek-Coder-V2 16B indica en Ollama la ventana más larga (160K frente a 32K de Qwen2.5-Coder), útil al pegar archivos grandes para revisión. El contexto utilizable está limitado por la VRAM que queda para la caché KV, así que fija una ventana que realmente quepa. Para elegir primero el entorno de ejecución, consulta <a href="/es/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>.',
-          'Para la comparación ampliada con Mistral, lee la <a href="/es/local-llms/qwen-coder-vs-deepseek-mistral-local-2026" class="text-primary hover:underline">guía Qwen Coder vs DeepSeek vs Mistral</a>; para un ranking de modelos de código locales, consulta <a href="/es/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Mejores modelos de código locales</a>.',
+          'Para la comparación ampliada con Mistral, lee la <a href="/es/local-llms/qwen-coder-vs-deepseek-mistral-local" class="text-primary hover:underline">guía Qwen Coder vs DeepSeek vs Mistral</a>; para un ranking de modelos de código locales, consulta <a href="/es/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Mejores modelos de código locales</a>.',
         ],
       },
       faq: {
@@ -329,7 +329,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Lecturas relacionadas',
         items: [
-          '[Qwen Coder vs DeepSeek vs Mistral: guía completa](/es/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
+          '[Qwen Coder vs DeepSeek vs Mistral: guía completa](/es/local-llms/qwen-coder-vs-deepseek-mistral-local)',
           '[Mejores modelos de código locales](/es/power-local-llm/best-local-coding-models-2026)',
           '[Ollama vs LM Studio](/es/prompt-bites/ollama-vs-lm-studio)',
           '[Mejor frontend para Ollama](/es/prompt-bites/best-frontend-for-ollama)',
@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Escolha o Qwen3-Coder 30B se você tem uma GPU de 24 GB ou um Mac com 32 GB ou mais de memória unificada para os 19 GB de download mais o contexto (o macOS reserva cerca de 8 GB).</strong> É a opção mais capaz desta comparação que ainda roda em hardware de consumo, sai sob Apache 2.0 e seu <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a> documenta a chamada de ferramentas com definições compatíveis com a OpenAI, o que combina com agentes de código.',
           '<strong>Escolha o Qwen2.5-Coder 14B ou o DeepSeek-Coder-V2 16B se você estiver limitado a 12 GB.</strong> O Qwen2.5-Coder serve para programação geral e licença Apache 2.0. O DeepSeek-Coder-V2 serve para bases de código com linguagens menos comuns: seu <a href="https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a> cita 338 linguagens, enquanto o anúncio do Qwen2.5-Coder cita mais de 40 para o modelo de 32B.',
           'Contexto: o DeepSeek-Coder-V2 16B indica no Ollama a janela mais longa (160K contra 32K do Qwen2.5-Coder), útil ao colar arquivos grandes para revisão. O contexto utilizável é limitado pela VRAM que sobra para o cache KV, então defina uma janela que realmente caiba. Para escolher antes o ambiente de execução, veja <a href="/pt/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>.',
-          'Para a comparação ampliada com o Mistral, leia o <a href="/pt/local-llms/qwen-coder-vs-deepseek-mistral-local-2026" class="text-primary hover:underline">guia Qwen Coder vs DeepSeek vs Mistral</a>; para um ranking de modelos de código locais, veja <a href="/pt/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Melhores modelos de código locais</a>.',
+          'Para a comparação ampliada com o Mistral, leia o <a href="/pt/local-llms/qwen-coder-vs-deepseek-mistral-local" class="text-primary hover:underline">guia Qwen Coder vs DeepSeek vs Mistral</a>; para um ranking de modelos de código locais, veja <a href="/pt/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Melhores modelos de código locais</a>.',
         ],
       },
       faq: {
@@ -438,7 +438,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Leituras relacionadas',
         items: [
-          '[Qwen Coder vs DeepSeek vs Mistral: guia completo](/pt/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
+          '[Qwen Coder vs DeepSeek vs Mistral: guia completo](/pt/local-llms/qwen-coder-vs-deepseek-mistral-local)',
           '[Melhores modelos de código locais](/pt/power-local-llm/best-local-coding-models-2026)',
           '[Ollama vs LM Studio](/pt/prompt-bites/ollama-vs-lm-studio)',
           '[Melhor frontend para o Ollama](/pt/prompt-bites/best-frontend-for-ollama)',
@@ -506,7 +506,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Choisissez Qwen3-Coder 30B si vous avez un GPU de 24 Go ou un Mac avec 32 Go ou plus de mémoire unifiée pour les 19 Go de téléchargement plus le contexte (macOS en réserve environ 8 Go).</strong> C\'est l\'option la plus capable ici qui tourne encore sur du matériel grand public, elle est sous Apache 2.0, et sa <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a> documente l\'appel d\'outils avec des définitions compatibles OpenAI, adapté aux agents de code.',
           '<strong>Choisissez Qwen2.5-Coder 14B ou DeepSeek-Coder-V2 16B si vous êtes limité à 12 Go.</strong> Qwen2.5-Coder convient au code généraliste et à la licence Apache 2.0. DeepSeek-Coder-V2 convient aux bases de code mêlant des langages moins courants : sa <a href="https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">model card</a> cite 338 langages, tandis que l\'annonce de Qwen2.5-Coder en cite plus de 40 pour le modèle 32B.',
           'Contexte : DeepSeek-Coder-V2 16B affiche la fenêtre la plus longue sur Ollama (160K contre 32K pour Qwen2.5-Coder), utile pour coller de gros fichiers à relire. Le contexte utilisable est plafonné par la VRAM restante pour le cache KV : choisissez une fenêtre qui tient réellement. Pour choisir d\'abord un environnement d\'exécution, voir <a href="/fr/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>.',
-          'Pour la comparaison élargie avec Mistral, lisez le <a href="/fr/local-llms/qwen-coder-vs-deepseek-mistral-local-2026" class="text-primary hover:underline">guide Qwen Coder vs DeepSeek vs Mistral</a> ; pour un classement des modèles de code locaux, voir <a href="/fr/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Meilleurs modèles de code locaux</a>.',
+          'Pour la comparaison élargie avec Mistral, lisez le <a href="/fr/local-llms/qwen-coder-vs-deepseek-mistral-local" class="text-primary hover:underline">guide Qwen Coder vs DeepSeek vs Mistral</a> ; pour un classement des modèles de code locaux, voir <a href="/fr/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">Meilleurs modèles de code locaux</a>.',
         ],
       },
       faq: {
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Lectures associées',
         items: [
-          '[Qwen Coder vs DeepSeek vs Mistral : guide complet](/fr/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
+          '[Qwen Coder vs DeepSeek vs Mistral : guide complet](/fr/local-llms/qwen-coder-vs-deepseek-mistral-local)',
           '[Meilleurs modèles de code locaux](/fr/power-local-llm/best-local-coding-models-2026)',
           '[Ollama vs LM Studio](/fr/prompt-bites/ollama-vs-lm-studio)',
           '[Meilleur frontend pour Ollama](/fr/prompt-bites/best-frontend-for-ollama)',
@@ -615,7 +615,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB GPU、または19 GBのダウンロードとコンテキストを賄える32 GB以上のユニファイドメモリのMac（macOSが約8 GBを使用）があるなら、Qwen3-Coder 30Bを選んでください。</strong>一般向けハードウェアで動く中では最も高性能で、Apache 2.0で公開されており、<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">モデルカード</a>にはOpenAI互換のツール定義によるツール呼び出しが記載されているため、コーディングエージェントに向いています。',
           '<strong>12 GBに制限される場合は、Qwen2.5-Coder 14BかDeepSeek-Coder-V2 16Bを選んでください。</strong>汎用のコーディングやApache 2.0ライセンスを重視するならQwen2.5-Coder、あまり一般的でない言語が混在するコードベースならDeepSeek-Coder-V2です。<a href="https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">モデルカード</a>は338言語を挙げており、Qwen2.5-Coderの発表は32Bモデルについて40以上の言語と述べています。',
           'コンテキスト：Ollama上ではDeepSeek-Coder-V2 16Bの方が長いウィンドウ（160K、Qwen2.5-Coderは32K）を掲載しており、大きなファイルを貼ってレビューする際に役立ちます。実際に使えるコンテキストはKVキャッシュに残るVRAMで決まるため、収まるウィンドウを設定してください。先に実行環境を選ぶ場合は<a href="/ja/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">OllamaとLM Studioの比較</a>を参照してください。',
-          'Mistralを含む幅広い比較は<a href="/ja/local-llms/qwen-coder-vs-deepseek-mistral-local-2026" class="text-primary hover:underline">Qwen Coder・DeepSeek・Mistral比較ガイド</a>、ローカルコーディングモデルのランキングは<a href="/ja/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">ローカルコーディングモデルおすすめ</a>をご覧ください。',
+          'Mistralを含む幅広い比較は<a href="/ja/local-llms/qwen-coder-vs-deepseek-mistral-local" class="text-primary hover:underline">Qwen Coder・DeepSeek・Mistral比較ガイド</a>、ローカルコーディングモデルのランキングは<a href="/ja/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">ローカルコーディングモデルおすすめ</a>をご覧ください。',
         ],
       },
       faq: {
@@ -656,7 +656,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '関連記事',
         items: [
-          '[Qwen Coder・DeepSeek・Mistral比較：完全ガイド](/ja/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
+          '[Qwen Coder・DeepSeek・Mistral比較：完全ガイド](/ja/local-llms/qwen-coder-vs-deepseek-mistral-local)',
           '[ローカルコーディングモデルおすすめ](/ja/power-local-llm/best-local-coding-models-2026)',
           '[OllamaとLM Studioの比較](/ja/prompt-bites/ollama-vs-lm-studio)',
           '[Ollamaのおすすめフロントエンド](/ja/prompt-bites/best-frontend-for-ollama)',
@@ -724,7 +724,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>如果你有 24 GB 显卡，或统一内存 32 GB 及以上、足以容纳 19 GB 下载加上下文的 Mac（macOS 约占用 8 GB），请选择 Qwen3-Coder 30B。</strong>它是本对比中仍能在消费级硬件上运行的最强选项，采用 Apache 2.0 发布，其<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">模型卡</a>记录了使用 OpenAI 兼容工具定义的工具调用，适合编程智能体。',
           '<strong>如果只有 12 GB，请在 Qwen2.5-Coder 14B 与 DeepSeek-Coder-V2 16B 之间选择。</strong>通用编程和 Apache 2.0 许可证选 Qwen2.5-Coder；代码库混用较少见的语言则选 DeepSeek-Coder-V2：其<a href="https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">模型卡</a>列出 338 种语言，而 Qwen2.5-Coder 的发布说明称 32B 模型在 40 多种语言上表现良好。',
           '上下文：DeepSeek-Coder-V2 16B 在 Ollama 上列出更长的窗口（160K，Qwen2.5-Coder 为 32K），粘贴大文件做审查时更有帮助。可用上下文受留给 KV 缓存的显存限制，请设置你实际放得下的窗口。若想先选运行环境，请参阅<a href="/zh/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama 对比 LM Studio</a>。',
-          '包含 Mistral 的更全面对比，请阅读<a href="/zh/local-llms/qwen-coder-vs-deepseek-mistral-local-2026" class="text-primary hover:underline">Qwen Coder 对比 DeepSeek 对比 Mistral 指南</a>；本地编程模型排行榜，请参阅<a href="/zh/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">最佳本地编程模型</a>。',
+          '包含 Mistral 的更全面对比，请阅读<a href="/zh/local-llms/qwen-coder-vs-deepseek-mistral-local" class="text-primary hover:underline">Qwen Coder 对比 DeepSeek 对比 Mistral 指南</a>；本地编程模型排行榜，请参阅<a href="/zh/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">最佳本地编程模型</a>。',
         ],
       },
       faq: {
@@ -765,7 +765,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '相关阅读',
         items: [
-          '[Qwen Coder 对比 DeepSeek 对比 Mistral：完整指南](/zh/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
+          '[Qwen Coder 对比 DeepSeek 对比 Mistral：完整指南](/zh/local-llms/qwen-coder-vs-deepseek-mistral-local)',
           '[最佳本地编程模型](/zh/power-local-llm/best-local-coding-models-2026)',
           '[Ollama 对比 LM Studio](/zh/prompt-bites/ollama-vs-lm-studio)',
           '[Ollama 最佳前端](/zh/prompt-bites/best-frontend-for-ollama)',
@@ -789,7 +789,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['RTX 3060 12 GB', '24 GB GPU'],
     educationalLevel: 'Intermediate',
     audience: 'المطورون الذين يختارون بين Qwen Coder و DeepSeek Coder محليًا',
-    parentArticle: '/local-llms/qwen-coder-vs-deepseek-mistral-local-2026',
+    parentArticle: '/local-llms/qwen-coder-vs-deepseek-mistral-local',
     siblingBites: ['ollama-vs-lm-studio', 'best-frontend-for-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -841,7 +841,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>اختر Qwen3-Coder 30B إذا كانت لديك بطاقة 24 GB أو جهاز Mac بذاكرة موحدة 32 GB أو أكثر تكفي لتنزيل 19 GB مع السياق (يحتفظ macOS بنحو 8 GB).</strong> هو أقوى خيار في هذه المقارنة لا يزال يعمل على عتاد المستهلك، ويصدر بترخيص Apache 2.0، وتوثّق <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">بطاقة نموذجه</a> استدعاء الأدوات بتعريفات متوافقة مع OpenAI، مما يناسب وكلاء البرمجة.',
           '<strong>اختر Qwen2.5-Coder 14B أو DeepSeek-Coder-V2 16B إذا كنت مقيدًا بـ 12 GB.</strong> اختر Qwen2.5-Coder للبرمجة العامة وترخيص Apache 2.0. واختر DeepSeek-Coder-V2 لقواعد الشيفرة التي تمزج لغات أقل شيوعًا: إذ تذكر <a href="https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">بطاقة نموذجه</a> 338 لغة، بينما يذكر إعلان Qwen2.5-Coder أكثر من 40 لغة لنموذج 32B.',
           'السياق: يعرض DeepSeek-Coder-V2 16B على Ollama النافذة الأطول (160K مقابل 32K لـ Qwen2.5-Coder)، وهذا يفيد عند لصق ملفات كبيرة للمراجعة. يتحدد السياق القابل للاستخدام بما يتبقى من VRAM لذاكرة KV، فاضبط نافذة تتسع فعلًا. ولاختيار بيئة التشغيل أولًا، راجع <a href="/ar/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama مقابل LM Studio</a>.',
-          'للمقارنة الأوسع التي تشمل Mistral، اقرأ <a href="/ar/local-llms/qwen-coder-vs-deepseek-mistral-local-2026" class="text-primary hover:underline">دليل Qwen Coder مقابل DeepSeek مقابل Mistral</a>؛ ولقائمة مرتبة لنماذج البرمجة المحلية، راجع <a href="/ar/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">أفضل نماذج البرمجة المحلية</a>.',
+          'للمقارنة الأوسع التي تشمل Mistral، اقرأ <a href="/ar/local-llms/qwen-coder-vs-deepseek-mistral-local" class="text-primary hover:underline">دليل Qwen Coder مقابل DeepSeek مقابل Mistral</a>؛ ولقائمة مرتبة لنماذج البرمجة المحلية، راجع <a href="/ar/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">أفضل نماذج البرمجة المحلية</a>.',
         ],
       },
       faq: {
@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'قراءات ذات صلة',
         items: [
-          '[Qwen Coder مقابل DeepSeek مقابل Mistral: الدليل الكامل](/ar/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
+          '[Qwen Coder مقابل DeepSeek مقابل Mistral: الدليل الكامل](/ar/local-llms/qwen-coder-vs-deepseek-mistral-local)',
           '[أفضل نماذج البرمجة المحلية](/ar/power-local-llm/best-local-coding-models-2026)',
           '[Ollama مقابل LM Studio](/ar/prompt-bites/ollama-vs-lm-studio)',
           '[أفضل واجهة لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama)',
@@ -970,7 +970,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>24 GB GPU가 있거나 19 GB 다운로드와 컨텍스트를 감당할 통합 메모리 32 GB 이상(macOS가 약 8 GB 사용)을 갖춘 Mac이라면 Qwen3-Coder 30B를 선택하십시오.</strong> 소비자용 하드웨어에서 실행되는 옵션 중 가장 강력하고, Apache 2.0으로 공개되며, <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">모델 카드</a>에 OpenAI 호환 도구 정의를 사용하는 도구 호출이 기재되어 있어 코딩 에이전트에 적합합니다.',
           '<strong>12 GB로 제한된다면 Qwen2.5-Coder 14B 또는 DeepSeek-Coder-V2 16B를 선택하십시오.</strong> 일반 코딩과 Apache 2.0 라이선스에는 Qwen2.5-Coder를, 덜 흔한 언어가 섞인 코드베이스에는 DeepSeek-Coder-V2를 선택하십시오. <a href="https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">모델 카드</a>는 338개 언어를 명시하며, Qwen2.5-Coder 발표는 32B 모델이 40개 이상의 언어에서 우수하다고 밝혔습니다.',
           '컨텍스트: Ollama에서는 DeepSeek-Coder-V2 16B가 더 긴 윈도우(160K, Qwen2.5-Coder는 32K)를 표시하여 큰 파일을 붙여 넣어 검토할 때 유용합니다. 실제로 쓸 수 있는 컨텍스트는 KV 캐시에 남는 VRAM으로 제한되므로, 실제로 들어가는 윈도우를 설정하십시오. 먼저 실행 도구를 고르려면 <a href="/ko/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama 대 LM Studio</a>를 참고하십시오.',
-          'Mistral을 포함한 더 넓은 비교는 <a href="/ko/local-llms/qwen-coder-vs-deepseek-mistral-local-2026" class="text-primary hover:underline">Qwen Coder 대 DeepSeek 대 Mistral 가이드</a>를, 로컬 코딩 모델 순위는 <a href="/ko/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">최고의 로컬 코딩 모델</a>을 참고하십시오.',
+          'Mistral을 포함한 더 넓은 비교는 <a href="/ko/local-llms/qwen-coder-vs-deepseek-mistral-local" class="text-primary hover:underline">Qwen Coder 대 DeepSeek 대 Mistral 가이드</a>를, 로컬 코딩 모델 순위는 <a href="/ko/power-local-llm/best-local-coding-models-2026" class="text-primary hover:underline">최고의 로컬 코딩 모델</a>을 참고하십시오.',
         ],
       },
       faq: {
@@ -1011,7 +1011,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '관련 읽기',
         items: [
-          '[Qwen Coder 대 DeepSeek 대 Mistral 전체 가이드](/ko/local-llms/qwen-coder-vs-deepseek-mistral-local-2026)',
+          '[Qwen Coder 대 DeepSeek 대 Mistral 전체 가이드](/ko/local-llms/qwen-coder-vs-deepseek-mistral-local)',
           '[최고의 로컬 코딩 모델](/ko/power-local-llm/best-local-coding-models-2026)',
           '[Ollama vs LM Studio: 로컬 모델 실행 도구 비교](/ko/prompt-bites/ollama-vs-lm-studio)',
           '[Ollama 최적의 프론트엔드 선택 가이드](/ko/prompt-bites/best-frontend-for-ollama)',
