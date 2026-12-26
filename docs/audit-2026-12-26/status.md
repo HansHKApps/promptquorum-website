@@ -97,3 +97,7 @@ best-mac-for-local-ai-2026: DROPPED from the refresh test (HIGH finding F0020 fi
 Note: dateModified NOT moved on the half-2 pages (check:claims not completed). Full risk-checker NOT run. fastest-local-llms gamma slide deck (external) may still show old speed numbers.
 Packet 1 half 2 round 2: all open items from check.md fixed (F0020 ko, F0023/24/27 pictures + deck, F0028, F0032, F0047, F0049, NPU FAQ sentence, Locally Uncensored APK since v3.0.7 + tile version 3.1.9).
 Packet 1: NOT MERGED (failed after two check rounds: F0024 ja, deck line 828; line fixed afterwards but not re-checked). First half F0001-F0019 passed.
+TODO section H (not started): model registry refresh (validate:registry fails, 20 days old); validate-app-versions tile/review mismatch
+  (big-agi, evershelf, koboldcpp, lobechat, manga-image-translator); mac-mini-m5 pt FAQ count (check packet 5 did it).
+TODO section E (one dated price per product across pages) and G/C/F leftovers: verify in the final check.
+TODO section D: propose PAGE_UPDATER.md diff to owner (do not apply).
