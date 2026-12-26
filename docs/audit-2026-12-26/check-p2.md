@@ -41,3 +41,39 @@ In what was reviewed: no new CRITICAL/HIGH from the fixes; scanner HIGH hits are
 
 ## Not verified
 AI Act Omnibus dates, Grok Build rename, MacBook/Studio prices, Qwen3.8-Flash-Next model card, ESU date (taken from finding/status sources).
+
+# Round 2 final re-check (commits d7ca706cd, e8f9b7fa4)
+
+Result: FAIL. Fix items 0-14 verified closed. The risk gate blocks run-ai-on-tablet-ipad-android.ts and returns REVIEW for best-local-llms-for-coding.ts. Both sets of sentences predate this packet (present at bfcc3c839).
+
+## Items 0-14
+Closed: all 10 changed .ts files parse with 0 diagnostics (TypeScript parser; no esbuild binary available); heroes and gamma embeds removed with no orphaned deck or PDF wording; static deck files identical to base; SVGs fixed; titles, FR headlines, JSON-LD server tier, 2 TB, AMD prices, Artikel 28 and Qwen2.5-Coder 7B fixed; validate-local-currency --strict passes on all 10; designSkin 9/9. No testing claim removed.
+
+## Risk gate (risk-checker skill; EN and DE blocks of all 10 read in full; other locales changed passages only)
+- apple-silicon-m5-local-llm: PASS
+- best-amd-gpus-local-llm: PASS
+- best-local-llms-2026: PASS
+- best-local-llms-for-coding: REVIEW (1 HIGH)
+- local-llm-hardware-guide: PASS
+- what-are-local-llms: PASS
+- best-local-ai-app-low-end-pc: PASS
+- best-local-llm-creative-writing: PASS
+- run-ai-on-tablet-ipad-android: BLOCK (CRITICAL, DE only)
+- strata-review: PASS
+Refresh integrity: removed lines are audit corrections or removed pictures/embeds; copy overlap not checked.
+
+## Open (blocking)
+T = src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts
+1. CRITICAL T:846 (R6+R1) "Der BSI empfiehlt diesen Ansatz für Organisationen unter der Datenschutz-Grundverordnung." No source: delete the sentence. Same answer: "erfüllt DSGVO-Anforderungen ohne externe Anwälte und gibt KMU" -> "gibt KMU".
+2. CRITICAL T:842 (R1) "Lokale Inferenz auf Ihrem Tablet oder Home-Computer erfüllt diese Anforderung." -> "Lokale Inferenz vermeidet die Übertragung an Cloud-Anbieter, macht den Einsatz aber nicht automatisch DSGVO-konform; klären Sie das mit Ihrer Datenschutzbeauftragten." Previous sentence "... erfordern, dass Kundendaten nicht an ungeprüfte Cloud-Services gesendet werden." -> "DSGVO Artikel 28 (Auftragsverarbeitung) und 32 (Sicherheit der Verarbeitung) gelten auch beim Einsatz lokaler Modelle."
+3. CRITICAL T:718 (R1) "erfüllt diese Anforderungen ohne teure Enterprise-Lösungen." -> "kann Fragen zur Auftragsverarbeitung vereinfachen; ob Ihr Einsatz die DSGVO erfüllt, hängt vom Gesamtsetup ab. Dies ist keine Rechtsberatung." Same paragraph: "fördern Architekturen, bei denen Kundendaten nicht an Cloud-Services gesendet werden" -> "gelten auch für lokale Architekturen".
+4. HIGH T:720 "**DSGVO-Artikel 28 Compliance:**" -> "**Datenfluss:**"; T:721 delete ", ohne DSGVO-Risiken zu tragen".
+5. HIGH src/lib/local-llms/articles/best-local-llms-for-coding.ts:463 (en) "the Ollama tag (e.g., qwen3.8:27b) provides the exact version identifier required by METI AI governance documentation" -> "record the Ollama tag and model digest (e.g., from `ollama list`) to identify the version used"; same at :2890 (de) "bietet das Ollama-Tag ... die METI-AI-Governance-Dokumentation verlangt" -> "notieren Sie Ollama-Tag und Modell-Digest (z. B. aus `ollama list`), um die verwendete Version zu identifizieren". Check the same sentence in the other 7 locales.
+
+## Non-blocking (pre-existing, outside the findings)
+- T:1221, T:1223 (fr, outside the full read): "La CNIL recommande l'inférence locale", "satisfont RGPD": same problem as items 1-3; fix in the same pass.
+- low-end-pc.ts:884 (de) says GPT4All has two advantages (4 GB limit, no admin rights); EN says one, and 4 GB is below its requirements.
+- creative-writing.ts: says no creative-writing score is published for Qwen3.8-27B while quoting its Elo 1670 and rubric 12.96.
+- best-local-llms-2026.ts:1356 (de) "(~18 GB vs. ~5 GB)" against ~24 GB elsewhere.
+- hardware guide: M5 Max 70B ~12-15 tok/s against 9-11 on the M5 page.
+- src/generated/content-metadata.json still lists removed EN hero images (files exist; regenerates at build if the script runs).
