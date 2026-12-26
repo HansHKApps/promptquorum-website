@@ -2086,7 +2086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec G3 Plus N150 评测（2026）：Home Assistant + 本地 AI 迷你主机，内存可升级？',
     seoTitle: 'GMKtec G3 Plus N150评测2026：HA迷你主机',
     intro:
-      'GMKtec NucBox G3 Plus（Intel N150，单通道 DDR4 可升级至 32 GB）是一款面向本地优先智能家居的入门级迷你主机。2026年12月13日，GMKtec 美国官方商店将 16 GB / 512 GB 版本商店价为 $329.99（原价 $439.99）；商品页面将该选项标记为售罄或不可购买，而商店的系列页面显示该产品有货（美国官网商店价，各地价格可能不同）。它可运行 Home Assistant 和一个小型本地模型，并相比部分竞品有一个真正的优势：它的内存是可更换的 SO-DIMM，而非板载焊接。本评测对照厂商和独立来源核实其规格，对本地 LLM 速度给出务实预期，并直接与 Beelink EQ14 以及 Ryzen 级升级主机做评分对比。',
+      'GMKtec NucBox G3 Plus（Intel N150，单通道 DDR4 可升级至 32 GB）是一款面向本地优先智能家居的入门级迷你主机。2026年12月13日，GMKtec 美国官方商店将 16 GB / 512 GB 版本的商店价定为 $329.99（原价 $439.99）；商品页面将该选项标记为售罄或不可购买，而商店的系列页面显示该产品有货（美国官网商店价，各地价格可能不同）。它可运行 Home Assistant 和一个小型本地模型，并相比部分竞品有一个真正的优势：它的内存是可更换的 SO-DIMM，而非板载焊接。本评测对照厂商和独立来源核实其规格，对本地 LLM 速度给出务实预期，并直接与 Beelink EQ14 以及 Ryzen 级升级主机做评分对比。',
     metaDescription:
       'GMKtec G3 Plus N150 评测 2026：官方商店价、评分卡、配置指南，以及与 EQ14 的直接对比。内存可升级的 Home Assistant 主机。',
     twitterDescription:
@@ -2451,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'GMKtec G3 Plus N150 评测（2026）：Home Assistant + 本地 AI 迷你主机，内存可升级？',
       reviewBody:
-        'GMKtec NucBox G3 Plus 是一款 Intel N150 迷你主机，配备可更换、最高升级至 32 GB 的 DDR4 SO-DIMM。它可运行 Home Assistant 和一个小型本地模型。2026年12月13日，美国官方商店将 16 GB / 512 GB 版本商店价为 $329.99（原价 $439.99），库存状态不明确。一台有内存余量的主机，而非快速的 AI 机器——PromptQuorum 基于厂商规格和独立评测来源的评估，综合评分 7.6/10，并非对实体样机的动手测试。',
+        'GMKtec NucBox G3 Plus 是一款 Intel N150 迷你主机，配备可更换、最高升级至 32 GB 的 DDR4 SO-DIMM。它可运行 Home Assistant 和一个小型本地模型。2026年12月13日，美国官方商店将 16 GB / 512 GB 版本的商店价定为 $329.99（原价 $439.99），库存状态不明确。一台有内存余量的主机，而非快速的 AI 机器——PromptQuorum 基于厂商规格和独立评测来源的评估，综合评分 7.6/10，并非对实体样机的动手测试。',
       datePublished: '2026-07-03',
       dateModified: '2026-12-13',
       author: {
