@@ -1989,7 +1989,7 @@ ollama run -m deepseek-r1:7b "Lösen Sie 2^10"
           title: 'Verwandte Lektüre',
           items: [
             '[Ollama-Vision-Modelle (2026)](/de/power-local-llm/ollama-vision-models-review) -- ein dedizierter, praktischer Leitfaden zum Ausführen bildfähiger Modelle über Ollama, mit echter CLI-/API-Syntax.',
-            '[Lokale LLMs mit VS Code und Cursor installieren](/de/local-llms/local-llms-with-vscode-cursor) -- VS Code und Cursor erkennen jetzt Ollama automatisch.',
+            '[Lokale LLMs mit VS Code und Cursor (jetzt Grok Build) installieren](/de/local-llms/local-llms-with-vscode-cursor) -- VS Code und Cursor erkennen jetzt Ollama automatisch.',
             '[So wählen Sie ein lokales Modell: Llama vs. Qwen vs. Mistral](/de/local-llms/qwen-vs-llama-vs-mistral) -- Vollständiger Vergleich für Anfänger.',
             '[Ollama vs. LM Studio: Welches ist schneller?](/de/local-llms/ollama-vs-lm-studio) -- GPU-Benchmarks und Durchsatzvergleiche.',
             '[Wie installieren Sie Ollama auf Windows/Mac](/de/local-llms/how-to-install-ollama) -- Schritt-für-Schritt-Installations- und Umgebungskonfiguration.',
@@ -2564,7 +2564,7 @@ ollama run -m deepseek-r1:7b "Résoudre 2^10"
           title: 'Lectures connexes',
           items: [
             '[Modèles de vision Ollama (2026)](/fr/power-local-llm/ollama-vision-models-review) -- un guide pratique et dédié pour exécuter des modèles capables d\'images via Ollama, avec une syntaxe CLI/API réelle.',
-            '[Installer les modèles locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) -- VS Code et Cursor reconnaissent maintenant automatiquement Ollama.',
+            '[Installer les modèles locaux avec VS Code et Cursor (désormais Grok Build)](/fr/local-llms/local-llms-with-vscode-cursor) -- VS Code et Cursor reconnaissent maintenant automatiquement Ollama.',
             '[Comment choisir un modèle local : Llama vs Qwen vs Mistral](/fr/local-llms/qwen-vs-llama-vs-mistral) -- Comparaison complète pour les débutants.',
             '[Ollama vs LM Studio : Lequel est le plus rapide ?](/fr/local-llms/ollama-vs-lm-studio) -- Benchmarks GPU et comparaisons de débit.',
             '[Comment installer Ollama sur Windows/Mac](/fr/local-llms/how-to-install-ollama) -- Configuration d\'installation étape par étape et configuration d\'environnement.',
@@ -3154,7 +3154,7 @@ ollama run -m deepseek-r1:7b "2^10を解く"
           title: '参考資料',
           items: [
             '[Ollamaビジョンモデル(2026)](/ja/power-local-llm/ollama-vision-models-review) -- Ollamaで画像対応モデルを実行するための実践ガイド。実際のCLI/API構文を解説。',
-            '[VS CodeとCursorでローカルLLMインストール](/ja/local-llms/local-llms-with-vscode-cursor) -- VS CodeとCursorが今Ollama自動認識。',
+            '[VS CodeとCursor（現Grok Build）でローカルLLMインストール](/ja/local-llms/local-llms-with-vscode-cursor) -- VS CodeとCursorが今Ollama自動認識。',
             '[ローカルモデル選択：Llamaは Qwenか Mistralか](/ja/local-llms/qwen-vs-llama-vs-mistral) -- ビギナー向け完全比較。',
             '[OllamaはLM Studioより速い？](/ja/local-llms/ollama-vs-lm-studio) -- GPU・スループットベンチ。',
             '[Ollama Windows/Mac インストール方法](/ja/local-llms/how-to-install-ollama) -- ステップバイステップ・環境設定。',
