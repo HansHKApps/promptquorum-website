@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Windows setting': 'OLLAMA_UNINSTALL', 'What it does': 'Set to 1 to uninstall Ollama' },
           ],
           columns: ['Windows setting', 'What it does'],
-          note: 'PowerShell example: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. On macOS and Linux, put `OLLAMA_VERSION` in front of `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Source: the headers of the two scripts and the [Ollama Linux docs](https://docs.ollama.com/linux).',
+          note: 'PowerShell example: `$env:OLLAMA_VERSION="0.40.26"; irm https://ollama.com/install.ps1 | iex`. On macOS and Linux, put `OLLAMA_VERSION` in front of `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh`. Source: the headers of the two scripts and the [Ollama Linux docs](https://docs.ollama.com/linux).',
         },
         beforeYouInstall: {
           id: 'before-you-install',
@@ -194,7 +194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Model': 'Llama 3.2 3B', 'Download Size': '~2 GB', 'RAM Required': '4 GB', 'Best For': 'First test -- any machine' },
             { 'Model': 'Llama 3.1 8B', 'Download Size': '~4.9 GB', 'RAM Required': '8 GB', 'Best For': 'General use on most laptops' },
             { 'Model': 'phi4-mini', 'Download Size': '~2.5 GB', 'RAM Required': '4 GB', 'Best For': 'Fast responses, low RAM' },
-            { 'Model': 'Gemma 4 E2B', 'Download Size': '~4.6–7.5 GB', 'RAM Required': '8 GB (VRAM or unified)', 'Best For': 'Model used in Ollama\'s quickstart' },
+            { 'Model': 'Gemma 4 E2B', 'Download Size': '~4.6 GB (larger tags 7.5 GB+)', 'RAM Required': '8 GB (16 GB for larger tags)', 'Best For': 'Model used in Ollama\'s quickstart' },
           ],
           columns: ['Model', 'Download Size', 'RAM Required', 'Best For'],
         },
@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'GPU VRAM': '24 GB', 'Model': 'Qwen3 32B', 'Ollama command': 'ollama run qwen3:32b', 'Weights (Q4_K_M)': '~19 GB' },
           ],
           columns: ['GPU VRAM', 'Model', 'Ollama command', 'Weights (Q4_K_M)'],
-          note: 'Sizes are the weights only; the context cache adds 25-100% on top. Speeds vary by setup.',
+          note: 'Sizes are the weights only; the context cache adds 25-100% on top. Speeds vary by setup. On a 16 GB card, keep the default 4k context for Mistral Small 3.1 and check `ollama ps`; for longer contexts, use qwen3:14b.',
         },
         verify: {
           id: 'verify-ollama-is-working',
@@ -264,8 +264,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             { q: 'Ollama says "could not connect to ollama app, is it running?"', a: 'Ollama is not running as a background service. On macOS: open the Ollama app from Applications. On Linux: run `systemctl start ollama` or `ollama serve` in a terminal. On Windows: launch Ollama from the Start menu.' },
             { q: 'The model download is very slow or stalled', a: 'Model downloads are large (2-47 GB). If the download stalls, press Ctrl+C and re-run `ollama pull <model>` -- Ollama resumes partial downloads. For faster downloads, use a wired connection instead of Wi-Fi.' },
-            { q: 'I get "error: model requires more system memory" when running a model', a: 'The model is too large for your available RAM. Try a smaller quantization: `ollama run llama3.2:3b-instruct-q4_0` instead of the default Q4_K_M. Or switch to a smaller model like `llama3.2:3b`. See [Best Beginner Local LLM Models](/local-llms/best-beginner-local-llm-models) for RAM-matched recommendations.' },
-            { q: 'Ollama is running but my GPU is not being used', a: 'For a native install (not Docker), you need the NVIDIA driver and CUDA runtime -- check with `nvidia-smi`, which should print your GPU and driver version. Ollama offloads layers to GPU automatically when VRAM is available; run `ollama ps` and check the PROCESSOR column reads 100% GPU. Only if you\'re running Ollama inside a Docker container do you additionally need the NVIDIA Container Toolkit on the host, plus `--gpus=all` on the container.' },
+            { q: 'I get "error: model requires more system memory" when running a model', a: 'The model is too large for your available RAM. Switch to a smaller model: `ollama run llama3.2:1b` (about 1.3 GB).  See [Best Beginner Local LLM Models](/local-llms/best-beginner-local-llm-models) for RAM-matched recommendations.' },
+            { q: 'Ollama is running but my GPU is not being used', a: 'For a native install (not Docker), you need a current NVIDIA driver (no separate CUDA install) -- check with `nvidia-smi`, which should print your GPU and driver version. Ollama offloads layers to GPU automatically when VRAM is available; run `ollama ps` and check the PROCESSOR column reads 100% GPU. Only if you\'re running Ollama inside a Docker container do you additionally need the NVIDIA Container Toolkit on the host, plus `--gpus=all` on the container.' },
             { q: 'My prompt or document gets cut off partway through', a: 'Ollama\'s context window defaults to 4096 tokens on most consumer GPUs (it scales up automatically to 32K or 256K on higher-VRAM cards). Anything longer than the active window is silently truncated. Raise it per session with `/set parameter num_ctx 8192` in `ollama run`, per API call with `"options": {"num_ctx": 8192}`, or for every model with the `OLLAMA_CONTEXT_LENGTH` environment variable before starting the server. A larger context window uses more memory, so watch VRAM if you raise it a lot.' },
             { q: 'Where are Ollama model files stored?', a: 'Models are stored at ~/.ollama/models on macOS and at /usr/share/ollama/.ollama/models on Linux when the install script set Ollama up as a service. On Windows, the default path is C:\\Users\\<username>\\.ollama\\models. You can change the storage location by setting the OLLAMA_MODELS environment variable before starting the service.' },
             { q: 'How do I install Ollama on macOS?', a: 'Download the .dmg from ollama.com, drag to Applications, launch, then run ollama run llama3.2 in Terminal. Alternatively: brew install ollama && ollama serve.' },
@@ -430,7 +430,7 @@ schema: {
             { 'Ajuste de Windows': 'OLLAMA_UNINSTALL', 'Qué hace': 'Con valor 1, desinstala Ollama' },
           ],
           columns: ['Ajuste de Windows', 'Qué hace'],
-          note: 'Ejemplo en PowerShell: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. En macOS y Linux, escribe `OLLAMA_VERSION` delante de `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Fuente: las cabeceras de ambos scripts y la [documentación de Ollama para Linux](https://docs.ollama.com/linux).',
+          note: 'Ejemplo en PowerShell: `$env:OLLAMA_VERSION="0.40.26"; irm https://ollama.com/install.ps1 | iex`. En macOS y Linux, escribe `OLLAMA_VERSION` delante de `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh`. Fuente: las cabeceras de ambos scripts y la [documentación de Ollama para Linux](https://docs.ollama.com/linux).',
         },
         beforeYouInstall: {
           id: 'before-you-install',
@@ -536,7 +536,7 @@ schema: {
             { 'Modelo': 'Llama 3.2 3B', 'Tamaño de descarga': '~2 GB', 'RAM necesaria': '4 GB', 'Mejor para': 'Primera prueba -- cualquier máquina' },
             { 'Modelo': 'Llama 3.1 8B', 'Tamaño de descarga': '~4.9 GB', 'RAM necesaria': '8 GB', 'Mejor para': 'Uso general en la mayoría de portátiles' },
             { 'Modelo': 'phi4-mini', 'Tamaño de descarga': '~2.5 GB', 'RAM necesaria': '4 GB', 'Mejor para': 'Respuestas rápidas, poca RAM' },
-            { 'Modelo': 'Gemma 4 E2B', 'Tamaño de descarga': '~4.6–7.5 GB', 'RAM necesaria': '8 GB (VRAM o memoria unificada)', 'Mejor para': 'Modelo del inicio rápido de Ollama' },
+            { 'Modelo': 'Gemma 4 E2B', 'Tamaño de descarga': '~4,6 GB (tags grandes 7,5 GB+)', 'RAM necesaria': '8 GB (16 GB para tags grandes)', 'Mejor para': 'Modelo del inicio rápido de Ollama' },
           ],
           columns: ['Modelo', 'Tamaño de descarga', 'RAM necesaria', 'Mejor para'],
         },
@@ -551,7 +551,7 @@ schema: {
             { 'VRAM de la GPU': '24 GB', 'Modelo': 'Qwen3 32B', 'Comando de Ollama': 'ollama run qwen3:32b', 'Pesos (Q4_K_M)': '~19 GB' },
           ],
           columns: ['VRAM de la GPU', 'Modelo', 'Comando de Ollama', 'Pesos (Q4_K_M)'],
-          note: 'Los tamaños son solo los pesos; la caché de contexto suma un 25-100% más. Las velocidades varían según el equipo.',
+          note: 'Los tamaños son solo los pesos; la caché de contexto suma un 25-100% más. Las velocidades varían según el equipo. En una tarjeta de 16 GB, mantén el contexto predeterminado de 4k con Mistral Small 3.1 y compruébalo con `ollama ps`; para contextos más largos, usa qwen3:14b.',
         },
         verify: {
           id: 'verify-ollama-is-working',
@@ -607,8 +607,8 @@ schema: {
           faqs: [
             { q: 'Ollama dice "could not connect to ollama app, is it running?"', a: 'Ollama no se está ejecutando como servicio en segundo plano. En macOS: abre la app de Ollama desde Aplicaciones. En Linux: ejecuta `systemctl start ollama` o `ollama serve` en un terminal. En Windows: abre Ollama desde el menú Inicio.' },
             { q: 'La descarga del modelo es muy lenta o se ha detenido', a: 'Las descargas de modelos son grandes (2-47 GB). Si la descarga se detiene, pulsa Ctrl+C y vuelve a ejecutar `ollama pull <model>` -- Ollama reanuda las descargas parciales. Para descargas más rápidas, usa una conexión por cable en lugar de Wi-Fi.' },
-            { q: 'Aparece el error "error: model requires more system memory" al ejecutar un modelo', a: 'El modelo es demasiado grande para la RAM disponible. Prueba una cuantización menor: `ollama run llama3.2:3b-instruct-q4_0` en lugar del Q4_K_M predeterminado. O cambia a un modelo más pequeño como `llama3.2:3b`. Consulta [Los mejores modelos LLM locales para principiantes](/es/local-llms/best-beginner-local-llm-models) para obtener recomendaciones ajustadas a la RAM.' },
-            { q: 'Ollama está en ejecución pero no se usa la GPU', a: 'En una instalación nativa (sin Docker), necesitas el controlador de NVIDIA y el runtime de CUDA (`nvidia-smi` debe mostrar tu GPU y la versión del controlador). El NVIDIA Container Toolkit solo hace falta si ejecutas Ollama dentro de un contenedor Docker. Ollama descarga las capas a la GPU automáticamente cuando hay VRAM disponible -- ejecuta `ollama ps` después de iniciar un modelo para ver la utilización de la GPU.' },
+            { q: 'Aparece el error "error: model requires more system memory" al ejecutar un modelo', a: 'El modelo es demasiado grande para la RAM disponible. Cambia a un modelo más pequeño: `ollama run llama3.2:1b` (unos 1,3 GB).  Consulta [Los mejores modelos LLM locales para principiantes](/es/local-llms/best-beginner-local-llm-models) para obtener recomendaciones ajustadas a la RAM.' },
+            { q: 'Ollama está en ejecución pero no se usa la GPU', a: 'En una instalación nativa (sin Docker), necesitas un controlador de NVIDIA actualizado, sin instalar CUDA aparte (`nvidia-smi` debe mostrar tu GPU y la versión del controlador). El NVIDIA Container Toolkit solo hace falta si ejecutas Ollama dentro de un contenedor Docker. Ollama descarga las capas a la GPU automáticamente cuando hay VRAM disponible -- ejecuta `ollama ps` después de iniciar un modelo para ver la utilización de la GPU.' },
             { q: '¿Dónde se almacenan los archivos de modelo de Ollama?', a: 'Los modelos se almacenan en ~/.ollama/models en macOS y en /usr/share/ollama/.ollama/models en Linux cuando el script de instalación configuró Ollama como servicio. En Windows, la ruta predeterminada es C:\\Users\\<username>\\.ollama\\models. Puedes cambiar la ubicación de almacenamiento configurando la variable de entorno OLLAMA_MODELS antes de iniciar el servicio.' },
             { q: '¿Cómo instalo Ollama en macOS?', a: 'Descarga el .dmg desde ollama.com, arrástralo a Aplicaciones, ábrelo y luego ejecuta ollama run llama3.2 en Terminal. Alternativamente: brew install ollama && ollama serve.' },
             { q: '¿Cómo instalo Ollama en Windows?', a: 'Descarga OllamaSetup.exe desde ollama.com/download y ejecútalo. Ollama se instala como servicio en segundo plano. Abre el Símbolo del sistema y ejecuta ollama run llama3.2.' },
@@ -780,7 +780,7 @@ schema: {
             { 'إعداد Windows': 'OLLAMA_UNINSTALL', 'ما يفعله': 'بالقيمة 1 يزيل ⁨Ollama⁩' },
           ],
           columns: ['إعداد Windows', 'ما يفعله'],
-          note: 'مثال في ⁨PowerShell⁩: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. في ⁨macOS⁩ و⁨Linux⁩ ضع `OLLAMA_VERSION` قبل `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. المصدر: ترويسات السكربتين و[توثيق ⁨Ollama⁩ لنظام ⁨Linux⁩](https://docs.ollama.com/linux).',
+          note: 'مثال في ⁨PowerShell⁩: `$env:OLLAMA_VERSION="0.40.26"; irm https://ollama.com/install.ps1 | iex`. في ⁨macOS⁩ و⁨Linux⁩ ضع `OLLAMA_VERSION` قبل `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh`. المصدر: ترويسات السكربتين و[توثيق ⁨Ollama⁩ لنظام ⁨Linux⁩](https://docs.ollama.com/linux).',
         },
         beforeYouInstall: {
           id: 'before-you-install',
@@ -886,7 +886,7 @@ schema: {
             { 'النموذج': 'Llama 3.2 3B', 'حجم التنزيل': '~2 GB', 'RAM المطلوبة': '4 GB', 'الأفضل لـ': 'أول تجربة -- أي جهاز' },
             { 'النموذج': 'Llama 3.1 8B', 'حجم التنزيل': '~4.9 GB', 'RAM المطلوبة': '8 GB', 'الأفضل لـ': 'استخدام عام على معظم الحواسيب المحمولة' },
             { 'النموذج': 'phi4-mini', 'حجم التنزيل': '~2.5 GB', 'RAM المطلوبة': '4 GB', 'الأفضل لـ': 'استجابات سريعة، RAM قليلة' },
-            { 'النموذج': '⁨Gemma⁩ 4 E2B', 'حجم التنزيل': '~4.6–7.5 GB', 'RAM المطلوبة': '8 GB (⁨VRAM⁩ أو ذاكرة موحدة)', 'الأفضل لـ': 'نموذج البدء السريع في ⁨Ollama⁩' },
+            { 'النموذج': '⁨Gemma⁩ 4 E2B', 'حجم التنزيل': '~4.6 GB (الأكبر 7.5 GB+)', 'RAM المطلوبة': '8 GB (16 GB للوسوم الأكبر)', 'الأفضل لـ': 'نموذج البدء السريع في ⁨Ollama⁩' },
           ],
           columns: ['النموذج', 'حجم التنزيل', 'RAM المطلوبة', 'الأفضل لـ'],
         },
@@ -901,7 +901,7 @@ schema: {
             { 'VRAM لـ GPU': '24 GB', 'النموذج': 'Qwen3 32B', 'أمر Ollama': 'ollama run qwen3:32b', 'الأوزان (Q4_K_M)': '~19 GB' },
           ],
           columns: ['VRAM لـ GPU', 'النموذج', 'أمر Ollama', 'الأوزان (Q4_K_M)'],
-          note: 'الأحجام للأوزان فقط؛ وتضيف ذاكرة السياق المؤقتة 25-100% فوقها. تختلف السرعات بحسب الجهاز.',
+          note: 'الأحجام للأوزان فقط؛ وتضيف ذاكرة السياق المؤقتة 25-100% فوقها. تختلف السرعات بحسب الجهاز. على بطاقة 16 GB، أبقِ سياق Mistral Small 3.1 على القيمة الافتراضية 4k وتحقق بـ `ollama ps`، وللسياقات الأطول استخدم qwen3:14b.',
         },
         verify: {
           id: 'verify-ollama-is-working',
@@ -957,8 +957,8 @@ schema: {
           faqs: [
             { q: 'يقول Ollama "could not connect to ollama app, is it running?"', a: 'لا يعمل Ollama كخدمة في الخلفية. على macOS: افتح تطبيق Ollama من التطبيقات. على Linux: شغّل `systemctl start ollama` أو `ollama serve` في طرفية. على Windows: افتح Ollama من قائمة ابدأ.' },
             { q: 'تنزيل النموذج بطيء جدًا أو توقّف', a: 'تنزيلات النماذج كبيرة (2-47 GB). إذا توقّف التنزيل، اضغط Ctrl+C وأعد تشغيل `ollama pull <model>` -- يستأنف Ollama التنزيلات الجزئية. وللتنزيلات الأسرع، استخدم اتصالًا سلكيًا بدلًا من Wi-Fi.' },
-            { q: 'يظهر الخطأ "error: model requires more system memory" عند تشغيل نموذج', a: 'النموذج كبير جدًا على RAM المتاحة. جرّب تكميمًا أقل: `ollama run llama3.2:3b-instruct-q4_0` بدلًا من Q4_K_M الافتراضي. أو انتقل إلى نموذج أصغر مثل `llama3.2:3b`. راجع [أفضل نماذج LLM المحلية للمبتدئين](/ar/local-llms/best-beginner-local-llm-models) للحصول على توصيات مناسبة لـ RAM.' },
-            { q: 'Ollama يعمل لكن GPU غير مُستخدمة', a: 'في التثبيت الأصلي (من دون Docker) تحتاج إلى تعريف NVIDIA ووقت تشغيل CUDA (يجب أن يعرض `nvidia-smi` بطاقتك وإصدار التعريف). لا يلزم NVIDIA Container Toolkit إلا إذا شغّلت Ollama داخل حاوية Docker. يُنزِّل Ollama الطبقات إلى GPU تلقائيًا عند توفر VRAM -- شغّل `ollama ps` بعد بدء نموذج لرؤية استخدام GPU.' },
+            { q: 'يظهر الخطأ "error: model requires more system memory" عند تشغيل نموذج', a: 'النموذج كبير جدًا على RAM المتاحة. انتقل إلى نموذج أصغر: `ollama run llama3.2:1b` (نحو 1.3 GB).  راجع [أفضل نماذج LLM المحلية للمبتدئين](/ar/local-llms/best-beginner-local-llm-models) للحصول على توصيات مناسبة لـ RAM.' },
+            { q: 'Ollama يعمل لكن GPU غير مُستخدمة', a: 'في التثبيت الأصلي (من دون Docker) تحتاج إلى تعريف NVIDIA محدّث، دون تثبيت CUDA منفصل (يجب أن يعرض `nvidia-smi` بطاقتك وإصدار التعريف). لا يلزم NVIDIA Container Toolkit إلا إذا شغّلت Ollama داخل حاوية Docker. يُنزِّل Ollama الطبقات إلى GPU تلقائيًا عند توفر VRAM -- شغّل `ollama ps` بعد بدء نموذج لرؤية استخدام GPU.' },
             { q: 'أين تُخزَّن ملفات نماذج Ollama؟', a: 'تُخزَّن النماذج في ~/.ollama/models على macOS، وفي /usr/share/ollama/.ollama/models على Linux عندما يضبط سكربت التثبيت Ollama كخدمة. وعلى Windows، المسار الافتراضي هو C:\\Users\\<username>\\.ollama\\models. يمكنك تغيير موقع التخزين بضبط متغير البيئة OLLAMA_MODELS قبل بدء الخدمة.' },
             { q: 'كيف أثبّت Ollama على macOS؟', a: 'نزّل ملف .dmg من ollama.com، واسحبه إلى التطبيقات، وافتحه، ثم شغّل ollama run llama3.2 في Terminal. أو بديلًا: brew install ollama && ollama serve.' },
             { q: 'كيف أثبّت Ollama على Windows؟', a: 'نزّل OllamaSetup.exe من ollama.com/download وشغّله. يُثبَّت Ollama كخدمة في الخلفية. افتح موجّه الأوامر وشغّل ollama run llama3.2.' },
@@ -1135,7 +1135,7 @@ schema: {
             { 'Configuração do Windows': 'OLLAMA_UNINSTALL', 'O que faz': 'Com valor 1, desinstala o Ollama' },
           ],
           columns: ['Configuração do Windows', 'O que faz'],
-          note: 'Exemplo no PowerShell: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. No macOS e no Linux, coloque `OLLAMA_VERSION` antes de `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Fonte: os cabeçalhos dos dois scripts e a [documentação do Ollama para Linux](https://docs.ollama.com/linux).',
+          note: 'Exemplo no PowerShell: `$env:OLLAMA_VERSION="0.40.26"; irm https://ollama.com/install.ps1 | iex`. No macOS e no Linux, coloque `OLLAMA_VERSION` antes de `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh`. Fonte: os cabeçalhos dos dois scripts e a [documentação do Ollama para Linux](https://docs.ollama.com/linux).',
         },
         beforeYouInstall: {
           id: 'before-you-install',
@@ -1234,7 +1234,7 @@ schema: {
             { 'Modelo': 'Llama 3.2 3B', 'Tamanho do download': '~2 GB', 'RAM necessária': '4 GB', 'Melhor para': 'Primeiro teste -- qualquer máquina' },
             { 'Modelo': 'Llama 3.1 8B', 'Tamanho do download': '~4,9 GB', 'RAM necessária': '8 GB', 'Melhor para': 'Uso geral na maioria dos notebooks' },
             { 'Modelo': 'phi4-mini', 'Tamanho do download': '~2,5 GB', 'RAM necessária': '4 GB', 'Melhor para': 'Respostas rápidas, pouca RAM' },
-            { 'Modelo': 'Gemma 4 E2B', 'Tamanho do download': '~4,6–7,5 GB', 'RAM necessária': '8 GB (VRAM ou memória unificada)', 'Melhor para': 'Modelo do início rápido do Ollama' },
+            { 'Modelo': 'Gemma 4 E2B', 'Tamanho do download': '~4,6 GB (tags maiores 7,5 GB+)', 'RAM necessária': '8 GB (16 GB para tags maiores)', 'Melhor para': 'Modelo do início rápido do Ollama' },
           ],
           columns: ['Modelo', 'Tamanho do download', 'RAM necessária', 'Melhor para'],
         },
@@ -1249,7 +1249,7 @@ schema: {
             { 'VRAM da GPU': '24 GB', 'Modelo': 'Qwen3 32B', 'Comando do Ollama': 'ollama run qwen3:32b', 'Pesos (Q4_K_M)': '~19 GB' },
           ],
           columns: ['VRAM da GPU', 'Modelo', 'Comando do Ollama', 'Pesos (Q4_K_M)'],
-          note: 'Os tamanhos são só os pesos; o cache de contexto soma mais 25-100%. As velocidades variam conforme o computador.',
+          note: 'Os tamanhos são só os pesos; o cache de contexto soma mais 25-100%. As velocidades variam conforme o computador. Em uma placa de 16 GB, mantenha o contexto padrão de 4k no Mistral Small 3.1 e confira com `ollama ps`; para contextos maiores, use qwen3:14b.',
         },
         verify: {
           id: 'verify-ollama-is-working',
@@ -1313,11 +1313,11 @@ schema: {
             },
             {
               q: 'Aparece o erro "error: model requires more system memory" ao executar um modelo',
-              a: 'O modelo é grande demais para a RAM disponível. Tente uma quantização menor: `ollama run llama3.2:3b-instruct-q4_0` em vez do Q4_K_M padrão. Ou mude para um modelo menor como `llama3.2:3b`. Veja [Melhores modelos de LLM local para iniciantes](/pt/local-llms/best-beginner-local-llm-models) para recomendações compatíveis com sua RAM.',
+              a: 'O modelo é grande demais para a RAM disponível. Mude para um modelo menor: `ollama run llama3.2:1b` (cerca de 1,3 GB).  Veja [Melhores modelos de LLM local para iniciantes](/pt/local-llms/best-beginner-local-llm-models) para recomendações compatíveis com sua RAM.',
             },
             {
               q: 'O Ollama está rodando mas minha GPU não está sendo usada',
-              a: 'Em uma instalação nativa (sem Docker), você precisa do driver NVIDIA e do runtime CUDA -- verifique com `nvidia-smi`, que deve mostrar sua GPU e a versão do driver. O Ollama transfere camadas para a GPU automaticamente quando há VRAM disponível; execute `ollama ps` e confira se a coluna PROCESSOR mostra 100% GPU. Só é necessário instalar o NVIDIA Container Toolkit no host (mais `--gpus=all` no container) se você estiver rodando o Ollama dentro do Docker.',
+              a: 'Em uma instalação nativa (sem Docker), você precisa de um driver NVIDIA atualizado, sem instalar o CUDA à parte -- verifique com `nvidia-smi`, que deve mostrar sua GPU e a versão do driver. O Ollama transfere camadas para a GPU automaticamente quando há VRAM disponível; execute `ollama ps` e confira se a coluna PROCESSOR mostra 100% GPU. Só é necessário instalar o NVIDIA Container Toolkit no host (mais `--gpus=all` no container) se você estiver rodando o Ollama dentro do Docker.',
             },
             {
               q: 'Meu prompt ou documento é cortado no meio',
@@ -1499,7 +1499,7 @@ schema: {
             { 'Windows-Einstellung': 'OLLAMA_UNINSTALL', 'Funktion': 'Mit Wert 1 wird Ollama entfernt' },
           ],
           columns: ['Windows-Einstellung', 'Funktion'],
-          note: 'Beispiel in PowerShell: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. Unter macOS und Linux setzen Sie `OLLAMA_VERSION` vor `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Quelle: die Kopfzeilen beider Skripte und die [Ollama-Dokumentation für Linux](https://docs.ollama.com/linux).',
+          note: 'Beispiel in PowerShell: `$env:OLLAMA_VERSION="0.40.26"; irm https://ollama.com/install.ps1 | iex`. Unter macOS und Linux setzen Sie `OLLAMA_VERSION` vor `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh`. Quelle: die Kopfzeilen beider Skripte und die [Ollama-Dokumentation für Linux](https://docs.ollama.com/linux).',
         },
         beforeYouInstall: {
           id: 'vor-installation',
@@ -1609,7 +1609,7 @@ schema: {
             { 'Modell': 'Llama 3.2 3B', 'Download-Größe': '~2 GB', 'Benötigter RAM': '4 GB', 'Am besten für': 'Erster Test -- auf jeder Maschine' },
             { 'Modell': 'Llama 3.1 8B', 'Download-Größe': '~4,9 GB', 'Benötigter RAM': '8 GB', 'Am besten für': 'Allgemeine Nutzung auf den meisten Laptops' },
             { 'Modell': 'phi4-mini', 'Download-Größe': '~2,5 GB', 'Benötigter RAM': '4 GB', 'Am besten für': 'Schnelle Antworten, niedriger RAM' },
-            { 'Modell': 'Gemma 4 E2B', 'Download-Größe': '~4,6–7,5 GB', 'Benötigter RAM': '8 GB (VRAM oder Unified Memory)', 'Am besten für': 'Modell aus dem Ollama-Schnellstart' },
+            { 'Modell': 'Gemma 4 E2B', 'Download-Größe': '~4,6 GB (größere Tags 7,5 GB+)', 'Benötigter RAM': '8 GB (16 GB für größere Tags)', 'Am besten für': 'Modell aus dem Ollama-Schnellstart' },
           ],
           columns: ['Modell', 'Download-Größe', 'Benötigter RAM', 'Am besten für'],
         },
@@ -1624,7 +1624,7 @@ schema: {
             { 'GPU-VRAM': '24 GB', 'Modell': 'Qwen3 32B', 'Ollama-Befehl': 'ollama run qwen3:32b', 'Gewichte (Q4_K_M)': '~19 GB' },
           ],
           columns: ['GPU-VRAM', 'Modell', 'Ollama-Befehl', 'Gewichte (Q4_K_M)'],
-          note: 'Die Größen sind reine Gewichte; der Kontext-Cache kommt mit 25-100 % obendrauf. Geschwindigkeiten hängen vom System ab.',
+          note: 'Die Größen sind reine Gewichte; der Kontext-Cache kommt mit 25-100 % obendrauf. Geschwindigkeiten hängen vom System ab. Bei 16 GB VRAM lassen Sie Mistral Small 3.1 beim Standardkontext von 4k und prüfen mit `ollama ps`; für längere Kontexte nehmen Sie qwen3:14b.',
         },
         verify: {
           id: 'verify-ollama-is-working',
@@ -1688,11 +1688,11 @@ schema: {
             },
             {
               q: 'Ich erhalte die Fehlermeldung „error: model requires more system memory" (Fehler: Modell benötigt mehr Systemspeicher)',
-              a: 'Das Modell ist zu groß für Ihren verfügbaren RAM. Versuchen Sie eine kleinere Quantisierung: `ollama run llama3.2:3b-instruct-q4_0` statt der Standard-Q4_K_M. Oder wechseln Sie zu einem kleineren Modell wie `llama3.2:3b`. Siehe [Die besten anfänglichen Local-LLM-Modelle](/de/local-llms/best-beginner-local-llm-models) für RAM-abgestimmte Empfehlungen.',
+              a: 'Das Modell ist zu groß für Ihren verfügbaren RAM. Wechseln Sie zu einem kleineren Modell: `ollama run llama3.2:1b` (etwa 1,3 GB).  Siehe [Die besten anfänglichen Local-LLM-Modelle](/de/local-llms/best-beginner-local-llm-models) für RAM-abgestimmte Empfehlungen.',
             },
             {
               q: 'Ollama läuft, aber meine GPU wird nicht verwendet',
-              a: 'Bei einer nativen Installation (ohne Docker) benötigen Sie den NVIDIA-Treiber und die CUDA-Laufzeit (`nvidia-smi` sollte Ihre GPU und die Treiberversion anzeigen). Das NVIDIA-Container-Toolkit brauchen Sie nur, wenn Ollama in einem Docker-Container läuft. Ollama versetzt Ebenen automatisch in den GPU-Speicher, wenn VRAM verfügbar ist -- führen Sie `ollama ps` aus, nachdem Sie ein Modell gestartet haben, um die GPU-Auslastung anzusehen.',
+              a: 'Bei einer nativen Installation (ohne Docker) benötigen Sie einen aktuellen NVIDIA-Treiber, aber keine separate CUDA-Installation (`nvidia-smi` sollte Ihre GPU und die Treiberversion anzeigen). Das NVIDIA-Container-Toolkit brauchen Sie nur, wenn Ollama in einem Docker-Container läuft. Ollama versetzt Ebenen automatisch in den GPU-Speicher, wenn VRAM verfügbar ist -- führen Sie `ollama ps` aus, nachdem Sie ein Modell gestartet haben, um die GPU-Auslastung anzusehen.',
             },
             {
               q: 'Wo werden Ollama-Modelldateien gespeichert?',
@@ -1943,7 +1943,7 @@ schema: {
             { 'Réglage Windows': 'OLLAMA_UNINSTALL', 'Fonction': 'Avec la valeur 1, désinstalle Ollama' },
           ],
           columns: ['Réglage Windows', 'Fonction'],
-          note: 'Exemple dans PowerShell : `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. Sous macOS et Linux, placez `OLLAMA_VERSION` avant `sh` : `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Source : les en-têtes des deux scripts et la [documentation Ollama pour Linux](https://docs.ollama.com/linux).',
+          note: 'Exemple dans PowerShell : `$env:OLLAMA_VERSION="0.40.26"; irm https://ollama.com/install.ps1 | iex`. Sous macOS et Linux, placez `OLLAMA_VERSION` avant `sh` : `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh`. Source : les en-têtes des deux scripts et la [documentation Ollama pour Linux](https://docs.ollama.com/linux).',
         },
         beforeYouInstall: {
           id: 'avant-installation',
@@ -2053,7 +2053,7 @@ schema: {
             { 'Modèle': 'Llama 3.2 3B', 'Taille du téléchargement': '~2 Go', 'RAM requise': '4 Go', 'Meilleur pour': 'Premier test -- toute machine' },
             { 'Modèle': 'Llama 3.1 8B', 'Taille du téléchargement': '~4,9 Go', 'RAM requise': '8 Go', 'Meilleur pour': 'Utilisation générale sur la plupart des ordinateurs portables' },
             { 'Modèle': 'phi4-mini', 'Taille du téléchargement': '~2,5 Go', 'RAM requise': '4 Go', 'Meilleur pour': 'Réponses rapides, faible RAM' },
-            { 'Modèle': 'Gemma 4 E2B', 'Taille du téléchargement': '~4,6–7,5 Go', 'RAM requise': '8 Go (VRAM ou mémoire unifiée)', 'Meilleur pour': 'Modèle du démarrage rapide d\'Ollama' },
+            { 'Modèle': 'Gemma 4 E2B', 'Taille du téléchargement': '~4,6 Go (tags plus gros 7,5 Go+)', 'RAM requise': '8 Go (16 Go pour les plus gros tags)', 'Meilleur pour': 'Modèle du démarrage rapide d\'Ollama' },
           ],
           columns: ['Modèle', 'Taille du téléchargement', 'RAM requise', 'Meilleur pour'],
         },
@@ -2068,7 +2068,7 @@ schema: {
             { 'VRAM du GPU': '24 Go', 'Modèle': 'Qwen3 32B', 'Commande Ollama': 'ollama run qwen3:32b', 'Poids (Q4_K_M)': '~19 Go' },
           ],
           columns: ['VRAM du GPU', 'Modèle', 'Commande Ollama', 'Poids (Q4_K_M)'],
-          note: 'Les tailles sont celles des poids seuls ; le cache de contexte s\'y ajoute à hauteur de 25 à 100 %. Les vitesses varient selon la configuration.',
+          note: 'Les tailles sont celles des poids seuls ; le cache de contexte s\'y ajoute à hauteur de 25 à 100 %. Les vitesses varient selon la configuration. Avec 16 Go, gardez le contexte par défaut de 4k pour Mistral Small 3.1 et vérifiez avec `ollama ps` ; pour un contexte plus long, utilisez qwen3:14b.',
         },
         verify: {
           id: 'verify-ollama-is-working',
@@ -2132,11 +2132,11 @@ schema: {
             },
             {
               q: 'J\'obtiens l\'erreur « error: model requires more system memory » (le modèle nécessite plus de mémoire système)',
-              a: 'Le modèle est trop volumineux pour votre RAM disponible. Essayez une quantification plus petite : `ollama run llama3.2:3b-instruct-q4_0` au lieu de la Q4_K_M par défaut. Ou passez à un modèle plus petit comme `llama3.2:3b`. Voir [Les meilleurs modèles Local LLM pour débutants](/fr/local-llms/best-beginner-local-llm-models) pour des recommandations adaptées à la RAM.',
+              a: 'Le modèle est trop volumineux pour votre RAM disponible. Passez à un modèle plus petit : `ollama run llama3.2:1b` (environ 1,3 Go).  Voir [Les meilleurs modèles Local LLM pour débutants](/fr/local-llms/best-beginner-local-llm-models) pour des recommandations adaptées à la RAM.',
             },
             {
               q: 'Ollama s\'exécute mais mon GPU n\'est pas utilisé',
-              a: 'Pour une installation native (hors Docker), il faut le pilote NVIDIA et le runtime CUDA (`nvidia-smi` doit afficher votre GPU et la version du pilote). Le NVIDIA Container Toolkit n\'est nécessaire que si Ollama tourne dans un conteneur Docker. Ollama décharge automatiquement les couches vers le GPU quand la VRAM est disponible -- exécutez `ollama ps` après le démarrage d\'un modèle pour voir l\'utilisation du GPU.',
+              a: 'Pour une installation native (hors Docker), il faut un pilote NVIDIA à jour, sans installation séparée de CUDA (`nvidia-smi` doit afficher votre GPU et la version du pilote). Le NVIDIA Container Toolkit n\'est nécessaire que si Ollama tourne dans un conteneur Docker. Ollama décharge automatiquement les couches vers le GPU quand la VRAM est disponible -- exécutez `ollama ps` après le démarrage d\'un modèle pour voir l\'utilisation du GPU.',
             },
             {
               q: 'Où sont stockés les fichiers de modèles Ollama ?',
@@ -2356,7 +2356,7 @@ schema: {
             { 'Windows の設定': 'OLLAMA_UNINSTALL', '機能': '値が 1 のとき Ollama を削除' },
           ],
           columns: ['Windows の設定', '機能'],
-          note: 'PowerShell の例: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`。macOS と Linux では `sh` の前に `OLLAMA_VERSION` を置きます: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`。出典: 両スクリプトのヘッダーと [Linux 向け Ollama ドキュメント](https://docs.ollama.com/linux)。',
+          note: 'PowerShell の例: `$env:OLLAMA_VERSION="0.40.26"; irm https://ollama.com/install.ps1 | iex`。macOS と Linux では `sh` の前に `OLLAMA_VERSION` を置きます: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh`。出典: 両スクリプトのヘッダーと [Linux 向け Ollama ドキュメント](https://docs.ollama.com/linux)。',
         },
         beforeYouInstall: {
           id: 'before-install',
@@ -2466,7 +2466,7 @@ schema: {
             { 'モデル': 'Llama 3.2 3B', 'ダウンロード サイズ': '~2 GB', '必要な RAM': '4 GB', '用途': '初回テスト - すべてのマシン' },
             { 'モデル': 'Llama 3.1 8B', 'ダウンロード サイズ': '~4.9 GB', '必要な RAM': '8 GB', '用途': 'ほとんどのノートパソコンで一般的に使用' },
             { 'モデル': 'phi4-mini', 'ダウンロード サイズ': '~2.5 GB', '必要な RAM': '4 GB', '用途': '高速応答、低 RAM' },
-            { 'モデル': 'Gemma 4 E2B', 'ダウンロード サイズ': '~4.6–7.5 GB', '必要な RAM': '8 GB（VRAM またはユニファイドメモリ）', '用途': 'Ollama クイックスタートのモデル' },
+            { 'モデル': 'Gemma 4 E2B', 'ダウンロード サイズ': '~4.6 GB（大きいタグは7.5 GB以上）', '必要な RAM': '8 GB（大きいタグは16 GB）', '用途': 'Ollama クイックスタートのモデル' },
           ],
           columns: ['モデル', 'ダウンロード サイズ', '必要な RAM', '用途'],
         },
@@ -2481,7 +2481,7 @@ schema: {
             { 'GPUのVRAM': '24 GB', 'モデル': 'Qwen3 32B', 'Ollamaコマンド': 'ollama run qwen3:32b', '重み（Q4_K_M）': '~19 GB' },
           ],
           columns: ['GPUのVRAM', 'モデル', 'Ollamaコマンド', '重み（Q4_K_M）'],
-          note: 'サイズは重みのみの値で、コンテキストキャッシュ分として25〜100%が加わります。速度は環境によって変わります。',
+          note: 'サイズは重みのみの値で、コンテキストキャッシュ分として25〜100%が加わります。速度は環境によって変わります。16 GBのGPUでMistral Small 3.1を使う場合は、コンテキストをデフォルトの4kのままにして`ollama ps`で確認してください。長いコンテキストが必要ならqwen3:14bを使います。',
         },
         verify: {
           id: 'verify-ollama-is-working',
@@ -2545,11 +2545,11 @@ schema: {
             },
             {
               q: '「error: model requires more system memory」（エラー：モデルにはシステム メモリが必要）エラーが表示',
-              a: 'モデルが利用可能な RAM に対して大きすぎます。より小さい量化を試す: デフォルトの Q4_K_M ではなく `ollama run llama3.2:3b-instruct-q4_0`。または `llama3.2:3b` のような小さいモデルに切り替え。[初心者向けの最高のローカル LLM モデル](/ja/local-llms/best-beginner-local-llm-models) を参照して RAM に対応した推奨事項。',
+              a: 'モデルが利用可能な RAM に対して大きすぎます。より小さいモデルに切り替えてください：`ollama run llama3.2:1b`（約1.3 GB）。[初心者向けの最高のローカル LLM モデル](/ja/local-llms/best-beginner-local-llm-models) を参照して RAM に対応した推奨事項。',
             },
             {
               q: 'Ollama は実行していますが、GPU が使用されていません',
-              a: 'ネイティブインストール（Docker 不使用）では、NVIDIA ドライバーと CUDA ランタイムが必要です（`nvidia-smi` で GPU とドライバーのバージョンが表示されるか確認してください）。NVIDIA Container Toolkit が必要なのは、Ollama を Docker コンテナ内で動かす場合のみです。Ollama は VRAM が利用可能な場合、レイヤーを GPU に自動的にオフロード - モデルを開始した後 `ollama ps` を実行して GPU 使用率を確認。',
+              a: 'ネイティブインストール（Docker 不使用）では、最新の NVIDIA ドライバーが必要です（CUDA を別途インストールする必要はありません。`nvidia-smi` で GPU とドライバーのバージョンが表示されるか確認してください）。NVIDIA Container Toolkit が必要なのは、Ollama を Docker コンテナ内で動かす場合のみです。Ollama は VRAM が利用可能な場合、レイヤーを GPU に自動的にオフロード - モデルを開始した後 `ollama ps` を実行して GPU 使用率を確認。',
             },
             {
               q: 'Ollama モデル ファイルはどこに保存されていますか？',
@@ -2801,7 +2801,7 @@ schema: {
             { 'Windows 设置': 'OLLAMA_UNINSTALL', '功能': '值为 1 时卸载 Ollama' },
           ],
           columns: ['Windows 设置', '功能'],
-          note: 'PowerShell 示例：`$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`。在 macOS 和 Linux 上，把 `OLLAMA_VERSION` 放在 `sh` 之前：`curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`。来源：两个脚本的头部说明和 [Ollama Linux 文档](https://docs.ollama.com/linux)。',
+          note: 'PowerShell 示例：`$env:OLLAMA_VERSION="0.40.26"; irm https://ollama.com/install.ps1 | iex`。在 macOS 和 Linux 上，把 `OLLAMA_VERSION` 放在 `sh` 之前：`curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh`。来源：两个脚本的头部说明和 [Ollama Linux 文档](https://docs.ollama.com/linux)。',
         },
         beforeYouInstall: {
           id: 'before-install',
@@ -2911,7 +2911,7 @@ schema: {
             { '模型': 'Llama 3.2 3B', '下载大小': '~2 GB', '所需 RAM': '4 GB', '最适合': '初次测试 -- 任何机器' },
             { '模型': 'Llama 3.1 8B', '下载大小': '~4.9 GB', '所需 RAM': '8 GB', '最适合': '大多数笔记本电脑的一般使用' },
             { '模型': 'phi4-mini', '下载大小': '~2.5 GB', '所需 RAM': '4 GB', '最适合': '快速响应，低 RAM' },
-            { '模型': 'Gemma 4 E2B', '下载大小': '~4.6–7.5 GB', '所需 RAM': '8 GB（显存或统一内存）', '最适合': 'Ollama 快速入门所用模型' },
+            { '模型': 'Gemma 4 E2B', '下载大小': '~4.6 GB（更大标签7.5 GB+）', '所需 RAM': '8 GB（更大标签需16 GB）', '最适合': 'Ollama 快速入门所用模型' },
           ],
           columns: ['模型', '下载大小', '所需 RAM', '最适合'],
         },
@@ -2926,7 +2926,7 @@ schema: {
             { 'GPU显存': '24 GB', '模型': 'Qwen3 32B', 'Ollama命令': 'ollama run qwen3:32b', '权重（Q4_K_M）': '~19 GB' },
           ],
           columns: ['GPU显存', '模型', 'Ollama命令', '权重（Q4_K_M）'],
-          note: '大小仅为权重；上下文缓存还要额外增加25-100%。速度因配置而异。',
+          note: '大小仅为权重；上下文缓存还要额外增加25-100%。速度因配置而异。在16 GB显卡上，Mistral Small 3.1请保持默认的4k上下文，并用`ollama ps`确认；需要更长上下文时改用qwen3:14b。',
         },
         verify: {
           id: 'verify-ollama-is-working',
@@ -2990,11 +2990,11 @@ schema: {
             },
             {
               q: '我收到"error: model requires more system memory"（错误：模型需要更多系统内存）',
-              a: '该模型对于可用 RAM 来说太大。尝试更小的量化：使用 `ollama run llama3.2:3b-instruct-q4_0` 而不是默认的 Q4_K_M。或切换到 `llama3.2:3b` 等较小的模型。请参阅[初学者最佳本地 LLM 模型](/zh/local-llms/best-beginner-local-llm-models)获取 RAM 匹配的建议。',
+              a: '该模型对于可用 RAM 来说太大。切换到更小的模型：`ollama run llama3.2:1b`（约1.3 GB）。请参阅[初学者最佳本地 LLM 模型](/zh/local-llms/best-beginner-local-llm-models)获取 RAM 匹配的建议。',
             },
             {
               q: 'Ollama 正在运行，但我的 GPU 未被使用',
-              a: '原生安装（不使用 Docker）需要 NVIDIA 驱动程序和 CUDA 运行时（`nvidia-smi` 应显示您的 GPU 和驱动版本）。仅当在 Docker 容器中运行 Ollama 时，才需要 NVIDIA Container Toolkit。当 VRAM 可用时，Ollama 自动将层卸载到 GPU -- 启动模型后运行 `ollama ps` 以查看 GPU 利用率。',
+              a: '原生安装（不使用 Docker）需要较新的 NVIDIA 驱动程序（无需另行安装 CUDA；`nvidia-smi` 应显示您的 GPU 和驱动版本）。仅当在 Docker 容器中运行 Ollama 时，才需要 NVIDIA Container Toolkit。当 VRAM 可用时，Ollama 自动将层卸载到 GPU -- 启动模型后运行 `ollama ps` 以查看 GPU 利用率。',
             },
             {
               q: 'Ollama 模型文件存储在哪里？',
@@ -3238,7 +3238,7 @@ schema: {
             { 'Windows 설정': 'OLLAMA_UNINSTALL', '기능': '값이 1이면 Ollama를 제거' },
           ],
           columns: ['Windows 설정', '기능'],
-          note: 'PowerShell 예시: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. macOS와 Linux에서는 `sh` 앞에 `OLLAMA_VERSION`을 둡니다: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. 출처: 두 스크립트의 헤더와 [Linux용 Ollama 문서](https://docs.ollama.com/linux).',
+          note: 'PowerShell 예시: `$env:OLLAMA_VERSION="0.40.26"; irm https://ollama.com/install.ps1 | iex`. macOS와 Linux에서는 `sh` 앞에 `OLLAMA_VERSION`을 둡니다: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh`. 출처: 두 스크립트의 헤더와 [Linux용 Ollama 문서](https://docs.ollama.com/linux).',
         },
         beforeYouInstall: {
           id: 'before-you-install',
@@ -3344,7 +3344,7 @@ schema: {
             { '모델': 'Llama 3.2 3B', '다운로드 크기': '약 2 GB', '필요 RAM': '4 GB', '적합 용도': '첫 테스트 -- 모든 기기' },
             { '모델': 'Llama 3.1 8B', '다운로드 크기': '약 4.9 GB', '필요 RAM': '8 GB', '적합 용도': '대부분의 노트북에서 일반 사용' },
             { '모델': 'phi4-mini', '다운로드 크기': '약 2.5 GB', '필요 RAM': '4 GB', '적합 용도': '빠른 응답, 낮은 RAM' },
-            { '모델': 'Gemma 4 E2B', '다운로드 크기': '약 4.6–7.5 GB', '필요 RAM': '8 GB(VRAM 또는 통합 메모리)', '적합 용도': 'Ollama 빠른 시작에 쓰이는 모델' },
+            { '모델': 'Gemma 4 E2B', '다운로드 크기': '약 4.6 GB(큰 태그는 7.5 GB+)', '필요 RAM': '8 GB(큰 태그는 16 GB)', '적합 용도': 'Ollama 빠른 시작에 쓰이는 모델' },
           ],
           columns: ['모델', '다운로드 크기', '필요 RAM', '적합 용도'],
         },
@@ -3359,7 +3359,7 @@ schema: {
             { 'GPU VRAM': '24 GB', '모델': 'Qwen3 32B', 'Ollama 명령어': 'ollama run qwen3:32b', '가중치 (Q4_K_M)': '~19 GB' },
           ],
           columns: ['GPU VRAM', '모델', 'Ollama 명령어', '가중치 (Q4_K_M)'],
-          note: '크기는 가중치만 포함한 값이며, 컨텍스트 캐시가 25~100% 더해집니다. 속도는 환경에 따라 달라집니다.',
+          note: '크기는 가중치만 포함한 값이며, 컨텍스트 캐시가 25~100% 더해집니다. 속도는 환경에 따라 달라집니다. 16 GB GPU에서 Mistral Small 3.1은 기본 4k 컨텍스트를 유지하고 `ollama ps`로 확인하십시오. 더 긴 컨텍스트가 필요하면 qwen3:14b를 사용하십시오.',
         },
         verify: {
           id: 'verify-ollama-is-working',
@@ -3415,8 +3415,8 @@ schema: {
           faqs: [
             { q: 'Ollama에서 "could not connect to ollama app, is it running?"이라고 표시됩니다', a: 'Ollama가 백그라운드 서비스로 실행되고 있지 않습니다. macOS에서는 응용 프로그램에서 Ollama 앱을 여십시오. Linux에서는 `systemctl start ollama` 또는 터미널에서 `ollama serve`를 실행하십시오. Windows에서는 시작 메뉴에서 Ollama를 실행하십시오.' },
             { q: '모델 다운로드가 매우 느리거나 멈춥니다', a: '모델 다운로드 크기가 큽니다(2~47 GB). 다운로드가 멈추면 Ctrl+C를 누르고 `ollama pull <model>`을 다시 실행하십시오 -- Ollama가 부분 다운로드를 재개합니다. 더 빠른 다운로드를 위해 Wi-Fi 대신 유선 연결을 사용하십시오.' },
-            { q: '모델 실행 시 "error: model requires more system memory"가 표시됩니다', a: '모델이 사용 가능한 RAM보다 큽니다. 더 작은 양자화를 시도하십시오: 기본 Q4_K_M 대신 `ollama run llama3.2:3b-instruct-q4_0`을 사용하십시오. 또는 `llama3.2:3b`와 같은 더 작은 모델로 전환하십시오. RAM에 맞는 권장 사항은 [초보자를 위한 최고의 로컬 LLM 모델](/ko/local-llms/best-beginner-local-llm-models)을 참조하십시오.' },
-            { q: 'Ollama가 실행 중인데 GPU가 사용되지 않습니다', a: '네이티브 설치(Docker 미사용)에서는 NVIDIA 드라이버와 CUDA 런타임이 필요합니다(`nvidia-smi`가 GPU와 드라이버 버전을 표시해야 합니다). NVIDIA Container Toolkit은 Docker 컨테이너 안에서 Ollama를 실행할 때만 필요합니다. Ollama는 VRAM이 사용 가능할 때 자동으로 레이어를 GPU에 오프로드합니다 -- 모델을 시작한 후 `ollama ps`를 실행하여 GPU 사용률을 확인하십시오.' },
+            { q: '모델 실행 시 "error: model requires more system memory"가 표시됩니다', a: '모델이 사용 가능한 RAM보다 큽니다. 더 작은 모델로 전환하십시오: `ollama run llama3.2:1b`(약 1.3 GB).  RAM에 맞는 권장 사항은 [초보자를 위한 최고의 로컬 LLM 모델](/ko/local-llms/best-beginner-local-llm-models)을 참조하십시오.' },
+            { q: 'Ollama가 실행 중인데 GPU가 사용되지 않습니다', a: '네이티브 설치(Docker 미사용)에서는 최신 NVIDIA 드라이버가 필요하며 CUDA를 따로 설치할 필요는 없습니다(`nvidia-smi`가 GPU와 드라이버 버전을 표시해야 합니다). NVIDIA Container Toolkit은 Docker 컨테이너 안에서 Ollama를 실행할 때만 필요합니다. Ollama는 VRAM이 사용 가능할 때 자동으로 레이어를 GPU에 오프로드합니다 -- 모델을 시작한 후 `ollama ps`를 실행하여 GPU 사용률을 확인하십시오.' },
             { q: 'Ollama 모델 파일은 어디에 저장됩니까?', a: '모델은 macOS에서는 ~/.ollama/models에, 설치 스크립트가 Ollama를 서비스로 설정한 Linux에서는 /usr/share/ollama/.ollama/models에 저장됩니다. Windows에서 기본 경로는 C:\\Users\\<username>\\.ollama\\models입니다. 서비스 시작 전에 OLLAMA_MODELS 환경 변수를 설정하여 저장 위치를 변경할 수 있습니다.' },
             { q: 'macOS에서 Ollama를 어떻게 설치합니까?', a: 'ollama.com에서 .dmg를 다운로드하여 Applications로 드래그한 후 실행하고, 터미널에서 ollama run llama3.2를 실행하세요. 또는: brew install ollama && ollama serve.' },
             { q: 'Windows에서 Ollama를 어떻게 설치합니까?', a: 'ollama.com/download에서 OllamaSetup.exe를 다운로드하여 실행하세요. Ollama는 백그라운드 서비스로 설치됩니다. 명령 프롬프트를 열고 ollama run llama3.2를 실행하세요.' },
