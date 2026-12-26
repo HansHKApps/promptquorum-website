@@ -369,6 +369,7 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_local_ai_personal_assistants_compared } from './articles/local-ai-personal-assistants-compared'
 import { article as a_local_ai_agents_compared } from './articles/local-ai-agents-compared'
 import { article as a_best_local_ocr_apps_for_windows } from './articles/best-local-ocr-apps-for-windows'
 import { article as a_best_local_ocr_apps_for_mac } from './articles/best-local-ocr-apps-for-mac'
@@ -1645,6 +1646,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'local-ai-personal-assistants-compared': a_local_ai_personal_assistants_compared,
   'local-ai-agents-compared': a_local_ai_agents_compared,
   'best-local-ocr-apps-for-windows': a_best_local_ocr_apps_for_windows,
   'best-local-ocr-apps-for-mac': a_best_local_ocr_apps_for_mac,

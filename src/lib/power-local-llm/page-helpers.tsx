@@ -1031,6 +1031,7 @@ const HUB_THEMES: Array<{
       'spiritbox-ultimate-review',
       'arynwood-mcp-review',
       'local-llm-chat-assistants-compared',
+      'local-ai-personal-assistants-compared',
       'best-local-ai-chat-apps-offline',
       'best-local-ai-chat-apps-open-source',
       'best-local-ai-chat-apps-for-linux',
