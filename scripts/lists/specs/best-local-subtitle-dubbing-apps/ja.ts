@@ -168,6 +168,7 @@ export const copy: ListCopy = {
     items: [
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリで絞り込めます。',
       '[ローカルの画像・動画・ビジョンツール比較](/power-local-llm/local-llm-images-video-compared)：画像・動画・ビジョンツールを並べて比較するガイドです。',
+      '[ローカルAI字幕・吹き替えアプリ比較：種類・動作場所・ライセンスの違い](/power-local-llm/local-ai-subtitles-dubbing-compared)：ローカルAIの字幕・吹き替えアプリを種類に分け、音声認識・翻訳・声が動く場所、出力、プラットフォーム、価格、ライセンスを比較するガイドです。',
       '[ローカルAI動画編集アプリ比較](/power-local-llm/local-ai-video-editing-compared)：タイムライン上で動画をカット・字幕付け・編集するアプリの比較です。',
       '[オフライン音声認識アプリおすすめ](/power-local-llm/best-offline-speech-to-text-apps)：翻訳や吹き替えなしの、音声・動画の文字起こし向け一覧です。',
       '[オフライン翻訳アプリおすすめ](/power-local-llm/best-offline-translation-apps)：テキスト、文書、音声の翻訳向け一覧です。',

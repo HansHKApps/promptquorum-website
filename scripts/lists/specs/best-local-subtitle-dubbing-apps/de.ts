@@ -168,6 +168,7 @@ export const copy: ListCopy = {
     items: [
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale Bild-, Video- und Vision-Tools im Vergleich](/power-local-llm/local-llm-images-video-compared): der Ratgeber, der Bild-, Video- und Vision-Werkzeuge nebeneinander vergleicht.',
+      '[Lokale KI-Untertitel- und Dubbing-Apps im Vergleich: Arten, Plattformen und Lizenzen](/power-local-llm/local-ai-subtitles-dubbing-compared): der Ratgeber, der lokale KI-Untertitel- und Dubbing-Apps nach Arten ordnet und vergleicht, wo Spracherkennung, Übersetzung und Stimmen laufen, was am Ende herauskommt und welche Plattformen, Preise und Lizenzen es gibt.',
       '[Lokale KI-Videoschnitt-Apps im Vergleich](/power-local-llm/local-ai-video-editing-compared): der Vergleich für Apps, die Video auf einer Zeitleiste schneiden, mit Untertiteln versehen und bearbeiten.',
       '[Beste Offline-Speech-to-Text-Apps](/power-local-llm/best-offline-speech-to-text-apps): die Liste für reine Transkripte von Audio und Video, ohne Übersetzung oder Dubbing.',
       '[Beste Offline-Übersetzungs-Apps](/power-local-llm/best-offline-translation-apps): die Liste für die Übersetzung von Text, Dokumenten und Sprache.',

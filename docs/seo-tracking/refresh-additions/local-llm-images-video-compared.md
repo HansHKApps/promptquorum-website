@@ -497,3 +497,14 @@
 - [로컬 AI 동영상 편집 앱 추천 8선: 컷 편집·자막·업스케일](/ko/power-local-llm/best-local-ai-video-editing-apps) — 로컬 AI 영상 편집을 위한 자체 추천이 담긴 별도 목록.
 - [로컬 자막·더빙 앱 추천: 내 컴퓨터에서 영상 자막과 번역 더빙 8선](/ko/power-local-llm/best-local-subtitle-dubbing-apps) — 자막·더빙을 위한 자체 추천이 담긴 별도 목록.
 - [로컬 OCR 앱 추천 8선: 스캔, 스크린샷, PDF용](/ko/power-local-llm/best-local-ocr-apps) — 스캔·스크린샷·PDF의 텍스트 변환을 위한 자체 추천이 담긴 별도 목록.
+
+## 2026-12-26 (vs d009d79f1)
+- [Local AI Subtitle and Dubbing Apps Compared: Kinds, Platforms and Licences](/power-local-llm/local-ai-subtitles-dubbing-compared) — the same comparison for apps that subtitle and dub videos.
+- [Lokale KI-Untertitel- und Dubbing-Apps im Vergleich: Arten, Plattformen und Lizenzen](/de/power-local-llm/local-ai-subtitles-dubbing-compared) — derselbe Vergleich für Apps, die Videos mit Untertiteln oder Dubbing versehen.
+- [Applications de sous-titrage et de doublage par IA locale comparées : types, plateformes et licences](/fr/power-local-llm/local-ai-subtitles-dubbing-compared) — la même comparaison pour les applications de sous-titrage et de doublage de vidéos.
+- [Apps de subtítulos y doblaje con IA local comparadas: tipos, plataformas y licencias](/es/power-local-llm/local-ai-subtitles-dubbing-compared) — la misma comparación para las apps de subtítulos y doblaje de video.
+- [ローカルAI字幕・吹き替えアプリ比較：種類・動作場所・ライセンスの違い](/ja/power-local-llm/local-ai-subtitles-dubbing-compared) — 動画の字幕作成と吹き替えのアプリについての同様の比較。
+- [本地 AI 字幕与配音应用对比：类型、运行位置与许可证的区别](/zh/power-local-llm/local-ai-subtitles-dubbing-compared)——针对视频字幕和配音应用所做的同类对比。
+- [Apps de legendas e dublagem com IA local comparados: tipos, plataformas e licenças](/pt/power-local-llm/local-ai-subtitles-dubbing-compared) — a mesma comparação para apps de legendas e dublagem de vídeos.
+- [مقارنة تطبيقات الترجمة النصية والدبلجة بالذكاء الاصطناعي المحلي: الأنواع والمنصات والرخص](/ar/power-local-llm/local-ai-subtitles-dubbing-compared) — المقارنة نفسها لتطبيقات الترجمة النصية والدبلجة في الفيديو.
+- [로컬 AI 자막·더빙 앱 비교: 종류, 실행 위치, 라이선스](/ko/power-local-llm/local-ai-subtitles-dubbing-compared) — 영상 자막과 더빙 앱에 대한 같은 비교.

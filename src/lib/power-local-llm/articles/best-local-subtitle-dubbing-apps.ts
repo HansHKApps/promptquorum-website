@@ -694,6 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Local AI app directory](/directory): browse all local AI apps and filter by category.`,
           `[Local Image, Video & Vision Tools Compared](/power-local-llm/local-llm-images-video-compared): the guide that compares image, video and vision tools side by side.`,
+          `[Local AI Subtitle and Dubbing Apps Compared: Kinds, Platforms and Licences](/power-local-llm/local-ai-subtitles-dubbing-compared): the guide that sorts local AI subtitle and dubbing apps into kinds and compares where recognition, translation and voices run, what comes out, and the platforms, price and licence.`,
           `[Local AI Video Editing Apps Compared](/power-local-llm/local-ai-video-editing-compared): the comparison for apps that cut, caption and edit video on a timeline.`,
           `[Best Offline Speech-to-Text Apps](/power-local-llm/best-offline-speech-to-text-apps): the list for plain transcripts of audio and video, without translation or dubbing.`,
           `[Best Offline Translation Apps](/power-local-llm/best-offline-translation-apps): the list for translating text, documents and speech.`,
@@ -970,6 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Verzeichnis lokaler KI-Apps](/de/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.`,
           `[Lokale Bild-, Video- und Vision-Tools im Vergleich](/de/power-local-llm/local-llm-images-video-compared): der Ratgeber, der Bild-, Video- und Vision-Werkzeuge nebeneinander vergleicht.`,
+          `[Lokale KI-Untertitel- und Dubbing-Apps im Vergleich: Arten, Plattformen und Lizenzen](/de/power-local-llm/local-ai-subtitles-dubbing-compared): der Ratgeber, der lokale KI-Untertitel- und Dubbing-Apps nach Arten ordnet und vergleicht, wo Spracherkennung, Übersetzung und Stimmen laufen, was am Ende herauskommt und welche Plattformen, Preise und Lizenzen es gibt.`,
           `[Lokale KI-Videoschnitt-Apps im Vergleich](/de/power-local-llm/local-ai-video-editing-compared): der Vergleich für Apps, die Video auf einer Zeitleiste schneiden, mit Untertiteln versehen und bearbeiten.`,
           `[Beste Offline-Speech-to-Text-Apps](/de/power-local-llm/best-offline-speech-to-text-apps): die Liste für reine Transkripte von Audio und Video, ohne Übersetzung oder Dubbing.`,
           `[Beste Offline-Übersetzungs-Apps](/de/power-local-llm/best-offline-translation-apps): die Liste für die Übersetzung von Text, Dokumenten und Sprache.`,
@@ -1246,6 +1248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Répertoire des applications d’IA locale](/fr/directory) : parcourez toutes les applications d’IA locale et filtrez par catégorie.`,
           `[Outils locaux d’image, de vidéo et de vision comparés](/fr/power-local-llm/local-llm-images-video-compared) : le guide qui compare côte à côte les outils d’image, de vidéo et de vision.`,
+          `[Applications de sous-titrage et de doublage par IA locale comparées : types, plateformes et licences](/fr/power-local-llm/local-ai-subtitles-dubbing-compared) : le guide qui classe en types les applications locales de sous-titrage et de doublage par IA et compare où tournent la reconnaissance vocale, la traduction et les voix, ce qui sort à la fin, les plateformes, le prix et la licence.`,
           `[Applications locales de montage vidéo par IA comparées](/fr/power-local-llm/local-ai-video-editing-compared) : le comparatif des applications qui montent, sous-titrent et retouchent des vidéos sur une timeline.`,
           `[Meilleures applications de reconnaissance vocale hors ligne](/fr/power-local-llm/best-offline-speech-to-text-apps) : la liste pour les simples transcriptions d’audio et de vidéo, sans traduction ni doublage.`,
           `[Meilleures applications de traduction hors ligne](/fr/power-local-llm/best-offline-translation-apps) : la liste pour traduire du texte, des documents et de la parole.`,
@@ -1522,6 +1525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[ローカルAIアプリディレクトリ](/ja/directory)：すべてのローカルAIアプリをカテゴリで絞り込めます。`,
           `[ローカルの画像・動画・ビジョンツール比較](/ja/power-local-llm/local-llm-images-video-compared)：画像・動画・ビジョンツールを並べて比較するガイドです。`,
+          `[ローカルAI字幕・吹き替えアプリ比較：種類・動作場所・ライセンスの違い](/ja/power-local-llm/local-ai-subtitles-dubbing-compared)：ローカルAIの字幕・吹き替えアプリを種類に分け、音声認識・翻訳・声が動く場所、出力、プラットフォーム、価格、ライセンスを比較するガイドです。`,
           `[ローカルAI動画編集アプリ比較](/ja/power-local-llm/local-ai-video-editing-compared)：タイムライン上で動画をカット・字幕付け・編集するアプリの比較です。`,
           `[オフライン音声認識アプリおすすめ](/ja/power-local-llm/best-offline-speech-to-text-apps)：翻訳や吹き替えなしの、音声・動画の文字起こし向け一覧です。`,
           `[オフライン翻訳アプリおすすめ](/ja/power-local-llm/best-offline-translation-apps)：テキスト、文書、音声の翻訳向け一覧です。`,
@@ -1798,6 +1802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[本地 AI 应用目录](/zh/directory)：浏览所有本地 AI 应用，并按类别筛选。`,
           `[本地图像、视频与视觉工具对比](/zh/power-local-llm/local-llm-images-video-compared)：把图像、视频和视觉工具放在一起比较的指南。`,
+          `[本地 AI 字幕与配音应用对比：类型、运行位置与许可证的区别](/zh/power-local-llm/local-ai-subtitles-dubbing-compared)：把本地 AI 字幕与配音应用按类型分类，并对比语音识别、翻译和声音的运行位置、输出、平台、价格和许可证的指南。`,
           `[本地 AI 视频剪辑应用对比](/zh/power-local-llm/local-ai-video-editing-compared)：在时间轴上剪辑、加字幕和编辑视频的应用对比。`,
           `[最佳离线语音转文字应用](/zh/power-local-llm/best-offline-speech-to-text-apps)：面向音频和视频纯转写的榜单，不含翻译和配音。`,
           `[最佳离线翻译应用](/zh/power-local-llm/best-offline-translation-apps)：面向文本、文档和语音翻译的榜单。`,
@@ -2074,6 +2079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Directorio de apps de IA local](/es/directory): explora todas las apps de IA local y filtra por categoría.`,
           `[Herramientas locales de imagen, video y visión comparadas](/es/power-local-llm/local-llm-images-video-compared): la guía que compara herramientas de imagen, video y visión una al lado de otra.`,
+          `[Apps de subtítulos y doblaje con IA local comparadas: tipos, plataformas y licencias](/es/power-local-llm/local-ai-subtitles-dubbing-compared): la guía que ordena en tipos las apps de subtítulos y doblaje con IA local y compara dónde se ejecutan el reconocimiento de voz, la traducción y las voces, qué sale al final, las plataformas, el precio y la licencia.`,
           `[Apps locales de edición de video con IA comparadas](/es/power-local-llm/local-ai-video-editing-compared): la comparativa de apps que cortan, subtitulan y editan video en una línea de tiempo.`,
           `[Mejores apps de voz a texto sin conexión](/es/power-local-llm/best-offline-speech-to-text-apps): la lista para transcripciones simples de audio y video, sin traducción ni doblaje.`,
           `[Mejores apps de traducción sin conexión](/es/power-local-llm/best-offline-translation-apps): la lista para traducir texto, documentos y voz.`,
@@ -2350,6 +2356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Diretório de apps de IA local](/pt/directory): explore todos os apps de IA local e filtre por categoria.`,
           `[Ferramentas locais de imagem, vídeo e visão comparadas](/pt/power-local-llm/local-llm-images-video-compared): o guia que compara ferramentas de imagem, vídeo e visão lado a lado.`,
+          `[Apps de legendas e dublagem com IA local comparados: tipos, plataformas e licenças](/pt/power-local-llm/local-ai-subtitles-dubbing-compared): o guia que organiza em tipos os apps de legendas e dublagem com IA local e compara onde rodam o reconhecimento de fala, a tradução e as vozes, o que sai no fim, as plataformas, o preço e a licença.`,
           `[Apps locais de edição de vídeo com IA comparados](/pt/power-local-llm/local-ai-video-editing-compared): a comparação de apps que cortam, legendam e editam vídeo em uma linha do tempo.`,
           `[Melhores apps de voz para texto offline](/pt/power-local-llm/best-offline-speech-to-text-apps): a lista para transcrições simples de áudio e vídeo, sem tradução nem dublagem.`,
           `[Melhores apps de tradução offline](/pt/power-local-llm/best-offline-translation-apps): a lista para traduzir texto, documentos e fala.`,
@@ -2626,6 +2633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[دليل تطبيقات الذكاء الاصطناعي المحلية](/ar/directory): تصفّح جميع التطبيقات وصنّفها حسب الفئة.`,
           `[أدوات الصور والفيديو والرؤية المحلية: مقارنة](/ar/power-local-llm/local-llm-images-video-compared): الدليل الذي يقارن أدوات الصور والفيديو والرؤية جنبًا إلى جنب.`,
+          `[مقارنة تطبيقات الترجمة النصية والدبلجة بالذكاء الاصطناعي المحلي: الأنواع والمنصات والرخص](/ar/power-local-llm/local-ai-subtitles-dubbing-compared): الدليل الذي يرتّب تطبيقات الترجمة النصية والدبلجة بالذكاء الاصطناعي المحلي في أنواع ويقارن مكان تشغيل التعرف على الكلام والترجمة والأصوات، والمخرجات، والمنصات والسعر والرخصة.`,
           `[تطبيقات مونتاج الفيديو المحلية بالذكاء الاصطناعي: مقارنة](/ar/power-local-llm/local-ai-video-editing-compared): مقارنة التطبيقات التي تقص الفيديو وتضيف إليه الترجمة وتحرّره على خط زمني.`,
           `[أفضل تطبيقات تحويل الكلام إلى نص دون اتصال](/ar/power-local-llm/best-offline-speech-to-text-apps): قائمة التفريغ النصي البسيط للصوت والفيديو دون ترجمة أو دبلجة.`,
           `[أفضل تطبيقات الترجمة دون اتصال](/ar/power-local-llm/best-offline-translation-apps): قائمة ترجمة النصوص والمستندات والكلام.`,
@@ -2902,6 +2910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[로컬 AI 앱 디렉터리](/ko/directory): 모든 로컬 AI 앱을 카테고리별로 살펴볼 수 있습니다.`,
           `[로컬 이미지·비디오·비전 도구 비교](/ko/power-local-llm/local-llm-images-video-compared): 이미지, 비디오, 비전 도구를 나란히 비교하는 가이드입니다.`,
+          `[로컬 AI 자막·더빙 앱 비교: 종류, 실행 위치, 라이선스](/ko/power-local-llm/local-ai-subtitles-dubbing-compared): 로컬 AI 자막·더빙 앱을 종류별로 나누고 음성 인식, 번역, 목소리가 실행되는 위치와 출력, 플랫폼, 가격, 라이선스를 비교하는 가이드입니다.`,
           `[로컬 AI 영상 편집 앱 비교](/ko/power-local-llm/local-ai-video-editing-compared): 타임라인에서 영상을 자르고 자막을 넣고 편집하는 앱의 비교입니다.`,
           `[오프라인 음성 텍스트 변환 앱 추천](/ko/power-local-llm/best-offline-speech-to-text-apps): 번역이나 더빙 없이 오디오와 영상을 전사하는 목록입니다.`,
           `[오프라인 번역 앱 추천](/ko/power-local-llm/best-offline-translation-apps): 텍스트, 문서, 음성을 번역하는 목록입니다.`,

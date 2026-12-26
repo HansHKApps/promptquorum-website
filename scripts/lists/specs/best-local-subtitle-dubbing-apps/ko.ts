@@ -168,6 +168,7 @@ export const copy: ListCopy = {
     items: [
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 카테고리별로 살펴볼 수 있습니다.',
       '[로컬 이미지·비디오·비전 도구 비교](/power-local-llm/local-llm-images-video-compared): 이미지, 비디오, 비전 도구를 나란히 비교하는 가이드입니다.',
+      '[로컬 AI 자막·더빙 앱 비교: 종류, 실행 위치, 라이선스](/power-local-llm/local-ai-subtitles-dubbing-compared): 로컬 AI 자막·더빙 앱을 종류별로 나누고 음성 인식, 번역, 목소리가 실행되는 위치와 출력, 플랫폼, 가격, 라이선스를 비교하는 가이드입니다.',
       '[로컬 AI 영상 편집 앱 비교](/power-local-llm/local-ai-video-editing-compared): 타임라인에서 영상을 자르고 자막을 넣고 편집하는 앱의 비교입니다.',
       '[오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps): 번역이나 더빙 없이 오디오와 영상을 전사하는 목록입니다.',
       '[오프라인 번역 앱 추천](/power-local-llm/best-offline-translation-apps): 텍스트, 문서, 음성을 번역하는 목록입니다.',

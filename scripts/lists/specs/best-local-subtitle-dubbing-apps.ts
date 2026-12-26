@@ -179,6 +179,7 @@ export const en: ListCopy = {
     items: [
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local Image, Video & Vision Tools Compared](/power-local-llm/local-llm-images-video-compared): the guide that compares image, video and vision tools side by side.',
+      '[Local AI Subtitle and Dubbing Apps Compared: Kinds, Platforms and Licences](/power-local-llm/local-ai-subtitles-dubbing-compared): the guide that sorts local AI subtitle and dubbing apps into kinds and compares where recognition, translation and voices run, what comes out, and the platforms, price and licence.',
       '[Local AI Video Editing Apps Compared](/power-local-llm/local-ai-video-editing-compared): the comparison for apps that cut, caption and edit video on a timeline.',
       '[Best Offline Speech-to-Text Apps](/power-local-llm/best-offline-speech-to-text-apps): the list for plain transcripts of audio and video, without translation or dubbing.',
       '[Best Offline Translation Apps](/power-local-llm/best-offline-translation-apps): the list for translating text, documents and speech.',

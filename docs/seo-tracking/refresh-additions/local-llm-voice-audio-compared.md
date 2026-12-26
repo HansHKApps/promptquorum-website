@@ -105,3 +105,14 @@
 - Sie sind dafür ausgelegt, auf Ihrer eigenen Hardware zu laufen, aber einige bieten optionale Cloud-Funktionen — etwa Parlors optionale Cloud-Recherche oder Voxas Cloud-Sprachanbieter —, und einige benötigen beim ersten Start Internet, um Modelle herunterzuladen. Die Rezension jedes Werkzeugs behande
 - Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Werkzeuge aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.
 - Die offizielle README oder Website jedes Werkzeugs, aufgeführt in der PromptQuorum-Rezension des Werkzeugs (in der Vergleichstabelle verlinkt).
+
+## 2026-12-26 (vs d009d79f1)
+- [Local AI Subtitle and Dubbing Apps Compared: Kinds, Platforms and Licences](/power-local-llm/local-ai-subtitles-dubbing-compared) — a closer comparison of the apps for video subtitles and dubbing.
+- [Lokale KI-Untertitel- und Dubbing-Apps im Vergleich: Arten, Plattformen und Lizenzen](/de/power-local-llm/local-ai-subtitles-dubbing-compared) — ein genauerer Vergleich der Apps für Untertitel und Dubbing bei Videos.
+- [Applications de sous-titrage et de doublage par IA locale comparées : types, plateformes et licences](/fr/power-local-llm/local-ai-subtitles-dubbing-compared) — une comparaison plus détaillée des applications de sous-titrage et de doublage de vidéos.
+- [Apps de subtítulos y doblaje con IA local comparadas: tipos, plataformas y licencias](/es/power-local-llm/local-ai-subtitles-dubbing-compared) — una comparación más detallada de las apps de subtítulos y doblaje de video.
+- [ローカルAI字幕・吹き替えアプリ比較：種類・動作場所・ライセンスの違い](/ja/power-local-llm/local-ai-subtitles-dubbing-compared) — 動画の字幕作成と吹き替えのアプリを、より詳しく比較したガイド。
+- [本地 AI 字幕与配音应用对比：类型、运行位置与许可证的区别](/zh/power-local-llm/local-ai-subtitles-dubbing-compared)——对视频字幕和配音应用做更细致的对比。
+- [Apps de legendas e dublagem com IA local comparados: tipos, plataformas e licenças](/pt/power-local-llm/local-ai-subtitles-dubbing-compared) — uma comparação mais detalhada dos apps de legendas e dublagem de vídeos.
+- [مقارنة تطبيقات الترجمة النصية والدبلجة بالذكاء الاصطناعي المحلي: الأنواع والمنصات والرخص](/ar/power-local-llm/local-ai-subtitles-dubbing-compared) — مقارنة أكثر تفصيلًا لتطبيقات الترجمة النصية والدبلجة في الفيديو.
+- [로컬 AI 자막·더빙 앱 비교: 종류, 실행 위치, 라이선스](/ko/power-local-llm/local-ai-subtitles-dubbing-compared) — 영상 자막과 더빙 앱을 더 자세히 비교한 글.

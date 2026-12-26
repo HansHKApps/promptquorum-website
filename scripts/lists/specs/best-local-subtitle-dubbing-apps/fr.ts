@@ -168,6 +168,7 @@ export const copy: ListCopy = {
     items: [
       '[Répertoire des applications d’IA locale](/directory) : parcourez toutes les applications d’IA locale et filtrez par catégorie.',
       '[Outils locaux d’image, de vidéo et de vision comparés](/power-local-llm/local-llm-images-video-compared) : le guide qui compare côte à côte les outils d’image, de vidéo et de vision.',
+      '[Applications de sous-titrage et de doublage par IA locale comparées : types, plateformes et licences](/power-local-llm/local-ai-subtitles-dubbing-compared) : le guide qui classe en types les applications locales de sous-titrage et de doublage par IA et compare où tournent la reconnaissance vocale, la traduction et les voix, ce qui sort à la fin, les plateformes, le prix et la licence.',
       '[Applications locales de montage vidéo par IA comparées](/power-local-llm/local-ai-video-editing-compared) : le comparatif des applications qui montent, sous-titrent et retouchent des vidéos sur une timeline.',
       '[Meilleures applications de reconnaissance vocale hors ligne](/power-local-llm/best-offline-speech-to-text-apps) : la liste pour les simples transcriptions d’audio et de vidéo, sans traduction ni doublage.',
       '[Meilleures applications de traduction hors ligne](/power-local-llm/best-offline-translation-apps) : la liste pour traduire du texte, des documents et de la parole.',

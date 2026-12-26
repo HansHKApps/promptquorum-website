@@ -168,6 +168,7 @@ export const copy: ListCopy = {
     items: [
       '[本地 AI 应用目录](/directory)：浏览所有本地 AI 应用，并按类别筛选。',
       '[本地图像、视频与视觉工具对比](/power-local-llm/local-llm-images-video-compared)：把图像、视频和视觉工具放在一起比较的指南。',
+      '[本地 AI 字幕与配音应用对比：类型、运行位置与许可证的区别](/power-local-llm/local-ai-subtitles-dubbing-compared)：把本地 AI 字幕与配音应用按类型分类，并对比语音识别、翻译和声音的运行位置、输出、平台、价格和许可证的指南。',
       '[本地 AI 视频剪辑应用对比](/power-local-llm/local-ai-video-editing-compared)：在时间轴上剪辑、加字幕和编辑视频的应用对比。',
       '[最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps)：面向音频和视频纯转写的榜单，不含翻译和配音。',
       '[最佳离线翻译应用](/power-local-llm/best-offline-translation-apps)：面向文本、文档和语音翻译的榜单。',
