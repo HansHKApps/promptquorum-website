@@ -200,5 +200,7 @@ export const spec: ListSpec = {
   theme: 'Voice, Speech & Multimodal',
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
+  roundup: { cats: ['speech-to-text'] },
+  guideSlug: 'local-llm-voice-audio-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }
