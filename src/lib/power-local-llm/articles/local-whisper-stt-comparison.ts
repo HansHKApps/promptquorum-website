@@ -335,9 +335,6 @@ curl -L -o ggml-base.bin \\
         title: 'Head-to-Head Benchmark Table',
         content:
           'Each row names its source and hardware. Speed is shown in multiples of real-time (10× means 60 minutes of audio transcribed in 6 minutes). Third-party rows come from the [x2q.net backend shootout](https://www.x2q.net/post/whisper-backend-shootout/) (RTX 4070 Ti, large-v3, Danish phone-call audio, June 2026); README rows come from the faster-whisper README (RTX 3070 Ti, large-v2). Hardware and audio differ between sources, so read the rows as indicators, not as one head-to-head on a single machine.',
-          image: '/images/local-whisper-stt-comparison-2026-platform-winner-hero-en.webp',
-          imageCaption: 'whisper.cpp and faster-whisper compared by platform: Apple Silicon, NVIDIA GPU and CPU.',
-          imageAlt: 'Poster titled whisper.cpp vs faster-whisper by Platform: Apple Silicon favors whisper.cpp with Metal, both run CUDA on NVIDIA GPUs, and published CPU results disagree',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1126,9 +1123,6 @@ curl -L -o ggml-base.bin \\
         title: 'Direktvergleich: Benchmark-Tabelle',
         content:
           'Jede Zeile nennt Quelle und Hardware. Die Geschwindigkeit wird in Vielfachen der Echtzeit angegeben (10× bedeutet: 60 Minuten Audio werden in 6 Minuten transkribiert). Zeilen mit „Dritte“ stammen aus dem [x2q.net-Backend-Vergleich](https://www.x2q.net/post/whisper-backend-shootout/) (RTX 4070 Ti, large-v3, dänische Telefongespräche, Juni 2026); „README“-Zeilen stammen aus der faster-whisper-README (RTX 3070 Ti, large-v2). Hardware und Audio unterscheiden sich je Quelle – lesen Sie die Zeilen als Anhaltspunkte, nicht als direkten Vergleich auf einer einzigen Maschine.',
-          image: '/images/local-whisper-stt-comparison-2026-platform-winner-hero-de.webp',
-          imageCaption: 'whisper.cpp und faster-whisper im Plattformvergleich: Apple Silicon, NVIDIA GPU und CPU.',
-          imageAlt: 'Plakat „whisper.cpp vs. faster-whisper nach Plattform“: Apple Silicon mit whisper.cpp (Metal), auf NVIDIA-GPUs laufen beide mit CUDA, bei der CPU widersprechen sich veröffentlichte Ergebnisse',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1925,9 +1919,6 @@ curl -L -o ggml-base.bin \\
         title: 'Comparaison directe : tableau de benchmarks',
         content:
           'Chaque ligne indique sa source et son matériel. La vitesse est exprimée en multiples du temps réel (10× signifie 60 minutes d\'audio transcrites en 6 minutes). Les lignes « tiers » proviennent du [comparatif x2q.net](https://www.x2q.net/post/whisper-backend-shootout/) (RTX 4070 Ti, large-v3, appels téléphoniques en danois, juin 2026) ; les lignes « README » proviennent du README de faster-whisper (RTX 3070 Ti, large-v2). Matériel et audio diffèrent selon les sources : lisez ces lignes comme des indications, pas comme un duel sur une seule machine.',
-          image: '/images/local-whisper-stt-comparison-2026-platform-winner-hero-fr.webp',
-          imageCaption: 'whisper.cpp et faster-whisper comparés par plateforme : Apple Silicon, GPU NVIDIA et CPU.',
-          imageAlt: 'Affiche « whisper.cpp vs faster-whisper par plateforme » : Apple Silicon avec whisper.cpp (Metal), les deux utilisent CUDA sur GPU NVIDIA, les résultats publiés divergent sur CPU',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2716,9 +2707,6 @@ curl -L -o ggml-base.bin \\
         title: '直接比較：ベンチマークテーブル',
         content:
           '各行に出典とハードウェアを明記しています。速度はリアルタイムの何倍かで示します（10倍＝60分の音声を6分で文字起こし）。「第三者」の行は[x2q.netのバックエンド比較](https://www.x2q.net/post/whisper-backend-shootout/)（RTX 4070 Ti、large-v3、デンマーク語の通話音声、2026年6月）、「README」の行はfaster-whisperのREADME（RTX 3070 Ti、large-v2）に基づきます。出典ごとにハードウェアと音声が異なるため、同一マシンでの直接比較ではなく目安として読んでください。',
-          image: '/images/local-whisper-stt-comparison-2026-platform-winner-hero-ja.webp',
-          imageCaption: 'Apple Silicon、NVIDIA GPU、CPUというプラットフォーム別に比較したwhisper.cppとfaster-whisper。',
-          imageAlt: '「プラットフォーム別 whisper.cpp vs faster-whisper」のポスター。Apple Siliconではwhisper.cpp（Metal）、NVIDIA GPUではどちらもCUDA、CPUでは公表結果が分かれる',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3505,9 +3493,6 @@ curl -L -o ggml-base.bin \\
         title: '正面对比：基准测试表格',
         content:
           '每一行都注明了来源和硬件。速度以实时的倍数表示（10倍表示60分钟音频在6分钟内转录完成）。“第三方”行来自[x2q.net的后端对比](https://www.x2q.net/post/whisper-backend-shootout/)（RTX 4070 Ti，large-v3，丹麦语电话录音，2026年6月）；“README”行来自faster-whisper的README（RTX 3070 Ti，large-v2）。不同来源的硬件和音频不同，请把这些行视为参考，而不是同一台机器上的直接对比。',
-          image: '/images/local-whisper-stt-comparison-2026-platform-winner-hero-zh.webp',
-          imageCaption: 'whisper.cpp与faster-whisper按平台对比：Apple Silicon、NVIDIA GPU和CPU。',
-          imageAlt: '海报「按平台对比whisper.cpp与faster-whisper」：Apple Silicon上用whisper.cpp（Metal），NVIDIA GPU上两者都用CUDA，CPU上已发布的结果不一致',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -4296,9 +4281,6 @@ curl -L -o ggml-base.bin \\
         title: 'Comparativa directa: tabla de benchmarks',
         content:
           'Cada fila indica su fuente y su hardware. La velocidad se expresa en múltiplos del tiempo real (10× significa que 60 minutos de audio se transcriben en 6 minutos). Las filas «terceros» provienen de la [comparativa de x2q.net](https://www.x2q.net/post/whisper-backend-shootout/) (RTX 4070 Ti, large-v3, llamadas telefónicas en danés, junio de 2026); las filas «README» provienen del README de faster-whisper (RTX 3070 Ti, large-v2). El hardware y el audio difieren entre fuentes, así que lee las filas como indicios, no como un duelo directo en una sola máquina.',
-          image: '/images/local-whisper-stt-comparison-2026-platform-winner-hero-es.webp',
-          imageCaption: 'whisper.cpp y faster-whisper comparados por plataforma: Apple Silicon, GPU NVIDIA y CPU.',
-          imageAlt: 'Póster «whisper.cpp vs faster-whisper por plataforma»: Apple Silicon con whisper.cpp (Metal), ambos usan CUDA en GPU NVIDIA y los resultados publicados en CPU no coinciden',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -5100,9 +5082,6 @@ curl -L -o ggml-base.bin \\
         title: 'Comparação direta: tabela de benchmarks',
         content:
           'Cada linha informa sua fonte e seu hardware. A velocidade é dada em múltiplos do tempo real (10× significa 60 minutos de áudio transcritos em 6 minutos). As linhas «terceiros» vêm da [comparação do x2q.net](https://www.x2q.net/post/whisper-backend-shootout/) (RTX 4070 Ti, large-v3, ligações telefônicas em dinamarquês, junho de 2026); as linhas «README» vêm do README do faster-whisper (RTX 3070 Ti, large-v2). Hardware e áudio diferem entre as fontes, então leia as linhas como indícios, não como um confronto direto em uma única máquina.',
-          image: '/images/local-whisper-stt-comparison-2026-platform-winner-hero-pt.webp',
-          imageCaption: 'whisper.cpp e faster-whisper comparados por plataforma: Apple Silicon, GPU NVIDIA e CPU.',
-          imageAlt: 'Pôster «whisper.cpp vs faster-whisper por plataforma»: Apple Silicon com whisper.cpp (Metal), ambos usam CUDA em GPUs NVIDIA e os resultados publicados em CPU divergem',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -5904,9 +5883,6 @@ curl -L -o ggml-base.bin \\
         title: 'مقارنة مباشرة: جدول معايير الأداء',
         content:
           'يذكر كل صف مصدره وعتاده. تُعرض السرعة بمضاعفات الزمن الفعلي (10× تعني نسخ 60 دقيقة من الصوت في 6 دقائق). صفوف «طرف ثالث» من [مقارنة x2q.net للواجهات الخلفية](https://www.x2q.net/post/whisper-backend-shootout/) (RTX 4070 Ti، وlarge-v3، ومكالمات هاتفية بالدنماركية، يونيو 2026)؛ وصفوف «README» من README الخاص بـfaster-whisper (RTX 3070 Ti وlarge-v2). يختلف العتاد والصوت بين المصادر، فاقرأ الصفوف كمؤشرات لا كمقارنة مباشرة على جهاز واحد.',
-          image: '/images/local-whisper-stt-comparison-2026-platform-winner-hero-ar.webp',
-          imageCaption: 'مقارنة whisper.cpp وfaster-whisper حسب المنصة: Apple Silicon وNVIDIA GPU والمعالج.',
-          imageAlt: 'ملصق «whisper.cpp مقابل faster-whisper حسب المنصة»: Apple Silicon مع whisper.cpp (Metal)، وكلاهما يعمل بـCUDA على NVIDIA GPU، والنتائج المنشورة على المعالج متضاربة',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -6707,9 +6683,6 @@ curl -L -o ggml-base.bin \\
         title: '직접 비교: 벤치마크 표',
         content:
           '각 행에는 출처와 하드웨어를 표시했습니다. 속도는 실시간 대비 배수로 나타냅니다(10배는 60분 분량 오디오를 6분에 전사한다는 뜻). "제3자" 행은 [x2q.net 백엔드 비교](https://www.x2q.net/post/whisper-backend-shootout/)(RTX 4070 Ti, large-v3, 덴마크어 통화 녹음, 2026년 6월)에서, "README" 행은 faster-whisper README(RTX 3070 Ti, large-v2)에서 가져왔습니다. 출처마다 하드웨어와 오디오가 다르므로, 한 대의 기기에서 직접 비교한 결과가 아니라 참고 수치로 읽으십시오.',
-          image: '/images/local-whisper-stt-comparison-2026-platform-winner-hero-ko.webp',
-          imageCaption: 'Apple Silicon, NVIDIA GPU, CPU 플랫폼별로 비교한 whisper.cpp와 faster-whisper.',
-          imageAlt: '포스터 「플랫폼별 whisper.cpp vs faster-whisper」: Apple Silicon은 whisper.cpp(Metal), NVIDIA GPU에서는 둘 다 CUDA, CPU에서는 공개된 결과가 엇갈림',
         snippetBlocks: [
           {
             type: 'one-sentence',

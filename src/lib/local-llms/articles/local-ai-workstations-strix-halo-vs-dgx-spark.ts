@@ -1476,7 +1476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'intel',
         title: 'Intelの現状',
         content: [
-          '**IntelのPanther Lakeプラットフォームは注目に値しますが、まだ大規模モデル向けのマシンではありません。** NanoReviewによると、Arc B390グラフィックスを備えたCore Ultra X9 388Hは最大96GB・153.6GB/sで、PRO 495の192GB・256GB/sに対して小さくなっています。HotHardwareは、一部のOpenVINOワークロードではArc B390がStrix Haloを上回り、ONNXではStrix Haloが上回ったと報告しています。これらの結果は395との比較であり、PRO 495との比較ではありません。',
+          '**IntelのPanther Lakeプラットフォームは注目に値しますが、まだ大規模モデル向けのマシンではありません。** NanoReviewによると、Arc B390グラフィックスを備えたCore Ultra X9 388Hは最大96GB・153.6GB/sで、PRO 495の192GB・273GB/s（Frameworkの公表値）に対して小さくなっています。HotHardwareは、一部のOpenVINOワークロードではArc B390がStrix Haloを上回り、ONNXではStrix Haloが上回ったと報告しています。これらの結果は395との比較であり、PRO 495との比較ではありません。',
           'HP Z2 Mini G1iはさらに別設計で、独立したNVIDIA RTX 4000 SFF Adaカードを搭載するIntelワークステーションです。つまり、1つの大きな共有プールではなく専用のGPUメモリを使います。これは、このページではなく、より広いワークステーション比較で扱うべき製品です。',
         ],
       },
@@ -3261,7 +3261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '아키텍처': 'Intel Panther Lake (Core Ultra X9 388H)', '메모리': '최대 96GB, 153.6 GB/s', '주요 장점': '새로운 Arc 그래픽과 NPU', '주요 한계': '두 경쟁 제품보다 적은 메모리와 대역폭' },
           { '아키텍처': 'NVIDIA RTX Spark', '메모리': '최대 128GB LPDDR5X(통합)', '주요 장점': 'Blackwell GPU와 CUDA를 갖춘 Windows 11', '주요 한계': 'Arm CPU. NVIDIA 제품 페이지에 대역폭 미기재, 독립 직접 비교 미확인' },
         ],
-        note: 'Spark 수치는 NVIDIA 제품 페이지, Intel 수치는 NanoReview 사양 데이터베이스에서 가져왔습니다. 192GB PRO 495의 대역폭은 저희가 읽은 자료에서 Framework나 AMD가 명시하지 않았습니다. 8533 MT/s의 256비트 버스로 계산하면 약 273 GB/s이지만, 독립적으로 측정된 값은 확인하지 못했습니다. RTX Spark 정보는 NVIDIA 제품 페이지와 블로그에서 가져왔습니다.',
+        note: 'Spark 수치는 NVIDIA 제품 페이지, Intel 수치는 NanoReview 사양 데이터베이스에서 가져왔습니다. 192GB PRO 495의 경우 [Framework의 사전 주문 발표](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)는 273 GB/s로 명시하며, 이는 8533 MT/s의 256비트 버스와 일치합니다. 독립적으로 측정된 값은 확인하지 못했습니다. RTX Spark 정보는 NVIDIA 제품 페이지와 블로그에서 가져왔습니다.',
       },
       shortlist: {
         id: 'shortlist',

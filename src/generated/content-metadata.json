@@ -6862,10 +6862,6 @@
         {
           "url": "/images/local-whisper-stt-comparison-2026-model-sizes-hero-en.webp",
           "title": "Whisper model sizes shared by whisper.cpp and faster-whisper, from tiny to large-v3."
-        },
-        {
-          "url": "/images/local-whisper-stt-comparison-2026-platform-winner-hero-en.webp",
-          "title": "whisper.cpp and faster-whisper compared by platform: Apple Silicon, NVIDIA GPU and CPU."
         }
       ]
     },
