@@ -78,6 +78,7 @@ const COLUMN_KEY: Record<string, CompareUiKey> = {
   license: 'colLicense',
   platforms: 'colPlatforms',
   locality: 'colRuns',
+  interfaces: 'colInterfaces',
   hardware: 'colHardware',
   version: 'colVersion',
   languages: 'colLanguages',
@@ -302,6 +303,15 @@ function valueCell(v: CompareValue | undefined, cs: CompareStrings): string {
   return String(v)
 }
 
+const IF_KEY: Record<string, CompareUiKey> = {
+  desktop: 'colDesktopApp',
+  cli: 'colCliTool',
+  web: 'colWebUi',
+  mobile: 'colMobileApp',
+  library: 'ifLibrary',
+  plugin: 'ifPlugin',
+}
+
 function commonCell(t: ToolRecord, key: string, cs: CompareStrings): string {
   switch (key) {
     case 'price':
@@ -318,6 +328,10 @@ function commonCell(t: ToolRecord, key: string, cs: CompareStrings): string {
       return t.platforms && t.platforms.length > 0 ? t.platforms.map((p) => OS_LABEL[p] ?? p).join(', ') : cs.notStated
     case 'locality':
       return LOCALITY_KEY[t.locality] ? cs[LOCALITY_KEY[t.locality]] : cs.notStated
+    case 'interfaces': {
+      const labels = (t.interfaces ?? []).map((i) => (IF_KEY[i] ? cs[IF_KEY[i]] : null)).filter((x): x is string => !!x)
+      return labels.length > 0 ? labels.join(', ') : cs.notStated
+    }
     case 'hardware':
       return hardwareCell(t, cs)
     case 'version':
@@ -460,7 +474,7 @@ export function buildListRoundupData(slug: string, lang: Language | string = 'en
   const f = LIST_ROUNDUP[slug]
   if (!f) return undefined
   const cs = compareStrings(lang)
-  const keys = ['price', 'license', 'platforms', 'locality'] as const
+  const keys = ['price', 'license', 'platforms', 'locality', ...(f.columns ?? [])] as const
   const columns: CompareColumn[] = keys.map((k) => ({ key: k, label: COLUMN_KEY[k] ? cs[COLUMN_KEY[k]] : k }))
   const rows: CompareRow[] = listRoundupTools(slug).map((t) => {
     const cells: Record<string, string> = {}

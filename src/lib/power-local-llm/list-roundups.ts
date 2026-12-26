@@ -13,6 +13,8 @@ export interface ListRoundupFilter {
   openSource?: boolean
   /** "Runs on your own device" lists: only apps whose record says the model runs locally (locality 'local'; hybrid apps are left out). */
   localOnly?: boolean
+  /** Guide pages: extra common columns after price, licence, platforms and runs. */
+  columns?: Array<'interfaces'>
   include?: string[]
   exclude?: string[]
 }

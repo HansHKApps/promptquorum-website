@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { join } from 'node:path'
 import type { ListSpec } from './list-spec'
+import type { GuideSpec } from './guide-spec'
 
 const D = 'src/lib/power-local-llm'
 const ANCHOR = 'best-offline-speech-to-text-apps' // the first registered list page; new lines go right after its lines
@@ -24,7 +25,7 @@ function after(src: string, needle: string, add: string, label: string): string 
 
 async function main() {
 for (const slug of process.argv.slice(2)) {
-  const spec = (await import(pathToFileURL(join('scripts/lists/specs', `${slug}.ts`)).href)).spec as ListSpec
+  const spec = (await import(pathToFileURL(join('scripts/lists/specs', `${slug}.ts`)).href)).spec as ListSpec | GuideSpec
   const fn = 'a_' + slug.replace(/-/g, '_')
   const log: string[] = []
 
