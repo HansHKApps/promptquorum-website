@@ -69,4 +69,9 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-offline-dictation-apps-for-iphone': { cats: ['dictation'], plat: 'ios', exclude: ['openless', 'yogurt', 'voquill'] },
   'best-offline-dictation-apps-for-mac': { cats: ['dictation'], plat: 'mac', exclude: ['doodlenote', 'yogurt', 'minutes', 'mediachef', 'voicebox', 'voicestudio', 'nativ', 'loyal-ai'] },
   'best-offline-dictation-apps-for-windows': { cats: ['dictation'], plat: 'win', exclude: ['quobi', 'voibe', 'sprich', 'loyal-ai', 'hovor', 'doodlenote', 'yogurt', 'mediachef', 'minutes', 'voicebox', 'voicestudio'] },
+  'best-local-ai-notes-apps-for-mac': { cats: ['notes-integrations'], plat: 'mac', exclude: ['basic-memory', 'grimoire', 'papersgpt', 'synthadoc', 'kuku', 'affine'] },
+  'best-local-ai-meeting-notes-apps-for-iphone': { cats: ['meeting-notes'], plat: 'ios', exclude: ['blitztext', 'hex', 'hovor', 'openwhispr', 'cicada', 'shiyin', 'nomily'] },
+  'best-local-ai-meeting-notes-apps-for-mac': { cats: ['meeting-notes'], plat: 'mac', exclude: ['blitztext', 'hovor', 'enviouswispr', 'speakoflow', 'loyal-ai', 'openscribe', 'audioscript', 'cicada', 'transcriptionsuite', 'diariz', 'vexa', 'memo-ai', 'perfect-memory'] },
+  'best-local-ai-personal-assistants-for-android': { cats: ['personal-assistants'], plat: 'android', exclude: ['nullclaw', 'inbox-zero'] },
+  'best-local-ai-personal-assistants-for-iphone': { cats: ['personal-assistants'], plat: 'ios', exclude: ['on-device-ai-translator'] },
 }
