@@ -16,13 +16,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "annual",
     "specific_year": 2026,
     "title": "Local LLM vs Cloud GPU: What Is Cheaper?",
-    "heroImage": "/images/local-llm-vs-cloud-gpu-cost-overview-hero-en.webp",
     "seoTitle": "Local GPU vs Cloud GPU Cost for LLMs: Break-Even 2026",
-    "intro": "**Buying a GPU beats renting only at steady use. An example $2,000 RTX 4090 breaks even after about 2,400 hours against Runpod's $0.89/hour RTX 4090 Pod (read 23 December 2026) or about 5,200 hours against a $0.45/hour marketplace rate; below that, renting is cheaper.**",
+    "intro": "**Buying a GPU beats renting only at steady use. An example $4,799 RTX 4090 breaks even after about 5,800 hours against Runpod's $0.89/hour RTX 4090 Pod (read 23 December 2026) or about 12,400 hours against a $0.45/hour marketplace rate; below that, renting is cheaper.**",
     "metaDescription": "Local GPU vs cloud GPU cost for LLMs: break-even hours for an RTX 3090, 4090 and 5090 against Runpod rates read 23 December 2026, plus the formula.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
-    "leadAnswerBlock": "**Buying a GPU beats renting only at steady use. An example $2,000 RTX 4090 breaks even after about 2,400 hours against Runpod's $0.89/hour RTX 4090 Pod (read 23 December 2026) or about 5,200 hours against a $0.45/hour marketplace rate; below that, renting is cheaper.**",
+    "leadAnswerBlock": "**Buying a GPU beats renting only at steady use. An example $4,799 RTX 4090 breaks even after about 5,800 hours against Runpod's $0.89/hour RTX 4090 Pod (read 23 December 2026) or about 12,400 hours against a $0.45/hour marketplace rate; below that, renting is cheaper.**",
     "audience": "Developers familiar with Ollama or LM Studio deciding whether to buy a GPU or rent one",
     "readTime": "7 min read",
     "educationalLevel": "Intermediate",
@@ -60,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "A local RTX 4090 bought for an example $2,000 breaks even against a rented RTX 4090 after about 2,400 hours at Runpod's $0.89/hour (pricing page read 23 December 2026) or about 5,200 hours at a $0.45/hour marketplace rate; below that, renting is cheaper."
+            "text": "A local RTX 4090 bought for an example $4,799 breaks even against a rented RTX 4090 after about 5,800 hours at Runpod's $0.89/hour (pricing page read 23 December 2026) or about 12,400 hours at a $0.45/hour marketplace rate; below that, renting is cheaper."
           },
           {
             "type": "plain-terms",
@@ -69,10 +68,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Break-even formula: purchase price ÷ (cloud price per hour − local electricity per hour) = hours of use",
-          "Example inputs: $2,000 RTX 4090, 450 W, $0.14/kWh give electricity of about $0.063/hour",
-          "Against Runpod's RTX 4090 Pod ($0.89/hour, pricing page read 23 December 2026): break-even after about 2,400 hours, or about 101 days running 24/7",
-          "Against a marketplace rate of $0.45/hour (aliteq's typical Vast.ai RTX 4090 offer, 18 December 2026): about 5,200 hours, or about 215 days running 24/7",
-          "Other cards, same method: a used RTX 3090 (example $1,650) against Runpod's $0.50/hour breaks even after about 3,700 hours; an RTX 5090 (example $4,500) against $1.39/hour after about 3,400 hours",
+          "Example inputs: $4,799 RTX 4090, 450 W, $0.14/kWh give electricity of about $0.063/hour",
+          "Against Runpod's RTX 4090 Pod ($0.89/hour, pricing page read 23 December 2026): break-even after about 5,800 hours, or about 242 days running 24/7",
+          "Against a marketplace rate of $0.45/hour (aliteq's typical Vast.ai RTX 4090 offer, 18 December 2026): about 12,400 hours, or about 517 days running 24/7",
+          "Other cards, same method: a used RTX 3090 (example $1,650) against Runpod's $0.50/hour breaks even after about 3,700 hours; an RTX 5090 (example $6,999) against $1.39/hour after about 5,300 hours",
           "Runpod's pricing page lists no Community Cloud rates and its docs say Community Cloud no longer accepts new hosts, so this page compares against Pod rates and marketplace listings",
           "Cloud tends to win for short bursts, for data-centre GPUs such as the H100 and when you do not want to tie up capital",
           "Per token, a third-party NoctHost measurement of Llama 3.1 8B gives about 322k tokens per $1 on an RTX 4000 Ada ($0.73/hour) and about 157k on an L4 ($1.16/hour), measured 15 November 2026",
@@ -85,7 +84,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**A local GPU costs its electricity per hour plus its purchase price spread over the hours you use it.** Electricity per hour = power draw in kW × your price per kWh.",
           "Example inputs (replace with your own): an RTX 4090 draws 450 W (NVIDIA total graphics power), at $0.14/kWh that is 0.45 × 0.14 = $0.063/hour. An RTX 3090 draws 350 W ($0.049/hour) and an RTX 5090 575 W ($0.0805/hour), both NVIDIA total graphics power.",
-          "Example purchase prices come from [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), whose page is dated 27 November 2026 (read 23 December 2026): new RTX 4090 listings at $2,000-3,000+ against a $1,599 MSRP (the example uses the $2,000 low end), used RTX 3090 sold listings at a $1,650 median (225 eBay listings, 13-23 November 2026), and new RTX 5090 listings at about $4,500-4,700 (an undated retail figure on that page, which dates new cards at about $4,500 in August 2026; its November 2026 data covers used cards at $5,660-6,200) against a $1,999 MSRP (the example uses $4,500). PromptQuorum could not read Newegg or B&H listings on 23 December 2026 (access refused), so these are third-party figures. Break-even hours grow in proportion to the price you actually pay.",
+          "Example purchase prices for new cards are the lowest US prices in [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)’s GPU price tracker on 21 December 2026: RTX 4090 $4,799 (launch MSRP $1,599) and RTX 5090 $6,999 (MSRP $1,999). The used RTX 3090 figure is a $1,650 sold-listing median (225 eBay listings, 13-23 November 2026) from [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), page dated 27 November 2026 (read 23 December 2026). A lowest price is not a typical price, and prices in your country may differ. Break-even hours grow in proportion to the price you actually pay.",
           "Cloud: Runpod's pricing page (dated 15 December 2026, read 23 December 2026) lists the RTX 3090 (24 GB) at $0.50/hour, the RTX 4090 (24 GB) at $0.89/hour and the RTX 5090 (32 GB) at $1.39/hour per Pod; aliteq calls the $0.89 RTX 4090 rate Runpod's Secure Cloud price, and the page's FAQ quotes several other GPU prices as Secure Cloud prices. The page shows no Community Cloud rates, and Runpod's docs say it is no longer accepting new Community Cloud hosts.",
           "Lambda's pricing page lists an A6000 (48 GB) at $1.09/hour and an A100 (40 GB) at $1.99/hour per GPU, read on 23 December 2026.",
           "Cloud prices can change at any time, so check the provider page before you decide."
@@ -96,11 +95,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "When Does a Local GPU Break Even with Cloud Compute?",
         "content": [
           "**Break-even hours = purchase price ÷ (cloud price per hour − local electricity per hour).**",
-          "RTX 4090 bought for $2,000 vs Runpod's RTX 4090 Pod ($0.89/hour): 2,000 ÷ (0.89 − 0.063) = about 2,400 hours (2,418 unrounded), or about 121 weeks at 20 hours a week.",
-          "The same card vs a marketplace rate of $0.45/hour (aliteq's typical Vast.ai on-demand RTX 4090 offer in its feed of 18 December 2026; aliteq is an affiliate review site whose page says it earns a commission through referral links; hosts set these prices and they move, so check Vast.ai's live listings): 2,000 ÷ (0.45 − 0.063) = about 5,200 hours (5,168 unrounded), or about 258 weeks at 20 hours a week.",
-          "Running 24/7, those figures become about 101 days (Runpod) and about 215 days (marketplace).",
-          "Other cards use the same formula: a used RTX 3090 at $1,650 vs Runpod's $0.50/hour gives 1,650 ÷ (0.50 − 0.049) = about 3,700 hours; an RTX 5090 at $4,500 vs $1.39/hour gives 4,500 ÷ (1.39 − 0.0805) = about 3,400 hours (table below).",
-          "Electricity and purchase price move the result: at $0.30/kWh the example card costs 0.45 × 0.30 = $0.135/hour and the Runpod break-even becomes 2,000 ÷ (0.89 − 0.135) = about 2,650 hours; paying $4,000 instead of $2,000 gives 4,000 ÷ 0.827 = about 4,800 hours.",
+          "RTX 4090 bought for $4,799 vs Runpod's RTX 4090 Pod ($0.89/hour): 4,799 ÷ (0.89 − 0.063) = about 5,800 hours (5,803 unrounded), or about 290 weeks at 20 hours a week.",
+          "The same card vs a marketplace rate of $0.45/hour (aliteq's typical Vast.ai on-demand RTX 4090 offer in its feed of 18 December 2026; aliteq is an affiliate review site whose page says it earns a commission through referral links; hosts set these prices and they move, so check Vast.ai's live listings): 4,799 ÷ (0.45 − 0.063) = about 12,400 hours (12,401 unrounded), or about 620 weeks at 20 hours a week.",
+          "Running 24/7, those figures become about 242 days (Runpod) and about 517 days (marketplace).",
+          "Other cards use the same formula: a used RTX 3090 at $1,650 vs Runpod's $0.50/hour gives 1,650 ÷ (0.50 − 0.049) = about 3,700 hours; an RTX 5090 at $6,999 vs $1.39/hour gives 6,999 ÷ (1.39 − 0.0805) = about 5,300 hours (table below).",
+          "Electricity and purchase price move the result: at $0.30/kWh the example card costs 0.45 × 0.30 = $0.135/hour and the Runpod break-even becomes 4,799 ÷ (0.89 − 0.135) = about 6,400 hours; paying $6,000 instead of $4,799 gives 6,000 ÷ 0.827 = about 7,300 hours.",
           "The result ignores resale value, the PC that hosts the card and your time. It also assumes the rented GPU has the same memory as the card you would buy (24 GB for the RTX 3090 and 4090, 32 GB for the RTX 5090). Cost is not the only factor: if your documents must not leave your own premises, a rented GPU may not be allowed and the break-even does not decide the question."
         ],
         "columns": [
@@ -120,17 +119,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Card": "RTX 4090 24 GB",
-            "Example price": "$2,000 (new, low end)",
+            "Example price": "$4,799 (new, lowest, 21 Dec)",
             "Power": "450 W",
             "Runpod Pod rate": "$0.89/hour",
-            "Break-even hours": "about 2,400"
+            "Break-even hours": "about 5,800"
           },
           {
             "Card": "RTX 5090 32 GB",
-            "Example price": "$4,500 (new, low end)",
+            "Example price": "$6,999 (new, lowest, 21 Dec)",
             "Power": "575 W",
             "Runpod Pod rate": "$1.39/hour",
-            "Break-even hours": "about 3,400"
+            "Break-even hours": "about 5,300"
           }
         ]
       },
@@ -164,8 +163,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "one-year",
         "title": "What Is the 1-Year and 24/7 Cost?",
         "content": [
-          "**At 20 hours a week (1,040 hours a year), the example RTX 4090 costs $2,066 in year one ($2,000 + 1,040 × $0.063), against $926 on a Runpod RTX 4090 Pod (1,040 × $0.89).**",
-          "Cumulatively, the local card becomes cheaper after about 2.3 years against Runpod's rate (2,418 ÷ 1,040) and about 5.0 years against the $0.45/hour marketplace rate (5,168 ÷ 1,040).",
+          "**At 20 hours a week (1,040 hours a year), the example RTX 4090 costs $4,865 in year one ($4,799 + 1,040 × $0.063), against $926 on a Runpod RTX 4090 Pod (1,040 × $0.89).**",
+          "Cumulatively, the local card becomes cheaper after about 5.6 years against Runpod's rate (5,803 ÷ 1,040) and about 11.9 years against the $0.45/hour marketplace rate (12,401 ÷ 1,040).",
           "**At 24/7 load (8,760 hours a year), electricity for the example card is about $552 a year, against $7,796 on Runpod and $3,942 at the $0.45/hour marketplace rate.**",
           "The table shows the same example card at four usage levels against Runpod's $0.89/hour.",
           "For a one-off 10-hour fine-tuning job, an A100 40 GB at Lambda ($1.99/hour) costs $19.90 and needs no purchase."
@@ -179,27 +178,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Hours per week": "5 (260 hours a year)",
-            "Local, year 1": "$2,016",
+            "Local, year 1": "$4,815",
             "Runpod, per year": "$231",
-            "Break-even": "about 9.3 years"
+            "Break-even": "about 22 years"
           },
           {
             "Hours per week": "20 (1,040 hours a year)",
-            "Local, year 1": "$2,066",
+            "Local, year 1": "$4,865",
             "Runpod, per year": "$926",
-            "Break-even": "about 2.3 years"
+            "Break-even": "about 5.6 years"
           },
           {
             "Hours per week": "40 (2,080 hours a year)",
-            "Local, year 1": "$2,131",
+            "Local, year 1": "$4,930",
             "Runpod, per year": "$1,851",
-            "Break-even": "about 14 months"
+            "Break-even": "about 2.8 years"
           },
           {
             "Hours per week": "168, 24/7 (8,760 hours)",
-            "Local, year 1": "$2,552",
+            "Local, year 1": "$5,351",
             "Runpod, per year": "$7,796",
-            "Break-even": "about 101 days"
+            "Break-even": "about 242 days"
           }
         ]
       },
@@ -252,8 +251,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Treating the example inputs as facts: purchase price, wattage and electricity rate change the result several times over.",
           "Ignoring the host PC: a GPU needs a machine, power supply and cooling that are not in the card price.",
           "Comparing different memory sizes: a 16 GiB T4 and a 24 GB RTX 4090 do not run the same models.",
-          "Using one rate only: Runpod lists the RTX 4090 at $0.89/hour while aliteq's typical Vast.ai offer was $0.45/hour on 18 December 2026, which moves the break-even from about 2,400 to about 5,200 hours.",
-          "Assuming local is always cheaper: below about 2,400 to 5,200 hours the rented card costs less in this example.",
+          "Using one rate only: Runpod lists the RTX 4090 at $0.89/hour while aliteq's typical Vast.ai offer was $0.45/hour on 18 December 2026, which moves the break-even from about 5,800 to about 12,400 hours.",
+          "Assuming local is always cheaper: below about 5,800 to 12,400 hours the rented card costs less in this example.",
           "Forgetting idle and storage charges: a Pod left running bills the full hourly rate, and stopped Pods can still bill for volumes.",
           "Comparing hourly prices without speed: in the third-party NoctHost test the same 8B model gave about 322k tokens per dollar on one card and about 157k on another."
         ]
@@ -402,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "Thing",
           "name": "Local RTX 4090 (example inputs)",
-          "description": "Bought for an example $2,000, electricity about $0.063/hour; breaks even after about 2,400 hours against Runpod's RTX 4090 Pod and about 5,200 hours against a $0.45/hour marketplace rate."
+          "description": "Bought for an example $4,799, electricity about $0.063/hour; breaks even after about 5,800 hours against Runpod's RTX 4090 Pod and about 12,400 hours against a $0.45/hour marketplace rate."
         },
         {
           "@type": "Thing",
@@ -423,13 +422,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "annual",
     "specific_year": 2026,
     "title": "LLM local vs GPU en la nube: ¿qué sale más barato?",
-    "heroImage": "/images/local-llm-vs-cloud-gpu-cost-overview-hero-es.webp",
     "seoTitle": "GPU local vs en la nube para LLM: punto de equilibrio 2026",
-    "intro": "**Comprar una GPU compensa solo con uso constante. Una RTX 4090 de ejemplo (2.000 $) se amortiza tras unas 2.400 horas frente a Runpod (0,89 $/hora, leído el 23 de diciembre de 2026) o unas 5.200 frente a 0,45 $/hora de mercado; por debajo, alquilar sale más barato.**",
+    "intro": "**Comprar una GPU compensa solo con uso constante. Una RTX 4090 de ejemplo (4.799 $) se amortiza tras unas 5.800 horas frente a Runpod (0,89 $/hora, leído el 23 de diciembre de 2026) o unas 12.400 frente a 0,45 $/hora de mercado; por debajo, alquilar sale más barato.**",
     "metaDescription": "GPU local o en la nube para LLM: horas de equilibrio de RTX 3090, 4090 y 5090 frente a Runpod (leído el 23 de diciembre de 2026), más la fórmula.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
-    "leadAnswerBlock": "**Comprar una GPU compensa solo con uso constante. Una RTX 4090 de ejemplo (2.000 $) se amortiza tras unas 2.400 horas frente a Runpod (0,89 $/hora, leído el 23 de diciembre de 2026) o unas 5.200 frente a 0,45 $/hora de mercado; por debajo, alquilar sale más barato.**",
+    "leadAnswerBlock": "**Comprar una GPU compensa solo con uso constante. Una RTX 4090 de ejemplo (4.799 $) se amortiza tras unas 5.800 horas frente a Runpod (0,89 $/hora, leído el 23 de diciembre de 2026) o unas 12.400 frente a 0,45 $/hora de mercado; por debajo, alquilar sale más barato.**",
     "audience": "Desarrolladores que usan Ollama o LM Studio y deciden si comprar una GPU o alquilarla",
     "readTime": "7 min de lectura",
     "educationalLevel": "Intermediate",
@@ -467,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Una RTX 4090 local comprada por 2.000 $ (ejemplo) se amortiza frente a una RTX 4090 alquilada tras unas 2.400 horas a 0,89 $/hora en Runpod (página de precios leída el 23 de diciembre de 2026) o unas 5.200 horas a 0,45 $/hora en un mercado de GPU; por debajo, alquilar sale más barato."
+            "text": "Una RTX 4090 local comprada por 4.799 $ (ejemplo) se amortiza frente a una RTX 4090 alquilada tras unas 5.800 horas a 0,89 $/hora en Runpod (página de precios leída el 23 de diciembre de 2026) o unas 12.400 horas a 0,45 $/hora en un mercado de GPU; por debajo, alquilar sale más barato."
           },
           {
             "type": "plain-terms",
@@ -476,10 +474,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Fórmula del punto de equilibrio: precio de compra ÷ (precio por hora en la nube − electricidad local por hora) = horas de uso",
-          "Valores de ejemplo: RTX 4090 a 2.000 $, 450 W y 0,14 $/kWh dan una electricidad de unos 0,063 $/hora",
-          "Frente al Pod RTX 4090 de Runpod (0,89 $/hora, página de precios leída el 23 de diciembre de 2026): equilibrio tras unas 2.400 horas, o unos 101 días en uso continuo (24/7)",
-          "Frente a una tarifa de mercado de 0,45 $/hora (oferta típica de RTX 4090 en Vast.ai según aliteq, 18 de diciembre de 2026): unas 5.200 horas, o unos 215 días en uso continuo",
-          "Otras tarjetas, mismo método: una RTX 3090 usada (ejemplo 1.650 $) frente a los 0,50 $/hora de Runpod se amortiza tras unas 3.700 horas; una RTX 5090 (ejemplo 4.500 $) frente a 1,39 $/hora, tras unas 3.400 horas",
+          "Valores de ejemplo: RTX 4090 a 4.799 $, 450 W y 0,14 $/kWh dan una electricidad de unos 0,063 $/hora",
+          "Frente al Pod RTX 4090 de Runpod (0,89 $/hora, página de precios leída el 23 de diciembre de 2026): equilibrio tras unas 5.800 horas, o unos 242 días en uso continuo (24/7)",
+          "Frente a una tarifa de mercado de 0,45 $/hora (oferta típica de RTX 4090 en Vast.ai según aliteq, 18 de diciembre de 2026): unas 12.400 horas, o unos 517 días en uso continuo",
+          "Otras tarjetas, mismo método: una RTX 3090 usada (ejemplo 1.650 $) frente a los 0,50 $/hora de Runpod se amortiza tras unas 3.700 horas; una RTX 5090 (ejemplo 6.999 $) frente a 1,39 $/hora, tras unas 5.300 horas",
           "La página de precios de Runpod no muestra tarifas de Community Cloud y sus docs dicen que Community Cloud ya no acepta nuevos anfitriones; por eso esta página compara con las tarifas de los Pods y con ofertas de mercados de GPU",
           "La nube suele ganar en picos de carga breves, con GPU de centro de datos como la H100 y cuando no quieres inmovilizar capital",
           "Por token, una medición de terceros de NoctHost con Llama 3.1 8B da unos 322.000 tokens por dólar en una RTX 4000 Ada (0,73 $/hora) y unos 157.000 en una L4 (1,16 $/hora), medida el 15 de noviembre de 2026",
@@ -492,7 +490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Una GPU local cuesta su electricidad por hora más su precio de compra repartido entre las horas que la uses.** Electricidad por hora = consumo en kW × tu precio por kWh.",
           "Valores de ejemplo (sustitúyelos por los tuyos): una RTX 4090 consume 450 W (potencia gráfica total según NVIDIA); a 0,14 $/kWh son 0,45 × 0,14 = 0,063 $/hora. Una RTX 3090 consume 350 W (0,049 $/hora) y una RTX 5090 575 W (0,0805 $/hora), ambas según la potencia gráfica total de NVIDIA.",
-          "Los precios de compra de ejemplo proceden de [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), cuya página está fechada el 27 de noviembre de 2026 (leída el 23 de diciembre de 2026): RTX 4090 nuevas a 2.000-3.000 $ o más frente a un PVP de 1.599 $ (el ejemplo usa el límite inferior de 2.000 $), RTX 3090 usadas vendidas con una mediana de 1.650 $ (225 anuncios de eBay, 13-23 de noviembre de 2026) y RTX 5090 nuevas a unos 4.500-4.700 $ (una cifra minorista sin fecha en esa página, que sitúa las tarjetas nuevas en unos 4.500 $ en agosto de 2026; sus datos de noviembre de 2026 corresponden a tarjetas usadas, de 5.660 a 6.200 $) frente a un PVP de 1.999 $ (el ejemplo usa 4.500 $). PromptQuorum no pudo leer los anuncios de Newegg ni de B&H el 23 de diciembre de 2026 (acceso denegado), así que son cifras de terceros. Los precios en tu país pueden variar según impuestos locales. Las horas de equilibrio crecen en proporción al precio que pagues de verdad.",
+          "Los precios de ejemplo de las tarjetas nuevas son los más bajos en EE. UU. según el seguimiento de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) del 21 de diciembre de 2026: RTX 4090 $4,799 (PVP de lanzamiento $1,599) y RTX 5090 $6,999 (PVP $1,999). La cifra de la RTX 3090 usada es una mediana de ventas de $1,650 (225 anuncios de eBay, 13-23 de noviembre de 2026) de [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), página del 27 de noviembre de 2026 (leída el 23 de diciembre de 2026). El precio más bajo no es el precio habitual y en tu país puede variar. Las horas de equilibrio crecen en proporción al precio que pagues de verdad.",
           "Nube: la página de precios de Runpod (fechada el 15 de diciembre de 2026, leída el 23 de diciembre de 2026) indica la RTX 3090 (24 GB) a 0,50 $/hora, la RTX 4090 (24 GB) a 0,89 $/hora y la RTX 5090 (32 GB) a 1,39 $/hora por Pod; aliteq llama a la tarifa de 0,89 $/hora de la RTX 4090 el precio de Secure Cloud de Runpod, y las preguntas frecuentes de la página citan varias otras GPU como precios de Secure Cloud. La página no muestra tarifas de Community Cloud, y los docs de Runpod dicen que ya no acepta nuevos anfitriones de Community Cloud.",
           "La página de precios de Lambda indica una A6000 (48 GB) a 1,09 $/hora y una A100 (40 GB) a 1,99 $/hora por GPU, leída el 23 de diciembre de 2026.",
           "Los precios de la nube pueden cambiar en cualquier momento; revisa la página del proveedor antes de decidir."
@@ -503,11 +501,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Cuándo se amortiza una GPU local frente al cómputo en la nube?",
         "content": [
           "**Horas de equilibrio = precio de compra ÷ (precio por hora en la nube − electricidad local por hora).**",
-          "RTX 4090 comprada por 2.000 $ frente al Pod RTX 4090 de Runpod (0,89 $/hora): 2.000 ÷ (0,89 − 0,063) = unas 2.400 horas (2.418 sin redondear), o unas 121 semanas a 20 horas por semana.",
-          "La misma tarjeta frente a una tarifa de mercado de 0,45 $/hora (oferta típica de RTX 4090 bajo demanda en Vast.ai en el feed de aliteq del 18 de diciembre de 2026; aliteq es un sitio de reseñas con enlaces de afiliado cuya página dice que gana una comisión por ellos; los anfitriones fijan estos precios y cambian, así que consulta los anuncios en vivo de Vast.ai): 2.000 ÷ (0,45 − 0,063) = unas 5.200 horas (5.168 sin redondear), o unas 258 semanas a 20 horas por semana.",
-          "En uso continuo 24/7, esas cifras pasan a ser unos 101 días (Runpod) y unos 215 días (mercado).",
-          "Las demás tarjetas usan la misma fórmula: una RTX 3090 usada a 1.650 $ frente a los 0,50 $/hora de Runpod da 1.650 ÷ (0,50 − 0,049) = unas 3.700 horas; una RTX 5090 a 4.500 $ frente a 1,39 $/hora da 4.500 ÷ (1,39 − 0,0805) = unas 3.400 horas (tabla siguiente).",
-          "La electricidad y el precio de compra mueven el resultado: a 0,30 $/kWh la tarjeta de ejemplo cuesta 0,45 × 0,30 = 0,135 $/hora y el equilibrio frente a Runpod pasa a 2.000 ÷ (0,89 − 0,135) = unas 2.650 horas; pagar 4.000 $ en lugar de 2.000 $ da 4.000 ÷ 0,827 = unas 4.800 horas.",
+          "RTX 4090 comprada por 4.799 $ frente al Pod RTX 4090 de Runpod (0,89 $/hora): 4.799 ÷ (0,89 − 0,063) = unas 5.800 horas (5.803 sin redondear), o unas 290 semanas a 20 horas por semana.",
+          "La misma tarjeta frente a una tarifa de mercado de 0,45 $/hora (oferta típica de RTX 4090 bajo demanda en Vast.ai en el feed de aliteq del 18 de diciembre de 2026; aliteq es un sitio de reseñas con enlaces de afiliado cuya página dice que gana una comisión por ellos; los anfitriones fijan estos precios y cambian, así que consulta los anuncios en vivo de Vast.ai): 4.799 ÷ (0,45 − 0,063) = unas 12.400 horas (12.401 sin redondear), o unas 620 semanas a 20 horas por semana.",
+          "En uso continuo 24/7, esas cifras pasan a ser unos 242 días (Runpod) y unos 517 días (mercado).",
+          "Las demás tarjetas usan la misma fórmula: una RTX 3090 usada a 1.650 $ frente a los 0,50 $/hora de Runpod da 1.650 ÷ (0,50 − 0,049) = unas 3.700 horas; una RTX 5090 a 6.999 $ frente a 1,39 $/hora da 6.999 ÷ (1,39 − 0,0805) = unas 5.300 horas (tabla siguiente).",
+          "La electricidad y el precio de compra mueven el resultado: a 0,30 $/kWh la tarjeta de ejemplo cuesta 0,45 × 0,30 = 0,135 $/hora y el equilibrio frente a Runpod pasa a 4.799 ÷ (0,89 − 0,135) = unas 6.400 horas; pagar 6.000 $ en lugar de 4.799 $ da 6.000 ÷ 0,827 = unas 7.300 horas.",
           "El resultado ignora el valor de reventa, el PC que aloja la tarjeta y tu tiempo. También supone que la GPU alquilada tiene la misma memoria que la tarjeta que comprarías (24 GB en las RTX 3090 y 4090, 32 GB en la RTX 5090). El coste no es el único factor: si tus documentos no pueden salir de tus instalaciones, puede que no se permita una GPU alquilada y el punto de equilibrio no decide la cuestión."
         ],
         "columns": [
@@ -527,17 +525,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Tarjeta": "RTX 4090 24 GB",
-            "Precio de ejemplo": "2.000 $ (nueva, límite inferior)",
+            "Precio de ejemplo": "4.799 $ (nueva, mínimo, 21 dic.)",
             "Potencia": "450 W",
             "Tarifa Pod de Runpod": "0,89 $/hora",
-            "Horas de equilibrio": "unas 2.400"
+            "Horas de equilibrio": "unas 5.800"
           },
           {
             "Tarjeta": "RTX 5090 32 GB",
-            "Precio de ejemplo": "4.500 $ (nueva, límite inferior)",
+            "Precio de ejemplo": "6.999 $ (nueva, mínimo, 21 dic.)",
             "Potencia": "575 W",
             "Tarifa Pod de Runpod": "1,39 $/hora",
-            "Horas de equilibrio": "unas 3.400"
+            "Horas de equilibrio": "unas 5.300"
           }
         ]
       },
@@ -571,8 +569,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "one-year",
         "title": "¿Cuánto cuesta a 1 año y en 24/7?",
         "content": [
-          "**A 20 horas por semana (1.040 horas al año), la RTX 4090 de ejemplo cuesta 2.066 $ el primer año (2.000 $ + 1.040 × 0,063 $), frente a 926 $ en un Pod RTX 4090 de Runpod (1.040 × 0,89 $).**",
-          "Acumulado, la tarjeta local resulta más barata tras unos 2,3 años frente a la tarifa de Runpod (2.418 ÷ 1.040) y tras unos 5,0 años frente a la tarifa de mercado de 0,45 $/hora (5.168 ÷ 1.040).",
+          "**A 20 horas por semana (1.040 horas al año), la RTX 4090 de ejemplo cuesta 4.865 $ el primer año (4.799 $ + 1.040 × 0,063 $), frente a 926 $ en un Pod RTX 4090 de Runpod (1.040 × 0,89 $).**",
+          "Acumulado, la tarjeta local resulta más barata tras unos 5,6 años frente a la tarifa de Runpod (5.803 ÷ 1.040) y tras unos 11,9 años frente a la tarifa de mercado de 0,45 $/hora (12.401 ÷ 1.040).",
           "**Con carga 24/7 (8.760 horas al año), la electricidad de la tarjeta de ejemplo es de unos 552 $ al año, frente a 7.796 $ en Runpod y 3.942 $ a la tarifa de mercado de 0,45 $/hora.**",
           "La tabla muestra la misma tarjeta de ejemplo con cuatro niveles de uso frente a los 0,89 $/hora de Runpod.",
           "Para un trabajo puntual de fine-tuning de 10 horas, una A100 de 40 GB en Lambda (1,99 $/hora) cuesta 19,90 $ y no requiere compra."
@@ -586,27 +584,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Horas por semana": "5 (260 horas al año)",
-            "Local, año 1": "2.016 $",
+            "Local, año 1": "4.815 $",
             "Runpod, por año": "231 $",
-            "Equilibrio": "unos 9,3 años"
+            "Equilibrio": "unos 22 años"
           },
           {
             "Horas por semana": "20 (1.040 horas al año)",
-            "Local, año 1": "2.066 $",
+            "Local, año 1": "4.865 $",
             "Runpod, por año": "926 $",
-            "Equilibrio": "unos 2,3 años"
+            "Equilibrio": "unos 5,6 años"
           },
           {
             "Horas por semana": "40 (2.080 horas al año)",
-            "Local, año 1": "2.131 $",
+            "Local, año 1": "4.930 $",
             "Runpod, por año": "1.851 $",
-            "Equilibrio": "unos 14 meses"
+            "Equilibrio": "unos 2.8 años"
           },
           {
             "Horas por semana": "168, 24/7 (8.760 horas)",
-            "Local, año 1": "2.552 $",
+            "Local, año 1": "5.351 $",
             "Runpod, por año": "7.796 $",
-            "Equilibrio": "unos 101 días"
+            "Equilibrio": "unos 242 días"
           }
         ]
       },
@@ -659,8 +657,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Tratar los valores de ejemplo como hechos: el precio de compra, la potencia y la tarifa eléctrica cambian el resultado varias veces.",
           "Ignorar el PC anfitrión: una GPU necesita un equipo, una fuente de alimentación y refrigeración que no están en el precio de la tarjeta.",
           "Comparar tamaños de memoria distintos: una T4 de 16 GiB y una RTX 4090 de 24 GB no ejecutan los mismos modelos.",
-          "Usar una sola tarifa: Runpod indica la RTX 4090 a 0,89 $/hora mientras que la oferta típica de Vast.ai era de 0,45 $/hora según aliteq el 18 de diciembre de 2026, lo que mueve el equilibrio de unas 2.400 a unas 5.200 horas.",
-          "Suponer que lo local siempre sale más barato: por debajo de unas 2.400 a 5.200 horas la tarjeta alquilada cuesta menos en este ejemplo.",
+          "Usar una sola tarifa: Runpod indica la RTX 4090 a 0,89 $/hora mientras que la oferta típica de Vast.ai era de 0,45 $/hora según aliteq el 18 de diciembre de 2026, lo que mueve el equilibrio de unas 5.800 a unas 12.400 horas.",
+          "Suponer que lo local siempre sale más barato: por debajo de unas 5.800 a 12.400 horas la tarjeta alquilada cuesta menos en este ejemplo.",
           "Olvidar los cargos por inactividad y almacenamiento: un Pod que se deja en marcha factura la tarifa horaria completa, y los Pods detenidos pueden seguir facturando volúmenes.",
           "Comparar precios por hora sin la velocidad: en la prueba de terceros de NoctHost, el mismo modelo de 8B dio unos 322.000 tokens por dólar en una tarjeta y unos 157.000 en otra."
         ]
@@ -809,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "Thing",
           "name": "RTX 4090 local (valores de ejemplo)",
-          "description": "Comprada por 2.000 $ como ejemplo, electricidad de unos 0,063 $/hora; se amortiza tras unas 2.400 horas frente al Pod RTX 4090 de Runpod y tras unas 5.200 horas frente a una tarifa de mercado de 0,45 $/hora."
+          "description": "Comprada por 4.799 $ como ejemplo, electricidad de unos 0,063 $/hora; se amortiza tras unas 5.800 horas frente al Pod RTX 4090 de Runpod y tras unas 12.400 horas frente a una tarifa de mercado de 0,45 $/hora."
         },
         {
           "@type": "Thing",
@@ -830,13 +828,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "annual",
     "specific_year": 2026,
     "title": "نموذج لغوي محلي مقابل وحدة معالجة رسومات سحابية: الأرخص؟",
-    "heroImage": "/images/local-llm-vs-cloud-gpu-cost-overview-hero-ar.webp",
     "seoTitle": "تكلفة GPU محلية مقابل سحابية لـ LLM: التعادل 2026",
-    "intro": "**شراء وحدة GPU يتفوق على استئجارها فقط مع الاستخدام المنتظم. بطاقة RTX 4090 مثال (2,000 دولار) تتعادل بعد نحو 2,400 ساعة مقابل Runpod (0.89 دولار/ساعة، قُرئ في 23 ديسمبر 2026) أو 5,200 ساعة مقابل 0.45 دولار/ساعة في السوق؛ وتحت ذلك الاستئجار أرخص.**",
+    "intro": "**شراء وحدة GPU يتفوق على استئجارها فقط مع الاستخدام المنتظم. بطاقة RTX 4090 مثال (4,799 دولار) تتعادل بعد نحو 5,800 ساعة مقابل Runpod (0.89 دولار/ساعة، قُرئ في 23 ديسمبر 2026) أو 12,400 ساعة مقابل 0.45 دولار/ساعة في السوق؛ وتحت ذلك الاستئجار أرخص.**",
     "metaDescription": "تكلفة GPU محلية مقابل سحابية لنماذج LLM: ساعات التعادل لبطاقات RTX 3090 و4090 و5090 مقابل Runpod (قُرئ في 23 ديسمبر 2026)، مع المعادلة.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
-    "leadAnswerBlock": "**شراء وحدة GPU يتفوق على استئجارها فقط مع الاستخدام المنتظم. بطاقة RTX 4090 مثال (2,000 دولار) تتعادل بعد نحو 2,400 ساعة مقابل Runpod (0.89 دولار/ساعة، قُرئ في 23 ديسمبر 2026) أو 5,200 ساعة مقابل 0.45 دولار/ساعة في السوق؛ وتحت ذلك الاستئجار أرخص.**",
+    "leadAnswerBlock": "**شراء وحدة GPU يتفوق على استئجارها فقط مع الاستخدام المنتظم. بطاقة RTX 4090 مثال (4,799 دولار) تتعادل بعد نحو 5,800 ساعة مقابل Runpod (0.89 دولار/ساعة، قُرئ في 23 ديسمبر 2026) أو 12,400 ساعة مقابل 0.45 دولار/ساعة في السوق؛ وتحت ذلك الاستئجار أرخص.**",
     "audience": "مطورون يستخدمون Ollama أو LM Studio ويقررون بين شراء وحدة GPU أو استئجارها",
     "readTime": "7 دقائق قراءة",
     "educationalLevel": "Intermediate",
@@ -874,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "بطاقة RTX 4090 محلية بسعر مثال قدره 2,000 دولار تتعادل مع بطاقة RTX 4090 مستأجرة بعد نحو 2,400 ساعة عند سعر Runpod البالغ 0.89 دولار/ساعة (قُرئت صفحة الأسعار في 23 ديسمبر 2026) أو بعد نحو 5,200 ساعة عند سعر سوق مفتوحة قدره 0.45 دولار/ساعة؛ وتحت ذلك يكون الاستئجار أرخص."
+            "text": "بطاقة RTX 4090 محلية بسعر مثال قدره 4,799 دولار تتعادل مع بطاقة RTX 4090 مستأجرة بعد نحو 5,800 ساعة عند سعر Runpod البالغ 0.89 دولار/ساعة (قُرئت صفحة الأسعار في 23 ديسمبر 2026) أو بعد نحو 12,400 ساعة عند سعر سوق مفتوحة قدره 0.45 دولار/ساعة؛ وتحت ذلك يكون الاستئجار أرخص."
           },
           {
             "type": "plain-terms",
@@ -883,10 +880,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "معادلة التعادل: سعر الشراء ÷ (سعر السحابة في الساعة − كهرباء الجهاز المحلي في الساعة) = ساعات الاستخدام",
-          "مدخلات المثال: بطاقة RTX 4090 بسعر 2,000 دولار، 450 واط، 0.14 دولار/kWh تعطي كهرباء بنحو 0.063 دولار/ساعة",
-          "مقابل Pod بطاقة RTX 4090 لدى Runpod (0.89 دولار/ساعة، قُرئت صفحة الأسعار في 23 ديسمبر 2026): التعادل بعد نحو 2,400 ساعة، أو نحو 101 يوم عند التشغيل المتواصل 24/7",
-          "مقابل سعر سوق مفتوحة قدره 0.45 دولار/ساعة (عرض Vast.ai المعتاد لبطاقة RTX 4090 بحسب aliteq، 18 ديسمبر 2026): نحو 5,200 ساعة، أو نحو 215 يومًا عند التشغيل المتواصل",
-          "بطاقات أخرى بالطريقة نفسها: بطاقة RTX 3090 مستعملة (مثال 1,650 دولار) مقابل 0.50 دولار/ساعة لدى Runpod تتعادل بعد نحو 3,700 ساعة؛ وبطاقة RTX 5090 (مثال 4,500 دولار) مقابل 1.39 دولار/ساعة بعد نحو 3,400 ساعة",
+          "مدخلات المثال: بطاقة RTX 4090 بسعر 4,799 دولار، 450 واط، 0.14 دولار/kWh تعطي كهرباء بنحو 0.063 دولار/ساعة",
+          "مقابل Pod بطاقة RTX 4090 لدى Runpod (0.89 دولار/ساعة، قُرئت صفحة الأسعار في 23 ديسمبر 2026): التعادل بعد نحو 5,800 ساعة، أو نحو 242 يوم عند التشغيل المتواصل 24/7",
+          "مقابل سعر سوق مفتوحة قدره 0.45 دولار/ساعة (عرض Vast.ai المعتاد لبطاقة RTX 4090 بحسب aliteq، 18 ديسمبر 2026): نحو 12,400 ساعة، أو نحو 517 يومًا عند التشغيل المتواصل",
+          "بطاقات أخرى بالطريقة نفسها: بطاقة RTX 3090 مستعملة (مثال 1,650 دولار) مقابل 0.50 دولار/ساعة لدى Runpod تتعادل بعد نحو 3,700 ساعة؛ وبطاقة RTX 5090 (مثال 6,999 دولار) مقابل 1.39 دولار/ساعة بعد نحو 5,300 ساعة",
           "لا تعرض صفحة أسعار Runpod أسعار Community Cloud، وتذكر وثائقها أن Community Cloud لم تعد تقبل مضيفين جددًا؛ لذلك تقارن هذه الصفحة بأسعار Pod وبعروض الأسواق المفتوحة",
           "تميل السحابة إلى التفوق في ذروات الحمل القصيرة، ومع وحدات GPU لمراكز البيانات مثل H100، وعندما لا تريد تجميد رأس المال",
           "من حيث التكلفة لكل رمز، يعطي قياس من جهة خارجية هي NoctHost لنموذج Llama 3.1 8B نحو 322 ألف رمز لكل 1 دولار على RTX 4000 Ada (0.73 دولار/ساعة) ونحو 157 ألفًا على L4 (1.16 دولار/ساعة)، وقد أُجري القياس في 15 نوفمبر 2026",
@@ -899,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**تكلفة وحدة GPU المحلية هي كهرباؤها في الساعة مضافًا إليها سعر الشراء موزعًا على ساعات استخدامك.** الكهرباء في الساعة = القدرة بالكيلوواط × سعر الكيلوواط ساعة لديك.",
           "مدخلات المثال (استبدل بها قيمك): تستهلك بطاقة RTX 4090 قدرة 450 واط (إجمالي قدرة البطاقة الرسومية بحسب NVIDIA)، وعند 0.14 دولار/kWh يكون الناتج 0.45 × 0.14 = 0.063 دولار/ساعة. وتستهلك RTX 3090 قدرة 350 واط (0.049 دولار/ساعة) وRTX 5090 قدرة 575 واط (0.0805 دولار/ساعة)، وكلاهما بحسب إجمالي قدرة البطاقة الرسومية لدى NVIDIA.",
-          "أسعار الشراء في المثال مصدرها [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، وصفحتها مؤرخة في 27 نوفمبر 2026 (قُرئت في 23 ديسمبر 2026): عروض RTX 4090 الجديدة بين 2,000 و3,000 دولار فأكثر مقابل سعر تجزئة مقترح 1,599 دولار (يستخدم المثال الحد الأدنى 2,000 دولار)، وRTX 3090 المستعملة المباعة بوسيط 1,650 دولار (225 عرضًا على eBay بين 13 و23 نوفمبر 2026)، وعروض RTX 5090 الجديدة بنحو 4,500 إلى 4,700 دولار (رقم تجزئة غير مؤرخ في تلك الصفحة، وهي تؤرخ سعر البطاقات الجديدة بنحو 4,500 دولار في أغسطس 2026؛ أما بيانات نوفمبر 2026 فتخص البطاقات المستعملة بين 5,660 و6,200 دولار) مقابل سعر تجزئة مقترح 1,999 دولار (يستخدم المثال 4,500 دولار). لم تتمكن PromptQuorum من قراءة عروض Newegg وB&H في 23 ديسمبر 2026 (رُفض الوصول)، لذا فهذه أرقام من جهات خارجية. الأسعار بالدولار الأمريكي؛ وقد تختلف الأسعار في بلدك بسبب الضرائب وقنوات البيع. تنمو ساعات التعادل بالتناسب مع السعر الذي تدفعه فعلًا.",
+          "أسعار المثال للبطاقات الجديدة هي أدنى الأسعار في الولايات المتحدة في متتبّع [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) بتاريخ 21 ديسمبر 2026: ‏RTX 4090 بسعر 4,799 دولار (سعر الإطلاق المقترح 1,599 دولار) وRTX 5090 بسعر 6,999 دولار (المقترح 1,999 دولار). أما رقم RTX 3090 المستعملة فهو وسيط مبيعات قدره 1,650 دولار (225 عرضًا على eBay بين 13 و23 نوفمبر 2026) من [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، وصفحته مؤرخة في 27 نوفمبر 2026 (قُرئت في 23 ديسمبر 2026). أدنى سعر ليس السعر المعتاد، وقد تختلف الأسعار في بلدك. تنمو ساعات التعادل بالتناسب مع السعر الذي تدفعه فعلًا.",
           "السحابة: تعرض صفحة أسعار Runpod (مؤرخة في 15 ديسمبر 2026 وقُرئت في 23 ديسمبر 2026) لكل Pod بطاقة RTX 3090 (24 GB) بسعر 0.50 دولار/ساعة، وRTX 4090 (24 GB) بسعر 0.89 دولار/ساعة، وRTX 5090 (32 GB) بسعر 1.39 دولار/ساعة. وتصف aliteq سعر RTX 4090 البالغ 0.89 دولار/ساعة بأنه سعر Secure Cloud لدى Runpod، وتذكر الأسئلة الشائعة في الصفحة أسعار عدة وحدات GPU أخرى على أنها أسعار Secure Cloud. ولا تعرض الصفحة أسعار Community Cloud، وتذكر وثائق Runpod أنها لم تعد تقبل مضيفين جددًا في Community Cloud.",
           "تعرض صفحة أسعار Lambda بطاقة A6000 (48 GB) بسعر 1.09 دولار/ساعة وبطاقة A100 (40 GB) بسعر 1.99 دولار/ساعة لكل GPU، وقد قُرئت في 23 ديسمبر 2026.",
           "قد تتغير أسعار السحابة في أي وقت، فراجع صفحة المزوّد قبل أن تقرر."
@@ -910,11 +907,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "متى تتعادل GPU المحلية مع الحوسبة السحابية؟",
         "content": [
           "**ساعات التعادل = سعر الشراء ÷ (سعر السحابة في الساعة − كهرباء الجهاز المحلي في الساعة).**",
-          "بطاقة RTX 4090 مشتراة بـ 2,000 دولار مقابل Pod بطاقة RTX 4090 لدى Runpod (0.89 دولار/ساعة): 2,000 ÷ (0.89 − 0.063) = نحو 2,400 ساعة (2,418 قبل التقريب)، أي نحو 121 أسبوعًا عند 20 ساعة أسبوعيًا.",
-          "البطاقة نفسها مقابل سعر سوق مفتوحة قدره 0.45 دولار/ساعة (عرض Vast.ai المعتاد عند الطلب لبطاقة RTX 4090 في بيانات aliteq بتاريخ 18 ديسمبر 2026؛ وaliteq موقع مراجعات بروابط إحالة تذكر صفحته أنه يكسب عمولة منها؛ يحدد المضيفون هذه الأسعار وهي تتغير، لذا راجع قوائم Vast.ai الحية): 2,000 ÷ (0.45 − 0.063) = نحو 5,200 ساعة (5,168 قبل التقريب)، أي نحو 258 أسبوعًا عند 20 ساعة أسبوعيًا.",
-          "عند التشغيل المتواصل 24/7 تصبح هذه الأرقام نحو 101 يوم (Runpod) ونحو 215 يومًا (السوق المفتوحة).",
-          "البطاقات الأخرى تستخدم المعادلة نفسها: RTX 3090 مستعملة بـ 1,650 دولار مقابل 0.50 دولار/ساعة لدى Runpod تعطي 1,650 ÷ (0.50 − 0.049) = نحو 3,700 ساعة؛ وRTX 5090 بـ 4,500 دولار مقابل 1.39 دولار/ساعة تعطي 4,500 ÷ (1.39 − 0.0805) = نحو 3,400 ساعة (الجدول أدناه).",
-          "تغيّر الكهرباء وسعر الشراء النتيجة: عند 0.30 دولار/kWh تكلّف بطاقة المثال 0.45 × 0.30 = 0.135 دولار/ساعة ويصبح تعادلها مقابل Runpod 2,000 ÷ (0.89 − 0.135) = نحو 2,650 ساعة؛ ودفع 4,000 دولار بدل 2,000 دولار يعطي 4,000 ÷ 0.827 = نحو 4,800 ساعة.",
+          "بطاقة RTX 4090 مشتراة بـ 4,799 دولار مقابل Pod بطاقة RTX 4090 لدى Runpod (0.89 دولار/ساعة): 4,799 ÷ (0.89 − 0.063) = نحو 5,800 ساعة (5,803 قبل التقريب)، أي نحو 290 أسبوعًا عند 20 ساعة أسبوعيًا.",
+          "البطاقة نفسها مقابل سعر سوق مفتوحة قدره 0.45 دولار/ساعة (عرض Vast.ai المعتاد عند الطلب لبطاقة RTX 4090 في بيانات aliteq بتاريخ 18 ديسمبر 2026؛ وaliteq موقع مراجعات بروابط إحالة تذكر صفحته أنه يكسب عمولة منها؛ يحدد المضيفون هذه الأسعار وهي تتغير، لذا راجع قوائم Vast.ai الحية): 4,799 ÷ (0.45 − 0.063) = نحو 12,400 ساعة (12,401 قبل التقريب)، أي نحو 620 أسبوعًا عند 20 ساعة أسبوعيًا.",
+          "عند التشغيل المتواصل 24/7 تصبح هذه الأرقام نحو 242 يوم (Runpod) ونحو 517 يومًا (السوق المفتوحة).",
+          "البطاقات الأخرى تستخدم المعادلة نفسها: RTX 3090 مستعملة بـ 1,650 دولار مقابل 0.50 دولار/ساعة لدى Runpod تعطي 1,650 ÷ (0.50 − 0.049) = نحو 3,700 ساعة؛ وRTX 5090 بـ 6,999 دولار مقابل 1.39 دولار/ساعة تعطي 6,999 ÷ (1.39 − 0.0805) = نحو 5,300 ساعة (الجدول أدناه).",
+          "تغيّر الكهرباء وسعر الشراء النتيجة: عند 0.30 دولار/kWh تكلّف بطاقة المثال 0.45 × 0.30 = 0.135 دولار/ساعة ويصبح تعادلها مقابل Runpod 4,799 ÷ (0.89 − 0.135) = نحو 6,400 ساعة؛ ودفع 6,000 دولار بدل 4,799 دولار يعطي 6,000 ÷ 0.827 = نحو 7,300 ساعة.",
           "تتجاهل النتيجة قيمة إعادة البيع والحاسوب الذي يستضيف البطاقة ووقتك. وتفترض كذلك أن وحدة GPU المستأجرة لها الذاكرة نفسها التي لدى البطاقة التي ستشتريها (24 GB لـ RTX 3090 وRTX 4090، و32 GB لـ RTX 5090). والتكلفة ليست العامل الوحيد: إذا كان يجب ألا تغادر مستنداتك مقرّك، فقد لا يكون استئجار GPU مسموحًا، ولا يحسم التعادل هذه المسألة."
         ],
         "columns": [
@@ -934,17 +931,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البطاقة": "RTX 4090 24 GB",
-            "السعر في المثال": "2,000 دولار (جديدة، الحد الأدنى)",
+            "السعر في المثال": "4,799 دولار (جديدة، الأدنى، 21 ديسمبر)",
             "القدرة": "450 واط",
             "سعر Pod لدى Runpod": "0.89 دولار/ساعة",
-            "ساعات التعادل": "نحو 2,400"
+            "ساعات التعادل": "نحو 5,800"
           },
           {
             "البطاقة": "RTX 5090 32 GB",
-            "السعر في المثال": "4,500 دولار (جديدة، الحد الأدنى)",
+            "السعر في المثال": "6,999 دولار (جديدة، الأدنى، 21 ديسمبر)",
             "القدرة": "575 واط",
             "سعر Pod لدى Runpod": "1.39 دولار/ساعة",
-            "ساعات التعادل": "نحو 3,400"
+            "ساعات التعادل": "نحو 5,300"
           }
         ]
       },
@@ -978,8 +975,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "one-year",
         "title": "ما التكلفة لعام كامل وعلى مدار الساعة؟",
         "content": [
-          "**عند 20 ساعة أسبوعيًا (1,040 ساعة سنويًا) تكلّف بطاقة RTX 4090 في المثال 2,066 دولار في السنة الأولى (2,000 دولار + 1,040 × 0.063 دولار)، مقابل 926 دولارًا على Pod بطاقة RTX 4090 لدى Runpod (1,040 × 0.89 دولار).**",
-          "تراكميًا تصبح البطاقة المحلية أرخص بعد نحو 2.3 سنة مقابل سعر Runpod (2,418 ÷ 1,040) وبعد نحو 5.0 سنوات مقابل سعر السوق المفتوحة 0.45 دولار/ساعة (5,168 ÷ 1,040).",
+          "**عند 20 ساعة أسبوعيًا (1,040 ساعة سنويًا) تكلّف بطاقة RTX 4090 في المثال 4,865 دولار في السنة الأولى (4,799 دولار + 1,040 × 0.063 دولار)، مقابل 926 دولارًا على Pod بطاقة RTX 4090 لدى Runpod (1,040 × 0.89 دولار).**",
+          "تراكميًا تصبح البطاقة المحلية أرخص بعد نحو 5.6 سنة مقابل سعر Runpod (5,803 ÷ 1,040) وبعد نحو 11.9 سنوات مقابل سعر السوق المفتوحة 0.45 دولار/ساعة (12,401 ÷ 1,040).",
           "**عند حمل 24/7 (8,760 ساعة سنويًا) تبلغ كهرباء بطاقة المثال نحو 552 دولارًا سنويًا، مقابل 7,796 دولارًا لدى Runpod و3,942 دولارًا عند سعر السوق المفتوحة 0.45 دولار/ساعة.**",
           "يعرض الجدول بطاقة المثال نفسها عند أربعة مستويات استخدام مقابل سعر Runpod البالغ 0.89 دولار/ساعة.",
           "لمهمة ضبط دقيق لمرة واحدة مدتها 10 ساعات، تكلّف A100 40 GB لدى Lambda (1.99 دولار/ساعة) مبلغ 19.90 دولارًا ولا تتطلب شراء."
@@ -993,27 +990,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الساعات أسبوعيًا": "5 (260 ساعة سنويًا)",
-            "محلي، السنة 1": "2,016 دولار",
+            "محلي، السنة 1": "4,815 دولار",
             "Runpod، سنويًا": "231 دولار",
-            "التعادل": "نحو 9.3 سنوات"
+            "التعادل": "نحو 22 سنوات"
           },
           {
             "الساعات أسبوعيًا": "20 (1,040 ساعة سنويًا)",
-            "محلي، السنة 1": "2,066 دولار",
+            "محلي، السنة 1": "4,865 دولار",
             "Runpod، سنويًا": "926 دولار",
-            "التعادل": "نحو 2.3 سنة"
+            "التعادل": "نحو 5.6 سنة"
           },
           {
             "الساعات أسبوعيًا": "40 (2,080 ساعة سنويًا)",
-            "محلي، السنة 1": "2,131 دولار",
+            "محلي، السنة 1": "4,930 دولار",
             "Runpod، سنويًا": "1,851 دولار",
-            "التعادل": "نحو 14 شهرًا"
+            "التعادل": "نحو 2.8 سنة"
           },
           {
             "الساعات أسبوعيًا": "168، متواصل 24/7 (8,760 ساعة)",
-            "محلي، السنة 1": "2,552 دولار",
+            "محلي، السنة 1": "5,351 دولار",
             "Runpod، سنويًا": "7,796 دولار",
-            "التعادل": "نحو 101 يوم"
+            "التعادل": "نحو 242 يوم"
           }
         ]
       },
@@ -1066,8 +1063,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "التعامل مع مدخلات المثال كحقائق: سعر الشراء والقدرة الكهربائية وسعر الكهرباء تغيّر النتيجة عدة أضعاف.",
           "تجاهل الحاسوب المضيف: تحتاج GPU إلى جهاز ومزوّد طاقة وتبريد غير داخلة في سعر البطاقة.",
           "مقارنة أحجام ذاكرة مختلفة: بطاقة T4 بذاكرة 16 GiB وبطاقة RTX 4090 بذاكرة 24 GB لا تشغّلان النماذج نفسها.",
-          "الاعتماد على سعر واحد: تعرض Runpod بطاقة RTX 4090 بسعر 0.89 دولار/ساعة بينما كان عرض Vast.ai المعتاد بحسب aliteq في 18 ديسمبر 2026 بسعر 0.45 دولار/ساعة، وهذا ينقل التعادل من نحو 2,400 إلى نحو 5,200 ساعة.",
-          "افتراض أن المحلي أرخص دائمًا: تحت نحو 2,400 إلى 5,200 ساعة تكلّف البطاقة المستأجرة أقل في هذا المثال.",
+          "الاعتماد على سعر واحد: تعرض Runpod بطاقة RTX 4090 بسعر 0.89 دولار/ساعة بينما كان عرض Vast.ai المعتاد بحسب aliteq في 18 ديسمبر 2026 بسعر 0.45 دولار/ساعة، وهذا ينقل التعادل من نحو 5,800 إلى نحو 12,400 ساعة.",
+          "افتراض أن المحلي أرخص دائمًا: تحت نحو 5,800 إلى 12,400 ساعة تكلّف البطاقة المستأجرة أقل في هذا المثال.",
           "نسيان رسوم الخمول والتخزين: Pod المتروك يعمل يُحاسَب بسعر الساعة كاملًا، وقد تستمر محاسبة Pods الموقوفة على الأحجام.",
           "مقارنة الأسعار بالساعة دون السرعة: في اختبار NoctHost الخارجي أعطى نموذج 8B نفسه نحو 322 ألف رمز لكل دولار على بطاقة ونحو 157 ألفًا على أخرى."
         ]
@@ -1216,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "Thing",
           "name": "RTX 4090 محلية (مدخلات المثال)",
-          "description": "مشتراة بسعر مثال قدره 2,000 دولار، والكهرباء نحو 0.063 دولار/ساعة؛ تتعادل بعد نحو 2,400 ساعة مقابل Pod بطاقة RTX 4090 لدى Runpod وبعد نحو 5,200 ساعة مقابل سعر سوق مفتوحة قدره 0.45 دولار/ساعة."
+          "description": "مشتراة بسعر مثال قدره 4,799 دولار، والكهرباء نحو 0.063 دولار/ساعة؛ تتعادل بعد نحو 5,800 ساعة مقابل Pod بطاقة RTX 4090 لدى Runpod وبعد نحو 12,400 ساعة مقابل سعر سوق مفتوحة قدره 0.45 دولار/ساعة."
         },
         {
           "@type": "Thing",
@@ -1237,13 +1234,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "annual",
     "specific_year": 2026,
     "title": "LLM local vs GPU na nuvem: o que sai mais barato?",
-    "heroImage": "/images/local-llm-vs-cloud-gpu-cost-overview-hero-pt.webp",
     "seoTitle": "GPU local vs na nuvem para LLM: ponto de equilíbrio 2026",
-    "intro": "**Comprar uma GPU só compensa com uso constante. Uma RTX 4090 de exemplo (US$ 2.000) se paga em cerca de 2.400 horas frente à Runpod (US$ 0,89/hora, lido em 23 de dezembro de 2026) ou 5.200 frente a US$ 0,45/hora de mercado; abaixo disso, alugar sai mais barato.**",
+    "intro": "**Comprar uma GPU só compensa com uso constante. Uma RTX 4090 de exemplo (US$ 4.799) se paga em cerca de 5.800 horas frente à Runpod (US$ 0,89/hora, lido em 23 de dezembro de 2026) ou 12.400 frente a US$ 0,45/hora de mercado; abaixo disso, alugar sai mais barato.**",
     "metaDescription": "GPU local ou na nuvem para LLM: horas de equilíbrio de RTX 3090, 4090 e 5090 frente à Runpod (lido em 23 de dezembro de 2026), mais a fórmula.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
-    "leadAnswerBlock": "**Comprar uma GPU só compensa com uso constante. Uma RTX 4090 de exemplo (US$ 2.000) se paga em cerca de 2.400 horas frente à Runpod (US$ 0,89/hora, lido em 23 de dezembro de 2026) ou 5.200 frente a US$ 0,45/hora de mercado; abaixo disso, alugar sai mais barato.**",
+    "leadAnswerBlock": "**Comprar uma GPU só compensa com uso constante. Uma RTX 4090 de exemplo (US$ 4.799) se paga em cerca de 5.800 horas frente à Runpod (US$ 0,89/hora, lido em 23 de dezembro de 2026) ou 12.400 frente a US$ 0,45/hora de mercado; abaixo disso, alugar sai mais barato.**",
     "audience": "Desenvolvedores que usam Ollama ou LM Studio e decidem entre comprar uma GPU ou alugar uma",
     "readTime": "7 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1281,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Uma RTX 4090 local comprada por US$ 2.000 (exemplo) se paga frente a uma RTX 4090 alugada em cerca de 2.400 horas a US$ 0,89/hora na Runpod (página de preços lida em 23 de dezembro de 2026) ou em cerca de 5.200 horas a US$ 0,45/hora em um marketplace; abaixo disso, alugar sai mais barato."
+            "text": "Uma RTX 4090 local comprada por US$ 4.799 (exemplo) se paga frente a uma RTX 4090 alugada em cerca de 5.800 horas a US$ 0,89/hora na Runpod (página de preços lida em 23 de dezembro de 2026) ou em cerca de 12.400 horas a US$ 0,45/hora em um marketplace; abaixo disso, alugar sai mais barato."
           },
           {
             "type": "plain-terms",
@@ -1290,10 +1286,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Fórmula do ponto de equilíbrio: preço de compra ÷ (preço da nuvem por hora − eletricidade local por hora) = horas de uso",
-          "Valores de exemplo: RTX 4090 a US$ 2.000, 450 W e US$ 0,14/kWh dão uma eletricidade de cerca de US$ 0,063/hora",
-          "Frente ao Pod RTX 4090 da Runpod (US$ 0,89/hora, página de preços lida em 23 de dezembro de 2026): equilíbrio após cerca de 2.400 horas, ou cerca de 101 dias em uso contínuo (24/7)",
-          "Frente a uma tarifa de marketplace de US$ 0,45/hora (oferta típica de RTX 4090 na Vast.ai segundo a aliteq, 18 de dezembro de 2026): cerca de 5.200 horas, ou cerca de 215 dias em uso contínuo",
-          "Outras placas, mesmo método: uma RTX 3090 usada (exemplo US$ 1.650) frente aos US$ 0,50/hora da Runpod se paga em cerca de 3.700 horas; uma RTX 5090 (exemplo US$ 4.500) frente a US$ 1,39/hora, em cerca de 3.400 horas",
+          "Valores de exemplo: RTX 4090 a US$ 4.799, 450 W e US$ 0,14/kWh dão uma eletricidade de cerca de US$ 0,063/hora",
+          "Frente ao Pod RTX 4090 da Runpod (US$ 0,89/hora, página de preços lida em 23 de dezembro de 2026): equilíbrio após cerca de 5.800 horas, ou cerca de 242 dias em uso contínuo (24/7)",
+          "Frente a uma tarifa de marketplace de US$ 0,45/hora (oferta típica de RTX 4090 na Vast.ai segundo a aliteq, 18 de dezembro de 2026): cerca de 12.400 horas, ou cerca de 517 dias em uso contínuo",
+          "Outras placas, mesmo método: uma RTX 3090 usada (exemplo US$ 1.650) frente aos US$ 0,50/hora da Runpod se paga em cerca de 3.700 horas; uma RTX 5090 (exemplo US$ 6.999) frente a US$ 1,39/hora, em cerca de 5.300 horas",
           "A página de preços da Runpod não mostra tarifas da Community Cloud e seus docs dizem que a Community Cloud não aceita mais novos hosts; por isso esta página compara com as tarifas dos Pods e com ofertas de marketplaces",
           "A nuvem costuma ganhar em picos de carga curtos, com GPUs de data center como a H100 e quando você não quer imobilizar capital",
           "Por token, uma medição de terceiros da NoctHost com o Llama 3.1 8B dá cerca de 322 mil tokens por dólar em uma RTX 4000 Ada (US$ 0,73/hora) e cerca de 157 mil em uma L4 (US$ 1,16/hora), medida em 15 de novembro de 2026",
@@ -1306,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Uma GPU local custa a eletricidade por hora mais o preço de compra diluído nas horas em que você a usa.** Eletricidade por hora = consumo em kW × seu preço por kWh.",
           "Valores de exemplo (troque pelos seus): uma RTX 4090 consome 450 W (potência gráfica total segundo a NVIDIA); a US$ 0,14/kWh isso dá 0,45 × 0,14 = US$ 0,063/hora. Uma RTX 3090 consome 350 W (US$ 0,049/hora) e uma RTX 5090 575 W (US$ 0,0805/hora), ambas segundo a potência gráfica total da NVIDIA.",
-          "Os preços de compra de exemplo vêm da [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), cuja página é datada de 27 de novembro de 2026 (lida em 23 de dezembro de 2026): RTX 4090 novas a US$ 2.000-3.000 ou mais, frente a um preço sugerido de US$ 1.599 (o exemplo usa o limite inferior de US$ 2.000), RTX 3090 usadas vendidas com mediana de US$ 1.650 (225 anúncios do eBay, 13 a 23 de novembro de 2026) e RTX 5090 novas a cerca de US$ 4.500-4.700 (um valor de varejo sem data nessa página, que situa as placas novas em cerca de US$ 4.500 em agosto de 2026; os dados de novembro de 2026 dela são de placas usadas, de US$ 5.660 a 6.200), frente a um preço sugerido de US$ 1.999 (o exemplo usa US$ 4.500). A PromptQuorum não conseguiu ler os anúncios da Newegg nem da B&H em 23 de dezembro de 2026 (acesso recusado), então são números de terceiros. Os preços no Brasil podem variar bastante devido a impostos de importação. As horas de equilíbrio crescem na proporção do preço que você de fato paga.",
+          "Os preços de exemplo das placas novas são os menores nos EUA no levantamento da [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) em 21 de dezembro de 2026: RTX 4090 US$ 4.799 (preço sugerido de lançamento US$ 1.599) e RTX 5090 US$ 6.999 (sugerido US$ 1.999). O valor da RTX 3090 usada é a mediana de vendas de US$ 1.650 (225 anúncios do eBay, 13 a 23 de novembro de 2026) da [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), página de 27 de novembro de 2026 (lida em 23 de dezembro de 2026). O menor preço não é o preço típico, e os preços no Brasil podem variar bastante. As horas de equilíbrio crescem na proporção do preço que você de fato paga.",
           "Nuvem: a página de preços da Runpod (datada de 15 de dezembro de 2026, lida em 23 de dezembro de 2026) mostra a RTX 3090 (24 GB) a US$ 0,50/hora, a RTX 4090 (24 GB) a US$ 0,89/hora e a RTX 5090 (32 GB) a US$ 1,39/hora por Pod; a aliteq chama a tarifa de US$ 0,89/hora da RTX 4090 de preço Secure Cloud da Runpod, e o FAQ da página cita várias outras GPUs como preços da Secure Cloud. A página não mostra tarifas da Community Cloud, e os docs da Runpod dizem que ela não aceita mais novos hosts da Community Cloud.",
           "A página de preços da Lambda mostra uma A6000 (48 GB) a US$ 1,09/hora e uma A100 (40 GB) a US$ 1,99/hora por GPU, lida em 23 de dezembro de 2026.",
           "Os preços da nuvem podem mudar a qualquer momento; confira a página do provedor antes de decidir."
@@ -1317,11 +1313,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quando uma GPU local se paga frente ao processamento na nuvem?",
         "content": [
           "**Horas de equilíbrio = preço de compra ÷ (preço da nuvem por hora − eletricidade local por hora).**",
-          "RTX 4090 comprada por US$ 2.000 frente ao Pod RTX 4090 da Runpod (US$ 0,89/hora): 2.000 ÷ (0,89 − 0,063) = cerca de 2.400 horas (2.418 sem arredondar), ou cerca de 121 semanas a 20 horas por semana.",
-          "A mesma placa frente a uma tarifa de marketplace de US$ 0,45/hora (oferta típica de RTX 4090 sob demanda na Vast.ai no feed da aliteq de 18 de dezembro de 2026; a aliteq é um site de análises com links de afiliado e sua página diz que ganha comissão por eles; os hosts definem esses preços e eles oscilam, então consulte as ofertas ao vivo da Vast.ai): 2.000 ÷ (0,45 − 0,063) = cerca de 5.200 horas (5.168 sem arredondar), ou cerca de 258 semanas a 20 horas por semana.",
-          "Em uso contínuo 24/7, esses números viram cerca de 101 dias (Runpod) e cerca de 215 dias (marketplace).",
-          "As outras placas usam a mesma fórmula: uma RTX 3090 usada a US$ 1.650 frente aos US$ 0,50/hora da Runpod dá 1.650 ÷ (0,50 − 0,049) = cerca de 3.700 horas; uma RTX 5090 a US$ 4.500 frente a US$ 1,39/hora dá 4.500 ÷ (1,39 − 0,0805) = cerca de 3.400 horas (tabela abaixo).",
-          "A energia e o preço de compra mudam o resultado: a US$ 0,30/kWh a placa de exemplo custa 0,45 × 0,30 = US$ 0,135/hora e o equilíbrio frente à Runpod passa a 2.000 ÷ (0,89 − 0,135) = cerca de 2.650 horas; pagar US$ 4.000 em vez de US$ 2.000 dá 4.000 ÷ 0,827 = cerca de 4.800 horas.",
+          "RTX 4090 comprada por US$ 4.799 frente ao Pod RTX 4090 da Runpod (US$ 0,89/hora): 4.799 ÷ (0,89 − 0,063) = cerca de 5.800 horas (5.803 sem arredondar), ou cerca de 290 semanas a 20 horas por semana.",
+          "A mesma placa frente a uma tarifa de marketplace de US$ 0,45/hora (oferta típica de RTX 4090 sob demanda na Vast.ai no feed da aliteq de 18 de dezembro de 2026; a aliteq é um site de análises com links de afiliado e sua página diz que ganha comissão por eles; os hosts definem esses preços e eles oscilam, então consulte as ofertas ao vivo da Vast.ai): 4.799 ÷ (0,45 − 0,063) = cerca de 12.400 horas (12.401 sem arredondar), ou cerca de 620 semanas a 20 horas por semana.",
+          "Em uso contínuo 24/7, esses números viram cerca de 242 dias (Runpod) e cerca de 517 dias (marketplace).",
+          "As outras placas usam a mesma fórmula: uma RTX 3090 usada a US$ 1.650 frente aos US$ 0,50/hora da Runpod dá 1.650 ÷ (0,50 − 0,049) = cerca de 3.700 horas; uma RTX 5090 a US$ 6.999 frente a US$ 1,39/hora dá 6.999 ÷ (1,39 − 0,0805) = cerca de 5.300 horas (tabela abaixo).",
+          "A energia e o preço de compra mudam o resultado: a US$ 0,30/kWh a placa de exemplo custa 0,45 × 0,30 = US$ 0,135/hora e o equilíbrio frente à Runpod passa a 4.799 ÷ (0,89 − 0,135) = cerca de 6.400 horas; pagar US$ 6.000 em vez de US$ 4.799 dá 6.000 ÷ 0,827 = cerca de 7.300 horas.",
           "O resultado ignora o valor de revenda, o PC que hospeda a placa e o seu tempo. Ele também supõe que a GPU alugada tem a mesma memória da placa que você compraria (24 GB nas RTX 3090 e 4090, 32 GB na RTX 5090). O custo não é o único fator: se seus documentos não podem sair das suas instalações, uma GPU alugada pode não ser permitida e o ponto de equilíbrio não decide a questão."
         ],
         "columns": [
@@ -1341,17 +1337,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Placa": "RTX 4090 24 GB",
-            "Preço de exemplo": "US$ 2.000 (nova, limite inferior)",
+            "Preço de exemplo": "US$ 4.799 (nova, mínimo, 21 dez.)",
             "Potência": "450 W",
             "Tarifa do Pod Runpod": "US$ 0,89/hora",
-            "Horas de equilíbrio": "cerca de 2.400"
+            "Horas de equilíbrio": "cerca de 5.800"
           },
           {
             "Placa": "RTX 5090 32 GB",
-            "Preço de exemplo": "US$ 4.500 (nova, limite inferior)",
+            "Preço de exemplo": "US$ 6.999 (nova, mínimo, 21 dez.)",
             "Potência": "575 W",
             "Tarifa do Pod Runpod": "US$ 1,39/hora",
-            "Horas de equilíbrio": "cerca de 3.400"
+            "Horas de equilíbrio": "cerca de 5.300"
           }
         ]
       },
@@ -1385,8 +1381,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "one-year",
         "title": "Quanto custa em 1 ano e em 24/7?",
         "content": [
-          "**A 20 horas por semana (1.040 horas por ano), a RTX 4090 de exemplo custa US$ 2.066 no primeiro ano (US$ 2.000 + 1.040 × US$ 0,063), contra US$ 926 em um Pod RTX 4090 da Runpod (1.040 × US$ 0,89).**",
-          "Acumulado, a placa local fica mais barata após cerca de 2,3 anos frente à tarifa da Runpod (2.418 ÷ 1.040) e após cerca de 5,0 anos frente à tarifa de marketplace de US$ 0,45/hora (5.168 ÷ 1.040).",
+          "**A 20 horas por semana (1.040 horas por ano), a RTX 4090 de exemplo custa US$ 4.865 no primeiro ano (US$ 4.799 + 1.040 × US$ 0,063), contra US$ 926 em um Pod RTX 4090 da Runpod (1.040 × US$ 0,89).**",
+          "Acumulado, a placa local fica mais barata após cerca de 5,6 anos frente à tarifa da Runpod (5.803 ÷ 1.040) e após cerca de 11,9 anos frente à tarifa de marketplace de US$ 0,45/hora (12.401 ÷ 1.040).",
           "**Com carga 24/7 (8.760 horas por ano), a eletricidade da placa de exemplo fica em cerca de US$ 552 por ano, contra US$ 7.796 na Runpod e US$ 3.942 à tarifa de marketplace de US$ 0,45/hora.**",
           "A tabela mostra a mesma placa de exemplo em quatro níveis de uso frente aos US$ 0,89/hora da Runpod.",
           "Para um trabalho pontual de fine-tuning de 10 horas, uma A100 de 40 GB na Lambda (US$ 1,99/hora) custa US$ 19,90 e não exige compra."
@@ -1400,27 +1396,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Horas por semana": "5 (260 horas por ano)",
-            "Local, ano 1": "US$ 2.016",
+            "Local, ano 1": "US$ 4.815",
             "Runpod, por ano": "US$ 231",
-            "Equilíbrio": "cerca de 9,3 anos"
+            "Equilíbrio": "cerca de 22 anos"
           },
           {
             "Horas por semana": "20 (1.040 horas por ano)",
-            "Local, ano 1": "US$ 2.066",
+            "Local, ano 1": "US$ 4.865",
             "Runpod, por ano": "US$ 926",
-            "Equilíbrio": "cerca de 2,3 anos"
+            "Equilíbrio": "cerca de 5,6 anos"
           },
           {
             "Horas por semana": "40 (2.080 horas por ano)",
-            "Local, ano 1": "US$ 2.131",
+            "Local, ano 1": "US$ 4.930",
             "Runpod, por ano": "US$ 1.851",
-            "Equilíbrio": "cerca de 14 meses"
+            "Equilíbrio": "cerca de 2,8 anos"
           },
           {
             "Horas por semana": "168, 24/7 (8.760 horas)",
-            "Local, ano 1": "US$ 2.552",
+            "Local, ano 1": "US$ 5.351",
             "Runpod, por ano": "US$ 7.796",
-            "Equilíbrio": "cerca de 101 dias"
+            "Equilíbrio": "cerca de 242 dias"
           }
         ]
       },
@@ -1473,8 +1469,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Tratar os valores de exemplo como fatos: preço de compra, potência e tarifa de energia mudam o resultado várias vezes.",
           "Ignorar o PC hospedeiro: uma GPU precisa de uma máquina, de uma fonte de alimentação e de refrigeração que não estão no preço da placa.",
           "Comparar tamanhos de memória diferentes: uma T4 de 16 GiB e uma RTX 4090 de 24 GB não rodam os mesmos modelos.",
-          "Usar uma tarifa só: a Runpod lista a RTX 4090 a US$ 0,89/hora, enquanto a oferta típica da Vast.ai era de US$ 0,45/hora segundo a aliteq em 18 de dezembro de 2026, o que muda o equilíbrio de cerca de 2.400 para cerca de 5.200 horas.",
-          "Supor que o local sempre sai mais barato: abaixo de cerca de 2.400 a 5.200 horas a placa alugada custa menos neste exemplo.",
+          "Usar uma tarifa só: a Runpod lista a RTX 4090 a US$ 0,89/hora, enquanto a oferta típica da Vast.ai era de US$ 0,45/hora segundo a aliteq em 18 de dezembro de 2026, o que muda o equilíbrio de cerca de 5.800 para cerca de 12.400 horas.",
+          "Supor que o local sempre sai mais barato: abaixo de cerca de 5.800 a 12.400 horas a placa alugada custa menos neste exemplo.",
           "Esquecer as cobranças de ociosidade e armazenamento: um Pod deixado em execução cobra a tarifa horária inteira, e Pods parados ainda podem cobrar volumes.",
           "Comparar preços por hora sem a velocidade: no teste de terceiros da NoctHost, o mesmo modelo de 8B deu cerca de 322 mil tokens por dólar em uma placa e cerca de 157 mil em outra."
         ]
@@ -1623,7 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "Thing",
           "name": "RTX 4090 local (valores de exemplo)",
-          "description": "Comprada por US$ 2.000 como exemplo, eletricidade de cerca de US$ 0,063/hora; se paga em cerca de 2.400 horas frente ao Pod RTX 4090 da Runpod e em cerca de 5.200 horas frente a uma tarifa de marketplace de US$ 0,45/hora."
+          "description": "Comprada por US$ 4.799 como exemplo, eletricidade de cerca de US$ 0,063/hora; se paga em cerca de 5.800 horas frente ao Pod RTX 4090 da Runpod e em cerca de 12.400 horas frente a uma tarifa de marketplace de US$ 0,45/hora."
         },
         {
           "@type": "Thing",
@@ -1644,13 +1640,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "annual",
     "specific_year": 2026,
     "title": "Lokale LLMs vs. Cloud-GPU: Was ist günstiger?",
-    "heroImage": "/images/local-llm-vs-cloud-gpu-cost-overview-hero-de.webp",
     "seoTitle": "Lokale GPU vs. Cloud-GPU für LLMs: Kosten-Break-even 2026",
-    "intro": "**Der GPU-Kauf lohnt sich nur bei dauerhafter Nutzung. Eine RTX 4090 (Beispiel: 2.000 $) rechnet sich nach rund 2.400 Stunden gegenüber Runpods RTX-4090-Pod zu 0,89 $/Stunde (gelesen am 23. Dezember 2026) bzw. nach rund 5.200 Stunden gegenüber einem Marktplatzpreis von 0,45 $/Stunde; darunter ist Mieten günstiger.**",
+    "intro": "**Der GPU-Kauf lohnt sich nur bei dauerhafter Nutzung. Eine RTX 4090 (Beispiel: 4.799 $) rechnet sich nach rund 5.800 Stunden gegenüber Runpods RTX-4090-Pod zu 0,89 $/Stunde (gelesen am 23. Dezember 2026) bzw. nach rund 12.400 Stunden gegenüber einem Marktplatzpreis von 0,45 $/Stunde; darunter ist Mieten günstiger.**",
     "metaDescription": "Lokale GPU oder Cloud-GPU für LLMs: Break-even-Stunden für RTX 3090, 4090 und 5090 gegenüber Runpod-Preisen, gelesen am 23. Dezember 2026, plus Formel.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
-    "leadAnswerBlock": "**Der GPU-Kauf lohnt sich nur bei dauerhafter Nutzung. Eine RTX 4090 (Beispiel: 2.000 $) rechnet sich nach rund 2.400 Stunden gegenüber Runpods RTX-4090-Pod zu 0,89 $/Stunde (gelesen am 23. Dezember 2026) bzw. nach rund 5.200 Stunden gegenüber einem Marktplatzpreis von 0,45 $/Stunde; darunter ist Mieten günstiger.**",
+    "leadAnswerBlock": "**Der GPU-Kauf lohnt sich nur bei dauerhafter Nutzung. Eine RTX 4090 (Beispiel: 4.799 $) rechnet sich nach rund 5.800 Stunden gegenüber Runpods RTX-4090-Pod zu 0,89 $/Stunde (gelesen am 23. Dezember 2026) bzw. nach rund 12.400 Stunden gegenüber einem Marktplatzpreis von 0,45 $/Stunde; darunter ist Mieten günstiger.**",
     "audience": "Entwickler, die Ollama oder LM Studio nutzen und entscheiden, ob sie eine GPU kaufen oder mieten",
     "readTime": "7 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -1688,7 +1683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Eine lokale RTX 4090, gekauft für beispielhafte 2.000 $, rechnet sich gegenüber einer gemieteten RTX 4090 nach rund 2.400 Stunden bei Runpods 0,89 $/Stunde (Preisseite gelesen am 23. Dezember 2026) bzw. nach rund 5.200 Stunden bei einem Marktplatzpreis von 0,45 $/Stunde; darunter ist Mieten günstiger."
+            "text": "Eine lokale RTX 4090, gekauft für beispielhafte 4.799 $, rechnet sich gegenüber einer gemieteten RTX 4090 nach rund 5.800 Stunden bei Runpods 0,89 $/Stunde (Preisseite gelesen am 23. Dezember 2026) bzw. nach rund 12.400 Stunden bei einem Marktplatzpreis von 0,45 $/Stunde; darunter ist Mieten günstiger."
           },
           {
             "type": "plain-terms",
@@ -1697,10 +1692,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Break-even-Formel: Kaufpreis ÷ (Cloud-Preis pro Stunde − lokale Stromkosten pro Stunde) = Nutzungsstunden",
-          "Beispielwerte: RTX 4090 für 2.000 $, 450 W, 0,14 $/kWh ergeben Stromkosten von rund 0,063 $/Stunde",
-          "Gegenüber Runpods RTX-4090-Pod (0,89 $/Stunde, Preisseite gelesen am 23. Dezember 2026): Break-even nach rund 2.400 Stunden bzw. rund 101 Tagen im Dauerbetrieb (24/7)",
-          "Gegenüber einem Marktplatzpreis von 0,45 $/Stunde (typisches Vast.ai-Angebot für die RTX 4090 laut aliteq, 18. Dezember 2026): rund 5.200 Stunden bzw. rund 215 Tage im Dauerbetrieb",
-          "Andere Karten, gleiche Methode: Eine gebrauchte RTX 3090 (Beispiel 1.650 $) gegenüber Runpods 0,50 $/Stunde rechnet sich nach rund 3.700 Stunden; eine RTX 5090 (Beispiel 4.500 $) gegenüber 1,39 $/Stunde nach rund 3.400 Stunden",
+          "Beispielwerte: RTX 4090 für 4.799 $, 450 W, 0,14 $/kWh ergeben Stromkosten von rund 0,063 $/Stunde",
+          "Gegenüber Runpods RTX-4090-Pod (0,89 $/Stunde, Preisseite gelesen am 23. Dezember 2026): Break-even nach rund 5.800 Stunden bzw. rund 242 Tagen im Dauerbetrieb (24/7)",
+          "Gegenüber einem Marktplatzpreis von 0,45 $/Stunde (typisches Vast.ai-Angebot für die RTX 4090 laut aliteq, 18. Dezember 2026): rund 12.400 Stunden bzw. rund 517 Tage im Dauerbetrieb",
+          "Andere Karten, gleiche Methode: Eine gebrauchte RTX 3090 (Beispiel 1.650 $) gegenüber Runpods 0,50 $/Stunde rechnet sich nach rund 3.700 Stunden; eine RTX 5090 (Beispiel 6.999 $) gegenüber 1,39 $/Stunde nach rund 5.300 Stunden",
           "Runpods Preisseite führt keine Community-Cloud-Preise auf, und laut den Docs nimmt die Community Cloud keine neuen Hosts mehr auf; diese Seite vergleicht deshalb mit Pod-Preisen und Marktplatzangeboten",
           "Die Cloud gewinnt tendenziell bei kurzen Lastspitzen, bei Rechenzentrums-GPUs wie der H100 und wenn Sie kein Kapital binden wollen",
           "Pro Token: Eine Messung des Drittanbieters NoctHost mit Llama 3.1 8B ergab rund 322.000 Token pro Dollar auf einer RTX 4000 Ada (0,73 $/Stunde) und rund 157.000 auf einer L4 (1,16 $/Stunde), gemessen am 15. November 2026",
@@ -1713,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Eine lokale GPU kostet pro Stunde Strom plus ihren Kaufpreis, verteilt auf die Stunden, die Sie sie nutzen.** Stromkosten pro Stunde = Leistungsaufnahme in kW × Ihr Preis pro kWh.",
           "Beispielwerte (durch eigene ersetzen): Eine RTX 4090 nimmt 450 W auf (NVIDIA Total Graphics Power); bei 0,14 $/kWh sind das 0,45 × 0,14 = 0,063 $/Stunde. Eine RTX 3090 nimmt 350 W auf (0,049 $/Stunde), eine RTX 5090 575 W (0,0805 $/Stunde), jeweils laut NVIDIA Total Graphics Power.",
-          "Die beispielhaften Kaufpreise stammen von [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), dessen Seite auf den 27. November 2026 datiert ist (gelesen am 23. Dezember 2026): neue RTX-4090-Angebote zu 2.000-3.000 $ und mehr bei einer UVP von 1.599 $ (das Beispiel nutzt die untere Grenze von 2.000 $), verkaufte gebrauchte RTX 3090 mit einem Median von 1.650 $ (225 eBay-Angebote, 13.-23. November 2026) und neue RTX-5090-Angebote zu rund 4.500-4.700 $ (eine undatierte Einzelhandelsangabe auf dieser Seite, die neue Karten im August 2026 bei rund 4.500 $ verortet; ihre Daten vom November 2026 betreffen gebrauchte Karten zu 5.660-6.200 $) bei einer UVP von 1.999 $ (das Beispiel nutzt 4.500 $). PromptQuorum konnte die Angebote von Newegg und B&H am 23. Dezember 2026 nicht lesen (Zugriff verweigert); es sind also Drittanbieter-Zahlen. Preise in US-Dollar; die Preise in Deutschland können abweichen. Der Break-even in Stunden wächst im Verhältnis zum tatsächlich gezahlten Preis.",
+          "Die Beispielpreise für neue Karten sind die niedrigsten US-Preise im Preistracker von [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) am 21. Dezember 2026: RTX 4090 4.799 $ (Start-UVP 1.599 $) und RTX 5090 6.999 $ (UVP 1.999 $). Der Wert für die gebrauchte RTX 3090 ist ein Verkaufsmedian von 1.650 $ (225 eBay-Angebote, 13.-23. November 2026) von [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), Seitenstand 27. November 2026 (gelesen am 23. Dezember 2026). Der niedrigste Preis ist kein typischer Preis, und in Deutschland können die Preise abweichen. Der Break-even in Stunden wächst im Verhältnis zum tatsächlich gezahlten Preis.",
           "Cloud: Runpods Preisseite (datiert auf den 15. Dezember 2026, gelesen am 23. Dezember 2026) listet die RTX 3090 (24 GB) mit 0,50 $/Stunde, die RTX 4090 (24 GB) mit 0,89 $/Stunde und die RTX 5090 (32 GB) mit 1,39 $/Stunde pro Pod; aliteq nennt den RTX-4090-Preis von 0,89 $/Stunde Runpods Secure-Cloud-Preis, und die FAQ der Seite nennt mehrere andere GPU-Preise als Secure-Cloud-Preise. Die Seite zeigt keine Community-Cloud-Preise, und laut Runpods Docs nimmt Runpod keine neuen Community-Cloud-Hosts mehr auf.",
           "Lambdas Preisseite listet eine A6000 (48 GB) mit 1,09 $/Stunde und eine A100 (40 GB) mit 1,99 $/Stunde pro GPU, gelesen am 23. Dezember 2026.",
           "Cloud-Preise können sich jederzeit ändern; prüfen Sie die Seite des Anbieters, bevor Sie entscheiden."
@@ -1724,11 +1719,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ab wann rechnet sich eine lokale GPU gegenüber Cloud-Rechenzeit?",
         "content": [
           "**Break-even-Stunden = Kaufpreis ÷ (Cloud-Preis pro Stunde − lokale Stromkosten pro Stunde).**",
-          "RTX 4090 für 2.000 $ gegenüber Runpods RTX-4090-Pod (0,89 $/Stunde): 2.000 ÷ (0,89 − 0,063) = rund 2.400 Stunden (2.418 ungerundet) bzw. rund 121 Wochen bei 20 Stunden pro Woche.",
-          "Dieselbe Karte gegenüber einem Marktplatzpreis von 0,45 $/Stunde (typisches Vast.ai-On-Demand-Angebot für die RTX 4090 im aliteq-Feed vom 18. Dezember 2026; aliteq ist eine Bewertungsseite mit Affiliate-Links, auf der laut eigener Angabe eine Provision verdient wird; die Hosts legen diese Preise fest, und sie schwanken, prüfen Sie daher die Live-Angebote von Vast.ai): 2.000 ÷ (0,45 − 0,063) = rund 5.200 Stunden (5.168 ungerundet) bzw. rund 258 Wochen bei 20 Stunden pro Woche.",
-          "Im Dauerbetrieb werden daraus rund 101 Tage (Runpod) und rund 215 Tage (Marktplatz).",
-          "Andere Karten nutzen dieselbe Formel: Eine gebrauchte RTX 3090 für 1.650 $ gegenüber Runpods 0,50 $/Stunde ergibt 1.650 ÷ (0,50 − 0,049) = rund 3.700 Stunden; eine RTX 5090 für 4.500 $ gegenüber 1,39 $/Stunde ergibt 4.500 ÷ (1,39 − 0,0805) = rund 3.400 Stunden (Tabelle unten).",
-          "Strompreis und Kaufpreis verschieben das Ergebnis: Bei 0,30 $/kWh kostet die Beispielkarte 0,45 × 0,30 = 0,135 $/Stunde, und der Runpod-Break-even liegt bei 2.000 ÷ (0,89 − 0,135) = rund 2.650 Stunden; wer 4.000 $ statt 2.000 $ zahlt, kommt auf 4.000 ÷ 0,827 = rund 4.800 Stunden.",
+          "RTX 4090 für 4.799 $ gegenüber Runpods RTX-4090-Pod (0,89 $/Stunde): 4.799 ÷ (0,89 − 0,063) = rund 5.800 Stunden (5.803 ungerundet) bzw. rund 290 Wochen bei 20 Stunden pro Woche.",
+          "Dieselbe Karte gegenüber einem Marktplatzpreis von 0,45 $/Stunde (typisches Vast.ai-On-Demand-Angebot für die RTX 4090 im aliteq-Feed vom 18. Dezember 2026; aliteq ist eine Bewertungsseite mit Affiliate-Links, auf der laut eigener Angabe eine Provision verdient wird; die Hosts legen diese Preise fest, und sie schwanken, prüfen Sie daher die Live-Angebote von Vast.ai): 4.799 ÷ (0,45 − 0,063) = rund 12.400 Stunden (12.401 ungerundet) bzw. rund 620 Wochen bei 20 Stunden pro Woche.",
+          "Im Dauerbetrieb werden daraus rund 242 Tage (Runpod) und rund 517 Tage (Marktplatz).",
+          "Andere Karten nutzen dieselbe Formel: Eine gebrauchte RTX 3090 für 1.650 $ gegenüber Runpods 0,50 $/Stunde ergibt 1.650 ÷ (0,50 − 0,049) = rund 3.700 Stunden; eine RTX 5090 für 6.999 $ gegenüber 1,39 $/Stunde ergibt 6.999 ÷ (1,39 − 0,0805) = rund 5.300 Stunden (Tabelle unten).",
+          "Strompreis und Kaufpreis verschieben das Ergebnis: Bei 0,30 $/kWh kostet die Beispielkarte 0,45 × 0,30 = 0,135 $/Stunde, und der Runpod-Break-even liegt bei 4.799 ÷ (0,89 − 0,135) = rund 6.400 Stunden; wer 6.000 $ statt 4.799 $ zahlt, kommt auf 6.000 ÷ 0,827 = rund 7.300 Stunden.",
           "Das Ergebnis ignoriert den Wiederverkaufswert, den PC für die Karte und Ihre Zeit. Es setzt außerdem voraus, dass die gemietete GPU denselben Speicher hat wie die Karte, die Sie kaufen würden (24 GB bei RTX 3090 und 4090, 32 GB bei der RTX 5090). Kosten sind nicht der einzige Faktor: Wenn Ihre Dokumente Ihre eigenen Räume nicht verlassen dürfen, ist eine gemietete GPU womöglich nicht erlaubt, und der Break-even entscheidet die Frage nicht."
         ],
         "columns": [
@@ -1748,17 +1743,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Karte": "RTX 4090 24 GB",
-            "Beispielpreis": "2.000 $ (neu, untere Grenze)",
+            "Beispielpreis": "4.799 $ (neu, Tiefstpreis 21.12.)",
             "Leistung": "450 W",
             "Runpod-Pod-Preis": "0,89 $/Stunde",
-            "Break-even-Stunden": "rund 2.400"
+            "Break-even-Stunden": "rund 5.800"
           },
           {
             "Karte": "RTX 5090 32 GB",
-            "Beispielpreis": "4.500 $ (neu, untere Grenze)",
+            "Beispielpreis": "6.999 $ (neu, Tiefstpreis 21.12.)",
             "Leistung": "575 W",
             "Runpod-Pod-Preis": "1,39 $/Stunde",
-            "Break-even-Stunden": "rund 3.400"
+            "Break-even-Stunden": "rund 5.300"
           }
         ]
       },
@@ -1792,8 +1787,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "one-year",
         "title": "Was kostet es über 1 Jahr und im 24/7-Betrieb?",
         "content": [
-          "**Bei 20 Stunden pro Woche (1.040 Stunden pro Jahr) kostet die Beispiel-RTX-4090 im ersten Jahr 2.066 $ (2.000 $ + 1.040 × 0,063 $), gegenüber 926 $ für einen Runpod-RTX-4090-Pod (1.040 × 0,89 $).**",
-          "Kumuliert wird die lokale Karte nach rund 2,3 Jahren günstiger als Runpods Preis (2.418 ÷ 1.040) und nach rund 5,0 Jahren günstiger als der Marktplatzpreis von 0,45 $/Stunde (5.168 ÷ 1.040).",
+          "**Bei 20 Stunden pro Woche (1.040 Stunden pro Jahr) kostet die Beispiel-RTX-4090 im ersten Jahr 4.865 $ (4.799 $ + 1.040 × 0,063 $), gegenüber 926 $ für einen Runpod-RTX-4090-Pod (1.040 × 0,89 $).**",
+          "Kumuliert wird die lokale Karte nach rund 5,6 Jahren günstiger als Runpods Preis (5.803 ÷ 1.040) und nach rund 11,9 Jahren günstiger als der Marktplatzpreis von 0,45 $/Stunde (12.401 ÷ 1.040).",
           "**Bei 24/7-Last (8.760 Stunden pro Jahr) betragen die Stromkosten der Beispielkarte rund 552 $ pro Jahr, gegenüber 7.796 $ bei Runpod und 3.942 $ beim Marktplatzpreis von 0,45 $/Stunde.**",
           "Die Tabelle zeigt dieselbe Beispielkarte bei vier Nutzungsstufen gegenüber Runpods 0,89 $/Stunde.",
           "Für einen einmaligen Fine-Tuning-Job von 10 Stunden kostet eine A100 40 GB bei Lambda (1,99 $/Stunde) 19,90 $ und erfordert keinen Kauf."
@@ -1807,27 +1802,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Stunden pro Woche": "5 (260 Stunden pro Jahr)",
-            "Lokal, Jahr 1": "2.016 $",
+            "Lokal, Jahr 1": "4.815 $",
             "Runpod pro Jahr": "231 $",
-            "Break-even": "rund 9,3 Jahre"
+            "Break-even": "rund 22 Jahre"
           },
           {
             "Stunden pro Woche": "20 (1.040 Stunden pro Jahr)",
-            "Lokal, Jahr 1": "2.066 $",
+            "Lokal, Jahr 1": "4.865 $",
             "Runpod pro Jahr": "926 $",
-            "Break-even": "rund 2,3 Jahre"
+            "Break-even": "rund 5,6 Jahre"
           },
           {
             "Stunden pro Woche": "40 (2.080 Stunden pro Jahr)",
-            "Lokal, Jahr 1": "2.131 $",
+            "Lokal, Jahr 1": "4.930 $",
             "Runpod pro Jahr": "1.851 $",
-            "Break-even": "rund 14 Monate"
+            "Break-even": "rund 2,8 Jahre"
           },
           {
             "Stunden pro Woche": "168, 24/7 (8.760 Stunden)",
-            "Lokal, Jahr 1": "2.552 $",
+            "Lokal, Jahr 1": "5.351 $",
             "Runpod pro Jahr": "7.796 $",
-            "Break-even": "rund 101 Tage"
+            "Break-even": "rund 242 Tage"
           }
         ]
       },
@@ -1880,8 +1875,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Beispielwerte als Fakten behandeln: Kaufpreis, Leistungsaufnahme und Strompreis verändern das Ergebnis um ein Vielfaches.",
           "Den Host-PC ignorieren: Eine GPU braucht einen Rechner, ein Netzteil und Kühlung, die nicht im Kartenpreis enthalten sind.",
           "Unterschiedliche Speichergrößen vergleichen: Eine T4 mit 16 GiB und eine RTX 4090 mit 24 GB führen nicht dieselben Modelle aus.",
-          "Nur einen Preis verwenden: Runpod listet die RTX 4090 mit 0,89 $/Stunde, während das typische Vast.ai-Angebot laut aliteq am 18. Dezember 2026 bei 0,45 $/Stunde lag; das verschiebt den Break-even von rund 2.400 auf rund 5.200 Stunden.",
-          "Annehmen, lokal sei immer günstiger: Unter rund 2.400 bis 5.200 Stunden kostet die gemietete Karte in diesem Beispiel weniger.",
+          "Nur einen Preis verwenden: Runpod listet die RTX 4090 mit 0,89 $/Stunde, während das typische Vast.ai-Angebot laut aliteq am 18. Dezember 2026 bei 0,45 $/Stunde lag; das verschiebt den Break-even von rund 5.800 auf rund 12.400 Stunden.",
+          "Annehmen, lokal sei immer günstiger: Unter rund 5.800 bis 12.400 Stunden kostet die gemietete Karte in diesem Beispiel weniger.",
           "Leerlauf- und Speicherkosten vergessen: Ein laufender Pod berechnet den vollen Stundenpreis, und gestoppte Pods können weiter für Volumes berechnet werden.",
           "Stundenpreise ohne Geschwindigkeit vergleichen: Im Drittanbieter-Test von NoctHost lieferte dasselbe 8B-Modell auf einer Karte rund 322.000 Token pro Dollar und auf einer anderen rund 157.000."
         ]
@@ -2030,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "Thing",
           "name": "Lokale RTX 4090 (Beispielwerte)",
-          "description": "Für beispielhafte 2.000 $ gekauft, Strom rund 0,063 $/Stunde; rechnet sich nach rund 2.400 Stunden gegenüber Runpods RTX-4090-Pod und nach rund 5.200 Stunden gegenüber einem Marktplatzpreis von 0,45 $/Stunde."
+          "description": "Für beispielhafte 4.799 $ gekauft, Strom rund 0,063 $/Stunde; rechnet sich nach rund 5.800 Stunden gegenüber Runpods RTX-4090-Pod und nach rund 12.400 Stunden gegenüber einem Marktplatzpreis von 0,45 $/Stunde."
         },
         {
           "@type": "Thing",
@@ -2051,13 +2046,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "annual",
     "specific_year": 2026,
     "title": "ローカルLLMとクラウドGPU：どちらが安いか",
-    "heroImage": "/images/local-llm-vs-cloud-gpu-cost-overview-hero-ja.webp",
     "seoTitle": "LLM向けローカルGPUとクラウドGPUの費用：損益分岐2026",
-    "intro": "**GPUを買う方が得になるのは、継続して使う場合だけです。例として2,000ドルのRTX 4090は、RunpodのRTX 4090 Pod（0.89ドル/時間、2026年12月23日に読み取った）に対して約2,400時間、マーケットプレイスの0.45ドル/時間に対して約5,200時間で元が取れます。それ未満ならレンタルの方が安くなります。**",
+    "intro": "**GPUを買う方が得になるのは、継続して使う場合だけです。例として4,799ドルのRTX 4090は、RunpodのRTX 4090 Pod（0.89ドル/時間、2026年12月23日に読み取った）に対して約5,800時間、マーケットプレイスの0.45ドル/時間に対して約12,400時間で元が取れます。それ未満ならレンタルの方が安くなります。**",
     "metaDescription": "ローカルGPUとクラウドGPUのLLM費用比較。RTX 3090・4090・5090の損益分岐時間を、2026年12月23日に読み取ったRunpod料金と比べ、計算式も示します。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
-    "leadAnswerBlock": "**GPUを買う方が得になるのは、継続して使う場合だけです。例として2,000ドルのRTX 4090は、RunpodのRTX 4090 Pod（0.89ドル/時間、2026年12月23日に読み取った）に対して約2,400時間、マーケットプレイスの0.45ドル/時間に対して約5,200時間で元が取れます。それ未満ならレンタルの方が安くなります。**",
+    "leadAnswerBlock": "**GPUを買う方が得になるのは、継続して使う場合だけです。例として4,799ドルのRTX 4090は、RunpodのRTX 4090 Pod（0.89ドル/時間、2026年12月23日に読み取った）に対して約5,800時間、マーケットプレイスの0.45ドル/時間に対して約12,400時間で元が取れます。それ未満ならレンタルの方が安くなります。**",
     "audience": "OllamaやLM Studioを使い、GPUを買うか借りるかを決めたい開発者",
     "readTime": "読了目安7分",
     "educationalLevel": "Intermediate",
@@ -2095,7 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "例として2,000ドルで買ったローカルのRTX 4090は、レンタルのRTX 4090に対して、Runpodの0.89ドル/時間（料金ページを2026年12月23日に読み取った）で約2,400時間、マーケットプレイスの0.45ドル/時間で約5,200時間で元が取れます。それ未満ならレンタルの方が安くなります。"
+            "text": "例として4,799ドルで買ったローカルのRTX 4090は、レンタルのRTX 4090に対して、Runpodの0.89ドル/時間（料金ページを2026年12月23日に読み取った）で約5,800時間、マーケットプレイスの0.45ドル/時間で約12,400時間で元が取れます。それ未満ならレンタルの方が安くなります。"
           },
           {
             "type": "plain-terms",
@@ -2104,10 +2098,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "損益分岐の式：購入価格 ÷（クラウドの1時間あたり料金 − ローカルの1時間あたり電気代）＝使用時間",
-          "例の前提：2,000ドルのRTX 4090、450W、0.14ドル/kWhで、電気代は1時間あたり約0.063ドル",
-          "RunpodのRTX 4090 Pod（0.89ドル/時間、料金ページを2026年12月23日に読み取った）に対して：約2,400時間、24時間365日の連続運転なら約101日で元が取れます",
-          "0.45ドル/時間のマーケットプレイス料金（aliteqによるVast.aiの一般的なRTX 4090の提示価格、2026年12月18日）に対して：約5,200時間、連続運転なら約215日",
-          "他のカードも同じ方法で：中古のRTX 3090（例1,650ドル）はRunpodの0.50ドル/時間に対して約3,700時間、RTX 5090（例4,500ドル）は1.39ドル/時間に対して約3,400時間で元が取れます",
+          "例の前提：4,799ドルのRTX 4090、450W、0.14ドル/kWhで、電気代は1時間あたり約0.063ドル",
+          "RunpodのRTX 4090 Pod（0.89ドル/時間、料金ページを2026年12月23日に読み取った）に対して：約5,800時間、24時間365日の連続運転なら約242日で元が取れます",
+          "0.45ドル/時間のマーケットプレイス料金（aliteqによるVast.aiの一般的なRTX 4090の提示価格、2026年12月18日）に対して：約12,400時間、連続運転なら約517日",
+          "他のカードも同じ方法で：中古のRTX 3090（例1,650ドル）はRunpodの0.50ドル/時間に対して約3,700時間、RTX 5090（例6,999ドル）は1.39ドル/時間に対して約5,300時間で元が取れます",
           "Runpodの料金ページにCommunity Cloudの料金はなく、ドキュメントにはCommunity Cloudが新しいホストの受け付けを終了したとあります。そのため本ページはPod料金とマーケットプレイスの提示価格と比べます",
           "クラウドが有利になりやすいのは、短期のピーク、H100のようなデータセンター向けGPU、資金を拘束したくない場合です",
           "トークン単価では、第三者のNoctHostによるLlama 3.1 8Bの測定で、RTX 4000 Ada（0.73ドル/時間）が1ドルあたり約32.2万トークン、L4（1.16ドル/時間）が約15.7万トークンでした（2026年11月15日測定）",
@@ -2120,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**ローカルGPUの費用は、1時間あたりの電気代に、購入価格を使用時間で割った分を足したものです。** 1時間あたりの電気代＝消費電力（kW）×1kWhあたりの単価。",
           "例の入力値（ご自身の値に置き換えてください）：RTX 4090の消費電力は450W（NVIDIAのTotal Graphics Power）で、0.14ドル/kWhなら0.45 × 0.14＝0.063ドル/時間です。RTX 3090は350W（0.049ドル/時間）、RTX 5090は575W（0.0805ドル/時間）で、いずれもNVIDIAのTotal Graphics Powerです。",
-          "例の購入価格は[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)のものです。同ページの日付は2026年11月27日で、2026年12月23日に読み取りました。新品のRTX 4090は2,000〜3,000ドル以上（メーカー希望価格は1,599ドル。例では下限の2,000ドルを使用）、売却済みの中古RTX 3090は中央値1,650ドル（eBayの225件、2026年11月13〜23日）、新品のRTX 5090は約4,500〜4,700ドル（同ページで日付のない小売価格の記述で、同ページは新品を2026年8月に約4,500ドルとしています。2026年11月のデータは中古カードの5,660〜6,200ドルです。メーカー希望価格は1,999ドル。例では4,500ドルを使用）です。PromptQuorumは2026年12月23日にNewegg・B&Hの掲載を読み取れなかった（アクセス拒否）ため、これらは第三者の数値です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。損益分岐の時間は、実際に支払う価格に比例して増えます。",
+          "Les prix d’exemple des cartes neuves sont les plus bas aux États-Unis dans le suivi de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) au 21 décembre 2026 : RTX 4090 4 799 $ (prix conseillé au lancement 1 599 $) et RTX 5090 6 999 $ (prix conseillé 1 999 $). Le chiffre de la RTX 3090 d’occasion est une médiane de ventes de 1 650 $ (225 annonces eBay, 13-23 novembre 2026) tirée d’[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), page datée du 27 novembre 2026 (lue le 23 décembre 2026). Le prix le plus bas n’est pas un prix habituel et les prix en France peuvent varier. Les heures de rentabilité augmentent proportionnellement au prix réellement payé.",
           "日本の価格の例：価格.comの検索結果（2026年12月23日に読み取った）では、RTX 4090搭載カードの1ページ目に載った最も安い例の一つは¥704,409（GIGABYTE GV-N4090AERO OC-24GD、Amazon.co.jp掲載）で、1ページ目の多くは¥954,980〜¥1,198,800でした。価格は販売店と時期で変わります。支払う価格が上がれば、損益分岐の時間も同じ割合で増えます。",
           "クラウド：Runpodの料金ページ（日付は2026年12月15日、2026年12月23日に読み取った）では、Podあたり、RTX 3090（24GB）が0.50ドル/時間、RTX 4090（24GB）が0.89ドル/時間、RTX 5090（32GB）が1.39ドル/時間です。aliteqはRTX 4090の0.89ドル/時間をRunpodのSecure Cloud価格と呼んでおり、同ページのFAQも他のいくつかのGPUの価格をSecure Cloud価格として示しています。ページにCommunity Cloudの料金はなく、Runpodのドキュメントには、Community Cloudの新規ホストの受け付けを終了したとあります。",
           "Lambdaの料金ページでは、GPUあたり、A6000（48GB）が1.09ドル/時間、A100（40GB）が1.99ドル/時間です（2026年12月23日に読み取った）。",
@@ -2132,11 +2126,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ローカルGPUはクラウドの計算に対していつ元が取れるか",
         "content": [
           "**損益分岐時間＝購入価格 ÷（クラウドの1時間あたり料金 − ローカルの1時間あたり電気代）。**",
-          "2,000ドルで買ったRTX 4090とRunpodのRTX 4090 Pod（0.89ドル/時間）の比較：2,000 ÷（0.89 − 0.063）＝約2,400時間（端数処理前は2,418時間）、週20時間なら約121週です。",
-          "同じカードと0.45ドル/時間のマーケットプレイス料金（aliteqの2026年12月18日のフィードにあるVast.aiの一般的なオンデマンドRTX 4090の提示価格。aliteqは紹介リンク経由で手数料を得るとページに記載しているアフィリエイト型のレビューサイトです。ホストが価格を決めており、変動するため、Vast.aiの最新の掲載も確認してください）の比較：2,000 ÷（0.45 − 0.063）＝約5,200時間（端数処理前は5,168時間）、週20時間なら約258週です。",
-          "連続運転では、これが約101日（Runpod）と約215日（マーケットプレイス）になります。",
-          "他のカードも同じ式です。1,650ドルの中古RTX 3090とRunpodの0.50ドル/時間なら1,650 ÷（0.50 − 0.049）＝約3,700時間、4,500ドルのRTX 5090と1.39ドル/時間なら4,500 ÷（1.39 − 0.0805）＝約3,400時間です（下の表）。",
-          "電気料金と購入価格で結果は動きます。0.30ドル/kWhなら例のカードは0.45 × 0.30＝0.135ドル/時間で、Runpodとの損益分岐は2,000 ÷（0.89 − 0.135）＝約2,650時間になります。2,000ドルではなく4,000ドルを払うと4,000 ÷ 0.827＝約4,800時間です。",
+          "4,799ドルで買ったRTX 4090とRunpodのRTX 4090 Pod（0.89ドル/時間）の比較：4,799 ÷（0.89 − 0.063）＝約5,800時間（端数処理前は5,803時間）、週20時間なら約290週です。",
+          "同じカードと0.45ドル/時間のマーケットプレイス料金（aliteqの2026年12月18日のフィードにあるVast.aiの一般的なオンデマンドRTX 4090の提示価格。aliteqは紹介リンク経由で手数料を得るとページに記載しているアフィリエイト型のレビューサイトです。ホストが価格を決めており、変動するため、Vast.aiの最新の掲載も確認してください）の比較：4,799 ÷（0.45 − 0.063）＝約12,400時間（端数処理前は12,401時間）、週20時間なら約620週です。",
+          "連続運転では、これが約242日（Runpod）と約517日（マーケットプレイス）になります。",
+          "他のカードも同じ式です。1,650ドルの中古RTX 3090とRunpodの0.50ドル/時間なら1,650 ÷（0.50 − 0.049）＝約3,700時間、6,999ドルのRTX 5090と1.39ドル/時間なら6,999 ÷（1.39 − 0.0805）＝約5,300時間です（下の表）。",
+          "電気料金と購入価格で結果は動きます。0.30ドル/kWhなら例のカードは0.45 × 0.30＝0.135ドル/時間で、Runpodとの損益分岐は4,799 ÷（0.89 − 0.135）＝約6,400時間になります。4,799ドルではなく6,000ドルを払うと6,000 ÷ 0.827＝約7,300時間です。",
           "この結果には、再販価値、カードを載せるPC、ご自身の手間は含まれていません。また、借りるGPUが、買うカードと同じメモリ（RTX 3090・4090は24GB、RTX 5090は32GB）であることを前提にしています。費用だけが判断材料ではありません。書類を自社の外に出せない場合は、レンタルのGPUが認められないことがあり、損益分岐だけでは決まりません。"
         ],
         "columns": [
@@ -2156,17 +2150,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "カード": "RTX 4090 24GB",
-            "例の価格": "2,000ドル（新品の下限）",
+            "例の価格": "4,799ドル（新品の最安、12/21）",
             "消費電力": "450W",
             "RunpodのPod料金": "0.89ドル/時間",
-            "損益分岐時間": "約2,400"
+            "損益分岐時間": "約5,800"
           },
           {
             "カード": "RTX 5090 32GB",
-            "例の価格": "4,500ドル（新品の下限）",
+            "例の価格": "6,999ドル（新品の最安、12/21）",
             "消費電力": "575W",
             "RunpodのPod料金": "1.39ドル/時間",
-            "損益分岐時間": "約3,400"
+            "損益分岐時間": "約5,300"
           }
         ]
       },
@@ -2200,8 +2194,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "one-year",
         "title": "1年間と24時間365日の費用はいくらか",
         "content": [
-          "**週20時間（年1,040時間）の場合、例のRTX 4090は1年目に2,066ドル（2,000ドル + 1,040 × 0.063ドル）で、RunpodのRTX 4090 Podでは926ドル（1,040 × 0.89ドル）です。**",
-          "累計では、ローカルのカードはRunpodの料金に対して約2.3年後（2,418 ÷ 1,040）、0.45ドル/時間のマーケットプレイス料金に対して約5.0年後（5,168 ÷ 1,040）に安くなります。",
+          "**週20時間（年1,040時間）の場合、例のRTX 4090は1年目に4,865ドル（4,799ドル + 1,040 × 0.063ドル）で、RunpodのRTX 4090 Podでは926ドル（1,040 × 0.89ドル）です。**",
+          "累計では、ローカルのカードはRunpodの料金に対して約5.6年後（5,803 ÷ 1,040）、0.45ドル/時間のマーケットプレイス料金に対して約11.9年後（12,401 ÷ 1,040）に安くなります。",
           "**24時間365日の負荷（年8,760時間）では、例のカードの電気代は年約552ドルで、Runpodでは7,796ドル、0.45ドル/時間のマーケットプレイス料金では3,942ドルです。**",
           "表は、同じ例のカードを4つの使用量で、Runpodの0.89ドル/時間と比べたものです。",
           "1回限りの10時間のファインチューニングなら、LambdaのA100 40GB（1.99ドル/時間）で19.90ドルで済み、購入は不要です。"
@@ -2215,27 +2209,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "週あたりの時間": "5（年260時間）",
-            "ローカル1年目": "2,016ドル",
+            "ローカル1年目": "4,815ドル",
             "Runpod年間": "231ドル",
-            "損益分岐": "約9.3年"
+            "損益分岐": "約22年"
           },
           {
             "週あたりの時間": "20（年1,040時間）",
-            "ローカル1年目": "2,066ドル",
+            "ローカル1年目": "4,865ドル",
             "Runpod年間": "926ドル",
-            "損益分岐": "約2.3年"
+            "損益分岐": "約5.6年"
           },
           {
             "週あたりの時間": "40（年2,080時間）",
-            "ローカル1年目": "2,131ドル",
+            "ローカル1年目": "4,930ドル",
             "Runpod年間": "1,851ドル",
-            "損益分岐": "約14か月"
+            "損益分岐": "約2.8年"
           },
           {
             "週あたりの時間": "168、常時（年8,760時間）",
-            "ローカル1年目": "2,552ドル",
+            "ローカル1年目": "5,351ドル",
             "Runpod年間": "7,796ドル",
-            "損益分岐": "約101日"
+            "損益分岐": "約242日"
           }
         ]
       },
@@ -2288,8 +2282,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "例の入力値を事実として扱う：購入価格、消費電力、電気料金で結果は何倍にも変わります。",
           "ホストPCを無視する：GPUには、カード価格に含まれない本体、電源、冷却が必要です。",
           "メモリサイズの違うものを比べる：16GiBのT4と24GBのRTX 4090は、同じモデルを動かせません。",
-          "料金を1つしか見ない：RunpodのRTX 4090は0.89ドル/時間ですが、aliteqによる2026年12月18日のVast.aiの一般的な提示価格は0.45ドル/時間で、損益分岐は約2,400時間から約5,200時間に動きます。",
-          "ローカルが常に安いと考える：この例では、約2,400〜5,200時間未満なら借りる方が安くなります。",
+          "料金を1つしか見ない：RunpodのRTX 4090は0.89ドル/時間ですが、aliteqによる2026年12月18日のVast.aiの一般的な提示価格は0.45ドル/時間で、損益分岐は約5,800時間から約12,400時間に動きます。",
+          "ローカルが常に安いと考える：この例では、約5,800〜12,400時間未満なら借りる方が安くなります。",
           "待機時間とストレージの課金を忘れる：Podを動かしたままにすると時間料金の全額がかかり、停止したPodもボリュームの課金が続くことがあります。",
           "速度を見ずに時間料金だけを比べる：第三者のNoctHostのテストでは、同じ8Bモデルで、1ドルあたり約32.2万トークンのカードと約15.7万トークンのカードがありました。"
         ]
@@ -2439,7 +2433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "Thing",
           "name": "ローカルRTX 4090（例の入力値）",
-          "description": "例として2,000ドルで購入、電気代は約0.063ドル/時間。RunpodのRTX 4090 Podに対して約2,400時間、0.45ドル/時間のマーケットプレイス料金に対して約5,200時間で元が取れます。"
+          "description": "例として4,799ドルで購入、電気代は約0.063ドル/時間。RunpodのRTX 4090 Podに対して約5,800時間、0.45ドル/時間のマーケットプレイス料金に対して約12,400時間で元が取れます。"
         },
         {
           "@type": "Thing",
@@ -2460,13 +2454,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "annual",
     "specific_year": 2026,
     "title": "LLM local vs GPU cloud : qu'est-ce qui coûte le moins ?",
-    "heroImage": "/images/local-llm-vs-cloud-gpu-cost-overview-hero-fr.webp",
     "seoTitle": "GPU local vs cloud pour LLM : seuil de rentabilité 2026",
-    "intro": "**Acheter un GPU ne vaut qu'en usage régulier. Une RTX 4090 d'exemple (2 000 $) est rentabilisée après environ 2 400 heures face à Runpod (0,89 $/heure, lu le 23 décembre 2026) ou 5 200 face à 0,45 $/heure de marché ; en deçà, louer coûte moins.**",
+    "intro": "**Acheter un GPU ne vaut qu'en usage régulier. Une RTX 4090 d'exemple (4 799 $) est rentabilisée après environ 5 800 heures face à Runpod (0,89 $/heure, lu le 23 décembre 2026) ou 12 400 face à 0,45 $/heure de marché ; en deçà, louer coûte moins.**",
     "metaDescription": "GPU local ou cloud pour LLM : heures de rentabilité d'une RTX 3090, 4090 et 5090 face aux tarifs Runpod lus le 23 décembre 2026, et la formule à refaire.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
-    "leadAnswerBlock": "**Acheter un GPU ne vaut qu'en usage régulier. Une RTX 4090 d'exemple (2 000 $) est rentabilisée après environ 2 400 heures face à Runpod (0,89 $/heure, lu le 23 décembre 2026) ou 5 200 face à 0,45 $/heure de marché ; en deçà, louer coûte moins.**",
+    "leadAnswerBlock": "**Acheter un GPU ne vaut qu'en usage régulier. Une RTX 4090 d'exemple (4 799 $) est rentabilisée après environ 5 800 heures face à Runpod (0,89 $/heure, lu le 23 décembre 2026) ou 12 400 face à 0,45 $/heure de marché ; en deçà, louer coûte moins.**",
     "audience": "Développeurs qui utilisent Ollama ou LM Studio et hésitent entre acheter un GPU et en louer un",
     "readTime": "7 min de lecture",
     "educationalLevel": "Intermediate",
@@ -2504,7 +2497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Une RTX 4090 locale achetée 2 000 $ (exemple) est rentabilisée face à une RTX 4090 louée après environ 2 400 heures à 0,89 $/heure chez Runpod (page de prix lue le 23 décembre 2026) ou environ 5 200 heures à 0,45 $/heure sur une place de marché ; en deçà, louer coûte moins."
+            "text": "Une RTX 4090 locale achetée 4 799 $ (exemple) est rentabilisée face à une RTX 4090 louée après environ 5 800 heures à 0,89 $/heure chez Runpod (page de prix lue le 23 décembre 2026) ou environ 12 400 heures à 0,45 $/heure sur une place de marché ; en deçà, louer coûte moins."
           },
           {
             "type": "plain-terms",
@@ -2513,10 +2506,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Formule du seuil de rentabilité : prix d'achat ÷ (prix cloud par heure − électricité locale par heure) = heures d'usage",
-          "Valeurs d'exemple : RTX 4090 à 2 000 $, 450 W, 0,14 $/kWh donnent environ 0,063 $/heure d'électricité",
-          "Face au Pod RTX 4090 de Runpod (0,89 $/heure, page de prix lue le 23 décembre 2026) : rentabilisée après environ 2 400 heures, soit environ 101 jours en continu (24/7)",
-          "Face à un tarif de place de marché de 0,45 $/heure (offre typique de RTX 4090 sur Vast.ai selon aliteq, 18 décembre 2026) : environ 5 200 heures, soit environ 215 jours en continu",
-          "Autres cartes, même méthode : une RTX 3090 d'occasion (exemple 1 650 $) face aux 0,50 $/heure de Runpod est rentabilisée après environ 3 700 heures ; une RTX 5090 (exemple 4 500 $) face à 1,39 $/heure après environ 3 400 heures",
+          "Valeurs d'exemple : RTX 4090 à 4 799 $, 450 W, 0,14 $/kWh donnent environ 0,063 $/heure d'électricité",
+          "Face au Pod RTX 4090 de Runpod (0,89 $/heure, page de prix lue le 23 décembre 2026) : rentabilisée après environ 5 800 heures, soit environ 242 jours en continu (24/7)",
+          "Face à un tarif de place de marché de 0,45 $/heure (offre typique de RTX 4090 sur Vast.ai selon aliteq, 18 décembre 2026) : environ 12 400 heures, soit environ 517 jours en continu",
+          "Autres cartes, même méthode : une RTX 3090 d'occasion (exemple 1 650 $) face aux 0,50 $/heure de Runpod est rentabilisée après environ 3 700 heures ; une RTX 5090 (exemple 6 999 $) face à 1,39 $/heure après environ 5 300 heures",
           "La page de prix de Runpod n'indique aucun tarif Community Cloud et ses docs disent que Community Cloud n'accepte plus de nouveaux hôtes ; cette page compare donc avec les tarifs des Pods et les offres des places de marché",
           "Le cloud l'emporte plutôt pour les pointes de charge brèves, pour les GPU de centre de données comme le H100 et quand vous ne voulez pas immobiliser de capital",
           "Par token, une mesure de NoctHost (tiers) avec Llama 3.1 8B donne environ 322 000 tokens par dollar sur une RTX 4000 Ada (0,73 $/heure) et environ 157 000 sur une L4 (1,16 $/heure), mesurée le 15 novembre 2026",
@@ -2529,7 +2522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Un GPU local coûte son électricité par heure plus son prix d'achat réparti sur les heures d'usage.** Électricité par heure = puissance en kW × votre prix du kWh.",
           "Valeurs d'exemple (à remplacer par les vôtres) : une RTX 4090 consomme 450 W (puissance graphique totale selon NVIDIA) ; à 0,14 $/kWh, cela donne 0,45 × 0,14 = 0,063 $/heure. Une RTX 3090 consomme 350 W (0,049 $/heure) et une RTX 5090 575 W (0,0805 $/heure), toutes deux selon la puissance graphique totale de NVIDIA.",
-          "Les prix d'achat d'exemple viennent d'[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), dont la page est datée du 27 novembre 2026 (lue le 23 décembre 2026) : RTX 4090 neuves à 2 000-3 000 $ et plus pour un prix conseillé de 1 599 $ (l'exemple prend la borne basse de 2 000 $), RTX 3090 d'occasion vendues avec une médiane de 1 650 $ (225 annonces eBay, 13-23 novembre 2026) et RTX 5090 neuves à environ 4 500-4 700 $ (chiffre de détail non daté sur cette page, qui situe les cartes neuves à environ 4 500 $ en août 2026 ; ses données de novembre 2026 portent sur des cartes d'occasion à 5 660-6 200 $) pour un prix conseillé de 1 999 $ (l'exemple prend 4 500 $). PromptQuorum n'a pas pu lire les annonces de Newegg ni de B&H le 23 décembre 2026 (accès refusé) : ce sont donc des chiffres de tiers. Prix en dollars US ; les prix en France peuvent varier. Les heures de rentabilité augmentent proportionnellement au prix réellement payé.",
+          "新品カードの例の価格は、[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)の価格トラッカーにおける2026年12月21日時点の米国最安価格です。RTX 4090は4,799ドル（発売時のメーカー希望価格1,599ドル）、RTX 5090は6,999ドル（同1,999ドル）。中古RTX 3090の1,650ドルは、[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)の売却済み中央値（eBayの225件、2026年11月13〜23日、ページの日付は2026年11月27日、2026年12月23日に読み取り）です。最安価格は一般的な価格ではなく、日本での価格は異なる場合があります。損益分岐の時間は、実際に支払う価格に比例して増えます。",
           "Cloud : la page de prix de Runpod (datée du 15 décembre 2026, lue le 23 décembre 2026) indique la RTX 3090 (24 Go) à 0,50 $/heure, la RTX 4090 (24 Go) à 0,89 $/heure et la RTX 5090 (32 Go) à 1,39 $/heure par Pod ; aliteq appelle le tarif de 0,89 $/heure de la RTX 4090 le prix Secure Cloud de Runpod, et la FAQ de la page cite plusieurs autres GPU comme des prix Secure Cloud. La page ne montre aucun tarif Community Cloud, et les docs de Runpod disent que Runpod n'accepte plus de nouveaux hôtes Community Cloud.",
           "La page de prix de Lambda indique un A6000 (48 Go) à 1,09 $/heure et un A100 (40 Go) à 1,99 $/heure par GPU, lue le 23 décembre 2026.",
           "Les prix du cloud peuvent changer à tout moment : consultez la page du fournisseur avant de décider."
@@ -2540,11 +2533,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quand un GPU local est-il rentabilisé face au calcul cloud ?",
         "content": [
           "**Heures de rentabilité = prix d'achat ÷ (prix cloud par heure − électricité locale par heure).**",
-          "RTX 4090 achetée 2 000 $ face au Pod RTX 4090 de Runpod (0,89 $/heure) : 2 000 ÷ (0,89 − 0,063) = environ 2 400 heures (2 418 sans arrondi), soit environ 121 semaines à 20 heures par semaine.",
-          "La même carte face à un tarif de place de marché de 0,45 $/heure (offre typique de RTX 4090 à la demande sur Vast.ai dans le flux d'aliteq du 18 décembre 2026 ; aliteq est un site d'avis à liens d'affiliation, dont la page indique qu'il perçoit une commission ; les hôtes fixent ces prix et ils varient, vérifiez donc les offres en direct de Vast.ai) : 2 000 ÷ (0,45 − 0,063) = environ 5 200 heures (5 168 sans arrondi), soit environ 258 semaines à 20 heures par semaine.",
-          "En continu 24/7, ces chiffres deviennent environ 101 jours (Runpod) et environ 215 jours (place de marché).",
-          "Les autres cartes suivent la même formule : une RTX 3090 d'occasion à 1 650 $ face aux 0,50 $/heure de Runpod donne 1 650 ÷ (0,50 − 0,049) = environ 3 700 heures ; une RTX 5090 à 4 500 $ face à 1,39 $/heure donne 4 500 ÷ (1,39 − 0,0805) = environ 3 400 heures (tableau ci-dessous).",
-          "Le prix de l'électricité et le prix d'achat déplacent le résultat : à 0,30 $/kWh, la carte d'exemple coûte 0,45 × 0,30 = 0,135 $/heure et le seuil face à Runpod devient 2 000 ÷ (0,89 − 0,135) = environ 2 650 heures ; payer 4 000 $ au lieu de 2 000 $ donne 4 000 ÷ 0,827 = environ 4 800 heures.",
+          "RTX 4090 achetée 4 799 $ face au Pod RTX 4090 de Runpod (0,89 $/heure) : 4 799 ÷ (0,89 − 0,063) = environ 5 800 heures (5 803 sans arrondi), soit environ 290 semaines à 20 heures par semaine.",
+          "La même carte face à un tarif de place de marché de 0,45 $/heure (offre typique de RTX 4090 à la demande sur Vast.ai dans le flux d'aliteq du 18 décembre 2026 ; aliteq est un site d'avis à liens d'affiliation, dont la page indique qu'il perçoit une commission ; les hôtes fixent ces prix et ils varient, vérifiez donc les offres en direct de Vast.ai) : 4 799 ÷ (0,45 − 0,063) = environ 12 400 heures (12 401 sans arrondi), soit environ 620 semaines à 20 heures par semaine.",
+          "En continu 24/7, ces chiffres deviennent environ 242 jours (Runpod) et environ 517 jours (place de marché).",
+          "Les autres cartes suivent la même formule : une RTX 3090 d'occasion à 1 650 $ face aux 0,50 $/heure de Runpod donne 1 650 ÷ (0,50 − 0,049) = environ 3 700 heures ; une RTX 5090 à 6 999 $ face à 1,39 $/heure donne 6 999 ÷ (1,39 − 0,0805) = environ 5 300 heures (tableau ci-dessous).",
+          "Le prix de l'électricité et le prix d'achat déplacent le résultat : à 0,30 $/kWh, la carte d'exemple coûte 0,45 × 0,30 = 0,135 $/heure et le seuil face à Runpod devient 4 799 ÷ (0,89 − 0,135) = environ 6 400 heures ; payer 6 000 $ au lieu de 4 799 $ donne 6 000 ÷ 0,827 = environ 7 300 heures.",
           "Le résultat ignore la valeur de revente, le PC qui héberge la carte et votre temps. Il suppose aussi que le GPU loué a la même mémoire que la carte que vous achèteriez (24 Go pour les RTX 3090 et 4090, 32 Go pour la RTX 5090). Le coût n'est pas le seul critère : si vos documents ne doivent pas quitter vos locaux, un GPU loué peut ne pas être autorisé et le seuil de rentabilité ne tranche pas la question."
         ],
         "columns": [
@@ -2564,17 +2557,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Carte": "RTX 4090 24 Go",
-            "Prix d'exemple": "2 000 $ (neuve, borne basse)",
+            "Prix d'exemple": "4 799 $ (neuve, minimum, 21 déc.)",
             "Puissance": "450 W",
             "Tarif Pod Runpod": "0,89 $/heure",
-            "Heures de rentabilité": "environ 2 400"
+            "Heures de rentabilité": "environ 5 800"
           },
           {
             "Carte": "RTX 5090 32 Go",
-            "Prix d'exemple": "4 500 $ (neuve, borne basse)",
+            "Prix d'exemple": "6 999 $ (neuve, minimum, 21 déc.)",
             "Puissance": "575 W",
             "Tarif Pod Runpod": "1,39 $/heure",
-            "Heures de rentabilité": "environ 3 400"
+            "Heures de rentabilité": "environ 5 300"
           }
         ]
       },
@@ -2608,8 +2601,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "one-year",
         "title": "Combien cela coûte-t-il sur 1 an et en 24/7 ?",
         "content": [
-          "**À 20 heures par semaine (1 040 heures par an), la RTX 4090 d'exemple coûte 2 066 $ la première année (2 000 $ + 1 040 × 0,063 $), contre 926 $ pour un Pod RTX 4090 chez Runpod (1 040 × 0,89 $).**",
-          "Cumulée, la carte locale devient moins chère après environ 2,3 ans face au tarif de Runpod (2 418 ÷ 1 040) et après environ 5,0 ans face au tarif de place de marché de 0,45 $/heure (5 168 ÷ 1 040).",
+          "**À 20 heures par semaine (1 040 heures par an), la RTX 4090 d'exemple coûte 4 865 $ la première année (4 799 $ + 1 040 × 0,063 $), contre 926 $ pour un Pod RTX 4090 chez Runpod (1 040 × 0,89 $).**",
+          "Cumulée, la carte locale devient moins chère après environ 5,6 ans face au tarif de Runpod (5 803 ÷ 1 040) et après environ 11,9 ans face au tarif de place de marché de 0,45 $/heure (12 401 ÷ 1 040).",
           "**En charge 24/7 (8 760 heures par an), l'électricité de la carte d'exemple est d'environ 552 $ par an, contre 7 796 $ chez Runpod et 3 942 $ au tarif de place de marché de 0,45 $/heure.**",
           "Le tableau montre la même carte d'exemple à quatre niveaux d'usage face aux 0,89 $/heure de Runpod.",
           "Pour un fine-tuning ponctuel de 10 heures, un A100 40 Go chez Lambda (1,99 $/heure) coûte 19,90 $ et ne demande aucun achat."
@@ -2623,27 +2616,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Heures par semaine": "5 (260 heures par an)",
-            "Local, année 1": "2 016 $",
+            "Local, année 1": "4 815 $",
             "Runpod, par an": "231 $",
-            "Rentabilité": "environ 9,3 ans"
+            "Rentabilité": "environ 22 ans"
           },
           {
             "Heures par semaine": "20 (1 040 heures par an)",
-            "Local, année 1": "2 066 $",
+            "Local, année 1": "4 865 $",
             "Runpod, par an": "926 $",
-            "Rentabilité": "environ 2,3 ans"
+            "Rentabilité": "environ 5,6 ans"
           },
           {
             "Heures par semaine": "40 (2 080 heures par an)",
-            "Local, année 1": "2 131 $",
+            "Local, année 1": "4 930 $",
             "Runpod, par an": "1 851 $",
-            "Rentabilité": "environ 14 mois"
+            "Rentabilité": "environ 2,8 ans"
           },
           {
             "Heures par semaine": "168, 24/7 (8 760 heures)",
-            "Local, année 1": "2 552 $",
+            "Local, année 1": "5 351 $",
             "Runpod, par an": "7 796 $",
-            "Rentabilité": "environ 101 jours"
+            "Rentabilité": "environ 242 jours"
           }
         ]
       },
@@ -2696,8 +2689,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Traiter les valeurs d'exemple comme des faits : prix d'achat, puissance et tarif de l'électricité changent le résultat de plusieurs fois.",
           "Ignorer le PC hôte : un GPU a besoin d'une machine, d'une alimentation et d'un refroidissement qui ne sont pas dans le prix de la carte.",
           "Comparer des tailles de mémoire différentes : un T4 de 16 GiB et une RTX 4090 de 24 Go n'exécutent pas les mêmes modèles.",
-          "N'utiliser qu'un seul tarif : Runpod indique la RTX 4090 à 0,89 $/heure alors que l'offre typique sur Vast.ai était à 0,45 $/heure selon aliteq le 18 décembre 2026, ce qui déplace le seuil d'environ 2 400 à environ 5 200 heures.",
-          "Supposer que le local est toujours moins cher : en dessous d'environ 2 400 à 5 200 heures, la carte louée coûte moins dans cet exemple.",
+          "N'utiliser qu'un seul tarif : Runpod indique la RTX 4090 à 0,89 $/heure alors que l'offre typique sur Vast.ai était à 0,45 $/heure selon aliteq le 18 décembre 2026, ce qui déplace le seuil d'environ 5 800 à environ 12 400 heures.",
+          "Supposer que le local est toujours moins cher : en dessous d'environ 5 800 à 12 400 heures, la carte louée coûte moins dans cet exemple.",
           "Oublier l'inactivité et le stockage : un Pod laissé en marche facture le plein tarif horaire, et les Pods arrêtés peuvent encore facturer les volumes.",
           "Comparer des prix horaires sans la vitesse : dans le test tiers de NoctHost, le même modèle 8B a donné environ 322 000 tokens par dollar sur une carte et environ 157 000 sur une autre."
         ]
@@ -2846,7 +2839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "Thing",
           "name": "RTX 4090 locale (valeurs d'exemple)",
-          "description": "Achetée 2 000 $ à titre d'exemple, électricité d'environ 0,063 $/heure ; rentabilisée après environ 2 400 heures face au Pod RTX 4090 de Runpod et environ 5 200 heures face à un tarif de place de marché de 0,45 $/heure."
+          "description": "Achetée 4 799 $ à titre d'exemple, électricité d'environ 0,063 $/heure ; rentabilisée après environ 5 800 heures face au Pod RTX 4090 de Runpod et environ 12 400 heures face à un tarif de place de marché de 0,45 $/heure."
         },
         {
           "@type": "Thing",
@@ -2867,13 +2860,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "annual",
     "specific_year": 2026,
     "title": "本地LLM与云GPU：哪个更便宜？",
-    "heroImage": "/images/local-llm-vs-cloud-gpu-cost-overview-hero-zh.webp",
     "seoTitle": "LLM本地GPU与云GPU成本：盈亏平衡2026",
-    "intro": "**只有长期稳定使用，买GPU才比租GPU划算。以示例价2,000美元的RTX 4090计算，对比Runpod的RTX 4090 Pod（0.89美元/小时，读取于2026年12月23日）约2,400小时回本，对比0.45美元/小时的市场平台价格约5,200小时回本；低于这个用量，租用更便宜。**",
+    "intro": "**只有长期稳定使用，买GPU才比租GPU划算。以示例价4,799美元的RTX 4090计算，对比Runpod的RTX 4090 Pod（0.89美元/小时，读取于2026年12月23日）约5,800小时回本，对比0.45美元/小时的市场平台价格约12,400小时回本；低于这个用量，租用更便宜。**",
     "metaDescription": "本地GPU与云GPU运行LLM的成本对比：RTX 3090、4090、5090对比Runpod价格（读取于2026年12月23日）的回本小时数，并附计算公式。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
-    "leadAnswerBlock": "**只有长期稳定使用，买GPU才比租GPU划算。以示例价2,000美元的RTX 4090计算，对比Runpod的RTX 4090 Pod（0.89美元/小时，读取于2026年12月23日）约2,400小时回本，对比0.45美元/小时的市场平台价格约5,200小时回本；低于这个用量，租用更便宜。**",
+    "leadAnswerBlock": "**只有长期稳定使用，买GPU才比租GPU划算。以示例价4,799美元的RTX 4090计算，对比Runpod的RTX 4090 Pod（0.89美元/小时，读取于2026年12月23日）约5,800小时回本，对比0.45美元/小时的市场平台价格约12,400小时回本；低于这个用量，租用更便宜。**",
     "audience": "使用Ollama或LM Studio、正在决定买GPU还是租GPU的开发者",
     "readTime": "阅读约7分钟",
     "educationalLevel": "Intermediate",
@@ -2911,7 +2903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "以示例价2,000美元购买的本地RTX 4090，对比租用的RTX 4090，按Runpod的0.89美元/小时（价格页读取于2026年12月23日）约2,400小时回本，按市场平台的0.45美元/小时约5,200小时回本；低于这个用量，租用更便宜。"
+            "text": "以示例价4,799美元购买的本地RTX 4090，对比租用的RTX 4090，按Runpod的0.89美元/小时（价格页读取于2026年12月23日）约5,800小时回本，按市场平台的0.45美元/小时约12,400小时回本；低于这个用量，租用更便宜。"
           },
           {
             "type": "plain-terms",
@@ -2920,10 +2912,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "回本公式：购买价格 ÷（云端每小时价格 − 本地每小时电费）＝使用小时数",
-          "示例输入：2,000美元的RTX 4090、450 W、0.14美元/千瓦时，电费约为0.063美元/小时",
-          "对比Runpod的RTX 4090 Pod（0.89美元/小时，价格页读取于2026年12月23日）：约2,400小时回本，全天候运行约101天",
-          "对比0.45美元/小时的市场平台价格（aliteq给出的Vast.ai典型RTX 4090报价，2026年12月18日）：约5,200小时，全天候运行约215天",
-          "其他显卡用同样的方法：二手RTX 3090（示例1,650美元）对比Runpod的0.50美元/小时，约3,700小时回本；RTX 5090（示例4,500美元）对比1.39美元/小时，约3,400小时回本",
+          "示例输入：4,799美元的RTX 4090、450 W、0.14美元/千瓦时，电费约为0.063美元/小时",
+          "对比Runpod的RTX 4090 Pod（0.89美元/小时，价格页读取于2026年12月23日）：约5,800小时回本，全天候运行约242天",
+          "对比0.45美元/小时的市场平台价格（aliteq给出的Vast.ai典型RTX 4090报价，2026年12月18日）：约12,400小时，全天候运行约517天",
+          "其他显卡用同样的方法：二手RTX 3090（示例1,650美元）对比Runpod的0.50美元/小时，约3,700小时回本；RTX 5090（示例6,999美元）对比1.39美元/小时，约5,300小时回本",
           "Runpod的价格页没有列出Community Cloud价格，其文档称Community Cloud不再接受新的主机；因此本页对比的是Pod价格和市场平台报价",
           "云端往往更适合短期高峰、H100这类数据中心GPU，以及不想占用资金的情况",
           "按Token计算，第三方NoctHost对Llama 3.1 8B的测量显示：RTX 4000 Ada（0.73美元/小时）每1美元约32.2万个Token，L4（1.16美元/小时）约15.7万个，测量于2026年11月15日",
@@ -2936,7 +2928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**本地GPU的成本是每小时电费，加上把购买价格摊到你的使用小时数上的部分。** 每小时电费＝功耗（千瓦）× 每千瓦时电价。",
           "示例输入（请替换为你自己的数值）：RTX 4090功耗450 W（NVIDIA总显卡功耗），按0.14美元/千瓦时是0.45 × 0.14＝0.063美元/小时。RTX 3090为350 W（0.049美元/小时），RTX 5090为575 W（0.0805美元/小时），均为NVIDIA总显卡功耗。",
-          "示例购买价格来自[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，该页面日期为2026年11月27日（读取于2026年12月23日）：新RTX 4090报价为2,000-3,000美元以上（建议零售价1,599美元，示例取下限2,000美元），已成交的二手RTX 3090中位价1,650美元（225条eBay成交记录，2026年11月13-23日），新RTX 5090报价约4,500-4,700美元（该页面中未标注日期的零售数字，页面称新卡在2026年8月约为4,500美元，其2026年11月的数据针对二手卡，为5,660-6,200美元；建议零售价1,999美元，示例取4,500美元）。PromptQuorum在2026年12月23日无法读取Newegg和B&H的商品页（访问被拒绝），因此这些是第三方数据。价格以美元计；你所在地区的价格可能因税费和销售渠道而不同。回本小时数与你实际支付的价格成正比。",
+          "新卡示例价格取自[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)显卡价格追踪中2026年12月21日的美国最低价：RTX 4090为4,799美元（发布时建议零售价1,599美元），RTX 5090为6,999美元（建议零售价1,999美元）。二手RTX 3090的1,650美元是[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)给出的成交中位价（225条eBay记录，2026年11月13-23日；页面日期2026年11月27日，读取于2026年12月23日）。最低价不等于常见价格，你所在地区的价格可能不同。回本小时数与你实际支付的价格成正比。",
           "云端：Runpod的价格页（日期为2026年12月15日，读取于2026年12月23日）列出每个Pod的价格：RTX 3090（24 GB）0.50美元/小时，RTX 4090（24 GB）0.89美元/小时，RTX 5090（32 GB）1.39美元/小时。aliteq称0.89美元/小时的RTX 4090价格为Runpod的Secure Cloud价格，该页面的FAQ也将其他几款GPU的价格列为Secure Cloud价格。该页面没有显示Community Cloud价格，Runpod文档称其不再接受新的Community Cloud主机。",
           "Lambda的价格页列出每个GPU：A6000（48 GB）1.09美元/小时，A100（40 GB）1.99美元/小时，读取于2026年12月23日。",
           "云端价格随时可能变动，决定前请查看服务商页面。"
@@ -2947,11 +2939,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "本地GPU何时相对云算力回本",
         "content": [
           "**回本小时数＝购买价格 ÷（云端每小时价格 − 本地每小时电费）。**",
-          "以2,000美元购买的RTX 4090对比Runpod的RTX 4090 Pod（0.89美元/小时）：2,000 ÷（0.89 − 0.063）＝约2,400小时（未取整为2,418小时），每周20小时约121周。",
-          "同一张卡对比0.45美元/小时的市场平台价格（aliteq在2026年12月18日的数据中给出的Vast.ai典型按需RTX 4090报价；aliteq是带推荐链接的评测网站，其页面称会因此获得佣金；价格由主机方设定且会波动，请查看Vast.ai的实时报价）：2,000 ÷（0.45 − 0.063）＝约5,200小时（未取整为5,168小时），每周20小时约258周。",
-          "全天候运行时，上述数字变为约101天（Runpod）和约215天（市场平台）。",
-          "其他显卡使用同样的公式：1,650美元的二手RTX 3090对比Runpod的0.50美元/小时，1,650 ÷（0.50 − 0.049）＝约3,700小时；4,500美元的RTX 5090对比1.39美元/小时，4,500 ÷（1.39 − 0.0805）＝约3,400小时（见下表）。",
-          "电价和购买价格会改变结果：按0.30美元/千瓦时，示例显卡为0.45 × 0.30＝0.135美元/小时，对比Runpod的回本变为2,000 ÷（0.89 − 0.135）＝约2,650小时；若支付4,000美元而不是2,000美元，则为4,000 ÷ 0.827＝约4,800小时。",
+          "以4,799美元购买的RTX 4090对比Runpod的RTX 4090 Pod（0.89美元/小时）：4,799 ÷（0.89 − 0.063）＝约5,800小时（未取整为5,803小时），每周20小时约290周。",
+          "同一张卡对比0.45美元/小时的市场平台价格（aliteq在2026年12月18日的数据中给出的Vast.ai典型按需RTX 4090报价；aliteq是带推荐链接的评测网站，其页面称会因此获得佣金；价格由主机方设定且会波动，请查看Vast.ai的实时报价）：4,799 ÷（0.45 − 0.063）＝约12,400小时（未取整为12,401小时），每周20小时约620周。",
+          "全天候运行时，上述数字变为约242天（Runpod）和约517天（市场平台）。",
+          "其他显卡使用同样的公式：1,650美元的二手RTX 3090对比Runpod的0.50美元/小时，1,650 ÷（0.50 − 0.049）＝约3,700小时；6,999美元的RTX 5090对比1.39美元/小时，6,999 ÷（1.39 − 0.0805）＝约5,300小时（见下表）。",
+          "电价和购买价格会改变结果：按0.30美元/千瓦时，示例显卡为0.45 × 0.30＝0.135美元/小时，对比Runpod的回本变为4,799 ÷（0.89 − 0.135）＝约6,400小时；若支付6,000美元而不是4,799美元，则为6,000 ÷ 0.827＝约7,300小时。",
           "该结果不含转售价值、安装显卡的主机和你的时间，并假设租用的GPU与你要买的显卡显存相同（RTX 3090和4090为24 GB，RTX 5090为32 GB）。成本不是唯一因素：如果你的文档不能离开自己的场所，租用GPU可能不被允许，回本时间也就无法决定这个问题。"
         ],
         "columns": [
@@ -2971,17 +2963,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "显卡": "RTX 4090 24 GB",
-            "示例价格": "2,000美元（新品，下限）",
+            "示例价格": "4,799美元（全新最低，12/21）",
             "功耗": "450 W",
             "Runpod Pod价格": "0.89美元/小时",
-            "回本小时数": "约2,400"
+            "回本小时数": "约5,800"
           },
           {
             "显卡": "RTX 5090 32 GB",
-            "示例价格": "4,500美元（新品，下限）",
+            "示例价格": "6,999美元（全新最低，12/21）",
             "功耗": "575 W",
             "Runpod Pod价格": "1.39美元/小时",
-            "回本小时数": "约3,400"
+            "回本小时数": "约5,300"
           }
         ]
       },
@@ -3015,8 +3007,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "one-year",
         "title": "1年与全天候运行成本是多少",
         "content": [
-          "**每周20小时（每年1,040小时）时，示例RTX 4090第一年花费2,066美元（2,000美元 + 1,040 × 0.063美元），而Runpod的RTX 4090 Pod为926美元（1,040 × 0.89美元）。**",
-          "累计来看，本地显卡对比Runpod价格约2.3年后更便宜（2,418 ÷ 1,040），对比0.45美元/小时的市场平台价格约5.0年后更便宜（5,168 ÷ 1,040）。",
+          "**每周20小时（每年1,040小时）时，示例RTX 4090第一年花费4,865美元（4,799美元 + 1,040 × 0.063美元），而Runpod的RTX 4090 Pod为926美元（1,040 × 0.89美元）。**",
+          "累计来看，本地显卡对比Runpod价格约5.6年后更便宜（5,803 ÷ 1,040），对比0.45美元/小时的市场平台价格约11.9年后更便宜（12,401 ÷ 1,040）。",
           "**全天候负载（每年8,760小时）下，示例显卡的电费约为每年552美元，而Runpod为7,796美元，0.45美元/小时的市场平台价格为3,942美元。**",
           "下表展示同一张示例显卡在四种使用强度下，对比Runpod的0.89美元/小时。",
           "一次性10小时的微调任务，在Lambda用A100 40 GB（1.99美元/小时）只需19.90美元，无需购买硬件。"
@@ -3030,27 +3022,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "每周小时数": "5（每年260小时）",
-            "本地，第1年": "2,016美元",
+            "本地，第1年": "4,815美元",
             "Runpod，每年": "231美元",
-            "回本": "约9.3年"
+            "回本": "约22年"
           },
           {
             "每周小时数": "20（每年1,040小时）",
-            "本地，第1年": "2,066美元",
+            "本地，第1年": "4,865美元",
             "Runpod，每年": "926美元",
-            "回本": "约2.3年"
+            "回本": "约5.6年"
           },
           {
             "每周小时数": "40（每年2,080小时）",
-            "本地，第1年": "2,131美元",
+            "本地，第1年": "4,930美元",
             "Runpod，每年": "1,851美元",
-            "回本": "约14个月"
+            "回本": "约2.8年"
           },
           {
             "每周小时数": "168，全天候（8,760小时）",
-            "本地，第1年": "2,552美元",
+            "本地，第1年": "5,351美元",
             "Runpod，每年": "7,796美元",
-            "回本": "约101天"
+            "回本": "约242天"
           }
         ]
       },
@@ -3103,8 +3095,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "把示例输入当成事实：购买价格、功耗和电价会让结果相差数倍。",
           "忽略主机：GPU需要主机、电源和散热，这些都不在显卡价格里。",
           "比较不同显存大小：16 GiB的T4和24 GB的RTX 4090运行不了同样的模型。",
-          "只用一个价格：Runpod列出RTX 4090为0.89美元/小时，而aliteq给出的2026年12月18日Vast.ai典型报价为0.45美元/小时，回本时间由约2,400小时变为约5,200小时。",
-          "认为本地总是更便宜：在这个示例中，低于约2,400到5,200小时，租用的显卡更便宜。",
+          "只用一个价格：Runpod列出RTX 4090为0.89美元/小时，而aliteq给出的2026年12月18日Vast.ai典型报价为0.45美元/小时，回本时间由约5,800小时变为约12,400小时。",
+          "认为本地总是更便宜：在这个示例中，低于约5,800到12,400小时，租用的显卡更便宜。",
           "忘记闲置和存储费用：一直运行的Pod按完整小时价格计费，已停止的Pod仍可能为卷收费。",
           "只比较小时价格而不看速度：在第三方NoctHost的测试中，同一个8B模型在一张卡上每美元约32.2万个Token，在另一张卡上约15.7万个。"
         ]
@@ -3253,7 +3245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "Thing",
           "name": "本地RTX 4090（示例输入）",
-          "description": "示例购买价2,000美元，电费约0.063美元/小时；对比Runpod的RTX 4090 Pod约2,400小时回本，对比0.45美元/小时的市场平台价格约5,200小时回本。"
+          "description": "示例购买价4,799美元，电费约0.063美元/小时；对比Runpod的RTX 4090 Pod约5,800小时回本，对比0.45美元/小时的市场平台价格约12,400小时回本。"
         },
         {
           "@type": "Thing",
@@ -3274,13 +3266,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "freshness_tier": "annual",
     "specific_year": 2026,
     "title": "로컬 LLM vs 클라우드 GPU: 무엇이 더 저렴한가",
-    "heroImage": "/images/local-llm-vs-cloud-gpu-cost-overview-hero-ko.webp",
     "seoTitle": "LLM용 로컬 GPU vs 클라우드 GPU 비용: 손익분기 2026",
-    "intro": "**GPU를 사는 편이 유리한 것은 꾸준히 쓸 때뿐입니다. 예시 가격 2,000달러의 RTX 4090은 Runpod의 RTX 4090 Pod(0.89달러/시간, 2026년 12월 23일에 읽음) 대비 약 2,400시간, 0.45달러/시간의 마켓플레이스 요금 대비 약 5,200시간이면 본전입니다. 그 아래로 쓰면 대여가 더 쌉니다.**",
+    "intro": "**GPU를 사는 편이 유리한 것은 꾸준히 쓸 때뿐입니다. 예시 가격 4,799달러의 RTX 4090은 Runpod의 RTX 4090 Pod(0.89달러/시간, 2026년 12월 23일에 읽음) 대비 약 5,800시간, 0.45달러/시간의 마켓플레이스 요금 대비 약 12,400시간이면 본전입니다. 그 아래로 쓰면 대여가 더 쌉니다.**",
     "metaDescription": "로컬 GPU와 클라우드 GPU의 LLM 비용 비교: RTX 3090·4090·5090의 손익분기 시간을 2026년 12월 23일에 읽은 Runpod 요금과 비교하고 계산식을 보여 줍니다.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
-    "leadAnswerBlock": "**GPU를 사는 편이 유리한 것은 꾸준히 쓸 때뿐입니다. 예시 가격 2,000달러의 RTX 4090은 Runpod의 RTX 4090 Pod(0.89달러/시간, 2026년 12월 23일에 읽음) 대비 약 2,400시간, 0.45달러/시간의 마켓플레이스 요금 대비 약 5,200시간이면 본전입니다. 그 아래로 쓰면 대여가 더 쌉니다.**",
+    "leadAnswerBlock": "**GPU를 사는 편이 유리한 것은 꾸준히 쓸 때뿐입니다. 예시 가격 4,799달러의 RTX 4090은 Runpod의 RTX 4090 Pod(0.89달러/시간, 2026년 12월 23일에 읽음) 대비 약 5,800시간, 0.45달러/시간의 마켓플레이스 요금 대비 약 12,400시간이면 본전입니다. 그 아래로 쓰면 대여가 더 쌉니다.**",
     "audience": "Ollama나 LM Studio를 쓰며 GPU를 살지 빌릴지 정하려는 개발자",
     "readTime": "읽는 시간 7분",
     "educationalLevel": "Intermediate",
@@ -3318,7 +3309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "예시 가격 2,000달러에 산 로컬 RTX 4090은 대여한 RTX 4090 대비 Runpod의 0.89달러/시간(요금 페이지를 2026년 12월 23일에 읽음)에서 약 2,400시간, 마켓플레이스의 0.45달러/시간에서 약 5,200시간이면 본전입니다. 그 아래로 쓰면 대여가 더 쌉니다."
+            "text": "예시 가격 4,799달러에 산 로컬 RTX 4090은 대여한 RTX 4090 대비 Runpod의 0.89달러/시간(요금 페이지를 2026년 12월 23일에 읽음)에서 약 5,800시간, 마켓플레이스의 0.45달러/시간에서 약 12,400시간이면 본전입니다. 그 아래로 쓰면 대여가 더 쌉니다."
           },
           {
             "type": "plain-terms",
@@ -3327,10 +3318,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "손익분기 공식: 구매 가격 ÷ (클라우드 시간당 요금 − 로컬 시간당 전기료) = 사용 시간",
-          "예시 입력값: 2,000달러짜리 RTX 4090, 450 W, 0.14달러/kWh이면 전기료는 시간당 약 0.063달러",
-          "Runpod의 RTX 4090 Pod(0.89달러/시간, 요금 페이지를 2026년 12월 23일에 읽음) 대비: 약 2,400시간, 24시간 상시 가동 시 약 101일이면 본전",
-          "0.45달러/시간의 마켓플레이스 요금(aliteq가 제시한 Vast.ai의 일반적인 RTX 4090 제시가, 2026년 12월 18일) 대비: 약 5,200시간, 상시 가동 시 약 215일",
-          "다른 카드도 같은 방법: 중고 RTX 3090(예시 1,650달러)은 Runpod의 0.50달러/시간 대비 약 3,700시간, RTX 5090(예시 4,500달러)은 1.39달러/시간 대비 약 3,400시간이면 본전",
+          "예시 입력값: 4,799달러짜리 RTX 4090, 450 W, 0.14달러/kWh이면 전기료는 시간당 약 0.063달러",
+          "Runpod의 RTX 4090 Pod(0.89달러/시간, 요금 페이지를 2026년 12월 23일에 읽음) 대비: 약 5,800시간, 24시간 상시 가동 시 약 242일이면 본전",
+          "0.45달러/시간의 마켓플레이스 요금(aliteq가 제시한 Vast.ai의 일반적인 RTX 4090 제시가, 2026년 12월 18일) 대비: 약 12,400시간, 상시 가동 시 약 517일",
+          "다른 카드도 같은 방법: 중고 RTX 3090(예시 1,650달러)은 Runpod의 0.50달러/시간 대비 약 3,700시간, RTX 5090(예시 6,999달러)은 1.39달러/시간 대비 약 5,300시간이면 본전",
           "Runpod 요금 페이지에는 Community Cloud 요금이 없고 문서에는 Community Cloud가 새 호스트를 더 받지 않는다고 나와 있습니다. 그래서 이 페이지는 Pod 요금과 마켓플레이스 제시가와 비교합니다",
           "클라우드가 유리한 경우가 많은 때는 일시적인 사용 급증, H100 같은 데이터센터용 GPU, 자본을 묶어 두고 싶지 않을 때입니다",
           "토큰당 비용으로는, 제3자 NoctHost의 Llama 3.1 8B 측정에서 RTX 4000 Ada(0.73달러/시간)가 1달러당 약 32.2만 토큰, L4(1.16달러/시간)가 약 15.7만 토큰이었습니다(2026년 11월 15일 측정)",
@@ -3343,7 +3334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**로컬 GPU의 비용은 시간당 전기료에, 구매 가격을 사용 시간으로 나눈 몫을 더한 것입니다.** 시간당 전기료 = 소비 전력(kW) × kWh당 단가.",
           "예시 입력값(본인의 값으로 바꿔 넣으십시오): RTX 4090의 소비 전력은 450 W(NVIDIA Total Graphics Power)이며, 0.14달러/kWh이면 0.45 × 0.14 = 0.063달러/시간입니다. RTX 3090은 350 W(0.049달러/시간), RTX 5090은 575 W(0.0805달러/시간)이며, 모두 NVIDIA Total Graphics Power 기준입니다.",
-          "예시 구매 가격은 [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)의 것입니다. 이 페이지의 날짜는 2026년 11월 27일이고 2026년 12월 23일에 읽었습니다. 신품 RTX 4090은 2,000~3,000달러 이상(권장 소비자가 1,599달러, 예시는 하한인 2,000달러 사용), 판매 완료된 중고 RTX 3090은 중앙값 1,650달러(eBay 225건, 2026년 11월 13~23일), 신품 RTX 5090은 약 4,500~4,700달러(해당 페이지에서 날짜가 없는 소매가 수치이며, 같은 페이지는 신품을 2026년 8월 약 4,500달러로 적고 2026년 11월 데이터는 중고 카드 5,660~6,200달러입니다. 권장 소비자가 1,999달러, 예시는 4,500달러 사용)입니다. PromptQuorum은 2026년 12월 23일에 Newegg와 B&H의 목록을 읽지 못했으므로(접근 거부) 이 값들은 제3자 수치입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. 손익분기 시간은 실제로 지불하는 가격에 비례해 늘어납니다.",
+          "신품 카드의 예시 가격은 [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)의 가격 추적에서 2026년 12월 21일 기준 미국 최저가입니다. RTX 4090은 4,799달러(출시 권장 소비자가 1,599달러), RTX 5090은 6,999달러(권장 소비자가 1,999달러)입니다. 중고 RTX 3090의 1,650달러는 [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)의 판매 완료 중앙값(eBay 225건, 2026년 11월 13~23일, 페이지 날짜 2026년 11월 27일, 2026년 12월 23일에 읽음)입니다. 최저가는 일반적인 가격이 아니며 한국에서의 가격은 다를 수 있습니다. 손익분기 시간은 실제로 지불하는 가격에 비례해 늘어납니다.",
           "한국 가격 예시: 다나와 검색 결과(2026년 12월 23일에 읽음)에서 RTX 4090 신품의 최저가는 MSI Gaming GeForce RTX 4090 24GB로 ₩5,143,000(G마켓, 배송비 ₩10,000 별도)이었습니다. 지불하는 가격이 올라가면 손익분기 시간도 같은 비율로 늘어납니다.",
           "클라우드: Runpod 요금 페이지(날짜는 2026년 12월 15일, 2026년 12월 23일에 읽음)에는 Pod당 RTX 3090(24 GB) 0.50달러/시간, RTX 4090(24 GB) 0.89달러/시간, RTX 5090(32 GB) 1.39달러/시간이 나와 있습니다. aliteq는 RTX 4090의 0.89달러/시간을 Runpod의 Secure Cloud 가격이라고 부르며, 같은 페이지의 FAQ도 다른 여러 GPU 가격을 Secure Cloud 가격으로 제시합니다. 페이지에 Community Cloud 요금은 없고, Runpod 문서에는 Community Cloud의 새 호스트를 더 받지 않는다고 나와 있습니다.",
           "Lambda 요금 페이지에는 GPU당 A6000(48 GB) 1.09달러/시간, A100(40 GB) 1.99달러/시간이 나와 있습니다(2026년 12월 23일에 읽음).",
@@ -3355,11 +3346,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "로컬 GPU는 클라우드 연산 대비 언제 본전인가",
         "content": [
           "**손익분기 시간 = 구매 가격 ÷ (클라우드 시간당 요금 − 로컬 시간당 전기료).**",
-          "2,000달러에 산 RTX 4090과 Runpod의 RTX 4090 Pod(0.89달러/시간) 비교: 2,000 ÷ (0.89 − 0.063) = 약 2,400시간(반올림 전 2,418시간), 주 20시간이면 약 121주입니다.",
-          "같은 카드와 0.45달러/시간의 마켓플레이스 요금(aliteq의 2026년 12월 18일 피드에 나온 Vast.ai의 일반적인 온디맨드 RTX 4090 제시가이며, aliteq는 추천 링크로 수수료를 받는다고 페이지에 밝힌 제휴형 리뷰 사이트이며, 호스트가 가격을 정하고 수시로 변동하므로 Vast.ai의 실시간 목록도 확인하세요) 비교: 2,000 ÷ (0.45 − 0.063) = 약 5,200시간(반올림 전 5,168시간), 주 20시간이면 약 258주입니다.",
-          "상시 가동하면 이 수치는 약 101일(Runpod)과 약 215일(마켓플레이스)이 됩니다.",
-          "다른 카드도 같은 공식을 씁니다. 1,650달러의 중고 RTX 3090과 Runpod의 0.50달러/시간이면 1,650 ÷ (0.50 − 0.049) = 약 3,700시간, 4,500달러의 RTX 5090과 1.39달러/시간이면 4,500 ÷ (1.39 − 0.0805) = 약 3,400시간입니다(아래 표).",
-          "전기 요금과 구매 가격에 따라 결과가 움직입니다. 0.30달러/kWh이면 예시 카드는 0.45 × 0.30 = 0.135달러/시간이고, Runpod 대비 손익분기는 2,000 ÷ (0.89 − 0.135) = 약 2,650시간이 됩니다. 2,000달러 대신 4,000달러를 내면 4,000 ÷ 0.827 = 약 4,800시간입니다.",
+          "4,799달러에 산 RTX 4090과 Runpod의 RTX 4090 Pod(0.89달러/시간) 비교: 4,799 ÷ (0.89 − 0.063) = 약 5,800시간(반올림 전 5,803시간), 주 20시간이면 약 290주입니다.",
+          "같은 카드와 0.45달러/시간의 마켓플레이스 요금(aliteq의 2026년 12월 18일 피드에 나온 Vast.ai의 일반적인 온디맨드 RTX 4090 제시가이며, aliteq는 추천 링크로 수수료를 받는다고 페이지에 밝힌 제휴형 리뷰 사이트이며, 호스트가 가격을 정하고 수시로 변동하므로 Vast.ai의 실시간 목록도 확인하세요) 비교: 4,799 ÷ (0.45 − 0.063) = 약 12,400시간(반올림 전 12,401시간), 주 20시간이면 약 620주입니다.",
+          "상시 가동하면 이 수치는 약 242일(Runpod)과 약 517일(마켓플레이스)이 됩니다.",
+          "다른 카드도 같은 공식을 씁니다. 1,650달러의 중고 RTX 3090과 Runpod의 0.50달러/시간이면 1,650 ÷ (0.50 − 0.049) = 약 3,700시간, 6,999달러의 RTX 5090과 1.39달러/시간이면 6,999 ÷ (1.39 − 0.0805) = 약 5,300시간입니다(아래 표).",
+          "전기 요금과 구매 가격에 따라 결과가 움직입니다. 0.30달러/kWh이면 예시 카드는 0.45 × 0.30 = 0.135달러/시간이고, Runpod 대비 손익분기는 4,799 ÷ (0.89 − 0.135) = 약 6,400시간이 됩니다. 4,799달러 대신 6,000달러를 내면 6,000 ÷ 0.827 = 약 7,300시간입니다.",
           "이 결과에는 중고 판매 가치, 카드를 꽂을 PC, 본인의 시간이 포함되지 않습니다. 또 빌리는 GPU의 메모리가 사려는 카드와 같다고 가정합니다(RTX 3090과 4090은 24 GB, RTX 5090은 32 GB). 비용만이 기준은 아닙니다. 문서를 자기 사업장 밖으로 내보낼 수 없다면 대여 GPU가 허용되지 않을 수 있으며, 손익분기만으로는 결정할 수 없습니다."
         ],
         "columns": [
@@ -3379,17 +3370,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "카드": "RTX 4090 24 GB",
-            "예시 가격": "2,000달러(신품 하한)",
+            "예시 가격": "4,799달러(신품 최저, 12/21)",
             "소비 전력": "450 W",
             "Runpod Pod 요금": "0.89달러/시간",
-            "손익분기 시간": "약 2,400"
+            "손익분기 시간": "약 5,800"
           },
           {
             "카드": "RTX 5090 32 GB",
-            "예시 가격": "4,500달러(신품 하한)",
+            "예시 가격": "6,999달러(신품 최저, 12/21)",
             "소비 전력": "575 W",
             "Runpod Pod 요금": "1.39달러/시간",
-            "손익분기 시간": "약 3,400"
+            "손익분기 시간": "약 5,300"
           }
         ]
       },
@@ -3423,8 +3414,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "one-year",
         "title": "1년 및 24시간 365일 비용은 얼마인가",
         "content": [
-          "**주 20시간(연 1,040시간)이면 예시 RTX 4090은 첫해에 2,066달러(2,000달러 + 1,040 × 0.063달러)가 들고, Runpod의 RTX 4090 Pod는 926달러(1,040 × 0.89달러)입니다.**",
-          "누적으로는 로컬 카드가 Runpod 요금 대비 약 2.3년 뒤(2,418 ÷ 1,040), 0.45달러/시간의 마켓플레이스 요금 대비 약 5.0년 뒤(5,168 ÷ 1,040)에 더 싸집니다.",
+          "**주 20시간(연 1,040시간)이면 예시 RTX 4090은 첫해에 4,865달러(4,799달러 + 1,040 × 0.063달러)가 들고, Runpod의 RTX 4090 Pod는 926달러(1,040 × 0.89달러)입니다.**",
+          "누적으로는 로컬 카드가 Runpod 요금 대비 약 5.6년 뒤(5,803 ÷ 1,040), 0.45달러/시간의 마켓플레이스 요금 대비 약 11.9년 뒤(12,401 ÷ 1,040)에 더 싸집니다.",
           "**24시간 상시 부하(연 8,760시간)에서 예시 카드의 전기료는 연 약 552달러이고, Runpod는 7,796달러, 0.45달러/시간의 마켓플레이스 요금은 3,942달러입니다.**",
           "표는 같은 예시 카드를 네 가지 사용량에서 Runpod의 0.89달러/시간과 비교한 것입니다.",
           "1회성 10시간 파인튜닝이라면 Lambda의 A100 40 GB(1.99달러/시간)로 19.90달러면 되고, 구매는 필요 없습니다."
@@ -3438,27 +3429,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "주당 시간": "5(연 260시간)",
-            "로컬 1년차": "2,016달러",
+            "로컬 1년차": "4,815달러",
             "Runpod 연간": "231달러",
-            "손익분기": "약 9.3년"
+            "손익분기": "약 22년"
           },
           {
             "주당 시간": "20(연 1,040시간)",
-            "로컬 1년차": "2,066달러",
+            "로컬 1년차": "4,865달러",
             "Runpod 연간": "926달러",
-            "손익분기": "약 2.3년"
+            "손익분기": "약 5.6년"
           },
           {
             "주당 시간": "40(연 2,080시간)",
-            "로컬 1년차": "2,131달러",
+            "로컬 1년차": "4,930달러",
             "Runpod 연간": "1,851달러",
-            "손익분기": "약 14개월"
+            "손익분기": "약 2.8년"
           },
           {
             "주당 시간": "168, 상시(연 8,760시간)",
-            "로컬 1년차": "2,552달러",
+            "로컬 1년차": "5,351달러",
             "Runpod 연간": "7,796달러",
-            "손익분기": "약 101일"
+            "손익분기": "약 242일"
           }
         ]
       },
@@ -3511,8 +3502,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "예시 입력값을 사실로 취급하기: 구매 가격, 소비 전력, 전기 요금에 따라 결과가 몇 배씩 달라집니다.",
           "호스트 PC를 무시하기: GPU에는 카드 가격에 포함되지 않은 본체, 전원 공급 장치, 냉각이 필요합니다.",
           "메모리 크기가 다른 것을 비교하기: 16 GiB T4와 24 GB RTX 4090은 같은 모델을 돌리지 못합니다.",
-          "요금을 하나만 보기: Runpod는 RTX 4090을 0.89달러/시간으로 올려 두었지만 aliteq의 2026년 12월 18일 Vast.ai 일반 제시가는 0.45달러/시간이어서, 손익분기가 약 2,400시간에서 약 5,200시간으로 움직입니다.",
-          "로컬이 항상 싸다고 가정하기: 이 예시에서는 약 2,400~5,200시간 미만이면 빌리는 쪽이 더 쌉니다.",
+          "요금을 하나만 보기: Runpod는 RTX 4090을 0.89달러/시간으로 올려 두었지만 aliteq의 2026년 12월 18일 Vast.ai 일반 제시가는 0.45달러/시간이어서, 손익분기가 약 5,800시간에서 약 12,400시간으로 움직입니다.",
+          "로컬이 항상 싸다고 가정하기: 이 예시에서는 약 5,800~12,400시간 미만이면 빌리는 쪽이 더 쌉니다.",
           "유휴 시간과 스토리지 과금을 잊기: Pod를 켜 둔 채 두면 시간당 요금 전액이 청구되고, 중지된 Pod도 볼륨 요금이 계속 나올 수 있습니다.",
           "속도 없이 시간당 요금만 비교하기: 제3자 NoctHost의 테스트에서 같은 8B 모델이 한 카드에서는 1달러당 약 32.2만 토큰, 다른 카드에서는 약 15.7만 토큰이었습니다."
         ]
@@ -3662,7 +3653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "Thing",
           "name": "로컬 RTX 4090(예시 입력값)",
-          "description": "예시로 2,000달러에 구매, 전기료 약 0.063달러/시간. Runpod의 RTX 4090 Pod 대비 약 2,400시간, 0.45달러/시간의 마켓플레이스 요금 대비 약 5,200시간이면 본전입니다."
+          "description": "예시로 4,799달러에 구매, 전기료 약 0.063달러/시간. Runpod의 RTX 4090 Pod 대비 약 5,800시간, 0.45달러/시간의 마켓플레이스 요금 대비 약 12,400시간이면 본전입니다."
         },
         {
           "@type": "Thing",
