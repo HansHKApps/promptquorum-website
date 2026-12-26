@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Piper is unaffected by the Intel/Apple Silicon distinction.** It is CPU-only by design on every platform, so an Intel Mac performs comparably to an Apple Silicon Mac for Piper specifically, hardware generation aside. Recent ONNX Runtime releases ship no Intel Mac builds, so pip installs an older one there.',
           '**Kokoro still runs on an Intel Mac through its official PyTorch weights, just without the MLX acceleration path.** You lose the Apple Silicon-specific Metal route via mlx-audio, but the model itself (82M parameters) is small enough to run acceptably on CPU. PyTorch\'s last Intel Mac builds are in the 2.2 series, so that older version is what gets installed.',
-          '**XTTS v2 and Bark run identically on Intel and Apple Silicon Macs, since both currently run CPU-only on any Mac anyway** — XTTS v2 because MPS support is not dependable, and Bark because MPS support is experimental and partial. Neither loses meaningful capability moving from Apple Silicon to Intel, since neither has a mature accelerated path on Apple Silicon to begin with.',
+          '**Moving to an Intel Mac changes little for XTTS v2 and Bark.** XTTS v2 is CPU-only, because its MPS support is not dependable. Bark\'s MPS support is partial and Apple Silicon only, so on an Intel Mac it runs entirely on the CPU. Neither has a mature accelerated path on Apple Silicon to begin with.',
         ],
       },
       limitations: {
@@ -326,7 +326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Piper TTS Review](/power-local-llm/piper-tts-review) — the fast, CPU-only, permissively licensed engine covered in this comparison, in full depth.',
+          '[Piper TTS Review](/power-local-llm/piper-tts-review) — the fast, CPU-only engine covered in this comparison, in full depth.',
           '[XTTS v2 Review](/power-local-llm/xtts-v2-review) — the voice-cloning model covered here, including its non-commercial CPML license.',
           '[Coqui TTS Review](/power-local-llm/coqui-tts-review) — the toolkit that runs XTTS v2 (and other models), MPL-2.0 licensed.',
           '[Bark TTS Review](/power-local-llm/bark-tts-review) — the expressive, non-speech-audio engine covered here, including its maintenance status.',
@@ -594,7 +594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Piper ist von der Intel/Apple-Silicon-Unterscheidung unberührt.** Es ist auf jeder Plattform von Grund auf nur CPU, sodass ein Intel-Mac speziell für Piper vergleichbar mit einem Apple-Silicon-Mac abschneidet, Hardware-Generation ausgeklammert. Neuere ONNX-Runtime-Releases liefern keine Intel-Mac-Builds mehr, daher installiert pip dort eine ältere Version.',
           '**Kokoro läuft auf einem Intel-Mac weiterhin über seine offiziellen PyTorch-Gewichte, nur ohne den MLX-Beschleunigungspfad.** Sie verlieren den Apple-Silicon-spezifischen Metal-Weg via mlx-audio, doch das Modell selbst (82M Parameter) ist klein genug, um auf der CPU akzeptabel zu laufen. Die letzten Intel-Mac-Builds von PyTorch stammen aus der Reihe 2.2, installiert wird dort also diese ältere Version.',
-          '**XTTS v2 und Bark laufen auf Intel- und Apple-Silicon-Macs identisch, da beide derzeit auf jedem Mac ohnehin nur mit CPU laufen** — XTTS v2, weil die MPS-Unterstützung nicht verlässlich ist, und Bark, weil die MPS-Unterstützung experimentell und teilweise ist. Keines der beiden verliert nennenswerte Fähigkeiten beim Wechsel von Apple Silicon zu Intel, da keines von beiden von Anfang an einen ausgereiften beschleunigten Pfad auf Apple Silicon hat.',
+          '**Der Wechsel auf einen Intel-Mac ändert bei XTTS v2 und Bark wenig.** XTTS v2 läuft nur auf der CPU, weil seine MPS-Unterstützung nicht verlässlich ist. Die MPS-Unterstützung von Bark ist nur teilweise und auf Apple Silicon beschränkt, auf einem Intel-Mac läuft Bark daher vollständig auf der CPU. Einen ausgereiften beschleunigten Pfad auf Apple Silicon hat ohnehin keines der beiden.',
         ],
       },
       limitations: {
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Piper-TTS-Test](/de/power-local-llm/piper-tts-review) — die schnelle, reine-CPU, freizügig lizenzierte Engine aus diesem Vergleich, in voller Tiefe.',
+          '[Piper-TTS-Test](/de/power-local-llm/piper-tts-review) — die schnelle, reine CPU-Engine aus diesem Vergleich, in voller Tiefe.',
           '[XTTS-v2-Test](/de/power-local-llm/xtts-v2-review) — das hier behandelte Voice-Cloning-Modell, einschließlich seiner nicht-kommerziellen CPML-Lizenz.',
           '[Coqui-TTS-Test](/de/power-local-llm/coqui-tts-review) — das Toolkit, das XTTS v2 (und andere Modelle) ausführt, MPL-2.0-lizenziert.',
           '[Bark-TTS-Test](/de/power-local-llm/bark-tts-review) — die ausdrucksstarke, nicht-sprachliche lokale TTS-Engine aus diesem Vergleich, einschließlich ihres Pflegestatus.',
@@ -966,7 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Piper n\'est pas affecté par la distinction Intel/Apple Silicon.** Il est CPU uniquement par conception sur toute plateforme, donc un Mac Intel performe de manière comparable à un Mac Apple Silicon spécifiquement pour Piper, génération matérielle mise à part.',
           '**Kokoro tourne encore sur un Mac Intel via ses poids PyTorch officiels, simplement sans le chemin d\'accélération MLX.** Vous perdez le chemin Metal spécifique à Apple Silicon via mlx-audio, mais le modèle lui-même (82M paramètres) est assez petit pour tourner de façon acceptable sur CPU.',
-          '**XTTS v2 et Bark tournent de façon identique sur Mac Intel et Apple Silicon, puisque les deux fonctionnent de toute façon uniquement sur CPU sur tout Mac actuellement** — XTTS v2 parce que le support MPS n\'est pas fiable, et Bark parce que le support MPS est expérimental et partiel. Aucun des deux ne perd de capacité significative en passant d\'Apple Silicon à Intel, puisqu\'aucun n\'a de chemin accéléré mature sur Apple Silicon au départ.',
+          '**Passer à un Mac Intel change peu de chose pour XTTS v2 et Bark.** XTTS v2 fonctionne uniquement sur CPU, car sa prise en charge de MPS n\'est pas fiable. La prise en charge de MPS par Bark est partielle et réservée à Apple Silicon : sur un Mac Intel, Bark tourne donc entièrement sur le CPU. Aucun des deux n\'a de toute façon de chemin accéléré abouti sur Apple Silicon.',
         ],
       },
       limitations: {
@@ -1062,7 +1062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Test Piper TTS](/fr/power-local-llm/piper-tts-review) — le moteur rapide, CPU uniquement, sous licence permissive couvert dans ce comparatif, en profondeur.',
+          '[Test Piper TTS](/fr/power-local-llm/piper-tts-review) — le moteur rapide, CPU uniquement, couvert dans ce comparatif, en profondeur.',
           '[Test XTTS v2](/fr/power-local-llm/xtts-v2-review) — le modèle de clonage vocal couvert ici, incluant sa licence CPML non commerciale.',
           '[Test Coqui TTS](/fr/power-local-llm/coqui-tts-review) — le toolkit qui exécute XTTS v2 (et d\'autres modèles), sous licence MPL-2.0.',
           '[Test Bark TTS](/fr/power-local-llm/bark-tts-review) — le moteur TTS local expressif et non vocal couvert ici, incluant son statut de maintenance.',
@@ -1330,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Piper no se ve afectado por la distinción Intel/Apple Silicon.** Es solo-CPU por diseño en toda plataforma, así que un Mac Intel rinde de forma comparable a un Mac Apple Silicon específicamente para Piper, dejando aparte la generación de hardware.',
           '**Kokoro sigue corriendo en un Mac Intel a través de sus pesos PyTorch oficiales, simplemente sin la ruta de aceleración MLX.** Pierdes la ruta Metal específica de Apple Silicon vía mlx-audio, pero el modelo en sí (82M parámetros) es lo bastante pequeño para correr de forma aceptable en CPU.',
-          '**XTTS v2 y Bark corren de forma idéntica en Mac Intel y Apple Silicon, ya que ambos actualmente corren solo con CPU en cualquier Mac de todos modos** — XTTS v2 porque el soporte MPS no es fiable, y Bark porque el soporte MPS es experimental y parcial. Ninguno de los dos pierde capacidad significativa al pasar de Apple Silicon a Intel, ya que ninguno tiene una ruta acelerada madura en Apple Silicon para empezar.',
+          '**Pasar a un Mac Intel cambia poco para XTTS v2 y Bark.** XTTS v2 funciona solo con CPU porque su soporte de MPS no es fiable. El soporte de MPS de Bark es parcial y exclusivo de Apple Silicon, así que en un Mac Intel funciona íntegramente en la CPU. Ninguno de los dos tiene, de entrada, una vía acelerada madura en Apple Silicon.',
         ],
       },
       limitations: {
@@ -1426,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Reseña de Piper TTS](/es/power-local-llm/piper-tts-review) — el motor rápido, solo-CPU, con licencia permisiva cubierto en esta comparativa, en profundidad completa.',
+          '[Reseña de Piper TTS](/es/power-local-llm/piper-tts-review) — el motor rápido, solo CPU, cubierto en esta comparativa, en profundidad completa.',
           '[Reseña de XTTS v2](/es/power-local-llm/xtts-v2-review) — el modelo de clonación de voz cubierto aquí, incluyendo su licencia CPML no comercial.',
           '[Reseña de Coqui TTS](/es/power-local-llm/coqui-tts-review) — el toolkit que ejecuta XTTS v2 (y otros modelos), con licencia MPL-2.0.',
           '[Reseña de Bark TTS](/es/power-local-llm/bark-tts-review) — el motor TTS local expresivo y no verbal cubierto aquí, incluyendo su estado de mantenimiento.',
@@ -1694,7 +1694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**O Piper não é afetado pela distinção Intel/Apple Silicon.** Ele é somente-CPU por design em toda plataforma, então um Mac Intel tem desempenho comparável a um Mac Apple Silicon especificamente para o Piper, deixando de lado a geração do hardware.',
           '**O Kokoro ainda roda em um Mac Intel através de seus pesos PyTorch oficiais, apenas sem o caminho de aceleração MLX.** Você perde o caminho Metal específico do Apple Silicon via mlx-audio, mas o modelo em si (82M parâmetros) é pequeno o suficiente para rodar de forma aceitável na CPU.',
-          '**O XTTS v2 e o Bark rodam de forma idêntica em Macs Intel e Apple Silicon, já que ambos atualmente rodam somente com CPU em qualquer Mac de qualquer forma** — o XTTS v2 porque o suporte MPS não é confiável, e o Bark porque o suporte MPS é experimental e parcial. Nenhum dos dois perde capacidade significativa ao migrar de Apple Silicon para Intel, já que nenhum tem um caminho acelerado maduro no Apple Silicon para começar.',
+          '**Mudar para um Mac Intel altera pouco no XTTS v2 e no Bark.** O XTTS v2 roda somente na CPU porque o suporte a MPS não é confiável. O suporte a MPS do Bark é parcial e exclusivo do Apple Silicon, então em um Mac Intel ele roda inteiramente na CPU. Nenhum dos dois tem, de início, um caminho acelerado maduro no Apple Silicon.',
         ],
       },
       limitations: {
@@ -1790,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Análise do Piper TTS](/pt/power-local-llm/piper-tts-review) — o mecanismo rápido, somente-CPU e com licença permissiva coberto nesta comparação, em profundidade total.',
+          '[Análise do Piper TTS](/pt/power-local-llm/piper-tts-review) — o mecanismo rápido e somente CPU, coberto nesta comparação, em profundidade total.',
           '[Análise do XTTS v2](/pt/power-local-llm/xtts-v2-review) — o modelo de clonagem de voz coberto aqui, incluindo sua licença CPML não comercial.',
           '[Análise do Coqui TTS](/pt/power-local-llm/coqui-tts-review) — o toolkit que executa o XTTS v2 (e outros modelos), licenciado sob MPL-2.0.',
           '[Análise do Bark TTS](/pt/power-local-llm/bark-tts-review) — o mecanismo de TTS local expressivo e não verbal coberto aqui, incluindo seu status de manutenção.',
@@ -2058,7 +2058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**PiperはIntel/Apple Siliconの区別の影響を受けません。** どのプラットフォームでも設計上CPUのみなので、Piperに限って言えば、Intel Macでもハードウェア世代を別にすればApple Silicon Macと同等の性能を発揮します。',
           '**Kokoroは公式のPyTorchの重みを通じてIntel Macでも引き続き動作しますが、MLXアクセラレーション経路は使えません。** mlx-audio経由のApple Silicon固有のMetal経路は失いますが、モデル自体(8200万パラメータ)は小さいため、CPUでも十分実用的に動作します。',
-          '**XTTS v2とBarkは、IntelでもApple Siliconでも同一に動作します。どちらも現時点でどのMacでもCPUのみで動作しているためです** — XTTS v2はMPS対応が安定していないため、Barkは MPS対応が実験的かつ部分的であるためです。どちらもApple Siliconでもともと成熟したアクセラレーション経路を持っていないため、Apple SiliconからIntelに移っても実質的な機能の喪失はありません。',
+          '**Intel Macに移っても、XTTS v2とBarkではほとんど変わりません。** XTTS v2はMPS対応が安定していないため、CPUのみで動作します。BarkのMPS対応は部分的でApple Silicon専用のため、Intel MacではすべてCPUで動作します。どちらもApple Siliconに成熟した高速化経路があるわけではありません。',
         ],
       },
       limitations: {
@@ -2154,7 +2154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Piper TTSレビュー](/ja/power-local-llm/piper-tts-review) — この比較で扱った、高速でCPUのみの、寛容なライセンスのエンジンを詳しく解説。',
+          '[Piper TTSレビュー](/ja/power-local-llm/piper-tts-review) — この比較で扱った、高速でCPUのみのエンジンを詳しく解説。',
           '[XTTS v2レビュー](/ja/power-local-llm/xtts-v2-review) — ここで扱った声のクローニングモデル。非商用のCPMLライセンスを含む。',
           '[Coqui TTSレビュー](/ja/power-local-llm/coqui-tts-review) — XTTS v2(および他のモデル)を実行するツールキット。MPL-2.0ライセンス。',
           '[Bark TTSレビュー](/ja/power-local-llm/bark-tts-review) — ここで扱った表現力豊かな非音声オーディオエンジン。メンテナンス状況を含む。',
@@ -2422,7 +2422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Piper 不受 Intel 与 Apple Silicon 区别的影响。** 它在所有平台上设计上都只用 CPU,因此单就 Piper 而言,Intel Mac 的表现与 Apple Silicon Mac 相当,硬件世代差异除外。',
           '**Kokoro 通过其官方 PyTorch 权重仍能在 Intel Mac 上运行,只是没有 MLX 加速路径。** 你会失去通过 mlx-audio 使用的 Apple Silicon 专属 Metal 路径,但模型本身(8200 万参数)足够小,在 CPU 上也能可接受地运行。',
-          '**XTTS v2 和 Bark 在 Intel 和 Apple Silicon Mac 上表现一致,因为两者目前在任何 Mac 上本来就只用 CPU 运行** —— XTTS v2 是因为 MPS 支持并不可靠,Bark 是因为 MPS 支持是实验性且部分的。由于两者在 Apple Silicon 上本来就没有成熟的加速路径,从 Apple Silicon 换到 Intel 都不会有实质性的能力损失。',
+          '**换到Intel Mac，XTTS v2和Bark的变化不大。** XTTS v2由于MPS支持不可靠，只能用CPU运行。Bark的MPS支持是部分的，且仅限Apple Silicon，因此在Intel Mac上完全由CPU运行。两者在Apple Silicon上本来就没有成熟的加速路径。',
         ],
       },
       limitations: {
@@ -2518,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Piper TTS 评测](/zh/power-local-llm/piper-tts-review) —— 本比较中涉及的快速、纯 CPU、宽松许可引擎的详细解读。',
+          '[Piper TTS 评测](/zh/power-local-llm/piper-tts-review) —— 本比较中涉及的快速、纯 CPU 引擎的详细解读。',
           '[XTTS v2 评测](/zh/power-local-llm/xtts-v2-review) —— 本文涉及的声音克隆模型,包含其非商用 CPML 许可。',
           '[Coqui TTS 评测](/zh/power-local-llm/coqui-tts-review) —— 运行 XTTS v2(及其他模型)的工具包,MPL-2.0 许可。',
           '[Bark TTS 评测](/zh/power-local-llm/bark-tts-review) —— 本文涉及的富有表现力的非语音音频引擎,包含其维护状态。',
@@ -2786,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**لا يتأثر Piper بالفرق بين Intel وApple Silicon.** يعمل بالمعالج CPU فقط بحكم التصميم على كل منصة، لذا فإن جهاز Mac بمعالج Intel يقدّم أداءً مماثلًا لجهاز Mac بمعالج Apple Silicon بالنسبة لـ Piper تحديدًا، بصرف النظر عن جيل العتاد.',
           '**يستمر Kokoro في العمل على جهاز Mac بمعالج Intel عبر أوزانه الرسمية من PyTorch، لكن دون مسار تسريع MLX.** ستفقد مسار Metal الخاص بمعالج Apple Silicon عبر mlx-audio، لكن النموذج نفسه (82 مليون معامل) صغير بما يكفي ليعمل بشكل مقبول على المعالج CPU.',
-          '**يعمل XTTS v2 وBark بالطريقة نفسها على أجهزة Mac بمعالج Intel وApple Silicon، لأن كلاهما يعمل حاليًا بالمعالج CPU فقط على أي جهاز Mac على أي حال** — وذلك بالنسبة إلى XTTS v2 لأن دعم MPS لا يمكن الاعتماد عليه، وبالنسبة إلى Bark لأن دعم MPS تجريبي وجزئي. لا يفقد أي منهما قدرة معتبرة عند الانتقال من Apple Silicon إلى Intel، لأن أيًا منهما لا يمتلك أصلًا مسار تسريع ناضجًا على Apple Silicon.',
+          '**الانتقال إلى جهاز Mac بمعالج Intel لا يغيّر كثيرًا بالنسبة إلى XTTS v2 وBark.** يعمل XTTS v2 على المعالج CPU فقط لأن دعمه لـ MPS لا يمكن الاعتماد عليه. أما دعم Bark لـ MPS فجزئي ويقتصر على Apple Silicon، لذا يعمل على أجهزة Intel على المعالج CPU بالكامل. ولا يمتلك أي منهما أصلًا مسار تسريع ناضجًا على Apple Silicon.',
         ],
       },
       limitations: {
@@ -2882,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مراجعة Piper TTS](/ar/power-local-llm/piper-tts-review) — المحرك السريع القائم على المعالج CPU فقط بترخيص متساهل المُتناوَل في هذه المقارنة، بعمق كامل.',
+          '[مراجعة Piper TTS](/ar/power-local-llm/piper-tts-review) — المحرك السريع القائم على المعالج CPU فقط والمُتناوَل في هذه المقارنة، بعمق كامل.',
           '[مراجعة XTTS v2](/ar/power-local-llm/xtts-v2-review) — نموذج استنساخ الصوت المُتناوَل هنا، بما في ذلك ترخيصه CPML غير التجاري.',
           '[مراجعة Coqui TTS](/ar/power-local-llm/coqui-tts-review) — الأداة التي تشغّل XTTS v2 (ونماذج أخرى)، مرخّصة بموجب MPL-2.0.',
           '[مراجعة Bark TTS](/ar/power-local-llm/bark-tts-review) — محرك الصوت التعبيري غير الكلامي المُتناوَل هنا، بما في ذلك حالة صيانته.',
@@ -3150,7 +3150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Piper는 Intel과 Apple Silicon의 구분에 영향받지 않습니다.** 모든 플랫폼에서 설계상 CPU 전용이므로, Piper에 한해서는 하드웨어 세대를 제외하면 Intel Mac이 Apple Silicon Mac과 비슷한 성능을 보입니다.',
           '**Kokoro는 공식 PyTorch 가중치를 통해 Intel Mac에서도 계속 작동하지만, MLX 가속 경로는 사용할 수 없습니다.** mlx-audio를 통한 Apple Silicon 전용 Metal 경로는 잃게 되지만, 모델 자체(8,200만 파라미터)가 충분히 작아 CPU에서도 수용할 만한 수준으로 작동합니다.',
-          '**XTTS v2와 Bark는 Intel과 Apple Silicon Mac에서 동일하게 작동합니다. 어차피 둘 다 현재 어떤 Mac에서도 CPU로만 작동하기 때문입니다** — XTTS v2는 MPS 지원이 불안정하기 때문이고, Bark는 MPS 지원이 실험적이고 부분적이기 때문입니다. 둘 다 애초에 Apple Silicon에서 성숙한 가속 경로를 갖추지 못했으므로, Apple Silicon에서 Intel로 이동해도 실질적인 기능 손실은 없습니다.',
+          '**Intel Mac으로 옮겨도 XTTS v2와 Bark는 크게 달라지지 않습니다.** XTTS v2는 MPS 지원이 불안정해 CPU로만 작동합니다. Bark의 MPS 지원은 부분적이며 Apple Silicon 전용이므로 Intel Mac에서는 전부 CPU로 작동합니다. 둘 다 애초에 Apple Silicon에서 성숙한 가속 경로를 갖추고 있지 않습니다.',
         ],
       },
       limitations: {
@@ -3246,7 +3246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[Piper TTS 리뷰](/ko/power-local-llm/piper-tts-review) — 이 비교에서 다룬 빠르고 CPU 전용이며 관대한 라이선스를 가진 엔진을 심층적으로 다룹니다.',
+          '[Piper TTS 리뷰](/ko/power-local-llm/piper-tts-review) — 이 비교에서 다룬 빠른 CPU 전용 엔진을 심층적으로 다룹니다.',
           '[XTTS v2 리뷰](/ko/power-local-llm/xtts-v2-review) — 여기서 다룬 음성 클로닝 모델로, 비상업적 CPML 라이선스를 포함합니다.',
           '[Coqui TTS 리뷰](/ko/power-local-llm/coqui-tts-review) — XTTS v2(및 다른 모델)를 실행하는 툴킷으로, MPL-2.0 라이선스입니다.',
           '[Bark TTS 리뷰](/ko/power-local-llm/bark-tts-review) — 여기서 다룬 표현력 있는 비언어 오디오 엔진으로, 유지보수 상태를 포함합니다.',
