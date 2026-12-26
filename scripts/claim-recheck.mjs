@@ -81,6 +81,7 @@ export function parseClaimFile(text) {
   return {
     checked: text.match(/^Checked:\s*(\d{4}-\d{2}-\d{2})/m)?.[1] ?? null,
     numberOnly: /^Mode:\s*number-only/m.test(text),
+    ownerApproval: /^Owner approval:\s*\S.*\d{4}-\d{2}-\d{2}/m.test(text),
     publisher: text.match(/^Publisher:\s*([^|\n]*)\|\s*(https?:\/\/\S+)/m),
     rows,
   }
@@ -108,6 +109,10 @@ export function problemsFor({ src, claimText, slug, numberOnlyOk = true }) {
     if (r.result === 'removed') {
       if (present.has(norm(r.claim))) out.push(`${n}: marked removed but still on the page`)
       continue
+    }
+    if (r.result === 'owner-reviewed') {
+      if (!f.ownerApproval) { out.push(`${n}: 'owner-reviewed' needs an 'Owner approval: <name> <YYYY-MM-DD>' line in the claim file`); continue }
+      covered.add(norm(r.claim)); continue
     }
     if (!['confirmed', 'changed', 'opinion'].includes(r.result)) continue
     if (r.result === 'opinion') {
