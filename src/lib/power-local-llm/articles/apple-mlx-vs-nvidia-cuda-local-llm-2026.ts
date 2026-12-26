@@ -700,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Warum dieser Vergleich 2026 wichtig ist',
-        content: '[Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide) M5 bietet bis zu 128GB Unified Memory beim M5 Max und bis zu 512GB beim M5 Ultra, genug für große Modelle auf einem Gerät. NVIDIAs RTX 5090 hat 32GB GDDR7 VRAM und kostet neu im US-Handel rund $6.999 bei einer UVP von $1.999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), geprüft am 27.11.2026). Beide Architekturen konkurrieren um dieselben Open-Weight-Modelle.',
+        content: '[Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide) M5 bietet bis zu 128GB Unified Memory beim M5 Max und bis zu 512GB beim M5 Ultra, genug für große Modelle auf einem Gerät. NVIDIAs RTX 5090 hat 32GB GDDR7 VRAM und kostet neu im US-Handel rund $6.999 bei einer UVP von $1.999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), geprüft am 27.11.2026). Beide Architekturen konkurrieren um dieselben Open-Weight-Modelle. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Im Jahr 2026 repräsentieren Apple Silicon und NVIDIA Discrete GPUs zwei völlig unterschiedliche Hardware-Philosophien für den lokalen Betrieb großer Sprachmodelle.' },
           { type: 'plain-terms', text: 'Bei Apple teilen sich CPU, GPU und RAM denselben Speicher-Pool — ein Mac Studio mit 128GB kann ein 70B Modell auf einmal laden. NVIDIA nutzt separaten VRAM; eine einzelne RTX 4090 (24GB) kann ein 70B Modell überhaupt nicht laden.' },
@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Pourquoi cette comparaison est importante en 2026',
-        content: '[Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide) M5 propose jusqu\'à 128Go de mémoire unifiée sur M5 Max et jusqu\'à 512Go sur M5 Ultra, de quoi héberger de grands modèles sur une seule machine. La RTX 5090 de NVIDIA a 32Go de VRAM GDDR7 et se vend neuve aux États-Unis autour de $6,999, contre un prix conseillé de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consulté le 27/11/2026). Les deux architectures se disputent les mêmes modèles à poids ouverts.',
+        content: '[Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide) M5 propose jusqu\'à 128Go de mémoire unifiée sur M5 Max et jusqu\'à 512Go sur M5 Ultra, de quoi héberger de grands modèles sur une seule machine. La RTX 5090 de NVIDIA a 32Go de VRAM GDDR7 et se vend neuve aux États-Unis autour de $6,999, contre un prix conseillé de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consulté le 27/11/2026). Les deux architectures se disputent les mêmes modèles à poids ouverts. Prix en dollars US ; les prix en France peuvent varier.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'En 2026, Apple Silicon et les GPU discrets NVIDIA représentent deux philosophies matérielles complètement différentes pour faire tourner des grands modèles de langage en local.' },
           { type: 'plain-terms', text: 'Avec Apple, CPU, GPU et RAM partagent le même pool mémoire — un Mac Studio 128Go peut charger un modèle 70B d\'un coup. NVIDIA utilise une VRAM séparée ; une seule RTX 4090 (24Go) ne peut pas du tout charger un modèle 70B.' },
@@ -1760,7 +1760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '2026年にこの比較が重要な理由',
-        content: '[Apple Silicon](/ja/local-llms/apple-silicon-local-llm-guide)のM5世代は、M5 Maxで最大128GB、M5 Ultraで最大512GBのユニファイドメモリを選べ、大型モデルを1台に載せられます。NVIDIAのRTX 5090は32GBのGDDR7 VRAMを搭載し、米国の新品小売価格はMSRP $1,999に対して約$6,999です（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、2026年12月21日確認）。2つのアーキテクチャは同じオープンウェイトモデルの実行を競っています。',
+        content: '[Apple Silicon](/ja/local-llms/apple-silicon-local-llm-guide)のM5世代は、M5 Maxで最大128GB、M5 Ultraで最大512GBのユニファイドメモリを選べ、大型モデルを1台に載せられます。NVIDIAのRTX 5090は32GBのGDDR7 VRAMを搭載し、米国の新品小売価格はMSRP $1,999に対して約$6,999です（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、2026年12月21日確認）。2つのアーキテクチャは同じオープンウェイトモデルの実行を競っています。価格は米ドル表記です。価格は地域や販売店により異なります。',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026年、Apple SiliconとNVIDIA Discrete GPUはローカルで大規模言語モデルを実行するための二つの全く異なるハードウェア哲学を代表しています。' },
           { type: 'plain-terms', text: 'Appleでは、CPU、GPU、RAMが同じメモリプールを共有—128GBのMac Studioは一度に70Bモデルをロードできます。NVIDIAは別のVRAMを使用；単一のRTX 4090（24GB）は70Bモデルを全くロードできません。' },
@@ -2933,7 +2933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Por qué esta comparativa importa en 2026',
-        content: '[Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide) M5 ofrece hasta 128GB de memoria unificada en M5 Max y hasta 512GB en M5 Ultra, suficiente para alojar modelos grandes en un solo equipo. La RTX 5090 de NVIDIA tiene 32GB de VRAM GDDR7 y se vende nueva en tiendas de EE. UU. por unos $6,999, frente a un PVP de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado el 27/11/2026). Ambas arquitecturas compiten por los mismos modelos de pesos abiertos.',
+        content: '[Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide) M5 ofrece hasta 128GB de memoria unificada en M5 Max y hasta 512GB en M5 Ultra, suficiente para alojar modelos grandes en un solo equipo. La RTX 5090 de NVIDIA tiene 32GB de VRAM GDDR7 y se vende nueva en tiendas de EE. UU. por unos $6,999, frente a un PVP de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado el 27/11/2026). Ambas arquitecturas compiten por los mismos modelos de pesos abiertos. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'En 2026, Apple Silicon y las GPU discretas de NVIDIA representan dos filosofías de hardware completamente distintas para correr grandes modelos de lenguaje en local.' },
           { type: 'plain-terms', text: 'Con Apple, CPU, GPU y RAM comparten el mismo pool de memoria — un Mac Studio de 128GB puede cargar un modelo de 70B de una sola vez. NVIDIA usa VRAM separada; una sola RTX 4090 (24GB) no puede cargar un modelo de 70B en absoluto.' },
@@ -3543,7 +3543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Por que esta comparação importa em 2026',
-        content: 'O [Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide) M5 oferece até 128GB de memória unificada no M5 Max e até 512GB no M5 Ultra, o suficiente para modelos grandes em uma única máquina. A RTX 5090 da NVIDIA tem 32GB de VRAM GDDR7 e é vendida nova no varejo dos EUA por cerca de $6,999, ante um preço sugerido de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado em 27/11/2026). As duas arquiteturas disputam os mesmos modelos de pesos abertos.',
+        content: 'O [Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide) M5 oferece até 128GB de memória unificada no M5 Max e até 512GB no M5 Ultra, o suficiente para modelos grandes em uma única máquina. A RTX 5090 da NVIDIA tem 32GB de VRAM GDDR7 e é vendida nova no varejo dos EUA por cerca de $6,999, ante um preço sugerido de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado em 27/11/2026). As duas arquiteturas disputam os mesmos modelos de pesos abertos. Preços em dólares; os preços no Brasil podem variar.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Em 2026, o Apple Silicon e as GPUs discretas da NVIDIA representam duas filosofias de hardware completamente diferentes para rodar grandes modelos de linguagem localmente.' },
           { type: 'plain-terms', text: 'Com a Apple, CPU, GPU e RAM compartilham o mesmo pool de memória — um Mac Studio de 128GB pode carregar um modelo de 70B de uma só vez. A NVIDIA usa VRAM separada; uma única RTX 4090 (24GB) não consegue carregar um modelo de 70B de jeito nenhum.' },
@@ -4764,7 +4764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '2026년에 이 비교가 중요한 이유',
-        content: '[Apple Silicon](/ko/local-llms/apple-silicon-local-llm-guide) M5 계열은 M5 Max에서 최대 128GB, M5 Ultra에서 최대 512GB의 통합 메모리를 제공해 대형 모델을 한 대에 담을 수 있습니다. NVIDIA RTX 5090은 32GB GDDR7 VRAM을 탑재했으며 미국 신품 소매가는 MSRP $1,999 대비 약 $6,999입니다([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21 확인). 두 아키텍처는 동일한 오픈 웨이트 모델 실행을 두고 경쟁합니다.',
+        content: '[Apple Silicon](/ko/local-llms/apple-silicon-local-llm-guide) M5 계열은 M5 Max에서 최대 128GB, M5 Ultra에서 최대 512GB의 통합 메모리를 제공해 대형 모델을 한 대에 담을 수 있습니다. NVIDIA RTX 5090은 32GB GDDR7 VRAM을 탑재했으며 미국 신품 소매가는 MSRP $1,999 대비 약 $6,999입니다([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21 확인). 두 아키텍처는 동일한 오픈 웨이트 모델 실행을 두고 경쟁합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026년 현재, Apple Silicon과 NVIDIA 이산 GPU는 로컬에서 대규모 언어 모델을 실행하기 위한 두 가지 완전히 다른 하드웨어 철학을 나타냅니다.' },
           { type: 'plain-terms', text: 'Apple에서는 CPU, GPU, RAM이 동일한 메모리 풀을 공유합니다 — 128GB Mac Studio는 70B 모델을 한 번에 로드할 수 있습니다. NVIDIA는 별도의 VRAM을 사용합니다; 단일 RTX 4090(24GB)은 70B 모델을 전혀 로드할 수 없습니다.' },

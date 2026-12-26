@@ -985,7 +985,7 @@ schema: {
         'numberOfItems': 7,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'Budget (~$829)', 'description': 'RTX 5060 Ti with 16 GB VRAM. Runs 7-13B models at ~60 tokens/sec.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$919)', 'description': 'RTX 5070 with 12 GB VRAM. Runs 7-14B models at ~90 tokens/sec. Strong price-to-performance.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$919)', 'description': 'RTX 5070 with 12 GB VRAM. Runs 7-14B models at ~80 tokens/sec. Strong price-to-performance.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Mid (~$1,399)', 'description': 'RTX 5070 Ti with 16 GB VRAM. Runs 14-24B models at ~110 tokens/sec. Solid performance.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'High (~$1,999)', 'description': 'RTX 5080 with 16 GB VRAM. Runs 14-24B models at ~130 tokens/sec. Recommended.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$6,999 street)', 'description': 'RTX 5090 with 32 GB VRAM. Runs 70B at Q4_K_M with partial CPU offload. 290.0 tok/s on a 7B Q4_0 model. Worsening memory shortage keeps street prices far above the $1,999 MSRP.' },
@@ -1975,7 +1975,7 @@ schema: {
         'numberOfItems': 7,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'Económica (~$829)', 'description': 'RTX 5060 Ti con 16 GB de VRAM. Ejecuta modelos de 7-13B a ~60 tokens/seg.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Mayoritaria (~$919)', 'description': 'RTX 5070 con 12 GB de VRAM. Ejecuta modelos de 7-14B a ~90 tokens/seg. Buena relación precio-rendimiento.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Mayoritaria (~$919)', 'description': 'RTX 5070 con 12 GB de VRAM. Ejecuta modelos de 7-14B a ~80 tokens/seg. Buena relación precio-rendimiento.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Media (~$1,399)', 'description': 'RTX 5070 Ti con 16 GB de VRAM. Ejecuta modelos de 14-24B a ~110 tokens/seg. Rendimiento sólido.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Alta (~$1.999)', 'description': 'RTX 5080 con 16 GB de VRAM. Ejecuta modelos de 14-24B a ~130 tokens/seg. Recomendada.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Tope (~$6.999 de calle)', 'description': 'RTX 5090 con 32 GB de VRAM. Ejecuta un 70B en Q4_K_M con descarga parcial a CPU. 290.0 tok/s con un modelo 7B Q4_0. La escasez de memoria, que sigue empeorando, mantiene los precios muy por encima del MSRP de $1.999.' },
@@ -2965,7 +2965,7 @@ schema: {
         'numberOfItems': 7,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'اقتصادية (~$829)', 'description': 'RTX 5060 Ti بسعة 16 GB VRAM. تشغّل نماذج 7-13B بسرعة ~60 رمز/ثانية.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'سائد (~$919)', 'description': 'RTX 5070 بسعة 12 GB VRAM. تشغّل نماذج 7-14B بسرعة ~90 رمز/ثانية. سعر مقابل أداء قوي.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'سائد (~$919)', 'description': 'RTX 5070 بسعة 12 GB VRAM. تشغّل نماذج 7-14B بسرعة ~80 رمز/ثانية. سعر مقابل أداء قوي.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'متوسط (~$1,399)', 'description': 'RTX 5070 Ti بسعة 16 GB VRAM. تشغّل نماذج 14-24B بسرعة ~110 رمز/ثانية. أداء متين.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'عالٍ (~$1,999)', 'description': 'RTX 5080 بسعة 16 GB VRAM. تشغّل نماذج 14-24B بسرعة ~130 رمز/ثانية. موصى به.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'الأعلى (~$6,999 في السوق)', 'description': 'RTX 5090 بسعة 32 GB VRAM. تشغّل 70B عند Q4_K_M بإزاحة جزئية إلى المعالج. 290.0 tok/s على نموذج 7B Q4_0. نقص الذاكرة المتفاقم يبقي الأسعار فوق MSRP البالغ $1,999 بكثير.' },
@@ -3955,7 +3955,7 @@ schema: {
         'numberOfItems': 7,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'Econômica (~$829)', 'description': 'RTX 5060 Ti com 16 GB de VRAM. Roda modelos 7-13B a ~60 tokens/sec.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$919)', 'description': 'RTX 5070 com 12 GB de VRAM. Roda modelos 7-14B a ~90 tokens/sec. Bom custo-benefício.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$919)', 'description': 'RTX 5070 com 12 GB de VRAM. Roda modelos 7-14B a ~80 tokens/sec. Bom custo-benefício.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Intermediária (~$1,399)', 'description': 'RTX 5070 Ti com 16 GB de VRAM. Roda modelos 14-24B a ~110 tokens/sec. Desempenho sólido.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Alta (~$1,999)', 'description': 'RTX 5080 com 16 GB de VRAM. Roda modelos 14-24B a ~130 tokens/sec. Recomendada.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Topo (~$6,999 de rua)', 'description': 'RTX 5090 com 32 GB de VRAM. Roda 70B em Q4_K_M com offload parcial para a CPU. 290.0 tok/s com um modelo 7B Q4_0. A escassez de memória, que continua piorando, mantém os preços bem acima do MSRP de $1,999.' },
@@ -4947,7 +4947,7 @@ schema: {
         'numberOfItems': 7,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'Budget (~$829)', 'description': 'RTX 5060 Ti mit 16 GB VRAM. Betreibt 7-13B-Modelle mit ~60 Token/sec.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$919)', 'description': 'RTX 5070 mit 12 GB VRAM. Betreibt 7-14B-Modelle mit ~90 Token/sec. Starkes Preis-Leistungs-Verhältnis.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$919)', 'description': 'RTX 5070 mit 12 GB VRAM. Betreibt 7-14B-Modelle mit ~80 Token/sec. Starkes Preis-Leistungs-Verhältnis.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Mittel (~$1,399)', 'description': 'RTX 5070 Ti mit 16 GB VRAM. Betreibt 14-24B-Modelle mit ~110 Token/sec. Solide Leistung.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Hoch (~$1.999)', 'description': 'RTX 5080 mit 16 GB VRAM. Betreibt 14-24B-Modelle mit ~130 Token/sec. Empfohlen.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$6.999 Straße)', 'description': 'RTX 5090 mit 32 GB VRAM. Betreibt 70B bei Q4_K_M mit teilweisem CPU-Offload. 290,0 tok/s bei einem 7B-Q4_0-Modell. Die sich verschärfende Speicherknappheit hält die Preise bei mehr als dem Doppelten der UVP von $1.999.' },
@@ -5938,7 +5938,7 @@ schema: {
         'numberOfItems': 7,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'Économique (~$829)', 'description': 'RTX 5060 Ti avec 16 Go de VRAM. Fait tourner les modèles 7-13B à ~60 tokens/sec.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Grand public (~$919)', 'description': 'RTX 5070 avec 12 Go de VRAM. Fait tourner les modèles 7-14B à ~90 tokens/sec. Très bon rapport prix-performance.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Grand public (~$919)', 'description': 'RTX 5070 avec 12 Go de VRAM. Fait tourner les modèles 7-14B à ~80 tokens/sec. Très bon rapport prix-performance.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Milieu (~$1,399)', 'description': 'RTX 5070 Ti avec 16 Go de VRAM. Fait tourner les modèles 14-24B à ~110 tokens/sec. Performance solide.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Élevé (~$1,999)', 'description': 'RTX 5080 avec 16 Go de VRAM. Fait tourner les modèles 14-24B à ~130 tokens/sec. Recommandé.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Sommet (~$6,999 rue)', 'description': 'RTX 5090 avec 32 Go de VRAM. Fait tourner le 70B en Q4_K_M avec un déport partiel sur le CPU. 290.0 tok/s sur un modèle 7B Q4_0. La pénurie de mémoire qui s\'aggrave maintient les prix bien au-dessus du prix conseillé de $1,999.' },
@@ -6931,7 +6931,7 @@ schema: {
         'numberOfItems': 7,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'Budget (~$829)', 'description': 'RTX 5060 Ti、16 GB VRAM。7〜13Bモデルを約60トークン/秒で実行。' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$919)', 'description': 'RTX 5070、12 GB VRAM。7〜14Bモデルを約90トークン/秒で実行。価格対性能に優れています。' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$919)', 'description': 'RTX 5070、12 GB VRAM。7〜14Bモデルを約80トークン/秒で実行。価格対性能に優れています。' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Mid (~$1,399)', 'description': 'RTX 5070 Ti、16 GB VRAM。14〜24Bモデルを約110トークン/秒で実行。堅実な性能。' },
           { '@type': 'ListItem', 'position': 4, 'name': 'High (~$1,999)', 'description': 'RTX 5080、16 GB VRAM。14〜24Bモデルを約130トークン/秒で実行。推奨。' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$6,999 street)', 'description': 'RTX 5090、32 GB VRAM。一部CPUオフロードで70BをQ4_K_Mで実行。7B Q4_0モデルで290.0 tok/s。悪化するメモリ不足により価格は$1,999のMSRPを大きく上回る水準のままです。' },
@@ -7921,7 +7921,7 @@ schema: {
         'numberOfItems': 7,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': '预算型 (~$829)', 'description': 'RTX 5060 Ti，16 GB 显存。以 ~60 tokens/sec 运行 7-13B 模型。' },
-          { '@type': 'ListItem', 'position': 2, 'name': '主流型 (~$919)', 'description': 'RTX 5070，12 GB 显存。以 ~90 tokens/sec 运行 7-14B 模型。性价比较高。' },
+          { '@type': 'ListItem', 'position': 2, 'name': '主流型 (~$919)', 'description': 'RTX 5070，12 GB 显存。以 ~80 tokens/sec 运行 7-14B 模型。性价比较高。' },
           { '@type': 'ListItem', 'position': 3, 'name': '中端 (~$1,399)', 'description': 'RTX 5070 Ti，16 GB 显存。以 ~110 tokens/sec 运行 14-24B 模型。稳健性能。' },
           { '@type': 'ListItem', 'position': 4, 'name': '高端 (~$1,999)', 'description': 'RTX 5080，16 GB 显存。以 ~130 tokens/sec 运行 14-24B 模型。推荐。' },
           { '@type': 'ListItem', 'position': 5, 'name': '顶级 (街价 ~$6,999)', 'description': 'RTX 5090，32 GB 显存。以部分 CPU 卸载运行 Q4_K_M 下的 70B。7B Q4_0 模型下 290.0 tok/s。持续恶化的内存短缺使价格远高于 $1,999 MSRP。' },
@@ -8757,7 +8757,7 @@ schema: {
         'numberOfItems': 7,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': '예산형(~$829)', 'description': '16GB VRAM의 RTX 5060 Ti. 7~13B 모델을 ~60 tok/sec로 실행.' },
-          { '@type': 'ListItem', 'position': 2, 'name': '메인스트림(~$919)', 'description': '12GB VRAM의 RTX 5070. 7~14B 모델을 ~90 tok/sec로 실행. 가격 대비 성능이 뛰어난 선택.' },
+          { '@type': 'ListItem', 'position': 2, 'name': '메인스트림(~$919)', 'description': '12GB VRAM의 RTX 5070. 7~14B 모델을 ~80 tok/sec로 실행. 가격 대비 성능이 뛰어난 선택.' },
           { '@type': 'ListItem', 'position': 3, 'name': '중급(~$1,399)', 'description': '16GB VRAM의 RTX 5070 Ti. 14~24B 모델을 ~110 tok/sec로 실행. 안정적인 성능.' },
           { '@type': 'ListItem', 'position': 4, 'name': '고급(~$1,999)', 'description': '16GB VRAM의 RTX 5080. 14~24B 모델을 ~130 tok/sec로 실행. 추천.' },
           { '@type': 'ListItem', 'position': 5, 'name': '최상급(~$6,999 실거래가)', 'description': '32GB VRAM의 RTX 5090. 일부 CPU 오프로드로 Q4_K_M에서 70B를 실행. 7B Q4_0 모델에서 290.0 tok/s. 공급 부족 심화로 가격이 MSRP $1,999를 크게 웃도는 수준으로 유지되고 있습니다.' },

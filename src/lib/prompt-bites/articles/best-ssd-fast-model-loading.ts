@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     readTime: '4分で読める',
     leadAnswerBlock:
-      '2TBのPCIe Gen4 NVMe SSDが、ローカルLLMを高速に読み込むための当サイトのおすすめです。ベストピックはSamsung 990 Pro 2TB、ほぼ同等の代替品としてWD Black SN850X 2TBがあります。高速NVMeはモデルの起動や切り替えにかかる待ち時間を数十秒から数秒に短縮しますが、モデルが動作を開始した後のトークン生成速度には影響しません。それを決めるのはGPUとメモリ帯域幅であり、SSDではありません。',
+      '2TBのPCIe Gen4 NVMe SSDが、ローカルLLMを高速に読み込むための当サイトのおすすめです。ベストピックはSamsung 990 Pro 2TB、ほぼ同等の代替品としてWD Black SN850X 2TBがあります。高速NVMeはモデルの起動や切り替えにかかる待ち時間を数十秒から数秒に短縮しますが、モデルが動作を開始した後のトークン生成速度には影響しません。それを決めるのはGPUとメモリ帯域幅であり、SSDではありません。価格は米ドル表記です。価格は地域や販売店により異なります。',
     toc: [
       { label: 'ベストピック：Samsung 990 Pro 2 TB', anchor: '#best-pick' },
       { label: 'SSD速度と推論速度の違い', anchor: '#loading-vs-inference' },
@@ -1071,7 +1071,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Leitura relacionada',
         items: [
-          '[Melhor GPU por menos de $600 para LLMs locais](/pt/prompt-bites/best-gpu-under-600-local-llm) — combine um SSD rápido com a GPU certa',
+          '[Melhor GPU por menos de $600 para LLMs locais](/pt/prompt-bites/best-gpu-under-600-local-llm) — combine um SSD rápido com a GPU certa Preços em dólares; os preços no Brasil podem variar.',
           '[Melhor mini PC para LLM local](/pt/prompt-bites/best-mini-pc-for-local-llm) — muitos mini PCs incluem SSDs mais lentos',
           '[Quanta RAM um modelo 7B precisa?](/pt/prompt-bites/how-much-ram-for-7b-model) — a RAM importa mais do que o SSD para a velocidade de inferência',
           '[Melhor NAS e armazenamento para modelos de IA locais](/pt/power-local-llm/best-nas-storage-local-ai-models-2026) — para 4 TB+ e vários modelos',
@@ -1250,7 +1250,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Lectura relacionada',
         items: [
-          '[Mejor GPU por menos de $600 para LLMs locales](/es/prompt-bites/best-gpu-under-600-local-llm) — combina un SSD rápido con la GPU adecuada',
+          '[Mejor GPU por menos de $600 para LLMs locales](/es/prompt-bites/best-gpu-under-600-local-llm) — combina un SSD rápido con la GPU adecuada Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
           '[Mejor mini PC para LLM local](/es/prompt-bites/best-mini-pc-for-local-llm) — muchos mini PCs incluyen SSDs más lentos',
           '[¿Cuánta RAM necesita un modelo 7B?](/es/prompt-bites/how-much-ram-for-7b-model) — la RAM importa más que el SSD para la velocidad de inferencia',
           '[Mejor NAS y almacenamiento para modelos de IA locales](/es/power-local-llm/best-nas-storage-local-ai-models-2026) — para 4 TB+ y varios modelos',
@@ -1624,7 +1624,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: '관련 읽을거리',
         items: [
-          '[로컬 LLM용 $600 이하 최고의 GPU](/ko/prompt-bites/best-gpu-under-600-local-llm) — 빠른 SSD와 적합한 GPU를 함께 구성하십시오',
+          '[로컬 LLM용 $600 이하 최고의 GPU](/ko/prompt-bites/best-gpu-under-600-local-llm) — 빠른 SSD와 적합한 GPU를 함께 구성하십시오 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
           '[로컬 LLM을 위한 최고의 미니 PC](/ko/prompt-bites/best-mini-pc-for-local-llm) — 많은 미니 PC에는 느린 SSD가 기본 탑재됩니다',
           '[7B 모델에는 RAM이 얼마나 필요합니까?](/ko/prompt-bites/how-much-ram-for-7b-model) — 추론 속도에는 SSD보다 RAM이 더 중요합니다',
           '[로컬 AI 모델을 위한 최고의 NAS 및 스토리지](/ko/power-local-llm/best-nas-storage-local-ai-models-2026) — 4TB 이상 및 다중 모델 라이브러리용',

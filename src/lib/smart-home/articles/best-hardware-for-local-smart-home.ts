@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Beste Hardware für ein lokales Smart Home + lokale KI (2026)',
     seoTitle: 'Beste Hardware: lokales Smart Home + KI (2026)',
     intro:
-      'Die beste Hardware für ein lokales Smart Home folgt einer Entscheidung: Ein Mini-PC mit Intel N100/N150 oder ein Raspberry Pi 5 betreibt den Home-Assistant-Hub, eine Intel-iGPU (OpenVINO) oder ein Hailo-8L-M.2-Modul beschleunigt die Frigate-Kameraerkennung, eine SSD oder ein NAS speichert die Aufnahmen, und ein gebrauchtes RTX-3090-Gerät ist der Aufstieg für ein lokales LLM. Dieser Leitfaden wählt jede Schicht mit Richtpreisen für 2026 und hilft bei der Wahl zwischen nur-HA und HA-plus-KI, damit Sie nur einmal statt zweimal kaufen.',
+      'Die beste Hardware für ein lokales Smart Home folgt einer Entscheidung: Ein Mini-PC mit Intel N100/N150 oder ein Raspberry Pi 5 betreibt den Home-Assistant-Hub, eine Intel-iGPU (OpenVINO) oder ein Hailo-8L-M.2-Modul beschleunigt die Frigate-Kameraerkennung, eine SSD oder ein NAS speichert die Aufnahmen, und ein gebrauchtes RTX-3090-Gerät ist der Aufstieg für ein lokales LLM. Dieser Leitfaden wählt jede Schicht mit Richtpreisen für 2026 und hilft bei der Wahl zwischen nur-HA und HA-plus-KI, damit Sie nur einmal statt zweimal kaufen. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
     metaDescription:
       'Beste Hardware für lokales Smart Home + KI 2026: Intel-N100-Mini-PC oder Raspberry Pi 5 als Hub, Frigate-Beschleuniger (Intel iGPU/Hailo), SSD-Speicher, LLM-Aufstieg. Richtpreise 2026.',
     twitterDescription:
@@ -1442,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '목표': 'HA + 더 큰 로컬 LLM', '구매할 것': '[중고 RTX 3090 서버](#server)', '예상 가격': '약 $1,500–1,725 (GPU만; 미국, InsiderLLM 2026-11-23)' },
         ],
         tableFormat: true,
-        note: '가격은 대략적인 값이며 변동됩니다 — 특히 GPU와 D램 가격은 올해 변동성이 컸습니다. RTX 3090 수치는 [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(2026-11-23자 데이터: 2026년 11월 13~23일 판매 완료 기록 225건의 중앙값 $1,650)의 eBay 미국 목록 데이터이며 견적이 아닙니다. 한국에서는 가격이 다를 수 있습니다. 미니 PC 수치는 Beelink 공식 스토어 정가와 당사 미니 PC 가이드의 N150 가격대이며 2026-10-25에 확인했습니다. 구매 전 링크된 매물의 실제 가격을 확인하십시오. 그 밖의 가격은 대략적인 참고값이며 견적이 아닙니다. 일부 링크 페이지에는 가격이 없거나 다를 수 있으므로 구매 전에 현재 판매처를 확인하십시오.',
+        note: '가격은 대략적인 값이며 변동됩니다 — 특히 GPU와 D램 가격은 올해 변동성이 컸습니다. RTX 3090 수치는 [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(2026-11-23자 데이터: 2026년 11월 13~23일 판매 완료 기록 225건의 중앙값 $1,650)의 eBay 미국 목록 데이터이며 견적이 아닙니다. 한국에서는 가격이 다를 수 있습니다. 미니 PC 수치는 Beelink 공식 스토어 정가와 당사 미니 PC 가이드의 N150 가격대이며 2026-10-25에 확인했습니다. 구매 전 링크된 매물의 실제 가격을 확인하십시오. 그 밖의 가격은 대략적인 참고값이며 견적이 아닙니다. 일부 링크 페이지에는 가격이 없거나 다를 수 있으므로 구매 전에 현재 판매처를 확인하십시오. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         callouts: [
           { type: 'tip', text: '로컬 AI를 원할지 아직 확실하지 않습니까? 비싼 기기를 사기 전에 [과소비하지 않기](#dont-overspend)를 참조하십시오.' },
         ],
@@ -1698,7 +1698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Meilleur Matériel pour une Maison Connectée Locale + IA Locale (2026)',
     seoTitle: 'Meilleur Matériel : Maison Connectée Locale + IA (2026)',
     intro:
-      'Le meilleur matériel pour une maison connectée locale suit une seule logique : un mini-PC Intel N100/N150 ou une Raspberry Pi 5 fait tourner le hub Home Assistant, une iGPU Intel (OpenVINO) ou un module Hailo-8L M.2 accélère la détection de caméras Frigate, un SSD ou un NAS stocke les enregistrements, et un boîtier RTX 3090 d\'occasion constitue la montée en gamme pour un LLM local. Ce guide détaille chaque couche, avec des prix indicatifs pour 2026, et vous aide à choisir entre HA seul et HA plus IA pour n\'acheter qu\'une fois, pas deux.',
+      'Le meilleur matériel pour une maison connectée locale suit une seule logique : un mini-PC Intel N100/N150 ou une Raspberry Pi 5 fait tourner le hub Home Assistant, une iGPU Intel (OpenVINO) ou un module Hailo-8L M.2 accélère la détection de caméras Frigate, un SSD ou un NAS stocke les enregistrements, et un boîtier RTX 3090 d\'occasion constitue la montée en gamme pour un LLM local. Ce guide détaille chaque couche, avec des prix indicatifs pour 2026, et vous aide à choisir entre HA seul et HA plus IA pour n\'acheter qu\'une fois, pas deux. Prix en dollars US ; les prix en France peuvent varier.',
     metaDescription:
       'Meilleur matériel maison connectée locale + IA 2026 : mini-PC Intel N100 ou Raspberry Pi 5 comme hub, accélérateur Frigate (iGPU Intel/Hailo), stockage SSD, montée en gamme LLM. Prix indicatifs.',
     twitterDescription:
@@ -2116,7 +2116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '目的': 'HA＋より大きなローカルLLM', 'これを買う': '[中古 RTX 3090 サーバー](#server)', '目安価格': '約$1,500〜1,725（GPUのみ；米国、InsiderLLM 2026-11-23）' },
         ],
         tableFormat: true,
-        note: '価格は目安で変動します——特に GPU とDRAMの価格は今年変動が大きいです。RTX 3090の数値は[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（2026-11-23付のデータ：2026年11月13〜23日の販売済み出品225件の中央値は$1,650）にあるeBay米国の出品データで、見積もりではありません。日本での価格は税や輸入コストにより異なります。ミニPCの数値は Beelink 公式ストアの定価と当サイトのミニPCガイドの N150 価格帯で、2026-10-25に確認したものです。購入前にリンク先の実際の価格を確認してください。 その他の価格は大まかな目安で、見積もりではありません。リンク先に価格がない、または異なる場合があるため、購入前に現在の販売店で確認してください。すべての価格は米国の参考価格（USD）であり、お住まいの国では異なる場合があります。',
+        note: '価格は目安で変動します——特に GPU とDRAMの価格は今年変動が大きいです。RTX 3090の数値は[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（2026-11-23付のデータ：2026年11月13〜23日の販売済み出品225件の中央値は$1,650）にあるeBay米国の出品データで、見積もりではありません。日本での価格は税や輸入コストにより異なります。ミニPCの数値は Beelink 公式ストアの定価と当サイトのミニPCガイドの N150 価格帯で、2026-10-25に確認したものです。購入前にリンク先の実際の価格を確認してください。 その他の価格は大まかな目安で、見積もりではありません。リンク先に価格がない、または異なる場合があるため、購入前に現在の販売店で確認してください。すべての価格は米国の参考価格（USD）であり、お住まいの国では異なる場合があります。価格は米ドル表記です。価格は地域や販売店により異なります。',
         callouts: [
           { type: 'tip', text: 'ローカルAIが欲しいかまだ迷っている方は、高価な機器を買う前に[買いすぎない](#dont-overspend)を確認してください。' },
         ],

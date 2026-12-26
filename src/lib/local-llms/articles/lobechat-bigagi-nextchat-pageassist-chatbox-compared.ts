@@ -275,7 +275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Best Local LLM Frontends](/local-llms/best-local-llm-frontends) -- Comparison of Open WebUI, Enchanted UI, Jan AI, and Continue.dev, a different set of local LLM chat interfaces.',
+          '[Best Local LLM Frontends](/local-llms/best-local-llm-frontends) -- Comparison of Open WebUI, Enchanted UI, Jan AI, and Continue.dev (discontinued), a different set of local LLM chat interfaces.',
           '[How to Install Ollama](/local-llms/how-to-install-ollama) -- Setup guide for the local model server most of these frontends connect to.',
           '[Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) -- Comparison of the two most popular local model runtimes.',
           '[Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) -- How the OpenAI-compatible endpoint that most of these apps use actually works.',
@@ -565,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Literatur',
         items: [
-          '[Beste lokale LLM-Frontends](/de/local-llms/best-local-llm-frontends) -- Vergleich von Open WebUI, Enchanted UI, Jan AI und Continue.dev, eine andere Auswahl lokaler LLM-Chat-Oberflächen.',
+          '[Beste lokale LLM-Frontends](/de/local-llms/best-local-llm-frontends) -- Vergleich von Open WebUI, Enchanted UI, Jan AI und Continue.dev (eingestellt), eine andere Auswahl lokaler LLM-Chat-Oberflächen.',
           '[Ollama installieren](/de/local-llms/how-to-install-ollama) -- Einrichtungsanleitung für den lokalen Modellserver, mit dem sich die meisten dieser Frontends verbinden.',
           '[Ollama vs. LM Studio](/de/local-llms/ollama-vs-lm-studio) -- Vergleich der zwei beliebtesten lokalen Modell-Laufzeitumgebungen.',
           '[Lokale LLM OpenAI-kompatible API](/de/local-llms/local-llm-openai-compatible-api) -- Wie der OpenAI-kompatible Endpunkt funktioniert, den die meisten dieser Apps nutzen.',
@@ -852,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Meilleurs frontends LLM locaux](/fr/local-llms/best-local-llm-frontends) -- Comparatif d\'Open WebUI, Enchanted UI, Jan AI et Continue.dev, un ensemble différent d\'interfaces de chat LLM local.',
+          '[Meilleurs frontends LLM locaux](/fr/local-llms/best-local-llm-frontends) -- Comparatif d\'Open WebUI, Enchanted UI, Jan AI et Continue.dev (abandonné), un ensemble différent d\'interfaces de chat LLM local.',
           '[Comment installer Ollama](/fr/local-llms/how-to-install-ollama) -- Guide d\'installation du serveur de modèle local auquel se connectent la plupart de ces frontends.',
           '[Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio) -- Comparatif des deux moteurs de modèle local les plus populaires.',
           '[API compatible OpenAI pour LLM local](/fr/local-llms/local-llm-openai-compatible-api) -- Comment fonctionne le point de terminaison compatible OpenAI utilisé par la plupart de ces applications.',
@@ -1139,7 +1139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[ベストなローカルLLMフロントエンド](/ja/local-llms/best-local-llm-frontends) -- Open WebUI、Enchanted UI、Jan AI、Continue.devの比較。このガイドとは別のローカルLLMチャットインターフェース群。',
+          '[ベストなローカルLLMフロントエンド](/ja/local-llms/best-local-llm-frontends) -- Open WebUI、Enchanted UI、Jan AI、Continue.dev（開発終了）の比較。このガイドとは別のローカルLLMチャットインターフェース群。',
           '[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) -- これらのフロントエンドの多くが接続するローカルモデルサーバーのセットアップガイド。',
           '[Ollama vs LM Studio](/ja/local-llms/ollama-vs-lm-studio) -- 最も人気のある2つのローカルモデル実行環境の比較。',
           '[ローカルLLM OpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) -- これらのアプリの多くが使用するOpenAI互換エンドポイントの仕組み。',
@@ -1426,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[最佳本地 LLM 前端](/zh/local-llms/best-local-llm-frontends) -- Open WebUI、Enchanted UI、Jan AI 和 Continue.dev 的对比,与本指南不同的一组本地 LLM 聊天界面。',
+          '[最佳本地 LLM 前端](/zh/local-llms/best-local-llm-frontends) -- Open WebUI、Enchanted UI、Jan AI 和 Continue.dev（已停止开发） 的对比,与本指南不同的一组本地 LLM 聊天界面。',
           '[如何安装 Ollama](/zh/local-llms/how-to-install-ollama) -- 这些前端中大多数所连接的本地模型服务器的安装指南。',
           '[Ollama 对比 LM Studio](/zh/local-llms/ollama-vs-lm-studio) -- 两款最受欢迎的本地模型运行环境对比。',
           '[本地 LLM OpenAI 兼容 API](/zh/local-llms/local-llm-openai-compatible-api) -- 这些应用中大多数所使用的 OpenAI 兼容端点的工作原理。',
@@ -1713,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Mejores frontends de LLM local](/es/local-llms/best-local-llm-frontends) -- Comparativa de Open WebUI, Enchanted UI, Jan AI y Continue.dev, un conjunto distinto de interfaces de chat LLM local.',
+          '[Mejores frontends de LLM local](/es/local-llms/best-local-llm-frontends) -- Comparativa de Open WebUI, Enchanted UI, Jan AI y Continue.dev (descontinuado), un conjunto distinto de interfaces de chat LLM local.',
           '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- Guía de instalación del servidor de modelo local al que se conectan la mayoría de estos frontends.',
           '[Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio) -- Comparativa de los dos motores de modelo local más populares.',
           '[API compatible con OpenAI para LLM local](/es/local-llms/local-llm-openai-compatible-api) -- Cómo funciona el endpoint compatible con OpenAI que usan la mayoría de estas apps.',
@@ -2000,7 +2000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Melhores frontends de LLM local](/pt/local-llms/best-local-llm-frontends) -- Comparativo de Open WebUI, Enchanted UI, Jan AI e Continue.dev, um conjunto diferente de interfaces de chat LLM local.',
+          '[Melhores frontends de LLM local](/pt/local-llms/best-local-llm-frontends) -- Comparativo de Open WebUI, Enchanted UI, Jan AI e Continue.dev (descontinuado), um conjunto diferente de interfaces de chat LLM local.',
           '[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Guia de instalação do servidor de modelo local ao qual a maioria desses frontends se conecta.',
           '[Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio) -- Comparativo dos dois ambientes de execução de modelo local mais populares.',
           '[API compatível com OpenAI para LLM local](/pt/local-llms/local-llm-openai-compatible-api) -- Como funciona o endpoint compatível com OpenAI usado pela maioria desses apps.',
@@ -2287,7 +2287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[أفضل واجهات LLM محلية](/ar/local-llms/best-local-llm-frontends) -- مقارنة Open WebUI وEnchanted UI وJan AI وContinue.dev، مجموعة مختلفة من واجهات دردشة LLM المحلية.',
+          '[أفضل واجهات LLM محلية](/ar/local-llms/best-local-llm-frontends) -- مقارنة Open WebUI وEnchanted UI وJan AI وContinue.dev (متوقف)، مجموعة مختلفة من واجهات دردشة LLM المحلية.',
           '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- دليل إعداد خادم النموذج المحلي الذي تتصل به معظم هذه الواجهات.',
           '[Ollama مقابل LM Studio](/ar/local-llms/ollama-vs-lm-studio) -- مقارنة بين أشهر بيئتي تشغيل نماذج محلية.',
           '[واجهة برمجة LLM المحلية المتوافقة مع OpenAI](/ar/local-llms/local-llm-openai-compatible-api) -- كيف تعمل نقطة النهاية المتوافقة مع OpenAI التي تستخدمها معظم هذه التطبيقات.',
@@ -2574,7 +2574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[최고의 로컬 LLM 프론트엔드](/ko/local-llms/best-local-llm-frontends) -- Open WebUI, Enchanted UI, Jan AI, Continue.dev를 비교하며, 이 가이드와는 다른 로컬 LLM 채팅 인터페이스를 모아 놓았습니다.',
+          '[최고의 로컬 LLM 프론트엔드](/ko/local-llms/best-local-llm-frontends) -- Open WebUI, Enchanted UI, Jan AI, Continue.dev(개발 중단)를 비교하며, 이 가이드와는 다른 로컬 LLM 채팅 인터페이스를 모아 놓았습니다.',
           '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- 이 프론트엔드 대부분이 연결하는 로컬 모델 서버의 설치 방법을 안내합니다.',
           '[Ollama vs LM Studio](/ko/local-llms/ollama-vs-lm-studio) -- 가장 인기 있는 두 로컬 모델 실행 환경을 비교합니다.',
           '[로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) -- 이 앱들 대부분이 사용하는 OpenAI 호환 엔드포인트의 작동 방식을 설명합니다.',

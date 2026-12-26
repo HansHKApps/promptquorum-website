@@ -1322,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '初心者向けローカルAIアプリ6つ：ターミナルなし、すぐに使える',
     seoTitle: 'ターミナル不要でローカルAIを始める方法（2026年版）：初心者が実際に10分で使えた6アプリ完全レビュー',
-    intro: 'Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioは、技術に詳しくない人でも10分以内に導入して会話できる6つのローカルAIアプリです。ターミナル、Python、Dockerは不要です。GPT4Allは4クリックで会話でき、Janは解析データの収集前に確認し、Atomic Chatはスマホ本体でモデルを動かすiPhone・Android版を備え、Mstyは分割画面、AnythingLLM Desktopは文書チャット、LM StudioはApple Silicon搭載MacでのMLXモデルに対応します。',
+    intro: 'Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioは、技術に詳しくない人でも10分以内に導入して会話できる6つのローカルAIアプリです。ターミナル、Python、Dockerは不要です。GPT4Allは4クリックで会話でき、Janは解析データの収集前に確認し、Atomic Chatはスマホ本体でモデルを動かすiPhone・Android版を備え、Mstyは分割画面、AnythingLLM Desktopは文書チャット、LM StudioはApple Silicon搭載MacでのMLXモデルに対応します。価格は米ドル表記です。価格は地域や販売店により異なります。',
     metaDescription: 'ターミナルコマンドなし、Pythonなし、Dockerなし。初心者が10分以内で導入できるローカルAIアプリを6つ厳選。実際の非技術ユーザーで動作検証。Windows・Mac・Linux対応。',
     twitterDescription: 'ターミナルを開かずに動作するローカルAIアプリ6つ。初心者ペルソナ別に分類。2026年5月にテスト済み。',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
@@ -2845,7 +2845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       greencube: {
         id: 'greencube',
         title: 'Também no Windows, pago: GreenCube',
-        content: '**O GreenCube é um aplicativo pago para Windows que, segundo o desenvolvedor, ajusta o modelo ao seu PC e se configura sozinho.** Custa € 19,99 (US$ 19,99) em pagamento único, exige Windows 10 ou 11 com 8 GB de RAM ou mais e pede um login, uma única vez, para baixar o modelo. A versão mais recente é a 0.1.54 (11 de dezembro de 2026). A PromptQuorum não o instalou nem testou.',
+        content: '**O GreenCube é um aplicativo pago para Windows que, segundo o desenvolvedor, ajusta o modelo ao seu PC e se configura sozinho.** Custa € 19,99 (US$ 19,99) em pagamento único, exige Windows 10 ou 11 com 8 GB de RAM ou mais e pede um login, uma única vez, para baixar o modelo. A versão mais recente é a 0.1.54 (11 de dezembro de 2026). A PromptQuorum não o instalou nem testou. Preços em dólares; os preços no Brasil podem variar.',
         items: [
           '**O que faz:** segundo o desenvolvedor, chat, código, geração de imagens (com 12 GB de RAM ou mais) e leitura de arquivos. Depois do primeiro download funciona offline, a menos que você use recursos online.',
           '**Modelos que você já tem:** desde a versão 0.1.54 é possível usar seu próprio arquivo .gguf ou um modelo baixado com LM Studio, Ollama, Jan ou GPT4All ([changelog do desenvolvedor](https://blog.greencube.app/blog/changelog/0-1-54)).',
@@ -3494,7 +3494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     slug: 'local-ai-app-non-technical-users',
     title: '비전문가를 위한 로컬 AI: 터미널 없이 바로 작동하는 앱 6가지',
     seoTitle: '터미널 없이 작동하는 로컬 AI 앱 6가지 (2026)',
-    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio는 비전문가도 10분 안에 설치해 대화할 수 있는 로컬 AI 앱 여섯 가지입니다. 터미널, Python, Docker가 필요 없습니다. GPT4All은 4번 클릭으로 대화를 시작하고, Jan은 분석 데이터를 수집하기 전에 동의를 구하며, Atomic Chat은 휴대폰에서 직접 모델을 실행하는 iPhone·Android 앱을 제공합니다. Msty는 분할 화면, AnythingLLM Desktop은 문서 채팅, LM Studio는 Apple Silicon Mac의 MLX 모델을 지원합니다.',
+    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio는 비전문가도 10분 안에 설치해 대화할 수 있는 로컬 AI 앱 여섯 가지입니다. 터미널, Python, Docker가 필요 없습니다. GPT4All은 4번 클릭으로 대화를 시작하고, Jan은 분석 데이터를 수집하기 전에 동의를 구하며, Atomic Chat은 휴대폰에서 직접 모델을 실행하는 iPhone·Android 앱을 제공합니다. Msty는 분할 화면, AnythingLLM Desktop은 문서 채팅, LM Studio는 Apple Silicon Mac의 MLX 모델을 지원합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
     metaDescription: '터미널 없음, Python 없음, Docker 없음: 비전문가도 10분 안에 설치할 수 있는 로컬 AI 앱 6가지. 2026년 실제 초보자와 함께 테스트 완료.',
     twitterDescription: '터미널을 한 번도 열지 않고 작동하는 로컬 AI 앱 6가지 — 초보자 프로필별 순위. 2026년 5월 테스트 완료.',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],

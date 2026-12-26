@@ -426,7 +426,7 @@ generate(model, tokenizer, prompt=prompt, max_tokens=200, verbose=True)`,
       ultraProjections: {
         id: 'ultra-projections',
         title: 'M5 Ultra: precio y velocidad estimada',
-        content: 'El Mac Studio M5 Ultra parte de $5,499 con 96 GB (precio de EE. UU.), disponible desde el 22 de septiembre de 2026. MacRumors informó el 28 de octubre de 2026 de que la configuración de 512 GB podía pedirse desde $22,299 ([MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)). Las velocidades siguientes son estimaciones calculadas con el mismo método, no mediciones.',
+        content: 'El Mac Studio M5 Ultra parte de $5,499 con 96 GB (precio de EE. UU.), disponible desde el 22 de septiembre de 2026. MacRumors informó el 28 de octubre de 2026 de que la configuración de 512 GB podía pedirse desde $22,299 ([MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)). Las velocidades siguientes son estimaciones calculadas con el mismo método, no mediciones. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         columns: ['Especificación', 'M5 Ultra'],
         rows: [
           { 'Especificación': 'Memoria unificada máx.', 'M5 Ultra': '512 GB' },
@@ -920,7 +920,7 @@ generate(model, tokenizer, prompt=prompt, max_tokens=200, verbose=True)`,
       ultraProjections: {
         id: 'ultra-projections',
         title: 'M5 Ultra: preço e velocidade estimada',
-        content: 'O Mac Studio M5 Ultra começa em US$ 5.499 com 96 GB (preço dos EUA), disponível a partir de 22 de setembro de 2026. O MacRumors informou em 28 de outubro de 2026 que a configuração de 512 GB podia ser encomendada a partir de US$ 22.299 ([MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)). As velocidades abaixo são estimativas calculadas pelo mesmo método, não medições.',
+        content: 'O Mac Studio M5 Ultra começa em US$ 5.499 com 96 GB (preço dos EUA), disponível a partir de 22 de setembro de 2026. O MacRumors informou em 28 de outubro de 2026 que a configuração de 512 GB podia ser encomendada a partir de US$ 22.299 ([MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)). As velocidades abaixo são estimativas calculadas pelo mesmo método, não medições. Preços em dólares; os preços no Brasil podem variar.',
         columns: ['Especificação', 'M5 Ultra'],
         rows: [
           { 'Especificação': 'Memória unificada máx.', 'M5 Ultra': '512 GB' },
@@ -2052,7 +2052,7 @@ generate(model, tokenizer, prompt=prompt, max_tokens=200, verbose=True)`,
       ultraProjections: {
         id: 'ultra-projections',
         title: 'M5 Ultra: 가격과 예상 속도',
-        content: 'Mac Studio M5 Ultra는 96 GB 구성이 $5,499부터이며(미국 가격) 2026년 9월 22일부터 공급됩니다. MacRumors는 2026년 10월 28일 512 GB 구성을 $22,299부터 주문할 수 있다고 보도했습니다([MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)). 아래 속도는 같은 방법으로 계산한 추정값이며 측정값이 아닙니다.',
+        content: 'Mac Studio M5 Ultra는 96 GB 구성이 $5,499부터이며(미국 가격) 2026년 9월 22일부터 공급됩니다. MacRumors는 2026년 10월 28일 512 GB 구성을 $22,299부터 주문할 수 있다고 보도했습니다([MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)). 아래 속도는 같은 방법으로 계산한 추정값이며 측정값이 아닙니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         columns: ['사양', 'M5 Ultra'],
         rows: [
           { '사양': '최대 통합 메모리', 'M5 Ultra': '512 GB' },

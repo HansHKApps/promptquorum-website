@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Pull the model with an explicit size tag', whyItMatters: 'Always specify the size: `qwen2.5:7b`, `qwen2.5:14b`, `qwen2.5:32b`, or `qwen3.6:27b` for the flagship. The untagged `qwen2.5` resolves to the 7B model but may change between Ollama releases.' },
           { title: 'Run the model', whyItMatters: '`ollama run qwen2.5:7b` opens an interactive chat. Type your prompt and press Enter. Close with `/bye`.' },
           { title: 'Set context window if needed', whyItMatters: 'The Ollama library lists a 40K context window for Qwen3, 32K for Qwen2.5 and 256K for Qwen 3.6. To use 128K context on a 7B model, start `ollama run qwen2.5:7b`, then type `/set parameter num_ctx 131072` in the session. This requires more VRAM.' },
-          { title: 'Test the API endpoint', whyItMatters: 'Ollama exposes an OpenAI-compatible API. Applications like PromptQuorum, Continue.dev, and Open WebUI connect directly to `http://localhost:11434/v1`.' },
+          { title: 'Test the API endpoint', whyItMatters: 'Ollama exposes an OpenAI-compatible API. Applications like PromptQuorum, Continue.dev (discontinued), and Open WebUI connect directly to `http://localhost:11434/v1`.' },
         ],
         codeBlock: `# Install Ollama (Linux)
 curl -fsSL https://ollama.com/install.sh | sh
@@ -671,7 +671,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { title: 'Descargar el modelo con una etiqueta de tamaño explícita', whyItMatters: 'Especifica siempre el tamaño: `qwen2.5:7b`, `qwen2.5:14b`, `qwen2.5:32b`. El `qwen2.5` sin etiquetar se resuelve al modelo 7B, pero puede cambiar entre versiones de Ollama.' },
           { title: 'Ejecutar el modelo', whyItMatters: '`ollama run qwen2.5:7b` abre un chat interactivo. Escribe tu prompt y pulsa Enter. Cierra con `/bye`.' },
           { title: 'Ajustar la ventana de contexto si es necesario', whyItMatters: 'La biblioteca de Ollama indica una ventana de contexto de 40K para Qwen3, 32K para Qwen2.5 y 256K para Qwen 3.6. Para usar un contexto de 128K en un modelo 7B, inicia `ollama run qwen2.5:7b` y escribe `/set parameter num_ctx 131072` en la sesión. Esto requiere más VRAM.' },
-          { title: 'Probar el endpoint de la API', whyItMatters: 'Ollama expone una API compatible con OpenAI. Aplicaciones como PromptQuorum, Continue.dev y Open WebUI se conectan directamente a `http://localhost:11434/v1`.' },
+          { title: 'Probar el endpoint de la API', whyItMatters: 'Ollama expone una API compatible con OpenAI. Aplicaciones como PromptQuorum, Continue.dev (descontinuado) y Open WebUI se conectan directamente a `http://localhost:11434/v1`.' },
         ],
         codeBlock: `# Instalar Ollama (Linux)
 curl -fsSL https://ollama.com/install.sh | sh
@@ -1073,7 +1073,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { title: 'نزّل النموذج بوسم حجم صريح', whyItMatters: 'حدّد الحجم دائمًا: `qwen2.5:7b`، `qwen2.5:14b`، `qwen2.5:32b`. يُحل `qwen2.5` غير الموسوم إلى نموذج 7B، لكنه قد يتغير بين إصدارات Ollama.' },
           { title: 'شغّل النموذج', whyItMatters: '`ollama run qwen2.5:7b` يفتح دردشة تفاعلية. اكتب أمرك واضغط Enter. أغلق بـ `/bye`.' },
           { title: 'اضبط نافذة السياق عند الحاجة', whyItMatters: 'تذكر مكتبة Ollama نافذة سياق بطول 40K لـ Qwen3 و32K لـ Qwen2.5 و256K لـ Qwen 3.6. لاستخدام سياق 128K على نموذج 7B، شغّل `ollama run qwen2.5:7b` ثم اكتب `/set parameter num_ctx 131072` داخل الجلسة. يتطلب هذا مزيدًا من VRAM.' },
-          { title: 'اختبر نقطة نهاية API', whyItMatters: 'يكشف Ollama واجهة API متوافقة مع OpenAI. تتصل تطبيقات مثل PromptQuorum وContinue.dev وOpen WebUI مباشرة بـ `http://localhost:11434/v1`.' },
+          { title: 'اختبر نقطة نهاية API', whyItMatters: 'يكشف Ollama واجهة API متوافقة مع OpenAI. تتصل تطبيقات مثل PromptQuorum وContinue.dev (متوقف) وOpen WebUI مباشرة بـ `http://localhost:11434/v1`.' },
         ],
         codeBlock: `# Install Ollama (Linux)
 curl -fsSL https://ollama.com/install.sh | sh
@@ -1475,7 +1475,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { title: 'Baixar o modelo com uma tag de tamanho explícita', whyItMatters: 'Sempre especifique o tamanho: `qwen2.5:7b`, `qwen2.5:14b`, `qwen2.5:32b`. O `qwen2.5` sem tag resolve para o modelo 7B, mas pode mudar entre versões do Ollama.' },
           { title: 'Executar o modelo', whyItMatters: '`ollama run qwen2.5:7b` abre um chat interativo. Digite seu prompt e pressione Enter. Feche com `/bye`.' },
           { title: 'Ajustar a janela de contexto se necessário', whyItMatters: 'A biblioteca do Ollama indica uma janela de contexto de 40K para o Qwen3, 32K para o Qwen2.5 e 256K para o Qwen 3.6. Para usar um contexto de 128K em um modelo 7B, inicie `ollama run qwen2.5:7b` e digite `/set parameter num_ctx 131072` na sessão. Isso requer mais VRAM.' },
-          { title: 'Testar o endpoint da API', whyItMatters: 'O Ollama expõe uma API compatível com OpenAI. Aplicativos como PromptQuorum, Continue.dev e Open WebUI se conectam diretamente a `http://localhost:11434/v1`.' },
+          { title: 'Testar o endpoint da API', whyItMatters: 'O Ollama expõe uma API compatível com OpenAI. Aplicativos como PromptQuorum, Continue.dev (descontinuado) e Open WebUI se conectam diretamente a `http://localhost:11434/v1`.' },
         ],
         codeBlock: `# Instalar o Ollama (Linux)
 curl -fsSL https://ollama.com/install.sh | sh
@@ -1945,7 +1945,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { title: 'Télécharger le modèle avec un tag de taille explicite', whyItMatters: 'Toujours préciser la taille : `qwen2.5:7b`, `qwen2.5:14b`, `qwen2.5:32b`. Le tag non spécifié `qwen2.5` peut changer entre les versions d\'Ollama.' },
           { title: 'Exécuter le modèle', whyItMatters: '`ollama run qwen2.5:7b` ouvre un chat interactif. Saisir la commande et appuyer sur Entrée. Quitter avec `/bye`.' },
           { title: 'Ajuster la fenêtre de contexte si nécessaire', whyItMatters: 'La bibliothèque Ollama indique une fenêtre de contexte de 40K pour Qwen3, 32K pour Qwen2.5 et 256K pour Qwen 3.6. Pour 128K : lancez `ollama run qwen2.5:7b`, puis saisissez `/set parameter num_ctx 131072` dans la session. Cela nécessite davantage de VRAM.' },
-          { title: 'Tester le point de terminaison API', whyItMatters: 'Ollama expose une API compatible OpenAI. Les applications comme PromptQuorum et Continue.dev se connectent directement à `http://localhost:11434/v1`.' },
+          { title: 'Tester le point de terminaison API', whyItMatters: 'Ollama expose une API compatible OpenAI. Les applications comme PromptQuorum et Continue.dev (abandonné) se connectent directement à `http://localhost:11434/v1`.' },
         ],
         codeBlock: `# Installer Ollama (Linux)
 curl -fsSL https://ollama.com/install.sh | sh
@@ -2350,7 +2350,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { title: 'Modell mit explizitem Größen-Tag herunterladen', whyItMatters: 'Immer die Größe angeben: `qwen2.5:7b`, `qwen2.5:14b`, `qwen2.5:32b`. Das ungetaggte `qwen2.5` löst standardmäßig das 7B-Modell auf, kann sich aber zwischen Ollama-Releases ändern.' },
           { title: 'Modell ausführen', whyItMatters: '`ollama run qwen2.5:7b` öffnet einen interaktiven Chat. Eingabe tippen und Enter drücken. Beenden mit `/bye`.' },
           { title: 'Kontextfenster bei Bedarf anpassen', whyItMatters: 'Die Ollama-Bibliothek nennt ein Kontextfenster von 40K für Qwen3, 32K für Qwen2.5 und 256K für Qwen 3.6. Für 128K-Kontext bei einem 7B-Modell: Starten Sie `ollama run qwen2.5:7b` und geben Sie in der Sitzung `/set parameter num_ctx 131072` ein. Dies benötigt mehr VRAM.' },
-          { title: 'API-Endpunkt testen', whyItMatters: 'Ollama stellt eine OpenAI-kompatible API bereit. Anwendungen wie PromptQuorum, Continue.dev und Open WebUI verbinden sich direkt mit `http://localhost:11434/v1`.' },
+          { title: 'API-Endpunkt testen', whyItMatters: 'Ollama stellt eine OpenAI-kompatible API bereit. Anwendungen wie PromptQuorum, Continue.dev (eingestellt) und Open WebUI verbinden sich direkt mit `http://localhost:11434/v1`.' },
         ],
         codeBlock: `# Ollama installieren (Linux)
 curl -fsSL https://ollama.com/install.sh | sh
@@ -2838,7 +2838,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { title: '明示的なサイズタグでモデルを取得', whyItMatters: '必ずサイズを指定してください：`qwen2.5:7b`、`qwen2.5:14b`、`qwen2.5:32b`。タグなしの`qwen2.5`はデフォルトで7Bに解決されますが、Ollamaのバージョン間で変わる可能性があります。' },
           { title: 'モデルを実行', whyItMatters: '`ollama run qwen2.5:7b`でインタラクティブチャットが開きます。プロンプトを入力してEnterキーを押します。終了は`/bye`。' },
           { title: '必要に応じてコンテキストウィンドウを設定', whyItMatters: 'Ollamaライブラリでは、コンテキストウィンドウはQwen3が40K、Qwen2.5が32K、Qwen 3.6が256Kと記載されています。128Kコンテキストを使う場合：`ollama run qwen2.5:7b`を起動し、セッション内で`/set parameter num_ctx 131072`と入力します。追加VRAMが必要になります。' },
-          { title: 'APIエンドポイントをテスト', whyItMatters: 'OllamaはOpenAI互換APIを提供します。PromptQuorum、Continue.dev、Open WebUIなどのアプリが`http://localhost:11434/v1`に直接接続できます。' },
+          { title: 'APIエンドポイントをテスト', whyItMatters: 'OllamaはOpenAI互換APIを提供します。PromptQuorum、Continue.dev（開発終了）、Open WebUIなどのアプリが`http://localhost:11434/v1`に直接接続できます。' },
         ],
         codeBlock: `# Ollamaのインストール（Linux）
 curl -fsSL https://ollama.com/install.sh | sh
@@ -3315,7 +3315,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { title: '使用明确的尺寸标签拉取模型', whyItMatters: '始终指定尺寸：`qwen2.5:7b`、`qwen2.5:14b`、`qwen2.5:32b`。无标签的`qwen2.5`默认解析为7B，但可能随Ollama版本变化。' },
           { title: '运行模型', whyItMatters: '`ollama run qwen2.5:7b`打开交互式对话。输入提示词后按Enter。输入`/bye`退出。' },
           { title: '按需设置上下文窗口', whyItMatters: 'Ollama库标注的上下文窗口为：Qwen3 40K、Qwen2.5 32K、Qwen 3.6 256K。使用128K上下文：先运行`ollama run qwen2.5:7b`，再在会话中输入`/set parameter num_ctx 131072`，但需要更多显存。' },
-          { title: '测试API端点', whyItMatters: 'Ollama提供OpenAI兼容API。PromptQuorum、Continue.dev和Open WebUI等应用可直接连接`http://localhost:11434/v1`。' },
+          { title: '测试API端点', whyItMatters: 'Ollama提供OpenAI兼容API。PromptQuorum、Continue.dev（已停止开发）和Open WebUI等应用可直接连接`http://localhost:11434/v1`。' },
         ],
         codeBlock: `# 安装Ollama（Linux）
 curl -fsSL https://ollama.com/install.sh | sh
@@ -3784,7 +3784,7 @@ curl http://localhost:11434/v1/chat/completions \\
           { title: '명시적 크기 태그로 모델 Pull', whyItMatters: '항상 크기를 명시하십시오: `qwen2.5:7b`, `qwen2.5:14b`, `qwen2.5:32b`. 태그 없는 `qwen2.5`는 7B 모델로 해석되지만 Ollama 릴리즈 간에 변경될 수 있습니다.' },
           { title: '모델 실행', whyItMatters: '`ollama run qwen2.5:7b`를 실행하면 대화형 채팅이 시작됩니다. 프롬프트를 입력하고 Enter를 누르십시오. `/bye`로 종료합니다.' },
           { title: '필요 시 컨텍스트 창 설정', whyItMatters: 'Ollama 라이브러리는 컨텍스트 창을 Qwen3 40K, Qwen2.5 32K, Qwen 3.6 256K로 표기합니다. 7B 모델에서 128K 컨텍스트를 사용하려면 `ollama run qwen2.5:7b`를 실행한 뒤 세션에서 `/set parameter num_ctx 131072`를 입력하십시오. VRAM이 더 필요합니다.' },
-          { title: 'API 엔드포인트 테스트', whyItMatters: 'Ollama는 OpenAI 호환 API를 제공합니다. PromptQuorum, Continue.dev, Open WebUI 같은 애플리케이션이 `http://localhost:11434/v1`에 직접 연결됩니다.' },
+          { title: 'API 엔드포인트 테스트', whyItMatters: 'Ollama는 OpenAI 호환 API를 제공합니다. PromptQuorum, Continue.dev(개발 중단), Open WebUI 같은 애플리케이션이 `http://localhost:11434/v1`에 직접 연결됩니다.' },
         ],
         codeBlock: `# Install Ollama (Linux)
 curl -fsSL https://ollama.com/install.sh | sh

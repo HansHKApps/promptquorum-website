@@ -618,7 +618,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'UM890 Pro ejecuta modelos 7B en la CPU; el ancho de banda limita 7B Q4 a unos 20 tok/s y la velocidad real es menor',
           'AOOSTAR GEM12 Pro + eGPU OCuLink desbloquea aceleración GPU sin PC de escritorio',
           'Mac Mini: el M5 Pro de 64 GB deja espacio de sobra para modelos 30B; el M6 base llega hasta 32 GB; ambos a la venta desde el 22 de septiembre de 2026',
-          'Beelink SER8 es la entrada más barata, unos $450, con 32 GB de RAM para 7B y 13B',
+          'Beelink SER8 es la entrada más barata, unos $450, con 32 GB de RAM para 7B y 13B Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         ],
       
         snippetBlocks: [
@@ -748,7 +748,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'UM890 Pro executa modelos 7B na CPU; a largura de banda limita o 7B Q4 a cerca de 20 tok/s e a velocidade real é menor',
           'AOOSTAR GEM12 Pro + eGPU OCuLink desbloqueia aceleração de GPU sem PC de mesa',
           'Mac Mini: o M5 Pro de 64 GB deixa bastante espaço para modelos 30B; o M6 básico chega a 32 GB; ambos disponíveis desde 22 de setembro de 2026',
-          'Beelink SER8 é a entrada mais barata, cerca de $450, com 32 GB de RAM para 7B e 13B',
+          'Beelink SER8 é a entrada mais barata, cerca de $450, com 32 GB de RAM para 7B e 13B Preços em dólares; os preços no Brasil podem variar.',
         ],
       
         snippetBlocks: [
@@ -1144,7 +1144,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             rank: 1,
             title: 'Minisforum UM890 Pro — 종합 최고',
-            content: 'Minisforum UM890 Pro는 AMD Ryzen 9 8945HS(8코어, 최대 5.2 GHz)를 탑재하고 최대 96 GB DDR5-5600 듀얼 채널 메모리를 지원합니다. Llama 3.3 70B Q4(43 GB)를 적재할 용량은 되지만 느립니다. 89.6 GB/s의 메모리 대역폭 때문에 약 2 tok/s가 한계입니다. 7B Q4 모델에서는 같은 한계가 약 20 tok/s입니다. 이는 실측이 아닌 이론적 한계이며 실제로는 더 낮습니다. Radeon 780M 내장 GPU는 [Ollama 공식 ROCm GPU 목록](https://docs.ollama.com/gpu)에 없습니다(2026년 11월 28일 확인). Ollama에는 Vulkan 백엔드도 있지만 이 칩의 검증된 속도는 없습니다. 추정 소비 전력은 대기 약 15 W, 부하 약 25–45 W입니다. 가격: 약 $500(32 GB/1 TB) ~ $620(64 GB).',
+            content: 'Minisforum UM890 Pro는 AMD Ryzen 9 8945HS(8코어, 최대 5.2 GHz)를 탑재하고 최대 96 GB DDR5-5600 듀얼 채널 메모리를 지원합니다. Llama 3.3 70B Q4(43 GB)를 적재할 용량은 되지만 느립니다. 89.6 GB/s의 메모리 대역폭 때문에 약 2 tok/s가 한계입니다. 7B Q4 모델에서는 같은 한계가 약 20 tok/s입니다. 이는 실측이 아닌 이론적 한계이며 실제로는 더 낮습니다. Radeon 780M 내장 GPU는 [Ollama 공식 ROCm GPU 목록](https://docs.ollama.com/gpu)에 없습니다(2026년 11월 28일 확인). Ollama에는 Vulkan 백엔드도 있지만 이 칩의 검증된 속도는 없습니다. 추정 소비 전력은 대기 약 15 W, 부하 약 25–45 W입니다. 가격: 약 $500(32 GB/1 TB) ~ $620(64 GB). 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
             affiliateLinks: [
               { label: 'Amazon에서 Minisforum UM890 Pro 보기', url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro' },
               { label: 'Minisforum 공식 사이트에서 UM890 Pro 보기', url: 'https://www.minisforum.com' },

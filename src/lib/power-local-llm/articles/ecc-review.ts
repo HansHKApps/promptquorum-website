@@ -257,7 +257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ECC Review: Agenten-Toolkit für Claude Code und Codex',
     seoTitle: 'ECC Review: Agenten-Toolkit für Claude Code und Codex',
     heroImage: '/images/ecc-review-hero-de.webp',
-    intro: 'ECC ([ecc.tools](https://ecc.tools), Quellcode unter [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)) ist ein quelloffenes Toolkit aus Agenten, Skills, Hooks, Regeln und Memory, das Sie in einen Coding-Agenten wie Claude Code oder Codex installieren. Eine getrennte, kostenpflichtige GitHub-App macht aus der Historie eines Repositorys prüfbare Empfehlungen. Es gehört in ein Verzeichnis für lokale KI, weil das Toolkit innerhalb Ihres eigenen Agenten-Workflows läuft, selbst aber kein Modell ausführt. Dieser Review behandelt, was ECC installiert, wie die Einrichtung funktioniert, was die GitHub-App an Dritte sendet, was ECC kostet und für wen es passt.',
+    intro: 'ECC ([ecc.tools](https://ecc.tools), Quellcode unter [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)) ist ein quelloffenes Toolkit aus Agenten, Skills, Hooks, Regeln und Memory, das Sie in einen Coding-Agenten wie Claude Code oder Codex installieren. Eine getrennte, kostenpflichtige GitHub-App macht aus der Historie eines Repositorys prüfbare Empfehlungen. Es gehört in ein Verzeichnis für lokale KI, weil das Toolkit innerhalb Ihres eigenen Agenten-Workflows läuft, selbst aber kein Modell ausführt. Dieser Review behandelt, was ECC installiert, wie die Einrichtung funktioniert, was die GitHub-App an Dritte sendet, was ECC kostet und für wen es passt. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
     metaDescription: 'ECC ist ein MIT-lizenziertes Toolkit aus Agenten, Skills und Hooks für Claude Code und Codex plus bezahlte GitHub-App. Setup, Datenfluss, Preise.',
     readTime: '8 Min. Lesezeit',
     targetKeywords: [
@@ -492,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de ECC: kit de agentes para Claude Code y Codex',
     seoTitle: 'Reseña de ECC: kit de agentes para Claude Code y Codex',
     heroImage: '/images/ecc-review-hero-es.webp',
-    intro: 'ECC ([ecc.tools](https://ecc.tools), código fuente en [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)) es un kit de herramientas de código abierto con agentes, skills, hooks, reglas y memoria que se instala en un agente de programación como Claude Code o Codex. Una aplicación de GitHub aparte y de pago convierte el historial de un repositorio en recomendaciones revisables. Tiene cabida en un directorio de IA local porque el kit se ejecuta dentro de tu propio flujo de trabajo con el agente, pero no ejecuta ningún modelo por sí mismo. Esta reseña explica qué instala ECC, cómo es la configuración, qué envía la aplicación de GitHub a terceros, cuánto cuesta y para quién encaja.',
+    intro: 'ECC ([ecc.tools](https://ecc.tools), código fuente en [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)) es un kit de herramientas de código abierto con agentes, skills, hooks, reglas y memoria que se instala en un agente de programación como Claude Code o Codex. Una aplicación de GitHub aparte y de pago convierte el historial de un repositorio en recomendaciones revisables. Tiene cabida en un directorio de IA local porque el kit se ejecuta dentro de tu propio flujo de trabajo con el agente, pero no ejecuta ningún modelo por sí mismo. Esta reseña explica qué instala ECC, cómo es la configuración, qué envía la aplicación de GitHub a terceros, cuánto cuesta y para quién encaja. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
     metaDescription: 'ECC es un kit con licencia MIT de agentes, skills y hooks para Claude Code y Codex, con una aplicación de GitHub de pago. Instalación, datos y precios.',
     readTime: '8 min de lectura',
     targetKeywords: [
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test d\'ECC : boîte à outils d\'agents pour Claude Code et Codex',
     seoTitle: 'Test d\'ECC : boîte à outils pour Claude Code et Codex',
     heroImage: '/images/ecc-review-hero-fr.webp',
-    intro: 'ECC ([ecc.tools](https://ecc.tools), code source sur [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)) est une boîte à outils open source d\'agents, de skills, de hooks, de règles et de mémoire que vous installez dans un agent de code tel que Claude Code ou Codex. Une application GitHub distincte et payante transforme l\'historique d\'un dépôt en recommandations à relire. Elle a sa place dans un annuaire d\'IA locale car la boîte à outils s\'exécute dans votre propre flux de travail d\'agent, mais elle n\'exécute elle-même aucun modèle. Ce test explique ce qu\'ECC installe, comment se déroule la mise en place, ce que l\'application GitHub transmet à des tiers, ce qu\'elle coûte et à qui elle convient.',
+    intro: 'ECC ([ecc.tools](https://ecc.tools), code source sur [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)) est une boîte à outils open source d\'agents, de skills, de hooks, de règles et de mémoire que vous installez dans un agent de code tel que Claude Code ou Codex. Une application GitHub distincte et payante transforme l\'historique d\'un dépôt en recommandations à relire. Elle a sa place dans un annuaire d\'IA locale car la boîte à outils s\'exécute dans votre propre flux de travail d\'agent, mais elle n\'exécute elle-même aucun modèle. Ce test explique ce qu\'ECC installe, comment se déroule la mise en place, ce que l\'application GitHub transmet à des tiers, ce qu\'elle coûte et à qui elle convient. Prix en dollars US ; les prix en France peuvent varier.',
     metaDescription: 'ECC est une boîte à outils MIT (agents, skills, hooks) pour Claude Code et Codex, avec une appli GitHub payante. Installation, données, tarifs.',
     readTime: '8 min de lecture',
     targetKeywords: [
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ECCレビュー：Claude Code・Codex向けエージェントツールキット',
     seoTitle: 'ECCレビュー：Claude Code・Codex向けツール',
     heroImage: '/images/ecc-review-hero-ja.webp',
-    intro: 'ECC（[ecc.tools](https://ecc.tools)、ソースは[github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)）は、Claude CodeやCodexなどのコーディングエージェントに組み込むオープンソースのツールキットです。エージェント、スキル、フック、ルール、メモリで構成されます。別売の有料GitHubアプリは、リポジトリの履歴をレビュー可能なガイダンスに変換します。ツールキット自体はお使いのエージェントのワークフロー内で動作し、モデルは実行しないため、ローカルAIのディレクトリに掲載しています。このレビューでは、ECCが何をインストールするか、セットアップの流れ、GitHubアプリが第三者に送るデータ、料金、向いている人を説明します。',
+    intro: 'ECC（[ecc.tools](https://ecc.tools)、ソースは[github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)）は、Claude CodeやCodexなどのコーディングエージェントに組み込むオープンソースのツールキットです。エージェント、スキル、フック、ルール、メモリで構成されます。別売の有料GitHubアプリは、リポジトリの履歴をレビュー可能なガイダンスに変換します。ツールキット自体はお使いのエージェントのワークフロー内で動作し、モデルは実行しないため、ローカルAIのディレクトリに掲載しています。このレビューでは、ECCが何をインストールするか、セットアップの流れ、GitHubアプリが第三者に送るデータ、料金、向いている人を説明します。価格は米ドル表記です。価格は地域や販売店により異なります。',
     metaDescription: 'ECCはClaude CodeとCodex向けのMITライセンスのツールキットで、有料のGitHubアプリも提供します。セットアップ、データの流れ、料金を解説します。',
     readTime: '8分で読める',
     targetKeywords: [
@@ -1432,7 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do ECC: kit de agentes para Claude Code e Codex',
     seoTitle: 'Análise do ECC: kit de agentes para Claude Code e Codex',
     heroImage: '/images/ecc-review-hero-pt.webp',
-    intro: 'O ECC ([ecc.tools](https://ecc.tools), código-fonte em [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)) é um kit de ferramentas de código aberto com agentes, skills, hooks, regras e memória que você instala em um agente de programação como Claude Code ou Codex. Um aplicativo do GitHub separado e pago transforma o histórico de um repositório em recomendações para revisão. Ele cabe em um diretório de IA local porque o kit roda dentro do seu próprio fluxo de trabalho com o agente, mas não executa nenhum modelo por conta própria. Esta análise explica o que o ECC instala, como funciona a configuração, o que o aplicativo do GitHub envia a terceiros, quanto custa e para quem faz sentido.',
+    intro: 'O ECC ([ecc.tools](https://ecc.tools), código-fonte em [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC)) é um kit de ferramentas de código aberto com agentes, skills, hooks, regras e memória que você instala em um agente de programação como Claude Code ou Codex. Um aplicativo do GitHub separado e pago transforma o histórico de um repositório em recomendações para revisão. Ele cabe em um diretório de IA local porque o kit roda dentro do seu próprio fluxo de trabalho com o agente, mas não executa nenhum modelo por conta própria. Esta análise explica o que o ECC instala, como funciona a configuração, o que o aplicativo do GitHub envia a terceiros, quanto custa e para quem faz sentido. Preços em dólares; os preços no Brasil podem variar.',
     metaDescription: 'O ECC é um kit MIT de agentes, skills e hooks para Claude Code e Codex, com app do GitHub pago. Veja instalação, fluxo de dados, limites e preços.',
     readTime: '8 min de leitura',
     targetKeywords: [
@@ -1902,7 +1902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ECC 리뷰: Claude Code·Codex용 에이전트 툴킷',
     seoTitle: 'ECC 리뷰: Claude Code·Codex용 에이전트 툴킷',
     heroImage: '/images/ecc-review-hero-ko.webp',
-    intro: 'ECC([ecc.tools](https://ecc.tools), 소스는 [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC))는 Claude Code나 Codex 같은 코딩 에이전트에 설치하는 오픈소스 툴킷으로, 에이전트, 스킬, 훅, 규칙, 메모리로 구성됩니다. 별도의 유료 GitHub 앱은 저장소 기록을 검토 가능한 가이드로 바꿔 줍니다. 툴킷은 사용자의 에이전트 워크플로 안에서 동작하고 모델을 직접 실행하지 않기 때문에 로컬 AI 디렉터리에 수록했습니다. 이 리뷰에서는 ECC가 무엇을 설치하는지, 설정은 어떻게 하는지, GitHub 앱이 제3자에게 무엇을 보내는지, 비용은 얼마인지, 어떤 사용자에게 맞는지를 설명합니다.',
+    intro: 'ECC([ecc.tools](https://ecc.tools), 소스는 [github.com/affaan-m/ECC](https://github.com/affaan-m/ECC))는 Claude Code나 Codex 같은 코딩 에이전트에 설치하는 오픈소스 툴킷으로, 에이전트, 스킬, 훅, 규칙, 메모리로 구성됩니다. 별도의 유료 GitHub 앱은 저장소 기록을 검토 가능한 가이드로 바꿔 줍니다. 툴킷은 사용자의 에이전트 워크플로 안에서 동작하고 모델을 직접 실행하지 않기 때문에 로컬 AI 디렉터리에 수록했습니다. 이 리뷰에서는 ECC가 무엇을 설치하는지, 설정은 어떻게 하는지, GitHub 앱이 제3자에게 무엇을 보내는지, 비용은 얼마인지, 어떤 사용자에게 맞는지를 설명합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
     metaDescription: 'ECC는 Claude Code·Codex용 MIT 라이선스 툴킷이며 유료 GitHub 앱도 제공합니다. 설정 방법, 데이터 흐름, 요금을 정리했습니다.',
     readTime: '8분 읽기',
     targetKeywords: [

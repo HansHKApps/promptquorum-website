@@ -1469,7 +1469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX SparkはDGX Sparkとは別の製品',
         content: [
           '**RTX SparkはWindowsのノートPCと小型デスクトップ向けのNVIDIA製チップで、ASUS、Dell、MSIは2026年11月18日からデスクトップを販売しています。**最上位構成は20コアのArmベースGrace CPU、6,144基のCUDAコアを持つBlackwell GPU、最大128GBのユニファイドメモリです。[NVIDIAによると](https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/)、最大120Bパラメータのローカルモデルを実行できます。',
-          '[The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)は、MSI EdgeMesa N AI+を$4,399（64GB）と$7,499（128GB）、ASUS ProArt GR1Xを$4,499からと報じています。DGX Sparkと違い、DGX OSではなくWindows 11で動作します。Strix Haloとの独立した比較テストは見つからず、PromptQuorumもテストしていません。',
+          '[The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)は、MSI EdgeMesa N AI+を$4,399（64GB）と$7,499（128GB）、ASUS ProArt GR1Xを$4,499からと報じています。DGX Sparkと違い、DGX OSではなくWindows 11で動作します。Strix Haloとの独立した比較テストは見つからず、PromptQuorumもテストしていません。価格は米ドル表記です。価格は地域や販売店により異なります。',
         ],
       },
       intel: {
@@ -3434,7 +3434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX Spark는 DGX Spark와 다른 제품',
         content: [
           '**RTX Spark는 Windows 노트북과 소형 데스크톱용 NVIDIA 칩이며, ASUS, Dell, MSI는 2026년 11월 18일부터 데스크톱을 판매합니다.** 최상위 구성은 Arm 기반 20코어 Grace CPU, CUDA 코어 6,144개의 Blackwell GPU, 최대 128GB 통합 메모리입니다. [NVIDIA에 따르면](https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/) 최대 120B 파라미터의 로컬 모델을 실행합니다.',
-          '[The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)은 MSI EdgeMesa N AI+를 $4,399(64GB)와 $7,499(128GB), ASUS ProArt GR1X를 $4,499부터로 보도했습니다. DGX Spark와 달리 DGX OS가 아닌 Windows 11로 동작합니다. Strix Halo와의 독립 비교 테스트는 찾지 못했으며 PromptQuorum도 테스트하지 않았습니다.',
+          '[The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)은 MSI EdgeMesa N AI+를 $4,399(64GB)와 $7,499(128GB), ASUS ProArt GR1X를 $4,499부터로 보도했습니다. DGX Spark와 달리 DGX OS가 아닌 Windows 11로 동작합니다. Strix Halo와의 독립 비교 테스트는 찾지 못했으며 PromptQuorum도 테스트하지 않았습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         ],
       },
       intel: {

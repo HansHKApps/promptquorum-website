@@ -205,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Install vLLM: `pip install vllm`.',
             'Start vLLM server with Qwen3-Coder-7B: `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-7B-Instruct --port 8000`.',
             'For 16+ GB VRAM, use 14B: `--model Qwen/Qwen3-Coder-14B-Instruct`.',
-            'Connect IDE extension (VS Code Continue.dev, Cursor, etc.) to `http://localhost:8000/v1`.',
+            'Connect IDE extension (VS Code Continue.dev (discontinued), Cursor, etc.) to `http://localhost:8000/v1`.',
             'Enable batch processing for code review: process 10 files in parallel via single API call (`vllm` supports batch=10 by default).',
           ],
           codeBlock: `# Review 10 files in parallel using vLLM batch processing
@@ -322,7 +322,7 @@ for filename, review in reviews:
         'relatedReading': {
           title: 'Related Reading',
           items: [
-            '[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) — IDE choice for your coding stack (Cursor, Continue.dev, Cody).',
+            '[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) — IDE choice for your coding stack (Cursor, Continue.dev (discontinued), Cody).',
             '[Best Local LLMs for Coding 2026](/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeek-Coder HumanEval rankings.',
             '[Local RAG Setup 2026](/local-llms/local-rag) — Complete LlamaIndex + Qdrant + Ollama implementation guide.',
             '[Local LLM Agents with LangGraph](/local-llms/local-ai-agents-langgraph-ollama) — Agent workflow framework with step-by-step examples.',
@@ -490,7 +490,7 @@ schema: {
             'Instala vLLM: `pip install vllm`.',
             'Inicia el servidor vLLM con Qwen3-Coder-7B: `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-7B-Instruct --port 8000`.',
             'Para 16+ GB VRAM, usa el modelo 14B: `--model Qwen/Qwen3-Coder-14B-Instruct`.',
-            'Conecta la extensión IDE (VS Code Continue.dev, Cursor, etc.) a `http://localhost:8000/v1`.',
+            'Conecta la extensión IDE (VS Code Continue.dev (descontinuado), Cursor, etc.) a `http://localhost:8000/v1`.',
             'Habilita el procesamiento por lotes para revisión de código: procesa 10 archivos en paralelo con una sola llamada API (`vllm` admite batch=10 por defecto).',
           ],
           codeBlock: `# Review 10 files in parallel using vLLM batch processing
@@ -607,7 +607,7 @@ for filename, review in reviews:
         'relatedReading': {
           title: 'Lectura relacionada',
           items: [
-            '[Mejor asistente de código IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) — Elección de IDE para tu stack de código (Cursor, Continue.dev, Cody).',
+            '[Mejor asistente de código IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) — Elección de IDE para tu stack de código (Cursor, Continue.dev (descontinuado), Cody).',
             '[Mejores LLM locales para código 2026](/es/local-llms/best-local-llms-for-coding) — Rankings HumanEval: Qwen3-Coder vs DeepSeek-Coder.',
             '[Configuración RAG local 2026](/es/local-llms/local-rag) — Guía completa de implementación con LlamaIndex + Qdrant + Ollama.',
             '[Agentes LLM locales con LangGraph](/es/local-llms/local-ai-agents-langgraph-ollama) — Framework de workflows de agentes con ejemplos paso a paso.',
@@ -784,7 +784,7 @@ for filename, review in reviews:
             'ثبّت vLLM: `pip install vllm`.',
             'ابدأ خادم vLLM مع Qwen3-Coder-7B: `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-7B-Instruct --port 8000`.',
             'لـ 16+ GB VRAM، استخدم نموذج 14B: `--model Qwen/Qwen3-Coder-14B-Instruct`.',
-            'اربط امتداد IDE (VS Code Continue.dev، Cursor، إلخ) بـ `http://localhost:8000/v1`.',
+            'اربط امتداد IDE (VS Code Continue.dev (متوقف)، Cursor، إلخ) بـ `http://localhost:8000/v1`.',
             'فعّل معالجة الدفعات لمراجعة الكود: عالج 10 ملفات بالتوازي باستدعاء API واحد (`vllm` يدعم batch=10 افتراضياً).',
           ],
           codeBlock: `# Review 10 files in parallel using vLLM batch processing
@@ -901,7 +901,7 @@ for filename, review in reviews:
         'relatedReading': {
           title: 'قراءات ذات صلة',
           items: [
-            '[أفضل مساعد برمجي بالذكاء الاصطناعي لنموذج LLM محلي](/ar/local-llms/best-ai-coding-assistant-local-llm) — اختيار IDE لمنظومة البرمجة لديك (Cursor، Continue.dev، Cody).',
+            '[أفضل مساعد برمجي بالذكاء الاصطناعي لنموذج LLM محلي](/ar/local-llms/best-ai-coding-assistant-local-llm) — اختيار IDE لمنظومة البرمجة لديك (Cursor، Continue.dev (متوقف)، Cody).',
             '[أفضل نماذج LLM المحلية للبرمجة 2026](/ar/local-llms/best-local-llms-for-coding) — تصنيفات HumanEval: Qwen3-Coder مقابل DeepSeek-Coder.',
             '[تهيئة RAG محلي 2026](/ar/local-llms/local-rag) — دليل تنفيذ شامل مع LlamaIndex + Qdrant + Ollama.',
             '[وكلاء LLM محليون مع LangGraph](/ar/local-llms/local-ai-agents-langgraph-ollama) — إطار عمل سير عمل الوكلاء مع أمثلة خطوة بخطوة.',
@@ -1090,7 +1090,7 @@ for filename, review in reviews:
           title: 'Perguntas frequentes',
           faqs: [
             { q: 'Qual stack de inferência local lida melhor com janelas de contexto de 32K ou mais?', a: 'vLLM — seu gerenciamento de cache KV com PagedAttention escala a memória de forma quase linear com o tamanho do contexto, em vez de superalocar, então uma sessão de 32K de contexto não estoura seu orçamento de VRAM como acontece com implementações de atenção mais ingênuas. Ollama e llama.cpp também servem modelos de contexto longo sem problemas (a maioria dos modelos abertos atuais vem com 32K-128K de contexto nativo), mas o batching contínuo do vLLM mantém throughput maior quando várias requisições de contexto longo rodam simultaneamente. Seja qual for o backend escolhido, lembre-se de que o custo de VRAM escala com o tamanho do contexto, não só com o tamanho do modelo — uma sessão de 32K pode usar vários GB a mais que o mesmo modelo a 4K de contexto.' },
-            { q: 'Qual stack de LLM local é melhor para desenvolvimento em Python?', a: 'vLLM + Qwen3-Coder-14B + Continue.dev é o melhor stack para desenvolvimento Python em 2026. Qwen3-Coder obtém 82% no HumanEval, vLLM fornece inferência rápida com API compatível com OpenAI.' },
+            { q: 'Qual stack de LLM local é melhor para desenvolvimento em Python?', a: 'vLLM + Qwen3-Coder-14B + Continue.dev (descontinuado) é o melhor stack para desenvolvimento Python em 2026. Qwen3-Coder obtém 82% no HumanEval, vLLM fornece inferência rápida com API compatível com OpenAI.' },
             { q: 'Como implementar RAG em português com LLMs locais?', a: 'Use LlamaIndex + Ollama + Qdrant. Para documentos em português, use um modelo de embedding multilíngue (ex: multilingual-e5-large) e Llama 3.3 ou Qwen3 como modelo de geração. Ambos têm bom suporte para português.' },
             { q: 'O stack local precisa de conexão à internet?', a: 'Não. Todos os componentes desta lista (Ollama, vLLM, LlamaIndex, Qdrant, Open WebUI) funcionam totalmente offline. Ideal para ambientes com requisitos de conformidade com LGPD.' },
             { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou." },
@@ -1221,7 +1221,7 @@ for filename, review in reviews:
             'vLLM installieren: `pip install vllm`.',
             'vLLM-Server mit Qwen3-Coder-7B starten: `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-7B-Instruct --port 8000`.',
             'Für 16+ GB VRAM, 14B verwenden: `--model Qwen/Qwen3-Coder-14B-Instruct`.',
-            'IDE-Erweiterung (VS Code Continue.dev, Cursor etc.) mit `http://localhost:8000/v1` verbinden.',
+            'IDE-Erweiterung (VS Code Continue.dev (eingestellt), Cursor etc.) mit `http://localhost:8000/v1` verbinden.',
             'Batch-Verarbeitung für Code-Review aktivieren: 10 Dateien parallel über einen API-Aufruf verarbeiten (`vllm` unterstützt standardmäßig batch=10).',
           ],
           codeBlock: `# Review 10 files in parallel using vLLM batch processing
@@ -1341,7 +1341,7 @@ for filename, review in reviews:
         'relatedReading': {
           title: 'Weiterführende Artikel',
           items: [
-            '[Beste KI-Coding-Assistenten für lokale LLM](/de/local-llms/best-ai-coding-assistant-local-llm) — IDE-Wahl für Ihren Coding-Stack (Cursor, Continue.dev, Cody).',
+            '[Beste KI-Coding-Assistenten für lokale LLM](/de/local-llms/best-ai-coding-assistant-local-llm) — IDE-Wahl für Ihren Coding-Stack (Cursor, Continue.dev (eingestellt), Cody).',
             '[Beste lokale LLMs für Coding 2026](/de/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs. DeepSeek-Coder HumanEval-Rankings.',
             '[Lokales RAG einrichten 2026](/de/local-llms/local-rag) — Vollständige Implementierungsanleitung: LlamaIndex + Qdrant + Ollama.',
             '[Lokale LLM-Agenten mit LangGraph](/de/local-llms/local-ai-agents-langgraph-ollama) — Agenten-Workflow-Framework mit Schritt-für-Schritt-Beispielen.',
@@ -1510,7 +1510,7 @@ schema: {
             'Installez vLLM : `pip install vllm`.',
             'Démarrez le serveur vLLM avec Qwen3-Coder-7B : `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-7B-Instruct --port 8000`.',
             'Pour 16+ Go VRAM, utilisez 14B : `--model Qwen/Qwen3-Coder-14B-Instruct`.',
-            'Connectez l\'extension IDE (VS Code Continue.dev, Cursor, etc.) à `http://localhost:8000/v1`.',
+            'Connectez l\'extension IDE (VS Code Continue.dev (abandonné), Cursor, etc.) à `http://localhost:8000/v1`.',
             'Activez le traitement par lots pour la revue de code : traitez 10 fichiers en parallèle via un appel API unique (`vllm` supporte batch=10 par défaut).',
           ],
           codeBlock: `# Review 10 files in parallel using vLLM batch processing
@@ -1628,7 +1628,7 @@ for filename, review in reviews:
         'relatedReading': {
           title: 'Pour aller plus loin',
           items: [
-            '[Meilleur assistant IA de code pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) — Choix IDE pour votre stack de codage (Cursor, Continue.dev, Cody).',
+            '[Meilleur assistant IA de code pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) — Choix IDE pour votre stack de codage (Cursor, Continue.dev (abandonné), Cody).',
             '[Meilleurs LLM locaux pour le coding 2026](/fr/local-llms/best-local-llms-for-coding) — Classements HumanEval : Qwen3-Coder vs DeepSeek-Coder.',
             '[Configuration RAG local 2026](/fr/local-llms/local-rag) — Guide complet LlamaIndex + Qdrant + Ollama.',
             '[Agents LLM locaux avec LangGraph](/fr/local-llms/local-ai-agents-langgraph-ollama) — Framework de workflows agents avec exemples étape par étape.',
@@ -1795,7 +1795,7 @@ schema: {
             'vLLMをインストール：`pip install vllm`',
             'Qwen3-Coder-7BでvLLMサーバーを起動：`python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-7B-Instruct --port 8000`',
             '16+ GB VRAMの場合は14Bを使用：`--model Qwen/Qwen3-Coder-14B-Instruct`',
-            'IDE拡張（VS Code Continue.dev、Cursor等）を`http://localhost:8000/v1`に接続。',
+            'IDE拡張（VS Code Continue.dev（開発終了）、Cursor等）を`http://localhost:8000/v1`に接続。',
             'コードレビューのバッチ処理を有効化：1回のAPI呼び出しで最大8ファイルを並列処理（`vllm`はデフォルトでbatch=10対応）。',
           ],
           codeBlock: `# Review 10 files in parallel using vLLM batch processing
@@ -1913,7 +1913,7 @@ for filename, review in reviews:
         'relatedReading': {
           title: '関連記事',
           items: [
-            '[ローカルLLM向け最高のAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) — コーディングスタック用IDE選択（Cursor、Continue.dev、Cody）。',
+            '[ローカルLLM向け最高のAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) — コーディングスタック用IDE選択（Cursor、Continue.dev（開発終了）、Cody）。',
             '[コーディング向きローカルLLM 2026](/ja/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeek-CoderのHumanEvalランキング。',
             '[ローカルRAG設定 2026](/ja/local-llms/local-rag) — LlamaIndex + Qdrant + Ollamaの完全実装ガイド。',
             '[ローカルLLMエージェント（LangGraph）](/ja/local-llms/local-ai-agents-langgraph-ollama) — ステップごとのエージェントワークフローフレームワーク。',
@@ -2080,7 +2080,7 @@ schema: {
             '安装vLLM：`pip install vllm`',
             '启动Qwen3-Coder-7B服务：`python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-7B-Instruct --port 8000`',
             '16+ GB显存可使用更大的14B模型：`--model Qwen/Qwen3-Coder-14B-Instruct`',
-            '将IDE插件（VS Code Continue.dev、Cursor等）连接至`http://localhost:8000/v1`。',
+            '将IDE插件（VS Code Continue.dev（已停止开发）、Cursor等）连接至`http://localhost:8000/v1`。',
             '开启批量代码审查：单次API调用并行处理最多10个文件（`vllm`默认支持batch=10）。',
           ],
           codeBlock: `# Review 10 files in parallel using vLLM batch processing
@@ -2198,7 +2198,7 @@ for filename, review in reviews:
         'relatedReading': {
           title: '相关阅读',
           items: [
-            '[本地LLM最佳AI编码助手](/zh/local-llms/best-ai-coding-assistant-local-llm) — 编码栈的IDE选择（Cursor、Continue.dev、Cody）。',
+            '[本地LLM最佳AI编码助手](/zh/local-llms/best-ai-coding-assistant-local-llm) — 编码栈的IDE选择（Cursor、Continue.dev（已停止开发）、Cody）。',
             '[编程最佳本地LLM 2026](/zh/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeek-Coder HumanEval排名。',
             '[本地RAG配置 2026](/zh/local-llms/local-rag) — LlamaIndex + Qdrant + Ollama完整实现指南。',
             '[LangGraph本地LLM智能体](/zh/local-llms/local-ai-agents-langgraph-ollama) — 逐步示例的智能体工作流框架。',
@@ -2395,7 +2395,7 @@ schema: {
         'vLLM 설치: `pip install vllm`.',
         'Qwen3-Coder-7B로 vLLM 서버 시작: `python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-Coder-7B-Instruct --port 8000`.',
         'VRAM 16 GB 이상의 경우 14B 사용: `--model Qwen/Qwen3-Coder-14B-Instruct`.',
-        'IDE 확장(VS Code Continue.dev, Cursor 등)을 `http://localhost:8000/v1`에 연결하십시오.',
+        'IDE 확장(VS Code Continue.dev(개발 중단), Cursor 등)을 `http://localhost:8000/v1`에 연결하십시오.',
         '코드 리뷰를 위한 배치 처리 활성화: 단일 API 호출로 10개 파일을 병렬 처리합니다(`vllm`은 기본적으로 batch=10을 지원합니다).',
       ],
       codeBlock: `# vLLM 배치 처리를 사용하여 10개 파일을 병렬로 리뷰
@@ -2512,7 +2512,7 @@ for filename, review in reviews:
     'relatedReading': {
       title: '관련 읽을거리',
       items: [
-        '[로컬 LLM을 위한 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) — 코딩 스택을 위한 IDE 선택(Cursor, Continue.dev, Cody).',
+        '[로컬 LLM을 위한 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) — 코딩 스택을 위한 IDE 선택(Cursor, Continue.dev(개발 중단), Cody).',
         '[2026년 코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) — Qwen3-Coder 대 DeepSeek-Coder HumanEval 순위.',
         '[2026년 로컬 RAG 설정](/ko/local-llms/local-rag) — LlamaIndex + Qdrant + Ollama 완전 구현 가이드.',
         '[LangGraph로 로컬 LLM 에이전트 구축](/ko/local-llms/local-ai-agents-langgraph-ollama) — 단계별 예시가 포함된 에이전트 워크플로 프레임워크.',

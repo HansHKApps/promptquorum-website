@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LobeHub-Rezension (früher LobeChat): Agenten-Workspace mit Desktop-Apps und Self-Hosting',
     seoTitle: 'LobeHub-Rezension (früher LobeChat): Agenten-Workspace',
     intro:
-      '[LobeHub](https://lobehub.com), früher LobeChat, ist ein Open-Source-KI-Workspace, dessen Quellcode unter [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub) liegt. Es begann als selbst gehostete Chat-Oberfläche und beschreibt sich heute als Plattform für die Zusammenarbeit von Agenten: Sie bauen Agenten, fassen sie zu Teams zusammen und lassen sie nach Zeitplan arbeiten. Diese Rezension behandelt den heutigen Funktionsumfang, die Betriebsarten, die Nutzung lokaler Modelle, die Lizenz und die Tarife.',
+      '[LobeHub](https://lobehub.com), früher LobeChat, ist ein Open-Source-KI-Workspace, dessen Quellcode unter [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub) liegt. Es begann als selbst gehostete Chat-Oberfläche und beschreibt sich heute als Plattform für die Zusammenarbeit von Agenten: Sie bauen Agenten, fassen sie zu Teams zusammen und lassen sie nach Zeitplan arbeiten. Diese Rezension behandelt den heutigen Funktionsumfang, die Betriebsarten, die Nutzung lokaler Modelle, die Lizenz und die Tarife. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
     metaDescription:
       'Rezension von LobeHub, dem umbenannten LobeChat: Desktop-Apps für macOS, Windows und Linux, Cloud-Dienst, Docker-Hosting, Ollama-Anbindung und Tarife.',
     twitterDescription:
@@ -656,7 +656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de LobeHub (antes LobeChat): espacio de agentes con apps de escritorio y autoalojamiento',
     seoTitle: 'Reseña de LobeHub (antes LobeChat): espacio de agentes',
     intro:
-      '[LobeHub](https://lobehub.com), antes LobeChat, es un espacio de trabajo de IA de código abierto cuyo código fuente está en [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub). Empezó como una interfaz de chat autoalojada y hoy se describe como una plataforma de colaboración entre agentes: creas agentes, los agrupas en equipos y los dejas trabajar según un horario. Esta reseña cubre lo que hace hoy, dónde se ejecuta, si funcionan los modelos locales, la licencia y los planes.',
+      '[LobeHub](https://lobehub.com), antes LobeChat, es un espacio de trabajo de IA de código abierto cuyo código fuente está en [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub). Empezó como una interfaz de chat autoalojada y hoy se describe como una plataforma de colaboración entre agentes: creas agentes, los agrupas en equipos y los dejas trabajar según un horario. Esta reseña cubre lo que hace hoy, dónde se ejecuta, si funcionan los modelos locales, la licencia y los planes. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
     metaDescription:
       'Reseña de LobeHub, el LobeChat renombrado: apps para macOS, Windows y Linux, servicio en la nube, autoalojamiento con Docker, Ollama y planes de pago.',
     twitterDescription:
@@ -956,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test de LobeHub (ex-LobeChat) : espace d\'agents avec applications de bureau et auto-hébergement',
     seoTitle: 'Test de LobeHub (ex-LobeChat) : espace de travail d\'agents',
     intro:
-      '[LobeHub](https://lobehub.com), anciennement LobeChat, est un espace de travail IA open source dont le code source se trouve sur [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub). Il a débuté comme interface de chat auto-hébergée et se présente aujourd\'hui comme une plateforme de collaboration entre agents : vous créez des agents, vous les regroupez en équipes et vous les faites travailler selon un calendrier. Ce test couvre ce qu\'il fait aujourd\'hui, où il fonctionne, l\'usage des modèles locaux, la licence et les offres.',
+      '[LobeHub](https://lobehub.com), anciennement LobeChat, est un espace de travail IA open source dont le code source se trouve sur [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub). Il a débuté comme interface de chat auto-hébergée et se présente aujourd\'hui comme une plateforme de collaboration entre agents : vous créez des agents, vous les regroupez en équipes et vous les faites travailler selon un calendrier. Ce test couvre ce qu\'il fait aujourd\'hui, où il fonctionne, l\'usage des modèles locaux, la licence et les offres. Prix en dollars US ; les prix en France peuvent varier.',
     metaDescription:
       'Test de LobeHub, le LobeChat rebaptisé : applications macOS, Windows et Linux, service cloud, auto-hébergement Docker, prise en charge d\'Ollama et offres.',
     twitterDescription:
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { "プラン": "Pro", "価格": "月$100（年払いは$90）", "含まれる内容": "上位モデル用の週間枠が別にある上位プラン、ファイル20GB" },
           { "プラン": "Max", "価格": "月$200（年払いは$180）", "含まれる内容": "最大の個人向けプラン、ファイル50GB" },
         ],
-        note: "価格はlobehub.com/pricing.mdに基づき、2026年12月11日に確認しました。ほかに完了したエージェントタスク1件につき$0.01がかかり、追加残高も販売されています。Enterpriseは要問い合わせです。購入前にアプリ内の請求内容を確認してください。セルフホストでは、接続したモデル提供元から直接請求されます。",
+        note: "価格はlobehub.com/pricing.mdに基づき、2026年12月11日に確認しました。ほかに完了したエージェントタスク1件につき$0.01がかかり、追加残高も販売されています。Enterpriseは要問い合わせです。購入前にアプリ内の請求内容を確認してください。セルフホストでは、接続したモデル提供元から直接請求されます。価格は米ドル表記です。価格は地域や販売店により異なります。",
       },
       license: {
         id: 'license',
@@ -1729,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { "Plano": "Pro", "Preço": "US$ 100 por mês (US$ 90 no anual)", "O que inclui": "Plano superior com limite semanal separado para os modelos de ponta, 20 GB em arquivos" },
           { "Plano": "Max", "Preço": "US$ 200 por mês (US$ 180 no anual)", "O que inclui": "Maior plano individual, 50 GB em arquivos" },
         ],
-        note: "Preços de lobehub.com/pricing.md, conferidos em 11 de dezembro de 2026. O LobeHub também cobra US$ 0,01 por tarefa de agente concluída e vende recargas. Enterprise sob consulta; confira a cobrança no app antes de comprar. No servidor próprio, os provedores de modelos conectados cobram diretamente de você.",
+        note: "Preços de lobehub.com/pricing.md, conferidos em 11 de dezembro de 2026. O LobeHub também cobra US$ 0,01 por tarefa de agente concluída e vende recargas. Enterprise sob consulta; confira a cobrança no app antes de comprar. No servidor próprio, os provedores de modelos conectados cobram diretamente de você. Preços em dólares; os preços no Brasil podem variar.",
       },
       license: {
         id: 'license',
@@ -2629,7 +2629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { "요금제": "Pro", "가격": "월 $100(연간 결제 시 $90)", "포함 내용": "최상위 모델용 주간 한도가 따로 있는 상위 요금제, 파일 20GB" },
           { "요금제": "Max", "가격": "월 $200(연간 결제 시 $180)", "포함 내용": "가장 큰 개인 요금제, 파일 50GB" },
         ],
-        note: "가격은 lobehub.com/pricing.md 기준이며 2026년 12월 11일에 확인했습니다. 이 밖에 완료된 에이전트 작업당 $0.01가 부과되고 추가 충전도 판매합니다. Enterprise는 문의가 필요하며, 구매 전에 앱 내 결제 정보를 확인하세요. 셀프 호스팅에서는 연결한 모델 제공업체가 직접 요금을 청구합니다.",
+        note: "가격은 lobehub.com/pricing.md 기준이며 2026년 12월 11일에 확인했습니다. 이 밖에 완료된 에이전트 작업당 $0.01가 부과되고 추가 충전도 판매합니다. Enterprise는 문의가 필요하며, 구매 전에 앱 내 결제 정보를 확인하세요. 셀프 호스팅에서는 연결한 모델 제공업체가 직접 요금을 청구합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.",
       },
       license: {
         id: 'license',

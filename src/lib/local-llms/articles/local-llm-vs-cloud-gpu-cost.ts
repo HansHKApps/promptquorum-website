@@ -491,7 +491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Una GPU local cuesta su electricidad por hora más su precio de compra repartido entre las horas que la uses.** Electricidad por hora = consumo en kW × tu precio por kWh.",
           "Valores de ejemplo (sustitúyelos por los tuyos): una RTX 4090 consume 450 W (potencia gráfica total según NVIDIA); a 0,14 $/kWh son 0,45 × 0,14 = 0,063 $/hora. Una RTX 3090 consume 350 W (0,049 $/hora) y una RTX 5090 575 W (0,0805 $/hora), ambas según la potencia gráfica total de NVIDIA.",
-          "Los precios de ejemplo de las tarjetas nuevas son los más bajos en EE. UU. según el seguimiento de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) del 21 de diciembre de 2026: RTX 4090 $4,799 (PVP de lanzamiento $1,599) y RTX 5090 $6,999 (PVP $1,999). La cifra de la RTX 3090 usada es una mediana de ventas de $1,650 (225 anuncios de eBay, 13-23 de noviembre de 2026) de [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), página del 27 de noviembre de 2026 (leída el 23 de diciembre de 2026). El precio más bajo no es el precio habitual y en tu país puede variar. Las horas de equilibrio crecen en proporción al precio que pagues de verdad.",
+          "Los precios de ejemplo de las tarjetas nuevas son los más bajos en EE. UU. según el seguimiento de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) del 21 de diciembre de 2026: RTX 4090 $4,799 (PVP de lanzamiento $1,599) y RTX 5090 $6,999 (PVP $1,999). La cifra de la RTX 3090 usada es una mediana de ventas de $1,650 (225 anuncios de eBay, 13-23 de noviembre de 2026) de [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), página del 27 de noviembre de 2026 (leída el 23 de diciembre de 2026). El precio más bajo no es el precio habitual y en tu país puede variar. Las horas de equilibrio crecen en proporción al precio que pagues de verdad. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.",
           "Nube: la página de precios de Runpod (fechada el 15 de diciembre de 2026, leída el 23 de diciembre de 2026) indica la RTX 3090 (24 GB) a 0,50 $/hora, la RTX 4090 (24 GB) a 0,89 $/hora y la RTX 5090 (32 GB) a 1,39 $/hora por Pod; aliteq llama a la tarifa de 0,89 $/hora de la RTX 4090 el precio de Secure Cloud de Runpod, y las preguntas frecuentes de la página citan varias otras GPU como precios de Secure Cloud. La página no muestra tarifas de Community Cloud, y los docs de Runpod dicen que ya no acepta nuevos anfitriones de Community Cloud.",
           "La página de precios de Lambda indica una A6000 (48 GB) a 1,09 $/hora y una A100 (40 GB) a 1,99 $/hora por GPU, leída el 23 de diciembre de 2026.",
           "Los precios de la nube pueden cambiar en cualquier momento; revisa la página del proveedor antes de decidir."
@@ -1645,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "specific_year": 2026,
     "title": "Lokale LLMs vs. Cloud-GPU: Was ist günstiger?",
     "seoTitle": "Lokale GPU vs. Cloud-GPU für LLMs: Kosten-Break-even 2026",
-    "intro": "**Der GPU-Kauf lohnt sich nur bei dauerhafter Nutzung. Eine RTX 4090 (Beispiel: 4.799 $) rechnet sich nach rund 5.800 Stunden gegenüber Runpods RTX-4090-Pod zu 0,89 $/Stunde (gelesen am 23. Dezember 2026) bzw. nach rund 12.400 Stunden gegenüber einem Marktplatzpreis von 0,45 $/Stunde; darunter ist Mieten günstiger.**",
+    "intro": "**Der GPU-Kauf lohnt sich nur bei dauerhafter Nutzung. Eine RTX 4090 (Beispiel: 4.799 $) rechnet sich nach rund 5.800 Stunden gegenüber Runpods RTX-4090-Pod zu 0,89 $/Stunde (gelesen am 23. Dezember 2026) bzw. nach rund 12.400 Stunden gegenüber einem Marktplatzpreis von 0,45 $/Stunde; darunter ist Mieten günstiger.** Preise in US-Dollar; die Preise in Deutschland können abweichen.",
     "metaDescription": "Lokale GPU oder Cloud-GPU für LLMs: Break-even-Stunden für RTX 3090, 4090 und 5090 gegenüber Runpod-Preisen, gelesen am 23. Dezember 2026, plus Formel.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
@@ -2461,7 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "specific_year": 2026,
     "title": "LLM local vs GPU cloud : qu'est-ce qui coûte le moins ?",
     "seoTitle": "GPU local vs cloud pour LLM : seuil de rentabilité 2026",
-    "intro": "**Acheter un GPU ne vaut qu'en usage régulier. Une RTX 4090 d'exemple (4 799 $) est rentabilisée après environ 5 800 heures face à Runpod (0,89 $/heure, lu le 23 décembre 2026) ou 12 400 face à 0,45 $/heure de marché ; en deçà, louer coûte moins.**",
+    "intro": "**Acheter un GPU ne vaut qu'en usage régulier. Une RTX 4090 d'exemple (4 799 $) est rentabilisée après environ 5 800 heures face à Runpod (0,89 $/heure, lu le 23 décembre 2026) ou 12 400 face à 0,45 $/heure de marché ; en deçà, louer coûte moins.** Prix en dollars US ; les prix en France peuvent varier.",
     "metaDescription": "GPU local ou cloud pour LLM : heures de rentabilité d'une RTX 3090, 4090 et 5090 face aux tarifs Runpod lus le 23 décembre 2026, et la formule à refaire.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",

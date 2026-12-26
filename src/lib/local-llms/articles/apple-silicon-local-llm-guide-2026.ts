@@ -484,7 +484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuración': 'RTX 4090 de escritorio', 'Consumo (reposo)': '50W', 'Consumo (LLM)': '350–450W', 'Ruido': 'Ruido de ventiladores audible bajo carga', 'Calor': 'Caliente' },
           { 'Configuración': 'RTX 3060 de escritorio', 'Consumo (reposo)': '30W', 'Consumo (LLM)': '170–200W', 'Ruido': 'Moderado', 'Calor': 'Tibio' },
         ],
-        note: 'Costo anual estimado de electricidad a $0,15/kWh para un servidor IA 24/7 (orientativo, no medido; el costo real depende del uso): Mac Mini M6 (~$33–46/año) vs RTX 4090 de escritorio (~$460–590/año). Las cifras de consumo en reposo y bajo carga son estimaciones de PromptQuorum, no mediciones ni especificaciones de Apple; Apple indica un consumo continuo máximo de 155W para Mac mini y 480W para Mac Studio. Los precios pueden variar según tu país.',
+        note: 'Costo anual estimado de electricidad a $0,15/kWh para un servidor IA 24/7 (orientativo, no medido; el costo real depende del uso): Mac Mini M6 (~$33–46/año) vs RTX 4090 de escritorio (~$460–590/año). Las cifras de consumo en reposo y bajo carga son estimaciones de PromptQuorum, no mediciones ni especificaciones de Apple; Apple indica un consumo continuo máximo de 155W para Mac mini y 480W para Mac Studio. Los precios pueden variar según tu país. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
 
         image: '',
         imageCaption: '',
@@ -1121,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuração': 'RTX 4090 de mesa', 'Consumo (repouso)': '50 W', 'Consumo (LLM)': '350-450 W', 'Ruído': 'Ruído de ventoinhas audível sob carga', 'Calor': 'Quente' },
           { 'Configuração': 'RTX 3060 de mesa', 'Consumo (repouso)': '30 W', 'Consumo (LLM)': '170-200 W', 'Ruído': 'Moderado', 'Calor': 'Morno' },
         ],
-        note: 'Custo anual estimado de eletricidade a US$ 0,15/kWh para um servidor de IA 24/7 (ilustrativo, não medido; o custo real depende do uso): Mac Mini M6 (~US$ 33–46/ano) vs RTX 4090 de mesa (~US$ 460–590/ano). Os valores de consumo em repouso e sob carga são estimativas da PromptQuorum, não medições nem especificações da Apple; a Apple indica consumo contínuo máximo de 155 W para o Mac mini e 480 W para o Mac Studio.',
+        note: 'Custo anual estimado de eletricidade a US$ 0,15/kWh para um servidor de IA 24/7 (ilustrativo, não medido; o custo real depende do uso): Mac Mini M6 (~US$ 33–46/ano) vs RTX 4090 de mesa (~US$ 460–590/ano). Os valores de consumo em repouso e sob carga são estimativas da PromptQuorum, não medições nem especificações da Apple; a Apple indica consumo contínuo máximo de 155 W para o Mac mini e 480 W para o Mac Studio. Preços em dólares; os preços no Brasil podem variar.',
 
         image: '',
         imageCaption: '',
@@ -1781,7 +1781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Hardware & Performance',
     title: 'Apple SiliconでのローカルLLM 2026：M1～M6の完全ガイド',
     seoTitle: 'Apple Silicon 2026：M6・M5 Ultra',
-    intro: '2026年にApple SiliconでローカルLLMを実行するための完全ガイド。M1から2026年8月のMac miniおよびMac Studioの刷新（M6、M5 Pro、M5 Max、M5 Ultra）までのチップ比較、統一メモリ層、Metal GPU加速、電力消費分析、Macの構成ごとのモデル推奨。統一メモリはVRAM制限を排除し、離散GPUの課題を解決します。M5 Pro（307 GB/s）が32Bモデルを9～12 tok/s（推定）で処理し、M5 Max（614 GB/s）が70Bモデルを9～11 tok/s（推定）で処理する理由、そして新しいMac Studio M5 Ultra構成が120B+モデルを可能にする理由を発見してください。',
+    intro: '2026年にApple SiliconでローカルLLMを実行するための完全ガイド。M1から2026年8月のMac miniおよびMac Studioの刷新（M6、M5 Pro、M5 Max、M5 Ultra）までのチップ比較、統一メモリ層、Metal GPU加速、電力消費分析、Macの構成ごとのモデル推奨。統一メモリはVRAM制限を排除し、離散GPUの課題を解決します。M5 Pro（307 GB/s）が32Bモデルを9～12 tok/s（推定）で処理し、M5 Max（614 GB/s）が70Bモデルを9～11 tok/s（推定）で処理する理由、そして新しいMac Studio M5 Ultra構成が120B+モデルを可能にする理由を発見してください。価格は米ドル表記です。価格は地域や販売店により異なります。',
     metaDescription: 'Appleは2026年8月25日にMac mini（M6、M5 Pro）とMac Studio（M5 Max、M5 Ultra最大512GB）を刷新。メモリ層、ベンチマーク、Mac選択の完全ガイド。',
     heroImage: '/images/apple-silicon-local-llm-guide-2026-bandwidth-speed-hero-ja.webp',
     twitterDescription: 'Apple SiliconローカルLLM：M1→M6、2026年8月Mac mini/Studio刷新、統一メモリ、Metal GPU、MLX vs Ollama。完全2026ガイド。',
@@ -2485,7 +2485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '구성': '데스크탑 RTX 4090', '소비 전력 (유휴)': '50W', '소비 전력 (LLM)': '350–450W', '소음': '부하 시 팬 소음이 들림', '발열': '뜨거움' },
           { '구성': '데스크탑 RTX 3060', '소비 전력 (유휴)': '30W', '소비 전력 (LLM)': '170–200W', '소음': '보통', '발열': '따뜻함' },
         ],
-        note: '$0.15/kWh 기준 연간 전기 요금 추정, 24/7 AI 서버(예시값이며 실측이 아니고, 실제 요금은 사용 패턴에 따라 다릅니다): Mac Mini M6(~$33–46/년) 대 데스크탑 RTX 4090(~$460–590/년). 유휴 및 부하 시 전력 수치는 PromptQuorum의 추정치이며 실측값도 Apple 사양도 아닙니다. Apple은 최대 연속 전력을 Mac mini 155W, Mac Studio 480W로 공시합니다.',
+        note: '$0.15/kWh 기준 연간 전기 요금 추정, 24/7 AI 서버(예시값이며 실측이 아니고, 실제 요금은 사용 패턴에 따라 다릅니다): Mac Mini M6(~$33–46/년) 대 데스크탑 RTX 4090(~$460–590/년). 유휴 및 부하 시 전력 수치는 PromptQuorum의 추정치이며 실측값도 Apple 사양도 아닙니다. Apple은 최대 연속 전력을 Mac mini 155W, Mac Studio 480W로 공시합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
 
         image: '',
         imageCaption: '',

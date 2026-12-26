@@ -1504,7 +1504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '最も簡単なローカルAIアプリ Windows、Mac、Linux (2026)',
     seoTitle: '最も簡単なローカルAIアプリ：Windows・Mac・Linux（2026）',
-    intro: '2026年、Windows、Linux、Apple Silicon搭載Macのほとんどの方にとって、最も簡単なローカルAIアプリはLM Studioです。インストールしてモデルをダウンロードすれば、ターミナルなしでチャットできます。オープンソースの代替はJan、最もシンプルなのはGPT4Allです。例外はIntel Macで、LM StudioにはIntel版がなく、JanもローカルモデルをIntel Macでは実行しなくなりました。このガイドでは3つのアプリを比較し、Linuxを含むインストール手順と、RAMに合った最初のモデルの選び方を説明します。',
+    intro: '2026年、Windows、Linux、Apple Silicon搭載Macのほとんどの方にとって、最も簡単なローカルAIアプリはLM Studioです。インストールしてモデルをダウンロードすれば、ターミナルなしでチャットできます。オープンソースの代替はJan、最もシンプルなのはGPT4Allです。例外はIntel Macで、LM StudioにはIntel版がなく、JanもローカルモデルをIntel Macでは実行しなくなりました。このガイドでは3つのアプリを比較し、Linuxを含むインストール手順と、RAMに合った最初のモデルの選び方を説明します。価格は米ドル表記です。価格は地域や販売店により異なります。',
     metaDescription: 'LM StudioのApple Silicon・Windows・Linux対応：モデル、システム要件、導入手順。ターミナル不要。Jan・GPT4Allと比較、2026年版。',
     heroImage: '/images/easiest-local-ai-app-comparison-table-hero-ja.webp',
     twitterDescription: 'LM StudioのApple Silicon・Windows・Linux対応：モデル、システム要件、導入手順。ターミナル不要。Jan・GPT4Allと比較、2026年版。',
@@ -3174,7 +3174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       greencube: {
         id: 'greencube',
         title: 'Também no Windows, pago: GreenCube',
-        content: '**O GreenCube é um aplicativo pago para Windows que, segundo o desenvolvedor, ajusta o modelo ao seu PC e se configura sozinho.** Custa € 19,99 (US$ 19,99) em pagamento único, exige Windows 10 ou 11 com 8 GB de RAM ou mais e pede um login, uma única vez, para baixar o modelo. A versão mais recente é a 0.1.54 (11 de dezembro de 2026). A PromptQuorum não o instalou nem testou.',
+        content: '**O GreenCube é um aplicativo pago para Windows que, segundo o desenvolvedor, ajusta o modelo ao seu PC e se configura sozinho.** Custa € 19,99 (US$ 19,99) em pagamento único, exige Windows 10 ou 11 com 8 GB de RAM ou mais e pede um login, uma única vez, para baixar o modelo. A versão mais recente é a 0.1.54 (11 de dezembro de 2026). A PromptQuorum não o instalou nem testou. Preços em dólares; os preços no Brasil podem variar.',
         items: [
           '**O que faz:** segundo o desenvolvedor, chat, código, geração de imagens (com 12 GB de RAM ou mais) e leitura de arquivos. Depois do primeiro download funciona offline, a menos que você use recursos online.',
           '**Modelos que você já tem:** desde a versão 0.1.54 é possível usar seu próprio arquivo .gguf ou um modelo baixado com LM Studio, Ollama, Jan ou GPT4All ([changelog do desenvolvedor](https://blog.greencube.app/blog/changelog/0-1-54)).',
@@ -3939,7 +3939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'Windows, Mac, Linux에서 가장 쉬운 로컬 AI 앱 (2026)',
     seoTitle: 'Windows, Mac, Linux에서 가장 쉬운 로컬 AI 앱 (2026)',
-    intro: '2026년 Windows, Linux, Apple Silicon Mac 사용자 대부분에게 가장 쉬운 로컬 AI 앱은 LM Studio입니다. 설치하고 모델을 내려받으면 터미널 없이 바로 대화할 수 있습니다. Jan은 오픈 소스 대안이고 GPT4All은 가장 단순한 앱입니다. Intel Mac은 예외입니다. LM Studio에는 Intel 버전이 없고 Jan도 Intel Mac에서 로컬 모델을 더 이상 실행하지 않습니다. 이 가이드에서는 세 앱을 비교하고 Linux를 포함한 설치 방법과 RAM에 맞는 첫 모델 선택법을 설명합니다.',
+    intro: '2026년 Windows, Linux, Apple Silicon Mac 사용자 대부분에게 가장 쉬운 로컬 AI 앱은 LM Studio입니다. 설치하고 모델을 내려받으면 터미널 없이 바로 대화할 수 있습니다. Jan은 오픈 소스 대안이고 GPT4All은 가장 단순한 앱입니다. Intel Mac은 예외입니다. LM Studio에는 Intel 버전이 없고 Jan도 Intel Mac에서 로컬 모델을 더 이상 실행하지 않습니다. 이 가이드에서는 세 앱을 비교하고 Linux를 포함한 설치 방법과 RAM에 맞는 첫 모델 선택법을 설명합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
     metaDescription: 'LM Studio의 Apple Silicon, Windows, Linux 지원 모델과 시스템 요구 사항, 설정 방법. 터미널 불필요. Jan, GPT4All과 비교, 2026년.',
     heroImage: '/images/easiest-local-ai-app-comparison-table-hero-ko.webp',
     twitterDescription: 'LM Studio의 Apple Silicon, Windows, Linux 지원 모델과 시스템 요구 사항, 설정 방법. 터미널 불필요. Jan, GPT4All과 비교, 2026년.',

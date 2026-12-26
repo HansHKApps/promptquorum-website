@@ -462,7 +462,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Top 3 modelos Ollama para RTX 3060 12 GB',
         content: [
-          'Em setembro de 2026, <strong>a RTX 3060 12 GB continua a melhor GPU custo-benefício para rodar modelos de 6–12 GB localmente.</strong> Seus 12 GB de VRAM cabem em qualquer modelo abaixo de 10 GB em quantização Q4, incluindo as gerações atuais de Qwen3 e Phi-4. Mesmo numa placa de segunda mão, você obtém 30–40 tokens por segundo nos modelos recomendados abaixo.',
+          'Em setembro de 2026, <strong>a RTX 3060 12 GB continua a melhor GPU custo-benefício para rodar modelos de 6–12 GB localmente.</strong> Seus 12 GB de VRAM cabem em qualquer modelo abaixo de 10 GB em quantização Q4, incluindo as gerações atuais de Qwen3 e Phi-4. Mesmo numa placa de segunda mão, você obtém 30–40 tokens por segundo nos modelos recomendados abaixo. Preços em dólares; os preços no Brasil podem variar.',
           'Os três modelos abaixo funcionam com Ollama sem configuração. Os valores de velocidade são com contexto padrão de 2048 tokens em um PC desktop sem offload de CPU.',
         ],
         columns: ['Modelo', 'VRAM usada', 'Velocidade'],
@@ -543,7 +543,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Top 3 modelos Ollama para RTX 3060 12 GB',
         content: [
-          'A septiembre de 2026, <strong>la RTX 3060 12 GB sigue siendo la GPU con mejor relación calidad-precio para ejecutar modelos de 6–12 GB localmente.</strong> Sus 12 GB de VRAM ejecutan cualquier modelo bajo 10 GB en cuantización Q4, incluidas las generaciones actuales de Qwen3 y Phi-4. Incluso en una tarjeta de segunda mano, obtienes 30–40 tokens por segundo en los modelos recomendados a continuación.',
+          'A septiembre de 2026, <strong>la RTX 3060 12 GB sigue siendo la GPU con mejor relación calidad-precio para ejecutar modelos de 6–12 GB localmente.</strong> Sus 12 GB de VRAM ejecutan cualquier modelo bajo 10 GB en cuantización Q4, incluidas las generaciones actuales de Qwen3 y Phi-4. Incluso en una tarjeta de segunda mano, obtienes 30–40 tokens por segundo en los modelos recomendados a continuación. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
           'Los tres modelos siguientes funcionan con Ollama sin configuración. Las cifras de velocidad son con contexto predeterminado de 2048 tokens en un PC de escritorio sin offloading a CPU.',
         ],
         columns: ['Modelo', 'VRAM usada', 'Velocidad'],
@@ -705,7 +705,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'RTX 3060 12 GB 최적 Ollama 모델 Top 3',
         content: [
-          '2026년 9월 기준, <strong>RTX 3060 12 GB는 여전히 6–12B 모델을 로컬에서 실행하는 데 가장 가성비 좋은 GPU입니다.</strong> 12 GB VRAM은 현재의 Qwen3 및 Phi-4 세대를 포함해 Q4 양자화로 10 GB 미만의 모든 모델을 실행할 수 있습니다. 중고 카드에서도 아래 추천 모델로 초당 30–40 토큰을 얻을 수 있습니다.',
+          '2026년 9월 기준, <strong>RTX 3060 12 GB는 여전히 6–12B 모델을 로컬에서 실행하는 데 가장 가성비 좋은 GPU입니다.</strong> 12 GB VRAM은 현재의 Qwen3 및 Phi-4 세대를 포함해 Q4 양자화로 10 GB 미만의 모든 모델을 실행할 수 있습니다. 중고 카드에서도 아래 추천 모델로 초당 30–40 토큰을 얻을 수 있습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
           '아래 세 모델은 모두 Ollama에서 별도 설정 없이 바로 실행됩니다. 속도 수치는 CPU 오프로드 없는 데스크탑 PC에서 기본 2048 토큰 컨텍스트 기준입니다.',
         ],
         columns: ['모델', 'VRAM 사용량', '속도'],

@@ -252,7 +252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I use these apps as an OpenAI-compatible API server for my code?',
-            a: 'Yes. All three expose an OpenAI-compatible HTTP API on localhost. LM Studio and Jan have one-click "start server" buttons; GPT4All has a settings toggle. Useful for connecting Continue.dev, Cline, or custom Python scripts.',
+            a: 'Yes. All three expose an OpenAI-compatible HTTP API on localhost. LM Studio and Jan have one-click "start server" buttons; GPT4All has a settings toggle. Useful for connecting Continue.dev (discontinued), Cline, or custom Python scripts.',
           },
           {
             q: 'How much disk space do I need?',
@@ -567,7 +567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich diese Apps als OpenAI-kompatiblen API-Server für eigenen Code nutzen?',
-            a: 'Ja. Alle drei stellen eine OpenAI-kompatible HTTP-API auf localhost bereit. LM Studio und Jan haben einen Ein-Klick-„Server starten"-Button; GPT4All bietet einen entsprechenden Schalter in den Einstellungen. Nützlich, um Continue.dev, Cline oder eigene Python-Skripte anzubinden.',
+            a: 'Ja. Alle drei stellen eine OpenAI-kompatible HTTP-API auf localhost bereit. LM Studio und Jan haben einen Ein-Klick-„Server starten"-Button; GPT4All bietet einen entsprechenden Schalter in den Einstellungen. Nützlich, um Continue.dev (eingestellt), Cline oder eigene Python-Skripte anzubinden.',
           },
           {
             q: 'Wie viel Speicherplatz benötige ich?',
@@ -888,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je utiliser ces apps comme serveur API compatible OpenAI ?',
-            a: 'Oui. Les trois exposent une API HTTP compatible OpenAI sur localhost. LM Studio et Jan offrent un bouton « démarrer le serveur » en un clic ; GPT4All a une bascule dans les réglages. Pratique pour brancher Continue.dev, Cline ou des scripts Python maison.',
+            a: 'Oui. Les trois exposent une API HTTP compatible OpenAI sur localhost. LM Studio et Jan offrent un bouton « démarrer le serveur » en un clic ; GPT4All a une bascule dans les réglages. Pratique pour brancher Continue.dev (abandonné), Cline ou des scripts Python maison.',
           },
           {
             q: 'Combien d\'espace disque faut-il prévoir ?',
@@ -1213,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'これらのアプリをOpenAI互換APIサーバーとして自分のコードから使えますか？',
-            a: 'はい。3アプリともlocalhost上にOpenAI互換HTTP APIを公開します。LM StudioとJanはワンクリックの「サーバー起動」ボタン、GPT4Allは設定トグルで切り替えます。Continue.dev、Cline、自作Pythonスクリプトとの連携に便利です。',
+            a: 'はい。3アプリともlocalhost上にOpenAI互換HTTP APIを公開します。LM StudioとJanはワンクリックの「サーバー起動」ボタン、GPT4Allは設定トグルで切り替えます。Continue.dev（開発終了）、Cline、自作Pythonスクリプトとの連携に便利です。',
           },
           {
             q: '必要なディスク容量はどれくらいですか？',
@@ -1538,7 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '可以把这些应用作为OpenAI兼容的API服务器供我的代码使用吗？',
-            a: '可以。三款应用都在localhost上暴露OpenAI兼容HTTP API。LM Studio和Jan提供一键"启动服务器"按钮；GPT4All有设置开关。可用于连接Continue.dev、Cline或自定义Python脚本。',
+            a: '可以。三款应用都在localhost上暴露OpenAI兼容HTTP API。LM Studio和Jan提供一键"启动服务器"按钮；GPT4All有设置开关。可用于连接Continue.dev（已停止开发）、Cline或自定义Python脚本。',
           },
           {
             q: '需要多少磁盘空间？',
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo usar estas apps como servidor API compatible con OpenAI para mi código?',
-            a: 'Sí. Las tres exponen una API HTTP compatible con OpenAI en localhost. LM Studio y Jan tienen botones de "iniciar servidor" con un clic; GPT4All tiene un interruptor en la configuración. Útil para conectar Continue.dev, Cline o scripts de Python personalizados.',
+            a: 'Sí. Las tres exponen una API HTTP compatible con OpenAI en localhost. LM Studio y Jan tienen botones de "iniciar servidor" con un clic; GPT4All tiene un interruptor en la configuración. Útil para conectar Continue.dev (descontinuado), Cline o scripts de Python personalizados.',
           },
           {
             q: '¿Cuánto espacio en disco necesito?',
@@ -2126,7 +2126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '이 앱들을 코드용 OpenAI 호환 API 서버로 사용할 수 있습니까?',
-            a: '예. 세 앱 모두 localhost에서 HTTP OpenAI 호환 API를 노출합니다. LM Studio와 Jan에는 원클릭 "서버 시작" 버튼이 있고 GPT4All에는 설정의 스위치가 있습니다. Continue.dev, Cline 또는 사용자 지정 Python 스크립트를 연결하는 데 유용합니다.',
+            a: '예. 세 앱 모두 localhost에서 HTTP OpenAI 호환 API를 노출합니다. LM Studio와 Jan에는 원클릭 "서버 시작" 버튼이 있고 GPT4All에는 설정의 스위치가 있습니다. Continue.dev(개발 중단), Cline 또는 사용자 지정 Python 스크립트를 연결하는 데 유용합니다.',
           },
           {
             q: '디스크 공간이 얼마나 필요합니까?',
@@ -2420,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso usar esses apps como servidor de API compatível com OpenAI para o meu código?',
-            a: 'Sim. Os três expõem uma API HTTP compatível com OpenAI em localhost. O LM Studio e o Jan têm botões de "iniciar servidor" com um clique; o GPT4All tem um interruptor nas configurações. Útil para conectar Continue.dev, Cline ou scripts Python personalizados.',
+            a: 'Sim. Os três expõem uma API HTTP compatível com OpenAI em localhost. O LM Studio e o Jan têm botões de "iniciar servidor" com um clique; o GPT4All tem um interruptor nas configurações. Útil para conectar Continue.dev (descontinuado), Cline ou scripts Python personalizados.',
           },
           {
             q: 'Quanto espaço em disco eu preciso?',
@@ -2714,7 +2714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام هذه التطبيقات كخادم API متوافق مع OpenAI لكودي؟',
-            a: 'نعم. تعرض الثلاثة واجهة HTTP متوافقة مع OpenAI على localhost. LM Studio وJan يمتلكان أزرار "بدء الخادم" بنقرة واحدة؛ GPT4All يمتلك مفتاحاً في الإعدادات. مفيد لربط Continue.dev أو Cline أو سكريبتات Python المخصصة.',
+            a: 'نعم. تعرض الثلاثة واجهة HTTP متوافقة مع OpenAI على localhost. LM Studio وJan يمتلكان أزرار "بدء الخادم" بنقرة واحدة؛ GPT4All يمتلك مفتاحاً في الإعدادات. مفيد لربط Continue.dev (متوقف) أو Cline أو سكريبتات Python المخصصة.',
           },
           {
             q: 'كم مساحة قرص أحتاج؟',

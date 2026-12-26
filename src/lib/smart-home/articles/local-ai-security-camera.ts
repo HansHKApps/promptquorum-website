@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Lokale KI-Sicherheitskameras mit Frigate (2026)',
     seoTitle: 'Frigate lokale KI-Kameras 2026: Private Erkennung',
     intro:
-      'Frigate führt lokale KI-Objekt- und Personenerkennung auf Ihren Kamera-Feeds aus – ohne Cloud und ohne Abonnement – und integriert sich direkt in Home Assistant. Dieser Leitfaden behandelt das Datenschutzproblem von Cloud-Kameras, was Frigate tut, die Hardware für die Erkennung (Intel-iGPU, Hailo-Modul oder GPU – Google Coral wird für Neuinstallationen nicht mehr empfohlen), worauf es bei der Kamera ankommt, die Kosten von Frigate und Frigate+, die Home-Assistant-Integration, Benachrichtigungen und den Kostenvergleich mit Abo-Kameras.',
+      'Frigate führt lokale KI-Objekt- und Personenerkennung auf Ihren Kamera-Feeds aus – ohne Cloud und ohne Abonnement – und integriert sich direkt in Home Assistant. Dieser Leitfaden behandelt das Datenschutzproblem von Cloud-Kameras, was Frigate tut, die Hardware für die Erkennung (Intel-iGPU, Hailo-Modul oder GPU – Google Coral wird für Neuinstallationen nicht mehr empfohlen), worauf es bei der Kamera ankommt, die Kosten von Frigate und Frigate+, die Home-Assistant-Integration, Benachrichtigungen und den Kostenvergleich mit Abo-Kameras. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
     metaDescription:
       'Frigate erkennt Personen und Objekte lokal per KI – ohne Cloud und Abo. Detektor-Wahl, Frigate+-Kosten (50 $/Jahr), Kamerawahl und Home-Assistant-Setup.',
     twitterDescription:
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Cámaras de Seguridad con IA Local con Frigate (2026)',
     seoTitle: 'Cámaras IA Local con Frigate 2026: Detección Privada',
     intro:
-      'Frigate ejecuta detección local de objetos y personas con IA sobre tus cámaras, sin nube y sin suscripción, integrándose directamente en Home Assistant. Esta guía cubre el problema de privacidad de las cámaras en la nube, qué hace Frigate, el hardware que ejecuta la detección (una iGPU de Intel, un módulo Hailo o una GPU; Google Coral ya no se recomienda para instalaciones nuevas), qué buscar en una cámara, cuánto cuestan Frigate y Frigate+, la integración con Home Assistant, las notificaciones y cómo se compara el coste con las cámaras por suscripción.',
+      'Frigate ejecuta detección local de objetos y personas con IA sobre tus cámaras, sin nube y sin suscripción, integrándose directamente en Home Assistant. Esta guía cubre el problema de privacidad de las cámaras en la nube, qué hace Frigate, el hardware que ejecuta la detección (una iGPU de Intel, un módulo Hailo o una GPU; Google Coral ya no se recomienda para instalaciones nuevas), qué buscar en una cámara, cuánto cuestan Frigate y Frigate+, la integración con Home Assistant, las notificaciones y cómo se compara el coste con las cámaras por suscripción. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
     metaDescription:
       'Frigate detecta personas y objetos con IA en local, sin nube ni suscripción. Elección de detector, coste de Frigate+ (50 $/año), criterios de cámara y Home Assistant.',
     twitterDescription:
@@ -1221,7 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'frigate-plus',
         title: 'Frigate 비용은 얼마인가요?',
         content:
-          '**Frigate 자체는 무료 오픈소스이며, 연 $50의 선택형 모델 서비스 Frigate+는 공식 사이트에 안내된 유료 부가 서비스입니다.** 구독 없이도 Frigate를 사용할 수 있습니다.',
+          '**Frigate 자체는 무료 오픈소스이며, 연 $50의 선택형 모델 서비스 Frigate+는 공식 사이트에 안내된 유료 부가 서비스입니다.** 구독 없이도 Frigate를 사용할 수 있습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         items: [
           '**Frigate:** 무료 소프트웨어이며 카메라별·기능별 요금이 없습니다.',
           '**[Frigate+](https://frigate.video/plus/):** 연 $50로, 직접 업로드한 이미지로 만든 최대 12개의 미세 조정 모델을 제공합니다. 추가 미세 조정은 건당 $5입니다.',
@@ -1313,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Caméras de Sécurité à IA Locale avec Frigate (2026)',
     seoTitle: 'Caméras IA Locale Frigate 2026 : Détection Privée',
     intro:
-      'Frigate exécute la détection locale d\'objets et de personnes par IA sur vos flux de caméras, sans cloud et sans abonnement, en s\'intégrant directement à Home Assistant. Ce guide couvre le problème de confidentialité des caméras cloud, ce que fait Frigate, le matériel qui exécute la détection (un iGPU Intel, un module Hailo ou un GPU — Google Coral n\'est plus recommandé pour les nouvelles installations), les critères de choix d\'une caméra, le coût de Frigate et de Frigate+, l\'intégration à Home Assistant, les notifications et la comparaison de coût avec les caméras par abonnement.',
+      'Frigate exécute la détection locale d\'objets et de personnes par IA sur vos flux de caméras, sans cloud et sans abonnement, en s\'intégrant directement à Home Assistant. Ce guide couvre le problème de confidentialité des caméras cloud, ce que fait Frigate, le matériel qui exécute la détection (un iGPU Intel, un module Hailo ou un GPU — Google Coral n\'est plus recommandé pour les nouvelles installations), les critères de choix d\'une caméra, le coût de Frigate et de Frigate+, l\'intégration à Home Assistant, les notifications et la comparaison de coût avec les caméras par abonnement. Prix en dollars US ; les prix en France peuvent varier.',
     metaDescription:
       'Frigate détecte personnes et objets par IA en local, sans cloud ni abonnement. Choix du détecteur, coût de Frigate+ (50 $/an), critères de caméra, Home Assistant.',
     twitterDescription:
@@ -1741,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'frigate-plus',
         title: 'Frigate の費用はいくら？',
         content:
-          '**Frigate 自体は無料のオープンソースで、年額$50の任意のモデルサービス Frigate+ が、公式サイトに掲載された有料アドオンです。** サブスクなしで Frigate を使えます。',
+          '**Frigate 自体は無料のオープンソースで、年額$50の任意のモデルサービス Frigate+ が、公式サイトに掲載された有料アドオンです。** サブスクなしで Frigate を使えます。価格は米ドル表記です。価格は地域や販売店により異なります。',
         items: [
           '**Frigate：** 無料のソフトウェアで、カメラ数や機能ごとの料金はありません。',
           '**[Frigate+](https://frigate.video/plus/)：** 年額$50で、アップロードした画像から作る最大12個のファインチューニング済みモデルを利用可能。追加のファインチューニングは1回$5です。',
@@ -2001,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'frigate-plus',
         title: 'Quanto custa o Frigate?',
         content:
-          '**O Frigate é gratuito e de código aberto; o Frigate+, um serviço opcional de modelos por US$ 50 ao ano, é o complemento pago oferecido no site.** Você pode usar o Frigate sem nenhuma assinatura.',
+          '**O Frigate é gratuito e de código aberto; o Frigate+, um serviço opcional de modelos por US$ 50 ao ano, é o complemento pago oferecido no site.** Você pode usar o Frigate sem nenhuma assinatura. Preços em dólares; os preços no Brasil podem variar.',
         items: [
           '**Frigate:** software gratuito, sem taxas por câmera ou por recurso.',
           '**[Frigate+](https://frigate.video/plus/):** US$ 50 por ano para até 12 modelos ajustados a partir das imagens que você enviar; cada ajuste extra custa US$ 5.',

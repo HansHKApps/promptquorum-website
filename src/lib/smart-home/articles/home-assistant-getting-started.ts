@@ -869,7 +869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Home Assistant: 완전한 시작 가이드 (2026)',
     seoTitle: 'Home Assistant 2026: 로컬 스마트 홈 완전 설정',
     intro:
-      'Home Assistant는 로컬 우선 스마트 홈 허브입니다. Raspberry Pi나 미니 PC에 설치하고 통합을 추가하면 클라우드 없이 로컬 기기를 로컬에서 제어할 수 있습니다. 이 시작 가이드는 Home Assistant를 선택하는 이유, 설치 옵션, 첫 번째 통합, 대시보드, 첫 번째 자동화, 나중에 로컬 AI를 추가하는 방법을 다룹니다.',
+      'Home Assistant는 로컬 우선 스마트 홈 허브입니다. Raspberry Pi나 미니 PC에 설치하고 통합을 추가하면 클라우드 없이 로컬 기기를 로컬에서 제어할 수 있습니다. 이 시작 가이드는 Home Assistant를 선택하는 이유, 설치 옵션, 첫 번째 통합, 대시보드, 첫 번째 자동화, 나중에 로컬 AI를 추가하는 방법을 다룹니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
     metaDescription:
       'Home Assistant 2026 입문 튜토리얼: Pi, 미니 PC, Windows/macOS/Linux VM에 설치하고 통합을 추가해 첫 로컬 자동화를 만드는 방법을 안내합니다.',
     twitterDescription:
@@ -1617,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'macOS: use um hipervisor como o VirtualBox (Apple silicon usa a opção ARM de 64 bits) com a mesma configuração de rede em modo bridge.',
           'Linux: rode o HAOS em uma VM (por exemplo, KVM) ou use a instalação Container com Docker Compose. O Container não inclui apps (antes add-ons), então Thread e Z-Wave exigem configuração separada.',
           'Quando a VM iniciar, abra homeassistant.local em qualquer navegador (se falhar, acrescente a porta :8123 ou use o IP da VM); como o controle é feito pelo navegador, funciona em qualquer sistema operacional de desktop.',
-          'Para uso contínuo, escolha um dispositivo dedicado — Home Assistant Green (preço recomendado US$ 199; no Brasil, os preços podem variar bastante devido a impostos de importação; 4 GB de RAM, 32 GB de armazenamento) ou um Raspberry Pi 4 ou 5 com pelo menos 2 GB de RAM — para que o hub continue funcionando quando seu PC entrar em suspensão. Veja [o guia oficial de instalação](https://www.home-assistant.io/installation/).',
+          'Para uso contínuo, escolha um dispositivo dedicado — Home Assistant Green (preço recomendado US$ 199; no Brasil, os preços podem variar bastante devido a impostos de importação; 4 GB de RAM, 32 GB de armazenamento) ou um Raspberry Pi 4 ou 5 com pelo menos 2 GB de RAM — para que o hub continue funcionando quando seu PC entrar em suspensão. Veja [o guia oficial de instalação](https://www.home-assistant.io/installation/). Preços em dólares; os preços no Brasil podem variar.',
         ],
       },
       firstStart: {
