@@ -151,4 +151,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-voice-cloning-apps-for-mac': { cats: ['voice-cloning'], plat: 'mac', exclude: ['xtts-v2', 'vieneu-tts'] },
   'best-local-voice-cloning-apps-for-windows': { cats: ['voice-cloning'], plat: 'win', exclude: ['xtts-v2'] },
   'best-local-voice-cloning-apps-open-source': { cats: ['voice-cloning'], openSource: true, include: ['vocello', 'voicestudio', 'mirli', 'localtext2voice'] },
+  'local-ai-subtitles-dubbing-compared': { cats: ['subtitles-dubbing'], columns: ['interfaces'] },
 }

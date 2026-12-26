@@ -2275,6 +2275,7 @@ const HUB_THEMES: Array<{
       'stableswarmui-review',
       'animatediff-video-generation-guide',
       'local-llm-images-video-compared',
+      'local-ai-subtitles-dubbing-compared',
       'best-local-subtitle-dubbing-apps-open-source',
       'best-local-subtitle-dubbing-apps-for-windows',
       'best-local-subtitle-dubbing-apps-for-mac',
