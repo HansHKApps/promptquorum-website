@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Best local-control: APsystems EZ1 micro-inverter — native local API and official-style Home Assistant integration',
           'Best budget: APsystems EZ1 standalone micro-inverter ($325, pair with your own panels) — the standalone route; for a complete kit see the Bright Saver bullet below',
           'Lowest-priced complete kit: Bright Saver 180 W — $299 for members ($399 non-members), 360 W — $432 ($599), plus a $29/year membership; a nonprofit that says it sells at cost; ships to 7 states; inverter UL 1741-certified per the vendor (read 2026-12-23)',
-          'Best with storage: EcoFlow STREAM Ultra — 1.92 kWh (expandable to 11.52 kWh), $1,399 listed on 2026-11-20 and $1,499 read on 23 December 2026 (restock then listed as March 2027), out of stock, no restock date read on 23 December 2026',
+          'Best with storage: EcoFlow STREAM Ultra — 1.92 kWh (expandable to 11.52 kWh), $1,399 listed on 2026-11-20 and $1,499 read on 23 December 2026 (the 20 November read listed a March 2027 restock), out of stock, no restock date read on 23 December 2026',
           'UL 3700: APsystems states its EZ1 is CSA-certified; Hoymiles\' HiFlow Pro is marketed as UL 3700-compliant, but an InsideEVs correction says UL Solutions has not certified it',
         ],
         updatedDate: '2026-12-23',
@@ -115,7 +115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'warning', text: 'State legality for storage-inclusive balcony solar kits is currently far more restrictive than for panel-plus-microinverter-only kits. Confirm your state\'s status before buying a storage kit specifically.' },
         ],
         affiliateLinks: [
-          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar kit with battery', priceRange: '$1,399', label: 'Check current price' },
+          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balcony solar kit with battery', priceRange: '$1,499', label: 'Check current price' },
         ],
       },
       comparisonTable: {
@@ -197,7 +197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'Best overall — $869, ships nationally, native local API.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'Best local-control and budget pick — $325, native local API.' },
-        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Best with storage — $1,399 listed, 1.92–11.52 kWh, out of stock per EcoFlow\'s US page (2026-11-20).' },
+        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Best with storage — $1,499 read on 2026-12-23, 1.92–11.52 kWh, out of stock per EcoFlow\'s US page (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'Alternative storage pick; price and state availability unverified.' },
         { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'Lowest-priced complete kit on this page — $299 (180 W) and $432 (360 W) for members of a $29/year nonprofit membership; ships to 7 states.' },
       ],
@@ -228,7 +228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mejor control local: microinversor APsystems EZ1 — API local nativa e integración con Home Assistant de estilo oficial',
           'Mejor opción económica: microinversor independiente APsystems EZ1 ($325, se combina con tus propios paneles) — la ruta independiente; para un kit completo, mira el punto de Bright Saver más abajo',
           'Kit completo más barato: Bright Saver 180 W — $299 para socios ($399 sin ser socio), 360 W — $432 ($599), más una membresía de $29 al año; organización sin ánimo de lucro que dice vender a precio de coste; se envía a 7 estados; microinversor con certificación UL 1741 según el fabricante (leído el 2026-12-23)',
-          'Mejor con almacenamiento: EcoFlow STREAM Ultra — 1.92 kWh (ampliable a 11.52 kWh), $1,399 publicado el 2026-11-20 y $1,499 leído el 23 de diciembre de 2026 (entonces con reposición indicada para marzo de 2027), agotado, sin fecha de reposición leída el 23 de diciembre de 2026',
+          'Mejor con almacenamiento: EcoFlow STREAM Ultra — 1.92 kWh (ampliable a 11.52 kWh), $1,399 publicado el 2026-11-20 y $1,499 leído el 23 de diciembre de 2026 (la lectura del 20 de noviembre indicaba una reposición para marzo de 2027), agotado, sin fecha de reposición leída el 23 de diciembre de 2026',
           'UL 3700: APsystems indica que su EZ1 está certificado por CSA; el HiFlow Pro de Hoymiles se comercializa como conforme con UL 3700, pero según una corrección de InsideEVs, UL Solutions no lo ha certificado',
         ],
         updatedDate: '2026-12-23',
@@ -309,7 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'warning', text: 'La legalidad estatal para los kits solares de balcón con almacenamiento incluido es actualmente mucho más restrictiva que para los kits que solo incluyen panel más microinversor. Confirma el estado de tu jurisdicción antes de comprar específicamente un kit con almacenamiento.' },
         ],
         affiliateLinks: [
-          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Kit solar de balcón con batería', priceRange: '$1,399', label: 'Ver precio actual' },
+          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Kit solar de balcón con batería', priceRange: '$1,499', label: 'Ver precio actual' },
         ],
       },
       comparisonTable: {
@@ -399,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'El mejor en general — $869, envío a nivel nacional, API local nativa.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'Mejor control local y opción económica — $325, API local nativa.' },
-        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Mejor con almacenamiento — $1,399 publicado, 1.92–11.52 kWh, agotado según la página de EcoFlow en EE. UU. (2026-11-20).' },
+        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Mejor con almacenamiento — $1,499 leído el 2026-12-23, 1.92–11.52 kWh, agotado según la página de EcoFlow en EE. UU. (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'Opción alternativa de almacenamiento; precio y disponibilidad por estado sin verificar.' },
         { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'Kit completo más barato de esta página — $299 (180 W) y $432 (360 W) para socios de una membresía de $29 al año; se envía a 7 estados.' },
       ],
@@ -430,7 +430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Melhor controle local: microinversor APsystems EZ1 — API local nativa e integração com o Home Assistant em estilo oficial',
           'Melhor opção econômica: microinversor avulso APsystems EZ1 ($325, combinado com seus próprios painéis) — a rota avulsa; para um kit completo, veja o item da Bright Saver abaixo',
           'Kit completo mais barato: Bright Saver 180 W — $299 para membros ($399 sem ser membro), 360 W — $432 ($599), mais uma anuidade de $29; organização sem fins lucrativos que diz vender a preço de custo; envia para 7 estados; microinversor com certificação UL 1741 segundo o fabricante (lido em 2026-12-23)',
-          'Melhor com armazenamento: EcoFlow STREAM Ultra — 1.92 kWh (expansível a 11.52 kWh), $1,399 listado em 2026-11-20 e $1,499 lido em 23 de dezembro de 2026 (então com reposição indicada para março de 2027), esgotado, sem data de reposição lida em 23 de dezembro de 2026',
+          'Melhor com armazenamento: EcoFlow STREAM Ultra — 1.92 kWh (expansível a 11.52 kWh), $1,399 listado em 2026-11-20 e $1,499 lido em 23 de dezembro de 2026 (a leitura de 20 de novembro indicava reposição para março de 2027), esgotado, sem data de reposição lida em 23 de dezembro de 2026',
           'UL 3700: a APsystems informa que seu EZ1 é certificado pela CSA; o HiFlow Pro da Hoymiles é divulgado como compatível com a UL 3700, mas, segundo uma correção do InsideEVs, a UL Solutions não o certificou',
         ],
         updatedDate: '2026-12-23',
@@ -511,7 +511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'warning', text: 'A legalidade estadual para kits solares de varanda com armazenamento incluído hoje é bem mais restritiva do que para kits apenas com painel e microinversor. Confirme a situação do seu estado antes de comprar especificamente um kit com armazenamento.' },
         ],
         affiliateLinks: [
-          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Kit solar de varanda com bateria', priceRange: '$1,399', label: 'Ver preço atual' },
+          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Kit solar de varanda com bateria', priceRange: '$1,499', label: 'Ver preço atual' },
         ],
       },
       comparisonTable: {
@@ -601,7 +601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'Melhor opção geral — $869, envio nacional, API local nativa.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'Melhor controle local e opção econômica — $325, API local nativa.' },
-        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Melhor com armazenamento — $1,399 listado, 1.92–11.52 kWh, esgotado segundo a página da EcoFlow nos EUA (2026-11-20).' },
+        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Melhor com armazenamento — $1,499 lido em 2026-12-23, 1.92–11.52 kWh, esgotado segundo a página da EcoFlow nos EUA (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'Opção alternativa de armazenamento; preço e disponibilidade por estado não verificados.' },
         { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'Kit completo mais barato desta página — $299 (180 W) e $432 (360 W) para membros da associação de $29 por ano; envia para 7 estados.' },
       ],
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'أفضل تحكم محلي: عاكس APsystems EZ1 الصغير — واجهة برمجة تطبيقات محلية أصلية وتكامل شبه رسمي مع Home Assistant',
           'الأفضل من حيث السعر: عاكس APsystems EZ1 المستقل ($325، يُستخدم مع ألواحك الخاصة) — مسار المكوّن المستقل؛ وللحصول على طقم كامل راجع بند Bright Saver أدناه',
           'أرخص طقم كامل: Bright Saver بقدرة 180 واط — $299 للأعضاء ($399 لغير الأعضاء)، وبقدرة 360 واط — $432 ($599)، إضافة إلى عضوية سنوية بـ$29؛ جهة غير ربحية تقول إنها تبيع بسعر التكلفة؛ تشحن إلى 7 ولايات؛ العاكس حاصل على اعتماد UL 1741 بحسب الشركة المصنِّعة (قُرئ في 2026-12-23)',
-          'الأفضل مع التخزين: EcoFlow STREAM Ultra — 1.92 kWh (قابل للتوسيع إلى 11.52 kWh)، السعر المعروض $1,399 في 2026-11-20 و$1,499 في 23 ديسمبر 2026 (وإعادة التوفير مذكورة حينها لشهر مارس 2027)، نافد من المخزون، ولم يُقرأ موعد لإعادة التوفير في 23 ديسمبر 2026',
+          'الأفضل مع التخزين: EcoFlow STREAM Ultra — 1.92 kWh (قابل للتوسيع إلى 11.52 kWh)، السعر المعروض $1,399 في 2026-11-20 و$1,499 في 23 ديسمبر 2026 (وكانت قراءة 20 نوفمبر تذكر إعادة التوفير في مارس 2027)، نافد من المخزون، ولم يُقرأ موعد لإعادة التوفير في 23 ديسمبر 2026',
           'UL 3700: تذكر APsystems أن جهاز EZ1 لديها حاصل على اعتماد CSA؛ ويُسوَّق HiFlow Pro من Hoymiles على أنه متوافق مع UL 3700، لكن تصحيحًا نشره موقع InsideEVs يفيد بأن UL Solutions لم تعتمده',
         ],
         updatedDate: '2026-12-23',
@@ -713,7 +713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'warning', text: 'قانونية استخدام أطقم الطاقة الشمسية للشرفة التي تتضمن تخزينًا أكثر تقييدًا حاليًا بكثير من أطقم اللوح مع العاكس الصغير فقط. تأكد من وضع ولايتك قبل شراء طقم يتضمن تخزينًا تحديدًا.' },
         ],
         affiliateLinks: [
-          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'طقم طاقة شمسية للشرفة مع بطارية', priceRange: '$1,399', label: 'تحقق من السعر الحالي' },
+          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'طقم طاقة شمسية للشرفة مع بطارية', priceRange: '$1,499', label: 'تحقق من السعر الحالي' },
         ],
       },
       comparisonTable: {
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'الأفضل بشكل عام — $869، شحن على مستوى البلاد، واجهة برمجة تطبيقات محلية أصلية.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'أفضل تحكم محلي وخيار اقتصادي — $325، واجهة برمجة تطبيقات محلية أصلية.' },
-        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'الأفضل مع التخزين — السعر المعروض $1,399، 1.92–11.52 kWh، نافد من المخزون وفق صفحة EcoFlow الأمريكية (2026-11-20).' },
+        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'الأفضل مع التخزين — السعر المقروء $1,499 في 2026-12-23، 1.92–11.52 kWh، نافد من المخزون وفق صفحة EcoFlow الأمريكية (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'خيار تخزين بديل؛ السعر والتوفر حسب الولاية غير مؤكدين.' },
         { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'أرخص طقم كامل في هذه الصفحة — $299 (180 واط) و$432 (360 واط) لأعضاء عضوية بـ$29 سنويًا؛ يُشحن إلى 7 ولايات.' },
       ],
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ベストなローカル制御:APsystems EZ1マイクロインバーター——ネイティブローカルAPIと公式スタイルのHome Assistant連携',
           'ベストな予算:APsystems EZ1単体マイクロインバーター($325、手持ちのパネルと組み合わせ)——単体ルート。完成キットについては下のBright Saverの項目を参照',
           '最も安い完成キット:Bright Saver 180W——会員$299(非会員$399)、360W——$432($599)、別途年会費$29。同社は原価で販売する非営利団体と説明。出荷先は7州。インバーターはメーカー表明でUL 1741認証済み(2026-12-23に読み取り)',
-          '蓄電込みで最適:EcoFlow STREAM Ultra——1.92kWh(11.52kWhまで拡張可能)、2026-11-20の表示価格$1,399、2026年12月23日に読み取った価格$1,499(当時の再入荷表示は2027年3月)、在庫切れ、2026年12月23日には再入荷日の記載なし',
+          '蓄電込みで最適:EcoFlow STREAM Ultra——1.92kWh(11.52kWhまで拡張可能)、2026-11-20の表示価格$1,399、2026年12月23日に読み取った価格$1,499(11月20日の確認時の再入荷表示は2027年3月)、在庫切れ、2026年12月23日には再入荷日の記載なし',
           'UL 3700:APsystemsはEZ1がCSA認証済みと表明。HoymilesのHiFlow ProはUL 3700準拠として販売されているが、InsideEVsの訂正記事によればUL Solutionsは認証していない',
         ],
         updatedDate: '2026-12-23',
@@ -914,7 +914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'warning', text: '蓄電込みバルコニーソーラーキットの州別合法性は、現在パネル+マイクロインバーターのみのキットよりもはるかに制限が厳しくなっています。蓄電キットを購入する前に、必ずあなたの州の状況を確認してください。' },
         ],
         affiliateLinks: [
-          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'バッテリー付きバルコニーソーラーキット', priceRange: '$1,399', label: '現在の価格を確認' },
+          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'バッテリー付きバルコニーソーラーキット', priceRange: '$1,499', label: '現在の価格を確認' },
         ],
       },
       comparisonTable: {
@@ -1003,7 +1003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: '総合ベスト——$869、全米発送、ネイティブローカルAPI。' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'ベストなローカル制御と予算選択——$325、ネイティブローカルAPI。' },
-        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: '蓄電込みで最適——表示価格$1,399、1.92〜11.52kWh、EcoFlowの米国ページでは在庫切れ(2026-11-20)。' },
+        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: '蓄電込みで最適——2026-12-23に読み取った価格$1,499、1.92〜11.52kWh、EcoFlowの米国ページでは在庫切れ(2026-11-20)。' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: '代替の蓄電オプション。価格と州ごとの入手可能性は未確認。' },
         { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'このページで最も安い完成キット——年会費$29の会員は$299(180W)・$432(360W)。出荷先は7州。' },
       ],
@@ -1034,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '本地控制最佳:APsystems EZ1微型逆变器——原生本地API,并提供官方风格的Home Assistant集成',
           '预算最佳:APsystems EZ1独立微型逆变器($325,可搭配自有面板使用)——独立部件路线;如需完整套装,请看下方Bright Saver条目',
           '最便宜的完整套装:Bright Saver 180W——会员$299(非会员$399),360W——$432($599),另需年费$29;非营利机构,称按成本价销售;发往7个州;据厂商称逆变器已通过UL 1741认证(读取于2026-12-23)',
-          '储能最佳:EcoFlow STREAM Ultra——1.92 kWh(可扩展至11.52 kWh),2026-11-20标价$1,399、2026年12月23日读取为$1,499(当时补货标注为2027年3月),缺货,2026年12月23日未读到补货日期',
+          '储能最佳:EcoFlow STREAM Ultra——1.92 kWh(可扩展至11.52 kWh),2026-11-20标价$1,399、2026年12月23日读取为$1,499(11月20日读取时补货标注为2027年3月),缺货,2026年12月23日未读到补货日期',
           'UL 3700:APsystems声称其EZ1已获CSA认证;Hoymiles HiFlow Pro被宣传为符合UL 3700,但据InsideEVs的更正说明,UL Solutions并未对其认证',
         ],
         updatedDate: '2026-12-23',
@@ -1115,7 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'warning', text: '目前,带储能功能的阳台光伏套装在各州的合法性远比仅含面板加微型逆变器的套装更受限。购买储能套装前,请务必先确认你所在州的具体规定。' },
         ],
         affiliateLinks: [
-          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: '带电池的阳台光伏套装', priceRange: '$1,399', label: '查看当前价格' },
+          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: '带电池的阳台光伏套装', priceRange: '$1,499', label: '查看当前价格' },
         ],
       },
       comparisonTable: {
@@ -1204,7 +1204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: '综合最佳——$869,全美发货,原生本地API。' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: '本地控制与预算双重最佳——$325,原生本地API。' },
-        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: '储能最佳——标价$1,399,1.92–11.52 kWh,EcoFlow美国页面显示缺货(2026-11-20)。' },
+        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: '储能最佳——2026-12-23读取价格$1,499,1.92–11.52 kWh,EcoFlow美国页面显示缺货(2026-11-20)。' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: '备选储能方案;价格及各州供货情况未经核实。' },
         { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: '本页最便宜的完整套装——年费$29的会员价$299(180W)和$432(360W);发往7个州。' },
       ],
@@ -1235,7 +1235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Meilleur contrôle local : micro-onduleur APsystems EZ1 — API locale native et intégration Home Assistant de style officiel",
           "Meilleur choix économique : micro-onduleur autonome APsystems EZ1 (325 $, à associer à vos propres panneaux) — la route autonome ; pour un kit complet, voir le point Bright Saver ci-dessous",
           "Kit complet le moins cher : Bright Saver 180 W — 299 $ pour les membres (399 $ sans adhésion), 360 W — 432 $ (599 $), plus une adhésion de 29 $ par an ; organisation à but non lucratif qui dit vendre à prix coûtant ; expédié dans 7 États ; micro-onduleur certifié UL 1741 selon le fabricant (lu le 2026-12-23)",
-          "Meilleur avec stockage : EcoFlow STREAM Ultra — 1,92 kWh (extensible à 11,52 kWh), 1 399 $ affiché le 2026-11-20 et 1 499 $ lu le 23 décembre 2026 (réassort alors indiqué pour mars 2027), en rupture de stock, aucune date de réassort lue le 23 décembre 2026",
+          "Meilleur avec stockage : EcoFlow STREAM Ultra — 1,92 kWh (extensible à 11,52 kWh), 1 399 $ affiché le 2026-11-20 et 1 499 $ lu le 23 décembre 2026 (la lecture du 20 novembre indiquait un réassort en mars 2027), en rupture de stock, aucune date de réassort lue le 23 décembre 2026",
           "UL 3700 : APsystems indique que son EZ1 est certifié CSA ; le HiFlow Pro de Hoymiles est présenté comme conforme à UL 3700, mais d'après un correctif d'InsideEVs, UL Solutions ne l'a pas certifié",
         ],
         updatedDate: '2026-12-23',
@@ -1316,7 +1316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'warning', text: "La légalité selon l'État des kits solaires de balcon avec stockage intégré est actuellement bien plus restrictive que pour les kits comportant uniquement panneau et micro-onduleur. Vérifiez la situation de votre État avant d'acheter spécifiquement un kit avec stockage." },
         ],
         affiliateLinks: [
-          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Kit solaire de balcon avec batterie', priceRange: '1 399 $', label: 'Voir le prix actuel' },
+          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Kit solaire de balcon avec batterie', priceRange: '1 499 $', label: 'Voir le prix actuel' },
         ],
       },
       comparisonTable: {
@@ -1406,7 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: "Meilleur choix global — 869 $, expédition nationale, API locale native." },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: "Meilleur contrôle local et choix économique — 325 $, API locale native." },
-        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: "Meilleur avec stockage — 1 399 $ affiché, 1,92–11,52 kWh, en rupture selon la page américaine d'EcoFlow (2026-11-20)." },
+        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: "Meilleur avec stockage — 1 499 $ lu le 2026-12-23, 1,92–11,52 kWh, en rupture selon la page américaine d'EcoFlow (2026-11-20)." },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: "Autre option de stockage ; prix et disponibilité par État non vérifiés." },
         { '@type': 'ListItem', position: 5, name: "Bright Saver Balcony Solar Kits (180 W, 360 W)", description: "Kit complet le moins cher de cette page — 299 $ (180 W) et 432 $ (360 W) pour les membres de l'adhésion à 29 $ par an ; expédié dans 7 États." },
       ],
@@ -1437,7 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '최고의 로컬 제어: APsystems EZ1 마이크로인버터——네이티브 로컬 API와 공식 스타일의 Home Assistant 연동',
           '최고의 예산형: APsystems EZ1 단독 마이크로인버터($325, 자체 패널과 조합)——단독 부품 경로. 완제품 키트는 아래 Bright Saver 항목 참조',
           '가장 저렴한 완제품 키트: Bright Saver 180W——회원 $299(비회원 $399), 360W——$432($599), 별도 연회비 $29. 원가로 판매한다고 밝힌 비영리 단체. 7개 주로 배송. 제조사에 따르면 인버터는 UL 1741 인증(2026-12-23에 읽음)',
-          '저장 포함 최고: EcoFlow STREAM Ultra——1.92kWh(11.52kWh까지 확장 가능), 2026-11-20 표기 가격 $1,399, 2026년 12월 23일 읽은 가격 $1,499(당시 재입고 2027년 3월로 표기), 품절, 2026년 12월 23일에는 재입고 일자를 확인하지 못함',
+          '저장 포함 최고: EcoFlow STREAM Ultra——1.92kWh(11.52kWh까지 확장 가능), 2026-11-20 표기 가격 $1,399, 2026년 12월 23일 읽은 가격 $1,499(11월 20일 확인 시 재입고 2027년 3월로 표기), 품절, 2026년 12월 23일에는 재입고 일자를 확인하지 못함',
           'UL 3700: APsystems는 EZ1이 CSA 인증을 받았다고 밝힘. Hoymiles HiFlow Pro는 UL 3700 준수 제품으로 홍보되지만, InsideEVs의 정정 보도에 따르면 UL Solutions는 인증하지 않음',
         ],
         updatedDate: '2026-12-23',
@@ -1518,7 +1518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'warning', text: '저장 기능이 포함된 발코니 태양광 키트의 주별 합법성은 현재 패널과 마이크로인버터만 있는 키트보다 훨씬 제한적입니다. 저장형 키트를 구매하기 전에 반드시 해당 주의 상황을 확인하세요.' },
         ],
         affiliateLinks: [
-          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: '배터리 포함 발코니 태양광 키트', priceRange: '$1,399', label: '현재 가격 확인' },
+          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: '배터리 포함 발코니 태양광 키트', priceRange: '$1,499', label: '현재 가격 확인' },
         ],
       },
       comparisonTable: {
@@ -1607,7 +1607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: '종합 최고——$869, 전국 배송, 네이티브 로컬 API.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: '최고의 로컬 제어와 예산형 선택——$325, 네이티브 로컬 API.' },
-        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: '저장 포함 최고——표기 가격 $1,399, 1.92–11.52kWh, EcoFlow 미국 페이지 기준 품절(2026-11-20).' },
+        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: '저장 포함 최고——2026-12-23에 읽은 가격 $1,499, 1.92–11.52kWh, EcoFlow 미국 페이지 기준 품절(2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: '대안 저장 옵션. 가격과 주별 공급 여부는 미확인.' },
         { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: '이 페이지에서 가장 저렴한 완제품 키트——연회비 $29 회원은 $299(180W), $432(360W). 7개 주로 배송.' },
       ],
@@ -1638,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Bestes Local-Control-Gerät: APsystems EZ1-Mikrowechselrichter — native lokale API und offiziell anmutende Home Assistant-Integration',
           'Bestes Budget-Set: APsystems EZ1 als Einzelkomponente (325 $, mit eigenen Panels kombinieren) — der Einzelkomponenten-Weg; als Komplettkit siehe den Bright-Saver-Punkt darunter',
           'Günstigstes Komplettkit: Bright Saver 180 W — 299 $ für Mitglieder (399 $ ohne Mitgliedschaft), 360 W — 432 $ (599 $), dazu 29 $ Jahresbeitrag; laut Anbieter gemeinnützig und zum Selbstkostenpreis; Lieferung in 7 Bundesstaaten; Wechselrichter laut Anbieter UL-1741-zertifiziert (gelesen am 2026-12-23)',
-          'Bestes Set mit Speicher: EcoFlow STREAM Ultra — 1,92 kWh (erweiterbar auf 11,52 kWh), 1.399 $ gelistet am 2026-11-20 und 1.499 $ gelesen am 23. Dezember 2026 (Wiederverfügbarkeit damals mit März 2027 angegeben), nicht lieferbar, am 23. Dezember 2026 kein Wiederverfügbarkeitsdatum gelesen',
+          'Bestes Set mit Speicher: EcoFlow STREAM Ultra — 1,92 kWh (erweiterbar auf 11,52 kWh), 1.399 $ gelistet am 2026-11-20 und 1.499 $ gelesen am 23. Dezember 2026 (beim Abruf am 20. November war März 2027 als Wiederverfügbarkeit angegeben), nicht lieferbar, am 23. Dezember 2026 kein Wiederverfügbarkeitsdatum gelesen',
           'UL 3700: APsystems gibt an, dass sein EZ1 CSA-zertifiziert ist; Hoymiles\' HiFlow Pro wird als UL-3700-konform vermarktet, laut einer Korrektur von InsideEVs hat UL Solutions es jedoch nicht zertifiziert',
         ],
         updatedDate: '2026-12-23',
@@ -1719,7 +1719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'warning', text: 'Die Rechtslage für speicherintegrierte Balkonkraftwerk-Sets ist derzeit wesentlich restriktiver als für Panel-plus-Mikrowechselrichter-Sets. Prüfen Sie den Status Ihres Bundesstaats, bevor Sie gezielt ein Set mit Speicher kaufen.' },
         ],
         affiliateLinks: [
-          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balkonkraftwerk Set mit Akku', priceRange: '1.399 $', label: 'Aktuellen Preis prüfen' },
+          { url: 'https://us.ecoflow.com/products/stream-ultra', productName: 'EcoFlow STREAM Ultra', productCategory: 'Balkonkraftwerk Set mit Akku', priceRange: '1.499 $', label: 'Aktuellen Preis prüfen' },
         ],
       },
       comparisonTable: {
@@ -1809,7 +1809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'Insgesamt am besten — 869 $, bundesweiter Versand, native lokale API.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (Einzelkomponente)', description: 'Beste lokale Steuerung und Budgetoption — 325 $, native lokale API.' },
-        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Beste Option mit Speicher — 1.399 $ gelistet, 1,92–11,52 kWh, laut EcoFlows US-Seite nicht lieferbar (2026-11-20).' },
+        { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Beste Option mit Speicher — 1.499 $ gelesen am 2026-12-23, 1,92–11,52 kWh, laut EcoFlows US-Seite nicht lieferbar (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'Alternative Speicheroption; Preis und Verfügbarkeit je Bundesstaat ungeprüft.' },
         { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'Günstigstes Komplettkit auf dieser Seite — 299 $ (180 W) und 432 $ (360 W) für Mitglieder mit 29 $ Jahresbeitrag; Lieferung in 7 Bundesstaaten.' },
       ],
