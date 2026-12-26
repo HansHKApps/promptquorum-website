@@ -34588,6 +34588,2355 @@
   },
   {
     "lang": "en",
+    "title": "Best Local AI Apps for Linux: 8 Picks for Chat, Voice, Images and Code",
+    "excerpt": "Eight local AI apps for a Linux desktop, one per job: Newelle, Ollama, AnythingLLM, Vocalinux, ComfyUI, Zed and more, with each maker’s install route.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-apps-for-linux",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Apps für Linux: 8 Empfehlungen für Chat, Sprache, Bilder und Code",
+    "excerpt": "Acht lokale KI-Apps für den Linux-Desktop, je eine pro Aufgabe: Newelle, Ollama, AnythingLLM, Vocalinux, ComfyUI, Zed u. a., mit dem Installationsweg.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-apps-for-linux",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications d’IA locale pour Linux : 8 choix pour le chat, la voix, les images et le code",
+    "excerpt": "Huit applis d’IA locale pour un bureau Linux, une par usage : Newelle, Ollama, AnythingLLM, Vocalinux, ComfyUI, Zed et plus, avec leur mode d’installation.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-apps-for-linux",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Linux向けローカルAIアプリおすすめ8選：チャット・音声・画像・コード",
+    "excerpt": "Linuxデスクトップ向けに、用途別のローカルAIアプリ8本を紹介。Newelle、Ollama、AnythingLLM、Vocalinux、ComfyUI、Zedなど。各メーカーが示すインストール方法も掲載。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-apps-for-linux",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳 Linux 本地 AI 应用：聊天、语音、图像和代码的8款推荐",
+    "excerpt": "为 Linux 桌面按用途各选一款本地 AI 应用，共8款：Newelle、Ollama、AnythingLLM、Vocalinux、ComfyUI、Zed 等，并附各厂商给出的安装方式。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-apps-for-linux",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de IA local para Linux: 8 opciones para chat, voz, imágenes y código",
+    "excerpt": "Ocho apps de IA local para un escritorio Linux, una por tarea: Newelle, Ollama, AnythingLLM, Vocalinux, ComfyUI, Zed y más, con su forma de instalación.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-apps-for-linux",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de IA local para Linux: 8 opções para chat, voz, imagens e código",
+    "excerpt": "Oito apps de IA local para o desktop Linux, um por tarefa: Newelle, Ollama, AnythingLLM, Vocalinux, ComfyUI, Zed e mais, com o modo de instalação.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-apps-for-linux",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Linux: 8 خيارات للدردشة والصوت والصور والشيفرة",
+    "excerpt": "ثمانية تطبيقات ذكاء اصطناعي محلي لسطح مكتب Linux، تطبيق لكل مهمة: Newelle وOllama وAnythingLLM وVocalinux وComfyUI وZed وغيرها مع طريقة التثبيت.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-apps-for-linux",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Linux용 로컬 AI 앱 추천 8선: 채팅·음성·이미지·코드",
+    "excerpt": "Linux 데스크톱용 로컬 AI 앱 8개를 용도별로 하나씩 골랐습니다. Newelle, Ollama, ComfyUI, Zed 등과 제작사가 안내하는 설치 방법을 정리했습니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-apps-for-linux",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Roleplay and Companion Apps: 8 Picks for Character Chat",
+    "excerpt": "Eight local AI roleplay and companion apps: SillyTavern, Front Porch AI, LettuceAI, RisuAI, Castmates, TokForge, AIRI and Rin Chat, by device and licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-roleplay-companion-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Apps für Rollenspiel und Companions: 8 Empfehlungen für Charakter-Chat",
+    "excerpt": "Acht lokale KI-Apps für Rollenspiel und Charakter-Chat: SillyTavern, Front Porch AI, LettuceAI, RisuAI, Castmates, TokForge, AIRI und Rin Chat nach Gerät.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-roleplay-companion-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications d’IA locale pour le jeu de rôle et les compagnons : 8 choix pour le chat avec personnages",
+    "excerpt": "Huit applis d’IA locale pour le jeu de rôle et le chat avec personnages : SillyTavern, Front Porch AI, LettuceAI, RisuAI, Castmates, TokForge, AIRI.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-roleplay-companion-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIのロールプレイ・コンパニオンアプリおすすめ8選：キャラクターチャット向け",
+    "excerpt": "ローカルAIでロールプレイやキャラクターチャットができるアプリ8選。SillyTavern、Front Porch AI、LettuceAI、RisuAI、Castmatesなどを端末別に紹介します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-roleplay-companion-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地AI角色扮演与陪伴应用推荐：8款角色聊天应用",
+    "excerpt": "8款本地AI角色扮演与角色聊天应用：SillyTavern、Front Porch AI、LettuceAI、RisuAI、Castmates、TokForge、AIRI、Rin Chat，按设备对比平台与许可证。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-roleplay-companion-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de IA local para rol y compañeros: 8 opciones para chatear con personajes",
+    "excerpt": "Ocho apps de IA local para rol y chat con personajes: SillyTavern, Front Porch AI, LettuceAI, RisuAI, Castmates, TokForge, AIRI y Rin Chat, por equipo.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-roleplay-companion-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de IA local para RPG e companhia: 8 opções para conversar com personagens",
+    "excerpt": "Oito apps de IA local para RPG e chat com personagens: SillyTavern, Front Porch AI, LettuceAI, RisuAI, Castmates, TokForge, AIRI e Rin Chat, por aparelho.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-roleplay-companion-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الذكاء الاصطناعي المحلي للعب الأدوار والرفقة: 8 اختيارات لمحادثة الشخصيات",
+    "excerpt": "ثمانية تطبيقات ذكاء اصطناعي محلي للعب الأدوار ومحادثة الشخصيات: SillyTavern وFront Porch AI وLettuceAI وRisuAI وCastmates وTokForge وAIRI حسب جهازك.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-roleplay-companion-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 롤플레이·컴패니언 앱 추천 8선: 캐릭터 채팅에 알맞은 앱",
+    "excerpt": "로컬 AI로 롤플레이와 캐릭터 채팅을 즐기는 앱 8가지: SillyTavern, Front Porch AI, LettuceAI, RisuAI, Castmates 등을 기기별로 소개합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-roleplay-companion-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Apps for Windows: 8 Picks for Chat, Images, Voice and Code",
+    "excerpt": "Eight local AI apps for a Windows PC, one per job: Jan, Vibe, Amuse, AnythingLLM, Inferpal, Ollama, Text Grab and Yogurt. Requirements and licences.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-apps-for-windows",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Apps für Windows: 8 Empfehlungen für Chat, Bilder, Sprache und Code",
+    "excerpt": "Acht lokale KI-Apps für den Windows-PC, eine pro Aufgabe: Jan, Vibe, Amuse, AnythingLLM, Inferpal, Ollama, Text Grab und Yogurt. Anforderungen, Lizenzen.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-apps-for-windows",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications d’IA locale pour Windows : 8 choix pour le chat, les images, la voix et le code",
+    "excerpt": "Huit applications d’IA locale pour Windows, une par usage : Jan, Vibe, Amuse, AnythingLLM, Inferpal, Ollama, Text Grab et Yogurt. Configuration, licences.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-apps-for-windows",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Windows向けローカルAIアプリおすすめ8選｜チャット・画像・音声・コード",
+    "excerpt": "Windows PCに入れるローカルAIアプリを用途別に8つ紹介。Jan、Vibe、Amuse、AnythingLLM、Inferpal、Ollama、Text Grab、Yogurtを動作要件とライセンスで整理。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-apps-for-windows",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Windows 本地 AI 应用推荐：8款聊天、绘图、语音和代码工具",
+    "excerpt": "为 Windows 电脑按用途挑选的8款本地 AI 应用：Jan、Vibe、Amuse、AnythingLLM、Inferpal、Ollama、Text Grab 和 Yogurt。对照系统要求与许可证。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-apps-for-windows",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de IA local para Windows: 8 opciones para chat, imágenes, voz y código",
+    "excerpt": "Ocho apps de IA local para un PC con Windows, una por tarea: Jan, Vibe, Amuse, AnythingLLM, Inferpal, Ollama, Text Grab y Yogurt. Requisitos y licencias.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-apps-for-windows",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de IA local para Windows: 8 opções para chat, imagens, voz e código",
+    "excerpt": "Oito apps de IA local para o PC com Windows, um por tarefa: Jan, Vibe, Amuse, AnythingLLM, Inferpal, Ollama, Text Grab e Yogurt. Requisitos e licenças.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-apps-for-windows",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Windows: 8 خيارات للدردشة والصور والصوت والبرمجة",
+    "excerpt": "ثمانية تطبيقات ذكاء اصطناعي محلي على Windows، واحد لكل مهمة: Jan وVibe وAmuse وAnythingLLM وInferpal وOllama وText Grab وYogurt. المتطلبات والتراخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-apps-for-windows",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "윈도우 로컬 AI 앱 추천 8선: 채팅, 이미지, 음성, 코드까지 용도별로 고르기",
+    "excerpt": "윈도우 PC용 로컬 AI 앱을 용도별로 8개 추천합니다. Jan, Vibe, Amuse, AnythingLLM, Ollama 등의 요구 사양과 라이선스를 정리했습니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-apps-for-windows",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Security Camera Apps: 8 Picks for Your Own Hardware",
+    "excerpt": "Eight apps that run AI object detection for security cameras on your own hardware: Frigate, Blue Iris, Fregata, Scrypted and more. Platforms and licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-security-camera-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Apps für Überwachungskameras: 8 Empfehlungen für eigene Hardware",
+    "excerpt": "Acht Apps, die KI-Objekterkennung für Überwachungskameras auf eigener Hardware ausführen: Frigate, Blue Iris, Fregata, Scrypted u. a. Plattformen, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-security-camera-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications d’IA locale pour caméras de surveillance : 8 choix pour votre propre matériel",
+    "excerpt": "Huit applications qui détectent des objets par IA sur vos caméras de surveillance, sur votre matériel : Frigate, Blue Iris, Fregata, Scrypted et d’autres.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-security-camera-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI防犯カメラアプリおすすめ8選｜自分の機器で物体検出",
+    "excerpt": "防犯カメラのAI物体検出を自分の機器で動かせる8つのアプリを紹介します。Frigate、Blue Iris、Fregata、Scryptedなどを対応OSやライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-security-camera-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 安防摄像头应用推荐：8款适合自有硬件的选择",
+    "excerpt": "8款能在自己的硬件上为安防摄像头运行 AI 目标检测的应用：Frigate、Blue Iris、Fregata、Scrypted 等，按平台、许可证和价格类型比较。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-security-camera-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de IA local para cámaras de seguridad: 8 opciones para tu propio hardware",
+    "excerpt": "Ocho apps que ejecutan detección de objetos con IA para tus cámaras de seguridad en tu propio hardware: Frigate, Blue Iris, Fregata, Scrypted y más.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-security-camera-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de IA local para câmeras de segurança: 8 opções para o seu próprio hardware",
+    "excerpt": "Oito apps que executam detecção de objetos com IA nas suas câmeras de segurança, no seu próprio hardware: Frigate, Blue Iris, Fregata, Scrypted e outros.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-security-camera-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الذكاء الاصطناعي المحلي لكاميرات المراقبة: 8 خيارات لعتادك الخاص",
+    "excerpt": "ثمانية تطبيقات تشغّل كشف الأجسام بالذكاء الاصطناعي لكاميرات المراقبة على عتادك: Frigate وBlue Iris وFregata وScrypted وغيرها. قارن المنصات والترخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-security-camera-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 보안 카메라 앱 추천 8선: 내 하드웨어에서 객체 감지",
+    "excerpt": "보안 카메라의 AI 객체 감지를 내 하드웨어에서 실행하는 앱 8개를 소개합니다. Frigate, Blue Iris, Fregata, Scrypted 등을 플랫폼과 라이선스로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-security-camera-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local Voice Cloning Apps: 8 Picks for Cloning a Voice on Your Own Computer",
+    "excerpt": "Eight local voice cloning apps compared: Voicebox, VoiceStudio, Mimvox, Vocello, Applio and more. Platforms, price, licence and consent basics.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-voice-cloning-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale Voice-Cloning-Apps: 8 Empfehlungen zum Klonen einer Stimme auf dem eigenen Computer",
+    "excerpt": "Acht lokale Apps zum Stimme klonen im Vergleich: Voicebox, VoiceStudio, Mimvox, Vocello, Applio u. a. Plattformen, Preis, Lizenz, Einwilligung.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-voice-cloning-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications locales de clonage de voix : 8 choix pour cloner une voix sur votre ordinateur",
+    "excerpt": "Huit applications locales de clonage de voix comparées : Voicebox, VoiceStudio, Mimvox, Vocello, Applio et plus. Plateformes, prix, licence, consentement.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-voice-cloning-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルで使える音声クローンアプリおすすめ8選：自分のパソコンで声をクローンする",
+    "excerpt": "自分のパソコンやスマホで声をクローンして音声を生成するローカルアプリ8つを比較。Voicebox、VoiceStudio、Mimvox、Vocello、Applioなど。環境、価格、ライセンス、同意の注意点。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-voice-cloning-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地声音克隆应用：在自己电脑上克隆声音的8款推荐",
+    "excerpt": "对比8款可在自己电脑或手机上克隆声音并生成语音的本地应用：Voicebox、VoiceStudio、Mimvox、Vocello、Applio 等。含平台、价格、许可证与授权须知。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-voice-cloning-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps locales de clonación de voz: 8 opciones para clonar una voz en tu propio equipo",
+    "excerpt": "Ocho apps locales de clonación de voz comparadas: Voicebox, VoiceStudio, Mimvox, Vocello, Applio y más. Plataformas, precio, licencia y consentimiento.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-voice-cloning-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps locais de clonagem de voz: 8 opções para clonar uma voz no seu próprio computador",
+    "excerpt": "Oito apps locais de clonagem de voz comparados: Voicebox, VoiceStudio, Mimvox, Vocello, Applio e mais. Plataformas, preço, licença e consentimento.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-voice-cloning-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات استنساخ الصوت محليًا: 8 خيارات لاستنساخ صوت على جهازك",
+    "excerpt": "مقارنة بين 8 تطبيقات محلية لاستنساخ الصوت: Voicebox وVoiceStudio وMimvox وVocello وApplio وغيرها، مع المنصات والسعر والترخيص وملاحظات الموافقة.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-voice-cloning-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 음성 복제 앱 추천: 내 컴퓨터에서 목소리를 복제하는 8선",
+    "excerpt": "내 컴퓨터나 휴대폰에서 목소리를 복제하는 로컬 앱 8개 비교. Voicebox, VoiceStudio, Mimvox, Vocello, Applio 등의 플랫폼, 가격, 라이선스, 동의 유의점.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-voice-cloning-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Video Generator Apps: 8 Picks for Windows, Mac and Linux",
+    "excerpt": "Eight local AI video generator apps for Windows, Mac and Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark and more, with platforms and hardware.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-video-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Videogenerator-Apps: 8 Empfehlungen für Windows, Mac und Linux",
+    "excerpt": "Acht Apps, mit denen Sie KI-Videos lokal auf Windows, Mac und Linux erzeugen: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark. Plattform und Hardware.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-video-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs générateurs de vidéo IA locaux : 8 applications pour Windows, Mac et Linux",
+    "excerpt": "Huit applications pour générer des vidéos avec une IA locale sur Windows, Mac et Linux : Amuse, LTX Desktop, Phosphene, Mold. Plateformes et matériel.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-video-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカル動画生成AIアプリおすすめ8選：Windows・Mac・Linux向け",
+    "excerpt": "自分のパソコンで動画を生成できるローカルAIアプリ8つ。Amuse、LTX Desktop、Phosphene、Mold、Guaardvarkなどをプラットフォームとハードウェア要件で比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-video-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 8 个选择",
+    "excerpt": "8 款可在 Windows、Mac 和 Linux 上本地生成 AI 视频的应用：Amuse、LTX Desktop、Phosphene、Mold、Guaardvark 等，按平台和各开发者给出的硬件要求比较。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-video-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps locales de generación de video con IA: 8 opciones para Windows, Mac y Linux",
+    "excerpt": "Ocho apps para generar video con IA en local en Windows, Mac y Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark y más, con plataformas y requisitos.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-video-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps locais de geração de vídeo com IA: 8 opções para Windows, Mac e Linux",
+    "excerpt": "Oito apps para gerar vídeo com IA localmente no Windows, Mac e Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark e mais, com plataformas e requisitos.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-video-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 8 خيارات لأنظمة Windows وMac وLinux",
+    "excerpt": "ثمانية تطبيقات لتوليد الفيديو بالذكاء الاصطناعي المحلي على Windows وMac وLinux: Amuse وLTX Desktop وPhosphene وMold. المنصات والرخصة والعتاد.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-video-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 영상 생성 앱 추천 8선: Windows, Mac, Linux용",
+    "excerpt": "내 컴퓨터에서 영상을 만드는 로컬 AI 영상 생성 앱 8종: Amuse, LTX Desktop, Phosphene, Mold 등. 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건을 정리했습니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-video-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Music and Audio Apps: 8 Picks for Songs, Stems and Cleanup",
+    "excerpt": "Eight local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-music-audio-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Musik- und Audio-Apps: 8 Empfehlungen für Songs, Stems und Bereinigung",
+    "excerpt": "Acht lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-music-audio-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications de musique et d’audio en IA locale : 8 choix pour chansons, stems et nettoyage",
+    "excerpt": "Huit applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-music-audio-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIで使える音楽・オーディオアプリおすすめ8選｜作曲・ステム分離・音声補修",
+    "excerpt": "音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える8つのローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-music-audio-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地AI音乐与音频应用：8款适合作曲、分轨和音频修复的应用推荐",
+    "excerpt": "本文介绍8款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-music-audio-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de música y audio con IA local: 8 opciones para canciones, stems y limpieza",
+    "excerpt": "Ocho apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-music-audio-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de música e áudio com IA local: 8 opções para músicas, stems e limpeza",
+    "excerpt": "Oito apps de IA local que criam música, separam stems ou limpam áudio no seu computador: Remiqora, Mirli, Murmur e mais. Preço, plataformas e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-music-audio-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 8 خيارات للأغاني والمسارات وتنظيف الصوت",
+    "excerpt": "ثمانية تطبيقات ذكاء اصطناعي محلي تُنتج الموسيقى أو تفصل المسارات أو تنظّف الصوت على جهازك: Remiqora وMirli وMurmur. قارن السعر والمنصات والترخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-music-audio-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 8선",
+    "excerpt": "내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 8개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-music-audio-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+    "excerpt": "Eight apps to cut, caption and upscale video with local AI on your computer: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video and more. Price, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-video-editing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Videoschnitt-Apps: 8 Empfehlungen für Schnitt, Untertitel und Hochskalierung",
+    "excerpt": "Acht Apps, mit denen Sie Videos lokal per KI schneiden, untertiteln und hochskalieren: Kdenlive, Concat, AutoClip, Vapourkit u. a. Preis, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-video-editing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications de montage vidéo avec IA locale : 8 choix pour couper, sous-titrer et agrandir",
+    "excerpt": "Huit applications pour couper, sous-titrer et agrandir des vidéos avec une IA locale : Kdenlive, Concat, AutoClip, Vapourkit et d’autres. Prix, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-video-editing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIで使える動画編集アプリおすすめ8選：カット・字幕・アップスケール",
+    "excerpt": "カット、字幕付け、アップスケールをローカルAIで行える動画編集アプリ8本を紹介します。Kdenlive、Concat、AutoClip、Vapourkit、Topaz Videoなど。価格とライセンスを掲載。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-video-editing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地 AI 视频剪辑应用：8款剪辑、字幕与画质放大工具推荐",
+    "excerpt": "精选8款可在本机用本地 AI 剪辑、加字幕、放大画质的视频应用：Kdenlive、Concat、AutoClip、Vapourkit、Topaz Video 等，附价格与许可证。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-video-editing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de edición de video con IA local: 8 opciones para cortar, subtitular y escalar",
+    "excerpt": "Ocho apps para cortar, subtitular y escalar video con IA local en tu equipo: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video y más. Precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-video-editing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de edição de vídeo com IA local: 8 opções para cortar, legendar e ampliar",
+    "excerpt": "Oito apps para cortar, legendar e ampliar vídeos com IA local no seu computador: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video e mais. Preço, licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-video-editing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي: 8 خيارات للقص والترجمة المصاحبة ورفع الدقة",
+    "excerpt": "ثمانية تطبيقات لقص الفيديو وإضافة الترجمة المصاحبة ورفع الدقة بذكاء اصطناعي محلي على جهازك: Kdenlive وConcat وAutoClip وVapourkit. السعر والترخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-video-editing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 동영상 편집 앱 추천 8선: 컷 편집·자막·업스케일",
+    "excerpt": "내 컴퓨터에서 로컬 AI로 컷 편집, 자막 생성, 업스케일을 하는 동영상 앱 8가지를 소개합니다. Kdenlive, Concat, AutoClip, Vapourkit 등. 가격과 라이선스 포함.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-video-editing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Writing Apps: 8 Picks for Rewriting and Email",
+    "excerpt": "Eight local AI writing apps to pick from: Lexicon, Cotabby, Kerlig, GPTLocalhost, ThunderAI, Reply Better AI, Markra, Inboxly. Platforms, price, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-writing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Schreib-Apps: 8 Empfehlungen für Texte und E-Mails",
+    "excerpt": "Acht lokale KI-Schreib-Apps im Vergleich: Lexicon, Cotabby, Kerlig, GPTLocalhost, ThunderAI, Reply Better AI, Markra, Inboxly. Plattformen, Preis, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-writing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications d’écriture avec IA locale : 8 choix pour réécrire et rédiger vos e-mails",
+    "excerpt": "Applications d’écriture avec IA locale : Lexicon, Cotabby, Kerlig, GPTLocalhost, ThunderAI, Reply Better AI, Markra, Inboxly. Plateformes, prix, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-writing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI文章作成アプリおすすめ8選｜校正・書き換え・メール対応",
+    "excerpt": "自分のパソコンで文章を書く・校正する・メールを下書きできる8つのアプリを紹介します。Lexicon、Cotabby、Kerligなどを対応OS・価格・ライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-writing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 写作应用推荐：8 款适合润色、改写与写邮件的选择",
+    "excerpt": "8 款可在自己电脑上写作、润色、改写和起草邮件的本地 AI 应用：Lexicon、Cotabby、Kerlig、ThunderAI 等，按平台、价格和许可证对比。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-writing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de escritura con IA local: 8 opciones para reescribir y redactar correos",
+    "excerpt": "Ocho apps de escritura con IA local: Lexicon, Cotabby, Kerlig, GPTLocalhost, ThunderAI, Reply Better AI, Markra e Inboxly. Plataformas, precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-writing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de escrita com IA local: 8 opções para reescrever e redigir e-mails",
+    "excerpt": "Oito apps de escrita com IA local: Lexicon, Cotabby, Kerlig, GPTLocalhost, ThunderAI, Reply Better AI, Markra e Inboxly. Plataformas, preço e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-writing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الكتابة بالذكاء الاصطناعي المحلي: 8 خيارات لإعادة الصياغة والبريد الإلكتروني",
+    "excerpt": "تطبيقات كتابة بالذكاء الاصطناعي المحلي: Lexicon وCotabby وKerlig وGPTLocalhost وThunderAI وReply Better AI وMarkra وInboxly. المنصات والسعر والرخصة.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-writing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 글쓰기 앱 추천 8선: 교정, 문장 다듬기, 이메일 작성",
+    "excerpt": "내 컴퓨터에서 글쓰기, 교정, 이메일 초안 작성을 도와주는 로컬 AI 앱 8개를 소개합니다. Lexicon, Cotabby, Kerlig 등을 플랫폼, 가격, 라이선스로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-writing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+    "excerpt": "Eight workflow builders for local AI models: n8n, Dify, Langflow, Activepieces, Sim, Kestra and more. Price, platforms, licence and local model support.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-workflow-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Workflow-Builder für lokale KI: 8 Empfehlungen zum Automatisieren",
+    "excerpt": "Acht Workflow-Builder für lokale KI-Modelle: n8n, Dify, Langflow, Activepieces, Sim, Kestra u. a. Preis, Plattformen, Lizenz und Anbindung lokaler Modelle.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-workflow-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs outils de workflow pour l’IA locale : 8 choix pour automatiser",
+    "excerpt": "Huit outils de workflow pour modèles d’IA locale : n8n, Dify, Langflow, Activepieces, Sim, Kestra et plus. Prix, plateformes, licence et modèles locaux.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-workflow-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI向けワークフロービルダーおすすめ8選：タスクを自動化",
+    "excerpt": "ローカルAIモデルで使えるワークフロービルダー8つを紹介します。n8n、Dify、Langflow、Activepieces、Sim、Kestraなど。価格、対応環境、ライセンス、ローカルモデル対応を比較。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-workflow-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最适合本地 AI 的工作流构建器：8 款自动化推荐",
+    "excerpt": "8 款适合本地 AI 模型的工作流构建器：n8n、Dify、Langflow、Activepieces、Sim、Kestra 等。对比价格、平台、许可证以及本地模型的接入方式。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-workflow-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores creadores de workflows para IA local: 8 opciones para automatizar",
+    "excerpt": "Ocho creadores de workflows para IA local: n8n, Dify, Langflow, Activepieces, Sim, Kestra y más. Precio, plataformas, licencia y modelos locales.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-workflow-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores construtores de workflow para IA local: 8 opções para automatizar",
+    "excerpt": "Oito construtores de workflow para IA local: n8n, Dify, Langflow, Activepieces, Sim, Kestra e mais. Preço, plataformas, licença e modelos locais.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-workflow-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل أدوات بناء سير العمل للذكاء الاصطناعي المحلي: 8 خيارات لأتمتة المهام",
+    "excerpt": "ثماني أدوات لبناء سير العمل للذكاء الاصطناعي المحلي: n8n وDify وLangflow وActivepieces وSim وKestra. السعر والمنصات والرخصة ودعم النماذج المحلية.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-workflow-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI용 워크플로 빌더 추천 8선: 작업 자동화",
+    "excerpt": "로컬 AI용 워크플로 빌더 8가지: n8n, Dify, Langflow, Activepieces, Sim, Kestra 등의 가격, 플랫폼, 라이선스, 로컬 모델 연결을 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-workflow-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local Subtitle and Dubbing Apps: 8 Picks for Video Translation",
+    "excerpt": "Eight apps that create subtitles or dub a video into another language on your computer: pyVideoTrans, OpenSubs and more. Price, platforms, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-subtitle-dubbing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale Untertitel- und Dubbing-Apps: 8 Empfehlungen für Video-Übersetzung",
+    "excerpt": "Acht Apps, die auf Ihrem Computer Untertitel erstellen oder Videos synchronisieren: pyVideoTrans, OpenSubs u. a. Mit Preis, Plattformen und Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-subtitle-dubbing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications locales de sous-titrage et de doublage : 8 choix pour vos vidéos",
+    "excerpt": "Huit applications qui créent des sous-titres ou doublent une vidéo sur votre ordinateur : pyVideoTrans, OpenSubs et plus. Prix, plateformes, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-subtitle-dubbing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "動画の字幕作成・吹き替えアプリおすすめ8選｜自分のパソコンで動画を翻訳",
+    "excerpt": "自分のパソコンで動画に字幕を付けたり、別の言語に吹き替えたりできるアプリを8本紹介。pyVideoTrans、OpenSubsなど。価格・対応OS・ライセンスをアプリ記録から掲載。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-subtitle-dubbing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地字幕与配音应用：8款视频字幕生成与翻译配音工具推荐",
+    "excerpt": "8款可在自己电脑上给视频生成字幕、或把视频配音成其他语言的应用：pyVideoTrans、OpenSubs 等。附价格、平台和许可证，数据来自应用记录。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-subtitle-dubbing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps locales de subtítulos y doblaje: 8 opciones para traducir video",
+    "excerpt": "Ocho apps que crean subtítulos o doblan un video a otro idioma en tu computadora: pyVideoTrans, OpenSubs y más. Precio, plataformas y licencia de cada una.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-subtitle-dubbing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps locais de legendas e dublagem: 8 opções para traduzir vídeos",
+    "excerpt": "Oito apps que criam legendas ou dublam um vídeo para outro idioma no seu computador: pyVideoTrans, OpenSubs e mais. Preço, plataformas e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-subtitle-dubbing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الترجمة النصية والدبلجة المحلية: 8 خيارات لترجمة الفيديو على جهازك",
+    "excerpt": "ثمانية تطبيقات تُنشئ ترجمات نصية للفيديو أو تدبلجه إلى لغة أخرى على حاسوبك: pyVideoTrans وOpenSubs وغيرهما. السعر والمنصات والرخصة لكل تطبيق.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-subtitle-dubbing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 자막·더빙 앱 추천: 내 컴퓨터에서 영상 자막과 번역 더빙 8선",
+    "excerpt": "내 컴퓨터에서 영상에 자막을 만들거나 다른 언어로 더빙하는 앱 8개를 소개합니다. pyVideoTrans, OpenSubs 등. 가격, 플랫폼, 라이선스는 앱 기록 기준입니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-subtitle-dubbing-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Photo Library Apps: 8 Picks for Organizing and Searching Photos",
+    "excerpt": "Eight apps that organize, search and tag photos on your own computer or server: Immich, PhotoPrism, LibrePhotos, digiKam and more. Price and licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-photo-libraries",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Fotoverwaltung: 8 Empfehlungen zum Ordnen und Durchsuchen von Fotos",
+    "excerpt": "Acht Apps, die Fotos auf Ihrem eigenen Computer oder Server ordnen, durchsuchen und taggen: Immich, PhotoPrism, LibrePhotos, digiKam u. a. Preis, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-photo-libraries",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures photothèques IA locales : 8 choix pour classer et rechercher vos photos",
+    "excerpt": "Huit applications pour classer, rechercher et taguer vos photos sur votre ordinateur ou serveur : Immich, PhotoPrism, LibrePhotos, digiKam… Prix, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-photo-libraries",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIで写真を整理・検索するアプリおすすめ8選",
+    "excerpt": "自分のパソコンやサーバーで写真を整理・検索・タグ付けできるアプリ8本を紹介。Immich、PhotoPrism、LibrePhotos、digiKamなど。価格とライセンスも一覧で確認できます。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-photo-libraries",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地AI照片库应用：8款整理与搜索照片的工具推荐",
+    "excerpt": "8款可在自己电脑或服务器上整理、搜索和标记照片的应用：Immich、PhotoPrism、LibrePhotos、digiKam等，附价格与许可证对比。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-photo-libraries",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de biblioteca de fotos con IA local: 8 opciones para organizar y buscar fotos",
+    "excerpt": "Ocho apps para organizar, buscar y etiquetar tus fotos en tu propio equipo o servidor: Immich, PhotoPrism, LibrePhotos, digiKam y más. Precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-photo-libraries",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de biblioteca de fotos com IA local: 8 opções para organizar e buscar fotos",
+    "excerpt": "Oito apps para organizar, buscar e etiquetar suas fotos no seu computador ou servidor: Immich, PhotoPrism, LibrePhotos, digiKam e mais. Preço e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-photo-libraries",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي: 8 خيارات لتنظيم الصور والبحث فيها",
+    "excerpt": "ثمانية تطبيقات لتنظيم صورك والبحث فيها ووسمها على حاسوبك أو خادمك: Immich وPhotoPrism وLibrePhotos وdigiKam وغيرها، مع السعر والرخصة.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-photo-libraries",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 사진 관리 앱 추천: 사진 정리·검색 8선",
+    "excerpt": "내 컴퓨터나 서버에서 사진을 정리하고 검색하고 태그를 붙이는 앱 8개를 소개합니다. Immich, PhotoPrism, LibrePhotos, digiKam 등의 가격과 라이선스를 비교하세요.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-photo-libraries",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+    "excerpt": "Eight local OCR apps for scans, screenshots and PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling and more, by platform and licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ocr-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale OCR-Apps: 8 Empfehlungen für Scans, Screenshots und PDFs",
+    "excerpt": "Acht lokale OCR-Apps für Scans, Screenshots und PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling u. a. im Vergleich nach Plattform.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ocr-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications OCR locales : 8 choix pour scans, captures d’écran et PDF",
+    "excerpt": "Huit applications OCR locales pour scans, captures d’écran et PDF : TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling, etc., par plateforme.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ocr-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルOCRアプリおすすめ8選：スキャン・スクリーンショット・PDF向け",
+    "excerpt": "スキャン、スクリーンショット、PDFを文字に変えるローカルOCRアプリ8つ。TRex、Text Grab、OCRmyPDF、Stirling PDFなどをプラットフォームとライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ocr-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 OCR 应用推荐：8 款适合扫描件、截图和 PDF 的选择",
+    "excerpt": "8 款本地 OCR 应用，把扫描件、截图和 PDF 转成文字：TRex、Text Grab、OCRmyPDF、Stirling PDF、Paperless-ngx、Docling 等，按平台和许可证对比。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ocr-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de OCR locales: 8 opciones para escaneos, capturas y PDF",
+    "excerpt": "Ocho apps de OCR locales para escaneos, capturas de pantalla y PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling y más, por plataforma.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ocr-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de OCR locais: 8 opções para digitalizações, capturas de tela e PDF",
+    "excerpt": "Oito apps de OCR locais para digitalizações, capturas de tela e PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling e outros.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ocr-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات OCR المحلية: 8 خيارات للمسح الضوئي ولقطات الشاشة وملفات PDF",
+    "excerpt": "ثمانية تطبيقات OCR محلية لتحويل المسوحات ولقطات الشاشة وملفات PDF إلى نص: TRex وText Grab وOCRmyPDF وStirling PDF وPaperless-ngx وغيرها.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ocr-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 OCR 앱 추천 8선: 스캔, 스크린샷, PDF용",
+    "excerpt": "스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 로컬 OCR 앱 8가지. TRex, Text Grab, OCRmyPDF, Stirling PDF 등을 플랫폼과 라이선스별로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ocr-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local Text-to-Speech Apps: 8 Picks for Reading Text Aloud",
+    "excerpt": "Eight local text-to-speech apps that read text aloud on your device: Parrot, Univocal, Sandbook, Piper and more. Platforms, price and licence compared.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-text-to-speech-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale Text-to-Speech-Apps: 8 Empfehlungen zum Vorlesen",
+    "excerpt": "Acht lokale Text-to-Speech-Apps, die Text auf Ihrem Gerät vorlesen: Parrot, Univocal, Sandbook, Piper u. a. Plattformen, Preis und Lizenz im Vergleich.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-text-to-speech-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications de synthèse vocale locale : 8 choix pour lire du texte à voix haute",
+    "excerpt": "Huit applications de synthèse vocale locale qui lisent du texte sur votre appareil : Parrot, Univocal, Sandbook, Piper, etc. Plateformes, prix et licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-text-to-speech-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ8選",
+    "excerpt": "パソコンやスマートフォンの中でテキストを読み上げるローカル音声合成アプリ8つを比較。Parrot、Univocal、Sandbook、Piperなど。対応プラットフォーム、価格、ライセンスを掲載。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-text-to-speech-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地文字转语音应用：8款可朗读文本的应用推荐",
+    "excerpt": "8款在你自己的设备上朗读文本的本地文字转语音应用：Parrot、Univocal、Sandbook、Piper 等，比较支持平台、价格和许可证，按设备和用途挑选。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-text-to-speech-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de texto a voz locales: 8 opciones para leer en voz alta",
+    "excerpt": "Ocho apps de texto a voz locales que leen en voz alta en tu propio dispositivo: Parrot, Univocal, Sandbook, Piper y más. Plataformas, precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-text-to-speech-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps locais de texto para fala: 8 opções para ler em voz alta",
+    "excerpt": "Oito apps locais de texto para fala que leem em voz alta no seu dispositivo: Parrot, Univocal, Sandbook, Piper e mais. Plataformas, preço e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-text-to-speech-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات تحويل النص إلى كلام محليًا: 8 خيارات لقراءة النص بصوت مسموع",
+    "excerpt": "ثمانية تطبيقات محلية لتحويل النص إلى كلام تقرأ النص بصوت مسموع على جهازك: Parrot وUnivocal وSandbook وPiper وغيرها. مقارنة المنصات والسعر والترخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-text-to-speech-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 8선",
+    "excerpt": "내 컴퓨터와 스마트폰에서 텍스트를 읽어 주는 로컬 TTS 앱 8개를 비교합니다. Parrot, Univocal, Sandbook, Piper 등의 플랫폼, 가격, 라이선스를 정리했습니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-text-to-speech-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
+    "excerpt": "Eight terminal coding agents that work with local models: Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI and more. Price, platforms, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-terminal-coding-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale Coding-Agents fürs Terminal: 8 Empfehlungen für die Kommandozeile",
+    "excerpt": "Acht Coding-Agents fürs Terminal, die mit lokalen Modellen arbeiten: Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI u. a. Preis, Plattformen, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-terminal-coding-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs agents de codage locaux en terminal : 8 choix pour la ligne de commande",
+    "excerpt": "Huit agents de codage en terminal compatibles avec les modèles locaux : Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI. Prix, plateformes, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-terminal-coding-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルLLM対応のターミナル型コーディングエージェントおすすめ8選",
+    "excerpt": "ローカルLLMで使えるターミナル型コーディングエージェントを8つ紹介。Nanocoder、Codex CLI、Crush、Pi、GitHub Copilot CLIなど。価格、対応OS、ライセンスも掲載。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-terminal-coding-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地终端编程智能体：8款适合命令行的推荐",
+    "excerpt": "8款可搭配本地模型的终端编程智能体：Nanocoder、Codex CLI、Crush、Pi、GitHub Copilot CLI 等。附价格、平台与许可证。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-terminal-coding-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores agentes de programación locales para la terminal: 8 opciones para la línea de comandos",
+    "excerpt": "Ocho agentes de programación para la terminal con modelos locales: Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI y más. Precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-terminal-coding-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores agentes de programação locais para o terminal: 8 opções para a linha de comando",
+    "excerpt": "Oito agentes de programação para o terminal com modelos locais: Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI e mais. Preço, plataformas e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-terminal-coding-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل وكلاء البرمجة المحليين في الطرفية: 8 خيارات لسطر الأوامر",
+    "excerpt": "ثمانية وكلاء برمجة للطرفية يعملون مع النماذج المحلية: Nanocoder وCodex CLI وCrush وPi وGitHub Copilot CLI وغيرها. السعر والمنصات والرخصة.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-terminal-coding-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 LLM용 터미널 코딩 에이전트 추천: 명령줄에서 쓰는 8선",
+    "excerpt": "로컬 모델과 함께 쓰는 터미널 코딩 에이전트 8종: Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI 등. 가격, 플랫폼, 라이선스를 정리했습니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-terminal-coding-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+    "excerpt": "Eight local AI apps to edit, restore and upscale photos on your computer: Upscayl, darktable, Kokon, chaiNNer, Topaz Photo and more. Price and licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Apps für Fotobearbeitung und Upscaling: 8 Empfehlungen für PC und Mac",
+    "excerpt": "Acht lokale KI-Apps zum Bearbeiten, Restaurieren und Hochskalieren von Fotos auf Ihrem Computer: Upscayl, darktable, Kokon, chaiNNer u. a. Preis, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-photo-editing-upscaling-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications d’IA locale pour retoucher et agrandir ses photos : 8 choix pour PC et Mac",
+    "excerpt": "Huit applis d’IA locale pour retoucher, restaurer et agrandir vos photos sur votre ordinateur : Upscayl, darktable, Kokon, chaiNNer. Prix et licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-photo-editing-upscaling-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI写真編集・アップスケールアプリおすすめ8選：PC・Mac向け",
+    "excerpt": "自分のPCで写真を編集・修復・アップスケールするローカルAIアプリ8選。Upscayl、darktable、Kokon、chaiNNer、Topaz Photoなどを価格とライセンス付きで紹介します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-photo-editing-upscaling-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 照片编辑与画质放大应用推荐 8 款：适合 PC 和 Mac",
+    "excerpt": "为在自己电脑上编辑、修复和放大照片挑选的 8 款本地 AI 应用：Upscayl、darktable、Kokon、chaiNNer、Topaz Photo 等，附价格和许可证。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-photo-editing-upscaling-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de IA local para editar y ampliar fotos: 8 opciones para PC y Mac",
+    "excerpt": "Ocho apps de IA local para editar, restaurar y ampliar fotos en tu propio equipo: Upscayl, darktable, Kokon, chaiNNer y más. Precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-photo-editing-upscaling-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de IA local para editar e ampliar fotos: 8 opções para PC e Mac",
+    "excerpt": "Oito apps de IA local para editar, restaurar e ampliar fotos no seu computador: Upscayl, darktable, Kokon, chaiNNer e mais. Preço e licença de cada um.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-photo-editing-upscaling-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات تحرير الصور ورفع دقتها بالذكاء الاصطناعي المحلي: 8 خيارات لأجهزة الكمبيوتر وMac",
+    "excerpt": "ثمانية تطبيقات ذكاء اصطناعي محلي لتحرير الصور واستعادتها ورفع دقتها على حاسوبك: Upscayl وdarktable وKokon وchaiNNer وغيرها، مع السعر والرخصة.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-photo-editing-upscaling-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 사진 편집·업스케일링 앱 추천 8선: PC·Mac용",
+    "excerpt": "내 컴퓨터에서 사진을 편집·복원·확대하는 로컬 AI 앱 8선. Upscayl, darktable, Kokon, chaiNNer, Topaz Photo 등을 가격과 라이선스와 함께 소개합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-photo-editing-upscaling-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Image Generator Apps: 8 Picks for Windows, Mac and Linux",
+    "excerpt": "Eight local AI image generator apps for Windows, Mac and Linux: Amuse, Easy Diffusion, ComfyUI, Invoke, DiffusionBear and more, by platform and licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-image-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Bildgenerator-Apps: 8 Empfehlungen für Windows, Mac und Linux",
+    "excerpt": "Acht Apps, mit denen Sie KI-Bilder lokal auf Windows, Mac und Linux erzeugen: Amuse, Easy Diffusion, ComfyUI, Invoke, DiffusionBear. Plattform, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-image-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs générateurs d’images IA locaux : 8 applications pour Windows, Mac et Linux",
+    "excerpt": "Huit applications pour générer des images avec une IA locale sur Windows, Mac et Linux : Amuse, Easy Diffusion, ComfyUI, Invoke. Plateformes, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-image-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカル画像生成AIアプリおすすめ8選：Windows・Mac・Linux向け",
+    "excerpt": "自分のパソコンで画像を生成できるローカルAIアプリ8つ。Amuse、Easy Diffusion、ComfyUI、Invoke、DiffusionBearなどをプラットフォームとライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-image-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 图像生成应用推荐 8 款：适合 Windows、Mac 和 Linux",
+    "excerpt": "8 款能在你自己的电脑上生成图像的本地 AI 应用：Amuse、Easy Diffusion、ComfyUI、Invoke、DiffusionBear 等，按平台和许可证对比，适用于 Windows、Mac、Linux。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-image-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores generadores de imágenes con IA local: 8 apps para Windows, Mac y Linux",
+    "excerpt": "Ocho apps para generar imágenes con IA local en Windows, Mac y Linux: Amuse, Easy Diffusion, ComfyUI, Invoke, DiffusionBear. Plataformas y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-image-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores geradores de imagens com IA local: 8 apps para Windows, Mac e Linux",
+    "excerpt": "Oito apps para gerar imagens com IA local no Windows, Mac e Linux: Amuse, Easy Diffusion, ComfyUI, Invoke, DiffusionBear. Plataformas e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-image-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي: 8 خيارات لأنظمة Windows وMac وLinux",
+    "excerpt": "ثمانية تطبيقات لتوليد الصور بالذكاء الاصطناعي المحلي على Windows وMac وLinux: Amuse وEasy Diffusion وComfyUI وInvoke. المنصات والرخصة وآخر تحديث.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-image-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 이미지 생성 앱 추천 8선: Windows, Mac, Linux용",
+    "excerpt": "내 컴퓨터에서 이미지를 만드는 로컬 AI 이미지 생성 앱 8종: Amuse, Easy Diffusion, ComfyUI, Invoke, DiffusionBear 등. 플랫폼, 라이선스를 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-image-generation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Code Assistants: 8 Picks for VS Code, JetBrains and More",
+    "excerpt": "Eight local AI code assistants for VS Code, JetBrains, Visual Studio, Neovim and Zed: Twinny, Cline, Kilo Code, DevoxxGenie and more. Platforms, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-code-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Code-Assistenten: 8 Empfehlungen für VS Code, JetBrains und mehr",
+    "excerpt": "Acht lokale KI-Code-Assistenten für VS Code, JetBrains, Visual Studio, Neovim und Zed: Twinny, Cline, Kilo Code, DevoxxGenie u. a. Plattformen und Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-code-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs assistants de code IA locaux : 8 choix pour VS Code, JetBrains et plus",
+    "excerpt": "Huit assistants de code IA locaux pour VS Code, JetBrains, Visual Studio, Neovim et Zed : Twinny, Cline, Kilo Code, DevoxxGenie. Plateformes et licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-code-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIコードアシスタントおすすめ8選：VS Code・JetBrainsなど",
+    "excerpt": "VS Code、JetBrains、Visual Studio、Neovim、Zed向けのローカルAIコードアシスタント8つ。Twinny、Cline、Kilo Codeなどをプラットフォームとライセンスで比較。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-code-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地 AI 代码助手：适用于 VS Code、JetBrains 等的 8 款推荐",
+    "excerpt": "8 款适用于 VS Code、JetBrains、Visual Studio、Neovim 和 Zed 的本地 AI 代码助手：Twinny、Cline、Kilo Code、DevoxxGenie 等，对比平台与许可证。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-code-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores asistentes de código con IA local: 8 opciones para VS Code, JetBrains y más",
+    "excerpt": "Ocho asistentes de código con IA local para VS Code, JetBrains, Visual Studio, Neovim y Zed: Twinny, Cline, Kilo Code y más. Plataformas y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-code-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores assistentes de código com IA local: 8 opções para VS Code, JetBrains e mais",
+    "excerpt": "Oito assistentes de código com IA local para VS Code, JetBrains, Visual Studio, Neovim e Zed: Twinny, Cline, Kilo Code e mais. Plataformas e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-code-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل مساعدات الشيفرة بالذكاء الاصطناعي المحلي: 8 خيارات لـ VS Code وJetBrains وغيرهما",
+    "excerpt": "ثمانية مساعدات شيفرة بالذكاء الاصطناعي المحلي لـ VS Code وJetBrains وVisual Studio وNeovim وZed: Twinny وCline وKilo Code وغيرها، مع المنصات والرخصة.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-code-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 코드 어시스턴트 추천 8선: VS Code·JetBrains 등 에디터별 정리",
+    "excerpt": "로컬 AI 코드 어시스턴트 8가지를 소개합니다. VS Code, JetBrains, Neovim, Zed용 Twinny, Cline 등의 플랫폼과 라이선스를 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-code-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+    "excerpt": "Eight local AI agents that click, type and fill forms in a browser, on a desktop or on Android: Nanobrowser, Skyvern, Peekaboo and more. Licence, price.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-computer-use-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Agenten für Computer und Browser: 8 Empfehlungen zum Klicken, Tippen und Ausfüllen von Formularen",
+    "excerpt": "8 lokale KI-Agenten, die im Browser, am Desktop oder unter Android klicken, tippen und Formulare ausfüllen: Nanobrowser, Skyvern, Peekaboo. Lizenz, Preis.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-computer-use-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs agents d’IA locale pour ordinateur et navigateur : 8 choix pour cliquer, saisir et remplir des formulaires",
+    "excerpt": "8 agents d’IA locale qui cliquent, saisissent et remplissent des formulaires (navigateur, bureau, Android) : Nanobrowser, Skyvern, Peekaboo. Licence, prix.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-computer-use-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIのPC・ブラウザ操作エージェントおすすめ8選：クリック・入力・フォーム入力を任せる",
+    "excerpt": "ブラウザ、デスクトップ、Androidでクリックや入力、フォーム入力を行うローカルAIエージェント8つを紹介します。Nanobrowser、Skyvern、Peekabooなど。ライセンスと価格つきです。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-computer-use-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地AI电脑与浏览器智能体推荐：点击、输入和填表的8款精选",
+    "excerpt": "8款能在浏览器、桌面或安卓上点击、输入并填写表单的本地AI智能体：Nanobrowser、Skyvern、Peekaboo 等。含平台、许可证和价格信息。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-computer-use-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores agentes de IA local para tu equipo y tu navegador: 8 opciones para hacer clic, escribir y rellenar formularios",
+    "excerpt": "Ocho agentes de IA local que hacen clic, escriben y rellenan formularios en el navegador, el escritorio o Android: Nanobrowser, Skyvern, Peekaboo y más.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-computer-use-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores agentes de IA local para computador e navegador: 8 opções para clicar, digitar e preencher formulários",
+    "excerpt": "Oito agentes de IA local que clicam, digitam e preenchem formulários no navegador, no desktop ou no Android: Nanobrowser, Skyvern, Peekaboo e outros.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-computer-use-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل وكلاء الذكاء الاصطناعي المحلي للحاسوب والمتصفح: 8 خيارات للنقر والكتابة وتعبئة النماذج",
+    "excerpt": "ثمانية وكلاء ذكاء اصطناعي محلي ينقرون ويكتبون ويعبّئون النماذج في المتصفح أو سطح المكتب أو Android: Nanobrowser وSkyvern وPeekaboo. الرخصة والسعر.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-computer-use-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 컴퓨터·브라우저 에이전트 추천 8선: 클릭, 입력, 양식 작성",
+    "excerpt": "브라우저, 데스크톱, Android에서 클릭하고 입력하고 양식을 채우는 로컬 AI 에이전트 8개. Nanobrowser, Skyvern, Peekaboo 등을 가격과 라이선스로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-computer-use-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Notes Apps and Plugins: 8 Picks for Obsidian and More",
+    "excerpt": "Eight local AI notes apps and plugins for Obsidian, Logseq and Markdown vaults: Smart Second Brain, SoloMD, Trilium. Price, platforms, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Notiz-Apps und Plugins: 8 Empfehlungen für Obsidian und mehr",
+    "excerpt": "Acht lokale KI-Notiz-Apps und Plugins für Obsidian, Logseq und Markdown-Notizen: Smart Second Brain, SoloMD, Trilium. Preis, Plattformen, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications de notes et plugins d’IA locale : 8 choix pour Obsidian et plus",
+    "excerpt": "Huit applications de notes et plugins d’IA locale pour Obsidian, Logseq et le Markdown : Smart Second Brain, SoloMD, Trilium. Prix, plateformes, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIノートアプリとプラグインのおすすめ8選：Obsidianほか",
+    "excerpt": "Obsidian、Logseq、Markdownノートで使えるローカルAIのノートアプリとプラグイン8つ：Smart Second Brain、SoloMD、Trilium。価格・対応OS・ライセンスを紹介します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地AI笔记应用与插件推荐：Obsidian等8款精选",
+    "excerpt": "8款本地AI笔记应用和插件，适合Obsidian、Logseq和Markdown笔记：Smart Second Brain、SoloMD、Trilium。价格、平台、许可证一目了然。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de notas y plugins de IA local: 8 opciones para Obsidian y más",
+    "excerpt": "Ocho apps de notas y plugins de IA local para Obsidian, Logseq y notas en Markdown: Smart Second Brain, SoloMD, Trilium. Precio, plataformas, licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de notas e plugins de IA local: 8 opções para Obsidian e mais",
+    "excerpt": "Oito apps de notas e plugins de IA local para Obsidian, Logseq e notas em Markdown: Smart Second Brain, SoloMD, Trilium. Preço, plataformas, licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الملاحظات وإضافاتها بالذكاء الاصطناعي المحلي: 8 خيارات لـ Obsidian وغيره",
+    "excerpt": "ثمانية تطبيقات وإضافات ملاحظات بالذكاء الاصطناعي المحلي لـ Obsidian وLogseq وMarkdown: Smart Second Brain وSoloMD وTrilium. السعر والمنصات والرخصة.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 노트 앱과 플러그인 추천: Obsidian 등 8선",
+    "excerpt": "Obsidian, Logseq, Markdown 노트용 로컬 AI 노트 앱과 플러그인 8가지: Smart Second Brain, SoloMD, Trilium. 가격, 플랫폼, 라이선스.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Offline Translation Apps: 8 Picks for Text, Documents and Speech",
+    "excerpt": "Eight apps that translate text, documents and speech on your own device: Linguist, Ratica, Sokuji, LibreTranslate and more. Platforms, price, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-offline-translation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Offline-Übersetzungs-Apps: 8 Empfehlungen für Text, Dokumente und Sprache",
+    "excerpt": "Acht Apps, die Text, Dokumente und Sprache auf Ihrem eigenen Gerät übersetzen: Linguist, Ratica, Sokuji, LibreTranslate u. a. Plattformen, Preis, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-offline-translation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications de traduction hors ligne : 8 choix pour le texte, les documents et la voix",
+    "excerpt": "Huit applications qui traduisent texte, documents et voix sur votre appareil : Linguist, Ratica, Sokuji, LibreTranslate, etc. Plateformes, prix, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-offline-translation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "オフライン翻訳アプリおすすめ8選：テキスト・文書・音声を自分のデバイスで翻訳",
+    "excerpt": "自分のデバイスでテキスト、文書、音声を翻訳できるアプリ8つを紹介します。Linguist、Ratica、Sokuji、LibreTranslateなどを対応OS・価格・ライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-offline-translation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳离线翻译应用：8款适合文本、文档和语音的推荐",
+    "excerpt": "8款可在自己设备上翻译文本、文档和语音的应用：Linguist、Ratica、Sokuji、LibreTranslate 等，按平台、价格和许可证对比。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-offline-translation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de traducción sin conexión: 8 opciones para texto, documentos y voz",
+    "excerpt": "Ocho apps que traducen texto, documentos y voz en tu propio dispositivo: Linguist, Ratica, Sokuji, LibreTranslate y más. Plataformas, precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-offline-translation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de tradução offline: 8 opções para texto, documentos e voz",
+    "excerpt": "Oito apps que traduzem texto, documentos e voz no seu próprio dispositivo: Linguist, Ratica, Sokuji, LibreTranslate e mais. Plataformas, preço e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-offline-translation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الترجمة دون اتصال: 8 خيارات للنص والمستندات والكلام",
+    "excerpt": "ثمانية تطبيقات تترجم النص والمستندات والكلام على جهازك: Linguist وRatica وSokuji وLibreTranslate وغيرها. المنصات والسعر والترخيص من سجلات التطبيقات.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-offline-translation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "오프라인 번역 앱 추천 8선: 텍스트, 문서, 음성을 내 기기에서 번역",
+    "excerpt": "내 기기에서 텍스트, 문서, 음성을 번역하는 앱 8개를 소개합니다. Linguist, Ratica, Sokuji, LibreTranslate 등을 플랫폼, 가격, 라이선스로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-offline-translation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+    "excerpt": "Eight local AI agents that do multi-step tasks on your computer or server: Kruvo, Abu, Eigent, Agent Zero, Capka and more. Platforms, price, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Agenten: 8 Empfehlungen für mehrstufige Aufgaben und Automatisierung",
+    "excerpt": "Acht lokale KI-Agenten für mehrstufige Aufgaben auf Ihrem Computer oder Server: Kruvo, Abu, Eigent, Agent Zero, Capka u. a. Plattformen, Preis, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs agents IA locaux : 8 choix pour les tâches en plusieurs étapes et l’automatisation",
+    "excerpt": "Huit agents IA locaux pour des tâches en plusieurs étapes sur votre ordinateur ou serveur : Kruvo, Abu, Eigent, Agent Zero. Plateformes, prix, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIエージェントおすすめ8選：複数ステップの作業と自動化向け",
+    "excerpt": "自分のパソコンやサーバーで複数ステップの作業をこなすローカルAIエージェント8つ。Kruvo、Abu、Eigent、Agent Zero、Capkaなどをプラットフォーム、価格、ライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 智能体推荐 8 款：适合多步骤任务与自动化",
+    "excerpt": "8 款能在你自己的电脑或服务器上完成多步骤任务的本地 AI 智能体：Kruvo、Abu、Eigent、Agent Zero、Capka 等，按平台、价格和许可证对比。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores agentes de IA local: 8 opciones para tareas de varios pasos y automatización",
+    "excerpt": "Ocho agentes de IA local para tareas de varios pasos en tu ordenador o servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores agentes de IA local: 8 opções para tarefas em várias etapas e automação",
+    "excerpt": "Oito agentes de IA local para tarefas em várias etapas no seu computador ou servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, preço e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل وكلاء الذكاء الاصطناعي المحلي: 8 خيارات للمهام متعددة الخطوات والأتمتة",
+    "excerpt": "ثمانية وكلاء بالذكاء الاصطناعي المحلي ينفذون مهامًا متعددة الخطوات على حاسوبك أو خادمك: Kruvo وAbu وEigent وAgent Zero. المنصات والسعر والترخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 에이전트 추천 8선: 여러 단계 작업과 자동화에 맞는 앱",
+    "excerpt": "내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 로컬 AI 에이전트 8종: Kruvo, Abu, Eigent, Agent Zero, Capka 등. 플랫폼, 가격, 라이선스를 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+    "excerpt": "Eight MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-mcp-servers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste MCP-Server und Skills für lokale KI: 8 Empfehlungen für Dateien, Mail, Code und Browser",
+    "excerpt": "Acht MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-mcp-servers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs serveurs MCP et skills pour l’IA locale : 8 choix pour les fichiers, les e-mails, le code et le navigateur",
+    "excerpt": "Huit serveurs MCP et outils de skills pour l’IA locale : ToolHive, QMD, LocalMCP, Basic Memory, Codanna et d’autres. Accès, plateformes, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-mcp-servers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI向けMCPサーバーとスキルおすすめ8選：ファイル・メール・コード・ブラウザをつなぐ",
+    "excerpt": "ローカルAI向けのMCPサーバーとスキル関連ツール8つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-mcp-servers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 的最佳 MCP 服务器与技能：8款适合文件、邮件、代码和浏览器的推荐",
+    "excerpt": "为本地 AI 精选8款 MCP 服务器与技能工具：ToolHive、QMD、LocalMCP、Basic Memory、Codanna 等。对比可访问的内容、平台和许可证。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-mcp-servers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores servidores MCP y skills para IA local: 8 opciones para archivos, correo, código y navegador",
+    "excerpt": "Ocho servidores MCP y skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna y más. A qué accede cada uno, plataformas y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-mcp-servers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores servidores MCP e skills para IA local: 8 opções para arquivos, e-mail, código e navegador",
+    "excerpt": "Oito servidores MCP e skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna e mais. O que cada um alcança, plataformas e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-mcp-servers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي: 8 خيارات للملفات والبريد والشيفرة والمتصفح",
+    "excerpt": "ثمانية خوادم MCP وأدوات مهارات للذكاء الاصطناعي المحلي: ToolHive وQMD وLocalMCP وBasic Memory وCodanna وغيرها. ما يصل إليه كل منها والمنصات والرخصة.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-mcp-servers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI용 MCP 서버·스킬 추천 8선: 파일·메일·코드·브라우저에 연결하기",
+    "excerpt": "로컬 AI용 MCP 서버와 스킬 도구 8가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-mcp-servers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Search Apps: 8 Picks for Files, Notes and the Web",
+    "excerpt": "Eight local AI search apps for files, notes and the web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane and more. Platforms, price and licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-search-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Suchapps: 8 Empfehlungen für Dateien, Notizen und das Web",
+    "excerpt": "Acht lokale KI-Suchapps für Dateien, Notizen und das Web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane u. a. Plattformen, Preis und Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-search-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications de recherche IA locale : 8 choix pour vos fichiers, notes et le web",
+    "excerpt": "Huit applications de recherche IA locale pour fichiers, notes et web : GNO, Omni, PixaFind, QMD, Smart Connections, Vane, etc. Plateformes, prix, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-search-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI検索アプリおすすめ8選：ファイル・ノート・Webを検索",
+    "excerpt": "ファイル、ノート、Webを検索できるローカルAI検索アプリ8選。GNO、Omni、PixaFind、QMD、Smart Connections、Vaneなど。対応OS、価格、ライセンスを比較。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-search-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地 AI 搜索应用：8款适合搜索文件、笔记和网页的推荐",
+    "excerpt": "8款本地 AI 搜索应用，可搜索文件、笔记和网页：GNO、Omni、PixaFind、QMD、Smart Connections、Vane 等。对比平台、价格和许可证。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-search-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de búsqueda con IA local: 8 opciones para archivos, notas y la web",
+    "excerpt": "Ocho apps de búsqueda con IA local para archivos, notas y web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane y más. Plataformas, precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-search-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de busca com IA local: 8 opções para arquivos, notas e a web",
+    "excerpt": "Oito apps de busca com IA local para arquivos, notas e web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane e mais. Plataformas, preço e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-search-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي: 8 خيارات للملفات والملاحظات والويب",
+    "excerpt": "ثمانية تطبيقات بحث بالذكاء الاصطناعي المحلي للملفات والملاحظات والويب: GNO وOmni وPixaFind وQMD وVane وغيرها. المنصات والسعر والرخصة لكل تطبيق.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-search-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 검색 앱 추천 8선: 파일·노트·웹 검색용",
+    "excerpt": "파일, 노트, 웹을 검색하는 로컬 AI 검색 앱 8선: GNO, Omni, PixaFind, QMD, Smart Connections, Vane 등. 플랫폼, 가격, 라이선스를 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-search-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser",
+    "excerpt": "Eight local AI chat apps to pick from: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI and LibreChat. Platforms, licence and price.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-chat-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Chat-Apps: 8 Empfehlungen für Desktop, Smartphone und Browser",
+    "excerpt": "Acht lokale KI-Chat-Apps im Überblick: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI und LibreChat. Plattformen, Lizenz und Preis.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-chat-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications de chat IA locale : 8 choix pour ordinateur, téléphone et navigateur",
+    "excerpt": "Huit applications de chat IA locale à choisir : Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI et LibreChat. Plateformes, licence, prix.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-chat-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIチャットアプリおすすめ8選：パソコン・スマホ・ブラウザ別の選び方",
+    "excerpt": "ローカルAIとチャットできるアプリ8選。Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI、LibreChatを対応環境・ライセンス・価格で比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-chat-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地 AI 聊天应用：桌面、手机和浏览器的8款推荐",
+    "excerpt": "8款本地 AI 聊天应用怎么选：Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI 和 LibreChat，对比平台、许可证与价格。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-chat-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de chat con IA local: 8 opciones para PC, móvil y navegador",
+    "excerpt": "Ocho apps de chat con IA local para elegir: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI y LibreChat. Plataformas, licencia y precio.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-chat-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de chat com IA local: 8 opções para computador, celular e navegador",
+    "excerpt": "Oito apps de chat com IA local para escolher: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI e LibreChat. Plataformas, licença e preço.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-chat-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي: 8 خيارات لسطح المكتب والهاتف والمتصفح",
+    "excerpt": "ثمانية تطبيقات دردشة بالذكاء الاصطناعي المحلي: Jan وMsty وCherry Studio وEnsu وChatbox وPage Assist وOpen WebUI وLibreChat، مع المنصة والرخصة والسعر.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-chat-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 채팅 앱 추천 8선: 데스크톱·스마트폰·브라우저별 선택 가이드",
+    "excerpt": "로컬 AI 채팅 앱 8종 비교: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI, LibreChat의 플랫폼·라이선스·가격",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-chat-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+    "excerpt": "Eight local inference engines by hardware and need: llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM and more. Platforms and licence from app records.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-inference-engines",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale LLM-Inferenz-Engines: 8 Empfehlungen nach Hardware und Bedarf",
+    "excerpt": "Acht Engines für lokale Inferenz nach Hardware: llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM u. a. Plattformen und Lizenz aus den App-Einträgen.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-inference-engines",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs moteurs d’inférence LLM en local : 8 choix selon le matériel et le besoin",
+    "excerpt": "Huit moteurs d’inférence locale selon votre matériel : llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM et d’autres. Plateformes et licence des fiches.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-inference-engines",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルLLM推論エンジンのおすすめ8選：ハードウェア別・用途別の選び方",
+    "excerpt": "自分のハードウェアでモデルを動かし提供する推論エンジンを8つ紹介します。llama.cpp、Ollama、vLLM、MLX-LM、FastFlowLMなど。対応環境とライセンスを記載。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-inference-engines",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地大模型推理引擎推荐：按硬件和需求挑选的8款",
+    "excerpt": "按硬件和需求挑选的8款本地推理引擎：llama.cpp、Ollama、vLLM、MLX-LM、FastFlowLM 等。平台和许可证信息均来自应用记录。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-inference-engines",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores motores de inferencia de LLM locales: 8 opciones según tu hardware y necesidad",
+    "excerpt": "Ocho motores de inferencia locales según tu hardware: llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM y más. Plataformas y licencia según los registros.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-inference-engines",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores motores de inferência de LLM locais: 8 opções por hardware e necessidade",
+    "excerpt": "Oito motores de inferência locais por hardware: llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM e mais. Plataformas e licença dos registros dos apps.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-inference-engines",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل محركات الاستدلال المحلية للنماذج اللغوية: 8 اختيارات حسب العتاد والحاجة",
+    "excerpt": "ثمانية محركات استدلال محلية حسب العتاد: llama.cpp وOllama وvLLM وMLX-LM وFastFlowLM وغيرها. المنصات والرخصة من سجلات التطبيقات.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-inference-engines",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 LLM 추론 엔진 추천 8선: 하드웨어와 용도에 맞는 선택",
+    "excerpt": "하드웨어와 용도별로 고른 로컬 추론 엔진 8개: llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM 등. 플랫폼과 라이선스를 앱 기록에서 정리했습니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-inference-engines",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+    "excerpt": "Eight local AI meeting notes apps that record, transcribe and summarize on your own device: Yogurt, Meetily, StenoAI and more. Price, platforms, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Apps für Meeting-Notizen: 8 Empfehlungen für Mac, Windows, Smartphone und Server",
+    "excerpt": "Acht lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Plattformen, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-meeting-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications d’IA locale pour notes de réunion : 8 choix pour Mac, Windows, mobile et serveur",
+    "excerpt": "Huit applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-meeting-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI議事録アプリのおすすめ8選：Mac・Windows・スマホ・サーバー向け",
+    "excerpt": "会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ8選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-meeting-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的8款精选",
+    "excerpt": "8款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-meeting-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de IA local para notas de reuniones: 8 opciones para Mac, Windows, móvil y servidor",
+    "excerpt": "Ocho apps de IA local que graban, transcriben y resumen tus reuniones en tu dispositivo: Yogurt, Meetily, StenoAI y más. Precio, plataformas y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-meeting-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de IA local para atas de reunião: 8 opções para Mac, Windows, celular e servidor",
+    "excerpt": "Oito apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço, plataformas e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-meeting-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي: 8 خيارات لأجهزة Mac وWindows والهاتف والخادم",
+    "excerpt": "ثمانية تطبيقات بالذكاء الاصطناعي المحلي تسجّل اجتماعاتك وتفرّغها وتلخّصها على جهازك: Yogurt وMeetily وStenoAI وغيرها. السعر والمنصات والترخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-meeting-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 8선",
+    "excerpt": "회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 8개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-meeting-notes-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+    "excerpt": "Eight local AI personal assistants for mail, calendar, notes and daily tasks: Rowboat, Khoj, Sentient OS, QwenPaw and more. Platforms, price, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-ai-personal-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Assistenten: 8 Empfehlungen für Mail, Notizen und Alltagsaufgaben",
+    "excerpt": "Acht lokale KI-Assistenten für Mail, Kalender, Notizen und Alltagsaufgaben: Rowboat, Khoj, Sentient OS, QwenPaw u. a. Plattformen, Preis und Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-ai-personal-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs assistants IA locaux : 8 choix pour les e-mails, les notes et les tâches du quotidien",
+    "excerpt": "Huit assistants personnels d’IA locale pour courrier, agenda, notes et tâches : Rowboat, Khoj, Sentient OS, QwenPaw. Prix, plateformes, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-ai-personal-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIアシスタントおすすめ8選：メール・メモ・日常タスクを任せられるアプリ",
+    "excerpt": "メール、予定、メモ、日常タスクを任せられるローカルAIアシスタント8つを紹介します。Rowboat、Khoj、Sentient OS、QwenPawなどを対応OS・価格・ライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-ai-personal-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地 AI 个人助手：8款适合邮件、笔记和日常任务的应用推荐",
+    "excerpt": "8款本地 AI 个人助手，可处理邮件、日历、笔记和日常任务：Rowboat、Khoj、Sentient OS、QwenPaw 等，按平台、价格和许可证对比。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-ai-personal-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores asistentes personales de IA local: 8 opciones para correo, notas y tareas diarias",
+    "excerpt": "Ocho asistentes personales de IA local para correo, notas y tareas: Rowboat, Khoj, Sentient OS, QwenPaw y más. Plataformas, precio y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-ai-personal-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores assistentes pessoais de IA local: 8 opções para e-mail, notas e tarefas do dia a dia",
+    "excerpt": "Oito assistentes pessoais de IA local para e-mail, agenda, notas e tarefas: Rowboat, Khoj, Sentient OS, QwenPaw. Plataformas, preço e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-ai-personal-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل مساعدين شخصيين بالذكاء الاصطناعي المحلي: 8 خيارات للبريد والملاحظات والمهام",
+    "excerpt": "ثمانية مساعدين شخصيين بالذكاء الاصطناعي المحلي للبريد والتقويم والملاحظات والمهام: Rowboat وKhoj وSentient OS وQwenPaw. المنصات والسعر والترخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-ai-personal-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 개인 비서 추천 8선: 메일·메모·일상 업무용",
+    "excerpt": "메일, 일정, 메모, 일상 업무를 맡길 수 있는 로컬 AI 개인 비서 8개를 소개합니다. Rowboat, Khoj, Sentient OS, QwenPaw 등을 플랫폼, 가격, 라이선스로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-ai-personal-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone",
+    "excerpt": "Eight dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-offline-dictation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Offline-Diktier-Apps: 8 Empfehlungen für Mac, Windows, Linux und Smartphone",
+    "excerpt": "Acht Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-offline-dictation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications de dictée vocale hors ligne : 8 choix pour Mac, Windows, Linux et mobile",
+    "excerpt": "Huit applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-offline-dictation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "オフラインで使える音声入力アプリおすすめ8選｜Mac・Windows・Linux・スマホ",
+    "excerpt": "話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ8つを紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-offline-dictation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的8款推荐",
+    "excerpt": "8款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-offline-dictation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores apps de dictado por voz sin conexión: 8 opciones para Mac, Windows, Linux y móvil",
+    "excerpt": "Ocho apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-offline-dictation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores apps de ditado por voz offline: 8 opções para Mac, Windows, Linux e celular",
+    "excerpt": "Oito apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-offline-dictation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات الكتابة بالصوت دون اتصال: 8 خيارات لأجهزة Mac وWindows وLinux والهاتف",
+    "excerpt": "ثمانية تطبيقات تكتب ما تقوله في أي تطبيق على جهازك: Handy وVoiceInk وMurmure وHex وغيرها. قارن السعر والمنصات والترخيص.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-offline-dictation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 8선",
+    "excerpt": "내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 8개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.",
+    "publishDate": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-offline-dictation-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local AI Translation Apps Compared (2026)",
     "excerpt": "Compare 35 translation apps: local translation options, web pages, documents, subtitles, games, API, price and licence.",
     "publishDate": "2026-12-25",
