@@ -595,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**Consumer (RTX 5090)**: ~$2,000 MSRP (~$4,500–4,700 street), 32 GB VRAM, designed for single-user workloads; sustained 24/7 load may need extra cooling (check the manufacturer\'s specification).',
-            '**Server (RTX 6000 Ada)**: ~$7,000, 48 GB VRAM, designed for 24/7 use, better cooling, error correction. Its newer successor, the RTX PRO 6000 Blackwell, has 96 GB.',
+            '**Server, previous generation (RTX 6000 Ada)**: ~$7,000, 48 GB VRAM, designed for 24/7 use, better cooling, error correction. Its newer successor, the RTX PRO 6000 Blackwell, has 96 GB.',
             '**Recommendation**: Start with an RTX 5090. If running 70B models 24/7 for multiple users, upgrade to dual A100 or RTX PRO 6000 Blackwell.',
           ],
         },
@@ -989,7 +989,7 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Mid (~$979)', 'description': 'RTX 5070 Ti with 16 GB VRAM. Runs 14-24B models at ~110 tokens/sec. Solid performance.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'High (~$1,200–1,600)', 'description': 'RTX 5080 with 16 GB VRAM. Runs 14-24B models at ~130 tokens/sec. Recommended.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$4,500–4,700 street)', 'description': 'RTX 5090 with 32 GB VRAM. Runs 70B at Q4_K_M with partial CPU offload. 290.0 tok/s on a 7B Q4_0 model. Worsening memory shortage keeps street prices far above the $1,999 MSRP.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7,000+)', 'description': 'RTX 6000 Ada / A100 with 48-80 GB VRAM. Multi-user, 24/7 operation. Enterprise-grade.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100 with 80-96 GB VRAM. Multi-user, 24/7 operation. Enterprise-grade.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Desktop AI ($6,950)', 'description': 'NVIDIA DGX Spark with 128 GB unified memory. Holds large MoE models; dense 70B runs at only ~3 tokens/sec due to ~273 GB/s bandwidth.' },
         ],
       },
@@ -1002,8 +1002,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Local LLM Hardware Guide', 'item': 'https://www.promptquorum.com/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'The slide deck below covers: GPU VRAM tiers for 12/16/24 GB, best models per tier with VRAM usage and approximate speed figures, CPU-only inference on 16 GB RAM, and llama.cpp speed flags for RTX 4070 Ti. Download the PDF as a Local LLM Hardware Guide 2026 reference card.',
     },
     es: {
       designSkin: 'hub',
@@ -1251,7 +1249,7 @@ schema: {
           ],
           columns: ['GPU', 'Mejor para', 'Precio', 'Velocidad', 'Nivel'],
           callouts: [
-            { type: 'warning', text: 'Los precios de GPU son volátiles. El [seguimiento de precios de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fuente actualizada el 2026-10-15) lista la RTX 5090 nueva en torno a $4.500–4.700 frente a un MSRP de $1.999 (ventas de segunda mano listadas a $5.900–6.350), la RTX 5080 a $1.200–1.600 frente a un MSRP de $999 y la RTX 4090 con ventas de segunda mano listadas a $2.575–3.010; la RTX 5060 Ti de 16 GB figura desde ~$840 ([guía de compra de GPU](/es/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). Son datos de anuncios, no ofertas ni cotizaciones. Los precios de la RTX 5070, la RTX 5070 Ti, la RX 9070 XT, la RTX 6000 Ada y la A100 son cifras de anuncios típicas que no se han vuelto a seguir aquí, así que comprueba siempre los anuncios actuales antes de comprar. Los precios están en USD; los de tu país pueden variar según impuestos locales. Las cifras de tok/s de la RTX 4090 (186.2), la RTX 5090 (290.0) y la RTX 5070 Ti (176.9) son velocidades de generación 7B Q4_0 indicadas por desarrolladores en la [tabla de resultados CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). La AMD RX 9070 XT, basada en GDDR6, es una excepción notable: ha evitado en gran medida el pico de precios. El futuro de la RTX 5070 Ti es incierto: los fabricantes de tarjetas habrían dicho a Hardware Unboxed en enero de 2026 que NVIDIA planea descontinuarla ([heise, 15 de enero de 2026](https://heise.de/-11142989)); comprueba el stock antes de planificar un equipo en torno a ella. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum. En EE. UU., las ventas cerradas de RTX 3090 usadas fueron de $1.500–1.725 (mediana $1.650; 225 ventas cerradas en eBay EE. UU., 13–23 de noviembre de 2026, [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Por tanto, el rango de 4× RTX 3090/4090 de la tabla va de cuatro RTX 3090 usadas a $1.500 cada una a cuatro RTX 4090 usadas a $3.010 cada una, solo las GPU. Todas las cifras de InsiderLLM son precios del mercado estadounidense.' },
+            { type: 'warning', text: 'Los precios de GPU son volátiles. El [seguimiento de precios de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fuente actualizada el 2026-10-15) lista la RTX 5090 nueva en torno a $4.500–4.700 frente a un MSRP de $1.999 (ventas de segunda mano listadas a $5.900–6.350), la RTX 5080 a $1.200–1.600 frente a un MSRP de $999 y la RTX 4090 con ventas de segunda mano listadas a $2.575–3.010; la RTX 5060 Ti de 16 GB figura desde ~$840 ([guía de compra de GPU](/es/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). Son datos de anuncios, no ofertas ni cotizaciones. Los precios de la RTX 5070, la RTX 5070 Ti, la RX 9070 XT, la RTX 6000 Ada y la A100 son cifras de anuncios típicas que no se han vuelto a seguir aquí, así que comprueba siempre los anuncios actuales antes de comprar. Los precios están en USD; los de tu país pueden variar según impuestos locales. Las cifras de tok/s de la RTX 4090 (186.2), la RTX 5090 (290.0) y la RTX 5070 Ti (176.9) son velocidades de generación 7B Q4_0 indicadas por desarrolladores en la [tabla de resultados CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). La AMD RX 9070 XT, basada en GDDR6, es una excepción notable: ha evitado en gran medida el pico de precios. El futuro de la RTX 5070 Ti es incierto: los fabricantes de tarjetas habrían dicho a Hardware Unboxed en enero de 2026 que NVIDIA planea descontinuarla ([heise, 15 de enero de 2026](https://heise.de/-11142989)); comprueba el stock antes de planificar un equipo en torno a ella. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum. En EE. UU., las ventas cerradas de RTX 3090 usadas fueron de $1.500–1.725 (mediana $1.650; 225 ventas cerradas en eBay EE. UU., 13–23 de noviembre de 2026, [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Por tanto, el rango de 4× RTX 3090/4090 de la tabla va de cuatro RTX 3090 usadas a $1.500 cada una a cuatro RTX 4090 usadas a $3.010 cada una, solo las GPU. Todas las cifras de InsiderLLM son precios del mercado estadounidense. Los precios en tu país pueden variar según impuestos locales.' },
           ],
         },
         vramMath: {
@@ -1586,7 +1584,7 @@ schema: {
           ],
           items: [
             '**Consumo (RTX 5090)**: ~$2.000 MSRP (~$4.500–4.700 de calle), 32 GB de VRAM, monousuario, diseñada para cargas de un solo usuario; con carga sostenida 24/7 puede necesitar refrigeración adicional (consulta la especificación del fabricante).',
-            '**Servidor (RTX 6000 Ada)**: ~$7.000, 48 GB de VRAM, diseñada para uso 24/7, mejor refrigeración, corrección de errores. Su sucesora, la RTX PRO 6000 Blackwell, tiene 96 GB.',
+            '**Servidor, generación anterior (RTX 6000 Ada)**: ~$7.000, 48 GB de VRAM, diseñada para uso 24/7, mejor refrigeración, corrección de errores. Su sucesora, la RTX PRO 6000 Blackwell, tiene 96 GB.',
             '**Recomendación**: Empieza con una RTX 5090. Si ejecutas modelos de 70B 24/7 para múltiples usuarios, sube a A100 dual o RTX PRO 6000 Blackwell.',
           ],
         },
@@ -1981,7 +1979,7 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Media (~$979)', 'description': 'RTX 5070 Ti con 16 GB de VRAM. Ejecuta modelos de 14-24B a ~110 tokens/seg. Rendimiento sólido.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Alta (~$1.200–1.600)', 'description': 'RTX 5080 con 16 GB de VRAM. Ejecuta modelos de 14-24B a ~130 tokens/seg. Recomendada.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Tope (~$4.500–4.700 de calle)', 'description': 'RTX 5090 con 32 GB de VRAM. Ejecuta un 70B en Q4_K_M con descarga parcial a CPU. 290.0 tok/s con un modelo 7B Q4_0. La escasez de memoria, que sigue empeorando, mantiene los precios muy por encima del MSRP de $1.999.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Servidor ($7.000+)', 'description': 'RTX 6000 Ada / A100 con 48-80 GB de VRAM. Multiusuario, operación 24/7. Grado empresarial.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Servidor ($7.000+)', 'description': 'RTX PRO 6000 Blackwell / A100 con 80-96 GB de VRAM. Multiusuario, operación 24/7. Grado empresarial.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'IA de escritorio ($6.950)', 'description': 'NVIDIA DGX Spark con 128 GB de memoria unificada. Alberga modelos MoE grandes; un 70B denso funciona a solo ~3 tokens/seg debido a su ancho de banda de ~273 GB/s.' },
         ],
       },
@@ -1994,8 +1992,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Guía de hardware para LLM locales', 'item': 'https://www.promptquorum.com/es/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'La presentación de abajo cubre: niveles de VRAM de GPU para 12/16/24 GB, mejores modelos por nivel con uso de VRAM y cifras aproximadas de velocidad, inferencia solo por CPU en 16 GB de RAM, y flags de velocidad de llama.cpp para la RTX 4070 Ti. Descarga el PDF como tarjeta de referencia de la Guía de hardware para LLM locales 2026.',
     },
     ar: {
       designSkin: 'hub',
@@ -2578,7 +2574,7 @@ schema: {
           ],
           items: [
             '**استهلاكي (RTX 5090)**: ~$2,000 MSRP (~$4,500–4,700 في السوق حاليًا)، 32 GB VRAM، مصممة لمستخدم واحد؛ وقد تحتاج تبريدًا إضافيًا عند الحمل المستمر على مدار الساعة (راجع مواصفات المصنّع).',
-            '**خادم (RTX 6000 Ada)**: ~$7,000، 48 GB VRAM، مصمم للاستخدام 24/7، تبريد أفضل، تصحيح أخطاء. أما خليفتها الأحدث RTX PRO 6000 Blackwell فبسعة 96 GB.',
+            '**خادم من الجيل السابق (RTX 6000 Ada)**: ~$7,000، 48 GB VRAM، مصمم للاستخدام 24/7، تبريد أفضل، تصحيح أخطاء. أما خليفتها الأحدث RTX PRO 6000 Blackwell فبسعة 96 GB.',
             '**التوصية**: ابدأ بـ RTX 5090. إذا كنت تشغّل نماذج 70B على مدار 24/7 لمستخدمين متعددين، رقِّ إلى A100 مزدوجة أو RTX PRO 6000 Blackwell.',
           ],
         },
@@ -2973,7 +2969,7 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'متوسط (~$979)', 'description': 'RTX 5070 Ti بسعة 16 GB VRAM. تشغّل نماذج 14-24B بسرعة ~110 رمز/ثانية. أداء متين.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'عالٍ (~$1,200–1,600)', 'description': 'RTX 5080 بسعة 16 GB VRAM. تشغّل نماذج 14-24B بسرعة ~130 رمز/ثانية. موصى به.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'الأعلى (~$4,500–4,700 في السوق)', 'description': 'RTX 5090 بسعة 32 GB VRAM. تشغّل 70B عند Q4_K_M بإزاحة جزئية إلى المعالج. 290.0 tok/s على نموذج 7B Q4_0. نقص الذاكرة المتفاقم يبقي الأسعار فوق MSRP البالغ $1,999 بكثير.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'خادم ($7,000+)', 'description': 'RTX 6000 Ada / A100 بسعة 48-80 GB VRAM. متعدد المستخدمين، تشغيل 24/7. من فئة المؤسسات.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'خادم ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100 بسعة 80-96 GB VRAM. متعدد المستخدمين، تشغيل 24/7. من فئة المؤسسات.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'ذكاء اصطناعي مكتبي ($6,950)', 'description': 'NVIDIA DGX Spark بذاكرة موحدة 128 GB. يحمل نماذج MoE كبيرة؛ يعمل 70B الكثيف بسرعة ~3 رمز/ثانية فقط بسبب عرض نطاق ~273 GB/s.' },
         ],
       },
@@ -2986,8 +2982,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Local LLM Hardware Guide', 'item': 'https://www.promptquorum.com/ar/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'تغطي شرائح العرض أدناه: مستويات GPU VRAM لـ 12/16/24 GB، أفضل النماذج لكل مستوى مع استخدام VRAM وأرقام سرعة تقريبية، الاستدلال على CPU فقط بذاكرة 16 GB، وعلامات سرعة llama.cpp لـ RTX 4070 Ti. نزّل ملف PDF كبطاقة مرجعية لدليل عتاد LLM المحلي 2026.',
     },
     pt: {
       designSkin: 'hub',
@@ -3570,7 +3564,7 @@ schema: {
           ],
           items: [
             '**Consumidor (RTX 5090)**: ~$2,000 MSRP (~$4,500–4,700 de rua), 32 GB de VRAM, monousuário, projetada para cargas de um único usuário; sob carga contínua 24/7 pode precisar de refrigeração adicional (consulte a especificação do fabricante).',
-            '**Servidor (RTX 6000 Ada)**: ~$7,000, 48 GB de VRAM, projetada para uso 24/7, melhor refrigeração, correção de erros. Sua sucessora, a RTX PRO 6000 Blackwell, tem 96 GB.',
+            '**Servidor, geração anterior (RTX 6000 Ada)**: ~$7,000, 48 GB de VRAM, projetada para uso 24/7, melhor refrigeração, correção de erros. Sua sucessora, a RTX PRO 6000 Blackwell, tem 96 GB.',
             '**Recomendação**: Comece com uma RTX 5090. Se for rodar modelos 70B 24/7 para múltiplos usuários, migre para A100 dupla ou RTX PRO 6000 Blackwell.',
           ],
         },
@@ -3965,7 +3959,7 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Intermediária (~$979)', 'description': 'RTX 5070 Ti com 16 GB de VRAM. Roda modelos 14-24B a ~110 tokens/sec. Desempenho sólido.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Alta (~$1,200–1,600)', 'description': 'RTX 5080 com 16 GB de VRAM. Roda modelos 14-24B a ~130 tokens/sec. Recomendada.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Topo (~$4,500–4,700 de rua)', 'description': 'RTX 5090 com 32 GB de VRAM. Roda 70B em Q4_K_M com offload parcial para a CPU. 290.0 tok/s com um modelo 7B Q4_0. A escassez de memória, que continua piorando, mantém os preços bem acima do MSRP de $1,999.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Servidor ($7,000+)', 'description': 'RTX 6000 Ada / A100 com 48-80 GB de VRAM. Multiusuário, operação 24/7. Nível empresarial.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Servidor ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100 com 80-96 GB de VRAM. Multiusuário, operação 24/7. Nível empresarial.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'IA de Desktop ($6,950)', 'description': 'NVIDIA DGX Spark com 128 GB de memória unificada. Comporta grandes modelos MoE; 70B denso roda a apenas ~3 tokens/sec devido à largura de banda de ~273 GB/s.' },
         ],
       },
@@ -3978,8 +3972,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Guia de Hardware para LLM Local', 'item': 'https://www.promptquorum.com/pt/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'O slide deck abaixo cobre: faixas de VRAM de GPU para 12/16/24 GB, melhores modelos por faixa com uso de VRAM e números aproximados de velocidade, inferência apenas por CPU em 16 GB de RAM, e flags de velocidade do llama.cpp para a RTX 4070 Ti. Baixe o PDF como cartão de referência do Guia de Hardware para LLM Local 2026.',
     },
     de: {
       designSkin: 'hub',
@@ -4229,7 +4221,7 @@ schema: {
           ],
           columns: ['GPU', 'Best For', 'Price', 'Speed', 'Tier'],
           callouts: [
-            { type: 'warning', text: 'Die Preisgestaltung ist volatil. Laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (Quelle aktualisiert 2026-10-15) liegt die RTX 5090 im Neuhandel bei rund $4.500–4.700 gegenüber einer UVP von $1.999 (gebraucht verkauft $5.900–6.350), die RTX 5080 bei $1.200–1.600 gegenüber einer UVP von $999, und gebraucht verkaufte RTX 4090 liegen bei $2.575–3.010; die RTX 5060 Ti 16 GB ist ab ~$840 gelistet ([GPU-Kaufberatung](/de/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). Das sind Listendaten, keine Angebote oder Zitate. Die Preise für RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada und A100 sind typische Listenwerte, die hier nicht neu erfasst wurden; prüfe vor dem Kauf stets die aktuellen Angebote. Die tok/s-Werte für RTX 4090 (186,2), RTX 5090 (290,0) und RTX 5070 Ti (176,9) sind von Entwicklern gemeldete Generierungsgeschwindigkeiten (7B Q4_0) aus dem [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). AMDs GDDR6-basierte RX 9070 XT ist eine bemerkenswerte Ausnahme: Sie ist dem Preisanstieg weitgehend entgangen. Die Zukunft der RTX 5070 Ti ist unklar: Kartenhersteller sollen Hardware Unboxed im Januar 2026 gesagt haben, dass NVIDIA sie einstellen will ([heise, 15. Januar 2026](https://heise.de/-11142989)); Verfügbarkeit prüfen, bevor ein Build darauf aufgebaut wird. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum. In den USA lagen die Verkaufspreise gebrauchter RTX 3090 bei $1.500–1.725 (Median $1.650; 225 abgeschlossene Verkäufe auf eBay US, 13.–23. November 2026, [InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Die Spanne für 4× RTX 3090/4090 in der Tabelle reicht deshalb von vier gebrauchten RTX 3090 zu je $1.500 bis zu vier gebrauchten RTX 4090 zu je $3.010, nur die GPUs. Alle InsiderLLM-Angaben sind US-Marktpreise.' },
+            { type: 'warning', text: 'Die Preisgestaltung ist volatil. Laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (Quelle aktualisiert 2026-10-15) liegt die RTX 5090 im Neuhandel bei rund $4.500–4.700 gegenüber einer UVP von $1.999 (gebraucht verkauft $5.900–6.350), die RTX 5080 bei $1.200–1.600 gegenüber einer UVP von $999, und gebraucht verkaufte RTX 4090 liegen bei $2.575–3.010; die RTX 5060 Ti 16 GB ist ab ~$840 gelistet ([GPU-Kaufberatung](/de/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). Das sind Listendaten, keine Angebote oder Zitate. Die Preise für RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada und A100 sind typische Listenwerte, die hier nicht neu erfasst wurden; prüfe vor dem Kauf stets die aktuellen Angebote. Die tok/s-Werte für RTX 4090 (186,2), RTX 5090 (290,0) und RTX 5070 Ti (176,9) sind von Entwicklern gemeldete Generierungsgeschwindigkeiten (7B Q4_0) aus dem [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). AMDs GDDR6-basierte RX 9070 XT ist eine bemerkenswerte Ausnahme: Sie ist dem Preisanstieg weitgehend entgangen. Die Zukunft der RTX 5070 Ti ist unklar: Kartenhersteller sollen Hardware Unboxed im Januar 2026 gesagt haben, dass NVIDIA sie einstellen will ([heise, 15. Januar 2026](https://heise.de/-11142989)); Verfügbarkeit prüfen, bevor ein Build darauf aufgebaut wird. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum. In den USA lagen die Verkaufspreise gebrauchter RTX 3090 bei $1.500–1.725 (Median $1.650; 225 abgeschlossene Verkäufe auf eBay US, 13.–23. November 2026, [InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Die Spanne für 4× RTX 3090/4090 in der Tabelle reicht deshalb von vier gebrauchten RTX 3090 zu je $1.500 bis zu vier gebrauchten RTX 4090 zu je $3.010, nur die GPUs. Alle InsiderLLM-Angaben sind US-Marktpreise. Preise in US-Dollar; die Preise in Deutschland können abweichen.' },
           ],
         },
         vramMath: {
@@ -4564,7 +4556,7 @@ schema: {
           ],
           items: [
             '**Consumer (RTX 5090)**: ~$2.000 UVP (~$4.500–4.700 Straße), 32 GB VRAM, Einzelnutzer, für Einzelnutzer ausgelegt; bei Dauerlast rund um die Uhr kann zusätzliche Kühlung nötig sein (Herstellerangaben prüfen).',
-            '**Server (RTX 6000 Ada)**: ~$7.000, 48 GB VRAM, ausgelegt für 24/7-Betrieb, bessere Kühlung, Fehlerkorrektur. Der Nachfolger RTX PRO 6000 Blackwell hat 96 GB.',
+            '**Server, vorherige Generation (RTX 6000 Ada)**: ~$7.000, 48 GB VRAM, ausgelegt für 24/7-Betrieb, bessere Kühlung, Fehlerkorrektur. Der Nachfolger RTX PRO 6000 Blackwell hat 96 GB.',
             '**Empfehlung**: Beginne mit einer RTX 5090. Wenn du 70B-Modelle 24/7 für mehrere Nutzer betreibst, rüstest du auf Dual A100 oder RTX PRO 6000 Blackwell auf.',
           ],
         },
@@ -4737,7 +4729,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'VRAM-Bedarf berechnen', 'text': 'Nutze die Formel: VRAM (GB) = (Modellgröße × Quantisierungsbits) ÷ 8. Beispiel: 70B-Modell bei 4 Bit = (70 × 4) ÷ 8 = 35 GB; Q4_K_M hat im Schnitt etwa 4,6 Bit pro Gewicht, plane also ~40 GB ein.' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'GPU-Stufe wählen', 'text': 'Stimme den VRAM-Bedarf auf die GPU ab: 8 GB (RTX 4060), 12 GB (RTX 5070), 16 GB (RTX 5080), 24 GB (RTX 4090 oder RTX 3090), 48 GB+ (Server-GPU oder zwei 24-GB-Karten).' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Speicher planen', 'text': 'Rechne 4-5 GB pro 7B-Modell. Für 10 oder mehr Modelle brauchst du eine 1-TB-SSD.' },
+          { '@type': 'HowToStep', 'position': 3, 'name': 'Speicher planen', 'text': 'Rechne 4-5 GB pro 7B-Modell. Für 10 oder mehr Modelle brauchst du eine 2-TB-SSD.' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'KV-Cache-Overhead einrechnen', 'text': 'Füge 25 % VRAM für 8K-Kontext hinzu, 100 % für 32K-Kontext. Ein 7B-Modell bei Q4_K_M (4,7 GB Gewichte) + 32K-Kontext (4 GB KV-Cache) = 8,7 GB insgesamt.' },
           { '@type': 'HowToStep', 'position': 5, 'name': 'Netzteil prüfen', 'text': 'Prüfe die empfohlene Netzteilleistung auf der Datenblatt-Seite des Herstellers und plane Reserve ein; High-End-Karten wie die RTX 4090 und RTX 5090 brauchen ein leistungsstarkes Netzteil.' },
         ],
@@ -4959,7 +4951,7 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Mittel (~$979)', 'description': 'RTX 5070 Ti mit 16 GB VRAM. Betreibt 14-24B-Modelle mit ~110 Token/sec. Solide Leistung.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Hoch (~$1.200–1.600)', 'description': 'RTX 5080 mit 16 GB VRAM. Betreibt 14-24B-Modelle mit ~130 Token/sec. Empfohlen.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$4.500–4.700 Straße)', 'description': 'RTX 5090 mit 32 GB VRAM. Betreibt 70B bei Q4_K_M mit teilweisem CPU-Offload. 290,0 tok/s bei einem 7B-Q4_0-Modell. Die sich verschärfende Speicherknappheit hält die Preise bei mehr als dem Doppelten der UVP von $1.999.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7.000+)', 'description': 'RTX 6000 Ada / A100 mit 48-80 GB VRAM. Multi-User, 24/7-Betrieb. Enterprise-Klasse.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7.000+)', 'description': 'RTX PRO 6000 Blackwell / A100 mit 80-96 GB VRAM. Multi-User, 24/7-Betrieb. Enterprise-Klasse.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Desktop-KI ($6.950)', 'description': 'NVIDIA DGX Spark mit 128 GB Unified Memory. Hält große MoE-Modelle; dichtes 70B läuft aufgrund der ~273 GB/s Bandbreite nur mit ~3 Token/sec.' },
         ],
       },
@@ -4972,8 +4964,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Lokale-LLM-Hardware-Leitfaden', 'item': 'https://www.promptquorum.com/de/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'Das Foliendeck unten behandelt: GPU-VRAM-Stufen für 12/16/24 GB, beste Modelle pro Stufe mit VRAM-Nutzung und ungefähren Geschwindigkeitswerten, CPU-only-Inferenz auf 16 GB RAM und llama.cpp-Geschwindigkeits-Flags für die RTX 4070 Ti. Lade das PDF als Referenzkarte zum Lokale-LLM-Hardware-Leitfaden 2026 herunter.',
     },
     fr: {
       designSkin: 'hub',
@@ -5221,7 +5211,7 @@ schema: {
           ],
           columns: ['GPU', 'Best For', 'Price', 'Speed', 'Tier'],
           callouts: [
-            { type: 'warning', text: 'Les prix des GPU sont volatils. Selon le [suivi de prix InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source mise à jour le 2026-10-15), la RTX 5090 neuve se situe autour de $4,500–4,700 contre un prix conseillé de $1,999 (vendue d\'occasion $5,900–6,350), la RTX 5080 entre $1,200 et $1,600 contre $999, et les RTX 4090 d\'occasion vendues entre $2,575 et $3,010 ; la RTX 5060 Ti 16 Go est annoncée à partir de ~$840 ([guide d\'achat GPU](/fr/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). Ce sont des données d\'annonces, pas des offres ni des citations. Les prix des RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada et A100 sont des valeurs d\'annonce typiques non re-suivies ici. Les valeurs tok/s des RTX 4090 (186.2), RTX 5090 (290.0) et RTX 5070 Ti (176.9) sont des vitesses de génération 7B Q4_0 rapportées par des développeurs ([tableau CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Exception notable : la AMD RX 9070 XT (GDDR6) a largement évité la flambée des prix. Vérifiez toujours les annonces actuelles avant d\'acheter. L\'avenir de la RTX 5070 Ti est incertain : des fabricants de cartes auraient indiqué à Hardware Unboxed en janvier 2026 que NVIDIA prévoit de l\'arrêter ([heise, 15 janvier 2026](https://heise.de/-11142989)) ; vérifiez le stock avant de bâtir une configuration autour d\'elle. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum. Aux États-Unis, les ventes conclues de RTX 3090 d\'occasion se situaient à $1,500–1,725 (médiane $1,650 ; 225 ventes conclues sur eBay US, 13–23 novembre 2026, [guide InsiderLLM des GPU d\'occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). La fourchette 4× RTX 3090/4090 du tableau va donc de quatre RTX 3090 d\'occasion à $1,500 pièce à quatre RTX 4090 d\'occasion à $3,010 pièce, GPU seuls. Tous les chiffres InsiderLLM sont des prix du marché américain.' },
+            { type: 'warning', text: 'Les prix des GPU sont volatils. Selon le [suivi de prix InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source mise à jour le 2026-10-15), la RTX 5090 neuve se situe autour de $4,500–4,700 contre un prix conseillé de $1,999 (vendue d\'occasion $5,900–6,350), la RTX 5080 entre $1,200 et $1,600 contre $999, et les RTX 4090 d\'occasion vendues entre $2,575 et $3,010 ; la RTX 5060 Ti 16 Go est annoncée à partir de ~$840 ([guide d\'achat GPU](/fr/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). Ce sont des données d\'annonces, pas des offres ni des citations. Les prix des RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada et A100 sont des valeurs d\'annonce typiques non re-suivies ici. Les valeurs tok/s des RTX 4090 (186.2), RTX 5090 (290.0) et RTX 5070 Ti (176.9) sont des vitesses de génération 7B Q4_0 rapportées par des développeurs ([tableau CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Exception notable : la AMD RX 9070 XT (GDDR6) a largement évité la flambée des prix. Vérifiez toujours les annonces actuelles avant d\'acheter. L\'avenir de la RTX 5070 Ti est incertain : des fabricants de cartes auraient indiqué à Hardware Unboxed en janvier 2026 que NVIDIA prévoit de l\'arrêter ([heise, 15 janvier 2026](https://heise.de/-11142989)) ; vérifiez le stock avant de bâtir une configuration autour d\'elle. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum. Aux États-Unis, les ventes conclues de RTX 3090 d\'occasion se situaient à $1,500–1,725 (médiane $1,650 ; 225 ventes conclues sur eBay US, 13–23 novembre 2026, [guide InsiderLLM des GPU d\'occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). La fourchette 4× RTX 3090/4090 du tableau va donc de quatre RTX 3090 d\'occasion à $1,500 pièce à quatre RTX 4090 d\'occasion à $3,010 pièce, GPU seuls. Tous les chiffres InsiderLLM sont des prix du marché américain. Prix en dollars US ; les prix en France peuvent varier.' },
           ],
         },
         vramMath: {
@@ -5557,7 +5547,7 @@ schema: {
           ],
           items: [
             '**Grand public (RTX 5090)** : ~$2,000 prix conseillé (~$4,500-4,700 en rue), 32 Go de VRAM, mono-utilisateur, conçue pour des charges mono-utilisateur ; sous charge soutenue 24/7, un refroidissement supplémentaire peut être nécessaire (voir la fiche technique du constructeur).',
-            '**Serveur (RTX 6000 Ada)** : ~$7,000, 48 Go de VRAM, conçu pour un usage 24h/24, meilleur refroidissement, correction d\'erreurs. Son successeur, la RTX PRO 6000 Blackwell, offre 96 Go.',
+            '**Serveur, génération précédente (RTX 6000 Ada)** : ~$7,000, 48 Go de VRAM, conçu pour un usage 24h/24, meilleur refroidissement, correction d\'erreurs. Son successeur, la RTX PRO 6000 Blackwell, offre 96 Go.',
             '**Recommandation** : commencez par une RTX 5090. Si vous faites tourner des modèles 70B 24h/24 pour plusieurs utilisateurs, passez à une double A100 ou à la RTX PRO 6000 Blackwell (96 Go).',
           ],
         },
@@ -5701,7 +5691,7 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Matériel pour LLM local : GPU, mini PC et Mac comparés',
+        'headline': 'Matériel pour LLM local : GPU et Mac comparés',
         'description': 'Besoins en VRAM et en système pour les LLM locaux de 8 Go aux modèles 70B, recommandations GPU et Mac selon le budget et prix de rue actuels de la série RTX 50.',
         'url': 'https://www.promptquorum.com/fr/local-llms/local-llm-hardware-guide',
         'datePublished': '2026-04-04',
@@ -5730,7 +5720,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'Calculer les besoins en VRAM', 'text': 'Utilisez la formule : VRAM (Go) = (taille du modèle x bits de quantification) / 8. Exemple : modèle 70B à 4 bits = (70 x 4) / 8 = 35 Go ; Q4_K_M fait en moyenne environ 4,6 bits par poids, prévoyez donc ~40 Go.' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'Choisir le palier de GPU', 'text': 'Adaptez le besoin en VRAM au GPU : 8 Go (RTX 4060), 12 Go (RTX 5070), 16 Go (RTX 5080), 24 Go (RTX 4090 ou RTX 3090), 48 Go+ (GPU serveur ou deux cartes de 24 Go).' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Planifier le stockage', 'text': 'Comptez 4-5 Go par modèle 7B. Pour 10 modèles ou plus, il faut un SSD de 1 To.' },
+          { '@type': 'HowToStep', 'position': 3, 'name': 'Planifier le stockage', 'text': 'Comptez 4-5 Go par modèle 7B. Pour 10 modèles ou plus, il faut un SSD de 2 To.' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'Tenir compte de la surcharge du cache KV', 'text': 'Ajoutez 25 % de VRAM pour un contexte de 8K, 100 % pour 32K. Un modèle 7B en Q4_K_M (4,7 Go de poids) + contexte 32K (4 Go de cache KV) = 8,7 Go au total.' },
           { '@type': 'HowToStep', 'position': 5, 'name': 'Vérifier l\'alimentation', 'text': 'Vérifiez la puissance d\'alimentation recommandée sur la fiche technique du fabricant de chaque carte et prévoyez de la marge ; les cartes haut de gamme comme la RTX 4090 et la RTX 5090 exigent une alimentation de forte puissance.' },
         ],
@@ -5952,7 +5942,7 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Milieu (~$979)', 'description': 'RTX 5070 Ti avec 16 Go de VRAM. Fait tourner les modèles 14-24B à ~110 tokens/sec. Performance solide.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Élevé (~$1,200–1,600)', 'description': 'RTX 5080 avec 16 Go de VRAM. Fait tourner les modèles 14-24B à ~130 tokens/sec. Recommandé.' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Sommet (~$4,500-4,700 rue)', 'description': 'RTX 5090 avec 32 Go de VRAM. Fait tourner le 70B en Q4_K_M avec un déport partiel sur le CPU. 290.0 tok/s sur un modèle 7B Q4_0. La pénurie de mémoire qui s\'aggrave maintient les prix bien au-dessus du prix conseillé de $1,999.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Serveur ($7,000+)', 'description': 'RTX 6000 Ada / A100 avec 48-80 Go de VRAM. Multi-utilisateur, fonctionnement 24h/24. De classe entreprise.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Serveur ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100 avec 80-96 Go de VRAM. Multi-utilisateur, fonctionnement 24h/24. De classe entreprise.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'IA de bureau ($6,950)', 'description': 'NVIDIA DGX Spark avec 128 Go de mémoire unifiée. Contient de grands modèles MoE ; le 70B dense ne tourne qu\'a ~3 tokens/sec en raison d\'une bande passante de ~273 Go/s.' },
         ],
       },
@@ -5965,8 +5955,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Guide du matériel LLM local', 'item': 'https://www.promptquorum.com/fr/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'Le diaporama ci-dessous couvre : les paliers de VRAM GPU pour 12/16/24 Go, les meilleurs modèles par palier avec utilisation de VRAM et chiffres de vitesse approximatifs, l\'inférence CPU seul sur 16 Go de RAM, et les drapeaux de vitesse llama.cpp pour RTX 4070 Ti. Téléchargez le PDF comme fiche de référence du guide du matériel LLM local 2026.',
     },
     ja: {
       designSkin: 'hub',
@@ -6216,7 +6204,7 @@ schema: {
           ],
           columns: ['GPU', 'Best For', 'Price', 'Speed', 'Tier'],
           callouts: [
-            { type: 'warning', text: '現在の価格は変動が激しい状況です。[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（情報源の更新日2026-10-15）によると、RTX 5090の新品販売価格は約$4,500〜4,700でMSRPは$1,999（中古の成約済み$5,900〜6,350）、RTX 5080は$1,200〜1,600でMSRPは$999、中古の成約済みRTX 4090は$2,575〜3,010です。RTX 5060 Ti 16 GBは~$840から掲載されています（[GPU購入ガイド](/ja/local-llms/best-gpu-buying-guide-local-llm-2026)、2026-12-11）。これらは出品データであり、見積りや引用ではありません。RTX 5070、RTX 5070 Ti、RX 9070 XT、RTX 6000 Ada、A100の価格は、ここで再追跡していない典型的な出品価格です。購入前に必ず現在の出品を確認してください。RTX 4090（186.2）、RTX 5090（290.0）、RTX 5070 Ti（176.9）のtok/s値は、[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)の開発者報告による7B Q4_0生成速度です。AMDのGDDR6ベースのRX 9070 XTは注目すべき例外で、価格急騰をほぼ回避しています。 RTX 5070 Tiの先行きは不透明です。カードメーカーが2026年1月にHardware Unboxedへ、NVIDIAが同製品を終了する予定だと伝えたと報じられています（[heise、2026年1月15日](https://heise.de/-11142989)）。この製品を軸に構成を組む前に、在庫を確認してください。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。 米国では、中古RTX 3090の成約価格は$1,500〜1,725でした（中央値$1,650、eBay米国の成約225件、2026年11月13〜23日、[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。そのため表の4× RTX 3090/4090の価格帯は、中古RTX 3090を1枚$1,500で4枚そろえる場合から、中古RTX 4090を1枚$3,010で4枚そろえる場合までで、GPUのみの金額です。InsiderLLMの数値はすべて米国市場の価格です。' },
+            { type: 'warning', text: '現在の価格は変動が激しい状況です。[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（情報源の更新日2026-10-15）によると、RTX 5090の新品販売価格は約$4,500〜4,700でMSRPは$1,999（中古の成約済み$5,900〜6,350）、RTX 5080は$1,200〜1,600でMSRPは$999、中古の成約済みRTX 4090は$2,575〜3,010です。RTX 5060 Ti 16 GBは~$840から掲載されています（[GPU購入ガイド](/ja/local-llms/best-gpu-buying-guide-local-llm-2026)、2026-12-11）。これらは出品データであり、見積りや引用ではありません。RTX 5070、RTX 5070 Ti、RX 9070 XT、RTX 6000 Ada、A100の価格は、ここで再追跡していない典型的な出品価格です。購入前に必ず現在の出品を確認してください。RTX 4090（186.2）、RTX 5090（290.0）、RTX 5070 Ti（176.9）のtok/s値は、[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)の開発者報告による7B Q4_0生成速度です。AMDのGDDR6ベースのRX 9070 XTは注目すべき例外で、価格急騰をほぼ回避しています。 RTX 5070 Tiの先行きは不透明です。カードメーカーが2026年1月にHardware Unboxedへ、NVIDIAが同製品を終了する予定だと伝えたと報じられています（[heise、2026年1月15日](https://heise.de/-11142989)）。この製品を軸に構成を組む前に、在庫を確認してください。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。 米国では、中古RTX 3090の成約価格は$1,500〜1,725でした（中央値$1,650、eBay米国の成約225件、2026年11月13〜23日、[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。そのため表の4× RTX 3090/4090の価格帯は、中古RTX 3090を1枚$1,500で4枚そろえる場合から、中古RTX 4090を1枚$3,010で4枚そろえる場合までで、GPUのみの金額です。InsiderLLMの数値はすべて米国市場の価格です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。' },
           ],
         },
         vramMath: {
@@ -6551,7 +6539,7 @@ schema: {
           ],
           items: [
             '**コンシューマー（RTX 5090）**：MSRP約$2,000（時点の実勢約$4,500〜4,700）、32 GB VRAM、シングルユーザー向けの設計で、24時間365日の持続負荷では追加の冷却が必要になる場合があります（メーカーの仕様を確認してください）。',
-            '**サーバー（RTX 6000 Ada）**：約$7,000、48 GB VRAM、24時間365日の使用向けに設計、より良い冷却、エラー訂正。後継のRTX PRO 6000 Blackwellは96 GBです。',
+            '**サーバー、前世代（RTX 6000 Ada）**：約$7,000、48 GB VRAM、24時間365日の使用向けに設計、より良い冷却、エラー訂正。後継のRTX PRO 6000 Blackwellは96 GBです。',
             '**推奨**：RTX 5090から始めましょう。複数ユーザー向けに70Bモデルを24時間365日実行する場合は、デュアルA100またはRTX PRO 6000 Blackwellにアップグレードしてください。',
           ],
         },
@@ -6947,7 +6935,7 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Mid (~$979)', 'description': 'RTX 5070 Ti、16 GB VRAM。14〜24Bモデルを約110トークン/秒で実行。堅実な性能。' },
           { '@type': 'ListItem', 'position': 4, 'name': 'High (~$1,200–1,600)', 'description': 'RTX 5080、16 GB VRAM。14〜24Bモデルを約130トークン/秒で実行。推奨。' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$4,500–4,700 street)', 'description': 'RTX 5090、32 GB VRAM。一部CPUオフロードで70BをQ4_K_Mで実行。7B Q4_0モデルで290.0 tok/s。悪化するメモリ不足により価格は$1,999のMSRPを大きく上回る水準のままです。' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7,000+)', 'description': 'RTX 6000 Ada / A100、48〜80 GB VRAM。マルチユーザー、24時間365日運用。エンタープライズグレード。' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100、80〜96 GB VRAM。マルチユーザー、24時間365日運用。エンタープライズグレード。' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Desktop AI ($6,950)', 'description': 'NVIDIA DGX Spark、128 GBユニファイドメモリ。大規模MoEモデルを保持。密結合の70Bは約273 GB/sの帯域幅のため約3トークン/秒でのみ動作。' },
         ],
       },
@@ -6960,8 +6948,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'ローカルLLMハードウェアガイド', 'item': 'https://www.promptquorum.com/ja/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: '以下のスライドデッキは次をカバーします：12/16/24 GB向けのGPU VRAMティア、VRAM使用量とおおよその速度の数値付きの各ティアのベストモデル、16 GB RAMでのCPUのみの推論、そしてRTX 4070 Ti向けのllama.cpp速度フラグ。PDFを2026年ローカルLLMハードウェアガイドのリファレンスカードとしてダウンロードしてください。',
     },
     zh: {
       designSkin: 'hub',
@@ -7544,7 +7530,7 @@ schema: {
           ],
           items: [
             '**消费级（RTX 5090）**：~$2,000 MSRP（街价 ~$4,500–4,700），32 GB 显存，为单用户负载设计；在 24/7 持续负载下可能需要额外散热（请查阅厂商规格）。',
-            '**服务器级（RTX 6000 Ada）**：~$7,000，48 GB 显存，专为 24/7 使用设计，更好的散热，纠错。其继任型号RTX PRO 6000 Blackwell配备96 GB。',
+            '**服务器级，上一代（RTX 6000 Ada）**：~$7,000，48 GB 显存，专为 24/7 使用设计，更好的散热，纠错。其继任型号RTX PRO 6000 Blackwell配备96 GB。',
             '**推荐**：从 RTX 5090 起步。如果为多用户 24/7 运行 70B 模型，升级到双 A100 或 RTX PRO 6000 Blackwell。',
           ],
         },
@@ -7939,7 +7925,7 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': '中端 (~$979)', 'description': 'RTX 5070 Ti，16 GB 显存。以 ~110 tokens/sec 运行 14-24B 模型。稳健性能。' },
           { '@type': 'ListItem', 'position': 4, 'name': '高端 (~$1,200–1,600)', 'description': 'RTX 5080，16 GB 显存。以 ~130 tokens/sec 运行 14-24B 模型。推荐。' },
           { '@type': 'ListItem', 'position': 5, 'name': '顶级 (街价 ~$4,500–4,700)', 'description': 'RTX 5090，32 GB 显存。以部分 CPU 卸载运行 Q4_K_M 下的 70B。7B Q4_0 模型下 290.0 tok/s。持续恶化的内存短缺使价格远高于 $1,999 MSRP。' },
-          { '@type': 'ListItem', 'position': 6, 'name': '服务器 ($7,000+)', 'description': 'RTX 6000 Ada / A100，48-80 GB 显存。多用户，24/7 运行。企业级。' },
+          { '@type': 'ListItem', 'position': 6, 'name': '服务器 ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100，80-96 GB 显存。多用户，24/7 运行。企业级。' },
           { '@type': 'ListItem', 'position': 7, 'name': '桌面AI ($6,950)', 'description': 'NVIDIA DGX Spark，128 GB 统一内存。容纳大型 MoE 模型；由于 ~273 GB/s 带宽，稠密 70B 仅以 ~3 tokens/sec 运行。' },
         ],
       },
@@ -7952,8 +7938,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': '本地LLM硬件指南', 'item': 'https://www.promptquorum.com/zh/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: '下面的幻灯片涵盖：12/16/24 GB 的 GPU 显存档位、每档位最佳模型及其显存使用和大致速度数据、16 GB 内存上的纯CPU推理，以及 RTX 4070 Ti 的 llama.cpp 速度标志。下载 PDF 作为 2026 年本地LLM硬件指南参考卡。',
     },
   ko: {
     designSkin: 'hub',
@@ -8202,7 +8186,7 @@ schema: {
           ],
           columns: ['GPU', '최적 용도', '가격', '속도', '티어'],
           callouts: [
-            { type: 'warning', text: 'GPU 가격은 변동이 큽니다. [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(출처 갱신일 2026-10-15)에 따르면 RTX 5090 신품 소매가는 약 $4,500~4,700(MSRP $1,999, 중고 체결 $5,900~6,350), RTX 5080은 $1,200~1,600(MSRP $999), 중고 체결 RTX 4090은 $2,575~3,010입니다. RTX 5060 Ti 16GB는 ~$840부터 등록되어 있습니다([GPU 구매 가이드](/ko/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). 이는 매물 데이터이며 견적이나 인용이 아닙니다. RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada, A100의 가격은 여기서 다시 추적하지 않은 일반적인 매물 수치이므로 구매 전에 항상 현재 매물을 확인하십시오. RTX 4090(186.2), RTX 5090(290.0), RTX 5070 Ti(176.9)의 tok/s 수치는 [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)에 개발자가 보고한 7B Q4_0 생성 속도입니다. GDDR6 기반 AMD RX 9070 XT는 가격 급등을 대체로 피한 주목할 만한 예외입니다. RTX 5070 Ti의 앞날은 불투명합니다. 카드 제조사들이 2026년 1월 Hardware Unboxed에 NVIDIA가 이 제품을 단종할 계획이라고 전했다고 보도되었습니다([heise, 2026년 1월 15일](https://heise.de/-11142989)). 이 카드를 중심으로 구성하기 전에 재고를 확인하십시오. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다. 미국에서 중고 RTX 3090의 체결가는 $1,500~1,725였습니다(중앙값 $1,650, eBay 미국 체결 225건, 2026년 11월 13~23일, [InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). 따라서 표의 4× RTX 3090/4090 가격 범위는 중고 RTX 3090 4장(장당 $1,500)부터 중고 RTX 4090 4장(장당 $3,010)까지이며, GPU 가격만 포함합니다. InsiderLLM의 모든 수치는 미국 시장 가격입니다.' },
+            { type: 'warning', text: 'GPU 가격은 변동이 큽니다. [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(출처 갱신일 2026-10-15)에 따르면 RTX 5090 신품 소매가는 약 $4,500~4,700(MSRP $1,999, 중고 체결 $5,900~6,350), RTX 5080은 $1,200~1,600(MSRP $999), 중고 체결 RTX 4090은 $2,575~3,010입니다. RTX 5060 Ti 16GB는 ~$840부터 등록되어 있습니다([GPU 구매 가이드](/ko/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). 이는 매물 데이터이며 견적이나 인용이 아닙니다. RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada, A100의 가격은 여기서 다시 추적하지 않은 일반적인 매물 수치이므로 구매 전에 항상 현재 매물을 확인하십시오. RTX 4090(186.2), RTX 5090(290.0), RTX 5070 Ti(176.9)의 tok/s 수치는 [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)에 개발자가 보고한 7B Q4_0 생성 속도입니다. GDDR6 기반 AMD RX 9070 XT는 가격 급등을 대체로 피한 주목할 만한 예외입니다. RTX 5070 Ti의 앞날은 불투명합니다. 카드 제조사들이 2026년 1월 Hardware Unboxed에 NVIDIA가 이 제품을 단종할 계획이라고 전했다고 보도되었습니다([heise, 2026년 1월 15일](https://heise.de/-11142989)). 이 카드를 중심으로 구성하기 전에 재고를 확인하십시오. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다. 미국에서 중고 RTX 3090의 체결가는 $1,500~1,725였습니다(중앙값 $1,650, eBay 미국 체결 225건, 2026년 11월 13~23일, [InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). 따라서 표의 4× RTX 3090/4090 가격 범위는 중고 RTX 3090 4장(장당 $1,500)부터 중고 RTX 4090 4장(장당 $3,010)까지이며, GPU 가격만 포함합니다. InsiderLLM의 모든 수치는 미국 시장 가격입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.' },
           ],
         },
         vramMath: {
@@ -8265,7 +8249,7 @@ schema: {
             { '티어': '중급(~$979)', 'GPU': 'RTX 5070 Ti', 'VRAM': '16GB', '최적 용도': '14~24B 모델', '속도': '~110 tok/s' },
             { '티어': '고급(~$1,200–1,600)', 'GPU': 'RTX 5080', 'VRAM': '16GB', '최적 용도': '14~24B 모델', '속도': '~130 tok/s' },
             { '티어': '최상급(~$4,500~4,700 실거래가)', 'GPU': 'RTX 5090', 'VRAM': '32GB', '최적 용도': '70B (Q4, 부분 오프로드)', '속도': '290.0 tok/s (7B Q4_0)' },
-            { '티어': '서버($7,000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '48~80GB', '최적 용도': '다중 사용자, 70B+', '속도': '프로덕션' },
+            { '티어': '서버($7,000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '80~96GB', '최적 용도': '다중 사용자, 70B+', '속도': '프로덕션' },
             { '티어': '데스크톱 AI($6,950)', 'GPU': 'NVIDIA DGX Spark', 'VRAM': '128GB', '최적 용도': '대형 MoE 모델 (GLM-5.3 제외)', '속도': '~3 tok/s (밀집 70B)' },
           ],
           callouts: [
@@ -8535,7 +8519,7 @@ schema: {
           ],
           items: [
             '**소비자용(RTX 5090)**: MSRP ~$2,000(실거래가 ~$4,500~4,700), 32GB VRAM, 단일 사용자 워크로드용으로 설계되었으며, 24시간 지속 부하에서는 추가 냉각이 필요할 수 있습니다(제조사 사양을 확인하십시오).',
-            '**서버급(RTX 6000 Ada)**: ~$7,000, 48GB VRAM, 24/7 사용 설계, 더 나은 냉각, 오류 정정. 후속 모델인 RTX PRO 6000 Blackwell은 96GB입니다.',
+            '**서버급, 이전 세대(RTX 6000 Ada)**: ~$7,000, 48GB VRAM, 24/7 사용 설계, 더 나은 냉각, 오류 정정. 후속 모델인 RTX PRO 6000 Blackwell은 96GB입니다.',
             '**권장 사항**: RTX 5090으로 시작하십시오. 다중 사용자를 위해 24/7로 70B 모델을 실행한다면 듀얼 A100 또는 RTX PRO 6000 Blackwell로 업그레이드하십시오.',
           ],
         },
@@ -8777,7 +8761,7 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': '중급(~$979)', 'description': '16GB VRAM의 RTX 5070 Ti. 14~24B 모델을 ~110 tok/sec로 실행. 안정적인 성능.' },
           { '@type': 'ListItem', 'position': 4, 'name': '고급(~$1,200–1,600)', 'description': '16GB VRAM의 RTX 5080. 14~24B 모델을 ~130 tok/sec로 실행. 추천.' },
           { '@type': 'ListItem', 'position': 5, 'name': '최상급(~$4,500~4,700 실거래가)', 'description': '32GB VRAM의 RTX 5090. 일부 CPU 오프로드로 Q4_K_M에서 70B를 실행. 7B Q4_0 모델에서 290.0 tok/s. 공급 부족 심화로 가격이 MSRP $1,999를 크게 웃도는 수준으로 유지되고 있습니다.' },
-          { '@type': 'ListItem', 'position': 6, 'name': '서버($7,000+)', 'description': '48~80GB VRAM의 RTX 6000 Ada / A100. 다중 사용자, 24/7 운영. 엔터프라이즈급.' },
+          { '@type': 'ListItem', 'position': 6, 'name': '서버($7,000+)', 'description': '80~96GB VRAM의 RTX PRO 6000 Blackwell / A100. 다중 사용자, 24/7 운영. 엔터프라이즈급.' },
           { '@type': 'ListItem', 'position': 7, 'name': '데스크톱 AI($6,950)', 'description': '128GB 통합 메모리의 NVIDIA DGX Spark. 대형 MoE 모델을 수용하지만, 밀집형 70B는 ~273GB/s 대역폭 제약으로 인해 ~3 tok/sec에 그칩니다.' },
         ],
       },
@@ -9021,7 +9005,5 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': '로컬 LLM 하드웨어 가이드', 'item': 'https://www.promptquorum.com/ko/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: '아래 슬라이드 자료는 12/16/24GB GPU VRAM 티어, 티어별 최적 모델과 VRAM 사용량 및 대략적인 속도 수치, 16GB RAM에서의 CPU 전용 추론, RTX 4070 Ti용 llama.cpp 속도 플래그를 다룹니다. PDF는 로컬 LLM 하드웨어 가이드 2026 참고 카드로 다운로드하십시오.',
     },
   };

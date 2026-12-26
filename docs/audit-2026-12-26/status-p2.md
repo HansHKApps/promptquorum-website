@@ -115,3 +115,6 @@ F0169 FIXED
 F0170 FIXED
 F0171 FIXED
 Section F (hardware guide): Devstral updated (F0142); Gemma 3 4B no longer called current-generation (kept: Gemma 4 small downloads are 4.6-9.5 GB, no like-for-like for the 8 GB tier); DeepSeek-R1 distills kept (data/model-registry.json: distills not covered by the R1 supersession).
+
+
+Round 2 (FINAL, after check-p2.md): items 0-14 fixed in all affected locales. Extra: removed the three stale slide decks (embed fields + static HTML for coding, low-end PC, hardware guide); pt coding regional line corrected. F0105 and F0108 stay SKIPPED. dateModified not moved.

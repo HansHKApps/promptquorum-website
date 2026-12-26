@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comparison-table': {
         id: 'comparison-table',
         title: 'Tabla comparativa Apple Silicon M5',
-        content: 'Las configuraciones siguientes usan los precios de Apple del anuncio del 25 de agosto de 2026. Mac mini, Mac Studio y MacBook Pro se envían desde el 22 de septiembre de 2026, y la configuración de 512 GB del Mac Studio M5 Ultra se puede pedir desde el 28 de octubre de 2026 (desde 22.299 $). **Precios:** precios en USD del Apple Store. Hasta ahora solo el M5 Ultra cuenta con mediciones independientes de tokens/s: consulta la sección de rendimiento para ver qué está medido y qué estimado. Los precios del MacBook Pro 16" M5 Max son de EE. UU. a 30 de octubre de 2026, según [Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max).',
+        content: 'Las configuraciones siguientes usan los precios de Apple del anuncio del 25 de agosto de 2026. Mac mini, Mac Studio y MacBook Pro se envían desde el 22 de septiembre de 2026, y la configuración de 512 GB del Mac Studio M5 Ultra se puede pedir desde el 28 de octubre de 2026 (desde 22.299 $). **Precios:** precios en USD del Apple Store. Hasta ahora solo el M5 Ultra cuenta con mediciones independientes de tokens/s: consulta la sección de rendimiento para ver qué está medido y qué estimado. Los precios del MacBook Pro 16" M5 Max son de EE. UU. a 30 de octubre de 2026, según [Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max). Los precios en tu país pueden variar según impuestos locales.',
         tableFormat: true,
         columns: ['Configuración', 'Chip', 'Núcleos GPU', 'Memoria', 'Ancho de banda', 'Precio', 'Ideal para'],
         rows: [
@@ -1515,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comparison-table': {
         id: 'comparison-table',
         title: 'Tabela comparativa Apple Silicon M5',
-        content: 'As configurações abaixo usam os preços da Apple do anúncio de 25 de agosto de 2026. Mac mini, Mac Studio e MacBook Pro são enviados desde 22 de setembro de 2026, e a configuração de 512 GB do Mac Studio M5 Ultra pode ser encomendada desde 28 de outubro de 2026 (a partir de US$22.299). **Preços:** preços em USD da Apple Store. Até agora só o M5 Ultra tem medições independentes de tokens/s: veja a seção de desempenho para o que é medido e o que é estimado. Os preços do MacBook Pro 16" M5 Max são dos EUA em 30 de outubro de 2026, segundo o [Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max).',
+        content: 'As configurações abaixo usam os preços da Apple do anúncio de 25 de agosto de 2026. Mac mini, Mac Studio e MacBook Pro são enviados desde 22 de setembro de 2026, e a configuração de 512 GB do Mac Studio M5 Ultra pode ser encomendada desde 28 de outubro de 2026 (a partir de US$22.299). **Preços:** preços em USD da Apple Store. Até agora só o M5 Ultra tem medições independentes de tokens/s: veja a seção de desempenho para o que é medido e o que é estimado. Os preços do MacBook Pro 16" M5 Max são dos EUA em 30 de outubro de 2026, segundo o [Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max). Os preços no Brasil podem variar bastante devido a impostos de importação.',
         tableFormat: true,
         columns: ['Configuração', 'Chip', 'Núcleos GPU', 'Memória', 'Largura de banda', 'Preço', 'Ideal para'],
         rows: [
@@ -1956,7 +1956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comparison-table': {
         id: 'comparison-table',
         title: 'Apple Silicon M5 im Vergleich',
-        content: 'Die folgenden Konfigurationen verwenden die Apple-Preise der Ankündigung vom 25. August 2026. Mac mini, Mac Studio und MacBook Pro werden seit dem 22. September 2026 ausgeliefert, und die Mac-Studio-M5-Ultra-Konfiguration mit 512 GB ist seit dem 28. Oktober 2026 bestellbar (ab 22.299 $). **Preise:** USD-Preise aus dem Apple Store. Bislang gibt es nur für den M5 Ultra unabhängige Tokens/s-Messungen — was gemessen und was geschätzt ist, steht im Abschnitt zur Leistung. Die Preise des MacBook Pro 16" M5 Max sind US-Preise, Stand 30. Oktober 2026, laut [Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max).',
+        content: 'Die folgenden Konfigurationen verwenden die Apple-Preise der Ankündigung vom 25. August 2026. Mac mini, Mac Studio und MacBook Pro werden seit dem 22. September 2026 ausgeliefert, und die Mac-Studio-M5-Ultra-Konfiguration mit 512 GB ist seit dem 28. Oktober 2026 bestellbar (ab 22.299 $). **Preise:** USD-Preise aus dem Apple Store. Bislang gibt es nur für den M5 Ultra unabhängige Tokens/s-Messungen — was gemessen und was geschätzt ist, steht im Abschnitt zur Leistung. Die Preise des MacBook Pro 16" M5 Max sind US-Preise, Stand 30. Oktober 2026, laut [Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max). Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         tableFormat: true,
         columns: ['Konfiguration', 'Chip', 'GPU-Kerne', 'Speicher', 'Bandbreite', 'Preis', 'Ideal für'],
         rows: [
@@ -2384,7 +2384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comparison-table': {
         id: 'comparison-table',
         title: 'Tableau comparatif Apple Silicon M5',
-        content: 'Les configurations ci-dessous reprennent les prix Apple de l\'annonce du 25 août 2026. Mac mini, Mac Studio et MacBook Pro sont livrés depuis le 22 septembre 2026, et la configuration Mac Studio M5 Ultra de 512 Go est commandable depuis le 28 octobre 2026 (à partir de 22 299 $). **Prix :** prix USD de l\'Apple Store. Seul le M5 Ultra dispose pour l\'instant de mesures indépendantes de tokens/s : voir la section Performances pour ce qui est mesuré et ce qui est estimé. Les prix du MacBook Pro 16" M5 Max sont les prix américains au 30 octobre 2026, selon [Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max).',
+        content: 'Les configurations ci-dessous reprennent les prix Apple de l\'annonce du 25 août 2026. Mac mini, Mac Studio et MacBook Pro sont livrés depuis le 22 septembre 2026, et la configuration Mac Studio M5 Ultra de 512 Go est commandable depuis le 28 octobre 2026 (à partir de 22 299 $). **Prix :** prix USD de l\'Apple Store. Seul le M5 Ultra dispose pour l\'instant de mesures indépendantes de tokens/s : voir la section Performances pour ce qui est mesuré et ce qui est estimé. Les prix du MacBook Pro 16" M5 Max sont les prix américains au 30 octobre 2026, selon [Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max). Prix en dollars US ; les prix en France peuvent varier.',
         tableFormat: true,
         columns: ['Configuration', 'Puce', 'Cœurs GPU', 'Mémoire', 'Bande passante', 'Prix', 'Idéal pour'],
         rows: [
@@ -2868,7 +2868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comparison-table': {
         id: 'comparison-table',
         title: 'Apple Silicon M5 比較表',
-        content: '以下の構成は2026年8月25日の発表時のAppleの販売価格です。Mac mini・Mac Studio・MacBook Proは2026年9月22日から出荷中です（Mac Studio M5 Ultra 512GBは2026年10月28日から注文可能、22,299ドルから）。**価格：**Apple Storeの米ドル価格。現時点で独立したトークン/秒の実測があるのはM5 Ultraのみです。実測と推定の区別は性能セクションをご覧ください。MacBook Pro 16インチ M5 Maxの価格は2026年10月30日時点の米国価格です（[Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max)）。',
+        content: '以下の構成は2026年8月25日の発表時のAppleの販売価格です。Mac mini・Mac Studio・MacBook Proは2026年9月22日から出荷中です（Mac Studio M5 Ultra 512GBは2026年10月28日から注文可能、22,299ドルから）。**価格：**Apple Storeの米ドル価格。現時点で独立したトークン/秒の実測があるのはM5 Ultraのみです。実測と推定の区別は性能セクションをご覧ください。MacBook Pro 16インチ M5 Maxの価格は2026年10月30日時点の米国価格です（[Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max)）。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
         tableFormat: true,
         columns: ['構成', 'チップ', 'GPUコア', 'メモリ', '帯域幅', '価格', '向いている用途'],
         rows: [
@@ -3724,7 +3724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comparison-table': {
         id: 'comparison-table',
         title: 'Apple Silicon M5 비교표',
-        content: '아래 구성은 2026년 8월 25일 발표 당시 Apple 판매 가격 기준입니다. Mac mini, Mac Studio, MacBook Pro는 2026년 9월 22일부터 출하 중이며, Mac Studio M5 Ultra 512GB 구성은 2026년 10월 28일부터 주문할 수 있습니다($22,299부터). **가격:** Apple Store 미국 달러 가격. 현재 독립적인 초당 토큰 측정값이 있는 칩은 M5 Ultra뿐이며, 측정과 추정의 구분은 성능 섹션을 참고하세요. MacBook Pro 16인치 M5 Max 가격은 2026년 10월 30일 기준 미국 가격입니다([Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max)).',
+        content: '아래 구성은 2026년 8월 25일 발표 당시 Apple 판매 가격 기준입니다. Mac mini, Mac Studio, MacBook Pro는 2026년 9월 22일부터 출하 중이며, Mac Studio M5 Ultra 512GB 구성은 2026년 10월 28일부터 주문할 수 있습니다($22,299부터). **가격:** Apple Store 미국 달러 가격. 현재 독립적인 초당 토큰 측정값이 있는 칩은 M5 Ultra뿐이며, 측정과 추정의 구분은 성능 섹션을 참고하세요. MacBook Pro 16인치 M5 Max 가격은 2026년 10월 30일 기준 미국 가격입니다([Daring Fireball](https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max)). 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
         tableFormat: true,
         columns: ['구성', '칩', 'GPU 코어', '메모리', '대역폭', '가격', '추천 용도'],
         rows: [

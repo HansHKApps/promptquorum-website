@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Posten': 'Modelldateien', 'Kosten (USD)': 'Kein Preis genannt; eigene Lizenzen gelten' },
           { 'Posten': 'Das Projekt unterstützen', 'Kosten (USD)': 'Optional, über [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: "Aus der README gelesen am 24. Dezember 2026. Die eigentlichen Kosten sind Speicherplatz und Zeit für den Modell-Download; die Größe hängt vom Modell ab, von etwa 10 GB bis über 100 GB.",
+        note: "Aus der README gelesen am 24. Dezember 2026. Die eigentlichen Kosten sind Speicherplatz und Zeit für den Modell-Download; die Größe hängt vom Modell ab, von etwa 10 GB bis über 100 GB. Preise in US-Dollar; die Preise in Deutschland können abweichen.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -848,7 +848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Elemento': 'Archivos de modelo', 'Coste (USD)': 'Sin precio indicado; rigen sus licencias' },
           { 'Elemento': 'Apoyar el proyecto', 'Coste (USD)': 'Opcional, vía [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: "Leído en el README el 24 de diciembre de 2026. El coste real es el espacio en disco y el tiempo de descarga del modelo; su tamaño depende del modelo, de unos 10 GB a más de 100 GB.",
+        note: "Leído en el README el 24 de diciembre de 2026. El coste real es el espacio en disco y el tiempo de descarga del modelo; su tamaño depende del modelo, de unos 10 GB a más de 100 GB. Los precios en tu país pueden variar según impuestos locales.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1174,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'Fichiers de modèle', 'Coût (USD)': 'Aucun prix indiqué ; licences propres' },
           { 'Élément': 'Soutenir le projet', 'Coût (USD)': 'Facultatif, via [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: "Lu dans le README le 24 décembre 2026. Le vrai coût est l’espace disque et le temps de téléchargement du modèle ; sa taille dépend du modèle, d’environ 10 Go à plus de 100 Go.",
+        note: "Lu dans le README le 24 décembre 2026. Le vrai coût est l’espace disque et le temps de téléchargement du modèle ; sa taille dépend du modèle, d’environ 10 Go à plus de 100 Go. Prix en dollars US ; les prix en France peuvent varier.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1500,7 +1500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'モデルファイル', '費用（USD）': '価格の記載なし。個別のライセンスが適用' },
           { '項目': 'プロジェクトを支援する', '費用（USD）': '任意。[Buy Me a Coffee](https://buymeacoffee.com/strataengine)から' },
         ],
-        note: "2026年12月24日にREADMEで確認しました。実際の負担はモデルのダウンロードに必要な容量と時間で、サイズはモデルにより約10GBから100GB超です。",
+        note: "2026年12月24日にREADMEで確認しました。実際の負担はモデルのダウンロードに必要な容量と時間で、サイズはモデルにより約10GBから100GB超です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1826,7 +1826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Arquivos de modelo', 'Custo (USD)': 'Sem preço listado; valem licenças próprias' },
           { 'Item': 'Apoiar o projeto', 'Custo (USD)': 'Opcional, via [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: "Lido no README em 24 de dezembro de 2026. O custo real é o espaço em disco e o tempo de download do modelo; o tamanho depende do modelo, de cerca de 10 GB a mais de 100 GB.",
+        note: "Lido no README em 24 de dezembro de 2026. O custo real é o espaço em disco e o tempo de download do modelo; o tamanho depende do modelo, de cerca de 10 GB a mais de 100 GB. Os preços no Brasil podem variar bastante devido a impostos de importação.",
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2804,7 +2804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '모델 파일', '비용(USD)': '표기된 가격 없음, 자체 라이선스 적용' },
           { '항목': '프로젝트 후원', '비용(USD)': '선택 사항, [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: "2026년 12월 24일 README에서 확인했습니다. 실제 비용은 모델 다운로드에 드는 디스크 공간과 시간이며, 크기는 모델에 따라 약 10GB에서 100GB 이상입니다.",
+        note: "2026년 12월 24일 README에서 확인했습니다. 실제 비용은 모델 다운로드에 드는 디스크 공간과 시간이며, 크기는 모델에 따라 약 10GB에서 100GB 이상입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.",
       },
       gettingStarted: {
         id: 'getting-started',

@@ -14,7 +14,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Easiest Desktop Apps',
-    heroImage: '/images/best-local-ai-app-low-end-pc-overview-hero-en.webp',
     title: 'Best Local AI Apps for Low-End PCs in 2026 (8GB RAM, No GPU)',
     seoTitle: 'Best Local AI for Low-End PCs: 8GB RAM, CPU-Only (2026)',
     metaDescription:
@@ -74,8 +73,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Related Reading', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/best-local-ai-app-low-end-pc-static.html',
-    gammaDescription: 'The slide deck below covers: Ollama, Jan, llama.cpp, and GPT4All compared on 8 GB RAM with no GPU (community-reported 4–18 tok/sec ranges); the settings that improve speed and save memory (context 1024, KV cache q8_0); best model per app (Phi-4 Mini Q4_K_M, SmolLM 2 1.7B, Gemma 4 E2B); and five common mistakes that trigger swap death. Download the PDF as a low-end PC local AI reference card. Slide ordering places GPT4All below Jan because GPT4All has had no update since May 2025.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -553,7 +550,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Easiest Desktop Apps',
-    heroImage: '/images/best-local-ai-app-low-end-pc-overview-hero-de.webp',
     title: 'Beste lokale KI-Apps für leistungsschwache PCs in 2026 (8 GB RAM, ohne GPU)',
     seoTitle: 'Beste lokale KI für schwache PCs: 8 GB RAM, ohne GPU',
     metaDescription:
@@ -611,8 +607,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Weiterführende Lektüre', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/best-local-ai-app-low-end-pc-static.html',
-    gammaDescription: 'Die Präsentation unten zeigt: Ollama, Jan, llama.cpp und GPT4All auf 8 GB RAM ohne GPU im Vergleich (von der Community gemeldete 4–18 Tok/Sek); die Einstellungen für mehr Geschwindigkeit und weniger Speicherbedarf (Kontext 1024, KV-Cache q8_0); bestes Modell pro App (Phi-4 Mini Q4_K_M, SmolLM 2 1.7B, Gemma 4 E2B); und fünf häufige Fehler, die Swap-Death auslösen. PDF als Referenzkarte für Schwachrechner herunterladen. Die Folien stellen GPT4All hinter Jan, weil GPT4All seit Mai 2025 kein Update erhalten hat.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -988,7 +982,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Easiest Desktop Apps',
-    heroImage: '/images/best-local-ai-app-low-end-pc-overview-hero-fr.webp',
     title: 'Meilleures applications d\'IA locale pour PC modestes en 2026 (8 Go RAM, sans GPU)',
     seoTitle: 'Meilleure IA locale sur PC modeste : 8 Go, sans GPU (2026)',
     metaDescription:
@@ -1033,8 +1026,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Lectures complémentaires', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/best-local-ai-app-low-end-pc-static.html',
-    gammaDescription: 'La présentation ci-dessous couvre : Ollama, Jan, llama.cpp et GPT4All comparés sur 8 Go RAM sans GPU (4–18 tok/s rapportés par la communauté) ; les réglages pour gagner en vitesse et en mémoire (contexte 1024, cache KV q8_0) ; le meilleur modèle par appli (Phi-4 Mini Q4_K_M, SmolLM 2 1.7B, Gemma 4 E2B) ; et cinq erreurs courantes qui déclenchent le swap fatal. Téléchargez le PDF comme fiche de référence pour PC modeste. Les diapositives placent GPT4All derrière Jan, car GPT4All n\'a reçu aucune mise à jour depuis mai 2025.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1289,7 +1280,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Easiest Desktop Apps',
-    heroImage: '/images/best-local-ai-app-low-end-pc-overview-hero-ja.webp',
     title: 'ロースペックPC向けベストローカルAIアプリ 2026年版（8GB RAM・GPUなし）',
     seoTitle: '低スペックPC向けローカルAIアプリ：8GB・GPUなし2026',
     metaDescription:
@@ -1334,8 +1324,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: '関連記事', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/best-local-ai-app-low-end-pc-static.html',
-    gammaDescription: '以下のスライドデッキでは：Ollama、Jan、llama.cpp、GPT4Allを8GB RAM・GPU無しで比較（コミュニティ報告の4〜18 tok/s）；速度を上げメモリを節約する設定（コンテキスト1024、KVキャッシュq8_0）；各アプリの推奨モデル（Phi-4 Mini Q4_K_M、SmolLM 2 1.7B、Gemma 4 E2B）；スワップ死を引き起こす5つのよくある間違いをカバーしています。低スペックPCローカルAIリファレンスカードとしてPDFをダウンロードできます。GPT4Allは2025年5月以降更新がないため、スライドではJanの下に置いています。',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1594,7 +1582,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Easiest Desktop Apps',
-    heroImage: '/images/best-local-ai-app-low-end-pc-overview-hero-zh.webp',
     title: '2026年低配PC最佳本地AI应用（8GB内存，无独立GPU）',
     seoTitle: '低配PC本地AI应用：8GB内存无GPU（2026）',
     metaDescription:
@@ -1639,8 +1626,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '常见问题', anchor: '#faq' },
       { label: '相关阅读', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/best-local-ai-app-low-end-pc-static.html',
-    gammaDescription: '以下幻灯片包含：Ollama、Jan、llama.cpp和GPT4All在8GB内存+无GPU下的对比（社区报告的4〜18 tok/s）；提速并节省内存的设置（上下文1024、KV缓存q8_0）；各应用推荐模型（Phi-4 Mini Q4_K_M、SmolLM 2 1.7B、Gemma 4 E2B）；以及触发交换死亡的五个常见错误。下载PDF作为低端PC本地AI参考卡片。因GPT4All自2025年5月起没有更新，幻灯片将其排在Jan之后。',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1899,7 +1884,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Easiest Desktop Apps',
-    heroImage: '/images/best-local-ai-app-low-end-pc-overview-hero-es.webp',
     title: 'Mejores apps de IA local para PCs de gama baja en 2026 (8 GB RAM, sin GPU)',
     seoTitle: 'Mejor IA local para PC de pocos recursos: 8 GB sin GPU',
     metaDescription:
@@ -1957,8 +1941,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/best-local-ai-app-low-end-pc-static.html',
-    gammaDescription: 'La presentación de abajo cubre: Ollama, Jan, llama.cpp y GPT4All comparados con 8 GB RAM sin GPU (4–18 tok/s según la comunidad); las configuraciones para ganar velocidad y ahorrar memoria (contexto 1024, caché KV q8_0); el mejor modelo por app (Phi-4 Mini Q4_K_M, SmolLM 2 1.7B, Gemma 4 E2B); y cinco errores comunes que provocan swap fatal. Descarga el PDF como tarjeta de referencia para PCs de gama baja. Las diapositivas colocan GPT4All por debajo de Jan porque GPT4All no recibe actualizaciones desde mayo de 2025.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -2419,7 +2401,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Easiest Desktop Apps',
-    heroImage: '/images/best-local-ai-app-low-end-pc-overview-hero-pt.webp',
     title: 'Melhores apps de IA local para PCs de baixo desempenho em 2026 (8 GB RAM, sem GPU)',
     seoTitle: 'Melhor IA local para PC fraco: 8 GB de RAM, sem GPU (2026)',
     metaDescription:
@@ -2477,8 +2458,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Leitura relacionada', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/best-local-ai-app-low-end-pc-static.html',
-    gammaDescription: 'A apresentação abaixo cobre: Ollama, Jan, llama.cpp e GPT4All comparados com 8 GB RAM sem GPU (4–18 tok/s relatados pela comunidade); as configurações para ganhar velocidade e economizar memória (contexto 1024, cache KV q8_0); o melhor modelo por app (Phi-4 Mini Q4_K_M, SmolLM 2 1.7B, Gemma 4 E2B); e cinco erros comuns que provocam swap fatal. Baixe o PDF como cartão de referência para PCs de baixo desempenho. Os slides colocam o GPT4All abaixo do Jan porque o GPT4All não recebe atualizações desde maio de 2025.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -2939,7 +2918,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Easiest Desktop Apps',
-    heroImage: '/images/best-local-ai-app-low-end-pc-overview-hero-ar.webp',
     title: 'أفضل تطبيقات الذكاء الاصطناعي المحلي للأجهزة الضعيفة ⁨2026⁩ (⁨8 GB RAM⁩ بدون ⁨GPU⁩)',
     seoTitle: 'ذكاء اصطناعي محلي للأجهزة الضعيفة: 8 GB RAM بدون ⁨GPU⁩',
     metaDescription:
@@ -2997,8 +2975,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
       { label: 'قراءة ذات صلة', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/best-local-ai-app-low-end-pc-static.html',
-    gammaDescription: 'يغطي العرض أدناه: Ollama وJan وllama.cpp وGPT4All مُقارَنة على 8 GB RAM بدون GPU (4-18 رمز/ثانية بحسب تقارير المجتمع)؛ الإعدادات التي ترفع السرعة وتوفر الذاكرة (سياق 1024 وcache KV q8_0)؛ أفضل نموذج لكل تطبيق (Phi-4 Mini Q4_K_M وSmolLM 2 1.7B وGemma 4 E2B)؛ وخمسة أخطاء شائعة تسبب تصادم swap مميت. نزّل PDF كبطاقة مرجعية للأجهزة الضعيفة. تضع الشرائح GPT4All بعد Jan لأنه لم يتلقَّ أي تحديث منذ مايو 2025.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -3459,7 +3435,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Easiest Desktop Apps',
-    heroImage: '/images/best-local-ai-app-low-end-pc-overview-hero-ko.webp',
     title: '저사양 PC를 위한 최고의 로컬 AI 앱 2026 (8 GB RAM, GPU 없음)',
     seoTitle: '저사양 PC 로컬 AI 앱: 8 GB, GPU 없음 2026',
     metaDescription:
@@ -3504,8 +3479,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: '관련 읽기', anchor: '#related-reading' },
     ],
-    gammaEmbedUrl: '/presentations/best-local-ai-app-low-end-pc-static.html',
-    gammaDescription: '아래 프레젠테이션은 8 GB RAM, GPU 없이 비교한 Ollama, Jan, llama.cpp, GPT4All (커뮤니티 보고 4~18 토큰/초), 속도 향상 설정, 앱별 최적 모델, 성능을 망치는 5가지 흔한 실수를 다룹니다. PDF를 저사양 PC 참조 카드로 다운로드하세요. GPT4All은 2025년 5월 이후 업데이트가 없어 슬라이드에서 Jan 뒤에 배치했습니다.',
     sections: {
       tldr: {
         id: 'key-takeaways',
