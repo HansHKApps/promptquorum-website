@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Ollama Vision Models: How to Actually Run Image Models Locally',
     seoTitle: 'Ollama Vision Models: Which Ones, Tested Commands',
     intro:
-      'Ollama, the local model runner built on top of [llama.cpp](https://github.com/ggml-org/llama.cpp), added multimodal (image-input) support in version 0.1.15 back in December 2023, and rebuilt it into a dedicated multimodal engine in May 2025. This guide is a focused, practical reference for actually running vision-capable models (also called VLMs, or vision-language models) through Ollama today: which models are currently listed in its [library](https://ollama.com/library), the real CLI and HTTP API syntax for passing an image, and honest guidance on what Ollama is not good for. If you want a deep dive on one specific model, see PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review); for a broader comparison across all local vision models regardless of runner, see the [local vision models guide](/power-local-llm/local-vision-models-llava-ollama-2026).',
+      'Ollama, the local model runner built on top of [llama.cpp](https://github.com/ggml-org/llama.cpp), added multimodal (image-input) support in version 0.1.15 back in December 2023, and rebuilt it into a dedicated multimodal engine in May 2025. This guide is a focused, practical reference for actually running vision-capable models (also called VLMs, or vision-language models) through Ollama today: which models are currently listed in its [library](https://ollama.com/library), the real CLI and HTTP API syntax for passing an image, and honest guidance on what Ollama is not good for. If you want a deep dive on one specific model, see PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review); for a broader comparison across all local vision models regardless of runner, see the [local vision models guide](/power-local-llm/local-vision-models-llava-ollama).',
     metaDescription:
       'Ollama vision models: LLaVA, Llama 3.2 Vision, Qwen3-VL, Gemma 4, Qwen3.5 and more. Verified pull/run commands and the exact image API JSON.',
     twitterDescription:
@@ -328,7 +328,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
           '**Fine-tuning or training a model.** Ollama is inference-only — it runs pre-trained model weights, it does not provide a training or fine-tuning pipeline. If you need to fine-tune a vision-language model on your own data, you need a different toolchain (such as the original LLaVA repository\'s own training scripts, or a framework like Hugging Face Transformers).',
           '**Bleeding-edge proprietary multimodal capability.** Ollama\'s library is built around open-weight models. As of this review, GPT, Claude, and Gemini\'s cloud vision APIs generally lead open local models on complex scene understanding, handwriting recognition, and ambiguous imagery — Ollama is the right tool for private, self-hosted use at zero marginal cost per image, not for matching the absolute state of the art.',
           '**Precise numeric extraction from charts and graphs.** This is a limitation of the underlying vision-language models themselves, not specific to Ollama as a runner — verify any extracted numbers against source data regardless of which model or runner you use.',
-          '**A single unified answer to "which model is best."** The right vision model via Ollama depends on the task: Qwen2.5-VL for OCR-heavy document work, MiniCPM-V for OCR at lower VRAM, Llama 3.2 Vision for general image Q&A, Moondream for a small footprint. See PromptQuorum\'s [local vision models comparison](/power-local-llm/local-vision-models-llava-ollama-2026) for task-by-task guidance.',
+          '**A single unified answer to "which model is best."** The right vision model via Ollama depends on the task: Qwen2.5-VL for OCR-heavy document work, MiniCPM-V for OCR at lower VRAM, Llama 3.2 Vision for general image Q&A, Moondream for a small footprint. See PromptQuorum\'s [local vision models comparison](/power-local-llm/local-vision-models-llava-ollama) for task-by-task guidance.',
         ],
       },
       alternatives: {
@@ -422,7 +422,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Ollama has offered a genuinely simple path to running vision-capable models locally since December 2023, and its May 2025 multimodal engine rebuild kept that experience current for newer model families like Llama 4, Gemma 3, Qwen2.5-VL, and Mistral Small 3.1 alongside long-standing options like LLaVA. The core workflow — `ollama pull`, then `ollama run` with an image path in the prompt, or the documented `/api/generate`/`/api/chat` HTTP endpoints — has been stable since the original v0.1.15 release, which is itself a point in Ollama\'s favor for anyone building on top of it. It is not a training tool, and it will not match the newest proprietary cloud multimodal capability, but for private, self-hosted, zero-marginal-cost image understanding, it remains one of the most practical entry points available. Pair this guide with PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review) for depth on one specific model, or the [local vision models comparison](/power-local-llm/local-vision-models-llava-ollama-2026) for task-by-task model selection across the full local vision-model landscape.',
+          'Ollama has offered a genuinely simple path to running vision-capable models locally since December 2023, and its May 2025 multimodal engine rebuild kept that experience current for newer model families like Llama 4, Gemma 3, Qwen2.5-VL, and Mistral Small 3.1 alongside long-standing options like LLaVA. The core workflow — `ollama pull`, then `ollama run` with an image path in the prompt, or the documented `/api/generate`/`/api/chat` HTTP endpoints — has been stable since the original v0.1.15 release, which is itself a point in Ollama\'s favor for anyone building on top of it. It is not a training tool, and it will not match the newest proprietary cloud multimodal capability, but for private, self-hosted, zero-marginal-cost image understanding, it remains one of the most practical entry points available. Pair this guide with PromptQuorum\'s [LLaVA review](/power-local-llm/llava-review) for depth on one specific model, or the [local vision models comparison](/power-local-llm/local-vision-models-llava-ollama) for task-by-task model selection across the full local vision-model landscape.',
       },
       sources: {
         id: 'sources',
@@ -443,7 +443,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         title: 'Related Reading',
         items: [
           '[LLaVA Review (2026)](/power-local-llm/llava-review) — a dedicated deep dive on LLaVA specifically, including its history and license nuance.',
-          '[Local Vision Models 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL & Ollama Multimodal Setup](/power-local-llm/local-vision-models-llava-ollama-2026) — a broader, task-by-task comparison across current local vision models.',
+          '[Local Vision Models 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL & Ollama Multimodal Setup](/power-local-llm/local-vision-models-llava-ollama) — a broader, task-by-task comparison across current local vision models.',
           '[Ollama\'s Open-Source Model Catalog: Best Models by Use Case](/local-llms/top-open-source-models-ollama) — Ollama\'s wider model catalog beyond vision, including which text models are most popular.',
         ],
       },
@@ -492,7 +492,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
     title: 'Ollama-Vision-Modelle: So führen Sie Bildmodelle wirklich lokal aus',
     seoTitle: 'Ollama-Vision-Modelle: Ein praktischer Leitfaden',
     intro:
-      'Ollama, der lokale Modell-Runner auf Basis von [llama.cpp](https://github.com/ggml-org/llama.cpp), fügte die Unterstützung für Multimodalität (Bildeingabe) bereits in Version 0.1.15 im Dezember 2023 hinzu und baute sie im Mai 2025 zu einer dedizierten Multimodal-Engine um. Dieser Leitfaden ist eine fokussierte, praktische Referenz zum tatsächlichen Ausführen von Vision-fähigen Modellen über Ollama: welche Modelle derzeit in seiner [Bibliothek](https://ollama.com/library) gelistet sind, die echte CLI- und HTTP-API-Syntax zum Übergeben eines Bildes, sowie ehrliche Hinweise darauf, wofür Ollama nicht geeignet ist. Für einen Tiefgang zu einem bestimmten Modell siehe PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review); für einen breiteren Vergleich über alle lokalen Vision-Modelle hinweg, unabhängig vom Runner, siehe den [Leitfaden zu lokalen Vision-Modellen](/de/power-local-llm/local-vision-models-llava-ollama-2026).',
+      'Ollama, der lokale Modell-Runner auf Basis von [llama.cpp](https://github.com/ggml-org/llama.cpp), fügte die Unterstützung für Multimodalität (Bildeingabe) bereits in Version 0.1.15 im Dezember 2023 hinzu und baute sie im Mai 2025 zu einer dedizierten Multimodal-Engine um. Dieser Leitfaden ist eine fokussierte, praktische Referenz zum tatsächlichen Ausführen von Vision-fähigen Modellen über Ollama: welche Modelle derzeit in seiner [Bibliothek](https://ollama.com/library) gelistet sind, die echte CLI- und HTTP-API-Syntax zum Übergeben eines Bildes, sowie ehrliche Hinweise darauf, wofür Ollama nicht geeignet ist. Für einen Tiefgang zu einem bestimmten Modell siehe PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review); für einen breiteren Vergleich über alle lokalen Vision-Modelle hinweg, unabhängig vom Runner, siehe den [Leitfaden zu lokalen Vision-Modellen](/de/power-local-llm/local-vision-models-llava-ollama).',
     metaDescription:
       'Ollama-Vision-Modelle 2026: die praktische Anleitung zum Ausführen bildfähiger Modelle über Ollama. Echte pull/run-Befehle, die /api/generate-JSON-Form mit Base64-Bildern, und welche Modelle tatsächlich gelistet sind.',
     twitterDescription:
@@ -798,7 +798,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
           '**Feinabstimmung oder Training eines Modells.** Ollama dient ausschließlich der Inferenz — es führt vortrainierte Modellgewichte aus, bietet aber keine Trainings- oder Feinabstimmungs-Pipeline. Wenn Sie ein Vision-Language-Modell mit Ihren eigenen Daten feinabstimmen müssen, benötigen Sie eine andere Toolchain (etwa die eigenen Trainingsskripte des originalen LLaVA-Repositorys oder ein Framework wie Hugging Face Transformers).',
           '**Neueste proprietäre Multimodal-Fähigkeit.** Ollamas Bibliothek ist um Open-Weight-Modelle herum aufgebaut. Zum Zeitpunkt dieser Rezension führen die Cloud-Vision-APIs von GPT, Claude und Gemini im Allgemeinen bei komplexem Szenenverständnis, Handschrifterkennung und mehrdeutigen Bildern gegenüber offenen lokalen Modellen — Ollama ist das richtige Werkzeug für private, selbst gehostete Nutzung ohne Grenzkosten pro Bild, nicht für das Erreichen des absoluten Stands der Technik.',
           '**Präzise numerische Extraktion aus Diagrammen und Grafiken.** Dies ist eine Einschränkung der zugrunde liegenden Vision-Language-Modelle selbst, nicht spezifisch für Ollama als Runner — überprüfen Sie extrahierte Zahlen stets gegen die Quelldaten, unabhängig davon, welches Modell oder welchen Runner Sie verwenden.',
-          '**Eine einzige einheitliche Antwort auf „welches Modell ist am besten".** Das richtige Vision-Modell über Ollama hängt von der Aufgabe ab: Qwen2.5-VL für OCR-lastige Dokumentenarbeit, MiniCPM-V für OCR bei niedrigerem VRAM, Llama 3.2 Vision für allgemeine Bild-Q&A, Moondream für einen kleinen Fußabdruck. Siehe PromptQuorums [Vergleich lokaler Vision-Modelle](/de/power-local-llm/local-vision-models-llava-ollama-2026) für aufgabenspezifische Hinweise.',
+          '**Eine einzige einheitliche Antwort auf „welches Modell ist am besten".** Das richtige Vision-Modell über Ollama hängt von der Aufgabe ab: Qwen2.5-VL für OCR-lastige Dokumentenarbeit, MiniCPM-V für OCR bei niedrigerem VRAM, Llama 3.2 Vision für allgemeine Bild-Q&A, Moondream für einen kleinen Fußabdruck. Siehe PromptQuorums [Vergleich lokaler Vision-Modelle](/de/power-local-llm/local-vision-models-llava-ollama) für aufgabenspezifische Hinweise.',
         ],
       },
       alternatives: {
@@ -892,7 +892,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Ollama bietet seit Dezember 2023 einen wirklich einfachen Weg, Vision-fähige Modelle lokal auszuführen, und der Umbau der Multimodal-Engine im Mai 2025 hielt dieses Erlebnis für neuere Modellfamilien wie Llama 4, Gemma 3, Qwen2.5-VL und Mistral Small 3.1 neben langjährigen Optionen wie LLaVA aktuell. Der Kern-Workflow — `ollama pull`, dann `ollama run` mit einem Bildpfad im Prompt, oder die dokumentierten `/api/generate`/`/api/chat`-HTTP-Endpunkte — ist seit der ursprünglichen v0.1.15-Veröffentlichung stabil geblieben, was selbst ein Pluspunkt für Ollama für jeden ist, der darauf aufbaut. Es ist kein Trainingswerkzeug, und es wird nicht mit der neuesten proprietären Cloud-Multimodal-Fähigkeit mithalten können, doch für privates, selbst gehostetes Bildverständnis ohne Grenzkosten bleibt es einer der praktischsten verfügbaren Einstiegspunkte. Kombinieren Sie diesen Leitfaden mit PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review) für Tiefgang zu einem bestimmten Modell oder dem [Vergleich lokaler Vision-Modelle](/de/power-local-llm/local-vision-models-llava-ollama-2026) für aufgabenspezifische Modellauswahl über die gesamte lokale Vision-Modell-Landschaft hinweg.',
+          'Ollama bietet seit Dezember 2023 einen wirklich einfachen Weg, Vision-fähige Modelle lokal auszuführen, und der Umbau der Multimodal-Engine im Mai 2025 hielt dieses Erlebnis für neuere Modellfamilien wie Llama 4, Gemma 3, Qwen2.5-VL und Mistral Small 3.1 neben langjährigen Optionen wie LLaVA aktuell. Der Kern-Workflow — `ollama pull`, dann `ollama run` mit einem Bildpfad im Prompt, oder die dokumentierten `/api/generate`/`/api/chat`-HTTP-Endpunkte — ist seit der ursprünglichen v0.1.15-Veröffentlichung stabil geblieben, was selbst ein Pluspunkt für Ollama für jeden ist, der darauf aufbaut. Es ist kein Trainingswerkzeug, und es wird nicht mit der neuesten proprietären Cloud-Multimodal-Fähigkeit mithalten können, doch für privates, selbst gehostetes Bildverständnis ohne Grenzkosten bleibt es einer der praktischsten verfügbaren Einstiegspunkte. Kombinieren Sie diesen Leitfaden mit PromptQuorums [LLaVA-Rezension](/de/power-local-llm/llava-review) für Tiefgang zu einem bestimmten Modell oder dem [Vergleich lokaler Vision-Modelle](/de/power-local-llm/local-vision-models-llava-ollama) für aufgabenspezifische Modellauswahl über die gesamte lokale Vision-Modell-Landschaft hinweg.',
       },
       sources: {
         id: 'sources',
@@ -913,7 +913,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         title: 'Weiterführende Artikel',
         items: [
           '[LLaVA-Rezension (2026)](/de/power-local-llm/llava-review) — ein dedizierter Tiefgang zu LLaVA speziell, einschließlich seiner Geschichte und Lizenznuance.',
-          '[Lokale Vision-Modelle 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL & Ollama-Multimodal-Setup](/de/power-local-llm/local-vision-models-llava-ollama-2026) — ein breiterer, aufgabenspezifischer Vergleich über aktuelle lokale Vision-Modelle hinweg.',
+          '[Lokale Vision-Modelle 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL & Ollama-Multimodal-Setup](/de/power-local-llm/local-vision-models-llava-ollama) — ein breiterer, aufgabenspezifischer Vergleich über aktuelle lokale Vision-Modelle hinweg.',
           '[Ollama Neueste Version 2026: Beste Modelle nach Anwendungsfall](/de/local-llms/top-open-source-models-ollama) — Ollamas breiterer Modellkatalog jenseits von Vision, einschließlich welcher Textmodelle am beliebtesten sind.',
         ],
       },
@@ -962,7 +962,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
     title: 'Modèles de vision Ollama: comment exécuter réellement des modèles d\'image en local',
     seoTitle: 'Modèles de vision Ollama: un guide pratique',
     intro:
-      'Ollama, l\'exécuteur de modèles locaux construit sur [llama.cpp](https://github.com/ggml-org/llama.cpp), a ajouté la prise en charge multimodale (entrée d\'image) dès la version 0.1.15 en décembre 2023, et l\'a reconstruite en un moteur multimodal dédié en mai 2025. Ce guide est une référence pratique et ciblée pour exécuter réellement des modèles capables de vision via Ollama aujourd\'hui : quels modèles sont actuellement listés dans sa [bibliothèque](https://ollama.com/library), la vraie syntaxe CLI et API HTTP pour transmettre une image, et des conseils honnêtes sur ce pour quoi Ollama n\'est pas adapté. Pour un approfondissement sur un modèle spécifique, voir l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum ; pour une comparaison plus large de tous les modèles de vision locaux quel que soit l\'exécuteur, voir le [guide des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama-2026).',
+      'Ollama, l\'exécuteur de modèles locaux construit sur [llama.cpp](https://github.com/ggml-org/llama.cpp), a ajouté la prise en charge multimodale (entrée d\'image) dès la version 0.1.15 en décembre 2023, et l\'a reconstruite en un moteur multimodal dédié en mai 2025. Ce guide est une référence pratique et ciblée pour exécuter réellement des modèles capables de vision via Ollama aujourd\'hui : quels modèles sont actuellement listés dans sa [bibliothèque](https://ollama.com/library), la vraie syntaxe CLI et API HTTP pour transmettre une image, et des conseils honnêtes sur ce pour quoi Ollama n\'est pas adapté. Pour un approfondissement sur un modèle spécifique, voir l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum ; pour une comparaison plus large de tous les modèles de vision locaux quel que soit l\'exécuteur, voir le [guide des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama).',
     metaDescription:
       'Modèles de vision Ollama 2026 : le guide pratique pour exécuter des modèles capables d\'image via Ollama. Vraies commandes pull/run, la forme JSON de /api/generate avec des images en base64, et quels modèles sont réellement listés.',
     twitterDescription:
@@ -1269,7 +1269,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
           '**Affiner ou entraîner un modèle.** Ollama est réservé à l\'inférence — il exécute des poids de modèle pré-entraînés, il ne fournit pas de pipeline d\'entraînement ou d\'affinage. Si vous devez affiner un modèle vision-langage sur vos propres données, il vous faut une autre chaîne d\'outils (comme les propres scripts d\'entraînement du dépôt LLaVA original, ou un framework comme Hugging Face Transformers).',
           '**La toute dernière capacité multimodale propriétaire.** La bibliothèque d\'Ollama est construite autour de modèles à poids ouverts. Au moment de cet avis, les API cloud de vision de GPT, Claude et Gemini devancent généralement les modèles locaux ouverts sur la compréhension de scènes complexes, la reconnaissance d\'écriture manuscrite et les images ambiguës — Ollama est le bon outil pour un usage privé et auto-hébergé à coût marginal nul par image, pas pour égaler l\'état de l\'art absolu.',
           '**L\'extraction numérique précise de graphiques et diagrammes.** C\'est une limite des modèles vision-langage sous-jacents eux-mêmes, pas spécifique à Ollama en tant qu\'exécuteur — vérifiez tout chiffre extrait par rapport aux données source, quel que soit le modèle ou l\'exécuteur utilisé.',
-          '**Une réponse unique et unifiée à « quel est le meilleur modèle ».** Le bon modèle de vision via Ollama dépend de la tâche : Qwen2.5-VL pour un travail documentaire à forte composante OCR, MiniCPM-V pour l\'OCR à VRAM plus faible, Llama 3.2 Vision pour la Q&R d\'image générale, Moondream pour une faible empreinte. Voir la [comparaison des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama-2026) de PromptQuorum pour des conseils tâche par tâche.',
+          '**Une réponse unique et unifiée à « quel est le meilleur modèle ».** Le bon modèle de vision via Ollama dépend de la tâche : Qwen2.5-VL pour un travail documentaire à forte composante OCR, MiniCPM-V pour l\'OCR à VRAM plus faible, Llama 3.2 Vision pour la Q&R d\'image générale, Moondream pour une faible empreinte. Voir la [comparaison des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama) de PromptQuorum pour des conseils tâche par tâche.',
         ],
       },
       alternatives: {
@@ -1363,7 +1363,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Ollama offre un chemin réellement simple vers l\'exécution locale de modèles capables de vision depuis décembre 2023, et la reconstruction de son moteur multimodal en mai 2025 a maintenu cette expérience à jour pour des familles de modèles plus récentes comme Llama 4, Gemma 3, Qwen2.5-VL et Mistral Small 3.1, aux côtés d\'options bien établies comme LLaVA. Le flux de travail central — `ollama pull`, puis `ollama run` avec un chemin d\'image dans le prompt, ou les points de terminaison HTTP documentés `/api/generate`/`/api/chat` — est resté stable depuis la version originale v0.1.15, ce qui est en soi un point en faveur d\'Ollama pour quiconque construit dessus. Ce n\'est pas un outil d\'entraînement, et il n\'égalera pas la toute dernière capacité multimodale propriétaire cloud, mais pour une compréhension d\'image privée, auto-hébergée et à coût marginal nul, il reste l\'un des points d\'entrée les plus pratiques disponibles. Combinez ce guide avec l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum pour approfondir un modèle spécifique, ou la [comparaison des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama-2026) pour une sélection de modèle tâche par tâche sur l\'ensemble du paysage des modèles de vision locaux.',
+          'Ollama offre un chemin réellement simple vers l\'exécution locale de modèles capables de vision depuis décembre 2023, et la reconstruction de son moteur multimodal en mai 2025 a maintenu cette expérience à jour pour des familles de modèles plus récentes comme Llama 4, Gemma 3, Qwen2.5-VL et Mistral Small 3.1, aux côtés d\'options bien établies comme LLaVA. Le flux de travail central — `ollama pull`, puis `ollama run` avec un chemin d\'image dans le prompt, ou les points de terminaison HTTP documentés `/api/generate`/`/api/chat` — est resté stable depuis la version originale v0.1.15, ce qui est en soi un point en faveur d\'Ollama pour quiconque construit dessus. Ce n\'est pas un outil d\'entraînement, et il n\'égalera pas la toute dernière capacité multimodale propriétaire cloud, mais pour une compréhension d\'image privée, auto-hébergée et à coût marginal nul, il reste l\'un des points d\'entrée les plus pratiques disponibles. Combinez ce guide avec l\'[avis LLaVA](/fr/power-local-llm/llava-review) de PromptQuorum pour approfondir un modèle spécifique, ou la [comparaison des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama) pour une sélection de modèle tâche par tâche sur l\'ensemble du paysage des modèles de vision locaux.',
       },
       sources: {
         id: 'sources',
@@ -1384,7 +1384,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         title: 'Lectures complémentaires',
         items: [
           '[Avis LLaVA (2026)](/fr/power-local-llm/llava-review) — un approfondissement dédié à LLaVA spécifiquement, incluant son histoire et la nuance de sa licence.',
-          '[Modèles de vision locaux 2026 : LLaVA, Llama 3.2 Vision, Qwen3-VL & configuration multimodale Ollama](/fr/power-local-llm/local-vision-models-llava-ollama-2026) — une comparaison plus large et tâche par tâche des modèles de vision locaux actuels.',
+          '[Modèles de vision locaux 2026 : LLaVA, Llama 3.2 Vision, Qwen3-VL & configuration multimodale Ollama](/fr/power-local-llm/local-vision-models-llava-ollama) — une comparaison plus large et tâche par tâche des modèles de vision locaux actuels.',
           '[Dernière version d\'Ollama 2026 : Meilleurs modèles par cas d\'usage](/fr/local-llms/top-open-source-models-ollama) — le catalogue de modèles plus large d\'Ollama au-delà de la vision, y compris les modèles textuels les plus populaires.',
         ],
       },
@@ -1433,7 +1433,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
     title: 'Modelos de visión de Ollama: cómo ejecutar realmente modelos de imagen en local',
     seoTitle: 'Modelos de visión de Ollama: una guía práctica',
     intro:
-      'Ollama, el ejecutor de modelos locales construido sobre [llama.cpp](https://github.com/ggml-org/llama.cpp), añadió soporte multimodal (entrada de imagen) ya en la versión 0.1.15 en diciembre de 2023, y lo reconstruyó en un motor multimodal dedicado en mayo de 2025. Esta guía es una referencia práctica y enfocada para ejecutar realmente modelos capaces de visión a través de Ollama hoy: qué modelos figuran actualmente en su [biblioteca](https://ollama.com/library), la sintaxis real de CLI y API HTTP para pasar una imagen, y orientación honesta sobre para qué no es bueno Ollama. Para un análisis profundo de un modelo específico, consulta el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum; para una comparación más amplia entre todos los modelos de visión locales sin importar el ejecutor, consulta la [guía de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama-2026).',
+      'Ollama, el ejecutor de modelos locales construido sobre [llama.cpp](https://github.com/ggml-org/llama.cpp), añadió soporte multimodal (entrada de imagen) ya en la versión 0.1.15 en diciembre de 2023, y lo reconstruyó en un motor multimodal dedicado en mayo de 2025. Esta guía es una referencia práctica y enfocada para ejecutar realmente modelos capaces de visión a través de Ollama hoy: qué modelos figuran actualmente en su [biblioteca](https://ollama.com/library), la sintaxis real de CLI y API HTTP para pasar una imagen, y orientación honesta sobre para qué no es bueno Ollama. Para un análisis profundo de un modelo específico, consulta el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum; para una comparación más amplia entre todos los modelos de visión locales sin importar el ejecutor, consulta la [guía de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama).',
     metaDescription:
       'Modelos de visión de Ollama 2026: la guía práctica para ejecutar modelos capaces de imagen a través de Ollama. Comandos reales pull/run, la forma JSON de /api/generate con imágenes en base64, y qué modelos están realmente listados.',
     twitterDescription:
@@ -1740,7 +1740,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
           '**Ajustar o entrenar un modelo.** Ollama es solo de inferencia — ejecuta pesos de modelo preentrenados, no proporciona un pipeline de entrenamiento o ajuste fino. Si necesitas ajustar un modelo visión-lenguaje con tus propios datos, necesitas otra cadena de herramientas (como los propios scripts de entrenamiento del repositorio original de LLaVA, o un framework como Hugging Face Transformers).',
           '**La más reciente capacidad multimodal propietaria.** La biblioteca de Ollama está construida en torno a modelos de pesos abiertos. Al momento de este análisis, las API de visión en la nube de GPT, Claude y Gemini generalmente superan a los modelos locales abiertos en comprensión de escenas complejas, reconocimiento de escritura manuscrita e imágenes ambiguas — Ollama es la herramienta adecuada para uso privado y autoalojado a costo marginal cero por imagen, no para igualar el estado del arte absoluto.',
           '**Extracción numérica precisa de gráficos y diagramas.** Esta es una limitación de los propios modelos visión-lenguaje subyacentes, no específica de Ollama como ejecutor — verifica cualquier número extraído contra los datos de origen, sin importar qué modelo o ejecutor uses.',
-          '**Una única respuesta unificada a "qué modelo es el mejor".** El modelo de visión adecuado vía Ollama depende de la tarea: Qwen2.5-VL para trabajo documental con mucho OCR, MiniCPM-V para OCR con menor VRAM, Llama 3.2 Vision para Q&A de imagen general, Moondream para una huella ligera. Consulta la [comparación de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama-2026) de PromptQuorum para orientación tarea por tarea.',
+          '**Una única respuesta unificada a "qué modelo es el mejor".** El modelo de visión adecuado vía Ollama depende de la tarea: Qwen2.5-VL para trabajo documental con mucho OCR, MiniCPM-V para OCR con menor VRAM, Llama 3.2 Vision para Q&A de imagen general, Moondream para una huella ligera. Consulta la [comparación de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama) de PromptQuorum para orientación tarea por tarea.',
         ],
       },
       alternatives: {
@@ -1834,7 +1834,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Ollama ha ofrecido un camino genuinamente simple para ejecutar modelos capaces de visión en local desde diciembre de 2023, y la reconstrucción de su motor multimodal en mayo de 2025 mantuvo esa experiencia actualizada para familias de modelos más recientes como Llama 4, Gemma 3, Qwen2.5-VL y Mistral Small 3.1, junto a opciones consolidadas como LLaVA. El flujo de trabajo central —`ollama pull`, luego `ollama run` con una ruta de imagen en el prompt, o los endpoints HTTP documentados `/api/generate`/`/api/chat`— se ha mantenido estable desde el lanzamiento original v0.1.15, lo cual es en sí mismo un punto a favor de Ollama para quien construya sobre él. No es una herramienta de entrenamiento, y no igualará la más reciente capacidad multimodal propietaria en la nube, pero para la comprensión de imágenes privada, autoalojada y de costo marginal cero, sigue siendo uno de los puntos de entrada más prácticos disponibles. Combina esta guía con el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum para profundizar en un modelo específico, o la [comparación de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama-2026) para una selección de modelo tarea por tarea en todo el panorama de modelos de visión locales.',
+          'Ollama ha ofrecido un camino genuinamente simple para ejecutar modelos capaces de visión en local desde diciembre de 2023, y la reconstrucción de su motor multimodal en mayo de 2025 mantuvo esa experiencia actualizada para familias de modelos más recientes como Llama 4, Gemma 3, Qwen2.5-VL y Mistral Small 3.1, junto a opciones consolidadas como LLaVA. El flujo de trabajo central —`ollama pull`, luego `ollama run` con una ruta de imagen en el prompt, o los endpoints HTTP documentados `/api/generate`/`/api/chat`— se ha mantenido estable desde el lanzamiento original v0.1.15, lo cual es en sí mismo un punto a favor de Ollama para quien construya sobre él. No es una herramienta de entrenamiento, y no igualará la más reciente capacidad multimodal propietaria en la nube, pero para la comprensión de imágenes privada, autoalojada y de costo marginal cero, sigue siendo uno de los puntos de entrada más prácticos disponibles. Combina esta guía con el [análisis de LLaVA](/es/power-local-llm/llava-review) de PromptQuorum para profundizar en un modelo específico, o la [comparación de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama) para una selección de modelo tarea por tarea en todo el panorama de modelos de visión locales.',
       },
       sources: {
         id: 'sources',
@@ -1855,7 +1855,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         title: 'Lecturas relacionadas',
         items: [
           '[Análisis de LLaVA (2026)](/es/power-local-llm/llava-review) — un análisis dedicado a LLaVA específicamente, incluyendo su historia y el matiz de su licencia.',
-          '[Modelos de visión locales 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL y configuración multimodal de Ollama](/es/power-local-llm/local-vision-models-llava-ollama-2026) — una comparación más amplia, tarea por tarea, de los modelos de visión locales actuales.',
+          '[Modelos de visión locales 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL y configuración multimodal de Ollama](/es/power-local-llm/local-vision-models-llava-ollama) — una comparación más amplia, tarea por tarea, de los modelos de visión locales actuales.',
           '[Última versión de Ollama 2026: Mejores modelos por caso de uso](/es/local-llms/top-open-source-models-ollama) — el catálogo de modelos más amplio de Ollama más allá de la visión, incluyendo qué modelos de texto son más populares.',
         ],
       },
@@ -1904,7 +1904,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
     title: 'Ollamaのビジョンモデル:画像モデルをローカルで実際に動かす方法',
     seoTitle: 'Ollamaビジョンモデル:実践ガイド',
     intro:
-      '[llama.cpp](https://github.com/ggml-org/llama.cpp)上に構築されたローカルモデルランナーOllamaは、2023年12月のバージョン0.1.15でマルチモーダル(画像入力)対応を追加し、2025年5月には専用のマルチモーダルエンジンへと作り直された。本ガイドは、Ollamaで実際にビジョン対応モデルを動かすための実践的なリファレンスである。現在[ライブラリ](https://ollama.com/library)に掲載されているモデル、画像を渡す実際のCLIおよびHTTP APIの構文、そしてOllamaが不向きな用途についても正直に解説する。特定のモデルを深く知りたい場合はPromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)を、ランナーを問わずローカルビジョンモデル全体を比較したい場合は[ローカルビジョンモデルガイド](/ja/power-local-llm/local-vision-models-llava-ollama-2026)を参照してほしい。',
+      '[llama.cpp](https://github.com/ggml-org/llama.cpp)上に構築されたローカルモデルランナーOllamaは、2023年12月のバージョン0.1.15でマルチモーダル(画像入力)対応を追加し、2025年5月には専用のマルチモーダルエンジンへと作り直された。本ガイドは、Ollamaで実際にビジョン対応モデルを動かすための実践的なリファレンスである。現在[ライブラリ](https://ollama.com/library)に掲載されているモデル、画像を渡す実際のCLIおよびHTTP APIの構文、そしてOllamaが不向きな用途についても正直に解説する。特定のモデルを深く知りたい場合はPromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)を、ランナーを問わずローカルビジョンモデル全体を比較したい場合は[ローカルビジョンモデルガイド](/ja/power-local-llm/local-vision-models-llava-ollama)を参照してほしい。',
     metaDescription:
       'Ollamaビジョンモデル2026:Ollamaで画像対応モデルを動かす実践ガイド。実際のpull/runコマンド、base64画像を使う/api/generateのJSON形式、実際に掲載されているモデル一覧。',
     twitterDescription:
@@ -2210,7 +2210,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
           '**モデルのファインチューニングや学習。** Ollamaは推論専用であり——学習済みの重みを実行するだけで、学習やファインチューニングのパイプラインは提供しない。自前のデータでビジョン言語モデルをファインチューニングしたい場合は、別のツールチェーン(元のLLaVAリポジトリ自体の学習スクリプトや、Hugging Face Transformersのようなフレームワークなど)が必要になる。',
           '**最先端のプロプライエタリなマルチモーダル性能。** Ollamaのライブラリはオープンウェイトモデルを中心に構築されている。本レビュー時点では、GPT、Claude、Geminiのクラウドビジョンaiは、複雑なシーン理解、手書き文字認識、曖昧な画像において一般にオープンなローカルモデルをリードしている——Ollamaは1画像あたりの限界費用ゼロでプライベートに自己ホストする用途に向いており、絶対的な最先端に張り合うためのものではない。',
           '**グラフや図表からの正確な数値抽出。** これはOllamaというランナー固有の制約ではなく、基盤となるビジョン言語モデル自体の限界である——どのモデルやランナーを使う場合でも、抽出した数値は元データと必ず照合してほしい。',
-          '**「どのモデルが最良か」への単一の答え。** Ollamaでどのビジョンモデルが適しているかはタスク次第だ:OCR中心の文書処理にはQwen2.5-VL、低VRAMでのOCRにはMiniCPM-V、汎用的な画像Q&AにはLlama 3.2 Vision、軽量重視ならMoondream。タスク別の詳しい指針はPromptQuorumの[ローカルビジョンモデル比較](/ja/power-local-llm/local-vision-models-llava-ollama-2026)を参照。',
+          '**「どのモデルが最良か」への単一の答え。** Ollamaでどのビジョンモデルが適しているかはタスク次第だ:OCR中心の文書処理にはQwen2.5-VL、低VRAMでのOCRにはMiniCPM-V、汎用的な画像Q&AにはLlama 3.2 Vision、軽量重視ならMoondream。タスク別の詳しい指針はPromptQuorumの[ローカルビジョンモデル比較](/ja/power-local-llm/local-vision-models-llava-ollama)を参照。',
         ],
       },
       alternatives: {
@@ -2304,7 +2304,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         id: 'verdict',
         title: '結論',
         content:
-          'Ollamaは2023年12月以降、ビジョン対応モデルをローカルで動かすための本当にシンプルな手段を提供し続けており、2025年5月のマルチモーダルエンジン刷新によって、LLaVAのような従来からの選択肢と並んで、Llama 4、Gemma 3、Qwen2.5-VL、Mistral Small 3.1といった新しいモデルファミリー向けにもその体験を最新に保っている。中核となるワークフロー——`ollama pull`の後、プロンプトに画像パスを入れて`ollama run`するか、ドキュメント化された`/api/generate`/`/api/chat`のHTTPエンドポイントを使う——は最初のv0.1.15リリース以来安定しており、これはこの上に何かを構築する人にとってOllamaの強みの一つだ。学習ツールではなく、最新のプロプライエタリなクラウドのマルチモーダル性能には及ばないが、プライベートに自己ホストし、画像処理の限界費用をゼロに抑えたい用途には、依然として最も実用的な入り口の一つであり続けている。特定のモデルを深く知りたい場合はPromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)を、ローカルビジョンモデル全体からタスク別に選びたい場合は[ローカルビジョンモデル比較](/ja/power-local-llm/local-vision-models-llava-ollama-2026)を併せて参照してほしい。',
+          'Ollamaは2023年12月以降、ビジョン対応モデルをローカルで動かすための本当にシンプルな手段を提供し続けており、2025年5月のマルチモーダルエンジン刷新によって、LLaVAのような従来からの選択肢と並んで、Llama 4、Gemma 3、Qwen2.5-VL、Mistral Small 3.1といった新しいモデルファミリー向けにもその体験を最新に保っている。中核となるワークフロー——`ollama pull`の後、プロンプトに画像パスを入れて`ollama run`するか、ドキュメント化された`/api/generate`/`/api/chat`のHTTPエンドポイントを使う——は最初のv0.1.15リリース以来安定しており、これはこの上に何かを構築する人にとってOllamaの強みの一つだ。学習ツールではなく、最新のプロプライエタリなクラウドのマルチモーダル性能には及ばないが、プライベートに自己ホストし、画像処理の限界費用をゼロに抑えたい用途には、依然として最も実用的な入り口の一つであり続けている。特定のモデルを深く知りたい場合はPromptQuorumの[LLaVAレビュー](/ja/power-local-llm/llava-review)を、ローカルビジョンモデル全体からタスク別に選びたい場合は[ローカルビジョンモデル比較](/ja/power-local-llm/local-vision-models-llava-ollama)を併せて参照してほしい。',
       },
       sources: {
         id: 'sources',
@@ -2325,7 +2325,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         title: '関連記事',
         items: [
           '[LLaVAレビュー(2026)](/ja/power-local-llm/llava-review) — LLaVA単体を深く掘り下げたレビュー。歴史やライセンスの注意点を含む。',
-          '[ローカルビジョンモデル2026:LLaVA、Llama 3.2 Vision、Qwen3-VL & Ollamaマルチモーダルセットアップ](/ja/power-local-llm/local-vision-models-llava-ollama-2026) — 現在のローカルビジョンモデルをタスク別に幅広く比較。',
+          '[ローカルビジョンモデル2026:LLaVA、Llama 3.2 Vision、Qwen3-VL & Ollamaマルチモーダルセットアップ](/ja/power-local-llm/local-vision-models-llava-ollama) — 現在のローカルビジョンモデルをタスク別に幅広く比較。',
           '[Ollama最新バージョン2026:用途別おすすめモデル](/ja/local-llms/top-open-source-models-ollama) — ビジョン以外を含むOllamaの幅広いモデルカタログと、人気のテキストモデル。',
         ],
       },
@@ -2374,7 +2374,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
     title: 'Modelos de Visão do Ollama: Como Realmente Rodar Modelos de Imagem Localmente',
     seoTitle: 'Modelos de Visão do Ollama: Guia Prático',
     intro:
-      'O Ollama, o executor de modelos locais construído sobre o [llama.cpp](https://github.com/ggml-org/llama.cpp), adicionou suporte multimodal (entrada de imagem) na versão 0.1.15 em dezembro de 2023, e o reconstruiu como um mecanismo multimodal dedicado em maio de 2025. Este guia é uma referência prática e focada em realmente rodar modelos com capacidade de visão pelo Ollama hoje: quais modelos estão listados atualmente em sua [biblioteca](https://ollama.com/library), a sintaxe real de CLI e API HTTP para passar uma imagem, e orientações honestas sobre para que o Ollama não serve. Para um aprofundamento em um modelo específico, veja a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum; para uma comparação mais ampla entre todos os modelos de visão locais, independentemente do executor, veja o [guia de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama-2026).',
+      'O Ollama, o executor de modelos locais construído sobre o [llama.cpp](https://github.com/ggml-org/llama.cpp), adicionou suporte multimodal (entrada de imagem) na versão 0.1.15 em dezembro de 2023, e o reconstruiu como um mecanismo multimodal dedicado em maio de 2025. Este guia é uma referência prática e focada em realmente rodar modelos com capacidade de visão pelo Ollama hoje: quais modelos estão listados atualmente em sua [biblioteca](https://ollama.com/library), a sintaxe real de CLI e API HTTP para passar uma imagem, e orientações honestas sobre para que o Ollama não serve. Para um aprofundamento em um modelo específico, veja a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum; para uma comparação mais ampla entre todos os modelos de visão locais, independentemente do executor, veja o [guia de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama).',
     metaDescription:
       'Modelos de visão do Ollama 2026: o guia prático para rodar modelos com capacidade de imagem pelo Ollama. Comandos reais de pull/run, o formato JSON do /api/generate com imagens em base64, e quais modelos estão realmente listados.',
     twitterDescription:
@@ -2681,7 +2681,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
           '**Fazer fine-tuning ou treinar um modelo.** O Ollama é apenas para inferência — ele executa pesos de modelos já treinados, não oferece um pipeline de treinamento ou fine-tuning. Se você precisa fazer fine-tuning de um modelo de visão-linguagem com seus próprios dados, precisa de outro conjunto de ferramentas (como os próprios scripts de treinamento do repositório original do LLaVA, ou um framework como o Hugging Face Transformers).',
           '**Capacidade multimodal proprietária de última geração.** A biblioteca do Ollama é construída em torno de modelos de peso aberto. No momento desta análise, as APIs de visão em nuvem do GPT, Claude e Gemini geralmente lideram em relação aos modelos locais abertos em compreensão de cenas complexas, reconhecimento de caligrafia e imagens ambíguas — o Ollama é a ferramenta certa para uso privado e autogerenciado a custo marginal zero por imagem, não para igualar o estado da arte absoluto.',
           '**Extração numérica precisa de gráficos e tabelas.** Isso é uma limitação dos próprios modelos de visão-linguagem subjacentes, não específica do Ollama como executor — sempre verifique quaisquer números extraídos em relação aos dados de origem, independentemente do modelo ou executor usado.',
-          '**Uma resposta unificada única para "qual modelo é o melhor".** O modelo de visão certo via Ollama depende da tarefa: Qwen2.5-VL para trabalho intenso em OCR de documentos, MiniCPM-V para OCR com menos VRAM, Llama 3.2 Vision para Q&A geral de imagens, Moondream para um consumo baixo. Veja a [comparação de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama-2026) do PromptQuorum para orientação tarefa por tarefa.',
+          '**Uma resposta unificada única para "qual modelo é o melhor".** O modelo de visão certo via Ollama depende da tarefa: Qwen2.5-VL para trabalho intenso em OCR de documentos, MiniCPM-V para OCR com menos VRAM, Llama 3.2 Vision para Q&A geral de imagens, Moondream para um consumo baixo. Veja a [comparação de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama) do PromptQuorum para orientação tarefa por tarefa.',
         ],
       },
       alternatives: {
@@ -2775,7 +2775,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O Ollama oferece um caminho genuinamente simples para rodar modelos com capacidade de visão localmente desde dezembro de 2023, e sua reconstrução do mecanismo multimodal em maio de 2025 manteve essa experiência atualizada para famílias de modelos mais novas, como Llama 4, Gemma 3, Qwen2.5-VL e Mistral Small 3.1, ao lado de opções consolidadas como o LLaVA. O fluxo de trabalho principal — `ollama pull`, depois `ollama run` com um caminho de imagem no prompt, ou os endpoints HTTP documentados `/api/generate`/`/api/chat` — permanece estável desde o lançamento original da v0.1.15, o que já é, em si, um ponto a favor do Ollama para quem constrói sobre ele. Não é uma ferramenta de treinamento, e não vai igualar a capacidade multimodal proprietária em nuvem mais recente, mas para compreensão de imagens privada, autogerenciada e a custo marginal zero, continua sendo uma das portas de entrada mais práticas disponíveis. Combine este guia com a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum para aprofundamento em um modelo específico, ou a [comparação de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama-2026) para escolha de modelo tarefa por tarefa em todo o cenário de modelos de visão locais.',
+          'O Ollama oferece um caminho genuinamente simples para rodar modelos com capacidade de visão localmente desde dezembro de 2023, e sua reconstrução do mecanismo multimodal em maio de 2025 manteve essa experiência atualizada para famílias de modelos mais novas, como Llama 4, Gemma 3, Qwen2.5-VL e Mistral Small 3.1, ao lado de opções consolidadas como o LLaVA. O fluxo de trabalho principal — `ollama pull`, depois `ollama run` com um caminho de imagem no prompt, ou os endpoints HTTP documentados `/api/generate`/`/api/chat` — permanece estável desde o lançamento original da v0.1.15, o que já é, em si, um ponto a favor do Ollama para quem constrói sobre ele. Não é uma ferramenta de treinamento, e não vai igualar a capacidade multimodal proprietária em nuvem mais recente, mas para compreensão de imagens privada, autogerenciada e a custo marginal zero, continua sendo uma das portas de entrada mais práticas disponíveis. Combine este guia com a [análise do LLaVA](/pt/power-local-llm/llava-review) do PromptQuorum para aprofundamento em um modelo específico, ou a [comparação de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama) para escolha de modelo tarefa por tarefa em todo o cenário de modelos de visão locais.',
       },
       sources: {
         id: 'sources',
@@ -2796,7 +2796,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         title: 'Leitura Relacionada',
         items: [
           '[Análise do LLaVA (2026)](/pt/power-local-llm/llava-review) — um aprofundamento dedicado ao LLaVA especificamente, incluindo sua história e nuances de licenciamento.',
-          '[Modelos de Visão Locais 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL & Configuração Multimodal do Ollama](/pt/power-local-llm/local-vision-models-llava-ollama-2026) — uma comparação mais ampla, tarefa por tarefa, entre os modelos de visão locais atuais.',
+          '[Modelos de Visão Locais 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL & Configuração Multimodal do Ollama](/pt/power-local-llm/local-vision-models-llava-ollama) — uma comparação mais ampla, tarefa por tarefa, entre os modelos de visão locais atuais.',
           '[Versão Mais Recente do Ollama 2026: Melhores Modelos por Caso de Uso](/pt/local-llms/top-open-source-models-ollama) — o catálogo mais amplo de modelos do Ollama além da visão, incluindo quais modelos de texto são mais populares.',
         ],
       },
@@ -2845,7 +2845,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
     title: 'نماذج الرؤية في Ollama: كيف تُشغّل نماذج الصور محليًا فعليًا',
     seoTitle: 'نماذج رؤية Ollama: دليل عملي للتشغيل',
     intro:
-      'أضاف Ollama، مُشغّل النماذج المحلي المبني فوق [llama.cpp](https://github.com/ggml-org/llama.cpp)، دعم الوسائط المتعددة (إدخال الصور) في الإصدار 0.1.15 في ديسمبر 2023، وأعاد بناءه ليصبح محرك وسائط متعددة مخصصًا في مايو 2025. هذا الدليل مرجع عملي ومركّز لتشغيل النماذج القادرة على الرؤية عبر Ollama اليوم فعليًا: ما هي النماذج المدرجة حاليًا في [مكتبته](https://ollama.com/library)، وصيغة سطر الأوامر وواجهة HTTP API الفعلية لتمرير صورة، وإرشادات صريحة حول ما لا يصلح له Ollama. للاطلاع بعمق على نموذج محدد، راجع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum؛ ولمقارنة أوسع بين جميع نماذج الرؤية المحلية بغض النظر عن المُشغّل، راجع [دليل نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama-2026).',
+      'أضاف Ollama، مُشغّل النماذج المحلي المبني فوق [llama.cpp](https://github.com/ggml-org/llama.cpp)، دعم الوسائط المتعددة (إدخال الصور) في الإصدار 0.1.15 في ديسمبر 2023، وأعاد بناءه ليصبح محرك وسائط متعددة مخصصًا في مايو 2025. هذا الدليل مرجع عملي ومركّز لتشغيل النماذج القادرة على الرؤية عبر Ollama اليوم فعليًا: ما هي النماذج المدرجة حاليًا في [مكتبته](https://ollama.com/library)، وصيغة سطر الأوامر وواجهة HTTP API الفعلية لتمرير صورة، وإرشادات صريحة حول ما لا يصلح له Ollama. للاطلاع بعمق على نموذج محدد، راجع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum؛ ولمقارنة أوسع بين جميع نماذج الرؤية المحلية بغض النظر عن المُشغّل، راجع [دليل نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama).',
     metaDescription:
       'نماذج رؤية Ollama 2026: الدليل العملي لتشغيل النماذج القادرة على معالجة الصور عبر Ollama. أوامر pull/run فعلية، وصيغة JSON الخاصة بـ /api/generate باستخدام صور base64، والنماذج المدرجة فعليًا.',
     twitterDescription:
@@ -3152,7 +3152,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
           '**ضبط نموذج دقيقًا أو تدريبه.** Ollama مخصص للاستدلال فقط — يُشغّل أوزان نماذج مُدرَّبة مسبقًا، ولا يوفر خط أنابيب للتدريب أو الضبط الدقيق. إذا احتجت إلى ضبط نموذج رؤية-لغة دقيقًا على بياناتك الخاصة، فستحتاج إلى مجموعة أدوات مختلفة (مثل نصوص التدريب الخاصة بمستودع LLaVA الأصلي، أو إطار مثل Hugging Face Transformers).',
           '**القدرة الاحتكارية الأحدث متعددة الوسائط.** مكتبة Ollama مبنية حول نماذج مفتوحة الأوزان. حتى وقت هذه المراجعة، تتفوق عمومًا واجهات الرؤية السحابية لـ GPT وClaude وGemini على النماذج المحلية المفتوحة في فهم المشاهد المعقدة والتعرف على الخط اليدوي والصور الغامضة — Ollama هو الأداة الصحيحة للاستخدام الخاص والمُستضاف ذاتيًا بتكلفة هامشية صفرية لكل صورة، وليس لمضاهاة أحدث ما توصلت إليه التقنية.',
           '**استخراج أرقام دقيقة من الرسوم البيانية والمخططات.** هذا قيد على نماذج الرؤية-اللغة الأساسية نفسها، وليس خاصًا بـ Ollama كمُشغّل — تحقق دائمًا من أي أرقام مستخرجة مقابل البيانات المصدرية بغض النظر عن النموذج أو المُشغّل المستخدم.',
-          '**إجابة موحّدة واحدة عن "أي نموذج هو الأفضل".** يعتمد اختيار نموذج الرؤية المناسب عبر Ollama على المهمة: Qwen2.5-VL لعمل مستندات كثيف التعرف الضوئي، وMiniCPM-V للتعرف الضوئي بذاكرة VRAM أقل، وLlama 3.2 Vision للإجابة العامة عن أسئلة الصور، وMoondream لبصمة خفيفة. راجع [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama-2026) من PromptQuorum لإرشادات مفصّلة حسب المهمة.',
+          '**إجابة موحّدة واحدة عن "أي نموذج هو الأفضل".** يعتمد اختيار نموذج الرؤية المناسب عبر Ollama على المهمة: Qwen2.5-VL لعمل مستندات كثيف التعرف الضوئي، وMiniCPM-V للتعرف الضوئي بذاكرة VRAM أقل، وLlama 3.2 Vision للإجابة العامة عن أسئلة الصور، وMoondream لبصمة خفيفة. راجع [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama) من PromptQuorum لإرشادات مفصّلة حسب المهمة.',
         ],
       },
       alternatives: {
@@ -3246,7 +3246,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'يوفر Ollama منذ ديسمبر 2023 مسارًا بسيطًا فعليًا لتشغيل النماذج القادرة على الرؤية محليًا، وأبقت إعادة بناء محرك الوسائط المتعددة في مايو 2025 تلك التجربة محدّثة لعائلات نماذج أحدث مثل Llama 4 وGemma 3 وQwen2.5-VL وMistral Small 3.1 إلى جانب خيارات راسخة مثل LLaVA. ظل سير العمل الأساسي — `ollama pull` ثم `ollama run` مع مسار صورة في الطلب، أو نقطتا نهاية HTTP الموثقتان `/api/generate`/`/api/chat` — مستقرًا منذ إصدار v0.1.15 الأصلي، وهذا بحد ذاته نقطة لصالح Ollama لمن يبني فوقه. إنه ليس أداة تدريب، ولن يضاهي أحدث قدرة سحابية احتكارية متعددة الوسائط، لكن لفهم الصور بشكل خاص ومُستضاف ذاتيًا وبتكلفة هامشية صفرية، يظل واحدًا من أكثر نقاط الدخول العملية المتاحة. اقرن هذا الدليل مع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum للتعمق في نموذج محدد، أو [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama-2026) لاختيار النموذج حسب المهمة عبر مشهد نماذج الرؤية المحلية بأكمله.',
+          'يوفر Ollama منذ ديسمبر 2023 مسارًا بسيطًا فعليًا لتشغيل النماذج القادرة على الرؤية محليًا، وأبقت إعادة بناء محرك الوسائط المتعددة في مايو 2025 تلك التجربة محدّثة لعائلات نماذج أحدث مثل Llama 4 وGemma 3 وQwen2.5-VL وMistral Small 3.1 إلى جانب خيارات راسخة مثل LLaVA. ظل سير العمل الأساسي — `ollama pull` ثم `ollama run` مع مسار صورة في الطلب، أو نقطتا نهاية HTTP الموثقتان `/api/generate`/`/api/chat` — مستقرًا منذ إصدار v0.1.15 الأصلي، وهذا بحد ذاته نقطة لصالح Ollama لمن يبني فوقه. إنه ليس أداة تدريب، ولن يضاهي أحدث قدرة سحابية احتكارية متعددة الوسائط، لكن لفهم الصور بشكل خاص ومُستضاف ذاتيًا وبتكلفة هامشية صفرية، يظل واحدًا من أكثر نقاط الدخول العملية المتاحة. اقرن هذا الدليل مع [مراجعة LLaVA](/ar/power-local-llm/llava-review) من PromptQuorum للتعمق في نموذج محدد، أو [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama) لاختيار النموذج حسب المهمة عبر مشهد نماذج الرؤية المحلية بأكمله.',
       },
       sources: {
         id: 'sources',
@@ -3267,7 +3267,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         title: 'قراءات ذات صلة',
         items: [
           '[مراجعة LLaVA (2026)](/ar/power-local-llm/llava-review) — تعمّق مخصص في LLaVA تحديدًا، بما في ذلك تاريخه وتفاصيل الترخيص.',
-          '[نماذج الرؤية المحلية 2026: LLaVA وLlama 3.2 Vision وQwen3-VL وإعداد Ollama متعدد الوسائط](/ar/power-local-llm/local-vision-models-llava-ollama-2026) — مقارنة أوسع حسب المهمة بين نماذج الرؤية المحلية الحالية.',
+          '[نماذج الرؤية المحلية 2026: LLaVA وLlama 3.2 Vision وQwen3-VL وإعداد Ollama متعدد الوسائط](/ar/power-local-llm/local-vision-models-llava-ollama) — مقارنة أوسع حسب المهمة بين نماذج الرؤية المحلية الحالية.',
           '[أحدث إصدار من Ollama 2026: أفضل النماذج حسب حالة الاستخدام](/ar/local-llms/top-open-source-models-ollama) — كتالوج Ollama الأوسع من النماذج بما يتجاوز الرؤية، بما في ذلك النماذج النصية الأكثر شيوعًا.',
         ],
       },
@@ -3316,7 +3316,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
     title: 'Ollama视觉模型:如何真正在本地运行图像模型',
     seoTitle: 'Ollama视觉模型:实用运行指南',
     intro:
-      '基于[llama.cpp](https://github.com/ggml-org/llama.cpp)构建的本地模型运行工具Ollama,早在2023年12月的0.1.15版本中就加入了多模态(图像输入)支持,并在2025年5月将其重构为专门的多模态引擎。本指南是一份聚焦实践的参考资料,介绍如何真正通过Ollama运行具备视觉能力的模型:目前其[模型库](https://ollama.com/library)中列出了哪些模型、传递图像的真实CLI与HTTP API语法,以及Ollama不适合做什么的坦诚说明。如果想深入了解某个具体模型,请参阅PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review);若想不分运行工具、更广泛地比较所有本地视觉模型,请参阅[本地视觉模型指南](/zh/power-local-llm/local-vision-models-llava-ollama-2026)。',
+      '基于[llama.cpp](https://github.com/ggml-org/llama.cpp)构建的本地模型运行工具Ollama,早在2023年12月的0.1.15版本中就加入了多模态(图像输入)支持,并在2025年5月将其重构为专门的多模态引擎。本指南是一份聚焦实践的参考资料,介绍如何真正通过Ollama运行具备视觉能力的模型:目前其[模型库](https://ollama.com/library)中列出了哪些模型、传递图像的真实CLI与HTTP API语法,以及Ollama不适合做什么的坦诚说明。如果想深入了解某个具体模型,请参阅PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review);若想不分运行工具、更广泛地比较所有本地视觉模型,请参阅[本地视觉模型指南](/zh/power-local-llm/local-vision-models-llava-ollama)。',
     metaDescription:
       'Ollama视觉模型2026:通过Ollama运行具备图像能力模型的实用指南。真实的pull/run命令、使用base64图像的/api/generate JSON格式,以及实际列出的模型。',
     twitterDescription:
@@ -3622,7 +3622,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
           '**对模型进行微调或训练。** Ollama仅用于推理——它运行已训练好的模型权重,不提供训练或微调流程。如果你需要在自己的数据上微调一个视觉语言模型,需要使用另一套工具链(例如LLaVA原始仓库自带的训练脚本,或Hugging Face Transformers之类的框架)。',
           '**最前沿的专有多模态能力。** Ollama的模型库围绕开放权重模型构建。截至本次评测,GPT、Claude和Gemini的云端视觉API在复杂场景理解、手写识别和模糊图像方面通常领先于开放的本地模型——Ollama适合以零边际成本进行私有、自托管的图像处理,而不是用来匹配绝对最前沿的技术水平。',
           '**从图表和曲线图中精确提取数字。** 这是底层视觉语言模型本身的局限性,并非Ollama这一运行工具所特有——无论使用哪种模型或运行工具,都应始终将提取出的数字与原始数据进行核对。',
-          '**"哪个模型最好"这类问题没有统一答案。** 通过Ollama选择哪个视觉模型取决于具体任务:OCR密集型的文档处理适合Qwen2.5-VL,低VRAM下的OCR适合MiniCPM-V,通用图像问答适合Llama 3.2 Vision,而追求轻量则适合Moondream。按任务给出的详细建议请参见PromptQuorum的[本地视觉模型比较](/zh/power-local-llm/local-vision-models-llava-ollama-2026)。',
+          '**"哪个模型最好"这类问题没有统一答案。** 通过Ollama选择哪个视觉模型取决于具体任务:OCR密集型的文档处理适合Qwen2.5-VL,低VRAM下的OCR适合MiniCPM-V,通用图像问答适合Llama 3.2 Vision,而追求轻量则适合Moondream。按任务给出的详细建议请参见PromptQuorum的[本地视觉模型比较](/zh/power-local-llm/local-vision-models-llava-ollama)。',
         ],
       },
       alternatives: {
@@ -3716,7 +3716,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         id: 'verdict',
         title: '结论',
         content:
-          '自2023年12月以来,Ollama一直提供着一种真正简单的方式来本地运行具备视觉能力的模型,而其2025年5月的多模态引擎重构,让这种体验在LLaVA等成熟选项之外,对Llama 4、Gemma 3、Qwen2.5-VL、Mistral Small 3.1等较新模型系列同样保持最新。核心工作流程——先`ollama pull`,再在提示词中带上图像路径运行`ollama run`,或使用有文档记录的`/api/generate`/`/api/chat` HTTP端点——自最初的v0.1.15版本以来一直保持稳定,这对于在其之上进行构建的开发者而言本身就是一个优势。它不是训练工具,也无法匹敌最新的专有云端多模态能力,但对于私有、自托管且边际成本为零的图像理解需求而言,它仍是目前最实用的入门方式之一。若想深入了解某个具体模型,可搭配阅读PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review);若想在整个本地视觉模型格局中按任务选型,可参阅[本地视觉模型比较](/zh/power-local-llm/local-vision-models-llava-ollama-2026)。',
+          '自2023年12月以来,Ollama一直提供着一种真正简单的方式来本地运行具备视觉能力的模型,而其2025年5月的多模态引擎重构,让这种体验在LLaVA等成熟选项之外,对Llama 4、Gemma 3、Qwen2.5-VL、Mistral Small 3.1等较新模型系列同样保持最新。核心工作流程——先`ollama pull`,再在提示词中带上图像路径运行`ollama run`,或使用有文档记录的`/api/generate`/`/api/chat` HTTP端点——自最初的v0.1.15版本以来一直保持稳定,这对于在其之上进行构建的开发者而言本身就是一个优势。它不是训练工具,也无法匹敌最新的专有云端多模态能力,但对于私有、自托管且边际成本为零的图像理解需求而言,它仍是目前最实用的入门方式之一。若想深入了解某个具体模型,可搭配阅读PromptQuorum的[LLaVA评测](/zh/power-local-llm/llava-review);若想在整个本地视觉模型格局中按任务选型,可参阅[本地视觉模型比较](/zh/power-local-llm/local-vision-models-llava-ollama)。',
       },
       sources: {
         id: 'sources',
@@ -3737,7 +3737,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         title: '相关阅读',
         items: [
           '[LLaVA评测(2026)](/zh/power-local-llm/llava-review) —— 专门深入探讨LLaVA本身,包括其历史与许可细节。',
-          '[本地视觉模型2026:LLaVA、Llama 3.2 Vision、Qwen3-VL与Ollama多模态配置](/zh/power-local-llm/local-vision-models-llava-ollama-2026) —— 对当前本地视觉模型更广泛的按任务比较。',
+          '[本地视觉模型2026:LLaVA、Llama 3.2 Vision、Qwen3-VL与Ollama多模态配置](/zh/power-local-llm/local-vision-models-llava-ollama) —— 对当前本地视觉模型更广泛的按任务比较。',
           '[Ollama最新版本2026:按用例划分的最佳模型](/zh/local-llms/top-open-source-models-ollama) —— Ollama在视觉之外更广泛的模型目录,包括哪些文本模型最受欢迎。',
         ],
       },
@@ -3786,7 +3786,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
     title: 'Ollama 비전 모델: 이미지 모델을 로컬에서 실제로 실행하는 방법',
     seoTitle: 'Ollama 비전 모델: 실전 실행 가이드',
     intro:
-      '[llama.cpp](https://github.com/ggml-org/llama.cpp) 위에 구축된 로컬 모델 실행 도구인 Ollama는 2023년 12월 출시된 버전 0.1.15에서 멀티모달(이미지 입력) 지원을 추가했고, 2025년 5월에는 전용 멀티모달 엔진으로 재구축했다. 이 가이드는 Ollama로 비전 지원 모델을 실제로 실행하기 위한 실용적인 참고 자료다: 현재 [라이브러리](https://ollama.com/library)에 등록된 모델은 무엇인지, 이미지를 전달하는 실제 CLI 및 HTTP API 문법은 어떻게 되는지, 그리고 Ollama가 적합하지 않은 부분에 대한 솔직한 안내까지 다룬다. 특정 모델을 더 깊이 알고 싶다면 PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review)를, 실행 도구와 무관하게 로컬 비전 모델 전반을 비교하고 싶다면 [로컬 비전 모델 가이드](/ko/power-local-llm/local-vision-models-llava-ollama-2026)를 참고하라.',
+      '[llama.cpp](https://github.com/ggml-org/llama.cpp) 위에 구축된 로컬 모델 실행 도구인 Ollama는 2023년 12월 출시된 버전 0.1.15에서 멀티모달(이미지 입력) 지원을 추가했고, 2025년 5월에는 전용 멀티모달 엔진으로 재구축했다. 이 가이드는 Ollama로 비전 지원 모델을 실제로 실행하기 위한 실용적인 참고 자료다: 현재 [라이브러리](https://ollama.com/library)에 등록된 모델은 무엇인지, 이미지를 전달하는 실제 CLI 및 HTTP API 문법은 어떻게 되는지, 그리고 Ollama가 적합하지 않은 부분에 대한 솔직한 안내까지 다룬다. 특정 모델을 더 깊이 알고 싶다면 PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review)를, 실행 도구와 무관하게 로컬 비전 모델 전반을 비교하고 싶다면 [로컬 비전 모델 가이드](/ko/power-local-llm/local-vision-models-llava-ollama)를 참고하라.',
     metaDescription:
       'Ollama 비전 모델 2026: Ollama로 이미지 지원 모델을 실행하는 실전 가이드. 실제 pull/run 명령어, base64 이미지를 사용하는 /api/generate JSON 형식, 실제로 등록된 모델 목록.',
     twitterDescription:
@@ -4092,7 +4092,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
           '**모델 파인튜닝이나 학습.** Ollama는 추론 전용이다 — 학습된 모델 가중치를 실행할 뿐, 학습이나 파인튜닝 파이프라인을 제공하지 않는다. 자체 데이터로 비전 언어 모델을 파인튜닝해야 한다면, 원본 LLaVA 저장소 자체의 학습 스크립트나 Hugging Face Transformers 같은 프레임워크 등 별도의 도구 체인이 필요하다.',
           '**최첨단 독점 멀티모달 성능.** Ollama의 라이브러리는 오픈 웨이트 모델을 중심으로 구축되어 있다. 본 리뷰 작성 시점 기준, GPT, Claude, Gemini의 클라우드 비전 API는 복잡한 장면 이해, 손글씨 인식, 모호한 이미지 처리에서 일반적으로 오픈된 로컬 모델을 앞선다 — Ollama는 이미지당 한계 비용 제로로 프라이빗하게 자체 호스팅하는 용도에 적합하며, 절대적인 최첨단 성능을 따라잡기 위한 도구는 아니다.',
           '**차트와 그래프에서의 정확한 수치 추출.** 이는 Ollama라는 실행 도구 자체의 한계가 아니라 기반이 되는 비전 언어 모델 자체의 한계다 — 어떤 모델이나 실행 도구를 사용하든 추출한 수치는 항상 원본 데이터와 대조 확인해야 한다.',
-          '**"어떤 모델이 최고인가"에 대한 단일한 답.** Ollama에서 어떤 비전 모델이 적합한지는 작업에 따라 다르다: OCR 비중이 높은 문서 작업에는 Qwen2.5-VL, 낮은 VRAM에서의 OCR에는 MiniCPM-V, 범용 이미지 질의응답에는 Llama 3.2 Vision, 가장 가벼운 용도에는 Moondream이 적합하다. 작업별 세부 지침은 PromptQuorum의 [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama-2026)를 참고하라.',
+          '**"어떤 모델이 최고인가"에 대한 단일한 답.** Ollama에서 어떤 비전 모델이 적합한지는 작업에 따라 다르다: OCR 비중이 높은 문서 작업에는 Qwen2.5-VL, 낮은 VRAM에서의 OCR에는 MiniCPM-V, 범용 이미지 질의응답에는 Llama 3.2 Vision, 가장 가벼운 용도에는 Moondream이 적합하다. 작업별 세부 지침은 PromptQuorum의 [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama)를 참고하라.',
         ],
       },
       alternatives: {
@@ -4186,7 +4186,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         id: 'verdict',
         title: '결론',
         content:
-          'Ollama는 2023년 12월 이후 비전 지원 모델을 로컬에서 실행하는 진정으로 간단한 방법을 제공해왔으며, 2025년 5월의 멀티모달 엔진 재구축은 LLaVA 같은 기존 옵션과 나란히 Llama 4, Gemma 3, Qwen2.5-VL, Mistral Small 3.1 같은 최신 모델 계열에 대해서도 그 경험을 최신 상태로 유지했다. 핵심 워크플로우 — `ollama pull` 후 프롬프트에 이미지 경로를 넣어 `ollama run`을 실행하거나, 문서화된 `/api/generate`/`/api/chat` HTTP 엔드포인트를 사용하는 방식 — 는 최초의 v0.1.15 릴리스 이후 안정적으로 유지되어 왔으며, 이는 그 위에 무언가를 구축하려는 사람들에게 그 자체로 Ollama의 장점이다. 학습 도구는 아니며 최신 독점 클라우드 멀티모달 성능에는 미치지 못하지만, 프라이빗하고 자체 호스팅되며 한계 비용이 제로인 이미지 이해 용도로는 여전히 가장 실용적인 진입점 중 하나로 남아 있다. 특정 모델을 더 깊이 알고 싶다면 PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review)를, 전체 로컬 비전 모델 환경에서 작업별로 모델을 선택하고 싶다면 [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama-2026)를 함께 참고하라.',
+          'Ollama는 2023년 12월 이후 비전 지원 모델을 로컬에서 실행하는 진정으로 간단한 방법을 제공해왔으며, 2025년 5월의 멀티모달 엔진 재구축은 LLaVA 같은 기존 옵션과 나란히 Llama 4, Gemma 3, Qwen2.5-VL, Mistral Small 3.1 같은 최신 모델 계열에 대해서도 그 경험을 최신 상태로 유지했다. 핵심 워크플로우 — `ollama pull` 후 프롬프트에 이미지 경로를 넣어 `ollama run`을 실행하거나, 문서화된 `/api/generate`/`/api/chat` HTTP 엔드포인트를 사용하는 방식 — 는 최초의 v0.1.15 릴리스 이후 안정적으로 유지되어 왔으며, 이는 그 위에 무언가를 구축하려는 사람들에게 그 자체로 Ollama의 장점이다. 학습 도구는 아니며 최신 독점 클라우드 멀티모달 성능에는 미치지 못하지만, 프라이빗하고 자체 호스팅되며 한계 비용이 제로인 이미지 이해 용도로는 여전히 가장 실용적인 진입점 중 하나로 남아 있다. 특정 모델을 더 깊이 알고 싶다면 PromptQuorum의 [LLaVA 리뷰](/ko/power-local-llm/llava-review)를, 전체 로컬 비전 모델 환경에서 작업별로 모델을 선택하고 싶다면 [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama)를 함께 참고하라.',
       },
       sources: {
         id: 'sources',
@@ -4207,7 +4207,7 @@ def ask_vision_model(image_path: str, prompt: str, model: str = "llava") -> str:
         title: '관련 읽을거리',
         items: [
           '[LLaVA 리뷰(2026)](/ko/power-local-llm/llava-review) — LLaVA 자체를 심층적으로 다룬 리뷰로, 역사와 라이선스 관련 세부 사항을 포함한다.',
-          '[로컬 비전 모델 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL & Ollama 멀티모달 설정](/ko/power-local-llm/local-vision-models-llava-ollama-2026) — 현재의 로컬 비전 모델 전반을 작업별로 폭넓게 비교한다.',
+          '[로컬 비전 모델 2026: LLaVA, Llama 3.2 Vision, Qwen3-VL & Ollama 멀티모달 설정](/ko/power-local-llm/local-vision-models-llava-ollama) — 현재의 로컬 비전 모델 전반을 작업별로 폭넓게 비교한다.',
           '[Ollama 최신 버전 2026: 용도별 추천 모델](/ko/local-llms/top-open-source-models-ollama) — 비전 이외 영역까지 포함한 Ollama의 더 넓은 모델 카탈로그와 인기 텍스트 모델.',
         ],
       },

@@ -90,7 +90,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'How Large Landlords Are Handling Requests',
         content: [
           '**Large landlords decide case by case, and the practice is contested.** In January 2026 Vonovia agreed "without reservation" to an Aachen tenant\'s balcony system after a lawsuit supported by Deutsche Umwelthilfe (DUH); according to the DUH, Vonovia had demanded wind-load calculations, structural proofs and compliance with a vertical-glazing standard. The DUH wants Vonovia to revise its installation rules.',
-          '**A 17 July 2026 report by drweb.de, citing inside digital, quotes Vonovia\'s technical guideline as prohibiting battery storage on balcony systems on fire-protection grounds and says Vonovia confirmed the document is genuine; Deutsche Umwelthilfe and Verbraucherzentrale NRW call a blanket ban problematic. According to the same report, Vonovia also cites insurance questions and protection of the building fabric and calls the guideline checked and lawful.** These are positions reported by third parties, not court rulings on storage; see [Balcony Solar Batteries in 2027](/balcony-solar/balcony-solar-battery-storage-standard-2027) for the storage rules.',
+          '**A 17 July 2026 report by drweb.de, citing inside digital, quotes Vonovia\'s technical guideline as prohibiting battery storage on balcony systems on fire-protection grounds and says Vonovia confirmed the document is genuine; Deutsche Umwelthilfe and Verbraucherzentrale NRW call a blanket ban problematic. According to the same report, Vonovia also cites insurance questions and protection of the building fabric and calls the guideline checked and lawful.** These are positions reported by third parties, not court rulings on storage; see [Balcony Solar Batteries in 2027](/balcony-solar/balcony-solar-battery-storage-standard) for the storage rules.',
           '**On September 17, 2026 the DUH announced that it had filed an injunction suit against Vonovia\'s standard permission agreement ("Gestattungsvereinbarung") at the Oberlandesgericht Hamm; no ruling had been reported at that date.** According to the DUH, tenants with an outdoor socket must sign the agreement and accept an on-site inspection, bear the costs of any defects found and release Vonovia from liability, and drilling or routing cables indoors is generally not permitted for tenants without an outdoor socket. These are the DUH\'s descriptions of Vonovia\'s terms; PromptQuorum found no Vonovia statement on the suit.',
         ],
       },
@@ -274,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[What Is Balcony Solar?](/balcony-solar/what-is-balcony-solar) — includes the individual landlord/HOA permission FAQ',
           '[Balkonkraftwerk: Germany\'s Balcony Solar Rules](/balcony-solar/balkonkraftwerk-germany-rules) — registration, limits and the German regulatory backdrop',
-          '[Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — storage rules that landlord guidelines run into',
+          '[Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard) — storage rules that landlord guidelines run into',
           '[How to Register Balcony Solar](/balcony-solar/how-to-register-balcony-solar) — step-by-step registration',
         ],
       },
@@ -362,7 +362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيف تتعامل الشركات العقارية الكبيرة مع الطلبات',
         content: [
           '**تقرر الشركات العقارية الكبيرة كل حالة على حدة، والممارسة محل خلاف.** في يناير 2026 وافقت Vonovia «دون تحفظ» على منشأة شرفة لمستأجر في آخن بعد دعوى قضائية دعمتها Deutsche Umwelthilfe (DUH)؛ ووفق DUH كانت Vonovia قد طالبت بحسابات حمل الرياح وإثباتات إنشائية والامتثال لمعيار الزجاج الرأسي. وتريد DUH أن تراجع Vonovia قواعد التركيب لديها.',
-          '**ذكر تقرير نشره drweb.de في 17 يوليو 2026، نقلًا عن inside digital، أن الإرشادات الفنية لشركة Vonovia تحظر تخزين البطاريات على منشآت الشرفات لأسباب تتعلق بالحماية من الحريق، وأفاد بأن Vonovia أكدت صحة الوثيقة؛ وترى Deutsche Umwelthilfe وVerbraucherzentrale NRW أن الحظر الشامل إشكالي. ووفق التقرير نفسه، تشير Vonovia أيضًا إلى مسائل التأمين وحماية هيكل المبنى، وتصف الإرشادات بأنها مدقّقة ومتوافقة مع القانون.** هذه مواقف ينقلها أطراف ثالثة، وليست أحكامًا قضائية بشأن التخزين؛ وللاطلاع على قواعد التخزين انظر [بطاريات الطاقة الشمسية للشرفة في 2027](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**ذكر تقرير نشره drweb.de في 17 يوليو 2026، نقلًا عن inside digital، أن الإرشادات الفنية لشركة Vonovia تحظر تخزين البطاريات على منشآت الشرفات لأسباب تتعلق بالحماية من الحريق، وأفاد بأن Vonovia أكدت صحة الوثيقة؛ وترى Deutsche Umwelthilfe وVerbraucherzentrale NRW أن الحظر الشامل إشكالي. ووفق التقرير نفسه، تشير Vonovia أيضًا إلى مسائل التأمين وحماية هيكل المبنى، وتصف الإرشادات بأنها مدقّقة ومتوافقة مع القانون.** هذه مواقف ينقلها أطراف ثالثة، وليست أحكامًا قضائية بشأن التخزين؛ وللاطلاع على قواعد التخزين انظر [بطاريات الطاقة الشمسية للشرفة في 2027](/ar/balcony-solar/balcony-solar-battery-storage-standard).',
           '**في 17 سبتمبر 2026 أعلنت DUH أنها رفعت دعوى لوقف الممارسة ضد اتفاقية الإذن القياسية لدى Vonovia («Gestattungsvereinbarung») أمام Oberlandesgericht Hamm؛ ولم يُبلَّغ عن أي حكم حتى ذلك التاريخ.** وبحسب DUH، يجب على المستأجرين الذين لديهم مقبس خارجي توقيع الاتفاقية وقبول فحص ميداني وتحمّل تكاليف العيوب المكتشفة وإبراء ذمة Vonovia من المسؤولية، أما المستأجرون بلا مقبس خارجي فلا يُسمح لهم من حيث المبدأ بالحفر أو تمديد الكابلات داخل المسكن. هذه أوصاف DUH لشروط Vonovia؛ ولم تعثر PromptQuorum على بيان من Vonovia بشأن الدعوى.',
         ],
       },
@@ -546,7 +546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[ما هي الطاقة الشمسية للشرفة؟](/ar/balcony-solar/what-is-balcony-solar) — يتضمن الأسئلة الشائعة حول إذن المؤجّر وجمعية الملّاك',
           '[Balkonkraftwerk: قواعد الطاقة الشمسية للشرفة في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — التسجيل والحدود والإطار التنظيمي الألماني',
-          '[بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين التي تصطدم بها إرشادات المؤجّرين',
+          '[بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard) — قواعد التخزين التي تصطدم بها إرشادات المؤجّرين',
           '[كيفية تسجيل الطاقة الشمسية للشرفة](/ar/balcony-solar/how-to-register-balcony-solar) — التسجيل خطوة بخطوة',
         ],
       },
@@ -634,7 +634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wie große Vermieter mit Anfragen umgehen',
         content: [
           '**Große Vermieter entscheiden im Einzelfall, und die Praxis ist umstritten.** Im Januar 2026 stimmte Vonovia nach einer von der Deutschen Umwelthilfe (DUH) unterstützten Klage dem Balkonkraftwerk eines Aachener Mieters „vorbehaltlos“ zu; laut DUH hatte Vonovia zuvor Windlastberechnungen, statische Nachweise und die Einhaltung einer Norm für vertikale Verglasung verlangt. Die DUH fordert, dass Vonovia seine Montageregeln überarbeitet.',
-          '**Ein Bericht von drweb.de vom 17. Juli 2026 zitiert unter Berufung auf inside digital die technische Richtlinie von Vonovia mit einem Verbot von Batteriespeichern an Balkonanlagen aus Brandschutzgründen und gibt an, Vonovia habe die Echtheit des Dokuments bestätigt; die Deutsche Umwelthilfe und die Verbraucherzentrale NRW halten ein pauschales Verbot für problematisch. Laut demselben Bericht nennt Vonovia außerdem Versicherungsfragen und den Schutz der Bausubstanz und bezeichnet die Richtlinie als geprüft und gesetzeskonform.** Das sind von Dritten berichtete Positionen, keine Gerichtsurteile zu Speichern; zu den Speicherregeln siehe [Batteriespeicher für Balkonkraftwerke 2027](/de/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**Ein Bericht von drweb.de vom 17. Juli 2026 zitiert unter Berufung auf inside digital die technische Richtlinie von Vonovia mit einem Verbot von Batteriespeichern an Balkonanlagen aus Brandschutzgründen und gibt an, Vonovia habe die Echtheit des Dokuments bestätigt; die Deutsche Umwelthilfe und die Verbraucherzentrale NRW halten ein pauschales Verbot für problematisch. Laut demselben Bericht nennt Vonovia außerdem Versicherungsfragen und den Schutz der Bausubstanz und bezeichnet die Richtlinie als geprüft und gesetzeskonform.** Das sind von Dritten berichtete Positionen, keine Gerichtsurteile zu Speichern; zu den Speicherregeln siehe [Batteriespeicher für Balkonkraftwerke 2027](/de/balcony-solar/balcony-solar-battery-storage-standard).',
           '**Am 17. September 2026 gab die DUH bekannt, beim Oberlandesgericht Hamm eine Unterlassungsklage gegen die Gestattungsvereinbarung von Vonovia erhoben zu haben; zu diesem Zeitpunkt war kein Urteil berichtet.** Laut DUH müssen Mieter mit Außensteckdose die Vereinbarung unterschreiben und eine Vor-Ort-Prüfung dulden, die Kosten festgestellter Mängel tragen und Vonovia von der Haftung freistellen; Bohren und Kabelführung im Innenraum sind für Mieter ohne Außensteckdose grundsätzlich nicht gestattet. Das sind Darstellungen der DUH zu den Vonovia-Bedingungen; PromptQuorum hat keine Stellungnahme von Vonovia zur Klage gefunden.',
         ],
       },
@@ -818,7 +818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Was ist Balkonsolar?](/de/balcony-solar/what-is-balcony-solar) — mit der FAQ zur Zustimmung von Vermieter und Eigentümergemeinschaft',
           '[Balkonkraftwerk: Die deutschen Regeln](/de/balcony-solar/balkonkraftwerk-germany-rules) — Anmeldung, Grenzen und der deutsche Rechtsrahmen',
-          '[Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — Speicherregeln, auf die Vermieterrichtlinien stoßen',
+          '[Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard) — Speicherregeln, auf die Vermieterrichtlinien stoßen',
           '[Balkonkraftwerk anmelden](/de/balcony-solar/how-to-register-balcony-solar) — Anmeldung Schritt für Schritt',
         ],
       },
@@ -906,7 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cómo gestionan las solicitudes los grandes arrendadores',
         content: [
           '**Los grandes arrendadores deciden caso por caso, y la práctica es discutida.** En enero de 2026, Vonovia aceptó «sin reservas» la instalación de balcón de un inquilino de Aquisgrán tras una demanda apoyada por la Deutsche Umwelthilfe (DUH); según la DUH, Vonovia había exigido cálculos de carga de viento, justificantes estructurales y el cumplimiento de una norma de acristalamiento vertical. La DUH pide que Vonovia revise sus reglas de instalación.',
-          '**Un informe de drweb.de del 17 de julio de 2026, que cita a inside digital, recoge la directriz técnica de Vonovia como una prohibición del almacenamiento con baterías en instalaciones de balcón por motivos de protección contra incendios y señala que Vonovia confirmó la autenticidad del documento; la Deutsche Umwelthilfe y la Verbraucherzentrale NRW consideran problemática una prohibición general. Según el mismo informe, Vonovia alega también cuestiones de seguro y la protección de la estructura del edificio, y califica la directriz de revisada y conforme a la ley.** Son posturas recogidas por terceros, no sentencias sobre el almacenamiento; para las reglas de almacenamiento, consulta [Baterías para energía solar de balcón en 2027](/es/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**Un informe de drweb.de del 17 de julio de 2026, que cita a inside digital, recoge la directriz técnica de Vonovia como una prohibición del almacenamiento con baterías en instalaciones de balcón por motivos de protección contra incendios y señala que Vonovia confirmó la autenticidad del documento; la Deutsche Umwelthilfe y la Verbraucherzentrale NRW consideran problemática una prohibición general. Según el mismo informe, Vonovia alega también cuestiones de seguro y la protección de la estructura del edificio, y califica la directriz de revisada y conforme a la ley.** Son posturas recogidas por terceros, no sentencias sobre el almacenamiento; para las reglas de almacenamiento, consulta [Baterías para energía solar de balcón en 2027](/es/balcony-solar/balcony-solar-battery-storage-standard).',
           '**El 17 de septiembre de 2026 la DUH anunció que había presentado ante el Oberlandesgericht Hamm una demanda de cesación contra el acuerdo de autorización estándar de Vonovia («Gestattungsvereinbarung»); en esa fecha no se había informado de ninguna sentencia.** Según la DUH, los inquilinos con toma de corriente exterior deben firmar el acuerdo y aceptar una inspección in situ, asumir los costes de los defectos detectados y eximir a Vonovia de responsabilidad, y para los inquilinos sin toma exterior, en general no se permite taladrar ni pasar cables por el interior. Son descripciones de la DUH sobre las condiciones de Vonovia; PromptQuorum no encontró ninguna declaración de Vonovia sobre la demanda.',
         ],
       },
@@ -1090,7 +1090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[¿Qué es la energía solar de balcón?](/es/balcony-solar/what-is-balcony-solar) — incluye las preguntas frecuentes sobre el permiso del arrendador y la comunidad',
           '[Balkonkraftwerk: las reglas de Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — registro, límites y marco regulatorio alemán',
-          '[Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — reglas de almacenamiento con las que chocan las directrices de arrendadores',
+          '[Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard) — reglas de almacenamiento con las que chocan las directrices de arrendadores',
           '[Cómo registrar la energía solar de balcón](/es/balcony-solar/how-to-register-balcony-solar) — registro paso a paso',
         ],
       },
@@ -1178,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comment les grands bailleurs traitent les demandes',
         content: [
           '**Les grands bailleurs décident au cas par cas, et la pratique est contestée.** En janvier 2026, Vonovia a accepté « sans réserve » l\'installation de balcon d\'un locataire d\'Aix-la-Chapelle après une action en justice soutenue par la Deutsche Umwelthilfe (DUH) ; selon la DUH, Vonovia avait exigé des calculs de charge de vent, des justificatifs de structure et le respect d\'une norme de vitrage vertical. La DUH demande que Vonovia révise ses règles d\'installation.',
-          '**Un article de drweb.de du 17 juillet 2026, citant inside digital, cite la directive technique de Vonovia comme interdisant le stockage par batterie sur les installations de balcon pour des raisons de protection contre l\'incendie et indique que Vonovia a confirmé l\'authenticité du document ; la Deutsche Umwelthilfe et la Verbraucherzentrale NRW jugent problématique une interdiction générale. Selon le même rapport, Vonovia invoque aussi des questions d\'assurance et la protection du bâti et qualifie la directive de vérifiée et conforme à la loi.** Ce sont des positions rapportées par des tiers, pas des décisions de justice sur le stockage ; pour les règles de stockage, voir [Les batteries pour le solaire de balcon en 2027](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**Un article de drweb.de du 17 juillet 2026, citant inside digital, cite la directive technique de Vonovia comme interdisant le stockage par batterie sur les installations de balcon pour des raisons de protection contre l\'incendie et indique que Vonovia a confirmé l\'authenticité du document ; la Deutsche Umwelthilfe et la Verbraucherzentrale NRW jugent problématique une interdiction générale. Selon le même rapport, Vonovia invoque aussi des questions d\'assurance et la protection du bâti et qualifie la directive de vérifiée et conforme à la loi.** Ce sont des positions rapportées par des tiers, pas des décisions de justice sur le stockage ; pour les règles de stockage, voir [Les batteries pour le solaire de balcon en 2027](/fr/balcony-solar/balcony-solar-battery-storage-standard).',
           '**Le 17 septembre 2026, la DUH a annoncé avoir engagé devant l\'Oberlandesgericht Hamm une action en cessation contre l\'accord d\'autorisation type de Vonovia (« Gestattungsvereinbarung ») ; aucune décision n\'avait été rapportée à cette date.** Selon la DUH, les locataires disposant d\'une prise extérieure doivent signer l\'accord et accepter une inspection sur place, supporter le coût des défauts constatés et décharger Vonovia de toute responsabilité, et le perçage ou le passage de câbles à l\'intérieur n\'est en principe pas autorisé pour les locataires sans prise extérieure. Il s\'agit de descriptions de la DUH sur les conditions de Vonovia ; PromptQuorum n\'a trouvé aucune déclaration de Vonovia sur cette action.',
         ],
       },
@@ -1362,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Qu\'est-ce que le solaire de balcon ?](/fr/balcony-solar/what-is-balcony-solar) — avec la FAQ sur l\'accord du bailleur et de la copropriété',
           '[Balkonkraftwerk : les règles allemandes](/fr/balcony-solar/balkonkraftwerk-germany-rules) — enregistrement, limites et cadre réglementaire allemand',
-          '[Les batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — les règles de stockage auxquelles se heurtent les directives de bailleurs',
+          '[Les batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard) — les règles de stockage auxquelles se heurtent les directives de bailleurs',
           '[Comment déclarer un solaire de balcon](/fr/balcony-solar/how-to-register-balcony-solar) — l\'enregistrement pas à pas',
         ],
       },
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '大手貸主は申請にどう対応しているか',
         content: [
           '**大手貸主は個別に判断しており、その運用には争いがあります。** 2026年1月、Vonoviaは、Deutsche Umwelthilfe（DUH）が支援した訴訟を受けて、アーヘンの借主のバルコニー設備に「留保なく」同意しました。DUHによると、Vonoviaはそれまで、風荷重の計算、構造上の証明、垂直ガラス規格の順守を求めていました。DUHはVonoviaに設置ルールの見直しを求めています。',
-          '**drweb.deの2026年7月17日付の報道は、inside digitalを引用して、Vonoviaの技術ガイドラインが防火上の理由からバルコニー設備への蓄電池の設置を禁止していると伝え、Vonoviaがこの文書の真正性を認めたとしています。Deutsche UmwelthilfeとVerbraucherzentrale NRWは一律の禁止には問題があるとしています。同じ報道によると、Vonoviaは保険上の問題や建物の保護も理由に挙げ、このガイドラインは検査済みで適法だと説明しています。** これは第三者が伝える立場であり、蓄電池に関する裁判所の判断ではありません。蓄電池のルールは[2027年のバルコニーソーラー用蓄電池](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027)をご覧ください。',
+          '**drweb.deの2026年7月17日付の報道は、inside digitalを引用して、Vonoviaの技術ガイドラインが防火上の理由からバルコニー設備への蓄電池の設置を禁止していると伝え、Vonoviaがこの文書の真正性を認めたとしています。Deutsche UmwelthilfeとVerbraucherzentrale NRWは一律の禁止には問題があるとしています。同じ報道によると、Vonoviaは保険上の問題や建物の保護も理由に挙げ、このガイドラインは検査済みで適法だと説明しています。** これは第三者が伝える立場であり、蓄電池に関する裁判所の判断ではありません。蓄電池のルールは[2027年のバルコニーソーラー用蓄電池](/ja/balcony-solar/balcony-solar-battery-storage-standard)をご覧ください。',
           '**2026年9月17日、DUHはVonoviaの標準的な承諾契約（「Gestattungsvereinbarung」）に対する差止訴訟をOberlandesgericht Hammに提起したと発表しました。この時点で判決は報じられていません。** DUHによると、屋外コンセントのある借主は契約への署名と現地検査の受け入れ、発見された不具合の費用負担、Vonoviaの責任の免除に応じる必要があり、屋外コンセントのない借主には、室内での穴あけやケーブル配線は原則として認められません。これらはVonoviaの条件に関するDUHの説明であり、本訴訟についてVonovia側の声明は確認できていません。',
         ],
       },
@@ -1474,7 +1474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'b2b-channel',
         title: '一括調達というチャネル',
         content: [
-          '**原則として、住宅会社はメーカーや施工業者にとって、一般消費者向けの小売とは別の販売チャネルです。** 基本契約や大量発注により、より大きく長期の受注になる可能性があります。ただし、PromptQuorumが読んだ情報源では、ドイツでの主な経路は依然としてBGB第554条に基づく借主からの申し出であり、貸主が設置するプログラムや台数は見つかりませんでした。住宅協同組合も一つの経路で、2026年11月25日のBGHプレスリリース（VIII ZR 248/25）によると、協同組合の借主も原則として§ 554 BGBを援用できます。日本については、[ギズモード・ジャパン](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)（2026年10月27日）が東京都の委託調査を紹介し、マンションのバルコニーは法律上「共用部分」で、住人には「専用使用権」があるだけであり、避難経路でもあると伝えています。詳しくは[日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status-2027)をご覧ください。',
+          '**原則として、住宅会社はメーカーや施工業者にとって、一般消費者向けの小売とは別の販売チャネルです。** 基本契約や大量発注により、より大きく長期の受注になる可能性があります。ただし、PromptQuorumが読んだ情報源では、ドイツでの主な経路は依然としてBGB第554条に基づく借主からの申し出であり、貸主が設置するプログラムや台数は見つかりませんでした。住宅協同組合も一つの経路で、2026年11月25日のBGHプレスリリース（VIII ZR 248/25）によると、協同組合の借主も原則として§ 554 BGBを援用できます。日本については、[ギズモード・ジャパン](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)（2026年10月27日）が東京都の委託調査を紹介し、マンションのバルコニーは法律上「共用部分」で、住人には「専用使用権」があるだけであり、避難経路でもあると伝えています。詳しくは[日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status)をご覧ください。',
         ],
       },
       sources: {
@@ -1630,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[バルコニーソーラーとは？](/ja/balcony-solar/what-is-balcony-solar) — 貸主・管理組合の許可に関するFAQを含みます',
           '[Balkonkraftwerk：ドイツのバルコニーソーラー規則](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 登録、上限、ドイツの規制の枠組み',
-          '[2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — 貸主のガイドラインがぶつかる蓄電池のルール',
+          '[2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard) — 貸主のガイドラインがぶつかる蓄電池のルール',
           '[バルコニーソーラーの登録方法](/ja/balcony-solar/how-to-register-balcony-solar) — 登録の手順',
         ],
       },
@@ -1714,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '대형 임대인이 요청을 다루는 방식',
         content: [
           '**대형 임대인은 사안별로 판단하며, 그 관행에는 다툼이 있습니다.** 2026년 1월 Vonovia는 Deutsche Umwelthilfe(DUH)가 지원한 소송 이후 아헨 세입자의 발코니 설비에 "유보 없이" 동의했습니다. DUH에 따르면 Vonovia는 그 전까지 풍하중 계산, 구조 증명, 수직 유리 규격 준수를 요구했습니다. DUH는 Vonovia가 설치 규칙을 수정하기를 요구합니다.',
-          '**drweb.de의 2026년 7월 17일 보도는 inside digital을 인용하여 Vonovia의 기술 지침이 화재 방지를 이유로 발코니 설비에 배터리 저장장치를 금지한다고 전하며 Vonovia가 해당 문서가 진본임을 확인했다고 밝힙니다. Deutsche Umwelthilfe와 Verbraucherzentrale NRW는 일괄 금지가 문제라고 봅니다. 같은 보도에 따르면 Vonovia는 보험 문제와 건물 보호도 이유로 들며 해당 지침이 검토를 거쳤고 적법하다고 설명합니다.** 이는 제3자가 전하는 입장이며, 저장장치에 대한 법원 판결이 아닙니다. 저장장치 규정은 [2027년 발코니 태양광 배터리](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027)를 참고하십시오.',
+          '**drweb.de의 2026년 7월 17일 보도는 inside digital을 인용하여 Vonovia의 기술 지침이 화재 방지를 이유로 발코니 설비에 배터리 저장장치를 금지한다고 전하며 Vonovia가 해당 문서가 진본임을 확인했다고 밝힙니다. Deutsche Umwelthilfe와 Verbraucherzentrale NRW는 일괄 금지가 문제라고 봅니다. 같은 보도에 따르면 Vonovia는 보험 문제와 건물 보호도 이유로 들며 해당 지침이 검토를 거쳤고 적법하다고 설명합니다.** 이는 제3자가 전하는 입장이며, 저장장치에 대한 법원 판결이 아닙니다. 저장장치 규정은 [2027년 발코니 태양광 배터리](/ko/balcony-solar/balcony-solar-battery-storage-standard)를 참고하십시오.',
           '**2026년 9월 17일 DUH는 Vonovia의 표준 허가 계약(「Gestattungsvereinbarung」)에 대한 금지 소송을 Oberlandesgericht Hamm에 제기했다고 발표했으며, 그 시점에 판결은 보도되지 않았습니다.** DUH에 따르면 실외 콘센트가 있는 세입자는 계약에 서명하고 현장 점검을 받아들이며, 발견된 하자의 비용을 부담하고 Vonovia의 책임을 면제해야 합니다. 실외 콘센트가 없는 세입자에게는 실내 천공이나 케이블 배선이 원칙적으로 허용되지 않습니다. 이는 Vonovia의 조건에 대한 DUH의 설명이며, 이 소송에 대한 Vonovia의 입장은 확인하지 못했습니다.',
         ],
       },
@@ -1898,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[발코니 태양광이란?](/ko/balcony-solar/what-is-balcony-solar) — 임대인·관리조합 허가에 관한 FAQ 포함',
           '[Balkonkraftwerk: 독일 발코니 태양광 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 등록, 한도, 독일의 규제 배경',
-          '[2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 임대인 지침이 부딪히는 저장장치 규정',
+          '[2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard) — 임대인 지침이 부딪히는 저장장치 규정',
           '[발코니 태양광 등록 방법](/ko/balcony-solar/how-to-register-balcony-solar) — 단계별 등록',
         ],
       },
@@ -1986,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como grandes locadores tratam os pedidos',
         content: [
           '**Grandes locadores decidem caso a caso, e a prática é contestada.** Em janeiro de 2026, a Vonovia concordou "sem reservas" com o sistema de varanda de um inquilino de Aachen após uma ação apoiada pela Deutsche Umwelthilfe (DUH); segundo a DUH, a Vonovia havia exigido cálculos de carga de vento, comprovações estruturais e cumprimento de uma norma de envidraçamento vertical. A DUH quer que a Vonovia revise suas regras de instalação.',
-          '**Uma reportagem do drweb.de de 17 de julho de 2026, citando o inside digital, cita a diretriz técnica da Vonovia como proibindo o armazenamento em baterias em instalações de varanda por motivos de proteção contra incêndio e informa que a Vonovia confirmou a autenticidade do documento; a Deutsche Umwelthilfe e a Verbraucherzentrale NRW consideram problemática uma proibição geral. Segundo o mesmo relatório, a Vonovia cita também questões de seguro e a proteção da estrutura do edifício e descreve a diretriz como examinada e conforme à lei.** São posições relatadas por terceiros, não decisões judiciais sobre armazenamento; para as regras de armazenamento, veja [Baterias para energia solar de varanda em 2027](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          '**Uma reportagem do drweb.de de 17 de julho de 2026, citando o inside digital, cita a diretriz técnica da Vonovia como proibindo o armazenamento em baterias em instalações de varanda por motivos de proteção contra incêndio e informa que a Vonovia confirmou a autenticidade do documento; a Deutsche Umwelthilfe e a Verbraucherzentrale NRW consideram problemática uma proibição geral. Segundo o mesmo relatório, a Vonovia cita também questões de seguro e a proteção da estrutura do edifício e descreve a diretriz como examinada e conforme à lei.** São posições relatadas por terceiros, não decisões judiciais sobre armazenamento; para as regras de armazenamento, veja [Baterias para energia solar de varanda em 2027](/pt/balcony-solar/balcony-solar-battery-storage-standard).',
           '**Em 17 de setembro de 2026, a DUH anunciou ter ajuizado no Oberlandesgericht Hamm uma ação inibitória contra o acordo de autorização padrão da Vonovia («Gestattungsvereinbarung»); nenhuma decisão havia sido relatada nessa data.** Segundo a DUH, inquilinos com tomada externa precisam assinar o acordo e aceitar uma inspeção no local, arcar com os custos de defeitos encontrados e isentar a Vonovia de responsabilidade, e furar paredes ou passar cabos por dentro, em regra, não é permitido a inquilinos sem tomada externa. São descrições da DUH sobre as condições da Vonovia; a PromptQuorum não encontrou nenhuma manifestação da Vonovia sobre a ação.',
         ],
       },
@@ -2170,7 +2170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[O que é energia solar de varanda?](/pt/balcony-solar/what-is-balcony-solar) — inclui o FAQ sobre a permissão de locador e condomínio',
           '[Balkonkraftwerk: as regras da Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — registro, limites e o quadro regulatório alemão',
-          '[Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras de armazenamento com que as diretrizes de locadores colidem',
+          '[Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard) — regras de armazenamento com que as diretrizes de locadores colidem',
           '[Como registrar a energia solar de varanda](/pt/balcony-solar/how-to-register-balcony-solar) — registro passo a passo',
         ],
       },
@@ -2254,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '大型房东如何处理申请',
         content: [
           '**大型房东逐案决定，其做法也存在争议。** 2026年1月，在Deutsche Umwelthilfe（DUH）支持的诉讼之后，Vonovia对亚琛一名租户的阳台系统表示“无保留”同意；据DUH称，此前Vonovia曾要求提供风荷载计算、结构证明并符合垂直玻璃幕规范。DUH希望Vonovia修订其安装规则。',
-          '**drweb.de在2026年7月17日的报道援引inside digital，称Vonovia的技术指南以防火为由禁止在阳台系统上安装电池储能，并称Vonovia确认该文件属实；Deutsche Umwelthilfe和Verbraucherzentrale NRW认为一刀切的禁令有问题。同一报道称，Vonovia还提到保险问题和建筑本体保护，并称该指南已经审查且合法。** 这些是第三方转述的立场，而非法院对储能作出的判决；储能规则参见[2027年阳台光伏电池](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027)。',
+          '**drweb.de在2026年7月17日的报道援引inside digital，称Vonovia的技术指南以防火为由禁止在阳台系统上安装电池储能，并称Vonovia确认该文件属实；Deutsche Umwelthilfe和Verbraucherzentrale NRW认为一刀切的禁令有问题。同一报道称，Vonovia还提到保险问题和建筑本体保护，并称该指南已经审查且合法。** 这些是第三方转述的立场，而非法院对储能作出的判决；储能规则参见[2027年阳台光伏电池](/zh/balcony-solar/balcony-solar-battery-storage-standard)。',
           '**2026年9月17日，DUH宣布已就Vonovia的标准许可协议（“Gestattungsvereinbarung”）向Oberlandesgericht Hamm提起禁令之诉；截至当日尚无判决的报道。** 据DUH称，有室外插座的租户必须签署该协议并接受现场检查，承担发现缺陷的费用，并免除Vonovia的责任；对于没有室外插座的租户，原则上不允许在室内钻孔或布线。以上是DUH对Vonovia条件的描述；PromptQuorum未找到Vonovia就该诉讼发表的声明。',
         ],
       },
@@ -2438,7 +2438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[什么是阳台光伏？](/zh/balcony-solar/what-is-balcony-solar) — 包含关于房东和业主团体许可的常见问题',
           '[Balkonkraftwerk：德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 登记、上限与德国监管背景',
-          '[2027年阳台光伏电池：会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 房东指南所涉及的储能规则',
+          '[2027年阳台光伏电池：会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard) — 房东指南所涉及的储能规则',
           '[如何登记阳台光伏](/zh/balcony-solar/how-to-register-balcony-solar) — 分步登记',
         ],
       },

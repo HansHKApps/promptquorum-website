@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Best DeepSeek Distill for Your GPU](/prompt-bites/best-deepseek-distill-for-your-gpu) — match your card to a distill plus the Ollama command',
           '[DeepSeek-R1 Distill VRAM Cheatsheet](/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — every distill by quant with VRAM and min-GPU',
           '[DeepSeek-V3 Local Hardware Requirements](/prompt-bites/deepseek-v3-local-hardware-requirements) — why the 671B V3 chat model is also off-limits at home',
-          '[Does Local DeepSeek Solve the China Data Problem?](/local-llms/deepseek-local-china-data-privacy-2026) — the privacy angle on self-hosting open weights',
+          '[Does Local DeepSeek Solve the China Data Problem?](/local-llms/deepseek-local-china-data-privacy) — the privacy angle on self-hosting open weights',
         ],
       },
       updateLog: {
@@ -537,7 +537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bestes DeepSeek-Distill für Ihre GPU](/de/prompt-bites/best-deepseek-distill-for-your-gpu) — passen Sie Ihre Karte zu einem Distill plus dem Ollama-Befehl',
           '[DeepSeek-R1-Distill VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — jedes Distill nach Quant mit VRAM und Mindest-GPU',
           '[DeepSeek-V3 Lokale Hardware-Anforderungen](/de/prompt-bites/deepseek-v3-local-hardware-requirements) — warum auch das 671B-V3-Chat-Modell zu Hause tabu ist',
-          '[Löst lokales DeepSeek das China-Datenproblem?](/de/local-llms/deepseek-local-china-data-privacy-2026) — der Datenschutz-Blickwinkel beim Self-Hosting offener Gewichte',
+          '[Löst lokales DeepSeek das China-Datenproblem?](/de/local-llms/deepseek-local-china-data-privacy) — der Datenschutz-Blickwinkel beim Self-Hosting offener Gewichte',
         ],
       },
       updateLog: {
@@ -811,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Meilleur distill DeepSeek pour votre GPU](/fr/prompt-bites/best-deepseek-distill-for-your-gpu) — associez votre carte à un distill plus la commande Ollama',
           '[Aide-mémoire VRAM des distills DeepSeek-R1](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — chaque distill par quant avec VRAM et GPU minimal',
           '[Configuration matérielle locale de DeepSeek-V3](/fr/prompt-bites/deepseek-v3-local-hardware-requirements) — pourquoi le modèle de chat V3 671B est aussi inaccessible chez soi',
-          '[DeepSeek local résout-il le problème des données chinoises ?](/fr/local-llms/deepseek-local-china-data-privacy-2026) — l\'angle confidentialité de l\'auto-hébergement de poids ouverts',
+          '[DeepSeek local résout-il le problème des données chinoises ?](/fr/local-llms/deepseek-local-china-data-privacy) — l\'angle confidentialité de l\'auto-hébergement de poids ouverts',
         ],
       },
       updateLog: {
@@ -1088,7 +1088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[あなたのGPUに最適なDeepSeek蒸留版](/ja/prompt-bites/best-deepseek-distill-for-your-gpu) — お使いのカードを蒸留版に合わせ、Ollamaコマンドも紹介',
           '[DeepSeek-R1蒸留版VRAMチートシート](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — 各蒸留版を量子化別にVRAMと最小GPUで一覧',
           '[DeepSeek-V3 ローカルハードウェア要件](/ja/prompt-bites/deepseek-v3-local-hardware-requirements) — 671BのV3チャットモデルも自宅では使えない理由',
-          '[ローカルのDeepSeekは中国データ問題を解決するか？](/ja/local-llms/deepseek-local-china-data-privacy-2026) — オープンウェイトをセルフホストするプライバシーの観点',
+          '[ローカルのDeepSeekは中国データ問題を解決するか？](/ja/local-llms/deepseek-local-china-data-privacy) — オープンウェイトをセルフホストするプライバシーの観点',
         ],
       },
       updateLog: {
@@ -1362,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[适合你 GPU 的最佳 DeepSeek 蒸馏版](/zh/prompt-bites/best-deepseek-distill-for-your-gpu)——把你的显卡匹配到一个蒸馏版并附 Ollama 命令',
           '[DeepSeek-R1 蒸馏版显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)——每个蒸馏版按量化列出显存与最低 GPU',
           '[DeepSeek-V3 本地硬件要求](/zh/prompt-bites/deepseek-v3-local-hardware-requirements)——为什么 671B 的 V3 对话模型在家同样无法运行',
-          '[本地 DeepSeek 能解决中国数据问题吗？](/zh/local-llms/deepseek-local-china-data-privacy-2026)——自托管开源权重的隐私视角',
+          '[本地 DeepSeek 能解决中国数据问题吗？](/zh/local-llms/deepseek-local-china-data-privacy)——自托管开源权重的隐私视角',
         ],
       },
       updateLog: {
@@ -1636,7 +1636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Mejor distill de DeepSeek para tu GPU](/es/prompt-bites/best-deepseek-distill-for-your-gpu): empareja tu tarjeta con un distill más el comando de Ollama',
           '[Chuleta de VRAM de los distills de DeepSeek-R1](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet): cada distill por cuantización con VRAM y GPU mínima',
           '[Requisitos de hardware local de DeepSeek-V3](/es/prompt-bites/deepseek-v3-local-hardware-requirements): por qué el modelo de chat V3 671B también está fuera de alcance en casa',
-          '[¿Resuelve el DeepSeek local el problema de los datos de China?](/es/local-llms/deepseek-local-china-data-privacy-2026): el ángulo de privacidad de autoalojar pesos abiertos',
+          '[¿Resuelve el DeepSeek local el problema de los datos de China?](/es/local-llms/deepseek-local-china-data-privacy): el ángulo de privacidad de autoalojar pesos abiertos',
         ],
       },
       updateLog: {
@@ -1910,7 +1910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Melhor distill do DeepSeek para a sua GPU](/pt/prompt-bites/best-deepseek-distill-for-your-gpu) — combine a sua placa de vídeo com um distill mais o comando do Ollama',
           '[Tabela rápida de VRAM dos distills do DeepSeek-R1](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — cada distill por quantização com VRAM e GPU mínima',
           '[Requisitos de hardware local do DeepSeek-V3](/pt/prompt-bites/deepseek-v3-local-hardware-requirements) — por que o modelo de chat V3 671B também é inviável em casa',
-          '[O DeepSeek local resolve o problema dos dados da China?](/pt/local-llms/deepseek-local-china-data-privacy-2026) — o ângulo de privacidade de hospedar pesos abertos por conta própria',
+          '[O DeepSeek local resolve o problema dos dados da China?](/pt/local-llms/deepseek-local-china-data-privacy) — o ângulo de privacidade de hospedar pesos abertos por conta própria',
         ],
       },
       updateLog: {
@@ -2184,7 +2184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[أفضل نسخة DeepSeek مقطّرة لـ GPU لديك](/ar/prompt-bites/best-deepseek-distill-for-your-gpu) — طابق بطاقتك مع نسخة مقطّرة مع أمر Ollama',
           '[ورقة VRAM المرجعية للنسخ المقطّرة من DeepSeek-R1](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — كل نسخة مقطّرة حسب التكميم مع VRAM وأدنى GPU',
           '[متطلبات العتاد المحلي لـ DeepSeek-V3](/ar/prompt-bites/deepseek-v3-local-hardware-requirements) — لماذا نموذج المحادثة V3 671B أيضًا غير متاح في المنزل',
-          '[هل يحل DeepSeek المحلي مشكلة بيانات الصين؟](/ar/local-llms/deepseek-local-china-data-privacy-2026) — زاوية الخصوصية في الاستضافة الذاتية للأوزان المفتوحة',
+          '[هل يحل DeepSeek المحلي مشكلة بيانات الصين؟](/ar/local-llms/deepseek-local-china-data-privacy) — زاوية الخصوصية في الاستضافة الذاتية للأوزان المفتوحة',
         ],
       },
       updateLog: {
@@ -2461,7 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[당신의 GPU에 맞는 최고의 DeepSeek 디스틸](/ko/prompt-bites/best-deepseek-distill-for-your-gpu) — 당신의 카드를 디스틸에 맞추고 Ollama 명령도 안내',
           '[DeepSeek-R1 디스틸 VRAM 치트시트](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — 각 디스틸을 양자화별 VRAM과 최소 GPU로 정리',
           '[DeepSeek-V3 로컬 하드웨어 요구 사항](/ko/prompt-bites/deepseek-v3-local-hardware-requirements) — 671B V3 챗 모델도 집에서 쓸 수 없는 이유',
-          '[로컬 DeepSeek가 중국 데이터 문제를 해결하는가?](/ko/local-llms/deepseek-local-china-data-privacy-2026) — 오픈 웨이트를 자체 호스팅하는 프라이버시 관점',
+          '[로컬 DeepSeek가 중국 데이터 문제를 해결하는가?](/ko/local-llms/deepseek-local-china-data-privacy) — 오픈 웨이트를 자체 호스팅하는 프라이버시 관점',
         ],
       },
       updateLog: {

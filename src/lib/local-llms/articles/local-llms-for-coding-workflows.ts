@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Prompt Engineering for Local Models](/local-llms/prompt-engineering-for-local-models) — Templates, sampling and structured output.",
           "[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) — Model comparison for coding.",
           "[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — GPU and memory requirements.",
-          "[Local RAG for Code Search](/local-llms/local-rag-2026) — Search existing code by meaning.",
+          "[Local RAG for Code Search](/local-llms/local-rag) — Search existing code by meaning.",
           "[Private Local AI for Business](/local-llms/private-local-ai-for-business) — Deployment and compliance considerations."
         ]
       },
@@ -893,7 +893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Prompt Engineering für lokale Modelle](/de/local-llms/prompt-engineering-for-local-models) — Templates, Sampling und strukturierte Ausgabe.",
           "[Beste lokale LLMs zum Programmieren](/de/local-llms/best-local-llms-for-coding) — Modellvergleich für Coding.",
           "[Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide) — GPU- und Speicheranforderungen.",
-          "[Lokales RAG für die Codesuche](/de/local-llms/local-rag-2026) — Vorhandenen Code nach Bedeutung durchsuchen.",
+          "[Lokales RAG für die Codesuche](/de/local-llms/local-rag) — Vorhandenen Code nach Bedeutung durchsuchen.",
           "[Private lokale KI für Unternehmen](/de/local-llms/private-local-ai-for-business) — Hinweise zu Betrieb und Compliance."
         ]
       },
@@ -1436,7 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Prompt engineering pour modèles locaux](/fr/local-llms/prompt-engineering-for-local-models) — Templates, sampling et sortie structurée.",
           "[Meilleurs LLM locaux pour coder](/fr/local-llms/best-local-llms-for-coding) — Comparatif de modèles pour le code.",
           "[Guide matériel pour LLM locaux](/fr/local-llms/local-llm-hardware-guide) — Besoins en GPU et en mémoire.",
-          "[RAG local pour la recherche de code](/fr/local-llms/local-rag-2026) — Chercher dans le code existant par le sens.",
+          "[RAG local pour la recherche de code](/fr/local-llms/local-rag) — Chercher dans le code existant par le sens.",
           "[IA locale privée pour l’entreprise](/fr/local-llms/private-local-ai-for-business) — Déploiement et conformité."
         ]
       },
@@ -1979,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[ローカルモデルのプロンプト設計](/ja/local-llms/prompt-engineering-for-local-models) — テンプレート、サンプリング、構造化出力。",
           "[コーディング向けの最適なローカルLLM](/ja/local-llms/best-local-llms-for-coding) — コーディング向けモデルの比較。",
           "[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — GPUとメモリの要件。",
-          "[コード検索のためのローカルRAG](/ja/local-llms/local-rag-2026) — 既存コードを意味で検索する。",
+          "[コード検索のためのローカルRAG](/ja/local-llms/local-rag) — 既存コードを意味で検索する。",
           "[企業向けプライベートローカルAI](/ja/local-llms/private-local-ai-for-business) — 導入とコンプライアンス。"
         ]
       },
@@ -2522,7 +2522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[本地模型的提示词工程](/zh/local-llms/prompt-engineering-for-local-models) — 模板、采样与结构化输出。",
           "[适合编程的最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) — 编程模型对比。",
           "[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) — GPU与内存要求。",
-          "[用于代码搜索的本地RAG](/zh/local-llms/local-rag-2026) — 按语义搜索现有代码。",
+          "[用于代码搜索的本地RAG](/zh/local-llms/local-rag) — 按语义搜索现有代码。",
           "[企业私有本地AI](/zh/local-llms/private-local-ai-for-business) — 部署与合规。"
         ]
       },
@@ -3065,7 +3065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Prompt engineering para modelos locales](/es/local-llms/prompt-engineering-for-local-models) — Plantillas, sampling y salida estructurada.",
           "[Mejores LLMs locales para programar](/es/local-llms/best-local-llms-for-coding) — Comparativa de modelos para código.",
           "[Guía de hardware para LLMs locales](/es/local-llms/local-llm-hardware-guide) — Requisitos de GPU y memoria.",
-          "[RAG local para buscar en código](/es/local-llms/local-rag-2026) — Busca en el código existente por significado.",
+          "[RAG local para buscar en código](/es/local-llms/local-rag) — Busca en el código existente por significado.",
           "[IA local privada para empresas](/es/local-llms/private-local-ai-for-business) — Despliegue y cumplimiento."
         ]
       },
@@ -3608,7 +3608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[هندسة الأوامر للنماذج المحلية](/ar/local-llms/prompt-engineering-for-local-models) — القوالب وأخذ العينات والمخرجات المنظّمة.",
           "[أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) — مقارنة النماذج للبرمجة.",
           "[دليل عتاد نماذج LLM المحلية](/ar/local-llms/local-llm-hardware-guide) — متطلبات وحدة المعالجة الرسومية والذاكرة.",
-          "[RAG المحلي للبحث في الشيفرة](/ar/local-llms/local-rag-2026) — ابحث في الشيفرة الحالية بالمعنى.",
+          "[RAG المحلي للبحث في الشيفرة](/ar/local-llms/local-rag) — ابحث في الشيفرة الحالية بالمعنى.",
           "[ذكاء اصطناعي محلي خاص للأعمال](/ar/local-llms/private-local-ai-for-business) — النشر والامتثال."
         ]
       },
@@ -4151,7 +4151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Prompt engineering para modelos locais](/pt/local-llms/prompt-engineering-for-local-models) — Templates, sampling e saída estruturada.",
           "[Melhores LLMs locais para programar](/pt/local-llms/best-local-llms-for-coding) — Comparação de modelos para código.",
           "[Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) — Requisitos de GPU e memória.",
-          "[RAG local para busca em código](/pt/local-llms/local-rag-2026) — Pesquise o código existente por significado.",
+          "[RAG local para busca em código](/pt/local-llms/local-rag) — Pesquise o código existente por significado.",
           "[IA local privada para empresas](/pt/local-llms/private-local-ai-for-business) — Implantação e conformidade."
         ]
       },
@@ -4694,7 +4694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[로컬 모델 프롬프트 엔지니어링](/ko/local-llms/prompt-engineering-for-local-models) — 템플릿, 샘플링, 구조화된 출력.",
           "[코딩에 가장 좋은 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) — 코딩용 모델 비교.",
           "[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — GPU와 메모리 요구 사항.",
-          "[코드 검색을 위한 로컬 RAG](/ko/local-llms/local-rag-2026) — 기존 코드를 의미로 검색.",
+          "[코드 검색을 위한 로컬 RAG](/ko/local-llms/local-rag) — 기존 코드를 의미로 검색.",
           "[기업용 프라이빗 로컬 AI](/ko/local-llms/private-local-ai-for-business) — 배포와 규정 준수."
         ]
       },

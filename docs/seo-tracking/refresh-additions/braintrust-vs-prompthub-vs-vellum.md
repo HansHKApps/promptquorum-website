@@ -29,7 +29,7 @@
 - Many teams can start with one tool and add a second only when a clear gap appears.
 - Each of the Four Tools Solves a Different Problem
 - **Braintrust, PromptHub, Vellum and Promptfoo overlap, but they start from different jobs.** Braintrust starts from measuring output quality, PromptHub from storing and versioning prompts, Vellum's developer platform from building and deploying prompt workflows, and Promptfoo from automated testing.
-- For a wider overview see [Best Prompt Engineering Tools](/prompt-engineering/best-prompt-engineering-tools-2026) and [Best Prompt Optimization Tools for Teams](/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- For a wider overview see [Best Prompt Engineering Tools](/prompt-engineering/best-prompt-engineering-tools) and [Best Prompt Optimization Tools for Teams](/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust measures, PromptHub versions, Promptfoo tests in CI, and Vellum has moved its public focus to a personal assistant.
 - Think of Promptfoo as automated tests, PromptHub as a shared repository for prompts, and Braintrust as a quality dashboard.
 - The Comparison Uses Five Criteria From Vendor Documentation
@@ -178,7 +178,7 @@
 - Viele Teams können mit einem Tool beginnen und erst bei einer klaren Lücke ein zweites ergänzen.
 - Jedes der vier Tools löst ein anderes Problem
 - **Braintrust, PromptHub, Vellum und Promptfoo überschneiden sich, haben aber unterschiedliche Ausgangspunkte.** Braintrust misst die Ausgabequalität, PromptHub speichert und versioniert Prompts, die Entwicklerplattform von Vellum baut und deployt Prompt-Workflows, und Promptfoo testet automatisiert.
-- Einen breiteren Überblick bieten [Best Prompt Engineering Tools](/de/prompt-engineering/best-prompt-engineering-tools-2026) und [Tools zur Prompt-Optimierung für Teams](/de/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- Einen breiteren Überblick bieten [Best Prompt Engineering Tools](/de/prompt-engineering/best-prompt-engineering-tools) und [Tools zur Prompt-Optimierung für Teams](/de/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust misst, PromptHub versioniert, Promptfoo testet in CI, und Vellum hat seinen öffentlichen Fokus auf einen persönlichen Assistenten verlegt.
 - Promptfoo sind die automatischen Tests, PromptHub das gemeinsame Archiv für Prompts und Braintrust das Qualitäts-Dashboard.
 - Der Vergleich nutzt fünf Kriterien aus der Anbieterdokumentation
@@ -330,7 +330,7 @@
 - Muchos equipos pueden empezar con una herramienta y añadir otra solo cuando aparezca una carencia clara.
 - Cada una de las cuatro herramientas resuelve un problema distinto
 - **Braintrust, PromptHub, Vellum y Promptfoo se solapan, pero parten de tareas diferentes.** Braintrust parte de medir la calidad de las respuestas, PromptHub de guardar y versionar prompts, la plataforma de desarrollo de Vellum de construir y desplegar flujos de prompts, y Promptfoo de las pruebas a
-- Para una visión más amplia, vea [Mejores herramientas de prompt engineering](/es/prompt-engineering/best-prompt-engineering-tools-2026) y [Herramientas de optimización de prompts para equipos](/es/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- Para una visión más amplia, vea [Mejores herramientas de prompt engineering](/es/prompt-engineering/best-prompt-engineering-tools) y [Herramientas de optimización de prompts para equipos](/es/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust mide, PromptHub versiona, Promptfoo prueba en CI y Vellum ha trasladado su enfoque público a un asistente personal.
 - Promptfoo son las pruebas automáticas, PromptHub el repositorio compartido de prompts y Braintrust el panel de calidad.
 - La comparación usa cinco criterios de la documentación de los proveedores
@@ -483,7 +483,7 @@
 - Muitas equipes podem começar com uma ferramenta e adicionar outra só quando surgir uma lacuna clara.
 - Cada uma das quatro ferramentas resolve um problema diferente
 - **Braintrust, PromptHub, Vellum e Promptfoo se sobrepõem, mas partem de tarefas diferentes.** O Braintrust parte da medição de qualidade, o PromptHub do armazenamento e versionamento, a plataforma de desenvolvimento da Vellum da criação e implantação de fluxos de prompts, e o Promptfoo dos testes au
-- Para uma visão mais ampla, veja [Melhores ferramentas de engenharia de prompts](/pt/prompt-engineering/best-prompt-engineering-tools-2026) e [Ferramentas de otimização de prompts para equipes](/pt/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- Para uma visão mais ampla, veja [Melhores ferramentas de engenharia de prompts](/pt/prompt-engineering/best-prompt-engineering-tools) e [Ferramentas de otimização de prompts para equipes](/pt/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - O Braintrust mede, o PromptHub versiona, o Promptfoo testa no CI e a Vellum mudou o foco público para um assistente pessoal.
 - O Promptfoo são os testes automáticos, o PromptHub o repositório compartilhado de prompts e o Braintrust o painel de qualidade.
 - A comparação usa cinco critérios da documentação dos fornecedores
@@ -637,7 +637,7 @@
 - Beaucoup d'équipes peuvent commencer avec un seul outil et n'en ajouter un second qu'en cas de manque clair.
 - Chacun des quatre outils répond à un problème différent
 - **Braintrust, PromptHub, Vellum et Promptfoo se recoupent, mais ne partent pas du même besoin.** Braintrust part de la mesure de la qualité, PromptHub du stockage et du versionnage, la plateforme développeur de Vellum de la construction et du déploiement de flux de prompts, et Promptfoo des tests au
-- Pour une vue plus large, consultez [Les outils de prompt engineering](/fr/prompt-engineering/best-prompt-engineering-tools-2026) et [Les outils d'optimisation de prompts pour les équipes](/fr/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- Pour une vue plus large, consultez [Les outils de prompt engineering](/fr/prompt-engineering/best-prompt-engineering-tools) et [Les outils d'optimisation de prompts pour les équipes](/fr/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust mesure, PromptHub versionne, Promptfoo teste en CI, et Vellum a déplacé son cap public vers un assistant personnel.
 - Promptfoo, ce sont les tests automatiques ; PromptHub, le dépôt partagé des prompts ; Braintrust, le tableau de bord qualité.
 - La comparaison repose sur cinq critères tirés de la documentation des éditeurs
@@ -788,7 +788,7 @@
 - Vellumは2026年に公開上の方向性を変えたため、新規採用は慎重に。
 - 多くのチームは1つのツールで始め、明確な不足が出てから2つ目を追加できます。
 - **Braintrust、PromptHub、Vellum、Promptfooは機能が重なりますが、出発点が違います。** Braintrustは出力品質の測定、PromptHubは保存とバージョン管理、Vellumの開発者向け基盤はプロンプトワークフローの構築とデプロイ、Promptfooは自動テストが中心です。
-- より広い比較は[プロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools-2026)と[チーム向けプロンプト最適化ツール](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)を参照してください。
+- より広い比較は[プロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools)と[チーム向けプロンプト最適化ツール](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)を参照してください。
 - Braintrustは測定、PromptHubはバージョン管理、PromptfooはCIでのテストを担い、Vellumは公開上の軸足を個人向けアシスタントに移しました。
 - Promptfooは自動テスト、PromptHubはプロンプトの共有保管庫、Braintrustは品質ダッシュボードのようなものです。
 - **共同作業、実験、評価、CI/CD連携、公開料金の5点を各社の公式ページで比較しました。** 実際の操作テストは行っていません。
@@ -897,7 +897,7 @@
 - 新项目对 Vellum 应保持谨慎：该公司在 2026 年改变了对外主打方向。
 - 很多团队可以先用一款工具，出现明确缺口后再加第二款。
 - **Braintrust、PromptHub、Vellum 和 Promptfoo 功能有重叠，但出发点不同。** Braintrust 从衡量输出质量出发，PromptHub 从存储和版本管理出发，Vellum 的开发者平台从构建和部署提示词工作流出发，Promptfoo 从自动化测试出发。
-- 更全面的介绍见[提示工程工具](/zh/prompt-engineering/best-prompt-engineering-tools-2026)和[团队提示词优化工具](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)。
+- 更全面的介绍见[提示工程工具](/zh/prompt-engineering/best-prompt-engineering-tools)和[团队提示词优化工具](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)。
 - Braintrust 负责评测，PromptHub 负责版本管理，Promptfoo 在 CI 中做测试，Vellum 则把对外重心转向了个人助手。
 - 可以把 Promptfoo 看作自动化测试，PromptHub 看作提示词的共享仓库，Braintrust 看作质量仪表盘。
 - **我们依据各厂商官方页面对比协作、实验、评测、CI/CD 集成和公开价格五项。** 未进行实际操作测试。
@@ -1000,7 +1000,7 @@
 - يمكن لكثير من الفرق البدء بأداة واحدة وإضافة ثانية عند ظهور حاجة واضحة.
 - كل أداة من الأربع تحل مشكلة مختلفة
 - **تتداخل Braintrust وPromptHub وVellum وPromptfoo في الوظائف لكن منطلقاتها مختلفة.** تنطلق Braintrust من قياس جودة المخرجات، وPromptHub من حفظ المطالبات وإدارة إصداراتها، ومنصة المطورين في Vellum من بناء سير عمل المطالبات ونشرها، وPromptfoo من الاختبار الآلي.
-- لنظرة أوسع راجع [أدوات هندسة المطالبات](/ar/prompt-engineering/best-prompt-engineering-tools-2026) و[أدوات تحسين المطالبات للفرق](/ar/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- لنظرة أوسع راجع [أدوات هندسة المطالبات](/ar/prompt-engineering/best-prompt-engineering-tools) و[أدوات تحسين المطالبات للفرق](/ar/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust تقيس، وPromptHub يدير الإصدارات، وPromptfoo يختبر داخل CI، أما Vellum فنقلت تركيزها المعلن إلى مساعد شخصي.
 - Promptfoo بمثابة الاختبارات الآلية، وPromptHub المستودع المشترك للمطالبات، وBraintrust لوحة متابعة الجودة.
 - تعتمد المقارنة على خمسة معايير من وثائق المورّدين
@@ -1149,7 +1149,7 @@
 - Vellum은 2026년에 공개 방향을 바꿨으므로 신규 도입은 신중해야 합니다.
 - 많은 팀은 도구 하나로 시작하고 분명한 부족함이 생길 때 두 번째를 추가해도 됩니다.
 - **Braintrust, PromptHub, Vellum, Promptfoo는 기능이 겹치지만 출발점이 다릅니다.** Braintrust는 출력 품질 측정, PromptHub는 저장과 버전 관리, Vellum의 개발자 플랫폼은 프롬프트 워크플로 구축과 배포, Promptfoo는 자동 테스트에서 출발합니다.
-- 더 넓은 비교는 [프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools-2026)와 [팀용 프롬프트 최적화 도구](/ko/prompt-engineering/best-prompt-optimization-tools-for-teams)를 참고하세요.
+- 더 넓은 비교는 [프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools)와 [팀용 프롬프트 최적화 도구](/ko/prompt-engineering/best-prompt-optimization-tools-for-teams)를 참고하세요.
 - Braintrust는 측정, PromptHub는 버전 관리, Promptfoo는 CI 테스트를 담당하며, Vellum은 공개 방향을 개인 비서로 옮겼습니다.
 - Promptfoo는 자동 테스트, PromptHub는 프롬프트 공유 저장소, Braintrust는 품질 대시보드라고 생각하면 됩니다.
 - 업체 문서에 근거한 다섯 가지 기준으로 비교한다
@@ -1276,7 +1276,7 @@
 - Many teams can start with one tool and add a second only when a clear gap appears.
 - Each of the Four Tools Solves a Different Problem
 - **Braintrust, PromptHub, Vellum and Promptfoo overlap, but they start from different jobs.** Braintrust starts from measuring output quality, PromptHub from storing and versioning prompts, Vellum's developer platform from building and deploying prompt workflows, and Promptfoo from automated testing.
-- For a wider overview see [Best Prompt Engineering Tools](/prompt-engineering/best-prompt-engineering-tools-2026) and [Best Prompt Optimization Tools for Teams](/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- For a wider overview see [Best Prompt Engineering Tools](/prompt-engineering/best-prompt-engineering-tools) and [Best Prompt Optimization Tools for Teams](/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust measures, PromptHub versions, Promptfoo tests in CI, and Vellum has moved its public focus to a personal assistant.
 - Think of Promptfoo as automated tests, PromptHub as a shared repository for prompts, and Braintrust as a quality dashboard.
 - The Comparison Uses Five Criteria From Vendor Documentation
@@ -1425,7 +1425,7 @@
 - Viele Teams können mit einem Tool beginnen und erst bei einer klaren Lücke ein zweites ergänzen.
 - Jedes der vier Tools löst ein anderes Problem
 - **Braintrust, PromptHub, Vellum und Promptfoo überschneiden sich, haben aber unterschiedliche Ausgangspunkte.** Braintrust misst die Ausgabequalität, PromptHub speichert und versioniert Prompts, die Entwicklerplattform von Vellum baut und deployt Prompt-Workflows, und Promptfoo testet automatisiert.
-- Einen breiteren Überblick bieten [Best Prompt Engineering Tools](/de/prompt-engineering/best-prompt-engineering-tools-2026) und [Tools zur Prompt-Optimierung für Teams](/de/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- Einen breiteren Überblick bieten [Best Prompt Engineering Tools](/de/prompt-engineering/best-prompt-engineering-tools) und [Tools zur Prompt-Optimierung für Teams](/de/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust misst, PromptHub versioniert, Promptfoo testet in CI, und Vellum hat seinen öffentlichen Fokus auf einen persönlichen Assistenten verlegt.
 - Promptfoo sind die automatischen Tests, PromptHub das gemeinsame Archiv für Prompts und Braintrust das Qualitäts-Dashboard.
 - Der Vergleich nutzt fünf Kriterien aus der Anbieterdokumentation
@@ -1577,7 +1577,7 @@
 - Muchos equipos pueden empezar con una herramienta y añadir otra solo cuando aparezca una carencia clara.
 - Cada una de las cuatro herramientas resuelve un problema distinto
 - **Braintrust, PromptHub, Vellum y Promptfoo se solapan, pero parten de tareas diferentes.** Braintrust parte de medir la calidad de las respuestas, PromptHub de guardar y versionar prompts, la plataforma de desarrollo de Vellum de construir y desplegar flujos de prompts, y Promptfoo de las pruebas a
-- Para una visión más amplia, vea [Mejores herramientas de prompt engineering](/es/prompt-engineering/best-prompt-engineering-tools-2026) y [Herramientas de optimización de prompts para equipos](/es/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- Para una visión más amplia, vea [Mejores herramientas de prompt engineering](/es/prompt-engineering/best-prompt-engineering-tools) y [Herramientas de optimización de prompts para equipos](/es/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust mide, PromptHub versiona, Promptfoo prueba en CI y Vellum ha trasladado su enfoque público a un asistente personal.
 - Promptfoo son las pruebas automáticas, PromptHub el repositorio compartido de prompts y Braintrust el panel de calidad.
 - La comparación usa cinco criterios de la documentación de los proveedores
@@ -1730,7 +1730,7 @@
 - Muitas equipes podem começar com uma ferramenta e adicionar outra só quando surgir uma lacuna clara.
 - Cada uma das quatro ferramentas resolve um problema diferente
 - **Braintrust, PromptHub, Vellum e Promptfoo se sobrepõem, mas partem de tarefas diferentes.** O Braintrust parte da medição de qualidade, o PromptHub do armazenamento e versionamento, a plataforma de desenvolvimento da Vellum da criação e implantação de fluxos de prompts, e o Promptfoo dos testes au
-- Para uma visão mais ampla, veja [Melhores ferramentas de engenharia de prompts](/pt/prompt-engineering/best-prompt-engineering-tools-2026) e [Ferramentas de otimização de prompts para equipes](/pt/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- Para uma visão mais ampla, veja [Melhores ferramentas de engenharia de prompts](/pt/prompt-engineering/best-prompt-engineering-tools) e [Ferramentas de otimização de prompts para equipes](/pt/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - O Braintrust mede, o PromptHub versiona, o Promptfoo testa no CI e a Vellum mudou o foco público para um assistente pessoal.
 - O Promptfoo são os testes automáticos, o PromptHub o repositório compartilhado de prompts e o Braintrust o painel de qualidade.
 - A comparação usa cinco critérios da documentação dos fornecedores
@@ -1884,7 +1884,7 @@
 - Beaucoup d'équipes peuvent commencer avec un seul outil et n'en ajouter un second qu'en cas de manque clair.
 - Chacun des quatre outils répond à un problème différent
 - **Braintrust, PromptHub, Vellum et Promptfoo se recoupent, mais ne partent pas du même besoin.** Braintrust part de la mesure de la qualité, PromptHub du stockage et du versionnage, la plateforme développeur de Vellum de la construction et du déploiement de flux de prompts, et Promptfoo des tests au
-- Pour une vue plus large, consultez [Les outils de prompt engineering](/fr/prompt-engineering/best-prompt-engineering-tools-2026) et [Les outils d'optimisation de prompts pour les équipes](/fr/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- Pour une vue plus large, consultez [Les outils de prompt engineering](/fr/prompt-engineering/best-prompt-engineering-tools) et [Les outils d'optimisation de prompts pour les équipes](/fr/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust mesure, PromptHub versionne, Promptfoo teste en CI, et Vellum a déplacé son cap public vers un assistant personnel.
 - Promptfoo, ce sont les tests automatiques ; PromptHub, le dépôt partagé des prompts ; Braintrust, le tableau de bord qualité.
 - La comparaison repose sur cinq critères tirés de la documentation des éditeurs
@@ -2035,7 +2035,7 @@
 - Vellumは2026年に公開上の方向性を変えたため、新規採用の前にプロンプト基盤の状況を確認してください。
 - 多くのチームは1つのツールで始め、明確な不足が出てから2つ目を追加できます。
 - **Braintrust、PromptHub、Vellum、Promptfooは機能が重なりますが、出発点が違います。** Braintrustは出力品質の測定、PromptHubは保存とバージョン管理、Vellumの開発者向け基盤はプロンプトワークフローの構築とデプロイ、Promptfooは自動テストが中心です。
-- より広い比較は[プロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools-2026)と[チーム向けプロンプト最適化ツール](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)を参照してください。
+- より広い比較は[プロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools)と[チーム向けプロンプト最適化ツール](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)を参照してください。
 - Braintrustは測定、PromptHubはバージョン管理、PromptfooはCIでのテストを担い、Vellumは公開上の軸足を個人向けアシスタントに移しました。
 - Promptfooは自動テスト、PromptHubはプロンプトの共有保管庫、Braintrustは品質ダッシュボードのようなものです。
 - **共同作業、実験、評価、CI/CD連携、公開料金の5点を各社の公式ページで比較しました。** 実際の操作テストは行っていません。
@@ -2144,7 +2144,7 @@
 - 新项目选用 Vellum 之前，请确认其提示词平台的现状：该公司在 2026 年改变了对外主打方向。
 - 很多团队可以先用一款工具，出现明确缺口后再加第二款。
 - **Braintrust、PromptHub、Vellum 和 Promptfoo 功能有重叠，但出发点不同。** Braintrust 从衡量输出质量出发，PromptHub 从存储和版本管理出发，Vellum 的开发者平台从构建和部署提示词工作流出发，Promptfoo 从自动化测试出发。
-- 更全面的介绍见[提示工程工具](/zh/prompt-engineering/best-prompt-engineering-tools-2026)和[团队提示词优化工具](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)。
+- 更全面的介绍见[提示工程工具](/zh/prompt-engineering/best-prompt-engineering-tools)和[团队提示词优化工具](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)。
 - Braintrust 负责评测，PromptHub 负责版本管理，Promptfoo 在 CI 中做测试，Vellum 则把对外重心转向了个人助手。
 - 可以把 Promptfoo 看作自动化测试，PromptHub 看作提示词的共享仓库，Braintrust 看作质量仪表盘。
 - **我们依据各厂商官方页面对比协作、实验、评测、CI/CD 集成和公开价格五项。** 未进行实际操作测试。
@@ -2247,7 +2247,7 @@
 - يمكن لكثير من الفرق البدء بأداة واحدة وإضافة ثانية عند ظهور حاجة واضحة.
 - كل أداة من الأربع تحل مشكلة مختلفة
 - **تتداخل Braintrust وPromptHub وVellum وPromptfoo في الوظائف لكن منطلقاتها مختلفة.** تنطلق Braintrust من قياس جودة المخرجات، وPromptHub من حفظ المطالبات وإدارة إصداراتها، ومنصة المطورين في Vellum من بناء سير عمل المطالبات ونشرها، وPromptfoo من الاختبار الآلي.
-- لنظرة أوسع راجع [أدوات هندسة المطالبات](/ar/prompt-engineering/best-prompt-engineering-tools-2026) و[أدوات تحسين المطالبات للفرق](/ar/prompt-engineering/best-prompt-optimization-tools-for-teams).
+- لنظرة أوسع راجع [أدوات هندسة المطالبات](/ar/prompt-engineering/best-prompt-engineering-tools) و[أدوات تحسين المطالبات للفرق](/ar/prompt-engineering/best-prompt-optimization-tools-for-teams).
 - Braintrust تقيس، وPromptHub يدير الإصدارات، وPromptfoo يختبر داخل CI، أما Vellum فنقلت تركيزها المعلن إلى مساعد شخصي.
 - Promptfoo بمثابة الاختبارات الآلية، وPromptHub المستودع المشترك للمطالبات، وBraintrust لوحة متابعة الجودة.
 - تعتمد المقارنة على خمسة معايير من وثائق المورّدين
@@ -2396,7 +2396,7 @@
 - Vellum은 2026년에 공개 방향을 바꿨으므로, 새 프로젝트에 도입하기 전에 프롬프트 플랫폼의 현황을 확인하세요.
 - 많은 팀은 도구 하나로 시작하고 분명한 부족함이 생길 때 두 번째를 추가해도 됩니다.
 - **Braintrust, PromptHub, Vellum, Promptfoo는 기능이 겹치지만 출발점이 다릅니다.** Braintrust는 출력 품질 측정, PromptHub는 저장과 버전 관리, Vellum의 개발자 플랫폼은 프롬프트 워크플로 구축과 배포, Promptfoo는 자동 테스트에서 출발합니다.
-- 더 넓은 비교는 [프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools-2026)와 [팀용 프롬프트 최적화 도구](/ko/prompt-engineering/best-prompt-optimization-tools-for-teams)를 참고하세요.
+- 더 넓은 비교는 [프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools)와 [팀용 프롬프트 최적화 도구](/ko/prompt-engineering/best-prompt-optimization-tools-for-teams)를 참고하세요.
 - Braintrust는 측정, PromptHub는 버전 관리, Promptfoo는 CI 테스트를 담당하며, Vellum은 공개 방향을 개인 비서로 옮겼습니다.
 - Promptfoo는 자동 테스트, PromptHub는 프롬프트 공유 저장소, Braintrust는 품질 대시보드라고 생각하면 됩니다.
 - 업체 문서에 근거한 다섯 가지 기준으로 비교한다

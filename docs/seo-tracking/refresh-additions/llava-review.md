@@ -263,7 +263,7 @@
 - **チェックポイントの条件はベースモデルによって異なります。** READMEは、データセットとベースモデルの元のライセンスを守るよう求めており、OpenAIの利用規約(学習データはGPT-4で生成)と、Llama 2およびVicuna-v1.5向けのLlamaコミュニティライセンスを挙げています。LLaVA-1.5とOllamaの13BタグはVicunaベースのため、利用ポリシーや超大規模商用サービス向けのMetaの別ライセンスを含むLlama 2コミュニティライセンスが適用されます。LLaVA 1.6にはMistral-7B版とYi-34B版もあり、Ollamaは7Bと34BのタグにApa
 - **元のプロジェクトページはGitHubリポジトリより厳しい内容です。** 「data, code, and checkpoint」を「intended and licensed for research use only」とし、学習データセットはCC BY-NC 4.0(非商用)としています。GitHubのREADMEは、元のライセンスに追加の制約を加えないとしています。両者は完全には一致しないため、都合のよい方を確認せずに選ばないでください。
 - LLaVAのコードはApache-2.0です。チェックポイントの条件はベースモデル次第で、Vicunaベース(LLaVA-1.5、Ollamaの13Bタグ)はLlama 2コミュニティライセンス、7Bと34BのタグにはOllamaがApache-2.0のファイルを付けています。プロジェクトページはデータ・コード・チェックポイントを研究利用のみとし、学習データセットはCC BY-NC 4.0です。これは法的助言ではありません。使うチェックポイントの条件を確認してください。
-- **現行世代のOCRや文書理解が必要な場合。** MiniCPM-V、Qwen2.5-VL、Qwen3-VL、Llama 3.2 Visionは、より新しい文書向けの学習で公開されています。PromptQuorumはこのレビューでLLaVAとの比較テストを行っていません。ご自身の文書で試し、[ローカルビジョンモデル比較](/ja/power-local-llm/local-vision-models-llava-ollama-2026)も参照してください。
+- **現行世代のOCRや文書理解が必要な場合。** MiniCPM-V、Qwen2.5-VL、Qwen3-VL、Llama 3.2 Visionは、より新しい文書向けの学習で公開されています。PromptQuorumはこのレビューでLLaVAとの比較テストを行っていません。ご自身の文書で試し、[ローカルビジョンモデル比較](/ja/power-local-llm/local-vision-models-llava-ollama)も参照してください。
 - **画像内の英語以外の文字の読み取り。** LLaVA-Instruct-150Kと主要な学習データは英語が中心です。日本語、中国語、韓国語などの非ラテン文字には、Qwen2.5-VLやQwen3-VLのように多言語文書で学習したモデルを試してください。
 - **活発な開発を期待する場合。** 公式リポジトリは2024年8月12日以降更新がないため、修正や新しいチェックポイントは期待できません。チームの後続モデルは[LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)と[LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)にあります。
 - **単純なライセンス関係が必要な場合。** コードのライセンス、各チェックポイントのベースモデル条件、プロジェクトページの研究利用限定の記載は完全には一致せず、一言では答えられません。
@@ -374,7 +374,7 @@
 - **شروط نقاط التحقق تعتمد على النموذج الأساسي.** ينص README على وجوب الالتزام بالرخص الأصلية لمجموعات البيانات والنماذج الأساسية، ويذكر شروط استخدام OpenAI (إذ ولّد GPT-4 بيانات التدريب) ورخصة Llama المجتمعية لـ Llama 2 وVicuna-v1.5. نسخة LLaVA-1.5 ووسم 13B في Ollama مبنيان على Vicuna، فتسري رخصة Lla
 - **صفحة المشروع الأصلية أكثر تشدداً من مستودع GitHub.** فهي تصف «data, code, and checkpoint» بأنها «intended and licensed for research use only» وتذكر أن مجموعة التدريب بموجب CC BY-NC 4.0 (غير تجارية). أما README على GitHub فيقول إن المشروع لا يضيف قيوداً إلى الرخص الأصلية. لا يتطابق البيانان تماماً،
 - كود LLaVA مرخَّص بموجب Apache-2.0. تعتمد شروط نقاط التحقق على النموذج الأساسي: نسخ Vicuna (LLaVA-1.5 ووسم 13B في Ollama) تخضع لرخصة Llama 2 المجتمعية، ويرفق Ollama ملف Apache-2.0 بوسمَي 7B و34B. كما تقصر صفحة المشروع البيانات والكود ونقاط التحقق على البحث، ومجموعة البيانات بموجب CC BY-NC 4.0. هذه لي
-- **عند الحاجة إلى OCR أو فهم مستندات من الجيل الحالي.** صدرت MiniCPM-V وQwen2.5-VL وQwen3-VL وLlama 3.2 Vision بتدريب أحدث موجّه للمستندات. لم تختبرها PromptQuorum مقابل LLaVA في هذه المراجعة؛ جرّب مستنداتك وراجع [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama-2026)
+- **عند الحاجة إلى OCR أو فهم مستندات من الجيل الحالي.** صدرت MiniCPM-V وQwen2.5-VL وQwen3-VL وLlama 3.2 Vision بتدريب أحدث موجّه للمستندات. لم تختبرها PromptQuorum مقابل LLaVA في هذه المراجعة؛ جرّب مستنداتك وراجع [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama)
 - **قراءة نص غير إنجليزي في الصور.** بيانات LLaVA-Instruct-150K وبيانات التدريب الأساسية إنجليزية في معظمها. للعربية أو الصينية أو اليابانية أو الكورية وغيرها من الكتابات غير اللاتينية، جرّب نموذجاً مدرَّباً على مستندات متعددة اللغات مثل Qwen2.5-VL أو Qwen3-VL.
 - **توقّع تطوير نشط.** لم يُحدَّث المستودع الرسمي منذ 12 أغسطس 2024، فلا تنتظر منه إصلاحات أو نقاط تحقق جديدة. نماذج الفريق اللاحقة في [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) و[LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5).
 - **الحاجة إلى ترخيص بسيط.** رخصة الكود وشروط النماذج الأساسية لنقاط التحقق وبيان «للبحث فقط» في صفحة المشروع لا تتطابق تماماً، فلا توجد إجابة في سطر واحد.
@@ -432,7 +432,7 @@
 - **检查点条款取决于基础模型。** README要求用户遵守数据集和基础模型的原始许可证，并点名OpenAI使用条款（训练数据由GPT-4生成）以及适用于Llama 2和Vicuna-v1.5的Llama社区许可证。LLaVA-1.5和Ollama的13B标签基于Vicuna，适用Llama 2社区许可证，包括其使用政策以及超大型商业服务需向Meta另行申请许可的规定。LLaVA 1.6还有Mistral-7B和Yi-34B版本；Ollama为7B和34B标签附带Apache-2.0文件。
 - **最初的项目页面比GitHub仓库更严格。** 它称“data, code, and checkpoint”“intended and licensed for research use only”，训练数据集为CC BY-NC 4.0（非商业）。GitHub的README则称项目不在原始许可证之外增加限制。两者并不完全一致，未经核实不要只取对自己有利的说法。
 - LLaVA的代码采用Apache-2.0许可。检查点条款取决于基础模型：Vicuna版本（LLaVA-1.5、Ollama的13B标签）适用Llama 2社区许可证，Ollama为7B和34B标签附带Apache-2.0文件。项目页面另称数据、代码和检查点仅供研究使用，训练数据集为CC BY-NC 4.0。本内容不构成法律意见，请阅读你所用检查点的条款。
-- **需要当前一代的OCR或文档理解时。** MiniCPM-V、Qwen2.5-VL、Qwen3-VL和Llama 3.2 Vision发布时采用了更新的、面向文档的训练。PromptQuorum未在本评测中将它们与LLaVA做对比测试，请用自己的文档测试，并参见[本地视觉模型对比](/zh/power-local-llm/local-vision-models-llava-ollama-2026)。
+- **需要当前一代的OCR或文档理解时。** MiniCPM-V、Qwen2.5-VL、Qwen3-VL和Llama 3.2 Vision发布时采用了更新的、面向文档的训练。PromptQuorum未在本评测中将它们与LLaVA做对比测试，请用自己的文档测试，并参见[本地视觉模型对比](/zh/power-local-llm/local-vision-models-llava-ollama)。
 - **读取图片中的非英文文字。** LLaVA-Instruct-150K和核心训练数据以英文为主。中文、日文、韩文等非拉丁文字，请尝试在多语言文档上训练的模型，如Qwen2.5-VL或Qwen3-VL。
 - **期望持续开发时。** 官方仓库自2024年8月12日起没有更新，不要指望那里有修复或新检查点。团队后续模型见[LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)和[LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)。
 - **需要简单明确的许可时。** 代码许可证、各检查点的基础模型条款和项目页面的“仅供研究”声明并不完全一致，无法一句话回答。
@@ -481,7 +481,7 @@
 - **체크포인트 조건은 기반 모델에 따라 다릅니다.** README는 데이터셋과 기반 모델의 원래 라이선스를 지켜야 한다고 하며, OpenAI 이용 약관(학습 데이터를 GPT-4로 생성)과 Llama 2 및 Vicuna-v1.5용 Llama 커뮤니티 라이선스를 명시합니다. LLaVA-1.5와 Ollama의 13B 태그는 Vicuna 빌드이므로 이용 정책과 초대형 상업 서비스에 대한 Meta의 별도 라이선스를 포함한 Llama 2 커뮤니티 라이선스가 적용됩니다. LLaVA 1.6에는 Mistral-7B와 Yi-34B 빌드도 있으며, O
 - **원래 프로젝트 페이지는 GitHub 저장소보다 엄격합니다.** "data, code, and checkpoint"를 "intended and licensed for research use only"라고 설명하고, 학습 데이터셋은 CC BY-NC 4.0(비상업)이라고 밝힙니다. GitHub README는 프로젝트가 원래 라이선스에 제약을 더하지 않는다고 합니다. 두 설명은 완전히 일치하지 않으므로 확인 없이 편한 쪽을 택하지 마십시오.
 - LLaVA 코드는 Apache-2.0 라이선스입니다. 체크포인트 조건은 기반 모델에 따릅니다. Vicuna 빌드(LLaVA-1.5, Ollama의 13B 태그)에는 Llama 2 커뮤니티 라이선스가 적용되고, 7B와 34B 태그에는 Ollama가 Apache-2.0 파일을 첨부합니다. 프로젝트 페이지는 데이터, 코드, 체크포인트를 연구 전용이라고 하며 학습 데이터셋은 CC BY-NC 4.0입니다. 법률 자문이 아니므로 사용하는 체크포인트의 조건을 확인하십시오.
-- **현세대 OCR이나 문서 이해가 필요한 경우.** MiniCPM-V, Qwen2.5-VL, Qwen3-VL, Llama 3.2 Vision은 더 최신의 문서 지향 학습을 거쳐 출시되었습니다. PromptQuorum은 이 리뷰에서 이들을 LLaVA와 비교 테스트하지 않았으므로 직접 문서로 시험하고 [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama-2026)를 참고하십시오.
+- **현세대 OCR이나 문서 이해가 필요한 경우.** MiniCPM-V, Qwen2.5-VL, Qwen3-VL, Llama 3.2 Vision은 더 최신의 문서 지향 학습을 거쳐 출시되었습니다. PromptQuorum은 이 리뷰에서 이들을 LLaVA와 비교 테스트하지 않았으므로 직접 문서로 시험하고 [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama)를 참고하십시오.
 - **이미지 속 영어 이외의 글자 읽기.** LLaVA-Instruct-150K와 핵심 학습 데이터는 주로 영어입니다. 한국어, 중국어, 일본어 등 비라틴 문자는 Qwen2.5-VL이나 Qwen3-VL처럼 다국어 문서로 학습한 모델을 시험해 보십시오.
 - **활발한 개발을 기대하는 경우.** 공식 저장소는 2024년 8월 12일 이후 업데이트가 없으므로 수정이나 새 체크포인트를 기대하지 마십시오. 팀의 후속 모델은 [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)와 [LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)에 있습니다.
 - **단순한 라이선스가 필요한 경우.** 코드 라이선스, 체크포인트별 기반 모델 조건, 프로젝트 페이지의 연구 전용 문구가 완전히 일치하지 않아 한 줄로 답할 수 없습니다.

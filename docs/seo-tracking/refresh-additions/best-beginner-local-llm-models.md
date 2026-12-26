@@ -232,7 +232,7 @@
 - [Solução de problemas em LLM local](/pt/local-llms/troubleshooting-local-llm-setup) -- Depuração de problemas comuns
 - [Qwen vs Llama vs Mistral](/pt/local-llms/qwen-vs-llama-vs-mistral) -- comparação de benchmarks das três famílias
 - [Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) -- Requisitos de GPU e RAM
-- [Guia de implantação local do Qwen (2026)](/pt/local-llms/qwen-local-deployment-guide-2026) -- Qwen3 8B com um comando no Ollama
+- [Guia de implantação local do Qwen (2026)](/pt/local-llms/qwen-local-deployment-guide) -- Qwen3 8B com um comando no Ollama
 - [Melhores alternativas de código aberto ao ChatGPT Plus](/pt/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) -- Interfaces sem código
 - [Melhores modelos 7B para hardware de consumo](/pt/local-llms/best-7b-models-consumer-hardware) -- melhores modelos 7B para hardware de consumo
 - **Meta AI. (2024). "Llama 3.2 Model Card."** [llama.meta.com/](https://llama.meta.com/) -- Especificações e benchmarks oficiais dos modelos Llama 3.2 3B e 1B.

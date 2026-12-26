@@ -14,7 +14,7 @@ new Function('module', 'exports', ts.transpileModule(src, { compilerOptions: { m
 const { shouldTagUrl } = m.exports
 const base = process.argv[2]?.startsWith('http') ? process.argv[2] : 'http://localhost:3463'
 const LOCALES = ['', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
-const PAGES = (process.env.PAGES ?? '/local-llms/best-gpu-for-llm-inference-under-500-2026,/power-local-llm/asus-mini-pc-local-ai-2026,/local-llms/what-is-quantization,/power-local-llm/local-llm-software-directory,/prompt-engineering/prompt-engineering-basics,/smart-home,/balcony-solar,/prompt-bites').split(',')
+const PAGES = (process.env.PAGES ?? '/local-llms/best-gpu-for-llm-inference-under-500,/power-local-llm/asus-mini-pc-local-ai-2026,/local-llms/what-is-quantization,/power-local-llm/local-llm-software-directory,/prompt-engineering/prompt-engineering-basics,/smart-home,/balcony-solar,/prompt-bites').split(',')
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined })
 let tagged = 0, missing = 0, skipped = 0, pages = 0
 const miss = []

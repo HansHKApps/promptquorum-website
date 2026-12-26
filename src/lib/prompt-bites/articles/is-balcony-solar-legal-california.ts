@@ -119,7 +119,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'KQED (published September 30, 2026, revised October 5) reported that the plug-in products sold today fall short of the bill\'s requirements, that buyers must still register current systems as rooftop solar, and that models meeting the state standards are expected in spring or mid-2027. Engadget (October 2) reported that a handful of products from Hoymiles, APsystems and Mango are certified under UL 3700, and that UL 3700 calls for a uniquely configured, non-NEMA plug that may need an electrician. pv magazine USA (December 17, 2026) reported that Hoymiles says its plug-in kit is the first to be certified to UL 3700 as a complete system, with CSA Group issuing the certificate for a defined set of panels, microinverter and protection devices. PromptQuorum has not verified any certificate.',
           'The PG&E page, read on 22 December 2026, says batteries are not covered by the exemption and still need interconnection, that energy sent to the grid earns no bill credits, that a plug-in device gives no backup power in an outage, and that it plans to provide a simple online notification form from January 1, 2027. PromptQuorum did not find an equivalent customer page from SCE, SDG&E or the CPUC on that date.',
           'The EcoFlow STREAM Ultra, linked here as an example product, was listed on EcoFlow\'s US page on 22 December 2026 at $1,499 on sale ($1,599 regular), with all variants shown as sold out or pre-order; the page names Utah, Maryland, Connecticut and Colorado in one place and Utah only in another, and shows no California statement. The listing is not a claim that the product is certified or permitted in California.',
-          'For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow vs. Anker vs. Zendure ecosystem comparison</a>. These are plain product links, not a claim that any kit is certified or sold in California.',
+          'For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow vs. Anker vs. Zendure ecosystem comparison</a>. These are plain product links, not a claim that any kit is certified or sold in California.',
         ],
       },
       body3: {
@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview',
           '[Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares',
-          '[Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks',
+          '[Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks',
           '[EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison',
         ],
       },
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'KQED (veröffentlicht am 30. September 2026, überarbeitet am 5. Oktober) berichtete, dass die heute angebotenen Plug-in-Produkte die Anforderungen des Gesetzes noch nicht erfüllen, dass Käufer vorhandene Anlagen weiterhin wie Dachanlagen anmelden müssen und dass Modelle nach dem Landesstandard im Frühjahr oder Mitte 2027 erwartet werden. Engadget (2. Oktober) berichtete, dass einige Produkte von Hoymiles, APsystems und Mango nach UL 3700 zertifiziert seien und dass UL 3700 einen eigens konfigurierten Nicht-NEMA-Stecker verlangt, für den eine Elektrofachkraft nötig sein kann. pv magazine USA (17. Dezember 2026) berichtete, Hoymiles gebe an, die erste Zertifizierung nach UL 3700 auf Systemebene für ein Plug-in-Set zu besitzen, ausgestellt von der CSA Group für eine festgelegte Kombination aus Modulen, Mikrowechselrichter und Schutzeinrichtungen. PromptQuorum hat kein Zertifikat geprüft.',
           'Die PG&E-Seite, gelesen am 22. Dezember 2026, nennt: Batterien fallen nicht unter die Ausnahme und brauchen weiterhin einen Netzanschluss, ins Netz gespeiste Energie bringt keine Gutschrift, ein Plug-in-Gerät liefert bei einem Stromausfall keinen Notstrom, und PG&E will ab dem 1. Januar 2027 ein einfaches Online-Meldeformular bereitstellen. Eine vergleichbare Kundenseite von SCE, SDG&E oder der CPUC hat PromptQuorum zu diesem Datum nicht gefunden.',
           'Das EcoFlow STREAM Ultra, hier als Beispielprodukt verlinkt, war am 22. Dezember 2026 auf der US-Seite von EcoFlow mit 1.499 US-Dollar im Angebot (1.599 US-Dollar regulär) gelistet, alle Varianten als ausverkauft oder zur Vorbestellung; die Seite nennt an einer Stelle Utah, Maryland, Connecticut und Colorado, an anderer nur Utah, und enthält keine Aussage zu Kalifornien. Preise in Deutschland können abweichen. Die Auflistung ist keine Aussage, dass das Produkt in Kalifornien zertifiziert oder zulässig ist.',
-          'Hardware-Optionen finden Sie bei den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">Ökosystem-Vergleich EcoFlow, Anker und Zendure</a>. Das sind einfache Produktlinks, keine Aussage, dass ein Set in Kalifornien zertifiziert oder erhältlich ist.',
+          'Hardware-Optionen finden Sie bei den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">Ökosystem-Vergleich EcoFlow, Anker und Zendure</a>. Das sind einfache Produktlinks, keine Aussage, dass ein Set in Kalifornien zertifiziert oder erhältlich ist.',
         ],
       },
       body3: {
@@ -328,7 +328,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Plug-in-Solar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states)',
           '[Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah)',
-          '[Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026)',
+          '[Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us)',
           '[EcoFlow, Anker und Zendure im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)',
         ],
       },
@@ -457,7 +457,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'KQED (publicado el 30 de septiembre de 2026 y revisado el 5 de octubre) informó de que los productos enchufables a la venta aún no cumplen los requisitos de la ley, de que los compradores deben seguir registrando los sistemas actuales como instalaciones de tejado y de que se esperan modelos conformes con el estándar estatal en primavera o a mediados de 2027. Engadget (2 de octubre) informó de que unos pocos productos de Hoymiles, APsystems y Mango están certificados según UL 3700 y de que UL 3700 exige un enchufe no NEMA de configuración única que puede requerir un electricista. pv magazine USA (17 de diciembre de 2026) informó de que Hoymiles afirma tener la primera certificación UL 3700 a nivel de sistema para un kit enchufable, emitida por CSA Group para un conjunto definido de paneles, microinversor y dispositivos de protección. PromptQuorum no ha comprobado ningún certificado.',
           'La página de PG&E, leída el 22 de diciembre de 2026, indica que las baterías no están cubiertas por la excepción y siguen necesitando interconexión, que la energía enviada a la red no genera créditos en la factura, que un dispositivo enchufable no ofrece energía de respaldo en un apagón y que prevé ofrecer un formulario de aviso en línea desde el 1 de enero de 2027. PromptQuorum no encontró en esa fecha una página equivalente para clientes de SCE, SDG&E o la CPUC.',
           'El EcoFlow STREAM Ultra, enlazado aquí como producto de ejemplo, figuraba el 22 de diciembre de 2026 en la página de EcoFlow para EE. UU. a 1.499 USD en oferta (1.599 USD el precio habitual), con todas las variantes como agotadas o en reserva; la página nombra Utah, Maryland, Connecticut y Colorado en un lugar y solo Utah en otro, y no muestra ninguna indicación sobre California. Los precios en tu país pueden variar. El anuncio no afirma que el producto esté certificado o permitido en California.',
-          'Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">baterías domésticas actuales en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparación de ecosistemas EcoFlow, Anker y Zendure</a>. Son enlaces de producto sin más, no una afirmación de que ningún kit esté certificado o a la venta en California.',
+          'Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">baterías domésticas actuales en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparación de ecosistemas EcoFlow, Anker y Zendure</a>. Son enlaces de producto sin más, no una afirmación de que ningún kit esté certificado o a la venta en California.',
         ],
       },
       body3: {
@@ -497,7 +497,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states)',
           '[¿Es legal la energía solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah)',
-          '[Mejores baterías domésticas para energía solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026)',
+          '[Mejores baterías domésticas para energía solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us)',
           '[EcoFlow, Anker y Zendure: comparación](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)',
         ],
       },
@@ -626,7 +626,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'KQED (publié le 30 septembre 2026, révisé le 5 octobre) a rapporté que les produits enfichables du marché ne répondent pas encore aux exigences de la loi, que les acheteurs doivent encore déclarer les systèmes actuels comme des installations en toiture et que des modèles conformes à la norme de l’État sont attendus au printemps ou à la mi-2027. Engadget (2 octobre) a rapporté que quelques produits de Hoymiles, APsystems et Mango sont certifiés UL 3700 et que UL 3700 exige une prise non NEMA de configuration unique, pour laquelle un électricien peut être nécessaire. pv magazine USA (17 décembre 2026) a rapporté que Hoymiles affirme détenir la première certification UL 3700 au niveau du système pour un kit enfichable, délivrée par CSA Group pour un ensemble défini de panneaux, de micro-onduleur et de dispositifs de protection. PromptQuorum n’a vérifié aucun certificat.',
           'La page de PG&E, lue le 22 décembre 2026, indique que les batteries ne sont pas couvertes par l’exemption et nécessitent toujours une interconnexion, que l’énergie envoyée au réseau ne donne droit à aucun crédit sur la facture, qu’un appareil enfichable n’offre pas d’alimentation de secours en cas de panne et qu’elle prévoit de proposer un formulaire de notification en ligne à partir du 1er janvier 2027. PromptQuorum n’a pas trouvé à cette date de page client équivalente chez SCE, SDG&E ou la CPUC.',
           'L’EcoFlow STREAM Ultra, lié ici comme produit d’exemple, figurait le 22 décembre 2026 sur la page américaine d’EcoFlow à 1 499 USD en promotion (1 599 USD au tarif normal), toutes les variantes étant indiquées comme épuisées ou en précommande ; la page cite l’Utah, le Maryland, le Connecticut et le Colorado à un endroit et seulement l’Utah à un autre, sans mention de la Californie. Les prix en France peuvent varier. Cette fiche n’affirme pas que le produit est certifié ou autorisé en Californie.',
-          'Pour comparer du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">batteries domestiques actuelles aux États-Unis pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparaison des écosystèmes EcoFlow, Anker et Zendure</a>. Ce sont de simples liens produit, qui n’affirment pas qu’un kit est certifié ou vendu en Californie.',
+          'Pour comparer du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">batteries domestiques actuelles aux États-Unis pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparaison des écosystèmes EcoFlow, Anker et Zendure</a>. Ce sont de simples liens produit, qui n’affirment pas qu’un kit est certifié ou vendu en Californie.',
         ],
       },
       body3: {
@@ -666,7 +666,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states)',
           '[Le solaire de balcon est-il légal dans l’Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah)',
-          '[Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026)',
+          '[Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us)',
           '[EcoFlow, Anker et Zendure : comparaison](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)',
         ],
       },
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'KQED（2026年9月30日公開、10月5日改訂）は、市販のプラグイン式製品はまだ法律の要件を満たしておらず、購入者は現行のシステムを屋根設置型として登録する必要があり、州の基準を満たすモデルは2027年の春または年央に登場する見込みだと報じました。Engadget（10月2日）は、Hoymiles、APsystems、Mangoの一部製品がUL 3700の認証を受けており、UL 3700は独自仕様の非NEMAプラグを求めるため電気工事士が必要になる場合があると報じました。pv magazine USA（2026年12月17日）は、Hoymilesがプラグイン式キットとして初のシステムレベルのUL 3700認証を取得したと説明していると報じました。認証はCSA Groupが、決められた組み合わせのパネル、マイクロインバーター、保護装置に対して発行したものです。PromptQuorumは、どの証明書も確認していません。',
           'PG&Eのページ（2026年12月22日に読み取り）によると、蓄電池は除外の対象外で引き続き系統連系が必要であり、系統に送った電力には料金のクレジットがなく、プラグイン式機器は停電時にバックアップ電源を供給せず、PG&Eは2027年1月1日からオンラインの届出フォームを提供する予定です。PromptQuorumは、その日付時点でSCE、SDG&E、CPUCの同等の顧客向けページを見つけられませんでした。',
           'ここに例として掲載したEcoFlow STREAM Ultraは、2026年12月22日にEcoFlowの米国ページでセール価格1,499米ドル（通常1,599米ドル）で掲載され、全バリエーションが売り切れまたは予約受付と表示されていました。ページはユタ州、メリーランド州、コネチカット州、コロラド州を挙げる箇所とユタ州だけを挙げる箇所があり、カリフォルニア州に関する記載はありません。価格は地域や為替によって異なります。この掲載は、製品がカリフォルニア州で認証済みまたは許可されているという主張ではありません。',
-          'ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの現在のおすすめ</a>や、<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。これらは通常の製品リンクで、特定のキットがカリフォルニア州で認証済みまたは販売中だという主張ではありません。',
+          'ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの現在のおすすめ</a>や、<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。これらは通常の製品リンクで、特定のキットがカリフォルニア州で認証済みまたは販売中だという主張ではありません。',
         ],
       },
       body3: {
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>米国エネルギー情報局（EIA）は、カリフォルニア州の2026年10月の家庭用電気料金の平均を1kWhあたり32.78セントとしており（速報値、Electric Power Monthly表5.6.A、2026年12月22日公開）、ユタ州の12.78セントの約2.6倍です。</strong>PromptQuorumの州別シリーズで扱う州の中では、この表でカリフォルニア州が最も高い値でした。',
           '節約額は情報源によって異なり、PromptQuorumが測定した数字はありません。ウィーナー上院議員の事務所は年間最大450米ドル、KQEDは推進側の見積もりとして最大500米ドル、PG&Eは1.2kWの機器で使い方により年間およそ50～800米ドルとしています。KQEDはキットの価格をおよそ300～2,200米ドルとしています。PG&Eによると、系統に送った電力には料金のクレジットがありません。',
           'pv magazine USAは、キットは専用または負荷の軽いコンセントにつなぎ、延長コードやテーブルタップは使わず、保険会社に知らせ、古い住宅ではまず電気工事士に回路を見てもらうよう勧めています。',
-          '日本の状況は異なります。ギズモード・ジャパン（2026年10月27日）は、東京都の委託調査「プラグインソーラーの実装に向けた基礎調査」の報告書を引いて、日本では太陽光の電気は専用の配線でつなぐのが前提で、コンセントにそのまま挿すことは認められていないと伝えています。詳しくは<a href="/ja/balcony-solar/balcony-solar-japan-status-2027" class="text-primary hover:underline">日本のバルコニーソーラーの現状</a>をご覧ください。PromptQuorumは東京都の報告書そのものは読んでいません。',
+          '日本の状況は異なります。ギズモード・ジャパン（2026年10月27日）は、東京都の委託調査「プラグインソーラーの実装に向けた基礎調査」の報告書を引いて、日本では太陽光の電気は専用の配線でつなぐのが前提で、コンセントにそのまま挿すことは認められていないと伝えています。詳しくは<a href="/ja/balcony-solar/balcony-solar-japan-status" class="text-primary hover:underline">日本のバルコニーソーラーの現状</a>をご覧ください。PromptQuorumは東京都の報告書そのものは読んでいません。',
         ],
       },
       faq: {
@@ -836,9 +836,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[米国の州別プラグイン式太陽光の法律](/ja/balcony-solar/balcony-solar-legal-us-states)',
           '[ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah)',
-          '[米国向けバルコニーソーラー用ホームバッテリーのおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026)',
+          '[米国向けバルコニーソーラー用ホームバッテリーのおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us)',
           '[EcoFlow・Anker・Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)',
-          '[日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status-2027)',
+          '[日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status)',
         ],
       },
       sources: {
@@ -967,7 +967,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'KQED（2026年9月30日发布，10月5日修订）报道称，市面上的即插即用产品尚不符合法案要求，买家仍须将现有系统按屋顶光伏登记，符合州标准的型号预计在2027年春季或年中上市。Engadget（10月2日）报道称，Hoymiles、APsystems和Mango的少数产品已通过UL 3700认证，而UL 3700要求专门配置的非NEMA插头，可能需要电工。pv magazine USA（2026年12月17日）报道称，Hoymiles表示已取得首个即插即用套装的系统级UL 3700认证，由CSA Group针对一组限定的光伏板、微型逆变器和保护装置签发。PromptQuorum未核实任何证书。',
           'PG&E页面（2026年12月22日读取）称：电池不在豁免范围内，仍需并网；送入电网的电量没有账单抵扣；即插即用设备在停电时不提供备用电力；PG&E计划自2027年1月1日起提供在线通知表。PromptQuorum在该日期未找到SCE、SDG&E或CPUC的同类客户页面。',
           '此处作为示例产品链接的EcoFlow STREAM Ultra，在2026年12月22日的EcoFlow美国页面上标价1,499美元促销价（原价1,599美元），所有版本显示为售罄或预订；页面在一处列出犹他州、马里兰州、康涅狄格州和科罗拉多州，另一处只列出犹他州，并无关于加州的说明。该页面列示不代表产品已在加州获得认证或被允许使用。',
-          '如需比较硬件，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通产品链接，并不表示任何套装已在加州获得认证或有售。',
+          '如需比较硬件，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通产品链接，并不表示任何套装已在加州获得认证或有售。',
         ],
       },
       body3: {
@@ -1007,7 +1007,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[美国各州即插即用太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states)',
           '[犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah)',
-          '[美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026)',
+          '[美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us)',
           '[EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)',
         ],
       },
@@ -1136,7 +1136,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'A KQED (publicada em 30 de setembro de 2026 e revisada em 5 de outubro) relatou que os produtos plug-in à venda ainda não atendem aos requisitos da lei, que os compradores devem continuar registrando os sistemas atuais como instalações de telhado e que modelos conformes ao padrão estadual são esperados na primavera ou em meados de 2027. A Engadget (2 de outubro) relatou que alguns produtos da Hoymiles, da APsystems e da Mango têm certificação UL 3700 e que a UL 3700 exige um plugue não NEMA de configuração exclusiva, o que pode exigir um eletricista. A pv magazine USA (17 de dezembro de 2026) relatou que a Hoymiles afirma ter a primeira certificação UL 3700 em nível de sistema para um kit plug-in, emitida pela CSA Group para um conjunto definido de painéis, microinversor e dispositivos de proteção. A PromptQuorum não verificou nenhum certificado.',
           'A página da PG&E, lida em 22 de dezembro de 2026, diz que as baterias não são cobertas pela isenção e continuam precisando de interconexão, que a energia enviada à rede não gera créditos na conta, que um dispositivo plug-in não fornece energia de reserva em uma queda de energia e que planeja oferecer um formulário de aviso on-line a partir de 1º de janeiro de 2027. A PromptQuorum não encontrou, nessa data, uma página equivalente para clientes da SCE, da SDG&E ou da CPUC.',
           'O EcoFlow STREAM Ultra, indicado aqui como produto de exemplo, constava em 22 de dezembro de 2026 na página dos EUA da EcoFlow por 1.499 USD em promoção (1.599 USD no preço normal), com todas as variações como esgotadas ou em pré-venda; a página cita Utah, Maryland, Connecticut e Colorado em um ponto e só Utah em outro, e não traz nenhuma indicação sobre a Califórnia. Os preços no Brasil podem variar. A listagem não afirma que o produto seja certificado ou permitido na Califórnia.',
-          'Para ver opções de hardware, consulte as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">baterias residenciais atuais nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparação de ecossistemas EcoFlow, Anker e Zendure</a>. São links de produto simples, não uma afirmação de que algum kit seja certificado ou vendido na Califórnia.',
+          'Para ver opções de hardware, consulte as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">baterias residenciais atuais nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparação de ecossistemas EcoFlow, Anker e Zendure</a>. São links de produto simples, não uma afirmação de que algum kit seja certificado ou vendido na Califórnia.',
         ],
       },
       body3: {
@@ -1176,7 +1176,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states)',
           '[A energia solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah)',
-          '[Melhores baterias residenciais para energia solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026)',
+          '[Melhores baterias residenciais para energia solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us)',
           '[EcoFlow, Anker e Zendure: comparação](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)',
         ],
       },
@@ -1305,7 +1305,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'ذكرت KQED (نُشرت في 30 سبتمبر 2026 وعُدّلت في 5 أكتوبر) أن منتجات القابس المتوفرة في السوق لا تستوفي بعد متطلبات القانون، وأن على المشترين مواصلة تسجيل الأنظمة الحالية كأنظمة أسطح، وأن النماذج المطابقة لمعيار الولاية متوقعة في الربيع أو منتصف 2027. وذكرت Engadget (2 أكتوبر) أن عددًا قليلًا من منتجات Hoymiles وAPsystems وMango معتمد وفق UL 3700، وأن UL 3700 تشترط قابسًا خاصًّا من غير نوع NEMA قد يتطلب كهربائيًّا. وذكرت pv magazine USA (17 ديسمبر 2026) أن Hoymiles تقول إنها حصلت على أول شهادة UL 3700 على مستوى النظام لطقم بالقابس، صادرة عن CSA Group لتشكيلة محددة من الألواح والمحوّل الدقيق وأجهزة الحماية. لم تتحقق PromptQuorum من أي شهادة.',
           'تذكر صفحة PG&E، المقروءة في 22 ديسمبر 2026، أن البطاريات غير مشمولة بالإعفاء وما زالت تحتاج إلى ربط بالشبكة، وأن الطاقة المرسلة إلى الشبكة لا تمنح رصيدًا في الفاتورة، وأن الجهاز بالقابس لا يوفر طاقة احتياطية عند الانقطاع، وأنها تخطط لتوفير نموذج إخطار بسيط عبر الإنترنت ابتداءً من 1 يناير 2027. لم تجد PromptQuorum في ذلك التاريخ صفحة مماثلة للعملاء لدى SCE أو SDG&E أو CPUC.',
           'كان EcoFlow STREAM Ultra، المرتبط هنا كمنتج مثال، مدرجًا في 22 ديسمبر 2026 على صفحة EcoFlow الأمريكية بسعر 1,499 دولارًا في العرض (1,599 دولارًا السعر العادي)، وجميع الإصدارات معروضة نافدة أو للحجز المسبق؛ وتذكر الصفحة يوتا وماريلاند وكونيتيكت وكولورادو في موضع ويوتا وحدها في موضع آخر، ولا تتضمن أي إشارة إلى كاليفورنيا. هذا الإدراج ليس ادعاءً بأن المنتج معتمد أو مسموح به في كاليفورنيا.',
-          'لمعرفة خيارات الأجهزة، اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل بطاريات المنازل الحالية في الولايات المتحدة للطاقة الشمسية للشرفات</a> أو على <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">مقارنة منظومات EcoFlow وAnker وZendure</a>. هذه روابط منتجات عادية، وليست ادعاءً بأن أي طقم معتمد أو مباع في كاليفورنيا.',
+          'لمعرفة خيارات الأجهزة، اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">أفضل بطاريات المنازل الحالية في الولايات المتحدة للطاقة الشمسية للشرفات</a> أو على <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">مقارنة منظومات EcoFlow وAnker وZendure</a>. هذه روابط منتجات عادية، وليست ادعاءً بأن أي طقم معتمد أو مباع في كاليفورنيا.',
         ],
       },
       body3: {
@@ -1345,7 +1345,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[قوانين الطاقة الشمسية بالقابس حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states)',
           '[هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah)',
-          '[أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026)',
+          '[أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us)',
           '[مقارنة EcoFlow وAnker وZendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)',
         ],
       },
@@ -1474,7 +1474,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'KQED(2026년 9월 30일 게시, 10월 5일 수정)는 시판 중인 플러그인 제품이 아직 법의 요건을 충족하지 않으며, 구매자는 기존 시스템을 계속 지붕 설치형으로 등록해야 하고, 주 기준을 충족하는 모델은 2027년 봄 또는 중반에 나올 것으로 예상된다고 보도했습니다. Engadget(10월 2일)은 Hoymiles, APsystems, Mango의 일부 제품이 UL 3700 인증을 받았고, UL 3700은 별도 구성의 비NEMA 플러그를 요구하므로 전기 기사가 필요할 수 있다고 보도했습니다. pv magazine USA(2026년 12월 17일)는 Hoymiles가 플러그인 키트로는 처음으로 시스템 수준의 UL 3700 인증을 받았다고 밝혔다고 보도했으며, 이 인증은 CSA Group이 정해진 패널, 마이크로인버터, 보호 장치 조합에 발급했습니다. PromptQuorum은 어떤 인증서도 확인하지 않았습니다.',
           'PG&E 페이지(2026년 12월 22일에 읽음)에 따르면 배터리는 예외 대상이 아니며 여전히 계통 연계가 필요하고, 계통으로 보낸 전력에는 요금 크레딧이 없으며, 플러그인 기기는 정전 시 백업 전력을 제공하지 않고, PG&E는 2027년 1월 1일부터 온라인 신고 양식을 제공할 계획입니다. PromptQuorum은 그 날짜에 SCE, SDG&E, CPUC의 동등한 고객용 페이지를 찾지 못했습니다.',
           '예시 제품으로 연결한 EcoFlow STREAM Ultra는 2026년 12월 22일 EcoFlow 미국 페이지에서 할인가 1,499 USD(정가 1,599 USD)로 표시되었고, 모든 옵션이 품절 또는 예약 주문으로 표시되었습니다. 이 페이지는 한 곳에서는 유타, 메릴랜드, 코네티컷, 콜로라도를, 다른 곳에서는 유타만 언급하며 캘리포니아에 관한 표시는 없습니다. 한국에서의 가격은 다를 수 있습니다. 이 목록은 제품이 캘리포니아주에서 인증되었거나 허용된다는 주장이 아닙니다.',
-          '하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 참고하십시오. 일반 제품 링크이며, 특정 키트가 캘리포니아주에서 인증되었거나 판매 중이라는 주장이 아닙니다.',
+          '하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 참고하십시오. 일반 제품 링크이며, 특정 키트가 캘리포니아주에서 인증되었거나 판매 중이라는 주장이 아닙니다.',
         ],
       },
       body3: {
@@ -1515,7 +1515,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[미국 주별 플러그인 태양광 법](/ko/balcony-solar/balcony-solar-legal-us-states)',
           '[유타주에서 발코니 태양광은 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah)',
-          '[미국 발코니 태양광용 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026)',
+          '[미국 발코니 태양광용 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us)',
           '[EcoFlow, Anker, Zendure 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)',
           '[한국의 발코니 태양광 현황](/ko/balcony-solar/balcony-solar-south-korea)',
         ],

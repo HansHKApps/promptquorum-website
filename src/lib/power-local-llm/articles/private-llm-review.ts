@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — the free, open-source alternative with manual GGUF import.',
-          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — the full iPhone app roundup, including Private LLM, PocketPal AI, and Locally AI.',
+          '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone) — the full iPhone app roundup, including Private LLM, PocketPal AI, and Locally AI.',
           '[Enclave AI Review](/power-local-llm/enclave-ai-review) — another on-device AI app for comparison.',
           '[Locally AI Review](/power-local-llm/locally-ai-review) — a free Apple MLX-based alternative.',
           '[Chatty-mini Review](/power-local-llm/chatty-mini-review) — a smaller, less-documented Android-only alternative for comparison.',
@@ -898,7 +898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Lektüre',
         items: [
           '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — die kostenlose, quelloffene Alternative mit manuellem GGUF-Import.',
-          '[Die besten lokalen KI-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — der vollständige iPhone-App-Überblick, inklusive Private LLM, PocketPal AI und Locally AI.',
+          '[Die besten lokalen KI-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) — der vollständige iPhone-App-Überblick, inklusive Private LLM, PocketPal AI und Locally AI.',
           '[Enclave-AI-Rezension](/de/power-local-llm/enclave-ai-review) — eine weitere On-Device-KI-App zum Vergleich.',
           '[Locally-AI-Rezension](/de/power-local-llm/locally-ai-review) — eine kostenlose, auf Apple MLX basierende Alternative.',
           '[Chatty-mini-Rezension](/de/power-local-llm/chatty-mini-review) — eine kleinere, weniger dokumentierte, ausschließlich für Android verfügbare Alternative zum Vergleich.',
@@ -1355,7 +1355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Análisis de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — la alternativa gratuita y de código abierto con importación manual de GGUF.',
-          '[Las mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el resumen completo de apps para iPhone, incluyendo Private LLM, PocketPal AI y Locally AI.',
+          '[Las mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone) — el resumen completo de apps para iPhone, incluyendo Private LLM, PocketPal AI y Locally AI.',
           '[Análisis de Enclave AI](/es/power-local-llm/enclave-ai-review) — otra app de IA en el dispositivo para comparar.',
           '[Análisis de Locally AI](/es/power-local-llm/locally-ai-review) — una alternativa gratuita basada en Apple MLX.',
           '[Análisis de Chatty-mini](/es/power-local-llm/chatty-mini-review) — una alternativa más pequeña, menos documentada y exclusiva de Android, para comparar.',
@@ -1812,7 +1812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Test de PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — l\'alternative gratuite et open source avec import GGUF manuel.',
-          '[Les meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama complet des applications iPhone, incluant Private LLM, PocketPal AI et Locally AI.',
+          '[Les meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone) — le panorama complet des applications iPhone, incluant Private LLM, PocketPal AI et Locally AI.',
           '[Test d\'Enclave AI](/fr/power-local-llm/enclave-ai-review) — une autre application d\'IA embarquée à comparer.',
           '[Test de Locally AI](/fr/power-local-llm/locally-ai-review) — une alternative gratuite basée sur Apple MLX.',
           '[Test de Chatty-mini](/fr/power-local-llm/chatty-mini-review) — une alternative plus petite, moins documentée et exclusive à Android, pour comparaison.',
@@ -2269,7 +2269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — 手動でのGGUFインポートに対応した無料オープンソースの代替アプリ。',
-          '[2026年版iPhone向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — Private LLM、PocketPal AI、Locally AIを含むiPhoneアプリの総まとめ。',
+          '[2026年版iPhone向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone) — Private LLM、PocketPal AI、Locally AIを含むiPhoneアプリの総まとめ。',
           '[Enclave AIレビュー](/ja/power-local-llm/enclave-ai-review) — 比較対象となるもう一つのオンデバイスAIアプリ。',
           '[Locally AIレビュー](/ja/power-local-llm/locally-ai-review) — Apple MLXベースの無料の代替アプリ。',
           '[Chatty-miniレビュー](/ja/power-local-llm/chatty-mini-review) — 比較対象となる、より小規模でドキュメントの少ないAndroid専用の代替アプリ。',
@@ -2726,7 +2726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — a alternativa gratuita e de código aberto com importação manual de GGUF.',
-          '[Os melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o levantamento completo de apps para iPhone, incluindo Private LLM, PocketPal AI e Locally AI.',
+          '[Os melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — o levantamento completo de apps para iPhone, incluindo Private LLM, PocketPal AI e Locally AI.',
           '[Análise do Enclave AI](/pt/power-local-llm/enclave-ai-review) — outro app de IA no dispositivo para comparação.',
           '[Análise do Locally AI](/pt/power-local-llm/locally-ai-review) — uma alternativa gratuita baseada no Apple MLX.',
           '[Análise do Chatty-mini](/pt/power-local-llm/chatty-mini-review) — uma alternativa menor, menos documentada e exclusiva do Android, para comparação.',
@@ -3183,7 +3183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — البديل المجاني ومفتوح المصدر مع استيراد يدوي لملفات GGUF.',
-          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لأجهزة iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — استعراض شامل لتطبيقات iPhone، يشمل Private LLM وPocketPal AI وLocally AI.',
+          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لأجهزة iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — استعراض شامل لتطبيقات iPhone، يشمل Private LLM وPocketPal AI وLocally AI.',
           '[مراجعة Enclave AI](/ar/power-local-llm/enclave-ai-review) — تطبيق آخر للذكاء الاصطناعي على الجهاز للمقارنة.',
           '[مراجعة Locally AI](/ar/power-local-llm/locally-ai-review) — بديل مجاني مبني على Apple MLX.',
           '[مراجعة Chatty-mini](/ar/power-local-llm/chatty-mini-review) — بديل أصغر وأقل توثيقًا وحصري لنظام Android، للمقارنة.',
@@ -3640,7 +3640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review) — 支持手动导入GGUF的免费开源替代品。',
-          '[2026年iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 涵盖Private LLM、PocketPal AI和Locally AI在内的完整iPhone应用汇总。',
+          '[2026年iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone) — 涵盖Private LLM、PocketPal AI和Locally AI在内的完整iPhone应用汇总。',
           '[Enclave AI评测](/zh/power-local-llm/enclave-ai-review) — 另一款可供比较的设备端AI应用。',
           '[Locally AI评测](/zh/power-local-llm/locally-ai-review) — 一款基于Apple MLX的免费替代品。',
           '[Chatty-mini评测](/zh/power-local-llm/chatty-mini-review) — 一款规模更小、文档更少、仅限Android的替代品，供对比参考。',
@@ -4097,7 +4097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — 수동 GGUF 가져오기를 지원하는 무료 오픈소스 대안.',
-          '[2026년 iPhone 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — Private LLM, PocketPal AI, Locally AI를 포함한 전체 iPhone 앱 총정리.',
+          '[2026년 iPhone 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — Private LLM, PocketPal AI, Locally AI를 포함한 전체 iPhone 앱 총정리.',
           '[Enclave AI 리뷰](/ko/power-local-llm/enclave-ai-review) — 비교할 수 있는 또 다른 온디바이스 AI 앱.',
           '[Locally AI 리뷰](/ko/power-local-llm/locally-ai-review) — Apple MLX 기반의 무료 대안.',
           '[Chatty-mini 리뷰](/ko/power-local-llm/chatty-mini-review) — 비교를 위한, 규모가 더 작고 문서화가 부족한 Android 전용 대안.',

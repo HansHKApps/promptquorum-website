@@ -168,7 +168,7 @@
 - Not as a built-in feature that we found. A community semantic-search plugin exists for file graphs, but its last change was March 19, 2026. Jarvis in Joplin offers chat over your note collection.
 - [AI Note-Taking Plugins for Obsidian and Logseq, Compared](/power-local-llm/obsidian-logseq-ai-plugins) — a look at logseq-copilot alongside four Obsidian-side AI plugins, framed around what each is actually built for.
 - [Replace Zapier With Local AI Agents: 5 Workflows (2026)](/power-local-llm/replace-zapier-with-local-ai-agents) — adjacent productivity-stack replacement for readers consolidating SaaS dependencies.
-- [Best Local LLMs in 2026](/local-llms/best-local-llms-2026) — model authority for picking the chat and embedding models behind Joplin\'s AI, Jarvis and the Logseq plugins.
+- [Best Local LLMs in 2026](/local-llms/best-local-llms) — model authority for picking the chat and embedding models behind Joplin\'s AI, Jarvis and the Logseq plugins.
 - Logseq vs Joplin: LLM local con Ollama (2026)
 - [Logseq](https://logseq.com) y [Joplin](https://joplinapp.org) son apps de notas de código abierto que pueden trabajar con un modelo local en [Ollama](https://ollama.com), pero no en el mismo grado. Joplin tiene desde la versión 3.7 chat de IA integrado y búsqueda semántica en el dispositivo (beta, 
 - Logseq vs Joplin para IA local: IA integrada de Joplin, el complemento Jarvis, límites de los plugins de Logseq, ajustes de Ollama y sincronización.
@@ -342,7 +342,7 @@
 - ¿Admite Logseq RAG sobre todo el grafo?
 - No como función integrada que hayamos encontrado. Hay un complemento de búsqueda semántica para grafos en archivos, con último cambio el 19 de marzo de 2026. Jarvis en Joplin ofrece chat sobre tu colección de notas.
 - [Reemplaza Zapier con agentes de IA locales: 5 flujos de trabajo (2026)](/es/power-local-llm/replace-zapier-with-local-ai-agents) — reemplazo adyacente en la pila de productividad para quienes reducen dependencias SaaS.
-- [Los mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026) — guía de modelos para la IA de Joplin, Jarvis y los complementos de Logseq.
+- [Los mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — guía de modelos para la IA de Joplin, Jarvis y los complementos de Logseq.
 - Logseq vs Joplin: LLM local com Ollama (2026)
 - [Logseq](https://logseq.com) e [Joplin](https://joplinapp.org) são apps de notas de código aberto que podem trabalhar com um modelo local no [Ollama](https://ollama.com), mas não na mesma medida. Desde a versão 3.7, o Joplin traz chat de IA integrado e busca semântica no dispositivo (beta, desktop),
 - Logseq vs Joplin para IA local: IA integrada do Joplin, plugin Jarvis, limites dos plugins do Logseq, ajustes do Ollama e sincronização.
@@ -515,7 +515,7 @@
 - O Logseq suporta RAG em todo o grafo?
 - Não como recurso integrado que tenhamos encontrado. Há um plugin de busca semântica para grafos em arquivos, alterado pela última vez em 19 de março de 2026. O Jarvis no Joplin oferece chat sobre suas notas.
 - [Substitua o Zapier por agentes de IA locais: 5 fluxos de trabalho (2026)](/pt/power-local-llm/replace-zapier-with-local-ai-agents) — substituição vizinha na pilha de produtividade para reduzir dependências de SaaS.
-- [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) — guia dos modelos por trás da IA do Joplin, do Jarvis e dos plugins do Logseq.
+- [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — guia dos modelos por trás da IA do Joplin, do Jarvis e dos plugins do Logseq.
 - Logseq vs Joplin: Lokales LLM mit Ollama (2026)
 - [Logseq](https://logseq.com) und [Joplin](https://joplinapp.org) sind quelloffene Notiz-Apps, die beide mit einem lokalen Modell in [Ollama](https://ollama.com) arbeiten können, aber nicht im gleichen Umfang. Joplin hat seit Version 3.7 einen eingebauten KI-Chat und eine semantische Suche auf dem Ge
 - Logseq vs Joplin für lokale KI: eingebaute Joplin-KI, das Jarvis-Plugin, Grenzen der Logseq-Plugins, Ollama-Einrichtung und Sync ohne Anbieter-Cloud.
@@ -693,7 +693,7 @@
 - Sind Logseq und Joplin für den Mittelstand geeignet?
 - Sie können passen, etwa wenn Notizen auf eigenen Geräten bleiben sollen. Prüfen Sie vorher die Lizenzen (für Joplin Server benötigen Organisationen die Business-Ausgabe), den Speicherort beim Sync, die Sicherung und wer die Plugins pflegt. Die Logseq-Datenbankversion ist noch Beta.
 - [Zapier durch lokale KI-Agenten ersetzen: 5 Workflows (2026)](/de/power-local-llm/replace-zapier-with-local-ai-agents) — angrenzender Ersatz im Produktivitäts-Stack für Leser, die SaaS-Abhängigkeiten abbauen.
-- [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms-2026) — Modellübersicht für die Modelle hinter der Joplin-KI, Jarvis und den Logseq-Plugins.
+- [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms) — Modellübersicht für die Modelle hinter der Joplin-KI, Jarvis und den Logseq-Plugins.
 - Logseq vs Joplin : LLM local avec Ollama (2026)
 - [Logseq](https://logseq.com) et [Joplin](https://joplinapp.org) sont des applications de notes open source qui peuvent toutes deux travailler avec un modèle local dans [Ollama](https://ollama.com), mais pas au même degré. Depuis la version 3.7, Joplin intègre un chat IA et une recherche sémantique s
 - Logseq vs Joplin pour l\'IA locale : IA intégrée de Joplin, plugin Jarvis, limites des plugins Logseq, réglages Ollama et sync sans cloud éditeur.
@@ -862,7 +862,7 @@
 - Logseq gère-t-il le RAG sur tout le graphe ?
 - Pas en fonction intégrée à notre connaissance. Un plugin communautaire de recherche sémantique existe pour les graphes en fichiers, dernière modification le 19 mars 2026. Jarvis dans Joplin propose le chat sur vos notes.
 - [Remplacer Zapier par des agents IA locaux : 5 workflows (2026)](/fr/power-local-llm/replace-zapier-with-local-ai-agents) — remplacement voisin dans la pile productivité pour réduire les dépendances SaaS.
-- [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms-2026) — pour choisir les modèles derrière l\'IA de Joplin, Jarvis et les plugins Logseq.
+- [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms) — pour choisir les modèles derrière l\'IA de Joplin, Jarvis et les plugins Logseq.
 - Logseq vs Joplin：OllamaでローカルLLM連携（2026）
 - [Logseq](https://logseq.com)と[Joplin](https://joplinapp.org)は、どちらも[Ollama](https://ollama.com)のローカルモデルと組み合わせられるオープンソースのノートアプリですが、対応の度合いは同じではありません。Joplinはバージョン3.7以降、AIチャットと端末内の意味検索を内蔵し（ベータ、デスクトップ版）、保守が続くJarvisプラグインも使えます。Logseqの公式ドキュメントには内蔵AIチャットが見当たりません。データベース版はMCPサーバーを備え、チャット系プラグインはファイル型グラフ向けで、しばらく更
 - Logseq vs JoplinをローカルAIで比較。内蔵AI、Jarvis、Logseqプラグインの制限、Ollama設定、同期方法まで解説。
@@ -1003,7 +1003,7 @@
 - Logseqはグラフ全体のRAGに対応していますか。
 - 内蔵機能としては見当たりません。ファイル型グラフ向けの意味検索プラグインはあります（最終更新2026年3月19日）。Joplinでは Jarvisでノート全体とチャットできます。
 - [ZapierをローカルAIエージェントで置き換える：5つのワークフロー（2026）](/ja/power-local-llm/replace-zapier-with-local-ai-agents) — SaaS依存を減らしたい方向けの関連する置き換え。
-- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms-2026) — Joplinの内蔵AI、Jarvis、Logseqプラグインで使うモデル選び。
+- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms) — Joplinの内蔵AI、Jarvis、Logseqプラグインで使うモデル選び。
 - Logseq与Joplin：Ollama本地大模型配置（2026）
 - [Logseq](https://logseq.com)和[Joplin](https://joplinapp.org)都是开源笔记应用，都能配合[Ollama](https://ollama.com)中的本地模型，但支持程度并不相同。Joplin从3.7版起内置AI聊天和本机语义搜索（测试版，桌面端），另有持续维护的Jarvis插件。我们在Logseq官方文档中没有找到内置AI聊天：其数据库版提供MCP服务器，聊天类插件面向文件型图谱，且已有一段时间未更新。本文对比两者，给出Ollama设置，并介绍同步、移动端和从Notion迁移。
 - 对比Logseq与Joplin的本地AI：Joplin内置AI和Jarvis插件、Logseq插件的限制、Ollama设置与不依赖厂商云的同步方式。
@@ -1131,7 +1131,7 @@
 - 它让模型提供商不再经手：用Ollama时文本在本机处理。Notion AI按Notion的条款把内容发给模型提供商。设备安全和同步设置仍然重要。
 - 我们未发现内置功能。文件型图谱有社区语义搜索插件（最后更新2026年3月19日）。Joplin的Jarvis可对笔记库提问。
 - [用本地AI代理替代Zapier：5个工作流（2026）](/zh/power-local-llm/replace-zapier-with-local-ai-agents) ——为减少SaaS依赖的读者准备的相关替代方案。
-- [2026年最佳本地大模型](/zh/local-llms/best-local-llms-2026) ——为Joplin内置AI、Jarvis和Logseq插件挑选模型。
+- [2026年最佳本地大模型](/zh/local-llms/best-local-llms) ——为Joplin内置AI、Jarvis和Logseq插件挑选模型。
 - ⁨Logseq⁩ أم ⁨Joplin⁩: إعداد نموذج محلي مع ⁨Ollama⁩ (⁨2026⁩)
 - [Logseq](https://logseq.com) و[Joplin](https://joplinapp.org) تطبيقا ملاحظات مفتوحا المصدر يمكن لكليهما العمل مع نموذج محلي في [Ollama](https://ollama.com)، لكن ليس بالقدر نفسه. منذ الإصدار 3.7 يتضمن Joplin دردشة ذكاء اصطناعي مدمجة وبحثاً دلالياً على الجهاز (تجريبي، على سطح المكتب)، إضافة إلى ملحق J
 - ⁨Logseq⁩ مقابل ⁨Joplin⁩ للذكاء الاصطناعي المحلي: ميزات ⁨Joplin⁩ المدمجة وملحق ⁨Jarvis⁩، حدود ملحقات ⁨Logseq⁩، إعدادات ⁨Ollama⁩ والمزامنة.
@@ -1302,7 +1302,7 @@
 - هل يدعم Logseq الاسترجاع المعزز على كامل الرسم؟
 - لم نجد ذلك مدمجاً. يوجد ملحق مجتمعي للبحث الدلالي لرسوم الملفات (آخر تغيير 19 مارس 2026). ويتيح Jarvis في Joplin الدردشة على الملاحظات.
 - [استبدل Zapier بوكلاء ذكاء اصطناعي محليين: 5 سير عمل (2026)](/ar/power-local-llm/replace-zapier-with-local-ai-agents) — استبدال مجاور لمن يريد تقليل الاعتماد على SaaS.
-- [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms-2026) — لاختيار النماذج خلف ميزات Joplin وJarvis وملحقات Logseq.
+- [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms) — لاختيار النماذج خلف ميزات Joplin وJarvis وملحقات Logseq.
 - Logseq vs Joplin: Ollama 로컬 LLM 설정 (2026)
 - [Logseq](https://logseq.com)와 [Joplin](https://joplinapp.org)은 모두 [Ollama](https://ollama.com)의 로컬 모델과 함께 쓸 수 있는 오픈 소스 노트 앱이지만 지원 수준은 다릅니다. Joplin은 3.7 버전부터 AI 채팅과 기기 내 의미 검색을 내장했고(베타, 데스크톱), 계속 관리되는 Jarvis 플러그인도 있습니다. Logseq 공식 문서에서는 내장 AI 채팅을 찾지 못했습니다. 데이터베이스 버전은 MCP 서버를 제공하고, 채팅 플러그인은 파일 그래프용이며 한
 - Logseq와 Joplin의 로컬 AI 비교: Joplin 내장 AI와 Jarvis, Logseq 플러그인의 한계, Ollama 설정과 동기화 방법.
@@ -1448,7 +1448,7 @@
 - Logseq는 그래프 전체에 대한 RAG를 지원합니까?
 - 내장 기능으로는 찾지 못했습니다. 파일 그래프용 커뮤니티 의미 검색 플러그인이 있고(마지막 변경 2026년 3월 19일), Joplin의 Jarvis는 노트 전체와 채팅할 수 있습니다.
 - [로컬 AI 에이전트로 Zapier 대체하기: 5가지 워크플로우 (2026)](/ko/power-local-llm/replace-zapier-with-local-ai-agents) — SaaS 의존을 줄이려는 사용자를 위한 관련 대체안.
-- [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — Joplin 내장 AI, Jarvis, Logseq 플러그인에 쓸 모델 선택.
+- [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — Joplin 내장 AI, Jarvis, Logseq 플러그인에 쓸 모델 선택.
 
 ## 2026-12-19 (vs origin/main)
 - Logseq vs Joplin: Local LLM Setup With Ollama (2026)
@@ -1619,7 +1619,7 @@
 - Not as a built-in feature that we found. A community semantic-search plugin exists for file graphs, but its last change was March 19, 2026. Jarvis in Joplin offers chat over your note collection.
 - [AI Note-Taking Plugins for Obsidian and Logseq, Compared](/power-local-llm/obsidian-logseq-ai-plugins) — a look at logseq-copilot alongside four Obsidian-side AI plugins, framed around what each is actually built for.
 - [Replace Zapier With Local AI Agents: 5 Workflows (2026)](/power-local-llm/replace-zapier-with-local-ai-agents) — adjacent productivity-stack replacement for readers consolidating SaaS dependencies.
-- [Best Local LLMs in 2026](/local-llms/best-local-llms-2026) — model authority for picking the chat and embedding models behind Joplin\'s AI, Jarvis and the Logseq plugins.
+- [Best Local LLMs in 2026](/local-llms/best-local-llms) — model authority for picking the chat and embedding models behind Joplin\'s AI, Jarvis and the Logseq plugins.
 - Logseq vs Joplin: LLM local privado con Ollama (2026)
 - [Logseq](https://logseq.com) y [Joplin](https://joplinapp.org) son apps de notas de código abierto que pueden trabajar con un modelo local en [Ollama](https://ollama.com), pero no en el mismo grado. Joplin tiene desde la versión 3.7 chat de IA integrado y búsqueda semántica en el dispositivo (beta, 
 - Logseq vs Joplin para IA local: IA integrada de Joplin, el complemento Jarvis, límites de los plugins de Logseq, ajustes de Ollama y sincronización.
@@ -1793,7 +1793,7 @@
 - ¿Admite Logseq RAG sobre todo el grafo?
 - No como función integrada que hayamos encontrado. Hay un complemento de búsqueda semántica para grafos en archivos, con último cambio el 19 de marzo de 2026. Jarvis en Joplin ofrece chat sobre tu colección de notas.
 - [Reemplaza Zapier con agentes de IA locales: 5 flujos de trabajo (2026)](/es/power-local-llm/replace-zapier-with-local-ai-agents) — reemplazo adyacente en la pila de productividad para quienes reducen dependencias SaaS.
-- [Los mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026) — guía de modelos para la IA de Joplin, Jarvis y los complementos de Logseq.
+- [Los mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — guía de modelos para la IA de Joplin, Jarvis y los complementos de Logseq.
 - Logseq vs Joplin: LLM local privado com Ollama (2026)
 - [Logseq](https://logseq.com) e [Joplin](https://joplinapp.org) são apps de notas de código aberto que podem trabalhar com um modelo local no [Ollama](https://ollama.com), mas não na mesma medida. Desde a versão 3.7, o Joplin traz chat de IA integrado e busca semântica no dispositivo (beta, desktop),
 - Logseq vs Joplin para IA local: IA integrada do Joplin, plugin Jarvis, limites dos plugins do Logseq, ajustes do Ollama e formas de sincronização.
@@ -1966,7 +1966,7 @@
 - O Logseq suporta RAG em todo o grafo?
 - Não como recurso integrado que tenhamos encontrado. Há um plugin de busca semântica para grafos em arquivos, alterado pela última vez em 19 de março de 2026. O Jarvis no Joplin oferece chat sobre suas notas.
 - [Substitua o Zapier por agentes de IA locais: 5 fluxos de trabalho (2026)](/pt/power-local-llm/replace-zapier-with-local-ai-agents) — substituição vizinha na pilha de produtividade para reduzir dependências de SaaS.
-- [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) — guia dos modelos por trás da IA do Joplin, do Jarvis e dos plugins do Logseq.
+- [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — guia dos modelos por trás da IA do Joplin, do Jarvis e dos plugins do Logseq.
 - Logseq vs Joplin: Lokales LLM mit Ollama nutzen (2026)
 - [Logseq](https://logseq.com) und [Joplin](https://joplinapp.org) sind quelloffene Notiz-Apps, die beide mit einem lokalen Modell in [Ollama](https://ollama.com) arbeiten können, aber nicht im gleichen Umfang. Joplin hat seit Version 3.7 einen eingebauten KI-Chat und eine semantische Suche auf dem Ge
 - Logseq vs Joplin für lokale KI: eingebaute Joplin-KI, das Jarvis-Plugin, Grenzen der Logseq-Plugins, Ollama-Einrichtung und Sync ohne Anbieter-Cloud.
@@ -2144,7 +2144,7 @@
 - Sind Logseq und Joplin für den Mittelstand geeignet?
 - Sie können passen, etwa wenn Notizen auf eigenen Geräten bleiben sollen. Prüfen Sie vorher die Lizenzen (für Joplin Server benötigen Organisationen die Business-Ausgabe), den Speicherort beim Sync, die Sicherung und wer die Plugins pflegt. Die Logseq-Datenbankversion ist noch Beta.
 - [Zapier durch lokale KI-Agenten ersetzen: 5 Workflows (2026)](/de/power-local-llm/replace-zapier-with-local-ai-agents) — angrenzender Ersatz im Produktivitäts-Stack für Leser, die SaaS-Abhängigkeiten abbauen.
-- [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms-2026) — Modellübersicht für die Modelle hinter der Joplin-KI, Jarvis und den Logseq-Plugins.
+- [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms) — Modellübersicht für die Modelle hinter der Joplin-KI, Jarvis und den Logseq-Plugins.
 - Logseq vs Joplin : un LLM local avec Ollama (2026)
 - [Logseq](https://logseq.com) et [Joplin](https://joplinapp.org) sont des applications de notes open source qui peuvent toutes deux travailler avec un modèle local dans [Ollama](https://ollama.com), mais pas au même degré. Depuis la version 3.7, Joplin intègre un chat IA et une recherche sémantique s
 - Logseq vs Joplin pour l\'IA locale : IA intégrée de Joplin, plugin Jarvis, limites des plugins Logseq, réglages Ollama et sync sans cloud éditeur.
@@ -2313,7 +2313,7 @@
 - Logseq gère-t-il le RAG sur tout le graphe ?
 - Pas en fonction intégrée à notre connaissance. Un plugin communautaire de recherche sémantique existe pour les graphes en fichiers, dernière modification le 19 mars 2026. Jarvis dans Joplin propose le chat sur vos notes.
 - [Remplacer Zapier par des agents IA locaux : 5 workflows (2026)](/fr/power-local-llm/replace-zapier-with-local-ai-agents) — remplacement voisin dans la pile productivité pour réduire les dépendances SaaS.
-- [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms-2026) — pour choisir les modèles derrière l\'IA de Joplin, Jarvis et les plugins Logseq.
+- [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms) — pour choisir les modèles derrière l\'IA de Joplin, Jarvis et les plugins Logseq.
 - Logseq vs Joplin：ローカルLLM設定（2026）
 - [Logseq](https://logseq.com)と[Joplin](https://joplinapp.org)は、どちらも[Ollama](https://ollama.com)のローカルモデルと組み合わせられるオープンソースのノートアプリですが、対応の度合いは同じではありません。Joplinはバージョン3.7以降、AIチャットと端末内の意味検索を内蔵し（ベータ、デスクトップ版）、保守が続くJarvisプラグインも使えます。Logseqの公式ドキュメントには内蔵AIチャットが見当たりません。データベース版はMCPサーバーを備え、チャット系プラグインはファイル型グラフ向けで、しばらく更
 - Logseq vs JoplinをローカルAIで比較。内蔵AI、Jarvis、Logseqプラグインの制限、Ollama設定、同期方法まで解説。
@@ -2454,7 +2454,7 @@
 - Logseqはグラフ全体のRAGに対応していますか。
 - 内蔵機能としては見当たりません。ファイル型グラフ向けの意味検索プラグインはあります（最終更新2026年3月19日）。Joplinでは Jarvisでノート全体とチャットできます。
 - [ZapierをローカルAIエージェントで置き換える：5つのワークフロー（2026）](/ja/power-local-llm/replace-zapier-with-local-ai-agents) — SaaS依存を減らしたい方向けの関連する置き換え。
-- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms-2026) — Joplinの内蔵AI、Jarvis、Logseqプラグインで使うモデル選び。
+- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms) — Joplinの内蔵AI、Jarvis、Logseqプラグインで使うモデル選び。
 - Logseq与Joplin本地大模型配置（2026）
 - [Logseq](https://logseq.com)和[Joplin](https://joplinapp.org)都是开源笔记应用，都能配合[Ollama](https://ollama.com)中的本地模型，但支持程度并不相同。Joplin从3.7版起内置AI聊天和本机语义搜索（测试版，桌面端），另有持续维护的Jarvis插件。我们在Logseq官方文档中没有找到内置AI聊天：其数据库版提供MCP服务器，聊天类插件面向文件型图谱，且已有一段时间未更新。本文对比两者，给出Ollama设置，并介绍同步、移动端和从Notion迁移。
 - 对比Logseq与Joplin的本地AI：Joplin内置AI和Jarvis插件、Logseq插件的限制、Ollama设置与不依赖厂商云的同步方式。
@@ -2582,7 +2582,7 @@
 - 它让模型提供商不再经手：用Ollama时文本在本机处理。Notion AI按Notion的条款把内容发给模型提供商。设备安全和同步设置仍然重要。
 - 我们未发现内置功能。文件型图谱有社区语义搜索插件（最后更新2026年3月19日）。Joplin的Jarvis可对笔记库提问。
 - [用本地AI代理替代Zapier：5个工作流（2026）](/zh/power-local-llm/replace-zapier-with-local-ai-agents) ——为减少SaaS依赖的读者准备的相关替代方案。
-- [2026年最佳本地大模型](/zh/local-llms/best-local-llms-2026) ——为Joplin内置AI、Jarvis和Logseq插件挑选模型。
+- [2026年最佳本地大模型](/zh/local-llms/best-local-llms) ——为Joplin内置AI、Jarvis和Logseq插件挑选模型。
 - ⁨Logseq⁩ أم ⁨Joplin⁩: نموذج محلي مع ⁨Ollama⁩ (⁨2026⁩)
 - [Logseq](https://logseq.com) و[Joplin](https://joplinapp.org) تطبيقا ملاحظات مفتوحا المصدر يمكن لكليهما العمل مع نموذج محلي في [Ollama](https://ollama.com)، لكن ليس بالقدر نفسه. منذ الإصدار 3.7 يتضمن Joplin دردشة ذكاء اصطناعي مدمجة وبحثاً دلالياً على الجهاز (تجريبي، على سطح المكتب)، إضافة إلى ملحق J
 - ⁨Logseq⁩ مقابل ⁨Joplin⁩ للذكاء الاصطناعي المحلي: ميزات ⁨Joplin⁩ المدمجة وملحق ⁨Jarvis⁩، حدود ملحقات ⁨Logseq⁩، إعدادات ⁨Ollama⁩ والمزامنة.
@@ -2753,7 +2753,7 @@
 - هل يدعم Logseq الاسترجاع المعزز على كامل الرسم؟
 - لم نجد ذلك مدمجاً. يوجد ملحق مجتمعي للبحث الدلالي لرسوم الملفات (آخر تغيير 19 مارس 2026). ويتيح Jarvis في Joplin الدردشة على الملاحظات.
 - [استبدل Zapier بوكلاء ذكاء اصطناعي محليين: 5 سير عمل (2026)](/ar/power-local-llm/replace-zapier-with-local-ai-agents) — استبدال مجاور لمن يريد تقليل الاعتماد على SaaS.
-- [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms-2026) — لاختيار النماذج خلف ميزات Joplin وJarvis وملحقات Logseq.
+- [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms) — لاختيار النماذج خلف ميزات Joplin وJarvis وملحقات Logseq.
 - ⁨Logseq⁩ و⁨Joplin⁩ مع نماذج اللغة المحلية: ملاحظات ذكية بدون مزامنة سحابية (⁨2026⁩)
 - Logseq vs Joplin: Ollama 로컬 LLM (2026)
 - [Logseq](https://logseq.com)와 [Joplin](https://joplinapp.org)은 모두 [Ollama](https://ollama.com)의 로컬 모델과 함께 쓸 수 있는 오픈 소스 노트 앱이지만 지원 수준은 다릅니다. Joplin은 3.7 버전부터 AI 채팅과 기기 내 의미 검색을 내장했고(베타, 데스크톱), 계속 관리되는 Jarvis 플러그인도 있습니다. Logseq 공식 문서에서는 내장 AI 채팅을 찾지 못했습니다. 데이터베이스 버전은 MCP 서버를 제공하고, 채팅 플러그인은 파일 그래프용이며 한
@@ -2900,7 +2900,7 @@
 - Logseq는 그래프 전체에 대한 RAG를 지원합니까?
 - 내장 기능으로는 찾지 못했습니다. 파일 그래프용 커뮤니티 의미 검색 플러그인이 있고(마지막 변경 2026년 3월 19일), Joplin의 Jarvis는 노트 전체와 채팅할 수 있습니다.
 - [로컬 AI 에이전트로 Zapier 대체하기: 5가지 워크플로우 (2026)](/ko/power-local-llm/replace-zapier-with-local-ai-agents) — SaaS 의존을 줄이려는 사용자를 위한 관련 대체안.
-- [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — Joplin 내장 AI, Jarvis, Logseq 플러그인에 쓸 모델 선택.
+- [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — Joplin 내장 AI, Jarvis, Logseq 플러그인에 쓸 모델 선택.
 
 ## 2026-12-19 (vs origin/main)
 - Logseq vs Joplin: Local LLM Setup With Ollama (2026)
@@ -3074,7 +3074,7 @@
 - Not as a built-in feature that we found. A community semantic-search plugin exists for file graphs, but its last change was March 19, 2026. Jarvis in Joplin offers chat over your note collection.
 - [AI Note-Taking Plugins for Obsidian and Logseq, Compared](/power-local-llm/obsidian-logseq-ai-plugins) — a look at logseq-copilot alongside four Obsidian-side AI plugins, framed around what each is actually built for.
 - [Replace Zapier With Local AI Agents: 5 Workflows (2026)](/power-local-llm/replace-zapier-with-local-ai-agents) — adjacent productivity-stack replacement for readers consolidating SaaS dependencies.
-- [Best Local LLMs in 2026](/local-llms/best-local-llms-2026) — model authority for picking the chat and embedding models behind Joplin\'s AI, Jarvis and the Logseq plugins.
+- [Best Local LLMs in 2026](/local-llms/best-local-llms) — model authority for picking the chat and embedding models behind Joplin\'s AI, Jarvis and the Logseq plugins.
 - Logseq vs Joplin: LLM local privado con Ollama (2026)
 - [Logseq](https://logseq.com) y [Joplin](https://joplinapp.org) son apps de notas de código abierto que pueden trabajar con un modelo local en [Ollama](https://ollama.com), pero no en el mismo grado. Joplin tiene desde la versión 3.7 chat de IA integrado y búsqueda semántica en el dispositivo (beta, 
 - Logseq vs Joplin para IA local: IA integrada de Joplin, el complemento Jarvis, límites de los plugins de Logseq, ajustes de Ollama y sincronización.
@@ -3251,7 +3251,7 @@
 - ¿Admite Logseq RAG sobre todo el grafo?
 - No como función integrada que hayamos encontrado. Hay un complemento de búsqueda semántica para grafos en archivos, con último cambio el 19 de marzo de 2026. Jarvis en Joplin ofrece chat sobre tu colección de notas.
 - [Reemplaza Zapier con agentes de IA locales: 5 flujos de trabajo (2026)](/es/power-local-llm/replace-zapier-with-local-ai-agents) — reemplazo adyacente en la pila de productividad para quienes reducen dependencias SaaS.
-- [Los mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026) — guía de modelos para la IA de Joplin, Jarvis y los complementos de Logseq.
+- [Los mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — guía de modelos para la IA de Joplin, Jarvis y los complementos de Logseq.
 - Logseq vs Joplin: LLM local privado com Ollama (2026)
 - [Logseq](https://logseq.com) e [Joplin](https://joplinapp.org) são apps de notas de código aberto que podem trabalhar com um modelo local no [Ollama](https://ollama.com), mas não na mesma medida. Desde a versão 3.7, o Joplin traz chat de IA integrado e busca semântica no dispositivo (beta, desktop),
 - Logseq vs Joplin para IA local: IA integrada do Joplin, plugin Jarvis, limites dos plugins do Logseq, ajustes do Ollama e formas de sincronização.
@@ -3427,7 +3427,7 @@
 - O Logseq suporta RAG em todo o grafo?
 - Não como recurso integrado que tenhamos encontrado. Há um plugin de busca semântica para grafos em arquivos, alterado pela última vez em 19 de março de 2026. O Jarvis no Joplin oferece chat sobre suas notas.
 - [Substitua o Zapier por agentes de IA locais: 5 fluxos de trabalho (2026)](/pt/power-local-llm/replace-zapier-with-local-ai-agents) — substituição vizinha na pilha de produtividade para reduzir dependências de SaaS.
-- [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) — guia dos modelos por trás da IA do Joplin, do Jarvis e dos plugins do Logseq.
+- [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — guia dos modelos por trás da IA do Joplin, do Jarvis e dos plugins do Logseq.
 - Logseq vs Joplin: Lokales LLM mit Ollama nutzen (2026)
 - [Logseq](https://logseq.com) und [Joplin](https://joplinapp.org) sind quelloffene Notiz-Apps, die beide mit einem lokalen Modell in [Ollama](https://ollama.com) arbeiten können, aber nicht im gleichen Umfang. Joplin hat seit Version 3.7 einen eingebauten KI-Chat und eine semantische Suche auf dem Ge
 - Logseq vs Joplin für lokale KI: eingebaute Joplin-KI, das Jarvis-Plugin, Grenzen der Logseq-Plugins, Ollama-Einrichtung und Sync ohne Anbieter-Cloud.
@@ -3608,7 +3608,7 @@
 - Sind Logseq und Joplin für den Mittelstand geeignet?
 - Sie können passen, etwa wenn Notizen auf eigenen Geräten bleiben sollen. Prüfen Sie vorher die Lizenzen (für Joplin Server benötigen Organisationen die Business-Ausgabe), den Speicherort beim Sync, die Sicherung und wer die Plugins pflegt. Die Logseq-Datenbankversion ist noch Beta.
 - [Zapier durch lokale KI-Agenten ersetzen: 5 Workflows (2026)](/de/power-local-llm/replace-zapier-with-local-ai-agents) — angrenzender Ersatz im Produktivitäts-Stack für Leser, die SaaS-Abhängigkeiten abbauen.
-- [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms-2026) — Modellübersicht für die Modelle hinter der Joplin-KI, Jarvis und den Logseq-Plugins.
+- [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms) — Modellübersicht für die Modelle hinter der Joplin-KI, Jarvis und den Logseq-Plugins.
 - Logseq vs Joplin : un LLM local avec Ollama (2026)
 - [Logseq](https://logseq.com) et [Joplin](https://joplinapp.org) sont des applications de notes open source qui peuvent toutes deux travailler avec un modèle local dans [Ollama](https://ollama.com), mais pas au même degré. Depuis la version 3.7, Joplin intègre un chat IA et une recherche sémantique s
 - Logseq vs Joplin pour l\'IA locale : IA intégrée de Joplin, plugin Jarvis, limites des plugins Logseq, réglages Ollama et sync sans cloud éditeur.
@@ -3780,7 +3780,7 @@
 - Logseq gère-t-il le RAG sur tout le graphe ?
 - Pas en fonction intégrée à notre connaissance. Un plugin communautaire de recherche sémantique existe pour les graphes en fichiers, dernière modification le 19 mars 2026. Jarvis dans Joplin propose le chat sur vos notes.
 - [Remplacer Zapier par des agents IA locaux : 5 workflows (2026)](/fr/power-local-llm/replace-zapier-with-local-ai-agents) — remplacement voisin dans la pile productivité pour réduire les dépendances SaaS.
-- [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms-2026) — pour choisir les modèles derrière l\'IA de Joplin, Jarvis et les plugins Logseq.
+- [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms) — pour choisir les modèles derrière l\'IA de Joplin, Jarvis et les plugins Logseq.
 - Logseq vs Joplin：ローカルLLM設定（2026）
 - [Logseq](https://logseq.com)と[Joplin](https://joplinapp.org)は、どちらも[Ollama](https://ollama.com)のローカルモデルと組み合わせられるオープンソースのノートアプリですが、対応の度合いは同じではありません。Joplinはバージョン3.7以降、AIチャットと端末内の意味検索を内蔵し（ベータ、デスクトップ版）、保守が続くJarvisプラグインも使えます。Logseqの公式ドキュメントには内蔵AIチャットが見当たりません。データベース版はMCPサーバーを備え、チャット系プラグインはファイル型グラフ向けで、しばらく更
 - Logseq vs JoplinをローカルAIで比較。内蔵AI、Jarvis、Logseqプラグインの制限、Ollama設定、同期方法まで解説。
@@ -3923,7 +3923,7 @@
 - Logseqはグラフ全体のRAGに対応していますか。
 - 内蔵機能としては見当たりません。ファイル型グラフ向けの意味検索プラグインはあります（最終更新2026年3月19日）。Joplinでは Jarvisでノート全体とチャットできます。
 - [ZapierをローカルAIエージェントで置き換える：5つのワークフロー（2026）](/ja/power-local-llm/replace-zapier-with-local-ai-agents) — SaaS依存を減らしたい方向けの関連する置き換え。
-- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms-2026) — Joplinの内蔵AI、Jarvis、Logseqプラグインで使うモデル選び。
+- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms) — Joplinの内蔵AI、Jarvis、Logseqプラグインで使うモデル選び。
 - Logseq与Joplin本地大模型配置（2026）
 - [Logseq](https://logseq.com)和[Joplin](https://joplinapp.org)都是开源笔记应用，都能配合[Ollama](https://ollama.com)中的本地模型，但支持程度并不相同。Joplin从3.7版起内置AI聊天和本机语义搜索（测试版，桌面端），另有持续维护的Jarvis插件。我们在Logseq官方文档中没有找到内置AI聊天：其数据库版提供MCP服务器，聊天类插件面向文件型图谱，且已有一段时间未更新。本文对比两者，给出Ollama设置，并介绍同步、移动端和从Notion迁移。
 - 对比Logseq与Joplin的本地AI：Joplin内置AI和Jarvis插件、Logseq插件的限制、Ollama设置与不依赖厂商云的同步方式。
@@ -4054,7 +4054,7 @@
 - 它让模型提供商不再经手：用Ollama时文本在本机处理。Notion AI按Notion的条款把内容发给模型提供商。设备安全和同步设置仍然重要。
 - 我们未发现内置功能。文件型图谱有社区语义搜索插件（最后更新2026年3月19日）。Joplin的Jarvis可对笔记库提问。
 - [用本地AI代理替代Zapier：5个工作流（2026）](/zh/power-local-llm/replace-zapier-with-local-ai-agents) ——为减少SaaS依赖的读者准备的相关替代方案。
-- [2026年最佳本地大模型](/zh/local-llms/best-local-llms-2026) ——为Joplin内置AI、Jarvis和Logseq插件挑选模型。
+- [2026年最佳本地大模型](/zh/local-llms/best-local-llms) ——为Joplin内置AI、Jarvis和Logseq插件挑选模型。
 - ⁨Logseq⁩ أم ⁨Joplin⁩: نموذج محلي مع ⁨Ollama⁩ (⁨2026⁩)
 - [Logseq](https://logseq.com) و[Joplin](https://joplinapp.org) تطبيقا ملاحظات مفتوحا المصدر يمكن لكليهما العمل مع نموذج محلي في [Ollama](https://ollama.com)، لكن ليس بالقدر نفسه. منذ الإصدار 3.7 يتضمن Joplin دردشة ذكاء اصطناعي مدمجة وبحثاً دلالياً على الجهاز (تجريبي، على سطح المكتب)، إضافة إلى ملحق J
 - ⁨Logseq⁩ مقابل ⁨Joplin⁩ للذكاء الاصطناعي المحلي: ميزات ⁨Joplin⁩ المدمجة وملحق ⁨Jarvis⁩، حدود ملحقات ⁨Logseq⁩، إعدادات ⁨Ollama⁩ والمزامنة.
@@ -4228,7 +4228,7 @@
 - هل يدعم Logseq الاسترجاع المعزز على كامل الرسم؟
 - لم نجد ذلك مدمجاً. يوجد ملحق مجتمعي للبحث الدلالي لرسوم الملفات (آخر تغيير 19 مارس 2026). ويتيح Jarvis في Joplin الدردشة على الملاحظات.
 - [استبدل Zapier بوكلاء ذكاء اصطناعي محليين: 5 سير عمل (2026)](/ar/power-local-llm/replace-zapier-with-local-ai-agents) — استبدال مجاور لمن يريد تقليل الاعتماد على SaaS.
-- [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms-2026) — لاختيار النماذج خلف ميزات Joplin وJarvis وملحقات Logseq.
+- [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms) — لاختيار النماذج خلف ميزات Joplin وJarvis وملحقات Logseq.
 - ⁨Logseq⁩ و⁨Joplin⁩ مع نماذج اللغة المحلية: ملاحظات ذكية بدون مزامنة سحابية (⁨2026⁩)
 - Logseq vs Joplin: Ollama 로컬 LLM (2026)
 - [Logseq](https://logseq.com)와 [Joplin](https://joplinapp.org)은 모두 [Ollama](https://ollama.com)의 로컬 모델과 함께 쓸 수 있는 오픈 소스 노트 앱이지만 지원 수준은 다릅니다. Joplin은 3.7 버전부터 AI 채팅과 기기 내 의미 검색을 내장했고(베타, 데스크톱), 계속 관리되는 Jarvis 플러그인도 있습니다. Logseq 공식 문서에서는 내장 AI 채팅을 찾지 못했습니다. 데이터베이스 버전은 MCP 서버를 제공하고, 채팅 플러그인은 파일 그래프용이며 한
@@ -4377,7 +4377,7 @@
 - Logseq는 그래프 전체에 대한 RAG를 지원합니까?
 - 내장 기능으로는 찾지 못했습니다. 파일 그래프용 커뮤니티 의미 검색 플러그인이 있고(마지막 변경 2026년 3월 19일), Joplin의 Jarvis는 노트 전체와 채팅할 수 있습니다.
 - [로컬 AI 에이전트로 Zapier 대체하기: 5가지 워크플로우 (2026)](/ko/power-local-llm/replace-zapier-with-local-ai-agents) — SaaS 의존을 줄이려는 사용자를 위한 관련 대체안.
-- [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — Joplin 내장 AI, Jarvis, Logseq 플러그인에 쓸 모델 선택.
+- [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — Joplin 내장 AI, Jarvis, Logseq 플러그인에 쓸 모델 선택.
 
 ## 2026-12-19 (vs origin/main)
 - Logseq vs Joplin: Local LLM Setup With Ollama (2026)
@@ -4551,7 +4551,7 @@
 - Not as a built-in feature that we found. A community semantic-search plugin exists for file graphs, but its last change was March 19, 2026. Jarvis in Joplin offers chat over your note collection.
 - [AI Note-Taking Plugins for Obsidian and Logseq, Compared](/power-local-llm/obsidian-logseq-ai-plugins) — a look at logseq-copilot alongside four Obsidian-side AI plugins, framed around what each is actually built for.
 - [Replace Zapier With Local AI Agents: 5 Workflows (2026)](/power-local-llm/replace-zapier-with-local-ai-agents) — adjacent productivity-stack replacement for readers consolidating SaaS dependencies.
-- [Best Local LLMs in 2026](/local-llms/best-local-llms-2026) — model authority for picking the chat and embedding models behind Joplin\'s AI, Jarvis and the Logseq plugins.
+- [Best Local LLMs in 2026](/local-llms/best-local-llms) — model authority for picking the chat and embedding models behind Joplin\'s AI, Jarvis and the Logseq plugins.
 - Logseq vs Joplin: LLM local privado con Ollama (2026)
 - [Logseq](https://logseq.com) y [Joplin](https://joplinapp.org) son apps de notas de código abierto que pueden trabajar con un modelo local en [Ollama](https://ollama.com), pero no en el mismo grado. Joplin tiene desde la versión 3.7 chat de IA integrado y búsqueda semántica en el dispositivo (beta, 
 - Logseq vs Joplin para IA local: IA integrada de Joplin, el complemento Jarvis, límites de los plugins de Logseq, ajustes de Ollama y sincronización.
@@ -4728,7 +4728,7 @@
 - ¿Admite Logseq RAG sobre todo el grafo?
 - No como función integrada que hayamos encontrado. Hay un complemento de búsqueda semántica para grafos en archivos, con último cambio el 19 de marzo de 2026. Jarvis en Joplin ofrece chat sobre tu colección de notas.
 - [Reemplaza Zapier con agentes de IA locales: 5 flujos de trabajo (2026)](/es/power-local-llm/replace-zapier-with-local-ai-agents) — reemplazo adyacente en la pila de productividad para quienes reducen dependencias SaaS.
-- [Los mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026) — guía de modelos para la IA de Joplin, Jarvis y los complementos de Logseq.
+- [Los mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — guía de modelos para la IA de Joplin, Jarvis y los complementos de Logseq.
 - Logseq vs Joplin: LLM local privado com Ollama (2026)
 - [Logseq](https://logseq.com) e [Joplin](https://joplinapp.org) são apps de notas de código aberto que podem trabalhar com um modelo local no [Ollama](https://ollama.com), mas não na mesma medida. Desde a versão 3.7, o Joplin traz chat de IA integrado e busca semântica no dispositivo (beta, desktop),
 - Logseq vs Joplin para IA local: IA integrada do Joplin, plugin Jarvis, limites dos plugins do Logseq, ajustes do Ollama e formas de sincronização.
@@ -4904,7 +4904,7 @@
 - O Logseq suporta RAG em todo o grafo?
 - Não como recurso integrado que tenhamos encontrado. Há um plugin de busca semântica para grafos em arquivos, alterado pela última vez em 19 de março de 2026. O Jarvis no Joplin oferece chat sobre suas notas.
 - [Substitua o Zapier por agentes de IA locais: 5 fluxos de trabalho (2026)](/pt/power-local-llm/replace-zapier-with-local-ai-agents) — substituição vizinha na pilha de produtividade para reduzir dependências de SaaS.
-- [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) — guia dos modelos por trás da IA do Joplin, do Jarvis e dos plugins do Logseq.
+- [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — guia dos modelos por trás da IA do Joplin, do Jarvis e dos plugins do Logseq.
 - Logseq vs Joplin: Lokales LLM mit Ollama nutzen (2026)
 - [Logseq](https://logseq.com) und [Joplin](https://joplinapp.org) sind quelloffene Notiz-Apps, die beide mit einem lokalen Modell in [Ollama](https://ollama.com) arbeiten können, aber nicht im gleichen Umfang. Joplin hat seit Version 3.7 einen eingebauten KI-Chat und eine semantische Suche auf dem Ge
 - Logseq vs Joplin für lokale KI: eingebaute Joplin-KI, das Jarvis-Plugin, Grenzen der Logseq-Plugins, Ollama-Einrichtung und Sync ohne Anbieter-Cloud.
@@ -5085,7 +5085,7 @@
 - Sind Logseq und Joplin für den Mittelstand geeignet?
 - Sie können passen, etwa wenn Notizen auf eigenen Geräten bleiben sollen. Prüfen Sie vorher die Lizenzen (für Joplin Server benötigen Organisationen die Business-Ausgabe), den Speicherort beim Sync, die Sicherung und wer die Plugins pflegt. Die Logseq-Datenbankversion ist noch Beta.
 - [Zapier durch lokale KI-Agenten ersetzen: 5 Workflows (2026)](/de/power-local-llm/replace-zapier-with-local-ai-agents) — angrenzender Ersatz im Produktivitäts-Stack für Leser, die SaaS-Abhängigkeiten abbauen.
-- [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms-2026) — Modellübersicht für die Modelle hinter der Joplin-KI, Jarvis und den Logseq-Plugins.
+- [Beste lokale LLMs in 2026](/de/local-llms/best-local-llms) — Modellübersicht für die Modelle hinter der Joplin-KI, Jarvis und den Logseq-Plugins.
 - Logseq vs Joplin : un LLM local avec Ollama (2026)
 - [Logseq](https://logseq.com) et [Joplin](https://joplinapp.org) sont des applications de notes open source qui peuvent toutes deux travailler avec un modèle local dans [Ollama](https://ollama.com), mais pas au même degré. Depuis la version 3.7, Joplin intègre un chat IA et une recherche sémantique s
 - Logseq vs Joplin pour l\'IA locale : IA intégrée de Joplin, plugin Jarvis, limites des plugins Logseq, réglages Ollama et sync sans cloud éditeur.
@@ -5257,7 +5257,7 @@
 - Logseq gère-t-il le RAG sur tout le graphe ?
 - Pas en fonction intégrée à notre connaissance. Un plugin communautaire de recherche sémantique existe pour les graphes en fichiers, dernière modification le 19 mars 2026. Jarvis dans Joplin propose le chat sur vos notes.
 - [Remplacer Zapier par des agents IA locaux : 5 workflows (2026)](/fr/power-local-llm/replace-zapier-with-local-ai-agents) — remplacement voisin dans la pile productivité pour réduire les dépendances SaaS.
-- [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms-2026) — pour choisir les modèles derrière l\'IA de Joplin, Jarvis et les plugins Logseq.
+- [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms) — pour choisir les modèles derrière l\'IA de Joplin, Jarvis et les plugins Logseq.
 - Logseq vs Joplin：ローカルLLM設定（2026）
 - [Logseq](https://logseq.com)と[Joplin](https://joplinapp.org)は、どちらも[Ollama](https://ollama.com)のローカルモデルと組み合わせられるオープンソースのノートアプリですが、対応の度合いは同じではありません。Joplinはバージョン3.7以降、AIチャットと端末内の意味検索を内蔵し（ベータ、デスクトップ版）、保守が続くJarvisプラグインも使えます。Logseqの公式ドキュメントには内蔵AIチャットが見当たりません。データベース版はMCPサーバーを備え、チャット系プラグインはファイル型グラフ向けで、しばらく更
 - Logseq vs JoplinをローカルAIで比較。内蔵AI、Jarvis、Logseqプラグインの制限、Ollama設定、同期方法まで解説。
@@ -5400,7 +5400,7 @@
 - Logseqはグラフ全体のRAGに対応していますか。
 - 内蔵機能としては見当たりません。ファイル型グラフ向けの意味検索プラグインはあります（最終更新2026年3月19日）。Joplinでは Jarvisでノート全体とチャットできます。
 - [ZapierをローカルAIエージェントで置き換える：5つのワークフロー（2026）](/ja/power-local-llm/replace-zapier-with-local-ai-agents) — SaaS依存を減らしたい方向けの関連する置き換え。
-- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms-2026) — Joplinの内蔵AI、Jarvis、Logseqプラグインで使うモデル選び。
+- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms) — Joplinの内蔵AI、Jarvis、Logseqプラグインで使うモデル選び。
 - Logseq与Joplin本地大模型配置（2026）
 - [Logseq](https://logseq.com)和[Joplin](https://joplinapp.org)都是开源笔记应用，都能配合[Ollama](https://ollama.com)中的本地模型，但支持程度并不相同。Joplin从3.7版起内置AI聊天和本机语义搜索（测试版，桌面端），另有持续维护的Jarvis插件。我们在Logseq官方文档中没有找到内置AI聊天：其数据库版提供MCP服务器，聊天类插件面向文件型图谱，且已有一段时间未更新。本文对比两者，给出Ollama设置，并介绍同步、移动端和从Notion迁移。
 - 对比Logseq与Joplin的本地AI：Joplin内置AI和Jarvis插件、Logseq插件的限制、Ollama设置与不依赖厂商云的同步方式。
@@ -5531,7 +5531,7 @@
 - 它让模型提供商不再经手：用Ollama时文本在本机处理。Notion AI按Notion的条款把内容发给模型提供商。设备安全和同步设置仍然重要。
 - 我们未发现内置功能。文件型图谱有社区语义搜索插件（最后更新2026年3月19日）。Joplin的Jarvis可对笔记库提问。
 - [用本地AI代理替代Zapier：5个工作流（2026）](/zh/power-local-llm/replace-zapier-with-local-ai-agents) ——为减少SaaS依赖的读者准备的相关替代方案。
-- [2026年最佳本地大模型](/zh/local-llms/best-local-llms-2026) ——为Joplin内置AI、Jarvis和Logseq插件挑选模型。
+- [2026年最佳本地大模型](/zh/local-llms/best-local-llms) ——为Joplin内置AI、Jarvis和Logseq插件挑选模型。
 - ⁨Logseq⁩ أم ⁨Joplin⁩: نموذج محلي مع ⁨Ollama⁩ (⁨2026⁩)
 - [Logseq](https://logseq.com) و[Joplin](https://joplinapp.org) تطبيقا ملاحظات مفتوحا المصدر يمكن لكليهما العمل مع نموذج محلي في [Ollama](https://ollama.com)، لكن ليس بالقدر نفسه. منذ الإصدار 3.7 يتضمن Joplin دردشة ذكاء اصطناعي مدمجة وبحثاً دلالياً على الجهاز (تجريبي، على سطح المكتب)، إضافة إلى ملحق J
 - ⁨Logseq⁩ مقابل ⁨Joplin⁩ للذكاء الاصطناعي المحلي: ميزات ⁨Joplin⁩ المدمجة وملحق ⁨Jarvis⁩، حدود ملحقات ⁨Logseq⁩، إعدادات ⁨Ollama⁩ والمزامنة.
@@ -5705,7 +5705,7 @@
 - هل يدعم Logseq الاسترجاع المعزز على كامل الرسم؟
 - لم نجد ذلك مدمجاً. يوجد ملحق مجتمعي للبحث الدلالي لرسوم الملفات (آخر تغيير 19 مارس 2026). ويتيح Jarvis في Joplin الدردشة على الملاحظات.
 - [استبدل Zapier بوكلاء ذكاء اصطناعي محليين: 5 سير عمل (2026)](/ar/power-local-llm/replace-zapier-with-local-ai-agents) — استبدال مجاور لمن يريد تقليل الاعتماد على SaaS.
-- [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms-2026) — لاختيار النماذج خلف ميزات Joplin وJarvis وملحقات Logseq.
+- [أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms) — لاختيار النماذج خلف ميزات Joplin وJarvis وملحقات Logseq.
 - ⁨Logseq⁩ و⁨Joplin⁩ مع نماذج اللغة المحلية: ملاحظات ذكية بدون مزامنة سحابية (⁨2026⁩)
 - Logseq vs Joplin: Ollama 로컬 LLM (2026)
 - [Logseq](https://logseq.com)와 [Joplin](https://joplinapp.org)은 모두 [Ollama](https://ollama.com)의 로컬 모델과 함께 쓸 수 있는 오픈 소스 노트 앱이지만 지원 수준은 다릅니다. Joplin은 3.7 버전부터 AI 채팅과 기기 내 의미 검색을 내장했고(베타, 데스크톱), 계속 관리되는 Jarvis 플러그인도 있습니다. Logseq 공식 문서에서는 내장 AI 채팅을 찾지 못했습니다. 데이터베이스 버전은 MCP 서버를 제공하고, 채팅 플러그인은 파일 그래프용이며 한
@@ -5854,4 +5854,4 @@
 - Logseq는 그래프 전체에 대한 RAG를 지원합니까?
 - 내장 기능으로는 찾지 못했습니다. 파일 그래프용 커뮤니티 의미 검색 플러그인이 있고(마지막 변경 2026년 3월 19일), Joplin의 Jarvis는 노트 전체와 채팅할 수 있습니다.
 - [로컬 AI 에이전트로 Zapier 대체하기: 5가지 워크플로우 (2026)](/ko/power-local-llm/replace-zapier-with-local-ai-agents) — SaaS 의존을 줄이려는 사용자를 위한 관련 대체안.
-- [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — Joplin 내장 AI, Jarvis, Logseq 플러그인에 쓸 모델 선택.
+- [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — Joplin 내장 AI, Jarvis, Logseq 플러그인에 쓸 모델 선택.

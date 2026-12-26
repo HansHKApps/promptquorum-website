@@ -402,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Related Reading",
         "items": [
-          "[Local RAG 2026](/local-llms/local-rag-2026) -- Combine fine-tuning with RAG.",
+          "[Local RAG 2026](/local-llms/local-rag) -- Combine fine-tuning with RAG.",
           "[Prompt Engineering Guide](/prompt-engineering) -- Optimize prompts for fine-tuned models.",
           "[Create Custom Local Models](/local-llms/create-custom-local-models) -- Build models from scratch.",
           "[LLM Quantization Explained](/local-llms/llm-quantization-explained) -- how Q4_K_M and GGUF formats work with fine-tuned models.",
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lecturas relacionadas",
         "items": [
-          "[RAG local 2026](/es/local-llms/local-rag-2026) -- Combina fine-tuning con RAG.",
+          "[RAG local 2026](/es/local-llms/local-rag) -- Combina fine-tuning con RAG.",
           "[Guía de ingeniería de prompts](/es/prompt-engineering) -- Optimiza prompts para modelos con fine-tuning.",
           "[Crear modelos locales personalizados](/es/local-llms/create-custom-local-models) -- Construye modelos desde cero.",
           "[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) -- cómo funcionan los formatos Q4_K_M y GGUF con modelos con fine-tuning.",
@@ -1685,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "قراءات ذات صلة",
         "items": [
-          "[RAG محلي 2026](/ar/local-llms/local-rag-2026) -- ادمج الضبط الدقيق مع RAG.",
+          "[RAG محلي 2026](/ar/local-llms/local-rag) -- ادمج الضبط الدقيق مع RAG.",
           "[دليل هندسة الموجّهات](/ar/prompt-engineering) -- حسّن الموجّهات للنماذج المضبوطة بدقة.",
           "[إنشاء نماذج محلية مخصصة](/ar/local-llms/create-custom-local-models) -- ابنِ نماذج من الصفر.",
           "[شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) -- كيف تعمل صيغتا Q4_K_M وGGUF مع النماذج المضبوطة بدقة.",
@@ -2945,7 +2945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Ressourcen",
         "items": [
-          "[Lokales RAG 2026](/de/local-llms/local-rag-2026) -- Kombinieren Sie Fine-Tuning mit RAG.",
+          "[Lokales RAG 2026](/de/local-llms/local-rag) -- Kombinieren Sie Fine-Tuning mit RAG.",
           "[Prompt Engineering Leitfaden](/de/prompt-engineering) -- Optimieren Sie Prompts für fine-getunete Modelle.",
           "[Benutzerdefinierte lokale Modelle erstellen](/de/local-llms/create-custom-local-models) -- Erstellen Sie Modelle von Grund auf.",
           "[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) -- Wie Q4_K_M und GGUF-Formate mit fine-getuneeten Modellen funktionieren.",
@@ -3587,7 +3587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures supplémentaires",
         "items": [
-          "[RAG local 2026](/fr/local-llms/local-rag-2026) -- Combinez fine-tuning et RAG.",
+          "[RAG local 2026](/fr/local-llms/local-rag) -- Combinez fine-tuning et RAG.",
           "[Guide du prompt engineering](/fr/prompt-engineering) -- Optimisez les prompts pour modèles fine-tunés.",
           "[Créer des modèles locaux personnalisés](/fr/local-llms/create-custom-local-models) -- Construisez des modèles à partir de zéro.",
           "[Quantisation LLM expliquée](/fr/local-llms/llm-quantization-explained) -- Comment Q4_K_M et GGUF fonctionnent avec modèles fine-tunés.",
@@ -4229,7 +4229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "関連資料",
         "items": [
-          "[ローカル RAG 2026](/ja/local-llms/local-rag-2026) -- ファインチューニングと RAG を組み合わせます。",
+          "[ローカル RAG 2026](/ja/local-llms/local-rag) -- ファインチューニングと RAG を組み合わせます。",
           "[プロンプト エンジニアリング ガイド](/ja/prompt-engineering) -- ファインチューニングされたモデルのプロンプトを最適化します。",
           "[カスタム ローカル モデルの作成](/ja/local-llms/create-custom-local-models) -- ゼロからモデルを構築します。",
           "[LLM 量子化の説明](/ja/local-llms/llm-quantization-explained) -- Q4_K_M と GGUF フォーマットがファインチューニングされたモデルでどのように機能するか。",
@@ -4871,7 +4871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "相关阅读",
         "items": [
-          "[本地 RAG 2026](/zh/local-llms/local-rag-2026) -- 结合微调和 RAG。",
+          "[本地 RAG 2026](/zh/local-llms/local-rag) -- 结合微调和 RAG。",
           "[提示工程指南](/zh/prompt-engineering) -- 为微调模型优化提示。",
           "[创建自定义本地模型](/zh/local-llms/create-custom-local-models) -- 从零开始构建模型。",
           "[LLM 量化解释](/zh/local-llms/llm-quantization-explained) -- Q4_K_M 和 GGUF 格式如何与微调模型配合。",
@@ -5513,7 +5513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "관련 자료",
         "items": [
-          "[로컬 RAG 2026](/ko/local-llms/local-rag-2026) -- 파인튜닝과 RAG를 결합하십시오.",
+          "[로컬 RAG 2026](/ko/local-llms/local-rag) -- 파인튜닝과 RAG를 결합하십시오.",
           "[프롬프트 엔지니어링 가이드](/prompt-engineering) -- 파인튜닝된 모델을 위한 프롬프트를 최적화하십시오.",
           "[커스텀 로컬 모델 만들기](/ko/local-llms/create-custom-local-models) -- 모델을 처음부터 구축하십시오.",
           "[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) -- Q4_K_M 및 GGUF 형식이 파인튜닝된 모델과 어떻게 작동하는지 알아보십시오.",

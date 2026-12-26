@@ -348,7 +348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Alternatives to Consider",
         "content": "**The right alternative depends on whether you value size, VRAM per dollar or memory capacity.**",
         "items": [
-          "**Want the most VRAM per dollar and accept a tower →** a desktop GPU build; see the [GPU buying guide](/power-local-llm/best-gpu-buying-guide-local-llm-2026) and the [workstation build guide](/power-local-llm/local-ai-workstation-build-guide).",
+          "**Want the most VRAM per dollar and accept a tower →** a desktop GPU build; see the [GPU buying guide](/power-local-llm/best-gpu-buying-guide-local-llm) and the [workstation build guide](/power-local-llm/local-ai-workstation-build-guide).",
           "**Want large models in one memory pool →** an Apple Silicon Mac with large unified memory; see [best Mac for local AI](/power-local-llm/best-mac-for-local-ai-2026).",
           "**Want a smaller, cheaper box for light models →** a Ryzen or Intel mini PC; see [ASUS mini PCs for local AI](/power-local-llm/asus-mini-pc-local-ai) and the [mini PC roundup for Home Assistant](/smart-home/best-mini-pc-home-assistant-local-ai).",
           "**Wondering what fits on 24 GB →** the [70B models on consumer hardware guide](/local-llms/70b-models-consumer-hardware), which includes the Olares One."
@@ -417,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[70B Models on Consumer Hardware](/local-llms/70b-models-consumer-hardware) — where the Olares One appears in the VRAM comparison",
           "[ASUS Mini PC for Local AI](/power-local-llm/asus-mini-pc-local-ai) — smaller mini PC alternatives",
-          "[Best GPU Buying Guide for Local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — VRAM per dollar",
+          "[Best GPU Buying Guide for Local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm) — VRAM per dollar",
           "[Best Mini PCs for Home Assistant + Local AI](/smart-home/best-mini-pc-home-assistant-local-ai) — the budget end of mini PCs"
         ]
       }
@@ -767,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "بدائل تستحق النظر",
         "content": "**يعتمد البديل المناسب على ما إذا كنت تقدّر الحجم أم VRAM لكل دولار أم سعة الذاكرة.**",
         "items": [
-          "**تريد أكبر قدر من VRAM لكل دولار وتقبل برجًا كبيرًا ←** تجميعة ببطاقة رسومية مكتبية؛ راجع [دليل شراء بطاقات GPU](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) و[دليل تجميع محطة عمل](/ar/power-local-llm/local-ai-workstation-build-guide).",
+          "**تريد أكبر قدر من VRAM لكل دولار وتقبل برجًا كبيرًا ←** تجميعة ببطاقة رسومية مكتبية؛ راجع [دليل شراء بطاقات GPU](/ar/power-local-llm/best-gpu-buying-guide-local-llm) و[دليل تجميع محطة عمل](/ar/power-local-llm/local-ai-workstation-build-guide).",
           "**تريد نماذج كبيرة في مجمّع ذاكرة واحد ←** حاسوب Mac بمعالج Apple Silicon وذاكرة موحّدة كبيرة؛ راجع [أفضل Mac للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-mac-for-local-ai-2026).",
           "**تريد جهازًا أصغر وأرخص للنماذج الخفيفة ←** حاسوب مصغّر (Mini PC) بمعالج Ryzen أو Intel؛ راجع [حواسيب ASUS المصغّرة للذكاء الاصطناعي المحلي](/ar/power-local-llm/asus-mini-pc-local-ai) و[ملخص الحواسيب المصغّرة لـ Home Assistant](/ar/smart-home/best-mini-pc-home-assistant-local-ai).",
           "**تتساءل عمّا يتسع في 24 GB ←** [دليل نماذج 70B على عتاد المستهلك](/ar/local-llms/70b-models-consumer-hardware)، الذي يتضمن Olares One."
@@ -836,7 +836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[نماذج 70B على عتاد المستهلك](/ar/local-llms/70b-models-consumer-hardware) — حيث يظهر Olares One في مقارنة VRAM",
           "[حاسوب ASUS مصغّر للذكاء الاصطناعي المحلي](/ar/power-local-llm/asus-mini-pc-local-ai) — بدائل أصغر من الحواسيب المصغّرة",
-          "[أفضل دليل شراء بطاقات GPU للنماذج اللغوية المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — VRAM لكل دولار",
+          "[أفضل دليل شراء بطاقات GPU للنماذج اللغوية المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm) — VRAM لكل دولار",
           "[أفضل الحواسيب المصغّرة لـ Home Assistant والذكاء الاصطناعي المحلي](/ar/smart-home/best-mini-pc-home-assistant-local-ai) — الطرف الاقتصادي من الحواسيب المصغّرة"
         ]
       }
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Alternativen im Überblick",
         "content": "**Die passende Alternative hängt davon ab, ob Ihnen Größe, VRAM pro Dollar oder Speicherkapazität wichtiger ist.**",
         "items": [
-          "**Sie wollen den meisten VRAM pro Dollar und akzeptieren einen Tower →** ein Desktop-GPU-Build; siehe den [Ratgeber zum GPU-Kauf](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) und den [Ratgeber zum Workstation-Aufbau](/de/power-local-llm/local-ai-workstation-build-guide).",
+          "**Sie wollen den meisten VRAM pro Dollar und akzeptieren einen Tower →** ein Desktop-GPU-Build; siehe den [Ratgeber zum GPU-Kauf](/de/power-local-llm/best-gpu-buying-guide-local-llm) und den [Ratgeber zum Workstation-Aufbau](/de/power-local-llm/local-ai-workstation-build-guide).",
           "**Sie wollen große Modelle in einem einzigen Speicherpool →** ein Apple-Silicon-Mac mit viel Unified Memory; siehe [bester Mac für lokale KI](/de/power-local-llm/best-mac-for-local-ai-2026).",
           "**Sie wollen eine kleinere, günstigere Box für leichte Modelle →** ein Ryzen- oder Intel-Mini-PC; siehe [ASUS-Mini-PCs für lokale KI](/de/power-local-llm/asus-mini-pc-local-ai) und die [Mini-PC-Übersicht für Home Assistant](/de/smart-home/best-mini-pc-home-assistant-local-ai).",
           "**Sie fragen sich, was auf 24 GB passt →** der [Ratgeber zu 70B-Modellen auf Consumer-Hardware](/de/local-llms/70b-models-consumer-hardware), in dem auch der Olares One vorkommt."
@@ -1255,7 +1255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[70B-Modelle auf Consumer-Hardware](/de/local-llms/70b-models-consumer-hardware) — wo der Olares One im VRAM-Vergleich auftaucht",
           "[ASUS-Mini-PC für lokale KI](/de/power-local-llm/asus-mini-pc-local-ai) — kleinere Mini-PC-Alternativen",
-          "[Bester GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — VRAM pro Dollar",
+          "[Bester GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm) — VRAM pro Dollar",
           "[Beste Mini-PCs für Home Assistant + lokale KI](/de/smart-home/best-mini-pc-home-assistant-local-ai) — das Budget-Ende der Mini-PCs"
         ]
       }
@@ -1605,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Alternativas a considerar",
         "content": "**La mejor alternativa depende de si priorizas el tamaño, la VRAM por dólar o la capacidad de memoria.**",
         "items": [
-          "**Quieres la mayor VRAM por dólar y aceptas una torre →** un equipo con GPU de sobremesa; consulta la [guía de compra de GPU](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) y la [guía para montar una estación de trabajo](/es/power-local-llm/local-ai-workstation-build-guide).",
+          "**Quieres la mayor VRAM por dólar y aceptas una torre →** un equipo con GPU de sobremesa; consulta la [guía de compra de GPU](/es/power-local-llm/best-gpu-buying-guide-local-llm) y la [guía para montar una estación de trabajo](/es/power-local-llm/local-ai-workstation-build-guide).",
           "**Quieres modelos grandes en una sola reserva de memoria →** un Mac con Apple Silicon y mucha memoria unificada; consulta [el mejor Mac para IA local](/es/power-local-llm/best-mac-for-local-ai-2026).",
           "**Quieres una caja más pequeña y barata para modelos ligeros →** un mini PC Ryzen o Intel; consulta [mini PC de ASUS para IA local](/es/power-local-llm/asus-mini-pc-local-ai) y la [comparativa de mini PC para Home Assistant](/es/smart-home/best-mini-pc-home-assistant-local-ai).",
           "**Te preguntas qué cabe en 24 GB →** la [guía de modelos de 70B en hardware de consumo](/es/local-llms/70b-models-consumer-hardware), que incluye el Olares One."
@@ -1674,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Modelos de 70B en hardware de consumo](/es/local-llms/70b-models-consumer-hardware) — dónde aparece el Olares One en la comparativa de VRAM",
           "[Mini PC de ASUS para IA local](/es/power-local-llm/asus-mini-pc-local-ai) — alternativas más pequeñas en formato mini PC",
-          "[Guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — VRAM por dólar",
+          "[Guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm) — VRAM por dólar",
           "[Mejores mini PC para Home Assistant + IA local](/es/smart-home/best-mini-pc-home-assistant-local-ai) — el extremo económico de los mini PC"
         ]
       }
@@ -2024,7 +2024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Alternatives à envisager",
         "content": "**La bonne alternative dépend de ce que vous privilégiez : le format, la VRAM par dollar ou la capacité mémoire.**",
         "items": [
-          "**Vous voulez le plus de VRAM par dollar et acceptez une tour →** un PC monté avec un GPU de bureau ; voir le [guide d'achat des GPU](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) et le [guide de montage d'une station de travail](/fr/power-local-llm/local-ai-workstation-build-guide).",
+          "**Vous voulez le plus de VRAM par dollar et acceptez une tour →** un PC monté avec un GPU de bureau ; voir le [guide d'achat des GPU](/fr/power-local-llm/best-gpu-buying-guide-local-llm) et le [guide de montage d'une station de travail](/fr/power-local-llm/local-ai-workstation-build-guide).",
           "**Vous voulez de grands modèles dans un seul pool de mémoire →** un Mac Apple Silicon avec beaucoup de mémoire unifiée ; voir [le meilleur Mac pour l'IA locale](/fr/power-local-llm/best-mac-for-local-ai-2026).",
           "**Vous voulez une machine plus petite et moins chère pour des modèles légers →** un mini-PC Ryzen ou Intel ; voir [les mini-PC ASUS pour l'IA locale](/fr/power-local-llm/asus-mini-pc-local-ai) et le [comparatif de mini-PC pour Home Assistant](/fr/smart-home/best-mini-pc-home-assistant-local-ai).",
           "**Vous vous demandez ce qui tient dans 24 GB →** le [guide des modèles 70B sur matériel grand public](/fr/local-llms/70b-models-consumer-hardware), qui inclut l'Olares One."
@@ -2093,7 +2093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Modèles 70B sur matériel grand public](/fr/local-llms/70b-models-consumer-hardware) — où l'Olares One apparaît dans la comparaison de VRAM",
           "[Mini-PC ASUS pour l'IA locale](/fr/power-local-llm/asus-mini-pc-local-ai) — alternatives en mini-PC plus compacts",
-          "[Guide d'achat des meilleurs GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — la VRAM par dollar",
+          "[Guide d'achat des meilleurs GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — la VRAM par dollar",
           "[Les meilleurs mini-PC pour Home Assistant + IA locale](/fr/smart-home/best-mini-pc-home-assistant-local-ai) — l'entrée de gamme des mini-PC"
         ]
       }
@@ -2443,7 +2443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "検討したい代替製品",
         "content": "**どの代替製品が適しているかは、サイズ、ドルあたりのVRAM、メモリ容量のどれを重視するかによって決まります。**",
         "items": [
-          "**ドルあたりのVRAMを最大にしたい、タワー型でも構わない →** デスクトップ用GPUで組むPC。[GPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026)と[ワークステーション構築ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)を参照。",
+          "**ドルあたりのVRAMを最大にしたい、タワー型でも構わない →** デスクトップ用GPUで組むPC。[GPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm)と[ワークステーション構築ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)を参照。",
           "**大きなモデルを単一のメモリプールで動かしたい →** 大容量のユニファイドメモリを備えたApple Silicon搭載Mac。[ローカルAI向けのおすすめMac](/ja/power-local-llm/best-mac-for-local-ai-2026)を参照。",
           "**軽量なモデル向けに、より小さく安価なボックスが欲しい →** RyzenまたはIntel搭載のミニPC。[ローカルAI向けASUSミニPC](/ja/power-local-llm/asus-mini-pc-local-ai)と[Home Assistant向けミニPCまとめ](/ja/smart-home/best-mini-pc-home-assistant-local-ai)を参照。",
           "**24 GBに何が収まるのか知りたい →** [コンシューマー向けハードウェアで動かす70Bモデルのガイド](/ja/local-llms/70b-models-consumer-hardware)。Olares Oneも掲載しています。"
@@ -2512,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[コンシューマー向けハードウェアで動かす70Bモデル](/ja/local-llms/70b-models-consumer-hardware) — VRAM比較にOlares Oneが登場",
           "[ローカルAI向けASUSミニPC](/ja/power-local-llm/asus-mini-pc-local-ai) — より小型のミニPCという代替案",
-          "[ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — ドルあたりのVRAM",
+          "[ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — ドルあたりのVRAM",
           "[Home Assistant＋ローカルAI向けおすすめミニPC](/ja/smart-home/best-mini-pc-home-assistant-local-ai) — ミニPCの低価格帯"
         ]
       }
@@ -2863,7 +2863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "고려할 만한 대안",
         "content": "**적절한 대안은 크기, 달러당 VRAM, 메모리 용량 중 무엇을 중시하느냐에 따라 달라집니다.**",
         "items": [
-          "**달러당 VRAM이 가장 많은 쪽을 원하고 타워형을 감수할 수 있다면 →** 데스크톱 GPU 빌드. [GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026)와 [워크스테이션 구성 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참조하세요.",
+          "**달러당 VRAM이 가장 많은 쪽을 원하고 타워형을 감수할 수 있다면 →** 데스크톱 GPU 빌드. [GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm)와 [워크스테이션 구성 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참조하세요.",
           "**대형 모델을 하나의 메모리 풀에서 실행하고 싶다면 →** 대용량 통합 메모리를 갖춘 Apple Silicon Mac. [로컬 AI에 가장 적합한 Mac](/ko/power-local-llm/best-mac-for-local-ai-2026)을 참조하세요.",
           "**가벼운 모델용으로 더 작고 저렴한 박스를 원한다면 →** Ryzen 또는 Intel 미니 PC. [로컬 AI용 ASUS 미니 PC](/ko/power-local-llm/asus-mini-pc-local-ai)와 [Home Assistant용 미니 PC 모음](/ko/smart-home/best-mini-pc-home-assistant-local-ai)을 참조하세요.",
           "**24 GB에 무엇이 들어가는지 궁금하다면 →** Olares One을 포함하는 [일반 소비자 하드웨어에서의 70B 모델 가이드](/ko/local-llms/70b-models-consumer-hardware)."
@@ -2932,7 +2932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[일반 소비자 하드웨어에서의 70B 모델](/ko/local-llms/70b-models-consumer-hardware) — VRAM 비교에서 Olares One이 등장하는 곳",
           "[로컬 AI용 ASUS 미니 PC](/ko/power-local-llm/asus-mini-pc-local-ai) — 더 작은 미니 PC 대안",
-          "[로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 달러당 VRAM",
+          "[로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — 달러당 VRAM",
           "[Home Assistant + 로컬 AI용 최고의 미니 PC](/ko/smart-home/best-mini-pc-home-assistant-local-ai) — 미니 PC의 보급형 라인업"
         ]
       }
@@ -3282,7 +3282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Alternativas a considerar",
         "content": "**A melhor alternativa depende de você valorizar tamanho, VRAM por dólar ou capacidade de memória.**",
         "items": [
-          "**Quer o máximo de VRAM por dólar e aceita uma torre →** uma montagem com GPU de desktop; veja o [guia de compra de GPU](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) e o [guia de montagem de workstation](/pt/power-local-llm/local-ai-workstation-build-guide).",
+          "**Quer o máximo de VRAM por dólar e aceita uma torre →** uma montagem com GPU de desktop; veja o [guia de compra de GPU](/pt/power-local-llm/best-gpu-buying-guide-local-llm) e o [guia de montagem de workstation](/pt/power-local-llm/local-ai-workstation-build-guide).",
           "**Quer modelos grandes em um único pool de memória →** um Mac com Apple Silicon e grande memória unificada; veja [o melhor Mac para IA local](/pt/power-local-llm/best-mac-for-local-ai-2026).",
           "**Quer uma máquina menor e mais barata para modelos leves →** um mini PC Ryzen ou Intel; veja [mini PCs ASUS para IA local](/pt/power-local-llm/asus-mini-pc-local-ai) e o [comparativo de mini PCs para Home Assistant](/pt/smart-home/best-mini-pc-home-assistant-local-ai).",
           "**Quer saber o que cabe em 24 GB →** o [guia de modelos de 70B em hardware de consumo](/pt/local-llms/70b-models-consumer-hardware), que inclui o Olares One."
@@ -3351,7 +3351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Modelos de 70B em hardware de consumo](/pt/local-llms/70b-models-consumer-hardware) — onde o Olares One aparece na comparação de VRAM",
           "[Mini PC ASUS para IA local](/pt/power-local-llm/asus-mini-pc-local-ai) — alternativas menores em mini PC",
-          "[Guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — VRAM por dólar",
+          "[Guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — VRAM por dólar",
           "[Melhores mini PCs para Home Assistant + IA local](/pt/smart-home/best-mini-pc-home-assistant-local-ai) — a faixa econômica dos mini PCs"
         ]
       }
@@ -3701,7 +3701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "可考虑的替代方案",
         "content": "**合适的替代方案取决于你更看重体积、每美元显存，还是内存容量。**",
         "items": [
-          "**想要每美元最多的显存，并且能接受塔式机箱 →** 台式显卡装机；参见[显卡选购指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026)和[工作站装机指南](/zh/power-local-llm/local-ai-workstation-build-guide)。",
+          "**想要每美元最多的显存，并且能接受塔式机箱 →** 台式显卡装机；参见[显卡选购指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm)和[工作站装机指南](/zh/power-local-llm/local-ai-workstation-build-guide)。",
           "**想在同一个内存池中运行大模型 →** 配备大容量统一内存的 Apple Silicon Mac；参见[最适合本地 AI 的 Mac](/zh/power-local-llm/best-mac-for-local-ai-2026)。",
           "**想要更小、更便宜的主机来运行轻量模型 →** Ryzen 或 Intel 迷你主机；参见[适用于本地 AI 的华硕迷你主机](/zh/power-local-llm/asus-mini-pc-local-ai)和[Home Assistant 迷你主机横评](/zh/smart-home/best-mini-pc-home-assistant-local-ai)。",
           "**想知道 24 GB 能跑什么 →** 参见[消费级硬件上的 70B 模型指南](/zh/local-llms/70b-models-consumer-hardware)，其中包含 Olares One。"
@@ -3770,7 +3770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[消费级硬件上的 70B 模型](/zh/local-llms/70b-models-consumer-hardware) — Olares One 在显存对比中的位置",
           "[适用于本地 AI 的华硕迷你主机](/zh/power-local-llm/asus-mini-pc-local-ai) — 更小的迷你主机替代方案",
-          "[本地大模型显卡选购指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 每美元显存",
+          "[本地大模型显卡选购指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm) — 每美元显存",
           "[适用于 Home Assistant + 本地 AI 的最佳迷你主机](/zh/smart-home/best-mini-pc-home-assistant-local-ai) — 迷你主机的预算端"
         ]
       }

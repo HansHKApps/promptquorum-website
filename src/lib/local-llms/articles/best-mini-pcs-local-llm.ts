@@ -245,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Related Reading',
           items: [
-            '[AMD Ryzen AI Max+ Mini PCs (2026)](/local-llms/best-amd-mini-pc-local-llm-2026) — Strix Halo mini PCs with large unified memory',
+            '[AMD Ryzen AI Max+ Mini PCs (2026)](/local-llms/best-amd-mini-pc-local-llm) — Strix Halo mini PCs with large unified memory',
             '[Best Laptops for Running Local LLMs](/local-llms/best-laptops-local-llm) — GPU requirements, thermal throttling, and battery limits for portable inference',
             '[Local LLM Workstation Build](/local-llms/local-llm-workstation-build) — full tower ATX builds with maximum VRAM and multi-GPU support',
             '[Best Budget GPUs for Local LLMs](/local-llms/best-budget-gpus-local-llm) — RTX 5060 Ti vs RTX A4000 vs used Quadro cards compared by VRAM and price',
@@ -570,7 +570,7 @@ schema: {
           id: 'related-reading',
           title: 'Weiterlesen',
           items: [
-            '[AMD Ryzen AI Max+ Mini-PCs (2026)](/de/local-llms/best-amd-mini-pc-local-llm-2026) — Strix-Halo-Mini-PCs mit großem Unified Memory',
+            '[AMD Ryzen AI Max+ Mini-PCs (2026)](/de/local-llms/best-amd-mini-pc-local-llm) — Strix-Halo-Mini-PCs mit großem Unified Memory',
             '[Beste Laptops für lokale LLMs](/de/local-llms/best-laptops-local-llm) — GPU-Anforderungen, thermisches Throttling und Akkugrenzen für mobile Inferenz',
             '[Lokale LLM-Workstation bauen](/de/local-llms/local-llm-workstation-build) — Full-Tower-ATX-Builds mit maximalem VRAM und Multi-GPU-Unterstützung',
             '[Beste Budget-GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm) — RTX 5060 Ti vs. RTX A4000 vs. gebrauchte Quadro-Karten nach VRAM und Preis verglichen',
@@ -895,7 +895,7 @@ schema: {
           id: 'related-reading',
           title: 'Lectures complémentaires',
           items: [
-            '[Mini PC AMD Ryzen AI Max+ (2026)](/fr/local-llms/best-amd-mini-pc-local-llm-2026) — mini PC Strix Halo à grande mémoire unifiée',
+            '[Mini PC AMD Ryzen AI Max+ (2026)](/fr/local-llms/best-amd-mini-pc-local-llm) — mini PC Strix Halo à grande mémoire unifiée',
             '[Meilleurs portables pour les LLM locaux](/fr/local-llms/best-laptops-local-llm) — exigences GPU, bridage thermique et limites de la batterie pour l’inférence mobile',
             '[Station de travail LLM locale](/fr/local-llms/local-llm-workstation-build) — montages ATX grande tour avec VRAM maximale et prise en charge multi-GPU',
             '[Meilleurs GPU abordables pour les LLM locaux](/fr/local-llms/best-budget-gpus-local-llm) — RTX 5060 Ti, RTX A4000 et cartes Quadro d’occasion comparées selon la VRAM et le prix',
@@ -1239,7 +1239,7 @@ schema: {
           id: 'related-reading',
           title: '関連記事',
           items: [
-            '[AMD Ryzen AI Max+ミニPC（2026）](/ja/local-llms/best-amd-mini-pc-local-llm-2026) — 大容量の統合メモリを持つStrix Halo搭載ミニPC',
+            '[AMD Ryzen AI Max+ミニPC（2026）](/ja/local-llms/best-amd-mini-pc-local-llm) — 大容量の統合メモリを持つStrix Halo搭載ミニPC',
             '[ローカルLLM向けノートPCベスト](/ja/local-llms/best-laptops-local-llm) — ポータブル推論のGPU要件、サーマルスロットリング、バッテリー制限',
             '[ローカルLLMワークステーション構築](/ja/local-llms/local-llm-workstation-build) — 最大VRAMとマルチGPUサポートのフルタワーATXビルド',
             '[ローカルLLM向けコスパGPUベスト](/ja/local-llms/best-budget-gpus-local-llm) — RTX 5060 Ti vs RTX A4000 vs 中古QuadroをVRAMと価格で比較',
@@ -1692,7 +1692,7 @@ schema: {
           id: 'related-reading',
           title: '相关阅读',
           items: [
-            '[AMD Ryzen AI Max+迷你PC（2026）](/zh/local-llms/best-amd-mini-pc-local-llm-2026) — 大容量统一内存的Strix Halo迷你PC',
+            '[AMD Ryzen AI Max+迷你PC（2026）](/zh/local-llms/best-amd-mini-pc-local-llm) — 大容量统一内存的Strix Halo迷你PC',
             '[本地LLM最佳笔记本推荐](/zh/local-llms/best-laptops-local-llm) — GPU要求、散热降速和便携推理的电池限制',
             '[本地LLM工作站搭建](/zh/local-llms/local-llm-workstation-build) — 最大VRAM和多GPU支持的全尺寸ATX塔式构建',
             '[本地LLM最佳预算GPU推荐](/zh/local-llms/best-budget-gpus-local-llm) — RTX 5060 Ti vs RTX A4000 vs 二手Quadro按VRAM和价格对比',
@@ -2120,7 +2120,7 @@ schema: {
           id: 'related-reading',
           title: 'Lecturas relacionadas',
           items: [
-            '[Mini PC AMD Ryzen AI Max+ (2026)](/es/local-llms/best-amd-mini-pc-local-llm-2026) — mini PC Strix Halo con gran memoria unificada',
+            '[Mini PC AMD Ryzen AI Max+ (2026)](/es/local-llms/best-amd-mini-pc-local-llm) — mini PC Strix Halo con gran memoria unificada',
             '[Mejores laptops para ejecutar LLMs locales](/es/local-llms/best-laptops-local-llm) — requisitos de GPU, throttling térmico y límites de batería para inferencia portátil',
             '[Estación de trabajo para LLM local](/es/local-llms/local-llm-workstation-build) — builds ATX de torre completa con VRAM máxima y soporte multi-GPU',
             '[Mejores GPUs económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm) — RTX 5060 Ti vs RTX A4000 vs tarjetas Quadro usadas comparadas por VRAM y precio',
@@ -2442,7 +2442,7 @@ schema: {
           id: 'related-reading',
           title: 'قراءات ذات صلة',
           items: [
-            '[أجهزة كمبيوتر مصغرة بمعالج AMD Ryzen AI Max+ (2026)](/ar/local-llms/best-amd-mini-pc-local-llm-2026) — أجهزة Strix Halo بذاكرة موحدة كبيرة',
+            '[أجهزة كمبيوتر مصغرة بمعالج AMD Ryzen AI Max+ (2026)](/ar/local-llms/best-amd-mini-pc-local-llm) — أجهزة Strix Halo بذاكرة موحدة كبيرة',
             '[أفضل الحواسيب المحمولة لتشغيل نماذج LLM المحلية](/ar/local-llms/best-laptops-local-llm) — متطلبات GPU والخنق الحراري وحدود البطارية للاستدلال المحمول',
             '[تجميع محطة عمل لنماذج LLM محلية](/ar/local-llms/local-llm-workstation-build) — تجميعات ATX برجية بأقصى VRAM ودعم multi-GPU',
             '[أفضل وحدات GPU الاقتصادية لنماذج LLM المحلية](/ar/local-llms/best-budget-gpus-local-llm) — مقارنة RTX 5060 Ti مقابل RTX A4000 مقابل بطاقات Quadro المستعملة من حيث VRAM والسعر',
@@ -2864,7 +2864,7 @@ schema: {
           id: 'related-reading',
           title: 'Leituras relacionadas',
           items: [
-            '[Mini PCs AMD Ryzen AI Max+ (2026)](/pt/local-llms/best-amd-mini-pc-local-llm-2026) — mini PCs Strix Halo com grande memória unificada',
+            '[Mini PCs AMD Ryzen AI Max+ (2026)](/pt/local-llms/best-amd-mini-pc-local-llm) — mini PCs Strix Halo com grande memória unificada',
             '[Melhores laptops para LLMs locais](/pt/local-llms/best-laptops-local-llm) — requisitos de GPU, throttling térmico e limites de bateria para inferência portátil',
             '[Estação de trabalho para LLM local](/pt/local-llms/local-llm-workstation-build) — builds ATX de torre completa com VRAM máxima e suporte multi-GPU',
             '[Melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm) — RTX 5060 Ti vs RTX A4000 vs placas Quadro usadas comparadas por VRAM e preço',
@@ -3210,7 +3210,7 @@ schema: {
       id: 'related-reading',
       title: '관련 자료',
       items: [
-        '[AMD Ryzen AI Max+ 미니 PC(2026)](/ko/local-llms/best-amd-mini-pc-local-llm-2026) — 대용량 통합 메모리를 갖춘 Strix Halo 미니 PC',
+        '[AMD Ryzen AI Max+ 미니 PC(2026)](/ko/local-llms/best-amd-mini-pc-local-llm) — 대용량 통합 메모리를 갖춘 Strix Halo 미니 PC',
         '[로컬 LLM을 위한 최고의 노트북](/ko/local-llms/best-laptops-local-llm) — 휴대용 추론을 위한 GPU 요구사항, 열 스로틀링, 배터리 한계',
         '[로컬 LLM 워크스테이션 구축](/ko/local-llms/local-llm-workstation-build) — 최대 VRAM과 멀티 GPU 지원을 갖춘 풀 타워 ATX 빌드',
         '[로컬 LLM을 위한 최고의 저가형 GPU](/ko/local-llms/best-budget-gpus-local-llm) — RTX 5060 Ti vs RTX A4000 vs 중고 Quadro 카드 VRAM 및 가격 비교',

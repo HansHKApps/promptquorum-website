@@ -338,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Where Android Gives You More Room Than iPhone',
         content: [
           '**Android is the more open platform for local AI in the sense that apps can load their own models and engines: you can install apps outside the store, run a Linux userland, and turn the phone into a server.** The cost is fragmentation. A recipe that works on a Galaxy flagship may fail on a mid-range phone from another brand, and no single vendor-neutral compatibility list exists that we found.',
-          'For the Apple side of every comparison below, read [Local AI on iPhone](/power-local-llm/local-ai-on-iphone-guide). For the two big ecosystems side by side, see [Galaxy vs iPhone On-Device AI](/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+          'For the Apple side of every comparison below, read [Local AI on iPhone](/power-local-llm/local-ai-on-iphone-guide). For the two big ecosystems side by side, see [Galaxy vs iPhone On-Device AI](/local-llms/galaxy-vs-iphone-on-device-ai).',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Android allows sideloaded APKs, Termux, F-Droid and phone-hosted API servers more freely than iOS, at the price of uneven results across brands and chips.' },
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chat Assistants in Our Directory, by Type',
         content: [
           `**Offline chat is the most widely supported job on Android in our directory, and the choice of app is mostly a choice of trade-offs: open source or closed, any GGUF file or a curated list, free or paid.** Each line below says what the app does and the honest limit. Apps that fit a more specific job appear again in that job's chapter.`,
-          `For a speed and setup comparison of the best-known apps, read [Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android-2026). For model choice, read [Mobile LLM Models: Phi-4, Gemma and SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) and the [Mobile Local LLMs](/local-llms/mobile-local-llms) overview. Tablet owners should add [Run AI on a Tablet](/power-local-llm/run-ai-on-tablet-ipad-android).`,
+          `For a speed and setup comparison of the best-known apps, read [Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android). For model choice, read [Mobile LLM Models: Phi-4, Gemma and SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) and the [Mobile Local LLMs](/local-llms/mobile-local-llms) overview. Tablet owners should add [Run AI on a Tablet](/power-local-llm/run-ai-on-tablet-ipad-android).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `Dozens of Android apps run chat models on the phone; open-source GGUF runners give the widest model choice, closed-source apps give guided downloads, and Google AI Edge Gallery is Google's own front end for Gemma-class models.` },
@@ -444,7 +444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Offline dictation and transcription are the most mature voice jobs on Android; an always-listening offline assistant is the least.** The first two run a speech model such as Whisper on the phone and are triggered by you. The last needs a background service that Android is free to kill.`,
           `Google's ML Kit speech recognition has a basic mode that its documentation says is available on most Android devices with API level 31 or later, and an advanced mode on Pixel 10 phones with more devices in development. ML Kit also lists speech translation and text to speech; the overview page does not state device requirements for those, so check the feature pages.`,
-          `For the full stack of offline voice, see [Voice Assistants on Mobile, Offline](/power-local-llm/voice-assistant-local-mobile-offline), [Local Whisper STT Compared](/power-local-llm/local-whisper-stt-comparison), [Local Voice and Audio Tools Compared](/power-local-llm/local-llm-voice-audio-compared) and [Build a Local Voice Assistant](/power-local-llm/build-local-voice-assistant-2026).`,
+          `For the full stack of offline voice, see [Voice Assistants on Mobile, Offline](/power-local-llm/voice-assistant-local-mobile-offline), [Local Whisper STT Compared](/power-local-llm/local-whisper-stt-comparison), [Local Voice and Audio Tools Compared](/power-local-llm/local-llm-voice-audio-compared) and [Build a Local Voice Assistant](/power-local-llm/build-local-voice-assistant).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `Offline dictation and recording transcription work on Android through Whisper-class models in apps like Private Mind, Ensu and LLM Hub, while offline always-on voice assistants remain limited by Android's background rules.` },
@@ -921,14 +921,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          `[Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android-2026) — the speed and setup comparison of the best-known Android apps.`,
+          `[Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android) — the speed and setup comparison of the best-known Android apps.`,
           `[Local AI on iPhone](/power-local-llm/local-ai-on-iphone-guide) — the Apple counterpart of this guide.`,
           `[Mobile Local LLMs](/local-llms/mobile-local-llms) — local LLMs on phones, tablets and laptops.`,
           `[Mobile LLM Models: Phi-4, Gemma and SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — which small models to run.`,
           `[Run AI on a Tablet](/power-local-llm/run-ai-on-tablet-ipad-android) — iPad and Android tablet options.`,
           `[Voice Assistants on Mobile, Offline](/power-local-llm/voice-assistant-local-mobile-offline) — offline voice stacks.`,
           `[Galaxy S26 On-Device AI](/local-llms/galaxy-s26-local-ai-on-device-2026) — Samsung's chips and Galaxy AI in detail.`,
-          `[Galaxy vs iPhone On-Device AI](/local-llms/galaxy-vs-iphone-on-device-ai-2026) — Samsung and Apple compared.`,
+          `[Galaxy vs iPhone On-Device AI](/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung and Apple compared.`,
           `[Local AI App Directory](/directory) — every app we cover, filterable by platform and category.`,
         ],
       },
@@ -1284,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wo Android mehr Spielraum bietet als das iPhone',
         content: [
           '**Android ist die offenere Plattform für lokale KI in dem Sinn, dass Apps eigene Modelle und Engines laden können: Sie können Apps außerhalb des Stores installieren, eine Linux-Userland ausführen und das Telefon in einen Server verwandeln.** Der Preis ist Fragmentierung. Ein Rezept, das auf einem Galaxy-Flaggschiff funktioniert, kann auf einem Mittelklasse-Telefon einer anderen Marke scheitern, und eine herstellerneutrale Kompatibilitätsliste haben wir nicht gefunden.',
-          'Für die Apple-Seite jedes Vergleichs unten lesen Sie [Lokale KI auf dem iPhone](/de/power-local-llm/local-ai-on-iphone-guide). Beide großen Ökosysteme nebeneinander finden Sie unter [Galaxy vs. iPhone: KI auf dem Gerät](/de/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+          'Für die Apple-Seite jedes Vergleichs unten lesen Sie [Lokale KI auf dem iPhone](/de/power-local-llm/local-ai-on-iphone-guide). Beide großen Ökosysteme nebeneinander finden Sie unter [Galaxy vs. iPhone: KI auf dem Gerät](/de/local-llms/galaxy-vs-iphone-on-device-ai).',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Android erlaubt per Sideloading installierte APKs, Termux, F-Droid und auf dem Telefon gehostete API-Server freier als iOS, zum Preis uneinheitlicher Ergebnisse über Marken und Chips hinweg.' },
@@ -1304,7 +1304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chat-Assistenten in unserem Verzeichnis, nach Typ',
         content: [
           `**Offline-Chat ist die am breitesten unterstützte Aufgabe auf Android in unserem Verzeichnis, und die App-Wahl ist meist eine Wahl zwischen Kompromissen: Open Source oder Closed Source, beliebige GGUF-Datei oder kuratierte Liste, kostenlos oder kostenpflichtig.** Jede Zeile unten sagt, was die App leistet, und nennt die ehrliche Grenze. Apps, die zu einer spezielleren Aufgabe passen, erscheinen im Kapitel dieser Aufgabe erneut.`,
-          `Für einen Geschwindigkeits- und Einrichtungsvergleich der bekanntesten Apps lesen Sie [Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android-2026). Zur Modellwahl lesen Sie [Mobile LLM-Modelle: Phi-4, Gemma und SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) und die Übersicht [Mobile lokale LLMs](/de/local-llms/mobile-local-llms). Tablet-Besitzer ergänzen [KI auf einem Tablet ausführen](/de/power-local-llm/run-ai-on-tablet-ipad-android).`,
+          `Für einen Geschwindigkeits- und Einrichtungsvergleich der bekanntesten Apps lesen Sie [Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android). Zur Modellwahl lesen Sie [Mobile LLM-Modelle: Phi-4, Gemma und SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) und die Übersicht [Mobile lokale LLMs](/de/local-llms/mobile-local-llms). Tablet-Besitzer ergänzen [KI auf einem Tablet ausführen](/de/power-local-llm/run-ai-on-tablet-ipad-android).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `Dutzende Android-Apps führen Chat-Modelle auf dem Telefon aus; Open-Source-GGUF-Runner bieten die breiteste Modellauswahl, Closed-Source-Apps bieten geführte Downloads, und Google AI Edge Gallery ist Googles eigenes Frontend für Modelle der Gemma-Klasse.` },
@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Offline-Diktat und -Transkription sind die ausgereiftesten Sprachaufgaben auf Android; ein dauerhaft lauschender Offline-Assistent ist die am wenigsten ausgereifte.** Die ersten beiden führen ein Sprachmodell wie Whisper auf dem Telefon aus und werden von Ihnen ausgelöst. Der letzte braucht einen Hintergrunddienst, den Android jederzeit beenden darf.`,
           `Die Spracherkennung von Googles ML Kit hat einen Basismodus, der laut Dokumentation auf den meisten Android-Geräten mit API-Level 31 oder höher verfügbar ist, und einen erweiterten Modus auf Pixel-10-Telefonen, mit weiteren Geräten in Entwicklung. ML Kit listet außerdem Sprachübersetzung und Text-to-Speech; die Übersichtsseite nennt dafür keine Geräteanforderungen, prüfen Sie also die Funktionsseiten.`,
-          `Den vollständigen Stack für Offline-Sprache finden Sie unter [Sprachassistenten auf dem Handy, offline](/de/power-local-llm/voice-assistant-local-mobile-offline), [Lokale Whisper-STT im Vergleich](/de/power-local-llm/local-whisper-stt-comparison), [Lokale Sprach- und Audio-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared) und [Einen lokalen Sprachassistenten bauen](/de/power-local-llm/build-local-voice-assistant-2026).`,
+          `Den vollständigen Stack für Offline-Sprache finden Sie unter [Sprachassistenten auf dem Handy, offline](/de/power-local-llm/voice-assistant-local-mobile-offline), [Lokale Whisper-STT im Vergleich](/de/power-local-llm/local-whisper-stt-comparison), [Lokale Sprach- und Audio-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared) und [Einen lokalen Sprachassistenten bauen](/de/power-local-llm/build-local-voice-assistant).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `Offline-Diktat und die Transkription von Aufnahmen funktionieren auf Android über Modelle der Whisper-Klasse in Apps wie Private Mind, Ensu und LLM Hub, während Offline-Sprachassistenten, die dauerhaft aktiv sind, durch die Hintergrundregeln von Android begrenzt bleiben.` },
@@ -1867,14 +1867,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Literatur',
         items: [
-          `[Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android-2026) — der Geschwindigkeits- und Einrichtungsvergleich der bekanntesten Android-Apps.`,
+          `[Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android) — der Geschwindigkeits- und Einrichtungsvergleich der bekanntesten Android-Apps.`,
           `[Lokale KI auf dem iPhone](/de/power-local-llm/local-ai-on-iphone-guide) — das Apple-Gegenstück zu diesem Leitfaden.`,
           `[Mobile lokale LLMs](/de/local-llms/mobile-local-llms) — lokale LLMs auf Telefonen, Tablets und Laptops.`,
           `[Mobile LLM-Modelle: Phi-4, Gemma und SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — welche kleinen Modelle Sie ausführen sollten.`,
           `[KI auf einem Tablet ausführen](/de/power-local-llm/run-ai-on-tablet-ipad-android) — Optionen für iPad und Android-Tablets.`,
           `[Sprachassistenten auf dem Handy, offline](/de/power-local-llm/voice-assistant-local-mobile-offline) — Offline-Sprach-Stacks.`,
           `[Galaxy S26: KI auf dem Gerät](/de/local-llms/galaxy-s26-local-ai-on-device-2026) — Samsungs Chips und Galaxy AI im Detail.`,
-          `[Galaxy vs. iPhone: KI auf dem Gerät](/de/local-llms/galaxy-vs-iphone-on-device-ai-2026) — Samsung und Apple im Vergleich.`,
+          `[Galaxy vs. iPhone: KI auf dem Gerät](/de/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung und Apple im Vergleich.`,
           `[Verzeichnis lokaler KI-Apps](/de/directory) — die von uns behandelten Apps, filterbar nach Plattform und Kategorie.`,
         ],
       },
@@ -2230,7 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Là où Android offre plus de liberté que l\'iPhone',
         content: [
           '**Android est une plateforme plus ouverte que l\'iPhone pour l\'IA locale, au sens où les applications peuvent charger leurs propres modèles et moteurs : vous pouvez installer des applications hors du store, exécuter un environnement Linux et transformer le téléphone en serveur.** Le coût est la fragmentation. Une recette qui marche sur un Galaxy haut de gamme peut échouer sur un téléphone d\'entrée de gamme d\'une autre marque, et nous n\'avons trouvé aucune liste de compatibilité unique et neutre vis-à-vis des fabricants.',
-          'Pour le côté Apple de chaque comparaison ci-dessous, lisez [IA locale sur iPhone](/fr/power-local-llm/local-ai-on-iphone-guide). Pour les deux grands écosystèmes côte à côte, voir [IA embarquée Galaxy vs iPhone](/fr/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+          'Pour le côté Apple de chaque comparaison ci-dessous, lisez [IA locale sur iPhone](/fr/power-local-llm/local-ai-on-iphone-guide). Pour les deux grands écosystèmes côte à côte, voir [IA embarquée Galaxy vs iPhone](/fr/local-llms/galaxy-vs-iphone-on-device-ai).',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Android autorise plus librement que iOS les APK installés hors store, Termux, F-Droid et les serveurs d\'API hébergés sur le téléphone, au prix de résultats inégaux selon les marques et les puces.' },
@@ -2250,7 +2250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Assistants de chat de notre répertoire, par type',
         content: [
           `**Le chat hors ligne est la tâche la plus largement prise en charge sur Android dans notre répertoire, et le choix de l'application est surtout un choix de compromis : open source ou fermé, n'importe quel fichier GGUF ou une liste sélectionnée, gratuit ou payant.** Chaque ligne ci-dessous indique ce que fait l'application et sa limite honnête. Les applications qui conviennent mieux à une tâche plus précise réapparaissent dans le chapitre de cette tâche.`,
-          `Pour une comparaison de vitesse et de mise en place des applications les plus connues, lisez [Meilleures applications LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android-2026). Pour le choix du modèle, lisez [Modèles LLM mobiles : Phi-4, Gemma et SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) et la vue d'ensemble [LLM locaux sur mobile](/fr/local-llms/mobile-local-llms). Les propriétaires de tablettes ajouteront [Exécuter l'IA sur une tablette](/fr/power-local-llm/run-ai-on-tablet-ipad-android).`,
+          `Pour une comparaison de vitesse et de mise en place des applications les plus connues, lisez [Meilleures applications LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android). Pour le choix du modèle, lisez [Modèles LLM mobiles : Phi-4, Gemma et SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) et la vue d'ensemble [LLM locaux sur mobile](/fr/local-llms/mobile-local-llms). Les propriétaires de tablettes ajouteront [Exécuter l'IA sur une tablette](/fr/power-local-llm/run-ai-on-tablet-ipad-android).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `Des dizaines d'applications Android exécutent des modèles de chat sur le téléphone ; les lanceurs GGUF open source offrent le plus large choix de modèles, les applications à code fermé proposent des téléchargements guidés, et Google AI Edge Gallery est l'interface propre à Google pour les modèles de la classe Gemma.` },
@@ -2336,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**La dictée et la transcription hors ligne sont les tâches vocales les plus matures sur Android ; un assistant hors ligne toujours à l'écoute est la moins mature.** Les deux premières exécutent un modèle vocal comme Whisper sur le téléphone et sont déclenchées par vous. La dernière exige un service d'arrière-plan qu'Android est libre de tuer.`,
           `La reconnaissance vocale de ML Kit de Google propose un mode de base que sa documentation dit disponible sur la plupart des appareils Android avec le niveau d'API 31 ou supérieur, et un mode avancé sur les Pixel 10 avec davantage d'appareils en développement. ML Kit liste aussi la traduction vocale et la synthèse vocale ; la page de présentation n'indique pas les exigences d'appareil pour celles-ci, consultez donc les pages des fonctions.`,
-          `Pour la pile complète de la voix hors ligne, voir [Assistants vocaux mobiles, hors ligne](/fr/power-local-llm/voice-assistant-local-mobile-offline), [Comparatif des STT Whisper locaux](/fr/power-local-llm/local-whisper-stt-comparison), [Comparatif des outils vocaux et audio locaux](/fr/power-local-llm/local-llm-voice-audio-compared) et [Créer un assistant vocal local](/fr/power-local-llm/build-local-voice-assistant-2026).`,
+          `Pour la pile complète de la voix hors ligne, voir [Assistants vocaux mobiles, hors ligne](/fr/power-local-llm/voice-assistant-local-mobile-offline), [Comparatif des STT Whisper locaux](/fr/power-local-llm/local-whisper-stt-comparison), [Comparatif des outils vocaux et audio locaux](/fr/power-local-llm/local-llm-voice-audio-compared) et [Créer un assistant vocal local](/fr/power-local-llm/build-local-voice-assistant).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `La dictée et la transcription d'enregistrements hors ligne fonctionnent sur Android grâce à des modèles de la classe Whisper dans des applications comme Private Mind, Ensu et LLM Hub, tandis que les assistants vocaux hors ligne permanents restent limités par les règles d'arrière-plan d'Android.` },
@@ -2813,14 +2813,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures connexes',
         items: [
-          `[Meilleures applications LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android-2026) — le comparatif de vitesse et de mise en place des applications Android les plus connues.`,
+          `[Meilleures applications LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android) — le comparatif de vitesse et de mise en place des applications Android les plus connues.`,
           `[IA locale sur iPhone](/fr/power-local-llm/local-ai-on-iphone-guide) — l'équivalent Apple de ce guide.`,
           `[LLM locaux sur mobile](/fr/local-llms/mobile-local-llms) — LLM locaux sur téléphones, tablettes et ordinateurs portables.`,
           `[Modèles LLM mobiles : Phi-4, Gemma et SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — quels petits modèles exécuter.`,
           `[Exécuter l'IA sur une tablette](/fr/power-local-llm/run-ai-on-tablet-ipad-android) — options pour iPad et tablettes Android.`,
           `[Assistants vocaux mobiles, hors ligne](/fr/power-local-llm/voice-assistant-local-mobile-offline) — piles vocales hors ligne.`,
           `[IA embarquée du Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device-2026) — les puces de Samsung et Galaxy AI en détail.`,
-          `[IA embarquée Galaxy vs iPhone](/fr/local-llms/galaxy-vs-iphone-on-device-ai-2026) — Samsung et Apple comparés.`,
+          `[IA embarquée Galaxy vs iPhone](/fr/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung et Apple comparés.`,
           `[Répertoire des applications d'IA locale](/fr/directory) — toutes les applications que nous couvrons, filtrables par plateforme et par catégorie.`,
         ],
       },
@@ -3176,7 +3176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AndroidがiPhoneより自由度が高い点',
         content: [
           '**Androidは、アプリが自前のモデルとエンジンを読み込めるという意味で、ローカルAIにより開かれたプラットフォームです。ストアの外からアプリをインストールでき、Linuxのユーザーランドを動かせ、スマホをサーバーにもできます。** 代償は断片化です。Galaxyのフラッグシップで動くレシピが、他ブランドのミドルレンジのスマホでは失敗することがあり、当方が調べた限り、ベンダー中立の単一の互換性リストは存在しません。',
-          '以下の比較におけるAppleの側については、[iPhoneのローカルAI](/ja/power-local-llm/local-ai-on-iphone-guide)をお読みください。2つの大きなエコシステムを並べて見るには、[GalaxyとiPhoneのオンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai-2026)をご覧ください。',
+          '以下の比較におけるAppleの側については、[iPhoneのローカルAI](/ja/power-local-llm/local-ai-on-iphone-guide)をお読みください。2つの大きなエコシステムを並べて見るには、[GalaxyとiPhoneのオンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai)をご覧ください。',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'AndroidはiOSより自由に、サイドロードしたAPK、Termux、F-Droid、スマホ上のAPIサーバーを使えますが、その代わりブランドやチップによって結果にばらつきがあります。' },
@@ -3196,7 +3196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '当ディレクトリのチャットアシスタント（種類別）',
         content: [
           `**オフラインチャットは、当ディレクトリのAndroidで最も広く対応している用途であり、アプリ選びはほぼトレードオフの選択です。オープンソースかクローズドか、任意のGGUFファイルか用意された一覧か、無料か有料か、といった点です。** 以下の各行は、アプリができることと、正直な限界を述べています。より特定の用途に合うアプリは、その用途の章にも再登場します。`,
-          `最も知られたアプリの速度とセットアップの比較は、[Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026)をお読みください。モデルの選択は、[モバイルLLMモデル：Phi-4、Gemma、SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm)と、[モバイルのローカルLLM](/ja/local-llms/mobile-local-llms)の概要をご覧ください。タブレットをお使いの方は、[タブレットでAIを動かす](/ja/power-local-llm/run-ai-on-tablet-ipad-android)も併せてお読みください。`,
+          `最も知られたアプリの速度とセットアップの比較は、[Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android)をお読みください。モデルの選択は、[モバイルLLMモデル：Phi-4、Gemma、SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm)と、[モバイルのローカルLLM](/ja/local-llms/mobile-local-llms)の概要をご覧ください。タブレットをお使いの方は、[タブレットでAIを動かす](/ja/power-local-llm/run-ai-on-tablet-ipad-android)も併せてお読みください。`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `スマホ上でチャットモデルを動かすAndroidアプリは数十あります。オープンソースのGGUFランナーはモデルの選択肢が最も広く、クローズドソースのアプリはガイド付きのダウンロードを提供し、Google AI Edge GalleryはGemma級モデル向けのGoogle自身のフロントエンドです。` },
@@ -3282,7 +3282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**オフラインの音声入力と文字起こしは、Androidで最も成熟した音声の用途です。常時待機するオフラインアシスタントは、最も未成熟です。** 前の2つはWhisperのような音声モデルをスマホ上で動かし、ユーザーが起動します。最後の1つは、Androidが自由に終了できるバックグラウンドサービスを必要とします。`,
           `GoogleのML Kitの音声認識には、ドキュメントによればAPIレベル31以降のほとんどのAndroid端末で使える基本モードと、Pixel 10スマホで使える高度なモードがあり、対応端末は開発中とされています。ML Kitには音声翻訳と音声合成も挙げられていますが、概要ページにはそれらの端末要件が記載されていないため、機能ごとのページをご確認ください。`,
-          `オフライン音声の全体像は、[モバイルのオフライン音声アシスタント](/ja/power-local-llm/voice-assistant-local-mobile-offline)、[ローカルWhisper音声認識の比較](/ja/power-local-llm/local-whisper-stt-comparison)、[ローカル音声・オーディオツールの比較](/ja/power-local-llm/local-llm-voice-audio-compared)、[ローカル音声アシスタントの作り方](/ja/power-local-llm/build-local-voice-assistant-2026)をご覧ください。`,
+          `オフライン音声の全体像は、[モバイルのオフライン音声アシスタント](/ja/power-local-llm/voice-assistant-local-mobile-offline)、[ローカルWhisper音声認識の比較](/ja/power-local-llm/local-whisper-stt-comparison)、[ローカル音声・オーディオツールの比較](/ja/power-local-llm/local-llm-voice-audio-compared)、[ローカル音声アシスタントの作り方](/ja/power-local-llm/build-local-voice-assistant)をご覧ください。`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `オフラインの音声入力と録音の文字起こしは、Private Mind、Ensu、LLM HubなどのアプリのWhisper級モデルによってAndroidで動きますが、オフラインの常時待機型音声アシスタントは、Androidのバックグラウンドの規則によって制約されたままです。` },
@@ -3759,14 +3759,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連する読み物',
         items: [
-          `[Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026) — 最も知られたAndroidアプリの速度とセットアップの比較。`,
+          `[Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android) — 最も知られたAndroidアプリの速度とセットアップの比較。`,
           `[iPhoneのローカルAI](/ja/power-local-llm/local-ai-on-iphone-guide) — このガイドのApple版。`,
           `[モバイルのローカルLLM](/ja/local-llms/mobile-local-llms) — スマホ、タブレット、ノートPCでのローカルLLM。`,
           `[モバイルLLMモデル：Phi-4、Gemma、SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — どの小型モデルを動かすか。`,
           `[タブレットでAIを動かす](/ja/power-local-llm/run-ai-on-tablet-ipad-android) — iPadとAndroidタブレットの選択肢。`,
           `[モバイルのオフライン音声アシスタント](/ja/power-local-llm/voice-assistant-local-mobile-offline) — オフラインの音声スタック。`,
           `[Galaxy S26オンデバイスAI](/ja/local-llms/galaxy-s26-local-ai-on-device-2026) — Samsungのチップと Galaxy AIの詳細。`,
-          `[GalaxyとiPhoneのオンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai-2026) — SamsungとAppleの比較。`,
+          `[GalaxyとiPhoneのオンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai) — SamsungとAppleの比較。`,
           `[ローカルAIアプリディレクトリ](/ja/directory) — 当ディレクトリで扱うアプリを、プラットフォームとカテゴリで絞り込めます。`,
         ],
       },
@@ -4122,7 +4122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '安卓比 iPhone 更自由的地方',
         content: [
           '**就应用可以加载自己的模型和引擎而言，安卓是对本地AI更开放的平台：您可以从应用商店之外安装应用、运行 Linux 用户空间，还能把手机变成服务器。** 代价是碎片化。在 Galaxy 旗舰上可行的方案，换成其他品牌的中端手机可能就失败，而且我们没有找到任何厂商中立的统一兼容性列表。',
-          '下面每项对比中苹果一侧的情况，请阅读[iPhone 上的本地AI](/zh/power-local-llm/local-ai-on-iphone-guide)。两大生态的并排对比，请见[Galaxy 与 iPhone 设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai-2026)。',
+          '下面每项对比中苹果一侧的情况，请阅读[iPhone 上的本地AI](/zh/power-local-llm/local-ai-on-iphone-guide)。两大生态的并排对比，请见[Galaxy 与 iPhone 设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai)。',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: '与 iOS 相比，安卓更自由地允许侧载 APK、Termux、F-Droid 和由手机托管的 API 服务器，代价是不同品牌和芯片之间的结果参差不齐。' },
@@ -4142,7 +4142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '我们目录中的聊天助手（按类型）',
         content: [
           `**离线聊天是我们目录中安卓上支持最广泛的任务，选哪款应用主要是在权衡取舍：开源还是闭源，任意 GGUF 文件还是精选列表，免费还是付费。** 下面每一条都说明了应用能做什么，以及坦率的局限。更适合某项具体任务的应用，会在该任务的章节里再次出现。`,
-          `想看最知名应用的速度与配置对比，请阅读[安卓最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android-2026)。关于模型选择，请阅读[移动端LLM模型：Phi-4、Gemma 和 SmolLM](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)以及[移动端本地LLM](/zh/local-llms/mobile-local-llms)概览。平板用户还可以加看[在平板上运行AI](/zh/power-local-llm/run-ai-on-tablet-ipad-android)。`,
+          `想看最知名应用的速度与配置对比，请阅读[安卓最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android)。关于模型选择，请阅读[移动端LLM模型：Phi-4、Gemma 和 SmolLM](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)以及[移动端本地LLM](/zh/local-llms/mobile-local-llms)概览。平板用户还可以加看[在平板上运行AI](/zh/power-local-llm/run-ai-on-tablet-ipad-android)。`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `有几十款安卓应用可以在手机上运行聊天模型；开源 GGUF 运行器的模型选择最广，闭源应用提供引导式下载，而 Google AI Edge Gallery 是 Google 自家面向 Gemma 类模型的前端。` },
@@ -4228,7 +4228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**离线听写和转录是安卓上最成熟的语音任务；始终监听的离线助手则最不成熟。** 前两者在手机上运行 Whisper 之类的语音模型，由您主动触发。后者需要一个安卓随时可以杀掉的后台服务。`,
           `Google 的 ML Kit 语音识别有一个基础模式，其文档称大多数 API 级别 31 或更高的安卓设备都可用，另有一个高级模式在 Pixel 10 手机上提供，更多设备正在开发中。ML Kit 还列出了语音翻译和文字转语音；概览页面没有说明这些功能的设备要求，所以请查看各功能页面。`,
-          `关于完整的离线语音方案，请参阅[移动端离线语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline)、[本地 Whisper 语音转文字对比](/zh/power-local-llm/local-whisper-stt-comparison)、[本地语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared)和[构建本地语音助手](/zh/power-local-llm/build-local-voice-assistant-2026)。`,
+          `关于完整的离线语音方案，请参阅[移动端离线语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline)、[本地 Whisper 语音转文字对比](/zh/power-local-llm/local-whisper-stt-comparison)、[本地语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared)和[构建本地语音助手](/zh/power-local-llm/build-local-voice-assistant)。`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `在安卓上，离线听写和录音转录可以通过 Private Mind、Ensu 和 LLM Hub 等应用中的 Whisper 类模型实现，而离线的常驻语音助手仍受安卓后台规则限制。` },
@@ -4705,14 +4705,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          `[安卓最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android-2026)——最知名安卓应用的速度与配置对比。`,
+          `[安卓最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android)——最知名安卓应用的速度与配置对比。`,
           `[iPhone 上的本地AI](/zh/power-local-llm/local-ai-on-iphone-guide)——本指南的苹果对应篇。`,
           `[移动端本地LLM](/zh/local-llms/mobile-local-llms)——手机、平板和笔记本电脑上的本地LLM。`,
           `[移动端LLM模型：Phi-4、Gemma 和 SmolLM](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)——该运行哪些小模型。`,
           `[在平板上运行AI](/zh/power-local-llm/run-ai-on-tablet-ipad-android)——iPad 和安卓平板的选择。`,
           `[移动端离线语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline)——离线语音方案。`,
           `[Galaxy S26 设备端AI](/zh/local-llms/galaxy-s26-local-ai-on-device-2026)——Samsung 的芯片和 Galaxy AI 详解。`,
-          `[Galaxy 与 iPhone 设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai-2026)——Samsung 与苹果的对比。`,
+          `[Galaxy 与 iPhone 设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai)——Samsung 与苹果的对比。`,
           `[本地AI应用目录](/zh/directory)——我们收录的应用，可按平台和类别筛选。`,
         ],
       },
@@ -5068,7 +5068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Dónde Android te da más margen que iPhone',
         content: [
           '**Android es una plataforma más abierta que iPhone para la IA local, en el sentido de que las apps pueden cargar sus propios modelos y motores: puedes instalar apps fuera de la tienda, ejecutar un userland de Linux y convertir el teléfono en un servidor.** El coste es la fragmentación. Una receta que funciona en un Galaxy de gama alta puede fallar en un teléfono de gama media de otra marca, y no encontramos ninguna lista de compatibilidad neutral respecto a los fabricantes.',
-          'Para el lado de Apple de cada comparación siguiente, lee [IA local en iPhone](/es/power-local-llm/local-ai-on-iphone-guide). Para los dos grandes ecosistemas lado a lado, consulta [IA en el dispositivo: Galaxy vs iPhone](/es/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+          'Para el lado de Apple de cada comparación siguiente, lee [IA local en iPhone](/es/power-local-llm/local-ai-on-iphone-guide). Para los dos grandes ecosistemas lado a lado, consulta [IA en el dispositivo: Galaxy vs iPhone](/es/local-llms/galaxy-vs-iphone-on-device-ai).',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Android permite con más libertad que iOS los APK instalados fuera de la tienda, Termux, F-Droid y los servidores de API alojados en el teléfono, a costa de resultados desiguales entre marcas y chips.' },
@@ -5088,7 +5088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Asistentes de chat de nuestro directorio, por tipo',
         content: [
           `**El chat sin conexión es la tarea con más apps compatibles en Android en nuestro directorio, y elegir app es sobre todo elegir compromisos: código abierto o cerrado, cualquier archivo GGUF o una lista curada, gratis o de pago.** Cada línea siguiente dice qué hace la app y su límite real. Las apps que encajan en una tarea más específica vuelven a aparecer en el capítulo de esa tarea.`,
-          `Para una comparación de velocidad y configuración de las apps más conocidas, lee [Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android-2026). Para elegir modelo, lee [Modelos LLM móviles: Phi-4, Gemma y SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) y el resumen de [LLM locales en móviles](/es/local-llms/mobile-local-llms). Quienes tengan una tableta deberían añadir [Cómo ejecutar IA en una tableta](/es/power-local-llm/run-ai-on-tablet-ipad-android).`,
+          `Para una comparación de velocidad y configuración de las apps más conocidas, lee [Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android). Para elegir modelo, lee [Modelos LLM móviles: Phi-4, Gemma y SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) y el resumen de [LLM locales en móviles](/es/local-llms/mobile-local-llms). Quienes tengan una tableta deberían añadir [Cómo ejecutar IA en una tableta](/es/power-local-llm/run-ai-on-tablet-ipad-android).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `Decenas de apps de Android ejecutan modelos de chat en el teléfono; los ejecutores de GGUF de código abierto dan la mayor variedad de modelos, las apps de código cerrado ofrecen descargas guiadas, y Google AI Edge Gallery es la interfaz propia de Google para modelos de la clase Gemma.` },
@@ -5174,7 +5174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**El dictado y la transcripción sin conexión son las tareas de voz más maduras en Android; un asistente sin conexión que escuche siempre es la menos madura.** Las dos primeras ejecutan un modelo de voz como Whisper en el teléfono y las activas tú. La última necesita un servicio en segundo plano que Android puede cerrar cuando quiera.`,
           `El reconocimiento de voz de ML Kit de Google tiene un modo básico que, según su documentación, está disponible en la mayoría de los dispositivos Android con nivel de API 31 o posterior, y un modo avanzado en teléfonos Pixel 10 con más dispositivos en desarrollo. ML Kit también lista traducción de voz y texto a voz; la página de resumen no indica los requisitos de dispositivo para ellas, así que consulta las páginas de cada función.`,
-          `Para la pila completa de voz sin conexión, consulta [Asistentes de voz en móviles, sin conexión](/es/power-local-llm/voice-assistant-local-mobile-offline), [Whisper STT local comparado](/es/power-local-llm/local-whisper-stt-comparison), [Herramientas locales de voz y audio comparadas](/es/power-local-llm/local-llm-voice-audio-compared) y [Crea un asistente de voz local](/es/power-local-llm/build-local-voice-assistant-2026).`,
+          `Para la pila completa de voz sin conexión, consulta [Asistentes de voz en móviles, sin conexión](/es/power-local-llm/voice-assistant-local-mobile-offline), [Whisper STT local comparado](/es/power-local-llm/local-whisper-stt-comparison), [Herramientas locales de voz y audio comparadas](/es/power-local-llm/local-llm-voice-audio-compared) y [Crea un asistente de voz local](/es/power-local-llm/build-local-voice-assistant).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `El dictado y la transcripción de grabaciones sin conexión funcionan en Android mediante modelos de la clase Whisper en apps como Private Mind, Ensu y LLM Hub, mientras que los asistentes de voz permanentes sin conexión siguen limitados por las reglas de Android para el segundo plano.` },
@@ -5651,14 +5651,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          `[Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android-2026) — la comparación de velocidad y configuración de las apps de Android más conocidas.`,
+          `[Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android) — la comparación de velocidad y configuración de las apps de Android más conocidas.`,
           `[IA local en iPhone](/es/power-local-llm/local-ai-on-iphone-guide) — el equivalente de Apple de esta guía.`,
           `[LLM locales en móviles](/es/local-llms/mobile-local-llms) — LLM locales en teléfonos, tabletas y portátiles.`,
           `[Modelos LLM móviles: Phi-4, Gemma y SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — qué modelos pequeños ejecutar.`,
           `[Cómo ejecutar IA en una tableta](/es/power-local-llm/run-ai-on-tablet-ipad-android) — opciones para iPad y tabletas Android.`,
           `[Asistentes de voz en móviles, sin conexión](/es/power-local-llm/voice-assistant-local-mobile-offline) — pilas de voz sin conexión.`,
           `[IA en el dispositivo del Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device-2026) — los chips de Samsung y Galaxy AI en detalle.`,
-          `[IA en el dispositivo: Galaxy vs iPhone](/es/local-llms/galaxy-vs-iphone-on-device-ai-2026) — Samsung y Apple comparados.`,
+          `[IA en el dispositivo: Galaxy vs iPhone](/es/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung y Apple comparados.`,
           `[Directorio de apps de IA local](/es/directory) — todas las apps que cubrimos, filtrables por plataforma y categoría.`,
         ],
       },
@@ -6014,7 +6014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Onde o Android dá mais liberdade do que o iPhone',
         content: [
           '**O Android é uma plataforma mais aberta do que o iPhone para IA local, no sentido de que os apps podem carregar seus próprios modelos e motores: você pode instalar apps fora da loja, executar um userland Linux e transformar o celular em um servidor.** O custo é a fragmentação. Uma receita que funciona em um topo de linha Galaxy pode falhar em um celular intermediário de outra marca, e não encontramos nenhuma lista de compatibilidade neutra entre fabricantes.',
-          'Para o lado da Apple em cada comparação abaixo, leia [IA local no iPhone](/pt/power-local-llm/local-ai-on-iphone-guide). Para os dois grandes ecossistemas lado a lado, veja [IA no dispositivo: Galaxy vs iPhone](/pt/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+          'Para o lado da Apple em cada comparação abaixo, leia [IA local no iPhone](/pt/power-local-llm/local-ai-on-iphone-guide). Para os dois grandes ecossistemas lado a lado, veja [IA no dispositivo: Galaxy vs iPhone](/pt/local-llms/galaxy-vs-iphone-on-device-ai).',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'O Android permite APKs instalados por sideload, Termux, F-Droid e servidores de API hospedados no celular com mais liberdade do que o iOS, ao preço de resultados irregulares entre marcas e chips.' },
@@ -6034,7 +6034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Assistentes de chat do nosso diretório, por tipo',
         content: [
           `**O chat offline é a tarefa mais amplamente suportada no Android em nosso diretório, e a escolha do app é, em grande parte, uma escolha de compromissos: código aberto ou fechado, qualquer arquivo GGUF ou uma lista curada, gratuito ou pago.** Cada linha abaixo diz o que o app faz e o limite, sem rodeios. Os apps que se encaixam em uma tarefa mais específica aparecem de novo no capítulo dessa tarefa.`,
-          `Para uma comparação de velocidade e configuração dos apps mais conhecidos, leia [Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android-2026). Para a escolha de modelos, leia [Modelos de LLM móveis: Phi-4, Gemma e SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) e a visão geral [LLMs locais para celular](/pt/local-llms/mobile-local-llms). Quem tem tablet deve acrescentar [Como executar IA em um tablet](/pt/power-local-llm/run-ai-on-tablet-ipad-android).`,
+          `Para uma comparação de velocidade e configuração dos apps mais conhecidos, leia [Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android). Para a escolha de modelos, leia [Modelos de LLM móveis: Phi-4, Gemma e SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) e a visão geral [LLMs locais para celular](/pt/local-llms/mobile-local-llms). Quem tem tablet deve acrescentar [Como executar IA em um tablet](/pt/power-local-llm/run-ai-on-tablet-ipad-android).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `Dezenas de apps Android executam modelos de chat no celular; os executores GGUF de código aberto dão a maior variedade de modelos, os apps de código fechado oferecem downloads guiados, e o Google AI Edge Gallery é a interface do próprio Google para modelos da classe Gemma.` },
@@ -6120,7 +6120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Ditado e transcrição offline são as tarefas de voz mais maduras no Android; um assistente offline sempre à escuta é a menos madura.** As duas primeiras executam um modelo de fala como o Whisper no celular e são acionadas por você. A última precisa de um serviço em segundo plano que o Android pode encerrar à vontade.`,
           `O reconhecimento de fala do ML Kit, do Google, tem um modo básico que, segundo a documentação, está disponível na maioria dos dispositivos Android com API de nível 31 ou posterior, e um modo avançado em celulares Pixel 10, com mais dispositivos em desenvolvimento. O ML Kit também lista tradução de fala e síntese de voz; a página de visão geral não informa os requisitos de dispositivo para esses, então confira as páginas dos recursos.`,
-          `Para toda a pilha de voz offline, veja [Assistentes de voz no celular, offline](/pt/power-local-llm/voice-assistant-local-mobile-offline), [Comparativo de Whisper local para STT](/pt/power-local-llm/local-whisper-stt-comparison), [Comparativo de ferramentas locais de voz e áudio](/pt/power-local-llm/local-llm-voice-audio-compared) e [Crie um assistente de voz local](/pt/power-local-llm/build-local-voice-assistant-2026).`,
+          `Para toda a pilha de voz offline, veja [Assistentes de voz no celular, offline](/pt/power-local-llm/voice-assistant-local-mobile-offline), [Comparativo de Whisper local para STT](/pt/power-local-llm/local-whisper-stt-comparison), [Comparativo de ferramentas locais de voz e áudio](/pt/power-local-llm/local-llm-voice-audio-compared) e [Crie um assistente de voz local](/pt/power-local-llm/build-local-voice-assistant).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `Ditado e transcrição de gravações offline funcionam no Android por meio de modelos da classe Whisper em apps como Private Mind, Ensu e LLM Hub, enquanto assistentes de voz offline sempre ativos continuam limitados pelas regras de segundo plano do Android.` },
@@ -6597,14 +6597,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          `[Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android-2026) — o comparativo de velocidade e configuração dos apps Android mais conhecidos.`,
+          `[Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android) — o comparativo de velocidade e configuração dos apps Android mais conhecidos.`,
           `[IA local no iPhone](/pt/power-local-llm/local-ai-on-iphone-guide) — a contrapartida da Apple para este guia.`,
           `[LLMs locais para celular](/pt/local-llms/mobile-local-llms) — LLMs locais em celulares, tablets e notebooks.`,
           `[Modelos de LLM móveis: Phi-4, Gemma e SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — quais modelos pequenos executar.`,
           `[Como executar IA em um tablet](/pt/power-local-llm/run-ai-on-tablet-ipad-android) — opções para iPad e tablets Android.`,
           `[Assistentes de voz no celular, offline](/pt/power-local-llm/voice-assistant-local-mobile-offline) — pilhas de voz offline.`,
           `[IA no dispositivo do Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device-2026) — os chips da Samsung e o Galaxy AI em detalhes.`,
-          `[IA no dispositivo: Galaxy vs iPhone](/pt/local-llms/galaxy-vs-iphone-on-device-ai-2026) — Samsung e Apple comparadas.`,
+          `[IA no dispositivo: Galaxy vs iPhone](/pt/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung e Apple comparadas.`,
           `[Diretório de apps de IA local](/pt/directory) — todos os apps que cobrimos, filtráveis por plataforma e categoria.`,
         ],
       },
@@ -6960,7 +6960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'أين يمنحك Android مجالاً أوسع من iPhone',
         content: [
           '**يُعدّ Android منصة أكثر انفتاحاً من iPhone للذكاء الاصطناعي المحلي بمعنى أن التطبيقات تستطيع تحميل نماذجها ومحركاتها الخاصة: يمكنك تثبيت التطبيقات من خارج المتجر، وتشغيل بيئة مستخدم Linux، وتحويل الهاتف إلى خادم.** الثمن هو التشرذم. قد تفشل وصفة تعمل على هاتف Galaxy رائد على هاتف متوسط الفئة من علامة أخرى، ولا توجد قائمة توافق محايدة بين الشركات فيما وجدنا.',
-          'لمقابل Apple في كل مقارنة أدناه، اقرأ [الذكاء الاصطناعي المحلي على iPhone](/ar/power-local-llm/local-ai-on-iphone-guide). وللمنظومتين الكبيرتين جنباً إلى جنب، راجع [الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+          'لمقابل Apple في كل مقارنة أدناه، اقرأ [الذكاء الاصطناعي المحلي على iPhone](/ar/power-local-llm/local-ai-on-iphone-guide). وللمنظومتين الكبيرتين جنباً إلى جنب، راجع [الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai).',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'يتيح Android ملفات APK المحمَّلة جانبياً وTermux وF-Droid وخوادم API المستضافة على الهاتف بحرية أكبر من iOS، مقابل نتائج متفاوتة بين العلامات والشرائح.' },
@@ -6980,7 +6980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'مساعدات الدردشة في دليلنا حسب النوع',
         content: [
           `**الدردشة دون اتصال هي المهمة الأوسع دعماً على Android في دليلنا، واختيار التطبيق هو في الغالب اختيار مفاضلات: مفتوح المصدر أو مغلق، أي ملف GGUF أو قائمة منتقاة، مجاني أو مدفوع.** يذكر كل سطر أدناه ما يفعله التطبيق وحدّه الصريح. وتظهر التطبيقات الملائمة لمهمة أكثر تحديداً مرة أخرى في فصل تلك المهمة.`,
-          `لمقارنة السرعة والإعداد بين أشهر التطبيقات، اقرأ [أفضل تطبيقات LLM المحلية لنظام Android](/ar/power-local-llm/best-local-llm-apps-android-2026). ولاختيار النماذج، اقرأ [نماذج LLM المحمولة: Phi-4 وGemma وSmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) ونظرة [LLM المحلية على الأجهزة المحمولة](/ar/local-llms/mobile-local-llms) العامة. وعلى مالكي الأجهزة اللوحية إضافة [تشغيل الذكاء الاصطناعي على جهاز لوحي](/ar/power-local-llm/run-ai-on-tablet-ipad-android).`,
+          `لمقارنة السرعة والإعداد بين أشهر التطبيقات، اقرأ [أفضل تطبيقات LLM المحلية لنظام Android](/ar/power-local-llm/best-local-llm-apps-android). ولاختيار النماذج، اقرأ [نماذج LLM المحمولة: Phi-4 وGemma وSmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) ونظرة [LLM المحلية على الأجهزة المحمولة](/ar/local-llms/mobile-local-llms) العامة. وعلى مالكي الأجهزة اللوحية إضافة [تشغيل الذكاء الاصطناعي على جهاز لوحي](/ar/power-local-llm/run-ai-on-tablet-ipad-android).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `عشرات تطبيقات Android تشغّل نماذج الدردشة على الهاتف؛ وتمنح مشغّلات GGUF مفتوحة المصدر أوسع خيارات النماذج، وتقدّم التطبيقات مغلقة المصدر تنزيلات موجَّهة، وGoogle AI Edge Gallery هو واجهة Google الأمامية لنماذج فئة Gemma.` },
@@ -7066,7 +7066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**الإملاء والتفريغ دون اتصال هما أنضج مهام الصوت على Android؛ والمساعد الدائم الاستماع دون اتصال هو الأقل نضجاً.** يشغّل الأولان نموذج كلام مثل Whisper على الهاتف وتبدآنهما أنت. أما الأخير فيحتاج خدمة خلفية يحق لـ Android إنهاءها.`,
           `يتضمن التعرف على الكلام في ML Kit من Google وضعاً أساسياً تقول وثائقه إنه متاح على معظم أجهزة Android بمستوى API 31 أو أحدث، ووضعاً متقدماً على هواتف Pixel 10 مع أجهزة أخرى قيد التطوير. وتدرج ML Kit أيضاً ترجمة الكلام وتحويل النص إلى كلام؛ ولا تذكر صفحة النظرة العامة متطلبات الأجهزة لهما، فافحص صفحات الميزات.`,
-          `للاطلاع على مجموعة الصوت الكاملة دون اتصال، راجع [المساعدات الصوتية على الأجهزة المحمولة دون اتصال](/ar/power-local-llm/voice-assistant-local-mobile-offline) و[مقارنة Whisper STT المحلي](/ar/power-local-llm/local-whisper-stt-comparison) و[مقارنة أدوات الصوت المحلية](/ar/power-local-llm/local-llm-voice-audio-compared) و[بناء مساعد صوتي محلي](/ar/power-local-llm/build-local-voice-assistant-2026).`,
+          `للاطلاع على مجموعة الصوت الكاملة دون اتصال، راجع [المساعدات الصوتية على الأجهزة المحمولة دون اتصال](/ar/power-local-llm/voice-assistant-local-mobile-offline) و[مقارنة Whisper STT المحلي](/ar/power-local-llm/local-whisper-stt-comparison) و[مقارنة أدوات الصوت المحلية](/ar/power-local-llm/local-llm-voice-audio-compared) و[بناء مساعد صوتي محلي](/ar/power-local-llm/build-local-voice-assistant).`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `يعمل الإملاء وتفريغ التسجيلات دون اتصال على Android عبر نماذج من فئة Whisper في تطبيقات مثل Private Mind وEnsu وLLM Hub، بينما تبقى المساعدات الصوتية الدائمة التشغيل دون اتصال مقيّدة بقواعد الخلفية في Android.` },
@@ -7543,14 +7543,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          `[أفضل تطبيقات LLM المحلية لنظام Android](/ar/power-local-llm/best-local-llm-apps-android-2026) — مقارنة السرعة والإعداد لأشهر تطبيقات Android.`,
+          `[أفضل تطبيقات LLM المحلية لنظام Android](/ar/power-local-llm/best-local-llm-apps-android) — مقارنة السرعة والإعداد لأشهر تطبيقات Android.`,
           `[الذكاء الاصطناعي المحلي على iPhone](/ar/power-local-llm/local-ai-on-iphone-guide) — النظير من Apple لهذا الدليل.`,
           `[LLM المحلية على الأجهزة المحمولة](/ar/local-llms/mobile-local-llms) — نماذج LLM المحلية على الهواتف والأجهزة اللوحية والحواسيب المحمولة.`,
           `[نماذج LLM المحمولة: Phi-4 وGemma وSmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — أي النماذج الصغيرة تشغّل.`,
           `[تشغيل الذكاء الاصطناعي على جهاز لوحي](/ar/power-local-llm/run-ai-on-tablet-ipad-android) — خيارات iPad والأجهزة اللوحية بنظام Android.`,
           `[المساعدات الصوتية على الأجهزة المحمولة دون اتصال](/ar/power-local-llm/voice-assistant-local-mobile-offline) — مجموعات الصوت دون اتصال.`,
           `[الذكاء الاصطناعي على الجهاز في Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device-2026) — شرائح Samsung وGalaxy AI بالتفصيل.`,
-          `[الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai-2026) — مقارنة Samsung وApple.`,
+          `[الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai) — مقارنة Samsung وApple.`,
           `[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory) — كل تطبيق نغطيه، قابل للتصفية حسب المنصة والفئة.`,
         ],
       },
@@ -7906,7 +7906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Android가 iPhone보다 여지를 더 주는 부분',
         content: [
           '**Android는 앱이 자체 모델과 엔진을 불러올 수 있다는 점에서 로컬 AI에 더 열려 있는 플랫폼입니다. 스토어 밖에서 앱을 설치하고, Linux 유저랜드를 실행하고, 스마트폰을 서버로 바꿀 수 있습니다.** 그 대가는 파편화입니다. Galaxy 플래그십에서 동작하는 방법이 다른 브랜드의 중급 스마트폰에서는 실패할 수 있으며, 우리가 찾은 범위에서는 벤더 중립적인 단일 호환성 목록이 없습니다.',
-          '아래 모든 비교의 Apple 쪽은 [iPhone의 로컬 AI](/ko/power-local-llm/local-ai-on-iphone-guide)를 읽으십시오. 두 거대 생태계를 나란히 보려면 [Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai-2026)를 참고하십시오.',
+          '아래 모든 비교의 Apple 쪽은 [iPhone의 로컬 AI](/ko/power-local-llm/local-ai-on-iphone-guide)를 읽으십시오. 두 거대 생태계를 나란히 보려면 [Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai)를 참고하십시오.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Android는 iOS보다 사이드로드 APK, Termux, F-Droid, 스마트폰에서 호스팅하는 API 서버를 더 자유롭게 허용하지만, 그 대가로 브랜드와 칩에 따라 결과가 고르지 않습니다.' },
@@ -7926,7 +7926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '디렉토리의 채팅 어시스턴트, 유형별',
         content: [
           `**오프라인 채팅은 디렉토리에서 Android가 가장 폭넓게 지원하는 작업이며, 앱 선택은 대부분 절충을 고르는 일입니다. 오픈소스인지 클로즈드인지, 아무 GGUF 파일이나 되는지 엄선된 목록인지, 무료인지 유료인지입니다.** 아래 각 줄은 앱이 하는 일과 솔직한 한계를 말합니다. 더 구체적인 작업에 맞는 앱은 해당 작업의 장에 다시 나옵니다.`,
-          `가장 잘 알려진 앱의 속도와 설정 비교는 [Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026)을 읽으십시오. 모델 선택은 [모바일 LLM 모델: Phi-4, Gemma, SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm)과 [모바일 로컬 LLM](/ko/local-llms/mobile-local-llms) 개요를 읽으십시오. 태블릿 사용자는 [태블릿에서 AI 실행](/ko/power-local-llm/run-ai-on-tablet-ipad-android)을 추가로 참고하십시오.`,
+          `가장 잘 알려진 앱의 속도와 설정 비교는 [Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android)을 읽으십시오. 모델 선택은 [모바일 LLM 모델: Phi-4, Gemma, SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm)과 [모바일 로컬 LLM](/ko/local-llms/mobile-local-llms) 개요를 읽으십시오. 태블릿 사용자는 [태블릿에서 AI 실행](/ko/power-local-llm/run-ai-on-tablet-ipad-android)을 추가로 참고하십시오.`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `수십 개의 Android 앱이 스마트폰에서 채팅 모델을 실행합니다. 오픈소스 GGUF 러너는 모델 선택 폭이 가장 넓고, 클로즈드 소스 앱은 안내형 다운로드를 제공하며, Google AI Edge Gallery는 Gemma급 모델을 위한 Google 자체 프런트엔드입니다.` },
@@ -8012,7 +8012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**오프라인 받아쓰기와 전사는 Android에서 가장 성숙한 음성 작업이고, 항상 듣는 오프라인 어시스턴트는 가장 미성숙합니다.** 앞의 두 가지는 Whisper 같은 음성 모델을 스마트폰에서 실행하며 사용자가 직접 시작합니다. 마지막은 Android가 마음대로 종료할 수 있는 백그라운드 서비스가 필요합니다.`,
           `Google의 ML Kit 음성 인식에는 문서에 따르면 API 레벨 31 이상의 대부분의 Android 기기에서 사용할 수 있는 기본 모드와, Pixel 10 스마트폰에서 쓸 수 있고 더 많은 기기를 개발 중인 고급 모드가 있습니다. ML Kit은 음성 번역과 텍스트 음성 변환도 나열하지만 개요 페이지에는 그 기기 요구 사항이 명시되어 있지 않으므로 기능 페이지를 확인하십시오.`,
-          `오프라인 음성 전체 스택은 [모바일 오프라인 음성 어시스턴트](/ko/power-local-llm/voice-assistant-local-mobile-offline), [로컬 Whisper STT 비교](/ko/power-local-llm/local-whisper-stt-comparison), [로컬 음성 및 오디오 도구 비교](/ko/power-local-llm/local-llm-voice-audio-compared), [로컬 음성 어시스턴트 만들기](/ko/power-local-llm/build-local-voice-assistant-2026)를 참고하십시오.`,
+          `오프라인 음성 전체 스택은 [모바일 오프라인 음성 어시스턴트](/ko/power-local-llm/voice-assistant-local-mobile-offline), [로컬 Whisper STT 비교](/ko/power-local-llm/local-whisper-stt-comparison), [로컬 음성 및 오디오 도구 비교](/ko/power-local-llm/local-llm-voice-audio-compared), [로컬 음성 어시스턴트 만들기](/ko/power-local-llm/build-local-voice-assistant)를 참고하십시오.`,
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: `오프라인 받아쓰기와 녹음 전사는 Private Mind, Ensu, LLM Hub 같은 앱의 Whisper급 모델로 Android에서 동작하지만, 오프라인에서 항상 켜져 있는 음성 어시스턴트는 Android의 백그라운드 규칙 때문에 여전히 제한됩니다.` },
@@ -8489,14 +8489,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          `[Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026) — 가장 잘 알려진 Android 앱의 속도와 설정 비교.`,
+          `[Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android) — 가장 잘 알려진 Android 앱의 속도와 설정 비교.`,
           `[iPhone의 로컬 AI](/ko/power-local-llm/local-ai-on-iphone-guide) — 이 가이드의 Apple 대응편.`,
           `[모바일 로컬 LLM](/ko/local-llms/mobile-local-llms) — 스마트폰, 태블릿, 노트북의 로컬 LLM.`,
           `[모바일 LLM 모델: Phi-4, Gemma, SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 어떤 작은 모델을 실행할지.`,
           `[태블릿에서 AI 실행](/ko/power-local-llm/run-ai-on-tablet-ipad-android) — iPad와 Android 태블릿 선택지.`,
           `[모바일 오프라인 음성 어시스턴트](/ko/power-local-llm/voice-assistant-local-mobile-offline) — 오프라인 음성 스택.`,
           `[Galaxy S26 온디바이스 AI](/ko/local-llms/galaxy-s26-local-ai-on-device-2026) — Samsung의 칩과 Galaxy AI 상세.`,
-          `[Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai-2026) — Samsung과 Apple 비교.`,
+          `[Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung과 Apple 비교.`,
           `[로컬 AI 앱 디렉토리](/ko/directory) — 우리가 다루는 모든 앱을 플랫폼과 카테고리별로 필터링할 수 있습니다.`,
         ],
       },

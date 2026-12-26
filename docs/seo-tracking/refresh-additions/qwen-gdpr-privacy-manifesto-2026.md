@@ -62,8 +62,8 @@
 - The Qwen model cards cited here do not state training compute. A 27B model is generally expected to be far below the 10^25 FLOP presumption, but follow [EU AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office) guidance.
 - This is correct. Microsoft Azure, AWS and Google Cloud offer EU regions. Anthropic and OpenAI offer DPAs with EU SCCs, and certified US companies can rely on the EU-US Data Privacy Framework. For many organisations, especially those without ML infrastructure teams, cloud AI with the right safeguards
 - The key variable is data sensitivity. For general-purpose tasks without personal data, cloud AI is operationally superior. For healthcare, legal, financial services, and any prompt containing personal data at scale, local open-weight LLMs are usually the simpler architecture to assess.
-- [Qwen 3.6 vs Claude Sonnet 5 vs DeepSeek API: Local or Cloud](/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
-- [How to Run Qwen Locally: Ollama and LM Studio Guide](/local-llms/run-qwen-locally-guide-2026)
+- [Qwen 3.6 vs Claude Sonnet 5 vs DeepSeek API: Local or Cloud](/local-llms/qwen-vs-claude-vs-deepseek-local)
+- [How to Run Qwen Locally: Ollama and LM Studio Guide](/local-llms/run-qwen-locally-guide)
 - [Is Qwen GDPR Compliant? Short Answer](/prompt-bites/is-qwen-gdpr-compliant)
 - No. It requires a lawful basis for processing and, for transfers outside the EEA, a Chapter V mechanism: an adequacy decision (such as the EU-US Data Privacy Framework for certified US companies) or safeguards such as SCCs. You also need a data processing agreement and data minimisation. Local LLMs 
 - Is DeepSeek\'s hosted service suitable for EU personal data?
@@ -152,9 +152,9 @@
 - Las fichas de Qwen citadas aquí no indican el cómputo de entrenamiento. Un modelo de 27B debería estar muy por debajo del umbral de presunción de 10^25 FLOPs, pero sigue las orientaciones de la [Oficina de IA](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
 - Es cierto. Microsoft Azure, AWS y Google Cloud ofrecen regiones en la UE. Anthropic y OpenAI ofrecen DPA con cláusulas tipo, y las empresas estadounidenses certificadas pueden acogerse al Marco de Privacidad de Datos. Para muchas organizaciones, sobre todo sin equipo de infraestructura de ML, la IA 
 - La variable clave es la sensibilidad de los datos. Para tareas de propósito general sin datos personales, la IA en la nube es operativamente superior. Para sanidad, servicios legales, servicios financieros y cualquier prompt que contenga datos personales a escala, los LLMs locales de pesos abiertos 
-- [Qwen 3.6 vs Claude Sonnet 5 vs API de DeepSeek: local o nube](/es/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Qwen 3.6 vs Claude Sonnet 5 vs API de DeepSeek: local o nube](/es/local-llms/qwen-vs-claude-vs-deepseek-local)
 - [Por qué empresas de la UE pasan a Qwen en local](/es/blog/eu-companies-local-qwen-gdpr-shift)
-- [Cómo ejecutar Qwen en local: guía de Ollama y LM Studio](/es/local-llms/run-qwen-locally-guide-2026)
+- [Cómo ejecutar Qwen en local: guía de Ollama y LM Studio](/es/local-llms/run-qwen-locally-guide)
 - [Cumplimiento empresarial con LLM locales](/es/local-llms/enterprise-compliance-local-llms)
 - [¿Cumple Qwen el RGPD? Respuesta corta](/es/prompt-bites/is-qwen-gdpr-compliant)
 - ¿Prohíbe el RGPD la IA en la nube a las organizaciones de la UE?
@@ -243,9 +243,9 @@
 - لا تذكر بطاقات Qwen المستشهد بها هنا حوسبة التدريب. يُتوقع أن يكون نموذج 27B أدنى كثيرًا من عتبة الافتراض 10^25 FLOPs، لكن تابع إرشادات [مكتب الذكاء الاصطناعي](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
 - هذا صحيح. تقدّم Microsoft Azure وAWS وGoogle Cloud مناطق داخل الاتحاد الأوروبي. وتقدّم Anthropic وOpenAI اتفاقيات معالجة مع SCCs، ويمكن للشركات الأمريكية المعتمدة الاستناد إلى إطار خصوصية البيانات. وبالنسبة لكثير من المؤسسات، خاصة دون فريق لبنية تعلم الآلة، يُعد الذكاء السحابي بالضمانات المناسبة خيا
 - المتغير الرئيسي هو حساسية البيانات. للمهام العامة دون بيانات شخصية، يتفوق الذكاء الاصطناعي السحابي تشغيليًا. للرعاية الصحية والخدمات القانونية والخدمات المالية وأي أمر يحتوي على بيانات شخصية على نطاق واسع، تكون نماذج LLM المحلية ذات الأوزان المفتوحة عادةً البنية الأسهل تقييمًا.
-- [مقارنة Qwen 3.6 وClaude Sonnet 5 وواجهة DeepSeek: محلي أم سحابي](/ar/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [مقارنة Qwen 3.6 وClaude Sonnet 5 وواجهة DeepSeek: محلي أم سحابي](/ar/local-llms/qwen-vs-claude-vs-deepseek-local)
 - [لماذا تتجه شركات أوروبية إلى Qwen المحلي](/ar/blog/eu-companies-local-qwen-gdpr-shift)
-- [تشغيل Qwen محليًا: دليل Ollama وLM Studio](/ar/local-llms/run-qwen-locally-guide-2026)
+- [تشغيل Qwen محليًا: دليل Ollama وLM Studio](/ar/local-llms/run-qwen-locally-guide)
 - [الامتثال المؤسسي مع النماذج المحلية](/ar/local-llms/enterprise-compliance-local-llms)
 - [هل Qwen متوافق مع GDPR؟ إجابة قصيرة](/ar/prompt-bites/is-qwen-gdpr-compliant)
 - لا. يشترط أساسًا قانونيًا للمعالجة، وآلية من الفصل الخامس للنقل خارج المنطقة الاقتصادية الأوروبية: قرار ملاءمة (مثل إطار خصوصية البيانات للشركات الأمريكية المعتمدة) أو ضمانات مثل SCCs. ويلزم أيضًا اتفاقية معالجة وتقليل البيانات. ومع النموذج المحلي تزول مسألة النقل أثناء الاستدلال.
@@ -359,9 +359,9 @@
 - Das ist richtig. Microsoft Azure, AWS und Google Cloud bieten EU-Regionen. Anthropic und OpenAI bieten AVVs mit EU-Standardvertragsklauseln, und zertifizierte US-Unternehmen können sich auf das EU-US Data Privacy Framework stützen. Für viele Organisationen, besonders ohne Team für ML-Infrastruktur, 
 - Die Position dieses Manifests lautet nicht "Cloud ist nicht konform" — sondern "lokale Open Weights sind aus Compliance-Sicht strukturell einfacher, und die Qualitätslücke ist inzwischen klein genug, dass sich dieser Kompromiss lohnt." Eine Organisation mit 5 Ingenieuren und ohne GPU-Budget sollte C
 - Die entscheidende Variable ist die Datensensibilität. Für allgemeine Aufgaben ohne personenbezogene Daten ist Cloud-KI operativ überlegen. Für Gesundheitswesen, Rechts- und Finanzdienstleistungen sowie jeden Prompt, der personenbezogene Daten in großem Umfang enthält, sind lokale Open-Weight-LLMs me
-- [Qwen 3.6 vs. Claude Sonnet 5 vs. DeepSeek API: lokal oder Cloud](/de/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Qwen 3.6 vs. Claude Sonnet 5 vs. DeepSeek API: lokal oder Cloud](/de/local-llms/qwen-vs-claude-vs-deepseek-local)
 - [Warum EU-Unternehmen auf lokales Qwen wechseln](/de/blog/eu-companies-local-qwen-gdpr-shift)
-- [Qwen lokal betreiben: Anleitung für Ollama und LM Studio](/de/local-llms/run-qwen-locally-guide-2026)
+- [Qwen lokal betreiben: Anleitung für Ollama und LM Studio](/de/local-llms/run-qwen-locally-guide)
 - [Compliance im Unternehmen mit lokalen LLMs](/de/local-llms/enterprise-compliance-local-llms)
 - [Ist Qwen DSGVO-konform? Kurzantwort](/de/prompt-bites/is-qwen-gdpr-compliant)
 - Verbietet die DSGVO Cloud-KI für EU-Organisationen?
@@ -453,9 +453,9 @@
 - Les fiches Qwen citées ici n\'indiquent pas le calcul d\'entraînement. Un modèle 27B devrait être très inférieur au seuil de présomption de 10^25 FLOPs, mais suivez les orientations du [Bureau de l\'IA](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
 - C\'est exact. Microsoft Azure, AWS et Google Cloud proposent des régions dans l\'UE. Anthropic et OpenAI proposent des DPA avec des CCT, et les entreprises américaines certifiées peuvent s\'appuyer sur le Data Privacy Framework. Pour beaucoup d\'organisations, surtout sans équipe d\'infrastructure M
 - La variable clé est la sensibilité des données. Pour les tâches à usage général sans données personnelles, l\'IA cloud est opérationnellement supérieure. Pour la santé, le juridique, les services financiers et tout prompt contenant des données personnelles à grande échelle, les LLM locaux à poids ou
-- [Qwen 3.6 vs Claude Sonnet 5 vs API DeepSeek : local ou cloud](/fr/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Qwen 3.6 vs Claude Sonnet 5 vs API DeepSeek : local ou cloud](/fr/local-llms/qwen-vs-claude-vs-deepseek-local)
 - [Pourquoi des entreprises de l\'UE passent à Qwen en local](/fr/blog/eu-companies-local-qwen-gdpr-shift)
-- [Exécuter Qwen en local : guide Ollama et LM Studio](/fr/local-llms/run-qwen-locally-guide-2026)
+- [Exécuter Qwen en local : guide Ollama et LM Studio](/fr/local-llms/run-qwen-locally-guide)
 - [Conformité en entreprise avec les LLM locaux](/fr/local-llms/enterprise-compliance-local-llms)
 - [Qwen est-il conforme au RGPD ? Réponse courte](/fr/prompt-bites/is-qwen-gdpr-compliant)
 - Le RGPD interdit-il l\'IA cloud aux organisations de l\'UE ?
@@ -537,9 +537,9 @@
 - ここで引用したQwenのモデルカードには学習計算量の記載がありません。27Bモデルは10^25 FLOPsの推定基準を大きく下回ると考えられますが、[AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office)の指針を確認してください。
 - その通りです。Microsoft Azure、AWS、Google CloudはEUリージョンを提供します。AnthropicとOpenAIはSCCを含むDPAを提供し、認証を受けた米国企業はデータプライバシーフレームワークを利用できます。MLインフラの担当がない組織などでは、適切な保護措置を備えたクラウドAIは正当な選択です。
 - 鍵となる変数はデータの機微性です。個人データを含まない汎用タスクでは、クラウドAIの方が運用面で優れています。医療、法務、金融サービス、および大規模に個人データを含むあらゆるプロンプトについては、通常、ローカルのオープンウェイトLLMのほうが評価しやすい構成です。
-- [Qwen 3.6・Claude Sonnet 5・DeepSeek API比較：ローカルかクラウドか](/ja/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Qwen 3.6・Claude Sonnet 5・DeepSeek API比較：ローカルかクラウドか](/ja/local-llms/qwen-vs-claude-vs-deepseek-local)
 - [EU企業がローカルQwenに移る理由](/ja/blog/eu-companies-local-qwen-gdpr-shift)
-- [Qwenをローカルで動かす：OllamaとLM Studioのガイド](/ja/local-llms/run-qwen-locally-guide-2026)
+- [Qwenをローカルで動かす：OllamaとLM Studioのガイド](/ja/local-llms/run-qwen-locally-guide)
 - [ローカルLLMによる企業コンプライアンス](/ja/local-llms/enterprise-compliance-local-llms)
 - [QwenはGDPRに準拠している？短い回答](/ja/prompt-bites/is-qwen-gdpr-compliant)
 - GDPRはEUの組織のクラウドAI利用を禁止していますか？
@@ -615,9 +615,9 @@
 - 本文引用的Qwen模型卡未说明训练算力。27B模型预计远低于10^25 FLOPs的推定门槛，但仍应关注[欧盟AI办公室](https://digital-strategy.ec.europa.eu/en/policies/ai-office)的指引。
 - 这一点没有错。Microsoft Azure、AWS和Google Cloud都提供欧盟区域。Anthropic和OpenAI提供含标准合同条款的DPA，通过认证的美国企业可依据欧美数据隐私框架。对许多组织，尤其是没有ML基础设施团队的组织，配备适当保障的云端AI是正当选择。
 - 关键变量是数据敏感度。对于不涉及个人数据的通用任务，云AI在运营上更具优势。而对于医疗、法律、金融服务，以及任何大规模涉及个人数据的提示词，本地开放权重LLM通常是更容易评估的架构。
-- [Qwen 3.6 vs Claude Sonnet 5 vs DeepSeek API：本地还是云端](/zh/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Qwen 3.6 vs Claude Sonnet 5 vs DeepSeek API：本地还是云端](/zh/local-llms/qwen-vs-claude-vs-deepseek-local)
 - [欧盟企业为何转向本地Qwen](/zh/blog/eu-companies-local-qwen-gdpr-shift)
-- [如何本地运行Qwen：Ollama与LM Studio指南](/zh/local-llms/run-qwen-locally-guide-2026)
+- [如何本地运行Qwen：Ollama与LM Studio指南](/zh/local-llms/run-qwen-locally-guide)
 - [使用本地LLM满足企业合规](/zh/local-llms/enterprise-compliance-local-llms)
 - [Qwen符合GDPR吗？简短回答](/zh/prompt-bites/is-qwen-gdpr-compliant)
 - 不禁止。处理需要合法性基础，向EEA以外传输需要第五章机制：充分性认定（如面向认证美国企业的欧美数据隐私框架）或标准合同条款等保障措施。还需要数据处理协议和数据最小化。使用本地LLM时，推理环节不存在传输问题。
@@ -704,9 +704,9 @@
 - As fichas do Qwen citadas aqui não informam a computação de treinamento. Um modelo de 27B deve ficar muito abaixo do limite de presunção de 10^25 FLOPs, mas acompanhe as orientações do [Gabinete de IA](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
 - Isso é correto. Microsoft Azure, AWS e Google Cloud oferecem regiões na UE. Anthropic e OpenAI oferecem DPAs com cláusulas padrão, e empresas dos EUA certificadas podem usar o Data Privacy Framework. Para muitas organizações, sobretudo sem equipe de infraestrutura de ML, a IA na nuvem com as garanti
 - A variável-chave é a sensibilidade dos dados. Para tarefas de propósito geral sem dados pessoais, a IA na nuvem é operacionalmente superior. Para saúde, serviços jurídicos, serviços financeiros e qualquer prompt que contenha dados pessoais em escala, os LLMs locais de pesos abertos costumam ser a ar
-- [Qwen 3.6 vs Claude Sonnet 5 vs API DeepSeek: local ou nuvem](/pt/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Qwen 3.6 vs Claude Sonnet 5 vs API DeepSeek: local ou nuvem](/pt/local-llms/qwen-vs-claude-vs-deepseek-local)
 - [Por que empresas da UE estão migrando para o Qwen local](/pt/blog/eu-companies-local-qwen-gdpr-shift)
-- [Como rodar o Qwen localmente: guia de Ollama e LM Studio](/pt/local-llms/run-qwen-locally-guide-2026)
+- [Como rodar o Qwen localmente: guia de Ollama e LM Studio](/pt/local-llms/run-qwen-locally-guide)
 - [O Qwen é compatível com o GDPR? Resposta curta](/pt/prompt-bites/is-qwen-gdpr-compliant)
 - O GDPR proíbe IA na nuvem para organizações da UE?
 - Não. Ele exige base legal para o tratamento e, para transferências fora do EEE, um mecanismo do Capítulo V: decisão de adequação (como o Data Privacy Framework para empresas dos EUA certificadas) ou garantias como cláusulas padrão. Também são necessários contrato de operador e minimização. Com um LL
@@ -786,9 +786,9 @@
 - 여기서 인용한 Qwen 모델 카드에는 학습 연산량이 명시되어 있지 않습니다. 27B 모델은 10^25 FLOP 추정 기준에 크게 못 미칠 것으로 예상되지만 [EU AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office) 지침을 확인하십시오.
 - 맞는 말입니다. Microsoft Azure, AWS, Google Cloud는 EU 리전을 제공합니다. Anthropic과 OpenAI는 SCC를 포함한 DPA를 제공하며, 인증받은 미국 기업은 데이터 프라이버시 프레임워크를 근거로 할 수 있습니다. 특히 ML 인프라 팀이 없는 많은 조직에는 적절한 보호 조치를 갖춘 클라우드 AI가 정당한 선택입니다.
 - 핵심 변수는 데이터 민감도입니다. 개인 데이터가 없는 일반 목적 작업의 경우 클라우드 AI가 운영적으로 우수합니다. 의료, 법률, 금융 서비스, 그리고 대규모로 개인 데이터를 포함하는 모든 프롬프트의 경우, 로컬 오픈 웨이트 LLM이 대체로 평가하기 더 쉬운 아키텍처입니다.
-- [Qwen 3.6 vs Claude Sonnet 5 vs DeepSeek API: 로컬인가 클라우드인가](/ko/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Qwen 3.6 vs Claude Sonnet 5 vs DeepSeek API: 로컬인가 클라우드인가](/ko/local-llms/qwen-vs-claude-vs-deepseek-local)
 - [EU 기업이 로컬 Qwen으로 전환하는 이유](/ko/blog/eu-companies-local-qwen-gdpr-shift)
-- [Qwen 로컬 실행: Ollama와 LM Studio 가이드](/ko/local-llms/run-qwen-locally-guide-2026)
+- [Qwen 로컬 실행: Ollama와 LM Studio 가이드](/ko/local-llms/run-qwen-locally-guide)
 - [로컬 LLM을 활용한 기업 컴플라이언스](/ko/local-llms/enterprise-compliance-local-llms)
 - [Qwen은 GDPR을 준수합니까? 짧은 답변](/ko/prompt-bites/is-qwen-gdpr-compliant)
 - GDPR은 EU 조직의 클라우드 AI 사용을 금지합니까?

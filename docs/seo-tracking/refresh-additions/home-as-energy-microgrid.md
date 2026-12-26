@@ -174,7 +174,7 @@
 - Nur mit einem bidirektionalen Fahrzeug und einem gleichwertig fähigen Ladegerät, laut FEMP-Seite des US-Energieministeriums (gelesen am 22. Dezember 2026). Prüfen Sie vor dem Kauf die Unterlagen beider Hersteller und die Regeln Ihres Netzbetreibers für die Hausversorgung.
 - [Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-home-energy-management) — der Überblick, den dieser Artikel ergänzt
 - [Matter-Integration für Solar-Wechselrichter und Wärmepumpen](/de/smart-home/matter-solar-inverter-heat-pump-integration) — Batterie- und Wechselrichterstatus in Home Assistant bereitstellen
-- [Beste Balkonkraftwerk-Heimbatterien (USA)](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) — themenübergreifend: aktuelle Batterie-Hardware und Preise
+- [Beste Balkonkraftwerk-Heimbatterien (USA)](/de/balcony-solar/best-balcony-solar-home-battery-us) — themenübergreifend: aktuelle Batterie-Hardware und Preise
 - [Brauchen Sie einen Speicher für Balkonsolar?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) — themenübergreifend: Grundlagen der Speicherdimensionierung
 - Microgrid mit Batteriespeicher im Haus: Notstrom oder Ersatzstrom, Dimensionierung nach kW und kWh, Installateur-Fragen und Lastabwurf mit Home Assistant.
 - Automatisierung bei Stromausfall
@@ -286,7 +286,7 @@
 - Seulement avec une voiture bidirectionnelle et une borne de capacité équivalente, selon la page FEMP du département américain de l'Énergie (lue le 22 décembre 2026). Consultez avant l'achat la documentation des deux fabricants et les règles de votre gestionnaire de réseau pour un usage domestique.
 - [Gestion locale de l'énergie dans la maison connectée](/fr/smart-home/local-smart-home-energy-management) — la vue d'ensemble que cet article prolonge
 - [Intégration Matter des onduleurs solaires et pompes à chaleur](/fr/smart-home/matter-solar-inverter-heat-pump-integration) — exposer l'état de la batterie et de l'onduleur à Home Assistant
-- [Meilleures batteries domestiques pour le solaire de balcon (États-Unis)](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) — inter-cluster : matériel et prix actuels des batteries
+- [Meilleures batteries domestiques pour le solaire de balcon (États-Unis)](/fr/balcony-solar/best-balcony-solar-home-battery-us) — inter-cluster : matériel et prix actuels des batteries
 - [Faut-il une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) — inter-cluster : bases du dimensionnement des batteries
 - Microgrid domestique : types de secours, dimensionnement en kW et kWh, questions à l'installateur, voiture électrique et délestage avec Home Assistant.
 - Batterie de secours domestique
@@ -388,7 +388,7 @@
 - 米国エネルギー省のFEMPのページ（2026年12月22日に読み取った）によれば、双方向対応の車と同等の機能を持つ充電器の組み合わせが必要です。購入前に両方のメーカーの資料と、電力会社の家庭向けの規則を確認してください。
 - [スマートホームのローカルエネルギー管理](/ja/smart-home/local-smart-home-energy-management) — 本記事の元になる概要
 - [太陽光インバーターとヒートポンプのMatter連携](/ja/smart-home/matter-solar-inverter-heat-pump-integration) — 蓄電池とインバーターの状態をHome Assistantに公開する
-- [ベランダ太陽光向けの家庭用蓄電池（米国）](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) — クラスター横断：現行の蓄電池ハードウェアと価格
+- [ベランダ太陽光向けの家庭用蓄電池（米国）](/ja/balcony-solar/best-balcony-solar-home-battery-us) — クラスター横断：現行の蓄電池ハードウェアと価格
 - [ベランダ太陽光に蓄電池は必要か](/ja/balcony-solar/do-you-need-a-battery-balcony-solar) — クラスター横断：蓄電池の容量の基本
 - 家庭用マイクログリッド：全負荷型と特定負荷型、kWとkWhの考え方、施工業者への質問、EVとHome Assistantの負荷制御を解説します。
 - 電気工事に必要な資格を持つ業者から始め、お使いの蓄電池メーカーの研修、保険、工事の保証、手続きと電力会社への申請を誰が行うかを確認してください。同じ回路リストと同じ停電対策の種類に基づく書面の見積もりを、少なくとも2社から取ってください。
@@ -475,7 +475,7 @@
 - 据美国能源部FEMP页面（2026年12月22日读取），只有双向电动汽车配上同等能力的充电桩才行。购买前请查看两家厂商的文档以及供电公司对家庭使用的规定。
 - [智能家居本地能源管理](/zh/smart-home/local-smart-home-energy-management) — 本文所扩展的概览
 - [光伏逆变器和热泵的Matter集成](/zh/smart-home/matter-solar-inverter-heat-pump-integration) — 把电池和逆变器状态提供给Home Assistant
-- [阳台光伏家用电池推荐（美国）](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) — 跨专题：当前电池硬件和价格
+- [阳台光伏家用电池推荐（美国）](/zh/balcony-solar/best-balcony-solar-home-battery-us) — 跨专题：当前电池硬件和价格
 - [阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar) — 跨专题：电池容量基础
 - 家庭微电网：备用类型、按kW和kWh确定容量、选择安装商要问的问题、电动汽车备电，以及停电时用Home Assistant自动卸载低优先级负载。
 - 先找持有你所在地区要求的电工或承包商资质的安装商，再核实电池品牌的厂家培训、保险、施工质保，以及谁负责许可和供电公司并网申请。请基于同一份关键回路清单和同一种备用类型，取得至少两份书面报价。
@@ -582,7 +582,7 @@
 - Solo con un coche bidireccional y un cargador de capacidad equivalente, según la página de FEMP del Departamento de Energía de EE. UU. (leída el 22 de diciembre de 2026). Antes de comprar, consulta la documentación de ambos fabricantes y las normas de tu distribuidora para el uso doméstico.
 - [Gestión local de la energía en la casa inteligente](/es/smart-home/local-smart-home-energy-management) — la visión general que amplía este artículo
 - [Integración Matter para inversores solares y bombas de calor](/es/smart-home/matter-solar-inverter-heat-pump-integration) — exponer el estado de la batería y del inversor a Home Assistant
-- [Mejores baterías domésticas para solar de balcón (EE. UU.)](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) — entre clústeres: hardware y precios actuales de baterías
+- [Mejores baterías domésticas para solar de balcón (EE. UU.)](/es/balcony-solar/best-balcony-solar-home-battery-us) — entre clústeres: hardware y precios actuales de baterías
 - [¿Necesitas una batería para solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) — entre clústeres: fundamentos del dimensionado de baterías
 - Microrred doméstica: tipos de respaldo, dimensionado en kW y kWh, preguntas al instalador, coche eléctrico y desconexión de cargas con Home Assistant.
 - Batería de respaldo doméstica
@@ -696,7 +696,7 @@
 - Só com um carro bidirecional e um carregador de capacidade equivalente, segundo a página da FEMP, do Departamento de Energia dos EUA (lida em 22 de dezembro de 2026). Antes de comprar, consulte a documentação dos dois fabricantes e as regras da sua distribuidora para uso residencial.
 - [Gestão local de energia na casa inteligente](/pt/smart-home/local-smart-home-energy-management) — a visão geral que este artigo amplia
 - [Integração Matter para inversores solares e bombas de calor](/pt/smart-home/matter-solar-inverter-heat-pump-integration) — expor o estado da bateria e do inversor ao Home Assistant
-- [Melhores baterias residenciais para solar de varanda (EUA)](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) — entre clusters: hardware e preços atuais de baterias
+- [Melhores baterias residenciais para solar de varanda (EUA)](/pt/balcony-solar/best-balcony-solar-home-battery-us) — entre clusters: hardware e preços atuais de baterias
 - [Você precisa de bateria para solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) — entre clusters: fundamentos do dimensionamento de baterias
 - Microrrede residencial: tipos de backup, dimensionamento em kW e kWh, perguntas ao instalador, carro elétrico e descarte de cargas com Home Assistant.
 - Bateria de backup residencial
@@ -809,7 +809,7 @@
 - فقط بسيارة ثنائية الاتجاه وشاحن بقدرة مماثلة، وفق صفحة FEMP التابعة لوزارة الطاقة الأمريكية (قُرئت في 22 ديسمبر 2026). راجع قبل الشراء وثائق الشركتين المصنّعتين وقواعد شركة الكهرباء للاستخدام المنزلي.
 - [إدارة الطاقة محليًا في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management) — النظرة العامة التي يوسّعها هذا المقال
 - [تكامل Matter لمحولات الطاقة الشمسية والمضخات الحرارية](/ar/smart-home/matter-solar-inverter-heat-pump-integration) — إتاحة حالة البطارية والمحوّل لـ Home Assistant
-- [أفضل بطاريات منزلية للطاقة الشمسية للشرفات (الولايات المتحدة)](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) — عبر المجموعات: أجهزة البطاريات الحالية وأسعارها
+- [أفضل بطاريات منزلية للطاقة الشمسية للشرفات (الولايات المتحدة)](/ar/balcony-solar/best-balcony-solar-home-battery-us) — عبر المجموعات: أجهزة البطاريات الحالية وأسعارها
 - [هل تحتاج بطارية للطاقة الشمسية في الشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) — عبر المجموعات: أساسيات تحديد سعة البطارية
 - الشبكة الصغيرة المنزلية: أنواع الطاقة الاحتياطية، وتحديد السعة بـ kW وkWh، وأسئلة المُركِّب، والسيارة الكهربائية، وفصل الأحمال عبر Home Assistant.
 - الأتمتة عند انقطاع الكهرباء
@@ -910,7 +910,7 @@
 - 미국 에너지부 FEMP 페이지(2026년 12월 22일 읽음)에 따르면 양방향 차량과 같은 수준의 능력을 갖춘 충전기가 함께 있어야 합니다. 구매 전에 두 제조사의 문서와 전력회사의 가정용 규정을 확인하십시오.
 - [스마트홈 로컬 에너지 관리](/ko/smart-home/local-smart-home-energy-management) — 이 글이 확장하는 개요
 - [태양광 인버터와 히트펌프의 Matter 연동](/ko/smart-home/matter-solar-inverter-heat-pump-integration) — 배터리와 인버터 상태를 Home Assistant에 노출하기
-- [발코니 태양광용 가정용 배터리 추천(미국)](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) — 클러스터 간: 현재 배터리 하드웨어와 가격
+- [발코니 태양광용 가정용 배터리 추천(미국)](/ko/balcony-solar/best-balcony-solar-home-battery-us) — 클러스터 간: 현재 배터리 하드웨어와 가격
 - [발코니 태양광에 배터리가 필요할까요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) — 클러스터 간: 배터리 용량 산정의 기초
 - 가정용 마이크로그리드: 정전 대비 방식, kW와 kWh 용량 산정, 설치업체 질문, 전기차 백업과 Home Assistant 부하 차단을 설명합니다.
 - 해당 국가가 전기 공사에 요구하는 등록이나 자격을 갖춘 업체부터 시작해, 배터리 제조사 교육, 보험, 시공 보증, 인허가와 전력회사 계통 연계 신청을 누가 맡는지 확인하십시오. 같은 필수 회로 목록과 같은 백업 유형을 바탕으로 한 서면 견적서를 두 곳 이상에서 받으십시오.

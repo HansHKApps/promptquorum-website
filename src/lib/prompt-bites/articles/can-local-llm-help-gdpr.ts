@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Beginner',
     audience: 'DPOs, legal ops, HR, and IT teams investigating AI compliance options',
-    parentArticle: '/local-llms/qwen-local-gdpr-setup-guide-2026',
+    parentArticle: '/local-llms/qwen-local-gdpr-setup-guide',
     siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     is_living_page: false,
     targetKeywords: ['gdpr compliant llm', 'local llm gdpr', 'gdpr compliant llm api'],
@@ -100,7 +100,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Which local model should I start with for GDPR-sensitive work?',
-            a: 'Qwen3 14B via Ollama is a practical first choice on a 12 GB graphics card: a 9.3 GB download under Apache 2.0. With 8 GB, try Qwen3 8B. The model does not decide compliance; your processing does. Setup steps are in the <a href="/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen GDPR setup guide</a>.',
+            a: 'Qwen3 14B via Ollama is a practical first choice on a 12 GB graphics card: a 9.3 GB download under Apache 2.0. With 8 GB, try Qwen3 8B. The model does not decide compliance; your processing does. Setup steps are in the <a href="/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen GDPR setup guide</a>.',
           },
           {
             q: 'Can I use Ollama in a company that has to follow GDPR?',
@@ -127,10 +127,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Related guides',
         items: [
-          '[Qwen GDPR setup guide](/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Qwen GDPR setup guide](/local-llms/qwen-local-gdpr-setup-guide)',
           '[Is Qwen GDPR compliant?](/prompt-bites/is-qwen-gdpr-compliant)',
           '[Is DeepSeek GDPR safe?](/prompt-bites/is-deepseek-gdpr-safe)',
-          '[GDPR risk comparison for LLMs](/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[GDPR risk comparison for LLMs](/local-llms/gdpr-llm-risk-comparison)',
         ],
       },
       sources: {
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Mit welchem lokalen Modell sollte ich bei sensiblen Daten beginnen?',
-            a: 'Qwen3 14B über Ollama ist auf einer 12-GB-Grafikkarte ein praktischer Einstieg: 9,3 GB Download, Apache 2.0. Bei 8 GB eignet sich Qwen3 8B. Über die Konformität entscheidet nicht das Modell, sondern Ihre Verarbeitung. Schritte im <a href="/de/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen-DSGVO-Leitfaden</a>.',
+            a: 'Qwen3 14B über Ollama ist auf einer 12-GB-Grafikkarte ein praktischer Einstieg: 9,3 GB Download, Apache 2.0. Bei 8 GB eignet sich Qwen3 8B. Über die Konformität entscheidet nicht das Modell, sondern Ihre Verarbeitung. Schritte im <a href="/de/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen-DSGVO-Leitfaden</a>.',
           },
           {
             q: 'Kann ich Ollama in einem DSGVO-pflichtigen Unternehmen einsetzen?',
@@ -268,10 +268,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Weiterführende Anleitungen',
         items: [
-          '[Qwen-DSGVO-Einrichtungsleitfaden](/de/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Qwen-DSGVO-Einrichtungsleitfaden](/de/local-llms/qwen-local-gdpr-setup-guide)',
           '[Ist Qwen DSGVO-konform?](/de/prompt-bites/is-qwen-gdpr-compliant)',
           '[Ist DeepSeek DSGVO-sicher?](/de/prompt-bites/is-deepseek-gdpr-safe)',
-          '[DSGVO-Risikovergleich für LLMs](/de/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[DSGVO-Risikovergleich für LLMs](/de/local-llms/gdpr-llm-risk-comparison)',
         ],
       },
       sources: {
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Par quel modèle local commencer pour des données sensibles ?',
-            a: 'Qwen3 14B via Ollama est un premier choix pratique sur une carte de 12 Go : 9,3 Go à télécharger, licence Apache 2.0. Avec 8 Go, essayez Qwen3 8B. La conformité dépend de votre traitement, pas du modèle. Les étapes sont dans le <a href="/fr/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">guide RGPD pour Qwen</a>.',
+            a: 'Qwen3 14B via Ollama est un premier choix pratique sur une carte de 12 Go : 9,3 Go à télécharger, licence Apache 2.0. Avec 8 Go, essayez Qwen3 8B. La conformité dépend de votre traitement, pas du modèle. Les étapes sont dans le <a href="/fr/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">guide RGPD pour Qwen</a>.',
           },
           {
             q: 'Puis-je utiliser Ollama dans une entreprise soumise au RGPD ?',
@@ -409,10 +409,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Guides associés',
         items: [
-          '[Guide de configuration RGPD pour Qwen](/fr/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Guide de configuration RGPD pour Qwen](/fr/local-llms/qwen-local-gdpr-setup-guide)',
           '[Qwen est-il conforme au RGPD ?](/fr/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeek est-il sûr au regard du RGPD ?](/fr/prompt-bites/is-deepseek-gdpr-safe)',
-          '[Comparatif des risques RGPD des LLM](/fr/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[Comparatif des risques RGPD des LLM](/fr/local-llms/gdpr-llm-risk-comparison)',
         ],
       },
       sources: {
@@ -523,7 +523,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '機微なデータを扱うなら、どのモデルから始めるべきですか？',
-            a: '12 GBのカードならOllamaのQwen3 14Bが現実的です。ダウンロードは9.3 GB、Apache 2.0です。8 GBならQwen3 8Bを試してください。準拠を左右するのはモデルではなく処理方法です。手順は<a href="/ja/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen GDPR設定ガイド</a>をご覧ください。',
+            a: '12 GBのカードならOllamaのQwen3 14Bが現実的です。ダウンロードは9.3 GB、Apache 2.0です。8 GBならQwen3 8Bを試してください。準拠を左右するのはモデルではなく処理方法です。手順は<a href="/ja/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen GDPR設定ガイド</a>をご覧ください。',
           },
           {
             q: 'GDPRが適用される企業でOllamaを使えますか？',
@@ -550,10 +550,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '関連ガイド',
         items: [
-          '[Qwen GDPR設定ガイド](/ja/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Qwen GDPR設定ガイド](/ja/local-llms/qwen-local-gdpr-setup-guide)',
           '[QwenはGDPRに準拠していますか？](/ja/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeekはGDPR上安全ですか？](/ja/prompt-bites/is-deepseek-gdpr-safe)',
-          '[LLMのGDPRリスク比較](/ja/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[LLMのGDPRリスク比較](/ja/local-llms/gdpr-llm-risk-comparison)',
         ],
       },
       sources: {
@@ -664,7 +664,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '处理敏感数据应从哪个本地模型开始？',
-            a: '12 GB显卡上通过Ollama运行Qwen3 14B是务实的起点：下载9.3 GB，Apache 2.0许可。8 GB可试Qwen3 8B。是否合规取决于您的处理方式，而非模型。步骤见<a href="/zh/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen GDPR配置指南</a>。',
+            a: '12 GB显卡上通过Ollama运行Qwen3 14B是务实的起点：下载9.3 GB，Apache 2.0许可。8 GB可试Qwen3 8B。是否合规取决于您的处理方式，而非模型。步骤见<a href="/zh/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen GDPR配置指南</a>。',
           },
           {
             q: '受GDPR约束的公司可以使用Ollama吗？',
@@ -691,10 +691,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '相关指南',
         items: [
-          '[Qwen GDPR配置指南](/zh/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Qwen GDPR配置指南](/zh/local-llms/qwen-local-gdpr-setup-guide)',
           '[Qwen符合GDPR吗？](/zh/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeek符合GDPR吗？](/zh/prompt-bites/is-deepseek-gdpr-safe)',
-          '[LLM的GDPR风险比较](/zh/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[LLM的GDPR风险比较](/zh/local-llms/gdpr-llm-risk-comparison)',
         ],
       },
       sources: {
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Com qual modelo local começar para dados sensíveis?',
-            a: 'O Qwen3 14B via Ollama é uma primeira opção prática em placa de 12 GB: download de 9,3 GB, licença Apache 2.0. Com 8 GB, teste o Qwen3 8B. A conformidade depende do seu tratamento, não do modelo. Veja o <a href="/pt/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">guia de configuração do Qwen para o RGPD</a>.',
+            a: 'O Qwen3 14B via Ollama é uma primeira opção prática em placa de 12 GB: download de 9,3 GB, licença Apache 2.0. Com 8 GB, teste o Qwen3 8B. A conformidade depende do seu tratamento, não do modelo. Veja o <a href="/pt/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">guia de configuração do Qwen para o RGPD</a>.',
           },
           {
             q: 'Posso usar o Ollama em uma empresa sujeita ao RGPD?',
@@ -832,10 +832,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Guias relacionados',
         items: [
-          '[Guia de configuração do Qwen para o RGPD](/pt/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Guia de configuração do Qwen para o RGPD](/pt/local-llms/qwen-local-gdpr-setup-guide)',
           '[O Qwen é compatível com o RGPD?](/pt/prompt-bites/is-qwen-gdpr-compliant)',
           '[O DeepSeek é seguro sob o RGPD?](/pt/prompt-bites/is-deepseek-gdpr-safe)',
-          '[Comparativo de riscos do RGPD para LLMs](/pt/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[Comparativo de riscos do RGPD para LLMs](/pt/local-llms/gdpr-llm-risk-comparison)',
         ],
       },
       sources: {
@@ -946,7 +946,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Con qué modelo local empiezo para datos sensibles?',
-            a: 'Qwen3 14B con Ollama es una primera opción práctica en una gráfica de 12 GB: descarga de 9,3 GB, licencia Apache 2.0. Con 8 GB, prueba Qwen3 8B. El cumplimiento depende de tu tratamiento, no del modelo. Los pasos están en la <a href="/es/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">guía de Qwen para el RGPD</a>.',
+            a: 'Qwen3 14B con Ollama es una primera opción práctica en una gráfica de 12 GB: descarga de 9,3 GB, licencia Apache 2.0. Con 8 GB, prueba Qwen3 8B. El cumplimiento depende de tu tratamiento, no del modelo. Los pasos están en la <a href="/es/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">guía de Qwen para el RGPD</a>.',
           },
           {
             q: '¿Puedo usar Ollama en una empresa sujeta al RGPD?',
@@ -973,10 +973,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Guías relacionadas',
         items: [
-          '[Guía de configuración de Qwen para el RGPD](/es/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Guía de configuración de Qwen para el RGPD](/es/local-llms/qwen-local-gdpr-setup-guide)',
           '[¿Cumple Qwen el RGPD?](/es/prompt-bites/is-qwen-gdpr-compliant)',
           '[¿Es seguro DeepSeek según el RGPD?](/es/prompt-bites/is-deepseek-gdpr-safe)',
-          '[Comparativa de riesgos RGPD de los LLM](/es/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[Comparativa de riesgos RGPD de los LLM](/es/local-llms/gdpr-llm-risk-comparison)',
         ],
       },
       sources: {
@@ -1087,7 +1087,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'بأي نموذج محلي أبدأ مع البيانات الحساسة؟',
-            a: 'يُعد Qwen3 14B عبر Ollama خيارًا أول عمليًا على بطاقة 12 GB: تنزيل 9.3 GB برخصة Apache 2.0. ومع 8 GB جرّب Qwen3 8B. الامتثال تحدده طريقة المعالجة لا النموذج. الخطوات في <a href="/ar/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">دليل إعداد Qwen للامتثال لـ GDPR</a>.',
+            a: 'يُعد Qwen3 14B عبر Ollama خيارًا أول عمليًا على بطاقة 12 GB: تنزيل 9.3 GB برخصة Apache 2.0. ومع 8 GB جرّب Qwen3 8B. الامتثال تحدده طريقة المعالجة لا النموذج. الخطوات في <a href="/ar/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">دليل إعداد Qwen للامتثال لـ GDPR</a>.',
           },
           {
             q: 'هل يمكنني استخدام Ollama في شركة خاضعة لـ GDPR؟',
@@ -1114,10 +1114,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'أدلة ذات صلة',
         items: [
-          '[دليل إعداد Qwen للامتثال لـ GDPR](/ar/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[دليل إعداد Qwen للامتثال لـ GDPR](/ar/local-llms/qwen-local-gdpr-setup-guide)',
           '[هل يمتثل Qwen لـ GDPR؟](/ar/prompt-bites/is-qwen-gdpr-compliant)',
           '[هل DeepSeek آمن في ظل GDPR؟](/ar/prompt-bites/is-deepseek-gdpr-safe)',
-          '[مقارنة مخاطر GDPR لنماذج LLM](/ar/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[مقارنة مخاطر GDPR لنماذج LLM](/ar/local-llms/gdpr-llm-risk-comparison)',
         ],
       },
       sources: {
@@ -1236,7 +1236,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '민감한 데이터에는 어떤 로컬 모델로 시작해야 합니까?',
-            a: '12 GB 카드에서는 Ollama의 Qwen3 14B가 실용적인 첫 선택입니다. 다운로드 9.3 GB, Apache 2.0입니다. 8 GB라면 Qwen3 8B를 시도하십시오. 준수 여부는 모델이 아니라 처리 방식이 결정합니다. 절차는 <a href="/ko/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen GDPR 설정 가이드</a>를 참조하십시오.',
+            a: '12 GB 카드에서는 Ollama의 Qwen3 14B가 실용적인 첫 선택입니다. 다운로드 9.3 GB, Apache 2.0입니다. 8 GB라면 Qwen3 8B를 시도하십시오. 준수 여부는 모델이 아니라 처리 방식이 결정합니다. 절차는 <a href="/ko/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen GDPR 설정 가이드</a>를 참조하십시오.',
           },
           {
             q: 'GDPR 적용 기업에서 Ollama를 사용할 수 있습니까?',
@@ -1263,10 +1263,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '관련 가이드',
         items: [
-          '[Qwen GDPR 설정 가이드](/ko/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Qwen GDPR 설정 가이드](/ko/local-llms/qwen-local-gdpr-setup-guide)',
           '[Qwen은 GDPR을 준수합니까?](/ko/prompt-bites/is-qwen-gdpr-compliant)',
           '[DeepSeek는 GDPR에 안전합니까?](/ko/prompt-bites/is-deepseek-gdpr-safe)',
-          '[LLM GDPR 위험 비교](/ko/local-llms/gdpr-llm-risk-comparison-2026)',
+          '[LLM GDPR 위험 비교](/ko/local-llms/gdpr-llm-risk-comparison)',
         ],
       },
       sources: {

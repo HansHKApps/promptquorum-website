@@ -75,7 +75,7 @@
 - [heise: Bericht zur von Tiny Corp gemeldeten Apple-Zulassung des eGPU-Treibers (Englisch)](https://heise.de/-11246984)
 - [MacRumors: macOS Tahoe ist das letzte Update für Intel-Macs (Englisch)](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
 - [Apple Newsroom: neuer Mac mini und Mac Studio (Englisch)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
-- [GPU-Kaufberatung für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — für den Weg zum separaten NVIDIA-System
+- [GPU-Kaufberatung für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm) — für den Weg zum separaten NVIDIA-System
 - eGPU Mac pour Ollama : Apple Silicon ou Intel (2026)
 - eGPU Mac pour Ollama : Apple Silicon ou Intel (2026)
 - Ollama n\'utilise aucune eGPU sur Mac : Apple Silicon calcule sur son GPU intégré, les Mac Intel sur le CPU. Ce que change TinyGPU et quoi acheter.
@@ -114,7 +114,7 @@
 - [heise : annonce par Tiny Corp de l\'approbation de son pilote eGPU par Apple (en anglais)](https://heise.de/-11246984)
 - [MacRumors : macOS Tahoe, dernière mise à jour pour les Mac Intel (en anglais)](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
 - [Apple Newsroom : nouveaux Mac mini et Mac Studio (en anglais)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
-- [Guide d\'achat GPU pour LLM local 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — pour la voie du système NVIDIA séparé
+- [Guide d\'achat GPU pour LLM local 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — pour la voie du système NVIDIA séparé
 - Mac eGPUとTinyGPU：Ollamaは？（2026年）
 - Mac eGPUとTinyGPU：Ollamaは？（2026年）
 - MacではOllamaがeGPUを使えません。Apple Siliconは内蔵GPU、Intel MacはCPUのみで動作します。TinyGPUで何が変わるのか、代わりに何を買うべきかを解説します。
@@ -153,7 +153,7 @@
 - [heise：Tiny CorpによるeGPUドライバのApple承認発表の報道（英語）](https://heise.de/-11246984)
 - [MacRumors：macOS TahoeはIntel Mac向け最後のアップデート（英語）](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
 - [Apple Newsroom：新しいMac miniとMac Studio（英語）](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
-- [2026年ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 別のNVIDIAシステムを選ぶ場合の経路
+- [2026年ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — 別のNVIDIAシステムを選ぶ場合の経路
 - Mac eGPU 跑 Ollama 可行吗？（2026）
 - Mac eGPU 跑 Ollama 可行吗？（2026）
 - Mac 上的 Ollama 无法使用 eGPU：Apple Silicon 使用内置 GPU，Intel Mac 只用 CPU。本文说明 TinyGPU 带来了什么变化，以及应该改买什么来运行更大的本地模型。
@@ -192,7 +192,7 @@
 - [heise：关于 Tiny Corp 宣布其 eGPU 驱动获 Apple 批准的报道（英文）](https://heise.de/-11246984)
 - [MacRumors：macOS Tahoe 是 Intel Mac 的最后一次更新（英文）](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
 - [Apple Newsroom：新款 Mac mini 与 Mac Studio（英文）](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
-- [2026本地LLM GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 独立NVIDIA系统路线
+- [2026本地LLM GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm) — 独立NVIDIA系统路线
 - eGPU على Mac مع Ollama: بين Apple Silicon وIntel (2026)
 - eGPU على Mac مع Ollama: ‏Apple Silicon وIntel (2026)
 - لا يستخدم Ollama أي eGPU على Mac: تعمل أجهزة Apple Silicon بوحدة الرسومات المدمجة، وأجهزة Intel بالمعالج فقط. تعرّف على ما يغيّره TinyGPU وما تشتريه.
@@ -269,7 +269,7 @@
 - [heise: Tiny Corp anuncia que Apple aprobó su controlador eGPU (en inglés)](https://heise.de/-11246984)
 - [MacRumors: macOS Tahoe es la última actualización para Mac Intel (en inglés)](https://www.macrumors.com/2025/06/09/intel-macs-no-more-updates/)
 - [Apple Newsroom: nuevos Mac mini y Mac Studio (en inglés)](https://www.apple.com/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/)
-- [Guía de compra de GPU para LLMs locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — para la vía del sistema NVIDIA aparte
+- [Guía de compra de GPU para LLMs locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm) — para la vía del sistema NVIDIA aparte
 - eGPU no Mac para Ollama: Apple Silicon ou Intel (2026)
 - eGPU no Mac para Ollama: Apple Silicon ou Intel (2026)
 - O Ollama não usa eGPU no Mac: no Apple Silicon ele roda na GPU integrada e nos Macs Intel só na CPU. O que o TinyGPU muda e o que comprar no lugar.

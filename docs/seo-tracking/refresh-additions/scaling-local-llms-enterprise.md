@@ -96,7 +96,7 @@
 - [Renting Cloud GPUs vs Buying On-Prem](/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- The procurement decision.
 - [Secure Offline Local LLM Workflow](/local-llms/secure-offline-local-llm-workflow) -- Working with sensitive data.
 - [Why Enterprises Use Local LLMs](/local-llms/why-enterprises-use-local-llms) -- Use cases and reasons.
-- [Local RAG](/local-llms/local-rag-2026) -- Retrieval-augmented generation on your own hardware.
+- [Local RAG](/local-llms/local-rag) -- Retrieval-augmented generation on your own hardware.
 - [vLLM: parallelism and scaling](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
 - [vLLM: production metrics](https://docs.vllm.ai/en/latest/usage/metrics.html)
 - [vLLM: LoRA adapters](https://docs.vllm.ai/en/latest/features/lora.html)
@@ -209,7 +209,7 @@
 - [Alquilar GPU en la nube o comprar](/es/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- La decisión de compra.
 - [Flujo offline seguro con LLM locales](/es/local-llms/secure-offline-local-llm-workflow) -- Trabajo con datos sensibles.
 - [Por qué las empresas usan LLM locales](/es/local-llms/why-enterprises-use-local-llms) -- Casos de uso y motivos.
-- [RAG local](/es/local-llms/local-rag-2026) -- Generación aumentada por recuperación en hardware propio.
+- [RAG local](/es/local-llms/local-rag) -- Generación aumentada por recuperación en hardware propio.
 - [vLLM: paralelismo y escalado](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
 - [vLLM: métricas de producción](https://docs.vllm.ai/en/latest/usage/metrics.html)
 - [vLLM: adaptadores LoRA](https://docs.vllm.ai/en/latest/features/lora.html)
@@ -321,7 +321,7 @@
 - [استئجار GPU سحابي أم الشراء](/ar/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- قرار الاقتناء.
 - [سير عمل آمن دون اتصال](/ar/local-llms/secure-offline-local-llm-workflow) -- التعامل مع البيانات الحساسة.
 - [لماذا تستخدم المؤسسات نماذج LLM المحلية](/ar/local-llms/why-enterprises-use-local-llms) -- حالات الاستخدام والدوافع.
-- [RAG محلي](/ar/local-llms/local-rag-2026) -- التوليد المعزّز بالاسترجاع على عتادك.
+- [RAG محلي](/ar/local-llms/local-rag) -- التوليد المعزّز بالاسترجاع على عتادك.
 - [vLLM: التوازي والتوسّع](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
 - [vLLM: مقاييس الإنتاج](https://docs.vllm.ai/en/latest/usage/metrics.html)
 - [vLLM: محوّلات LoRA](https://docs.vllm.ai/en/latest/features/lora.html)
@@ -438,7 +438,7 @@
 - [Alugar GPUs na nuvem ou comprar](/pt/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- A decisão de aquisição.
 - [Fluxo offline seguro com LLMs locais](/pt/local-llms/secure-offline-local-llm-workflow) -- Trabalho com dados sensíveis.
 - [Por que empresas usam LLMs locais](/pt/local-llms/why-enterprises-use-local-llms) -- Casos de uso e motivos.
-- [RAG local](/pt/local-llms/local-rag-2026) -- Geração aumentada por recuperação no seu hardware.
+- [RAG local](/pt/local-llms/local-rag) -- Geração aumentada por recuperação no seu hardware.
 - [vLLM: paralelismo e escalonamento](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
 - [vLLM: métricas de produção](https://docs.vllm.ai/en/latest/usage/metrics.html)
 - [vLLM: adaptadores LoRA](https://docs.vllm.ai/en/latest/features/lora.html)
@@ -555,7 +555,7 @@
 - [Cloud-GPUs mieten oder On-Premises kaufen](/de/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- Die Beschaffungsentscheidung.
 - [Sicherer Offline-Workflow mit lokalen LLMs](/de/local-llms/secure-offline-local-llm-workflow) -- Arbeiten mit sensiblen Daten.
 - [Warum Unternehmen lokale LLMs einsetzen](/de/local-llms/why-enterprises-use-local-llms) -- Anwendungsfälle und Gründe.
-- [Lokales RAG](/de/local-llms/local-rag-2026) -- Retrieval-Augmented Generation auf eigener Hardware.
+- [Lokales RAG](/de/local-llms/local-rag) -- Retrieval-Augmented Generation auf eigener Hardware.
 - [vLLM: Parallelisierung und Skalierung](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
 - [vLLM: Produktionsmetriken](https://docs.vllm.ai/en/latest/usage/metrics.html)
 - [vLLM: LoRA-Adapter](https://docs.vllm.ai/en/latest/features/lora.html)
@@ -674,7 +674,7 @@
 - [Louer des GPU cloud ou acheter](/fr/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- La décision d’achat.
 - [Flux hors ligne sécurisé avec des LLM locaux](/fr/local-llms/secure-offline-local-llm-workflow) -- Travailler avec des données sensibles.
 - [Pourquoi les entreprises utilisent des LLM locaux](/fr/local-llms/why-enterprises-use-local-llms) -- Cas d’usage et motivations.
-- [RAG local](/fr/local-llms/local-rag-2026) -- Génération augmentée par recherche sur votre matériel.
+- [RAG local](/fr/local-llms/local-rag) -- Génération augmentée par recherche sur votre matériel.
 - [vLLM : parallélisme et mise à l’échelle](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
 - [vLLM : métriques de production](https://docs.vllm.ai/en/latest/usage/metrics.html)
 - [vLLM : adaptateurs LoRA](https://docs.vllm.ai/en/latest/features/lora.html)
@@ -775,7 +775,7 @@
 - [クラウドGPUレンタルとオンプレ購入](/ja/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- 調達の判断。
 - [安全なオフラインのローカルLLM運用](/ja/local-llms/secure-offline-local-llm-workflow) -- 機密データの扱い。
 - [企業がローカルLLMを使う理由](/ja/local-llms/why-enterprises-use-local-llms) -- 用途と背景。
-- [ローカルRAG](/ja/local-llms/local-rag-2026) -- 自社ハードウェアでの検索拡張生成。
+- [ローカルRAG](/ja/local-llms/local-rag) -- 自社ハードウェアでの検索拡張生成。
 - [vLLM：並列化とスケーリング](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
 - [vLLM：本番メトリクス](https://docs.vllm.ai/en/latest/usage/metrics.html)
 - [vLLM：LoRAアダプター](https://docs.vllm.ai/en/latest/features/lora.html)
@@ -867,7 +867,7 @@
 - [租用云GPU还是自购](/zh/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- 采购决策。
 - [本地LLM安全离线工作流](/zh/local-llms/secure-offline-local-llm-workflow) -- 处理敏感数据。
 - [企业为何使用本地LLM](/zh/local-llms/why-enterprises-use-local-llms) -- 用例与原因。
-- [本地RAG](/zh/local-llms/local-rag-2026) -- 在自有硬件上的检索增强生成。
+- [本地RAG](/zh/local-llms/local-rag) -- 在自有硬件上的检索增强生成。
 - [vLLM：并行与扩展](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
 - [vLLM：生产指标](https://docs.vllm.ai/en/latest/usage/metrics.html)
 - [vLLM：LoRA适配器](https://docs.vllm.ai/en/latest/features/lora.html)
@@ -971,7 +971,7 @@
 - [클라우드 GPU 임대 대 온프레미스 구매](/ko/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- 도입 결정.
 - [안전한 오프라인 로컬 LLM 워크플로](/ko/local-llms/secure-offline-local-llm-workflow) -- 민감한 데이터 처리.
 - [기업이 로컬 LLM을 쓰는 이유](/ko/local-llms/why-enterprises-use-local-llms) -- 활용 사례와 배경.
-- [로컬 RAG](/ko/local-llms/local-rag-2026) -- 자체 하드웨어의 검색 증강 생성.
+- [로컬 RAG](/ko/local-llms/local-rag) -- 자체 하드웨어의 검색 증강 생성.
 - [vLLM: 병렬화와 확장](https://docs.vllm.ai/en/latest/serving/parallelism_scaling.html)
 - [vLLM: 프로덕션 메트릭](https://docs.vllm.ai/en/latest/usage/metrics.html)
 - [vLLM: LoRA 어댑터](https://docs.vllm.ai/en/latest/features/lora.html)

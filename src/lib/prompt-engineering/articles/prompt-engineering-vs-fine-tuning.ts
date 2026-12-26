@@ -1995,7 +1995,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[单一Prompt方法框架](/zh/prompt-engineering/the-single-step-prompt-method)',
           'Prompt工程vs零样本学习',
           'RAG与微调：何时使用',
-          '[本地LLM成本指南](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[本地LLM成本指南](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[通过Prompt链接改进推理](/zh/prompt-engineering/prompt-chaining)',
         ],
       },

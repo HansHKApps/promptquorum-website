@@ -188,7 +188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-alternatives',
         title: 'PocketPal AI Alternatives',
         content:
-          '**PocketPal AI (free, MIT) is an open-source phone app; switch to Locally AI for MLX, Private LLM for Siri and Shortcuts, or Google AI Edge Gallery for Google\'s on-device app.** PocketPal AI runs on iOS 15.1 or later and Android, and sells an optional one-time PocketPal Plus purchase in store builds. More in [Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone-2026).',
+          '**PocketPal AI (free, MIT) is an open-source phone app; switch to Locally AI for MLX, Private LLM for Siri and Shortcuts, or Google AI Edge Gallery for Google\'s on-device app.** PocketPal AI runs on iOS 15.1 or later and Android, and sells an optional one-time PocketPal Plus purchase in store builds. More in [Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone).',
         items: [
           '**Locally AI** (1.67.0, 4 Nov 2026): Free, by the LM Studio team; needs iOS 18.1 or later and uses Apple MLX. [Review](/power-local-llm/locally-ai-review)',
           '**Private LLM** (1.9.18, 28 Oct 2026): $4.99 one-time on the US App Store (price as of 13 Dec 2026), iOS 17.0 or later; the developer states it works with Siri and Shortcuts. [Review](/power-local-llm/private-llm-review)',
@@ -286,7 +286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which alternatives work on a phone?',
-            a: 'PocketPal AI, Locally AI, Private LLM and Google AI Edge Gallery. See [Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone-2026) and [Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android-2026).',
+            a: 'PocketPal AI, Locally AI, Private LLM and Google AI Edge Gallery. See [Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone) and [Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android).',
           },
           {
             q: 'Can I switch without losing my models?',
@@ -311,8 +311,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Best Local LLM Apps for Mac](/power-local-llm/best-local-llm-apps-mac) — eight Mac apps compared.',
-          '[Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone-2026) — phone apps in depth.',
-          '[Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android-2026) — Android equivalents.',
+          '[Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone) — phone apps in depth.',
+          '[Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android) — Android equivalents.',
           '[Best Local LLM Frontends](/local-llms/best-local-llm-frontends) — browser and desktop chat interfaces for Ollama.',
           '[LM Studio vs Jan vs GPT4All](/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — desktop app comparison.',
           '[Local LLM Software Directory](/directory) — every local LLM app, filterable by platform and license.',
@@ -501,7 +501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-alternatives',
         title: 'Alternativen zu PocketPal AI',
         content:
-          '**PocketPal AI (kostenlos, MIT) ist eine Open-Source-App fürs Smartphone; wechseln Sie zu Locally AI für MLX, Private LLM für Siri und Kurzbefehle oder Google AI Edge Gallery für Googles On-Device-App.** PocketPal AI läuft ab iOS 15.1 und auf Android und bietet in den Store-Versionen einen optionalen einmaligen Kauf von PocketPal Plus. Mehr unter [Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026).',
+          '**PocketPal AI (kostenlos, MIT) ist eine Open-Source-App fürs Smartphone; wechseln Sie zu Locally AI für MLX, Private LLM für Siri und Kurzbefehle oder Google AI Edge Gallery für Googles On-Device-App.** PocketPal AI läuft ab iOS 15.1 und auf Android und bietet in den Store-Versionen einen optionalen einmaligen Kauf von PocketPal Plus. Mehr unter [Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone).',
         items: [
           '**Locally AI** (1.67.0, 4 Nov. 2026): Kostenlos, vom LM-Studio-Team; braucht iOS 18.1 oder neuer und nutzt Apple MLX. [Review](/de/power-local-llm/locally-ai-review)',
           '**Private LLM** (1.9.18, 28 Okt. 2026): 5,99 € einmalig im deutschen App Store (Preis vom 13 Dez. 2026), iOS 17.0 oder neuer; laut Entwickler funktioniert es mit Siri und Kurzbefehlen. [Review](/de/power-local-llm/private-llm-review)',
@@ -599,7 +599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Alternativen laufen auf dem Smartphone?',
-            a: 'PocketPal AI, Locally AI, Private LLM und Google AI Edge Gallery. Siehe [Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026) und [Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android-2026).',
+            a: 'PocketPal AI, Locally AI, Private LLM und Google AI Edge Gallery. Siehe [Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone) und [Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android).',
           },
           {
             q: 'Kann ich wechseln, ohne meine Modelle zu verlieren?',
@@ -624,8 +624,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Beste lokale LLM-Apps für den Mac](/de/power-local-llm/best-local-llm-apps-mac) — acht Mac-Apps im Vergleich.',
-          '[Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026) — Smartphone-Apps im Detail.',
-          '[Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android-2026) — die Android-Gegenstücke.',
+          '[Beste lokale LLM-Apps für das iPhone](/de/power-local-llm/best-local-llm-apps-iphone) — Smartphone-Apps im Detail.',
+          '[Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android) — die Android-Gegenstücke.',
           '[Beste lokale LLM-Frontends](/de/local-llms/best-local-llm-frontends) — Chat-Oberflächen im Browser und Desktop für Ollama.',
           '[LM Studio vs. Jan vs. GPT4All](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Vergleich der Desktop-Apps.',
           '[Verzeichnis lokaler LLM-Software](/de/directory) — jede lokale LLM-App, filterbar nach Plattform und Lizenz.',
@@ -813,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-alternatives',
         title: 'PocketPal AIの代替',
         content:
-          '**PocketPal AI（無料、MIT）はオープンソースのスマートフォンアプリです。MLXならLocally AI、SiriとShortcutsならPrivate LLM、Google製のオンデバイスアプリならGoogle AI Edge Galleryに切り替えましょう。** PocketPal AIはiOS 15.1以降とAndroidで動作し、ストア版ではPocketPal Plusの買い切りが任意で用意されています。詳しくは[iPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)をご覧ください。',
+          '**PocketPal AI（無料、MIT）はオープンソースのスマートフォンアプリです。MLXならLocally AI、SiriとShortcutsならPrivate LLM、Google製のオンデバイスアプリならGoogle AI Edge Galleryに切り替えましょう。** PocketPal AIはiOS 15.1以降とAndroidで動作し、ストア版ではPocketPal Plusの買い切りが任意で用意されています。詳しくは[iPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)をご覧ください。',
         items: [
           '**Locally AI**（1.67.0、2026年11月4日）：無料、LM Studioチーム製。iOS 18.1以降が必要で、Apple MLXを使います。 [レビュー](/ja/power-local-llm/locally-ai-review)',
           '**Private LLM**（1.9.18、2026年10月28日）：日本のApp Storeで¥800の買い切り（2026年12月13日時点の価格）、iOS 17.0以降。開発元はSiriとShortcutsに対応するとしています。 [レビュー](/ja/power-local-llm/private-llm-review)',
@@ -911,7 +911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'スマートフォンで使える代替は？',
-            a: 'PocketPal AI、Locally AI、Private LLM、Google AI Edge Galleryです。[iPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)と[Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026)をご覧ください。',
+            a: 'PocketPal AI、Locally AI、Private LLM、Google AI Edge Galleryです。[iPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)と[Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android)をご覧ください。',
           },
           {
             q: 'モデルを失わずに乗り換えられますか？',
@@ -936,8 +936,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[Mac向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-mac) — Mac向け8本の比較。',
-          '[iPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — スマホアプリの詳細。',
-          '[Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026) — Android版の同種ガイド。',
+          '[iPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone) — スマホアプリの詳細。',
+          '[Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android) — Android版の同種ガイド。',
           '[ローカルLLMのおすすめフロントエンド](/ja/local-llms/best-local-llm-frontends) — Ollama向けのブラウザ・デスクトップのチャットUI。',
           '[LM Studio・Jan・GPT4All比較](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — デスクトップアプリの比較。',
           '[ローカルLLMソフトウェア ディレクトリ](/ja/directory) — プラットフォームとライセンスで絞り込めるローカルLLMアプリ一覧。',
@@ -1126,7 +1126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-alternatives',
         title: 'Alternatives à PocketPal AI',
         content:
-          '**PocketPal AI (gratuit, MIT) est une app mobile open source ; passez à Locally AI pour MLX, à Private LLM pour Siri et Raccourcis, ou à Google AI Edge Gallery pour l’app embarquée de Google.** PocketPal AI fonctionne à partir d’iOS 15.1 et sur Android, et propose dans les versions des stores un achat unique facultatif de PocketPal Plus. Plus de détails dans [Meilleures apps LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026).',
+          '**PocketPal AI (gratuit, MIT) est une app mobile open source ; passez à Locally AI pour MLX, à Private LLM pour Siri et Raccourcis, ou à Google AI Edge Gallery pour l’app embarquée de Google.** PocketPal AI fonctionne à partir d’iOS 15.1 et sur Android, et propose dans les versions des stores un achat unique facultatif de PocketPal Plus. Plus de détails dans [Meilleures apps LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone).',
         items: [
           '**Locally AI** (1.67.0, 4 nov. 2026) : Gratuit, par l’équipe LM Studio ; exige iOS 18.1 ou plus récent et utilise Apple MLX. [Test](/fr/power-local-llm/locally-ai-review)',
           '**Private LLM** (1.9.18, 28 oct. 2026) : 5,99 € une fois sur l’App Store français (prix au 13 déc. 2026), iOS 17.0 ou plus récent ; selon le développeur, il fonctionne avec Siri et Raccourcis. [Test](/fr/power-local-llm/private-llm-review)',
@@ -1224,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelles alternatives fonctionnent sur mobile ?',
-            a: 'PocketPal AI, Locally AI, Private LLM et Google AI Edge Gallery. Voir [Meilleures apps LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) et [Meilleures apps LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android-2026).',
+            a: 'PocketPal AI, Locally AI, Private LLM et Google AI Edge Gallery. Voir [Meilleures apps LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) et [Meilleures apps LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android).',
           },
           {
             q: 'Puis-je changer sans perdre mes modèles ?',
@@ -1249,8 +1249,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           '[Meilleures apps LLM locales pour Mac](/fr/power-local-llm/best-local-llm-apps-mac) — huit apps Mac comparées.',
-          '[Meilleures apps LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — apps mobiles en détail.',
-          '[Meilleures apps LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android-2026) — équivalents Android.',
+          '[Meilleures apps LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) — apps mobiles en détail.',
+          '[Meilleures apps LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android) — équivalents Android.',
           '[Meilleures interfaces LLM locales](/fr/local-llms/best-local-llm-frontends) — interfaces de chat navigateur et bureau pour Ollama.',
           '[LM Studio, Jan et GPT4All](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparaison des apps de bureau.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — toutes les apps LLM locales, filtrables par plateforme et licence.',
@@ -1438,7 +1438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-alternatives',
         title: 'PocketPal AI的替代品',
         content:
-          '**PocketPal AI（免费，MIT）是开源手机应用；想用MLX就换Locally AI，想要Siri和快捷指令就换Private LLM，想用Google的端侧应用就换Google AI Edge Gallery。** PocketPal AI支持iOS 15.1及以上和Android，商店版提供可选的一次性PocketPal Plus购买。更多内容见[iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)。',
+          '**PocketPal AI（免费，MIT）是开源手机应用；想用MLX就换Locally AI，想要Siri和快捷指令就换Private LLM，想用Google的端侧应用就换Google AI Edge Gallery。** PocketPal AI支持iOS 15.1及以上和Android，商店版提供可选的一次性PocketPal Plus购买。更多内容见[iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone)。',
         items: [
           '**Locally AI**（1.67.0，2026年11月4日）：免费，由LM Studio团队开发；需要iOS 18.1或更高版本，使用Apple MLX。 [评测](/zh/power-local-llm/locally-ai-review)',
           '**Private LLM**（1.9.18，2026年10月28日）：美国App Store上$4.99一次性买断（2026年12月13日价格），需要iOS 17.0或更高版本；开发者称其支持Siri和快捷指令。 [评测](/zh/power-local-llm/private-llm-review)',
@@ -1536,7 +1536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '哪些替代品能在手机上使用？',
-            a: 'PocketPal AI、Locally AI、Private LLM和Google AI Edge Gallery。参阅[iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)和[Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android-2026)。',
+            a: 'PocketPal AI、Locally AI、Private LLM和Google AI Edge Gallery。参阅[iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone)和[Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android)。',
           },
           {
             q: '换用后我的模型会丢失吗？',
@@ -1561,8 +1561,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Mac最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-mac)——八款Mac应用对比。',
-          '[iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)——手机应用详解。',
-          '[Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android-2026)——Android版对应指南。',
+          '[iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone)——手机应用详解。',
+          '[Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android)——Android版对应指南。',
           '[最佳本地LLM前端](/zh/local-llms/best-local-llm-frontends)——适用于Ollama的浏览器和桌面聊天界面。',
           '[LM Studio、Jan与GPT4All对比](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all)——桌面应用对比。',
           '[本地LLM软件目录](/zh/directory)——所有本地LLM应用，可按平台和许可证筛选。',
@@ -1750,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-alternatives',
         title: 'Alternativas a PocketPal AI',
         content:
-          '**PocketPal AI (gratuita, MIT) es una app de móvil de código abierto; cambia a Locally AI para MLX, a Private LLM para Siri y Atajos, o a Google AI Edge Gallery para la app on-device de Google.** PocketPal AI funciona desde iOS 15.1 y en Android, y ofrece en las versiones de las tiendas una compra única opcional de PocketPal Plus. Más en [Mejores apps de LLM local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone-2026).',
+          '**PocketPal AI (gratuita, MIT) es una app de móvil de código abierto; cambia a Locally AI para MLX, a Private LLM para Siri y Atajos, o a Google AI Edge Gallery para la app on-device de Google.** PocketPal AI funciona desde iOS 15.1 y en Android, y ofrece en las versiones de las tiendas una compra única opcional de PocketPal Plus. Más en [Mejores apps de LLM local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone).',
         items: [
           '**Locally AI** (1.67.0, 4 nov 2026): Gratuita, del equipo de LM Studio; requiere iOS 18.1 o posterior y usa Apple MLX. [Reseña](/es/power-local-llm/locally-ai-review)',
           '**Private LLM** (1.9.18, 28 oct 2026): 5,99 € pago único en la App Store de España (precio a 13 dic 2026), iOS 17.0 o posterior; según el desarrollador, funciona con Siri y Atajos. [Reseña](/es/power-local-llm/private-llm-review)',
@@ -1848,7 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué alternativas funcionan en el móvil?',
-            a: 'PocketPal AI, Locally AI, Private LLM y Google AI Edge Gallery. Consulta [Mejores apps de LLM local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone-2026) y [Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android-2026).',
+            a: 'PocketPal AI, Locally AI, Private LLM y Google AI Edge Gallery. Consulta [Mejores apps de LLM local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone) y [Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android).',
           },
           {
             q: '¿Puedo cambiar sin perder mis modelos?',
@@ -1873,8 +1873,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Mejores apps de LLM local para Mac](/es/power-local-llm/best-local-llm-apps-mac) — ocho apps de Mac comparadas.',
-          '[Mejores apps de LLM local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone-2026) — apps de móvil en detalle.',
-          '[Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android-2026) — equivalentes en Android.',
+          '[Mejores apps de LLM local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone) — apps de móvil en detalle.',
+          '[Mejores apps de LLM local para Android](/es/power-local-llm/best-local-llm-apps-android) — equivalentes en Android.',
           '[Mejores interfaces para LLM local](/es/local-llms/best-local-llm-frontends) — interfaces de chat de navegador y escritorio para Ollama.',
           '[LM Studio, Jan y GPT4All](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparación de apps de escritorio.',
           '[Directorio de software de LLM local](/es/directory) — todas las apps de LLM local, filtrables por plataforma y licencia.',
@@ -2062,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-alternatives',
         title: 'PocketPal AI 대안',
         content:
-          '**PocketPal AI(무료, MIT)는 오픈소스 스마트폰 앱입니다. MLX는 Locally AI, Siri와 단축어는 Private LLM, Google의 온디바이스 앱은 Google AI Edge Gallery로 바꾸십시오.** PocketPal AI는 iOS 15.1 이상과 Android에서 동작하며 스토어 버전에서 PocketPal Plus 1회 결제를 선택할 수 있습니다. 자세한 내용은 [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026)을 참고하십시오.',
+          '**PocketPal AI(무료, MIT)는 오픈소스 스마트폰 앱입니다. MLX는 Locally AI, Siri와 단축어는 Private LLM, Google의 온디바이스 앱은 Google AI Edge Gallery로 바꾸십시오.** PocketPal AI는 iOS 15.1 이상과 Android에서 동작하며 스토어 버전에서 PocketPal Plus 1회 결제를 선택할 수 있습니다. 자세한 내용은 [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone)을 참고하십시오.',
         items: [
           '**Locally AI**(1.67.0, 2026년 11월 4일): 무료, LM Studio 팀 제작. iOS 18.1 이상이 필요하며 Apple MLX를 사용합니다. [리뷰](/ko/power-local-llm/locally-ai-review)',
           '**Private LLM**(1.9.18, 2026년 10월 28일): 한국 App Store에서 ￦7,700 1회 결제(2026년 12월 13일 기준 가격), iOS 17.0 이상. 개발사는 Siri와 단축어에서 동작한다고 밝힙니다. [리뷰](/ko/power-local-llm/private-llm-review)',
@@ -2160,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '스마트폰에서 쓸 수 있는 대안은 무엇입니까?',
-            a: 'PocketPal AI, Locally AI, Private LLM, Google AI Edge Gallery입니다. [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026)과 [Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026)을 참고하십시오.',
+            a: 'PocketPal AI, Locally AI, Private LLM, Google AI Edge Gallery입니다. [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone)과 [Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android)을 참고하십시오.',
           },
           {
             q: '모델을 잃지 않고 바꿀 수 있습니까?',
@@ -2185,8 +2185,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 글',
         items: [
           '[Mac용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-mac) — Mac 앱 8종 비교.',
-          '[iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — 스마트폰 앱 상세.',
-          '[Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026) — Android 버전 가이드.',
+          '[iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — 스마트폰 앱 상세.',
+          '[Android용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android) — Android 버전 가이드.',
           '[최고의 로컬 LLM 프론트엔드](/ko/local-llms/best-local-llm-frontends) — Ollama용 브라우저·데스크톱 채팅 인터페이스.',
           '[LM Studio·Jan·GPT4All 비교](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — 데스크톱 앱 비교.',
           '[로컬 LLM 소프트웨어 디렉토리](/ko/directory) — 플랫폼과 라이선스로 필터링할 수 있는 모든 로컬 LLM 앱.',
@@ -2373,7 +2373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-alternatives',
         title: 'Alternativas ao PocketPal AI',
         content:
-          '**O PocketPal AI (grátis, MIT) é um app de celular de código aberto; mude para o Locally AI para MLX, o Private LLM para Siri e Atalhos, ou o Google AI Edge Gallery para o app on-device do Google.** O PocketPal AI roda no iOS 15.1 ou posterior e no Android, e oferece nas versões das lojas uma compra única opcional do PocketPal Plus. Mais em [Melhores apps de LLM local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone-2026).',
+          '**O PocketPal AI (grátis, MIT) é um app de celular de código aberto; mude para o Locally AI para MLX, o Private LLM para Siri e Atalhos, ou o Google AI Edge Gallery para o app on-device do Google.** O PocketPal AI roda no iOS 15.1 ou posterior e no Android, e oferece nas versões das lojas uma compra única opcional do PocketPal Plus. Mais em [Melhores apps de LLM local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone).',
         items: [
           '**Locally AI** (1.67.0, 4 nov. 2026): Grátis, da equipe do LM Studio; exige iOS 18.1 ou posterior e usa Apple MLX. [Análise](/pt/power-local-llm/locally-ai-review)',
           '**Private LLM** (1.9.18, 28 out. 2026): R$ 29,90 pagamento único na App Store do Brasil (preço em 13 dez. 2026), iOS 17.0 ou posterior; segundo o desenvolvedor, funciona com Siri e Atalhos. [Análise](/pt/power-local-llm/private-llm-review)',
@@ -2471,7 +2471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais alternativas funcionam no celular?',
-            a: 'PocketPal AI, Locally AI, Private LLM e Google AI Edge Gallery. Veja [Melhores apps de LLM local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone-2026) e [Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android-2026).',
+            a: 'PocketPal AI, Locally AI, Private LLM e Google AI Edge Gallery. Veja [Melhores apps de LLM local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone) e [Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android).',
           },
           {
             q: 'Posso trocar sem perder meus modelos?',
@@ -2496,8 +2496,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Melhores apps de LLM local para Mac](/pt/power-local-llm/best-local-llm-apps-mac) — oito apps de Mac comparados.',
-          '[Melhores apps de LLM local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — apps de celular em detalhe.',
-          '[Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android-2026) — equivalentes no Android.',
+          '[Melhores apps de LLM local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone) — apps de celular em detalhe.',
+          '[Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android) — equivalentes no Android.',
           '[Melhores interfaces para LLM local](/pt/local-llms/best-local-llm-frontends) — interfaces de chat no navegador e no desktop para o Ollama.',
           '[LM Studio, Jan e GPT4All](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparação de apps de desktop.',
           '[Diretório de software de LLM local](/pt/directory) — todos os apps de LLM local, filtráveis por plataforma e licença.',
@@ -2685,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-alternatives',
         title: 'بدائل PocketPal AI',
         content:
-          '**PocketPal AI (مجاني، MIT) هو تطبيق هاتف مفتوح المصدر؛ انتقل إلى Locally AI من أجل MLX، أو Private LLM من أجل Siri والاختصارات، أو Google AI Edge Gallery لتطبيق Google على الجهاز.** يعمل PocketPal AI على iOS 15.1 أو أحدث وعلى Android، ويقدّم في نسخ المتاجر شراءً اختيارياً لمرة واحدة لـ PocketPal Plus. المزيد في [أفضل تطبيقات LLM المحلية لجهاز iPhone](/ar/power-local-llm/best-local-llm-apps-iphone-2026).',
+          '**PocketPal AI (مجاني، MIT) هو تطبيق هاتف مفتوح المصدر؛ انتقل إلى Locally AI من أجل MLX، أو Private LLM من أجل Siri والاختصارات، أو Google AI Edge Gallery لتطبيق Google على الجهاز.** يعمل PocketPal AI على iOS 15.1 أو أحدث وعلى Android، ويقدّم في نسخ المتاجر شراءً اختيارياً لمرة واحدة لـ PocketPal Plus. المزيد في [أفضل تطبيقات LLM المحلية لجهاز iPhone](/ar/power-local-llm/best-local-llm-apps-iphone).',
         items: [
           '**Locally AI** (1.67.0، 4 نوفمبر 2026): مجاني، من فريق LM Studio؛ يتطلب iOS 18.1 أو أحدث ويستخدم Apple MLX. [مراجعة](/ar/power-local-llm/locally-ai-review)',
           '**Private LLM** (1.9.18، 28 أكتوبر 2026): $4.99 دفعة واحدة في متجر App Store الأمريكي (السعر في 13 ديسمبر 2026)، iOS 17.0 أو أحدث؛ ويذكر المطوّر أنه يعمل مع Siri والاختصارات. [مراجعة](/ar/power-local-llm/private-llm-review)',
@@ -2783,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'أي البدائل يعمل على الهاتف؟',
-            a: 'PocketPal AI وLocally AI وPrivate LLM وGoogle AI Edge Gallery. راجع [أفضل تطبيقات LLM المحلية لجهاز iPhone](/ar/power-local-llm/best-local-llm-apps-iphone-2026) و[أفضل تطبيقات LLM المحلية لنظام Android](/ar/power-local-llm/best-local-llm-apps-android-2026).',
+            a: 'PocketPal AI وLocally AI وPrivate LLM وGoogle AI Edge Gallery. راجع [أفضل تطبيقات LLM المحلية لجهاز iPhone](/ar/power-local-llm/best-local-llm-apps-iphone) و[أفضل تطبيقات LLM المحلية لنظام Android](/ar/power-local-llm/best-local-llm-apps-android).',
           },
           {
             q: 'هل أستطيع التبديل دون فقدان نماذجي؟',
@@ -2808,8 +2808,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[أفضل تطبيقات LLM المحلية لنظام Mac](/ar/power-local-llm/best-local-llm-apps-mac) — مقارنة ثمانية تطبيقات لـ Mac.',
-          '[أفضل تطبيقات LLM المحلية لجهاز iPhone](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — تطبيقات الهاتف بالتفصيل.',
-          '[أفضل تطبيقات LLM المحلية لنظام Android](/ar/power-local-llm/best-local-llm-apps-android-2026) — المقابل على Android.',
+          '[أفضل تطبيقات LLM المحلية لجهاز iPhone](/ar/power-local-llm/best-local-llm-apps-iphone) — تطبيقات الهاتف بالتفصيل.',
+          '[أفضل تطبيقات LLM المحلية لنظام Android](/ar/power-local-llm/best-local-llm-apps-android) — المقابل على Android.',
           '[أفضل واجهات LLM المحلية](/ar/local-llms/best-local-llm-frontends) — واجهات الدردشة في المتصفح وسطح المكتب لـ Ollama.',
           '[LM Studio وJan وGPT4All](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — مقارنة تطبيقات سطح المكتب.',
           '[دليل برامج LLM المحلية](/ar/directory) — كل تطبيقات LLM المحلية، قابلة للتصفية حسب المنصة والترخيص.',

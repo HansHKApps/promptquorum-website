@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Artigos relacionados',
         items: [
           '[Melhores LLMs locais para programação 2026](/pt/local-llms/best-local-llms-for-coding)',
-          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026)',
+          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms)',
           '[Como instalar Ollama](/pt/local-llms/how-to-install-ollama)',
         ],
       },

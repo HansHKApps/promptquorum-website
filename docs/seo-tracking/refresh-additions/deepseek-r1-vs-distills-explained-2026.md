@@ -89,7 +89,7 @@
 - [Bestes DeepSeek-Distill für Ihre GPU](/de/prompt-bites/best-deepseek-distill-for-your-gpu) — passen Sie Ihre Karte zu einem Distill plus dem Ollama-Befehl
 - [DeepSeek-R1-Distill VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — jedes Distill nach Quant mit VRAM und Mindest-GPU
 - [DeepSeek-V3 Lokale Hardware-Anforderungen](/de/prompt-bites/deepseek-v3-local-hardware-requirements) — warum auch das 671B-V3-Chat-Modell zu Hause tabu ist
-- [Löst lokales DeepSeek das China-Datenproblem?](/de/local-llms/deepseek-local-china-data-privacy-2026) — der Datenschutz-Blickwinkel beim Self-Hosting offener Gewichte
+- [Löst lokales DeepSeek das China-Datenproblem?](/de/local-llms/deepseek-local-china-data-privacy) — der Datenschutz-Blickwinkel beim Self-Hosting offener Gewichte
 - Veröffentlicht am 19.06.2026. Nächste Überprüfung fällig am 19.06.2027.
 - Aktualisiert am 18.12.2026: DeepSeeks veröffentlichte Werte für das volle R1 und die Distillate, die Veröffentlichung DeepSeek-V4.1-Flash, den Ollama-Tag für Llama-8B, vier Fragen und eine Quellenliste ergänzt.
 - Le vrai DeepSeek-R1 671B ne tourne pas chez vous, un distill oui. Ce que la distillation conserve, ce qu’elle perd et si cet écart compte pour vous.
@@ -138,7 +138,7 @@
 - [Meilleur distill DeepSeek pour votre GPU](/fr/prompt-bites/best-deepseek-distill-for-your-gpu) — associez votre carte à un distill plus la commande Ollama
 - [Aide-mémoire VRAM des distills DeepSeek-R1](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — chaque distill par quant avec VRAM et GPU minimal
 - [Configuration matérielle locale de DeepSeek-V3](/fr/prompt-bites/deepseek-v3-local-hardware-requirements) — pourquoi le modèle de chat V3 671B est aussi inaccessible chez soi
-- [DeepSeek local résout-il le problème des données chinoises ?](/fr/local-llms/deepseek-local-china-data-privacy-2026) — l\'angle confidentialité de l\'auto-hébergement de poids ouverts
+- [DeepSeek local résout-il le problème des données chinoises ?](/fr/local-llms/deepseek-local-china-data-privacy) — l\'angle confidentialité de l\'auto-hébergement de poids ouverts
 - Publié le 19/06/2026. Prochaine révision prévue le 19/06/2027.
 - Mis à jour le 18/12/2026 : ajout des scores publiés par DeepSeek pour le R1 complet et les distills, de la version DeepSeek-V4.1-Flash, du tag Ollama du Llama-8B, de quatre questions et d\'une liste de sources.
 - 本物の671BのDeepSeek-R1を自宅で動かすことはできません。動かせるのは、Qwen2.5またはLlama 3.1/3.3をベースに構築された蒸留版です。本記事では、蒸留が保持するもの（思考の連鎖、自己検証、再考）、失うもの（生の能力と知識の広さ）、そしてそのギャップがあなたの用途で問題になるかどうかを正確に解説します。DeepSeekの現行世代はDeepSeek-V4です。R1とその蒸留モデルは前世代ですが、蒸留モデルは引き続きローカルで利用できます。
@@ -190,7 +190,7 @@
 - [あなたのGPUに最適なDeepSeek蒸留版](/ja/prompt-bites/best-deepseek-distill-for-your-gpu) — お使いのカードを蒸留版に合わせ、Ollamaコマンドも紹介
 - [DeepSeek-R1蒸留版VRAMチートシート](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — 各蒸留版を量子化別にVRAMと最小GPUで一覧
 - [DeepSeek-V3 ローカルハードウェア要件](/ja/prompt-bites/deepseek-v3-local-hardware-requirements) — 671BのV3チャットモデルも自宅では使えない理由
-- [ローカルのDeepSeekは中国データ問題を解決するか？](/ja/local-llms/deepseek-local-china-data-privacy-2026) — オープンウェイトをセルフホストするプライバシーの観点
+- [ローカルのDeepSeekは中国データ問題を解決するか？](/ja/local-llms/deepseek-local-china-data-privacy) — オープンウェイトをセルフホストするプライバシーの観点
 - 2026-06-19公開。次回レビュー予定は2027-06-19。
 - 2026-12-18更新：DeepSeekが公開した完全版R1と蒸留版のスコア、DeepSeek-V4.1-Flashの公開、Llama-8BのOllamaタグ、4つの質問、出典一覧を追加しました。
 - 你无法在家运行真正的 671B DeepSeek-R1，能运行的是蒸馏版。本文准确说明蒸馏保留了什么、失去了什么，对比公开基准分数，并判断这一差距对你的使用场景是否重要。
@@ -236,7 +236,7 @@
 - [适合你 GPU 的最佳 DeepSeek 蒸馏版](/zh/prompt-bites/best-deepseek-distill-for-your-gpu)——把你的显卡匹配到一个蒸馏版并附 Ollama 命令
 - [DeepSeek-R1 蒸馏版显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)——每个蒸馏版按量化列出显存与最低 GPU
 - [DeepSeek-V3 本地硬件要求](/zh/prompt-bites/deepseek-v3-local-hardware-requirements)——为什么 671B 的 V3 对话模型在家同样无法运行
-- [本地 DeepSeek 能解决中国数据问题吗？](/zh/local-llms/deepseek-local-china-data-privacy-2026)——自托管开源权重的隐私视角
+- [本地 DeepSeek 能解决中国数据问题吗？](/zh/local-llms/deepseek-local-china-data-privacy)——自托管开源权重的隐私视角
 - 2026-06-19 发布。下次复查时间 2027-06-19。
 - 2026-12-18 更新：新增 DeepSeek 公布的完整 R1 与蒸馏版分数、DeepSeek-V4.1-Flash 发布信息、Llama-8B 的 Ollama 标签、四个问题以及来源列表。
 - El DeepSeek-R1 671B real no corre en casa, pero un distill sí. Qué conserva la destilación, qué pierde y si esa brecha importa para tu caso de uso.
@@ -285,7 +285,7 @@
 - [Mejor distill de DeepSeek para tu GPU](/es/prompt-bites/best-deepseek-distill-for-your-gpu): empareja tu tarjeta con un distill más el comando de Ollama
 - [Chuleta de VRAM de los distills de DeepSeek-R1](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet): cada distill por cuantización con VRAM y GPU mínima
 - [Requisitos de hardware local de DeepSeek-V3](/es/prompt-bites/deepseek-v3-local-hardware-requirements): por qué el modelo de chat V3 671B también está fuera de alcance en casa
-- [¿Resuelve el DeepSeek local el problema de los datos de China?](/es/local-llms/deepseek-local-china-data-privacy-2026): el ángulo de privacidad de autoalojar pesos abiertos
+- [¿Resuelve el DeepSeek local el problema de los datos de China?](/es/local-llms/deepseek-local-china-data-privacy): el ángulo de privacidad de autoalojar pesos abiertos
 - Publicado el 19-06-2026. Próxima revisión prevista para el 19-06-2027.
 - Actualizado el 18-12-2026: se añadieron las puntuaciones publicadas por DeepSeek del R1 completo y los distills, el lanzamiento de DeepSeek-V4.1-Flash, la etiqueta de Ollama del Llama-8B, cuatro preguntas y una lista de fuentes.
 - DeepSeek-R1 vs distills 2026: o que você realmente perde
@@ -335,7 +335,7 @@
 - [Melhor distill do DeepSeek para a sua GPU](/pt/prompt-bites/best-deepseek-distill-for-your-gpu) — combine a sua placa de vídeo com um distill mais o comando do Ollama
 - [Tabela rápida de VRAM dos distills do DeepSeek-R1](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — cada distill por quantização com VRAM e GPU mínima
 - [Requisitos de hardware local do DeepSeek-V3](/pt/prompt-bites/deepseek-v3-local-hardware-requirements) — por que o modelo de chat V3 671B também é inviável em casa
-- [O DeepSeek local resolve o problema dos dados da China?](/pt/local-llms/deepseek-local-china-data-privacy-2026) — o ângulo de privacidade de hospedar pesos abertos por conta própria
+- [O DeepSeek local resolve o problema dos dados da China?](/pt/local-llms/deepseek-local-china-data-privacy) — o ângulo de privacidade de hospedar pesos abertos por conta própria
 - Publicado em 19/06/2026. Próxima revisão prevista para 19/06/2027.
 - Atualizado em 18/12/2026: adicionadas as notas publicadas pela DeepSeek para o R1 completo e os distills, o lançamento do DeepSeek-V4.1-Flash, a tag do Ollama do Llama-8B, quatro perguntas e uma lista de fontes.
 - **ينسخ التقطير سلوك التفكير لدى DeepSeek-R1 (سلسلة التفكير والتحقق الذاتي والتأمل) إلى نماذج أساسية أصغر من Qwen أو Llama، لكنه لا ينسخ القدرة الخام ولا اتساع النموذج الكامل بحجم 671B.** الفجوة صغيرة غالبًا في الرياضيات والمنطق محليًا، وحقيقية في المهام الأصعب والتي تتطلب معرفة واسعة.
@@ -385,7 +385,7 @@
 - [أفضل نسخة DeepSeek مقطّرة لـ GPU لديك](/ar/prompt-bites/best-deepseek-distill-for-your-gpu) — طابق بطاقتك مع نسخة مقطّرة مع أمر Ollama
 - [ورقة VRAM المرجعية للنسخ المقطّرة من DeepSeek-R1](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — كل نسخة مقطّرة حسب التكميم مع VRAM وأدنى GPU
 - [متطلبات العتاد المحلي لـ DeepSeek-V3](/ar/prompt-bites/deepseek-v3-local-hardware-requirements) — لماذا نموذج المحادثة V3 671B أيضًا غير متاح في المنزل
-- [هل يحل DeepSeek المحلي مشكلة بيانات الصين؟](/ar/local-llms/deepseek-local-china-data-privacy-2026) — زاوية الخصوصية في الاستضافة الذاتية للأوزان المفتوحة
+- [هل يحل DeepSeek المحلي مشكلة بيانات الصين؟](/ar/local-llms/deepseek-local-china-data-privacy) — زاوية الخصوصية في الاستضافة الذاتية للأوزان المفتوحة
 - نُشر في 2026-06-19. المراجعة التالية مستحقة في 2027-06-19.
 - حُدّثت في 2026-12-18: أُضيفت نتائج DeepSeek المنشورة لـ R1 الكامل والنسخ المقطّرة، وإصدار DeepSeek-V4.1-Flash، ووسم Ollama لنسخة Llama-8B، وأربعة أسئلة وقائمة مصادر.
 - **증류는 DeepSeek-R1의 추론 행동(사고의 연쇄, 자기 검증, 반성)을 더 작은 Qwen 또는 Llama 베이스 모델에 복사하지만, 671B 모델의 원시 역량과 폭까지는 복사하지 못합니다.** 로컬 수학·논리에서는 격차가 대개 작고, 최고 난도나 폭넓은 지식 작업에서는 분명합니다.

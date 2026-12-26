@@ -13,7 +13,7 @@
 - Have any of these tools changed owners?
 - Yes. OpenAI announced in March 2026 that it is acquiring Promptfoo, and Promptfoo says it remains MIT-licensed open source. Dynatrace completed its acquisition of Arize AI, the company behind Phoenix, in 2026 and says Phoenix remains an open-source project.
 - Use Braintrust for final evaluation (larger datasets, human + LLM scoring, baseline comparison)
-- **This guide focuses on testing and evaluation tools only.** For the full prompt engineering tools landscape, see [Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools-2026). For team collaboration features, see [Best Prompt Optimization Tools for Teams](/prompt-engi
+- **This guide focuses on testing and evaluation tools only.** For the full prompt engineering tools landscape, see [Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools). For team collaboration features, see [Best Prompt Optimization Tools for Teams](/prompt-engi
 - Shipping without prompt tests means learning about regressions from users instead of from CI. Even a handful of test cases per prompt is better than none.
 - **Promptfoo is open-source, CLI-first, and built for CI/CD pipelines.** It runs in seconds, catches regressions on every commit, and fails the build if scores drop. Write a YAML config with prompts and test cases, run promptfoo eval, and get a score. Promptfoo supports string similarity, regex, LLM-
 - Promptfoo is a short path to CI/CD prompt testing: one YAML file and one CLI command, which you can add to an existing GitHub Actions pipeline.
@@ -57,7 +57,7 @@
 - Haben einige dieser Tools den Eigentümer gewechselt?
 - Ja. OpenAI hat im März 2026 die Übernahme von Promptfoo angekündigt; laut Promptfoo bleibt es Open Source unter MIT-Lizenz. Dynatrace hat 2026 die Übernahme von Arize AI, dem Unternehmen hinter Phoenix, abgeschlossen und erklärt, dass Phoenix ein Open-Source-Projekt bleibt.
 - Nutzen Sie Braintrust für die finale Evaluierung (größere Datensätze, Bewertung durch Menschen und LLMs, Baseline-Vergleich)
-- **Diese Anleitung konzentriert sich auf Test- und Evaluierungstools.** Eine umfassende Übersicht finden Sie unter [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools-2026). Für Team-Kollaborationsfunktionen siehe [Beste Prompt-Optimierungs-Tools für Teams](/de/
+- **Diese Anleitung konzentriert sich auf Test- und Evaluierungstools.** Eine umfassende Übersicht finden Sie unter [Beste Prompt-Engineering-Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools). Für Team-Kollaborationsfunktionen siehe [Beste Prompt-Optimierungs-Tools für Teams](/de/
 - Wer ohne Prompt-Tests ausliefert, erfährt von Regressionen durch Nutzer statt durch die CI. Schon wenige Testfälle pro Prompt sind besser als keine.
 - **Promptfoo ist Open-Source, CLI-first und für CI/CD-Pipelines optimiert.** Es läuft in Sekunden, fängt Regressionen bei jedem Commit und lässt den Build fehlschlagen, wenn Scores fallen. Schreiben Sie eine YAML-Konfiguration mit Prompts und Test-Cases, führen Sie promptfoo eval aus und erhalten ein
 - Promptfoo ist ein kurzer Weg zum Prompt-Testing in CI/CD: eine YAML-Datei und ein CLI-Befehl, die sich in eine bestehende GitHub-Actions-Pipeline einbauen lassen.
@@ -108,7 +108,7 @@
 - ¿Alguna de estas herramientas ha cambiado de dueño?
 - Sí. OpenAI anunció en marzo de 2026 que va a adquirir Promptfoo, y Promptfoo indica que sigue siendo open source con licencia MIT. Dynatrace completó en 2026 la compra de Arize AI, la empresa detrás de Phoenix, y afirma que Phoenix sigue siendo un proyecto open source.
 - Usa Braintrust para la evaluación final (datasets grandes, puntuación humana y de LLM, comparación con la línea base)
-- **Esta guía se centra exclusivamente en herramientas de testing y evaluación.** Para el panorama completo de herramientas de prompt engineering, consulta [Mejores herramientas de prompt engineering 2026](/es/prompt-engineering/best-prompt-engineering-tools-2026). Para características de colaboración
+- **Esta guía se centra exclusivamente en herramientas de testing y evaluación.** Para el panorama completo de herramientas de prompt engineering, consulta [Mejores herramientas de prompt engineering 2026](/es/prompt-engineering/best-prompt-engineering-tools). Para características de colaboración
 - Desplegar sin tests de prompts significa enterarte de las regresiones por los usuarios y no por el CI. Unos pocos casos de test por prompt ya son mejor que ninguno.
 - **Promptfoo es open-source, CLI-first y construido para pipelines CI/CD.** Se ejecuta en segundos, detecta regresiones en cada commit y falla el build si los scores caen. Escribe una configuración YAML con prompts y casos de test, ejecuta promptfoo eval y obtén un score. Promptfoo soporta similitud 
 - Promptfoo es un camino corto hacia el testing de prompts en CI/CD: un archivo YAML y un comando CLI que puedes añadir a un pipeline de GitHub Actions existente.
@@ -152,7 +152,7 @@
 - هل تغيّرت ملكية أي من هذه الأدوات؟
 - نعم. أعلنت OpenAI في مارس 2026 أنها ستستحوذ على Promptfoo، ويقول Promptfoo إنه يبقى مفتوح المصدر برخصة MIT. وأتمت Dynatrace في 2026 استحواذها على Arize AI المطوّرة لـ Phoenix، وتقول إن Phoenix يبقى مشروعًا مفتوح المصدر.
 - استخدم Braintrust للتقييم النهائي (مجموعات بيانات أكبر، وتقييم بشري وآلي، ومقارنة بخط الأساس)
-- **يركز هذا الدليل حصرًا على أدوات الاختبار والتقييم.** للحصول على الصورة الكاملة لأدوات هندسة البرامج النصية، راجع [أفضل أدوات هندسة البرامج النصية 2026](/ar/prompt-engineering/best-prompt-engineering-tools-2026). لميزات التعاون الجماعي، راجع [أفضل أدوات تحسين البرامج النصية للفرق](/ar/prompt-engine
+- **يركز هذا الدليل حصرًا على أدوات الاختبار والتقييم.** للحصول على الصورة الكاملة لأدوات هندسة البرامج النصية، راجع [أفضل أدوات هندسة البرامج النصية 2026](/ar/prompt-engineering/best-prompt-engineering-tools). لميزات التعاون الجماعي، راجع [أفضل أدوات تحسين البرامج النصية للفرق](/ar/prompt-engine
 - النشر دون اختبار البرامج النصية يعني أن تعرف بالتراجعات من المستخدمين لا من CI. وحتى عدد قليل من حالات الاختبار لكل برنامج نصي أفضل من لا شيء.
 - **Promptfoo مفتوح المصدر، يعتمد على واجهة الأوامر، ومبني لخطوط CI/CD.** يعمل في ثوانٍ، ويكتشف التراجعات في كل عملية إيداع، ويُفشل البناء إذا انخفضت النتائج. اكتب إعداد YAML ببرامجك النصية وحالات الاختبار، نفّذ promptfoo eval واحصل على نتيجة. يدعم Promptfoo تشابه السلاسل، regex، LLM-as-judge والمقيّم
 - Promptfoo طريق قصير لاختبار البرامج النصية في CI/CD: ملف YAML واحد وأمر CLI واحد يمكنك إضافتهما إلى خط GitHub Actions موجود.
@@ -196,7 +196,7 @@
 - Alguma dessas ferramentas mudou de dono?
 - Sim. A OpenAI anunciou em março de 2026 que está adquirindo o Promptfoo, que informa continuar open source sob a licença MIT. A Dynatrace concluiu em 2026 a aquisição da Arize AI, empresa por trás do Phoenix, e afirma que o Phoenix continua sendo um projeto open source.
 - Use o Braintrust para a avaliação final (datasets maiores, pontuação humana e por LLM, comparação com baseline)
-- **Este guia foca exclusivamente em ferramentas de teste e avaliação.** Para o panorama completo de ferramentas de prompt engineering, consulte [Melhores ferramentas de prompt engineering 2026](/pt/prompt-engineering/best-prompt-engineering-tools-2026). Para recursos de colaboração em equipe, consult
+- **Este guia foca exclusivamente em ferramentas de teste e avaliação.** Para o panorama completo de ferramentas de prompt engineering, consulte [Melhores ferramentas de prompt engineering 2026](/pt/prompt-engineering/best-prompt-engineering-tools). Para recursos de colaboração em equipe, consult
 - Publicar sem testes de prompt significa descobrir regressões pelos usuários, e não pelo CI. Alguns poucos casos de teste por prompt já são melhores do que nenhum.
 - **O Promptfoo é open-source, CLI-first e construído para pipelines CI/CD.** Roda em segundos, detecta regressões a cada commit e faz o build falhar se os scores caírem. Escreva uma configuração YAML com prompts e casos de teste, execute promptfoo eval e obtenha um score. O Promptfoo suporta similari
 - O Promptfoo é um caminho curto para testar prompts no CI/CD: um arquivo YAML e um comando CLI que você pode adicionar a um pipeline existente do GitHub Actions.
@@ -241,7 +241,7 @@
 - Certains de ces outils ont-ils changé de propriétaire ?
 - Oui. OpenAI a annoncé en mars 2026 l’acquisition de Promptfoo, qui indique rester open source sous licence MIT. Dynatrace a finalisé en 2026 le rachat d’Arize AI, l’entreprise derrière Phoenix, et précise que Phoenix reste un projet open source.
 - Utilisez Braintrust pour l’évaluation finale (grands jeux de données, notation humaine et LLM, comparaison à une référence)
-- **Ce guide se concentre sur les outils de test et d\'évaluation uniquement.** Pour la vue d\'ensemble complète des outils d\'engineering de prompts, consultez [Meilleurs outils d\'engineering de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools-2026). Pour les fonctionnalités de col
+- **Ce guide se concentre sur les outils de test et d\'évaluation uniquement.** Pour la vue d\'ensemble complète des outils d\'engineering de prompts, consultez [Meilleurs outils d\'engineering de prompts 2026](/fr/prompt-engineering/best-prompt-engineering-tools). Pour les fonctionnalités de col
 - **Promptfoo est open-source, CLI-first et optimisé pour les pipelines CI/CD.** Il s\'exécute en secondes, détecte les régressions à chaque commit et échoue la build si les scores baissent. Écrivez une configuration YAML avec des prompts et cas de test, exécutez promptfoo eval et obtenez un score. Pr
 - **Utilisez Braintrust si vous avez besoin d’une relecture humaine et d’un suivi de référence avant la production.** C’est une plateforme hébergée qui permet de lancer des expériences sur des jeux de données, de noter les réponses par code, juge LLM ou relecteur humain, de comparer les exécutions côt
 - Prix : offre Starter gratuite (1 Go de données traitées et 10 000 scores par mois) ; Pro 249 $/mois
@@ -282,7 +282,7 @@
 - YAMLファイルでテストを定義し、コマンドラインから複数のモデルに対して実行したい場合はPromptfooです。Pythonで開発していて、Pytest形式のテストと用意済みのRAG指標がほしい場合はDeepEvalです。どちらもオープンソースで、CI/CDで実行できます。
 - はい。OpenAIは2026年3月にPromptfooの買収を発表し、PromptfooはMITライセンスのオープンソースを維持するとしています。Dynatraceは2026年にPhoenixの開発元Arize AIの買収を完了し、Phoenixはオープンソースプロジェクトであり続けるとしています。
 - 最終評価にはBraintrustを使用（大きなデータセット、人とLLMによる採点、ベースライン比較）
-- **本ガイドはテストおよび評価ツールのみに焦点を当てています。** プロンプトエンジニアリングツール全体の概要については、[2026年ベストプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools-2026)を参照してください。チーム協業機能については、[2026年チーム向けプロンプト最適化ツール](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)を参照してください。\n\n**プロンプトの変更は本番環境に影響することがあります。*
+- **本ガイドはテストおよび評価ツールのみに焦点を当てています。** プロンプトエンジニアリングツール全体の概要については、[2026年ベストプロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools)を参照してください。チーム協業機能については、[2026年チーム向けプロンプト最適化ツール](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)を参照してください。\n\n**プロンプトの変更は本番環境に影響することがあります。*
 - **Promptfoo はオープンソース、CLI ファースト、CI/CD パイプライン向けに構築されています。** 秒単位で実行され、コミットごとにリグレッションをキャッチし、スコア低下時にビルドを失敗させます。プロンプトとテストケースを含む YAML 設定を記述し、promptfoo eval を実行してスコアを取得します。Promptfoo は文字列類似性、正規表現、LLM-as-Judge、カスタムグレーダーに対応しています。OpenAIは[2026年3月にPromptfooの買収を発表](https://openai.com/index/openai-to-acquire-prompt
 - **本番前に人のレビューとベースライン追跡が必要な場合は、Braintrustを使用してください。** ホスト型のプラットフォームで、データセットに対する実験を実行し、コード・LLMジャッジ・人のレビューで出力を採点し、実行結果を並べて比較して、ベースラインからの回帰を追跡できます。評価はCI/CDでも実行できます。所要時間はデータセットの規模、モデルの応答時間、手作業のレビュー量で変わります。
 - 価格：無料のStarterプラン（月あたり処理データ1 GB、スコア10,000件）、Proは月額249ドル
@@ -319,7 +319,7 @@
 - 如果想在YAML文件中定义测试，并通过命令行针对多个模型运行，请用Promptfoo。如果团队使用Python，希望以Pytest方式编写测试并使用现成的RAG指标，请用DeepEval。两者都开源，也都能在CI/CD中运行。
 - 有。OpenAI于2026年3月宣布收购Promptfoo，Promptfoo表示仍以MIT许可证开源。Dynatrace在2026年完成了对Phoenix开发商Arize AI的收购，并表示Phoenix仍是开源项目。
 - 使用Braintrust做最终评估（更大的数据集、人工与LLM评分、基线对比）
-- **本指南仅关注测试和评估工具。** 有关完整的提示词工程工具景观，请参见[2026年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools-2026)。有关团队协作功能，请参见[2026年团队最佳提示词优化工具](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)。\n\n**修改提示词可能影响生产环境。** 换一种措辞就可能降低准确性、漏掉边界情况或改变语气。测试能在问题到达用户之前发现回归。两种流程互相配合：CI/CD中的快速测试（用例少、
+- **本指南仅关注测试和评估工具。** 有关完整的提示词工程工具景观，请参见[2026年最佳提示词工程工具](/zh/prompt-engineering/best-prompt-engineering-tools)。有关团队协作功能，请参见[2026年团队最佳提示词优化工具](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)。\n\n**修改提示词可能影响生产环境。** 换一种措辞就可能降低准确性、漏掉边界情况或改变语气。测试能在问题到达用户之前发现回归。两种流程互相配合：CI/CD中的快速测试（用例少、
 - **Promptfoo是开源的、CLI优先的，为CI/CD管道构建。** 它在秒内运行，在每次提交时捕获回归，如果分数下降则使构建失败。使用提示和测试用例编写YAML配置，运行promptfoo eval，获得分数。Promptfoo支持字符串相似度、正则表达式、LLM-as-Judge和自定义评估器。OpenAI于[2026年3月宣布](https://openai.com/index/openai-to-acquire-promptfoo/)收购Promptfoo；该项目表示仍以MIT许可证开源。
 - **如果发布到生产前需要人工审核和基线跟踪，请使用Braintrust。** 它是一个托管平台，可在数据集上运行实验，用代码、LLM评审或人工审核给输出评分，并排比较多次运行，并跟踪相对基线的回归。评估也可以在CI/CD中运行。耗时取决于数据集规模、模型延迟和人工审核量。
 - 定价：免费Starter版（每月1 GB处理数据和10,000次评分）；Pro版249美元/月
@@ -356,7 +356,7 @@
 - YAML 파일에 테스트를 정의하고 명령줄에서 여러 모델을 대상으로 실행하려면 Promptfoo를 사용하십시오. 팀이 Python을 쓰고 Pytest 방식의 테스트와 준비된 RAG 지표를 원하면 DeepEval을 사용하십시오. 둘 다 오픈 소스이며 CI/CD에서 실행됩니다.
 - 있습니다. OpenAI는 2026년 3월 Promptfoo 인수를 발표했고, Promptfoo는 MIT 라이선스 오픈 소스로 유지된다고 밝혔습니다. Dynatrace는 2026년 Phoenix 개발사 Arize AI 인수를 완료했으며 Phoenix는 오픈 소스 프로젝트로 유지된다고 밝혔습니다.
 - 최종 평가에는 Braintrust를 사용하십시오(더 큰 데이터셋, 사람과 LLM 채점, 기준선 비교)
-- **이 가이드는 테스트 및 평가 도구에만 초점을 맞춥니다.** 프롬프트 엔지니어링 도구의 전체 개요는 [최고의 프롬프트 엔지니어링 도구 2026](/ko/prompt-engineering/best-prompt-engineering-tools-2026)을 참조하십시오. 팀 협업 기능은 [팀을 위한 최고의 프롬프트 최적화 도구](/ko/prompt-engineering/best-prompt-optimization-tools-for-teams)를 참조하십시오.\n\n**프롬프트 변경은 프로덕션에 문제를 일으킬 수 있습니다.** 표현을 한
+- **이 가이드는 테스트 및 평가 도구에만 초점을 맞춥니다.** 프롬프트 엔지니어링 도구의 전체 개요는 [최고의 프롬프트 엔지니어링 도구 2026](/ko/prompt-engineering/best-prompt-engineering-tools)을 참조하십시오. 팀 협업 기능은 [팀을 위한 최고의 프롬프트 최적화 도구](/ko/prompt-engineering/best-prompt-optimization-tools-for-teams)를 참조하십시오.\n\n**프롬프트 변경은 프로덕션에 문제를 일으킬 수 있습니다.** 표현을 한
 - 프롬프트 테스트 없이 배포하면 CI가 아니라 사용자를 통해 회귀를 알게 됩니다. 프롬프트당 테스트 케이스가 몇 개만 있어도 없는 것보다 낫습니다.
 - **Promptfoo는 오픈 소스, CLI 기반으로 CI/CD 파이프라인용으로 만들어졌습니다.** 초 단위로 실행되고, 모든 커밋에서 회귀를 감지하며, 점수가 떨어지면 빌드를 실패시킵니다. 프롬프트와 테스트 케이스가 포함된 YAML 구성을 작성하고, promptfoo eval을 실행하면 점수를 얻을 수 있습니다. Promptfoo는 문자열 유사도, regex, LLM-as-judge 및 사용자 정의 평가기를 지원합니다. OpenAI는 [2026년 3월 Promptfoo 인수를 발표](https://openai.com/index/op
 - Promptfoo는 CI/CD 프롬프트 테스트를 시작하는 빠른 방법입니다. YAML 파일 하나와 CLI 명령 하나를 기존 GitHub Actions 파이프라인에 추가하면 됩니다.

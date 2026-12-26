@@ -39,7 +39,7 @@ eq(campaignForPath('/local-llms/best-local-llm-apps-compared'), 'comparison', 'p
 eq(campaignForPath('/'), 'home', 'path home')
 eq(campaignForPath('/local-llms/what-is-quantization'), 'article', 'path article')
 
-eq(contentForPath('/de/local-llms/best-gpu-for-llm-inference-under-500-2026'), 'local-llms-best-gpu-for-llm-inference-under-500-2026_de', 'content de')
+eq(contentForPath('/de/local-llms/best-gpu-for-llm-inference-under-500'), 'local-llms-best-gpu-for-llm-inference-under-500-2026_de', 'content de')
 eq(contentForPath('/'), 'home_en', 'content home')
 eq(placementForGoSource('banner'), 'banner', 'go banner')
 eq(placementForGoSource('picture'), 'askhans-picture', 'go picture')

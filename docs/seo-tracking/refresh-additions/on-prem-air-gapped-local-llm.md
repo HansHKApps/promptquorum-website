@@ -188,7 +188,7 @@
 - Nein. Cloud-Backups erfordern Internetverbindung (das hebt das Air-Gapping auf). Verwenden Sie physische Backups (verschlüsselte Festplatten) in separater sicherer Einrichtung.
 - Größtenteils, aber Insider-Bedrohungen bleiben. Ein Air Gap beseitigt den direkten Netzwerkweg für Remote-Angriffe, aber physischer oder Insider-Zugang kann es kompromittieren.
 - Was tun, wenn wir die DSGVO einhalten müssen, aber keinen vollständigen Air Gap brauchen?
-- Für Workloads ohne Air-Gap-Pflicht bieten [in der EU gehostete Cloud-GPU-Angebote →](/de/local-llms/eu-cloud-gpu-gdpr-2026) (Hetzner, Scaleway, OVHcloud) EU-Datenresidenz ohne den Aufwand der Isolation. Die DSGVO-Konformität insgesamt hängt weiterhin von Rechtsgrundlage, Verträgen und Schutzmaßnahme
+- Für Workloads ohne Air-Gap-Pflicht bieten [in der EU gehostete Cloud-GPU-Angebote →](/de/local-llms/eu-cloud-gpu-gdpr) (Hetzner, Scaleway, OVHcloud) EU-Datenresidenz ohne den Aufwand der Isolation. Die DSGVO-Konformität insgesamt hängt weiterhin von Rechtsgrundlage, Verträgen und Schutzmaßnahme
 - Wie funktionieren Air-Gapped-KI-Systeme bei sensiblen Behördendaten?
 - Modell, Inferenzserver und Dokumente liegen in einem Netz ohne Verbindung nach außen. Neue Modelle und Patches werden auf einem separaten verbundenen Rechner vorbereitet, gescannt, mit Prüfsummen versehen und über eine genehmigte, protokollierte Übertragung eingebracht. Eingaben und Antworten bleibe
 - Ist AirLLM dasselbe wie ein Air-Gapped-LLM?
@@ -224,7 +224,7 @@
 - **Vol physique :** les modèles et les données peuvent être très sensibles. Exigez une salle verrouillée, la surveillance et la détection d\'intrusion.
 - Généralement, mais les menaces d\'initiés persistent. L\'air gap supprime le chemin réseau direct des attaques à distance, mais accès physique ou accès d\'initié peuvent le compromettre.
 - Que faire si nous devons respecter le RGPD sans avoir besoin d\'un air gap complet ?
-- Pour les charges qui n\'exigent pas d\'air gap, des [offres de GPU cloud hébergées dans l\'UE →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) (Hetzner, Scaleway, OVHcloud) assurent la résidence des données dans l\'UE sans la complexité de l\'isolement. La conformité globale au RGPD dépend toujours de la b
+- Pour les charges qui n\'exigent pas d\'air gap, des [offres de GPU cloud hébergées dans l\'UE →](/fr/local-llms/eu-cloud-gpu-gdpr) (Hetzner, Scaleway, OVHcloud) assurent la résidence des données dans l\'UE sans la complexité de l\'isolement. La conformité globale au RGPD dépend toujours de la b
 - Le RGPD s\'applique-t-il encore à un déploiement air-gapped ?
 - Oui. Le RGPD s\'applique aux données personnelles où qu\'elles soient traitées. L\'air gap peut soutenir les mesures de sécurité de l\'art. 32 et tient les données d\'inférence à l\'écart de prestataires externes, mais la conformité dépend aussi de la base légale, du registre, des mesures organisati
 - L\'air gap convient-il aux PME et ETI ?
@@ -311,7 +311,7 @@
 - **物理盗窃:** 模型和数据可能高度敏感。需要上锁的房间、监控和入侵检测。
 - 大多数情况下是的，但内部威胁仍然存在。气隙切断了远程攻击的直接网络路径，但物理访问或内部访问可能会破坏它。
 - 如果需要遵守 GDPR 但不需要完全气隙，该怎么办？
-- 对不需要气隙的工作负载，[位于欧盟的云 GPU 方案 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026)（Hetzner、Scaleway、OVHcloud）可提供欧盟数据驻留，而没有隔离带来的复杂性。整体 GDPR 合规仍取决于合法性基础、合同和保障措施。本内容不构成法律建议。
+- 对不需要气隙的工作负载，[位于欧盟的云 GPU 方案 →](/zh/local-llms/eu-cloud-gpu-gdpr)（Hetzner、Scaleway、OVHcloud）可提供欧盟数据驻留，而没有隔离带来的复杂性。整体 GDPR 合规仍取决于合法性基础、合同和保障措施。本内容不构成法律建议。
 - 适用。无论在何处处理个人数据，GDPR 或中国《个人信息保护法》等适用法规依然有效。气隙可以支持安全保护措施，并使推理数据远离外部服务商，但合规还取决于处理依据、记录、组织措施以及必要时的影响评估。本内容不构成法律建议。
 - 当数据高度敏感时可以考虑，例如财务记录、客户数据或商业秘密。是否划算取决于规模，以及有没有人员承担手动更新和审计。很多企业只需在本地服务器上阻断出站流量即可。
 - 模型、推理服务器和文档都位于与外部没有任何连接的网络中。新模型和补丁在单独的联网机器上准备，经扫描和哈希校验后，通过经批准并记录的流程传入。提示词和回答留在内部，内部人员风险由访问控制和审计日志应对。涉密系统还需要主管部门的正式认证。

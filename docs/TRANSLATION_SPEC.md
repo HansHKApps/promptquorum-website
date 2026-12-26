@@ -848,7 +848,7 @@ Every non-EN page MUST contain ONE section with market-specific context, placed 
 
 **All clusters use the path-prefix pattern for links AND hreflang:**
 ```
-CORRECT: /de/power-local-llm/best-local-llm-apps-iphone-2026
+CORRECT: /de/power-local-llm/best-local-llm-apps-iphone
 CORRECT: /de/prompt-engineering/risen-framework
 CORRECT: /de/local-llms/how-to-install-ollama
 CORRECT: /de/blog/slug

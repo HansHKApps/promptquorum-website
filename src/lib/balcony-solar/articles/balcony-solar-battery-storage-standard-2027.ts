@@ -86,7 +86,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Hardware: Entry Prices and Manufacturer Claims',
         content: [
           '**A low-priced add-on battery was on promotion.** Lidl sold a TRONIC 2.24 kWh LiFePO4 add-on battery in Germany from May 21 to 27, 2026 for €399, or €299 with the Lidl Plus app. It has no built-in inverter, so it extends an existing balcony system; the promotion has likely ended, so check current prices.',
-          '**Typical prices (ADAC, 2 December 2026):** storage alone with about 1 to 3 kWh costs about €300 to €1,000. DC retrofit units without an inverter (0.96 to 2.24 kWh) run about €300 to €750, compact all-in-one units (1.024 to 2.7 kWh) about €350 to €1,000 and AC retrofit units (1.6 to 2.4 kWh) about €450 to €750; AC storage usually also needs a smart meter or reader for about €70 to €100. In the ADAC\'s HTW Berlin calculation for an 880 W system, payback is about 4 years without and 5 years with storage for a one-person household, and about 3 versus 4 years for a three-person household. For a ranked buyer\'s guide see [Best Balcony Solar Batteries](/balcony-solar/best-balcony-solar-batteries-2026).',
+          '**Typical prices (ADAC, 2 December 2026):** storage alone with about 1 to 3 kWh costs about €300 to €1,000. DC retrofit units without an inverter (0.96 to 2.24 kWh) run about €300 to €750, compact all-in-one units (1.024 to 2.7 kWh) about €350 to €1,000 and AC retrofit units (1.6 to 2.4 kWh) about €450 to €750; AC storage usually also needs a smart meter or reader for about €70 to €100. In the ADAC\'s HTW Berlin calculation for an 880 W system, payback is about 4 years without and 5 years with storage for a one-person household, and about 3 versus 4 years for a three-person household. For a ranked buyer\'s guide see [Best Balcony Solar Batteries](/balcony-solar/best-balcony-solar-batteries).',
           '**New products come with manufacturer claims, not independent tests.** In a June 22, 2026 blog post about Intersolar Europe 2026, WattCycle described a balcony storage system with up to 10,240 Wh, in versions with 2.5 kW or 5 kW bidirectional power (manufacturer claims). The post states no EU price or availability date. The post describes it as AC-coupled; do not assume it counts as a plug-in solar device in Germany, where the limit is 800 VA.',
           'Because DIN VDE V 0126-95 excludes storage, check that a combined system\'s AC output stays within the 800 VA limit that defines a plug-in device in Germany, and ask the seller which registration route the product is designed for.',
         ],
@@ -103,7 +103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trend-vs-decision',
         title: 'Trend vs. Individual Decision: What This Article Is Not Saying',
         content: [
-          '**Batteries are spreading, but this does not mean one is required or that it pays off for every household.** The individual decision still comes down to the test in [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar): is the grid power it lets you avoid buying worth more than the added cost? Where net metering ends, as in the Netherlands from January 1, 2027, the gap between import and export prices widens; see [Netherlands Net Metering Ends in 2027](/balcony-solar/net-metering-rollback-balcony-solar-2027).',
+          '**Batteries are spreading, but this does not mean one is required or that it pays off for every household.** The individual decision still comes down to the test in [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar): is the grid power it lets you avoid buying worth more than the added cost? Where net metering ends, as in the Netherlands from January 1, 2027, the gap between import and export prices widens; see [Netherlands Net Metering Ends in 2027](/balcony-solar/net-metering-rollback-balcony-solar).',
           'We found no EU-wide subsidy for balcony batteries. Programs, where they exist, are set by countries, states or municipalities, so check the official page of your local authority before you buy. In Germany, [Balkonkraftwerk: Germany\'s Balcony Solar Rules](/balcony-solar/balkonkraftwerk-germany-rules) covers the registration rules for systems without storage.',
         ],
       },
@@ -184,8 +184,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) — the economics-first decision test this page builds on',
           '[Balkonkraftwerk: Germany\'s Balcony Solar Rules](/balcony-solar/balkonkraftwerk-germany-rules) — registration and standards for systems without storage',
-          '[Best Balcony Solar Batteries](/balcony-solar/best-balcony-solar-batteries-2026) — hardware buyer\'s guide',
-          '[Netherlands Net Metering Ends in 2027](/balcony-solar/net-metering-rollback-balcony-solar-2027) — how a wider import/export price gap changes the storage case',
+          '[Best Balcony Solar Batteries](/balcony-solar/best-balcony-solar-batteries) — hardware buyer\'s guide',
+          '[Netherlands Net Metering Ends in 2027](/balcony-solar/net-metering-rollback-balcony-solar) — how a wider import/export price gap changes the storage case',
           '[Balcony Solar for Landlords and Housing Associations](/balcony-solar/balcony-solar-housing-associations-b2b) — landlord positions on batteries',
           '[Local Smart Home Energy Management](/smart-home/local-smart-home-energy-management) — load-shifting automation for stored energy',
         ],
@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'العتاد: أسعار الدخول وادعاءات المصنّعين',
         content: [
           '**طُرحت بطارية توسعة منخفضة السعر في عرض ترويجي.** باعت Lidl في ألمانيا، من 21 إلى 27 مايو 2026، بطارية توسعة TRONIC بسعة 2.24 kWh (LiFePO4) بسعر 399 يورو، أو 299 يورو عبر تطبيق Lidl Plus. ليس فيها عاكس مدمج، لذا فهي توسّع منشأة شرفة قائمة؛ ومن المرجح أن العرض انتهى، فتحقق من الأسعار الحالية.',
-          '**الأسعار المعتادة (ADAC، 2 ديسمبر 2026):** يكلّف التخزين وحده بسعة نحو 1 إلى 3 kWh قرابة 300 إلى 1,000 يورو. وتكلّف وحدات التوسعة بالتيار المستمر دون عاكس (0.96 إلى 2.24 kWh) نحو 300 إلى 750 يورو، والوحدات المدمجة المتكاملة (1.024 إلى 2.7 kWh) نحو 350 إلى 1,000 يورو، ووحدات التوسعة بالتيار المتردد (1.6 إلى 2.4 kWh) نحو 450 إلى 750 يورو؛ ويحتاج التخزين بالتيار المتردد عادةً أيضًا إلى عدّاد ذكي أو قارئ بنحو 70 إلى 100 يورو. وفي حساب ADAC مع HTW برلين لنظام بقدرة 880 W، تبلغ مدة استرداد التكلفة نحو 4 سنوات دون تخزين و5 سنوات معه لأسرة من فرد واحد، ونحو 3 مقابل 4 سنوات لأسرة من ثلاثة أفراد. وللاطلاع على دليل شراء مرتّب، راجع [أفضل بطاريات الطاقة الشمسية للشرفات](/ar/balcony-solar/best-balcony-solar-batteries-2026).',
+          '**الأسعار المعتادة (ADAC، 2 ديسمبر 2026):** يكلّف التخزين وحده بسعة نحو 1 إلى 3 kWh قرابة 300 إلى 1,000 يورو. وتكلّف وحدات التوسعة بالتيار المستمر دون عاكس (0.96 إلى 2.24 kWh) نحو 300 إلى 750 يورو، والوحدات المدمجة المتكاملة (1.024 إلى 2.7 kWh) نحو 350 إلى 1,000 يورو، ووحدات التوسعة بالتيار المتردد (1.6 إلى 2.4 kWh) نحو 450 إلى 750 يورو؛ ويحتاج التخزين بالتيار المتردد عادةً أيضًا إلى عدّاد ذكي أو قارئ بنحو 70 إلى 100 يورو. وفي حساب ADAC مع HTW برلين لنظام بقدرة 880 W، تبلغ مدة استرداد التكلفة نحو 4 سنوات دون تخزين و5 سنوات معه لأسرة من فرد واحد، ونحو 3 مقابل 4 سنوات لأسرة من ثلاثة أفراد. وللاطلاع على دليل شراء مرتّب، راجع [أفضل بطاريات الطاقة الشمسية للشرفات](/ar/balcony-solar/best-balcony-solar-batteries).',
           '**تأتي المنتجات الجديدة بادعاءات المصنّعين لا باختبارات مستقلة.** في تدوينة بتاريخ 22 يونيو 2026 عن Intersolar Europe 2026، وصفت WattCycle نظام تخزين للشرفة بسعة تصل إلى 10,240 Wh، بإصدارين بقدرة ثنائية الاتجاه 2.5 kW أو 5 kW (ادعاءات المصنّع). ولا تذكر التدوينة سعرًا في الاتحاد الأوروبي ولا موعد توفّر. تصفه التدوينة بأنه مقترن بالتيار المتردد؛ فلا تفترض أنه يُعد جهازًا قابلًا للتوصيل بالمقبس في ألمانيا (الحد 800 VA).',
           'ولأن DIN VDE V 0126-95 يستثني التخزين، تحقق من أن خرج التيار المتردد للنظام المدمج يبقى ضمن حد 800 VA الذي يعرّف الجهاز القابل للتوصيل بالمقبس في ألمانيا، واسأل البائع عن مسار التسجيل الذي صُمم المنتج من أجله.',
         ],
@@ -283,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trend-vs-decision',
         title: 'الاتجاه مقابل القرار الفردي: ما لا تقوله هذه المقالة',
         content: [
-          '**تنتشر البطاريات، لكن هذا لا يعني أن واحدة منها إلزامية أو أنها تُجدي كل أسرة.** يظل القرار الفردي معتمدًا على اختبار [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar): هل قيمة كهرباء الشبكة التي تغنيك عن شرائها أكبر من التكلفة الإضافية؟ وحيث ينتهي Net Metering، كما في هولندا اعتبارًا من 1 يناير 2027، يتسع الفرق بين سعر الشراء وسعر التصدير؛ انظر [هولندا: نهاية نظام Net Metering في 2027](/ar/balcony-solar/net-metering-rollback-balcony-solar-2027).',
+          '**تنتشر البطاريات، لكن هذا لا يعني أن واحدة منها إلزامية أو أنها تُجدي كل أسرة.** يظل القرار الفردي معتمدًا على اختبار [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar): هل قيمة كهرباء الشبكة التي تغنيك عن شرائها أكبر من التكلفة الإضافية؟ وحيث ينتهي Net Metering، كما في هولندا اعتبارًا من 1 يناير 2027، يتسع الفرق بين سعر الشراء وسعر التصدير؛ انظر [هولندا: نهاية نظام Net Metering في 2027](/ar/balcony-solar/net-metering-rollback-balcony-solar).',
           'لم نعثر على دعم على مستوى الاتحاد الأوروبي لبطاريات الشرفة. والبرامج، إن وُجدت، تحددها الدول أو الولايات أو البلديات، لذا راجع الصفحة الرسمية لجهتك المحلية قبل الشراء. وبالنسبة إلى ألمانيا، يغطي [Balkonkraftwerk: قواعد الطاقة الشمسية للشرفة في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) قواعد التسجيل للمنظومات بدون تخزين.',
         ],
       },
@@ -364,8 +364,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) — اختبار القرار القائم على الجدوى الاقتصادية الذي تبني عليه هذه الصفحة',
           '[Balkonkraftwerk: قواعد الطاقة الشمسية للشرفة في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — التسجيل والمعايير للمنظومات بدون تخزين',
-          '[أفضل بطاريات الطاقة الشمسية للشرفة](/ar/balcony-solar/best-balcony-solar-batteries-2026) — دليل شراء العتاد',
-          '[هولندا: نهاية نظام Net Metering في 2027](/ar/balcony-solar/net-metering-rollback-balcony-solar-2027) — كيف يغيّر اتساع الفجوة بين سعر الشراء وسعر التصدير حجة التخزين',
+          '[أفضل بطاريات الطاقة الشمسية للشرفة](/ar/balcony-solar/best-balcony-solar-batteries) — دليل شراء العتاد',
+          '[هولندا: نهاية نظام Net Metering في 2027](/ar/balcony-solar/net-metering-rollback-balcony-solar) — كيف يغيّر اتساع الفجوة بين سعر الشراء وسعر التصدير حجة التخزين',
           '[الطاقة الشمسية للشرفة لأصحاب العقارات وجمعيات الإسكان](/ar/balcony-solar/balcony-solar-housing-associations-b2b) — مواقف المؤجّرين من البطاريات',
           '[إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management) — أتمتة نقل الأحمال للطاقة المخزّنة',
         ],
@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Hardware: Einstiegspreise und Herstellerangaben',
         content: [
           '**Ein günstiger Zusatzspeicher war im Angebot.** Lidl verkaufte vom 21. bis 27. Mai 2026 in Deutschland einen TRONIC-Zusatzspeicher mit 2,24 kWh (LiFePO4) für 399 €, mit der Lidl-Plus-App für 299 €. Er hat keinen integrierten Wechselrichter und erweitert daher eine bestehende Balkonanlage; die Aktion ist vermutlich beendet, prüfen Sie also aktuelle Preise.',
-          '**Typische Preise (ADAC, 2. Dezember 2026):** Ein Speicher allein mit etwa 1 bis 3 kWh kostet rund 300 bis 1.000 €. DC-Nachrüstspeicher ohne Wechselrichter (0,96 bis 2,24 kWh) liegen bei etwa 300 bis 750 €, kompakte All-in-one-Geräte (1,024 bis 2,7 kWh) bei etwa 350 bis 1.000 € und AC-Nachrüstspeicher (1,6 bis 2,4 kWh) bei etwa 450 bis 750 €; AC-Speicher brauchen meist zusätzlich einen Smart Meter oder Lesekopf für etwa 70 bis 100 €. In der HTW-Berlin-Rechnung des ADAC für eine 880-W-Anlage amortisiert sich die Anlage im Ein-Personen-Haushalt nach etwa 4 Jahren ohne und 5 Jahren mit Speicher, im Drei-Personen-Haushalt nach etwa 3 gegenüber 4 Jahren. Eine Kaufberatung mit Rangfolge finden Sie unter [Die besten Batteriespeicher für Balkonkraftwerke](/de/balcony-solar/best-balcony-solar-batteries-2026).',
+          '**Typische Preise (ADAC, 2. Dezember 2026):** Ein Speicher allein mit etwa 1 bis 3 kWh kostet rund 300 bis 1.000 €. DC-Nachrüstspeicher ohne Wechselrichter (0,96 bis 2,24 kWh) liegen bei etwa 300 bis 750 €, kompakte All-in-one-Geräte (1,024 bis 2,7 kWh) bei etwa 350 bis 1.000 € und AC-Nachrüstspeicher (1,6 bis 2,4 kWh) bei etwa 450 bis 750 €; AC-Speicher brauchen meist zusätzlich einen Smart Meter oder Lesekopf für etwa 70 bis 100 €. In der HTW-Berlin-Rechnung des ADAC für eine 880-W-Anlage amortisiert sich die Anlage im Ein-Personen-Haushalt nach etwa 4 Jahren ohne und 5 Jahren mit Speicher, im Drei-Personen-Haushalt nach etwa 3 gegenüber 4 Jahren. Eine Kaufberatung mit Rangfolge finden Sie unter [Die besten Batteriespeicher für Balkonkraftwerke](/de/balcony-solar/best-balcony-solar-batteries).',
           '**Neue Produkte kommen mit Herstellerangaben, nicht mit unabhängigen Tests.** In einem Blogbeitrag vom 22. Juni 2026 zur Intersolar Europe 2026 beschrieb WattCycle ein Balkon-Speichersystem mit bis zu 10.240 Wh in Varianten mit 2,5 kW oder 5 kW bidirektionaler Leistung (Herstellerangaben). Der Beitrag nennt weder einen EU-Preis noch einen Liefertermin. Der Beitrag beschreibt es als AC-gekoppelt; gehen Sie nicht davon aus, dass es in Deutschland als Steckersolargerät gilt (Grenze 800 VA).',
           'Da DIN VDE V 0126-95 Speicher ausschließt, prüfen Sie, ob die AC-Leistung eines Kombisystems innerhalb der 800-VA-Grenze bleibt, die in Deutschland ein Steckersolargerät definiert, und fragen Sie den Verkäufer, für welchen Anmeldeweg das Produkt ausgelegt ist.',
         ],
@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trend-vs-decision',
         title: 'Trend und individuelle Entscheidung: Was dieser Artikel nicht sagt',
         content: [
-          '**Speicher verbreiten sich, das heißt aber nicht, dass einer vorgeschrieben ist oder sich für jeden Haushalt lohnt.** Die Entscheidung hängt weiterhin vom Test in [Brauchen Sie einen Batteriespeicher für Ihr Balkonkraftwerk?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) ab: Ist der Netzstrom, den er einspart, mehr wert als die Zusatzkosten? Wo Net Metering endet, etwa in den Niederlanden ab dem 1. Januar 2027, wird die Lücke zwischen Bezugs- und Einspeisepreis größer; siehe [Niederlande: Net Metering endet 2027](/de/balcony-solar/net-metering-rollback-balcony-solar-2027).',
+          '**Speicher verbreiten sich, das heißt aber nicht, dass einer vorgeschrieben ist oder sich für jeden Haushalt lohnt.** Die Entscheidung hängt weiterhin vom Test in [Brauchen Sie einen Batteriespeicher für Ihr Balkonkraftwerk?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) ab: Ist der Netzstrom, den er einspart, mehr wert als die Zusatzkosten? Wo Net Metering endet, etwa in den Niederlanden ab dem 1. Januar 2027, wird die Lücke zwischen Bezugs- und Einspeisepreis größer; siehe [Niederlande: Net Metering endet 2027](/de/balcony-solar/net-metering-rollback-balcony-solar).',
           'Eine EU-weite Förderung für Balkonspeicher haben wir nicht gefunden. Programme, soweit vorhanden, legen Staaten, Länder oder Kommunen fest; prüfen Sie vor dem Kauf die offizielle Seite Ihrer Behörde. Für Deutschland behandelt [Balkonkraftwerk: Die deutschen Regeln](/de/balcony-solar/balkonkraftwerk-germany-rules) die Anmelderegeln für Systeme ohne Speicher.',
         ],
       },
@@ -552,8 +552,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Brauchen Sie einen Batteriespeicher für Ihr Balkonkraftwerk?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) — der wirtschaftlich orientierte Entscheidungstest, auf dem diese Seite aufbaut',
           '[Balkonkraftwerk: Die deutschen Regeln](/de/balcony-solar/balkonkraftwerk-germany-rules) — Anmeldung und Normen für Systeme ohne Speicher',
-          '[Die besten Batteriespeicher für Balkonkraftwerke](/de/balcony-solar/best-balcony-solar-batteries-2026) — Hardware-Kaufberatung',
-          '[Niederlande: Net Metering endet 2027](/de/balcony-solar/net-metering-rollback-balcony-solar-2027) — wie eine größere Lücke zwischen Bezugs- und Einspeisepreis das Speicherargument verändert',
+          '[Die besten Batteriespeicher für Balkonkraftwerke](/de/balcony-solar/best-balcony-solar-batteries) — Hardware-Kaufberatung',
+          '[Niederlande: Net Metering endet 2027](/de/balcony-solar/net-metering-rollback-balcony-solar) — wie eine größere Lücke zwischen Bezugs- und Einspeisepreis das Speicherargument verändert',
           '[Balkonsolar für Vermieter und Wohnungsgesellschaften](/de/balcony-solar/balcony-solar-housing-associations-b2b) — Positionen von Vermietern zu Batterien',
           '[Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-home-energy-management) — Lastverschiebung für gespeicherte Energie',
         ],
@@ -634,7 +634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Hardware: precios de entrada y afirmaciones de los fabricantes',
         content: [
           '**Una batería de ampliación barata estuvo en oferta.** Lidl vendió en Alemania del 21 al 27 de mayo de 2026 una batería de ampliación TRONIC de 2,24 kWh (LiFePO4) por 399 €, o 299 € con la app Lidl Plus. No tiene inversor integrado, por lo que amplía una instalación de balcón existente; es probable que la promoción haya terminado, así que consulta los precios actuales.',
-          '**Precios habituales (ADAC, 2 de diciembre de 2026):** una batería sola de 1 a 3 kWh cuesta unos 300 a 1000 €. Las unidades de ampliación en CC sin inversor (0,96 a 2,24 kWh) rondan los 300 a 750 €, las compactas todo en uno (1,024 a 2,7 kWh) unos 350 a 1000 € y las de ampliación en CA (1,6 a 2,4 kWh) unos 450 a 750 €; el almacenamiento en CA suele requerir además un contador inteligente o lector por unos 70 a 100 €. En el cálculo del ADAC con HTW Berlín para una instalación de 880 W, la amortización es de unos 4 años sin batería y 5 con ella en un hogar de una persona, y de unos 3 frente a 4 años en uno de tres personas. Para una guía de compra con clasificación consulta [Las mejores baterías para solar de balcón](/es/balcony-solar/best-balcony-solar-batteries-2026).',
+          '**Precios habituales (ADAC, 2 de diciembre de 2026):** una batería sola de 1 a 3 kWh cuesta unos 300 a 1000 €. Las unidades de ampliación en CC sin inversor (0,96 a 2,24 kWh) rondan los 300 a 750 €, las compactas todo en uno (1,024 a 2,7 kWh) unos 350 a 1000 € y las de ampliación en CA (1,6 a 2,4 kWh) unos 450 a 750 €; el almacenamiento en CA suele requerir además un contador inteligente o lector por unos 70 a 100 €. En el cálculo del ADAC con HTW Berlín para una instalación de 880 W, la amortización es de unos 4 años sin batería y 5 con ella en un hogar de una persona, y de unos 3 frente a 4 años en uno de tres personas. Para una guía de compra con clasificación consulta [Las mejores baterías para solar de balcón](/es/balcony-solar/best-balcony-solar-batteries).',
           '**Los productos nuevos llegan con afirmaciones de los fabricantes, no con pruebas independientes.** En una entrada de blog del 22 de junio de 2026 sobre Intersolar Europe 2026, WattCycle describió un sistema de almacenamiento de balcón de hasta 10 240 Wh, en versiones de 2,5 kW o 5 kW de potencia bidireccional (afirmaciones del fabricante). La entrada no indica precio ni fecha de disponibilidad en la UE. La entrada lo describe como acoplado en CA; no des por hecho que cuente como dispositivo enchufable en Alemania (límite 800 VA).',
           'Como la DIN VDE V 0126-95 excluye el almacenamiento, comprueba que la potencia de CA de un sistema combinado se mantenga dentro del límite de 800 VA que define un dispositivo plug-in en Alemania y pregunta al vendedor para qué vía de registro está diseñado el producto.',
         ],
@@ -651,7 +651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trend-vs-decision',
         title: 'Tendencia frente a decisión individual: lo que este artículo no dice',
         content: [
-          '**Las baterías se extienden, pero eso no significa que una sea obligatoria ni que compense en todos los hogares.** La decisión individual sigue dependiendo de la prueba de [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar): ¿vale la electricidad de red que evita comprar más que el coste añadido? Donde termina el net metering, como en los Países Bajos desde el 1 de enero de 2027, la diferencia entre el precio de compra y el de inyección aumenta; consulta [Países Bajos: el fin del net metering en 2027](/es/balcony-solar/net-metering-rollback-balcony-solar-2027).',
+          '**Las baterías se extienden, pero eso no significa que una sea obligatoria ni que compense en todos los hogares.** La decisión individual sigue dependiendo de la prueba de [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar): ¿vale la electricidad de red que evita comprar más que el coste añadido? Donde termina el net metering, como en los Países Bajos desde el 1 de enero de 2027, la diferencia entre el precio de compra y el de inyección aumenta; consulta [Países Bajos: el fin del net metering en 2027](/es/balcony-solar/net-metering-rollback-balcony-solar).',
           'No encontramos ninguna subvención de ámbito UE para baterías de balcón. Los programas, donde existen, los fijan países, estados o municipios, así que consulta la página oficial de tu administración antes de comprar. Para Alemania, [Balkonkraftwerk: las reglas de Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) cubre las reglas de registro de los sistemas sin almacenamiento.',
         ],
       },
@@ -732,8 +732,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) — la prueba de decisión centrada en la economía en la que se apoya esta página',
           '[Balkonkraftwerk: las reglas de Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — registro y normas para sistemas sin almacenamiento',
-          '[Las mejores baterías para energía solar de balcón](/es/balcony-solar/best-balcony-solar-batteries-2026) — guía de compra de hardware',
-          '[Países Bajos: el fin del net metering en 2027](/es/balcony-solar/net-metering-rollback-balcony-solar-2027) — cómo una mayor diferencia entre precio de compra e inyección cambia el caso del almacenamiento',
+          '[Las mejores baterías para energía solar de balcón](/es/balcony-solar/best-balcony-solar-batteries) — guía de compra de hardware',
+          '[Países Bajos: el fin del net metering en 2027](/es/balcony-solar/net-metering-rollback-balcony-solar) — cómo una mayor diferencia entre precio de compra e inyección cambia el caso del almacenamiento',
           '[Energía solar de balcón para propietarios y asociaciones de vivienda](/es/balcony-solar/balcony-solar-housing-associations-b2b) — posturas de los arrendadores sobre las baterías',
           '[Gestión local de energía en el hogar inteligente](/es/smart-home/local-smart-home-energy-management) — automatización del desplazamiento de carga para la energía almacenada',
         ],
@@ -814,7 +814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Matériel : prix d\'entrée et déclarations des fabricants',
         content: [
           '**Une batterie d\'appoint bon marché a été en promotion.** Lidl a vendu en Allemagne du 21 au 27 mai 2026 une batterie d\'appoint TRONIC de 2,24 kWh (LiFePO4) à 399 €, ou 299 € avec l\'application Lidl Plus. Elle n\'a pas d\'onduleur intégré et complète donc une installation de balcon existante ; la promotion est probablement terminée, vérifiez les prix actuels.',
-          '**Prix courants (ADAC, 2 décembre 2026) :** un stockage seul d\'environ 1 à 3 kWh coûte 300 à 1 000 €. Les unités d\'appoint en courant continu sans onduleur (0,96 à 2,24 kWh) coûtent environ 300 à 750 €, les modèles compacts tout-en-un (1,024 à 2,7 kWh) environ 350 à 1 000 € et les unités d\'appoint en courant alternatif (1,6 à 2,4 kWh) environ 450 à 750 € ; le stockage en courant alternatif nécessite généralement aussi un compteur intelligent ou un lecteur à environ 70 à 100 €. Dans le calcul de l\'ADAC avec la HTW Berlin pour une installation de 880 W, l\'amortissement est d\'environ 4 ans sans stockage et 5 ans avec pour un foyer d\'une personne, et d\'environ 3 contre 4 ans pour un foyer de trois personnes. Pour un guide d\'achat classé, voir [Les meilleures batteries pour le solaire de balcon](/fr/balcony-solar/best-balcony-solar-batteries-2026).',
+          '**Prix courants (ADAC, 2 décembre 2026) :** un stockage seul d\'environ 1 à 3 kWh coûte 300 à 1 000 €. Les unités d\'appoint en courant continu sans onduleur (0,96 à 2,24 kWh) coûtent environ 300 à 750 €, les modèles compacts tout-en-un (1,024 à 2,7 kWh) environ 350 à 1 000 € et les unités d\'appoint en courant alternatif (1,6 à 2,4 kWh) environ 450 à 750 € ; le stockage en courant alternatif nécessite généralement aussi un compteur intelligent ou un lecteur à environ 70 à 100 €. Dans le calcul de l\'ADAC avec la HTW Berlin pour une installation de 880 W, l\'amortissement est d\'environ 4 ans sans stockage et 5 ans avec pour un foyer d\'une personne, et d\'environ 3 contre 4 ans pour un foyer de trois personnes. Pour un guide d\'achat classé, voir [Les meilleures batteries pour le solaire de balcon](/fr/balcony-solar/best-balcony-solar-batteries).',
           '**Les nouveaux produits s\'accompagnent d\'affirmations de fabricants, pas de tests indépendants.** Dans un billet de blog du 22 juin 2026 sur l\'Intersolar Europe 2026, WattCycle a décrit un système de stockage de balcon jusqu\'à 10 240 Wh, en versions de 2,5 kW ou 5 kW de puissance bidirectionnelle (affirmations du fabricant). Le billet n\'indique ni prix ni date de disponibilité dans l\'UE. Le billet le décrit comme couplé en courant alternatif ; ne supposez pas qu\'il relève du solaire enfichable en Allemagne (limite 800 VA).',
           'Comme la DIN VDE V 0126-95 exclut le stockage, vérifiez que la puissance CA d\'un système combiné reste dans la limite de 800 VA qui définit un appareil plug-in en Allemagne, et demandez au vendeur quelle voie d\'enregistrement le produit vise.',
         ],
@@ -831,7 +831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trend-vs-decision',
         title: 'Tendance et décision individuelle : ce que cet article ne dit pas',
         content: [
-          '**Les batteries se répandent, mais cela ne signifie pas qu\'une batterie soit obligatoire ou rentable pour chaque foyer.** La décision repose toujours sur le test de [Faut-il une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) : l\'électricité du réseau qu\'elle évite d\'acheter vaut-elle plus que le surcoût ? Là où le net metering prend fin, comme aux Pays-Bas à partir du 1er janvier 2027, l\'écart entre prix d\'achat et prix d\'injection se creuse ; voir [Pays-Bas : la fin du net metering en 2027](/fr/balcony-solar/net-metering-rollback-balcony-solar-2027).',
+          '**Les batteries se répandent, mais cela ne signifie pas qu\'une batterie soit obligatoire ou rentable pour chaque foyer.** La décision repose toujours sur le test de [Faut-il une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) : l\'électricité du réseau qu\'elle évite d\'acheter vaut-elle plus que le surcoût ? Là où le net metering prend fin, comme aux Pays-Bas à partir du 1er janvier 2027, l\'écart entre prix d\'achat et prix d\'injection se creuse ; voir [Pays-Bas : la fin du net metering en 2027](/fr/balcony-solar/net-metering-rollback-balcony-solar).',
           'Nous n\'avons trouvé aucune aide européenne pour les batteries de balcon. Les programmes, lorsqu\'ils existent, sont fixés par les pays, les régions ou les communes ; consultez la page officielle de votre collectivité avant d\'acheter. Pour l\'Allemagne, [Balkonkraftwerk : les règles allemandes](/fr/balcony-solar/balkonkraftwerk-germany-rules) couvre les règles d\'enregistrement des systèmes sans stockage.',
         ],
       },
@@ -912,8 +912,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Faut-il une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) — le test de décision axé sur l\'économie, sur lequel s\'appuie cette page',
           '[Balkonkraftwerk : les règles allemandes](/fr/balcony-solar/balkonkraftwerk-germany-rules) — enregistrement et normes pour les systèmes sans stockage',
-          '[Les meilleures batteries pour le solaire de balcon](/fr/balcony-solar/best-balcony-solar-batteries-2026) — guide d\'achat du matériel',
-          '[Pays-Bas : la fin du net metering en 2027](/fr/balcony-solar/net-metering-rollback-balcony-solar-2027) — comment un écart plus large entre prix d\'achat et d\'injection modifie l\'intérêt du stockage',
+          '[Les meilleures batteries pour le solaire de balcon](/fr/balcony-solar/best-balcony-solar-batteries) — guide d\'achat du matériel',
+          '[Pays-Bas : la fin du net metering en 2027](/fr/balcony-solar/net-metering-rollback-balcony-solar) — comment un écart plus large entre prix d\'achat et d\'injection modifie l\'intérêt du stockage',
           '[Le solaire de balcon pour les bailleurs et les organismes de logement](/fr/balcony-solar/balcony-solar-housing-associations-b2b) — positions des bailleurs sur les batteries',
           '[Gestion énergétique locale de la maison connectée](/fr/smart-home/local-smart-home-energy-management) — l\'automatisation du report de charge pour l\'énergie stockée',
         ],
@@ -989,7 +989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ハードウェア：入門価格とメーカーの主張',
         content: [
           '**低価格の増設用バッテリーがキャンペーン販売されました。** Lidlはドイツで2026年5月21〜27日に、TRONICの2.24 kWh増設用バッテリー（LiFePO4）を399ユーロ、Lidl Plusアプリ利用で299ユーロで販売しました。インバーターは内蔵されておらず、既存のバルコニー設備を拡張するものです。キャンペーンは終了している可能性が高いため、現在の価格を確認してください。',
-          '**一般的な価格（ADAC、2026年12月2日）：** 約1〜3 kWhの蓄電池単体はおよそ300〜1,000ユーロです。インバーターなしのDC増設型（0.96〜2.24 kWh）は約300〜750ユーロ、小型オールインワン型（1.024〜2.7 kWh）は約350〜1,000ユーロ、AC増設型（1.6〜2.4 kWh）は約450〜750ユーロです。AC蓄電池には通常、約70〜100ユーロのスマートメーターや読み取り装置も必要です。ADACによるHTWベルリンの880 Wシステムの試算では、元を取るまでの期間は1人世帯で蓄電池なしが約4年、ありが約5年、3人世帯では約3年と約4年です。ランキング形式の購入ガイドは[バルコニーソーラー向けおすすめバッテリー](/ja/balcony-solar/best-balcony-solar-batteries-2026)をご覧ください。',
+          '**一般的な価格（ADAC、2026年12月2日）：** 約1〜3 kWhの蓄電池単体はおよそ300〜1,000ユーロです。インバーターなしのDC増設型（0.96〜2.24 kWh）は約300〜750ユーロ、小型オールインワン型（1.024〜2.7 kWh）は約350〜1,000ユーロ、AC増設型（1.6〜2.4 kWh）は約450〜750ユーロです。AC蓄電池には通常、約70〜100ユーロのスマートメーターや読み取り装置も必要です。ADACによるHTWベルリンの880 Wシステムの試算では、元を取るまでの期間は1人世帯で蓄電池なしが約4年、ありが約5年、3人世帯では約3年と約4年です。ランキング形式の購入ガイドは[バルコニーソーラー向けおすすめバッテリー](/ja/balcony-solar/best-balcony-solar-batteries)をご覧ください。',
           '**新製品に付いてくるのは、独立した試験ではなくメーカーの主張です。** WattCycleはIntersolar Europe 2026に関する2026年6月22日のブログ記事で、最大10,240 Wh、双方向出力2.5 kWまたは5 kWのバルコニー蓄電システムを紹介しました（メーカーの主張）。記事にEUでの価格や提供時期の記載はありません。記事ではAC結合型とされています。ドイツのプラグイン機器（上限800 VA）に当たると考えないでください。',
           'DIN VDE V 0126-95は蓄電池を対象外としているため、一体型システムのAC出力が、ドイツでプラグイン式機器を定義する800 VAの上限内に収まるかを確認し、その製品がどの登録手順を想定しているかを販売者に尋ねてください。',
         ],
@@ -1006,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trend-vs-decision',
         title: '動向と個別の判断：この記事が述べていないこと',
         content: [
-          '**蓄電池は広がっていますが、必須であるとも、すべての世帯で元が取れるとも言っていません。** 個別の判断は、引き続き[バルコニーソーラーに蓄電池は必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)のテストに従います。買わずに済む系統電力の価値は、追加費用を上回るでしょうか。オランダのように2027年1月1日にネットメータリングが終わる地域では、購入価格と売電価格の差が広がります。[オランダのネットメータリングが2027年に終了](/ja/balcony-solar/net-metering-rollback-balcony-solar-2027)をご覧ください。',
+          '**蓄電池は広がっていますが、必須であるとも、すべての世帯で元が取れるとも言っていません。** 個別の判断は、引き続き[バルコニーソーラーに蓄電池は必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)のテストに従います。買わずに済む系統電力の価値は、追加費用を上回るでしょうか。オランダのように2027年1月1日にネットメータリングが終わる地域では、購入価格と売電価格の差が広がります。[オランダのネットメータリングが2027年に終了](/ja/balcony-solar/net-metering-rollback-balcony-solar)をご覧ください。',
           'バルコニー用蓄電池に対するEU全体の補助金は見つかりませんでした。制度がある場合は、国・州・自治体が定めていますので、購入前にお住まいの自治体の公式ページを確認してください。ドイツについては、[Balkonkraftwerk：ドイツのバルコニーソーラー規則](/ja/balcony-solar/balkonkraftwerk-germany-rules)で、蓄電池なしのシステムの登録ルールを扱っています。',
         ],
       },
@@ -1082,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '日本でも蓄電池付きのプラグインソーラーは使えますか？',
-            a: 'このページのルールはドイツのもので、日本には適用されません。自然エネルギー財団の提言「日本におけるプラグインソーラー導入への道筋」（2026年6月）によると、日本には壁のコンセントへ差し込む小型ソーラーを想定した制度がまだ整っていません。現状では屋根設置型と同じように扱われ、専用の配線と有資格者（電気工事士）の工事が必要になるという整理です。これは政策提言であり、法律ではありません。蓄電池付き機器向けの日本のルールは、2026年12月19日の調査では確認できませんでした。海外向けの製品を日本のコンセントに差して使わないでください。詳しくは[日本のプラグインソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status-2027)をご覧ください。',
+            a: 'このページのルールはドイツのもので、日本には適用されません。自然エネルギー財団の提言「日本におけるプラグインソーラー導入への道筋」（2026年6月）によると、日本には壁のコンセントへ差し込む小型ソーラーを想定した制度がまだ整っていません。現状では屋根設置型と同じように扱われ、専用の配線と有資格者（電気工事士）の工事が必要になるという整理です。これは政策提言であり、法律ではありません。蓄電池付き機器向けの日本のルールは、2026年12月19日の調査では確認できませんでした。海外向けの製品を日本のコンセントに差して使わないでください。詳しくは[日本のプラグインソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status)をご覧ください。',
           },
         ],
       },
@@ -1092,8 +1092,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[バルコニーソーラーに蓄電池は必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar) — このページの土台となる、経済性を重視した判断テスト',
           '[Balkonkraftwerk：ドイツのバルコニーソーラー規則](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 蓄電池なしのシステムの登録と規格',
-          '[おすすめのバルコニーソーラー用蓄電池](/ja/balcony-solar/best-balcony-solar-batteries-2026) — ハードウェアの購入ガイド',
-          '[オランダのネットメータリングが2027年に終了](/ja/balcony-solar/net-metering-rollback-balcony-solar-2027) — 購入価格と売電価格の差が広がると蓄電の判断はどう変わるか',
+          '[おすすめのバルコニーソーラー用蓄電池](/ja/balcony-solar/best-balcony-solar-batteries) — ハードウェアの購入ガイド',
+          '[オランダのネットメータリングが2027年に終了](/ja/balcony-solar/net-metering-rollback-balcony-solar) — 購入価格と売電価格の差が広がると蓄電の判断はどう変わるか',
           '[大家・住宅会社向けバルコニーソーラー](/ja/balcony-solar/balcony-solar-housing-associations-b2b) — 蓄電池に関する貸主の立場',
           '[スマートホームのローカルエネルギー管理](/ja/smart-home/local-smart-home-energy-management) — 蓄えた電力を活用する負荷シフトの自動化',
         ],
@@ -1169,7 +1169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '하드웨어: 입문용 가격과 제조사의 주장',
         content: [
           '**저가 추가용 배터리가 할인 판매된 적이 있습니다.** Lidl은 독일에서 2026년 5월 21~27일에 TRONIC 2.24 kWh 추가용 배터리(LiFePO4)를 399유로, Lidl Plus 앱 이용 시 299유로에 판매했습니다. 인버터가 내장되어 있지 않아 기존 발코니 설비를 확장하는 용도이며, 프로모션은 이미 끝났을 가능성이 높으므로 현재 가격을 확인하십시오.',
-          '**일반적인 가격(ADAC, 2026년 12월 2일):** 약 1~3 kWh 저장장치 단품은 약 300~1,000유로입니다. 인버터가 없는 DC 증설형(0.96~2.24 kWh)은 약 300~750유로, 소형 올인원형(1.024~2.7 kWh)은 약 350~1,000유로, AC 증설형(1.6~2.4 kWh)은 약 450~750유로이며, AC 저장장치에는 보통 약 70~100유로의 스마트 미터나 판독기도 필요합니다. ADAC가 인용한 HTW 베를린의 880 W 시스템 계산에서 투자 회수 기간은 1인 가구의 경우 저장장치 없이 약 4년, 있으면 약 5년이고 3인 가구는 약 3년 대 4년입니다. 순위가 있는 구매 가이드는 [최고의 발코니 태양광 배터리](/ko/balcony-solar/best-balcony-solar-batteries-2026)를 참고하십시오.',
+          '**일반적인 가격(ADAC, 2026년 12월 2일):** 약 1~3 kWh 저장장치 단품은 약 300~1,000유로입니다. 인버터가 없는 DC 증설형(0.96~2.24 kWh)은 약 300~750유로, 소형 올인원형(1.024~2.7 kWh)은 약 350~1,000유로, AC 증설형(1.6~2.4 kWh)은 약 450~750유로이며, AC 저장장치에는 보통 약 70~100유로의 스마트 미터나 판독기도 필요합니다. ADAC가 인용한 HTW 베를린의 880 W 시스템 계산에서 투자 회수 기간은 1인 가구의 경우 저장장치 없이 약 4년, 있으면 약 5년이고 3인 가구는 약 3년 대 4년입니다. 순위가 있는 구매 가이드는 [최고의 발코니 태양광 배터리](/ko/balcony-solar/best-balcony-solar-batteries)를 참고하십시오.',
           '**신제품에는 독립 시험이 아닌 제조사의 주장이 따라옵니다.** WattCycle은 Intersolar Europe 2026에 관한 2026년 6월 22일 블로그 글에서 최대 10,240 Wh, 양방향 출력 2.5 kW 또는 5 kW 버전의 발코니 저장 시스템을 소개했습니다(제조사의 주장). 글에는 EU 가격이나 출시 시기가 없습니다. 글에서는 AC 결합형이라고 설명합니다. 독일의 플러그인 장치(한도 800 VA)에 해당한다고 가정하지 마십시오.',
           'DIN VDE V 0126-95가 저장장치를 제외하므로, 복합 시스템의 AC 출력이 독일에서 플러그인 장치를 규정하는 800 VA 한도 안에 있는지 확인하고, 제품이 어떤 등록 경로를 염두에 두고 설계되었는지 판매자에게 문의하십시오.',
         ],
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trend-vs-decision',
         title: '동향과 개별 결정: 이 글이 말하지 않는 것',
         content: [
-          '**배터리가 퍼지고 있다고 해서 필수라거나 모든 가구에서 이익이 된다는 뜻은 아닙니다.** 개별 결정은 여전히 [발코니 태양광에 배터리가 필요할까요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)의 테스트에 달려 있습니다. 사지 않아도 되는 계통 전기의 가치가 추가 비용보다 큰가 하는 것입니다. 네덜란드처럼 2027년 1월 1일에 넷미터링이 끝나는 곳에서는 구매 가격과 역송 가격의 차이가 커집니다. [네덜란드 넷미터링 2027년 종료](/ko/balcony-solar/net-metering-rollback-balcony-solar-2027)를 참고하십시오.',
+          '**배터리가 퍼지고 있다고 해서 필수라거나 모든 가구에서 이익이 된다는 뜻은 아닙니다.** 개별 결정은 여전히 [발코니 태양광에 배터리가 필요할까요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)의 테스트에 달려 있습니다. 사지 않아도 되는 계통 전기의 가치가 추가 비용보다 큰가 하는 것입니다. 네덜란드처럼 2027년 1월 1일에 넷미터링이 끝나는 곳에서는 구매 가격과 역송 가격의 차이가 커집니다. [네덜란드 넷미터링 2027년 종료](/ko/balcony-solar/net-metering-rollback-balcony-solar)를 참고하십시오.',
           '발코니 배터리에 대한 EU 차원의 보조금은 찾지 못했습니다. 프로그램이 있다면 국가, 주 또는 지자체가 정하므로, 구매 전에 거주 지역 당국의 공식 페이지를 확인하십시오. 독일에 대해서는 [Balkonkraftwerk: 독일 발코니 태양광 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules)이 저장장치가 없는 시스템의 등록 규정을 다룹니다.',
         ],
       },
@@ -1271,8 +1271,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[발코니 태양광에 배터리가 필요할까요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) — 이 글이 바탕으로 삼는, 경제성을 우선하는 결정 테스트',
           '[Balkonkraftwerk: 독일 발코니 태양광 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 저장장치가 없는 시스템의 등록과 표준',
-          '[최고의 발코니 태양광 배터리](/ko/balcony-solar/best-balcony-solar-batteries-2026) — 하드웨어 구매 가이드',
-          '[네덜란드 넷미터링 2027년 종료](/ko/balcony-solar/net-metering-rollback-balcony-solar-2027) — 구매 가격과 역송 가격의 차이가 커지면 저장장치 판단이 어떻게 달라지는지',
+          '[최고의 발코니 태양광 배터리](/ko/balcony-solar/best-balcony-solar-batteries) — 하드웨어 구매 가이드',
+          '[네덜란드 넷미터링 2027년 종료](/ko/balcony-solar/net-metering-rollback-balcony-solar) — 구매 가격과 역송 가격의 차이가 커지면 저장장치 판단이 어떻게 달라지는지',
           '[임대인과 주택협회를 위한 발코니 태양광](/ko/balcony-solar/balcony-solar-housing-associations-b2b) — 배터리에 대한 임대인의 입장',
           '[스마트홈 로컬 에너지 관리](/ko/smart-home/local-smart-home-energy-management) — 저장된 에너지를 위한 부하 이동 자동화',
         ],
@@ -1353,7 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Hardware: preços de entrada e alegações dos fabricantes',
         content: [
           '**Uma bateria de expansão barata esteve em promoção.** A Lidl vendeu na Alemanha, de 21 a 27 de maio de 2026, uma bateria de expansão TRONIC de 2,24 kWh (LiFePO4) por € 399, ou € 299 com o app Lidl Plus. Ela não tem inversor integrado e portanto amplia uma instalação de varanda existente; a promoção provavelmente já terminou, então confira os preços atuais.',
-          '**Preços típicos (ADAC, 2 de dezembro de 2026):** o armazenamento isolado de cerca de 1 a 3 kWh custa aproximadamente € 300 a € 1.000. Unidades de expansão em CC sem inversor (0,96 a 2,24 kWh) ficam em cerca de € 300 a € 750, modelos compactos tudo-em-um (1,024 a 2,7 kWh) em cerca de € 350 a € 1.000 e unidades de expansão em CA (1,6 a 2,4 kWh) em cerca de € 450 a € 750; o armazenamento em CA costuma exigir ainda um medidor inteligente ou leitor por cerca de € 70 a € 100. No cálculo do ADAC com a HTW Berlim para um sistema de 880 W, o retorno do investimento é de cerca de 4 anos sem armazenamento e 5 com ele em uma casa de uma pessoa, e de cerca de 3 contra 4 anos em uma casa de três pessoas. Para um guia de compra com ranking, veja [As melhores baterias para solar de varanda](/pt/balcony-solar/best-balcony-solar-batteries-2026).',
+          '**Preços típicos (ADAC, 2 de dezembro de 2026):** o armazenamento isolado de cerca de 1 a 3 kWh custa aproximadamente € 300 a € 1.000. Unidades de expansão em CC sem inversor (0,96 a 2,24 kWh) ficam em cerca de € 300 a € 750, modelos compactos tudo-em-um (1,024 a 2,7 kWh) em cerca de € 350 a € 1.000 e unidades de expansão em CA (1,6 a 2,4 kWh) em cerca de € 450 a € 750; o armazenamento em CA costuma exigir ainda um medidor inteligente ou leitor por cerca de € 70 a € 100. No cálculo do ADAC com a HTW Berlim para um sistema de 880 W, o retorno do investimento é de cerca de 4 anos sem armazenamento e 5 com ele em uma casa de uma pessoa, e de cerca de 3 contra 4 anos em uma casa de três pessoas. Para um guia de compra com ranking, veja [As melhores baterias para solar de varanda](/pt/balcony-solar/best-balcony-solar-batteries).',
           '**Produtos novos vêm com alegações dos fabricantes, não com testes independentes.** Em um post de blog de 22 de junho de 2026 sobre a Intersolar Europe 2026, a WattCycle descreveu um sistema de armazenamento de varanda de até 10.240 Wh, em versões de 2,5 kW ou 5 kW de potência bidirecional (alegações do fabricante). O post não informa preço nem data de disponibilidade na UE. O post o descreve como acoplado em CA; não presuma que conte como dispositivo plug-in na Alemanha (limite de 800 VA).',
           'Como a DIN VDE V 0126-95 exclui armazenamento, verifique se a potência CA de um sistema combinado permanece dentro do limite de 800 VA que define um dispositivo plug-in na Alemanha e pergunte ao vendedor para qual via de registro o produto foi projetado.',
         ],
@@ -1370,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trend-vs-decision',
         title: 'Tendência versus decisão individual: o que este artigo não diz',
         content: [
-          '**As baterias estão se espalhando, mas isso não significa que uma seja obrigatória nem que compense em todas as casas.** A decisão individual continua dependendo do teste de [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar): a eletricidade da rede que ela evita comprar vale mais do que o custo adicional? Onde o net metering termina, como nos Países Baixos a partir de 1º de janeiro de 2027, a diferença entre o preço de compra e o de injeção aumenta; veja [Países Baixos: o fim do net metering em 2027](/pt/balcony-solar/net-metering-rollback-balcony-solar-2027).',
+          '**As baterias estão se espalhando, mas isso não significa que uma seja obrigatória nem que compense em todas as casas.** A decisão individual continua dependendo do teste de [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar): a eletricidade da rede que ela evita comprar vale mais do que o custo adicional? Onde o net metering termina, como nos Países Baixos a partir de 1º de janeiro de 2027, a diferença entre o preço de compra e o de injeção aumenta; veja [Países Baixos: o fim do net metering em 2027](/pt/balcony-solar/net-metering-rollback-balcony-solar).',
           'Não encontramos nenhum subsídio em nível de UE para baterias de varanda. Os programas, onde existem, são definidos por países, estados ou municípios, então consulte a página oficial do seu órgão local antes de comprar. Para a Alemanha, [Balkonkraftwerk: as regras da Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) cobre as regras de registro de sistemas sem armazenamento.',
         ],
       },
@@ -1451,8 +1451,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) — o teste de decisão centrado na economia em que esta página se apoia',
           '[Balkonkraftwerk: as regras da Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — registro e normas para sistemas sem armazenamento',
-          '[As melhores baterias para energia solar de varanda](/pt/balcony-solar/best-balcony-solar-batteries-2026) — guia de compra de hardware',
-          '[Países Baixos: o fim do net metering em 2027](/pt/balcony-solar/net-metering-rollback-balcony-solar-2027) — como uma diferença maior entre preço de compra e de injeção muda o caso do armazenamento',
+          '[As melhores baterias para energia solar de varanda](/pt/balcony-solar/best-balcony-solar-batteries) — guia de compra de hardware',
+          '[Países Baixos: o fim do net metering em 2027](/pt/balcony-solar/net-metering-rollback-balcony-solar) — como uma diferença maior entre preço de compra e de injeção muda o caso do armazenamento',
           '[Energia solar de varanda para proprietários e associações habitacionais](/pt/balcony-solar/balcony-solar-housing-associations-b2b) — posições dos locadores sobre baterias',
           '[Gestão local de energia na casa inteligente](/pt/smart-home/local-smart-home-energy-management) — automação de deslocamento de carga para a energia armazenada',
         ],
@@ -1528,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '硬件：入门价格与厂商宣称',
         content: [
           '**曾有一款低价加装电池促销。** Lidl于2026年5月21日至27日在德国销售TRONIC 2.24 kWh（磷酸铁锂）加装电池，常规价399欧元，使用Lidl Plus应用为299欧元。它不带内置逆变器，因此是对现有阳台系统的扩展；促销很可能已结束，请查看当前价格。',
-          '**常见价格（ADAC，2026年12月2日）：** 约1至3 kWh的单独储能约为300至1,000欧元。不带逆变器的直流扩展装置（0.96至2.24 kWh）约300至750欧元，紧凑型一体机（1.024至2.7 kWh）约350至1,000欧元，交流扩展装置（1.6至2.4 kWh）约450至750欧元；交流储能通常还需要约70至100欧元的智能电表或读表器。在ADAC引用的HTW柏林对880 W系统的测算中，单人家庭不带储能约4年回本、带储能约5年，三人家庭分别约3年和4年。带排名的选购指南请参阅[最佳阳台光伏电池](/zh/balcony-solar/best-balcony-solar-batteries-2026)。',
+          '**常见价格（ADAC，2026年12月2日）：** 约1至3 kWh的单独储能约为300至1,000欧元。不带逆变器的直流扩展装置（0.96至2.24 kWh）约300至750欧元，紧凑型一体机（1.024至2.7 kWh）约350至1,000欧元，交流扩展装置（1.6至2.4 kWh）约450至750欧元；交流储能通常还需要约70至100欧元的智能电表或读表器。在ADAC引用的HTW柏林对880 W系统的测算中，单人家庭不带储能约4年回本、带储能约5年，三人家庭分别约3年和4年。带排名的选购指南请参阅[最佳阳台光伏电池](/zh/balcony-solar/best-balcony-solar-batteries)。',
           '**新产品附带的是厂商宣称，而非独立测试。** WattCycle在2026年6月22日一篇关于Intersolar Europe 2026的博客文章中介绍了一款阳台储能系统，容量最高10,240 Wh，有2.5 kW或5 kW双向功率版本（厂商宣称）。文章未给出欧盟价格或上市时间。文章称其为交流耦合；请勿认为它在德国属于插拔式设备（上限800 VA）。',
           '由于DIN VDE V 0126-95不涵盖储能，请确认组合系统的交流输出保持在德国界定插拔式设备的800 VA上限内，并询问卖家该产品针对哪种登记途径设计。',
         ],
@@ -1545,7 +1545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trend-vs-decision',
         title: '趋势与个人决策：本文没有说的是什么',
         content: [
-          '**电池正在普及，但这并不意味着必须安装，也不意味着每个家庭都划算。** 个人决策仍取决于[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)中的测试：电池让您少购买的电网电力，价值是否超过新增成本？在净计量终止的地方，例如荷兰自2027年1月1日起，购电价与上网价之间的差距会扩大；参见[荷兰净计量政策2027年终止](/zh/balcony-solar/net-metering-rollback-balcony-solar-2027)。',
+          '**电池正在普及，但这并不意味着必须安装，也不意味着每个家庭都划算。** 个人决策仍取决于[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)中的测试：电池让您少购买的电网电力，价值是否超过新增成本？在净计量终止的地方，例如荷兰自2027年1月1日起，购电价与上网价之间的差距会扩大；参见[荷兰净计量政策2027年终止](/zh/balcony-solar/net-metering-rollback-balcony-solar)。',
           '我们没有找到针对阳台电池的欧盟层面补贴。项目如有，由各国、各州或市政当局设定，因此购买前请查看当地主管部门的官方页面。对于德国，[Balkonkraftwerk：德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules)介绍了不带储能系统的登记规则。',
         ],
       },
@@ -1626,8 +1626,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar) — 本页所依据的、以经济性为先的决策测试',
           '[Balkonkraftwerk：德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 不带储能系统的登记与标准',
-          '[最佳阳台光伏电池](/zh/balcony-solar/best-balcony-solar-batteries-2026) — 硬件购买指南',
-          '[荷兰净计量政策2027年终止](/zh/balcony-solar/net-metering-rollback-balcony-solar-2027) — 购电价与上网价差距扩大如何改变储能的判断',
+          '[最佳阳台光伏电池](/zh/balcony-solar/best-balcony-solar-batteries) — 硬件购买指南',
+          '[荷兰净计量政策2027年终止](/zh/balcony-solar/net-metering-rollback-balcony-solar) — 购电价与上网价差距扩大如何改变储能的判断',
           '[面向房东与住房协会的阳台光伏](/zh/balcony-solar/balcony-solar-housing-associations-b2b) — 房东对电池的立场',
           '[本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management) — 为储存的电能做负荷转移的自动化',
         ],

@@ -205,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'What if we need GDPR compliance but don\'t need full air-gapping?',
-              a: 'For workloads where air-gapping isn\'t required but GDPR is, [EU-hosted cloud GPU options →](/local-llms/eu-cloud-gpu-gdpr-2026) (Hetzner, Scaleway, OVHcloud) offer EU data residency without isolation complexity. Overall GDPR compliance still depends on your lawful basis, contracts and safeguards. This is not legal advice.',
+              a: 'For workloads where air-gapping isn\'t required but GDPR is, [EU-hosted cloud GPU options →](/local-llms/eu-cloud-gpu-gdpr) (Hetzner, Scaleway, OVHcloud) offer EU data residency without isolation complexity. Overall GDPR compliance still depends on your lawful basis, contracts and safeguards. This is not legal advice.',
             },
             {
               q: 'Does GDPR still apply to an air-gapped deployment?',
@@ -496,7 +496,7 @@ schema: {
             },
             {
               q: '¿Qué pasa si necesitamos cumplir con el RGPD pero no necesitamos air-gapping completo?',
-              a: 'Para cargas de trabajo donde el air-gapping no es necesario pero sí el RGPD, las [opciones de GPU en la nube alojadas en la UE →](/es/local-llms/eu-cloud-gpu-gdpr-2026) (Hetzner, Scaleway, OVHcloud) ofrecen residencia de datos en la UE sin la complejidad del aislamiento. El cumplimiento general del RGPD sigue dependiendo de tu base legal, tus contratos y tus salvaguardas. Esto no es asesoramiento legal.',
+              a: 'Para cargas de trabajo donde el air-gapping no es necesario pero sí el RGPD, las [opciones de GPU en la nube alojadas en la UE →](/es/local-llms/eu-cloud-gpu-gdpr) (Hetzner, Scaleway, OVHcloud) ofrecen residencia de datos en la UE sin la complejidad del aislamiento. El cumplimiento general del RGPD sigue dependiendo de tu base legal, tus contratos y tus salvaguardas. Esto no es asesoramiento legal.',
             },
             {
               q: '¿Sigue aplicándose el RGPD a un despliegue air-gapped?',
@@ -787,7 +787,7 @@ schema: {
             },
             {
               q: 'ماذا لو احتجنا الامتثال للوائح حماية البيانات لكن لا نحتاج عزلًا كاملًا؟',
-              a: 'لأحمال العمل التي لا تحتاج عزلًا لكنها تحتاج امتثالًا لحماية البيانات، توفّر [خيارات GPU السحابية مع إقامة البيانات داخل الاتحاد الأوروبي →](/ar/local-llms/eu-cloud-gpu-gdpr-2026) إقامة بيانات إقليمية دون تعقيد العزل. ويظل الامتثال العام لحماية البيانات معتمدًا على أساسك القانوني وعقودك وضماناتك. هذا ليس استشارة قانونية.',
+              a: 'لأحمال العمل التي لا تحتاج عزلًا لكنها تحتاج امتثالًا لحماية البيانات، توفّر [خيارات GPU السحابية مع إقامة البيانات داخل الاتحاد الأوروبي →](/ar/local-llms/eu-cloud-gpu-gdpr) إقامة بيانات إقليمية دون تعقيد العزل. ويظل الامتثال العام لحماية البيانات معتمدًا على أساسك القانوني وعقودك وضماناتك. هذا ليس استشارة قانونية.',
             },
             {
               q: 'هل تظل قوانين حماية البيانات سارية على النشر المعزول؟',
@@ -1080,7 +1080,7 @@ schema: {
             },
             {
               q: 'E se precisarmos de conformidade com o GDPR mas não precisarmos de air-gapping completo?',
-              a: 'Para workloads em que o air-gapping não é necessário mas o GDPR é, [opções de GPU em nuvem com residência de dados na UE →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) (Hetzner, Scaleway, OVHcloud) oferecem residência de dados na UE sem a complexidade do isolamento. A conformidade geral com o GDPR continua dependendo da sua base legal, dos contratos e das salvaguardas. Isto não é aconselhamento jurídico.',
+              a: 'Para workloads em que o air-gapping não é necessário mas o GDPR é, [opções de GPU em nuvem com residência de dados na UE →](/pt/local-llms/eu-cloud-gpu-gdpr) (Hetzner, Scaleway, OVHcloud) oferecem residência de dados na UE sem a complexidade do isolamento. A conformidade geral com o GDPR continua dependendo da sua base legal, dos contratos e das salvaguardas. Isto não é aconselhamento jurídico.',
             },
             {
               q: 'A LGPD e o GDPR continuam valendo em uma implantação air-gapped?',
@@ -1384,7 +1384,7 @@ schema: {
             },
             {
               q: 'Was tun, wenn wir die DSGVO einhalten müssen, aber keinen vollständigen Air Gap brauchen?',
-              a: 'Für Workloads ohne Air-Gap-Pflicht bieten [in der EU gehostete Cloud-GPU-Angebote →](/de/local-llms/eu-cloud-gpu-gdpr-2026) (Hetzner, Scaleway, OVHcloud) EU-Datenresidenz ohne den Aufwand der Isolation. Die DSGVO-Konformität insgesamt hängt weiterhin von Rechtsgrundlage, Verträgen und Schutzmaßnahmen ab. Dies ist keine Rechtsberatung.',
+              a: 'Für Workloads ohne Air-Gap-Pflicht bieten [in der EU gehostete Cloud-GPU-Angebote →](/de/local-llms/eu-cloud-gpu-gdpr) (Hetzner, Scaleway, OVHcloud) EU-Datenresidenz ohne den Aufwand der Isolation. Die DSGVO-Konformität insgesamt hängt weiterhin von Rechtsgrundlage, Verträgen und Schutzmaßnahmen ab. Dies ist keine Rechtsberatung.',
             },
             {
               q: 'Wie funktionieren Air-Gapped-KI-Systeme bei sensiblen Behördendaten?',
@@ -1653,7 +1653,7 @@ schema: {
             },
             {
               q: 'Que faire si nous devons respecter le RGPD sans avoir besoin d\'un air gap complet ?',
-              a: 'Pour les charges qui n\'exigent pas d\'air gap, des [offres de GPU cloud hébergées dans l\'UE →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) (Hetzner, Scaleway, OVHcloud) assurent la résidence des données dans l\'UE sans la complexité de l\'isolement. La conformité globale au RGPD dépend toujours de la base légale, des contrats et des garanties. Ceci n\'est pas un conseil juridique.',
+              a: 'Pour les charges qui n\'exigent pas d\'air gap, des [offres de GPU cloud hébergées dans l\'UE →](/fr/local-llms/eu-cloud-gpu-gdpr) (Hetzner, Scaleway, OVHcloud) assurent la résidence des données dans l\'UE sans la complexité de l\'isolement. La conformité globale au RGPD dépend toujours de la base légale, des contrats et des garanties. Ceci n\'est pas un conseil juridique.',
             },
             {
               q: 'Le RGPD s\'applique-t-il encore à un déploiement air-gapped ?',
@@ -1932,7 +1932,7 @@ schema: {
             },
             {
               q: '完全なエアギャップは不要だがGDPRへの対応が必要な場合はどうすればよいですか?',
-              a: 'エアギャップが不要でGDPRへの対応が必要なワークロードには、[EUデータ所在地を選べるクラウドGPUオプション →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)(Hetzner、Scaleway、OVHcloud)が、隔離の複雑さなしにEUデータ所在地を提供します。ただし、GDPR全般への適合は、法的根拠、契約、保護措置によって左右されます。法的助言ではありません。',
+              a: 'エアギャップが不要でGDPRへの対応が必要なワークロードには、[EUデータ所在地を選べるクラウドGPUオプション →](/ja/local-llms/eu-cloud-gpu-gdpr)(Hetzner、Scaleway、OVHcloud)が、隔離の複雑さなしにEUデータ所在地を提供します。ただし、GDPR全般への適合は、法的根拠、契約、保護措置によって左右されます。法的助言ではありません。',
             },
             {
               q: 'エアギャップ構成でもGDPRは適用されますか？',
@@ -2222,7 +2222,7 @@ schema: {
             },
             {
               q: '如果需要遵守 GDPR 但不需要完全气隙，该怎么办？',
-              a: '对不需要气隙的工作负载，[位于欧盟的云 GPU 方案 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026)（Hetzner、Scaleway、OVHcloud）可提供欧盟数据驻留，而没有隔离带来的复杂性。整体 GDPR 合规仍取决于合法性基础、合同和保障措施。本内容不构成法律建议。',
+              a: '对不需要气隙的工作负载，[位于欧盟的云 GPU 方案 →](/zh/local-llms/eu-cloud-gpu-gdpr)（Hetzner、Scaleway、OVHcloud）可提供欧盟数据驻留，而没有隔离带来的复杂性。整体 GDPR 合规仍取决于合法性基础、合同和保障措施。本内容不构成法律建议。',
             },
             {
               q: '气隙部署是否仍适用数据保护法规？',
@@ -2518,7 +2518,7 @@ schema: {
             },
             {
               q: 'GDPR 준수가 필요하지만 완전한 에어갭이 필요하지 않은 경우는 어떻게 합니까?',
-              a: '에어갭이 필요하지 않지만 GDPR이 적용되는 워크로드의 경우, [EU 데이터 상주를 제공하는 클라우드 GPU 옵션 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)(Hetzner, Scaleway, OVHcloud)이 격리 복잡성 없이 EU 데이터 상주를 제공합니다. 다만 GDPR 전반의 준수 여부는 법적 근거, 계약 및 보호 조치에 따라 달라집니다. 법률 자문이 아닙니다.',
+              a: '에어갭이 필요하지 않지만 GDPR이 적용되는 워크로드의 경우, [EU 데이터 상주를 제공하는 클라우드 GPU 옵션 →](/ko/local-llms/eu-cloud-gpu-gdpr)(Hetzner, Scaleway, OVHcloud)이 격리 복잡성 없이 EU 데이터 상주를 제공합니다. 다만 GDPR 전반의 준수 여부는 법적 근거, 계약 및 보호 조치에 따라 달라집니다. 법률 자문이 아닙니다.',
             },
             {
               q: '에어갭 배포에도 개인정보 보호법이 적용됩니까?',

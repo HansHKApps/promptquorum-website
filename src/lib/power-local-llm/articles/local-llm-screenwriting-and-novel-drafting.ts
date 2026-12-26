@@ -267,7 +267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama exposes an OpenAI-compatible API at localhost that a growing ecosystem of writer-facing tools connects to.** The options below are common ways to connect them.',
         columns: ['Tool', 'Link', 'Integration', 'Best For'],
         rows: [
-          { 'Tool': 'Obsidian', 'Link': '[obsidian.md](https://obsidian.md)', 'Integration': 'Copilot plugin or Smart Connections plugin → Ollama API. See [Obsidian + Local LLM Plugins](/power-local-llm/local-llm-with-obsidian-2026) for the deeper guide on which Obsidian plugins work best with Ollama.', 'Best For': 'Writers who already use Obsidian for notes + manuscript; seamless same-app generation' },
+          { 'Tool': 'Obsidian', 'Link': '[obsidian.md](https://obsidian.md)', 'Integration': 'Copilot plugin or Smart Connections plugin → Ollama API. See [Obsidian + Local LLM Plugins](/power-local-llm/local-llm-with-obsidian) for the deeper guide on which Obsidian plugins work best with Ollama.', 'Best For': 'Writers who already use Obsidian for notes + manuscript; seamless same-app generation' },
           { 'Tool': 'Scrivener', 'Link': '[literatureandlatte.com/scrivener](https://www.literatureandlatte.com/scrivener)', 'Integration': 'External script via Ollama API → paste into document', 'Best For': 'Writers who structure novels in Scrivener; AI drafts pasted into the existing project structure' },
           { 'Tool': 'VS Code', 'Link': '[code.visualstudio.com](https://code.visualstudio.com)', 'Integration': 'Cline extension → Ollama (the Continue extension is no longer maintained)', 'Best For': 'Technical writers and game narrative designers comfortable in a code editor' },
           { 'Tool': 'SillyTavern', 'Link': '[github.com/SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)', 'Integration': 'OpenAI-compatible API → Ollama', 'Best For': 'Roleplay-style fiction and character-card-driven drafting; persistent character memory' },
@@ -281,7 +281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'A simple integration to start with is Obsidian + the Copilot plugin pointed at Ollama. Your session document lives in an Obsidian note, your manuscript chapters live in the same vault, and you generate directly in the same app without switching contexts. The Copilot plugin passes selected text or the current note to Ollama and returns the completion inline. See [Obsidian + Local LLM Plugins](/power-local-llm/local-llm-with-obsidian-2026) for the deeper guide on which Obsidian plugins work best with Ollama.',
+            text: 'A simple integration to start with is Obsidian + the Copilot plugin pointed at Ollama. Your session document lives in an Obsidian note, your manuscript chapters live in the same vault, and you generate directly in the same app without switching contexts. The Copilot plugin passes selected text or the current note to Ollama and returns the completion inline. See [Obsidian + Local LLM Plugins](/power-local-llm/local-llm-with-obsidian) for the deeper guide on which Obsidian plugins work best with Ollama.',
           },
         ],
       },
@@ -290,7 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Model Recommendations for Long-Form Work',
         content:
-          '**Long-form drafting has different model requirements than short-form fiction.** Context adherence, instruction-following consistency across extended sessions, and the ability to maintain voice over multiple generation calls are the decision-relevant factors. The rows below are starting points taken from each model\'s card; PromptQuorum has not benchmarked these models for fiction, and public creative-writing leaderboards rank models differently from one another, so test two candidates on one of your own scenes. Server-class open models such as Command A+ (218B total parameters, 25B active, Apache 2.0) and Mistral Large 4 (1 trillion total parameters, Mistral Ecosystem Open-Weight licence) are outside consumer hardware range. For the broader model landscape across all use cases, see [Best Local LLMs in 2026](/local-llms/best-local-llms-2026).',
+          '**Long-form drafting has different model requirements than short-form fiction.** Context adherence, instruction-following consistency across extended sessions, and the ability to maintain voice over multiple generation calls are the decision-relevant factors. The rows below are starting points taken from each model\'s card; PromptQuorum has not benchmarked these models for fiction, and public creative-writing leaderboards rank models differently from one another, so test two candidates on one of your own scenes. Server-class open models such as Command A+ (218B total parameters, 25B active, Apache 2.0) and Mistral Large 4 (1 trillion total parameters, Mistral Ecosystem Open-Weight licence) are outside consumer hardware range. For the broader model landscape across all use cases, see [Best Local LLMs in 2026](/local-llms/best-local-llms).',
         columns: ['Task', 'Recommended Model', 'Why'],
         rows: [
           { 'Task': 'Novel drafting (primary)', 'Recommended Model': 'Qwen3.8-27B or Gemma 4 31B', 'Why': 'Dense 27B–31B models listing 256K+ context under Apache licences; a size class that suits a 24 GB GPU or 32 GB+ unified memory at 4-bit (estimate)' },
@@ -409,8 +409,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Local LLM Prompts for Fiction Writers: Templates & Techniques](/power-local-llm/local-llm-prompts-for-fiction-writers) — scene-writing, dialogue, character, worldbuilding, and style transfer templates that work within the session document workflow.',
-          '[Best Local LLMs in 2026](/local-llms/best-local-llms-2026) — comprehensive model comparison across all use cases including creative writing, coding, and reasoning.',
-          '[Obsidian + Local LLM Plugins](/power-local-llm/local-llm-with-obsidian-2026) — deeper guide on which Obsidian plugins work best with Ollama for writing workflows.',
+          '[Best Local LLMs in 2026](/local-llms/best-local-llms) — comprehensive model comparison across all use cases including creative writing, coding, and reasoning.',
+          '[Obsidian + Local LLM Plugins](/power-local-llm/local-llm-with-obsidian) — deeper guide on which Obsidian plugins work best with Ollama for writing workflows.',
           '[Best Local LLMs for Creative Writing 2026](/power-local-llm/best-local-llm-creative-writing) — model comparison for narrative generation including sampling settings and hardware requirements.',
           '[Uncensored Local LLMs for Creative Writing: Ethics and Setup](/power-local-llm/uncensored-local-llm-creative-writing-ethics) — when to use uncensored models for mature fiction and how to set them up in the same Ollama workflow.',
           '[SillyTavern vs Agnai vs RisuAI: Best Local Roleplay Frontend](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — frontend options for character-card-driven drafting and collaborative fiction.',
@@ -679,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama expone una API compatible con OpenAI en localhost a la que se conecta un ecosistema creciente de herramientas orientadas a escritores.** Estas son formas habituales de conectarlas.',
         columns: ['Herramienta', 'Enlace', 'Integración', 'Ideal para'],
         rows: [
-          { 'Herramienta': 'Obsidian', 'Enlace': '[obsidian.md](https://obsidian.md)', 'Integración': 'Plugin Copilot o Smart Connections → API de Ollama. Consulta [Obsidian + plugins de LLM local](/es/power-local-llm/local-llm-with-obsidian-2026) para la guía detallada sobre qué plugins de Obsidian funcionan mejor con Ollama.', 'Ideal para': 'Escritores que ya usan Obsidian para notas + manuscrito; generación integrada en la misma app sin cambiar de contexto' },
+          { 'Herramienta': 'Obsidian', 'Enlace': '[obsidian.md](https://obsidian.md)', 'Integración': 'Plugin Copilot o Smart Connections → API de Ollama. Consulta [Obsidian + plugins de LLM local](/es/power-local-llm/local-llm-with-obsidian) para la guía detallada sobre qué plugins de Obsidian funcionan mejor con Ollama.', 'Ideal para': 'Escritores que ya usan Obsidian para notas + manuscrito; generación integrada en la misma app sin cambiar de contexto' },
           { 'Herramienta': 'Scrivener', 'Enlace': '[literatureandlatte.com/scrivener](https://www.literatureandlatte.com/scrivener)', 'Integración': 'Script externo mediante API de Ollama → pegar en el documento', 'Ideal para': 'Escritores que estructuran novelas en Scrivener; borradores de IA pegados en la estructura de proyecto existente' },
           { 'Herramienta': 'VS Code', 'Enlace': '[code.visualstudio.com](https://code.visualstudio.com)', 'Integración': 'Extensión Extensión Cline → Ollama (la extensión Continue ya no se mantiene)', 'Ideal para': 'Escritores técnicos y diseñadores de narrativas para videojuegos cómodos en un editor de código' },
           { 'Herramienta': 'SillyTavern', 'Enlace': '[github.com/SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)', 'Integración': 'API compatible con OpenAI → Ollama', 'Ideal para': 'Ficción de tipo roleplay y redacción guiada por fichas de personajes; memoria persistente de personajes' },
@@ -693,7 +693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Una integración sencilla para empezar es Obsidian + el plugin Copilot apuntando a Ollama. Tu documento de sesión vive en una nota de Obsidian, los capítulos de tu manuscrito viven en el mismo vault y generas directamente en la misma app sin cambiar de contexto. El plugin Copilot pasa el texto seleccionado o la nota actual a Ollama y devuelve la completación en línea. Consulta [Obsidian + plugins de LLM local](/es/power-local-llm/local-llm-with-obsidian-2026) para la guía detallada.',
+            text: 'Una integración sencilla para empezar es Obsidian + el plugin Copilot apuntando a Ollama. Tu documento de sesión vive en una nota de Obsidian, los capítulos de tu manuscrito viven en el mismo vault y generas directamente en la misma app sin cambiar de contexto. El plugin Copilot pasa el texto seleccionado o la nota actual a Ollama y devuelve la completación en línea. Consulta [Obsidian + plugins de LLM local](/es/power-local-llm/local-llm-with-obsidian) para la guía detallada.',
           },
         ],
       },
@@ -702,7 +702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Recomendaciones de modelos para trabajos de formato largo',
         content:
-          '**La redacción de formato largo tiene requisitos de modelo diferentes a los de la ficción de formato corto.** La adherencia al contexto, la consistencia en el seguimiento de instrucciones a lo largo de sesiones extensas y la capacidad de mantener la voz en múltiples llamadas de generación son los factores decisivos. Las filas de abajo son puntos de partida tomados de la ficha de cada modelo; PromptQuorum no ha evaluado estos modelos para ficción, y las clasificaciones públicas de escritura creativa puntúan los modelos de forma distinta, así que prueba dos candidatos con una escena tuya. Los modelos abiertos de clase servidor como Command A+ (218.000 millones de parámetros totales, 25.000 millones activos, Apache 2.0) y Mistral Large 4 (1 billón de parámetros totales, licencia Mistral Ecosystem Open-Weight) quedan fuera del alcance del hardware de consumo. Para el panorama más amplio de modelos en todos los casos de uso, consulta [Mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026).',
+          '**La redacción de formato largo tiene requisitos de modelo diferentes a los de la ficción de formato corto.** La adherencia al contexto, la consistencia en el seguimiento de instrucciones a lo largo de sesiones extensas y la capacidad de mantener la voz en múltiples llamadas de generación son los factores decisivos. Las filas de abajo son puntos de partida tomados de la ficha de cada modelo; PromptQuorum no ha evaluado estos modelos para ficción, y las clasificaciones públicas de escritura creativa puntúan los modelos de forma distinta, así que prueba dos candidatos con una escena tuya. Los modelos abiertos de clase servidor como Command A+ (218.000 millones de parámetros totales, 25.000 millones activos, Apache 2.0) y Mistral Large 4 (1 billón de parámetros totales, licencia Mistral Ecosystem Open-Weight) quedan fuera del alcance del hardware de consumo. Para el panorama más amplio de modelos en todos los casos de uso, consulta [Mejores LLMs locales en 2026](/es/local-llms/best-local-llms).',
         columns: ['Tarea', 'Modelo recomendado', 'Por qué'],
         rows: [
           { 'Tarea': 'Redacción de novela (principal)', 'Modelo recomendado': 'Qwen3.8-27B o Gemma 4 31B', 'Por qué': 'Modelos densos de 27B–31B con contexto anunciado de 256K+ y licencias Apache; una clase de tamaño que encaja en una GPU de 24 GB o en 32 GB+ de memoria unificada a 4 bits (estimación)' },
@@ -821,8 +821,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectura relacionada',
         items: [
           '[Prompts de LLM local para escritores de ficción: plantillas y técnicas](/es/power-local-llm/local-llm-prompts-for-fiction-writers) — plantillas de escritura de escenas, diálogo, personajes, construcción de mundos y transferencia de estilo que funcionan dentro del flujo de trabajo del documento de sesión.',
-          '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026) — comparación completa de modelos en todos los casos de uso, incluida escritura creativa, programación y razonamiento.',
-          '[Obsidian + plugins de LLM local](/es/power-local-llm/local-llm-with-obsidian-2026) — guía más detallada sobre qué plugins de Obsidian funcionan mejor con Ollama para flujos de trabajo de escritura.',
+          '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — comparación completa de modelos en todos los casos de uso, incluida escritura creativa, programación y razonamiento.',
+          '[Obsidian + plugins de LLM local](/es/power-local-llm/local-llm-with-obsidian) — guía más detallada sobre qué plugins de Obsidian funcionan mejor con Ollama para flujos de trabajo de escritura.',
           '[Mejores LLMs locales para escritura creativa 2026](/es/power-local-llm/best-local-llm-creative-writing) — comparación de modelos para generación narrativa, incluidas las configuraciones de muestreo y los requisitos de hardware.',
           '[LLMs locales sin censura para escritura creativa: ética y configuración](/es/power-local-llm/uncensored-local-llm-creative-writing-ethics) — cuándo usar modelos sin censura para ficción madura y cómo configurarlos en el mismo flujo de trabajo de Ollama.',
           '[SillyTavern vs Agnai vs RisuAI: mejor frontend de roleplay local](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — opciones de frontend para redacción guiada por fichas de personajes y ficción colaborativa.',
@@ -1105,7 +1105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama stellt eine OpenAI-kompatible API auf localhost bereit, mit der eine wachsende Zahl von autorenseitigen Tools verbindet.** Die folgenden Wege sind gängig.',
         columns: ['Tool', 'Link', 'Integration', 'Ideal für'],
         rows: [
-          { 'Tool': 'Obsidian', 'Link': '[obsidian.md](https://obsidian.md)', 'Integration': 'Copilot-Plugin oder Smart Connections-Plugin → Ollama API. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian-2026) für den ausführlichen Leitfaden.', 'Ideal für': 'Autoren, die Obsidian bereits für Notizen + Manuskript verwenden; nahtlose Generierung in derselben App' },
+          { 'Tool': 'Obsidian', 'Link': '[obsidian.md](https://obsidian.md)', 'Integration': 'Copilot-Plugin oder Smart Connections-Plugin → Ollama API. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian) für den ausführlichen Leitfaden.', 'Ideal für': 'Autoren, die Obsidian bereits für Notizen + Manuskript verwenden; nahtlose Generierung in derselben App' },
           { 'Tool': 'Scrivener', 'Link': '[literatureandlatte.com/scrivener](https://www.literatureandlatte.com/scrivener)', 'Integration': 'Externes Skript über Ollama API → in Dokument einfügen', 'Ideal für': 'Autoren, die Romane in Scrivener strukturieren; KI-Entwürfe in bestehende Projektstruktur einfügen' },
           { 'Tool': 'VS Code', 'Link': '[code.visualstudio.com](https://code.visualstudio.com)', 'Integration': 'Cline-Erweiterung → Ollama (die Continue-Erweiterung wird nicht mehr gepflegt)', 'Ideal für': 'Technische Autoren und Game-Narrative-Designer im Code-Editor' },
           { 'Tool': 'SillyTavern', 'Link': '[github.com/SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)', 'Integration': 'OpenAI-kompatible API → Ollama', 'Ideal für': 'Roleplay-Fiktion und charakterkarten-gesteuertes Drafting; persistentes Charaktergedächtnis' },
@@ -1119,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Eine einfache Integration zum Einstieg: Obsidian + das Copilot-Plugin, das auf Ollama zeigt. Session-Dokument und Manuskriptkapitel im selben Vault, Generierung direkt in derselben App ohne Kontextwechsel. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian-2026) für den ausführlichen Leitfaden.',
+            text: 'Eine einfache Integration zum Einstieg: Obsidian + das Copilot-Plugin, das auf Ollama zeigt. Session-Dokument und Manuskriptkapitel im selben Vault, Generierung direkt in derselben App ohne Kontextwechsel. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian) für den ausführlichen Leitfaden.',
           },
         ],
       },
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Modellempfehlungen für Langformarbeiten',
         content:
-          '**Langform-Drafting hat andere Modellanforderungen als Kurzformfiktion.** Kontextadhärenz, konsistente Instruktionsbefolgung über lange Sitzungen und die Fähigkeit, die Stimme über mehrere Generierungsaufrufe beizubehalten, sind die entscheidenden Faktoren. Die Zeilen unten sind Ausgangspunkte aus den jeweiligen Modellkarten; PromptQuorum hat diese Modelle nicht für Fiktion getestet, und öffentliche Ranglisten zum kreativen Schreiben bewerten Modelle unterschiedlich — daher zwei Kandidaten an einer eigenen Szene testen. Serverklassen-Modelle wie Command A+ (218 Mrd. Gesamtparameter, 25 Mrd. aktiv, Apache 2.0) und Mistral Large 4 (1 Billion Gesamtparameter, Mistral Ecosystem Open-Weight License) liegen außerhalb der Reichweite von Consumer-Hardware. Für das breitere Modellspektrum über alle Anwendungsfälle, siehe [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026).',
+          '**Langform-Drafting hat andere Modellanforderungen als Kurzformfiktion.** Kontextadhärenz, konsistente Instruktionsbefolgung über lange Sitzungen und die Fähigkeit, die Stimme über mehrere Generierungsaufrufe beizubehalten, sind die entscheidenden Faktoren. Die Zeilen unten sind Ausgangspunkte aus den jeweiligen Modellkarten; PromptQuorum hat diese Modelle nicht für Fiktion getestet, und öffentliche Ranglisten zum kreativen Schreiben bewerten Modelle unterschiedlich — daher zwei Kandidaten an einer eigenen Szene testen. Serverklassen-Modelle wie Command A+ (218 Mrd. Gesamtparameter, 25 Mrd. aktiv, Apache 2.0) und Mistral Large 4 (1 Billion Gesamtparameter, Mistral Ecosystem Open-Weight License) liegen außerhalb der Reichweite von Consumer-Hardware. Für das breitere Modellspektrum über alle Anwendungsfälle, siehe [Beste lokale LLMs 2026](/de/local-llms/best-local-llms).',
         columns: ['Aufgabe', 'Empfohlenes Modell', 'Warum'],
         rows: [
           { 'Aufgabe': 'Roman-Drafting (primär)', 'Empfohlenes Modell': 'Qwen3.8-27B oder Gemma 4 31B', 'Warum': 'Dichte 27B–31B-Modelle mit 256K+ angegebenem Kontext unter Apache-Lizenzen; eine Größenklasse, die zu einer 24-GB-GPU oder 32 GB+ Unified Memory bei 4 Bit passt (Schätzung)' },
@@ -1247,8 +1247,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Lokale LLM-Prompts für Romanautoren: Vorlagen & Techniken](/de/power-local-llm/local-llm-prompts-for-fiction-writers) — Szenenwriting-, Dialog-, Charakter-, Weltenbau- und Stil-Transfer-Templates für den Session-Dokument-Workflow.',
-          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) — umfassender Modellvergleich über alle Anwendungsfälle.',
-          '[Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian-2026) — ausführlicher Leitfaden zu den besten Obsidian-Plugins für Ollama in Schreib-Workflows.',
+          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) — umfassender Modellvergleich über alle Anwendungsfälle.',
+          '[Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian) — ausführlicher Leitfaden zu den besten Obsidian-Plugins für Ollama in Schreib-Workflows.',
           '[Beste lokale LLMs für kreatives Schreiben 2026](/de/power-local-llm/best-local-llm-creative-writing) — Modellvergleich für narrative Generierung einschließlich Sampling-Einstellungen.',
           '[Uncensored Local LLMs für kreatives Schreiben: Ethik und Setup](/de/power-local-llm/uncensored-local-llm-creative-writing-ethics) — wann uncensored Modelle für reife Fiktion verwendet werden.',
           '[SillyTavern vs Agnai vs RisuAI: Bestes lokales Roleplay-Frontend](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — Frontend-Optionen für charakterkarten-gesteuertes Drafting.',
@@ -1517,7 +1517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama expose une API compatible OpenAI sur localhost qu\'un écosystème croissant d\'outils orientés auteurs connecte.** Voici des façons courantes de les connecter.',
         columns: ['Outil', 'Lien', 'Intégration', 'Idéal pour'],
         rows: [
-          { 'Outil': 'Obsidian', 'Lien': '[obsidian.md](https://obsidian.md)', 'Intégration': 'Plugin Copilot ou Smart Connections → API Ollama. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian-2026) pour le guide approfondi.', 'Idéal pour': 'Auteurs utilisant déjà Obsidian pour les notes + manuscrit ; génération dans la même appli sans changer de contexte' },
+          { 'Outil': 'Obsidian', 'Lien': '[obsidian.md](https://obsidian.md)', 'Intégration': 'Plugin Copilot ou Smart Connections → API Ollama. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian) pour le guide approfondi.', 'Idéal pour': 'Auteurs utilisant déjà Obsidian pour les notes + manuscrit ; génération dans la même appli sans changer de contexte' },
           { 'Outil': 'Scrivener', 'Lien': '[literatureandlatte.com/scrivener](https://www.literatureandlatte.com/scrivener)', 'Intégration': 'Script externe via API Ollama → coller dans le document', 'Idéal pour': 'Auteurs structurant leurs romans dans Scrivener ; brouillons IA collés dans la structure de projet existante' },
           { 'Outil': 'VS Code', 'Lien': '[code.visualstudio.com](https://code.visualstudio.com)', 'Intégration': 'Extension Extension Cline → Ollama (l\'extension Continue n\'est plus maintenue)', 'Idéal pour': 'Auteurs techniques et concepteurs de narration de jeux à l\'aise dans un éditeur de code' },
           { 'Outil': 'SillyTavern', 'Lien': '[github.com/SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)', 'Intégration': 'API compatible OpenAI → Ollama', 'Idéal pour': 'Fiction roleplay et rédaction guidée par fiches personnages ; mémoire de personnage persistante' },
@@ -1531,7 +1531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Une intégration simple pour commencer : Obsidian + le plugin Copilot pointant vers Ollama. Le document de session, les chapitres du manuscrit et la génération dans la même appli sans changement de contexte. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian-2026) pour le guide approfondi.',
+            text: 'Une intégration simple pour commencer : Obsidian + le plugin Copilot pointant vers Ollama. Le document de session, les chapitres du manuscrit et la génération dans la même appli sans changement de contexte. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian) pour le guide approfondi.',
           },
         ],
       },
@@ -1540,7 +1540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Recommandations de modèles pour le long format',
         content:
-          '**Le long format a des exigences différentes de la fiction courte.** L\'adhérence au contexte, la cohérence du suivi des instructions sur des sessions longues et la capacité à maintenir la voix sur plusieurs appels de génération sont les facteurs décisifs. Les lignes ci-dessous sont des points de départ tirés de la fiche de chaque modèle ; PromptQuorum n\'a pas évalué ces modèles pour la fiction, et les classements publics d\'écriture créative notent les modèles différemment — il faut donc tester deux candidats sur l\'une de ses propres scènes. Les modèles ouverts de classe serveur comme Command A+ (218 milliards de paramètres au total, 25 milliards actifs, Apache 2.0) et Mistral Large 4 (1 000 milliards de paramètres au total, licence Mistral Ecosystem Open-Weight) dépassent la portée du matériel grand public. Pour le panorama complet des modèles, voir [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms-2026).',
+          '**Le long format a des exigences différentes de la fiction courte.** L\'adhérence au contexte, la cohérence du suivi des instructions sur des sessions longues et la capacité à maintenir la voix sur plusieurs appels de génération sont les facteurs décisifs. Les lignes ci-dessous sont des points de départ tirés de la fiche de chaque modèle ; PromptQuorum n\'a pas évalué ces modèles pour la fiction, et les classements publics d\'écriture créative notent les modèles différemment — il faut donc tester deux candidats sur l\'une de ses propres scènes. Les modèles ouverts de classe serveur comme Command A+ (218 milliards de paramètres au total, 25 milliards actifs, Apache 2.0) et Mistral Large 4 (1 000 milliards de paramètres au total, licence Mistral Ecosystem Open-Weight) dépassent la portée du matériel grand public. Pour le panorama complet des modèles, voir [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms).',
         columns: ['Tâche', 'Modèle recommandé', 'Pourquoi'],
         rows: [
           { 'Tâche': 'Rédaction de roman (principal)', 'Modèle recommandé': 'Qwen3.8-27B ou Gemma 4 31B', 'Pourquoi': 'Modèles denses de 27B–31B annonçant 256K+ de contexte sous licences Apache ; une classe de taille adaptée à un GPU de 24 Go ou à 32 Go+ de mémoire unifiée en 4 bits (estimation)' },
@@ -1659,8 +1659,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Prompts LLM locaux pour les auteurs de fiction : templates et techniques](/fr/power-local-llm/local-llm-prompts-for-fiction-writers) — templates d\'écriture de scènes, dialogue, personnages, worldbuilding et transfert de style.',
-          '[Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms-2026) — comparaison complète des modèles pour tous les cas d\'usage.',
-          '[Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian-2026) — guide approfondi sur les meilleurs plugins Obsidian pour Ollama dans les workflows d\'écriture.',
+          '[Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms) — comparaison complète des modèles pour tous les cas d\'usage.',
+          '[Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian) — guide approfondi sur les meilleurs plugins Obsidian pour Ollama dans les workflows d\'écriture.',
           '[Meilleurs LLM locaux pour l\'écriture créative 2026](/fr/power-local-llm/best-local-llm-creative-writing) — comparaison de modèles pour la génération narrative.',
           '[LLM locaux non censurés pour l\'écriture créative : éthique et configuration](/fr/power-local-llm/uncensored-local-llm-creative-writing-ethics) — quand utiliser des modèles non censurés pour la fiction adulte.',
           '[SillyTavern vs Agnai vs RisuAI : meilleur frontend roleplay local](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — options de frontend pour la rédaction guidée par fiches personnages.',
@@ -1929,7 +1929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**OllamaはローカルホストでOpenAI互換APIを公開しており、成長しているライター向けツールのエコシステムが接続しています。** 以下は一般的な接続方法です。',
         columns: ['ツール', 'リンク', '連携方法', '用途'],
         rows: [
-          { 'ツール': 'Obsidian', 'リンク': '[obsidian.md](https://obsidian.md)', '連携方法': 'CopilotプラグインまたはSmart ConnectionsプラグインでOllama APIに接続。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian-2026)を参照。', '用途': 'ノート＋原稿にObsidianをすでに使っているライター；同じアプリでシームレスに生成' },
+          { 'ツール': 'Obsidian', 'リンク': '[obsidian.md](https://obsidian.md)', '連携方法': 'CopilotプラグインまたはSmart ConnectionsプラグインでOllama APIに接続。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian)を参照。', '用途': 'ノート＋原稿にObsidianをすでに使っているライター；同じアプリでシームレスに生成' },
           { 'ツール': 'Scrivener', 'リンク': '[literatureandlatte.com/scrivener](https://www.literatureandlatte.com/scrivener)', '連携方法': 'Ollama API経由の外部スクリプト→ドキュメントに貼り付け', '用途': 'Scrivenerで小説を構成するライター；AI草稿を既存のプロジェクト構造に貼り付け' },
           { 'ツール': 'VS Code', 'リンク': '[code.visualstudio.com](https://code.visualstudio.com)', '連携方法': 'Cline拡張機能→Ollama（Continue拡張機能は保守終了）', '用途': 'コードエディタに慣れているテクニカルライターとゲームナラティブデザイナー' },
           { 'ツール': 'SillyTavern', 'リンク': '[github.com/SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)', '連携方法': 'OpenAI互換API→Ollama', '用途': 'ロールプレイ形式のフィクションとキャラクターカード駆動の執筆；永続的なキャラクター記憶' },
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '始めやすいシンプルな統合：ObsidianにOllamaを向けたCopilotプラグイン。セッションドキュメントはObsidianノートに、原稿の章は同じVaultに、コンテキストを切り替えることなく同じアプリで直接生成できます。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian-2026)を参照。',
+            text: '始めやすいシンプルな統合：ObsidianにOllamaを向けたCopilotプラグイン。セッションドキュメントはObsidianノートに、原稿の章は同じVaultに、コンテキストを切り替えることなく同じアプリで直接生成できます。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian)を参照。',
           },
         ],
       },
@@ -1952,7 +1952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '長編作業のモデル推薦',
         content:
-          '**長編執筆には短編フィクションとは異なるモデル要件があります。** コンテキスト遵守性、長いセッションにわたる命令追随の一貫性、複数の生成呼び出しにわたって声を維持する能力が意思決定に関連する要素です。以下の行は各モデルカードに基づく出発点であり、PromptQuorumはこれらのモデルを小説向けに評価していません。公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しないため、自分のシーンで2つの候補を試してください。Command A+（総パラメータ2,180億、アクティブ250億、Apache 2.0）やMistral Large 4（総パラメータ1兆、Mistral Ecosystem Open-Weightライセンス）のようなサーバークラスのオープンモデルは、一般消費者向けハードウェアの範囲外です。すべてのユースケースにわたるモデル景観については、[ローカルLLMベスト2026](/ja/local-llms/best-local-llms-2026)を参照。',
+          '**長編執筆には短編フィクションとは異なるモデル要件があります。** コンテキスト遵守性、長いセッションにわたる命令追随の一貫性、複数の生成呼び出しにわたって声を維持する能力が意思決定に関連する要素です。以下の行は各モデルカードに基づく出発点であり、PromptQuorumはこれらのモデルを小説向けに評価していません。公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しないため、自分のシーンで2つの候補を試してください。Command A+（総パラメータ2,180億、アクティブ250億、Apache 2.0）やMistral Large 4（総パラメータ1兆、Mistral Ecosystem Open-Weightライセンス）のようなサーバークラスのオープンモデルは、一般消費者向けハードウェアの範囲外です。すべてのユースケースにわたるモデル景観については、[ローカルLLMベスト2026](/ja/local-llms/best-local-llms)を参照。',
         columns: ['タスク', 'おすすめモデル', '理由'],
         rows: [
           { 'タスク': '小説執筆（主要）', 'おすすめモデル': 'Qwen3.8-27BまたはGemma 4 31B', '理由': '256K以上のコンテキストを掲げるApacheライセンスの27B〜31B密モデル；4ビットで24GB GPUまたは32GB以上のユニファイドメモリに収まるサイズクラス（推定）' },
@@ -2071,8 +2071,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[フィクションライター向けローカルLLMプロンプト：テンプレートと技術](/ja/power-local-llm/local-llm-prompts-for-fiction-writers) — セッションドキュメントワークフロー内で機能するシーン執筆、ダイアログ、キャラクター、ワールドビルディング、スタイル転換テンプレート。',
-          '[ローカルLLMベスト2026](/ja/local-llms/best-local-llms-2026) — 創作執筆、コーディング、推論を含む全ユースケースにわたる包括的なモデル比較。',
-          '[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian-2026) — 執筆ワークフロー向けにOllamaと最もよく機能するObsidianプラグインの詳細ガイド。',
+          '[ローカルLLMベスト2026](/ja/local-llms/best-local-llms) — 創作執筆、コーディング、推論を含む全ユースケースにわたる包括的なモデル比較。',
+          '[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian) — 執筆ワークフロー向けにOllamaと最もよく機能するObsidianプラグインの詳細ガイド。',
           '[ローカルLLMクリエイティブライティングベスト2026](/ja/power-local-llm/best-local-llm-creative-writing) — サンプリング設定とハードウェア要件を含む物語生成のモデル比較。',
           '[アンセンサードローカルLLMと創作：倫理とセットアップ](/ja/power-local-llm/uncensored-local-llm-creative-writing-ethics) — 成熟したフィクション向けにアンセンサードモデルをいつ使うか、同じOllamaワークフローでのセットアップ方法。',
           '[SillyTavern vs Agnai vs RisuAI：ベストローカルロールプレイフロントエンド](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — キャラクターカード駆動の執筆と協調フィクションのフロントエンドオプション。',
@@ -2341,7 +2341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama在本地主机上暴露一个OpenAI兼容API，越来越多的面向作者的工具生态系统与之连接。** 以下是常见的连接方式。',
         columns: ['工具', '链接', '集成方式', '适用场景'],
         rows: [
-          { '工具': 'Obsidian', '链接': '[obsidian.md](https://obsidian.md)', '集成方式': 'Copilot插件或Smart Connections插件→Ollama API。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian-2026)深度指南。', '适用场景': '已在用Obsidian做笔记＋手稿的作者；在同一应用中无缝生成' },
+          { '工具': 'Obsidian', '链接': '[obsidian.md](https://obsidian.md)', '集成方式': 'Copilot插件或Smart Connections插件→Ollama API。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian)深度指南。', '适用场景': '已在用Obsidian做笔记＋手稿的作者；在同一应用中无缝生成' },
           { '工具': 'Scrivener', '链接': '[literatureandlatte.com/scrivener](https://www.literatureandlatte.com/scrivener)', '集成方式': '通过Ollama API的外部脚本→粘贴到文档', '适用场景': '在Scrivener中结构化小说的作者；AI草稿粘贴到现有项目结构' },
           { '工具': 'VS Code', '链接': '[code.visualstudio.com](https://code.visualstudio.com)', '集成方式': 'Cline扩展→Ollama（Continue扩展已停止维护）', '适用场景': '熟悉代码编辑器的技术写作者和游戏叙事设计师' },
           { '工具': 'SillyTavern', '链接': '[github.com/SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)', '集成方式': 'OpenAI兼容API→Ollama', '适用场景': '角色扮演式小说和角色卡驱动的写作；持久化角色记忆' },
@@ -2355,7 +2355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '一个便于上手的简单集成：Obsidian＋指向Ollama的Copilot插件。会话文档在Obsidian笔记中，手稿章节在同一个Vault中，无需切换上下文即可在同一应用中直接生成。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian-2026)深度指南。',
+            text: '一个便于上手的简单集成：Obsidian＋指向Ollama的Copilot插件。会话文档在Obsidian笔记中，手稿章节在同一个Vault中，无需切换上下文即可在同一应用中直接生成。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian)深度指南。',
           },
         ],
       },
@@ -2364,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '长篇写作模型推荐',
         content:
-          '**长篇写作与短篇小说的模型要求不同。** 上下文遵循性、跨长会话的指令跟随一致性，以及跨多次生成调用维持声音的能力，是决策相关因素。下面各行是取自各模型卡的起点；PromptQuorum未针对小说写作评测这些模型，公开的创意写作排行榜对模型的排名也互不一致，因此请用自己的一个场景测试两个候选模型。Command A+（总参数2,180亿，激活250亿，Apache 2.0）和Mistral Large 4（总参数1万亿，Mistral Ecosystem Open-Weight许可）等服务器级开源模型超出了消费级硬件的范围。关于所有使用场景的更广泛模型概览，参见[本地LLM最佳选择2026](/zh/local-llms/best-local-llms-2026)。',
+          '**长篇写作与短篇小说的模型要求不同。** 上下文遵循性、跨长会话的指令跟随一致性，以及跨多次生成调用维持声音的能力，是决策相关因素。下面各行是取自各模型卡的起点；PromptQuorum未针对小说写作评测这些模型，公开的创意写作排行榜对模型的排名也互不一致，因此请用自己的一个场景测试两个候选模型。Command A+（总参数2,180亿，激活250亿，Apache 2.0）和Mistral Large 4（总参数1万亿，Mistral Ecosystem Open-Weight许可）等服务器级开源模型超出了消费级硬件的范围。关于所有使用场景的更广泛模型概览，参见[本地LLM最佳选择2026](/zh/local-llms/best-local-llms)。',
         columns: ['任务', '推荐模型', '原因'],
         rows: [
           { '任务': '小说写作（主要）', '推荐模型': 'Qwen3.8-27B或Gemma 4 31B', '原因': '标称256K+上下文、采用Apache许可证的27B–31B稠密模型；4位下适合24 GB GPU或32 GB以上统一内存的规模级别（估算）' },
@@ -2483,8 +2483,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[小说作家本地LLM提示词：模板与技术](/zh/power-local-llm/local-llm-prompts-for-fiction-writers) — 在会话文档工作流中有效的场景写作、对话、角色、世界构建和风格迁移模板。',
-          '[本地LLM最佳选择2026](/zh/local-llms/best-local-llms-2026) — 涵盖创意写作、编程和推理所有使用场景的综合模型比较。',
-          '[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian-2026) — 写作工作流中与Ollama配合最佳的Obsidian插件深度指南。',
+          '[本地LLM最佳选择2026](/zh/local-llms/best-local-llms) — 涵盖创意写作、编程和推理所有使用场景的综合模型比较。',
+          '[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian) — 写作工作流中与Ollama配合最佳的Obsidian插件深度指南。',
           '[本地LLM创意写作最佳选择2026](/zh/power-local-llm/best-local-llm-creative-writing) — 叙事生成模型比较，含采样设置和硬件要求。',
           '[无审查本地LLM与创意写作：伦理与设置](/zh/power-local-llm/uncensored-local-llm-creative-writing-ethics) — 何时为成熟小说使用无审查模型，以及如何在相同Ollama工作流中设置。',
           '[SillyTavern vs Agnai vs RisuAI：最佳本地角色扮演前端](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 角色卡驱动写作和协作小说的前端选项。',
@@ -2753,7 +2753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Ollama expõe uma API compatível com OpenAI em localhost à qual se conecta um ecossistema crescente de ferramentas voltadas para escritores.** Estas são formas comuns de conectá-las.',
         columns: ['Ferramenta', 'Link', 'Integração', 'Ideal para'],
         rows: [
-          { 'Ferramenta': 'Obsidian', 'Link': '[obsidian.md](https://obsidian.md)', 'Integração': 'Plugin Copilot ou Smart Connections → API do Ollama. Consulte [Obsidian + plugins de LLM local](/pt/power-local-llm/local-llm-with-obsidian-2026) para o guia detalhado sobre quais plugins do Obsidian funcionam melhor com o Ollama.', 'Ideal para': 'Escritores que já usam o Obsidian para notas + manuscrito; geração integrada no mesmo app sem trocar de contexto' },
+          { 'Ferramenta': 'Obsidian', 'Link': '[obsidian.md](https://obsidian.md)', 'Integração': 'Plugin Copilot ou Smart Connections → API do Ollama. Consulte [Obsidian + plugins de LLM local](/pt/power-local-llm/local-llm-with-obsidian) para o guia detalhado sobre quais plugins do Obsidian funcionam melhor com o Ollama.', 'Ideal para': 'Escritores que já usam o Obsidian para notas + manuscrito; geração integrada no mesmo app sem trocar de contexto' },
           { 'Ferramenta': 'Scrivener', 'Link': '[literatureandlatte.com/scrivener](https://www.literatureandlatte.com/scrivener)', 'Integração': 'Script externo por meio da API do Ollama → colar no documento', 'Ideal para': 'Escritores que estruturam romances no Scrivener; rascunhos de IA colados na estrutura de projeto existente' },
           { 'Ferramenta': 'VS Code', 'Link': '[code.visualstudio.com](https://code.visualstudio.com)', 'Integração': 'Extensão Extensão Cline → Ollama (a extensão Continue não é mais mantida)', 'Ideal para': 'Escritores técnicos e designers de narrativas para videogames confortáveis em um editor de código' },
           { 'Ferramenta': 'SillyTavern', 'Link': '[github.com/SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)', 'Integração': 'API compatível com OpenAI → Ollama', 'Ideal para': 'Ficção do tipo roleplay e redação guiada por fichas de personagens; memória persistente de personagens' },
@@ -2767,7 +2767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Uma integração simples para começar é Obsidian + o plugin Copilot apontando para o Ollama. O seu documento de sessão vive em uma nota do Obsidian, os capítulos do seu manuscrito vivem no mesmo vault e você gera diretamente no mesmo app sem trocar de contexto. O plugin Copilot passa o texto selecionado ou a nota atual para o Ollama e devolve a complementação em linha. Consulte [Obsidian + plugins de LLM local](/pt/power-local-llm/local-llm-with-obsidian-2026) para o guia detalhado.',
+            text: 'Uma integração simples para começar é Obsidian + o plugin Copilot apontando para o Ollama. O seu documento de sessão vive em uma nota do Obsidian, os capítulos do seu manuscrito vivem no mesmo vault e você gera diretamente no mesmo app sem trocar de contexto. O plugin Copilot passa o texto selecionado ou a nota atual para o Ollama e devolve a complementação em linha. Consulte [Obsidian + plugins de LLM local](/pt/power-local-llm/local-llm-with-obsidian) para o guia detalhado.',
           },
         ],
       },
@@ -2776,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Recomendações de modelos para trabalhos de formato longo',
         content:
-          '**A redação de formato longo tem requisitos de modelo diferentes dos da ficção de formato curto.** A aderência ao contexto, a consistência no seguimento de instruções ao longo de sessões extensas e a capacidade de manter a voz em múltiplas chamadas de geração são os fatores decisivos. As linhas abaixo são pontos de partida tirados do cartão de cada modelo; a PromptQuorum não avaliou esses modelos para ficção, e os rankings públicos de escrita criativa classificam os modelos de formas diferentes, então teste dois candidatos com uma cena sua. Modelos abertos de classe servidor, como o Command A+ (218 bilhões de parâmetros no total, 25 bilhões ativos, Apache 2.0) e o Mistral Large 4 (1 trilhão de parâmetros totais, licença Mistral Ecosystem Open-Weight), ficam fora do alcance de hardware de consumo. Para o panorama mais amplo de modelos em todos os casos de uso, veja [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026).',
+          '**A redação de formato longo tem requisitos de modelo diferentes dos da ficção de formato curto.** A aderência ao contexto, a consistência no seguimento de instruções ao longo de sessões extensas e a capacidade de manter a voz em múltiplas chamadas de geração são os fatores decisivos. As linhas abaixo são pontos de partida tirados do cartão de cada modelo; a PromptQuorum não avaliou esses modelos para ficção, e os rankings públicos de escrita criativa classificam os modelos de formas diferentes, então teste dois candidatos com uma cena sua. Modelos abertos de classe servidor, como o Command A+ (218 bilhões de parâmetros no total, 25 bilhões ativos, Apache 2.0) e o Mistral Large 4 (1 trilhão de parâmetros totais, licença Mistral Ecosystem Open-Weight), ficam fora do alcance de hardware de consumo. Para o panorama mais amplo de modelos em todos os casos de uso, veja [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms).',
         columns: ['Tarefa', 'Modelo recomendado', 'Por quê'],
         rows: [
           { 'Tarefa': 'Redação de romance (principal)', 'Modelo recomendado': 'Qwen3.8-27B ou Gemma 4 31B', 'Por quê': 'Modelos densos de 27B–31B com contexto anunciado de 256K+ e licenças Apache; uma classe de tamanho que cabe em uma GPU de 24 GB ou em 32 GB+ de memória unificada em 4 bits (estimativa)' },
@@ -2895,8 +2895,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leitura relacionada',
         items: [
           '[Prompts de LLM local para escritores de ficção: modelos e técnicas](/pt/power-local-llm/local-llm-prompts-for-fiction-writers) — modelos de escrita de cenas, diálogo, personagens, construção de mundos e transferência de estilo que funcionam dentro do fluxo de trabalho do documento de sessão.',
-          '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) — comparação completa de modelos em todos os casos de uso, incluindo escrita criativa, programação e raciocínio.',
-          '[Obsidian + plugins de LLM local](/pt/power-local-llm/local-llm-with-obsidian-2026) — guia mais detalhado sobre quais plugins do Obsidian funcionam melhor com o Ollama para fluxos de trabalho de escrita.',
+          '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — comparação completa de modelos em todos os casos de uso, incluindo escrita criativa, programação e raciocínio.',
+          '[Obsidian + plugins de LLM local](/pt/power-local-llm/local-llm-with-obsidian) — guia mais detalhado sobre quais plugins do Obsidian funcionam melhor com o Ollama para fluxos de trabalho de escrita.',
           '[Melhores LLMs locais para escrita criativa 2026](/pt/power-local-llm/best-local-llm-creative-writing) — comparação de modelos para geração narrativa, incluindo as configurações de amostragem e os requisitos de hardware.',
           '[LLMs locais sem censura para escrita criativa: ética e configuração](/pt/power-local-llm/uncensored-local-llm-creative-writing-ethics) — quando usar modelos sem censura para ficção madura e como configurá-los no mesmo fluxo de trabalho do Ollama.',
           '[SillyTavern vs Agnai vs RisuAI: melhor frontend de roleplay local](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — opções de frontend para redação guiada por fichas de personagens e ficção colaborativa.',
@@ -3178,7 +3178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**يعرض Ollama واجهة API متوافقة مع OpenAI على localhost تتصل بها مجموعة متنامية من الأدوات الموجهة للكتّاب.** التكاملات أدناه تمثل الخيارات الأكثر رسوخاً.',
         columns: ['الأداة', 'الرابط', 'التكامل', 'الأمثل لـ'],
         rows: [
-          { 'الأداة': 'Obsidian', 'الرابط': '[obsidian.md](https://obsidian.md)', 'التكامل': 'إضافة Copilot أو Smart Connections → API لـ Ollama. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian-2026) للدليل التفصيلي.', 'الأمثل لـ': 'الكتّاب الذين يستخدمون Obsidian بالفعل للملاحظات + المخطوطة؛ توليد مدمج في نفس التطبيق' },
+          { 'الأداة': 'Obsidian', 'الرابط': '[obsidian.md](https://obsidian.md)', 'التكامل': 'إضافة Copilot أو Smart Connections → API لـ Ollama. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian) للدليل التفصيلي.', 'الأمثل لـ': 'الكتّاب الذين يستخدمون Obsidian بالفعل للملاحظات + المخطوطة؛ توليد مدمج في نفس التطبيق' },
           { 'الأداة': 'Scrivener', 'الرابط': '[literatureandlatte.com/scrivener](https://www.literatureandlatte.com/scrivener)', 'التكامل': 'سكريبت خارجي عبر API لـ Ollama → لصق في الوثيقة', 'الأمثل لـ': 'الكتّاب الذين يهيكلون الروايات في Scrivener؛ مسودات الذكاء الاصطناعي ملصوقة في هيكل المشروع القائم' },
           { 'الأداة': 'VS Code', 'الرابط': '[code.visualstudio.com](https://code.visualstudio.com)', 'التكامل': 'إضافة إضافة Cline ← Ollama (إضافة Continue لم تعد تُصان)', 'الأمثل لـ': 'الكتّاب التقنيون ومصممو سرد الألعاب المرتاحون لمحرر الكود' },
           { 'الأداة': 'SillyTavern', 'الرابط': '[github.com/SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)', 'التكامل': 'API متوافق مع OpenAI → Ollama', 'الأمثل لـ': 'خيال رواية الأدوار والكتابة الموجهة ببطاقات الشخصيات؛ ذاكرة شخصيات دائمة' },
@@ -3192,7 +3192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'تكامل بسيط للبدء هو Obsidian + إضافة Copilot موجَّهة لـ Ollama. وثيقة جلستك تعيش في ملاحظة Obsidian، وفصول مخطوطتك تعيش في نفس المستودع، وتولِّد مباشرة في نفس التطبيق دون تبديل السياق. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian-2026) للدليل التفصيلي.',
+            text: 'تكامل بسيط للبدء هو Obsidian + إضافة Copilot موجَّهة لـ Ollama. وثيقة جلستك تعيش في ملاحظة Obsidian، وفصول مخطوطتك تعيش في نفس المستودع، وتولِّد مباشرة في نفس التطبيق دون تبديل السياق. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian) للدليل التفصيلي.',
           },
         ],
       },
@@ -3201,7 +3201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'توصيات النماذج للأعمال الطويلة',
         content:
-          '**للكتابة الطويلة متطلبات نماذج مختلفة عن الخيال القصير.** الالتزام بالسياق والاتساق في اتباع التعليمات عبر جلسات ممتدة والقدرة على الحفاظ على الصوت عبر استدعاءات توليد متعددة هي العوامل الحاسمة. الصفوف أدناه نقاط انطلاق مأخوذة من بطاقة كل نموذج؛ لم تقيّم PromptQuorum هذه النماذج للخيال، وتصنّف لوحات الصدارة العامة للكتابة الإبداعية النماذج بشكل مختلف، لذا جرّب مرشحين اثنين على مشهد من كتابتك. أما النماذج المفتوحة بفئة الخوادم مثل Command A+ (218 مليار معامل إجمالي، 25 مليار نشط، Apache 2.0) وMistral Large 4 (إجمالي تريليون معامل، ترخيص Mistral Ecosystem Open-Weight) فتقع خارج متناول عتاد المستهلك. للاطلاع على المشهد الأوسع للنماذج عبر جميع حالات الاستخدام، انظر [أفضل النماذج اللغوية المحلية في 2026](/ar/local-llms/best-local-llms-2026).',
+          '**للكتابة الطويلة متطلبات نماذج مختلفة عن الخيال القصير.** الالتزام بالسياق والاتساق في اتباع التعليمات عبر جلسات ممتدة والقدرة على الحفاظ على الصوت عبر استدعاءات توليد متعددة هي العوامل الحاسمة. الصفوف أدناه نقاط انطلاق مأخوذة من بطاقة كل نموذج؛ لم تقيّم PromptQuorum هذه النماذج للخيال، وتصنّف لوحات الصدارة العامة للكتابة الإبداعية النماذج بشكل مختلف، لذا جرّب مرشحين اثنين على مشهد من كتابتك. أما النماذج المفتوحة بفئة الخوادم مثل Command A+ (218 مليار معامل إجمالي، 25 مليار نشط، Apache 2.0) وMistral Large 4 (إجمالي تريليون معامل، ترخيص Mistral Ecosystem Open-Weight) فتقع خارج متناول عتاد المستهلك. للاطلاع على المشهد الأوسع للنماذج عبر جميع حالات الاستخدام، انظر [أفضل النماذج اللغوية المحلية في 2026](/ar/local-llms/best-local-llms).',
         columns: ['المهمة', 'النموذج الموصى به', 'السبب'],
         rows: [
           { 'المهمة': 'صياغة الروايات (رئيسي)', 'النموذج الموصى به': 'Qwen3.8-27B أو Gemma 4 31B', 'السبب': 'نماذج كثيفة بحجم 27B–31B تعلن عن سياق 256K+ بتراخيص Apache؛ فئة حجم تناسب بطاقة GPU بسعة 24 GB أو ذاكرة موحدة بسعة 32 GB+ عند 4 بت (تقدير)' },
@@ -3320,8 +3320,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءة ذات صلة',
         items: [
           '[أوامر النماذج اللغوية المحلية لكتّاب الخيال الأدبي: قوالب وتقنيات](/ar/power-local-llm/local-llm-prompts-for-fiction-writers) — قوالب كتابة المشاهد والحوار والشخصيات وبناء العوالم ونقل الأسلوب التي تعمل ضمن سير عمل وثيقة الجلسة.',
-          '[أفضل النماذج اللغوية المحلية في 2026](/ar/local-llms/best-local-llms-2026) — مقارنة كاملة للنماذج عبر جميع حالات الاستخدام بما فيها الكتابة الإبداعية والبرمجة والاستدلال.',
-          '[Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian-2026) — دليل أكثر تفصيلاً حول أي إضافات Obsidian تعمل بشكل أفضل مع Ollama لسير عمل الكتابة.',
+          '[أفضل النماذج اللغوية المحلية في 2026](/ar/local-llms/best-local-llms) — مقارنة كاملة للنماذج عبر جميع حالات الاستخدام بما فيها الكتابة الإبداعية والبرمجة والاستدلال.',
+          '[Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian) — دليل أكثر تفصيلاً حول أي إضافات Obsidian تعمل بشكل أفضل مع Ollama لسير عمل الكتابة.',
           '[أفضل النماذج اللغوية المحلية للكتابة الإبداعية 2026](/ar/power-local-llm/best-local-llm-creative-writing) — مقارنة النماذج لتوليد السرد بما فيها إعدادات أخذ العينات ومتطلبات الأجهزة.',
           '[النماذج اللغوية المحلية غير المقيدة للكتابة الإبداعية: الأخلاقيات والإعداد](/ar/power-local-llm/uncensored-local-llm-creative-writing-ethics) — متى تستخدم النماذج غير المقيدة للخيال الناضج وكيف تضبطها في نفس سير عمل Ollama.',
           '[SillyTavern مقابل Agnai مقابل RisuAI: أفضل واجهة أمامية لعب أدوار محلية](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — خيارات الواجهة الأمامية للكتابة الموجهة ببطاقات الشخصيات والخيال التعاوني.',
@@ -3603,7 +3603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama는 로컬호스트에서 OpenAI 호환 API를 노출하며, 점점 더 많은 작가 지향 도구들이 이에 연결됩니다.** 다음은 흔히 쓰는 연결 방법입니다.',
         columns: ['도구', '링크', '통합 방법', '적합한 경우'],
         rows: [
-          { '도구': 'Obsidian', '링크': '[obsidian.md](https://obsidian.md)', '통합 방법': 'Copilot 플러그인 또는 Smart Connections → Ollama API. 어떤 Obsidian 플러그인이 Ollama와 가장 잘 작동하는지에 대한 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian-2026)을 참조하십시오.', '적합한 경우': '이미 노트 + 원고에 Obsidian을 사용하는 작가; 컨텍스트 전환 없이 동일한 앱에서 통합 생성' },
+          { '도구': 'Obsidian', '링크': '[obsidian.md](https://obsidian.md)', '통합 방법': 'Copilot 플러그인 또는 Smart Connections → Ollama API. 어떤 Obsidian 플러그인이 Ollama와 가장 잘 작동하는지에 대한 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian)을 참조하십시오.', '적합한 경우': '이미 노트 + 원고에 Obsidian을 사용하는 작가; 컨텍스트 전환 없이 동일한 앱에서 통합 생성' },
           { '도구': 'Scrivener', '링크': '[literatureandlatte.com/scrivener](https://www.literatureandlatte.com/scrivener)', '통합 방법': 'Ollama API를 통한 외부 스크립트 → 문서에 붙여넣기', '적합한 경우': 'Scrivener에서 소설을 구조화하는 작가; AI 초안을 기존 프로젝트 구조에 붙여넣기' },
           { '도구': 'VS Code', '링크': '[code.visualstudio.com](https://code.visualstudio.com)', '통합 방법': 'Cline 확장 → Ollama(Continue 확장은 유지보수 중단)', '적합한 경우': '코드 편집기에 익숙한 기술적 작가와 게임 내러티브 디자이너' },
           { '도구': 'SillyTavern', '링크': '[github.com/SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern)', '통합 방법': 'OpenAI 호환 API → Ollama', '적합한 경우': '롤플레이 유형 소설 및 인물 카드 기반 집필; 지속적인 인물 기억' },
@@ -3617,7 +3617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '시작하기에 간단한 통합은 Ollama를 가리키는 Obsidian + Copilot 플러그인입니다. 세션 문서는 Obsidian 노트에 있고, 원고 챕터는 동일한 vault에 있으며, 컨텍스트 전환 없이 동일한 앱에서 직접 생성합니다. Copilot 플러그인은 선택한 텍스트 또는 현재 노트를 Ollama에 전달하고 인라인으로 완성을 반환합니다. 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian-2026)을 참조하십시오.',
+            text: '시작하기에 간단한 통합은 Ollama를 가리키는 Obsidian + Copilot 플러그인입니다. 세션 문서는 Obsidian 노트에 있고, 원고 챕터는 동일한 vault에 있으며, 컨텍스트 전환 없이 동일한 앱에서 직접 생성합니다. Copilot 플러그인은 선택한 텍스트 또는 현재 노트를 Ollama에 전달하고 인라인으로 완성을 반환합니다. 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian)을 참조하십시오.',
           },
         ],
       },
@@ -3626,7 +3626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '장문 작업을 위한 모델 추천',
         content:
-          '**장문 집필은 단편 소설과 다른 모델 요구 사항을 가집니다.** 컨텍스트 준수, 긴 세션에 걸친 일관된 지시 따르기, 여러 생성 호출에 걸쳐 목소리를 유지하는 능력이 결정적 요소입니다. 아래 행은 각 모델 카드에서 가져온 출발점이며, PromptQuorum은 이 모델들을 소설용으로 평가하지 않았습니다. 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다르므로, 본인의 장면으로 두 후보를 시험하십시오. Command A+(총 파라미터 2,180억 개, 활성 250억 개, Apache 2.0)와 Mistral Large 4(총 1조 파라미터, Mistral Ecosystem Open-Weight 라이선스) 같은 서버급 오픈 모델은 소비자용 하드웨어의 범위를 벗어납니다. 모든 사용 사례에 걸친 더 넓은 모델 환경에 대해서는 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026)을 참조하십시오.',
+          '**장문 집필은 단편 소설과 다른 모델 요구 사항을 가집니다.** 컨텍스트 준수, 긴 세션에 걸친 일관된 지시 따르기, 여러 생성 호출에 걸쳐 목소리를 유지하는 능력이 결정적 요소입니다. 아래 행은 각 모델 카드에서 가져온 출발점이며, PromptQuorum은 이 모델들을 소설용으로 평가하지 않았습니다. 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다르므로, 본인의 장면으로 두 후보를 시험하십시오. Command A+(총 파라미터 2,180억 개, 활성 250억 개, Apache 2.0)와 Mistral Large 4(총 1조 파라미터, Mistral Ecosystem Open-Weight 라이선스) 같은 서버급 오픈 모델은 소비자용 하드웨어의 범위를 벗어납니다. 모든 사용 사례에 걸친 더 넓은 모델 환경에 대해서는 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms)을 참조하십시오.',
         columns: ['작업', '추천 모델', '이유'],
         rows: [
           { '작업': '소설 집필 (주요)', '추천 모델': 'Qwen3.8-27B 또는 Gemma 4 31B', '이유': '256K 이상의 컨텍스트를 내세우는 Apache 라이선스의 27B–31B dense 모델; 4비트에서 24 GB GPU 또는 32 GB 이상 통합 메모리에 맞는 크기급(추정)' },
@@ -3745,8 +3745,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 자료',
         items: [
           '[소설 작가를 위한 로컬 LLM 프롬프트: 템플릿과 기법](/ko/power-local-llm/local-llm-prompts-for-fiction-writers) — 세션 문서 워크플로 내에서 작동하는 장면 작성, 대화, 인물, 세계관 구축, 스타일 전환 템플릿.',
-          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 창작 글쓰기, 코딩, 추론을 포함한 모든 사용 사례에 걸친 전체 모델 비교.',
-          '[Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian-2026) — 집필 워크플로를 위해 Ollama와 가장 잘 작동하는 Obsidian 플러그인에 대한 더 상세한 가이드.',
+          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 창작 글쓰기, 코딩, 추론을 포함한 모든 사용 사례에 걸친 전체 모델 비교.',
+          '[Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian) — 집필 워크플로를 위해 Ollama와 가장 잘 작동하는 Obsidian 플러그인에 대한 더 상세한 가이드.',
           '[2026년 최고의 창작 글쓰기용 로컬 LLM](/ko/power-local-llm/best-local-llm-creative-writing) — 샘플링 설정 및 하드웨어 요구 사항을 포함한 서사 생성 모델 비교.',
           '[창작 글쓰기를 위한 무검열 로컬 LLM: 윤리와 설정](/ko/power-local-llm/uncensored-local-llm-creative-writing-ethics) — 성숙한 소설을 위해 무검열 모델을 사용하는 경우와 동일한 Ollama 워크플로에서 설정하는 방법.',
           '[SillyTavern vs Agnai vs RisuAI: 최고의 로컬 롤플레이 프론트엔드](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 인물 카드 기반 집필과 협업 소설을 위한 프론트엔드 옵션.',

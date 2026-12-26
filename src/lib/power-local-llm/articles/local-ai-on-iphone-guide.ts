@@ -436,7 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Chip and RAM Reality: Which iPhone Runs Which Model',
         content:
-          '**RAM sets the largest model an iPhone can hold; the chip sets how fast it answers.** A language model must sit in memory while it generates, so a 4-bit 3B model (about 2-2.7 GB on disk) needs roughly that much free RAM on top of what iOS and other apps use. iOS closes an app that asks for too much, and Apple does not publish iPhone RAM, so the numbers below are widely reported specs (also used in our [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026)) rather than Apple statements.',
+          '**RAM sets the largest model an iPhone can hold; the chip sets how fast it answers.** A language model must sit in memory while it generates, so a 4-bit 3B model (about 2-2.7 GB on disk) needs roughly that much free RAM on top of what iOS and other apps use. iOS closes an app that asks for too much, and Apple does not publish iPhone RAM, so the numbers below are widely reported specs (also used in our [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone)) rather than Apple statements.',
         columns: ['iPhone tier', 'RAM (reported)', 'Realistic model size', 'Verdict'],
         rows: [
           {
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-vs-android',
         title: 'What iPhone Does Better and Worse Than Android',
         content:
-          '**iPhone is easier to start and more constrained to extend; Android is the reverse.** iPhones come in a small number of known configurations, ship Apple\'s own model and run every app through one store. Android phones vary much more in RAM and chip, allow terminal apps and sideloading, and have their own on-device model stack. This is a platform comparison from public information; for hardware-by-hardware numbers see [Galaxy vs iPhone on-device AI](/local-llms/galaxy-vs-iphone-on-device-ai-2026) and the sister [Local AI on Android guide](/power-local-llm/local-ai-on-android-guide).',
+          '**iPhone is easier to start and more constrained to extend; Android is the reverse.** iPhones come in a small number of known configurations, ship Apple\'s own model and run every app through one store. Android phones vary much more in RAM and chip, allow terminal apps and sideloading, and have their own on-device model stack. This is a platform comparison from public information; for hardware-by-hardware numbers see [Galaxy vs iPhone on-device AI](/local-llms/galaxy-vs-iphone-on-device-ai) and the sister [Local AI on Android guide](/power-local-llm/local-ai-on-android-guide).',
         columns: ['Topic', 'iPhone', 'Android'],
         rows: [
           {
@@ -692,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Many apps in this guide also run on Android ([PocketPal AI](/power-local-llm/pocketpal-ai-review), [MLC Chat](/power-local-llm/mlc-chat-review), [KernelAI](/power-local-llm/kernelai-review), [LLM Hub](/power-local-llm/llm-hub-review)), so a household with both platforms can often use the same app on each. Compare Android specifics in [Best Local AI Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android-2026).',
+              'Many apps in this guide also run on Android ([PocketPal AI](/power-local-llm/pocketpal-ai-review), [MLC Chat](/power-local-llm/mlc-chat-review), [KernelAI](/power-local-llm/kernelai-review), [LLM Hub](/power-local-llm/llm-hub-review)), so a household with both platforms can often use the same app on each. Compare Android specifics in [Best Local AI Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android).',
           },
         ],
       },
@@ -700,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Chat Assistants: The Main On-Device Apps',
         content:
-          '**For general chat on an iPhone, start with one of the five apps that our iPhone roundup compares, then look at the newer apps below.** Each line gives what the app does and its honest limit. Details come from the linked PromptQuorum reviews, store listings and makers\' pages; unless a review says it tested the app, treat speed and quality as unmeasured. For ranked picks and indicative speeds see [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026), and for the whole chat category see [Chat assistants compared](/power-local-llm/local-llm-chat-assistants-compared).',
+          '**For general chat on an iPhone, start with one of the five apps that our iPhone roundup compares, then look at the newer apps below.** Each line gives what the app does and its honest limit. Details come from the linked PromptQuorum reviews, store listings and makers\' pages; unless a review says it tested the app, treat speed and quality as unmeasured. For ranked picks and indicative speeds see [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone), and for the whole chat category see [Chat assistants compared](/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -954,7 +954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-mode',
         title: 'Remote Mode: iPhone as a Thin Client for Your Own Server',
         content:
-          '**If your iPhone is too small for the model you want, run the model on a Mac or PC at home and use the iPhone as the screen.** This is the usual route to 7B-70B models from an iPhone. Ollama\'s download page lists macOS, Windows and Linux and no iPhone app, so the server lives elsewhere (our iPhone roundup records this). Server side, see [Apple Silicon local LLM guide](/local-llms/apple-silicon-local-llm-guide-2026), [MLX vs Ollama vs llama.cpp on Mac](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) and [Run and serve tools compared](/power-local-llm/local-llm-run-serve-compared).',
+          '**If your iPhone is too small for the model you want, run the model on a Mac or PC at home and use the iPhone as the screen.** This is the usual route to 7B-70B models from an iPhone. Ollama\'s download page lists macOS, Windows and Linux and no iPhone app, so the server lives elsewhere (our iPhone roundup records this). Server side, see [Apple Silicon local LLM guide](/local-llms/apple-silicon-local-llm-guide), [MLX vs Ollama vs llama.cpp on Mac](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) and [Run and serve tools compared](/power-local-llm/local-llm-run-serve-compared).',
         columns: ['App', 'Connects to', 'Also runs models on phone'],
         rows: [
           {
@@ -1033,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Several clients above also say they can load models on the phone, which makes them a good single app: small model offline, big model at home. Read [Local AI behind a firewall and offline](/power-local-llm/local-ai-behind-firewall-offline-2026) for firewall and offline setups.',
+              'Several clients above also say they can load models on the phone, which makes them a good single app: small model offline, big model at home. Read [Local AI behind a firewall and offline](/power-local-llm/local-ai-behind-firewall-offline) for firewall and offline setups.',
           },
         ],
       },
@@ -1282,7 +1282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'App Review Guidelines 2.4.2, 2.5.1, 2.5.2, 2.5.4, 5.1.1 and 5.1.2: [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) (read 2026-11-13).',
           'App Privacy Report path and contents: [Apple Support](https://support.apple.com/en-us/102188).',
           'Engines: [MLX Swift](https://github.com/ml-explore/mlx-swift), [llama.cpp](https://github.com/ggml-org/llama.cpp), [ExecuTorch](https://github.com/pytorch/executorch), [MLC iOS documentation](https://llm.mlc.ai/docs/deploy/ios.html), [Core ML](https://developer.apple.com/documentation/coreml), [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM).',
-          'iPhone RAM figures and indicative speeds are reused from [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026); Apple does not publish iPhone RAM.',
+          'iPhone RAM figures and indicative speeds are reused from [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone); Apple does not publish iPhone RAM.',
           'Per-app facts (price, platform, version, maker statements) come from the linked PromptQuorum reviews and the directory tiles; last-update dates for apps flagged quiet come from the tiles.',
         ],
       },
@@ -1358,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'How does iPhone compare with Android for local AI?',
             a:
-              'iPhone is simpler to start and more restricted; Android allows terminal apps and has more open-source choices but varies by phone. Compare in [Local AI on Android guide](/power-local-llm/local-ai-on-android-guide) and [Galaxy vs iPhone on-device AI](/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+              'iPhone is simpler to start and more restricted; Android allows terminal apps and has more open-source choices but varies by phone. Compare in [Local AI on Android guide](/power-local-llm/local-ai-on-android-guide) and [Galaxy vs iPhone on-device AI](/local-llms/galaxy-vs-iphone-on-device-ai).',
           },
           {
             q: 'Will apps use Apple\'s model on older iPhones?',
@@ -1371,10 +1371,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026): ranked picks, indicative speeds and a RAM guide for iPhone.',
+          '[Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone): ranked picks, indicative speeds and a RAM guide for iPhone.',
           '[Local AI on Android guide](/power-local-llm/local-ai-on-android-guide): the sister platform pillar for Android.',
-          '[Best Local AI Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android-2026): ranked Android apps.',
-          '[Galaxy vs iPhone on-device AI](/local-llms/galaxy-vs-iphone-on-device-ai-2026): iPhone and Galaxy on-device AI compared.',
+          '[Best Local AI Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android): ranked Android apps.',
+          '[Galaxy vs iPhone on-device AI](/local-llms/galaxy-vs-iphone-on-device-ai): iPhone and Galaxy on-device AI compared.',
           '[How to Run AI on a Tablet](/power-local-llm/run-ai-on-tablet-ipad-android): iPad and Android tablets.',
           '[Best Mobile LLM Models: Phi-4 Mini vs Gemma vs SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm): which small models to download.',
           '[Mobile Local LLMs](/local-llms/mobile-local-llms): mobile local LLM fundamentals.',
@@ -1817,7 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Chip und RAM in der Praxis: Welches iPhone welches Modell ausführt',
         content:
-          '**Der RAM bestimmt das größte Modell, das ein iPhone halten kann; der Chip bestimmt, wie schnell es antwortet.** Ein Sprachmodell muss beim Erzeugen im Speicher liegen, daher braucht ein 3B-Modell mit 4 Bit (etwa 2–2,7 GB auf dem Datenträger) ungefähr so viel freien RAM zusätzlich zu dem, was iOS und andere Apps belegen. iOS beendet eine App, die zu viel anfordert, und Apple veröffentlicht den iPhone-RAM nicht; die folgenden Zahlen sind daher weithin berichtete Spezifikationen (auch in unserem [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) verwendet) und keine Aussagen von Apple.',
+          '**Der RAM bestimmt das größte Modell, das ein iPhone halten kann; der Chip bestimmt, wie schnell es antwortet.** Ein Sprachmodell muss beim Erzeugen im Speicher liegen, daher braucht ein 3B-Modell mit 4 Bit (etwa 2–2,7 GB auf dem Datenträger) ungefähr so viel freien RAM zusätzlich zu dem, was iOS und andere Apps belegen. iOS beendet eine App, die zu viel anfordert, und Apple veröffentlicht den iPhone-RAM nicht; die folgenden Zahlen sind daher weithin berichtete Spezifikationen (auch in unserem [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) verwendet) und keine Aussagen von Apple.',
         columns: ['iPhone-Stufe', 'RAM (berichtet)', 'Realistische Modellgröße', 'Fazit'],
         rows: [
           {
@@ -2025,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-vs-android',
         title: 'Was das iPhone besser und schlechter kann als Android',
         content:
-          '**Das iPhone ist leichter zu starten und stärker eingeschränkt beim Erweitern; bei Android ist es umgekehrt.** iPhones gibt es in wenigen bekannten Konfigurationen, sie liefern Apples eigenes Modell mit und führen jede App über einen einzigen Store aus. Android-Telefone unterscheiden sich viel stärker bei RAM und Chip, erlauben Terminal-Apps und Sideloading und haben einen eigenen Stack für On-Device-Modelle. Dies ist ein Plattformvergleich auf Basis öffentlicher Informationen; für Zahlen Hardware für Hardware siehe [Galaxy vs. iPhone On-Device-KI](/de/local-llms/galaxy-vs-iphone-on-device-ai-2026) und den Schwesterleitfaden [Leitfaden Lokale KI auf Android](/de/power-local-llm/local-ai-on-android-guide).',
+          '**Das iPhone ist leichter zu starten und stärker eingeschränkt beim Erweitern; bei Android ist es umgekehrt.** iPhones gibt es in wenigen bekannten Konfigurationen, sie liefern Apples eigenes Modell mit und führen jede App über einen einzigen Store aus. Android-Telefone unterscheiden sich viel stärker bei RAM und Chip, erlauben Terminal-Apps und Sideloading und haben einen eigenen Stack für On-Device-Modelle. Dies ist ein Plattformvergleich auf Basis öffentlicher Informationen; für Zahlen Hardware für Hardware siehe [Galaxy vs. iPhone On-Device-KI](/de/local-llms/galaxy-vs-iphone-on-device-ai) und den Schwesterleitfaden [Leitfaden Lokale KI auf Android](/de/power-local-llm/local-ai-on-android-guide).',
         columns: ['Thema', 'iPhone', 'Android'],
         rows: [
           {
@@ -2073,7 +2073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Viele Apps in diesem Leitfaden laufen auch auf Android ([PocketPal AI](/de/power-local-llm/pocketpal-ai-review), [MLC Chat](/de/power-local-llm/mlc-chat-review), [KernelAI](/de/power-local-llm/kernelai-review), [LLM Hub](/de/power-local-llm/llm-hub-review)), sodass ein Haushalt mit beiden Plattformen oft dieselbe App auf beiden nutzen kann. Android-Besonderheiten vergleichen Sie in [Beste lokale LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android-2026).',
+              'Viele Apps in diesem Leitfaden laufen auch auf Android ([PocketPal AI](/de/power-local-llm/pocketpal-ai-review), [MLC Chat](/de/power-local-llm/mlc-chat-review), [KernelAI](/de/power-local-llm/kernelai-review), [LLM Hub](/de/power-local-llm/llm-hub-review)), sodass ein Haushalt mit beiden Plattformen oft dieselbe App auf beiden nutzen kann. Android-Besonderheiten vergleichen Sie in [Beste lokale LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android).',
           },
         ],
       },
@@ -2081,7 +2081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Chat-Assistenten: Die wichtigsten On-Device-Apps',
         content:
-          '**Für allgemeinen Chat auf einem iPhone beginnen Sie mit einer der fünf Apps, die unsere iPhone-Bestenliste vergleicht, und schauen Sie sich dann die neueren Apps unten an.** Jede Zeile nennt, was die App leistet, und ihre ehrliche Grenze. Die Angaben stammen aus den verlinkten PromptQuorum-Reviews, den Store-Einträgen und den Seiten der Hersteller; sofern ein Review nicht angibt, die App getestet zu haben, behandeln Sie Geschwindigkeit und Qualität als nicht gemessen. Für Ranglisten und Richtwerte zur Geschwindigkeit siehe [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026), für die gesamte Chat-Kategorie [Chat-Assistenten im Vergleich](/de/power-local-llm/local-llm-chat-assistants-compared).',
+          '**Für allgemeinen Chat auf einem iPhone beginnen Sie mit einer der fünf Apps, die unsere iPhone-Bestenliste vergleicht, und schauen Sie sich dann die neueren Apps unten an.** Jede Zeile nennt, was die App leistet, und ihre ehrliche Grenze. Die Angaben stammen aus den verlinkten PromptQuorum-Reviews, den Store-Einträgen und den Seiten der Hersteller; sofern ein Review nicht angibt, die App getestet zu haben, behandeln Sie Geschwindigkeit und Qualität als nicht gemessen. Für Ranglisten und Richtwerte zur Geschwindigkeit siehe [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone), für die gesamte Chat-Kategorie [Chat-Assistenten im Vergleich](/de/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2335,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-mode',
         title: 'Remote-Modus: Das iPhone als Thin Client für den eigenen Server',
         content:
-          '**Wenn Ihr iPhone für das gewünschte Modell zu klein ist, führen Sie das Modell auf einem Mac oder PC zu Hause aus und nutzen Sie das iPhone als Bildschirm.** Das ist der übliche Weg zu Modellen mit 7B–70B von einem iPhone aus. Die Download-Seite von Ollama nennt macOS, Windows und Linux und keine iPhone-App, der Server liegt also woanders (unsere iPhone-Bestenliste hält das fest). Zur Serverseite siehe [Leitfaden zu lokalen LLMs auf Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide-2026), [MLX vs. Ollama vs. llama.cpp auf dem Mac](/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) und [Run- und Serve-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-run-serve-compared).',
+          '**Wenn Ihr iPhone für das gewünschte Modell zu klein ist, führen Sie das Modell auf einem Mac oder PC zu Hause aus und nutzen Sie das iPhone als Bildschirm.** Das ist der übliche Weg zu Modellen mit 7B–70B von einem iPhone aus. Die Download-Seite von Ollama nennt macOS, Windows und Linux und keine iPhone-App, der Server liegt also woanders (unsere iPhone-Bestenliste hält das fest). Zur Serverseite siehe [Leitfaden zu lokalen LLMs auf Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide), [MLX vs. Ollama vs. llama.cpp auf dem Mac](/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) und [Run- und Serve-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-run-serve-compared).',
         columns: ['App', 'Verbindet mit', 'Lokale Modelle am Telefon'],
         rows: [
           {
@@ -2414,7 +2414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Mehrere der obigen Clients können laut eigener Angabe auch Modelle auf dem Telefon laden, was sie zu einer guten Einzel-App macht: kleines Modell offline, großes Modell zu Hause. Lesen Sie [Lokale KI hinter einer Firewall und offline](/de/power-local-llm/local-ai-behind-firewall-offline-2026) für Firewall- und Offline-Setups.',
+              'Mehrere der obigen Clients können laut eigener Angabe auch Modelle auf dem Telefon laden, was sie zu einer guten Einzel-App macht: kleines Modell offline, großes Modell zu Hause. Lesen Sie [Lokale KI hinter einer Firewall und offline](/de/power-local-llm/local-ai-behind-firewall-offline) für Firewall- und Offline-Setups.',
           },
         ],
       },
@@ -2663,7 +2663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'App-Review-Richtlinien 2.4.2, 2.5.1, 2.5.2, 2.5.4, 5.1.1 und 5.1.2: [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) (gelesen am 13. November 2026).',
           'Pfad und Inhalt des App-Datenschutzberichts: [Apple Support](https://support.apple.com/en-us/102188).',
           'Engines: [MLX Swift](https://github.com/ml-explore/mlx-swift), [llama.cpp](https://github.com/ggml-org/llama.cpp), [ExecuTorch](https://github.com/pytorch/executorch), [MLC-iOS-Dokumentation](https://llm.mlc.ai/docs/deploy/ios.html), [Core ML](https://developer.apple.com/documentation/coreml), [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM).',
-          'iPhone-RAM-Werte und Richtwerte zur Geschwindigkeit sind aus [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) übernommen; Apple veröffentlicht den iPhone-RAM nicht.',
+          'iPhone-RAM-Werte und Richtwerte zur Geschwindigkeit sind aus [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) übernommen; Apple veröffentlicht den iPhone-RAM nicht.',
           'App-Angaben (Preis, Plattform, Version, Herstellerangaben) stammen aus den verlinkten PromptQuorum-Reviews und den Verzeichniskacheln; Update-Daten ruhender Apps stammen aus den Kacheln.',
         ],
       },
@@ -2739,7 +2739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Wie schneidet das iPhone im Vergleich zu Android bei lokaler KI ab?',
             a:
-              'Das iPhone ist einfacher zu starten und stärker eingeschränkt; Android erlaubt Terminal-Apps und bietet mehr Open-Source-Auswahl, unterscheidet sich aber je nach Telefon. Vergleichen Sie in [Leitfaden Lokale KI auf Android](/de/power-local-llm/local-ai-on-android-guide) und [Galaxy vs. iPhone On-Device-KI](/de/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+              'Das iPhone ist einfacher zu starten und stärker eingeschränkt; Android erlaubt Terminal-Apps und bietet mehr Open-Source-Auswahl, unterscheidet sich aber je nach Telefon. Vergleichen Sie in [Leitfaden Lokale KI auf Android](/de/power-local-llm/local-ai-on-android-guide) und [Galaxy vs. iPhone On-Device-KI](/de/local-llms/galaxy-vs-iphone-on-device-ai).',
           },
           {
             q: 'Nutzen Apps Apples Modell auch auf älteren iPhones?',
@@ -2752,10 +2752,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Literatur',
         items: [
-          '[Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026): Empfehlungen in Rangfolge, Richtwerte zur Geschwindigkeit und ein RAM-Leitfaden für das iPhone.',
+          '[Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone): Empfehlungen in Rangfolge, Richtwerte zur Geschwindigkeit und ein RAM-Leitfaden für das iPhone.',
           '[Leitfaden Lokale KI auf Android](/de/power-local-llm/local-ai-on-android-guide): der Schwester-Plattformleitfaden für Android.',
-          '[Beste lokale LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android-2026): Android-Apps in Rangfolge.',
-          '[Galaxy vs. iPhone On-Device-KI](/de/local-llms/galaxy-vs-iphone-on-device-ai-2026): On-Device-KI von iPhone und Galaxy im Vergleich.',
+          '[Beste lokale LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android): Android-Apps in Rangfolge.',
+          '[Galaxy vs. iPhone On-Device-KI](/de/local-llms/galaxy-vs-iphone-on-device-ai): On-Device-KI von iPhone und Galaxy im Vergleich.',
           '[KI auf dem Tablet betreiben](/de/power-local-llm/run-ai-on-tablet-ipad-android): iPad und Android-Tablets.',
           '[Beste mobile LLM-Modelle: Phi-4 Mini vs. Gemma vs. SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm): welche kleinen Modelle sich herunterzuladen lohnen.',
           '[Mobile lokale LLMs](/de/local-llms/mobile-local-llms): Grundlagen mobiler lokaler LLMs.',
@@ -3198,7 +3198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Puce et RAM en pratique : quel iPhone exécute quel modèle',
         content:
-          '**La RAM fixe le plus grand modèle qu\'un iPhone peut contenir ; la puce fixe la rapidité de ses réponses.** Un modèle de langage doit rester en mémoire pendant qu\'il génère : un modèle de 3B en 4 bits (environ 2-2.7 GB sur disque) demande donc à peu près autant de RAM libre, en plus de ce qu\'utilisent iOS et les autres applications. iOS ferme une application qui en demande trop, et Apple ne publie pas la RAM des iPhone ; les chiffres ci-dessous sont donc des caractéristiques largement rapportées (également utilisées dans notre [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026)) et non des déclarations d\'Apple.',
+          '**La RAM fixe le plus grand modèle qu\'un iPhone peut contenir ; la puce fixe la rapidité de ses réponses.** Un modèle de langage doit rester en mémoire pendant qu\'il génère : un modèle de 3B en 4 bits (environ 2-2.7 GB sur disque) demande donc à peu près autant de RAM libre, en plus de ce qu\'utilisent iOS et les autres applications. iOS ferme une application qui en demande trop, et Apple ne publie pas la RAM des iPhone ; les chiffres ci-dessous sont donc des caractéristiques largement rapportées (également utilisées dans notre [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone)) et non des déclarations d\'Apple.',
         columns: ['Niveau d\'iPhone', 'RAM (rapportée)', 'Taille de modèle réaliste', 'Verdict'],
         rows: [
           {
@@ -3406,7 +3406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-vs-android',
         title: 'Ce que l\'iPhone fait mieux et moins bien qu\'Android',
         content:
-          '**L\'iPhone est plus facile à démarrer et plus contraint à étendre ; Android est l\'inverse.** Les iPhone existent en un petit nombre de configurations connues, embarquent le modèle propre à Apple et passent tous par une seule boutique. Les téléphones Android varient beaucoup plus en RAM et en puce, autorisent les applications de terminal et le sideloading, et disposent de leur propre pile de modèles sur l\'appareil. Il s\'agit d\'une comparaison de plateformes à partir d\'informations publiques ; pour des chiffres matériel par matériel, voir [Galaxy vs iPhone : IA sur l\'appareil](/fr/local-llms/galaxy-vs-iphone-on-device-ai-2026) et le guide jumeau [Guide de l\'IA locale sur Android](/fr/power-local-llm/local-ai-on-android-guide).',
+          '**L\'iPhone est plus facile à démarrer et plus contraint à étendre ; Android est l\'inverse.** Les iPhone existent en un petit nombre de configurations connues, embarquent le modèle propre à Apple et passent tous par une seule boutique. Les téléphones Android varient beaucoup plus en RAM et en puce, autorisent les applications de terminal et le sideloading, et disposent de leur propre pile de modèles sur l\'appareil. Il s\'agit d\'une comparaison de plateformes à partir d\'informations publiques ; pour des chiffres matériel par matériel, voir [Galaxy vs iPhone : IA sur l\'appareil](/fr/local-llms/galaxy-vs-iphone-on-device-ai) et le guide jumeau [Guide de l\'IA locale sur Android](/fr/power-local-llm/local-ai-on-android-guide).',
         columns: ['Sujet', 'iPhone', 'Android'],
         rows: [
           {
@@ -3454,7 +3454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Beaucoup d\'applications de ce guide fonctionnent aussi sur Android ([PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), [MLC Chat](/fr/power-local-llm/mlc-chat-review), [KernelAI](/fr/power-local-llm/kernelai-review), [LLM Hub](/fr/power-local-llm/llm-hub-review)) ; un foyer qui utilise les deux plateformes peut donc souvent employer la même application sur chacune. Comparez les spécificités Android dans [Meilleures applications d\'IA locale pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android-2026).',
+              'Beaucoup d\'applications de ce guide fonctionnent aussi sur Android ([PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), [MLC Chat](/fr/power-local-llm/mlc-chat-review), [KernelAI](/fr/power-local-llm/kernelai-review), [LLM Hub](/fr/power-local-llm/llm-hub-review)) ; un foyer qui utilise les deux plateformes peut donc souvent employer la même application sur chacune. Comparez les spécificités Android dans [Meilleures applications d\'IA locale pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android).',
           },
         ],
       },
@@ -3462,7 +3462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Assistants de conversation : les principales applications sur l\'appareil',
         content:
-          '**Pour une conversation générale sur iPhone, commencez par l\'une des cinq applications que compare notre comparatif iPhone, puis regardez les applications plus récentes ci-dessous.** Chaque ligne indique ce que fait l\'application et sa limite franche. Les détails proviennent des analyses PromptQuorum liées, des fiches de store et des pages des éditeurs ; sauf si une analyse indique avoir essayé l\'application, considérez la vitesse et la qualité comme non mesurées. Pour des choix classés et des vitesses indicatives, voir [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026), et pour toute la catégorie de la conversation, voir [Assistants de conversation comparés](/fr/power-local-llm/local-llm-chat-assistants-compared).',
+          '**Pour une conversation générale sur iPhone, commencez par l\'une des cinq applications que compare notre comparatif iPhone, puis regardez les applications plus récentes ci-dessous.** Chaque ligne indique ce que fait l\'application et sa limite franche. Les détails proviennent des analyses PromptQuorum liées, des fiches de store et des pages des éditeurs ; sauf si une analyse indique avoir essayé l\'application, considérez la vitesse et la qualité comme non mesurées. Pour des choix classés et des vitesses indicatives, voir [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone), et pour toute la catégorie de la conversation, voir [Assistants de conversation comparés](/fr/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3716,7 +3716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-mode',
         title: 'Mode distant : l\'iPhone comme client léger de votre propre serveur',
         content:
-          '**Si votre iPhone est trop petit pour le modèle voulu, exécutez le modèle sur un Mac ou un PC à la maison et utilisez l\'iPhone comme écran.** C\'est la voie habituelle vers les modèles de 7B à 70B depuis un iPhone. La page de téléchargement d\'Ollama liste macOS, Windows et Linux et aucune application iPhone, le serveur se trouve donc ailleurs (notre comparatif iPhone le consigne). Côté serveur, voir [Guide des LLM locaux sur Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide-2026), [MLX, Ollama et llama.cpp sur Mac](/fr/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) et [Outils d\'exécution et de service comparés](/fr/power-local-llm/local-llm-run-serve-compared).',
+          '**Si votre iPhone est trop petit pour le modèle voulu, exécutez le modèle sur un Mac ou un PC à la maison et utilisez l\'iPhone comme écran.** C\'est la voie habituelle vers les modèles de 7B à 70B depuis un iPhone. La page de téléchargement d\'Ollama liste macOS, Windows et Linux et aucune application iPhone, le serveur se trouve donc ailleurs (notre comparatif iPhone le consigne). Côté serveur, voir [Guide des LLM locaux sur Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide), [MLX, Ollama et llama.cpp sur Mac](/fr/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) et [Outils d\'exécution et de service comparés](/fr/power-local-llm/local-llm-run-serve-compared).',
         columns: ['Application', 'Se connecte à', 'Modèles aussi sur le téléphone'],
         rows: [
           {
@@ -3795,7 +3795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Plusieurs clients ci-dessus disent aussi pouvoir charger des modèles sur le téléphone, ce qui en fait une bonne application unique : petit modèle hors ligne, grand modèle à la maison. Lisez [IA locale derrière un pare-feu et hors ligne](/fr/power-local-llm/local-ai-behind-firewall-offline-2026) pour les configurations avec pare-feu et hors ligne.',
+              'Plusieurs clients ci-dessus disent aussi pouvoir charger des modèles sur le téléphone, ce qui en fait une bonne application unique : petit modèle hors ligne, grand modèle à la maison. Lisez [IA locale derrière un pare-feu et hors ligne](/fr/power-local-llm/local-ai-behind-firewall-offline) pour les configurations avec pare-feu et hors ligne.',
           },
         ],
       },
@@ -4044,7 +4044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'App Review Guidelines 2.4.2, 2.5.1, 2.5.2, 2.5.4, 5.1.1 et 5.1.2 : [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) (consulté le 13 novembre 2026).',
           'Chemin et contenu du Rapport de confidentialité des apps : [Assistance Apple](https://support.apple.com/en-us/102188).',
           'Moteurs : [MLX Swift](https://github.com/ml-explore/mlx-swift), [llama.cpp](https://github.com/ggml-org/llama.cpp), [ExecuTorch](https://github.com/pytorch/executorch), [documentation MLC iOS](https://llm.mlc.ai/docs/deploy/ios.html), [Core ML](https://developer.apple.com/documentation/coreml), [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM).',
-          'Les chiffres de RAM des iPhone et les vitesses indicatives sont repris de [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) ; Apple ne publie pas la RAM des iPhone.',
+          'Les chiffres de RAM des iPhone et les vitesses indicatives sont repris de [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone) ; Apple ne publie pas la RAM des iPhone.',
           'Les informations par application (prix, plateforme, version, déclarations de l\'éditeur) proviennent des analyses PromptQuorum liées et des fiches du répertoire ; les dates de dernière mise à jour des applications signalées comme peu actives proviennent des fiches.',
         ],
       },
@@ -4120,7 +4120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Comment l\'iPhone se compare-t-il à Android pour l\'IA locale ?',
             a:
-              'L\'iPhone est plus simple à démarrer et plus restreint ; Android autorise les applications de terminal et offre plus de choix open source mais varie selon le téléphone. Comparez dans [Guide de l\'IA locale sur Android](/fr/power-local-llm/local-ai-on-android-guide) et [Galaxy vs iPhone : IA sur l\'appareil](/fr/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+              'L\'iPhone est plus simple à démarrer et plus restreint ; Android autorise les applications de terminal et offre plus de choix open source mais varie selon le téléphone. Comparez dans [Guide de l\'IA locale sur Android](/fr/power-local-llm/local-ai-on-android-guide) et [Galaxy vs iPhone : IA sur l\'appareil](/fr/local-llms/galaxy-vs-iphone-on-device-ai).',
           },
           {
             q: 'Les applications utiliseront-elles le modèle d\'Apple sur des iPhone plus anciens ?',
@@ -4133,10 +4133,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures connexes',
         items: [
-          '[Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) : choix classés, vitesses indicatives et guide de RAM pour iPhone.',
+          '[Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone) : choix classés, vitesses indicatives et guide de RAM pour iPhone.',
           '[Guide de l\'IA locale sur Android](/fr/power-local-llm/local-ai-on-android-guide) : le guide pilier jumeau pour Android.',
-          '[Meilleures applications d\'IA locale pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android-2026) : applications Android classées.',
-          '[Galaxy vs iPhone : IA sur l\'appareil](/fr/local-llms/galaxy-vs-iphone-on-device-ai-2026) : comparaison de l\'IA sur l\'appareil des iPhone et des Galaxy.',
+          '[Meilleures applications d\'IA locale pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android) : applications Android classées.',
+          '[Galaxy vs iPhone : IA sur l\'appareil](/fr/local-llms/galaxy-vs-iphone-on-device-ai) : comparaison de l\'IA sur l\'appareil des iPhone et des Galaxy.',
           '[Comment exécuter l\'IA sur une tablette](/fr/power-local-llm/run-ai-on-tablet-ipad-android) : iPad et tablettes Android.',
           '[Meilleurs modèles mobiles : Phi-4 Mini, Gemma et SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) : quels petits modèles télécharger.',
           '[LLM locaux sur mobile](/fr/local-llms/mobile-local-llms) : les bases des LLM locaux sur mobile.',
@@ -4579,7 +4579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'チップとRAMの現実：どのiPhoneでどのモデルが動くか',
         content:
-          '**iPhoneが保持できる最大のモデルを決めるのはRAMで、回答の速さを決めるのはチップです。** 言語モデルは生成中ずっとメモリ上に置かれる必要があるため、4ビットの3Bモデル（ディスク上で約2〜2.7 GB）には、iOSや他のアプリが使う分に加えて、およそそれだけの空きRAMが必要です。要求が大きすぎるとiOSがアプリを終了させ、AppleはiPhoneのRAMを公表していません。そのため、以下の数値はAppleの公式見解ではなく、広く報じられているスペックです（当サイトの[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)でも使用しています）。',
+          '**iPhoneが保持できる最大のモデルを決めるのはRAMで、回答の速さを決めるのはチップです。** 言語モデルは生成中ずっとメモリ上に置かれる必要があるため、4ビットの3Bモデル（ディスク上で約2〜2.7 GB）には、iOSや他のアプリが使う分に加えて、およそそれだけの空きRAMが必要です。要求が大きすぎるとiOSがアプリを終了させ、AppleはiPhoneのRAMを公表していません。そのため、以下の数値はAppleの公式見解ではなく、広く報じられているスペックです（当サイトの[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)でも使用しています）。',
         columns: ['iPhoneのティア', 'RAM（報じられた数値）', '現実的なモデルサイズ', '評価'],
         rows: [
           {
@@ -4787,7 +4787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-vs-android',
         title: 'iPhoneがAndroidより優れている点・劣る点',
         content:
-          '**iPhoneは始めやすく拡張しにくく、Androidはその逆です。** iPhoneは既知の少数の構成で提供され、Apple独自のモデルを搭載し、すべてのアプリが1つのストアを通ります。Androidのスマホは、RAMとチップのばらつきがはるかに大きく、ターミナルアプリやサイドローディングが使え、独自のオンデバイスモデルのスタックも持っています。これは公開情報に基づくプラットフォームの比較です。機種ごとの数値については、[Galaxy vs iPhone：オンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai-2026)と、姉妹ガイドの[Android向けローカルAIガイド](/ja/power-local-llm/local-ai-on-android-guide)をご覧ください。',
+          '**iPhoneは始めやすく拡張しにくく、Androidはその逆です。** iPhoneは既知の少数の構成で提供され、Apple独自のモデルを搭載し、すべてのアプリが1つのストアを通ります。Androidのスマホは、RAMとチップのばらつきがはるかに大きく、ターミナルアプリやサイドローディングが使え、独自のオンデバイスモデルのスタックも持っています。これは公開情報に基づくプラットフォームの比較です。機種ごとの数値については、[Galaxy vs iPhone：オンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai)と、姉妹ガイドの[Android向けローカルAIガイド](/ja/power-local-llm/local-ai-on-android-guide)をご覧ください。',
         columns: ['項目', 'iPhone', 'Android'],
         rows: [
           {
@@ -4835,7 +4835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'このガイドのアプリの多くはAndroidでも動くため（[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、[MLC Chat](/ja/power-local-llm/mlc-chat-review)、[KernelAI](/ja/power-local-llm/kernelai-review)、[LLM Hub](/ja/power-local-llm/llm-hub-review)）、両方のプラットフォームがある家庭では、同じアプリをそれぞれで使えることがよくあります。Androidの詳細は[2026年 Android向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026)で比較しています。',
+              'このガイドのアプリの多くはAndroidでも動くため（[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、[MLC Chat](/ja/power-local-llm/mlc-chat-review)、[KernelAI](/ja/power-local-llm/kernelai-review)、[LLM Hub](/ja/power-local-llm/llm-hub-review)）、両方のプラットフォームがある家庭では、同じアプリをそれぞれで使えることがよくあります。Androidの詳細は[2026年 Android向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-android)で比較しています。',
           },
         ],
       },
@@ -4843,7 +4843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'チャットアシスタント：主要なオンデバイスアプリ',
         content:
-          '**iPhoneで一般的なチャットをするなら、当サイトのiPhoneランキング記事が比較する5つのアプリのどれかから始め、そのあと下の新しいアプリを見てください。** 各行に、アプリの機能と正直な制限を書いています。詳細は、リンク先のPromptQuorumのレビュー、ストアの掲載情報、開発元のページに基づいています。レビューがアプリをテストしたと明記していない限り、速度と品質は未測定として扱ってください。ランキングと目安の速度は[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)、チャットカテゴリ全体は[チャットアシスタント比較](/ja/power-local-llm/local-llm-chat-assistants-compared)をご覧ください。',
+          '**iPhoneで一般的なチャットをするなら、当サイトのiPhoneランキング記事が比較する5つのアプリのどれかから始め、そのあと下の新しいアプリを見てください。** 各行に、アプリの機能と正直な制限を書いています。詳細は、リンク先のPromptQuorumのレビュー、ストアの掲載情報、開発元のページに基づいています。レビューがアプリをテストしたと明記していない限り、速度と品質は未測定として扱ってください。ランキングと目安の速度は[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)、チャットカテゴリ全体は[チャットアシスタント比較](/ja/power-local-llm/local-llm-chat-assistants-compared)をご覧ください。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -5097,7 +5097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-mode',
         title: 'リモートモード：自分のサーバーのシンクライアントとして使うiPhone',
         content:
-          '**iPhoneが、使いたいモデルには小さすぎる場合は、自宅のMacやPCでモデルを動かし、iPhoneを画面として使います。** iPhoneから7B〜70Bのモデルを使うときの、通常のルートです。Ollamaのダウンロードページに載っているのはmacOS、Windows、Linuxだけで、iPhoneアプリはないため、サーバーは別の場所に置きます（当サイトのiPhoneランキング記事に記録しています）。サーバー側については、[Apple Silicon向けローカルLLMガイド](/ja/local-llms/apple-silicon-local-llm-guide-2026)、[MacでのMLX vs Ollama vs llama.cpp](/ja/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)、[実行・サーブツール比較](/ja/power-local-llm/local-llm-run-serve-compared)をご覧ください。',
+          '**iPhoneが、使いたいモデルには小さすぎる場合は、自宅のMacやPCでモデルを動かし、iPhoneを画面として使います。** iPhoneから7B〜70Bのモデルを使うときの、通常のルートです。Ollamaのダウンロードページに載っているのはmacOS、Windows、Linuxだけで、iPhoneアプリはないため、サーバーは別の場所に置きます（当サイトのiPhoneランキング記事に記録しています）。サーバー側については、[Apple Silicon向けローカルLLMガイド](/ja/local-llms/apple-silicon-local-llm-guide)、[MacでのMLX vs Ollama vs llama.cpp](/ja/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)、[実行・サーブツール比較](/ja/power-local-llm/local-llm-run-serve-compared)をご覧ください。',
         columns: ['アプリ', '接続先', 'スマホ上でもモデルを動かせるか'],
         rows: [
           {
@@ -5176,7 +5176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              '上のクライアントの中には、スマホ上でモデルを読み込めると述べているものもあり、1つのアプリで完結できます。小型モデルはオフライン、大型モデルは自宅で、という使い分けです。ファイアウォールとオフライン環境の構成については、[ファイアウォール内・オフライン環境でのローカルAI](/ja/power-local-llm/local-ai-behind-firewall-offline-2026)をお読みください。',
+              '上のクライアントの中には、スマホ上でモデルを読み込めると述べているものもあり、1つのアプリで完結できます。小型モデルはオフライン、大型モデルは自宅で、という使い分けです。ファイアウォールとオフライン環境の構成については、[ファイアウォール内・オフライン環境でのローカルAI](/ja/power-local-llm/local-ai-behind-firewall-offline)をお読みください。',
           },
         ],
       },
@@ -5425,7 +5425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'App Reviewガイドライン2.4.2、2.5.1、2.5.2、2.5.4、5.1.1、5.1.2：[App Storeレビューガイドライン](https://developer.apple.com/app-store/review/guidelines/)（2026年11月13日閲覧）。',
           'App Privacy Reportの場所と内容：[Appleサポート](https://support.apple.com/en-us/102188)。',
           'エンジン：[MLX Swift](https://github.com/ml-explore/mlx-swift)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[ExecuTorch](https://github.com/pytorch/executorch)、[MLCのiOSドキュメント](https://llm.mlc.ai/docs/deploy/ios.html)、[Core ML](https://developer.apple.com/documentation/coreml)、[LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM)。',
-          'iPhoneのRAMの数値と目安の速度は、[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)から再利用したものです。AppleはiPhoneのRAMを公表していません。',
+          'iPhoneのRAMの数値と目安の速度は、[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)から再利用したものです。AppleはiPhoneのRAMを公表していません。',
           'アプリごとの事実（価格、プラットフォーム、バージョン、開発元の説明）は、リンク先のPromptQuorumのレビューとディレクトリのタイルに基づきます。更新停止とフラグを付けたアプリの最終更新日は、タイルに基づきます。',
         ],
       },
@@ -5501,7 +5501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'ローカルAIで、iPhoneとAndroidはどう違いますか？',
             a:
-              'iPhoneは始めやすく制約が多く、Androidはターミナルアプリが使えてオープンソースの選択肢も多い一方、機種によってばらつきがあります。[Android向けローカルAIガイド](/ja/power-local-llm/local-ai-on-android-guide)と[Galaxy vs iPhone：オンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai-2026)で比較してください。',
+              'iPhoneは始めやすく制約が多く、Androidはターミナルアプリが使えてオープンソースの選択肢も多い一方、機種によってばらつきがあります。[Android向けローカルAIガイド](/ja/power-local-llm/local-ai-on-android-guide)と[Galaxy vs iPhone：オンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai)で比較してください。',
           },
           {
             q: '古いiPhoneでも、アプリはAppleのモデルを使えますか？',
@@ -5514,10 +5514,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連する読み物',
         items: [
-          '[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)：iPhone向けのおすすめ、目安の速度、RAMガイド。',
+          '[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)：iPhone向けのおすすめ、目安の速度、RAMガイド。',
           '[Android向けローカルAIガイド](/ja/power-local-llm/local-ai-on-android-guide)：Android向けの姉妹プラットフォームガイド。',
-          '[2026年 Android向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026)：Androidアプリのランキング。',
-          '[Galaxy vs iPhone：オンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai-2026)：iPhoneとGalaxyのオンデバイスAIの比較。',
+          '[2026年 Android向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-android)：Androidアプリのランキング。',
+          '[Galaxy vs iPhone：オンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai)：iPhoneとGalaxyのオンデバイスAIの比較。',
           '[タブレットでAIを動かす方法](/ja/power-local-llm/run-ai-on-tablet-ipad-android)：iPadとAndroidタブレット。',
           '[ベスト・モバイルLLMモデル：Phi-4 Mini、Gemma、SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm)：ダウンロードすべき小型モデル。',
           '[モバイル向けローカルLLM](/ja/local-llms/mobile-local-llms)：モバイルのローカルLLMの基礎。',
@@ -5769,7 +5769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: '芯片与内存的现实：哪款iPhone能运行哪种模型',
         content:
-          '**内存决定iPhone能容纳的最大模型，芯片决定它回答得有多快。** 语言模型在生成时必须驻留在内存中，所以一个4比特的3B模型（磁盘上约2-2.7 GB）除了iOS和其他应用占用的部分外，大约还需要同样多的可用内存。当应用申请的内存过多时，iOS会将其关闭；而Apple不公布iPhone的内存，因此下面的数字是广泛流传的规格（也用于我们的[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)），而不是Apple的官方说法。',
+          '**内存决定iPhone能容纳的最大模型，芯片决定它回答得有多快。** 语言模型在生成时必须驻留在内存中，所以一个4比特的3B模型（磁盘上约2-2.7 GB）除了iOS和其他应用占用的部分外，大约还需要同样多的可用内存。当应用申请的内存过多时，iOS会将其关闭；而Apple不公布iPhone的内存，因此下面的数字是广泛流传的规格（也用于我们的[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone)），而不是Apple的官方说法。',
         columns: ['iPhone档位', '内存（报道所称）', '现实的模型大小', '结论'],
         rows: [
           { 'iPhone档位': 'iPhone 12、13、SE', '内存（报道所称）': '4 GB', '现实的模型大小': '1B以下，甚至不行', '结论': '改用远程模式' },
@@ -5917,7 +5917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-vs-android',
         title: 'iPhone与安卓相比的优势与不足',
         content:
-          '**iPhone更容易上手，但扩展受限更多；安卓则相反。** iPhone的配置种类少且已知，自带Apple的模型，所有应用都通过同一个商店安装。安卓手机在内存和芯片上差异大得多，允许终端应用和侧载，并有自己的设备端模型体系。这是一份基于公开信息的平台对比；逐款硬件的数据请见[Galaxy与iPhone设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai-2026)和姊妹篇[安卓本地AI指南](/zh/power-local-llm/local-ai-on-android-guide)。',
+          '**iPhone更容易上手，但扩展受限更多；安卓则相反。** iPhone的配置种类少且已知，自带Apple的模型，所有应用都通过同一个商店安装。安卓手机在内存和芯片上差异大得多，允许终端应用和侧载，并有自己的设备端模型体系。这是一份基于公开信息的平台对比；逐款硬件的数据请见[Galaxy与iPhone设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai)和姊妹篇[安卓本地AI指南](/zh/power-local-llm/local-ai-on-android-guide)。',
         columns: ['主题', 'iPhone', '安卓'],
         rows: [
           { '主题': '安装难度', 'iPhone': 'App Store，一键安装', '安卓': 'Play商店或APK' },
@@ -5933,7 +5933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              '本指南中的许多应用也能在安卓上运行（[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)、[MLC Chat](/zh/power-local-llm/mlc-chat-review)、[KernelAI](/zh/power-local-llm/kernelai-review)、[LLM Hub](/zh/power-local-llm/llm-hub-review)），所以两种平台并用的家庭常常可以在各自手机上使用同一个应用。安卓方面的细节请对照[2026年安卓最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-android-2026)。',
+              '本指南中的许多应用也能在安卓上运行（[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)、[MLC Chat](/zh/power-local-llm/mlc-chat-review)、[KernelAI](/zh/power-local-llm/kernelai-review)、[LLM Hub](/zh/power-local-llm/llm-hub-review)），所以两种平台并用的家庭常常可以在各自手机上使用同一个应用。安卓方面的细节请对照[2026年安卓最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-android)。',
           },
         ],
       },
@@ -5941,7 +5941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: '聊天助手：主要的设备端应用',
         content:
-          '**要在iPhone上进行通用聊天，请先从我们的iPhone盘点所比较的五款应用中选一款，再去看下面较新的应用。** 每一行都写明了应用的功能和它的真实局限。详细信息来自所链接的PromptQuorum评测、应用商店页面和开发者页面；除非评测说明它测试过该应用，否则请把速度和质量视为未经测量。排名推荐和参考速度见[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)，整个聊天类别见[聊天助手对比](/zh/power-local-llm/local-llm-chat-assistants-compared)。',
+          '**要在iPhone上进行通用聊天，请先从我们的iPhone盘点所比较的五款应用中选一款，再去看下面较新的应用。** 每一行都写明了应用的功能和它的真实局限。详细信息来自所链接的PromptQuorum评测、应用商店页面和开发者页面；除非评测说明它测试过该应用，否则请把速度和质量视为未经测量。排名推荐和参考速度见[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone)，整个聊天类别见[聊天助手对比](/zh/power-local-llm/local-llm-chat-assistants-compared)。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -6195,7 +6195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-mode',
         title: '远程模式：把iPhone当作自己服务器的瘦客户端',
         content:
-          '**如果你的iPhone对你想要的模型来说太小，就在家里的Mac或PC上运行模型，把iPhone当作屏幕。** 这是在iPhone上使用7B-70B模型的常见路线。Ollama的下载页面列出的是macOS、Windows和Linux，没有iPhone应用，所以服务器在别处（我们的iPhone盘点记录了这一点）。服务器端见[Apple芯片本地LLM指南](/zh/local-llms/apple-silicon-local-llm-guide-2026)、[Mac上的MLX、Ollama与llama.cpp对比](/zh/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)以及[运行与服务工具对比](/zh/power-local-llm/local-llm-run-serve-compared)。',
+          '**如果你的iPhone对你想要的模型来说太小，就在家里的Mac或PC上运行模型，把iPhone当作屏幕。** 这是在iPhone上使用7B-70B模型的常见路线。Ollama的下载页面列出的是macOS、Windows和Linux，没有iPhone应用，所以服务器在别处（我们的iPhone盘点记录了这一点）。服务器端见[Apple芯片本地LLM指南](/zh/local-llms/apple-silicon-local-llm-guide)、[Mac上的MLX、Ollama与llama.cpp对比](/zh/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)以及[运行与服务工具对比](/zh/power-local-llm/local-llm-run-serve-compared)。',
         columns: ['应用', '连接到', '是否也能在手机上运行模型'],
         rows: [
           { '应用': '[Reins](/zh/power-local-llm/reins-review)', '连接到': 'Ollama、LM Studio、OpenAI兼容接口', '是否也能在手机上运行模型': '能，MLX模型' },
@@ -6226,7 +6226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              '上面有几款客户端也表示可以在手机上加载模型，这让它们成为很好的单一应用：离线用小模型，在家用大模型。防火墙和离线环境的搭建请阅读[防火墙后与离线的本地AI](/zh/power-local-llm/local-ai-behind-firewall-offline-2026)。',
+              '上面有几款客户端也表示可以在手机上加载模型，这让它们成为很好的单一应用：离线用小模型，在家用大模型。防火墙和离线环境的搭建请阅读[防火墙后与离线的本地AI](/zh/power-local-llm/local-ai-behind-firewall-offline)。',
           },
         ],
       },
@@ -6364,7 +6364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'App审核准则2.4.2、2.5.1、2.5.2、2.5.4、5.1.1和5.1.2：[App Store审核准则](https://developer.apple.com/app-store/review/guidelines/)（2026年11月13日查阅）。',
           'App隐私报告的路径和内容：[Apple支持](https://support.apple.com/en-us/102188)。',
           '引擎：[MLX Swift](https://github.com/ml-explore/mlx-swift)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[ExecuTorch](https://github.com/pytorch/executorch)、[MLC iOS文档](https://llm.mlc.ai/docs/deploy/ios.html)、[Core ML](https://developer.apple.com/documentation/coreml)、[LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM)。',
-          'iPhone内存数据和参考速度沿用自[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)；Apple不公布iPhone内存。',
+          'iPhone内存数据和参考速度沿用自[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone)；Apple不公布iPhone内存。',
           '各应用的信息（价格、平台、版本、开发者说法）来自所链接的PromptQuorum评测和目录条目；被标为久未更新的应用的最后更新日期来自这些条目。',
         ],
       },
@@ -6440,7 +6440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'iPhone与安卓在本地AI上相比如何？',
             a:
-              'iPhone上手更简单，但限制更多；安卓允许终端应用，开源选择更多，但因手机而异。对比请见[安卓本地AI指南](/zh/power-local-llm/local-ai-on-android-guide)和[Galaxy与iPhone设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai-2026)。',
+              'iPhone上手更简单，但限制更多；安卓允许终端应用，开源选择更多，但因手机而异。对比请见[安卓本地AI指南](/zh/power-local-llm/local-ai-on-android-guide)和[Galaxy与iPhone设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai)。',
           },
           {
             q: '应用会在较旧的iPhone上使用Apple的模型吗？',
@@ -6453,10 +6453,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)——推荐排名、参考速度和iPhone内存指南。',
+          '[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone)——推荐排名、参考速度和iPhone内存指南。',
           '[安卓本地AI指南](/zh/power-local-llm/local-ai-on-android-guide)——安卓平台的姊妹篇。',
-          '[2026年安卓最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-android-2026)——安卓应用排名。',
-          '[Galaxy与iPhone设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai-2026)——iPhone与Galaxy的设备端AI对比。',
+          '[2026年安卓最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-android)——安卓应用排名。',
+          '[Galaxy与iPhone设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai)——iPhone与Galaxy的设备端AI对比。',
           '[如何在平板上运行AI](/zh/power-local-llm/run-ai-on-tablet-ipad-android)——iPad和安卓平板。',
           '[最佳移动端LLM模型：Phi-4 Mini、Gemma与SmolLM对比](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)——该下载哪些小模型。',
           '[移动端本地LLM](/zh/local-llms/mobile-local-llms)——移动端本地LLM基础知识。',
@@ -6899,7 +6899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Chip y RAM en la práctica: qué modelo ejecuta cada iPhone',
         content:
-          '**La RAM fija el modelo más grande que puede alojar un iPhone; el chip fija la rapidez con la que responde.** Un modelo de lenguaje debe estar en memoria mientras genera, así que un modelo de 3B a 4 bits (unos 2-2.7 GB en disco) necesita aproximadamente esa cantidad de RAM libre, además de la que usan iOS y otras apps. iOS cierra una app que pide demasiado, y Apple no publica la RAM de los iPhone, así que las cifras siguientes son especificaciones ampliamente difundidas (también usadas en nuestro artículo [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026)) y no declaraciones de Apple.',
+          '**La RAM fija el modelo más grande que puede alojar un iPhone; el chip fija la rapidez con la que responde.** Un modelo de lenguaje debe estar en memoria mientras genera, así que un modelo de 3B a 4 bits (unos 2-2.7 GB en disco) necesita aproximadamente esa cantidad de RAM libre, además de la que usan iOS y otras apps. iOS cierra una app que pide demasiado, y Apple no publica la RAM de los iPhone, así que las cifras siguientes son especificaciones ampliamente difundidas (también usadas en nuestro artículo [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone)) y no declaraciones de Apple.',
         columns: ['Nivel de iPhone', 'RAM (informada)', 'Tamaño de modelo realista', 'Veredicto'],
         rows: [
           {
@@ -7107,7 +7107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-vs-android',
         title: 'En qué es mejor y peor el iPhone frente a Android',
         content:
-          '**El iPhone es más fácil para empezar y más limitado para ampliar; Android es lo contrario.** Los iPhone vienen en pocas configuraciones conocidas, incluyen el modelo propio de Apple y ejecutan todas las apps a través de una sola tienda. Los teléfonos Android varían mucho más en RAM y chip, permiten apps de terminal y sideloading, y tienen su propia pila de modelos en el dispositivo. Es una comparación de plataformas a partir de información pública; para cifras hardware por hardware consulta [Galaxy frente a iPhone en IA en el dispositivo](/es/local-llms/galaxy-vs-iphone-on-device-ai-2026) y la guía hermana [Guía de IA local en Android](/es/power-local-llm/local-ai-on-android-guide).',
+          '**El iPhone es más fácil para empezar y más limitado para ampliar; Android es lo contrario.** Los iPhone vienen en pocas configuraciones conocidas, incluyen el modelo propio de Apple y ejecutan todas las apps a través de una sola tienda. Los teléfonos Android varían mucho más en RAM y chip, permiten apps de terminal y sideloading, y tienen su propia pila de modelos en el dispositivo. Es una comparación de plataformas a partir de información pública; para cifras hardware por hardware consulta [Galaxy frente a iPhone en IA en el dispositivo](/es/local-llms/galaxy-vs-iphone-on-device-ai) y la guía hermana [Guía de IA local en Android](/es/power-local-llm/local-ai-on-android-guide).',
         columns: ['Tema', 'iPhone', 'Android'],
         rows: [
           {
@@ -7155,7 +7155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Muchas apps de esta guía también funcionan en Android ([PocketPal AI](/es/power-local-llm/pocketpal-ai-review), [MLC Chat](/es/power-local-llm/mlc-chat-review), [KernelAI](/es/power-local-llm/kernelai-review), [LLM Hub](/es/power-local-llm/llm-hub-review)), por lo que un hogar con las dos plataformas a menudo puede usar la misma app en cada una. Consulta los detalles de Android en [Mejores apps de IA local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android-2026).',
+              'Muchas apps de esta guía también funcionan en Android ([PocketPal AI](/es/power-local-llm/pocketpal-ai-review), [MLC Chat](/es/power-local-llm/mlc-chat-review), [KernelAI](/es/power-local-llm/kernelai-review), [LLM Hub](/es/power-local-llm/llm-hub-review)), por lo que un hogar con las dos plataformas a menudo puede usar la misma app en cada una. Consulta los detalles de Android en [Mejores apps de IA local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android).',
           },
         ],
       },
@@ -7163,7 +7163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Asistentes de chat: las apps principales en el dispositivo',
         content:
-          '**Para el chat general en un iPhone, empieza con una de las cinco apps que compara nuestro análisis de apps para iPhone y después mira las apps más nuevas de abajo.** Cada línea indica qué hace la app y su límite sincero. Los detalles proceden de las reseñas de PromptQuorum enlazadas, las fichas de las tiendas y las páginas de los desarrolladores; salvo que una reseña diga que probó la app, considera que la velocidad y la calidad no están medidas. Para las opciones ordenadas y las velocidades orientativas consulta [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026), y para toda la categoría de chat consulta [Asistentes de chat comparados](/es/power-local-llm/local-llm-chat-assistants-compared).',
+          '**Para el chat general en un iPhone, empieza con una de las cinco apps que compara nuestro análisis de apps para iPhone y después mira las apps más nuevas de abajo.** Cada línea indica qué hace la app y su límite sincero. Los detalles proceden de las reseñas de PromptQuorum enlazadas, las fichas de las tiendas y las páginas de los desarrolladores; salvo que una reseña diga que probó la app, considera que la velocidad y la calidad no están medidas. Para las opciones ordenadas y las velocidades orientativas consulta [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone), y para toda la categoría de chat consulta [Asistentes de chat comparados](/es/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -7417,7 +7417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-mode',
         title: 'Modo remoto: el iPhone como cliente ligero de tu propio servidor',
         content:
-          '**Si tu iPhone se queda pequeño para el modelo que quieres, ejecuta el modelo en un Mac o un PC en casa y usa el iPhone como pantalla.** Es la ruta habitual para llegar a modelos de 7B-70B desde un iPhone. La página de descargas de Ollama enumera macOS, Windows y Linux y ninguna app para iPhone, así que el servidor está en otro sitio (nuestro análisis de apps para iPhone lo recoge). Del lado del servidor, consulta [Guía de LLM locales en Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide-2026), [MLX frente a Ollama y llama.cpp en Mac](/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) y [Herramientas de ejecución y servicio comparadas](/es/power-local-llm/local-llm-run-serve-compared).',
+          '**Si tu iPhone se queda pequeño para el modelo que quieres, ejecuta el modelo en un Mac o un PC en casa y usa el iPhone como pantalla.** Es la ruta habitual para llegar a modelos de 7B-70B desde un iPhone. La página de descargas de Ollama enumera macOS, Windows y Linux y ninguna app para iPhone, así que el servidor está en otro sitio (nuestro análisis de apps para iPhone lo recoge). Del lado del servidor, consulta [Guía de LLM locales en Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide), [MLX frente a Ollama y llama.cpp en Mac](/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) y [Herramientas de ejecución y servicio comparadas](/es/power-local-llm/local-llm-run-serve-compared).',
         columns: ['App', 'Se conecta a', 'También ejecuta modelos en el teléfono'],
         rows: [
           {
@@ -7496,7 +7496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Varios de los clientes anteriores dicen que también pueden cargar modelos en el teléfono, lo que los convierte en una buena app única: modelo pequeño sin conexión, modelo grande en casa. Lee [IA local detrás de un cortafuegos y sin conexión](/es/power-local-llm/local-ai-behind-firewall-offline-2026) para configuraciones con cortafuegos y sin conexión.',
+              'Varios de los clientes anteriores dicen que también pueden cargar modelos en el teléfono, lo que los convierte en una buena app única: modelo pequeño sin conexión, modelo grande en casa. Lee [IA local detrás de un cortafuegos y sin conexión](/es/power-local-llm/local-ai-behind-firewall-offline) para configuraciones con cortafuegos y sin conexión.',
           },
         ],
       },
@@ -7745,7 +7745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Directrices de App Review 2.4.2, 2.5.1, 2.5.2, 2.5.4, 5.1.1 y 5.1.2: [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) (consultado el 13 de noviembre de 2026).',
           'Ruta y contenido del Informe de privacidad de apps: [Apple Support](https://support.apple.com/en-us/102188).',
           'Motores: [MLX Swift](https://github.com/ml-explore/mlx-swift), [llama.cpp](https://github.com/ggml-org/llama.cpp), [ExecuTorch](https://github.com/pytorch/executorch), [documentación de MLC para iOS](https://llm.mlc.ai/docs/deploy/ios.html), [Core ML](https://developer.apple.com/documentation/coreml), [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM).',
-          'Las cifras de RAM de los iPhone y las velocidades orientativas se reutilizan de [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026); Apple no publica la RAM de los iPhone.',
+          'Las cifras de RAM de los iPhone y las velocidades orientativas se reutilizan de [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone); Apple no publica la RAM de los iPhone.',
           'Los datos de cada app (precio, plataforma, versión, declaraciones del desarrollador) proceden de las reseñas de PromptQuorum enlazadas y de las fichas del directorio; las fechas de última actualización de las apps marcadas como inactivas proceden de las fichas.',
         ],
       },
@@ -7821,7 +7821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '¿Cómo se compara el iPhone con Android para la IA local?',
             a:
-              'El iPhone es más sencillo para empezar y más restringido; Android permite apps de terminal y tiene más opciones de código abierto, pero varía según el teléfono. Compara en la [Guía de IA local en Android](/es/power-local-llm/local-ai-on-android-guide) y en [Galaxy frente a iPhone en IA en el dispositivo](/es/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+              'El iPhone es más sencillo para empezar y más restringido; Android permite apps de terminal y tiene más opciones de código abierto, pero varía según el teléfono. Compara en la [Guía de IA local en Android](/es/power-local-llm/local-ai-on-android-guide) y en [Galaxy frente a iPhone en IA en el dispositivo](/es/local-llms/galaxy-vs-iphone-on-device-ai).',
           },
           {
             q: '¿Usarán las apps el modelo de Apple en iPhone más antiguos?',
@@ -7834,10 +7834,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026): opciones ordenadas, velocidades orientativas y una guía de RAM para iPhone.',
+          '[Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone): opciones ordenadas, velocidades orientativas y una guía de RAM para iPhone.',
           '[Guía de IA local en Android](/es/power-local-llm/local-ai-on-android-guide): la guía hermana de la plataforma Android.',
-          '[Mejores apps de IA local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android-2026): apps de Android ordenadas.',
-          '[Galaxy frente a iPhone en IA en el dispositivo](/es/local-llms/galaxy-vs-iphone-on-device-ai-2026): comparación de la IA en el dispositivo del iPhone y del Galaxy.',
+          '[Mejores apps de IA local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android): apps de Android ordenadas.',
+          '[Galaxy frente a iPhone en IA en el dispositivo](/es/local-llms/galaxy-vs-iphone-on-device-ai): comparación de la IA en el dispositivo del iPhone y del Galaxy.',
           '[Cómo ejecutar IA en una tableta](/es/power-local-llm/run-ai-on-tablet-ipad-android): iPad y tabletas Android.',
           '[Mejores modelos LLM móviles: Phi-4 Mini, Gemma y SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm): qué modelos pequeños descargar.',
           '[LLM locales móviles](/es/local-llms/mobile-local-llms): fundamentos de los LLM locales móviles.',
@@ -8280,7 +8280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Chip e RAM na prática: qual iPhone executa qual modelo',
         content:
-          '**A RAM define o maior modelo que um iPhone consegue manter; o chip define a rapidez da resposta.** Um modelo de linguagem precisa ficar na memória enquanto gera texto, então um modelo de 3B em 4 bits (cerca de 2-2.7 GB em disco) precisa de aproximadamente essa quantidade de RAM livre, além do que o iOS e outros apps usam. O iOS encerra um app que pede memória demais, e a Apple não divulga a RAM dos iPhones, então os números abaixo são especificações amplamente relatadas (também usadas em nosso [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026)) e não declarações da Apple.',
+          '**A RAM define o maior modelo que um iPhone consegue manter; o chip define a rapidez da resposta.** Um modelo de linguagem precisa ficar na memória enquanto gera texto, então um modelo de 3B em 4 bits (cerca de 2-2.7 GB em disco) precisa de aproximadamente essa quantidade de RAM livre, além do que o iOS e outros apps usam. O iOS encerra um app que pede memória demais, e a Apple não divulga a RAM dos iPhones, então os números abaixo são especificações amplamente relatadas (também usadas em nosso [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone)) e não declarações da Apple.',
         columns: ['Faixa do iPhone', 'RAM (relatada)', 'Tamanho de modelo realista', 'Veredito'],
         rows: [
           {
@@ -8488,7 +8488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-vs-android',
         title: 'O que o iPhone faz melhor e pior que o Android',
         content:
-          '**O iPhone é mais fácil de começar e mais restrito para ampliar; o Android é o inverso.** Os iPhones vêm em poucas configurações conhecidas, trazem o modelo próprio da Apple e executam todo app por uma única loja. Os celulares Android variam muito mais em RAM e chip, permitem apps de terminal e sideloading e têm a sua própria pilha de modelos no dispositivo. Esta é uma comparação de plataformas a partir de informações públicas; para números hardware a hardware, veja [Galaxy vs iPhone: IA no dispositivo](/pt/local-llms/galaxy-vs-iphone-on-device-ai-2026) e o [guia de IA local no Android](/pt/power-local-llm/local-ai-on-android-guide), o guia irmão.',
+          '**O iPhone é mais fácil de começar e mais restrito para ampliar; o Android é o inverso.** Os iPhones vêm em poucas configurações conhecidas, trazem o modelo próprio da Apple e executam todo app por uma única loja. Os celulares Android variam muito mais em RAM e chip, permitem apps de terminal e sideloading e têm a sua própria pilha de modelos no dispositivo. Esta é uma comparação de plataformas a partir de informações públicas; para números hardware a hardware, veja [Galaxy vs iPhone: IA no dispositivo](/pt/local-llms/galaxy-vs-iphone-on-device-ai) e o [guia de IA local no Android](/pt/power-local-llm/local-ai-on-android-guide), o guia irmão.',
         columns: ['Tópico', 'iPhone', 'Android'],
         rows: [
           {
@@ -8536,7 +8536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Muitos apps deste guia também rodam no Android ([PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), [MLC Chat](/pt/power-local-llm/mlc-chat-review), [KernelAI](/pt/power-local-llm/kernelai-review), [LLM Hub](/pt/power-local-llm/llm-hub-review)), então uma casa com as duas plataformas muitas vezes pode usar o mesmo app em cada uma. Compare os detalhes do Android em [Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android-2026).',
+              'Muitos apps deste guia também rodam no Android ([PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), [MLC Chat](/pt/power-local-llm/mlc-chat-review), [KernelAI](/pt/power-local-llm/kernelai-review), [LLM Hub](/pt/power-local-llm/llm-hub-review)), então uma casa com as duas plataformas muitas vezes pode usar o mesmo app em cada uma. Compare os detalhes do Android em [Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android).',
           },
         ],
       },
@@ -8544,7 +8544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Assistentes de chat: os principais apps no dispositivo',
         content:
-          '**Para chat geral em um iPhone, comece por um dos cinco apps que o nosso comparativo de apps para iPhone compara e depois veja os apps mais novos abaixo.** Cada linha traz o que o app faz e o seu limite, com franqueza. Os detalhes vêm das análises do PromptQuorum ligadas, das fichas das lojas e das páginas dos desenvolvedores; a menos que uma análise diga que testou o app, trate velocidade e qualidade como não medidas. Para as escolhas ranqueadas e as velocidades indicativas, veja [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) e, para a categoria inteira de chat, [Assistentes de chat comparados](/pt/power-local-llm/local-llm-chat-assistants-compared).',
+          '**Para chat geral em um iPhone, comece por um dos cinco apps que o nosso comparativo de apps para iPhone compara e depois veja os apps mais novos abaixo.** Cada linha traz o que o app faz e o seu limite, com franqueza. Os detalhes vêm das análises do PromptQuorum ligadas, das fichas das lojas e das páginas dos desenvolvedores; a menos que uma análise diga que testou o app, trate velocidade e qualidade como não medidas. Para as escolhas ranqueadas e as velocidades indicativas, veja [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) e, para a categoria inteira de chat, [Assistentes de chat comparados](/pt/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -8798,7 +8798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-mode',
         title: 'Modo remoto: o iPhone como cliente leve do seu próprio servidor',
         content:
-          '**Se o seu iPhone é pequeno demais para o modelo que você quer, execute o modelo em um Mac ou PC em casa e use o iPhone como tela.** Esse é o caminho habitual para modelos de 7B-70B a partir de um iPhone. A página de download do Ollama lista macOS, Windows e Linux e nenhum app para iPhone, então o servidor fica em outro lugar (o nosso comparativo para iPhone registra isso). Do lado do servidor, veja o [Guia de LLM local no Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide-2026), [MLX vs Ollama vs llama.cpp no Mac](/pt/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) e [Ferramentas de execução e serviço comparadas](/pt/power-local-llm/local-llm-run-serve-compared).',
+          '**Se o seu iPhone é pequeno demais para o modelo que você quer, execute o modelo em um Mac ou PC em casa e use o iPhone como tela.** Esse é o caminho habitual para modelos de 7B-70B a partir de um iPhone. A página de download do Ollama lista macOS, Windows e Linux e nenhum app para iPhone, então o servidor fica em outro lugar (o nosso comparativo para iPhone registra isso). Do lado do servidor, veja o [Guia de LLM local no Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide), [MLX vs Ollama vs llama.cpp no Mac](/pt/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) e [Ferramentas de execução e serviço comparadas](/pt/power-local-llm/local-llm-run-serve-compared).',
         columns: ['App', 'Conecta-se a', 'Também roda modelos no celular'],
         rows: [
           {
@@ -8877,7 +8877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'Vários clientes acima também dizem que podem carregar modelos no celular, o que os torna um bom app único: modelo pequeno offline, modelo grande em casa. Leia [IA local atrás de um firewall e offline](/pt/power-local-llm/local-ai-behind-firewall-offline-2026) para configurações com firewall e offline.',
+              'Vários clientes acima também dizem que podem carregar modelos no celular, o que os torna um bom app único: modelo pequeno offline, modelo grande em casa. Leia [IA local atrás de um firewall e offline](/pt/power-local-llm/local-ai-behind-firewall-offline) para configurações com firewall e offline.',
           },
         ],
       },
@@ -9126,7 +9126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Diretrizes de Revisão de Apps 2.4.2, 2.5.1, 2.5.2, 2.5.4, 5.1.1 e 5.1.2: [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) (lido em 13 de novembro de 2026).',
           'Caminho e conteúdo do Relatório de Privacidade dos Apps: [Apple Support](https://support.apple.com/en-us/102188).',
           'Motores: [MLX Swift](https://github.com/ml-explore/mlx-swift), [llama.cpp](https://github.com/ggml-org/llama.cpp), [ExecuTorch](https://github.com/pytorch/executorch), [documentação do MLC para iOS](https://llm.mlc.ai/docs/deploy/ios.html), [Core ML](https://developer.apple.com/documentation/coreml), [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM).',
-          'Os números de RAM dos iPhones e as velocidades indicativas foram reaproveitados de [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026); a Apple não divulga a RAM dos iPhones.',
+          'Os números de RAM dos iPhones e as velocidades indicativas foram reaproveitados de [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone); a Apple não divulga a RAM dos iPhones.',
           'Os fatos por app (preço, plataforma, versão, declarações dos desenvolvedores) vêm das análises do PromptQuorum ligadas e dos cartões do diretório; as datas da última atualização dos apps sinalizados como parados vêm dos cartões.',
         ],
       },
@@ -9202,7 +9202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Como o iPhone se compara ao Android para IA local?',
             a:
-              'O iPhone é mais simples de começar e mais restrito; o Android permite apps de terminal e tem mais opções de código aberto, mas varia de celular para celular. Compare em [guia de IA local no Android](/pt/power-local-llm/local-ai-on-android-guide) e [Galaxy vs iPhone: IA no dispositivo](/pt/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+              'O iPhone é mais simples de começar e mais restrito; o Android permite apps de terminal e tem mais opções de código aberto, mas varia de celular para celular. Compare em [guia de IA local no Android](/pt/power-local-llm/local-ai-on-android-guide) e [Galaxy vs iPhone: IA no dispositivo](/pt/local-llms/galaxy-vs-iphone-on-device-ai).',
           },
           {
             q: 'Os apps usarão o modelo da Apple em iPhones mais antigos?',
@@ -9215,10 +9215,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026): escolhas ranqueadas, velocidades indicativas e um guia de RAM para iPhone.',
+          '[Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone): escolhas ranqueadas, velocidades indicativas e um guia de RAM para iPhone.',
           '[Guia de IA local no Android](/pt/power-local-llm/local-ai-on-android-guide): o guia irmão da plataforma Android.',
-          '[Melhores apps de IA local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android-2026): apps de Android ranqueados.',
-          '[Galaxy vs iPhone: IA no dispositivo](/pt/local-llms/galaxy-vs-iphone-on-device-ai-2026): IA no dispositivo do iPhone e do Galaxy comparadas.',
+          '[Melhores apps de IA local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android): apps de Android ranqueados.',
+          '[Galaxy vs iPhone: IA no dispositivo](/pt/local-llms/galaxy-vs-iphone-on-device-ai): IA no dispositivo do iPhone e do Galaxy comparadas.',
           '[Como executar IA em um tablet](/pt/power-local-llm/run-ai-on-tablet-ipad-android): iPad e tablets Android.',
           '[Melhores modelos de LLM para celular: Phi-4 Mini vs Gemma vs SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm): quais modelos pequenos baixar.',
           '[LLMs locais móveis](/pt/local-llms/mobile-local-llms): fundamentos de LLMs locais móveis.',
@@ -9661,7 +9661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'واقع الشريحة وRAM: أي iPhone يشغّل أي نموذج',
         content:
-          '**تحدد ذاكرة RAM أكبر نموذج يستطيع iPhone استيعابه؛ وتحدد الشريحة سرعة الإجابة.** يجب أن يبقى النموذج اللغوي في الذاكرة أثناء التوليد، لذا يحتاج نموذج 3B بدقة 4 بت (نحو 2-2.7 غيغابايت على القرص) إلى قدر مماثل تقريباً من الذاكرة الحرة فوق ما يستهلكه iOS والتطبيقات الأخرى. يغلق iOS التطبيق الذي يطلب أكثر مما ينبغي، ولا تنشر Apple ذاكرة RAM في iPhone، لذا فالأرقام أدناه مواصفات متداولة على نطاق واسع (تُستخدم أيضاً في [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026)) وليست تصريحات من Apple.',
+          '**تحدد ذاكرة RAM أكبر نموذج يستطيع iPhone استيعابه؛ وتحدد الشريحة سرعة الإجابة.** يجب أن يبقى النموذج اللغوي في الذاكرة أثناء التوليد، لذا يحتاج نموذج 3B بدقة 4 بت (نحو 2-2.7 غيغابايت على القرص) إلى قدر مماثل تقريباً من الذاكرة الحرة فوق ما يستهلكه iOS والتطبيقات الأخرى. يغلق iOS التطبيق الذي يطلب أكثر مما ينبغي، ولا تنشر Apple ذاكرة RAM في iPhone، لذا فالأرقام أدناه مواصفات متداولة على نطاق واسع (تُستخدم أيضاً في [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone)) وليست تصريحات من Apple.',
         columns: ['فئة iPhone', 'RAM (متداولة)', 'حجم النموذج الواقعي', 'الحكم'],
         rows: [
           {
@@ -9869,7 +9869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-vs-android',
         title: 'ما يفعله iPhone بصورة أفضل وأسوأ من Android',
         content:
-          '**يسهل البدء على iPhone ويصعب التوسّع؛ ويحدث العكس على Android.** تأتي هواتف iPhone بعدد قليل من التهيئات المعروفة، وتشحن نموذج Apple الخاص، وتشغّل كل تطبيق عبر متجر واحد. أما هواتف Android فتتفاوت كثيراً في RAM والشريحة، وتسمح بتطبيقات الطرفية والتحميل الجانبي، ولها منظومة نماذج خاصة على الجهاز. هذه مقارنة بين المنصتين من معلومات عامة؛ وللأرقام عتاداً بعتاد انظر [الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai-2026) و[دليل الذكاء الاصطناعي المحلي على Android](/ar/power-local-llm/local-ai-on-android-guide) الشقيق.',
+          '**يسهل البدء على iPhone ويصعب التوسّع؛ ويحدث العكس على Android.** تأتي هواتف iPhone بعدد قليل من التهيئات المعروفة، وتشحن نموذج Apple الخاص، وتشغّل كل تطبيق عبر متجر واحد. أما هواتف Android فتتفاوت كثيراً في RAM والشريحة، وتسمح بتطبيقات الطرفية والتحميل الجانبي، ولها منظومة نماذج خاصة على الجهاز. هذه مقارنة بين المنصتين من معلومات عامة؛ وللأرقام عتاداً بعتاد انظر [الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai) و[دليل الذكاء الاصطناعي المحلي على Android](/ar/power-local-llm/local-ai-on-android-guide) الشقيق.',
         columns: ['الموضوع', 'iPhone', 'Android'],
         rows: [
           {
@@ -9917,7 +9917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'تعمل تطبيقات كثيرة في هذا الدليل على Android أيضاً ([PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) و[MLC Chat](/ar/power-local-llm/mlc-chat-review) و[KernelAI](/ar/power-local-llm/kernelai-review) و[LLM Hub](/ar/power-local-llm/llm-hub-review))، لذا يستطيع منزل يضم المنصتين غالباً استخدام التطبيق نفسه على كل منهما. قارن تفاصيل Android في [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Android في 2026](/ar/power-local-llm/best-local-llm-apps-android-2026).',
+              'تعمل تطبيقات كثيرة في هذا الدليل على Android أيضاً ([PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) و[MLC Chat](/ar/power-local-llm/mlc-chat-review) و[KernelAI](/ar/power-local-llm/kernelai-review) و[LLM Hub](/ar/power-local-llm/llm-hub-review))، لذا يستطيع منزل يضم المنصتين غالباً استخدام التطبيق نفسه على كل منهما. قارن تفاصيل Android في [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Android في 2026](/ar/power-local-llm/best-local-llm-apps-android).',
           },
         ],
       },
@@ -9925,7 +9925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'مساعدو الدردشة: التطبيقات الرئيسية على الجهاز',
         content:
-          '**للدردشة العامة على iPhone، ابدأ بأحد التطبيقات الخمسة التي يقارنها ملخص iPhone لدينا، ثم انظر إلى التطبيقات الأحدث أدناه.** يذكر كل سطر ما يفعله التطبيق وحدّه الصريح. تأتي التفاصيل من مراجعات PromptQuorum المرتبطة وصفحات المتاجر وصفحات الجهات المطوّرة؛ وما لم تذكر المراجعة أنها اختبرت التطبيق، فاعتبر السرعة والجودة غير مقيستين. وللاختيارات المرتّبة والسرعات الإرشادية انظر [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026)، ولفئة الدردشة كاملة انظر [مقارنة مساعدي الدردشة](/ar/power-local-llm/local-llm-chat-assistants-compared).',
+          '**للدردشة العامة على iPhone، ابدأ بأحد التطبيقات الخمسة التي يقارنها ملخص iPhone لدينا، ثم انظر إلى التطبيقات الأحدث أدناه.** يذكر كل سطر ما يفعله التطبيق وحدّه الصريح. تأتي التفاصيل من مراجعات PromptQuorum المرتبطة وصفحات المتاجر وصفحات الجهات المطوّرة؛ وما لم تذكر المراجعة أنها اختبرت التطبيق، فاعتبر السرعة والجودة غير مقيستين. وللاختيارات المرتّبة والسرعات الإرشادية انظر [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone)، ولفئة الدردشة كاملة انظر [مقارنة مساعدي الدردشة](/ar/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -10179,7 +10179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-mode',
         title: 'وضع الاتصال عن بُعد: iPhone كعميل خفيف لخادمك الخاص',
         content:
-          '**إن كان iPhone أصغر من أن يتسع للنموذج الذي تريده، فشغّل النموذج على Mac أو PC في المنزل واستخدم iPhone شاشةً.** هذا هو المسار المعتاد لنماذج 7B-70B من iPhone. تسرد صفحة التنزيل لدى Ollama أنظمة macOS وWindows وLinux ولا تذكر تطبيق iPhone، لذا يقيم الخادم في مكان آخر (يسجّل ملخص iPhone لدينا ذلك). ولجهة الخادم انظر [دليل نماذج LLM المحلية على شرائح Apple](/ar/local-llms/apple-silicon-local-llm-guide-2026) و[MLX مقابل Ollama مقابل llama.cpp على Mac](/ar/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) و[مقارنة أدوات التشغيل والخدمة](/ar/power-local-llm/local-llm-run-serve-compared).',
+          '**إن كان iPhone أصغر من أن يتسع للنموذج الذي تريده، فشغّل النموذج على Mac أو PC في المنزل واستخدم iPhone شاشةً.** هذا هو المسار المعتاد لنماذج 7B-70B من iPhone. تسرد صفحة التنزيل لدى Ollama أنظمة macOS وWindows وLinux ولا تذكر تطبيق iPhone، لذا يقيم الخادم في مكان آخر (يسجّل ملخص iPhone لدينا ذلك). ولجهة الخادم انظر [دليل نماذج LLM المحلية على شرائح Apple](/ar/local-llms/apple-silicon-local-llm-guide) و[MLX مقابل Ollama مقابل llama.cpp على Mac](/ar/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) و[مقارنة أدوات التشغيل والخدمة](/ar/power-local-llm/local-llm-run-serve-compared).',
         columns: ['التطبيق', 'يتصل بـ', 'يشغّل نماذج على الهاتف أيضاً'],
         rows: [
           {
@@ -10258,7 +10258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              'يقول عدة عملاء أعلاه إنهم يستطيعون أيضاً تحميل نماذج على الهاتف، مما يجعلهم تطبيقاً واحداً جيداً: نموذج صغير دون اتصال ونموذج كبير في المنزل. اقرأ [الذكاء الاصطناعي المحلي خلف جدار حماية ودون اتصال](/ar/power-local-llm/local-ai-behind-firewall-offline-2026) لإعدادات جدران الحماية والعمل دون اتصال.',
+              'يقول عدة عملاء أعلاه إنهم يستطيعون أيضاً تحميل نماذج على الهاتف، مما يجعلهم تطبيقاً واحداً جيداً: نموذج صغير دون اتصال ونموذج كبير في المنزل. اقرأ [الذكاء الاصطناعي المحلي خلف جدار حماية ودون اتصال](/ar/power-local-llm/local-ai-behind-firewall-offline) لإعدادات جدران الحماية والعمل دون اتصال.',
           },
         ],
       },
@@ -10507,7 +10507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'إرشادات مراجعة التطبيقات 2.4.2 و2.5.1 و2.5.2 و2.5.4 و5.1.1 و5.1.2: [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) (اطُّلع عليه في 13 نوفمبر 2026).',
           'مسار تقرير خصوصية التطبيقات ومحتواه: [Apple Support](https://support.apple.com/en-us/102188).',
           'المحركات: [MLX Swift](https://github.com/ml-explore/mlx-swift) و[llama.cpp](https://github.com/ggml-org/llama.cpp) و[ExecuTorch](https://github.com/pytorch/executorch) و[وثائق MLC لنظام iOS](https://llm.mlc.ai/docs/deploy/ios.html) و[Core ML](https://developer.apple.com/documentation/coreml) و[LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM).',
-          'أرقام RAM في iPhone والسرعات الإرشادية معاد استخدامها من [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026)؛ ولا تنشر Apple ذاكرة RAM في iPhone.',
+          'أرقام RAM في iPhone والسرعات الإرشادية معاد استخدامها من [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone)؛ ولا تنشر Apple ذاكرة RAM في iPhone.',
           'تأتي معلومات كل تطبيق (السعر والمنصة والإصدار وبيانات الجهات المطوّرة) من مراجعات PromptQuorum المرتبطة وبطاقات الدليل؛ وتأتي تواريخ آخر تحديث للتطبيقات المصنَّفة هادئة من البطاقات.',
         ],
       },
@@ -10583,7 +10583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'كيف يقارن iPhone بـ Android للذكاء الاصطناعي المحلي؟',
             a:
-              'iPhone أبسط في البدء وأكثر تقييداً؛ أما Android فيسمح بتطبيقات الطرفية وفيه خيارات مفتوحة المصدر أكثر لكنه يتفاوت بحسب الهاتف. قارن في [دليل الذكاء الاصطناعي المحلي على Android](/ar/power-local-llm/local-ai-on-android-guide) و[الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai-2026).',
+              'iPhone أبسط في البدء وأكثر تقييداً؛ أما Android فيسمح بتطبيقات الطرفية وفيه خيارات مفتوحة المصدر أكثر لكنه يتفاوت بحسب الهاتف. قارن في [دليل الذكاء الاصطناعي المحلي على Android](/ar/power-local-llm/local-ai-on-android-guide) و[الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai).',
           },
           {
             q: 'هل ستستخدم التطبيقات نموذج Apple على هواتف iPhone الأقدم؟',
@@ -10596,10 +10596,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026): اختيارات مرتّبة وسرعات إرشادية ودليل RAM لـ iPhone.',
+          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone): اختيارات مرتّبة وسرعات إرشادية ودليل RAM لـ iPhone.',
           '[دليل الذكاء الاصطناعي المحلي على Android](/ar/power-local-llm/local-ai-on-android-guide): الدليل المحوري الشقيق لمنصة Android.',
-          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Android في 2026](/ar/power-local-llm/best-local-llm-apps-android-2026): تطبيقات Android مرتّبة.',
-          '[الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai-2026): مقارنة الذكاء الاصطناعي على الجهاز في iPhone وGalaxy.',
+          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Android في 2026](/ar/power-local-llm/best-local-llm-apps-android): تطبيقات Android مرتّبة.',
+          '[الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai): مقارنة الذكاء الاصطناعي على الجهاز في iPhone وGalaxy.',
           '[كيفية تشغيل الذكاء الاصطناعي على جهاز لوحي](/ar/power-local-llm/run-ai-on-tablet-ipad-android): أجهزة iPad واللوحية العاملة بـ Android.',
           '[أفضل نماذج LLM للهواتف: Phi-4 Mini مقابل Gemma مقابل SmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm): أي النماذج الصغيرة تنزّل.',
           '[نماذج LLM المحلية على الجوال](/ar/local-llms/mobile-local-llms): أساسيات نماذج LLM المحلية على الجوال.',
@@ -11042,7 +11042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: '칩과 RAM의 현실: 어떤 iPhone이 어떤 모델을 실행하는가',
         content:
-          '**RAM은 iPhone이 담을 수 있는 가장 큰 모델을 정하고, 칩은 답변 속도를 정합니다.** 언어 모델은 생성하는 동안 메모리에 올라가 있어야 하므로, 4비트 3B 모델(디스크에서 약 2-2.7 GB)은 iOS와 다른 앱이 쓰는 양에 더해 그 정도의 여유 RAM이 필요합니다. 앱이 너무 많이 요구하면 iOS가 그 앱을 종료하며, Apple은 iPhone RAM을 공개하지 않으므로 아래 수치는 Apple의 발표가 아니라 널리 알려진 사양입니다([2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026)에서도 같은 수치를 씁니다).',
+          '**RAM은 iPhone이 담을 수 있는 가장 큰 모델을 정하고, 칩은 답변 속도를 정합니다.** 언어 모델은 생성하는 동안 메모리에 올라가 있어야 하므로, 4비트 3B 모델(디스크에서 약 2-2.7 GB)은 iOS와 다른 앱이 쓰는 양에 더해 그 정도의 여유 RAM이 필요합니다. 앱이 너무 많이 요구하면 iOS가 그 앱을 종료하며, Apple은 iPhone RAM을 공개하지 않으므로 아래 수치는 Apple의 발표가 아니라 널리 알려진 사양입니다([2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone)에서도 같은 수치를 씁니다).',
         columns: ['iPhone 등급', 'RAM(알려진 수치)', '현실적인 모델 크기', '평가'],
         rows: [
           {
@@ -11250,7 +11250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-vs-android',
         title: 'iPhone이 Android보다 나은 점과 못한 점',
         content:
-          '**iPhone은 시작하기 쉽고 확장하기는 더 제한적이며, Android는 그 반대입니다.** iPhone은 알려진 소수의 구성으로 나오고, Apple의 자체 모델을 내장하며, 모든 앱이 하나의 스토어를 거칩니다. Android 폰은 RAM과 칩의 편차가 훨씬 크고, 터미널 앱과 사이드로딩을 허용하며, 자체 온디바이스 모델 스택이 있습니다. 공개 정보에 근거한 플랫폼 비교이며, 하드웨어별 수치는 [Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai-2026)와 자매 가이드 [Android 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-android-guide)를 참조하십시오.',
+          '**iPhone은 시작하기 쉽고 확장하기는 더 제한적이며, Android는 그 반대입니다.** iPhone은 알려진 소수의 구성으로 나오고, Apple의 자체 모델을 내장하며, 모든 앱이 하나의 스토어를 거칩니다. Android 폰은 RAM과 칩의 편차가 훨씬 크고, 터미널 앱과 사이드로딩을 허용하며, 자체 온디바이스 모델 스택이 있습니다. 공개 정보에 근거한 플랫폼 비교이며, 하드웨어별 수치는 [Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai)와 자매 가이드 [Android 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-android-guide)를 참조하십시오.',
         columns: ['항목', 'iPhone', 'Android'],
         rows: [
           {
@@ -11298,7 +11298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              '이 가이드의 많은 앱은 Android에서도 실행되므로([PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), [MLC Chat](/ko/power-local-llm/mlc-chat-review), [KernelAI](/ko/power-local-llm/kernelai-review), [LLM Hub](/ko/power-local-llm/llm-hub-review)), 두 플랫폼을 모두 쓰는 가정에서는 각 플랫폼에서 같은 앱을 쓸 수 있는 경우가 많습니다. Android 관련 내용은 [2026년 Android용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-android-2026)에서 비교하십시오.',
+              '이 가이드의 많은 앱은 Android에서도 실행되므로([PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), [MLC Chat](/ko/power-local-llm/mlc-chat-review), [KernelAI](/ko/power-local-llm/kernelai-review), [LLM Hub](/ko/power-local-llm/llm-hub-review)), 두 플랫폼을 모두 쓰는 가정에서는 각 플랫폼에서 같은 앱을 쓸 수 있는 경우가 많습니다. Android 관련 내용은 [2026년 Android용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-android)에서 비교하십시오.',
           },
         ],
       },
@@ -11306,7 +11306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: '채팅 어시스턴트: 대표적인 온디바이스 앱',
         content:
-          '**iPhone에서 일반 채팅을 하려면 우리 iPhone 로드업이 비교하는 다섯 앱 중 하나로 시작한 뒤, 아래의 신규 앱을 살펴보십시오.** 각 줄은 앱이 하는 일과 솔직한 한계를 적었습니다. 세부 내용은 연결된 PromptQuorum 리뷰, 스토어 목록, 제작사 페이지에서 가져왔으며, 리뷰가 앱을 테스트했다고 밝히지 않는 한 속도와 품질은 측정되지 않은 것으로 보십시오. 순위가 매겨진 추천과 참고용 속도는 [2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026)을, 채팅 카테고리 전체는 [채팅 어시스턴트 비교](/ko/power-local-llm/local-llm-chat-assistants-compared)를 참조하십시오.',
+          '**iPhone에서 일반 채팅을 하려면 우리 iPhone 로드업이 비교하는 다섯 앱 중 하나로 시작한 뒤, 아래의 신규 앱을 살펴보십시오.** 각 줄은 앱이 하는 일과 솔직한 한계를 적었습니다. 세부 내용은 연결된 PromptQuorum 리뷰, 스토어 목록, 제작사 페이지에서 가져왔으며, 리뷰가 앱을 테스트했다고 밝히지 않는 한 속도와 품질은 측정되지 않은 것으로 보십시오. 순위가 매겨진 추천과 참고용 속도는 [2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone)을, 채팅 카테고리 전체는 [채팅 어시스턴트 비교](/ko/power-local-llm/local-llm-chat-assistants-compared)를 참조하십시오.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -11560,7 +11560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-mode',
         title: '원격 모드: 내 서버를 위한 씬 클라이언트로 쓰는 iPhone',
         content:
-          '**원하는 모델에 비해 iPhone이 너무 작다면, 집의 Mac이나 PC에서 모델을 실행하고 iPhone을 화면으로 쓰십시오.** iPhone에서 7B-70B 모델에 이르는 일반적인 경로입니다. Ollama의 다운로드 페이지에는 macOS, Windows, Linux만 나오고 iPhone 앱은 없으므로 서버는 다른 곳에 둡니다(우리 iPhone 로드업에 기록되어 있습니다). 서버 쪽은 [Apple Silicon 로컬 LLM 가이드](/ko/local-llms/apple-silicon-local-llm-guide-2026), [Mac에서 MLX vs Ollama vs llama.cpp](/ko/local-llms/mlx-vs-ollama-vs-llama-cpp-mac), [실행·서빙 도구 비교](/ko/power-local-llm/local-llm-run-serve-compared)를 참조하십시오.',
+          '**원하는 모델에 비해 iPhone이 너무 작다면, 집의 Mac이나 PC에서 모델을 실행하고 iPhone을 화면으로 쓰십시오.** iPhone에서 7B-70B 모델에 이르는 일반적인 경로입니다. Ollama의 다운로드 페이지에는 macOS, Windows, Linux만 나오고 iPhone 앱은 없으므로 서버는 다른 곳에 둡니다(우리 iPhone 로드업에 기록되어 있습니다). 서버 쪽은 [Apple Silicon 로컬 LLM 가이드](/ko/local-llms/apple-silicon-local-llm-guide), [Mac에서 MLX vs Ollama vs llama.cpp](/ko/local-llms/mlx-vs-ollama-vs-llama-cpp-mac), [실행·서빙 도구 비교](/ko/power-local-llm/local-llm-run-serve-compared)를 참조하십시오.',
         columns: ['앱', '연결 대상', '휴대폰에서도 모델 실행'],
         rows: [
           {
@@ -11639,7 +11639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text:
-              '위 클라이언트 중 여러 개는 폰에서 모델을 불러올 수도 있다고 밝히므로 앱 하나로 쓰기 좋습니다. 작은 모델은 오프라인으로, 큰 모델은 집에서 쓰는 방식입니다. 방화벽과 오프라인 설정은 [방화벽 뒤와 오프라인에서의 로컬 AI](/ko/power-local-llm/local-ai-behind-firewall-offline-2026)를 읽어 보십시오.',
+              '위 클라이언트 중 여러 개는 폰에서 모델을 불러올 수도 있다고 밝히므로 앱 하나로 쓰기 좋습니다. 작은 모델은 오프라인으로, 큰 모델은 집에서 쓰는 방식입니다. 방화벽과 오프라인 설정은 [방화벽 뒤와 오프라인에서의 로컬 AI](/ko/power-local-llm/local-ai-behind-firewall-offline)를 읽어 보십시오.',
           },
         ],
       },
@@ -11888,7 +11888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'App Review 가이드라인 2.4.2, 2.5.1, 2.5.2, 2.5.4, 5.1.1, 5.1.2: [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/)(2026-11-13 확인).',
           '앱 개인정보 보호 리포트 경로와 내용: [Apple Support](https://support.apple.com/en-us/102188).',
           '엔진: [MLX Swift](https://github.com/ml-explore/mlx-swift), [llama.cpp](https://github.com/ggml-org/llama.cpp), [ExecuTorch](https://github.com/pytorch/executorch), [MLC iOS documentation](https://llm.mlc.ai/docs/deploy/ios.html), [Core ML](https://developer.apple.com/documentation/coreml), [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM).',
-          'iPhone RAM 수치와 참고용 속도는 [2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026)에서 가져왔으며, Apple은 iPhone RAM을 공개하지 않습니다.',
+          'iPhone RAM 수치와 참고용 속도는 [2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone)에서 가져왔으며, Apple은 iPhone RAM을 공개하지 않습니다.',
           '앱별 사실(가격, 플랫폼, 버전, 제작사 설명)은 연결된 PromptQuorum 리뷰와 디렉토리 타일에서 가져왔으며, 업데이트가 뜸하다고 표시한 앱의 마지막 업데이트 날짜는 타일에서 가져왔습니다.',
         ],
       },
@@ -11964,7 +11964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '로컬 AI에서 iPhone은 Android와 어떻게 비교됩니까?',
             a:
-              'iPhone은 시작하기 더 쉽고 더 제한적이며, Android는 터미널 앱을 허용하고 오픈소스 선택지가 더 많지만 폰마다 편차가 있습니다. [Android 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-android-guide)와 [Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai-2026)에서 비교하십시오.',
+              'iPhone은 시작하기 더 쉽고 더 제한적이며, Android는 터미널 앱을 허용하고 오픈소스 선택지가 더 많지만 폰마다 편차가 있습니다. [Android 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-android-guide)와 [Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai)에서 비교하십시오.',
           },
           {
             q: '앱이 구형 iPhone에서도 Apple의 모델을 쓸 수 있습니까?',
@@ -11977,10 +11977,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026): iPhone용 순위 추천, 참고용 속도, RAM 가이드.',
+          '[2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone): iPhone용 순위 추천, 참고용 속도, RAM 가이드.',
           '[Android 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-android-guide): Android용 자매 플랫폼 가이드.',
-          '[2026년 Android용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-android-2026): 순위가 매겨진 Android 앱.',
-          '[Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai-2026): iPhone과 Galaxy의 온디바이스 AI 비교.',
+          '[2026년 Android용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-android): 순위가 매겨진 Android 앱.',
+          '[Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai): iPhone과 Galaxy의 온디바이스 AI 비교.',
           '[태블릿에서 AI 실행하는 방법](/ko/power-local-llm/run-ai-on-tablet-ipad-android): iPad와 Android 태블릿.',
           '[최고의 모바일 LLM 모델: Phi-4 Mini vs Gemma vs SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm): 어떤 소형 모델을 내려받을지.',
           '[모바일 로컬 LLM](/ko/local-llms/mobile-local-llms): 모바일 로컬 LLM 기초.',

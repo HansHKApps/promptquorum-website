@@ -298,7 +298,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Related Reading',
         items: [
           '[LangSmith vs Helicone vs Langfuse vs PromptLayer (2026)](/prompt-engineering/langsmith-vs-helicone-vs-langfuse) — production tracing and cost monitoring, once a prompt ships',
-          '[Best Prompt Engineering Tools 2026: Ranked by Use Case](/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Best Prompt Engineering Tools 2026: Ranked by Use Case](/prompt-engineering/best-prompt-engineering-tools)',
           '[Best Prompt Optimization Tools for Teams 2026](/prompt-engineering/best-prompt-optimization-tools-for-teams)',
           '[Best Prompt Testing & Evaluation Tools 2026](/prompt-engineering/best-prompt-testing-evaluation-tools)',
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo: Which to Use?](/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
@@ -657,7 +657,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Ressourcen',
         items: [
-          '[Die besten Prompt Engineering Tools 2026: Nach Use Case bewertet](/de/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Die besten Prompt Engineering Tools 2026: Nach Use Case bewertet](/de/prompt-engineering/best-prompt-engineering-tools)',
           '[Die besten Prompt Optimization Tools für Teams 2026](/de/prompt-engineering/best-prompt-optimization-tools-for-teams)',
           '[Die besten Prompt Testing & Evaluation Tools 2026](/de/prompt-engineering/best-prompt-testing-evaluation-tools)',
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo: Welches sollte ich wählen?](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
@@ -1024,7 +1024,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Mejores herramientas de prompt engineering 2026: clasificadas por caso de uso](/es/prompt-engineering/best-prompt-engineering-tools-2026) — clasificación completa que incluye herramientas de gestión, testing y evaluación',
+          '[Mejores herramientas de prompt engineering 2026: clasificadas por caso de uso](/es/prompt-engineering/best-prompt-engineering-tools) — clasificación completa que incluye herramientas de gestión, testing y evaluación',
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026)](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
           '[Mejores herramientas de testing y evaluación de prompts 2026](/es/prompt-engineering/best-prompt-testing-evaluation-tools) — Promptfoo vs Braintrust vs DeepEval comparados',
           '[Cómo evaluar la calidad de prompts: un framework práctico](/es/prompt-engineering/how-to-evaluate-prompt-quality) — frameworks sistemáticos para medir la calidad del output',
@@ -1382,7 +1382,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[أفضل أدوات هندسة البرومبت 2026: مصنّفة حسب حالة الاستخدام](/ar/prompt-engineering/best-prompt-engineering-tools-2026) — تصنيف شامل يشمل أدوات الإدارة والاختبار والتقييم',
+          '[أفضل أدوات هندسة البرومبت 2026: مصنّفة حسب حالة الاستخدام](/ar/prompt-engineering/best-prompt-engineering-tools) — تصنيف شامل يشمل أدوات الإدارة والاختبار والتقييم',
           '[Braintrust مقابل PromptHub مقابل Vellum مقابل Promptfoo (2026)](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
           '[أفضل أدوات اختبار وتقييم البرومبت 2026](/ar/prompt-engineering/best-prompt-testing-evaluation-tools) — مقارنة Promptfoo وBraintrust وDeepEval',
           '[كيفية تقييم جودة البرومبت: إطار عملي](/ar/prompt-engineering/how-to-evaluate-prompt-quality) — أطر منهجية لقياس جودة المخرجات',
@@ -1740,7 +1740,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Melhores ferramentas de prompt engineering 2026: classificadas por caso de uso](/pt/prompt-engineering/best-prompt-engineering-tools-2026) — classificação completa que inclui ferramentas de gestão, testing e avaliação',
+          '[Melhores ferramentas de prompt engineering 2026: classificadas por caso de uso](/pt/prompt-engineering/best-prompt-engineering-tools) — classificação completa que inclui ferramentas de gestão, testing e avaliação',
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026)](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
           '[Melhores ferramentas de testing e avaliação de prompts 2026](/pt/prompt-engineering/best-prompt-testing-evaluation-tools) — Promptfoo vs Braintrust vs DeepEval comparados',
           '[Como avaliar a qualidade de prompts: um framework prático](/pt/prompt-engineering/how-to-evaluate-prompt-quality) — frameworks sistemáticos para medir a qualidade do output',
@@ -2098,7 +2098,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'Lectures connexes',
         items: [
-          '[Meilleures outils d\'ingénierie des prompts 2026: Classées par cas d\'usage](/fr/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Meilleures outils d\'ingénierie des prompts 2026: Classées par cas d\'usage](/fr/prompt-engineering/best-prompt-engineering-tools)',
           '[Meilleures outils d\'optimisation des prompts pour les équipes 2026](/fr/prompt-engineering/best-prompt-optimization-tools-for-teams)',
           '[Meilleures outils de test et évaluation des prompts 2026](/fr/prompt-engineering/best-prompt-testing-evaluation-tools)',
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo: Lequel utiliser?](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
@@ -2465,7 +2465,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[プロンプトエンジニアリング最高のツール 2026: ユースケース別ランク](/ja/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[プロンプトエンジニアリング最高のツール 2026: ユースケース別ランク](/ja/prompt-engineering/best-prompt-engineering-tools)',
           '[プロンプト最適化ツール2026（チーム向け）](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)',
           '[プロンプトテスト & 評価ツール最高 2026](/ja/prompt-engineering/best-prompt-testing-evaluation-tools)',
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo: どれを選ぶ?](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
@@ -2832,7 +2832,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[提示工程最佳工具 2026: 按用例排名](/zh/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[提示工程最佳工具 2026: 按用例排名](/zh/prompt-engineering/best-prompt-engineering-tools)',
           '[团队提示词优化最佳工具 2026](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)',
           '[提示词测试 & 评估最佳工具 2026](/zh/prompt-engineering/best-prompt-testing-evaluation-tools)',
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo: 应该选择哪个?](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
@@ -3199,7 +3199,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[2026년 최고의 프롬프트 엔지니어링 도구: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools-2026) — 관리, 테스트 및 평가 도구를 포함한 전체 순위',
+          '[2026년 최고의 프롬프트 엔지니어링 도구: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools) — 관리, 테스트 및 평가 도구를 포함한 전체 순위',
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026)](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
           '[2026년 최고의 프롬프트 테스트 및 평가 도구](/ko/prompt-engineering/best-prompt-testing-evaluation-tools) — Promptfoo vs Braintrust vs DeepEval 비교',
           '[프롬프트 품질 평가 방법: 실용적인 프레임워크](/ko/prompt-engineering/how-to-evaluate-prompt-quality) — 출력 품질을 측정하기 위한 체계적인 프레임워크',

@@ -273,7 +273,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Best Prompt Engineering Tools 2026: Ranked by Use Case](/prompt-engineering/best-prompt-engineering-tools-2026) — Full ranking of 15+ tools across management, testing, and development categories',
+          '[Best Prompt Engineering Tools 2026: Ranked by Use Case](/prompt-engineering/best-prompt-engineering-tools) — Full ranking of 15+ tools across management, testing, and development categories',
           '[Best Prompt Testing & Evaluation Tools 2026](/prompt-engineering/best-prompt-testing-evaluation-tools) — Tools for automated regression testing, LLM-as-judge, and pass rate scoring',
           '[Best Prompt Management Platforms 2026](/prompt-engineering/best-prompt-management-platforms) — Platforms for versioning, sharing, and governing prompts across teams',
           'How to Optimize Prompts for Cost: Practical Techniques 2026 — Token reduction, model tiering, and caching strategies for production prompts',
@@ -588,7 +588,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Lektüre',
         items: [
-          '[Beste Prompt-Engineering-Tools 2026: Geordnet nach Anwendungsfall](/de/prompt-engineering/best-prompt-engineering-tools-2026) — Vollständiges Ranking von 15+ Tools aus den Bereichen Management, Tests und Entwicklung',
+          '[Beste Prompt-Engineering-Tools 2026: Geordnet nach Anwendungsfall](/de/prompt-engineering/best-prompt-engineering-tools) — Vollständiges Ranking von 15+ Tools aus den Bereichen Management, Tests und Entwicklung',
           '[Beste Prompt-Test- und Evaluierungstools 2026](/de/prompt-engineering/best-prompt-testing-evaluation-tools) — Tools für automatisierte Regressionstests, LLM-as-Judge und Erfolgsquoten-Scoring',
           '[Beste Prompt-Management-Plattformen 2026](/de/prompt-engineering/best-prompt-management-platforms) — Plattformen zur Versionierung, gemeinsamen Nutzung und Verwaltung von Prompts in Teams',
           'Prompts kostentechnisch optimieren: Praxistechniken 2026 — Token-Reduzierung, Modell-Tiering und Caching-Strategien für Produktionsprompts',
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Mejores herramientas de prompt engineering 2026: clasificadas por caso de uso](/es/prompt-engineering/best-prompt-engineering-tools-2026) — Ranking completo de 15+ herramientas en las categorías de gestión, testing y desarrollo',
+          '[Mejores herramientas de prompt engineering 2026: clasificadas por caso de uso](/es/prompt-engineering/best-prompt-engineering-tools) — Ranking completo de 15+ herramientas en las categorías de gestión, testing y desarrollo',
           '[Mejores herramientas de testing y evaluación de prompts 2026](/es/prompt-engineering/best-prompt-testing-evaluation-tools) — Herramientas para testing de regresión automatizado, LLM-as-judge y scoring de tasa de paso',
           '[Mejores plataformas de gestión de prompts 2026](/es/prompt-engineering/best-prompt-management-platforms) — Plataformas para versionar, compartir y gobernar prompts entre equipos',
           'Cómo optimizar prompts por coste: técnicas prácticas 2026 — Reducción de tokens, tiering de modelos y estrategias de caching para prompts en producción',
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Melhores ferramentas de prompt engineering 2026: classificadas por caso de uso](/pt/prompt-engineering/best-prompt-engineering-tools-2026) — Ranking completo de 15+ ferramentas nas categorias de gerenciamento, testes e desenvolvimento',
+          '[Melhores ferramentas de prompt engineering 2026: classificadas por caso de uso](/pt/prompt-engineering/best-prompt-engineering-tools) — Ranking completo de 15+ ferramentas nas categorias de gerenciamento, testes e desenvolvimento',
           '[Melhores ferramentas de testes e avaliação de prompts 2026](/pt/prompt-engineering/best-prompt-testing-evaluation-tools) — Ferramentas para testes de regressão automatizados, LLM-as-judge e scoring de taxa de aprovação',
           '[Melhores plataformas de gerenciamento de prompts 2026](/pt/prompt-engineering/best-prompt-management-platforms) — Plataformas para versionar, compartilhar e governar prompts entre equipes',
           'Como otimizar prompts por custo: técnicas práticas 2026 — Redução de tokens, tiering de modelos e estratégias de caching para prompts em produção',
@@ -1534,7 +1534,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Meilleurs outils de prompt engineering 2026 : classés par cas d\'usage](/fr/prompt-engineering/best-prompt-engineering-tools-2026) — Classement complet de 15+ outils dans les catégories gestion, tests et développement',
+          '[Meilleurs outils de prompt engineering 2026 : classés par cas d\'usage](/fr/prompt-engineering/best-prompt-engineering-tools) — Classement complet de 15+ outils dans les catégories gestion, tests et développement',
           '[Meilleurs outils de test et d\'évaluation de prompts 2026](/fr/prompt-engineering/best-prompt-testing-evaluation-tools) — Outils pour les tests de régression automatisés, LLM-as-judge et scoring de taux de réussite',
           '[Meilleures plateformes de gestion de prompts 2026](/fr/prompt-engineering/best-prompt-management-platforms) — Plateformes pour versionner, partager et gouverner les prompts en équipe',
           'Optimiser les prompts pour réduire les coûts : techniques pratiques 2026 — Réduction de tokens, tiering de modèles et stratégies de cache pour les prompts de production',
@@ -1849,7 +1849,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[プロンプトエンジニアリングツール2026年版：ユースケース別ランキング](/ja/prompt-engineering/best-prompt-engineering-tools-2026) — 管理・テスト・開発カテゴリにわたる15以上のツールの完全ランキング',
+          '[プロンプトエンジニアリングツール2026年版：ユースケース別ランキング](/ja/prompt-engineering/best-prompt-engineering-tools) — 管理・テスト・開発カテゴリにわたる15以上のツールの完全ランキング',
           '[プロンプトテスト＆評価ツール2026年版](/ja/prompt-engineering/best-prompt-testing-evaluation-tools) — 自動回帰テスト、LLM-as-judge、合格率スコアリングのためのツール',
           '[プロンプト管理プラットフォーム2026年版](/ja/prompt-engineering/best-prompt-management-platforms) — チーム全体でプロンプトをバージョン管理・共有・ガバナンスするためのプラットフォーム',
           'プロンプトのコスト最適化：実践的テクニック2026年版 — プロダクションプロンプトのトークン削減・モデル階層化・キャッシング戦略',
@@ -2164,7 +2164,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[2026年最佳Prompt工程工具：按使用场景排名](/zh/prompt-engineering/best-prompt-engineering-tools-2026) — 涵盖管理、测试和开发类别的15+款工具完整排名',
+          '[2026年最佳Prompt工程工具：按使用场景排名](/zh/prompt-engineering/best-prompt-engineering-tools) — 涵盖管理、测试和开发类别的15+款工具完整排名',
           '[2026年最佳Prompt测试与评估工具](/zh/prompt-engineering/best-prompt-testing-evaluation-tools) — 自动化回归测试、LLM-as-judge和通过率评分工具',
           '[2026年最佳Prompt管理平台](/zh/prompt-engineering/best-prompt-management-platforms) — 团队级Prompt版本管理、共享和治理平台',
           'Prompt成本优化实践技巧（2026） — 生产Prompt的Token压缩、模型分级和缓存策略',
@@ -2440,7 +2440,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: 'القراءة ذات الصلة',
         items: [
-          '[أفضل أدوات هندسة البرومبت 2026: مصنّفة حسب حالة الاستخدام](/ar/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[أفضل أدوات هندسة البرومبت 2026: مصنّفة حسب حالة الاستخدام](/ar/prompt-engineering/best-prompt-engineering-tools)',
           '[أفضل أدوات اختبار وتقييم البرومبت 2026](/ar/prompt-engineering/best-prompt-testing-evaluation-tools)',
           '[أفضل منصات إدارة البرومبت 2026](/ar/prompt-engineering/best-prompt-management-platforms)',
           'تحسين البرومبت للتكلفة: تقنيات عملية',
@@ -2755,7 +2755,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[2026년 최고의 프롬프트 엔지니어링 도구: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools-2026) — 관리, 테스트, 개발 카테고리의 15개 이상 도구 완전 순위',
+          '[2026년 최고의 프롬프트 엔지니어링 도구: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools) — 관리, 테스트, 개발 카테고리의 15개 이상 도구 완전 순위',
           '[2026년 최고의 프롬프트 테스트 및 평가 도구](/ko/prompt-engineering/best-prompt-testing-evaluation-tools) — 자동화된 회귀 테스트, LLM-as-judge, 통과율 점수 도구',
           '[2026년 최고의 프롬프트 관리 플랫폼](/ko/prompt-engineering/best-prompt-management-platforms) — 팀 간 프롬프트 버전 관리, 공유, 거버넌스 플랫폼',
           '비용 기준 프롬프트 최적화: 2026년 실용 기술 — 프로덕션 프롬프트를 위한 토큰 절감, 모델 티어링, 캐싱 전략',

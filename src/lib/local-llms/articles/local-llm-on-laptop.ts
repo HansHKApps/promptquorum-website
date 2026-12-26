@@ -742,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Laptop vs Desktop for Local LLMs 2026](/local-llms/laptop-vs-desktop-local-llm) -- Buying guide: performance comparison, cost analysis, and which platform to buy.",
           "[MLX vs Ollama vs llama.cpp on Mac 2026](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Framework comparison for Apple Silicon: speed, setup time, and ecosystem trade-offs.",
           "[Cheapest Way to Run a 70B Model Locally](/prompt-bites/cheapest-way-to-run-70b-model-locally) -- When a laptop can handle 70B: Q3_K_S on M3 Max vs CPU offloading.",
-          "[Best GPU for Local LLM Inference Under $500 (2026)](/local-llms/best-gpu-for-llm-inference-under-500-2026) -- eGPU upgrade path for MacBook and Windows laptops.",
+          "[Best GPU for Local LLM Inference Under $500 (2026)](/local-llms/best-gpu-for-llm-inference-under-500) -- eGPU upgrade path for MacBook and Windows laptops.",
           "[Best CPU-Only Local LLMs 2026](/local-llms/best-cpu-only-llm) -- Estimated tok/s by model file size for machines with no GPU.",
           "[Fastest Local LLMs for Low-End PCs](/local-llms/fastest-local-llms-low-end-pcs) -- Picks for 4–16 GB RAM, CPU-only or iGPU."
         ]
@@ -1671,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Laptop vs. Desktop für lokale LLMs 2026](/de/local-llms/laptop-vs-desktop-local-llm) -- Kaufratgeber: Leistungsvergleich, Kostenanalyse und welche Plattform sich lohnt.",
           "[MLX vs. Ollama vs. llama.cpp auf dem Mac 2026](/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Framework-Vergleich für Apple Silicon: Geschwindigkeit, Einrichtungszeit und Ökosystem-Abwägungen.",
           "[Der günstigste Weg, ein 70B-Modell lokal auszuführen](/de/prompt-bites/cheapest-way-to-run-70b-model-locally) -- Wann ein Laptop 70B stemmen kann: Q3_K_S auf dem M3 Max vs. CPU-Offloading.",
-          "[Beste GPU für lokale LLM-Inferenz unter 500 $ (2026)](/de/local-llms/best-gpu-for-llm-inference-under-500-2026) -- eGPU-Upgrade-Pfad für MacBooks und Windows-Laptops.",
+          "[Beste GPU für lokale LLM-Inferenz unter 500 $ (2026)](/de/local-llms/best-gpu-for-llm-inference-under-500) -- eGPU-Upgrade-Pfad für MacBooks und Windows-Laptops.",
           "[Beste reine CPU-LLMs 2026](/de/local-llms/best-cpu-only-llm) -- Geschätzte tok/s nach Dateigröße für Rechner ohne GPU.",
           "[Schnellste lokale LLMs für Low-End-PCs](/de/local-llms/fastest-local-llms-low-end-pcs) -- Empfehlungen für 4–16 GB RAM, nur CPU oder iGPU."
         ]
@@ -2600,7 +2600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Portable ou ordinateur de bureau pour les LLM locaux 2026](/fr/local-llms/laptop-vs-desktop-local-llm) -- Guide d'achat : comparaison des performances, analyse des coûts et choix de plateforme.",
           "[MLX, Ollama et llama.cpp sur Mac 2026](/fr/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Comparaison des frameworks pour Apple Silicon : vitesse, temps de mise en place et compromis d'écosystème.",
           "[Le moyen le moins cher de faire tourner un modèle 70B en local](/fr/prompt-bites/cheapest-way-to-run-70b-model-locally) -- Quand un portable peut gérer du 70B : Q3_K_S sur M3 Max ou déchargement vers le CPU.",
-          "[Meilleur GPU pour l'inférence de LLM à moins de 500 $ (2026)](/fr/local-llms/best-gpu-for-llm-inference-under-500-2026) -- Piste d'évolution avec eGPU pour les portables MacBook et Windows.",
+          "[Meilleur GPU pour l'inférence de LLM à moins de 500 $ (2026)](/fr/local-llms/best-gpu-for-llm-inference-under-500) -- Piste d'évolution avec eGPU pour les portables MacBook et Windows.",
           "[Meilleurs LLM locaux CPU seul 2026](/fr/local-llms/best-cpu-only-llm) -- tok/s estimés selon la taille du fichier pour les machines sans GPU.",
           "[LLM locaux les plus rapides pour PC d'entrée de gamme](/fr/local-llms/fastest-local-llms-low-end-pcs) -- Choix pour 4–16 GB de RAM, CPU seul ou iGPU."
         ]
@@ -3529,7 +3529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[ローカルLLM向けノートPCとデスクトップ 2026](/ja/local-llms/laptop-vs-desktop-local-llm) -- 購入ガイド：性能比較、コスト分析、どのプラットフォームを選ぶか。",
           "[MacでのMLX・Ollama・llama.cpp比較 2026](/ja/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Apple Silicon向けフレームワーク比較：速度、セットアップ時間、エコシステム上のトレードオフ。",
           "[70Bモデルをローカルで動かす最安の方法](/ja/prompt-bites/cheapest-way-to-run-70b-model-locally) -- ノートPCで70Bを扱えるのはいつか：M3 MaxでのQ3_K_SとCPUオフロードの比較。",
-          "[500ドル以下のLLM推論向けおすすめGPU（2026）](/ja/local-llms/best-gpu-for-llm-inference-under-500-2026) -- MacBookとWindowsノートPC向けのeGPUによる強化手段。",
+          "[500ドル以下のLLM推論向けおすすめGPU（2026）](/ja/local-llms/best-gpu-for-llm-inference-under-500) -- MacBookとWindowsノートPC向けのeGPUによる強化手段。",
           "[CPUのみで動くおすすめローカルLLM 2026](/ja/local-llms/best-cpu-only-llm) -- GPUのないマシン向け、モデルファイルサイズ別の推定tok/s。",
           "[低スペックPC向け最速ローカルLLM](/ja/local-llms/fastest-local-llms-low-end-pcs) -- RAM 4–16 GB、CPUのみまたは内蔵GPU向けのおすすめ。"
         ]
@@ -4457,7 +4457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[本地LLM：笔记本电脑与台式机对比 2026](/zh/local-llms/laptop-vs-desktop-local-llm) -- 选购指南：性能对比、成本分析以及该买哪种平台。",
           "[Mac上的MLX、Ollama与llama.cpp对比 2026](/zh/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Apple Silicon框架对比：速度、设置时间和生态取舍。",
           "[在本地运行70B模型的最便宜方式](/zh/prompt-bites/cheapest-way-to-run-70b-model-locally) -- 笔记本电脑何时能处理70B：M3 Max上的Q3_K_S与CPU卸载。",
-          "[500美元以内最适合LLM推理的GPU（2026）](/zh/local-llms/best-gpu-for-llm-inference-under-500-2026) -- MacBook和Windows笔记本电脑的外接显卡升级路径。",
+          "[500美元以内最适合LLM推理的GPU（2026）](/zh/local-llms/best-gpu-for-llm-inference-under-500) -- MacBook和Windows笔记本电脑的外接显卡升级路径。",
           "[最佳纯CPU本地LLM 2026](/zh/local-llms/best-cpu-only-llm) -- 为没有GPU的机器，按模型文件大小列出的估算tok/s。",
           "[低配电脑上最快的本地LLM](/zh/local-llms/fastest-local-llms-low-end-pcs) -- 适用于4–16 GB内存、仅CPU或核显的推荐。"
         ]
@@ -5385,7 +5385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Portátil frente a sobremesa para LLMs locales 2026](/es/local-llms/laptop-vs-desktop-local-llm) -- Guía de compra: comparación de rendimiento, análisis de costes y qué plataforma elegir.",
           "[MLX frente a Ollama frente a llama.cpp en Mac 2026](/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Comparación de frameworks para Apple Silicon: velocidad, tiempo de configuración y ventajas e inconvenientes del ecosistema.",
           "[La forma más barata de ejecutar un modelo de 70B en local](/es/prompt-bites/cheapest-way-to-run-70b-model-locally) -- Cuándo un portátil puede con 70B: Q3_K_S en un M3 Max frente a descarga a la CPU.",
-          "[Mejor GPU para inferencia de LLM local por menos de $500 (2026)](/es/local-llms/best-gpu-for-llm-inference-under-500-2026) -- Ruta de ampliación con eGPU para MacBook y portátiles con Windows.",
+          "[Mejor GPU para inferencia de LLM local por menos de $500 (2026)](/es/local-llms/best-gpu-for-llm-inference-under-500) -- Ruta de ampliación con eGPU para MacBook y portátiles con Windows.",
           "[Mejores LLMs locales solo con CPU 2026](/es/local-llms/best-cpu-only-llm) -- tok/s estimados según el tamaño del archivo del modelo para equipos sin GPU.",
           "[LLMs locales más rápidos para PCs de gama baja](/es/local-llms/fastest-local-llms-low-end-pcs) -- Opciones para 4–16 GB de RAM, solo CPU o iGPU."
         ]
@@ -6314,7 +6314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Notebook vs Desktop Para LLMs Locais 2026](/pt/local-llms/laptop-vs-desktop-local-llm) -- Guia de compra: comparação de desempenho, análise de custo e qual plataforma comprar.",
           "[MLX vs Ollama vs llama.cpp no Mac 2026](/pt/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Comparação de frameworks para Apple Silicon: velocidade, tempo de configuração e trade-offs de ecossistema.",
           "[A Forma Mais Barata de Rodar um Modelo 70B Localmente](/pt/prompt-bites/cheapest-way-to-run-70b-model-locally) -- Quando um notebook aguenta um 70B: Q3_K_S no M3 Max vs offloading para CPU.",
-          "[Melhor GPU Para Inferência de LLM Local Por Menos de $500 (2026)](/pt/local-llms/best-gpu-for-llm-inference-under-500-2026) -- Caminho de upgrade com eGPU para MacBook e notebooks Windows.",
+          "[Melhor GPU Para Inferência de LLM Local Por Menos de $500 (2026)](/pt/local-llms/best-gpu-for-llm-inference-under-500) -- Caminho de upgrade com eGPU para MacBook e notebooks Windows.",
           "[Melhores LLMs Locais Somente CPU 2026](/pt/local-llms/best-cpu-only-llm) -- tok/s estimados por tamanho de arquivo do modelo para máquinas sem GPU.",
           "[LLMs Locais Mais Rápidos Para PCs Básicos](/pt/local-llms/fastest-local-llms-low-end-pcs) -- Escolhas para 4–16 GB de RAM, somente CPU ou iGPU."
         ]
@@ -7243,7 +7243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[الحاسوب المحمول مقابل المكتبي لـ LLM المحلي 2026](/ar/local-llms/laptop-vs-desktop-local-llm) -- دليل الشراء: مقارنة الأداء وتحليل التكلفة وأي منصة تشتري.",
           "[MLX مقابل Ollama مقابل llama.cpp على Mac 2026](/ar/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- مقارنة الأطر على Apple Silicon: السرعة ووقت الإعداد والمفاضلات في المنظومة.",
           "[أرخص طريقة لتشغيل نموذج 70B محلياً](/ar/prompt-bites/cheapest-way-to-run-70b-model-locally) -- متى يتحمل الحاسوب المحمول نموذج 70B: Q3_K_S على M3 Max مقابل التفريغ إلى CPU.",
-          "[أفضل GPU لاستدلال LLM المحلي بأقل من 500 دولار (2026)](/ar/local-llms/best-gpu-for-llm-inference-under-500-2026) -- مسار الترقية عبر eGPU لحواسيب MacBook والحواسيب المحمولة بنظام Windows.",
+          "[أفضل GPU لاستدلال LLM المحلي بأقل من 500 دولار (2026)](/ar/local-llms/best-gpu-for-llm-inference-under-500) -- مسار الترقية عبر eGPU لحواسيب MacBook والحواسيب المحمولة بنظام Windows.",
           "[أفضل نماذج LLM المحلية على CPU فقط 2026](/ar/local-llms/best-cpu-only-llm) -- tok/s تقديري حسب حجم ملف النموذج للأجهزة بلا GPU.",
           "[أسرع نماذج LLM المحلية للحواسيب منخفضة المواصفات](/ar/local-llms/fastest-local-llms-low-end-pcs) -- اختيارات لذاكرة 4–16 GB على CPU فقط أو iGPU."
         ]
@@ -8171,7 +8171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[로컬 LLM용 노트북 대 데스크톱 2026](/ko/local-llms/laptop-vs-desktop-local-llm) — 구매 가이드: 성능 비교, 비용 분석, 어떤 플랫폼을 살지.",
           "[Mac에서 MLX, Ollama, llama.cpp 비교 2026](/ko/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — Apple Silicon용 프레임워크 비교: 속도, 설정 시간, 생태계 장단점.",
           "[70B 모델을 로컬에서 실행하는 가장 저렴한 방법](/ko/prompt-bites/cheapest-way-to-run-70b-model-locally) — 노트북이 70B를 감당할 수 있는 경우: M3 Max의 Q3_K_S 대 CPU 오프로딩.",
-          "[500달러 이하 LLM 추론용 최고의 GPU (2026)](/ko/local-llms/best-gpu-for-llm-inference-under-500-2026) — MacBook과 Windows 노트북을 위한 eGPU 업그레이드 경로.",
+          "[500달러 이하 LLM 추론용 최고의 GPU (2026)](/ko/local-llms/best-gpu-for-llm-inference-under-500) — MacBook과 Windows 노트북을 위한 eGPU 업그레이드 경로.",
           "[CPU 전용 최고의 로컬 LLM 2026](/ko/local-llms/best-cpu-only-llm) — GPU가 없는 기기를 위한 모델 파일 크기별 추정 tok/s.",
           "[저사양 PC용 가장 빠른 로컬 LLM](/ko/local-llms/fastest-local-llms-low-end-pcs) — RAM 4–16 GB, CPU 전용 또는 iGPU용 추천."
         ]

@@ -346,7 +346,7 @@
 - Depende do hardware, do modelo e da compilação. Um teste de terceiros (postagem de blog de 9 de janeiro de 2026, hardware não informado) mediu o MLX Whisper 2,03× mais rápido que o whisper.cpp com o large-v3-turbo (13,135 s contra 26,704 s). Um teste de um único clipe em um MacBook Pro M4 de 24 GB m
 - O faster-whisper usa a GPU do Mac?
 - Não por padrão. O README do CTranslate2 (lido em 23 de dezembro de 2026) indica suporte a CPU ARM64, incluindo o Apple Accelerate, e suporte à GPU da Apple apenas como experimental via device="mps"; device="auto" sempre escolhe a CPU. Para usar a GPU no Mac, whisper.cpp (Metal) e MLX Whisper são as 
-- [Benchmarks M5 Pro vs M5 Max 2026](/pt/local-llms/m5-pro-max-llm-benchmarks-2026)
+- [Benchmarks M5 Pro vs M5 Max 2026](/pt/local-llms/m5-pro-max-llm-benchmarks)
 - [Comparação de Whisper STT local (whisper.cpp vs faster-whisper)](/pt/power-local-llm/local-whisper-stt-comparison)
 - [TTS local e clonagem de voz](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)
 - [Pipeline multimodal local](/pt/power-local-llm/local-multimodal-pipeline-voice-vision-text)

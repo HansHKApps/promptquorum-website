@@ -374,7 +374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration](/power-local-llm/local-whisper-stt-comparison) — the side-by-side comparison for readers deciding between whisper.cpp and faster-whisper.',
           'faster-whisper Review — the CTranslate2-based alternative, reviewed in the same depth.',
-          '[Build a Fully Offline Voice Assistant in 2026](/power-local-llm/build-local-voice-assistant-2026) — connect whisper.cpp to a local LLM and Piper TTS into a complete voice pipeline.',
+          '[Build a Fully Offline Voice Assistant in 2026](/power-local-llm/build-local-voice-assistant) — connect whisper.cpp to a local LLM and Piper TTS into a complete voice pipeline.',
           'Piper TTS Review — the local text-to-speech counterpart, for turning generated text back into speech offline.',
           '[The Complete Local LLM Software Directory](/directory) — a broader directory of local-AI tools across categories.',
         ],
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Whisper.cpp vs faster-whisper 2026: Lokale STT-Benchmarks, Setup & GPU-Beschleunigung](/de/power-local-llm/local-whisper-stt-comparison) — der direkte Vergleich für alle, die sich zwischen whisper.cpp und faster-whisper entscheiden müssen.',
           'faster-whisper-Rezension — die CTranslate2-basierte Alternative, im selben Detailgrad besprochen.',
-          '[Einen vollständig offline Sprachassistenten bauen 2026](/de/power-local-llm/build-local-voice-assistant-2026) — whisper.cpp mit einem lokalen LLM und Piper TTS zu einer vollständigen Sprachpipeline verbinden.',
+          '[Einen vollständig offline Sprachassistenten bauen 2026](/de/power-local-llm/build-local-voice-assistant) — whisper.cpp mit einem lokalen LLM und Piper TTS zu einer vollständigen Sprachpipeline verbinden.',
           'Piper-TTS-Rezension — das lokale Text-zu-Sprache-Gegenstück, um generierten Text offline wieder in Sprache umzuwandeln.',
           '[Das vollständige Local-LLM-Software-Verzeichnis](/de/directory) — ein umfassenderes Verzeichnis lokaler KI-Werkzeuge über alle Kategorien hinweg.',
         ],
@@ -1188,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Whisper.cpp vs faster-whisper 2026 : benchmarks STT locaux, installation et accélération GPU](/fr/power-local-llm/local-whisper-stt-comparison) — le comparatif direct pour les lecteurs indécis entre whisper.cpp et faster-whisper.',
           'Avis faster-whisper — l\'alternative basée sur CTranslate2, examinée avec le même niveau de détail.',
-          '[Construire un assistant vocal entièrement hors ligne en 2026](/fr/power-local-llm/build-local-voice-assistant-2026) — connecter whisper.cpp à un LLM local et à Piper TTS pour un pipeline vocal complet.',
+          '[Construire un assistant vocal entièrement hors ligne en 2026](/fr/power-local-llm/build-local-voice-assistant) — connecter whisper.cpp à un LLM local et à Piper TTS pour un pipeline vocal complet.',
           'Avis Piper TTS — le pendant local de la synthèse vocale, pour retransformer un texte généré en parole hors ligne.',
           '[L\'annuaire complet des logiciels LLM locaux](/fr/directory) — un annuaire plus large des outils d\'IA locale toutes catégories confondues.',
         ],
@@ -1595,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Whisper.cpp vs faster-whisper 2026: benchmarks de STT local, instalación y aceleración por GPU](/es/power-local-llm/local-whisper-stt-comparison) — el comparativo directo para quien tenga que elegir entre whisper.cpp y faster-whisper.',
           'Análisis de faster-whisper — la alternativa basada en CTranslate2, analizada con el mismo nivel de detalle.',
-          '[Construir un asistente de voz totalmente sin conexión en 2026](/es/power-local-llm/build-local-voice-assistant-2026) — conectar whisper.cpp con un LLM local y Piper TTS en un pipeline de voz completo.',
+          '[Construir un asistente de voz totalmente sin conexión en 2026](/es/power-local-llm/build-local-voice-assistant) — conectar whisper.cpp con un LLM local y Piper TTS en un pipeline de voz completo.',
           'Análisis de Piper TTS — el equivalente local de síntesis de voz, para convertir texto generado de nuevo en voz sin conexión.',
           '[El directorio completo de software de LLM local](/es/directory) — un directorio más amplio de herramientas de IA local en todas las categorías.',
         ],
@@ -2002,7 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[whisper.cpp対faster-whisper 2026:ローカルSTTベンチマーク、セットアップ、GPUアクセラレーション](/ja/power-local-llm/local-whisper-stt-comparison) ー whisper.cppとfaster-whisperの選択で迷う読者向けの直接比較。',
           'faster-whisperレビュー ー CTranslate2ベースの代替ツールを同じ深さでレビュー。',
-          '[2026年に完全オフラインの音声アシスタントを構築する](/ja/power-local-llm/build-local-voice-assistant-2026) ー whisper.cppをローカルLLMとPiper TTSに接続し、完全な音声パイプラインを構築。',
+          '[2026年に完全オフラインの音声アシスタントを構築する](/ja/power-local-llm/build-local-voice-assistant) ー whisper.cppをローカルLLMとPiper TTSに接続し、完全な音声パイプラインを構築。',
           'Piper TTSレビュー ー 生成したテキストをオフラインで音声に戻す、ローカルの音声合成版。',
           '[ローカルLLMソフトウェア完全ディレクトリ](/ja/directory) ー あらゆるカテゴリのローカルAIツールを網羅した、より広範なディレクトリ。',
         ],
@@ -2410,7 +2410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Whisper.cpp vs faster-whisper 2026: benchmarks de STT local, instalação e aceleração por GPU](/pt/power-local-llm/local-whisper-stt-comparison) — o comparativo direto para quem precisa escolher entre whisper.cpp e faster-whisper.',
           'Análise do faster-whisper — a alternativa baseada em CTranslate2, analisada com o mesmo nível de detalhe.',
-          '[Construir um assistente de voz totalmente offline em 2026](/pt/power-local-llm/build-local-voice-assistant-2026) — conectar o whisper.cpp a um LLM local e ao Piper TTS em um pipeline de voz completo.',
+          '[Construir um assistente de voz totalmente offline em 2026](/pt/power-local-llm/build-local-voice-assistant) — conectar o whisper.cpp a um LLM local e ao Piper TTS em um pipeline de voz completo.',
           'Análise do Piper TTS — o equivalente local de síntese de voz, para transformar texto gerado de volta em voz offline.',
           '[O diretório completo de software de LLM local](/pt/directory) — um diretório mais amplo de ferramentas de IA local em todas as categorias.',
         ],
@@ -2817,7 +2817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[whisper.cpp مقابل faster-whisper 2026: قياسات أداء STT محلية، والإعداد، وتسريع المعالج الرسومي](/ar/power-local-llm/local-whisper-stt-comparison) — المقارنة المباشرة لمن يحتار بين whisper.cpp وfaster-whisper.',
           'مراجعة faster-whisper — البديل المعتمد على CTranslate2، بنفس مستوى التفصيل.',
-          '[بناء مساعد صوتي بلا اتصال بالكامل عام 2026](/ar/power-local-llm/build-local-voice-assistant-2026) — ربط whisper.cpp بنموذج لغة محلي وPiper TTS في خط معالجة صوتي كامل.',
+          '[بناء مساعد صوتي بلا اتصال بالكامل عام 2026](/ar/power-local-llm/build-local-voice-assistant) — ربط whisper.cpp بنموذج لغة محلي وPiper TTS في خط معالجة صوتي كامل.',
           'مراجعة Piper TTS — النظير المحلي لتحويل النص إلى كلام، لتحويل النص المُولَّد مرة أخرى إلى صوت بلا اتصال.',
           '[الدليل الكامل لبرمجيات نماذج اللغة المحلية](/ar/directory) — دليل أوسع لأدوات الذكاء الاصطناعي المحلية عبر جميع الفئات.',
         ],
@@ -3224,7 +3224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[whisper.cpp对比faster-whisper 2026:本地STT基准测试、安装与GPU加速](/zh/power-local-llm/local-whisper-stt-comparison) ——为需要在whisper.cpp和faster-whisper之间做选择的读者提供的直接对比。',
           'faster-whisper评测 ——基于CTranslate2的替代方案,采用同等深度评测。',
-          '[2026年构建完全离线的语音助手](/zh/power-local-llm/build-local-voice-assistant-2026) ——将whisper.cpp与本地大语言模型和Piper TTS连接成完整的语音流水线。',
+          '[2026年构建完全离线的语音助手](/zh/power-local-llm/build-local-voice-assistant) ——将whisper.cpp与本地大语言模型和Piper TTS连接成完整的语音流水线。',
           'Piper TTS评测 ——本地文本转语音的对应工具,用于将生成的文本离线转换回语音。',
           '[本地大语言模型软件完整目录](/zh/directory) ——覆盖所有分类的更广泛本地AI工具目录。',
         ],
@@ -3632,7 +3632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[whisper.cpp 대 faster-whisper 2026: 로컬 STT 벤치마크, 설치, GPU 가속](/ko/power-local-llm/local-whisper-stt-comparison) — whisper.cpp와 faster-whisper 사이에서 고민하는 독자를 위한 직접 비교.',
           'faster-whisper 리뷰 — CTranslate2 기반 대안을 동일한 깊이로 리뷰.',
-          '[2026년 완전 오프라인 음성 비서 구축하기](/ko/power-local-llm/build-local-voice-assistant-2026) — whisper.cpp를 로컬 LLM 및 Piper TTS와 연결해 완전한 음성 파이프라인 구축.',
+          '[2026년 완전 오프라인 음성 비서 구축하기](/ko/power-local-llm/build-local-voice-assistant) — whisper.cpp를 로컬 LLM 및 Piper TTS와 연결해 완전한 음성 파이프라인 구축.',
           'Piper TTS 리뷰 — 생성된 텍스트를 오프라인에서 다시 음성으로 변환하는, 로컬 음성 합성 짝꿍 도구.',
           '[로컬 LLM 소프트웨어 전체 디렉터리](/ko/directory) — 모든 카테고리를 아우르는 더 넓은 로컬 AI 도구 디렉터리.',
         ],

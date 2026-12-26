@@ -248,7 +248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Matter, Thread, Zigbee, Z-Wave: Protocols Explained](/smart-home/smart-home-protocols-explained) — the protocol fundamentals',
           '[Best Zigbee and Thread USB Dongles](/smart-home/best-zigbee-thread-dongles-2027) — the radio hardware these locks pair with',
           '[Best Local Security Cameras](/smart-home/best-local-security-cameras-2027) — pairs with a local-control lock for a fuller local security setup',
-          '[Best Smart Home Devices 2026: A Buyer\'s Guide](/smart-home/best-smart-home-devices-2026) — device picks by category',
+          '[Best Smart Home Devices 2026: A Buyer\'s Guide](/smart-home/best-smart-home-devices) — device picks by category',
         ],
       },
       sources: {
@@ -512,7 +512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Matter, Thread, Zigbee, Z-Wave: Protokolle erklärt](/de/smart-home/smart-home-protocols-explained) — die Protokoll-Grundlagen',
           '[Die besten Zigbee- und Thread-USB-Dongles](/de/smart-home/best-zigbee-thread-dongles-2027) — die Funk-Hardware, mit der diese Schlösser gekoppelt werden',
           '[Die besten lokalen Sicherheitskameras](/de/smart-home/best-local-security-cameras-2027) — ergänzt ein Schloss mit lokaler Steuerung zu einem vollständigeren lokalen Sicherheitssetup',
-          '[Die besten Smart-Home-Geräte 2026: Ein Kaufratgeber](/de/smart-home/best-smart-home-devices-2026) — Geräteempfehlungen nach Kategorie',
+          '[Die besten Smart-Home-Geräte 2026: Ein Kaufratgeber](/de/smart-home/best-smart-home-devices) — Geräteempfehlungen nach Kategorie',
         ],
       },
       sources: {
@@ -773,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Matter, Thread, Zigbee, Z-Wave : protocoles expliqués](/fr/smart-home/smart-home-protocols-explained) — les fondamentaux des protocoles',
           '[Meilleurs dongles USB Zigbee et Thread](/fr/smart-home/best-zigbee-thread-dongles-2027) — le matériel radio auquel ces serrures se connectent',
           "[Meilleures caméras de sécurité locales](/fr/smart-home/best-local-security-cameras-2027) — complète une serrure à contrôle local pour une installation de sécurité locale plus complète",
-          "[Meilleurs appareils domotiques 2026 : un guide d'achat](/fr/smart-home/best-smart-home-devices-2026) — sélections d'appareils par catégorie",
+          "[Meilleurs appareils domotiques 2026 : un guide d'achat](/fr/smart-home/best-smart-home-devices) — sélections d'appareils par catégorie",
         ],
       },
       sources: {
@@ -1034,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Matter、Thread、Zigbee、Z-Wave：プロトコル解説](/ja/smart-home/smart-home-protocols-explained) — プロトコルの基礎',
           '[最高のZigbee・Thread USBドングル](/ja/smart-home/best-zigbee-thread-dongles-2027) — これらのロックがペアリングする無線ハードウェア',
           '[最高のローカル防犯カメラ](/ja/smart-home/best-local-security-cameras-2027) — ローカル制御対応ロックと組み合わせてより完全なローカルセキュリティ環境を構築',
-          '[2026年版 最高のスマートホームデバイス：購入ガイド](/ja/smart-home/best-smart-home-devices-2026) — カテゴリ別デバイス選び',
+          '[2026年版 最高のスマートホームデバイス：購入ガイド](/ja/smart-home/best-smart-home-devices) — カテゴリ別デバイス選び',
         ],
       },
       sources: {
@@ -1295,7 +1295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Matter、Thread、Zigbee、Z-Wave：协议详解](/zh/smart-home/smart-home-protocols-explained) — 协议基础知识',
           '[最佳Zigbee与Thread USB加密狗](/zh/smart-home/best-zigbee-thread-dongles-2027) — 这些门锁所配对的无线电硬件',
           '[最佳本地安防摄像头](/zh/smart-home/best-local-security-cameras-2027) — 与具备本地控制的门锁搭配，构建更完整的本地安防系统',
-          '[2026年最佳智能家居设备：购买指南](/zh/smart-home/best-smart-home-devices-2026) — 按类别划分的设备推荐',
+          '[2026年最佳智能家居设备：购买指南](/zh/smart-home/best-smart-home-devices) — 按类别划分的设备推荐',
         ],
       },
       sources: {
@@ -1558,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Matter, Thread, Zigbee, Z-Wave: protocolos explicados](/es/smart-home/smart-home-protocols-explained) — los fundamentos de los protocolos',
           '[Mejores dongles USB Zigbee y Thread](/es/smart-home/best-zigbee-thread-dongles-2027) — el hardware de radio con el que se emparejan estas cerraduras',
           '[Mejores cámaras de seguridad locales](/es/smart-home/best-local-security-cameras-2027) — complementa una cerradura con control local para una instalación de seguridad local más completa',
-          '[Mejores dispositivos de hogar inteligente 2026: una guía de compra](/es/smart-home/best-smart-home-devices-2026) — selecciones de dispositivos por categoría',
+          '[Mejores dispositivos de hogar inteligente 2026: una guía de compra](/es/smart-home/best-smart-home-devices) — selecciones de dispositivos por categoría',
         ],
       },
       sources: {
@@ -1820,7 +1820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Automações residenciais mais inteligentes com um LLM local](/pt/smart-home/ai-automations-local-llm) — o que o controle local da fechadura possibilita',
           '[Melhores dongles USB Zigbee e Thread](/pt/smart-home/best-zigbee-thread-dongles-2027) — o hardware de rádio com o qual essas fechaduras se pareiam',
           '[Melhores câmeras de segurança locais](/pt/smart-home/best-local-security-cameras-2027) — complementa uma fechadura com controle local para uma instalação de segurança local mais completa',
-          '[Melhores dispositivos de casa inteligente 2026: um guia de compra](/pt/smart-home/best-smart-home-devices-2026) — seleções de dispositivos por categoria',
+          '[Melhores dispositivos de casa inteligente 2026: um guia de compra](/pt/smart-home/best-smart-home-devices) — seleções de dispositivos por categoria',
         ],
       },
       sources: {
@@ -2081,7 +2081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Matter وThread وZigbee وZ-Wave: شرح البروتوكولات](/ar/smart-home/smart-home-protocols-explained) — أساسيات البروتوكولات',
           '[أفضل دونجل USB لـ Zigbee وThread](/ar/smart-home/best-zigbee-thread-dongles-2027) — أجهزة الراديو التي تقترن بها هذه الأقفال',
           '[أفضل كاميرات المراقبة المحلية](/ar/smart-home/best-local-security-cameras-2027) — تُكمّل قفلاً بتحكم محلي لبناء نظام أمان محلي أكثر اكتمالاً',
-          '[أفضل أجهزة المنزل الذكي 2026: دليل شراء](/ar/smart-home/best-smart-home-devices-2026) — اختيارات الأجهزة حسب الفئة',
+          '[أفضل أجهزة المنزل الذكي 2026: دليل شراء](/ar/smart-home/best-smart-home-devices) — اختيارات الأجهزة حسب الفئة',
         ],
       },
       sources: {
@@ -2342,7 +2342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Matter, Thread, Zigbee, Z-Wave: 프로토콜 해설](/ko/smart-home/smart-home-protocols-explained) — 프로토콜 기초',
           '[최고의 Zigbee 및 Thread USB 동글](/ko/smart-home/best-zigbee-thread-dongles-2027) — 이 도어락들이 페어링되는 무선 하드웨어',
           '[최고의 로컬 보안 카메라](/ko/smart-home/best-local-security-cameras-2027) — 로컬 제어 도어락과 결합해 더 완전한 로컬 보안 환경을 구축',
-          '[2026년 최고의 스마트홈 기기: 구매 가이드](/ko/smart-home/best-smart-home-devices-2026) — 카테고리별 기기 추천',
+          '[2026년 최고의 스마트홈 기기: 구매 가이드](/ko/smart-home/best-smart-home-devices) — 카테고리별 기기 추천',
         ],
       },
       sources: {

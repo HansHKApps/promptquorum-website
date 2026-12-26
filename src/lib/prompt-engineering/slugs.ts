@@ -61,7 +61,7 @@ export const PE_SLUG_TO_KEY: Record<string, string> = {
   'build-a-prompt-library': 'build-a-prompt-library',
 
   // Tools & Platforms — Block 1
-  'best-prompt-engineering-tools-2026': 'best-pe-tools-2026',
+  'best-prompt-engineering-tools': 'best-pe-tools-2026',
   'best-prompt-optimization-tools-for-teams': 'best-prompt-optimization-tools-teams',
   'best-prompt-testing-evaluation-tools': 'best-prompt-testing-tools',
   'best-prompt-management-platforms': 'best-prompt-management-platforms',

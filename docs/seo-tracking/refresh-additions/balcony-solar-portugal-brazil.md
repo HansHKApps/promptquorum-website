@@ -69,9 +69,9 @@
 - A bill filed on 15 September 2026 by deputy José Medeiros at the Câmara dos Deputados. According to its text, read on 23 December 2026, it would create a Microgeração Solar Residencial Simplificada with 800 VA of maximum inverter output, certified equipment and electronic registration. It had not be
 - Does Brazil pay for surplus electricity?
 - Lei 14.300/2022 defines the sistema de compensação de energia (SCEE): energy injected by a micro- or mini-generation unit is lent free of charge to the local distributor and later offset against consumption or booked as credit. PromptQuorum read nothing on how this would apply to a plug-in kit.
-- [Balcony Solar in Brazil: Status Report 2027](/balcony-solar/balcony-solar-brazil-status-2027) — a Brazil-only dossier: the regulatory lineage and the general distributed-generation market
+- [Balcony Solar in Brazil: Status Report 2027](/balcony-solar/balcony-solar-brazil-status) — a Brazil-only dossier: the regulatory lineage and the general distributed-generation market
 - [Is Balcony Solar Legal? Country-by-Country Status Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — global legal tracker
-- [The 800W Balcony Solar Standard: EU Harmonization Explained (2027)](/balcony-solar/eu-800w-balcony-solar-standard-2027) — the 800 W figure across European countries
+- [The 800W Balcony Solar Standard: EU Harmonization Explained (2027)](/balcony-solar/eu-800w-balcony-solar-standard) — the 800 W figure across European countries
 - [How to Register Balcony Solar: Country-by-Country Requirements](/balcony-solar/how-to-register-balcony-solar) — registration steps by country
 - Energía solar de balcón: Portugal y Brasil (2026)
 - Según notas de despachos de abogados sobre el Decreto-Lei n.º 130/2026 (leídas el 23 de diciembre de 2026), Portugal exime del control previo las unidades de autoconsumo de hasta 800 W de potencia instalada sin inyección a la red. En Brasil, PromptQuorum no encontró ningún texto que nombre los kits 
@@ -146,9 +146,9 @@
 - Un proyecto presentado el 15 de septiembre de 2026 por el diputado José Medeiros en la Câmara dos Deputados. Según su texto, leído el 23 de diciembre de 2026, crearía una Microgeração Solar Residencial Simplificada con 800 VA de potencia máxima del inversor, equipos certificados y registro electróni
 - ¿Paga Brasil por la electricidad excedente?
 - La Lei 14.300/2022 define el sistema de compensação de energia (SCEE): la energía que inyecta una unidad de micro o minigeneración se cede gratuitamente a la distribuidora local y luego se compensa con el consumo o se registra como crédito. PromptQuorum no leyó nada sobre cómo se aplicaría a un kit 
-- [Energía solar de balcón en Brasil: informe de estado 2027](/es/balcony-solar/balcony-solar-brazil-status-2027) — un dosier solo de Brasil: el linaje regulatorio y el mercado general de generación distribuida
+- [Energía solar de balcón en Brasil: informe de estado 2027](/es/balcony-solar/balcony-solar-brazil-status) — un dosier solo de Brasil: el linaje regulatorio y el mercado general de generación distribuida
 - [¿Es legal la energía solar de balcón? Guía de estado país por país](/es/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador legal global
-- [El estándar de 800 W para energía solar de balcón: la armonización de la UE explicada (2027)](/es/balcony-solar/eu-800w-balcony-solar-standard-2027) — la cifra de 800 W en países europeos
+- [El estándar de 800 W para energía solar de balcón: la armonización de la UE explicada (2027)](/es/balcony-solar/eu-800w-balcony-solar-standard) — la cifra de 800 W en países europeos
 - [Cómo registrar energía solar de balcón: requisitos por país](/es/balcony-solar/how-to-register-balcony-solar) — pasos de registro por país
 - Energia solar de varanda: Portugal e Brasil (2026)
 - Segundo notas de escritórios de advocacia sobre o Decreto-Lei n.º 130/2026 (lidas em 23 de dezembro de 2026), Portugal dispensa do controle prévio as unidades de autoconsumo de até 800 W de potência instalada sem injeção na rede. No Brasil, a PromptQuorum não encontrou texto que cite kits plug-in; o
@@ -222,9 +222,9 @@
 - Um projeto apresentado em 15 de setembro de 2026 pelo deputado José Medeiros na Câmara dos Deputados. Segundo seu texto, lido em 23 de dezembro de 2026, criaria uma Microgeração Solar Residencial Simplificada com 800 VA de potência máxima do inversor, equipamentos certificados e registro eletrônico.
 - O Brasil paga pela eletricidade excedente?
 - A Lei 14.300/2022 define o sistema de compensação de energia (SCEE): a energia injetada por uma unidade de micro ou minigeração é cedida gratuitamente à distribuidora local e depois compensada com o consumo ou lançada como crédito. A PromptQuorum não leu nada sobre como isso se aplicaria a um kit pl
-- [Energia solar de varanda no Brasil: relatório de status 2027](/pt/balcony-solar/balcony-solar-brazil-status-2027) — um dossiê só sobre o Brasil: a linhagem regulatória e o mercado geral de geração distribuída
+- [Energia solar de varanda no Brasil: relatório de status 2027](/pt/balcony-solar/balcony-solar-brazil-status) — um dossiê só sobre o Brasil: a linhagem regulatória e o mercado geral de geração distribuída
 - [A energia solar de varanda é legal? Guia de status por país](/pt/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador jurídico global
-- [O padrão de 800 W para energia solar de varanda: a harmonização da UE explicada (2027)](/pt/balcony-solar/eu-800w-balcony-solar-standard-2027) — a faixa de 800 W em países europeus
+- [O padrão de 800 W para energia solar de varanda: a harmonização da UE explicada (2027)](/pt/balcony-solar/eu-800w-balcony-solar-standard) — a faixa de 800 W em países europeus
 - [Como registrar energia solar de varanda: requisitos por país](/pt/balcony-solar/how-to-register-balcony-solar) — etapas de registro por país
 - الطاقة الشمسية للشرفات: البرتغال والبرازيل (2026)
 - بحسب مذكرات مكاتب محاماة عن المرسوم بقانون Decreto-Lei n.º 130/2026 (قُرئت في 23 ديسمبر 2026)، تعفي البرتغال من الرقابة المسبقة وحدات الاستهلاك الذاتي حتى 800 واط من القدرة المركّبة دون ضخّ في الشبكة. وفي البرازيل لم تجد PromptQuorum نصًّا يذكر الأطقم القابلة للتوصيل؛ ومشروع القانون PL 5376/2026 سين
@@ -300,9 +300,9 @@
 - مشروع قدّمه النائب José Medeiros في 15 سبتمبر 2026 إلى Câmara dos Deputados. وبحسب نصه، المقروء في 23 ديسمبر 2026، سينشئ Microgeração Solar Residencial Simplificada بقدرة قصوى للعاكس 800 VA ومعدات معتمدة وتسجيلًا إلكترونيًا. ولم يُصوَّت عليه وكان ينتظر مقرّرًا.
 - هل تدفع البرازيل مقابل الكهرباء الفائضة؟
 - يعرّف Lei 14.300/2022 نظام تعويض الطاقة الكهربائية (SCEE): الطاقة التي تضخّها وحدة توليد صغيرة أو متوسطة تُعار مجانًا لشركة التوزيع المحلية ثم تُقاصّ مع الاستهلاك أو تُسجَّل رصيدًا. ولم تقرأ PromptQuorum شيئًا عن كيفية تطبيق ذلك على طقم قابل للتوصيل.
-- [الطاقة الشمسية للشرفات في البرازيل: تقرير الحالة 2027](/ar/balcony-solar/balcony-solar-brazil-status-2027) — ملف عن البرازيل وحدها: السلسلة التنظيمية وسوق التوليد الموزَّع العام
+- [الطاقة الشمسية للشرفات في البرازيل: تقرير الحالة 2027](/ar/balcony-solar/balcony-solar-brazil-status) — ملف عن البرازيل وحدها: السلسلة التنظيمية وسوق التوليد الموزَّع العام
 - [هل الطاقة الشمسية للشرفة قانونية؟ دليل الوضع القانوني حسب الدولة](/ar/balcony-solar/is-balcony-solar-legal-country-guide) — متتبّع قانوني عالمي
-- [معيار 800 واط للطاقة الشمسية على الشرفات: شرح التوحيد الأوروبي (2027)](/ar/balcony-solar/eu-800w-balcony-solar-standard-2027) — حد 800 واط في الدول الأوروبية
+- [معيار 800 واط للطاقة الشمسية على الشرفات: شرح التوحيد الأوروبي (2027)](/ar/balcony-solar/eu-800w-balcony-solar-standard) — حد 800 واط في الدول الأوروبية
 - [كيفية تسجيل الطاقة الشمسية للشرفة: المتطلبات حسب الدولة](/ar/balcony-solar/how-to-register-balcony-solar) — خطوات التسجيل حسب الدولة
 - ブラジルとポルトガルのバルコニーソーラー規制（2026年）
 - 法律事務所のDecreto-Lei n.º 130/2026に関する解説（2026年12月23日に読み取り）によると、ポルトガルは系統へ逆潮流しない800Wまでの自家消費設備を事前審査の対象外としています。ブラジルについては、プラグイン式キットを挙げる文書をPromptQuorumは見つけられず、法案PL 5376/2026が区分を新設する内容です。
@@ -344,7 +344,7 @@
 - PromptQuorumは、プラグイン式キットを禁止するブラジルの文書も、簡易区分を設ける文書も見つけられませんでした。MIT Technology Review Brasil（2026年5月15日）はそのような区分は生まれていないと書いており、Lei 14.300/2022もANEELのページも区分を挙げていません。これはキットが合法だという主張ではありません。
 - Portaria Inmetro 140/2022は、normasbrasil.com.brの転載（2026年12月23日に読み取り）によると、マイクロインバーター型を含む75kWまでの太陽光用インバーターを対象範囲に挙げています。PromptQuorumは現行の統合版を読み取っていません。Lei 14.300/2022はInmetroに触れていないため、配電事業者にどの書類が必要か確認してください。
 - ポルトガルとブラジルでは、どちらが守りやすいですか？
-- 読み取った情報源では、ポルトガルは小規模設備のしきい値（800W、系統への逆潮流なし）を示し、ブラジルはプラグイン式キット向けのしきい値を示していません。どちらの国でも、運用面の取り締まりに関する情報源は読み取っていません。日本については、自然エネルギー財団のロードマップ（2026年6月、2026年12月23日に読み取り）が、家庭用コンセントへの直接接続は制度上想定されていないと書いています。詳しくは[日本の現状レポート](/ja/balcony-solar/balcony-solar-japan-status-2027)を参照してください。
+- 読み取った情報源では、ポルトガルは小規模設備のしきい値（800W、系統への逆潮流なし）を示し、ブラジルはプラグイン式キット向けのしきい値を示していません。どちらの国でも、運用面の取り締まりに関する情報源は読み取っていません。日本については、自然エネルギー財団のロードマップ（2026年6月、2026年12月23日に読み取り）が、家庭用コンセントへの直接接続は制度上想定されていないと書いています。詳しくは[日本の現状レポート](/ja/balcony-solar/balcony-solar-japan-status)を参照してください。
 - ブラジルには小規模システム向けのワット数のしきい値がありますか？
 - 読み取った情報源にはありません。Lei 14.300/2022は小規模発電を交流75kWまでと定め、それより下の段階はありません。法案PL 5376/2026は、可決されればプラグイン式システムのインバーター出力を800 VAとする内容です。2026年12月23日時点では報告者の指名待ちでした。
 - ポルトガルの免除でいう「系統への逆潮流なし」とは何ですか？
@@ -355,9 +355,9 @@
 - はい。EYによると、Decreto-Lei n.º 130/2026（2026年6月29日公布）は免除の上限を700Wから800Wに引き上げます。適用日は、Pérez-LlorcaとDoutor Finançasでは2026年8月28日、EYでは8月27日です。Pérez-Llorcaは、この政令がLei n.º 29/2026の6日前の改正対象だった4つの条文を書き換えているとも書いています。どの文言が適用されるかはDGEGか弁護士に確認してください。
 - José Medeiros議員が2026年9月15日にCâmara dos Deputadosへ提出した法案です。本文（2026年12月23日に読み取り）によると、インバーター最大出力800 VA、認証済み機器、電子登録を備えたMicrogeração Solar Residencial Simplificadaを新設する内容です。未採決で、報告者の指名待ちでした。
 - Lei 14.300/2022は電力補償システム（SCEE）を定めています。小規模・中規模発電設備が逆潮流した電力は、地元の配電事業者に無償で貸し出され、後で消費量と相殺されるか、クレジットとして計上されます。これがプラグイン式キットにどう適用されるかについては、PromptQuorumは何も読み取っていません。
-- [ブラジルのバルコニーソーラー：2027年現状レポート](/ja/balcony-solar/balcony-solar-brazil-status-2027) — ブラジルだけを扱う詳細資料：規制の系譜と分散型発電市場全体
+- [ブラジルのバルコニーソーラー：2027年現状レポート](/ja/balcony-solar/balcony-solar-brazil-status) — ブラジルだけを扱う詳細資料：規制の系譜と分散型発電市場全体
 - [バルコニーソーラーは合法か? 国別法的ステータスガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide) — 世界の法的状況トラッカー
-- [800W バルコニー太陽光基準：EU調和の解説（2027年）](/ja/balcony-solar/eu-800w-balcony-solar-standard-2027) — ヨーロッパ各国の800W上限
+- [800W バルコニー太陽光基準：EU調和の解説（2027年）](/ja/balcony-solar/eu-800w-balcony-solar-standard) — ヨーロッパ各国の800W上限
 - [バルコニーソーラーの登録方法:国別の要件](/ja/balcony-solar/how-to-register-balcony-solar) — 国別の登録手順
 - 葡萄牙与巴西的阳台光伏规则对比（2026年法律现状）
 - 据律师事务所对Decreto-Lei n.º 130/2026的解读（读取于2026年12月23日），葡萄牙对不向电网倒送电的800W以内自发自用设备免除事前监管。在巴西，PromptQuorum没有找到提及插电式套件的文本；法案PL 5376/2026将为其新设类别。
@@ -404,9 +404,9 @@
 - 是的。据EY，Decreto-Lei n.º 130/2026（2026年6月29日公布）把免除上限从700W提高到800W；Pérez-Llorca和Doutor Finanças给出的适用日期是2026年8月28日，EY为8月27日。Pérez-Llorca还指出，该法令改写了Lei n.º 29/2026六天前刚修改过的四个条款，因此请向DGEG或律师询问适用哪一版措辞。
 - 议员José Medeiros于2026年9月15日向Câmara dos Deputados提交的法案。据其文本（读取于2026年12月23日），将设立Microgeração Solar Residencial Simplificada，逆变器最大功率800 VA，要求经认证的设备和电子登记。它尚未表决，正在等待指定报告人。
 - Lei 14.300/2022规定了电力补偿系统（SCEE）：微型或小型发电单元倒送的电能无偿借给当地配电公司，之后与用电量抵扣或记为额度。PromptQuorum没有读取任何关于其如何适用于插电式套件的内容。
-- [巴西阳台光伏现状报告2027](/zh/balcony-solar/balcony-solar-brazil-status-2027) — 仅关于巴西的专题：监管脉络与整体分布式发电市场
+- [巴西阳台光伏现状报告2027](/zh/balcony-solar/balcony-solar-brazil-status) — 仅关于巴西的专题：监管脉络与整体分布式发电市场
 - [阳台光伏合法吗?各国法律状态指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide) — 全球法律状态追踪
-- [800瓦阳台太阳能标准：欧盟统一进程解析（2027年）](/zh/balcony-solar/eu-800w-balcony-solar-standard-2027) — 欧洲各国的800W限值
+- [800瓦阳台太阳能标准：欧盟统一进程解析（2027年）](/zh/balcony-solar/eu-800w-balcony-solar-standard) — 欧洲各国的800W限值
 - [如何注册阳台光伏系统:各国要求详解](/zh/balcony-solar/how-to-register-balcony-solar) — 各国登记步骤
 - Solaire de balcon : Portugal et Brésil, règles 2026
 - Selon des notes de cabinets d\'avocats sur le Decreto-Lei n.º 130/2026 (lues le 23 décembre 2026), le Portugal dispense de contrôle préalable les unités d\'autoconsommation jusqu\'à 800 W de puissance installée sans injection sur le réseau. Au Brésil, PromptQuorum n\'a trouvé aucun texte citant les 
@@ -481,9 +481,9 @@
 - Un projet déposé le 15 septembre 2026 par le député José Medeiros à la Câmara dos Deputados. Selon son texte, lu le 23 décembre 2026, il créerait une Microgeração Solar Residencial Simplificada avec 800 VA de puissance maximale d\'onduleur, des équipements certifiés et un enregistrement électronique
 - Le Brésil rémunère-t-il l\'électricité excédentaire ?
 - La Lei 14.300/2022 définit le sistema de compensação de energia (SCEE) : l\'énergie injectée par une unité de micro ou mini-génération est prêtée gratuitement au distributeur local, puis compensée avec la consommation ou inscrite comme crédit. PromptQuorum n\'a rien lu sur la façon dont cela s\'appl
-- [L\'énergie solaire de balcon au Brésil : rapport de situation 2027](/fr/balcony-solar/balcony-solar-brazil-status-2027) — un dossier consacré au Brésil : la filiation réglementaire et le marché général de la production distribuée
+- [L\'énergie solaire de balcon au Brésil : rapport de situation 2027](/fr/balcony-solar/balcony-solar-brazil-status) — un dossier consacré au Brésil : la filiation réglementaire et le marché général de la production distribuée
 - [L\'énergie solaire de balcon est-elle légale ? Guide du statut pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — suivi juridique mondial
-- [La norme des 800 W pour le solaire de balcon : l\'harmonisation européenne expliquée (2027)](/fr/balcony-solar/eu-800w-balcony-solar-standard-2027) — le seuil de 800 W dans les pays européens
+- [La norme des 800 W pour le solaire de balcon : l\'harmonisation européenne expliquée (2027)](/fr/balcony-solar/eu-800w-balcony-solar-standard) — le seuil de 800 W dans les pays européens
 - [Comment enregistrer un kit solaire de balcon : les exigences pays par pays](/fr/balcony-solar/how-to-register-balcony-solar) — démarches d\'enregistrement par pays
 - Balkonkraftwerk Portugal & Brasilien: Regeln (2026)
 - Laut Kanzleinotizen zum Decreto-Lei n.º 130/2026 (gelesen am 23. Dezember 2026) befreit Portugal Anlagen bis 800 W ohne Netzeinspeisung von der Vorabkontrolle. In Brasilien fand PromptQuorum keinen Text zu Steckersolargeräten; der Entwurf PL 5376/2026 würde eine Kategorie schaffen.
@@ -556,9 +556,9 @@
 - Ein Entwurf, den der Abgeordnete José Medeiros am 15. September 2026 in der Câmara dos Deputados eingereicht hat. Nach seinem Text, gelesen am 23. Dezember 2026, würde er eine Microgeração Solar Residencial Simplificada mit höchstens 800 VA Wechselrichterleistung, zertifizierten Geräten und elektron
 - Gibt es in Brasilien eine Einspeisevergütung für Überschussstrom?
 - Das Gesetz Lei 14.300/2022 definiert das sistema de compensação de energia (SCEE): Energie, die eine Mikro- oder Minierzeugungseinheit einspeist, wird dem örtlichen Netzbetreiber unentgeltlich geliehen und später mit dem Verbrauch verrechnet oder als Guthaben verbucht. Wie das für ein Steckersolar-S
-- [Balkonkraftwerke in Brasilien: Statusbericht 2027](/de/balcony-solar/balcony-solar-brazil-status-2027) — ein Brasilien-Dossier: Regulierungslinie und allgemeiner Markt für verteilte Erzeugung
+- [Balkonkraftwerke in Brasilien: Statusbericht 2027](/de/balcony-solar/balcony-solar-brazil-status) — ein Brasilien-Dossier: Regulierungslinie und allgemeiner Markt für verteilte Erzeugung
 - [Ist Balkonkraftwerk legal? Rechtsstatus-Leitfaden nach Ländern](/de/balcony-solar/is-balcony-solar-legal-country-guide) — globaler Rechts-Tracker
-- [Der 800-Watt-Balkonkraftwerk-Standard: EU-Harmonisierung erklärt (2027)](/de/balcony-solar/eu-800w-balcony-solar-standard-2027) — die 800-W-Grenze in europäischen Ländern
+- [Der 800-Watt-Balkonkraftwerk-Standard: EU-Harmonisierung erklärt (2027)](/de/balcony-solar/eu-800w-balcony-solar-standard) — die 800-W-Grenze in europäischen Ländern
 - [Balkonkraftwerk anmelden: Länderübersicht der Anforderungen](/de/balcony-solar/how-to-register-balcony-solar) — Anmeldeschritte nach Land
 - 포르투갈·브라질 베란다 태양광 규정 비교 (2026년)
 - 법률사무소의 Decreto-Lei n.º 130/2026 해설(2026년 12월 23일에 읽음)에 따르면 포르투갈은 계통으로 역송하지 않는 800 W 이하 자가소비 설비를 사전 심사에서 면제합니다. 브라질에서는 플러그인 키트를 언급한 문서를 PromptQuorum이 찾지 못했고, 법안 PL 5376/2026이 해당 구분을 신설하는 내용입니다.
@@ -612,7 +612,7 @@
 - 네. EY에 따르면 Decreto-Lei n.º 130/2026(2026년 6월 29일 공포)은 면제 상한을 700 W에서 800 W로 올립니다. 적용일은 Pérez-Llorca와 Doutor Finanças가 2026년 8월 28일, EY가 8월 27일로 적었습니다. Pérez-Llorca는 이 법령이 엿새 전 Lei n.º 29/2026이 바꾼 네 개 조문을 다시 쓴다고도 지적하므로, 어떤 문구가 적용되는지는 DGEG나 변호사에게 확인하십시오.
 - José Medeiros 의원이 2026년 9월 15일 Câmara dos Deputados에 제출한 법안입니다. 본문(2026년 12월 23일에 읽음)에 따르면 인버터 최대 출력 800 VA, 인증 장비, 전자 등록을 갖춘 Microgeração Solar Residencial Simplificada를 신설하는 내용입니다. 표결되지 않았고 보고 위원 지정을 기다리고 있었습니다.
 - Lei 14.300/2022는 전력 보상 시스템(SCEE)을 정의합니다. 소규모·중규모 발전 설비가 역송한 에너지는 지역 배전 사업자에게 무상으로 빌려주었다가 나중에 소비량과 상계하거나 크레딧으로 기록됩니다. 이것이 플러그인 키트에 어떻게 적용될지에 대해서는 PromptQuorum이 읽은 내용이 없습니다.
-- [브라질 발코니 태양광 현황 보고서 2027](/ko/balcony-solar/balcony-solar-brazil-status-2027) — 브라질만 다룬 상세 자료: 규제 계보와 분산형 발전 시장 전반
+- [브라질 발코니 태양광 현황 보고서 2027](/ko/balcony-solar/balcony-solar-brazil-status) — 브라질만 다룬 상세 자료: 규제 계보와 분산형 발전 시장 전반
 - [베란다 태양광 발전은 합법인가? 국가별 법적 지위 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 세계 법적 현황 트래커
-- [800W 발코니 태양광 표준: EU 조화 정책 설명 (2027년)](/ko/balcony-solar/eu-800w-balcony-solar-standard-2027) — 유럽 각국의 800 W 상한
+- [800W 발코니 태양광 표준: EU 조화 정책 설명 (2027년)](/ko/balcony-solar/eu-800w-balcony-solar-standard) — 유럽 각국의 800 W 상한
 - [발코니 태양광 등록 방법: 국가별 요건 안내](/ko/balcony-solar/how-to-register-balcony-solar) — 국가별 등록 절차

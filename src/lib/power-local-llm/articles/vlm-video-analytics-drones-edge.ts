@@ -289,7 +289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         content: [
-          'For desktop VLM basics, see [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/power-local-llm/local-vision-models-llava-ollama-2026), then come back here for embedded and camera deployment — that guide covers desktop and server-class vision-language model setup; this one covers the camera- and drone-specific constraints of power, bandwidth, and airframe weight.',
+          'For desktop VLM basics, see [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/power-local-llm/local-vision-models-llava-ollama), then come back here for embedded and camera deployment — that guide covers desktop and server-class vision-language model setup; this one covers the camera- and drone-specific constraints of power, bandwidth, and airframe weight.',
         ],
         items: [
           '[Edge AI Hardware for Local LLMs](/power-local-llm/edge-ai-hardware-for-local-llms) — full specifications for the Jetson Orin and Jetson Thor platforms referenced in the comparison table above',
@@ -583,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         content: [
-          'Für Desktop-VLM-Grundlagen siehe [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/de/power-local-llm/local-vision-models-llava-ollama-2026), und kommen Sie danach hierher zurück für eingebettete Kamera-Deployments zurück — jener Leitfaden behandelt Desktop- und serverseitige Vision-Language-Model-Einrichtung; dieser hier behandelt die kamera- und drohnenspezifischen Einschränkungen bei Leistung, Bandbreite und Fluggerätgewicht.',
+          'Für Desktop-VLM-Grundlagen siehe [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/de/power-local-llm/local-vision-models-llava-ollama), und kommen Sie danach hierher zurück für eingebettete Kamera-Deployments zurück — jener Leitfaden behandelt Desktop- und serverseitige Vision-Language-Model-Einrichtung; dieser hier behandelt die kamera- und drohnenspezifischen Einschränkungen bei Leistung, Bandbreite und Fluggerätgewicht.',
         ],
         items: [
           '[Edge-AI-Hardware für lokale LLMs](/de/power-local-llm/edge-ai-hardware-for-local-llms) — vollständige Spezifikationen zu den in der Vergleichstabelle oben referenzierten Jetson-Orin- und Jetson-Thor-Plattformen',
@@ -877,7 +877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Pour aller plus loin',
         content: [
-          "Pour les bases des VLM de bureau, consultez [Best Local Vision Models 2026 : LLaVA, Qwen3-VL & Ollama](/fr/power-local-llm/local-vision-models-llava-ollama-2026), puis revenez ici pour le déploiement embarqué et en caméra — ce guide couvre la mise en place de modèles vision-langage de bureau et serveur ; celui-ci couvre les contraintes spécifiques aux caméras et drones en matière de puissance, de bande passante et de poids de cellule.",
+          "Pour les bases des VLM de bureau, consultez [Best Local Vision Models 2026 : LLaVA, Qwen3-VL & Ollama](/fr/power-local-llm/local-vision-models-llava-ollama), puis revenez ici pour le déploiement embarqué et en caméra — ce guide couvre la mise en place de modèles vision-langage de bureau et serveur ; celui-ci couvre les contraintes spécifiques aux caméras et drones en matière de puissance, de bande passante et de poids de cellule.",
         ],
         items: [
           "[Matériel Edge AI pour LLM locaux](/fr/power-local-llm/edge-ai-hardware-for-local-llms) — spécifications complètes des plateformes Jetson Orin et Jetson Thor référencées dans le tableau comparatif ci-dessus",
@@ -1171,7 +1171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         content: [
-          'Para conceptos básicos de VLM de escritorio, vea [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/es/power-local-llm/local-vision-models-llava-ollama-2026), y vuelva aquí para el despliegue embebido y en cámara — esa guía cubre la configuración de modelos visión-lenguaje de escritorio y servidor; esta cubre las restricciones específicas de cámaras y drones en potencia, ancho de banda y peso de la aeronave.',
+          'Para conceptos básicos de VLM de escritorio, vea [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/es/power-local-llm/local-vision-models-llava-ollama), y vuelva aquí para el despliegue embebido y en cámara — esa guía cubre la configuración de modelos visión-lenguaje de escritorio y servidor; esta cubre las restricciones específicas de cámaras y drones en potencia, ancho de banda y peso de la aeronave.',
         ],
         items: [
           '[Hardware Edge AI para LLM locales](/es/power-local-llm/edge-ai-hardware-for-local-llms) — especificaciones completas de las plataformas Jetson Orin y Jetson Thor referenciadas en la tabla comparativa de arriba',
@@ -1465,7 +1465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         content: [
-          'Para os fundamentos de VLM de desktop, veja [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/pt/power-local-llm/local-vision-models-llava-ollama-2026), e volte aqui para implantação embarcada e em câmera — aquele guia cobre a configuração de modelos de visão e linguagem de desktop e servidor; este cobre as restrições específicas de câmeras e drones em potência, banda e peso de aeronave.',
+          'Para os fundamentos de VLM de desktop, veja [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/pt/power-local-llm/local-vision-models-llava-ollama), e volte aqui para implantação embarcada e em câmera — aquele guia cobre a configuração de modelos de visão e linguagem de desktop e servidor; este cobre as restrições específicas de câmeras e drones em potência, banda e peso de aeronave.',
         ],
         items: [
           '[Hardware Edge AI para LLMs locais](/pt/power-local-llm/edge-ai-hardware-for-local-llms) — especificações completas das plataformas Jetson Orin e Jetson Thor referenciadas na tabela comparativa acima',
@@ -1759,7 +1759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         content: [
-          'デスクトップVLMの基礎については[Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/ja/power-local-llm/local-vision-models-llava-ollama-2026)をご覧いただき、組み込み・カメラ導入についてはこちらに戻ってきてください——あちらのガイドはデスクトップ・サーバー向けビジョン言語モデルのセットアップを扱い、本記事は電力、帯域幅、機体重量というカメラ・ドローン特有の制約を扱います。',
+          'デスクトップVLMの基礎については[Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/ja/power-local-llm/local-vision-models-llava-ollama)をご覧いただき、組み込み・カメラ導入についてはこちらに戻ってきてください——あちらのガイドはデスクトップ・サーバー向けビジョン言語モデルのセットアップを扱い、本記事は電力、帯域幅、機体重量というカメラ・ドローン特有の制約を扱います。',
         ],
         items: [
           '[ローカルLLM向けエッジAIハードウェア](/ja/power-local-llm/edge-ai-hardware-for-local-llms) — 上記の比較表で参照したJetson OrinおよびJetson Thorプラットフォームの完全な仕様',
@@ -2053,7 +2053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         content: [
-          '关于桌面VLM的基础知识，请参阅[Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/zh/power-local-llm/local-vision-models-llava-ollama-2026)，之后再回到本文了解嵌入式和摄像头部署——那篇指南涵盖桌面和服务器级视觉语言模型的搭建；本文涵盖的是摄像头和无人机在功耗、带宽和机身重量方面的专属约束。',
+          '关于桌面VLM的基础知识，请参阅[Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/zh/power-local-llm/local-vision-models-llava-ollama)，之后再回到本文了解嵌入式和摄像头部署——那篇指南涵盖桌面和服务器级视觉语言模型的搭建；本文涵盖的是摄像头和无人机在功耗、带宽和机身重量方面的专属约束。',
         ],
         items: [
           '[面向本地LLM的边缘AI硬件](/zh/power-local-llm/edge-ai-hardware-for-local-llms) — 上方对比表中引用的Jetson Orin和Jetson Thor平台的完整规格',
@@ -2347,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         content: [
-          'للاطلاع على أساسيات VLM لسطح المكتب، راجع [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/ar/power-local-llm/local-vision-models-llava-ollama-2026)، ثم عُد إلى هنا للاطلاع على النشر المدمج وفي الكاميرا — يغطي ذلك الدليل إعداد نماذج رؤية-لغة لسطح المكتب والخوادم؛ ويغطي هذا المقال القيود الخاصة بالكاميرات والطائرات المسيّرة من حيث الطاقة وعرض النطاق ووزن الهيكل.',
+          'للاطلاع على أساسيات VLM لسطح المكتب، راجع [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/ar/power-local-llm/local-vision-models-llava-ollama)، ثم عُد إلى هنا للاطلاع على النشر المدمج وفي الكاميرا — يغطي ذلك الدليل إعداد نماذج رؤية-لغة لسطح المكتب والخوادم؛ ويغطي هذا المقال القيود الخاصة بالكاميرات والطائرات المسيّرة من حيث الطاقة وعرض النطاق ووزن الهيكل.',
         ],
         items: [
           '[عتاد الذكاء الاصطناعي الطرفي لنماذج LLM المحلية](/ar/power-local-llm/edge-ai-hardware-for-local-llms) — المواصفات الكاملة لمنصتَي Jetson Orin وJetson Thor المشار إليهما في جدول المقارنة أعلاه',
@@ -2641,7 +2641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         content: [
-          '데스크톱 VLM의 기초는 [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/ko/power-local-llm/local-vision-models-llava-ollama-2026)를 참고하시고, 임베디드·카메라 배치를 위해서는 이 문서로 돌아오십시오. 그 가이드는 데스크톱·서버급 비전-언어 모델 설정을 다루며, 이 문서는 전력, 대역폭, 기체 무게라는 카메라·드론 고유의 제약을 다룹니다.',
+          '데스크톱 VLM의 기초는 [Best Local Vision Models 2026: LLaVA, Qwen3-VL & Ollama](/ko/power-local-llm/local-vision-models-llava-ollama)를 참고하시고, 임베디드·카메라 배치를 위해서는 이 문서로 돌아오십시오. 그 가이드는 데스크톱·서버급 비전-언어 모델 설정을 다루며, 이 문서는 전력, 대역폭, 기체 무게라는 카메라·드론 고유의 제약을 다룹니다.',
         ],
         items: [
           '[로컬 LLM을 위한 엣지 AI 하드웨어](/ko/power-local-llm/edge-ai-hardware-for-local-llms) — 위 비교표에서 참조한 Jetson Orin 및 Jetson Thor 플랫폼의 전체 사양',

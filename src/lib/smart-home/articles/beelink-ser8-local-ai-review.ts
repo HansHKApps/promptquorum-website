@@ -360,7 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Factor: 'Noise, 24/7 use', 'SER8 (iGPU)': 'Quiet, cheaper to run', 'GPU server (24GB+ VRAM)': 'Louder, costlier' },
         ],
         items: [
-          'Build a GPU workstation instead if 32B+ is a hard requirement: see the [local-AI workstation build guide](/power-local-llm/best-workstation-build-local-ai-2026) for a discrete-GPU system spec\'d for that tier.',
+          'Build a GPU workstation instead if 32B+ is a hard requirement: see the [local-AI workstation build guide](/power-local-llm/best-workstation-build-local-ai) for a discrete-GPU system spec\'d for that tier.',
           'For everything else on this page — Home Assistant, Frigate, a 7B–14B assistant — the SER8 is the better value and the quieter, cheaper machine to run continuously.',
         ],
       },
@@ -414,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Best Mini PCs for Home Assistant + Local AI](/smart-home/best-mini-pc-home-assistant-local-ai) — the roundup this review belongs to',
-          '[Local-AI Workstation Build Guide](/power-local-llm/best-workstation-build-local-ai-2026) — the GPU-server path for 32B+ models',
+          '[Local-AI Workstation Build Guide](/power-local-llm/best-workstation-build-local-ai) — the GPU-server path for 32B+ models',
           '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — cross-cluster: VRAM and quantization depth',
           '[Running Your Smart Home on a Local LLM](/smart-home/local-llm-smart-home-complete-guide) — what the box actually runs',
           '[Connect Ollama to Home Assistant](/smart-home/home-assistant-ollama-integration) — wire the model in',
@@ -428,7 +428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**YES, buy the 32 GB/1 TB SER8 if:** you want Home Assistant, Frigate, and a 7B–8B local assistant on one quiet, low-power box — this is the default recommendation for most readers of this page.',
           '**YES, but choose 64 GB/1 TB if:** 13B–14B models are your actual target and you want them to feel responsive, not just technically loaded.',
-          '**NO if:** 32B or 70B models are your primary use case — buy a discrete-GPU system instead; see the [local-AI workstation build guide](/power-local-llm/best-workstation-build-local-ai-2026).',
+          '**NO if:** 32B or 70B models are your primary use case — buy a discrete-GPU system instead; see the [local-AI workstation build guide](/power-local-llm/best-workstation-build-local-ai).',
           '**My pick: SER8 32GB/1TB — check today\'s price and buy that configuration.**',
         ],
         affiliateLinks: [
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Faktor: 'Lautstärke, 24/7', 'SER8 (iGPU)': 'Leise, günstiger im Betrieb', 'GPU-Server (24 GB+ VRAM)': 'Lauter, teurer' },
         ],
         items: [
-          'Bauen Sie stattdessen eine GPU-Workstation, wenn 32B+ eine harte Anforderung ist: siehe den [Leitfaden zum Bau einer lokalen KI-Workstation](/de/power-local-llm/best-workstation-build-local-ai-2026) für ein System mit dedizierter GPU für diese Klasse.',
+          'Bauen Sie stattdessen eine GPU-Workstation, wenn 32B+ eine harte Anforderung ist: siehe den [Leitfaden zum Bau einer lokalen KI-Workstation](/de/power-local-llm/best-workstation-build-local-ai) für ein System mit dedizierter GPU für diese Klasse.',
           'Für alles andere auf dieser Seite — Home Assistant, Frigate, ein 7B–14B-Assistent — ist der SER8 die bessere Wahl und die leisere, günstigere Maschine für den Dauerbetrieb.',
         ],
       },
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Lektüre',
         items: [
           '[Beste Mini-PCs für Home Assistant + lokale KI](/de/smart-home/best-mini-pc-home-assistant-local-ai) — der Überblick, zu dem diese Rezension gehört',
-          '[Leitfaden zum Bau einer lokalen KI-Workstation](/de/power-local-llm/best-workstation-build-local-ai-2026) — der GPU-Server-Weg für Modelle ab 32B',
+          '[Leitfaden zum Bau einer lokalen KI-Workstation](/de/power-local-llm/best-workstation-build-local-ai) — der GPU-Server-Weg für Modelle ab 32B',
           '[Leitfaden zu lokaler LLM-Hardware](/de/local-llms/local-llm-hardware-guide) — clusterübergreifend: VRAM- und Quantisierungstiefe',
           '[Ihr Smart Home auf einem lokalen LLM betreiben](/de/smart-home/local-llm-smart-home-complete-guide) — was die Box tatsächlich betreibt',
           '[Ollama mit Home Assistant verbinden](/de/smart-home/home-assistant-ollama-integration) — das Modell anbinden',
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**JA, kaufen Sie den SER8 32 GB/1 TB, wenn:** Sie Home Assistant, Frigate und einen lokalen 7B–8B-Assistenten auf einer leisen, stromsparenden Box wollen — dies ist die Standardempfehlung für die meisten Leser dieser Seite.',
           '**JA, aber wählen Sie 64 GB/1 TB, wenn:** 13B–14B-Modelle Ihr tatsächliches Ziel sind und diese reaktionsschnell wirken sollen, nicht nur technisch geladen.',
-          '**NEIN, wenn:** Modelle ab 32B oder 70B Ihr primärer Anwendungsfall sind — kaufen Sie stattdessen ein System mit dedizierter GPU; siehe den [Leitfaden zum Bau einer lokalen KI-Workstation](/de/power-local-llm/best-workstation-build-local-ai-2026).',
+          '**NEIN, wenn:** Modelle ab 32B oder 70B Ihr primärer Anwendungsfall sind — kaufen Sie stattdessen ein System mit dedizierter GPU; siehe den [Leitfaden zum Bau einer lokalen KI-Workstation](/de/power-local-llm/best-workstation-build-local-ai).',
           '**Meine Wahl: SER8 32GB/1TB — prüfen Sie den heutigen Preis und kaufen Sie diese Konfiguration.**',
         ],
         affiliateLinks: [
@@ -1305,7 +1305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Facteur: 'Bruit, usage 24/7', 'SER8 (iGPU)': 'Silencieux, peu coûteux', 'Serveur GPU (24 Go+ VRAM)': 'Plus bruyant, plus coûteux' },
         ],
         items: [
-          'Montez plutôt une station de travail GPU si 32B+ est une exigence ferme : voir le [guide de montage d\'une station de travail IA locale](/fr/power-local-llm/best-workstation-build-local-ai-2026) pour un système à GPU dédiée dimensionné pour cette classe.',
+          'Montez plutôt une station de travail GPU si 32B+ est une exigence ferme : voir le [guide de montage d\'une station de travail IA locale](/fr/power-local-llm/best-workstation-build-local-ai) pour un système à GPU dédiée dimensionné pour cette classe.',
           'Pour tout le reste sur cette page — Home Assistant, Frigate, un assistant 7B–14B — le SER8 est le meilleur choix qualité-prix et la machine la plus silencieuse et la moins chère à faire tourner en continu.',
         ],
       },
@@ -1359,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Meilleurs mini-PC pour Home Assistant + IA locale](/fr/smart-home/best-mini-pc-home-assistant-local-ai) — le comparatif auquel appartient ce test',
-          '[Guide de montage d\'une station de travail IA locale](/fr/power-local-llm/best-workstation-build-local-ai-2026) — la voie serveur GPU pour les modèles 32B+',
+          '[Guide de montage d\'une station de travail IA locale](/fr/power-local-llm/best-workstation-build-local-ai) — la voie serveur GPU pour les modèles 32B+',
           '[Guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide) — inter-cluster : profondeur de VRAM et de quantification',
           '[Faire tourner votre maison connectée sur un LLM local](/fr/smart-home/local-llm-smart-home-complete-guide) — ce que la machine fait réellement tourner',
           '[Connecter Ollama à Home Assistant](/fr/smart-home/home-assistant-ollama-integration) — brancher le modèle',
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**OUI, achetez le SER8 32 Go/1 To si :** vous voulez Home Assistant, Frigate et un assistant local 7B–8B sur une seule machine silencieuse et économe en énergie — c\'est la recommandation par défaut pour la plupart des lecteurs de cette page.',
           '**OUI, mais choisissez 64 Go/1 To si :** les modèles 13B–14B sont votre cible réelle et vous voulez qu\'ils soient réactifs, pas seulement chargés techniquement.',
-          '**NON si :** les modèles 32B ou 70B sont votre usage principal — achetez plutôt un système avec GPU dédiée ; voir le [guide de montage d\'une station de travail IA locale](/fr/power-local-llm/best-workstation-build-local-ai-2026).',
+          '**NON si :** les modèles 32B ou 70B sont votre usage principal — achetez plutôt un système avec GPU dédiée ; voir le [guide de montage d\'une station de travail IA locale](/fr/power-local-llm/best-workstation-build-local-ai).',
           '**Mon choix : SER8 32 Go/1 To — vérifiez le prix du jour et achetez cette configuration.**',
         ],
         affiliateLinks: [
@@ -1777,7 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Factor: 'Ruido, uso 24/7', 'SER8 (iGPU)': 'Silencioso, barato de operar', 'Servidor GPU (24GB+ VRAM)': 'Más ruidoso, más caro' },
         ],
         items: [
-          'Monta en su lugar una estación de trabajo con GPU si 32B+ es un requisito firme: consulta la [guía de montaje de una estación de trabajo de IA local](/es/power-local-llm/best-workstation-build-local-ai-2026) para un sistema con GPU dedicada de esa clase.',
+          'Monta en su lugar una estación de trabajo con GPU si 32B+ es un requisito firme: consulta la [guía de montaje de una estación de trabajo de IA local](/es/power-local-llm/best-workstation-build-local-ai) para un sistema con GPU dedicada de esa clase.',
           'Para todo lo demás de esta página — Home Assistant, Frigate, un asistente 7B–14B — el SER8 es la mejor opción calidad-precio y la máquina más silenciosa y barata de operar de forma continua.',
         ],
       },
@@ -1831,7 +1831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Mejores mini PC para Home Assistant + IA local](/es/smart-home/best-mini-pc-home-assistant-local-ai) — el resumen al que pertenece este análisis',
-          '[Guía de montaje de una estación de trabajo de IA local](/es/power-local-llm/best-workstation-build-local-ai-2026) — la vía de servidor con GPU para modelos 32B+',
+          '[Guía de montaje de una estación de trabajo de IA local](/es/power-local-llm/best-workstation-build-local-ai) — la vía de servidor con GPU para modelos 32B+',
           '[Guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide) — entre clústeres: profundidad de VRAM y cuantización',
           '[Ejecuta tu hogar inteligente en un LLM local](/es/smart-home/local-llm-smart-home-complete-guide) — lo que el equipo ejecuta realmente',
           '[Conecta Ollama a Home Assistant](/es/smart-home/home-assistant-ollama-integration) — integrar el modelo',
@@ -1845,7 +1845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**SÍ, compra el SER8 32 GB/1 TB si:** quieres Home Assistant, Frigate y un asistente local 7B–8B en un solo equipo silencioso y de bajo consumo — esta es la recomendación por defecto para la mayoría de lectores de esta página.',
           '**SÍ, pero elige 64 GB/1 TB si:** los modelos 13B–14B son tu objetivo real y quieres que se sientan ágiles, no solo técnicamente cargados.',
-          '**NO si:** los modelos de 32B o 70B son tu caso de uso principal — compra en su lugar un sistema con GPU dedicada; consulta la [guía de montaje de una estación de trabajo de IA local](/es/power-local-llm/best-workstation-build-local-ai-2026).',
+          '**NO si:** los modelos de 32B o 70B son tu caso de uso principal — compra en su lugar un sistema con GPU dedicada; consulta la [guía de montaje de una estación de trabajo de IA local](/es/power-local-llm/best-workstation-build-local-ai).',
           '**Mi elección: SER8 32GB/1TB — consulta el precio de hoy y compra esa configuración.**',
         ],
         affiliateLinks: [
@@ -2249,7 +2249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '要素': '騒音、24時間稼働', 'SER8（iGPU）': '静音、運用コストが安い', 'GPUサーバー（24GB+ VRAM）': 'より騒がしく、より高価' },
         ],
         items: [
-          '32B以上が絶対要件なら、代わりにGPUワークステーションを構築してください: このクラス向けに専用GPUを搭載したシステムの仕様については[ローカルAIワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026)を参照してください。',
+          '32B以上が絶対要件なら、代わりにGPUワークステーションを構築してください: このクラス向けに専用GPUを搭載したシステムの仕様については[ローカルAIワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai)を参照してください。',
           'このページのそれ以外すべて — Home Assistant、Frigate、7B〜14Bアシスタント — については、SER8がよりコスパが良く、常時稼働させるのに静かで安価なマシンです。',
         ],
       },
@@ -2303,7 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[Home Assistant + ローカルAI向けベストミニPC](/ja/smart-home/best-mini-pc-home-assistant-local-ai) — このレビューが属するまとめ記事',
-          '[ローカルAIワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026) — 32B以上のモデル向けGPUサーバーの道筋',
+          '[ローカルAIワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai) — 32B以上のモデル向けGPUサーバーの道筋',
           '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — クラスター横断: VRAMと量子化の深掘り',
           '[ローカルLLMでスマートホームを運用する](/ja/smart-home/local-llm-smart-home-complete-guide) — この機器が実際に何を動かすか',
           '[Ollama を Home Assistant に接続する](/ja/smart-home/home-assistant-ollama-integration) — モデルを組み込む',
@@ -2317,7 +2317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**はい、SER8 32 GB/1 TBを購入すべき場合:** Home Assistant、Frigate、ローカル7B〜8Bアシスタントを1台の静かで省電力な機器で動かしたい場合 — これがこのページのほとんどの読者にとってのデフォルトの推奨です。',
           '**はい、ただし64 GB/1 TBを選ぶべき場合:** 13B〜14Bモデルが実際の目標で、それを単に技術的に読み込めるだけでなく反応良く感じたい場合。',
-          '**いいえの場合:** 32Bや70Bモデルが主な用途なら — 代わりに専用GPUを搭載したシステムを購入してください。[ローカルAIワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026)を参照してください。',
+          '**いいえの場合:** 32Bや70Bモデルが主な用途なら — 代わりに専用GPUを搭載したシステムを購入してください。[ローカルAIワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai)を参照してください。',
           '**私のおすすめ: SER8 32GB/1TB — 今日の価格を確認して、この構成を購入してください。**',
         ],
         affiliateLinks: [
@@ -2720,7 +2720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '因素': '噪音，24/7使用', 'SER8（核显）': '安静，运行成本低', 'GPU服务器（24GB+显存）': '更吵，成本更高' },
         ],
         items: [
-          '如果32B以上是硬性需求，请改为搭建GPU工作站：该级别配备独立GPU的系统方案请参见[本地AI工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)。',
+          '如果32B以上是硬性需求，请改为搭建GPU工作站：该级别配备独立GPU的系统方案请参见[本地AI工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai)。',
           '对于本页其余内容——Home Assistant、Frigate、7B–14B助手——SER8是性价比更高、也是更安静、更省钱的持续运行机型。',
         ],
       },
@@ -2774,7 +2774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Home Assistant + 本地AI最佳迷你PC](/zh/smart-home/best-mini-pc-home-assistant-local-ai)——本评测所属的汇总文章',
-          '[本地AI工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)——32B以上模型的GPU服务器路线',
+          '[本地AI工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai)——32B以上模型的GPU服务器路线',
           '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide)——跨集群：显存与量化深度内容',
           '[在本地LLM上运行你的智能家居](/zh/smart-home/local-llm-smart-home-complete-guide)——这台设备实际运行什么',
           '[将Ollama连接到Home Assistant](/zh/smart-home/home-assistant-ollama-integration)——接入模型',
@@ -2788,7 +2788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**值得购买32 GB/1 TB的SER8，如果：** 你想在一台安静、低功耗的机器上运行Home Assistant、Frigate和本地7B–8B助手——这是本页大多数读者的默认推荐。',
           '**值得购买，但请选64 GB/1 TB，如果：** 13B–14B模型才是你真正的目标，并且希望它们运行得反应灵敏，而不只是在技术上能加载。',
-          '**不值得购买，如果：** 32B或70B模型是你的主要用途——请改为购买配备独立GPU的系统；参见[本地AI工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)。',
+          '**不值得购买，如果：** 32B或70B模型是你的主要用途——请改为购买配备独立GPU的系统；参见[本地AI工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai)。',
           '**我的选择：SER8 32GB/1TB——查看今日价格并购买这一配置。**',
         ],
         affiliateLinks: [
@@ -3191,7 +3191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Fator: 'Ruído, uso 24/7', 'SER8 (iGPU)': 'Silencioso, barato de operar', 'Servidor com GPU (24GB+ VRAM)': 'Mais barulhento, mais caro' },
         ],
         items: [
-          'Monte uma workstation com GPU em vez disso se 32B+ for um requisito firme: veja o [guia de montagem de workstation de IA local](/pt/power-local-llm/best-workstation-build-local-ai-2026) para um sistema com GPU dedicada dimensionado para essa classe.',
+          'Monte uma workstation com GPU em vez disso se 32B+ for um requisito firme: veja o [guia de montagem de workstation de IA local](/pt/power-local-llm/best-workstation-build-local-ai) para um sistema com GPU dedicada dimensionado para essa classe.',
           'Para tudo o mais nesta página — Home Assistant, Frigate, um assistente 7B–14B — o SER8 é a melhor opção de custo-benefício e a máquina mais silenciosa e barata para operar continuamente.',
         ],
       },
@@ -3245,7 +3245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Melhores mini PCs para Home Assistant + IA local](/pt/smart-home/best-mini-pc-home-assistant-local-ai) — o resumo ao qual esta análise pertence',
-          '[Guia de montagem de workstation de IA local](/pt/power-local-llm/best-workstation-build-local-ai-2026) — o caminho de servidor com GPU para modelos 32B+',
+          '[Guia de montagem de workstation de IA local](/pt/power-local-llm/best-workstation-build-local-ai) — o caminho de servidor com GPU para modelos 32B+',
           '[Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) — entre clusters: profundidade de VRAM e quantização',
           '[Rode sua casa inteligente em um LLM local](/pt/smart-home/local-llm-smart-home-complete-guide) — o que a caixa realmente roda',
           '[Conecte o Ollama ao Home Assistant](/pt/smart-home/home-assistant-ollama-integration) — integrar o modelo',
@@ -3259,7 +3259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**SIM, compre o SER8 32 GB/1 TB se:** você quer Home Assistant, Frigate e um assistente local 7B–8B em uma única máquina silenciosa e de baixo consumo — esta é a recomendação padrão para a maioria dos leitores desta página.',
           '**SIM, mas escolha 64 GB/1 TB se:** modelos 13B–14B são seu alvo real e você quer que fiquem responsivos, não apenas tecnicamente carregados.',
-          '**NÃO se:** modelos de 32B ou 70B são seu caso de uso principal — compre um sistema com GPU dedicada em vez disso; veja o [guia de montagem de workstation de IA local](/pt/power-local-llm/best-workstation-build-local-ai-2026).',
+          '**NÃO se:** modelos de 32B ou 70B são seu caso de uso principal — compre um sistema com GPU dedicada em vez disso; veja o [guia de montagem de workstation de IA local](/pt/power-local-llm/best-workstation-build-local-ai).',
           '**Minha escolha: SER8 32GB/1TB — confira o preço de hoje e compre essa configuração.**',
         ],
         affiliateLinks: [
@@ -3662,7 +3662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'العامل': 'الضجيج، الاستخدام على مدار الساعة', 'SER8 (معالج رسوميات مدمج)': 'هادئ، رخيص التشغيل', 'خادم GPU (24GB+ من ذاكرة الفيديو)': 'أعلى ضجيجًا، أعلى تكلفة' },
         ],
         items: [
-          'ابنِ محطة عمل بمعالج رسوميات بدلًا من ذلك إذا كانت 32B فما فوق متطلبًا حتميًا: راجع [دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/best-workstation-build-local-ai-2026) لنظام ببطاقة رسومات منفصلة مصمم لهذه الفئة.',
+          'ابنِ محطة عمل بمعالج رسوميات بدلًا من ذلك إذا كانت 32B فما فوق متطلبًا حتميًا: راجع [دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/best-workstation-build-local-ai) لنظام ببطاقة رسومات منفصلة مصمم لهذه الفئة.',
           'أما بالنسبة لكل شيء آخر في هذه الصفحة — Home Assistant وFrigate ومساعد من فئة 7B–14B — فيُعد SER8 الخيار الأفضل قيمة، والجهاز الأهدأ والأرخص لتشغيله باستمرار.',
         ],
       },
@@ -3716,7 +3716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[أفضل الحواسيب الصغيرة لـ Home Assistant + الذكاء الاصطناعي المحلي](/ar/smart-home/best-mini-pc-home-assistant-local-ai) — التجميعة التي تنتمي إليها هذه المراجعة',
-          '[دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/best-workstation-build-local-ai-2026) — مسار خادم GPU للنماذج من فئة 32B فما فوق',
+          '[دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/best-workstation-build-local-ai) — مسار خادم GPU للنماذج من فئة 32B فما فوق',
           '[دليل أجهزة LLM المحلي](/ar/local-llms/local-llm-hardware-guide) — عبر التجميعات: تفاصيل الذاكرة والتكميم',
           '[تشغيل منزلك الذكي على نموذج LLM محلي](/ar/smart-home/local-llm-smart-home-complete-guide) — ما الذي يُشغّله الجهاز فعليًا',
           '[توصيل Ollama بـ Home Assistant](/ar/smart-home/home-assistant-ollama-integration) — دمج النموذج',
@@ -3730,7 +3730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**نعم، اشترِ SER8 بسعة 32 GB/1 TB إذا كنت:** تريد تشغيل Home Assistant وFrigate ومساعد محلي من فئة 7B–8B في جهاز واحد هادئ ومنخفض استهلاك الطاقة — هذه هي التوصية الافتراضية لمعظم قراء هذه الصفحة.',
           '**نعم، لكن اختر 64 GB/1 TB إذا كانت:** نماذج 13B–14B هدفك الفعلي وتريدها سريعة الاستجابة، لا مجرد محمَّلة تقنيًا.',
-          '**لا إذا كانت:** نماذج 32B أو 70B استخدامك الأساسي — اشترِ بدلًا من ذلك نظامًا ببطاقة رسومات منفصلة؛ راجع [دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/best-workstation-build-local-ai-2026).',
+          '**لا إذا كانت:** نماذج 32B أو 70B استخدامك الأساسي — اشترِ بدلًا من ذلك نظامًا ببطاقة رسومات منفصلة؛ راجع [دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/best-workstation-build-local-ai).',
           '**اختياري: SER8 بسعة 32GB/1TB — تحقق من سعر اليوم واشترِ هذا التكوين.**',
         ],
         affiliateLinks: [
@@ -4136,7 +4136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '요소': '소음, 24/7 사용', 'SER8(iGPU)': '조용함, 저렴한 운영', 'GPU 서버(24GB+ VRAM)': '더 시끄럽고 비쌈' },
         ],
         items: [
-          '32B 이상이 확고한 요구 사항이라면 대신 GPU 워크스테이션을 구축하세요: 해당 등급을 위한 별도 GPU 시스템 사양은 [로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026)를 참조하세요.',
+          '32B 이상이 확고한 요구 사항이라면 대신 GPU 워크스테이션을 구축하세요: 해당 등급을 위한 별도 GPU 시스템 사양은 [로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai)를 참조하세요.',
           '이 페이지의 그 외 모든 것 — Home Assistant, Frigate, 7B~14B 어시스턴트 — 에 대해서는 SER8이 더 나은 가성비이며, 계속 운영하기에 더 조용하고 저렴한 기기입니다.',
         ],
       },
@@ -4190,7 +4190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[Home Assistant + 로컬 AI를 위한 최고의 미니 PC](/ko/smart-home/best-mini-pc-home-assistant-local-ai) — 이 리뷰가 속한 종합 정리',
-          '[로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026) — 32B 이상 모델을 위한 GPU 서버 경로',
+          '[로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai) — 32B 이상 모델을 위한 GPU 서버 경로',
           '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — 클러스터 간: VRAM과 양자화 심화',
           '[로컬 LLM으로 스마트홈 운영하기](/ko/smart-home/local-llm-smart-home-complete-guide) — 이 기기가 실제로 무엇을 실행하는지',
           '[Ollama를 Home Assistant에 연결하기](/ko/smart-home/home-assistant-ollama-integration) — 모델 연결하기',
@@ -4204,7 +4204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**다음의 경우 32 GB/1 TB SER8을 구매하세요:** 조용하고 저전력인 기기 한 대에서 Home Assistant, Frigate, 로컬 7B~8B 어시스턴트를 실행하고 싶은 경우 — 이 페이지의 대부분 독자에게 기본 추천입니다.',
           '**다음의 경우 64 GB/1 TB를 선택하되 구매하세요:** 13B~14B 모델이 실제 목표이고 단순히 기술적으로 불러오는 것이 아니라 반응이 빠르길 원하는 경우.',
-          '**다음의 경우 구매하지 마세요:** 32B 또는 70B 모델이 주된 용도인 경우 — 대신 별도 GPU 시스템을 구매하세요. [로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026)를 참조하세요.',
+          '**다음의 경우 구매하지 마세요:** 32B 또는 70B 모델이 주된 용도인 경우 — 대신 별도 GPU 시스템을 구매하세요. [로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai)를 참조하세요.',
           '**제 선택: SER8 32GB/1TB — 오늘의 가격을 확인하고 이 구성을 구매하세요.**',
         ],
         affiliateLinks: [

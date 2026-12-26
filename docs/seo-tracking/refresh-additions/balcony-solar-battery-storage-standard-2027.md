@@ -459,7 +459,7 @@
 - **曾有一款低价加装电池促销。** Lidl于2026年5月21日至27日在德国销售TRONIC 2.24 kWh（磷酸铁锂）加装电池，常规价399欧元，使用Lidl Plus应用为299欧元。它不带内置逆变器，因此是对现有阳台系统的扩展；促销很可能已结束，请查看当前价格。
 - **常见价格（ADAC，2026年12月2日）：** 约1至3 kWh的单独储能约为300至1,000欧元。不带逆变器的直流扩展装置（0.96至2.24 kWh）约300至750欧元，紧凑型一体机（1.024至2.7 kWh）约350至1,000欧元，交流扩展装置（1.6至2.4 kWh）约450至750欧元；交流储能通常还需要约70至100欧元的智能电表或读表器。在ADAC引用的HTW柏林对880 W系统的测算中，单人家庭不带储能约4年回本、带储能约5年，三人家庭分别约3年和4年。带排名的选购指南请参阅[最佳阳台光伏电池](/zh/balcony-solar/best-balcony-sol
 - **新产品附带的是厂商宣称，而非独立测试。** WattCycle在2026年6月22日一篇关于Intersolar Europe 2026的博客文章中介绍了一款阳台储能系统，容量最高10,240 Wh，有2.5 kW或5 kW双向功率版本（厂商宣称）。文章未给出欧盟价格或上市时间。文章称其为交流耦合；请勿认为它在德国属于插拔式设备（上限800 VA）。
-- **电池正在普及，但这并不意味着必须安装，也不意味着每个家庭都划算。** 个人决策仍取决于[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)中的测试：电池让您少购买的电网电力，价值是否超过新增成本？在净计量终止的地方，例如荷兰自2027年1月1日起，购电价与上网价之间的差距会扩大；参见[荷兰净计量政策2027年终止](/zh/balcony-solar/net-metering-rollback-balcony-solar-2027)。
+- **电池正在普及，但这并不意味着必须安装，也不意味着每个家庭都划算。** 个人决策仍取决于[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)中的测试：电池让您少购买的电网电力，价值是否超过新增成本？在净计量终止的地方，例如荷兰自2027年1月1日起，购电价与上网价之间的差距会扩大；参见[荷兰净计量政策2027年终止](/zh/balcony-solar/net-metering-rollback-balcony-solar)。
 - [DKE — DIN VDE V 0126-95常见问题](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 标准机构：该标准不涵盖带储能的插拔式设备；800 VA与960 W上限；DKE/K 373规划储能部分
 - [Verbraucherzentrale — 插拔式光伏的法律与标准](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 消费者信息（更新于2026年10月21日）：储能登记、MaStR、表格F.1.2及电网运营商规则
 - [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026年12月18日会议的官方摘要：法律通过与生效时间（德语）

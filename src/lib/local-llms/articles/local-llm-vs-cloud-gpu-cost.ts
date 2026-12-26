@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "What about EU customers with GDPR requirements?",
-            "a": "Compliance changes which providers you can use. The [EU GDPR cloud GPU comparison →](/local-llms/eu-cloud-gpu-gdpr-2026) covers Hetzner, Scaleway and OVHcloud. This is not legal advice; ask a lawyer or your data protection officer about your own case."
+            "a": "Compliance changes which providers you can use. The [EU GDPR cloud GPU comparison →](/local-llms/eu-cloud-gpu-gdpr) covers Hetzner, Scaleway and OVHcloud. This is not legal advice; ask a lawyer or your data protection officer about your own case."
           }
         ]
       },
@@ -262,8 +262,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Related Reading",
         "items": [
           "[Renting GPU Cloud vs Buying On-Prem for Enterprise AI (2026)](/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- the same rent-vs-buy question at enterprise procurement scale, with a full TCO break-even model.",
-          "[Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- plug in your own hours, electricity and hardware price.",
-          "[Cloud GPU Rental Comparison: Runpod vs Vast.ai vs Lambda Labs](/local-llms/cloud-gpu-rental-comparison-2026)",
+          "[Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026](/local-llms/local-llm-cost-calculator-build-vs-rent) -- plug in your own hours, electricity and hardware price.",
+          "[Cloud GPU Rental Comparison: Runpod vs Vast.ai vs Lambda Labs](/local-llms/cloud-gpu-rental-comparison)",
           "[Is Buying a GPU Worth It vs AI Subscriptions?](/local-llms/gpu-vs-ai-subscription-roi)",
           "[Best Budget GPUs for Local LLMs](/local-llms/best-budget-gpus-local-llm)",
           "[Local LLM vs ChatGPT Plus Cost Comparison](/local-llms/local-llms-vs-chatgpt-plus)",
@@ -648,7 +648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué pasa con los clientes de la UE con requisitos del RGPD?",
-            "a": "El cumplimiento cambia qué proveedores puedes usar. La [comparativa de GPU en la nube para el RGPD →](/es/local-llms/eu-cloud-gpu-gdpr-2026) cubre Hetzner, Scaleway y OVHcloud. Esto no es asesoramiento jurídico; consulta a un abogado o a tu delegado de protección de datos sobre tu caso."
+            "a": "El cumplimiento cambia qué proveedores puedes usar. La [comparativa de GPU en la nube para el RGPD →](/es/local-llms/eu-cloud-gpu-gdpr) cubre Hetzner, Scaleway y OVHcloud. Esto no es asesoramiento jurídico; consulta a un abogado o a tu delegado de protección de datos sobre tu caso."
           }
         ]
       },
@@ -669,8 +669,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Lecturas relacionadas",
         "items": [
           "[Alquilar GPU en la nube vs comprar on-prem para IA empresarial (2026)](/es/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- la misma pregunta de alquilar vs comprar a escala de compra empresarial, con un modelo completo de TCO y punto de equilibrio.",
-          "[IA Local vs IA en la Nube: Calculadora de Costos (Comprar vs Rentar) 2026](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- introduce tus propias horas, tu tarifa eléctrica y el precio del hardware.",
-          "[Comparativa de alquiler de GPU en la nube: Runpod vs Vast.ai vs Lambda Labs](/es/local-llms/cloud-gpu-rental-comparison-2026)",
+          "[IA Local vs IA en la Nube: Calculadora de Costos (Comprar vs Rentar) 2026](/es/local-llms/local-llm-cost-calculator-build-vs-rent) -- introduce tus propias horas, tu tarifa eléctrica y el precio del hardware.",
+          "[Comparativa de alquiler de GPU en la nube: Runpod vs Vast.ai vs Lambda Labs](/es/local-llms/cloud-gpu-rental-comparison)",
           "[¿Vale la pena comprar una GPU vs suscripciones de IA?](/es/local-llms/gpu-vs-ai-subscription-roi)",
           "[Mejores GPU económicas para LLM local](/es/local-llms/best-budget-gpus-local-llm)",
           "[Comparativa de costo: LLM local vs ChatGPT Plus](/es/local-llms/local-llms-vs-chatgpt-plus)",
@@ -1055,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ماذا عن عملاء الاتحاد الأوروبي الذين لديهم متطلبات GDPR؟",
-            "a": "يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي [مقارنة GPU السحابية لمتطلبات GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) كلًّا من Hetzner وScaleway وOVHcloud. هذا ليس استشارة قانونية؛ اسأل محاميًا أو مسؤول حماية البيانات لديك عن حالتك."
+            "a": "يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي [مقارنة GPU السحابية لمتطلبات GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr) كلًّا من Hetzner وScaleway وOVHcloud. هذا ليس استشارة قانونية؛ اسأل محاميًا أو مسؤول حماية البيانات لديك عن حالتك."
           }
         ]
       },
@@ -1076,8 +1076,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قراءات ذات صلة",
         "items": [
           "[استئجار GPU سحابي مقابل الشراء المحلي للذكاء الاصطناعي المؤسسي (2026)](/ar/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- نفس سؤال الاستئجار مقابل الشراء على نطاق الشراء المؤسسي، مع نموذج كامل للتكلفة الإجمالية ونقطة التعادل.",
-          "[الذكاء الاصطناعي المحلي مقابل السحابي: حاسبة التكلفة (شراء مقابل استئجار) 2026](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- أدخل ساعات استخدامك وتعرفة الكهرباء وسعر العتاد.",
-          "[مقارنة تأجير GPU السحابية: Runpod مقابل Vast.ai مقابل Lambda Labs](/ar/local-llms/cloud-gpu-rental-comparison-2026)",
+          "[الذكاء الاصطناعي المحلي مقابل السحابي: حاسبة التكلفة (شراء مقابل استئجار) 2026](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) -- أدخل ساعات استخدامك وتعرفة الكهرباء وسعر العتاد.",
+          "[مقارنة تأجير GPU السحابية: Runpod مقابل Vast.ai مقابل Lambda Labs](/ar/local-llms/cloud-gpu-rental-comparison)",
           "[هل يستحق شراء GPU مقابل اشتراكات الذكاء الاصطناعي؟](/ar/local-llms/gpu-vs-ai-subscription-roi)",
           "[أفضل بطاقات GPU الاقتصادية لـLLM المحلي](/ar/local-llms/best-budget-gpus-local-llm)",
           "[مقارنة التكلفة: LLM المحلي مقابل ChatGPT Plus](/ar/local-llms/local-llms-vs-chatgpt-plus)",
@@ -1462,7 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "E clientes da UE com requisitos do GDPR?",
-            "a": "A conformidade muda quais provedores você pode usar. A [comparação de GPUs na nuvem para o GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) cobre Hetzner, Scaleway e OVHcloud. Isto não é aconselhamento jurídico; consulte um advogado ou o seu encarregado de proteção de dados sobre o seu caso."
+            "a": "A conformidade muda quais provedores você pode usar. A [comparação de GPUs na nuvem para o GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr) cobre Hetzner, Scaleway e OVHcloud. Isto não é aconselhamento jurídico; consulte um advogado ou o seu encarregado de proteção de dados sobre o seu caso."
           }
         ]
       },
@@ -1483,8 +1483,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Leituras relacionadas",
         "items": [
           "[Alugar GPU na nuvem vs comprar on-prem para IA empresarial (2026)](/pt/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- a mesma pergunta de alugar vs comprar em escala de compra empresarial, com um modelo completo de TCO e ponto de equilíbrio.",
-          "[IA Local vs IA na Nuvem: Calculadora de Custo (Montar vs Alugar) 2026](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- informe suas próprias horas, tarifa de energia e preço do hardware.",
-          "[Comparativo de aluguel de GPU em nuvem: Runpod vs Vast.ai vs Lambda Labs](/pt/local-llms/cloud-gpu-rental-comparison-2026)",
+          "[IA Local vs IA na Nuvem: Calculadora de Custo (Montar vs Alugar) 2026](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) -- informe suas próprias horas, tarifa de energia e preço do hardware.",
+          "[Comparativo de aluguel de GPU em nuvem: Runpod vs Vast.ai vs Lambda Labs](/pt/local-llms/cloud-gpu-rental-comparison)",
           "[Vale a pena comprar uma GPU vs assinaturas de IA?](/pt/local-llms/gpu-vs-ai-subscription-roi)",
           "[Melhores GPUs econômicas para LLM local](/pt/local-llms/best-budget-gpus-local-llm)",
           "[Comparativo de custo: LLM local vs ChatGPT Plus](/pt/local-llms/local-llms-vs-chatgpt-plus)",
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Was gilt für EU-Kunden mit DSGVO-Anforderungen?",
-            "a": "Compliance bestimmt, welche Anbieter Sie nutzen können. Der [Vergleich von Cloud-GPUs für die DSGVO →](/de/local-llms/eu-cloud-gpu-gdpr-2026) behandelt Hetzner, Scaleway und OVHcloud. Das ist keine Rechtsberatung; wenden Sie sich für Ihren Fall an einen Anwalt oder Ihren Datenschutzbeauftragten."
+            "a": "Compliance bestimmt, welche Anbieter Sie nutzen können. Der [Vergleich von Cloud-GPUs für die DSGVO →](/de/local-llms/eu-cloud-gpu-gdpr) behandelt Hetzner, Scaleway und OVHcloud. Das ist keine Rechtsberatung; wenden Sie sich für Ihren Fall an einen Anwalt oder Ihren Datenschutzbeauftragten."
           }
         ]
       },
@@ -1890,8 +1890,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Weiterführende Artikel",
         "items": [
           "[GPU-Cloud mieten vs. On-Prem-Hardware kaufen für Enterprise-KI (2026)](/de/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- dieselbe Miete-vs-Kauf-Frage im Enterprise-Beschaffungsmaßstab, mit vollständigem TCO- und Break-Even-Modell.",
-          "[Lokale KI vs. Cloud-KI: Kostenrechner (Kaufen vs. Mieten) 2026](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- setzen Sie Ihre eigenen Stunden, Stromkosten und Hardwarepreise ein.",
-          "[Runpod vs Vast.ai vs Lambda Labs für LLM-Inferenz 2026](/de/local-llms/cloud-gpu-rental-comparison-2026)",
+          "[Lokale KI vs. Cloud-KI: Kostenrechner (Kaufen vs. Mieten) 2026](/de/local-llms/local-llm-cost-calculator-build-vs-rent) -- setzen Sie Ihre eigenen Stunden, Stromkosten und Hardwarepreise ein.",
+          "[Runpod vs Vast.ai vs Lambda Labs für LLM-Inferenz 2026](/de/local-llms/cloud-gpu-rental-comparison)",
           "[GPU vs. ChatGPT Plus 2026: Wann sich der GPU-Kauf gegenüber dem Abo lohnt](/de/local-llms/gpu-vs-ai-subscription-roi)",
           "[Beste Budget-GPU für lokale LLMs 2026: RTX 3060 12GB & Alternativen](/de/local-llms/best-budget-gpus-local-llm)",
           "[Lokale LLMs vs ChatGPT Plus 2026: Vollständiger Kostenvergleich über 7 Preisstufen](/de/local-llms/local-llms-vs-chatgpt-plus)",
@@ -2277,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "GDPRの要件があるEUの利用者はどうなりますか？",
-            "a": "コンプライアンスにより、使えるプロバイダーが変わります。[EU GDPR対応のクラウドGPU比較 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)でHetzner、Scaleway、OVHcloudを扱っています。法的助言ではありません。ご自身のケースは弁護士またはデータ保護責任者に確認してください。"
+            "a": "コンプライアンスにより、使えるプロバイダーが変わります。[EU GDPR対応のクラウドGPU比較 →](/ja/local-llms/eu-cloud-gpu-gdpr)でHetzner、Scaleway、OVHcloudを扱っています。法的助言ではありません。ご自身のケースは弁護士またはデータ保護責任者に確認してください。"
           }
         ]
       },
@@ -2298,8 +2298,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "関連記事",
         "items": [
           "[GPUクラウドレンタル vs オンプレ購入：エンタープライズAI TCO比較 2026](/ja/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- 企業調達規模での同じレンタル対購入の問いを、完全なTCOと損益分岐点モデルとともに。",
-          "[ローカルAI vs クラウドAI：コスト計算機（購入 vs レンタル）2026年版](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- 自分の利用時間・電気料金・ハードウェア価格を入力して計算できます。",
-          "[Runpod vs Vast.ai vs Lambda Labs：LLM推論向けGPUレンタル比較2026](/ja/local-llms/cloud-gpu-rental-comparison-2026)",
+          "[ローカルAI vs クラウドAI：コスト計算機（購入 vs レンタル）2026年版](/ja/local-llms/local-llm-cost-calculator-build-vs-rent) -- 自分の利用時間・電気料金・ハードウェア価格を入力して計算できます。",
+          "[Runpod vs Vast.ai vs Lambda Labs：LLM推論向けGPUレンタル比較2026](/ja/local-llms/cloud-gpu-rental-comparison)",
           "[GPU vs ChatGPT Plus 2026: GPU購入でサブスク代は回収できるか](/ja/local-llms/gpu-vs-ai-subscription-roi)",
           "[ローカルLLM向けの最高のバジェットGPU](/ja/local-llms/best-budget-gpus-local-llm)",
           "[ローカルLLM vs ChatGPT Plus 2026：7つの価格レベルの完全比較](/ja/local-llms/local-llms-vs-chatgpt-plus)",
@@ -2685,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Et pour les clients de l'UE soumis au RGPD ?",
-            "a": "La conformité change les fournisseurs que vous pouvez utiliser. La [comparaison des GPU cloud pour le RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) couvre Hetzner, Scaleway et OVHcloud. Ceci n'est pas un conseil juridique ; interrogez un avocat ou votre délégué à la protection des données pour votre cas."
+            "a": "La conformité change les fournisseurs que vous pouvez utiliser. La [comparaison des GPU cloud pour le RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr) couvre Hetzner, Scaleway et OVHcloud. Ceci n'est pas un conseil juridique ; interrogez un avocat ou votre délégué à la protection des données pour votre cas."
           }
         ]
       },
@@ -2706,8 +2706,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Lectures complémentaires",
         "items": [
           "[Louer du GPU cloud ou acheter du matériel on-prem pour l'IA d'entreprise (2026)](/fr/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- la même question louer-vs-acheter à l'échelle de l'achat d'entreprise, avec un modèle complet de TCO et de seuil de rentabilité.",
-          "[IA locale vs IA cloud : calculateur de coût (construire vs louer) 2026](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- renseignez vos propres heures, votre tarif d'électricité et le prix du matériel.",
-          "[Runpod vs Vast.ai vs Lambda Labs pour l'inférence LLM 2026](/fr/local-llms/cloud-gpu-rental-comparison-2026)",
+          "[IA locale vs IA cloud : calculateur de coût (construire vs louer) 2026](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) -- renseignez vos propres heures, votre tarif d'électricité et le prix du matériel.",
+          "[Runpod vs Vast.ai vs Lambda Labs pour l'inférence LLM 2026](/fr/local-llms/cloud-gpu-rental-comparison)",
           "[GPU vs ChatGPT Plus 2026 : quand l'achat d'un GPU rentabilise l'abonnement](/fr/local-llms/gpu-vs-ai-subscription-roi)",
           "[Meilleur GPU économique pour LLM locaux 2026 : RTX 3060 12GB et alternatives](/fr/local-llms/best-budget-gpus-local-llm)",
           "[LLMs locaux vs ChatGPT Plus 2026 : Comparaison tarifaire complète sur 7 niveaux](/fr/local-llms/local-llms-vs-chatgpt-plus)",
@@ -3092,7 +3092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "有GDPR要求的欧盟客户怎么办？",
-            "a": "合规要求会改变你能使用的服务商。[欧盟GDPR云GPU对比 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026)涵盖Hetzner、Scaleway和OVHcloud。这不构成法律建议；你的具体情况请咨询律师或数据保护官。"
+            "a": "合规要求会改变你能使用的服务商。[欧盟GDPR云GPU对比 →](/zh/local-llms/eu-cloud-gpu-gdpr)涵盖Hetzner、Scaleway和OVHcloud。这不构成法律建议；你的具体情况请咨询律师或数据保护官。"
           }
         ]
       },
@@ -3113,8 +3113,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "相关阅读",
         "items": [
           "[租用GPU云 vs 购买本地硬件：企业AI TCO对比 2026](/zh/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) — 在企业采购规模下的同一个租用vs购买问题，附完整的TCO与盈亏平衡模型。",
-          "[本地AI vs 云端AI：成本计算器（自建 vs 租用）2026](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 代入你自己的使用时长、电费和硬件价格。",
-          "[Runpod vs Vast.ai vs Lambda Labs：LLM推理云GPU租赁对比2026](/zh/local-llms/cloud-gpu-rental-comparison-2026)",
+          "[本地AI vs 云端AI：成本计算器（自建 vs 租用）2026](/zh/local-llms/local-llm-cost-calculator-build-vs-rent) — 代入你自己的使用时长、电费和硬件价格。",
+          "[Runpod vs Vast.ai vs Lambda Labs：LLM推理云GPU租赁对比2026](/zh/local-llms/cloud-gpu-rental-comparison)",
           "[GPU vs ChatGPT Plus 2026:买GPU何时能收回订阅成本](/zh/local-llms/gpu-vs-ai-subscription-roi)",
           "[本地LLM的最佳预算GPU](/zh/local-llms/best-budget-gpus-local-llm)",
           "[本地LLM vs ChatGPT Plus 2026：7个价格级别完整对比](/zh/local-llms/local-llms-vs-chatgpt-plus)",
@@ -3500,7 +3500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "GDPR 요건이 있는 EU 고객은 어떻게 합니까?",
-            "a": "컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. [EU GDPR 클라우드 GPU 비교 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)에서 Hetzner, Scaleway, OVHcloud를 다룹니다. 법률 자문이 아니므로, 본인 사례는 변호사나 개인정보 보호책임자에게 문의하세요."
+            "a": "컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. [EU GDPR 클라우드 GPU 비교 →](/ko/local-llms/eu-cloud-gpu-gdpr)에서 Hetzner, Scaleway, OVHcloud를 다룹니다. 법률 자문이 아니므로, 본인 사례는 변호사나 개인정보 보호책임자에게 문의하세요."
           }
         ]
       },
@@ -3521,8 +3521,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "관련 읽기",
         "items": [
           "[GPU 클라우드 임대 vs 온프레미스 구매: 기업 AI TCO 비교 (2026)](/ko/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai) -- 기업 조달 규모에서의 같은 임대 대 구매 질문을, 완전한 TCO 손익분기 모델과 함께.",
-          "[로컬 AI vs 클라우드 AI: 비용 계산기(구매 vs 렌탈) 2026](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- 본인의 사용 시간, 전기 요금, 하드웨어 가격을 넣어 계산합니다.",
-          "[클라우드 GPU 렌탈 비교: Runpod vs Vast.ai vs Lambda Labs](/ko/local-llms/cloud-gpu-rental-comparison-2026)",
+          "[로컬 AI vs 클라우드 AI: 비용 계산기(구매 vs 렌탈) 2026](/ko/local-llms/local-llm-cost-calculator-build-vs-rent) -- 본인의 사용 시간, 전기 요금, 하드웨어 가격을 넣어 계산합니다.",
+          "[클라우드 GPU 렌탈 비교: Runpod vs Vast.ai vs Lambda Labs](/ko/local-llms/cloud-gpu-rental-comparison)",
           "[GPU 구매 vs AI 구독: 어느 쪽이 더 이득입니까?](/ko/local-llms/gpu-vs-ai-subscription-roi)",
           "[로컬 LLM을 위한 최고의 보급형 GPU](/ko/local-llms/best-budget-gpus-local-llm)",
           "[로컬 LLM vs ChatGPT Plus 비용 비교](/ko/local-llms/local-llms-vs-chatgpt-plus)",

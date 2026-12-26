@@ -873,7 +873,7 @@ snippetBlocks: [
           },
           {
             q: 'Do any of these apps work on iPhone too?',
-            a: 'Some do. PocketPal AI, MLC Chat and Maid also ship iOS builds, but Layla is Android-only, and Termux-style local API servers (Ollama via Termux) are not possible on iOS because of Apple\'s app sandboxing. If you are on iPhone, see the [Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone-2026) guide, which covers PocketPal AI, Private LLM, Locally AI, MLC Chat, and the delisted LLM Farm.',
+            a: 'Some do. PocketPal AI, MLC Chat and Maid also ship iOS builds, but Layla is Android-only, and Termux-style local API servers (Ollama via Termux) are not possible on iOS because of Apple\'s app sandboxing. If you are on iPhone, see the [Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-apps-iphone) guide, which covers PocketPal AI, Private LLM, Locally AI, MLC Chat, and the delisted LLM Farm.',
           },
           {
             q: 'Is MLC Chat the official app, and how do I avoid fake clones on the Play Store?',
@@ -886,12 +886,12 @@ snippetBlocks: [
         title: 'Related Reading',
         items: [
           '[Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover](/power-local-llm/local-ai-on-android-guide) — the platform guide behind this list: capability map, RAM and chip limits, and what does not work offline.',
-          '[Best Local LLM Apps for iPhone 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — the iOS equivalent: PocketPal AI, Private LLM, Locally AI, MLC Chat, and the iPhone inference landscape.',
+          '[Best Local LLM Apps for iPhone 2026](/power-local-llm/best-local-llm-apps-iphone) — the iOS equivalent: PocketPal AI, Private LLM, Locally AI, MLC Chat, and the iPhone inference landscape.',
           '[How to Run AI on a Tablet: iPad and Android (2026)](/power-local-llm/run-ai-on-tablet-ipad-android) — on-device vs remote connection for the larger screen, with tablet-specific recommendations.',
           '[Mobile LLM Models: Phi-4 Mini, Gemma, SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — model selection guide for mobile inference: which models fit on 4–16 GB phones.',
           '[Local LLM Software Directory 2026](/directory) — the full app directory including desktop apps, server backends, and frontends for all platforms.',
           '[Easiest Local AI App for Windows, Mac, and Linux](/power-local-llm/easiest-local-ai-app-windows-mac-linux) — the desktop counterpart: same philosophy of comparing apps by ease-of-use.',
-          '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) — model authority article: which open-weight models to use across all hardware configurations.',
+          '[Best Local LLMs 2026](/local-llms/best-local-llms) — model authority article: which open-weight models to use across all hardware configurations.',
           '[Best Open-Source Alternatives to ChatGPT Plus](/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat, and Jan: feature comparison with ChatGPT Plus.',
           '[Best Qwen Model for Coding](/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder on Android via Termux + Ollama: feasibility and setup.',
           '[Best Local LLM Apps for Android: Quick Picks](/prompt-bites/best-local-llm-apps-android) — just want to know which app to install? Quick comparison of MLC Chat, Pocketpal, and Termux + Ollama without the benchmarks.',
@@ -904,7 +904,7 @@ snippetBlocks: [
       headline: 'Best Local LLM Apps for Android 2026: 6 Apps Tested on Real Phones',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
-      url: 'https://www.promptquorum.com/power-local-llm/best-local-llm-apps-android-2026',
+      url: 'https://www.promptquorum.com/power-local-llm/best-local-llm-apps-android',
       inLanguage: 'en',
       image: buildOgImageObject(OG_SLUG, 'en'),
       author: {
@@ -1796,7 +1796,7 @@ snippetBlocks: [
           },
           {
             q: 'Funktioniert eine dieser Apps auch auf dem iPhone?',
-            a: 'Teilweise. PocketPal AI, MLC Chat und Maid gibt es auch für iOS, Layla dagegen nur für Android, und ein lokaler API-Server über Termux (Ollama via Termux) ist unter iOS wegen des App-Sandboxings von Apple nicht möglich. Falls Sie ein iPhone nutzen, siehe den Leitfaden [Beste lokale LLM-Apps für iPhone](/de/power-local-llm/best-local-llm-apps-iphone-2026) mit PocketPal AI, Private LLM, Locally AI, MLC Chat und dem aus dem App Store entfernten LLM Farm.',
+            a: 'Teilweise. PocketPal AI, MLC Chat und Maid gibt es auch für iOS, Layla dagegen nur für Android, und ein lokaler API-Server über Termux (Ollama via Termux) ist unter iOS wegen des App-Sandboxings von Apple nicht möglich. Falls Sie ein iPhone nutzen, siehe den Leitfaden [Beste lokale LLM-Apps für iPhone](/de/power-local-llm/best-local-llm-apps-iphone) mit PocketPal AI, Private LLM, Locally AI, MLC Chat und dem aus dem App Store entfernten LLM Farm.',
           },
           {
             q: 'Ist MLC Chat die offizielle App, und wie erkenne ich gefälschte Klone im Play Store?',
@@ -1824,12 +1824,12 @@ snippetBlocks: [
         title: 'Weiterführende Literatur',
         items: [
           '[Lokale KI auf Android 2026: Was möglich ist, was nicht, und die Apps, die wir behandeln](/de/power-local-llm/local-ai-on-android-guide) — der Plattform-Leitfaden hinter dieser Liste: Fähigkeitenübersicht, RAM- und Chip-Grenzen und was offline nicht funktioniert.',
-          '[Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — das iOS-Äquivalent: PocketPal AI, Private LLM, Locally AI, MLC Chat und die iPhone-Inferenz-Landschaft.',
+          '[Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) — das iOS-Äquivalent: PocketPal AI, Private LLM, Locally AI, MLC Chat und die iPhone-Inferenz-Landschaft.',
           '[Wie man KI auf einem Tablet betreibt: iPad und Android (2026)](/de/power-local-llm/run-ai-on-tablet-ipad-android) — On-Device vs. Remote-Verbindung für den größeren Bildschirm mit Tablet-spezifischen Empfehlungen.',
           '[Mobile LLM-Modelle: Phi-4 Mini, Gemma, SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — Modellauswahl-Leitfaden für Mobile Inferenz: welche Modelle auf 4–16 GB Telefone passen.',
           '[Lokales LLM Software-Verzeichnis 2026](/de/directory) — das vollständige App-Verzeichnis einschließlich Desktop-Apps, Server-Backends und Frontends für alle Plattformen.',
           '[Einfachste lokale KI-App für Windows, Mac und Linux](/de/power-local-llm/easiest-local-ai-app-windows-mac-linux) — das Desktop-Äquivalent: gleiche Philosophie zum Vergleichen von Apps nach Benutzerfreundlichkeit.',
-          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) — Modell-Autorität-Artikel: welche Open-Weight-Modelle überall Hardware-Konfigurationen hinweg zu verwenden sind.',
+          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) — Modell-Autorität-Artikel: welche Open-Weight-Modelle überall Hardware-Konfigurationen hinweg zu verwenden sind.',
           '[Open-Source-Alternativen zu ChatGPT Plus](/de/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat und Jan: Funktionsvergleich mit ChatGPT Plus.',
           '[Bestes Qwen-Modell für das Coding](/de/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder auf Android via Termux + Ollama: Machbarkeit und Einrichtung.',
           '[Android LLM-Apps: Schnelle Empfehlungen](/de/prompt-bites/best-local-llm-apps-android) — nur wissen, welche App installieren? Schneller Vergleich ohne Benchmarks: MLC Chat, Pocketpal, Termux + Ollama.',
@@ -1842,7 +1842,7 @@ snippetBlocks: [
       headline: 'Beste lokale LLM-Apps für Android 2026: 6 Apps im Vergleich auf echten Telefonen',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
-      url: 'https://www.promptquorum.com/de/power-local-llm/best-local-llm-apps-android-2026',
+      url: 'https://www.promptquorum.com/de/power-local-llm/best-local-llm-apps-android',
       inLanguage: 'de',
       image: buildOgImageObject(OG_SLUG, 'de'),
       author: {
@@ -2730,7 +2730,7 @@ snippetBlocks: [
           },
           {
             q: 'Ces applications fonctionnent-elles aussi sur iPhone ?',
-            a: 'En partie. PocketPal AI, MLC Chat et Maid existent aussi sur iOS, mais Layla est réservé à Android, et un serveur d\'API local via Termux (Ollama via Termux) n\'est pas possible sous iOS à cause du sandboxing des applications d\'Apple. Si vous êtes sur iPhone, consultez le guide [Meilleures applications LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026), qui couvre PocketPal AI, Private LLM, Locally AI, MLC Chat et LLM Farm, retiré de l\'App Store.',
+            a: 'En partie. PocketPal AI, MLC Chat et Maid existent aussi sur iOS, mais Layla est réservé à Android, et un serveur d\'API local via Termux (Ollama via Termux) n\'est pas possible sous iOS à cause du sandboxing des applications d\'Apple. Si vous êtes sur iPhone, consultez le guide [Meilleures applications LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone), qui couvre PocketPal AI, Private LLM, Locally AI, MLC Chat et LLM Farm, retiré de l\'App Store.',
           },
           {
             q: 'MLC Chat est-elle l\'application officielle, et comment éviter les faux clones sur le Play Store ?',
@@ -2743,12 +2743,12 @@ snippetBlocks: [
         title: 'Lectures connexes',
         items: [
           '[IA locale sur Android en 2026 : ce qui est possible, ce qui ne l\'est pas et les applications que nous couvrons](/fr/power-local-llm/local-ai-on-android-guide) — le guide de la plateforme derrière cette liste : carte des capacités, limites de RAM et de puce, et ce qui ne fonctionne pas hors ligne.',
-          '[Meilleures applications IA locales pour iPhone 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — l\'équivalent iOS : PocketPal AI, Private LLM, Locally AI, MLC Chat et le paysage d\'inférence iPhone.',
+          '[Meilleures applications IA locales pour iPhone 2026](/fr/power-local-llm/best-local-llm-apps-iphone) — l\'équivalent iOS : PocketPal AI, Private LLM, Locally AI, MLC Chat et le paysage d\'inférence iPhone.',
           '[Comment exécuter l\'IA sur une tablette : iPad et Android (2026)](/fr/power-local-llm/run-ai-on-tablet-ipad-android) — Connection locale vs. distante pour le plus grand écran avec recommandations spécifiques aux tablettes.',
           '[Modèles IA mobiles : Phi-4 Mini, Gemma, SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — Guide de sélection de modèles pour l\'inférence mobile : quels modèles s\'adaptent aux téléphones 4–16 GB.',
           '[Répertoire logiciel IA local 2026](/fr/directory) — le répertoire d\'applications complet incluant les applications de bureau, les backends serveur et les frontends pour toutes les plateformes.',
           '[Application IA locale la plus simple pour Windows, Mac et Linux](/fr/power-local-llm/easiest-local-ai-app-windows-mac-linux) — l\'équivalent de bureau : philosophie identique pour comparer les applications par facilité d\'utilisation.',
-          '[Meilleurs IA locaux 2026](/fr/local-llms/best-local-llms-2026) — Article d\'autorité en matière de modèles : quels modèles open-weight utiliser dans les configurations matérielles.',
+          '[Meilleurs IA locaux 2026](/fr/local-llms/best-local-llms) — Article d\'autorité en matière de modèles : quels modèles open-weight utiliser dans les configurations matérielles.',
           '[Meilleures alternatives open-source à ChatGPT Plus](/fr/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat et Jan : comparaison des fonctionnalités avec ChatGPT Plus.',
           '[Meilleur modèle Qwen pour le coding](/fr/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder sur Android via Termux + Ollama : faisabilité et configuration.',
           '[Sélection rapide d\'apps LLM Android](/fr/prompt-bites/best-local-llm-apps-android) — juste besoin de savoir quelle app installer ? Comparaison rapide sans benchmarks.',
@@ -2761,7 +2761,7 @@ snippetBlocks: [
       headline: 'Meilleures applications IA locales pour Android 2026 : 6 applications comparées sur des téléphones réels',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
-      url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-llm-apps-android-2026',
+      url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-llm-apps-android',
       inLanguage: 'fr',
       image: buildOgImageObject(OG_SLUG, 'fr'),
       author: {
@@ -3649,7 +3649,7 @@ snippetBlocks: [
           },
           {
             q: 'これらのアプリは iPhone でも使えますか?',
-            a: '一部は対応しています。PocketPal AI、MLC Chat、Maid は iOS 版もありますが、Layla は Android 専用で、Termux 経由のローカル API サーバー（Ollama via Termux）は Apple のアプリサンドボックスにより iOS 上では実現できません。iPhone をお使いの場合は、PocketPal AI、Private LLM、Locally AI、MLC Chat、そして App Store から削除された LLM Farm をまとめた[iPhone向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)を参照してください。',
+            a: '一部は対応しています。PocketPal AI、MLC Chat、Maid は iOS 版もありますが、Layla は Android 専用で、Termux 経由のローカル API サーバー（Ollama via Termux）は Apple のアプリサンドボックスにより iOS 上では実現できません。iPhone をお使いの場合は、PocketPal AI、Private LLM、Locally AI、MLC Chat、そして App Store から削除された LLM Farm をまとめた[iPhone向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)を参照してください。',
           },
           {
             q: 'MLC Chat は公式アプリですか? Play Store の偽クローンはどう見分けますか?',
@@ -3678,12 +3678,12 @@ snippetBlocks: [
         title: '関連する読み物',
         items: [
           '[2026年のAndroidローカルAI：できること、できないこと、対応アプリ](/ja/power-local-llm/local-ai-on-android-guide)—このリストの背景にあるプラットフォームガイド：できることの一覧、RAMとチップの制限、オフラインで動かないこと。',
-          '[2026年 iPhone 向けベスト・ローカル AI アプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)—iOS 相当物：PocketPal AI、Private LLM、Locally AI、MLC Chat、iPhone 推論ランドスケープ。',
+          '[2026年 iPhone 向けベスト・ローカル AI アプリ](/ja/power-local-llm/best-local-llm-apps-iphone)—iOS 相当物：PocketPal AI、Private LLM、Locally AI、MLC Chat、iPhone 推論ランドスケープ。',
           '[タブレットで AI を実行する方法：iPad と Android（2026）](/ja/power-local-llm/run-ai-on-tablet-ipad-android)—より大きい画面向けにローカル vs. リモート接続、タブレット固有推奨。',
           '[モバイル LLM モデル：Phi-4 Mini、Gemma、SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm)—モバイル推論向けモデル選択ガイド：4–16 GB フォンにどのモデルが適合。',
           '[ローカル AI ソフトウェアディレクトリ 2026](/ja/directory)—完全なアプリディレクトリ、デスクトップアプリ、サーバーバックエンド、すべてのプラットフォーム向けフロントエンド含む。',
           '[Windows、Mac、Linux 向けシンプレスト・ローカル AI アプリ](/ja/power-local-llm/easiest-local-ai-app-windows-mac-linux)—デスクトップ相当物：使いやすさによるアプリ比較向け同じ哲学。',
-          '[2026年ベスト・ローカル LLM](/ja/local-llms/best-local-llms-2026)—モデル認証記事：ハードウェア構成全体で使用する open-weight モデル。',
+          '[2026年ベスト・ローカル LLM](/ja/local-llms/best-local-llms)—モデル認証記事：ハードウェア構成全体で使用する open-weight モデル。',
           '[ChatGPT Plusのオープンソース代替](/ja/prompt-bites/best-open-source-alternatives-to-chatgpt-plus)—Open WebUI、LibreChat、Jan：ChatGPT Plusとの機能比較。',
           '[コーディング向けベストQwenモデル](/ja/prompt-bites/best-qwen-model-for-coding)—Termux + OllamaでAndroid上のQwen3-Coder：実現可能性とセットアップ。',
           '[Android LLM アプリのクイックおすすめ](/ja/prompt-bites/best-local-llm-apps-android)—どのアプリをインストールすべきか素早く知りたい方向けの簡潔な比較（ベンチマークなし）。',
@@ -3696,7 +3696,7 @@ snippetBlocks: [
       headline: '2026年 Android 向けベスト・ローカル LLM アプリ：6つのアプリを実スマートフォンで比較',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
-      url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-llm-apps-android-2026',
+      url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-llm-apps-android',
       inLanguage: 'ja',
       image: buildOgImageObject(OG_SLUG, 'ja'),
       author: {
@@ -4581,7 +4581,7 @@ snippetBlocks: [
           },
           {
             q: '这些应用中有能在 iPhone 上使用的吗？',
-            a: '部分可以。PocketPal AI、MLC Chat 和 Maid 也有 iOS 版本，但 Layla 仅支持安卓；通过 Termux 运行的本地 API 服务器（Ollama via Termux）由于苹果的应用沙盒机制，在 iOS 上无法实现。如果您使用 iPhone，请参阅[2026年苹果最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)，其中介绍了 PocketPal AI、Private LLM、Locally AI、MLC Chat 以及已从 App Store 下架的 LLM Farm。',
+            a: '部分可以。PocketPal AI、MLC Chat 和 Maid 也有 iOS 版本，但 Layla 仅支持安卓；通过 Termux 运行的本地 API 服务器（Ollama via Termux）由于苹果的应用沙盒机制，在 iOS 上无法实现。如果您使用 iPhone，请参阅[2026年苹果最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone)，其中介绍了 PocketPal AI、Private LLM、Locally AI、MLC Chat 以及已从 App Store 下架的 LLM Farm。',
           },
           {
             q: 'MLC Chat 是官方应用吗？如何在 Play Store 上辨别山寨克隆应用？',
@@ -4594,12 +4594,12 @@ snippetBlocks: [
         title: '相关阅读',
         items: [
           '[2026年安卓本地AI：能做什么、不能做什么，以及我们收录的应用](/zh/power-local-llm/local-ai-on-android-guide)——本榜单背后的平台指南：能力图谱、RAM 与芯片限制，以及哪些功能无法离线使用。',
-          '[2026年苹果最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)——iOS 对应篇：PocketPal AI、Private LLM、Locally AI、MLC Chat，以及 iPhone 上的推理格局。',
+          '[2026年苹果最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone)——iOS 对应篇：PocketPal AI、Private LLM、Locally AI、MLC Chat，以及 iPhone 上的推理格局。',
           '[如何在平板上运行AI：iPad 与安卓（2026）](/zh/power-local-llm/run-ai-on-tablet-ipad-android)——大屏幕下设备端运行与远程连接的对比，附平板专属建议。',
           '[移动端LLM模型：Phi-4 Mini、Gemma、SmolLM](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)——移动推理的模型选择指南：哪些模型适合4–16 GB 的手机。',
           '[本地LLM软件目录2026](/zh/directory)——完整的应用目录，涵盖适用于所有平台的桌面应用、服务器后端和前端。',
           '[Windows、Mac 和 Linux 上最易用的本地AI应用](/zh/power-local-llm/easiest-local-ai-app-windows-mac-linux)——桌面端对应篇：同样按易用性来对比应用。',
-          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026)——模型权威文章：各种硬件配置下该使用哪些开放权重模型。',
+          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms)——模型权威文章：各种硬件配置下该使用哪些开放权重模型。',
           '[ChatGPT Plus 的最佳开源替代方案](/zh/prompt-bites/best-open-source-alternatives-to-chatgpt-plus)——Open WebUI、LibreChat 和 Jan：与 ChatGPT Plus 的功能对比。',
           '[编程最佳 Qwen 模型](/zh/prompt-bites/best-qwen-model-for-coding)——通过 Termux + Ollama 在安卓上运行 Qwen3-Coder：可行性与配置。',
           '[安卓最佳本地LLM应用：快速推荐](/zh/prompt-bites/best-local-llm-apps-android)——只想知道该装哪款应用？不含基准测试，快速对比 MLC Chat、Pocketpal 和 Termux + Ollama。',
@@ -4612,7 +4612,7 @@ snippetBlocks: [
       headline: '2026年安卓最佳本地LLM应用：6款应用真机测试',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
-      url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-llm-apps-android-2026',
+      url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-llm-apps-android',
       inLanguage: 'zh',
       image: buildOgImageObject(OG_SLUG, 'zh'),
       author: {
@@ -5496,7 +5496,7 @@ snippetBlocks: [
           },
           {
             q: '¿Alguna de estas apps funciona también en iPhone?',
-            a: 'En parte. PocketPal AI, MLC Chat y Maid también tienen versión para iOS, pero Layla es solo para Android, y un servidor de API local vía Termux (Ollama vía Termux) no es posible en iOS debido al sandboxing de aplicaciones de Apple. Si tienes iPhone, consulta la guía [Mejores apps de LLM local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone-2026), que cubre PocketPal AI, Private LLM, Locally AI, MLC Chat y LLM Farm, retirada de la App Store.',
+            a: 'En parte. PocketPal AI, MLC Chat y Maid también tienen versión para iOS, pero Layla es solo para Android, y un servidor de API local vía Termux (Ollama vía Termux) no es posible en iOS debido al sandboxing de aplicaciones de Apple. Si tienes iPhone, consulta la guía [Mejores apps de LLM local para iPhone](/es/power-local-llm/best-local-llm-apps-iphone), que cubre PocketPal AI, Private LLM, Locally AI, MLC Chat y LLM Farm, retirada de la App Store.',
           },
           {
             q: '¿Es MLC Chat la app oficial, y cómo evito clones falsos en la Play Store?',
@@ -5509,12 +5509,12 @@ snippetBlocks: [
         title: 'Lecturas relacionadas',
         items: [
           '[IA local en Android en 2026: qué es posible, qué no y las apps que cubrimos](/es/power-local-llm/local-ai-on-android-guide) — la guía de la plataforma detrás de esta lista: mapa de capacidades, límites de RAM y de chip, y lo que no funciona sin conexión.',
-          '[Mejores apps de LLM local para iPhone 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el equivalente en iOS: PocketPal AI, Private LLM, Locally AI, MLC Chat y el panorama de inferencia en iPhone.',
+          '[Mejores apps de LLM local para iPhone 2026](/es/power-local-llm/best-local-llm-apps-iphone) — el equivalente en iOS: PocketPal AI, Private LLM, Locally AI, MLC Chat y el panorama de inferencia en iPhone.',
           '[Cómo ejecutar IA en una tableta: iPad y Android (2026)](/es/power-local-llm/run-ai-on-tablet-ipad-android) — en el dispositivo vs conexión remota para la pantalla más grande, con recomendaciones específicas para tabletas.',
           '[Modelos LLM móviles: Phi-4 Mini, Gemma, SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — guía de selección de modelos para inferencia móvil: qué modelos caben en teléfonos de 4–16 GB.',
           '[Directorio de software LLM local 2026](/es/directory) — el directorio completo de apps incluyendo apps de escritorio, backends de servidor y frontends para todas las plataformas.',
           '[La app de IA local más fácil para Windows, Mac y Linux](/es/power-local-llm/easiest-local-ai-app-windows-mac-linux) — el equivalente de escritorio: misma filosofía de comparar apps por facilidad de uso.',
-          '[Mejores LLMs locales 2026](/es/local-llms/best-local-llms-2026) — artículo de autoridad sobre modelos: qué modelos de peso abierto usar en todas las configuraciones de hardware.',
+          '[Mejores LLMs locales 2026](/es/local-llms/best-local-llms) — artículo de autoridad sobre modelos: qué modelos de peso abierto usar en todas las configuraciones de hardware.',
           '[Mejores alternativas de código abierto a ChatGPT Plus](/es/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat y Jan: comparación de funciones con ChatGPT Plus.',
           '[Mejor modelo Qwen para programación](/es/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder en Android via Termux + Ollama: viabilidad y configuración.',
           '[Picks rápidos de apps LLM para Android](/es/prompt-bites/best-local-llm-apps-android) — ¿solo quieres saber qué app instalar? Comparación rápida sin benchmarks.',
@@ -5527,7 +5527,7 @@ snippetBlocks: [
       headline: 'Las mejores apps de LLM local para Android en 2026: 6 apps comparadas en teléfonos reales',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
-      url: 'https://www.promptquorum.com/es/power-local-llm/best-local-llm-apps-android-2026',
+      url: 'https://www.promptquorum.com/es/power-local-llm/best-local-llm-apps-android',
       inLanguage: 'es',
       image: buildOgImageObject(OG_SLUG, 'es'),
       author: {
@@ -6411,7 +6411,7 @@ snippetBlocks: [
           },
           {
             q: 'Algum desses apps funciona também no iPhone?',
-            a: 'Em parte. PocketPal AI, MLC Chat e Maid também têm versão para iOS, mas o Layla é só para Android, e um servidor de API local via Termux (Ollama via Termux) não é possível no iOS por causa do sandboxing de apps da Apple. Se você usa iPhone, veja o guia [Melhores Apps de LLM Local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone-2026), que cobre PocketPal AI, Private LLM, Locally AI, MLC Chat e o LLM Farm, removido da App Store.',
+            a: 'Em parte. PocketPal AI, MLC Chat e Maid também têm versão para iOS, mas o Layla é só para Android, e um servidor de API local via Termux (Ollama via Termux) não é possível no iOS por causa do sandboxing de apps da Apple. Se você usa iPhone, veja o guia [Melhores Apps de LLM Local para iPhone](/pt/power-local-llm/best-local-llm-apps-iphone), que cobre PocketPal AI, Private LLM, Locally AI, MLC Chat e o LLM Farm, removido da App Store.',
           },
           {
             q: 'O MLC Chat é o app oficial? Como evitar clones falsos na Play Store?',
@@ -6424,12 +6424,12 @@ snippetBlocks: [
         title: 'Leituras relacionadas',
         items: [
           '[IA local no Android em 2026: o que é possível, o que não é e os apps que cobrimos](/pt/power-local-llm/local-ai-on-android-guide) — o guia da plataforma por trás desta lista: mapa de capacidades, limites de RAM e de chip, e o que não funciona offline.',
-          '[Melhores apps de LLM local para iPhone 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o equivalente no iOS: PocketPal AI, Private LLM, Locally AI, MLC Chat e o panorama de inferência no iPhone.',
+          '[Melhores apps de LLM local para iPhone 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — o equivalente no iOS: PocketPal AI, Private LLM, Locally AI, MLC Chat e o panorama de inferência no iPhone.',
           '[Como executar IA em um tablet: iPad e Android (2026)](/pt/power-local-llm/run-ai-on-tablet-ipad-android) — no dispositivo vs conexão remota para a tela maior, com recomendações específicas para tablets.',
           '[Modelos de LLM móveis: Phi-4 Mini, Gemma, SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — guia de seleção de modelos para inferência móvel: quais modelos cabem em celulares de 4–16 GB.',
           '[Diretório de software de LLM local 2026](/pt/directory) — o diretório completo de apps incluindo apps de desktop, backends de servidor e frontends para todas as plataformas.',
           '[O app de IA local mais fácil para Windows, Mac e Linux](/pt/power-local-llm/easiest-local-ai-app-windows-mac-linux) — o equivalente de desktop: a mesma filosofia de comparar apps por facilidade de uso.',
-          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) — artigo de autoridade sobre modelos: quais modelos de peso aberto usar em todas as configurações de hardware.',
+          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) — artigo de autoridade sobre modelos: quais modelos de peso aberto usar em todas as configurações de hardware.',
           '[Melhores alternativas de código aberto ao ChatGPT Plus](/pt/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat e Jan: comparação de recursos com o ChatGPT Plus.',
           '[Melhor modelo Qwen para programação](/pt/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder no Android via Termux + Ollama: viabilidade e configuração.',
           '[Escolhas rápidas de apps LLM para Android](/pt/prompt-bites/best-local-llm-apps-android) — só quer saber qual app instalar? Comparação rápida sem benchmarks.',
@@ -6442,7 +6442,7 @@ snippetBlocks: [
       headline: 'Os melhores apps de LLM local para Android em 2026: 6 apps comparados em celulares reais',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
-      url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-llm-apps-android-2026',
+      url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-llm-apps-android',
       inLanguage: 'pt-BR',
       image: buildOgImageObject(OG_SLUG, 'pt'),
       author: {
@@ -7326,7 +7326,7 @@ snippetBlocks: [
           },
           {
             q: 'هل يعمل أي من هذه التطبيقات على iPhone أيضاً؟',
-            a: 'جزئيًا. تتوفر PocketPal AI وMLC Chat وMaid أيضًا بإصدارات لنظام iOS، أما Layla فمخصص لنظام Android فقط، وتشغيل خادم API محلي عبر Termux (Ollama عبر Termux) غير ممكن على iOS بسبب آلية العزل (sandboxing) الخاصة بتطبيقات Apple. إذا كنت تستخدم iPhone، راجع دليل [أفضل تطبيقات LLM المحلية لأجهزة iPhone](/ar/power-local-llm/best-local-llm-apps-iphone-2026)، الذي يغطي PocketPal AI وPrivate LLM وLocally AI وMLC Chat وتطبيق LLM Farm الذي أُزيل من App Store.',
+            a: 'جزئيًا. تتوفر PocketPal AI وMLC Chat وMaid أيضًا بإصدارات لنظام iOS، أما Layla فمخصص لنظام Android فقط، وتشغيل خادم API محلي عبر Termux (Ollama عبر Termux) غير ممكن على iOS بسبب آلية العزل (sandboxing) الخاصة بتطبيقات Apple. إذا كنت تستخدم iPhone، راجع دليل [أفضل تطبيقات LLM المحلية لأجهزة iPhone](/ar/power-local-llm/best-local-llm-apps-iphone)، الذي يغطي PocketPal AI وPrivate LLM وLocally AI وMLC Chat وتطبيق LLM Farm الذي أُزيل من App Store.',
           },
           {
             q: 'هل MLC Chat هو التطبيق الرسمي؟ وكيف أتجنب النسخ المقلّدة المزيفة على متجر Play؟',
@@ -7339,12 +7339,12 @@ snippetBlocks: [
         title: 'قراءات ذات صلة',
         items: [
           '[الذكاء الاصطناعي المحلي على Android في 2026: ما الممكن وما غير الممكن والتطبيقات التي نغطيها](/ar/power-local-llm/local-ai-on-android-guide) — دليل المنصة الذي تقوم عليه هذه القائمة: خريطة القدرات، وحدود RAM والمعالج، وما لا يعمل دون اتصال بالإنترنت.',
-          '[أفضل تطبيقات LLM المحلية لنظام iPhone 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — المكافئ على iOS: PocketPal AI وPrivate LLM وLocally AI وMLC Chat وخريطة الاستدلال على iPhone.',
+          '[أفضل تطبيقات LLM المحلية لنظام iPhone 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — المكافئ على iOS: PocketPal AI وPrivate LLM وLocally AI وMLC Chat وخريطة الاستدلال على iPhone.',
           '[كيفية تشغيل الذكاء الاصطناعي على جهاز لوحي: iPad وAndroid (2026)](/ar/power-local-llm/run-ai-on-tablet-ipad-android) — على الجهاز مقابل الاتصال عن بُعد للشاشة الأكبر، مع توصيات خاصة بالأجهزة اللوحية.',
           '[نماذج LLM المحمولة: Phi-4 Mini وGemma وSmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — دليل اختيار النماذج للاستدلال المحمول: أي النماذج يناسب الهواتف بذاكرة 4–16 غيغابايت.',
           '[دليل برامج LLM المحلية 2026](/ar/directory) — الدليل الشامل للتطبيقات بما في ذلك تطبيقات سطح المكتب وخلفيات الخادم والواجهات الأمامية لجميع المنصات.',
           '[أسهل تطبيق ذكاء اصطناعي محلي لنظامَي Windows وMac وLinux](/ar/power-local-llm/easiest-local-ai-app-windows-mac-linux) — المكافئ على سطح المكتب: الفلسفة ذاتها لمقارنة التطبيقات من حيث سهولة الاستخدام.',
-          '[أفضل النماذج اللغوية المحلية 2026](/ar/local-llms/best-local-llms-2026) — مقالة موثوقية عن النماذج: أي نماذج مفتوحة الأوزان تستخدم على جميع إعدادات الأجهزة.',
+          '[أفضل النماذج اللغوية المحلية 2026](/ar/local-llms/best-local-llms) — مقالة موثوقية عن النماذج: أي نماذج مفتوحة الأوزان تستخدم على جميع إعدادات الأجهزة.',
           '[أفضل بدائل مفتوحة المصدر لـ ChatGPT Plus](/ar/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI وLibreChat وJan: مقارنة ميزات مع ChatGPT Plus.',
           '[أفضل نموذج Qwen للبرمجة](/ar/prompt-bites/best-qwen-model-for-coding) — Qwen3-Coder على Android عبر Termux + Ollama: الجدوى والإعداد.',
           '[اختيارات سريعة لتطبيقات LLM على Android](/ar/prompt-bites/best-local-llm-apps-android) — تريد فقط معرفة أيّ تطبيق تثبّت؟ مقارنة سريعة بدون قياسات أداء.',
@@ -7357,7 +7357,7 @@ snippetBlocks: [
       headline: 'أفضل تطبيقات النماذج اللغوية المحلية لنظام Android في 2026: مقارنة 6 تطبيقات على هواتف حقيقية',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
-      url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-llm-apps-android-2026',
+      url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-llm-apps-android',
       inLanguage: 'ar',
       image: buildOgImageObject(OG_SLUG, 'ar'),
       author: {
@@ -8245,7 +8245,7 @@ snippetBlocks: [
           },
           {
             q: '이 앱 중 iPhone에서도 작동하는 것이 있습니까?',
-            a: '일부는 가능합니다. PocketPal AI, MLC Chat, Maid는 iOS 버전도 있지만 Layla는 Android 전용이며, Termux를 통한 로컬 API 서버(Ollama via Termux)는 Apple의 앱 샌드박싱 때문에 iOS에서 구현할 수 없습니다. iPhone을 사용 중이라면 PocketPal AI, Private LLM, Locally AI, MLC Chat, 그리고 App Store에서 삭제된 LLM Farm을 다루는 [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) 가이드를 참고하십시오.',
+            a: '일부는 가능합니다. PocketPal AI, MLC Chat, Maid는 iOS 버전도 있지만 Layla는 Android 전용이며, Termux를 통한 로컬 API 서버(Ollama via Termux)는 Apple의 앱 샌드박싱 때문에 iOS에서 구현할 수 없습니다. iPhone을 사용 중이라면 PocketPal AI, Private LLM, Locally AI, MLC Chat, 그리고 App Store에서 삭제된 LLM Farm을 다루는 [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) 가이드를 참고하십시오.',
           },
           {
             q: 'MLC Chat은 공식 앱입니까? Play 스토어의 가짜 클론 앱은 어떻게 구별합니까?',
@@ -8258,12 +8258,12 @@ snippetBlocks: [
         title: '관련 읽을거리',
         items: [
           '[2026년 Android 로컬 AI: 가능한 것, 불가능한 것, 그리고 다루는 앱](/ko/power-local-llm/local-ai-on-android-guide) — 이 목록의 바탕이 되는 플랫폼 가이드: 기능 지도, RAM 및 칩 한계, 오프라인에서 작동하지 않는 것.',
-          '[2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — iOS 동등품: PocketPal AI, Private LLM, Locally AI, MLC Chat 및 iPhone 추론 환경.',
+          '[2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — iOS 동등품: PocketPal AI, Private LLM, Locally AI, MLC Chat 및 iPhone 추론 환경.',
           '[태블릿에서 AI 실행 방법: iPad와 Android(2026)](/ko/power-local-llm/run-ai-on-tablet-ipad-android) — 더 큰 화면에서 기기 내 vs 원격 연결, 태블릿별 권장 사항.',
           '[모바일 LLM 모델: Phi-4 Mini, Gemma, SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 모바일 추론을 위한 모델 선택 가이드: 4–16 GB 스마트폰에 맞는 모델.',
           '[2026 로컬 LLM 소프트웨어 디렉토리](/ko/directory) — 데스크톱 앱, 서버 백엔드, 모든 플랫폼 프론트엔드를 포함한 전체 앱 디렉토리.',
           '[Windows, Mac, Linux용 가장 쉬운 로컬 AI 앱](/ko/power-local-llm/easiest-local-ai-app-windows-mac-linux) — 데스크톱 동등품: 사용 편의성으로 앱 비교하는 동일한 철학.',
-          '[2026 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 모델 권위 기사: 모든 하드웨어 설정에서 사용할 오픈 웨이트 모델.',
+          '[2026 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 모델 권위 기사: 모든 하드웨어 설정에서 사용할 오픈 웨이트 모델.',
           '[ChatGPT Plus 최고의 오픈소스 대안](/ko/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) — Open WebUI, LibreChat, Jan: ChatGPT Plus와의 기능 비교.',
           '[코딩을 위한 최고의 Qwen 모델](/ko/prompt-bites/best-qwen-model-for-coding) — Termux + Ollama를 통한 Android에서의 Qwen3-Coder: 실현 가능성과 설정.',
           '[Android LLM 앱 빠른 추천](/ko/prompt-bites/best-local-llm-apps-android) — 어떤 앱을 설치할지만 알고 싶다면? 벤치마크 없는 빠른 비교.',
@@ -8276,7 +8276,7 @@ snippetBlocks: [
       headline: '2026년 Android용 최고의 로컬 LLM 앱: 실제 스마트폰으로 비교한 6가지 앱',
       datePublished: '2026-05-08',
       dateModified: '2026-12-22',
-      url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-llm-apps-android-2026',
+      url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-llm-apps-android',
       inLanguage: 'ko',
       image: buildOgImageObject(OG_SLUG, 'ko'),
       author: {
@@ -8316,7 +8316,7 @@ snippetBlocks: [
           '@type': 'ListItem',
           position: 3,
           name: '2026년 Android용 최고의 로컬 LLM 앱',
-          item: '[www.promptquorum.com/ko/power-local-llm/best-local-llm-apps-android-2026](https://www.promptquorum.com/ko/power-local-llm/best-local-llm-apps-android-2026)',
+          item: '[www.promptquorum.com/ko/power-local-llm/best-local-llm-apps-android](https://www.promptquorum.com/ko/power-local-llm/best-local-llm-apps-android)',
         },
       ],
     },

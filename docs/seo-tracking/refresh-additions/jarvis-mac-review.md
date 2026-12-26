@@ -62,7 +62,7 @@
 - [Loci](/power-local-llm/loci-ai-review-offline-local-ai)
 - Private on-device chat on phones and computers
 - Chat app, not mainly voice control
-- [Own voice pipeline](/power-local-llm/build-local-voice-assistant-2026)
+- [Own voice pipeline](/power-local-llm/build-local-voice-assistant)
 - Full control of models and code
 - No. It is an independent open-source project by the developer Reezxy. We found no affiliation with Marvel, Apple or Amazon.
 - Whisper for speech recognition, Llama 3.2 3B Instruct for answers and Kokoro for speech output. All three run on the Mac.
@@ -76,7 +76,7 @@
 - Can Jarvis (Mac) replace Siri?
 - Only partly. It handles a set of Mac commands and local chat, but a 3B model is weaker than large cloud assistants and has no built-in web search.
 - How is it different from Loci or your own build?
-- Jarvis is a ready-made Mac voice assistant. [Loci](/power-local-llm/loci-ai-review-offline-local-ai) is a chat app for more platforms, and a [custom pipeline](/power-local-llm/build-local-voice-assistant-2026) gives you full control at more effort.
+- Jarvis is a ready-made Mac voice assistant. [Loci](/power-local-llm/loci-ai-review-offline-local-ai) is a chat app for more platforms, and a [custom pipeline](/power-local-llm/build-local-voice-assistant) gives you full control at more effort.
 - How do I download and install Jarvis on a Mac?
 - Get Jarvis.dmg from the [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) v1.0.0 release, move the app to Applications, have Python 3 installed and stay online for the first launch.
 - Is Jarvis still maintained?
@@ -150,7 +150,7 @@
 - [Loci](/de/power-local-llm/loci-ai-review-offline-local-ai)
 - Privater lokaler Chat auf Handy und Rechner
 - Chat-App, nicht primär Sprachsteuerung
-- [Eigene Pipeline](/de/power-local-llm/build-local-voice-assistant-2026)
+- [Eigene Pipeline](/de/power-local-llm/build-local-voice-assistant)
 - Volle Kontrolle über Modelle und Code
 - Hat Jarvis (Mac) etwas mit Marvels J.A.R.V.I.S., Apple oder Alexa zu tun?
 - Nein. Es ist ein unabhängiges Open-Source-Projekt des Entwicklers Reezxy. Wir haben keine Verbindung zu Marvel, Apple oder Amazon gefunden.
@@ -166,7 +166,7 @@
 - Kann Jarvis (Mac) Siri ersetzen?
 - Nur teilweise. Es kann einige Mac-Befehle und lokales Chatten, doch ein 3B-Modell ist schwächer als große Cloud-Assistenten und hat keine eingebaute Websuche.
 - Worin unterscheidet es sich von Loci oder einem Eigenbau?
-- Jarvis ist ein fertiger Sprachassistent für den Mac. [Loci](/de/power-local-llm/loci-ai-review-offline-local-ai) ist eine Chat-App für mehr Plattformen, eine [eigene Pipeline](/de/power-local-llm/build-local-voice-assistant-2026) gibt volle Kontrolle bei mehr Aufwand.
+- Jarvis ist ein fertiger Sprachassistent für den Mac. [Loci](/de/power-local-llm/loci-ai-review-offline-local-ai) ist eine Chat-App für mehr Plattformen, eine [eigene Pipeline](/de/power-local-llm/build-local-voice-assistant) gibt volle Kontrolle bei mehr Aufwand.
 - Wie lade und installiere ich Jarvis auf dem Mac?
 - Laden Sie Jarvis.dmg aus dem Release v1.0.0 auf [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant), ziehen Sie die App in den Programme-Ordner, halten Sie Python 3 bereit und bleiben Sie beim ersten Start online.
 - Wird Jarvis noch gepflegt?
@@ -245,7 +245,7 @@
 - [Loci](/es/power-local-llm/loci-ai-review-offline-local-ai)
 - Chat privado local en móvil y ordenador
 - App de chat, no centrada en la voz
-- [Cadena propia](/es/power-local-llm/build-local-voice-assistant-2026)
+- [Cadena propia](/es/power-local-llm/build-local-voice-assistant)
 - Control total de modelos y código
 - Más trabajo de instalación
 - ¿Tiene Jarvis (Mac) relación con J.A.R.V.I.S. de Marvel, Apple o Alexa?
@@ -262,7 +262,7 @@
 - ¿Puede Jarvis (Mac) sustituir a Siri?
 - Solo en parte. Ejecuta algunas órdenes del Mac y chat local, pero un modelo de 3B es más débil que los grandes asistentes en la nube y no tiene búsqueda web integrada.
 - ¿En qué se diferencia de Loci o de crear el tuyo?
-- Jarvis es un asistente de voz ya hecho para Mac. [Loci](/es/power-local-llm/loci-ai-review-offline-local-ai) es una app de chat para más plataformas y una [cadena propia](/es/power-local-llm/build-local-voice-assistant-2026) da control total con más esfuerzo.
+- Jarvis es un asistente de voz ya hecho para Mac. [Loci](/es/power-local-llm/loci-ai-review-offline-local-ai) es una app de chat para más plataformas y una [cadena propia](/es/power-local-llm/build-local-voice-assistant) da control total con más esfuerzo.
 - ¿Cómo descargo e instalo Jarvis para Mac?
 - Descarga Jarvis.dmg de la versión v1.0.0 en [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant), muévela a Aplicaciones, ten Python 3 instalado y mantén internet en el primer arranque.
 - ¿Se sigue manteniendo Jarvis?
@@ -337,7 +337,7 @@
 - [Loci](/fr/power-local-llm/loci-ai-review-offline-local-ai)
 - Chat privé local sur mobile et ordinateur
 - App de chat, peu centrée sur la voix
-- [Chaîne maison](/fr/power-local-llm/build-local-voice-assistant-2026)
+- [Chaîne maison](/fr/power-local-llm/build-local-voice-assistant)
 - Contrôle total des modèles et du code
 - Jarvis (Mac) a-t-il un lien avec J.A.R.V.I.S. de Marvel, Apple ou Alexa ?
 - Non. C\'est un projet open source indépendant du développeur Reezxy. Nous n\'avons trouvé aucun lien avec Marvel, Apple ou Amazon.
@@ -353,7 +353,7 @@
 - Jarvis (Mac) peut-il remplacer Siri ?
 - En partie seulement. Il exécute quelques commandes Mac et du chat local, mais un modèle 3B est plus faible que les grands assistants cloud et n\'a pas de recherche web intégrée.
 - Quelle différence avec Loci ou une solution maison ?
-- Jarvis est un assistant vocal prêt à l\'emploi pour Mac. [Loci](/fr/power-local-llm/loci-ai-review-offline-local-ai) est une app de chat pour plus de plateformes, et une [chaîne maison](/fr/power-local-llm/build-local-voice-assistant-2026) offre un contrôle total avec plus d\'efforts.
+- Jarvis est un assistant vocal prêt à l\'emploi pour Mac. [Loci](/fr/power-local-llm/loci-ai-review-offline-local-ai) est une app de chat pour plus de plateformes, et une [chaîne maison](/fr/power-local-llm/build-local-voice-assistant) offre un contrôle total avec plus d\'efforts.
 - Comment télécharger et installer Jarvis pour Mac ?
 - Récupérez Jarvis.dmg dans la version v1.0.0 sur [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant), placez l\'app dans Applications, installez Python 3 et restez en ligne au premier lancement.
 - Jarvis est-il encore maintenu ?
@@ -414,7 +414,7 @@
 - **高度な推論が必要な人。**Llama 3.2 3Bは小型モデルです。
 - Whisper、Llama 3.2 3B、Kokoro、MIT
 - [Loci](/ja/power-local-llm/loci-ai-review-offline-local-ai)
-- [自作パイプライン](/ja/power-local-llm/build-local-voice-assistant-2026)
+- [自作パイプライン](/ja/power-local-llm/build-local-voice-assistant)
 - Jarvis（Mac）はMarvelのJ.A.R.V.I.S.、Apple、Alexaと関係がありますか。
 - ありません。開発者Reezxyの独立したオープンソースプロジェクトで、Marvel、Apple、Amazonとの関係は確認できませんでした。
 - 音声認識にWhisper、応答にLlama 3.2 3B Instruct、読み上げにKokoroを使い、3つともMac上で動きます。
@@ -424,7 +424,7 @@
 - GitHubアカウントのReezxyが公開しています。リポジトリに会社名の記載はありません。
 - Jarvis（Mac）はSiriの代わりになりますか。
 - 一部のみです。Macの操作とローカル会話はできますが、3Bモデルは大型のクラウドアシスタントより弱く、Web検索も内蔵していません。
-- Jarvisは完成済みのMac向け音声アシスタントです。[Loci](/ja/power-local-llm/loci-ai-review-offline-local-ai)は対応OSが多いチャットアプリで、[自作パイプライン](/ja/power-local-llm/build-local-voice-assistant-2026)は手間の代わりに自由度が高くなります。
+- Jarvisは完成済みのMac向け音声アシスタントです。[Loci](/ja/power-local-llm/loci-ai-review-offline-local-ai)は対応OSが多いチャットアプリで、[自作パイプライン](/ja/power-local-llm/build-local-voice-assistant)は手間の代わりに自由度が高くなります。
 - MacでJarvisをダウンロードしてインストールするには。
 - [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)のv1.0.0リリースからJarvis.dmgを取得し、アプリケーションフォルダに移し、Python 3を用意して初回起動はオンラインで行います。
 - 最終更新は2026年8月27日、唯一のリリースは2026年4月7日です。保守が止まっている可能性があると考えてください。
@@ -481,7 +481,7 @@
 - **需要强推理能力的人。**Llama 3.2 3B 是小模型。
 - Whisper、Llama 3.2 3B、Kokoro，MIT
 - [Loci](/zh/power-local-llm/loci-ai-review-offline-local-ai)
-- [自建语音流程](/zh/power-local-llm/build-local-voice-assistant-2026)
+- [自建语音流程](/zh/power-local-llm/build-local-voice-assistant)
 - Jarvis（Mac）与漫威 J.A.R.V.I.S.、苹果或 Alexa 有关吗？
 - 没有。它是开发者 Reezxy 的独立开源项目，我们没有发现与漫威、苹果或亚马逊的任何关联。
 - Whisper 做语音识别，Llama 3.2 3B Instruct 生成回答，Kokoro 朗读，三者都在 Mac 上运行。
@@ -490,7 +490,7 @@
 - macOS 13 或更高即可满足要求。开发者建议使用 Apple Silicon，例如 M 系列 MacBook Air 或 Pro。PromptQuorum 未在任何 MacBook 上测试。
 - 由 GitHub 账号 Reezxy 发布，代码仓库未注明任何公司。
 - 只能部分取代。它能执行一些 Mac 指令和本地对话，但 3B 模型弱于大型云端助手，且没有内置网页搜索。
-- Jarvis 是现成的 Mac 语音助手。[Loci](/zh/power-local-llm/loci-ai-review-offline-local-ai) 是支持更多平台的聊天应用，[自建流程](/zh/power-local-llm/build-local-voice-assistant-2026)掌控度更高但更费力。
+- Jarvis 是现成的 Mac 语音助手。[Loci](/zh/power-local-llm/loci-ai-review-offline-local-ai) 是支持更多平台的聊天应用，[自建流程](/zh/power-local-llm/build-local-voice-assistant)掌控度更高但更费力。
 - 在[GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)的 v1.0.0 版本下载 Jarvis.dmg，拖到“应用程序”，准备好 Python 3，首次启动时保持联网。
 - 最后更新是2026年8月27日，唯一的版本发布于2026年4月7日。请视为可能已停止维护。
 - PromptQuorum 没有测试过，无法评价速度和准确度。从资料看，它是代码公开的免费本地助手，但安装偏开发者向，且近期没有更新。
@@ -567,7 +567,7 @@
 - [Loci](/pt/power-local-llm/loci-ai-review-offline-local-ai)
 - Chat local privado no celular e no computador
 - App de chat, sem foco em voz
-- [Pipeline próprio](/pt/power-local-llm/build-local-voice-assistant-2026)
+- [Pipeline próprio](/pt/power-local-llm/build-local-voice-assistant)
 - Controle total de modelos e código
 - Mais trabalho de montagem
 - O Jarvis (Mac) tem relação com o J.A.R.V.I.S. da Marvel, a Apple ou a Alexa?
@@ -583,7 +583,7 @@
 - O Jarvis (Mac) substitui a Siri?
 - Só em parte. Ele executa alguns comandos do Mac e bate-papo local, mas um modelo de 3B é mais fraco que os grandes assistentes na nuvem e não tem busca na web integrada.
 - Qual a diferença para o Loci ou um projeto próprio?
-- O Jarvis é um assistente de voz pronto para Mac. O [Loci](/pt/power-local-llm/loci-ai-review-offline-local-ai) é um app de chat para mais plataformas, e um [pipeline próprio](/pt/power-local-llm/build-local-voice-assistant-2026) dá controle total com mais esforço.
+- O Jarvis é um assistente de voz pronto para Mac. O [Loci](/pt/power-local-llm/loci-ai-review-offline-local-ai) é um app de chat para mais plataformas, e um [pipeline próprio](/pt/power-local-llm/build-local-voice-assistant) dá controle total com mais esforço.
 - Como baixar e instalar o Jarvis para Mac?
 - Baixe o Jarvis.dmg da versão v1.0.0 no [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant), mova o app para Aplicativos, tenha o Python 3 instalado e fique on-line na primeira execução.
 - O Jarvis ainda é mantido?
@@ -656,7 +656,7 @@
 - دردشة محلية خاصة على الهاتف والحاسوب
 - iPhone وiPad وAndroid وMac وWindows
 - تطبيق دردشة لا يركز على الصوت
-- [مسار خاص](/ar/power-local-llm/build-local-voice-assistant-2026)
+- [مسار خاص](/ar/power-local-llm/build-local-voice-assistant)
 - تحكم كامل بالنماذج والشيفرة
 - هل لـ Jarvis (Mac) علاقة بشخصية J.A.R.V.I.S. أو Apple أو Alexa؟
 - لا. إنه مشروع مفتوح مستقل للمطوّر Reezxy، ولم نجد أي ارتباط بـ Marvel أو Apple أو Amazon.
@@ -671,7 +671,7 @@
 - هل يحل Jarvis (Mac) محل Siri؟
 - جزئيًا فقط. ينفّذ بعض أوامر Mac ودردشة محلية، لكن نموذج 3B أضعف من المساعدات السحابية الكبيرة ولا يتضمن بحثًا في الويب.
 - ما الفرق بينه وبين Loci أو بنائك الخاص؟
-- Jarvis مساعد صوتي جاهز لجهاز Mac. أما [Loci](/ar/power-local-llm/loci-ai-review-offline-local-ai) فتطبيق دردشة لمنصات أكثر، ويمنحك [المسار الخاص](/ar/power-local-llm/build-local-voice-assistant-2026) تحكمًا كاملًا بجهد أكبر.
+- Jarvis مساعد صوتي جاهز لجهاز Mac. أما [Loci](/ar/power-local-llm/loci-ai-review-offline-local-ai) فتطبيق دردشة لمنصات أكثر، ويمنحك [المسار الخاص](/ar/power-local-llm/build-local-voice-assistant) تحكمًا كاملًا بجهد أكبر.
 - كيف أنزّل Jarvis وأثبّته على Mac؟
 - نزّل Jarvis.dmg من الإصدار v1.0.0 على [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)، وانقل التطبيق إلى مجلد التطبيقات، وثبّت Python 3، وابقَ متصلًا عند التشغيل الأول.
 - آخر تحديث كان في 27 أغسطس 2026، والإصدار الوحيد في 7 أبريل 2026. اعتبره ربما بلا صيانة.
@@ -734,7 +734,7 @@
 - Whisper, Llama 3.2 3B, Kokoro; MIT
 - 별개 프로젝트, Ollama나 호환 서버 사용
 - [Loci](/ko/power-local-llm/loci-ai-review-offline-local-ai)
-- [직접 만든 파이프라인](/ko/power-local-llm/build-local-voice-assistant-2026)
+- [직접 만든 파이프라인](/ko/power-local-llm/build-local-voice-assistant)
 - Jarvis (Mac)는 Marvel의 J.A.R.V.I.S., Apple, Alexa와 관련이 있나요?
 - 아니요. 개발자 Reezxy의 독립 오픈 소스 프로젝트이며 Marvel, Apple, Amazon과의 관계는 확인되지 않았습니다.
 - Jarvis (Mac)는 어떤 모델을 사용하나요?
@@ -746,7 +746,7 @@
 - GitHub 계정 Reezxy가 공개합니다. 저장소에는 회사 이름이 없습니다.
 - Jarvis (Mac)가 Siri를 대체할 수 있나요?
 - 일부만 가능합니다. Mac 명령과 로컬 대화를 처리하지만 3B 모델은 대형 클라우드 어시스턴트보다 약하고 웹 검색이 내장되어 있지 않습니다.
-- Jarvis는 완성된 Mac용 음성 어시스턴트입니다. [Loci](/ko/power-local-llm/loci-ai-review-offline-local-ai)는 더 많은 플랫폼의 채팅 앱이고, [직접 만든 파이프라인](/ko/power-local-llm/build-local-voice-assistant-2026)은 노력이 더 들지만 통제권이 큽니다.
+- Jarvis는 완성된 Mac용 음성 어시스턴트입니다. [Loci](/ko/power-local-llm/loci-ai-review-offline-local-ai)는 더 많은 플랫폼의 채팅 앱이고, [직접 만든 파이프라인](/ko/power-local-llm/build-local-voice-assistant)은 노력이 더 들지만 통제권이 큽니다.
 - Mac에서 Jarvis를 내려받아 설치하려면?
 - [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)의 v1.0.0 릴리스에서 Jarvis.dmg를 받아 응용 프로그램 폴더로 옮기고, Python 3을 준비한 뒤 첫 실행은 온라인에서 하세요.
 - 마지막 업데이트는 2026년 8월 27일이고 유일한 릴리스는 2026년 4월 7일입니다. 중단되었을 수 있다고 보세요.

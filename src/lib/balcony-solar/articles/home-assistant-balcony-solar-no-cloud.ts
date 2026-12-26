@@ -126,7 +126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: '/balcony-solar/best-balcony-solar-kits-2026', title: 'Best Balcony Solar Kits', description: 'Buyer\'s guide including a dedicated local-control pick' },
           { url: '/balcony-solar/best-balcony-solar-microinverters', title: 'Best Balcony Solar Microinverters', description: 'Per-model cloud vs. local monitoring comparison' },
-          { url: '/balcony-solar/best-balcony-solar-batteries-2026', title: 'Best Balcony Solar Batteries', description: 'Storage options, including local-control picks' },
+          { url: '/balcony-solar/best-balcony-solar-batteries', title: 'Best Balcony Solar Batteries', description: 'Storage options, including local-control picks' },
         ],
       },
       faqSection: {
@@ -295,7 +295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: '/de/balcony-solar/best-balcony-solar-kits-2026', title: 'Beste Balkonkraftwerk-Sets', description: 'Kaufratgeber mit einem eigenen Local-Control-Empfehlung' },
           { url: '/de/balcony-solar/best-balcony-solar-microinverters', title: 'Beste Balkonkraftwerk-Mikrowechselrichter', description: 'Cloud- vs. lokale Monitoring-Vergleich je Modell' },
-          { url: '/de/balcony-solar/best-balcony-solar-batteries-2026', title: 'Beste Balkonkraftwerk-Batterien', description: 'Speicheroptionen, einschließlich Local-Control-Empfehlungen' },
+          { url: '/de/balcony-solar/best-balcony-solar-batteries', title: 'Beste Balkonkraftwerk-Batterien', description: 'Speicheroptionen, einschließlich Local-Control-Empfehlungen' },
         ],
       },
       faqSection: {
@@ -465,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: '/es/balcony-solar/best-balcony-solar-kits-2026', title: 'Los mejores kits de solar de balcón', description: 'Guía de compra que incluye una selección dedicada de control local' },
           { url: '/es/balcony-solar/best-balcony-solar-microinverters', title: 'Los mejores microinversores de solar de balcón', description: 'Comparación de monitoreo en la nube vs. local por modelo' },
-          { url: '/es/balcony-solar/best-balcony-solar-batteries-2026', title: 'Las mejores baterías de solar de balcón', description: 'Opciones de almacenamiento, incluyendo selecciones de control local' },
+          { url: '/es/balcony-solar/best-balcony-solar-batteries', title: 'Las mejores baterías de solar de balcón', description: 'Opciones de almacenamiento, incluyendo selecciones de control local' },
         ],
       },
       faqSection: {
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: '/pt/balcony-solar/best-balcony-solar-kits-2026', title: 'Melhores kits de solar de varanda', description: 'Guia de compra com uma recomendação dedicada de controle local' },
           { url: '/pt/balcony-solar/best-balcony-solar-microinverters', title: 'Melhores microinversores de solar de varanda', description: 'Comparação de monitoramento em nuvem vs. local por modelo' },
-          { url: '/pt/balcony-solar/best-balcony-solar-batteries-2026', title: 'Melhores baterias de solar de varanda', description: 'Opções de armazenamento, incluindo recomendações de controle local' },
+          { url: '/pt/balcony-solar/best-balcony-solar-batteries', title: 'Melhores baterias de solar de varanda', description: 'Opções de armazenamento, incluindo recomendações de controle local' },
         ],
       },
       faqSection: {
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: '/ar/balcony-solar/best-balcony-solar-kits-2026', title: 'أفضل أطقم الطاقة الشمسية للشرفة', description: 'دليل شراء يتضمن اختيارًا مخصصًا للتحكم المحلي' },
           { url: '/ar/balcony-solar/best-balcony-solar-microinverters', title: 'أفضل المحولات الدقيقة للطاقة الشمسية للشرفة', description: 'مقارنة المراقبة السحابية مقابل المحلية لكل طراز' },
-          { url: '/ar/balcony-solar/best-balcony-solar-batteries-2026', title: 'أفضل بطاريات الطاقة الشمسية للشرفة', description: 'خيارات التخزين، بما في ذلك اختيارات التحكم المحلي' },
+          { url: '/ar/balcony-solar/best-balcony-solar-batteries', title: 'أفضل بطاريات الطاقة الشمسية للشرفة', description: 'خيارات التخزين، بما في ذلك اختيارات التحكم المحلي' },
         ],
       },
       faqSection: {
@@ -971,7 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: '/ja/balcony-solar/best-balcony-solar-kits-2026', title: 'おすすめのバルコニーソーラーキット', description: 'ローカル制御専用のおすすめを含む購入ガイド' },
           { url: '/ja/balcony-solar/best-balcony-solar-microinverters', title: 'おすすめのバルコニーソーラー用マイクロインバーター', description: 'モデルごとのクラウド対ローカル監視の比較' },
-          { url: '/ja/balcony-solar/best-balcony-solar-batteries-2026', title: 'おすすめのバルコニーソーラー用バッテリー', description: 'ローカル制御対応の選択肢を含む蓄電オプション' },
+          { url: '/ja/balcony-solar/best-balcony-solar-batteries', title: 'おすすめのバルコニーソーラー用バッテリー', description: 'ローカル制御対応の選択肢を含む蓄電オプション' },
         ],
       },
       faqSection: {
@@ -1137,7 +1137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: '/zh/balcony-solar/best-balcony-solar-kits-2026', title: '最佳阳台光伏套件推荐', description: '购买指南，包含专门的本地控制推荐款' },
           { url: '/zh/balcony-solar/best-balcony-solar-microinverters', title: '最佳阳台光伏微逆变器推荐', description: '按型号对比云端与本地监控能力' },
-          { url: '/zh/balcony-solar/best-balcony-solar-batteries-2026', title: '最佳阳台光伏电池推荐', description: '储能方案选择，包含本地控制推荐款' },
+          { url: '/zh/balcony-solar/best-balcony-solar-batteries', title: '最佳阳台光伏电池推荐', description: '储能方案选择，包含本地控制推荐款' },
         ],
       },
       faqSection: {
@@ -1303,7 +1303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: '/fr/balcony-solar/best-balcony-solar-kits-2026', title: 'Meilleurs kits solaires de balcon', description: 'Guide d\'achat incluant une sélection dédiée au contrôle local' },
           { url: '/fr/balcony-solar/best-balcony-solar-microinverters', title: 'Meilleurs micro-onduleurs pour solaire de balcon', description: 'Comparaison cloud vs. surveillance locale par modèle' },
-          { url: '/fr/balcony-solar/best-balcony-solar-batteries-2026', title: 'Meilleures batteries pour solaire de balcon', description: 'Options de stockage, y compris des sélections à contrôle local' },
+          { url: '/fr/balcony-solar/best-balcony-solar-batteries', title: 'Meilleures batteries pour solaire de balcon', description: 'Options de stockage, y compris des sélections à contrôle local' },
         ],
       },
       faqSection: {
@@ -1473,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: '/ko/balcony-solar/best-balcony-solar-kits-2026', title: '최고의 발코니 태양광 키트', description: '로컬 제어 전용 추천이 포함된 구매 가이드' },
           { url: '/ko/balcony-solar/best-balcony-solar-microinverters', title: '최고의 발코니 태양광 마이크로인버터', description: '모델별 클라우드 대 로컬 모니터링 비교' },
-          { url: '/ko/balcony-solar/best-balcony-solar-batteries-2026', title: '최고의 발코니 태양광 배터리', description: '로컬 제어 지원 선택지를 포함한 저장 옵션' },
+          { url: '/ko/balcony-solar/best-balcony-solar-batteries', title: '최고의 발코니 태양광 배터리', description: '로컬 제어 지원 선택지를 포함한 저장 옵션' },
         ],
       },
       faqSection: {

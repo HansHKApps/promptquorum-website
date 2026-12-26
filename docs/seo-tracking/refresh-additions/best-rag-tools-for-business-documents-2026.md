@@ -91,7 +91,7 @@
 - Korean example: Allganize\'s RAG-Evaluation-Dataset-KO on Hugging Face (read on 23 December 2026) has 300 rows across five domains (finance, public, medical, law, commerce) under an MIT licence; use it to test retrieval on Korean text before relying on a tool.
 - **Vendor-published prices below were read on 23 December 2026. Hardware cost depends heavily on document volume, user count, and whether you already own suitable hardware, so this page quotes no hardware prices.**
 - Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify and LlamaIndex can be self-hosted at no licence fee, under the conditions in the comparison table. Hosted options read on 23 December 2026: AnythingLLM Cloud at $50 per month (bring your own LLM API key) or $99 per month (72-hour support SLA); D
-- Run your own numbers with the [local AI cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026), and see the [best mini PCs for local LLMs](/local-llms/best-mini-pcs-local-llm) for hardware options.
+- Run your own numbers with the [local AI cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent), and see the [best mini PCs for local LLMs](/local-llms/best-mini-pcs-local-llm) for hardware options.
 - PromptQuorum\'s Starting Stack for Local Business RAG
 - A local model sized to your RAM/VRAM, via Ollama
 - RAM and VRAM sized to the model and user count
@@ -204,7 +204,7 @@
 - Koreanisches Beispiel: Der Datensatz RAG-Evaluation-Dataset-KO von Allganize auf Hugging Face (gelesen am 23. Dezember 2026) hat 300 Zeilen aus fünf Bereichen (Finanzen, öffentlicher Sektor, Medizin, Recht, Handel) unter MIT-Lizenz; testen Sie damit das Retrieval auf koreanischem Text, bevor Sie sic
 - **Die folgenden Herstellerpreise wurden am 23. Dezember 2026 gelesen. Die Hardwarekosten hängen stark vom Dokumentenvolumen, der Nutzerzahl und davon ab, ob Sie bereits geeignete Hardware besitzen; diese Seite nennt daher keine Hardwarepreise.**
 - Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify und LlamaIndex lassen sich ohne Lizenzgebühr selbst hosten, unter den Bedingungen der Vergleichstabelle. Gehostete Optionen, gelesen am 23. Dezember 2026: AnythingLLM Cloud für 50 US-Dollar pro Monat (eigener LLM-API-Schlüssel) oder 99 US-Dollar
-- Berechnen Sie Ihre eigenen Zahlen mit dem [lokalen KI-Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) und sehen Sie sich die [besten Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm) für Hardware-Optionen an.
+- Berechnen Sie Ihre eigenen Zahlen mit dem [lokalen KI-Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent) und sehen Sie sich die [besten Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm) für Hardware-Optionen an.
 - Startpunkt-Stack von PromptQuorum für lokales geschäftliches RAG
 - Ein lokales Modell passend zu RAM/VRAM, über Ollama
 - RAM und VRAM passend zu Modell und Nutzerzahl
@@ -317,7 +317,7 @@
 - Exemple coréen : le jeu RAG-Evaluation-Dataset-KO d\'Allganize sur Hugging Face (lu le 23 décembre 2026) compte 300 lignes réparties sur cinq domaines (finance, secteur public, médecine, droit, commerce) sous licence MIT ; utilisez-le pour tester la récupération sur du texte coréen avant de vous fie
 - **Les prix éditeurs ci-dessous ont été lus le 23 décembre 2026. Le coût du matériel dépend fortement du volume de documents, du nombre d\'utilisateurs et du fait que vous possédiez déjà ou non un matériel adapté ; cette page ne cite donc aucun prix de matériel.**
 - Logiciel : AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify et LlamaIndex peuvent être auto-hébergés sans frais de licence, aux conditions du tableau comparatif. Options hébergées, lues le 23 décembre 2026 : AnythingLLM Cloud à 50 dollars US par mois (vous apportez votre clé API de LLM) ou 99 dollars US
-- Calculez vos propres chiffres avec le [calculateur de coût IA locale](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) et consultez les [meilleurs mini PC pour LLM locaux](/fr/local-llms/best-mini-pcs-local-llm) pour les options matérielles.
+- Calculez vos propres chiffres avec le [calculateur de coût IA locale](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) et consultez les [meilleurs mini PC pour LLM locaux](/fr/local-llms/best-mini-pcs-local-llm) pour les options matérielles.
 - Stack de départ de PromptQuorum pour le RAG professionnel local
 - Un modèle local adapté à votre RAM/VRAM, via Ollama
 - RAM et VRAM adaptées au modèle et au nombre d\'utilisateurs
@@ -415,7 +415,7 @@
 - 韓国語の例：HuggingFace上のAllganizeのRAG-Evaluation-Dataset-KOは、金融・公共・医療・法律・商取引の5分野300行で、MITライセンスです。ツールを信頼する前に、韓国語テキストでの検索を試すために使えます。
 - **以下のベンダー公表価格は2026年12月23日に読み取ったものです。ハードウェアのコストは文書量、ユーザー数、すでに適切なハードウェアを所有しているかどうかに大きく左右されるため、このページではハードウェア価格を掲載しません。**
 - ソフトウェア：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndexはライセンス料なしでセルフホストできます（比較表の条件に従う）。ホスティング版は2026年12月23日に読み取った時点で、AnythingLLM Cloudが月額50米ドル（自分のLLM APIキーを持ち込む）または月額99米ドル（72時間サポートSLA）、Dify CloudはProfessionalがワークスペース1つにつき年額590米ドル、Teamが年額1,590米ドルです。
-- [ローカルAIコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)で自社の数値を計算し、ハードウェアの選択肢は[ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm)を参照してください。
+- [ローカルAIコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)で自社の数値を計算し、ハードウェアの選択肢は[ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm)を参照してください。
 - PromptQuorumの出発点スタック：ローカルビジネスRAG
 - RAM/VRAMに合ったローカルモデル（Ollama経由）
 - これはビジネスRAGに関するPromptQuorumの出発点としての推奨であり、恒久的な「最良モデル」の主張ではありません。ローカルモデルは変化が速いためです。PromptQuorumはここで単一のベストモデルを挙げません。Ollamaのモデルライブラリ（2026年12月23日に読み取り）には、Qwen（例：qwen3.5が6.6～7.6GB、qwen3.6が23GB）、Gemma 4（6.6～9.5GB）、gpt-oss（14GB）といった現行ファミリーが載っています。RAMまたはVRAMに収まるサイズを選び、自社の文書で試してください。
@@ -503,7 +503,7 @@
 - 韩语示例：Allganize在Hugging Face上的RAG-Evaluation-Dataset-KO（2026年12月23日读取）包含300行数据，覆盖金融、公共、医疗、法律、商业五个领域，采用MIT许可证；可用它在依赖某款工具之前测试韩语文本的检索效果。
 - **以下厂商公布的价格读取于2026年12月23日。硬件成本很大程度上取决于文档量、用户数，以及你是否已经拥有合适的硬件，因此本页不列出硬件价格。**
 - 软件：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify和LlamaIndex可免许可费自行托管，但须遵守对比表中的条件。托管选项（2026年12月23日读取）：AnythingLLM Cloud每月50美元（自带LLM API密钥）或每月99美元（72小时支持SLA）；Dify Cloud的Professional为每工作区每年590美元，Team为每工作区每年1,590美元。
-- 使用[本地AI成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)算出你自己的数字，硬件选项参见[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm)。
+- 使用[本地AI成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)算出你自己的数字，硬件选项参见[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm)。
 - PromptQuorum的本地企业RAG起步技术栈
 - 通过Ollama运行、与内存/显存相匹配的本地模型
 - 这是PromptQuorum给出的企业RAG入门推荐，而非永久性的"最佳模型"结论——本地模型变化太快。PromptQuorum在此不指定唯一的最佳模型。Ollama模型库（2026年12月23日读取）列出了当前的系列，例如Qwen（如qwen3.5为6.6–7.6 GB，qwen3.6为23 GB）、Gemma 4（6.6–9.5 GB）和gpt-oss（14 GB）；请选择与你的内存或显存相匹配的规模，并用你自己的文档测试。
@@ -614,7 +614,7 @@
 - Ejemplo coreano: el conjunto RAG-Evaluation-Dataset-KO de Allganize en Hugging Face (leído el 23 de diciembre de 2026) tiene 300 filas repartidas en cinco ámbitos (finanzas, sector público, medicina, derecho, comercio) con licencia MIT; úsalo para probar la recuperación en texto coreano antes de fia
 - **Los precios de proveedor siguientes se leyeron el 23 de diciembre de 2026. El coste del hardware depende en gran medida del volumen de documentos, el número de usuarios y si ya cuentas con hardware adecuado, así que esta página no cita precios de hardware.**
 - Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify y LlamaIndex se pueden autoalojar sin coste de licencia, con las condiciones de la tabla comparativa. Opciones alojadas, leídas el 23 de diciembre de 2026: AnythingLLM Cloud a 50 dólares estadounidenses al mes (con tu clave de API de LLM) o 99 d
-- Calcula tus propias cifras con la [calculadora de costes de IA local](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) y consulta los [mejores mini PC para LLM locales](/es/local-llms/best-mini-pcs-local-llm) para las opciones de hardware.
+- Calcula tus propias cifras con la [calculadora de costes de IA local](/es/local-llms/local-llm-cost-calculator-build-vs-rent) y consulta los [mejores mini PC para LLM locales](/es/local-llms/best-mini-pcs-local-llm) para las opciones de hardware.
 - Punto de partida de PromptQuorum para RAG empresarial local
 - Un modelo local acorde con tu RAM/VRAM, a través de Ollama
 - RAM y VRAM acordes con el modelo y los usuarios
@@ -729,7 +729,7 @@
 - Exemplo coreano: o conjunto RAG-Evaluation-Dataset-KO da Allganize no Hugging Face (lido em 23 de dezembro de 2026) tem 300 linhas distribuídas em cinco áreas (finanças, setor público, medicina, direito, comércio) com licença MIT; use-o para testar a recuperação em texto coreano antes de confiar em 
 - **Os preços de fornecedor abaixo foram lidos em 23 de dezembro de 2026, em dólares dos EUA, como cobrados pelos fornecedores. O custo do hardware depende muito do volume de documentos, do número de usuários e de você já ter ou não o hardware adequado, então esta página não cita preços de hardware.**
 - Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify e LlamaIndex podem ser auto-hospedados sem custo de licença, nas condições da tabela comparativa. Opções hospedadas, lidas em 23 de dezembro de 2026: AnythingLLM Cloud a US$ 50 por mês (com sua chave de API de LLM) ou US$ 99 por mês (SLA de supo
-- Calcule seus próprios números com a [calculadora de custo de IA local](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) e veja os [melhores mini PCs para LLMs locais](/pt/local-llms/best-mini-pcs-local-llm) para as opções de hardware. No Brasil, o imposto de importação normalmente encare
+- Calcule seus próprios números com a [calculadora de custo de IA local](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) e veja os [melhores mini PCs para LLMs locais](/pt/local-llms/best-mini-pcs-local-llm) para as opções de hardware. No Brasil, o imposto de importação normalmente encare
 - Stack Inicial do PromptQuorum para RAG Corporativo Local
 - Um modelo local adequado à sua RAM/VRAM, via Ollama
 - RAM e VRAM adequadas ao modelo e aos usuários
@@ -842,7 +842,7 @@
 - مثال كوري: تضم مجموعة RAG-Evaluation-Dataset-KO من Allganize على Hugging Face (قُرئت في 23 ديسمبر 2026) 300 صف موزعة على خمسة مجالات (المالية، القطاع العام، الطب، القانون، التجارة) بترخيص MIT؛ استخدمها لاختبار الاسترجاع على نص كوري قبل الاعتماد على أداة.
 - **قُرئت أسعار الموردين أدناه في 23 ديسمبر 2026، بالدولار الأمريكي كما يفوترها الموردون. تعتمد تكلفة الأجهزة بشكل كبير على حجم الوثائق وعدد المستخدمين وما إذا كنت تمتلك بالفعل أجهزة مناسبة، لذا لا تذكر هذه الصفحة أسعار أجهزة.**
 - البرنامج: يمكن استضافة AnythingLLM وRAGFlow وOnyx وOpen WebUI وDify وLlamaIndex ذاتياً دون رسوم ترخيص، بشروط جدول المقارنة. الخيارات المُستضافة، قُرئت في 23 ديسمبر 2026: AnythingLLM Cloud بسعر 50 دولاراً أمريكياً شهرياً (مع مفتاح API الخاص بك للنموذج اللغوي) أو 99 دولاراً أمريكياً شهرياً (اتفاقية مس
-- احسب أرقامك الخاصة باستخدام [حاسبة تكلفة الذكاء الاصطناعي المحلي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026)، وانظر [أفضل أجهزة الكمبيوتر المصغرة للنماذج اللغوية المحلية](/ar/local-llms/best-mini-pcs-local-llm) لخيارات الأجهزة.
+- احسب أرقامك الخاصة باستخدام [حاسبة تكلفة الذكاء الاصطناعي المحلي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent)، وانظر [أفضل أجهزة الكمبيوتر المصغرة للنماذج اللغوية المحلية](/ar/local-llms/best-mini-pcs-local-llm) لخيارات الأجهزة.
 - مكدس البداية من PromptQuorum لـ RAG المحلي للشركات
 - نموذج محلي يناسب ذاكرة RAM/VRAM لديك عبر Ollama
 - RAM وVRAM تناسب النموذج وعدد المستخدمين
@@ -939,7 +939,7 @@
 - 일본어 예시: Ruri v3(cl-nagoya)의 모델 카드(2026년 12월 23일에 읽음)는 최대 8,192토큰 시퀀스를 받는 일본어 텍스트 임베딩 모델로 설명하며, 310m 크기의 JMTEB 평균 점수는 77.24입니다. BGE-M3 모델 카드는 100개 이상의 언어와 최대 8,192토큰을 지원한다고 밝힙니다.
 - **아래 공급업체 가격은 2026년 12월 23일에 읽은 것이며, 공급업체가 청구하는 미국 달러 기준입니다. 하드웨어 비용은 문서량, 사용자 수, 이미 적합한 하드웨어를 보유하고 있는지 여부에 크게 좌우되므로 이 페이지는 하드웨어 가격을 제시하지 않습니다.**
 - 소프트웨어: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex는 비교표의 조건에 따라 라이선스 비용 없이 자체 호스팅할 수 있습니다. 호스팅 옵션(2026년 12월 23일에 읽음): AnythingLLM Cloud 월 50 미국 달러(직접 LLM API 키 사용) 또는 월 99 미국 달러(72시간 지원 SLA), Dify Cloud Professional 590 미국 달러와 Team 1,590 미국 달러(워크스페이스당 연). 원화로 환산하지 않은 공급업체 청구 가격입니다.
-- [로컬 AI 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)로 직접 계산해 보고, 하드웨어 옵션은 [로컬 LLM용 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.
+- [로컬 AI 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)로 직접 계산해 보고, 하드웨어 옵션은 [로컬 LLM용 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.
 - PromptQuorum의 로컬 기업 RAG 시작 스택
 - Ollama를 통해 RAM/VRAM에 맞는 로컬 모델
 - 이는 기업 RAG에 대한 PromptQuorum의 출발 추천이며, 영구적인 '최고 모델' 주장이 아닙니다 — 로컬 모델은 너무 빠르게 변합니다. PromptQuorum은 여기서 특정 모델을 최고로 지목하지 않습니다. Ollama 모델 라이브러리(2026년 12월 23일에 읽음)에는 Qwen(예: qwen3.5는 6.6~7.6GB, qwen3.6은 23GB), Gemma 4(6.6~9.5GB), gpt-oss(14GB) 같은 최신 계열이 올라 있습니다. RAM이나 VRAM에 맞는 크기를 고르고 자사 문서로 테스트하십시오.

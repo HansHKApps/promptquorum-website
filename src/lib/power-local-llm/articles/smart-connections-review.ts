@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Local LLM Software Directory 2026](/directory) — the full catalog of local AI tools this article belongs to, including Smart Connections\' directory entry.',
-          '[Local LLM With Obsidian 2026](/power-local-llm/local-llm-with-obsidian-2026) — a pillar guide to the wider local-LLM-in-Obsidian ecosystem, covering Smart Connections alongside other plugin options.',
+          '[Local LLM With Obsidian 2026](/power-local-llm/local-llm-with-obsidian) — a pillar guide to the wider local-LLM-in-Obsidian ecosystem, covering Smart Connections alongside other plugin options.',
           '[Obsidian and Logseq AI Plugins, Compared](/power-local-llm/obsidian-logseq-ai-plugins) — a multi-plugin comparison covering Smart Connections, Copilot for Obsidian, and other AI options across both notes apps.',
           '[Ollama Review](/power-local-llm/ollama-review) — a local-model backend used by the chat-focused alternatives discussed in this review.',
           '[LM Studio Review](/power-local-llm/lm-studio-review) — another local-model backend used by the chat-focused alternatives discussed in this review.',
@@ -492,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Local LLM Software Directory 2026](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich Smart Connections\' Verzeichniseintrag.',
-          '[Local LLM With Obsidian 2026](/de/power-local-llm/local-llm-with-obsidian-2026) — ein Leitfaden zum weiteren lokalen-LLM-in-Obsidian-Ökosystem, der Smart Connections neben anderen Plugin-Optionen behandelt.',
+          '[Local LLM With Obsidian 2026](/de/power-local-llm/local-llm-with-obsidian) — ein Leitfaden zum weiteren lokalen-LLM-in-Obsidian-Ökosystem, der Smart Connections neben anderen Plugin-Optionen behandelt.',
           '[Obsidian and Logseq AI Plugins, Compared](/de/power-local-llm/obsidian-logseq-ai-plugins) — ein Mehr-Plugin-Vergleich zu Smart Connections, Copilot for Obsidian und anderen KI-Optionen in beiden Notiz-Apps.',
           '[Ollama Review](/de/power-local-llm/ollama-review) — ein lokales Modell-Backend, das von den in dieser Review besprochenen chat-fokussierten Alternativen genutzt wird.',
           '[LM Studio Review](/de/power-local-llm/lm-studio-review) — ein weiteres lokales Modell-Backend, das von den in dieser Review besprochenen chat-fokussierten Alternativen genutzt wird.',
@@ -741,7 +741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Local LLM Software Directory 2026](/fr/directory) — le catalogue complet d\'outils IA locaux auquel appartient cet article, incluant la fiche de Smart Connections.',
-          '[Local LLM With Obsidian 2026](/fr/power-local-llm/local-llm-with-obsidian-2026) — un guide de référence sur l\'écosystème plus large des LLM locaux dans Obsidian, couvrant Smart Connections aux côtés d\'autres options de plugins.',
+          '[Local LLM With Obsidian 2026](/fr/power-local-llm/local-llm-with-obsidian) — un guide de référence sur l\'écosystème plus large des LLM locaux dans Obsidian, couvrant Smart Connections aux côtés d\'autres options de plugins.',
           '[Obsidian and Logseq AI Plugins, Compared](/fr/power-local-llm/obsidian-logseq-ai-plugins) — une comparaison multi-plugins couvrant Smart Connections, Copilot for Obsidian et d\'autres options IA sur les deux applications de notes.',
           '[Ollama Review](/fr/power-local-llm/ollama-review) — un backend de modèle local utilisé par les alternatives orientées chat évoquées dans cette review.',
           '[LM Studio Review](/fr/power-local-llm/lm-studio-review) — un autre backend de modèle local utilisé par les alternatives orientées chat évoquées dans cette review.',
@@ -990,7 +990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[Local LLM Software Directory 2026](/ja/directory) — この記事が属する、ローカルAIツールの全カタログ。Smart Connectionsのディレクトリエントリーも含む。',
-          '[Local LLM With Obsidian 2026](/ja/power-local-llm/local-llm-with-obsidian-2026) — Obsidianにおけるローカルllmエコシステム全体のガイドで、他のプラグイン選択肢と並んでSmart Connectionsを扱う。',
+          '[Local LLM With Obsidian 2026](/ja/power-local-llm/local-llm-with-obsidian) — Obsidianにおけるローカルllmエコシステム全体のガイドで、他のプラグイン選択肢と並んでSmart Connectionsを扱う。',
           '[Obsidian and Logseq AI Plugins, Compared](/ja/power-local-llm/obsidian-logseq-ai-plugins) — Smart Connections、Copilot for Obsidian、その他のAIオプションを両方のノートアプリで比較する複数プラグイン比較記事。',
           '[Ollamaレビュー](/ja/power-local-llm/ollama-review) — 本レビューで取り上げたチャット中心の代替製品が使用するローカルモデルバックエンドの一つ。',
           '[LM Studioレビュー](/ja/power-local-llm/lm-studio-review) — 本レビューで取り上げたチャット中心の代替製品が使用する、もう一つのローカルモデルバックエンド。',
@@ -1239,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Local LLM Software Directory 2026](/zh/directory) — 本文所属的本地AI工具完整目录，包含Smart Connections的目录条目。',
-          '[Local LLM With Obsidian 2026](/zh/power-local-llm/local-llm-with-obsidian-2026) — 关于Obsidian中更广泛本地LLM生态系统的指南，介绍了Smart Connections以及其他插件选择。',
+          '[Local LLM With Obsidian 2026](/zh/power-local-llm/local-llm-with-obsidian) — 关于Obsidian中更广泛本地LLM生态系统的指南，介绍了Smart Connections以及其他插件选择。',
           '[Obsidian and Logseq AI Plugins, Compared](/zh/power-local-llm/obsidian-logseq-ai-plugins) — 涵盖Smart Connections、Copilot for Obsidian以及两款笔记应用中其他AI选项的多插件对比。',
           '[Ollama评测](/zh/power-local-llm/ollama-review) — 本评测中提到的聊天导向替代方案所使用的本地模型后端之一。',
           '[LM Studio评测](/zh/power-local-llm/lm-studio-review) — 本评测中提到的聊天导向替代方案所使用的另一款本地模型后端。',
@@ -1488,7 +1488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Local LLM Software Directory 2026](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluyendo la ficha de Smart Connections.',
-          '[Local LLM With Obsidian 2026](/es/power-local-llm/local-llm-with-obsidian-2026) — una guía de referencia sobre el ecosistema más amplio de LLM locales en Obsidian, que cubre Smart Connections junto a otras opciones de plugins.',
+          '[Local LLM With Obsidian 2026](/es/power-local-llm/local-llm-with-obsidian) — una guía de referencia sobre el ecosistema más amplio de LLM locales en Obsidian, que cubre Smart Connections junto a otras opciones de plugins.',
           '[Obsidian and Logseq AI Plugins, Compared](/es/power-local-llm/obsidian-logseq-ai-plugins) — una comparación multiplugin que cubre Smart Connections, Copilot for Obsidian y otras opciones de IA en ambas aplicaciones de notas.',
           '[Ollama Review](/es/power-local-llm/ollama-review) — un backend de modelo local usado por las alternativas centradas en chat mencionadas en esta review.',
           '[LM Studio Review](/es/power-local-llm/lm-studio-review) — otro backend de modelo local usado por las alternativas centradas en chat mencionadas en esta review.',
@@ -1737,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Local LLM Software Directory 2026](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a ficha do Smart Connections.',
-          '[Local LLM With Obsidian 2026](/pt/power-local-llm/local-llm-with-obsidian-2026) — um guia de referência sobre o ecossistema mais amplo de LLMs locais no Obsidian, cobrindo o Smart Connections ao lado de outras opções de plugins.',
+          '[Local LLM With Obsidian 2026](/pt/power-local-llm/local-llm-with-obsidian) — um guia de referência sobre o ecossistema mais amplo de LLMs locais no Obsidian, cobrindo o Smart Connections ao lado de outras opções de plugins.',
           '[Obsidian and Logseq AI Plugins, Compared](/pt/power-local-llm/obsidian-logseq-ai-plugins) — uma comparação multiplugin cobrindo o Smart Connections, o Copilot for Obsidian e outras opções de IA em ambos os aplicativos de notas.',
           '[Ollama Review](/pt/power-local-llm/ollama-review) — um backend de modelo local usado pelas alternativas focadas em chat discutidas nesta review.',
           '[LM Studio Review](/pt/power-local-llm/lm-studio-review) — outro backend de modelo local usado pelas alternativas focadas em chat discutidas nesta review.',
@@ -1986,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[دليل برمجيات LLM المحلية 2026](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك مدخل Smart Connections.',
-          '[Local LLM With Obsidian 2026](/ar/power-local-llm/local-llm-with-obsidian-2026) — دليل مرجعي حول نظام LLM المحلي الأوسع في Obsidian، يغطي Smart Connections إلى جانب خيارات إضافات أخرى.',
+          '[Local LLM With Obsidian 2026](/ar/power-local-llm/local-llm-with-obsidian) — دليل مرجعي حول نظام LLM المحلي الأوسع في Obsidian، يغطي Smart Connections إلى جانب خيارات إضافات أخرى.',
           '[Obsidian and Logseq AI Plugins, Compared](/ar/power-local-llm/obsidian-logseq-ai-plugins) — مقارنة متعددة الإضافات تغطي Smart Connections وCopilot for Obsidian وخيارات ذكاء اصطناعي أخرى في تطبيقي الملاحظات كليهما.',
           '[مراجعة Ollama](/ar/power-local-llm/ollama-review) — خلفية نموذج محلي تستخدمها البدائل المرتكزة على الدردشة التي نوقشت في هذه المراجعة.',
           '[مراجعة LM Studio](/ar/power-local-llm/lm-studio-review) — خلفية نموذج محلي أخرى تستخدمها البدائل المرتكزة على الدردشة التي نوقشت في هذه المراجعة.',
@@ -2235,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[로컬 LLM 소프트웨어 디렉터리 2026](/ko/directory) — 이 문서가 속한 로컬 AI 도구 전체 카탈로그로, Smart Connections의 디렉터리 항목을 포함합니다.',
-          '[Local LLM With Obsidian 2026](/ko/power-local-llm/local-llm-with-obsidian-2026) — Obsidian 내 더 넓은 로컬 LLM 생태계에 대한 가이드로, 다른 플러그인 옵션과 함께 Smart Connections를 다룹니다.',
+          '[Local LLM With Obsidian 2026](/ko/power-local-llm/local-llm-with-obsidian) — Obsidian 내 더 넓은 로컬 LLM 생태계에 대한 가이드로, 다른 플러그인 옵션과 함께 Smart Connections를 다룹니다.',
           '[Obsidian and Logseq AI Plugins, Compared](/ko/power-local-llm/obsidian-logseq-ai-plugins) — 두 노트 앱 전반의 Smart Connections, Copilot for Obsidian 및 기타 AI 옵션을 다루는 다중 플러그인 비교 자료입니다.',
           '[Ollama 리뷰](/ko/power-local-llm/ollama-review) — 이 리뷰에서 다룬 채팅 중심 대안들이 사용하는 로컬 모델 백엔드 중 하나입니다.',
           '[LM Studio 리뷰](/ko/power-local-llm/lm-studio-review) — 이 리뷰에서 다룬 채팅 중심 대안들이 사용하는 또 다른 로컬 모델 백엔드입니다.',

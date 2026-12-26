@@ -66,7 +66,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'The M4 Pro is the better value if your model fits: about 40 GB usable on a 48 GB machine or 56 GB on a 64 GB Mac mini, assuming 8 GB stays with macOS. Check that the lower speed is enough for your work before you save the money.',
         ],
         callouts: [
-          { type: 'tip', text: '<strong>Current lineup:</strong> Apple ships M5 Pro and M5 Max in the MacBook Pro since March 2026, and M6, M5 Pro, M5 Max and M5 Ultra in the Mac mini and Mac Studio. US Apple Store starting prices on December 13, 2026: Mac mini M6 $899, Mac mini M5 Pro $1,699, Mac Studio M5 Max $2,499, Mac Studio M5 Ultra $5,499. See the <a href="/local-llms/m5-pro-max-llm-benchmarks-2026">M5 Pro vs M5 Max benchmarks</a>.' },
+          { type: 'tip', text: '<strong>Current lineup:</strong> Apple ships M5 Pro and M5 Max in the MacBook Pro since March 2026, and M6, M5 Pro, M5 Max and M5 Ultra in the Mac mini and Mac Studio. US Apple Store starting prices on December 13, 2026: Mac mini M6 $899, Mac mini M5 Pro $1,699, Mac Studio M5 Max $2,499, Mac Studio M5 Ultra $5,499. See the <a href="/local-llms/m5-pro-max-llm-benchmarks">M5 Pro vs M5 Max benchmarks</a>.' },
         ],
         affiliateLinks: [
           {
@@ -167,8 +167,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Is the Mac Mini M4 Good for Local LLMs?](/prompt-bites/mac-mini-m4-local-llm) — the M4 and M4 Pro Mac Mini configurations',
           '[Best Local LLM for a 32 GB Unified Memory Mac](/prompt-bites/best-local-llm-32gb-unified-memory-mac) — sizing models to memory',
           '[How Much VRAM for a 70B Model?](/prompt-bites/vram-for-70b-model) — why the M4 Max\'s 128GB ceiling matters for 70B',
-          '[Best GPU Buying Guide for Local LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — for when you outgrow unified memory and want dedicated VRAM',
-          '[M5 Pro vs M5 Max LLM Benchmarks 2026](/local-llms/m5-pro-max-llm-benchmarks-2026) — the current-generation comparison for readers buying new hardware',
+          '[Best GPU Buying Guide for Local LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm) — for when you outgrow unified memory and want dedicated VRAM',
+          '[M5 Pro vs M5 Max LLM Benchmarks 2026](/local-llms/m5-pro-max-llm-benchmarks) — the current-generation comparison for readers buying new hardware',
         ],
       },
     },
@@ -236,7 +236,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'M4 Pro أوفر إذا استوعبت نموذجك: نحو 40 GB قابلة للاستخدام مع 48 GB، أو 56 GB في Mac mini بسعة 64 GB، بعد ترك 8 GB لنظام macOS. تأكد أولًا من أن السرعة الأقل تكفي عملك.',
         ],
         callouts: [
-          { type: 'tip', text: '<strong>التشكيلة الحالية:</strong> تشحن آبل M5 Pro وM5 Max في MacBook Pro منذ مارس 2026، وM6 وM5 Pro وM5 Max وM5 Ultra في Mac mini وMac Studio. أسعار البداية المعلنة في الإمارات عند الإطلاق في 22 سبتمبر 2026: ‏Mac mini M6 بـ3,799 د.إ، وMac mini M5 Pro بـ7,299 د.إ، وMac Studio M5 Max بـ10,499 د.إ، وMac Studio M5 Ultra بـ23,999 د.إ. راجع <a href="/ar/local-llms/m5-pro-max-llm-benchmarks-2026">مقارنة M5 Pro وM5 Max</a>.' },
+          { type: 'tip', text: '<strong>التشكيلة الحالية:</strong> تشحن آبل M5 Pro وM5 Max في MacBook Pro منذ مارس 2026، وM6 وM5 Pro وM5 Max وM5 Ultra في Mac mini وMac Studio. أسعار البداية المعلنة في الإمارات عند الإطلاق في 22 سبتمبر 2026: ‏Mac mini M6 بـ3,799 د.إ، وMac mini M5 Pro بـ7,299 د.إ، وMac Studio M5 Max بـ10,499 د.إ، وMac Studio M5 Ultra بـ23,999 د.إ. راجع <a href="/ar/local-llms/m5-pro-max-llm-benchmarks">مقارنة M5 Pro وM5 Max</a>.' },
         ],
         affiliateLinks: [
           {
@@ -337,8 +337,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[هل Mac Mini M4 جيد لتشغيل LLM محليًا؟](/prompt-bites/mac-mini-m4-local-llm) — تكوينات Mac Mini بشريحتي M4 وM4 Pro',
           '[أفضل LLM محلي لجهاز Mac بذاكرة موحدة 32 GB](/prompt-bites/best-local-llm-32gb-unified-memory-mac) — تحديد حجم النماذج وفق الذاكرة',
           '[كم VRAM يلزم لنموذج 70B؟](/prompt-bites/vram-for-70b-model) — لماذا يهم سقف 128GB لـ M4 Max لنموذج 70B',
-          '[دليل شراء GPU لتشغيل LLM محليًا 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — لعندما تتجاوز الذاكرة الموحدة وتريد VRAM مخصصة',
-          '[مقارنة أداء M5 Pro مقابل M5 Max لتشغيل LLM 2026](/ar/local-llms/m5-pro-max-llm-benchmarks-2026) — مقارنة الجيل الحالي للقراء الذين يشترون جهازًا جديدًا',
+          '[دليل شراء GPU لتشغيل LLM محليًا 2026](/power-local-llm/best-gpu-buying-guide-local-llm) — لعندما تتجاوز الذاكرة الموحدة وتريد VRAM مخصصة',
+          '[مقارنة أداء M5 Pro مقابل M5 Max لتشغيل LLM 2026](/ar/local-llms/m5-pro-max-llm-benchmarks) — مقارنة الجيل الحالي للقراء الذين يشترون جهازًا جديدًا',
         ],
       },
     },
@@ -406,7 +406,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Der M4 Pro ist die bessere Wahl für das Geld, wenn Ihr Modell passt: rund 40 GB nutzbar bei 48 GB oder 56 GB beim Mac mini mit 64 GB, wenn 8 GB für macOS bleiben. Prüfen Sie vorher, ob das geringere Tempo für Ihre Arbeit reicht.',
         ],
         callouts: [
-          { type: 'tip', text: '<strong>Aktuelles Angebot:</strong> Apple liefert seit März 2026 M5 Pro und M5 Max im MacBook Pro sowie M6, M5 Pro, M5 Max und M5 Ultra im Mac mini und Mac Studio. Startpreise im deutschen Apple Store am 13. Dezember 2026: Mac mini M6 1.049 €, Mac mini M5 Pro 1.999 €, Mac Studio M5 Max 2.999 €, Mac Studio M5 Ultra 6.599 €. Siehe die <a href="/de/local-llms/m5-pro-max-llm-benchmarks-2026">M5-Pro-vs-M5-Max-Benchmarks</a>.' },
+          { type: 'tip', text: '<strong>Aktuelles Angebot:</strong> Apple liefert seit März 2026 M5 Pro und M5 Max im MacBook Pro sowie M6, M5 Pro, M5 Max und M5 Ultra im Mac mini und Mac Studio. Startpreise im deutschen Apple Store am 13. Dezember 2026: Mac mini M6 1.049 €, Mac mini M5 Pro 1.999 €, Mac Studio M5 Max 2.999 €, Mac Studio M5 Ultra 6.599 €. Siehe die <a href="/de/local-llms/m5-pro-max-llm-benchmarks">M5-Pro-vs-M5-Max-Benchmarks</a>.' },
         ],
         affiliateLinks: [
           {
@@ -507,8 +507,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ist das Mac Mini M4 gut für lokale LLMs?](/prompt-bites/mac-mini-m4-local-llm) — die M4- und M4-Pro-Mac-Mini-Konfigurationen',
           '[Bestes lokales LLM für einen Mac mit 32 GB Unified Memory](/prompt-bites/best-local-llm-32gb-unified-memory-mac) — Modellgröße auf Speicher abstimmen',
           '[Wie viel VRAM braucht ein 70B-Modell?](/prompt-bites/vram-for-70b-model) — warum die 128-GB-Obergrenze des M4 Max bei 70B zählt',
-          '[GPU-Kaufberatung für lokale LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — für den Fall, dass Unified Memory nicht mehr reicht und Sie dedizierten VRAM wollen',
-          '[M5 Pro vs. M5 Max LLM-Benchmarks 2026](/de/local-llms/m5-pro-max-llm-benchmarks-2026) — der Vergleich der aktuellen Generation für Neukäufer',
+          '[GPU-Kaufberatung für lokale LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm) — für den Fall, dass Unified Memory nicht mehr reicht und Sie dedizierten VRAM wollen',
+          '[M5 Pro vs. M5 Max LLM-Benchmarks 2026](/de/local-llms/m5-pro-max-llm-benchmarks) — der Vergleich der aktuellen Generation für Neukäufer',
         ],
       },
     },
@@ -576,7 +576,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'El M4 Pro es mejor compra si tu modelo cabe: unos 40 GB utilizables con 48 GB, o 56 GB en un Mac mini de 64 GB, dejando 8 GB a macOS. Comprueba antes que la velocidad menor te sirve.',
         ],
         callouts: [
-          { type: 'tip', text: '<strong>Gama actual:</strong> Apple monta M5 Pro y M5 Max en el MacBook Pro desde marzo de 2026, y M6, M5 Pro, M5 Max y M5 Ultra en el Mac mini y el Mac Studio. Precios de partida en la Apple Store de España a 13 de diciembre de 2026: Mac mini M6 1.069 €, Mac mini M5 Pro 2.019 €, Mac Studio M5 Max 3.029 €, Mac Studio M5 Ultra 6.649 €. Consulta los <a href="/es/local-llms/m5-pro-max-llm-benchmarks-2026">benchmarks M5 Pro vs M5 Max</a>.' },
+          { type: 'tip', text: '<strong>Gama actual:</strong> Apple monta M5 Pro y M5 Max en el MacBook Pro desde marzo de 2026, y M6, M5 Pro, M5 Max y M5 Ultra en el Mac mini y el Mac Studio. Precios de partida en la Apple Store de España a 13 de diciembre de 2026: Mac mini M6 1.069 €, Mac mini M5 Pro 2.019 €, Mac Studio M5 Max 3.029 €, Mac Studio M5 Ultra 6.649 €. Consulta los <a href="/es/local-llms/m5-pro-max-llm-benchmarks">benchmarks M5 Pro vs M5 Max</a>.' },
         ],
         affiliateLinks: [
           {
@@ -677,8 +677,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[¿Es Bueno el Mac Mini M4 para LLMs Locales?](/prompt-bites/mac-mini-m4-local-llm) — las configuraciones Mac Mini M4 y M4 Pro',
           '[Mejor LLM Local para un Mac con 32 GB de Memoria Unificada](/prompt-bites/best-local-llm-32gb-unified-memory-mac) — dimensionando modelos a la memoria',
           '[¿Cuánta VRAM Necesitas para un Modelo de 70B?](/prompt-bites/vram-for-70b-model) — por qué importa el techo de 128GB del M4 Max para 70B',
-          '[Guía de Compra de GPU para LLMs Locales 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — para cuando superes la memoria unificada y quieras VRAM dedicada',
-          '[Benchmarks de LLM M5 Pro vs M5 Max 2026](/es/local-llms/m5-pro-max-llm-benchmarks-2026) — la comparación de la generación actual para quienes compran equipo nuevo',
+          '[Guía de Compra de GPU para LLMs Locales 2026](/power-local-llm/best-gpu-buying-guide-local-llm) — para cuando superes la memoria unificada y quieras VRAM dedicada',
+          '[Benchmarks de LLM M5 Pro vs M5 Max 2026](/es/local-llms/m5-pro-max-llm-benchmarks) — la comparación de la generación actual para quienes compran equipo nuevo',
         ],
       },
     },
@@ -746,7 +746,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Le M4 Pro est le meilleur achat si votre modèle tient : environ 40 Go utilisables sur 48 Go, ou 56 Go sur un Mac mini de 64 Go, en réservant 8 Go à macOS. Vérifiez que la vitesse vous suffit avant d\'économiser.',
         ],
         callouts: [
-          { type: 'tip', text: '<strong>Gamme actuelle :</strong> Apple livre les M5 Pro et M5 Max dans le MacBook Pro depuis mars 2026, et les M6, M5 Pro, M5 Max et M5 Ultra dans le Mac mini et le Mac Studio. Prix de départ sur l\'Apple Store français au 13 décembre 2026 : Mac mini M6 1 049 €, Mac mini M5 Pro 1 999 €, Mac Studio M5 Max 2 999 €, Mac Studio M5 Ultra 6 599 €. Voir les <a href="/fr/local-llms/m5-pro-max-llm-benchmarks-2026">benchmarks M5 Pro vs M5 Max</a>.' },
+          { type: 'tip', text: '<strong>Gamme actuelle :</strong> Apple livre les M5 Pro et M5 Max dans le MacBook Pro depuis mars 2026, et les M6, M5 Pro, M5 Max et M5 Ultra dans le Mac mini et le Mac Studio. Prix de départ sur l\'Apple Store français au 13 décembre 2026 : Mac mini M6 1 049 €, Mac mini M5 Pro 1 999 €, Mac Studio M5 Max 2 999 €, Mac Studio M5 Ultra 6 599 €. Voir les <a href="/fr/local-llms/m5-pro-max-llm-benchmarks">benchmarks M5 Pro vs M5 Max</a>.' },
         ],
         affiliateLinks: [
           {
@@ -847,8 +847,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Le Mac Mini M4 est-il adapté aux LLM locaux ?](/prompt-bites/mac-mini-m4-local-llm) — les configurations Mac Mini M4 et M4 Pro',
           '[Meilleur LLM local pour un Mac à 32 Go de mémoire unifiée](/prompt-bites/best-local-llm-32gb-unified-memory-mac) — dimensionner les modèles selon la mémoire',
           '[Combien de VRAM pour un modèle 70B ?](/prompt-bites/vram-for-70b-model) — pourquoi le plafond de 128 Go du M4 Max compte pour un 70B',
-          '[Guide d\'achat GPU pour les LLM locaux 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — pour quand la mémoire unifiée ne suffit plus et que vous voulez de la VRAM dédiée',
-          '[Benchmarks LLM M5 Pro vs M5 Max 2026](/fr/local-llms/m5-pro-max-llm-benchmarks-2026) — la comparaison de la génération actuelle pour les acheteurs de matériel neuf',
+          '[Guide d\'achat GPU pour les LLM locaux 2026](/power-local-llm/best-gpu-buying-guide-local-llm) — pour quand la mémoire unifiée ne suffit plus et que vous voulez de la VRAM dédiée',
+          '[Benchmarks LLM M5 Pro vs M5 Max 2026](/fr/local-llms/m5-pro-max-llm-benchmarks) — la comparaison de la génération actuelle pour les acheteurs de matériel neuf',
         ],
       },
     },
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'モデルが収まるならM4 Proが割安です。macOSに8GB残すと、48GB機で約40GB、64GBのMac miniで約56GBが使えます。節約する前に、低い速度で作業が足りるか確認してください。',
         ],
         callouts: [
-          { type: 'tip', text: '<strong>現行ラインナップ:</strong> AppleはMacBook Proに2026年3月からM5 Pro/M5 Maxを、Mac miniとMac StudioにM6、M5 Pro、M5 Max、M5 Ultraを搭載しています。2026年12月13日時点の日本のApple Storeの開始価格（税込）: M6のMac mini 149,800円、M5 ProのMac mini 299,800円、M5 MaxのMac Studio 419,800円、M5 UltraのMac Studio 949,800円。詳しくは<a href="/ja/local-llms/m5-pro-max-llm-benchmarks-2026">M5 Pro対M5 Maxのベンチマーク</a>をご覧ください。' },
+          { type: 'tip', text: '<strong>現行ラインナップ:</strong> AppleはMacBook Proに2026年3月からM5 Pro/M5 Maxを、Mac miniとMac StudioにM6、M5 Pro、M5 Max、M5 Ultraを搭載しています。2026年12月13日時点の日本のApple Storeの開始価格（税込）: M6のMac mini 149,800円、M5 ProのMac mini 299,800円、M5 MaxのMac Studio 419,800円、M5 UltraのMac Studio 949,800円。詳しくは<a href="/ja/local-llms/m5-pro-max-llm-benchmarks">M5 Pro対M5 Maxのベンチマーク</a>をご覧ください。' },
         ],
         affiliateLinks: [
           {
@@ -1017,8 +1017,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Mac Mini M4はローカルLLMに向いていますか?](/prompt-bites/mac-mini-m4-local-llm) — M4とM4 Pro Mac Mini構成の比較',
           '[32GB統合メモリMacに最適なローカルLLM](/prompt-bites/best-local-llm-32gb-unified-memory-mac) — メモリに合わせたモデル選択',
           '[70BモデルにどれだけのVRAMが必要?](/prompt-bites/vram-for-70b-model) — M4 Maxの128GB上限が70Bにとって重要な理由',
-          '[2026年版 ローカルLLM向けGPU購入ガイド](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 統合メモリでは足りなくなり、専用VRAMが欲しくなったときに',
-          '[2026年版 M5 Pro対M5 Max LLMベンチマーク](/ja/local-llms/m5-pro-max-llm-benchmarks-2026) — 新品を購入する読者向けの現行世代比較',
+          '[2026年版 ローカルLLM向けGPU購入ガイド](/power-local-llm/best-gpu-buying-guide-local-llm) — 統合メモリでは足りなくなり、専用VRAMが欲しくなったときに',
+          '[2026年版 M5 Pro対M5 Max LLMベンチマーク](/ja/local-llms/m5-pro-max-llm-benchmarks) — 新品を購入する読者向けの現行世代比較',
         ],
       },
     },
@@ -1086,7 +1086,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '모델이 들어간다면 M4 Pro가 더 경제적입니다. macOS에 8GB를 남기면 48GB 기기에서 약 40GB, 64GB Mac mini에서 약 56GB를 쓸 수 있습니다. 낮은 속도로 충분한지 먼저 확인하십시오.',
         ],
         callouts: [
-          { type: 'tip', text: '<strong>현재 라인업:</strong> Apple은 2026년 3월부터 MacBook Pro에 M5 Pro/M5 Max를, Mac mini와 Mac Studio에 M6, M5 Pro, M5 Max, M5 Ultra를 탑재하고 있습니다. 2026년 12월 13일 한국 Apple Store 시작가: M6 Mac mini 1,499,000원, M5 Pro Mac mini 2,990,000원, M5 Max Mac Studio 4,290,000원, M5 Ultra Mac Studio 9,490,000원. <a href="/ko/local-llms/m5-pro-max-llm-benchmarks-2026">M5 Pro 대 M5 Max 벤치마크</a>를 참고하십시오.' },
+          { type: 'tip', text: '<strong>현재 라인업:</strong> Apple은 2026년 3월부터 MacBook Pro에 M5 Pro/M5 Max를, Mac mini와 Mac Studio에 M6, M5 Pro, M5 Max, M5 Ultra를 탑재하고 있습니다. 2026년 12월 13일 한국 Apple Store 시작가: M6 Mac mini 1,499,000원, M5 Pro Mac mini 2,990,000원, M5 Max Mac Studio 4,290,000원, M5 Ultra Mac Studio 9,490,000원. <a href="/ko/local-llms/m5-pro-max-llm-benchmarks">M5 Pro 대 M5 Max 벤치마크</a>를 참고하십시오.' },
         ],
         affiliateLinks: [
           {
@@ -1187,8 +1187,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Mac Mini M4는 로컬 LLM에 좋은가?](/ko/prompt-bites/mac-mini-m4-local-llm) — M4 및 M4 Pro Mac Mini 구성',
           '[32GB 통합 메모리 Mac을 위한 최적의 로컬 LLM](/ko/prompt-bites/best-local-llm-32gb-unified-memory-mac) — 메모리에 맞춰 모델 크기 조정하기',
           '[70B 모델에는 얼마나 많은 VRAM이 필요한가?](/ko/prompt-bites/vram-for-70b-model) — M4 Max의 128GB 한계가 70B에 중요한 이유',
-          '[2026년 로컬 LLM GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 통합 메모리로 부족해져 전용 VRAM이 필요할 때',
-          '[2026년 M5 Pro 대 M5 Max LLM 벤치마크](/ko/local-llms/m5-pro-max-llm-benchmarks-2026) — 새 하드웨어를 구매하는 독자를 위한 현재 세대 비교',
+          '[2026년 로컬 LLM GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — 통합 메모리로 부족해져 전용 VRAM이 필요할 때',
+          '[2026년 M5 Pro 대 M5 Max LLM 벤치마크](/ko/local-llms/m5-pro-max-llm-benchmarks) — 새 하드웨어를 구매하는 독자를 위한 현재 세대 비교',
         ],
       },
     },
@@ -1256,7 +1256,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'O M4 Pro compensa mais se o modelo couber: cerca de 40 GB utilizáveis com 48 GB, ou 56 GB em um Mac mini de 64 GB, reservando 8 GB para o macOS. Confira antes se a velocidade menor atende.',
         ],
         callouts: [
-          { type: 'tip', text: '<strong>Linha atual:</strong> a Apple usa M5 Pro e M5 Max no MacBook Pro desde março de 2026, e M6, M5 Pro, M5 Max e M5 Ultra no Mac mini e no Mac Studio. Preços iniciais na Apple Store do Brasil em 13 de dezembro de 2026: Mac mini M6 R$ 10.799, Mac mini M5 Pro R$ 18.999, Mac Studio M5 Max R$ 30.999, Mac Studio M5 Ultra R$ 69.999. Veja os <a href="/pt/local-llms/m5-pro-max-llm-benchmarks-2026">benchmarks M5 Pro vs M5 Max</a>.' },
+          { type: 'tip', text: '<strong>Linha atual:</strong> a Apple usa M5 Pro e M5 Max no MacBook Pro desde março de 2026, e M6, M5 Pro, M5 Max e M5 Ultra no Mac mini e no Mac Studio. Preços iniciais na Apple Store do Brasil em 13 de dezembro de 2026: Mac mini M6 R$ 10.799, Mac mini M5 Pro R$ 18.999, Mac Studio M5 Max R$ 30.999, Mac Studio M5 Ultra R$ 69.999. Veja os <a href="/pt/local-llms/m5-pro-max-llm-benchmarks">benchmarks M5 Pro vs M5 Max</a>.' },
         ],
         affiliateLinks: [
           {
@@ -1357,8 +1357,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[O Mac Mini M4 É Bom para LLMs Locais?](/prompt-bites/mac-mini-m4-local-llm) — as configurações M4 e M4 Pro do Mac Mini',
           '[Melhor LLM Local para um Mac com 32 GB de Memória Unificada](/prompt-bites/best-local-llm-32gb-unified-memory-mac) — dimensionando modelos para memória',
           '[Quanta VRAM Você Precisa para um Modelo de 70B?](/prompt-bites/vram-for-70b-model) — por que o teto de 128GB do M4 Max importa para 70B',
-          '[Guia de Compra de GPU para LLMs Locais 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — para quando a memória unificada não for suficiente e você quiser VRAM dedicada',
-          '[Benchmarks de LLM M5 Pro vs M5 Max 2026](/pt/local-llms/m5-pro-max-llm-benchmarks-2026) — a comparação da geração atual para quem vai comprar hardware novo',
+          '[Guia de Compra de GPU para LLMs Locais 2026](/power-local-llm/best-gpu-buying-guide-local-llm) — para quando a memória unificada não for suficiente e você quiser VRAM dedicada',
+          '[Benchmarks de LLM M5 Pro vs M5 Max 2026](/pt/local-llms/m5-pro-max-llm-benchmarks) — a comparação da geração atual para quem vai comprar hardware novo',
         ],
       },
     },
@@ -1426,7 +1426,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '只要模型装得下，M4 Pro 更划算：留 8 GB 给 macOS，48 GB 机型约可用 40 GB，64 GB 的 Mac mini 约 56 GB。省钱之前先确认较低的速度够用。',
         ],
         callouts: [
-          { type: 'tip', text: '<strong>现售产品线：</strong>苹果自 2026 年 3 月起在 MacBook Pro 上使用 M5 Pro 和 M5 Max，Mac mini 与 Mac Studio 使用 M6、M5 Pro、M5 Max 和 M5 Ultra。2026 年 12 月 13 日中国大陆 Apple Store 起售价：M6 Mac mini RMB 6,999，M5 Pro Mac mini RMB 12,999，M5 Max Mac Studio RMB 19,999，M5 Ultra Mac Studio RMB 46,999。详见<a href="/zh/local-llms/m5-pro-max-llm-benchmarks-2026">M5 Pro 对比 M5 Max 基准测试</a>。' },
+          { type: 'tip', text: '<strong>现售产品线：</strong>苹果自 2026 年 3 月起在 MacBook Pro 上使用 M5 Pro 和 M5 Max，Mac mini 与 Mac Studio 使用 M6、M5 Pro、M5 Max 和 M5 Ultra。2026 年 12 月 13 日中国大陆 Apple Store 起售价：M6 Mac mini RMB 6,999，M5 Pro Mac mini RMB 12,999，M5 Max Mac Studio RMB 19,999，M5 Ultra Mac Studio RMB 46,999。详见<a href="/zh/local-llms/m5-pro-max-llm-benchmarks">M5 Pro 对比 M5 Max 基准测试</a>。' },
         ],
         affiliateLinks: [
           {
@@ -1527,8 +1527,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Mac Mini M4 适合本地 LLM 吗？](/prompt-bites/mac-mini-m4-local-llm) — M4 和 M4 Pro Mac Mini 配置对比',
           '[32GB 统一内存 Mac 的最佳本地 LLM](/prompt-bites/best-local-llm-32gb-unified-memory-mac) — 按内存规划模型规模',
           '[70B 模型需要多少显存？](/prompt-bites/vram-for-70b-model) — 为什么 M4 Max 的 128GB 上限很重要',
-          '[2026 年本地 LLM GPU 购买指南](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 当统一内存不够用、需要独立显存时',
-          '[2026 年 M5 Pro 对比 M5 Max LLM 基准测试](/zh/local-llms/m5-pro-max-llm-benchmarks-2026) — 为购买全新硬件的读者提供的当前世代对比',
+          '[2026 年本地 LLM GPU 购买指南](/power-local-llm/best-gpu-buying-guide-local-llm) — 当统一内存不够用、需要独立显存时',
+          '[2026 年 M5 Pro 对比 M5 Max LLM 基准测试](/zh/local-llms/m5-pro-max-llm-benchmarks) — 为购买全新硬件的读者提供的当前世代对比',
         ],
       },
     },

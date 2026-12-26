@@ -292,7 +292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Other hosted APIs →** [Together AI](https://www.together.ai/) and [Fireworks](https://fireworks.ai/); see also [best LLM API gateways](/local-llms/best-llm-api-gateway-2026) to route between providers.',
           '**API versus local →** [local LLMs vs cloud APIs](/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-tuning on rented GPUs →** [best LLM fine-tuning frameworks](/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**Run it yourself first →** [how to install Ollama](/local-llms/how-to-install-ollama), and weigh the [build versus rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026), or compare [Runpod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Run it yourself first →** [how to install Ollama](/local-llms/how-to-install-ollama), and weigh the [build versus rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent), or compare [Runpod vs Vast.ai pricing](/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Andere gehostete APIs →** [Together AI](https://www.together.ai/) und [Fireworks](https://fireworks.ai/); siehe auch [beste LLM-API-Gateways](/de/local-llms/best-llm-api-gateway-2026), um zwischen Anbietern zu routen.',
           '**API oder lokal →** [lokale LLMs vs. Cloud-APIs](/de/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-Tuning auf gemieteten GPUs →** [beste LLM-Fine-Tuning-Frameworks](/de/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**Erst selbst betreiben →** [Ollama installieren](/de/local-llms/how-to-install-ollama), und wägen Sie den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ab oder vergleichen Sie die [Preise von Runpod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Erst selbst betreiben →** [Ollama installieren](/de/local-llms/how-to-install-ollama), und wägen Sie den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent) ab oder vergleichen Sie die [Preise von Runpod und Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Autres API hébergées →** [Together AI](https://www.together.ai/) et [Fireworks](https://fireworks.ai/) ; voir aussi les [meilleures passerelles d\'API LLM](/fr/local-llms/best-llm-api-gateway-2026) pour router entre fournisseurs.',
           '**API ou local →** [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-tuning sur des GPU loués →** [meilleurs frameworks de fine-tuning de LLM](/fr/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).',
+          '**L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -1350,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Otras APIs alojadas →** [Together AI](https://www.together.ai/) y [Fireworks](https://fireworks.ai/); consulta también las [mejores pasarelas de API de LLM](/es/local-llms/best-llm-api-gateway-2026) para enrutar entre proveedores.',
           '**API o local →** [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-tuning en GPUs alquiladas →** [mejores frameworks de fine-tuning de LLM](/es/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -1703,7 +1703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ほかのホスト型API →** [Together AI](https://www.together.ai/)と[Fireworks](https://fireworks.ai/)。プロバイダー間でルーティングするなら[おすすめLLM APIゲートウェイ](/ja/local-llms/best-llm-api-gateway-2026)も参照してください。',
           '**APIかローカルか →** [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)。',
           '**レンタルGPUでのファインチューニング →** [おすすめLLMファインチューニングフレームワーク](/ja/local-llms/best-llm-fine-tuning-framework-2026)。',
-          '**まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。',
+          '**まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。',
         ],
       },
       methodology: {
@@ -2056,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**其他托管 API →** [Together AI](https://www.together.ai/) 和 [Fireworks](https://fireworks.ai/)；另见[最佳 LLM API 网关](/zh/local-llms/best-llm-api-gateway-2026)，用于在服务商之间路由。',
           '**API 还是本地 →** [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)。',
           '**在租用的 GPU 上微调 →** [最佳 LLM 微调框架](/zh/local-llms/best-llm-fine-tuning-framework-2026)。',
-          '**先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
+          '**先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
         ],
       },
       methodology: {
@@ -2409,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**다른 호스팅 API →** [Together AI](https://www.together.ai/)와 [Fireworks](https://fireworks.ai/). 업체 간 라우팅은 [최고의 LLM API 게이트웨이](/ko/local-llms/best-llm-api-gateway-2026)도 참조하세요.',
           '**API와 로컬 중 선택 →** [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis).',
           '**대여 GPU에서 파인튜닝 →** [최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.',
+          '**먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.',
         ],
       },
       methodology: {
@@ -2761,7 +2761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Outras APIs hospedadas →** [Together AI](https://www.together.ai/) e [Fireworks](https://fireworks.ai/); veja também os [melhores gateways de API de LLM](/pt/local-llms/best-llm-api-gateway-2026) para rotear entre provedores.',
           '**API ou local →** [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis).',
           '**Fine-tuning em GPUs alugadas →** [melhores frameworks de fine-tuning de LLM](/pt/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {
@@ -3113,7 +3113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**واجهات API مستضافة أخرى ←** [Together AI](https://www.together.ai/) و[Fireworks](https://fireworks.ai/)؛ وانظر أيضًا [أفضل بوابات LLM API](/ar/local-llms/best-llm-api-gateway-2026) للتوجيه بين المزودين.',
           '**API أم محلي ←** [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis).',
           '**الضبط الدقيق على GPU مؤجَّرة ←** [أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026).',
-          '**شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).',
+          '**شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).',
         ],
       },
       methodology: {

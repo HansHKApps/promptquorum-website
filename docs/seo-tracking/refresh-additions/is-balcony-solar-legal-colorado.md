@@ -37,7 +37,7 @@
 - Others describe a stricter standard. The Colorado House Democrats\' press release of May 7, 2026 says "All plug-in solar devices installed must meet the UL 3700 product safety standard." La Plata Electric Association, a cooperative utility, says any system above 391 W needs certification and labelin
 - pv magazine USA reported on December 17, 2026 that Hoymiles says it is the first plug-in solar manufacturer to receive system-level certification against the UL 3700 Outline of Investigation, with CSA Group, a nationally recognized testing laboratory, certifying a defined set of components: a Hoymil
 - The EcoFlow STREAM Ultra, linked here as an example product, appears on EcoFlow\'s US page (read on 22 December 2026) at $1,499 on sale ($1,599 compare-at price) for the standalone unit, with the three bundle variants unavailable in the page\'s product data. A note on the page says plug-in solar ins
-- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
+- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
 - HOAs, Landlords and Utilities: What the Text Says
 - <strong>From January 1, 2027, the Act says "a person shall not directly or indirectly unreasonably prohibit the installation, use, or operation" of a device, and that a covenant or restriction that does so is "unenforceable and void as a matter of public policy."</strong> It also treats a device as 
 - Reasonable limits remain. The Act says "a real property owner may require reasonable restrictions," including prior notice of installation and restrictions related to preventing fire or electrical overload, preventing damage or harm, and the location of the device, and that an owner who lives in a c
@@ -65,7 +65,7 @@
 - Availability is limited and uncertain. La Plata Electric Association said that as of summer 2026 no consumer product met UL 3700, EcoFlow\'s page limits its STREAM Ultra to Utah in its footnotes, and the Hoymiles certificate claim reported on December 17, 2026 is unverified by PromptQuorum. From Jan
 - [Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview
 - [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares
-- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
+- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks
 - [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison
 - [Colorado General Assembly: HB26-1007 bill page](https://leg.colorado.gov/bills/hb26-1007) — status, action dates and effective date, read 22 December 2026
 - [Colorado General Assembly: HB26-1007, Chapter 127 session law](https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download) — enacted text, read 22 December 2026
@@ -120,7 +120,7 @@
 - Andere beschreiben einen strengeren Maßstab. Die Pressemitteilung der Demokraten im Repräsentantenhaus von Colorado vom 7. Mai 2026 gibt an, alle installierten Plug-in-Solargeräte müssten den Sicherheitsstandard UL 3700 erfüllen. Die La Plata Electric Association, ein genossenschaftlicher Versorger,
 - pv magazine USA berichtete am 17. Dezember 2026, Hoymiles gebe an, als erster Hersteller von Plug-in-Solar eine Zertifizierung auf Systemebene nach dem UL 3700 Outline of Investigation erhalten zu haben; die CSA Group, ein national anerkanntes Prüflabor, habe eine festgelegte Kombination aus einem H
 - Das EcoFlow STREAM Ultra, hier als Beispielprodukt verlinkt, stand am 22. Dezember 2026 auf der US-Seite von EcoFlow für die Einzeleinheit mit 1.499 US-Dollar im Angebot (1.599 US-Dollar Vergleichspreis), die drei Bundle-Varianten waren in den Produktdaten der Seite als nicht verfügbar markiert. Ein
-- Hardware-Optionen finden Sie bei den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary h
+- Hardware-Optionen finden Sie bei den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary h
 - HOAs, Vermieter und Versorger: Was der Gesetzestext sagt
 - <strong>Ab dem 1. Januar 2027 darf nach dem Gesetz niemand die Installation, Nutzung oder den Betrieb eines Geräts unmittelbar oder mittelbar unangemessen untersagen, und eine Vereinbarung oder Beschränkung, die dies tut, ist „unenforceable and void as a matter of public policy“.</strong> Das Gesetz
 - Angemessene Grenzen bleiben. Nach dem Gesetz darf ein „real property owner“ angemessene Beschränkungen verlangen, darunter eine vorherige Anzeige der Installation sowie Vorgaben zur Vermeidung von Brand oder elektrischer Überlastung, zur Vermeidung von Schäden und zum Standort des Geräts; und ein Ei
@@ -149,7 +149,7 @@
 - Das Angebot ist begrenzt und unsicher. Die La Plata Electric Association schrieb, im Sommer 2026 habe kein Verbraucherprodukt UL 3700 erfüllt, EcoFlows Seite beschränkt das STREAM Ultra in den Fußnoten auf Utah, und die am 17. Dezember 2026 gemeldete Zertifikatsangabe von Hoymiles hat PromptQuorum n
 - [Plug-in-Solar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states)
 - [Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah)
-- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow, Anker und Zendure im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [Colorado General Assembly: HB26-1007, Gesetzesseite](https://leg.colorado.gov/bills/hb26-1007) — Status, Verfahrensdaten und Inkrafttreten, gelesen am 22. Dezember 2026
 - [Colorado General Assembly: HB26-1007, Session Law Chapter 127](https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download) — verabschiedeter Text, gelesen am 22. Dezember 2026
@@ -204,7 +204,7 @@
 - D’autres décrivent une norme plus stricte. Le communiqué des démocrates de la Chambre du Colorado du 7 mai 2026 indique que tous les appareils solaires enfichables installés doivent respecter la norme de sécurité UL 3700. La Plata Electric Association, une coopérative d’électricité, écrit que tout s
 - pv magazine USA a rapporté le 17 décembre 2026 que Hoymiles se présente comme le premier fabricant de solaire enfichable à recevoir une certification au niveau du système selon l’UL 3700 Outline of Investigation ; CSA Group, un laboratoire d’essai reconnu au niveau national, aurait certifié un ensem
 - L’EcoFlow STREAM Ultra, lié ici comme produit d’exemple, figurait le 22 décembre 2026 sur la page américaine d’EcoFlow à 1 499 dollars en promotion (prix de comparaison 1 599 dollars) pour l’unité seule, les trois variantes en pack étant indisponibles dans les données produit de la page. Une note de
-- Pour les options matérielles, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-ba
+- Pour les options matérielles, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-ba
 - HOA, bailleurs et fournisseurs : ce que dit le texte
 - <strong>À partir du 1er janvier 2027, selon la loi, personne ne peut, directement ou indirectement, interdire de manière déraisonnable l’installation, l’usage ou le fonctionnement d’un appareil, et une clause ou restriction qui le fait est « unenforceable and void as a matter of public policy ».</st
 - Des limites raisonnables subsistent. La loi dit qu’un « real property owner » peut exiger des restrictions raisonnables, dont un préavis d’installation et des restrictions liées à la prévention d’un incendie ou d’une surcharge électrique, à la prévention de dommages et à l’emplacement de l’appareil 
@@ -233,7 +233,7 @@
 - L’offre est limitée et incertaine. La Plata Electric Association écrivait qu’à l’été 2026 aucun produit grand public ne satisfaisait l’UL 3700, la page d’EcoFlow limite le STREAM Ultra à l’Utah dans ses notes de bas de page, et l’annonce de certificat de Hoymiles rapportée le 17 décembre 2026 n’a pa
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states)
 - [Le solaire de balcon est-il légal dans l’Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah)
-- [Meilleures batteries domestiques de solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [Meilleures batteries domestiques de solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow, Anker et Zendure comparés](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [Colorado General Assembly : HB26-1007, page du projet de loi](https://leg.colorado.gov/bills/hb26-1007) — statut, dates des actions et entrée en vigueur, lu le 22 décembre 2026
 - [Colorado General Assembly : HB26-1007, loi de session Chapter 127](https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download) — texte adopté, lu le 22 décembre 2026
@@ -280,7 +280,7 @@
 - より厳しい基準を述べる情報もあります。コロラド州下院民主党の2026年5月7日付の発表文は、設置されるすべてのプラグイン式太陽光機器はUL 3700製品安全規格を満たさなければならないとしています。協同組合型の電力会社であるLa Plata Electric Associationは、391Wを超えるシステムはNRTLによってUL 3700規格に従って認証・表示されなければならないとし、2026年夏について「NO CONSUMER PRODUCT MEETS THESE STANDARDS」と付け加えています。CBS Colorado（2026年6月10日改訂）は、メーカーが大型システムの多く
 - pv magazine USAは2026年12月17日に、Hoymilesが「UL 3700 Outline of Investigation」に基づくシステム単位の認証をプラグイン式太陽光メーカーとして初めて受けたと述べていると報じました。全米で認められた試験機関であるCSA Groupが、Hoymiles HiFlow Proマイクロインバーター、200Wのフレキシブルモジュール、インラインGFCI、専用分岐回路がない場合の分岐回路用過電流保護装置という限定された構成を認証したとされています。記事はコロラド州に触れておらず、PromptQuorumは証明書を確認していません。特定の証明書が
 - ここで例として紹介するEcoFlow STREAM Ultraは、2026年12月22日に読み取ったEcoFlow米国ページでは、単体が1,499ドルのセール価格（比較価格1,599ドル）で、3種類のバンドルはページの製品データ上で購入不可でした。ページの注記は、この製品のプラグイン式太陽光の設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で許可されている（「currently permitted」）としていますが、脚注は製品の販売とプラグアンドプレイでの設置をユタ州に限っており、FAQは自己設置が「only available in Utah, USA now」としています。Ec
-- ハードウェアの選択肢については、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの最新のおすすめ</a>や、<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご
+- ハードウェアの選択肢については、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの最新のおすすめ</a>や、<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご
 - <strong>法律は、2027年1月1日以降、何人も機器の設置・使用・運用を直接または間接に不当に禁止してはならず、そうした規約や制限は「unenforceable and void as a matter of public policy」であるとしています。</strong>また、機器をコロラド州の共同住宅コミュニティ法（common interest communities、C.R.S. 38-33.3-106.7）にいう「energy efficiency measure」として扱い、不動産所有者は共同住宅コミュニティの「limited common element」に設置できるとし
 - 合理的な制限は残ります。法律は、「real property owner」が合理的な制限を求めることができるとし、設置の事前通知、火災や電気的な過負荷の防止、損害の防止、機器の設置場所に関する制限を挙げています。共同住宅コミュニティに住んで機器を設置する所有者は、機器を自分の住戸、またはその住戸だけに付属するバルコニー、デッキ、パティオに合理的に固定するよう求められる場合があり、機器の設置・維持・撤去に関するすべての責任と費用を負うことがあり、関連する責任や費用についてコミュニティの管理組合や他の所有者を補償するよう求められる場合があります。条文は設置する人と制限を定められる人の両方に「rea
 - 電力会社については、法律は、小売電力サービスまたは卸売エネルギーの事業者は、顧客に承認の取得、手数料の支払い、機器のUL認証に組み込まれたもの以外の制御装置や機器の設置を求めてはならないが、機器の存在と容量（キロワット）を通知するよう求めることはでき、機器による損害や傷害について事業者は責任を負わないとしています。La Plata Electric Associationは、会員は「must notify LPEA」であり、これらのシステムは「NOT eligible for net-metering」だとしています。PromptQuorumが読んだ法律の条文には、機器が輸出した電力に対するク
@@ -304,7 +304,7 @@
 - 入手性は限られており、不確かです。La Plata Electric Associationは2026年夏の時点でUL 3700を満たす消費者向け製品はなかったとし、EcoFlowのページは脚注でSTREAM Ultraをユタ州に限っています。2026年12月17日に報じられたHoymilesの証明書の主張は、PromptQuorumでは未確認です。2027年1月1日から、法律は391Wを超える機器をUL表示・認証なしにコロラド州で販売、リース、賃貸することを禁じています。
 - [米国の州別プラグイン式太陽光の法律](/ja/balcony-solar/balcony-solar-legal-us-states)
 - [ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah)
-- [米国向けバルコニーソーラー用ホームバッテリーのおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [米国向けバルコニーソーラー用ホームバッテリーのおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow・Anker・Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [コロラド州議会：HB26-1007法案ページ](https://leg.colorado.gov/bills/hb26-1007) — 状況、手続きの日付、施行日、2026年12月22日に読み取り
 - [コロラド州議会：HB26-1007第127章 法律集](https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download) — 成立した条文、2026年12月22日に読み取り
@@ -347,7 +347,7 @@
 - 也有人描述了更严格的标准。科罗拉多州众议院民主党2026年5月7日的新闻稿称，所有安装的即插即用太阳能设备必须符合UL 3700产品安全标准。合作制电力公司La Plata Electric Association称，任何超过391瓦的系统必须由NRTL按UL 3700标准认证并标识，并就2026年夏季补充说：“NO CONSUMER PRODUCT MEETS THESE STANDARDS”。CBS Colorado（2026年6月10日修订）报道，制造商仍在努力让许多较大的系统按新的电气安全标准通过认证。
 - pv magazine USA于2026年12月17日报道，Hoymiles称自己是首家获得UL 3700 Outline of Investigation系统级认证的即插即用太阳能制造商；据称全国认可的检测实验室CSA Group认证了一组限定的组件：一台Hoymiles HiFlow Pro微型逆变器、一块200瓦柔性组件、一个串联GFCI装置，以及在没有专用支路时的一个支路过流保护装置。该文章没有提到科罗拉多州，PromptQuorum也没有核实该证书。某一证书是否满足科罗拉多州的认证要求，应向制造商、检测实验室和持证电工询问。
 - EcoFlow STREAM Ultra在此作为示例产品链接。PromptQuorum在2026年12月22日读取的EcoFlow美国页面上，单机标价1,499美元促销价（对比价1,599美元），三个套装版本在页面的产品数据中显示为不可购买。页面上的一条说明称，该产品的即插即用太阳能安装目前在犹他州、马里兰州、康涅狄格州和科罗拉多州获准（“currently permitted”），而页面脚注把该产品的销售和即插即用安装限定在犹他州，常见问题称自行安装“only available in Utah, USA now”。EcoFlow 2026年6月30日的博客称，其STREAM产品“curre
-- 关于硬件选择，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通的产品链接，并不表示任何套装已在科罗拉多
+- 关于硬件选择，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通的产品链接，并不表示任何套装已在科罗拉多
 - <strong>自2027年1月1日起，该法规定任何人不得直接或间接地不合理禁止设备的安装、使用或运行，做出此类禁止的约定或限制属于“unenforceable and void as a matter of public policy”。</strong>该法还把设备视为科罗拉多州共同利益社区法（common interest communities，C.R.S. 38-33.3-106.7）所称的“energy efficiency measure”，并规定房地产所有人可以把设备安装在共同利益社区的“limited common element”上。PromptQuorum没有读取第38-
 - 合理的限制仍然存在。该法规定，“real property owner”可以要求合理的限制，包括安装前通知，以及与防止火灾或电气过载、防止损坏或伤害和设备位置有关的限制；居住在共同利益社区并安装设备的所有人，可能被要求把设备合理固定在其住宅单元上，或固定在仅服务于该单元的阳台、露台或庭院上，并可能对与设备安装、维护或拆除相关的全部责任和费用负责，并被要求就相关责任或费用向社区协会和其他所有人作出赔偿。文本对安装的人和可以设定限制的人都使用“real property owner”，没有明确提到房东、租户或租约，因此PromptQuorum无法从该法确认租赁单元适用什么规定。Colorado S
 - 关于电力公司，该法规定，零售电力服务或批发能源提供商不得要求客户获得其批准、支付费用，或安装超出设备UL认证中已集成部分的额外控制装置或设备，但可以要求客户通知设备的存在和容量（千瓦），并且提供商不对设备造成的损坏或伤害负责。La Plata Electric Association称其会员“must notify LPEA”，并称这些系统“NOT eligible for net-metering”；PromptQuorum读取的法律文本中没有为设备输出的电能设置抵扣。市政电力公司Colorado Springs Utilities称，对符合条件的设备不要求批准也不收费，392至1,920瓦
@@ -366,7 +366,7 @@
 - 供应有限且不确定。La Plata Electric Association称，2026年夏季没有消费产品达到UL 3700，EcoFlow的页面在脚注中把STREAM Ultra限定在犹他州，2026年12月17日报道的Hoymiles证书说法PromptQuorum尚未核实。自2027年1月1日起，该法禁止在科罗拉多州销售、租赁或出租未经UL标识和认证的391瓦以上设备。
 - [美国各州即插即用太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states)
 - [犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah)
-- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [科罗拉多州议会：HB26-1007法案页面](https://leg.colorado.gov/bills/hb26-1007) — 状态、行动日期和生效日期，2026年12月22日读取
 - [科罗拉多州议会：HB26-1007第127章会期法](https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download) — 已通过的文本，2026年12月22日读取
@@ -420,7 +420,7 @@
 - Otros describen una norma más estricta. El comunicado de los demócratas de la Cámara de Colorado del 7 de mayo de 2026 afirma que todos los dispositivos solares enchufables instalados deben cumplir la norma de seguridad UL 3700. La Plata Electric Association, una cooperativa eléctrica, escribe que t
 - pv magazine USA informó el 17 de diciembre de 2026 de que Hoymiles dice ser el primer fabricante de solar enchufable en recibir una certificación a nivel de sistema según el UL 3700 Outline of Investigation; CSA Group, un laboratorio de pruebas reconocido a nivel nacional, habría certificado un conj
 - El EcoFlow STREAM Ultra, enlazado aquí como producto de ejemplo, aparecía el 22 de diciembre de 2026 en la página de EcoFlow para EE. UU. a 1.499 dólares en oferta (1.599 dólares de precio de comparación) para la unidad individual, con las tres variantes en paquete no disponibles en los datos de pro
-- Para opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" 
+- Para opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" 
 - HOA, arrendadores y compañías eléctricas: qué dice el texto
 - <strong>Desde el 1 de enero de 2027, según la ley, nadie puede prohibir de forma irrazonable, directa o indirectamente, la instalación, el uso o el funcionamiento de un dispositivo, y un pacto o restricción que lo haga es «unenforceable and void as a matter of public policy».</strong> La ley también
 - Siguen existiendo límites razonables. La ley dice que un «real property owner» puede exigir restricciones razonables, entre ellas el aviso previo de la instalación y restricciones relacionadas con evitar incendios o sobrecargas eléctricas, evitar daños y la ubicación del dispositivo; y que un propie
@@ -450,7 +450,7 @@
 - La disponibilidad es limitada e incierta. La Plata Electric Association escribió que en el verano de 2026 ningún producto de consumo cumplía UL 3700, la página de EcoFlow limita el STREAM Ultra a Utah en sus notas al pie, y la afirmación sobre el certificado de Hoymiles que se informó el 17 de dicie
 - [Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states)
 - [¿Es legal la energía solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah)
-- [Mejores baterías domésticas de solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [Mejores baterías domésticas de solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow, Anker y Zendure comparados](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [Colorado General Assembly: HB26-1007, página del proyecto de ley](https://leg.colorado.gov/bills/hb26-1007) — estado, fechas de trámite y entrada en vigor, leído el 22 de diciembre de 2026
 - [Colorado General Assembly: HB26-1007, ley de sesión Chapter 127](https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download) — texto aprobado, leído el 22 de diciembre de 2026
@@ -505,7 +505,7 @@
 - Outros descrevem um padrão mais rígido. O comunicado dos democratas da Câmara do Colorado de 7 de maio de 2026 afirma que todos os dispositivos solares plug-in instalados devem atender à norma de segurança UL 3700. A La Plata Electric Association, uma cooperativa de energia, escreve que qualquer sis
 - A pv magazine USA informou em 17 de dezembro de 2026 que a Hoymiles diz ser a primeira fabricante de solar plug-in a receber uma certificação em nível de sistema segundo o UL 3700 Outline of Investigation; a CSA Group, um laboratório de testes reconhecido nacionalmente, teria certificado um conjunto
 - O EcoFlow STREAM Ultra, linkado aqui como produto de exemplo, aparecia em 22 de dezembro de 2026 na página dos EUA da EcoFlow a US$ 1.499 em promoção (US$ 1.599 de preço de comparação) para a unidade avulsa, com as três variantes em pacote indisponíveis nos dados de produto da página. Uma nota da pá
-- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
+- Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
 - HOAs, locadores e concessionárias: o que diz o texto
 - <strong>A partir de 1º de janeiro de 2027, segundo a lei, ninguém pode proibir de forma irrazoável, direta ou indiretamente, a instalação, o uso ou a operação de um dispositivo, e uma cláusula ou restrição que o faça é «unenforceable and void as a matter of public policy».</strong> A lei também trat
 - Limites razoáveis continuam existindo. A lei diz que um «real property owner» pode exigir restrições razoáveis, incluindo aviso prévio da instalação e restrições relacionadas a evitar incêndio ou sobrecarga elétrica, evitar danos e o local do dispositivo; e que um proprietário que mora em uma comuni
@@ -535,7 +535,7 @@
 - A disponibilidade é limitada e incerta. A La Plata Electric Association escreveu que no verão de 2026 nenhum produto de consumo atendia à UL 3700, a página da EcoFlow limita o STREAM Ultra a Utah nas notas de rodapé, e a afirmação sobre o certificado da Hoymiles informada em 17 de dezembro de 2026 n
 - [Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states)
 - [A energia solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah)
-- [Melhores baterias residenciais de solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [Melhores baterias residenciais de solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow, Anker e Zendure comparados](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [Colorado General Assembly: HB26-1007, página do projeto de lei](https://leg.colorado.gov/bills/hb26-1007) — situação, datas de tramitação e vigência, lido em 22 de dezembro de 2026
 - [Colorado General Assembly: HB26-1007, lei de sessão Chapter 127](https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download) — texto aprovado, lido em 22 de dezembro de 2026
@@ -589,7 +589,7 @@
 - ويصف آخرون معيارًا أشد. يفيد بيان ديمقراطيي مجلس نواب كولورادو في 7 مايو 2026 بأن جميع أجهزة الطاقة الشمسية بالقابس المركّبة يجب أن تستوفي معيار السلامة UL 3700. وتكتب La Plata Electric Association، وهي شركة كهرباء تعاونية، أن أي نظام يتجاوز 391 واط يجب أن يكون معتمدًا وموسومًا من NRTL وفق معيار UL 
 - أفادت pv magazine USA في 17 ديسمبر 2026 بأن Hoymiles تقول إنها أول مصنّع للطاقة الشمسية بالقابس يحصل على اعتماد على مستوى النظام وفق UL 3700 Outline of Investigation؛ وتفيد التقارير بأن CSA Group، وهي مختبر اختبار معترف به وطنيًا، اعتمدت مجموعة محددة من المكونات: عاكس صغير Hoymiles HiFlow Pro، ووحدة
 - ظهر جهاز EcoFlow STREAM Ultra، المرتبط هنا كمنتج مثال، في صفحة EcoFlow الأمريكية التي قرأها PromptQuorum في 22 ديسمبر 2026 بسعر 1,499 دولارًا بعد تخفيض (سعر المقارنة 1,599 دولارًا) للوحدة المنفردة، مع عدم توفر متغيرات الحزم الثلاثة في بيانات المنتج في الصفحة. وتقول ملاحظة في الصفحة إن تركيب الطاقة ا
-- لخيارات الأجهزة، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أحدث ترشيحات بطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underlin
+- لخيارات الأجهزة، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">أحدث ترشيحات بطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underlin
 - جمعيات HOA والمؤجّرين وشركات الكهرباء: ما يقوله النص
 - <strong>من 1 يناير 2027، يقول القانون إنه لا يجوز لأي شخص، مباشرةً أو بصورة غير مباشرة، أن يمنع على نحو غير معقول تركيب جهاز أو استخدامه أو تشغيله، وإن أي اتفاق أو قيد يفعل ذلك «unenforceable and void as a matter of public policy».</strong> ويعامل القانون الجهاز أيضًا بوصفه «energy efficiency measur
 - وتبقى حدود معقولة. يقول القانون إن «real property owner» يجوز له طلب قيود معقولة، منها الإخطار المسبق بالتركيب والقيود المتعلقة بمنع الحريق أو الحمل الكهربائي الزائد ومنع الضرر وموقع الجهاز؛ وإن المالك الذي يسكن في مجتمع من هذا النوع ويركّب جهازًا قد يُطلب منه تثبيته بصورة معقولة في وحدته أو في شرفة
@@ -619,7 +619,7 @@
 - التوافر محدود وغير مؤكد. كتبت La Plata Electric Association أن أي منتج استهلاكي لم يستوفِ UL 3700 في صيف 2026، وتقصر صفحة EcoFlow جهاز STREAM Ultra على يوتا في الحواشي، ولم يتحقق PromptQuorum من ادعاء شهادة Hoymiles الذي نُشر في 17 ديسمبر 2026. ومن 1 يناير 2027 يمنع القانون بيع جهاز يتجاوز 391 واط أ
 - [قوانين الطاقة الشمسية بالقابس حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states)
 - [هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah)
-- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us)
 - [مقارنة EcoFlow وAnker وZendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [الجمعية العامة لكولورادو: صفحة مشروع HB26-1007](https://leg.colorado.gov/bills/hb26-1007) — الحالة وتواريخ الإجراءات وتاريخ السريان، قُرئ في 22 ديسمبر 2026
 - [الجمعية العامة لكولورادو: HB26-1007، قانون الدورة الفصل 127](https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download) — النص المعتمد، قُرئ في 22 ديسمبر 2026
@@ -667,7 +667,7 @@
 - 더 엄격한 기준을 설명하는 곳도 있습니다. 콜로라도주 하원 민주당의 2026년 5월 7일 보도자료는 설치되는 모든 플러그인 태양광 기기가 UL 3700 제품 안전 표준을 충족해야 한다고 밝힙니다. 협동조합형 전력회사인 La Plata Electric Association은 391W를 넘는 시스템이 UL 3700 표준에 따라 NRTL의 인증과 표시를 받아야 한다고 쓰고, 2026년 여름에 대해 「NO CONSUMER PRODUCT MEETS THESE STANDARDS」라고 덧붙입니다. CBS Colorado(2026년 6월 10일 
 - pv magazine USA는 2026년 12월 17일에 Hoymiles가 UL 3700 Outline of Investigation에 따른 시스템 수준 인증을 플러그인 태양광 제조사 가운데 처음 받았다고 밝혔다고 보도했습니다. 전국적으로 인정받는 시험기관인 CSA Group이 Hoymiles HiFlow Pro 마이크로인버터, 200W 플렉시블 모듈, 인라인 GFCI 장치, 전용 분기 회로가 없을 때의 분기 회로 과전류 장치로 이루어진 특정 구성을 인증했다는 내용입니다. 기사는 콜로라도주를 언급하지 않으며, PromptQuorum
 - 예시 제품으로 연결한 EcoFlow STREAM Ultra는 PromptQuorum이 2026년 12월 22일에 읽은 EcoFlow 미국 페이지에서 단품이 1,499달러 할인가(비교 가격 1,599달러)였고, 번들 변형 3종은 페이지의 제품 데이터에서 구매 불가로 표시되었습니다. 페이지의 한 안내문은 이 제품의 플러그인 태양광 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다(「currently permitted」)고 하지만, 각주는 제품의 판매와 플러그 앤드 플레이 설치를 유타로 한정하고 FAQ는 자체 설치가 「onl
-- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국용 발코니 태양광 가정용 배터리 최신 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 이는 일
+- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">미국용 발코니 태양광 가정용 배터리 최신 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 이는 일
 - HOA, 임대인, 전력회사: 조문이 말하는 내용
 - <strong>법은 2027년 1월 1일부터 누구도 기기의 설치, 사용, 운영을 직접 또는 간접적으로 부당하게 금지해서는 안 되며, 그렇게 하는 약정이나 제한은 「unenforceable and void as a matter of public policy」라고 정합니다.</strong> 또한 기기를 콜로라도주 공동체 이익 커뮤니티법(common interest communities, C.R.S. 38-33.3-106.7)에 따른 「energy efficiency measure」로 취급하고, 부동산 소유자가 공동체 이익 커뮤니티의 「
 - 합리적인 제한은 남아 있습니다. 법은 「real property owner」가 합리적인 제한을 요구할 수 있다고 하며, 설치 사전 통지, 화재나 전기 과부하 방지, 손상 방지, 기기 위치에 관한 제한을 예로 듭니다. 공동체 이익 커뮤니티에 거주하며 기기를 설치하는 소유자는 기기를 자기 세대, 또는 그 세대만 사용하는 발코니, 데크, 파티오에 합리적으로 고정하도록 요구받을 수 있고, 설치·유지·철거와 관련된 모든 책임과 비용을 질 수 있고, 관련 책임이나 비용에 대해 커뮤니티 관리 조합과 다른 소유자를 면책하도록 요구받을 수 있습니다
@@ -695,7 +695,7 @@
 - 입수 가능성은 제한적이고 불확실합니다. La Plata Electric Association은 2026년 여름에 UL 3700을 충족한 소비자 제품이 없었다고 썼고, EcoFlow 페이지는 각주에서 STREAM Ultra를 유타로 한정하며, 2026년 12월 17일 보도된 Hoymiles의 인증서 주장은 PromptQuorum이 확인하지 않았습니다. 2027년 1월 1일부터 법은 UL 표시·등재가 없는 391W 초과 기기를 콜로라도주에서 판매, 리스, 임대하는 것을 금지합니다.
 - [미국 주별 플러그인 태양광 법률](/ko/balcony-solar/balcony-solar-legal-us-states)
 - [유타주에서 발코니 태양광은 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah)
-- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow·Anker·Zendure 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [콜로라도주 의회: HB26-1007 법안 페이지](https://leg.colorado.gov/bills/hb26-1007) — 상태, 절차 일자, 시행일, 2026년 12월 22일에 읽음
 - [콜로라도주 의회: HB26-1007 제127장 회기법](https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download) — 제정된 조문, 2026년 12월 22일에 읽음

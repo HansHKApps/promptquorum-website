@@ -384,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Best Local LLM Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android-2026) — the Android app roundup, including Maid, MLC Chat, and PocketPal AI.',
+          '[Best Local LLM Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android) — the Android app roundup, including Maid, MLC Chat, and PocketPal AI.',
           '[PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — a free, open-source alternative that also covers iPhone and iPad.',
           '[Private LLM Review](/power-local-llm/private-llm-review) — a paid, closed-source, Apple-only alternative with a larger built-in model catalog.',
           '[Enclave AI Review](/power-local-llm/enclave-ai-review) — an Apple-only alternative with Siri and Shortcuts automation.',
@@ -804,7 +804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Die besten lokalen KI-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android-2026) — die Android-App-Übersicht, u. a. mit Maid, MLC Chat und PocketPal AI.',
+          '[Die besten lokalen KI-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android) — die Android-App-Übersicht, u. a. mit Maid, MLC Chat und PocketPal AI.',
           '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — eine kostenlose, quelloffene Alternative, die zusätzlich iPhone und iPad abdeckt.',
           '[Private-LLM-Rezension](/de/power-local-llm/private-llm-review) — eine kostenpflichtige, Closed-Source-Alternative nur für Apple mit größerem integriertem Modellkatalog.',
           '[Enclave-AI-Rezension](/de/power-local-llm/enclave-ai-review) — eine reine Apple-Alternative mit Siri- und Shortcuts-Automatisierung.',
@@ -1224,11 +1224,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Las mejores apps de LLM local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android-2026) — el resumen de apps de Android, incluyendo Maid, MLC Chat y PocketPal AI.',
+          '[Las mejores apps de LLM local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android) — el resumen de apps de Android, incluyendo Maid, MLC Chat y PocketPal AI.',
           '[Reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — una alternativa gratuita y de código abierto que también cubre iPhone y iPad.',
           '[Reseña de Private LLM](/es/power-local-llm/private-llm-review) — una alternativa de pago, de código cerrado y exclusiva de Apple con un catálogo de modelos integrado más amplio.',
           '[Reseña de Enclave AI](/es/power-local-llm/enclave-ai-review) — una alternativa exclusiva de Apple con automatización mediante Siri y Atajos.',
-          '[Las mejores apps de LLM local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android-2026) — el resumen de apps de Android, incluyendo Maid, MLC Chat y PocketPal AI.',
+          '[Las mejores apps de LLM local para Android en 2026](/es/power-local-llm/best-local-llm-apps-android) — el resumen de apps de Android, incluyendo Maid, MLC Chat y PocketPal AI.',
         ],
       },
     },
@@ -1644,7 +1644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Les meilleures applications de LLM local pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android-2026) — le panorama des applications Android, dont Maid, MLC Chat et PocketPal AI.',
+          '[Les meilleures applications de LLM local pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android) — le panorama des applications Android, dont Maid, MLC Chat et PocketPal AI.',
           '[Test de PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — une alternative gratuite et open source qui couvre aussi iPhone et iPad.',
           '[Test de Private LLM](/fr/power-local-llm/private-llm-review) — une alternative payante, à code fermé, exclusive à Apple, avec un catalogue de modèles intégré plus large.',
           '[Test d\'Enclave AI](/fr/power-local-llm/enclave-ai-review) — une alternative réservée à Apple avec automatisation Siri et Raccourcis.',
@@ -2064,7 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[2026年版 Android向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026) — Maid、MLC Chat、PocketPal AIなどを含むAndroidアプリまとめ。',
+          '[2026年版 Android向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android) — Maid、MLC Chat、PocketPal AIなどを含むAndroidアプリまとめ。',
           '[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — iPhoneとiPadもカバーする、無料でオープンソースの代替アプリ。',
           '[Private LLMレビュー](/ja/power-local-llm/private-llm-review) — より大きな内蔵モデルカタログを持つ、有料でクローズドソースのApple専用代替アプリ。',
           '[Enclave AIレビュー](/ja/power-local-llm/enclave-ai-review) — SiriとShortcutsによる自動化を備えたApple専用の代替アプリ。',
@@ -2485,7 +2485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Os melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android-2026) — o panorama de apps Android, incluindo Maid, MLC Chat e PocketPal AI.',
+          '[Os melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android) — o panorama de apps Android, incluindo Maid, MLC Chat e PocketPal AI.',
           '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — uma alternativa gratuita e de código aberto que também cobre iPhone e iPad.',
           '[Análise do Private LLM](/pt/power-local-llm/private-llm-review) — uma alternativa paga, de código fechado, exclusiva para Apple, com um catálogo de modelos embutido maior.',
           '[Análise do Enclave AI](/pt/power-local-llm/enclave-ai-review) — uma alternativa exclusiva da Apple com automação via Siri e Atalhos.',
@@ -2905,7 +2905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[أفضل تطبيقات النماذج اللغوية المحلية لأندرويد في 2026](/ar/power-local-llm/best-local-llm-apps-android-2026) — قائمة بتطبيقات Android، تشمل Maid وMLC Chat وPocketPal AI.',
+          '[أفضل تطبيقات النماذج اللغوية المحلية لأندرويد في 2026](/ar/power-local-llm/best-local-llm-apps-android) — قائمة بتطبيقات Android، تشمل Maid وMLC Chat وPocketPal AI.',
           '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — بديل مجاني ومفتوح المصدر يغطي أيضًا iPhone وiPad.',
           '[مراجعة Private LLM](/ar/power-local-llm/private-llm-review) — بديل مدفوع ومغلق المصدر وحصري لـApple بفهرس نماذج مدمج أكبر.',
           '[مراجعة Enclave AI](/ar/power-local-llm/enclave-ai-review) — بديل مخصص لأجهزة Apple فقط مع أتمتة عبر Siri وShortcuts.',
@@ -3325,7 +3325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[2026 年 Android 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-android-2026) —— Android 应用汇总,包括 Maid、MLC Chat 和 PocketPal AI。',
+          '[2026 年 Android 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-android) —— Android 应用汇总,包括 Maid、MLC Chat 和 PocketPal AI。',
           '[PocketPal AI 评测](/zh/power-local-llm/pocketpal-ai-review) —— 一款免费开源的替代应用,同时覆盖 iPhone 和 iPad。',
           '[Private LLM 评测](/zh/power-local-llm/private-llm-review) —— 一款付费、闭源、仅限 Apple 的替代应用,内置更大的模型目录。',
           '[Enclave AI 评测](/zh/power-local-llm/enclave-ai-review) —— 一款仅限 Apple 的替代应用,支持 Siri 与 Shortcuts 自动化。',
@@ -3746,7 +3746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[2026년 Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026) — Maid, MLC Chat, PocketPal AI를 포함한 Android 앱 총정리.',
+          '[2026년 Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android) — Maid, MLC Chat, PocketPal AI를 포함한 Android 앱 총정리.',
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — iPhone과 iPad도 함께 다루는 무료 오픈소스 대안.',
           '[Private LLM 리뷰](/ko/power-local-llm/private-llm-review) — 더 큰 내장 모델 카탈로그를 갖춘 유료, 클로즈드소스, Apple 전용 대안.',
           '[Enclave AI 리뷰](/ko/power-local-llm/enclave-ai-review) — Siri 및 Shortcuts 자동화를 갖춘 Apple 전용 대안.',

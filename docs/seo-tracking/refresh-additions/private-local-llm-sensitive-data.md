@@ -54,7 +54,7 @@
 - Little up-front cost. Pay per token or per seat, so cost grows with use.
 - A breach of your own server is your responsibility.
 - Duties are shared by contract; you stay responsible as controller or covered entity.
-- If on-premises is too restrictive, [EU cloud GPU providers with GDPR terms →](/local-llms/eu-cloud-gpu-gdpr-2026) are a middle path when you need cloud scale.
+- If on-premises is too restrictive, [EU cloud GPU providers with GDPR terms →](/local-llms/eu-cloud-gpu-gdpr) are a middle path when you need cloud scale.
 - How to Audit a Local AI Setup for Data Privacy
 - A local AI data privacy audit checks where prompts, files and logs go, not only where the model runs. These steps are based on vendor documentation; PromptQuorum has not tested these tools with a network capture.
 - **List the data paths:** prompts, uploaded files, chat history, embeddings, logs, backups and any connected tools.
@@ -167,7 +167,7 @@
 - Poco coste inicial. Pagas por token o por usuario, así que crece con el uso.
 - Una brecha en tu propio servidor es responsabilidad tuya.
 - Las obligaciones se reparten por contrato; sigues siendo responsable del tratamiento o entidad cubierta.
-- Si el despliegue local es demasiado restrictivo, los [proveedores de GPU en la nube de la UE con condiciones GDPR →](/es/local-llms/eu-cloud-gpu-gdpr-2026) son una vía intermedia cuando necesitas escala.
+- Si el despliegue local es demasiado restrictivo, los [proveedores de GPU en la nube de la UE con condiciones GDPR →](/es/local-llms/eu-cloud-gpu-gdpr) son una vía intermedia cuando necesitas escala.
 - Cómo auditar la privacidad de datos de una IA local
 - Una auditoría de privacidad de IA local comprueba adónde van prompts, archivos y registros, no solo dónde se ejecuta el modelo. Estos pasos se basan en la documentación de los proveedores; PromptQuorum no ha probado estas herramientas con una captura de red.
 - **Enumera las rutas de datos:** prompts, archivos subidos, historial de chat, embeddings, registros, copias de seguridad y herramientas conectadas.
@@ -280,7 +280,7 @@
 - تكلفة أولية قليلة. الدفع لكل رمز أو مستخدم فتزيد مع الاستخدام.
 - أي تسرب من خادمك مسؤوليتك.
 - تُقسَّم الواجبات تعاقديًا، وتبقى مسؤولًا بصفتك المتحكم أو الجهة المشمولة.
-- إذا كان النشر المحلي مقيِّدًا جدًا، فإن [مزوّدي GPU السحابي في الاتحاد الأوروبي بشروط GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) خيار وسط عند الحاجة إلى التوسع.
+- إذا كان النشر المحلي مقيِّدًا جدًا، فإن [مزوّدي GPU السحابي في الاتحاد الأوروبي بشروط GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr) خيار وسط عند الحاجة إلى التوسع.
 - كيف تدقّق خصوصية البيانات في ذكاء اصطناعي محلي
 - يتحقق تدقيق خصوصية الذكاء الاصطناعي المحلي من وجهة المطالبات والملفات والسجلات، لا من مكان تشغيل النموذج فقط. تستند هذه الخطوات إلى وثائق المطورين؛ ولم تختبر PromptQuorum هذه الأدوات بالتقاط حركة الشبكة.
 - **احصر مسارات البيانات:** المطالبات والملفات المرفوعة وسجل المحادثات والتضمينات والسجلات والنسخ الاحتياطية والأدوات المتصلة.
@@ -393,7 +393,7 @@
 - Responsabilidade por vazamento
 - Um vazamento no seu servidor é sua responsabilidade.
 - Deveres são divididos por contrato; você segue como controlador ou entidade coberta.
-- Se o ambiente próprio for restritivo demais, [provedores de GPU em nuvem da UE com termos GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) são um meio-termo quando você precisa de escala.
+- Se o ambiente próprio for restritivo demais, [provedores de GPU em nuvem da UE com termos GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr) são um meio-termo quando você precisa de escala.
 - Como auditar a privacidade de dados de uma IA local
 - Uma auditoria de privacidade de IA local verifica para onde vão prompts, arquivos e logs, não só onde o modelo roda. Estes passos se baseiam na documentação dos fornecedores; a PromptQuorum não testou essas ferramentas com captura de rede.
 - **Liste os caminhos dos dados:** prompts, arquivos enviados, histórico, embeddings, logs, backups e ferramentas conectadas.
@@ -508,7 +508,7 @@
 - Responsabilité en cas de fuite
 - Une fuite sur votre serveur relève de votre responsabilité.
 - Les obligations sont partagées par contrat ; vous restez responsable du traitement ou entité couverte.
-- Si le sur site est trop contraignant, les [fournisseurs de GPU cloud de l\'UE avec conditions RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) offrent une voie intermédiaire pour passer à l\'échelle.
+- Si le sur site est trop contraignant, les [fournisseurs de GPU cloud de l\'UE avec conditions RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr) offrent une voie intermédiaire pour passer à l\'échelle.
 - Comment auditer la confidentialité d\'une IA locale
 - Un audit de confidentialité d\'une IA locale vérifie où vont les prompts, les fichiers et les journaux, pas seulement où tourne le modèle. Ces étapes reposent sur la documentation des éditeurs ; PromptQuorum n\'a pas testé ces outils avec une capture réseau.
 - **Lister les chemins de données :** prompts, fichiers importés, historique, embeddings, journaux, sauvegardes et outils connectés.
@@ -612,7 +612,7 @@
 - 最初にハードウェア、その後は電気代と管理。トークン課金はありません。
 - 初期費用は少額。トークンや利用者数の課金で、利用が増えるほど増えます。
 - 義務は契約で分担しますが、管理者や対象事業体としての責任は残ります。
-- オンプレミスが制約になる場合は、[GDPR条件を備えたEUのクラウドGPU事業者 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)が規模を確保する中間の選択肢です。
+- オンプレミスが制約になる場合は、[GDPR条件を備えたEUのクラウドGPU事業者 →](/ja/local-llms/eu-cloud-gpu-gdpr)が規模を確保する中間の選択肢です。
 - ローカルAIのプライバシー監査では、モデルが動く場所だけでなく、プロンプト、ファイル、ログの行き先を確認します。手順は各ソフトの公式ドキュメントに基づくもので、PromptQuorumはネットワークキャプチャによる検証をしていません。
 - **データの経路を洗い出す：** プロンプト、アップロードしたファイル、チャット履歴、埋め込み、ログ、バックアップ、連携ツール。
 - **クラウド機能を無効にする：** Ollamaで`OLLAMA_NO_CLOUD=1`（または`~/.ollama/server.json`に`"disable_ollama_cloud": true`）を設定して再起動し、ログの「Ollama cloud disabled: true」を確認します。[Ollama FAQ](https://docs.ollama.com/faq)を参照。
@@ -708,7 +708,7 @@
 - 先投入硬件，之后是电费和运维。没有按 token 计费。
 - 初期投入少。按 token 或用户数计费，随使用量增长。
 - 义务按合同分担，但您作为控制者或受管实体仍需负责。
-- 如果本地部署限制过多，[提供 GDPR 条款的欧盟云 GPU 服务商 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026) 是需要扩展规模时的折中方案。
+- 如果本地部署限制过多，[提供 GDPR 条款的欧盟云 GPU 服务商 →](/zh/local-llms/eu-cloud-gpu-gdpr) 是需要扩展规模时的折中方案。
 - 本地 AI 数据隐私审计要查清提示词、文件和日志的去向，而不只是模型在哪里运行。以下步骤依据各软件的官方文档；PromptQuorum 未用网络抓包测试过这些工具。
 - **列出数据路径：** 提示词、上传文件、聊天记录、向量、日志、备份以及接入的工具。
 - **关闭云功能：** 在 Ollama 中设置 `OLLAMA_NO_CLOUD=1`（或在 `~/.ollama/server.json` 中写入 `"disable_ollama_cloud": true`），重启后在日志中查找“Ollama cloud disabled: true”。参见 [Ollama FAQ](https://docs.ollama.com/faq)。
@@ -832,7 +832,7 @@
 - Eine Panne auf dem eigenen Server liegt in Ihrer Verantwortung.
 - Pflichten werden vertraglich geteilt; Sie bleiben Verantwortlicher bzw. Covered Entity.
 - Direkter Vergleich der beiden Betriebsmodelle.
-- Wenn der Betrieb im eigenen Haus zu einschränkend ist, sind [EU-Cloud-GPU-Anbieter mit DSGVO-Bedingungen →](/de/local-llms/eu-cloud-gpu-gdpr-2026) ein Mittelweg für mehr Skalierung.
+- Wenn der Betrieb im eigenen Haus zu einschränkend ist, sind [EU-Cloud-GPU-Anbieter mit DSGVO-Bedingungen →](/de/local-llms/eu-cloud-gpu-gdpr) ein Mittelweg für mehr Skalierung.
 - So prüfen Sie den Datenschutz Ihrer lokalen KI
 - Ein Datenschutz-Audit für lokale KI prüft, wohin Prompts, Dateien und Logs gehen, nicht nur, wo das Modell läuft. Die Schritte beruhen auf der Herstellerdokumentation; PromptQuorum hat diese Werkzeuge nicht mit einem Netzwerkmitschnitt getestet.
 - **Datenwege auflisten:** Prompts, hochgeladene Dateien, Chatverlauf, Embeddings, Logs, Backups und angebundene Werkzeuge.
@@ -959,7 +959,7 @@
 - 초기 하드웨어 비용 후 전기료와 관리비. 토큰 요금은 없습니다.
 - 초기 비용이 적습니다. 토큰 또는 사용자 단위 과금이라 사용량에 따라 늘어납니다.
 - 의무는 계약으로 나누지만 컨트롤러 또는 적용 대상 기관의 책임은 남습니다.
-- 온프레미스가 너무 제한적이면 [GDPR 조건을 갖춘 EU 클라우드 GPU 제공업체 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)가 확장이 필요할 때의 절충안입니다.
+- 온프레미스가 너무 제한적이면 [GDPR 조건을 갖춘 EU 클라우드 GPU 제공업체 →](/ko/local-llms/eu-cloud-gpu-gdpr)가 확장이 필요할 때의 절충안입니다.
 - 로컬 AI 프라이버시 감사는 모델이 어디서 실행되는지뿐 아니라 프롬프트, 파일, 로그가 어디로 가는지 확인합니다. 아래 단계는 각 소프트웨어의 공식 문서를 바탕으로 하며, PromptQuorum은 이 도구들을 네트워크 캡처로 시험하지 않았습니다.
 - **데이터 경로 정리:** 프롬프트, 업로드 파일, 대화 기록, 임베딩, 로그, 백업, 연결된 도구.
 - **클라우드 기능 끄기:** Ollama에서 `OLLAMA_NO_CLOUD=1`(또는 `~/.ollama/server.json`에 `"disable_ollama_cloud": true`)을 설정하고 재시작한 뒤 로그에서 "Ollama cloud disabled: true"를 확인합니다. [Ollama FAQ](https://docs.ollama.com/faq) 참고.

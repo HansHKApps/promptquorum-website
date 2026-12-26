@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local LLM Commercial License Guide](/local-llms/local-llm-commercial-license-guide-business) — a deeper, scenario-by-scenario breakdown of commercial-use terms across ten model families.',
           '[Top Open Source Models on Ollama](/local-llms/top-open-source-models-ollama) — current model picks with their licenses noted per model.',
           '[Qwen vs. Llama vs. Mistral](/local-llms/qwen-vs-llama-vs-mistral) — a head-to-head comparison of three of the families in this article.',
-          '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) — current top picks across use cases.',
+          '[Best Local LLMs 2026](/local-llms/best-local-llms) — current top picks across use cases.',
         ],
       },
       sources: {
@@ -322,7 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Leitfaden zu kommerziellen Lizenzen für lokale LLMs](/de/local-llms/local-llm-commercial-license-guide-business) — eine tiefere, szenariobasierte Aufschlüsselung kommerzieller Nutzungsbedingungen über zehn Modellfamilien.',
           '[Top Open-Source-Modelle auf Ollama](/de/local-llms/top-open-source-models-ollama) — aktuelle Modellempfehlungen mit vermerkter Lizenz pro Modell.',
           '[Qwen vs. Llama vs. Mistral](/de/local-llms/qwen-vs-llama-vs-mistral) — ein direkter Vergleich dreier Familien aus diesem Artikel.',
-          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) — aktuelle Top-Empfehlungen für verschiedene Anwendungsfälle.',
+          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) — aktuelle Top-Empfehlungen für verschiedene Anwendungsfälle.',
         ],
       },
       sources: {
@@ -494,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Guide des licences commerciales pour LLM locaux](/fr/local-llms/local-llm-commercial-license-guide-business) — une analyse plus détaillée, scénario par scénario, des conditions d\'usage commercial pour dix familles de modèles.',
           '[Meilleurs modèles open source sur Ollama](/fr/local-llms/top-open-source-models-ollama) — sélection actuelle de modèles avec la licence indiquée pour chacun.',
           '[Qwen vs Llama vs Mistral](/fr/local-llms/qwen-vs-llama-vs-mistral) — un comparatif direct de trois des familles évoquées dans cet article.',
-          '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) — les meilleurs choix actuels selon les usages.',
+          '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) — les meilleurs choix actuels selon les usages.',
         ],
       },
       sources: {
@@ -666,7 +666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Guía de licencias comerciales para LLM locales](/es/local-llms/local-llm-commercial-license-guide-business) — un desglose más profundo, escenario por escenario, de las condiciones de uso comercial en diez familias de modelos.',
           '[Mejores modelos open source en Ollama](/es/local-llms/top-open-source-models-ollama) — selección actual de modelos con la licencia indicada por modelo.',
           '[Qwen vs Llama vs Mistral](/es/local-llms/qwen-vs-llama-vs-mistral) — una comparativa directa de tres de las familias de este artículo.',
-          '[Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) — las mejores opciones actuales según el caso de uso.',
+          '[Mejores LLM locales 2026](/es/local-llms/best-local-llms) — las mejores opciones actuales según el caso de uso.',
         ],
       },
       sources: {
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Guia de Licenças Comerciais para LLM Locais](/pt/local-llms/local-llm-commercial-license-guide-business) — uma análise mais aprofundada, cenário a cenário, dos termos de uso comercial em dez famílias de modelos.',
           '[Melhores Modelos Open Source no Ollama](/pt/local-llms/top-open-source-models-ollama) — seleção atual de modelos com a licença indicada por modelo.',
           '[Qwen vs. Llama vs. Mistral](/pt/local-llms/qwen-vs-llama-vs-mistral) — uma comparação direta entre três das famílias deste artigo.',
-          '[Melhores LLMs Locais 2026](/pt/local-llms/best-local-llms-2026) — as melhores opções atuais para cada caso de uso.',
+          '[Melhores LLMs Locais 2026](/pt/local-llms/best-local-llms) — as melhores opções atuais para cada caso de uso.',
         ],
       },
       sources: {
@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[دليل التراخيص التجارية لنماذج LLM المحلية](/ar/local-llms/local-llm-commercial-license-guide-business) — تفصيل أعمق، بحسب السيناريوهات، لبنود الاستخدام التجاري عبر عشر عائلات نماذج.',
           '[أفضل النماذج مفتوحة المصدر على Ollama](/ar/local-llms/top-open-source-models-ollama) — اختيارات النماذج الحالية مع ذكر ترخيص كل نموذج.',
           '[Qwen مقابل Llama مقابل Mistral](/ar/local-llms/qwen-vs-llama-vs-mistral) — مقارنة مباشرة بين ثلاث من العائلات في هذا المقال.',
-          '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) — أفضل الخيارات الحالية حسب حالة الاستخدام.',
+          '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) — أفضل الخيارات الحالية حسب حالة الاستخدام.',
         ],
       },
       sources: {
@@ -1182,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ローカルLLM商用ライセンスガイド](/ja/local-llms/local-llm-commercial-license-guide-business) — 10のモデルファミリーにわたる商用利用条件のシナリオ別詳細解説。',
           '[Ollamaで使えるトップオープンソースモデル](/ja/local-llms/top-open-source-models-ollama) — 各モデルのライセンスを明記した現行のおすすめモデル。',
           '[Qwen vs Llama vs Mistral](/ja/local-llms/qwen-vs-llama-vs-mistral) — 本記事で扱う3つのファミリーの直接比較。',
-          '[2026年のベストローカルLLM](/ja/local-llms/best-local-llms-2026) — 用途別の現行のトップ候補。',
+          '[2026年のベストローカルLLM](/ja/local-llms/best-local-llms) — 用途別の現行のトップ候補。',
         ],
       },
       sources: {
@@ -1354,7 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[本地LLM商业许可指南](/zh/local-llms/local-llm-commercial-license-guide-business) — 针对十个模型系列的商业使用条款，按部署场景进行的更深入分析。',
           '[Ollama上的顶级开源模型](/zh/local-llms/top-open-source-models-ollama) — 标注了各模型许可证的当前推荐模型。',
           '[Qwen vs Llama vs Mistral](/zh/local-llms/qwen-vs-llama-vs-mistral) — 本文中三个系列的正面对比。',
-          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026) — 各类使用场景下当前的首选模型。',
+          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms) — 各类使用场景下当前的首选模型。',
         ],
       },
       sources: {
@@ -1526,7 +1526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[로컬 LLM 상업용 라이선스 가이드](/ko/local-llms/local-llm-commercial-license-guide-business) — 열 개 모델 계열의 상업적 사용 조건을 시나리오별로 더 깊이 분석한 글.',
           '[Ollama의 최고 오픈 소스 모델](/ko/local-llms/top-open-source-models-ollama) — 모델별 라이선스를 표시한 현재 추천 모델 목록.',
           '[Qwen vs Llama vs Mistral](/ko/local-llms/qwen-vs-llama-vs-mistral) — 이 글에 등장하는 세 계열을 직접 비교.',
-          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 용도별 현재 최고 선택지.',
+          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 용도별 현재 최고 선택지.',
         ],
       },
       sources: {

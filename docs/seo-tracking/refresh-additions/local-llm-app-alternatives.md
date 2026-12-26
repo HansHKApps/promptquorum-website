@@ -132,7 +132,7 @@
 - **LobeHub**（v2.3.9、2026年12月10日）：独自のLobeHub Community Licenseで自前運用できるチャットアプリ。商用利用の前にライセンスをお読みください。 [レビュー](/ja/local-llms/lobechat-review)
 - **AnythingLLM**（v1.21.0、2026年12月11日）：MITライセンスで、デスクトップとWebで文書チャットを追加できます。 [レビュー](/ja/power-local-llm/anythingllm-review)
 - **Chatbox**（v1.25.0、2026年12月11日）：軽量なクロスプラットフォームクライアント。Community EditionはGPL-3.0です。 [レビュー](/ja/local-llms/chatbox-review)
-- **PocketPal AI（無料、MIT）はオープンソースのスマートフォンアプリです。MLXならLocally AI、SiriとShortcutsならPrivate LLM、Google製のオンデバイスアプリならGoogle AI Edge Galleryに切り替えましょう。** PocketPal AIはiOS 15.1以降とAndroidで動作し、ストア版ではPocketPal Plusの買い切りが任意で用意されています。詳しくは[iPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026)をご覧ください
+- **PocketPal AI（無料、MIT）はオープンソースのスマートフォンアプリです。MLXならLocally AI、SiriとShortcutsならPrivate LLM、Google製のオンデバイスアプリならGoogle AI Edge Galleryに切り替えましょう。** PocketPal AIはiOS 15.1以降とAndroidで動作し、ストア版ではPocketPal Plusの買い切りが任意で用意されています。詳しくは[iPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)をご覧ください
 - **Locally AI**（1.67.0、2026年11月4日）：無料、LM Studioチーム製。iOS 18.1以降が必要で、Apple MLXを使います。 [レビュー](/ja/power-local-llm/locally-ai-review)
 - **Private LLM**（1.9.18、2026年10月28日）：日本のApp Storeで¥800の買い切り（2026年12月13日時点の価格）、iOS 17.0以降。開発元はSiriとShortcutsに対応するとしています。 [レビュー](/ja/power-local-llm/private-llm-review)
 - **Google AI Edge Gallery**（1.0.24、2026年12月8日）：Google製の無料オープンソースアプリ（Apache-2.0）。Android 12以降とiOS 17以降に対応し、macOS版のダウンロードもあります。Gemmaなどのオープンソースモデルを実行します。 [レビュー](/ja/power-local-llm/google-ai-edge-gallery-review)
@@ -238,7 +238,7 @@
 - **LobeHub**（v2.3.9，2026年12月10日）：可自托管的聊天应用，采用自定义的LobeHub Community License；商用前请先阅读许可证。 [评测](/zh/local-llms/lobechat-review)
 - **AnythingLLM**（v1.21.0，2026年12月11日）：MIT许可证；在桌面和网页上增加文档聊天。 [评测](/zh/power-local-llm/anythingllm-review)
 - **Chatbox**（v1.25.0，2026年12月11日）：轻量级跨平台客户端；社区版为GPL-3.0。 [评测](/zh/local-llms/chatbox-review)
-- **PocketPal AI（免费，MIT）是开源手机应用；想用MLX就换Locally AI，想要Siri和快捷指令就换Private LLM，想用Google的端侧应用就换Google AI Edge Gallery。** PocketPal AI支持iOS 15.1及以上和Android，商店版提供可选的一次性PocketPal Plus购买。更多内容见[iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)。
+- **PocketPal AI（免费，MIT）是开源手机应用；想用MLX就换Locally AI，想要Siri和快捷指令就换Private LLM，想用Google的端侧应用就换Google AI Edge Gallery。** PocketPal AI支持iOS 15.1及以上和Android，商店版提供可选的一次性PocketPal Plus购买。更多内容见[iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone)。
 - **Locally AI**（1.67.0，2026年11月4日）：免费，由LM Studio团队开发；需要iOS 18.1或更高版本，使用Apple MLX。 [评测](/zh/power-local-llm/locally-ai-review)
 - **Private LLM**（1.9.18，2026年10月28日）：美国App Store上$4.99一次性买断（2026年12月13日价格），需要iOS 17.0或更高版本；开发者称其支持Siri和快捷指令。 [评测](/zh/power-local-llm/private-llm-review)
 - **Google AI Edge Gallery**（1.0.24，2026年12月8日）：Google的免费开源应用（Apache-2.0），支持Android 12及以上和iOS 17及以上，另有macOS下载；可运行Gemma等开源模型。 [评测](/zh/power-local-llm/google-ai-edge-gallery-review)
@@ -345,7 +345,7 @@
 - **LobeHub**(v2.3.9, 2026년 12월 10일): 자체 LobeHub Community License로 직접 호스팅할 수 있는 채팅 앱. 상업적 사용 전에 라이선스를 읽어 보십시오. [리뷰](/ko/local-llms/lobechat-review)
 - **AnythingLLM**(v1.21.0, 2026년 12월 11일): MIT 라이선스. 데스크톱과 웹에서 문서 채팅을 더합니다. [리뷰](/ko/power-local-llm/anythingllm-review)
 - **Chatbox**(v1.25.0, 2026년 12월 11일): 가벼운 크로스 플랫폼 클라이언트. Community Edition은 GPL-3.0입니다. [리뷰](/ko/local-llms/chatbox-review)
-- **PocketPal AI(무료, MIT)는 오픈소스 스마트폰 앱입니다. MLX는 Locally AI, Siri와 단축어는 Private LLM, Google의 온디바이스 앱은 Google AI Edge Gallery로 바꾸십시오.** PocketPal AI는 iOS 15.1 이상과 Android에서 동작하며 스토어 버전에서 PocketPal Plus 1회 결제를 선택할 수 있습니다. 자세한 내용은 [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026)
+- **PocketPal AI(무료, MIT)는 오픈소스 스마트폰 앱입니다. MLX는 Locally AI, Siri와 단축어는 Private LLM, Google의 온디바이스 앱은 Google AI Edge Gallery로 바꾸십시오.** PocketPal AI는 iOS 15.1 이상과 Android에서 동작하며 스토어 버전에서 PocketPal Plus 1회 결제를 선택할 수 있습니다. 자세한 내용은 [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone)
 - **Locally AI**(1.67.0, 2026년 11월 4일): 무료, LM Studio 팀 제작. iOS 18.1 이상이 필요하며 Apple MLX를 사용합니다. [리뷰](/ko/power-local-llm/locally-ai-review)
 - **Private LLM**(1.9.18, 2026년 10월 28일): 한국 App Store에서 ￦7,700 1회 결제(2026년 12월 13일 기준 가격), iOS 17.0 이상. 개발사는 Siri와 단축어에서 동작한다고 밝힙니다. [리뷰](/ko/power-local-llm/private-llm-review)
 - **Google AI Edge Gallery**(1.0.24, 2026년 12월 8일): Google의 무료 오픈소스 앱(Apache-2.0). Android 12 이상과 iOS 17 이상을 지원하고 macOS 다운로드도 있으며 Gemma 같은 오픈소스 모델을 실행합니다. [리뷰](/ko/power-local-llm/google-ai-edge-gallery-review)

@@ -49,12 +49,12 @@
 - Apple M3 Pro (18 GPU cores)
 - **On the Artificial Analysis Intelligence Index, read on 23 December 2026, the highest-scoring models are proprietary cloud models: Claude Opus 5.6 at 65, Claude Fable 5.2 at 62 and GPT-6.3 Astra at 61.** The best open-weights models listed score lower, for example Kimi K3.1 Pro at 43 and GLM-5.4 at
 - The index is one third-party composite score. It does not say how a model performs on your documents, and an open-weights model is not automatically small enough for a laptop. Check size and memory needs on the model page before you download.
-- For narrow tasks such as classification or summarizing, run a small local model and a cloud model on the same 20 real prompts and compare the results yourself. The [Best Local LLMs 2026](/local-llms/best-local-llms-2026) guide lists current local candidates.
+- For narrow tasks such as classification or summarizing, run a small local model and a cloud model on the same 20 real prompts and compare the results yourself. The [Best Local LLMs 2026](/local-llms/best-local-llms) guide lists current local candidates.
 - **Choose a local LLM if:** prompts contain data you do not want to send to a third party, steady high volume keeps your hardware busy, you need offline use, or you want to fix the model version yourself.
 - **Choose a cloud API if:** you need the top-ranked models, your volume is low or spiky, many people use it at once, or you have no hardware or time to run it.
 - **Rent or use hosted open models if:** you want open weights without buying hardware. See [GPU rental and inference API providers](/power-local-llm/best-cloud-gpu-providers) and the [Novita AI review](/power-local-llm/novita-ai-review).
 - **Split by sensitivity:** keep private prompts on the local model and send the rest to a cloud API. Tools like [PromptQuorum](/) can send one prompt to a local Ollama model and to cloud models side by side.
-- **Do the maths first:** the [Local AI vs Cloud AI cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) and [Local LLM vs Cloud GPU: What Is Cheaper?](/local-llms/local-llm-vs-cloud-gpu-cost) work through the numbers.
+- **Do the maths first:** the [Local AI vs Cloud AI cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent) and [Local LLM vs Cloud GPU: What Is Cheaper?](/local-llms/local-llm-vs-cloud-gpu-cost) work through the numbers.
 - Decision framework: local for sensitive data, steady high volume, offline use or learning; cloud for top quality, low volume, many users or zero setup.
 - **The choice affects data-protection duties differently by region, and the rules below are summaries read from the cited sources on 23 December 2026, not legal advice.** Ask a qualified lawyer before you process personal data.
 - **EU (GDPR):** the GDPR text (unofficial copy at [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) says in Article 28 that a controller shall use only processors that can apply suitable measures, and that processing by a processor is governed by a contract. A cloud provider that processes personal 
@@ -62,12 +62,12 @@
 - **Japan:** the APPI sets rules for providing personal data to third parties, including abroad. The Personal Information Protection Commission publishes the law and an English translation at [ppc.go.jp](https://www.ppc.go.jp/en/legal/). PromptQuorum has not reviewed those provisions; check them befor
 - **China:** according to [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 March 2022), PIPL Article 38 requires one of three routes for transfers abroad: a CAC security assessment, certification, or a CAC standard contract. The rules may ha
 - [How to Install Ollama](/local-llms/how-to-install-ollama) — get a local LLM running to compare with your cloud API workflow
-- [Best Local LLMs 2026](/local-llms/best-local-llms-2026) — current local models and RAM requirements
+- [Best Local LLMs 2026](/local-llms/best-local-llms) — current local models and RAM requirements
 - [LLM Quantization Explained](/local-llms/llm-quantization-explained) — how quantization lowers the hardware needs of local models
 - [Local LLM Security and Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) — 12-step audit for local setups
 - [Tokens, Costs and Limits](/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — how API pricing works
 - [Best Beginner Local LLM Models](/local-llms/best-beginner-local-llm-models) — where to start with local inference
-- [Local AI vs Cloud AI: Cost Calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — build versus rent in numbers
+- [Local AI vs Cloud AI: Cost Calculator](/local-llms/local-llm-cost-calculator-build-vs-rent) — build versus rent in numbers
 - [Local LLM vs Cloud GPU: What Is Cheaper?](/local-llms/local-llm-vs-cloud-gpu-cost) — rented GPUs against your own
 - [GPU rental and inference API providers](/power-local-llm/best-cloud-gpu-providers) — rental and API options for open models, plus the [Novita AI review](/power-local-llm/novita-ai-review)
 - Often yes. According to the [Ollama documentation](https://docs.ollama.com/api/openai-compatibility) and the [LM Studio documentation](https://lmstudio.ai/docs/developer/openai-compat), both offer an OpenAI-compatible API on localhost (http://localhost:11434/v1/ for Ollama, http://localhost:1234/v1 
@@ -145,12 +145,12 @@
 - Apple M3 Pro (18 GPU cores)
 - **En el Artificial Analysis Intelligence Index leído el 23 de diciembre de 2026, los modelos con mayor puntuación son modelos propietarios en la nube: Claude Opus 5.6 con 65, Claude Fable 5.2 con 62 y GPT-6.3 Astra con 61.** Los mejores modelos de pesos abiertos de la lista puntúan menos, por ejempl
 - El índice es una única puntuación compuesta de un tercero. No dice cómo rinde un modelo con tus documentos, y un modelo de pesos abiertos no cabe automáticamente en un portátil. Comprueba el tamaño y la memoria necesaria en la página del modelo antes de descargarlo.
-- Para tareas acotadas como clasificar o resumir, ejecuta un modelo local pequeño y un modelo en la nube con los mismos 20 prompts reales y compara tú mismo los resultados. La guía [Mejores LLMs locales 2026](/es/local-llms/best-local-llms-2026) lista candidatos locales actuales.
+- Para tareas acotadas como clasificar o resumir, ejecuta un modelo local pequeño y un modelo en la nube con los mismos 20 prompts reales y compara tú mismo los resultados. La guía [Mejores LLMs locales 2026](/es/local-llms/best-local-llms) lista candidatos locales actuales.
 - **Elige un LLM local si:** tus prompts contienen datos que no quieres enviar a un tercero, un volumen alto y constante mantiene ocupado tu hardware, necesitas uso sin conexión o quieres fijar tú mismo la versión del modelo.
 - **Elige una API en la nube si:** necesitas los modelos mejor clasificados, tu volumen es bajo o irregular, mucha gente la usa a la vez o no tienes hardware ni tiempo para operarla.
 - **Alquila o usa modelos abiertos alojados si:** quieres pesos abiertos sin comprar hardware. Consulta [alquiler de GPU y proveedores de API de inferencia](/es/power-local-llm/best-cloud-gpu-providers) y la [reseña de Novita AI](/es/power-local-llm/novita-ai-review).
 - **Divide según la sensibilidad:** deja los prompts privados en el modelo local y envía el resto a una API en la nube. Herramientas como [PromptQuorum](/es) pueden enviar un prompt a un modelo local de Ollama y a modelos en la nube, lado a lado.
-- **Haz primero las cuentas:** la [calculadora de costos IA local vs IA en la nube](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) y [LLM local vs GPU en la nube: ¿qué sale más barato?](/es/local-llms/local-llm-vs-cloud-gpu-cost) desarrollan los números.
+- **Haz primero las cuentas:** la [calculadora de costos IA local vs IA en la nube](/es/local-llms/local-llm-cost-calculator-build-vs-rent) y [LLM local vs GPU en la nube: ¿qué sale más barato?](/es/local-llms/local-llm-vs-cloud-gpu-cost) desarrollan los números.
 - Marco de decisión: local para datos sensibles, volumen alto y constante, uso sin conexión o aprendizaje; nube para máxima calidad, poco volumen, muchos usuarios o cero configuración.
 - **La elección afecta de forma distinta a las obligaciones de protección de datos según la región; lo siguiente resume las fuentes citadas, leídas el 23 de diciembre de 2026, y no es asesoramiento jurídico.** Consulta a un abogado cualificado antes de tratar datos personales.
 - **UE (RGPD):** el texto del RGPD (copia no oficial en [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) establece en el artículo 28 que el responsable solo recurrirá a encargados que puedan aplicar medidas adecuadas, y que el tratamiento por un encargado se rige por un contrato. Un proveedor en la 
@@ -158,12 +158,12 @@
 - **Japón:** la APPI fija reglas para facilitar datos personales a terceros, también en el extranjero. La Personal Information Protection Commission publica la ley y una traducción al inglés en [ppc.go.jp](https://www.ppc.go.jp/en/legal/). PromptQuorum no ha revisado esas disposiciones; compruébalas a
 - **China:** según [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 de marzo de 2022), el artículo 38 de la PIPL exige una de tres vías para las transferencias al extranjero: una evaluación de seguridad de la CAC, una certificación o un cont
 - [Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) — pon en marcha un LLM local para comparar con tu flujo de API en la nube
-- [Mejores LLMs locales 2026](/es/local-llms/best-local-llms-2026) — modelos locales actuales y requisitos de RAM
+- [Mejores LLMs locales 2026](/es/local-llms/best-local-llms) — modelos locales actuales y requisitos de RAM
 - [Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) — cómo la cuantización reduce las necesidades de hardware de los modelos locales
 - [Lista de seguridad y privacidad de LLMs locales](/es/local-llms/local-llm-security-privacy-checklist) — auditoría de 12 pasos para instalaciones locales
 - [Tokens, costos y límites](/es/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — cómo funcionan los precios de las APIs
 - [Mejores modelos LLM locales para principiantes](/es/local-llms/best-beginner-local-llm-models) — por dónde empezar con la inferencia local
-- [IA local vs IA en la nube: calculadora de costos](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — comprar o rentar, en números
+- [IA local vs IA en la nube: calculadora de costos](/es/local-llms/local-llm-cost-calculator-build-vs-rent) — comprar o rentar, en números
 - [LLM local vs GPU en la nube: ¿qué sale más barato?](/es/local-llms/local-llm-vs-cloud-gpu-cost) — GPU alquiladas frente a tu propio hardware
 - [Alquiler de GPU y proveedores de API de inferencia](/es/power-local-llm/best-cloud-gpu-providers) — opciones de alquiler y API para modelos abiertos, más la [reseña de Novita AI](/es/power-local-llm/novita-ai-review)
 - A menudo sí. Según la [documentación de Ollama](https://docs.ollama.com/api/openai-compatibility) y la de [LM Studio](https://lmstudio.ai/docs/developer/openai-compat), ambos ofrecen una API compatible con OpenAI en localhost (http://localhost:11434/v1/ en Ollama, http://localhost:1234/v1 en LM Stud
@@ -240,13 +240,13 @@
 - Apple M3 Pro (18 GPU cores)
 - **في مؤشر Artificial Analysis Intelligence Index الذي قُرئ في 23 ديسمبر 2026 تأتي النماذج السحابية المملوكة في المراتب الأعلى: Claude Opus 5.6 بـ 65 وClaude Fable 5.2 بـ 62 وGPT-6.3 Astra بـ 61.** وأفضل النماذج مفتوحة الأوزان في القائمة أدنى من ذلك، مثل Kimi K3.1 Pro بـ 43 وGLM-5.4 بـ 37 ([لوحة Arti
 - المؤشر درجة مركبة واحدة من جهة خارجية. فهو لا يبيّن أداء النموذج على مستنداتك، والنموذج مفتوح الأوزان لا يناسب الحاسوب المحمول تلقائيًا. تحقق من الحجم والذاكرة المطلوبة في صفحة النموذج قبل التنزيل.
-- في المهام المحدودة مثل التصنيف أو التلخيص، شغّل نموذجًا محليًا صغيرًا ونموذجًا سحابيًا على الأوامر الحقيقية العشرين نفسها وقارن النتائج بنفسك. ويسرد دليل [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) مرشحين محليين حاليين.
+- في المهام المحدودة مثل التصنيف أو التلخيص، شغّل نموذجًا محليًا صغيرًا ونموذجًا سحابيًا على الأوامر الحقيقية العشرين نفسها وقارن النتائج بنفسك. ويسرد دليل [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) مرشحين محليين حاليين.
 - أيهما تختار: نموذج LLM محلي أم واجهة API سحابية؟
 - **اختر LLM محليًا إذا:** كانت أوامرك تحتوي بيانات لا تريد إرسالها إلى طرف ثالث، أو كان حجم مرتفع ومستمر يُبقي عتادك مشغولًا، أو احتجت العمل دون اتصال، أو أردت تثبيت إصدار النموذج بنفسك.
 - **اختر API سحابية إذا:** احتجت أعلى النماذج ترتيبًا، أو كان حجمك قليلًا أو متقلبًا، أو استخدمها كثيرون في وقت واحد، أو لم يكن لديك عتاد ولا وقت لتشغيلها.
 - **استأجر أو استخدم نماذج مفتوحة مستضافة إذا:** أردت أوزانًا مفتوحة دون شراء عتاد. راجع [استئجار GPU ومزوّدي API للاستدلال](/ar/power-local-llm/best-cloud-gpu-providers) و[مراجعة Novita AI](/ar/power-local-llm/novita-ai-review).
 - **قسّم بحسب الحساسية:** أبقِ الأوامر الخاصة على النموذج المحلي وأرسل الباقي إلى API سحابية. يمكن لأدوات مثل [PromptQuorum](/ar) إرسال أمر واحد إلى نموذج Ollama محلي وإلى نماذج سحابية جنبًا إلى جنب.
-- **احسب أولًا:** تشرح [حاسبة تكلفة الذكاء الاصطناعي المحلي مقابل السحابي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) و[نموذج لغوي محلي مقابل وحدة معالجة رسومات سحابية: الأرخص؟](/ar/local-llms/local-llm-vs-cloud-gpu-cost) الأرقام بالتفصيل.
+- **احسب أولًا:** تشرح [حاسبة تكلفة الذكاء الاصطناعي المحلي مقابل السحابي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) و[نموذج لغوي محلي مقابل وحدة معالجة رسومات سحابية: الأرخص؟](/ar/local-llms/local-llm-vs-cloud-gpu-cost) الأرقام بالتفصيل.
 - إطار القرار: المحلي للبيانات الحساسة والحجم المرتفع المستمر والعمل دون اتصال أو التعلّم؛ والسحابي لأعلى جودة أو الحجم القليل أو كثرة المستخدمين أو دون إعداد.
 - **يؤثر الاختيار في التزامات حماية البيانات بصورة مختلفة بحسب المنطقة؛ وما يلي ملخصات للمصادر المذكورة التي قُرئت في 23 ديسمبر 2026 وليس استشارة قانونية.** استشر محاميًا مؤهلًا قبل معالجة بيانات شخصية.
 - **الاتحاد الأوروبي (GDPR):** ينص نص GDPR (نسخة غير رسمية على [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) في المادة 28 على أن يستعين المتحكم بمعالجين قادرين على تطبيق تدابير مناسبة فقط، وعلى أن تُنظَّم المعالجة التي يجريها المعالج بعقد. والمزوّد السحابي الذي يعالج بيانات شخصية لحسابك هو عادةً 
@@ -254,12 +254,12 @@
 - **اليابان:** يضع قانون APPI قواعد لتقديم البيانات الشخصية إلى أطراف ثالثة، بما في ذلك في الخارج. وتنشر لجنة حماية المعلومات الشخصية القانون وترجمة إنجليزية له على [ppc.go.jp](https://www.ppc.go.jp/en/legal/). لم تراجع PromptQuorum هذه الأحكام؛ تحقق منها قبل إرسال بيانات شخصية إلى API في الخارج.
 - **الصين:** بحسب [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 مارس 2022)، تشترط المادة 38 من PIPL أحد ثلاثة مسارات لنقل البيانات إلى الخارج: تقييم أمني من CAC أو شهادة أو عقد قياسي من CAC. وقد تكون القواعد تغيّرت منذ ذلك الحين؛ تحقق من 
 - [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — شغّل LLM محليًا لمقارنته بسير عملك مع API السحابية
-- [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) — النماذج المحلية الحالية ومتطلبات الذاكرة
+- [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) — النماذج المحلية الحالية ومتطلبات الذاكرة
 - [شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) — كيف يخفّض التكميم متطلبات العتاد للنماذج المحلية
 - [قائمة التحقق من أمان LLM المحلي وخصوصيته](/ar/local-llms/local-llm-security-privacy-checklist) — تدقيق من 12 خطوة للإعدادات المحلية
 - [الرموز والتكاليف والحدود](/ar/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — كيف تعمل أسعار API
 - [أفضل نماذج LLM المحلية للمبتدئين](/ar/local-llms/best-beginner-local-llm-models) — من أين تبدأ مع الاستدلال المحلي
-- [الذكاء الاصطناعي المحلي مقابل السحابي: حاسبة التكلفة](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — الشراء مقابل الاستئجار بالأرقام
+- [الذكاء الاصطناعي المحلي مقابل السحابي: حاسبة التكلفة](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) — الشراء مقابل الاستئجار بالأرقام
 - [نموذج لغوي محلي مقابل وحدة معالجة رسومات سحابية: الأرخص؟](/ar/local-llms/local-llm-vs-cloud-gpu-cost) — وحدات GPU المستأجرة مقابل عتادك
 - [استئجار GPU ومزوّدو API للاستدلال](/ar/power-local-llm/best-cloud-gpu-providers) — خيارات الاستئجار وAPI للنماذج المفتوحة، مع [مراجعة Novita AI](/ar/power-local-llm/novita-ai-review)
 - غالبًا نعم. بحسب [وثائق Ollama](https://docs.ollama.com/api/openai-compatibility) و[وثائق LM Studio](https://lmstudio.ai/docs/developer/openai-compat) يوفّر كلاهما API متوافقة مع OpenAI على localhost (العنوان http://localhost:11434/v1/ في Ollama وhttp://localhost:1234/v1 في LM Studio)، فتحتاج تطبيقا
@@ -342,13 +342,13 @@
 - Apple M3 Pro (18 GPU cores)
 - **No Artificial Analysis Intelligence Index lido em 23 de dezembro de 2026, os modelos com maior pontuação são modelos proprietários na nuvem: Claude Opus 5.6 com 65, Claude Fable 5.2 com 62 e GPT-6.3 Astra com 61.** Os melhores modelos de pesos abertos listados ficam abaixo, por exemplo Kimi K3.1 P
 - O índice é uma única pontuação composta de um terceiro. Ele não diz como um modelo se sai com os seus documentos, e um modelo de pesos abertos não cabe automaticamente em um notebook. Confira o tamanho e a memória necessária na página do modelo antes de baixá-lo.
-- Para tarefas restritas, como classificar ou resumir, rode um modelo local pequeno e um modelo na nuvem com os mesmos 20 prompts reais e compare os resultados você mesmo. O guia [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) lista candidatos locais atuais.
+- Para tarefas restritas, como classificar ou resumir, rode um modelo local pequeno e um modelo na nuvem com os mesmos 20 prompts reais e compare os resultados você mesmo. O guia [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) lista candidatos locais atuais.
 - Use este roteiro de decisão:
 - **Escolha um LLM local se:** seus prompts contêm dados que você não quer enviar a terceiros, um volume alto e constante mantém seu hardware ocupado, você precisa de uso offline ou quer fixar a versão do modelo por conta própria.
 - **Escolha uma API na nuvem se:** você precisa dos modelos mais bem classificados, seu volume é baixo ou irregular, muitas pessoas usam ao mesmo tempo ou você não tem hardware nem tempo para operar.
 - **Alugue ou use modelos abertos hospedados se:** você quer pesos abertos sem comprar hardware. Veja [aluguel de GPU e provedores de API de inferência](/pt/power-local-llm/best-cloud-gpu-providers) e a [análise da Novita AI](/pt/power-local-llm/novita-ai-review).
 - **Divida pela sensibilidade:** mantenha os prompts privados no modelo local e envie o resto a uma API na nuvem. Ferramentas como o [PromptQuorum](/pt) podem enviar um prompt a um modelo local do Ollama e a modelos na nuvem, lado a lado.
-- **Faça as contas primeiro:** a [calculadora de custo IA local vs IA na nuvem](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) e [LLM local vs GPU na nuvem: o que sai mais barato?](/pt/local-llms/local-llm-vs-cloud-gpu-cost) detalham os números.
+- **Faça as contas primeiro:** a [calculadora de custo IA local vs IA na nuvem](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) e [LLM local vs GPU na nuvem: o que sai mais barato?](/pt/local-llms/local-llm-vs-cloud-gpu-cost) detalham os números.
 - Roteiro de decisão: local para dados sensíveis, volume alto e constante, uso offline ou aprendizado; nuvem para qualidade máxima, pouco volume, muitos usuários ou zero configuração.
 - **A escolha afeta de modo diferente as obrigações de proteção de dados conforme a região; o que segue resume as fontes citadas, lidas em 23 de dezembro de 2026, e não é aconselhamento jurídico.** Consulte um advogado qualificado antes de tratar dados pessoais.
 - **UE (GDPR):** o texto do GDPR (cópia não oficial em [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) prevê no artigo 28 que o controlador só use operadores capazes de aplicar medidas adequadas, e que o tratamento por um operador seja regido por contrato. Um provedor de nuvem que trata dados pesso
@@ -356,12 +356,12 @@
 - **Japão:** a APPI fixa regras para fornecer dados pessoais a terceiros, inclusive no exterior. A Personal Information Protection Commission publica a lei e uma tradução em inglês em [ppc.go.jp](https://www.ppc.go.jp/en/legal/). O PromptQuorum não revisou essas disposições; confira-as antes de enviar
 - **China:** segundo a [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 de março de 2022), o artigo 38 da PIPL exige um de três caminhos para transferências ao exterior: avaliação de segurança da CAC, certificação ou contrato padrão da CAC. 
 - [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) — ponha um LLM local para rodar e compare com seu fluxo de API na nuvem
-- [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) — modelos locais atuais e requisitos de RAM
+- [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) — modelos locais atuais e requisitos de RAM
 - [Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) — como a quantização reduz as necessidades de hardware dos modelos locais
 - [Lista de verificação de segurança e privacidade para LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) — auditoria de 12 etapas para instalações locais
 - [Tokens, custos e limites](/pt/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — como funciona o preço das APIs
 - [Melhores modelos LLM locais para iniciantes](/pt/local-llms/best-beginner-local-llm-models) — por onde começar com inferência local
-- [IA local vs IA na nuvem: calculadora de custo](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — montar ou alugar, em números
+- [IA local vs IA na nuvem: calculadora de custo](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) — montar ou alugar, em números
 - [LLM local vs GPU na nuvem: o que sai mais barato?](/pt/local-llms/local-llm-vs-cloud-gpu-cost) — GPUs alugadas contra hardware próprio
 - [Aluguel de GPU e provedores de API de inferência](/pt/power-local-llm/best-cloud-gpu-providers) — opções de aluguel e API para modelos abertos, mais a [análise da Novita AI](/pt/power-local-llm/novita-ai-review)
 - Posso alternar entre modelos locais e na nuvem no mesmo aplicativo?
@@ -445,13 +445,13 @@
 - Apple M3 Pro (18 GPU cores)
 - **Im Artificial Analysis Intelligence Index (gelesen am 23. Dezember 2026) sind die Modelle mit den höchsten Werten proprietäre Cloud-Modelle: Claude Opus 5.6 mit 65, Claude Fable 5.2 mit 62 und GPT-6.3 Astra mit 61.** Die besten gelisteten Open-Weights-Modelle liegen niedriger, etwa Kimi K3.1 Pro m
 - Der Index ist ein einzelner Gesamtwert eines Drittanbieters. Er sagt nicht, wie ein Modell bei Ihren Dokumenten abschneidet, und ein Open-Weights-Modell passt nicht automatisch auf einen Laptop. Prüfen Sie Größe und Speicherbedarf auf der Modellseite, bevor Sie es laden.
-- Lassen Sie bei engen Aufgaben wie Klassifikation oder Zusammenfassung ein kleines lokales Modell und ein Cloud-Modell mit denselben 20 echten Prompts laufen und vergleichen Sie die Ergebnisse selbst. Der Leitfaden [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) nennt aktuelle lokale Ka
+- Lassen Sie bei engen Aufgaben wie Klassifikation oder Zusammenfassung ein kleines lokales Modell und ein Cloud-Modell mit denselben 20 echten Prompts laufen und vergleichen Sie die Ergebnisse selbst. Der Leitfaden [Beste lokale LLMs 2026](/de/local-llms/best-local-llms) nennt aktuelle lokale Ka
 - Nutzen Sie diesen Entscheidungsrahmen:
 - **Wählen Sie ein lokales LLM, wenn:** Ihre Prompts Daten enthalten, die Sie nicht an Dritte senden möchten, ein gleichbleibend hohes Volumen Ihre Hardware auslastet, Sie offline arbeiten müssen oder die Modellversion selbst festlegen wollen.
 - **Wählen Sie eine Cloud-API, wenn:** Sie die bestplatzierten Modelle brauchen, Ihr Volumen gering oder schwankend ist, viele Personen gleichzeitig zugreifen oder Sie weder Hardware noch Zeit für den Betrieb haben.
 - **Mieten oder gehostete offene Modelle nutzen, wenn:** Sie offene Gewichte ohne Hardwarekauf möchten. Siehe [GPU-Miete und Inferenz-API-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) und die [Novita-AI-Bewertung](/de/power-local-llm/novita-ai-review).
 - **Nach Sensibilität aufteilen:** Private Prompts bleiben beim lokalen Modell, der Rest geht an eine Cloud-API. Werkzeuge wie [PromptQuorum](/de) können einen Prompt parallel an ein lokales Ollama-Modell und an Cloud-Modelle senden.
-- **Erst rechnen:** Der [Kostenrechner Lokale KI vs. Cloud-KI](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) und [Lokale LLMs vs. Cloud-GPU: Was ist günstiger?](/de/local-llms/local-llm-vs-cloud-gpu-cost) rechnen die Zahlen durch.
+- **Erst rechnen:** Der [Kostenrechner Lokale KI vs. Cloud-KI](/de/local-llms/local-llm-cost-calculator-build-vs-rent) und [Lokale LLMs vs. Cloud-GPU: Was ist günstiger?](/de/local-llms/local-llm-vs-cloud-gpu-cost) rechnen die Zahlen durch.
 - Entscheidungsrahmen: lokal bei sensiblen Daten, gleichbleibend hohem Volumen, Offline-Nutzung oder zum Lernen; Cloud bei Spitzenqualität, geringem Volumen, vielen Nutzern oder ohne Einrichtung.
 - **Die Wahl wirkt sich je nach Region unterschiedlich auf Datenschutzpflichten aus; die folgenden Punkte sind Zusammenfassungen der am 23. Dezember 2026 gelesenen Quellen und keine Rechtsberatung.** Fragen Sie eine qualifizierte Juristin oder einen Juristen, bevor Sie personenbezogene Daten verarbeit
 - **EU (DSGVO):** Der Text der DSGVO (inoffizielle Kopie auf [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) sieht in Artikel 28 vor, dass Verantwortliche nur Auftragsverarbeiter einsetzen, die geeignete Maßnahmen gewährleisten, und dass die Verarbeitung durch einen Auftragsverarbeiter über einen V
@@ -459,12 +459,12 @@
 - **Japan:** Das APPI regelt die Weitergabe personenbezogener Daten an Dritte, auch im Ausland. Die Personal Information Protection Commission veröffentlicht das Gesetz und eine englische Übersetzung auf [ppc.go.jp](https://www.ppc.go.jp/en/legal/). PromptQuorum hat diese Bestimmungen nicht geprüft; p
 - **China:** Laut [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17. März 2022) verlangt Artikel 38 des PIPL für Übermittlungen ins Ausland einen von drei Wegen: eine Sicherheitsbewertung der CAC, eine Zertifizierung oder einen CAC-Standardve
 - [Ollama installieren](/de/local-llms/how-to-install-ollama) — ein lokales LLM zum Vergleich mit Ihrem Cloud-API-Workflow einrichten
-- [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) — aktuelle lokale Modelle und RAM-Anforderungen
+- [Beste lokale LLMs 2026](/de/local-llms/best-local-llms) — aktuelle lokale Modelle und RAM-Anforderungen
 - [LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) — wie Quantisierung den Hardwarebedarf lokaler Modelle senkt
 - [Sicherheits- und Datenschutz-Checkliste für lokale LLMs](/de/local-llms/local-llm-security-privacy-checklist) — 12-Schritte-Prüfung für lokale Setups
 - [Tokens, Kosten und Limits](/de/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — wie die API-Preisbildung funktioniert
 - [Beste lokale LLM-Modelle für Einsteiger](/de/local-llms/best-beginner-local-llm-models) — wo Sie mit lokaler Inferenz anfangen
-- [Lokale KI vs. Cloud-KI: Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — Kaufen und Mieten in Zahlen
+- [Lokale KI vs. Cloud-KI: Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent) — Kaufen und Mieten in Zahlen
 - [Lokale LLMs vs. Cloud-GPU: Was ist günstiger?](/de/local-llms/local-llm-vs-cloud-gpu-cost) — gemietete GPUs gegen eigene Hardware
 - Oft ja. Laut der [Ollama-Dokumentation](https://docs.ollama.com/api/openai-compatibility) und der [LM-Studio-Dokumentation](https://lmstudio.ai/docs/developer/openai-compat) bieten beide eine OpenAI-kompatible API auf localhost (http://localhost:11434/v1/ bei Ollama, http://localhost:1234/v1 bei LM 
 - Jeder Anbieter nennt seine eigene Regel. Laut ihren am 23. Dezember 2026 gelesenen Seiten nutzt OpenAI API-Daten ohne Opt-in nicht zum Training, Anthropic nutzt Ein- und Ausgaben kommerzieller Produkte standardmäßig nicht, und Google unterscheidet Paid Services von Unpaid Services. PromptQuorum hat 
@@ -547,13 +547,13 @@
 - Apple M3 Pro (18 GPU cores)
 - **Dans l\'Artificial Analysis Intelligence Index lu le 23 décembre 2026, les modèles les mieux notés sont des modèles cloud propriétaires : Claude Opus 5.6 à 65, Claude Fable 5.2 à 62 et GPT-6.3 Astra à 61.** Les meilleurs modèles à poids ouverts listés sont plus bas, par exemple Kimi K3.1 Pro à 43 
 - L\'indice est un score composite unique d\'un tiers. Il ne dit pas comment un modèle se comporte sur vos documents, et un modèle à poids ouverts ne tient pas forcément sur un portable. Vérifiez la taille et la mémoire requise sur la page du modèle avant de le télécharger.
-- Pour des tâches étroites comme la classification ou le résumé, exécutez un petit modèle local et un modèle cloud sur les mêmes 20 prompts réels et comparez vous-même les résultats. Le guide [Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms-2026) liste des candidats locaux actuels.
+- Pour des tâches étroites comme la classification ou le résumé, exécutez un petit modèle local et un modèle cloud sur les mêmes 20 prompts réels et comparez vous-même les résultats. Le guide [Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms) liste des candidats locaux actuels.
 - Que choisir : LLM local ou API cloud ?
 - **Choisissez un LLM local si :** vos prompts contiennent des données que vous ne voulez pas envoyer à un tiers, un volume élevé et régulier occupe votre matériel, vous avez besoin d\'un usage hors ligne ou vous voulez figer vous-même la version du modèle.
 - **Choisissez une API cloud si :** il vous faut les modèles les mieux classés, votre volume est faible ou irrégulier, beaucoup de personnes l\'utilisent en même temps ou vous n\'avez ni matériel ni temps pour l\'exploiter.
 - **Louez ou utilisez des modèles ouverts hébergés si :** vous voulez des poids ouverts sans acheter de matériel. Voir [location de GPU et fournisseurs d\'API d\'inférence](/fr/power-local-llm/best-cloud-gpu-providers) et l\'[avis sur Novita AI](/fr/power-local-llm/novita-ai-review).
 - **Répartissez selon la sensibilité :** gardez les prompts privés sur le modèle local et envoyez le reste à une API cloud. Des outils comme [PromptQuorum](/fr) peuvent envoyer un même prompt à un modèle Ollama local et à des modèles cloud côte à côte.
-- **Faites d\'abord le calcul :** le [calculateur de coût IA locale vs IA cloud](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) et [LLM local vs GPU cloud : qu\'est-ce qui coûte le moins ?](/fr/local-llms/local-llm-vs-cloud-gpu-cost) détaillent les chiffres.
+- **Faites d\'abord le calcul :** le [calculateur de coût IA locale vs IA cloud](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) et [LLM local vs GPU cloud : qu\'est-ce qui coûte le moins ?](/fr/local-llms/local-llm-vs-cloud-gpu-cost) détaillent les chiffres.
 - Cadre de décision : local pour des données sensibles, un volume élevé et régulier, l\'usage hors ligne ou l\'apprentissage ; cloud pour la qualité maximale, un faible volume, beaucoup d\'utilisateurs ou zéro installation.
 - **Le choix pèse différemment sur les obligations de protection des données selon la région ; les points ci-dessous résument les sources citées, lues le 23 décembre 2026, et ne constituent pas un conseil juridique.** Consultez un juriste qualifié avant de traiter des données personnelles.
 - **UE (RGPD) :** le texte du RGPD (copie non officielle sur [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) prévoit à l\'article 28 que le responsable du traitement ne recourt qu\'à des sous-traitants capables d\'appliquer des mesures appropriées, et que le traitement par un sous-traitant est régi
@@ -561,12 +561,12 @@
 - **Japon :** la loi APPI fixe des règles pour la fourniture de données personnelles à des tiers, y compris à l\'étranger. La Personal Information Protection Commission publie la loi et une traduction anglaise sur [ppc.go.jp](https://www.ppc.go.jp/en/legal/). PromptQuorum n\'a pas examiné ces disposit
 - **Chine :** selon l\'[IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 mars 2022), l\'article 38 de la PIPL exige l\'une de trois voies pour les transferts à l\'étranger : une évaluation de sécurité de la CAC, une certification ou un contra
 - [Installer Ollama](/fr/local-llms/how-to-install-ollama) — mettre en route un LLM local à comparer avec votre flux d\'API cloud
-- [Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms-2026) — modèles locaux actuels et mémoire requise
+- [Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms) — modèles locaux actuels et mémoire requise
 - [La quantification des LLMs expliquée](/fr/local-llms/llm-quantization-explained) — comment la quantification réduit les besoins matériels des modèles locaux
 - [Liste de contrôle sécurité et confidentialité des LLMs locaux](/fr/local-llms/local-llm-security-privacy-checklist) — audit en 12 étapes pour les installations locales
 - [Tokens, coûts et limites](/fr/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — comment fonctionne la tarification des APIs
 - [Meilleurs modèles LLM locaux pour débuter](/fr/local-llms/best-beginner-local-llm-models) — par où commencer avec l\'inférence locale
-- [IA locale vs IA cloud : calculateur de coût](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — construire ou louer, en chiffres
+- [IA locale vs IA cloud : calculateur de coût](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) — construire ou louer, en chiffres
 - [LLM local vs GPU cloud : qu\'est-ce qui coûte le moins ?](/fr/local-llms/local-llm-vs-cloud-gpu-cost) — GPU loués face à votre propre matériel
 - [Location de GPU et fournisseurs d\'API d\'inférence](/fr/power-local-llm/best-cloud-gpu-providers) — options de location et d\'API pour les modèles ouverts, avec l\'[avis sur Novita AI](/fr/power-local-llm/novita-ai-review)
 - Puis-je passer d\'un modèle local à un modèle cloud dans la même application ?
@@ -630,12 +630,12 @@
 - Apple M3 Pro (18 GPU cores)
 - **Artificial Analysis Intelligence Index（2026年12月23日に読み取り）では、最高スコアのモデルは独自仕様のクラウドモデルで、Claude Opus 5.6が65、Claude Fable 5.2が62、GPT-6.3 Astraが61でした。** 掲載中の最良のオープンウェイトモデルはそれより低く、たとえばKimi K3.1 Proが43、GLM-5.4が37です（[Artificial Analysisのランキング](https://artificialanalysis.ai/leaderboards/models)、ページに日付の表示はありませ
 - この指標は第三者による単一の総合スコアです。自分の文書での性能は示さず、オープンウェイトのモデルがそのままノートPCに収まるわけでもありません。ダウンロード前にモデルのページでサイズと必要メモリを確認してください。
-- 分類や要約のような限られたタスクでは、小さなローカルモデルとクラウドモデルに同じ20件の実際のプロンプトを与え、結果を自分で比べてください。[2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms-2026)に現行の候補があります。
+- 分類や要約のような限られたタスクでは、小さなローカルモデルとクラウドモデルに同じ20件の実際のプロンプトを与え、結果を自分で比べてください。[2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms)に現行の候補があります。
 - **ローカルLLMを選ぶ場合：** プロンプトに第三者へ送りたくないデータがある、安定した大量処理でハードウェアが埋まる、オフライン利用が必要、またはモデルのバージョンを自分で固定したいとき。
 - **クラウドAPIを選ぶ場合：** 上位のモデルが必要、利用量が少ないか波がある、多数が同時に使う、またはハードウェアや運用の時間がないとき。
 - **レンタルやホスト型のオープンモデルを選ぶ場合：** ハードを買わずにオープンウェイトを使いたいとき。[GPUレンタルと推論APIプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)と[Novita AIのレビュー](/ja/power-local-llm/novita-ai-review)を参照してください。
 - **機密度で振り分ける：** 非公開のプロンプトはローカルモデルに残し、それ以外をクラウドAPIに送ります。[PromptQuorum](/ja)のようなツールは、1つのプロンプトをローカルのOllamaモデルとクラウドモデルに並べて送れます。
-- **先に計算する：** [ローカルAI vs クラウドAI：コスト計算機](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)と[ローカルLLMとクラウドGPU：どちらが安いか](/ja/local-llms/local-llm-vs-cloud-gpu-cost)で数字を確認できます。
+- **先に計算する：** [ローカルAI vs クラウドAI：コスト計算機](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)と[ローカルLLMとクラウドGPU：どちらが安いか](/ja/local-llms/local-llm-vs-cloud-gpu-cost)で数字を確認できます。
 - 判断基準：機密データ、安定した大量処理、オフライン利用、学習目的ならローカル。最高品質、少量利用、多数のユーザー、設定不要ならクラウド。
 - **選択がデータ保護の義務に及ぼす影響は地域で異なります。以下は2026年12月23日に読み取った出典の要約であり、法的助言ではありません。** 個人データを扱う前に、資格のある弁護士に相談してください。
 - **EU（GDPR）：** GDPRの条文（[gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)の非公式コピー）は第28条で、管理者が適切な措置を講じられる処理者のみを使うこと、処理者による処理は契約で規律されることを定めています。あなたの代わりに個人データを処理するクラウド事業者は、通常そのような処理者に当たります。モデルをローカルで動かしても、GDPRのその他の義務はなくなりません。
@@ -643,12 +643,12 @@
 - **日本：** 個人情報保護法（APPI）には、個人データの第三者提供（外国への提供を含む）に関する規定があります。個人情報保護委員会が[法令](https://www.ppc.go.jp/personalinfo/legal/)と[英訳](https://www.ppc.go.jp/en/legal/)を公開しています。PromptQuorumはこれらの条文を確認していません。海外のAPIに個人データを送る前に確認してください。
 - **中国：** [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers)（2022年3月17日）によると、個人情報保護法（PIPL）第38条は国外への移転に3つの方法のいずれかを求めます：CACのセキュリティ評価、認証、またはCACの標準契約です。その後に変更された可能性があるため、現行の要件を確認してください。
 - [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — ローカルLLMを動かしてクラウドAPIの運用と比べる
-- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms-2026) — 現行のローカルモデルと必要RAM
+- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms) — 現行のローカルモデルと必要RAM
 - [LLM量子化の解説](/ja/local-llms/llm-quantization-explained) — 量子化でローカルモデルの必要スペックがどう下がるか
 - [ローカルLLMのセキュリティとプライバシーのチェックリスト](/ja/local-llms/local-llm-security-privacy-checklist) — ローカル環境の12項目の点検
 - [トークン、コスト、制限](/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — API料金の仕組み
 - [初心者向けローカルLLMモデル](/ja/local-llms/best-beginner-local-llm-models) — ローカル推論の始め方
-- [ローカルAI vs クラウドAI：コスト計算機](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 購入とレンタルを数字で比較
+- [ローカルAI vs クラウドAI：コスト計算機](/ja/local-llms/local-llm-cost-calculator-build-vs-rent) — 購入とレンタルを数字で比較
 - [ローカルLLMとクラウドGPU：どちらが安いか](/ja/local-llms/local-llm-vs-cloud-gpu-cost) — レンタルGPUと自前ハードの比較
 - [GPUレンタルと推論APIプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — オープンモデル向けのレンタルとAPIの選択肢。[Novita AIのレビュー](/ja/power-local-llm/novita-ai-review)も参照
 - 同じアプリケーションでローカルモデルとクラウドモデルを切り替えられますか？
@@ -709,12 +709,12 @@
 - Apple M3 Pro (18 GPU cores)
 - **在Artificial Analysis Intelligence Index（2026年12月23日读取）上，得分最高的模型是专有云端模型：Claude Opus 5.6为65，Claude Fable 5.2为62，GPT-6.3 Astra为61。** 榜单中最好的开放权重模型得分更低，例如Kimi K3.1 Pro为43，GLM-5.4为37（[Artificial Analysis榜单](https://artificialanalysis.ai/leaderboards/models)，页面未显示日期）。
 - 该指数是第三方的单一综合分数，不能说明模型在你的文档上的表现，开放权重模型也不一定能装进笔记本。下载前请在模型页面核对大小和所需内存。
-- 对分类或摘要这类范围明确的任务，请用同样的20条真实提示词分别运行小型本地模型和云端模型，并自己比较结果。[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026)列出了当前的本地候选模型。
+- 对分类或摘要这类范围明确的任务，请用同样的20条真实提示词分别运行小型本地模型和云端模型，并自己比较结果。[2026年最佳本地LLM](/zh/local-llms/best-local-llms)列出了当前的本地候选模型。
 - **选择本地LLM的情形：** 提示词包含不想发送给第三方的数据，稳定的大量调用能让硬件保持忙碌，需要离线使用，或想自己固定模型版本。
 - **选择云端API的情形：** 需要排名最高的模型，用量少或波动大，很多人同时使用，或没有硬件和时间来运维。
 - **租用或使用托管开放模型的情形：** 想用开放权重但不想买硬件。参见[GPU租用与推理API服务商](/zh/power-local-llm/best-cloud-gpu-providers)和[Novita AI评测](/zh/power-local-llm/novita-ai-review)。
 - **按敏感度分流：** 私密提示词留在本地模型，其余发送到云端API。[PromptQuorum](/zh)等工具可以把同一个提示词并排发送给本地Ollama模型和云端模型。
-- **先算账：** [本地AI vs 云端AI：成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)和[本地LLM与云GPU：哪个更便宜？](/zh/local-llms/local-llm-vs-cloud-gpu-cost)给出了详细数字。
+- **先算账：** [本地AI vs 云端AI：成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)和[本地LLM与云GPU：哪个更便宜？](/zh/local-llms/local-llm-vs-cloud-gpu-cost)给出了详细数字。
 - 决策框架：敏感数据、稳定的大量调用、离线使用或学习选本地；追求最高质量、用量少、用户多或零配置选云端。
 - **不同地区的选择对数据保护义务的影响不同；以下是对2026年12月23日读取的所引出处的概述，不构成法律意见。** 处理个人数据前请咨询合格的律师。
 - **欧盟（GDPR）：** GDPR条文（[gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)上的非官方副本）在第28条规定，控制者只应使用能够采取适当措施的处理者，处理者进行的处理由合同规范。替你处理个人数据的云端服务商通常就是这样的处理者。在本地运行模型并不会免除你在GDPR下的其他义务。
@@ -722,12 +722,12 @@
 - **日本：** 《个人信息保护法》（APPI）对向第三方提供个人数据（包括向境外提供）设有规定。个人信息保护委员会在[ppc.go.jp](https://www.ppc.go.jp/en/legal/)公布了法律及其英译本。PromptQuorum没有审阅这些条款；向境外API发送个人数据前请先核对。
 - **中国：** 据[IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers)（2022年3月17日），《个人信息保护法》（PIPL）第38条要求数据出境采用三种途径之一：国家网信办（CAC）安全评估、认证或CAC标准合同。此后规则可能已变化，请核对现行要求。
 - [如何安装Ollama](/zh/local-llms/how-to-install-ollama) — 运行一个本地LLM，与你的云端API流程对比
-- [2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026) — 当前的本地模型与内存要求
+- [2026年最佳本地LLM](/zh/local-llms/best-local-llms) — 当前的本地模型与内存要求
 - [LLM量化详解](/zh/local-llms/llm-quantization-explained) — 量化如何降低本地模型的硬件需求
 - [本地LLM安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist) — 本地部署的12步检查
 - [Token、成本与限制](/zh/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — API定价如何运作
 - [适合初学者的本地LLM模型](/zh/local-llms/best-beginner-local-llm-models) — 本地推理从哪里开始
-- [本地AI vs 云端AI：成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 自建与租用的数字对比
+- [本地AI vs 云端AI：成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent) — 自建与租用的数字对比
 - [本地LLM与云GPU：哪个更便宜？](/zh/local-llms/local-llm-vs-cloud-gpu-cost) — 租用GPU与自有硬件对比
 - [GPU租用与推理API服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 开放模型的租用与API选项，另见[Novita AI评测](/zh/power-local-llm/novita-ai-review)
 - 通常可以。据[Ollama文档](https://docs.ollama.com/api/openai-compatibility)和[LM Studio文档](https://lmstudio.ai/docs/developer/openai-compat)，两者都在localhost上提供兼容OpenAI的API（Ollama为http://localhost:11434/v1/，LM Studio为http://localhost:1234/v1），因此许多应用只需更换基础URL和模型名称。Ollama要求填写API密钥值但会忽略它，并列出了logprobs、tool_choice等不支
@@ -784,12 +784,12 @@
 - Apple M3 Pro (18 GPU cores)
 - **Artificial Analysis Intelligence Index(2026년 12월 23일 읽음)에서 점수가 가장 높은 모델은 독점 클라우드 모델로, Claude Opus 5.6이 65, Claude Fable 5.2가 62, GPT-6.3 Astra가 61입니다.** 목록의 최고 오픈 웨이트 모델은 이보다 낮아 Kimi K3.1 Pro가 43, GLM-5.4가 37입니다([Artificial Analysis 순위표](https://artificialanalysis.ai/leaderboards/models), 페이지에 날짜 
 - 이 지표는 제3자가 만든 하나의 종합 점수입니다. 내 문서에서의 성능을 알려 주지 않으며, 오픈 웨이트 모델이라고 해서 노트북에 그대로 들어가는 것도 아닙니다. 내려받기 전에 모델 페이지에서 크기와 필요 메모리를 확인하십시오.
-- 분류나 요약처럼 범위가 좁은 작업은 작은 로컬 모델과 클라우드 모델에 같은 실제 프롬프트 20개를 넣어 결과를 직접 비교하십시오. [2026 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026)에 현재의 로컬 후보가 나와 있습니다.
+- 분류나 요약처럼 범위가 좁은 작업은 작은 로컬 모델과 클라우드 모델에 같은 실제 프롬프트 20개를 넣어 결과를 직접 비교하십시오. [2026 최고의 로컬 LLM](/ko/local-llms/best-local-llms)에 현재의 로컬 후보가 나와 있습니다.
 - **로컬 LLM을 선택할 때:** 프롬프트에 제3자에게 보내고 싶지 않은 데이터가 있거나, 꾸준한 대량 처리로 하드웨어가 계속 가동되거나, 오프라인 사용이 필요하거나, 모델 버전을 직접 고정하고 싶을 때입니다.
 - **클라우드 API를 선택할 때:** 상위권 모델이 필요하거나, 사용량이 적거나 들쭉날쭉하거나, 많은 사람이 동시에 쓰거나, 운영할 하드웨어와 시간이 없을 때입니다.
 - **대여하거나 호스팅된 오픈 모델을 쓸 때:** 하드웨어를 사지 않고 오픈 웨이트를 쓰고 싶을 때입니다. [GPU 대여 및 추론 API 업체](/ko/power-local-llm/best-cloud-gpu-providers)와 [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)를 참조하십시오.
 - **민감도에 따라 나누기:** 비공개 프롬프트는 로컬 모델에 두고 나머지는 클라우드 API로 보냅니다. [PromptQuorum](/ko) 같은 도구는 한 프롬프트를 로컬 Ollama 모델과 클라우드 모델에 나란히 보낼 수 있습니다.
-- **먼저 계산하기:** [로컬 AI vs 클라우드 AI: 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)와 [로컬 LLM vs 클라우드 GPU: 무엇이 더 저렴한가](/ko/local-llms/local-llm-vs-cloud-gpu-cost)에서 숫자를 확인할 수 있습니다.
+- **먼저 계산하기:** [로컬 AI vs 클라우드 AI: 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)와 [로컬 LLM vs 클라우드 GPU: 무엇이 더 저렴한가](/ko/local-llms/local-llm-vs-cloud-gpu-cost)에서 숫자를 확인할 수 있습니다.
 - 판단 기준: 민감한 데이터, 꾸준한 대량 처리, 오프라인 사용, 학습이면 로컬. 최고 품질, 적은 사용량, 많은 사용자, 설정 없이 쓰려면 클라우드.
 - **선택이 데이터 보호 의무에 미치는 영향은 지역마다 다릅니다. 아래는 2026년 12월 23일에 읽은 출처의 요약이며 법률 자문이 아닙니다.** 개인 데이터를 처리하기 전에 자격을 갖춘 변호사와 상담하십시오.
 - **EU(GDPR):** GDPR 조문([gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)의 비공식 사본)은 제28조에서 컨트롤러가 적절한 조치를 적용할 수 있는 처리자만 써야 하며, 처리자의 처리는 계약으로 규율된다고 정합니다. 사용자를 대신해 개인 데이터를 처리하는 클라우드 제공사는 보통 이런 처리자에 해당합니다. 모델을 로컬에서 실행해도 GDPR의 다른 의무는 사라지지 않습니다.
@@ -797,12 +797,12 @@
 - **일본:** APPI는 해외를 포함한 제3자에 대한 개인 데이터 제공 규칙을 정하고 있습니다. 개인정보보호위원회가 법령과 영문 번역본을 [ppc.go.jp](https://www.ppc.go.jp/en/legal/)에 공개합니다. PromptQuorum은 이 조항들을 검토하지 않았습니다. 해외 API에 개인 데이터를 보내기 전에 확인하십시오.
 - **중국:** [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers)(2022년 3월 17일)에 따르면 PIPL 제38조는 국외 이전에 세 가지 경로 중 하나를 요구합니다. CAC 보안 평가, 인증, 또는 CAC 표준계약입니다. 이후 규칙이 바뀌었을 수 있으므로 현행 요건을 확인하십시오.
 - [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 로컬 LLM을 실행해 클라우드 API 워크플로와 비교해 보십시오
-- [2026 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 현재의 로컬 모델과 필요 RAM
+- [2026 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 현재의 로컬 모델과 필요 RAM
 - [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — 양자화가 로컬 모델의 하드웨어 요구 사항을 낮추는 방식
 - [로컬 LLM 보안 및 프라이버시 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist) — 로컬 환경을 위한 12단계 점검
 - [토큰, 비용 및 한계](/ko/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — API 가격이 정해지는 방식
 - [초보자를 위한 최고의 로컬 LLM 모델](/ko/local-llms/best-beginner-local-llm-models) — 로컬 추론을 시작하는 방법
-- [로컬 AI vs 클라우드 AI: 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 구매와 렌탈을 숫자로 비교
+- [로컬 AI vs 클라우드 AI: 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent) — 구매와 렌탈을 숫자로 비교
 - [로컬 LLM vs 클라우드 GPU: 무엇이 더 저렴한가](/ko/local-llms/local-llm-vs-cloud-gpu-cost) — 빌린 GPU와 내 하드웨어 비교
 - [GPU 대여 및 추론 API 업체](/ko/power-local-llm/best-cloud-gpu-providers) — 오픈 모델을 위한 대여와 API 옵션, [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)도 참조
 - 같은 애플리케이션에서 로컬 모델과 클라우드 모델을 전환할 수 있습니까?

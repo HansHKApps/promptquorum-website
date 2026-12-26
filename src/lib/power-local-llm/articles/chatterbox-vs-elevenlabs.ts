@@ -541,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Hardware guide for local AI workloads, including voice-cloning use cases like Chatterbox.'
           },
           {
-            url: '/power-local-llm/build-local-voice-assistant-2026',
+            url: '/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: 'A complete guide to combining local speech recognition, an LLM, and TTS for a private voice assistant.'
           }
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Hardware-Leitfaden für lokale KI-Workloads, inklusive Voice-Cloning-Anwendungsfällen wie Chatterbox.'
           },
           {
-            url: '/de/power-local-llm/build-local-voice-assistant-2026',
+            url: '/de/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: 'Ein vollständiger Leitfaden zur Kombination von lokaler Spracherkennung, einem LLM und TTS für einen privaten Sprachassistenten.'
           }
@@ -1975,7 +1975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Guide matériel pour les charges de travail d\'IA locale, y compris les cas d\'usage de clonage vocal comme Chatterbox.'
           },
           {
-            url: '/fr/power-local-llm/build-local-voice-assistant-2026',
+            url: '/fr/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: 'Un guide complet pour combiner reconnaissance vocale locale, LLM et TTS pour un assistant vocal privé.'
           }
@@ -2693,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Guía de hardware para cargas de trabajo de IA local, incluidos casos de uso de clonación de voz como Chatterbox.'
           },
           {
-            url: '/es/power-local-llm/build-local-voice-assistant-2026',
+            url: '/es/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: 'Una guía completa para combinar reconocimiento de voz local, un LLM y TTS para un asistente de voz privado.'
           }
@@ -3411,7 +3411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Chatterboxのような音声クローンの用途を含む、ローカルAIワークロード向けハードウェアガイド。'
           },
           {
-            url: '/ja/power-local-llm/build-local-voice-assistant-2026',
+            url: '/ja/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: 'プライベートな音声アシスタントのために、ローカル音声認識、LLM、TTSを組み合わせる完全ガイド。'
           }
@@ -4128,7 +4128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: '本地 AI 工作负载的硬件指南，包括 Chatterbox 这类语音克隆使用场景。'
           },
           {
-            url: '/zh/power-local-llm/build-local-voice-assistant-2026',
+            url: '/zh/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: '结合本地语音识别、LLM 和 TTS 打造私人语音助手的完整指南。'
           }
@@ -4845,7 +4845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Guia de hardware para cargas de trabalho de IA local, incluindo casos de uso de clonagem de voz como o Chatterbox.'
           },
           {
-            url: '/pt/power-local-llm/build-local-voice-assistant-2026',
+            url: '/pt/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: 'Um guia completo para combinar reconhecimento de voz local, um LLM e TTS para um assistente de voz privado.'
           }
@@ -5563,7 +5563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'دليل أجهزة لأعباء عمل الذكاء الاصطناعي المحلي، بما في ذلك حالات استخدام استنساخ الصوت مثل Chatterbox.'
           },
           {
-            url: '/ar/power-local-llm/build-local-voice-assistant-2026',
+            url: '/ar/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: 'دليل كامل للجمع بين التعرف على الصوت محلياً ونموذج لغوي كبير وTTS لمساعد صوتي خاص.'
           }
@@ -6280,7 +6280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Chatterbox와 같은 음성 복제 사용 사례를 포함한 로컬 AI 작업용 하드웨어 가이드입니다.'
           },
           {
-            url: '/ko/power-local-llm/build-local-voice-assistant-2026',
+            url: '/ko/power-local-llm/build-local-voice-assistant',
             title: 'Build a Fully Offline Voice Assistant: Whisper + LLM + Piper',
             description: '로컬 음성 인식, LLM, TTS를 결합해 개인 음성 비서를 만드는 완전한 가이드입니다.'
           }

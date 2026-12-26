@@ -116,7 +116,7 @@
 - ¿Decide todo el coste si mis datos deben quedarse en mis instalaciones?
 - No. Si los documentos o los prompts no pueden salir de tus instalaciones, puede que una GPU alquilada quede descartada sea cual sea su precio, y las horas de equilibrio anteriores no se aplican. Es la valoración de PromptQuorum; revisa tu contrato o tu política.
 - ¿Qué pasa con los clientes de la UE con requisitos del RGPD?
-- El cumplimiento cambia qué proveedores puedes usar. La [comparativa de GPU en la nube para el RGPD →](/es/local-llms/eu-cloud-gpu-gdpr-2026) cubre Hetzner, Scaleway y OVHcloud.
+- El cumplimiento cambia qué proveedores puedes usar. La [comparativa de GPU en la nube para el RGPD →](/es/local-llms/eu-cloud-gpu-gdpr) cubre Hetzner, Scaleway y OVHcloud.
 - Tratar los valores de ejemplo como hechos: el precio de compra, la potencia y la tarifa eléctrica cambian el resultado varias veces.
 - Ignorar el PC anfitrión: una GPU necesita un equipo, una fuente de alimentación y refrigeración que no están en el precio de la tarjeta.
 - Comparar tamaños de memoria distintos: una T4 de 16 GiB y una RTX 4090 de 24 GB no ejecutan los mismos modelos.
@@ -217,7 +217,7 @@
 - هل تحسم التكلفة كل شيء إذا كان يجب أن تبقى بياناتي داخل مقرّي؟
 - لا. إذا كان يجب ألا تغادر المستندات أو الأوامر مقرّك، فقد لا يكون استئجار GPU خيارًا مهما كان سعره، ولا تنطبق ساعات التعادل أعلاه. هذا تقدير PromptQuorum؛ راجع عقدك أو سياستك.
 - ماذا عن عملاء الاتحاد الأوروبي الذين لديهم متطلبات GDPR؟
-- يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي [مقارنة GPU السحابية لمتطلبات GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) كلًّا من Hetzner وScaleway وOVHcloud.
+- يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي [مقارنة GPU السحابية لمتطلبات GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr) كلًّا من Hetzner وScaleway وOVHcloud.
 - التعامل مع مدخلات المثال كحقائق: سعر الشراء والقدرة الكهربائية وسعر الكهرباء تغيّر النتيجة عدة أضعاف.
 - تجاهل الحاسوب المضيف: تحتاج GPU إلى جهاز ومزوّد طاقة وتبريد غير داخلة في سعر البطاقة.
 - مقارنة أحجام ذاكرة مختلفة: بطاقة T4 بذاكرة 16 GiB وبطاقة RTX 4090 بذاكرة 24 GB لا تشغّلان النماذج نفسها.
@@ -319,7 +319,7 @@
 - O custo decide tudo se meus dados precisam ficar nas minhas instalações?
 - Não. Se documentos ou prompts não podem sair das suas instalações, uma GPU alugada pode estar fora de questão independentemente do preço, e as horas de equilíbrio acima não se aplicam. É a avaliação da PromptQuorum; confira seu contrato ou sua política.
 - E clientes da UE com requisitos do GDPR?
-- A conformidade muda quais provedores você pode usar. A [comparação de GPUs na nuvem para o GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) cobre Hetzner, Scaleway e OVHcloud.
+- A conformidade muda quais provedores você pode usar. A [comparação de GPUs na nuvem para o GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr) cobre Hetzner, Scaleway e OVHcloud.
 - Ignorar o PC hospedeiro: uma GPU precisa de uma máquina, de uma fonte de alimentação e de refrigeração que não estão no preço da placa.
 - Comparar tamanhos de memória diferentes: uma T4 de 16 GiB e uma RTX 4090 de 24 GB não rodam os mesmos modelos.
 - Usar uma tarifa só: a Runpod lista a RTX 4090 a US$ 0,89/hora, enquanto a oferta típica da Vast.ai era de US$ 0,45/hora segundo a aliteq em 18 de dezembro de 2026, o que muda o equilíbrio de cerca de 2.400 para cerca de 5.200 horas.
@@ -407,7 +407,7 @@
 - Bis zum Ersatz haben Sie Ausfallzeit. Cloud-Kapazität kann als Ausweichlösung dienen, was ein häufiger Grund ist, neben einer lokalen GPU ein kleines Cloud-Budget zu behalten.
 - Entscheiden allein die Kosten, wenn meine Daten in meinen eigenen Räumen bleiben müssen?
 - Nein. Wenn Dokumente oder Prompts Ihre Räume nicht verlassen dürfen, kommt eine gemietete GPU womöglich unabhängig vom Preis nicht infrage, und die Break-even-Stunden oben gelten dann nicht. Das ist die Einschätzung von PromptQuorum; prüfen Sie Ihren Vertrag oder Ihre Richtlinie.
-- Compliance bestimmt, welche Anbieter Sie nutzen können. Der [Vergleich von Cloud-GPUs für die DSGVO →](/de/local-llms/eu-cloud-gpu-gdpr-2026) behandelt Hetzner, Scaleway und OVHcloud.
+- Compliance bestimmt, welche Anbieter Sie nutzen können. Der [Vergleich von Cloud-GPUs für die DSGVO →](/de/local-llms/eu-cloud-gpu-gdpr) behandelt Hetzner, Scaleway und OVHcloud.
 - Beispielwerte als Fakten behandeln: Kaufpreis, Leistungsaufnahme und Strompreis verändern das Ergebnis um ein Vielfaches.
 - Den Host-PC ignorieren: Eine GPU braucht einen Rechner, ein Netzteil und Kühlung, die nicht im Kartenpreis enthalten sind.
 - Unterschiedliche Speichergrößen vergleichen: Eine T4 mit 16 GiB und eine RTX 4090 mit 24 GB führen nicht dieselben Modelle aus.
@@ -501,7 +501,7 @@
 - データを自社の外に出せない場合、費用だけで決まりますか？
 - いいえ。書類やプロンプトを自社の外に出せない場合、価格にかかわらずレンタルのGPUは選べないことがあり、上の損益分岐時間は当てはまりません。これはPromptQuorumの見方です。契約や社内規程をご確認ください。
 - GDPRの要件があるEUの利用者はどうなりますか？
-- コンプライアンスにより、使えるプロバイダーが変わります。[EU GDPR対応のクラウドGPU比較 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)でHetzner、Scaleway、OVHcloudを扱っています。
+- コンプライアンスにより、使えるプロバイダーが変わります。[EU GDPR対応のクラウドGPU比較 →](/ja/local-llms/eu-cloud-gpu-gdpr)でHetzner、Scaleway、OVHcloudを扱っています。
 - 例の入力値を事実として扱う：購入価格、消費電力、電気料金で結果は何倍にも変わります。
 - ホストPCを無視する：GPUには、カード価格に含まれない本体、電源、冷却が必要です。
 - メモリサイズの違うものを比べる：16GiBのT4と24GBのRTX 4090は、同じモデルを動かせません。
@@ -595,7 +595,7 @@
 - Vous êtes à l'arrêt jusqu'au remplacement. La capacité cloud peut servir de solution de repli, ce qui est une raison courante de garder un petit budget cloud à côté d'un GPU local.
 - Le coût décide-t-il de tout si mes données doivent rester dans mes locaux ?
 - Non. Si des documents ou des prompts ne doivent pas quitter vos locaux, un GPU loué peut être exclu quel que soit son prix, et les heures de rentabilité ci-dessus ne s'appliquent pas. C'est l'appréciation de PromptQuorum ; vérifiez votre contrat ou votre politique interne.
-- La conformité change les fournisseurs que vous pouvez utiliser. La [comparaison des GPU cloud pour le RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) couvre Hetzner, Scaleway et OVHcloud.
+- La conformité change les fournisseurs que vous pouvez utiliser. La [comparaison des GPU cloud pour le RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr) couvre Hetzner, Scaleway et OVHcloud.
 - Traiter les valeurs d'exemple comme des faits : prix d'achat, puissance et tarif de l'électricité changent le résultat de plusieurs fois.
 - Ignorer le PC hôte : un GPU a besoin d'une machine, d'une alimentation et d'un refroidissement qui ne sont pas dans le prix de la carte.
 - Comparer des tailles de mémoire différentes : un T4 de 16 GiB et une RTX 4090 de 24 Go n'exécutent pas les mêmes modèles.
@@ -682,7 +682,7 @@
 - 不是。服务商会调整标价，DigitalOcean的价格页自己也说价格可能变动。请在做决定当天查看服务商页面。
 - 更换之前你会有停机时间。云端算力可以作为备用，这是在本地GPU旁保留少量云预算的常见原因。
 - 不能。如果文档或提示词不能离开你的场所，无论价格如何，租用GPU都可能不可行，上面的回本小时数也就不适用。这是PromptQuorum的判断；请核对你的合同或政策。
-- 合规要求会改变你能使用的服务商。[欧盟GDPR云GPU对比 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026)涵盖Hetzner、Scaleway和OVHcloud。
+- 合规要求会改变你能使用的服务商。[欧盟GDPR云GPU对比 →](/zh/local-llms/eu-cloud-gpu-gdpr)涵盖Hetzner、Scaleway和OVHcloud。
 - 忽略主机：GPU需要主机、电源和散热，这些都不在显卡价格里。
 - 比较不同显存大小：16 GiB的T4和24 GB的RTX 4090运行不了同样的模型。
 - 只用一个价格：Runpod列出RTX 4090为0.89美元/小时，而aliteq给出的2026年12月18日Vast.ai典型报价为0.45美元/小时，回本时间由约2,400小时变为约5,200小时。
@@ -774,7 +774,7 @@
 - 데이터를 사업장 안에 두어야 한다면 비용만으로 결정됩니까?
 - 아닙니다. 문서나 프롬프트를 사업장 밖으로 내보낼 수 없다면 가격과 무관하게 대여 GPU가 불가능할 수 있으며, 위의 손익분기 시간은 적용되지 않습니다. 이는 PromptQuorum의 판단이므로, 계약이나 내부 정책을 확인하십시오.
 - GDPR 요건이 있는 EU 고객은 어떻게 합니까?
-- 컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. [EU GDPR 클라우드 GPU 비교 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)에서 Hetzner, Scaleway, OVHcloud를 다룹니다.
+- 컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. [EU GDPR 클라우드 GPU 비교 →](/ko/local-llms/eu-cloud-gpu-gdpr)에서 Hetzner, Scaleway, OVHcloud를 다룹니다.
 - 예시 입력값을 사실로 취급하기: 구매 가격, 소비 전력, 전기 요금에 따라 결과가 몇 배씩 달라집니다.
 - 호스트 PC를 무시하기: GPU에는 카드 가격에 포함되지 않은 본체, 전원 공급 장치, 냉각이 필요합니다.
 - 요금을 하나만 보기: Runpod는 RTX 4090을 0.89달러/시간으로 올려 두었지만 aliteq의 2026년 12월 18일 Vast.ai 일반 제시가는 0.45달러/시간이어서, 손익분기가 약 2,400시간에서 약 5,200시간으로 움직입니다.
@@ -930,7 +930,7 @@
 - ¿Decide todo el coste si mis datos deben quedarse en mis instalaciones?
 - No. Si los documentos o los prompts no pueden salir de tus instalaciones, puede que una GPU alquilada quede descartada sea cual sea su precio, y las horas de equilibrio anteriores no se aplican. Es la valoración de PromptQuorum; revisa tu contrato o tu política.
 - ¿Qué pasa con los clientes de la UE con requisitos del RGPD?
-- El cumplimiento cambia qué proveedores puedes usar. La [comparativa de GPU en la nube para el RGPD →](/es/local-llms/eu-cloud-gpu-gdpr-2026) cubre Hetzner, Scaleway y OVHcloud.
+- El cumplimiento cambia qué proveedores puedes usar. La [comparativa de GPU en la nube para el RGPD →](/es/local-llms/eu-cloud-gpu-gdpr) cubre Hetzner, Scaleway y OVHcloud.
 - Tratar los valores de ejemplo como hechos: el precio de compra, la potencia y la tarifa eléctrica cambian el resultado varias veces.
 - Ignorar el PC anfitrión: una GPU necesita un equipo, una fuente de alimentación y refrigeración que no están en el precio de la tarjeta.
 - Comparar tamaños de memoria distintos: una T4 de 16 GiB y una RTX 4090 de 24 GB no ejecutan los mismos modelos.
@@ -1031,7 +1031,7 @@
 - هل تحسم التكلفة كل شيء إذا كان يجب أن تبقى بياناتي داخل مقرّي؟
 - لا. إذا كان يجب ألا تغادر المستندات أو الأوامر مقرّك، فقد لا يكون استئجار GPU خيارًا مهما كان سعره، ولا تنطبق ساعات التعادل أعلاه. هذا تقدير PromptQuorum؛ راجع عقدك أو سياستك.
 - ماذا عن عملاء الاتحاد الأوروبي الذين لديهم متطلبات GDPR؟
-- يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي [مقارنة GPU السحابية لمتطلبات GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) كلًّا من Hetzner وScaleway وOVHcloud.
+- يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي [مقارنة GPU السحابية لمتطلبات GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr) كلًّا من Hetzner وScaleway وOVHcloud.
 - التعامل مع مدخلات المثال كحقائق: سعر الشراء والقدرة الكهربائية وسعر الكهرباء تغيّر النتيجة عدة أضعاف.
 - تجاهل الحاسوب المضيف: تحتاج GPU إلى جهاز ومزوّد طاقة وتبريد غير داخلة في سعر البطاقة.
 - مقارنة أحجام ذاكرة مختلفة: بطاقة T4 بذاكرة 16 GiB وبطاقة RTX 4090 بذاكرة 24 GB لا تشغّلان النماذج نفسها.
@@ -1133,7 +1133,7 @@
 - O custo decide tudo se meus dados precisam ficar nas minhas instalações?
 - Não. Se documentos ou prompts não podem sair das suas instalações, uma GPU alugada pode estar fora de questão independentemente do preço, e as horas de equilíbrio acima não se aplicam. É a avaliação da PromptQuorum; confira seu contrato ou sua política.
 - E clientes da UE com requisitos do GDPR?
-- A conformidade muda quais provedores você pode usar. A [comparação de GPUs na nuvem para o GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) cobre Hetzner, Scaleway e OVHcloud.
+- A conformidade muda quais provedores você pode usar. A [comparação de GPUs na nuvem para o GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr) cobre Hetzner, Scaleway e OVHcloud.
 - Ignorar o PC hospedeiro: uma GPU precisa de uma máquina, de uma fonte de alimentação e de refrigeração que não estão no preço da placa.
 - Comparar tamanhos de memória diferentes: uma T4 de 16 GiB e uma RTX 4090 de 24 GB não rodam os mesmos modelos.
 - Usar uma tarifa só: a Runpod lista a RTX 4090 a US$ 0,89/hora, enquanto a oferta típica da Vast.ai era de US$ 0,45/hora segundo a aliteq em 18 de dezembro de 2026, o que muda o equilíbrio de cerca de 2.400 para cerca de 5.200 horas.
@@ -1221,7 +1221,7 @@
 - Bis zum Ersatz haben Sie Ausfallzeit. Cloud-Kapazität kann als Ausweichlösung dienen, was ein häufiger Grund ist, neben einer lokalen GPU ein kleines Cloud-Budget zu behalten.
 - Entscheiden allein die Kosten, wenn meine Daten in meinen eigenen Räumen bleiben müssen?
 - Nein. Wenn Dokumente oder Prompts Ihre Räume nicht verlassen dürfen, kommt eine gemietete GPU womöglich unabhängig vom Preis nicht infrage, und die Break-even-Stunden oben gelten dann nicht. Das ist die Einschätzung von PromptQuorum; prüfen Sie Ihren Vertrag oder Ihre Richtlinie.
-- Compliance bestimmt, welche Anbieter Sie nutzen können. Der [Vergleich von Cloud-GPUs für die DSGVO →](/de/local-llms/eu-cloud-gpu-gdpr-2026) behandelt Hetzner, Scaleway und OVHcloud.
+- Compliance bestimmt, welche Anbieter Sie nutzen können. Der [Vergleich von Cloud-GPUs für die DSGVO →](/de/local-llms/eu-cloud-gpu-gdpr) behandelt Hetzner, Scaleway und OVHcloud.
 - Beispielwerte als Fakten behandeln: Kaufpreis, Leistungsaufnahme und Strompreis verändern das Ergebnis um ein Vielfaches.
 - Den Host-PC ignorieren: Eine GPU braucht einen Rechner, ein Netzteil und Kühlung, die nicht im Kartenpreis enthalten sind.
 - Unterschiedliche Speichergrößen vergleichen: Eine T4 mit 16 GiB und eine RTX 4090 mit 24 GB führen nicht dieselben Modelle aus.
@@ -1315,7 +1315,7 @@
 - データを自社の外に出せない場合、費用だけで決まりますか？
 - いいえ。書類やプロンプトを自社の外に出せない場合、価格にかかわらずレンタルのGPUは選べないことがあり、上の損益分岐時間は当てはまりません。これはPromptQuorumの見方です。契約や社内規程をご確認ください。
 - GDPRの要件があるEUの利用者はどうなりますか？
-- コンプライアンスにより、使えるプロバイダーが変わります。[EU GDPR対応のクラウドGPU比較 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)でHetzner、Scaleway、OVHcloudを扱っています。
+- コンプライアンスにより、使えるプロバイダーが変わります。[EU GDPR対応のクラウドGPU比較 →](/ja/local-llms/eu-cloud-gpu-gdpr)でHetzner、Scaleway、OVHcloudを扱っています。
 - 例の入力値を事実として扱う：購入価格、消費電力、電気料金で結果は何倍にも変わります。
 - ホストPCを無視する：GPUには、カード価格に含まれない本体、電源、冷却が必要です。
 - メモリサイズの違うものを比べる：16GiBのT4と24GBのRTX 4090は、同じモデルを動かせません。
@@ -1409,7 +1409,7 @@
 - Vous êtes à l'arrêt jusqu'au remplacement. La capacité cloud peut servir de solution de repli, ce qui est une raison courante de garder un petit budget cloud à côté d'un GPU local.
 - Le coût décide-t-il de tout si mes données doivent rester dans mes locaux ?
 - Non. Si des documents ou des prompts ne doivent pas quitter vos locaux, un GPU loué peut être exclu quel que soit son prix, et les heures de rentabilité ci-dessus ne s'appliquent pas. C'est l'appréciation de PromptQuorum ; vérifiez votre contrat ou votre politique interne.
-- La conformité change les fournisseurs que vous pouvez utiliser. La [comparaison des GPU cloud pour le RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) couvre Hetzner, Scaleway et OVHcloud.
+- La conformité change les fournisseurs que vous pouvez utiliser. La [comparaison des GPU cloud pour le RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr) couvre Hetzner, Scaleway et OVHcloud.
 - Traiter les valeurs d'exemple comme des faits : prix d'achat, puissance et tarif de l'électricité changent le résultat de plusieurs fois.
 - Ignorer le PC hôte : un GPU a besoin d'une machine, d'une alimentation et d'un refroidissement qui ne sont pas dans le prix de la carte.
 - Comparer des tailles de mémoire différentes : un T4 de 16 GiB et une RTX 4090 de 24 Go n'exécutent pas les mêmes modèles.
@@ -1496,7 +1496,7 @@
 - 不是。服务商会调整标价，DigitalOcean的价格页自己也说价格可能变动。请在做决定当天查看服务商页面。
 - 更换之前你会有停机时间。云端算力可以作为备用，这是在本地GPU旁保留少量云预算的常见原因。
 - 不能。如果文档或提示词不能离开你的场所，无论价格如何，租用GPU都可能不可行，上面的回本小时数也就不适用。这是PromptQuorum的判断；请核对你的合同或政策。
-- 合规要求会改变你能使用的服务商。[欧盟GDPR云GPU对比 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026)涵盖Hetzner、Scaleway和OVHcloud。
+- 合规要求会改变你能使用的服务商。[欧盟GDPR云GPU对比 →](/zh/local-llms/eu-cloud-gpu-gdpr)涵盖Hetzner、Scaleway和OVHcloud。
 - 忽略主机：GPU需要主机、电源和散热，这些都不在显卡价格里。
 - 比较不同显存大小：16 GiB的T4和24 GB的RTX 4090运行不了同样的模型。
 - 只用一个价格：Runpod列出RTX 4090为0.89美元/小时，而aliteq给出的2026年12月18日Vast.ai典型报价为0.45美元/小时，回本时间由约2,400小时变为约5,200小时。
@@ -1588,7 +1588,7 @@
 - 데이터를 사업장 안에 두어야 한다면 비용만으로 결정됩니까?
 - 아닙니다. 문서나 프롬프트를 사업장 밖으로 내보낼 수 없다면 가격과 무관하게 대여 GPU가 불가능할 수 있으며, 위의 손익분기 시간은 적용되지 않습니다. 이는 PromptQuorum의 판단이므로, 계약이나 내부 정책을 확인하십시오.
 - GDPR 요건이 있는 EU 고객은 어떻게 합니까?
-- 컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. [EU GDPR 클라우드 GPU 비교 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)에서 Hetzner, Scaleway, OVHcloud를 다룹니다.
+- 컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. [EU GDPR 클라우드 GPU 비교 →](/ko/local-llms/eu-cloud-gpu-gdpr)에서 Hetzner, Scaleway, OVHcloud를 다룹니다.
 - 예시 입력값을 사실로 취급하기: 구매 가격, 소비 전력, 전기 요금에 따라 결과가 몇 배씩 달라집니다.
 - 호스트 PC를 무시하기: GPU에는 카드 가격에 포함되지 않은 본체, 전원 공급 장치, 냉각이 필요합니다.
 - 요금을 하나만 보기: Runpod는 RTX 4090을 0.89달러/시간으로 올려 두었지만 aliteq의 2026년 12월 18일 Vast.ai 일반 제시가는 0.45달러/시간이어서, 손익분기가 약 2,400시간에서 약 5,200시간으로 움직입니다.

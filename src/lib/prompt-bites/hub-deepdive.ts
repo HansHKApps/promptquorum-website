@@ -12,7 +12,7 @@ export const DEEPDIVE_LINKS: Partial<Record<Language, Record<string, { text: str
     'Hardware-Specific': { text: 'Deep dive: Best Budget GPUs for Local LLM', href: '/local-llms/best-budget-gpus-local-llm' },
     'Quick Answers': { text: 'Deep dive: How Much VRAM for Local LLM', href: '/local-llms/how-much-vram-local-llm' },
     'Prompt Engineering': { text: 'Deep dive: CO-STAR Prompt Framework', href: '/prompt-engineering/co-star-framework' },
-    'Privacy & Compliance': { text: 'Deep dive: GDPR & Privacy Manifesto', href: '/local-llms/qwen-gdpr-privacy-manifesto-2026' },
+    'Privacy & Compliance': { text: 'Deep dive: GDPR & Privacy Manifesto', href: '/local-llms/qwen-gdpr-privacy-manifesto' },
   },
   de: {
     'Quantization & VRAM': { text: 'Vertiefung: Quantisierung erklärt', href: '/de/local-llms/llm-quantization-explained' },
@@ -22,7 +22,7 @@ export const DEEPDIVE_LINKS: Partial<Record<Language, Record<string, { text: str
     'Hardware-Specific': { text: 'Vertiefung: Beste Budget-GPUs für lokale LLM', href: '/de/local-llms/best-budget-gpus-local-llm' },
     'Quick Answers': { text: 'Vertiefung: Wie viel VRAM für lokale LLM', href: '/de/local-llms/how-much-vram-local-llm' },
     'Prompt Engineering': { text: 'Vertiefung: CO-STAR-Prompt-Framework', href: '/de/prompt-engineering/co-star-framework' },
-    'Privacy & Compliance': { text: 'Vertiefung: DSGVO & Datenschutz-Manifest', href: '/de/local-llms/qwen-gdpr-privacy-manifesto-2026' },
+    'Privacy & Compliance': { text: 'Vertiefung: DSGVO & Datenschutz-Manifest', href: '/de/local-llms/qwen-gdpr-privacy-manifesto' },
   },
   fr: {
     'Quantization & VRAM': { text: 'Approfondissement : Quantisation expliquée', href: '/fr/local-llms/llm-quantization-explained' },
@@ -32,7 +32,7 @@ export const DEEPDIVE_LINKS: Partial<Record<Language, Record<string, { text: str
     'Hardware-Specific': { text: 'Approfondissement : Meilleures GPU budget pour LLM local', href: '/fr/local-llms/best-budget-gpus-local-llm' },
     'Quick Answers': { text: 'Approfondissement : Combien de VRAM pour LLM local', href: '/fr/local-llms/how-much-vram-local-llm' },
     'Prompt Engineering': { text: 'Approfondissement : Framework de prompts CO-STAR', href: '/fr/prompt-engineering/co-star-framework' },
-    'Privacy & Compliance': { text: 'Approfondissement : Manifeste RGPD et confidentialité', href: '/fr/local-llms/qwen-gdpr-privacy-manifesto-2026' },
+    'Privacy & Compliance': { text: 'Approfondissement : Manifeste RGPD et confidentialité', href: '/fr/local-llms/qwen-gdpr-privacy-manifesto' },
   },
   ja: {
     'Quantization & VRAM': { text: '深掘り：量化の説明', href: '/ja/local-llms/llm-quantization-explained' },
@@ -42,7 +42,7 @@ export const DEEPDIVE_LINKS: Partial<Record<Language, Record<string, { text: str
     'Hardware-Specific': { text: '深掘り：ローカルLLM向けベストバジェットGPU', href: '/ja/local-llms/best-budget-gpus-local-llm' },
     'Quick Answers': { text: '深掘り：ローカルLLMに必要なVRAM', href: '/ja/local-llms/how-much-vram-local-llm' },
     'Prompt Engineering': { text: '深掘り：CO-STARプロンプトフレームワーク', href: '/ja/prompt-engineering/co-star-framework' },
-    'Privacy & Compliance': { text: '深掘り：GDPR・プライバシーマニフェスト', href: '/ja/local-llms/qwen-gdpr-privacy-manifesto-2026' },
+    'Privacy & Compliance': { text: '深掘り：GDPR・プライバシーマニフェスト', href: '/ja/local-llms/qwen-gdpr-privacy-manifesto' },
   },
   zh: {
     'Quantization & VRAM': { text: '深入：量化解释', href: '/zh/local-llms/llm-quantization-explained' },
@@ -52,7 +52,7 @@ export const DEEPDIVE_LINKS: Partial<Record<Language, Record<string, { text: str
     'Hardware-Specific': { text: '深入：本地LLM最佳预算GPU', href: '/zh/local-llms/best-budget-gpus-local-llm' },
     'Quick Answers': { text: '深入：本地LLM需要多少显存', href: '/zh/local-llms/how-much-vram-local-llm' },
     'Prompt Engineering': { text: '深入：CO-STAR提示框架', href: '/zh/prompt-engineering/co-star-framework' },
-    'Privacy & Compliance': { text: '深入：GDPR 与隐私宣言', href: '/zh/local-llms/qwen-gdpr-privacy-manifesto-2026' },
+    'Privacy & Compliance': { text: '深入：GDPR 与隐私宣言', href: '/zh/local-llms/qwen-gdpr-privacy-manifesto' },
   },
   es: {
     'Quantization & VRAM': { text: 'Análisis a fondo: La cuantización explicada', href: '/es/local-llms/llm-quantization-explained' },
@@ -62,7 +62,7 @@ export const DEEPDIVE_LINKS: Partial<Record<Language, Record<string, { text: str
     'Hardware-Specific': { text: 'Análisis a fondo: Mejores GPU económicas para LLM local', href: '/es/local-llms/best-budget-gpus-local-llm' },
     'Quick Answers': { text: 'Análisis a fondo: Cuánta VRAM para un LLM local', href: '/es/local-llms/how-much-vram-local-llm' },
     'Prompt Engineering': { text: 'Análisis a fondo: Framework de prompts CO-STAR', href: '/es/prompt-engineering/co-star-framework' },
-    'Privacy & Compliance': { text: 'Análisis a fondo: Manifiesto de RGPD y privacidad', href: '/es/local-llms/qwen-gdpr-privacy-manifesto-2026' },
+    'Privacy & Compliance': { text: 'Análisis a fondo: Manifiesto de RGPD y privacidad', href: '/es/local-llms/qwen-gdpr-privacy-manifesto' },
   },
   pt: {
     'Quantization & VRAM': { text: 'Aprofundamento: Quantização explicada', href: '/pt/local-llms/llm-quantization-explained' },
@@ -72,7 +72,7 @@ export const DEEPDIVE_LINKS: Partial<Record<Language, Record<string, { text: str
     'Hardware-Specific': { text: 'Aprofundamento: Melhores GPUs econômicas para LLM local', href: '/pt/local-llms/best-budget-gpus-local-llm' },
     'Quick Answers': { text: 'Aprofundamento: Quanta VRAM para um LLM local', href: '/pt/local-llms/how-much-vram-local-llm' },
     'Prompt Engineering': { text: 'Aprofundamento: Framework de prompts CO-STAR', href: '/pt/prompt-engineering/co-star-framework' },
-    'Privacy & Compliance': { text: 'Aprofundamento: Manifesto de GDPR e privacidade', href: '/pt/local-llms/qwen-gdpr-privacy-manifesto-2026' },
+    'Privacy & Compliance': { text: 'Aprofundamento: Manifesto de GDPR e privacidade', href: '/pt/local-llms/qwen-gdpr-privacy-manifesto' },
   },
   // TODO(ar-review): native MSA check — Wave 4, not yet go-live
   ar: {
@@ -83,7 +83,7 @@ export const DEEPDIVE_LINKS: Partial<Record<Language, Record<string, { text: str
     'Hardware-Specific': { text: 'تعمق: أفضل بطاقات GPU الاقتصادية للنماذج المحلية', href: '/ar/local-llms/best-budget-gpus-local-llm' },
     'Quick Answers': { text: 'تعمق: كم VRAM تحتاج للنماذج المحلية', href: '/ar/local-llms/how-much-vram-local-llm' },
     'Prompt Engineering': { text: 'تعمق: إطار عمل CO-STAR للأوامر', href: '/ar/prompt-engineering/co-star-framework' },
-    'Privacy & Compliance': { text: 'تعمق: GDPR ومانيفستو الخصوصية', href: '/ar/local-llms/qwen-gdpr-privacy-manifesto-2026' },
+    'Privacy & Compliance': { text: 'تعمق: GDPR ومانيفستو الخصوصية', href: '/ar/local-llms/qwen-gdpr-privacy-manifesto' },
   },
   ko: {
     'Quantization & VRAM': { text: '심층 분석: 양자화 설명', href: '/ko/local-llms/llm-quantization-explained' },
@@ -93,6 +93,6 @@ export const DEEPDIVE_LINKS: Partial<Record<Language, Record<string, { text: str
     'Hardware-Specific': { text: '심층 분석: 로컬 LLM 최고 저예산 GPU', href: '/ko/local-llms/best-budget-gpus-local-llm' },
     'Quick Answers': { text: '심층 분석: 로컬 LLM에 필요한 VRAM', href: '/ko/local-llms/how-much-vram-local-llm' },
     'Prompt Engineering': { text: '심층 분석: CO-STAR 프롬프트 프레임워크', href: '/ko/prompt-engineering/co-star-framework' },
-    'Privacy & Compliance': { text: '심층 분석: GDPR 및 개인정보 선언', href: '/ko/local-llms/qwen-gdpr-privacy-manifesto-2026' },
+    'Privacy & Compliance': { text: '심층 분석: GDPR 및 개인정보 선언', href: '/ko/local-llms/qwen-gdpr-privacy-manifesto' },
   },
 }

@@ -296,7 +296,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Is DeepSeek GDPR-Safe?](/prompt-bites/is-deepseek-gdpr-safe) -- GDPR compliance check',
           '[Is Qwen GDPR-Compliant?](/prompt-bites/is-qwen-gdpr-compliant) -- Qwen GDPR guide',
-          '[DeepSeek Local: China Data Privacy 2026](/local-llms/deepseek-local-china-data-privacy-2026) -- privacy guide',
+          '[DeepSeek Local: China Data Privacy 2026](/local-llms/deepseek-local-china-data-privacy) -- privacy guide',
         ],
       },
     },
@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Ist DeepSeek DSGVO-konform nutzbar?](/de/prompt-bites/is-deepseek-gdpr-safe)',
           '[Ist Qwen DSGVO-konform nutzbar?](/de/prompt-bites/is-qwen-gdpr-compliant)',
-          '[DeepSeek lokal: Datenschutz und China](/de/local-llms/deepseek-local-china-data-privacy-2026)',
+          '[DeepSeek lokal: Datenschutz und China](/de/local-llms/deepseek-local-china-data-privacy)',
         ],
       },
     },
@@ -936,7 +936,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[DeepSeek est-il compatible avec le RGPD ?](/fr/prompt-bites/is-deepseek-gdpr-safe)',
           '[Qwen est-il compatible avec le RGPD ?](/fr/prompt-bites/is-qwen-gdpr-compliant)',
-          '[DeepSeek en local : confidentialité et Chine](/fr/local-llms/deepseek-local-china-data-privacy-2026)',
+          '[DeepSeek en local : confidentialité et Chine](/fr/local-llms/deepseek-local-china-data-privacy)',
         ],
       },
     },
@@ -1256,7 +1256,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[DeepSeekはGDPR上安全か](/ja/prompt-bites/is-deepseek-gdpr-safe)',
           '[QwenはGDPRに対応しているか](/ja/prompt-bites/is-qwen-gdpr-compliant)',
-          '[DeepSeekのローカル利用と中国のデータ問題](/ja/local-llms/deepseek-local-china-data-privacy-2026)',
+          '[DeepSeekのローカル利用と中国のデータ問題](/ja/local-llms/deepseek-local-china-data-privacy)',
         ],
       },
     },
@@ -1575,7 +1575,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[DeepSeek是否符合GDPR？](/zh/prompt-bites/is-deepseek-gdpr-safe)',
           '[Qwen是否符合GDPR？](/zh/prompt-bites/is-qwen-gdpr-compliant)',
-          '[本地运行DeepSeek：中国数据隐私](/zh/local-llms/deepseek-local-china-data-privacy-2026)',
+          '[本地运行DeepSeek：中国数据隐私](/zh/local-llms/deepseek-local-china-data-privacy)',
         ],
       },
     },
@@ -1895,7 +1895,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[O DeepSeek é compatível com o GDPR?](/pt/prompt-bites/is-deepseek-gdpr-safe)',
           '[O Qwen é compatível com o GDPR?](/pt/prompt-bites/is-qwen-gdpr-compliant)',
-          '[DeepSeek local: privacidade de dados e China](/pt/local-llms/deepseek-local-china-data-privacy-2026)',
+          '[DeepSeek local: privacidade de dados e China](/pt/local-llms/deepseek-local-china-data-privacy)',
         ],
       },
     },
@@ -2215,7 +2215,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[¿DeepSeek cumple el RGPD?](/es/prompt-bites/is-deepseek-gdpr-safe)',
           '[¿Qwen cumple el RGPD?](/es/prompt-bites/is-qwen-gdpr-compliant)',
-          '[DeepSeek en local: privacidad de datos y China](/es/local-llms/deepseek-local-china-data-privacy-2026)',
+          '[DeepSeek en local: privacidad de datos y China](/es/local-llms/deepseek-local-china-data-privacy)',
         ],
       },
     },
@@ -2535,7 +2535,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[هل DeepSeek متوافق مع GDPR؟](/ar/prompt-bites/is-deepseek-gdpr-safe)',
           '[هل Qwen متوافق مع GDPR؟](/ar/prompt-bites/is-qwen-gdpr-compliant)',
-          '[تشغيل DeepSeek محلياً وخصوصية البيانات](/ar/local-llms/deepseek-local-china-data-privacy-2026)',
+          '[تشغيل DeepSeek محلياً وخصوصية البيانات](/ar/local-llms/deepseek-local-china-data-privacy)',
         ],
       },
     },
@@ -2862,7 +2862,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[DeepSeek는 GDPR상 안전한가](/ko/prompt-bites/is-deepseek-gdpr-safe)',
           '[Qwen은 GDPR을 준수하는가](/ko/prompt-bites/is-qwen-gdpr-compliant)',
-          '[DeepSeek 로컬 실행과 중국 데이터 문제](/ko/local-llms/deepseek-local-china-data-privacy-2026)',
+          '[DeepSeek 로컬 실행과 중국 데이터 문제](/ko/local-llms/deepseek-local-china-data-privacy)',
         ],
       },
     },

@@ -36,7 +36,7 @@
 - KQED (published September 30, 2026, revised October 5) reported that the plug-in products sold today fall short of the bill\'s requirements, that buyers must still register current systems as rooftop solar, and that models meeting the state standards are expected in spring or mid-2027. Engadget (Oct
 - The PG&E page, read on 22 December 2026, says batteries are not covered by the exemption and still need interconnection, that energy sent to the grid earns no bill credits, that a plug-in device gives no backup power in an outage, and that it plans to provide a simple online notification form from J
 - The EcoFlow STREAM Ultra, linked here as an example product, was listed on EcoFlow\'s US page on 22 December 2026 at $1,499 on sale ($1,599 regular), with all variants shown as sold out or pre-order; the page names Utah, Maryland, Connecticut and Colorado in one place and Utah only in another, and s
-- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
+- For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFl
 - The Bill Text Is Silent on Leases and HOAs
 - <strong>The chaptered text of SB 868 that PromptQuorum read does not mention landlords, leases or homeowners\' associations.</strong> Its exemptions concern the relationship between the customer and the utility (section 8531).
 - pv magazine USA\'s guide of October 21, 2026 states that the law does not override a lease, CC&Rs or building rules, and advises getting permission in writing.
@@ -61,7 +61,7 @@
 - No. Under the bill text, section 8531 is repealed on January 1, 2030, and from that date section 8532 bars the sale of receptacle-connected plug-in devices that lack the required code compliance, certification or isolation feature. pv magazine USA notes the exemption expires unless the Legislature e
 - [Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview
 - [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares
-- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks
+- [Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks
 - [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison
 - [Governor of California: press release of September 30, 2026](https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/) — approval of SB 868, read 22 December 2026
 - [California Legislature: SB 868 chaptered text](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB868) — official text; blocks automated access, so PromptQuorum read the copy listed next
@@ -114,7 +114,7 @@
 - KQED (veröffentlicht am 30. September 2026, überarbeitet am 5. Oktober) berichtete, dass die heute angebotenen Plug-in-Produkte die Anforderungen des Gesetzes noch nicht erfüllen, dass Käufer vorhandene Anlagen weiterhin wie Dachanlagen anmelden müssen und dass Modelle nach dem Landesstandard im Frü
 - Die PG&E-Seite, gelesen am 22. Dezember 2026, nennt: Batterien fallen nicht unter die Ausnahme und brauchen weiterhin einen Netzanschluss, ins Netz gespeiste Energie bringt keine Gutschrift, ein Plug-in-Gerät liefert bei einem Stromausfall keinen Notstrom, und PG&E will ab dem 1. Januar 2027 ein ein
 - Das EcoFlow STREAM Ultra, hier als Beispielprodukt verlinkt, war am 22. Dezember 2026 auf der US-Seite von EcoFlow mit 1.499 US-Dollar im Angebot (1.599 US-Dollar regulär) gelistet, alle Varianten als ausverkauft oder zur Vorbestellung; die Seite nennt an einer Stelle Utah, Maryland, Connecticut und
-- Hardware-Optionen finden Sie bei den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary h
+- Hardware-Optionen finden Sie bei den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary h
 - Der Gesetzestext schweigt zu Mietverträgen und Eigentümergemeinschaften
 - <strong>Der von PromptQuorum gelesene Gesetzestext von SB 868 erwähnt weder Vermieter noch Mietverträge noch Eigentümergemeinschaften (HOAs).</strong> Die Ausnahmen betreffen das Verhältnis zwischen Kunde und Netzbetreiber (Abschnitt 8531).
 - Der Leitfaden von pv magazine USA vom 21. Oktober 2026 gibt an, das Gesetz hebe weder einen Mietvertrag noch die CC&Rs noch Hausregeln auf, und rät, die Erlaubnis schriftlich einzuholen.
@@ -141,7 +141,7 @@
 - Nein. Laut Gesetzestext wird Abschnitt 8531 am 1. Januar 2030 aufgehoben, und ab diesem Datum untersagt Abschnitt 8532 den Verkauf von über eine Steckdose angeschlossenen Plug-in-Geräten, denen die vorgeschriebene Normkonformität, Zertifizierung oder Trennfunktion fehlt. pv magazine USA weist darauf
 - [Plug-in-Solar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states)
 - [Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah)
-- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow, Anker und Zendure im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [Gouverneur von Kalifornien: Pressemitteilung vom 30. September 2026](https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/) — Genehmigung von SB 868, gelesen am 22. Dezember 2026
 - [Legislative Kaliforniens: SB 868, Gesetzestext](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB868) — amtlicher Text; blockiert automatisierte Zugriffe, daher las PromptQuorum die nächste Kopie
@@ -191,7 +191,7 @@
 - KQED (publicado el 30 de septiembre de 2026 y revisado el 5 de octubre) informó de que los productos enchufables a la venta aún no cumplen los requisitos de la ley, de que los compradores deben seguir registrando los sistemas actuales como instalaciones de tejado y de que se esperan modelos conforme
 - La página de PG&E, leída el 22 de diciembre de 2026, indica que las baterías no están cubiertas por la excepción y siguen necesitando interconexión, que la energía enviada a la red no genera créditos en la factura, que un dispositivo enchufable no ofrece energía de respaldo en un apagón y que prevé 
 - El EcoFlow STREAM Ultra, enlazado aquí como producto de ejemplo, figuraba el 22 de diciembre de 2026 en la página de EcoFlow para EE. UU. a 1.499 USD en oferta (1.599 USD el precio habitual), con todas las variantes como agotadas o en reserva; la página nombra Utah, Maryland, Connecticut y Colorado 
-- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">baterías domésticas actuales en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" cla
+- Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">baterías domésticas actuales en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" cla
 - El texto de la ley no dice nada sobre contratos de alquiler ni comunidades de propietarios
 - <strong>El texto aprobado del SB 868 que leyó PromptQuorum no menciona a los propietarios de inmuebles, los contratos de alquiler ni las asociaciones de propietarios (HOA).</strong> Sus excepciones se refieren a la relación entre el cliente y la compañía eléctrica (sección 8531).
 - La guía de pv magazine USA del 21 de octubre de 2026 afirma que la ley no anula un contrato de alquiler, los CC&R ni las normas del edificio, y aconseja conseguir el permiso por escrito.
@@ -217,7 +217,7 @@
 - No. Según el texto de la ley, la sección 8531 se deroga el 1 de enero de 2030 y, desde esa fecha, la sección 8532 prohíbe vender dispositivos enchufables conectados a un enchufe que no cumplan la normativa eléctrica, la certificación o la función de aislamiento exigidas. pv magazine USA señala que l
 - [Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states)
 - [¿Es legal la energía solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah)
-- [Mejores baterías domésticas para energía solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [Mejores baterías domésticas para energía solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow, Anker y Zendure: comparación](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [Gobernador de California: comunicado del 30 de septiembre de 2026](https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/) — aprobación del SB 868, leído el 22 de diciembre de 2026
 - [Legislatura de California: SB 868, texto aprobado](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB868) — texto oficial; bloquea el acceso automatizado, por eso PromptQuorum leyó la copia siguiente
@@ -267,7 +267,7 @@
 - KQED (publié le 30 septembre 2026, révisé le 5 octobre) a rapporté que les produits enfichables du marché ne répondent pas encore aux exigences de la loi, que les acheteurs doivent encore déclarer les systèmes actuels comme des installations en toiture et que des modèles conformes à la norme de l’Ét
 - La page de PG&E, lue le 22 décembre 2026, indique que les batteries ne sont pas couvertes par l’exemption et nécessitent toujours une interconnexion, que l’énergie envoyée au réseau ne donne droit à aucun crédit sur la facture, qu’un appareil enfichable n’offre pas d’alimentation de secours en cas d
 - L’EcoFlow STREAM Ultra, lié ici comme produit d’exemple, figurait le 22 décembre 2026 sur la page américaine d’EcoFlow à 1 499 USD en promotion (1 599 USD au tarif normal), toutes les variantes étant indiquées comme épuisées ou en précommande ; la page cite l’Utah, le Maryland, le Connecticut et le 
-- Pour comparer du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">batteries domestiques actuelles aux États-Unis pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" c
+- Pour comparer du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">batteries domestiques actuelles aux États-Unis pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" c
 - Le texte de loi ne dit rien sur les baux ni les copropriétés
 - <strong>Le texte promulgué du SB 868 lu par PromptQuorum ne mentionne ni les propriétaires bailleurs, ni les baux, ni les associations de copropriétaires (HOA).</strong> Ses exemptions concernent la relation entre le client et le distributeur (section 8531).
 - Le guide de pv magazine USA du 21 octobre 2026 indique que la loi n’annule ni un bail, ni les CC&R, ni le règlement de l’immeuble, et conseille d’obtenir l’autorisation par écrit.
@@ -293,7 +293,7 @@
 - Non. Selon le texte de loi, la section 8531 est abrogée le 1er janvier 2030 et, à partir de cette date, la section 8532 interdit la vente d’appareils enfichables branchés sur prise qui ne respectent pas les codes électriques, la certification ou la fonction d’isolation exigés. pv magazine USA note q
 - [Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states)
 - [Le solaire de balcon est-il légal dans l’Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah)
-- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow, Anker et Zendure : comparaison](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [Gouverneur de Californie : communiqué du 30 septembre 2026](https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/) — approbation du SB 868, lu le 22 décembre 2026
 - [Législature de Californie : SB 868, texte promulgué](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB868) — texte officiel ; bloque les accès automatisés, PromptQuorum a donc lu la copie suivante
@@ -332,7 +332,7 @@
 - KQED（2026年9月30日公開、10月5日改訂）は、市販のプラグイン式製品はまだ法律の要件を満たしておらず、購入者は現行のシステムを屋根設置型として登録する必要があり、州の基準を満たすモデルは2027年の春または年央に登場する見込みだと報じました。Engadget（10月2日）は、Hoymiles、APsystems、Mangoの一部製品がUL 3700の認証を受けており、UL 3700は独自仕様の非NEMAプラグを求めるため電気工事士が必要になる場合があると報じました。pv magazine USA（2026年12月17日）は、Hoymilesがプラグイン式キットとして初のシステムレベル
 - PG&Eのページ（2026年12月22日に読み取り）によると、蓄電池は除外の対象外で引き続き系統連系が必要であり、系統に送った電力には料金のクレジットがなく、プラグイン式機器は停電時にバックアップ電源を供給せず、PG&Eは2027年1月1日からオンラインの届出フォームを提供する予定です。PromptQuorumは、その日付時点でSCE、SDG&E、CPUCの同等の顧客向けページを見つけられませんでした。
 - ここに例として掲載したEcoFlow STREAM Ultraは、2026年12月22日にEcoFlowの米国ページでセール価格1,499米ドル（通常1,599米ドル）で掲載され、全バリエーションが売り切れまたは予約受付と表示されていました。ページはユタ州、メリーランド州、コネチカット州、コロラド州を挙げる箇所とユタ州だけを挙げる箇所があり、カリフォルニア州に関する記載はありません。価格は地域や為替によって異なります。この掲載は、製品がカリフォルニア州で認証済みまたは許可されているという主張ではありません。
-- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの現在のおすすめ</a>や、<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧くださ
+- ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国向けバルコニーソーラー用ホームバッテリーの現在のおすすめ</a>や、<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧くださ
 - 法案の条文は賃貸契約や管理組合について何も定めていない
 - <strong>PromptQuorumが読み取ったSB 868の成立した条文は、家主、賃貸契約、住宅所有者組合（HOA）に触れていません。</strong>除外の対象は、顧客と電力会社の関係です（第8531条）。
 - pv magazine USAの2026年10月21日付のガイドは、この法律は賃貸契約、CC&R（住宅地の規約）、建物の規則を上書きしないと述べ、書面で許可を得るよう勧めています。
@@ -342,7 +342,7 @@
 - <strong>米国エネルギー情報局（EIA）は、カリフォルニア州の2026年10月の家庭用電気料金の平均を1kWhあたり32.78セントとしており（速報値、Electric Power Monthly表5.6.A、2026年12月22日公開）、ユタ州の12.78セントの約2.6倍です。</strong>PromptQuorumの州別シリーズで扱う州の中では、この表でカリフォルニア州が最も高い値でした。
 - 節約額は情報源によって異なり、PromptQuorumが測定した数字はありません。ウィーナー上院議員の事務所は年間最大450米ドル、KQEDは推進側の見積もりとして最大500米ドル、PG&Eは1.2kWの機器で使い方により年間およそ50～800米ドルとしています。KQEDはキットの価格をおよそ300～2,200米ドルとしています。PG&Eによると、系統に送った電力には料金のクレジットがありません。
 - pv magazine USAは、キットは専用または負荷の軽いコンセントにつなぎ、延長コードやテーブルタップは使わず、保険会社に知らせ、古い住宅ではまず電気工事士に回路を見てもらうよう勧めています。
-- 日本の状況は異なります。ギズモード・ジャパン（2026年10月27日）は、東京都の委託調査「プラグインソーラーの実装に向けた基礎調査」の報告書を引いて、日本では太陽光の電気は専用の配線でつなぐのが前提で、コンセントにそのまま挿すことは認められていないと伝えています。詳しくは<a href="/ja/balcony-solar/balcony-solar-japan-status-2027" class="text-primary hover:underline">日本のバルコニーソーラーの現状</a>をご覧ください。PromptQuorumは東京都の報告書そのものは読んでいません。
+- 日本の状況は異なります。ギズモード・ジャパン（2026年10月27日）は、東京都の委託調査「プラグインソーラーの実装に向けた基礎調査」の報告書を引いて、日本では太陽光の電気は専用の配線でつなぐのが前提で、コンセントにそのまま挿すことは認められていないと伝えています。詳しくは<a href="/ja/balcony-solar/balcony-solar-japan-status" class="text-primary hover:underline">日本のバルコニーソーラーの現状</a>をご覧ください。PromptQuorumは東京都の報告書そのものは読んでいません。
 - カリフォルニア州でバルコニーソーラーは今、合法ですか？
 - SB 868は署名済みで、PG&Eは新しい手続きの開始日を2027年1月1日としています。成立した条文には開始日の記載がありません。KQEDは、現在市販されている製品は引き続き屋根設置型として登録する必要があると報じました。これは法的助言ではありません。
 - ニューサム知事はプラグイン式太陽光の法案に署名しましたか？
@@ -357,9 +357,9 @@
 - いいえ。条文によると、第8531条は2030年1月1日に廃止され、その日以降は第8532条が、コンセントに接続するプラグイン式機器のうち、電気規程への適合、認証、切り離し機能のいずれかを満たさないものの販売を禁じます。pv magazine USAは、議会が延長しなければ除外は失効すると指摘しています。
 - [米国の州別プラグイン式太陽光の法律](/ja/balcony-solar/balcony-solar-legal-us-states)
 - [ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah)
-- [米国向けバルコニーソーラー用ホームバッテリーのおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [米国向けバルコニーソーラー用ホームバッテリーのおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow・Anker・Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
-- [日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status-2027)
+- [日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status)
 - [カリフォルニア州知事：2026年9月30日の発表文](https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/) — SB 868の承認、2026年12月22日に読み取り
 - [カリフォルニア州議会：SB 868 成立した条文](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB868) — 公式の条文。自動アクセスを遮断するため、PromptQuorumは次の写しを読み取りました
 - [GovBuddy：SB 868の条文と経過](https://www.govbuddy.com/california/bills/2025-2026/sb-868/) — 成立した条文と経過の第三者による写し、2026年12月22日に読み取り
@@ -394,7 +394,7 @@
 - KQED（2026年9月30日发布，10月5日修订）报道称，市面上的即插即用产品尚不符合法案要求，买家仍须将现有系统按屋顶光伏登记，符合州标准的型号预计在2027年春季或年中上市。Engadget（10月2日）报道称，Hoymiles、APsystems和Mango的少数产品已通过UL 3700认证，而UL 3700要求专门配置的非NEMA插头，可能需要电工。pv magazine USA（2026年12月17日）报道称，Hoymiles表示已取得首个即插即用套装的系统级UL 3700认证，由CSA Group针对一组限定的光伏板、微型逆变器和保护装置签发。PromptQuorum未核实任何证
 - PG&E页面（2026年12月22日读取）称：电池不在豁免范围内，仍需并网；送入电网的电量没有账单抵扣；即插即用设备在停电时不提供备用电力；PG&E计划自2027年1月1日起提供在线通知表。PromptQuorum在该日期未找到SCE、SDG&E或CPUC的同类客户页面。
 - 此处作为示例产品链接的EcoFlow STREAM Ultra，在2026年12月22日的EcoFlow美国页面上标价1,499美元促销价（原价1,599美元），所有版本显示为售罄或预订；页面在一处列出犹他州、马里兰州、康涅狄格州和科罗拉多州，另一处只列出犹他州，并无关于加州的说明。该页面列示不代表产品已在加州获得认证或被允许使用。
-- 如需比较硬件，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通产品链接，并不表示任何套装已在加州获得认
+- 如需比较硬件，请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通产品链接，并不表示任何套装已在加州获得认
 - <strong>PromptQuorum读取的SB 868通过文本并未提及房东、租约或业主协会（HOA）。</strong>其豁免涉及的是客户与公用事业公司之间的关系（第8531条）。
 - pv magazine USA于2026年10月21日发布的指南称，该法律不会推翻租约、CC&R（住宅区规约）或楼宇规则，并建议取得书面许可。
 - 加州《民法典》第714条限制对太阳能系统的私人限制，并允许合理的限制。PromptQuorum于2026年12月22日仅读取了该条2017至2018年的第三方副本，无法确认现行文本是否涵盖即插即用阳台设备。请咨询您的HOA、楼宇管理方或律师。
@@ -411,7 +411,7 @@
 - 不是。按法案文本，第8531条于2030年1月1日废止，自该日起第8532条禁止销售通过插座连接、但不满足电气规范、认证或隔离功能要求的即插即用设备。pv magazine USA指出，除非立法机构延长，否则该豁免将到期。
 - [美国各州即插即用太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states)
 - [犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah)
-- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [加州州长：2026年9月30日新闻稿](https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/) — 批准SB 868，2026年12月22日读取
 - [加州立法机构：SB 868通过的文本](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB868) — 官方文本；屏蔽自动访问，因此PromptQuorum读取了下一条所列副本
@@ -461,7 +461,7 @@
 - A KQED (publicada em 30 de setembro de 2026 e revisada em 5 de outubro) relatou que os produtos plug-in à venda ainda não atendem aos requisitos da lei, que os compradores devem continuar registrando os sistemas atuais como instalações de telhado e que modelos conformes ao padrão estadual são espera
 - A página da PG&E, lida em 22 de dezembro de 2026, diz que as baterias não são cobertas pela isenção e continuam precisando de interconexão, que a energia enviada à rede não gera créditos na conta, que um dispositivo plug-in não fornece energia de reserva em uma queda de energia e que planeja oferece
 - O EcoFlow STREAM Ultra, indicado aqui como produto de exemplo, constava em 22 de dezembro de 2026 na página dos EUA da EcoFlow por 1.499 USD em promoção (1.599 USD no preço normal), com todas as variações como esgotadas ou em pré-venda; a página cita Utah, Maryland, Connecticut e Colorado em um pont
-- Para ver opções de hardware, consulte as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">baterias residenciais atuais nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="t
+- Para ver opções de hardware, consulte as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">baterias residenciais atuais nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="t
 - O texto da lei não diz nada sobre aluguéis e condomínios
 - <strong>O texto aprovado do SB 868 que a PromptQuorum leu não menciona locadores, contratos de locação nem associações de proprietários (HOA).</strong> Suas isenções tratam da relação entre o cliente e a distribuidora (seção 8531).
 - O guia da pv magazine USA de 21 de outubro de 2026 afirma que a lei não anula um contrato de locação, os CC&R nem as regras do prédio, e aconselha obter a permissão por escrito.
@@ -486,7 +486,7 @@
 - Não. Pelo texto da lei, a seção 8531 é revogada em 1º de janeiro de 2030 e, a partir dessa data, a seção 8532 proíbe a venda de dispositivos plug-in ligados a uma tomada que não atendam às normas elétricas, à certificação ou à função de isolamento exigidas. A pv magazine USA observa que a isenção ex
 - [Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states)
 - [A energia solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah)
-- [Melhores baterias residenciais para energia solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [Melhores baterias residenciais para energia solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow, Anker e Zendure: comparação](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [Governador da Califórnia: comunicado de 30 de setembro de 2026](https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/) — aprovação do SB 868, lido em 22 de dezembro de 2026
 - [Legislatura da Califórnia: SB 868, texto aprovado](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB868) — texto oficial; bloqueia acessos automatizados, por isso a PromptQuorum leu a cópia seguinte
@@ -537,7 +537,7 @@
 - ذكرت KQED (نُشرت في 30 سبتمبر 2026 وعُدّلت في 5 أكتوبر) أن منتجات القابس المتوفرة في السوق لا تستوفي بعد متطلبات القانون، وأن على المشترين مواصلة تسجيل الأنظمة الحالية كأنظمة أسطح، وأن النماذج المطابقة لمعيار الولاية متوقعة في الربيع أو منتصف 2027. وذكرت Engadget (2 أكتوبر) أن عددًا قليلًا من منتجات
 - تذكر صفحة PG&E، المقروءة في 22 ديسمبر 2026، أن البطاريات غير مشمولة بالإعفاء وما زالت تحتاج إلى ربط بالشبكة، وأن الطاقة المرسلة إلى الشبكة لا تمنح رصيدًا في الفاتورة، وأن الجهاز بالقابس لا يوفر طاقة احتياطية عند الانقطاع، وأنها تخطط لتوفير نموذج إخطار بسيط عبر الإنترنت ابتداءً من 1 يناير 2027. لم تج
 - كان EcoFlow STREAM Ultra، المرتبط هنا كمنتج مثال، مدرجًا في 22 ديسمبر 2026 على صفحة EcoFlow الأمريكية بسعر 1,499 دولارًا في العرض (1,599 دولارًا السعر العادي)، وجميع الإصدارات معروضة نافدة أو للحجز المسبق؛ وتذكر الصفحة يوتا وماريلاند وكونيتيكت وكولورادو في موضع ويوتا وحدها في موضع آخر، ولا تتضمن أي 
-- لمعرفة خيارات الأجهزة، اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل بطاريات المنازل الحالية في الولايات المتحدة للطاقة الشمسية للشرفات</a> أو على <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="te
+- لمعرفة خيارات الأجهزة، اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">أفضل بطاريات المنازل الحالية في الولايات المتحدة للطاقة الشمسية للشرفات</a> أو على <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="te
 - نص القانون لا يذكر عقود الإيجار ولا جمعيات الملّاك
 - <strong>لا يذكر النص الصادر لقانون SB 868 الذي قرأته PromptQuorum المؤجرين ولا عقود الإيجار ولا جمعيات أصحاب المنازل (HOA).</strong> تتعلق إعفاءاته بالعلاقة بين العميل وشركة الكهرباء (المادة 8531).
 - يذكر دليل pv magazine USA الصادر في 21 أكتوبر 2026 أن القانون لا يلغي عقد الإيجار ولا لوائح CC&R ولا قواعد المبنى، وينصح بالحصول على إذن مكتوب.
@@ -561,7 +561,7 @@
 - لا. وفق نص القانون تُلغى المادة 8531 في 1 يناير 2030، ومنذ ذلك التاريخ تحظر المادة 8532 بيع أجهزة القابس المتصلة عبر مقبس التي لا تستوفي الاشتراطات الكهربائية أو الاعتماد أو ميزة العزل المطلوبة. وتشير pv magazine USA إلى أن الإعفاء ينتهي ما لم تمدده الهيئة التشريعية.
 - [قوانين الطاقة الشمسية بالقابس حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states)
 - [هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah)
-- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us)
 - [مقارنة EcoFlow وAnker وZendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [حاكم كاليفورنيا: البيان الصحفي بتاريخ 30 سبتمبر 2026](https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/) — اعتماد SB 868، قُرئ في 22 ديسمبر 2026
 - [الهيئة التشريعية في كاليفورنيا: SB 868، النص الصادر](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB868) — النص الرسمي؛ يحجب الوصول الآلي، لذا قرأت PromptQuorum النسخة المذكورة بعده
@@ -606,7 +606,7 @@
 - KQED(2026년 9월 30일 게시, 10월 5일 수정)는 시판 중인 플러그인 제품이 아직 법의 요건을 충족하지 않으며, 구매자는 기존 시스템을 계속 지붕 설치형으로 등록해야 하고, 주 기준을 충족하는 모델은 2027년 봄 또는 중반에 나올 것으로 예상된다고 보도했습니다. Engadget(10월 2일)은 Hoymiles, APsystems, Mango의 일부 제품이 UL 3700 인증을 받았고, UL 3700은 별도 구성의 비NEMA 플러그를 요구하므로 전기 기사가 필요할 수 있다고 보도했습니다. pv magazine USA(20
 - PG&E 페이지(2026년 12월 22일에 읽음)에 따르면 배터리는 예외 대상이 아니며 여전히 계통 연계가 필요하고, 계통으로 보낸 전력에는 요금 크레딧이 없으며, 플러그인 기기는 정전 시 백업 전력을 제공하지 않고, PG&E는 2027년 1월 1일부터 온라인 신고 양식을 제공할 계획입니다. PromptQuorum은 그 날짜에 SCE, SDG&E, CPUC의 동등한 고객용 페이지를 찾지 못했습니다.
 - 예시 제품으로 연결한 EcoFlow STREAM Ultra는 2026년 12월 22일 EcoFlow 미국 페이지에서 할인가 1,499 USD(정가 1,599 USD)로 표시되었고, 모든 옵션이 품절 또는 예약 주문으로 표시되었습니다. 이 페이지는 한 곳에서는 유타, 메릴랜드, 코네티컷, 콜로라도를, 다른 곳에서는 유타만 언급하며 캘리포니아에 관한 표시는 없습니다. 한국에서의 가격은 다를 수 있습니다. 이 목록은 제품이 캘리포니아주에서 인증되었거나 허용된다는 주장이 아닙니다.
-- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 참고하십시오. 일반 제품
+- 하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 참고하십시오. 일반 제품
 - 법안 조문은 임대차 계약과 입주자 조합을 언급하지 않는다
 - <strong>PromptQuorum이 읽은 SB 868의 확정된 조문은 집주인, 임대차 계약, 주택 소유자 조합(HOA)을 언급하지 않습니다.</strong> 예외 조항은 고객과 전력회사의 관계를 다룹니다(제8531조).
 - pv magazine USA의 2026년 10월 21일자 가이드는 이 법이 임대차 계약, CC&R(주택단지 규약), 건물 규칙을 무효로 하지 않는다고 설명하고, 서면 허가를 받을 것을 권합니다.
@@ -631,7 +631,7 @@
 - 아닙니다. 조문에 따르면 제8531조는 2030년 1월 1일에 폐지되며, 그 날부터 제8532조는 콘센트로 연결하는 플러그인 기기 중 전기 규정, 인증 또는 분리 기능 요건을 충족하지 못하는 것의 판매를 금지합니다. pv magazine USA는 입법부가 연장하지 않으면 예외가 만료된다고 지적합니다.
 - [미국 주별 플러그인 태양광 법](/ko/balcony-solar/balcony-solar-legal-us-states)
 - [유타주에서 발코니 태양광은 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah)
-- [미국 발코니 태양광용 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026)
+- [미국 발코니 태양광용 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us)
 - [EcoFlow, Anker, Zendure 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)
 - [한국의 발코니 태양광 현황](/ko/balcony-solar/balcony-solar-south-korea)
 - [캘리포니아주 주지사: 2026년 9월 30일 보도자료](https://www.gov.ca.gov/2026/09/30/governor-gavin-newsom-signs-landmark-solar-package-to-unleash-more-clean-energy-in-california/) — SB 868 승인, 2026년 12월 22일에 읽음

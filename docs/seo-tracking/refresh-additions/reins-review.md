@@ -162,7 +162,7 @@
 - [FAQ d’Ollama](https://docs.ollama.com/faq) — adresse d’écoute et OLLAMA_HOST, consultée le 19 décembre 2026.
 - [LM Studio : Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — accès réseau et conseil d’authentification, consulté le 19 décembre 2026.
 - [LM Studio : Locally avec LM Link](https://lmstudio.ai/blog/locally-lm-link) — appli mobile de LM Studio, consultée le 19 décembre 2026.
-- [Meilleures applis LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le comparatif auquel appartient cette présentation.
+- [Meilleures applis LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) — le comparatif auquel appartient cette présentation.
 - Reinsは、個人開発者のİbrahim Çetinが手がけるiPhone・iPad向けチャットアプリです。自分で運用するOllama、LM Studio、OpenAI互換サーバーに接続でき、バージョン2.3からは端末上でMLXモデルを実行することもできます。ダウンロードは無料で、有料のReins Proプランがあります。このレビューは[App Storeの掲載情報](https://apps.apple.com/app/id6739738501)、開発者の[公式サイト](https://getreins.app)、プライバシーポリシー、GitHubリポジトリに基づき、2026年12月19日に
 - Reinsレビュー：自分のOllamaやLM Studioサーバー向けのチャットクライアント。v2.3から端末上のMLXモデルにも対応。無料でProプランあり。情報源が確認していること、していないこと。
 - **Reins（バージョン2.4.1、2026年12月19日更新）は、自分で運用するOllama、LM Studio、OpenAI互換サーバーと通信し、端末上でMLXモデルも実行できるiPhone・iPad向けチャットアプリです。**ダウンロードは無料で、任意のReins Proプランがあります。開発者はログイン不要でデータ収集もないと説明しており、ここでの記述はすべてApp Storeの掲載情報、開発者の公式サイト、ポリシー文書に基づきます。

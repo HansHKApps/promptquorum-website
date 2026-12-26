@@ -294,7 +294,7 @@ ollama run qwen3-vl:8b
           '**Multi-image comparison**: send several images in one request to compare versions or batch-describe a set; how many fit depends on your memory and context size.',
         ],
         callouts: [
-          { type: 'tip', text: 'For a survey of other local vision models, see the [local vision models comparison](/power-local-llm/local-vision-models-llava-ollama-2026).' },
+          { type: 'tip', text: 'For a survey of other local vision models, see the [local vision models comparison](/power-local-llm/local-vision-models-llava-ollama).' },
         ],
       },
       vsOtherModels: {
@@ -310,7 +310,7 @@ ollama run qwen3-vl:8b
         ],
         columns: ['Generation', 'Released', 'Official Ollama tag', 'Licence (HF card)', 'Notes'],
         tableFormat: true,
-        note: 'The Qwen2-VL row reflects a check of [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), which returned HTTP 404, at the time this page was last updated. Other local vision models exist; this page does not rank them — see the [local vision models comparison](/power-local-llm/local-vision-models-llava-ollama-2026).',
+        note: 'The Qwen2-VL row reflects a check of [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), which returned HTTP 404, at the time this page was last updated. Other local vision models exist; this page does not rank them — see the [local vision models comparison](/power-local-llm/local-vision-models-llava-ollama).',
       },
       newerQwen: {
         id: 'newer-qwen-models',
@@ -364,8 +364,8 @@ ollama run qwen3-vl:8b
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[How to Run Qwen 3 Locally](/local-llms/run-qwen-locally-guide-2026) — the text-model companion: Ollama and LM Studio setup for the Qwen language models.',
-          '[Local Vision Models Compared: LLaVA, Llama 3.2 Vision, MiniCPM-V](/power-local-llm/local-vision-models-llava-ollama-2026) — the full survey of other local vision models.',
+          '[How to Run Qwen 3 Locally](/local-llms/run-qwen-locally-guide) — the text-model companion: Ollama and LM Studio setup for the Qwen language models.',
+          '[Local Vision Models Compared: LLaVA, Llama 3.2 Vision, MiniCPM-V](/power-local-llm/local-vision-models-llava-ollama) — the full survey of other local vision models.',
           '[Multimodal Local LLMs: Vision, Audio, and Text](/local-llms/multimodal-local-llms) — broader overview of running multimodal models locally.',
           '[Qwen vs Llama vs Mistral](/local-llms/qwen-vs-llama-vs-mistral) — how the Qwen text models compare to the alternatives.',
           '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — VRAM and GPU requirements for local inference.',
@@ -381,7 +381,7 @@ ollama run qwen3-vl:8b
           { q: 'What is the minimum hardware to run these models?', a: 'There is no single figure. The Ollama download sizes are 1.9 GB (Qwen3-VL 2B), 3.3 GB (4B), 6.2 GB (8B) and 3.2 GB (Qwen2.5-VL 3B), 6.0 GB (7B). The context cache and image encoder need additional memory, so leave headroom, and use `ollama ps` to check actual usage on your machine.' },
           { q: 'Can these models read PDFs directly?', a: 'Not through Ollama: its API takes images. Convert each PDF page to a PNG or JPEG image first (using pdf2image or pypdfium2), then send each page as a separate image request and combine the results.' },
           { q: 'How do I send an image through Ollama?', a: 'Two ways. In interactive mode (`ollama run qwen3-vl:8b`), type the image file path inside your prompt — Ollama detects it and loads the image. Through the API, POST to /api/generate with a base64-encoded `images` array. The base64 string must not include the `data:` prefix.' },
-          { q: 'Do the models run fully offline?', a: 'After the one-time model download, inference runs on your own machine without a cloud account, so the images you send are not uploaded to a cloud API by Ollama. Other software on the machine can still send data elsewhere, and data-protection obligations for your workflow still apply — this is not legal advice. See the [Qwen local GDPR setup guide](/local-llms/qwen-local-gdpr-setup-guide-2026) for more.' },
+          { q: 'Do the models run fully offline?', a: 'After the one-time model download, inference runs on your own machine without a cloud account, so the images you send are not uploaded to a cloud API by Ollama. Other software on the machine can still send data elsewhere, and data-protection obligations for your workflow still apply — this is not legal advice. See the [Qwen local GDPR setup guide](/local-llms/qwen-local-gdpr-setup-guide) for more.' },
           { q: 'Can I use them commercially?', a: 'It depends on the size and the licence on the model card. The Hugging Face cards list Apache 2.0 for Qwen3-VL and for Qwen2.5-VL 7B and 32B, and Qwen licences for Qwen2.5-VL 3B and 72B. Read the current licence text before commercial use.' },
           { q: 'Why are the characters garbled in my OCR output?', a: 'Most often a low-resolution or blurry scan. Re-scan the document at 150–300 DPI and compare. Low-quality input is a common cause of OCR errors with local vision models.' },
           { q: 'Is there a newer vision model than the ones compared here?', a: 'Yes. Qwen3.5, Qwen3.6 and Qwen4-35B-A3B also accept images and have Ollama library entries. The official [Qwen4](https://github.com/QwenLM/Qwen4) repository reports open weights for Qwen4-35B-A3B on 4 December 2026 and llama.cpp support for text and vision. PromptQuorum has not tested these newer models.' },
@@ -679,7 +679,7 @@ ollama run qwen3-vl:8b
           '**Comparación de varias imágenes**: envía varias imágenes en una misma solicitud para comparar versiones o describir un conjunto; cuántas caben depende de tu memoria y del tamaño del contexto.',
         ],
         callouts: [
-          { type: 'tip', text: 'Para un repaso de otros modelos de visión locales, consulta la [comparativa de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama-2026).' },
+          { type: 'tip', text: 'Para un repaso de otros modelos de visión locales, consulta la [comparativa de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama).' },
         ],
       },
       vsOtherModels: {
@@ -695,7 +695,7 @@ ollama run qwen3-vl:8b
         ],
         columns: ['Generación', 'Lanzamiento', 'Etiqueta oficial Ollama', 'Licencia (ficha HF)', 'Notas'],
         tableFormat: true,
-        note: 'La fila de Qwen2-VL refleja una comprobación de [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), que devolvió HTTP 404, en el momento de la última actualización de esta página. Existen otros modelos de visión locales; esta página no los clasifica — consulta la [comparativa de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama-2026).',
+        note: 'La fila de Qwen2-VL refleja una comprobación de [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), que devolvió HTTP 404, en el momento de la última actualización de esta página. Existen otros modelos de visión locales; esta página no los clasifica — consulta la [comparativa de modelos de visión locales](/es/power-local-llm/local-vision-models-llava-ollama).',
       },
       newerQwen: {
         id: 'newer-qwen-models',
@@ -749,8 +749,8 @@ ollama run qwen3-vl:8b
         id: 'related-reading',
         title: 'Lectura relacionada',
         items: [
-          '[Cómo ejecutar Qwen 3 en local](/es/local-llms/run-qwen-locally-guide-2026) — el complemento de modelos de texto: configuración de Ollama y LM Studio para los modelos de lenguaje de Qwen.',
-          '[Modelos de visión locales comparados: LLaVA, Llama 3.2 Vision, MiniCPM-V](/es/power-local-llm/local-vision-models-llava-ollama-2026) — el repaso completo de otros modelos de visión locales.',
+          '[Cómo ejecutar Qwen 3 en local](/es/local-llms/run-qwen-locally-guide) — el complemento de modelos de texto: configuración de Ollama y LM Studio para los modelos de lenguaje de Qwen.',
+          '[Modelos de visión locales comparados: LLaVA, Llama 3.2 Vision, MiniCPM-V](/es/power-local-llm/local-vision-models-llava-ollama) — el repaso completo de otros modelos de visión locales.',
           '[LLM locales multimodales: visión, audio y texto](/es/local-llms/multimodal-local-llms) — panorama más amplio de la ejecución local de modelos multimodales.',
           '[Qwen vs Llama vs Mistral](/es/local-llms/qwen-vs-llama-vs-mistral) — cómo se comparan los modelos de texto de Qwen con las alternativas.',
           '[Guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide) — requisitos de VRAM y GPU para la inferencia local.',
@@ -766,7 +766,7 @@ ollama run qwen3-vl:8b
           { q: '¿Cuál es el hardware mínimo para ejecutar estos modelos?', a: 'No hay una cifra única. Los tamaños de descarga en Ollama son 1.9 GB (Qwen3-VL 2B), 3.3 GB (4B), 6.2 GB (8B) y 3.2 GB (Qwen2.5-VL 3B), 6.0 GB (7B). La caché de contexto y el codificador de imágenes necesitan memoria adicional, así que deja margen y usa `ollama ps` para comprobar el uso real en tu equipo.' },
           { q: '¿Pueden estos modelos leer PDF directamente?', a: 'No a través de Ollama: su API acepta imágenes. Convierte primero cada página del PDF a PNG o JPEG (con pdf2image o pypdfium2), envía cada página como una solicitud de imagen independiente y combina los resultados.' },
           { q: '¿Cómo envío una imagen a través de Ollama?', a: 'De dos formas. En modo interactivo (`ollama run qwen3-vl:8b`), escribe la ruta del archivo de imagen dentro de tu prompt: Ollama la detecta y carga la imagen. Por la API, haz un POST a /api/generate con un array `images` en base64. La cadena base64 no debe incluir el prefijo `data:`.' },
-          { q: '¿Los modelos funcionan totalmente sin conexión?', a: 'Tras la descarga única del modelo, la inferencia se ejecuta en tu propio equipo sin cuenta en la nube, por lo que Ollama no sube a una API en la nube las imágenes que envías. Otro software del equipo aún puede enviar datos a otro sitio, y las obligaciones de protección de datos de tu flujo de trabajo siguen aplicándose; esto no es asesoramiento legal. Consulta la [guía de configuración RGPD de Qwen en local](/es/local-llms/qwen-local-gdpr-setup-guide-2026) para más información.' },
+          { q: '¿Los modelos funcionan totalmente sin conexión?', a: 'Tras la descarga única del modelo, la inferencia se ejecuta en tu propio equipo sin cuenta en la nube, por lo que Ollama no sube a una API en la nube las imágenes que envías. Otro software del equipo aún puede enviar datos a otro sitio, y las obligaciones de protección de datos de tu flujo de trabajo siguen aplicándose; esto no es asesoramiento legal. Consulta la [guía de configuración RGPD de Qwen en local](/es/local-llms/qwen-local-gdpr-setup-guide) para más información.' },
           { q: '¿Puedo usarlos con fines comerciales?', a: 'Depende del tamaño y de la licencia de la ficha del modelo. Las fichas de Hugging Face indican Apache 2.0 para Qwen3-VL y para Qwen2.5-VL 7B y 32B, y licencias de Qwen para Qwen2.5-VL 3B y 72B. Lee el texto vigente de la licencia antes de un uso comercial.' },
           { q: '¿Por qué salen caracteres ilegibles en mi resultado de OCR?', a: 'Casi siempre por un escaneo borroso o de poca resolución. Vuelve a escanear el documento a 150–300 DPI y compara. La entrada de baja calidad es una causa frecuente de errores de OCR con modelos de visión locales.' },
           { q: '¿Hay un modelo de visión más reciente que los comparados aquí?', a: 'Sí. Qwen3.5, Qwen3.6 y Qwen4-35B-A3B también aceptan imágenes y están en la biblioteca de Ollama. El repositorio oficial de [Qwen4](https://github.com/QwenLM/Qwen4) informa de pesos abiertos para Qwen4-35B-A3B el 4 de diciembre de 2026 y de compatibilidad de llama.cpp con texto y visión. PromptQuorum no ha probado estos modelos nuevos.' },
@@ -1064,7 +1064,7 @@ ollama run qwen3-vl:8b
           '**مقارنة عدة صور**: أرسل عدة صور في طلب واحد لمقارنة نسخ أو وصف مجموعة؛ ويعتمد عدد الصور الممكن على ذاكرتك وحجم السياق.',
         ],
         callouts: [
-          { type: 'tip', text: 'للاطلاع على نماذج رؤية محلية أخرى راجع [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama-2026).' },
+          { type: 'tip', text: 'للاطلاع على نماذج رؤية محلية أخرى راجع [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama).' },
         ],
       },
       vsOtherModels: {
@@ -1080,7 +1080,7 @@ ollama run qwen3-vl:8b
         ],
         columns: ['الجيل', 'سنة الإصدار', 'وسم Ollama الرسمي', 'الترخيص (بطاقة HF)', 'ملاحظات'],
         tableFormat: true,
-        note: 'يعكس صف Qwen2-VL فحصًا للصفحة [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl) أعادت فيه HTTP 404 وقت آخر تحديث لهذه الصفحة. توجد نماذج رؤية محلية أخرى؛ ولا تصنّفها هذه الصفحة — راجع [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama-2026).',
+        note: 'يعكس صف Qwen2-VL فحصًا للصفحة [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl) أعادت فيه HTTP 404 وقت آخر تحديث لهذه الصفحة. توجد نماذج رؤية محلية أخرى؛ ولا تصنّفها هذه الصفحة — راجع [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama).',
       },
       newerQwen: {
         id: 'newer-qwen-models',
@@ -1134,8 +1134,8 @@ ollama run qwen3-vl:8b
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[كيفية تشغيل Qwen 3 محليًا](/ar/local-llms/run-qwen-locally-guide-2026) — دليل نماذج النص المرافق: إعداد Ollama وLM Studio لنماذج Qwen اللغوية.',
-          '[مقارنة نماذج الرؤية المحلية: LLaVA وLlama 3.2 Vision وMiniCPM-V](/ar/power-local-llm/local-vision-models-llava-ollama-2026) — الاستعراض الكامل لنماذج الرؤية المحلية الأخرى.',
+          '[كيفية تشغيل Qwen 3 محليًا](/ar/local-llms/run-qwen-locally-guide) — دليل نماذج النص المرافق: إعداد Ollama وLM Studio لنماذج Qwen اللغوية.',
+          '[مقارنة نماذج الرؤية المحلية: LLaVA وLlama 3.2 Vision وMiniCPM-V](/ar/power-local-llm/local-vision-models-llava-ollama) — الاستعراض الكامل لنماذج الرؤية المحلية الأخرى.',
           '[نماذج LLM محلية متعددة الوسائط: الرؤية والصوت والنص](/ar/local-llms/multimodal-local-llms) — نظرة أوسع على تشغيل النماذج متعددة الوسائط محليًا.',
           '[Qwen مقابل Llama مقابل Mistral](/ar/local-llms/qwen-vs-llama-vs-mistral) — كيف تقارن نماذج Qwen النصية بالبدائل.',
           '[دليل أجهزة LLM المحلية](/ar/local-llms/local-llm-hardware-guide) — متطلبات VRAM وGPU للاستدلال المحلي.',
@@ -1151,7 +1151,7 @@ ollama run qwen3-vl:8b
           { q: 'ما الحد الأدنى من الأجهزة لتشغيل هذه النماذج؟', a: 'لا يوجد رقم واحد. أحجام التنزيل في Ollama هي 1.9 GB (Qwen3-VL 2B) و3.3 GB (4B) و6.2 GB (8B)، و3.2 GB (Qwen2.5-VL 3B) و6.0 GB (7B). يحتاج ذاكرة السياق ومرمّز الصور إلى ذاكرة إضافية، فاترك هامشًا واستخدم `ollama ps` لمعرفة الاستخدام الفعلي على جهازك.' },
           { q: 'هل تقرأ هذه النماذج ملفات PDF مباشرة؟', a: 'ليس عبر Ollama: فواجهته تقبل الصور. حوّل كل صفحة PDF أولًا إلى PNG أو JPEG (باستخدام pdf2image أو pypdfium2) ثم أرسل كل صفحة كطلب صورة منفصل وادمج النتائج.' },
           { q: 'كيف أرسل صورة عبر Ollama؟', a: 'بطريقتين. في الوضع التفاعلي (`ollama run qwen3-vl:8b`) اكتب مسار ملف الصورة داخل الأمر فيكتشفه Ollama ويحمّل الصورة. وعبر API أرسل طلب POST إلى /api/generate مع مصفوفة `images` مشفّرة بـ base64. ويجب ألا تتضمن سلسلة base64 البادئة `data:`.' },
-          { q: 'هل تعمل النماذج دون اتصال بالكامل؟', a: 'بعد التنزيل لمرة واحدة يجري الاستدلال على جهازك دون حساب سحابي، ولذلك لا يرفع Ollama الصور التي ترسلها إلى API سحابية. لكن برمجيات أخرى على الجهاز قد ترسل بيانات إلى الخارج، وتظل التزامات حماية البيانات الخاصة بسير عملك سارية؛ وهذا ليس استشارة قانونية. راجع [دليل إعداد Qwen المحلي وفق GDPR](/ar/local-llms/qwen-local-gdpr-setup-guide-2026) لمزيد من التفاصيل.' },
+          { q: 'هل تعمل النماذج دون اتصال بالكامل؟', a: 'بعد التنزيل لمرة واحدة يجري الاستدلال على جهازك دون حساب سحابي، ولذلك لا يرفع Ollama الصور التي ترسلها إلى API سحابية. لكن برمجيات أخرى على الجهاز قد ترسل بيانات إلى الخارج، وتظل التزامات حماية البيانات الخاصة بسير عملك سارية؛ وهذا ليس استشارة قانونية. راجع [دليل إعداد Qwen المحلي وفق GDPR](/ar/local-llms/qwen-local-gdpr-setup-guide) لمزيد من التفاصيل.' },
           { q: 'هل يمكنني استخدامها تجاريًا؟', a: 'يعتمد ذلك على الحجم والترخيص المذكور في بطاقة النموذج. تذكر بطاقات Hugging Face ترخيص Apache 2.0 لـ Qwen3-VL ولـ Qwen2.5-VL بحجمي 7B و32B، وتراخيص Qwen لـ Qwen2.5-VL بحجمي 3B و72B. اقرأ نص الترخيص الحالي قبل أي استخدام تجاري.' },
           { q: 'لماذا تظهر الأحرف مشوهة في مخرجات OCR؟', a: 'غالبًا بسبب مسح ضوئي ضبابي أو منخفض الدقة. أعد مسح المستند بدقة 150–300 DPI وقارن. المدخلات منخفضة الجودة سبب شائع لأخطاء OCR مع نماذج الرؤية المحلية.' },
           { q: 'هل يوجد نموذج رؤية أحدث من النماذج المقارنة هنا؟', a: 'نعم. تقبل Qwen3.5 وQwen3.6 وQwen4-35B-A3B الصور أيضًا ولها مداخل في مكتبة Ollama. ويفيد مستودع [Qwen4](https://github.com/QwenLM/Qwen4) الرسمي بإصدار الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026 وبدعم llama.cpp للنص والرؤية. لم تختبر PromptQuorum هذه النماذج الأحدث.' },
@@ -1449,7 +1449,7 @@ ollama run qwen3-vl:8b
           '**Comparação de várias imagens**: envie várias imagens em uma única requisição para comparar versões ou descrever um conjunto; quantas cabem depende da sua memória e do tamanho do contexto.',
         ],
         callouts: [
-          { type: 'tip', text: 'Para um panorama de outros modelos de visão locais, veja a [comparação de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama-2026).' },
+          { type: 'tip', text: 'Para um panorama de outros modelos de visão locais, veja a [comparação de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama).' },
         ],
       },
       vsOtherModels: {
@@ -1465,7 +1465,7 @@ ollama run qwen3-vl:8b
         ],
         columns: ['Geração', 'Lançamento', 'Tag oficial do Ollama', 'Licença (ficha HF)', 'Observações'],
         tableFormat: true,
-        note: 'A linha do Qwen2-VL reflete uma verificação de [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), que retornou HTTP 404, na data da última atualização desta página. Existem outros modelos de visão locais; esta página não os classifica — veja a [comparação de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama-2026).',
+        note: 'A linha do Qwen2-VL reflete uma verificação de [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), que retornou HTTP 404, na data da última atualização desta página. Existem outros modelos de visão locais; esta página não os classifica — veja a [comparação de modelos de visão locais](/pt/power-local-llm/local-vision-models-llava-ollama).',
       },
       newerQwen: {
         id: 'newer-qwen-models',
@@ -1519,8 +1519,8 @@ ollama run qwen3-vl:8b
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Como executar o Qwen 3 localmente](/pt/local-llms/run-qwen-locally-guide-2026) — o complemento de modelos de texto: configuração do Ollama e do LM Studio para os modelos de linguagem do Qwen.',
-          '[Modelos de visão locais comparados: LLaVA, Llama 3.2 Vision, MiniCPM-V](/pt/power-local-llm/local-vision-models-llava-ollama-2026) — o panorama completo de outros modelos de visão locais.',
+          '[Como executar o Qwen 3 localmente](/pt/local-llms/run-qwen-locally-guide) — o complemento de modelos de texto: configuração do Ollama e do LM Studio para os modelos de linguagem do Qwen.',
+          '[Modelos de visão locais comparados: LLaVA, Llama 3.2 Vision, MiniCPM-V](/pt/power-local-llm/local-vision-models-llava-ollama) — o panorama completo de outros modelos de visão locais.',
           '[LLMs locais multimodais: visão, áudio e texto](/pt/local-llms/multimodal-local-llms) — visão geral mais ampla sobre executar modelos multimodais localmente.',
           '[Qwen vs Llama vs Mistral](/pt/local-llms/qwen-vs-llama-vs-mistral) — como os modelos de texto do Qwen se comparam às alternativas.',
           '[Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) — requisitos de VRAM e GPU para inferência local.',
@@ -1536,7 +1536,7 @@ ollama run qwen3-vl:8b
           { q: 'Qual é o hardware mínimo para executar esses modelos?', a: 'Não há um número único. Os tamanhos de download no Ollama são 1.9 GB (Qwen3-VL 2B), 3.3 GB (4B), 6.2 GB (8B) e 3.2 GB (Qwen2.5-VL 3B), 6.0 GB (7B). O cache de contexto e o codificador de imagens precisam de memória extra, então deixe folga e use `ollama ps` para ver o uso real na sua máquina.' },
           { q: 'Esses modelos leem PDFs diretamente?', a: 'Não pelo Ollama: a API dele aceita imagens. Converta primeiro cada página do PDF em PNG ou JPEG (com pdf2image ou pypdfium2), envie cada página como uma requisição de imagem separada e combine os resultados.' },
           { q: 'Como envio uma imagem pelo Ollama?', a: 'De duas formas. No modo interativo (`ollama run qwen3-vl:8b`), digite o caminho do arquivo de imagem dentro do prompt — o Ollama o detecta e carrega a imagem. Pela API, faça um POST em /api/generate com um array `images` em base64. A string base64 não deve incluir o prefixo `data:`.' },
-          { q: 'Os modelos funcionam totalmente offline?', a: 'Depois do download único do modelo, a inferência roda na sua própria máquina sem conta na nuvem, então o Ollama não envia as imagens que você manda a uma API na nuvem. Outros programas da máquina ainda podem enviar dados para fora, e as obrigações de proteção de dados do seu fluxo de trabalho continuam valendo; isto não é aconselhamento jurídico. Veja o [guia de configuração LGPD/GDPR do Qwen local](/pt/local-llms/qwen-local-gdpr-setup-guide-2026) para mais detalhes.' },
+          { q: 'Os modelos funcionam totalmente offline?', a: 'Depois do download único do modelo, a inferência roda na sua própria máquina sem conta na nuvem, então o Ollama não envia as imagens que você manda a uma API na nuvem. Outros programas da máquina ainda podem enviar dados para fora, e as obrigações de proteção de dados do seu fluxo de trabalho continuam valendo; isto não é aconselhamento jurídico. Veja o [guia de configuração LGPD/GDPR do Qwen local](/pt/local-llms/qwen-local-gdpr-setup-guide) para mais detalhes.' },
           { q: 'Posso usá-los comercialmente?', a: 'Depende do tamanho e da licença da ficha do modelo. As fichas do Hugging Face indicam Apache 2.0 para o Qwen3-VL e para o Qwen2.5-VL 7B e 32B, e licenças da Qwen para o Qwen2.5-VL 3B e 72B. Leia o texto atual da licença antes de usar comercialmente.' },
           { q: 'Por que os caracteres saem ilegíveis no resultado do OCR?', a: 'Quase sempre por causa de uma digitalização borrada ou de baixa resolução. Digitalize o documento de novo a 150–300 DPI e compare. Entrada de baixa qualidade é uma causa comum de erros de OCR em modelos de visão locais.' },
           { q: 'Existe um modelo de visão mais recente que os comparados aqui?', a: 'Sim. Qwen3.5, Qwen3.6 e Qwen4-35B-A3B também aceitam imagens e estão na biblioteca do Ollama. O repositório oficial do [Qwen4](https://github.com/QwenLM/Qwen4) informa pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026 e suporte do llama.cpp a texto e visão. A PromptQuorum não testou esses modelos mais novos.' },
@@ -1834,7 +1834,7 @@ ollama run qwen3-vl:8b
           '**Vergleich mehrerer Bilder**: Senden Sie mehrere Bilder in einer Anfrage, um Versionen zu vergleichen oder eine Reihe zu beschreiben; wie viele passen, hängt von Speicher und Kontextgröße ab.',
         ],
         callouts: [
-          { type: 'tip', text: 'Einen Überblick über weitere lokale Vision-Modelle bietet der [Vergleich lokaler Vision-Modelle](/de/power-local-llm/local-vision-models-llava-ollama-2026).' },
+          { type: 'tip', text: 'Einen Überblick über weitere lokale Vision-Modelle bietet der [Vergleich lokaler Vision-Modelle](/de/power-local-llm/local-vision-models-llava-ollama).' },
         ],
       },
       vsOtherModels: {
@@ -1850,7 +1850,7 @@ ollama run qwen3-vl:8b
         ],
         columns: ['Generation', 'Erschienen', 'Offizieller Ollama-Tag', 'Lizenz (HF-Karte)', 'Hinweise'],
         tableFormat: true,
-        note: 'Die Zeile zu Qwen2-VL beruht auf einer Prüfung von [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), die zum Zeitpunkt der letzten Aktualisierung dieser Seite HTTP 404 lieferte. Es gibt weitere lokale Vision-Modelle; diese Seite reiht sie nicht ein – siehe den [Vergleich lokaler Vision-Modelle](/de/power-local-llm/local-vision-models-llava-ollama-2026).',
+        note: 'Die Zeile zu Qwen2-VL beruht auf einer Prüfung von [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), die zum Zeitpunkt der letzten Aktualisierung dieser Seite HTTP 404 lieferte. Es gibt weitere lokale Vision-Modelle; diese Seite reiht sie nicht ein – siehe den [Vergleich lokaler Vision-Modelle](/de/power-local-llm/local-vision-models-llava-ollama).',
       },
       newerQwen: {
         id: 'newer-qwen-models',
@@ -1904,8 +1904,8 @@ ollama run qwen3-vl:8b
         id: 'related-reading',
         title: 'Weiterführende Lektüre',
         items: [
-          '[Qwen 3 lokal ausführen](/de/local-llms/run-qwen-locally-guide-2026) – das Textmodell-Pendant: Ollama- und LM-Studio-Einrichtung für die Qwen-Sprachmodelle.',
-          '[Lokale Vision-Modelle im Vergleich: LLaVA, Llama 3.2 Vision, MiniCPM-V](/de/power-local-llm/local-vision-models-llava-ollama-2026) – der vollständige Überblick über weitere lokale Vision-Modelle.',
+          '[Qwen 3 lokal ausführen](/de/local-llms/run-qwen-locally-guide) – das Textmodell-Pendant: Ollama- und LM-Studio-Einrichtung für die Qwen-Sprachmodelle.',
+          '[Lokale Vision-Modelle im Vergleich: LLaVA, Llama 3.2 Vision, MiniCPM-V](/de/power-local-llm/local-vision-models-llava-ollama) – der vollständige Überblick über weitere lokale Vision-Modelle.',
           '[Multimodale lokale LLMs: Bild, Audio und Text](/de/local-llms/multimodal-local-llms) – breiterer Überblick über den lokalen Betrieb multimodaler Modelle.',
           '[Qwen vs Llama vs Mistral](/de/local-llms/qwen-vs-llama-vs-mistral) – wie die Qwen-Textmodelle im Vergleich zu den Alternativen dastehen.',
           '[Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide) – VRAM- und GPU-Anforderungen für lokale Inferenz.',
@@ -1921,7 +1921,7 @@ ollama run qwen3-vl:8b
           { q: 'Welche Mindest-Hardware brauche ich für diese Modelle?', a: 'Es gibt keinen einheitlichen Wert. Die Download-Größen bei Ollama betragen 1,9 GB (Qwen3-VL 2B), 3,3 GB (4B), 6,2 GB (8B) sowie 3,2 GB (Qwen2.5-VL 3B), 6,0 GB (7B). Kontext-Cache und Bild-Encoder brauchen zusätzlichen Speicher, planen Sie also Reserve ein und prüfen Sie den tatsächlichen Bedarf mit `ollama ps`.' },
           { q: 'Können diese Modelle PDFs direkt lesen?', a: 'Nicht über Ollama: Dessen API nimmt Bilder entgegen. Wandeln Sie jede PDF-Seite zuerst in PNG oder JPEG um (mit pdf2image oder pypdfium2), senden Sie jede Seite als eigene Bildanfrage und führen Sie die Ergebnisse zusammen.' },
           { q: 'Wie sende ich ein Bild über Ollama?', a: 'Auf zwei Wegen. Im interaktiven Modus (`ollama run qwen3-vl:8b`) geben Sie den Pfad der Bilddatei im Prompt an – Ollama erkennt ihn und lädt das Bild. Über die API senden Sie einen POST an /api/generate mit einem Base64-codierten Array `images`. Der Base64-String darf das Präfix `data:` nicht enthalten.' },
-          { q: 'Laufen die Modelle vollständig offline?', a: 'Nach dem einmaligen Download läuft die Inferenz auf Ihrem eigenen Rechner ohne Cloud-Konto, sodass Ollama die gesendeten Bilder nicht an eine Cloud-API hochlädt. Andere Software auf dem Rechner kann weiterhin Daten versenden, und die datenschutzrechtlichen Pflichten Ihres Arbeitsablaufs gelten weiter – dies ist keine Rechtsberatung. Mehr dazu im [Qwen-DSGVO-Einrichtungsleitfaden für lokalen Betrieb](/de/local-llms/qwen-local-gdpr-setup-guide-2026).' },
+          { q: 'Laufen die Modelle vollständig offline?', a: 'Nach dem einmaligen Download läuft die Inferenz auf Ihrem eigenen Rechner ohne Cloud-Konto, sodass Ollama die gesendeten Bilder nicht an eine Cloud-API hochlädt. Andere Software auf dem Rechner kann weiterhin Daten versenden, und die datenschutzrechtlichen Pflichten Ihres Arbeitsablaufs gelten weiter – dies ist keine Rechtsberatung. Mehr dazu im [Qwen-DSGVO-Einrichtungsleitfaden für lokalen Betrieb](/de/local-llms/qwen-local-gdpr-setup-guide).' },
           { q: 'Darf ich sie kommerziell nutzen?', a: 'Das hängt von Größe und Lizenz auf der Modellkarte ab. Die Hugging-Face-Karten nennen Apache 2.0 für Qwen3-VL sowie für Qwen2.5-VL 7B und 32B und Qwen-Lizenzen für Qwen2.5-VL 3B und 72B. Lesen Sie vor kommerzieller Nutzung den aktuellen Lizenztext.' },
           { q: 'Warum sind die Zeichen in meiner OCR-Ausgabe unleserlich?', a: 'Meist liegt es an einem unscharfen oder niedrig aufgelösten Scan. Scannen Sie das Dokument erneut mit 150–300 DPI und vergleichen Sie. Schlechte Eingabequalität ist bei lokalen Vision-Modellen eine häufige Ursache für OCR-Fehler.' },
           { q: 'Gibt es ein neueres Vision-Modell als die hier verglichenen?', a: 'Ja. Auch Qwen3.5, Qwen3.6 und Qwen4-35B-A3B nehmen Bilder an und haben Einträge in der Ollama-Bibliothek. Laut dem offiziellen [Qwen4](https://github.com/QwenLM/Qwen4)-Repository gibt es seit dem 4. Dezember 2026 offene Gewichte für Qwen4-35B-A3B und llama.cpp-Unterstützung für Text und Vision. PromptQuorum hat diese neueren Modelle nicht getestet.' },
@@ -2219,7 +2219,7 @@ ollama run qwen3-vl:8b
           '**Comparaison de plusieurs images** : envoyez plusieurs images dans une même requête pour comparer des versions ou décrire un lot ; le nombre possible dépend de votre mémoire et de la taille du contexte.',
         ],
         callouts: [
-          { type: 'tip', text: 'Pour un tour d\'horizon d\'autres modèles de vision locaux, consultez la [comparaison des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama-2026).' },
+          { type: 'tip', text: 'Pour un tour d\'horizon d\'autres modèles de vision locaux, consultez la [comparaison des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama).' },
         ],
       },
       vsOtherModels: {
@@ -2235,7 +2235,7 @@ ollama run qwen3-vl:8b
         ],
         columns: ['Génération', 'Sortie', 'Tag Ollama officiel', 'Licence (fiche HF)', 'Remarques'],
         tableFormat: true,
-        note: 'La ligne Qwen2-VL reflète une vérification de [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), qui a renvoyé HTTP 404, à la date de la dernière mise à jour de cette page. D\'autres modèles de vision locaux existent ; cette page ne les classe pas — voir la [comparaison des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama-2026).',
+        note: 'La ligne Qwen2-VL reflète une vérification de [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl), qui a renvoyé HTTP 404, à la date de la dernière mise à jour de cette page. D\'autres modèles de vision locaux existent ; cette page ne les classe pas — voir la [comparaison des modèles de vision locaux](/fr/power-local-llm/local-vision-models-llava-ollama).',
       },
       newerQwen: {
         id: 'newer-qwen-models',
@@ -2289,8 +2289,8 @@ ollama run qwen3-vl:8b
         id: 'related-reading',
         title: 'Lecture associée',
         items: [
-          '[Comment exécuter Qwen 3 en local](/fr/local-llms/run-qwen-locally-guide-2026) — le pendant modèles de texte : configuration d\'Ollama et de LM Studio pour les modèles de langage Qwen.',
-          '[Modèles de vision locaux comparés : LLaVA, Llama 3.2 Vision, MiniCPM-V](/fr/power-local-llm/local-vision-models-llava-ollama-2026) — le panorama complet d\'autres modèles de vision locaux.',
+          '[Comment exécuter Qwen 3 en local](/fr/local-llms/run-qwen-locally-guide) — le pendant modèles de texte : configuration d\'Ollama et de LM Studio pour les modèles de langage Qwen.',
+          '[Modèles de vision locaux comparés : LLaVA, Llama 3.2 Vision, MiniCPM-V](/fr/power-local-llm/local-vision-models-llava-ollama) — le panorama complet d\'autres modèles de vision locaux.',
           '[LLM locaux multimodaux : vision, audio et texte](/fr/local-llms/multimodal-local-llms) — vue d\'ensemble plus large de l\'exécution locale de modèles multimodaux.',
           '[Qwen vs Llama vs Mistral](/fr/local-llms/qwen-vs-llama-vs-mistral) — comment les modèles de texte Qwen se situent face aux alternatives.',
           '[Guide matériel pour LLM locaux](/fr/local-llms/local-llm-hardware-guide) — exigences en VRAM et en GPU pour l\'inférence locale.',
@@ -2306,7 +2306,7 @@ ollama run qwen3-vl:8b
           { q: 'Quelle est la configuration minimale pour ces modèles ?', a: 'Il n\'y a pas de chiffre unique. Les tailles de téléchargement sur Ollama sont de 1.9 Go (Qwen3-VL 2B), 3.3 Go (4B), 6.2 Go (8B) et de 3.2 Go (Qwen2.5-VL 3B), 6.0 Go (7B). Le cache de contexte et l\'encodeur d\'images demandent de la mémoire supplémentaire ; gardez donc de la marge et vérifiez l\'usage réel avec `ollama ps`.' },
           { q: 'Ces modèles peuvent-ils lire les PDF directement ?', a: 'Pas via Ollama : son API accepte des images. Convertissez d\'abord chaque page du PDF en PNG ou JPEG (avec pdf2image ou pypdfium2), envoyez chaque page comme requête d\'image distincte, puis combinez les résultats.' },
           { q: 'Comment envoyer une image via Ollama ?', a: 'De deux façons. En mode interactif (`ollama run qwen3-vl:8b`), saisissez le chemin du fichier image dans votre prompt : Ollama le détecte et charge l\'image. Via l\'API, faites un POST sur /api/generate avec un tableau `images` encodé en base64. La chaîne base64 ne doit pas inclure le préfixe `data:`.' },
-          { q: 'Les modèles fonctionnent-ils entièrement hors ligne ?', a: 'Après le téléchargement unique du modèle, l\'inférence s\'exécute sur votre propre machine sans compte cloud ; Ollama ne téléverse donc pas vos images vers une API cloud. D\'autres logiciels de la machine peuvent encore envoyer des données ailleurs, et les obligations de protection des données de votre flux de travail continuent de s\'appliquer ; ceci ne constitue pas un conseil juridique. Voir le [guide de configuration RGPD de Qwen en local](/fr/local-llms/qwen-local-gdpr-setup-guide-2026) pour en savoir plus.' },
+          { q: 'Les modèles fonctionnent-ils entièrement hors ligne ?', a: 'Après le téléchargement unique du modèle, l\'inférence s\'exécute sur votre propre machine sans compte cloud ; Ollama ne téléverse donc pas vos images vers une API cloud. D\'autres logiciels de la machine peuvent encore envoyer des données ailleurs, et les obligations de protection des données de votre flux de travail continuent de s\'appliquer ; ceci ne constitue pas un conseil juridique. Voir le [guide de configuration RGPD de Qwen en local](/fr/local-llms/qwen-local-gdpr-setup-guide) pour en savoir plus.' },
           { q: 'Puis-je les utiliser à des fins commerciales ?', a: 'Cela dépend de la taille et de la licence indiquée sur la fiche du modèle. Les fiches Hugging Face indiquent Apache 2.0 pour Qwen3-VL ainsi que pour Qwen2.5-VL 7B et 32B, et des licences Qwen pour Qwen2.5-VL 3B et 72B. Lisez le texte de licence en vigueur avant tout usage commercial.' },
           { q: 'Pourquoi les caractères sont-ils illisibles dans ma sortie d\'OCR ?', a: 'Le plus souvent à cause d\'un scan flou ou de faible résolution. Numérisez à nouveau le document en 150–300 DPI et comparez. Une entrée de mauvaise qualité est une cause fréquente d\'erreurs d\'OCR avec les modèles de vision locaux.' },
           { q: 'Existe-t-il un modèle de vision plus récent que ceux comparés ici ?', a: 'Oui. Qwen3.5, Qwen3.6 et Qwen4-35B-A3B acceptent aussi les images et figurent dans la bibliothèque Ollama. Le dépôt officiel de [Qwen4](https://github.com/QwenLM/Qwen4) annonce les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026 et la prise en charge du texte et de la vision par llama.cpp. PromptQuorum n\'a pas testé ces modèles plus récents.' },
@@ -2604,7 +2604,7 @@ ollama run qwen3-vl:8b
           '**複数画像の比較**：1回のリクエストで複数の画像を送り、バージョンの比較やまとめての説明ができます。送れる枚数はメモリとコンテキストサイズに依存します。',
         ],
         callouts: [
-          { type: 'tip', text: '他のローカルビジョンモデルの一覧は、[ローカルビジョンモデルの比較](/ja/power-local-llm/local-vision-models-llava-ollama-2026)をご覧ください。' },
+          { type: 'tip', text: '他のローカルビジョンモデルの一覧は、[ローカルビジョンモデルの比較](/ja/power-local-llm/local-vision-models-llava-ollama)をご覧ください。' },
         ],
       },
       vsOtherModels: {
@@ -2620,7 +2620,7 @@ ollama run qwen3-vl:8b
         ],
         columns: ['世代', '公開年', 'Ollama公式タグ', 'ライセンス（HFカード）', '備考'],
         tableFormat: true,
-        note: 'Qwen2-VLの行は、このページの最終更新時点で[ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl)がHTTP 404を返したことの確認に基づきます。他のローカルビジョンモデルもありますが、このページでは順位付けしません。[ローカルビジョンモデルの比較](/ja/power-local-llm/local-vision-models-llava-ollama-2026)をご覧ください。',
+        note: 'Qwen2-VLの行は、このページの最終更新時点で[ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl)がHTTP 404を返したことの確認に基づきます。他のローカルビジョンモデルもありますが、このページでは順位付けしません。[ローカルビジョンモデルの比較](/ja/power-local-llm/local-vision-models-llava-ollama)をご覧ください。',
       },
       newerQwen: {
         id: 'newer-qwen-models',
@@ -2674,8 +2674,8 @@ ollama run qwen3-vl:8b
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Qwen 3をローカルで動かす方法](/ja/local-llms/run-qwen-locally-guide-2026) — テキストモデル版：Qwen言語モデルのOllamaとLM Studioでのセットアップ。',
-          '[ローカルビジョンモデルの比較：LLaVA、Llama 3.2 Vision、MiniCPM-V](/ja/power-local-llm/local-vision-models-llava-ollama-2026) — 他のローカルビジョンモデルの全体像。',
+          '[Qwen 3をローカルで動かす方法](/ja/local-llms/run-qwen-locally-guide) — テキストモデル版：Qwen言語モデルのOllamaとLM Studioでのセットアップ。',
+          '[ローカルビジョンモデルの比較：LLaVA、Llama 3.2 Vision、MiniCPM-V](/ja/power-local-llm/local-vision-models-llava-ollama) — 他のローカルビジョンモデルの全体像。',
           '[マルチモーダルなローカルLLM：画像・音声・テキスト](/ja/local-llms/multimodal-local-llms) — マルチモーダルモデルをローカルで動かすための幅広い概要。',
           '[Qwen vs Llama vs Mistral](/ja/local-llms/qwen-vs-llama-vs-mistral) — Qwenのテキストモデルと他の選択肢の比較。',
           '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — ローカル推論に必要なVRAMとGPU。',
@@ -2691,7 +2691,7 @@ ollama run qwen3-vl:8b
           { q: 'これらのモデルを動かす最低限のハードウェアは？', a: '単一の数値はありません。Ollamaのダウンロードサイズは、Qwen3-VLが2Bで1.9GB、4Bで3.3GB、8Bで6.2GB、Qwen2.5-VLが3Bで3.2GB、7Bで6.0GBです。コンテキストキャッシュと画像エンコーダーに追加メモリが必要なので余裕を持たせ、`ollama ps`で実際の使用量を確認してください。' },
           { q: 'これらのモデルはPDFを直接読めますか？', a: 'Ollama経由では読めません。APIが受け付けるのは画像です。PDFの各ページをまずPNGまたはJPEGに変換し（pdf2imageやpypdfium2を使用）、各ページを別々の画像リクエストとして送って結果をまとめます。' },
           { q: 'Ollamaで画像を送るには？', a: '2つの方法があります。対話モード（`ollama run qwen3-vl:8b`）では、プロンプト内に画像ファイルのパスを入力すると、Ollamaが検出して画像を読み込みます。APIでは、base64エンコードした`images`配列を付けて/api/generateにPOSTします。base64文字列に`data:`プレフィックスを含めてはいけません。' },
-          { q: 'モデルは完全にオフラインで動作しますか？', a: 'モデルを一度ダウンロードすれば、推論はクラウドアカウントなしで自分のマシン上で実行されるため、Ollamaが送信した画像をクラウドAPIにアップロードすることはありません。ただしマシン上の他のソフトウェアが外部にデータを送ることはあり得ますし、ワークフローに関する個人情報保護の義務も引き続き適用されます（法的助言ではありません）。詳しくは[Qwenローカル運用のGDPRセットアップガイド](/ja/local-llms/qwen-local-gdpr-setup-guide-2026)をご覧ください。' },
+          { q: 'モデルは完全にオフラインで動作しますか？', a: 'モデルを一度ダウンロードすれば、推論はクラウドアカウントなしで自分のマシン上で実行されるため、Ollamaが送信した画像をクラウドAPIにアップロードすることはありません。ただしマシン上の他のソフトウェアが外部にデータを送ることはあり得ますし、ワークフローに関する個人情報保護の義務も引き続き適用されます（法的助言ではありません）。詳しくは[Qwenローカル運用のGDPRセットアップガイド](/ja/local-llms/qwen-local-gdpr-setup-guide)をご覧ください。' },
           { q: '商用利用はできますか？', a: 'サイズとモデルカードのライセンスによります。Hugging Faceのカードでは、Qwen3-VLとQwen2.5-VL 7B・32BがApache 2.0、Qwen2.5-VL 3Bと72BがQwenのライセンスと記載されています。商用利用の前に最新のライセンス本文をお読みください。' },
           { q: 'OCR結果の文字が文字化けするのはなぜですか？', a: 'ほとんどの場合、スキャンがぼやけているか解像度が低いことが原因です。文書を150〜300DPIで再スキャンして比較してください。入力品質の低さは、ローカルビジョンモデルでOCRエラーが起きるよくある原因です。' },
           { q: 'ここで比較したモデルより新しいビジョンモデルはありますか？', a: 'はい。Qwen3.5、Qwen3.6、Qwen4-35B-A3Bも画像を受け付け、Ollamaライブラリに掲載されています。[Qwen4](https://github.com/QwenLM/Qwen4)公式リポジトリによると、Qwen4-35B-A3Bのオープンウェイトは2026年12月4日に公開され、llama.cppはテキストとビジョンに対応しています。PromptQuorumはこれらの新しいモデルをテストしていません。' },
@@ -2989,7 +2989,7 @@ ollama run qwen3-vl:8b
           '**多图对比**：在一次请求中发送多张图像，用于比较不同版本或批量描述一组图像；能放入多少张取决于你的内存和上下文大小。',
         ],
         callouts: [
-          { type: 'tip', text: '如需了解其他本地视觉模型，请参阅[本地视觉模型对比](/zh/power-local-llm/local-vision-models-llava-ollama-2026)。' },
+          { type: 'tip', text: '如需了解其他本地视觉模型，请参阅[本地视觉模型对比](/zh/power-local-llm/local-vision-models-llava-ollama)。' },
         ],
       },
       vsOtherModels: {
@@ -3005,7 +3005,7 @@ ollama run qwen3-vl:8b
         ],
         columns: ['世代', '发布年份', 'Ollama官方标签', '许可证（HF模型卡）', '备注'],
         tableFormat: true,
-        note: 'Qwen2-VL一行反映的是在本页最近一次更新时对[ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl)的核查，该页面返回HTTP 404。还有其他本地视觉模型；本页不对它们排名——请参阅[本地视觉模型对比](/zh/power-local-llm/local-vision-models-llava-ollama-2026)。',
+        note: 'Qwen2-VL一行反映的是在本页最近一次更新时对[ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl)的核查，该页面返回HTTP 404。还有其他本地视觉模型；本页不对它们排名——请参阅[本地视觉模型对比](/zh/power-local-llm/local-vision-models-llava-ollama)。',
       },
       newerQwen: {
         id: 'newer-qwen-models',
@@ -3059,8 +3059,8 @@ ollama run qwen3-vl:8b
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[如何在本地运行Qwen 3](/zh/local-llms/run-qwen-locally-guide-2026) — 文本模型配套指南：Qwen语言模型的Ollama与LM Studio配置。',
-          '[本地视觉模型对比：LLaVA、Llama 3.2 Vision、MiniCPM-V](/zh/power-local-llm/local-vision-models-llava-ollama-2026) — 其他本地视觉模型的完整概览。',
+          '[如何在本地运行Qwen 3](/zh/local-llms/run-qwen-locally-guide) — 文本模型配套指南：Qwen语言模型的Ollama与LM Studio配置。',
+          '[本地视觉模型对比：LLaVA、Llama 3.2 Vision、MiniCPM-V](/zh/power-local-llm/local-vision-models-llava-ollama) — 其他本地视觉模型的完整概览。',
           '[多模态本地大模型：视觉、音频与文本](/zh/local-llms/multimodal-local-llms) — 在本地运行多模态模型的更广泛概述。',
           '[Qwen vs Llama vs Mistral](/zh/local-llms/qwen-vs-llama-vs-mistral) — Qwen文本模型与其他方案的对比。',
           '[本地大模型硬件指南](/zh/local-llms/local-llm-hardware-guide) — 本地推理所需的显存和GPU。',
@@ -3076,7 +3076,7 @@ ollama run qwen3-vl:8b
           { q: '运行这些模型的最低硬件要求是什么？', a: '没有统一的数值。Ollama上的下载大小为：Qwen3-VL 2B为1.9 GB，4B为3.3 GB，8B为6.2 GB；Qwen2.5-VL 3B为3.2 GB，7B为6.0 GB。上下文缓存和图像编码器需要额外内存，请留出余量，并用`ollama ps`查看机器上的实际占用。' },
           { q: '这些模型能直接读取PDF吗？', a: '通过Ollama不行：其API接受的是图像。请先把每一页PDF转换为PNG或JPEG（使用pdf2image或pypdfium2），把每一页作为单独的图像请求发送，再合并结果。' },
           { q: '如何通过Ollama发送图像？', a: '有两种方式。在交互模式（`ollama run qwen3-vl:8b`）下，在提示词中输入图像文件路径，Ollama会识别并加载图像。通过API时，向/api/generate发送POST请求，附带base64编码的`images`数组；base64字符串不能包含`data:`前缀。' },
-          { q: '这些模型能完全离线运行吗？', a: '模型一次性下载完成后，推理在你自己的机器上进行，无需云账号，因此Ollama不会把你发送的图像上传到云端API。机器上的其他软件仍可能向外发送数据，你的工作流程中的数据保护义务也依然适用；这不构成法律建议。更多信息见[Qwen本地部署GDPR配置指南](/zh/local-llms/qwen-local-gdpr-setup-guide-2026)。' },
+          { q: '这些模型能完全离线运行吗？', a: '模型一次性下载完成后，推理在你自己的机器上进行，无需云账号，因此Ollama不会把你发送的图像上传到云端API。机器上的其他软件仍可能向外发送数据，你的工作流程中的数据保护义务也依然适用；这不构成法律建议。更多信息见[Qwen本地部署GDPR配置指南](/zh/local-llms/qwen-local-gdpr-setup-guide)。' },
           { q: '可以商用吗？', a: '取决于尺寸和模型卡上的许可证。Hugging Face模型卡显示Qwen3-VL以及Qwen2.5-VL 7B和32B为Apache 2.0，Qwen2.5-VL 3B和72B使用Qwen许可证。商用前请阅读现行的许可证全文。' },
           { q: '为什么OCR输出的字符是乱码？', a: '多数情况下是扫描件模糊或分辨率过低。请以150–300 DPI重新扫描文档并对比。对本地视觉模型而言，低质量输入是OCR错误的常见来源。' },
           { q: '有比这里比较的视觉模型更新的模型吗？', a: '有。Qwen3.5、Qwen3.6和Qwen4-35B-A3B也支持图像，并已进入Ollama库。[Qwen4](https://github.com/QwenLM/Qwen4)官方仓库称Qwen4-35B-A3B的开放权重于2026年12月4日发布，llama.cpp支持其文本和视觉功能。PromptQuorum未测试过这些新模型。' },
@@ -3374,7 +3374,7 @@ ollama run qwen3-vl:8b
           '**여러 이미지 비교**: 한 번의 요청에 여러 이미지를 보내 버전을 비교하거나 묶음을 설명할 수 있습니다. 몇 장까지 가능한지는 메모리와 컨텍스트 크기에 달려 있습니다.',
         ],
         callouts: [
-          { type: 'tip', text: '다른 로컬 비전 모델의 개요는 [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama-2026)를 참조하십시오.' },
+          { type: 'tip', text: '다른 로컬 비전 모델의 개요는 [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama)를 참조하십시오.' },
         ],
       },
       vsOtherModels: {
@@ -3390,7 +3390,7 @@ ollama run qwen3-vl:8b
         ],
         columns: ['세대', '공개 연도', 'Ollama 공식 태그', '라이선스(HF 카드)', '비고'],
         tableFormat: true,
-        note: 'Qwen2-VL 행은 이 페이지가 마지막으로 업데이트된 시점에 [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl)이 HTTP 404를 반환한 것을 확인한 결과입니다. 다른 로컬 비전 모델도 있지만 이 페이지에서는 순위를 매기지 않습니다 — [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama-2026)를 참조하십시오.',
+        note: 'Qwen2-VL 행은 이 페이지가 마지막으로 업데이트된 시점에 [ollama.com/library/qwen2-vl](https://ollama.com/library/qwen2-vl)이 HTTP 404를 반환한 것을 확인한 결과입니다. 다른 로컬 비전 모델도 있지만 이 페이지에서는 순위를 매기지 않습니다 — [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama)를 참조하십시오.',
       },
       newerQwen: {
         id: 'newer-qwen-models',
@@ -3444,8 +3444,8 @@ ollama run qwen3-vl:8b
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[Qwen 3 로컬 실행 방법](/ko/local-llms/run-qwen-locally-guide-2026) — 텍스트 모델 편: Qwen 언어 모델의 Ollama 및 LM Studio 설정.',
-          '[로컬 비전 모델 비교: LLaVA, Llama 3.2 Vision, MiniCPM-V](/ko/power-local-llm/local-vision-models-llava-ollama-2026) — 다른 로컬 비전 모델의 전체 개요.',
+          '[Qwen 3 로컬 실행 방법](/ko/local-llms/run-qwen-locally-guide) — 텍스트 모델 편: Qwen 언어 모델의 Ollama 및 LM Studio 설정.',
+          '[로컬 비전 모델 비교: LLaVA, Llama 3.2 Vision, MiniCPM-V](/ko/power-local-llm/local-vision-models-llava-ollama) — 다른 로컬 비전 모델의 전체 개요.',
           '[멀티모달 로컬 LLM: 비전, 오디오, 텍스트](/ko/local-llms/multimodal-local-llms) — 멀티모달 모델을 로컬에서 실행하는 방법에 대한 폭넓은 개요.',
           '[Qwen vs Llama vs Mistral](/ko/local-llms/qwen-vs-llama-vs-mistral) — Qwen 텍스트 모델과 대안의 비교.',
           '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — 로컬 추론에 필요한 VRAM과 GPU.',
@@ -3461,7 +3461,7 @@ ollama run qwen3-vl:8b
           { q: '이 모델들을 실행하는 데 필요한 최소 하드웨어는 무엇입니까?', a: '하나의 수치는 없습니다. Ollama 다운로드 크기는 Qwen3-VL 2B가 1.9 GB, 4B가 3.3 GB, 8B가 6.2 GB이고 Qwen2.5-VL 3B가 3.2 GB, 7B가 6.0 GB입니다. 컨텍스트 캐시와 이미지 인코더에 추가 메모리가 필요하므로 여유를 두고, `ollama ps`로 장비에서의 실제 사용량을 확인하십시오.' },
           { q: '이 모델들이 PDF를 직접 읽을 수 있습니까?', a: 'Ollama를 통해서는 불가능합니다. Ollama API는 이미지를 받습니다. 먼저 PDF의 각 페이지를 PNG 또는 JPEG로 변환(pdf2image 또는 pypdfium2 사용)하고, 각 페이지를 별도의 이미지 요청으로 보낸 뒤 결과를 합치십시오.' },
           { q: 'Ollama로 이미지를 어떻게 보냅니까?', a: '두 가지 방법이 있습니다. 대화형 모드(`ollama run qwen3-vl:8b`)에서는 프롬프트 안에 이미지 파일 경로를 입력하면 Ollama가 이를 감지해 이미지를 불러옵니다. API에서는 base64로 인코딩한 `images` 배열과 함께 /api/generate에 POST하십시오. base64 문자열에는 `data:` 접두사가 포함되면 안 됩니다.' },
-          { q: '모델이 완전히 오프라인으로 실행됩니까?', a: '모델을 한 번 다운로드한 뒤에는 클라우드 계정 없이 추론이 사용자의 장비에서 실행되므로 Ollama가 전송한 이미지를 클라우드 API로 업로드하지 않습니다. 다만 장비의 다른 소프트웨어가 데이터를 외부로 보낼 수 있고, 워크플로에 대한 개인정보 보호 의무도 계속 적용됩니다(법률 자문이 아닙니다). 자세한 내용은 [Qwen 로컬 GDPR 설정 가이드](/ko/local-llms/qwen-local-gdpr-setup-guide-2026)를 참조하십시오.' },
+          { q: '모델이 완전히 오프라인으로 실행됩니까?', a: '모델을 한 번 다운로드한 뒤에는 클라우드 계정 없이 추론이 사용자의 장비에서 실행되므로 Ollama가 전송한 이미지를 클라우드 API로 업로드하지 않습니다. 다만 장비의 다른 소프트웨어가 데이터를 외부로 보낼 수 있고, 워크플로에 대한 개인정보 보호 의무도 계속 적용됩니다(법률 자문이 아닙니다). 자세한 내용은 [Qwen 로컬 GDPR 설정 가이드](/ko/local-llms/qwen-local-gdpr-setup-guide)를 참조하십시오.' },
           { q: '상업적으로 사용할 수 있습니까?', a: '크기와 모델 카드의 라이선스에 따라 다릅니다. Hugging Face 카드에는 Qwen3-VL과 Qwen2.5-VL 7B·32B가 Apache 2.0, Qwen2.5-VL 3B·72B가 Qwen 라이선스로 표시되어 있습니다. 상업적으로 사용하기 전에 현재 라이선스 전문을 읽으십시오.' },
           { q: 'OCR 결과에서 문자가 깨지는 이유는 무엇입니까?', a: '대부분 스캔이 흐릿하거나 해상도가 낮기 때문입니다. 문서를 150–300 DPI로 다시 스캔해 비교하십시오. 저품질 입력은 로컬 비전 모델에서 OCR 오류의 흔한 원인입니다.' },
           { q: '여기서 비교한 모델보다 더 새로운 비전 모델이 있나요?', a: '네. Qwen3.5, Qwen3.6, Qwen4-35B-A3B도 이미지를 받으며 Ollama 라이브러리에 있습니다. 공식 [Qwen4](https://github.com/QwenLM/Qwen4) 저장소는 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트 공개와 llama.cpp의 텍스트·비전 지원을 알리고 있습니다. PromptQuorum은 이 최신 모델들을 테스트하지 않았습니다.' },

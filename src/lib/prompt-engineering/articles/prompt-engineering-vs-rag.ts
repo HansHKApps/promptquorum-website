@@ -233,7 +233,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Related Reading',
         items: [
           '[What is Prompt Engineering? A Beginner\'s Guide](/prompt-engineering/what-is-prompt-engineering)',
-          '[Best Prompt Engineering Tools 2026: Ranked by Use Case](/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Best Prompt Engineering Tools 2026: Ranked by Use Case](/prompt-engineering/best-prompt-engineering-tools)',
           '[RAG Architecture: Building Retrieval-Augmented Generation Systems](/prompt-engineering/rag-explained)',
           '[Fine-Tuning vs Prompt Engineering: When to Use Each](/prompt-engineering/prompt-engineering-vs-fine-tuning)',
           '[How to Build a Prompt Library for Teams](/prompt-engineering/build-a-prompt-library)',
@@ -537,7 +537,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Weiterführende Ressourcen',
         items: [
           '[Was ist Prompt Engineering? Ein Anfängerleitfaden](/de/prompt-engineering/what-is-prompt-engineering)',
-          '[Die besten Prompt Engineering Tools 2026: Nach Use Case bewertet](/de/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Die besten Prompt Engineering Tools 2026: Nach Use Case bewertet](/de/prompt-engineering/best-prompt-engineering-tools)',
           '[RAG-Architektur: Aufbau von Retrieval-Augmented Generation Systemen](/de/prompt-engineering/rag-explained)',
           '[Fine-Tuning vs Prompt Engineering: Wann welches nutzen](/de/prompt-engineering/prompt-engineering-vs-fine-tuning)',
           '[Wie man eine Prompt-Bibliothek für Teams aufbaut](/de/prompt-engineering/build-a-prompt-library)',
@@ -843,7 +843,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[¿Qué es Prompt Engineering? Una guía para principiantes](/es/prompt-engineering/what-is-prompt-engineering)',
-          '[Las mejores herramientas de Prompt Engineering 2026: clasificadas por caso de uso](/es/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Las mejores herramientas de Prompt Engineering 2026: clasificadas por caso de uso](/es/prompt-engineering/best-prompt-engineering-tools)',
           '[Arquitectura RAG: Construyendo sistemas de Retrieval-Augmented Generation](/es/prompt-engineering/rag-explained)',
           '[Fine-Tuning vs Prompt Engineering: Cuándo usar cada uno](/es/prompt-engineering/prompt-engineering-vs-fine-tuning)',
           '[Cómo construir una biblioteca de prompts para equipos](/es/prompt-engineering/build-a-prompt-library)',
@@ -1149,7 +1149,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[ما هي هندسة البرومبت؟ دليل للمبتدئين](/ar/prompt-engineering/what-is-prompt-engineering)',
-          '[أفضل أدوات هندسة البرومبت 2026: مصنّفة حسب حالة الاستخدام](/ar/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[أفضل أدوات هندسة البرومبت 2026: مصنّفة حسب حالة الاستخدام](/ar/prompt-engineering/best-prompt-engineering-tools)',
           '[بنية RAG: بناء أنظمة التوليد المعزَّز بالاسترداد](/ar/prompt-engineering/rag-explained)',
           '[الضبط الدقيق مقابل هندسة البرومبت: متى تستخدم كلًا منهما](/ar/prompt-engineering/prompt-engineering-vs-fine-tuning)',
           '[كيفية بناء مكتبة برومبتات للفرق](/ar/prompt-engineering/build-a-prompt-library)',
@@ -1455,7 +1455,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[O que é Prompt Engineering? Um guia para iniciantes](/pt/prompt-engineering/what-is-prompt-engineering)',
-          '[As melhores ferramentas de Prompt Engineering 2026: classificadas por caso de uso](/pt/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[As melhores ferramentas de Prompt Engineering 2026: classificadas por caso de uso](/pt/prompt-engineering/best-prompt-engineering-tools)',
           '[Arquitetura RAG: Construindo sistemas de Retrieval-Augmented Generation](/pt/prompt-engineering/rag-explained)',
           '[Fine-Tuning vs Prompt Engineering: Quando usar cada um](/pt/prompt-engineering/prompt-engineering-vs-fine-tuning)',
           '[Como construir uma biblioteca de prompts para equipes](/pt/prompt-engineering/build-a-prompt-library)',
@@ -1749,7 +1749,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Lectures connexes',
         items: [
           '[Qu\'est-ce que l\'ingénierie des prompts? Guide pour débutants](/fr/prompt-engineering/what-is-prompt-engineering)',
-          '[Meilleurs outils d\'ingénierie des prompts 2026: Classés par cas d\'usage](/fr/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Meilleurs outils d\'ingénierie des prompts 2026: Classés par cas d\'usage](/fr/prompt-engineering/best-prompt-engineering-tools)',
           '[Architecture RAG: Construire des systèmes Retrieval-Augmented Generation](/fr/prompt-engineering/rag-explained)',
           '[Fine-Tuning vs Ingénierie des prompts: Quand utiliser chacun](/fr/prompt-engineering/prompt-engineering-vs-fine-tuning)',
           '[Comment construire une bibliothèque de prompts pour les équipes](/fr/prompt-engineering/build-a-prompt-library)',
@@ -2053,7 +2053,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '関連記事',
         items: [
           '[プロンプトエンジニアリングとは? 初心者ガイド](/ja/prompt-engineering/what-is-prompt-engineering)',
-          '[最高のプロンプトエンジニアリングツール 2026: ユースケース別ランク](/ja/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[最高のプロンプトエンジニアリングツール 2026: ユースケース別ランク](/ja/prompt-engineering/best-prompt-engineering-tools)',
           '[RAGアーキテクチャ: Retrieval-Augmented Generation システム構築](/ja/prompt-engineering/rag-explained)',
           '[ファインチューニング vs プロンプトエンジニアリング: いつどちら使う](/ja/prompt-engineering/prompt-engineering-vs-fine-tuning)',
           '[チーム向けプロンプトライブラリ構築方法](/ja/prompt-engineering/build-a-prompt-library)',
@@ -2358,7 +2358,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '相关阅读',
         items: [
           '[什么是提示词工程? 初学者指南](/zh/prompt-engineering/what-is-prompt-engineering)',
-          '[最佳提示词工程工具2026: 按用例排名](/zh/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[最佳提示词工程工具2026: 按用例排名](/zh/prompt-engineering/best-prompt-engineering-tools)',
           '[RAG架构: 构建Retrieval-Augmented Generation系统](/zh/prompt-engineering/rag-explained)',
           '[微调vs提示词工程: 何时各使用](/zh/prompt-engineering/prompt-engineering-vs-fine-tuning)',
           '[如何为团队构建提示词库](/zh/prompt-engineering/build-a-prompt-library)',
@@ -2644,7 +2644,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '관련 읽기',
         items: [
           '[프롬프트 엔지니어링이란? 초보자 가이드](/ko/prompt-engineering/what-is-prompt-engineering)',
-          '[2026년 최고의 프롬프트 엔지니어링 도구: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[2026년 최고의 프롬프트 엔지니어링 도구: 사용 사례별 순위](/ko/prompt-engineering/best-prompt-engineering-tools)',
           '[RAG 아키텍처: 검색 증강 생성 시스템 구축](/ko/prompt-engineering/rag-explained)',
           '[파인튜닝 vs 프롬프트 엔지니어링: 각각의 사용 시점](/ko/prompt-engineering/prompt-engineering-vs-fine-tuning)',
           '[팀을 위한 프롬프트 라이브러리 구축 방법](/ko/prompt-engineering/build-a-prompt-library)',

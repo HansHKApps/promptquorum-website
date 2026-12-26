@@ -31,7 +31,7 @@
    "tier": "low",
    "arm": "S2"
   },
-  "/balcony-solar/best-balcony-solar-home-battery-us-2026": {
+  "/balcony-solar/best-balcony-solar-home-battery-us": {
    "group": "P0",
    "cluster": "balcony-solar",
    "tier": "low",
@@ -43,7 +43,7 @@
    "tier": "low",
    "arm": "T0"
   },
-  "/balcony-solar/best-balcony-solar-batteries-2026": {
+  "/balcony-solar/best-balcony-solar-batteries": {
    "group": "W",
    "cluster": "balcony-solar",
    "tier": "low",
@@ -91,7 +91,7 @@
    "tier": "high",
    "arm": "T0"
   },
-  "/local-llms/best-amd-mini-pc-local-llm-2026": {
+  "/local-llms/best-amd-mini-pc-local-llm": {
    "group": "W",
    "cluster": "local-llms",
    "tier": "high",
@@ -103,7 +103,7 @@
    "tier": "high",
    "arm": "S3"
   },
-  "/local-llms/qwen-local-deployment-guide-2026": {
+  "/local-llms/qwen-local-deployment-guide": {
    "group": "P0",
    "cluster": "local-llms",
    "tier": "high",
@@ -145,7 +145,7 @@
    "tier": "low",
    "arm": "W3"
   },
-  "/local-llms/best-gpu-for-llm-inference-under-500-2026": {
+  "/local-llms/best-gpu-for-llm-inference-under-500": {
    "group": "S",
    "cluster": "local-llms",
    "tier": "low",
@@ -157,7 +157,7 @@
    "tier": "low",
    "arm": "P0"
   },
-  "/local-llms/eu-cloud-gpu-gdpr-2026": {
+  "/local-llms/eu-cloud-gpu-gdpr": {
    "group": "T0",
    "cluster": "local-llms",
    "tier": "low",
@@ -175,7 +175,7 @@
    "tier": "low",
    "arm": "S2"
   },
-  "/local-llms/local-llm-cost-calculator-build-vs-rent-2026": {
+  "/local-llms/local-llm-cost-calculator-build-vs-rent": {
    "group": "P0",
    "cluster": "local-llms",
    "tier": "low",
@@ -211,7 +211,7 @@
    "tier": "high",
    "arm": "T0"
   },
-  "/power-local-llm/best-gpu-buying-guide-local-llm-2026": {
+  "/power-local-llm/best-gpu-buying-guide-local-llm": {
    "group": "W",
    "cluster": "power-local-llm",
    "tier": "high",
@@ -229,7 +229,7 @@
    "tier": "high",
    "arm": "P0"
   },
-  "/power-local-llm/best-workstation-build-local-ai-2026": {
+  "/power-local-llm/best-workstation-build-local-ai": {
    "group": "T0",
    "cluster": "power-local-llm",
    "tier": "high",
@@ -247,13 +247,13 @@
    "tier": "high",
    "arm": "S1"
   },
-  "/power-local-llm/qwen-local-deployment-complete-guide-2026": {
+  "/power-local-llm/qwen-local-deployment-complete-guide": {
    "group": "P0",
    "cluster": "power-local-llm",
    "tier": "high",
    "arm": "P0"
   },
-  "/power-local-llm/best-ai-coding-tools-comparison-2026": {
+  "/power-local-llm/best-ai-coding-tools-comparison": {
    "group": "T0",
    "cluster": "power-local-llm",
    "tier": "high",
@@ -283,7 +283,7 @@
    "tier": "high",
    "arm": "T0"
   },
-  "/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026": {
+  "/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm": {
    "group": "W",
    "cluster": "power-local-llm",
    "tier": "high",
@@ -331,7 +331,7 @@
    "tier": "low",
    "arm": "T0"
   },
-  "/power-local-llm/best-ai-courses-certifications-2026": {
+  "/power-local-llm/best-ai-courses-certifications": {
    "group": "W",
    "cluster": "power-local-llm",
    "tier": "low",
@@ -361,7 +361,7 @@
    "tier": "low",
    "arm": "W1"
   },
-  "/power-local-llm/best-vpn-ai-privacy-local-llm-2026": {
+  "/power-local-llm/best-vpn-ai-privacy-local-llm": {
    "group": "S",
    "cluster": "power-local-llm",
    "tier": "low",
@@ -379,13 +379,13 @@
    "tier": "low",
    "arm": "T0"
   },
-  "/power-local-llm/wechat-bot-local-llm-personal-assistant-2026": {
+  "/power-local-llm/wechat-bot-local-llm-personal-assistant": {
    "group": "W",
    "cluster": "power-local-llm",
    "tier": "low",
    "arm": "W3"
   },
-  "/power-local-llm/best-affiliate-tools-ai-developers-2026": {
+  "/power-local-llm/best-affiliate-tools-ai-developers": {
    "group": "S",
    "cluster": "power-local-llm",
    "tier": "low",
@@ -733,13 +733,13 @@
    "tier": "low",
    "arm": "P0"
   },
-  "/smart-home/best-smart-locks-local-control-2027": {
+  "/smart-home/best-smart-locks-local-control": {
    "group": "T0",
    "cluster": "smart-home",
    "tier": "low",
    "arm": "T0"
   },
-  "/smart-home/best-smart-home-devices-2026": {
+  "/smart-home/best-smart-home-devices": {
    "group": "W",
    "cluster": "smart-home",
    "tier": "low",
@@ -751,13 +751,13 @@
    "tier": "low",
    "arm": "S3"
   },
-  "/smart-home/best-smart-thermostats-local-ai-2027": {
+  "/smart-home/best-smart-thermostats-local-ai": {
    "group": "P0",
    "cluster": "smart-home",
    "tier": "low",
    "arm": "P0"
   },
-  "/smart-home/best-energy-monitoring-smart-plugs-2027": {
+  "/smart-home/best-energy-monitoring-smart-plugs": {
    "group": "T0",
    "cluster": "smart-home",
    "tier": "low",

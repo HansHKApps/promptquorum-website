@@ -223,14 +223,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
 { type: 'note', text: 'This is general information, not legal advice. Ask your data protection officer or a lawyer about your own situation.' },
-{ type: 'tip', text: 'For EU-based providers, see the [EU GDPR cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr-2026).' }],
+{ type: 'tip', text: 'For EU-based providers, see the [EU GDPR cloud GPU comparison](/local-llms/eu-cloud-gpu-gdpr).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
         "title": "When Cloud GPU Rental Is Not the Right Choice",
         "content": "Renting costs more than owning once usage is steady and long. Check these cases first:",
         "items": [
-          "Daily use for years: for the example inputs in the [cost guide](/local-llms/local-llm-vs-cloud-gpu-cost), a bought RTX 4090 breaks even after about 2,400 to 5,200 rental hours; use the [calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) with your own numbers",
+          "Daily use for years: for the example inputs in the [cost guide](/local-llms/local-llm-vs-cloud-gpu-cost), a bought RTX 4090 breaks even after about 2,400 to 5,200 rental hours; use the [calculator](/local-llms/local-llm-cost-calculator-build-vs-rent) with your own numbers",
           "Latency-critical interactive apps: a network round trip adds delay that a local GPU does not have",
           "Data that may not leave your premises: confidential or regulated data can rule out any rental",
           "No recurring bill: owning leaves electricity as the only running cost",
@@ -259,10 +259,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "More guides on cloud GPU prices, buying versus renting and EU hosting.",
         "items": [
           "[Local LLM vs Cloud GPU: What Is Cheaper?](/local-llms/local-llm-vs-cloud-gpu-cost) -- break-even hours and cost per token",
-          "[Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- plug in your own hours, electricity and hardware price",
+          "[Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026](/local-llms/local-llm-cost-calculator-build-vs-rent) -- plug in your own hours, electricity and hardware price",
           "[How Much Does a Cloud GPU Cost Per Hour in 2026?](/prompt-bites/cloud-gpu-cost-per-hour) -- hourly rates by GPU card",
           "[Best Cloud GPU for LLM Fine-Tuning Under $1/Hour (2026)](/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- Runpod, Vast.ai and Lambda options for LoRA fine-tuning",
-          "[EU GDPR Cloud GPU 2026: Hetzner vs Scaleway vs OVHcloud](/local-llms/eu-cloud-gpu-gdpr-2026) -- EU-based GPU cloud providers",
+          "[EU GDPR Cloud GPU 2026: Hetzner vs Scaleway vs OVHcloud](/local-llms/eu-cloud-gpu-gdpr) -- EU-based GPU cloud providers",
           "[GPU vs ChatGPT Plus 2026: When Buying a GPU Pays Back the Subscription](/local-llms/gpu-vs-ai-subscription-roi) -- when buying a GPU pays back a subscription",
           "Provider hub: [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), [Runpod review](/power-local-llm/runpod-review) and [Vast.ai review](/power-local-llm/vast-ai-review)"
         ]
@@ -535,14 +535,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
 { type: 'note', text: 'Dies sind allgemeine Informationen und keine Rechtsberatung. Wenden Sie sich für Ihren eigenen Fall an Ihren Datenschutzbeauftragten oder einen Rechtsanwalt.' },
-{ type: 'tip', text: 'EU-basierte Anbieter finden Sie im [Vergleich zu EU-Cloud-GPU und DSGVO](/de/local-llms/eu-cloud-gpu-gdpr-2026).' }],
+{ type: 'tip', text: 'EU-basierte Anbieter finden Sie im [Vergleich zu EU-Cloud-GPU und DSGVO](/de/local-llms/eu-cloud-gpu-gdpr).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
         "title": "Wann Cloud-GPU-Miete nicht die richtige Wahl ist",
         "content": "Mieten kostet mehr als Besitzen, sobald die Nutzung gleichmäßig und lang ist. Prüfen Sie zuerst diese Fälle:",
         "items": [
-          "Tägliche Nutzung über Jahre: Bei den Beispielwerten im [Kostenleitfaden](/de/local-llms/local-llm-vs-cloud-gpu-cost) amortisiert sich eine gekaufte RTX 4090 nach etwa 2.400 bis 5.200 Mietstunden; nutzen Sie den [Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) mit Ihren eigenen Zahlen",
+          "Tägliche Nutzung über Jahre: Bei den Beispielwerten im [Kostenleitfaden](/de/local-llms/local-llm-vs-cloud-gpu-cost) amortisiert sich eine gekaufte RTX 4090 nach etwa 2.400 bis 5.200 Mietstunden; nutzen Sie den [Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent) mit Ihren eigenen Zahlen",
           "Latenzkritische interaktive Anwendungen: Ein Netzwerk-Roundtrip erzeugt Verzögerung, die eine lokale GPU nicht hat",
           "Daten, die Ihre Räumlichkeiten nicht verlassen dürfen: vertrauliche oder regulierte Daten können jede Miete ausschließen",
           "Keine laufende Rechnung: Beim Besitz bleibt Strom der einzige laufende Kostenpunkt",
@@ -571,10 +571,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Weitere Leitfäden zu Cloud-GPU-Preisen, Kaufen oder Mieten und EU-Hosting.",
         "items": [
           "[Lokale LLMs vs. Cloud-GPU: Was ist günstiger?](/de/local-llms/local-llm-vs-cloud-gpu-cost) -- Break-even-Stunden und Kosten pro Token",
-          "[Lokale KI vs. Cloud-KI: Kostenrechner (Kaufen vs. Mieten) 2026](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- setzen Sie Ihre eigenen Stunden, Stromkosten und Hardwarepreise ein",
+          "[Lokale KI vs. Cloud-KI: Kostenrechner (Kaufen vs. Mieten) 2026](/de/local-llms/local-llm-cost-calculator-build-vs-rent) -- setzen Sie Ihre eigenen Stunden, Stromkosten und Hardwarepreise ein",
           "[Wie viel kostet eine Cloud-GPU pro Stunde 2026?](/de/prompt-bites/cloud-gpu-cost-per-hour) -- Stundenpreise je GPU-Karte",
           "[Günstigste Cloud-GPU für LLM-Fine-Tuning unter 1 $/Stunde (2026)](/de/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- Optionen bei Runpod, Vast.ai und Lambda für LoRA-Fine-Tuning",
-          "[EU-Cloud-GPU mit DSGVO 2026: Hetzner vs Scaleway vs OVHcloud](/de/local-llms/eu-cloud-gpu-gdpr-2026) -- GPU-Cloud-Anbieter mit Sitz in der EU",
+          "[EU-Cloud-GPU mit DSGVO 2026: Hetzner vs Scaleway vs OVHcloud](/de/local-llms/eu-cloud-gpu-gdpr) -- GPU-Cloud-Anbieter mit Sitz in der EU",
           "[GPU vs. ChatGPT Plus 2026: Wann sich der GPU-Kauf gegenüber dem Abo lohnt](/de/local-llms/gpu-vs-ai-subscription-roi) -- wann sich der GPU-Kauf gegenüber einem Abo lohnt",
           "Anbieter-Überblick: [beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers), [Runpod-Bewertung](/de/power-local-llm/runpod-review) und [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review)"
         ]
@@ -847,14 +847,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
 { type: 'note', text: 'Ces informations sont générales et ne constituent pas un conseil juridique. Pour votre cas, adressez-vous à votre délégué à la protection des données ou à un avocat.' },
-{ type: 'tip', text: 'Pour les fournisseurs établis dans l\'UE, consultez le [comparatif GPU cloud UE et RGPD](/fr/local-llms/eu-cloud-gpu-gdpr-2026).' }],
+{ type: 'tip', text: 'Pour les fournisseurs établis dans l\'UE, consultez le [comparatif GPU cloud UE et RGPD](/fr/local-llms/eu-cloud-gpu-gdpr).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
         "title": "Quand la location de GPU cloud n'est pas le bon choix",
         "content": "La location coûte plus cher que l'achat dès que l'usage est régulier et long. Vérifiez d'abord ces cas :",
         "items": [
-          "Usage quotidien pendant des années : avec les valeurs d'exemple du [guide des coûts](/fr/local-llms/local-llm-vs-cloud-gpu-cost), une RTX 4090 achetée est rentabilisée après environ 2 400 à 5 200 heures de location ; utilisez le [calculateur](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) avec vos propres chiffres",
+          "Usage quotidien pendant des années : avec les valeurs d'exemple du [guide des coûts](/fr/local-llms/local-llm-vs-cloud-gpu-cost), une RTX 4090 achetée est rentabilisée après environ 2 400 à 5 200 heures de location ; utilisez le [calculateur](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) avec vos propres chiffres",
           "Applications interactives sensibles à la latence : un aller-retour réseau ajoute un délai que n'a pas un GPU local",
           "Données qui ne doivent pas quitter vos locaux : des données confidentielles ou réglementées peuvent exclure toute location",
           "Aucune facture récurrente : avec l'achat, l'électricité reste le seul coût d'exploitation",
@@ -883,10 +883,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "D'autres guides sur les prix des GPU cloud, l'achat ou la location et l'hébergement dans l'UE.",
         "items": [
           "[LLM local vs GPU cloud : qu'est-ce qui coûte le moins ?](/fr/local-llms/local-llm-vs-cloud-gpu-cost) -- heures de rentabilité et coût par token",
-          "[IA locale vs IA cloud : calculateur de coût (construire vs louer) 2026](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- renseignez vos propres heures, votre tarif d'électricité et le prix du matériel",
+          "[IA locale vs IA cloud : calculateur de coût (construire vs louer) 2026](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) -- renseignez vos propres heures, votre tarif d'électricité et le prix du matériel",
           "[Combien coûte un GPU cloud par heure en 2026 ?](/fr/prompt-bites/cloud-gpu-cost-per-hour) -- tarifs horaires par carte GPU",
           "[Meilleur GPU cloud pour fine-tuner un LLM à moins de 1 $/heure (2026)](/fr/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- options Runpod, Vast.ai et Lambda pour le fine-tuning LoRA",
-          "[GPU Cloud RGPD UE 2026 : Hetzner vs Scaleway vs OVHcloud](/fr/local-llms/eu-cloud-gpu-gdpr-2026) -- fournisseurs de GPU cloud établis dans l'UE",
+          "[GPU Cloud RGPD UE 2026 : Hetzner vs Scaleway vs OVHcloud](/fr/local-llms/eu-cloud-gpu-gdpr) -- fournisseurs de GPU cloud établis dans l'UE",
           "[GPU vs ChatGPT Plus 2026 : quand l'achat d'un GPU rentabilise l'abonnement](/fr/local-llms/gpu-vs-ai-subscription-roi) -- quand l'achat d'un GPU rentabilise un abonnement",
           "Panorama des fournisseurs : [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), [avis sur Runpod](/fr/power-local-llm/runpod-review) et [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review)"
         ]
@@ -1159,14 +1159,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
 { type: 'note', text: 'Esta es información general y no constituye asesoramiento legal. Consulta con tu delegado de protección de datos o con un abogado sobre tu propio caso.' },
-{ type: 'tip', text: 'Para proveedores con sede en la UE, consulta la [comparativa de GPU cloud en la UE y RGPD](/es/local-llms/eu-cloud-gpu-gdpr-2026).' }],
+{ type: 'tip', text: 'Para proveedores con sede en la UE, consulta la [comparativa de GPU cloud en la UE y RGPD](/es/local-llms/eu-cloud-gpu-gdpr).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
         "title": "Cuándo alquilar una GPU en la nube no es la mejor opción",
         "content": "Alquilar cuesta más que poseer cuando el uso es constante y largo. Revisa primero estos casos:",
         "items": [
-          "Uso diario durante años: con los valores de ejemplo de la [guía de costos](/es/local-llms/local-llm-vs-cloud-gpu-cost), una RTX 4090 comprada se amortiza tras unas 2.400 a 5.200 horas de alquiler; usa la [calculadora](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) con tus propias cifras",
+          "Uso diario durante años: con los valores de ejemplo de la [guía de costos](/es/local-llms/local-llm-vs-cloud-gpu-cost), una RTX 4090 comprada se amortiza tras unas 2.400 a 5.200 horas de alquiler; usa la [calculadora](/es/local-llms/local-llm-cost-calculator-build-vs-rent) con tus propias cifras",
           "Aplicaciones interactivas sensibles a la latencia: un viaje de ida y vuelta por la red añade un retraso que una GPU local no tiene",
           "Datos que no pueden salir de tus instalaciones: los datos confidenciales o regulados pueden descartar cualquier alquiler",
           "Sin factura recurrente: al poseerla, la electricidad es el único costo corriente",
@@ -1195,10 +1195,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Más guías sobre precios de GPU en la nube, comprar o alquilar y alojamiento en la UE.",
         "items": [
           "[LLM local vs GPU en la nube: ¿qué sale más barato?](/es/local-llms/local-llm-vs-cloud-gpu-cost) -- horas de equilibrio y costo por token",
-          "[IA Local vs IA en la Nube: Calculadora de Costos (Comprar vs Rentar) 2026](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- introduce tus propias horas, tu tarifa eléctrica y el precio del hardware",
+          "[IA Local vs IA en la Nube: Calculadora de Costos (Comprar vs Rentar) 2026](/es/local-llms/local-llm-cost-calculator-build-vs-rent) -- introduce tus propias horas, tu tarifa eléctrica y el precio del hardware",
           "[¿Cuánto cuesta un GPU en la nube por hora en 2026?](/es/prompt-bites/cloud-gpu-cost-per-hour) -- tarifas por hora según la tarjeta",
           "[Mejor GPU cloud para fine-tuning de LLMs por menos de $1/hora (2026)](/es/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- opciones de Runpod, Vast.ai y Lambda para fine-tuning con LoRA",
-          "[GPU Cloud RGPD UE 2026: Hetzner vs Scaleway vs OVHcloud](/es/local-llms/eu-cloud-gpu-gdpr-2026) -- proveedores de GPU cloud con sede en la UE",
+          "[GPU Cloud RGPD UE 2026: Hetzner vs Scaleway vs OVHcloud](/es/local-llms/eu-cloud-gpu-gdpr) -- proveedores de GPU cloud con sede en la UE",
           "[GPU vs ChatGPT Plus 2026: cuándo comprar una GPU compensa la suscripción](/es/local-llms/gpu-vs-ai-subscription-roi) -- cuándo comprar una GPU compensa una suscripción",
           "Centro de proveedores: [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), [reseña de Runpod](/es/power-local-llm/runpod-review) y [reseña de Vast.ai](/es/power-local-llm/vast-ai-review)"
         ]
@@ -1471,14 +1471,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
 { type: 'note', text: 'Estas são informações gerais e não constituem aconselhamento jurídico. Consulte seu encarregado de proteção de dados ou um advogado sobre o seu caso.' },
-{ type: 'tip', text: 'Para provedores com sede na UE, veja o [comparativo de GPU cloud na UE e GDPR](/pt/local-llms/eu-cloud-gpu-gdpr-2026).' }],
+{ type: 'tip', text: 'Para provedores com sede na UE, veja o [comparativo de GPU cloud na UE e GDPR](/pt/local-llms/eu-cloud-gpu-gdpr).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
         "title": "Quando alugar GPU na nuvem não é a melhor escolha",
         "content": "Alugar custa mais que ter a placa quando o uso é constante e longo. Verifique primeiro estes casos:",
         "items": [
-          "Uso diário por anos: com os valores de exemplo do [guia de custos](/pt/local-llms/local-llm-vs-cloud-gpu-cost), uma RTX 4090 comprada se paga após cerca de 2.400 a 5.200 horas de aluguel; use a [calculadora](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) com seus próprios números",
+          "Uso diário por anos: com os valores de exemplo do [guia de custos](/pt/local-llms/local-llm-vs-cloud-gpu-cost), uma RTX 4090 comprada se paga após cerca de 2.400 a 5.200 horas de aluguel; use a [calculadora](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) com seus próprios números",
           "Aplicações interativas sensíveis à latência: o trajeto de ida e volta pela rede adiciona um atraso que uma GPU local não tem",
           "Dados que não podem sair das suas instalações: dados confidenciais ou regulados podem excluir qualquer aluguel",
           "Sem fatura recorrente: com a placa própria, a energia elétrica é o único custo corrente",
@@ -1507,10 +1507,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "Mais guias sobre preços de GPU na nuvem, comprar ou alugar e hospedagem na UE.",
         "items": [
           "[LLM local vs GPU na nuvem: o que sai mais barato?](/pt/local-llms/local-llm-vs-cloud-gpu-cost) -- horas de equilíbrio e custo por token",
-          "[IA Local vs IA na Nuvem: Calculadora de Custo (Montar vs Alugar) 2026](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- informe suas próprias horas, tarifa de energia e preço do hardware",
+          "[IA Local vs IA na Nuvem: Calculadora de Custo (Montar vs Alugar) 2026](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) -- informe suas próprias horas, tarifa de energia e preço do hardware",
           "[Quanto custa uma GPU na nuvem por hora em 2026?](/pt/prompt-bites/cloud-gpu-cost-per-hour) -- preços por hora por placa",
           "[Melhor GPU cloud para fine-tuning de LLMs por menos de $1/hora (2026)](/pt/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- opções de Runpod, Vast.ai e Lambda para fine-tuning com LoRA",
-          "[GPU Cloud com Conformidade 2026: Hetzner vs Scaleway vs OVHcloud](/pt/local-llms/eu-cloud-gpu-gdpr-2026) -- provedores de GPU na nuvem com sede na UE",
+          "[GPU Cloud com Conformidade 2026: Hetzner vs Scaleway vs OVHcloud](/pt/local-llms/eu-cloud-gpu-gdpr) -- provedores de GPU na nuvem com sede na UE",
           "[GPU vs ChatGPT Plus 2026: quando comprar uma GPU compensa a assinatura](/pt/local-llms/gpu-vs-ai-subscription-roi) -- quando comprar uma GPU compensa uma assinatura",
           "Hub de provedores: [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), [análise do Runpod](/pt/power-local-llm/runpod-review) e [análise do Vast.ai](/pt/power-local-llm/vast-ai-review)"
         ]
@@ -1783,14 +1783,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
 { type: 'note', text: 'これは一般的な情報であり、法的助言ではありません。ご自身のケースについては、データ保護責任者または弁護士にご相談ください。' },
-{ type: 'tip', text: 'EUに拠点を置くプロバイダーについては、[EUのクラウドGPUとGDPRの比較](/ja/local-llms/eu-cloud-gpu-gdpr-2026)をご覧ください。' }],
+{ type: 'tip', text: 'EUに拠点を置くプロバイダーについては、[EUのクラウドGPUとGDPRの比較](/ja/local-llms/eu-cloud-gpu-gdpr)をご覧ください。' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
         "title": "クラウドGPUのレンタルが向かない場合",
         "content": "利用が安定して長く続く場合、レンタルは所有より高くつきます。まず次のケースを確認してください。",
         "items": [
-          "何年も毎日使う：[コストガイド](/ja/local-llms/local-llm-vs-cloud-gpu-cost)の例の前提では、購入したRTX 4090は約2,400〜5,200時間のレンタルで元が取れます。[計算機](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)に自分の数値を入れて確認してください",
+          "何年も毎日使う：[コストガイド](/ja/local-llms/local-llm-vs-cloud-gpu-cost)の例の前提では、購入したRTX 4090は約2,400〜5,200時間のレンタルで元が取れます。[計算機](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)に自分の数値を入れて確認してください",
           "遅延に敏感な対話型アプリ：ネットワークの往復分の遅延が生じ、ローカルGPUにはありません",
           "施設外に出せないデータ：機密データや規制対象データでは、レンタル自体が選べない場合があります",
           "継続的な請求がない：所有すれば、継続的な費用は電気代だけです",
@@ -1819,10 +1819,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "クラウドGPUの料金、購入とレンタルの比較、EUでのホスティングに関するガイドです。",
         "items": [
           "[ローカルLLMとクラウドGPU：どちらが安いか](/ja/local-llms/local-llm-vs-cloud-gpu-cost) -- 損益分岐の時間と1トークンあたりの費用",
-          "[ローカルAI vs クラウドAI：コスト計算機（購入 vs レンタル）2026年版](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- 自分の利用時間・電気料金・ハードウェア価格を入力して計算できます",
+          "[ローカルAI vs クラウドAI：コスト計算機（購入 vs レンタル）2026年版](/ja/local-llms/local-llm-cost-calculator-build-vs-rent) -- 自分の利用時間・電気料金・ハードウェア価格を入力して計算できます",
           "[2026年、クラウドGPUの時間料金はいくら？](/ja/prompt-bites/cloud-gpu-cost-per-hour) -- カード別の時間単価",
           "[LLMファインチューニングに最安クラウドGPU（時間1ドル以下、2026年）](/ja/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- LoRAファインチューニング向けのRunpod・Vast.ai・Lambdaの選択肢",
-          "[EU GDPR準拠クラウドGPU 2026：Hetzner・Scaleway・OVHcloud比較](/ja/local-llms/eu-cloud-gpu-gdpr-2026) -- EUに拠点を置くGPUクラウドプロバイダー",
+          "[EU GDPR準拠クラウドGPU 2026：Hetzner・Scaleway・OVHcloud比較](/ja/local-llms/eu-cloud-gpu-gdpr) -- EUに拠点を置くGPUクラウドプロバイダー",
           "[GPU vs ChatGPT Plus 2026: GPU購入でサブスク代は回収できるか](/ja/local-llms/gpu-vs-ai-subscription-roi) -- GPU購入でサブスク代を回収できる時期",
           "プロバイダー総合ガイド：[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)、[Runpodレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)"
         ]
@@ -2095,14 +2095,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
 { type: 'note', text: '以上为一般性信息，不构成法律建议。就你自己的情况，请咨询数据保护负责人或律师。' },
-{ type: 'tip', text: '关于欧盟本地服务商，请参阅[欧盟云GPU与GDPR对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026)。' }],
+{ type: 'tip', text: '关于欧盟本地服务商，请参阅[欧盟云GPU与GDPR对比](/zh/local-llms/eu-cloud-gpu-gdpr)。' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
         "title": "什么情况下不适合租用云GPU",
         "content": "当使用稳定且持续很久时，租用比拥有更贵。请先核对这些情况：",
         "items": [
-          "多年每天使用：按[成本指南](/zh/local-llms/local-llm-vs-cloud-gpu-cost)中的示例输入，购买的RTX 4090在约2,400至5,200小时的租用时长后回本；请在[计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)中代入你自己的数字",
+          "多年每天使用：按[成本指南](/zh/local-llms/local-llm-vs-cloud-gpu-cost)中的示例输入，购买的RTX 4090在约2,400至5,200小时的租用时长后回本；请在[计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)中代入你自己的数字",
           "对延迟敏感的交互应用：网络往返会带来本地GPU没有的延迟",
           "不得离开你场所的数据：机密或受监管的数据可能使任何租用都不可行",
           "没有持续账单：自有设备之后，电费是唯一的持续成本",
@@ -2131,10 +2131,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "更多关于云GPU价格、购买与租用以及欧盟托管的指南。",
         "items": [
           "[本地LLM与云GPU：哪个更便宜？](/zh/local-llms/local-llm-vs-cloud-gpu-cost) -- 盈亏平衡小时数与每token成本",
-          "[本地AI vs 云端AI：成本计算器（自建 vs 租用）2026](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- 代入你自己的使用时长、电费和硬件价格",
+          "[本地AI vs 云端AI：成本计算器（自建 vs 租用）2026](/zh/local-llms/local-llm-cost-calculator-build-vs-rent) -- 代入你自己的使用时长、电费和硬件价格",
           "[2026年云GPU每小时多少钱？](/zh/prompt-bites/cloud-gpu-cost-per-hour) -- 按显卡型号的每小时价格",
           "[2026年最便宜LLM微调云GPU（每小时不到1美元）](/zh/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- 适用于LoRA微调的Runpod、Vast.ai和Lambda方案",
-          "[2026欧盟GDPR合规云GPU指南：Hetzner、Scaleway、OVHcloud对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026) -- 欧盟本地的GPU云服务商",
+          "[2026欧盟GDPR合规云GPU指南：Hetzner、Scaleway、OVHcloud对比](/zh/local-llms/eu-cloud-gpu-gdpr) -- 欧盟本地的GPU云服务商",
           "[GPU vs ChatGPT Plus 2026:买GPU何时能收回订阅成本](/zh/local-llms/gpu-vs-ai-subscription-roi) -- 购买GPU何时能收回订阅成本",
           "提供商总览：[最佳云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers)、[Runpod评测](/zh/power-local-llm/runpod-review)和[Vast.ai评测](/zh/power-local-llm/vast-ai-review)"
         ]
@@ -2407,14 +2407,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
 { type: 'note', text: 'هذه معلومات عامة وليست استشارة قانونية. اسأل مسؤول حماية البيانات لديك أو محامياً عن حالتك الخاصة.' },
-{ type: 'tip', text: 'للاطلاع على المزوّدين المقيمين في الاتحاد الأوروبي، راجع [مقارنة ⁨GPU⁩ السحابية في الاتحاد الأوروبي و⁨GDPR⁩](/ar/local-llms/eu-cloud-gpu-gdpr-2026).' }],
+{ type: 'tip', text: 'للاطلاع على المزوّدين المقيمين في الاتحاد الأوروبي، راجع [مقارنة ⁨GPU⁩ السحابية في الاتحاد الأوروبي و⁨GDPR⁩](/ar/local-llms/eu-cloud-gpu-gdpr).' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
         "title": "متى لا يكون استئجار ⁨GPU⁩ سحابية الخيار المناسب",
         "content": "الاستئجار يكلّف أكثر من التملّك عندما يكون الاستخدام منتظماً وطويلاً. تحقق أولاً من هذه الحالات:",
         "items": [
-          "استخدام يومي لسنوات: وفق القيم النموذجية في [دليل التكلفة](/ar/local-llms/local-llm-vs-cloud-gpu-cost) تسترد ⁨RTX 4090⁩ المشتراة تكلفتها بعد نحو 2,400 إلى 5,200 ساعة استئجار؛ استخدم [الحاسبة](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) بأرقامك أنت",
+          "استخدام يومي لسنوات: وفق القيم النموذجية في [دليل التكلفة](/ar/local-llms/local-llm-vs-cloud-gpu-cost) تسترد ⁨RTX 4090⁩ المشتراة تكلفتها بعد نحو 2,400 إلى 5,200 ساعة استئجار؛ استخدم [الحاسبة](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) بأرقامك أنت",
           "تطبيقات تفاعلية حساسة للتأخير: رحلة الشبكة ذهاباً وإياباً تضيف تأخيراً لا تعرفه ⁨GPU⁩ محلية",
           "بيانات لا يجوز أن تغادر مقرك: قد تستبعد البيانات السرية أو الخاضعة للتنظيم أي استئجار",
           "لا فاتورة متكررة: مع التملّك تبقى الكهرباء التكلفة الجارية الوحيدة",
@@ -2443,10 +2443,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "مزيد من الأدلة عن أسعار ⁨GPU⁩ السحابية والشراء مقابل الاستئجار والاستضافة في الاتحاد الأوروبي.",
         "items": [
           "[نموذج لغوي محلي مقابل وحدة معالجة رسومات سحابية: الأرخص؟](/ar/local-llms/local-llm-vs-cloud-gpu-cost) -- ساعات التعادل والتكلفة لكل ⁨token⁩",
-          "[الذكاء الاصطناعي المحلي مقابل السحابي: حاسبة التكلفة (شراء مقابل استئجار) 2026](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- أدخل ساعات استخدامك وتعرفة الكهرباء وسعر العتاد",
+          "[الذكاء الاصطناعي المحلي مقابل السحابي: حاسبة التكلفة (شراء مقابل استئجار) 2026](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) -- أدخل ساعات استخدامك وتعرفة الكهرباء وسعر العتاد",
           "[كم تكلّف وحدة ⁨GPU⁩ السحابية في الساعة عام ⁨2026⁩؟](/ar/prompt-bites/cloud-gpu-cost-per-hour) -- أسعار الساعة حسب البطاقة",
           "[أفضل معالج رسومات سحابي للضبط الدقيق للنماذج اللغوية الكبيرة بأقل من دولار/ساعة (⁨2026⁩)](/ar/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- خيارات ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda⁩ للضبط الدقيق بـ⁨LoRA⁩",
-          "[⁨GPU⁩ سحابية ممتثلة لـ ⁨GDPR⁩ في الاتحاد الأوروبي ⁨2026⁩: ⁨Hetzner⁩ مقابل ⁨Scaleway⁩ مقابل ⁨OVHcloud⁩](/ar/local-llms/eu-cloud-gpu-gdpr-2026) -- مزوّدو ⁨GPU⁩ السحابية المقيمون في الاتحاد الأوروبي",
+          "[⁨GPU⁩ سحابية ممتثلة لـ ⁨GDPR⁩ في الاتحاد الأوروبي ⁨2026⁩: ⁨Hetzner⁩ مقابل ⁨Scaleway⁩ مقابل ⁨OVHcloud⁩](/ar/local-llms/eu-cloud-gpu-gdpr) -- مزوّدو ⁨GPU⁩ السحابية المقيمون في الاتحاد الأوروبي",
           "[GPU مقابل ChatGPT Plus 2026: متى يغطي شراء GPU تكلفة الاشتراك](/ar/local-llms/gpu-vs-ai-subscription-roi) -- متى يغطي شراء ⁨GPU⁩ تكلفة اشتراك",
           "مركز المزودين: [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، [مراجعة Runpod](/ar/power-local-llm/runpod-review)، [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)"
         ]
@@ -2719,14 +2719,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         callouts: [
 { type: 'note', text: '이는 일반 정보이며 법률 자문이 아닙니다. 본인의 사안은 개인정보 보호책임자나 변호사와 상담하십시오.' },
-{ type: 'tip', text: 'EU에 기반을 둔 제공업체는 [EU 클라우드 GPU와 GDPR 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참고하십시오.' }],
+{ type: 'tip', text: 'EU에 기반을 둔 제공업체는 [EU 클라우드 GPU와 GDPR 비교](/ko/local-llms/eu-cloud-gpu-gdpr)를 참고하십시오.' }],
       },
       "contrarian": {
         "id": "when-not-cloud",
         "title": "클라우드 GPU 렌탈이 맞지 않는 경우",
         "content": "사용이 꾸준하고 길어지면 렌탈은 소유보다 비쌉니다. 먼저 다음 경우를 확인하십시오.",
         "items": [
-          "몇 년 동안 매일 사용: [비용 가이드](/ko/local-llms/local-llm-vs-cloud-gpu-cost)의 예시 입력 기준으로, 구매한 RTX 4090은 약 2,400~5,200시간 렌탈하면 본전이 됩니다. [계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)에 본인의 수치를 넣어 확인하십시오",
+          "몇 년 동안 매일 사용: [비용 가이드](/ko/local-llms/local-llm-vs-cloud-gpu-cost)의 예시 입력 기준으로, 구매한 RTX 4090은 약 2,400~5,200시간 렌탈하면 본전이 됩니다. [계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)에 본인의 수치를 넣어 확인하십시오",
           "지연에 민감한 대화형 앱: 네트워크 왕복으로 로컬 GPU에는 없는 지연이 생깁니다",
           "구내 밖으로 나가면 안 되는 데이터: 기밀 데이터나 규제 대상 데이터는 렌탈 자체가 불가능할 수 있습니다",
           "반복 청구가 없음: 소유하면 지속 비용은 전기 요금뿐입니다",
@@ -2755,10 +2755,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "클라우드 GPU 가격, 구매 대 렌탈, EU 호스팅에 관한 가이드입니다.",
         "items": [
           "[로컬 LLM vs 클라우드 GPU: 무엇이 더 저렴한가](/ko/local-llms/local-llm-vs-cloud-gpu-cost) -- 손익분기 시간과 token당 비용",
-          "[로컬 AI vs 클라우드 AI: 비용 계산기(구매 vs 렌탈) 2026](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) -- 본인의 사용 시간, 전기 요금, 하드웨어 가격을 넣어 계산합니다",
+          "[로컬 AI vs 클라우드 AI: 비용 계산기(구매 vs 렌탈) 2026](/ko/local-llms/local-llm-cost-calculator-build-vs-rent) -- 본인의 사용 시간, 전기 요금, 하드웨어 가격을 넣어 계산합니다",
           "[2026년 클라우드 GPU 시간당 비용은 얼마입니까?](/ko/prompt-bites/cloud-gpu-cost-per-hour) -- 카드별 시간당 요금",
           "[LLM 파인튜닝을 위한 최저가 클라우드 GPU — 시간당 $1 미만 (2026)](/ko/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) -- LoRA 파인튜닝을 위한 Runpod·Vast.ai·Lambda 선택지",
-          "[EU GDPR 클라우드 GPU 2026: Hetzner vs Scaleway vs OVHcloud](/ko/local-llms/eu-cloud-gpu-gdpr-2026) -- EU에 기반을 둔 GPU 클라우드 제공업체",
+          "[EU GDPR 클라우드 GPU 2026: Hetzner vs Scaleway vs OVHcloud](/ko/local-llms/eu-cloud-gpu-gdpr) -- EU에 기반을 둔 GPU 클라우드 제공업체",
           "[GPU vs ChatGPT Plus 2026: GPU 구매로 구독료를 회수하는 시점](/ko/local-llms/gpu-vs-ai-subscription-roi) -- GPU 구매로 구독료를 회수하는 시점",
           "제공업체 허브: [추천 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers), [Runpod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)"
         ]

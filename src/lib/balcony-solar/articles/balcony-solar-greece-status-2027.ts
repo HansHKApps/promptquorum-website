@@ -194,7 +194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[The 800W Balcony Solar Standard: EU Harmonization Explained](/balcony-solar/eu-800w-balcony-solar-standard-2027) — cross-border EU convergence context this page\'s mechanism sits within',
+          '[The 800W Balcony Solar Standard: EU Harmonization Explained](/balcony-solar/eu-800w-balcony-solar-standard) — cross-border EU convergence context this page\'s mechanism sits within',
           '[Is Balcony Solar Legal? A Country-by-Country Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — global legal tracker',
         ],
       },
@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Der 800-Watt-Balkonkraftwerk-Standard: EU-Harmonisierung erklärt](/de/balcony-solar/eu-800w-balcony-solar-standard-2027) — der länderübergreifende EU-Konvergenzkontext, in den sich der Mechanismus dieser Seite einordnet',
+          '[Der 800-Watt-Balkonkraftwerk-Standard: EU-Harmonisierung erklärt](/de/balcony-solar/eu-800w-balcony-solar-standard) — der länderübergreifende EU-Konvergenzkontext, in den sich der Mechanismus dieser Seite einordnet',
           '[Ist ein Balkonkraftwerk legal? Ein Länderleitfaden](/de/balcony-solar/is-balcony-solar-legal-country-guide) — globaler Rechts-Tracker',
         ],
       },
@@ -517,7 +517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[El estándar de 800 W para energía solar de balcón: la armonización de la UE explicada](/es/balcony-solar/eu-800w-balcony-solar-standard-2027) — el contexto de convergencia transfronteriza de la UE en el que se inserta el mecanismo de esta página',
+          '[El estándar de 800 W para energía solar de balcón: la armonización de la UE explicada](/es/balcony-solar/eu-800w-balcony-solar-standard) — el contexto de convergencia transfronteriza de la UE en el que se inserta el mecanismo de esta página',
           '[¿Es legal la energía solar de balcón? Una guía país por país](/es/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador legal global',
         ],
       },
@@ -678,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          "[La norme des 800 W pour le solaire de balcon : l'harmonisation européenne expliquée](/fr/balcony-solar/eu-800w-balcony-solar-standard-2027) — le contexte de convergence transfrontalière de l'UE dans lequel s'inscrit le mécanisme de cette page",
+          "[La norme des 800 W pour le solaire de balcon : l'harmonisation européenne expliquée](/fr/balcony-solar/eu-800w-balcony-solar-standard) — le contexte de convergence transfrontalière de l'UE dans lequel s'inscrit le mécanisme de cette page",
           "[Le solaire de balcon est-il légal ? Un guide pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — suivi juridique mondial",
         ],
       },
@@ -839,7 +839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[معيار 800 واط للطاقة الشمسية على الشرفات: شرح التوحيد الأوروبي](/ar/balcony-solar/eu-800w-balcony-solar-standard-2027) — سياق التقارب الأوروبي العابر للحدود الذي تندرج فيه آلية هذه الصفحة',
+          '[معيار 800 واط للطاقة الشمسية على الشرفات: شرح التوحيد الأوروبي](/ar/balcony-solar/eu-800w-balcony-solar-standard) — سياق التقارب الأوروبي العابر للحدود الذي تندرج فيه آلية هذه الصفحة',
           '[هل الطاقة الشمسية على الشرفات قانونية؟ دليل حسب الدولة](/ar/balcony-solar/is-balcony-solar-legal-country-guide) — أداة تتبع قانوني عالمية',
         ],
       },
@@ -1001,7 +1001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[800Wバルコニー太陽光標準：EU調和の解説](/ja/balcony-solar/eu-800w-balcony-solar-standard-2027) — 本ページの仕組みが位置づけられる、国境を越えたEUの収束の文脈',
+          '[800Wバルコニー太陽光標準：EU調和の解説](/ja/balcony-solar/eu-800w-balcony-solar-standard) — 本ページの仕組みが位置づけられる、国境を越えたEUの収束の文脈',
           '[バルコニー太陽光は合法か？国別ガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide) — 世界の法制度トラッカー',
         ],
       },
@@ -1163,7 +1163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
-          '[800W 발코니 태양광 표준: EU 조화 정책 설명](/ko/balcony-solar/eu-800w-balcony-solar-standard-2027) — 이 페이지의 메커니즘이 속한 국경 간 EU 수렴 맥락',
+          '[800W 발코니 태양광 표준: EU 조화 정책 설명](/ko/balcony-solar/eu-800w-balcony-solar-standard) — 이 페이지의 메커니즘이 속한 국경 간 EU 수렴 맥락',
           '[발코니 태양광은 합법입니까? 국가별 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 전 세계 법률 추적 자료',
         ],
       },
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[O padrão de 800 W para energia solar de varanda: a harmonização da UE explicada](/pt/balcony-solar/eu-800w-balcony-solar-standard-2027) — o contexto de convergência transfronteiriça da UE no qual o mecanismo desta página se insere',
+          '[O padrão de 800 W para energia solar de varanda: a harmonização da UE explicada](/pt/balcony-solar/eu-800w-balcony-solar-standard) — o contexto de convergência transfronteiriça da UE no qual o mecanismo desta página se insere',
           '[A energia solar de varanda é legal? Um guia por país](/pt/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador jurídico global',
         ],
       },
@@ -1485,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[800瓦阳台光伏标准：欧盟统一化解读](/zh/balcony-solar/eu-800w-balcony-solar-standard-2027) ——本页机制所处的跨国欧盟趋同背景',
+          '[800瓦阳台光伏标准：欧盟统一化解读](/zh/balcony-solar/eu-800w-balcony-solar-standard) ——本页机制所处的跨国欧盟趋同背景',
           '[阳台光伏合法吗？各国指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide) ——全球法律追踪资料',
         ],
       },

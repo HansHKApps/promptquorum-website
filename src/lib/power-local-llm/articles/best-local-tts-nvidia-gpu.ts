@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'How Much VRAM Do You Actually Need?',
         content: [
           '**A GPU with 6 GB of VRAM or more comfortably covers every engine in this comparison except Bark\'s full model, which needs about 12 GB (or about 8 GB with its small-model flag).** Match your card to the engine you actually need rather than buying for the heaviest option by default.',
-          'For general guidance on choosing a GPU by VRAM tier for local AI workloads (not TTS-specific), see PromptQuorum\'s [GPU buying guide for local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — the same VRAM-first purchasing logic applies to TTS, and if you already run a local LLM alongside TTS, the two workloads compete for the same VRAM pool.',
+          'For general guidance on choosing a GPU by VRAM tier for local AI workloads (not TTS-specific), see PromptQuorum\'s [GPU buying guide for local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm) — the same VRAM-first purchasing logic applies to TTS, and if you already run a local LLM alongside TTS, the two workloads compete for the same VRAM pool.',
         ],
         items: [
           'Entry-level GPU (6-8 GB VRAM): covers XTTS v2 comfortably, covers Bark only with the small-model flag, covers Kokoro and Chatterbox\'s smaller variants easily.',
@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bark TTS Review](/power-local-llm/bark-tts-review) — the dedicated deep dive on Suno\'s expressive, non-speech-aware audio model.',
           '[Coqui TTS Review](/power-local-llm/coqui-tts-review) — the toolkit that runs XTTS v2 and other models, with a broader permissively licensed codebase.',
           '[Local TTS & Voice Cloning Licenses: Piper, XTTS v2, F5-TTS and Coqui](/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — the full licensing and VRAM comparison across every local TTS engine.',
-          '[Best GPUs for Local LLMs: Complete Buying Guide 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — VRAM-first GPU buying logic that applies equally to pairing TTS with a local LLM.',
+          '[Best GPUs for Local LLMs: Complete Buying Guide 2026](/power-local-llm/best-gpu-buying-guide-local-llm) — VRAM-first GPU buying logic that applies equally to pairing TTS with a local LLM.',
         ],
       },
     },
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wie viel VRAM brauchen Sie tatsächlich?',
         content: [
           '**Eine GPU mit 6 GB VRAM oder mehr deckt jede Engine in diesem Vergleich problemlos ab, außer Barks vollem Modell, das etwa 12 GB benötigt (oder rund 8 GB mit der Small-Model-Variable).** Wählen Sie Ihre Karte nach der tatsächlich benötigten Engine, statt standardmäßig für die schwerste Option zu kaufen.',
-          'Allgemeine Hinweise zur GPU-Wahl nach VRAM-Stufe für lokale KI-Workloads (nicht TTS-spezifisch) finden Sie in PromptQuorums [GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — dieselbe VRAM-first-Kauflogik gilt auch für TTS, und wenn Sie bereits ein lokales LLM neben TTS betreiben, konkurrieren beide Workloads um denselben VRAM-Pool.',
+          'Allgemeine Hinweise zur GPU-Wahl nach VRAM-Stufe für lokale KI-Workloads (nicht TTS-spezifisch) finden Sie in PromptQuorums [GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm) — dieselbe VRAM-first-Kauflogik gilt auch für TTS, und wenn Sie bereits ein lokales LLM neben TTS betreiben, konkurrieren beide Workloads um denselben VRAM-Pool.',
         ],
         items: [
           'Einsteiger-GPU (6-8 GB VRAM): deckt XTTS v2 problemlos ab, deckt Bark nur mit der Small-Model-Variable ab, deckt Kokoro und Chatterboxs kleinere Varianten mühelos ab.',
@@ -739,7 +739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bark-TTS-Test](/de/power-local-llm/bark-tts-review) — der dedizierte Deep Dive zu Sunos ausdrucksstarkem, nicht-sprachlichem Audiomodell.',
           '[Coqui-TTS-Test](/de/power-local-llm/coqui-tts-review) — das Toolkit, das XTTS v2 und andere Modelle ausführt, mit einer breiteren, freizügig lizenzierten Codebasis.',
           '[Lokale TTS- und Voice-Cloning-Lizenzen: Piper, XTTS v2, F5-TTS und Coqui](/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — der vollständige Lizenz- und VRAM-Vergleich über jede lokale TTS-Engine hinweg.',
-          '[Beste GPUs für lokale LLMs: vollständiger Kaufratgeber 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — VRAM-first-Kauflogik für GPUs, die ebenso für die Kombination von TTS mit einem lokalen LLM gilt.',
+          '[Beste GPUs für lokale LLMs: vollständiger Kaufratgeber 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm) — VRAM-first-Kauflogik für GPUs, die ebenso für die Kombination von TTS mit einem lokalen LLM gilt.',
         ],
       },
     },
@@ -1015,7 +1015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Combien de VRAM vous faut-il vraiment ?',
         content: [
           '**Un GPU avec 6 Go de VRAM ou plus couvre confortablement tous les moteurs de ce comparatif, sauf le modèle complet de Bark, qui nécessite environ 12 Go (ou environ 8 Go avec son drapeau petit modèle).** Adaptez votre carte au moteur réellement nécessaire plutôt que d\'acheter par défaut pour l\'option la plus lourde.',
-          'Pour des conseils généraux sur le choix d\'un GPU par palier de VRAM pour des charges IA locales (pas spécifique au TTS), voir le [guide d\'achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) de PromptQuorum — la même logique d\'achat centrée sur le VRAM s\'applique au TTS, et si vous faites déjà tourner un LLM local en parallèle du TTS, les deux charges se partagent le même réservoir de VRAM.',
+          'Pour des conseils généraux sur le choix d\'un GPU par palier de VRAM pour des charges IA locales (pas spécifique au TTS), voir le [guide d\'achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm) de PromptQuorum — la même logique d\'achat centrée sur le VRAM s\'applique au TTS, et si vous faites déjà tourner un LLM local en parallèle du TTS, les deux charges se partagent le même réservoir de VRAM.',
         ],
         items: [
           'GPU d\'entrée de gamme (6-8 Go de VRAM) : couvre XTTS v2 confortablement, couvre Bark uniquement avec le drapeau petit modèle, couvre Kokoro et les variantes plus petites de Chatterbox sans difficulté.',
@@ -1122,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Test Bark TTS](/fr/power-local-llm/bark-tts-review) — le dossier dédié au modèle audio expressif et non vocal de Suno.',
           '[Test Coqui TTS](/fr/power-local-llm/coqui-tts-review) — le toolkit qui fait tourner XTTS v2 et d\'autres modèles, avec une base de code plus large et sous licence permissive.',
           '[Licences TTS et clonage vocal locaux : Piper, XTTS v2, F5-TTS et Coqui](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — le comparatif complet des licences et du VRAM de chaque moteur TTS local.',
-          '[Meilleurs GPU pour LLM locaux : guide d\'achat complet 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — la logique d\'achat GPU centrée sur le VRAM, applicable de la même façon au couplage TTS et LLM local.',
+          '[Meilleurs GPU pour LLM locaux : guide d\'achat complet 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — la logique d\'achat GPU centrée sur le VRAM, applicable de la même façon au couplage TTS et LLM local.',
         ],
       },
     },
@@ -1398,7 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Cuánta VRAM necesitas realmente?',
         content: [
           '**Una GPU con 6 GB de VRAM o más cubre cómodamente todos los motores de esta comparativa excepto el modelo completo de Bark, que necesita unos 12 GB (o unos 8 GB con su variable de modelo pequeño).** Ajusta tu tarjeta al motor que realmente necesitas en lugar de comprar por defecto para la opción más pesada.',
-          'Para orientación general sobre cómo elegir una GPU por nivel de VRAM para cargas de IA local (no específicas de TTS), consulta la [guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) de PromptQuorum — la misma lógica de compra centrada en VRAM se aplica al TTS, y si ya ejecutas un LLM local junto al TTS, ambas cargas compiten por el mismo grupo de VRAM.',
+          'Para orientación general sobre cómo elegir una GPU por nivel de VRAM para cargas de IA local (no específicas de TTS), consulta la [guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm) de PromptQuorum — la misma lógica de compra centrada en VRAM se aplica al TTS, y si ya ejecutas un LLM local junto al TTS, ambas cargas compiten por el mismo grupo de VRAM.',
         ],
         items: [
           'GPU de entrada (6-8 GB de VRAM): cubre XTTS v2 cómodamente, cubre Bark solo con la variable de modelo pequeño, cubre Kokoro y las variantes más pequeñas de Chatterbox sin problema.',
@@ -1505,7 +1505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reseña de Bark TTS](/es/power-local-llm/bark-tts-review) — el análisis dedicado al modelo de audio expresivo y no vocal de Suno.',
           '[Reseña de Coqui TTS](/es/power-local-llm/coqui-tts-review) — el conjunto de herramientas que ejecuta XTTS v2 y otros modelos, con una base de código más amplia y de licencia permisiva.',
           '[Licencias de TTS y clonación de voz locales: Piper, XTTS v2, F5-TTS y Coqui](/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — la comparativa completa de licencias y VRAM entre todos los motores TTS locales.',
-          '[Mejores GPU para LLM locales: guía de compra completa 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — la lógica de compra centrada en VRAM, igualmente aplicable al combinar TTS con un LLM local.',
+          '[Mejores GPU para LLM locales: guía de compra completa 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm) — la lógica de compra centrada en VRAM, igualmente aplicable al combinar TTS con un LLM local.',
         ],
       },
     },
@@ -1781,7 +1781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '実際に必要なVRAMはどれくらいか',
         content: [
           '**6GB以上のVRAMを持つGPUであれば、Barkのフルモデル(約12GB、または小型モデルフラグで約8GB)を除き、この比較のすべてのエンジンを余裕をもってカバーできる。** デフォルトで最も重い選択肢を購入するのではなく、実際に必要なエンジンに合わせてカードを選ぶこと。',
-          'TTS専用ではないローカルAIワークロード全般におけるVRAM段階別のGPU選定については、PromptQuorumの[ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026)を参照。同じVRAM優先の購入ロジックはTTSにも当てはまり、TTSと並行してローカルLLMをすでに運用している場合、両方のワークロードは同じVRAMプールを奪い合うことになる。',
+          'TTS専用ではないローカルAIワークロード全般におけるVRAM段階別のGPU選定については、PromptQuorumの[ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm)を参照。同じVRAM優先の購入ロジックはTTSにも当てはまり、TTSと並行してローカルLLMをすでに運用している場合、両方のワークロードは同じVRAMプールを奪い合うことになる。',
         ],
         items: [
           'エントリー向けGPU(6-8GBのVRAM): XTTS v2を余裕でカバーし、Barkは小型モデルフラグを使った場合のみカバーし、Kokoroとより小さなChatterboxバリアントは容易にカバーする。',
@@ -1888,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bark TTSレビュー](/ja/power-local-llm/bark-tts-review) — Sunoの表現力豊かな非音声オーディオモデルの専用解説。',
           '[Coqui TTSレビュー](/ja/power-local-llm/coqui-tts-review) — XTTS v2や他のモデルを実行するツールキットで、より広範囲かつ自由なライセンスのコードベースを持つ。',
           '[ローカルTTSおよびボイスクローニングのライセンス: Piper、XTTS v2、F5-TTS、Coqui](/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — あらゆるローカルTTSエンジンにわたるライセンスとVRAMの完全比較。',
-          '[ローカルLLM向けベストGPU: 完全購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — TTSとローカルLLMを組み合わせる場合にも同様に当てはまる、VRAM優先のGPU購入ロジック。',
+          '[ローカルLLM向けベストGPU: 完全購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — TTSとローカルLLMを組み合わせる場合にも同様に当てはまる、VRAM優先のGPU購入ロジック。',
         ],
       },
     },
@@ -2164,7 +2164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '你实际需要多少 VRAM?',
         content: [
           '**一块拥有 6 GB 以上 VRAM 的 GPU 足以轻松覆盖本对比中的所有引擎,唯独 Bark 的完整模型需要约 12 GB(或使用小模型标志时约 8 GB)。** 按你实际需要的引擎来匹配显卡,而不是默认购买最重的选项。',
-          '关于按 VRAM 档位为本地 AI 工作负载(非 TTS 专用)选择 GPU 的一般性建议,参见 PromptQuorum 的[本地 LLM GPU 购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026)——同样以 VRAM 优先的购买逻辑同样适用于 TTS,如果你已经在同时运行本地 LLM 和 TTS,这两项工作负载会争抢同一块 VRAM。',
+          '关于按 VRAM 档位为本地 AI 工作负载(非 TTS 专用)选择 GPU 的一般性建议,参见 PromptQuorum 的[本地 LLM GPU 购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm)——同样以 VRAM 优先的购买逻辑同样适用于 TTS,如果你已经在同时运行本地 LLM 和 TTS,这两项工作负载会争抢同一块 VRAM。',
         ],
         items: [
           '入门级 GPU(6-8 GB VRAM):轻松覆盖 XTTS v2,仅在使用小模型标志时覆盖 Bark,轻松覆盖 Kokoro 及 Chatterbox 的较小变体。',
@@ -2271,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bark TTS 测评](/zh/power-local-llm/bark-tts-review) — 关于 Suno 富有表现力的非语音音频模型的专项深度解析。',
           '[Coqui TTS 测评](/zh/power-local-llm/coqui-tts-review) — 运行 XTTS v2 及其他模型的工具包,拥有更广泛的宽松许可代码库。',
           '[本地 TTS 与声音克隆许可证:Piper、XTTS v2、F5-TTS 与 Coqui](/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 各本地 TTS 引擎的完整许可证与 VRAM 对比。',
-          '[本地 LLM 最佳 GPU:2026 完整购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 以 VRAM 为先的 GPU 购买逻辑,同样适用于将 TTS 与本地 LLM 搭配使用的场景。',
+          '[本地 LLM 最佳 GPU:2026 完整购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm) — 以 VRAM 为先的 GPU 购买逻辑,同样适用于将 TTS 与本地 LLM 搭配使用的场景。',
         ],
       },
     },
@@ -2547,7 +2547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quanta VRAM você realmente precisa?',
         content: [
           '**Uma GPU com 6 GB de VRAM ou mais cobre confortavelmente todos os motores deste comparativo, exceto o modelo completo do Bark, que precisa de cerca de 12 GB (ou cerca de 8 GB com sua flag de modelo pequeno).** Combine sua placa com o motor que você realmente precisa, em vez de comprar por padrão a opção mais pesada.',
-          'Para orientação geral sobre como escolher uma GPU por faixa de VRAM para cargas de trabalho de IA local (não específico para TTS), veja o [guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) da PromptQuorum — a mesma lógica de compra centrada em VRAM se aplica ao TTS, e se você já roda um LLM local junto com TTS, as duas cargas de trabalho disputam o mesmo pool de VRAM.',
+          'Para orientação geral sobre como escolher uma GPU por faixa de VRAM para cargas de trabalho de IA local (não específico para TTS), veja o [guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm) da PromptQuorum — a mesma lógica de compra centrada em VRAM se aplica ao TTS, e se você já roda um LLM local junto com TTS, as duas cargas de trabalho disputam o mesmo pool de VRAM.',
         ],
         items: [
           'GPU de entrada (6-8 GB de VRAM): cobre o XTTS v2 confortavelmente, cobre o Bark só com a flag de modelo pequeno, cobre o Kokoro e as variantes menores do Chatterbox com facilidade.',
@@ -2654,7 +2654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do Bark TTS](/pt/power-local-llm/bark-tts-review) — a análise aprofundada dedicada ao modelo de áudio expressivo e não vocal da Suno.',
           '[Análise do Coqui TTS](/pt/power-local-llm/coqui-tts-review) — o kit de ferramentas que executa o XTTS v2 e outros modelos, com uma base de código mais ampla e de licença permissiva.',
           '[Licenças de TTS e clonagem de voz locais: Piper, XTTS v2, F5-TTS e Coqui](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — o comparativo completo de licenças e VRAM entre todos os motores de TTS locais.',
-          '[Melhores GPUs para LLMs locais: guia de compra completo 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — a lógica de compra centrada em VRAM, igualmente aplicável ao combinar TTS com um LLM local.',
+          '[Melhores GPUs para LLMs locais: guia de compra completo 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — a lógica de compra centrada em VRAM, igualmente aplicável ao combinar TTS com um LLM local.',
         ],
       },
     },
@@ -2930,7 +2930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كم من VRAM تحتاج فعليًا؟',
         content: [
           '**تغطي GPU بذاكرة VRAM تبلغ 6 جيجابايت أو أكثر بارتياح كل المحركات في هذه المقارنة باستثناء النموذج الكامل لـBark، الذي يحتاج إلى حوالي 12 جيجابايت (أو حوالي 8 جيجابايت مع علامة النموذج الصغير).** اختر بطاقتك بناءً على المحرك الذي تحتاجه فعليًا بدلًا من الشراء افتراضيًا للخيار الأثقل.',
-          'للحصول على إرشادات عامة حول اختيار GPU حسب مستوى VRAM لأعباء عمل الذكاء الاصطناعي المحلية (غير مخصصة لـTTS)، راجع [دليل شراء GPU للنماذج اللغوية الكبيرة المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) من PromptQuorum — نفس منطق الشراء القائم على أولوية VRAM ينطبق على TTS، وإذا كنت تشغّل بالفعل نموذجًا لغويًا كبيرًا محليًا إلى جانب TTS، فإن عبئي العمل يتنافسان على نفس مجمع VRAM.',
+          'للحصول على إرشادات عامة حول اختيار GPU حسب مستوى VRAM لأعباء عمل الذكاء الاصطناعي المحلية (غير مخصصة لـTTS)، راجع [دليل شراء GPU للنماذج اللغوية الكبيرة المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm) من PromptQuorum — نفس منطق الشراء القائم على أولوية VRAM ينطبق على TTS، وإذا كنت تشغّل بالفعل نموذجًا لغويًا كبيرًا محليًا إلى جانب TTS، فإن عبئي العمل يتنافسان على نفس مجمع VRAM.',
         ],
         items: [
           'GPU للمبتدئين (6-8 جيجابايت VRAM): تغطي XTTS v2 بارتياح، وتغطي Bark فقط مع علامة النموذج الصغير، وتغطي Kokoro ونسخ Chatterbox الأصغر بسهولة.',
@@ -3037,7 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Bark TTS](/ar/power-local-llm/bark-tts-review) — التحليل المعمّق المخصص لنموذج الصوت التعبيري غير الكلامي من Suno.',
           '[مراجعة Coqui TTS](/ar/power-local-llm/coqui-tts-review) — مجموعة الأدوات التي تُشغّل XTTS v2 ونماذج أخرى، بقاعدة كود أوسع ومرخّصة بشكل متساهل.',
           '[تراخيص TTS واستنساخ الصوت المحلية: Piper وXTTS v2 وF5-TTS وCoqui](/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — المقارنة الكاملة للتراخيص وVRAM عبر كل محركات TTS المحلية.',
-          '[أفضل وحدات GPU للنماذج اللغوية الكبيرة المحلية: دليل شراء كامل 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — منطق شراء GPU القائم على أولوية VRAM، وينطبق بالمثل عند الجمع بين TTS ونموذج لغوي كبير محلي.',
+          '[أفضل وحدات GPU للنماذج اللغوية الكبيرة المحلية: دليل شراء كامل 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm) — منطق شراء GPU القائم على أولوية VRAM، وينطبق بالمثل عند الجمع بين TTS ونموذج لغوي كبير محلي.',
         ],
       },
     },
@@ -3313,7 +3313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '실제로 필요한 VRAM은 얼마인가',
         content: [
           '**6GB 이상의 VRAM을 가진 GPU는 이 비교의 모든 엔진을 여유롭게 커버하며, 예외는 약 12GB(소형 모델 플래그 사용 시 약 8GB)가 필요한 Bark의 전체 모델뿐입니다.** 기본적으로 가장 무거운 옵션에 맞춰 구매하기보다는 실제로 필요한 엔진에 맞춰 카드를 선택하세요.',
-          'TTS에 국한되지 않은 로컬 AI 워크로드 전반에 대한 VRAM 등급별 GPU 선택 일반 가이드는 PromptQuorum의 [로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026)를 참고하세요 — 동일한 VRAM 우선 구매 논리가 TTS에도 적용되며, 이미 TTS와 함께 로컬 LLM을 실행하고 있다면 두 워크로드는 동일한 VRAM 풀을 두고 경쟁하게 됩니다.',
+          'TTS에 국한되지 않은 로컬 AI 워크로드 전반에 대한 VRAM 등급별 GPU 선택 일반 가이드는 PromptQuorum의 [로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm)를 참고하세요 — 동일한 VRAM 우선 구매 논리가 TTS에도 적용되며, 이미 TTS와 함께 로컬 LLM을 실행하고 있다면 두 워크로드는 동일한 VRAM 풀을 두고 경쟁하게 됩니다.',
         ],
         items: [
           '입문형 GPU(6-8GB VRAM): XTTS v2를 여유롭게 커버하고, Bark는 소형 모델 플래그를 사용할 때만 커버하며, Kokoro와 Chatterbox의 더 작은 변형은 손쉽게 커버합니다.',
@@ -3420,7 +3420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bark TTS 리뷰](/ko/power-local-llm/bark-tts-review) — Suno의 표현력 있는 비언어적 오디오 모델을 다룬 전용 심층 분석.',
           '[Coqui TTS 리뷰](/ko/power-local-llm/coqui-tts-review) — XTTS v2 및 다른 모델을 실행하는 툴킷으로, 더 넓고 자유로운 라이선스의 코드베이스를 가지고 있습니다.',
           '[로컬 TTS 및 음성 클로닝 라이선스: Piper, XTTS v2, F5-TTS, Coqui](/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 모든 로컬 TTS 엔진에 걸친 라이선스와 VRAM 완전 비교.',
-          '[로컬 LLM을 위한 최고의 GPU: 2026년 완전 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — TTS를 로컬 LLM과 조합할 때도 동일하게 적용되는 VRAM 우선 GPU 구매 논리.',
+          '[로컬 LLM을 위한 최고의 GPU: 2026년 완전 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — TTS를 로컬 LLM과 조합할 때도 동일하게 적용되는 VRAM 우선 GPU 구매 논리.',
         ],
       },
     },

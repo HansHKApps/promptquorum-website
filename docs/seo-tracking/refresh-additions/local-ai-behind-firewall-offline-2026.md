@@ -311,7 +311,7 @@
 - Successeur de sqlite-vss.
 - [LLM local sur site et en air gap](/fr/local-llms/on-prem-air-gapped-local-llm)
 - [Flux de travail hors ligne sécurisé](/fr/local-llms/secure-offline-local-llm-workflow)
-- [Guide de déploiement local de Qwen 2026](/fr/local-llms/qwen-local-deployment-guide-2026)
+- [Guide de déploiement local de Qwen 2026](/fr/local-llms/qwen-local-deployment-guide)
 - ファイアウォール内のローカルAI構築ガイド 2026
 - 閉域網のローカルLLM構築：オフライン導入手順 2026
 - 企業ファイアウォールの背後やエアギャップ環境でローカルAIを運用するには、インターネット接続を失う前にすべての依存関係をダウンロードする必要があります。このガイドでは、事前チェックリスト、Ollamaとllama.cppのオフライン手順、外部通信を抑える設定、小規模なモデルライブラリの容量、日本でのデータ管理の確認点を解説します。
@@ -404,7 +404,7 @@
 - https://github.com/asg017/sqlite-vec
 - [オンプレ・エアギャップのローカルLLM](/ja/local-llms/on-prem-air-gapped-local-llm)
 - [安全なオフラインLLMワークフロー](/ja/local-llms/secure-offline-local-llm-workflow)
-- [Qwenローカル展開ガイド 2026](/ja/local-llms/qwen-local-deployment-guide-2026)
+- [Qwenローカル展開ガイド 2026](/ja/local-llms/qwen-local-deployment-guide)
 - 防火墙后的本地AI离线部署与内网配置指南 2026
 - 本地LLM内网离线部署指南：Ollama配置 2026
 - 在企业防火墙或隔离网络环境中运行本地AI，需要在断网前下载所有依赖文件。漏掉嵌入模型、GPU运行库或Python依赖包中的任何一项，都可能让部署中途卡住。本指南提供部署前检查清单、Ollama和llama.cpp的离线步骤、控制对外连接的设置、小型模型库的容量规划，以及中国数据相关法规的核查要点。

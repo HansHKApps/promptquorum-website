@@ -78,7 +78,7 @@
 - いいえ — 電力会社の売電クレジットと買電料金の差によります。その差が小さい場合、バッテリーはコストを増やすだけで、経済性を大きく改善しません。[ニーダーザクセン州消費者センター(Verbraucherzentrale Niedersachsen)](https://www.verbraucherzentrale-niedersachsen.de/themen/energie-wohnen/lohnen-sich-balkonkraftwerke)は、蓄電池が採算に合うかは複数の要因次第であり、ドイツのプラグイン型向け新規格DIN VDE V 0126-95は蓄電池と組み合わせたキットを対象と
 - 東向き・西向きのバルコニーや、一部が日陰になるバルコニーでも元は取れますか?
 - 多くの場合は取れますが、時間はかかります。上の不利なケース(年間430kWh、西向き)では、回収期間は2.9年ではなく約6.2年です。[ニーダーザクセン州消費者センター](https://www.verbraucherzentrale-niedersachsen.de/themen/energie-wohnen/lohnen-sich-balkonkraftwerke)は、東向き・西向きは発電量がやや少ないものの、それでも電気代を目に見えて減らし、発電が朝夕の時間帯に移ると述べています。[homeandsmart.de](https://www.homeandsmart.de/balkonkr
-- ドイツと同じ条件ではありません。[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)は、日本の家庭の電気料金を約31円/kWh(ドイツの半分未満)とし、800Wキットの節約額を年間約12,000円、回収には7年以上と試算しています。また、現行の制度では家庭用コンセントへの逆流させる使い方は原則できず、ポータブル電源を使うオフグリッド型に限られると伝えています([日本の状況ページ](/ja/balcony-solar/balcony-solar-japan-status-2027)を
+- ドイツと同じ条件ではありません。[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)は、日本の家庭の電気料金を約31円/kWh(ドイツの半分未満)とし、800Wキットの節約額を年間約12,000円、回収には7年以上と試算しています。また、現行の制度では家庭用コンセントへの逆流させる使い方は原則できず、ポータブル電源を使うオフグリッド型に限られると伝えています([日本の状況ページ](/ja/balcony-solar/balcony-solar-japan-status)を
 - 2026年、ベランダ(バルコニー)太陽光発電は元が取れる? 回収期間を左右する電気料金・ハードウェア価格・自家消費を国別に分析し、計算例も掲載。
 - 阳台光伏值不值得买?2026年回本周期与电价诚实分析
 - 2026年阳台光伏真的划算吗?按国家区分的诚实分析:电价、硬件价格和自用比例如何决定回本周期,附两个算例,并说明日本、韩国的情况与补贴政策差异。
@@ -91,7 +91,7 @@
 - 不一定 —— 取决于电力公司的上网补偿与购电电价之间的差距。如果差距很小,电池只会增加成本,而不会显著改善收益。[下萨克森州消费者中心(Verbraucherzentrale Niedersachsen)](https://www.verbraucherzentrale-niedersachsen.de/themen/energie-wohnen/lohnen-sich-balkonkraftwerke)指出,储能是否划算取决于多种因素,德国新的插电式光伏标准DIN VDE V 0126-95不适用于与储能组合的套装;[PC-WELT](https://www.pcwelt.de/articl
 - 朝东或朝西、或部分被遮挡的阳台,阳台光伏还值得吗?
 - 通常仍然值得,只是回本更慢。上文较不利的算例(年发电430 kWh,朝西)约需6.2年回本,而不是2.9年。[下萨克森州消费者中心](https://www.verbraucherzentrale-niedersachsen.de/themen/energie-wohnen/lohnen-sich-balkonkraftwerke)表示,朝东或朝西发电量略少,但仍能明显节省电费,并把发电转移到早晨和傍晚;[homeandsmart.de](https://www.homeandsmart.de/balkonkraftwerk-lohnt-sich-das-0074-100603)报道,遮挡可使
-- 条件与德国不同。[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)称日本居民电价约为31日元/kWh,不到德国的一半,估算800 W套装每年节省约12,000日元,回本需要7年以上;该文还报道,按现行规定,一般不允许向家用插座并网供电,只能搭配便携式电源离网使用(参见[日本现状页面](/zh/balcony-solar/balcony-solar-japan-status-2027))。在韩国,回本主要取决于地方补贴:据[Newsis](https://mobile.newsis
+- 条件与德国不同。[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)称日本居民电价约为31日元/kWh,不到德国的一半,估算800 W套装每年节省约12,000日元,回本需要7年以上;该文还报道,按现行规定,一般不允许向家用插座并网供电,只能搭配便携式电源离网使用(参见[日本现状页面](/zh/balcony-solar/balcony-solar-japan-status))。在韩国,回本主要取决于地方补贴:据[Newsis](https://mobile.newsis
 - 2026年阳台光伏真的划算吗?按国家区分的诚实分析:电价、硬件价格和自用比例如何决定回本周期,附两个算例,并说明日本、韩国的情况与补贴政策差异。
 - Solaire de Balcon: En Vaut-il la Peine en 2026? Guide
 - Le solaire de balcon en vaut-il la peine en 2026? Analyse honnête par pays: tarif d\'électricité, prix du matériel, autoconsommation, avec exemple chiffré.

@@ -175,7 +175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           columns: ['Factor', 'Local LLM', 'Cloud API'],
         callouts: [
-{ type: 'tip', text: 'If on-premises is too restrictive, [EU cloud GPU providers with GDPR terms →](/local-llms/eu-cloud-gpu-gdpr-2026) are a middle path when you need cloud scale.' }],
+{ type: 'tip', text: 'If on-premises is too restrictive, [EU cloud GPU providers with GDPR terms →](/local-llms/eu-cloud-gpu-gdpr) are a middle path when you need cloud scale.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -443,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           columns: ['Factor', 'LLM local', 'API en la nube'],
         callouts: [
-{ type: 'tip', text: 'Si el despliegue local es demasiado restrictivo, los [proveedores de GPU en la nube de la UE con condiciones GDPR →](/es/local-llms/eu-cloud-gpu-gdpr-2026) son una vía intermedia cuando necesitas escala.' }],
+{ type: 'tip', text: 'Si el despliegue local es demasiado restrictivo, los [proveedores de GPU en la nube de la UE con condiciones GDPR →](/es/local-llms/eu-cloud-gpu-gdpr) son una vía intermedia cuando necesitas escala.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -709,7 +709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           columns: ['Factor', 'LLM local', 'API en la nube'],
         callouts: [
-{ type: 'tip', text: 'إذا كان النشر المحلي مقيِّدًا جدًا، فإن [مزوّدي GPU السحابي في الاتحاد الأوروبي بشروط GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) خيار وسط عند الحاجة إلى التوسع.' }],
+{ type: 'tip', text: 'إذا كان النشر المحلي مقيِّدًا جدًا، فإن [مزوّدي GPU السحابي في الاتحاد الأوروبي بشروط GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr) خيار وسط عند الحاجة إلى التوسع.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -976,7 +976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           columns: ['Fator', 'LLM local', 'API em nuvem'],
         callouts: [
-{ type: 'tip', text: 'Se o ambiente próprio for restritivo demais, [provedores de GPU em nuvem da UE com termos GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) são um meio-termo quando você precisa de escala.' }],
+{ type: 'tip', text: 'Se o ambiente próprio for restritivo demais, [provedores de GPU em nuvem da UE com termos GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr) são um meio-termo quando você precisa de escala.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -1231,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           columns: ['Facteur', 'LLM local', 'API cloud'],
         callouts: [
-{ type: 'tip', text: 'Si le sur site est trop contraignant, les [fournisseurs de GPU cloud de l\'UE avec conditions RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) offrent une voie intermédiaire pour passer à l\'échelle.' }],
+{ type: 'tip', text: 'Si le sur site est trop contraignant, les [fournisseurs de GPU cloud de l\'UE avec conditions RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr) offrent une voie intermédiaire pour passer à l\'échelle.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -1486,7 +1486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           columns: ['ファクター', 'ローカルLLM', 'クラウドAPI'],
         callouts: [
-{ type: 'tip', text: 'オンプレミスが制約になる場合は、[GDPR条件を備えたEUのクラウドGPU事業者 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)が規模を確保する中間の選択肢です。' }],
+{ type: 'tip', text: 'オンプレミスが制約になる場合は、[GDPR条件を備えたEUのクラウドGPU事業者 →](/ja/local-llms/eu-cloud-gpu-gdpr)が規模を確保する中間の選択肢です。' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -1714,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           columns: ['因素', '本地LLM', '云API'],
         callouts: [
-{ type: 'tip', text: '如果本地部署限制过多，[提供 GDPR 条款的欧盟云 GPU 服务商 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026) 是需要扩展规模时的折中方案。' }],
+{ type: 'tip', text: '如果本地部署限制过多，[提供 GDPR 条款的欧盟云 GPU 服务商 →](/zh/local-llms/eu-cloud-gpu-gdpr) 是需要扩展规模时的折中方案。' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -1984,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           content: 'Direkter Vergleich der beiden Betriebsmodelle.',
         callouts: [
-{ type: 'tip', text: 'Wenn der Betrieb im eigenen Haus zu einschränkend ist, sind [EU-Cloud-GPU-Anbieter mit DSGVO-Bedingungen →](/de/local-llms/eu-cloud-gpu-gdpr-2026) ein Mittelweg für mehr Skalierung.' }],
+{ type: 'tip', text: 'Wenn der Betrieb im eigenen Haus zu einschränkend ist, sind [EU-Cloud-GPU-Anbieter mit DSGVO-Bedingungen →](/de/local-llms/eu-cloud-gpu-gdpr) ein Mittelweg für mehr Skalierung.' }],
         },
         selfaudit: {
           id: 'privacy-audit',
@@ -2273,7 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           columns: ['항목', '로컬 LLM', '클라우드 API'],
         callouts: [
-{ type: 'tip', text: '온프레미스가 너무 제한적이면 [GDPR 조건을 갖춘 EU 클라우드 GPU 제공업체 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)가 확장이 필요할 때의 절충안입니다.' }],
+{ type: 'tip', text: '온프레미스가 너무 제한적이면 [GDPR 조건을 갖춘 EU 클라우드 GPU 제공업체 →](/ko/local-llms/eu-cloud-gpu-gdpr)가 확장이 필요할 때의 절충안입니다.' }],
         },
         selfaudit: {
           id: 'privacy-audit',

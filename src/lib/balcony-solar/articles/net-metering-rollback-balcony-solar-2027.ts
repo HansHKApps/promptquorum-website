@@ -107,7 +107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Why Self-Consumption and Batteries Gain Value',
         content: [
           '**Without netting, a kWh you use yourself saves the full retail price, while a kWh you export earns only the supplier\'s compensation.** At the statutory floor that payment is half of the price before energy tax and VAT, which is well below half of what a kWh costs at the meter. A battery or shifted consumption, such as running a washing machine at midday, can capture part of that gap.',
-          'The consumer organisation Milieu Centraal assumes that roughly 30% of a typical rooftop system\'s output is used directly and about 70% is fed back, and gives a yearly yield without netting of about €170 for six panels (indicative figures). Plug-in systems are small relative to a household\'s constant base load, so they typically export a smaller share; for many of them, shifting consumption is the cheaper first step and a battery is optional. See [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) for the decision test and [Balcony Solar Batteries in 2027](/balcony-solar/balcony-solar-battery-storage-standard-2027) for the current rules and prices.',
+          'The consumer organisation Milieu Centraal assumes that roughly 30% of a typical rooftop system\'s output is used directly and about 70% is fed back, and gives a yearly yield without netting of about €170 for six panels (indicative figures). Plug-in systems are small relative to a household\'s constant base load, so they typically export a smaller share; for many of them, shifting consumption is the cheaper first step and a battery is optional. See [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) for the decision test and [Balcony Solar Batteries in 2027](/balcony-solar/balcony-solar-battery-storage-standard) for the current rules and prices.',
           '**A new tax point for battery owners:** from January 1, 2027, suppliers can avoid charging energy tax twice on electricity that a home battery only stores and feeds back to the grid, if they can show this with smart-meter data and guard against fraud. The government says suppliers can also introduce the method later, so ask yours. ACM also warns about sellers who approach people at the door or by phone and push a quick purchase, and says it is not true that the end of netting makes a battery necessary.',
         ],
       },
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — current rules, prices and the tariff-arbitrage evidence behind the storage question',
+          '[Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard) — current rules, prices and the tariff-arbitrage evidence behind the storage question',
           '[Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) — the export-credit-gap decision test, directly affected by the end of saldering',
           '[Is Balcony Solar Legal? A Country-by-Country Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — global legal tracker',
         ],
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لماذا تزداد قيمة الاستهلاك الذاتي والبطاريات',
         content: [
           '**من دون المقاصة، يوفّر الـ kWh الذي تستهلكه بنفسك سعر التجزئة كاملًا، بينما لا يدرّ الـ kWh المُصدَّر سوى تعويض شركة التوريد.** عند الحد الأدنى القانوني يساوي هذا التعويض نصف السعر قبل ضريبة الطاقة وضريبة القيمة المضافة، أي أقل بكثير من نصف ما يكلفه الـ kWh عند العدّاد. يمكن للبطارية أو لنقل الاستهلاك إلى ساعات النهار، كتشغيل الغسالة عند الظهر، أن تلتقط جزءًا من هذا الفرق.',
-          'تفترض منظمة المستهلكين Milieu Centraal أن نحو 30% من إنتاج منظومة سطح نموذجية يُستهلك مباشرة ونحو 70% يُصدَّر، وتذكر عائدًا سنويًا بدون مقاصة يبلغ نحو 170 يورو لست ألواح (أرقام استرشادية). المنظومات القابلة للتوصيل بالمقبس صغيرة مقارنةً بالحمل الأساسي الدائم للأسرة، لذا تُصدّر عادةً نسبة أقل؛ وبالنسبة إلى كثير منها يكون نقل الاستهلاك أرخص خطوة أولى وتبقى البطارية اختيارية. اختبار القرار في [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar)، والقواعد والأسعار الحالية في [بطاريات الطاقة الشمسية للشرفة في 2027](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          'تفترض منظمة المستهلكين Milieu Centraal أن نحو 30% من إنتاج منظومة سطح نموذجية يُستهلك مباشرة ونحو 70% يُصدَّر، وتذكر عائدًا سنويًا بدون مقاصة يبلغ نحو 170 يورو لست ألواح (أرقام استرشادية). المنظومات القابلة للتوصيل بالمقبس صغيرة مقارنةً بالحمل الأساسي الدائم للأسرة، لذا تُصدّر عادةً نسبة أقل؛ وبالنسبة إلى كثير منها يكون نقل الاستهلاك أرخص خطوة أولى وتبقى البطارية اختيارية. اختبار القرار في [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar)، والقواعد والأسعار الحالية في [بطاريات الطاقة الشمسية للشرفة في 2027](/ar/balcony-solar/balcony-solar-battery-storage-standard).',
           '**مسألة ضريبية جديدة لأصحاب البطاريات:** ابتداءً من 1 يناير 2027 يمكن لشركات التوريد تجنّب فرض ضريبة الطاقة مرتين على الكهرباء التي تكتفي البطارية المنزلية بتخزينها ثم إعادتها إلى الشبكة، إذا أثبتت ذلك ببيانات العدّاد الذكي ومنعت الاحتيال. وتقول الحكومة إنه يمكن اعتماد الطريقة لاحقًا أيضًا، فاسأل شركتك. كما تحذّر ACM من بائعين يقصدون الناس عند الباب أو بالهاتف ويضغطون لشراء سريع، وتؤكد أنه ليس صحيحًا أن انتهاء المقاصة يجعل البطارية ضرورية.',
         ],
       },
@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — القواعد والأسعار الحالية والأدلة على المراجحة السعرية وراء سؤال التخزين',
+          '[بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard) — القواعد والأسعار الحالية والأدلة على المراجحة السعرية وراء سؤال التخزين',
           '[هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) — اختبار فجوة تعويض التصدير، المتأثر مباشرة بانتهاء saldering',
           '[هل الطاقة الشمسية للشرفة قانونية؟ دليل دولة بدولة](/ar/balcony-solar/is-balcony-solar-legal-country-guide) — متتبع قانوني عالمي',
         ],
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Warum Eigenverbrauch und Batteriespeicher an Wert gewinnen',
         content: [
           '**Ohne Verrechnung spart eine selbst verbrauchte kWh den vollen Endkundenpreis, während eine eingespeiste kWh nur die Vergütung des Versorgers einbringt.** An der gesetzlichen Untergrenze beträgt diese Vergütung die Hälfte des Preises vor Energiesteuer und Mehrwertsteuer – deutlich weniger als die Hälfte dessen, was eine kWh am Zähler kostet. Ein Speicher oder verlagerter Verbrauch, etwa eine Waschmaschine am Mittag, kann einen Teil dieser Lücke abschöpfen.',
-          'Die Verbraucherorganisation Milieu Centraal geht davon aus, dass bei einer typischen Dachanlage etwa 30 % des Ertrags direkt genutzt und rund 70 % eingespeist werden, und nennt einen Jahresertrag ohne Verrechnung von etwa 170 € für sechs Module (Richtwerte). Steckersolargeräte sind im Verhältnis zur dauerhaften Grundlast eines Haushalts klein und speisen daher typischerweise einen geringeren Anteil ein; für viele ist das Verlagern des Verbrauchs der günstigere erste Schritt, und ein Speicher ist optional. Den Entscheidungstest finden Sie unter [Brauchen Sie einen Batteriespeicher für Ihr Balkonkraftwerk?](/de/balcony-solar/do-you-need-a-battery-balcony-solar), aktuelle Regeln und Preise unter [Batteriespeicher für Balkonkraftwerke 2027](/de/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          'Die Verbraucherorganisation Milieu Centraal geht davon aus, dass bei einer typischen Dachanlage etwa 30 % des Ertrags direkt genutzt und rund 70 % eingespeist werden, und nennt einen Jahresertrag ohne Verrechnung von etwa 170 € für sechs Module (Richtwerte). Steckersolargeräte sind im Verhältnis zur dauerhaften Grundlast eines Haushalts klein und speisen daher typischerweise einen geringeren Anteil ein; für viele ist das Verlagern des Verbrauchs der günstigere erste Schritt, und ein Speicher ist optional. Den Entscheidungstest finden Sie unter [Brauchen Sie einen Batteriespeicher für Ihr Balkonkraftwerk?](/de/balcony-solar/do-you-need-a-battery-balcony-solar), aktuelle Regeln und Preise unter [Batteriespeicher für Balkonkraftwerke 2027](/de/balcony-solar/balcony-solar-battery-storage-standard).',
           '**Neuer Steuerpunkt für Speicherbesitzer:** Ab dem 1. Januar 2027 können Versorger vermeiden, Energiesteuer doppelt auf Strom zu berechnen, den ein Heimspeicher nur zwischenspeichert und wieder ins Netz einspeist, wenn sie das mit Smart-Meter-Daten nachweisen und Missbrauch vorbeugen. Laut Regierung können Versorger das Verfahren auch später einführen, fragen Sie also Ihren. Die ACM warnt außerdem vor Verkäufern, die an der Haustür oder am Telefon zu einem schnellen Kauf drängen, und stellt klar, dass das Ende der Verrechnung keinen Speicher erforderlich macht.',
         ],
       },
@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — aktuelle Regeln, Preise und die Belege zur Tarifarbitrage hinter der Speicherfrage',
+          '[Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard) — aktuelle Regeln, Preise und die Belege zur Tarifarbitrage hinter der Speicherfrage',
           '[Brauchen Sie einen Batteriespeicher für Ihr Balkonkraftwerk?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) — der Entscheidungstest zur Einspeisevergütungslücke, die vom Ende der Saldering direkt betroffen ist',
           '[Ist Balkonkraftwerk-Solar legal? Ein Länder-Überblick](/de/balcony-solar/is-balcony-solar-legal-country-guide) — globaler Rechtstracker',
         ],
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Por qué ganan valor el autoconsumo y las baterías',
         content: [
           '**Sin compensación, un kWh que usas tú mismo ahorra el precio minorista completo, mientras que un kWh exportado solo rinde la compensación de la comercializadora.** En el mínimo legal, ese pago es la mitad del precio antes del impuesto energético y el IVA, es decir, bastante menos de la mitad de lo que cuesta un kWh en el contador. Una batería o el desplazamiento del consumo, por ejemplo poner la lavadora a mediodía, puede aprovechar parte de esa diferencia.',
-          'La organización de consumidores Milieu Centraal supone que alrededor del 30 % de la producción de una instalación de tejado típica se usa directamente y cerca del 70 % se inyecta, y da un rendimiento anual sin compensación de unos 170 € para seis paneles (cifras orientativas). Los sistemas plug-in son pequeños frente al consumo base permanente de un hogar, por lo que normalmente inyectan una parte menor; para muchos, desplazar el consumo es el primer paso más barato y la batería es opcional. La prueba de decisión está en [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) y las reglas y precios actuales en [Baterías para energía solar de balcón en 2027](/es/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          'La organización de consumidores Milieu Centraal supone que alrededor del 30 % de la producción de una instalación de tejado típica se usa directamente y cerca del 70 % se inyecta, y da un rendimiento anual sin compensación de unos 170 € para seis paneles (cifras orientativas). Los sistemas plug-in son pequeños frente al consumo base permanente de un hogar, por lo que normalmente inyectan una parte menor; para muchos, desplazar el consumo es el primer paso más barato y la batería es opcional. La prueba de decisión está en [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) y las reglas y precios actuales en [Baterías para energía solar de balcón en 2027](/es/balcony-solar/balcony-solar-battery-storage-standard).',
           '**Una novedad fiscal para quien tiene batería:** desde el 1 de enero de 2027, las comercializadoras pueden evitar cobrar dos veces el impuesto energético por la electricidad que una batería doméstica solo almacena y devuelve a la red, si lo demuestran con datos del contador inteligente y previenen el fraude. El Gobierno indica que también pueden aplicar el método más adelante, así que pregunta a la tuya. La ACM advierte además de vendedores que abordan a la gente en la puerta o por teléfono y presionan para comprar rápido, y afirma que no es cierto que el fin de la compensación haga necesaria una batería.',
         ],
       },
@@ -895,7 +895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — reglas y precios actuales y la evidencia sobre arbitraje tarifario detrás de la pregunta del almacenamiento',
+          '[Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard) — reglas y precios actuales y la evidencia sobre arbitraje tarifario detrás de la pregunta del almacenamiento',
           '[¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) — la prueba de la brecha de pago por inyección, afectada directamente por el fin del saldering',
           '[¿Es legal la energía solar de balcón? Guía por países](/es/balcony-solar/is-balcony-solar-legal-country-guide) — seguimiento legal global',
         ],
@@ -996,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pourquoi l\'autoconsommation et les batteries gagnent en valeur',
         content: [
           '**Sans compensation, un kWh consommé vous-même économise le prix de détail complet, alors qu\'un kWh exporté ne rapporte que la rémunération du fournisseur.** Au plancher légal, cette rémunération vaut la moitié du prix avant taxe énergétique et TVA, soit bien moins de la moitié de ce que coûte un kWh au compteur. Une batterie ou un décalage de la consommation, par exemple un lave-linge lancé à midi, peut capter une partie de cet écart.',
-          'L\'association de consommateurs Milieu Centraal part du principe qu\'environ 30 % de la production d\'une installation de toit typique est utilisée directement et environ 70 % injectée, et indique un rendement annuel sans compensation d\'environ 170 € pour six panneaux (valeurs indicatives). Les kits plug-in sont petits par rapport à la consommation de base permanente d\'un foyer ; ils injectent donc généralement une part plus faible, et pour beaucoup d\'entre eux, décaler la consommation est la première étape la moins chère, la batterie restant facultative. Le test de décision se trouve dans [Faut-il une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar), les règles et prix actuels dans [Les batteries pour le solaire de balcon en 2027](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          'L\'association de consommateurs Milieu Centraal part du principe qu\'environ 30 % de la production d\'une installation de toit typique est utilisée directement et environ 70 % injectée, et indique un rendement annuel sans compensation d\'environ 170 € pour six panneaux (valeurs indicatives). Les kits plug-in sont petits par rapport à la consommation de base permanente d\'un foyer ; ils injectent donc généralement une part plus faible, et pour beaucoup d\'entre eux, décaler la consommation est la première étape la moins chère, la batterie restant facultative. Le test de décision se trouve dans [Faut-il une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar), les règles et prix actuels dans [Les batteries pour le solaire de balcon en 2027](/fr/balcony-solar/balcony-solar-battery-storage-standard).',
           '**Un nouveau point fiscal pour les propriétaires de batterie :** à partir du 1er janvier 2027, les fournisseurs peuvent éviter de faire payer deux fois la taxe énergétique sur l’électricité qu’une batterie domestique ne fait que stocker puis réinjecter, s’ils le démontrent avec les données du compteur intelligent et préviennent la fraude. Le gouvernement précise que la méthode peut aussi être introduite plus tard, demandez donc au vôtre. L’ACM met aussi en garde contre les vendeurs qui démarchent à domicile ou par téléphone et poussent à un achat rapide, et indique qu’il est faux que la fin de la compensation rende une batterie nécessaire.',
         ],
       },
@@ -1115,7 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures connexes',
         items: [
-          '[Les batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles et prix actuels, et les preuves sur l\'arbitrage tarifaire derrière la question du stockage',
+          '[Les batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard) — règles et prix actuels, et les preuves sur l\'arbitrage tarifaire derrière la question du stockage',
           '[Faut-il une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) — le test de l\'écart de rémunération d\'injection, directement concerné par la fin du saldering',
           '[Le solaire de balcon est-il légal ? Guide pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — suivi juridique mondial',
         ],
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '自家消費と蓄電池の価値が高まる理由',
         content: [
           '**相殺がなくなると、自分で使った1 kWhは小売価格の全額分を節約できる一方、売った1 kWhは事業者の対価しか生みません。** 法定の下限では、その対価はエネルギー税とVAT抜きの価格の半分であり、メーターで払う1 kWhの価格の半分を大きく下回ります。蓄電池や、昼に洗濯機を回すといった消費のシフトで、この差の一部を取り込めます。',
-          '消費者団体Milieu Centraalは、一般的な屋根設置システムでは発電量の約30％が直接使われ、約70％が送電されると想定し、相殺なしの年間収益は6枚のパネルで約170ユーロとしています（目安）。プラグイン式システムは世帯の常時の基礎負荷に比べて小さいため、通常は送電する割合が小さくなります。多くの場合、まず消費のシフトが安上がりな対策で、蓄電池は任意です。判断の基準は[バルコニーソーラーに蓄電池は必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)、最新のルールと価格は[2027年のバルコニーソーラー用蓄電池](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027)をご覧ください。',
+          '消費者団体Milieu Centraalは、一般的な屋根設置システムでは発電量の約30％が直接使われ、約70％が送電されると想定し、相殺なしの年間収益は6枚のパネルで約170ユーロとしています（目安）。プラグイン式システムは世帯の常時の基礎負荷に比べて小さいため、通常は送電する割合が小さくなります。多くの場合、まず消費のシフトが安上がりな対策で、蓄電池は任意です。判断の基準は[バルコニーソーラーに蓄電池は必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)、最新のルールと価格は[2027年のバルコニーソーラー用蓄電池](/ja/balcony-solar/balcony-solar-battery-storage-standard)をご覧ください。',
           '**蓄電池の所有者向けの税の新しいポイント：** 2027年1月1日から、家庭用蓄電池が蓄えて系統に戻すだけの電力については、スマートメーターのデータで証明し不正対策を講じれば、事業者はエネルギー税の二重課税を避けられます。政府によると後から導入することもできるため、ご利用の事業者に確認してください。ACMは、訪問や電話で急いで購入させようとする販売業者にも注意を呼びかけ、相殺の終了で蓄電池が必須になるというのは正しくないとしています。',
         ],
       },
@@ -1339,7 +1339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — 最新のルールと価格、蓄電をめぐる料金裁定の根拠',
+          '[2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard) — 最新のルールと価格、蓄電をめぐる料金裁定の根拠',
           '[バルコニーソーラーに蓄電池は必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar) — サルデリング終了の影響を直接受ける、売電対価の差の判断テスト',
           '[バルコニーソーラーは合法？ 国別ガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide) — 世界の法規制トラッカー',
         ],
@@ -1435,7 +1435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자가소비와 배터리의 가치가 높아지는 이유',
         content: [
           '**상계가 없어지면 직접 사용한 1 kWh는 소매 가격 전체만큼 절약되지만, 판매한 1 kWh는 공급사의 보상만 가져옵니다.** 법정 하한에서 그 보상은 에너지세와 부가세 이전 가격의 절반이며, 계량기에서 1 kWh에 지불하는 가격의 절반을 크게 밑돕니다. 배터리나 소비 이동(예: 낮에 세탁기 돌리기)으로 이 차이의 일부를 가져올 수 있습니다.',
-          '소비자 단체 Milieu Centraal은 일반적인 지붕형 시스템에서 발전량의 약 30%를 직접 사용하고 약 70%를 역송한다고 가정하며, 상계 없이 패널 6장으로 연간 약 170유로의 수익을 제시합니다(참고 수치). 플러그인 시스템은 가구의 상시 기초 부하에 비해 작아서 보통 역송 비율이 더 낮습니다. 많은 경우 소비 이동이 더 저렴한 첫 단계이며 배터리는 선택 사항입니다. 판단 기준은 [발코니 태양광에 배터리가 필요할까요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar), 현재의 규정과 가격은 [2027년 발코니 태양광 배터리](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027)를 참고하십시오.',
+          '소비자 단체 Milieu Centraal은 일반적인 지붕형 시스템에서 발전량의 약 30%를 직접 사용하고 약 70%를 역송한다고 가정하며, 상계 없이 패널 6장으로 연간 약 170유로의 수익을 제시합니다(참고 수치). 플러그인 시스템은 가구의 상시 기초 부하에 비해 작아서 보통 역송 비율이 더 낮습니다. 많은 경우 소비 이동이 더 저렴한 첫 단계이며 배터리는 선택 사항입니다. 판단 기준은 [발코니 태양광에 배터리가 필요할까요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar), 현재의 규정과 가격은 [2027년 발코니 태양광 배터리](/ko/balcony-solar/balcony-solar-battery-storage-standard)를 참고하십시오.',
           '**배터리 소유자를 위한 새로운 세금 사항:** 2027년 1월 1일부터 가정용 배터리가 저장했다가 다시 전력망으로 보내기만 한 전력에 대해, 공급사가 스마트미터 데이터로 입증하고 부정 방지 조치를 하면 에너지세 이중 부과를 피할 수 있습니다. 정부는 나중에 도입할 수도 있다고 밝혔으므로 공급사에 확인하십시오. ACM은 방문이나 전화로 빠른 구매를 압박하는 판매자에 대해서도 경고하며, 상계가 끝난다고 배터리가 꼭 필요한 것은 아니라고 밝힙니다.',
         ],
       },
@@ -1563,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 현재 규정과 가격, 저장 장치 질문의 배경이 되는 요금 차익 근거',
+          '[2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard) — 현재 규정과 가격, 저장 장치 질문의 배경이 되는 요금 차익 근거',
           '[발코니 태양광에 배터리가 필요할까요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) — 살더링 종료의 직접적 영향을 받는 역송 보상 차이 판단 테스트',
           '[발코니 태양광은 합법입니까? 국가별 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 글로벌 법규 트래커',
         ],
@@ -1664,7 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Por que o autoconsumo e as baterias ganham valor',
         content: [
           '**Sem compensação, um kWh que você mesmo usa economiza o preço de varejo completo, enquanto um kWh exportado rende apenas a remuneração do fornecedor.** No piso legal, esse pagamento é metade do preço antes do imposto de energia e do IVA, ou seja, bem menos da metade do que um kWh custa no medidor. Uma bateria ou o deslocamento do consumo, por exemplo ligar a máquina de lavar ao meio-dia, pode aproveitar parte dessa diferença.',
-          'A organização de consumidores Milieu Centraal considera que cerca de 30% da produção de um sistema de telhado típico é usada diretamente e cerca de 70% é injetada, e indica um rendimento anual sem compensação de cerca de € 170 para seis painéis (valores indicativos). Sistemas plug-in são pequenos em relação ao consumo de base permanente de uma casa, por isso normalmente injetam uma parcela menor; para muitos, deslocar o consumo é o primeiro passo mais barato e a bateria é opcional. O teste de decisão está em [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) e as regras e preços atuais em [Baterias para energia solar de varanda em 2027](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027).',
+          'A organização de consumidores Milieu Centraal considera que cerca de 30% da produção de um sistema de telhado típico é usada diretamente e cerca de 70% é injetada, e indica um rendimento anual sem compensação de cerca de € 170 para seis painéis (valores indicativos). Sistemas plug-in são pequenos em relação ao consumo de base permanente de uma casa, por isso normalmente injetam uma parcela menor; para muitos, deslocar o consumo é o primeiro passo mais barato e a bateria é opcional. O teste de decisão está em [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) e as regras e preços atuais em [Baterias para energia solar de varanda em 2027](/pt/balcony-solar/balcony-solar-battery-storage-standard).',
           '**Uma novidade tributária para quem tem bateria:** a partir de 1º de janeiro de 2027, os fornecedores podem evitar cobrar duas vezes o imposto de energia sobre a eletricidade que uma bateria doméstica apenas armazena e devolve à rede, se comprovarem isso com dados do medidor inteligente e evitarem fraudes. O governo diz que o método também pode ser adotado mais tarde, então pergunte ao seu. A ACM também alerta para vendedores que abordam as pessoas na porta ou por telefone e pressionam por uma compra rápida, e afirma que não é verdade que o fim da compensação torne a bateria necessária.',
         ],
       },
@@ -1783,7 +1783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras e preços atuais e as evidências sobre arbitragem tarifária por trás da pergunta sobre armazenamento',
+          '[Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard) — regras e preços atuais e as evidências sobre arbitragem tarifária por trás da pergunta sobre armazenamento',
           '[Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) — o teste da diferença de pagamento pela injeção, diretamente afetado pelo fim do saldering',
           '[A energia solar de varanda é legal? Guia país por país](/pt/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador jurídico global',
         ],
@@ -1879,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '自发自用与电池为何更有价值',
         content: [
           '**没有净计量后，自己用掉的每度电可节省完整的零售电价，而卖出的每度电只能获得供电商的补偿。** 在法定下限处，这笔补偿是税前价格的一半，远低于电表处每度电价格的一半。电池或负荷转移（例如中午开洗衣机）可以捕获这一差距的一部分。',
-          '消费者组织Milieu Centraal假设典型屋顶系统约30%的发电量被直接使用、约70%回送电网，并给出无净计量时六块组件的年收益约为170欧元（参考值）。插拔式系统相对于家庭持续的基础负荷较小，通常回送的比例更低；对许多家庭来说，先转移用电更省钱，电池则是可选项。判断方法见[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)，当前规则与价格见[2027年阳台光伏电池](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027)。',
+          '消费者组织Milieu Centraal假设典型屋顶系统约30%的发电量被直接使用、约70%回送电网，并给出无净计量时六块组件的年收益约为170欧元（参考值）。插拔式系统相对于家庭持续的基础负荷较小，通常回送的比例更低；对许多家庭来说，先转移用电更省钱，电池则是可选项。判断方法见[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)，当前规则与价格见[2027年阳台光伏电池](/zh/balcony-solar/balcony-solar-battery-storage-standard)。',
           '**电池用户的一项税务新变化：** 自2027年1月1日起，对于家用电池仅储存后回送电网的电力，供电商若能用智能电表数据证明并采取防欺诈措施，即可避免重复征收能源税。政府称该做法也可以在以后引入，请向您的供电商确认。ACM还提醒注意上门或电话推销、催促快速购买的卖家，并表示净计量终止并不意味着必须买电池。',
         ],
       },
@@ -1971,7 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[2027年阳台光伏电池：会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 当前规则与价格，以及储能问题背后的电价套利证据',
+          '[2027年阳台光伏电池：会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard) — 当前规则与价格，以及储能问题背后的电价套利证据',
           '[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar) — 上网补偿差距的决策测试，直接受saldering终止影响',
           '[阳台光伏合法吗？各国指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide) — 全球法律追踪',
         ],

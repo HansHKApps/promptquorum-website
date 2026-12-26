@@ -29,7 +29,7 @@
 - What Could Balcony Solar Save in New York?
 - <strong>New York\'s average residential electricity price was 28.42¢/kWh in September 2026, against 18.17¢/kWh for the United States and 13.41¢/kWh for Utah</strong> ([EIA, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)). Solar United Neighbors estimates tha
 - The bill asks for certification of the complete system but does not name a standard. Intertek has certified the Mango Power S kit to UL 3700, the UL standard outline for plug-in solar, according to an announcement reported by [pv magazine](https://pv-magazine-usa.com/2026/09/21/plug-in-solar-roundup
-- <strong>Want to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary h
+- <strong>Want to compare hardware?</strong> See the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary h
 - Not yet. The SUNNY Act reached Governor Hochul on December 8, 2026, and no signature or veto is recorded as of December 13. She has until December 19.
 - What is the SUNNY Act in New York?
 - It is bill A.9111C/S.8512C, the Solar Up Now New York Act. It would allow certified plug-in solar devices up to 1,200W without a utility interconnection agreement or net metering.
@@ -71,7 +71,7 @@
 - Was könnte Balkonsolar in New York einsparen?
 - <strong>Der durchschnittliche Haushaltsstrompreis in New York lag im September 2026 bei 28,42 Cent/kWh, in den USA insgesamt bei 18,17 Cent/kWh und in Utah bei 13,41 Cent/kWh</strong> ([EIA, Tabelle 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)). Solar United Nei
 - Der Entwurf verlangt eine Zertifizierung des kompletten Systems, nennt aber keine Norm. Intertek hat laut einer von [pv magazine](https://pv-magazine-usa.com/2026/09/21/plug-in-solar-roundup-mango-power-gets-ul-3700-bright-saver-kicks-off-crowdfunding/) berichteten Mitteilung das Set Mango Power S n
-- <strong>Möchten Sie Hardware vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonkraftwerke</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendu
+- <strong>Möchten Sie Hardware vergleichen?</strong> Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonkraftwerke</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendu
 - Noch nicht. Der SUNNY Act wurde Gouverneurin Hochul am 8. Dezember 2026 zugestellt; bis zum 13. Dezember ist weder Unterschrift noch Veto vermerkt. Ihre Frist endet am 19. Dezember.
 - Was ist der SUNNY Act in New York?
 - Der Entwurf A.9111C/S.8512C, der Solar Up Now New York Act. Er würde zertifizierte Steckergeräte bis 1.200 W ohne Netzanschlussvertrag oder Net Metering erlauben.
@@ -112,7 +112,7 @@
 - ¿Cuánto podría ahorrar la energía solar de balcón en Nueva York?
 - <strong>El precio medio de la electricidad residencial en Nueva York fue de 28.42 ¢/kWh en septiembre de 2026, frente a 18.17 ¢/kWh en EE. UU. y 13.41 ¢/kWh en Utah</strong> ([EIA, tabla 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)). Solar United Neighbors calcu
 - El proyecto exige certificar el sistema completo, pero no nombra una norma. Intertek certificó el kit Mango Power S según UL 3700, la norma de UL para solar enchufable, según un anuncio recogido por [pv magazine](https://pv-magazine-usa.com/2026/09/21/plug-in-solar-roundup-mango-power-gets-ul-3700-b
-- <strong>¿Quiere comparar equipos?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anke
+- <strong>¿Quiere comparar equipos?</strong> Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anke
 - ¿Es legal ahora la energía solar de balcón en Nueva York?
 - Todavía no. La SUNNY Act llegó a la gobernadora Hochul el 8 de diciembre de 2026 y al 13 de diciembre no consta firma ni veto. Su plazo vence el 19 de diciembre.
 - ¿Qué es la SUNNY Act de Nueva York?
@@ -154,7 +154,7 @@
 - Combien le solaire de balcon pourrait-il faire économiser à New York ?
 - <strong>Le prix moyen de l’électricité résidentielle à New York était de 28.42 cents/kWh en septembre 2026, contre 18.17 cents/kWh aux États-Unis et 13.41 cents/kWh dans l’Utah</strong> ([EIA, tableau 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)). Solar United N
 - Le texte exige la certification du système complet sans nommer de norme. Intertek a certifié le kit Mango Power S selon UL 3700, la norme d’UL pour le solaire enfichable, d’après une annonce rapportée par [pv magazine](https://pv-magazine-usa.com/2026/09/21/plug-in-solar-roundup-mango-power-gets-ul-
-- <strong>Envie de comparer du matériel ?</strong> Consultez les <a href='/fr/balcony-solar/best-balcony-solar-home-battery-us-2026' class='text-primary hover:underline'>meilleures batteries domestiques américaines actuelles pour le solaire de balcon</a> ou la <a href='/fr/balcony-solar/ecoflow-vs-ank
+- <strong>Envie de comparer du matériel ?</strong> Consultez les <a href='/fr/balcony-solar/best-balcony-solar-home-battery-us' class='text-primary hover:underline'>meilleures batteries domestiques américaines actuelles pour le solaire de balcon</a> ou la <a href='/fr/balcony-solar/ecoflow-vs-ank
 - Le solaire de balcon est-il légal à New York aujourd’hui ?
 - Pas encore. Le SUNNY Act a été transmis à la gouverneure Hochul le 8 décembre 2026 ; au 13 décembre, ni signature ni veto ne sont enregistrés. Son délai expire le 19 décembre.
 - Qu’est-ce que le SUNNY Act à New York ?
@@ -192,7 +192,7 @@
 - ニューヨーク州でバルコニーソーラーはいくら節約できるのか？
 - <strong>ニューヨーク州の家庭向け平均電気料金は2026年9月に28.42セント/kWhで、全米は18.17セント/kWh、ユタ州は13.41セント/kWhだった</strong>（[EIA 表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)）。Solar United Neighborsは、3,000ドル未満の1,200Wシステムで、ニューヨーク州の家庭は年間約400〜800ドルを節約できる可能性があると試算している（[Canary Mediaの報道](https://w
 - 法案はシステム全体の認証を求めるが、規格名は挙げていない。[pv magazine](https://pv-magazine-usa.com/2026/09/21/plug-in-solar-roundup-mango-power-gets-ul-3700-bright-saver-kicks-off-crowdfunding/)が伝えた発表によると、IntertekはMango Power Sキットを、プラグイン式太陽光向けのUL規格UL 3700で認証した。PromptQuorumはこの製品をテストしていない。認証があっても、法律の施行前にニューヨーク州で合法になるわけではない。
-- 実際の製品を比較したい場合は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国home batteryの最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご
+- 実際の製品を比較したい場合は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">バルコニーソーラー向け米国home batteryの最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご
 - ニューヨーク州でバルコニーソーラーは今合法ですか？
 - まだ合法ではない。SUNNY法案は2026年12月8日にホークル知事へ送付され、12月13日時点で署名も拒否権も記録されていない。期限は12月19日である。
 - A.9111C/S.8512C、Solar Up Now New York法案である。成立すれば1,200Wまでの認証済みプラグイン機器を、系統連系契約やネットメータリングなしで使えるようになる。
@@ -222,7 +222,7 @@
 - 本文为一般信息，不构成法律或电气方面的建议。安装前请核实法案进展、楼宇规定和电力公司要求。
 - <strong>2026年9月纽约州居民平均电价为每千瓦时28.42美分，全美为18.17美分，犹他州为13.41美分</strong>（[EIA表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)）。Solar United Neighbors估计，一套价格低于3000美元的1200瓦系统每年可为纽约家庭节省约400至800美元（[据Canary Media报道](https://www.canarymedia.com/articles/balcony-solar/new-yor
 - 法案要求对整套系统认证，但没有指定标准。据[pv magazine](https://pv-magazine-usa.com/2026/09/21/plug-in-solar-roundup-mango-power-gets-ul-3700-bright-saver-kicks-off-crowdfunding/)报道的公告，Intertek已按UL针对插电式太阳能的UL 3700认证了Mango Power S套件。PromptQuorum尚未测试该产品；即使有认证，在法律施行前它在纽约州也并不合法。
-- 想比较实际产品？请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>——这些只是普通的产品链接,并不代表任何特定套件已在
+- 想比较实际产品？请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>——这些只是普通的产品链接,并不代表任何特定套件已在
 - 目前还不合法。SUNNY法案已于2026年12月8日送交霍楚尔州长，截至12月13日没有签署或否决记录，期限为12月19日。
 - 即A.9111C/S.8512C号法案（Solar Up Now New York Act）。它将允许最高1200瓦的认证插电设备在没有并网协议和净计量的情况下使用。
 - 按州宪法，10天内（周日不计）未退回的法案即成为法律；除非议会休会使其无法退回，此时仍需她批准。若被否决，须两院以三分之二多数推翻才能生效。
@@ -257,7 +257,7 @@
 - Quanto a energia solar de varanda pode economizar em Nova York?
 - <strong>O preço médio da eletricidade residencial em Nova York foi de 28.42 centavos de dólar por kWh em setembro de 2026, contra 18.17 nos EUA e 13.41 em Utah</strong> ([EIA, tabela 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)). A Solar United Neighbors estima 
 - O projeto exige certificar o sistema completo, mas não cita uma norma. A Intertek certificou o kit Mango Power S pela UL 3700, a norma da UL para solar plug-in, segundo anúncio relatado pela [pv magazine](https://pv-magazine-usa.com/2026/09/21/plug-in-solar-roundup-mango-power-gets-ul-3700-bright-sa
-- <strong>Quer comparar equipamentos?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendações atuais de baterias domésticas nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zend
+- <strong>Quer comparar equipamentos?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">recomendações atuais de baterias domésticas nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zend
 - Ainda não. O SUNNY Act chegou à governadora Hochul em 8 de dezembro de 2026 e, até 13 de dezembro, não há sanção nem veto registrados. O prazo termina em 19 de dezembro.
 - O que é o SUNNY Act de Nova York?
 - É o projeto A.9111C/S.8512C, o Solar Up Now New York Act. Permitiria aparelhos plug-in certificados de até 1.200 W sem acordo de interconexão nem net metering.
@@ -297,7 +297,7 @@
 - كم قد توفّر الطاقة الشمسية للشرفات في نيويورك؟
 - <strong>بلغ متوسط سعر الكهرباء للمنازل في نيويورك 28.42 سنتًا للكيلوواط ساعة في سبتمبر 2026، مقابل 18.17 سنتًا في الولايات المتحدة و13.41 سنتًا في يوتا</strong> ([جدول EIA ‏5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)). تقدّر Solar United Neighbors أن نظامًا بقد
 - يشترط المشروع اعتماد النظام الكامل لكنه لا يسمّي معيارًا. ووفق إعلان نقلته [pv magazine](https://pv-magazine-usa.com/2026/09/21/plug-in-solar-roundup-mango-power-gets-ul-3700-bright-saver-kicks-off-crowdfunding/)، اعتمدت Intertek مجموعة Mango Power S بحسب UL 3700، وهو معيار UL للأنظمة الشمسية الموصو
-- <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل بطاريات المنازل الأمريكية الحالية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
+- <strong>هل تريد مقارنة الأجهزة؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">أفضل بطاريات المنازل الأمريكية الحالية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class
 - ليس بعد. أُرسل قانون SUNNY إلى الحاكمة هوكول في 8 ديسمبر 2026، وحتى 13 ديسمبر لم يُسجَّل توقيع ولا نقض. وتنتهي المهلة في 19 ديسمبر.
 - ما هو قانون SUNNY في نيويورك؟
 - هو المشروع A.9111C/S.8512C المعروف باسم Solar Up Now New York Act. سيسمح بأجهزة معتمدة حتى 1200 واط دون اتفاقية ربط ولا صافي قياس.
@@ -335,7 +335,7 @@
 - 뉴욕주에서 발코니 태양광은 얼마나 절약할 수 있습니까?
 - <strong>2026년 9월 뉴욕주 가정용 평균 전기 요금은 kWh당 28.42센트였고, 미국 전체는 18.17센트, 유타주는 13.41센트였습니다</strong>([EIA 표 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)). Solar United Neighbors는 3,000달러 미만의 1,200W 시스템으로 뉴욕주 가정이 연간 약 400~800달러를 절약할 수 있다고 추정합니다([Canary Media 보도](https://
 - 법안은 시스템 전체의 인증을 요구하지만 규격을 지정하지 않습니다. [pv magazine](https://pv-magazine-usa.com/2026/09/21/plug-in-solar-roundup-mango-power-gets-ul-3700-bright-saver-kicks-off-crowdfunding/)이 전한 발표에 따르면 Intertek이 Mango Power S 키트를 플러그인 태양광용 UL 규격인 UL 3700으로 인증했습니다. PromptQuorum은 이 제품을 시험하지 않았으며, 인증이 있어도 법률 시행 전에는 뉴
-- 실제 제품을 비교하려면 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 최신 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 확인하십시
+- 실제 제품을 비교하려면 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 최신 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 비교</a>를 확인하십시
 - 아직 아닙니다. SUNNY 법안은 2026년 12월 8일 호컬 주지사에게 전달되었고, 12월 13일 현재 서명이나 거부 기록이 없습니다. 기한은 12월 19일입니다.
 - A.9111C/S.8512C, Solar Up Now New York 법안입니다. 1,200W 이하 인증 플러그인 기기를 계통 연계 계약이나 넷미터링 없이 사용할 수 있게 합니다.
 - 호컬 주지사가 아무것도 하지 않으면 어떻게 됩니까?

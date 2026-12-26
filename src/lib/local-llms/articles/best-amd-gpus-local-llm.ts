@@ -164,7 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Radeon AI PRO R9700** (32 GB GDDR6, 640 GB/s, RDNA 4): a workstation card with the most VRAM AMD sells in this class. It handles 32B models at Q4–Q6; two cards (64 GB) fit a 70B model at Q4. AMD list price: $1,299; reported street prices are higher.',
           '**RX 7900 XT** (20 GB GDDR6, 800 GB/s, RDNA 3): fits models up to roughly 24–27B at Q4. Buy it only if it is clearly cheaper than a used 7900 XTX; its price was not re-checked for this update.',
           '**RX 6800 XT** (16 GB GDDR6, 512 GB/s, RDNA 2): the budget pick at about $380–410 used. Lower bandwidth means slower generation, and AMD\'s current Radeon ROCm matrix no longer lists it, so plan on Ollama\'s Linux ROCm path or Vulkan.',
-          '**Ryzen AI Max+ 395 mini PCs** (up to 128 GB unified memory, 256 GB/s): not a graphics card, but a lower-cost way to run very large mixture-of-experts models on AMD. 128 GB systems were listed at roughly $3,300–4,350 in late September 2026 (price trackers). See [Best AMD Mini PCs for Local LLMs](/local-llms/best-amd-mini-pc-local-llm-2026).',
+          '**Ryzen AI Max+ 395 mini PCs** (up to 128 GB unified memory, 256 GB/s): not a graphics card, but a lower-cost way to run very large mixture-of-experts models on AMD. 128 GB systems were listed at roughly $3,300–4,350 in late September 2026 (price trackers). See [Best AMD Mini PCs for Local LLMs](/local-llms/best-amd-mini-pc-local-llm).',
         ],
       },
       'amd-vs-nvidia': {
@@ -316,7 +316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct (MI300X, MI350X) competes with NVIDIA\'s data-center GPUs and is bought for servers, not desktops.** Ollama\'s ROCm list includes Instinct cards, and ROCm was built around them, so support is broader than for consumer Radeon.',
           'The MI300X carries 192 GB of HBM3 memory per accelerator (AMD specification), which suits very large models in one box. For a single-user machine, Radeon RX or Radeon AI PRO cards are the relevant AMD choice.',
-          'For server and cloud decisions, see [Enterprise GPU Server Buying Guide](/local-llms/enterprise-gpu-server-buying-guide-2026) and [Cloud GPU Rental Comparison](/local-llms/cloud-gpu-rental-comparison-2026).',
+          'For server and cloud decisions, see [Enterprise GPU Server Buying Guide](/local-llms/enterprise-gpu-server-buying-guide-2026) and [Cloud GPU Rental Comparison](/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -422,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Best Budget GPUs for Local LLMs](/local-llms/best-budget-gpus-local-llm)',
           '[Best GPUs for Local LLMs](/local-llms/best-gpus-for-local-llms)',
-          '[Best AMD Mini PCs for Local LLMs](/local-llms/best-amd-mini-pc-local-llm-2026)',
+          '[Best AMD Mini PCs for Local LLMs](/local-llms/best-amd-mini-pc-local-llm)',
           '[GPU vs CPU vs Apple Silicon](/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Text Generation WebUI vs vLLM vs Llama.cpp](/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)',
           '[Laptop vs Desktop for Local LLMs](/local-llms/laptop-vs-desktop-local-llm) — Desktop vs laptop cost and performance comparison for AI.',
@@ -581,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Radeon AI PRO R9700** (32 GB GDDR6, 640 GB/s, RDNA 4): una tarjeta de estación de trabajo con la mayor VRAM que AMD vende en esta clase. Maneja modelos de 32B en Q4–Q6; dos tarjetas (64 GB) alojan un modelo de 70B en Q4. Precio de lista de AMD: $1,299; los precios de calle reportados son más altos.',
           '**RX 7900 XT** (20 GB GDDR6, 800 GB/s, RDNA 3): aloja modelos de hasta unos 24–27B en Q4. Cómprala solo si es claramente más barata que una 7900 XTX de segunda mano; su precio no se volvió a comprobar en esta actualización.',
           '**RX 6800 XT** (16 GB GDDR6, 512 GB/s, RDNA 2): la opción económica, unos $380–410 de segunda mano. Menos ancho de banda implica generación más lenta, y la matriz ROCm actual de AMD para Radeon ya no la incluye, así que cuenta con la vía ROCm de Ollama en Linux o con Vulkan.',
-          '**Mini PCs con Ryzen AI Max+ 395** (hasta 128 GB de memoria unificada, 256 GB/s): no son tarjetas gráficas, pero son una forma más económica de ejecutar modelos mixture-of-experts muy grandes en AMD. Los sistemas de 128 GB aparecían a unos $3,300–4,350 a finales de septiembre de 2026 (rastreadores de precios). Consulta [Mejores mini PCs AMD para LLMs locales](/es/local-llms/best-amd-mini-pc-local-llm-2026).',
+          '**Mini PCs con Ryzen AI Max+ 395** (hasta 128 GB de memoria unificada, 256 GB/s): no son tarjetas gráficas, pero son una forma más económica de ejecutar modelos mixture-of-experts muy grandes en AMD. Los sistemas de 128 GB aparecían a unos $3,300–4,350 a finales de septiembre de 2026 (rastreadores de precios). Consulta [Mejores mini PCs AMD para LLMs locales](/es/local-llms/best-amd-mini-pc-local-llm).',
         ],
       },
       'amd-vs-nvidia': {
@@ -733,7 +733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct (MI300X, MI350X) compite con las GPUs de centro de datos de NVIDIA y se compra para servidores, no para sobremesa.** La lista ROCm de Ollama incluye tarjetas Instinct, y ROCm se diseñó en torno a ellas, así que su soporte es más amplio que el de las Radeon de consumo.',
           'La MI300X lleva 192 GB de memoria HBM3 por acelerador (especificación de AMD), lo que sirve para modelos muy grandes en un solo equipo. Para un equipo de un solo usuario, las Radeon RX o Radeon AI PRO son las opciones AMD relevantes.',
-          'Para decisiones de servidor y nube, consulta la [Guía de compra de servidores GPU empresariales](/es/local-llms/enterprise-gpu-server-buying-guide-2026) y la [Comparativa de alquiler de GPU en la nube](/es/local-llms/cloud-gpu-rental-comparison-2026).',
+          'Para decisiones de servidor y nube, consulta la [Guía de compra de servidores GPU empresariales](/es/local-llms/enterprise-gpu-server-buying-guide-2026) y la [Comparativa de alquiler de GPU en la nube](/es/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -839,7 +839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Mejores GPUs económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm)',
           '[Mejores GPUs para LLMs locales](/es/local-llms/best-gpus-for-local-llms)',
-          '[Mejores mini PCs AMD para LLMs locales](/es/local-llms/best-amd-mini-pc-local-llm-2026)',
+          '[Mejores mini PCs AMD para LLMs locales](/es/local-llms/best-amd-mini-pc-local-llm)',
           '[GPU vs CPU vs Apple Silicon](/es/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Text Generation WebUI vs vLLM vs Llama.cpp](/es/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)',
           '[Portátil vs sobremesa para LLMs locales](/es/local-llms/laptop-vs-desktop-local-llm) — Comparación de coste y rendimiento entre portátil y sobremesa para IA.',
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Radeon AI PRO R9700** (‏32 GB GDDR6، ‏640 GB/s، RDNA 4): بطاقة محطات عمل بأكبر VRAM تبيعه AMD في هذه الفئة. تتعامل مع نماذج 32B بصيغة Q4–Q6؛ وبطاقتان (64 GB) تستوعبان نموذج 70B بصيغة Q4. سعر القائمة لدى AMD: 1,299 دولار؛ وأسعار السوق المبلغ عنها أعلى.',
           '**RX 7900 XT** (‏20 GB GDDR6، ‏800 GB/s، RDNA 3): تستوعب نماذج حتى نحو 24–27B بصيغة Q4. اشترِها فقط إذا كانت أرخص بوضوح من 7900 XTX المستعملة؛ ولم يُعاد التحقق من سعرها في هذا التحديث.',
           '**RX 6800 XT** (‏16 GB GDDR6، ‏512 GB/s، RDNA 2): خيار الميزانية بنحو 380–410 دولارات مستعملة. عرض نطاق أقل يعني توليدًا أبطأ، ولم تعد مصفوفة ROCm الحالية من AMD لبطاقات Radeon تدرجها، فاعتمد على مسار ROCm على Linux لدى Ollama أو على Vulkan.',
-          '**أجهزة Mini PC بمعالج Ryzen AI Max+ 395** (حتى 128 GB ذاكرة موحّدة، ‏256 GB/s): ليست بطاقة رسوميات، لكنها طريقة أقل تكلفة لتشغيل نماذج Mixture-of-Experts الكبيرة جدًا على AMD. أُدرجت أنظمة 128 GB بنحو 3,300–4,350 دولار في أواخر سبتمبر 2026 (متتبعات الأسعار). راجع [أفضل أجهزة AMD Mini PC لنماذج LLM المحلية](/ar/local-llms/best-amd-mini-pc-local-llm-2026).',
+          '**أجهزة Mini PC بمعالج Ryzen AI Max+ 395** (حتى 128 GB ذاكرة موحّدة، ‏256 GB/s): ليست بطاقة رسوميات، لكنها طريقة أقل تكلفة لتشغيل نماذج Mixture-of-Experts الكبيرة جدًا على AMD. أُدرجت أنظمة 128 GB بنحو 3,300–4,350 دولار في أواخر سبتمبر 2026 (متتبعات الأسعار). راجع [أفضل أجهزة AMD Mini PC لنماذج LLM المحلية](/ar/local-llms/best-amd-mini-pc-local-llm).',
         ],
       },
       'amd-vs-nvidia': {
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**تنافس AMD Instinct (MI300X وMI350X) وحدات NVIDIA لمراكز البيانات، وتُشترى للخوادم لا لمكاتب العمل.** تتضمن قائمة ROCm لدى Ollama بطاقات Instinct، وقد بُني ROCm حولها، لذا فدعمها أوسع من بطاقات Radeon الاستهلاكية.',
           'يحمل MI300X ذاكرة HBM3 بسعة 192 GB لكل مسرّع (مواصفات AMD)، وهذا يناسب النماذج الكبيرة جدًا في جهاز واحد. أما لجهاز بمستخدم واحد فالخيارات ذات الصلة من AMD هي Radeon RX أو Radeon AI PRO.',
-          'لقرارات الخوادم والسحابة راجع [دليل شراء خوادم GPU للمؤسسات](/ar/local-llms/enterprise-gpu-server-buying-guide-2026) و[مقارنة تأجير GPU السحابي](/ar/local-llms/cloud-gpu-rental-comparison-2026).',
+          'لقرارات الخوادم والسحابة راجع [دليل شراء خوادم GPU للمؤسسات](/ar/local-llms/enterprise-gpu-server-buying-guide-2026) و[مقارنة تأجير GPU السحابي](/ar/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -1256,7 +1256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[أفضل بطاقات GPU الاقتصادية لنماذج LLM المحلية](/ar/local-llms/best-budget-gpus-local-llm)',
           '[أفضل بطاقات GPU لنماذج LLM المحلية](/ar/local-llms/best-gpus-for-local-llms)',
-          '[أفضل أجهزة AMD Mini PC لنماذج LLM المحلية](/ar/local-llms/best-amd-mini-pc-local-llm-2026)',
+          '[أفضل أجهزة AMD Mini PC لنماذج LLM المحلية](/ar/local-llms/best-amd-mini-pc-local-llm)',
           '[GPU مقابل CPU مقابل Apple Silicon](/ar/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Text Generation WebUI مقابل vLLM مقابل Llama.cpp](/ar/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)',
           '[الحاسوب المحمول مقابل المكتبي لنماذج LLM المحلية](/ar/local-llms/laptop-vs-desktop-local-llm) — مقارنة التكلفة والأداء بين المحمول والمكتبي للذكاء الاصطناعي.',
@@ -1415,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Radeon AI PRO R9700** (32 GB GDDR6, 640 GB/s, RDNA 4): uma placa de estação de trabalho com a maior VRAM que a AMD vende nessa classe. Lida com modelos de 32B em Q4–Q6; duas placas (64 GB) comportam um modelo de 70B em Q4. Preço de tabela da AMD: US$ 1.299; os preços de rua relatados são mais altos.',
           '**RX 7900 XT** (20 GB GDDR6, 800 GB/s, RDNA 3): comporta modelos de até cerca de 24–27B em Q4. Só compre se estiver claramente mais barata que uma 7900 XTX usada; o preço dela não foi reconferido nesta atualização.',
           '**RX 6800 XT** (16 GB GDDR6, 512 GB/s, RDNA 2): a opção econômica, cerca de US$ 380–410 usada. Menos largura de banda significa geração mais lenta, e a matriz atual de ROCm da AMD para Radeon não a lista mais; conte com o caminho de ROCm no Linux do Ollama ou com o Vulkan.',
-          '**Mini PCs com Ryzen AI Max+ 395** (até 128 GB de memória unificada, 256 GB/s): não são placas de vídeo, mas são uma forma mais econômica de rodar modelos mixture-of-experts muito grandes em AMD. Sistemas de 128 GB estavam listados por cerca de US$ 3.300–4.350 no fim de setembro de 2026 (rastreadores de preço). Veja [Melhores mini PCs AMD para LLMs locais](/pt/local-llms/best-amd-mini-pc-local-llm-2026).',
+          '**Mini PCs com Ryzen AI Max+ 395** (até 128 GB de memória unificada, 256 GB/s): não são placas de vídeo, mas são uma forma mais econômica de rodar modelos mixture-of-experts muito grandes em AMD. Sistemas de 128 GB estavam listados por cerca de US$ 3.300–4.350 no fim de setembro de 2026 (rastreadores de preço). Veja [Melhores mini PCs AMD para LLMs locais](/pt/local-llms/best-amd-mini-pc-local-llm).',
         ],
       },
       'amd-vs-nvidia': {
@@ -1567,7 +1567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O AMD Instinct (MI300X, MI350X) concorre com as GPUs de data center da NVIDIA e é comprado para servidores, não para a mesa de trabalho.** A lista de ROCm do Ollama inclui placas Instinct, e o ROCm foi construído em torno delas, então o suporte é mais amplo do que o das Radeon de consumo.',
           'O MI300X traz 192 GB de memória HBM3 por acelerador (especificação da AMD), o que serve para modelos muito grandes em um único equipamento. Para uma máquina de um único usuário, as opções AMD relevantes são as Radeon RX ou Radeon AI PRO.',
-          'Para decisões de servidor e nuvem, veja o [Guia de compra de servidores GPU corporativos](/pt/local-llms/enterprise-gpu-server-buying-guide-2026) e a [Comparação de aluguel de GPU na nuvem](/pt/local-llms/cloud-gpu-rental-comparison-2026).',
+          'Para decisões de servidor e nuvem, veja o [Guia de compra de servidores GPU corporativos](/pt/local-llms/enterprise-gpu-server-buying-guide-2026) e a [Comparação de aluguel de GPU na nuvem](/pt/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -1673,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm)',
           '[Melhores GPUs para LLMs locais](/pt/local-llms/best-gpus-for-local-llms)',
-          '[Melhores mini PCs AMD para LLMs locais](/pt/local-llms/best-amd-mini-pc-local-llm-2026)',
+          '[Melhores mini PCs AMD para LLMs locais](/pt/local-llms/best-amd-mini-pc-local-llm)',
           '[GPU vs CPU vs Apple Silicon](/pt/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Text Generation WebUI vs vLLM vs Llama.cpp](/pt/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)',
           '[Notebook vs desktop para LLMs locais](/pt/local-llms/laptop-vs-desktop-local-llm) — Comparação de custo e desempenho entre notebook e desktop para IA.',
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Radeon AI PRO R9700** (32 GB GDDR6, 640 GB/s, RDNA 4): eine Workstation-Karte mit dem meisten VRAM, den AMD in dieser Klasse verkauft. Sie verarbeitet 32B-Modelle in Q4–Q6; zwei Karten (64 GB) fassen ein 70B-Modell in Q4. AMD-Listenpreis: 1.299 $; gemeldete Straßenpreise sind höher.',
           '**RX 7900 XT** (20 GB GDDR6, 800 GB/s, RDNA 3): fasst Modelle bis etwa 24–27B in Q4. Kaufen Sie sie nur, wenn sie deutlich günstiger ist als eine gebrauchte 7900 XTX; ihr Preis wurde für dieses Update nicht neu geprüft.',
           '**RX 6800 XT** (16 GB GDDR6, 512 GB/s, RDNA 2): die Budget-Wahl für ca. 380–410 $ gebraucht. Weniger Bandbreite bedeutet langsamere Generierung, und AMDs aktuelle Radeon-ROCm-Matrix führt sie nicht mehr auf; rechnen Sie also mit Ollamas Linux-ROCm-Weg oder Vulkan.',
-          '**Mini-PCs mit Ryzen AI Max+ 395** (bis 128 GB einheitlicher Speicher, 256 GB/s): keine Grafikkarte, aber ein günstigerer Weg, sehr große Mixture-of-Experts-Modelle auf AMD zu betreiben. 128-GB-Systeme wurden Ende September 2026 für etwa 3.300–4.350 $ gelistet (Preis-Tracker). Siehe [Beste AMD-Mini-PCs für lokale LLMs](/de/local-llms/best-amd-mini-pc-local-llm-2026).',
+          '**Mini-PCs mit Ryzen AI Max+ 395** (bis 128 GB einheitlicher Speicher, 256 GB/s): keine Grafikkarte, aber ein günstigerer Weg, sehr große Mixture-of-Experts-Modelle auf AMD zu betreiben. 128-GB-Systeme wurden Ende September 2026 für etwa 3.300–4.350 $ gelistet (Preis-Tracker). Siehe [Beste AMD-Mini-PCs für lokale LLMs](/de/local-llms/best-amd-mini-pc-local-llm).',
         ],
       },
       'amd-vs-nvidia': {
@@ -1984,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct (MI300X, MI350X) konkurriert mit NVIDIAs Rechenzentrums-GPUs und wird für Server gekauft, nicht für den Schreibtisch.** Ollamas ROCm-Liste enthält Instinct-Karten, und ROCm wurde um sie herum gebaut; die Unterstützung ist daher breiter als bei Radeon-Consumer-Karten.',
           'Die MI300X trägt 192 GB HBM3-Speicher pro Beschleuniger (AMD-Spezifikation), was für sehr große Modelle in einem Gehäuse passt. Für einen Einzelplatz-Rechner sind Radeon RX oder Radeon AI PRO die relevanten AMD-Optionen.',
-          'Für Server- und Cloud-Entscheidungen siehe den [Kaufratgeber für Enterprise-GPU-Server](/de/local-llms/enterprise-gpu-server-buying-guide-2026) und den [Vergleich von Cloud-GPU-Mieten](/de/local-llms/cloud-gpu-rental-comparison-2026).',
+          'Für Server- und Cloud-Entscheidungen siehe den [Kaufratgeber für Enterprise-GPU-Server](/de/local-llms/enterprise-gpu-server-buying-guide-2026) und den [Vergleich von Cloud-GPU-Mieten](/de/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -2090,7 +2090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Beste Budget-GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm)',
           '[Beste GPUs für lokale LLMs](/de/local-llms/best-gpus-for-local-llms)',
-          '[Beste AMD-Mini-PCs für lokale LLMs](/de/local-llms/best-amd-mini-pc-local-llm-2026)',
+          '[Beste AMD-Mini-PCs für lokale LLMs](/de/local-llms/best-amd-mini-pc-local-llm)',
           '[GPU vs CPU vs Apple Silicon](/de/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Text Generation WebUI vs vLLM vs Llama.cpp](/de/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)',
           '[Laptop vs Desktop für lokale LLMs](/de/local-llms/laptop-vs-desktop-local-llm) — Kosten- und Leistungsvergleich von Laptop und Desktop für KI.',
@@ -2249,7 +2249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Radeon AI PRO R9700** (32 Go GDDR6, 640 Go/s, RDNA 4) : une carte de station de travail avec le plus de VRAM qu\'AMD vende dans cette catégorie. Elle gère les modèles 32B en Q4–Q6 ; deux cartes (64 Go) accueillent un modèle 70B en Q4. Prix catalogue AMD : 1 299 $ ; les prix de rue signalés sont plus élevés.',
           '**RX 7900 XT** (20 Go GDDR6, 800 Go/s, RDNA 3) : accueille des modèles jusqu\'à environ 24–27B en Q4. Ne l\'achetez que si elle est nettement moins chère qu\'une 7900 XTX d\'occasion ; son prix n\'a pas été revérifié pour cette mise à jour.',
           '**RX 6800 XT** (16 Go GDDR6, 512 Go/s, RDNA 2) : le choix économique, environ 380–410 $ d\'occasion. Moins de bande passante signifie une génération plus lente, et la matrice ROCm actuelle d\'AMD pour Radeon ne la liste plus : prévoyez la voie ROCm Linux d\'Ollama ou Vulkan.',
-          '**Mini-PC Ryzen AI Max+ 395** (jusqu\'à 128 Go de mémoire unifiée, 256 Go/s) : ce n\'est pas une carte graphique, mais un moyen plus économique d\'exécuter de très grands modèles mixture-of-experts sur AMD. Les systèmes de 128 Go étaient affichés à environ 3 300–4 350 $ fin septembre 2026 (comparateurs de prix). Voir [Meilleurs mini-PC AMD pour LLM locaux](/fr/local-llms/best-amd-mini-pc-local-llm-2026).',
+          '**Mini-PC Ryzen AI Max+ 395** (jusqu\'à 128 Go de mémoire unifiée, 256 Go/s) : ce n\'est pas une carte graphique, mais un moyen plus économique d\'exécuter de très grands modèles mixture-of-experts sur AMD. Les systèmes de 128 Go étaient affichés à environ 3 300–4 350 $ fin septembre 2026 (comparateurs de prix). Voir [Meilleurs mini-PC AMD pour LLM locaux](/fr/local-llms/best-amd-mini-pc-local-llm).',
         ],
       },
       'amd-vs-nvidia': {
@@ -2401,7 +2401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct (MI300X, MI350X) concurrence les GPU de datacenter de NVIDIA et s\'achète pour des serveurs, pas pour un bureau.** La liste ROCm d\'Ollama inclut des cartes Instinct, et ROCm a été conçu autour d\'elles : leur prise en charge est donc plus large que celle des Radeon grand public.',
           'Le MI300X embarque 192 Go de mémoire HBM3 par accélérateur (spécification AMD), ce qui convient à de très grands modèles dans un seul boîtier. Pour une machine mono-utilisateur, les Radeon RX ou Radeon AI PRO sont les options AMD pertinentes.',
-          'Pour les choix de serveur et de cloud, voir le [Guide d\'achat de serveurs GPU d\'entreprise](/fr/local-llms/enterprise-gpu-server-buying-guide-2026) et le [Comparatif de location de GPU cloud](/fr/local-llms/cloud-gpu-rental-comparison-2026).',
+          'Pour les choix de serveur et de cloud, voir le [Guide d\'achat de serveurs GPU d\'entreprise](/fr/local-llms/enterprise-gpu-server-buying-guide-2026) et le [Comparatif de location de GPU cloud](/fr/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -2507,7 +2507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Meilleurs GPU économiques pour LLM locaux](/fr/local-llms/best-budget-gpus-local-llm)',
           '[Meilleurs GPU pour LLM locaux](/fr/local-llms/best-gpus-for-local-llms)',
-          '[Meilleurs mini-PC AMD pour LLM locaux](/fr/local-llms/best-amd-mini-pc-local-llm-2026)',
+          '[Meilleurs mini-PC AMD pour LLM locaux](/fr/local-llms/best-amd-mini-pc-local-llm)',
           '[GPU vs CPU vs Apple Silicon](/fr/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Text Generation WebUI vs vLLM vs Llama.cpp](/fr/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)',
           '[Portable ou fixe pour les LLM locaux](/fr/local-llms/laptop-vs-desktop-local-llm) — Comparaison du coût et des performances entre portable et poste fixe pour l\'IA.',
@@ -2690,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Radeon AI PRO R9700**（32 GB GDDR6、640 GB/s、RDNA 4）：このクラスでAMDが売る中で最大のVRAMを持つワークステーション向けカードです。32BモデルのQ4〜Q6を扱え、2枚（64 GB）なら70BのQ4が収まります。AMD希望価格は1,299米ドルで、報告されている実売価格はそれより高めです。',
           '**RX 7900 XT**（20 GB GDDR6、800 GB/s、RDNA 3）：約24〜27BまでのモデルをQ4で扱えます。中古の7900 XTXよりはっきり安い場合のみ検討してください。今回の更新では価格を再確認していません。',
           '**RX 6800 XT**（16 GB GDDR6、512 GB/s、RDNA 2）：中古で約380〜410米ドルの予算向けカードです。帯域が低いため生成は遅めで、AMDの現行Radeon向けROCm対応表にも載っていないため、OllamaのLinux向けROCm経路かVulkanを前提にしてください。',
-          '**Ryzen AI Max+ 395搭載ミニPC**（最大128 GBのユニファイドメモリ、256 GB/s）：グラフィックスカードではありませんが、非常に大きなMixture-of-ExpertsモデルをAMDで動かす比較的低コストな方法です。128 GBモデルは2026年9月下旬に約3,300〜4,350米ドルで掲載されていました（価格トラッカー）。[ローカルLLM向けAMDミニPCのおすすめ](/ja/local-llms/best-amd-mini-pc-local-llm-2026)を参照してください。',
+          '**Ryzen AI Max+ 395搭載ミニPC**（最大128 GBのユニファイドメモリ、256 GB/s）：グラフィックスカードではありませんが、非常に大きなMixture-of-ExpertsモデルをAMDで動かす比較的低コストな方法です。128 GBモデルは2026年9月下旬に約3,300〜4,350米ドルで掲載されていました（価格トラッカー）。[ローカルLLM向けAMDミニPCのおすすめ](/ja/local-llms/best-amd-mini-pc-local-llm)を参照してください。',
         ],
       },
       'amd-vs-nvidia': {
@@ -2845,7 +2845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct（MI300X、MI350X）はNVIDIAのデータセンターGPUと競合する製品で、デスクトップ用ではなくサーバー用に購入します。** OllamaのROCmリストにはInstinctカードが含まれ、ROCmもInstinctを中心に作られているため、一般向けRadeonより対応は広くなっています。',
           'MI300Xはアクセラレータ1基あたり192 GBのHBM3メモリを搭載しており（AMD仕様）、非常に大きなモデルを1台に収めるのに向いています。1人で使うマシンなら、関係するAMDの選択肢はRadeon RXまたはRadeon AI PROです。',
-          'サーバーやクラウドの判断については、[エンタープライズGPUサーバー購入ガイド](/ja/local-llms/enterprise-gpu-server-buying-guide-2026)と[クラウドGPUレンタル比較](/ja/local-llms/cloud-gpu-rental-comparison-2026)を参照してください。',
+          'サーバーやクラウドの判断については、[エンタープライズGPUサーバー購入ガイド](/ja/local-llms/enterprise-gpu-server-buying-guide-2026)と[クラウドGPUレンタル比較](/ja/local-llms/cloud-gpu-rental-comparison)を参照してください。',
         ],
       },
       mistakes: {
@@ -2963,7 +2963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[ローカルLLM向けのコスパ重視GPU](/ja/local-llms/best-budget-gpus-local-llm)',
           '[ローカルLLM向けのおすすめGPU](/ja/local-llms/best-gpus-for-local-llms)',
-          '[ローカルLLM向けAMDミニPCのおすすめ](/ja/local-llms/best-amd-mini-pc-local-llm-2026)',
+          '[ローカルLLM向けAMDミニPCのおすすめ](/ja/local-llms/best-amd-mini-pc-local-llm)',
           '[GPU vs CPU vs Apple Silicon](/ja/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Text Generation WebUI vs vLLM vs Llama.cpp](/ja/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)',
           '[ローカルLLMはノートPCとデスクトップのどちらか](/ja/local-llms/laptop-vs-desktop-local-llm) — AI向けのノートPCとデスクトップのコストと性能の比較。',
@@ -3122,7 +3122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Radeon AI PRO R9700**（32 GB GDDR6，640 GB/s，RDNA 4）：工作站显卡，是AMD该级别中显存最大的。可处理Q4–Q6的32B模型；两张卡（64 GB）可容纳Q4的70B模型。AMD官方定价$1,299；据报道实际售价更高。',
           '**RX 7900 XT**（20 GB GDDR6，800 GB/s，RDNA 3）：可容纳Q4下约24–27B的模型。只有明显比二手7900 XTX便宜时才值得买；本次更新未重新核对其价格。',
           '**RX 6800 XT**（16 GB GDDR6，512 GB/s，RDNA 2）：预算之选，二手约$380–410。带宽较低意味着生成更慢，而且AMD当前Radeon的ROCm支持表已不再列出它，需走Ollama的Linux ROCm路径或Vulkan。',
-          '**Ryzen AI Max+ 395迷你主机**（最高128 GB统一内存，256 GB/s）：它不是显卡，但是用AMD运行超大型混合专家（MoE）模型成本较低的方式。128 GB系统在2026年9月下旬的挂牌价约$3,300–4,350（价格追踪站）。参见[本地LLM最佳AMD迷你主机](/zh/local-llms/best-amd-mini-pc-local-llm-2026)。',
+          '**Ryzen AI Max+ 395迷你主机**（最高128 GB统一内存，256 GB/s）：它不是显卡，但是用AMD运行超大型混合专家（MoE）模型成本较低的方式。128 GB系统在2026年9月下旬的挂牌价约$3,300–4,350（价格追踪站）。参见[本地LLM最佳AMD迷你主机](/zh/local-llms/best-amd-mini-pc-local-llm)。',
         ],
       },
       'amd-vs-nvidia': {
@@ -3274,7 +3274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct（MI300X、MI350X）与NVIDIA的数据中心GPU竞争，面向服务器而非桌面采购。** Ollama的ROCm列表包含Instinct显卡，ROCm也是围绕它们构建的，因此支持范围比消费级Radeon更广。',
           'MI300X每个加速器配备192 GB HBM3内存（AMD规格），适合在单台机器中运行超大模型。对于单人使用的机器，相关的AMD选择是Radeon RX或Radeon AI PRO。',
-          '服务器和云端决策请参阅[企业GPU服务器选购指南](/zh/local-llms/enterprise-gpu-server-buying-guide-2026)和[云GPU租用对比](/zh/local-llms/cloud-gpu-rental-comparison-2026)。',
+          '服务器和云端决策请参阅[企业GPU服务器选购指南](/zh/local-llms/enterprise-gpu-server-buying-guide-2026)和[云GPU租用对比](/zh/local-llms/cloud-gpu-rental-comparison)。',
         ],
       },
       mistakes: {
@@ -3380,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[本地LLM最佳预算GPU](/zh/local-llms/best-budget-gpus-local-llm)',
           '[本地LLM最佳GPU](/zh/local-llms/best-gpus-for-local-llms)',
-          '[本地LLM最佳AMD迷你主机](/zh/local-llms/best-amd-mini-pc-local-llm-2026)',
+          '[本地LLM最佳AMD迷你主机](/zh/local-llms/best-amd-mini-pc-local-llm)',
           '[GPU vs CPU vs Apple Silicon](/zh/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Text Generation WebUI vs vLLM vs Llama.cpp](/zh/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)',
           '[本地LLM：笔记本还是台式机](/zh/local-llms/laptop-vs-desktop-local-llm) — 面向AI的笔记本与台式机成本和性能对比。',
@@ -3563,7 +3563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Radeon AI PRO R9700**(32 GB GDDR6, 640 GB/s, RDNA 4): 이 등급에서 AMD가 판매하는 가장 큰 VRAM을 가진 워크스테이션 카드입니다. 32B 모델의 Q4–Q6을 처리하며, 두 장(64 GB)이면 70B 모델의 Q4를 담습니다. AMD 권장가 1,299달러이며 보고된 실거래가는 더 높습니다.',
           '**RX 7900 XT**(20 GB GDDR6, 800 GB/s, RDNA 3): Q4 기준 약 24–27B 모델까지 담습니다. 중고 7900 XTX보다 확실히 저렴할 때만 구매하십시오. 이번 업데이트에서는 가격을 다시 확인하지 않았습니다.',
           '**RX 6800 XT**(16 GB GDDR6, 512 GB/s, RDNA 2): 중고 약 380–410달러의 예산형 선택지입니다. 대역폭이 낮아 생성이 느리고, AMD의 현재 Radeon ROCm 지원표에서는 더 이상 나열하지 않으므로 Ollama의 Linux ROCm 경로 또는 Vulkan을 전제로 하십시오.',
-          '**Ryzen AI Max+ 395 미니 PC**(최대 128 GB 통합 메모리, 256 GB/s): 그래픽 카드는 아니지만 매우 큰 Mixture-of-Experts 모델을 AMD에서 돌리는 비용이 비교적 낮은 방법입니다. 128 GB 시스템은 2026년 9월 하순에 약 3,300–4,350달러으로 등록되어 있었습니다(가격 추적 사이트). [로컬 LLM용 AMD 미니 PC 추천](/ko/local-llms/best-amd-mini-pc-local-llm-2026)을 참고하십시오.',
+          '**Ryzen AI Max+ 395 미니 PC**(최대 128 GB 통합 메모리, 256 GB/s): 그래픽 카드는 아니지만 매우 큰 Mixture-of-Experts 모델을 AMD에서 돌리는 비용이 비교적 낮은 방법입니다. 128 GB 시스템은 2026년 9월 하순에 약 3,300–4,350달러으로 등록되어 있었습니다(가격 추적 사이트). [로컬 LLM용 AMD 미니 PC 추천](/ko/local-llms/best-amd-mini-pc-local-llm)을 참고하십시오.',
         ],
       },
       'amd-vs-nvidia': {
@@ -3718,7 +3718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct(MI300X, MI350X)는 NVIDIA의 데이터센터 GPU와 경쟁하는 제품으로, 데스크톱이 아니라 서버용으로 구매합니다.** Ollama의 ROCm 목록에는 Instinct 카드가 포함되어 있고 ROCm 자체가 이들을 중심으로 만들어졌으므로, 소비자용 Radeon보다 지원 범위가 넓습니다.',
           'MI300X는 가속기당 192 GB의 HBM3 메모리를 탑재하며(AMD 사양), 매우 큰 모델을 한 대에서 돌리는 데 적합합니다. 1인용 머신이라면 해당되는 AMD 선택지는 Radeon RX 또는 Radeon AI PRO입니다.',
-          '서버와 클라우드 결정에 대해서는 [기업용 GPU 서버 구매 가이드](/ko/local-llms/enterprise-gpu-server-buying-guide-2026)와 [클라우드 GPU 임대 비교](/ko/local-llms/cloud-gpu-rental-comparison-2026)를 참고하십시오.',
+          '서버와 클라우드 결정에 대해서는 [기업용 GPU 서버 구매 가이드](/ko/local-llms/enterprise-gpu-server-buying-guide-2026)와 [클라우드 GPU 임대 비교](/ko/local-llms/cloud-gpu-rental-comparison)를 참고하십시오.',
         ],
       },
       mistakes: {
@@ -3836,7 +3836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[로컬 LLM용 가성비 GPU](/ko/local-llms/best-budget-gpus-local-llm)',
           '[로컬 LLM용 최고의 GPU](/ko/local-llms/best-gpus-for-local-llms)',
-          '[로컬 LLM용 AMD 미니 PC 추천](/ko/local-llms/best-amd-mini-pc-local-llm-2026)',
+          '[로컬 LLM용 AMD 미니 PC 추천](/ko/local-llms/best-amd-mini-pc-local-llm)',
           '[GPU vs CPU vs Apple Silicon](/ko/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Text Generation WebUI vs vLLM vs Llama.cpp](/ko/local-llms/text-generation-webui-vs-vllm-vs-llamacpp)',
           '[로컬 LLM: 노트북 대 데스크톱](/ko/local-llms/laptop-vs-desktop-local-llm) — AI용 노트북과 데스크톱의 비용 및 성능 비교.',

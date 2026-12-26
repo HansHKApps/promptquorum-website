@@ -67,7 +67,7 @@ LOCALE DETAILS (--locale-details): pages whose locale block is missing / has no 
     pt /local-llms/top-open-source-models-ollama  trails EN by 252d (own age 260d)
     ar /local-llms/top-open-source-models-ollama  trails EN by 252d (own age 260d)
     ko /local-llms/top-open-source-models-ollama  trails EN by 252d (own age 260d)
-    ko /local-llms/local-llm-model-updates-2026  trails EN by 252d (own age 260d)
+    ko /local-llms/local-llm-model-updates  trails EN by 252d (own age 260d)
     ko /local-llms/multimodal-local-llms  trails EN by 252d (own age 260d)
     ko /local-llms/vpn-for-local-llm-users  trails EN by 252d (own age 259d)
     de /local-llms/local-llms-with-vscode-cursor  trails EN by 251d (own age 260d)

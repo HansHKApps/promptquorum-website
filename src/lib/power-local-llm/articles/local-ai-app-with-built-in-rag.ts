@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): server-style RAG tools compared.',
           '[Local RAG on your PDFs, step by step](/power-local-llm/local-rag-on-your-pdfs-step-by-step): the Ollama and AnythingLLM tutorial.',
-          '[Best embedding models for local RAG](/power-local-llm/best-embedding-models-local-rag-2026): when retrieval quality matters.',
+          '[Best embedding models for local RAG](/power-local-llm/best-embedding-models-local-rag): when retrieval quality matters.',
           '[LM Studio vs Jan vs GPT4All](/power-local-llm/lm-studio-vs-jan-vs-gpt4all): the apps beyond document chat.',
           '[Chat with 1,000+ PDFs locally](/power-local-llm/chat-with-1000-pdfs-locally): for large libraries.',
           '[RAG explained](/prompt-engineering/rag-explained): how retrieval works.',
@@ -883,7 +883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): serverartige RAG-Tools im Vergleich.',
           '[Lokales RAG für Ihre PDFs Schritt für Schritt](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step): Anleitung mit Ollama und AnythingLLM.',
-          '[Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag-2026): wenn die Trefferqualität zählt.',
+          '[Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag): wenn die Trefferqualität zählt.',
           '[LM Studio vs Jan vs GPT4All](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all): die Apps jenseits des Dokumenten-Chats.',
           '[Mit 1.000+ PDFs lokal chatten](/de/power-local-llm/chat-with-1000-pdfs-locally): für große Bibliotheken.',
           '[RAG erklärt](/de/prompt-engineering/rag-explained): wie Abruf funktioniert.',
@@ -1370,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM, PrivateGPT et Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) : les outils RAG côté serveur.',
           '[RAG local sur vos PDF, pas à pas](/fr/power-local-llm/local-rag-on-your-pdfs-step-by-step) : le tutoriel Ollama et AnythingLLM.',
-          '[Modèles d’embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag-2026) : pour améliorer la récupération.',
+          '[Modèles d’embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag) : pour améliorer la récupération.',
           '[LM Studio, Jan et GPT4All](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) : les applications au-delà des documents.',
           '[Discuter avec plus de 1 000 PDF](/fr/power-local-llm/chat-with-1000-pdfs-locally) : pour les grandes bibliothèques.',
           '[Le RAG expliqué](/fr/prompt-engineering/rag-explained) : comment fonctionne la récupération.',
@@ -1857,7 +1857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM・PrivateGPT・Open WebUI比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)：サーバー型のRAGツール。',
           '[PDF向けローカルRAGの構築手順](/ja/power-local-llm/local-rag-on-your-pdfs-step-by-step)：OllamaとAnythingLLMのチュートリアル。',
-          '[ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026)：検索品質を高めたい場合。',
+          '[ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag)：検索品質を高めたい場合。',
           '[LM Studio・Jan・GPT4All比較](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all)：文書チャット以外の比較。',
           '[1,000件以上のPDFとローカルでチャット](/ja/power-local-llm/chat-with-1000-pdfs-locally)：大規模な文書向け。',
           '[RAGの解説](/ja/prompt-engineering/rag-explained)：検索拡張の仕組み。',
@@ -2351,7 +2351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM、PrivateGPT与Open WebUI对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)：服务器型RAG工具。',
           '[分步搭建PDF本地RAG](/zh/power-local-llm/local-rag-on-your-pdfs-step-by-step)：Ollama与AnythingLLM教程。',
-          '[本地RAG的嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026)：提升检索质量。',
+          '[本地RAG的嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag)：提升检索质量。',
           '[LM Studio、Jan与GPT4All对比](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all)：文档对话之外的比较。',
           '[本地与1,000多个PDF对话](/zh/power-local-llm/chat-with-1000-pdfs-locally)：面向大型资料库。',
           '[RAG原理](/zh/prompt-engineering/rag-explained)：检索如何工作。',
@@ -2858,7 +2858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): herramientas RAG tipo servidor.',
           '[RAG local con tus PDFs paso a paso](/es/power-local-llm/local-rag-on-your-pdfs-step-by-step): tutorial con Ollama y AnythingLLM.',
-          '[Modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag-2026): para mejorar la recuperación.',
+          '[Modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag): para mejorar la recuperación.',
           '[LM Studio vs Jan vs GPT4All](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all): las apps más allá de los documentos.',
           '[Chatear con más de 1.000 PDFs](/es/power-local-llm/chat-with-1000-pdfs-locally): para bibliotecas grandes.',
           '[RAG explicado](/es/prompt-engineering/rag-explained): cómo funciona la recuperación.',
@@ -3358,7 +3358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): ferramentas RAG do tipo servidor.',
           '[RAG local nos seus PDFs passo a passo](/pt/power-local-llm/local-rag-on-your-pdfs-step-by-step): tutorial com Ollama e AnythingLLM.',
-          '[Modelos de embeddings para RAG local](/pt/power-local-llm/best-embedding-models-local-rag-2026): para melhorar a recuperação.',
+          '[Modelos de embeddings para RAG local](/pt/power-local-llm/best-embedding-models-local-rag): para melhorar a recuperação.',
           '[LM Studio vs Jan vs GPT4All](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all): os apps além dos documentos.',
           '[Converse com mais de 1.000 PDFs](/pt/power-local-llm/chat-with-1000-pdfs-locally): para acervos grandes.',
           '[RAG explicado](/pt/prompt-engineering/rag-explained): como funciona a recuperação.',
@@ -3858,7 +3858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مقارنة AnythingLLM وPrivateGPT وOpen WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): أدوات RAG على الخادم.',
           '[RAG محلي لملفات PDF خطوة بخطوة](/ar/power-local-llm/local-rag-on-your-pdfs-step-by-step): دليل Ollama وAnythingLLM.',
-          '[نماذج التضمين لـRAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag-2026): لتحسين الاسترجاع.',
+          '[نماذج التضمين لـRAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag): لتحسين الاسترجاع.',
           '[LM Studio مقابل Jan مقابل GPT4All](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all): مقارنة أوسع للتطبيقات.',
           '[الدردشة مع أكثر من 1000 ملف PDF](/ar/power-local-llm/chat-with-1000-pdfs-locally): للمكتبات الكبيرة.',
           '[شرح RAG](/ar/prompt-engineering/rag-explained): كيف يعمل الاسترجاع.',
@@ -4358,7 +4358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM, PrivateGPT, Open WebUI 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag): 서버형 RAG 도구.',
           '[PDF 로컬 RAG 단계별 구축](/ko/power-local-llm/local-rag-on-your-pdfs-step-by-step): Ollama와 AnythingLLM 튜토리얼.',
-          '[로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026): 검색 품질을 높일 때.',
+          '[로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag): 검색 품질을 높일 때.',
           '[LM Studio, Jan, GPT4All 비교](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all): 문서 채팅 외의 비교.',
           '[1,000개 이상의 PDF와 로컬 채팅](/ko/power-local-llm/chat-with-1000-pdfs-locally): 대규모 자료용.',
           '[RAG 설명](/ko/prompt-engineering/rag-explained): 검색 증강의 원리.',

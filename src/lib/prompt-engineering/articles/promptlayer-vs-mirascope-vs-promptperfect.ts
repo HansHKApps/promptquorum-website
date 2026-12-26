@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**PromptLayer, Mirascope and PromptPerfect addressed three different problems.** PromptLayer records your LLM requests and manages prompt templates. Mirascope is a library that turns LLM calls into typed functions. PromptPerfect took a prompt and returned a rewritten version, until the service ended in 2026.',
           'The difference is the stage of work. PromptLayer shows how each prompt version behaves in use. Mirascope structures the code that sends the prompt. PromptPerfect edited the wording of the prompt itself.',
-          'For a broader ranking, see [Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools-2026). For evaluation and CI/CD tools, see [Braintrust vs PromptHub vs Vellum vs Promptfoo](/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
+          'For a broader ranking, see [Best Prompt Engineering Tools 2026](/prompt-engineering/best-prompt-engineering-tools). For evaluation and CI/CD tools, see [Braintrust vs PromptHub vs Vellum vs Promptfoo](/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
         ],
         snippets: [
           {
@@ -399,7 +399,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Related Reading',
         items: [
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026) — a 4-tool comparison covering eval, CI/CD, A/B testing, and version control](/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
-          '[Best Prompt Engineering Tools 2026 — a ranked overview of 10+ tools across all prompt workflow categories](/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Best Prompt Engineering Tools 2026 — a ranked overview of 10+ tools across all prompt workflow categories](/prompt-engineering/best-prompt-engineering-tools)',
           '[Prompt Engineering Setup for Small Teams — roles, review workflows, and tooling decisions for 2–10 person teams](/prompt-engineering/prompt-engineering-setup-small-teams)',
           '[How to Evaluate Prompt Quality — metrics, scoring functions, and frameworks for measuring LLM output accuracy and relevance](/prompt-engineering/how-to-evaluate-prompt-quality)',
         ],
@@ -593,7 +593,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**PromptLayer, Mirascope und PromptPerfect lösten drei verschiedene Probleme.** PromptLayer zeichnet LLM-Anfragen auf und verwaltet Prompt-Vorlagen. Mirascope ist eine Bibliothek, die LLM-Aufrufe zu typisierten Funktionen macht. PromptPerfect nahm einen Prompt entgegen und gab eine umgeschriebene Version zurück, bis der Dienst 2026 endete.',
           'Der Unterschied liegt in der Arbeitsphase. PromptLayer zeigt, wie sich jede Prompt-Version im Einsatz verhält. Mirascope strukturiert den Code, der den Prompt sendet. PromptPerfect bearbeitete die Formulierung selbst.',
-          'Eine breitere Übersicht bietet [Best Prompt Engineering Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools-2026). Zu Evaluation und CI/CD siehe [Braintrust vs PromptHub vs Vellum vs Promptfoo](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
+          'Eine breitere Übersicht bietet [Best Prompt Engineering Tools 2026](/de/prompt-engineering/best-prompt-engineering-tools). Zu Evaluation und CI/CD siehe [Braintrust vs PromptHub vs Vellum vs Promptfoo](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
         ],
         snippets: [
           {
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Weiterführende Links',
         items: [
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026) — 4-Tool-Vergleich für Evaluation, CI/CD, A/B-Tests und Versionskontrolle](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
-          '[Best Prompt Engineering Tools 2026 — gerankte Übersicht über 10+ Tools in allen Prompt-Workflow-Kategorien](/de/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Best Prompt Engineering Tools 2026 — gerankte Übersicht über 10+ Tools in allen Prompt-Workflow-Kategorien](/de/prompt-engineering/best-prompt-engineering-tools)',
           '[Prompt Engineering Setup für kleine Teams — Rollen, Review-Workflows und Tooling-Entscheidungen für 2–10-Personen-Teams](/de/prompt-engineering/prompt-engineering-setup-small-teams)',
           '[Wie Sie Prompt-Qualität evaluieren — Metriken, Scoring-Funktionen und Frameworks für die Messung von LLM-Ausgabegenauigkeit und Relevanz](/de/prompt-engineering/how-to-evaluate-prompt-quality)',
         ],
@@ -1082,7 +1082,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**PromptLayer, Mirascope y PromptPerfect abordaban tres problemas distintos.** PromptLayer registra tus solicitudes a modelos y gestiona plantillas de prompts. Mirascope es una biblioteca que convierte las llamadas LLM en funciones tipadas. PromptPerfect recibía un prompt y devolvía una versión reescrita, hasta que el servicio terminó en 2026.',
           'La diferencia está en la fase de trabajo. PromptLayer muestra cómo se comporta cada versión en uso. Mirascope estructura el código que envía el prompt. PromptPerfect editaba la redacción del propio prompt.',
-          'Para una clasificación más amplia, consulta [Best Prompt Engineering Tools 2026](/es/prompt-engineering/best-prompt-engineering-tools-2026). Para evaluación y CI/CD, consulta [Braintrust vs PromptHub vs Vellum vs Promptfoo](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
+          'Para una clasificación más amplia, consulta [Best Prompt Engineering Tools 2026](/es/prompt-engineering/best-prompt-engineering-tools). Para evaluación y CI/CD, consulta [Braintrust vs PromptHub vs Vellum vs Promptfoo](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
         ],
         snippets: [
           {
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026) — comparativa de 4 herramientas que cubre eval, CI/CD, A/B testing y control de versiones](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
-          '[Mejores herramientas de prompt engineering 2026 — ranking de 10+ herramientas en todas las categorías de flujo de trabajo de prompts](/es/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Mejores herramientas de prompt engineering 2026 — ranking de 10+ herramientas en todas las categorías de flujo de trabajo de prompts](/es/prompt-engineering/best-prompt-engineering-tools)',
           '[Configuración de prompt engineering para equipos pequeños — roles, flujos de revisión y decisiones de herramientas para equipos de 2–10 personas](/es/prompt-engineering/prompt-engineering-setup-small-teams)',
           '[Cómo evaluar la calidad de prompts — métricas, funciones de scoring y frameworks para medir la precisión y relevancia del output LLM](/es/prompt-engineering/how-to-evaluate-prompt-quality)',
         ],
@@ -1567,7 +1567,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**تعالج PromptLayer وMirascope وPromptPerfect ثلاث مشكلات مختلفة.** تسجّل PromptLayer طلباتك إلى النماذج وتدير قوالب الموجّهات. وMirascope مكتبة تحوّل استدعاءات LLM إلى دوال محددة الأنواع. أما PromptPerfect فكانت تستقبل موجّهاً وتعيد صياغته، إلى أن انتهت الخدمة عام 2026.',
           'يكمن الفرق في مرحلة العمل. تُظهر PromptLayer أداء كل إصدار أثناء الاستخدام، وتنظّم Mirascope الشيفرة التي ترسل الموجّه، وكانت PromptPerfect تعدّل صياغة الموجّه نفسه.',
-          'لتصنيف أوسع راجع [Best Prompt Engineering Tools 2026](/ar/prompt-engineering/best-prompt-engineering-tools-2026)، ولأدوات التقييم وCI/CD راجع [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
+          'لتصنيف أوسع راجع [Best Prompt Engineering Tools 2026](/ar/prompt-engineering/best-prompt-engineering-tools)، ولأدوات التقييم وCI/CD راجع [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
         ],
         snippets: [
           {
@@ -1857,7 +1857,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026) — مقارنة 4 أدوات تغطي التقييم و CI/CD واختبار A/B والتحكم في الإصدارات](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
-          '[أفضل أدوات هندسة الموجّهات 2026 — تصنيف 10+ أدوات عبر جميع فئات سير عمل الموجّهات](/ar/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[أفضل أدوات هندسة الموجّهات 2026 — تصنيف 10+ أدوات عبر جميع فئات سير عمل الموجّهات](/ar/prompt-engineering/best-prompt-engineering-tools)',
           '[إعداد هندسة الموجّهات للفرق الصغيرة — الأدوار وسير المراجعة وقرارات الأدوات للفرق من 2–10 أشخاص](/ar/prompt-engineering/prompt-engineering-setup-small-teams)',
           '[كيف تقيّم جودة الموجّهات — المقاييس ودوال التسجيل والأطر لقياس دقة وملاءمة مخرجات نماذج اللغة](/ar/prompt-engineering/how-to-evaluate-prompt-quality)',
         ],
@@ -2052,7 +2052,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**PromptLayer, Mirascope e PromptPerfect tratavam de três problemas diferentes.** O PromptLayer registra suas requisições e gerencia modelos de prompt. O Mirascope é uma biblioteca que transforma chamadas LLM em funções tipadas. O PromptPerfect recebia um prompt e devolvia uma versão reescrita, até o serviço acabar em 2026.',
           'A diferença está na etapa do trabalho. O PromptLayer mostra como cada versão se comporta em uso. O Mirascope estrutura o código que envia o prompt. O PromptPerfect editava a redação do prompt.',
-          'Para um ranking mais amplo, veja [Best Prompt Engineering Tools 2026](/pt/prompt-engineering/best-prompt-engineering-tools-2026). Para avaliação e CI/CD, veja [Braintrust vs PromptHub vs Vellum vs Promptfoo](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
+          'Para um ranking mais amplo, veja [Best Prompt Engineering Tools 2026](/pt/prompt-engineering/best-prompt-engineering-tools). Para avaliação e CI/CD, veja [Braintrust vs PromptHub vs Vellum vs Promptfoo](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
         ],
         snippets: [
           {
@@ -2342,7 +2342,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026) — comparativa de 4 ferramentas que cobre avaliação, CI/CD, testes A/B e controle de versões](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
-          '[Melhores ferramentas de prompt engineering 2026 — ranking de 10+ ferramentas em todas as categorias de fluxo de trabalho de prompts](/pt/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Melhores ferramentas de prompt engineering 2026 — ranking de 10+ ferramentas em todas as categorias de fluxo de trabalho de prompts](/pt/prompt-engineering/best-prompt-engineering-tools)',
           '[Configuração de prompt engineering para equipes pequenas — funções, fluxos de revisão e decisões de ferramentas para equipes de 2 a 10 pessoas](/pt/prompt-engineering/prompt-engineering-setup-small-teams)',
           '[Como avaliar a qualidade de prompts — métricas, funções de pontuação e frameworks para medir a precisão e relevância da saída LLM](/pt/prompt-engineering/how-to-evaluate-prompt-quality)',
         ],
@@ -2537,7 +2537,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**PromptLayer, Mirascope et PromptPerfect répondaient à trois problèmes distincts.** PromptLayer enregistre vos requêtes LLM et gère les modèles de prompts. Mirascope est une bibliothèque qui transforme les appels LLM en fonctions typées. PromptPerfect recevait un prompt et en renvoyait une version réécrite, jusqu’à l’arrêt du service en 2026.',
           'La différence tient à l’étape de travail. PromptLayer montre comment chaque version se comporte en usage réel. Mirascope structure le code qui envoie le prompt. PromptPerfect retouchait la formulation du prompt.',
-          'Pour un classement plus large, voir [Best Prompt Engineering Tools 2026](/fr/prompt-engineering/best-prompt-engineering-tools-2026). Pour l’évaluation et la CI/CD, voir [Braintrust vs PromptHub vs Vellum vs Promptfoo](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
+          'Pour un classement plus large, voir [Best Prompt Engineering Tools 2026](/fr/prompt-engineering/best-prompt-engineering-tools). Pour l’évaluation et la CI/CD, voir [Braintrust vs PromptHub vs Vellum vs Promptfoo](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo).',
         ],
         snippets: [
           {
@@ -2827,7 +2827,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026) — comparatif 4 outils pour l\'évaluation, CI/CD, tests A/B et contrôle de version](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
-          '[Meilleurs outils de prompt engineering 2026 — vue d\'ensemble classée de 10+ outils dans toutes les catégories de workflow de prompts](/fr/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Meilleurs outils de prompt engineering 2026 — vue d\'ensemble classée de 10+ outils dans toutes les catégories de workflow de prompts](/fr/prompt-engineering/best-prompt-engineering-tools)',
           '[Configuration de prompt engineering pour les petites équipes — rôles, workflows de revue et décisions d\'outillage pour les équipes de 2 à 10 personnes](/fr/prompt-engineering/prompt-engineering-setup-small-teams)',
           '[Évaluer la qualité des prompts — métriques, fonctions de scoring et frameworks pour mesurer la précision et la pertinence des sorties LLM](/fr/prompt-engineering/how-to-evaluate-prompt-quality)',
         ],
@@ -3021,7 +3021,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**PromptLayer、Mirascope、PromptPerfectは、それぞれ別の課題に対応するツールです。** PromptLayerはLLMへのリクエストを記録し、プロンプトテンプレートを管理します。MirascopeはLLM呼び出しを型付き関数にするライブラリです。PromptPerfectは入力したプロンプトを書き換えて返すサービスでしたが、2026年に終了しました。',
           '違いは作業の段階にあります。PromptLayerは各バージョンが実運用でどう動くかを示します。Mirascopeはプロンプトを送るコードを整理します。PromptPerfectはプロンプトの文面そのものを直していました。',
-          'より広い比較は[Best Prompt Engineering Tools 2026](/ja/prompt-engineering/best-prompt-engineering-tools-2026)、評価とCI/CDは[Braintrust vs PromptHub vs Vellum vs Promptfoo](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)をご覧ください。',
+          'より広い比較は[Best Prompt Engineering Tools 2026](/ja/prompt-engineering/best-prompt-engineering-tools)、評価とCI/CDは[Braintrust vs PromptHub vs Vellum vs Promptfoo](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)をご覧ください。',
         ],
         snippets: [
           {
@@ -3311,7 +3311,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '関連記事',
         items: [
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo（2026年）— 評価・CI/CD・A/Bテスト・バージョン管理をカバーする4ツール比較](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
-          '[Best Prompt Engineering Tools 2026 — あらゆるプロンプトワークフローカテゴリの10以上のツールのランク付き概要](/ja/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Best Prompt Engineering Tools 2026 — あらゆるプロンプトワークフローカテゴリの10以上のツールのランク付き概要](/ja/prompt-engineering/best-prompt-engineering-tools)',
           '[小規模チームのプロンプトエンジニアリング設定 — 2〜10人チームの役割・レビューワークフロー・ツール決定](/ja/prompt-engineering/prompt-engineering-setup-small-teams)',
           '[プロンプト品質の評価方法 — LLM出力の精度と関連性を測定するメトリクス・スコアリング関数・フレームワーク](/ja/prompt-engineering/how-to-evaluate-prompt-quality)',
         ],
@@ -3506,7 +3506,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**PromptLayer、Mirascope 和 PromptPerfect 针对三个不同的问题。** PromptLayer 记录 LLM 请求并管理提示词模板。Mirascope 是把 LLM 调用写成类型化函数的库。PromptPerfect 接收提示词并返回改写版本，该服务已于 2026 年结束。',
           '区别在于所处的工作阶段。PromptLayer 展示各版本提示词在实际使用中的表现，Mirascope 组织发送提示词的代码，PromptPerfect 修改的是提示词措辞本身。',
-          '更全面的排名见 [Best Prompt Engineering Tools 2026](/zh/prompt-engineering/best-prompt-engineering-tools-2026)，评估与 CI/CD 工具见 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)。',
+          '更全面的排名见 [Best Prompt Engineering Tools 2026](/zh/prompt-engineering/best-prompt-engineering-tools)，评估与 CI/CD 工具见 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)。',
         ],
         snippets: [
           {
@@ -3796,7 +3796,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '延伸阅读',
         items: [
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026) — 涵盖评估、CI/CD、A/B 测试和版本管理的四工具对比](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
-          '[Best Prompt Engineering Tools 2026 — 涵盖所有提示词工作流类别的 10 多款工具排名概述](/zh/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Best Prompt Engineering Tools 2026 — 涵盖所有提示词工作流类别的 10 多款工具排名概述](/zh/prompt-engineering/best-prompt-engineering-tools)',
           '[小团队提示词工程配置 — 2 至 10 人团队的角色、审查工作流和工具决策](/zh/prompt-engineering/prompt-engineering-setup-small-teams)',
           '[如何评估提示词质量 — 衡量 LLM 输出准确性和相关性的指标、评分函数和框架](/zh/prompt-engineering/how-to-evaluate-prompt-quality)',
         ],
@@ -3991,7 +3991,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**PromptLayer, Mirascope, PromptPerfect는 서로 다른 세 가지 문제를 다룹니다.** PromptLayer는 LLM 요청을 기록하고 프롬프트 템플릿을 관리합니다. Mirascope는 LLM 호출을 타입이 지정된 함수로 만드는 라이브러리입니다. PromptPerfect는 프롬프트를 받아 다시 써 주는 서비스였으며 2026년에 종료되었습니다.',
           '차이는 작업 단계에 있습니다. PromptLayer는 각 버전이 실제 사용에서 어떻게 동작하는지 보여 줍니다. Mirascope는 프롬프트를 보내는 코드를 구조화합니다. PromptPerfect는 프롬프트 문장 자체를 고쳤습니다.',
-          '더 넓은 순위는 [Best Prompt Engineering Tools 2026](/ko/prompt-engineering/best-prompt-engineering-tools-2026), 평가와 CI/CD 도구는 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)를 참고하십시오.',
+          '더 넓은 순위는 [Best Prompt Engineering Tools 2026](/ko/prompt-engineering/best-prompt-engineering-tools), 평가와 CI/CD 도구는 [Braintrust vs PromptHub vs Vellum vs Promptfoo](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)를 참고하십시오.',
         ],
         snippets: [
           {
@@ -4281,7 +4281,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '관련 자료',
         items: [
           '[Braintrust vs PromptHub vs Vellum vs Promptfoo (2026) — 평가, CI/CD, A/B 테스트, 버전 관리를 다루는 4가지 도구 비교](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)',
-          '[Best Prompt Engineering Tools 2026 — 모든 프롬프트 워크플로 카테고리에 걸친 10개 이상의 도구 순위 개요](/ko/prompt-engineering/best-prompt-engineering-tools-2026)',
+          '[Best Prompt Engineering Tools 2026 — 모든 프롬프트 워크플로 카테고리에 걸친 10개 이상의 도구 순위 개요](/ko/prompt-engineering/best-prompt-engineering-tools)',
           '[Prompt Engineering Setup for Small Teams — 2~10인 팀을 위한 역할, 검토 워크플로, 도구 선택 결정](/ko/prompt-engineering/prompt-engineering-setup-small-teams)',
           '[How to Evaluate Prompt Quality — LLM 출력 정확도 및 관련성 측정을 위한 지표, 점수 함수, 프레임워크](/ko/prompt-engineering/how-to-evaluate-prompt-quality)',
         ],

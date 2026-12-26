@@ -16,7 +16,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'local-llm-limitations':               'local-llm-limitations',
 
   // Best Local LLM Models 2026
-  'best-local-llms-2026':                 'best-local-llms-2026',
+  'best-local-llms':                 'best-local-llms-2026',
   'qwen-vs-llama-vs-mistral':             'qwen-vs-llama-vs-mistral',
   'best-cpu-only-llm':                    'best-cpu-only-llm',
   'best-local-llms-for-coding':           'best-local-llms-for-coding',
@@ -27,8 +27,8 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'multilingual-local-llms':              'multilingual-local-llms',
   'long-context-local-llms':              'long-context-local-llms',
   'top-open-source-models-ollama':        'top-open-source-models-ollama',
-  'local-llm-model-updates-2026':         'local-llm-model-updates-2026',
-  'glm-5-2-open-weights-frontier-2026':   'glm-5-2-open-weights-frontier-2026',
+  'local-llm-model-updates':         'local-llm-model-updates-2026',
+  'glm-5-2-open-weights-frontier':   'glm-5-2-open-weights-frontier-2026',
   'open-weight-vs-open-source-ai-models': 'open-weight-vs-open-source-ai-models',
 
   // Tools & Interfaces
@@ -68,7 +68,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'mobile-local-llms':                    'mobile-local-llms',
 
   // Advanced Techniques & Applications
-  'local-rag-2026':                       'local-rag-2026',
+  'local-rag':                       'local-rag-2026',
   'fine-tuning-local-llms-lora':          'fine-tuning-local-llms-lora',
   'local-ai-agents-langgraph-ollama':     'local-ai-agents-langgraph-ollama',
   'prompt-engineering-for-local-models':  'prompt-engineering-for-local-models',
@@ -85,8 +85,8 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'enterprise-compliance-local-llms':     'enterprise-compliance-local-llms',
   'scaling-local-llms-enterprise':        'scaling-local-llms-enterprise',
   'corporate-rag-local-llms':             'corporate-rag-local-llms',
-  'uae-pdpl-data-sovereignty-local-ai-2026': 'uae-pdpl-data-sovereignty-local-ai-2026',
-  'best-arabic-local-llms-2026':          'best-arabic-local-llms-2026',
+  'uae-pdpl-data-sovereignty-local-ai': 'uae-pdpl-data-sovereignty-local-ai-2026',
+  'best-arabic-local-llms':          'best-arabic-local-llms-2026',
 
   // GPU Buying Guides (NEW THEME)
   'best-budget-gpus-local-llm':           'best-budget-gpus-local-llm',
@@ -100,7 +100,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'local-llm-pc-build-2000':              'local-llm-pc-build-2000',
   'local-llm-workstation-build':          'local-llm-workstation-build',
   'best-mini-pcs-local-llm':              'best-mini-pcs-local-llm',
-  'best-amd-mini-pc-local-llm-2026':      'best-amd-mini-pc-local-llm-2026',
+  'best-amd-mini-pc-local-llm':      'best-amd-mini-pc-local-llm-2026',
   'best-laptops-local-llm':               'best-laptops-local-llm',
 
   // Tools & Interfaces (EXPANDED)
@@ -129,68 +129,68 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   // Cost & Comparisons (NEW THEME)
   'local-llms-vs-chatgpt-plus':           'local-llms-vs-chatgpt-plus',
   'local-llms-vs-claude-pro':             'local-llms-vs-claude-pro',
-  'cloud-gpu-rental-comparison-2026':     'cloud-gpu-rental-comparison-2026',
-  'eu-cloud-gpu-gdpr-2026':               'eu-cloud-gpu-gdpr-2026',
+  'cloud-gpu-rental-comparison':     'cloud-gpu-rental-comparison-2026',
+  'eu-cloud-gpu-gdpr':               'eu-cloud-gpu-gdpr-2026',
   'local-llm-vs-cloud-gpu-cost':          'local-llm-vs-cloud-gpu-cost',
   'mac-vs-windows-vs-linux-local-llm':    'mac-vs-windows-vs-linux-local-llm',
   'gpu-vs-ai-subscription-roi':           'gpu-vs-ai-subscription-roi',
 
   // Apple Silicon for Local LLMs (NEW)
   'apple-silicon-m5-local-llm':                 'apple-silicon-m5-local-llm',
-  'apple-silicon-local-llm-guide-2026':         'apple-silicon-local-llm-guide-2026',
-  'm5-pro-max-llm-benchmarks-2026':             'm5-pro-max-llm-benchmarks-2026',
+  'apple-silicon-local-llm-guide':         'apple-silicon-local-llm-guide-2026',
+  'm5-pro-max-llm-benchmarks':             'm5-pro-max-llm-benchmarks-2026',
   'how-much-unified-memory-for-local-llm':      'how-much-unified-memory-for-local-llm',
   'mlx-vs-ollama-vs-llama-cpp-mac':             'mlx-vs-ollama-vs-llama-cpp-mac',
   'ollama-on-mac-apple-silicon-setup-2026':     'ollama-on-mac-apple-silicon-setup-2026',
-  'best-models-apple-silicon-2026':             'best-models-apple-silicon-2026',
+  'best-models-apple-silicon':             'best-models-apple-silicon-2026',
   'mac-mini-m5-local-ai-server':                'mac-mini-m5-local-ai-server',
   'apple-silicon-whisper-metal-benchmark':      'apple-silicon-whisper-metal-benchmark',
   'running-70b-models-apple-silicon-m5-max':    'running-70b-models-apple-silicon-m5-max',
 
   // Qwen Ambassador Push
-  'qwen-vs-claude-vs-deepseek-local-2026':      'qwen-vs-claude-vs-deepseek-local-2026',
-  'run-qwen-locally-guide-2026':                'run-qwen-locally-guide-2026',
-  'qwen-coder-vs-deepseek-mistral-local-2026':  'qwen-coder-vs-deepseek-mistral-local-2026',
-  'qwen-gdpr-privacy-manifesto-2026':           'qwen-gdpr-privacy-manifesto-2026',
+  'qwen-vs-claude-vs-deepseek-local':      'qwen-vs-claude-vs-deepseek-local-2026',
+  'run-qwen-locally-guide':                'run-qwen-locally-guide-2026',
+  'qwen-coder-vs-deepseek-mistral-local':  'qwen-coder-vs-deepseek-mistral-local-2026',
+  'qwen-gdpr-privacy-manifesto':           'qwen-gdpr-privacy-manifesto-2026',
 
   // Qwen × GDPR Privacy Series
-  'qwen-local-gdpr-setup-guide-2026':           'qwen-local-gdpr-setup-guide-2026',
-  'gdpr-llm-risk-comparison-2026':              'gdpr-llm-risk-comparison-2026',
+  'qwen-local-gdpr-setup-guide':           'qwen-local-gdpr-setup-guide-2026',
+  'gdpr-llm-risk-comparison':              'gdpr-llm-risk-comparison-2026',
 
   // Qwen Vision
-  'run-qwen-vl-locally-2026':                   'run-qwen-vl-locally-2026',
+  'run-qwen-vl-locally':                   'run-qwen-vl-locally-2026',
 
   // Qwen China Sprint
-  'qwen-local-deployment-guide-2026':            'qwen-local-deployment-guide-2026',
+  'qwen-local-deployment-guide':            'qwen-local-deployment-guide-2026',
 
   // Inference Frameworks
   'xinference-llama-qwen-chatglm-mistral':       'xinference-llama-qwen-chatglm-mistral',
 
   // Commercial Sprint 2026-05-26 — 3 new revenue pages
   'alibaba-cloud-vs-tencent-cloud-gpu-ai':  'alibaba-cloud-vs-tencent-cloud-gpu-ai',
-  'best-gpu-for-llm-inference-under-500-2026':   'best-gpu-for-llm-inference-under-500-2026',
-  'local-llm-cost-calculator-build-vs-rent-2026': 'local-llm-cost-calculator-build-vs-rent-2026',
+  'best-gpu-for-llm-inference-under-500':   'best-gpu-for-llm-inference-under-500-2026',
+  'local-llm-cost-calculator-build-vs-rent': 'local-llm-cost-calculator-build-vs-rent-2026',
 
   // WWDC 2026 Apple on-device AI
   'apple-on-device-ai-vs-local-llms':             'apple-on-device-ai-vs-local-llms',
 
   // Saudi Arabia local-AI sprint 2026-06-14
-  'saudi-pdpl-data-sovereignty-local-ai-2026':    'saudi-pdpl-data-sovereignty-local-ai-2026',
-  'best-saudi-arabic-local-llms-allam-2026':      'best-saudi-arabic-local-llms-allam-2026',
+  'saudi-pdpl-data-sovereignty-local-ai':    'saudi-pdpl-data-sovereignty-local-ai-2026',
+  'best-saudi-arabic-local-llms-allam':      'best-saudi-arabic-local-llms-allam-2026',
 
   // Emerging memory tech 2026-06-15
   'mram-in-memory-computing-local-ai':            'mram-in-memory-computing-local-ai-2026',
 
   // Korea Hardware 2026-06-15
-  'galaxy-vs-iphone-on-device-ai-2026':           'galaxy-vs-iphone-on-device-ai-2026',
+  'galaxy-vs-iphone-on-device-ai':           'galaxy-vs-iphone-on-device-ai-2026',
   'galaxy-s26-local-ai-on-device-2026':           'galaxy-s26-local-ai-on-device-2026',
-  'hbm-memory-on-device-ai-samsung-sk-hynix-2026': 'hbm-memory-on-device-ai-samsung-sk-hynix-2026',
+  'hbm-memory-on-device-ai-samsung-sk-hynix': 'hbm-memory-on-device-ai-samsung-sk-hynix-2026',
   // Brazil Sprint 2026-06-14 — LGPD + Brazilian Portuguese
-  'local-llm-lgpd-compliance-brazil-2026':        'local-llm-lgpd-compliance-brazil-2026',
-  'best-local-llms-portuguese-language-2026':     'best-local-llms-portuguese-language-2026',
+  'local-llm-lgpd-compliance-brazil':        'local-llm-lgpd-compliance-brazil-2026',
+  'best-local-llms-portuguese-language':     'best-local-llms-portuguese-language-2026',
   // DeepSeek Series 2026-06-19
   'best-local-reasoning-model-deepseek-r1':  'best-local-reasoning-model-deepseek-r1',
-  'deepseek-local-china-data-privacy-2026':       'deepseek-local-china-data-privacy-2026',
+  'deepseek-local-china-data-privacy':       'deepseek-local-china-data-privacy-2026',
   // Dev-tool comparison sprint 2026-08-27
   'best-llm-api-gateway':                    'best-llm-api-gateway-2026',
   'best-ai-code-review-tools':               'best-ai-code-review-tools-2026',

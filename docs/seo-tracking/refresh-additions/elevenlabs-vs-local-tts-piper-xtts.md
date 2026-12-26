@@ -118,7 +118,7 @@
 - /de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Ein dedizierter Test des Coqui-TTS-Toolkits, einschließlich seines Pflegestatus.
 - /de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /de/power-local-llm/build-local-voice-assistant-2026
+- /de/power-local-llm/build-local-voice-assistant
 - /de/power-local-llm/local-whisper-stt-comparison
 - /de/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /de/local-llms/best-gpus-for-local-llms
@@ -189,7 +189,7 @@
 - /fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Un avis dédié au kit Coqui TTS, y compris son statut de maintenance.
 - /fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /fr/power-local-llm/build-local-voice-assistant-2026
+- /fr/power-local-llm/build-local-voice-assistant
 - /fr/power-local-llm/local-whisper-stt-comparison
 - /fr/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /fr/local-llms/best-gpus-for-local-llms
@@ -256,7 +256,7 @@
 - /zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Coqui TTS工具包的专门评测,包括其维护状态。
 - /zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /zh/power-local-llm/build-local-voice-assistant-2026
+- /zh/power-local-llm/build-local-voice-assistant
 - /zh/power-local-llm/local-whisper-stt-comparison
 - /zh/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /zh/local-llms/best-gpus-for-local-llms
@@ -324,7 +324,7 @@
 - /ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Coqui TTSツールキットの専用レビュー。保守状況も解説。
 - /ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /ja/power-local-llm/build-local-voice-assistant-2026
+- /ja/power-local-llm/build-local-voice-assistant
 - /ja/power-local-llm/local-whisper-stt-comparison
 - /ja/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /ja/local-llms/best-gpus-for-local-llms
@@ -396,7 +396,7 @@
 - /es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Un análisis dedicado del kit Coqui TTS, incluido su estado de mantenimiento.
 - /es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /es/power-local-llm/build-local-voice-assistant-2026
+- /es/power-local-llm/build-local-voice-assistant
 - /es/power-local-llm/local-whisper-stt-comparison
 - /es/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /es/local-llms/best-gpus-for-local-llms
@@ -468,7 +468,7 @@
 - /pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Uma análise dedicada ao kit Coqui TTS, incluindo seu status de manutenção.
 - /pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /pt/power-local-llm/build-local-voice-assistant-2026
+- /pt/power-local-llm/build-local-voice-assistant
 - /pt/power-local-llm/local-whisper-stt-comparison
 - /pt/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /pt/local-llms/best-gpus-for-local-llms
@@ -537,7 +537,7 @@
 - /ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Coqui TTS 툴킷에 대한 전용 리뷰로, 관리 상태도 포함합니다.
 - /ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /ko/power-local-llm/build-local-voice-assistant-2026
+- /ko/power-local-llm/build-local-voice-assistant
 - /ko/power-local-llm/local-whisper-stt-comparison
 - /ko/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /ko/local-llms/best-gpus-for-local-llms
@@ -606,7 +606,7 @@
 - /ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - مراجعة مخصصة لمجموعة أدوات Coqui TTS، بما في ذلك حالة صيانتها.
 - /ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /ar/power-local-llm/build-local-voice-assistant-2026
+- /ar/power-local-llm/build-local-voice-assistant
 - /ar/power-local-llm/local-whisper-stt-comparison
 - /ar/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /ar/local-llms/best-gpus-for-local-llms
@@ -740,7 +740,7 @@
 - /de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Ein dedizierter Test des Coqui-TTS-Toolkits, einschließlich seines Pflegestatus.
 - /de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /de/power-local-llm/build-local-voice-assistant-2026
+- /de/power-local-llm/build-local-voice-assistant
 - /de/power-local-llm/local-whisper-stt-comparison
 - /de/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /de/local-llms/best-gpus-for-local-llms
@@ -811,7 +811,7 @@
 - /fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Un avis dédié au kit Coqui TTS, y compris son statut de maintenance.
 - /fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /fr/power-local-llm/build-local-voice-assistant-2026
+- /fr/power-local-llm/build-local-voice-assistant
 - /fr/power-local-llm/local-whisper-stt-comparison
 - /fr/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /fr/local-llms/best-gpus-for-local-llms
@@ -878,7 +878,7 @@
 - /zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Coqui TTS工具包的专门评测,包括其维护状态。
 - /zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /zh/power-local-llm/build-local-voice-assistant-2026
+- /zh/power-local-llm/build-local-voice-assistant
 - /zh/power-local-llm/local-whisper-stt-comparison
 - /zh/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /zh/local-llms/best-gpus-for-local-llms
@@ -946,7 +946,7 @@
 - /ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Coqui TTSツールキットの専用レビュー。保守状況も解説。
 - /ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /ja/power-local-llm/build-local-voice-assistant-2026
+- /ja/power-local-llm/build-local-voice-assistant
 - /ja/power-local-llm/local-whisper-stt-comparison
 - /ja/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /ja/local-llms/best-gpus-for-local-llms
@@ -1018,7 +1018,7 @@
 - /es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Un análisis dedicado del kit Coqui TTS, incluido su estado de mantenimiento.
 - /es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /es/power-local-llm/build-local-voice-assistant-2026
+- /es/power-local-llm/build-local-voice-assistant
 - /es/power-local-llm/local-whisper-stt-comparison
 - /es/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /es/local-llms/best-gpus-for-local-llms
@@ -1090,7 +1090,7 @@
 - /pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Uma análise dedicada ao kit Coqui TTS, incluindo seu status de manutenção.
 - /pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /pt/power-local-llm/build-local-voice-assistant-2026
+- /pt/power-local-llm/build-local-voice-assistant
 - /pt/power-local-llm/local-whisper-stt-comparison
 - /pt/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /pt/local-llms/best-gpus-for-local-llms
@@ -1159,7 +1159,7 @@
 - /ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - Coqui TTS 툴킷에 대한 전용 리뷰로, 관리 상태도 포함합니다.
 - /ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /ko/power-local-llm/build-local-voice-assistant-2026
+- /ko/power-local-llm/build-local-voice-assistant
 - /ko/power-local-llm/local-whisper-stt-comparison
 - /ko/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /ko/local-llms/best-gpus-for-local-llms
@@ -1228,7 +1228,7 @@
 - /ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 - مراجعة مخصصة لمجموعة أدوات Coqui TTS، بما في ذلك حالة صيانتها.
 - /ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
-- /ar/power-local-llm/build-local-voice-assistant-2026
+- /ar/power-local-llm/build-local-voice-assistant
 - /ar/power-local-llm/local-whisper-stt-comparison
 - /ar/power-local-llm/local-multimodal-pipeline-voice-vision-text
 - /ar/local-llms/best-gpus-for-local-llms

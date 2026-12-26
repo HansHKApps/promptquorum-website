@@ -20,7 +20,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Privacy-conscious users downloading large open-weight LLMs',
     affiliateDisclosure: true,
     affiliatePage: true,
-    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm-2026',
+    parentArticle: '/power-local-llm/best-vpn-ai-privacy-local-llm',
     siblingBites: ['is-deepseek-gdpr-safe', 'is-qwen-gdpr-compliant'],
     is_living_page: false,
     leadAnswerBlock:

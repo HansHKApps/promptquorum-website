@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'MacBook owners considering an eGPU to accelerate Ollama',
     affiliateDisclosure: true,
     affiliatePage: true,
-    parentArticle: '/local-llms/apple-silicon-local-llm-guide-2026',
+    parentArticle: '/local-llms/apple-silicon-local-llm-guide',
     siblingBites: ['mac-mini-m4-local-llm', 'best-budget-ai-laptop-under-1000'],
     is_living_page: false,
     leadAnswerBlock:
@@ -221,7 +221,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Related Reading',
         items: [
           '[Is the Mac Mini M4 Good for Local LLMs?](/prompt-bites/mac-mini-m4-local-llm) — the desktop counterpart with the same architecture',
-          '[Best GPU Buying Guide for Local LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) — for the separate-NVIDIA-system path',
+          '[Best GPU Buying Guide for Local LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm) — for the separate-NVIDIA-system path',
           '[Best Budget AI Laptop Under $1,000](/prompt-bites/best-budget-ai-laptop-under-1000) — non-Apple alternatives at the entry tier',
           '[Best Mini PC for Local LLM](/prompt-bites/best-mini-pc-for-local-llm) — desktop mini PCs vs MacBook unified memory',
         ],
@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Ist der Mac Mini M4 gut für lokale LLMs?](/de/prompt-bites/mac-mini-m4-local-llm) — das Desktop-Pendant mit derselben Architektur',
-          '[GPU-Kaufberatung für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — für den Weg zum separaten NVIDIA-System',
+          '[GPU-Kaufberatung für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm) — für den Weg zum separaten NVIDIA-System',
           '[Bestes Budget-AI-Laptop unter 1.000 $](/de/prompt-bites/best-budget-ai-laptop-under-1000) — Nicht-Apple-Alternativen im Einstiegsbereich',
           '[Bester Mini-PC für lokales LLM](/de/prompt-bites/best-mini-pc-for-local-llm) — Desktop-Mini-PCs vs MacBook Unified Memory',
         ],
@@ -671,7 +671,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Le Mac Mini M4 est-il bon pour les LLM locaux ?](/fr/prompt-bites/mac-mini-m4-local-llm) — l\'équivalent desktop avec la même architecture',
-          '[Guide d\'achat GPU pour LLM local 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — pour la voie du système NVIDIA séparé',
+          '[Guide d\'achat GPU pour LLM local 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — pour la voie du système NVIDIA séparé',
           '[Meilleur laptop AI budget sous 1 000 $](/fr/prompt-bites/best-budget-ai-laptop-under-1000) — alternatives non-Apple à l\'entrée de gamme',
           '[Meilleur mini-PC pour LLM local](/fr/prompt-bites/best-mini-pc-for-local-llm) — mini-PC desktop vs mémoire unifiée du MacBook',
         ],
@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '関連記事',
         items: [
           '[Mac Mini M4はローカルLLMに向いている？](/ja/prompt-bites/mac-mini-m4-local-llm) — 同じアーキテクチャのデスクトップ版',
-          '[2026年ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 別のNVIDIAシステムを選ぶ場合の経路',
+          '[2026年ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — 別のNVIDIAシステムを選ぶ場合の経路',
           '[1,000ドル以下のベストAI予算ラップトップ](/ja/prompt-bites/best-budget-ai-laptop-under-1000) — Apple以外のエントリー層代替',
           '[ローカルLLM向けベストミニPC](/ja/prompt-bites/best-mini-pc-for-local-llm) — デスクトップミニPCとMacBookのユニファイドメモリ比較',
         ],
@@ -1121,7 +1121,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '延伸阅读',
         items: [
           '[Mac Mini M4适合本地LLM吗？](/zh/prompt-bites/mac-mini-m4-local-llm) — 同架构的桌面版',
-          '[2026本地LLM GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 独立NVIDIA系统路线',
+          '[2026本地LLM GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm) — 独立NVIDIA系统路线',
           '[1,000美元以下最佳AI预算笔记本](/zh/prompt-bites/best-budget-ai-laptop-under-1000) — 入门层级的非Apple替代',
           '[本地LLM最佳迷你PC](/zh/prompt-bites/best-mini-pc-for-local-llm) — 桌面迷你PC与MacBook统一内存对比',
         ],
@@ -1346,7 +1346,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'قراءة ذات صلة',
         items: [
           '[هل Mac Mini M4 جيد للنماذج اللغوية الكبيرة المحلية؟](/ar/prompt-bites/mac-mini-m4-local-llm) — المكافئ المكتبي بنفس البنية المعمارية',
-          '[دليل شراء GPU لنماذج اللغة المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — لمسار نظام NVIDIA المنفصل',
+          '[دليل شراء GPU لنماذج اللغة المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm) — لمسار نظام NVIDIA المنفصل',
           '[أفضل حاسب محمول للذكاء الاصطناعي بأقل من 1,000 دولار](/ar/prompt-bites/best-budget-ai-laptop-under-1000) — البدائل غير التابعة لـ Apple في الفئة الدنيا',
           '[أفضل حاسب مصغر للنماذج اللغوية الكبيرة المحلية](/ar/prompt-bites/best-mini-pc-for-local-llm) — الحاسبات المصغرة المكتبية مقابل الذاكرة الموحدة لـ MacBook',
         ],
@@ -1571,7 +1571,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[¿Es el Mac Mini M4 bueno para LLMs locales?](/es/prompt-bites/mac-mini-m4-local-llm) — el equivalente de escritorio con la misma arquitectura',
-          '[Guía de compra de GPU para LLMs locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — para la vía del sistema NVIDIA aparte',
+          '[Guía de compra de GPU para LLMs locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm) — para la vía del sistema NVIDIA aparte',
           '[Mejor portátil AI económico por menos de $1,000](/es/prompt-bites/best-budget-ai-laptop-under-1000) — alternativas no Apple en el nivel de entrada',
           '[Mejor mini PC para LLM local](/es/prompt-bites/best-mini-pc-for-local-llm) — mini PCs de escritorio vs memoria unificada del MacBook',
         ],
@@ -1796,7 +1796,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[O Mac Mini M4 é bom para LLMs locais?](/pt/prompt-bites/mac-mini-m4-local-llm) — o equivalente desktop com a mesma arquitetura',
-          '[Guia de compra de GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — para o caminho do sistema NVIDIA separado',
+          '[Guia de compra de GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — para o caminho do sistema NVIDIA separado',
           '[Melhor notebook IA econômico por menos de $1.000](/pt/prompt-bites/best-budget-ai-laptop-under-1000) — alternativas não Apple na faixa de entrada',
           '[Melhor mini PC para LLM local](/pt/prompt-bites/best-mini-pc-for-local-llm) — mini PCs desktop vs Unified Memory do MacBook',
         ],
@@ -2021,7 +2021,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[Mac Mini M4가 로컬 LLM에 적합합니까?](/ko/prompt-bites/mac-mini-m4-local-llm) — 동일한 아키텍처를 갖춘 데스크탑 동등 제품',
-          '[2026 로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 별도의 NVIDIA 시스템 경로를 위한 자료',
+          '[2026 로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — 별도의 NVIDIA 시스템 경로를 위한 자료',
           '[1,000달러 미만의 최고의 저렴한 AI 노트북](/ko/prompt-bites/best-budget-ai-laptop-under-1000) — 엔트리 레벨의 Apple 이외 대안',
           '[로컬 LLM을 위한 최고의 미니 PC](/ko/prompt-bites/best-mini-pc-for-local-llm) — 데스크탑 미니 PC 대 MacBook 통합 메모리',
         ],

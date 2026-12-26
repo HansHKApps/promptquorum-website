@@ -79,7 +79,7 @@
 - Work out the VRAM the model needs (a Llama 3.3 70B Q4_K_M file is about 42.5 GB per [Hugging Face](https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-GGUF)), pick the same GPU variant at each provider, multiply the rate by your hours, then add storage and data transfer. Check at least one fixed
 - [Runpod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing) — fixed list rates vs marketplace offers
 - [Cheapest Ways to Run a 70B Model Locally](/prompt-bites/cheapest-way-to-run-70b-model-locally) — price against speed, plus rental hours that equal each purchase price
-- [EU GDPR Cloud GPU: Hetzner vs Scaleway vs OVHcloud](/local-llms/eu-cloud-gpu-gdpr-2026) — data location and EU providers
+- [EU GDPR Cloud GPU: Hetzner vs Scaleway vs OVHcloud](/local-llms/eu-cloud-gpu-gdpr) — data location and EU providers
 - Provider write-ups: [cloud GPU providers compared](/power-local-llm/best-cloud-gpu-providers), [Runpod review](/power-local-llm/runpod-review), [Vast.ai review](/power-local-llm/vast-ai-review), [Clore.ai review](/power-local-llm/clore-ai-review), [Novita AI review](/power-local-llm/novita-ai-review
 - Cloud-GPU-Kosten pro Stunde: Runpod nennt RTX 4090 mit 0,89 $, A100 80 GB 2,09-2,19 $, H100 2,89-4,39 $; Lambda H100 3,79-4,89 $. Gelesen 2026-12-23.
 - Cloud-GPU-Kosten pro Stunde laut den Preisseiten der Anbieter: Runpod, Lambda, DigitalOcean und Marktplatz-Angebote. Preise gelesen am 2026-12-23.
@@ -163,9 +163,9 @@
 - [Runpod vs Vast.ai: Preise im Vergleich](/de/prompt-bites/runpod-vs-vastai-pricing) — feste Listenpreise gegen Marktplatz-Angebote
 - [Die günstigsten Wege, ein 70B-Modell lokal zu betreiben](/de/prompt-bites/cheapest-way-to-run-70b-model-locally) — Preis gegen Geschwindigkeit, plus Mietstunden, die jedem Kaufpreis entsprechen
 - [Beste GPU unter 600 $ für lokale LLMs](/de/prompt-bites/best-gpu-under-600-local-llm) — Entscheidungshilfe Kaufen oder Mieten
-- [GPU-Kaufratgeber für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — Überblick über den Hardwarekauf
+- [GPU-Kaufratgeber für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm) — Überblick über den Hardwarekauf
 - [Lokales LLM vs. Cloud-GPU: Kosten](/de/local-llms/local-llm-vs-cloud-gpu-cost) — Break-even-Stunden und Kosten pro Token
-- [EU-DSGVO-Cloud-GPU: Hetzner vs Scaleway vs OVHcloud](/de/local-llms/eu-cloud-gpu-gdpr-2026) — Datenstandort und EU-Anbieter
+- [EU-DSGVO-Cloud-GPU: Hetzner vs Scaleway vs OVHcloud](/de/local-llms/eu-cloud-gpu-gdpr) — Datenstandort und EU-Anbieter
 - Anbieterporträts: [Vergleich der Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers), [Runpod-Rezension](/de/power-local-llm/runpod-review), [Vast.ai-Rezension](/de/power-local-llm/vast-ai-review), [Clore.ai-Rezension](/de/power-local-llm/clore-ai-review), [Novita-AI-Rezension](/de/pow
 - Coût horaire d\'un GPU cloud : Runpod indique la RTX 4090 à 0,89 $, l\'A100 80 GB à 2,09-2,19 $, la H100 à 2,89-4,39 $. Tarifs lus le 2026-12-23.
 - Coût horaire d\'un GPU cloud d\'après les pages de tarifs des fournisseurs : Runpod, Lambda, DigitalOcean et offres de marketplaces. Tarifs lus le 2026-12-23.
@@ -250,9 +250,9 @@
 - [Runpod vs Vast.ai : comparaison des prix](/fr/prompt-bites/runpod-vs-vastai-pricing) — tarifs affichés contre offres de marketplace
 - [Les moyens les moins chers d\'exécuter un modèle 70B en local](/fr/prompt-bites/cheapest-way-to-run-70b-model-locally) — prix contre vitesse, plus les heures de location équivalentes à chaque prix d\'achat
 - [Meilleur GPU à moins de 600 $ pour LLM locaux](/fr/prompt-bites/best-gpu-under-600-local-llm) — aide à la décision achat ou location
-- [Guide d\'achat de GPU pour LLM locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — vue d\'ensemble de l\'achat de matériel
+- [Guide d\'achat de GPU pour LLM locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — vue d\'ensemble de l\'achat de matériel
 - [LLM local vs GPU cloud : coûts](/fr/local-llms/local-llm-vs-cloud-gpu-cost) — heures de point mort et coût par token
-- [GPU cloud, RGPD et UE : Hetzner vs Scaleway vs OVHcloud](/fr/local-llms/eu-cloud-gpu-gdpr-2026) — emplacement des données et fournisseurs de l\'UE
+- [GPU cloud, RGPD et UE : Hetzner vs Scaleway vs OVHcloud](/fr/local-llms/eu-cloud-gpu-gdpr) — emplacement des données et fournisseurs de l\'UE
 - Présentations des fournisseurs : [comparaison des fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers), [avis sur Runpod](/fr/power-local-llm/runpod-review), [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review), [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review), [avis su
 - クラウドGPUの時間料金：RunpodはRTX 4090を$0.89、A100 80 GBを$2.09-2.19、H100を$2.89-4.39と掲載。Lambdaも比較。2026-12-23に読み取りました。
 - 各社の料金ページで見るクラウドGPUの時間料金：Runpod、Lambda、DigitalOcean、マーケットプレイスの掲載価格。2026-12-23に読み取りました。
@@ -288,7 +288,7 @@
 - <strong>時間料金は、時間数を掛けて初めて予算になります。</strong>表は上のRunpodの掲載料金から計算した値で、見積もりではありません。240時間は1日8時間を30日間と仮定した値、730時間は24時間稼働の1か月です。
 - ジョブ単位：A100 PCIeで20時間のファインチューニングを$2.09/時間で行うと、ストレージを除いて$41.80です（計算）。
 - 購入かレンタルか：購入価格を時間料金で割ります。仮に$1,000で購入する場合、$0.89/時間なら約1,124時間に相当します（電気代、再販価値、ストレージは除く）。詳しくは[ローカルLLMとクラウドGPUのコスト比較](/ja/local-llms/local-llm-vs-cloud-gpu-cost)を参照してください。
-- <strong>米国外の事業者は、現地通貨で課金し、データセンターの所在地を示していることが多くあります。</strong>以下の数値は各社のページから2026年12月23日に読み取ったもので、税の扱いはページに記載がある場合のみ示しています。データを特定の地域に置く必要がある場合、所在地の判断はご自身の法的助言に従ってください。[EU GDPRとクラウドGPU：Hetzner・Scaleway・OVHcloud](/ja/local-llms/eu-cloud-gpu-gdpr-2026)も参照してください（法的助言ではありません）。
+- <strong>米国外の事業者は、現地通貨で課金し、データセンターの所在地を示していることが多くあります。</strong>以下の数値は各社のページから2026年12月23日に読み取ったもので、税の扱いはページに記載がある場合のみ示しています。データを特定の地域に置く必要がある場合、所在地の判断はご自身の法的助言に従ってください。[EU GDPRとクラウドGPU：Hetzner・Scaleway・OVHcloud](/ja/local-llms/eu-cloud-gpu-gdpr)も参照してください（法的助言ではありません）。
 - 日本：[さくらインターネット](https://ai.sakura.ad.jp/gpu/)は、高火力DOKを0.016円/秒（57.6円/時間）から、税込、秒単位課金で掲載しており、V100とH100のモデルがあります。高火力VRTは481円/時間から、時間単位課金です。
 - ドイツ：[Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/)は、RTX PRO 4000 Blackwell SFF（24 GB）搭載の専用サーバーで、月額€214.00または1時間あたり€0.3429（いずれも付加価値税別）、ほかに初期費用€209です。
 - 欧州：[Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)は、A100 80 GBを€2.019/時間から（順番待ち）、A40を€0.685/時間、A10を€0.443/時間で掲載しています。ページに税の扱いの記載はありません。
@@ -318,9 +318,9 @@
 - [RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — 固定の掲載料金とマーケットプレイスのオファー
 - [70Bモデルをローカルで動かす最も安い方法](/ja/prompt-bites/cheapest-way-to-run-70b-model-locally) — 価格と速度、購入価格に相当するレンタル時間
 - [ローカルLLM向け600ドル以下のGPU](/ja/prompt-bites/best-gpu-under-600-local-llm) — 購入かレンタルかの判断材料
-- [ローカルLLM向けGPU購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — ハードウェア購入の全体像
+- [ローカルLLM向けGPU購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — ハードウェア購入の全体像
 - [ローカルLLMとクラウドGPUのコスト比較](/ja/local-llms/local-llm-vs-cloud-gpu-cost) — 損益分岐の時間とトークンあたりのコスト
-- [EU GDPRとクラウドGPU：Hetzner・Scaleway・OVHcloud](/ja/local-llms/eu-cloud-gpu-gdpr-2026) — データの所在地とEUの事業者
+- [EU GDPRとクラウドGPU：Hetzner・Scaleway・OVHcloud](/ja/local-llms/eu-cloud-gpu-gdpr) — データの所在地とEUの事業者
 - 各サービスの詳細：[クラウドGPU事業者の比較](/ja/power-local-llm/best-cloud-gpu-providers)、[Runpodのレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiのレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiのレビュー](/ja/power-local-llm/clore-ai-review)、[Novita AIのレビュー](/ja/power-local-llm/novita-ai-review)、[Vultr・DigitalOcean・U
 - 云GPU每小时价格：Runpod标价RTX 4090 $0.89、A100 80 GB $2.09-2.19、H100 $2.89-4.39；Lambda H100 $3.79-4.89。读取于2026-12-23。
 - 依据各供应商价格页的云GPU每小时价格：Runpod、Lambda、DigitalOcean及市场平台挂牌价。价格读取于2026-12-23。
@@ -353,7 +353,7 @@
 - <strong>每小时价格乘以小时数，才成为预算。</strong>下表是根据上面的Runpod标价算出的结果，不是报价：240小时按每天8小时、共30天假设，730小时是全天运行的一个月。
 - 按任务：在A100 PCIe上以$2.09/小时进行20小时微调，不含存储为$41.80（计算）。
 - 买还是租：用购买价格除以每小时价格。假设购买价为$1,000，按$0.89/小时约相当于1,124小时，不计电费、转售价值和存储；参见[本地LLM与云GPU成本对比](/zh/local-llms/local-llm-vs-cloud-gpu-cost)。
-- <strong>美国以外的供应商常以本地货币计费，并注明数据中心所在地。</strong>以下数字来自各供应商自己的页面，读取于2026年12月23日；页面注明增值税处理方式的，照其所述标出。如果数据必须留在某个地区，所在地属于你自己的法律咨询范围；另见[欧盟GDPR云GPU：Hetzner、Scaleway与OVHcloud对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026)（不构成法律意见）。
+- <strong>美国以外的供应商常以本地货币计费，并注明数据中心所在地。</strong>以下数字来自各供应商自己的页面，读取于2026年12月23日；页面注明增值税处理方式的，照其所述标出。如果数据必须留在某个地区，所在地属于你自己的法律咨询范围；另见[欧盟GDPR云GPU：Hetzner、Scaleway与OVHcloud对比](/zh/local-llms/eu-cloud-gpu-gdpr)（不构成法律意见）。
 - 德国：[Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/)是搭载RTX PRO 4000 Blackwell SFF（24 GB）的专用服务器，每月€214.00或每小时€0.3429（均不含增值税），另有€209的一次性开通费。
 - 欧洲：[Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)列出A100 80 GB起价€2.019/小时（需排队等候）、A40为€0.685/小时、A10为€0.443/小时；页面没有说明增值税处理方式。
 - 日本：[Sakura Internet（さくらインターネット）](https://ai.sakura.ad.jp/gpu/)列出高火力DOK起价¥0.016/秒（¥57.6/小时），含税，按秒计费，提供V100和H100型号；高火力VRT起价¥481/小时，按小时计费。
@@ -379,9 +379,9 @@
 - [Runpod与Vast.ai价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing) — 固定标价与市场平台报价
 - [本地运行70B模型最省钱的方式](/zh/prompt-bites/cheapest-way-to-run-70b-model-locally) — 价格与速度，以及相当于各购买价格的租用小时数
 - [600美元以下适合本地LLM的GPU](/zh/prompt-bites/best-gpu-under-600-local-llm) — 买还是租的决策参考
-- [本地LLM的GPU选购指南2026](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 硬件选购总览
+- [本地LLM的GPU选购指南2026](/zh/power-local-llm/best-gpu-buying-guide-local-llm) — 硬件选购总览
 - [本地LLM与云GPU成本对比](/zh/local-llms/local-llm-vs-cloud-gpu-cost) — 回本小时数与每token成本
-- [欧盟GDPR云GPU：Hetzner、Scaleway与OVHcloud对比](/zh/local-llms/eu-cloud-gpu-gdpr-2026) — 数据所在地与欧盟供应商
+- [欧盟GDPR云GPU：Hetzner、Scaleway与OVHcloud对比](/zh/local-llms/eu-cloud-gpu-gdpr) — 数据所在地与欧盟供应商
 - 服务商介绍：[云GPU供应商对比](/zh/power-local-llm/best-cloud-gpu-providers)、[Runpod点评](/zh/power-local-llm/runpod-review)、[Vast.ai点评](/zh/power-local-llm/vast-ai-review)、[Clore.ai点评](/zh/power-local-llm/clore-ai-review)、[Novita AI点评](/zh/power-local-llm/novita-ai-review)和[Vultr、DigitalOcean与UpCloud GPU对比](/zh/p
 - Custo de GPU na nuvem por hora: Runpod lista RTX 4090 a US$ 0,89, A100 80 GB a US$ 2,09-2,19, H100 a US$ 2,89-4,39. Preços lidos em 2026-12-23.
 - Custo de GPU na nuvem por hora segundo as páginas de preços dos provedores: Runpod, Lambda, DigitalOcean e ofertas de marketplaces. Preços lidos em 2026-12-23.
@@ -465,9 +465,9 @@
 - [Runpod vs Vast.ai: comparação de preços](/pt/prompt-bites/runpod-vs-vastai-pricing) — preços de tabela fixos versus ofertas de marketplace
 - [As formas mais baratas de rodar um modelo 70B localmente](/pt/prompt-bites/cheapest-way-to-run-70b-model-locally) — preço versus velocidade, mais as horas de aluguel equivalentes a cada preço de compra
 - [Melhor GPU até US$ 600 para LLMs locais](/pt/prompt-bites/best-gpu-under-600-local-llm) — contexto para decidir entre comprar e alugar
-- [Guia de compra de GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — visão geral da compra de hardware
+- [Guia de compra de GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — visão geral da compra de hardware
 - [LLM local vs GPU na nuvem: custos](/pt/local-llms/local-llm-vs-cloud-gpu-cost) — horas de ponto de equilíbrio e custo por token
-- [GPU na nuvem na UE e GDPR: Hetzner vs Scaleway vs OVHcloud](/pt/local-llms/eu-cloud-gpu-gdpr-2026) — localização dos dados e provedores da UE
+- [GPU na nuvem na UE e GDPR: Hetzner vs Scaleway vs OVHcloud](/pt/local-llms/eu-cloud-gpu-gdpr) — localização dos dados e provedores da UE
 - Provedores em detalhe: [comparação de provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers), [análise da Runpod](/pt/power-local-llm/runpod-review), [análise da Vast.ai](/pt/power-local-llm/vast-ai-review), [análise da Clore.ai](/pt/power-local-llm/clore-ai-review), [análise da N
 - Costo de GPU en la nube por hora: Runpod indica RTX 4090 a 0,89 $, A100 80 GB a 2,09-2,19 $, H100 a 2,89-4,39 $. Precios leídos el 2026-12-23.
 - Costo de GPU en la nube por hora según las páginas de precios de los proveedores: Runpod, Lambda, DigitalOcean y ofertas de marketplaces. Precios leídos el 2026-12-23.
@@ -556,9 +556,9 @@
 - [Runpod vs Vast.ai: comparación de precios](/es/prompt-bites/runpod-vs-vastai-pricing) — precios de lista fijos frente a ofertas de marketplace
 - [Las formas más baratas de ejecutar un modelo 70B en local](/es/prompt-bites/cheapest-way-to-run-70b-model-locally) — precio frente a velocidad, más las horas de alquiler equivalentes a cada precio de compra
 - [Mejor GPU por menos de 600 $ para LLM locales](/es/prompt-bites/best-gpu-under-600-local-llm) — contexto para decidir entre comprar y alquilar
-- [Guía de compra de GPU para LLM locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — visión general de la compra de hardware
+- [Guía de compra de GPU para LLM locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm) — visión general de la compra de hardware
 - [LLM local vs GPU en la nube: costes](/es/local-llms/local-llm-vs-cloud-gpu-cost) — horas de punto de equilibrio y coste por token
-- [GPU en la nube en la UE y RGPD: Hetzner vs Scaleway vs OVHcloud](/es/local-llms/eu-cloud-gpu-gdpr-2026) — ubicación de los datos y proveedores de la UE
+- [GPU en la nube en la UE y RGPD: Hetzner vs Scaleway vs OVHcloud](/es/local-llms/eu-cloud-gpu-gdpr) — ubicación de los datos y proveedores de la UE
 - Proveedores en detalle: [comparación de proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers), [reseña de Runpod](/es/power-local-llm/runpod-review), [reseña de Vast.ai](/es/power-local-llm/vast-ai-review), [reseña de Clore.ai](/es/power-local-llm/clore-ai-review), [reseña de 
 - تكلفة ⁨GPU⁩ السحابية في الساعة: تعرض ⁨Runpod⁩ بطاقة ⁨RTX 4090⁩ بـ⁨$0.89⁩ وبطاقة ⁨H100⁩ بـ⁨$2.89-4.39⁩ وتعرض ⁨Lambda⁩ بطاقة ⁨H100⁩ بـ⁨$3.79-4.89⁩.
 - تكلفة ⁨GPU⁩ السحابية في الساعة وفق صفحات أسعار المزوّدين: ⁨Runpod⁩ و⁨Lambda⁩ و⁨DigitalOcean⁩ وعروض الأسواق. الأسعار قُرئت في 2026-12-23.
@@ -649,9 +649,9 @@
 - [مقارنة أسعار ⁨Runpod⁩ و⁨Vast.ai⁩](/ar/prompt-bites/runpod-vs-vastai-pricing) — أسعار معلنة ثابتة مقابل عروض الأسواق
 - [أرخص الطرق لتشغيل نموذج ⁨70B⁩ محليًا](/ar/prompt-bites/cheapest-way-to-run-70b-model-locally) — السعر مقابل السرعة، وساعات الاستئجار المعادلة لكل سعر شراء
 - [أفضل ⁨GPU⁩ بأقل من 600 دولار لنماذج ⁨LLM⁩ المحلية](/ar/prompt-bites/best-gpu-under-600-local-llm) — سياق لقرار الشراء أو الاستئجار
-- [دليل شراء ⁨GPU⁩ لنماذج ⁨LLM⁩ المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — نظرة عامة على شراء العتاد
+- [دليل شراء ⁨GPU⁩ لنماذج ⁨LLM⁩ المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm) — نظرة عامة على شراء العتاد
 - [تكلفة ⁨LLM⁩ المحلي مقابل ⁨GPU⁩ السحابية](/ar/local-llms/local-llm-vs-cloud-gpu-cost) — ساعات التعادل والتكلفة لكل ⁨token⁩
-- [⁨GPU⁩ السحابية في الاتحاد الأوروبي و⁨GDPR⁩: ⁨Hetzner⁩ مقابل ⁨Scaleway⁩ مقابل ⁨OVHcloud⁩](/ar/local-llms/eu-cloud-gpu-gdpr-2026) — موقع البيانات ومزوّدو الاتحاد الأوروبي
+- [⁨GPU⁩ السحابية في الاتحاد الأوروبي و⁨GDPR⁩: ⁨Hetzner⁩ مقابل ⁨Scaleway⁩ مقابل ⁨OVHcloud⁩](/ar/local-llms/eu-cloud-gpu-gdpr) — موقع البيانات ومزوّدو الاتحاد الأوروبي
 - المزوّدون بالتفصيل: [مقارنة مزوّدي ⁨GPU⁩ السحابية](/ar/power-local-llm/best-cloud-gpu-providers) و[مراجعة ⁨Runpod⁩](/ar/power-local-llm/runpod-review) و[مراجعة ⁨Vast.ai⁩](/ar/power-local-llm/vast-ai-review) و[مراجعة ⁨Clore.ai⁩](/ar/power-local-llm/clore-ai-review) و[مراجعة ⁨Novita AI⁩](/ar/power-loc
 - Runpod는 RTX 4090을 $0.89, A100 80 GB를 $2.09-2.19, H100을 $2.89-4.39로 게시합니다. 2026-12-23에 읽었습니다.
 - 각 사 가격 페이지로 본 클라우드 GPU 시간당 가격: Runpod, Lambda, DigitalOcean, 마켓플레이스 등록 가격. 2026-12-23에 읽었습니다.
@@ -688,7 +688,7 @@
 - 작업별: A100 PCIe에서 20시간 파인튜닝을 시간당 $2.09로 돌리면 스토리지를 제외하고 $41.80입니다(계산).
 - 구매할지 임대할지: 구매 가격을 시간당 가격으로 나눕니다. 가상의 $1,000 구매는 시간당 $0.89에서 약 1,124시간에 해당하며, 전기료, 재판매 가치, 스토리지는 제외한 값입니다. [로컬 LLM과 클라우드 GPU 비용 비교](/ko/local-llms/local-llm-vs-cloud-gpu-cost)를 참고하십시오.
 - 한국·일본·유럽: 현지 통화로 청구하는 사업자
-- <strong>미국 밖의 사업자는 현지 통화로 청구하고 데이터센터 위치를 밝히는 경우가 많습니다.</strong> 아래 수치는 각 사업자의 페이지에서 2026년 12월 23일에 읽은 것이며, 부가가치세 처리는 페이지에 명시된 경우에만 적었습니다. 데이터를 특정 지역에 두어야 한다면 위치 판단은 본인의 법률 자문 사항입니다. [EU GDPR 클라우드 GPU: Hetzner·Scaleway·OVHcloud 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026)도 참고하십시오(법률 자문이 아닙니다).
+- <strong>미국 밖의 사업자는 현지 통화로 청구하고 데이터센터 위치를 밝히는 경우가 많습니다.</strong> 아래 수치는 각 사업자의 페이지에서 2026년 12월 23일에 읽은 것이며, 부가가치세 처리는 페이지에 명시된 경우에만 적었습니다. 데이터를 특정 지역에 두어야 한다면 위치 판단은 본인의 법률 자문 사항입니다. [EU GDPR 클라우드 GPU: Hetzner·Scaleway·OVHcloud 비교](/ko/local-llms/eu-cloud-gpu-gdpr)도 참고하십시오(법률 자문이 아닙니다).
 - 한국: [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer)는 L40S 48 GB 서버를 시간당 4,309원, L4 24 GB 서버를 시간당 1,447원으로 게시합니다(부가가치세 별도).
 - 일본: [Sakura Internet(さくらインターネット)](https://ai.sakura.ad.jp/gpu/)은 高火力DOK를 초당 0.016엔(시간당 57.6엔)부터, 세금 포함, 초 단위 청구로 게시하며 V100과 H100 모델이 있습니다. 高火力VRT는 시간당 481엔부터이며 시간 단위로 청구합니다.
 - 독일: [Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/)는 RTX PRO 4000 Blackwell SFF(24 GB)를 탑재한 전용 서버로, 월 €214.00 또는 시간당 €0.3429(모두 부가가치세 별도)이며 일회성 설치비 €209가 별도입니다.
@@ -719,7 +719,7 @@
 - [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 고정 게시 가격과 마켓플레이스 제안
 - [70B 모델을 로컬에서 돌리는 가장 저렴한 방법](/ko/prompt-bites/cheapest-way-to-run-70b-model-locally) — 가격과 속도, 각 구매 가격에 해당하는 임대 시간
 - [로컬 LLM용 600달러 이하 GPU](/ko/prompt-bites/best-gpu-under-600-local-llm) — 구매 대 임대 판단 자료
-- [로컬 LLM용 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 하드웨어 구매 전체 개요
+- [로컬 LLM용 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — 하드웨어 구매 전체 개요
 - [로컬 LLM과 클라우드 GPU 비용 비교](/ko/local-llms/local-llm-vs-cloud-gpu-cost) — 손익분기 시간과 토큰당 비용
-- [EU GDPR 클라우드 GPU: Hetzner·Scaleway·OVHcloud 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026) — 데이터 위치와 EU 사업자
+- [EU GDPR 클라우드 GPU: Hetzner·Scaleway·OVHcloud 비교](/ko/local-llms/eu-cloud-gpu-gdpr) — 데이터 위치와 EU 사업자
 - 서비스별 자세한 내용: [클라우드 GPU 사업자 비교](/ko/power-local-llm/best-cloud-gpu-providers), [Runpod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review), [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review), [Vultr·DigitalOcea

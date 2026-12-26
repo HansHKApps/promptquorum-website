@@ -48,7 +48,7 @@
 - [Stable release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — installer files and release date, checked 18 December 2026.
 - [Tolaria privacy policy](https://tolaria.md/privacy) — Android app only, last updated 15 December 2026, checked 18 December 2026.
 - [Obsidian pricing](https://obsidian.md/pricing) and [license overview](https://obsidian.md/license) — used for the comparison, checked 18 December 2026.
-- [Local LLMs with Obsidian](/power-local-llm/local-llm-with-obsidian-2026) — how to use local models with a Markdown vault in Obsidian.
+- [Local LLMs with Obsidian](/power-local-llm/local-llm-with-obsidian) — how to use local models with a Markdown vault in Obsidian.
 - Productivity & Knowledge Tools
 - Tolaria-App: Markdown-Notizen mit Git, MCP und KI
 - Tolaria ist eine kostenlose Open-Source-Desktop-App von Luca, dem Gründer von Refactoring, die Markdown-Notizen als einfache Dateien in einem Git-Tresor (Vault) verwaltet und sie an KI-Coding-Agenten oder an lokale und gehostete Modelle weitergeben kann. Diese Rezension stützt sich auf die [Website]
@@ -97,7 +97,7 @@
 - [Stable-Release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — Installationsdateien und Veröffentlichungsdatum, geprüft am 18. Dezember 2026.
 - [Datenschutzerklärung von Tolaria](https://tolaria.md/privacy) — nur Android-App, zuletzt aktualisiert am 15. Dezember 2026, geprüft am 18. Dezember 2026.
 - [Obsidian-Preise](https://obsidian.md/de/pricing) und [Lizenzübersicht](https://obsidian.md/de/license) — für den Vergleich genutzt, geprüft am 18. Dezember 2026.
-- [Lokale LLMs mit Obsidian](/de/power-local-llm/local-llm-with-obsidian-2026) — lokale Modelle mit einem Markdown-Vault in Obsidian nutzen.
+- [Lokale LLMs mit Obsidian](/de/power-local-llm/local-llm-with-obsidian) — lokale Modelle mit einem Markdown-Vault in Obsidian nutzen.
 - Productivity & Knowledge Tools
 - Tolaria es una aplicación de escritorio gratuita y de código abierto, creada por Luca, fundador de Refactoring, que guarda tus notas Markdown como archivos simples en un vault gestionado con Git y puede entregarlas a agentes de código con IA o a modelos locales y alojados. Esta reseña se basa en el 
 - **Tolaria (versión estable 2026.12.4) es una app de escritorio gratuita y de código abierto que guarda notas Markdown como archivos simples, con historial Git y agentes o modelos de IA opcionales.** No incluye modelo ni exige cuenta; no la hemos probado.
@@ -144,7 +144,7 @@
 - [Versión estable v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — archivos de instalación y fecha de publicación, consultada el 18 de diciembre de 2026.
 - [Política de privacidad de Tolaria](https://tolaria.md/privacy) — solo la app de Android, actualizada por última vez el 15 de diciembre de 2026, consultada el 18 de diciembre de 2026.
 - [Precios de Obsidian](https://obsidian.md/es/pricing) y [resumen de licencias](https://obsidian.md/es/license) — usados para la comparación, consultados el 18 de diciembre de 2026.
-- [LLM locales con Obsidian](/es/power-local-llm/local-llm-with-obsidian-2026) — cómo usar modelos locales con un vault Markdown en Obsidian.
+- [LLM locales con Obsidian](/es/power-local-llm/local-llm-with-obsidian) — cómo usar modelos locales con un vault Markdown en Obsidian.
 - Productivity & Knowledge Tools
 - Tolaria : avis sur les notes Markdown open source avec Git et IA
 - Tolaria : avis sur ces notes Markdown avec Git et IA
@@ -196,7 +196,7 @@
 - [Politique de confidentialité de Tolaria](https://tolaria.md/privacy) — application Android seulement, mise à jour le 15 décembre 2026, consultée le 18 décembre 2026.
 - [Tarifs d’Obsidian](https://obsidian.md/fr/pricing) et [aperçu des licences](https://obsidian.md/fr/license) — utilisés pour la comparaison, consultés le 18 décembre 2026.
 - [Outils locaux de connaissance et de recherche comparés](/fr/power-local-llm/local-llm-knowledge-retrieval-compared) — la comparaison de catégorie dont relève cet avis.
-- [LLM locaux avec Obsidian](/fr/power-local-llm/local-llm-with-obsidian-2026) — utiliser des modèles locaux avec un vault Markdown dans Obsidian.
+- [LLM locaux avec Obsidian](/fr/power-local-llm/local-llm-with-obsidian) — utiliser des modèles locaux avec un vault Markdown dans Obsidian.
 - Productivity & Knowledge Tools
 - Tolariaは、Refactoring創業者のLucaが公開している無料のオープンソース・デスクトップアプリです。MarkdownのノートをプレーンなファイルとしてGit管理のvaultに保存し、AIコーディングエージェントやローカル／クラウドのモデルに渡せます。本レビューはプロジェクトの[公式サイト](https://tolaria.md)、ドキュメント、GitHubリポジトリを2026年12月18日に確認した内容に基づいており、PromptQuorumは実機での動作テストを行っていません。
 - **Tolaria（安定版 2026.12.4）は、MarkdownのノートをプレーンなファイルとしてGit履歴とともに管理し、AIエージェントやモデルも任意で使える無料のオープンソース・デスクトップアプリです。** モデルは同梱せず、アカウントも不要です。当サイトは実機テストをしていません。
@@ -243,7 +243,7 @@
 - [安定版リリース v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — インストーラーのファイルとリリース日。2026年12月18日に確認。
 - [Tolariaプライバシーポリシー](https://tolaria.md/privacy) — Androidアプリのみ対象、最終更新2026年12月15日。2026年12月18日に確認。
 - [Obsidianの料金](https://obsidian.md/ja/pricing)と[ライセンス概要](https://obsidian.md/ja/license) — 比較に使用。2026年12月18日に確認。
-- [ObsidianでローカルLLMを使う](/ja/power-local-llm/local-llm-with-obsidian-2026) — ObsidianのMarkdown vaultでローカルモデルを使う方法。
+- [ObsidianでローカルLLMを使う](/ja/power-local-llm/local-llm-with-obsidian) — ObsidianのMarkdown vaultでローカルモデルを使う方法。
 - Productivity & Knowledge Tools
 - O Tolaria é um aplicativo de desktop gratuito e de código aberto, criado por Luca, fundador da Refactoring, que guarda suas notas Markdown como arquivos simples em um vault controlado pelo Git e pode entregá-las a agentes de código com IA ou a modelos locais e hospedados. Esta análise se baseia no [
 - **O Tolaria (versão estável 2026.12.4) é um app de desktop gratuito e de código aberto que guarda notas Markdown como arquivos simples, com histórico Git e agentes ou modelos de IA opcionais.** Ele não traz modelo nem exige conta; não o testamos.
@@ -290,7 +290,7 @@
 - [Versão estável v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — arquivos de instalação e data de lançamento, consultada em 18 de dezembro de 2026.
 - [Política de privacidade do Tolaria](https://tolaria.md/privacy) — apenas o app Android, atualizada pela última vez em 15 de dezembro de 2026, consultada em 18 de dezembro de 2026.
 - [Preços do Obsidian](https://obsidian.md/pricing) e [visão geral das licenças](https://obsidian.md/license) (em inglês) — usados na comparação, consultados em 18 de dezembro de 2026.
-- [LLMs locais com Obsidian](/pt/power-local-llm/local-llm-with-obsidian-2026) — como usar modelos locais com um vault Markdown no Obsidian.
+- [LLMs locais com Obsidian](/pt/power-local-llm/local-llm-with-obsidian) — como usar modelos locais com um vault Markdown no Obsidian.
 - Productivity & Knowledge Tools
 - Tolaria تطبيق سطح مكتب مجاني ومفتوح المصدر من Luca مؤسس Refactoring، يحفظ ملاحظات Markdown كملفات عادية داخل مخزن (vault) يديره Git، ويمكنه تمريرها إلى وكلاء برمجة بالذكاء الاصطناعي أو إلى نماذج محلية ومستضافة. تستند هذه المراجعة إلى [الموقع](https://tolaria.md) والوثائق ومستودع GitHub الخاص بالمشرو
 - **Tolaria (الإصدار المستقر 2026.12.4) تطبيق سطح مكتب مجاني ومفتوح المصدر يحفظ ملاحظات Markdown كملفات عادية، مع سجل Git ووكلاء أو نماذج ذكاء اصطناعي اختيارية.** لا يأتي بنموذج ولا يتطلب حسابًا، ولم نجرّبه.
@@ -337,7 +337,7 @@
 - [الإصدار المستقر v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — ملفات التثبيت وتاريخ الإصدار، جرى الاطلاع عليها في 18 ديسمبر 2026.
 - [سياسة خصوصية Tolaria](https://tolaria.md/privacy) — تطبيق Android فقط، آخر تحديث 15 ديسمبر 2026، جرى الاطلاع عليها في 18 ديسمبر 2026.
 - [أسعار Obsidian](https://obsidian.md/ar/pricing) و[نظرة عامة على الترخيص](https://obsidian.md/ar/license) — استُخدمت للمقارنة، جرى الاطلاع عليها في 18 ديسمبر 2026.
-- [نماذج LLM المحلية مع Obsidian](/ar/power-local-llm/local-llm-with-obsidian-2026) — استخدام نماذج محلية مع مخزن Markdown في Obsidian.
+- [نماذج LLM المحلية مع Obsidian](/ar/power-local-llm/local-llm-with-obsidian) — استخدام نماذج محلية مع مخزن Markdown في Obsidian.
 - Productivity & Knowledge Tools
 - Tolaria 解析：支持 Git 和 AI 智能体的开源 Markdown 笔记应用
 - Tolaria 解析：Git+AI 的 Markdown 笔记
@@ -386,7 +386,7 @@
 - [Tolaria 隐私政策](https://tolaria.md/privacy) — 仅适用于 Android 应用，最近更新于 2026年12月15日，核对于 2026年12月18日。
 - [Obsidian 价格](https://obsidian.md/zh/pricing)和[许可证概览](https://obsidian.md/zh/license) — 用于对比，核对于 2026年12月18日。
 - [本地知识与检索工具对比](/zh/power-local-llm/local-llm-knowledge-retrieval-compared) — 本文所属类别的对比文章。
-- [在 Obsidian 中使用本地 LLM](/zh/power-local-llm/local-llm-with-obsidian-2026) — 如何在 Obsidian 的 Markdown vault 中使用本地模型。
+- [在 Obsidian 中使用本地 LLM](/zh/power-local-llm/local-llm-with-obsidian) — 如何在 Obsidian 的 Markdown vault 中使用本地模型。
 - Productivity & Knowledge Tools
 - Tolaria는 Refactoring 창업자 Luca가 만든 무료 오픈소스 데스크톱 앱으로, Markdown 노트를 일반 파일로 Git이 관리하는 vault에 보관하고 AI 코딩 에이전트나 로컬·호스팅 모델에 넘길 수 있습니다. 이 리뷰는 프로젝트의 [웹사이트](https://tolaria.md), 문서, GitHub 저장소를 2026년 12월 18일에 확인한 내용을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.
 - **Tolaria(안정 버전 2026.12.4)는 Markdown 노트를 일반 파일로 보관하며 Git 기록과 선택형 AI 에이전트·모델을 지원하는 무료 오픈소스 데스크톱 앱입니다.** 모델은 포함되지 않고 계정도 필요 없으며, 직접 테스트하지는 않았습니다.
@@ -433,7 +433,7 @@
 - [안정 릴리스 v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — 설치 파일과 릴리스 날짜. 2026년 12월 18일 확인.
 - [Tolaria 개인정보 처리방침](https://tolaria.md/privacy) — Android 앱 전용, 2026년 12월 15일 최종 업데이트. 2026년 12월 18일 확인.
 - [Obsidian 요금](https://obsidian.md/ko/pricing)과 [라이선스 개요](https://obsidian.md/ko/license) — 비교에 사용. 2026년 12월 18일 확인.
-- [Obsidian에서 로컬 LLM 쓰기](/ko/power-local-llm/local-llm-with-obsidian-2026) — Obsidian의 Markdown vault에서 로컬 모델을 사용하는 방법.
+- [Obsidian에서 로컬 LLM 쓰기](/ko/power-local-llm/local-llm-with-obsidian) — Obsidian의 Markdown vault에서 로컬 모델을 사용하는 방법.
 
 ## Removed-line justifications
 

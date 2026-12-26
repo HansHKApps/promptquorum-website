@@ -33,7 +33,7 @@
 - **First run:** follow the setup screens. When asked for an LLM provider you can pick Ollama right away, or change it later in the settings (Step 4).
 - AnythingLLM can pre-select its own built-in model provider. Check that the LLM provider is set to Ollama and `qwen3:8b` before you judge the answers.
 - **Embedding Preference panel:** the default is the AnythingLLM built-in embedder (all-MiniLM-L6-v2). Run `ollama pull nomic-embed-text` in your terminal first (274 MB), then set the provider to Ollama, select `nomic-embed-text:latest` and save.
-- Why nomic-embed-text-v1.5? It is openly licensed (Apache 2.0), runs through Ollama and accepts longer input than the small default model. For alternatives, see the [embedding model comparison](/power-local-llm/best-embedding-models-local-rag-2026).
+- Why nomic-embed-text-v1.5? It is openly licensed (Apache 2.0), runs through Ollama and accepts longer input than the small default model. For alternatives, see the [embedding model comparison](/power-local-llm/best-embedding-models-local-rag).
 - **Open the document manager for your workspace, upload 5–20 PDFs, move them to the workspace and click "Save and Embed".** AnythingLLM extracts the text, splits it into chunks, embeds each chunk through Ollama and stores the vectors in LanceDB. Files dropped straight into the chat window are attache
 - **Supported formats:** PDF, DOCX, TXT, MD, EPUB and web links. If a PDF has no text at all, AnythingLLM tries its built-in OCR; for poor scans, run your own OCR first (see troubleshooting).
 - **Speed:** parsing and embedding time depends on your hardware, the page count and whether OCR runs. Start with a few files and check the results before you add a large folder.
@@ -96,7 +96,7 @@
 - **Erster Start:** folge den Einrichtungsbildschirmen. Als LLM-Anbieter kannst du gleich Ollama wählen oder das später in den Einstellungen ändern (Schritt 4).
 - AnythingLLM kann den eigenen eingebauten Modellanbieter vorauswählen. Prüfe, dass als LLM-Anbieter Ollama mit `qwen3:8b` eingestellt ist, bevor du die Antworten bewertest.
 - **Bereich Embedding Preference:** Standard ist der eingebaute Embedder von AnythingLLM (all-MiniLM-L6-v2). Führe zuerst `ollama pull nomic-embed-text` im Terminal aus (274 MB), stelle dann den Anbieter auf Ollama, wähle `nomic-embed-text:latest` und speichere.
-- Warum nomic-embed-text-v1.5? Es ist offen lizenziert (Apache 2.0), läuft über Ollama und verarbeitet längere Eingaben als das kleine Standardmodell. Alternativen findest du im [Vergleich der Embedding-Modelle](/de/power-local-llm/best-embedding-models-local-rag-2026).
+- Warum nomic-embed-text-v1.5? Es ist offen lizenziert (Apache 2.0), läuft über Ollama und verarbeitet längere Eingaben als das kleine Standardmodell. Alternativen findest du im [Vergleich der Embedding-Modelle](/de/power-local-llm/best-embedding-models-local-rag).
 - **Öffne die Dokumentverwaltung deines Workspace, lade 5–20 PDFs hoch, verschiebe sie in den Workspace und klicke auf „Save and Embed“.** AnythingLLM extrahiert den Text, zerlegt ihn in Chunks, erzeugt über Ollama die Embeddings und speichert die Vektoren in LanceDB. Dateien, die du direkt ins Chatfe
 - **Formate:** PDF, DOCX, TXT, MD, EPUB und Weblinks. Enthält ein PDF gar keinen Text, versucht AnythingLLM die eingebaute Texterkennung (OCR); bei schlechten Scans führe vorher eigenes OCR aus (siehe Fehlerbehebung).
 - **Dauer:** Parsen und Einbetten hängen von Hardware, Seitenzahl und OCR ab. Beginne mit wenigen Dateien und prüfe die Ergebnisse, bevor du einen großen Ordner hinzufügst.
@@ -164,7 +164,7 @@
 - **Premier lancement :** suivez les écrans de configuration. Vous pouvez choisir Ollama comme fournisseur LLM tout de suite ou le faire plus tard dans les réglages (étape 4).
 - AnythingLLM peut présélectionner son propre fournisseur de modèle intégré. Vérifiez que le fournisseur LLM est bien Ollama avec `qwen3:8b` avant de juger les réponses.
 - **Panneau Embedding Preference :** par défaut, c’est l’embedder intégré d’AnythingLLM (all-MiniLM-L6-v2). Exécutez d’abord `ollama pull nomic-embed-text` dans le terminal (274 MB), puis choisissez Ollama comme fournisseur, sélectionnez `nomic-embed-text:latest` et enregistrez.
-- Pourquoi nomic-embed-text-v1.5 ? Sa licence est ouverte (Apache 2.0), il tourne avec Ollama et accepte des entrées plus longues que le petit modèle par défaut. Pour d’autres choix, voir le [comparatif des modèles d’embedding](/fr/power-local-llm/best-embedding-models-local-rag-2026).
+- Pourquoi nomic-embed-text-v1.5 ? Sa licence est ouverte (Apache 2.0), il tourne avec Ollama et accepte des entrées plus longues que le petit modèle par défaut. Pour d’autres choix, voir le [comparatif des modèles d’embedding](/fr/power-local-llm/best-embedding-models-local-rag).
 - **Ouvrez le gestionnaire de documents de votre espace de travail, importez 5 à 20 PDF, déplacez-les dans l’espace et cliquez sur « Save and Embed ».** AnythingLLM extrait le texte, le découpe, calcule les embeddings via Ollama et enregistre les vecteurs dans LanceDB. Les fichiers glissés directement
 - **Formats :** PDF, DOCX, TXT, MD, EPUB et liens web. Si un PDF ne contient aucun texte, AnythingLLM tente son OCR intégré ; pour un scan de mauvaise qualité, passez d’abord votre propre OCR (voir le dépannage).
 - **Durée :** l’analyse et l’indexation dépendent du matériel, du nombre de pages et de l’OCR. Commencez par quelques fichiers et vérifiez les résultats avant d’ajouter un gros dossier.
@@ -231,7 +231,7 @@
 - **初回起動:** 画面の案内に従います。LLMプロバイダーは最初にOllamaを選んでも、後から設定で変更してもかまいません(ステップ4)。
 - AnythingLLMは内蔵のモデルプロバイダーを初期選択することがあります。回答を評価する前に、LLMプロバイダーがOllamaの`qwen3:8b`になっているか確認してください。
 - **Embedding Preference画面:** 標準はAnythingLLM内蔵のembedder(all-MiniLM-L6-v2)です。先にターミナルで`ollama pull nomic-embed-text`(274 MB)を実行し、プロバイダーをOllamaにして`nomic-embed-text:latest`を選び、保存します。
-- nomic-embed-text-v1.5を使う理由は、オープンなライセンス(Apache 2.0)で、Ollamaで動き、標準の小型モデルより長い入力を扱えることです。他の候補は[埋め込みモデル比較](/ja/power-local-llm/best-embedding-models-local-rag-2026)をご覧ください。
+- nomic-embed-text-v1.5を使う理由は、オープンなライセンス(Apache 2.0)で、Ollamaで動き、標準の小型モデルより長い入力を扱えることです。他の候補は[埋め込みモデル比較](/ja/power-local-llm/best-embedding-models-local-rag)をご覧ください。
 - **ワークスペースの文書管理画面を開き、PDFを5〜20件アップロードしてワークスペースに移動し、「Save and Embed」をクリックします。** AnythingLLMがテキストを抽出してチャンクに分割し、Ollamaで埋め込みを作成してLanceDBに保存します。チャット欄に直接ドロップしたファイルは、埋め込みではなく全文として添付されます。
 - **対応形式:** PDF、DOCX、TXT、MD、EPUB、Webリンク。テキストがまったくないPDFは内蔵OCRが試されます。画質の悪いスキャンは、先に自分でOCRをかけてください(トラブルシューティング参照)。
 - **処理時間:** 解析と埋め込みの時間はハードウェア、ページ数、OCRの有無で変わります。まず少数のファイルで結果を確認してから、大きなフォルダーを追加してください。
@@ -295,7 +295,7 @@
 - **首次启动：** 按提示完成设置。LLM提供方可以一开始就选Ollama，也可以之后在设置中修改（第4步）。
 - AnythingLLM可能预选它自带的模型提供方。评价回答质量之前，请确认LLM提供方是Ollama且模型为`qwen3:8b`。
 - **Embedding Preference面板：** 默认是AnythingLLM内置嵌入模型（all-MiniLM-L6-v2）。先在终端运行`ollama pull nomic-embed-text`（274 MB），再把提供方设为Ollama，选择`nomic-embed-text:latest`并保存。
-- 为什么选nomic-embed-text-v1.5？它采用开放许可（Apache 2.0），可通过Ollama运行，能处理比默认小模型更长的输入。其他选择见[嵌入模型对比](/zh/power-local-llm/best-embedding-models-local-rag-2026)。
+- 为什么选nomic-embed-text-v1.5？它采用开放许可（Apache 2.0），可通过Ollama运行，能处理比默认小模型更长的输入。其他选择见[嵌入模型对比](/zh/power-local-llm/best-embedding-models-local-rag)。
 - **打开工作区的文档管理器，上传5–20个PDF，移到工作区后点击“Save and Embed”。** AnythingLLM提取文本、分块、通过Ollama生成向量并存入LanceDB。直接拖进聊天框的文件会作为全文附加，而不会做嵌入。
 - **支持格式：** PDF、DOCX、TXT、MD、EPUB和网页链接。如果PDF完全没有文字，AnythingLLM会尝试内置OCR；扫描质量差时请先自行OCR（见故障排查）。
 - **耗时：** 解析和嵌入时间取决于硬件、页数以及是否运行OCR。先用少量文件检查效果，再添加大文件夹。
@@ -353,7 +353,7 @@
 - **Primer arranque:** sigue las pantallas de configuración. Puedes elegir Ollama como proveedor LLM desde el principio o cambiarlo después en los ajustes (paso 4).
 - AnythingLLM puede preseleccionar su propio proveedor de modelos integrado. Comprueba que el proveedor LLM es Ollama con `qwen3:8b` antes de juzgar las respuestas.
 - **Panel Embedding Preference:** por defecto usa el embedder integrado de AnythingLLM (all-MiniLM-L6-v2). Ejecuta antes `ollama pull nomic-embed-text` en la terminal (274 MB), elige Ollama como proveedor, selecciona `nomic-embed-text:latest` y guarda.
-- ¿Por qué nomic-embed-text-v1.5? Tiene licencia abierta (Apache 2.0), funciona con Ollama y admite entradas más largas que el modelo pequeño por defecto. Para otras opciones, consulta la [comparativa de modelos de embeddings](/es/power-local-llm/best-embedding-models-local-rag-2026).
+- ¿Por qué nomic-embed-text-v1.5? Tiene licencia abierta (Apache 2.0), funciona con Ollama y admite entradas más largas que el modelo pequeño por defecto. Para otras opciones, consulta la [comparativa de modelos de embeddings](/es/power-local-llm/best-embedding-models-local-rag).
 - **Abre el gestor de documentos de tu espacio de trabajo, sube de 5 a 20 PDF, muévelos al espacio y haz clic en "Save and Embed".** AnythingLLM extrae el texto, lo divide en fragmentos, genera los embeddings con Ollama y guarda los vectores en LanceDB. Los archivos que arrastras directamente al chat 
 - **Formatos:** PDF, DOCX, TXT, MD, EPUB y enlaces web. Si un PDF no tiene nada de texto, AnythingLLM prueba su OCR integrado; con escaneos malos, pasa antes tu propio OCR (ver solución de problemas).
 - **Duración:** el análisis y la indexación dependen del equipo, del número de páginas y del OCR. Empieza con pocos archivos y revisa los resultados antes de añadir una carpeta grande.
@@ -418,7 +418,7 @@
 - **첫 실행:** 설정 화면을 따라갑니다. LLM 제공자는 처음에 Ollama를 선택해도 되고 나중에 설정에서 바꿔도 됩니다(4단계).
 - AnythingLLM은 자체 내장 모델 제공자를 미리 선택해 둘 수 있습니다. 답변 품질을 판단하기 전에 LLM 제공자가 Ollama의 `qwen3:8b`인지 확인하십시오.
 - **Embedding Preference 패널:** 기본값은 AnythingLLM 내장 임베더(all-MiniLM-L6-v2)입니다. 먼저 터미널에서 `ollama pull nomic-embed-text`(274 MB)를 실행한 뒤 제공자를 Ollama로 바꾸고 `nomic-embed-text:latest`를 선택해 저장합니다.
-- nomic-embed-text-v1.5를 쓰는 이유는 개방형 라이선스(Apache 2.0)이고, Ollama에서 실행되며, 기본 소형 모델보다 긴 입력을 처리하기 때문입니다. 다른 선택지는 [임베딩 모델 비교](/ko/power-local-llm/best-embedding-models-local-rag-2026)를 참고하십시오.
+- nomic-embed-text-v1.5를 쓰는 이유는 개방형 라이선스(Apache 2.0)이고, Ollama에서 실행되며, 기본 소형 모델보다 긴 입력을 처리하기 때문입니다. 다른 선택지는 [임베딩 모델 비교](/ko/power-local-llm/best-embedding-models-local-rag)를 참고하십시오.
 - **워크스페이스의 문서 관리 창을 열고 PDF 5~20개를 업로드한 뒤 워크스페이스로 옮기고 "Save and Embed"를 클릭합니다.** AnythingLLM이 텍스트를 추출해 청크로 나누고 Ollama로 임베딩을 만들어 LanceDB에 저장합니다. 채팅창에 바로 끌어다 놓은 파일은 임베딩되지 않고 전체 텍스트로 첨부됩니다.
 - **지원 형식:** PDF, DOCX, TXT, MD, EPUB, 웹 링크. PDF에 텍스트가 전혀 없으면 AnythingLLM이 내장 OCR을 시도합니다. 스캔 품질이 나쁘면 먼저 직접 OCR을 실행하십시오(문제 해결 참고).
 - **소요 시간:** 분석과 임베딩 시간은 하드웨어, 쪽수, OCR 실행 여부에 따라 다릅니다. 파일 몇 개로 결과를 확인한 후 큰 폴더를 추가하십시오.
@@ -484,7 +484,7 @@
 - **Primeira execução:** siga as telas de configuração. Você pode escolher o Ollama como provedor de LLM já no começo ou mudar depois nas configurações (etapa 4).
 - O AnythingLLM pode pré-selecionar o próprio provedor de modelos embutido. Confira se o provedor de LLM é o Ollama com `qwen3:8b` antes de avaliar as respostas.
 - **Painel Embedding Preference:** o padrão é o embedder embutido do AnythingLLM (all-MiniLM-L6-v2). Antes, rode `ollama pull nomic-embed-text` no terminal (274 MB), escolha Ollama como provedor, selecione `nomic-embed-text:latest` e salve.
-- Por que o nomic-embed-text-v1.5? Tem licença aberta (Apache 2.0), roda no Ollama e aceita entradas mais longas que o pequeno modelo padrão. Para alternativas, veja a [comparação de modelos de embeddings](/pt/power-local-llm/best-embedding-models-local-rag-2026).
+- Por que o nomic-embed-text-v1.5? Tem licença aberta (Apache 2.0), roda no Ollama e aceita entradas mais longas que o pequeno modelo padrão. Para alternativas, veja a [comparação de modelos de embeddings](/pt/power-local-llm/best-embedding-models-local-rag).
 - **Abra o gerenciador de documentos do seu workspace, envie de 5 a 20 PDFs, mova-os para o workspace e clique em "Save and Embed".** O AnythingLLM extrai o texto, divide em chunks, gera os embeddings pelo Ollama e guarda os vetores no LanceDB. Arquivos arrastados direto para o chat são anexados como 
 - **Formatos:** PDF, DOCX, TXT, MD, EPUB e links da web. Se um PDF não tiver texto nenhum, o AnythingLLM tenta o OCR embutido; com digitalizações ruins, faça seu próprio OCR antes (veja a solução de problemas).
 - **Duração:** a análise e a indexação dependem do hardware, do número de páginas e do OCR. Comece com poucos arquivos e confira os resultados antes de adicionar uma pasta grande.
@@ -550,7 +550,7 @@
 - **التشغيل الأول:** اتبع شاشات الإعداد. يمكنك اختيار Ollama مزوّدًا للنموذج فورًا أو تغييره لاحقًا من الإعدادات (الخطوة 4).
 - قد يحدّد AnythingLLM مزوّد النماذج المدمج مسبقًا. تأكد من أن المزوّد هو Ollama مع `qwen3:8b` قبل الحكم على الإجابات.
 - **لوحة Embedding Preference:** الافتراضي هو نموذج التضمين المدمج في AnythingLLM (all-MiniLM-L6-v2). نفّذ أولًا `ollama pull nomic-embed-text` في الطرفية (274 MB)، ثم اجعل المزوّد Ollama واختر `nomic-embed-text:latest` واحفظ.
-- لماذا nomic-embed-text-v1.5؟ رخصته مفتوحة (Apache 2.0)، ويعمل عبر Ollama، ويقبل مدخلات أطول من النموذج الافتراضي الصغير. للبدائل راجع [مقارنة نماذج التضمين](/ar/power-local-llm/best-embedding-models-local-rag-2026).
+- لماذا nomic-embed-text-v1.5؟ رخصته مفتوحة (Apache 2.0)، ويعمل عبر Ollama، ويقبل مدخلات أطول من النموذج الافتراضي الصغير. للبدائل راجع [مقارنة نماذج التضمين](/ar/power-local-llm/best-embedding-models-local-rag).
 - **افتح مدير المستندات في مساحة العمل، وارفع من 5 إلى 20 ملف PDF، وانقلها إلى المساحة ثم انقر "Save and Embed".** يستخرج AnythingLLM النص ويقسّمه إلى مقاطع وينشئ التضمينات عبر Ollama ويخزّن المتجهات في LanceDB. أما الملفات التي تسحبها مباشرة إلى نافذة المحادثة فتُرفق بنصها الكامل دون تضمين.
 - **الصيغ المدعومة:** PDF وDOCX وTXT وMD وEPUB وروابط الويب. إذا خلا ملف PDF من أي نص، يجرّب AnythingLLM التعرّف الضوئي المدمج (OCR)؛ وللمسح الرديء نفّذ OCR بنفسك أولًا (راجع استكشاف الأعطال).
 - **المدة:** يعتمد التحليل والتضمين على العتاد وعدد الصفحات وتشغيل OCR. ابدأ بملفات قليلة وتحقق من النتائج قبل إضافة مجلد كبير.

@@ -44,7 +44,7 @@
 - Improving Retrieval: Hybrid Search and Reranking
 - **When answers are wrong, look at retrieval first.** Vector search matches meaning, while keyword search (BM25) catches exact terms such as error codes or product names. Hybrid search runs both and merges the results.
 - A reranker is a second model that rescores the top candidates so that the best passages reach the prompt. In [Anthropic\'s own tests](https://www.anthropic.com/news/contextual-retrieval) (September 2024), adding short context to each chunk, plus BM25 and reranking, reduced failed retrievals by 67%. 
-- Measure retrieval and answers separately: check whether the right passage is in the top results, then whether the answer follows it. For embedding choices, see [Best Embedding Models for Local RAG](/power-local-llm/best-embedding-models-local-rag-2026).
+- Measure retrieval and answers separately: check whether the right passage is in the top results, then whether the answer follows it. For embedding choices, see [Best Embedding Models for Local RAG](/power-local-llm/best-embedding-models-local-rag).
 - Keeping the Knowledge Base Current and Trustworthy
 - **A RAG system is only as current as its index.** Editing a source file changes nothing until that file is indexed again.
 - Re-index changed documents on a schedule or whenever they are saved, and delete the chunks of withdrawn documents.
@@ -128,7 +128,7 @@
 - Abruf verbessern: hybride Suche und Reranking
 - **Bei falschen Antworten prüfen Sie zuerst den Abruf.** Die Vektorsuche findet Bedeutung, die Stichwortsuche (BM25) exakte Begriffe wie Fehlercodes oder Produktnamen. Die hybride Suche nutzt beide und führt die Treffer zusammen.
 - Ein Reranker ist ein zweites Modell, das die besten Kandidaten neu bewertet, damit die passendsten Abschnitte im Prompt landen. In [eigenen Tests von Anthropic](https://www.anthropic.com/news/contextual-retrieval) (September 2024) senkten Kontextzusätze je Chunk zusammen mit BM25 und Reranking die f
-- Messen Sie Abruf und Antwort getrennt: erst, ob der richtige Abschnitt unter den Top-Treffern ist, dann, ob die Antwort ihm folgt. Zur Wahl des Embedding-Modells siehe [Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag-2026).
+- Messen Sie Abruf und Antwort getrennt: erst, ob der richtige Abschnitt unter den Top-Treffern ist, dann, ob die Antwort ihm folgt. Zur Wahl des Embedding-Modells siehe [Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag).
 - Die Wissensdatenbank aktuell und verlässlich halten
 - **Ein RAG-System ist nur so aktuell wie sein Index.** Eine geänderte Datei wirkt erst, wenn sie neu indexiert wurde.
 - Geänderte Dokumente regelmäßig oder beim Speichern neu indexieren und Chunks zurückgezogener Dokumente löschen.
@@ -212,7 +212,7 @@
 - Mejorar la recuperación: búsqueda híbrida y reordenación
 - **Si las respuestas fallan, revisa primero la recuperación.** La búsqueda vectorial capta el significado; la búsqueda por palabras clave (BM25) encuentra términos exactos como códigos de error o nombres de producto. La búsqueda híbrida combina ambas.
 - Un reordenador (reranker) es un segundo modelo que puntúa de nuevo los mejores candidatos para que lleguen al prompt los pasajes más útiles. En [pruebas propias de Anthropic](https://www.anthropic.com/news/contextual-retrieval) (septiembre de 2024), añadir contexto a cada fragmento, junto con BM25 y
-- Mide por separado la recuperación y la respuesta: primero si el pasaje correcto aparece arriba y después si la respuesta lo respeta. Sobre modelos de embeddings, consulta [modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag-2026).
+- Mide por separado la recuperación y la respuesta: primero si el pasaje correcto aparece arriba y después si la respuesta lo respeta. Sobre modelos de embeddings, consulta [modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag).
 - Mantener la base de conocimiento actualizada y fiable
 - **Un sistema RAG solo está tan al día como su índice.** Cambiar un archivo no tiene efecto hasta que se vuelve a indexar.
 - Reindexa los documentos modificados de forma periódica o al guardarlos y borra los fragmentos de los retirados.
@@ -292,7 +292,7 @@
 - تحسين الاسترجاع: البحث الهجين وإعادة الترتيب
 - **عند خطأ الإجابات، افحص الاسترجاع أولاً.** البحث المتجهي يلتقط المعنى، والبحث بالكلمات المفتاحية (BM25) يلتقط المصطلحات الدقيقة مثل رموز الأخطاء وأسماء المنتجات. والبحث الهجين يجمع بينهما.
 - مُعيد الترتيب نموذج ثانٍ يعيد تقييم أفضل المرشحين لتصل المقاطع الأنسب إلى البرومبت. في [اختبارات Anthropic الخاصة](https://www.anthropic.com/news/contextual-retrieval) (سبتمبر 2024) أدت إضافة سياق قصير لكل شظية مع BM25 وإعادة الترتيب إلى خفض حالات فشل الاسترجاع بنسبة 67٪. يقيس الرقم فشل الاسترجاع عل
-- قِس الاسترجاع والإجابة كلاً على حدة: هل المقطع الصحيح في الصدارة، ثم هل تلتزم الإجابة به. لنماذج التضمين راجع [نماذج التضمين لـ RAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag-2026).
+- قِس الاسترجاع والإجابة كلاً على حدة: هل المقطع الصحيح في الصدارة، ثم هل تلتزم الإجابة به. لنماذج التضمين راجع [نماذج التضمين لـ RAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag).
 - إبقاء قاعدة المعرفة محدَّثة وموثوقة
 - **حداثة نظام RAG من حداثة فهرسه.** تعديل ملف لا يغيّر شيئاً حتى تعاد فهرسته.
 - أعد فهرسة المستندات المعدَّلة دورياً أو عند الحفظ، واحذف شظايا المستندات المسحوبة.
@@ -374,7 +374,7 @@
 - Melhorando a recuperação: busca híbrida e reranking
 - **Se as respostas estiverem erradas, olhe primeiro a recuperação.** A busca vetorial capta o sentido; a busca por palavra-chave (BM25) acha termos exatos, como códigos de erro ou nomes de produto. A busca híbrida combina as duas.
 - Um reranker é um segundo modelo que reavalia os melhores candidatos para que os trechos mais úteis entrem no prompt. Em [testes da própria Anthropic](https://www.anthropic.com/news/contextual-retrieval) (setembro de 2024), adicionar contexto a cada fragmento, com BM25 e reranking, reduziu em 67% as 
-- Meça recuperação e resposta separadamente: primeiro se o trecho certo aparece no topo, depois se a resposta o segue. Sobre embeddings, veja [modelos de embeddings para RAG local](/pt/power-local-llm/best-embedding-models-local-rag-2026).
+- Meça recuperação e resposta separadamente: primeiro se o trecho certo aparece no topo, depois se a resposta o segue. Sobre embeddings, veja [modelos de embeddings para RAG local](/pt/power-local-llm/best-embedding-models-local-rag).
 - Mantendo a base de conhecimento atual e confiável
 - **Um sistema RAG só é tão atual quanto o índice.** Alterar um arquivo não muda nada até ele ser indexado de novo.
 - Reindexe documentos alterados periodicamente ou ao salvar e apague os fragmentos dos retirados.
@@ -464,7 +464,7 @@
 - Améliorer la récupération : recherche hybride et reranking
 - **Quand les réponses sont fausses, regardez d\'abord la récupération.** La recherche vectorielle saisit le sens ; la recherche par mots-clés (BM25) retrouve les termes exacts comme un code d\'erreur ou un nom de produit. La recherche hybride combine les deux.
 - Un reranker est un second modèle qui renote les meilleurs candidats pour que les passages les plus utiles entrent dans le prompt. Dans les [tests d\'Anthropic](https://www.anthropic.com/news/contextual-retrieval) (septembre 2024), ajouter du contexte à chaque fragment, avec BM25 et reranking, a rédu
-- Mesurez séparément la récupération et la réponse : d\'abord la présence du bon passage en tête, puis la fidélité de la réponse. Pour les embeddings, voir [les modèles d\'embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag-2026).
+- Mesurez séparément la récupération et la réponse : d\'abord la présence du bon passage en tête, puis la fidélité de la réponse. Pour les embeddings, voir [les modèles d\'embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag).
 - Garder la base de connaissances à jour et fiable
 - **Un système RAG n\'est pas plus à jour que son index.** Modifier un fichier n\'a aucun effet tant qu\'il n\'est pas réindexé.
 - Réindexez les documents modifiés régulièrement ou à l\'enregistrement et supprimez les fragments des documents retirés.
@@ -533,7 +533,7 @@
 - **中国：** 生成AIサービスに関する2023年の暫定弁法は、一般向けサービスの提供者に、適法なデータ源などの要件を課しています。保存先やモデルにデータの国内保管義務がかかる場合もあります。個別の法律相談を受けてください。
 - **回答がおかしいときは、まず検索を確認します。** ベクトル検索は意味を、キーワード検索（BM25）はエラーコードや製品名などの正確な語を拾います。ハイブリッド検索は両方を使います。
 - リランカーは上位候補を採点し直す第2のモデルで、より適切な箇所をプロンプトに入れます。[Anthropic社の自社テスト](https://www.anthropic.com/news/contextual-retrieval)（2024年9月）では、各チャンクに短い文脈を付け、BM25とリランキングを併用すると検索失敗が67%減りました。これは同社のテストデータでの検索失敗の数値で、ハルシネーションの削減率ではありません。結果は環境で変わります。
-- 検索と回答は分けて測ります。まず正しい箇所が上位にあるか、次に回答がそれに沿うかを確認します。埋め込みモデルは[ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026)をご覧ください。
+- 検索と回答は分けて測ります。まず正しい箇所が上位にあるか、次に回答がそれに沿うかを確認します。埋め込みモデルは[ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag)をご覧ください。
 - **RAGの鮮度は索引の鮮度で決まります。** ファイルを直しても、索引し直すまで回答は変わりません。
 - 更新された文書は定期的か保存時に再索引し、取り下げた文書のチャンクは削除します。
 - チャンクごとに日付と版を持たせ、新しいものを優先し古いものを除外します。
@@ -591,7 +591,7 @@
 - **中国：** 2023年《生成式人工智能服务管理暂行办法》对面向公众提供服务的提供者提出要求，包括数据来源合法。存储和模型还可能涉及数据本地化义务。请就具体情况咨询法律意见。
 - **答案出错时，先检查检索。** 向量搜索匹配语义，关键词搜索（BM25）能抓住错误码、产品名等精确词。混合搜索同时使用两者并合并结果。
 - 重排序器是第二个模型，对靠前的候选重新打分，让最合适的段落进入提示词。在[Anthropic自己的测试](https://www.anthropic.com/news/contextual-retrieval)中（2024年9月），为每个分块补充简短上下文，并结合BM25和重排序，使检索失败减少了67%。该数字衡量的是其测试数据上的检索失败，不是幻觉，你的结果会不同。
-- 检索和答案要分开衡量：先看正确段落是否排在前面，再看答案是否忠于它。嵌入模型选择见[本地RAG嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026)。
+- 检索和答案要分开衡量：先看正确段落是否排在前面，再看答案是否忠于它。嵌入模型选择见[本地RAG嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag)。
 - **RAG系统有多新，取决于索引有多新。** 修改文件后，重新索引之前不会生效。
 - 定期或在保存时重新索引已修改文档，并删除已撤销文档的分块。
 - 为每个分块保存日期和版本，优先使用新内容并过滤旧内容。
@@ -643,7 +643,7 @@
 - **중국:** 2023년 생성형 AI 서비스 관리 잠정 방법은 대중에게 서비스를 제공하는 사업자에게 적법한 데이터 출처 등의 요건을 부과합니다. 저장소와 모델에 데이터 현지화 의무가 적용될 수도 있습니다. 사안별로 법률 자문을 받으십시오.
 - **답이 틀리면 먼저 검색을 점검하십시오.** 벡터 검색은 의미를, 키워드 검색(BM25)은 오류 코드나 제품명 같은 정확한 용어를 잡습니다. 하이브리드 검색은 둘을 함께 사용합니다.
 - 리랭커는 상위 후보를 다시 채점하는 두 번째 모델로, 가장 알맞은 구절이 프롬프트에 들어가게 합니다. [Anthropic의 자체 테스트](https://www.anthropic.com/news/contextual-retrieval)(2024년 9월)에서는 청크마다 짧은 맥락을 붙이고 BM25와 리랭킹을 함께 쓰자 검색 실패가 67% 줄었습니다. 이는 해당 테스트 데이터의 검색 실패 수치이며 환각 감소율이 아니고, 결과는 환경마다 다릅니다.
-- 검색과 답변은 따로 측정하십시오. 먼저 올바른 구절이 상위에 있는지, 다음으로 답이 그것을 따르는지 확인합니다. 임베딩 모델은 [로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026)을 참고하십시오.
+- 검색과 답변은 따로 측정하십시오. 먼저 올바른 구절이 상위에 있는지, 다음으로 답이 그것을 따르는지 확인합니다. 임베딩 모델은 [로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag)을 참고하십시오.
 - 지식 베이스를 최신 상태로 신뢰성 있게 유지하기
 - **RAG 시스템의 최신성은 색인의 최신성에 달려 있습니다.** 파일을 고쳐도 다시 색인하기 전에는 반영되지 않습니다.
 - 변경된 문서는 정기적으로 또는 저장 시 다시 색인하고, 폐기한 문서의 청크는 삭제합니다.

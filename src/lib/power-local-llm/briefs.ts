@@ -303,7 +303,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'local-ai-agents-business-workflows-eu-compliance', reasoning: 'adjacent compliance topic' },
       { ref: 'local-llm-email-and-calendar-automation', reasoning: 'adjacent business automation' },
     ],
-    externalLinks: [{ url: '/local-llms/best-local-llms-2026', reasoning: 'model authority' }],
+    externalLinks: [{ url: '/local-llms/best-local-llms', reasoning: 'model authority' }],
     structure: {
       label: 'Compliance comparison table',
       headers: ['Deployment', 'Air-gap', 'Audit log', 'Data lineage', 'EU residency', 'Cost', 'Best for'],
@@ -390,7 +390,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     ],
     externalLinks: [
       { url: '/local-llms/llm-quantization-explained', reasoning: 'quantization authority (avoid duplicating)' },
-      { url: '/local-llms/best-local-llms-2026', reasoning: 'general model authority' },
+      { url: '/local-llms/best-local-llms', reasoning: 'general model authority' },
     ],
     structure: {
       label: 'Benchmark table',
@@ -519,7 +519,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'autonomous-local-agents-actually-work', reasoning: 'reality check follow-up' },
       { ref: 'continue-dev-vs-cline-vs-aider-local', reasoning: 'adjacent agent context' },
     ],
-    externalLinks: [{ url: '/local-llms/best-local-llms-2026', reasoning: 'model authority' }],
+    externalLinks: [{ url: '/local-llms/best-local-llms', reasoning: 'model authority' }],
     structure: {
       label: 'MCP server comparison table',
       headers: ['MCP Server', 'What it enables', 'Setup difficulty', 'Risk level', 'Best for'],
@@ -559,7 +559,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'autonomous-local-agents-actually-work', reasoning: 'broader context' },
       { ref: 'replace-zapier-with-local-ai-agents', reasoning: 'applied use case' },
     ],
-    externalLinks: [{ url: '/local-llms/best-local-llms-2026', reasoning: 'general model authority' }],
+    externalLinks: [{ url: '/local-llms/best-local-llms', reasoning: 'general model authority' }],
     structure: {
       label: 'Tool-calling benchmark table',
       headers: ['Model', 'BFCL score', 'ToolBench', 'Param extraction', 'Parallel calls', 'Schema adherence', 'Best for'],
@@ -601,7 +601,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'best-local-models-tool-calling', reasoning: 'model layer' },
       { ref: 'local-ai-agents-business-workflows-eu-compliance', reasoning: 'applied context' },
     ],
-    externalLinks: [{ url: '/local-llms/best-local-llms-2026', reasoning: 'model authority' }],
+    externalLinks: [{ url: '/local-llms/best-local-llms', reasoning: 'model authority' }],
     structure: {
       label: 'Agent reality table',
       headers: ['Stack', 'Task success rate', 'Failures observed', 'Supervision needed', 'Verdict'],
@@ -682,7 +682,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'autonomous-local-agents-actually-work', reasoning: 'reality check on what the stack can do' },
       { ref: 'local-rag-for-private-business-data', reasoning: 'RAG side of the same compliance picture' },
     ],
-    externalLinks: [{ url: '/local-llms/best-local-llms-2026', reasoning: 'model authority for EU-hosted picks (Mistral) vs open-weight alternatives' }],
+    externalLinks: [{ url: '/local-llms/best-local-llms', reasoning: 'model authority for EU-hosted picks (Mistral) vs open-weight alternatives' }],
     structure: {
       label: 'Workflow × compliance matrix',
       headers: ['Workflow', 'Data category', 'Lawful basis', 'AI Act tier', 'DPIA needed?', 'Audit-log fields'],
@@ -725,7 +725,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'mobile-llm-models-phi4-gemma-smollm', reasoning: 'model side of the equation' },
     ],
     externalLinks: [
-      { url: '/local-llms/best-local-llms-2026', reasoning: 'model authority' },
+      { url: '/local-llms/best-local-llms', reasoning: 'model authority' },
       { url: '/directory', reasoning: 'directory reference for app listings' },
     ],
     structure: {
@@ -769,7 +769,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'mobile-llm-models-phi4-gemma-smollm', reasoning: 'model side of the equation' },
     ],
     externalLinks: [
-      { url: '/local-llms/best-local-llms-2026', reasoning: 'model authority' },
+      { url: '/local-llms/best-local-llms', reasoning: 'model authority' },
       { url: '/directory', reasoning: 'directory reference for app listings' },
     ],
     structure: {
@@ -816,7 +816,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     ],
     externalLinks: [
       { url: '/local-llms/best-laptops-local-llm', reasoning: 'laptop alternative reference' },
-      { url: '/local-llms/best-local-llms-2026', reasoning: 'model authority' },
+      { url: '/local-llms/best-local-llms', reasoning: 'model authority' },
     ],
     structure: {
       label: 'Tablet comparison table (4-col mobile-friendly)',
@@ -859,7 +859,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     ],
     externalLinks: [
       { url: '/local-llms/llm-quantization-explained', reasoning: 'quantization authority' },
-      { url: '/local-llms/best-local-llms-2026', reasoning: 'general model authority' },
+      { url: '/local-llms/best-local-llms', reasoning: 'general model authority' },
     ],
     structure: {
       label: 'Mobile model comparison table (4-col mobile-friendly)',
@@ -906,7 +906,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'local-llm-screenwriting-and-novel-drafting', reasoning: 'Obsidian as drafting layer for long-form writing' },
     ],
     externalLinks: [
-      { url: '/local-llms/best-local-llms-2026', reasoning: 'model authority for plugin configuration' },
+      { url: '/local-llms/best-local-llms', reasoning: 'model authority for plugin configuration' },
       { url: '/directory', reasoning: 'directory listing for Obsidian plugins' },
     ],
     structure: {
@@ -951,7 +951,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'replace-zapier-with-local-ai-agents', reasoning: 'adjacent workflow replacement for productivity stack' },
     ],
     externalLinks: [
-      { url: '/local-llms/best-local-llms-2026', reasoning: 'model authority for plugin configuration' },
+      { url: '/local-llms/best-local-llms', reasoning: 'model authority for plugin configuration' },
       { url: '/directory', reasoning: 'directory listing for Logseq and Joplin AI tools' },
     ],
     structure: {
@@ -1036,7 +1036,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'mobile-llm-models-phi4-gemma-smollm', reasoning: 'model layer for the voice stack' },
     ],
     externalLinks: [
-      { url: '/local-llms/best-local-llms-2026', reasoning: 'model authority' },
+      { url: '/local-llms/best-local-llms', reasoning: 'model authority' },
       { url: '/directory', reasoning: 'directory for Whisper.cpp and Piper TTS entries' },
     ],
     structure: {

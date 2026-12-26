@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['RTX 3080', 'RTX 4070'],
     educationalLevel: 'Intermediate',
     audience: 'DPOs, IT leads, and developers in GDPR-regulated organisations',
-    parentArticle: '/local-llms/qwen-gdpr-privacy-manifesto-2026',
+    parentArticle: '/local-llms/qwen-gdpr-privacy-manifesto',
     siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     is_living_page: false,
     quickAnswerTop: {
@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Which Qwen model is best for GDPR-sensitive workflows?',
-            a: 'For 12 GB VRAM: Qwen3 14B at Q4_K_M (general tasks) or Qwen2.5-Coder 14B (code-heavy workflows). For 6–8 GB VRAM: Qwen3 8B at Q4_K_M. Both run fully offline via Ollama. See the <a href="/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">complete GDPR Qwen setup guide</a> for Ollama installation steps.',
+            a: 'For 12 GB VRAM: Qwen3 14B at Q4_K_M (general tasks) or Qwen2.5-Coder 14B (code-heavy workflows). For 6–8 GB VRAM: Qwen3 8B at Q4_K_M. Both run fully offline via Ollama. See the <a href="/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">complete GDPR Qwen setup guide</a> for Ollama installation steps.',
           },
           {
             q: 'Do I need a Data Processing Agreement with Ollama?',
@@ -100,7 +100,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Related Reading',
         items: [
-          '[How to Set Up Qwen Locally for GDPR-Conscious Workflows](/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[How to Set Up Qwen Locally for GDPR-Conscious Workflows](/local-llms/qwen-local-gdpr-setup-guide)',
           '[Is DeepSeek GDPR Safe to Use?](/prompt-bites/is-deepseek-gdpr-safe)',
           '[Can a Local LLM Help with GDPR Compliance?](/prompt-bites/can-local-llm-help-gdpr)',
         ],
@@ -183,7 +183,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welches Qwen-Modell ist am besten für DSGVO-sensible Workflows?',
-            a: 'Für 12 GB VRAM: Qwen3 14B bei Q4_K_M (allgemeine Aufgaben) oder Qwen2.5-Coder 14B (code-intensive Workflows). Für 6–8 GB VRAM: Qwen3 8B bei Q4_K_M. Beide laufen vollständig offline via Ollama. Vollständige Einrichtungsschritte finden Sie im <a href="/de/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">vollständigen DSGVO-Qwen-Einrichtungsleitfaden</a>.',
+            a: 'Für 12 GB VRAM: Qwen3 14B bei Q4_K_M (allgemeine Aufgaben) oder Qwen2.5-Coder 14B (code-intensive Workflows). Für 6–8 GB VRAM: Qwen3 8B bei Q4_K_M. Beide laufen vollständig offline via Ollama. Vollständige Einrichtungsschritte finden Sie im <a href="/de/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">vollständigen DSGVO-Qwen-Einrichtungsleitfaden</a>.',
           },
           {
             q: 'Benötige ich einen Auftragsverarbeitungsvertrag mit Ollama?',
@@ -194,7 +194,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Weiterführende Literatur',
         items: [
-          '[Qwen lokal einrichten für DSGVO-bewusste Workflows](/de/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Qwen lokal einrichten für DSGVO-bewusste Workflows](/de/local-llms/qwen-local-gdpr-setup-guide)',
           '[Ist DeepSeek DSGVO-sicher?](/de/prompt-bites/is-deepseek-gdpr-safe)',
           '[Kann ein lokales LLM bei der DSGVO-Compliance helfen?](/de/prompt-bites/can-local-llm-help-gdpr)',
         ],
@@ -277,7 +277,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quel modèle Qwen est le mieux adapté aux flux de travail sensibles sous RGPD ?',
-            a: 'Pour 12 Go de VRAM : Qwen3 14B en Q4_K_M (tâches générales) ou Qwen2.5-Coder 14B (flux de travail code-intensifs). Pour 6–8 Go de VRAM : Qwen3 8B en Q4_K_M. Les deux fonctionnent entièrement hors ligne via Ollama. Consultez le <a href="/fr/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">guide complet de configuration Qwen pour le RGPD</a>.',
+            a: 'Pour 12 Go de VRAM : Qwen3 14B en Q4_K_M (tâches générales) ou Qwen2.5-Coder 14B (flux de travail code-intensifs). Pour 6–8 Go de VRAM : Qwen3 8B en Q4_K_M. Les deux fonctionnent entièrement hors ligne via Ollama. Consultez le <a href="/fr/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">guide complet de configuration Qwen pour le RGPD</a>.',
           },
           {
             q: 'Ai-je besoin d\'un accord de traitement des données avec Ollama ?',
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Lectures complémentaires',
         items: [
-          '[Configurer Qwen localement pour des workflows attentifs au RGPD](/fr/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Configurer Qwen localement pour des workflows attentifs au RGPD](/fr/local-llms/qwen-local-gdpr-setup-guide)',
           '[DeepSeek est-il sûr au regard du RGPD ?](/fr/prompt-bites/is-deepseek-gdpr-safe)',
           '[Un LLM local peut-il aider à la conformité RGPD ?](/fr/prompt-bites/can-local-llm-help-gdpr)',
         ],
@@ -371,7 +371,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GDPRに配慮したワークフローに最適なQwenモデルは？',
-            a: '12 GB VRAM：Qwen3 14B（Q4_K_M、汎用タスク）またはQwen2.5-Coder 14B（コード重視）。6〜8 GB VRAM：Qwen3 8B（Q4_K_M）。どちらもOllama経由で完全オフライン動作。詳細なセットアップ手順は<a href="/ja/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen GDPRセットアップガイド</a>を参照してください。',
+            a: '12 GB VRAM：Qwen3 14B（Q4_K_M、汎用タスク）またはQwen2.5-Coder 14B（コード重視）。6〜8 GB VRAM：Qwen3 8B（Q4_K_M）。どちらもOllama経由で完全オフライン動作。詳細なセットアップ手順は<a href="/ja/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen GDPRセットアップガイド</a>を参照してください。',
           },
           {
             q: 'OllamaとのデータProcessing Agreementは必要ですか？',
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '関連読書',
         items: [
-          '[GDPRに配慮したワークフローのためのQwenローカルセットアップ方法](/ja/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[GDPRに配慮したワークフローのためのQwenローカルセットアップ方法](/ja/local-llms/qwen-local-gdpr-setup-guide)',
           '[DeepSeekはGDPR的に安全ですか？](/ja/prompt-bites/is-deepseek-gdpr-safe)',
           '[ローカルLLMはGDPRコンプライアンスに役立ちますか？](/ja/prompt-bites/can-local-llm-help-gdpr)',
         ],
@@ -465,7 +465,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '哪种Qwen模型最适合GDPR敏感工作流程？',
-            a: '12 GB VRAM：Qwen3 14B（Q4_K_M，通用任务）或Qwen2.5-Coder 14B（代码密集型工作流）。6-8 GB VRAM：Qwen3 8B（Q4_K_M）。两者均通过Ollama完全离线运行。完整设置步骤请参阅<a href="/zh/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">Qwen GDPR完整设置指南</a>。',
+            a: '12 GB VRAM：Qwen3 14B（Q4_K_M，通用任务）或Qwen2.5-Coder 14B（代码密集型工作流）。6-8 GB VRAM：Qwen3 8B（Q4_K_M）。两者均通过Ollama完全离线运行。完整设置步骤请参阅<a href="/zh/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">Qwen GDPR完整设置指南</a>。',
           },
           {
             q: '我需要与Ollama签署数据处理协议吗？',
@@ -476,7 +476,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '相关阅读',
         items: [
-          '[为注重GDPR的工作流本地配置Qwen](/zh/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[为注重GDPR的工作流本地配置Qwen](/zh/local-llms/qwen-local-gdpr-setup-guide)',
           '[DeepSeek在GDPR方面安全吗？](/zh/prompt-bites/is-deepseek-gdpr-safe)',
           '[本地LLM能帮助GDPR合规吗？](/zh/prompt-bites/can-local-llm-help-gdpr)',
         ],
@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual modelo Qwen é mais adequado para fluxos de trabalho sensíveis sob o RGPD?',
-            a: 'Para 12 GB de VRAM: Qwen3 14B em Q4_K_M (tarefas gerais) ou Qwen2.5-Coder 14B (fluxos de trabalho intensivos em código). Para 6–8 GB de VRAM: Qwen3 8B em Q4_K_M. Ambos funcionam completamente offline via Ollama. Consulte o <a href="/pt/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">guia completo de configuração do Qwen para o RGPD</a> para os passos de instalação com Ollama.',
+            a: 'Para 12 GB de VRAM: Qwen3 14B em Q4_K_M (tarefas gerais) ou Qwen2.5-Coder 14B (fluxos de trabalho intensivos em código). Para 6–8 GB de VRAM: Qwen3 8B em Q4_K_M. Ambos funcionam completamente offline via Ollama. Consulte o <a href="/pt/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">guia completo de configuração do Qwen para o RGPD</a> para os passos de instalação com Ollama.',
           },
           {
             q: 'Preciso de um Acordo de Processamento de Dados com o Ollama?',
@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Leituras relacionadas',
         items: [
-          '[Como configurar o Qwen localmente para fluxos de trabalho atentos ao GDPR](/pt/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Como configurar o Qwen localmente para fluxos de trabalho atentos ao GDPR](/pt/local-llms/qwen-local-gdpr-setup-guide)',
           '[O DeepSeek é seguro para uso sob o RGPD?](/pt/prompt-bites/is-deepseek-gdpr-safe)',
           '[Um LLM local pode ajudar com a conformidade do RGPD?](/pt/prompt-bites/can-local-llm-help-gdpr)',
         ],
@@ -653,7 +653,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué modelo de Qwen es el más adecuado para flujos de trabajo sensibles bajo el RGPD?',
-            a: 'Para 12 GB de VRAM: Qwen3 14B en Q4_K_M (tareas generales) o Qwen2.5-Coder 14B (flujos de trabajo intensivos en código). Para 6–8 GB de VRAM: Qwen3 8B en Q4_K_M. Ambos funcionan completamente offline via Ollama. Consulta la <a href="/es/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">guía completa de configuración de Qwen para el RGPD</a> para los pasos de instalación con Ollama.',
+            a: 'Para 12 GB de VRAM: Qwen3 14B en Q4_K_M (tareas generales) o Qwen2.5-Coder 14B (flujos de trabajo intensivos en código). Para 6–8 GB de VRAM: Qwen3 8B en Q4_K_M. Ambos funcionan completamente offline via Ollama. Consulta la <a href="/es/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">guía completa de configuración de Qwen para el RGPD</a> para los pasos de instalación con Ollama.',
           },
           {
             q: '¿Necesito un Acuerdo de Procesamiento de Datos con Ollama?',
@@ -664,7 +664,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Lecturas relacionadas',
         items: [
-          '[Cómo configurar Qwen en local para flujos de trabajo atentos al RGPD](/es/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[Cómo configurar Qwen en local para flujos de trabajo atentos al RGPD](/es/local-llms/qwen-local-gdpr-setup-guide)',
           '[¿Es seguro usar DeepSeek bajo el RGPD?](/es/prompt-bites/is-deepseek-gdpr-safe)',
           '[¿Puede un LLM local ayudar con el cumplimiento del RGPD?](/es/prompt-bites/can-local-llm-help-gdpr)',
         ],
@@ -747,7 +747,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما هو نموذج Qwen الأنسب لسير العمل الحساسة وفق GDPR؟',
-            a: 'لـ 12 GB VRAM: Qwen3 14B بتكميم Q4_K_M (المهام العامة) أو Qwen2.5-Coder 14B (سير عمل البرمجة المكثفة). لـ 6–8 GB VRAM: Qwen3 8B بتكميم Q4_K_M. كلاهما يعمل بالكامل دون اتصال عبر Ollama. راجع <a href="/ar/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">الدليل الكامل لإعداد Qwen لـ GDPR</a> لخطوات التثبيت مع Ollama.',
+            a: 'لـ 12 GB VRAM: Qwen3 14B بتكميم Q4_K_M (المهام العامة) أو Qwen2.5-Coder 14B (سير عمل البرمجة المكثفة). لـ 6–8 GB VRAM: Qwen3 8B بتكميم Q4_K_M. كلاهما يعمل بالكامل دون اتصال عبر Ollama. راجع <a href="/ar/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">الدليل الكامل لإعداد Qwen لـ GDPR</a> لخطوات التثبيت مع Ollama.',
           },
           {
             q: 'هل أحتاج إلى اتفاقية معالجة بيانات مع Ollama؟',
@@ -758,7 +758,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'قراءات ذات صلة',
         items: [
-          '[كيفية إعداد ⁨Qwen⁩ محليًا لسير عمل يراعي ⁨GDPR⁩](/ar/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[كيفية إعداد ⁨Qwen⁩ محليًا لسير عمل يراعي ⁨GDPR⁩](/ar/local-llms/qwen-local-gdpr-setup-guide)',
           '[هل استخدام DeepSeek آمن وفق اللائحة الأوروبية لحماية البيانات GDPR؟](/ar/prompt-bites/is-deepseek-gdpr-safe)',
           '[هل يمكن لنموذج LLM المحلي المساعدة في الامتثال للائحة GDPR؟](/ar/prompt-bites/can-local-llm-help-gdpr)',
         ],
@@ -848,7 +848,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GDPR 민감 워크플로우에 가장 적합한 Qwen 모델은 무엇입니까?',
-            a: '12 GB VRAM의 경우: 범용 작업에는 Q4_K_M의 Qwen3 14B, 코드 집약적 워크플로우에는 Qwen2.5-Coder 14B를 권장합니다. 6~8 GB VRAM의 경우: Q4_K_M의 Qwen3 8B를 권장합니다. 두 모델 모두 Ollama를 통해 완전히 오프라인으로 실행됩니다. Ollama 설치 단계는 <a href="/ko/local-llms/qwen-local-gdpr-setup-guide-2026" class="text-primary hover:underline">완전한 GDPR Qwen 설정 가이드</a>를 참조하십시오.',
+            a: '12 GB VRAM의 경우: 범용 작업에는 Q4_K_M의 Qwen3 14B, 코드 집약적 워크플로우에는 Qwen2.5-Coder 14B를 권장합니다. 6~8 GB VRAM의 경우: Q4_K_M의 Qwen3 8B를 권장합니다. 두 모델 모두 Ollama를 통해 완전히 오프라인으로 실행됩니다. Ollama 설치 단계는 <a href="/ko/local-llms/qwen-local-gdpr-setup-guide" class="text-primary hover:underline">완전한 GDPR Qwen 설정 가이드</a>를 참조하십시오.',
           },
           {
             q: 'Ollama와 데이터 처리 계약(DPA)이 필요합니까?',
@@ -859,7 +859,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '관련 가이드',
         items: [
-          '[GDPR을 고려한 워크플로를 위한 Qwen 로컬 설치 가이드](/ko/local-llms/qwen-local-gdpr-setup-guide-2026)',
+          '[GDPR을 고려한 워크플로를 위한 Qwen 로컬 설치 가이드](/ko/local-llms/qwen-local-gdpr-setup-guide)',
           '[DeepSeek는 GDPR에 안전합니까?](/ko/prompt-bites/is-deepseek-gdpr-safe)',
           '[로컬 LLM이 GDPR 준수에 도움이 됩니까?](/ko/prompt-bites/can-local-llm-help-gdpr)',
         ],

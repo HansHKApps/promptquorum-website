@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[vLLM Explained](/power-local-llm/vllm-explained) -- a single-subject deep dive on vLLM specifically: PagedAttention, continuous batching, quantization support, and how to install and run it.',
-          '[Choose a GPU for on-prem inference hardware](/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- consumer and workstation GPU tiers if you are sizing hardware to buy rather than rent.',
+          '[Choose a GPU for on-prem inference hardware](/power-local-llm/best-gpu-buying-guide-local-llm) -- consumer and workstation GPU tiers if you are sizing hardware to buy rather than rent.',
           '[Build a local AI workstation](/power-local-llm/local-ai-workstation-build-guide) -- part lists and costs for a self-hosted inference machine.',
           '[llama.cpp vs Ollama vs vLLM compared](/local-llms/llamacpp-vs-ollama-vs-vllm) -- the underlying engine differences referenced throughout this guide.',
           '[Local LLM hardware guide](/local-llms/local-llm-hardware-guide) -- VRAM and GPU sizing fundamentals behind the fleet-sizing math above.',
@@ -671,7 +671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[vLLM erklärt](/de/power-local-llm/vllm-explained) -- ein Deep-Dive speziell zu vLLM: PagedAttention, Continuous Batching, Quantisierungsunterstützung und Installation.',
-          '[GPU für On-Prem-Inferenz-Hardware wählen](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- Consumer- und Workstation-GPU-Stufen, falls Sie Hardware kaufen statt mieten wollen.',
+          '[GPU für On-Prem-Inferenz-Hardware wählen](/de/power-local-llm/best-gpu-buying-guide-local-llm) -- Consumer- und Workstation-GPU-Stufen, falls Sie Hardware kaufen statt mieten wollen.',
           '[Lokale KI-Workstation bauen](/de/power-local-llm/local-ai-workstation-build-guide) -- Teilelisten und Kosten für eine selbst gehostete Inferenz-Maschine.',
           '[llama.cpp vs Ollama vs vLLM im Vergleich](/de/local-llms/llamacpp-vs-ollama-vs-vllm) -- die Engine-Unterschiede, auf die dieser Leitfaden durchgehend verweist.',
           '[Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide) -- VRAM- und GPU-Grundlagen hinter der Flottendimensionierung oben.',
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[vLLM expliqué](/fr/power-local-llm/vllm-explained) -- un approfondissement consacré à vLLM : PagedAttention, continuous batching, prise en charge de la quantification, installation et exécution.',
-          '[Choisir un GPU pour du matériel d\'inférence sur site](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- niveaux de GPU grand public et workstation si vous dimensionnez du matériel à acheter plutôt qu\'à louer.',
+          '[Choisir un GPU pour du matériel d\'inférence sur site](/fr/power-local-llm/best-gpu-buying-guide-local-llm) -- niveaux de GPU grand public et workstation si vous dimensionnez du matériel à acheter plutôt qu\'à louer.',
           '[Construire une station de travail IA locale](/fr/power-local-llm/local-ai-workstation-build-guide) -- listes de composants et coûts pour une machine d\'inférence auto-hébergée.',
           '[llama.cpp vs Ollama vs vLLM comparés](/fr/local-llms/llamacpp-vs-ollama-vs-vllm) -- les différences de moteur référencées tout au long de ce guide.',
           '[Guide matériel pour LLM locaux](/fr/local-llms/local-llm-hardware-guide) -- fondamentaux VRAM et GPU derrière le calcul de dimensionnement de parc ci-dessus.',
@@ -1347,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[vLLM explicado](/es/power-local-llm/vllm-explained) -- un análisis a fondo dedicado a vLLM: PagedAttention, continuous batching, soporte de cuantización e instalación.',
-          '[Elegir una GPU para hardware de inferencia on-prem](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- niveles de GPU de consumo y workstation si vas a comprar hardware en lugar de alquilarlo.',
+          '[Elegir una GPU para hardware de inferencia on-prem](/es/power-local-llm/best-gpu-buying-guide-local-llm) -- niveles de GPU de consumo y workstation si vas a comprar hardware en lugar de alquilarlo.',
           '[Construir una estación de trabajo de IA local](/es/power-local-llm/local-ai-workstation-build-guide) -- listas de piezas y costes para una máquina de inferencia autoalojada.',
           '[llama.cpp vs Ollama vs vLLM comparados](/es/local-llms/llamacpp-vs-ollama-vs-vllm) -- las diferencias de motor referenciadas a lo largo de esta guía.',
           '[Guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide) -- fundamentos de VRAM y GPU detrás del cálculo de dimensionamiento de flota anterior.',
@@ -1685,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[vLLM explicado](/pt/power-local-llm/vllm-explained) -- um aprofundamento dedicado ao vLLM: PagedAttention, continuous batching, suporte a quantização e instalação.',
-          '[Escolher uma GPU para hardware de inferência on-prem](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- níveis de GPU de consumo e workstation se você for comprar hardware em vez de alugar.',
+          '[Escolher uma GPU para hardware de inferência on-prem](/pt/power-local-llm/best-gpu-buying-guide-local-llm) -- níveis de GPU de consumo e workstation se você for comprar hardware em vez de alugar.',
           '[Montar uma workstation de IA local](/pt/power-local-llm/local-ai-workstation-build-guide) -- listas de peças e custos para uma máquina de inferência auto-hospedada.',
           '[llama.cpp vs Ollama vs vLLM comparados](/pt/local-llms/llamacpp-vs-ollama-vs-vllm) -- as diferenças de engine referenciadas ao longo deste guia.',
           '[Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) -- fundamentos de VRAM e GPU por trás do cálculo de dimensionamento de frota acima.',
@@ -2023,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[vLLM解説](/ja/power-local-llm/vllm-explained) -- vLLMに特化した詳細解説:PagedAttention、continuous batching、量子化対応、インストール方法。',
-          '[オンプレミス推論ハードウェア向けGPUの選び方](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- レンタルではなく購入する場合のコンシューマー/ワークステーションGPU階層。',
+          '[オンプレミス推論ハードウェア向けGPUの選び方](/ja/power-local-llm/best-gpu-buying-guide-local-llm) -- レンタルではなく購入する場合のコンシューマー/ワークステーションGPU階層。',
           '[ローカルAIワークステーションの構築](/ja/power-local-llm/local-ai-workstation-build-guide) -- 自己ホスト型推論マシンのパーツリストと費用。',
           '[llama.cpp対Ollama対vLLM比較](/ja/local-llms/llamacpp-vs-ollama-vs-vllm) -- 本ガイド全体で参照するエンジンの違い。',
           '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) -- 上記のフリート見積もり計算の根拠となるVRAM・GPUの基礎知識。',
@@ -2361,7 +2361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[vLLM详解](/zh/power-local-llm/vllm-explained) -- 专注于vLLM的深入解读:PagedAttention、连续批处理、量化支持以及安装方法。',
-          '[为本地推理硬件选择GPU](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) —— 若您打算购买而非租用硬件,这里有消费级和工作站级GPU的分层选择。',
+          '[为本地推理硬件选择GPU](/zh/power-local-llm/best-gpu-buying-guide-local-llm) —— 若您打算购买而非租用硬件,这里有消费级和工作站级GPU的分层选择。',
           '[搭建本地AI工作站](/zh/power-local-llm/local-ai-workstation-build-guide) —— 自建推理主机的配件清单和成本。',
           '[llama.cpp对比Ollama对比vLLM](/zh/local-llms/llamacpp-vs-ollama-vs-vllm) —— 本指南全文引用的引擎差异详解。',
           '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) —— 上文集群规模计算背后的显存和GPU基础知识。',
@@ -2699,7 +2699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[شرح vLLM](/ar/power-local-llm/vllm-explained) -- تعمّق مخصص لـ vLLM: PagedAttention، التجميع المستمر، دعم التكميم، والتثبيت.',
-          '[اختيار وحدة معالجة رسومية لأجهزة استدلال محلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- مستويات وحدات المعالجة الرسومية الاستهلاكية ومحطات العمل إذا كنت تخطط لشراء الأجهزة بدلاً من استئجارها.',
+          '[اختيار وحدة معالجة رسومية لأجهزة استدلال محلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm) -- مستويات وحدات المعالجة الرسومية الاستهلاكية ومحطات العمل إذا كنت تخطط لشراء الأجهزة بدلاً من استئجارها.',
           '[بناء محطة عمل ذكاء اصطناعي محلية](/ar/power-local-llm/local-ai-workstation-build-guide) -- قوائم القطع والتكاليف لجهاز استدلال مستضاف ذاتياً.',
           '[مقارنة llama.cpp وOllama وvLLM](/ar/local-llms/llamacpp-vs-ollama-vs-vllm) -- فروق المحركات المُشار إليها في هذا الدليل.',
           '[دليل أجهزة نماذج اللغة المحلية](/ar/local-llms/local-llm-hardware-guide) -- أساسيات VRAM ووحدات المعالجة الرسومية وراء حساب حجم الأسطول أعلاه.',
@@ -3037,7 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 글',
         items: [
           '[vLLM 설명](/ko/power-local-llm/vllm-explained) -- vLLM만을 다루는 심층 가이드: PagedAttention, continuous batching, 양자화 지원, 설치 방법.',
-          '[온프레미스 추론 하드웨어용 GPU 선택하기](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- 임대가 아닌 구매를 고려한다면 참고할 소비자용/워크스테이션급 GPU 등급.',
+          '[온프레미스 추론 하드웨어용 GPU 선택하기](/ko/power-local-llm/best-gpu-buying-guide-local-llm) -- 임대가 아닌 구매를 고려한다면 참고할 소비자용/워크스테이션급 GPU 등급.',
           '[로컬 AI 워크스테이션 구축하기](/ko/power-local-llm/local-ai-workstation-build-guide) -- 자체 호스팅 추론 머신을 위한 부품 목록과 비용.',
           '[llama.cpp vs Ollama vs vLLM 비교](/ko/local-llms/llamacpp-vs-ollama-vs-vllm) -- 본 가이드 전반에서 참조하는 엔진 차이.',
           '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) -- 위 플릿 규모 산정 계산의 근거가 되는 VRAM 및 GPU 기본 지식.',

@@ -635,7 +635,7 @@
 - Tratar o MLX-LM como projeto comunitário não oficial
 - A organização `ml-explore` descreve seu trabalho como "by Apple". Descarta-lo como port comunitário leva a rejeita-lo por um risco de manutenção que não existe.
 - Ajustar quando a recuperação era a resposta
-- O fine-tuning ensina formato, tom e habilidades estreitas. E um jeito ruim e caro de injetar fatos que mudam, porque atualiza-los implica treinar de novo. Fatos pertencem a uma pipeline de recuperação — veja [RAG local sobre seus documentos](/pt/local-llms/local-rag-2026).
+- O fine-tuning ensina formato, tom e habilidades estreitas. E um jeito ruim e caro de injetar fatos que mudam, porque atualiza-los implica treinar de novo. Fatos pertencem a uma pipeline de recuperação — veja [RAG local sobre seus documentos](/pt/local-llms/local-rag).
 - **Se sua queixa é que o modelo não conhece os documentos da sua empresa, o fine-tuning é a ferramenta errada e vai custar um ciclo de treino até você descobrir isso.** Esse é um problema de recuperação. Uma pipeline RAG bem construída responde a partir de documentos que você pode atualizar nesta tar
 - Um teste prático: se você consegue escrever a resposta certa é cola-la no prompt, tem um problema de recuperação ou de prompting. Se consegue apenas descrever a forma de uma boa resposta, mas não seu conteúdo, ai sim é um problema de fine-tuning.
 - Qual é o melhor framework de fine-tuning de LLM em 2026?
@@ -679,7 +679,7 @@
 - [Requisitos de hardware para ajustar um modelo 7B](/pt/prompt-bites/fine-tuning-7b-model-locally-hardware) — o dimensionamento de VRAM e GPU que está página deixa de fora de proposito
 - [LoRA versus fine-tuning completo](/pt/prompt-bites/lora-vs-full-fine-tuning) — qual método você deveria estar orçando afinal
 - [Ajustar LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) — o passo a passo completo em hardware próprio
-- [RAG local sobre seus documentos](/pt/local-llms/local-rag-2026) — a alternativa de recuperação ao fine-tuning para conhecimento factual
+- [RAG local sobre seus documentos](/pt/local-llms/local-rag) — a alternativa de recuperação ao fine-tuning para conhecimento factual
 - Compara Unsloth, Axolotl e MLX-LM no fine-tuning local com os serviços de nuvem Together.ai e Fireworks.ai, com preços, licenças e recursos de fontes primárias.
 - Frameworks de aprendizado de máquina
 - Melhores frameworks e plataformas de fine-tuning de LLM
@@ -740,7 +740,7 @@
 - クラウドでのファインチューニングは、学習データをジョブの実行者に送ります。そのためローカルかクラウドかは費用だけでなくデータ管理の判断でもあります。これは法的助言ではありません。
 - **EU：** 顧客記録やサポート履歴から作る学習データには、GDPR上の個人データが含まれる場合があります。米国で運用されるサービスでは、処理委託契約（第28条）と有効な移転根拠（第44～49条）が必要です。重みに取り込まれた内容は、単一のプロンプトより削除が困難です。ローカル学習ならデータは自社の機材に残ります。
 - **日本：** 著作権法第30条の4は機械学習に比較的寛容なため、実際の制約はガバナンス面であることが多いです。AxolotlのYAMLのような設定をバージョン管理しておくと、どのデータからどのチェックポイントができたかを示しやすくなります。
-- **中国：** データ安全法（数据安全法）とCACの越境移転ルールにより、独自コーパスを海外基盤へ送ることが制限される場合があります。専門家に確認してください。オープンウェイトモデルをローカルで学習すれば移転は発生しません。[中国でのローカルLLM運用](/ja/local-llms/deepseek-local-china-data-privacy-2026)も参照。
+- **中国：** データ安全法（数据安全法）とCACの越境移転ルールにより、独自コーパスを海外基盤へ送ることが制限される場合があります。専門家に確認してください。オープンウェイトモデルをローカルで学習すれば移転は発生しません。[中国でのローカルLLM運用](/ja/local-llms/deepseek-local-china-data-privacy)も参照。
 - 学習データの行き先を説明する必要がある場合は、自分で管理する基盤で学習してください。
 - Together.aiはモデルごとの料金に変わり、Fireworks.aiはマネージドのSFT・DPOの新規ジョブを受け付けていません。古い比較記事の階層料金を写すと予算を誤るため、見積もり前に各社の料金ページを開いてください。
 - UnslothのコアライブラリはApache-2.0で無料です（Studio UIはAGPL-3.0）。READMEはマルチGPU対応を有料の制限なしに挙げています。有料プランの公開価格は見つからず、他で引用される金額は未確認です。
@@ -823,7 +823,7 @@
 - 云端微调需要把训练数据上传给执行任务的一方，因此本地还是云端不仅是成本问题，也是数据治理问题。本节不构成法律意见。
 - **欧盟：** 由客户记录或工单构成的训练集可能包含 GDPR 意义上的个人数据。使用美国托管的服务时，需要数据处理协议（第 28 条）和有效的跨境传输依据（第 44 至 49 条）。写入权重的内容比单条提示更难删除。本地训练可让数据留在自有硬件上。
 - **日本：** 著作权法第 30 条之 4 对机器学习相对宽松，实际约束多来自治理要求。把 Axolotl YAML 之类的训练配置纳入版本控制，有助于说明哪份数据产生了哪个检查点。
-- **中国：** 《数据安全法》和国家网信办的数据出境规则可能限制把自有语料发送到境外平台。请咨询法律顾问；在本地训练开放权重模型可避免出境。参见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy-2026)。
+- **中国：** 《数据安全法》和国家网信办的数据出境规则可能限制把自有语料发送到境外平台。请咨询法律顾问；在本地训练开放权重模型可避免出境。参见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy)。
 - 如果你必须能说明训练数据去了哪里，请在自己控制的基础设施上微调。
 - Together.ai 现在按模型定价，Fireworks.ai 也不再接受新的托管 SFT 或 DPO 任务。照抄旧对比文章里的分档价格会算错预算，估算前请打开供应商定价页。
 - Unsloth 核心库按 Apache-2.0 免费（Studio UI 为 AGPL-3.0），README 列出多卡支持且无付费限制。未找到付费层级的公开价格，其他地方引用的金额应视为未经核实。
@@ -914,7 +914,7 @@
 - يرفع الضبط السحابي بيانات تدريبك إلى من ينفّذ المهمة، لذا فالاختيار بين المحلي والسحابي قرار حوكمة بيانات لا مجرد مقارنة تكلفة. هذا ليس استشارة قانونية.
 - **الاتحاد الأوروبي:** قد تتضمن مجموعة تدريب من سجلات العملاء أو تذاكر الدعم بيانات شخصية وفق GDPR. وعندئذ تتطلب خدمة مستضافة في الولايات المتحدة اتفاقية معالجة (المادة 28) وأساسًا صالحًا للنقل (المواد 44 إلى 49). وما يدخل في الأوزان أصعب حذفًا من طلب واحد. التدريب المحلي يُبقي البيانات على عتادك.
 - **اليابان:** المادة 30-4 من قانون حق المؤلف متساهلة نسبيًا مع تعلم الآلة، لذا يأتي القيد غالبًا من الحوكمة. يساعد حفظ إعداد التدريب، مثل ملف YAML في Axolotl، ضمن التحكم بالإصدارات على بيان أي بيانات أنتجت أي نقطة حفظ.
-- **الصين:** قد يقيّد قانون أمن البيانات (数据安全法) وقواعد CAC للنقل عبر الحدود إرسال مدونة خاصة إلى منصة أجنبية. استشر محاميًا؛ وضبط نموذج مفتوح الأوزان محليًا يتجنب النقل. انظر [تشغيل النماذج المحلية في الصين](/ar/local-llms/deepseek-local-china-data-privacy-2026).
+- **الصين:** قد يقيّد قانون أمن البيانات (数据安全法) وقواعد CAC للنقل عبر الحدود إرسال مدونة خاصة إلى منصة أجنبية. استشر محاميًا؛ وضبط نموذج مفتوح الأوزان محليًا يتجنب النقل. انظر [تشغيل النماذج المحلية في الصين](/ar/local-llms/deepseek-local-china-data-privacy).
 - إن كان عليك بيان مصير بيانات تدريبك، فاضبط النموذج على بنية تتحكم فيها.
 - وضع الميزانية من جدول أسعار قديم
 - صارت Together.ai تسعّر الضبط لكل نموذج، ولم تعد Fireworks.ai تقبل مهام SFT أو DPO مُدارة جديدة. نقل أسعار الشرائح من مقارنات قديمة يعطي ميزانية خاطئة، فافتح صفحة المزوّد قبل التقدير.
@@ -1001,7 +1001,7 @@
 - 클라우드 파인튜닝은 학습 데이터를 작업을 실행하는 쪽에 업로드합니다. 따라서 로컬과 클라우드의 선택은 비용뿐 아니라 데이터 거버넌스 결정입니다. 이 내용은 법률 자문이 아닙니다.
 - **유럽연합:** 고객 기록이나 지원 티켓으로 만든 학습 세트에는 GDPR상 개인정보가 포함될 수 있습니다. 미국에서 운영하는 서비스라면 처리 위탁 계약(제28조)과 유효한 이전 근거(제44~49조)가 필요합니다. 가중치에 흡수된 내용은 프롬프트 하나보다 삭제하기 어렵습니다. 로컬 학습은 데이터를 자체 장비에 둡니다.
 - **일본:** 저작권법 제30조의4는 기계학습에 비교적 관대하므로 실제 제약은 거버넌스인 경우가 많습니다. Axolotl YAML 같은 학습 설정을 버전 관리하면 어떤 데이터가 어떤 체크포인트를 만들었는지 보이기 쉽습니다.
-- **중국:** 데이터 보안법(数据安全法)과 CAC의 국외 이전 규정은 자체 말뭉치를 해외 플랫폼에 보내는 것을 제한할 수 있습니다. 법률 전문가에게 확인하십시오. 오픈 웨이트 모델을 로컬에서 학습하면 이전이 발생하지 않습니다. [중국에서 로컬 LLM 실행](/ko/local-llms/deepseek-local-china-data-privacy-2026)을 참고하십시오.
+- **중국:** 데이터 보안법(数据安全法)과 CAC의 국외 이전 규정은 자체 말뭉치를 해외 플랫폼에 보내는 것을 제한할 수 있습니다. 법률 전문가에게 확인하십시오. 오픈 웨이트 모델을 로컬에서 학습하면 이전이 발생하지 않습니다. [중국에서 로컬 LLM 실행](/ko/local-llms/deepseek-local-china-data-privacy)을 참고하십시오.
 - 학습 데이터가 어디로 갔는지 설명해야 한다면 직접 통제하는 인프라에서 파인튜닝하십시오.
 - Together.ai는 이제 모델별로 과금하고 Fireworks.ai는 새 관리형 SFT·DPO 작업을 받지 않습니다. 과거 비교 글의 구간 요금을 옮기면 예산이 틀리므로 견적 전에 공급사 페이지를 여십시오.
 - Unsloth는 무료이며 무료 버전도 멀티 GPU를 지원합니까?

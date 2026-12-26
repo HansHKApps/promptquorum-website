@@ -373,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ALL-INKL.COM nennt keinen Verlängerungssprung:** der erste Monat ist kostenlos, danach €4,95/Monat ohne Mindestvertragslaufzeit (laut Anbieterseite, 13.12.2026).',
           '**Hostinger zeigt in Deutschland Euro-Preise.** Der Tarif Premium kostet 1,99 €/Monat bei 48 Monaten Vorauszahlung (95,52 € im Voraus) und verlängert sich auf 9,99 €/Monat, also etwa das Fünffache.',
           '**Ein deutscher Hoster kann Fragen zu Datenresidenz und anwendbarem Recht vereinfachen,** ersetzt aber keinen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO und ist keine Rechtsberatung — siehe Abschnitt Compliance unten.',
-          '**Dies ist Standard-Webhosting, keine GPU-Cloud-Rechenleistung.** IONOS und Hetzner bieten auch GPU-Cloud-Produkte für KI-Workloads an, separat behandelt in unserem [DSGVO-Cloud-GPU-Vergleich](/de/local-llms/eu-cloud-gpu-gdpr-2026) — der IONOS-Tarif auf dieser Seite ist deren Standard-Webhosting-Stufe, keine GPU-Rechenleistung.',
+          '**Dies ist Standard-Webhosting, keine GPU-Cloud-Rechenleistung.** IONOS und Hetzner bieten auch GPU-Cloud-Produkte für KI-Workloads an, separat behandelt in unserem [DSGVO-Cloud-GPU-Vergleich](/de/local-llms/eu-cloud-gpu-gdpr) — der IONOS-Tarif auf dieser Seite ist deren Standard-Webhosting-Stufe, keine GPU-Rechenleistung.',
           '**Eine Website braucht mehr als nur den Hosting-Tarif.** Eine separate Datenbank (Neon, Supabase), ein Offsite-Backup (Backblaze B2, Cloudflare R2, Wasabi) und ein sicherer Weg, große Dateien zu teilen, sind drei Entscheidungen, vor denen die meisten Website-Betreiber irgendwann stehen — unten mit direkt geprüften Preisen behandelt.',
         ],
       },
@@ -458,7 +458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hosting-vs-gpu-cloud',
         title: 'Standard-Hosting vs. KI-/GPU-Cloud-Hosting',
         content:
-          'IONOS und Hetzner betreiben auch GPU-Cloud-Produkte für KI-Workloads — siehe unseren [DSGVO-Cloud-GPU-Vergleich](/de/local-llms/eu-cloud-gpu-gdpr-2026) — aber der oben genannte IONOS-Tarif ist deren Standard-Webhosting-Stufe, keine GPU-Rechenleistung. Wenn Sie Rechenleistung zum Betreiben oder Fine-Tuning eines lokalen LLM benötigen statt eine Website zu hosten, gibt es drei Wege, keiner davon ist Standard-Webhosting: (1) eine GPU stundenweise mieten und das Modell selbst betreiben — siehe den [Cloud-GPU-Mietratgeber 2026](/de/power-local-llm/cloud-gpu-rental-guide-2026) für Stundenpreise bei Runpod, Lambda Labs und Vast.ai, oder den oben verlinkten EU-spezifischen Vergleich für DSGVO-fokussierte GPU-Anbieter einschließlich Hetzner; (2) eine verwaltete Inferenz-API aufrufen, die pro Token oder pro Anfrage abrechnet und keine eigene GPU-Verwaltung erfordert; (3) eine eigene KI-Workstation aufbauen und die Hardware besitzen, was eine höhere Vorabinvestition gegen keine laufende Mietrechnung tauscht.',
+          'IONOS und Hetzner betreiben auch GPU-Cloud-Produkte für KI-Workloads — siehe unseren [DSGVO-Cloud-GPU-Vergleich](/de/local-llms/eu-cloud-gpu-gdpr) — aber der oben genannte IONOS-Tarif ist deren Standard-Webhosting-Stufe, keine GPU-Rechenleistung. Wenn Sie Rechenleistung zum Betreiben oder Fine-Tuning eines lokalen LLM benötigen statt eine Website zu hosten, gibt es drei Wege, keiner davon ist Standard-Webhosting: (1) eine GPU stundenweise mieten und das Modell selbst betreiben — siehe den [Cloud-GPU-Mietratgeber 2026](/de/power-local-llm/cloud-gpu-rental-guide-2026) für Stundenpreise bei Runpod, Lambda Labs und Vast.ai, oder den oben verlinkten EU-spezifischen Vergleich für DSGVO-fokussierte GPU-Anbieter einschließlich Hetzner; (2) eine verwaltete Inferenz-API aufrufen, die pro Token oder pro Anfrage abrechnet und keine eigene GPU-Verwaltung erfordert; (3) eine eigene KI-Workstation aufbauen und die Hardware besitzen, was eine höhere Vorabinvestition gegen keine laufende Mietrechnung tauscht.',
       },
       hostingTypesExplained: {
         id: 'hosting-types-explained',
@@ -556,7 +556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Bieten IONOS oder Hetzner GPU-Cloud-Hosting für KI-Workloads an?',
-            a: 'Ja, beide betreiben separate GPU-Cloud-Produkte für KI-Rechenleistung, unabhängig von ihren Standard-Webhosting-Tarifen. Siehe den [DSGVO-Cloud-GPU-Vergleich](/de/local-llms/eu-cloud-gpu-gdpr-2026) für diese Produktlinie — die IONOS-Preise auf dieser Seite gelten für Standard-Webhosting, nicht für GPU-Rechenleistung.',
+            a: 'Ja, beide betreiben separate GPU-Cloud-Produkte für KI-Rechenleistung, unabhängig von ihren Standard-Webhosting-Tarifen. Siehe den [DSGVO-Cloud-GPU-Vergleich](/de/local-llms/eu-cloud-gpu-gdpr) für diese Produktlinie — die IONOS-Preise auf dieser Seite gelten für Standard-Webhosting, nicht für GPU-Rechenleistung.',
           },
           {
             q: 'Reicht die im Hosting-Tarif enthaltene Datenbank aus, oder brauche ich eine separate?',
@@ -576,7 +576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Gibt es KI-Hosting in Deutschland, und was kostet ein KI-Server?',
-            a: 'Die hier verglichenen Webhosting-Tarife haben keine GPU und eignen sich nicht, um ein lokales LLM auszuführen. KI-Hosting bedeutet entweder eine gemietete GPU, die nach Stunden abgerechnet wird, oder eine Inferenz-API mit Abrechnung pro Token. Anbieter und Kosten vergleichen wir im [DSGVO-Cloud-GPU-Vergleich](/de/local-llms/eu-cloud-gpu-gdpr-2026) und im [Cloud-GPU-Mietratgeber](/de/power-local-llm/cloud-gpu-rental-guide-2026).',
+            a: 'Die hier verglichenen Webhosting-Tarife haben keine GPU und eignen sich nicht, um ein lokales LLM auszuführen. KI-Hosting bedeutet entweder eine gemietete GPU, die nach Stunden abgerechnet wird, oder eine Inferenz-API mit Abrechnung pro Token. Anbieter und Kosten vergleichen wir im [DSGVO-Cloud-GPU-Vergleich](/de/local-llms/eu-cloud-gpu-gdpr) und im [Cloud-GPU-Mietratgeber](/de/power-local-llm/cloud-gpu-rental-guide-2026).',
           },
         ],
       },
@@ -584,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Lektüre',
         items: [
-          '[Cloud-GPU-Anbieter in der EU im DSGVO-Kontext vergleichen](/de/local-llms/eu-cloud-gpu-gdpr-2026) — Hetzner, IONOS GPU Cloud und andere EU-native GPU-Anbieter für KI-Workloads, unabhängig vom Webhosting.',
+          '[Cloud-GPU-Anbieter in der EU im DSGVO-Kontext vergleichen](/de/local-llms/eu-cloud-gpu-gdpr) — Hetzner, IONOS GPU Cloud und andere EU-native GPU-Anbieter für KI-Workloads, unabhängig vom Webhosting.',
           '[Cloud-GPU-Miete allgemein vergleichen](/de/power-local-llm/cloud-gpu-rental-guide-2026) — Runpod, Lambda Labs und Vast.ai nach Stundenpreis, Verfügbarkeit und Einrichtungszeit.',
           '[Die globale Seite mit geprüften Webhosting-Preisen ansehen](/de/power-local-llm/best-web-hosting) — das weltweite Gegenstück zu dieser Deutschland-Seite.',
         ],

@@ -138,7 +138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict: Who Should Rent Here',
         content:
-          '**Rent on Vast.ai when price and GPU choice matter more than uniformity, and when an interruption or a slower host costs you little.** It fits fine-tuning with checkpoints, batch jobs, benchmarking and trying a model before buying a card. If you are weighing renting against owning, the [local LLM cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) gives a break-even view.\n\n**Do not treat a cheap marketplace host as a private environment.** Vast.ai\'s own security FAQ says hosts run by individuals may follow looser security practices. For sensitive data, filter for Secure Cloud or choose a provider with a single operator.\n\nFor a side-by-side with a managed alternative, read the [Runpod review](/power-local-llm/runpod-review) and the [Runpod vs Vast.ai pricing comparison](/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Rent on Vast.ai when price and GPU choice matter more than uniformity, and when an interruption or a slower host costs you little.** It fits fine-tuning with checkpoints, batch jobs, benchmarking and trying a model before buying a card. If you are weighing renting against owning, the [local LLM cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent) gives a break-even view.\n\n**Do not treat a cheap marketplace host as a private environment.** Vast.ai\'s own security FAQ says hosts run by individuals may follow looser security practices. For sensitive data, filter for Secure Cloud or choose a provider with a single operator.\n\nFor a side-by-side with a managed alternative, read the [Runpod review](/power-local-llm/runpod-review) and the [Runpod vs Vast.ai pricing comparison](/prompt-bites/runpod-vs-vastai-pricing).',
         affiliateLinks: [
           { label: 'Check Vast.ai GPU pricing →', url: 'https://vast.ai/pricing', productName: 'Vast.ai GPU Cloud', productCategory: 'GPU Cloud' },
         ],
@@ -285,7 +285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Managed pods with a Secure/Community split:** [Runpod review](/power-local-llm/runpod-review).',
           '**Another community GPU marketplace:** [Clore.ai review](/power-local-llm/clore-ai-review), which is crypto-denominated.',
-          '**Owning hardware:** compare against buying with the [cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) before committing to a rental.',
+          '**Owning hardware:** compare against buying with the [cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent) before committing to a rental.',
           'Larger providers such as [Lambda](https://lambda.ai/) and [CoreWeave](https://www.coreweave.com/) are single-operator clouds; this review did not verify their prices.',
         ],
       },
@@ -331,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Clore.ai Review](/power-local-llm/clore-ai-review): another GPU marketplace',
           '[Runpod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing): the price comparison',
           '[Cloud GPU Cost per Hour](/prompt-bites/cloud-gpu-cost-per-hour): hourly rate context',
-          '[Local LLM Cost Calculator: Build vs Rent](/local-llms/local-llm-cost-calculator-build-vs-rent-2026): break-even view',
+          '[Local LLM Cost Calculator: Build vs Rent](/local-llms/local-llm-cost-calculator-build-vs-rent): break-even view',
           '[How Much VRAM Does a Local LLM Need](/local-llms/how-much-vram-local-llm): sizing the GPU',
           '[How to Install Ollama](/local-llms/how-to-install-ollama): run a model in the container',
           '[vLLM Explained](/power-local-llm/vllm-explained): higher-throughput serving',
@@ -493,7 +493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit: Für wen sich die Miete hier eignet',
         content:
-          '**Mieten Sie bei Vast.ai, wenn Preis und GPU-Auswahl wichtiger sind als Einheitlichkeit und wenn eine Unterbrechung oder ein langsamerer Host Sie wenig kostet.** Es passt zu Fine-Tuning mit Checkpoints, Batch-Jobs, Benchmarking und dem Ausprobieren eines Modells vor dem Kauf einer Karte. Wenn Sie Mieten und Besitzen abwägen, liefert der [Kostenrechner für lokale LLMs](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) eine Break-even-Sicht.\n\n**Behandeln Sie einen günstigen Marktplatz-Host nicht als private Umgebung.** Vast.ais eigene Sicherheits-FAQ sagt, einzelne Hosts könnten weniger formale Sicherheitsmaßnahmen haben. Filtern Sie für sensible Daten nach Secure Cloud oder wählen Sie einen Anbieter mit einem einzigen Betreiber.\n\nFür einen direkten Vergleich mit einer verwalteten Alternative lesen Sie das [Runpod-Review](/de/power-local-llm/runpod-review) und den [Preisvergleich Runpod vs. Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Mieten Sie bei Vast.ai, wenn Preis und GPU-Auswahl wichtiger sind als Einheitlichkeit und wenn eine Unterbrechung oder ein langsamerer Host Sie wenig kostet.** Es passt zu Fine-Tuning mit Checkpoints, Batch-Jobs, Benchmarking und dem Ausprobieren eines Modells vor dem Kauf einer Karte. Wenn Sie Mieten und Besitzen abwägen, liefert der [Kostenrechner für lokale LLMs](/de/local-llms/local-llm-cost-calculator-build-vs-rent) eine Break-even-Sicht.\n\n**Behandeln Sie einen günstigen Marktplatz-Host nicht als private Umgebung.** Vast.ais eigene Sicherheits-FAQ sagt, einzelne Hosts könnten weniger formale Sicherheitsmaßnahmen haben. Filtern Sie für sensible Daten nach Secure Cloud oder wählen Sie einen Anbieter mit einem einzigen Betreiber.\n\nFür einen direkten Vergleich mit einer verwalteten Alternative lesen Sie das [Runpod-Review](/de/power-local-llm/runpod-review) und den [Preisvergleich Runpod vs. Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).',
         affiliateLinks: [
           { label: 'Vast.ai-GPU-Preise prüfen →', url: 'https://vast.ai/pricing', productName: 'Vast.ai GPU Cloud', productCategory: 'GPU Cloud' },
         ],
@@ -640,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Verwaltete Pods mit Secure/Community-Aufteilung:** [Runpod-Review](/de/power-local-llm/runpod-review).',
           '**Ein weiterer GPU-Marktplatz der Community:** [Clore.ai-Review](/de/power-local-llm/clore-ai-review), der in Krypto abgerechnet wird.',
-          '**Hardware besitzen:** Vergleichen Sie vor einer Miete mit dem Kauf über den [Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Hardware besitzen:** Vergleichen Sie vor einer Miete mit dem Kauf über den [Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent).',
           'Größere Anbieter wie [Lambda](https://lambda.ai/) und [CoreWeave](https://www.coreweave.com/) sind Clouds mit einem einzigen Betreiber; ihre Preise wurden in dieser Rezension nicht verifiziert.',
         ],
       },
@@ -686,7 +686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Clore.ai-Review](/de/power-local-llm/clore-ai-review): ein weiterer GPU-Marktplatz',
           '[Runpod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing): der Preisvergleich',
           '[Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour): Kontext zu Stundenpreisen',
-          '[Kostenrechner für lokale LLMs: Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026): Break-even-Sicht',
+          '[Kostenrechner für lokale LLMs: Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent): Break-even-Sicht',
           '[Wie viel VRAM braucht ein lokales LLM](/de/local-llms/how-much-vram-local-llm): die GPU richtig dimensionieren',
           '[Ollama installieren](/de/local-llms/how-to-install-ollama): ein Modell im Container ausführen',
           '[vLLM erklärt](/de/power-local-llm/vllm-explained): Serving mit höherem Durchsatz',
@@ -848,7 +848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict : qui devrait louer ici',
         content:
-          '**Louez sur Vast.ai quand le prix et le choix de GPU comptent plus que l\'uniformité, et qu\'une interruption ou un hôte plus lent vous coûte peu.** Il convient au fine-tuning avec checkpoints, aux traitements par lots, aux benchmarks et à l\'essai d\'un modèle avant d\'acheter une carte. Si vous hésitez entre location et achat, le [calculateur de coûts des LLM locaux](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) donne une vision du seuil de rentabilité.\n\n**Ne traitez pas un hôte bon marché de la place de marché comme un environnement privé.** La FAQ sécurité de Vast.ai indique elle-même que les hôtes individuels peuvent avoir des mesures de sécurité moins formelles. Pour des données sensibles, filtrez sur Secure Cloud ou choisissez un fournisseur à opérateur unique.\n\nPour une comparaison directe avec une alternative gérée, lisez [l\'avis sur Runpod](/fr/power-local-llm/runpod-review) et la [comparaison des tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Louez sur Vast.ai quand le prix et le choix de GPU comptent plus que l\'uniformité, et qu\'une interruption ou un hôte plus lent vous coûte peu.** Il convient au fine-tuning avec checkpoints, aux traitements par lots, aux benchmarks et à l\'essai d\'un modèle avant d\'acheter une carte. Si vous hésitez entre location et achat, le [calculateur de coûts des LLM locaux](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) donne une vision du seuil de rentabilité.\n\n**Ne traitez pas un hôte bon marché de la place de marché comme un environnement privé.** La FAQ sécurité de Vast.ai indique elle-même que les hôtes individuels peuvent avoir des mesures de sécurité moins formelles. Pour des données sensibles, filtrez sur Secure Cloud ou choisissez un fournisseur à opérateur unique.\n\nPour une comparaison directe avec une alternative gérée, lisez [l\'avis sur Runpod](/fr/power-local-llm/runpod-review) et la [comparaison des tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).',
         affiliateLinks: [
           { label: 'Vérifier les tarifs GPU de Vast.ai →', url: 'https://vast.ai/pricing', productName: 'Vast.ai GPU Cloud', productCategory: 'GPU Cloud' },
         ],
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Pods gérés avec séparation Secure/Community :** [avis sur Runpod](/fr/power-local-llm/runpod-review).',
           '**Autre place de marché de GPU communautaire :** [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review), libellée en crypto.',
-          '**Posséder le matériel :** comparez avec un achat grâce au [calculateur de coûts](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) avant de vous engager dans une location.',
+          '**Posséder le matériel :** comparez avec un achat grâce au [calculateur de coûts](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) avant de vous engager dans une location.',
           'Des fournisseurs plus grands comme [Lambda](https://lambda.ai/) et [CoreWeave](https://www.coreweave.com/) sont des clouds à opérateur unique ; cet avis n\'a pas vérifié leurs prix.',
         ],
       },
@@ -1041,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Avis sur Clore.ai](/fr/power-local-llm/clore-ai-review) : une autre place de marché de GPU',
           '[Tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) : la comparaison des prix',
           '[Coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour) : repères de tarifs horaires',
-          '[Calculateur de coûts des LLM locaux : achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) : vision du seuil de rentabilité',
+          '[Calculateur de coûts des LLM locaux : achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent) : vision du seuil de rentabilité',
           '[Combien de VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm) : dimensionner le GPU',
           '[Installer Ollama](/fr/local-llms/how-to-install-ollama) : exécuter un modèle dans le conteneur',
           '[vLLM expliqué](/fr/power-local-llm/vllm-explained) : un service à plus haut débit',
@@ -1203,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto: quién debería alquilar aquí',
         content:
-          '**Alquila en Vast.ai cuando el precio y la variedad de GPUs importen más que la uniformidad, y cuando una interrupción o un host más lento te cuesten poco.** Encaja en fine-tuning con checkpoints, trabajos por lotes, benchmarks y probar un modelo antes de comprar una tarjeta. Si estás sopesando alquilar frente a comprar, la [calculadora de coste de LLM locales](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) te da una vista del punto de equilibrio.\n\n**No trates un host barato de marketplace como un entorno privado.** La propia FAQ de seguridad de Vast.ai dice que los hosts individuales pueden tener medidas de seguridad menos formales. Para datos sensibles, filtra por Secure Cloud o elige un proveedor con un único operador.\n\nPara una comparación directa con una alternativa gestionada, lee el [análisis de Runpod](/es/power-local-llm/runpod-review) y la [comparativa de precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Alquila en Vast.ai cuando el precio y la variedad de GPUs importen más que la uniformidad, y cuando una interrupción o un host más lento te cuesten poco.** Encaja en fine-tuning con checkpoints, trabajos por lotes, benchmarks y probar un modelo antes de comprar una tarjeta. Si estás sopesando alquilar frente a comprar, la [calculadora de coste de LLM locales](/es/local-llms/local-llm-cost-calculator-build-vs-rent) te da una vista del punto de equilibrio.\n\n**No trates un host barato de marketplace como un entorno privado.** La propia FAQ de seguridad de Vast.ai dice que los hosts individuales pueden tener medidas de seguridad menos formales. Para datos sensibles, filtra por Secure Cloud o elige un proveedor con un único operador.\n\nPara una comparación directa con una alternativa gestionada, lee el [análisis de Runpod](/es/power-local-llm/runpod-review) y la [comparativa de precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).',
         affiliateLinks: [
           { label: 'Consulta los precios de GPU de Vast.ai →', url: 'https://vast.ai/pricing', productName: 'Vast.ai GPU Cloud', productCategory: 'GPU Cloud' },
         ],
@@ -1350,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Pods gestionados con división Secure/Community:** [análisis de Runpod](/es/power-local-llm/runpod-review).',
           '**Otro marketplace de GPUs comunitario:** [análisis de Clore.ai](/es/power-local-llm/clore-ai-review), denominado en cripto.',
-          '**Tener hardware propio:** compáralo con la compra usando la [calculadora de costes](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) antes de comprometerte con un alquiler.',
+          '**Tener hardware propio:** compáralo con la compra usando la [calculadora de costes](/es/local-llms/local-llm-cost-calculator-build-vs-rent) antes de comprometerte con un alquiler.',
           'Proveedores más grandes como [Lambda](https://lambda.ai/) y [CoreWeave](https://www.coreweave.com/) son nubes de un solo operador; este análisis no verificó sus precios.',
         ],
       },
@@ -1396,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análisis de Clore.ai](/es/power-local-llm/clore-ai-review): otro marketplace de GPUs',
           '[Precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing): la comparativa de precios',
           '[Coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour): contexto de tarifas por hora',
-          '[Calculadora de coste de LLM local: comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026): vista del punto de equilibrio',
+          '[Calculadora de coste de LLM local: comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent): vista del punto de equilibrio',
           '[Cuánta VRAM necesita un LLM local](/es/local-llms/how-much-vram-local-llm): dimensionar la GPU',
           '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama): ejecuta un modelo en el contenedor',
           '[vLLM explicado](/es/power-local-llm/vllm-explained): servicio de mayor rendimiento',
@@ -1558,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総合評価：どんな人が借りるべきか',
         content:
-          '**均一性より価格とGPUの選択肢が重要で、中断や遅いホストによる損失が小さいなら、Vast.aiで借りる価値があります。** チェックポイント付きのファインチューニング、バッチジョブ、ベンチマーク、カードを買う前のモデルの試用に向いています。借りるか所有するかを検討中なら、[ローカルLLMのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)で損益分岐点を確認できます。\n\n**安いマーケットプレイスのホストを、プライベートな環境とみなさないでください。** Vast.ai自身のセキュリティFAQにも、個々のホストはセキュリティ対策が形式的でない場合があると書かれています。機微なデータにはSecure Cloudで絞り込むか、運営者が1社のプロバイダーを選んでください。\n\nマネージド型の代替との比較は、[Runpodレビュー](/ja/power-local-llm/runpod-review)と[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)をご覧ください。',
+          '**均一性より価格とGPUの選択肢が重要で、中断や遅いホストによる損失が小さいなら、Vast.aiで借りる価値があります。** チェックポイント付きのファインチューニング、バッチジョブ、ベンチマーク、カードを買う前のモデルの試用に向いています。借りるか所有するかを検討中なら、[ローカルLLMのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)で損益分岐点を確認できます。\n\n**安いマーケットプレイスのホストを、プライベートな環境とみなさないでください。** Vast.ai自身のセキュリティFAQにも、個々のホストはセキュリティ対策が形式的でない場合があると書かれています。機微なデータにはSecure Cloudで絞り込むか、運営者が1社のプロバイダーを選んでください。\n\nマネージド型の代替との比較は、[Runpodレビュー](/ja/power-local-llm/runpod-review)と[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)をご覧ください。',
         affiliateLinks: [
           { label: 'Vast.aiのGPU料金を確認 →', url: 'https://vast.ai/pricing', productName: 'Vast.ai GPU Cloud', productCategory: 'GPU Cloud' },
         ],
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Secure/Community階層のあるマネージド型Pod：** [Runpodレビュー](/ja/power-local-llm/runpod-review)。',
           '**もう1つのコミュニティGPUマーケットプレイス：** 暗号資産建ての[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)。',
-          '**ハードウェアを所有する：** レンタルを決める前に、[コスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)で購入と比較してください。',
+          '**ハードウェアを所有する：** レンタルを決める前に、[コスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)で購入と比較してください。',
           '[Lambda](https://lambda.ai/)や[CoreWeave](https://www.coreweave.com/)などの大手プロバイダーは、運営者が1社のクラウドです。このレビューでは、それらの料金は確認していません。',
         ],
       },
@@ -1752,7 +1752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)：もう1つのGPUマーケットプレイス',
           '[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)：料金の比較',
           '[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)：時間単価の目安',
-          '[ローカルLLMのコスト計算ツール：購入とレンタル](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)：損益分岐点',
+          '[ローカルLLMのコスト計算ツール：購入とレンタル](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)：損益分岐点',
           '[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)：GPUのサイズを見極める',
           '[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)：コンテナでモデルを動かす',
           '[vLLMの解説](/ja/power-local-llm/vllm-explained)：高スループットの提供',
@@ -1914,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论：谁应该在这里租用',
         content:
-          '**当价格和 GPU 选择比统一性更重要，并且中断或主机较慢造成的损失很小时，就在 Vast.ai 租用。** 它适合带检查点的微调、批处理任务、基准测试，以及在购买显卡之前先试用某个模型。如果你在权衡租用与自购，[本地 LLM 成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)可以给出盈亏平衡视角。\n\n**不要把便宜的市场主机当作私有环境。** Vast.ai 自己的安全 FAQ 称个别主机的安全措施可能不够正式。对于敏感数据，请筛选 Secure Cloud，或选择只有单一运营方的服务商。\n\n要与托管型替代方案并排比较，请阅读 [Runpod 评测](/zh/power-local-llm/runpod-review)和 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
+          '**当价格和 GPU 选择比统一性更重要，并且中断或主机较慢造成的损失很小时，就在 Vast.ai 租用。** 它适合带检查点的微调、批处理任务、基准测试，以及在购买显卡之前先试用某个模型。如果你在权衡租用与自购，[本地 LLM 成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)可以给出盈亏平衡视角。\n\n**不要把便宜的市场主机当作私有环境。** Vast.ai 自己的安全 FAQ 称个别主机的安全措施可能不够正式。对于敏感数据，请筛选 Secure Cloud，或选择只有单一运营方的服务商。\n\n要与托管型替代方案并排比较，请阅读 [Runpod 评测](/zh/power-local-llm/runpod-review)和 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。',
         affiliateLinks: [
           { label: '查看 Vast.ai GPU 价格 →', url: 'https://vast.ai/pricing', productName: 'Vast.ai GPU Cloud', productCategory: 'GPU Cloud' },
         ],
@@ -2061,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**划分 Secure/Community 的托管 Pod：**[Runpod 评测](/zh/power-local-llm/runpod-review)。',
           '**另一个社区 GPU 市场：**[Clore.ai 评测](/zh/power-local-llm/clore-ai-review)，以加密货币计价。',
-          '**自购硬件：** 在承诺租用之前，先用[成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)对比自购。',
+          '**自购硬件：** 在承诺租用之前，先用[成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)对比自购。',
           '[Lambda](https://lambda.ai/) 和 [CoreWeave](https://www.coreweave.com/) 等较大的服务商是单一运营方的云；本评测没有核实它们的价格。',
         ],
       },
@@ -2107,7 +2107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Clore.ai 评测](/zh/power-local-llm/clore-ai-review)：另一个 GPU 市场',
           '[Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)：价格对比',
           '[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)：每小时费率背景',
-          '[本地 LLM 成本计算器：自建与租用](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)：盈亏平衡视角',
+          '[本地 LLM 成本计算器：自建与租用](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)：盈亏平衡视角',
           '[本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)：确定 GPU 规格',
           '[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)：在容器中运行模型',
           '[vLLM 详解](/zh/power-local-llm/vllm-explained)：更高吞吐的服务方式',
@@ -2270,7 +2270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론: 여기서 대여해야 하는 사람',
         content:
-          '**균일성보다 가격과 GPU 선택폭이 중요하고, 중단되거나 느린 호스트로 인한 손해가 작다면 Vast.ai에서 대여하십시오.** 체크포인트가 있는 파인튜닝, 배치 작업, 벤치마킹, 카드를 사기 전 모델을 시험해 보는 용도에 맞습니다. 대여와 소유 중 고민한다면 [로컬 LLM 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)에서 손익분기점을 볼 수 있습니다.\n\n**저렴한 마켓플레이스 호스트를 사설 환경으로 취급하지 마십시오.** Vast.ai의 보안 FAQ도 개별 호스트는 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고 밝힙니다. 민감한 데이터라면 Secure Cloud로 필터링하거나 운영 주체가 하나인 제공업체를 선택하십시오.\n\n관리형 대안과 나란히 비교하려면 [Runpod 리뷰](/ko/power-local-llm/runpod-review)와 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 읽어 보십시오.',
+          '**균일성보다 가격과 GPU 선택폭이 중요하고, 중단되거나 느린 호스트로 인한 손해가 작다면 Vast.ai에서 대여하십시오.** 체크포인트가 있는 파인튜닝, 배치 작업, 벤치마킹, 카드를 사기 전 모델을 시험해 보는 용도에 맞습니다. 대여와 소유 중 고민한다면 [로컬 LLM 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)에서 손익분기점을 볼 수 있습니다.\n\n**저렴한 마켓플레이스 호스트를 사설 환경으로 취급하지 마십시오.** Vast.ai의 보안 FAQ도 개별 호스트는 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고 밝힙니다. 민감한 데이터라면 Secure Cloud로 필터링하거나 운영 주체가 하나인 제공업체를 선택하십시오.\n\n관리형 대안과 나란히 비교하려면 [Runpod 리뷰](/ko/power-local-llm/runpod-review)와 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 읽어 보십시오.',
         affiliateLinks: [
           { label: 'Vast.ai GPU 가격 확인 →', url: 'https://vast.ai/pricing', productName: 'Vast.ai GPU Cloud', productCategory: 'GPU Cloud' },
         ],
@@ -2418,7 +2418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Secure/Community 구분이 있는 관리형 Pod:** [Runpod 리뷰](/ko/power-local-llm/runpod-review).',
           '**또 다른 커뮤니티 GPU 마켓플레이스:** 암호화폐로 결제하는 [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review).',
-          '**하드웨어 소유:** 대여를 결정하기 전에 [비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)로 구매와 비교하십시오.',
+          '**하드웨어 소유:** 대여를 결정하기 전에 [비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)로 구매와 비교하십시오.',
           '[Lambda](https://lambda.ai/)와 [CoreWeave](https://www.coreweave.com/) 같은 대형 제공업체는 운영 주체가 하나인 클라우드입니다. 이 리뷰에서는 이들의 가격을 확인하지 않았습니다.',
         ],
       },
@@ -2464,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review): 또 다른 GPU 마켓플레이스',
           '[Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing): 가격 비교',
           '[클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour): 시간당 요금 맥락',
-          '[로컬 LLM 비용 계산기: 구매 vs 대여](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026): 손익분기점 확인',
+          '[로컬 LLM 비용 계산기: 구매 vs 대여](/ko/local-llms/local-llm-cost-calculator-build-vs-rent): 손익분기점 확인',
           '[로컬 LLM에는 VRAM이 얼마나 필요합니까](/ko/local-llms/how-much-vram-local-llm): GPU 크기 정하기',
           '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama): 컨테이너에서 모델 실행하기',
           '[vLLM 설명](/ko/power-local-llm/vllm-explained): 더 높은 처리량의 서빙',
@@ -2626,7 +2626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito: Quem Deve Alugar Aqui',
         content:
-          '**Alugue na Vast.ai quando preço e escolha de GPU importam mais que uniformidade, e quando uma interrupção ou um host mais lento custam pouco.** Serve para fine-tuning com checkpoints, jobs em lote, benchmarks e para testar um modelo antes de comprar uma placa. Se você está pesando alugar contra comprar, a [calculadora de custo de LLM local](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) dá uma visão do ponto de equilíbrio.\n\n**Não trate um host barato de marketplace como um ambiente privado.** O próprio FAQ de segurança da Vast.ai diz que hosts individuais podem ter medidas de segurança menos formais. Para dados sensíveis, filtre por Secure Cloud ou escolha um provedor com um único operador.\n\nPara uma comparação lado a lado com uma alternativa gerenciada, leia a [análise da Runpod](/pt/power-local-llm/runpod-review) e a [comparação de preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).',
+          '**Alugue na Vast.ai quando preço e escolha de GPU importam mais que uniformidade, e quando uma interrupção ou um host mais lento custam pouco.** Serve para fine-tuning com checkpoints, jobs em lote, benchmarks e para testar um modelo antes de comprar uma placa. Se você está pesando alugar contra comprar, a [calculadora de custo de LLM local](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) dá uma visão do ponto de equilíbrio.\n\n**Não trate um host barato de marketplace como um ambiente privado.** O próprio FAQ de segurança da Vast.ai diz que hosts individuais podem ter medidas de segurança menos formais. Para dados sensíveis, filtre por Secure Cloud ou escolha um provedor com um único operador.\n\nPara uma comparação lado a lado com uma alternativa gerenciada, leia a [análise da Runpod](/pt/power-local-llm/runpod-review) e a [comparação de preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).',
         affiliateLinks: [
           { label: 'Ver preços de GPU da Vast.ai →', url: 'https://vast.ai/pricing', productName: 'Vast.ai GPU Cloud', productCategory: 'GPU Cloud' },
         ],
@@ -2773,7 +2773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Pods gerenciados com divisão Secure/Community:** [análise da Runpod](/pt/power-local-llm/runpod-review).',
           '**Outro marketplace comunitário de GPUs:** [análise da Clore.ai](/pt/power-local-llm/clore-ai-review), denominado em cripto.',
-          '**Ter o próprio hardware:** compare com a compra usando a [calculadora de custo](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) antes de se comprometer com um aluguel.',
+          '**Ter o próprio hardware:** compare com a compra usando a [calculadora de custo](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) antes de se comprometer com um aluguel.',
           'Provedores maiores como [Lambda](https://lambda.ai/) e [CoreWeave](https://www.coreweave.com/) são nuvens de operador único; esta análise não verificou os preços deles.',
         ],
       },
@@ -2819,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise da Clore.ai](/pt/power-local-llm/clore-ai-review): outro marketplace de GPUs',
           '[Preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing): a comparação de preços',
           '[Custo de GPU na Nuvem por Hora](/pt/prompt-bites/cloud-gpu-cost-per-hour): contexto das tarifas por hora',
-          '[Calculadora de Custo de LLM Local: Comprar vs Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026): visão do ponto de equilíbrio',
+          '[Calculadora de Custo de LLM Local: Comprar vs Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent): visão do ponto de equilíbrio',
           '[Quanta VRAM um LLM Local Precisa](/pt/local-llms/how-much-vram-local-llm): dimensionando a GPU',
           '[Como Instalar o Ollama](/pt/local-llms/how-to-install-ollama): rode um modelo no contêiner',
           '[vLLM Explicado](/pt/power-local-llm/vllm-explained): serviço de maior throughput',
@@ -2981,7 +2981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم: لمن يناسب الاستئجار هنا',
         content:
-          '**استأجر من Vast.ai عندما يهمك السعر وتنوع GPU أكثر من التوحيد، وعندما يكلّفك الانقطاع أو المضيف الأبطأ القليل.** تناسب الضبط الدقيق مع نقاط حفظ، والمهام الدفعية، واختبارات الأداء، وتجربة نموذج قبل شراء بطاقة. وإذا كنت توازن بين الاستئجار والامتلاك، فإن [حاسبة تكلفة LLM المحلي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) تعطيك رؤية لنقطة التعادل.\n\n**لا تعامل مضيفًا رخيصًا في السوق على أنه بيئة خاصة.** تذكر أسئلة الأمان في Vast.ai نفسها أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. وللبيانات الحساسة، فعّل مرشح Secure Cloud أو اختر مزودًا بمشغّل واحد.\n\nوللمقارنة جنبًا إلى جنب مع بديل مُدار، اقرأ [مراجعة Runpod](/ar/power-local-llm/runpod-review) و[مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).',
+          '**استأجر من Vast.ai عندما يهمك السعر وتنوع GPU أكثر من التوحيد، وعندما يكلّفك الانقطاع أو المضيف الأبطأ القليل.** تناسب الضبط الدقيق مع نقاط حفظ، والمهام الدفعية، واختبارات الأداء، وتجربة نموذج قبل شراء بطاقة. وإذا كنت توازن بين الاستئجار والامتلاك، فإن [حاسبة تكلفة LLM المحلي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) تعطيك رؤية لنقطة التعادل.\n\n**لا تعامل مضيفًا رخيصًا في السوق على أنه بيئة خاصة.** تذكر أسئلة الأمان في Vast.ai نفسها أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. وللبيانات الحساسة، فعّل مرشح Secure Cloud أو اختر مزودًا بمشغّل واحد.\n\nوللمقارنة جنبًا إلى جنب مع بديل مُدار، اقرأ [مراجعة Runpod](/ar/power-local-llm/runpod-review) و[مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).',
         affiliateLinks: [
           { label: 'تحقق من أسعار GPU في Vast.ai →', url: 'https://vast.ai/pricing', productName: 'Vast.ai GPU Cloud', productCategory: 'GPU Cloud' },
         ],
@@ -3128,7 +3128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Pods مُدارة بتقسيم Secure/Community:** [مراجعة Runpod](/ar/power-local-llm/runpod-review).',
           '**سوق GPU مجتمعي آخر:** [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review)، وهو مقوّم بالعملات المشفرة.',
-          '**امتلاك العتاد:** قارن مع الشراء باستخدام [حاسبة التكلفة](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) قبل الالتزام بالاستئجار.',
+          '**امتلاك العتاد:** قارن مع الشراء باستخدام [حاسبة التكلفة](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) قبل الالتزام بالاستئجار.',
           'مزودون أكبر مثل [Lambda](https://lambda.ai/) و[CoreWeave](https://www.coreweave.com/) سحابات بمشغّل واحد؛ ولم تتحقق هذه المراجعة من أسعارهم.',
         ],
       },
@@ -3174,7 +3174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review): سوق GPU آخر',
           '[مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing): مقارنة الأسعار',
           '[تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour): سياق أسعار الساعة',
-          '[حاسبة تكلفة LLM المحلي: الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026): رؤية نقطة التعادل',
+          '[حاسبة تكلفة LLM المحلي: الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent): رؤية نقطة التعادل',
           '[كم VRAM يحتاج نموذج LLM محلي](/ar/local-llms/how-much-vram-local-llm): تحديد حجم GPU',
           '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama): شغّل نموذجًا داخل الحاوية',
           '[شرح vLLM](/ar/power-local-llm/vllm-explained): تقديم بإنتاجية أعلى',

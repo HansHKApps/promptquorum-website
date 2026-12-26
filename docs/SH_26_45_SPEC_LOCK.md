@@ -53,7 +53,7 @@ per house rule, forecast figures are never carried into a draft unverified.
 - **Brief:** The most speculative of the 20 — covers home battery + solar + smart-load-shedding as a local "microgrid," operating independently during grid outages. Flagged in Phase 0 as needing a premise check: confirm this reflects an actual consumer-accessible setup (battery + inverter + HA automation) rather than true islanded-microgrid engineering, which is a different (commercial/utility) topic. Scope narrowly to home battery backup + local automation, not grid-scale microgrid theory.
 - **Target query:** "home energy microgrid setup" / "whole home battery backup automation"
 - **Internal links:** → `local-smart-home-energy-management-2027` (SH-26), `best-hardware-for-local-smart-home` (SH-11)
-- **Cross-cluster links:** → `/balcony-solar/best-balcony-solar-home-battery-us-2026`, `/balcony-solar/do-you-need-a-battery-balcony-solar`
+- **Cross-cluster links:** → `/balcony-solar/best-balcony-solar-home-battery-us`, `/balcony-solar/do-you-need-a-battery-balcony-solar`
 - **⚠️ PRICE/PRODUCT — VERIFY LIVE:** any battery capacity/price figures — battery pricing moves fast and the balcony-solar cluster already tracks current battery pricing; reuse/verify against those articles rather than forecasting independently.
 - **Freshness tier:** semi_annual
 

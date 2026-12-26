@@ -342,7 +342,7 @@
 - **Place de marché GPU pair à pair →** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).
 - **API ou local →** [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis).
 - **Fine-tuning sur des GPU loués →** [meilleurs frameworks de fine-tuning de LLM](/fr/local-llms/best-llm-fine-tuning-framework-2026).
-- **L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).
+- **L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).
 - Comment cet avis a été établi
 - **Cet avis n\'est pas un test pratique : PromptQuorum n\'a exécuté aucune charge de travail sur Novita AI.** Il repose sur des pages officielles et de la documentation lues le 23 décembre 2026, plus une source indépendante sur la latence.
 - **Officiel, lu le 23 décembre 2026 :** [page des tarifs](https://novita.ai/pricing), [FAQ de facturation](https://docs.novita.ai/fr/guides/faq), [guide LlamaIndex](https://docs.novita.ai/fr/guides/llamaindex), la doc sur les Dedicated Endpoints, les tarifs des sandboxes, la facturation LLM, les limi
@@ -483,7 +483,7 @@
 - **Otras APIs alojadas →** [Together AI](https://www.together.ai/) y [Fireworks](https://fireworks.ai/); consulta también las [mejores pasarelas de API de LLM](/es/local-llms/best-llm-api-gateway-2026) para enrutar entre proveedores.
 - **API o local →** [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis).
 - **Fine-tuning en GPUs alquiladas →** [mejores frameworks de fine-tuning de LLM](/es/local-llms/best-llm-fine-tuning-framework-2026).
-- **Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).
+- **Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).
 - **Esta reseña no es una prueba práctica: PromptQuorum no ejecutó cargas de trabajo en Novita AI.** Se basa en páginas oficiales y documentación leídas el 23 de diciembre de 2026, más una fuente independiente de latencia.
 - **Oficial, leído el 23 de diciembre de 2026:** [página de precios](https://novita.ai/pricing), [FAQ de facturación](https://docs.novita.ai/es/guides/faq), [guía de LlamaIndex](https://docs.novita.ai/es/guides/llamaindex), la doc sobre Dedicated Endpoints, precios de sandbox, facturación de LLM, lími
 - **No verificado:** tarifas por hora de cada GPU, si las instancias de GPU y las GPUs Serverless siguen ofreciéndose, valores numéricos de los límites, disponibilidad y la retención real de datos. Las antiguas páginas de producto de GPU y Serverless mostraban «Page not found».
@@ -618,7 +618,7 @@
 - **ほかのホスト型API →** [Together AI](https://www.together.ai/)と[Fireworks](https://fireworks.ai/)。プロバイダー間でルーティングするなら[おすすめLLM APIゲートウェイ](/ja/local-llms/best-llm-api-gateway-2026)も参照してください。
 - **APIかローカルか →** [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)。
 - **レンタルGPUでのファインチューニング →** [おすすめLLMファインチューニングフレームワーク](/ja/local-llms/best-llm-fine-tuning-framework-2026)。
-- **まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。
+- **まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。
 - **このレビューは実機テストではありません。PromptQuorumはNovita AI上でワークロードを実行していません。** 2026年12月23日に読み取った公式ページとドキュメントに、独立したレイテンシの情報源1つを加えて作成しています。
 - **公式（2026年12月23日に読み取った内容）：** [料金ページ](https://novita.ai/pricing)、[課金FAQ](https://docs.novita.ai/ja/guides/faq)、[LlamaIndexガイド](https://docs.novita.ai/ja/guides/llamaindex)、Dedicated Endpoints・サンドボックス料金・LLM課金・レート制限・メトリクス・バッチ推論・変更履歴のドキュメント、[利用規約](https://novita.ai/legal/terms-of-service)、[プライバシーポリシー](h
 - **未確認：** GPUごとの時間単価、GPUインスタンスとServerless GPUが今も提供されているか、具体的なレート制限値、稼働率、実際のデータ保持。旧GPU・Serverlessの製品ページは「Page not found」でした。
@@ -740,7 +740,7 @@
 - **价格公开的租用 Pod →** [Runpod 点评](/zh/power-local-llm/runpod-review)。
 - **点对点 GPU 市场 →** [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
 - **API 还是本地 →** [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)。
-- **先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。
+- **先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。
 - **本点评不是实测：PromptQuorum 没有在 Novita AI 上运行工作负载。** 它基于读取于 2026年12月23日的官方页面和文档，外加一个独立的延迟数据来源。
 - **官方（读取于 2026年12月23日）：** [定价页](https://novita.ai/pricing)、[计费 FAQ](https://docs.novita.ai/guides/faq)、[LlamaIndex 指南](https://docs.novita.ai/guides/llamaindex)，以及关于 Dedicated Endpoints、沙盒定价、LLM 计费、速率限制、指标、批量推理和变更日志的文档，还有[服务条款](https://novita.ai/legal/terms-of-service)和[隐私政策](https://novita.ai/legal/
 - **未核实：** 各 GPU 的每小时价格、GPU 实例和 Serverless GPU 是否仍在提供、具体速率限制数值、可用性以及实际的数据保留。旧的 GPU 和 Serverless 产品页显示 “Page not found”。
@@ -873,7 +873,7 @@
 - **다른 호스팅 API →** [Together AI](https://www.together.ai/)와 [Fireworks](https://fireworks.ai/). 업체 간 라우팅은 [최고의 LLM API 게이트웨이](/ko/local-llms/best-llm-api-gateway-2026)도 참조하세요.
 - **API와 로컬 중 선택 →** [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis).
 - **대여 GPU에서 파인튜닝 →** [최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026).
-- **먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.
+- **먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.
 - **이 리뷰는 직접 해 본 테스트가 아닙니다. PromptQuorum은 Novita AI에서 워크로드를 실행하지 않았습니다.** 2026년 12월 23일에 읽은 공식 페이지와 문서에, 독립적인 지연 시간 출처 하나를 더해 작성했습니다.
 - **공식(2026년 12월 23일에 읽은 내용):** [가격 페이지](https://novita.ai/pricing), [과금 FAQ](https://docs.novita.ai/guides/faq), [LlamaIndex 가이드](https://docs.novita.ai/guides/llamaindex), Dedicated Endpoints·샌드박스 요금·LLM 과금·사용량 제한·메트릭·배치 추론·변경 이력 문서, [이용약관](https://novita.ai/legal/terms-of-service), [개인정보 처리방침](http
 - **미확인:** GPU별 시간당 요금, GPU 인스턴스와 Serverless GPU가 지금도 제공되는지, 구체적인 사용량 제한 수치, 가동률, 실제 데이터 보존. 예전 GPU·Serverless 제품 페이지는 "Page not found"였습니다.
@@ -1011,7 +1011,7 @@
 - **Pods alugados com tarifas publicadas →** [resenha da Runpod](/pt/power-local-llm/runpod-review).
 - **Marketplace de GPU entre pessoas →** [resenha da Vast.ai](/pt/power-local-llm/vast-ai-review).
 - **API ou local →** [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis).
-- **Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).
+- **Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).
 - Como esta resenha foi feita
 - **Esta resenha não é um teste prático: a PromptQuorum não executou cargas de trabalho na Novita AI.** Ela se baseia em páginas oficiais e documentação lidas em 23 de dezembro de 2026, mais uma fonte independente de latência.
 - **Oficial, lido em 23 de dezembro de 2026:** [página de preços](https://novita.ai/pricing), [FAQ de cobrança](https://docs.novita.ai/pt-BR/guides/faq), [guia do LlamaIndex](https://docs.novita.ai/pt-BR/guides/llamaindex), a doc sobre Dedicated Endpoints, preços de sandbox, cobrança de LLM, limites d
@@ -1149,7 +1149,7 @@
 - **واجهات API مستضافة أخرى ←** [Together AI](https://www.together.ai/) و[Fireworks](https://fireworks.ai/)؛ وانظر أيضًا [أفضل بوابات LLM API](/ar/local-llms/best-llm-api-gateway-2026) للتوجيه بين المزودين.
 - **API أم محلي ←** [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis).
 - **الضبط الدقيق على GPU مؤجَّرة ←** [أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026).
-- **شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).
+- **شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).
 - **هذه المراجعة ليست اختبارًا عمليًا: لم تشغّل PromptQuorum أحمال عمل على Novita AI.** بُنيت من صفحات رسمية ووثائق قُرئت في 23 ديسمبر 2026، إضافةً إلى مصدر مستقل لزمن الاستجابة.
 - **رسمي، قُرئ في 23 ديسمبر 2026:** [صفحة الأسعار](https://novita.ai/pricing) و[الأسئلة الشائعة للفوترة](https://docs.novita.ai/guides/faq) و[دليل LlamaIndex](https://docs.novita.ai/guides/llamaindex) ووثائق Dedicated Endpoints وأسعار صناديق الرمل وفوترة LLM وحدود المعدل والمقاييس والاستدلال الدفعي وس
 - **غير متحقق منه:** أسعار الساعة لكل GPU، وهل ما زالت نُسخ GPU وServerless GPU معروضة، والأرقام الفعلية لحدود المعدل، ونسبة التوفر، والاحتفاظ الفعلي بالبيانات. أظهرت صفحات منتجات GPU وServerless القديمة "Page not found".
@@ -1528,7 +1528,7 @@
 - **Place de marché GPU pair à pair →** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).
 - **API ou local →** [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis).
 - **Fine-tuning sur des GPU loués →** [meilleurs frameworks de fine-tuning de LLM](/fr/local-llms/best-llm-fine-tuning-framework-2026).
-- **L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).
+- **L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).
 - Comment cet avis a été établi
 - **Cet avis n\'est pas un test pratique : PromptQuorum n\'a exécuté aucune charge de travail sur Novita AI.** Il repose sur des pages officielles et de la documentation lues le 23 décembre 2026, plus une source indépendante sur la latence.
 - **Officiel, lu le 23 décembre 2026 :** [page des tarifs](https://novita.ai/pricing), [FAQ de facturation](https://docs.novita.ai/fr/guides/faq), [guide LlamaIndex](https://docs.novita.ai/fr/guides/llamaindex), la doc sur les Dedicated Endpoints, les tarifs des sandboxes, la facturation LLM, les limi
@@ -1669,7 +1669,7 @@
 - **Otras APIs alojadas →** [Together AI](https://www.together.ai/) y [Fireworks](https://fireworks.ai/); consulta también las [mejores pasarelas de API de LLM](/es/local-llms/best-llm-api-gateway-2026) para enrutar entre proveedores.
 - **API o local →** [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis).
 - **Fine-tuning en GPUs alquiladas →** [mejores frameworks de fine-tuning de LLM](/es/local-llms/best-llm-fine-tuning-framework-2026).
-- **Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).
+- **Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).
 - **Esta reseña no es una prueba práctica: PromptQuorum no ejecutó cargas de trabajo en Novita AI.** Se basa en páginas oficiales y documentación leídas el 23 de diciembre de 2026, más una fuente independiente de latencia.
 - **Oficial, leído el 23 de diciembre de 2026:** [página de precios](https://novita.ai/pricing), [FAQ de facturación](https://docs.novita.ai/es/guides/faq), [guía de LlamaIndex](https://docs.novita.ai/es/guides/llamaindex), la doc sobre Dedicated Endpoints, precios de sandbox, facturación de LLM, lími
 - **No verificado:** tarifas por hora de cada GPU, si las instancias de GPU y las GPUs Serverless siguen ofreciéndose, valores numéricos de los límites, disponibilidad y la retención real de datos. Las antiguas páginas de producto de GPU y Serverless mostraban «Page not found».
@@ -1804,7 +1804,7 @@
 - **ほかのホスト型API →** [Together AI](https://www.together.ai/)と[Fireworks](https://fireworks.ai/)。プロバイダー間でルーティングするなら[おすすめLLM APIゲートウェイ](/ja/local-llms/best-llm-api-gateway-2026)も参照してください。
 - **APIかローカルか →** [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)。
 - **レンタルGPUでのファインチューニング →** [おすすめLLMファインチューニングフレームワーク](/ja/local-llms/best-llm-fine-tuning-framework-2026)。
-- **まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。
+- **まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。
 - **このレビューは実機テストではありません。PromptQuorumはNovita AI上でワークロードを実行していません。** 2026年12月23日に読み取った公式ページとドキュメントに、独立したレイテンシの情報源1つを加えて作成しています。
 - **公式（2026年12月23日に読み取った内容）：** [料金ページ](https://novita.ai/pricing)、[課金FAQ](https://docs.novita.ai/ja/guides/faq)、[LlamaIndexガイド](https://docs.novita.ai/ja/guides/llamaindex)、Dedicated Endpoints・サンドボックス料金・LLM課金・レート制限・メトリクス・バッチ推論・変更履歴のドキュメント、[利用規約](https://novita.ai/legal/terms-of-service)、[プライバシーポリシー](h
 - **未確認：** GPUごとの時間単価、GPUインスタンスとServerless GPUが今も提供されているか、具体的なレート制限値、稼働率、実際のデータ保持。旧GPU・Serverlessの製品ページは「Page not found」でした。
@@ -1926,7 +1926,7 @@
 - **价格公开的租用 Pod →** [Runpod 点评](/zh/power-local-llm/runpod-review)。
 - **点对点 GPU 市场 →** [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
 - **API 还是本地 →** [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)。
-- **先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。
+- **先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。
 - **本点评不是实测：PromptQuorum 没有在 Novita AI 上运行工作负载。** 它基于读取于 2026年12月23日的官方页面和文档，外加一个独立的延迟数据来源。
 - **官方（读取于 2026年12月23日）：** [定价页](https://novita.ai/pricing)、[计费 FAQ](https://docs.novita.ai/guides/faq)、[LlamaIndex 指南](https://docs.novita.ai/guides/llamaindex)，以及关于 Dedicated Endpoints、沙盒定价、LLM 计费、速率限制、指标、批量推理和变更日志的文档，还有[服务条款](https://novita.ai/legal/terms-of-service)和[隐私政策](https://novita.ai/legal/
 - **未核实：** 各 GPU 的每小时价格、GPU 实例和 Serverless GPU 是否仍在提供、具体速率限制数值、可用性以及实际的数据保留。旧的 GPU 和 Serverless 产品页显示 “Page not found”。
@@ -2059,7 +2059,7 @@
 - **다른 호스팅 API →** [Together AI](https://www.together.ai/)와 [Fireworks](https://fireworks.ai/). 업체 간 라우팅은 [최고의 LLM API 게이트웨이](/ko/local-llms/best-llm-api-gateway-2026)도 참조하세요.
 - **API와 로컬 중 선택 →** [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis).
 - **대여 GPU에서 파인튜닝 →** [최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026).
-- **먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.
+- **먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.
 - **이 리뷰는 직접 해 본 테스트가 아닙니다. PromptQuorum은 Novita AI에서 워크로드를 실행하지 않았습니다.** 2026년 12월 23일에 읽은 공식 페이지와 문서에, 독립적인 지연 시간 출처 하나를 더해 작성했습니다.
 - **공식(2026년 12월 23일에 읽은 내용):** [가격 페이지](https://novita.ai/pricing), [과금 FAQ](https://docs.novita.ai/guides/faq), [LlamaIndex 가이드](https://docs.novita.ai/guides/llamaindex), Dedicated Endpoints·샌드박스 요금·LLM 과금·사용량 제한·메트릭·배치 추론·변경 이력 문서, [이용약관](https://novita.ai/legal/terms-of-service), [개인정보 처리방침](http
 - **미확인:** GPU별 시간당 요금, GPU 인스턴스와 Serverless GPU가 지금도 제공되는지, 구체적인 사용량 제한 수치, 가동률, 실제 데이터 보존. 예전 GPU·Serverless 제품 페이지는 "Page not found"였습니다.
@@ -2197,7 +2197,7 @@
 - **Pods alugados com tarifas publicadas →** [resenha da Runpod](/pt/power-local-llm/runpod-review).
 - **Marketplace de GPU entre pessoas →** [resenha da Vast.ai](/pt/power-local-llm/vast-ai-review).
 - **API ou local →** [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis).
-- **Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).
+- **Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).
 - Como esta resenha foi feita
 - **Esta resenha não é um teste prático: a PromptQuorum não executou cargas de trabalho na Novita AI.** Ela se baseia em páginas oficiais e documentação lidas em 23 de dezembro de 2026, mais uma fonte independente de latência.
 - **Oficial, lido em 23 de dezembro de 2026:** [página de preços](https://novita.ai/pricing), [FAQ de cobrança](https://docs.novita.ai/pt-BR/guides/faq), [guia do LlamaIndex](https://docs.novita.ai/pt-BR/guides/llamaindex), a doc sobre Dedicated Endpoints, preços de sandbox, cobrança de LLM, limites d
@@ -2335,7 +2335,7 @@
 - **واجهات API مستضافة أخرى ←** [Together AI](https://www.together.ai/) و[Fireworks](https://fireworks.ai/)؛ وانظر أيضًا [أفضل بوابات LLM API](/ar/local-llms/best-llm-api-gateway-2026) للتوجيه بين المزودين.
 - **API أم محلي ←** [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis).
 - **الضبط الدقيق على GPU مؤجَّرة ←** [أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026).
-- **شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).
+- **شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).
 - **هذه المراجعة ليست اختبارًا عمليًا: لم تشغّل PromptQuorum أحمال عمل على Novita AI.** بُنيت من صفحات رسمية ووثائق قُرئت في 23 ديسمبر 2026، إضافةً إلى مصدر مستقل لزمن الاستجابة.
 - **رسمي، قُرئ في 23 ديسمبر 2026:** [صفحة الأسعار](https://novita.ai/pricing) و[الأسئلة الشائعة للفوترة](https://docs.novita.ai/guides/faq) و[دليل LlamaIndex](https://docs.novita.ai/guides/llamaindex) ووثائق Dedicated Endpoints وأسعار صناديق الرمل وفوترة LLM وحدود المعدل والمقاييس والاستدلال الدفعي وس
 - **غير متحقق منه:** أسعار الساعة لكل GPU، وهل ما زالت نُسخ GPU وServerless GPU معروضة، والأرقام الفعلية لحدود المعدل، ونسبة التوفر، والاحتفاظ الفعلي بالبيانات. أظهرت صفحات منتجات GPU وServerless القديمة "Page not found".
@@ -2714,7 +2714,7 @@
 - **Place de marché GPU pair à pair →** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).
 - **API ou local →** [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis).
 - **Fine-tuning sur des GPU loués →** [meilleurs frameworks de fine-tuning de LLM](/fr/local-llms/best-llm-fine-tuning-framework-2026).
-- **L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).
+- **L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).
 - Comment cet avis a été établi
 - **Cet avis n\'est pas un test pratique : PromptQuorum n\'a exécuté aucune charge de travail sur Novita AI.** Il repose sur des pages officielles et de la documentation lues le 23 décembre 2026, plus une source indépendante sur la latence.
 - **Officiel, lu le 23 décembre 2026 :** [page des tarifs](https://novita.ai/pricing), [FAQ de facturation](https://docs.novita.ai/fr/guides/faq), [guide LlamaIndex](https://docs.novita.ai/fr/guides/llamaindex), la doc sur les Dedicated Endpoints, les tarifs des sandboxes, la facturation LLM, les limi
@@ -2855,7 +2855,7 @@
 - **Otras APIs alojadas →** [Together AI](https://www.together.ai/) y [Fireworks](https://fireworks.ai/); consulta también las [mejores pasarelas de API de LLM](/es/local-llms/best-llm-api-gateway-2026) para enrutar entre proveedores.
 - **API o local →** [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis).
 - **Fine-tuning en GPUs alquiladas →** [mejores frameworks de fine-tuning de LLM](/es/local-llms/best-llm-fine-tuning-framework-2026).
-- **Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).
+- **Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).
 - **Esta reseña no es una prueba práctica: PromptQuorum no ejecutó cargas de trabajo en Novita AI.** Se basa en páginas oficiales y documentación leídas el 23 de diciembre de 2026, más una fuente independiente de latencia.
 - **Oficial, leído el 23 de diciembre de 2026:** [página de precios](https://novita.ai/pricing), [FAQ de facturación](https://docs.novita.ai/es/guides/faq), [guía de LlamaIndex](https://docs.novita.ai/es/guides/llamaindex), la doc sobre Dedicated Endpoints, precios de sandbox, facturación de LLM, lími
 - **No verificado:** tarifas por hora de cada GPU, si las instancias de GPU y las GPUs Serverless siguen ofreciéndose, valores numéricos de los límites, disponibilidad y la retención real de datos. Las antiguas páginas de producto de GPU y Serverless mostraban «Page not found».
@@ -2990,7 +2990,7 @@
 - **ほかのホスト型API →** [Together AI](https://www.together.ai/)と[Fireworks](https://fireworks.ai/)。プロバイダー間でルーティングするなら[おすすめLLM APIゲートウェイ](/ja/local-llms/best-llm-api-gateway-2026)も参照してください。
 - **APIかローカルか →** [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)。
 - **レンタルGPUでのファインチューニング →** [おすすめLLMファインチューニングフレームワーク](/ja/local-llms/best-llm-fine-tuning-framework-2026)。
-- **まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。
+- **まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。
 - **このレビューは実機テストではありません。PromptQuorumはNovita AI上でワークロードを実行していません。** 2026年12月23日に読み取った公式ページとドキュメントに、独立したレイテンシの情報源1つを加えて作成しています。
 - **公式（2026年12月23日に読み取った内容）：** [料金ページ](https://novita.ai/pricing)、[課金FAQ](https://docs.novita.ai/ja/guides/faq)、[LlamaIndexガイド](https://docs.novita.ai/ja/guides/llamaindex)、Dedicated Endpoints・サンドボックス料金・LLM課金・レート制限・メトリクス・バッチ推論・変更履歴のドキュメント、[利用規約](https://novita.ai/legal/terms-of-service)、[プライバシーポリシー](h
 - **未確認：** GPUごとの時間単価、GPUインスタンスとServerless GPUが今も提供されているか、具体的なレート制限値、稼働率、実際のデータ保持。旧GPU・Serverlessの製品ページは「Page not found」でした。
@@ -3112,7 +3112,7 @@
 - **价格公开的租用 Pod →** [Runpod 点评](/zh/power-local-llm/runpod-review)。
 - **点对点 GPU 市场 →** [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
 - **API 还是本地 →** [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)。
-- **先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。
+- **先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。
 - **本点评不是实测：PromptQuorum 没有在 Novita AI 上运行工作负载。** 它基于读取于 2026年12月23日的官方页面和文档，外加一个独立的延迟数据来源。
 - **官方（读取于 2026年12月23日）：** [定价页](https://novita.ai/pricing)、[计费 FAQ](https://docs.novita.ai/guides/faq)、[LlamaIndex 指南](https://docs.novita.ai/guides/llamaindex)，以及关于 Dedicated Endpoints、沙盒定价、LLM 计费、速率限制、指标、批量推理和变更日志的文档，还有[服务条款](https://novita.ai/legal/terms-of-service)和[隐私政策](https://novita.ai/legal/
 - **未核实：** 各 GPU 的每小时价格、GPU 实例和 Serverless GPU 是否仍在提供、具体速率限制数值、可用性以及实际的数据保留。旧的 GPU 和 Serverless 产品页显示 “Page not found”。
@@ -3245,7 +3245,7 @@
 - **다른 호스팅 API →** [Together AI](https://www.together.ai/)와 [Fireworks](https://fireworks.ai/). 업체 간 라우팅은 [최고의 LLM API 게이트웨이](/ko/local-llms/best-llm-api-gateway-2026)도 참조하세요.
 - **API와 로컬 중 선택 →** [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis).
 - **대여 GPU에서 파인튜닝 →** [최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026).
-- **먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.
+- **먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.
 - **이 리뷰는 직접 해 본 테스트가 아닙니다. PromptQuorum은 Novita AI에서 워크로드를 실행하지 않았습니다.** 2026년 12월 23일에 읽은 공식 페이지와 문서에, 독립적인 지연 시간 출처 하나를 더해 작성했습니다.
 - **공식(2026년 12월 23일에 읽은 내용):** [가격 페이지](https://novita.ai/pricing), [과금 FAQ](https://docs.novita.ai/guides/faq), [LlamaIndex 가이드](https://docs.novita.ai/guides/llamaindex), Dedicated Endpoints·샌드박스 요금·LLM 과금·사용량 제한·메트릭·배치 추론·변경 이력 문서, [이용약관](https://novita.ai/legal/terms-of-service), [개인정보 처리방침](http
 - **미확인:** GPU별 시간당 요금, GPU 인스턴스와 Serverless GPU가 지금도 제공되는지, 구체적인 사용량 제한 수치, 가동률, 실제 데이터 보존. 예전 GPU·Serverless 제품 페이지는 "Page not found"였습니다.
@@ -3383,7 +3383,7 @@
 - **Pods alugados com tarifas publicadas →** [resenha da Runpod](/pt/power-local-llm/runpod-review).
 - **Marketplace de GPU entre pessoas →** [resenha da Vast.ai](/pt/power-local-llm/vast-ai-review).
 - **API ou local →** [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis).
-- **Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).
+- **Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).
 - Como esta resenha foi feita
 - **Esta resenha não é um teste prático: a PromptQuorum não executou cargas de trabalho na Novita AI.** Ela se baseia em páginas oficiais e documentação lidas em 23 de dezembro de 2026, mais uma fonte independente de latência.
 - **Oficial, lido em 23 de dezembro de 2026:** [página de preços](https://novita.ai/pricing), [FAQ de cobrança](https://docs.novita.ai/pt-BR/guides/faq), [guia do LlamaIndex](https://docs.novita.ai/pt-BR/guides/llamaindex), a doc sobre Dedicated Endpoints, preços de sandbox, cobrança de LLM, limites d
@@ -3521,7 +3521,7 @@
 - **واجهات API مستضافة أخرى ←** [Together AI](https://www.together.ai/) و[Fireworks](https://fireworks.ai/)؛ وانظر أيضًا [أفضل بوابات LLM API](/ar/local-llms/best-llm-api-gateway-2026) للتوجيه بين المزودين.
 - **API أم محلي ←** [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis).
 - **الضبط الدقيق على GPU مؤجَّرة ←** [أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026).
-- **شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).
+- **شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).
 - **هذه المراجعة ليست اختبارًا عمليًا: لم تشغّل PromptQuorum أحمال عمل على Novita AI.** بُنيت من صفحات رسمية ووثائق قُرئت في 23 ديسمبر 2026، إضافةً إلى مصدر مستقل لزمن الاستجابة.
 - **رسمي، قُرئ في 23 ديسمبر 2026:** [صفحة الأسعار](https://novita.ai/pricing) و[الأسئلة الشائعة للفوترة](https://docs.novita.ai/guides/faq) و[دليل LlamaIndex](https://docs.novita.ai/guides/llamaindex) ووثائق Dedicated Endpoints وأسعار صناديق الرمل وفوترة LLM وحدود المعدل والمقاييس والاستدلال الدفعي وس
 - **غير متحقق منه:** أسعار الساعة لكل GPU، وهل ما زالت نُسخ GPU وServerless GPU معروضة، والأرقام الفعلية لحدود المعدل، ونسبة التوفر، والاحتفاظ الفعلي بالبيانات. أظهرت صفحات منتجات GPU وServerless القديمة "Page not found".

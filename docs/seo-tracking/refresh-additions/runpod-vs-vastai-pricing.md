@@ -149,7 +149,7 @@
 - Nicht automatisch. Die Q4_K_M-Datei hat etwa 42,5 GB und passt auf 48-GB- und 80-GB-Karten. Ob eine H100 (SXM 4,39 $/Std. bei Runpod) die Kosten pro Token senkt, hängt von Ihren gemessenen Tokens pro Sekunde ab; rechnen Sie es wie oben gezeigt nach.
 - [Was kostet eine Cloud-GPU pro Stunde?](/de/prompt-bites/cloud-gpu-cost-per-hour) — berechnen, was Ihr 70B-Workload tatsächlich kostet
 - [Die günstigsten Wege, ein 70B-Modell lokal zu betreiben](/de/prompt-bites/cheapest-way-to-run-70b-model-locally) — Preis gegen Geschwindigkeit, plus Mietstunden, die jedem Kaufpreis entsprechen
-- [GPU-Kaufratgeber für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — Entscheidungshilfe Kaufen oder Mieten
+- [GPU-Kaufratgeber für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm) — Entscheidungshilfe Kaufen oder Mieten
 - [Die besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — [Runpod-Review](/de/power-local-llm/runpod-review) — [Vast.ai-Review](/de/power-local-llm/vast-ai-review)
 - Runpod vs Vast.ai : comparaison des prix, lequel choisir ?
 - Runpod vs Vast.ai : comparaison des prix et choix
@@ -234,7 +234,7 @@
 - Pas automatiquement. Le fichier Q4_K_M pèse environ 42,5 Go, ce qui tient sur des cartes de 48 Go et 80 Go. Qu\'une H100 (SXM 4,39 $/h chez Runpod) réduise le coût par token dépend de vos tokens par seconde mesurés ; calculez-le comme montré plus haut.
 - [Combien coûte un GPU cloud par heure ?](/fr/prompt-bites/cloud-gpu-cost-per-hour) — calculer ce que coûtera réellement votre charge 70B
 - [Les moyens les moins chers d\'exécuter un modèle 70B en local](/fr/prompt-bites/cheapest-way-to-run-70b-model-locally) — prix face à la vitesse, plus les heures de location égales à chaque prix d\'achat
-- [Guide d\'achat de GPU pour LLM locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — contexte de décision acheter ou louer
+- [Guide d\'achat de GPU pour LLM locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — contexte de décision acheter ou louer
 - [Les meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — [Avis Runpod](/fr/power-local-llm/runpod-review) — [Avis Vast.ai](/fr/power-local-llm/vast-ai-review)
 - [Avis Clore.ai](/fr/power-local-llm/clore-ai-review) — une troisième place de marché
 - RunpodとVast.aiの料金を比較、どちらを選ぶか
@@ -299,7 +299,7 @@
 - 自動的にそうする必要はありません。Q4_K_Mファイルは約42.5 GBで、48 GBや80 GBのカードに収まります。H100（RunpodでSXMが$4.39/時間）でトークンあたりのコストが下がるかどうかは、実測の毎秒トークン数次第です。上の方法で計算してください。
 - [クラウドGPUは1時間いくらか](/ja/prompt-bites/cloud-gpu-cost-per-hour) — 70Bのワークロードに実際いくらかかるかを計算
 - [70Bモデルをローカルで動かす最安の方法](/ja/prompt-bites/cheapest-way-to-run-70b-model-locally) — 価格と速度、購入価格に相当するレンタル時間
-- [ローカルLLM向けGPU購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 購入かレンタルかの判断材料
+- [ローカルLLM向けGPU購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — 購入かレンタルかの判断材料
 - [クラウドGPUプロバイダー比較](/ja/power-local-llm/best-cloud-gpu-providers) — [Runpodレビュー](/ja/power-local-llm/runpod-review) — [Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)
 - [Clore.aiレビュー](/ja/power-local-llm/clore-ai-review) — 3つ目のマーケットプレイス
 - Runpod与Vast.ai价格对比：Runpod公布的GPU费率、Vast.ai主机自定的报价，以及计费、存储和数据传输规则。供应商页面读取于2026-12-23。
@@ -359,7 +359,7 @@
 - 不一定。Q4_K_M文件约42.5 GB，可放入48 GB和80 GB的显卡。H100（Runpod上SXM为$4.39/小时）能否降低每token成本，取决于你实测的每秒token数，请按上文方法计算。
 - [云GPU每小时多少钱？](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 算出你的70B工作负载实际要花多少
 - [本地运行70B模型的最省钱方式](/zh/prompt-bites/cheapest-way-to-run-70b-model-locally) — 价格与速度，以及与各购买价格相当的租用小时数
-- [本地LLM的GPU选购指南2026](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 购买还是租用的决策背景
+- [本地LLM的GPU选购指南2026](/zh/power-local-llm/best-gpu-buying-guide-local-llm) — 购买还是租用的决策背景
 - [云GPU供应商对比](/zh/power-local-llm/best-cloud-gpu-providers) — [Runpod评测](/zh/power-local-llm/runpod-review) — [Vast.ai评测](/zh/power-local-llm/vast-ai-review)
 - [Clore.ai评测](/zh/power-local-llm/clore-ai-review) — 第三个市场型选项
 - Runpod vs Vast.ai: preços comparados e qual escolher
@@ -448,7 +448,7 @@
 - Não automaticamente. O arquivo Q4_K_M tem cerca de 42,5 GB e cabe em placas de 48 GB e 80 GB. Se uma H100 (SXM US$ 4,39/h na Runpod) reduz o custo por token depende dos seus tokens por segundo medidos; calcule como mostrado acima.
 - [Quanto custa uma GPU na nuvem por hora?](/pt/prompt-bites/cloud-gpu-cost-per-hour) — calcule quanto sua carga 70B vai custar de fato
 - [Formas mais baratas de rodar um modelo 70B localmente](/pt/prompt-bites/cheapest-way-to-run-70b-model-locally) — preço versus velocidade, mais as horas de aluguel que igualam cada preço de compra
-- [Guia de compra de GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — contexto para decidir entre comprar e alugar
+- [Guia de compra de GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — contexto para decidir entre comprar e alugar
 - [Melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — [Review da Runpod](/pt/power-local-llm/runpod-review) — [Review da Vast.ai](/pt/power-local-llm/vast-ai-review)
 - [Review da Clore.ai](/pt/power-local-llm/clore-ai-review) — uma terceira opção de marketplace
 - Runpod vs Vast.ai: precios comparados y cuál elegir
@@ -534,7 +534,7 @@
 - No automáticamente. El archivo Q4_K_M pesa unos 42,5 GB y cabe en tarjetas de 48 GB y 80 GB. Que una H100 (SXM 4,39 $/h en Runpod) reduzca el coste por token depende de tus tokens por segundo medidos; calcúlalo como se muestra arriba.
 - [¿Cuánto cuesta una GPU en la nube por hora?](/es/prompt-bites/cloud-gpu-cost-per-hour) — calcula lo que costará realmente tu carga 70B
 - [Formas más baratas de ejecutar un modelo 70B en local](/es/prompt-bites/cheapest-way-to-run-70b-model-locally) — precio frente a velocidad, más las horas de alquiler que igualan cada precio de compra
-- [Guía de compra de GPU para LLM locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — contexto para decidir entre comprar y alquilar
+- [Guía de compra de GPU para LLM locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm) — contexto para decidir entre comprar y alquilar
 - [Los mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — [Reseña de Runpod](/es/power-local-llm/runpod-review) — [Reseña de Vast.ai](/es/power-local-llm/vast-ai-review)
 - [Reseña de Clore.ai](/es/power-local-llm/clore-ai-review) — una tercera opción de mercado
 - ⁨Runpod⁩ مقابل ⁨Vast.ai⁩: مقارنة الأسعار وأيهما تختار
@@ -627,7 +627,7 @@
 - ليس تلقائيًا. ملف Q4_K_M نحو 42.5 GB ويتسع في بطاقات 48 GB و80 GB. وتعتمد قدرة H100 (SXM بسعر $4.39/ساعة في Runpod) على خفض التكلفة لكل رمز على سرعتك المقيسة بالرموز في الثانية، فاحسبها كما هو موضح أعلاه.
 - [كم تكلفة GPU السحابية في الساعة؟](/ar/prompt-bites/cloud-gpu-cost-per-hour) — احسب ما ستكلفه فعليًا مهمتك على نموذج 70B
 - [أرخص طرق تشغيل نموذج 70B محليًا](/ar/prompt-bites/cheapest-way-to-run-70b-model-locally) — السعر مقابل السرعة، مع ساعات الاستئجار المعادلة لكل سعر شراء
-- [دليل شراء GPU لنماذج LLM المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — سياق قرار الشراء أو الاستئجار
+- [دليل شراء GPU لنماذج LLM المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm) — سياق قرار الشراء أو الاستئجار
 - [أفضل مزوّدي GPU السحابيين](/ar/power-local-llm/best-cloud-gpu-providers) — [مراجعة Runpod](/ar/power-local-llm/runpod-review) — [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)
 - [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review) — خيار سوق ثالث
 - Runpod vs Vast.ai 가격 비교, 어느 쪽을 고를까요
@@ -695,7 +695,7 @@
 - 반드시 그렇지는 않습니다. Q4_K_M 파일은 약 42.5 GB로 48 GB와 80 GB 카드에 들어갑니다. H100(Runpod에서 SXM $4.39/시간)이 토큰당 비용을 낮추는지는 직접 측정한 초당 토큰 수에 달려 있으므로 위에서 보인 방식으로 계산하십시오.
 - [클라우드 GPU는 시간당 얼마입니까?](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 70B 워크로드에 실제로 드는 비용 계산
 - [70B 모델을 로컬에서 가장 저렴하게 실행하는 방법](/ko/prompt-bites/cheapest-way-to-run-70b-model-locally) — 가격과 속도, 구매 가격에 해당하는 대여 시간
-- [로컬 LLM용 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 구매 대 대여 판단 배경
+- [로컬 LLM용 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — 구매 대 대여 판단 배경
 - [클라우드 GPU 공급자 비교](/ko/power-local-llm/best-cloud-gpu-providers) — [Runpod 리뷰](/ko/power-local-llm/runpod-review) — [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)
 - [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review) — 세 번째 마켓플레이스
 
@@ -849,7 +849,7 @@
 - Nicht automatisch. Die Q4_K_M-Datei hat etwa 42,5 GB und passt auf 48-GB- und 80-GB-Karten. Ob eine H100 (SXM 4,39 $/Std. bei Runpod) die Kosten pro Token senkt, hängt von Ihren gemessenen Tokens pro Sekunde ab; rechnen Sie es wie oben gezeigt nach.
 - [Was kostet eine Cloud-GPU pro Stunde?](/de/prompt-bites/cloud-gpu-cost-per-hour) — berechnen, was Ihr 70B-Workload tatsächlich kostet
 - [Die günstigsten Wege, ein 70B-Modell lokal zu betreiben](/de/prompt-bites/cheapest-way-to-run-70b-model-locally) — Preis gegen Geschwindigkeit, plus Mietstunden, die jedem Kaufpreis entsprechen
-- [GPU-Kaufratgeber für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — Entscheidungshilfe Kaufen oder Mieten
+- [GPU-Kaufratgeber für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm) — Entscheidungshilfe Kaufen oder Mieten
 - [Die besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — [Runpod-Review](/de/power-local-llm/runpod-review) — [Vast.ai-Review](/de/power-local-llm/vast-ai-review)
 - Runpod vs Vast.ai : comparaison des prix, lequel choisir ?
 - Runpod vs Vast.ai : comparaison des prix et choix
@@ -934,7 +934,7 @@
 - Pas automatiquement. Le fichier Q4_K_M pèse environ 42,5 Go, ce qui tient sur des cartes de 48 Go et 80 Go. Qu\'une H100 (SXM 4,39 $/h chez Runpod) réduise le coût par token dépend de vos tokens par seconde mesurés ; calculez-le comme montré plus haut.
 - [Combien coûte un GPU cloud par heure ?](/fr/prompt-bites/cloud-gpu-cost-per-hour) — calculer ce que coûtera réellement votre charge 70B
 - [Les moyens les moins chers d\'exécuter un modèle 70B en local](/fr/prompt-bites/cheapest-way-to-run-70b-model-locally) — prix face à la vitesse, plus les heures de location égales à chaque prix d\'achat
-- [Guide d\'achat de GPU pour LLM locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — contexte de décision acheter ou louer
+- [Guide d\'achat de GPU pour LLM locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — contexte de décision acheter ou louer
 - [Les meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — [Avis Runpod](/fr/power-local-llm/runpod-review) — [Avis Vast.ai](/fr/power-local-llm/vast-ai-review)
 - [Avis Clore.ai](/fr/power-local-llm/clore-ai-review) — une troisième place de marché
 - RunpodとVast.aiの料金を比較、どちらを選ぶか
@@ -999,7 +999,7 @@
 - 自動的にそうする必要はありません。Q4_K_Mファイルは約42.5 GBで、48 GBや80 GBのカードに収まります。H100（RunpodでSXMが$4.39/時間）でトークンあたりのコストが下がるかどうかは、実測の毎秒トークン数次第です。上の方法で計算してください。
 - [クラウドGPUは1時間いくらか](/ja/prompt-bites/cloud-gpu-cost-per-hour) — 70Bのワークロードに実際いくらかかるかを計算
 - [70Bモデルをローカルで動かす最安の方法](/ja/prompt-bites/cheapest-way-to-run-70b-model-locally) — 価格と速度、購入価格に相当するレンタル時間
-- [ローカルLLM向けGPU購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 購入かレンタルかの判断材料
+- [ローカルLLM向けGPU購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — 購入かレンタルかの判断材料
 - [クラウドGPUプロバイダー比較](/ja/power-local-llm/best-cloud-gpu-providers) — [Runpodレビュー](/ja/power-local-llm/runpod-review) — [Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)
 - [Clore.aiレビュー](/ja/power-local-llm/clore-ai-review) — 3つ目のマーケットプレイス
 - Runpod与Vast.ai价格对比：Runpod公布的GPU费率、Vast.ai主机自定的报价，以及计费、存储和数据传输规则。供应商页面读取于2026-12-23。
@@ -1059,7 +1059,7 @@
 - 不一定。Q4_K_M文件约42.5 GB，可放入48 GB和80 GB的显卡。H100（Runpod上SXM为$4.39/小时）能否降低每token成本，取决于你实测的每秒token数，请按上文方法计算。
 - [云GPU每小时多少钱？](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 算出你的70B工作负载实际要花多少
 - [本地运行70B模型的最省钱方式](/zh/prompt-bites/cheapest-way-to-run-70b-model-locally) — 价格与速度，以及与各购买价格相当的租用小时数
-- [本地LLM的GPU选购指南2026](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 购买还是租用的决策背景
+- [本地LLM的GPU选购指南2026](/zh/power-local-llm/best-gpu-buying-guide-local-llm) — 购买还是租用的决策背景
 - [云GPU供应商对比](/zh/power-local-llm/best-cloud-gpu-providers) — [Runpod评测](/zh/power-local-llm/runpod-review) — [Vast.ai评测](/zh/power-local-llm/vast-ai-review)
 - [Clore.ai评测](/zh/power-local-llm/clore-ai-review) — 第三个市场型选项
 - Runpod vs Vast.ai: preços comparados e qual escolher
@@ -1148,7 +1148,7 @@
 - Não automaticamente. O arquivo Q4_K_M tem cerca de 42,5 GB e cabe em placas de 48 GB e 80 GB. Se uma H100 (SXM US$ 4,39/h na Runpod) reduz o custo por token depende dos seus tokens por segundo medidos; calcule como mostrado acima.
 - [Quanto custa uma GPU na nuvem por hora?](/pt/prompt-bites/cloud-gpu-cost-per-hour) — calcule quanto sua carga 70B vai custar de fato
 - [Formas mais baratas de rodar um modelo 70B localmente](/pt/prompt-bites/cheapest-way-to-run-70b-model-locally) — preço versus velocidade, mais as horas de aluguel que igualam cada preço de compra
-- [Guia de compra de GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — contexto para decidir entre comprar e alugar
+- [Guia de compra de GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — contexto para decidir entre comprar e alugar
 - [Melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — [Review da Runpod](/pt/power-local-llm/runpod-review) — [Review da Vast.ai](/pt/power-local-llm/vast-ai-review)
 - [Review da Clore.ai](/pt/power-local-llm/clore-ai-review) — uma terceira opção de marketplace
 - Runpod vs Vast.ai: precios comparados y cuál elegir
@@ -1234,7 +1234,7 @@
 - No automáticamente. El archivo Q4_K_M pesa unos 42,5 GB y cabe en tarjetas de 48 GB y 80 GB. Que una H100 (SXM 4,39 $/h en Runpod) reduzca el coste por token depende de tus tokens por segundo medidos; calcúlalo como se muestra arriba.
 - [¿Cuánto cuesta una GPU en la nube por hora?](/es/prompt-bites/cloud-gpu-cost-per-hour) — calcula lo que costará realmente tu carga 70B
 - [Formas más baratas de ejecutar un modelo 70B en local](/es/prompt-bites/cheapest-way-to-run-70b-model-locally) — precio frente a velocidad, más las horas de alquiler que igualan cada precio de compra
-- [Guía de compra de GPU para LLM locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — contexto para decidir entre comprar y alquilar
+- [Guía de compra de GPU para LLM locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm) — contexto para decidir entre comprar y alquilar
 - [Los mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — [Reseña de Runpod](/es/power-local-llm/runpod-review) — [Reseña de Vast.ai](/es/power-local-llm/vast-ai-review)
 - [Reseña de Clore.ai](/es/power-local-llm/clore-ai-review) — una tercera opción de mercado
 - ⁨Runpod⁩ مقابل ⁨Vast.ai⁩: مقارنة الأسعار وأيهما تختار
@@ -1327,7 +1327,7 @@
 - ليس تلقائيًا. ملف Q4_K_M نحو 42.5 GB ويتسع في بطاقات 48 GB و80 GB. وتعتمد قدرة H100 (SXM بسعر $4.39/ساعة في Runpod) على خفض التكلفة لكل رمز على سرعتك المقيسة بالرموز في الثانية، فاحسبها كما هو موضح أعلاه.
 - [كم تكلفة GPU السحابية في الساعة؟](/ar/prompt-bites/cloud-gpu-cost-per-hour) — احسب ما ستكلفه فعليًا مهمتك على نموذج 70B
 - [أرخص طرق تشغيل نموذج 70B محليًا](/ar/prompt-bites/cheapest-way-to-run-70b-model-locally) — السعر مقابل السرعة، مع ساعات الاستئجار المعادلة لكل سعر شراء
-- [دليل شراء GPU لنماذج LLM المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — سياق قرار الشراء أو الاستئجار
+- [دليل شراء GPU لنماذج LLM المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm) — سياق قرار الشراء أو الاستئجار
 - [أفضل مزوّدي GPU السحابيين](/ar/power-local-llm/best-cloud-gpu-providers) — [مراجعة Runpod](/ar/power-local-llm/runpod-review) — [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)
 - [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review) — خيار سوق ثالث
 - Runpod vs Vast.ai 가격 비교, 어느 쪽을 고를까요
@@ -1395,6 +1395,6 @@
 - 반드시 그렇지는 않습니다. Q4_K_M 파일은 약 42.5 GB로 48 GB와 80 GB 카드에 들어갑니다. H100(Runpod에서 SXM $4.39/시간)이 토큰당 비용을 낮추는지는 직접 측정한 초당 토큰 수에 달려 있으므로 위에서 보인 방식으로 계산하십시오.
 - [클라우드 GPU는 시간당 얼마입니까?](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 70B 워크로드에 실제로 드는 비용 계산
 - [70B 모델을 로컬에서 가장 저렴하게 실행하는 방법](/ko/prompt-bites/cheapest-way-to-run-70b-model-locally) — 가격과 속도, 구매 가격에 해당하는 대여 시간
-- [로컬 LLM용 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 구매 대 대여 판단 배경
+- [로컬 LLM용 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — 구매 대 대여 판단 배경
 - [클라우드 GPU 공급자 비교](/ko/power-local-llm/best-cloud-gpu-providers) — [Runpod 리뷰](/ko/power-local-llm/runpod-review) — [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)
 - [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review) — 세 번째 마켓플레이스

@@ -150,6 +150,8 @@ Writers do not need to create or manage og:images; they are handled automaticall
 
 This rule replaces every older instruction to generate or localize images.
 
+**Exception for key pages (owner 2026-12-26):** pictures, diagrams and decision flowcharts ARE allowed on key pages: guides, overview and summary pages and hubs (the best-of and category guides, the platform roundups). Before making any, follow the picture-style check (look at existing images first, 1-2 tests before a batch). The ban above stays in force for app tiles, app reviews, comparison pages and all other standard pages, where the number of pictures is reduced slowly (only as a step of a refresh the owner started, see below).
+
 ## Pictures on refresh (owner rule 2026-12-25)
 
 Cuts the site size bit by bit. **Only as a step of a refresh the owner started. Never as its own run, never for other pages.**

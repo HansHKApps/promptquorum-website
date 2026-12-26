@@ -111,7 +111,7 @@
   },
   {
     "id": "1518fa43-f0a6-4eec-ab77-c15c2445c6e4",
-    "slug": "/prompt-engineering/best-prompt-engineering-tools-2026",
+    "slug": "/prompt-engineering/best-prompt-engineering-tools",
     "date": "2026-05-16T18:39:19.217Z",
     "fields": [
       {
@@ -348,7 +348,7 @@
   },
   {
     "id": "ae94a6e5-5644-4fe8-8268-44d8fdba4bc8",
-    "slug": "/local-llms/best-local-llms-2026",
+    "slug": "/local-llms/best-local-llms",
     "date": "2026-08-28T17:30:03.297Z",
     "fields": [
       {
@@ -369,7 +369,7 @@
   },
   {
     "id": "4104b285-81e8-449c-baaa-06d2d2941be3",
-    "slug": "/local-llms/eu-cloud-gpu-gdpr-2026",
+    "slug": "/local-llms/eu-cloud-gpu-gdpr",
     "date": "2026-08-28T17:30:03.331Z",
     "fields": [
       {
@@ -390,7 +390,7 @@
   },
   {
     "id": "45343a99-5430-40e3-b008-66cd08b773f7",
-    "slug": "/local-llms/cloud-gpu-rental-comparison-2026",
+    "slug": "/local-llms/cloud-gpu-rental-comparison",
     "date": "2026-08-28T17:30:03.355Z",
     "fields": [
       {
@@ -432,7 +432,7 @@
   },
   {
     "id": "80f05914-0ef6-494e-87b6-595230cab03f",
-    "slug": "/local-llms/glm-5-2-open-weights-frontier-2026",
+    "slug": "/local-llms/glm-5-2-open-weights-frontier",
     "date": "2026-08-28T17:30:03.400Z",
     "fields": [
       {
@@ -770,7 +770,7 @@
   },
   {
     "id": "40006748-a533-4606-bb07-eea9b4eb3899",
-    "slug": "/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-08-29T07:43:58.208Z",
     "fields": [
       {
@@ -789,7 +789,7 @@
   },
   {
     "id": "cd81487e-98e8-4d7e-a670-cfa77bd60c65",
-    "slug": "/local-llms/local-llm-model-updates-2026",
+    "slug": "/local-llms/local-llm-model-updates",
     "date": "2026-08-29T08:10:44.895Z",
     "fields": [
       {
@@ -829,7 +829,7 @@
   },
   {
     "id": "ca549c76-59de-4cd1-805c-976a9589cf7b",
-    "slug": "/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/power-local-llm/build-local-voice-assistant",
     "date": "2026-08-29T09:30:29.573Z",
     "fields": [
       {
@@ -993,7 +993,7 @@
   },
   {
     "id": "76a6e12a-3598-4b84-993f-1bbe682b9fc5",
-    "slug": "/power-local-llm/qwen-local-deployment-complete-guide-2026",
+    "slug": "/power-local-llm/qwen-local-deployment-complete-guide",
     "date": "2026-08-29T12:07:43.177Z",
     "fields": [
       {
@@ -1002,7 +1002,7 @@
         "new": "Self-Host Qwen3 2026: 8B, 14B, 32B + Docker API | added Is there a Qwen 3.8 model? FAQ"
       }
     ],
-    "reason": "Page 26 batch: dominant query language across ~8 queries (over 130 impr combined) is self host/self-hosted, but title/meta only said Local Deployment - literal-match gap. Also top single query qwen3.8 local (61 impr, pos 8.3, 0% CTR) is a naming-confusion search (no Qwen 3.8 exists); added a direct disambiguation FAQ alongside the existing no 7B entry. Sibling page /local-llms/qwen-local-deployment-guide-2026 flagged separately as a possible cannibalization pair, not addressed here.",
+    "reason": "Page 26 batch: dominant query language across ~8 queries (over 130 impr combined) is self host/self-hosted, but title/meta only said Local Deployment - literal-match gap. Also top single query qwen3.8 local (61 impr, pos 8.3, 0% CTR) is a naming-confusion search (no Qwen 3.8 exists); added a direct disambiguation FAQ alongside the existing no 7B entry. Sibling page /local-llms/qwen-local-deployment-guide flagged separately as a possible cannibalization pair, not addressed here.",
     "baseline": {
       "position": 7.36,
       "impressions": 4767,
@@ -1056,7 +1056,7 @@
   },
   {
     "id": "e82022d9-d64b-49eb-b669-333a12fa6b04",
-    "slug": "/power-local-llm/qwen-local-deployment-complete-guide-2026",
+    "slug": "/power-local-llm/qwen-local-deployment-complete-guide",
     "date": "2026-08-29T12:20:15.933Z",
     "fields": [
       {
@@ -1098,7 +1098,7 @@
   },
   {
     "id": "661e1a60-f426-4db1-a2a3-7a111150caf4",
-    "slug": "/local-llms/best-arabic-local-llms-2026",
+    "slug": "/local-llms/best-arabic-local-llms",
     "date": "2026-08-29T12:27:27.566Z",
     "fields": [
       {
@@ -1182,7 +1182,7 @@
   },
   {
     "id": "bdad03ef-f979-4d93-a79c-a2468a73e9cf",
-    "slug": "/power-local-llm/best-ai-coding-tools-comparison-2026",
+    "slug": "/power-local-llm/best-ai-coding-tools-comparison",
     "date": "2026-08-29T13:18:17.570Z",
     "fields": [
       {
@@ -1371,7 +1371,7 @@
   },
   {
     "id": "7929aa96-d5fe-458d-af50-c3f9677b86c8",
-    "slug": "/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-08-29T21:37:59.699Z",
     "fields": [
       {
@@ -1728,7 +1728,7 @@
   },
   {
     "id": "f045b705-8aa9-4141-8b72-446548306eca",
-    "slug": "/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026",
+    "slug": "/zh/power-local-llm/best-gpu-buying-guide-local-llm",
     "date": "2026-08-30T09:45:56.948Z",
     "fields": [
       {
@@ -1753,7 +1753,7 @@
   },
   {
     "id": "6137c6bc-0e25-4df9-876e-66f66ede59cd",
-    "slug": "/zh/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/zh/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-08-30T10:03:10.842Z",
     "fields": [
       {
@@ -1778,7 +1778,7 @@
   },
   {
     "id": "3c5c22d1-74f2-468c-8483-cc6fc9f795e7",
-    "slug": "/de/local-llms/qwen-local-deployment-guide-2026",
+    "slug": "/de/local-llms/qwen-local-deployment-guide",
     "date": "2026-08-30T12:19:46.914Z",
     "fields": [
       {
@@ -7384,7 +7384,7 @@
   },
   {
     "id": "b59ccab3-a1ae-4abd-95ed-4c9695340fae",
-    "slug": "/power-local-llm/local-vision-models-llava-ollama-2026",
+    "slug": "/power-local-llm/local-vision-models-llava-ollama",
     "date": "2026-10-23T19:39:18.501Z",
     "fields": [
       {
@@ -7416,7 +7416,7 @@
   },
   {
     "id": "9c3ee211-3dee-42f3-b53c-0203070dd310",
-    "slug": "/power-local-llm/local-vision-models-llava-ollama-2026",
+    "slug": "/power-local-llm/local-vision-models-llava-ollama",
     "date": "2026-10-23T19:39:18.668Z",
     "fields": [
       {
@@ -7448,7 +7448,7 @@
   },
   {
     "id": "5d0813d2-663b-4e92-953c-d387a9ec173b",
-    "slug": "/ko/power-local-llm/local-vision-models-llava-ollama-2026",
+    "slug": "/ko/power-local-llm/local-vision-models-llava-ollama",
     "date": "2026-10-23T19:39:18.793Z",
     "fields": [
       {
@@ -7479,7 +7479,7 @@
   },
   {
     "id": "21a295f7-d0d7-4b05-81be-ea64a0e68116",
-    "slug": "/ja/power-local-llm/local-vision-models-llava-ollama-2026",
+    "slug": "/ja/power-local-llm/local-vision-models-llava-ollama",
     "date": "2026-10-23T19:39:18.898Z",
     "fields": [
       {
@@ -7509,7 +7509,7 @@
   },
   {
     "id": "ac49a276-a1bd-4800-9d3a-e57c04304e03",
-    "slug": "/zh/power-local-llm/local-vision-models-llava-ollama-2026",
+    "slug": "/zh/power-local-llm/local-vision-models-llava-ollama",
     "date": "2026-10-23T19:39:19.005Z",
     "fields": [
       {
@@ -8237,7 +8237,7 @@
   },
   {
     "id": "698bd124-3f98-46d9-a0b2-110ee5d5b106",
-    "slug": "/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/balcony-solar/balcony-solar-japan-status",
     "date": "2026-10-31T07:41:57.349Z",
     "fields": [
       {
@@ -8544,7 +8544,7 @@
   },
   {
     "id": "e48e300f-08a7-4d9c-a5dc-3dcb00975d3d",
-    "slug": "/balcony-solar/balcony-solar-greece-status-2027",
+    "slug": "/balcony-solar/balcony-solar-greece-status",
     "date": "2026-10-31T08:18:56.781Z",
     "fields": [
       {
@@ -20036,7 +20036,7 @@
   },
   {
     "id": "64269657-9425-4f7b-8a4a-8e7eb93c68fd",
-    "slug": "/local-llms/best-local-llms-2026",
+    "slug": "/local-llms/best-local-llms",
     "date": "2026-11-02T14:24:37.051Z",
     "fields": [
       {
@@ -20067,7 +20067,7 @@
   },
   {
     "id": "b6e753ce-9028-4b99-a17c-3926cca137a7",
-    "slug": "/de/local-llms/best-local-llms-2026",
+    "slug": "/de/local-llms/best-local-llms",
     "date": "2026-11-02T14:24:37.154Z",
     "fields": [
       {
@@ -20104,7 +20104,7 @@
   },
   {
     "id": "87ff836c-9535-4ab4-8746-1151dc9f7816",
-    "slug": "/fr/local-llms/best-local-llms-2026",
+    "slug": "/fr/local-llms/best-local-llms",
     "date": "2026-11-02T14:24:37.259Z",
     "fields": [
       {
@@ -20138,7 +20138,7 @@
   },
   {
     "id": "5056f437-8556-469b-8788-9f730e952fa1",
-    "slug": "/ja/local-llms/best-local-llms-2026",
+    "slug": "/ja/local-llms/best-local-llms",
     "date": "2026-11-02T14:24:37.360Z",
     "fields": [
       {
@@ -20176,7 +20176,7 @@
   },
   {
     "id": "ceae36cc-bf3d-4cf1-b7d9-e6f1cc0df28d",
-    "slug": "/zh/local-llms/best-local-llms-2026",
+    "slug": "/zh/local-llms/best-local-llms",
     "date": "2026-11-02T14:24:37.462Z",
     "fields": [
       {
@@ -20207,7 +20207,7 @@
   },
   {
     "id": "0dc5dbd8-cc89-426b-b33d-c4d246831355",
-    "slug": "/es/local-llms/best-local-llms-2026",
+    "slug": "/es/local-llms/best-local-llms",
     "date": "2026-11-02T14:24:37.575Z",
     "fields": [
       {
@@ -20238,7 +20238,7 @@
   },
   {
     "id": "1581338b-c8ca-4f16-8646-445c22211334",
-    "slug": "/pt/local-llms/best-local-llms-2026",
+    "slug": "/pt/local-llms/best-local-llms",
     "date": "2026-11-02T14:24:37.681Z",
     "fields": [
       {
@@ -20269,7 +20269,7 @@
   },
   {
     "id": "429aa6c0-83fe-4ac4-81c7-1c5462e56509",
-    "slug": "/ar/local-llms/best-local-llms-2026",
+    "slug": "/ar/local-llms/best-local-llms",
     "date": "2026-11-02T14:24:37.784Z",
     "fields": [
       {
@@ -20300,7 +20300,7 @@
   },
   {
     "id": "2fd64a0b-412e-42bd-af92-db6785008a58",
-    "slug": "/ko/local-llms/best-local-llms-2026",
+    "slug": "/ko/local-llms/best-local-llms",
     "date": "2026-11-02T14:24:37.884Z",
     "fields": [
       {
@@ -20336,7 +20336,7 @@
   },
   {
     "id": "ba521beb-8787-44e4-accd-ecd2322bb838",
-    "slug": "/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-11-02T14:24:37.993Z",
     "fields": [
       {
@@ -20375,7 +20375,7 @@
   },
   {
     "id": "db1c8f06-b3bb-4b80-99e2-d20020ba26c4",
-    "slug": "/de/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/de/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-11-02T14:24:38.096Z",
     "fields": [
       {
@@ -20405,7 +20405,7 @@
   },
   {
     "id": "bd9b843d-894a-4b67-8bd5-dd2f5554c981",
-    "slug": "/ja/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/ja/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-11-02T14:24:38.206Z",
     "fields": [
       {
@@ -20435,7 +20435,7 @@
   },
   {
     "id": "4dec6cf1-3051-4bd6-8342-aafa23043501",
-    "slug": "/es/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/es/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-11-02T14:24:38.307Z",
     "fields": [
       {
@@ -20470,7 +20470,7 @@
   },
   {
     "id": "e50cdcc7-d437-49ac-8514-f724137b0562",
-    "slug": "/ar/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/ar/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-11-02T14:24:38.408Z",
     "fields": [
       {
@@ -20500,7 +20500,7 @@
   },
   {
     "id": "8c761cd4-5f37-4150-9ce6-ea99049cf5ab",
-    "slug": "/ko/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/ko/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-11-02T14:24:38.516Z",
     "fields": [
       {
@@ -24087,7 +24087,7 @@
   },
   {
     "id": "85bd3488-2be4-4091-b6e5-872c72394dfa",
-    "slug": "/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-11-02T20:47:29.434Z",
     "fields": [
       {
@@ -24357,7 +24357,7 @@
   },
   {
     "id": "12555451-fd6f-4301-b582-e589ed9008c8",
-    "slug": "/local-llms/apple-silicon-local-llm-guide-2026",
+    "slug": "/local-llms/apple-silicon-local-llm-guide",
     "date": "2026-11-03T04:59:50.746Z",
     "fields": [
       {
@@ -26246,7 +26246,7 @@
   },
   {
     "id": "839511ad-2df7-4862-b8f0-490134326f54",
-    "slug": "/power-local-llm/best-local-llm-apps-android-2026",
+    "slug": "/power-local-llm/best-local-llm-apps-android",
     "date": "2026-11-13T10:07:37.305Z",
     "fields": [
       {
@@ -26276,7 +26276,7 @@
   },
   {
     "id": "2a2ffcca-8a57-4a1a-a32a-0e2e8e8b9b98",
-    "slug": "/power-local-llm/best-local-llm-apps-iphone-2026",
+    "slug": "/power-local-llm/best-local-llm-apps-iphone",
     "date": "2026-11-13T10:07:37.411Z",
     "fields": [
       {
@@ -31242,7 +31242,7 @@
   },
   {
     "id": "5299a006-b5b3-41f3-be82-93d60a61a13a",
-    "slug": "/local-llms/run-qwen-locally-guide-2026",
+    "slug": "/local-llms/run-qwen-locally-guide",
     "date": "2026-11-15T10:14:50.704Z",
     "fields": [
       {
@@ -31275,7 +31275,7 @@
   },
   {
     "id": "e3c84297-79e5-473f-bd7a-dc6b9dffb2e0",
-    "slug": "/ko/local-llms/run-qwen-locally-guide-2026",
+    "slug": "/ko/local-llms/run-qwen-locally-guide",
     "date": "2026-11-15T10:14:50.910Z",
     "fields": [
       {
@@ -31308,7 +31308,7 @@
   },
   {
     "id": "80d97b32-af30-4e9c-9e7e-e6cb36cbc826",
-    "slug": "/de/local-llms/run-qwen-locally-guide-2026",
+    "slug": "/de/local-llms/run-qwen-locally-guide",
     "date": "2026-11-15T10:14:51.007Z",
     "fields": [
       {
@@ -32258,7 +32258,7 @@
   },
   {
     "id": "b65aa526-1f12-4376-abb8-d3d2856c87d2",
-    "slug": "/power-local-llm/best-gpu-buying-guide-local-llm-2026",
+    "slug": "/power-local-llm/best-gpu-buying-guide-local-llm",
     "date": "2026-11-15T09:05:05.377Z",
     "fields": [
       {
@@ -33657,7 +33657,7 @@
   },
   {
     "id": "783e0636-a36f-437a-acc1-aebfb3e71ffd",
-    "slug": "/balcony-solar/balcony-solar-china-2027",
+    "slug": "/balcony-solar/balcony-solar-china",
     "date": "2026-11-20T19:28:41.595Z",
     "fields": [
       {
@@ -33715,7 +33715,7 @@
   },
   {
     "id": "84eb9b7e-8a70-44aa-82df-26521f9390cb",
-    "slug": "/balcony-solar/best-balcony-solar-home-battery-us-2026",
+    "slug": "/balcony-solar/best-balcony-solar-home-battery-us",
     "date": "2026-11-20T19:28:41.789Z",
     "fields": [
       {
@@ -34212,7 +34212,7 @@
   },
   {
     "id": "d8bbcf45-ab3e-4b0e-aa08-15dc7f9b9c2f",
-    "slug": "/local-llms/cloud-gpu-rental-comparison-2026",
+    "slug": "/local-llms/cloud-gpu-rental-comparison",
     "date": "2026-11-22T13:06:27.437Z",
     "fields": [
       {
@@ -34250,7 +34250,7 @@
   },
   {
     "id": "5a5b0cd6-586d-4711-98e4-b7eeac2f5bf6",
-    "slug": "/local-llms/local-llm-cost-calculator-build-vs-rent-2026",
+    "slug": "/local-llms/local-llm-cost-calculator-build-vs-rent",
     "date": "2026-11-22T13:40:10.056Z",
     "fields": [
       {
@@ -35518,7 +35518,7 @@
   },
   {
     "id": "a116e412-687d-4679-bcd9-6c85aa04390d",
-    "slug": "/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T09:53:36.373Z",
     "fields": [
       {
@@ -35544,7 +35544,7 @@
   },
   {
     "id": "75f48cae-5259-44d2-af27-c98e17c21923",
-    "slug": "/es/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/es/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T09:53:36.411Z",
     "fields": [
       {
@@ -35570,7 +35570,7 @@
   },
   {
     "id": "2d86770b-2f90-48bd-929e-d3f39df78cc9",
-    "slug": "/ar/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/ar/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T09:53:36.448Z",
     "fields": [
       {
@@ -35589,7 +35589,7 @@
   },
   {
     "id": "65efc023-13fa-4e80-bb7b-fbc9ced4157e",
-    "slug": "/pt/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/pt/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T09:53:36.484Z",
     "fields": [
       {
@@ -35615,7 +35615,7 @@
   },
   {
     "id": "637198b3-1baf-4653-86ae-86b486f3683d",
-    "slug": "/de/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/de/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T09:53:36.520Z",
     "fields": [
       {
@@ -35641,7 +35641,7 @@
   },
   {
     "id": "283e247e-06f3-49c7-a03c-01c27f0953e1",
-    "slug": "/fr/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/fr/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T09:53:36.555Z",
     "fields": [
       {
@@ -35667,7 +35667,7 @@
   },
   {
     "id": "92213485-dd50-4339-9274-b7e194447999",
-    "slug": "/ja/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/ja/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T09:53:36.591Z",
     "fields": [
       {
@@ -35693,7 +35693,7 @@
   },
   {
     "id": "ef57a464-dbfb-4f26-988b-20b2b5d16c81",
-    "slug": "/zh/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/zh/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T09:53:36.628Z",
     "fields": [
       {
@@ -35719,7 +35719,7 @@
   },
   {
     "id": "df2a7062-dc6f-40d7-8566-a63589b7d48c",
-    "slug": "/ko/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/ko/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T09:53:36.663Z",
     "fields": [
       {
@@ -37671,7 +37671,7 @@
   },
   {
     "id": "2e977dbf-f33c-4d4e-9941-4f49279a409f",
-    "slug": "/local-llms/qwen-local-deployment-guide-2026",
+    "slug": "/local-llms/qwen-local-deployment-guide",
     "date": "2026-11-28T10:55:39.157Z",
     "fields": [
       {
@@ -37697,7 +37697,7 @@
   },
   {
     "id": "1799b114-3e33-48c8-9759-eef306f2283f",
-    "slug": "/ar/local-llms/qwen-local-deployment-guide-2026",
+    "slug": "/ar/local-llms/qwen-local-deployment-guide",
     "date": "2026-11-28T10:55:39.267Z",
     "fields": [
       {
@@ -37723,7 +37723,7 @@
   },
   {
     "id": "3b3b3bb6-58e5-4ae2-b4ff-fb77f3226a0d",
-    "slug": "/fr/local-llms/qwen-local-deployment-guide-2026",
+    "slug": "/fr/local-llms/qwen-local-deployment-guide",
     "date": "2026-11-28T10:55:39.377Z",
     "fields": [
       {
@@ -37749,7 +37749,7 @@
   },
   {
     "id": "ca1e7c06-82c6-4497-b59a-87a2d0eba766",
-    "slug": "/ja/local-llms/qwen-local-deployment-guide-2026",
+    "slug": "/ja/local-llms/qwen-local-deployment-guide",
     "date": "2026-11-28T10:55:39.487Z",
     "fields": [
       {
@@ -37775,7 +37775,7 @@
   },
   {
     "id": "79ba70f0-86a9-4936-bd01-565cfca05e0f",
-    "slug": "/zh/local-llms/qwen-local-deployment-guide-2026",
+    "slug": "/zh/local-llms/qwen-local-deployment-guide",
     "date": "2026-11-28T10:55:39.599Z",
     "fields": [
       {
@@ -37801,7 +37801,7 @@
   },
   {
     "id": "a4ccd55c-bc3c-4ab8-b3d4-182bc96bf342",
-    "slug": "/ko/local-llms/qwen-local-deployment-guide-2026",
+    "slug": "/ko/local-llms/qwen-local-deployment-guide",
     "date": "2026-11-28T10:55:39.708Z",
     "fields": [
       {
@@ -38101,7 +38101,7 @@
   },
   {
     "id": "c758f814-d897-4eb5-861d-8d7206ad168b",
-    "slug": "/local-llms/best-models-apple-silicon-2026",
+    "slug": "/local-llms/best-models-apple-silicon",
     "date": "2026-11-28T11:41:43.308Z",
     "fields": [
       {
@@ -38127,7 +38127,7 @@
   },
   {
     "id": "1d9150ba-72f8-422c-ac01-7601b52d9be5",
-    "slug": "/es/local-llms/best-models-apple-silicon-2026",
+    "slug": "/es/local-llms/best-models-apple-silicon",
     "date": "2026-11-28T11:41:43.341Z",
     "fields": [
       {
@@ -38153,7 +38153,7 @@
   },
   {
     "id": "86b7659e-15b5-4b06-a966-8ac3d4a72ac8",
-    "slug": "/ar/local-llms/best-models-apple-silicon-2026",
+    "slug": "/ar/local-llms/best-models-apple-silicon",
     "date": "2026-11-28T11:41:43.372Z",
     "fields": [
       {
@@ -38179,7 +38179,7 @@
   },
   {
     "id": "7fcab5e0-abb2-4ad2-b8a5-01d034a60eb2",
-    "slug": "/pt/local-llms/best-models-apple-silicon-2026",
+    "slug": "/pt/local-llms/best-models-apple-silicon",
     "date": "2026-11-28T11:41:43.403Z",
     "fields": [
       {
@@ -38205,7 +38205,7 @@
   },
   {
     "id": "fae9633b-3808-4271-affc-262f4808a0b1",
-    "slug": "/de/local-llms/best-models-apple-silicon-2026",
+    "slug": "/de/local-llms/best-models-apple-silicon",
     "date": "2026-11-28T11:41:43.434Z",
     "fields": [
       {
@@ -38231,7 +38231,7 @@
   },
   {
     "id": "77cc2d18-da29-4dc9-9422-2049754ee6ed",
-    "slug": "/fr/local-llms/best-models-apple-silicon-2026",
+    "slug": "/fr/local-llms/best-models-apple-silicon",
     "date": "2026-11-28T11:41:43.466Z",
     "fields": [
       {
@@ -38257,7 +38257,7 @@
   },
   {
     "id": "cebbc5ad-cb8a-46a0-8614-dfde04e554d4",
-    "slug": "/ja/local-llms/best-models-apple-silicon-2026",
+    "slug": "/ja/local-llms/best-models-apple-silicon",
     "date": "2026-11-28T11:41:43.497Z",
     "fields": [
       {
@@ -38283,7 +38283,7 @@
   },
   {
     "id": "cfb384f1-2314-4c20-84f5-33e6d5d669f3",
-    "slug": "/zh/local-llms/best-models-apple-silicon-2026",
+    "slug": "/zh/local-llms/best-models-apple-silicon",
     "date": "2026-11-28T11:41:43.528Z",
     "fields": [
       {
@@ -38309,7 +38309,7 @@
   },
   {
     "id": "a88a9f4f-fa14-4539-b5c3-de546950eb0a",
-    "slug": "/ko/local-llms/best-models-apple-silicon-2026",
+    "slug": "/ko/local-llms/best-models-apple-silicon",
     "date": "2026-11-28T11:41:43.561Z",
     "fields": [
       {
@@ -38335,7 +38335,7 @@
   },
   {
     "id": "f1b8b4a8-e16e-4082-a830-016c4bb9b3f1",
-    "slug": "/local-llms/m5-pro-max-llm-benchmarks-2026",
+    "slug": "/local-llms/m5-pro-max-llm-benchmarks",
     "date": "2026-11-28T11:41:43.632Z",
     "fields": [
       {
@@ -38371,7 +38371,7 @@
   },
   {
     "id": "41dffb29-eee8-43f8-afb8-4d2e52850005",
-    "slug": "/es/local-llms/m5-pro-max-llm-benchmarks-2026",
+    "slug": "/es/local-llms/m5-pro-max-llm-benchmarks",
     "date": "2026-11-28T11:41:43.663Z",
     "fields": [
       {
@@ -38407,7 +38407,7 @@
   },
   {
     "id": "9f0e12fc-50d4-4aec-ac3c-005a223db36c",
-    "slug": "/ar/local-llms/m5-pro-max-llm-benchmarks-2026",
+    "slug": "/ar/local-llms/m5-pro-max-llm-benchmarks",
     "date": "2026-11-28T11:41:43.695Z",
     "fields": [
       {
@@ -38436,7 +38436,7 @@
   },
   {
     "id": "e98d80e8-7dc0-4f64-a92a-fe80fd0a56de",
-    "slug": "/pt/local-llms/m5-pro-max-llm-benchmarks-2026",
+    "slug": "/pt/local-llms/m5-pro-max-llm-benchmarks",
     "date": "2026-11-28T11:41:43.726Z",
     "fields": [
       {
@@ -38472,7 +38472,7 @@
   },
   {
     "id": "848ea6f4-5226-4770-b1f6-4dba2f6add2e",
-    "slug": "/de/local-llms/m5-pro-max-llm-benchmarks-2026",
+    "slug": "/de/local-llms/m5-pro-max-llm-benchmarks",
     "date": "2026-11-28T11:41:43.758Z",
     "fields": [
       {
@@ -38508,7 +38508,7 @@
   },
   {
     "id": "6900987f-b0eb-4bcd-9208-49382fc0cfe4",
-    "slug": "/fr/local-llms/m5-pro-max-llm-benchmarks-2026",
+    "slug": "/fr/local-llms/m5-pro-max-llm-benchmarks",
     "date": "2026-11-28T11:41:43.790Z",
     "fields": [
       {
@@ -38544,7 +38544,7 @@
   },
   {
     "id": "5879043c-f062-4919-a86a-9305d1dc8854",
-    "slug": "/ja/local-llms/m5-pro-max-llm-benchmarks-2026",
+    "slug": "/ja/local-llms/m5-pro-max-llm-benchmarks",
     "date": "2026-11-28T11:41:43.822Z",
     "fields": [
       {
@@ -38580,7 +38580,7 @@
   },
   {
     "id": "9cfc21b0-860a-45a1-9611-3981b1d12d7d",
-    "slug": "/zh/local-llms/m5-pro-max-llm-benchmarks-2026",
+    "slug": "/zh/local-llms/m5-pro-max-llm-benchmarks",
     "date": "2026-11-28T11:41:43.854Z",
     "fields": [
       {
@@ -38616,7 +38616,7 @@
   },
   {
     "id": "f33026a9-f90e-4006-bab1-5fbb73ccb0b1",
-    "slug": "/ko/local-llms/m5-pro-max-llm-benchmarks-2026",
+    "slug": "/ko/local-llms/m5-pro-max-llm-benchmarks",
     "date": "2026-11-28T11:41:43.887Z",
     "fields": [
       {
@@ -39288,7 +39288,7 @@
   },
   {
     "id": "322fbfbc-c42a-497a-bc81-823198d5b72b",
-    "slug": "/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026",
+    "slug": "/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
     "date": "2026-11-28T09:43:35.293Z",
     "fields": [
       {
@@ -39318,7 +39318,7 @@
   },
   {
     "id": "dc17193f-645b-4dac-92c8-b34e4a05a5b4",
-    "slug": "/de/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026",
+    "slug": "/de/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
     "date": "2026-11-28T09:43:35.327Z",
     "fields": [
       {
@@ -39347,7 +39347,7 @@
   },
   {
     "id": "5255c682-f119-4465-95b7-c76705953127",
-    "slug": "/fr/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026",
+    "slug": "/fr/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
     "date": "2026-11-28T09:43:35.361Z",
     "fields": [
       {
@@ -39372,7 +39372,7 @@
   },
   {
     "id": "8a725e5a-9589-48f1-beff-96abd0435d84",
-    "slug": "/ja/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026",
+    "slug": "/ja/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
     "date": "2026-11-28T09:43:35.395Z",
     "fields": [
       {
@@ -39402,7 +39402,7 @@
   },
   {
     "id": "4cb712ac-fe8c-403e-8f35-d91037f67e0c",
-    "slug": "/zh/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026",
+    "slug": "/zh/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
     "date": "2026-11-28T09:43:35.430Z",
     "fields": [
       {
@@ -39427,7 +39427,7 @@
   },
   {
     "id": "d6488d3c-6c71-4c75-b4aa-c42f333827e1",
-    "slug": "/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026",
+    "slug": "/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
     "date": "2026-11-28T09:43:35.464Z",
     "fields": [
       {
@@ -39452,7 +39452,7 @@
   },
   {
     "id": "c771ed54-98dc-4c22-aa32-98d77d1b9f3b",
-    "slug": "/pt/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026",
+    "slug": "/pt/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
     "date": "2026-11-28T09:43:35.497Z",
     "fields": [
       {
@@ -39477,7 +39477,7 @@
   },
   {
     "id": "ca2cb6b2-e0db-4c25-b8fd-f09237334ae9",
-    "slug": "/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026",
+    "slug": "/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
     "date": "2026-11-28T09:43:35.532Z",
     "fields": [
       {
@@ -39502,7 +39502,7 @@
   },
   {
     "id": "87cb1d02-1c9e-48a9-ae01-bdf6d070004a",
-    "slug": "/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026",
+    "slug": "/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
     "date": "2026-11-28T09:43:35.566Z",
     "fields": [
       {
@@ -39527,7 +39527,7 @@
   },
   {
     "id": "de2ee392-4ba4-4597-b029-3789c624bac4",
-    "slug": "/power-local-llm/best-workstation-build-local-ai-2026",
+    "slug": "/power-local-llm/best-workstation-build-local-ai",
     "date": "2026-11-28T09:43:35.599Z",
     "fields": [
       {
@@ -39557,7 +39557,7 @@
   },
   {
     "id": "3ce1eea8-88f1-4d07-b7b0-45be8c4aaa9c",
-    "slug": "/de/power-local-llm/best-workstation-build-local-ai-2026",
+    "slug": "/de/power-local-llm/best-workstation-build-local-ai",
     "date": "2026-11-28T09:43:35.634Z",
     "fields": [
       {
@@ -39587,7 +39587,7 @@
   },
   {
     "id": "6b0e1d96-db66-49f0-945a-89db0f695b38",
-    "slug": "/fr/power-local-llm/best-workstation-build-local-ai-2026",
+    "slug": "/fr/power-local-llm/best-workstation-build-local-ai",
     "date": "2026-11-28T09:43:35.668Z",
     "fields": [
       {
@@ -39612,7 +39612,7 @@
   },
   {
     "id": "fc6d833d-9e40-4f75-839e-6aca27324ee0",
-    "slug": "/ja/power-local-llm/best-workstation-build-local-ai-2026",
+    "slug": "/ja/power-local-llm/best-workstation-build-local-ai",
     "date": "2026-11-28T09:43:35.702Z",
     "fields": [
       {
@@ -39637,7 +39637,7 @@
   },
   {
     "id": "857095af-1236-4644-adb8-fba2eea6a5c8",
-    "slug": "/zh/power-local-llm/best-workstation-build-local-ai-2026",
+    "slug": "/zh/power-local-llm/best-workstation-build-local-ai",
     "date": "2026-11-28T09:43:35.737Z",
     "fields": [
       {
@@ -39662,7 +39662,7 @@
   },
   {
     "id": "c7d3622e-7f5f-4a91-813b-d4d40ece4646",
-    "slug": "/es/power-local-llm/best-workstation-build-local-ai-2026",
+    "slug": "/es/power-local-llm/best-workstation-build-local-ai",
     "date": "2026-11-28T09:43:35.770Z",
     "fields": [
       {
@@ -39687,7 +39687,7 @@
   },
   {
     "id": "2f0b8e2d-7c8e-4cf2-a8e9-eb2d69b1c96c",
-    "slug": "/ko/power-local-llm/best-workstation-build-local-ai-2026",
+    "slug": "/ko/power-local-llm/best-workstation-build-local-ai",
     "date": "2026-11-28T09:43:35.804Z",
     "fields": [
       {
@@ -39716,7 +39716,7 @@
   },
   {
     "id": "05d75d49-931f-4409-9dc2-cf5abb8d681e",
-    "slug": "/pt/power-local-llm/best-workstation-build-local-ai-2026",
+    "slug": "/pt/power-local-llm/best-workstation-build-local-ai",
     "date": "2026-11-28T09:43:35.838Z",
     "fields": [
       {
@@ -39741,7 +39741,7 @@
   },
   {
     "id": "30942364-5fa2-4a4a-952f-2021843b005e",
-    "slug": "/ar/power-local-llm/best-workstation-build-local-ai-2026",
+    "slug": "/ar/power-local-llm/best-workstation-build-local-ai",
     "date": "2026-11-28T09:43:35.872Z",
     "fields": [
       {
@@ -40235,7 +40235,7 @@
   },
   {
     "id": "ca849ede-dac8-4d6b-8942-130664b8a40c",
-    "slug": "/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T11:54:11.857Z",
     "fields": [
       {
@@ -40265,7 +40265,7 @@
   },
   {
     "id": "7dd9c805-aca1-4af7-9d7e-2d7e357e2715",
-    "slug": "/es/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/es/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T11:54:11.892Z",
     "fields": [
       {
@@ -40295,7 +40295,7 @@
   },
   {
     "id": "7d212660-6a77-4663-94b9-60781fb61e81",
-    "slug": "/ar/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/ar/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T11:54:11.926Z",
     "fields": [
       {
@@ -40325,7 +40325,7 @@
   },
   {
     "id": "dc192029-8267-48e0-ac52-6dfadc042353",
-    "slug": "/pt/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/pt/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T11:54:11.960Z",
     "fields": [
       {
@@ -40355,7 +40355,7 @@
   },
   {
     "id": "cf93487d-2b4e-4f05-b16d-a2cac5fcdac3",
-    "slug": "/de/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/de/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T11:54:11.994Z",
     "fields": [
       {
@@ -40385,7 +40385,7 @@
   },
   {
     "id": "939ea176-0701-4454-b24f-febd8fec3626",
-    "slug": "/fr/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/fr/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T11:54:12.029Z",
     "fields": [
       {
@@ -40415,7 +40415,7 @@
   },
   {
     "id": "7748e317-d659-4e54-ae0d-bd4252ec7240",
-    "slug": "/ja/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/ja/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T11:54:12.063Z",
     "fields": [
       {
@@ -40445,7 +40445,7 @@
   },
   {
     "id": "1fcb0c62-6982-4d60-aa5e-9dc73e9a8e41",
-    "slug": "/zh/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/zh/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T11:54:12.097Z",
     "fields": [
       {
@@ -40475,7 +40475,7 @@
   },
   {
     "id": "b4475cef-ff20-416d-8db2-f5607be3d41e",
-    "slug": "/ko/local-llms/best-gpu-for-llm-inference-under-500-2026",
+    "slug": "/ko/local-llms/best-gpu-for-llm-inference-under-500",
     "date": "2026-11-28T11:54:12.137Z",
     "fields": [
       {
@@ -40745,7 +40745,7 @@
   },
   {
     "id": "44c5bce7-9d56-42ef-864e-570f59ed8873",
-    "slug": "/es/local-llms/qwen-local-deployment-guide-2026",
+    "slug": "/es/local-llms/qwen-local-deployment-guide",
     "date": "2026-11-28T11:54:12.481Z",
     "fields": [
       {
@@ -43023,7 +43023,7 @@
   },
   {
     "id": "14378480-6497-4b2e-a422-894bd4333506",
-    "slug": "/local-llms/qwen-vs-claude-vs-deepseek-local-2026",
+    "slug": "/local-llms/qwen-vs-claude-vs-deepseek-local",
     "date": "2026-11-28T15:47:46.467Z",
     "fields": [
       {
@@ -43059,7 +43059,7 @@
   },
   {
     "id": "77b5035e-a1e0-45d8-9ffe-73563f18bf1a",
-    "slug": "/es/local-llms/qwen-vs-claude-vs-deepseek-local-2026",
+    "slug": "/es/local-llms/qwen-vs-claude-vs-deepseek-local",
     "date": "2026-11-28T15:47:46.501Z",
     "fields": [
       {
@@ -43095,7 +43095,7 @@
   },
   {
     "id": "28d4b6be-ac85-4e73-bf17-75eab2340b84",
-    "slug": "/ar/local-llms/qwen-vs-claude-vs-deepseek-local-2026",
+    "slug": "/ar/local-llms/qwen-vs-claude-vs-deepseek-local",
     "date": "2026-11-28T15:47:46.536Z",
     "fields": [
       {
@@ -43131,7 +43131,7 @@
   },
   {
     "id": "e3e203a1-6152-49e6-b17d-aaaa5def4c98",
-    "slug": "/pt/local-llms/qwen-vs-claude-vs-deepseek-local-2026",
+    "slug": "/pt/local-llms/qwen-vs-claude-vs-deepseek-local",
     "date": "2026-11-28T15:47:46.570Z",
     "fields": [
       {
@@ -43167,7 +43167,7 @@
   },
   {
     "id": "31646288-805c-461f-94c7-ddab275d93e3",
-    "slug": "/de/local-llms/qwen-vs-claude-vs-deepseek-local-2026",
+    "slug": "/de/local-llms/qwen-vs-claude-vs-deepseek-local",
     "date": "2026-11-28T15:47:46.605Z",
     "fields": [
       {
@@ -43203,7 +43203,7 @@
   },
   {
     "id": "a182e800-7b58-475c-a789-ac22eb897b7f",
-    "slug": "/fr/local-llms/qwen-vs-claude-vs-deepseek-local-2026",
+    "slug": "/fr/local-llms/qwen-vs-claude-vs-deepseek-local",
     "date": "2026-11-28T15:47:46.640Z",
     "fields": [
       {
@@ -43239,7 +43239,7 @@
   },
   {
     "id": "57007c1c-25db-4236-a82a-dad350bcc8cb",
-    "slug": "/zh/local-llms/qwen-vs-claude-vs-deepseek-local-2026",
+    "slug": "/zh/local-llms/qwen-vs-claude-vs-deepseek-local",
     "date": "2026-11-28T15:47:46.675Z",
     "fields": [
       {
@@ -43275,7 +43275,7 @@
   },
   {
     "id": "e930903b-cf8b-4997-bdd0-35939d022d00",
-    "slug": "/ja/local-llms/qwen-vs-claude-vs-deepseek-local-2026",
+    "slug": "/ja/local-llms/qwen-vs-claude-vs-deepseek-local",
     "date": "2026-11-28T15:47:46.709Z",
     "fields": [
       {
@@ -43311,7 +43311,7 @@
   },
   {
     "id": "a73fb56f-1b43-4c82-ae8d-6316899bf845",
-    "slug": "/ko/local-llms/qwen-vs-claude-vs-deepseek-local-2026",
+    "slug": "/ko/local-llms/qwen-vs-claude-vs-deepseek-local",
     "date": "2026-11-28T15:47:46.744Z",
     "fields": [
       {
@@ -44320,7 +44320,7 @@
   },
   {
     "id": "f22b9cd5-205f-4a3f-a85a-875b075d791e",
-    "slug": "/power-local-llm/best-gpu-buying-guide-local-llm-2026",
+    "slug": "/power-local-llm/best-gpu-buying-guide-local-llm",
     "date": "2026-12-11T08:30:37.528Z",
     "fields": [
       {
@@ -58248,7 +58248,7 @@
   },
   {
     "id": "74e1d2ed-b413-4f49-b25d-4e99f094c706",
-    "slug": "/smart-home/best-energy-monitoring-smart-plugs-2027",
+    "slug": "/smart-home/best-energy-monitoring-smart-plugs",
     "date": "2026-12-11T17:01:45.666Z",
     "fields": [
       {
@@ -58282,7 +58282,7 @@
   },
   {
     "id": "61551570-5180-4c37-96cc-c62f04765248",
-    "slug": "/de/smart-home/best-energy-monitoring-smart-plugs-2027",
+    "slug": "/de/smart-home/best-energy-monitoring-smart-plugs",
     "date": "2026-12-11T17:01:45.666Z",
     "fields": [
       {
@@ -58316,7 +58316,7 @@
   },
   {
     "id": "f0290990-4d7b-46bb-a338-e9a9af39b1a1",
-    "slug": "/fr/smart-home/best-energy-monitoring-smart-plugs-2027",
+    "slug": "/fr/smart-home/best-energy-monitoring-smart-plugs",
     "date": "2026-12-11T17:01:45.666Z",
     "fields": [
       {
@@ -58350,7 +58350,7 @@
   },
   {
     "id": "95f997a8-27dc-4deb-9307-c95b4d72e8ca",
-    "slug": "/ja/smart-home/best-energy-monitoring-smart-plugs-2027",
+    "slug": "/ja/smart-home/best-energy-monitoring-smart-plugs",
     "date": "2026-12-11T17:01:45.666Z",
     "fields": [
       {
@@ -58369,7 +58369,7 @@
   },
   {
     "id": "e92be5bc-4c7a-409b-93af-b183abe86655",
-    "slug": "/zh/smart-home/best-energy-monitoring-smart-plugs-2027",
+    "slug": "/zh/smart-home/best-energy-monitoring-smart-plugs",
     "date": "2026-12-11T17:01:45.666Z",
     "fields": [
       {
@@ -58388,7 +58388,7 @@
   },
   {
     "id": "ddd5b631-7a33-4662-a7c9-fd92d4cbb290",
-    "slug": "/es/smart-home/best-energy-monitoring-smart-plugs-2027",
+    "slug": "/es/smart-home/best-energy-monitoring-smart-plugs",
     "date": "2026-12-11T17:01:45.666Z",
     "fields": [
       {
@@ -58422,7 +58422,7 @@
   },
   {
     "id": "fee87e41-261d-435a-863f-b1378d9c600c",
-    "slug": "/pt/smart-home/best-energy-monitoring-smart-plugs-2027",
+    "slug": "/pt/smart-home/best-energy-monitoring-smart-plugs",
     "date": "2026-12-11T17:01:45.666Z",
     "fields": [
       {
@@ -58456,7 +58456,7 @@
   },
   {
     "id": "c4afb1c2-e422-4889-a28b-de0f624f57fb",
-    "slug": "/ar/smart-home/best-energy-monitoring-smart-plugs-2027",
+    "slug": "/ar/smart-home/best-energy-monitoring-smart-plugs",
     "date": "2026-12-11T17:01:45.666Z",
     "fields": [
       {
@@ -58485,7 +58485,7 @@
   },
   {
     "id": "b230975c-33dc-4779-bed7-ee67fd0c3246",
-    "slug": "/ko/smart-home/best-energy-monitoring-smart-plugs-2027",
+    "slug": "/ko/smart-home/best-energy-monitoring-smart-plugs",
     "date": "2026-12-11T17:01:45.666Z",
     "fields": [
       {
@@ -58519,7 +58519,7 @@
   },
   {
     "id": "72d67341-55c0-48ba-97da-61303a614f93",
-    "slug": "/smart-home/best-smart-home-devices-2026",
+    "slug": "/smart-home/best-smart-home-devices",
     "date": "2026-12-11T17:01:45.704Z",
     "fields": [
       {
@@ -58548,7 +58548,7 @@
   },
   {
     "id": "aa851763-4147-484e-871f-52132a0cc9dd",
-    "slug": "/ar/smart-home/best-smart-home-devices-2026",
+    "slug": "/ar/smart-home/best-smart-home-devices",
     "date": "2026-12-11T17:01:45.704Z",
     "fields": [
       {
@@ -58577,7 +58577,7 @@
   },
   {
     "id": "3ee0d73f-32e0-4939-a17b-cd01427239ed",
-    "slug": "/de/smart-home/best-smart-home-devices-2026",
+    "slug": "/de/smart-home/best-smart-home-devices",
     "date": "2026-12-11T17:01:45.704Z",
     "fields": [
       {
@@ -58606,7 +58606,7 @@
   },
   {
     "id": "07f731d4-2070-448b-90f0-3db743bc09dc",
-    "slug": "/es/smart-home/best-smart-home-devices-2026",
+    "slug": "/es/smart-home/best-smart-home-devices",
     "date": "2026-12-11T17:01:45.704Z",
     "fields": [
       {
@@ -58635,7 +58635,7 @@
   },
   {
     "id": "a6052c44-467c-4de2-b9bf-23e348609acc",
-    "slug": "/ko/smart-home/best-smart-home-devices-2026",
+    "slug": "/ko/smart-home/best-smart-home-devices",
     "date": "2026-12-11T17:01:45.704Z",
     "fields": [
       {
@@ -58664,7 +58664,7 @@
   },
   {
     "id": "da4b1a59-917c-4406-ba80-de6366d73e5b",
-    "slug": "/fr/smart-home/best-smart-home-devices-2026",
+    "slug": "/fr/smart-home/best-smart-home-devices",
     "date": "2026-12-11T17:01:45.704Z",
     "fields": [
       {
@@ -58693,7 +58693,7 @@
   },
   {
     "id": "20a860b4-c617-4256-948b-d16918370763",
-    "slug": "/ja/smart-home/best-smart-home-devices-2026",
+    "slug": "/ja/smart-home/best-smart-home-devices",
     "date": "2026-12-11T17:01:45.704Z",
     "fields": [
       {
@@ -58722,7 +58722,7 @@
   },
   {
     "id": "7a474441-f6d7-4c8b-9b7f-005e9a9da771",
-    "slug": "/pt/smart-home/best-smart-home-devices-2026",
+    "slug": "/pt/smart-home/best-smart-home-devices",
     "date": "2026-12-11T17:01:45.704Z",
     "fields": [
       {
@@ -58751,7 +58751,7 @@
   },
   {
     "id": "fd1565fb-9b1a-461c-90d1-ed530bdaf3ef",
-    "slug": "/zh/smart-home/best-smart-home-devices-2026",
+    "slug": "/zh/smart-home/best-smart-home-devices",
     "date": "2026-12-11T17:01:45.704Z",
     "fields": [
       {
@@ -58951,7 +58951,7 @@
   },
   {
     "id": "6c7a2249-334a-4702-b09b-5ea2272b42d7",
-    "slug": "/smart-home/best-smart-locks-local-control-2027",
+    "slug": "/smart-home/best-smart-locks-local-control",
     "date": "2026-12-11T17:01:45.778Z",
     "fields": [
       {
@@ -58985,7 +58985,7 @@
   },
   {
     "id": "df3b26a9-fa49-4253-afe3-e220168cb3b7",
-    "slug": "/de/smart-home/best-smart-locks-local-control-2027",
+    "slug": "/de/smart-home/best-smart-locks-local-control",
     "date": "2026-12-11T17:01:45.778Z",
     "fields": [
       {
@@ -59019,7 +59019,7 @@
   },
   {
     "id": "5892eaea-a9ee-4aa0-9602-24bb60ad14f4",
-    "slug": "/fr/smart-home/best-smart-locks-local-control-2027",
+    "slug": "/fr/smart-home/best-smart-locks-local-control",
     "date": "2026-12-11T17:01:45.778Z",
     "fields": [
       {
@@ -59053,7 +59053,7 @@
   },
   {
     "id": "1dd6539f-ca9f-4f6f-a69a-a758bbb343f9",
-    "slug": "/ja/smart-home/best-smart-locks-local-control-2027",
+    "slug": "/ja/smart-home/best-smart-locks-local-control",
     "date": "2026-12-11T17:01:45.778Z",
     "fields": [
       {
@@ -59087,7 +59087,7 @@
   },
   {
     "id": "914b6562-8e7f-4dd2-8205-d646a56a8570",
-    "slug": "/zh/smart-home/best-smart-locks-local-control-2027",
+    "slug": "/zh/smart-home/best-smart-locks-local-control",
     "date": "2026-12-11T17:01:45.778Z",
     "fields": [
       {
@@ -59121,7 +59121,7 @@
   },
   {
     "id": "39016184-eeb7-4ca1-8125-e7e435bf0bea",
-    "slug": "/es/smart-home/best-smart-locks-local-control-2027",
+    "slug": "/es/smart-home/best-smart-locks-local-control",
     "date": "2026-12-11T17:01:45.778Z",
     "fields": [
       {
@@ -59155,7 +59155,7 @@
   },
   {
     "id": "72a013af-7bb3-429c-aca5-4d167036349f",
-    "slug": "/pt/smart-home/best-smart-locks-local-control-2027",
+    "slug": "/pt/smart-home/best-smart-locks-local-control",
     "date": "2026-12-11T17:01:45.778Z",
     "fields": [
       {
@@ -59189,7 +59189,7 @@
   },
   {
     "id": "23cc0639-1356-4253-aff8-679040e50bff",
-    "slug": "/ar/smart-home/best-smart-locks-local-control-2027",
+    "slug": "/ar/smart-home/best-smart-locks-local-control",
     "date": "2026-12-11T17:01:45.779Z",
     "fields": [
       {
@@ -59223,7 +59223,7 @@
   },
   {
     "id": "ea39e135-ab54-4b97-9e15-8a2101b074c4",
-    "slug": "/ko/smart-home/best-smart-locks-local-control-2027",
+    "slug": "/ko/smart-home/best-smart-locks-local-control",
     "date": "2026-12-11T17:01:45.779Z",
     "fields": [
       {
@@ -59257,7 +59257,7 @@
   },
   {
     "id": "5c71db29-98df-4ee4-b4dc-7fbe465113a1",
-    "slug": "/smart-home/best-smart-thermostats-local-ai-2027",
+    "slug": "/smart-home/best-smart-thermostats-local-ai",
     "date": "2026-12-11T17:01:45.810Z",
     "fields": [
       {
@@ -59291,7 +59291,7 @@
   },
   {
     "id": "14f3e78d-d591-47c5-9526-7d23cbf54e2e",
-    "slug": "/de/smart-home/best-smart-thermostats-local-ai-2027",
+    "slug": "/de/smart-home/best-smart-thermostats-local-ai",
     "date": "2026-12-11T17:01:45.810Z",
     "fields": [
       {
@@ -59325,7 +59325,7 @@
   },
   {
     "id": "9ff5a6ac-b2d2-48dc-a4a3-58c91826a84a",
-    "slug": "/fr/smart-home/best-smart-thermostats-local-ai-2027",
+    "slug": "/fr/smart-home/best-smart-thermostats-local-ai",
     "date": "2026-12-11T17:01:45.810Z",
     "fields": [
       {
@@ -59359,7 +59359,7 @@
   },
   {
     "id": "ca09e545-bed0-4188-ba79-0ba9fb9af8a9",
-    "slug": "/ja/smart-home/best-smart-thermostats-local-ai-2027",
+    "slug": "/ja/smart-home/best-smart-thermostats-local-ai",
     "date": "2026-12-11T17:01:45.810Z",
     "fields": [
       {
@@ -59393,7 +59393,7 @@
   },
   {
     "id": "99523dcd-4c9d-48af-a0d0-becf98ca8718",
-    "slug": "/zh/smart-home/best-smart-thermostats-local-ai-2027",
+    "slug": "/zh/smart-home/best-smart-thermostats-local-ai",
     "date": "2026-12-11T17:01:45.810Z",
     "fields": [
       {
@@ -59427,7 +59427,7 @@
   },
   {
     "id": "c095472f-4fc8-4af1-81c3-44d7f93869bd",
-    "slug": "/es/smart-home/best-smart-thermostats-local-ai-2027",
+    "slug": "/es/smart-home/best-smart-thermostats-local-ai",
     "date": "2026-12-11T17:01:45.810Z",
     "fields": [
       {
@@ -59461,7 +59461,7 @@
   },
   {
     "id": "d6308939-103a-455e-ab4a-744883272a79",
-    "slug": "/pt/smart-home/best-smart-thermostats-local-ai-2027",
+    "slug": "/pt/smart-home/best-smart-thermostats-local-ai",
     "date": "2026-12-11T17:01:45.810Z",
     "fields": [
       {
@@ -59495,7 +59495,7 @@
   },
   {
     "id": "afba81fe-e52c-423f-9f27-7081fecb29db",
-    "slug": "/ar/smart-home/best-smart-thermostats-local-ai-2027",
+    "slug": "/ar/smart-home/best-smart-thermostats-local-ai",
     "date": "2026-12-11T17:01:45.810Z",
     "fields": [
       {
@@ -59529,7 +59529,7 @@
   },
   {
     "id": "b2ea5321-d55d-4fa2-844a-f7de927283e4",
-    "slug": "/ko/smart-home/best-smart-thermostats-local-ai-2027",
+    "slug": "/ko/smart-home/best-smart-thermostats-local-ai",
     "date": "2026-12-11T17:01:45.810Z",
     "fields": [
       {
@@ -61530,7 +61530,7 @@
   },
   {
     "id": "e2a2cc9a-1f15-49cd-bcb2-7ec10e788a60",
-    "slug": "/local-llms/glm-5-2-open-weights-frontier-2026",
+    "slug": "/local-llms/glm-5-2-open-weights-frontier",
     "date": "2026-12-11T17:50:07.893Z",
     "fields": [
       {
@@ -64325,7 +64325,7 @@
   },
   {
     "id": "d53f95c8-5f7c-41e0-85f4-497403de4655",
-    "slug": "/power-local-llm/local-llm-with-obsidian-2026",
+    "slug": "/power-local-llm/local-llm-with-obsidian",
     "date": "2026-12-13T06:09:12.020Z",
     "fields": [
       {
@@ -64356,7 +64356,7 @@
   },
   {
     "id": "22696d48-7e19-4317-83cf-1269e4c742a6",
-    "slug": "/ja/power-local-llm/local-llm-with-obsidian-2026",
+    "slug": "/ja/power-local-llm/local-llm-with-obsidian",
     "date": "2026-12-13T06:09:12.140Z",
     "fields": [
       {
@@ -64386,7 +64386,7 @@
   },
   {
     "id": "483e1d45-9588-4829-a50b-a26bf67c6486",
-    "slug": "/de/power-local-llm/local-llm-with-obsidian-2026",
+    "slug": "/de/power-local-llm/local-llm-with-obsidian",
     "date": "2026-12-13T06:09:12.258Z",
     "fields": [
       {
@@ -64416,7 +64416,7 @@
   },
   {
     "id": "463ef01b-f179-476d-9473-a68b3bce584b",
-    "slug": "/fr/power-local-llm/local-llm-with-obsidian-2026",
+    "slug": "/fr/power-local-llm/local-llm-with-obsidian",
     "date": "2026-12-13T06:09:12.376Z",
     "fields": [
       {
@@ -64446,7 +64446,7 @@
   },
   {
     "id": "7c005a76-eed4-4820-abe5-e2d1cab3f144",
-    "slug": "/ko/power-local-llm/local-llm-with-obsidian-2026",
+    "slug": "/ko/power-local-llm/local-llm-with-obsidian",
     "date": "2026-12-13T06:09:12.493Z",
     "fields": [
       {
@@ -64475,7 +64475,7 @@
   },
   {
     "id": "880fbf6d-1715-4d73-8025-8827a02babb9",
-    "slug": "/es/power-local-llm/local-llm-with-obsidian-2026",
+    "slug": "/es/power-local-llm/local-llm-with-obsidian",
     "date": "2026-12-13T06:09:12.611Z",
     "fields": [
       {
@@ -64503,7 +64503,7 @@
   },
   {
     "id": "96ca1485-3bdb-4c36-af2e-b99127d01f5c",
-    "slug": "/zh/power-local-llm/local-llm-with-obsidian-2026",
+    "slug": "/zh/power-local-llm/local-llm-with-obsidian",
     "date": "2026-12-13T06:09:12.728Z",
     "fields": [
       {
@@ -64531,7 +64531,7 @@
   },
   {
     "id": "58ce5d93-8f7e-4ca9-9e9f-8ea5cd24e558",
-    "slug": "/pt/power-local-llm/local-llm-with-obsidian-2026",
+    "slug": "/pt/power-local-llm/local-llm-with-obsidian",
     "date": "2026-12-13T06:09:12.844Z",
     "fields": [
       {
@@ -64556,7 +64556,7 @@
   },
   {
     "id": "d24030c2-fa2c-4fe3-b53e-54920d5a7d56",
-    "slug": "/ar/power-local-llm/local-llm-with-obsidian-2026",
+    "slug": "/ar/power-local-llm/local-llm-with-obsidian",
     "date": "2026-12-13T06:09:12.962Z",
     "fields": [
       {
@@ -66764,7 +66764,7 @@
   },
   {
     "id": "06f88a59-a7d8-44e8-a862-b929f70149ee",
-    "slug": "/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/power-local-llm/build-local-voice-assistant",
     "date": "2026-12-13T06:09:22.278Z",
     "fields": [
       {
@@ -66796,7 +66796,7 @@
   },
   {
     "id": "4eb6f3d1-279d-49a9-b8ef-0f08c6a61a41",
-    "slug": "/de/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/de/power-local-llm/build-local-voice-assistant",
     "date": "2026-12-13T06:09:22.395Z",
     "fields": [
       {
@@ -66828,7 +66828,7 @@
   },
   {
     "id": "76dc4e51-7dae-416a-9df3-9a5db7ae5cea",
-    "slug": "/fr/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/fr/power-local-llm/build-local-voice-assistant",
     "date": "2026-12-13T06:09:22.513Z",
     "fields": [
       {
@@ -66856,7 +66856,7 @@
   },
   {
     "id": "341185d9-853f-42ef-8278-53e3bdc8c58b",
-    "slug": "/ja/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/ja/power-local-llm/build-local-voice-assistant",
     "date": "2026-12-13T06:09:22.630Z",
     "fields": [
       {
@@ -66881,7 +66881,7 @@
   },
   {
     "id": "45b4ad6f-05fc-4f6b-98ed-fb68b9d70b3c",
-    "slug": "/zh/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/zh/power-local-llm/build-local-voice-assistant",
     "date": "2026-12-13T06:09:22.751Z",
     "fields": [
       {
@@ -66906,7 +66906,7 @@
   },
   {
     "id": "5021d95a-7ee1-40f2-8dac-de7f4e50a855",
-    "slug": "/es/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/es/power-local-llm/build-local-voice-assistant",
     "date": "2026-12-13T06:09:22.874Z",
     "fields": [
       {
@@ -66931,7 +66931,7 @@
   },
   {
     "id": "ddc5f196-8f50-4f23-86ad-717e2bdcd458",
-    "slug": "/ko/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/ko/power-local-llm/build-local-voice-assistant",
     "date": "2026-12-13T06:09:22.992Z",
     "fields": [
       {
@@ -66960,7 +66960,7 @@
   },
   {
     "id": "f998c34b-53df-41c8-bc18-1aa97efb12e8",
-    "slug": "/pt/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/pt/power-local-llm/build-local-voice-assistant",
     "date": "2026-12-13T06:09:23.113Z",
     "fields": [
       {
@@ -66985,7 +66985,7 @@
   },
   {
     "id": "243b55f9-9100-4d0d-b162-40628a07fa3b",
-    "slug": "/ar/power-local-llm/build-local-voice-assistant-2026",
+    "slug": "/ar/power-local-llm/build-local-voice-assistant",
     "date": "2026-12-13T06:09:23.232Z",
     "fields": [
       {
@@ -75626,7 +75626,7 @@
   },
   {
     "id": "a035f1cc-8b23-4c91-9616-c694148d72b0",
-    "slug": "/power-local-llm/best-embedding-models-local-rag-2026",
+    "slug": "/power-local-llm/best-embedding-models-local-rag",
     "date": "2026-12-13T08:06:21.873Z",
     "fields": [
       {
@@ -75656,7 +75656,7 @@
   },
   {
     "id": "af09089d-a25d-4b42-8109-9915d2407891",
-    "slug": "/ko/power-local-llm/best-embedding-models-local-rag-2026",
+    "slug": "/ko/power-local-llm/best-embedding-models-local-rag",
     "date": "2026-12-13T08:06:21.993Z",
     "fields": [
       {
@@ -75684,7 +75684,7 @@
   },
   {
     "id": "8b812051-6a78-4c71-9f1c-9f98309e403d",
-    "slug": "/zh/power-local-llm/best-embedding-models-local-rag-2026",
+    "slug": "/zh/power-local-llm/best-embedding-models-local-rag",
     "date": "2026-12-13T08:06:22.112Z",
     "fields": [
       {
@@ -75711,7 +75711,7 @@
   },
   {
     "id": "3e3c08cb-89d3-471b-9ed8-755543619bae",
-    "slug": "/es/power-local-llm/best-embedding-models-local-rag-2026",
+    "slug": "/es/power-local-llm/best-embedding-models-local-rag",
     "date": "2026-12-13T08:06:22.231Z",
     "fields": [
       {
@@ -75738,7 +75738,7 @@
   },
   {
     "id": "0e2a8c62-4cca-4f50-8798-b8c362c2d7aa",
-    "slug": "/fr/power-local-llm/best-embedding-models-local-rag-2026",
+    "slug": "/fr/power-local-llm/best-embedding-models-local-rag",
     "date": "2026-12-13T08:06:22.351Z",
     "fields": [
       {
@@ -75765,7 +75765,7 @@
   },
   {
     "id": "1b54cad1-3dd9-421c-bca1-7ff357bada21",
-    "slug": "/pt/power-local-llm/best-embedding-models-local-rag-2026",
+    "slug": "/pt/power-local-llm/best-embedding-models-local-rag",
     "date": "2026-12-13T08:06:22.470Z",
     "fields": [
       {
@@ -75792,7 +75792,7 @@
   },
   {
     "id": "c84ac4b3-6753-4e14-9999-e12a80b99b7b",
-    "slug": "/de/power-local-llm/best-embedding-models-local-rag-2026",
+    "slug": "/de/power-local-llm/best-embedding-models-local-rag",
     "date": "2026-12-13T08:06:22.590Z",
     "fields": [
       {
@@ -75819,7 +75819,7 @@
   },
   {
     "id": "b817cd5a-565e-4098-af61-d20239fdd8a7",
-    "slug": "/ja/power-local-llm/best-embedding-models-local-rag-2026",
+    "slug": "/ja/power-local-llm/best-embedding-models-local-rag",
     "date": "2026-12-13T08:06:22.711Z",
     "fields": [
       {
@@ -76627,7 +76627,7 @@
   },
   {
     "id": "47b7faf1-b0d6-402e-89b3-375719346642",
-    "slug": "/local-llms/deepseek-local-china-data-privacy-2026",
+    "slug": "/local-llms/deepseek-local-china-data-privacy",
     "date": "2026-12-13T08:06:26.107Z",
     "fields": [
       {
@@ -76657,7 +76657,7 @@
   },
   {
     "id": "651437de-a910-44ac-9dcb-11069da07423",
-    "slug": "/es/local-llms/deepseek-local-china-data-privacy-2026",
+    "slug": "/es/local-llms/deepseek-local-china-data-privacy",
     "date": "2026-12-13T08:06:26.227Z",
     "fields": [
       {
@@ -76685,7 +76685,7 @@
   },
   {
     "id": "b6417a86-b66f-4f4b-8f34-7905af729c88",
-    "slug": "/fr/local-llms/deepseek-local-china-data-privacy-2026",
+    "slug": "/fr/local-llms/deepseek-local-china-data-privacy",
     "date": "2026-12-13T08:06:26.347Z",
     "fields": [
       {
@@ -76712,7 +76712,7 @@
   },
   {
     "id": "b9db7446-7631-41c3-bdc5-d9720180c32d",
-    "slug": "/ja/local-llms/deepseek-local-china-data-privacy-2026",
+    "slug": "/ja/local-llms/deepseek-local-china-data-privacy",
     "date": "2026-12-13T08:06:26.466Z",
     "fields": [
       {
@@ -76740,7 +76740,7 @@
   },
   {
     "id": "93336372-04d7-478a-8372-135d5387bb74",
-    "slug": "/zh/local-llms/deepseek-local-china-data-privacy-2026",
+    "slug": "/zh/local-llms/deepseek-local-china-data-privacy",
     "date": "2026-12-13T08:06:26.586Z",
     "fields": [
       {
@@ -77227,7 +77227,7 @@
   },
   {
     "id": "dee6f9c9-cb17-4ab1-aa3f-df3ad2e1dedc",
-    "slug": "/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-12-13T08:06:28.678Z",
     "fields": [
       {
@@ -77256,7 +77256,7 @@
   },
   {
     "id": "ec965463-23eb-43d8-90b0-6da6f4cb71f7",
-    "slug": "/de/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/de/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-12-13T08:06:28.798Z",
     "fields": [
       {
@@ -77285,7 +77285,7 @@
   },
   {
     "id": "d36f1c5d-0799-427f-abbe-18428e60a510",
-    "slug": "/es/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/es/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-12-13T08:06:28.918Z",
     "fields": [
       {
@@ -77314,7 +77314,7 @@
   },
   {
     "id": "c063e951-24bb-41c3-8282-fcc66bb83652",
-    "slug": "/ja/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/ja/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-12-13T08:06:29.037Z",
     "fields": [
       {
@@ -77343,7 +77343,7 @@
   },
   {
     "id": "c993d845-3c31-477d-b5ae-2b8ca6a35543",
-    "slug": "/zh/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/zh/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-12-13T08:06:29.159Z",
     "fields": [
       {
@@ -77372,7 +77372,7 @@
   },
   {
     "id": "ba79e936-4d6c-484c-889a-875f067ac119",
-    "slug": "/ko/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/ko/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-12-13T08:06:29.277Z",
     "fields": [
       {
@@ -77401,7 +77401,7 @@
   },
   {
     "id": "537f77da-957a-4a68-9850-66c8fdee74b4",
-    "slug": "/fr/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/fr/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-12-13T08:06:29.396Z",
     "fields": [
       {
@@ -77430,7 +77430,7 @@
   },
   {
     "id": "89ed57cc-1197-4fc0-ab8c-21336a08ba21",
-    "slug": "/pt/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/pt/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-12-13T08:06:29.516Z",
     "fields": [
       {
@@ -77459,7 +77459,7 @@
   },
   {
     "id": "6e69d8ac-9d83-4e20-998a-d7b24a1fd1db",
-    "slug": "/ar/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix-2026",
+    "slug": "/ar/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix",
     "date": "2026-12-13T08:06:29.635Z",
     "fields": [
       {
@@ -81360,7 +81360,7 @@
   },
   {
     "id": "ccab90c8-7ed9-401c-8789-3a6e544af190",
-    "slug": "/local-llms/best-local-llms-portuguese-language-2026",
+    "slug": "/local-llms/best-local-llms-portuguese-language",
     "date": "2026-12-13T11:40:37.971Z",
     "fields": [
       {
@@ -81388,7 +81388,7 @@
   },
   {
     "id": "727471ca-9648-43da-858d-ea68fb2b6e87",
-    "slug": "/pt/local-llms/best-local-llms-portuguese-language-2026",
+    "slug": "/pt/local-llms/best-local-llms-portuguese-language",
     "date": "2026-12-13T11:40:38.099Z",
     "fields": [
       {
@@ -81418,7 +81418,7 @@
   },
   {
     "id": "5a860f1c-78a2-401b-a1fe-06dc2fffde87",
-    "slug": "/es/local-llms/best-local-llms-portuguese-language-2026",
+    "slug": "/es/local-llms/best-local-llms-portuguese-language",
     "date": "2026-12-13T11:40:38.223Z",
     "fields": [
       {
@@ -81443,7 +81443,7 @@
   },
   {
     "id": "9387c7fb-12b9-4806-ab51-4f6bf88b33ed",
-    "slug": "/zh/local-llms/best-local-llms-portuguese-language-2026",
+    "slug": "/zh/local-llms/best-local-llms-portuguese-language",
     "date": "2026-12-13T11:40:38.348Z",
     "fields": [
       {
@@ -81468,7 +81468,7 @@
   },
   {
     "id": "fb4acfa0-96c8-4bb6-9ae1-f76a1c985fce",
-    "slug": "/fr/local-llms/best-local-llms-portuguese-language-2026",
+    "slug": "/fr/local-llms/best-local-llms-portuguese-language",
     "date": "2026-12-13T11:40:38.472Z",
     "fields": [
       {
@@ -81493,7 +81493,7 @@
   },
   {
     "id": "949a4752-653f-4203-87ab-8fd9551ac4d9",
-    "slug": "/ko/local-llms/best-local-llms-portuguese-language-2026",
+    "slug": "/ko/local-llms/best-local-llms-portuguese-language",
     "date": "2026-12-13T11:40:38.596Z",
     "fields": [
       {
@@ -83772,7 +83772,7 @@
   },
   {
     "id": "5df9d48b-3933-4c23-bb48-c952b7aa0929",
-    "slug": "/local-llms/galaxy-vs-iphone-on-device-ai-2026",
+    "slug": "/local-llms/galaxy-vs-iphone-on-device-ai",
     "date": "2026-12-13T11:40:48.475Z",
     "fields": [
       {
@@ -83801,7 +83801,7 @@
   },
   {
     "id": "5b66b156-b8e8-45c6-a404-7d81f0c586a6",
-    "slug": "/ko/local-llms/galaxy-vs-iphone-on-device-ai-2026",
+    "slug": "/ko/local-llms/galaxy-vs-iphone-on-device-ai",
     "date": "2026-12-13T11:40:48.597Z",
     "fields": [
       {
@@ -83830,7 +83830,7 @@
   },
   {
     "id": "9b5243bb-f9e8-4ed3-9d30-96549232ef47",
-    "slug": "/fr/local-llms/galaxy-vs-iphone-on-device-ai-2026",
+    "slug": "/fr/local-llms/galaxy-vs-iphone-on-device-ai",
     "date": "2026-12-13T11:40:48.718Z",
     "fields": [
       {
@@ -83858,7 +83858,7 @@
   },
   {
     "id": "f4c5527f-5cbc-4f4d-bbed-cb5a94f4456e",
-    "slug": "/de/local-llms/galaxy-vs-iphone-on-device-ai-2026",
+    "slug": "/de/local-llms/galaxy-vs-iphone-on-device-ai",
     "date": "2026-12-13T11:40:48.839Z",
     "fields": [
       {
@@ -83886,7 +83886,7 @@
   },
   {
     "id": "5933927c-bc9e-4d06-90e9-fde94b755588",
-    "slug": "/es/local-llms/galaxy-vs-iphone-on-device-ai-2026",
+    "slug": "/es/local-llms/galaxy-vs-iphone-on-device-ai",
     "date": "2026-12-13T11:40:48.960Z",
     "fields": [
       {
@@ -84988,7 +84988,7 @@
   },
   {
     "id": "54cc8ea2-0a92-4a36-9ab6-5ec177c21572",
-    "slug": "/power-local-llm/local-llm-personal-knowledge-base-2026",
+    "slug": "/power-local-llm/local-llm-personal-knowledge-base",
     "date": "2026-12-13T11:40:53.310Z",
     "fields": [
       {
@@ -85016,7 +85016,7 @@
   },
   {
     "id": "b166da0b-22ce-4105-97f4-8569995768f9",
-    "slug": "/zh/power-local-llm/local-llm-personal-knowledge-base-2026",
+    "slug": "/zh/power-local-llm/local-llm-personal-knowledge-base",
     "date": "2026-12-13T11:40:53.430Z",
     "fields": [
       {
@@ -85045,7 +85045,7 @@
   },
   {
     "id": "dda6cba9-3aad-4d42-9f76-74cf3dd253d8",
-    "slug": "/ja/power-local-llm/local-llm-personal-knowledge-base-2026",
+    "slug": "/ja/power-local-llm/local-llm-personal-knowledge-base",
     "date": "2026-12-13T11:40:53.550Z",
     "fields": [
       {
@@ -85073,7 +85073,7 @@
   },
   {
     "id": "e59019d1-cb28-4d1e-9c74-fcf02b2db22c",
-    "slug": "/ko/power-local-llm/local-llm-personal-knowledge-base-2026",
+    "slug": "/ko/power-local-llm/local-llm-personal-knowledge-base",
     "date": "2026-12-13T11:40:53.675Z",
     "fields": [
       {
@@ -86247,7 +86247,7 @@
   },
   {
     "id": "0a642cb2-c5d4-4df1-9297-4dd2e9e590d4",
-    "slug": "/local-llms/best-saudi-arabic-local-llms-allam-2026",
+    "slug": "/local-llms/best-saudi-arabic-local-llms-allam",
     "date": "2026-12-13T11:40:58.554Z",
     "fields": [
       {
@@ -86277,7 +86277,7 @@
   },
   {
     "id": "3d89745a-18b2-4a99-8852-171e4854ef24",
-    "slug": "/local-llms/best-saudi-arabic-local-llms-allam-2026",
+    "slug": "/local-llms/best-saudi-arabic-local-llms-allam",
     "date": "2026-12-13T11:40:58.677Z",
     "fields": [
       {
@@ -86305,7 +86305,7 @@
   },
   {
     "id": "a09d1509-2182-4da6-b109-62765c720881",
-    "slug": "/local-llms/best-saudi-arabic-local-llms-allam-2026",
+    "slug": "/local-llms/best-saudi-arabic-local-llms-allam",
     "date": "2026-12-13T11:40:58.803Z",
     "fields": [
       {
@@ -86330,7 +86330,7 @@
   },
   {
     "id": "8654c38a-40e2-4689-8a3f-177c4cb44a31",
-    "slug": "/local-llms/local-rag-2026",
+    "slug": "/local-llms/local-rag",
     "date": "2026-12-13T11:40:58.932Z",
     "fields": [
       {
@@ -86359,7 +86359,7 @@
   },
   {
     "id": "37a2a7c6-d69e-4700-9d85-ae7d513edf25",
-    "slug": "/es/local-llms/local-rag-2026",
+    "slug": "/es/local-llms/local-rag",
     "date": "2026-12-13T11:40:59.056Z",
     "fields": [
       {
@@ -86387,7 +86387,7 @@
   },
   {
     "id": "3a9c65cb-5f0e-426d-9488-ac961bed3b24",
-    "slug": "/de/local-llms/local-rag-2026",
+    "slug": "/de/local-llms/local-rag",
     "date": "2026-12-13T11:40:59.183Z",
     "fields": [
       {
@@ -86414,7 +86414,7 @@
   },
   {
     "id": "7caec0d2-40e3-491b-ba47-d5e8f1831ab7",
-    "slug": "/ko/local-llms/local-rag-2026",
+    "slug": "/ko/local-llms/local-rag",
     "date": "2026-12-13T11:40:59.307Z",
     "fields": [
       {
@@ -86442,7 +86442,7 @@
   },
   {
     "id": "64c0620d-4880-4323-8a4d-5acf2bebb7e3",
-    "slug": "/pt/local-llms/local-rag-2026",
+    "slug": "/pt/local-llms/local-rag",
     "date": "2026-12-13T11:40:59.427Z",
     "fields": [
       {
@@ -86469,7 +86469,7 @@
   },
   {
     "id": "d84b798d-3a79-4046-b071-a06170f38d10",
-    "slug": "/local-llms/qwen-gdpr-privacy-manifesto-2026",
+    "slug": "/local-llms/qwen-gdpr-privacy-manifesto",
     "date": "2026-12-13T11:40:59.555Z",
     "fields": [
       {
@@ -86500,7 +86500,7 @@
   },
   {
     "id": "27474cec-e397-4b5e-a5af-6e0ab8bad0d9",
-    "slug": "/de/local-llms/qwen-gdpr-privacy-manifesto-2026",
+    "slug": "/de/local-llms/qwen-gdpr-privacy-manifesto",
     "date": "2026-12-13T11:40:59.676Z",
     "fields": [
       {
@@ -95548,7 +95548,7 @@
   },
   {
     "id": "4ddd8aff-ba80-4bec-ad84-2424cc614338",
-    "slug": "/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "slug": "/local-llms/uae-pdpl-data-sovereignty-local-ai",
     "date": "2026-12-13T13:04:39.548Z",
     "fields": [
       {
@@ -95588,7 +95588,7 @@
   },
   {
     "id": "38fa3adb-a979-4cfd-941f-db1659f70232",
-    "slug": "/ar/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "slug": "/ar/local-llms/uae-pdpl-data-sovereignty-local-ai",
     "date": "2026-12-13T13:04:39.676Z",
     "fields": [
       {
@@ -95626,7 +95626,7 @@
   },
   {
     "id": "32560447-d081-46c8-88e5-734e1ba49289",
-    "slug": "/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "slug": "/ko/local-llms/uae-pdpl-data-sovereignty-local-ai",
     "date": "2026-12-13T13:04:39.799Z",
     "fields": [
       {
@@ -95661,7 +95661,7 @@
   },
   {
     "id": "93c25fcf-1a69-4cf0-bea9-9a4e7adabf96",
-    "slug": "/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "slug": "/zh/local-llms/uae-pdpl-data-sovereignty-local-ai",
     "date": "2026-12-13T13:04:39.923Z",
     "fields": [
       {
@@ -95696,7 +95696,7 @@
   },
   {
     "id": "298b8c00-2eec-4b2b-9bd0-09711471b336",
-    "slug": "/de/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "slug": "/de/local-llms/uae-pdpl-data-sovereignty-local-ai",
     "date": "2026-12-13T13:04:40.046Z",
     "fields": [
       {
@@ -95731,7 +95731,7 @@
   },
   {
     "id": "f462afed-1c02-4d96-b038-5f6985d445e3",
-    "slug": "/es/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "slug": "/es/local-llms/uae-pdpl-data-sovereignty-local-ai",
     "date": "2026-12-13T13:04:40.175Z",
     "fields": [
       {
@@ -95766,7 +95766,7 @@
   },
   {
     "id": "e797776b-b438-4cbf-8885-aa354e2f46d1",
-    "slug": "/fr/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "slug": "/fr/local-llms/uae-pdpl-data-sovereignty-local-ai",
     "date": "2026-12-13T13:04:40.299Z",
     "fields": [
       {
@@ -95801,7 +95801,7 @@
   },
   {
     "id": "6b458592-573e-4fba-b423-0eee30df4980",
-    "slug": "/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "slug": "/ja/local-llms/uae-pdpl-data-sovereignty-local-ai",
     "date": "2026-12-13T13:04:40.424Z",
     "fields": [
       {
@@ -95839,7 +95839,7 @@
   },
   {
     "id": "6eaf7cb6-75ce-489c-bcea-8abed08b7a50",
-    "slug": "/pt/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
+    "slug": "/pt/local-llms/uae-pdpl-data-sovereignty-local-ai",
     "date": "2026-12-13T13:04:40.549Z",
     "fields": [
       {
@@ -98270,7 +98270,7 @@
   },
   {
     "id": "72f84a91-f177-4630-99de-1beb6e83e3c5",
-    "slug": "/local-llms/local-llm-lgpd-compliance-brazil-2026",
+    "slug": "/local-llms/local-llm-lgpd-compliance-brazil",
     "date": "2026-12-13T13:04:51.374Z",
     "fields": [
       {
@@ -105392,7 +105392,7 @@
   },
   {
     "id": "6605e8c9-ed4a-4493-bf97-88ef4c9b870f",
-    "slug": "/power-local-llm/wechat-local-llm-integration-2026",
+    "slug": "/power-local-llm/wechat-local-llm-integration",
     "date": "2026-12-14T16:19:46.730Z",
     "fields": [
       {
@@ -105426,7 +105426,7 @@
   },
   {
     "id": "9add445b-7502-4707-8434-5c108cebaca9",
-    "slug": "/de/power-local-llm/wechat-local-llm-integration-2026",
+    "slug": "/de/power-local-llm/wechat-local-llm-integration",
     "date": "2026-12-14T16:19:46.730Z",
     "fields": [
       {
@@ -105460,7 +105460,7 @@
   },
   {
     "id": "26b4994b-d2a2-413e-9951-9b8bf07d487c",
-    "slug": "/fr/power-local-llm/wechat-local-llm-integration-2026",
+    "slug": "/fr/power-local-llm/wechat-local-llm-integration",
     "date": "2026-12-14T16:19:46.730Z",
     "fields": [
       {
@@ -105494,7 +105494,7 @@
   },
   {
     "id": "1ef5df35-ded0-41a3-ad20-459cf73c942b",
-    "slug": "/ja/power-local-llm/wechat-local-llm-integration-2026",
+    "slug": "/ja/power-local-llm/wechat-local-llm-integration",
     "date": "2026-12-14T16:19:46.730Z",
     "fields": [
       {
@@ -105528,7 +105528,7 @@
   },
   {
     "id": "b7c7be09-5396-4550-8ea3-b9ced23c0c8f",
-    "slug": "/zh/power-local-llm/wechat-local-llm-integration-2026",
+    "slug": "/zh/power-local-llm/wechat-local-llm-integration",
     "date": "2026-12-14T16:19:46.730Z",
     "fields": [
       {
@@ -105562,7 +105562,7 @@
   },
   {
     "id": "3814e674-bbac-4768-b046-c3625cc4010b",
-    "slug": "/es/power-local-llm/wechat-local-llm-integration-2026",
+    "slug": "/es/power-local-llm/wechat-local-llm-integration",
     "date": "2026-12-14T16:19:46.730Z",
     "fields": [
       {
@@ -105596,7 +105596,7 @@
   },
   {
     "id": "27a9fd84-cf03-4cf0-a74a-5f79100a3085",
-    "slug": "/pt/power-local-llm/wechat-local-llm-integration-2026",
+    "slug": "/pt/power-local-llm/wechat-local-llm-integration",
     "date": "2026-12-14T16:19:46.730Z",
     "fields": [
       {
@@ -105630,7 +105630,7 @@
   },
   {
     "id": "02eb5148-d136-45d5-8b41-00c981d40f7a",
-    "slug": "/ar/power-local-llm/wechat-local-llm-integration-2026",
+    "slug": "/ar/power-local-llm/wechat-local-llm-integration",
     "date": "2026-12-14T16:19:46.730Z",
     "fields": [
       {
@@ -105664,7 +105664,7 @@
   },
   {
     "id": "82054af5-b8e8-4f66-a57c-b6c4bb0412db",
-    "slug": "/ko/power-local-llm/wechat-local-llm-integration-2026",
+    "slug": "/ko/power-local-llm/wechat-local-llm-integration",
     "date": "2026-12-14T16:19:46.730Z",
     "fields": [
       {
@@ -107107,7 +107107,7 @@
   },
   {
     "id": "458a96ff-6076-43a4-a89d-97e10d88241b",
-    "slug": "/power-local-llm/best-ai-coding-tools-comparison-2026",
+    "slug": "/power-local-llm/best-ai-coding-tools-comparison",
     "date": "2026-12-15T18:47:46.341Z",
     "fields": [
       {
@@ -108298,7 +108298,7 @@
   },
   {
     "id": "86c7ad43-cecc-4e3f-9075-92ba63302f2c",
-    "slug": "/balcony-solar/balcony-solar-greece-status-2027",
+    "slug": "/balcony-solar/balcony-solar-greece-status",
     "date": "2026-12-18T10:18:58.416Z",
     "fields": [
       {
@@ -108909,7 +108909,7 @@
   },
   {
     "id": "d8911413-85c3-45b2-ba37-46de98a1561b",
-    "slug": "/balcony-solar/net-metering-rollback-balcony-solar-2027",
+    "slug": "/balcony-solar/net-metering-rollback-balcony-solar",
     "date": "2026-12-18T11:44:34.855Z",
     "fields": [
       {
@@ -109249,7 +109249,7 @@
   },
   {
     "id": "6c39979f-cc32-4707-8884-770903682ec7",
-    "slug": "/power-local-llm/deepseek-r1-vs-distills-explained-2026",
+    "slug": "/power-local-llm/deepseek-r1-vs-distills-explained",
     "date": "2026-12-18T12:43:53.909Z",
     "fields": [
       {
@@ -110697,7 +110697,7 @@
   },
   {
     "id": "4e633dab-07d8-4d5b-a8cf-423ec6c9035c",
-    "slug": "/balcony-solar/balcony-solar-battery-storage-standard-2027",
+    "slug": "/balcony-solar/balcony-solar-battery-storage-standard",
     "date": "2026-12-18T15:07:49.765Z",
     "fields": [
       {
@@ -111302,7 +111302,7 @@
   },
   {
     "id": "1161136b-d3e2-4342-a137-813c5f398616",
-    "slug": "/balcony-solar/eu-800w-balcony-solar-standard-2027",
+    "slug": "/balcony-solar/eu-800w-balcony-solar-standard",
     "date": "2026-12-18T18:20:05.855Z",
     "fields": [
       {
@@ -111331,7 +111331,7 @@
   },
   {
     "id": "4f441b4e-cb3a-40c3-a648-c4747a17b264",
-    "slug": "/balcony-solar/eu-800w-balcony-solar-standard-2027",
+    "slug": "/balcony-solar/eu-800w-balcony-solar-standard",
     "date": "2026-12-18T18:20:05.985Z",
     "fields": [
       {
@@ -114034,7 +114034,7 @@
   },
   {
     "id": "bde29067-334d-4c71-a45d-062dab829838",
-    "slug": "/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/balcony-solar/balcony-solar-japan-status",
     "date": "2026-12-20T12:25:25.383Z",
     "fields": [
       {
@@ -114068,7 +114068,7 @@
   },
   {
     "id": "4d8024a4-697d-4479-8783-a2df07e7c1c8",
-    "slug": "/de/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/de/balcony-solar/balcony-solar-japan-status",
     "date": "2026-12-20T12:25:25.383Z",
     "fields": [
       {
@@ -114092,7 +114092,7 @@
   },
   {
     "id": "efbb7710-8e81-4eae-8aad-02837173ba2b",
-    "slug": "/es/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/es/balcony-solar/balcony-solar-japan-status",
     "date": "2026-12-20T12:25:25.383Z",
     "fields": [
       {
@@ -114116,7 +114116,7 @@
   },
   {
     "id": "cdd172e7-f7df-4bff-ab9b-75207643d9fa",
-    "slug": "/fr/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/fr/balcony-solar/balcony-solar-japan-status",
     "date": "2026-12-20T12:25:25.383Z",
     "fields": [
       {
@@ -114140,7 +114140,7 @@
   },
   {
     "id": "e690abde-d45e-4696-86bf-546086806916",
-    "slug": "/ar/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/ar/balcony-solar/balcony-solar-japan-status",
     "date": "2026-12-20T12:25:25.383Z",
     "fields": [
       {
@@ -114164,7 +114164,7 @@
   },
   {
     "id": "8acdd7d3-0a9e-4253-8225-49115cf293ad",
-    "slug": "/ja/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/ja/balcony-solar/balcony-solar-japan-status",
     "date": "2026-12-20T12:25:25.383Z",
     "fields": [
       {
@@ -114188,7 +114188,7 @@
   },
   {
     "id": "840d10a8-11ca-484e-9d5e-b96fbb9a5e22",
-    "slug": "/ko/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/ko/balcony-solar/balcony-solar-japan-status",
     "date": "2026-12-20T12:25:25.383Z",
     "fields": [
       {
@@ -114212,7 +114212,7 @@
   },
   {
     "id": "fb5a125d-b2fc-4e9f-8649-83b9f6b7a7b1",
-    "slug": "/pt/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/pt/balcony-solar/balcony-solar-japan-status",
     "date": "2026-12-20T12:25:25.383Z",
     "fields": [
       {
@@ -114236,7 +114236,7 @@
   },
   {
     "id": "a42ff67c-735c-4616-b329-15832febf64d",
-    "slug": "/zh/balcony-solar/balcony-solar-japan-status-2027",
+    "slug": "/zh/balcony-solar/balcony-solar-japan-status",
     "date": "2026-12-20T12:25:25.383Z",
     "fields": [
       {
@@ -114496,7 +114496,7 @@
   },
   {
     "id": "635d42aa-f6a9-42b1-b16b-537280ae8da3",
-    "slug": "/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027",
+    "slug": "/balcony-solar/where-balcony-solar-doesnt-exist-yet",
     "date": "2026-12-20T12:25:25.460Z",
     "fields": [
       {
@@ -114515,7 +114515,7 @@
   },
   {
     "id": "9d7c0cbf-7edc-4fb1-bf6b-41aa3549c260",
-    "slug": "/de/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027",
+    "slug": "/de/balcony-solar/where-balcony-solar-doesnt-exist-yet",
     "date": "2026-12-20T12:25:25.460Z",
     "fields": [
       {
@@ -114534,7 +114534,7 @@
   },
   {
     "id": "936f4b2b-e10c-49d7-960d-d102ec87563b",
-    "slug": "/es/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027",
+    "slug": "/es/balcony-solar/where-balcony-solar-doesnt-exist-yet",
     "date": "2026-12-20T12:25:25.460Z",
     "fields": [
       {
@@ -114553,7 +114553,7 @@
   },
   {
     "id": "0688d2b2-61df-44cc-afe1-207a2e216e2b",
-    "slug": "/fr/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027",
+    "slug": "/fr/balcony-solar/where-balcony-solar-doesnt-exist-yet",
     "date": "2026-12-20T12:25:25.460Z",
     "fields": [
       {
@@ -114572,7 +114572,7 @@
   },
   {
     "id": "32cc7b86-4002-47c7-95d9-9d47826575cb",
-    "slug": "/ar/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027",
+    "slug": "/ar/balcony-solar/where-balcony-solar-doesnt-exist-yet",
     "date": "2026-12-20T12:25:25.460Z",
     "fields": [
       {
@@ -114591,7 +114591,7 @@
   },
   {
     "id": "2966c2bd-79bd-471b-93cc-cc98a0de3f85",
-    "slug": "/ja/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027",
+    "slug": "/ja/balcony-solar/where-balcony-solar-doesnt-exist-yet",
     "date": "2026-12-20T12:25:25.460Z",
     "fields": [
       {
@@ -114610,7 +114610,7 @@
   },
   {
     "id": "1344a6c6-3e9d-4625-aa92-a2226a782eda",
-    "slug": "/ko/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027",
+    "slug": "/ko/balcony-solar/where-balcony-solar-doesnt-exist-yet",
     "date": "2026-12-20T12:25:25.460Z",
     "fields": [
       {
@@ -114629,7 +114629,7 @@
   },
   {
     "id": "874546cf-6b46-4b1d-b649-fd4319f230bf",
-    "slug": "/pt/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027",
+    "slug": "/pt/balcony-solar/where-balcony-solar-doesnt-exist-yet",
     "date": "2026-12-20T12:25:25.460Z",
     "fields": [
       {
@@ -114648,7 +114648,7 @@
   },
   {
     "id": "a1ccb3a8-6a40-4b79-a258-4e6683312797",
-    "slug": "/zh/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027",
+    "slug": "/zh/balcony-solar/where-balcony-solar-doesnt-exist-yet",
     "date": "2026-12-20T12:25:25.460Z",
     "fields": [
       {
@@ -115566,7 +115566,7 @@
   },
   {
     "id": "c9b39c45-1798-494f-a07d-39691bfea4fa",
-    "slug": "/power-local-llm/best-ai-courses-certifications-2026",
+    "slug": "/power-local-llm/best-ai-courses-certifications",
     "date": "2026-12-20T12:25:25.745Z",
     "fields": [
       {
@@ -115585,7 +115585,7 @@
   },
   {
     "id": "ce3e1fc0-3f17-4432-99a6-53cda7255967",
-    "slug": "/de/power-local-llm/best-ai-courses-certifications-2026",
+    "slug": "/de/power-local-llm/best-ai-courses-certifications",
     "date": "2026-12-20T12:25:25.745Z",
     "fields": [
       {
@@ -115609,7 +115609,7 @@
   },
   {
     "id": "2e4f45dd-5c4c-43dd-ae72-a11ab9f9b577",
-    "slug": "/fr/power-local-llm/best-ai-courses-certifications-2026",
+    "slug": "/fr/power-local-llm/best-ai-courses-certifications",
     "date": "2026-12-20T12:25:25.745Z",
     "fields": [
       {
@@ -115628,7 +115628,7 @@
   },
   {
     "id": "d4dc7018-a932-434c-9da2-af65aaa51fb8",
-    "slug": "/ja/power-local-llm/best-ai-courses-certifications-2026",
+    "slug": "/ja/power-local-llm/best-ai-courses-certifications",
     "date": "2026-12-20T12:25:25.745Z",
     "fields": [
       {
@@ -115647,7 +115647,7 @@
   },
   {
     "id": "0785bb3d-deeb-49a6-80bc-de59d25c5886",
-    "slug": "/ko/power-local-llm/best-ai-courses-certifications-2026",
+    "slug": "/ko/power-local-llm/best-ai-courses-certifications",
     "date": "2026-12-20T12:25:25.745Z",
     "fields": [
       {
@@ -118044,7 +118044,7 @@
   },
   {
     "id": "8d70a220-72c1-4f19-9366-3fa49fcbd93d",
-    "slug": "/power-local-llm/local-ai-behind-firewall-offline-2026",
+    "slug": "/power-local-llm/local-ai-behind-firewall-offline",
     "date": "2026-12-20T12:25:26.302Z",
     "fields": [
       {
@@ -118078,7 +118078,7 @@
   },
   {
     "id": "2134b14e-b844-475b-9fc0-3ce912b0e9de",
-    "slug": "/de/power-local-llm/local-ai-behind-firewall-offline-2026",
+    "slug": "/de/power-local-llm/local-ai-behind-firewall-offline",
     "date": "2026-12-20T12:25:26.302Z",
     "fields": [
       {
@@ -118112,7 +118112,7 @@
   },
   {
     "id": "80ea1b1d-6b1a-42d6-980c-a49aa40acff9",
-    "slug": "/fr/power-local-llm/local-ai-behind-firewall-offline-2026",
+    "slug": "/fr/power-local-llm/local-ai-behind-firewall-offline",
     "date": "2026-12-20T12:25:26.302Z",
     "fields": [
       {
@@ -118146,7 +118146,7 @@
   },
   {
     "id": "5facb534-342f-452d-9dbc-da4bc7117dac",
-    "slug": "/ja/power-local-llm/local-ai-behind-firewall-offline-2026",
+    "slug": "/ja/power-local-llm/local-ai-behind-firewall-offline",
     "date": "2026-12-20T12:25:26.302Z",
     "fields": [
       {
@@ -118180,7 +118180,7 @@
   },
   {
     "id": "65f2fefd-9788-4ff9-9c04-807f32641303",
-    "slug": "/zh/power-local-llm/local-ai-behind-firewall-offline-2026",
+    "slug": "/zh/power-local-llm/local-ai-behind-firewall-offline",
     "date": "2026-12-20T12:25:26.302Z",
     "fields": [
       {
@@ -118214,7 +118214,7 @@
   },
   {
     "id": "702c3fd8-12ee-426d-9b7f-834b01d03fe8",
-    "slug": "/es/power-local-llm/local-ai-behind-firewall-offline-2026",
+    "slug": "/es/power-local-llm/local-ai-behind-firewall-offline",
     "date": "2026-12-20T12:25:26.302Z",
     "fields": [
       {
@@ -118248,7 +118248,7 @@
   },
   {
     "id": "8508452e-7723-48cf-8c23-780ad88ee38e",
-    "slug": "/ko/power-local-llm/local-ai-behind-firewall-offline-2026",
+    "slug": "/ko/power-local-llm/local-ai-behind-firewall-offline",
     "date": "2026-12-20T12:25:26.302Z",
     "fields": [
       {
@@ -118277,7 +118277,7 @@
   },
   {
     "id": "03358a72-8351-4ad7-af11-1f4e1899f2a4",
-    "slug": "/pt/power-local-llm/local-ai-behind-firewall-offline-2026",
+    "slug": "/pt/power-local-llm/local-ai-behind-firewall-offline",
     "date": "2026-12-20T12:25:26.302Z",
     "fields": [
       {
@@ -118311,7 +118311,7 @@
   },
   {
     "id": "7a629213-6ec1-4525-a82d-792f6dce2fe6",
-    "slug": "/ar/power-local-llm/local-ai-behind-firewall-offline-2026",
+    "slug": "/ar/power-local-llm/local-ai-behind-firewall-offline",
     "date": "2026-12-20T12:25:26.302Z",
     "fields": [
       {
@@ -120632,7 +120632,7 @@
   },
   {
     "id": "0692b401-b6e1-4f79-94d6-057df312efeb",
-    "slug": "/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
+    "slug": "/power-local-llm/wechat-bot-local-llm-personal-assistant",
     "date": "2026-12-20T12:25:26.809Z",
     "fields": [
       {
@@ -120656,7 +120656,7 @@
   },
   {
     "id": "3825c79f-4bb3-4209-8a38-99a066f475b3",
-    "slug": "/de/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
+    "slug": "/de/power-local-llm/wechat-bot-local-llm-personal-assistant",
     "date": "2026-12-20T12:25:26.809Z",
     "fields": [
       {
@@ -120680,7 +120680,7 @@
   },
   {
     "id": "7d02ad46-31cf-4dd7-85d8-92e20c679998",
-    "slug": "/fr/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
+    "slug": "/fr/power-local-llm/wechat-bot-local-llm-personal-assistant",
     "date": "2026-12-20T12:25:26.810Z",
     "fields": [
       {
@@ -120704,7 +120704,7 @@
   },
   {
     "id": "e1d193b2-7e4b-4ce4-96e6-bd97be6b631c",
-    "slug": "/ja/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
+    "slug": "/ja/power-local-llm/wechat-bot-local-llm-personal-assistant",
     "date": "2026-12-20T12:25:26.810Z",
     "fields": [
       {
@@ -120728,7 +120728,7 @@
   },
   {
     "id": "46cc3e57-16fa-4ddf-9fd2-7019f7bab635",
-    "slug": "/zh/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
+    "slug": "/zh/power-local-llm/wechat-bot-local-llm-personal-assistant",
     "date": "2026-12-20T12:25:26.810Z",
     "fields": [
       {
@@ -120752,7 +120752,7 @@
   },
   {
     "id": "16f43fd9-cf1b-46d4-a67b-55d5d2389aca",
-    "slug": "/es/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
+    "slug": "/es/power-local-llm/wechat-bot-local-llm-personal-assistant",
     "date": "2026-12-20T12:25:26.810Z",
     "fields": [
       {
@@ -120776,7 +120776,7 @@
   },
   {
     "id": "c23a85db-b95e-43c3-a071-f2e3058233e2",
-    "slug": "/ko/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
+    "slug": "/ko/power-local-llm/wechat-bot-local-llm-personal-assistant",
     "date": "2026-12-20T12:25:26.810Z",
     "fields": [
       {
@@ -120800,7 +120800,7 @@
   },
   {
     "id": "dd06f7f2-f351-4c78-946b-d25e7ed34caf",
-    "slug": "/pt/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
+    "slug": "/pt/power-local-llm/wechat-bot-local-llm-personal-assistant",
     "date": "2026-12-20T12:25:26.810Z",
     "fields": [
       {
@@ -120824,7 +120824,7 @@
   },
   {
     "id": "e9267a62-3458-4408-b5fa-eb9e4218e93f",
-    "slug": "/ar/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
+    "slug": "/ar/power-local-llm/wechat-bot-local-llm-personal-assistant",
     "date": "2026-12-20T12:25:26.810Z",
     "fields": [
       {
@@ -124228,7 +124228,7 @@
   },
   {
     "id": "8f4ec6ce-5f4f-4b7e-8afd-d1ca2eeff69e",
-    "slug": "/smart-home/eu-data-act-smart-home-2027",
+    "slug": "/smart-home/eu-data-act-smart-home",
     "date": "2026-12-20T12:25:27.174Z",
     "fields": [
       {
@@ -124257,7 +124257,7 @@
   },
   {
     "id": "a832c716-ec9a-4240-9afb-63bb58c7db08",
-    "slug": "/de/smart-home/eu-data-act-smart-home-2027",
+    "slug": "/de/smart-home/eu-data-act-smart-home",
     "date": "2026-12-20T12:25:27.174Z",
     "fields": [
       {
@@ -124286,7 +124286,7 @@
   },
   {
     "id": "03608814-a5a0-4dcc-88b7-a745749e4fc0",
-    "slug": "/fr/smart-home/eu-data-act-smart-home-2027",
+    "slug": "/fr/smart-home/eu-data-act-smart-home",
     "date": "2026-12-20T12:25:27.174Z",
     "fields": [
       {
@@ -124315,7 +124315,7 @@
   },
   {
     "id": "363696d5-4763-42a5-93d2-ffd7887463de",
-    "slug": "/ja/smart-home/eu-data-act-smart-home-2027",
+    "slug": "/ja/smart-home/eu-data-act-smart-home",
     "date": "2026-12-20T12:25:27.174Z",
     "fields": [
       {
@@ -124344,7 +124344,7 @@
   },
   {
     "id": "b56e0a3e-bfe3-4aa7-b86f-a443fc99e9ef",
-    "slug": "/zh/smart-home/eu-data-act-smart-home-2027",
+    "slug": "/zh/smart-home/eu-data-act-smart-home",
     "date": "2026-12-20T12:25:27.174Z",
     "fields": [
       {
@@ -124373,7 +124373,7 @@
   },
   {
     "id": "e15473ed-5d88-477f-866c-c19ddc2d2b36",
-    "slug": "/es/smart-home/eu-data-act-smart-home-2027",
+    "slug": "/es/smart-home/eu-data-act-smart-home",
     "date": "2026-12-20T12:25:27.174Z",
     "fields": [
       {
@@ -124402,7 +124402,7 @@
   },
   {
     "id": "f995d1ba-de9d-4335-9fb7-34129b70fdc1",
-    "slug": "/pt/smart-home/eu-data-act-smart-home-2027",
+    "slug": "/pt/smart-home/eu-data-act-smart-home",
     "date": "2026-12-20T12:25:27.174Z",
     "fields": [
       {
@@ -124431,7 +124431,7 @@
   },
   {
     "id": "47ed0ed5-26e9-44f6-a9c5-568fbdea12f4",
-    "slug": "/ar/smart-home/eu-data-act-smart-home-2027",
+    "slug": "/ar/smart-home/eu-data-act-smart-home",
     "date": "2026-12-20T12:25:27.174Z",
     "fields": [
       {
@@ -124460,7 +124460,7 @@
   },
   {
     "id": "c52967c6-6fe1-4798-adf7-18391de5b662",
-    "slug": "/ko/smart-home/eu-data-act-smart-home-2027",
+    "slug": "/ko/smart-home/eu-data-act-smart-home",
     "date": "2026-12-20T12:25:27.174Z",
     "fields": [
       {
@@ -141701,7 +141701,7 @@
   },
   {
     "id": "450a19f7-1f8e-4cfe-bf97-203dd52f6dad",
-    "slug": "/local-llms/local-llm-model-updates-2026",
+    "slug": "/local-llms/local-llm-model-updates",
     "date": "2026-12-25T06:48:10.630Z",
     "fields": [
       {

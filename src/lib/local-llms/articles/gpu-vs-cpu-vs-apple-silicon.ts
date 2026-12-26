@@ -349,14 +349,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Related Reading',
           items: [
-            '[AMD Ryzen AI Max+ Mini PCs (2026)](/local-llms/best-amd-mini-pc-local-llm-2026) — Fourth hardware category: iGPU + NPU in compact form factor.',
+            '[AMD Ryzen AI Max+ Mini PCs (2026)](/local-llms/best-amd-mini-pc-local-llm) — Fourth hardware category: iGPU + NPU in compact form factor.',
             '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — Full hardware recommendations for every budget tier.',
             '[Best GPUs For Local LLMs](/local-llms/best-gpus-for-local-llms) — GPU selection guide with VRAM benchmarks.',
             '[Local LLM Power Consumption](/local-llms/local-llm-power-consumption) — Power draw and cooling requirements by hardware.',
             '[How Much VRAM Do You Need for Local LLMs?](/local-llms/how-much-vram-local-llm) — VRAM requirements by model size and quantization level.',
             '[LLM Quantization Explained](/local-llms/llm-quantization-explained) — How Q4, Q5, Q8 quantization affects speed and quality.',
             '[Fastest Local LLMs for Low-End PCs](/local-llms/fastest-local-llms-low-end-pcs) — Speed-optimized model selection for budget hardware.',
-            '[Apple Silicon vs NVIDIA GPU for Local LLMs 2026](/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026) — Deep-dive Mac vs NVIDIA binary comparison: TCO, power costs, and per-persona decision matrix. Does not cover CPU inference.',
+            '[Apple Silicon vs NVIDIA GPU for Local LLMs 2026](/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Deep-dive Mac vs NVIDIA binary comparison: TCO, power costs, and per-persona decision matrix. Does not cover CPU inference.',
           ],
         },
         sources: {
@@ -652,14 +652,14 @@ schema: {
           id: 'related-reading',
           title: 'Lecturas relacionadas',
           items: [
-            '[Mini PCs AMD Ryzen AI Max+ (2026)](/es/local-llms/best-amd-mini-pc-local-llm-2026) — Cuarta categoría de hardware: iGPU + NPU en factor de forma compacto.',
+            '[Mini PCs AMD Ryzen AI Max+ (2026)](/es/local-llms/best-amd-mini-pc-local-llm) — Cuarta categoría de hardware: iGPU + NPU en factor de forma compacto.',
             '[Guía de hardware para LLMs locales](/es/local-llms/local-llm-hardware-guide) — Recomendaciones completas de hardware para todos los niveles de presupuesto.',
             '[Las mejores GPU para LLMs locales](/es/local-llms/best-gpus-for-local-llms) — Guía de selección de GPU con benchmarks de VRAM.',
             '[Consumo energético de LLMs locales](/es/local-llms/local-llm-power-consumption) — Consumo y requisitos de refrigeración por hardware.',
             '[¿Cuánta VRAM necesitas para LLMs locales?](/es/local-llms/how-much-vram-local-llm) — Requisitos de VRAM por tamaño de modelo y nivel de cuantización.',
             '[Cuantización de LLMs explicada](/es/local-llms/llm-quantization-explained) — Cómo la cuantización Q4, Q5, Q8 afecta la velocidad y la calidad.',
             '[LLMs locales más rápidos para PCs de gama baja](/es/local-llms/fastest-local-llms-low-end-pcs) — Selección de modelos optimizada para velocidad en hardware de bajo presupuesto.',
-            '[Apple Silicon vs GPU NVIDIA para LLMs locales 2026](/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026) — Comparativa profunda Mac vs NVIDIA: TCO, costes energéticos y matriz de decisión por perfil de usuario. No cubre inferencia solo por CPU.',
+            '[Apple Silicon vs GPU NVIDIA para LLMs locales 2026](/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Comparativa profunda Mac vs NVIDIA: TCO, costes energéticos y matriz de decisión por perfil de usuario. No cubre inferencia solo por CPU.',
           ],
         },
         sources: {
@@ -960,14 +960,14 @@ schema: {
           id: 'related-reading',
           title: 'قراءات ذات صلة',
           items: [
-            '[أجهزة Mini PC من AMD Ryzen AI Max+ (2026)](/ar/local-llms/best-amd-mini-pc-local-llm-2026) — فئة أجهزة رابعة: iGPU + NPU بحجم مدمج.',
+            '[أجهزة Mini PC من AMD Ryzen AI Max+ (2026)](/ar/local-llms/best-amd-mini-pc-local-llm) — فئة أجهزة رابعة: iGPU + NPU بحجم مدمج.',
             '[دليل الأجهزة لنماذج LLM المحلية](/ar/local-llms/local-llm-hardware-guide) — توصيات أجهزة كاملة لجميع مستويات الميزانية.',
             '[أفضل GPU لنماذج LLM المحلية](/ar/local-llms/best-gpus-for-local-llms) — دليل اختيار GPU مع معايير VRAM.',
             '[استهلاك الطاقة لنماذج LLM المحلية](/ar/local-llms/local-llm-power-consumption) — الاستهلاك ومتطلبات التبريد حسب الجهاز.',
             '[كم تحتاج لنماذج LLM المحلية من VRAM؟](/ar/local-llms/how-much-vram-local-llm) — متطلبات VRAM حسب حجم النموذج ومستوى التكميم.',
             '[شرح تكميم نماذج LLM](/ar/local-llms/llm-quantization-explained) — كيف يؤثر تكميم Q4 و Q5 و Q8 على السرعة والجودة.',
             '[أسرع نماذج LLM محلية لأجهزة الكمبيوتر منخفضة المواصفات](/ar/local-llms/fastest-local-llms-low-end-pcs) — اختيار نماذج محسّن للسرعة على أجهزة اقتصادية.',
-            '[Apple Silicon مقابل GPU من NVIDIA لنماذج LLM المحلية 2026](/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026) — مقارنة معمّقة بين Mac و NVIDIA: TCO وتكاليف الطاقة ومصفوفة القرار حسب ملف المستخدم. لا تغطي الاستدلال عبر CPU فقط.',
+            '[Apple Silicon مقابل GPU من NVIDIA لنماذج LLM المحلية 2026](/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — مقارنة معمّقة بين Mac و NVIDIA: TCO وتكاليف الطاقة ومصفوفة القرار حسب ملف المستخدم. لا تغطي الاستدلال عبر CPU فقط.',
           ],
         },
         sources: {
@@ -1545,7 +1545,7 @@ schema: {
             '[Wie viel VRAM benötigen Sie für lokale LLMs?](/de/local-llms/how-much-vram-local-llm) — VRAM-Anforderungen nach Modellgröße und Quantisierungslevel.',
             '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) — Wie Q4, Q5, Q8 Quantisierung Geschwindigkeit und Qualität beeinflussen.',
             '[Schnellste lokale LLMs für PCs mit niedriger Leistung](/de/local-llms/fastest-local-llms-low-end-pcs) — Geschwindigkeitsoptimierte Modellauswahl für Budget-Hardware.',
-            '[Apple Silicon vs NVIDIA GPU für lokale LLMs 2026](/de/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026) — Mac vs NVIDIA im Direktvergleich: TCO, Stromkosten und nutzertyp-basierte Entscheidungsmatrix. Ohne CPU-only-Inferenz.',
+            '[Apple Silicon vs NVIDIA GPU für lokale LLMs 2026](/de/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Mac vs NVIDIA im Direktvergleich: TCO, Stromkosten und nutzertyp-basierte Entscheidungsmatrix. Ohne CPU-only-Inferenz.',
           ],
         },
         sources: {
@@ -1849,7 +1849,7 @@ schema: {
             '[Combien de VRAM Avez-vous Besoin pour les LLM Locaux ?](/fr/local-llms/how-much-vram-local-llm) — Exigences VRAM par taille de modèle et niveau de quantification.',
             '[Quantification LLM Expliquée](/fr/local-llms/llm-quantization-explained) — Comment la quantification Q4, Q5, Q8 affecte la vitesse et la qualité.',
             '[LLM Locaux les Plus Rapides pour les PC Bas de Gamme](/fr/local-llms/fastest-local-llms-low-end-pcs) — Sélection de modèles optimisée en vitesse pour le matériel budget.',
-            '[Apple Silicon vs NVIDIA GPU pour les LLM Locaux 2026](/fr/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026) — Comparaison Mac vs NVIDIA en profondeur : TCO, coûts énergétiques et matrice de décision par profil. Sans inférence CPU.',
+            '[Apple Silicon vs NVIDIA GPU pour les LLM Locaux 2026](/fr/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Comparaison Mac vs NVIDIA en profondeur : TCO, coûts énergétiques et matrice de décision par profil. Sans inférence CPU.',
           ],
         },
         sources: {
@@ -2110,7 +2110,7 @@ schema: {
             'LM Studio ダウンロード・セットアップ — GUI ベース LLM 実行',
             '[ローカル LLM に必要な VRAM は](/ja/local-llms/how-much-vram-local-llm) — モデルサイズ別 VRAM 計算',
             '[ベストバリュー GPU ローカル LLM 向け](/ja/local-llms/best-budget-gpus-local-llm) — 2026 GPU 比較',
-            '[ローカルLLM向けApple Silicon対NVIDIA GPU 2026](/ja/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026) — TCO、電力コスト、ユーザータイプ別決定マトリクスによるMac対NVIDIAの詳細比較。CPU推論は対象外。',
+            '[ローカルLLM向けApple Silicon対NVIDIA GPU 2026](/ja/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — TCO、電力コスト、ユーザータイプ別決定マトリクスによるMac対NVIDIAの詳細比較。CPU推論は対象外。',
           ],
         },
         sources: {
@@ -2370,7 +2370,7 @@ schema: {
             'LM Studio 下载和设置 ——基于 GUI 的大模型运行',
             '[本地大模型需要多少 VRAM](/zh/local-llms/how-much-vram-local-llm) ——按模型大小的 VRAM 计算',
             '[本地大模型最佳预算 GPU](/zh/local-llms/best-budget-gpus-local-llm) ——2026 GPU 对比',
-            '[本地LLM的Apple Silicon对比NVIDIA GPU 2026](/zh/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026) ——TCO、电力成本和用户类型决策矩阵的Mac对NVIDIA深度对比。不含CPU推理。',
+            '[本地LLM的Apple Silicon对比NVIDIA GPU 2026](/zh/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) ——TCO、电力成本和用户类型决策矩阵的Mac对NVIDIA深度对比。不含CPU推理。',
           ],
         },
         sources: {
@@ -2665,14 +2665,14 @@ schema: {
           id: 'related-reading',
           title: '관련 글',
           items: [
-            '[AMD Ryzen AI Max+ 미니 PC (2026)](/ko/local-llms/best-amd-mini-pc-local-llm-2026) — 네 번째 하드웨어 카테고리: 소형 폼팩터의 iGPU + NPU.',
+            '[AMD Ryzen AI Max+ 미니 PC (2026)](/ko/local-llms/best-amd-mini-pc-local-llm) — 네 번째 하드웨어 카테고리: 소형 폼팩터의 iGPU + NPU.',
             '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — 모든 예산 등급에 대한 전체 하드웨어 권장 사항.',
             '[로컬 LLM 최고의 GPU](/ko/local-llms/best-gpus-for-local-llms) — VRAM 벤치마크가 포함된 GPU 선택 가이드.',
             '[로컬 LLM 전력 소비](/ko/local-llms/local-llm-power-consumption) — 하드웨어별 전력 소비 및 냉각 요구 사항.',
             '[로컬 LLM에 얼마나 많은 VRAM이 필요합니까?](/ko/local-llms/how-much-vram-local-llm) — 모델 크기 및 양자화 수준별 VRAM 요구 사항.',
             '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — Q4, Q5, Q8 양자화가 속도와 품질에 미치는 영향.',
             '[저사양 PC를 위한 가장 빠른 로컬 LLM](/ko/local-llms/fastest-local-llms-low-end-pcs) — 예산 하드웨어를 위한 속도 최적화 모델 선택.',
-            '[Apple Silicon vs NVIDIA GPU 로컬 LLM 2026](/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026) — Mac vs NVIDIA 심층 이진 비교: TCO, 전력 비용, 페르소나별 의사결정 매트릭스. CPU 추론은 다루지 않습니다.',
+            '[Apple Silicon vs NVIDIA GPU 로컬 LLM 2026](/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Mac vs NVIDIA 심층 이진 비교: TCO, 전력 비용, 페르소나별 의사결정 매트릭스. CPU 추론은 다루지 않습니다.',
           ],
         },
         sources: {

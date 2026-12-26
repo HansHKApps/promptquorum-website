@@ -156,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Balcony Solar in Portugal & Brazil: Legal Status Compared](/balcony-solar/balcony-solar-portugal-brazil) — the Portugal/Brazil legal-status comparison this dossier expands on",
           "[Is Balcony Solar Legal? Country-by-Country Status Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — global legal tracker",
-          "[Japan Plug-In Balcony Solar: Is It Legal? 2027 Status](/balcony-solar/balcony-solar-japan-status-2027) — a similarly shaped emerging/gap market",
+          "[Japan Plug-In Balcony Solar: Is It Legal? 2027 Status](/balcony-solar/balcony-solar-japan-status) — a similarly shaped emerging/gap market",
         ],
       },
     },
@@ -304,7 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Balkonkraftwerk in Portugal und Brasilien: Rechtslage im Vergleich](/de/balcony-solar/balcony-solar-portugal-brazil) — der Portugal/Brasilien-Rechtsvergleich, den dieses Dossier vertieft",
           "[Ist Balkonkraftwerk legal? Rechtsstatus-Leitfaden nach Ländern](/de/balcony-solar/is-balcony-solar-legal-country-guide) — globaler Rechts-Tracker",
-          "[Ist ein Balkonkraftwerk in Japan legal? Statusbericht 2027](/de/balcony-solar/balcony-solar-japan-status-2027) — ein ähnlich gelagerter aufstrebender Lückenmarkt",
+          "[Ist ein Balkonkraftwerk in Japan legal? Statusbericht 2027](/de/balcony-solar/balcony-solar-japan-status) — ein ähnlich gelagerter aufstrebender Lückenmarkt",
         ],
       },
     },
@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Energía solar de balcón en Portugal y Brasil: estatus legal comparado](/es/balcony-solar/balcony-solar-portugal-brazil) — la comparación legal Portugal/Brasil que este informe amplía",
           "[¿Es legal la energía solar de balcón? Guía de estado país por país](/es/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador legal global",
-          "[¿Es legal la energía solar de balcón en Japón? 2027](/es/balcony-solar/balcony-solar-japan-status-2027) — un mercado emergente con una brecha de forma similar",
+          "[¿Es legal la energía solar de balcón en Japón? 2027](/es/balcony-solar/balcony-solar-japan-status) — un mercado emergente con una brecha de forma similar",
         ],
       },
     },
@@ -600,7 +600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Solaire de balcon au Portugal et au Brésil : statut légal comparé](/fr/balcony-solar/balcony-solar-portugal-brazil) — la comparaison juridique Portugal/Brésil que ce dossier approfondit",
           "[L'énergie solaire de balcon est-elle légale ? Guide du statut pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — suivi juridique mondial",
-          "[Le solaire de balcon est-il légal au Japon ? Bilan 2027](/fr/balcony-solar/balcony-solar-japan-status-2027) — un marché émergent de lacune de forme similaire",
+          "[Le solaire de balcon est-il légal au Japon ? Bilan 2027](/fr/balcony-solar/balcony-solar-japan-status) — un marché émergent de lacune de forme similaire",
         ],
       },
     },
@@ -748,7 +748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[الطاقة الشمسية للشرفات في البرتغال والبرازيل: مقارنة الوضع القانوني](/ar/balcony-solar/balcony-solar-portugal-brazil) — مقارنة الوضع القانوني بين البرتغال والبرازيل التي يوسّعها هذا التقرير",
           "[هل الطاقة الشمسية للشرفة قانونية؟ دليل الوضع القانوني حسب الدولة](/ar/balcony-solar/is-balcony-solar-legal-country-guide) — متتبع الوضع القانوني العالمي",
-          "[هل الطاقة الشمسية للشرفات قانونية في اليابان؟ 2027](/ar/balcony-solar/balcony-solar-japan-status-2027) — سوق فجوة ناشئ بشكل مماثل",
+          "[هل الطاقة الشمسية للشرفات قانونية في اليابان؟ 2027](/ar/balcony-solar/balcony-solar-japan-status) — سوق فجوة ناشئ بشكل مماثل",
         ],
       },
     },
@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[ポルトガルとブラジルのバルコニーソーラー：法的状況を比較](/ja/balcony-solar/balcony-solar-portugal-brazil) — この詳細レポートが発展させているポルトガル・ブラジルの法的地位比較",
           "[バルコニーソーラーは合法か? 国別法的ステータスガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide) — グローバルな法的状況トラッカー",
-          "[日本でバルコニーソーラーは合法?2027年ステータスレポート](/ja/balcony-solar/balcony-solar-japan-status-2027) — 同様の形をした新興ギャップ市場",
+          "[日本でバルコニーソーラーは合法?2027年ステータスレポート](/ja/balcony-solar/balcony-solar-japan-status) — 同様の形をした新興ギャップ市場",
         ],
       },
     },
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[포르투갈과 브라질의 베란다 태양광: 법적 지위 비교](/ko/balcony-solar/balcony-solar-portugal-brazil) — 이 상세 보고서가 확장하는 포르투갈/브라질 법적 지위 비교",
           "[베란다 태양광 발전은 합법인가? 국가별 법적 지위 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 글로벌 법적 현황 트래커",
-          "[일본에서 발코니 태양광은 합법인가? 2027년 현황 보고서](/ko/balcony-solar/balcony-solar-japan-status-2027) — 유사한 형태의 신흥 공백 시장",
+          "[일본에서 발코니 태양광은 합법인가? 2027년 현황 보고서](/ko/balcony-solar/balcony-solar-japan-status) — 유사한 형태의 신흥 공백 시장",
         ],
       },
     },
@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Energia solar de varanda em Portugal e no Brasil: status legal comparado](/pt/balcony-solar/balcony-solar-portugal-brazil) — a comparação legal Portugal/Brasil que este dossiê aprofunda",
           "[A energia solar de varanda é legal? Guia de status por país](/pt/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador legal global",
-          "[A energia solar de varanda é legal no Japão? 2027](/pt/balcony-solar/balcony-solar-japan-status-2027) — um mercado emergente de lacuna com formato semelhante",
+          "[A energia solar de varanda é legal no Japão? 2027](/pt/balcony-solar/balcony-solar-japan-status) — um mercado emergente de lacuna com formato semelhante",
         ],
       },
     },
@@ -1340,7 +1340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[葡萄牙与巴西的阳台光伏：法律状况对比](/zh/balcony-solar/balcony-solar-portugal-brazil) — 本深度报告所延伸的葡萄牙/巴西法律地位对比",
           "[阳台光伏合法吗?各国法律状态指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide) — 全球法律状态追踪",
-          "[日本的阳台光伏合法吗？2027年现状报告与REI路线图](/zh/balcony-solar/balcony-solar-japan-status-2027) — 形态相似的新兴空白市场",
+          "[日本的阳台光伏合法吗？2027年现状报告与REI路线图](/zh/balcony-solar/balcony-solar-japan-status) — 形态相似的新兴空白市场",
         ],
       },
     },

@@ -60,11 +60,11 @@ export const PAGE_BANNER_IMAGES: Readonly<Record<string, BannerImage>> = {
   '/power-local-llm/best-nas-storage-local-ai-models-2026': { src: '/images/aff-banner/neon-multi-nas3.webp', alt: 'Three different network storage devices above a glossy floor with neon rings' },
   '/prompt-bites/best-windows-laptop-local-llm-under-1500': { src: '/images/aff-banner/neon-multi-laptops.webp', alt: 'Three different laptops above a glossy floor with neon rings' },
   '/prompt-bites/best-local-llm-32gb-unified-memory-mac': { src: '/images/aff-banner/neon-multi-computers3.webp', alt: 'A compact desktop computer and two laptops above a glossy floor with neon rings' },
-  '/power-local-llm/best-gpu-buying-guide-local-llm-2026': { src: '/images/aff-banner/neon-multi-gpus4.webp', alt: 'Four different graphics cards above a glossy floor with neon rings' },
-  '/local-llms/best-amd-mini-pc-local-llm-2026': { src: '/images/aff-banner/neon-multi-mini4.webp', alt: 'Four different mini PCs above a glossy floor with neon rings' },
+  '/power-local-llm/best-gpu-buying-guide-local-llm': { src: '/images/aff-banner/neon-multi-gpus4.webp', alt: 'Four different graphics cards above a glossy floor with neon rings' },
+  '/local-llms/best-amd-mini-pc-local-llm': { src: '/images/aff-banner/neon-multi-mini4.webp', alt: 'Four different mini PCs above a glossy floor with neon rings' },
   '/prompt-bites/best-budget-ai-laptop-under-1000': { src: '/images/aff-banner/neon-multi-laptops4.webp', alt: 'Four different laptops above a glossy floor with neon rings' },
-  '/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026': { src: '/images/aff-banner/neon-multi-computers4.webp', alt: 'A compact desktop computer, two laptops and an all-in-one above a glossy floor with neon rings' },
-  '/power-local-llm/best-workstation-build-local-ai-2026': { src: '/images/aff-banner/neon-multi-parts4.webp', alt: 'A graphics card, a processor, a memory module and an SSD above a glossy floor with neon rings' },
+  '/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm': { src: '/images/aff-banner/neon-multi-computers4.webp', alt: 'A compact desktop computer, two laptops and an all-in-one above a glossy floor with neon rings' },
+  '/power-local-llm/best-workstation-build-local-ai': { src: '/images/aff-banner/neon-multi-parts4.webp', alt: 'A graphics card, a processor, a memory module and an SSD above a glossy floor with neon rings' },
 }
 
 /** AI-generated v2 images (image test, 2026-12-19): photorealistic product shots, variant 'a'. No license attribution. */

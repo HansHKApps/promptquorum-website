@@ -104,7 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Balkonkraftwerk: Germany\'s Balcony Solar Rules](/balcony-solar/balkonkraftwerk-germany-rules) — the full German 800W/DIN VDE V 0126-95 deep-dive this article references rather than repeats',
-          '[Is Balcony Solar Legal in Greece? 2027 Status Report](/balcony-solar/balcony-solar-greece-status-2027) — the full Greek Law 5299/2026 deep-dive this article summarizes rather than repeats',
+          '[Is Balcony Solar Legal in Greece? 2027 Status Report](/balcony-solar/balcony-solar-greece-status) — the full Greek Law 5299/2026 deep-dive this article summarizes rather than repeats',
           '[Is Balcony Solar Legal? A Country-by-Country Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — global legal tracker',
         ],
       },

@@ -3814,7 +3814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[M5 Pro vs M5 Max para LLMs locais: especificações e velocidades estimadas](/pt/local-llms/m5-pro-max-llm-benchmarks-2026)',
+          '[M5 Pro vs M5 Max para LLMs locais: especificações e velocidades estimadas](/pt/local-llms/m5-pro-max-llm-benchmarks)',
           '[Mac Mini M5 como Servidor de IA Local](/pt/local-llms/mac-mini-m5-local-ai-server)',
           '[LLMs Locais vs APIs na Nuvem](/pt/local-llms/local-llms-vs-cloud-apis)',
           '[A IA no dispositivo da Apple vs LLMs locais](/pt/local-llms/apple-on-device-ai-vs-local-llms)',

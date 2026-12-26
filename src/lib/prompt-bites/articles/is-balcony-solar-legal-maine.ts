@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>The chaptered text defines an eligible system by three alternatives: listed or certified under UL 3700 and other applicable UL standards or the National Electrical Code for plug-in systems; listed or certified under a comparable standard from a nationally recognized testing laboratory; or configured under the National Electrical Code adopted by the Electricians\' Examining Board.</strong> Some secondary reports describe UL 3700 as required; pv magazine USA (April 16, 2026) notes the alternatives, and NRCM (April 9, 2026) says buyers should look for products advertising UL 3700 compliance by the fall.',
           'UL Solutions announced its UL 3700-based testing and certification program on January 8, 2026 without naming certified products. On April 16, 2026, pv magazine USA reported that APsystems and CraftStrom said their products were available to Maine residents, and that EcoFlow planned to sell its STREAM microinverter in Maine when the law takes effect and was in contact with UL about STREAM Ultra. On December 17, 2026, it reported Hoymiles\' claim of a system-level UL 3700 certificate from CSA Group for a defined set of components, which may need work in the main panel. PromptQuorum has not verified any certificate or product availability and could not read EcoFlow\'s US product page on 23 December 2026 (HTTP 429).',
-          'For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow vs. Anker vs. Zendure ecosystem comparison</a>. These are plain product links, not a claim that any kit is certified or sold in Maine.',
+          'For hardware options, see the <a href="/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow vs. Anker vs. Zendure ecosystem comparison</a>. These are plain product links, not a claim that any kit is certified or sold in Maine.',
         ],
       },
       body3: {
@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Plug-In Solar Laws by US State](/balcony-solar/balcony-solar-legal-us-states) -- state-by-state overview',
           '[Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar-legal-utah) -- how Utah HB 340 compares',
-          '[Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us-2026) -- home-battery picks',
+          '[Best Balcony Solar Home Batteries in the US](/balcony-solar/best-balcony-solar-home-battery-us) -- home-battery picks',
           '[EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- ecosystem comparison',
         ],
       },
@@ -296,7 +296,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Der veröffentlichte Gesetzestext definiert ein zulässiges System über drei Alternativen: nach UL 3700 und weiteren einschlägigen UL-Normen oder dem National Electrical Code für Steckersysteme gelistet oder zertifiziert; nach einem vergleichbaren Standard eines national anerkannten Prüflabors gelistet oder zertifiziert; oder nach dem vom Electricians\' Examining Board übernommenen National Electrical Code konfiguriert.</strong> Manche Sekundärberichte nennen UL 3700 als Pflicht; pv magazine USA (16. April 2026) erwähnt die Alternativen, und NRCM (9. April 2026) rät, im Herbst auf Produkte mit UL-3700-Konformitätsangabe zu achten.',
           'UL Solutions kündigte am 8. Januar 2026 sein auf UL 3700 basierendes Prüf- und Zertifizierungsprogramm an, ohne zertifizierte Produkte zu nennen. Am 16. April 2026 berichtete pv magazine USA, APsystems und CraftStrom hätten erklärt, ihre Produkte seien für Einwohner von Maine erhältlich, und EcoFlow wolle seinen STREAM-Mikrowechselrichter in Maine verkaufen, sobald das Gesetz in Kraft tritt, und stehe wegen STREAM Ultra mit UL in Kontakt. Am 17. Dezember 2026 berichtete es über Hoymiles\' Angabe, CSA Group habe ein UL-3700-Zertifikat auf Systemebene für einen festgelegten Satz von Komponenten ausgestellt, was Arbeiten am Hauptverteiler erfordern kann. PromptQuorum hat weder ein Zertifikat noch die Produktverfügbarkeit geprüft und konnte die US-Produktseite von EcoFlow am 23. Dezember 2026 nicht lesen (HTTP 429).',
-          'Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">Ökosystem-Vergleich EcoFlow vs. Anker vs. Zendure</a>. Das sind reine Produktlinks, keine Aussage, dass ein Kit in Maine zertifiziert oder erhältlich ist.',
+          'Hardware-Optionen finden Sie in den <a href="/de/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonsolar</a> oder im <a href="/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">Ökosystem-Vergleich EcoFlow vs. Anker vs. Zendure</a>. Das sind reine Produktlinks, keine Aussage, dass ein Kit in Maine zertifiziert oder erhältlich ist.',
         ],
       },
       body3: {
@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Steckersolar-Gesetze nach US-Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states) -- Überblick über alle Bundesstaaten',
           '[Ist Balkonsolar in Utah legal?](/de/prompt-bites/is-balcony-solar-legal-utah) -- Vergleich mit Utahs HB 340',
-          '[Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us-2026) -- Heimbatterie-Empfehlungen',
+          '[Beste Balkonsolar-Heimbatterien in den USA](/de/balcony-solar/best-balcony-solar-home-battery-us) -- Heimbatterie-Empfehlungen',
           '[EcoFlow vs. Anker vs. Zendure](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- Ökosystem-Vergleich',
         ],
       },
@@ -469,7 +469,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Le texte promulgué définit un système éligible par trois voies alternatives : listé ou certifié selon UL 3700 et d\'autres normes UL applicables ou le National Electrical Code pour les systèmes enfichables ; listé ou certifié selon une norme comparable d\'un laboratoire d\'essai reconnu au niveau national ; ou configuré selon le National Electrical Code adopté par l\'Electricians\' Examining Board.</strong> Certains articles secondaires décrivent UL 3700 comme obligatoire ; pv magazine USA (16 avril 2026) mentionne les alternatives, et NRCM (9 avril 2026) conseille de repérer à l\'automne les produits annonçant une conformité UL 3700.',
           'UL Solutions a annoncé le 8 janvier 2026 son programme d\'essais et de certification fondé sur UL 3700, sans nommer de produit certifié. Le 16 avril 2026, pv magazine USA a rapporté qu\'APsystems et CraftStrom disaient que leurs produits étaient disponibles pour les habitants du Maine, et qu\'EcoFlow prévoyait de vendre son micro-onduleur STREAM dans le Maine dès l\'entrée en vigueur de la loi et était en contact avec UL au sujet du STREAM Ultra. Le 17 décembre 2026, il a rapporté l\'affirmation de Hoymiles selon laquelle CSA Group a délivré un certificat UL 3700 au niveau du système pour un ensemble défini de composants, ce qui peut nécessiter des travaux dans le tableau principal. PromptQuorum n\'a vérifié ni certificat ni disponibilité de produit et n\'a pas pu lire la page produit américaine d\'EcoFlow le 23 décembre 2026 (HTTP 429).',
-          'Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparaison de l\'écosystème EcoFlow vs. Anker vs. Zendure</a>. Ce sont de simples liens produits, et non une affirmation qu\'un kit serait certifié ou vendu dans le Maine.',
+          'Pour du matériel, consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">sélections actuelles de batteries domestiques américaines pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparaison de l\'écosystème EcoFlow vs. Anker vs. Zendure</a>. Ce sont de simples liens produits, et non une affirmation qu\'un kit serait certifié ou vendu dans le Maine.',
         ],
       },
       body3: {
@@ -508,7 +508,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Lois sur le solaire enfichable par État américain](/fr/balcony-solar/balcony-solar-legal-us-states) -- aperçu État par État',
           '[Le solaire de balcon est-il légal dans l\'Utah ?](/fr/prompt-bites/is-balcony-solar-legal-utah) -- comparaison avec la loi HB 340 de l\'Utah',
-          '[Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us-2026) -- sélection de batteries domestiques',
+          '[Meilleures batteries domestiques pour le solaire de balcon aux États-Unis](/fr/balcony-solar/best-balcony-solar-home-battery-us) -- sélection de batteries domestiques',
           '[EcoFlow vs. Anker vs. Zendure](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparaison d\'écosystèmes',
         ],
       },
@@ -642,7 +642,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>成立した条文は、適格なシステムを3つの選択肢で定めています。プラグイン式システム向けのUL 3700およびその他の該当するUL規格または全米電気規定で登録・認証されたもの、全国認定試験機関による同等の規格で登録・認証されたもの、または電気技師審査会が規則で採用した全米電気規定に沿って構成されたものです。</strong>二次的な報道の中にはUL 3700を必須とするものがあります。pv magazine USA（2026年4月16日）はこの選択肢に触れており、NRCM（2026年4月9日）は、秋にはUL 3700への適合をうたう製品に注意するよう勧めています。',
           'UL Solutionsは2026年1月8日にUL 3700に基づく試験・認証プログラムを発表しましたが、認証済み製品の名前は挙げていません。pv magazine USAは2026年4月16日、APsystemsとCraftStromが自社製品はメイン州の住民が入手できると述べたこと、EcoFlowは法律の施行と同時にSTREAMマイクロインバーターをメイン州で販売する予定で、STREAM UltraについてはULと認証の件で連絡を取っていると述べたことを報じました。2026年12月17日には、Hoymilesが、決められた部品の組み合わせについてCSA GroupからシステムレベルのUL 3700認証書を得たと述べたことを報じており、この構成では分電盤での作業が必要になる場合があります。PromptQuorumは、どの認証書も製品の入手可能性も確認しておらず、EcoFlowの米国製品ページは2026年12月23日に読み取れませんでした（HTTP 429）。',
-          'ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれも製品へのリンクであり、特定のキットが認証済みであることやメイン州で販売されていることを示すものではありません。',
+          'ハードウェアの選択肢は、<a href="/ja/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">米国向けバルコニーソーラー用家庭用蓄電池の現在の候補</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧ください。いずれも製品へのリンクであり、特定のキットが認証済みであることやメイン州で販売されていることを示すものではありません。',
         ],
       },
       body3: {
@@ -681,7 +681,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[米国の州別プラグイン式ソーラー法](/ja/balcony-solar/balcony-solar-legal-us-states) -- 州ごとの概要',
           '[ユタ州でバルコニーソーラーは合法ですか？](/ja/prompt-bites/is-balcony-solar-legal-utah) -- ユタ州HB 340との比較',
-          '[米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家庭用蓄電池の候補',
+          '[米国向けバルコニーソーラー用家庭用蓄電池のおすすめ](/ja/balcony-solar/best-balcony-solar-home-battery-us) -- 家庭用蓄電池の候補',
           '[EcoFlow・Anker・Zendureの比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- エコシステム比較',
         ],
       },
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>成文法案文本以三种备选方式界定符合条件的系统：按UL 3700及其他适用的UL标准或针对插电式系统的《美国国家电气规范》列名或认证；按全国认可测试实验室的同等标准列名或认证；或按电工审查委员会通过规则采用的《美国国家电气规范》配置。</strong>一些二手报道称UL 3700为必需；pv magazine USA（2026年4月16日）提到了这些备选方式，NRCM（2026年4月9日）则建议买家在秋季留意标明符合UL 3700的产品。',
           'UL Solutions于2026年1月8日宣布了基于UL 3700的测试与认证计划，但未列出已认证产品。pv magazine USA于2026年4月16日报道，APsystems和CraftStrom表示其产品可供缅因州居民购买，EcoFlow计划在法律生效时在缅因州销售其STREAM微型逆变器，并已就STREAM Ultra与UL联系认证事宜。2026年12月17日，该刊报道了Hoymiles的说法：CSA Group为一组限定的组件签发了系统级UL 3700证书，这种配置可能需要对主配电盘施工。PromptQuorum未核实任何证书或产品供货情况，且2026年12月23日无法读取EcoFlow美国产品页面（HTTP 429）。',
-          '硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。',
+          '硬件选择可参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">美国阳台太阳能家用电池当前推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是产品链接，并不表示任何套件已获认证或在缅因州有售。',
         ],
       },
       body3: {
@@ -854,7 +854,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[美国各州插电式太阳能法律](/zh/balcony-solar/balcony-solar-legal-us-states) -- 各州概览',
           '[犹他州的阳台太阳能合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah) -- 与犹他州HB 340的对比',
-          '[美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 家用电池推荐',
+          '[美国最佳阳台太阳能家用电池](/zh/balcony-solar/best-balcony-solar-home-battery-us) -- 家用电池推荐',
           '[EcoFlow、Anker与Zendure对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 生态系统对比',
         ],
       },
@@ -988,7 +988,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>El texto promulgado define un sistema elegible por tres alternativas: listado o certificado según UL 3700 y otras normas UL aplicables o el National Electrical Code para sistemas enchufables; listado o certificado según una norma comparable de un laboratorio de pruebas reconocido a nivel nacional; o configurado según el National Electrical Code adoptado por el Electricians\' Examining Board.</strong> Algunos informes secundarios describen UL 3700 como obligatoria; pv magazine USA (16 de abril de 2026) menciona las alternativas, y NRCM (9 de abril de 2026) aconseja buscar en otoño productos que anuncien conformidad con UL 3700.',
           'UL Solutions anunció el 8 de enero de 2026 su programa de pruebas y certificación basado en UL 3700, sin nombrar productos certificados. El 16 de abril de 2026, pv magazine USA informó de que APsystems y CraftStrom dijeron que sus productos estaban disponibles para residentes de Maine, y de que EcoFlow planeaba vender su microinversor STREAM en Maine en cuanto la ley entrara en vigor y estaba en contacto con UL por el STREAM Ultra. El 17 de diciembre de 2026 informó de la afirmación de Hoymiles de que CSA Group emitió un certificado UL 3700 a nivel de sistema para un conjunto definido de componentes, lo que puede requerir trabajo en el cuadro principal. PromptQuorum no ha verificado ningún certificado ni la disponibilidad de productos y no pudo leer la página de producto de EcoFlow en EE. UU. el 23 de diciembre de 2026 (HTTP 429).',
-          'Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparativa del ecosistema EcoFlow vs. Anker vs. Zendure</a>. Son enlaces de producto sin más, no una afirmación de que algún kit esté certificado o se venda en Maine.',
+          'Para ver opciones de hardware, consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">selecciones actuales de baterías domésticas de EE. UU. para solar de balcón</a> o la <a href="/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparativa del ecosistema EcoFlow vs. Anker vs. Zendure</a>. Son enlaces de producto sin más, no una afirmación de que algún kit esté certificado o se venda en Maine.',
         ],
       },
       body3: {
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Leyes de solar enchufable por estado de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado',
           '[¿Es legal el solar de balcón en Utah?](/es/prompt-bites/is-balcony-solar-legal-utah) -- comparación con la HB 340 de Utah',
-          '[Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us-2026) -- selección de baterías domésticas',
+          '[Mejores baterías domésticas para solar de balcón en EE. UU.](/es/balcony-solar/best-balcony-solar-home-battery-us) -- selección de baterías domésticas',
           '[EcoFlow vs. Anker vs. Zendure](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparativa de ecosistemas',
         ],
       },
@@ -1161,7 +1161,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>O texto promulgado define um sistema elegível por três alternativas: listado ou certificado conforme a UL 3700 e outras normas UL aplicáveis ou o National Electrical Code para sistemas plug-in; listado ou certificado conforme uma norma comparável de um laboratório de testes reconhecido nacionalmente; ou configurado conforme o National Electrical Code adotado pelo Electricians\' Examining Board.</strong> Alguns relatos secundários descrevem a UL 3700 como obrigatória; a pv magazine USA (16 de abril de 2026) menciona as alternativas, e a NRCM (9 de abril de 2026) recomenda procurar, no outono, produtos que anunciem conformidade com a UL 3700.',
           'A UL Solutions anunciou em 8 de janeiro de 2026 seu programa de testes e certificação baseado na UL 3700, sem citar produtos certificados. Em 16 de abril de 2026, a pv magazine USA relatou que APsystems e CraftStrom disseram que seus produtos estavam disponíveis para moradores do Maine, e que a EcoFlow planejava vender seu microinversor STREAM no Maine assim que a lei entrasse em vigor e estava em contato com a UL sobre o STREAM Ultra. Em 17 de dezembro de 2026, relatou a afirmação da Hoymiles de que a CSA Group emitiu um certificado UL 3700 em nível de sistema para um conjunto definido de componentes, o que pode exigir trabalho no quadro principal. A PromptQuorum não verificou nenhum certificado nem a disponibilidade de produtos e não conseguiu ler a página de produto da EcoFlow nos EUA em 23 de dezembro de 2026 (HTTP 429).',
-          'Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparação do ecossistema EcoFlow vs. Anker vs. Zendure</a>. São links de produto simples, não uma afirmação de que algum kit seja certificado ou vendido no Maine.',
+          'Para opções de hardware, veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">seleções atuais de baterias residenciais dos EUA para solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">comparação do ecossistema EcoFlow vs. Anker vs. Zendure</a>. São links de produto simples, não uma afirmação de que algum kit seja certificado ou vendido no Maine.',
         ],
       },
       body3: {
@@ -1200,7 +1200,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Leis de solar plug-in por estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) -- panorama estado por estado',
           '[O solar de varanda é legal em Utah?](/pt/prompt-bites/is-balcony-solar-legal-utah) -- comparação com a HB 340 de Utah',
-          '[Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us-2026) -- seleção de baterias residenciais',
+          '[Melhores baterias residenciais para solar de varanda nos EUA](/pt/balcony-solar/best-balcony-solar-home-battery-us) -- seleção de baterias residenciais',
           '[EcoFlow vs. Anker vs. Zendure](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- comparação de ecossistemas',
         ],
       },
@@ -1334,7 +1334,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>يعرّف النص الصادر النظام المؤهل بثلاثة بدائل: مدرج أو معتمد وفق UL 3700 ومعايير UL الأخرى المنطبقة أو National Electrical Code للأنظمة القابلة للتوصيل؛ أو مدرج أو معتمد وفق معيار مماثل من مختبر اختبار معتمد وطنيًا؛ أو مهيأ وفق National Electrical Code الذي اعتمده مجلس فحص الكهربائيين بقاعدة.</strong> تصف بعض التقارير الثانوية UL 3700 بأنه إلزامي؛ أما pv magazine USA (16 أبريل 2026) فتذكر البدائل، وتنصح NRCM (9 أبريل 2026) المشترين بالبحث في الخريف عن منتجات تعلن مطابقتها لـ UL 3700.',
           'أعلنت UL Solutions في 8 يناير 2026 برنامج الاختبار والاعتماد المبني على UL 3700 دون ذكر منتجات معتمدة. وفي 16 أبريل 2026 أفادت pv magazine USA بأن APsystems وCraftStrom قالتا إن منتجاتهما متاحة لسكان مين، وبأن EcoFlow تخطط لبيع العاكس الدقيق STREAM في مين فور سريان القانون وهي على اتصال مع UL بشأن STREAM Ultra. وفي 17 ديسمبر 2026 نقلت ادعاء Hoymiles بأن CSA Group أصدرت شهادة UL 3700 على مستوى النظام لمجموعة محددة من المكونات، وقد يتطلب ذلك عملًا في لوحة التوزيع الرئيسية. لم تتحقق PromptQuorum من أي شهادة أو من توفر أي منتج، ولم تستطع قراءة صفحة منتج EcoFlow الأمريكية في 23 ديسمبر 2026 (HTTP 429).',
-          'لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">مقارنة منظومات EcoFlow وAnker وZendure</a>. هذه روابط منتجات بسيطة، لا ادعاء بأن أي طقم معتمد أو يُباع في مين.',
+          'لخيارات المعدات، راجع <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">الترشيحات الحالية لبطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">مقارنة منظومات EcoFlow وAnker وZendure</a>. هذه روابط منتجات بسيطة، لا ادعاء بأن أي طقم معتمد أو يُباع في مين.',
         ],
       },
       body3: {
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[قوانين الطاقة الشمسية القابلة للتوصيل حسب الولاية الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) -- نظرة عامة ولاية بولاية',
           '[هل الطاقة الشمسية للشرفات قانونية في يوتا؟](/ar/prompt-bites/is-balcony-solar-legal-utah) -- مقارنة مع HB 340 في يوتا',
-          '[أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us-2026) -- ترشيحات بطاريات المنازل',
+          '[أفضل بطاريات المنازل للطاقة الشمسية للشرفات في الولايات المتحدة](/ar/balcony-solar/best-balcony-solar-home-battery-us) -- ترشيحات بطاريات المنازل',
           '[EcoFlow مقابل Anker مقابل Zendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- مقارنة المنظومات',
         ],
       },
@@ -1507,7 +1507,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>확정된 조문은 적격 시스템을 세 가지 대안으로 정의합니다. 플러그인 시스템용 UL 3700 및 기타 해당 UL 규격 또는 미국 전기 규정에 따라 등재·인증된 것, 전국 공인 시험기관의 동등한 규격으로 등재·인증된 것, 또는 전기기사 심사위원회가 규칙으로 채택한 미국 전기 규정에 따라 구성된 것입니다.</strong> 일부 2차 보도는 UL 3700을 필수로 설명합니다. pv magazine USA(2026년 4월 16일)는 이 대안을 언급했고, NRCM(2026년 4월 9일)은 가을에 UL 3700 적합을 내세우는 제품을 살펴보라고 권합니다.',
           'UL Solutions는 2026년 1월 8일 UL 3700 기반 시험·인증 프로그램을 발표했지만 인증된 제품을 거명하지 않았습니다. pv magazine USA는 2026년 4월 16일 APsystems와 CraftStrom이 자사 제품을 메인주 주민이 구입할 수 있다고 밝혔고, EcoFlow는 법 시행과 동시에 STREAM 마이크로인버터를 메인주에서 판매할 계획이며 STREAM Ultra는 UL과 인증 문제로 연락 중이라고 밝혔다고 보도했습니다. 2026년 12월 17일에는 Hoymiles가 정해진 부품 조합에 대해 CSA Group으로부터 시스템 수준 UL 3700 인증서를 받았다고 밝혔다고 보도했으며, 이 구성은 메인 분전반 작업이 필요할 수 있습니다. PromptQuorum은 어떤 인증서나 제품 판매 여부도 확인하지 않았고, 2026년 12월 23일 EcoFlow 미국 제품 페이지를 읽지 못했습니다(HTTP 429).',
-          '하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한 제품 링크이며, 특정 키트가 인증되었거나 메인주에서 판매된다는 주장이 아닙니다.',
+          '하드웨어 선택지는 <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us" class="text-primary hover:underline">미국 발코니 태양광용 가정용 배터리 현재 추천</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendure 생태계 비교</a>를 참고하십시오. 단순한 제품 링크이며, 특정 키트가 인증되었거나 메인주에서 판매된다는 주장이 아닙니다.',
         ],
       },
       body3: {
@@ -1546,7 +1546,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[미국 주별 플러그인 태양광 법](/ko/balcony-solar/balcony-solar-legal-us-states) -- 주별 개요',
           '[유타주에서 발코니 태양광이 합법입니까?](/ko/prompt-bites/is-balcony-solar-legal-utah) -- 유타주 HB 340과의 비교',
-          '[미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us-2026) -- 가정용 배터리 추천',
+          '[미국 발코니 태양광 가정용 배터리 추천](/ko/balcony-solar/best-balcony-solar-home-battery-us) -- 가정용 배터리 추천',
           '[EcoFlow vs. Anker vs. Zendure](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) -- 생태계 비교',
         ],
       },

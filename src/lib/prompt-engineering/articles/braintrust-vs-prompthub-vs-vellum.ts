@@ -116,7 +116,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Each of the Four Tools Solves a Different Problem",
         content: [
           "**Braintrust, PromptHub, Vellum and Promptfoo overlap, but they start from different jobs.** Braintrust starts from measuring output quality, PromptHub from storing and versioning prompts, Vellum's developer platform from building and deploying prompt workflows, and Promptfoo from automated testing.",
-          "For a wider overview see [Best Prompt Engineering Tools](/prompt-engineering/best-prompt-engineering-tools-2026) and [Best Prompt Optimization Tools for Teams](/prompt-engineering/best-prompt-optimization-tools-for-teams).",
+          "For a wider overview see [Best Prompt Engineering Tools](/prompt-engineering/best-prompt-engineering-tools) and [Best Prompt Optimization Tools for Teams](/prompt-engineering/best-prompt-optimization-tools-for-teams).",
         ],
         snippets: [
           {
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Jedes der vier Tools löst ein anderes Problem",
         content: [
           "**Braintrust, PromptHub, Vellum und Promptfoo überschneiden sich, haben aber unterschiedliche Ausgangspunkte.** Braintrust misst die Ausgabequalität, PromptHub speichert und versioniert Prompts, die Entwicklerplattform von Vellum baut und deployt Prompt-Workflows, und Promptfoo testet automatisiert.",
-          "Einen breiteren Überblick bieten [Best Prompt Engineering Tools](/de/prompt-engineering/best-prompt-engineering-tools-2026) und [Tools zur Prompt-Optimierung für Teams](/de/prompt-engineering/best-prompt-optimization-tools-for-teams).",
+          "Einen breiteren Überblick bieten [Best Prompt Engineering Tools](/de/prompt-engineering/best-prompt-engineering-tools) und [Tools zur Prompt-Optimierung für Teams](/de/prompt-engineering/best-prompt-optimization-tools-for-teams).",
         ],
         snippets: [
           {
@@ -1154,7 +1154,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Cada una de las cuatro herramientas resuelve un problema distinto",
         content: [
           "**Braintrust, PromptHub, Vellum y Promptfoo se solapan, pero parten de tareas diferentes.** Braintrust parte de medir la calidad de las respuestas, PromptHub de guardar y versionar prompts, la plataforma de desarrollo de Vellum de construir y desplegar flujos de prompts, y Promptfoo de las pruebas automatizadas.",
-          "Para una visión más amplia, vea [Mejores herramientas de prompt engineering](/es/prompt-engineering/best-prompt-engineering-tools-2026) y [Herramientas de optimización de prompts para equipos](/es/prompt-engineering/best-prompt-optimization-tools-for-teams).",
+          "Para una visión más amplia, vea [Mejores herramientas de prompt engineering](/es/prompt-engineering/best-prompt-engineering-tools) y [Herramientas de optimización de prompts para equipos](/es/prompt-engineering/best-prompt-optimization-tools-for-teams).",
         ],
         snippets: [
           {
@@ -1673,7 +1673,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Cada uma das quatro ferramentas resolve um problema diferente",
         content: [
           "**Braintrust, PromptHub, Vellum e Promptfoo se sobrepõem, mas partem de tarefas diferentes.** O Braintrust parte da medição de qualidade, o PromptHub do armazenamento e versionamento, a plataforma de desenvolvimento da Vellum da criação e implantação de fluxos de prompts, e o Promptfoo dos testes automatizados.",
-          "Para uma visão mais ampla, veja [Melhores ferramentas de engenharia de prompts](/pt/prompt-engineering/best-prompt-engineering-tools-2026) e [Ferramentas de otimização de prompts para equipes](/pt/prompt-engineering/best-prompt-optimization-tools-for-teams).",
+          "Para uma visão mais ampla, veja [Melhores ferramentas de engenharia de prompts](/pt/prompt-engineering/best-prompt-engineering-tools) e [Ferramentas de otimização de prompts para equipes](/pt/prompt-engineering/best-prompt-optimization-tools-for-teams).",
         ],
         snippets: [
           {
@@ -2192,7 +2192,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Chacun des quatre outils répond à un problème différent",
         content: [
           "**Braintrust, PromptHub, Vellum et Promptfoo se recoupent, mais ne partent pas du même besoin.** Braintrust part de la mesure de la qualité, PromptHub du stockage et du versionnage, la plateforme développeur de Vellum de la construction et du déploiement de flux de prompts, et Promptfoo des tests automatisés.",
-          "Pour une vue plus large, consultez [Les outils de prompt engineering](/fr/prompt-engineering/best-prompt-engineering-tools-2026) et [Les outils d'optimisation de prompts pour les équipes](/fr/prompt-engineering/best-prompt-optimization-tools-for-teams).",
+          "Pour une vue plus large, consultez [Les outils de prompt engineering](/fr/prompt-engineering/best-prompt-engineering-tools) et [Les outils d'optimisation de prompts pour les équipes](/fr/prompt-engineering/best-prompt-optimization-tools-for-teams).",
         ],
         snippets: [
           {
@@ -2711,7 +2711,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "4つのツールはそれぞれ異なる課題を解決する",
         content: [
           "**Braintrust、PromptHub、Vellum、Promptfooは機能が重なりますが、出発点が違います。** Braintrustは出力品質の測定、PromptHubは保存とバージョン管理、Vellumの開発者向け基盤はプロンプトワークフローの構築とデプロイ、Promptfooは自動テストが中心です。",
-          "より広い比較は[プロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools-2026)と[チーム向けプロンプト最適化ツール](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)を参照してください。",
+          "より広い比較は[プロンプトエンジニアリングツール](/ja/prompt-engineering/best-prompt-engineering-tools)と[チーム向けプロンプト最適化ツール](/ja/prompt-engineering/best-prompt-optimization-tools-for-teams)を参照してください。",
         ],
         snippets: [
           {
@@ -3230,7 +3230,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "四款工具解决的是不同的问题",
         content: [
           "**Braintrust、PromptHub、Vellum 和 Promptfoo 功能有重叠，但出发点不同。** Braintrust 从衡量输出质量出发，PromptHub 从存储和版本管理出发，Vellum 的开发者平台从构建和部署提示词工作流出发，Promptfoo 从自动化测试出发。",
-          "更全面的介绍见[提示工程工具](/zh/prompt-engineering/best-prompt-engineering-tools-2026)和[团队提示词优化工具](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)。",
+          "更全面的介绍见[提示工程工具](/zh/prompt-engineering/best-prompt-engineering-tools)和[团队提示词优化工具](/zh/prompt-engineering/best-prompt-optimization-tools-for-teams)。",
         ],
         snippets: [
           {
@@ -3749,7 +3749,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "كل أداة من الأربع تحل مشكلة مختلفة",
         content: [
           "**تتداخل Braintrust وPromptHub وVellum وPromptfoo في الوظائف لكن منطلقاتها مختلفة.** تنطلق Braintrust من قياس جودة المخرجات، وPromptHub من حفظ المطالبات وإدارة إصداراتها، ومنصة المطورين في Vellum من بناء سير عمل المطالبات ونشرها، وPromptfoo من الاختبار الآلي.",
-          "لنظرة أوسع راجع [أدوات هندسة المطالبات](/ar/prompt-engineering/best-prompt-engineering-tools-2026) و[أدوات تحسين المطالبات للفرق](/ar/prompt-engineering/best-prompt-optimization-tools-for-teams).",
+          "لنظرة أوسع راجع [أدوات هندسة المطالبات](/ar/prompt-engineering/best-prompt-engineering-tools) و[أدوات تحسين المطالبات للفرق](/ar/prompt-engineering/best-prompt-optimization-tools-for-teams).",
         ],
         snippets: [
           {
@@ -4268,7 +4268,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "네 가지 도구는 서로 다른 문제를 해결한다",
         content: [
           "**Braintrust, PromptHub, Vellum, Promptfoo는 기능이 겹치지만 출발점이 다릅니다.** Braintrust는 출력 품질 측정, PromptHub는 저장과 버전 관리, Vellum의 개발자 플랫폼은 프롬프트 워크플로 구축과 배포, Promptfoo는 자동 테스트에서 출발합니다.",
-          "더 넓은 비교는 [프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools-2026)와 [팀용 프롬프트 최적화 도구](/ko/prompt-engineering/best-prompt-optimization-tools-for-teams)를 참고하세요.",
+          "더 넓은 비교는 [프롬프트 엔지니어링 도구](/ko/prompt-engineering/best-prompt-engineering-tools)와 [팀용 프롬프트 최적화 도구](/ko/prompt-engineering/best-prompt-optimization-tools-for-teams)를 참고하세요.",
         ],
         snippets: [
           {

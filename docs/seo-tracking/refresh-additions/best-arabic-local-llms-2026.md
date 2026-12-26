@@ -105,12 +105,12 @@
 - Jais 3, Jais 2, Fanar-2-27B-Instruct, Qwen3-8B and ALLaM-7B-Instruct-preview are published under Apache 2.0 on Hugging Face, which permits commercial use. Falcon-H1-7B uses the Falcon LLM License, Gemma 3 the Gemma Terms of Use and Llama 3.1 its community license, so read those terms first. This is 
 - Are cloud models better at Arabic than local models?
 - On some benchmarks, yes. On HELM Arabic the closed model Arabic.AI LLM-X had the highest mean score, ahead of the best open-weights model, Qwen3-235B (0.786). [Artificial Analysis](https://artificialanalysis.ai/models/multilingual/arabic) also showed proprietary models at the top of its Arabic index
-- [UAE PDPL & Data Sovereignty: Running AI On-Premise for Compliance](/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — UAE data protection law and local AI compliance
+- [UAE PDPL & Data Sovereignty: Running AI On-Premise for Compliance](/local-llms/uae-pdpl-data-sovereignty-local-ai) — UAE data protection law and local AI compliance
 - [Multilingual Local LLMs: Best Models for Non-English Languages](/local-llms/multilingual-local-llms) — Broader multilingual model comparison
 - [Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) — On-premise deployment security
 - [Ollama vs. LM Studio: Which Is Best?](/local-llms/ollama-vs-lm-studio) — Tool choice for Arabic model deployment
 - [VRAM Calculator for Local LLMs](/local-llms/vram-calculator-local-llm) — Calculate hardware requirements
-- [ALLaM, AceGPT & the Best Saudi Arabic Local LLMs (2026)](/local-llms/best-saudi-arabic-local-llms-allam-2026) -- Saudi Arabic LLMs and ALLaM 2026
+- [ALLaM, AceGPT & the Best Saudi Arabic Local LLMs (2026)](/local-llms/best-saudi-arabic-local-llms-allam) -- Saudi Arabic LLMs and ALLaM 2026
 - [Technology Innovation Institute (TII) — Falcon-H1-Arabic announcement, January 5, 2026](https://huggingface.co/blog/tiiuae/falcon-h1-arabic)
 - [Falcon-H1-7B-Instruct GGUF model files](https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct-GGUF)
 - Jais 3 on Hugging Face — [Jais-3-7B](https://huggingface.co/inception42/Jais-3-7B), [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF), [Jais-3-32B GGUF](https://huggingface.co/IFM/Jais-3-32B-GGUF)
@@ -732,7 +732,7 @@
 - **データの所在:** アラビア語NLPをローカルで実行すると、プロンプトは自社のマシン上で処理されます。UAE PDPL、Saudi NDMO、湾岸のデータ主権の要件への対応に役立ちますが、ローカルホスティングだけで準拠になるわけではありません。
 - Jais 3（Apache 2.0、アブダビ、2026年10月公開）はアラビア語ネイティブのローカルLLMの第一候補で、コンシューマー機向けの多言語の代替はQwen3-8Bです。
 - 自分のサーバーで動くアラビア語AI: アラビア語の品質ならJais 3（32Bは24 GB GPU、7Bは一般的なゲーミングGPU）、他の言語も必要ならQwen3-8B。
-- **データ主権が2番目の推進力です。** 湾岸地域の規制当局（UAE PDPL、サウジアラビアNDMO）は国境を越えた個人データの移転を制限しています。アラビア語の顧客データや患者データを米国でホストされたクラウドAPIに送ると移転リスクが生じます。アラビア語NLPをローカルで実行すれば、推論のためにそのデータを国外へ送る必要がなくなります。当社の[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)をご覧ください。
+- **データ主権が2番目の推進力です。** 湾岸地域の規制当局（UAE PDPL、サウジアラビアNDMO）は国境を越えた個人データの移転を制限しています。アラビア語の顧客データや患者データを米国でホストされたクラウドAPIに送ると移転リスクが生じます。アラビア語NLPをローカルで実行すれば、推論のためにそのデータを国外へ送る必要がなくなります。当社の[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai)をご覧ください。
 - **「翻訳英語」の品質ギャップ。** 多くの汎用LLMはアラビア語サポートを謳いますが、主に翻訳された英語データでファインチューニングされたものです。アラビア語のトークン化は非効率になり得ます（トークナイザーがアラビア語の単語を多数の小さな断片に分割することがあります）。JaisやFalcon-H1-Arabicのような真にバイリンガルなモデルは、アラビア語コーパスでネイティブに訓練されています。
 - アラビア語ローカルLLM選びの決定木：24 GB GPUでアラビア語品質ならJais-3-32B（約21 GB）、コンシューマーGPUならJais-3-7B（約5.6 GB）、多言語ならQwen3-8B（約5〜6 GB）、最小の多言語モデルならGemma 3 4B（約3 GB）。
 - **1. Jais 3（7B / 32B）— アラビア語ネイティブの第一候補（Apache 2.0）。** 開発元: MBZUAIのInstitute of Foundation Models（IFM）とInception42、Cerebras Systemsが協力。2026年10月公開で、Jais 30Bと[Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat)（8B・70Bのチャット版、Apache 2.0、2025年12月、引き続き入手可能）の後継です。ラインナップは0.9Bから375B（アクティブ23B）のMoE旗艦まで6つ
@@ -754,7 +754,7 @@
 - どちらもアブダビ発です。Jais 3（MBZUAI/Inception42）は0.9Bから375BのMoEまでApache 2.0の重みをダウンロードでき、自社ハードウェアで動きます。Falcon-H1-Arabic（TII）は3B・7B・34BのハイブリッドMamba-Transformerで公開スコアは高いものの、公開重みは見つかりませんでした。TIIのFalcon Chatで利用できます。
 - Qwen3はアラビア語の一般的な対応が優れています（119言語、235BがHELM Arabicのオープンウェイトで首位）。このスコアは8Bには引き継がれません。自社データでQwen3-8BとJais-3-7Bを比較してください。Jaisはアラビア語重視、Qwen3はより広い多言語対応です。
 - ALLaMはSDAIA発のアラビア語中心のサウジのモデル群で、現在はHUMAIN傘下です。ALLaM-7B-Instruct-previewはHugging FaceでApache 2.0と記載されており商用利用が可能です。導入前にモデルカードを確認してください。HUMAIN Chatを支える34Bの公開重みは見つからなかったため、利用はHUMAINに問い合わせてください。
-- Jais 3（MBZUAI/Inception42、アブダビ）は、重みをダウンロードできるUAE開発の選択肢で、オンプレミスに導入できます。Falcon-H1-ArabicもUAE開発ですが、公開重みは見つかりませんでした。政府機関が使えるものは調達規則とセキュリティ審査で決まります。[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)もご覧ください。
+- Jais 3（MBZUAI/Inception42、アブダビ）は、重みをダウンロードできるUAE開発の選択肢で、オンプレミスに導入できます。Falcon-H1-ArabicもUAE開発ですが、公開重みは見つかりませんでした。政府機関が使えるものは調達規則とセキュリティ審査で決まります。[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai)もご覧ください。
 - デフォルトのシステムプロンプト：「أجب باللغة العربية الفصحى」（現代標準アラビア語で答えて）。湾岸アラビア語（エミラティ、サウジ、クウェート）の場合は、システムプロンプトに方言の例文を追加するか、ドメインデータでファインチューニングします。MSAは最もカバーされている変種ですが、品質はモデルによって異なり、特に方言で差が出ます。本番品質を前提とする前に、5〜10個の方言クエリの例で具体的にテストしてください。
 - 自社のアラビア語データでJaisをファインチューニングできますか？
 - はい。Jais 3はApache 2.0でファインチューニングが可能です。対応を確認したうえで、UnslothやPEFTライブラリでLoRAまたはQLoRAを使います。Falcon-H1-Arabicには調整できる公開重みがありません。学習データをオンプレミスに置くと越境移転のリスクは下がりますが、準拠には法的根拠と安全管理措置も必要です。
@@ -993,7 +993,7 @@
 - **数据驻留：**在本地运行阿拉伯语NLP意味着提示词在你自己的机器上处理，有助于满足UAE PDPL、Saudi NDMO和海湾数据主权要求。仅靠本地托管并不能使系统合规。
 - Jais 3（Apache 2.0，阿布扎比，2026年10月发布）是我们首推的阿拉伯语原生本地LLM，Qwen3-8B是适合消费级硬件的多语言备选。
 - 在自己服务器上运行的阿拉伯语AI：追求阿拉伯语质量选Jais 3（32B需要24 GB显卡，7B可在普通游戏显卡上运行），还需要其他语言则选Qwen3-8B。
-- **数据主权是第二大驱动因素。** 海湾监管机构（UAE PDPL、Saudi Arabia NDMO）限制跨境个人数据传输。将阿拉伯语客户或患者数据发送到美国托管的云 API 会带来传输风险。在本地运行阿拉伯语 NLP，推理时无需将这些数据发送到境外。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)。
+- **数据主权是第二大驱动因素。** 海湾监管机构（UAE PDPL、Saudi Arabia NDMO）限制跨境个人数据传输。将阿拉伯语客户或患者数据发送到美国托管的云 API 会带来传输风险。在本地运行阿拉伯语 NLP，推理时无需将这些数据发送到境外。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai)。
 - **“翻译式英语”质量差距。** 许多通用 LLM 声称支持阿拉伯语，但主要在翻译的英语数据上微调。阿拉伯语的 tokenization 可能效率低下（分词器可能把阿拉伯语单词切成许多小片段）。像 Jais 和 Falcon-H1-Arabic 这样真正的双语模型是在阿拉伯语语料上原生训练的。
 - 阿拉伯语本地LLM决策树：24 GB显卡追求阿拉伯语质量选Jais-3-32B（约21 GB），消费级GPU选Jais-3-7B（约5.6 GB），多语言选Qwen3-8B（约5-6 GB），最小的多语言选项是Gemma 3 4B（约3 GB）。
 - **1. Jais 3（7B / 32B）——阿拉伯语原生首选（Apache 2.0）。** 开发方：MBZUAI的Institute of Foundation Models（IFM）与Inception42，Cerebras Systems参与合作。2026年10月发布，接替Jais 30B和[Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat)（8B与70B对话版，Apache 2.0，2025年12月，仍可下载）。产品线包括从0.9B到375B（23B激活）MoE旗舰的六个语言模型，以及语音识别模型Jais Speech；
@@ -1016,7 +1016,7 @@
 - 两者都来自阿布扎比。Jais 3（MBZUAI/Inception42）提供Apache 2.0的可下载权重，从0.9B到375B MoE，可在自有硬件上运行。Falcon-H1-Arabic（TII）是3B、7B和34B的混合Mamba-Transformer系列，公布分数高，但我们没有找到公开权重；可在TII的Falcon Chat中使用。
 - Qwen3对阿拉伯语的通用支持很强（119种语言；235B模型在HELM Arabic开放权重中领先）。该分数不能套用到8B。请用自己的数据对比Qwen3-8B和Jais-3-7B：Jais专注阿拉伯语，Qwen3语言覆盖更广。
 - ALLaM是源自SDAIA、现归HUMAIN的沙特阿拉伯语模型系列。ALLaM-7B-Instruct-preview在Hugging Face标注为Apache 2.0，允许商用；上线前请查看模型卡。支撑HUMAIN Chat的34B我们未找到公开权重，访问需咨询HUMAIN。
-- Jais 3（MBZUAI/Inception42，阿布扎比）是阿联酋开发且可下载权重的选项，可本地部署。Falcon-H1-Arabic同样由阿联酋开发，但我们没有找到公开权重。政府机构可以使用什么由采购规则和安全审查决定。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)。
+- Jais 3（MBZUAI/Inception42，阿布扎比）是阿联酋开发且可下载权重的选项，可本地部署。Falcon-H1-Arabic同样由阿联酋开发，但我们没有找到公开权重。政府机构可以使用什么由采购规则和安全审查决定。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai)。
 - 默认系统提示词："أجب باللغة العربية الفصحى"（用现代标准阿拉伯语回答）。对于海湾阿拉伯语（阿联酋、沙特、科威特），在系统提示词中添加示例方言短语，或在领域数据上微调。MSA 是覆盖最好的变体；质量因模型而异，方言尤其如此。在假定可用于生产之前，请专门用 5-10 条示例方言查询测试。
 - 可以。Jais 3采用Apache 2.0，允许微调。确认工具支持该架构后，可用Unsloth或PEFT库做LoRA或QLoRA。Falcon-H1-Arabic没有可微调的公开权重。训练数据留在本地可降低跨境传输风险，但合规还取决于你的合法性基础和保护措施。
 - Jais-3-7B的Q4_K_M文件约5.6 GB，中等上下文下8 GB显卡即可。Jais-3-32B约21 GB，可勉强装入RTX 4090等24 GB显卡。32B的BF16文件约70 GB，需要80 GB显卡或多卡。参见我们的 [VRAM计算指南](/zh/local-llms/vram-calculator-local-llm)。
@@ -1118,7 +1118,7 @@
 - **데이터 상주:** 아랍어 NLP를 로컬에서 실행하면 프롬프트가 자체 장비에서 처리되어 UAE PDPL, Saudi NDMO, 걸프 데이터 주권 요구에 대응하는 데 도움이 됩니다. 로컬 호스팅만으로 시스템이 규정을 준수하게 되는 것은 아닙니다.
 - Jais 3(Apache 2.0, 아부다비, 2026년 10월 출시)는 아랍어 네이티브 로컬 LLM 중 첫 번째 추천이며, 소비자 하드웨어용 다국어 대안은 Qwen3-8B입니다.
 - 자체 서버에서 실행하는 아랍어 AI: 아랍어 품질은 Jais 3(32B는 24 GB GPU 필요, 7B는 일반 게이밍 GPU에서 실행), 다른 언어도 필요하면 Qwen3-8B.
-- **데이터 주권이 두 번째 동인입니다.** 걸프 규제 당국(UAE PDPL, 사우디아라비아 NDMO)은 국경 간 개인정보 이전을 제한합니다. 아랍어 고객 또는 환자 데이터를 미국 호스팅 클라우드 API로 전송하면 이전 위험이 발생합니다. 아랍어 NLP를 로컬에서 실행하면 추론을 위해 해당 데이터를 국외로 보낼 필요가 없습니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)를 참조하십시오.
+- **데이터 주권이 두 번째 동인입니다.** 걸프 규제 당국(UAE PDPL, 사우디아라비아 NDMO)은 국경 간 개인정보 이전을 제한합니다. 아랍어 고객 또는 환자 데이터를 미국 호스팅 클라우드 API로 전송하면 이전 위험이 발생합니다. 아랍어 NLP를 로컬에서 실행하면 추론을 위해 해당 데이터를 국외로 보낼 필요가 없습니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai)를 참조하십시오.
 - **"번역된 영어" 품질 격차.** 많은 범용 LLM이 아랍어 지원을 주장하지만 주로 번역된 영어 데이터로 미세 조정되었습니다. 아랍어의 토큰화는 비효율적일 수 있습니다(토크나이저가 아랍어 단어를 여러 작은 조각으로 나눌 수 있음). Jais 및 Falcon-H1-Arabic과 같은 진정한 이중 언어 모델은 아랍어 코퍼스로 네이티브로 훈련됩니다.
 - 아랍어 로컬 LLM 선택 결정 트리: 24 GB GPU에서 아랍어 품질은 Jais-3-32B(약 21 GB), 소비자용 GPU는 Jais-3-7B(약 5.6 GB), 다국어는 Qwen3-8B(약 5-6 GB), 가장 작은 다국어 선택지는 Gemma 3 4B(약 3 GB).
 - **1. Jais 3(7B / 32B) — 아랍어 네이티브 첫 번째 추천(Apache 2.0).** 개발사: MBZUAI의 Institute of Foundation Models(IFM)와 Inception42, Cerebras Systems 협력. 2026년 10월 출시되어 Jais 30B와 [Jais 2](https://huggingface.co/inception42/Jais-2-8B-Chat)(8B·70B 채팅, Apache 2.0, 2025년 12월, 계속 내려받을 수 있음)를 잇습니다. 라인업은 0.9B부터 375B(활성 
@@ -1141,7 +1141,7 @@
 - 둘 다 아부다비에서 나왔습니다. Jais 3(MBZUAI/Inception42)는 0.9B부터 375B MoE까지 Apache 2.0 가중치를 내려받을 수 있어 자체 하드웨어에서 실행됩니다. Falcon-H1-Arabic(TII)은 3B, 7B, 34B의 하이브리드 Mamba-Transformer 계열로 공개 점수가 높지만 공개 가중치는 찾지 못했으며, TII의 Falcon Chat에서 사용할 수 있습니다.
 - Qwen3는 아랍어를 전반적으로 잘 지원합니다(119개 언어, 235B 모델이 HELM Arabic 오픈 웨이트 1위). 이 점수는 8B로 이어지지 않습니다. 자체 데이터로 Qwen3-8B와 Jais-3-7B를 비교하십시오. Jais는 아랍어 중심, Qwen3는 더 넓은 다국어 선택입니다.
 - ALLaM은 SDAIA에서 시작해 현재 HUMAIN 산하에 있는 아랍어 중심의 사우디 모델 계열입니다. ALLaM-7B-Instruct-preview는 Hugging Face에 Apache 2.0으로 표시되어 상업적 사용이 가능하며, 도입 전에 모델 카드를 확인하십시오. HUMAIN Chat을 구동하는 34B의 공개 가중치는 찾지 못했으므로 접근은 HUMAIN에 문의하십시오.
-- Jais 3(MBZUAI/Inception42, 아부다비)는 가중치를 내려받을 수 있는 UAE 개발 선택지로 온프레미스에 배포할 수 있습니다. Falcon-H1-Arabic도 UAE에서 개발되었지만 공개 가중치는 찾지 못했습니다. 정부 기관이 무엇을 쓸 수 있는지는 조달 규정과 보안 심사가 결정합니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)를 참조하십시오.
+- Jais 3(MBZUAI/Inception42, 아부다비)는 가중치를 내려받을 수 있는 UAE 개발 선택지로 온프레미스에 배포할 수 있습니다. Falcon-H1-Arabic도 UAE에서 개발되었지만 공개 가중치는 찾지 못했습니다. 정부 기관이 무엇을 쓸 수 있는지는 조달 규정과 보안 심사가 결정합니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai)를 참조하십시오.
 - 기본 시스템 프롬프트: "أجب باللغة العربية الفصحى"(현대 표준 아랍어로 답하세요). 걸프 아랍어(에미리트, 사우디, 쿠웨이트)의 경우, 시스템 프롬프트에 예시 방언 구문을 추가하거나 도메인 데이터로 미세 조정하십시오. MSA가 가장 잘 지원되며, 품질은 모델마다 다르고 특히 방언에서 차이가 큽니다. 프로덕션 품질을 가정하기 전에 5-10개의 예시 방언 쿼리로 구체적으로 테스트하십시오.
 - 자체 아랍어 데이터로 Jais를 파인튜닝할 수 있습니까?
 - 네. Jais 3는 Apache 2.0이라 파인튜닝이 허용됩니다. 아키텍처 지원 여부를 확인한 뒤 Unsloth나 PEFT 라이브러리로 LoRA 또는 QLoRA를 사용하십시오. Falcon-H1-Arabic은 파인튜닝할 공개 가중치가 없습니다. 학습 데이터를 온프레미스에 두면 국외 이전 위험이 줄지만, 규정 준수는 적법 근거와 보호 조치에도 달려 있습니다.

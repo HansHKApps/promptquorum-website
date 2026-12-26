@@ -373,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local Voice and Speech Tools Compared](/power-local-llm/local-llm-voice-audio-compared) — text-to-speech, speech-to-text and voice agents side by side.',
           '[Whisper.cpp Review](/power-local-llm/whisper-cpp-review) — the C++ Whisper engine that TranscriptionSuite can also use.',
-          '[Build a Local Voice Assistant](/power-local-llm/build-local-voice-assistant-2026) — wiring speech-to-text into a voice assistant.',
+          '[Build a Local Voice Assistant](/power-local-llm/build-local-voice-assistant) — wiring speech-to-text into a voice assistant.',
           '[Local Multimodal Pipeline: Voice, Vision and Text](/power-local-llm/local-multimodal-pipeline-voice-vision-text) — combining local speech and vision models.',
           '[The Complete Local LLM Software Directory](/directory) — a broader directory of local AI tools across platforms.',
         ],
@@ -741,7 +741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Lokale Sprach- und Audio-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared) — Sprachausgabe, Spracherkennung und Sprachagenten nebeneinander.',
           '[Whisper.cpp Rezension](/de/power-local-llm/whisper-cpp-review) — die C++-Whisper-Engine, die TranscriptionSuite ebenfalls nutzen kann.',
-          '[Einen lokalen Sprachassistenten bauen](/de/power-local-llm/build-local-voice-assistant-2026) — Spracherkennung in einen Sprachassistenten einbinden.',
+          '[Einen lokalen Sprachassistenten bauen](/de/power-local-llm/build-local-voice-assistant) — Spracherkennung in einen Sprachassistenten einbinden.',
           '[Lokale multimodale Pipeline: Sprache, Bild und Text](/de/power-local-llm/local-multimodal-pipeline-voice-vision-text) — lokale Sprach- und Bildmodelle kombinieren.',
           '[Das vollständige Verzeichnis lokaler LLM-Software](/de/directory) — ein breiteres Verzeichnis lokaler KI-Werkzeuge für alle Plattformen.',
         ],
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Outils vocaux locaux comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — synthèse vocale, reconnaissance vocale et agents vocaux côte à côte.',
           '[Test de Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — le moteur Whisper en C++ que TranscriptionSuite peut aussi utiliser.',
-          '[Créer un assistant vocal local](/fr/power-local-llm/build-local-voice-assistant-2026) — intégrer la reconnaissance vocale à un assistant vocal.',
+          '[Créer un assistant vocal local](/fr/power-local-llm/build-local-voice-assistant) — intégrer la reconnaissance vocale à un assistant vocal.',
           '[Pipeline multimodal local : voix, vision et texte](/fr/power-local-llm/local-multimodal-pipeline-voice-vision-text) — combiner modèles vocaux et visuels locaux.',
           '[L’annuaire complet des logiciels de LLM locaux](/fr/directory) — un annuaire plus large d’outils d’IA locale pour toutes les plateformes.',
         ],
@@ -1477,7 +1477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[ローカル音声ツール比較](/ja/power-local-llm/local-llm-voice-audio-compared) — 音声合成、音声認識、音声エージェントを並べて比較。',
           '[Whisper.cppレビュー](/ja/power-local-llm/whisper-cpp-review) — TranscriptionSuiteも利用できるC++版Whisperエンジン。',
-          '[ローカル音声アシスタントの作り方](/ja/power-local-llm/build-local-voice-assistant-2026) — 音声認識を音声アシスタントに組み込む方法。',
+          '[ローカル音声アシスタントの作り方](/ja/power-local-llm/build-local-voice-assistant) — 音声認識を音声アシスタントに組み込む方法。',
           '[ローカルのマルチモーダルパイプライン：音声・画像・テキスト](/ja/power-local-llm/local-multimodal-pipeline-voice-vision-text) — ローカルの音声モデルと画像モデルを組み合わせる。',
           '[ローカルLLMソフトウェア完全ディレクトリ](/ja/directory) — 全プラットフォームのローカルAIツールを集めた幅広いディレクトリ。',
         ],
@@ -1845,7 +1845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[本地语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 文字转语音、语音转文字和语音智能体并排对比。',
           '[Whisper.cpp评测](/zh/power-local-llm/whisper-cpp-review) — TranscriptionSuite也能使用的C++版Whisper引擎。',
-          '[搭建本地语音助手](/zh/power-local-llm/build-local-voice-assistant-2026) — 把语音转文字接入语音助手。',
+          '[搭建本地语音助手](/zh/power-local-llm/build-local-voice-assistant) — 把语音转文字接入语音助手。',
           '[本地多模态管线：语音、视觉与文本](/zh/power-local-llm/local-multimodal-pipeline-voice-vision-text) — 组合本地语音和视觉模型。',
           '[本地LLM软件完整目录](/zh/directory) — 涵盖各平台本地AI工具的更广泛目录。',
         ],
@@ -2213,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Herramientas de voz y audio locales comparadas](/es/power-local-llm/local-llm-voice-audio-compared) — texto a voz, voz a texto y agentes de voz, lado a lado.',
           '[Reseña de Whisper.cpp](/es/power-local-llm/whisper-cpp-review) — el motor Whisper en C++ que TranscriptionSuite también puede usar.',
-          '[Crear un asistente de voz local](/es/power-local-llm/build-local-voice-assistant-2026) — integrar la voz a texto en un asistente de voz.',
+          '[Crear un asistente de voz local](/es/power-local-llm/build-local-voice-assistant) — integrar la voz a texto en un asistente de voz.',
           '[Canalización multimodal local: voz, visión y texto](/es/power-local-llm/local-multimodal-pipeline-voice-vision-text) — combinar modelos locales de voz y visión.',
           '[El directorio completo de software de LLM locales](/es/directory) — un directorio más amplio de herramientas de IA local para todas las plataformas.',
         ],
@@ -2581,7 +2581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Ferramentas locais de voz e áudio comparadas](/pt/power-local-llm/local-llm-voice-audio-compared) — texto para voz, voz para texto e agentes de voz lado a lado.',
           '[Análise do Whisper.cpp](/pt/power-local-llm/whisper-cpp-review) — o motor Whisper em C++ que o TranscriptionSuite também pode usar.',
-          '[Criar um assistente de voz local](/pt/power-local-llm/build-local-voice-assistant-2026) — integrar voz para texto em um assistente de voz.',
+          '[Criar um assistente de voz local](/pt/power-local-llm/build-local-voice-assistant) — integrar voz para texto em um assistente de voz.',
           '[Pipeline multimodal local: voz, visão e texto](/pt/power-local-llm/local-multimodal-pipeline-voice-vision-text) — combinar modelos locais de voz e visão.',
           '[O diretório completo de software de LLM local](/pt/directory) — um diretório mais amplo de ferramentas de IA local para todas as plataformas.',
         ],
@@ -2949,7 +2949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مقارنة أدوات الصوت والكلام المحلية](/ar/power-local-llm/local-llm-voice-audio-compared) — تحويل النص إلى كلام والكلام إلى نص ووكلاء الصوت جنبًا إلى جنب.',
           '[مراجعة Whisper.cpp](/ar/power-local-llm/whisper-cpp-review) — محرك Whisper بلغة C++ الذي يستطيع TranscriptionSuite استخدامه أيضًا.',
-          '[بناء مساعد صوتي محلي](/ar/power-local-llm/build-local-voice-assistant-2026) — دمج تحويل الكلام إلى نص في مساعد صوتي.',
+          '[بناء مساعد صوتي محلي](/ar/power-local-llm/build-local-voice-assistant) — دمج تحويل الكلام إلى نص في مساعد صوتي.',
           '[خط معالجة محلي متعدد الوسائط: صوت ورؤية ونص](/ar/power-local-llm/local-multimodal-pipeline-voice-vision-text) — الجمع بين نماذج الصوت والرؤية المحلية.',
           '[الدليل الكامل لبرمجيات LLM المحلية](/ar/directory) — دليل أوسع لأدوات الذكاء الاصطناعي المحلية لجميع المنصات.',
         ],
@@ -3317,7 +3317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[로컬 음성·오디오 도구 비교](/ko/power-local-llm/local-llm-voice-audio-compared) — 음성 합성, 음성 인식, 음성 에이전트를 나란히 비교합니다.',
           '[Whisper.cpp 리뷰](/ko/power-local-llm/whisper-cpp-review) — TranscriptionSuite도 쓸 수 있는 C++ Whisper 엔진.',
-          '[로컬 음성 어시스턴트 만들기](/ko/power-local-llm/build-local-voice-assistant-2026) — 음성 인식을 음성 어시스턴트에 연결하는 방법.',
+          '[로컬 음성 어시스턴트 만들기](/ko/power-local-llm/build-local-voice-assistant) — 음성 인식을 음성 어시스턴트에 연결하는 방법.',
           '[로컬 멀티모달 파이프라인: 음성, 비전, 텍스트](/ko/power-local-llm/local-multimodal-pipeline-voice-vision-text) — 로컬 음성 모델과 비전 모델 결합하기.',
           '[로컬 LLM 소프트웨어 전체 디렉터리](/ko/directory) — 모든 플랫폼의 로컬 AI 도구를 모은 폭넓은 디렉터리.',
         ],

@@ -26,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nextStep: {
         text: 'Decided on a model? Here\'s how to run Qwen locally, step by step.',
         label: 'Run Qwen Locally — Full Setup Guide →',
-        href: '/local-llms/run-qwen-locally-guide-2026',
+        href: '/local-llms/run-qwen-locally-guide',
       },
       quickAnswerTop: {
         en: {
@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Family': 'Mistral', 'Developer': 'Mistral AI', 'Current Releases': 'Small 3.1 (24B), Small 4 (119B), Devstral Small 2 (agentic), Codestral 22B (FIM/IDE)', 'Licence': 'Apache 2.0 (most sizes)' },
           ],
           columns: ['Family', 'Developer', 'Current Releases', 'Licence'],
-          content: 'Previous generation models (Qwen3, Llama 3.3) remain available on Ollama and are still widely used. This comparison focuses on current-generation models. Ready to run one? [Full Qwen local setup guide →](/local-llms/run-qwen-locally-guide-2026)',
+          content: 'Previous generation models (Qwen3, Llama 3.3) remain available on Ollama and are still widely used. This comparison focuses on current-generation models. Ready to run one? [Full Qwen local setup guide →](/local-llms/run-qwen-locally-guide)',
         },
         benchmarks: {
           id: 'benchmark-comparison',
@@ -297,7 +297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Related Reading',
           items: [
-            '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) -- Overall ranking of current best models',
+            '[Best Local LLMs 2026](/local-llms/best-local-llms) -- Overall ranking of current best models',
             '[Best Beginner Local LLM Models](/local-llms/best-beginner-local-llm-models) -- Foundation models for new users',
             '[How to Install Ollama](/local-llms/how-to-install-ollama) -- Getting started with any model',
             '[LLM Quantization Explained](/local-llms/llm-quantization-explained) -- Understanding model formats',
@@ -499,7 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nextStep: {
         text: '¿Ya elegiste tu modelo? Aquí tienes cómo ejecutar Qwen en local, paso a paso.',
         label: 'Ejecutar Qwen en local — Guía de configuración completa →',
-        href: '/local-llms/run-qwen-locally-guide-2026',
+        href: '/local-llms/run-qwen-locally-guide',
       },
       quickAnswerTop: {
         es: {
@@ -620,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Familia': 'Mistral', 'Desarrollador': 'Mistral AI', 'Versiones actuales': 'Small 3.1 (24B), Small 4 (119B), Devstral Small 2 (agentivo), Codestral 22B (FIM/IDE)', 'Licencia': 'Apache 2.0 (mayoría de tamaños)' },
           ],
           columns: ['Familia', 'Desarrollador', 'Versiones actuales', 'Licencia'],
-          content: 'Los modelos de generación anterior (Qwen3, Llama 3.3) siguen disponibles en Ollama y se usan ampliamente. Esta comparativa se centra en los modelos de generación actual. ¿Listo para ejecutar uno? [Guía completa de configuración local de Qwen →](/es/local-llms/run-qwen-locally-guide-2026)',
+          content: 'Los modelos de generación anterior (Qwen3, Llama 3.3) siguen disponibles en Ollama y se usan ampliamente. Esta comparativa se centra en los modelos de generación actual. ¿Listo para ejecutar uno? [Guía completa de configuración local de Qwen →](/es/local-llms/run-qwen-locally-guide)',
         },
         benchmarks: {
           id: 'benchmark-comparison',
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Lecturas relacionadas',
           items: [
-            '[Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) -- Ranking general de los mejores modelos actuales',
+            '[Mejores LLM locales 2026](/es/local-llms/best-local-llms) -- Ranking general de los mejores modelos actuales',
             '[Mejores modelos LLM locales para principiantes](/es/local-llms/best-beginner-local-llm-models) -- Modelos base para nuevos usuarios',
             '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- Primeros pasos con cualquier modelo',
             '[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) -- Entendiendo los formatos de modelos',
@@ -972,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nextStep: {
         text: 'هل اخترت نموذجك بالفعل؟ إليك كيفية تشغيل Qwen محليًا، خطوة بخطوة.',
         label: 'تشغيل Qwen محليًا — دليل إعداد كامل ←',
-        href: '/local-llms/run-qwen-locally-guide-2026',
+        href: '/local-llms/run-qwen-locally-guide',
       },
       quickAnswerTop: {
         ar: {
@@ -1045,7 +1045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Familia': 'Mistral', 'Desarrollador': 'Mistral AI', 'Versiones actuales': 'Small 3.1 (24B)، Devstral Small 2 (بالوكلاء)، Codestral 22B (FIM/IDE)', 'Licencia': 'Apache 2.0 (معظم الأحجام)' },
           ],
           columns: ['Familia', 'Desarrollador', 'Versiones actuales', 'Licencia'],
-          content: 'لا تزال نماذج الجيل السابق (Qwen3، Llama 3.3) متاحة في Ollama وتُستخدم على نطاق واسع. تركّز هذه المقارنة على نماذج الجيل الحالي. هل أنت مستعد لتشغيل أحدها؟ [دليل إعداد محلي كامل لـ Qwen ←](/ar/local-llms/run-qwen-locally-guide-2026)',
+          content: 'لا تزال نماذج الجيل السابق (Qwen3، Llama 3.3) متاحة في Ollama وتُستخدم على نطاق واسع. تركّز هذه المقارنة على نماذج الجيل الحالي. هل أنت مستعد لتشغيل أحدها؟ [دليل إعداد محلي كامل لـ Qwen ←](/ar/local-llms/run-qwen-locally-guide)',
         },
         benchmarks: {
           id: 'benchmark-comparison',
@@ -1195,7 +1195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'قراءات ذات صلة',
           items: [
-            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) -- ترتيب عام لأفضل النماذج الحالية',
+            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) -- ترتيب عام لأفضل النماذج الحالية',
             '[أفضل نماذج LLM المحلية للمبتدئين](/ar/local-llms/best-beginner-local-llm-models) -- نماذج أساسية للمستخدمين الجدد',
             '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- الخطوات الأولى مع أي نموذج',
             '[تكميم نماذج LLM موضّحًا](/ar/local-llms/llm-quantization-explained) -- فهم تنسيقات النماذج',
@@ -1461,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Família': 'Mistral', 'Desenvolvedor': 'Mistral AI', 'Versões atuais': 'Small 3.1 (24B), Small 4 (119B), Devstral Small 2 (agêntico), Codestral 22B (FIM/IDE)', 'Licença': 'Apache 2.0 (maioria dos tamanhos)' },
           ],
           columns: ['Família', 'Desenvolvedor', 'Versões atuais', 'Licença'],
-          content: 'Modelos da geração anterior (Qwen3, Llama 3.3) continuam disponíveis no Ollama e ainda são muito usados. Esta comparação foca nos modelos da geração atual. Pronto para rodar um? [Guia completo de instalação local do Qwen →](/pt/local-llms/run-qwen-locally-guide-2026)',
+          content: 'Modelos da geração anterior (Qwen3, Llama 3.3) continuam disponíveis no Ollama e ainda são muito usados. Esta comparação foca nos modelos da geração atual. Pronto para rodar um? [Guia completo de instalação local do Qwen →](/pt/local-llms/run-qwen-locally-guide)',
         },
         benchmarks: {
           id: 'benchmark-comparison',
@@ -1612,7 +1612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Leituras relacionadas',
           items: [
-            '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) -- Ranking geral dos melhores modelos atuais',
+            '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) -- Ranking geral dos melhores modelos atuais',
             '[Melhores modelos de LLM local para iniciantes](/pt/local-llms/best-beginner-local-llm-models) -- Modelos de base para quem está começando',
             '[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Primeiros passos com qualquer modelo',
             '[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) -- Entendendo os formatos dos modelos',
@@ -1741,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nextStep: {
         text: 'Modell ausgewählt? Hier erfahren Sie, wie Sie Qwen lokal ausführen, Schritt für Schritt.',
         label: 'Qwen lokal ausführen — Vollständiger Setup-Guide →',
-        href: '/local-llms/run-qwen-locally-guide-2026',
+        href: '/local-llms/run-qwen-locally-guide',
       },
       publishDate: '2026-04-04',
       dateModified: '2026-12-12',
@@ -1939,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Weiterführende Ressourcen',
           items: [
-            '[Beste Local LLMs 2026](/local-llms/best-local-llms-2026) -- Übergeordnete Bewertung der aktuell besten Modelle',
+            '[Beste Local LLMs 2026](/local-llms/best-local-llms) -- Übergeordnete Bewertung der aktuell besten Modelle',
             '[Beste Anfänger Local LLM Modelle](/local-llms/best-beginner-local-llm-models) -- Foundation-Modelle für neue Benutzer',
             '[Ollama installieren](/local-llms/how-to-install-ollama) -- Erste Schritte mit jedem Modell',
             '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- Modelformate verstehen',
@@ -2073,7 +2073,7 @@ schema: {
       nextStep: {
         text: 'Vous avez choisi un modèle ? Voici comment exécuter Qwen en local, étape par étape.',
         label: 'Exécuter Qwen en local — Guide complet →',
-        href: '/local-llms/run-qwen-locally-guide-2026',
+        href: '/local-llms/run-qwen-locally-guide',
       },
       readTime: '13 min de lecture',
       educationalLevel: 'Advanced',
@@ -2246,7 +2246,7 @@ schema: {
           id: 'related-reading',
           title: 'Lectures connexes',
           items: [
-            '[Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms-2026) — Classement complet des modèles actuels',
+            '[Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms) — Classement complet des modèles actuels',
             '[Comment installer Ollama](/fr/local-llms/how-to-install-ollama) — Premiers pas sur tous les OS',
             '[Hardware guide LLM local](/fr/local-llms/local-llm-hardware-guide) — VRAM, formats, optimisations',
             '[Meilleurs LLMs pour codage 2026](/fr/local-llms/best-local-llms-for-coding) — Modèles optimisés codage',
@@ -2375,7 +2375,7 @@ schema: {
       nextStep: {
         text: 'モデルを決めましたか？Qwenをローカルで動かす方法をステップバイステップで解説します。',
         label: 'Qwenをローカルで実行 — 完全セットアップガイド →',
-        href: '/local-llms/run-qwen-locally-guide-2026',
+        href: '/local-llms/run-qwen-locally-guide',
       },
       publishDate: '2026-04-04',
       dateModified: '2026-12-12',
@@ -2553,7 +2553,7 @@ schema: {
           id: 'related-reading',
           title: '関連読書',
           items: [
-            '[最高のLocal LLMs 2026](/local-llms/best-local-llms-2026) -- 現在の最高のモデルの全体的なランキング',
+            '[最高のLocal LLMs 2026](/local-llms/best-local-llms) -- 現在の最高のモデルの全体的なランキング',
             '[最高の初心者Local LLMモデル](/local-llms/best-beginner-local-llm-models) -- 新しいユーザーのための基礎モデル',
             '[Ollamaをインストール方法](/local-llms/how-to-install-ollama) -- 任意のモデルで始める',
             '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- モデルフォーマットの理解',
@@ -2677,7 +2677,7 @@ schema: {
       nextStep: {
         text: '决定好模型了？这里是逐步在本地运行Qwen的方法。',
         label: '在本地运行Qwen — 完整设置指南 →',
-        href: '/local-llms/run-qwen-locally-guide-2026',
+        href: '/local-llms/run-qwen-locally-guide',
       },
       publishDate: '2026-04-04',
       dateModified: '2026-12-12',
@@ -2855,7 +2855,7 @@ schema: {
           id: 'related-reading',
           title: '相关阅读',
           items: [
-            '[最佳本地LLMs 2026](/local-llms/best-local-llms-2026) -- 当前最佳模型的总体排名',
+            '[最佳本地LLMs 2026](/local-llms/best-local-llms) -- 当前最佳模型的总体排名',
             '[最佳初学者本地LLM模型](/local-llms/best-beginner-local-llm-models) -- 新用户的基础模型',
             '[如何安装Ollama](/local-llms/how-to-install-ollama) -- 任何模型的入门指南',
             '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- 理解模型格式',
@@ -2987,7 +2987,7 @@ schema: {
       nextStep: {
         text: '모델을 결정하셨나요? Qwen을 로컬에서 실행하는 방법을 단계별로 안내합니다.',
         label: 'Qwen 로컬 실행 — 전체 설치 가이드 →',
-        href: '/local-llms/run-qwen-locally-guide-2026',
+        href: '/local-llms/run-qwen-locally-guide',
       },
       quickAnswerTop: {
         ko: {
@@ -3059,7 +3059,7 @@ schema: {
             { 'Family': 'Mistral', 'Developer': 'Mistral AI', 'Current Releases': 'Small 3.1 (24B), Small 4 (119B), Devstral Small 2 (에이전틱), Codestral 22B (FIM/IDE)', 'Licence': 'Apache 2.0 (대부분의 크기)' },
           ],
           columns: ['Family', 'Developer', 'Current Releases', 'Licence'],
-          content: '이전 세대 모델(Qwen3, Llama 3.3)은 Ollama에서 계속 이용 가능하며 여전히 널리 사용됩니다. 이 비교는 현재 세대 모델에 중점을 둡니다. 실행 준비가 되셨나요? [Qwen 로컬 전체 설치 가이드 →](/ko/local-llms/run-qwen-locally-guide-2026)',
+          content: '이전 세대 모델(Qwen3, Llama 3.3)은 Ollama에서 계속 이용 가능하며 여전히 널리 사용됩니다. 이 비교는 현재 세대 모델에 중점을 둡니다. 실행 준비가 되셨나요? [Qwen 로컬 전체 설치 가이드 →](/ko/local-llms/run-qwen-locally-guide)',
         },
         benchmarks: {
           id: 'benchmark-comparison',
@@ -3209,7 +3209,7 @@ schema: {
           id: 'related-reading',
           title: '관련 자료',
           items: [
-            '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 현재 최고 모델의 전체 순위',
+            '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 현재 최고 모델의 전체 순위',
             '[최고의 입문자용 로컬 LLM 모델](/ko/local-llms/best-beginner-local-llm-models) — 새 사용자를 위한 기반 모델',
             '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 어느 모델이든 시작하기',
             '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — 모델 형식 이해',

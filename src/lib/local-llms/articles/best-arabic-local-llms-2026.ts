@@ -167,7 +167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Arabic is the native language of over 300 million speakers across the Gulf, Levant, and North Africa.** For enterprise AI in the UAE, Saudi Arabia, Qatar, Egypt, and beyond, Arabic-language quality is a practical requirement — not an afterthought.',
           '**MSA vs. dialectal Arabic.** Modern Standard Arabic (الفصحى / MSA) is the formal written standard used in media, government, and education. Regional dialects (Gulf, Egyptian, Levantine, Moroccan) differ substantially — a model trained only on MSA may misread Gulf dialect inputs. Enterprise use cases should test both.',
-          '**Data sovereignty is the second driver.** Gulf regulators (UAE PDPL, Saudi Arabia NDMO) restrict cross-border personal data transfers. Sending Arabic customer or patient data to US-hosted cloud APIs creates transfer risk. Running Arabic NLP locally means inference does not require sending that data abroad. See our [UAE PDPL data sovereignty guide](/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+          '**Data sovereignty is the second driver.** Gulf regulators (UAE PDPL, Saudi Arabia NDMO) restrict cross-border personal data transfers. Sending Arabic customer or patient data to US-hosted cloud APIs creates transfer risk. Running Arabic NLP locally means inference does not require sending that data abroad. See our [UAE PDPL data sovereignty guide](/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           '**"Translated-English" quality gap.** Many general-purpose LLMs claim Arabic support but were fine-tuned primarily on translated English data. Tokenization for Arabic can be inefficient (a tokenizer can split Arabic words into many small pieces). Truly bilingual models like Jais and Falcon-H1-Arabic are trained natively on Arabic corpora.',
         ],
       },
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which Arabic LLM is best for UAE government deployments?',
-            a: 'Jais 3 (MBZUAI/Inception42, Abu Dhabi) is the UAE-developed option with downloadable weights and can be deployed on-premise. Falcon-H1-Arabic is also UAE-developed, but we found no public weights. Procurement rules and security reviews decide what a government body may use. See our [UAE PDPL data sovereignty guide](/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+            a: 'Jais 3 (MBZUAI/Inception42, Abu Dhabi) is the UAE-developed option with downloadable weights and can be deployed on-premise. Falcon-H1-Arabic is also UAE-developed, but we found no public weights. Procurement rules and security reviews decide what a government body may use. See our [UAE PDPL data sovereignty guide](/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           },
           {
             q: 'How do I handle Gulf Arabic dialect vs. MSA in prompts?',
@@ -289,12 +289,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[UAE PDPL & Data Sovereignty: Running AI On-Premise for Compliance](/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — UAE data protection law and local AI compliance',
+          '[UAE PDPL & Data Sovereignty: Running AI On-Premise for Compliance](/local-llms/uae-pdpl-data-sovereignty-local-ai) — UAE data protection law and local AI compliance',
           '[Multilingual Local LLMs: Best Models for Non-English Languages](/local-llms/multilingual-local-llms) — Broader multilingual model comparison',
           '[Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) — On-premise deployment security',
           '[Ollama vs. LM Studio: Which Is Best?](/local-llms/ollama-vs-lm-studio) — Tool choice for Arabic model deployment',
           '[VRAM Calculator for Local LLMs](/local-llms/vram-calculator-local-llm) — Calculate hardware requirements',
-          '[ALLaM, AceGPT & the Best Saudi Arabic Local LLMs (2026)](/local-llms/best-saudi-arabic-local-llms-allam-2026) -- Saudi Arabic LLMs and ALLaM 2026',
+          '[ALLaM, AceGPT & the Best Saudi Arabic Local LLMs (2026)](/local-llms/best-saudi-arabic-local-llms-allam) -- Saudi Arabic LLMs and ALLaM 2026',
         ],
       },
       sources: {
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       'headline': 'Best Arabic Local LLMs: Jais, Falcon & Running Arabic AI On-Premise (2026)',
       'description': 'Jais 3, Qwen3, Fanar-2 and ALLaM compared for Arabic local AI. VRAM table, setup guide and quality evaluation benchmarks for on-premise deployment.',
-      'url': 'https://www.promptquorum.com/local-llms/best-arabic-local-llms-2026',
+      'url': 'https://www.promptquorum.com/local-llms/best-arabic-local-llms',
       'datePublished': '2026-06-14',
       'dateModified': '2026-12-12',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**العربية هي اللغة الأم لأكثر من 300 مليون متحدث عبر الخليج وبلاد الشام وشمال إفريقيا.** بالنسبة للذكاء الاصطناعي المؤسسي في الإمارات والسعودية وقطر ومصر وما بعدها، تُعد جودة اللغة العربية متطلبًا عمليًا — لا أمرًا ثانويًا.',
           '**MSA مقابل العربية العامية.** اللغة العربية الفصحى (الفصحى / MSA) هي المعيار الكتابي الرسمي المستخدم في الإعلام والحكومة والتعليم. تختلف اللهجات الإقليمية (الخليجية والمصرية والشامية والمغربية) اختلافًا كبيرًا — فالنموذج المُدرَّب على الفصحى فقط قد يسيء فهم مدخلات اللهجة الخليجية. ينبغي لحالات الاستخدام المؤسسية اختبار الاثنين.',
-          '**السيادة على البيانات هي الدافع الثاني.** تُقيّد الجهات التنظيمية الخليجية (PDPL الإماراتي، NDMO السعودي) نقل البيانات الشخصية عبر الحدود. إرسال بيانات العملاء أو المرضى العربية إلى واجهات برمجة تطبيقات سحابية مستضافة في الولايات المتحدة يُنشئ مخاطر نقل. وعند تشغيل معالجة اللغة العربية محليًا لا يتطلب الاستدلال إرسال تلك البيانات إلى الخارج. راجع [دليل السيادة على البيانات وPDPL الإماراتي](/ar/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+          '**السيادة على البيانات هي الدافع الثاني.** تُقيّد الجهات التنظيمية الخليجية (PDPL الإماراتي، NDMO السعودي) نقل البيانات الشخصية عبر الحدود. إرسال بيانات العملاء أو المرضى العربية إلى واجهات برمجة تطبيقات سحابية مستضافة في الولايات المتحدة يُنشئ مخاطر نقل. وعند تشغيل معالجة اللغة العربية محليًا لا يتطلب الاستدلال إرسال تلك البيانات إلى الخارج. راجع [دليل السيادة على البيانات وPDPL الإماراتي](/ar/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           '**فجوة جودة "الإنجليزية المترجمة".** تدّعي العديد من نماذج LLM للأغراض العامة دعم العربية لكنها ضُبطت بدقة بشكل أساسي على بيانات إنجليزية مترجمة. قد يكون ترميز العربية غير فعّال (قد يقسّم المُرمِّز الكلمات العربية إلى أجزاء صغيرة كثيرة). أما النماذج ثنائية اللغة حقًا مثل Jais وFalcon-H1-Arabic فقد دُرِّبت أصليًا على نصوص عربية.',
         ],
       },
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أفضل نموذج LLM عربي لعمليات النشر الحكومية الإماراتية؟',
-            a: 'يُعدّ Jais 3 (MBZUAI/Inception42، أبوظبي) الخيار المطوَّر في الإمارات ذا الأوزان القابلة للتنزيل ويمكن نشره داخل المؤسسة. وقد طُوِّر Falcon-H1-Arabic في الإمارات أيضًا، لكننا لم نعثر على أوزان عامة له. وتحدّد قواعد المشتريات ومراجعات الأمن ما يجوز للجهة الحكومية استخدامه. راجع [دليل السيادة على البيانات وPDPL الإماراتي](/ar/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+            a: 'يُعدّ Jais 3 (MBZUAI/Inception42، أبوظبي) الخيار المطوَّر في الإمارات ذا الأوزان القابلة للتنزيل ويمكن نشره داخل المؤسسة. وقد طُوِّر Falcon-H1-Arabic في الإمارات أيضًا، لكننا لم نعثر على أوزان عامة له. وتحدّد قواعد المشتريات ومراجعات الأمن ما يجوز للجهة الحكومية استخدامه. راجع [دليل السيادة على البيانات وPDPL الإماراتي](/ar/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           },
           {
             q: 'كيف أتعامل مع اللهجة العربية الخليجية مقابل الفصحى في الموجّهات؟',
@@ -660,12 +660,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[PDPL الإماراتي والسيادة على البيانات: تشغيل الذكاء الاصطناعي داخل المؤسسة للامتثال](/ar/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — قانون حماية البيانات الإماراتي وامتثال الذكاء الاصطناعي المحلي',
+          '[PDPL الإماراتي والسيادة على البيانات: تشغيل الذكاء الاصطناعي داخل المؤسسة للامتثال](/ar/local-llms/uae-pdpl-data-sovereignty-local-ai) — قانون حماية البيانات الإماراتي وامتثال الذكاء الاصطناعي المحلي',
           '[نماذج LLM المحلية متعددة اللغات: أفضل النماذج للغات غير الإنجليزية](/ar/local-llms/multilingual-local-llms) — مقارنة أوسع للنماذج متعددة اللغات',
           '[قائمة التحقق من أمان وخصوصية نماذج LLM المحلية](/ar/local-llms/local-llm-security-privacy-checklist) — أمان النشر داخل المؤسسة',
           '[Ollama مقابل LM Studio: أيهما الأفضل؟](/ar/local-llms/ollama-vs-lm-studio) — اختيار الأداة لنشر النموذج العربي',
           '[حاسبة VRAM لنماذج LLM المحلية](/ar/local-llms/vram-calculator-local-llm) — احسب متطلبات الأجهزة',
-          '[ALLaM وAceGPT وأفضل نماذج LLM العربية السعودية المحلية (2026)](/ar/local-llms/best-saudi-arabic-local-llms-allam-2026) -- نماذج LLM العربية السعودية و ALLaM 2026',
+          '[ALLaM وAceGPT وأفضل نماذج LLM العربية السعودية المحلية (2026)](/ar/local-llms/best-saudi-arabic-local-llms-allam) -- نماذج LLM العربية السعودية و ALLaM 2026',
         ],
       },
       sources: {
@@ -692,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       'headline': 'أفضل نماذج LLM العربية المحلية: Jais وFalcon وتشغيل الذكاء الاصطناعي العربي داخل المؤسسة (2026)',
       'description': 'مقارنة بين Jais 3 وQwen3 وFanar-2 وALLaM كذكاء اصطناعي عربي محلي. جدول VRAM ودليل الإعداد ومعايير تقييم الجودة للنشر داخل المؤسسة.',
-      'url': 'https://www.promptquorum.com/ar/local-llms/best-arabic-local-llms-2026',
+      'url': 'https://www.promptquorum.com/ar/local-llms/best-arabic-local-llms',
       'datePublished': '2026-06-14',
       'dateModified': '2026-12-12',
       'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
@@ -907,7 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Arabisch ist die Muttersprache von über 300 Millionen Sprechern am Golf, in der Levante und in Nordafrika.** Für Unternehmens-KI in den VAE, Saudi-Arabien, Katar, Ägypten und darüber hinaus ist die arabische Sprachqualität eine praktische Anforderung — kein nachträglicher Gedanke.',
           '**MSA vs. dialektales Arabisch.** Modernes Hocharabisch (الفصحى / MSA) ist der formelle Schriftstandard in Medien, Verwaltung und Bildung. Regionale Dialekte (Golf, Ägyptisch, Levantinisch, Marokkanisch) unterscheiden sich erheblich — ein nur auf MSA trainiertes Modell kann Golf-Dialekt-Eingaben falsch interpretieren. Unternehmensanwendungen sollten beides testen.',
-          '**Datensouveränität ist der zweite Treiber.** Regulierungsbehörden am Golf (UAE PDPL, Saudi-Arabien NDMO) schränken grenzüberschreitende Übermittlungen personenbezogener Daten ein. Das Senden arabischer Kunden- oder Patientendaten an in den USA gehostete Cloud-APIs schafft ein Übermittlungsrisiko. Beim lokalen Betrieb arabischer NLP müssen diese Daten für die Inferenz nicht ins Ausland übertragen werden. Siehe unseren [Leitfaden zur UAE-PDPL-Datensouveränität](/de/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+          '**Datensouveränität ist der zweite Treiber.** Regulierungsbehörden am Golf (UAE PDPL, Saudi-Arabien NDMO) schränken grenzüberschreitende Übermittlungen personenbezogener Daten ein. Das Senden arabischer Kunden- oder Patientendaten an in den USA gehostete Cloud-APIs schafft ein Übermittlungsrisiko. Beim lokalen Betrieb arabischer NLP müssen diese Daten für die Inferenz nicht ins Ausland übertragen werden. Siehe unseren [Leitfaden zur UAE-PDPL-Datensouveränität](/de/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           '**Qualitätslücke beim „übersetzten Englisch".** Viele Allzweck-LLMs behaupten, Arabisch zu unterstützen, wurden aber vorwiegend auf übersetzten englischen Daten feinabgestimmt. Die Tokenisierung für Arabisch kann ineffizient sein (ein Tokenizer kann arabische Wörter in viele kleine Teile zerlegen). Wirklich zweisprachige Modelle wie Jais und Falcon-H1-Arabic werden nativ auf arabischen Korpora trainiert.',
         ],
       },
@@ -1001,7 +1001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welches arabische LLM ist am besten für Behördeneinsätze in den VAE geeignet?',
-            a: 'Jais 3 (MBZUAI/Inception42, Abu Dhabi) ist die in den VAE entwickelte Option mit herunterladbaren Gewichten und lässt sich On-Premise betreiben. Falcon-H1-Arabic wurde ebenfalls in den VAE entwickelt, öffentliche Gewichte haben wir aber nicht gefunden. Was eine Behörde einsetzen darf, entscheiden Beschaffungsregeln und Sicherheitsprüfungen. Siehe unseren [Leitfaden zur UAE-PDPL-Datensouveränität](/de/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+            a: 'Jais 3 (MBZUAI/Inception42, Abu Dhabi) ist die in den VAE entwickelte Option mit herunterladbaren Gewichten und lässt sich On-Premise betreiben. Falcon-H1-Arabic wurde ebenfalls in den VAE entwickelt, öffentliche Gewichte haben wir aber nicht gefunden. Was eine Behörde einsetzen darf, entscheiden Beschaffungsregeln und Sicherheitsprüfungen. Siehe unseren [Leitfaden zur UAE-PDPL-Datensouveränität](/de/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           },
           {
             q: 'Wie gehe ich mit Golf-Arabisch-Dialekt vs. MSA in Prompts um?',
@@ -1029,12 +1029,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Lektüre',
         items: [
-          '[UAE PDPL & Datensouveränität: KI On-Premise für Compliance betreiben](/de/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — VAE-Datenschutzrecht und lokale KI-Compliance',
+          '[UAE PDPL & Datensouveränität: KI On-Premise für Compliance betreiben](/de/local-llms/uae-pdpl-data-sovereignty-local-ai) — VAE-Datenschutzrecht und lokale KI-Compliance',
           '[Multilinguale lokale LLMs: Beste Modelle für nicht-englische Sprachen](/de/local-llms/multilingual-local-llms) — Breiterer Vergleich multilingualer Modelle',
           '[Checkliste für Sicherheit und Datenschutz lokaler LLMs](/de/local-llms/local-llm-security-privacy-checklist) — Sicherheit bei der On-Premise-Bereitstellung',
           '[Ollama vs. LM Studio: Was ist am besten?](/de/local-llms/ollama-vs-lm-studio) — Werkzeugwahl für die Bereitstellung arabischer Modelle',
           '[VRAM-Rechner für lokale LLMs](/de/local-llms/vram-calculator-local-llm) — Hardwareanforderungen berechnen',
-          '[ALLaM, AceGPT & die besten saudischen arabischen lokalen LLMs (2026)](/de/local-llms/best-saudi-arabic-local-llms-allam-2026) -- Saudi-Arabische LLMs und ALLaM 2026',
+          '[ALLaM, AceGPT & die besten saudischen arabischen lokalen LLMs (2026)](/de/local-llms/best-saudi-arabic-local-llms-allam) -- Saudi-Arabische LLMs und ALLaM 2026',
         ],
       },
       sources: {
@@ -1063,7 +1063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       'headline': 'Beste arabische lokale LLMs: Jais, Falcon und arabische KI On-Premise betreiben (2026)',
       'description': 'Jais 3, Qwen3, Fanar-2 und ALLaM als lokale arabische KI im Vergleich. VRAM-Tabelle, Einrichtung und Benchmarks zur Qualitätsbewertung für den On-Premise-Betrieb.',
-      'url': 'https://www.promptquorum.com/de/local-llms/best-arabic-local-llms-2026',
+      'url': 'https://www.promptquorum.com/de/local-llms/best-arabic-local-llms',
       'datePublished': '2026-06-14',
       'dateModified': '2026-12-12',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1278,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**El árabe es la lengua nativa de más de 300 millones de hablantes en el Golfo, el Levante y el norte de África.** Para la IA empresarial en EAU, Arabia Saudí, Catar, Egipto y más allá, la calidad en lengua árabe es un requisito práctico, no algo secundario.',
           '**MSA vs. árabe dialectal.** El árabe estándar moderno (الفصحى / MSA) es el estándar escrito formal usado en los medios, el gobierno y la educación. Los dialectos regionales (del Golfo, egipcio, levantino, marroquí) difieren sustancialmente: un modelo entrenado solo con MSA puede malinterpretar entradas en dialecto del Golfo. Los casos de uso empresariales deberían probar ambos.',
-          '**La soberanía de datos es el segundo factor.** Los reguladores del Golfo (PDPL de EAU, NDMO de Arabia Saudí) restringen las transferencias transfronterizas de datos personales. Enviar datos de clientes o pacientes árabes a APIs en la nube alojadas en EE. UU. crea riesgo de transferencia. Al ejecutar NLP árabe en local, la inferencia no exige enviar esos datos al extranjero. Consulta nuestra [guía de soberanía de datos PDPL de EAU](/es/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+          '**La soberanía de datos es el segundo factor.** Los reguladores del Golfo (PDPL de EAU, NDMO de Arabia Saudí) restringen las transferencias transfronterizas de datos personales. Enviar datos de clientes o pacientes árabes a APIs en la nube alojadas en EE. UU. crea riesgo de transferencia. Al ejecutar NLP árabe en local, la inferencia no exige enviar esos datos al extranjero. Consulta nuestra [guía de soberanía de datos PDPL de EAU](/es/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           '**La brecha de calidad del "inglés traducido".** Muchos LLM de propósito general afirman tener soporte de árabe, pero fueron ajustados principalmente con datos de inglés traducido. La tokenización del árabe puede ser ineficiente (un tokenizador puede dividir las palabras árabes en muchos fragmentos pequeños). Los modelos verdaderamente bilingües como Jais y Falcon-H1-Arabic se entrenan de forma nativa con corpus en árabe.',
         ],
       },
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es el mejor LLM en árabe para despliegues gubernamentales de EAU?',
-            a: 'Jais 3 (MBZUAI/Inception42, Abu Dabi) es la opción desarrollada en EAU con pesos descargables y se puede desplegar on-premise. Falcon-H1-Arabic también se desarrolló en EAU, pero no encontramos pesos públicos. Las normas de contratación y las revisiones de seguridad deciden qué puede usar un organismo público. Consulta nuestra [guía de soberanía de datos PDPL de EAU](/es/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+            a: 'Jais 3 (MBZUAI/Inception42, Abu Dabi) es la opción desarrollada en EAU con pesos descargables y se puede desplegar on-premise. Falcon-H1-Arabic también se desarrolló en EAU, pero no encontramos pesos públicos. Las normas de contratación y las revisiones de seguridad deciden qué puede usar un organismo público. Consulta nuestra [guía de soberanía de datos PDPL de EAU](/es/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           },
           {
             q: '¿Cómo manejo el dialecto árabe del Golfo vs. MSA en los prompts?',
@@ -1400,12 +1400,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[PDPL de EAU y soberanía de datos: ejecutar IA on-premise para el cumplimiento](/es/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — Ley de protección de datos de EAU y cumplimiento de IA local',
+          '[PDPL de EAU y soberanía de datos: ejecutar IA on-premise para el cumplimiento](/es/local-llms/uae-pdpl-data-sovereignty-local-ai) — Ley de protección de datos de EAU y cumplimiento de IA local',
           '[LLM locales multilingües: mejores modelos para idiomas distintos del inglés](/es/local-llms/multilingual-local-llms) — Comparación más amplia de modelos multilingües',
           '[Lista de verificación de seguridad y privacidad de LLM locales](/es/local-llms/local-llm-security-privacy-checklist) — Seguridad del despliegue on-premise',
           '[Ollama vs. LM Studio: ¿cuál es mejor?](/es/local-llms/ollama-vs-lm-studio) — Elección de herramienta para el despliegue de modelos árabes',
           '[Calculadora de VRAM para LLM locales](/es/local-llms/vram-calculator-local-llm) — Calcula los requisitos de hardware',
-          '[ALLaM, AceGPT y los mejores LLM locales en árabe saudí (2026)](/es/local-llms/best-saudi-arabic-local-llms-allam-2026) -- LLMs árabe saudí y ALLaM 2026',
+          '[ALLaM, AceGPT y los mejores LLM locales en árabe saudí (2026)](/es/local-llms/best-saudi-arabic-local-llms-allam) -- LLMs árabe saudí y ALLaM 2026',
         ],
       },
       sources: {
@@ -1432,7 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       'headline': 'Mejores LLM locales en árabe: Jais, Falcon y ejecutar IA árabe on-premise (2026)',
       'description': 'Comparativa de Jais 3, Qwen3, Fanar-2 y ALLaM como IA local en árabe. Tabla de VRAM, guía de instalación y benchmarks de evaluación de calidad on-premise.',
-      'url': 'https://www.promptquorum.com/es/local-llms/best-arabic-local-llms-2026',
+      'url': 'https://www.promptquorum.com/es/local-llms/best-arabic-local-llms',
       'datePublished': '2026-06-14',
       'dateModified': '2026-12-12',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1648,7 +1648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**L\'arabe est la langue maternelle de plus de 300 millions de locuteurs dans le Golfe, le Levant et l\'Afrique du Nord.** Pour l\'IA d\'entreprise aux Émirats, en Arabie saoudite, au Qatar, en Égypte et ailleurs, la qualité en langue arabe est une exigence pratique — pas une réflexion après coup.',
           '**MSA vs. arabe dialectal.** L\'arabe standard moderne (الفصحى / MSA) est la norme formelle écrite utilisée dans les médias, l\'administration et l\'éducation. Les dialectes régionaux (du Golfe, égyptien, levantin, marocain) diffèrent considérablement — un modèle entraîné uniquement sur le MSA peut mal interpréter les entrées en dialecte du Golfe. Les cas d\'usage d\'entreprise doivent tester les deux.',
-          '**La souveraineté des données est le deuxième moteur.** Les régulateurs du Golfe (UAE PDPL, NDMO d\'Arabie saoudite) restreignent les transferts transfrontaliers de données personnelles. Envoyer des données arabes de clients ou de patients vers des API cloud hébergées aux États-Unis crée un risque de transfert. En exécutant le NLP arabe en local, l\'inférence n\'exige pas d\'envoyer ces données à l\'étranger. Consultez notre [guide de souveraineté des données UAE PDPL](/fr/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+          '**La souveraineté des données est le deuxième moteur.** Les régulateurs du Golfe (UAE PDPL, NDMO d\'Arabie saoudite) restreignent les transferts transfrontaliers de données personnelles. Envoyer des données arabes de clients ou de patients vers des API cloud hébergées aux États-Unis crée un risque de transfert. En exécutant le NLP arabe en local, l\'inférence n\'exige pas d\'envoyer ces données à l\'étranger. Consultez notre [guide de souveraineté des données UAE PDPL](/fr/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           '**L\'écart de qualité de l\'« anglais traduit ».** De nombreux LLM généralistes revendiquent un support arabe mais ont été affinés principalement sur des données anglaises traduites. La tokenisation de l\'arabe peut être inefficace (un tokeniseur peut découper les mots arabes en de nombreux petits fragments). Les modèles véritablement bilingues comme Jais et Falcon-H1-Arabic sont entraînés nativement sur des corpus arabes.',
         ],
       },
@@ -1742,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel LLM arabe est le meilleur pour les déploiements gouvernementaux aux Émirats ?',
-            a: 'Jais 3 (MBZUAI/Inception42, Abou Dabi) est l\'option développée aux Émirats avec des poids téléchargeables, déployable sur site. Falcon-H1-Arabic est aussi développé aux Émirats, mais nous n\'avons pas trouvé de poids publics. Les règles d\'achat et les audits de sécurité déterminent ce qu\'un organisme public peut utiliser. Consultez notre [guide de souveraineté des données UAE PDPL](/fr/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+            a: 'Jais 3 (MBZUAI/Inception42, Abou Dabi) est l\'option développée aux Émirats avec des poids téléchargeables, déployable sur site. Falcon-H1-Arabic est aussi développé aux Émirats, mais nous n\'avons pas trouvé de poids publics. Les règles d\'achat et les audits de sécurité déterminent ce qu\'un organisme public peut utiliser. Consultez notre [guide de souveraineté des données UAE PDPL](/fr/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           },
           {
             q: 'Comment gérer l\'arabe dialectal du Golfe vs. le MSA dans les invites ?',
@@ -1770,12 +1770,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[UAE PDPL et souveraineté des données : exécuter l\'IA sur site pour la conformité](/fr/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — Loi émirienne sur la protection des données et conformité de l\'IA locale',
+          '[UAE PDPL et souveraineté des données : exécuter l\'IA sur site pour la conformité](/fr/local-llms/uae-pdpl-data-sovereignty-local-ai) — Loi émirienne sur la protection des données et conformité de l\'IA locale',
           '[LLM locaux multilingues : meilleurs modèles pour les langues autres que l\'anglais](/fr/local-llms/multilingual-local-llms) — Comparaison plus large des modèles multilingues',
           '[Checklist de sécurité et de confidentialité des LLM locaux](/fr/local-llms/local-llm-security-privacy-checklist) — Sécurité du déploiement sur site',
           '[Ollama vs. LM Studio : lequel est le meilleur ?](/fr/local-llms/ollama-vs-lm-studio) — Choix d\'outil pour le déploiement de modèles arabes',
           '[Calculateur de VRAM pour LLM locaux](/fr/local-llms/vram-calculator-local-llm) — Calculez les besoins matériels',
-          '[ALLaM, AceGPT et les meilleurs LLM locaux en arabe saoudien (2026)](/fr/local-llms/best-saudi-arabic-local-llms-allam-2026) -- LLMs arabe saoudien et ALLaM 2026',
+          '[ALLaM, AceGPT et les meilleurs LLM locaux en arabe saoudien (2026)](/fr/local-llms/best-saudi-arabic-local-llms-allam) -- LLMs arabe saoudien et ALLaM 2026',
         ],
       },
       sources: {
@@ -1802,7 +1802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       'headline': 'Meilleurs LLM locaux arabophones : Jais, Falcon et exécution de l\'IA arabe sur site (2026)',
       'description': 'Jais 3, Qwen3, Fanar-2 et ALLaM comparés comme IA locale en arabe. Tableau VRAM, guide d\'installation et benchmarks d\'évaluation pour le déploiement sur site.',
-      'url': 'https://www.promptquorum.com/fr/local-llms/best-arabic-local-llms-2026',
+      'url': 'https://www.promptquorum.com/fr/local-llms/best-arabic-local-llms',
       'datePublished': '2026-06-14',
       'dateModified': '2026-12-12',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -2017,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**アラビア語は湾岸地域、レバント、北アフリカにわたる3億人以上の話者の母語です。** UAE、サウジアラビア、カタール、エジプトなどでのエンタープライズAIにとって、アラビア語の品質は実用上の要件であり、後回しにできるものではありません。',
           '**MSA対方言アラビア語。** 現代標準アラビア語（الفصحى / MSA）はメディア、政府、教育で使われる正式な書き言葉の標準です。地域方言（湾岸、エジプト、レバント、モロッコ）は大きく異なり — MSAのみで訓練されたモデルは湾岸方言の入力を誤読することがあります。エンタープライズのユースケースでは両方をテストすべきです。',
-          '**データ主権が2番目の推進力です。** 湾岸地域の規制当局（UAE PDPL、サウジアラビアNDMO）は国境を越えた個人データの移転を制限しています。アラビア語の顧客データや患者データを米国でホストされたクラウドAPIに送ると移転リスクが生じます。アラビア語NLPをローカルで実行すれば、推論のためにそのデータを国外へ送る必要がなくなります。当社の[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)をご覧ください。',
+          '**データ主権が2番目の推進力です。** 湾岸地域の規制当局（UAE PDPL、サウジアラビアNDMO）は国境を越えた個人データの移転を制限しています。アラビア語の顧客データや患者データを米国でホストされたクラウドAPIに送ると移転リスクが生じます。アラビア語NLPをローカルで実行すれば、推論のためにそのデータを国外へ送る必要がなくなります。当社の[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai)をご覧ください。',
           '**「翻訳英語」の品質ギャップ。** 多くの汎用LLMはアラビア語サポートを謳いますが、主に翻訳された英語データでファインチューニングされたものです。アラビア語のトークン化は非効率になり得ます（トークナイザーがアラビア語の単語を多数の小さな断片に分割することがあります）。JaisやFalcon-H1-Arabicのような真にバイリンガルなモデルは、アラビア語コーパスでネイティブに訓練されています。',
         ],
       },
@@ -2111,7 +2111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'UAE政府のデプロイにはどのアラビア語LLMが最適ですか？',
-            a: 'Jais 3（MBZUAI/Inception42、アブダビ）は、重みをダウンロードできるUAE開発の選択肢で、オンプレミスに導入できます。Falcon-H1-ArabicもUAE開発ですが、公開重みは見つかりませんでした。政府機関が使えるものは調達規則とセキュリティ審査で決まります。[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)もご覧ください。',
+            a: 'Jais 3（MBZUAI/Inception42、アブダビ）は、重みをダウンロードできるUAE開発の選択肢で、オンプレミスに導入できます。Falcon-H1-ArabicもUAE開発ですが、公開重みは見つかりませんでした。政府機関が使えるものは調達規則とセキュリティ審査で決まります。[UAE PDPLデータ主権ガイド](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai)もご覧ください。',
           },
           {
             q: 'プロンプトで湾岸アラビア語方言とMSAをどう扱えばよいですか？',
@@ -2139,12 +2139,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[UAE PDPLとデータ主権：コンプライアンスのためのAIオンプレミス実行](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — UAEデータ保護法とローカルAIのコンプライアンス',
+          '[UAE PDPLとデータ主権：コンプライアンスのためのAIオンプレミス実行](/ja/local-llms/uae-pdpl-data-sovereignty-local-ai) — UAEデータ保護法とローカルAIのコンプライアンス',
           '[多言語ローカルLLM：非英語言語に最適なモデル](/ja/local-llms/multilingual-local-llms) — より広範な多言語モデルの比較',
           '[ローカルLLMのセキュリティとプライバシーのチェックリスト](/ja/local-llms/local-llm-security-privacy-checklist) — オンプレミスデプロイのセキュリティ',
           '[Ollama対LM Studio：どちらがベスト？](/ja/local-llms/ollama-vs-lm-studio) — アラビア語モデルデプロイのツール選び',
           '[ローカルLLM向けVRAM計算ツール](/ja/local-llms/vram-calculator-local-llm) — ハードウェア要件を計算',
-          '[ALLaM、AceGPT、そしてサウジアラビアの最良のアラビア語ローカルLLM (2026年)](/ja/local-llms/best-saudi-arabic-local-llms-allam-2026) -- サウジアラビアのLLMとALLaM 2026',
+          '[ALLaM、AceGPT、そしてサウジアラビアの最良のアラビア語ローカルLLM (2026年)](/ja/local-llms/best-saudi-arabic-local-llms-allam) -- サウジアラビアのLLMとALLaM 2026',
         ],
       },
       sources: {
@@ -2173,7 +2173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       'headline': 'ベストなアラビア語対応ローカルLLM：Jais、Falcon、オンプレミスでのアラビア語AI実行（2026）',
       'description': 'アラビア語ローカルAIとしてJais 3、Qwen3、Fanar-2、ALLaMを比較。VRAM表、設定ガイド、オンプレミス向けの品質評価ベンチマーク。',
-      'url': 'https://www.promptquorum.com/ja/local-llms/best-arabic-local-llms-2026',
+      'url': 'https://www.promptquorum.com/ja/local-llms/best-arabic-local-llms',
       'datePublished': '2026-06-14',
       'dateModified': '2026-12-12',
       'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
@@ -2388,7 +2388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O árabe é o idioma nativo de mais de 300 milhões de falantes no Golfo, no Levante e no Norte da África.** Para IA empresarial nos Emirados, Arábia Saudita, Catar, Egito e além, a qualidade em árabe é um requisito prático — não algo secundário.',
           '**MSA vs. árabe dialetal.** O árabe padrão moderno (الفصحى / MSA) é o padrão escrito formal usado na mídia, no governo e na educação. Os dialetos regionais (do Golfo, egípcio, levantino, marroquino) diferem substancialmente — um modelo treinado apenas em MSA pode interpretar mal entradas em dialeto do Golfo. Casos de uso empresariais devem testar ambos.',
-          '**A soberania de dados é o segundo fator.** Os reguladores do Golfo (UAE PDPL, NDMO da Arábia Saudita) restringem transferências transfronteiriças de dados pessoais. Enviar dados de clientes ou pacientes em árabe para APIs em nuvem hospedadas nos EUA cria risco de transferência. Com NLP em árabe rodando localmente, a inferência não exige enviar esses dados para fora do país. Veja nosso [guia de soberania de dados da UAE PDPL](/pt/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+          '**A soberania de dados é o segundo fator.** Os reguladores do Golfo (UAE PDPL, NDMO da Arábia Saudita) restringem transferências transfronteiriças de dados pessoais. Enviar dados de clientes ou pacientes em árabe para APIs em nuvem hospedadas nos EUA cria risco de transferência. Com NLP em árabe rodando localmente, a inferência não exige enviar esses dados para fora do país. Veja nosso [guia de soberania de dados da UAE PDPL](/pt/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           '**Lacuna de qualidade do "inglês traduzido".** Muitos LLMs de uso geral afirmam ter suporte ao árabe, mas foram ajustados principalmente em dados de inglês traduzido. A tokenização para o árabe pode ser ineficiente (um tokenizador pode dividir palavras árabes em muitos pedaços pequenos). Modelos verdadeiramente bilíngues como Jais e Falcon-H1-Arabic são treinados nativamente em corpora em árabe.',
         ],
       },
@@ -2482,7 +2482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual LLM em árabe é o melhor para implantações governamentais dos Emirados?',
-            a: 'O Jais 3 (MBZUAI/Inception42, Abu Dhabi) é a opção desenvolvida nos Emirados com pesos para baixar e pode ser implantado on-premise. O Falcon-H1-Arabic também foi desenvolvido nos Emirados, mas não encontramos pesos públicos. Regras de compras e revisões de segurança definem o que um órgão público pode usar. Veja nosso [guia de soberania de dados da UAE PDPL](/pt/local-llms/uae-pdpl-data-sovereignty-local-ai-2026).',
+            a: 'O Jais 3 (MBZUAI/Inception42, Abu Dhabi) é a opção desenvolvida nos Emirados com pesos para baixar e pode ser implantado on-premise. O Falcon-H1-Arabic também foi desenvolvido nos Emirados, mas não encontramos pesos públicos. Regras de compras e revisões de segurança definem o que um órgão público pode usar. Veja nosso [guia de soberania de dados da UAE PDPL](/pt/local-llms/uae-pdpl-data-sovereignty-local-ai).',
           },
           {
             q: 'Como lido com o dialeto do árabe do Golfo vs. MSA nos prompts?',
@@ -2510,12 +2510,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[UAE PDPL e soberania de dados: rodando IA on-premise para conformidade](/pt/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — Lei de proteção de dados dos Emirados e conformidade de IA local',
+          '[UAE PDPL e soberania de dados: rodando IA on-premise para conformidade](/pt/local-llms/uae-pdpl-data-sovereignty-local-ai) — Lei de proteção de dados dos Emirados e conformidade de IA local',
           '[LLMs locais multilíngues: melhores modelos para idiomas além do inglês](/pt/local-llms/multilingual-local-llms) — Comparação mais ampla de modelos multilíngues',
           '[Checklist de segurança e privacidade para LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) — Segurança de implantação on-premise',
           '[Ollama vs. LM Studio: qual é o melhor?](/pt/local-llms/ollama-vs-lm-studio) — Escolha de ferramenta para implantação de modelos em árabe',
           '[Calculadora de VRAM para LLMs locais](/pt/local-llms/vram-calculator-local-llm) — Calcule os requisitos de hardware',
-          '[ALLaM, AceGPT e os melhores LLMs locais de árabe saudita (2026)](/pt/local-llms/best-saudi-arabic-local-llms-allam-2026) -- LLMs de árabe saudita e ALLaM 2026',
+          '[ALLaM, AceGPT e os melhores LLMs locais de árabe saudita (2026)](/pt/local-llms/best-saudi-arabic-local-llms-allam) -- LLMs de árabe saudita e ALLaM 2026',
         ],
       },
       sources: {
@@ -2542,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       'headline': 'Melhores LLMs locais em árabe: Jais, Falcon e IA em árabe on-premise (2026)',
       'description': 'Jais 3, Qwen3, Fanar-2 e ALLaM comparados como IA local em árabe. Tabela de VRAM, guia de configuração e benchmarks de avaliação para implantação on-premise.',
-      'url': 'https://www.promptquorum.com/pt/local-llms/best-arabic-local-llms-2026',
+      'url': 'https://www.promptquorum.com/pt/local-llms/best-arabic-local-llms',
       'datePublished': '2026-06-14',
       'dateModified': '2026-12-12',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
@@ -2758,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**阿拉伯语是海湾、黎凡特和北非地区超过 3 亿人的母语。** 对于阿联酋、沙特阿拉伯、卡塔尔、埃及及更广泛地区的企业 AI 而言，阿拉伯语质量是一项实际需求——而非事后考虑。',
           '**MSA 与方言阿拉伯语。** 现代标准阿拉伯语（الفصحى / MSA）是媒体、政府和教育中使用的正式书面标准。各地区方言（海湾、埃及、黎凡特、摩洛哥）差异很大——仅用 MSA 训练的模型可能会误读海湾方言输入。企业用例应同时测试两者。',
-          '**数据主权是第二大驱动因素。** 海湾监管机构（UAE PDPL、Saudi Arabia NDMO）限制跨境个人数据传输。将阿拉伯语客户或患者数据发送到美国托管的云 API 会带来传输风险。在本地运行阿拉伯语 NLP，推理时无需将这些数据发送到境外。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)。',
+          '**数据主权是第二大驱动因素。** 海湾监管机构（UAE PDPL、Saudi Arabia NDMO）限制跨境个人数据传输。将阿拉伯语客户或患者数据发送到美国托管的云 API 会带来传输风险。在本地运行阿拉伯语 NLP，推理时无需将这些数据发送到境外。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai)。',
           '**“翻译式英语”质量差距。** 许多通用 LLM 声称支持阿拉伯语，但主要在翻译的英语数据上微调。阿拉伯语的 tokenization 可能效率低下（分词器可能把阿拉伯语单词切成许多小片段）。像 Jais 和 Falcon-H1-Arabic 这样真正的双语模型是在阿拉伯语语料上原生训练的。',
         ],
       },
@@ -2852,7 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '哪款阿拉伯语 LLM 最适合阿联酋政府部署？',
-            a: 'Jais 3（MBZUAI/Inception42，阿布扎比）是阿联酋开发且可下载权重的选项，可本地部署。Falcon-H1-Arabic同样由阿联酋开发，但我们没有找到公开权重。政府机构可以使用什么由采购规则和安全审查决定。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)。',
+            a: 'Jais 3（MBZUAI/Inception42，阿布扎比）是阿联酋开发且可下载权重的选项，可本地部署。Falcon-H1-Arabic同样由阿联酋开发，但我们没有找到公开权重。政府机构可以使用什么由采购规则和安全审查决定。参见我们的 [UAE PDPL 数据主权指南](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai)。',
           },
           {
             q: '在提示词中如何处理海湾阿拉伯语方言与 MSA？',
@@ -2880,12 +2880,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[UAE PDPL 与数据主权：为合规在本地运行 AI](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — 阿联酋数据保护法与本地 AI 合规',
+          '[UAE PDPL 与数据主权：为合规在本地运行 AI](/zh/local-llms/uae-pdpl-data-sovereignty-local-ai) — 阿联酋数据保护法与本地 AI 合规',
           '[多语言本地 LLM：非英语语言的最佳模型](/zh/local-llms/multilingual-local-llms) — 更广泛的多语言模型对比',
           '[本地 LLM 安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist) — 本地部署安全',
           '[Ollama vs. LM Studio：哪个更好？](/zh/local-llms/ollama-vs-lm-studio) — 阿拉伯语模型部署的工具选择',
           '[本地 LLM 的 VRAM 计算器](/zh/local-llms/vram-calculator-local-llm) — 计算硬件需求',
-          '[ALLaM、AceGPT 及最佳沙特阿拉伯语本地大模型 (2026)](/zh/local-llms/best-saudi-arabic-local-llms-allam-2026) -- 沙特阿拉伯语LLM和ALLaM 2026',
+          '[ALLaM、AceGPT 及最佳沙特阿拉伯语本地大模型 (2026)](/zh/local-llms/best-saudi-arabic-local-llms-allam) -- 沙特阿拉伯语LLM和ALLaM 2026',
         ],
       },
       sources: {
@@ -2914,7 +2914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       'headline': '最佳阿拉伯语本地LLM：Jais、Falcon 及在本地运行阿拉伯语 AI（2026）',
       'description': '对比Jais 3、Qwen3、Fanar-2和ALLaM的阿拉伯语本地AI方案。含VRAM表、部署指南和本地部署的质量评测基准。',
-      'url': 'https://www.promptquorum.com/zh/local-llms/best-arabic-local-llms-2026',
+      'url': 'https://www.promptquorum.com/zh/local-llms/best-arabic-local-llms',
       'datePublished': '2026-06-14',
       'dateModified': '2026-12-12',
       'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
@@ -3130,7 +3130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**아랍어는 걸프, 레반트, 북아프리카 전역에서 3억 명 이상의 화자가 사용하는 모국어입니다.** UAE, 사우디아라비아, 카타르, 이집트 및 그 외 지역의 엔터프라이즈 AI에서 아랍어 품질은 실질적인 요구 사항이며 나중에 고려할 사항이 아닙니다.',
           '**MSA vs. 방언 아랍어.** 현대 표준 아랍어(الفصحى / MSA)는 미디어, 정부, 교육에서 사용되는 공식 문어 표준입니다. 지역 방언(걸프, 이집트, 레반트, 모로코)은 상당히 다릅니다 — MSA로만 훈련된 모델은 걸프 방언 입력을 잘못 읽을 수 있습니다. 엔터프라이즈 사용 사례에서는 둘 다 테스트해야 합니다.',
-          '**데이터 주권이 두 번째 동인입니다.** 걸프 규제 당국(UAE PDPL, 사우디아라비아 NDMO)은 국경 간 개인정보 이전을 제한합니다. 아랍어 고객 또는 환자 데이터를 미국 호스팅 클라우드 API로 전송하면 이전 위험이 발생합니다. 아랍어 NLP를 로컬에서 실행하면 추론을 위해 해당 데이터를 국외로 보낼 필요가 없습니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)를 참조하십시오.',
+          '**데이터 주권이 두 번째 동인입니다.** 걸프 규제 당국(UAE PDPL, 사우디아라비아 NDMO)은 국경 간 개인정보 이전을 제한합니다. 아랍어 고객 또는 환자 데이터를 미국 호스팅 클라우드 API로 전송하면 이전 위험이 발생합니다. 아랍어 NLP를 로컬에서 실행하면 추론을 위해 해당 데이터를 국외로 보낼 필요가 없습니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai)를 참조하십시오.',
           '**"번역된 영어" 품질 격차.** 많은 범용 LLM이 아랍어 지원을 주장하지만 주로 번역된 영어 데이터로 미세 조정되었습니다. 아랍어의 토큰화는 비효율적일 수 있습니다(토크나이저가 아랍어 단어를 여러 작은 조각으로 나눌 수 있음). Jais 및 Falcon-H1-Arabic과 같은 진정한 이중 언어 모델은 아랍어 코퍼스로 네이티브로 훈련됩니다.',
         ],
       },
@@ -3224,7 +3224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'UAE 정부 배포에 가장 적합한 아랍어 LLM은 무엇입니까?',
-            a: 'Jais 3(MBZUAI/Inception42, 아부다비)는 가중치를 내려받을 수 있는 UAE 개발 선택지로 온프레미스에 배포할 수 있습니다. Falcon-H1-Arabic도 UAE에서 개발되었지만 공개 가중치는 찾지 못했습니다. 정부 기관이 무엇을 쓸 수 있는지는 조달 규정과 보안 심사가 결정합니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026)를 참조하십시오.',
+            a: 'Jais 3(MBZUAI/Inception42, 아부다비)는 가중치를 내려받을 수 있는 UAE 개발 선택지로 온프레미스에 배포할 수 있습니다. Falcon-H1-Arabic도 UAE에서 개발되었지만 공개 가중치는 찾지 못했습니다. 정부 기관이 무엇을 쓸 수 있는지는 조달 규정과 보안 심사가 결정합니다. [UAE PDPL 데이터 주권 가이드](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai)를 참조하십시오.',
           },
           {
             q: '프롬프트에서 걸프 아랍어 방언과 MSA를 어떻게 처리합니까?',
@@ -3252,12 +3252,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[UAE PDPL 및 데이터 주권: 준수를 위한 온프레미스 AI 실행](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026) — UAE 데이터 보호법 및 로컬 AI 준수',
+          '[UAE PDPL 및 데이터 주권: 준수를 위한 온프레미스 AI 실행](/ko/local-llms/uae-pdpl-data-sovereignty-local-ai) — UAE 데이터 보호법 및 로컬 AI 준수',
           '[다국어 로컬 LLM: 비영어 언어를 위한 최고의 모델](/ko/local-llms/multilingual-local-llms) — 더 폭넓은 다국어 모델 비교',
           '[로컬 LLM 보안 및 개인정보 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist) — 온프레미스 배포 보안',
           '[Ollama vs. LM Studio: 어느 것이 최고인가?](/ko/local-llms/ollama-vs-lm-studio) — 아랍어 모델 배포를 위한 도구 선택',
           '[로컬 LLM용 VRAM 계산기](/ko/local-llms/vram-calculator-local-llm) — 하드웨어 요구 사항 계산',
-          '[ALLaM, AceGPT 및 최고의 사우디 아랍어 로컬 LLM (2026)](/ko/local-llms/best-saudi-arabic-local-llms-allam-2026) -- 사우디 아랍어 LLM과 ALLaM 2026',
+          '[ALLaM, AceGPT 및 최고의 사우디 아랍어 로컬 LLM (2026)](/ko/local-llms/best-saudi-arabic-local-llms-allam) -- 사우디 아랍어 LLM과 ALLaM 2026',
         ],
       },
       sources: {
@@ -3286,7 +3286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       'headline': '최고의 아랍어 로컬 LLM: Jais, Falcon 및 아랍어 AI 온프레미스 실행 (2026)',
       'description': '아랍어 로컬 AI로서 Jais 3, Qwen3, Fanar-2, ALLaM을 비교합니다. VRAM 표, 설정 가이드, 온프레미스 품질 평가 벤치마크를 제공합니다.',
-      'url': 'https://www.promptquorum.com/ko/local-llms/best-arabic-local-llms-2026',
+      'url': 'https://www.promptquorum.com/ko/local-llms/best-arabic-local-llms',
       'datePublished': '2026-06-14',
       'dateModified': '2026-12-12',
       'author': { '@type': 'Organization', 'name': 'PromptQuorum' },

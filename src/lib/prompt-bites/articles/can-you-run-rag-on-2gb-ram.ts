@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Beginner',
     audience: 'Developers asking whether RAG is feasible on very low-memory systems',
-    parentArticle: '/local-llms/local-rag-2026',
+    parentArticle: '/local-llms/local-rag',
     siblingBites: ['best-local-llm-16gb-ram-laptop'],
     is_living_page: false,
     quickAnswerTop: {
@@ -870,7 +870,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '관련 자료',
         items: [
           '[16 GB RAM 노트북 최적 로컬 LLM](/ko/prompt-bites/best-local-llm-16gb-ram-laptop)',
-          '[로컬 RAG 파이프라인 구축 가이드 2026](/ko/local-llms/local-rag-2026)',
+          '[로컬 RAG 파이프라인 구축 가이드 2026](/ko/local-llms/local-rag)',
           '[CPU 전용 추론을 위한 최적 Ollama 모델](/ko/prompt-bites/best-ollama-models-cpu-only)',
         ],
       },

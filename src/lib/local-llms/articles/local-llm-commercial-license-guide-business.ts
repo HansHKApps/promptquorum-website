@@ -324,7 +324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Qwen vs. Llama vs. Mistral: Which Open-Weight Model Wins?](/local-llms/qwen-vs-llama-vs-mistral) — compare capability and hardware trade-offs across three of the families covered here',
-          '[Best Local LLMs 2026](/local-llms/best-local-llms-2026) — see current model rankings across use cases before you narrow down a licensing decision',
+          '[Best Local LLMs 2026](/local-llms/best-local-llms) — see current model rankings across use cases before you narrow down a licensing decision',
           '[Enterprise Compliance: GDPR, HIPAA, SOC2, and AI Regulations](/local-llms/enterprise-compliance-local-llms) — go beyond model licensing into the broader regulatory picture for enterprise LLM deployment',
           '[SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments](/local-llms/soc2-iso27001-self-hosted-llm-compliance) — see how a documented vendor/licence risk review fits into an audit-readiness program',
           '[Data Residency & Sovereign AI: EU/GDPR Enterprise LLM Deployment](/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) — review the separate data-residency question that sits alongside model licensing for EU deployments',
@@ -703,7 +703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Qwen vs. Llama vs. Mistral: Welches Open-Weight-Modell gewinnt?](/de/local-llms/qwen-vs-llama-vs-mistral) — Vergleich der Leistungs- und Hardware-Kompromisse über dieselben drei hier behandelten Familien',
-          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) — aktuelle Modell-Rankings nach Anwendungsfall vor der Lizenzentscheidung ansehen',
+          '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) — aktuelle Modell-Rankings nach Anwendungsfall vor der Lizenzentscheidung ansehen',
           '[Enterprise Compliance: DSGVO, HIPAA, SOC2 und KI-Regulierung](/de/local-llms/enterprise-compliance-local-llms) — über die Modelllizenzierung hinaus zum breiteren regulatorischen Gesamtbild für Unternehmenseinsätze',
           '[SOC 2 & ISO 27001: Audit-Bereitschaft für selbst gehostete LLMs](/de/local-llms/soc2-iso27001-self-hosted-llm-compliance) — wie eine dokumentierte Lieferanten-/Lizenzrisikoprüfung in ein Audit-Programm passt',
           '[Datenresidenz & souveräne KI: EU/DSGVO-Unternehmenseinsatz](/de/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) — die separate Datenresidenzfrage neben der Modelllizenzierung für EU-Einsätze',
@@ -1080,7 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Qwen contre Llama contre Mistral : quel modèle open-weight l\'emporte ?](/fr/local-llms/qwen-vs-llama-vs-mistral) — comparaison des compromis de capacité et de matériel pour trois des familles couvertes ici',
-          '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) — classements actuels par cas d\'usage avant d\'affiner une décision de licence',
+          '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) — classements actuels par cas d\'usage avant d\'affiner une décision de licence',
           '[Conformité entreprise : RGPD, HIPAA, SOC2 et réglementation IA](/fr/local-llms/enterprise-compliance-local-llms) — au-delà de la licence du modèle, la vision réglementaire plus large pour un déploiement entreprise',
           '[SOC 2 et ISO 27001 : préparation d\'audit pour LLM auto-hébergés](/fr/local-llms/soc2-iso27001-self-hosted-llm-compliance) — comment une revue documentée du risque fournisseur/licence s\'intègre dans un programme de préparation d\'audit',
           '[Résidence des données et IA souveraine : déploiement entreprise UE/RGPD](/fr/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) — la question distincte de la résidence des données à côté de la licence du modèle',
@@ -1457,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[Qwen対Llama対Mistral:どのオープンウェイトモデルが優れているか](/ja/local-llms/qwen-vs-llama-vs-mistral) — ここで扱う3系統の性能・ハードウェアのトレードオフを比較',
-          '[2026年ベストローカルLLM](/ja/local-llms/best-local-llms-2026) — ライセンス判断を絞り込む前にユースケース別の現行モデルランキングを確認',
+          '[2026年ベストローカルLLM](/ja/local-llms/best-local-llms) — ライセンス判断を絞り込む前にユースケース別の現行モデルランキングを確認',
           '[エンタープライズコンプライアンス:GDPR、HIPAA、SOC2、AI規制](/ja/local-llms/enterprise-compliance-local-llms) — モデルライセンスを超えた、より広範な規制上の全体像を確認',
           '[SOC 2・ISO 27001セルフホスト型LLM導入の監査対応](/ja/local-llms/soc2-iso27001-self-hosted-llm-compliance) — ベンダー・ライセンスリスクの文書化されたレビューが監査対応プログラムにどう組み込まれるか',
           '[データレジデンシーと主権AI:EU/GDPRエンタープライズLLM導入](/ja/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) — EU展開でモデルライセンスと並んで検討すべき別のデータレジデンシー問題',
@@ -1834,7 +1834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Qwen对比Llama对比Mistral:哪种开放权重模型胜出](/zh/local-llms/qwen-vs-llama-vs-mistral) — 对比本文涉及的三个系列在能力和硬件方面的权衡',
-          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026) — 在缩小许可证决策范围前查看按使用场景划分的当前模型排名',
+          '[2026年最佳本地LLM](/zh/local-llms/best-local-llms) — 在缩小许可证决策范围前查看按使用场景划分的当前模型排名',
           '[企业合规:GDPR、HIPAA、SOC2与AI法规](/zh/local-llms/enterprise-compliance-local-llms) — 在模型许可之外了解企业LLM部署更广泛的监管全貌',
           '[SOC 2与ISO 27001:自建托管LLM部署的审计准备](/zh/local-llms/soc2-iso27001-self-hosted-llm-compliance) — 了解文档化的供应商/许可证风险审查如何融入审计准备计划',
           '[数据驻留与主权AI:欧盟/GDPR企业LLM部署](/zh/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) — 了解欧盟部署中与模型许可并存的独立数据驻留问题',
@@ -2211,7 +2211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Qwen vs. Llama vs. Mistral: ¿qué modelo de peso abierto gana?](/es/local-llms/qwen-vs-llama-vs-mistral) — compare las ventajas de capacidad y hardware entre tres de las familias cubiertas aquí',
-          '[Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026) — vea los rankings actuales de modelos por caso de uso antes de acotar una decisión de licencia',
+          '[Mejores LLM locales 2026](/es/local-llms/best-local-llms) — vea los rankings actuales de modelos por caso de uso antes de acotar una decisión de licencia',
           '[Cumplimiento empresarial: RGPD, HIPAA, SOC2 y regulaciones de IA](/es/local-llms/enterprise-compliance-local-llms) — vaya más allá de la licencia del modelo hacia el panorama regulatorio más amplio para el despliegue empresarial',
           '[SOC 2 e ISO 27001: preparación de auditoría para LLM autoalojados](/es/local-llms/soc2-iso27001-self-hosted-llm-compliance) — vea cómo una revisión documentada de riesgo de proveedor/licencia encaja en un programa de preparación de auditoría',
           '[Residencia de datos e IA soberana: despliegue empresarial UE/RGPD](/es/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) — revise la cuestión separada de residencia de datos que acompaña a la licencia del modelo en despliegues de la UE',
@@ -2588,7 +2588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Qwen vs. Llama vs. Mistral: qual modelo de peso aberto vence?](/pt/local-llms/qwen-vs-llama-vs-mistral) — compare as vantagens de capacidade e hardware entre três das famílias cobertas aqui',
-          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) — veja os rankings atuais de modelos por caso de uso antes de fechar uma decisão de licenciamento',
+          '[Melhores LLMs locais 2026](/pt/local-llms/best-local-llms) — veja os rankings atuais de modelos por caso de uso antes de fechar uma decisão de licenciamento',
           '[Compliance corporativo: GDPR, HIPAA, SOC2 e regulações de IA](/pt/local-llms/enterprise-compliance-local-llms) — vá além da licença do modelo rumo ao panorama regulatório mais amplo para implantação corporativa',
           '[SOC 2 e ISO 27001: preparação de auditoria para LLMs autoinstalados](/pt/local-llms/soc2-iso27001-self-hosted-llm-compliance) — veja como uma revisão documentada de risco de fornecedor/licença se encaixa em um programa de preparação para auditoria',
           '[Residência de dados e IA soberana: implantação corporativa UE/GDPR](/pt/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) — revise a questão separada de residência de dados que acompanha a licença do modelo em implantações na UE',
@@ -2965,7 +2965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[Qwen مقابل Llama مقابل Mistral: أي نموذج مفتوح الأوزان يفوز؟](/ar/local-llms/qwen-vs-llama-vs-mistral) — قارن مفاضلات القدرات والعتاد بين ثلاث من العائلات المشمولة هنا',
-          '[أفضل نماذج اللغة المحلية 2026](/ar/local-llms/best-local-llms-2026) — اطّلع على تصنيفات النماذج الحالية حسب حالة الاستخدام قبل حسم قرار الترخيص',
+          '[أفضل نماذج اللغة المحلية 2026](/ar/local-llms/best-local-llms) — اطّلع على تصنيفات النماذج الحالية حسب حالة الاستخدام قبل حسم قرار الترخيص',
           '[الامتثال المؤسسي: GDPR وHIPAA وSOC2 ولوائح الذكاء الاصطناعي](/ar/local-llms/enterprise-compliance-local-llms) — تجاوز ترخيص النموذج نحو الصورة التنظيمية الأوسع لنشر نماذج اللغة على مستوى المؤسسة',
           '[الجاهزية لتدقيق SOC 2 وISO 27001 لنماذج اللغة المستضافة ذاتيًا](/ar/local-llms/soc2-iso27001-self-hosted-llm-compliance) — اطّلع على كيفية اندماج مراجعة موثقة لمخاطر المورد/الترخيص في برنامج الجاهزية للتدقيق',
           '[إقامة البيانات والذكاء الاصطناعي السيادي: نشر نماذج اللغة المؤسسية في الاتحاد الأوروبي/GDPR](/ar/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) — راجع مسألة إقامة البيانات المنفصلة التي ترافق ترخيص النموذج في عمليات النشر داخل الاتحاد الأوروبي',
@@ -3342,7 +3342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 자료',
         items: [
           '[Qwen 대 Llama 대 Mistral: 어떤 오픈 웨이트 모델이 우세한가](/ko/local-llms/qwen-vs-llama-vs-mistral) — 여기서 다룬 세 계열의 성능·하드웨어 트레이드오프를 비교',
-          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 라이선스 판단을 좁히기 전 사용 사례별 현재 모델 순위를 확인',
+          '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 라이선스 판단을 좁히기 전 사용 사례별 현재 모델 순위를 확인',
           '[기업 컴플라이언스: GDPR, HIPAA, SOC2 및 AI 규제](/ko/local-llms/enterprise-compliance-local-llms) — 모델 라이선스를 넘어 기업용 LLM 배포의 더 넓은 규제 그림을 확인',
           '[SOC 2 및 ISO 27001: 셀프 호스팅 LLM 배포의 감사 준비](/ko/local-llms/soc2-iso27001-self-hosted-llm-compliance) — 문서화된 공급사·라이선스 위험 검토가 감사 준비 프로그램에 어떻게 들어맞는지 확인',
           '[데이터 거주지와 주권 AI: EU/GDPR 기업용 LLM 배포](/ko/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise) — EU 배포에서 모델 라이선스와 함께 고려해야 할 별도의 데이터 거주지 문제를 검토',

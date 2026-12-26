@@ -34,7 +34,7 @@
 - What hardware do I need for local Arabic voice tasks?
 - ALLaM-7B handles text only. Add a speech recognition model that supports Arabic, such as [Whisper](https://github.com/openai/whisper): its README lists about 6 GB of VRAM for turbo and 10 GB for large, on top of the 6–8 GB for a 7B text model.
 - ALLaM-2-7B-Instruct is the name under which hosted services, including Microsoft Azure AI, list an ALLaM 7B version. For your own hardware, use the Hugging Face release ALLaM-7B-Instruct-preview.
-- [Best Arabic Local LLMs](/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM and Fanar compared.
+- [Best Arabic Local LLMs](/local-llms/best-arabic-local-llms) — Jais, Falcon, ALLaM and Fanar compared.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — model card
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — community GGUF files
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — Arabic linguistic benchmark
@@ -88,7 +88,7 @@
 - ما العتاد اللازم لمهام الصوت العربي محلياً؟
 - يتعامل ALLaM-7B مع النص فقط. أضف نموذج تعرّف على الكلام يدعم العربية مثل [Whisper](https://github.com/openai/whisper): يذكر ملف README نحو 6 GB من VRAM لنسخة turbo و10 GB لنسخة large، إضافة إلى 6–8 GB لنموذج نصي 7B.
 - ALLaM-2-7B-Instruct هو الاسم الذي تعرض به خدمات مستضافة، منها Microsoft Azure AI، نسخة من ALLaM 7B. أما على أجهزتك فاستخدم إصدار Hugging Face المسمى ALLaM-7B-Instruct-preview.
-- [أفضل نماذج LLM المحلية العربية](/ar/local-llms/best-arabic-local-llms-2026) — مقارنة Jais وFalcon وALLaM وFanar.
+- [أفضل نماذج LLM المحلية العربية](/ar/local-llms/best-arabic-local-llms) — مقارنة Jais وFalcon وALLaM وFanar.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — بطاقة النموذج
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — ملفات GGUF من المجتمع
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — المعيار اللغوي العربي
@@ -145,7 +145,7 @@
 - Welche Hardware brauche ich für lokale arabische Sprachaufgaben mit Audio?
 - ALLaM-7B verarbeitet nur Text. Ergänzen Sie ein Spracherkennungsmodell mit Arabisch, etwa [Whisper](https://github.com/openai/whisper): Laut README braucht turbo rund 6 GB VRAM und large rund 10 GB, zusätzlich zu den 6–8 GB für ein 7B-Textmodell.
 - ALLaM-2-7B-Instruct ist der Name, unter dem gehostete Dienste, darunter Microsoft Azure AI, eine ALLaM-7B-Version führen. Für eigene Hardware nutzen Sie die Hugging-Face-Veröffentlichung ALLaM-7B-Instruct-preview.
-- [Beste arabische lokale LLMs](/de/local-llms/best-arabic-local-llms-2026) – Jais, Falcon, ALLaM und Fanar im Vergleich.
+- [Beste arabische lokale LLMs](/de/local-llms/best-arabic-local-llms) – Jais, Falcon, ALLaM und Fanar im Vergleich.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — Modellkarte
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — Community-GGUF-Dateien
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — arabischer Sprachbenchmark
@@ -199,7 +199,7 @@
 - ¿Qué hardware necesito para tareas de voz en árabe en local?
 - ALLaM-7B solo procesa texto. Añade un modelo de reconocimiento de voz con árabe, como [Whisper](https://github.com/openai/whisper): su README indica unos 6 GB de VRAM para turbo y 10 GB para large, además de los 6–8 GB de un modelo de texto 7B.
 - ALLaM-2-7B-Instruct es el nombre con el que servicios alojados, entre ellos Microsoft Azure AI, ofrecen una versión de ALLaM 7B. Para tu propio hardware usa la publicación de Hugging Face ALLaM-7B-Instruct-preview.
-- [Mejores LLM locales en árabe](/es/local-llms/best-arabic-local-llms-2026) — comparación de Jais, Falcon, ALLaM y Fanar.
+- [Mejores LLM locales en árabe](/es/local-llms/best-arabic-local-llms) — comparación de Jais, Falcon, ALLaM y Fanar.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — ficha del modelo
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — archivos GGUF de la comunidad
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark lingüístico árabe
@@ -254,7 +254,7 @@
 - ALLaM-7B ne traite que le texte. Ajoutez un modèle de reconnaissance vocale gérant l\'arabe, comme [Whisper](https://github.com/openai/whisper) : son README indique environ 6 Go de VRAM pour turbo et 10 Go pour large, en plus des 6–8 Go d\'un modèle texte 7B.
 - Qu\'est-ce qu\'ALLaM-2-7B ?
 - ALLaM-2-7B-Instruct est le nom sous lequel des services hébergés, dont Microsoft Azure AI, proposent une version d\'ALLaM 7B. Sur votre matériel, utilisez la publication Hugging Face ALLaM-7B-Instruct-preview.
-- [Les meilleurs LLM locaux en arabe](/fr/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM et Fanar comparés.
+- [Les meilleurs LLM locaux en arabe](/fr/local-llms/best-arabic-local-llms) — Jais, Falcon, ALLaM et Fanar comparés.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — fiche du modèle
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — fichiers GGUF communautaires
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark linguistique arabe
@@ -289,7 +289,7 @@
 - **ALLaM**はSDAIAのNational Center for AI（NCAI）が開発し、現在は2025年5月に発足したHUMAINのもとで開発されています。[ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)はApache 2.0で公開され、コンテキストは4,096トークンです。HUMAIN Chatは34Bモデルで動いていますが、34Bの公開重みは見つかりませんでした。
 - **AceGPT**はKAUST、香港中文大学（深圳、CUHKSZ）、深圳ビッグデータ研究院（SRIBD）の共同プロジェクトです。当初の7B/13BはLLaMA 2ベースで（Apache 2.0タグ。Llama 2の条件も確認してください）、GitHubの最終更新は2024年2月です。**AceGPT-v2**（8B/32B/70B、Apache 2.0、NeurIPS 2024）はバージョン1より高いArabicMMLUとEXAMSのスコアを報告していますが、リポジトリの最終更新は2024年11月で、どちらも動きのないプロジェクトです。GGUFはコミュニティ製です。
 - **Qwen2.5**は対応言語の広い多言語の代替候補ですが、AraLingBenchでは7B版と14B版がALLaM-7Bを下回ります。新しいQwen3系も試す価値があります。
-- **Jais 3**はサウジではなく**UAE発**（MBZUAIとInception42、アブダビ）です。2026年10月にApache 2.0で公開され、[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)のQ4_K_Mファイルは約5.6 GBです。AraLingBenchの結果には含まれないため、自分のデータで比較してください。[アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms-2026)も参照してください。
+- **Jais 3**はサウジではなく**UAE発**（MBZUAIとInception42、アブダビ）です。2026年10月にApache 2.0で公開され、[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)のQ4_K_Mファイルは約5.6 GBです。AraLingBenchの結果には含まれないため、自分のデータで比較してください。[アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms)も参照してください。
 - **ほかに知っておきたいもの：**[Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview)はNavid AIがALLaM-7BをファインチューニングしたApache 2.0モデルです。HUMAINは2026年9月にMiniMax M3ベースの4,280億パラメータのMoEモデルhumain-m3を発表しましたが、ダウンロード可能な重みは見つからず、この規模はデスクトップ向けではありません。
 - AraLingBench：ALLaM-7B-Instructは74.0%、Qwen2.5-7B-Instructは51.3%で、22.7ポイント差です。
 - **ALLaM 7Bに公式GGUFはありませんが、Hugging Faceのコミュニティ変換版はOllamaで動きます。**最短は1コマンドです：ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M。PromptQuorumはこのコマンドを検証していません。細かく制御するには次の手順に従ってください。
@@ -308,7 +308,7 @@
 - アラビア語の音声処理をローカルで行うには、どんなハードウェアが必要ですか？
 - ALLaM-7Bはテキスト専用です。[Whisper](https://github.com/openai/whisper)などアラビア語対応の音声認識モデルを追加してください。READMEではturboが約6 GB、largeが約10 GBのVRAMで、7Bテキストモデルの6〜8 GBに加えて必要です。
 - ALLaM-2-7B-Instructは、Microsoft Azure AIなどのホスト型サービスがALLaM 7Bの版を提供する際の名称です。自分のハードウェアではHugging FaceのALLaM-7B-Instruct-previewを使ってください。
-- [アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms-2026) — Jais、Falcon、ALLaM、Fanarの比較。
+- [アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms) — Jais、Falcon、ALLaM、Fanarの比較。
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — モデルカード
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — コミュニティ製GGUFファイル
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — アラビア語言語ベンチマーク
@@ -362,7 +362,7 @@
 - Que hardware preciso para tarefas de voz em árabe localmente?
 - O ALLaM-7B trata apenas texto. Adicione um modelo de reconhecimento de fala com árabe, como o [Whisper](https://github.com/openai/whisper): o README indica cerca de 6 GB de VRAM para o turbo e 10 GB para o large, além dos 6–8 GB de um modelo de texto 7B.
 - ALLaM-2-7B-Instruct é o nome com que serviços hospedados, incluindo o Microsoft Azure AI, oferecem uma versão do ALLaM 7B. No seu hardware, use a publicação do Hugging Face ALLaM-7B-Instruct-preview.
-- [Melhores LLMs locais em árabe](/pt/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM e Fanar comparados.
+- [Melhores LLMs locais em árabe](/pt/local-llms/best-arabic-local-llms) — Jais, Falcon, ALLaM e Fanar comparados.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — ficha do modelo
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — arquivos GGUF da comunidade
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark linguístico árabe
@@ -397,7 +397,7 @@
 - **ALLaM** 由 SDAIA 的国家人工智能中心（NCAI）开发，现由 2025年5月成立的 HUMAIN 继续发展。[ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) 以 Apache 2.0 发布，上下文为 4,096 token。34B 模型支撑 HUMAIN Chat；我们未找到公开的 34B 权重。
 - **AceGPT** 是 KAUST、香港中文大学（深圳，CUHKSZ）和深圳市大数据研究院（SRIBD）的合作项目。最初的 7B/13B 基于 LLaMA 2（标注 Apache 2.0，请同时查看 Llama 2 条款），GitHub 最后更新于 2024年2月。**AceGPT-v2**（8B/32B/70B，Apache 2.0，NeurIPS 2024）报告的 ArabicMMLU 和 EXAMS 分数高于第一版，但仓库最后更新于 2024年11月，两者都已沉寂。GGUF 文件来自社区。
 - **Qwen2.5** 是语言覆盖面广的多语言备选，但其 7B 和 14B 版本在 AraLingBench 上落后于 ALLaM-7B。较新的 Qwen3 系列也值得测试。
-- **Jais 3** **来自阿联酋**（MBZUAI 与 Inception42，阿布扎比），并非沙特模型。它于 2026年10月以 Apache 2.0 发布，[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) 的 Q4_K_M 文件约 5.6 GB。AraLingBench 结果中没有它，请用自己的数据比较。参见[阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms-2026)。
+- **Jais 3** **来自阿联酋**（MBZUAI 与 Inception42，阿布扎比），并非沙特模型。它于 2026年10月以 Apache 2.0 发布，[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) 的 Q4_K_M 文件约 5.6 GB。AraLingBench 结果中没有它，请用自己的数据比较。参见[阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms)。
 - **另外值得了解：**[Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) 是 Navid AI 基于 ALLaM-7B 微调的 Apache 2.0 模型。HUMAIN 于 2026年9月发布 humain-m3，一个基于 MiniMax M3 的 4280 亿参数混合专家模型；我们未找到可下载的权重，且这个规模不适合台式机。
 - AraLingBench：ALLaM-7B-Instruct 得分 74.0%，Qwen2.5-7B-Instruct 为 51.3%，相差 22.7 个百分点。
 - **ALLaM 7B 没有官方 GGUF，但 Hugging Face 上的社区转换版可在 Ollama 中运行。**最简单的方式是一条命令：ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M。PromptQuorum 未测试过该命令。需要更多控制时，请按以下步骤操作。
@@ -415,7 +415,7 @@
 - 用自己的信函、摘要和邮件，将 ALLaM-7B（阿拉伯语和英语，体积小，上下文 4,096 token）与 Jais 3、Qwen3 对比。处理长文档时，ALLaM 的短上下文是限制。
 - ALLaM-7B 只处理文本。需另加支持阿拉伯语的语音识别模型，如 [Whisper](https://github.com/openai/whisper)：其 README 列出 turbo 约需 6 GB 显存、large 约 10 GB，另加 7B 文本模型的 6–8 GB。
 - ALLaM-2-7B-Instruct 是包括 Microsoft Azure AI 在内的托管服务提供 ALLaM 7B 版本时使用的名称。在自己的硬件上请使用 Hugging Face 发布的 ALLaM-7B-Instruct-preview。
-- [阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms-2026) — Jais、Falcon、ALLaM 与 Fanar 对比。
+- [阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms) — Jais、Falcon、ALLaM 与 Fanar 对比。
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — 模型卡
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — 社区 GGUF 文件
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — 阿拉伯语语言能力基准
@@ -450,7 +450,7 @@
 - **ALLaM**은 SDAIA의 National Center for AI(NCAI)가 개발했고, 현재는 2025년 5월 출범한 HUMAIN에서 개발하고 있습니다. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)는 Apache 2.0으로 공개되며 컨텍스트는 4,096토큰입니다. 34B 모델은 HUMAIN Chat을 구동하지만 34B 공개 가중치는 찾지 못했습니다.
 - **AceGPT**는 KAUST, 홍콩중문대학(선전, CUHKSZ), 선전 빅데이터연구원(SRIBD)의 공동 프로젝트입니다. 최초의 7B/13B는 LLaMA 2 기반이며(Apache 2.0 태그, Llama 2 조건도 확인하십시오) GitHub 마지막 업데이트는 2024년 2월입니다. **AceGPT-v2**(8B/32B/70B, Apache 2.0, NeurIPS 2024)는 1버전보다 높은 ArabicMMLU와 EXAMS 점수를 발표했지만 저장소의 마지막 업데이트는 2024년 11월이어서 두 프로젝트 모두 정체 상태입니다. GG
 - **Qwen2.5**는 언어 지원이 넓은 다국어 대안이지만 7B와 14B 버전은 AraLingBench에서 ALLaM-7B에 뒤집니다. 더 새로운 Qwen3 계열도 시험해 볼 만합니다.
-- **Jais 3**는 사우디가 아닌 **UAE산**(MBZUAI와 Inception42, 아부다비)입니다. 2026년 10월 Apache 2.0으로 출시됐고 [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)의 Q4_K_M 파일은 약 5.6 GB입니다. AraLingBench 결과에는 없으므로 자체 데이터로 비교하십시오. [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms-2026)도 참고하십시오.
+- **Jais 3**는 사우디가 아닌 **UAE산**(MBZUAI와 Inception42, 아부다비)입니다. 2026년 10월 Apache 2.0으로 출시됐고 [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)의 Q4_K_M 파일은 약 5.6 GB입니다. AraLingBench 결과에는 없으므로 자체 데이터로 비교하십시오. [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms)도 참고하십시오.
 - **함께 알아둘 것:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview)는 Navid AI가 ALLaM-7B를 파인튜닝한 Apache 2.0 모델입니다. HUMAIN은 2026년 9월 MiniMax M3 기반의 4,280억 매개변수 MoE 모델 humain-m3를 발표했으나 내려받을 수 있는 가중치는 찾지 못했고, 이 규모는 데스크톱용이 아닙니다.
 - AraLingBench: ALLaM-7B-Instruct 74.0%, Qwen2.5-7B-Instruct 51.3%로 22.7퍼센트포인트 차이입니다.
 - **ALLaM 7B에는 공식 GGUF가 없지만 Hugging Face의 커뮤니티 변환본은 Ollama에서 실행됩니다.** 가장 간단한 방법은 명령 한 줄입니다: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum은 이 명령을 테스트하지 않았습니다. 더 세밀하게 제어하려면 다음 단계를 따르십시오.
@@ -469,7 +469,7 @@
 - 아랍어 음성 작업을 로컬에서 하려면 어떤 하드웨어가 필요합니까?
 - ALLaM-7B는 텍스트만 처리합니다. [Whisper](https://github.com/openai/whisper)처럼 아랍어를 지원하는 음성 인식 모델을 추가하십시오. README 기준 turbo는 VRAM 약 6 GB, large는 약 10 GB이며 7B 텍스트 모델의 6–8 GB가 별도로 필요합니다.
 - ALLaM-2-7B-Instruct는 Microsoft Azure AI 등 호스팅 서비스가 ALLaM 7B 버전을 제공할 때 쓰는 이름입니다. 자체 하드웨어에서는 Hugging Face의 ALLaM-7B-Instruct-preview를 사용하십시오.
-- [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM, Fanar 비교.
+- [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms) — Jais, Falcon, ALLaM, Fanar 비교.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — 모델 카드
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — 커뮤니티 GGUF 파일
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — 아랍어 언어 벤치마크
@@ -528,7 +528,7 @@
 - What hardware do I need for local Arabic voice tasks?
 - ALLaM-7B handles text only. Add a speech recognition model that supports Arabic, such as [Whisper](https://github.com/openai/whisper): its README lists about 6 GB of VRAM for turbo and 10 GB for large, on top of the 6–8 GB for a 7B text model.
 - ALLaM-2-7B-Instruct is the name under which hosted services, including Microsoft Azure AI, list an ALLaM 7B version. For your own hardware, use the Hugging Face release ALLaM-7B-Instruct-preview.
-- [Best Arabic Local LLMs](/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM and Fanar compared.
+- [Best Arabic Local LLMs](/local-llms/best-arabic-local-llms) — Jais, Falcon, ALLaM and Fanar compared.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — model card
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — community GGUF files
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — Arabic linguistic benchmark
@@ -585,7 +585,7 @@
 - ما العتاد اللازم لمهام الصوت العربي محلياً؟
 - يتعامل ALLaM-7B مع النص فقط. أضف نموذج تعرّف على الكلام يدعم العربية مثل [Whisper](https://github.com/openai/whisper): يذكر ملف README نحو 6 GB من VRAM لنسخة turbo و10 GB لنسخة large، إضافة إلى 6–8 GB لنموذج نصي 7B.
 - ALLaM-2-7B-Instruct هو الاسم الذي تعرض به خدمات مستضافة، منها Microsoft Azure AI، نسخة من ALLaM 7B. أما على أجهزتك فاستخدم إصدار Hugging Face المسمى ALLaM-7B-Instruct-preview.
-- [أفضل نماذج LLM المحلية العربية](/ar/local-llms/best-arabic-local-llms-2026) — مقارنة Jais وFalcon وALLaM وFanar.
+- [أفضل نماذج LLM المحلية العربية](/ar/local-llms/best-arabic-local-llms) — مقارنة Jais وFalcon وALLaM وFanar.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — بطاقة النموذج
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — ملفات GGUF من المجتمع
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — المعيار اللغوي العربي
@@ -645,7 +645,7 @@
 - Welche Hardware brauche ich für lokale arabische Sprachaufgaben mit Audio?
 - ALLaM-7B verarbeitet nur Text. Ergänzen Sie ein Spracherkennungsmodell mit Arabisch, etwa [Whisper](https://github.com/openai/whisper): Laut README braucht turbo rund 6 GB VRAM und large rund 10 GB, zusätzlich zu den 6–8 GB für ein 7B-Textmodell.
 - ALLaM-2-7B-Instruct ist der Name, unter dem gehostete Dienste, darunter Microsoft Azure AI, eine ALLaM-7B-Version führen. Für eigene Hardware nutzen Sie die Hugging-Face-Veröffentlichung ALLaM-7B-Instruct-preview.
-- [Beste arabische lokale LLMs](/de/local-llms/best-arabic-local-llms-2026) – Jais, Falcon, ALLaM und Fanar im Vergleich.
+- [Beste arabische lokale LLMs](/de/local-llms/best-arabic-local-llms) – Jais, Falcon, ALLaM und Fanar im Vergleich.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — Modellkarte
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — Community-GGUF-Dateien
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — arabischer Sprachbenchmark
@@ -702,7 +702,7 @@
 - ¿Qué hardware necesito para tareas de voz en árabe en local?
 - ALLaM-7B solo procesa texto. Añade un modelo de reconocimiento de voz con árabe, como [Whisper](https://github.com/openai/whisper): su README indica unos 6 GB de VRAM para turbo y 10 GB para large, además de los 6–8 GB de un modelo de texto 7B.
 - ALLaM-2-7B-Instruct es el nombre con el que servicios alojados, entre ellos Microsoft Azure AI, ofrecen una versión de ALLaM 7B. Para tu propio hardware usa la publicación de Hugging Face ALLaM-7B-Instruct-preview.
-- [Mejores LLM locales en árabe](/es/local-llms/best-arabic-local-llms-2026) — comparación de Jais, Falcon, ALLaM y Fanar.
+- [Mejores LLM locales en árabe](/es/local-llms/best-arabic-local-llms) — comparación de Jais, Falcon, ALLaM y Fanar.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — ficha del modelo
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — archivos GGUF de la comunidad
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark lingüístico árabe
@@ -760,7 +760,7 @@
 - ALLaM-7B ne traite que le texte. Ajoutez un modèle de reconnaissance vocale gérant l\'arabe, comme [Whisper](https://github.com/openai/whisper) : son README indique environ 6 Go de VRAM pour turbo et 10 Go pour large, en plus des 6–8 Go d\'un modèle texte 7B.
 - Qu\'est-ce qu\'ALLaM-2-7B ?
 - ALLaM-2-7B-Instruct est le nom sous lequel des services hébergés, dont Microsoft Azure AI, proposent une version d\'ALLaM 7B. Sur votre matériel, utilisez la publication Hugging Face ALLaM-7B-Instruct-preview.
-- [Les meilleurs LLM locaux en arabe](/fr/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM et Fanar comparés.
+- [Les meilleurs LLM locaux en arabe](/fr/local-llms/best-arabic-local-llms) — Jais, Falcon, ALLaM et Fanar comparés.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — fiche du modèle
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — fichiers GGUF communautaires
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark linguistique arabe
@@ -797,7 +797,7 @@
 - **ALLaM**はSDAIAのNational Center for AI（NCAI）が開発し、現在は2025年5月に発足したHUMAINのもとで開発されています。[ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)はApache 2.0で公開され、コンテキストは4,096トークンです。HUMAIN Chatは34Bモデルで動いていますが、34Bの公開重みは見つかりませんでした。
 - **AceGPT**はKAUST、香港中文大学（深圳、CUHKSZ）、深圳ビッグデータ研究院（SRIBD）の共同プロジェクトです。当初の7B/13BはLLaMA 2ベースで（Apache 2.0タグ。Llama 2の条件も確認してください）、GitHubの最終更新は2024年2月29日です。**AceGPT-v2**（8B/32B/70B、Apache 2.0、NeurIPS 2024）はバージョン1より高いArabicMMLUとEXAMSのスコアを報告していますが、リポジトリの最終更新は2024年11月14日で、どちらも動きのないプロジェクトです。GGUFはコミュニティ製です。
 - **Qwen2.5**は対応言語の広い多言語の代替候補ですが、AraLingBenchでは7B版と14B版がALLaM-7Bを下回ります。新しいQwen3系も試す価値があります。
-- **Jais 3**はサウジではなく**UAE発**（MBZUAIとInception42、アブダビ）です。2026年10月にApache 2.0で公開され、[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)のQ4_K_Mファイルは約5.6 GBです。AraLingBenchの結果には含まれないため、自分のデータで比較してください。[アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms-2026)も参照してください。
+- **Jais 3**はサウジではなく**UAE発**（MBZUAIとInception42、アブダビ）です。2026年10月にApache 2.0で公開され、[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)のQ4_K_Mファイルは約5.6 GBです。AraLingBenchの結果には含まれないため、自分のデータで比較してください。[アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms)も参照してください。
 - **ほかに知っておきたいもの：**[Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview)はNavid AIがALLaM-7BをファインチューニングしたApache 2.0モデルです。HUMAINは2026年9月にMiniMax M3ベースの4,280億パラメータのMoEモデルhumain-m3を発表しましたが、ダウンロード可能な重みは見つからず、この規模はデスクトップ向けではありません。
 - AraLingBench：ALLaM-7B-Instructは74.0%、Qwen2.5-7B-Instructは51.3%で、22.7ポイント差です。
 - **ALLaM 7Bに公式GGUFはありませんが、Hugging Faceのコミュニティ変換版はOllamaで動きます。**最短は1コマンドです：ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M。PromptQuorumはこのコマンドを検証していません。細かく制御するには次の手順に従ってください。
@@ -817,7 +817,7 @@
 - アラビア語の音声処理をローカルで行うには、どんなハードウェアが必要ですか？
 - ALLaM-7Bはテキスト専用です。[Whisper](https://github.com/openai/whisper)などアラビア語対応の音声認識モデルを追加してください。READMEではturboが約6 GB、largeが約10 GBのVRAMで、7Bテキストモデルの6〜8 GBに加えて必要です。
 - ALLaM-2-7B-Instructは、Microsoft Azure AIなどのホスト型サービスがALLaM 7Bの版を提供する際の名称です。自分のハードウェアではHugging FaceのALLaM-7B-Instruct-previewを使ってください。
-- [アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms-2026) — Jais、Falcon、ALLaM、Fanarの比較。
+- [アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms) — Jais、Falcon、ALLaM、Fanarの比較。
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — モデルカード
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — コミュニティ製GGUFファイル
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — アラビア語言語ベンチマーク
@@ -874,7 +874,7 @@
 - Que hardware preciso para tarefas de voz em árabe localmente?
 - O ALLaM-7B trata apenas texto. Adicione um modelo de reconhecimento de fala com árabe, como o [Whisper](https://github.com/openai/whisper): o README indica cerca de 6 GB de VRAM para o turbo e 10 GB para o large, além dos 6–8 GB de um modelo de texto 7B.
 - ALLaM-2-7B-Instruct é o nome com que serviços hospedados, incluindo o Microsoft Azure AI, oferecem uma versão do ALLaM 7B. No seu hardware, use a publicação do Hugging Face ALLaM-7B-Instruct-preview.
-- [Melhores LLMs locais em árabe](/pt/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM e Fanar comparados.
+- [Melhores LLMs locais em árabe](/pt/local-llms/best-arabic-local-llms) — Jais, Falcon, ALLaM e Fanar comparados.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — ficha do modelo
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — arquivos GGUF da comunidade
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark linguístico árabe
@@ -911,7 +911,7 @@
 - **ALLaM** 由 SDAIA 的国家人工智能中心（NCAI）开发，现由 2025年5月成立的 HUMAIN 继续发展。[ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) 以 Apache 2.0 发布，上下文为 4,096 token。34B 模型支撑 HUMAIN Chat；我们未找到公开的 34B 权重。
 - **AceGPT** 是 KAUST、香港中文大学（深圳，CUHKSZ）和深圳市大数据研究院（SRIBD）的合作项目。最初的 7B/13B 基于 LLaMA 2（标注 Apache 2.0，请同时查看 Llama 2 条款），GitHub 最后更新于 2024年2月29日。**AceGPT-v2**（8B/32B/70B，Apache 2.0，NeurIPS 2024）报告的 ArabicMMLU 和 EXAMS 分数高于第一版，但仓库最后更新于 2024年11月14日，两者都已沉寂。GGUF 文件来自社区。
 - **Qwen2.5** 是语言覆盖面广的多语言备选，但其 7B 和 14B 版本在 AraLingBench 上落后于 ALLaM-7B。较新的 Qwen3 系列也值得测试。
-- **Jais 3** **来自阿联酋**（MBZUAI 与 Inception42，阿布扎比），并非沙特模型。它于 2026年10月以 Apache 2.0 发布，[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) 的 Q4_K_M 文件约 5.6 GB。AraLingBench 结果中没有它，请用自己的数据比较。参见[阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms-2026)。
+- **Jais 3** **来自阿联酋**（MBZUAI 与 Inception42，阿布扎比），并非沙特模型。它于 2026年10月以 Apache 2.0 发布，[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) 的 Q4_K_M 文件约 5.6 GB。AraLingBench 结果中没有它，请用自己的数据比较。参见[阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms)。
 - **另外值得了解：**[Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) 是 Navid AI 基于 ALLaM-7B 微调的 Apache 2.0 模型。HUMAIN 于 2026年9月发布 humain-m3，一个基于 MiniMax M3 的 4280 亿参数混合专家模型；我们未找到可下载的权重，且这个规模不适合台式机。
 - AraLingBench：ALLaM-7B-Instruct 得分 74.0%，Qwen2.5-7B-Instruct 为 51.3%，相差 22.7 个百分点。
 - **ALLaM 7B 没有官方 GGUF，但 Hugging Face 上的社区转换版可在 Ollama 中运行。**最简单的方式是一条命令：ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M。PromptQuorum 未测试过该命令。需要更多控制时，请按以下步骤操作。
@@ -930,7 +930,7 @@
 - 用自己的信函、摘要和邮件，将 ALLaM-7B（阿拉伯语和英语，体积小，上下文 4,096 token）与 Jais 3、Qwen3 对比。处理长文档时，ALLaM 的短上下文是限制。
 - ALLaM-7B 只处理文本。需另加支持阿拉伯语的语音识别模型，如 [Whisper](https://github.com/openai/whisper)：其 README 列出 turbo 约需 6 GB 显存、large 约 10 GB，另加 7B 文本模型的 6–8 GB。
 - ALLaM-2-7B-Instruct 是包括 Microsoft Azure AI 在内的托管服务提供 ALLaM 7B 版本时使用的名称。在自己的硬件上请使用 Hugging Face 发布的 ALLaM-7B-Instruct-preview。
-- [阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms-2026) — Jais、Falcon、ALLaM 与 Fanar 对比。
+- [阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms) — Jais、Falcon、ALLaM 与 Fanar 对比。
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — 模型卡
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — 社区 GGUF 文件
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — 阿拉伯语语言能力基准
@@ -967,7 +967,7 @@
 - **ALLaM**은 SDAIA의 National Center for AI(NCAI)가 개발했고, 현재는 2025년 5월 출범한 HUMAIN에서 개발하고 있습니다. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)는 Apache 2.0으로 공개되며 컨텍스트는 4,096토큰입니다. 34B 모델은 HUMAIN Chat을 구동하지만 34B 공개 가중치는 찾지 못했습니다.
 - **AceGPT**는 KAUST, 홍콩중문대학(선전, CUHKSZ), 선전 빅데이터연구원(SRIBD)의 공동 프로젝트입니다. 최초의 7B/13B는 LLaMA 2 기반이며(Apache 2.0 태그, Llama 2 조건도 확인하십시오) GitHub 마지막 업데이트는 2024년 2월 29일입니다. **AceGPT-v2**(8B/32B/70B, Apache 2.0, NeurIPS 2024)는 1버전보다 높은 ArabicMMLU와 EXAMS 점수를 발표했지만 저장소의 마지막 업데이트는 2024년 11월 14일이어서 두 프로젝트 모두 정체 상
 - **Qwen2.5**는 언어 지원이 넓은 다국어 대안이지만 7B와 14B 버전은 AraLingBench에서 ALLaM-7B에 뒤집니다. 더 새로운 Qwen3 계열도 시험해 볼 만합니다.
-- **Jais 3**는 사우디가 아닌 **UAE산**(MBZUAI와 Inception42, 아부다비)입니다. 2026년 10월 Apache 2.0으로 출시됐고 [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)의 Q4_K_M 파일은 약 5.6 GB입니다. AraLingBench 결과에는 없으므로 자체 데이터로 비교하십시오. [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms-2026)도 참고하십시오.
+- **Jais 3**는 사우디가 아닌 **UAE산**(MBZUAI와 Inception42, 아부다비)입니다. 2026년 10월 Apache 2.0으로 출시됐고 [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)의 Q4_K_M 파일은 약 5.6 GB입니다. AraLingBench 결과에는 없으므로 자체 데이터로 비교하십시오. [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms)도 참고하십시오.
 - **함께 알아둘 것:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview)는 Navid AI가 ALLaM-7B를 파인튜닝한 Apache 2.0 모델입니다. HUMAIN은 2026년 9월 MiniMax M3 기반의 4,280억 매개변수 MoE 모델 humain-m3를 발표했으나 내려받을 수 있는 가중치는 찾지 못했고, 이 규모는 데스크톱용이 아닙니다.
 - AraLingBench: ALLaM-7B-Instruct 74.0%, Qwen2.5-7B-Instruct 51.3%로 22.7퍼센트포인트 차이입니다.
 - **ALLaM 7B에는 공식 GGUF가 없지만 Hugging Face의 커뮤니티 변환본은 Ollama에서 실행됩니다.** 가장 간단한 방법은 명령 한 줄입니다: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum은 이 명령을 테스트하지 않았습니다. 더 세밀하게 제어하려면 다음 단계를 따르십시오.
@@ -987,7 +987,7 @@
 - 아랍어 음성 작업을 로컬에서 하려면 어떤 하드웨어가 필요합니까?
 - ALLaM-7B는 텍스트만 처리합니다. [Whisper](https://github.com/openai/whisper)처럼 아랍어를 지원하는 음성 인식 모델을 추가하십시오. README 기준 turbo는 VRAM 약 6 GB, large는 약 10 GB이며 7B 텍스트 모델의 6–8 GB가 별도로 필요합니다.
 - ALLaM-2-7B-Instruct는 Microsoft Azure AI 등 호스팅 서비스가 ALLaM 7B 버전을 제공할 때 쓰는 이름입니다. 자체 하드웨어에서는 Hugging Face의 ALLaM-7B-Instruct-preview를 사용하십시오.
-- [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM, Fanar 비교.
+- [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms) — Jais, Falcon, ALLaM, Fanar 비교.
 - [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — 모델 카드
 - [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — 커뮤니티 GGUF 파일
 - [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — 아랍어 언어 벤치마크

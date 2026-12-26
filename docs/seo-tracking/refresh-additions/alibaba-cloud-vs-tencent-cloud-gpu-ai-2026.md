@@ -433,9 +433,9 @@
 - Die A100 80 GB ist die empfohlene GPU für Qwen2.5-72B-Inferenz auf einer Karte — sie fasst das gesamte Modell in BF16-Präzision ohne Quantisierung im VRAM. Mit Q4_K_M-Quantisierung passt Qwen2.5-72B (43,5 GB) auch auf eine A100 40 GB, bei leicht geringerer Qualität. Die H100 80 GB ist 25–35 % schnel
 - Wie funktioniert die AutoDL-Abrechnung, und wird eine gestoppte Instanz weiter berechnet?
 - Laut AutoDL-Abrechnungsdokumentation (gelesen am 23. Dezember 2026) werden Pay-as-you-go-Instanzen sekundengenau vom Einschalten bis zum Ausschalten abgerechnet (Mindestbetrag ¥0,01) und zu jeder vollen Stunde und beim Herunterfahren abgebucht — nach Einschaltdauer, nicht nach GPU-Nutzung. Die GPU w
-- Vergleich westlicher Cloud-GPU-Anbieter: /de/local-llms/cloud-gpu-rental-comparison-2026
-- Qwen-Bereitstellungsleitfaden: /de/power-local-llm/qwen-local-deployment-complete-guide-2026
-- Kostenrechner (kaufen vs mieten): /de/local-llms/local-llm-cost-calculator-build-vs-rent-2026
+- Vergleich westlicher Cloud-GPU-Anbieter: /de/local-llms/cloud-gpu-rental-comparison
+- Qwen-Bereitstellungsleitfaden: /de/power-local-llm/qwen-local-deployment-complete-guide
+- Kostenrechner (kaufen vs mieten): /de/local-llms/local-llm-cost-calculator-build-vs-rent
 - 2026-12-23: Vollständige Aktualisierung. AutoDL-Sätze zitieren jetzt den Drittanbieter-Tracker yangmao.ai, weil die eigene Preisliste von AutoDL Login-geschützt ist; Tencent-Cloud-TI-Listenpreise (Seite aktualisiert am 26. November 2026) sowie die Preismitteilungen von Alibaba und Tencent ergänzt; d
 - Nächste Überprüfung geplant: 2027-04-01
 - Nach den gelesenen Sätzen AutoDL: eine A100 80 GB kostet laut Drittanbieter-Tracker ¥5,98/Std., eine A100 auf der Liste von Tencent Cloud TI ¥31,50/Std. (Seite aktualisiert am 26. November 2026); Alibaba Cloud nennt auf den gelesenen Seiten keinen Preis pro GPU. Die Dienste unterscheiden sich — Comm
@@ -540,9 +540,9 @@
 - L\'A100 80 Go est le GPU recommandé pour l\'inférence Qwen2.5-72B sur une seule carte — elle contient le modèle complet en VRAM en précision BF16, sans quantification. En quantification Q4_K_M, Qwen2.5-72B (43,5 Go) tient aussi sur une A100 40 Go, avec une qualité légèrement inférieure. La H100 80 G
 - Comment fonctionne la facturation AutoDL, et une instance arrêtée est-elle facturée ?
 - Selon la documentation de facturation d\'AutoDL (lue le 23 décembre 2026), les instances à l\'usage sont facturées à la seconde de l\'allumage à l\'extinction (minimum ¥0,01) et prélevées à chaque heure pleine et à l\'arrêt, selon la durée d\'allumage et non l\'usage du GPU. Le GPU n\'est pas réserv
-- Comparatif des GPU cloud occidentaux : /fr/local-llms/cloud-gpu-rental-comparison-2026
-- Guide de déploiement de Qwen : /fr/power-local-llm/qwen-local-deployment-complete-guide-2026
-- Calculateur de coûts (acheter ou louer) : /fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026
+- Comparatif des GPU cloud occidentaux : /fr/local-llms/cloud-gpu-rental-comparison
+- Guide de déploiement de Qwen : /fr/power-local-llm/qwen-local-deployment-complete-guide
+- Calculateur de coûts (acheter ou louer) : /fr/local-llms/local-llm-cost-calculator-build-vs-rent
 - 2026-12-23 : actualisation complète. Les tarifs AutoDL citent désormais le suivi tiers yangmao.ai, car la liste de prix d\'AutoDL exige une connexion ; ajout des prix catalogue de Tencent Cloud TI (page mise à jour le 26 novembre 2026) et des avis de prix d\'Alibaba et de Tencent ; suppression des m
 - Prochaine révision prévue : 2027-04-01
 - D\'après les tarifs lus, AutoDL : une A100 80 Go coûte ¥5,98/h selon un suivi tiers, contre ¥31,50/h pour une A100 au catalogue de Tencent Cloud TI (page mise à jour le 26 novembre 2026) ; Alibaba Cloud n\'indique pas de prix par GPU sur les pages lues. Les services diffèrent — location GPU communau
@@ -631,9 +631,9 @@
 - Qwen2.5-72Bを1枚のカードで推論するならA100 80GBを推奨します。BF16精度のモデル全体を量子化なしでVRAMに収められます。Q4_K_M量子化ならQwen2.5-72B（43.5GB）はA100 40GBにも収まりますが、品質はやや下がります。H100 80GBはA100 80GBより25〜35%高速ですが、1時間あたり2〜2.5倍のコストがかかるため、持続的な高スループットの本番ワークロードでのみ割増に見合います。
 - AutoDLの課金はどう動き、停止したインスタンスにも課金されますか？
 - AutoDLの課金ドキュメント（2026年12月23日に読み取った）によると、従量課金インスタンスは電源オンからオフまで秒単位で課金され（最低¥0.01）、毎正時とシャットダウン時に請求されます。課金はGPUの使用量ではなく電源オンの時間に基づきます。シャットダウン後はGPUが確保されないため、再起動時に同じカードが使えない場合があります。日・週・月単位の前払いプラン（包年包月）は前払いでGPUを確保し、比較的安いと説明されています。前払いインスタンスを従量課金へ切り替える場合は規則に従って返金されます。→ [AutoDLの現在のGPU料金を確認](https://www.autodl.com
-- 欧米クラウドGPUの比較：/ja/local-llms/cloud-gpu-rental-comparison-2026
-- Qwenデプロイガイド：/ja/power-local-llm/qwen-local-deployment-complete-guide-2026
-- コスト計算ツール（購入 vs レンタル）：/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026
+- 欧米クラウドGPUの比較：/ja/local-llms/cloud-gpu-rental-comparison
+- Qwenデプロイガイド：/ja/power-local-llm/qwen-local-deployment-complete-guide
+- コスト計算ツール（購入 vs レンタル）：/ja/local-llms/local-llm-cost-calculator-build-vs-rent
 - 2026-12-23：全面更新。AutoDL自身の価格表がログイン必須のため、AutoDLの料金は第三者トラッカーyangmao.aiを出典としました。テンセントクラウドTIの定価（ページの更新日2026年11月26日）とAlibabaおよびテンセントの値上げ通知を追加し、AutoDLのスポットインスタンスと深夜割引の記述（AutoDL課金ドキュメントには記載なし）、出典のないAlibabaとテンセントのA100/H100価格帯、DAMOアカデミーに関する記述を削除しました。USD換算を¥6.71/USDに、A100 80GBの7日間の数値を修正し、AutoDLの課金・チャージ規則、中国本土外
 - 読み取った料金ではAutoDLです。A100 80GBは第三者トラッカーによると¥5.98/時間で、テンセントクラウドTIの定価ではA100 1枚が¥31.50/時間です（ページの更新日2026年11月26日）。Alibaba Cloudは読み取ったページにGPUごとの価格を載せていません。サービスの種類（コミュニティ型GPUレンタルとマネージドプラットフォーム）が異なるため、料金は単純比較できません。AutoDLは秒単位課金で契約不要です。→ [AutoDLの現在のGPU料金を確認](https://www.autodl.com)
 - Alibaba Cloud PAIです。上の表では、PAI-EASが同じハードウェアで標準OllamaよりQwenモデルを20〜30%高速に実行しました。AlibabaのBladeLLMドキュメント（2026年12月23日に読み取った）は、Alibaba Cloud PAIチームが開発しQwenシリーズ向けに最適化した推論エンジンを説明しています。→ [Alibaba Cloudのオファーを見る](https://www.alibabacloud.com)
@@ -711,9 +711,9 @@
 - A100 80GB是单卡运行Qwen2.5-72B推理的推荐GPU——它能以BF16精度把完整模型放进显存，无需量化。在Q4_K_M量化下，Qwen2.5-72B（43.5GB）也能放进A100 40GB，但质量略有下降。H100 80GB比A100 80GB快25-35%，但每小时贵2-2.5倍——只有持续高吞吐的生产负载才值得为此多花钱。
 - AutoDL包年包月与按量计费规则是什么？GPU会预留吗？关机后还收费吗？
 - 根据AutoDL计费文档（2026年12月23日读取），按量计费实例从开机到关机按秒计费（最低¥0.01），并在每个整点和关机时扣费，按开机时长而不是GPU使用量计算。关机后GPU不会保留，重新开机时同一张卡可能没有空闲。按日、周、月的包年包月类预付套餐需提前付费，会预留GPU，文档称价格相对更便宜；预付实例转为按量计费时，按规则退款。→ [查看AutoDL当前GPU价格](https://www.autodl.com)
-- 西方云GPU对比：/zh/local-llms/cloud-gpu-rental-comparison-2026
-- Qwen部署指南：/zh/power-local-llm/qwen-local-deployment-complete-guide-2026
-- 成本计算器（购买 vs 租用）：/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026
+- 西方云GPU对比：/zh/local-llms/cloud-gpu-rental-comparison
+- Qwen部署指南：/zh/power-local-llm/qwen-local-deployment-complete-guide
+- 成本计算器（购买 vs 租用）：/zh/local-llms/local-llm-cost-calculator-build-vs-rent
 - 2026-12-23：全面更新。由于AutoDL自己的价格表需要登录，AutoDL价格改为引用第三方追踪站yangmao.ai；新增腾讯云TI刊例价（页面更新于2026年11月26日）以及阿里云和腾讯云的价格公告；删除了AutoDL竞价实例和午夜折扣的说法（AutoDL计费文档未描述）、没有来源的阿里云和腾讯云A100/H100价格区间以及达摩院相关表述；将美元换算更正为¥6.71/美元，并更正A100 80GB的7天数字；新增AutoDL计费和充值规则、中国大陆以外的区域，以及腾讯云A100成本行。
 - 按已读价格是AutoDL：A100 80GB按第三方追踪站为¥5.98/时，而腾讯云TI刊例价中单张A100为¥31.50/时（页面更新于2026年11月26日）；阿里云在已读页面上未列出按GPU计的价格。服务类型不同——社区型GPU租用与托管平台——因此价格不能直接对比。AutoDL按秒计费，无需合同。→ [查看AutoDL当前GPU价格](https://www.autodl.com)
 - 阿里云PAI。在上表中，PAI-EAS在相同硬件上运行Qwen模型比标准Ollama快20-30%。阿里云BladeLLM文档（2026年12月23日读取）描述了一个由阿里云PAI团队开发、针对Qwen系列优化的推理引擎。→ [查看阿里云优惠](https://www.alibabacloud.com)

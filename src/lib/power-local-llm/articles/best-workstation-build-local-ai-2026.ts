@@ -99,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Model size': '70B Q4', 'Recommended VRAM': '~40 GB+', 'Best build': 'Professional (dual RTX 3090) or offload on Recommended' },
           { 'Model size': '70B Q8', 'Recommended VRAM': '~70 GB+', 'Best build': 'Multi-GPU only — see our GPU guide' },
         ],
-        note: 'Not sure which GPU you need on its own (not as part of a full build)? See our [GPU buying guide](/power-local-llm/best-gpu-buying-guide-local-llm-2026) for single-card picks below Budget-tier pricing.',
+        note: 'Not sure which GPU you need on its own (not as part of a full build)? See our [GPU buying guide](/power-local-llm/best-gpu-buying-guide-local-llm) for single-card picks below Budget-tier pricing.',
       },
       tier1: {
         title: 'Tier 1: Budget AI Workstation',
@@ -349,12 +349,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: 'Related Reading',
         items: [
-          '[Best GPU for Local LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- GPU buying guide for every workstation tier',
+          '[Best GPU for Local LLMs 2026](/power-local-llm/best-gpu-buying-guide-local-llm) -- GPU buying guide for every workstation tier',
           '[Local AI Workstation Build Guide 2026](/power-local-llm/local-ai-workstation-build-guide) -- need 48 GB+ VRAM or multiple concurrent 70B users? Our advanced dual-GPU build guide covers that',
           '[Best Local AI App for Low-End PCs](/power-local-llm/best-local-ai-app-low-end-pc) -- software options if you are not ready for a full workstation',
           '[Best Mac for Local AI 2026](/power-local-llm/best-mac-for-local-ai-2026) -- Apple Silicon alternative to a GPU workstation',
           '[Best Laptops for Running Local LLMs: Buying Guide 2026](/power-local-llm/best-laptop-for-local-llm) -- portable options before committing to a workstation build',
-          '[Qwen Local Deployment: Complete Production Guide 2026](/power-local-llm/qwen-local-deployment-complete-guide-2026) -- production deployment once your workstation is built',
+          '[Qwen Local Deployment: Complete Production Guide 2026](/power-local-llm/qwen-local-deployment-complete-guide) -- production deployment once your workstation is built',
         ],
       },
     },
@@ -413,7 +413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Complete parts lists for three local AI workstation builds: budget, recommended and professional, with dated GPU prices and the 2026 DDR5 shortage impact.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-23',
-      url: 'https://www.promptquorum.com/power-local-llm/best-workstation-build-local-ai-2026',
+      url: 'https://www.promptquorum.com/power-local-llm/best-workstation-build-local-ai',
       inLanguage: 'en',
       'proficiencyLevel': 'Intermediate',
     },
@@ -513,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Modellgröße': '70B Q4', 'Empfohlener VRAM': '~40 GB+', 'Bester Build': 'Profi (Dual RTX 3090) oder Offload auf Empfohlen' },
           { 'Modellgröße': '70B Q8', 'Empfohlener VRAM': '~70 GB+', 'Bester Build': 'Nur Multi-GPU — siehe unseren GPU-Ratgeber' },
         ],
-        note: 'Nur eine einzelne GPU gesucht (nicht als Teil eines Komplett-Builds)? Siehe unseren [GPU-Kaufratgeber](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) für Einzelkarten unterhalb der Budget-Stufe.',
+        note: 'Nur eine einzelne GPU gesucht (nicht als Teil eines Komplett-Builds)? Siehe unseren [GPU-Kaufratgeber](/de/power-local-llm/best-gpu-buying-guide-local-llm) für Einzelkarten unterhalb der Budget-Stufe.',
       },
       tier1: {
         title: 'Stufe 1: Budget-KI-Workstation',
@@ -727,11 +727,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: 'Weiterführende Artikel',
         items: [
-          '[Beste GPU für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- GPU-Kaufratgeber für jede Workstation-Stufe',
+          '[Beste GPU für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm) -- GPU-Kaufratgeber für jede Workstation-Stufe',
           '[Beste lokale KI-App für schwache PCs](/de/power-local-llm/best-local-ai-app-low-end-pc) -- Software-Optionen, wenn Sie noch keine vollständige Workstation bereit haben',
           '[Bester Mac für lokale KI 2026](/de/power-local-llm/best-mac-for-local-ai-2026) -- Apple Silicon als Alternative zur GPU-Workstation',
           '[Die besten Laptops für lokale LLMs: Kaufberatung 2026](/de/power-local-llm/best-laptop-for-local-llm) -- mobile Optionen vor dem Kauf einer Workstation',
-          '[Qwen Lokales Deployment: Vollständiger Produktionsleitfaden 2026](/de/power-local-llm/qwen-local-deployment-complete-guide-2026) -- Produktions-Deployment nach dem Aufbau Ihrer Workstation',
+          '[Qwen Lokales Deployment: Vollständiger Produktionsleitfaden 2026](/de/power-local-llm/qwen-local-deployment-complete-guide) -- Produktions-Deployment nach dem Aufbau Ihrer Workstation',
         ],
       },
     },
@@ -771,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 3, name: 'Profi-Build', description: 'Dual RTX 3090 48 GB + Threadripper + 256 GB RAM — 70B Q4 im VRAM' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'Beste Workstation für lokale KI 2026: Drei Budgetstufen', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/de/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'de' },
+    schema: { '@type': 'TechArticle', headline: 'Beste Workstation für lokale KI 2026: Drei Budgetstufen', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/de/power-local-llm/best-workstation-build-local-ai', inLanguage: 'de' },
   },
 
   fr: {
@@ -868,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Taille modèle': '70B Q4', 'VRAM recommandée': '~40 Go+', 'Meilleur build': 'Professionnel (dual RTX 3090) ou offload sur Recommandé' },
           { 'Taille modèle': '70B Q8', 'VRAM recommandée': '~70 Go+', 'Meilleur build': 'Multi-GPU uniquement — voir notre guide GPU' },
         ],
-        note: 'Juste une GPU seule (hors build complet) ? Voir notre [guide d\'achat GPU](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+        note: 'Juste une GPU seule (hors build complet) ? Voir notre [guide d\'achat GPU](/fr/power-local-llm/best-gpu-buying-guide-local-llm).',
       },
       tier1: {
         title: 'Niveau 1 : Workstation IA budget',
@@ -1077,11 +1077,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: 'Lectures complémentaires',
         items: [
-          '[Meilleure GPU pour les LLMs locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- guide d\'achat GPU pour chaque niveau de workstation',
+          '[Meilleure GPU pour les LLMs locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm) -- guide d\'achat GPU pour chaque niveau de workstation',
           '[Meilleure appli IA locale pour PC modeste](/fr/power-local-llm/best-local-ai-app-low-end-pc) -- options logicielles si vous n\'êtes pas encore prêt pour une workstation complète',
           '[Meilleur Mac pour IA locale 2026](/fr/power-local-llm/best-mac-for-local-ai-2026) -- alternative Apple Silicon à une workstation GPU',
           '[Les meilleurs ordinateurs portables pour LLM locaux : guide d\'achat 2026](/fr/power-local-llm/best-laptop-for-local-llm) -- options portables avant de vous engager dans un build workstation',
-          '[Déploiement Local de Qwen : Guide Complet de Production 2026](/fr/power-local-llm/qwen-local-deployment-complete-guide-2026) -- déploiement en production une fois votre workstation construite',
+          '[Déploiement Local de Qwen : Guide Complet de Production 2026](/fr/power-local-llm/qwen-local-deployment-complete-guide) -- déploiement en production une fois votre workstation construite',
         ],
       },
     },
@@ -1121,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 3, name: 'Build professionnel', description: 'Dual RTX 3090 48 Go + Threadripper + 256 Go RAM — 70B Q4 en VRAM' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'Meilleure configuration workstation IA locale 2026 : 3 budgets', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/fr/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'fr' },
+    schema: { '@type': 'TechArticle', headline: 'Meilleure configuration workstation IA locale 2026 : 3 budgets', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/fr/power-local-llm/best-workstation-build-local-ai', inLanguage: 'fr' },
   },
 
   ja: {
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'モデルサイズ': '70B Q4', '推奨VRAM': '約40GB以上', '最適な構成': 'プロ（デュアルRTX 3090）または推奨でオフロード' },
           { 'モデルサイズ': '70B Q8', '推奨VRAM': '約70GB以上', '最適な構成': 'マルチGPUのみ——GPU購入ガイド参照' },
         ],
-        note: 'フルビルドではなくGPU単体が知りたい場合は[GPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026)を参照。',
+        note: 'フルビルドではなくGPU単体が知りたい場合は[GPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm)を参照。',
       },
       tier1: {
         title: '第1段階：バジェットAIワークステーション',
@@ -1431,11 +1431,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: '関連記事',
         items: [
-          '[ローカルLLM最適GPU購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- 各ワークステーション段階向けGPU購入ガイド',
+          '[ローカルLLM最適GPU購入ガイド2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm) -- 各ワークステーション段階向けGPU購入ガイド',
           '[低スペックPCでもAIを動かす最高のローカルAIアプリ](/ja/power-local-llm/best-local-ai-app-low-end-pc) -- フルワークステーションに踏み切る前のソフトウェア選択肢',
           '[ローカルAI向け最高のMac 2026](/ja/power-local-llm/best-mac-for-local-ai-2026) -- GPU ワークステーションに代わるApple Silicon選択肢',
           '[ローカルLLM向けノートパソコンのおすすめ：購入ガイド2026](/ja/power-local-llm/best-laptop-for-local-llm) -- ワークステーション購入前のモバイル選択肢',
-          '[Qwenローカルデプロイ完全ガイド2026：Docker・APIサーバー・マルチGPU](/ja/power-local-llm/qwen-local-deployment-complete-guide-2026) -- ワークステーション構築後の本番環境デプロイ',
+          '[Qwenローカルデプロイ完全ガイド2026：Docker・APIサーバー・マルチGPU](/ja/power-local-llm/qwen-local-deployment-complete-guide) -- ワークステーション構築後の本番環境デプロイ',
         ],
       },
     },
@@ -1475,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 3, name: 'プロビルド', description: 'デュアルRTX 3090 48GB + Threadripper + 256GB — 70B Q4をVRAMに収容' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'ローカルAI最高ワークステーション構成2026年版：3つの予算別ビルド', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/ja/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'ja' },
+    schema: { '@type': 'TechArticle', headline: 'ローカルAI最高ワークステーション構成2026年版：3つの予算別ビルド', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/ja/power-local-llm/best-workstation-build-local-ai', inLanguage: 'ja' },
   },
 
   zh: {
@@ -1572,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '模型规模': '70B Q4', '建议显存': '约40GB以上', '最佳配置': '专业档（双RTX 3090）或在推荐档卸载' },
           { '模型规模': '70B Q8', '建议显存': '约70GB以上', '最佳配置': '仅限多GPU——参见我们的GPU指南' },
         ],
-        note: '只需要单张GPU（不是整机方案）？参见[GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026)。',
+        note: '只需要单张GPU（不是整机方案）？参见[GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm)。',
       },
       tier1: {
         title: '第一档：预算AI工作站',
@@ -1789,11 +1789,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: '相关阅读',
         items: [
-          '[2026年本地LLM最佳GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- 适用于每个工作站等级的GPU购买指南',
+          '[2026年本地LLM最佳GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm) -- 适用于每个工作站等级的GPU购买指南',
           '[低配置PC最佳本地AI应用](/zh/power-local-llm/best-local-ai-app-low-end-pc) -- 还没准备好完整工作站时的软件选择',
           '[2026年本地AI最佳Mac推荐](/zh/power-local-llm/best-mac-for-local-ai-2026) -- GPU工作站的Apple Silicon替代方案',
           '[运行本地大语言模型的最佳笔记本电脑：2026 购买指南](/zh/power-local-llm/best-laptop-for-local-llm) -- 在决定购买工作站之前的便携选择',
-          '[Qwen本地部署完整指南2026：Docker、API服务器、多GPU配置](/zh/power-local-llm/qwen-local-deployment-complete-guide-2026) -- 工作站搭建完成后的生产环境部署',
+          '[Qwen本地部署完整指南2026：Docker、API服务器、多GPU配置](/zh/power-local-llm/qwen-local-deployment-complete-guide) -- 工作站搭建完成后的生产环境部署',
         ],
       },
     },
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 3, name: '专业方案', description: '双RTX 3090 48GB + Threadripper + 256GB — 70B Q4装入显存' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: '2026年本地AI最佳工作站配置：三档预算方案', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/zh/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'zh' },
+    schema: { '@type': 'TechArticle', headline: '2026年本地AI最佳工作站配置：三档预算方案', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/zh/power-local-llm/best-workstation-build-local-ai', inLanguage: 'zh' },
   },
 
   es: {
@@ -1935,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tamaño de modelo': '70B Q4', 'VRAM recomendada': '~40 GB+', 'Mejor build': 'Profesional (dual RTX 3090) o offload en Recomendado' },
           { 'Tamaño de modelo': '70B Q8', 'VRAM recomendada': '~70 GB+', 'Mejor build': 'Solo multi-GPU — ver nuestra guía de GPU' },
         ],
-        note: '¿Solo buscas una GPU (no un build completo)? Consulta nuestra [guía de compra de GPU](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+        note: '¿Solo buscas una GPU (no un build completo)? Consulta nuestra [guía de compra de GPU](/es/power-local-llm/best-gpu-buying-guide-local-llm).',
       },
       tier1: {
         title: 'Nivel 1: workstation de IA económica',
@@ -2149,11 +2149,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: 'Lectura relacionada',
         items: [
-          '[Mejor GPU para LLMs locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- guía de compra de GPU para cada nivel de workstation',
+          '[Mejor GPU para LLMs locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm) -- guía de compra de GPU para cada nivel de workstation',
           '[Mejor app de IA local para PC de gama baja](/es/power-local-llm/best-local-ai-app-low-end-pc) -- opciones de software si aún no estás listo para una workstation completa',
           '[Mejor Mac para IA local 2026](/es/power-local-llm/best-mac-for-local-ai-2026) -- alternativa Apple Silicon a una workstation GPU',
           '[Los mejores portátiles para ejecutar LLMs locales: guía de compra 2026](/es/power-local-llm/best-laptop-for-local-llm) -- opciones portátiles antes de comprometerte con un build de workstation',
-          '[Despliegue Local de Qwen: Guía Completa de Producción 2026](/es/power-local-llm/qwen-local-deployment-complete-guide-2026) -- despliegue en producción una vez construida tu workstation',
+          '[Despliegue Local de Qwen: Guía Completa de Producción 2026](/es/power-local-llm/qwen-local-deployment-complete-guide) -- despliegue en producción una vez construida tu workstation',
         ],
       },
     },
@@ -2204,7 +2204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Listas completas de componentes para tres builds de workstation de IA local: económico, recomendado y profesional, con precios de GPU fechados y el impacto de la escasez de DDR5 de 2026.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-23',
-      url: 'https://www.promptquorum.com/es/power-local-llm/best-workstation-build-local-ai-2026',
+      url: 'https://www.promptquorum.com/es/power-local-llm/best-workstation-build-local-ai',
       inLanguage: 'es',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -2306,7 +2306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '모델 크기': '70B Q4', '권장 VRAM': '약 40GB 이상', '최적 구성': '전문가형(듀얼 RTX 3090) 또는 추천형에서 오프로드' },
           { '모델 크기': '70B Q8', '권장 VRAM': '약 70GB 이상', '최적 구성': '멀티 GPU만 가능 — GPU 가이드 참조' },
         ],
-        note: '완제품이 아니라 GPU 단품이 궁금하다면 [GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026)를 참고하세요.',
+        note: '완제품이 아니라 GPU 단품이 궁금하다면 [GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm)를 참고하세요.',
       },
       tier1: {
         title: '1단계: 경제형 AI 워크스테이션',
@@ -2519,11 +2519,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: '관련 읽기',
         items: [
-          '[로컬 LLM 최적 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- 각 워크스테이션 단계별 GPU 구매 가이드',
+          '[로컬 LLM 최적 GPU 구매 가이드 2026](/ko/power-local-llm/best-gpu-buying-guide-local-llm) -- 각 워크스테이션 단계별 GPU 구매 가이드',
           '[저사양 PC 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-ai-app-low-end-pc) -- 풀 워크스테이션 준비가 되지 않은 경우 소프트웨어 선택지',
           '[로컬 AI를 위한 최고의 Mac 2026](/ko/power-local-llm/best-mac-for-local-ai-2026) -- GPU 워크스테이션의 Apple Silicon 대안',
           '[로컬 LLM 실행을 위한 최고의 노트북: 2026년 구매 가이드](/ko/power-local-llm/best-laptop-for-local-llm) -- 워크스테이션 빌드를 결정하기 전 휴대용 선택지',
-          '[Qwen 로컬 배포 완전 가이드 2026: 프로덕션 서버 구축](/ko/power-local-llm/qwen-local-deployment-complete-guide-2026) -- 워크스테이션 구축 후 프로덕션 배포',
+          '[Qwen 로컬 배포 완전 가이드 2026: 프로덕션 서버 구축](/ko/power-local-llm/qwen-local-deployment-complete-guide) -- 워크스테이션 구축 후 프로덕션 배포',
         ],
       },
     },
@@ -2574,7 +2574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: '3가지 로컬 AI 워크스테이션 빌드의 완전한 부품 목록: 경제형, 추천형, 전문가형. 날짜가 명시된 GPU 가격과 2026년 DDR5 부족의 영향 포함.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-23',
-      url: 'https://www.promptquorum.com/ko/power-local-llm/best-workstation-build-local-ai-2026',
+      url: 'https://www.promptquorum.com/ko/power-local-llm/best-workstation-build-local-ai',
       inLanguage: 'ko',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -2676,7 +2676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tamanho do modelo': '70B Q4', 'VRAM recomendada': '~40 GB+', 'Melhor build': 'Profissional (dual RTX 3090) ou offload no Recomendado' },
           { 'Tamanho do modelo': '70B Q8', 'VRAM recomendada': '~70 GB+', 'Melhor build': 'Só multi-GPU — veja nosso guia de GPU' },
         ],
-        note: 'Só quer uma GPU avulsa (não um build completo)? Veja nosso [guia de compra de GPU](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+        note: 'Só quer uma GPU avulsa (não um build completo)? Veja nosso [guia de compra de GPU](/pt/power-local-llm/best-gpu-buying-guide-local-llm).',
       },
       tier1: {
         title: 'Nível 1: workstation de IA econômica',
@@ -2889,11 +2889,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: 'Leitura relacionada',
         items: [
-          '[Melhor GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- guia de compra de GPU para cada nível de workstation',
+          '[Melhor GPU para LLMs locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm) -- guia de compra de GPU para cada nível de workstation',
           '[Melhor aplicativo de IA local para PC de baixo custo](/pt/power-local-llm/best-local-ai-app-low-end-pc) -- opções de software se você ainda não está pronto para uma workstation completa',
           '[Melhor Mac para IA local 2026](/pt/power-local-llm/best-mac-for-local-ai-2026) -- alternativa Apple Silicon a uma workstation GPU',
           '[Os melhores notebooks para rodar LLMs locais: guia de compra 2026](/pt/power-local-llm/best-laptop-for-local-llm) -- opções portáteis antes de se comprometer com um build de workstation',
-          '[Implantação Local do Qwen: Guia Completo de Produção 2026](/pt/power-local-llm/qwen-local-deployment-complete-guide-2026) -- implantação em produção depois de montar sua workstation',
+          '[Implantação Local do Qwen: Guia Completo de Produção 2026](/pt/power-local-llm/qwen-local-deployment-complete-guide) -- implantação em produção depois de montar sua workstation',
         ],
       },
     },
@@ -2944,7 +2944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Listas completas de componentes para três builds de workstation de IA local: econômico, recomendado e profissional, com preços de GPU datados e o impacto da escassez de DDR5 de 2026.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-23',
-      url: 'https://www.promptquorum.com/pt/power-local-llm/best-workstation-build-local-ai-2026',
+      url: 'https://www.promptquorum.com/pt/power-local-llm/best-workstation-build-local-ai',
       inLanguage: 'pt-BR',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -3047,7 +3047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'حجم النموذج': '70B Q4', 'VRAM الموصى به': '~40 GB+', 'أفضل إعداد': 'احترافي (RTX 3090 مزدوجة) أو تفريغ على الموصى به' },
           { 'حجم النموذج': '70B Q8', 'VRAM الموصى به': '~70 GB+', 'أفضل إعداد': 'GPU متعددة فقط — راجع دليل GPU' },
         ],
-        note: 'تريد GPU مفردة فقط (وليس إعداداً كاملاً)؟ راجع [دليل شراء GPU](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
+        note: 'تريد GPU مفردة فقط (وليس إعداداً كاملاً)؟ راجع [دليل شراء GPU](/ar/power-local-llm/best-gpu-buying-guide-local-llm).',
       },
       tier1: {
         title: 'المستوى 1: محطة عمل ذكاء اصطناعي اقتصادية',
@@ -3260,11 +3260,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: 'قراءة ذات صلة',
         items: [
-          '[أفضل وحدة GPU للنماذج المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) -- دليل شراء GPU لكل مستوى من مستويات محطات العمل',
+          '[أفضل وحدة GPU للنماذج المحلية 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm) -- دليل شراء GPU لكل مستوى من مستويات محطات العمل',
           '[أفضل تطبيق AI محلي لأجهزة الكمبيوتر ذات المواصفات المنخفضة](/ar/power-local-llm/best-local-ai-app-low-end-pc) -- خيارات البرامج إذا لم تكن مستعداً لمحطة عمل كاملة',
           '[أفضل Mac لتشغيل AI محلي 2026](/ar/power-local-llm/best-mac-for-local-ai-2026) -- بديل Apple Silicon لمحطة عمل GPU',
           '[أفضل أجهزة الكمبيوتر المحمولة لتشغيل النماذج اللغوية المحلية: دليل الشراء 2026](/ar/power-local-llm/best-laptop-for-local-llm) -- خيارات محمولة قبل الالتزام ببناء محطة عمل',
-          '[نشر Qwen محليًا: الدليل الكامل للإنتاج 2026](/ar/power-local-llm/qwen-local-deployment-complete-guide-2026) -- نشر الإنتاج بعد بناء محطة العمل',
+          '[نشر Qwen محليًا: الدليل الكامل للإنتاج 2026](/ar/power-local-llm/qwen-local-deployment-complete-guide) -- نشر الإنتاج بعد بناء محطة العمل',
         ],
       },
     },
@@ -3316,7 +3316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'قوائم مكونات كاملة لثلاثة إعدادات محطات عمل للذكاء الاصطناعي المحلي: اقتصادي وموصى به واحترافي، مع أسعار GPU مؤرَّخة وأثر نقص DDR5 في 2026.',
       datePublished: '2026-05-26',
       dateModified: '2026-12-23',
-      url: 'https://www.promptquorum.com/ar/power-local-llm/best-workstation-build-local-ai-2026',
+      url: 'https://www.promptquorum.com/ar/power-local-llm/best-workstation-build-local-ai',
       inLanguage: 'ar',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },

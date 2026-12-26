@@ -201,7 +201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Add your share of the base fee on top: without Proof-of-Holding, 5% on On-Demand and 1.25% on Spot (half of the 10% and 2.5% base fees, per the docs\' 50/50 renter/host split).',
           'Clore.ai\'s own [cost calculator guide](https://docs.clore.ai/guides/getting-started/cost-calculator) gives estimated RTX 4090 On-Demand rates of $0.10-0.15 per hour and says its prices are estimates; the listings PromptQuorum read were higher (lowest $0.17, median $0.42 among unrented servers).',
-          'For a decision between renting and owning, see [buy or rent an RTX 3090](/power-local-llm/rtx-3090-local-llm-buy-or-rent) and the [build vs rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          'For a decision between renting and owning, see [buy or rent an RTX 3090](/power-local-llm/rtx-3090-local-llm-buy-or-rent) and the [build vs rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       inferenceFit: {
@@ -232,7 +232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Good fit:** batch inference, evaluation runs, benchmarking a quantization, checkpointed fine-tuning on Spot, testing a model before buying hardware (see [buy or rent an RTX 3090](/power-local-llm/rtx-3090-local-llm-buy-or-rent)).',
           '**Possible with On-Demand:** longer training runs the docs describe as "can\'t be interrupted", with your own backups to external storage.',
           '**Poor fit:** customer data, personal data, regulated workloads, always-on production endpoints without a failover.',
-          '**Cost check:** compare marketplace pricing with your own hardware using the [build vs rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Cost check:** compare marketplace pricing with your own hardware using the [build vs rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       riskAndTrust: {
@@ -340,7 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Runpod Review](/power-local-llm/runpod-review): managed pods and serverless',
           '[Runpod vs Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing)',
           '[Cloud GPU Cost per Hour](/prompt-bites/cloud-gpu-cost-per-hour)',
-          '[Local LLM Cost Calculator: Build vs Rent](/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[Local LLM Cost Calculator: Build vs Rent](/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[How Much VRAM Does a Local LLM Need?](/local-llms/how-much-vram-local-llm)',
           '[How to Install Ollama](/local-llms/how-to-install-ollama)',
           '[vLLM Explained](/power-local-llm/vllm-explained)',
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Hinzu kommt Ihr Anteil an der Basisgebühr: ohne Proof-of-Holding 5 % bei On-Demand und 1,25 % bei Spot (die Hälfte der Basisgebühren von 10 % und 2,5 %, nach der 50/50-Aufteilung zwischen Mieter und Host laut Doku).',
           'Der [Kostenrechner-Leitfaden](https://docs.clore.ai/guides/getting-started/cost-calculator) von Clore.ai nennt geschätzte On-Demand-Preise für die RTX 4090 von 0,10 bis 0,15 $ pro Stunde und sagt, die Preise seien Schätzungen; die von PromptQuorum gelesenen Angebote lagen höher (niedrigster 0,17 $, Median 0,42 $ bei unvermieteten Servern).',
-          'Für die Entscheidung zwischen Mieten und Kaufen siehe [RTX 3090 kaufen oder mieten](/de/power-local-llm/rtx-3090-local-llm-buy-or-rent) und den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          'Für die Entscheidung zwischen Mieten und Kaufen siehe [RTX 3090 kaufen oder mieten](/de/power-local-llm/rtx-3090-local-llm-buy-or-rent) und den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       inferenceFit: {
@@ -602,7 +602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Gut geeignet:** Batch-Inferenz, Evaluierungsläufe, Benchmarking einer Quantisierung, Fine-Tuning mit Checkpoints auf Spot, Test eines Modells vor dem Hardwarekauf (siehe [RTX 3090 kaufen oder mieten](/de/power-local-llm/rtx-3090-local-llm-buy-or-rent)).',
           '**Mit On-Demand möglich:** längere Trainingsläufe, die die Doku als „can\'t be interrupted“ (nicht unterbrechbar) beschreibt, mit eigenen Backups auf externem Speicher.',
           '**Schlecht geeignet:** Kundendaten, personenbezogene Daten, regulierte Workloads, dauerhaft laufende Produktions-Endpoints ohne Failover.',
-          '**Kostencheck:** Vergleichen Sie Marktplatzpreise mit eigener Hardware über den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Kostencheck:** Vergleichen Sie Marktplatzpreise mit eigener Hardware über den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       riskAndTrust: {
@@ -710,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Runpod-Review](/de/power-local-llm/runpod-review): verwaltete Pods und Serverless',
           '[Runpod vs. Vast.ai: Preise](/de/prompt-bites/runpod-vs-vastai-pricing)',
           '[Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour)',
-          '[Kostenrechner für lokale LLMs: Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[Kostenrechner für lokale LLMs: Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[Wie viel VRAM braucht ein lokales LLM?](/de/local-llms/how-much-vram-local-llm)',
           '[Ollama installieren](/de/local-llms/how-to-install-ollama)',
           '[vLLM erklärt](/de/power-local-llm/vllm-explained)',
@@ -941,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Ajoutez votre part des frais de base : sans Proof-of-Holding, 5 % sur On-Demand et 1,25 % sur Spot (la moitié des frais de base de 10 % et 2,5 %, selon la répartition 50/50 entre locataire et hôte de la documentation).',
           'Le [guide du calculateur de coûts](https://docs.clore.ai/guides/getting-started/cost-calculator) de Clore.ai donne des tarifs On-Demand estimés pour la RTX 4090 de 0,10 à 0,15 $ par heure et précise que ses prix sont des estimations ; les offres lues par PromptQuorum étaient plus élevées (minimum 0,17 $, médiane 0,42 $ sur les serveurs non loués).',
-          'Pour choisir entre louer et acheter, voir [acheter ou louer une RTX 3090](/fr/power-local-llm/rtx-3090-local-llm-buy-or-rent) et le [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          'Pour choisir entre louer et acheter, voir [acheter ou louer une RTX 3090](/fr/power-local-llm/rtx-3090-local-llm-buy-or-rent) et le [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       inferenceFit: {
@@ -972,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bon choix :** inférence par lots, évaluations, benchmark d\'une quantification, fine-tuning avec checkpoints sur Spot, essai d\'un modèle avant d\'acheter du matériel (voir [acheter ou louer une RTX 3090](/fr/power-local-llm/rtx-3090-local-llm-buy-or-rent)).',
           '**Possible avec On-Demand :** entraînements plus longs que la documentation décrit comme « can\'t be interrupted » (ne pouvant pas être interrompus), avec vos propres sauvegardes sur un stockage externe.',
           '**Mauvais choix :** données clients, données personnelles, charges réglementées, endpoints de production toujours actifs sans basculement.',
-          '**Contrôle des coûts :** comparez les tarifs de la place de marché avec votre propre matériel grâce au [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Contrôle des coûts :** comparez les tarifs de la place de marché avec votre propre matériel grâce au [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       riskAndTrust: {
@@ -1080,7 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Avis sur Runpod](/fr/power-local-llm/runpod-review) : pods gérés et serverless',
           '[Tarifs Runpod vs Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing)',
           '[Coût horaire d\'un GPU cloud](/fr/prompt-bites/cloud-gpu-cost-per-hour)',
-          '[Calculateur de coûts des LLM locaux : achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[Calculateur de coûts des LLM locaux : achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[Combien de VRAM pour un LLM local ?](/fr/local-llms/how-much-vram-local-llm)',
           '[Installer Ollama](/fr/local-llms/how-to-install-ollama)',
           '[vLLM expliqué](/fr/power-local-llm/vllm-explained)',
@@ -1311,7 +1311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Suma tu parte de la comisión base: sin Proof-of-Holding, 5% en On-Demand y 1,25% en Spot (la mitad de las comisiones base del 10% y del 2,5%, según el reparto 50/50 entre quien alquila y el host que indican los docs).',
           'La [guía de la calculadora de costes](https://docs.clore.ai/guides/getting-started/cost-calculator) de Clore.ai da tarifas On-Demand estimadas para la RTX 4090 de $0,10 a $0,15 por hora y dice que sus precios son estimaciones; los anuncios que leyó PromptQuorum eran más altos (mínimo $0,17, mediana $0,42 en servidores sin alquilar).',
-          'Para decidir entre alquilar y comprar, consulta [comprar o alquilar una RTX 3090](/es/power-local-llm/rtx-3090-local-llm-buy-or-rent) y la [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          'Para decidir entre alquilar y comprar, consulta [comprar o alquilar una RTX 3090](/es/power-local-llm/rtx-3090-local-llm-buy-or-rent) y la [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       inferenceFit: {
@@ -1342,7 +1342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Buen ajuste:** inferencia por lotes, ejecuciones de evaluación, benchmarks de una cuantización, fine-tuning con checkpoints en Spot, probar un modelo antes de comprar hardware (consulta [comprar o alquilar una RTX 3090](/es/power-local-llm/rtx-3090-local-llm-buy-or-rent)).',
           '**Posible con On-Demand:** entrenamientos más largos que los docs describen como "can\'t be interrupted", con tus propias copias de seguridad en almacenamiento externo.',
           '**Mal ajuste:** datos de clientes, datos personales, cargas reguladas, endpoints de producción siempre activos sin failover.',
-          '**Comprobación de costes:** compara los precios del marketplace con tu propio hardware usando la [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Comprobación de costes:** compara los precios del marketplace con tu propio hardware usando la [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       riskAndTrust: {
@@ -1450,7 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análisis de Runpod](/es/power-local-llm/runpod-review): pods gestionados y serverless',
           '[Precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing)',
           '[Coste por hora de GPU en la nube](/es/prompt-bites/cloud-gpu-cost-per-hour)',
-          '[Calculadora de coste de LLM local: comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[Calculadora de coste de LLM local: comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[¿Cuánta VRAM necesita un LLM local?](/es/local-llms/how-much-vram-local-llm)',
           '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama)',
           '[vLLM explicado](/es/power-local-llm/vllm-explained)',
@@ -1681,7 +1681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '基本手数料の自分の負担分が加わります。Proof-of-Holdingなしでは、オンデマンドで5%、スポットで1.25%です（基本手数料10%と2.5%の半分で、ドキュメントにある借り手とホストの50/50の分担に基づきます）。',
           'Clore.aiの[コスト計算ガイド](https://docs.clore.ai/guides/getting-started/cost-calculator)は、RTX 4090のオンデマンド料金を1時間あたり0.10〜0.15ドルと見積もり、価格は推定だとしています。PromptQuorumが読み取った出品はそれより高く、最安は0.17ドル、未レンタルのサーバーの中央値は0.42ドルでした。',
-          '借りるか買うかの判断には、[RTX 3090：購入かレンタルか](/ja/power-local-llm/rtx-3090-local-llm-buy-or-rent)と[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)をご覧ください。',
+          '借りるか買うかの判断には、[RTX 3090：購入かレンタルか](/ja/power-local-llm/rtx-3090-local-llm-buy-or-rent)と[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)をご覧ください。',
         ],
       },
       inferenceFit: {
@@ -1712,7 +1712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**向いている用途：** バッチ推論、評価の実行、量子化のベンチマーク、スポットでのチェックポイント付きファインチューニング、ハードウェアを買う前のモデルのテスト（[RTX 3090：購入かレンタルか](/ja/power-local-llm/rtx-3090-local-llm-buy-or-rent)をご覧ください）。',
           '**オンデマンドなら可能：** ドキュメントが「can\'t be interrupted」と説明する長時間の学習。外部ストレージへの自前のバックアップが前提です。',
           '**不向き：** 顧客データ、個人データ、規制対象のワークロード、フェイルオーバーのない常時稼働の本番エンドポイント。',
-          '**コストの確認：** マーケットプレイスの料金と自前のハードウェアを、[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)で比較してください。',
+          '**コストの確認：** マーケットプレイスの料金と自前のハードウェアを、[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)で比較してください。',
         ],
       },
       riskAndTrust: {
@@ -1820,7 +1820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Runpodレビュー](/ja/power-local-llm/runpod-review)：マネージド型PodとServerless',
           '[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)',
           '[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)',
-          '[ローカルLLMのコスト計算ツール：購入とレンタル](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[ローカルLLMのコスト計算ツール：購入とレンタル](/ja/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[ローカルLLMに必要なVRAMは？](/ja/local-llms/how-much-vram-local-llm)',
           '[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)',
           '[vLLMの解説](/ja/power-local-llm/vllm-explained)',
@@ -2052,7 +2052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '还要加上你承担的那一半基础手续费：未持有持币证明时，按需 5%，Spot 1.25%（基础手续费 10% 和 2.5% 的一半，依据文档中租用方与主机方各 50% 的分摊）。',
           'Clore.ai 自己的[成本计算器指南](https://docs.clore.ai/guides/getting-started/cost-calculator)给出 RTX 4090 的按需估算费率为每小时 $0.10-0.15，并称其价格只是估算；PromptQuorum 读到的挂牌更高（最低 $0.17，未租服务器的中位数 $0.42）。',
-          '想在租用和购买之间做决定，请参阅[买还是租 RTX 3090](/zh/power-local-llm/rtx-3090-local-llm-buy-or-rent)和[自建与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)。',
+          '想在租用和购买之间做决定，请参阅[买还是租 RTX 3090](/zh/power-local-llm/rtx-3090-local-llm-buy-or-rent)和[自建与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)。',
         ],
       },
       inferenceFit: {
@@ -2083,7 +2083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**适合：** 批量推理、评估运行、对某种量化做基准测试、在 Spot 上带检查点的微调，以及在购买硬件前测试模型（参见[买还是租 RTX 3090](/zh/power-local-llm/rtx-3090-local-llm-buy-or-rent)）。',
           '**可用按需完成：** 文档称“can\'t be interrupted”（不可中断）的较长训练任务，并自行把备份保存到外部存储。',
           '**不适合：** 客户数据、个人数据、受监管的工作负载，以及没有故障切换的常驻生产端点。',
-          '**成本核对：** 用[自建与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)把市场价格与自有硬件做比较。',
+          '**成本核对：** 用[自建与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)把市场价格与自有硬件做比较。',
         ],
       },
       riskAndTrust: {
@@ -2191,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Runpod 点评](/zh/power-local-llm/runpod-review)：托管 Pod 和 Serverless',
           '[Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)',
           '[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)',
-          '[本地 LLM 成本计算器：自建与租用](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[本地 LLM 成本计算器：自建与租用](/zh/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[本地 LLM 需要多少显存？](/zh/local-llms/how-much-vram-local-llm)',
           '[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)',
           '[vLLM 详解](/zh/power-local-llm/vllm-explained)',
@@ -2422,7 +2422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '기본 수수료 중 본인 분담분이 추가됩니다. Proof-of-Holding이 없으면 온디맨드 5%, 스팟 1.25%입니다(기본 수수료 10%와 2.5%의 절반이며, 문서에 나온 대여하는 쪽과 호스트의 50/50 분담에 따른 것입니다).',
           'Clore.ai 자체의 [비용 계산기 가이드](https://docs.clore.ai/guides/getting-started/cost-calculator)는 RTX 4090 온디맨드 예상 요금을 시간당 $0.10-0.15로 제시하며 가격은 추정치라고 밝힙니다. PromptQuorum이 읽은 등록 가격은 더 높았습니다(최저 $0.17, 미대여 서버 중앙값 $0.42).',
-          '대여할지 살지 결정하려면 [RTX 3090 구매 vs 대여](/ko/power-local-llm/rtx-3090-local-llm-buy-or-rent)와 [구매 vs 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)를 참고하십시오.',
+          '대여할지 살지 결정하려면 [RTX 3090 구매 vs 대여](/ko/power-local-llm/rtx-3090-local-llm-buy-or-rent)와 [구매 vs 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)를 참고하십시오.',
         ],
       },
       inferenceFit: {
@@ -2453,7 +2453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**적합:** 배치 추론, 평가 실행, 양자화 벤치마킹, 스팟에서 체크포인트를 저장하는 파인튜닝, 하드웨어를 사기 전 모델 테스트([RTX 3090 구매 vs 대여](/ko/power-local-llm/rtx-3090-local-llm-buy-or-rent) 참고).',
           '**온디맨드로 가능:** 문서가 "can\'t be interrupted"(중단될 수 없다)고 설명하는 더 긴 학습 실행. 외부 스토리지에 직접 백업해야 합니다.',
           '**부적합:** 고객 데이터, 개인정보, 규제 대상 워크로드, 장애 조치가 없는 상시 가동 프로덕션 엔드포인트.',
-          '**비용 확인:** [구매 vs 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)로 마켓플레이스 가격과 직접 보유한 하드웨어를 비교하십시오.',
+          '**비용 확인:** [구매 vs 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)로 마켓플레이스 가격과 직접 보유한 하드웨어를 비교하십시오.',
         ],
       },
       riskAndTrust: {
@@ -2561,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Runpod 리뷰](/ko/power-local-llm/runpod-review): 관리형 Pod와 Serverless',
           '[Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)',
           '[클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour)',
-          '[로컬 LLM 비용 계산기: 구매 vs 대여](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[로컬 LLM 비용 계산기: 구매 vs 대여](/ko/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[로컬 LLM에는 VRAM이 얼마나 필요합니까?](/ko/local-llms/how-much-vram-local-llm)',
           '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)',
           '[vLLM 설명](/ko/power-local-llm/vllm-explained)',
@@ -2792,7 +2792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Some sua parte da taxa-base: sem Proof-of-Holding, 5% no On-Demand e 1,25% no Spot (metade das taxas-base de 10% e 2,5%, conforme a divisão 50/50 entre quem aluga e o host descrita na documentação).',
           'O [guia da calculadora de custos](https://docs.clore.ai/guides/getting-started/cost-calculator) da própria Clore.ai dá taxas On-Demand estimadas para a RTX 4090 de $0,10 a $0,15 por hora e diz que seus preços são estimativas; os anúncios que o PromptQuorum leu eram mais altos (mínimo $0,17, mediana $0,42 entre servidores sem aluguel).',
-          'Para decidir entre alugar e comprar, veja [comprar ou alugar uma RTX 3090](/pt/power-local-llm/rtx-3090-local-llm-buy-or-rent) e a [calculadora comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          'Para decidir entre alugar e comprar, veja [comprar ou alugar uma RTX 3090](/pt/power-local-llm/rtx-3090-local-llm-buy-or-rent) e a [calculadora comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       inferenceFit: {
@@ -2823,7 +2823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Boa opção:** inferência em lote, rodadas de avaliação, benchmark de uma quantização, fine-tuning com checkpoints no Spot, teste de um modelo antes de comprar hardware (veja [comprar ou alugar uma RTX 3090](/pt/power-local-llm/rtx-3090-local-llm-buy-or-rent)).',
           '**Possível com On-Demand:** treinos mais longos que a documentação descreve como "can\'t be interrupted" (não podem ser interrompidos), com backups próprios em armazenamento externo.',
           '**Opção ruim:** dados de clientes, dados pessoais, cargas regulamentadas, endpoints de produção sempre ativos sem failover.',
-          '**Checagem de custo:** compare os preços do marketplace com o seu próprio hardware usando a [calculadora comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**Checagem de custo:** compare os preços do marketplace com o seu próprio hardware usando a [calculadora comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       riskAndTrust: {
@@ -2931,7 +2931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise da Runpod](/pt/power-local-llm/runpod-review): pods gerenciados e serverless',
           '[Preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing)',
           '[Custo de GPU na Nuvem por Hora](/pt/prompt-bites/cloud-gpu-cost-per-hour)',
-          '[Calculadora de Custo de LLM Local: Comprar vs Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[Calculadora de Custo de LLM Local: Comprar vs Alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[Quanta VRAM um LLM Local Precisa?](/pt/local-llms/how-much-vram-local-llm)',
           '[Como Instalar o Ollama](/pt/local-llms/how-to-install-ollama)',
           '[vLLM Explicado](/pt/power-local-llm/vllm-explained)',
@@ -3162,7 +3162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'أضف حصتك من الرسم الأساسي: بدون Proof-of-Holding تبلغ 5% في On-Demand و1.25% في Spot (نصف الرسمين الأساسيين 10% و2.5%، وفق تقسيم 50/50 بين المستأجر والمضيف في الوثائق).',
           'يقدّر [دليل حاسبة التكلفة](https://docs.clore.ai/guides/getting-started/cost-calculator) لدى Clore.ai نفسها أسعار On-Demand لـ RTX 4090 بين $0.10 و$0.15 في الساعة، ويقول إن أسعاره تقديرية؛ وكانت الإعلانات التي قرأتها PromptQuorum أعلى (الأدنى $0.17، والوسيط $0.42 بين الخوادم غير المؤجَّرة).',
-          'للمفاضلة بين الاستئجار والشراء، راجع [شراء RTX 3090 أم استئجارها](/ar/power-local-llm/rtx-3090-local-llm-buy-or-rent) و[حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          'للمفاضلة بين الاستئجار والشراء، راجع [شراء RTX 3090 أم استئجارها](/ar/power-local-llm/rtx-3090-local-llm-buy-or-rent) و[حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       inferenceFit: {
@@ -3193,7 +3193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ملاءمة جيدة:** الاستدلال الدفعي، وجولات التقييم، واختبار أداء تكميم، والضبط الدقيق مع نقاط حفظ على Spot، وتجربة نموذج قبل شراء العتاد (راجع [شراء RTX 3090 أم استئجارها](/ar/power-local-llm/rtx-3090-local-llm-buy-or-rent)).',
           '**ممكنة مع On-Demand:** جولات تدريب أطول تصفها الوثائق بأنها «can\'t be interrupted» (لا يمكن مقاطعتها)، مع نسخ احتياطية خاصة بك إلى تخزين خارجي.',
           '**ملاءمة ضعيفة:** بيانات العملاء، والبيانات الشخصية، والأعمال الخاضعة للتنظيم، ونقاط النهاية الإنتاجية الدائمة بلا تحويل احتياطي.',
-          '**فحص التكلفة:** قارن أسعار السوق بعتادك الخاص باستخدام [حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026).',
+          '**فحص التكلفة:** قارن أسعار السوق بعتادك الخاص باستخدام [حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent).',
         ],
       },
       riskAndTrust: {
@@ -3301,7 +3301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Runpod](/ar/power-local-llm/runpod-review): Pods مُدارة وServerless',
           '[مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing)',
           '[تكلفة GPU السحابية في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour)',
-          '[حاسبة تكلفة LLM المحلي: الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026)',
+          '[حاسبة تكلفة LLM المحلي: الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent)',
           '[كم VRAM يحتاج نموذج LLM محلي؟](/ar/local-llms/how-much-vram-local-llm)',
           '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)',
           '[شرح vLLM](/ar/power-local-llm/vllm-explained)',

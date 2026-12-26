@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Add a small number of local-capable devices — Zigbee bulbs, a motion sensor, a plug — rather than many cloud-only gadgets.** This helps keep your setup private and expandable.',
         items: [
-          'Choose Zigbee, Z-Wave, or Matter devices for local control — see [best smart home devices 2026](/smart-home/best-smart-home-devices-2026).',
+          'Choose Zigbee, Z-Wave, or Matter devices for local control — see [best smart home devices 2026](/smart-home/best-smart-home-devices).',
           'Add a Zigbee coordinator to your hub for Zigbee devices.',
           'Avoid devices that need a cloud account for basic control.',
           'A smart plug is an easy first device: it needs no wiring and makes an existing lamp switchable.',
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant: Getting-Started Guide](/smart-home/home-assistant-getting-started) — set up the local hub',
           '[The Complete Guide to a Local Smart Home](/smart-home/local-smart-home-complete-guide) — the full local-first picture',
-          '[Best Smart Home Devices 2026](/smart-home/best-smart-home-devices-2026) — what to buy by category',
+          '[Best Smart Home Devices 2026](/smart-home/best-smart-home-devices) — what to buy by category',
           '[Best Smart Home Hubs](/smart-home/best-smart-home-hubs-2027) — compare hubs before you buy',
           '[What Is a Smart Home?](/smart-home/what-is-a-smart-home) — the basics first',
         ],
@@ -435,7 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**أضف عددًا صغيرًا من الأجهزة ذات القدرة المحلية — مصابيح Zigbee وحساس حركة وقابس — بدلًا من كثير من الأجهزة السحابية فقط.** هذا يساعد على إبقاء إعدادك خاصًا وقابلًا للتوسع.',
         items: [
-          'اختر أجهزة Zigbee أو Z-Wave أو Matter للتحكم المحلي — راجع [أفضل أجهزة المنزل الذكي 2026](/ar/smart-home/best-smart-home-devices-2026).',
+          'اختر أجهزة Zigbee أو Z-Wave أو Matter للتحكم المحلي — راجع [أفضل أجهزة المنزل الذكي 2026](/ar/smart-home/best-smart-home-devices).',
           'أضف منسق Zigbee إلى مركزك للأجهزة العاملة بـ Zigbee.',
           'تجنب الأجهزة التي تحتاج حسابًا سحابيًا للتحكم الأساسي.',
           'القابس الذكي جهاز أول سهل: لا يحتاج إلى تمديدات ويجعل مصباحك الحالي قابلًا للتحكم.',
@@ -516,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant: دليل البدء](/ar/smart-home/home-assistant-getting-started) — إعداد المركز المحلي',
           '[الدليل الكامل للمنزل الذكي المحلي](/ar/smart-home/local-smart-home-complete-guide) — الصورة الكاملة للمحلي أولًا',
-          '[أفضل أجهزة المنزل الذكي 2026](/ar/smart-home/best-smart-home-devices-2026) — ما تشتريه حسب الفئة',
+          '[أفضل أجهزة المنزل الذكي 2026](/ar/smart-home/best-smart-home-devices) — ما تشتريه حسب الفئة',
           '[أفضل مراكز المنزل الذكي](/ar/smart-home/best-smart-home-hubs-2027) — قارن المراكز قبل أن تشتري',
           '[ما هو المنزل الذكي؟](/ar/smart-home/what-is-a-smart-home) — الأساسيات أولًا',
         ],
@@ -710,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Fügen Sie eine kleine Anzahl lokal-fähiger Geräte hinzu – Zigbee-Leuchtmittel, einen Bewegungssensor, eine Steckdose – statt vieler nur-Cloud-Geräte.** Das hilft, Ihr Setup privat und erweiterbar zu halten.',
         items: [
-          'Wählen Sie Zigbee-, Z-Wave- oder Matter-Geräte für lokale Steuerung – siehe [beste Smart-Home-Geräte 2026](/de/smart-home/best-smart-home-devices-2026).',
+          'Wählen Sie Zigbee-, Z-Wave- oder Matter-Geräte für lokale Steuerung – siehe [beste Smart-Home-Geräte 2026](/de/smart-home/best-smart-home-devices).',
           'Fügen Sie Ihrem Hub einen Zigbee-Koordinator für Zigbee-Geräte hinzu.',
           'Vermeiden Sie Geräte, die für die Grundsteuerung ein Cloud-Konto brauchen.',
           'Eine smarte Steckdose ist ein einfaches erstes Gerät: Sie braucht keine Verkabelung und macht eine vorhandene Lampe schaltbar.',
@@ -791,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant: Erste Schritte](/de/smart-home/home-assistant-getting-started) – den lokalen Hub einrichten',
           '[Der komplette Leitfaden zum lokalen Smart Home](/de/smart-home/local-smart-home-complete-guide) – das vollständige Local-First-Bild',
-          '[Beste Smart-Home-Geräte 2026](/de/smart-home/best-smart-home-devices-2026) – was man nach Kategorie kauft',
+          '[Beste Smart-Home-Geräte 2026](/de/smart-home/best-smart-home-devices) – was man nach Kategorie kauft',
           '[Beste Smart-Home-Hubs](/de/smart-home/best-smart-home-hubs-2027) – Hubs vergleichen, bevor Sie kaufen',
           '[Was ist ein Smart Home?](/de/smart-home/what-is-a-smart-home) – zuerst die Grundlagen',
         ],
@@ -985,7 +985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Añade un número pequeño de dispositivos con capacidad local —bombillas Zigbee, un sensor de movimiento, un enchufe— en vez de muchos aparatos solo-nube.** Esto ayuda a mantener tu configuración privada y ampliable.',
         items: [
-          'Elige dispositivos Zigbee, Z-Wave o Matter para control local — consulta [mejores dispositivos de smart home 2026](/es/smart-home/best-smart-home-devices-2026).',
+          'Elige dispositivos Zigbee, Z-Wave o Matter para control local — consulta [mejores dispositivos de smart home 2026](/es/smart-home/best-smart-home-devices).',
           'Añade un coordinador Zigbee a tu hub para los dispositivos Zigbee.',
           'Evita dispositivos que necesiten una cuenta en la nube para el control básico.',
           'Un enchufe inteligente es un buen primer dispositivo: no necesita cableado y permite controlar una lámpara que ya tienes.',
@@ -1066,7 +1066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant: primeros pasos](/es/smart-home/home-assistant-getting-started) — monta el hub local',
           '[La guía completa del smart home local](/es/smart-home/local-smart-home-complete-guide) — la imagen local-first completa',
-          '[Mejores dispositivos de smart home 2026](/es/smart-home/best-smart-home-devices-2026) — qué comprar por categoría',
+          '[Mejores dispositivos de smart home 2026](/es/smart-home/best-smart-home-devices) — qué comprar por categoría',
           '[Mejores hubs de smart home](/es/smart-home/best-smart-home-hubs-2027) — compara hubs antes de comprar',
           '[¿Qué es un smart home?](/es/smart-home/what-is-a-smart-home) — primero lo básico',
         ],
@@ -1260,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**클라우드 전용 기기를 많이 구매하는 대신 로컬 지원 기기(Zigbee 전구, 동작 센서, 플러그) 몇 가지를 추가하십시오.** 이렇게 하면 설정을 프라이빗하고 확장 가능하게 유지하는 데 도움이 됩니다.',
         items: [
-          '로컬 제어를 위해 Zigbee, Z-Wave 또는 Matter 기기를 선택하십시오 — [2026 최고의 스마트홈 기기](/ko/smart-home/best-smart-home-devices-2026)를 참조하십시오.',
+          '로컬 제어를 위해 Zigbee, Z-Wave 또는 Matter 기기를 선택하십시오 — [2026 최고의 스마트홈 기기](/ko/smart-home/best-smart-home-devices)를 참조하십시오.',
           'Zigbee 기기를 위해 허브에 Zigbee 코디네이터를 추가하십시오.',
           '기본 제어에 클라우드 계정이 필요한 기기는 피하십시오.',
           '첫 기기로는 스마트 플러그가 간편합니다. 배선 작업 없이 기존 조명을 켜고 끌 수 있습니다.',
@@ -1341,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant 시작 가이드](/ko/smart-home/home-assistant-getting-started) — 로컬 허브 구성',
           '[로컬 스마트홈 완전 가이드](/ko/smart-home/local-smart-home-complete-guide) — 로컬 우선 완전한 그림',
-          '[2026 최고의 스마트홈 기기](/ko/smart-home/best-smart-home-devices-2026) — 카테고리별 구매 가이드',
+          '[2026 최고의 스마트홈 기기](/ko/smart-home/best-smart-home-devices) — 카테고리별 구매 가이드',
           '[최고의 스마트홈 허브](/ko/smart-home/best-smart-home-hubs-2027) — 구매 전에 허브 비교',
           '[스마트홈이란?](/ko/smart-home/what-is-a-smart-home) — 기초부터',
         ],
@@ -1535,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Ajoutez un petit nombre d\'appareils à capacité locale — ampoules Zigbee, un capteur de mouvement, une prise — plutôt que beaucoup d\'appareils tout-cloud.** Cela aide à garder votre installation privée et extensible.',
         items: [
-          'Choisissez des appareils Zigbee, Z-Wave ou Matter pour le contrôle local — voir [meilleurs appareils de maison connectée 2026](/fr/smart-home/best-smart-home-devices-2026).',
+          'Choisissez des appareils Zigbee, Z-Wave ou Matter pour le contrôle local — voir [meilleurs appareils de maison connectée 2026](/fr/smart-home/best-smart-home-devices).',
           'Ajoutez un coordinateur Zigbee à votre hub pour les appareils Zigbee.',
           'Évitez les appareils qui nécessitent un compte cloud pour le contrôle de base.',
           'Une prise connectée est un premier appareil facile : aucun câblage, et une lampe existante devient pilotable.',
@@ -1616,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant : premiers pas](/fr/smart-home/home-assistant-getting-started) — configurer le hub local',
           '[Le guide complet de la maison connectée locale](/fr/smart-home/local-smart-home-complete-guide) — la vue d\'ensemble local-first',
-          '[Meilleurs appareils de maison connectée 2026](/fr/smart-home/best-smart-home-devices-2026) — quoi acheter par catégorie',
+          '[Meilleurs appareils de maison connectée 2026](/fr/smart-home/best-smart-home-devices) — quoi acheter par catégorie',
           '[Meilleurs hubs de maison connectée](/fr/smart-home/best-smart-home-hubs-2027) — comparer les hubs avant d\'acheter',
           '[Qu\'est-ce qu\'une maison connectée ?](/fr/smart-home/what-is-a-smart-home) — d\'abord les bases',
         ],
@@ -1810,7 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**多くのクラウド専用機器ではなく、少数のローカル対応機器——Zigbee 電球、人感センサー、プラグ——を追加しましょう。** これで設定をプライベートかつ拡張可能に保ちやすくなります。',
         items: [
-          'ローカル制御には Zigbee、Z-Wave、Matter の機器を選ぶ——[最適なスマートホーム機器 2026](/ja/smart-home/best-smart-home-devices-2026)を参照。',
+          'ローカル制御には Zigbee、Z-Wave、Matter の機器を選ぶ——[最適なスマートホーム機器 2026](/ja/smart-home/best-smart-home-devices)を参照。',
           'Zigbee 機器のためにハブへ Zigbee コーディネーターを追加。',
           '基本制御にクラウドアカウントを要する機器は避ける。',
           '最初の機器にはスマートプラグが手軽です。配線工事なしで、今ある照明をオン・オフできるようになります。',
@@ -1891,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant 入門](/ja/smart-home/home-assistant-getting-started) — ローカルハブを設定する',
           '[ローカルスマートホーム完全ガイド](/ja/smart-home/local-smart-home-complete-guide) — 完全なローカルファーストの全体像',
-          '[最適なスマートホーム機器 2026](/ja/smart-home/best-smart-home-devices-2026) — カテゴリー別に何を買うか',
+          '[最適なスマートホーム機器 2026](/ja/smart-home/best-smart-home-devices) — カテゴリー別に何を買うか',
           '[最適なスマートホームハブ](/ja/smart-home/best-smart-home-hubs-2027) — 購入前にハブを比較する',
           '[スマートホームとは？](/ja/smart-home/what-is-a-smart-home) — まず基本',
         ],
@@ -2085,7 +2085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Adicione um número pequeno de dispositivos com capacidade local — lâmpadas Zigbee, um sensor de movimento, uma tomada — em vez de muitos aparelhos só-nuvem.** Isso ajuda a manter sua configuração privada e expansível.',
         items: [
-          'Escolha dispositivos Zigbee, Z-Wave ou Matter para controle local — veja [melhores dispositivos de casa inteligente 2026](/pt/smart-home/best-smart-home-devices-2026).',
+          'Escolha dispositivos Zigbee, Z-Wave ou Matter para controle local — veja [melhores dispositivos de casa inteligente 2026](/pt/smart-home/best-smart-home-devices).',
           'Adicione um coordenador Zigbee ao seu hub para os dispositivos Zigbee.',
           'Evite dispositivos que precisam de uma conta na nuvem para o controle básico.',
           'Uma tomada inteligente é um bom primeiro aparelho: não exige fiação e permite controlar um abajur que você já tem.',
@@ -2166,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant: primeiros passos](/pt/smart-home/home-assistant-getting-started) — monte o hub local',
           '[O guia completo da casa inteligente local](/pt/smart-home/local-smart-home-complete-guide) — o panorama local-first completo',
-          '[Melhores dispositivos de casa inteligente 2026](/pt/smart-home/best-smart-home-devices-2026) — o que comprar por categoria',
+          '[Melhores dispositivos de casa inteligente 2026](/pt/smart-home/best-smart-home-devices) — o que comprar por categoria',
           '[Melhores hubs de casa inteligente](/pt/smart-home/best-smart-home-hubs-2027) — compare hubs antes de comprar',
           '[O que é uma casa inteligente?](/pt/smart-home/what-is-a-smart-home) — primeiro o básico',
         ],
@@ -2360,7 +2360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**添加少量支持本地的设备——Zigbee 灯泡、一个人体传感器、一个插座——而不是许多仅限云端的设备。** 这有助于让你的配置保持私密且可扩展。',
         items: [
-          '为本地控制选择 Zigbee、Z-Wave 或 Matter 设备——参见[最佳智能家居设备 2026](/zh/smart-home/best-smart-home-devices-2026)。',
+          '为本地控制选择 Zigbee、Z-Wave 或 Matter 设备——参见[最佳智能家居设备 2026](/zh/smart-home/best-smart-home-devices)。',
           '为 Zigbee 设备给中枢添加一个 Zigbee 协调器。',
           '避免基础控制就要求云端账户的设备。',
           '智能插座是很好的第一件设备：无需布线，就能让现有台灯可控。',
@@ -2441,7 +2441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant 入门](/zh/smart-home/home-assistant-getting-started) — 配置本地中枢',
           '[本地智能家居完整指南](/zh/smart-home/local-smart-home-complete-guide) — 完整的本地优先全貌',
-          '[最佳智能家居设备 2026](/zh/smart-home/best-smart-home-devices-2026) — 按类别买什么',
+          '[最佳智能家居设备 2026](/zh/smart-home/best-smart-home-devices) — 按类别买什么',
           '[最佳智能家居中枢](/zh/smart-home/best-smart-home-hubs-2027) — 购买前先比较中枢',
           '[什么是智能家居？](/zh/smart-home/what-is-a-smart-home) — 先打基础',
         ],

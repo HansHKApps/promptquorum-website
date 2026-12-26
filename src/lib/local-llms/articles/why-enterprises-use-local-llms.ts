@@ -308,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What if we need cloud scale but GDPR compliance?',
-            a: 'Rented GPUs in EU data centers are one option: see [EU cloud GPU providers](/local-llms/eu-cloud-gpu-gdpr-2026). EU location alone does not make processing compliant; you need a data processing agreement and a check of possible third-country access.',
+            a: 'Rented GPUs in EU data centers are one option: see [EU cloud GPU providers](/local-llms/eu-cloud-gpu-gdpr). EU location alone does not make processing compliant; you need a data processing agreement and a check of possible third-country access.',
           },
           {
             q: 'Can we use cloud embeddings with local LLMs?',
@@ -719,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué pasa si necesitamos escala en la nube pero cumplimiento con GDPR?',
-            a: 'Las GPU alquiladas en centros de datos de la UE son una opción: consulta los [proveedores de GPU en la nube en la UE](/es/local-llms/eu-cloud-gpu-gdpr-2026). La ubicación no basta: hacen falta un contrato de encargo y revisar posibles accesos desde terceros países.',
+            a: 'Las GPU alquiladas en centros de datos de la UE son una opción: consulta los [proveedores de GPU en la nube en la UE](/es/local-llms/eu-cloud-gpu-gdpr). La ubicación no basta: hacen falta un contrato de encargo y revisar posibles accesos desde terceros países.',
           },
           {
             q: '¿Podemos usar embeddings en la nube con LLMs locales?',
@@ -1131,7 +1131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ماذا لو احتجنا توسع السحابة مع الامتثال لـ GDPR؟',
-            a: 'استئجار GPU في مراكز بيانات أوروبية خيار متاح: راجع [مزودي GPU السحابية في أوروبا](/ar/local-llms/eu-cloud-gpu-gdpr-2026). الموقع وحده لا يكفي، إذ يلزم اتفاق معالجة بيانات ومراجعة إمكانية الوصول من دول أخرى.',
+            a: 'استئجار GPU في مراكز بيانات أوروبية خيار متاح: راجع [مزودي GPU السحابية في أوروبا](/ar/local-llms/eu-cloud-gpu-gdpr). الموقع وحده لا يكفي، إذ يلزم اتفاق معالجة بيانات ومراجعة إمكانية الوصول من دول أخرى.',
           },
           {
             q: 'هل يمكن استخدام تضمينات سحابية مع LLM محلي؟',
@@ -1544,7 +1544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'E se precisarmos da escala da nuvem com conformidade GDPR?',
-            a: 'GPUs alugadas em data centers da UE são uma opção: veja os [provedores de GPU em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr-2026). A localização não basta: é preciso um contrato de tratamento de dados e avaliar acessos de outros países.',
+            a: 'GPUs alugadas em data centers da UE são uma opção: veja os [provedores de GPU em nuvem na UE](/pt/local-llms/eu-cloud-gpu-gdpr). A localização não basta: é preciso um contrato de tratamento de dados e avaliar acessos de outros países.',
           },
           {
             q: 'Podemos usar embeddings em nuvem com LLMs locais?',
@@ -1956,7 +1956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was tun, wenn wir Cloud-Skalierung und DSGVO-Konformität brauchen?',
-            a: 'Gemietete GPUs in EU-Rechenzentren sind eine Option: siehe [EU-Cloud-GPU-Anbieter](/de/local-llms/eu-cloud-gpu-gdpr-2026). Der EU-Standort allein macht die Verarbeitung nicht konform; nötig sind ein Auftragsverarbeitungsvertrag und eine Prüfung möglicher Drittlandzugriffe.',
+            a: 'Gemietete GPUs in EU-Rechenzentren sind eine Option: siehe [EU-Cloud-GPU-Anbieter](/de/local-llms/eu-cloud-gpu-gdpr). Der EU-Standort allein macht die Verarbeitung nicht konform; nötig sind ein Auftragsverarbeitungsvertrag und eine Prüfung möglicher Drittlandzugriffe.',
           },
           {
             q: 'Können wir Cloud-Embeddings mit lokalen LLMs verwenden?',
@@ -2368,7 +2368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Et s\'il nous faut l\'échelle du cloud avec le RGPD ?',
-            a: 'Des GPU loués dans des centres de données de l\'UE sont une option : voir les [fournisseurs de GPU cloud en UE](/fr/local-llms/eu-cloud-gpu-gdpr-2026). La localisation seule ne rend pas conforme : il faut un contrat de sous-traitance et examiner l\'accès possible depuis des pays tiers.',
+            a: 'Des GPU loués dans des centres de données de l\'UE sont une option : voir les [fournisseurs de GPU cloud en UE](/fr/local-llms/eu-cloud-gpu-gdpr). La localisation seule ne rend pas conforme : il faut un contrat de sous-traitance et examiner l\'accès possible depuis des pays tiers.',
           },
           {
             q: 'Peut-on utiliser des embeddings cloud avec un LLM local ?',
@@ -2781,7 +2781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'クラウドの規模とGDPR対応の両方が必要な場合は?',
-            a: 'EU内のデータセンターでGPUを借りる方法があります。[EUのクラウドGPU事業者](/ja/local-llms/eu-cloud-gpu-gdpr-2026)を参照してください。所在地だけでは適合にならず、委託契約と第三国からのアクセスの確認が必要です。',
+            a: 'EU内のデータセンターでGPUを借りる方法があります。[EUのクラウドGPU事業者](/ja/local-llms/eu-cloud-gpu-gdpr)を参照してください。所在地だけでは適合にならず、委託契約と第三国からのアクセスの確認が必要です。',
           },
           {
             q: 'ローカルLLMでクラウドの埋め込みを使えますか?',
@@ -3194,7 +3194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '既要云端规模又要符合GDPR怎么办?',
-            a: '可以租用欧盟数据中心的GPU,参见[欧盟云GPU服务商](/zh/local-llms/eu-cloud-gpu-gdpr-2026)。仅位于欧盟并不等于合规,还需要数据处理协议,并评估第三国访问的可能。',
+            a: '可以租用欧盟数据中心的GPU,参见[欧盟云GPU服务商](/zh/local-llms/eu-cloud-gpu-gdpr)。仅位于欧盟并不等于合规,还需要数据处理协议,并评估第三国访问的可能。',
           },
           {
             q: '本地LLM可以搭配云端嵌入服务吗?',
@@ -3606,7 +3606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '클라우드 규모가 필요하지만 GDPR 컴플라이언스도 요구될 때는 어떻게 해야 합니까?',
-            a: 'EU 데이터센터의 GPU를 임대하는 방법이 있습니다. [EU 클라우드 GPU 제공업체](/ko/local-llms/eu-cloud-gpu-gdpr-2026)를 참고하십시오. 위치만으로는 준수가 되지 않으며 처리 위탁 계약과 제3국 접근 검토가 필요합니다.',
+            a: 'EU 데이터센터의 GPU를 임대하는 방법이 있습니다. [EU 클라우드 GPU 제공업체](/ko/local-llms/eu-cloud-gpu-gdpr)를 참고하십시오. 위치만으로는 준수가 되지 않으며 처리 위탁 계약과 제3국 접근 검토가 필요합니다.',
           },
           {
             q: '클라우드 임베딩을 로컬 LLM과 함께 사용할 수 있습니까?',

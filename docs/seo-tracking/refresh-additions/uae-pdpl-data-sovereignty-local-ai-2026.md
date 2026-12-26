@@ -131,10 +131,10 @@
 - Whether the prompt holds personal or sensitive data, which Article 22 or 23 route applies, whether sector rules bar the export, where logs are kept, whether data is used for training, and whether masking or a UAE-hosted model would avoid the transfer.
 - Mainland and most free zone companies follow the federal PDPL. DIFC entities follow the centre\'s own data protection statute (Law 5 of 2020, as amended). ADGM entities follow the ADGM Data Protection Regulations 2021. Groups must map each legal entity.
 - Which open-weight AI models suit sovereign UAE deployment?
-- Candidates include Falcon 3 (TII, Abu Dhabi), Jais 2 (Arabic-English, 8B and 70B), Llama 3.1 and Qwen3. Licences differ, so read each model card. PromptQuorum has not tested these models for PDPL use. See our [Best Arabic Local LLMs guide](/local-llms/best-arabic-local-llms-2026).
+- Candidates include Falcon 3 (TII, Abu Dhabi), Jais 2 (Arabic-English, 8B and 70B), Llama 3.1 and Qwen3. Licences differ, so read each model card. PromptQuorum has not tested these models for PDPL use. See our [Best Arabic Local LLMs guide](/local-llms/best-arabic-local-llms).
 - [Enterprise Compliance: GDPR, HIPAA, SOC2 and AI Regulations](/local-llms/enterprise-compliance-local-llms): Comparison with global compliance frameworks
 - [On-Prem Air-Gapped Local LLM](/local-llms/on-prem-air-gapped-local-llm): Offline deployment for classified or regulated data
-- [Best Arabic Local LLMs: Jais, Falcon & Running Arabic AI On-Premise](/local-llms/best-arabic-local-llms-2026): Arabic-language models
+- [Best Arabic Local LLMs: Jais, Falcon & Running Arabic AI On-Premise](/local-llms/best-arabic-local-llms): Arabic-language models
 - [Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist): Verification checklist
 - [Why Enterprises Use Local LLMs](/local-llms/why-enterprises-use-local-llms): Business and compliance case
 - [Federal Decree-Law No. 45 of 2021, official legislation portal](https://uaelegislation.gov.ae/en/legislations/1972)
@@ -298,10 +298,10 @@
 - ما الفرق بين القانون الاتحادي وقانون DIFC ولوائح ADGM؟
 - تتبع شركات البر الرئيسي ومعظم المناطق الحرة القانون الاتحادي. وتتبع كيانات DIFC قانونها رقم 5 لسنة 2020 المعدّل، وكيانات ADGM لوائح حماية البيانات 2021. وتربط المجموعات كل كيان على حدة.
 - ما النماذج مفتوحة الأوزان المناسبة للنشر السيادي في الإمارات؟
-- من المرشحين Falcon 3 (معهد TII في أبوظبي)، وJais 2 (عربي-إنجليزي، 8B و70B)، وLlama 3.1، وQwen3. وتختلف التراخيص فاقرأ كل بطاقة. ولم تختبر PromptQuorum هذه النماذج للاستخدام في إطار القانون. انظر [دليل النماذج العربية المحلية](/ar/local-llms/best-arabic-local-llms-2026).
+- من المرشحين Falcon 3 (معهد TII في أبوظبي)، وJais 2 (عربي-إنجليزي، 8B و70B)، وLlama 3.1، وQwen3. وتختلف التراخيص فاقرأ كل بطاقة. ولم تختبر PromptQuorum هذه النماذج للاستخدام في إطار القانون. انظر [دليل النماذج العربية المحلية](/ar/local-llms/best-arabic-local-llms).
 - [امتثال المؤسسات: GDPR وHIPAA وSOC2 ولوائح الذكاء الاصطناعي](/ar/local-llms/enterprise-compliance-local-llms): مقارنة بالأطر العالمية
 - [On-Prem Air-Gapped Local LLM](/ar/local-llms/on-prem-air-gapped-local-llm): نشر دون اتصال للبيانات المصنفة أو المنظمة
-- [النماذج العربية المحلية: Jais وFalcon](/ar/local-llms/best-arabic-local-llms-2026): نماذج باللغة العربية
+- [النماذج العربية المحلية: Jais وFalcon](/ar/local-llms/best-arabic-local-llms): نماذج باللغة العربية
 - [قائمة أمن وخصوصية النماذج المحلية](/ar/local-llms/local-llm-security-privacy-checklist): قائمة تحقق
 - [لماذا تستخدم المؤسسات النماذج المحلية](/ar/local-llms/why-enterprises-use-local-llms): المبررات التجارية والقانونية
 - [المرسوم بقانون اتحادي رقم 45 لسنة 2021، بوابة التشريعات الرسمية](https://uaelegislation.gov.ae/en/legislations/1972)
@@ -475,7 +475,7 @@
 - Kandidaten sind Falcon 3 (TII, Abu Dhabi), Jais 2 (Arabisch-Englisch, 8B und 70B), Llama 3.1 und Qwen3. Die Lizenzen unterscheiden sich, lesen Sie jede Modellkarte. PromptQuorum hat diese Modelle nicht für den PDPL-Einsatz getestet. Siehe unseren [Leitfaden zu arabischen lokalen LLMs](/de/local-llms
 - [Compliance für Unternehmen: DSGVO, HIPAA, SOC2 und KI-Regeln](/de/local-llms/enterprise-compliance-local-llms): Vergleich mit internationalen Regelwerken
 - [On-Prem Air-Gapped Local LLM](/de/local-llms/on-prem-air-gapped-local-llm): Offline-Betrieb für eingestufte oder regulierte Daten
-- [Arabische lokale LLMs: Jais, Falcon und KI on-premise](/de/local-llms/best-arabic-local-llms-2026): Modelle für Arabisch
+- [Arabische lokale LLMs: Jais, Falcon und KI on-premise](/de/local-llms/best-arabic-local-llms): Modelle für Arabisch
 - [Checkliste Sicherheit und Datenschutz für lokale LLMs](/de/local-llms/local-llm-security-privacy-checklist): Prüfliste
 - [Warum Unternehmen lokale LLMs nutzen](/de/local-llms/why-enterprises-use-local-llms): Geschäfts- und Compliance-Argumente
 - [Federal Decree-Law Nr. 45 von 2021, offizielles Gesetzesportal](https://uaelegislation.gov.ae/en/legislations/1972)
@@ -655,10 +655,10 @@
 - ¿En qué se diferencian la PDPL federal, la ley del DIFC y la del ADGM?
 - Las empresas del territorio y la mayoría de zonas francas siguen la PDPL federal. Las del DIFC, su Ley n.º 5 de 2020 modificada; las del ADGM, las Data Protection Regulations 2021. Cada grupo asigna sus entidades una a una.
 - ¿Qué modelos de pesos abiertos sirven para un despliegue soberano en los EAU?
-- Candidatos: Falcon 3 (TII, Abu Dabi), Jais 2 (árabe-inglés, 8B y 70B), Llama 3.1 y Qwen3. Las licencias difieren, lee cada ficha. PromptQuorum no ha probado estos modelos para uso bajo la PDPL. Consulta nuestra [guía de LLM locales en árabe](/es/local-llms/best-arabic-local-llms-2026).
+- Candidatos: Falcon 3 (TII, Abu Dabi), Jais 2 (árabe-inglés, 8B y 70B), Llama 3.1 y Qwen3. Las licencias difieren, lee cada ficha. PromptQuorum no ha probado estos modelos para uso bajo la PDPL. Consulta nuestra [guía de LLM locales en árabe](/es/local-llms/best-arabic-local-llms).
 - [Cumplimiento empresarial: RGPD, HIPAA, SOC2 y normas de IA](/es/local-llms/enterprise-compliance-local-llms): Comparación con marcos internacionales
 - [On-Prem Air-Gapped Local LLM](/es/local-llms/on-prem-air-gapped-local-llm): Despliegue sin conexión para datos clasificados o regulados
-- [LLM locales en árabe: Jais, Falcon e IA on-premise](/es/local-llms/best-arabic-local-llms-2026): Modelos en árabe
+- [LLM locales en árabe: Jais, Falcon e IA on-premise](/es/local-llms/best-arabic-local-llms): Modelos en árabe
 - [Lista de seguridad y privacidad para LLM locales](/es/local-llms/local-llm-security-privacy-checklist): Verificaciones
 - [Por qué las empresas usan LLM locales](/es/local-llms/why-enterprises-use-local-llms): Argumentos de negocio y cumplimiento
 - [Decreto-Ley Federal n.º 45 de 2021, portal oficial de legislación](https://uaelegislation.gov.ae/en/legislations/1972)
@@ -840,10 +840,10 @@
 - Quelle différence entre le PDPL fédéral, le droit du DIFC et celui de l\'ADGM ?
 - Les sociétés du territoire et la plupart des zones franches suivent le PDPL fédéral. Les entités du DIFC suivent sa loi n° 5 de 2020 modifiée, celles de l\'ADGM les Data Protection Regulations 2021. Un groupe rattache chaque entité séparément.
 - Quels modèles à poids ouverts pour un déploiement souverain aux EAU ?
-- Parmi les candidats : Falcon 3 (TII, Abu Dhabi), Jais 2 (arabe-anglais, 8B et 70B), Llama 3.1 et Qwen3. Les licences diffèrent, lisez chaque fiche. PromptQuorum n\'a pas testé ces modèles pour un usage PDPL. Voir notre [guide des LLM locaux arabes](/fr/local-llms/best-arabic-local-llms-2026).
+- Parmi les candidats : Falcon 3 (TII, Abu Dhabi), Jais 2 (arabe-anglais, 8B et 70B), Llama 3.1 et Qwen3. Les licences diffèrent, lisez chaque fiche. PromptQuorum n\'a pas testé ces modèles pour un usage PDPL. Voir notre [guide des LLM locaux arabes](/fr/local-llms/best-arabic-local-llms).
 - [Conformité en entreprise : RGPD, HIPAA, SOC2 et règles sur l\'IA](/fr/local-llms/enterprise-compliance-local-llms): Comparaison avec les cadres internationaux
 - [On-Prem Air-Gapped Local LLM](/fr/local-llms/on-prem-air-gapped-local-llm): Déploiement hors ligne pour données classifiées ou réglementées
-- [LLM locaux arabes : Jais, Falcon et IA sur site](/fr/local-llms/best-arabic-local-llms-2026): Modèles en arabe
+- [LLM locaux arabes : Jais, Falcon et IA sur site](/fr/local-llms/best-arabic-local-llms): Modèles en arabe
 - [Liste de contrôle sécurité et confidentialité des LLM locaux](/fr/local-llms/local-llm-security-privacy-checklist): Vérifications
 - [Pourquoi les entreprises utilisent des LLM locaux](/fr/local-llms/why-enterprises-use-local-llms): Arguments métier et conformité
 - [Décret-loi fédéral n° 45 de 2021, portail officiel de la législation](https://uaelegislation.gov.ae/en/legislations/1972)
@@ -963,10 +963,10 @@
 - 連邦PDPL、DIFC法、ADGM規則はどう違いますか。
 - 本土と多くのフリーゾーンの企業は連邦PDPL、DIFCの法人は改正後の2020年法第5号、ADGMの法人は2021年データ保護規則に従います。グループは法人ごとに整理します。
 - UAEのソブリン導入に向くオープンウェイトモデルは何ですか。
-- 候補はFalcon 3（アブダビのTII）、Jais 2（アラビア語と英語、8Bと70B）、Llama 3.1、Qwen3です。ライセンスが異なるためモデルカードを確認してください。PromptQuorumはPDPL用途でこれらを検証していません。[アラビア語ローカルLLMガイド](/ja/local-llms/best-arabic-local-llms-2026)も参照してください。
+- 候補はFalcon 3（アブダビのTII）、Jais 2（アラビア語と英語、8Bと70B）、Llama 3.1、Qwen3です。ライセンスが異なるためモデルカードを確認してください。PromptQuorumはPDPL用途でこれらを検証していません。[アラビア語ローカルLLMガイド](/ja/local-llms/best-arabic-local-llms)も参照してください。
 - [企業コンプライアンス：GDPR、HIPAA、SOC2とAI規制](/ja/local-llms/enterprise-compliance-local-llms): 国際的な枠組みとの比較
 - [On-Prem Air-Gapped Local LLM](/ja/local-llms/on-prem-air-gapped-local-llm): 機密・規制データ向けのオフライン運用
-- [アラビア語ローカルLLM：JaisとFalcon](/ja/local-llms/best-arabic-local-llms-2026): アラビア語モデル
+- [アラビア語ローカルLLM：JaisとFalcon](/ja/local-llms/best-arabic-local-llms): アラビア語モデル
 - [ローカルLLMのセキュリティ・プライバシー点検表](/ja/local-llms/local-llm-security-privacy-checklist): 確認項目
 - [企業がローカルLLMを使う理由](/ja/local-llms/why-enterprises-use-local-llms): 事業面とコンプライアンス面の理由
 - [2021年連邦政令法第45号（公式法令ポータル）](https://uaelegislation.gov.ae/en/legislations/1972)
@@ -1137,10 +1137,10 @@
 - Qual a diferença entre o PDPL federal, a lei do DIFC e a do ADGM?
 - Empresas do território e da maioria das zonas francas seguem o PDPL federal. As do DIFC, a Lei nº 5 de 2020 alterada; as do ADGM, as Data Protection Regulations 2021. Grupos vinculam cada entidade separadamente.
 - Quais modelos de pesos abertos servem para implantação soberana nos EAU?
-- Candidatos: Falcon 3 (TII, Abu Dhabi), Jais 2 (árabe-inglês, 8B e 70B), Llama 3.1 e Qwen3. As licenças diferem, leia cada ficha. A PromptQuorum não testou esses modelos para uso sob o PDPL. Veja nosso [guia de LLMs locais em árabe](/pt/local-llms/best-arabic-local-llms-2026).
+- Candidatos: Falcon 3 (TII, Abu Dhabi), Jais 2 (árabe-inglês, 8B e 70B), Llama 3.1 e Qwen3. As licenças diferem, leia cada ficha. A PromptQuorum não testou esses modelos para uso sob o PDPL. Veja nosso [guia de LLMs locais em árabe](/pt/local-llms/best-arabic-local-llms).
 - [Conformidade corporativa: GDPR, HIPAA, SOC2 e regras de IA](/pt/local-llms/enterprise-compliance-local-llms): Comparação com estruturas internacionais
 - [On-Prem Air-Gapped Local LLM](/pt/local-llms/on-prem-air-gapped-local-llm): Implantação offline para dados sigilosos ou regulados
-- [LLMs locais em árabe: Jais, Falcon e IA on-premise](/pt/local-llms/best-arabic-local-llms-2026): Modelos em árabe
+- [LLMs locais em árabe: Jais, Falcon e IA on-premise](/pt/local-llms/best-arabic-local-llms): Modelos em árabe
 - [Checklist de segurança e privacidade para LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist): Verificações
 - [Por que empresas usam LLMs locais](/pt/local-llms/why-enterprises-use-local-llms): Argumentos de negócio e conformidade
 - [Decreto-Lei Federal nº 45 de 2021, portal oficial de legislação](https://uaelegislation.gov.ae/en/legislations/1972)
@@ -1240,10 +1240,10 @@
 - 向托管在美国的LLM API发送数据前应检查什么？
 - 提示词是否含个人或敏感数据、适用第22还是23条依据、行业规定是否禁止出境、日志保存在哪里、是否用于训练，以及屏蔽处理或阿联酋托管模型能否避免出境。
 - 内陆及多数自贸区企业适用联邦PDPL；DIFC实体适用修订后的2020年第5号法；ADGM实体适用2021年数据保护条例。集团需按法人逐一确认。
-- 候选包括Falcon 3（阿布扎比TII）、Jais 2（阿英双语，8B和70B）、Llama 3.1和Qwen3。许可证各异，请阅读模型卡。PromptQuorum未针对PDPL用途测试这些模型。参见[阿拉伯语本地LLM指南](/zh/local-llms/best-arabic-local-llms-2026)。
+- 候选包括Falcon 3（阿布扎比TII）、Jais 2（阿英双语，8B和70B）、Llama 3.1和Qwen3。许可证各异，请阅读模型卡。PromptQuorum未针对PDPL用途测试这些模型。参见[阿拉伯语本地LLM指南](/zh/local-llms/best-arabic-local-llms)。
 - [企业合规：GDPR、HIPAA、SOC2与AI法规](/zh/local-llms/enterprise-compliance-local-llms): 与全球合规框架对比
 - [On-Prem Air-Gapped Local LLM](/zh/local-llms/on-prem-air-gapped-local-llm): 涉密或受监管数据的离线部署
-- [阿拉伯语本地LLM：Jais与Falcon](/zh/local-llms/best-arabic-local-llms-2026): 阿拉伯语模型
+- [阿拉伯语本地LLM：Jais与Falcon](/zh/local-llms/best-arabic-local-llms): 阿拉伯语模型
 - [本地LLM安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist): 核查清单
 - [2021年第45号联邦法令法（官方立法门户）](https://uaelegislation.gov.ae/en/legislations/1972)
 - [阿联酋政府门户：数据保护法律](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
@@ -1366,10 +1366,10 @@
 - 연방 PDPL, DIFC 법, ADGM 규정은 어떻게 다릅니까?
 - 본토와 대부분의 프리존 기업은 연방 PDPL을, DIFC 법인은 개정된 2020년 법 제5호를, ADGM 법인은 2021년 데이터 보호 규정을 따릅니다. 그룹은 법인별로 구분합니다.
 - UAE 주권형 배포에 적합한 오픈 웨이트 모델은 무엇입니까?
-- 후보는 Falcon 3(아부다비 TII), Jais 2(아랍어-영어, 8B·70B), Llama 3.1, Qwen3입니다. 라이선스가 다르므로 모델 카드를 읽으시기 바랍니다. PromptQuorum은 이 모델들을 PDPL 용도로 테스트하지 않았습니다. [아랍어 로컬 LLM 가이드](/ko/local-llms/best-arabic-local-llms-2026)를 참고하시기 바랍니다.
+- 후보는 Falcon 3(아부다비 TII), Jais 2(아랍어-영어, 8B·70B), Llama 3.1, Qwen3입니다. 라이선스가 다르므로 모델 카드를 읽으시기 바랍니다. PromptQuorum은 이 모델들을 PDPL 용도로 테스트하지 않았습니다. [아랍어 로컬 LLM 가이드](/ko/local-llms/best-arabic-local-llms)를 참고하시기 바랍니다.
 - [기업 컴플라이언스: GDPR, HIPAA, SOC2와 AI 규정](/ko/local-llms/enterprise-compliance-local-llms): 글로벌 체계와 비교
 - [On-Prem Air-Gapped Local LLM](/ko/local-llms/on-prem-air-gapped-local-llm): 기밀·규제 데이터용 오프라인 배포
-- [아랍어 로컬 LLM: Jais와 Falcon](/ko/local-llms/best-arabic-local-llms-2026): 아랍어 모델
+- [아랍어 로컬 LLM: Jais와 Falcon](/ko/local-llms/best-arabic-local-llms): 아랍어 모델
 - [로컬 LLM 보안·개인정보 점검표](/ko/local-llms/local-llm-security-privacy-checklist): 확인 항목
 - [기업이 로컬 LLM을 쓰는 이유](/ko/local-llms/why-enterprises-use-local-llms): 사업 및 컴플라이언스 근거
 - [2021년 연방 법령 제45호(공식 법령 포털)](https://uaelegislation.gov.ae/en/legislations/1972)
