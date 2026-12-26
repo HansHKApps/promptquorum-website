@@ -31,3 +31,5 @@ Checklist, answer one line per item in your final report (done + evidence, or no
 Final report: at most 40 lines: per F-number verdict, files changed, what you could not verify.
 
 Commit messages: no AI attribution lines (CLAUDE.md "Do NOT").
+17. Risk gate on every file you change, in your FIRST round: fix all CRITICAL and HIGH items in it, also older sentences no finding names (same wording in all 9 languages). A packet cannot merge while a changed file is BLOCK or REVIEW.
+18. Parse-check every changed .ts file before committing (TypeScript parser or esbuild). Temporary helper scripts go in your own subfolder of the scratchpad; it is shared with other helpers.
