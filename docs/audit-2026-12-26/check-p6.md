@@ -94,3 +94,32 @@ Pattern audit, not legal advice.
 - TypeScript parser: 0 errors on the 7 changed .ts files. tsc --noEmit: 2 errors, both missing modules in scripts/test-mcp-spec.ts (not changed here).
 - validate-image-schema, validate-internal-links, validate-month-drift, validate-localized-titles --strict, test:article-skin: OK. Merge with origin/main: no conflict.
 - Not run: build.
+
+## Round 3 final check (commit 84920533f)
+
+Result: **FAIL** on one HIGH wording left in the deck (same defect as the round-2 open item, different slide). Everything else is closed.
+
+### Round-2 items
+- Loss bullet, slide intro and first loss item: CLOSED in all 6 deck languages; no "MMLU", "MMUL" or "73%" left in the deck.
+- LOW 5-8% and 2-4% without source: CLOSED in the deck and in all 9 article languages.
+- LOW ts:333 (FP16 size limit) and EN :421 ("data transfers"): unchanged, not blocking.
+
+### Open
+- HIGH (R6), public/presentations/llm-quantization-explained-static.html: the "Quality trade-off" bullet still gives the loss as a benchmark result with no source and adds "imperceptible in practice", while the slide intro at 526 says it is not a sourced benchmark. Exact replacements (keep the quotes and commas of the line):
+  - 475 `<strong>Quality trade-off:</strong> Q4_K_M loses roughly 1–3% vs FP16 (rule of thumb).`
+  - 624 `<strong>Qualitäts-Kompromiss:</strong> Q4_K_M verliert grob 1–3% gegenüber FP16 (Faustregel).`
+  - 773 `<strong>Compromis qualité :</strong> Q4_K_M perd environ 1–3% vs FP16 (règle empirique).`
+  - 922 `<strong>品質トレードオフ：</strong>Q4_K_MはFP16比でおおよそ1～3%の低下（経験則）。`
+  - 1071 `<strong>质量权衡：</strong>Q4_K_M相对FP16损失约1～3%（经验法则）。`
+  - 1219 `<strong>المقايضة في الجودة:</strong> يفقد Q4_K_M تقريبًا 1–3٪ مقارنة بـ FP16 (قاعدة تقريبية).`
+
+### LOW (not blocking, new in 84920533f, style only)
+- llm-quantization-explained.ts 4419 (ja), 5125 (zh), 6081 (ko) say "same ~4.5 GB" and "similar footprint" in one phrase. Use: ja "約4.5GBという同程度のフットプリントで", zh "在7B模型相近的约4.5 GB占用下", ko "약 4.5 GB의 비슷한 용량에서".
+
+### Risk gate (risk-checker skill; article EN+DE and deck EN+DE read; other languages changed passages; Refresh integrity: N/A, audit-fix run)
+- llm-quantization-explained.ts: `Risk gate: PASS`
+- llm-quantization-explained-static.html: `Risk gate: REVIEW` (1 HIGH, above)
+Pattern audit, not legal advice.
+
+### Checks
+TypeScript parse of the changed .ts file: 0 errors. Deck script passes node --check. No held or protected page in git diff origin/main...HEAD; merge with origin/main has no conflict.
