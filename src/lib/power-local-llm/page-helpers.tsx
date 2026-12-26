@@ -2201,6 +2201,7 @@ const HUB_THEMES: Array<{
       'best-local-photo-editing-upscaling-apps',
       'best-local-image-generation-apps',
       'local-ai-video-editing-compared',
+      'best-local-ai-video-editing-apps',
       'local-ai-translation-apps-compared',
       'best-offline-translation-apps',
       'local-ai-browser-sidebars-compared',
