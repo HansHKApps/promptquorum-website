@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pick by the job: Upscayl to enlarge images, darktable or CalibRaw to develop RAW files, Kokon to change part of a photo from a written description, unbagrnd to cut out backgrounds and chaiNNer to chain restoration steps. Topaz Photo is the paid enhancer for noise, sharpening and faces, and Pixelmator Pro is the editor for Mac and iPad.**`,
+    leadAnswerBlock: `**Pick by the job: Upscayl to enlarge images, darktable or CalibRaw to develop RAW files, Kokon to change part of a photo from a description, unbagrnd to cut out backgrounds, chaiNNer for restoration pipelines. Paid: Topaz Photo for noise, sharpening and faces; Pixelmator Pro for Mac and iPad.**`,
     quickAnswerTop: {
       en: {
         question: `Which app should I pick to edit, restore or upscale photos on my own computer?`,
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Wählen Sie nach der Aufgabe: Upscayl zum Vergrößern von Bildern, darktable oder CalibRaw zum Entwickeln von RAW-Dateien, Kokon zum Verändern eines Bildteils per Textbeschreibung, unbagrnd zum Freistellen von Hintergründen und chaiNNer, um Restaurierungsschritte zu verketten. Topaz Photo ist der kostenpflichtige Verbesserer für Rauschen, Schärfe und Gesichter, Pixelmator Pro der Editor für Mac und iPad.**`,
+    leadAnswerBlock: `**Wählen Sie nach der Aufgabe: Upscayl zum Vergrößern von Bildern, darktable oder CalibRaw zum Entwickeln von RAW-Dateien, Kokon zum Verändern eines Bildteils per Textbeschreibung, unbagrnd zum Freistellen von Hintergründen, chaiNNer für Restaurierungs-Pipelines. Kostenpflichtig: Topaz Photo für Rauschen, Schärfe und Gesichter; Pixelmator Pro für Mac und iPad.**`,
     quickAnswerTop: {
       de: {
         question: `Welche App passt, um Fotos auf dem eigenen Computer zu bearbeiten, zu restaurieren oder hochzuskalieren?`,
@@ -1045,7 +1045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Choisissez selon la tâche : Upscayl pour agrandir des images, darktable ou CalibRaw pour développer des fichiers RAW, Kokon pour modifier une partie d’une photo à partir d’une description écrite, unbagrnd pour détourer les arrière-plans et chaiNNer pour enchaîner des étapes de restauration. Topaz Photo est l’outil payant contre le bruit, pour la netteté et les visages, et Pixelmator Pro l’éditeur pour Mac et iPad.**`,
+    leadAnswerBlock: `**Choisissez selon l’usage : Upscayl pour agrandir des images, darktable ou CalibRaw pour développer des RAW, Kokon pour modifier une partie d’une photo par description, unbagrnd pour détourer les fonds, chaiNNer pour enchaîner des étapes de restauration. Payants : Topaz Photo (bruit, netteté, visages), Pixelmator Pro (Mac, iPad).**`,
     quickAnswerTop: {
       fr: {
         question: `Quelle appli choisir pour retoucher, restaurer ou agrandir des photos sur mon ordinateur ?`,
@@ -1888,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Elige según la tarea: Upscayl para ampliar imágenes, darktable o CalibRaw para revelar archivos RAW, Kokon para cambiar una parte de una foto a partir de una descripción escrita, unbagrnd para recortar fondos y chaiNNer para encadenar pasos de restauración. Topaz Photo es la app de pago para ruido, nitidez y rostros, y Pixelmator Pro el editor para Mac e iPad.**`,
+    leadAnswerBlock: `**Elige según la tarea: Upscayl para ampliar imágenes, darktable o CalibRaw para revelar archivos RAW, Kokon para cambiar parte de una foto con una descripción, unbagrnd para recortar fondos, chaiNNer para encadenar pasos de restauración. De pago: Topaz Photo (ruido, nitidez, rostros) y Pixelmator Pro (Mac, iPad).**`,
     quickAnswerTop: {
       es: {
         question: `¿Qué app elegir para editar, restaurar o ampliar fotos en mi propio equipo?`,
@@ -2169,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Escolha pela tarefa: Upscayl para ampliar imagens, darktable ou CalibRaw para revelar arquivos RAW, Kokon para mudar uma parte de uma foto a partir de uma descrição escrita, unbagrnd para recortar fundos e chaiNNer para encadear etapas de restauração. O Topaz Photo é o app pago para ruído, nitidez e rostos, e o Pixelmator Pro é o editor para Mac e iPad.**`,
+    leadAnswerBlock: `**Escolha pela tarefa: Upscayl para ampliar imagens, darktable ou CalibRaw para revelar arquivos RAW, Kokon para mudar parte de uma foto com uma descrição, unbagrnd para recortar fundos, chaiNNer para encadear etapas de restauração. Pagos: Topaz Photo (ruído, nitidez, rostos) e Pixelmator Pro (Mac e iPad).**`,
     quickAnswerTop: {
       pt: {
         question: `Qual app escolher para editar, restaurar ou ampliar fotos no meu computador?`,

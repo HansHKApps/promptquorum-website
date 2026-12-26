@@ -2114,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para a maioria das pessoas, instale o Vibe: ele é gratuito, funciona no Windows, no macOS e no Linux e transcreve arquivos de áudio e vídeo no seu próprio computador. No iPhone e no iPad, escolha o Aiko (pago, preço único) ou o Private Transcriber Offline (gratuito); desenvolvedores devem olhar o WhisperX ou o Whisper.cpp.**`,
+    leadAnswerBlock: `**Para a maioria, instale o Vibe: gratuito, funciona no Windows, macOS e Linux e transcreve arquivos de áudio e vídeo no seu computador. No iPhone e iPad, escolha o Aiko (pago, preço único) ou o Private Transcriber Offline (gratuito); desenvolvedores devem olhar o WhisperX ou o Whisper.cpp.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app de transcrição offline?`,

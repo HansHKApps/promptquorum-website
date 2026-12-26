@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de lectura',
   primaryTerm: 'apps locales de notas de reuniones para Windows',
   targetKeywords: ['app actas de reunión windows', 'transcribir reuniones windows sin conexión', 'transcripción de reuniones gratis windows', 'notas de reuniones ia sin bot windows', 'grabar reunión de teams windows', 'resumen de reuniones con ia local', 'software de actas de reunión windows', 'notas de reuniones código abierto windows'],
-  leadAnswerBlock: '**Empieza por Yogurt: una app gratuita con licencia MIT cuyo README cita un archivo de instalación para Windows 10 de 64 bits o posterior y dice que graba tu micrófono y el sonido del PC sin bot en la llamada.** Elige Meetily si quieres resúmenes con Ollama, o Aloe Scribe si prefieres pagar una sola vez.',
+  leadAnswerBlock: '**Empieza por Yogurt: app gratuita con licencia MIT que, según su README, tiene instalador para Windows 10 de 64 bits o posterior y graba micrófono y sonido del PC sin bot en la llamada.** Elige Meetily para resúmenes con Ollama, o Aloe Scribe si prefieres pagar una vez.',
   quickAnswer: {
     question: '¿Cuál es la mejor app local de notas de reuniones para Windows?',
     answer: 'Depende de cómo quieras instalar y pagar, y de qué apps de llamadas uses. Yogurt es la opción gratuita con licencia MIT, AutoDoc la app de código abierto gratuita que también graba la pantalla, Meetily escribe resúmenes con un modelo local de Ollama, y Scrieb tiene un plan gratuito y una versión para portátiles Snapdragon. Aloe Scribe y talat son las apps de pago con opción de pago único.',

@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '9 min de lecture',
   primaryTerm: 'meilleurs générateurs de vidéo IA locaux',
   targetKeywords: ['générateur de vidéo ia local', 'générer des vidéos ia en local', 'texte en vidéo hors ligne', 'image en vidéo en local', 'exécuter ltx en local', 'wan 2.2 application locale', 'générateur de vidéo ia pc', 'générateur de vidéo ia mac'],
-  leadAnswerBlock: '**Choisissez selon votre ordinateur : Amuse sur un PC Windows, Phosphene sur un Mac Apple silicon et LTX Desktop pour les modèles LTX sous Windows, Linux ou Mac. Sous Linux avec une carte NVIDIA, prenez Phasyn Studio ou Guaardvark ; Mold convient à la ligne de commande, Mix Studio s’appuie sur ComfyUI et IV Studio réalise des courts métrages.**',
+  leadAnswerBlock: '**Choisissez selon votre ordinateur : Amuse sous Windows, Phosphene sur Mac Apple silicon, LTX Desktop pour les modèles LTX (Windows, Linux, Mac). Sous Linux avec une carte NVIDIA, prenez Phasyn Studio ou Guaardvark ; Mold en ligne de commande, Mix Studio sur ComfyUI, IV Studio pour courts métrages.**',
   quickAnswer: {
     question: 'Quelle application choisir pour générer des clips vidéo sur mon propre ordinateur ?',
     answer: 'Cela dépend de votre ordinateur et de votre mémoire graphique. Amuse est le choix pour Windows avec des cartes NVIDIA, AMD et Intel, Phosphene est le choix pour Mac, et LTX Desktop exécute les modèles LTX sous Windows, Linux et Mac. Phasyn Studio, Guaardvark, Mold, Mix Studio et IV Studio couvrent Linux, un studio tout-en-un, la ligne de commande, une interface simple sur ComfyUI et les courts métrages.',

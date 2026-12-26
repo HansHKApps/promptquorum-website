@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '7 min de lecture',
   primaryTerm: 'transcription hors ligne Windows',
   targetKeywords: ['transcription audio hors ligne windows', 'reconnaissance vocale hors ligne windows', 'logiciel de transcription windows gratuit', 'transcrire un audio en texte windows', 'application whisper windows', 'générateur de sous-titres hors ligne windows', 'sous-titres en direct windows', 'transcription locale windows'],
-  leadAnswerBlock: '**Pour la plupart des PC Windows, installez Vibe : gratuit, fourni avec un fichier d’installation Windows, il transcrit des fichiers audio et vidéo sur votre propre ordinateur. Choisissez Buzz ou Subtitle Edit pour des sous-titres, AudioScript pour les sous-titres en direct de ce que le PC diffuse, et Whisper.cpp ou faster-whisper pour le code.**',
+  leadAnswerBlock: '**Pour la plupart des PC Windows, installez Vibe : gratuit, avec installateur Windows, il transcrit des fichiers audio et vidéo sur votre ordinateur. Buzz ou Subtitle Edit pour des sous-titres, AudioScript pour les sous-titres en direct de ce que le PC diffuse, Whisper.cpp ou faster-whisper pour le code.**',
   quickAnswer: {
     question: 'Quelle est la meilleure application de transcription hors ligne pour Windows ?',
     answer: 'Cela dépend de la tâche. Vibe est le choix polyvalent et gratuit, avec un fichier d’installation Windows. Buzz et Subtitle Edit produisent des fichiers de sous-titres, AudioScript affiche des sous-titres en direct de l’audio lu par le PC, OpenASR réunit fichiers, micro et incrustation de sous-titres, et Whisper.cpp ou faster-whisper servent aux scripts.',

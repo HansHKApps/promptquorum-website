@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**For most people, install Handy: it is free, MIT-licensed and types what you say into any app on Windows, macOS and Linux. On an iPhone pick Blitztext (free), on Android FUTO Voice Input, and on a Mac with a one-time price VoiceInk.** This list is for typing by voice; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**For most people, install Handy: it is free, MIT-licensed and types what you say into any app on Windows, macOS and Linux. iPhone: Blitztext (free). Android: FUTO Voice Input. Mac with a one-time price: VoiceInk.** This list is for typing by voice; for recordings, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).`,
     quickAnswerTop: {
       en: {
         question: `What is the best offline dictation app?`,
@@ -758,7 +758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Für die meisten Menschen empfiehlt sich Handy: kostenlos, MIT-lizenziert und tippt, was Sie sagen, in jede App unter Windows, macOS und Linux. Auf dem iPhone greifen Sie zu Blitztext (kostenlos), unter Android zu FUTO Voice Input und auf dem Mac mit Einmalpreis zu VoiceInk.** Diese Liste gilt für das Tippen per Sprache; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps) in Text um.`,
+    leadAnswerBlock: `**Für die meisten Menschen empfiehlt sich Handy: kostenlos, MIT-lizenziert und tippt, was Sie sagen, in jede App unter Windows, macOS und Linux. iPhone: Blitztext (kostenlos). Android: FUTO Voice Input. Mac mit Einmalpreis: VoiceInk.** Diese Liste gilt für das Tippen per Sprache; für Aufnahmen nutzen Sie die [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps).`,
     quickAnswerTop: {
       de: {
         question: `Welche ist die beste Offline-Diktier-App?`,
@@ -1033,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pour la plupart des gens, installez Handy : gratuite, sous licence MIT, elle saisit ce que vous dites dans n’importe quelle appli sous Windows, macOS et Linux. Sur iPhone, choisissez Blitztext (gratuite), sous Android FUTO Voice Input, et sur Mac avec un prix unique VoiceInk.** Cette liste concerne la saisie à la voix ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/fr/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**Pour la majorité, installez Handy : gratuite, sous licence MIT, elle saisit votre voix dans toute appli sous Windows, macOS et Linux. iPhone, Blitztext (gratuite) ; Android, FUTO Voice Input ; Mac, VoiceInk (prix unique).** Ici, la saisie vocale ; pour les enregistrements, voyez la [liste de transcription](/fr/power-local-llm/best-offline-speech-to-text-apps).`,
     quickAnswerTop: {
       fr: {
         question: `Quelle est la meilleure application de dictée vocale hors ligne ?`,
@@ -1858,7 +1858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para la mayoría, instala Handy: es gratis, tiene licencia MIT y escribe lo que dices en cualquier app de Windows, macOS y Linux. En iPhone elige Blitztext (gratis), en Android FUTO Voice Input, y en Mac con precio único VoiceInk.** Esta lista es para escribir con la voz; para convertir grabaciones en texto, usa la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**Para la mayoría, instala Handy: gratis, con licencia MIT, escribe lo que dices en cualquier app de Windows, macOS y Linux. iPhone: Blitztext (gratis). Android: FUTO Voice Input. Mac con precio único: VoiceInk.** Esta lista es para dictar; para grabaciones, usa la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps).`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es la mejor app de dictado por voz sin conexión?`,
@@ -2133,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para a maioria das pessoas, instale o Handy: é gratuito, tem licença MIT e digita o que você fala em qualquer app no Windows, no macOS e no Linux. No iPhone, escolha o Blitztext (gratuito), no Android o FUTO Voice Input e, no Mac com preço único, o VoiceInk.** Esta lista é para digitar com a voz; para transformar gravações em texto, use a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps).`,
+    leadAnswerBlock: `**Para a maioria, instale Handy: gratuito, com licença MIT, digita o que você fala em qualquer app no Windows, macOS e Linux. iPhone: Blitztext (gratuito). Android: FUTO Voice Input. Mac com preço único: VoiceInk.** Aqui, o ditado por voz; para gravações, use a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps).`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app de ditado por voz offline?`,

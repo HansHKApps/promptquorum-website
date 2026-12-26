@@ -21,7 +21,7 @@ export const en: ListCopy = {
   readTime: '8 min read',
   primaryTerm: 'local ai photo editing and upscaling apps',
   targetKeywords: ['local ai photo upscaler', 'offline ai image upscaler', 'free ai image upscaler for pc', 'ai photo editor offline', 'restore old photos with ai', 'raw photo editor with ai', 'offline background remover', 'upscaler local'],
-  leadAnswerBlock: '**Pick by the job: Upscayl to enlarge images, darktable or CalibRaw to develop RAW files, Kokon to change part of a photo from a written description, unbagrnd to cut out backgrounds and chaiNNer to chain restoration steps. Topaz Photo is the paid enhancer for noise, sharpening and faces, and Pixelmator Pro is the editor for Mac and iPad.**',
+  leadAnswerBlock: '**Pick by the job: Upscayl to enlarge images, darktable or CalibRaw to develop RAW files, Kokon to change part of a photo from a description, unbagrnd to cut out backgrounds, chaiNNer for restoration pipelines. Paid: Topaz Photo for noise, sharpening and faces; Pixelmator Pro for Mac and iPad.**',
   quickAnswer: {
     question: 'Which app should I pick to edit, restore or upscale photos on my own computer?',
     answer: 'It depends on the job and on your graphics card. Upscayl is the free pick for enlarging images, darktable and CalibRaw are free RAW editors, and Kokon changes part of a photo from a written description. Topaz Photo is the paid enhancer, Pixelmator Pro the Mac and iPad editor, chaiNNer the pipeline builder and unbagrnd the background remover.',

@@ -21,7 +21,7 @@ export const en: ListCopy = {
   readTime: '7 min read',
   primaryTerm: 'offline dictation apps',
   targetKeywords: ['offline dictation app', 'best dictation app', 'local dictation app', 'open source dictation app', 'free dictation app', 'voice typing app', 'dictation app for mac', 'dictation app for windows'],
-  leadAnswerBlock: '**For most people, install Handy: it is free, MIT-licensed and types what you say into any app on Windows, macOS and Linux. On an iPhone pick Blitztext (free), on Android FUTO Voice Input, and on a Mac with a one-time price VoiceInk.** This list is for typing by voice; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).',
+  leadAnswerBlock: '**For most people, install Handy: it is free, MIT-licensed and types what you say into any app on Windows, macOS and Linux. iPhone: Blitztext (free). Android: FUTO Voice Input. Mac with a one-time price: VoiceInk.** This list is for typing by voice; for recordings, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).',
   quickAnswer: {
     question: 'What is the best offline dictation app?',
     answer: 'It depends on the device. Handy is the free all-round pick for Windows, macOS and Linux. VoiceInk is the Mac pick with a one-time price, Blitztext covers Mac and iPhone for free, and FUTO Voice Input adds dictation to Android keyboards.',

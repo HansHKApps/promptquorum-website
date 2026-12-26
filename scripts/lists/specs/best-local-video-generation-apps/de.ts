@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'beste lokale KI-Videogenerator-Apps',
   targetKeywords: ['lokaler ki videogenerator', 'ki videos lokal erzeugen', 'text zu video offline', 'bild zu video lokal', 'ltx video lokal ausführen', 'wan 2.2 lokal app', 'ki videogenerator für pc', 'ki videogenerator mac'],
-  leadAnswerBlock: '**Wählen Sie nach Ihrem Computer: Amuse auf einem Windows-PC, Phosphene auf einem Mac mit Apple Silicon und LTX Desktop für die LTX-Modelle unter Windows, Linux oder Mac. Auf Linux mit NVIDIA-Karte eignen sich Phasyn Studio oder Guaardvark; Mold passt zur Kommandozeile, Mix Studio setzt auf ComfyUI auf und IV Studio baut Kurzfilme.**',
+  leadAnswerBlock: '**Wählen Sie nach Ihrem Computer: Amuse unter Windows, Phosphene auf Macs mit Apple Silicon, LTX Desktop für LTX-Modelle unter Windows, Linux oder Mac. Auf Linux mit NVIDIA-Karte eignen sich Phasyn Studio oder Guaardvark; Mold passt zur Kommandozeile, Mix Studio setzt auf ComfyUI auf, IV Studio baut Kurzfilme.**',
   quickAnswer: {
     question: 'Welche App sollte ich wählen, um Videoclips auf meinem eigenen Computer zu erzeugen?',
     answer: 'Das hängt von Ihrem Computer und Ihrem Grafikspeicher ab. Amuse ist die Wahl für Windows mit NVIDIA-, AMD- und Intel-Karten, Phosphene ist die Mac-Empfehlung, und LTX Desktop führt die LTX-Modelle unter Windows, Linux und Mac aus. Phasyn Studio, Guaardvark, Mold, Mix Studio und IV Studio decken Linux, ein Komplettstudio, die Kommandozeile, eine einfache Oberfläche auf ComfyUI und Kurzfilme ab.',

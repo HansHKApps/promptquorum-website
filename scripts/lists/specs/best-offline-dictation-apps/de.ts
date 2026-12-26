@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'Offline-Diktier-Apps',
   targetKeywords: ['diktier app offline', 'diktieren am mac', 'diktierfunktion mac alternative', 'diktier app kostenlos', 'spracheingabe app offline', 'open source diktier app', 'diktieren windows', 'lokale diktierfunktion'],
-  leadAnswerBlock: '**Für die meisten Menschen empfiehlt sich Handy: kostenlos, MIT-lizenziert und tippt, was Sie sagen, in jede App unter Windows, macOS und Linux. Auf dem iPhone greifen Sie zu Blitztext (kostenlos), unter Android zu FUTO Voice Input und auf dem Mac mit Einmalpreis zu VoiceInk.** Diese Liste gilt für das Tippen per Sprache; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps) in Text um.',
+  leadAnswerBlock: '**Für die meisten Menschen empfiehlt sich Handy: kostenlos, MIT-lizenziert und tippt, was Sie sagen, in jede App unter Windows, macOS und Linux. iPhone: Blitztext (kostenlos). Android: FUTO Voice Input. Mac mit Einmalpreis: VoiceInk.** Diese Liste gilt für das Tippen per Sprache; für Aufnahmen nutzen Sie die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps).',
   quickAnswer: {
     question: 'Welche ist die beste Offline-Diktier-App?',
     answer: 'Das hängt vom Gerät ab. Handy ist die kostenlose Allround-Wahl für Windows, macOS und Linux. VoiceInk ist die Mac-Wahl mit Einmalpreis, Blitztext deckt Mac und iPhone kostenlos ab, und FUTO Voice Input bringt das Diktieren auf Android-Tastaturen.',

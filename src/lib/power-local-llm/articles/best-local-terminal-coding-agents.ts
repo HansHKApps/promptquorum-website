@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**If you want a free, MIT-licensed terminal agent that works with local models through Ollama, start with Nanocoder. If you already use Codex or GitHub Copilot, their command-line tools can also point at a local model; for a terminal app with project-wide modes pick Crush, and for a minimal agent you extend yourself pick Pi.**`,
+    leadAnswerBlock: `**For a free, MIT-licensed terminal agent that works with local models through Ollama, start with Nanocoder. If you already use Codex or GitHub Copilot, their command-line tools can also point at a local model. Pick Crush for project-wide modes, Pi for a minimal agent you extend yourself.**`,
     quickAnswerTop: {
       en: {
         question: `What is the best local terminal coding agent?`,
@@ -1029,7 +1029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Si vous cherchez un agent de terminal gratuit, sous licence MIT, qui fonctionne avec des modèles locaux via Ollama, commencez par Nanocoder. Si vous utilisez déjà Codex ou GitHub Copilot, leurs outils en ligne de commande peuvent aussi viser un modèle local ; pour une application de terminal avec des modes par projet, prenez Crush, et pour un agent minimal à étendre vous-même, Pi.**`,
+    leadAnswerBlock: `**Pour un agent de terminal gratuit sous licence MIT, avec des modèles locaux via Ollama, commencez par Nanocoder. Si vous utilisez Codex ou GitHub Copilot, leurs CLI peuvent aussi viser un modèle local. Crush offre des modes par projet ; Pi est un agent minimal à étendre vous-même.**`,
     quickAnswerTop: {
       fr: {
         question: `Quel est le meilleur agent de codage local en terminal ?`,
@@ -1848,7 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Si buscas un agente de terminal gratuito, con licencia MIT, que funcione con modelos locales a través de Ollama, empieza por Nanocoder. Si ya usas Codex o GitHub Copilot, sus herramientas de línea de comandos también pueden apuntar a un modelo local; para una app de terminal con modos por proyecto elige Crush, y para un agente mínimo que ampliarás tú, Pi.**`,
+    leadAnswerBlock: `**Para un agente de terminal gratuito con licencia MIT y modelos locales vía Ollama, empieza por Nanocoder. Si ya usas Codex o GitHub Copilot, su CLI también puede apuntar a un modelo local. Crush ofrece modos por proyecto; Pi es un agente mínimo que ampliarás tú.**`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es el mejor agente de programación local para la terminal?`,
@@ -2121,7 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Se você quer um agente de terminal gratuito, com licença MIT, que funcione com modelos locais pelo Ollama, comece pelo Nanocoder. Se você já usa o Codex ou o GitHub Copilot, as ferramentas de linha de comando deles também podem apontar para um modelo local; para um app de terminal com modos por projeto, escolha o Crush, e para um agente mínimo que você mesmo amplia, o Pi.**`,
+    leadAnswerBlock: `**Para um agente de terminal gratuito com licença MIT e modelos locais pelo Ollama, comece pelo Nanocoder. Se você usa Codex ou GitHub Copilot, a CLI deles também pode apontar para um modelo local. Crush tem modos por projeto; Pi é um agente mínimo que você mesmo amplia.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor agente de programação local para o terminal?`,

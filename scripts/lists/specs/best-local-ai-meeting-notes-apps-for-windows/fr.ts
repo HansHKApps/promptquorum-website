@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de lecture',
   primaryTerm: 'applications locales de notes de réunion pour Windows',
   targetKeywords: ['compte rendu réunion ia windows', 'transcription réunion windows hors ligne', 'transcription réunion gratuite windows', 'ia compte rendu sans bot windows', 'enregistrer une réunion teams windows', 'logiciel compte rendu réunion windows', 'notes de réunion ia locale', 'compte rendu réunion open source windows'],
-  leadAnswerBlock: '**Commencez par Yogurt : une application gratuite sous licence MIT dont le README cite un fichier d’installation pour Windows 10 64 bits ou plus récent et indique qu’elle enregistre votre micro et le son du PC sans bot dans l’appel.** Prenez Meetily pour des résumés avec Ollama, ou Aloe Scribe si vous préférez payer une seule fois.',
+  leadAnswerBlock: '**Commencez par Yogurt : appli gratuite sous licence MIT, qui a, selon son README, un installateur Windows 10 64 bits ou plus récent et enregistre micro et son du PC sans bot dans l’appel.** Meetily pour des résumés avec Ollama, Aloe Scribe si vous préférez payer une fois.',
   quickAnswer: {
     question: 'Quelle est la meilleure application locale de notes de réunion pour Windows ?',
     answer: 'Cela dépend de la façon dont vous voulez installer et payer, et des applications d’appel que vous utilisez. Yogurt est le choix gratuit sous licence MIT, AutoDoc l’application open source gratuite qui enregistre aussi l’écran, Meetily rédige des résumés avec un modèle Ollama local, et Scrieb propose une offre gratuite et une version pour les portables Snapdragon. Aloe Scribe et talat sont les applications payantes avec une option à paiement unique.',

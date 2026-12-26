@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de lectura',
   primaryTerm: 'apps de traducción sin conexión',
   targetKeywords: ['traductor sin conexión', 'app de traducción sin conexión', 'traductor offline', 'traducir pdf sin conexión', 'traductor ia local', 'traducción autoalojada', 'traducir sin internet', 'programa de traducción offline'],
-  leadAnswerBlock: '**Elige según lo que traduzcas: Linguist para páginas web en tu navegador, Click\'n\'Translate para el texto en pantalla, Ratica o TranslateBooksWithLLMs para libros y PDF, Sokuji para voz en directo y On-Device AI Translator en un iPhone.** Según sus creadores, las ocho pueden traducir en tu propio dispositivo con un modelo descargado, pero algunas también pueden usar un servicio en línea; revisa el ajuste antes de traducir algo privado.',
+  leadAnswerBlock: '**Elige según la tarea: Linguist (páginas web), Click\'n\'Translate (texto en pantalla), Ratica o TranslateBooksWithLLMs (libros, PDF), Sokuji (voz en directo), On-Device AI Translator (iPhone).** Según sus creadores, las ocho pueden traducir en tu dispositivo, pero algunas pueden usar un servicio en línea; revisa el ajuste con contenido privado.',
   quickAnswer: {
     question: '¿Cuál es la mejor app de traducción sin conexión?',
     answer: 'Depende de lo que traduzcas y del dispositivo. Linguist es la opción para páginas web, Click\'n\'Translate para el texto en pantalla, Ratica y TranslateBooksWithLLMs para libros y PDF, y Sokuji para voz en directo. On-Device AI Translator cubre el iPhone, y LibreTranslate y Argos Translate son para tu propio servidor o código.',

@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de lectura',
   primaryTerm: 'apps de IA local para editar y ampliar fotos',
   targetKeywords: ['ampliar fotos con ia gratis', 'escalar imágenes con ia sin internet', 'editor de fotos ia local', 'restaurar fotos antiguas con ia', 'revelar raw gratis', 'quitar fondo sin internet', 'upscaler local', 'alternativa a upscayl'],
-  leadAnswerBlock: '**Elige según la tarea: Upscayl para ampliar imágenes, darktable o CalibRaw para revelar archivos RAW, Kokon para cambiar una parte de una foto a partir de una descripción escrita, unbagrnd para recortar fondos y chaiNNer para encadenar pasos de restauración. Topaz Photo es la app de pago para ruido, nitidez y rostros, y Pixelmator Pro el editor para Mac e iPad.**',
+  leadAnswerBlock: '**Elige según la tarea: Upscayl para ampliar imágenes, darktable o CalibRaw para revelar archivos RAW, Kokon para cambiar parte de una foto con una descripción, unbagrnd para recortar fondos, chaiNNer para encadenar pasos de restauración. De pago: Topaz Photo (ruido, nitidez, rostros) y Pixelmator Pro (Mac, iPad).**',
   quickAnswer: {
     question: '¿Qué app elegir para editar, restaurar o ampliar fotos en mi propio equipo?',
     answer: 'Depende de la tarea y de tu tarjeta gráfica. Upscayl es la opción gratuita para ampliar imágenes, darktable y CalibRaw son editores RAW gratuitos, y Kokon cambia una parte de una foto a partir de una descripción escrita. Topaz Photo es la app de pago, Pixelmator Pro el editor para Mac e iPad, chaiNNer el constructor de flujos y unbagrnd el eliminador de fondos.',

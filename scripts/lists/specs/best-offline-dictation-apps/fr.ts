@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '7 min de lecture',
   primaryTerm: 'applications de dictée vocale hors ligne',
   targetKeywords: ['dictée vocale hors ligne', 'logiciel dictée vocale mac', 'application de dictée vocale gratuite', 'dictée vocale windows', 'dictée vocale open source', 'saisie vocale locale', 'application dictée vocale téléphone', 'dictée vocale linux'],
-  leadAnswerBlock: '**Pour la plupart des gens, installez Handy : gratuite, sous licence MIT, elle saisit ce que vous dites dans n’importe quelle appli sous Windows, macOS et Linux. Sur iPhone, choisissez Blitztext (gratuite), sous Android FUTO Voice Input, et sur Mac avec un prix unique VoiceInk.** Cette liste concerne la saisie à la voix ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps).',
+  leadAnswerBlock: '**Pour la majorité, installez Handy : gratuite, sous licence MIT, elle saisit votre voix dans toute appli sous Windows, macOS et Linux. iPhone, Blitztext (gratuite) ; Android, FUTO Voice Input ; Mac, VoiceInk (prix unique).** Ici, la saisie vocale ; pour les enregistrements, voyez la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps).',
   quickAnswer: {
     question: 'Quelle est la meilleure application de dictée vocale hors ligne ?',
     answer: 'Cela dépend de l’appareil. Handy est le choix gratuit et polyvalent pour Windows, macOS et Linux. VoiceInk est le choix pour Mac à prix unique, Blitztext couvre gratuitement Mac et iPhone, et FUTO Voice Input ajoute la dictée aux claviers Android.',

@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '7 min de leitura',
   primaryTerm: 'apps de ditado por voz offline',
   targetKeywords: ['ditado por voz offline', 'app de ditado por voz grátis', 'ditado por voz mac', 'ditado por voz windows', 'ditado por voz código aberto', 'digitar com a voz sem internet', 'ditado por voz android', 'ditado por voz linux'],
-  leadAnswerBlock: '**Para a maioria das pessoas, instale o Handy: é gratuito, tem licença MIT e digita o que você fala em qualquer app no Windows, no macOS e no Linux. No iPhone, escolha o Blitztext (gratuito), no Android o FUTO Voice Input e, no Mac com preço único, o VoiceInk.** Esta lista é para digitar com a voz; para transformar gravações em texto, use a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps).',
+  leadAnswerBlock: '**Para a maioria, instale Handy: gratuito, com licença MIT, digita o que você fala em qualquer app no Windows, macOS e Linux. iPhone: Blitztext (gratuito). Android: FUTO Voice Input. Mac com preço único: VoiceInk.** Aqui, o ditado por voz; para gravações, use a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps).',
   quickAnswer: {
     question: 'Qual é o melhor app de ditado por voz offline?',
     answer: 'Depende do dispositivo. O Handy é a opção gratuita e versátil para Windows, macOS e Linux. O VoiceInk é a opção para Mac com preço único, o Blitztext cobre Mac e iPhone de graça, e o FUTO Voice Input adiciona o ditado aos teclados do Android.',

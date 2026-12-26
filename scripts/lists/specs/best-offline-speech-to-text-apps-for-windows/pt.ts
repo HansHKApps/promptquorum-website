@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '7 min de leitura',
   primaryTerm: 'transcrição offline Windows',
   targetKeywords: ['transcrição de áudio offline windows', 'voz para texto windows offline', 'programa de transcrição windows grátis', 'transcrever áudio em texto windows', 'app whisper windows', 'gerador de legendas offline windows', 'legendas ao vivo windows', 'transcrição local windows'],
-  leadAnswerBlock: '**Para a maioria dos PCs com Windows, instale o Vibe: é grátis, vem com um arquivo de instalação para Windows e transcreve arquivos de áudio e vídeo no seu próprio computador. Escolha Buzz ou Subtitle Edit para legendas, AudioScript para legendas ao vivo do que o PC reproduz, e Whisper.cpp ou faster-whisper para código.**',
+  leadAnswerBlock: '**Para a maioria dos PCs com Windows, instale o Vibe: grátis, com instalador para Windows e transcreve arquivos de áudio e vídeo no seu computador. Escolha Buzz ou Subtitle Edit para legendas, AudioScript para legendas ao vivo do que o PC reproduz, e Whisper.cpp ou faster-whisper para código.**',
   quickAnswer: {
     question: 'Qual é o melhor app de transcrição offline para Windows?',
     answer: 'Depende da tarefa. O Vibe é a opção gratuita e versátil, com arquivo de instalação para Windows. Buzz e Subtitle Edit geram arquivos de legenda, o AudioScript mostra legendas ao vivo do áudio que o PC reproduz, o OpenASR combina arquivos, microfone e uma sobreposição de legendas, e Whisper.cpp ou faster-whisper servem para scripts.',

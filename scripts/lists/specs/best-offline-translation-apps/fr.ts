@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de lecture',
   primaryTerm: 'applications de traduction hors ligne',
   targetKeywords: ['traducteur hors ligne', 'application de traduction hors ligne', 'traduction hors ligne gratuit', 'traduire un pdf hors ligne', 'traducteur ia local', 'traduction auto-hébergée', 'logiciel de traduction hors ligne', 'traduire sans connexion internet'],
-  leadAnswerBlock: '**Choisissez selon ce que vous traduisez : Linguist pour les pages web dans votre navigateur, Click\'n\'Translate pour le texte à l’écran, Ratica ou TranslateBooksWithLLMs pour les livres et les PDF, Sokuji pour la parole en direct et On-Device AI Translator sur un iPhone.** Selon leurs éditeurs, les huit peuvent traduire sur votre propre appareil avec un modèle téléchargé, mais certaines peuvent aussi utiliser un service en ligne ; vérifiez le réglage avant de traduire un contenu privé.',
+  leadAnswerBlock: '**Choisissez par tâche : Linguist (pages web), Click\'n\'Translate (texte à l’écran), Ratica ou TranslateBooksWithLLMs (livres, PDF), Sokuji (parole en direct), On-Device AI Translator (iPhone).** Selon leurs éditeurs, les huit peuvent traduire sur votre appareil, mais certaines peuvent utiliser un service en ligne. Vérifiez le réglage pour un contenu privé.',
   quickAnswer: {
     question: 'Quelle est la meilleure application de traduction hors ligne ?',
     answer: 'Cela dépend de ce que vous traduisez et de l’appareil. Linguist convient aux pages web, Click\'n\'Translate au texte à l’écran, Ratica et TranslateBooksWithLLMs aux livres et aux PDF, Sokuji à la parole en direct. On-Device AI Translator couvre l’iPhone, et LibreTranslate et Argos Translate s’adressent à votre propre serveur ou à votre code.',

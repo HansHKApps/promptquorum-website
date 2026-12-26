@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pour la plupart des PC Windows, installez Vibe : gratuit, fourni avec un fichier d’installation Windows, il transcrit des fichiers audio et vidéo sur votre propre ordinateur. Choisissez Buzz ou Subtitle Edit pour des sous-titres, AudioScript pour les sous-titres en direct de ce que le PC diffuse, et Whisper.cpp ou faster-whisper pour le code.**`,
+    leadAnswerBlock: `**Pour la plupart des PC Windows, installez Vibe : gratuit, avec installateur Windows, il transcrit des fichiers audio et vidéo sur votre ordinateur. Buzz ou Subtitle Edit pour des sous-titres, AudioScript pour les sous-titres en direct de ce que le PC diffuse, Whisper.cpp ou faster-whisper pour le code.**`,
     quickAnswerTop: {
       fr: {
         question: `Quelle est la meilleure application de transcription hors ligne pour Windows ?`,
@@ -1868,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para la mayoría de los PC con Windows, instala Vibe: es gratis, viene con un archivo de instalación para Windows y transcribe archivos de audio y video en tu propio equipo. Elige Buzz o Subtitle Edit para subtítulos, AudioScript para subtítulos en directo de lo que reproduce el PC, y Whisper.cpp o faster-whisper para código.**`,
+    leadAnswerBlock: `**Para la mayoría de los PC con Windows, instala Vibe: gratis, con instalador para Windows; transcribe archivos de audio y video en tu equipo. Elige Buzz o Subtitle Edit para subtítulos, AudioScript para subtítulos en directo de lo que reproduce el PC, y Whisper.cpp o faster-whisper para código.**`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es la mejor app de voz a texto sin conexión para Windows?`,
@@ -2145,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para a maioria dos PCs com Windows, instale o Vibe: é grátis, vem com um arquivo de instalação para Windows e transcreve arquivos de áudio e vídeo no seu próprio computador. Escolha Buzz ou Subtitle Edit para legendas, AudioScript para legendas ao vivo do que o PC reproduz, e Whisper.cpp ou faster-whisper para código.**`,
+    leadAnswerBlock: `**Para a maioria dos PCs com Windows, instale o Vibe: grátis, com instalador para Windows e transcreve arquivos de áudio e vídeo no seu computador. Escolha Buzz ou Subtitle Edit para legendas, AudioScript para legendas ao vivo do que o PC reproduz, e Whisper.cpp ou faster-whisper para código.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app de transcrição offline para Windows?`,

@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '7 min de leitura',
   primaryTerm: 'apps de transcrição offline',
   targetKeywords: ['transcrição de áudio offline', 'voz para texto offline', 'transcrever áudio grátis', 'app de transcrição local', 'app whisper', 'reconhecimento de voz offline', 'voz para texto código aberto'],
-  leadAnswerBlock: '**Para a maioria das pessoas, instale o Vibe: ele é gratuito, funciona no Windows, no macOS e no Linux e transcreve arquivos de áudio e vídeo no seu próprio computador. No iPhone e no iPad, escolha o Aiko (pago, preço único) ou o Private Transcriber Offline (gratuito); desenvolvedores devem olhar o WhisperX ou o Whisper.cpp.**',
+  leadAnswerBlock: '**Para a maioria, instale o Vibe: gratuito, funciona no Windows, macOS e Linux e transcreve arquivos de áudio e vídeo no seu computador. No iPhone e iPad, escolha o Aiko (pago, preço único) ou o Private Transcriber Offline (gratuito); desenvolvedores devem olhar o WhisperX ou o Whisper.cpp.**',
   quickAnswer: {
     question: 'Qual é o melhor app de transcrição offline?',
     answer: 'Depende do dispositivo. O Vibe é a escolha gratuita e versátil para Windows, macOS e Linux. O Aiko e o Private Transcriber Offline cobrem iPhone e iPad. O Buzz é a escolha quando você precisa de arquivos de legendas, e o WhisperX ou o Whisper.cpp quando quer chamar a transcrição a partir do seu próprio código.',

@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Commencez par Yogurt : une application gratuite sous licence MIT dont le README cite un fichier d’installation pour Windows 10 64 bits ou plus récent et indique qu’elle enregistre votre micro et le son du PC sans bot dans l’appel.** Prenez Meetily pour des résumés avec Ollama, ou Aloe Scribe si vous préférez payer une seule fois.`,
+    leadAnswerBlock: `**Commencez par Yogurt : appli gratuite sous licence MIT, qui a, selon son README, un installateur Windows 10 64 bits ou plus récent et enregistre micro et son du PC sans bot dans l’appel.** Meetily pour des résumés avec Ollama, Aloe Scribe si vous préférez payer une fois.`,
     quickAnswerTop: {
       fr: {
         question: `Quelle est la meilleure application locale de notes de réunion pour Windows ?`,
@@ -1863,7 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Empieza por Yogurt: una app gratuita con licencia MIT cuyo README cita un archivo de instalación para Windows 10 de 64 bits o posterior y dice que graba tu micrófono y el sonido del PC sin bot en la llamada.** Elige Meetily si quieres resúmenes con Ollama, o Aloe Scribe si prefieres pagar una sola vez.`,
+    leadAnswerBlock: `**Empieza por Yogurt: app gratuita con licencia MIT que, según su README, tiene instalador para Windows 10 de 64 bits o posterior y graba micrófono y sonido del PC sin bot en la llamada.** Elige Meetily para resúmenes con Ollama, o Aloe Scribe si prefieres pagar una vez.`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es la mejor app local de notas de reuniones para Windows?`,
@@ -2139,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Comece pelo Yogurt: um app gratuito com licença MIT cujo README cita um arquivo de instalação para Windows 10 de 64 bits ou mais novo e diz que ele grava seu microfone e o som do PC sem bot na chamada.** Escolha o Meetily para resumos com Ollama, ou o Aloe Scribe se você prefere pagar uma vez só.`,
+    leadAnswerBlock: `**Comece pelo Yogurt: gratuito, com licença MIT; segundo o README, tem instalador para Windows 10 de 64 bits ou mais novo e grava microfone e som do PC sem bot na chamada.** Escolha o Meetily para resumos com Ollama, ou o Aloe Scribe se preferir pagar uma vez.`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app local de notas de reunião para Windows?`,

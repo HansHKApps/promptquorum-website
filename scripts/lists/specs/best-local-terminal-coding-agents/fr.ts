@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de lecture',
   primaryTerm: 'agents de codage locaux en terminal',
   targetKeywords: ['agent de codage local', 'agent de codage terminal', 'agent de code ligne de commande', 'agent de codage ollama', 'claude code en local', 'agent de codage llm local', 'agent de codage open source', 'codex cli modèles locaux'],
-  leadAnswerBlock: '**Si vous cherchez un agent de terminal gratuit, sous licence MIT, qui fonctionne avec des modèles locaux via Ollama, commencez par Nanocoder. Si vous utilisez déjà Codex ou GitHub Copilot, leurs outils en ligne de commande peuvent aussi viser un modèle local ; pour une application de terminal avec des modes par projet, prenez Crush, et pour un agent minimal à étendre vous-même, Pi.**',
+  leadAnswerBlock: '**Pour un agent de terminal gratuit sous licence MIT, avec des modèles locaux via Ollama, commencez par Nanocoder. Si vous utilisez Codex ou GitHub Copilot, leurs CLI peuvent aussi viser un modèle local. Crush offre des modes par projet ; Pi est un agent minimal à étendre vous-même.**',
   quickAnswer: {
     question: 'Quel est le meilleur agent de codage local en terminal ?',
     answer: 'Cela dépend de l’écosystème que vous utilisez déjà. Nanocoder est le choix gratuit, sous licence MIT, pour les modèles locaux. Codex CLI et GitHub Copilot CLI conviennent à ceux qui utilisent déjà ces services, Crush et Pi sont une application de terminal et un agent minimal, et OpenJet, Mercury CLI et gptme couvrent la mise à disposition d’un modèle local, un moteur intégré et la navigation web.',

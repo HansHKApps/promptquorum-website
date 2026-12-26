@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pick by what you translate: Linguist for web pages in your browser, Click'n'Translate for text on your screen, Ratica or TranslateBooksWithLLMs for books and PDFs, Sokuji for live speech and On-Device AI Translator on an iPhone.** According to their makers, all eight can translate on your own device with a downloaded model, but some can also use an online engine, so check the setting before you translate anything private.`,
+    leadAnswerBlock: `**Pick by task: Linguist (web pages), Click'n'Translate (on-screen text), Ratica or TranslateBooksWithLLMs (books, PDFs), Sokuji (live speech), On-Device AI Translator (iPhone).** According to their makers, all eight can translate on your device, but some can also use online engines; check the setting before translating private text.`,
     quickAnswerTop: {
       en: {
         question: `What is the best offline translation app?`,
@@ -754,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Wählen Sie nach dem, was Sie übersetzen: Linguist für Webseiten im Browser, Click'n'Translate für Text auf dem Bildschirm, Ratica oder TranslateBooksWithLLMs für Bücher und PDFs, Sokuji für gesprochene Sprache und On-Device AI Translator auf einem iPhone.** Laut ihren Herstellern können alle acht mit einem heruntergeladenen Modell auf Ihrem eigenen Gerät übersetzen, einige können jedoch auch einen Online-Dienst nutzen; prüfen Sie die Einstellung, bevor Sie etwas Privates übersetzen.`,
+    leadAnswerBlock: `**Wählen Sie nach Aufgabe: Linguist (Webseiten), Click'n'Translate (Text auf dem Bildschirm), Ratica oder TranslateBooksWithLLMs (Bücher, PDFs), Sokuji (gesprochene Sprache), On-Device AI Translator (iPhone).** Laut Herstellern können alle acht auf Ihrem Gerät übersetzen, einige aber auch Online-Dienste nutzen; prüfen Sie die Einstellung vor dem Übersetzen privater Texte.`,
     quickAnswerTop: {
       de: {
         question: `Welche ist die beste Offline-Übersetzungs-App?`,
@@ -1025,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Choisissez selon ce que vous traduisez : Linguist pour les pages web dans votre navigateur, Click'n'Translate pour le texte à l’écran, Ratica ou TranslateBooksWithLLMs pour les livres et les PDF, Sokuji pour la parole en direct et On-Device AI Translator sur un iPhone.** Selon leurs éditeurs, les huit peuvent traduire sur votre propre appareil avec un modèle téléchargé, mais certaines peuvent aussi utiliser un service en ligne ; vérifiez le réglage avant de traduire un contenu privé.`,
+    leadAnswerBlock: `**Choisissez par tâche : Linguist (pages web), Click'n'Translate (texte à l’écran), Ratica ou TranslateBooksWithLLMs (livres, PDF), Sokuji (parole en direct), On-Device AI Translator (iPhone).** Selon leurs éditeurs, les huit peuvent traduire sur votre appareil, mais certaines peuvent utiliser un service en ligne. Vérifiez le réglage pour un contenu privé.`,
     quickAnswerTop: {
       fr: {
         question: `Quelle est la meilleure application de traduction hors ligne ?`,
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Elige según lo que traduzcas: Linguist para páginas web en tu navegador, Click'n'Translate para el texto en pantalla, Ratica o TranslateBooksWithLLMs para libros y PDF, Sokuji para voz en directo y On-Device AI Translator en un iPhone.** Según sus creadores, las ocho pueden traducir en tu propio dispositivo con un modelo descargado, pero algunas también pueden usar un servicio en línea; revisa el ajuste antes de traducir algo privado.`,
+    leadAnswerBlock: `**Elige según la tarea: Linguist (páginas web), Click'n'Translate (texto en pantalla), Ratica o TranslateBooksWithLLMs (libros, PDF), Sokuji (voz en directo), On-Device AI Translator (iPhone).** Según sus creadores, las ocho pueden traducir en tu dispositivo, pero algunas pueden usar un servicio en línea; revisa el ajuste con contenido privado.`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es la mejor app de traducción sin conexión?`,
@@ -2109,7 +2109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Escolha conforme o que você traduz: Linguist para páginas web no navegador, Click'n'Translate para o texto na tela, Ratica ou TranslateBooksWithLLMs para livros e PDFs, Sokuji para voz ao vivo e On-Device AI Translator em um iPhone.** Segundo os criadores, os oito podem traduzir no seu próprio dispositivo com um modelo baixado, mas alguns também podem usar um serviço online; confira a configuração antes de traduzir algo privado.`,
+    leadAnswerBlock: `**Escolha conforme a tarefa: Linguist (páginas web), Click'n'Translate (texto na tela), Ratica ou TranslateBooksWithLLMs (livros, PDFs), Sokuji (voz ao vivo), On-Device AI Translator (iPhone).** Segundo os criadores, os oito podem traduzir no seu dispositivo, mas alguns também podem usar um serviço online; confira a configuração com conteúdo privado.`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app de tradução offline?`,

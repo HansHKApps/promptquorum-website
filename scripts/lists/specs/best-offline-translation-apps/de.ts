@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'Offline-Übersetzungs-Apps',
   targetKeywords: ['offline übersetzer', 'offline übersetzer app', 'übersetzer offline windows', 'offline übersetzung ki', 'pdf offline übersetzen', 'übersetzungsserver selbst hosten', 'lokale übersetzungs app', 'offline übersetzungsprogramm'],
-  leadAnswerBlock: '**Wählen Sie nach dem, was Sie übersetzen: Linguist für Webseiten im Browser, Click\'n\'Translate für Text auf dem Bildschirm, Ratica oder TranslateBooksWithLLMs für Bücher und PDFs, Sokuji für gesprochene Sprache und On-Device AI Translator auf einem iPhone.** Laut ihren Herstellern können alle acht mit einem heruntergeladenen Modell auf Ihrem eigenen Gerät übersetzen, einige können jedoch auch einen Online-Dienst nutzen; prüfen Sie die Einstellung, bevor Sie etwas Privates übersetzen.',
+  leadAnswerBlock: '**Wählen Sie nach Aufgabe: Linguist (Webseiten), Click\'n\'Translate (Text auf dem Bildschirm), Ratica oder TranslateBooksWithLLMs (Bücher, PDFs), Sokuji (gesprochene Sprache), On-Device AI Translator (iPhone).** Laut Herstellern können alle acht auf Ihrem Gerät übersetzen, einige aber auch Online-Dienste nutzen; prüfen Sie die Einstellung vor dem Übersetzen privater Texte.',
   quickAnswer: {
     question: 'Welche ist die beste Offline-Übersetzungs-App?',
     answer: 'Das hängt davon ab, was Sie übersetzen und auf welchem Gerät. Linguist ist die Wahl für Webseiten, Click\'n\'Translate für Text auf dem Bildschirm, Ratica und TranslateBooksWithLLMs für Bücher und PDFs, Sokuji für gesprochene Sprache. On-Device AI Translator deckt das iPhone ab, LibreTranslate und Argos Translate sind für den eigenen Server oder Code gedacht.',

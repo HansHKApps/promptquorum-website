@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pick by your computer: Amuse on a Windows PC, Phosphene on an Apple silicon Mac and LTX Desktop for the LTX models on Windows, Linux or Mac. On Linux with an NVIDIA card choose Phasyn Studio or Guaardvark; Mold suits a command line, Mix Studio sits on ComfyUI and IV Studio builds short films.**`,
+    leadAnswerBlock: `**Pick by your computer: Amuse on Windows, Phosphene on Apple silicon Macs, LTX Desktop for LTX models on Windows, Linux or Mac. On Linux with an NVIDIA card choose Phasyn Studio or Guaardvark; Mold suits a command line, Mix Studio sits on ComfyUI, IV Studio builds short films.**`,
     quickAnswerTop: {
       en: {
         question: `Which app should I pick to generate video clips on my own computer?`,
@@ -767,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Wählen Sie nach Ihrem Computer: Amuse auf einem Windows-PC, Phosphene auf einem Mac mit Apple Silicon und LTX Desktop für die LTX-Modelle unter Windows, Linux oder Mac. Auf Linux mit NVIDIA-Karte eignen sich Phasyn Studio oder Guaardvark; Mold passt zur Kommandozeile, Mix Studio setzt auf ComfyUI auf und IV Studio baut Kurzfilme.**`,
+    leadAnswerBlock: `**Wählen Sie nach Ihrem Computer: Amuse unter Windows, Phosphene auf Macs mit Apple Silicon, LTX Desktop für LTX-Modelle unter Windows, Linux oder Mac. Auf Linux mit NVIDIA-Karte eignen sich Phasyn Studio oder Guaardvark; Mold passt zur Kommandozeile, Mix Studio setzt auf ComfyUI auf, IV Studio baut Kurzfilme.**`,
     quickAnswerTop: {
       de: {
         question: `Welche App sollte ich wählen, um Videoclips auf meinem eigenen Computer zu erzeugen?`,
@@ -1051,7 +1051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Choisissez selon votre ordinateur : Amuse sur un PC Windows, Phosphene sur un Mac Apple silicon et LTX Desktop pour les modèles LTX sous Windows, Linux ou Mac. Sous Linux avec une carte NVIDIA, prenez Phasyn Studio ou Guaardvark ; Mold convient à la ligne de commande, Mix Studio s’appuie sur ComfyUI et IV Studio réalise des courts métrages.**`,
+    leadAnswerBlock: `**Choisissez selon votre ordinateur : Amuse sous Windows, Phosphene sur Mac Apple silicon, LTX Desktop pour les modèles LTX (Windows, Linux, Mac). Sous Linux avec une carte NVIDIA, prenez Phasyn Studio ou Guaardvark ; Mold en ligne de commande, Mix Studio sur ComfyUI, IV Studio pour courts métrages.**`,
     quickAnswerTop: {
       fr: {
         question: `Quelle application choisir pour générer des clips vidéo sur mon propre ordinateur ?`,
@@ -1903,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Elige según tu ordenador: Amuse en un PC con Windows, Phosphene en un Mac con Apple silicon y LTX Desktop para los modelos LTX en Windows, Linux o Mac. En Linux con tarjeta NVIDIA, elige Phasyn Studio o Guaardvark; Mold encaja con la línea de comandos, Mix Studio se apoya en ComfyUI e IV Studio crea cortometrajes.**`,
+    leadAnswerBlock: `**Elige según tu ordenador: Amuse en Windows, Phosphene en Mac con Apple silicon, LTX Desktop para los modelos LTX en Windows, Linux o Mac. En Linux con tarjeta NVIDIA, elige Phasyn Studio o Guaardvark; Mold para la línea de comandos, Mix Studio sobre ComfyUI, IV Studio para cortometrajes.**`,
     quickAnswerTop: {
       es: {
         question: `¿Qué app elijo para generar clips de video en mi propio ordenador?`,
@@ -2187,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Escolha pelo seu computador: Amuse em um PC com Windows, Phosphene em um Mac com Apple silicon e LTX Desktop para os modelos LTX no Windows, Linux ou Mac. No Linux com placa NVIDIA, escolha Phasyn Studio ou Guaardvark; Mold serve para a linha de comando, Mix Studio usa o ComfyUI e IV Studio faz curtas-metragens.**`,
+    leadAnswerBlock: `**Escolha pelo seu computador: Amuse no Windows, Phosphene em Mac com Apple silicon, LTX Desktop para os modelos LTX no Windows, Linux ou Mac. No Linux com placa NVIDIA, escolha Phasyn Studio ou Guaardvark; Mold para linha de comando, Mix Studio sobre ComfyUI, IV Studio para curtas-metragens.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual app devo escolher para gerar clipes de vídeo no meu próprio computador?`,

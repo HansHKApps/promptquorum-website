@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Apps für Fotobearbeitung und Upscaling',
   targetKeywords: ['foto hochskalieren ki offline', 'bilder hochskalieren kostenlos', 'ki bildbearbeitung offline', 'fotos restaurieren ki', 'raw entwickler kostenlos', 'hintergrund entfernen offline', 'lokaler upscaler', 'upscayl alternative'],
-  leadAnswerBlock: '**Wählen Sie nach der Aufgabe: Upscayl zum Vergrößern von Bildern, darktable oder CalibRaw zum Entwickeln von RAW-Dateien, Kokon zum Verändern eines Bildteils per Textbeschreibung, unbagrnd zum Freistellen von Hintergründen und chaiNNer, um Restaurierungsschritte zu verketten. Topaz Photo ist der kostenpflichtige Verbesserer für Rauschen, Schärfe und Gesichter, Pixelmator Pro der Editor für Mac und iPad.**',
+  leadAnswerBlock: '**Wählen Sie nach der Aufgabe: Upscayl zum Vergrößern von Bildern, darktable oder CalibRaw zum Entwickeln von RAW-Dateien, Kokon zum Verändern eines Bildteils per Textbeschreibung, unbagrnd zum Freistellen von Hintergründen, chaiNNer für Restaurierungs-Pipelines. Kostenpflichtig: Topaz Photo für Rauschen, Schärfe und Gesichter; Pixelmator Pro für Mac und iPad.**',
   quickAnswer: {
     question: 'Welche App passt, um Fotos auf dem eigenen Computer zu bearbeiten, zu restaurieren oder hochzuskalieren?',
     answer: 'Das hängt von der Aufgabe und von Ihrer Grafikkarte ab. Upscayl ist die kostenlose Wahl zum Vergrößern von Bildern, darktable und CalibRaw sind kostenlose RAW-Editoren, und Kokon verändert einen Bildteil nach einer Textbeschreibung. Topaz Photo ist der kostenpflichtige Verbesserer, Pixelmator Pro der Editor für Mac und iPad, chaiNNer der Pipeline-Baukasten und unbagrnd der Hintergrundentferner.',

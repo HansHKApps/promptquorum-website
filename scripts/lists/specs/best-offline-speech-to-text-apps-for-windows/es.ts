@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '7 min de lectura',
   primaryTerm: 'voz a texto sin conexión Windows',
   targetKeywords: ['voz a texto sin conexión windows', 'transcribir audio a texto windows', 'programa de transcripción windows gratis', 'reconocimiento de voz offline windows', 'app whisper windows', 'generador de subtítulos offline windows', 'subtítulos en directo windows', 'transcripción local windows'],
-  leadAnswerBlock: '**Para la mayoría de los PC con Windows, instala Vibe: es gratis, viene con un archivo de instalación para Windows y transcribe archivos de audio y video en tu propio equipo. Elige Buzz o Subtitle Edit para subtítulos, AudioScript para subtítulos en directo de lo que reproduce el PC, y Whisper.cpp o faster-whisper para código.**',
+  leadAnswerBlock: '**Para la mayoría de los PC con Windows, instala Vibe: gratis, con instalador para Windows; transcribe archivos de audio y video en tu equipo. Elige Buzz o Subtitle Edit para subtítulos, AudioScript para subtítulos en directo de lo que reproduce el PC, y Whisper.cpp o faster-whisper para código.**',
   quickAnswer: {
     question: '¿Cuál es la mejor app de voz a texto sin conexión para Windows?',
     answer: 'Depende de la tarea. Vibe es la opción gratuita y versátil, con archivo de instalación para Windows. Buzz y Subtitle Edit producen archivos de subtítulos, AudioScript muestra subtítulos en directo del audio que reproduce el PC, OpenASR combina archivos, micrófono y una superposición de subtítulos, y Whisper.cpp o faster-whisper sirven para scripts.',

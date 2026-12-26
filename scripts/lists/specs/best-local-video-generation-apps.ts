@@ -21,7 +21,7 @@ export const en: ListCopy = {
   readTime: '9 min read',
   primaryTerm: 'best local ai video generator',
   targetKeywords: ['best local ai video generator', 'local ai video generator', 'text to video offline', 'image to video local', 'run ltx video locally', 'wan 2.2 local app', 'ai video generator for pc', 'ai video generator mac'],
-  leadAnswerBlock: '**Pick by your computer: Amuse on a Windows PC, Phosphene on an Apple silicon Mac and LTX Desktop for the LTX models on Windows, Linux or Mac. On Linux with an NVIDIA card choose Phasyn Studio or Guaardvark; Mold suits a command line, Mix Studio sits on ComfyUI and IV Studio builds short films.**',
+  leadAnswerBlock: '**Pick by your computer: Amuse on Windows, Phosphene on Apple silicon Macs, LTX Desktop for LTX models on Windows, Linux or Mac. On Linux with an NVIDIA card choose Phasyn Studio or Guaardvark; Mold suits a command line, Mix Studio sits on ComfyUI, IV Studio builds short films.**',
   quickAnswer: {
     question: 'Which app should I pick to generate video clips on my own computer?',
     answer: 'It depends on your computer and on your graphics memory. Amuse is the Windows pick for NVIDIA, AMD and Intel cards, Phosphene is the Mac pick, and LTX Desktop runs the LTX models on Windows, Linux and Mac. Phasyn Studio, Guaardvark, Mold, Mix Studio and IV Studio cover Linux, an all-in-one studio, a command line, a simple interface on ComfyUI and short films.',

@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de lecture',
   primaryTerm: 'applications d’IA locale pour retoucher et agrandir des photos',
   targetKeywords: ['agrandir une photo ia gratuit', 'upscaler photo hors ligne', 'logiciel retouche photo ia local', 'restaurer vieilles photos ia', 'développer fichiers raw gratuit', 'supprimer arrière-plan hors ligne', 'upscaler local', 'alternative upscayl'],
-  leadAnswerBlock: '**Choisissez selon la tâche : Upscayl pour agrandir des images, darktable ou CalibRaw pour développer des fichiers RAW, Kokon pour modifier une partie d’une photo à partir d’une description écrite, unbagrnd pour détourer les arrière-plans et chaiNNer pour enchaîner des étapes de restauration. Topaz Photo est l’outil payant contre le bruit, pour la netteté et les visages, et Pixelmator Pro l’éditeur pour Mac et iPad.**',
+  leadAnswerBlock: '**Choisissez selon l’usage : Upscayl pour agrandir des images, darktable ou CalibRaw pour développer des RAW, Kokon pour modifier une partie d’une photo par description, unbagrnd pour détourer les fonds, chaiNNer pour enchaîner des étapes de restauration. Payants : Topaz Photo (bruit, netteté, visages), Pixelmator Pro (Mac, iPad).**',
   quickAnswer: {
     question: 'Quelle appli choisir pour retoucher, restaurer ou agrandir des photos sur mon ordinateur ?',
     answer: 'Cela dépend de la tâche et de votre carte graphique. Upscayl est le choix gratuit pour agrandir des images, darktable et CalibRaw sont des éditeurs RAW gratuits, et Kokon modifie une partie d’une photo d’après une description écrite. Topaz Photo est l’outil payant, Pixelmator Pro l’éditeur pour Mac et iPad, chaiNNer le constructeur de chaînes de traitement et unbagrnd l’outil de suppression d’arrière-plan.',
