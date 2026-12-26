@@ -22,7 +22,7 @@ export const app: ToolRecord = {
   categories: ['file-organization', 'local-search', 'vision-ocr'],
   interfaces: ['desktop'], // Qt 6 desktop app; a paid Windows Explorer right-click extension is a separate add-on
   locality: 'hybrid', // local GGUF models (Gemma 3 4B IT, Gemma 1.1 7B, Mistral 7B, own GGUF) keep files on the machine; opt-in remote: own OpenAI/Gemini key or custom OpenAI-compatible endpoint
-  platforms: ['win', 'mac', 'linux'], // download page: Windows installer + portable, macOS disk images (M2-M5, M1, Intel), Linux packages (Debian, Ubuntu, Fedora, Rocky, Arch)
+  platforms: ['win', 'mac', 'linux'], // download page: Windows installer + portable, macOS disk image (Apple Silicon, macOS 26+), Linux packages (Debian, Ubuntu, Fedora, Rocky, Arch)
   worksWith: ['llama.cpp', 'GGUF', 'OpenAI API', 'Gemini API', 'Ollama', 'LM Studio'], // README: llama.cpp runtime; custom OpenAI-compatible endpoint (LM Studio, Ollama or gateway); FAQ: Ollama via its local server
   engine: 'builtin', // embedded llama.cpp runtime with CUDA/Vulkan/Metal/CPU backends; models downloaded in-app (Select LLM dialog)
   license: 'AGPL-3.0', // GitHub API license.spdx_id + README
@@ -38,7 +38,7 @@ export const app: ToolRecord = {
     web: 'https://filesorter.app',
   },
   installEffort: 'installer',
-  installEvidence: 'filesorter.app/download checked 2026-10-28: Windows 10+ installer and portable build (also Microsoft Store apps.microsoft.com/detail/9npk4dzd6r6s), macOS disk images for Apple Silicon M2-M5, M1 and Intel (not Apple-signed; approve once under Privacy & Security), Linux packages for Debian, Ubuntu, Fedora, Rocky and Arch; the GitHub v1.9.2 release lists no binary assets, the downloads live on the website, the Store and SourceForge',
+  installEvidence: 'filesorter.app/download checked 2026-10-28: Windows 10+ installer and portable build (also Microsoft Store apps.microsoft.com/detail/9npk4dzd6r6s), macOS disk images for Apple Silicon only, macOS 26 or later (arm64; not Apple-signed; approve once under Privacy & Security; rechecked 2026-12-26), Linux packages for Debian, Ubuntu, Fedora, Rocky and Arch; the GitHub v2.1.2 release lists no binary assets, the downloads live on the website, the Store and SourceForge',
   tagline: {
     en: 'Desktop app that proposes folders and cleaner file names for messy files with a built-in local model or your own OpenAI or Gemini account, and changes nothing until you approve',
     de: 'Desktop-App, die für unordentliche Dateien Ordner und sauberere Dateinamen vorschlägt, mit eingebautem lokalem Modell oder Ihrem eigenen OpenAI- oder Gemini-Konto, und nichts ändert, bevor Sie zustimmen',
@@ -53,7 +53,7 @@ export const app: ToolRecord = {
   compare: { localLlm: true, },
   reviewSlug: 'ai-file-sorter-review',
   pqReview: {
-    date: '2026-10-28',
+    date: '2026-12-26',
     version: 'v2.1.2',
     versionSourceUrl: 'https://github.com/hyperfield/ai-file-sorter/releases',
   },

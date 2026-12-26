@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[Backyard AI official site](https://backyard.ai) — shutdown notice on the official site.',
-          '[Backyard AI documentation — Start Guide](https://backyard.ai/docs/start-guide/overview) — setup, model selection, and feature overview.',
+          '[Backyard AI documentation — Start Guide](https://backyard.ai/docs/start-guide/overview) — now shows only the shutdown notice.',
           '[Backyard AI models on Hugging Face](https://huggingface.co/backyardai) — GGUF model files distributed for use with the app.',
         ],
       },
@@ -360,7 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quellen',
         items: [
           '[Offizielle Backyard-AI-Website](https://backyard.ai) — Einstellungshinweis auf der offiziellen Website.',
-          '[Backyard-AI-Dokumentation — Start Guide](https://backyard.ai/docs/start-guide/overview) — Einrichtung, Modellauswahl und Funktionsübersicht.',
+          '[Backyard-AI-Dokumentation — Start Guide](https://backyard.ai/docs/start-guide/overview) — zeigt jetzt nur noch den Hinweis zur Einstellung.',
           '[Backyard-AI-Modelle auf Hugging Face](https://huggingface.co/backyardai) — GGUF-Modelldateien zur Verwendung mit der App.',
         ],
       },
@@ -551,7 +551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fuentes',
         items: [
           '[Sitio oficial de Backyard AI](https://backyard.ai) — aviso de cierre en el sitio oficial.',
-          '[Documentación de Backyard AI — Guía de inicio](https://backyard.ai/docs/start-guide/overview) — configuración, selección de modelos y resumen de funciones.',
+          '[Documentación de Backyard AI — Guía de inicio](https://backyard.ai/docs/start-guide/overview) — ahora solo muestra el aviso de cierre.',
           '[Modelos de Backyard AI en Hugging Face](https://huggingface.co/backyardai) — archivos de modelo GGUF distribuidos para usar con la app.',
         ],
       },
@@ -742,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[Site officiel de Backyard AI](https://backyard.ai) — annonce d’arrêt sur le site officiel.',
-          '[Documentation Backyard AI — Guide de démarrage](https://backyard.ai/docs/start-guide/overview) — configuration, sélection de modèles et présentation des fonctionnalités.',
+          '[Documentation Backyard AI — Guide de démarrage](https://backyard.ai/docs/start-guide/overview) — n’affiche plus que l’avis de fermeture.',
           '[Modèles Backyard AI sur Hugging Face](https://huggingface.co/backyardai) — fichiers de modèles GGUF distribués pour usage avec l\'application.',
         ],
       },
@@ -933,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '出典',
         items: [
           '[Backyard AI公式サイト](https://backyard.ai) — 公式サイトのサービス終了の案内。',
-          '[Backyard AIドキュメント — スタートガイド](https://backyard.ai/docs/start-guide/overview) — セットアップ、モデル選択、機能概要。',
+          '[Backyard AIドキュメント — スタートガイド](https://backyard.ai/docs/start-guide/overview) — 現在はサービス終了の告知のみを表示します。',
           '[Hugging Face上のBackyard AIモデル](https://huggingface.co/backyardai) — アプリで使用するために配布されているGGUFモデルファイル。',
         ],
       },
@@ -1124,7 +1124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '资料来源',
         items: [
           '[Backyard AI官网](https://backyard.ai) — 官方网站的停运公告。',
-          '[Backyard AI文档 — 入门指南](https://backyard.ai/docs/start-guide/overview) — 设置、模型选择和功能概览。',
+          '[Backyard AI文档 — 入门指南](https://backyard.ai/docs/start-guide/overview) — 目前仅显示停止服务公告。',
           '[Hugging Face上的Backyard AI模型](https://huggingface.co/backyardai) — 供应用使用的GGUF模型文件分发。',
         ],
       },
@@ -1315,7 +1315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fontes',
         items: [
           '[Site oficial do Backyard AI](https://backyard.ai) — aviso de encerramento no site oficial.',
-          '[Documentação do Backyard AI — Guia de início](https://backyard.ai/docs/start-guide/overview) — configuração, seleção de modelos e visão geral de recursos.',
+          '[Documentação do Backyard AI — Guia de início](https://backyard.ai/docs/start-guide/overview) — agora mostra apenas o aviso de encerramento.',
           '[Modelos do Backyard AI no Hugging Face](https://huggingface.co/backyardai) — arquivos de modelo GGUF distribuídos para uso com o app.',
         ],
       },
@@ -1506,7 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المصادر',
         items: [
           '[موقع Backyard AI الرسمي](https://backyard.ai) — إشعار الإغلاق في الموقع الرسمي.',
-          '[وثائق Backyard AI — دليل البدء](https://backyard.ai/docs/start-guide/overview) — الإعداد واختيار النماذج ونظرة عامة على الميزات.',
+          '[وثائق Backyard AI — دليل البدء](https://backyard.ai/docs/start-guide/overview) — تعرض الآن إشعار الإيقاف فقط.',
           '[نماذج Backyard AI على Hugging Face](https://huggingface.co/backyardai) — ملفات نماذج GGUF الموزعة للاستخدام مع التطبيق.',
         ],
       },
@@ -1697,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '출처',
         items: [
           '[Backyard AI 공식 사이트](https://backyard.ai) — 공식 사이트의 서비스 종료 안내.',
-          '[Backyard AI 문서 — 시작 가이드](https://backyard.ai/docs/start-guide/overview) — 설정, 모델 선택, 기능 개요.',
+          '[Backyard AI 문서 — 시작 가이드](https://backyard.ai/docs/start-guide/overview) — 현재는 서비스 종료 안내만 표시됩니다.',
           '[Hugging Face의 Backyard AI 모델](https://huggingface.co/backyardai) — 앱과 함께 사용하도록 배포된 GGUF 모델 파일.',
         ],
       },

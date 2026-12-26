@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GPU vs CPU vs Apple Silicon for Local LLMs | PromptQuorum</title>
+  <meta name="description" content="GPU vs CPU vs Apple Silicon for local LLMs 2026: RTX 5090 hits 150–200 tok/sec, Apple M5 Pro 40–60, CPU 10–20. Compare speed, VRAM, cost, and power." />
+  <meta property="og:title" content="GPU vs CPU vs Apple Silicon for Local LLMs — PromptQuorum" />
+  <meta property="og:description" content="GPU vs CPU vs Apple Silicon for local LLMs: Performance comparison, cost analysis, and when to choose each." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://www.promptquorum.com/local-llms/gpu-vs-cpu-vs-apple-silicon" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: #fafafa;
+      color: #202124;
+      overflow: hidden;
+    }
+
+    .presentation-container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      width: 100%;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 24px;
+      background: white;
+      border-bottom: 1px solid #e8e8e8;
+      height: 64px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-left img {
+      height: 32px;
+      width: auto;
+    }
+
+    .header-left span {
+      font-size: 14px;
+      font-weight: 600;
+      color: #202124;
+    }
+
+    .header-links {
+      display: flex;
+      gap: 20px;
+      font-size: 12px;
+    }
+
+    .header-links a {
+      color: #5f6368;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s;
+    }
+
+    .header-links a:hover {
+      color: #6750a4;
+      border-bottom-color: #6750a4;
+    }
+
+    .content-area {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .slide {
+      display: none;
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      padding: 48px 64px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+      animation: slideIn 0.3s ease-out;
+    }
+
+    .slide.active {
+      display: flex;
+      animation: slideIn 0.3s ease-out;
+    }
+
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .slide.title {
+      text-align: center;
+      justify-content: space-around;
+    }
+
+    .slide.title .logo {
+      height: 48px;
+      width: auto;
+      margin-bottom: 20px;
+    }
+
+    .slide h1 {
+      font-size: 42px;
+      font-weight: 700;
+      margin: 20px 0;
+      line-height: 1.2;
+      color: #1c1b1f;
+    }
+
+    .slide h2 {
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 24px;
+      color: #1c1b1f;
+    }
+
+    .slide p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 12px 0;
+      color: #49454f;
+    }
+
+    .slide ul {
+      list-style: none;
+      margin: 16px 0;
+    }
+
+    .slide ul li {
+      font-size: 18px;
+      line-height: 1.5;
+      margin: 12px 0;
+      padding-left: 24px;
+      position: relative;
+      color: #49454f;
+    }
+
+    .slide ul li:before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: #6750a4;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .slide ol {
+      list-style: decimal;
+      list-style-position: inside;
+      margin: 16px 0;
+      padding-left: 20px;
+    }
+
+    .slide ol li {
+      font-size: 18px;
+      line-height: 1.5;
+      margin: 12px 0;
+      color: #49454f;
+    }
+
+    .slide table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+
+    .slide table th {
+      background: #f3e5f5;
+      color: #1c1b1f;
+      padding: 12px;
+      text-align: left;
+      font-weight: 600;
+      border: 1px solid #e8e0f0;
+    }
+
+    .slide table td {
+      padding: 10px 12px;
+      border: 1px solid #f0f0f0;
+      color: #49454f;
+    }
+
+    .slide table tr:nth-child(even) {
+      background: #fafafa;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding: 16px;
+      background: white;
+      border-top: 1px solid #e8e8e8;
+      height: 60px;
+    }
+
+    button {
+      padding: 8px 16px;
+      background: #6750a4;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    button:hover:not(:disabled) {
+      background: #5a4a99;
+    }
+
+    button:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+    }
+
+    .slide-counter {
+      font-size: 14px;
+      color: #79747e;
+      font-weight: 500;
+      min-width: 50px;
+      text-align: center;
+    }
+
+    strong {
+      color: #1c1b1f;
+      font-weight: 600;
+    }
+
+    .comparison-line {
+      font-size: 20px;
+      margin: 12px 0;
+      font-weight: 500;
+    }
+
+    .tip {
+      margin-top: 24px;
+      padding: 16px;
+      background: #f3e5f5;
+      border-left: 4px solid #6750a4;
+      border-radius: 4px;
+    }
+
+    .faq-item {
+      margin-bottom: 16px;
+      text-align: left;
+    }
+
+    .faq-item strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 16px;
+    }
+
+    .faq-item p {
+      font-size: 16px;
+      margin: 6px 0;
+    }
+
+    
+    @media (max-width: 640px) {
+      .slide { padding: 20px 16px; }
+      .slide h1 { font-size: clamp(20px, 5.5vw, 28px); }
+      .slide h2 { font-size: clamp(16px, 4.5vw, 22px); }
+      .slide p { font-size: 14px; margin-bottom: 10px; }
+      .slide ul { font-size: 1em; margin: 10px 0; }
+      .slide ul li { margin-bottom: 8px; }
+      .slide table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 0.85em; }
+      .slide table th, .slide table td { padding: 6px 8px; white-space: nowrap; }
+      .header { padding: 10px 12px; }
+      .header-left span { font-size: 12px; max-width: 110px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .header-links { gap: 8px; font-size: 11px; }
+      .subtitle { font-size: 14px; }
+      .logo { height: 24px; margin-bottom: 12px; }
+      .controls { padding: 10px 12px; }
+      .controls button { padding: 6px 12px; font-size: 12px; }
+    }
+
+    @media print {
+      .header, .controls {
+        display: none;
+      }
+      .content-area {
+        padding: 20px;
+      }
+      .slide {
+        page-break-after: always;
+        display: flex !important;
+        position: relative !important;
+        box-shadow: none;
+      }
+      body {
+        background: white;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="presentation-container">
+    <div class="header">
+      <div class="header-left">
+        <img src="/logo.svg" alt="PromptQuorum" />
+        <span id="header-title">GPU vs CPU vs Apple Silicon</span>
+      </div>
+      <div class="header-links">
+        <a id="back-link" href="https://www.promptquorum.com/local-llms/gpu-vs-cpu-vs-apple-silicon" target="_blank" rel="noopener">← Back to Article</a>
+        <a href="https://www.promptquorum.com" target="_blank" rel="noopener">PromptQuorum.com</a>
+      </div>
+    </div>
+
+    <div class="content-area" id="slides-container">
+      <!-- Slides injected by JS -->
+    </div>
+
+    <div class="controls">
+      <button id="prevBtn" onclick="changeSlide(-1)">← Prev</button>
+      <span class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">14</span></span>
+      <button id="nextBtn" onclick="changeSlide(1)">Next →</button>
+      <button onclick="printPresentation()" style="background: #34a853;">Save as PDF</button>
+    </div>
+  </div>
+
+  <script>
+    const CONTENT = {
+      en: {
+        title: 'GPU vs CPU vs Apple Silicon for Local LLMs: Performance Breakdown',
+        slides: [
+
+          {
+            type: 'title',
+            h1: 'GPU vs CPU vs Apple Silicon',
+            subtitle: 'Which hardware wins for running local LLMs in 2026?',
+            link: 'https://www.promptquorum.com/local-llms/gpu-vs-cpu-vs-apple-silicon'
+          },
+          {
+            type: 'list',
+            h2: 'The Speed Breakdown',
+            items: [
+              '<strong>NVIDIA RTX 5090 GPU:</strong> 150-200 tokens/sec on 8B models — fastest raw speed, but can\'t fit 30B+ models.',
+              '<strong>Apple M5 Pro (64GB):</strong> 40-60 tokens/sec on 8B, 20-30 tok/s on 30B models natively — best all-around, ~25W power draw.',
+              '<strong>CPU-only (modern DDR5):</strong> 10-20 tokens/sec on 8B models — usable but slow, impractical for real-time chat at larger sizes.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Why GPUs Win',
+            items: [
+              '<strong>CUDA ecosystem:</strong> 20+ years of AI-specific optimization for matrix operations.',
+              '<strong>Tensor cores:</strong> Specialized hardware designed for LLM inference.',
+              '<strong>Memory bandwidth:</strong> RTX 5090 at 1,792 GB/sec (CPU RAM: 89 GB/sec DDR5).',
+              '<strong>Mature software:</strong> vLLM, llama.cpp, all optimized for NVIDIA.'
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: 'GPU Performance Comparison',
+            line1: 'RTX 5090: 150-200 tok/sec',
+            line2: 'RTX 5070: 60-80 tok/sec',
+            tip: '⭐ RTX 5070 at ~$600 offers 80% of RTX 5090 speed at 30% of the cost.'
+          },
+          {
+            type: 'table',
+            h2: 'GPU Speed by Model Size',
+            columns: ['Hardware', 'Qwen3 8B', 'Qwen3 30B', 'Cost'],
+            rows: [
+              { 'Hardware': 'RTX 5090 (32GB)', 'Qwen3 8B': '150-200 tok/sec', 'Qwen3 30B': 'Not possible*', 'Cost': '$2,000' },
+              { 'Hardware': 'RTX 5080 (16GB)', 'Qwen3 8B': '100-130 tok/sec', 'Qwen3 30B': 'Not possible*', 'Cost': '$1,000' },
+              { 'Hardware': 'RTX 5070 (12GB)', 'Qwen3 8B': '60-80 tok/sec', 'Qwen3 30B': 'Not possible*', 'Cost': '$600' }
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'CPU vs Apple Silicon',
+            columns: ['Hardware', 'Qwen3 8B', 'Qwen3 30B', 'Cost'],
+            rows: [
+              { 'Hardware': 'Apple M5 Pro (64GB)', 'Qwen3 8B': '40-60 tok/sec', 'Qwen3 30B': '20-30 tok/sec', 'Cost': '$2,399' },
+              { 'Hardware': 'CPU (DDR5)', 'Qwen3 8B': '10-20 tok/sec', 'Qwen3 30B': '3-5 tok/sec', 'Cost': 'Included' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'When to Choose GPU',
+            items: [
+              'You need real-time chat (<1 second latency)',
+              'Running models 24/7 or batch processing large datasets',
+              'Production AI applications or team deployments',
+              'Budget: $600-$2,000 is justified if used 2+ hours/day'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Apple Silicon: The Middle Ground',
+            items: [
+              '<strong>Per-watt efficiency:</strong> M5 Pro handles 8B models at 40-60 tok/sec with only ~25W power draw.',
+              '<strong>No drivers:</strong> Native macOS integration, plug-and-play.',
+              '<strong>Model range:</strong> Runs 30B models natively at 20-30 tok/sec — no consumer GPU matches this.',
+              '<strong>Best for:</strong> Mac owners running 8B-30B models, value low power consumption.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'CPU-Only: Avoid for Chat',
+            items: [
+              '<strong>Speed:</strong> Modern CPU (DDR5) runs 8B models at 10-20 tokens/sec.',
+              '<strong>Latency:</strong> Noticeably slower response times — impractical for real-time chat at larger sizes.',
+              '<strong>Suitable only for:</strong> Batch processing overnight (document summarization, offline analysis).',
+              '<strong>Memory bottleneck:</strong> DDR5 RAM bandwidth (89 GB/sec) is ~20× slower than RTX 5090 GPU VRAM (1,792 GB/sec).'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Cost-Per-Token Analysis',
+            items: [
+              '<strong>RTX 5090:</strong> $2,000 ÷ 175 tok/sec (8B) = $11.4 cost per tok/sec',
+              '<strong>RTX 5070:</strong> $600 ÷ 70 tok/sec (8B) = $8.6 cost per tok/sec (best value GPU)',
+              '<strong>Apple M5 Pro:</strong> ~25W power draw costs ~$1.10/month vs ~$16.50/month for RTX 5090 at 8hrs/day',
+              '<strong>CPU (DDR5):</strong> $0 cost (already owned) — 15 tok/sec (8B), best deal if hardware already owned'
+            ]
+          },
+          {
+            type: 'numbered',
+            h2: 'Common Mistakes',
+            items: [
+              'Choosing GPU for 30B+ models — no RTX 50-series card fits 30B in VRAM; offloading creates a 5-10× speed penalty.',
+              'Buying RTX 5090 for 8B chat — RTX 5070 at $600 delivers 70 tok/sec, 80% of the speed at 30% of the cost.',
+              'Assuming Apple M5 base (16GB) can run 30B models — it fits 7B only; 30B needs M5 Pro (64GB).',
+              'Ignoring power cost for always-on GPU servers — RTX 5090 at 8 hrs/day costs ~$200/year in electricity vs ~$14/year for M5 Pro.'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: 'Quick FAQ',
+            faqs: [
+              { q: 'Is GPU really faster than CPU?', a: 'Yes. RTX 5090 (150-200 tok/sec on 8B) vs CPU with DDR5 (10-20 tok/sec) — an 8-15× speed difference from CUDA parallel processing, tensor cores, and memory bandwidth.' },
+              { q: 'Can Apple Silicon run 30B+ models?', a: 'Yes. M5 Pro (64GB) runs 30B models natively at 20-30 tok/sec — no consumer GPU can match this. M5 Max (128GB) runs 70B models natively at 35-50 tok/sec.' },
+              { q: 'Is RTX 5070 enough?', a: 'Yes. 60-80 tokens/sec handles real-time chat, coding, and summarization. Best value at $600.' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'The Bottom Line',
+            items: [
+              '🏆 <strong>Best performance:</strong> RTX 5090 (150-200 tok/sec on 8B) — production-grade speed.',
+              '💰 <strong>Best value:</strong> RTX 5070 ($600, 60-80 tok/sec) — Goldilocks option.',
+              '🍎 <strong>Best all-around:</strong> Apple M5 Pro (40-60 tok/sec on 8B, 20-30 tok/sec on 30B) — larger models than any GPU at 25W.',
+              '⚠️  <strong>Avoid:</strong> CPU-only for interactive chat with larger models — latency is impractical.'
+            ]
+          },
+          {
+            type: 'cta',
+            h2: 'Benchmark Your Hardware',
+            body: 'Test your GPU, CPU, or Mac with an 8B model and measure real tokens/sec. Hardware choice matters: wrong match = 4-10× speed wasted.',
+            cta: 'Try PromptQuorum Free',
+            href: 'https://www.promptquorum.com'
+          }
+        ]
+      },
+      de: {
+        title: 'GPU vs CPU vs Apple Silicon für lokale LLMs',
+        slides: [
+          {
+            type: 'title',
+            h1: 'GPU vs CPU vs Apple Silicon',
+            subtitle: 'Welche Hardware gewinnt für lokale LLMs 2026?',
+            link: 'https://www.promptquorum.com/local-llms/gpu-vs-cpu-vs-apple-silicon?lang=de'
+          },
+          {
+            type: 'list',
+            h2: 'Geschwindigkeitsübersicht',
+            items: [
+              '<strong>NVIDIA RTX 5090 GPU:</strong> 150–200 Tokens/Sek (8B) — maximale Rohleistung, aber keine 30B+-Modelle.',
+              '<strong>NVIDIA RTX 5070 GPU:</strong> 60–80 Tokens/Sek (8B) — bestes Preis-Leistungs-Verhältnis.',
+              '<strong>Apple M5 Max (128 GB):</strong> 35–50 Tokens/Sek — läuft 70B-Modelle nativ, ~35 W.',
+              '<strong>Apple M5 Pro (64 GB):</strong> 40–60 Tokens/Sek (8B), 20–30 Tok/s bei 30B — bestes Allround, ~25 W.',
+              '<strong>CPU (DDR5):</strong> 10–20 Tokens/Sek (8B) — für interaktive Nutzung nur eingeschränkt geeignet.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Warum GPUs gewinnen',
+            items: [
+              '<strong>CUDA-Ökosystem:</strong> 20+ Jahre KI-spezifische Optimierung für Matrixoperationen.',
+              '<strong>Tensor-Kerne:</strong> Spezialisierte Hardware für LLM-Inferenz.',
+              '<strong>Speicherbandbreite:</strong> RTX 5090 mit 1.792 GB/s (CPU-RAM: 89 GB/s).',
+              '<strong>Ausgereifte Software:</strong> vLLM, llama.cpp — alle für NVIDIA optimiert.'
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: 'GPU-Leistungsvergleich',
+            line1: 'RTX 5090: 150–200 Tok/s — Top-Leistung',
+            line2: 'RTX 5070: 60–80 Tok/s — Bestes Preis-Leistungs-Verhältnis',
+            tip: '⭐ RTX 5070 für ~600 € bietet 80% der RTX 5090-Geschwindigkeit für 30% der Kosten.'
+          },
+          {
+            type: 'table',
+            h2: 'GPU-Geschwindigkeit nach Modellgröße',
+            columns: ['Hardware', 'Qwen3 8B', 'Qwen3 30B', 'Preis'],
+            rows: [
+              { 'Hardware': 'RTX 5090 (32 GB)', 'Qwen3 8B': '150–200 Tok/s', 'Qwen3 30B': 'Nicht möglich*', 'Preis': '2.000 €' },
+              { 'Hardware': 'RTX 5080 (16 GB)', 'Qwen3 8B': '100–130 Tok/s', 'Qwen3 30B': 'Nicht möglich*', 'Preis': '1.000 €' },
+              { 'Hardware': 'RTX 5070 (12 GB)', 'Qwen3 8B': '60–80 Tok/s', 'Qwen3 30B': 'Nicht möglich*', 'Preis': '600 €' }
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'CPU vs Apple Silicon',
+            columns: ['Hardware', 'Qwen3 8B', 'Qwen3 30B', 'Preis'],
+            rows: [
+              { 'Hardware': 'MacBook Pro M5 Max (128 GB)', 'Qwen3 8B': '60–80 Tok/s', 'Qwen3 30B': '35–50 Tok/s', 'Preis': '3.199 €' },
+              { 'Hardware': 'MacBook Pro M5 Pro (64 GB)', 'Qwen3 8B': '40–60 Tok/s', 'Qwen3 30B': '20–30 Tok/s', 'Preis': '2.399 €' },
+              { 'Hardware': 'Mac mini M5 (16–32 GB)', 'Qwen3 8B': '25–35 Tok/s', 'Qwen3 30B': 'Auslagerung*', 'Preis': '599 €' },
+              { 'Hardware': 'CPU (DDR5, nur CPU)', 'Qwen3 8B': '10–20 Tok/s', 'Qwen3 30B': '3–5 Tok/s', 'Preis': '600 €' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Speicherbandbreite: Der entscheidende Faktor',
+            items: [
+              '<strong>RTX 5090 (GDDR7):</strong> 1.792 GB/s → 150–200 Tok/s',
+              '<strong>RTX 5080 (GDDR7):</strong> 960 GB/s → 100–130 Tok/s',
+              '<strong>MacBook Pro M5 Pro (Unified):</strong> 307 GB/s → 40–60 Tok/s',
+              '<strong>DDR5-RAM (CPU):</strong> 89 GB/s → 10–20 Tok/s',
+              'LLM-Inferenz ist speicherbandbreitenbegrenzt — mehr Bandbreite = schnellere Token-Generierung.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Wann GPU wählen',
+            items: [
+              'Sie brauchen Echtzeit-Chat (unter 1 Sekunde Latenz)',
+              'Modelle laufen 24/7 oder Batch-Verarbeitung großer Datensätze',
+              'Produktions-KI-Anwendungen oder Team-Deployments',
+              'Budget von 600–2.000 € gerechtfertigt bei 2+ Stunden täglich'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Apple Silicon: Der Mittelweg',
+            items: [
+              '<strong>MacBook Pro M5 Pro (64 GB):</strong> Läuft 30B-Modelle nativ (20–30 Tok/s) — kein Consumer-GPU erreicht das.',
+              '<strong>MacBook Pro M5 Max (128 GB):</strong> Läuft 70B-Modelle nativ mit 35–50 Tok/s — für Forschung und schwere 30B+-Workloads.',
+              '<strong>Effizienz:</strong> M5 Pro bei 40–60 Tok/s (8B) mit nur ~25 W Stromverbrauch.',
+              '<strong>Keine Treiber:</strong> Native macOS-Integration, Plug-and-Play.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Nur CPU: Für Chat nicht geeignet',
+            items: [
+              '<strong>Geschwindigkeit:</strong> Moderne CPU (DDR5) läuft 8B-Modelle mit 10–20 Tokens/Sek.',
+              '<strong>Latenz:</strong> Spürbar langsamere Antwortzeiten — für interaktiven Chat bei größeren Modellen unpraktisch.',
+              '<strong>Nur geeignet für:</strong> Batch-Verarbeitung über Nacht (Dokumentenzusammenfassung).',
+              '<strong>Speicherengpass:</strong> DDR5-RAM-Bandbreite (89 GB/s) ist ~20× langsamer als RTX-5090-GPU-VRAM (1.792 GB/s).'
+            ]
+          },
+          {
+            type: 'numbered',
+            h2: 'Häufige Fehler',
+            items: [
+              'CPU für interaktiven Chat verwenden — bei größeren Modellen unbrauchbar.',
+              'GPU für 30B+-Modelle wählen — kein RTX-50-Modell hat genug VRAM; Auslagerung kostet 5–10× Geschwindigkeit.',
+              'Annehmen, M5 Pro kann 70B-Modelle ausführen — nur M5 Max (128 GB) kann das nativ.',
+              'Strom- und Kühlungsanforderungen ignorieren — RTX 5090 benötigt 450 W und ein leistungsfähiges Netzteil.',
+              'VRAM-Bedarf unterschätzen: RTX 50-Serie bietet maximal 32 GB (RTX 5090) — nicht genug für 30B+-Modelle.'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: 'Häufige Fragen',
+            faqs: [
+              { q: 'Ist GPU wirklich schneller als CPU?', a: 'Ja. RTX 5090 (150–200 Tok/s) vs. CPU mit DDR5 (10–20 Tok/s) — Geschwindigkeitsunterschied durch CUDA-Parallelverarbeitung und dedizierte Tensor-Kerne.' },
+              { q: 'Kann Apple Silicon 70B-Modelle ausführen?', a: 'MacBook Pro M5 Max (128 GB) läuft 70B-Modelle nativ mit 35–50 Tok/s. Kleinere Chips müssen auslagern — Qualitätsverlust.' },
+              { q: 'Ist RTX 5070 ausreichend?', a: 'Ja. 60–80 Tok/s reichen für Echtzeit-Chat, Coding und Zusammenfassungen. Bestes Preis-Leistungs-Verhältnis bei 600 €.' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Fazit',
+            items: [
+              '🏆 <strong>Beste Leistung:</strong> RTX 5090 (150–200 Tok/s) — für Produktionsumgebungen.',
+              '💰 <strong>Bestes Preis-Leistungs-Verhältnis:</strong> RTX 5070 (600 €, 60–80 Tok/s).',
+              '🍎 <strong>Mac-Nutzer:</strong> M5 Max für 70B-Modelle nativ; M5 Pro für 8–30B.',
+              '⚠️ <strong>Vermeiden:</strong> Nur-CPU für interaktiven Chat — Latenz ist inakzeptabel.'
+            ]
+          },
+          {
+            type: 'cta',
+            h2: 'Hardware testen',
+            body: 'Testen Sie Ihre GPU, CPU oder Ihren Mac mit einem 8B-Modell und messen Sie die echten Tokens/Sek. Hardware-Wahl ist entscheidend.',
+            cta: 'PromptQuorum kostenlos testen',
+            href: 'https://www.promptquorum.com'
+          }
+        ]
+      },
+      fr: {
+        title: 'GPU vs CPU vs Apple Silicon pour LLMs locaux',
+        slides: [
+          {
+            type: 'title',
+            h1: 'GPU vs CPU vs Apple Silicon',
+            subtitle: 'Quel matériel gagne pour les LLMs locaux en 2026 ?',
+            link: 'https://www.promptquorum.com/local-llms/gpu-vs-cpu-vs-apple-silicon?lang=fr'
+          },
+          {
+            type: 'list',
+            h2: 'Comparaison de vitesse',
+            items: [
+              '<strong>NVIDIA RTX 5090 GPU :</strong> 150–200 tokens/s (8B) — vitesse brute maximale, mais pas de modèles 30B+.',
+              '<strong>NVIDIA RTX 5070 GPU :</strong> 60–80 tokens/s (8B) — meilleur rapport qualité/prix.',
+              '<strong>Apple M5 Max (128 Go) :</strong> 35–50 tokens/s — exécute les modèles 70B nativement, ~35 W.',
+              '<strong>Apple M5 Pro (64 Go) :</strong> 40–60 tokens/s (8B), 20–30 tok/s sur 30B — meilleur tout-en-un, ~25 W.',
+              '<strong>CPU (DDR5) :</strong> 10–20 tokens/s (8B) — utilisation interactive limitée.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Pourquoi les GPU gagnent',
+            items: [
+              '<strong>Écosystème CUDA :</strong> 20+ ans d\'optimisation IA pour les opérations matricielles.',
+              '<strong>Cœurs tenseurs :</strong> Matériel spécialisé pour l\'inférence LLM.',
+              '<strong>Bande passante mémoire :</strong> RTX 5090 à 1 792 Go/s (RAM CPU : 89 Go/s).',
+              '<strong>Logiciels matures :</strong> vLLM, llama.cpp — tous optimisés pour NVIDIA.'
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: 'Comparatif GPU',
+            line1: 'RTX 5090 : 150–200 tok/s — performances maximales',
+            line2: 'RTX 5070 : 60–80 tok/s — meilleur rapport qualité/prix',
+            tip: '⭐ RTX 5070 à ~600 $ offre 80% de la vitesse RTX 5090 pour 30% du prix.'
+          },
+          {
+            type: 'table',
+            h2: 'Vitesse GPU par taille de modèle',
+            columns: ['Matériel', 'Qwen3 8B', 'Qwen3 30B', 'Prix'],
+            rows: [
+              { 'Matériel': 'RTX 5090 (32 Go)', 'Qwen3 8B': '150–200 tok/s', 'Qwen3 30B': 'Impossible*', 'Prix': '2 000 $' },
+              { 'Matériel': 'RTX 5080 (16 Go)', 'Qwen3 8B': '100–130 tok/s', 'Qwen3 30B': 'Impossible*', 'Prix': '1 000 $' },
+              { 'Matériel': 'RTX 5070 (12 Go)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': 'Impossible*', 'Prix': '600 $' }
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'CPU vs Apple Silicon',
+            columns: ['Matériel', 'Qwen3 8B', 'Qwen3 30B', 'Prix'],
+            rows: [
+              { 'Matériel': 'MacBook Pro M5 Max (128 Go)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '35–50 tok/s', 'Prix': '3 199 $' },
+              { 'Matériel': 'MacBook Pro M5 Pro (64 Go)', 'Qwen3 8B': '40–60 tok/s', 'Qwen3 30B': '20–30 tok/s', 'Prix': '2 399 $' },
+              { 'Matériel': 'Mac mini M5 (16–32 Go)', 'Qwen3 8B': '25–35 tok/s', 'Qwen3 30B': 'Déchargement*', 'Prix': '599 $' },
+              { 'Matériel': 'CPU (DDR5, seul)', 'Qwen3 8B': '10–20 tok/s', 'Qwen3 30B': '3–5 tok/s', 'Prix': '600 $' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Bande passante mémoire : Le vrai goulot',
+            items: [
+              '<strong>RTX 5090 (GDDR7) :</strong> 1 792 Go/s → 150–200 tok/s',
+              '<strong>RTX 5080 (GDDR7) :</strong> 960 Go/s → 100–130 tok/s',
+              '<strong>MacBook Pro M5 Pro (unifié) :</strong> 307 Go/s → 40–60 tok/s',
+              '<strong>DDR5-5600 RAM (CPU) :</strong> 89 Go/s → 10–20 tok/s',
+              'L\'inférence LLM est limitée par la mémoire — plus de bande passante = tokens plus rapides.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Quand choisir un GPU',
+            items: [
+              'Vous avez besoin d\'un chat temps réel (moins d\'1 seconde de latence)',
+              'Modèles en fonctionnement 24h/24 ou traitement par lots de grandes données',
+              'Applications IA en production ou déploiements d\'équipe',
+              'Budget 600–2 000 $ justifié pour 2+ heures d\'utilisation par jour'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Apple Silicon : Le compromis idéal',
+            items: [
+              '<strong>MacBook Pro M5 Pro (64 Go) :</strong> Exécute les modèles 30B nativement (20–30 tok/s) — aucun GPU grand public n\'y arrive.',
+              '<strong>MacBook Pro M5 Max (128 Go) :</strong> Exécute les modèles 70B nativement à 35–50 tok/s — pour la recherche et les charges 30B+.',
+              '<strong>Efficacité énergétique :</strong> M5 Pro à 40–60 tok/s (8B) avec seulement ~25 W de consommation.',
+              '<strong>Sans pilotes :</strong> Intégration macOS native, plug-and-play.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'CPU seul : À éviter pour le chat',
+            items: [
+              '<strong>Vitesse :</strong> CPU moderne (DDR5) tourne les modèles 8B à 10–20 tokens/s.',
+              '<strong>Latence :</strong> Temps de réponse nettement plus lents — impraticable pour le chat interactif sur des modèles plus grands.',
+              '<strong>Adapté uniquement à :</strong> Traitement par lots de nuit (résumé de documents, analyse hors-ligne).',
+              '<strong>Goulot de mémoire :</strong> Bande passante RAM DDR5 (89 Go/s) ~20× plus lente que la VRAM RTX 5090 (1 792 Go/s).'
+            ]
+          },
+          {
+            type: 'numbered',
+            h2: 'Erreurs courantes',
+            items: [
+              'Utiliser le CPU pour le chat interactif — impraticable sur des modèles plus grands.',
+              'Choisir un GPU pour des modèles 30B+ — aucune carte RTX 50 n\'a assez de VRAM ; le déchargement coûte 5–10× la vitesse.',
+              'Croire que le M5 Pro peut exécuter des modèles 70B — seul le M5 Max (128 Go) le fait nativement.',
+              'Ignorer les besoins en alimentation et refroidissement — le RTX 5090 nécessite 450 W et une alimentation adaptée.',
+              'Sous-estimer les besoins en VRAM : la série RTX 50 plafonne à 32 Go (RTX 5090) — insuffisant pour les modèles 30B+.'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: 'Questions fréquentes',
+            faqs: [
+              { q: 'Le GPU est-il vraiment plus rapide que le CPU ?', a: 'Oui. RTX 5090 (150–200 tok/s) vs CPU avec DDR5 (10–20 tok/s) — différence de vitesse due au traitement parallèle CUDA et aux cœurs tenseurs dédiés.' },
+              { q: 'Apple Silicon peut-il exécuter des modèles 70B ?', a: 'Le MacBook Pro M5 Max (128 Go) exécute les modèles 70B nativement à 35–50 tok/s. Les puces plus petites doivent décharger — perte de qualité.' },
+              { q: 'Le RTX 5070 est-il suffisant ?', a: 'Oui. 60–80 tok/s suffisent pour le chat temps réel, le coding et les résumés. Excellent rapport qualité/prix à 600 $.' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Conclusion',
+            items: [
+              '🏆 <strong>Meilleures performances :</strong> RTX 5090 (150–200 tok/s) — pour la production.',
+              '💰 <strong>Meilleur rapport qualité/prix :</strong> RTX 5070 (600 $, 60–80 tok/s).',
+              '🍎 <strong>Utilisateurs Mac :</strong> M5 Max pour les modèles 70B nativement ; M5 Pro pour 8–30B.',
+              '⚠️ <strong>Éviter :</strong> CPU seul pour le chat interactif — latence impraticable.'
+            ]
+          },
+          {
+            type: 'cta',
+            h2: 'Testez votre matériel',
+            body: 'Testez votre GPU, CPU ou Mac avec un modèle 8B et mesurez les vrais tokens/s. Le choix du matériel compte : un mauvais choix = 4–10× de vitesse gâchée.',
+            cta: 'Essayer PromptQuorum gratuitement',
+            href: 'https://www.promptquorum.com'
+          }
+        ]
+      },
+      ja: {
+        title: 'ローカルLLM用のGPU vs CPU vs Apple Silicon',
+        slides: [
+          {
+            type: 'title',
+            h1: 'GPU vs CPU vs Apple Silicon',
+            subtitle: '2026年、ローカルLLMに最適なハードウェアは？',
+            link: 'https://www.promptquorum.com/local-llms/gpu-vs-cpu-vs-apple-silicon?lang=ja'
+          },
+          {
+            type: 'list',
+            h2: '速度比較',
+            items: [
+              '<strong>NVIDIA RTX 5090 GPU：</strong>150〜200トークン/秒（8B）— 最速だが30B以上は不可。',
+              '<strong>NVIDIA RTX 5070 GPU：</strong>60〜80トークン/秒（8B）— 最高のコスパ。',
+              '<strong>Apple M5 Max（128 GB）：</strong>35〜50トークン/秒 — 70Bモデルをネイティブ実行、約35W。',
+              '<strong>Apple M5 Pro（64 GB）：</strong>40〜60トークン/秒（8B）、30Bで20〜30トークン/秒 — 最良のオールラウンド、約25W。',
+              '<strong>CPU（DDR5）：</strong>10〜20トークン/秒（8B）— インタラクティブ用途には限定的。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'GPUが勝つ理由',
+            items: [
+              '<strong>CUDAエコシステム：</strong>行列演算に特化した20年以上のAI最適化。',
+              '<strong>テンソルコア：</strong>LLM推論専用の特化ハードウェア。',
+              '<strong>メモリ帯域幅：</strong>RTX 5090は1,792 GB/s（CPU RAM：89 GB/s）。',
+              '<strong>成熟したソフトウェア：</strong>vLLM、llama.cpp — すべてNVIDIAに最適化済み。'
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: 'GPU性能比較',
+            line1: 'RTX 5090：150〜200 tok/s — 最高性能',
+            line2: 'RTX 5070：60〜80 tok/s — 最高のコスパ',
+            tip: '⭐ RTX 5070（約600ドル）はRTX 5090の80%の速度を30%のコストで実現。'
+          },
+          {
+            type: 'table',
+            h2: 'GPUの速度比較（モデルサイズ別）',
+            columns: ['ハードウェア', 'Qwen3 8B', 'Qwen3 30B', '価格'],
+            rows: [
+              { 'ハードウェア': 'RTX 5090（32 GB）', 'Qwen3 8B': '150〜200 tok/s', 'Qwen3 30B': '実行不可*', '価格': '$2,000' },
+              { 'ハードウェア': 'RTX 5080（16 GB）', 'Qwen3 8B': '100〜130 tok/s', 'Qwen3 30B': '実行不可*', '価格': '$1,000' },
+              { 'ハードウェア': 'RTX 5070（12 GB）', 'Qwen3 8B': '60〜80 tok/s', 'Qwen3 30B': '実行不可*', '価格': '$600' }
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'CPUとApple Siliconの比較',
+            columns: ['ハードウェア', 'Qwen3 8B', 'Qwen3 30B', '価格'],
+            rows: [
+              { 'ハードウェア': 'MacBook Pro M5 Max（128 GB）', 'Qwen3 8B': '60〜80 tok/s', 'Qwen3 30B': '35〜50 tok/s', '価格': '$3,199' },
+              { 'ハードウェア': 'MacBook Pro M5 Pro（64 GB）', 'Qwen3 8B': '40〜60 tok/s', 'Qwen3 30B': '20〜30 tok/s', '価格': '$2,399' },
+              { 'ハードウェア': 'Mac mini M5（16〜32 GB）', 'Qwen3 8B': '25〜35 tok/s', 'Qwen3 30B': 'オフロード*', '価格': '$599' },
+              { 'ハードウェア': 'CPU（DDR5、CPUのみ）', 'Qwen3 8B': '10〜20 tok/s', 'Qwen3 30B': '3〜5 tok/s', '価格': '$600' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'メモリ帯域幅：真のボトルネック',
+            items: [
+              '<strong>RTX 5090（GDDR7）：</strong>1,792 GB/s → 150〜200 tok/s',
+              '<strong>RTX 5080（GDDR7）：</strong>960 GB/s → 100〜130 tok/s',
+              '<strong>MacBook Pro M5 Pro（ユニファイド）：</strong>307 GB/s → 40〜60 tok/s',
+              '<strong>DDR5-5600 RAM（CPU）：</strong>89 GB/s → 10〜20 tok/s',
+              'LLM推論はメモリバウンド — 帯域幅が多いほど高速なトークン生成が可能。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'GPUを選ぶべき場面',
+            items: [
+              'リアルタイムチャット（1秒未満のレイテンシ）が必要な場合',
+              '24時間365日モデルを稼働させるかバッチ処理をする場合',
+              'プロダクションAIアプリケーションやチームデプロイメント',
+              '1日2時間以上使用するなら600〜2,000ドルの投資は正当化される'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Apple Silicon：中間の選択肢',
+            items: [
+              '<strong>MacBook Pro M5 Pro（64 GB）：</strong>30Bモデルをネイティブで20〜30 tok/s実行 — コンシューマーGPUでは実現不可能。',
+              '<strong>MacBook Pro M5 Max（128 GB）：</strong>70Bモデルをネイティブで35〜50 tok/s実行 — 研究用途や重い30B以上のワークロードに最適。',
+              '<strong>消費電力効率：</strong>M5 Proは40〜60 tok/s（8B）をわずか約25Wで実現。',
+              '<strong>ドライバー不要：</strong>macOSネイティブ統合、プラグアンドプレイ。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'CPUのみ：チャットには不向き',
+            items: [
+              '<strong>速度：</strong>現代的なCPU（DDR5）は8Bモデルで10〜20トークン/秒。',
+              '<strong>レイテンシ：</strong>明らかに遅い応答時間 — より大きなモデルでのインタラクティブチャットには不向き。',
+              '<strong>適しているのみ：</strong>夜間のバッチ処理（文書要約、オフライン分析）。',
+              '<strong>メモリボトルネック：</strong>DDR5 RAM帯域幅（89 GB/s）はRTX 5090のGPU VRAM（1,792 GB/s）より約20倍遅い。'
+            ]
+          },
+          {
+            type: 'numbered',
+            h2: 'よくある間違い',
+            items: [
+              'CPUをインタラクティブチャットに使用する — 大きなモデルでは使用不可。',
+              '30B以上のモデルにGPUを選ぶ — RTX 50シリーズはVRAMが足りず、オフロードで5〜10倍の速度低下。',
+              'M5 Proで70Bモデルが動くと思う — M5 Max（128 GB）のみがネイティブ対応。',
+              '電力と冷却の要件を無視する — RTX 5090は450Wと十分な電源が必要。',
+              'VRAMの必要量を過小評価する：RTX 50シリーズの最大は32GB（RTX 5090）— 30B以上のモデルには不足。'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: 'よくある質問',
+            faqs: [
+              { q: 'GPUはCPUより本当に速いですか？', a: 'はい。RTX 5090（150〜200 tok/s）対DDR5搭載CPU（10〜20 tok/s）— CUDAの並列処理と専用テンソルコアによる速度差。' },
+              { q: 'Apple Siliconは70Bモデルを実行できますか？', a: 'MacBook Pro M5 Max（128 GB）は70Bモデルをネイティブで35〜50 tok/s実行できます。小型チップはオフロードが必要で品質が低下します。' },
+              { q: 'RTX 5070で十分ですか？', a: 'はい。60〜80 tok/sはリアルタイムチャット、コーディング、要約に十分です。600ドルで最高のコストパフォーマンス。' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'まとめ',
+            items: [
+              '🏆 <strong>最高性能：</strong>RTX 5090（150〜200 tok/s）— プロダクション向け。',
+              '💰 <strong>最高コスパ：</strong>RTX 5070（600ドル、60〜80 tok/s）。',
+              '🍎 <strong>Macユーザー：</strong>70BモデルにはM5 Max；8〜30BにはM5 Pro。',
+              '⚠️ <strong>避けるべき：</strong>インタラクティブチャットへのCPUのみの使用 — レイテンシが実用的でない。'
+            ]
+          },
+          {
+            type: 'cta',
+            h2: 'ハードウェアをテストする',
+            body: 'GPU、CPU、またはMacを8Bモデルでテストし、実際のトークン/秒を測定しましょう。ハードウェアの選択が重要です。',
+            cta: 'PromptQuorumを無料で試す',
+            href: 'https://www.promptquorum.com'
+          }
+        ]
+      },
+      zh: {
+        title: '本地LLM的GPU vs CPU vs Apple Silicon',
+        slides: [
+          {
+            type: 'title',
+            h1: 'GPU vs CPU vs Apple Silicon',
+            subtitle: '2026年，哪种硬件最适合本地LLM？',
+            link: 'https://www.promptquorum.com/local-llms/gpu-vs-cpu-vs-apple-silicon?lang=zh'
+          },
+          {
+            type: 'list',
+            h2: '速度对比',
+            items: [
+              '<strong>NVIDIA RTX 5090 GPU：</strong>150–200 token/秒（8B）— 原始速度最快，但无法运行30B以上模型。',
+              '<strong>NVIDIA RTX 5070 GPU：</strong>60–80 token/秒（8B）— 性价比最高。',
+              '<strong>Apple M5 Max（128 GB）：</strong>35–50 token/秒 — 原生运行70B模型，约35W。',
+              '<strong>Apple M5 Pro（64 GB）：</strong>40–60 token/秒（8B），30B达20–30 token/秒 — 综合最佳，约25W。',
+              '<strong>CPU（DDR5）：</strong>10–20 token/秒（8B）— 交互式使用有限。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: '为什么GPU胜出',
+            items: [
+              '<strong>CUDA生态系统：</strong>针对矩阵运算的20年以上AI专项优化。',
+              '<strong>张量核心：</strong>专为LLM推理设计的专用硬件。',
+              '<strong>内存带宽：</strong>RTX 5090达1,792 GB/s（CPU内存仅89 GB/s）。',
+              '<strong>成熟软件：</strong>vLLM、llama.cpp — 全部针对NVIDIA优化。'
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: 'GPU性能对比',
+            line1: 'RTX 5090：150–200 tok/s — 最高性能',
+            line2: 'RTX 5070：60–80 tok/s — 最佳性价比',
+            tip: '⭐ RTX 5070（约600美元）以RTX 5090 30%的价格提供其80%的速度。'
+          },
+          {
+            type: 'table',
+            h2: 'GPU速度对比（按模型大小）',
+            columns: ['硬件', 'Qwen3 8B', 'Qwen3 30B', '价格'],
+            rows: [
+              { '硬件': 'RTX 5090（32 GB）', 'Qwen3 8B': '150–200 tok/s', 'Qwen3 30B': '无法运行*', '价格': '$2,000' },
+              { '硬件': 'RTX 5080（16 GB）', 'Qwen3 8B': '100–130 tok/s', 'Qwen3 30B': '无法运行*', '价格': '$1,000' },
+              { '硬件': 'RTX 5070（12 GB）', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '无法运行*', '价格': '$600' }
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'CPU vs Apple Silicon',
+            columns: ['硬件', 'Qwen3 8B', 'Qwen3 30B', '价格'],
+            rows: [
+              { '硬件': 'MacBook Pro M5 Max（128 GB）', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '35–50 tok/s', '价格': '$3,199' },
+              { '硬件': 'MacBook Pro M5 Pro（64 GB）', 'Qwen3 8B': '40–60 tok/s', 'Qwen3 30B': '20–30 tok/s', '价格': '$2,399' },
+              { '硬件': 'Mac mini M5（16–32 GB）', 'Qwen3 8B': '25–35 tok/s', 'Qwen3 30B': '卸载*', '价格': '$599' },
+              { '硬件': 'CPU（DDR5，仅CPU）', 'Qwen3 8B': '10–20 tok/s', 'Qwen3 30B': '3–5 tok/s', '价格': '$600' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: '内存带宽：真正的速度瓶颈',
+            items: [
+              '<strong>RTX 5090（GDDR7）：</strong>1,792 GB/s → 150–200 tok/s',
+              '<strong>RTX 5080（GDDR7）：</strong>960 GB/s → 100–130 tok/s',
+              '<strong>MacBook Pro M5 Pro（统一内存）：</strong>307 GB/s → 40–60 tok/s',
+              '<strong>DDR5-5600内存（CPU）：</strong>89 GB/s → 10–20 tok/s',
+              'LLM推理受内存带宽限制 — 带宽越大，token生成越快。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: '何时选择GPU',
+            items: [
+              '需要实时对话（延迟低于1秒）',
+              '全天候运行模型或批量处理大型数据集',
+              '生产级AI应用或团队部署',
+              '每天使用2小时以上，600–2,000美元的投入物有所值'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Apple Silicon：折中选择',
+            items: [
+              '<strong>MacBook Pro M5 Pro（64 GB）：</strong>原生运行30B模型，达20–30 tok/s — 消费级GPU无法做到。',
+              '<strong>MacBook Pro M5 Max（128 GB）：</strong>原生运行70B模型，达35–50 tok/s — 适合研究和重度30B以上负载。',
+              '<strong>能效比：</strong>M5 Pro以仅约25W功耗实现40–60 tok/s（8B）。',
+              '<strong>免驱动：</strong>原生macOS集成，即插即用。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: '仅CPU：避免用于实时对话',
+            items: [
+              '<strong>速度：</strong>现代CPU（DDR5）运行8B模型仅10–20 token/秒。',
+              '<strong>延迟：</strong>响应时间明显更慢 — 对于更大模型的交互式对话不实用。',
+              '<strong>仅适用于：</strong>夜间批处理（文档摘要、离线分析）。',
+              '<strong>内存瓶颈：</strong>DDR5内存带宽（89 GB/s）比RTX 5090显存（1,792 GB/s）慢约20倍。'
+            ]
+          },
+          {
+            type: 'numbered',
+            h2: '常见错误',
+            items: [
+              '使用CPU进行交互式对话 — 更大模型下无法使用。',
+              '为30B以上模型选择GPU — RTX 50系列显存都不够，卸载会造成5–10倍速度损失。',
+              '以为M5 Pro能运行70B模型 — 只有M5 Max（128 GB）能原生支持。',
+              '忽视电源和散热要求 — RTX 5090需要450W及匹配电源。',
+              '低估显存需求：RTX 50系列最高仅32GB（RTX 5090）— 不足以运行30B以上模型。'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: '常见问题',
+            faqs: [
+              { q: 'GPU真的比CPU快吗？', a: '是的。RTX 5090（150–200 tok/s）对比DDR5 CPU（10–20 tok/s）— 速度差异来自CUDA并行处理和专用张量核心。' },
+              { q: 'Apple Silicon能运行70B模型吗？', a: 'MacBook Pro M5 Max（128 GB）能以35–50 tok/s原生运行70B模型。较小芯片需要卸载，会导致质量下降。' },
+              { q: 'RTX 5070够用吗？', a: '够。60–80 tok/s足以满足实时对话、编程和摘要需求。600美元的最佳性价比选择。' }
+            ]
+          },
+          {
+            type: 'list',
+            h2: '结论',
+            items: [
+              '🏆 <strong>最高性能：</strong>RTX 5090（150–200 tok/s）— 适合生产环境。',
+              '💰 <strong>最佳性价比：</strong>RTX 5070（600美元，60–80 tok/s）。',
+              '🍎 <strong>Mac用户：</strong>70B模型选M5 Max；8–30B选M5 Pro。',
+              '⚠️ <strong>避免：</strong>仅用CPU进行交互式对话 — 延迟不切实际。'
+            ]
+          },
+          {
+            type: 'cta',
+            h2: '测试您的硬件',
+            body: '使用8B模型测试您的GPU、CPU或Mac，测量实际token/秒。硬件选择很重要：错误匹配意味着4–10倍的速度浪费。',
+            cta: '免费试用PromptQuorum',
+            href: 'https://www.promptquorum.com'
+          }
+        ]
+      }
+    };
+
+    function renderSlide(slide) {
+      let html = '';
+      const articleUrl = 'https://www.promptquorum.com/local-llms/gpu-vs-cpu-vs-apple-silicon?lang=' + lang;
+      const footerLink = `<p style="position: absolute; bottom: 16px; right: 16px; font-size: 11px; color: #999;"><a href="${articleUrl}" target="_blank" rel="noopener" style="color: #999; text-decoration: none; border-bottom: 1px solid #ddd;">← Article</a></p>`;
+
+      switch (slide.type) {
+        case 'title':
+          html = `
+            <img src="/logo.svg" alt="PromptQuorum" class="logo" />
+            <h1>${slide.h1}</h1>
+            <p style="font-size: 20px; color: #79747e; margin: 20px 0;">${slide.subtitle}</p>
+            <p style="margin-top: 40px; font-size: 16px; color: #79747e;">
+              <a href="${slide.link}" target="_blank" rel="noopener" style="color: #6750a4; text-decoration: none;">promptquorum.com/local-llms/gpu-vs-cpu-vs-apple-silicon</a>
+            </p>
+            ${footerLink}
+          `;
+          break;
+
+        case 'list':
+          html = `<h2>${slide.h2}</h2>`;
+          html += '<ul>';
+          slide.items.forEach(item => {
+            html += `<li>${item}</li>`;
+          });
+          html += '</ul>';
+          html += footerLink;
+          break;
+
+        case 'table':
+          html = `<h2>${slide.h2}</h2>`;
+          html += '<table><tr>';
+          slide.columns.forEach(col => {
+            html += `<th>${col}</th>`;
+          });
+          html += '</tr>';
+          slide.rows.forEach(row => {
+            html += '<tr>';
+            slide.columns.forEach(col => {
+              html += `<td>${row[col]}</td>`;
+            });
+            html += '</tr>';
+          });
+          html += '</table>';
+          html += footerLink;
+          break;
+
+        case 'comparison':
+          html = `
+            <h2>${slide.h2}</h2>
+            <div style="margin-top: 40px;">
+              <p class="comparison-line">${slide.line1}</p>
+              <p class="comparison-line">${slide.line2}</p>
+            </div>
+            <div class="tip">${slide.tip}</div>
+            ${footerLink}
+          `;
+          break;
+
+        case 'numbered':
+          html = `<h2>${slide.h2}</h2>`;
+          html += '<ol>';
+          slide.items.forEach(item => {
+            html += `<li>${item}</li>`;
+          });
+          html += '</ol>';
+          html += footerLink;
+          break;
+
+        case 'faq':
+          html = `<h2>${slide.h2}</h2>`;
+          slide.faqs.forEach(faq => {
+            html += `<div class="faq-item"><strong>Q: ${faq.q}</strong><p>A: ${faq.a}</p></div>`;
+          });
+          html += footerLink;
+          break;
+
+        case 'cta':
+          html = `
+            <h2>${slide.h2}</h2>
+            <p style="margin: 20px 0; font-size: 18px;">${slide.body}</p>
+            <a href="${slide.href}" target="_blank" rel="noopener" style="display: inline-block; margin-top: 20px; padding: 12px 24px; background: #6750a4; color: white; border-radius: 6px; text-decoration: none; font-weight: 500;">${slide.cta}</a>
+            ${footerLink}
+          `;
+          break;
+      }
+
+      return `<div class="slide ${slide.type}">${html}</div>`;
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    const lang = params.get('lang') || 'en';
+    const content = CONTENT[lang] || CONTENT.en;
+
+    document.getElementById('header-title').textContent = content.title;
+    const backLink = document.getElementById('back-link');
+    backLink.href += `?lang=${lang}`;
+
+    const container = document.getElementById('slides-container');
+    content.slides.forEach(slide => {
+      container.innerHTML += renderSlide(slide);
+    });
+
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+    document.getElementById('totalSlides').textContent = totalSlides;
+
+    function showSlide(n) {
+      if (n >= totalSlides) currentSlide = totalSlides - 1;
+      else if (n < 0) currentSlide = 0;
+
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[currentSlide].classList.add('active');
+
+      document.getElementById('currentSlide').textContent = currentSlide + 1;
+      document.getElementById('prevBtn').disabled = currentSlide === 0;
+      document.getElementById('nextBtn').disabled = currentSlide === totalSlides - 1;
+    }
+
+    function changeSlide(n) {
+      currentSlide += n;
+      showSlide(currentSlide);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+      if (e.key === 'ArrowRight') changeSlide(1);
+    });
+
+    window.addEventListener('beforeprint', () => {
+      slides.forEach(slide => { slide.style.display = 'flex'; });
+    });
+    window.addEventListener('afterprint', () => {
+      slides.forEach(slide => { slide.style.removeProperty('display'); });
+      showSlide(currentSlide);
+    });
+
+    function printPresentation() {
+      window.print();
+    }
+
+    showSlide(0);
+  </script>
+</body>
+</html>
