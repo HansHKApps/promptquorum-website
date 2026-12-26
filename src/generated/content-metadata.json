@@ -377,16 +377,8 @@
       ],
       "images": [
         {
-          "url": "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-en.webp",
-          "title": "Benchmark comparison: Qwen3.8-27B (61.7 SWE-bench Pro, reported by Qwen) is our coding pick and fits 24 GB at Q4. SWE-bench (real-world multi-file coding) is now more relevant than HumanEval for evaluating coding models. Llama 4 Scout uses a 16-expert MoE architecture (17B active / 109B total) but needs ~67 GB VRAM at Q4."
-        },
-        {
           "url": "/images/qwen-vs-llama-vs-mistral-multilingual-support-en.svg",
           "title": "Qwen3 multilingual support: 119 native languages (Chinese, Japanese, Korean, Arabic, German, French + more) versus Llama 3.x and Mistral as English-primary local LLMs."
-        },
-        {
-          "url": "/images/qwen-vs-llama-vs-mistral-overview-hero-en.webp",
-          "title": "Mistral Small 3.1 efficiency: 15 GB RAM at Q4_K_M versus about 43 GB for Llama 3.3 70B -- strong quality per GB of RAM. Plus: Devstral (agentic) and Codestral (IDE autocomplete)."
         },
         {
           "url": "/images/qwen-vs-llama-vs-mistral-task-winners-en.svg",
@@ -1118,16 +1110,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-llms-with-vscode-cursor-continue-setup-flow-en.svg",
-          "title": "Five-step setup flow for Continue.dev in VS Code, from installing the extension and running ollama serve to configuring qwen2.5-coder:7b and triggering completions with Tab."
-        },
-        {
-          "url": "/images/local-llms-with-vscode-cursor-best-coding-models-table-en.svg",
-          "title": "Comparison table of five local coding models -- Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small, and DeepSeek-Coder 6.7B -- showing HumanEval scores, VRAM requirements, and speed for use in VS Code and Cursor."
-        }
-      ]
+      "images": []
     },
     "headless-local-llms": {
       "dateModified": "2026-12-11",
@@ -3682,10 +3665,6 @@
         "ko"
       ],
       "images": [
-        {
-          "url": "/images/prompt-building-blocks-5-blocks-overview-hero-en.webp",
-          "title": "The 5 Building Blocks of a Prompt -- What each block does"
-        },
         {
           "url": "/images/prompt-building-blocks-quick-reference-hero-en.webp",
           "title": "5 Building Blocks: Quick Reference -- When to use what"

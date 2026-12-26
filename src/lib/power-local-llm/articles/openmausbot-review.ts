@@ -3,7 +3,7 @@
 // Companion to: multica-review, mission-control-review, agent-zero-review, atomic-bot-review, ollama-review, lm-studio-review
 // Facts verified 2026-11-14 against github.com/milind-soni/OpenMausBot (README, docs/custom-engines.md, apps/docs model-providers.mdx, server/drivers/local-inject.ts, Releases API)
 // and mausbot.com (home, /download, /pricing, /privacy, /terms). No hands-on test: the app was not installed and no local model was run through it. The YouTube video was NOT watched or verified.
-// Stale-project warning is OFF (release v0.1.155 on 2026-11-13).
+// Stale-project warning is OFF (release v0.1.220 on 2026-12-26).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Local or not: the app and its data folder are local; the default agents are not, and local models are an optional connection.',
           'License and maker: Apache 2.0, published by Supamaus Software Private Limited, a company incorporated in India; an enterprise folder has its own source-available licence.',
           'Cost: the app is free, model usage is billed by your own provider, and optional Cloud plans start at $15 per month.',
-          'Maintenance: version 0.1.155 was released on 13 November 2026, so the project is actively updated, but it is a young 0.1.x line created in August 2026.',
+          'Maintenance: version 0.1.220 was released on 26 December 2026 (this review describes version 0.1.155), so the project is actively updated, but it is a young 0.1.x line created in August 2026.',
           'Caveats: unsigned Windows installer, Ubuntu in beta, and no local-model test by PromptQuorum.',
         ],
       },
@@ -289,7 +289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Benefit: 'Fast-moving project',
-            'What it means in real use': 'Version 0.1.155 shipped on 13 November 2026.',
+            'What it means in real use': 'Version 0.1.220 shipped on 26 December 2026.',
             'Limitation / caveat': 'Very young: created in August 2026, 0.1.x, and Ubuntu is still beta.',
           },
           {
@@ -390,7 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Is the video in this review an official demo?',
             a: 'PromptQuorum could not confirm who made it. It is a third-party video with an enthusiastic title, linked as context and not verified.',
           },
-          { q: "What is the latest version of OpenMausBot?", a: "The latest release on GitHub is [v0.1.201](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201), published on 10 December 2026. Checked on 11 December 2026. Changes made after the version this review describes are not covered here." },
+          { q: "What is the latest version of OpenMausBot?", a: "The latest release on GitHub is [v0.1.220](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220), published on 26 December 2026. Checked on 26 December 2026. Changes made after the version this review describes are not covered here." },
         ],
       },
       verdict: {
@@ -409,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bring your own engine](https://github.com/milind-soni/OpenMausBot/blob/main/docs/custom-engines.md) — custom ACP and OpenAI-compatible engines.',
           '[Other model providers](https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx) — chat engine and OpenCode routes.',
           '[Local host list in the source](https://github.com/milind-soni/OpenMausBot/blob/main/server/drivers/local-inject.ts) — Ollama, LM Studio, oMLX, EXO and Unsloth addresses.',
-          '[Releases](https://github.com/milind-soni/OpenMausBot/releases) — version 0.1.155, 13 November 2026, and installer files.',
+          '[Releases](https://github.com/milind-soni/OpenMausBot/releases) — latest version 0.1.220, 26 December 2026, and installer files.',
           '[MausBot website](https://mausbot.com/) — download, pricing, privacy policy and terms.',
         ],
       },
@@ -513,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lokal oder nicht: Die App und ihr Datenordner sind lokal; die Standard-Agenten sind es nicht, und lokale Modelle sind eine optionale Anbindung.',
           'Lizenz und Hersteller: Apache 2.0, veröffentlicht von Supamaus Software Private Limited, einem in Indien gegründeten Unternehmen; ein Enterprise-Ordner hat eine eigene Lizenz mit einsehbarem Quellcode.',
           'Kosten: Die App ist kostenlos, die Modellnutzung rechnet Ihr eigener Anbieter ab, und optionale Cloud-Tarife beginnen bei 15 $ pro Monat.',
-          'Pflege: Version 0.1.155 erschien am 13. November 2026, das Projekt wird also aktiv aktualisiert, ist aber eine junge 0.1.x-Linie, die im August 2026 angelegt wurde.',
+          'Pflege: Version 0.1.220 erschien am 26. Dezember 2026 (dieser Test beschreibt Version 0.1.155), das Projekt wird also aktiv aktualisiert, ist aber eine junge 0.1.x-Linie, die im August 2026 angelegt wurde.',
           'Hinweise: nicht signiertes Windows-Installationsprogramm, Ubuntu in der Beta und kein Test mit lokalen Modellen durch PromptQuorum.',
         ],
       },
@@ -701,7 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vorteil: 'Schnell wachsendes Projekt',
-            'Was das im Alltag bedeutet': 'Version 0.1.155 erschien am 13. November 2026.',
+            'Was das im Alltag bedeutet': 'Version 0.1.220 erschien am 26. Dezember 2026.',
             'Einschränkung / Hinweis': 'Sehr jung: im August 2026 angelegt, 0.1.x, und Ubuntu ist noch Beta.',
           },
           {
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Ist das Video in dieser Rezension eine offizielle Demo?',
             a: 'PromptQuorum konnte nicht bestätigen, wer es erstellt hat. Es ist ein Video von Dritten mit einem begeisterten Titel, als Kontext verlinkt und nicht überprüft.',
           },
-          { q: "Was ist die neueste Version von OpenMausBot?", a: "Die neueste Version auf GitHub ist [v0.1.201](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201), veröffentlicht am 10. Dezember 2026. Stand: 11. Dezember 2026. Änderungen nach der in diesem Test beschriebenen Version sind hier nicht berücksichtigt." },
+          { q: "Was ist die neueste Version von OpenMausBot?", a: "Die neueste Version auf GitHub ist [v0.1.220](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220), veröffentlicht am 26. Dezember 2026. Stand: 26. Dezember 2026. Änderungen nach der in diesem Test beschriebenen Version sind hier nicht berücksichtigt." },
         ],
       },
       verdict: {
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bring your own engine](https://github.com/milind-soni/OpenMausBot/blob/main/docs/custom-engines.md) — eigene ACP- und OpenAI-kompatible Engines.',
           '[Other model providers](https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx) — Chat-Engine und OpenCode-Routen.',
           '[Liste lokaler Hosts im Quellcode](https://github.com/milind-soni/OpenMausBot/blob/main/server/drivers/local-inject.ts) — Adressen von Ollama, LM Studio, oMLX, EXO und Unsloth.',
-          '[Releases](https://github.com/milind-soni/OpenMausBot/releases) — Version 0.1.155 vom 13. November 2026 und Installationsdateien.',
+          '[Releases](https://github.com/milind-soni/OpenMausBot/releases) — neueste Version 0.1.220 vom 26. Dezember 2026 und Installationsdateien.',
           '[Website von MausBot](https://mausbot.com/) — Download, Preise, Datenschutzerklärung und Nutzungsbedingungen.',
         ],
       },
@@ -925,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Local ou non : l'application et son dossier de données sont locaux ; les agents par défaut ne le sont pas, et les modèles locaux sont une connexion facultative.",
           "Licence et éditeur : Apache 2.0, publiée par Supamaus Software Private Limited, société constituée en Inde ; un dossier entreprise a sa propre licence à code source disponible.",
           "Coût : l'application est gratuite, l'usage des modèles est facturé par votre propre fournisseur, et les offres Cloud facultatives démarrent à 15 $ par mois.",
-          "Maintenance : la version 0.1.155 est sortie le 13 novembre 2026, le projet est donc activement mis à jour, mais c'est une jeune série 0.1.x créée en août 2026.",
+          "Maintenance : la version 0.1.220 est sortie le 26 décembre 2026 (ce test décrit la version 0.1.155), le projet est donc activement mis à jour, mais c'est une jeune série 0.1.x créée en août 2026.",
           "Réserves : installateur Windows non signé, Ubuntu en version bêta, et aucun test de modèle local par PromptQuorum.",
         ],
       },
@@ -1113,7 +1113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Avantage: 'Projet en évolution rapide',
-            "Ce que cela donne à l'usage": 'La version 0.1.155 est sortie le 13 novembre 2026.',
+            "Ce que cela donne à l'usage": 'La version 0.1.220 est sortie le 26 décembre 2026.',
             'Limite / réserve': 'Très jeune : créé en août 2026, série 0.1.x, et Ubuntu reste en bêta.',
           },
           {
@@ -1214,7 +1214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: "La vidéo de ce test est-elle une démonstration officielle ?",
             a: "PromptQuorum n'a pas pu confirmer qui l'a réalisée. C'est une vidéo tierce au titre enthousiaste, liée à titre de contexte et non vérifiée.",
           },
-          { q: "Quelle est la dernière version de OpenMausBot ?", a: "La dernière version publiée sur GitHub est [v0.1.201](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201), datée du 10 décembre 2026. Vérifié le 11 décembre 2026. Les changements postérieurs à la version décrite dans ce test ne sont pas couverts." },
+          { q: "Quelle est la dernière version de OpenMausBot ?", a: "La dernière version publiée sur GitHub est [v0.1.220](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220), datée du 26 décembre 2026. Vérifié le 26 décembre 2026. Les changements postérieurs à la version décrite dans ce test ne sont pas couverts." },
         ],
       },
       verdict: {
@@ -1233,7 +1233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Bring your own engine](https://github.com/milind-soni/OpenMausBot/blob/main/docs/custom-engines.md) — moteurs ACP et compatibles OpenAI personnalisés.",
           "[Other model providers](https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx) — moteur de discussion et voies OpenCode.",
           "[Liste des hôtes locaux dans le code source](https://github.com/milind-soni/OpenMausBot/blob/main/server/drivers/local-inject.ts) — adresses d'Ollama, LM Studio, oMLX, EXO et Unsloth.",
-          "[Versions](https://github.com/milind-soni/OpenMausBot/releases) — version 0.1.155, 13 novembre 2026, et fichiers d'installation.",
+          "[Versions](https://github.com/milind-soni/OpenMausBot/releases) — dernière version 0.1.220, 26 décembre 2026, et fichiers d'installation.",
           "[Site web de MausBot](https://mausbot.com/) — téléchargement, tarifs, politique de confidentialité et conditions.",
         ],
       },
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ローカルかどうか：アプリとそのデータフォルダはローカルです。標準のエージェントはローカルではなく、ローカルモデルは任意の接続です。',
           'ライセンスと開発元：Apache 2.0で、インドで設立された会社Supamaus Software Private Limitedが公開しています。enterpriseフォルダには、ソース公開型の別ライセンスがあります。',
           '費用：アプリは無料で、モデルの利用料はご自身のプロバイダーに請求され、任意のCloudプランは月$15からです。',
-          'メンテナンス：バージョン0.1.155が2026年11月13日にリリースされており、継続的に更新されていますが、2026年8月に作られた新しい0.1.x系列です。',
+          'メンテナンス：バージョン0.1.220が2026年12月26日にリリースされており（このレビューが扱うのはバージョン0.1.155です）、継続的に更新されていますが、2026年8月に作られた新しい0.1.x系列です。',
           '注意点：Windowsのインストーラーは署名なし、Ubuntuはベータ版で、PromptQuorumによるローカルモデルのテストはありません。',
         ],
       },
@@ -1525,7 +1525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メリット': '動きの速いプロジェクト',
-            '実際の使い勝手': 'バージョン0.1.155が2026年11月13日に公開されました。',
+            '実際の使い勝手': 'バージョン0.1.220が2026年12月26日に公開されました。',
             '制限・注意点': 'とても新しく、2026年8月に作成された0.1.x。Ubuntuはまだベータ版です。',
           },
           {
@@ -1626,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'このレビューの動画は公式のデモですか？',
             a: 'PromptQuorumは誰が作ったか確認できませんでした。熱のこもったタイトルのサードパーティ製動画で、背景情報として掲載しており、検証はしていません。',
           },
-          { q: "OpenMausBotの最新バージョンは？", a: "GitHubの最新リリースは2026年12月10日公開の[v0.1.201](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201)です。2026年12月11日に確認しました。このレビューで扱ったバージョン以降の変更は反映していません。" },
+          { q: "OpenMausBotの最新バージョンは？", a: "GitHubの最新リリースは2026年12月26日公開の[v0.1.220](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220)です。2026年12月26日に確認しました。このレビューで扱ったバージョン以降の変更は反映していません。" },
         ],
       },
       verdict: {
@@ -1645,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bring your own engine](https://github.com/milind-soni/OpenMausBot/blob/main/docs/custom-engines.md) — カスタムACPエンジンとOpenAI互換エンジン。',
           '[Other model providers](https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx) — チャットエンジンとOpenCodeの経路。',
           '[ソース内のローカルホスト一覧](https://github.com/milind-soni/OpenMausBot/blob/main/server/drivers/local-inject.ts) — Ollama、LM Studio、oMLX、EXO、Unslothのアドレス。',
-          '[Releases](https://github.com/milind-soni/OpenMausBot/releases) — バージョン0.1.155（2026年11月13日）とインストーラーのファイル。',
+          '[Releases](https://github.com/milind-soni/OpenMausBot/releases) — 最新版のバージョン0.1.220（2026年12月26日）とインストーラーのファイル。',
           '[MausBot公式サイト](https://mausbot.com/) — ダウンロード、価格、プライバシーポリシー、利用規約。',
         ],
       },
@@ -1749,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '是否本地：应用及其数据文件夹在本地；默认智能体不在本地，本地模型是可选的接入方式。',
           '许可与开发者：Apache 2.0，由Supamaus Software Private Limited发布，该公司在印度注册成立；企业版文件夹有自己的源码可见许可证。',
           '费用：应用免费，模型用量由你自己的服务商计费，可选的云端方案每月$15起。',
-          '维护状态：版本0.1.155于2026年11月13日发布，说明项目仍在积极更新，但这是一条很年轻的0.1.x版本线，创建于2026年8月。',
+          '维护状态：版本0.1.220于2026年12月26日发布（本评测描述的是版本0.1.155），说明项目仍在积极更新，但这是一条很年轻的0.1.x版本线，创建于2026年8月。',
           '不足：Windows安装包未签名，Ubuntu为测试版，PromptQuorum没有进行本地模型测试。',
         ],
       },
@@ -1937,7 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优势': '快速迭代的项目',
-            '实际使用中的意义': '版本0.1.155于2026年11月13日发布。',
+            '实际使用中的意义': '版本0.1.220于2026年12月26日发布。',
             '局限 / 注意事项': '非常年轻：创建于2026年8月，0.1.x版本，Ubuntu仍为测试版。',
           },
           {
@@ -2038,7 +2038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '本评测中的视频是官方演示吗？',
             a: 'PromptQuorum无法确认它是谁制作的。这是一段标题很夸张的第三方视频，仅作为背景链接，未经核实。',
           },
-          { q: "OpenMausBot 的最新版本是什么？", a: "GitHub 上的最新版本是 [v0.1.201](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201)，发布于 2026年12月10日。核查日期：2026年12月11日。本评测所述版本之后的变化未包含在内。" },
+          { q: "OpenMausBot 的最新版本是什么？", a: "GitHub 上的最新版本是 [v0.1.220](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220)，发布于 2026年12月26日。核查日期：2026年12月26日。本评测所述版本之后的变化未包含在内。" },
         ],
       },
       verdict: {
@@ -2057,7 +2057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bring your own engine](https://github.com/milind-soni/OpenMausBot/blob/main/docs/custom-engines.md) — 自定义ACP和兼容OpenAI的引擎。',
           '[Other model providers](https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx) — 聊天引擎和OpenCode路线。',
           '[源代码中的本地主机列表](https://github.com/milind-soni/OpenMausBot/blob/main/server/drivers/local-inject.ts) — Ollama、LM Studio、oMLX、EXO和Unsloth的地址。',
-          '[发布页面](https://github.com/milind-soni/OpenMausBot/releases) — 版本0.1.155，2026年11月13日，以及安装文件。',
+          '[发布页面](https://github.com/milind-soni/OpenMausBot/releases) — 最新版本0.1.220，2026年12月26日，以及安装文件。',
           '[MausBot官网](https://mausbot.com/) — 下载、价格、隐私政策和服务条款。',
         ],
       },
@@ -2161,7 +2161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Local o no: la app y su carpeta de datos son locales; los agentes por defecto no lo son, y los modelos locales son una conexión opcional.',
           'Licencia y fabricante: Apache 2.0, publicada por Supamaus Software Private Limited, una empresa constituida en la India; una carpeta enterprise tiene su propia licencia de código disponible.',
           'Coste: la app es gratuita, el uso de modelos lo factura tu propio proveedor y los planes Cloud opcionales empiezan en 15 $ al mes.',
-          'Mantenimiento: la versión 0.1.155 salió el 13 de noviembre de 2026, así que el proyecto se actualiza de forma activa, pero es una línea 0.1.x joven creada en agosto de 2026.',
+          'Mantenimiento: la versión 0.1.220 salió el 26 de diciembre de 2026 (esta reseña describe la versión 0.1.155), así que el proyecto se actualiza de forma activa, pero es una línea 0.1.x joven creada en agosto de 2026.',
           'Advertencias: instalador de Windows sin firmar, Ubuntu en beta y ninguna prueba de modelos locales por parte de PromptQuorum.',
         ],
       },
@@ -2349,7 +2349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Ventaja: 'Proyecto de evolución rápida',
-            'Qué significa en el uso real': 'La versión 0.1.155 salió el 13 de noviembre de 2026.',
+            'Qué significa en el uso real': 'La versión 0.1.220 salió el 26 de diciembre de 2026.',
             'Limitación / advertencia': 'Muy joven: creado en agosto de 2026, 0.1.x, y Ubuntu sigue en beta.',
           },
           {
@@ -2450,7 +2450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Es el vídeo de esta reseña una demostración oficial?',
             a: 'PromptQuorum no pudo confirmar quién lo hizo. Es un vídeo de terceros con un título entusiasta, enlazado como contexto y sin verificar.',
           },
-          { q: "¿Cuál es la última versión de OpenMausBot?", a: "La última versión publicada en GitHub es [v0.1.201](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201), del 10 de diciembre de 2026. Comprobado el 11 de diciembre de 2026. Esta reseña no cubre los cambios posteriores a la versión que describe." },
+          { q: "¿Cuál es la última versión de OpenMausBot?", a: "La última versión publicada en GitHub es [v0.1.220](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220), del 26 de diciembre de 2026. Comprobado el 26 de diciembre de 2026. Esta reseña no cubre los cambios posteriores a la versión que describe." },
         ],
       },
       verdict: {
@@ -2469,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bring your own engine](https://github.com/milind-soni/OpenMausBot/blob/main/docs/custom-engines.md) — motores ACP personalizados y compatibles con OpenAI.',
           '[Other model providers](https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx) — motor de chat y rutas de OpenCode.',
           '[Lista de servidores locales en el código fuente](https://github.com/milind-soni/OpenMausBot/blob/main/server/drivers/local-inject.ts) — direcciones de Ollama, LM Studio, oMLX, EXO y Unsloth.',
-          '[Versiones](https://github.com/milind-soni/OpenMausBot/releases) — versión 0.1.155, 13 de noviembre de 2026, y archivos instaladores.',
+          '[Versiones](https://github.com/milind-soni/OpenMausBot/releases) — última versión 0.1.220, 26 de diciembre de 2026, y archivos instaladores.',
           '[Sitio web de MausBot](https://mausbot.com/) — descarga, precios, política de privacidad y términos.',
         ],
       },
@@ -2573,7 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Local ou não: o app e a pasta de dados são locais; os agentes padrão não são, e modelos locais são uma conexão opcional.',
           'Licença e fabricante: Apache 2.0, publicado pela Supamaus Software Private Limited, empresa constituída na Índia; uma pasta enterprise tem sua própria licença de código-fonte disponível.',
           'Custo: o app é gratuito, o uso dos modelos é cobrado pelo seu próprio fornecedor, e os planos Cloud opcionais começam em $15 por mês.',
-          'Manutenção: a versão 0.1.155 foi lançada em 13 de novembro de 2026, então o projeto é atualizado ativamente, mas é uma linha 0.1.x jovem, criada em agosto de 2026.',
+          'Manutenção: a versão 0.1.220 foi lançada em 26 de dezembro de 2026 (esta análise descreve a versão 0.1.155), então o projeto é atualizado ativamente, mas é uma linha 0.1.x jovem, criada em agosto de 2026.',
           'Ressalvas: instalador do Windows sem assinatura, Ubuntu em beta e nenhum teste de modelo local pela PromptQuorum.',
         ],
       },
@@ -2761,7 +2761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vantagem: 'Projeto de evolução rápida',
-            'Na prática': 'A versão 0.1.155 saiu em 13 de novembro de 2026.',
+            'Na prática': 'A versão 0.1.220 saiu em 26 de dezembro de 2026.',
             'Limitação / ressalva': 'Muito jovem: criado em agosto de 2026, 0.1.x, e o Ubuntu ainda está em beta.',
           },
           {
@@ -2862,7 +2862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'O vídeo desta análise é uma demonstração oficial?',
             a: 'A PromptQuorum não conseguiu confirmar quem o fez. É um vídeo de terceiros com um título entusiasmado, linkado como contexto e não verificado.',
           },
-          { q: "Qual é a versão mais recente do OpenMausBot?", a: "A versão mais recente no GitHub é a [v0.1.201](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201), publicada em 10 de dezembro de 2026. Verificado em 11 de dezembro de 2026. Mudanças posteriores à versão descrita nesta análise não estão incluídas." },
+          { q: "Qual é a versão mais recente do OpenMausBot?", a: "A versão mais recente no GitHub é a [v0.1.220](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220), publicada em 26 de dezembro de 2026. Verificado em 26 de dezembro de 2026. Mudanças posteriores à versão descrita nesta análise não estão incluídas." },
         ],
       },
       verdict: {
@@ -2881,7 +2881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bring your own engine](https://github.com/milind-soni/OpenMausBot/blob/main/docs/custom-engines.md) — mecanismos ACP personalizados e compatíveis com OpenAI.',
           '[Other model providers](https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx) — mecanismo de chat e rotas do OpenCode.',
           '[Lista de hosts locais no código-fonte](https://github.com/milind-soni/OpenMausBot/blob/main/server/drivers/local-inject.ts) — endereços de Ollama, LM Studio, oMLX, EXO e Unsloth.',
-          '[Releases](https://github.com/milind-soni/OpenMausBot/releases) — versão 0.1.155, 13 de novembro de 2026, e arquivos de instalação.',
+          '[Releases](https://github.com/milind-soni/OpenMausBot/releases) — versão mais recente 0.1.220, 26 de dezembro de 2026, e arquivos de instalação.',
           '[Site do MausBot](https://mausbot.com/) — download, preços, política de privacidade e termos.',
         ],
       },
@@ -2985,7 +2985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'محلي أم لا: التطبيق ومجلد بياناته محليان؛ أما الوكلاء الافتراضيون فليسوا كذلك، والنماذج المحلية اتصال اختياري.',
           'الترخيص والناشر: Apache 2.0، وتنشره Supamaus Software Private Limited، وهي شركة مسجّلة في الهند؛ ولمجلد المؤسسات ترخيص خاص متاح المصدر.',
           'التكلفة: التطبيق مجاني، ويُحاسَب استخدام النماذج لدى مزوّدك الخاص، وتبدأ خطط Cloud الاختيارية من $15 شهريًا.',
-          'الصيانة: صدر الإصدار 0.1.155 في 13 نوفمبر 2026، فالمشروع يُحدَّث بنشاط، لكنه خط 0.1.x حديث أُنشئ في أغسطس 2026.',
+          'الصيانة: صدر الإصدار 0.1.220 في 26 ديسمبر 2026 (تصف هذه المراجعة الإصدار 0.1.155)، فالمشروع يُحدَّث بنشاط، لكنه خط 0.1.x حديث أُنشئ في أغسطس 2026.',
           'التحفظات: مثبّت Windows غير موقّع، وUbuntu في طور تجريبي، ولا اختبار لنموذج محلي من PromptQuorum.',
         ],
       },
@@ -3173,7 +3173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'مشروع سريع التطور',
-            'ما يعنيه عمليًا': 'صدر الإصدار 0.1.155 في 13 نوفمبر 2026.',
+            'ما يعنيه عمليًا': 'صدر الإصدار 0.1.220 في 26 ديسمبر 2026.',
             'القيد / التحفظ': 'حديث جدًا: أُنشئ في أغسطس 2026، وهو 0.1.x، وUbuntu لا يزال تجريبيًا.',
           },
           {
@@ -3274,7 +3274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل الفيديو في هذه المراجعة عرض رسمي؟',
             a: 'لم تتمكن PromptQuorum من التأكد من صانعه. هو فيديو من طرف ثالث بعنوان متحمس، مرتبط هنا للسياق ولم يُتحقق منه.',
           },
-          { q: "ما أحدث إصدار من OpenMausBot؟", a: "أحدث إصدار على GitHub هو [v0.1.201](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201) المنشور في 10 ديسمبر 2026. تم التحقق في 11 ديسمبر 2026. لا تغطي هذه المراجعة التغييرات اللاحقة للإصدار الذي تصفه." },
+          { q: "ما أحدث إصدار من OpenMausBot؟", a: "أحدث إصدار على GitHub هو [v0.1.220](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220) المنشور في 26 ديسمبر 2026. تم التحقق في 26 ديسمبر 2026. لا تغطي هذه المراجعة التغييرات اللاحقة للإصدار الذي تصفه." },
         ],
       },
       verdict: {
@@ -3293,7 +3293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bring your own engine](https://github.com/milind-soni/OpenMausBot/blob/main/docs/custom-engines.md) — محركات ACP مخصصة ومحركات متوافقة مع OpenAI.',
           '[Other model providers](https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx) — محرك الدردشة ومسارات OpenCode.',
           '[قائمة المضيفين المحليين في المصدر](https://github.com/milind-soni/OpenMausBot/blob/main/server/drivers/local-inject.ts) — عناوين Ollama وLM Studio وoMLX وEXO وUnsloth.',
-          '[الإصدارات](https://github.com/milind-soni/OpenMausBot/releases) — الإصدار 0.1.155 في 13 نوفمبر 2026 وملفات المثبّتات.',
+          '[الإصدارات](https://github.com/milind-soni/OpenMausBot/releases) — أحدث إصدار 0.1.220 في 26 ديسمبر 2026 وملفات المثبّتات.',
           '[موقع MausBot](https://mausbot.com/) — التنزيل والأسعار وسياسة الخصوصية والشروط.',
         ],
       },
@@ -3397,7 +3397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '로컬 여부: 앱과 데이터 폴더는 로컬이지만 기본 에이전트는 그렇지 않으며, 로컬 모델은 선택적 연결입니다.',
           '라이선스와 개발사: Apache 2.0이며 인도에 설립된 회사인 Supamaus Software Private Limited가 배포합니다. enterprise 폴더에는 별도의 소스 공개(source-available) 라이선스가 있습니다.',
           '비용: 앱은 무료이고, 모델 사용료는 사용자의 제공업체가 청구하며, 선택 사항인 Cloud 요금제는 월 $15부터 시작합니다.',
-          '유지보수: 버전 0.1.155가 2026년 11월 13일에 출시되어 프로젝트가 활발히 업데이트되고 있지만, 2026년 8월에 만들어진 어린 0.1.x 계열입니다.',
+          '유지보수: 버전 0.1.220이 2026년 12월 26일에 출시되어(이 리뷰가 다루는 버전은 0.1.155) 프로젝트가 활발히 업데이트되고 있지만, 2026년 8월에 만들어진 어린 0.1.x 계열입니다.',
           '주의점: 서명되지 않은 Windows 설치 파일, 베타 상태의 Ubuntu, 그리고 PromptQuorum의 로컬 모델 테스트 없음.',
         ],
       },
@@ -3585,7 +3585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '장점': '빠르게 발전하는 프로젝트',
-            '실제 사용에서의 의미': '버전 0.1.155가 2026년 11월 13일에 출시되었습니다.',
+            '실제 사용에서의 의미': '버전 0.1.220이 2026년 12월 26일에 출시되었습니다.',
             '한계 / 주의점': '아주 어림: 2026년 8월 생성, 0.1.x, Ubuntu는 아직 베타.',
           },
           {
@@ -3686,7 +3686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '이 리뷰의 영상은 공식 데모입니까?',
             a: 'PromptQuorum은 누가 만들었는지 확인하지 못했습니다. 들뜬 제목의 서드파티 영상이며, 맥락 참고용으로 링크했을 뿐 검증하지 않았습니다.',
           },
-          { q: "OpenMausBot의 최신 버전은 무엇인가요?", a: "GitHub의 최신 릴리스는 2026년 12월 10일에 공개된 [v0.1.201](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.201)입니다. 2026년 12월 11일에 확인했습니다. 이 리뷰에서 다룬 버전 이후의 변경 사항은 반영되지 않았습니다." },
+          { q: "OpenMausBot의 최신 버전은 무엇인가요?", a: "GitHub의 최신 릴리스는 2026년 12월 26일에 공개된 [v0.1.220](https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220)입니다. 2026년 12월 26일에 확인했습니다. 이 리뷰에서 다룬 버전 이후의 변경 사항은 반영되지 않았습니다." },
         ],
       },
       verdict: {
@@ -3705,7 +3705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bring your own engine](https://github.com/milind-soni/OpenMausBot/blob/main/docs/custom-engines.md) — 사용자 지정 ACP 및 OpenAI 호환 엔진.',
           '[Other model providers](https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx) — 채팅 엔진과 OpenCode 경로.',
           '[소스의 로컬 호스트 목록](https://github.com/milind-soni/OpenMausBot/blob/main/server/drivers/local-inject.ts) — Ollama, LM Studio, oMLX, EXO, Unsloth 주소.',
-          '[릴리스](https://github.com/milind-soni/OpenMausBot/releases) — 2026년 11월 13일자 버전 0.1.155와 설치 파일.',
+          '[릴리스](https://github.com/milind-soni/OpenMausBot/releases) — 2026년 12월 26일자 최신 버전 0.1.220과 설치 파일.',
           '[MausBot 웹사이트](https://mausbot.com/) — 다운로드, 가격, 개인정보 처리방침, 약관.',
         ],
       },
