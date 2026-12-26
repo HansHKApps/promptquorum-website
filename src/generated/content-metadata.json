@@ -1040,7 +1040,7 @@
       ]
     },
     "best-local-rag-tools": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -5165,32 +5165,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/anythingllm-vs-privategpt-vs-openwebui-rag-comparison-table-hero-en.webp",
-          "title": "AnythingLLM vs PrivateGPT vs Open WebUI -- Tested on a 5,047-page corpus"
-        },
-        {
-          "url": "/images/anythingllm-vs-privategpt-vs-openwebui-rag-which-one-hero-en.webp",
-          "title": "Which RAG Platform Should You Choose? -- Decision shortcut by situation"
-        },
-        {
-          "url": "/images/rag-vs-platforms-architecture-en.svg",
-          "title": "RAG pipeline architecture comparison: AnythingLLM uses LangChain.js + LanceDB with cross-encoder re-ranking; PrivateGPT uses LlamaIndex + Qdrant with configurable chunking and REST API; Open WebUI uses unstructured.io + ChromaDB with single-stage dense retrieval and no re-ranking."
-        },
-        {
-          "url": "/images/rag-vs-platforms-latency-breakdown-en.svg",
-          "title": "Retrieval latency breakdown on 5,047 pages: PrivateGPT fastest at 240 ms p50 / 720 ms p95; AnythingLLM 310 ms p50 / 880 ms p95 (includes 70 ms re-rank); Open WebUI slowest at 380 ms p50 / 1,040 ms p95 with no re-rank stage."
-        },
-        {
-          "url": "/images/rag-vs-platforms-hallucination-rate-en.svg",
-          "title": "Hallucination rates across 50 graded queries: AnythingLLM 6% overall (0% on factual lookup, 0% on summarization); PrivateGPT 11%; Open WebUI 14% — multi-hop reasoning is the weakest query type for all three platforms."
-        },
-        {
-          "url": "/images/rag-vs-platforms-embedding-flexibility-en.svg",
-          "title": "Embedding model flexibility: AnythingLLM offers 8 GUI-selectable backends including Ollama, OpenAI, Cohere; PrivateGPT supports any HuggingFace sentence-transformers model natively including bge-m3 for 100+ languages; Open WebUI uses Ollama-served embedders plus SentenceTransformers."
-        }
-      ]
+      "images": []
     },
     "autonomous-local-agents-actually-work": {
       "dateModified": "2026-12-12",
@@ -5208,16 +5183,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/autonomous-local-agents-actually-work-success-rate-en.svg",
-          "title": "Local AI agent stack success rates out of 15 test runs: Cline + Ollama and Continue.dev Agent land 12–15 runs, LangGraph, OpenInterpreter, and MetaGPT local land 3–9, and AutoGPT-local completes only 0–2."
-        },
-        {
-          "url": "/images/autonomous-local-agents-actually-work-decision-flow-en.svg",
-          "title": "Decision flow for picking a local AI agent stack: Cline + Ollama for multi-file coding, Continue.dev Agent for lighter tasks, LangGraph/CrewAI Flows/AutoGen-AG2 for scripted production pipelines, and no stack yet for fully unsupervised autonomy."
-        }
-      ]
+      "images": []
     },
     "babyagi-review-autonomous-agent": {
       "dateModified": "2026-12-22",
@@ -5253,28 +5219,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-embedding-models-local-rag-2026-retrieval-accuracy-en.svg",
-          "title": "Retrieval@10 accuracy across 4 document types: jina-embeddings-v3 leads overall at 92%, bge-large dominates English text (94% legal, 93% research) but drops to 79% on multilingual content, nomic-embed-text-v2 excels on multilingual (92%) with strongest cross-language support."
-        },
-        {
-          "url": "/images/best-embedding-models-local-rag-2026-document-types-en.svg",
-          "title": "Retrieval@10 by document type: jina-embeddings-v3 is the only model staying above 87% on all four types (legal 93%, research 92%, code 87%, multilingual 89%). English-only models (bge-large, gte-large) excel on legal/research but drop 10–15 points on multilingual. Code retrieval remains hardest (82–87% across all models)."
-        },
-        {
-          "url": "/images/best-embedding-models-local-rag-2026-speed-comparison-en.svg",
-          "title": "CPU vs GPU embedding throughput: nomic-embed-text-v2 dominates CPU at 580 chunks/sec (5× faster than bge-large at 95), shrinking re-index time from 55 minutes to 9 minutes on a 5K-page corpus. GPU narrows the gap; nomic still leads at 4,800 chunks/sec on RTX 4070."
-        },
-        {
-          "url": "/images/best-embedding-models-local-rag-2026-dimensions-tradeoff-en.svg",
-          "title": "Dimension vs storage tradeoff on 50K-page corpus: 768 dims = 0.9 GB, 1,024 dims = 1.2 GB (+33%), 3,072 dims = 3.6 GB (+300%) with only <0.5% retrieval gain. Matryoshka models (jina-v3, nomic) let you truncate from 1,024→512→256 dims without re-embedding, trading ~1–3% retrieval for 50% storage savings."
-        },
-        {
-          "url": "/images/best-embedding-models-local-rag-2026-decision-tree-en.svg",
-          "title": "5-step decision flowchart: GPU availability → corpus language → document length → dimension truncation needs → commercial licensing. Default pick if unsure: jina-embeddings-v3 (92% retrieval@10, 89-language multilingual, Matryoshka dimension flexibility). Verify CC BY-NC licensing for commercial deployments."
-        }
-      ]
+      "images": []
     },
     "best-gpu-buying-guide-local-llm-2026": {
       "dateModified": "2026-12-23",
@@ -5596,7 +5541,7 @@
       "images": []
     },
     "best-local-ai-app-low-end-pc": {
-      "dateModified": "2026-12-16",
+      "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -5611,16 +5556,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg",
-          "title": "Tokens/sec on 8 GB RAM, no GPU: llama.cpp 5–18 tok/s (fastest, command line), Ollama 4–14 tok/s (best balance), Jan 3–11 tok/s (best GUI, Apple Silicon native), GPT4All 3–10 tok/s (unreleased since Feb 2025)."
-        },
-        {
-          "url": "/images/best-local-ai-app-low-end-pc-ram-budget-en.svg",
-          "title": "8 GB RAM budget compared: Phi-4 Mini 3.8B Q4 uses ~3 GB OS + ~3.5 GB model/KV cache, leaving ~1.5 GB free, while a 7B Q4 model needs ~9 GB total — 1 GB past the 8 GB ceiling — which forces swap and cuts tokens/sec by 5–10×."
-        }
-      ]
+      "images": []
     },
     "best-local-coding-models-2026": {
       "dateModified": "2026-12-11",
@@ -5763,7 +5699,7 @@
       "images": []
     },
     "best-local-llm-apps-mac": {
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -5836,22 +5772,6 @@
         {
           "url": "/images/tool-calling-what-is-it-en.svg",
           "title": "Tool calling in 5 steps: user prompt → LLM reads available tool schemas → emits structured JSON naming tool and arguments → harness validates against schema → tool executes (filesystem, database, browser, API). Wire format varies; the underlying LLM skill does not."
-        },
-        {
-          "url": "/images/tool-calling-methodology-en.svg",
-          "title": "Test methodology: 4 MCP servers (filesystem, sqlite, puppeteer, github), 50 prompts × 4 servers × 3 runs = 600 graded calls per model, ~3,000 total across 5 models — same Cline 3.x harness throughout, only the model varied."
-        },
-        {
-          "url": "/images/best-local-models-tool-calling-2026-comparison-hero-en.webp",
-          "title": "Five tool-calling models benchmarked on 4 MCP servers: Llama 3.3 70B leads at ~97% well-formed calls (42 GB VRAM); Qwen3-Coder 30B tops ~96% on code tools; Gemma 4 27B delivers ~95% on 16 GB VRAM; GLM-4.7 32B ~94% with 128K context; Qwen3 32B ~93% well-rounded."
-        },
-        {
-          "url": "/images/tool-calling-non-starters-en.svg",
-          "title": "Three model categories that fail tool calling: sub-7B models emit malformed calls on multi-step tasks; models without tool-call training paraphrase calls into prose; Q3/Q2 quantisation degrades tool reliability before chat quality — Q4_K_M is the production floor."
-        },
-        {
-          "url": "/images/best-local-models-tool-calling-2026-format-comparison-hero-en.webp",
-          "title": "Four tool-call wire formats compared: OpenAI JSON (schema-validated, Continue.dev), Cline XML (very strict, first to surface failures), MCP JSON-RPC 2.0 (ecosystem standard, schema-validated), Aider SEARCH/REPLACE (pattern-matched verbatim) — all five benchmark models handle all four formats."
         }
       ]
     },
@@ -6033,7 +5953,7 @@
       ]
     },
     "local-ai-app-with-built-in-rag": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6484,7 +6404,7 @@
       "images": []
     },
     "easiest-local-ai-app-windows-mac-linux": {
-      "dateModified": "2026-12-16",
+      "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6501,16 +6421,8 @@
       ],
       "images": [
         {
-          "url": "/images/easiest-local-ai-app-comparison-table-hero-en.webp",
-          "title": "LM Studio vs Jan vs GPT4All at a glance: model access, local API, license, Linux packages and latest release of each app."
-        },
-        {
           "url": "/images/easiest-local-ai-app-setup-steps-hero-en.webp",
           "title": "LM Studio setup in four steps: download the installer, install and open the app, download a model in the Discover tab, then chat."
-        },
-        {
-          "url": "/images/easiest-local-ai-app-which-app-en.svg",
-          "title": "Which app to install: LM Studio for model choice and a developer API, Jan for open source, GPT4All for a plain chat window."
         },
         {
           "url": "/images/easiest-local-ai-app-first-model-guide-en.svg",
@@ -6620,10 +6532,6 @@
         "ko"
       ],
       "images": [
-        {
-          "url": "/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-en.webp",
-          "title": "Setup time & installation: SillyTavern 15 minutes (git clone + npm), Agnai single-user 10 minutes (npm), Agnai shared server 30 minutes (+ MongoDB + authentication), RisuAI 5 minutes (download desktop app, no terminal needed). First-time users: RisuAI fastest."
-        },
         {
           "url": "/images/sillytavern-vs-agnai-vs-risuai-roleplay-comparison-hero-en.webp",
           "title": "Feature comparison: SillyTavern offers the most detailed lore books and extensions. Agnai is built for group chats with several people. RisuAI is the simplest start, with a web app and desktop installers. All three read Tavern v2 character cards."
@@ -9295,6 +9203,456 @@
       "images": []
     },
     "best-offline-speech-to-text-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "local-ai-subtitles-dubbing-compared": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-voice-cloning-apps-open-source": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-voice-cloning-apps-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-voice-cloning-apps-for-mac": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-subtitle-dubbing-apps-open-source": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-subtitle-dubbing-apps-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-subtitle-dubbing-apps-for-mac": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-music-audio-apps-open-source": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-music-audio-apps-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-music-audio-apps-for-mac": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-video-editing-apps-open-source": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-video-editing-apps-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-video-editing-apps-for-mac": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-video-generation-apps-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-rag-frameworks-for-linux": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-rag-frameworks-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-rag-frameworks-for-mac": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-workflow-builders-open-source": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-workflow-builders-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-workflow-builders-for-mac": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-terminal-coding-agents-open-source": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-terminal-coding-agents-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-terminal-coding-agents-for-mac": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-writing-apps-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-writing-apps-for-mac": {
       "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-12-26",
