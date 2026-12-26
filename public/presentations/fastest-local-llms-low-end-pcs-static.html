@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fastest Local LLMs for Low-End PCs | PromptQuorum</title>
-    <meta name="description" content="Interactive presentation: fastest local LLMs for low-end PCs. Estimated speeds — 4 GB RAM: 25–40 tok/s. 8 GB RAM: 15–25 tok/s. 16 GB RAM: 8–15 tok/s." />
+    <meta name="description" content="Interactive presentation: fastest local LLMs for low-end PCs. Estimated speeds — 4 GB RAM: 15–30 tok/s. 8 GB RAM: 8–18 tok/s. 16 GB RAM: 5–9 tok/s." />
     <meta property="og:title" content="Fastest Local LLMs for Low-End PCs — PromptQuorum" />
     <meta property="og:description" content="Hardware-matched model picks, quantization guide, and estimated speeds for low-end PCs." />
     <meta property="og:type" content="website" />
@@ -367,19 +367,19 @@
           {
             type: 'title',
             h1: 'Fastest Local LLMs for Low-End PCs',
-            subtitle: '4 GB RAM: 25–40 tok/s · 8 GB RAM: 15–25 tok/s · 16 GB RAM: 8–15 tok/s (estimates)',
+            subtitle: '4 GB RAM: 15–30 tok/s · 8 GB RAM: 8–18 tok/s · 16 GB RAM: 5–9 tok/s (estimates)',
             link: BASE
           },
           {
             type: 'list',
             h2: 'Key Takeaways by Hardware Tier',
             items: [
-              '<strong>4 GB RAM, CPU only:</strong> Qwen3 1.7B Q4_K_M — 25–40 tok/s. Fastest response on minimal hardware.',
-              '<strong>8 GB RAM, CPU only (sweet spot):</strong> Phi-4-mini 3.8B Q4_K_M — 15–25 tok/s. Coding and reasoning on old laptops.',
+              '<strong>4 GB RAM, CPU only:</strong> Qwen3 1.7B Q4_K_M — 15–30 tok/s. Fastest response on minimal hardware.',
+              '<strong>8 GB RAM, CPU only (sweet spot):</strong> Phi-4-mini 3.8B Q4_K_M — 8–18 tok/s. Coding and reasoning on old laptops.',
               '<strong>8 GB RAM + Intel Iris iGPU:</strong> Qwen3 4B — 12–20 tok/s only if the iGPU is actually used.',
-              '<strong>16 GB RAM, CPU only:</strong> Qwen3 8B Q4_K_M — 8–15 tok/s. Strong quality, no GPU needed.',
-              '<strong>16 GB RAM + iGPU:</strong> Llama 3.2 3B or Qwen3 4B — 20–35 tok/s if the iGPU is used.',
-              '<strong>Winner verdict:</strong> Phi-4-mini (3.8B) at Q4_K_M is the sweet spot for most low-end PCs — fits 8 GB RAM, 15–25 tok/s on CPU.'
+              '<strong>16 GB RAM, CPU only:</strong> Qwen3 8B Q4_K_M — 5–9 tok/s. Strong quality, no GPU needed.',
+              '<strong>16 GB RAM + iGPU:</strong> Llama 3.2 3B — 12–22 tok/s if the iGPU is used.',
+              '<strong>Winner verdict:</strong> Phi-4-mini (3.8B) at Q4_K_M is the sweet spot for most low-end PCs — fits 8 GB RAM, 8–18 tok/s on CPU.'
             ]
           },
           {
@@ -394,11 +394,11 @@
             h2: 'Fastest Model for Your Hardware (Estimated Speeds)',
             columns: ['Hardware', 'Best Model', 'Speed'],
             rows: [
-              { 'Hardware': '4 GB RAM, CPU only', 'Best Model': 'Qwen3 1.7B Q4_K_M', 'Speed': '25–40 t/s' },
-              { 'Hardware': '8 GB RAM, CPU only', 'Best Model': 'Phi-4-mini 3.8B Q4_K_M', 'Speed': '15–25 t/s' },
+              { 'Hardware': '4 GB RAM, CPU only', 'Best Model': 'Qwen3 1.7B Q4_K_M', 'Speed': '15–30 t/s' },
+              { 'Hardware': '8 GB RAM, CPU only', 'Best Model': 'Phi-4-mini 3.8B Q4_K_M', 'Speed': '8–18 t/s' },
               { 'Hardware': '8 GB RAM + Iris iGPU', 'Best Model': 'Qwen3 4B Q4_K_M', 'Speed': '12–20 t/s' },
-              { 'Hardware': '16 GB RAM, CPU only', 'Best Model': 'Qwen3 8B Q4_K_M', 'Speed': '8–15 t/s' },
-              { 'Hardware': '16 GB RAM + iGPU', 'Best Model': 'Llama 3.2 3B Q4_K_M', 'Speed': '20–35 t/s' }
+              { 'Hardware': '16 GB RAM, CPU only', 'Best Model': 'Qwen3 8B Q4_K_M', 'Speed': '5–9 t/s' },
+              { 'Hardware': '16 GB RAM + iGPU', 'Best Model': 'Llama 3.2 3B Q4_K_M', 'Speed': '12–22 t/s' }
             ]
           },
           {
@@ -406,11 +406,11 @@
             h2: 'One Model Per Hardware Tier',
             intro: 'Match your hardware — one correct answer per tier:',
             items: [
-              '<strong>4 GB RAM, CPU only →</strong> Qwen3 1.7B Q4_K_M (25–40 tok/sec) — fastest response on minimal hardware',
-              '<strong>8 GB RAM, CPU only →</strong> Phi-4-mini 3.8B Q4_K_M (15–25 tok/sec) — sweet spot for coding and reasoning',
+              '<strong>4 GB RAM, CPU only →</strong> Qwen3 1.7B Q4_K_M (15–30 tok/sec) — fastest response on minimal hardware',
+              '<strong>8 GB RAM, CPU only →</strong> Phi-4-mini 3.8B Q4_K_M (8–18 tok/sec) — sweet spot for coding and reasoning',
               '<strong>8 GB RAM + Intel Iris iGPU →</strong> Qwen3 4B Q4_K_M (12–20 tok/sec) — only if the iGPU is used',
-              '<strong>16 GB RAM, CPU only →</strong> Qwen3 8B Q4_K_M (8–15 tok/sec) — strong quality, no GPU needed',
-              '<strong>16 GB RAM + iGPU →</strong> Llama 3.2 3B Q4_K_M (20–35 tok/sec) — smooth if the iGPU is used'
+              '<strong>16 GB RAM, CPU only →</strong> Qwen3 8B Q4_K_M (5–9 tok/sec) — strong quality, no GPU needed',
+              '<strong>16 GB RAM + iGPU →</strong> Llama 3.2 3B Q4_K_M (12–22 tok/sec) — smooth if the iGPU is used'
             ]
           },
           {
@@ -418,11 +418,11 @@
             h2: 'Full Hardware Table (Estimated Speeds)',
             columns: ['Hardware', 'Model', 'Quant', 'Speed'],
             rows: [
-              { 'Hardware': '4 GB RAM, CPU only', 'Model': 'Qwen3 1.7B', 'Quant': 'Q4_K_M', 'Speed': '25–40 t/s' },
-              { 'Hardware': '8 GB RAM, CPU only', 'Model': 'Phi-4-mini 3.8B', 'Quant': 'Q4_K_M', 'Speed': '15–25 t/s' },
+              { 'Hardware': '4 GB RAM, CPU only', 'Model': 'Qwen3 1.7B', 'Quant': 'Q4_K_M', 'Speed': '15–30 t/s' },
+              { 'Hardware': '8 GB RAM, CPU only', 'Model': 'Phi-4-mini 3.8B', 'Quant': 'Q4_K_M', 'Speed': '8–18 t/s' },
               { 'Hardware': '8 GB RAM + Iris iGPU', 'Model': 'Qwen3 4B', 'Quant': 'Q4_K_M', 'Speed': '12–20 t/s' },
-              { 'Hardware': '16 GB RAM, CPU only', 'Model': 'Qwen3 8B', 'Quant': 'Q4_K_M', 'Speed': '8–15 t/s' },
-              { 'Hardware': '16 GB RAM + iGPU', 'Model': 'Llama 3.2 3B', 'Quant': 'Q4_K_M', 'Speed': '20–35 t/s' }
+              { 'Hardware': '16 GB RAM, CPU only', 'Model': 'Qwen3 8B', 'Quant': 'Q4_K_M', 'Speed': '5–9 t/s' },
+              { 'Hardware': '16 GB RAM + iGPU', 'Model': 'Llama 3.2 3B', 'Quant': 'Q4_K_M', 'Speed': '12–22 t/s' }
             ]
           },
           {
@@ -431,7 +431,7 @@
             items: [
               '<strong>Discrete GPU:</strong> Typically 5–10× faster than CPU-only.',
               '<strong>Integrated GPU:</strong> Shares system RAM, so it adds no bandwidth. Gain is modest and depends on drivers — check with ollama ps.',
-              '<strong>CPU only:</strong> Estimated 10–25 tok/s on 3B–4B models, 25–40 tok/s on 1.7B. Runs everywhere, no setup.',
+              '<strong>CPU only:</strong> Estimated 8–18 tok/s on 3B–4B models, 15–30 tok/s on 1.7B. Runs everywhere, no setup.',
               '<strong>Rule:</strong> CPU speed ≈ memory bandwidth ÷ model file size. Test the iGPU on and off.'
             ]
           },
@@ -440,8 +440,8 @@
             h2: 'What is Actually "Fast"?',
             intro: 'Speed perception depends on the task:',
             items: [
-              '<strong>Below 10 tok/sec:</strong> Feels broken. Words appear one at a time.',
-              '<strong>15–25 tok/sec:</strong> Acceptable. Good for Q&A and coding help.',
+              '<strong>Below 10 tok/sec:</strong> Slow. Words appear with noticeable pauses; fine for batch tasks.',
+              '<strong>10–25 tok/sec:</strong> Acceptable. Good for Q&A and coding help.',
               '<strong>30+ tok/sec:</strong> Smooth. Feels like a real assistant.',
               '<strong>60+ tok/sec:</strong> Instant. Ideal for real-time autocomplete.'
             ]
@@ -495,7 +495,7 @@
             h2: 'Frequently Asked Questions',
             faqs: [
               { q: 'What qualifies as a low-end PC?', a: 'Any CPU-only machine with no discrete GPU and 4–16 GB of system RAM. Includes laptops with Intel Iris or AMD Radeon integrated graphics, older desktops, and mini PCs like the Intel N100.' },
-              { q: 'Can I run a 7B-class model with no GPU at all?', a: 'Yes — Qwen3 8B Q4_K_M runs at 8–15 tok/s on 16 GB RAM, CPU-only. It is slower than the smaller picks but delivers noticeably stronger quality. On 8 GB RAM, stick to Phi-4-mini (3.8B) instead.' },
+              { q: 'Can I run a 7B-class model with no GPU at all?', a: 'Yes — Qwen3 8B Q4_K_M runs at 5–9 tok/s on 16 GB RAM, CPU-only. It is slower than the smaller picks but delivers noticeably stronger quality. On 8 GB RAM, stick to Phi-4-mini (3.8B) instead.' },
               { q: 'How does quantization affect speed?', a: 'Smaller quantization files run faster roughly in proportion to file size, because CPU speed is limited by memory bandwidth ÷ model file size. Q3 and Q2 lose more quality. Use Q4_K_M by default; drop to Q3 only if it does not fit in RAM.' }
             ]
           },
@@ -516,19 +516,19 @@
           {
             type: 'title',
             h1: 'Schnellste lokale LLMs für Low-End-PCs',
-            subtitle: '4 GB RAM: 25–40 Tok/s · 8 GB RAM: 15–25 Tok/s · 16 GB RAM: 8–15 Tok/s (Schätzwerte)',
+            subtitle: '4 GB RAM: 15–30 Tok/s · 8 GB RAM: 8–18 Tok/s · 16 GB RAM: 5–9 Tok/s (Schätzwerte)',
             link: BASE
           },
           {
             type: 'list',
             h2: 'Wichtige Erkenntnisse nach Hardware-Tier',
             items: [
-              '<strong>4 GB RAM, nur CPU:</strong> Qwen3 1.7B Q4_K_M — 25–40 Tok/s. Schnellste Antwort auf minimaler Hardware.',
-              '<strong>8 GB RAM, nur CPU (Sweet Spot):</strong> Phi-4-mini 3.8B Q4_K_M — 15–25 Tok/s. Coding und Reasoning auf alten Notebooks.',
+              '<strong>4 GB RAM, nur CPU:</strong> Qwen3 1.7B Q4_K_M — 15–30 Tok/s. Schnellste Antwort auf minimaler Hardware.',
+              '<strong>8 GB RAM, nur CPU (Sweet Spot):</strong> Phi-4-mini 3.8B Q4_K_M — 8–18 Tok/s. Coding und Reasoning auf alten Notebooks.',
               '<strong>8 GB RAM + Intel-Iris-iGPU:</strong> Qwen3 4B — 12–20 Tok/s nur wenn die iGPU tatsächlich genutzt wird.',
-              '<strong>16 GB RAM, nur CPU:</strong> Qwen3 8B Q4_K_M — 8–15 Tok/s. Starke Qualität, keine GPU nötig.',
-              '<strong>16 GB RAM + iGPU:</strong> Llama 3.2 3B oder Qwen3 4B — 20–35 Tok/s wenn die iGPU genutzt wird.',
-              '<strong>Fazit:</strong> Phi-4-mini (3.8B) bei Q4_K_M ist der Sweet Spot für die meisten Low-End-PCs — passt in 8 GB RAM, 15–25 Tok/s auf CPU.'
+              '<strong>16 GB RAM, nur CPU:</strong> Qwen3 8B Q4_K_M — 5–9 Tok/s. Starke Qualität, keine GPU nötig.',
+              '<strong>16 GB RAM + iGPU:</strong> Llama 3.2 3B — 12–22 Tok/s wenn die iGPU genutzt wird.',
+              '<strong>Fazit:</strong> Phi-4-mini (3.8B) bei Q4_K_M ist der Sweet Spot für die meisten Low-End-PCs — passt in 8 GB RAM, 8–18 Tok/s auf CPU.'
             ]
           },
           {
@@ -543,11 +543,11 @@
             h2: 'Schnellstes Modell für Ihre Hardware (geschätzte Werte)',
             columns: ['Hardware', 'Bestes Modell', 'Geschwindigkeit'],
             rows: [
-              { 'Hardware': '4 GB RAM, nur CPU', 'Bestes Modell': 'Qwen3 1.7B Q4_K_M', 'Geschwindigkeit': '25–40 T/Sek' },
-              { 'Hardware': '8 GB RAM, nur CPU', 'Bestes Modell': 'Phi-4-mini 3.8B Q4_K_M', 'Geschwindigkeit': '15–25 T/Sek' },
+              { 'Hardware': '4 GB RAM, nur CPU', 'Bestes Modell': 'Qwen3 1.7B Q4_K_M', 'Geschwindigkeit': '15–30 T/Sek' },
+              { 'Hardware': '8 GB RAM, nur CPU', 'Bestes Modell': 'Phi-4-mini 3.8B Q4_K_M', 'Geschwindigkeit': '8–18 T/Sek' },
               { 'Hardware': '8 GB RAM + Iris-iGPU', 'Bestes Modell': 'Qwen3 4B Q4_K_M', 'Geschwindigkeit': '12–20 T/Sek' },
-              { 'Hardware': '16 GB RAM, nur CPU', 'Bestes Modell': 'Qwen3 8B Q4_K_M', 'Geschwindigkeit': '8–15 T/Sek' },
-              { 'Hardware': '16 GB RAM + iGPU', 'Bestes Modell': 'Llama 3.2 3B Q4_K_M', 'Geschwindigkeit': '20–35 T/Sek' }
+              { 'Hardware': '16 GB RAM, nur CPU', 'Bestes Modell': 'Qwen3 8B Q4_K_M', 'Geschwindigkeit': '5–9 T/Sek' },
+              { 'Hardware': '16 GB RAM + iGPU', 'Bestes Modell': 'Llama 3.2 3B Q4_K_M', 'Geschwindigkeit': '12–22 T/Sek' }
             ]
           },
           {
@@ -555,11 +555,11 @@
             h2: 'Ein Modell pro Hardware-Tier',
             intro: 'Eine klare Empfehlung pro Tier:',
             items: [
-              '<strong>4 GB RAM, nur CPU →</strong> Qwen3 1.7B Q4_K_M (25–40 Tok/Sek) — schnellste Antwort auf minimaler Hardware',
-              '<strong>8 GB RAM, nur CPU →</strong> Phi-4-mini 3.8B Q4_K_M (15–25 Tok/Sek) — Sweet Spot für Coding und Reasoning',
+              '<strong>4 GB RAM, nur CPU →</strong> Qwen3 1.7B Q4_K_M (15–30 Tok/Sek) — schnellste Antwort auf minimaler Hardware',
+              '<strong>8 GB RAM, nur CPU →</strong> Phi-4-mini 3.8B Q4_K_M (8–18 Tok/Sek) — Sweet Spot für Coding und Reasoning',
               '<strong>8 GB RAM + Intel-Iris-iGPU →</strong> Qwen3 4B Q4_K_M (12–20 Tok/Sek) — nur wenn die iGPU genutzt wird',
-              '<strong>16 GB RAM, nur CPU →</strong> Qwen3 8B Q4_K_M (8–15 Tok/Sek) — starke Qualität, keine GPU nötig',
-              '<strong>16 GB RAM + iGPU →</strong> Llama 3.2 3B Q4_K_M (20–35 Tok/Sek) — flüssig, wenn die iGPU genutzt wird'
+              '<strong>16 GB RAM, nur CPU →</strong> Qwen3 8B Q4_K_M (5–9 Tok/Sek) — starke Qualität, keine GPU nötig',
+              '<strong>16 GB RAM + iGPU →</strong> Llama 3.2 3B Q4_K_M (12–22 Tok/Sek) — flüssig, wenn die iGPU genutzt wird'
             ]
           },
           {
@@ -567,11 +567,11 @@
             h2: 'Hardware-Tabelle (geschätzte Geschwindigkeiten)',
             columns: ['Hardware', 'Modell', 'Quant.', 'Geschwindigkeit'],
             rows: [
-              { 'Hardware': '4 GB RAM, nur CPU', 'Modell': 'Qwen3 1.7B', 'Quant.': 'Q4_K_M', 'Geschwindigkeit': '25–40 T/Sek' },
-              { 'Hardware': '8 GB RAM, nur CPU', 'Modell': 'Phi-4-mini 3.8B', 'Quant.': 'Q4_K_M', 'Geschwindigkeit': '15–25 T/Sek' },
+              { 'Hardware': '4 GB RAM, nur CPU', 'Modell': 'Qwen3 1.7B', 'Quant.': 'Q4_K_M', 'Geschwindigkeit': '15–30 T/Sek' },
+              { 'Hardware': '8 GB RAM, nur CPU', 'Modell': 'Phi-4-mini 3.8B', 'Quant.': 'Q4_K_M', 'Geschwindigkeit': '8–18 T/Sek' },
               { 'Hardware': '8 GB RAM + Iris-iGPU', 'Modell': 'Qwen3 4B', 'Quant.': 'Q4_K_M', 'Geschwindigkeit': '12–20 T/Sek' },
-              { 'Hardware': '16 GB RAM, nur CPU', 'Modell': 'Qwen3 8B', 'Quant.': 'Q4_K_M', 'Geschwindigkeit': '8–15 T/Sek' },
-              { 'Hardware': '16 GB RAM + iGPU', 'Modell': 'Llama 3.2 3B', 'Quant.': 'Q4_K_M', 'Geschwindigkeit': '20–35 T/Sek' }
+              { 'Hardware': '16 GB RAM, nur CPU', 'Modell': 'Qwen3 8B', 'Quant.': 'Q4_K_M', 'Geschwindigkeit': '5–9 T/Sek' },
+              { 'Hardware': '16 GB RAM + iGPU', 'Modell': 'Llama 3.2 3B', 'Quant.': 'Q4_K_M', 'Geschwindigkeit': '12–22 T/Sek' }
             ]
           },
           {
@@ -580,7 +580,7 @@
             items: [
               '<strong>Dedizierte GPU:</strong> Typischerweise 5–10× schneller als reine CPU.',
               '<strong>Integrierte GPU:</strong> Teilt sich den Arbeitsspeicher, bringt also keine zusätzliche Bandbreite. Der Gewinn ist gering und treiberabhängig — mit ollama ps prüfen.',
-              '<strong>Nur CPU:</strong> Geschätzt 10–25 Tok/Sek bei 3B–4B-Modellen, 25–40 Tok/Sek bei 1.7B. Läuft überall, kein Setup.',
+              '<strong>Nur CPU:</strong> Geschätzt 8–18 Tok/Sek bei 3B–4B-Modellen, 15–30 Tok/Sek bei 1.7B. Läuft überall, kein Setup.',
               '<strong>Regel:</strong> CPU-Tempo ≈ Speicherbandbreite ÷ Modelldateigröße. iGPU testweise ein- und ausschalten.'
             ]
           },
@@ -589,8 +589,8 @@
             h2: 'Was ist eigentlich „schnell"?',
             intro: 'Geschwindigkeitswahrnehmung hängt vom Einsatzgebiet ab:',
             items: [
-              '<strong>Unter 10 Tok/Sek:</strong> Fühlt sich defekt an. Wörter erscheinen einzeln.',
-              '<strong>15–25 Tok/Sek:</strong> Akzeptabel. Gut für Q&A und Programmierhilfe.',
+              '<strong>Unter 10 Tok/Sek:</strong> Langsam. Wörter erscheinen mit merklichen Pausen; für Stapeljobs in Ordnung.',
+              '<strong>10–25 Tok/Sek:</strong> Akzeptabel. Gut für Q&A und Programmierhilfe.',
               '<strong>30+ Tok/Sek:</strong> Flüssig. Fühlt sich wie ein echter Assistent an.',
               '<strong>60+ Tok/Sek:</strong> Sofortig. Ideal für Autovervollständigung.'
             ]
@@ -644,7 +644,7 @@
             h2: 'Häufig gestellte Fragen',
             faqs: [
               { q: 'Was gilt als Low-End-PC?', a: 'Jede reine CPU-Maschine ohne dedizierte GPU mit 4–16 GB Systemspeicher. Dazu gehören Notebooks mit Intel Iris oder AMD Radeon integrierter Grafik, ältere Desktops und Mini-PCs wie der Intel N100.' },
-              { q: 'Kann ich ein 7B-Modell ganz ohne GPU ausführen?', a: 'Ja — Qwen3 8B bei Q4_K_M läuft mit 8–15 Tok/s bei 16 GB RAM, nur CPU. Es ist langsamer als die kleineren Optionen, liefert aber deutlich bessere Qualität. Bei 8 GB RAM bleiben Sie besser bei Phi-4-mini (3.8B).' },
+              { q: 'Kann ich ein 7B-Modell ganz ohne GPU ausführen?', a: 'Ja — Qwen3 8B bei Q4_K_M läuft mit 5–9 Tok/s bei 16 GB RAM, nur CPU. Es ist langsamer als die kleineren Optionen, liefert aber deutlich bessere Qualität. Bei 8 GB RAM bleiben Sie besser bei Phi-4-mini (3.8B).' },
               { q: 'Wie beeinflusst Quantisierung die Geschwindigkeit?', a: 'Kleinere Quantisierungsdateien laufen etwa im Verhältnis zur Dateigröße schneller, weil das CPU-Tempo durch Speicherbandbreite ÷ Modelldateigröße begrenzt wird. Q3 und Q2 verlieren mehr Qualität. Verwenden Sie standardmäßig Q4_K_M; wechseln Sie nur zu Q3, wenn es nicht in den RAM passt.' }
             ]
           },
@@ -665,19 +665,19 @@
           {
             type: 'title',
             h1: 'LLMs locaux les plus rapides pour PC bas de gamme',
-            subtitle: '4 Go RAM : 25–40 tok/s · 8 Go RAM : 15–25 tok/s · 16 Go RAM : 8–15 tok/s (estimations)',
+            subtitle: '4 Go RAM : 15–30 tok/s · 8 Go RAM : 8–18 tok/s · 16 Go RAM : 5–9 tok/s (estimations)',
             link: BASE
           },
           {
             type: 'list',
             h2: 'Points clés par niveau matériel',
             items: [
-              '<strong>4 Go de RAM, CPU seul :</strong> Qwen3 1.7B Q4_K_M — 25–40 tok/s. Réponse la plus rapide sur matériel minimal.',
-              '<strong>8 Go de RAM, CPU seul (sweet spot) :</strong> Phi-4-mini 3.8B Q4_K_M — 15–25 tok/s. Code et raisonnement sur vieux portables.',
+              '<strong>4 Go de RAM, CPU seul :</strong> Qwen3 1.7B Q4_K_M — 15–30 tok/s. Réponse la plus rapide sur matériel minimal.',
+              '<strong>8 Go de RAM, CPU seul (sweet spot) :</strong> Phi-4-mini 3.8B Q4_K_M — 8–18 tok/s. Code et raisonnement sur vieux portables.',
               '<strong>8 Go de RAM + iGPU Intel Iris :</strong> Qwen3 4B — 12–20 tok/s avec un iGPU réellement utilisé.',
-              '<strong>16 Go de RAM, CPU seul :</strong> Qwen3 8B Q4_K_M — 8–15 tok/s. Qualité solide, sans besoin de GPU.',
-              '<strong>16 Go de RAM + iGPU :</strong> Llama 3.2 3B ou Qwen3 4B — 20–35 tok/s avec un iGPU utilisé.',
-              '<strong>Verdict :</strong> Phi-4-mini (3.8B) en Q4_K_M est le sweet spot pour la plupart des PC bas de gamme — tient dans 8 Go de RAM, 15–25 tok/s sur CPU.'
+              '<strong>16 Go de RAM, CPU seul :</strong> Qwen3 8B Q4_K_M — 5–9 tok/s. Qualité solide, sans besoin de GPU.',
+              '<strong>16 Go de RAM + iGPU :</strong> Llama 3.2 3B — 12–22 tok/s avec un iGPU utilisé.',
+              '<strong>Verdict :</strong> Phi-4-mini (3.8B) en Q4_K_M est le sweet spot pour la plupart des PC bas de gamme — tient dans 8 Go de RAM, 8–18 tok/s sur CPU.'
             ]
           },
           {
@@ -692,11 +692,11 @@
             h2: 'Modèle le plus rapide pour votre matériel (vitesses estimées)',
             columns: ['Matériel', 'Meilleur modèle', 'Vitesse'],
             rows: [
-              { 'Matériel': '4 Go RAM, CPU seul', 'Meilleur modèle': 'Qwen3 1.7B Q4_K_M', 'Vitesse': '25–40 t/s' },
-              { 'Matériel': '8 Go RAM, CPU seul', 'Meilleur modèle': 'Phi-4-mini 3.8B Q4_K_M', 'Vitesse': '15–25 t/s' },
+              { 'Matériel': '4 Go RAM, CPU seul', 'Meilleur modèle': 'Qwen3 1.7B Q4_K_M', 'Vitesse': '15–30 t/s' },
+              { 'Matériel': '8 Go RAM, CPU seul', 'Meilleur modèle': 'Phi-4-mini 3.8B Q4_K_M', 'Vitesse': '8–18 t/s' },
               { 'Matériel': '8 Go RAM + iGPU Iris', 'Meilleur modèle': 'Qwen3 4B Q4_K_M', 'Vitesse': '12–20 t/s' },
-              { 'Matériel': '16 Go RAM, CPU seul', 'Meilleur modèle': 'Qwen3 8B Q4_K_M', 'Vitesse': '8–15 t/s' },
-              { 'Matériel': '16 Go RAM + iGPU', 'Meilleur modèle': 'Llama 3.2 3B Q4_K_M', 'Vitesse': '20–35 t/s' }
+              { 'Matériel': '16 Go RAM, CPU seul', 'Meilleur modèle': 'Qwen3 8B Q4_K_M', 'Vitesse': '5–9 t/s' },
+              { 'Matériel': '16 Go RAM + iGPU', 'Meilleur modèle': 'Llama 3.2 3B Q4_K_M', 'Vitesse': '12–22 t/s' }
             ]
           },
           {
@@ -704,11 +704,11 @@
             h2: 'Un modèle par niveau matériel',
             intro: 'Une réponse claire par niveau :',
             items: [
-              '<strong>4 Go RAM, CPU seul →</strong> Qwen3 1.7B Q4_K_M (25–40 tok/sec) — réponse la plus rapide sur matériel minimal',
-              '<strong>8 Go RAM, CPU seul →</strong> Phi-4-mini 3.8B Q4_K_M (15–25 tok/sec) — sweet spot pour le code et le raisonnement',
+              '<strong>4 Go RAM, CPU seul →</strong> Qwen3 1.7B Q4_K_M (15–30 tok/sec) — réponse la plus rapide sur matériel minimal',
+              '<strong>8 Go RAM, CPU seul →</strong> Phi-4-mini 3.8B Q4_K_M (8–18 tok/sec) — sweet spot pour le code et le raisonnement',
               '<strong>8 Go RAM + iGPU Intel Iris →</strong> Qwen3 4B Q4_K_M (12–20 tok/sec) — avec un iGPU utilisé',
-              '<strong>16 Go RAM, CPU seul →</strong> Qwen3 8B Q4_K_M (8–15 tok/sec) — qualité solide, sans besoin de GPU',
-              '<strong>16 Go RAM + iGPU →</strong> Llama 3.2 3B Q4_K_M (20–35 tok/sec) — fluide avec un iGPU utilisé'
+              '<strong>16 Go RAM, CPU seul →</strong> Qwen3 8B Q4_K_M (5–9 tok/sec) — qualité solide, sans besoin de GPU',
+              '<strong>16 Go RAM + iGPU →</strong> Llama 3.2 3B Q4_K_M (12–22 tok/sec) — fluide avec un iGPU utilisé'
             ]
           },
           {
@@ -716,11 +716,11 @@
             h2: 'Tableau complet du matériel (vitesses estimées)',
             columns: ['Matériel', 'Modèle', 'Quant.', 'Vitesse'],
             rows: [
-              { 'Matériel': '4 Go RAM, CPU seul', 'Modèle': 'Qwen3 1.7B', 'Quant.': 'Q4_K_M', 'Vitesse': '25–40 t/s' },
-              { 'Matériel': '8 Go RAM, CPU seul', 'Modèle': 'Phi-4-mini 3.8B', 'Quant.': 'Q4_K_M', 'Vitesse': '15–25 t/s' },
+              { 'Matériel': '4 Go RAM, CPU seul', 'Modèle': 'Qwen3 1.7B', 'Quant.': 'Q4_K_M', 'Vitesse': '15–30 t/s' },
+              { 'Matériel': '8 Go RAM, CPU seul', 'Modèle': 'Phi-4-mini 3.8B', 'Quant.': 'Q4_K_M', 'Vitesse': '8–18 t/s' },
               { 'Matériel': '8 Go RAM + iGPU Iris', 'Modèle': 'Qwen3 4B', 'Quant.': 'Q4_K_M', 'Vitesse': '12–20 t/s' },
-              { 'Matériel': '16 Go RAM, CPU seul', 'Modèle': 'Qwen3 8B', 'Quant.': 'Q4_K_M', 'Vitesse': '8–15 t/s' },
-              { 'Matériel': '16 Go RAM + iGPU', 'Modèle': 'Llama 3.2 3B', 'Quant.': 'Q4_K_M', 'Vitesse': '20–35 t/s' }
+              { 'Matériel': '16 Go RAM, CPU seul', 'Modèle': 'Qwen3 8B', 'Quant.': 'Q4_K_M', 'Vitesse': '5–9 t/s' },
+              { 'Matériel': '16 Go RAM + iGPU', 'Modèle': 'Llama 3.2 3B', 'Quant.': 'Q4_K_M', 'Vitesse': '12–22 t/s' }
             ]
           },
           {
@@ -729,7 +729,7 @@
             items: [
               '<strong>GPU dédié :</strong> Généralement 5 à 10× plus rapide que le CPU seul.',
               "<strong>GPU intégré :</strong> Partage la RAM système, donc n'ajoute pas de bande passante. Gain modeste, dépend des pilotes — vérifiez avec ollama ps.",
-              '<strong>CPU seul :</strong> Environ 10–25 tok/s estimés sur des modèles 3B–4B, 25–40 tok/s sur 1.7B. Fonctionne partout, sans configuration.',
+              '<strong>CPU seul :</strong> Environ 8–18 tok/s estimés sur des modèles 3B–4B, 15–30 tok/s sur 1.7B. Fonctionne partout, sans configuration.',
               "<strong>Règle :</strong> vitesse CPU ≈ bande passante mémoire ÷ taille du modèle. Testez l'iGPU activé et désactivé."
             ]
           },
@@ -738,8 +738,8 @@
             h2: "Qu'est-ce qui est vraiment « rapide » ?",
             intro: 'La vitesse ressentie dépend de la tâche :',
             items: [
-              '<strong>Sous 10 tok/sec :</strong> Semble cassé. Mots apparaissent un par un.',
-              '<strong>15–25 tok/sec :</strong> Acceptable. Bon pour Q&R et aide au code.',
+              '<strong>Sous 10 tok/sec :</strong> Lent. Les mots apparaissent avec des pauses visibles ; acceptable pour les traitements par lots.',
+              '<strong>10–25 tok/sec :</strong> Acceptable. Bon pour Q&R et aide au code.',
               '<strong>30+ tok/sec :</strong> Fluide. Ressemble à un vrai assistant.',
               '<strong>60+ tok/sec :</strong> Instantané. Idéal pour autocomplétion.'
             ]
@@ -793,7 +793,7 @@
             h2: 'Questions fréquentes',
             faqs: [
               { q: "Qu'est-ce qu'un PC bas de gamme ?", a: "Toute machine CPU seul sans GPU dédié avec 4–16 Go de RAM système. Inclut les portables avec graphiques intégrés Intel Iris ou AMD Radeon, les vieux PC de bureau, et les mini PC comme l'Intel N100." },
-              { q: 'Puis-je exécuter un modèle de classe 7B sans aucun GPU ?', a: "Oui — Qwen3 8B en Q4_K_M tourne à 8–15 tok/s avec 16 Go de RAM, CPU seul. C'est plus lent que les options plus petites mais offre une qualité nettement meilleure. Avec 8 Go de RAM, préférez Phi-4-mini (3.8B)." },
+              { q: 'Puis-je exécuter un modèle de classe 7B sans aucun GPU ?', a: "Oui — Qwen3 8B en Q4_K_M tourne à 5–9 tok/s avec 16 Go de RAM, CPU seul. C'est plus lent que les options plus petites mais offre une qualité nettement meilleure. Avec 8 Go de RAM, préférez Phi-4-mini (3.8B)." },
               { q: 'Comment la quantification affecte-t-elle la vitesse ?', a: "Les fichiers de quantification plus petits vont à peu près proportionnellement plus vite, car la vitesse CPU est limitée par la bande passante mémoire ÷ la taille du fichier du modèle. Q3 et Q2 perdent plus en qualité. Utilisez Q4_K_M par défaut ; ne descendez à Q3 que si cela ne tient pas dans la RAM." }
             ]
           },
@@ -814,19 +814,19 @@
           {
             type: 'title',
             h1: '低スペックPCで動く最速ローカルLLM',
-            subtitle: 'RAM 4 GB：25〜40トークン/秒 · RAM 8 GB：15〜25トークン/秒 · RAM 16 GB：8〜15トークン/秒（推定）',
+            subtitle: 'RAM 4 GB：15〜30トークン/秒 · RAM 8 GB：8〜18トークン/秒 · RAM 16 GB：5〜9トークン/秒（推定）',
             link: BASE
           },
           {
             type: 'list',
             h2: 'ハードウェア別の重要ポイント',
             items: [
-              '<strong>RAM 4 GB、CPU専用：</strong>Qwen3 1.7B Q4_K_M — 25〜40トークン/秒。最小ハードウェアで最速の応答。',
-              '<strong>RAM 8 GB、CPU専用（スイートスポット）：</strong>Phi-4-mini 3.8B Q4_K_M — 15〜25トークン/秒。古いノートPCでコーディングと推論。',
+              '<strong>RAM 4 GB、CPU専用：</strong>Qwen3 1.7B Q4_K_M — 15〜30トークン/秒。最小ハードウェアで最速の応答。',
+              '<strong>RAM 8 GB、CPU専用（スイートスポット）：</strong>Phi-4-mini 3.8B Q4_K_M — 8〜18トークン/秒。古いノートPCでコーディングと推論。',
               '<strong>RAM 8 GB + Intel Iris iGPU：</strong>Qwen3 4B — iGPUが実際に使われる場合に12〜20トークン/秒。',
-              '<strong>RAM 16 GB、CPU専用：</strong>Qwen3 8B Q4_K_M — 8〜15トークン/秒。GPU不要で高い品質。',
-              '<strong>RAM 16 GB + iGPU：</strong>Llama 3.2 3BまたはQwen3 4B — iGPUが使われる場合に20〜35トークン/秒。',
-              '<strong>結論：</strong>Phi-4-mini（3.8B）のQ4_K_Mはほとんどの低スペックPCでスイートスポット — RAM 8GBに収まり、CPUで15〜25トークン/秒。'
+              '<strong>RAM 16 GB、CPU専用：</strong>Qwen3 8B Q4_K_M — 5〜9トークン/秒。GPU不要で高い品質。',
+              '<strong>RAM 16 GB + iGPU：</strong>Llama 3.2 3B — iGPUが使われる場合に12〜22トークン/秒。',
+              '<strong>結論：</strong>Phi-4-mini（3.8B）のQ4_K_Mはほとんどの低スペックPCでスイートスポット — RAM 8GBに収まり、CPUで8〜18トークン/秒。'
             ]
           },
           {
@@ -841,11 +841,11 @@
             h2: 'あなたのハードウェアに最速のモデルは？（推定速度）',
             columns: ['ハードウェア', '最適モデル', '速度'],
             rows: [
-              { 'ハードウェア': 'RAM 4 GB、CPU専用', '最適モデル': 'Qwen3 1.7B Q4_K_M', '速度': '25〜40t/s' },
-              { 'ハードウェア': 'RAM 8 GB、CPU専用', '最適モデル': 'Phi-4-mini 3.8B Q4_K_M', '速度': '15〜25t/s' },
+              { 'ハードウェア': 'RAM 4 GB、CPU専用', '最適モデル': 'Qwen3 1.7B Q4_K_M', '速度': '15〜30t/s' },
+              { 'ハードウェア': 'RAM 8 GB、CPU専用', '最適モデル': 'Phi-4-mini 3.8B Q4_K_M', '速度': '8〜18t/s' },
               { 'ハードウェア': 'RAM 8 GB + Iris iGPU', '最適モデル': 'Qwen3 4B Q4_K_M', '速度': '12〜20t/s' },
-              { 'ハードウェア': 'RAM 16 GB、CPU専用', '最適モデル': 'Qwen3 8B Q4_K_M', '速度': '8〜15t/s' },
-              { 'ハードウェア': 'RAM 16 GB + iGPU', '最適モデル': 'Llama 3.2 3B Q4_K_M', '速度': '20〜35t/s' }
+              { 'ハードウェア': 'RAM 16 GB、CPU専用', '最適モデル': 'Qwen3 8B Q4_K_M', '速度': '5〜9t/s' },
+              { 'ハードウェア': 'RAM 16 GB + iGPU', '最適モデル': 'Llama 3.2 3B Q4_K_M', '速度': '12〜22t/s' }
             ]
           },
           {
@@ -853,11 +853,11 @@
             h2: 'ハードウェア別モデル選択：1ティア1答え',
             intro: 'ハードウェアに合わせた明確な推奨：',
             items: [
-              '<strong>RAM 4 GB、CPU専用 →</strong> Qwen3 1.7B Q4_K_M（25〜40トークン/秒）— 最小ハードウェアで最速の応答',
-              '<strong>RAM 8 GB、CPU専用 →</strong> Phi-4-mini 3.8B Q4_K_M（15〜25トークン/秒）— コーディングと推論のスイートスポット',
+              '<strong>RAM 4 GB、CPU専用 →</strong> Qwen3 1.7B Q4_K_M（15〜30トークン/秒）— 最小ハードウェアで最速の応答',
+              '<strong>RAM 8 GB、CPU専用 →</strong> Phi-4-mini 3.8B Q4_K_M（8〜18トークン/秒）— コーディングと推論のスイートスポット',
               '<strong>RAM 8 GB + Intel Iris iGPU →</strong> Qwen3 4B Q4_K_M（12〜20トークン/秒）— iGPUが使われる場合のみ',
-              '<strong>RAM 16 GB、CPU専用 →</strong> Qwen3 8B Q4_K_M（8〜15トークン/秒）— GPU不要で高い品質',
-              '<strong>RAM 16 GB + iGPU →</strong> Llama 3.2 3B Q4_K_M（20〜35トークン/秒）— iGPUが使われる場合はスムーズ'
+              '<strong>RAM 16 GB、CPU専用 →</strong> Qwen3 8B Q4_K_M（5〜9トークン/秒）— GPU不要で高い品質',
+              '<strong>RAM 16 GB + iGPU →</strong> Llama 3.2 3B Q4_K_M（12〜22トークン/秒）— iGPUが使われる場合はスムーズ'
             ]
           },
           {
@@ -865,11 +865,11 @@
             h2: 'ハードウェア別一覧表（推定速度）',
             columns: ['ハードウェア', 'モデル', '量子化', '速度'],
             rows: [
-              { 'ハードウェア': 'RAM 4 GB、CPU専用', 'モデル': 'Qwen3 1.7B', '量子化': 'Q4_K_M', '速度': '25〜40t/s' },
-              { 'ハードウェア': 'RAM 8 GB、CPU専用', 'モデル': 'Phi-4-mini 3.8B', '量子化': 'Q4_K_M', '速度': '15〜25t/s' },
+              { 'ハードウェア': 'RAM 4 GB、CPU専用', 'モデル': 'Qwen3 1.7B', '量子化': 'Q4_K_M', '速度': '15〜30t/s' },
+              { 'ハードウェア': 'RAM 8 GB、CPU専用', 'モデル': 'Phi-4-mini 3.8B', '量子化': 'Q4_K_M', '速度': '8〜18t/s' },
               { 'ハードウェア': 'RAM 8 GB + Iris iGPU', 'モデル': 'Qwen3 4B', '量子化': 'Q4_K_M', '速度': '12〜20t/s' },
-              { 'ハードウェア': 'RAM 16 GB、CPU専用', 'モデル': 'Qwen3 8B', '量子化': 'Q4_K_M', '速度': '8〜15t/s' },
-              { 'ハードウェア': 'RAM 16 GB + iGPU', 'モデル': 'Llama 3.2 3B', '量子化': 'Q4_K_M', '速度': '20〜35t/s' }
+              { 'ハードウェア': 'RAM 16 GB、CPU専用', 'モデル': 'Qwen3 8B', '量子化': 'Q4_K_M', '速度': '5〜9t/s' },
+              { 'ハードウェア': 'RAM 16 GB + iGPU', 'モデル': 'Llama 3.2 3B', '量子化': 'Q4_K_M', '速度': '12〜22t/s' }
             ]
           },
           {
@@ -878,7 +878,7 @@
             items: [
               '<strong>専用GPU：</strong>CPUのみと比べて通常5〜10倍高速。',
               '<strong>統合GPU：</strong>システムRAMを共有するため帯域幅は増えない。効果は小さくドライバ依存 — ollama psで確認。',
-              '<strong>CPUのみ：</strong>3B〜4Bモデルで推定10〜25t/s、1.7Bで25〜40t/s。どこでも動き、設定不要。',
+              '<strong>CPUのみ：</strong>3B〜4Bモデルで推定8〜18t/s、1.7Bで15〜30t/s。どこでも動き、設定不要。',
               '<strong>ルール：</strong>CPU速度 ≈ メモリ帯域幅 ÷ モデルファイルサイズ。iGPUのオン／オフを試す。'
             ]
           },
@@ -887,8 +887,8 @@
             h2: '「速い」とは実際どれくらい？',
             intro: 'タスクによって速度の体感は異なる：',
             items: [
-              '<strong>10t/s未満：</strong>壊れている感覚。単語が1つずつ表示される。',
-              '<strong>15〜25t/s：</strong>許容範囲。Q&AやコーディングヘルプにOK。',
+              '<strong>10t/s未満：</strong>遅い。単語の表示に目立つ間があり、バッチ処理向きです。',
+              '<strong>10〜25t/s：</strong>許容範囲。Q&AやコーディングヘルプにOK。',
               '<strong>30t/s以上：</strong>スムーズ。本物のアシスタントのような感覚。',
               '<strong>60t/s以上：</strong>瞬時。オートコンプリートに最適。'
             ]
@@ -942,7 +942,7 @@
             h2: 'よくある質問',
             faqs: [
               { q: '低スペックPCとは何ですか？', a: '専用GPUのないCPU専用マシンで、システムRAMが4〜16 GBのもの。Intel IrisやAMD Radeon統合グラフィックスを搭載するノートPC、古いデスクトップ、Intel N100などのミニPCが該当。' },
-              { q: 'GPUなしで7Bクラスのモデルを実行できますか？', a: 'はい — Qwen3 8B（Q4_K_M）はRAM 16 GB、CPU専用で8〜15トークン/秒で動作します。より小さいモデルより遅いですが、品質は明らかに優れています。RAM 8 GBの場合はPhi-4-mini（3.8B）を使用してください。' },
+              { q: 'GPUなしで7Bクラスのモデルを実行できますか？', a: 'はい — Qwen3 8B（Q4_K_M）はRAM 16 GB、CPU専用で5〜9トークン/秒で動作します。より小さいモデルより遅いですが、品質は明らかに優れています。RAM 8 GBの場合はPhi-4-mini（3.8B）を使用してください。' },
               { q: '量子化は速度にどう影響しますか？', a: '小さい量子化ファイルは、CPU速度がメモリ帯域幅 ÷ モデルファイルサイズで制限されるため、ファイルサイズにほぼ比例して高速になります。Q3とQ2は品質低下が大きくなります。デフォルトはQ4_K_M；RAMに収まらない場合のみQ3に切り替え。' }
             ]
           },
@@ -963,19 +963,19 @@
           {
             type: 'title',
             h1: '低配PC最快本地大语言模型',
-            subtitle: '4GB内存：25–40 tok/s · 8GB内存：15–25 tok/s · 16GB内存：8–15 tok/s（估算）',
+            subtitle: '4GB内存：15–30 tok/s · 8GB内存：8–18 tok/s · 16GB内存：5–9 tok/s（估算）',
             link: BASE
           },
           {
             type: 'list',
             h2: '各硬件层级的核心要点',
             items: [
-              '<strong>4GB内存，纯CPU：</strong>Qwen3 1.7B Q4_K_M——25–40 tok/s。最低硬件下最快响应。',
-              '<strong>8GB内存，纯CPU（最佳选择）：</strong>Phi-4-mini 3.8B Q4_K_M——15–25 tok/s。旧笔记本上处理编程和推理。',
+              '<strong>4GB内存，纯CPU：</strong>Qwen3 1.7B Q4_K_M——15–30 tok/s。最低硬件下最快响应。',
+              '<strong>8GB内存，纯CPU（最佳选择）：</strong>Phi-4-mini 3.8B Q4_K_M——8–18 tok/s。旧笔记本上处理编程和推理。',
               '<strong>8GB内存 + Intel Iris核显：</strong>Qwen3 4B——仅在核显实际被使用时为12–20 tok/s。',
-              '<strong>16GB内存，纯CPU：</strong>Qwen3 8B Q4_K_M——8–15 tok/s。质量出色，无需GPU。',
-              '<strong>16GB内存 + 核显：</strong>Llama 3.2 3B或Qwen3 4B——核显被使用时为20–35 tok/s。',
-              '<strong>结论：</strong>Phi-4-mini（3.8B）配Q4_K_M是大多数低配电脑的最佳选择——适合8GB内存，CPU上15–25 tok/s。'
+              '<strong>16GB内存，纯CPU：</strong>Qwen3 8B Q4_K_M——5–9 tok/s。质量出色，无需GPU。',
+              '<strong>16GB内存 + 核显：</strong>Llama 3.2 3B——核显被使用时为12–22 tok/s。',
+              '<strong>结论：</strong>Phi-4-mini（3.8B）配Q4_K_M是大多数低配电脑的最佳选择——适合8GB内存，CPU上8–18 tok/s。'
             ]
           },
           {
@@ -990,11 +990,11 @@
             h2: '适合您硬件的最快模型（估算速度）',
             columns: ['硬件', '最佳模型', '速度'],
             rows: [
-              { '硬件': '4GB内存，纯CPU', '最佳模型': 'Qwen3 1.7B Q4_K_M', '速度': '25–40 t/s' },
-              { '硬件': '8GB内存，纯CPU', '最佳模型': 'Phi-4-mini 3.8B Q4_K_M', '速度': '15–25 t/s' },
+              { '硬件': '4GB内存，纯CPU', '最佳模型': 'Qwen3 1.7B Q4_K_M', '速度': '15–30 t/s' },
+              { '硬件': '8GB内存，纯CPU', '最佳模型': 'Phi-4-mini 3.8B Q4_K_M', '速度': '8–18 t/s' },
               { '硬件': '8GB内存 + Iris核显', '最佳模型': 'Qwen3 4B Q4_K_M', '速度': '12–20 t/s' },
-              { '硬件': '16GB内存，纯CPU', '最佳模型': 'Qwen3 8B Q4_K_M', '速度': '8–15 t/s' },
-              { '硬件': '16GB内存 + 核显', '最佳模型': 'Llama 3.2 3B Q4_K_M', '速度': '20–35 t/s' }
+              { '硬件': '16GB内存，纯CPU', '最佳模型': 'Qwen3 8B Q4_K_M', '速度': '5–9 t/s' },
+              { '硬件': '16GB内存 + 核显', '最佳模型': 'Llama 3.2 3B Q4_K_M', '速度': '12–22 t/s' }
             ]
           },
           {
@@ -1002,11 +1002,11 @@
             h2: '每个硬件层级一个明确答案',
             intro: '按硬件匹配，无需猜测：',
             items: [
-              '<strong>4GB内存，纯CPU →</strong> Qwen3 1.7B Q4_K_M（25–40 tok/s）——最低硬件下最快响应',
-              '<strong>8GB内存，纯CPU →</strong> Phi-4-mini 3.8B Q4_K_M（15–25 tok/s）——编程和推理的最佳选择',
+              '<strong>4GB内存，纯CPU →</strong> Qwen3 1.7B Q4_K_M（15–30 tok/s）——最低硬件下最快响应',
+              '<strong>8GB内存，纯CPU →</strong> Phi-4-mini 3.8B Q4_K_M（8–18 tok/s）——编程和推理的最佳选择',
               '<strong>8GB内存 + Intel Iris核显 →</strong> Qwen3 4B Q4_K_M（12–20 tok/s）——仅在使用核显时',
-              '<strong>16GB内存，纯CPU →</strong> Qwen3 8B Q4_K_M（8–15 tok/s）——质量出色，无需GPU',
-              '<strong>16GB内存 + 核显 →</strong> Llama 3.2 3B Q4_K_M（20–35 tok/s）——核显被使用时流畅运行'
+              '<strong>16GB内存，纯CPU →</strong> Qwen3 8B Q4_K_M（5–9 tok/s）——质量出色，无需GPU',
+              '<strong>16GB内存 + 核显 →</strong> Llama 3.2 3B Q4_K_M（12–22 tok/s）——核显被使用时流畅运行'
             ]
           },
           {
@@ -1014,11 +1014,11 @@
             h2: '硬件完整表格（估算速度）',
             columns: ['硬件', '模型', '量化', '速度'],
             rows: [
-              { '硬件': '4GB内存，纯CPU', '模型': 'Qwen3 1.7B', '量化': 'Q4_K_M', '速度': '25–40 t/s' },
-              { '硬件': '8GB内存，纯CPU', '模型': 'Phi-4-mini 3.8B', '量化': 'Q4_K_M', '速度': '15–25 t/s' },
+              { '硬件': '4GB内存，纯CPU', '模型': 'Qwen3 1.7B', '量化': 'Q4_K_M', '速度': '15–30 t/s' },
+              { '硬件': '8GB内存，纯CPU', '模型': 'Phi-4-mini 3.8B', '量化': 'Q4_K_M', '速度': '8–18 t/s' },
               { '硬件': '8GB内存 + Iris核显', '模型': 'Qwen3 4B', '量化': 'Q4_K_M', '速度': '12–20 t/s' },
-              { '硬件': '16GB内存，纯CPU', '模型': 'Qwen3 8B', '量化': 'Q4_K_M', '速度': '8–15 t/s' },
-              { '硬件': '16GB内存 + 核显', '模型': 'Llama 3.2 3B', '量化': 'Q4_K_M', '速度': '20–35 t/s' }
+              { '硬件': '16GB内存，纯CPU', '模型': 'Qwen3 8B', '量化': 'Q4_K_M', '速度': '5–9 t/s' },
+              { '硬件': '16GB内存 + 核显', '模型': 'Llama 3.2 3B', '量化': 'Q4_K_M', '速度': '12–22 t/s' }
             ]
           },
           {
@@ -1027,7 +1027,7 @@
             items: [
               '<strong>独立GPU：</strong>通常比纯CPU快5–10倍。',
               '<strong>集成GPU：</strong>共享系统内存，不增加带宽。提升有限且取决于驱动——用ollama ps检查。',
-              '<strong>纯CPU：</strong>3B–4B模型估算10–25 tok/s，1.7B为25–40 tok/s。可在任何地方运行，无需配置。',
+              '<strong>纯CPU：</strong>3B–4B模型估算8–18 tok/s，1.7B为15–30 tok/s。可在任何地方运行，无需配置。',
               '<strong>规则：</strong>CPU速度 ≈ 内存带宽 ÷ 模型文件大小。分别开启和关闭核显测试。'
             ]
           },
@@ -1036,8 +1036,8 @@
             h2: '什么是真正的"快速"？',
             intro: '速度感因任务而异：',
             items: [
-              '<strong>10词/秒以下：</strong>感觉坏掉了。单词一个个出现，有明显停顿。',
-              '<strong>15-25词/秒：</strong>可接受。适合问答和编码帮助。',
+              '<strong>10词/秒以下：</strong>偏慢。单词出现时有明显停顿，适合批量任务。',
+              '<strong>10-25词/秒：</strong>可接受。适合问答和编码帮助。',
               '<strong>30词/秒以上：</strong>流畅。感觉像真正的助手。',
               '<strong>60词/秒以上：</strong>即时。适合实时自动补全。'
             ]
@@ -1091,7 +1091,7 @@
             h2: '常见问题',
             faqs: [
               { q: '什么是低配PC？', a: '没有独立显卡、系统内存为4–16GB的纯CPU机器。包括配备Intel Iris或AMD Radeon集成显卡的笔记本电脑、旧款台式机，以及Intel N100等迷你主机。' },
-              { q: '我可以在完全没有GPU的情况下运行7B级模型吗？', a: '可以——Qwen3 8B（Q4_K_M）在16GB内存、纯CPU下可达8–15 tok/s。它比更小的选项慢，但质量明显更好。若只有8GB内存，建议改用Phi-4-mini（3.8B）。' },
+              { q: '我可以在完全没有GPU的情况下运行7B级模型吗？', a: '可以——Qwen3 8B（Q4_K_M）在16GB内存、纯CPU下可达5–9 tok/s。它比更小的选项慢，但质量明显更好。若只有8GB内存，建议改用Phi-4-mini（3.8B）。' },
               { q: '量化如何影响速度？', a: '较小的量化文件速度大致与文件大小成比例提升，因为CPU速度受内存带宽 ÷ 模型文件大小限制。Q3和Q2的质量损失更大。默认使用Q4_K_M；仅在无法放入内存时才降至Q3。' }
             ]
           },

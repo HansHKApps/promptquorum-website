@@ -19,12 +19,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Best Local LLM Apps for Android: 6 Apps Compared on Real Phones',
     seoTitle: 'Best Android Local LLM Apps: Run Private AI Offline',
     intro:
-      '**In our Galaxy S25 Ultra test, MLC Chat was the fastest Android local LLM app — it uses the Snapdragon Hexagon NPU on the Galaxy S25 Ultra and OnePlus 13 to reach ~40 tokens/sec on Qwen3 1.7B, compared to 8–12 tokens/sec for CPU-only apps on the same device. Its Android APK has had no update since 26 September 2024, so treat it as a speed pick rather than an all-rounder. PocketPal AI is the best-balanced app for most users: it supports any GGUF model, has a polished native UI, and handles Android storage correctly. Ollama via Termux is the power-user path — the full Ollama ecosystem (all models, OpenAI-compatible API, tool use) on your phone, at the cost of a terminal setup. Maid is the open-source purist pick: F-Droid distributed, fully offline, no Play Store dependency, and direct GGUF import. Layla is the beginner-friendly option with a curated model selection. Private AI is aimed at privacy-minded users and keeps setup simple and non-technical. Android users have a critical advantage over iPhone: sideloading, Termux, and the ability to install from F-Droid give access to tools that are simply not available on iOS.** Not every app listed on this page is free (Laria is a paid app), and most of the models are open-weight models that run on the phone; some apps can also connect to cloud services. Six Android apps run large language models entirely offline in 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI. They differ on NPU utilization, model library breadth, and Android integration — and the best choice depends on whether you want speed (MLC Chat with Hexagon NPU), maximum model flexibility (Ollama via Termux), or a polished native UI (Layla or PocketPal AI). This guide compares all six on the Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5), and OnePlus 13 (Snapdragon 8 Elite), covering Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5 inference, Android fragmentation realities, and how each app handles storage, background limits, and the Android share sheet. MemoryAI was added after the main comparison and is not benchmarked. Laria, Mobile LM Server and On Device LLM were added later and are not benchmarked either.',
+      '**In our Galaxy S25 Ultra test, MLC Chat was the fastest Android local LLM app — running on the mobile GPU on the Galaxy S25 Ultra and OnePlus 13, it reached ~40 tokens/sec on Qwen3 1.7B, compared to 8–16 tokens/sec for CPU-only apps on the same device. Its Android APK has had no update since 26 September 2024, so treat it as a speed pick rather than an all-rounder. PocketPal AI is the best-balanced app for most users: it supports any GGUF model, has a polished native UI, and handles Android storage correctly. Ollama via Termux is the power-user path — the full Ollama ecosystem (all models, OpenAI-compatible API, tool use) on your phone, at the cost of a terminal setup. Maid is the open-source purist pick: F-Droid distributed, fully offline, no Play Store dependency, and direct GGUF import. Layla is the beginner-friendly option with a curated model selection. Private AI is aimed at privacy-minded users and keeps setup simple and non-technical. Android users have a critical advantage over iPhone: sideloading, Termux, and the ability to install from F-Droid give access to tools that are simply not available on iOS.** Not every app listed on this page is free (Laria is a paid app), and most of the models are open-weight models that run on the phone; some apps can also connect to cloud services. Six Android apps run large language models entirely offline in 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, and PocketPal AI. They differ on GPU use, model library breadth, and Android integration — and the best choice depends on whether you want speed (MLC Chat on the GPU), maximum model flexibility (Ollama via Termux), or a polished native UI (Layla or PocketPal AI). This guide compares all six on the Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4), and OnePlus 13 (Snapdragon 8 Elite), covering Snapdragon vs MediaTek vs Tensor G4 inference, Android fragmentation realities, and how each app handles storage, background limits, and the Android share sheet. MemoryAI was added after the main comparison and is not benchmarked. Laria, Mobile LM Server and On Device LLM were added later and are not benchmarked either.',
     metaDescription:
       'Run an LLM offline on Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat and Ollama via Termux, compared on S25 Ultra, Pixel 9 Pro and OnePlus 13.',
-    heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-en.webp',
     twitterDescription:
-      'Android local AI on S25 Ultra, Pixel 9 Pro and OnePlus 13: PocketPal AI for most users, Maid for GGUF, Ollama via Termux for power users, MLC Chat for NPU speed (no app update since 2024).',
+      'Android local AI on S25 Ultra, Pixel 9 Pro and OnePlus 13: PocketPal AI for most users, Maid for GGUF, Ollama via Termux for power users, MLC Chat for GPU speed (no app update since 2024).',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -36,10 +35,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
       'Samsung Galaxy S25 Ultra (Snapdragon 8 Elite)',
-      'Pixel 9 Pro (Tensor G5)',
+      'Pixel 9 Pro (Tensor G4)',
       'OnePlus 13 (Snapdragon 8 Elite)',
-      'Snapdragon 8 Elite Hexagon NPU',
-      'Google Tensor G5',
+      'Snapdragon 8 Elite (Adreno GPU)',
+      'Google Tensor G4',
       'MediaTek Dimensity 9400 APU',
     ],
     audience:
@@ -59,23 +58,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Warning: the MLC Chat app has had no update since 26 September 2024 (more than a year ago), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.**',
+      '**PocketPal AI is the best local LLM app for most Android users: any GGUF model, a polished interface and correct storage handling. MLC Chat was the fastest in our Snapdragon 8 Elite test, but ⚠️ it has had no update since 26 September 2024 (over two years), so it may be unmaintained; check before relying on it (APK only, per MLC\'s docs). Six apps are compared on real phones; the other apps further down were not benchmarked.**',
     quickAnswerTop: {
       en: {
         question: 'What is the best app to run local AI on Android in 2026?',
         answer:
-          'In our tests, MLC Chat was fastest on Snapdragon 8 Elite devices (S25 Ultra, OnePlus 13) thanks to Hexagon NPU support (~40 tokens/sec on Qwen3 1.7B), but its Android APK has had no update since 26 September 2024. PocketPal AI is the best overall pick for most users: broad GGUF support, polished UI, and correct Android storage handling. Ollama via Termux gives the full Ollama ecosystem including tool use and an OpenAI-compatible API. On Pixel 9 Pro (Tensor G5), NPU support is limited for third-party apps — MLC Chat and PocketPal AI both run CPU-only there, delivering ~12–18 tokens/sec on Phi-4 Mini.',
+          'In our tests, MLC Chat was fastest on Snapdragon 8 Elite devices (S25 Ultra, OnePlus 13) using the mobile GPU (~40 tokens/sec on Qwen3 1.7B), but its Android APK has had no update since 26 September 2024. PocketPal AI is the best overall pick for most users: broad GGUF support, polished UI, and correct Android storage handling. Ollama via Termux gives the full Ollama ecosystem including tool use and an OpenAI-compatible API. On Pixel 9 Pro (Tensor G4), third-party apps have no NPU path here — MLC Chat and PocketPal AI both run CPU-only there, delivering ~10–18 tokens/sec on Phi-4 Mini.',
         bullets: [
-          'MLC Chat — fastest in our Snapdragon 8 Elite test via Hexagon NPU: ~40 tok/sec (Qwen3 1.7B) on Galaxy S25 Ultra. APK only, no app update since 26 September 2024.',
+          'MLC Chat — fastest in our Snapdragon 8 Elite test on the GPU: ~40 tok/sec (Qwen3 1.7B) on Galaxy S25 Ultra. APK only, no app update since 26 September 2024.',
           'PocketPal AI — best overall: GGUF support, polished UI, correct Android storage, Hugging Face integration.',
           'Ollama via Termux — best for power users: full Ollama ecosystem, tool use, OpenAI-compatible API on device.',
           'Maid — best open-source pick: F-Droid distribution, no Google Play dependency, direct GGUF import via file manager.',
           'Layla — best for beginners: curated model downloads, simple onboarding, no terminal required.',
           'Private AI — aimed at privacy-first users: on-device chat and a simple setup.',
-          'On Tensor G5 (Pixel 9): NPU is not exposed to third-party apps — all six apps run CPU-only, delivering 10–18 tok/sec on Phi-4 Mini.',
+          'On Tensor G4 (Pixel 9): NPU is not exposed to third-party apps — all six apps run CPU-only, delivering 10–18 tok/sec on Phi-4 Mini.',
           'Android advantage: Termux, F-Droid, and sideloading unlock tools unavailable on iOS — Ollama via Termux has no iPhone equivalent.',
         ],
-        updatedDate: '2026-05-08',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
@@ -114,16 +113,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Related Reading', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'The slide deck below covers: 6 Android local LLM apps compared on 3 real phones (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), a speed comparison table (MLC Chat ~40 tok/sec with Snapdragon Hexagon NPU, PocketPal AI ~16 tok/sec), chipset comparison (Snapdragon 8 Elite vs Tensor G5 vs MediaTek Dimensity 9400), app selection guide by use case, Android background-kill workarounds, and 6 common mistakes to avoid. Download the PDF as an Android local AI reference card.',
+    gammaDescription: 'The slide deck below covers: 6 Android local LLM apps compared on 3 real phones (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), a speed comparison table (MLC Chat ~40 tok/sec on the Snapdragon GPU, PocketPal AI ~16 tok/sec), chipset comparison (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), app selection guide by use case, Android background-kill workarounds, and 6 common mistakes to avoid. Download the PDF as an Android local AI reference card.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat was the speed leader in our Snapdragon 8 Elite test.** The Hexagon NPU delivers ~40 tok/sec on Qwen3 1.7B and ~22 tok/sec on Phi-4 Mini on the Galaxy S25 Ultra — 3–4× faster than CPU-only apps on the same hardware. The app itself has had no update since 26 September 2024.',
+          '**MLC Chat was the speed leader in our Snapdragon 8 Elite test.** Running on the GPU, it delivered ~40 tok/sec on Qwen3 1.7B and ~22 tok/sec on Phi-4 Mini on the Galaxy S25 Ultra — on Phi-4 Mini that is about 1.6–2.2× the speed of the CPU-only apps on the same hardware. The app itself has had no update since 26 September 2024.',
           '**PocketPal AI is the best all-around pick for most Android users.** It supports the full GGUF ecosystem, integrates with Hugging Face for model downloads, handles Android storage correctly, and has the most polished mobile-native UI among the six apps.',
           '**Ollama via Termux puts the full Ollama ecosystem and an OpenAI-compatible local API on Android.** It is not the only app here with a local API (Mobile LM Server and On Device LLM list one too), but it is the route with the whole Ollama model library and tool use.',
-          '**Tensor G5 (Pixel 9 Pro) does not expose its NPU to third-party apps.** All six apps run CPU-only on Pixel 9 Pro, delivering 10–18 tok/sec on Phi-4 Mini — slower than the equivalent Snapdragon 8 Elite result.',
+          '**Tensor G4 (Pixel 9 Pro) does not expose its NPU to third-party apps.** All six apps run CPU-only on Pixel 9 Pro, delivering 10–18 tok/sec on Phi-4 Mini — slower than the equivalent Snapdragon 8 Elite result.',
           '**Maid is the F-Droid / de-Googled pick.** No Play Store dependency, no Google account required, and direct GGUF import from the file manager. The best choice for Android users who avoid Google services.',
           '**MemoryAI is the pick for documents, a memory you can edit, or a child using the phone (added after the benchmarks, so not measured here).** It is free and offline, adds a PIN-locked Kid Mode and GGUF import, is closed source, and Google Play lists build 1.0.89.',
           '**Laria is the paid pick for local models and cloud endpoints in one app (added after the benchmarks, so not measured here).** It is closed source and costs $3.99 on the US store (December 13, 2026), and the developer\'s page shows explicit sample content.',
@@ -138,12 +137,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Quick Facts',
         items: [
-          '**Test devices:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G5, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Chipset families tested:** Snapdragon 8 Elite (Hexagon NPU), Tensor G5 (NPU not exposed to third-party apps), MediaTek Dimensity 9400 (APU specs covered; not a test device).',
+          '**Test devices:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
+          '**Chipset families tested:** Snapdragon 8 Elite, Tensor G4 (NPU not exposed to third-party apps), MediaTek Dimensity 9400 (APU specs covered; not a test device).',
           '**Best model for 12 GB Android:** Phi-4 Mini (3.8B, ~2.7 GB at Q4_K_M) — runs on all six apps on all three test phones.',
           '**Best model for 8 GB Android:** Qwen3 1.7B or SmolLM2 1.7B — runs on all apps; Gemma 3 1B for very constrained devices.',
           '**Minimum RAM for 3B models:** 6 GB device RAM. Below 6 GB, stick to 1.7B models.',
-          '**Tokens/sec on S25 Ultra (Phi-4 Mini):** MLC Chat ~22 tok/sec (NPU), PocketPal AI ~16 tok/sec (CPU/Vulkan), Maid ~18 tok/sec (Vulkan), Layla ~14 tok/sec (CPU), Private AI ~13 tok/sec (CPU), Ollama Termux ~10 tok/sec (CPU).',
+          '**Tokens/sec on S25 Ultra (Phi-4 Mini):** MLC Chat ~22 tok/sec (GPU), PocketPal AI ~16 tok/sec (CPU/Vulkan), Maid ~18 tok/sec (Vulkan), Layla ~14 tok/sec (CPU), Private AI ~13 tok/sec (CPU), Ollama Termux ~10 tok/sec (CPU).',
           '**Play Store vs F-Droid:** Layla, PocketPal AI, and Private AI are on Google Play. MLC Chat is an APK download linked in MLC\'s Android docs. Maid is primarily on F-Droid. Ollama via Termux requires Termux from F-Droid.',
           '**Share sheet integration (Android):** Only PocketPal AI and Layla handle Android share sheet input natively.',
           '**Just want a quick "which app to install" answer?** See the [Android local LLM quick picks](/prompt-bites/best-local-llm-apps-android) — MLC Chat, Pocketpal, and Termux + Ollama compared without the benchmarks.',
@@ -153,27 +152,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'Comparison Table',
         content:
-          '**Token speeds measured on Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) running Phi-4 Mini at Q4_K_M quantization.** NPU utilization varies by app — MLC Chat is the only app with verified Hexagon NPU support.',
-                  image: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-en.webp',
-          imageCaption: 'MLC Chat reaches 22 tok/sec on Phi-4 Mini via Snapdragon Hexagon NPU, fastest of 6 Android LLM apps tested.',
+          '**Token speeds measured on Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) running Phi-4 Mini at Q4_K_M quantization.** None of the six apps uses the NPU; MLC\'s Android docs describe GPU execution for MLC Chat.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'In our S25 Ultra test, MLC Chat led Android local LLM speed thanks to Snapdragon Hexagon NPU support, reaching ~22 tok/sec on Phi-4 Mini and ~40 tok/sec on Qwen3 1.7B on the Galaxy S25 Ultra — 2–3× faster than CPU-only alternatives on the same hardware — but its Android APK has had no update since 26 September 2024.',
+            text: 'In our S25 Ultra test, MLC Chat led Android local LLM speed running on the Snapdragon GPU, reaching ~22 tok/sec on Phi-4 Mini and ~40 tok/sec on Qwen3 1.7B on the Galaxy S25 Ultra — about 1.6–2.2× the Phi-4 Mini speed of the CPU-only apps on the same hardware — but its Android APK has had no update since 26 September 2024.',
           },
         ],
         columns: ['App', 'Tokens/sec (S25 Ultra, Phi-4 Mini)', 'NPU support', 'Best for'],
         rows: [
           {
             'App': '[MLC Chat](https://llm.mlc.ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~22 tok/sec (NPU path)',
-            'NPU support': 'Yes — Hexagon NPU on Snapdragon 8 Elite',
+            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~22 tok/sec (GPU)',
+            'NPU support': 'No (GPU)',
             'Best for': 'Speed-first users on Snapdragon phones',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
             'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~18 tok/sec (Vulkan GPU)',
-            'NPU support': 'Partial — Vulkan GPU, no dedicated NPU path',
+            'NPU support': 'No (GPU via Vulkan)',
             'Best for': 'Open-source / F-Droid users, full GGUF access',
           },
           {
@@ -197,7 +194,7 @@ snippetBlocks: [
           {
             'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
             'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~16 tok/sec (CPU/Vulkan)',
-            'NPU support': 'Partial — Vulkan GPU on compatible devices',
+            'NPU support': 'No (GPU via Vulkan)',
             'Best for': 'Most users — best UI + full GGUF ecosystem',
           },
           {
@@ -228,7 +225,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'On Pixel 9 Pro (Tensor G5), remove MLC Chat from the top — all six apps run CPU-only there, and PocketPal AI and Maid pull ahead on UI quality. The NPU advantage disappears entirely on Tensor G5 for third-party inference apps.',
+            text: 'On Pixel 9 Pro (Tensor G4), remove MLC Chat from the top — all six apps run CPU-only there, and PocketPal AI and Maid pull ahead on UI quality. MLC Chat\'s speed lead does not carry over to Tensor G4 in our figures.',
           },
           {
             type: 'warning',
@@ -249,8 +246,8 @@ snippetBlocks: [
         ],
         items: [
           '**Snapdragon 8 Elite phone (S25 Ultra, OnePlus 13):** Start with MLC Chat only if you accept a sideloaded APK with no update since September 2024; otherwise start with PocketPal AI. If you need models not in MLC Chat\'s library, add PocketPal AI as your second app — it covers the full GGUF ecosystem with Vulkan-accelerated inference.',
-          '**Pixel 9 Pro (Tensor G5):** NPU advantage disappears — PocketPal AI is the top pick for UI quality and model breadth. MLC Chat drops to CPU-only on Tensor G5, removing its speed advantage.',
-          '**Any Android, customization-first:** Ollama via Termux + a chat front-end (Alpaca, Open WebUI in Chrome) is the most capable setup. Requires ~30 minutes of terminal work but gives OpenAI-compatible API, tool use, and access to the full Ollama model library.',
+          '**Pixel 9 Pro (Tensor G4):** MLC Chat\'s speed lead disappears — PocketPal AI is the top pick for UI quality and model breadth. MLC Chat drops to CPU-only on Tensor G4, removing its speed advantage.',
+          '**Any Android, customization-first:** Ollama via Termux + a chat front-end that connects to the local Ollama server is the most capable setup. Requires ~30 minutes of terminal work but gives OpenAI-compatible API, tool use, and access to the full Ollama model library.',
           '**De-Googled / privacy phone:** Maid from F-Droid. Works on GrapheneOS, CalyxOS, and other de-Googled builds. No Play Services dependency.',
           '**Documents, a memory you can edit, or a child using the phone:** MemoryAI (added after the benchmarks, not measured here). Free and offline, with a PIN-locked Kid Mode; the stores list 4 GB+ RAM.',
           '**Local models and cloud endpoints in one paid app:** Laria (added after the benchmarks, not measured here). Read its content and age-rating notes first.',
@@ -270,13 +267,11 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Chipset Comparison: Snapdragon vs MediaTek vs Tensor',
         content:
-          '**Snapdragon 8 Elite is the most capable chipset for local LLM inference on Android in 2026 — its Hexagon NPU is the only mobile NPU with verified support in MLC Chat.** Tensor G5 and MediaTek Dimensity 9400 run all six apps in CPU or Vulkan-GPU mode only.',
-                  image: '/images/best-local-llm-apps-android-2026-chipset-npu-hero-en.webp',
-          imageCaption: 'Snapdragon 8 Elite\'s exposed Hexagon NPU runs Phi-4 Mini at 22 tok/sec; Tensor G5\'s CPU-only path manages 10-18.',
+          '**Snapdragon 8 Elite is the most capable chipset for local LLM inference on Android in 2026 — MLC Chat running on its GPU was the fastest result in our test.** Tensor G4 and MediaTek Dimensity 9400 run all six apps in CPU or Vulkan-GPU mode only.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'The Snapdragon 8 Elite\'s Hexagon NPU delivers 2–3× faster inference than CPU-only execution on Android in 2026, but only MLC Chat exposes this advantage — all other apps fall back to CPU or Vulkan GPU on all chipsets.',
+            text: 'On the Snapdragon 8 Elite, MLC Chat running on the GPU reached about 1.6–2.2× the Phi-4 Mini speed of the CPU-only apps; none of the six apps uses the NPU.',
           },
         ],
         columns: ['Chipset', 'Found in', 'NPU for third-party apps', 'Best inference path', 'Phi-4 Mini speed (est.)'],
@@ -284,16 +279,16 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Found in': 'Galaxy S25 series, OnePlus 13, Xiaomi 15 Pro',
-            'NPU for third-party apps': 'Yes — Hexagon NPU via MLCC (MLC Chat only)',
-            'Best inference path': 'Hexagon NPU (MLC Chat) or Vulkan GPU (Maid, PocketPal)',
-            'Phi-4 Mini speed (est.)': '~22 tok/sec (NPU) / ~16–18 tok/sec (Vulkan)',
+            'NPU for third-party apps': 'Not used by the six apps',
+            'Best inference path': 'GPU (MLC Chat) or Vulkan GPU (Maid, PocketPal)',
+            'Phi-4 Mini speed (est.)': '~22 tok/sec (MLC Chat, GPU) / ~16–18 tok/sec (Vulkan)',
           },
           {
-            'Chipset': 'Google Tensor G5',
+            'Chipset': 'Google Tensor G4',
             'Found in': 'Pixel 9 series',
             'NPU for third-party apps': 'No — Google reserves NPU for Google apps',
             'Best inference path': 'CPU (all apps run CPU-only)',
-            'Phi-4 Mini speed (est.)': '~12–15 tok/sec (CPU)',
+            'Phi-4 Mini speed (est.)': '~10–18 tok/sec (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
@@ -305,7 +300,7 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Found in': 'Galaxy S24 series, OnePlus 12',
-            'NPU for third-party apps': 'Partial — Hexagon older generation, MLC Chat support limited',
+            'NPU for third-party apps': 'Not used by the six apps',
             'Best inference path': 'Vulkan GPU or CPU',
             'Phi-4 Mini speed (est.)': '~12–15 tok/sec (Vulkan)',
           },
@@ -313,7 +308,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Do not assume Google\'s Tensor G5 NPU benefits local LLM apps. Google\'s NPU is reserved for first-party ML services (Google Translate, Recorder, photos processing). Third-party inference apps including all six in this guide run CPU-only on every Pixel phone. The Pixel 9 Pro\'s 16 GB RAM is its real advantage — more headroom for larger models, not faster inference.',
+            text: 'Do not assume Google\'s Tensor G4 NPU benefits local LLM apps. Google\'s NPU is reserved for first-party ML services (Google Translate, Recorder, photos processing). Third-party inference apps including all six in this guide run CPU-only on every Pixel phone. The Pixel 9 Pro\'s 16 GB RAM is its real advantage — more headroom for larger models, not faster inference.',
           },
           {
             type: 'tip',
@@ -325,10 +320,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Warning: the MLC Chat app has had no update since 26 September 2024 (more than a year ago), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.** **MLC Chat (Machine Learning Compilation Chat) was the fastest Android local LLM app in our Snapdragon 8 Elite test.** Developed by the MLC AI team, it compiles models using the MLCC framework which directly addresses the Snapdragon Hexagon NPU — an optimization path unavailable to apps using llama.cpp or generic Vulkan backends.',
+          '**⚠️ Warning: the MLC Chat app has had no update since 26 September 2024 (over two years ago), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.** **MLC Chat (Machine Learning Compilation Chat) was the fastest Android local LLM app in our Snapdragon 8 Elite test.** Developed by the MLC AI team, it compiles models using the MLCC framework and runs them on the phone\'s GPU; its Android docs do not describe NPU use.',
         items: [
           '**Model library:** Curated — MLC Chat ships a set of pre-compiled models optimized for mobile (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). Custom model import is available but requires the MLC compile toolchain — not a casual one-tap process.',
-          '**NPU utilization:** Verified Hexagon NPU support on Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Benchmarked at ~40 tok/sec for Qwen3 1.7B and ~22 tok/sec for Phi-4 Mini on the S25 Ultra — compared to ~12–16 tok/sec CPU-only on the same hardware.',
+          '**GPU use:** Runs on the mobile GPU, per MLC\'s Android docs; no NPU path is documented. Benchmarked at ~40 tok/sec for Qwen3 1.7B and ~22 tok/sec for Phi-4 Mini on the S25 Ultra — compared to ~8–16 tok/sec CPU-only on the same hardware.',
           '**UI quality:** Clean, functional, minimal. Chat interface only — no system prompt editor, no character cards, no multi-model switching. Suited for focused chat tasks, not power-user configuration.',
           '**Android share sheet:** Not supported. Cannot receive text from other apps via the standard share sheet.',
           '**Offline reliability:** Excellent. Once a model is compiled and cached, MLC Chat does not need a network connection to chat. Background process is stable compared to some llama.cpp-based apps.',
@@ -349,7 +344,7 @@ snippetBlocks: [
           '**Maid is the fully open-source, F-Droid-first Android local LLM app — built with Flutter, using llama.cpp as its inference backend, and distributed without Google Play dependency.** It supports direct GGUF import from the file manager, Vulkan GPU acceleration on compatible devices, and runs on de-Googled Android builds (GrapheneOS, CalyxOS).',
         items: [
           '**Model library:** Unrestricted. Any GGUF model file can be imported via Android\'s file manager or downloaded via URL. This includes models not on Hugging Face or not in curated app libraries.',
-          '**NPU utilization:** Vulkan GPU path on compatible devices — not dedicated NPU. On Snapdragon 8 Elite, Vulkan delivers ~18 tok/sec for Phi-4 Mini, compared to ~22 tok/sec with MLC Chat\'s NPU path. No Hexagon NPU access.',
+          '**NPU utilization:** Vulkan GPU path on compatible devices — not an NPU. On Snapdragon 8 Elite, Vulkan delivers ~18 tok/sec for Phi-4 Mini, compared to ~22 tok/sec with MLC Chat.',
           '**UI quality:** Functional but less polished than PocketPal AI or Layla. System prompt editor, temperature controls, and basic chat history management are present. Character-card support is limited.',
           '**Android share sheet:** Not supported.',
           '**Offline reliability:** Excellent — llama.cpp-based inference is stable. Background limits from OEM ROMs (Samsung, OnePlus) still apply.',
@@ -370,7 +365,7 @@ snippetBlocks: [
           '**Layla is the most beginner-accessible Android local LLM app — it abstracts model management behind a curated download flow, requires no terminal, and presents a polished chat interface without exposing inference settings.** The trade-off is a smaller model selection and CPU-only inference.',
         items: [
           '**Model library:** Curated, smaller set. Layla provides a managed download experience — select a model from the in-app library and it downloads and configures automatically. Custom GGUF import is not a primary feature.',
-          '**NPU utilization:** CPU path only — no Vulkan GPU or Hexagon NPU. This makes Layla the slowest of the six on Snapdragon 8 Elite (~14 tok/sec for Phi-4 Mini) but consistent across all Android chipsets.',
+          '**NPU utilization:** CPU path only — no GPU or NPU. This puts Layla behind the GPU-based apps on Snapdragon 8 Elite (~14 tok/sec for Phi-4 Mini), though ahead of Private AI and Ollama, and consistent across all Android chipsets.',
           '**UI quality:** Highest of the six apps for first-time users. Chat-focused interface with clear conversation management, no settings overload, and smooth model switching.',
           '**Android share sheet:** Supported — Layla can receive text from other apps via the Android share sheet, making it one of two apps in this guide that integrate into the standard Android sharing workflow.',
           '**Offline reliability:** Good. Fully offline once model is downloaded. Less susceptible to background kills because it is not running a local server process (unlike Ollama via Termux).',
@@ -399,11 +394,11 @@ snippetBlocks: [
         ],
         items: [
           '**Model library:** Unlimited — the full Ollama model library is available via `ollama pull [model-name]`. This is the widest model access of any app in this guide.',
-          '**NPU utilization:** CPU-only in the standard Ollama ARM64 build. No Vulkan GPU or Hexagon NPU support in the standard Termux configuration. This makes Ollama the slowest in raw tok/sec (~10 tok/sec for Phi-4 Mini on S25 Ultra).',
+          '**NPU utilization:** CPU-only in the standard Ollama ARM64 build. No Vulkan GPU or NPU support in the standard Termux configuration. This makes Ollama the slowest in raw tok/sec (~10 tok/sec for Phi-4 Mini on S25 Ultra).',
           '**Tool use and function calling:** Supported — Ollama on Android handles tool use the same way it does on desktop. Connect any tool-use-capable frontend to localhost:11434.',
           '**Android share sheet:** Not directly supported. Workaround: use Termux:Widget shortcut to pipe clipboard content to `ollama run [model]`.',
           '**Background reliability:** Problematic on Samsung and OnePlus without battery optimization whitelist. Create a Termux:Widget shortcut for `ollama serve` and lock Termux in the recent apps tray. Samsung One UI requires explicitly disabling "Sleeping Apps" for Termux.',
-          '**Install path:** Termux from F-Droid, then the Ollama install script via curl.',
+          '**Install path:** Termux from F-Droid, then `pkg install ollama`.',
         ],
         callouts: [
           {
@@ -444,7 +439,7 @@ snippetBlocks: [
           '**PocketPal AI is the best all-around Android local LLM app for most users in 2026.** It combines the full GGUF model ecosystem (any model from Hugging Face), Vulkan GPU acceleration, the most polished native mobile UI of the six apps, direct Android share sheet support, and correct handling of Android storage — a combination no other single app in this guide matches.',
         items: [
           '**Model library:** Full GGUF ecosystem — browse and download directly from Hugging Face inside the app, or import local GGUF files. This covers the same breadth as Maid while adding a curated discovery interface.',
-          '**NPU utilization:** Vulkan GPU path on compatible devices. On Snapdragon 8 Elite, delivers ~16 tok/sec on Phi-4 Mini — behind MLC Chat\'s NPU path (~22 tok/sec) but ahead of all CPU-only apps on the same device.',
+          '**NPU utilization:** Vulkan GPU path on compatible devices. On Snapdragon 8 Elite, delivers ~16 tok/sec on Phi-4 Mini — behind MLC Chat (~22 tok/sec) but ahead of all CPU-only apps on the same device.',
           '**UI quality:** Best native mobile UI of the six apps. Gesture navigation, conversation management, system prompt editor, model benchmarking, and a per-model settings panel. Built with React Native + llama.rn.',
           '**Android share sheet:** Supported — PocketPal AI and Layla are the only two apps in this guide that integrate into Android\'s share sheet. Select text in any app → Share → PocketPal AI.',
           '**Offline reliability:** Excellent. No background server process (unlike Ollama via Termux) — inference runs in-process, avoiding Android background-kill issues that affect server-based approaches.',
@@ -579,7 +574,7 @@ snippetBlocks: [
           '**Prefy is a multi-model agent workspace whose Android version is a signed APK or a web app in Chrome, alongside apps for Mac, Windows and Linux.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
         items: [
           '**What it does:** The maker describes agents that share one editable memory, 40+ connectors and approval steps before they send, book or pay, synced with the desktop apps and a Telegram bot. We did not verify any of this.',
-          '**Models:** The phone app is a client of the workspace. The maker lists Claude, Codex, Gemini, Grok, Cursor and local Ollama as providers and describes Ollama for desktop and Linux setups, so running a model on the phone itself is not documented.',
+          '**Models:** The phone app is a client of the workspace. The maker lists Claude, Codex, Gemini, Grok, Cursor (renamed Grok Build) and local Ollama as providers and describes Ollama for desktop and Linux setups, so running a model on the phone itself is not documented.',
           '**Requirements and price:** Android 11+ per the maker (package com.prefy.app). Prefy is in a closed beta with 100 starter messages; public prices follow after the beta.',
           '**Privacy and licence:** The privacy policy names Dear Innovations OÜ in Estonia and says prompts go to the AI provider you choose. No public source code was found for the app (the MIT repository on GitHub holds reference documents), and whether prompts for local models pass through Prefy\'s servers is not stated.',
           '**Install path:** Signed APK from prefy.com/download/android or the web app at cloud.prefy.com; the download page links no Google Play listing. The newest changelog entry is dated 13 December 2026.',
@@ -807,10 +802,10 @@ snippetBlocks: [
         title: 'Common Mistakes',
         content: '**Most failures with Android local LLM apps come from four avoidable mistakes.**',
         items: [
-          '**Installing Termux from the Play Store.** The Play Store version of Termux is outdated (Termux stopped updating it in 2020). The current maintained build is on F-Droid. `pkg install curl` and the Ollama install script both fail on the Play Store Termux version.',
-          '**Expecting NPU speed on a Pixel phone.** Google\'s Tensor G5 NPU is not accessible to third-party apps. All six apps run CPU-only on every Pixel model. MLC Chat\'s NPU advantage applies only to Snapdragon 8 Elite and does not transfer to Pixel.',
+          '**Installing Termux from the Play Store.** The Play Store version of Termux is outdated (Termux stopped updating it in 2020). The current maintained build is on F-Droid. `pkg install curl` and `pkg install ollama` both fail on the Play Store Termux version.',
+          '**Expecting Snapdragon speeds on a Pixel phone.** Google\'s Tensor G4 NPU is not accessible to third-party apps. All six apps run CPU-only on every Pixel model. MLC Chat\'s speed lead was measured on Snapdragon 8 Elite and does not transfer to Pixel.',
           '**Skipping battery optimization whitelist on Samsung.** Galaxy phones kill background processes aggressively. A generation that takes more than 90 seconds will likely be interrupted by the background-kill policy unless Termux or the LLM app is explicitly whitelisted.',
-          '**Downloading models too large for the device.** A 7B Q4_K_M model (~4.7 GB) requires ~6 GB of available RAM. On a 12 GB phone with system overhead, this is tight. On an 8 GB phone, it will OOM-kill the app mid-generation. Use Phi-4 Mini (3.8B, ~2.7 GB) for 8–10 GB devices and Qwen3 1.7B (~1.1 GB) for anything below.',
+          '**Downloading models too large for the device.** A 7B Q4_K_M model (~4.7 GB) requires ~6 GB of available RAM. On a 12 GB phone with system overhead, this is tight. On an 8 GB phone, it will OOM-kill the app mid-generation. Use Phi-4 Mini (3.8B, ~2.7 GB) on 10–12 GB devices; on 8 GB it is tight, so use Qwen3 1.7B (~1.1 GB) there and below.',
           '**Assuming storage in Downloads is accessible.** Most local LLM apps store model files in private app storage (`/data/user/0/[app-package]/`), which is not browsable from the file manager without root. If you download a GGUF to the Downloads folder expecting the app to find it, it will not — use the app\'s built-in import function or point to the correct path in settings.',
           '**Running two inference apps simultaneously.** Each app loads the model into RAM. Two 3B models on a 12 GB phone leaves ~5 GB for the OS, which triggers kills. If you use both MLC Chat and PocketPal AI, close one before opening the other.',
         ],
@@ -824,9 +819,9 @@ snippetBlocks: [
           'PocketPal AI GitHub — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)',
           'Ollama official documentation — [ollama.com](https://ollama.com)',
           'Termux official documentation — [wiki.termux.com](https://wiki.termux.com)',
-          'Snapdragon 8 Elite Hexagon NPU technical documentation — Qualcomm Developer Network',
+          'Snapdragon 8 Elite technical documentation — Qualcomm Developer Network',
           'MediaTek Dimensity 9400 APU specifications — MediaTek product page',
-          'Google Tensor G5 chip overview — Google hardware documentation',
+          'Google Tensor G4 chip overview — Google hardware documentation',
           'Android battery optimization and background process limits — Android developer documentation',
         ],
       },
@@ -836,15 +831,15 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Can a Pixel 9 Pro run a 7B model?',
-            a: 'Yes, the Pixel 9 Pro has 16 GB RAM — enough headroom to run a 7B Q4_K_M model (~4.7 GB model weight) with system RAM still available. Speed is ~8–10 tok/sec at that size (CPU-only on Tensor G5). Use PocketPal AI or Maid with a 7B GGUF for this use case. For real-time conversation speed, stick to Phi-4 Mini (3.8B, ~14 tok/sec) on the Pixel 9 Pro.',
+            a: 'Yes, the Pixel 9 Pro has 16 GB RAM — enough headroom to run a 7B Q4_K_M model (~4.7 GB model weight) with system RAM still available. Speed is ~8–10 tok/sec at that size (CPU-only on Tensor G4). Use PocketPal AI or Maid with a 7B GGUF for this use case. For real-time conversation speed, stick to Phi-4 Mini (3.8B, ~10–18 tok/sec) on the Pixel 9 Pro.',
           },
           {
             q: 'Do these apps use the Snapdragon NPU?',
-            a: 'Only MLC Chat uses the Snapdragon Hexagon NPU, and only on Snapdragon 8 Elite devices (Galaxy S25 series, OnePlus 13). The other five apps use CPU or Vulkan GPU. The Hexagon NPU delivers 2–3× faster inference in MLC Chat compared to the CPU path on the same device.',
+            a: 'No. None of the six apps uses the NPU here. MLC Chat runs on the mobile GPU (per MLC\'s Android docs), Maid and PocketPal AI use the Vulkan GPU or CPU, and the rest use the CPU.',
           },
           {
             q: 'Can I run local AI on a Samsung Galaxy S22?',
-            a: 'Yes, on 8 GB RAM variants. The Galaxy S22 runs Snapdragon 8 Gen 1 (or Exynos 2200 in some regions). PocketPal AI and Maid with Qwen3 1.7B or SmolLM2 1.7B work at ~8–12 tok/sec. Phi-4 Mini (3.8B) is feasible but tight on 8 GB RAM — close all other apps first. MLC Chat\'s NPU path is not verified on Snapdragon 8 Gen 1.',
+            a: 'Yes, on 8 GB RAM variants. The Galaxy S22 runs Snapdragon 8 Gen 1 (or Exynos 2200 in some regions). PocketPal AI and Maid with Qwen3 1.7B or SmolLM2 1.7B work at ~8–12 tok/sec. Phi-4 Mini (3.8B) is feasible but tight on 8 GB RAM — close all other apps first. MLC\'s demo APK is built for the Snapdragon 8 Gen 2, so MLC Chat is not verified on Snapdragon 8 Gen 1.',
           },
           {
             q: 'Do I need to root my phone for local AI?',
@@ -872,7 +867,7 @@ snippetBlocks: [
           },
           {
             q: 'Can I run multiple models simultaneously?',
-            a: 'Only if your device has enough RAM for both models plus the Android OS overhead. On a 16 GB Pixel 9 Pro: two Phi-4 Mini models (2.7 GB each) leave ~10 GB for the OS — technically feasible but very tight. In practice, close one app before launching the other. Ollama via Termux supports model switching with a single `ollama serve` process, loading one model at a time.',
+            a: 'Only if your device has enough RAM for both models plus the Android OS overhead. On a 16 GB Pixel 9 Pro: two Phi-4 Mini models (2.7 GB each) leave about 10 GB for Android and other apps, so they fit, although Android may still stop background apps. Closing one app before opening the other is the safer choice. Ollama via Termux supports model switching with a single `ollama serve` process, loading one model at a time.',
           },
           {
             q: 'Do any of these apps work on iPhone too?',
@@ -936,14 +931,13 @@ snippetBlocks: [
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
     title: 'Beste lokale LLM-Apps für Android 2026: 6 Apps im Vergleich auf echten Telefonen',
-    seoTitle: 'Lokale LLMs auf Android 2026: NPU-Speed, GGUF & Setup-Leitfaden',
+    seoTitle: 'Lokale LLMs auf Android 2026: GPU-Speed, GGUF & Setup-Leitfaden',
     intro:
-      '**In unserem Test auf dem Galaxy S25 Ultra war MLC Chat die schnellste Android-App für lokale LLMs — sie nutzt die Snapdragon Hexagon NPU auf dem Galaxy S25 Ultra und OnePlus 13, um ~40 Token/Sek. auf Qwen3 1,7B zu erreichen, im Vergleich zu 8–12 Token/Sek. für reine CPU-Apps auf derselben Hardware. Das Android-APK hat seit dem 26. September 2024 kein Update erhalten; betrachten Sie MLC Chat daher als Tempo-Wahl, nicht als Allrounder. PocketPal AI ist die beste ausgewogene App für die meisten Nutzer: sie unterstützt jedes GGUF-Modell, hat ein poliertes natives UI und handhabt Android-Speicher korrekt. Ollama via Termux ist der Power-User-Weg — das vollständige Ollama-Ökosystem (alle Modelle, OpenAI-kompatibler API, Tool Use) auf Ihrem Telefon, auf Kosten einer Terminal-Einrichtung. Maid ist die puristische Open-Source-Wahl: über F-Droid verteilt, vollständig offline, keine Play Store-Abhängigkeit und direkter GGUF-Import. Layla ist die anfängerfreundliche Option mit kuratierter Modellauswahl. Private AI richtet sich an datenschutzbewusste Nutzer und hält die Einrichtung einfach und untechnisch. Android-Benutzer haben einen kritischen Vorteil gegenüber dem iPhone: Sideloading, Termux und die Möglichkeit, Apps von F-Droid zu installieren, geben Zugang zu Tools, die auf iOS einfach nicht verfügbar sind.** Sechs Android-Apps führen große Sprachmodelle 2026 vollständig offline aus: MLC Chat, Maid, Layla, Ollama via Termux, Private AI und PocketPal AI. Sie unterscheiden sich in NPU-Nutzung, Modellbibliotheksbreite und Android-Integration — und die beste Wahl hängt davon ab, ob Sie Geschwindigkeit wünschen (MLC Chat mit Hexagon NPU), maximale Modellflexibilität (Ollama via Termux) oder ein poliertes natives UI (Layla oder PocketPal AI). Dieser Leitfaden vergleicht alle sechs auf dem Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) und OnePlus 13 (Snapdragon 8 Elite) und behandelt Snapdragon Hexagon NPU vs. MediaTek APU vs. Tensor G5 Inferenz, Android-Fragmentierungsrealitäten und wie jede App Speicher, Hintergrundlimits und das Android Share Sheet handhabt. MemoryAI wurde nach dem Hauptvergleich ergänzt und nicht gemessen. Laria, Mobile LM Server und On Device LLM wurden später ergänzt und ebenfalls nicht gemessen.',
+      '**In unserem Test auf dem Galaxy S25 Ultra war MLC Chat die schnellste Android-App für lokale LLMs — sie läuft auf dem Galaxy S25 Ultra und OnePlus 13 auf der mobilen GPU, um ~40 Token/Sek. auf Qwen3 1,7B zu erreichen, im Vergleich zu 8–16 Token/Sek. für reine CPU-Apps auf derselben Hardware. Das Android-APK hat seit dem 26. September 2024 kein Update erhalten; betrachten Sie MLC Chat daher als Tempo-Wahl, nicht als Allrounder. PocketPal AI ist die beste ausgewogene App für die meisten Nutzer: sie unterstützt jedes GGUF-Modell, hat ein poliertes natives UI und handhabt Android-Speicher korrekt. Ollama via Termux ist der Power-User-Weg — das vollständige Ollama-Ökosystem (alle Modelle, OpenAI-kompatibler API, Tool Use) auf Ihrem Telefon, auf Kosten einer Terminal-Einrichtung. Maid ist die puristische Open-Source-Wahl: über F-Droid verteilt, vollständig offline, keine Play Store-Abhängigkeit und direkter GGUF-Import. Layla ist die anfängerfreundliche Option mit kuratierter Modellauswahl. Private AI richtet sich an datenschutzbewusste Nutzer und hält die Einrichtung einfach und untechnisch. Android-Benutzer haben einen kritischen Vorteil gegenüber dem iPhone: Sideloading, Termux und die Möglichkeit, Apps von F-Droid zu installieren, geben Zugang zu Tools, die auf iOS einfach nicht verfügbar sind.** Sechs Android-Apps führen große Sprachmodelle 2026 vollständig offline aus: MLC Chat, Maid, Layla, Ollama via Termux, Private AI und PocketPal AI. Sie unterscheiden sich in der GPU-Nutzung, Modellbibliotheksbreite und Android-Integration — und die beste Wahl hängt davon ab, ob Sie Geschwindigkeit wünschen (MLC Chat auf der GPU), maximale Modellflexibilität (Ollama via Termux) oder ein poliertes natives UI (Layla oder PocketPal AI). Dieser Leitfaden vergleicht alle sechs auf dem Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4) und OnePlus 13 (Snapdragon 8 Elite) und behandelt Snapdragon vs. MediaTek APU vs. Tensor G4 Inferenz, Android-Fragmentierungsrealitäten und wie jede App Speicher, Hintergrundlimits und das Android Share Sheet handhabt. MemoryAI wurde nach dem Hauptvergleich ergänzt und nicht gemessen. Laria, Mobile LM Server und On Device LLM wurden später ergänzt und ebenfalls nicht gemessen.',
     metaDescription:
-      'Wie lokale LLMs wirklich auf Android laufen — Benchmarks auf S25 Ultra, Pixel 9 Pro, OnePlus 13. NPU-Geschwindigkeit, GGUF-Support, RAM-Limits. 6 Apps verglichen.',
-    heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-de.webp',
+      'Wie lokale LLMs wirklich auf Android laufen — Benchmarks auf S25 Ultra, Pixel 9 Pro, OnePlus 13. GPU-Geschwindigkeit, GGUF-Support, RAM-Limits. 6 Apps verglichen.',
     twitterDescription:
-      'Android lokale KI 2026: MLC Chat erreicht ~40 Token/Sek. mit Snapdragon Hexagon NPU. Maid bietet vollständigen GGUF-Zugriff. Ollama via Termux ist der Power-User-Weg. Vollständiger 6-App-Vergleich auf S25 Ultra, Pixel 9 Pro, OnePlus 13.',
+      'Android lokale KI 2026: MLC Chat erreicht ~40 Token/Sek. auf der Snapdragon-GPU. Maid bietet vollständigen GGUF-Zugriff. Ollama via Termux ist der Power-User-Weg. Vollständiger 6-App-Vergleich auf S25 Ultra, Pixel 9 Pro, OnePlus 13.',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -955,10 +949,10 @@ snippetBlocks: [
     ],
     current_hardware_mentioned: [
       'Samsung Galaxy S25 Ultra (Snapdragon 8 Elite)',
-      'Pixel 9 Pro (Tensor G5)',
+      'Pixel 9 Pro (Tensor G4)',
       'OnePlus 13 (Snapdragon 8 Elite)',
-      'Snapdragon 8 Elite Hexagon NPU',
-      'Google Tensor G5',
+      'Snapdragon 8 Elite (Adreno GPU)',
+      'Google Tensor G4',
       'MediaTek Dimensity 9400 APU',
     ],
     audience:
@@ -975,23 +969,23 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Warnung: Die App MLC Chat hat seit dem 26. September 2024 (vor mehr als einem Jahr) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.**',
+      '**PocketPal AI ist für die meisten Android-Nutzer die beste App für lokale LLMs: jedes GGUF-Modell, eine ausgereifte Oberfläche und korrekter Umgang mit dem Speicher. MLC Chat war in unserem Snapdragon-8-Elite-Test am schnellsten, aber ⚠️ die App hat seit dem 26. September 2024 (seit über zwei Jahren) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen (laut MLC-Dokumentation nur als APK). Sechs Apps werden auf echten Smartphones verglichen; die weiter unten genannten Apps wurden nicht gemessen.**',
     quickAnswerTop: {
       de: {
         question: 'Welche App ist die beste zum Ausführen lokaler KI auf Android 2026?',
         answer:
-          'In unseren Tests war MLC Chat auf Snapdragon 8 Elite-Geräten (S25 Ultra, OnePlus 13) dank Hexagon NPU-Support am schnellsten (~40 Token/Sek. auf Qwen3 1,7B), doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten. PocketPal AI ist die beste Gesamtwahl für die meisten Nutzer: breiter GGUF-Support, poliertes UI und korrektes Android-Speicher-Handling. Ollama via Termux bietet das vollständige Ollama-Ökosystem einschließlich Tool Use und einem OpenAI-kompatiblen API. Auf dem Pixel 9 Pro (Tensor G5) ist NPU-Support für Drittanbieter-Apps begrenzt — MLC Chat und PocketPal AI laufen dort beide nur auf der CPU, und liefern ~12–18 Token/Sek. auf Phi-4 Mini.',
+          'In unseren Tests war MLC Chat auf Snapdragon 8 Elite-Geräten (S25 Ultra, OnePlus 13) dank Ausführung auf der GPU am schnellsten (~40 Token/Sek. auf Qwen3 1,7B), doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten. PocketPal AI ist die beste Gesamtwahl für die meisten Nutzer: breiter GGUF-Support, poliertes UI und korrektes Android-Speicher-Handling. Ollama via Termux bietet das vollständige Ollama-Ökosystem einschließlich Tool Use und einem OpenAI-kompatiblen API. Auf dem Pixel 9 Pro (Tensor G4) gibt es für Drittanbieter-Apps hier keinen NPU-Pfad — MLC Chat und PocketPal AI laufen dort beide nur auf der CPU, und liefern ~10–18 Token/Sek. auf Phi-4 Mini.',
         bullets: [
-          'MLC Chat — in unserem Test die schnellste auf Snapdragon 8 Elite via Hexagon NPU: ~40 Token/Sek. (Qwen3 1,7B) auf Galaxy S25 Ultra. Nur als APK, seit dem 26. September 2024 ohne App-Update.',
+          'MLC Chat — in unserem Test die schnellste auf Snapdragon 8 Elite auf der GPU: ~40 Token/Sek. (Qwen3 1,7B) auf Galaxy S25 Ultra. Nur als APK, seit dem 26. September 2024 ohne App-Update.',
           'PocketPal AI — beste insgesamt: GGUF-Support, poliertes UI, korrektes Android-Speicher-Handling, Hugging Face Integration.',
           'Ollama via Termux — beste für Power-User: vollständiges Ollama-Ökosystem, Tool Use, OpenAI-kompatibler API auf dem Gerät.',
           'Maid — beste Open-Source-Wahl: F-Droid-Verbreitung, keine Google Play-Abhängigkeit, direkter GGUF-Import via Dateimanager.',
           'Layla — beste für Anfänger: kuratierte Modelldownloads, einfaches Onboarding, kein Terminal erforderlich.',
           'Private AI — für datenschutzorientierte Nutzer gedacht: Chat auf dem Gerät und einfache Einrichtung.',
-          'Auf Tensor G5 (Pixel 9): NPU ist nicht für Drittanbieter-Apps verfügbar — alle sechs Apps laufen nur auf CPU, mit 10–18 Token/Sek. auf Phi-4 Mini.',
+          'Auf Tensor G4 (Pixel 9): NPU ist nicht für Drittanbieter-Apps verfügbar — alle sechs Apps laufen nur auf CPU, mit 10–18 Token/Sek. auf Phi-4 Mini.',
           'Android-Vorteil: Termux, F-Droid und Sideloading ermöglichen Tools, die auf dem iPhone nicht verfügbar sind — Ollama via Termux hat kein iPhone-Äquivalent.',
         ],
-        updatedDate: '2026-05-08',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
@@ -1030,16 +1024,16 @@ snippetBlocks: [
       { label: 'Weiterführende Literatur', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'Das Folien-Deck behandelt: 6 Android-Apps für lokale LLMs im Vergleich auf 3 echten Geräten (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), Geschwindigkeitsvergleich (MLC Chat ~40 Token/Sek. via Hexagon NPU), Chipset-Vergleich (Snapdragon 8 Elite vs Tensor G5 vs MediaTek Dimensity 9400), App-Auswahlguide, Android-Hintergrundlimits-Lösungen und 6 häufige Fehler. Laden Sie das PDF als Android-KI-Referenzkarte herunter.',
+    gammaDescription: 'Das Folien-Deck behandelt: 6 Android-Apps für lokale LLMs im Vergleich auf 3 echten Geräten (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), Geschwindigkeitsvergleich (MLC Chat ~40 Token/Sek. auf der Snapdragon-GPU), Chipset-Vergleich (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), App-Auswahlguide, Android-Hintergrundlimits-Lösungen und 6 häufige Fehler. Laden Sie das PDF als Android-KI-Referenzkarte herunter.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat war in unserem Snapdragon-8-Elite-Test der Geschwindigkeitsführer.** Die Hexagon NPU liefert ~40 Token/Sek. auf Qwen3 1,7B und ~22 Token/Sek. auf Phi-4 Mini auf dem Galaxy S25 Ultra — 3–4× schneller als reine CPU-Apps auf derselben Hardware. Die App selbst hat seit dem 26. September 2024 kein Update erhalten.',
+          '**MLC Chat war in unserem Snapdragon-8-Elite-Test der Geschwindigkeitsführer.** Auf der GPU liefert die App ~40 Token/Sek. auf Qwen3 1,7B und ~22 Token/Sek. auf Phi-4 Mini auf dem Galaxy S25 Ultra — bei Phi-4 Mini etwa das 1,6- bis 2,2-Fache der reinen CPU-Apps auf derselben Hardware. Die App selbst hat seit dem 26. September 2024 kein Update erhalten.',
           '**PocketPal AI ist die beste Gesamtwahl für die meisten Android-Nutzer.** Sie unterstützt das vollständige GGUF-Ökosystem, integriert sich mit Hugging Face für Modelldownloads, handhabt Android-Speicher korrekt und hat das am meisten polierte mobile-native UI unter den sechs Apps.',
           '**Ollama via Termux bringt das vollständige Ollama-Ökosystem und eine OpenAI-kompatible lokale API auf Android.** Es ist nicht die einzige App hier mit lokaler API (auch Mobile LM Server und On Device LLM nennen eine), aber der Weg zur ganzen Ollama-Modellbibliothek und zu Tool Use.',
-          '**Tensor G5 (Pixel 9 Pro) macht die NPU nicht für Drittanbieter-Apps verfügbar.** Alle sechs Apps laufen nur auf der CPU auf dem Pixel 9 Pro, mit 10–18 Token/Sek. auf Phi-4 Mini — langsamer als das äquivalente Snapdragon 8 Elite Ergebnis.',
+          '**Tensor G4 (Pixel 9 Pro) macht die NPU nicht für Drittanbieter-Apps verfügbar.** Alle sechs Apps laufen nur auf der CPU auf dem Pixel 9 Pro, mit 10–18 Token/Sek. auf Phi-4 Mini — langsamer als das äquivalente Snapdragon 8 Elite Ergebnis.',
           '**Maid ist die F-Droid / De-Googled-Wahl.** Keine Play Store-Abhängigkeit, kein Google-Konto erforderlich und direkter GGUF-Import aus dem Dateimanager. Die beste Wahl für Android-Nutzer, die Google-Dienste vermeiden.',
           '**MemoryAI ist die Wahl für Dokumente, ein editierbares Gedächtnis oder ein Kind am Telefon (nach den Benchmarks ergänzt, daher hier nicht gemessen).** Die App ist kostenlos und offline, bringt einen PIN-geschützten Kindermodus und GGUF-Import mit, ist Closed Source, und Google Play listet Build 1.0.89.',
           '**Laria ist die kostenpflichtige Wahl für lokale Modelle und Cloud-Endpunkte in einer App (nach den Benchmarks ergänzt, daher hier nicht gemessen).** Sie ist Closed Source, kostet im US-Store 3,99 $ (13. Dezember 2026), und die Seite des Entwicklers zeigt explizite Beispielinhalte.',
@@ -1054,12 +1048,12 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'Schnelle Fakten',
         items: [
-          '**Testgeräte:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G5, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Getestete Chipset-Familien:** Snapdragon 8 Elite (Hexagon NPU), Tensor G5 (NPU nicht für Drittanbieter-Apps verfügbar), MediaTek Dimensity 9400 (APU-Spezifikationen abgedeckt; nicht getestetes Gerät).',
+          '**Testgeräte:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
+          '**Getestete Chipset-Familien:** Snapdragon 8 Elite, Tensor G4 (NPU nicht für Drittanbieter-Apps verfügbar), MediaTek Dimensity 9400 (APU-Spezifikationen abgedeckt; nicht getestetes Gerät).',
           '**Bestes Modell für 12 GB Android:** Phi-4 Mini (3,8B, ~2,7 GB bei Q4_K_M) — läuft auf allen sechs Apps auf allen drei Testgeräten.',
           '**Bestes Modell für 8 GB Android:** Qwen3 1,7B oder SmolLM2 1,7B — läuft auf allen Apps; Gemma 3 1B für sehr begrenzte Geräte.',
           '**Minimaler RAM für 3B-Modelle:** 6 GB Geräte-RAM. Darunter sollten Sie sich an 1,7B-Modelle halten.',
-          '**Token/Sek. auf S25 Ultra (Phi-4 Mini):** MLC Chat ~22 Token/Sek. (NPU), PocketPal AI ~16 Token/Sek. (CPU/Vulkan), Maid ~18 Token/Sek. (Vulkan), Layla ~14 Token/Sek. (CPU), Private AI ~13 Token/Sek. (CPU), Ollama Termux ~10 Token/Sek. (CPU).',
+          '**Token/Sek. auf S25 Ultra (Phi-4 Mini):** MLC Chat ~22 Token/Sek. (GPU), PocketPal AI ~16 Token/Sek. (CPU/Vulkan), Maid ~18 Token/Sek. (Vulkan), Layla ~14 Token/Sek. (CPU), Private AI ~13 Token/Sek. (CPU), Ollama Termux ~10 Token/Sek. (CPU).',
           '**Play Store vs. F-Droid:** Layla, PocketPal AI und Private AI sind im Google Play Store. MLC Chat ist ein APK-Download aus der Android-Dokumentation von MLC. Maid ist hauptsächlich auf F-Droid. Ollama via Termux erfordert Termux von F-Droid.',
           '**Share Sheet Integration (Android):** Nur PocketPal AI und Layla handhaben Android Share Sheet Input nativ ab Mai 2026.',
         ],
@@ -1068,27 +1062,25 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'Vergleichstabelle',
         content:
-          '**Token-Geschwindigkeit gemessen auf Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) mit Phi-4 Mini in Q4_K_M-Quantisierung.** Die NPU-Nutzung variiert zwischen Apps — MLC Chat ist die einzige App mit verifiziertem Hexagon NPU-Support ab Mai 2026.',
-                  image: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-de.webp',
-          imageCaption: 'MLC Chat erreicht 22 Tok/Sek. bei Phi-4 Mini via Snapdragon Hexagon NPU — die schnellste von 6 getesteten Android-Apps.',
+          '**Token-Geschwindigkeit gemessen auf Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) mit Phi-4 Mini in Q4_K_M-Quantisierung.** Keine der sechs Apps nutzt die NPU; die Android-Dokumentation von MLC beschreibt für MLC Chat die Ausführung auf der GPU.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'In unserem S25-Ultra-Test führte MLC Chat die Android-Geschwindigkeit für lokale LLMs an, dank Snapdragon Hexagon NPU-Support, und erreichte ~22 Token/Sek. auf Phi-4 Mini und ~40 Token/Sek. auf Qwen3 1,7B auf dem Galaxy S25 Ultra — 2–3× schneller als reine CPU-Alternativen auf derselben Hardware — doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten.',
+            text: 'In unserem S25-Ultra-Test führte MLC Chat die Android-Geschwindigkeit für lokale LLMs an, auf der Snapdragon-GPU, und erreichte ~22 Token/Sek. auf Phi-4 Mini und ~40 Token/Sek. auf Qwen3 1,7B auf dem Galaxy S25 Ultra — bei Phi-4 Mini etwa das 1,6- bis 2,2-Fache der reinen CPU-Apps auf derselben Hardware — doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten.',
           },
         ],
         columns: ['App', 'Token/Sek. (S25 Ultra, Phi-4 Mini)', 'NPU-Support', 'Am besten geeignet für'],
         rows: [
           {
             'App': '[MLC Chat](https://llm.mlc.ai)',
-            'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~22 Token/Sek. (NPU-Pfad)',
-            'NPU-Support': 'Ja — Hexagon NPU auf Snapdragon 8 Elite',
+            'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~22 Token/Sek. (GPU)',
+            'NPU-Support': 'Nein (GPU)',
             'Am besten geeignet für': 'Geschwindigkeits-orientierte Nutzer auf Snapdragon-Telefonen',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
             'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~18 Token/Sek. (Vulkan GPU)',
-            'NPU-Support': 'Teilweise — Vulkan GPU, kein dedizierter NPU-Pfad',
+            'NPU-Support': 'Nein (GPU über Vulkan)',
             'Am besten geeignet für': 'Open-Source / F-Droid-Nutzer, vollständiger GGUF-Zugriff',
           },
           {
@@ -1112,7 +1104,7 @@ snippetBlocks: [
           {
             'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
             'Token/Sek. (S25 Ultra, Phi-4 Mini)': '~16 Token/Sek. (CPU/Vulkan)',
-            'NPU-Support': 'Teilweise — Vulkan GPU auf kompatiblen Geräten',
+            'NPU-Support': 'Nein (GPU über Vulkan)',
             'Am besten geeignet für': 'Die meisten Nutzer — bestes UI + vollständiges GGUF-Ökosystem',
           },
           {
@@ -1143,7 +1135,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Auf Pixel 9 Pro (Tensor G5) entfernen Sie MLC Chat aus der Top-Position — alle sechs Apps laufen dort nur auf der CPU, und PocketPal AI und Maid überholen bei UI-Qualität. Der NPU-Vorteil verschwindet vollständig auf Tensor G5 für Drittanbieter-Inferenz-Apps.',
+            text: 'Auf Pixel 9 Pro (Tensor G4) entfernen Sie MLC Chat aus der Top-Position — alle sechs Apps laufen dort nur auf der CPU, und PocketPal AI und Maid überholen bei UI-Qualität. Der Tempovorsprung von MLC Chat überträgt sich in unseren Werten nicht auf Tensor G4.',
           },
           {
             type: 'warning',
@@ -1164,8 +1156,8 @@ snippetBlocks: [
         ],
         items: [
           '**Snapdragon 8 Elite-Telefon (S25 Ultra, OnePlus 13):** Beginnen Sie mit MLC Chat nur, wenn Sie ein manuell installiertes APK ohne Update seit September 2024 akzeptieren; sonst beginnen Sie mit PocketPal AI. Wenn Sie Modelle benötigen, die nicht in der MLC Chat-Bibliothek sind, fügen Sie PocketPal AI als Ihre zweite App hinzu — sie deckt das vollständige GGUF-Ökosystem mit Vulkan-beschleunigter Inferenz ab.',
-          '**Pixel 9 Pro (Tensor G5):** NPU-Vorteil verschwindet — PocketPal AI ist die Top-Wahl für UI-Qualität und Modellbreite. MLC Chat fällt auf Tensor G5 auf reine CPU zurück, wodurch sein Geschwindigkeitsvorteil verloren geht.',
-          '**Jedes Android, Anpassung an erster Stelle:** Ollama via Termux + ein Chat-Frontend (Alpaca, Open WebUI im Chrome) ist das fähigste Setup. Erfordert ~30 Minuten Terminal-Arbeit, bietet aber OpenAI-kompatiblen API, Tool Use und Zugriff auf die vollständige Ollama-Modellbibliothek.',
+          '**Pixel 9 Pro (Tensor G4):** Der Tempovorsprung von MLC Chat entfällt — PocketPal AI ist die Top-Wahl für UI-Qualität und Modellbreite. MLC Chat fällt auf Tensor G4 auf reine CPU zurück, wodurch sein Geschwindigkeitsvorteil verloren geht.',
+          '**Jedes Android, Anpassung an erster Stelle:** Ollama via Termux + ein Chat-Frontend, das sich mit dem lokalen Ollama-Server verbindet, ist das fähigste Setup. Erfordert ~30 Minuten Terminal-Arbeit, bietet aber OpenAI-kompatiblen API, Tool Use und Zugriff auf die vollständige Ollama-Modellbibliothek.',
           '**De-Googled / Privacy-Telefon:** Maid von F-Droid. Funktioniert auf GrapheneOS, CalyxOS und anderen De-Googled-Builds. Keine Play Services-Abhängigkeit.',
           '**Dokumente, ein editierbares Gedächtnis oder ein Kind am Telefon:** MemoryAI (nach den Benchmarks ergänzt, hier nicht gemessen). Kostenlos und offline, mit PIN-geschütztem Kindermodus; die Stores nennen mindestens 4 GB RAM.',
           '**Lokale Modelle und Cloud-Endpunkte in einer kostenpflichtigen App:** Laria (nach den Benchmarks ergänzt, hier nicht gemessen). Lesen Sie zuerst die Hinweise zu Inhalten und Altersfreigabe.',
@@ -1185,13 +1177,11 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Chipset-Vergleich: Snapdragon vs. MediaTek vs. Tensor',
         content:
-          '**Snapdragon 8 Elite ist der fähigste Chipset für lokale LLM-Inferenz auf Android 2026 — seine Hexagon NPU ist die einzige mobile NPU mit verifiziertem Support in MLC Chat.** Tensor G5 und MediaTek Dimensity 9400 führen alle sechs Apps nur im CPU- oder Vulkan-GPU-Modus aus.',
-                  image: '/images/best-local-llm-apps-android-2026-chipset-npu-hero-de.webp',
-          imageCaption: 'Der offene Hexagon NPU des Snapdragon 8 Elite betreibt Phi-4 Mini mit 22 Tok/Sek.; der reine CPU-Pfad des Tensor G5 schafft 10-18.',
+          '**Snapdragon 8 Elite ist der fähigste Chipset für lokale LLM-Inferenz auf Android 2026 — MLC Chat auf seiner GPU lieferte den schnellsten Wert in unserem Test.** Tensor G4 und MediaTek Dimensity 9400 führen alle sechs Apps nur im CPU- oder Vulkan-GPU-Modus aus.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Die Hexagon NPU des Snapdragon 8 Elite liefert 2–3× schnellere Inferenz als reine CPU-Ausführung auf Android 2026, aber nur MLC Chat offenbart diesen Vorteil — alle anderen Apps fallen auf CPU oder Vulkan GPU auf allen Chipsets zurück.',
+            text: 'Auf dem Snapdragon 8 Elite erreichte MLC Chat auf der GPU bei Phi-4 Mini etwa das 1,6- bis 2,2-Fache der reinen CPU-Apps; keine der sechs Apps nutzt die NPU.',
           },
         ],
         columns: ['Chipset', 'Zu finden in', 'NPU für Drittanbieter-Apps', 'Bester Inferenzpfad', 'Phi-4 Mini Geschwindigkeit (geschätzt)'],
@@ -1199,16 +1189,16 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Zu finden in': 'Galaxy S25-Serie, OnePlus 13, Xiaomi 15 Pro',
-            'NPU für Drittanbieter-Apps': 'Ja — Hexagon NPU via MLCC (nur MLC Chat)',
-            'Bester Inferenzpfad': 'Hexagon NPU (MLC Chat) oder Vulkan GPU (Maid, PocketPal)',
-            'Phi-4 Mini Geschwindigkeit (geschätzt)': '~22 Token/Sek. (NPU) / ~16–18 Token/Sek. (Vulkan)',
+            'NPU für Drittanbieter-Apps': 'Von den sechs Apps nicht genutzt',
+            'Bester Inferenzpfad': 'GPU (MLC Chat) oder Vulkan GPU (Maid, PocketPal)',
+            'Phi-4 Mini Geschwindigkeit (geschätzt)': '~22 Token/Sek. (MLC Chat, GPU) / ~16–18 Token/Sek. (Vulkan)',
           },
           {
-            'Chipset': 'Google Tensor G5',
+            'Chipset': 'Google Tensor G4',
             'Zu finden in': 'Pixel 9-Serie',
             'NPU für Drittanbieter-Apps': 'Nein — Google behält NPU für Google-Apps vor',
             'Bester Inferenzpfad': 'CPU (alle Apps laufen nur auf CPU)',
-            'Phi-4 Mini Geschwindigkeit (geschätzt)': '~12–15 Token/Sek. (CPU)',
+            'Phi-4 Mini Geschwindigkeit (geschätzt)': '~10–18 Token/Sek. (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
@@ -1220,7 +1210,7 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Zu finden in': 'Galaxy S24-Serie, OnePlus 12',
-            'NPU für Drittanbieter-Apps': 'Teilweise — Hexagon ältere Generation, MLC Chat-Support begrenzt',
+            'NPU für Drittanbieter-Apps': 'Von den sechs Apps nicht genutzt',
             'Bester Inferenzpfad': 'Vulkan GPU oder CPU',
             'Phi-4 Mini Geschwindigkeit (geschätzt)': '~12–15 Token/Sek. (Vulkan)',
           },
@@ -1228,7 +1218,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Gehen Sie nicht davon aus, dass Googles Tensor G5 NPU lokale LLM-Apps zugute kommt. Googles NPU ist für First-Party ML-Dienste (Google Translate, Recorder, Fotoverarbeitung) reserviert. Drittanbieter-Inferenz-Apps einschließlich aller sechs in diesem Leitfaden laufen nur auf CPU auf jedem Pixel-Telefon. Das 16 GB RAM des Pixel 9 Pro ist sein echter Vorteil — mehr Kopfraum für größere Modelle, nicht schnellere Inferenz.',
+            text: 'Gehen Sie nicht davon aus, dass Googles Tensor G4 NPU lokale LLM-Apps zugute kommt. Googles NPU ist für First-Party ML-Dienste (Google Translate, Recorder, Fotoverarbeitung) reserviert. Drittanbieter-Inferenz-Apps einschließlich aller sechs in diesem Leitfaden laufen nur auf CPU auf jedem Pixel-Telefon. Das 16 GB RAM des Pixel 9 Pro ist sein echter Vorteil — mehr Kopfraum für größere Modelle, nicht schnellere Inferenz.',
           },
           {
             type: 'tip',
@@ -1240,10 +1230,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Warnung: Die App MLC Chat hat seit dem 26. September 2024 (vor mehr als einem Jahr) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.** **MLC Chat (Machine Learning Compilation Chat) war in unserem Test auf Snapdragon 8 Elite-Geräten die schnellste Android-App für lokale LLMs.** Entwickelt vom MLC AI-Team, kompiliert es Modelle mit dem MLCC-Framework, das direkt die Snapdragon Hexagon NPU adressiert — ein Optimierungspfad, der Apps mit llama.cpp oder generischen Vulkan-Backends nicht verfügbar ist.',
+          '**⚠️ Warnung: Die App MLC Chat hat seit dem 26. September 2024 (vor über zwei Jahren) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.** **MLC Chat (Machine Learning Compilation Chat) war in unserem Test auf Snapdragon 8 Elite-Geräten die schnellste Android-App für lokale LLMs.** Entwickelt vom MLC AI-Team, kompiliert es Modelle mit dem MLCC-Framework, und führt sie auf der GPU des Smartphones aus; die Android-Dokumentation beschreibt keine NPU-Nutzung.',
         items: [
           '**Modellbibliothek:** Kuriert — MLC Chat wird mit einem Satz vorkompilierter Modelle ausgeliefert, optimiert für Mobilgeräte (Qwen3 1,7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). Der Import von benutzerdefinierten Modellen ist verfügbar, erfordert aber die MLC-Compile-Toolchain — nicht einfach ein Eintipper-Prozess.',
-          '**NPU-Nutzung:** Verifizierter Hexagon NPU-Support auf Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Gemessen auf ~40 Token/Sek. für Qwen3 1,7B und ~22 Token/Sek. für Phi-4 Mini auf dem S25 Ultra — im Vergleich zu ~12–16 Token/Sek. nur auf CPU auf derselben Hardware.',
+          '**GPU-Nutzung:** Läuft laut Android-Dokumentation von MLC auf der mobilen GPU; ein NPU-Pfad ist nicht dokumentiert. Gemessen auf ~40 Token/Sek. für Qwen3 1,7B und ~22 Token/Sek. für Phi-4 Mini auf dem S25 Ultra — im Vergleich zu ~8–16 Token/Sek. nur auf CPU auf derselben Hardware.',
           '**UI-Qualität:** Sauber, funktional, minimal. Nur Chat-Interface — kein Systemprompt-Editor, keine Character-Karten, kein Multi-Modell-Switching. Geeignet für fokussierte Chat-Aufgaben, nicht für Power-User-Konfiguration.',
           '**Android Share Sheet:** Nicht unterstützt ab Mai 2026. Kann über das Standard-Share Sheet keinen Text von anderen Apps empfangen.',
           '**Offline-Zuverlässigkeit:** Ausgezeichnet. Sobald ein Modell kompiliert und zwischengespeichert ist, braucht MLC Chat zum Chatten keine Netzwerkverbindung. Der Hintergrundprozess ist stabil im Vergleich zu einigen llama.cpp-basierten Apps.',
@@ -1264,7 +1254,7 @@ snippetBlocks: [
           '**Maid ist die vollständig Open-Source, F-Droid-first Android-App für lokale LLMs — gebaut mit Flutter, nutzt llama.cpp als Inferenz-Backend und wird ohne Google Play-Abhängigkeit verteilt.** Sie unterstützt direkten GGUF-Import aus dem Dateimanager, Vulkan GPU-Beschleunigung auf kompatiblen Geräten und läuft auf De-Googled Android-Builds (GrapheneOS, CalyxOS).',
         items: [
           '**Modellbibliothek:** Unbegrenzt. Jede GGUF-Modelldatei kann via Android-Dateimanager oder URL-Download importiert werden. Dies schließt Modelle ein, die nicht auf Hugging Face oder in kuratierten App-Bibliotheken sind.',
-          '**NPU-Nutzung:** Vulkan GPU-Pfad auf kompatiblen Geräten — nicht dedizierte NPU. Auf Snapdragon 8 Elite liefert Vulkan ~18 Token/Sek. für Phi-4 Mini, im Vergleich zu ~22 Token/Sek. mit MLCs NPU-Pfad. Kein Hexagon NPU-Zugriff.',
+          '**NPU-Nutzung:** Vulkan GPU-Pfad auf kompatiblen Geräten — keine NPU. Auf Snapdragon 8 Elite liefert Vulkan ~18 Token/Sek. für Phi-4 Mini, im Vergleich zu ~22 Token/Sek. mit MLC Chat.',
           '**UI-Qualität:** Funktional aber weniger poliert als PocketPal AI oder Layla. Systemprompt-Editor, Temperatur-Steuerelemente und grundlegende Chat-Historien-Verwaltung sind vorhanden. Character-Card-Support ist begrenzt.',
           '**Android Share Sheet:** Nicht unterstützt ab Mai 2026.',
           '**Offline-Zuverlässigkeit:** Ausgezeichnet — llama.cpp-basierte Inferenz ist stabil. Hintergrundlimits von OEM-ROMs (Samsung, OnePlus) gelten immer noch.',
@@ -1285,7 +1275,7 @@ snippetBlocks: [
           '**Layla ist die anfängerfreundlichste Android-App für lokale LLMs — sie abstrahiert die Modellverwaltung hinter einem kuratierten Download-Ablauf, benötigt kein Terminal und präsentiert eine polierte Chat-Oberfläche ohne Inferenz-Einstellungen freizulegen.** Der Kompromiss ist eine kleinere Modellauswahl und reine CPU-Inferenz.',
         items: [
           '**Modellbibliothek:** Kuriert, kleinere Auswahl. Layla bietet ein verwaltetes Download-Erlebnis — wählen Sie ein Modell aus der In-App-Bibliothek und es wird automatisch heruntergeladen und konfiguriert. Der Import von benutzerdefinierten GGUF ist keine primäre Funktion.',
-          '**NPU-Nutzung:** Nur CPU-Pfad — kein Vulkan GPU oder Hexagon NPU. Dies macht Layla die langsamste der sechs auf Snapdragon 8 Elite (~14 Token/Sek. für Phi-4 Mini), aber konsistent über alle Android-Chipsets.',
+          '**NPU-Nutzung:** Nur CPU-Pfad — weder GPU noch NPU. Damit liegt Layla auf dem Snapdragon 8 Elite hinter den GPU-Apps (~14 Token/Sek. für Phi-4 Mini), aber vor Private AI und Ollama; der Wert ist über alle Android-Chipsets konsistent.',
           '**UI-Qualität:** Höchste der sechs Apps für Erstnutzer. Chat-fokussierte Oberfläche mit klarer Gesprächsverwaltung, keine Einstellungen-Überflutung und glattes Modell-Switching.',
           '**Android Share Sheet:** Unterstützt — Layla kann Text von anderen Apps via Android Share Sheet empfangen, was es zu einer von zwei Apps in diesem Leitfaden macht, die sich in den Standard-Android-Sharing-Workflow integrieren.',
           '**Offline-Zuverlässigkeit:** Gut. Vollständig offline nach Modelldownload. Weniger anfällig für Hintergrund-Kills, da es keinen lokalen Server-Prozess läuft (anders als Ollama via Termux).',
@@ -1314,11 +1304,11 @@ snippetBlocks: [
         ],
         items: [
           '**Modellbibliothek:** Unbegrenzt — die vollständige Ollama-Modellbibliothek ist via `ollama pull [modell-name]` verfügbar. Dies ist der breiteste Modellzugriff aller Apps in diesem Leitfaden.',
-          '**NPU-Nutzung:** Nur CPU im Standard-Ollama ARM64-Build. Kein Vulkan GPU oder Hexagon NPU-Support in der Standard-Termux-Konfiguration ab Mai 2026. Dies macht Ollama das langsamste in rohen Token/Sek. (~10 Token/Sek. für Phi-4 Mini auf S25 Ultra).',
+          '**NPU-Nutzung:** Nur CPU im Standard-Ollama ARM64-Build. Kein Vulkan-GPU- oder NPU-Support in der Standard-Termux-Konfiguration ab Mai 2026. Dies macht Ollama das langsamste in rohen Token/Sek. (~10 Token/Sek. für Phi-4 Mini auf S25 Ultra).',
           '**Tool Use und Function Calling:** Unterstützt — Ollama auf Android handhabt Tool Use gleich wie auf dem Desktop. Verbinden Sie ein Tool-Use-fähiges Frontend mit localhost:11434.',
           '**Android Share Sheet:** Nicht direkt unterstützt. Workaround: Verwenden Sie eine Termux:Widget-Verknüpfung, um Zwischenablage-Inhalt in `ollama run [modell]` zu leiten.',
           '**Hintergrund-Zuverlässigkeit:** Problematisch auf Samsung und OnePlus ohne Batterieoptimierungs-Whitelist. Erstellen Sie eine Termux:Widget-Verknüpfung für `ollama serve` und sperren Sie Termux in der aktuellen Apps-Übersicht. Samsung One UI erfordert explizites Deaktivieren von "Schlafende Apps" für Termux.',
-          '**Installationspfad:** Termux von F-Droid, dann das Ollama-Installationsskript via curl.',
+          '**Installationspfad:** Termux von F-Droid, dann `pkg install ollama`.',
         ],
         callouts: [
           {
@@ -1359,7 +1349,7 @@ snippetBlocks: [
           '**PocketPal AI ist die beste All-in-One Android-App für lokale LLMs für die meisten Nutzer 2026.** Sie kombiniert das vollständige GGUF-Modellökosystem (jedes Modell von Hugging Face), Vulkan GPU-Beschleunigung, das am meisten polierte native Mobile UI der sechs Apps, direkten Android Share Sheet Support und korrektes Handling von Android-Speicher — eine Kombination, die keine andere einzelne App in diesem Leitfaden bietet.',
         items: [
           '**Modellbibliothek:** Vollständiges GGUF-Ökosystem — durchsuchen und laden Sie direkt von Hugging Face in der App herunter, oder importieren Sie lokale GGUF-Dateien. Dies deckt die gleiche Breite wie Maid ab, während eine kuratierte Entdeckungs-Oberfläche hinzugefügt wird.',
-          '**NPU-Nutzung:** Vulkan GPU-Pfad auf kompatiblen Geräten. Auf Snapdragon 8 Elite liefert ~16 Token/Sek. auf Phi-4 Mini — hinter MLCs NPU-Pfad (~22 Token/Sek.), aber vor allen reinen CPU-Apps auf derselben Hardware.',
+          '**NPU-Nutzung:** Vulkan GPU-Pfad auf kompatiblen Geräten. Auf Snapdragon 8 Elite liefert ~16 Token/Sek. auf Phi-4 Mini — hinter MLC Chat (~22 Token/Sek.), aber vor allen reinen CPU-Apps auf derselben Hardware.',
           '**UI-Qualität:** Bestes natives Mobile UI der sechs Apps. Gesten-Navigation, Gesprächsverwaltung, System-Prompt-Editor, Modell-Benchmarking und ein Pro-Modell-Einstellungs-Panel. Gebaut mit React Native + llama.rn.',
           '**Android Share Sheet:** Unterstützt — PocketPal AI und Layla sind die einzigen zwei Apps in diesem Leitfaden, die sich in das Share Sheet von Android integrieren. Text in einer beliebigen App markieren → Teilen → PocketPal AI.',
           '**Offline-Zuverlässigkeit:** Ausgezeichnet. Kein Hintergrund-Server-Prozess (anders als Ollama via Termux) — Inferenz läuft In-Process, wodurch Android Hintergrund-Kill-Probleme vermieden werden, die server-basierte Ansätze betreffen.',
@@ -1494,7 +1484,7 @@ snippetBlocks: [
           '**Prefy ist ein Arbeitsbereich für mehrere KI-Modelle und Agenten; die Android-Version ist eine signierte APK oder eine Web-App in Chrome, dazu gibt es Apps für Mac, Windows und Linux.** Er wurde nach dem Hauptvergleich aufgenommen, steht deshalb nicht in der Vergleichstabelle und war nicht Teil unserer Tests.',
         items: [
           '**Was er kann:** Laut Hersteller teilen Agenten ein bearbeitbares Gedächtnis, mehr als 40 Konnektoren und Freigabeschritte vor dem Senden, Buchen oder Bezahlen, abgeglichen mit den Desktop-Apps und einem Telegram-Bot. Nichts davon haben wir geprüft.',
-          '**Modelle:** Die Smartphone-App ist ein Client des Arbeitsbereichs. Der Hersteller nennt Claude, Codex, Gemini, Grok, Cursor und lokales Ollama als Anbieter und beschreibt Ollama für Desktop und Linux; ein Modell auf dem Smartphone selbst auszuführen, ist nicht dokumentiert.',
+          '**Modelle:** Die Smartphone-App ist ein Client des Arbeitsbereichs. Der Hersteller nennt Claude, Codex, Gemini, Grok, Cursor (umbenannt in Grok Build) und lokales Ollama als Anbieter und beschreibt Ollama für Desktop und Linux; ein Modell auf dem Smartphone selbst auszuführen, ist nicht dokumentiert.',
           '**Anforderungen und Preis:** Android 11 oder neuer laut Hersteller (Paket com.prefy.app). Prefy läuft in einer Closed Beta mit 100 Start-Nachrichten; öffentliche Preise folgen nach der Beta.',
           '**Datenschutz und Lizenz:** Die Datenschutzerklärung nennt Dear Innovations OÜ in Estland und sagt, dass Prompts an den gewählten KI-Anbieter gehen. Für die App wurde kein öffentlicher Quellcode gefunden (das MIT-Repository auf GitHub enthält Referenzdokumente); ob Prompts für lokale Modelle über Prefys Server laufen, steht nicht dort.',
           '**Installationsweg:** Signierte APK von prefy.com/download/android oder die Web-App unter cloud.prefy.com; die Download-Seite verlinkt keinen Google-Play-Eintrag. Der neueste Changelog-Eintrag stammt vom 13. Dezember 2026.',
@@ -1722,10 +1712,10 @@ snippetBlocks: [
         title: 'Häufige Fehler',
         content: '**Die meisten Fehler mit Android lokalen LLM-Apps kommen von vier vermeidbaren Fehlern.**',
         items: [
-          '**Installation von Termux aus dem Play Store.** Die Play Store-Version von Termux ist veraltet (Termux hat 2020 aufgehört, sie zu aktualisieren). Der aktuell verwaltete Build ist auf F-Droid. `pkg install curl` und das Ollama-Installationsskript schlagen beide in der Play Store Termux-Version fehl.',
-          '**Erwarten von NPU-Geschwindigkeit auf einem Pixel-Telefon.** Googles Tensor G5 NPU ist nicht für Drittanbieter-Apps zugänglich. Alle sechs Apps laufen nur auf der CPU auf jedem Pixel-Modell. MLCs NPU-Vorteil gilt nur für Snapdragon 8 Elite und übertritt nicht auf Pixel.',
+          '**Installation von Termux aus dem Play Store.** Die Play Store-Version von Termux ist veraltet (Termux hat 2020 aufgehört, sie zu aktualisieren). Der aktuell verwaltete Build ist auf F-Droid. `pkg install curl` und `pkg install ollama` schlagen beide in der Play Store Termux-Version fehl.',
+          '**Snapdragon-Tempo auf einem Pixel-Telefon erwarten.** Googles Tensor G4 NPU ist nicht für Drittanbieter-Apps zugänglich. Alle sechs Apps laufen nur auf der CPU auf jedem Pixel-Modell. Der Tempovorsprung von MLC Chat wurde auf dem Snapdragon 8 Elite gemessen und gilt nicht für Pixel.',
           '**Überspringen der Batterieoptimierungs-Whitelist auf Samsung.** Galaxy-Telefone beenden Hintergrundprozesse aggressiv. Eine Generierung, die länger als 90 Sekunden dauert, wird wahrscheinlich durch die Hintergrund-Kill-Richtlinie unterbrochen, sofern Termux oder die LLM-App nicht explizit whitelist ist.',
-          '**Herunterladen von Modellen, die zu groß für das Gerät sind.** Ein 7B Q4_K_M Modell (~4,7 GB) benötigt ~6 GB verfügbaren RAM. Auf einem 12 GB Telefon mit System-Overhead ist dies eng. Auf einem 8 GB Telefon, wird es OOM-kill die App mitten in der Generierung. Verwenden Sie Phi-4 Mini (3,8B, ~2,7 GB) für 8–10 GB-Geräte und Qwen3 1,7B (~1,1 GB) für alles darunter.',
+          '**Herunterladen von Modellen, die zu groß für das Gerät sind.** Ein 7B Q4_K_M Modell (~4,7 GB) benötigt ~6 GB verfügbaren RAM. Auf einem 12 GB Telefon mit System-Overhead ist dies eng. Auf einem 8 GB Telefon, wird es OOM-kill die App mitten in der Generierung. Verwenden Sie Phi-4 Mini (3,8B, ~2,7 GB) auf Geräten mit 10–12 GB; bei 8 GB wird es knapp, nehmen Sie dort und darunter Qwen3 1,7B (~1,1 GB).',
           '**Annahme, dass Speicher in Downloads zugänglich ist.** Die meisten lokalen LLM-Apps speichern Modelldateien in privatem App-Speicher (`/data/user/0/[app-package]/`), das ohne Root nicht vom Dateimanager durchsuchbar ist. Wenn Sie eine GGUF zum Downloads-Ordner herunterladenc und erwartet, dass die App sie findet, wird sie nicht — verwenden Sie die In-App-Import-Funktion oder zeigen Sie auf den korrekten Pfad in den Einstellungen.',
           '**Gleichzeitiges Betreiben von zwei Inferenz-Apps.** Jede App lädt das Modell in RAM. Zwei 3B-Modelle auf einem 12 GB Telefon hinterlassen ~5 GB für das Betriebssystem, das Kills auslöst. Wenn Sie sowohl MLC Chat als auch PocketPal AI verwenden, schließen Sie eine, bevor Sie die andere öffnen.',
         ],
@@ -1739,9 +1729,9 @@ snippetBlocks: [
           'PocketPal AI GitHub — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)',
           'Ollama offizielle Dokumentation — [ollama.com](https://ollama.com)',
           'Termux offizielle Dokumentation — [wiki.termux.com](https://wiki.termux.com)',
-          'Snapdragon 8 Elite Hexagon NPU technische Dokumentation — Qualcomm Developer Network',
+          'Snapdragon 8 Elite technische Dokumentation — Qualcomm Developer Network',
           'MediaTek Dimensity 9400 APU Spezifikationen — MediaTek Produkt-Seite',
-          'Google Tensor G5 Chip Übersicht — Google Hardware-Dokumentation',
+          'Google Tensor G4 Chip Übersicht — Google Hardware-Dokumentation',
           'Android Batterieoptimierung und Hintergrundprozess-Limits — Android Developer-Dokumentation',
         ],
       },
@@ -1751,15 +1741,15 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Kann ein Pixel 9 Pro ein 7B-Modell betreiben?',
-            a: 'Ja, der Pixel 9 Pro hat 16 GB RAM — genug Kopfraum, um ein 7B Q4_K_M-Modell (~4,7 GB Modellgewicht) mit immer noch verfügbarem System-RAM zu betreiben. Die Geschwindigkeit ist ~8–10 Token/Sek. in dieser Größe (nur CPU auf Tensor G5). Verwenden Sie PocketPal AI oder Maid mit einem 7B GGUF für diesen Anwendungsfall. Für echtzeitliche Gesprächsgeschwindigkeit bleiben Sie bei Phi-4 Mini (3,8B, ~14 Token/Sek.) auf dem Pixel 9 Pro.',
+            a: 'Ja, der Pixel 9 Pro hat 16 GB RAM — genug Kopfraum, um ein 7B Q4_K_M-Modell (~4,7 GB Modellgewicht) mit immer noch verfügbarem System-RAM zu betreiben. Die Geschwindigkeit ist ~8–10 Token/Sek. in dieser Größe (nur CPU auf Tensor G4). Verwenden Sie PocketPal AI oder Maid mit einem 7B GGUF für diesen Anwendungsfall. Für echtzeitliche Gesprächsgeschwindigkeit bleiben Sie bei Phi-4 Mini (3,8B, ~10–18 Token/Sek.) auf dem Pixel 9 Pro.',
           },
           {
             q: 'Nutzen diese Apps die Snapdragon NPU?',
-            a: 'Nur MLC Chat nutzt die Snapdragon Hexagon NPU und nur auf Snapdragon 8 Elite-Geräten (Galaxy S25-Serie, OnePlus 13). Die anderen fünf Apps verwenden CPU oder Vulkan GPU. Die Hexagon NPU liefert 2–3× schnellere Inferenz in MLC Chat im Vergleich zum CPU-Pfad auf demselben Gerät.',
+            a: 'Nein. Keine der sechs Apps nutzt hier die NPU. MLC Chat läuft auf der mobilen GPU (laut Android-Dokumentation von MLC), Maid und PocketPal AI nutzen die Vulkan-GPU oder die CPU, die übrigen die CPU.',
           },
           {
             q: 'Kann ich lokale KI auf einem Samsung Galaxy S22 betreiben?',
-            a: 'Ja, auf 8 GB RAM Varianten. Das Galaxy S22 läuft Snapdragon 8 Gen 1 (oder Exynos 2200 in einigen Regionen). PocketPal AI und Maid mit Qwen3 1,7B oder SmolLM2 1,7B arbeiten bei ~8–12 Token/Sek. Phi-4 Mini (3,8B) ist machbar aber eng auf 8 GB RAM — schließen Sie alle anderen Apps zunächst. MLCs NPU-Pfad ist nicht auf Snapdragon 8 Gen 1 verifiziert.',
+            a: 'Ja, auf 8 GB RAM Varianten. Das Galaxy S22 läuft Snapdragon 8 Gen 1 (oder Exynos 2200 in einigen Regionen). PocketPal AI und Maid mit Qwen3 1,7B oder SmolLM2 1,7B arbeiten bei ~8–12 Token/Sek. Phi-4 Mini (3,8B) ist machbar aber eng auf 8 GB RAM — schließen Sie alle anderen Apps zunächst. Das Demo-APK von MLC ist für den Snapdragon 8 Gen 2 gebaut; MLC Chat ist auf dem Snapdragon 8 Gen 1 daher nicht verifiziert.',
           },
           {
             q: 'Benötige ich Root mein Telefon für lokale KI?',
@@ -1787,7 +1777,7 @@ snippetBlocks: [
           },
           {
             q: 'Kann ich mehrere Modelle gleichzeitig betreiben?',
-            a: 'Nur wenn Ihr Gerät genug RAM für beide Modelle plus Android OS Overhead hat. Auf einem 16 GB Pixel 9 Pro: zwei Phi-4 Mini Modelle (2,7 GB jeweils) hinterlassen ~10 GB für das Betriebssystem — technisch machbar aber sehr eng. In der Praxis schließen Sie eine App, bevor Sie die andere öffnen. Ollama via Termux unterstützt Modellwechsel mit einem einzigen `ollama serve` Prozess, lädt jedes Modell auf einmal.',
+            a: 'Nur wenn Ihr Gerät genug RAM für beide Modelle plus Android OS Overhead hat. Auf einem 16 GB Pixel 9 Pro: zwei Phi-4 Mini Modelle (2,7 GB jeweils) lassen etwa 10 GB für Android und andere Apps: Das passt, auch wenn Android Hintergrund-Apps noch beenden kann. In der Praxis schließen Sie eine App, bevor Sie die andere öffnen. Ollama via Termux unterstützt Modellwechsel mit einem einzigen `ollama serve` Prozess, lädt jedes Modell auf einmal.',
           },
           {
             q: 'Muss ich DSGVO bei lokalen LLM-Apps auf Android berücksichtigen?',
@@ -1874,14 +1864,13 @@ snippetBlocks: [
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
     title: 'Meilleures applications LLM locales pour Android en 2026 : 6 applications testées sur de vrais téléphones',
-    seoTitle: 'LLMs Locaux sur Android 2026 : Performance NPU & Configuration',
+    seoTitle: 'LLMs Locaux sur Android 2026 : Performance GPU & Configuration',
     intro:
-      '**Lors de notre test sur le Galaxy S25 Ultra, MLC Chat était l\'application IA locale la plus rapide d\'Android — elle utilise le NPU Hexagon Snapdragon sur le Galaxy S25 Ultra et OnePlus 13 pour atteindre ~40 tokens/sec sur Qwen3 1.7B, contre 8–12 tokens/sec pour les applications CPU seul sur le même matériel. Son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024 : considérez-la comme un choix de vitesse plutôt que comme une application polyvalente. PocketPal AI est le meilleur choix équilibré pour la plupart des utilisateurs : il supporte n\'importe quel modèle GGUF, possède une interface utilisateur native soignée et gère correctement le stockage Android. Ollama via Termux est la solution pour les utilisateurs avancés — l\'écosystème complet Ollama (tous les modèles, API compatible OpenAI, utilisation d\'outils) sur votre téléphone, au prix d\'une configuration terminal. Maid est le choix puriste open-source : distribué via F-Droid, entièrement hors ligne, pas de dépendance Play Store et importation GGUF directe. Layla est l\'option conviviale pour débutants avec une sélection de modèles curés. Private AI vise les utilisateurs soucieux de confidentialité, avec une configuration simple et non technique. Les utilisateurs Android ont un avantage critique sur iPhone : le sideloading, Termux et la capacité à installer depuis F-Droid donnent accès à des outils simplement indisponibles sur iOS.** Six applications Android exécutent des modèles de langage volumineux entièrement hors ligne en 2026 : MLC Chat, Maid, Layla, Ollama via Termux, Private AI et PocketPal AI. Elles diffèrent par l\'utilisation du NPU, la portée de la bibliothèque de modèles et l\'intégration Android — et le meilleur choix dépend de votre priorité : la vitesse (MLC Chat avec NPU Hexagon), la flexibilité maximale (Ollama via Termux) ou une interface utilisateur native soignée (Layla ou PocketPal AI). Ce guide compare les six applications sur le Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) et OnePlus 13 (Snapdragon 8 Elite), couvrant l\'inférence Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5, les réalités de la fragmentation Android et la façon dont chaque application gère le stockage, les limites d\'arrière-plan et la feuille de partage Android. MemoryAI a été ajoutée après la comparaison principale et n\'a pas été mesurée. Laria, Mobile LM Server et On Device LLM ont été ajoutées plus tard et n\'ont pas non plus été mesurées.',
+      '**Lors de notre test sur le Galaxy S25 Ultra, MLC Chat était l\'application IA locale la plus rapide d\'Android — elle s’exécute sur le GPU mobile du Galaxy S25 Ultra et du OnePlus 13 pour atteindre ~40 tokens/sec sur Qwen3 1.7B, contre 8–16 tokens/sec pour les applications CPU seul sur le même matériel. Son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024 : considérez-la comme un choix de vitesse plutôt que comme une application polyvalente. PocketPal AI est le meilleur choix équilibré pour la plupart des utilisateurs : il supporte n\'importe quel modèle GGUF, possède une interface utilisateur native soignée et gère correctement le stockage Android. Ollama via Termux est la solution pour les utilisateurs avancés — l\'écosystème complet Ollama (tous les modèles, API compatible OpenAI, utilisation d\'outils) sur votre téléphone, au prix d\'une configuration terminal. Maid est le choix puriste open-source : distribué via F-Droid, entièrement hors ligne, pas de dépendance Play Store et importation GGUF directe. Layla est l\'option conviviale pour débutants avec une sélection de modèles curés. Private AI vise les utilisateurs soucieux de confidentialité, avec une configuration simple et non technique. Les utilisateurs Android ont un avantage critique sur iPhone : le sideloading, Termux et la capacité à installer depuis F-Droid donnent accès à des outils simplement indisponibles sur iOS.** Six applications Android exécutent des modèles de langage volumineux entièrement hors ligne en 2026 : MLC Chat, Maid, Layla, Ollama via Termux, Private AI et PocketPal AI. Elles diffèrent par l’utilisation du GPU, la portée de la bibliothèque de modèles et l\'intégration Android — et le meilleur choix dépend de votre priorité : la vitesse (MLC Chat sur le GPU), la flexibilité maximale (Ollama via Termux) ou une interface utilisateur native soignée (Layla ou PocketPal AI). Ce guide compare les six applications sur le Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4) et OnePlus 13 (Snapdragon 8 Elite), couvrant l’inférence Snapdragon vs MediaTek vs Tensor G4, les réalités de la fragmentation Android et la façon dont chaque application gère le stockage, les limites d\'arrière-plan et la feuille de partage Android. MemoryAI a été ajoutée après la comparaison principale et n\'a pas été mesurée. Laria, Mobile LM Server et On Device LLM ont été ajoutées plus tard et n\'ont pas non plus été mesurées.',
     metaDescription:
-      'Comment les LLMs locaux fonctionnent sur Android 2026 — benchmarks sur S25 Ultra, Pixel 9 Pro, OnePlus 13. Vitesses NPU, support GGUF, limites RAM. 6 apps comparées.',
-    heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-fr.webp',
+      'Comment les LLMs locaux fonctionnent sur Android 2026 — benchmarks sur S25 Ultra, Pixel 9 Pro, OnePlus 13. Vitesses GPU, support GGUF, limites RAM. 6 apps comparées.',
     twitterDescription:
-      'IA locale sur Android en 2026 : MLC Chat atteint ~40 tok/sec avec NPU Hexagon Snapdragon. Maid offre un accès complet à GGUF. Ollama via Termux est la solution pour les utilisateurs avancés. Comparaison complète de 6 applications sur S25 Ultra, Pixel 9 Pro, OnePlus 13.',
+      'IA locale sur Android en 2026 : MLC Chat atteint ~40 tok/sec sur le GPU Snapdragon. Maid offre un accès complet à GGUF. Ollama via Termux est la solution pour les utilisateurs avancés. Comparaison complète de 6 applications sur S25 Ultra, Pixel 9 Pro, OnePlus 13.',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -1893,10 +1882,10 @@ snippetBlocks: [
     ],
     current_hardware_mentioned: [
       'Samsung Galaxy S25 Ultra (Snapdragon 8 Elite)',
-      'Pixel 9 Pro (Tensor G5)',
+      'Pixel 9 Pro (Tensor G4)',
       'OnePlus 13 (Snapdragon 8 Elite)',
-      'Snapdragon 8 Elite Hexagon NPU',
-      'Google Tensor G5',
+      'Snapdragon 8 Elite (Adreno GPU)',
+      'Google Tensor G4',
       'MediaTek Dimensity 9400 APU',
     ],
     audience:
@@ -1913,23 +1902,23 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 26 septembre 2024 (il y a plus d’un an) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.**',
+      '**PocketPal AI est la meilleure application de LLM local pour la plupart des utilisateurs d’Android : tout modèle GGUF, une interface soignée et une gestion correcte du stockage. MLC Chat a été la plus rapide lors de notre test sur Snapdragon 8 Elite, mais ⚠️ elle n’a reçu aucune mise à jour depuis le 26 septembre 2024 (plus de deux ans) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier (APK uniquement, selon la documentation de MLC). Six applications sont comparées sur de vrais téléphones ; les autres applications présentées plus bas n’ont pas été mesurées.**',
     quickAnswerTop: {
       fr: {
         question: 'Quelle est la meilleure application pour exécuter l\'IA locale sur Android en 2026 ?',
         answer:
-          'Lors de nos tests, MLC Chat était le plus rapide sur les appareils Snapdragon 8 Elite (S25 Ultra, OnePlus 13) grâce au support NPU Hexagon (~40 tokens/sec sur Qwen3 1.7B), mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024. PocketPal AI est le meilleur choix global pour la plupart des utilisateurs : support GGUF large, interface soignée et gestion correcte du stockage Android. Ollama via Termux offre l\'écosystème Ollama complet incluant l\'utilisation d\'outils et une API compatible OpenAI. Sur Pixel 9 Pro (Tensor G5), le support NPU est limité pour les applications tierces — MLC Chat et PocketPal AI y fonctionnent tous deux en CPU seul, livrant ~12–18 tokens/sec sur Phi-4 Mini.',
+          'Lors de nos tests, MLC Chat était le plus rapide sur les appareils Snapdragon 8 Elite (S25 Ultra, OnePlus 13) en s’exécutant sur le GPU (~40 tokens/sec sur Qwen3 1.7B), mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024. PocketPal AI est le meilleur choix global pour la plupart des utilisateurs : support GGUF large, interface soignée et gestion correcte du stockage Android. Ollama via Termux offre l\'écosystème Ollama complet incluant l\'utilisation d\'outils et une API compatible OpenAI. Sur Pixel 9 Pro (Tensor G4), les applications tierces n’ont pas ici de chemin NPU — MLC Chat et PocketPal AI y fonctionnent tous deux en CPU seul, livrant ~10–18 tokens/sec sur Phi-4 Mini.',
         bullets: [
-          'MLC Chat — le plus rapide lors de notre test sur Snapdragon 8 Elite via NPU Hexagon : ~40 tok/sec (Qwen3 1.7B) sur Galaxy S25 Ultra. En APK uniquement, sans mise à jour de l’application depuis le 26 septembre 2024.',
+          'MLC Chat — le plus rapide lors de notre test sur Snapdragon 8 Elite sur le GPU : ~40 tok/sec (Qwen3 1.7B) sur Galaxy S25 Ultra. En APK uniquement, sans mise à jour de l’application depuis le 26 septembre 2024.',
           'PocketPal AI — le meilleur global : support GGUF, interface soignée, gestion correcte du stockage Android, intégration Hugging Face.',
           'Ollama via Termux — meilleur pour utilisateurs avancés : écosystème Ollama complet, utilisation d\'outils, API compatible OpenAI sur l\'appareil.',
           'Maid — meilleur choix open-source : distribution F-Droid, pas de dépendance Google Play, importation GGUF directe via gestionnaire de fichiers.',
           'Layla — meilleur pour débutants : téléchargements de modèles curés, configuration simple, pas de terminal requis.',
           'Private AI — pensée pour les utilisateurs soucieux de confidentialité : chat sur l\'appareil et configuration simple.',
-          'Sur Tensor G5 (Pixel 9) : NPU n\'est pas exposé aux applications tierces — les six applications s\'exécutent en CPU seul, livrant 10–18 tok/sec sur Phi-4 Mini.',
+          'Sur Tensor G4 (Pixel 9) : NPU n\'est pas exposé aux applications tierces — les six applications s\'exécutent en CPU seul, livrant 10–18 tok/sec sur Phi-4 Mini.',
           'Avantage Android : Termux, F-Droid et sideloading déverrouillent des outils indisponibles sur iOS — Ollama via Termux n\'a pas d\'équivalent iPhone.',
         ],
-        updatedDate: '2026-05-08',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
@@ -1968,16 +1957,16 @@ snippetBlocks: [
       { label: 'Lectures connexes', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'Le diaporama couvre : 6 applications Android LLM locales comparées sur 3 vrais téléphones (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), tableau de vitesses (MLC Chat ~40 tok/sec via NPU Hexagon), comparaison de chipsets (Snapdragon 8 Elite vs Tensor G5 vs MediaTek Dimensity 9400), guide de sélection d\'application, solutions aux limites d\'arrière-plan Android et 6 erreurs courantes. Téléchargez le PDF comme carte de référence IA Android.',
+    gammaDescription: 'Le diaporama couvre : 6 applications Android LLM locales comparées sur 3 vrais téléphones (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), tableau de vitesses (MLC Chat ~40 tok/sec sur le GPU), comparaison de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guide de sélection d\'application, solutions aux limites d\'arrière-plan Android et 6 erreurs courantes. Téléchargez le PDF comme carte de référence IA Android.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat était le leader en vitesse lors de notre test sur Snapdragon 8 Elite.** Le NPU Hexagon livre ~40 tokens/sec sur Qwen3 1.7B et ~22 tokens/sec sur Phi-4 Mini sur le Galaxy S25 Ultra — 3–4× plus rapide que les applications CPU seul sur le même matériel. L’application elle-même n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
+          '**MLC Chat était le leader en vitesse lors de notre test sur Snapdragon 8 Elite.** Sur le GPU, elle livre ~40 tokens/sec sur Qwen3 1.7B et ~22 tokens/sec sur Phi-4 Mini sur le Galaxy S25 Ultra — sur Phi-4 Mini, environ 1,6 à 2,2 fois la vitesse des applications CPU seul sur le même matériel. L’application elle-même n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
           '**PocketPal AI est le meilleur choix global pour la plupart des utilisateurs Android.** Il supporte l\'écosystème GGUF complet, s\'intègre avec Hugging Face pour les téléchargements de modèles, gère correctement le stockage Android et possède l\'interface utilisateur native la plus soignée parmi les six applications.',
           '**Ollama via Termux apporte sur Android l\'écosystème Ollama complet et une API locale compatible OpenAI.** Ce n\'est pas la seule application ici à proposer une API locale (Mobile LM Server et On Device LLM en annoncent aussi une), mais c\'est la voie vers toute la bibliothèque de modèles Ollama et l\'utilisation d\'outils.',
-          '**Tensor G5 (Pixel 9 Pro) n\'expose pas son NPU aux applications tierces.** Les six applications s\'exécutent en CPU seul sur Pixel 9 Pro, livrant 10–18 tokens/sec sur Phi-4 Mini — plus lent que le résultat Snapdragon 8 Elite équivalent.',
+          '**Tensor G4 (Pixel 9 Pro) n\'expose pas son NPU aux applications tierces.** Les six applications s\'exécutent en CPU seul sur Pixel 9 Pro, livrant 10–18 tokens/sec sur Phi-4 Mini — plus lent que le résultat Snapdragon 8 Elite équivalent.',
           '**Maid est le choix F-Droid / dé-googlifié.** Pas de dépendance Play Store, pas de compte Google requis et importation GGUF directe depuis le gestionnaire de fichiers. Le meilleur choix pour les utilisateurs Android qui évitent les services Google.',
           '**MemoryAI est le choix pour les documents, une mémoire modifiable ou un enfant qui utilise le téléphone (ajoutée après les benchmarks, donc non mesurée ici).** Elle est gratuite et hors ligne, apporte un Kid Mode protégé par PIN et l\'import GGUF, son code est fermé et Google Play affiche la version 1.0.89.',
           '**Laria est le choix payant pour réunir modèles locaux et points d\'accès cloud dans une seule appli (ajoutée après les benchmarks, donc non mesurée ici).** Son code est fermé, elle coûte 3,99 $ sur le store américain (13 décembre 2026) et la page du développeur montre des exemples de contenu explicite.',
@@ -1992,12 +1981,12 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'Faits rapides',
         items: [
-          '**Appareils de test :** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G5, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Familles de chipsets testées :** Snapdragon 8 Elite (NPU Hexagon), Tensor G5 (NPU non exposé aux applications tierces), MediaTek Dimensity 9400 (spécifications APU couvertes ; pas d\'appareil de test).',
+          '**Appareils de test :** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
+          '**Familles de chipsets testées :** Snapdragon 8 Elite, Tensor G4 (NPU non exposé aux applications tierces), MediaTek Dimensity 9400 (spécifications APU couvertes ; pas d\'appareil de test).',
           '**Meilleur modèle pour Android 12 GB :** Phi-4 Mini (3.8B, ~2.7 GB à Q4_K_M) — s\'exécute sur les six applications sur les trois appareils de test.',
           '**Meilleur modèle pour Android 8 GB :** Qwen3 1.7B ou SmolLM2 1.7B — s\'exécute sur tous ; Gemma 3 1B pour les appareils très contraints.',
           '**RAM minimum pour modèles 3B :** 6 GB RAM appareil. Au-dessous, restez à des modèles 1.7B.',
-          '**Tokens/sec sur S25 Ultra (Phi-4 Mini) :** MLC Chat ~22 tok/sec (NPU), PocketPal AI ~16 tok/sec (CPU/Vulkan), Maid ~18 tok/sec (Vulkan), Layla ~14 tok/sec (CPU), Private AI ~13 tok/sec (CPU), Ollama Termux ~10 tok/sec (CPU).',
+          '**Tokens/sec sur S25 Ultra (Phi-4 Mini) :** MLC Chat ~22 tok/sec (GPU), PocketPal AI ~16 tok/sec (CPU/Vulkan), Maid ~18 tok/sec (Vulkan), Layla ~14 tok/sec (CPU), Private AI ~13 tok/sec (CPU), Ollama Termux ~10 tok/sec (CPU).',
           '**Play Store vs. F-Droid :** Layla, PocketPal AI et Private AI sont sur Google Play. MLC Chat se télécharge en APK depuis la documentation Android de MLC. Maid est principalement sur F-Droid. Ollama via Termux requiert Termux depuis F-Droid.',
           '**Intégration feuille de partage (Android) :** Seules PocketPal AI et Layla gèrent l\'entrée native de la feuille de partage Android à partir de mai 2026.',
         ],
@@ -2006,27 +1995,25 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'Tableau de comparaison',
         content:
-          '**Vitesses de tokens mesurées sur Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) exécutant Phi-4 Mini en quantisation Q4_K_M.** L\'utilisation du NPU varie selon l\'application — MLC Chat est la seule application avec support NPU Hexagon vérifié à partir de mai 2026.',
-                  image: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-fr.webp',
-          imageCaption: 'MLC Chat atteint 22 tok/sec sur Phi-4 Mini via le NPU Hexagon Snapdragon, la plus rapide des 6 apps Android testées.',
+          '**Vitesses de tokens mesurées sur Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) exécutant Phi-4 Mini en quantisation Q4_K_M.** Aucune des six applications n’utilise le NPU ; la documentation Android de MLC décrit une exécution sur GPU pour MLC Chat.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Lors de notre test sur le Galaxy S25 Ultra, MLC Chat menait la vitesse IA locale sur Android grâce au support NPU Hexagon Snapdragon, atteignant ~22 tokens/sec sur Phi-4 Mini et ~40 tokens/sec sur Qwen3 1.7B sur le Galaxy S25 Ultra — 2–3× plus rapide que les alternatives CPU seul sur le même matériel — mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
+            text: 'Lors de notre test sur le Galaxy S25 Ultra, MLC Chat menait la vitesse IA locale sur Android en s’exécutant sur le GPU Snapdragon, atteignant ~22 tokens/sec sur Phi-4 Mini et ~40 tokens/sec sur Qwen3 1.7B sur le Galaxy S25 Ultra — environ 1,6 à 2,2 fois la vitesse sur Phi-4 Mini des applications CPU seul sur le même matériel — mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024.',
           },
         ],
         columns: ['Application', 'Tokens/sec (S25 Ultra, Phi-4 Mini)', 'Support NPU', 'Meilleur pour'],
         rows: [
           {
             'Application': '[MLC Chat](https://llm.mlc.ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~22 tok/sec (chemin NPU)',
-            'Support NPU': 'Oui — NPU Hexagon sur Snapdragon 8 Elite',
+            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~22 tok/sec (GPU)',
+            'Support NPU': 'Non (GPU)',
             'Meilleur pour': 'Utilisateurs orientés vitesse sur téléphones Snapdragon',
           },
           {
             'Application': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
             'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~18 tok/sec (GPU Vulkan)',
-            'Support NPU': 'Partiel — GPU Vulkan, pas de chemin NPU dédié',
+            'Support NPU': 'Non (GPU via Vulkan)',
             'Meilleur pour': 'Utilisateurs open-source / F-Droid, accès GGUF complet',
           },
           {
@@ -2050,7 +2037,7 @@ snippetBlocks: [
           {
             'Application': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
             'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~16 tok/sec (CPU/Vulkan)',
-            'Support NPU': 'Partiel — GPU Vulkan sur appareils compatibles',
+            'Support NPU': 'Non (GPU via Vulkan)',
             'Meilleur pour': 'La plupart des utilisateurs — meilleure interface + écosystème GGUF complet',
           },
           {
@@ -2081,7 +2068,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Sur Pixel 9 Pro (Tensor G5), retirez MLC Chat de la première place — les six applications s\'exécutent en CPU seul, et PocketPal AI et Maid avancent sur la qualité de l\'interface. L\'avantage NPU disparaît complètement sur Tensor G5 pour les applications d\'inférence tierces.',
+            text: 'Sur Pixel 9 Pro (Tensor G4), retirez MLC Chat de la première place — les six applications s\'exécutent en CPU seul, et PocketPal AI et Maid avancent sur la qualité de l\'interface. L’avance de vitesse de MLC Chat ne se retrouve pas sur Tensor G4 dans nos chiffres.',
           },
           {
             type: 'warning',
@@ -2102,8 +2089,8 @@ snippetBlocks: [
         ],
         items: [
           '**Téléphone Snapdragon 8 Elite (S25 Ultra, OnePlus 13) :** Commencez avec MLC Chat seulement si vous acceptez un APK installé manuellement, sans mise à jour depuis septembre 2024 ; sinon, commencez avec PocketPal AI. Si vous avez besoin de modèles pas dans la bibliothèque MLC Chat, ajoutez PocketPal AI comme votre deuxième application — elle couvre l\'écosystème GGUF complet avec inférence accélérée Vulkan.',
-          '**Pixel 9 Pro (Tensor G5) :** L\'avantage NPU disparaît — PocketPal AI est le meilleur choix pour la qualité d\'interface et la portée des modèles. MLC Chat bascule à CPU seul sur Tensor G5, perdant son avantage de vitesse.',
-          '**N\'importe quel Android, personnalisation en premier :** Ollama via Termux + un frontend de chat (Alpaca, Open WebUI dans Chrome) est la configuration la plus capable. Requiert ~30 minutes de travail terminal mais offre une API compatible OpenAI, utilisation d\'outils et accès à la bibliothèque de modèles Ollama complète.',
+          '**Pixel 9 Pro (Tensor G4) :** L’avance de vitesse de MLC Chat disparaît — PocketPal AI est le meilleur choix pour la qualité d\'interface et la portée des modèles. MLC Chat bascule à CPU seul sur Tensor G4, perdant son avantage de vitesse.',
+          '**N\'importe quel Android, personnalisation en premier :** Ollama via Termux + un frontend de chat connecté au serveur Ollama local est la configuration la plus capable. Requiert ~30 minutes de travail terminal mais offre une API compatible OpenAI, utilisation d\'outils et accès à la bibliothèque de modèles Ollama complète.',
           '**Téléphone dé-googlifié / confidentialité :** Maid depuis F-Droid. Fonctionne sur GrapheneOS, CalyxOS et autres builds dé-googlifiés. Pas de dépendance Play Services.',
           '**Documents, mémoire modifiable ou enfant qui utilise le téléphone :** MemoryAI (ajoutée après les benchmarks, non mesurée ici). Gratuite et hors ligne, avec un Kid Mode protégé par PIN ; les stores indiquent 4 Go de RAM minimum.',
           '**Modèles locaux et points d\'accès cloud dans une appli payante :** Laria (ajoutée après les benchmarks, non mesurée ici). Lisez d\'abord les notes sur le contenu et la classification d\'âge.',
@@ -2123,13 +2110,11 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Comparaison des chipsets : Snapdragon vs. MediaTek vs. Tensor',
         content:
-          '**Snapdragon 8 Elite est le chipset le plus capable pour l\'inférence IA locale sur Android en 2026 — son NPU Hexagon est le seul NPU mobile avec support vérifié dans MLC Chat.** Tensor G5 et MediaTek Dimensity 9400 exécutent les six applications en mode CPU ou GPU Vulkan uniquement.',
-                  image: '/images/best-local-llm-apps-android-2026-chipset-npu-hero-fr.webp',
-          imageCaption: 'Le NPU Hexagon exposé du Snapdragon 8 Elite fait tourner Phi-4 Mini à 22 tok/sec ; le chemin CPU seul du Tensor G5 atteint 10-18.',
+          '**Snapdragon 8 Elite est le chipset le plus capable pour l\'inférence IA locale sur Android en 2026 — MLC Chat sur son GPU a donné le résultat le plus rapide de notre test.** Tensor G4 et MediaTek Dimensity 9400 exécutent les six applications en mode CPU ou GPU Vulkan uniquement.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Le NPU Hexagon du Snapdragon 8 Elite livre 2–3× l\'inférence plus rapide qu\'l\'exécution CPU seul sur Android en 2026, mais seul MLC Chat expose cet avantage — toutes les autres applications basculent vers CPU ou GPU Vulkan sur tous les chipsets.',
+            text: 'Sur le Snapdragon 8 Elite, MLC Chat exécuté sur le GPU a atteint environ 1,6 à 2,2 fois la vitesse des applications CPU seul sur Phi-4 Mini ; aucune des six applications n’utilise le NPU.',
           },
         ],
         columns: ['Chipset', 'Trouvé dans', 'NPU pour applications tierces', 'Meilleur chemin d\'inférence', 'Vitesse Phi-4 Mini (estimée)'],
@@ -2137,16 +2122,16 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Trouvé dans': 'Série Galaxy S25, OnePlus 13, Xiaomi 15 Pro',
-            'NPU pour applications tierces': 'Oui — NPU Hexagon via MLCC (seul MLC Chat)',
-            'Meilleur chemin d\'inférence': 'NPU Hexagon (MLC Chat) ou GPU Vulkan (Maid, PocketPal)',
-            'Vitesse Phi-4 Mini (estimée)': '~22 tok/sec (NPU) / ~16–18 tok/sec (Vulkan)',
+            'NPU pour applications tierces': 'Non utilisé par les six applications',
+            'Meilleur chemin d\'inférence': 'GPU (MLC Chat) ou GPU Vulkan (Maid, PocketPal)',
+            'Vitesse Phi-4 Mini (estimée)': '~22 tok/sec (MLC Chat, GPU) / ~16–18 tok/sec (Vulkan)',
           },
           {
-            'Chipset': 'Google Tensor G5',
+            'Chipset': 'Google Tensor G4',
             'Trouvé dans': 'Série Pixel 9',
             'NPU pour applications tierces': 'Non — Google réserve NPU pour les applications Google',
             'Meilleur chemin d\'inférence': 'CPU (toutes les applications s\'exécutent en CPU seul)',
-            'Vitesse Phi-4 Mini (estimée)': '~12–15 tok/sec (CPU)',
+            'Vitesse Phi-4 Mini (estimée)': '~10–18 tok/sec (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
@@ -2158,7 +2143,7 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Trouvé dans': 'Série Galaxy S24, OnePlus 12',
-            'NPU pour applications tierces': 'Partiel — Hexagon génération antérieure, support MLC Chat limité',
+            'NPU pour applications tierces': 'Non utilisé par les six applications',
             'Meilleur chemin d\'inférence': 'GPU Vulkan ou CPU',
             'Vitesse Phi-4 Mini (estimée)': '~12–15 tok/sec (Vulkan)',
           },
@@ -2166,7 +2151,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Ne supposez pas que le NPU Google Tensor G5 bénéficie aux applications IA locales. Le NPU de Google est réservé aux services ML de première partie (Google Translate, Recorder, traitement de photos). Les applications d\'inférence tierces incluant les six dans ce guide s\'exécutent en CPU seul sur chaque téléphone Pixel. La RAM 16 GB du Pixel 9 Pro est son véritable avantage — plus d\'espace pour les modèles plus grands, pas d\'inférence plus rapide.',
+            text: 'Ne supposez pas que le NPU Google Tensor G4 bénéficie aux applications IA locales. Le NPU de Google est réservé aux services ML de première partie (Google Translate, Recorder, traitement de photos). Les applications d\'inférence tierces incluant les six dans ce guide s\'exécutent en CPU seul sur chaque téléphone Pixel. La RAM 16 GB du Pixel 9 Pro est son véritable avantage — plus d\'espace pour les modèles plus grands, pas d\'inférence plus rapide.',
           },
           {
             type: 'tip',
@@ -2178,10 +2163,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 26 septembre 2024 (il y a plus d’un an) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.** **MLC Chat (Machine Learning Compilation Chat) était l\'application IA locale la plus rapide lors de notre test sur Snapdragon 8 Elite.** Développée par l\'équipe MLC AI, elle compile les modèles en utilisant le framework MLCC qui adresse directement le NPU Hexagon Snapdragon — un chemin d\'optimisation indisponible aux applications utilisant llama.cpp ou des backends Vulkan génériques.',
+          '**⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 26 septembre 2024 (il y a plus de deux ans) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.** **MLC Chat (Machine Learning Compilation Chat) était l\'application IA locale la plus rapide lors de notre test sur Snapdragon 8 Elite.** Développée par l\'équipe MLC AI, elle compile les modèles en utilisant le framework MLCC et les exécute sur le GPU du téléphone ; sa documentation Android ne décrit aucune utilisation du NPU.',
         items: [
           '**Bibliothèque de modèles :** Curée — MLC Chat est livré avec un ensemble de modèles pré-compilés optimisés pour mobile (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). L\'importation de modèles personnalisés est disponible mais requiert la toolchain de compilation MLC — pas un processus simple d\'un clic.',
-          '**Utilisation du NPU :** Support NPU Hexagon vérifié sur Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Évalué à ~40 tokens/sec pour Qwen3 1.7B et ~22 tokens/sec pour Phi-4 Mini sur le S25 Ultra — comparé à ~12–16 tokens/sec CPU seul sur le même matériel.',
+          '**Utilisation du GPU :** s’exécute sur le GPU mobile selon la documentation Android de MLC ; aucun chemin NPU n’est documenté. Évalué à ~40 tokens/sec pour Qwen3 1.7B et ~22 tokens/sec pour Phi-4 Mini sur le S25 Ultra — comparé à ~8–16 tokens/sec CPU seul sur le même matériel.',
           '**Qualité de l\'interface :** Propre, fonctionnel, minimaliste. Interface de chat uniquement — pas d\'éditeur de prompt système, pas de cartes de caractères, pas de commutation multi-modèles. Adapté pour des tâches de chat focalisées, pas pour la configuration utilisateur avancée.',
           '**Feuille de partage Android :** Non supportée à partir de mai 2026. Impossible de recevoir du texte d\'autres applications via la feuille de partage standard.',
           '**Fiabilité hors ligne :** Excellente. Une fois un modèle compilé et mis en cache, MLC Chat n\'a pas besoin de connexion réseau pour discuter. Le processus d\'arrière-plan est stable comparé à certaines applications basées sur llama.cpp.',
@@ -2202,7 +2187,7 @@ snippetBlocks: [
           '**Maid est l\'application IA locale entièrement open-source, F-Droid-d\'abord pour Android — construite avec Flutter, utilisant llama.cpp comme backend d\'inférence et distribuée sans dépendance Google Play.** Elle supporte l\'importation GGUF directe depuis le gestionnaire de fichiers, l\'accélération GPU Vulkan sur appareils compatibles et fonctionne sur les builds Android dé-googlifiés (GrapheneOS, CalyxOS).',
         items: [
           '**Bibliothèque de modèles :** Sans restriction. N\'importe quel fichier de modèle GGUF peut être importé via le gestionnaire de fichiers Android ou téléchargé via URL. Cela inclut les modèles pas sur Hugging Face ou dans les bibliothèques d\'applications curées.',
-          '**Utilisation du NPU :** Chemin GPU Vulkan sur appareils compatibles — pas de NPU dédié. Sur Snapdragon 8 Elite, Vulkan livre ~18 tokens/sec pour Phi-4 Mini, comparé à ~22 tokens/sec avec le chemin NPU de MLC. Pas d\'accès NPU Hexagon.',
+          '**Utilisation du NPU :** Chemin GPU Vulkan sur appareils compatibles — pas de NPU. Sur Snapdragon 8 Elite, Vulkan livre ~18 tokens/sec pour Phi-4 Mini, comparé à ~22 tokens/sec avec MLC Chat.',
           '**Qualité de l\'interface :** Fonctionnel mais moins poli que PocketPal AI ou Layla. L\'éditeur de prompt système, les contrôles de température et la gestion basique de l\'historique de chat sont présents. Le support des cartes de caractères est limité.',
           '**Feuille de partage Android :** Non supportée à partir de mai 2026.',
           '**Fiabilité hors ligne :** Excellente — l\'inférence basée sur llama.cpp est stable. Les limites d\'arrière-plan des ROM OEM (Samsung, OnePlus) s\'appliquent toujours.',
@@ -2223,7 +2208,7 @@ snippetBlocks: [
           '**Layla est l\'application IA locale Android la plus accessible pour débutants — elle abstrait la gestion de modèles derrière un flux de téléchargement curé, ne nécessite pas de terminal et présente une interface de chat soignée sans exposer les paramètres d\'inférence.** Le compromis est une sélection de modèles plus petite et l\'inférence CPU seul.',
         items: [
           '**Bibliothèque de modèles :** Curée, ensemble plus petit. Layla offre une expérience de téléchargement gérée — sélectionnez un modèle depuis la bibliothèque in-app et il est automatiquement téléchargé et configuré. L\'importation GGUF personnalisée n\'est pas une fonction principale.',
-          '**Utilisation du NPU :** Chemin CPU seul — pas de GPU Vulkan ou NPU Hexagon. Cela rend Layla la plus lente des six sur Snapdragon 8 Elite (~14 tokens/sec pour Phi-4 Mini) mais cohérente sur tous les chipsets Android.',
+          '**Utilisation du NPU :** Chemin CPU seul — ni GPU ni NPU. Layla reste ainsi derrière les applications sur GPU sur Snapdragon 8 Elite (~14 tokens/sec pour Phi-4 Mini), mais devant Private AI et Ollama, et cohérente sur tous les chipsets Android.',
           '**Qualité de l\'interface :** Meilleure des six applications pour les nouveaux utilisateurs. Interface focalisée sur le chat avec gestion de conversation claire, pas de surcharge de paramètres et commutation de modèles souple.',
           '**Feuille de partage Android :** Supportée — Layla peut recevoir du texte d\'autres applications via la feuille de partage Android, ce qui en fait l\'une des deux applications dans ce guide qui s\'intègrent au flux de partage Android standard.',
           '**Fiabilité hors ligne :** Bonne. Entièrement hors ligne après le téléchargement du modèle. Moins susceptible aux tueurs d\'arrière-plan car aucun processus serveur local s\'exécute (contrairement à Ollama via Termux).',
@@ -2252,11 +2237,11 @@ snippetBlocks: [
         ],
         items: [
           '**Bibliothèque de modèles :** Illimitée — la bibliothèque de modèles Ollama complète est disponible via `ollama pull [nom-de-modèle]`. C\'est l\'accès au modèle le plus large de toute application dans ce guide.',
-          '**Utilisation du NPU :** CPU seul dans le build Ollama ARM64 standard. Pas de support GPU Vulkan ou NPU Hexagon dans la configuration Termux standard à partir de mai 2026. Cela rend Ollama le plus lent en tokens/sec bruts (~10 tokens/sec pour Phi-4 Mini sur S25 Ultra).',
+          '**Utilisation du NPU :** CPU seul dans le build Ollama ARM64 standard. Pas de support GPU Vulkan ni NPU dans la configuration Termux standard à partir de mai 2026. Cela rend Ollama le plus lent en tokens/sec bruts (~10 tokens/sec pour Phi-4 Mini sur S25 Ultra).',
           '**Utilisation d\'outils et appel de fonction :** Supporté — Ollama sur Android gère l\'utilisation d\'outils de la même manière que sur le bureau. Connectez n\'importe quel frontend capable d\'utilisation d\'outils à localhost:11434.',
           '**Feuille de partage Android :** Non directement supportée. Workaround : utilisez un raccourci Termux:Widget pour rediriger le contenu du presse-papiers vers `ollama run [modèle]`.',
           '**Fiabilité d\'arrière-plan :** Problématique sur Samsung et OnePlus sans whitelist d\'optimisation de batterie. Créez un raccourci Termux:Widget pour `ollama serve` et verrouillez Termux dans la barre d\'applications récentes. Samsung One UI requiert de désactiver explicitement "Applications en veille" pour Termux.',
-          '**Chemin d\'installation :** Termux depuis F-Droid, puis le script d\'installation Ollama via curl.',
+          '**Chemin d\'installation :** Termux depuis F-Droid, puis `pkg install ollama`.',
         ],
         callouts: [
           {
@@ -2297,7 +2282,7 @@ snippetBlocks: [
           '**PocketPal AI est la meilleure application IA locale Android tout-en-un pour la plupart des utilisateurs en 2026.** Elle combine l\'écosystème de modèles GGUF complet (n\'importe quel modèle depuis Hugging Face), l\'accélération GPU Vulkan, l\'interface utilisateur native mobile la plus soignée des six applications, le support direct de la feuille de partage Android et la gestion correcte du stockage Android — une combinaison qu\'aucune autre application unique dans ce guide ne correspond.',
         items: [
           '**Bibliothèque de modèles :** Écosystème GGUF complet — parcourez et téléchargez directement depuis Hugging Face dans l\'application, ou importez des fichiers GGUF locaux. Cela couvre la même portée que Maid tout en ajoutant une interface de découverte curée.',
-          '**Utilisation du NPU :** Chemin GPU Vulkan sur appareils compatibles. Sur Snapdragon 8 Elite, livre ~16 tokens/sec sur Phi-4 Mini — derrière le chemin NPU de MLC (~22 tokens/sec) mais devant toutes les applications CPU seul sur le même matériel.',
+          '**Utilisation du NPU :** Chemin GPU Vulkan sur appareils compatibles. Sur Snapdragon 8 Elite, livre ~16 tokens/sec sur Phi-4 Mini — derrière MLC Chat (~22 tokens/sec) mais devant toutes les applications CPU seul sur le même matériel.',
           '**Qualité de l\'interface :** Meilleure interface utilisateur native mobile des six applications. Navigation par gestes, gestion de conversation, éditeur de prompt système, benchmarking de modèles et un panneau d\'paramètres par modèle. Construit avec React Native + llama.rn.',
           '**Feuille de partage Android :** Supportée — PocketPal AI et Layla sont les deux seules applications dans ce guide qui s\'intègrent à la feuille de partage Android. Surligner du texte dans n\'importe quelle application → Partager → PocketPal AI.',
           '**Fiabilité hors ligne :** Excellente. Pas de processus serveur d\'arrière-plan (contrairement à Ollama via Termux) — l\'inférence s\'exécute in-process, évitant les problèmes de tueur d\'arrière-plan Android que les approches basées sur serveur affectent.',
@@ -2432,7 +2417,7 @@ snippetBlocks: [
           '**Prefy est un espace d’agents multi-modèles dont la version Android est un APK signé ou une appli web dans Chrome, en plus des applis pour Mac, Windows et Linux.** Il a été ajouté après la comparaison principale ; il n’est donc pas dans le tableau comparatif et n’a pas fait partie de nos tests.',
         items: [
           '**Ce qu’il fait :** L’éditeur décrit des agents qui partagent une mémoire modifiable, plus de 40 connecteurs et des étapes de validation avant d’envoyer, de réserver ou de payer, synchronisés avec les applis de bureau et un bot Telegram. Nous n’avons rien vérifié de cela.',
-          '**Modèles :** L’appli mobile est un client de l’espace de travail. L’éditeur cite Claude, Codex, Gemini, Grok, Cursor et Ollama en local comme fournisseurs et décrit Ollama pour les installations de bureau et Linux ; faire tourner un modèle sur le téléphone lui-même n’est pas documenté.',
+          '**Modèles :** L’appli mobile est un client de l’espace de travail. L’éditeur cite Claude, Codex, Gemini, Grok, Cursor (renommé Grok Build) et Ollama en local comme fournisseurs et décrit Ollama pour les installations de bureau et Linux ; faire tourner un modèle sur le téléphone lui-même n’est pas documenté.',
           '**Configuration et prix :** Android 11 ou ultérieur selon l’éditeur (paquet com.prefy.app). Prefy est en bêta fermée avec 100 messages de départ ; les prix publics suivront après la bêta.',
           '**Confidentialité et licence :** La politique de confidentialité nomme Dear Innovations OÜ, en Estonie, et indique que les requêtes vont au fournisseur d’IA choisi. Aucun code source public n’a été trouvé pour l’appli (le dépôt MIT sur GitHub contient des documents de référence) ; elle ne dit pas si les requêtes pour les modèles locaux transitent par les serveurs de Prefy.',
           '**Installation :** APK signé depuis prefy.com/download/android ou appli web sur cloud.prefy.com ; la page de téléchargement ne renvoie à aucune fiche Google Play. La dernière entrée du journal des modifications date du 13 décembre 2026.',
@@ -2660,10 +2645,10 @@ snippetBlocks: [
         title: 'Erreurs courantes',
         content: '**La plupart des erreurs avec les applications IA locales Android proviennent de quatre erreurs évitables.**',
         items: [
-          '**Installation de Termux depuis le Play Store.** La version Play Store de Termux est obsolète (Termux a cessé de la mettre à jour en 2020). Le build actuellement maintenu est sur F-Droid. `pkg install curl` et le script d\'installation Ollama échouent tous les deux dans la version Play Store de Termux.',
-          '**S\'attendre à une vitesse NPU sur un téléphone Pixel.** Le NPU Tensor G5 de Google n\'est pas accessible aux applications tierces. Les six applications s\'exécutent en CPU seul sur tous les modèles Pixel. L\'avantage NPU de MLC s\'applique uniquement à Snapdragon 8 Elite et ne s\'étend pas à Pixel.',
+          '**Installation de Termux depuis le Play Store.** La version Play Store de Termux est obsolète (Termux a cessé de la mettre à jour en 2020). Le build actuellement maintenu est sur F-Droid. `pkg install curl` et `pkg install ollama` échouent tous les deux dans la version Play Store de Termux.',
+          '**S’attendre aux vitesses Snapdragon sur un téléphone Pixel.** Le NPU Tensor G4 de Google n\'est pas accessible aux applications tierces. Les six applications s\'exécutent en CPU seul sur tous les modèles Pixel. L’avance de vitesse de MLC Chat a été mesurée sur Snapdragon 8 Elite et ne s’étend pas à Pixel.',
           '**Ignorer la whitelist d\'optimisation de batterie sur Samsung.** Les téléphones Galaxy terminent les processus d\'arrière-plan agressivement. Une génération durant plus de 90 secondes sera probablement interrompue par la politique de tueur d\'arrière-plan à moins que Termux ou l\'application IA soit explicitement whitelisté.',
-          '**Télécharger des modèles trop volumineux pour l\'appareil.** Un modèle 7B Q4_K_M (~4.7 GB) requiert ~6 GB de RAM disponible. Sur un téléphone 12 GB avec surcharge système, c\'est serré. Sur un téléphone 8 GB, cela va OOM-kill l\'application au milieu de la génération. Utilisez Phi-4 Mini (3.8B, ~2.7 GB) pour appareils 8–10 GB et Qwen3 1.7B (~1.1 GB) pour n\'importe quoi en-dessous.',
+          '**Télécharger des modèles trop volumineux pour l\'appareil.** Un modèle 7B Q4_K_M (~4.7 GB) requiert ~6 GB de RAM disponible. Sur un téléphone 12 GB avec surcharge système, c\'est serré. Sur un téléphone 8 GB, cela va OOM-kill l\'application au milieu de la génération. Utilisez Phi-4 Mini (3.8B, ~2.7 GB) sur les appareils de 10–12 GB ; avec 8 GB, c’est juste, prenez donc Qwen3 1.7B (~1.1 GB) dans ce cas et en dessous.',
           '**Supposer que le stockage est accessible dans les Téléchargements.** La plupart des applications IA locales stockent les fichiers de modèle dans un stockage d\'application privé (`/data/user/0/[app-package]/`), que le gestionnaire de fichiers ne peut pas consulter sans root. Si vous téléchargez un GGUF dans le dossier Téléchargements et vous attendez à ce que l\'application le trouve, elle ne le trouvera pas — utilisez la fonction d\'importation in-app ou pointez vers le bon chemin dans les paramètres.',
           '**Exécuter simultanément deux applications d\'inférence.** Chaque application charge le modèle en RAM. Deux modèles 3B sur un téléphone 12 GB laissent ~5 GB pour le système d\'exploitation, ce qui déclenche les tueurs. Si vous utilisez MLC Chat et PocketPal AI, fermez l\'une avant d\'ouvrir l\'autre.',
         ],
@@ -2677,9 +2662,9 @@ snippetBlocks: [
           'GitHub PocketPal AI — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)',
           'Documentation officielle Ollama — [ollama.com](https://ollama.com)',
           'Documentation officielle Termux — [wiki.termux.com](https://wiki.termux.com)',
-          'Documentation technique NPU Hexagon Snapdragon 8 Elite — Réseau de développeurs Qualcomm',
+          'Documentation technique Snapdragon 8 Elite — Réseau de développeurs Qualcomm',
           'Spécifications APU MediaTek Dimensity 9400 — Page produit MediaTek',
-          'Vue d\'ensemble du chipset Google Tensor G5 — Documentation matériel Google',
+          'Vue d\'ensemble du chipset Google Tensor G4 — Documentation matériel Google',
           'Limites de processus d\'arrière-plan d\'Android et optimisation de batterie — Documentation développeur Android',
         ],
       },
@@ -2689,15 +2674,15 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Un Pixel 9 Pro peut-il exécuter un modèle 7B ?',
-            a: 'Oui, le Pixel 9 Pro a 16 GB RAM — assez d\'espace pour exécuter un modèle 7B Q4_K_M (~4.7 GB de poids de modèle) avec encore une RAM système disponible. La vitesse est ~8–10 tokens/sec à cette taille (CPU seul sur Tensor G5). Utilisez PocketPal AI ou Maid avec un GGUF 7B pour ce cas d\'utilisation. Pour une vitesse de conversation en temps réel sur Pixel 9 Pro, restez à Phi-4 Mini (3.8B, ~14 tokens/sec).',
+            a: 'Oui, le Pixel 9 Pro a 16 GB RAM — assez d\'espace pour exécuter un modèle 7B Q4_K_M (~4.7 GB de poids de modèle) avec encore une RAM système disponible. La vitesse est ~8–10 tokens/sec à cette taille (CPU seul sur Tensor G4). Utilisez PocketPal AI ou Maid avec un GGUF 7B pour ce cas d\'utilisation. Pour une vitesse de conversation en temps réel sur Pixel 9 Pro, restez à Phi-4 Mini (3.8B, ~10–18 tokens/sec).',
           },
           {
             q: 'Ces applications utilisent-elles le NPU Snapdragon ?',
-            a: 'Seul MLC Chat utilise le NPU Hexagon Snapdragon et uniquement sur les appareils Snapdragon 8 Elite (série Galaxy S25, OnePlus 13). Les cinq autres applications utilisent CPU ou GPU Vulkan. Le NPU Hexagon offre 2–3× une inférence plus rapide dans MLC Chat comparé au chemin CPU sur le même appareil.',
+            a: 'Non. Aucune des six applications n’utilise le NPU ici. MLC Chat s’exécute sur le GPU mobile (selon la documentation Android de MLC), Maid et PocketPal AI utilisent le GPU Vulkan ou le CPU, les autres le CPU. ',
           },
           {
             q: 'Puis-je exécuter l\'IA locale sur un Samsung Galaxy S22 ?',
-            a: 'Oui, sur les variantes 8 GB RAM. Le Galaxy S22 exécute Snapdragon 8 Gen 1 (ou Exynos 2200 dans certaines régions). PocketPal AI et Maid avec Qwen3 1.7B ou SmolLM2 1.7B fonctionnent à ~8–12 tokens/sec. Phi-4 Mini (3.8B) est possible mais serré sur 8 GB RAM — fermez d\'abord les autres applications. Le chemin NPU de MLC n\'est pas vérifié sur Snapdragon 8 Gen 1.',
+            a: 'Oui, sur les variantes 8 GB RAM. Le Galaxy S22 exécute Snapdragon 8 Gen 1 (ou Exynos 2200 dans certaines régions). PocketPal AI et Maid avec Qwen3 1.7B ou SmolLM2 1.7B fonctionnent à ~8–12 tokens/sec. Phi-4 Mini (3.8B) est possible mais serré sur 8 GB RAM — fermez d\'abord les autres applications. L’APK de démonstration de MLC est compilé pour le Snapdragon 8 Gen 2 ; MLC Chat n’est donc pas vérifié sur Snapdragon 8 Gen 1.',
           },
           {
             q: 'Ai-je besoin de rooter mon téléphone pour l\'IA locale ?',
@@ -2725,7 +2710,7 @@ snippetBlocks: [
           },
           {
             q: 'Puis-je exécuter plusieurs modèles simultanément ?',
-            a: 'Uniquement si votre appareil a assez de RAM pour les deux modèles plus le surcharge Android. Sur un Pixel 9 Pro 16 GB : deux modèles Phi-4 Mini (2.7 GB chacun) laissent ~10 GB pour le système d\'exploitation — techniquement faisable mais très serré. En pratique, fermez une application avant d\'ouvrir l\'autre. Ollama via Termux supporte le changement de modèle avec un processus `ollama serve` unique, chargeant chaque modèle à la fois.',
+            a: 'Uniquement si votre appareil a assez de RAM pour les deux modèles plus le surcharge Android. Sur un Pixel 9 Pro 16 GB : deux modèles Phi-4 Mini (2.7 GB chacun) laissent environ 10 GB pour Android et les autres applications : cela tient, même si Android peut encore arrêter des applications en arrière-plan. En pratique, fermez une application avant d\'ouvrir l\'autre. Ollama via Termux supporte le changement de modèle avec un processus `ollama serve` unique, chargeant chaque modèle à la fois.',
           },
           {
             q: 'Dois-je considérer la CNIL avec les applications IA locales sur Android ?',
@@ -2795,12 +2780,11 @@ snippetBlocks: [
     title: '2026年 Android用ローカルLLMアプリの最良 : 6つのアプリ実機比較',
     seoTitle: 'スマホでローカルLLM 2026年：Android最速アプリ',
     intro:
-      '**当サイトのテストでは、MLC Chat が Android ローカルLLM アプリで最速でした—Galaxy S25 Ultra と OnePlus 13 の Snapdragon Hexagon NPU を利用して Qwen3 1.7B で ~40 tokens/sec に達し、同じハードウェアの CPU のみのアプリの 8–12 tokens/sec と比較できます。ただし Android 用 APK は 2024年9月26日以降更新されていないため、万能型ではなく速度重視の選択肢と考えてください。PocketPal AI はほとんどのユーザーにとって最適なバランス型アプリです：すべての GGUF モデルをサポートし、ポーランド済みネイティブ UI、Android ストレージを正しく処理します。Ollama via Termux はパワーユーザー向けのパス—完全な Ollama エコシステム（すべてのモデル、OpenAI 互換 API、ツール利用）をあなたのフォンで、端末セットアップのコストで実現します。Maid は open-source の厳格な選択肢：F-Droid 経由で配布、完全にオフライン、Google Play 依存なし、GGUF 直接インポート。Layla は初心者向けのキュレーションされたモデル選択肢。Private AI はプライバシー重視ユーザー向けで、セットアップはシンプルです。Android ユーザーは iPhone と比較して重要な利点を持っています：サイドローディング、Termux、F-Droid からのインストール能力は iOS で単に利用できないツールへのアクセスを可能にします。2026年、6つの Android アプリがローカル言語モデルを完全にオフラインで実行しています：MLC Chat、Maid、Layla、Ollama via Termux、Private AI、PocketPal AI。これらは NPU 利用、モデルライブラリの幅、Android 統合で異なります—最適な選択は、速度（MLC Chat with Hexagon NPU）、最大のモデル柔軟性（Ollama via Termux）、またはポーランド済みネイティブ UI（Layla または PocketPal AI）のどちらを優先するかによります。本ガイドは Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G5）、OnePlus 13（Snapdragon 8 Elite）での 6 つのアプリを比較し、Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5 推論、Android 断片化の現実、各アプリがストレージ、バックグラウンド制限、Android シェアシートをどう処理するかをカバーしています。MemoryAIは主な比較の後に追加したもので、計測はしていません。Laria、Mobile LM Server、On Device LLMは後から追加したもので、これらも計測していません。',
+      '**当サイトのテストでは、MLC Chat が Android ローカルLLM アプリで最速でした—Galaxy S25 Ultra と OnePlus 13 のモバイル GPU で実行し Qwen3 1.7B で ~40 tokens/sec に達し、同じハードウェアの CPU のみのアプリの 8–16 tokens/sec と比較できます。ただし Android 用 APK は 2024年9月26日以降更新されていないため、万能型ではなく速度重視の選択肢と考えてください。PocketPal AI はほとんどのユーザーにとって最適なバランス型アプリです：すべての GGUF モデルをサポートし、ポーランド済みネイティブ UI、Android ストレージを正しく処理します。Ollama via Termux はパワーユーザー向けのパス—完全な Ollama エコシステム（すべてのモデル、OpenAI 互換 API、ツール利用）をあなたのフォンで、端末セットアップのコストで実現します。Maid は open-source の厳格な選択肢：F-Droid 経由で配布、完全にオフライン、Google Play 依存なし、GGUF 直接インポート。Layla は初心者向けのキュレーションされたモデル選択肢。Private AI はプライバシー重視ユーザー向けで、セットアップはシンプルです。Android ユーザーは iPhone と比較して重要な利点を持っています：サイドローディング、Termux、F-Droid からのインストール能力は iOS で単に利用できないツールへのアクセスを可能にします。2026年、6つの Android アプリがローカル言語モデルを完全にオフラインで実行しています：MLC Chat、Maid、Layla、Ollama via Termux、Private AI、PocketPal AI。これらは GPU の利用、モデルライブラリの幅、Android 統合で異なります—最適な選択は、速度（GPU で動く MLC Chat）、最大のモデル柔軟性（Ollama via Termux）、またはポーランド済みネイティブ UI（Layla または PocketPal AI）のどちらを優先するかによります。本ガイドは Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G4）、OnePlus 13（Snapdragon 8 Elite）での 6 つのアプリを比較し、Snapdragon vs MediaTek vs Tensor G4 の推論、Android 断片化の現実、各アプリがストレージ、バックグラウンド制限、Android シェアシートをどう処理するかをカバーしています。MemoryAIは主な比較の後に追加したもので、計測はしていません。Laria、Mobile LM Server、On Device LLMは後から追加したもので、これらも計測していません。',
     metaDescription:
-      'スマホでローカル LLM を動かす 2026年 — S25 Ultra、Pixel 9 Pro、OnePlus 13 の実機ベンチマーク。NPU 速度、GGUF 対応、RAM 制限、おすすめアプリ 6 本と使い方を比較。',
-    heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-ja.webp',
+      'スマホでローカル LLM を動かす 2026年 — S25 Ultra、Pixel 9 Pro、OnePlus 13 の実機ベンチマーク。GPU 速度、GGUF 対応、RAM 制限、おすすめアプリ 6 本と使い方を比較。',
     twitterDescription:
-      'Android ローカルAI 2026：MLC Chat は Snapdragon Hexagon NPU で ~40 tok/sec に到達。Maid は完全な GGUF アクセスを提供。Ollama via Termux はパワーユーザー向け。S25 Ultra、Pixel 9 Pro、OnePlus 13 での 6 アプリ完全比較。',
+      'Android ローカルAI 2026：MLC Chat は Snapdragon の GPU で ~40 tok/sec に到達。Maid は完全な GGUF アクセスを提供。Ollama via Termux はパワーユーザー向け。S25 Ultra、Pixel 9 Pro、OnePlus 13 での 6 アプリ完全比較。',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -2812,10 +2796,10 @@ snippetBlocks: [
     ],
     current_hardware_mentioned: [
       'Samsung Galaxy S25 Ultra (Snapdragon 8 Elite)',
-      'Pixel 9 Pro (Tensor G5)',
+      'Pixel 9 Pro (Tensor G4)',
       'OnePlus 13 (Snapdragon 8 Elite)',
-      'Snapdragon 8 Elite Hexagon NPU',
-      'Google Tensor G5',
+      'Snapdragon 8 Elite (Adreno GPU)',
+      'Google Tensor G4',
       'MediaTek Dimensity 9400 APU',
     ],
     audience:
@@ -2832,23 +2816,23 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ 警告：MLC Chatアプリは2024年9月26日以降（1年以上前）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。**',
+      '**ほとんどの Android ユーザーには PocketPal AI が最適です。任意の GGUF モデルを使え、UI が洗練され、ストレージの扱いも適切です。当サイトの Snapdragon 8 Elite テストでは MLC Chat が最速でしたが、⚠️ 2024年9月26日以降（2年以上）更新がなく、メンテナンスされていない可能性があります。利用前に確認してください（MLCのドキュメントによると APK 配布のみ）。実機で比較したのは6つのアプリで、下で紹介するその他のアプリは測定していません。**',
     quickAnswerTop: {
       ja: {
         question: '2026年 Android でローカルAIを実行するのに最適なアプリは？',
         answer:
-          '当サイトのテストでは、MLC Chat は Snapdragon 8 Elite デバイス（S25 Ultra、OnePlus 13）上で Hexagon NPU サポートのおかげで最速でした（Qwen3 1.7B で ~40 tokens/sec）。ただし Android 用 APK は 2024年9月26日以降更新されていません。PocketPal AI はほとんどのユーザーにとって最適な全体選択肢です：広い GGUF サポート、ポーランド済み UI、正しい Android ストレージハンドリング。Ollama via Termux はツール利用を含むすべての Ollama エコシステムと OpenAI 互換 API を提供します。Pixel 9 Pro（Tensor G5）では、サードパーティアプリに対する NPU サポートは限定的です—MLC Chat と PocketPal AI の両方が CPU のみで実行でき、Phi-4 Mini で ~12–18 tokens/sec を提供します。',
+          '当サイトのテストでは、MLC Chat は Snapdragon 8 Elite デバイス（S25 Ultra、OnePlus 13）上で GPU 実行により最速でした（Qwen3 1.7B で ~40 tokens/sec）。ただし Android 用 APK は 2024年9月26日以降更新されていません。PocketPal AI はほとんどのユーザーにとって最適な全体選択肢です：広い GGUF サポート、ポーランド済み UI、正しい Android ストレージハンドリング。Ollama via Termux はツール利用を含むすべての Ollama エコシステムと OpenAI 互換 API を提供します。Pixel 9 Pro（Tensor G4）では、サードパーティアプリが使える NPU パスはここではありません—MLC Chat と PocketPal AI の両方が CPU のみで実行でき、Phi-4 Mini で ~10–18 tokens/sec を提供します。',
         bullets: [
-          'MLC Chat — 当サイトのテストで Snapdragon 8 Elite の Hexagon NPU 経由で最速：Galaxy S25 Ultra で ~40 tok/sec（Qwen3 1.7B）。APKのみの配布で、アプリは2024年9月26日以降更新がありません。',
+          'MLC Chat — 当サイトのテストで Snapdragon 8 Elite の GPU 実行で最速：Galaxy S25 Ultra で ~40 tok/sec（Qwen3 1.7B）。APKのみの配布で、アプリは2024年9月26日以降更新がありません。',
           'PocketPal AI — 全体で最良：GGUF サポート、ポーランド済み UI、正しい Android ストレージハンドリング、Hugging Face 統合。',
           'Ollama via Termux — パワーユーザー向け最良：完全な Ollama エコシステム、ツール利用、デバイス上の OpenAI 互換 API。',
           'Maid — open-source 選択肢として最良：F-Droid 配布、Google Play 依存なし、ファイルマネージャーからの GGUF 直接インポート。',
           'Layla — 初心者向け最良：キュレーションされたモデルダウンロード、シンプルなオンボーディング、端末不要。',
           'Private AI — プライバシー重視ユーザー向け：端末内チャットと簡単なセットアップ。',
-          'Tensor G5（Pixel 9）では：NPU はサードパーティアプリに公開されていません—6つすべてのアプリが CPU のみで実行、Phi-4 Mini で 10–18 tok/sec を提供。',
+          'Tensor G4（Pixel 9）では：NPU はサードパーティアプリに公開されていません—6つすべてのアプリが CPU のみで実行、Phi-4 Mini で 10–18 tok/sec を提供。',
           'Android の利点：Termux、F-Droid、サイドローディングは iOS では利用できないツールをアンロック—Ollama via Termux には iPhone 相当物がありません。',
         ],
-        updatedDate: '2026-05-08',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
@@ -2887,16 +2871,16 @@ snippetBlocks: [
       { label: '関連する読み物', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'このスライドデッキは、3台の実機（Galaxy S25 Ultra、Pixel 9 Pro、OnePlus 13）でテストした6つのAndroidローカルLLMアプリ比較、速度表（MLC Chat ~40 tok/sec、Hexagon NPU）、チップセット比較（Snapdragon 8 Elite vs Tensor G5 vs MediaTek Dimensity 9400）、ユースケース別アプリ選択ガイド、Androidバックグラウンド制限の回避策、6つのよくある間違いをカバーしています。PDFをAndroidローカルAIリファレンスカードとしてダウンロードしてください。',
+    gammaDescription: 'このスライドデッキは、3台の実機（Galaxy S25 Ultra、Pixel 9 Pro、OnePlus 13）でテストした6つのAndroidローカルLLMアプリ比較、速度表（MLC Chat ~40 tok/sec、GPU）、チップセット比較（Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400）、ユースケース別アプリ選択ガイド、Androidバックグラウンド制限の回避策、6つのよくある間違いをカバーしています。PDFをAndroidローカルAIリファレンスカードとしてダウンロードしてください。',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat は、当サイトの Snapdragon 8 Elite テストで速度リーダーでした。** Hexagon NPU は Galaxy S25 Ultra 上の Qwen3 1.7B で ~40 tokens/sec と Phi-4 Mini で ~22 tokens/sec を提供します—同じハードウェアの CPU のみのアプリの 3–4 倍速いです。アプリ自体は2024年9月26日以降更新がありません。',
+          '**MLC Chat は、当サイトの Snapdragon 8 Elite テストで速度リーダーでした。** GPU 実行により Galaxy S25 Ultra 上の Qwen3 1.7B で ~40 tokens/sec と Phi-4 Mini で ~22 tokens/sec を提供します—Phi-4 Mini では同じハードウェアの CPU のみのアプリの約1.6～2.2倍の速度です。アプリ自体は2024年9月26日以降更新がありません。',
           '**PocketPal AI はほとんどの Android ユーザーにとって最良の全体選択肢です。** 完全な GGUF エコシステムをサポートし、Hugging Face 統合、Android ストレージを正しく処理、6 つのアプリ中で最もポーランド済みなモバイルネイティブ UI を持ちます。',
           '**Ollama via Termux は、Ollama の全エコシステムと OpenAI 互換のローカル API を Android にもたらします。** ローカル API を持つアプリはこれだけではありません（Mobile LM Server と On Device LLM も掲げています）が、Ollama の全モデルライブラリとツール利用を使える方法です。',
-          '**Tensor G5（Pixel 9 Pro）はサードパーティアプリに NPU を公開しません。** 6 つすべてのアプリは Pixel 9 Pro 上で CPU のみで実行し、Phi-4 Mini で 10–18 tokens/sec を提供します—同等の Snapdragon 8 Elite 結果より遅いです。',
+          '**Tensor G4（Pixel 9 Pro）はサードパーティアプリに NPU を公開しません。** 6 つすべてのアプリは Pixel 9 Pro 上で CPU のみで実行し、Phi-4 Mini で 10–18 tokens/sec を提供します—同等の Snapdragon 8 Elite 結果より遅いです。',
           '**Maid は F-Droid / 脱 Google 選択肢です。** Play Store 依存なし、Google アカウント不要、ファイルマネージャーから GGUF 直接インポート。Google サービスを避ける Android ユーザーにとって最良の選択肢。',
           '**MemoryAIは、文書、編集できるメモリ、またはお子さまがスマホを使う場合の選択肢です(ベンチマークの後に追加したため、ここでは計測していません)。** 無料でオフライン動作し、PIN付きキッズモードとGGUF取り込みを備えます。クローズドソースで、Google Playには1.0.89が掲載されています。',
           '**Lariaは、ローカルモデルとクラウドエンドポイントを1つのアプリで使いたい人向けの有料の選択肢です(ベンチマークの後に追加したため、ここでは計測していません)。** クローズドソースで、米国ストアでは3.99ドル(2026年12月13日時点)。開発者のページには露骨なサンプルが掲載されています。',
@@ -2911,12 +2895,12 @@ snippetBlocks: [
         id: 'quick-facts',
         title: '重要な事実',
         items: [
-          '**テストデバイス：** Samsung Galaxy S25 Ultra（Snapdragon 8 Elite、12 GB RAM）、Google Pixel 9 Pro（Tensor G5、16 GB RAM）、OnePlus 13（Snapdragon 8 Elite、16 GB RAM）。',
-          '**テストされたチップセットファミリー：** Snapdragon 8 Elite（Hexagon NPU）、Tensor G5（サードパーティアプリに NPU 非公開）、MediaTek Dimensity 9400（APU 仕様カバー；テストデバイスではない）。',
+          '**テストデバイス：** Samsung Galaxy S25 Ultra（Snapdragon 8 Elite、12 GB RAM）、Google Pixel 9 Pro（Tensor G4、16 GB RAM）、OnePlus 13（Snapdragon 8 Elite、16 GB RAM）。',
+          '**テストされたチップセットファミリー：** Snapdragon 8 Elite、Tensor G4（サードパーティアプリに NPU 非公開）、MediaTek Dimensity 9400（APU 仕様カバー；テストデバイスではない）。',
           '**12 GB Android 向け最良モデル：** Phi-4 Mini（3.8B、Q4_K_M で ~2.7 GB）—すべての 6 つのアプリ上で 3 つすべてのテストデバイスで実行。',
           '**8 GB Android 向け最良モデル：** Qwen3 1.7B または SmolLM2 1.7B—すべてのアプリで実行；非常に制約されたデバイス向け Gemma 3 1B。',
           '**3B モデル向け最小 RAM：** 6 GB デバイス RAM。以下は 1.7B モデルに固執してください。',
-          '**S25 Ultra でのトークン/秒（Phi-4 Mini）：** MLC Chat ~22 tok/sec（NPU）、PocketPal AI ~16 tok/sec（CPU/Vulkan）、Maid ~18 tok/sec（Vulkan）、Layla ~14 tok/sec（CPU）、Private AI ~13 tok/sec（CPU）、Ollama Termux ~10 tok/sec（CPU）。',
+          '**S25 Ultra でのトークン/秒（Phi-4 Mini）：** MLC Chat ~22 tok/sec（GPU）、PocketPal AI ~16 tok/sec（CPU/Vulkan）、Maid ~18 tok/sec（Vulkan）、Layla ~14 tok/sec（CPU）、Private AI ~13 tok/sec（CPU）、Ollama Termux ~10 tok/sec（CPU）。',
           '**Play Store vs. F-Droid：** Layla、PocketPal AI、Private AI は Google Play。MLC Chat は MLC の Android ドキュメントから APK をダウンロードします。Maid は主に F-Droid。Ollama via Termux は F-Droid から Termux を必要。',
           '**シェアシート統合（Android）：** 2026 年 5 月時点で PocketPal AI と Layla のみが Android シェアシート入力をネイティブ処理。',
         ],
@@ -2925,27 +2909,25 @@ snippetBlocks: [
         id: 'comparison-table',
         title: '比較表',
         content:
-          '**トークン速度は Samsung Galaxy S25 Ultra（Snapdragon 8 Elite、12 GB RAM）上で Phi-4 Mini を Q4_K_M 量子化で実行して測定。** NPU 利用はアプリにより異なります—MLC Chat は 2026 年 5 月時点で唯一の検証済み Hexagon NPU サポートのあるアプリです。',
-                  image: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-ja.webp',
-          imageCaption: 'MLC ChatはSnapdragon Hexagon NPU経由でPhi-4 Miniを22 tok/秒で実行し、テストした6つのAndroidアプリ中最速です。',
+          '**トークン速度は Samsung Galaxy S25 Ultra（Snapdragon 8 Elite、12 GB RAM）上で Phi-4 Mini を Q4_K_M 量子化で実行して測定。** 6つのアプリはいずれも NPU を使いません。MLC の Android ドキュメントでは MLC Chat は GPU で実行すると説明されています。',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '当サイトの S25 Ultra テストでは、MLC Chat は Snapdragon Hexagon NPU サポートのおかげで Android ローカル LLM の速度をリードし、Galaxy S25 Ultra 上で Phi-4 Mini で ~22 tokens/sec と Qwen3 1.7B で ~40 tokens/sec に達しました—同じハードウェアの CPU のみの代替案より 2–3 倍高速でしたが、Android 用 APK は 2024年9月26日以降更新されていません。',
+            text: '当サイトの S25 Ultra テストでは、MLC Chat は Snapdragon の GPU 実行により Android ローカル LLM の速度をリードし、Galaxy S25 Ultra 上で Phi-4 Mini で ~22 tokens/sec と Qwen3 1.7B で ~40 tokens/sec に達しました—Phi-4 Mini では同じハードウェアの CPU のみのアプリの約1.6～2.2倍の速度でしたが、Android 用 APK は 2024年9月26日以降更新されていません。',
           },
         ],
         columns: ['アプリ', 'トークン/秒（S25 Ultra、Phi-4 Mini）', 'NPU対応', '最適用途'],
         rows: [
           {
             'アプリ': '[MLC Chat](https://llm.mlc.ai)',
-            'トークン/秒（S25 Ultra、Phi-4 Mini）': '~22 tok/sec（NPU パス）',
-            'NPU対応': 'はい—Snapdragon 8 Elite の Hexagon NPU',
+            'トークン/秒（S25 Ultra、Phi-4 Mini）': '~22 tok/sec（GPU）',
+            'NPU対応': 'いいえ（GPU）',
             '最適用途': 'Snapdragon フォン上の速度重視ユーザー',
           },
           {
             'アプリ': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
             'トークン/秒（S25 Ultra、Phi-4 Mini）': '~18 tok/sec（Vulkan GPU）',
-            'NPU対応': '部分的—Vulkan GPU、専用 NPU パスなし',
+            'NPU対応': 'いいえ（Vulkan 経由の GPU）',
             '最適用途': 'open-source / F-Droid ユーザー、完全 GGUF アクセス',
           },
           {
@@ -2969,7 +2951,7 @@ snippetBlocks: [
           {
             'アプリ': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
             'トークン/秒（S25 Ultra、Phi-4 Mini）': '~16 tok/sec（CPU/Vulkan）',
-            'NPU対応': '部分的—互換デバイス上 Vulkan GPU',
+            'NPU対応': 'いいえ（Vulkan 経由の GPU）',
             '最適用途': 'ほとんどのユーザー—最良 UI + 完全 GGUF エコシステム',
           },
           {
@@ -3000,7 +2982,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Pixel 9 Pro（Tensor G5）では、MLC Chat をトップから外します—6 つすべてのアプリが CPU のみで実行、PocketPal AI と Maid が UI 品質でリード。NPU 利点はサードパーティ推論アプリの Tensor G5 で完全に消失します。',
+            text: 'Pixel 9 Pro（Tensor G4）では、MLC Chat をトップから外します—6 つすべてのアプリが CPU のみで実行、PocketPal AI と Maid が UI 品質でリード。当サイトの数値では、MLC Chat の速度上の優位は Tensor G4 には当てはまりません。',
           },
           {
             type: 'warning',
@@ -3021,8 +3003,8 @@ snippetBlocks: [
         ],
         items: [
           '**Snapdragon 8 Elite フォン（S25 Ultra、OnePlus 13）：** 2024年9月以降更新のないAPKを手動で入れることを受け入れる場合にのみ MLC Chat から開始し、そうでなければ PocketPal AI から始める。MLC Chat ライブラリにないモデルが必要なら、2 番目のアプリとして PocketPal AI を追加—それは Vulkan 加速推論を持つ完全 GGUF エコシステムをカバー。',
-          '**Pixel 9 Pro（Tensor G5）：** NPU 利点は消失—UI 品質とモデル幅で PocketPal AI がトップ選択肢。MLC Chat は Tensor G5 で CPU のみに低下、速度利点を失う。',
-          '**任意の Android、カスタマイズ優先：** Ollama via Termux + チャットフロントエンド（Alpaca、Chrome 内 Open WebUI）は最も能力のあるセットアップ。~30 分の端末作業を要求しますが、OpenAI 互換 API、ツール利用、完全 Ollama モデルライブラリアクセス提供。',
+          '**Pixel 9 Pro（Tensor G4）：** MLC Chat の速度上の優位は消失—UI 品質とモデル幅で PocketPal AI がトップ選択肢。MLC Chat は Tensor G4 で CPU のみに低下、速度利点を失う。',
+          '**任意の Android、カスタマイズ優先：** Ollama via Termux + ローカルの Ollama サーバーに接続するチャットフロントエンドは最も能力のあるセットアップ。~30 分の端末作業を要求しますが、OpenAI 互換 API、ツール利用、完全 Ollama モデルライブラリアクセス提供。',
           '**脱 Google / プライバシーフォン：** F-Droid から Maid。GrapheneOS、CalyxOS、その他脱 Google ビルドで動作。Play Services 依存なし。',
           '**文書、編集できるメモリ、またはお子さまがスマホを使う場合:** MemoryAI(ベンチマークの後に追加、ここでは未計測)。無料でオフライン動作し、PIN付きキッズモードを備えます。ストアの記載ではRAM 4GB以上です。',
           '**ローカルモデルとクラウドエンドポイントを1つの有料アプリで:** Laria(ベンチマークの後に追加、ここでは未計測)。先にコンテンツと年齢区分の注意をお読みください。',
@@ -3042,13 +3024,11 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'チップセット比較：Snapdragon vs. MediaTek vs. Tensor',
         content:
-          '**Snapdragon 8 Elite は 2026 年 Android 上のローカル LLM 推論向けで最も能力のあるチップセットです—その Hexagon NPU は MLC Chat で検証済みサポートを持つ唯一のモバイル NPU です。** Tensor G5 と MediaTek Dimensity 9400 は 6 つのアプリすべてを CPU または Vulkan GPU モードのみで実行。',
-                  image: '/images/best-local-llm-apps-android-2026-chipset-npu-hero-ja.webp',
-          imageCaption: 'Snapdragon 8 EliteのHexagon NPUはPhi-4 Miniを22 tok/秒で実行し、Tensor G5のCPUのみの経路は10〜18にとどまります。',
+          '**Snapdragon 8 Elite は 2026 年 Android 上のローカル LLM 推論向けで最も能力のあるチップセットです—その GPU で動く MLC Chat が当サイトのテストで最速の結果でした。** Tensor G4 と MediaTek Dimensity 9400 は 6 つのアプリすべてを CPU または Vulkan GPU モードのみで実行。',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Snapdragon 8 Elite の Hexagon NPU は 2026 年 Android で CPU のみ実行より 2–3 倍高速推論を提供しますが、MLC Chat のみがこの利点を公開します—その他すべてのアプリはすべてのチップセット上で CPU または Vulkan GPU にフォールバック。',
+            text: 'Snapdragon 8 Elite では、GPU で動く MLC Chat が Phi-4 Mini で CPU のみのアプリの約1.6～2.2倍の速度に達しました。6つのアプリはいずれも NPU を使いません。',
           },
         ],
         columns: ['チップセット', '見つかる場所', 'サードパーティアプリ向け NPU', '最良推論パス', 'Phi-4 Mini 速度（推定）'],
@@ -3056,16 +3036,16 @@ snippetBlocks: [
           {
             'チップセット': 'Snapdragon 8 Elite',
             '見つかる場所': 'Galaxy S25 シリーズ、OnePlus 13、Xiaomi 15 Pro',
-            'サードパーティアプリ向け NPU': 'はい—MLCC 経由 Hexagon NPU（MLC Chat のみ）',
-            '最良推論パス': 'Hexagon NPU（MLC Chat）または Vulkan GPU（Maid、PocketPal）',
-            'Phi-4 Mini 速度（推定）': '~22 tok/sec（NPU）/ ~16–18 tok/sec（Vulkan）',
+            'サードパーティアプリ向け NPU': '6つのアプリでは未使用',
+            '最良推論パス': 'GPU（MLC Chat）または Vulkan GPU（Maid、PocketPal）',
+            'Phi-4 Mini 速度（推定）': '~22 tok/sec（MLC Chat、GPU）/ ~16–18 tok/sec（Vulkan）',
           },
           {
-            'チップセット': 'Google Tensor G5',
+            'チップセット': 'Google Tensor G4',
             '見つかる場所': 'Pixel 9 シリーズ',
             'サードパーティアプリ向け NPU': 'いいえ—Google は NPU を Google アプリ向けに予約',
             '最良推論パス': 'CPU（すべてのアプリが CPU のみ実行）',
-            'Phi-4 Mini 速度（推定）': '~12–15 tok/sec（CPU）',
+            'Phi-4 Mini 速度（推定）': '~10–18 tok/sec（CPU）',
           },
           {
             'チップセット': 'MediaTek Dimensity 9400',
@@ -3077,7 +3057,7 @@ snippetBlocks: [
           {
             'チップセット': 'Snapdragon 8 Gen 3',
             '見つかる場所': 'Galaxy S24 シリーズ、OnePlus 12',
-            'サードパーティアプリ向け NPU': '部分的—Hexagon 前世代、MLC Chat サポート限定',
+            'サードパーティアプリ向け NPU': '6つのアプリでは未使用',
             '最良推論パス': 'Vulkan GPU または CPU',
             'Phi-4 Mini 速度（推定）': '~12–15 tok/sec（Vulkan）',
           },
@@ -3085,7 +3065,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Google の Tensor G5 NPU がローカル LLM アプリに利益を与えると仮定しないでください。Google の NPU は第一者 ML サービス（Google Translate、Recorder、フォト処理）向けに予約。このガイドの 6 つすべてを含むサードパーティ推論アプリは各 Pixel フォン上で CPU のみ実行。Pixel 9 Pro の 16 GB RAM が実際の利点—より大きいモデルのための より多くのヘッドルーム、より高速な推論ではない。',
+            text: 'Google の Tensor G4 NPU がローカル LLM アプリに利益を与えると仮定しないでください。Google の NPU は第一者 ML サービス（Google Translate、Recorder、フォト処理）向けに予約。このガイドの 6 つすべてを含むサードパーティ推論アプリは各 Pixel フォン上で CPU のみ実行。Pixel 9 Pro の 16 GB RAM が実際の利点—より大きいモデルのための より多くのヘッドルーム、より高速な推論ではない。',
           },
           {
             type: 'tip',
@@ -3097,10 +3077,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ 警告：MLC Chatアプリは2024年9月26日以降（1年以上前）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。** **MLC Chat（Machine Learning Compilation Chat）は、当サイトの Snapdragon 8 Elite テストでローカル LLM 向け最速の Android アプリでした。** MLC AI チームにより開発、MLCC フレームワークを使用してモデルを編集—Snapdragon Hexagon NPU を直接アドレスする最適化パス llama.cpp または汎用 Vulkan バックエンドを使用するアプリには利用不可。',
+          '**⚠️ 警告：MLC Chatアプリは2024年9月26日以降（2年以上前）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。** **MLC Chat（Machine Learning Compilation Chat）は、当サイトの Snapdragon 8 Elite テストでローカル LLM 向け最速の Android アプリでした。** MLC AI チームにより開発、MLCC フレームワークを使用してモデルを編集—スマートフォンの GPU で実行します。Android ドキュメントに NPU 利用の記載はありません。',
         items: [
           '**モデルライブラリ：** キュレーション済み—MLC Chat はモバイル向けに最適化された事前編集モデルセット（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B、Llama 3.2 1B）でシップされます。カスタムモデルインポートは可能ですが MLC コンパイルツールチェーンが必要—単純なワンクリックプロセスではありません。',
-          '**NPU 利用：** Snapdragon 8 Elite（Galaxy S25 Ultra、OnePlus 13）上で検証済み Hexagon NPU サポート。S25 Ultra 上の Qwen3 1.7B で ~40 tokens/sec と Phi-4 Mini で ~22 tokens/sec でベンチマーク—同じハードウェアの CPU のみで比較して ~12–16 tokens/sec。',
+          '**GPU の利用：** MLC の Android ドキュメントによるとモバイル GPU で実行します。NPU パスの記載はありません。S25 Ultra 上の Qwen3 1.7B で ~40 tokens/sec と Phi-4 Mini で ~22 tokens/sec でベンチマーク—同じハードウェアの CPU のみで比較して ~8–16 tokens/sec。',
           '**UI 品質：** クリーン、機能的、最小限。チャットインターフェースのみ—システムプロンプトエディターなし、キャラクターカードなし、マルチモデルスイッチングなし。フォーカスされたチャットタスクに適切、パワーユーザー構成ではなく。',
           '**Android シェアシート：** 2026 年 5 月時点で非サポート。標準シェアシート経由で他のアプリからテキストを受け取ることはできません。',
           '**オフライン信頼性：** 優秀。モデルが編集されてキャッシュされると、MLC Chat はチャットにネットワーク接続を必要としません。バックグラウンドプロセスはいくつかの llama.cpp ベースのアプリと比較して安定。',
@@ -3121,7 +3101,7 @@ snippetBlocks: [
           '**Maid は完全に open-source で F-Droid 優先 Android ローカル LLM アプリです—Flutter で構築、llama.cpp を推論バックエンドとして使用、Google Play 依存性なしで配布。** ファイルマネージャーから GGUF 直接インポート、互換デバイス上 Vulkan GPU 加速をサポート、脱 Google Android ビルド（GrapheneOS、CalyxOS）で実行。',
         items: [
           '**モデルライブラリ：** 無制限。任意の GGUF モデルファイルは Android ファイルマネージャーまたはURL ダウンロード経由でインポート可能。これは Hugging Face 上にないか、キュレーション済みアプリライブラリ内にないモデルを含めます。',
-          '**NPU 利用：** 互換デバイス上 Vulkan GPU パス—専用 NPU ではありません。Snapdragon 8 Elite 上、Vulkan は Phi-4 Mini 向け ~18 tokens/sec を提供、MLC の NPU パスと比較して ~22 tokens/sec。Hexagon NPU アクセスなし。',
+          '**NPU 利用：** 互換デバイス上 Vulkan GPU パス—NPU ではありません。Snapdragon 8 Elite 上、Vulkan は Phi-4 Mini 向け ~18 tokens/sec を提供、MLC Chat の ~22 tokens/sec と比較。',
           '**UI 品質：** 機能的ですが PocketPal AI または Layla ほど磨かれていません。システムプロンプトエディター、温度コントロール、基本的なチャット履歴管理は存在。キャラクターカードサポート限定。',
           '**Android シェアシート：** 2026 年 5 月時点で非サポート。',
           '**オフライン信頼性：** 優秀—llama.cpp ベース推論は安定。OEM ROM（Samsung、OnePlus）からのバックグラウンド制限はまだ適用。',
@@ -3142,7 +3122,7 @@ snippetBlocks: [
           '**Layla は最も初心者アクセス可能な Android ローカル LLM アプリです—モデル管理をキュレーション済みダウンロードフロー背後に抽象化、端末を要求しません、推論設定を公開せずにポーランド済みチャットインターフェース提示。** トレードオフはより小さいモデル選択と CPU のみ推論。',
         items: [
           '**モデルライブラリ：** キュレーション済み、より小さいセット。Layla は管理されたダウンロード体験提供—アプリ内ライブラリからモデルを選択すると自動的にダウンロード・構成。カスタム GGUF インポートはプライマリ機能ではありません。',
-          '**NPU 利用：** CPU パスのみ—Vulkan GPU または Hexagon NPU なし。これは Snapdragon 8 Elite 上で Layla を最も遅い 6 つにする（Phi-4 Mini で ~14 tokens/sec）がすべての Android チップセット上で一貫。',
+          '**NPU 利用：** CPU パスのみ—GPU も NPU も使いません。そのため Snapdragon 8 Elite では GPU を使うアプリより遅く（Phi-4 Mini で ~14 tokens/sec）、Private AI と Ollama よりは速く、どの Android チップセットでも一貫しています。',
           '**UI 品質：** 初回ユーザー向け 6 つ中で最高。チャットフォーカスインターフェース、クリアな会話管理、設定オーバーロードなし、スムースなモデル切り替え。',
           '**Android シェアシート：** サポート—Layla は Android シェアシート経由で他のアプリからテキストを受け取ることができ、6 つこのガイドのアプリ中で標準 Android 共有ワークフローに統合する 2 つにしてくれます。',
           '**オフライン信頼性：** 良好。モデルダウンロード後に完全にオフライン。ローカルサーバープロセス実行なし（Ollama via Termux と異なり）ためバックグラウンドキルにより少なく影響。',
@@ -3171,11 +3151,11 @@ snippetBlocks: [
         ],
         items: [
           '**モデルライブラリ：** 無制限—完全 Ollama モデルライブラリは `ollama pull [モデル名]` 経由で利用可能。これはこのガイドのすべてのアプリ中で最も広いモデルアクセス。',
-          '**NPU 利用：** 標準 Ollama ARM64 ビルド内 CPU のみ。2026 年 5 月時点で標準 Termux 構成の Vulkan GPU または Hexagon NPU サポート なし。これは Ollama を生トークン/秒で最も遅いにする（S25 Ultra での Phi-4 Mini で ~10 tokens/sec）。',
+          '**NPU 利用：** 標準 Ollama ARM64 ビルド内 CPU のみ。2026 年 5 月時点で標準 Termux 構成の Vulkan GPU や NPU のサポートなし。これは Ollama を生トークン/秒で最も遅いにする（S25 Ultra での Phi-4 Mini で ~10 tokens/sec）。',
           '**ツール利用と機能呼び出し：** サポート—Android 上の Ollama はツール利用をデスクトップと同じ方法で処理。localhost:11434 にツール利用可能フロントエンドを接続。',
           '**Android シェアシート：** 直接非サポート。ワークアラウンド：Termux:Widget ショートカット使用、クリップボードコンテンツを `ollama run [モデル]` にパイプ。',
           '**バックグラウンド信頼性：** Samsung と OnePlus 上でバッテリー最適化ホワイトリストなしで問題。`ollama serve` 用 Termux:Widget ショートカットを作成、Termux を最近のアプリトレイに固定。Samsung One UI は Termux の「スリープアプリ」明示的に無効化が必要。',
-          '**インストールパス：** F-Droid から Termux、その後 curl 経由 Ollama インストールスクリプト。',
+          '**インストールパス：** F-Droid から Termux、その後 `pkg install ollama`。',
         ],
         callouts: [
           {
@@ -3216,7 +3196,7 @@ snippetBlocks: [
           '**PocketPal AI は 2026 年ほとんどのユーザー向けで最良のオール・イン・ワン Android ローカル LLM アプリです。** 完全 GGUF モデルエコシステム（Hugging Face からの任意モデル）、Vulkan GPU 加速、6 つのアプリ中で最もポーランド済みなネイティブモバイル UI、直接 Android シェアシートサポート、正しい Android ストレージハンドリング組み合わせ—このガイド内で他の単一アプリが合致しない組み合わせ。',
         items: [
           '**モデルライブラリ：** 完全 GGUF エコシステム—アプリ内から直接 Hugging Face をブラウズ・ダウンロード、またはローカル GGUF ファイルをインポート。これは Maid と同じ幅をカバー、キュレーション済み発見インターフェース追加。',
-          '**NPU 利用：** 互換デバイス上 Vulkan GPU パス。Snapdragon 8 Elite 上で Phi-4 Mini で ~16 tokens/sec を提供—MLC の NPU パス（~22 tokens/sec）背後ですがすべての CPU のみアプリ同じハードウェア上前方。',
+          '**NPU 利用：** 互換デバイス上 Vulkan GPU パス。Snapdragon 8 Elite 上で Phi-4 Mini で ~16 tokens/sec を提供—MLC Chat（~22 tokens/sec）の背後ですがすべての CPU のみアプリ同じハードウェア上前方。',
           '**UI 品質：** 6 つのアプリ中で最良のネイティブモバイル UI。ジェスチャーナビゲーション、会話管理、システムプロンプトエディター、モデルベンチマーク、モデル別設定パネル。React Native + llama.rn で構築。',
           '**Android シェアシート：** サポート—PocketPal AI と Layla はこのガイドで Android シェアシートに統合する唯一の 2 つのアプリ。任意のアプリ内でテキストをハイライト → 共有 → PocketPal AI。',
           '**オフライン信頼性：** 優秀。バックグラウンドサーバープロセスなし（Ollama via Termux と異なり）—推論は プロセス内実行、server ベースアプローチ影響バックグラウンド・キル問題回避。',
@@ -3351,7 +3331,7 @@ snippetBlocks: [
           '**Prefyは、Mac・Windows・Linux向けアプリに加え、Android版は署名済みAPKまたはChromeのWebアプリとして提供される、マルチモデル対応のエージェント作業環境です。**メインの比較のあとに追加したため、比較表には含まれず、当方のテスト対象でもありません。',
         items: [
           '**できること：**開発元の説明では、エージェントが編集可能な1つのメモリ、40以上のコネクタ、送信・予約・支払いの前の承認ステップを共有し、デスクトップアプリやTelegramボットと同期します。いずれも検証していません。',
-          '**モデル：**スマートフォンアプリは作業環境のクライアントです。開発元はプロバイダーとしてClaude、Codex、Gemini、Grok、Cursor、ローカルのOllamaを挙げ、Ollamaはデスクトップ版とLinux版の構成で説明しているため、スマートフォン上でモデルを動かせるかは記載がありません。',
+          '**モデル：**スマートフォンアプリは作業環境のクライアントです。開発元はプロバイダーとしてClaude、Codex、Gemini、Grok、Cursor（Grok Buildに改称）、ローカルのOllamaを挙げ、Ollamaはデスクトップ版とLinux版の構成で説明しているため、スマートフォン上でモデルを動かせるかは記載がありません。',
           '**動作要件と価格：**開発元によるとAndroid 11以降（パッケージ名com.prefy.app）。Prefyは100メッセージ付きのクローズドベータで、正式な料金はベータ終了後に公開されます。',
           '**プライバシーとライセンス：**プライバシーポリシーはエストニアのDear Innovations OÜを挙げ、プロンプトは選んだAIプロバイダーに送られると述べています。アプリの公開ソースコードは見つかりませんでした（GitHubのMITリポジトリは参考資料です）、ローカルモデル向けのプロンプトがPrefyのサーバーを経由するかは明記されていません。',
           '**入手方法：**prefy.com/download/androidの署名済みAPK、またはcloud.prefy.comのWebアプリ。ダウンロードページにGoogle Playのページへのリンクはありません。更新履歴の最新エントリは2026年12月13日付です。',
@@ -3579,10 +3559,10 @@ snippetBlocks: [
         title: 'よくある間違い',
         content: '**ほとんどの Android ローカル LLM アプリエラーは 4 つの回避可能な間違いから来ます。**',
         items: [
-          '**Play Store から Termux をインストール。** Termux の Play Store バージョンは廃止（Termux は 2020 年に更新を停止）。現在管理されたビルドは F-Droid 上。`pkg install curl` と Ollama インストールスクリプト両方は Play Store Termux バージョンで失敗。',
-          '**Pixel フォン上で NPU 速度を期待。** Google の Tensor G5 NPU はサードパーティアプリでアクセス不可。6 つすべてのアプリは各 Pixel モデル上で CPU のみで実行。MLC の NPU 利点は Snapdragon 8 Elite にのみ適用、Pixel に延長しません。',
+          '**Play Store から Termux をインストール。** Termux の Play Store バージョンは廃止（Termux は 2020 年に更新を停止）。現在管理されたビルドは F-Droid 上。`pkg install curl` と `pkg install ollama` の両方は Play Store Termux バージョンで失敗。',
+          '**Pixel フォンに Snapdragon の速度を期待。** Google の Tensor G4 NPU はサードパーティアプリでアクセス不可。6 つすべてのアプリは各 Pixel モデル上で CPU のみで実行。MLC Chat の速度上の優位は Snapdragon 8 Elite で測定したもので、Pixel には当てはまりません。',
           '**Samsung 上でバッテリー最適化ホワイトリストをスキップ。** Galaxy フォンはバックグラウンドプロセスを積極的に終了。90 秒より長く続く生成は、Termux または LLM アプリが明示的にホワイトリストされない限りバックグラウンド・キルポリシー中断される可能性。',
-          '**デバイスに対して大き過ぎるモデルをダウンロード。** 7B Q4_K_M モデル（~4.7 GB）は ~6 GB の利用可能 RAM を要求。12 GB フォンでシステムオーバーヘッド付きではタイト。8 GB フォンでは、アプリを生成中央で OOM-kill。8–10 GB デバイス向けに Phi-4 Mini（3.8B、~2.7 GB）を使用、それ以下の Qwen3 1.7B（~1.1 GB）。',
+          '**デバイスに対して大き過ぎるモデルをダウンロード。** 7B Q4_K_M モデル（~4.7 GB）は ~6 GB の利用可能 RAM を要求。12 GB フォンでシステムオーバーヘッド付きではタイト。8 GB フォンでは、アプリを生成中央で OOM-kill。10–12 GB のデバイスには Phi-4 Mini（3.8B、~2.7 GB）を使用します。8 GB では余裕がないため、8 GB 以下では Qwen3 1.7B（~1.1 GB）を使ってください。',
           '**ストレージが ダウンロード内でアクセス可能と仮定。** ほとんどのローカル LLM アプリはプライベートアプリストレージ内のモデルファイル保存（`/data/user/0/[app-package]/`）、root なしでファイルマネージャーからブラウズ不可。GGUF をダウンロードフォルダへダウンロード、アプリが見つけることを期待したら、見つけません—アプリ内インポート機能を使用、または設定で正しいパスをポイント。',
           '**2 つの推論アプリを同時に実行。** 各アプリはモデルを RAM へロード。2 つの 3B モデルを 12 GB フォンで運は ~5 GB をオペレーティングシステムに残す、キルをトリガー。MLC Chat と PocketPal AI の両方を使用するなら、他を開く前に 1 つを閉じてください。',
         ],
@@ -3596,9 +3576,9 @@ snippetBlocks: [
           'PocketPal AI GitHub—[github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)',
           'Ollama オフィシャルドキュメント—[ollama.com](https://ollama.com)',
           'Termux オフィシャルドキュメント—[wiki.termux.com](https://wiki.termux.com)',
-          'Snapdragon 8 Elite Hexagon NPU テクニカルドキュメント—Qualcomm デベロッパーネットワーク',
+          'Snapdragon 8 Elite テクニカルドキュメント—Qualcomm デベロッパーネットワーク',
           'MediaTek Dimensity 9400 APU スペック—MediaTek プロダクトページ',
-          'Google Tensor G5 チップ概要—Google ハードウェアドキュメント',
+          'Google Tensor G4 チップ概要—Google ハードウェアドキュメント',
           'Android バッテリー最適化とバックグラウンドプロセス制限—Android デベロッパードキュメント',
         ],
       },
@@ -3608,15 +3588,15 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Pixel 9 Pro は 7B モデルを実行できますか?',
-            a: 'はい、Pixel 9 Pro は 16 GB RAM を持ち—7B Q4_K_M モデル（~4.7 GB モデルウェイト）を実行するための十分なヘッドルームがあり、システム RAM がまだ利用可能。速度はこのサイズで ~8–10 tokens/sec（Tensor G5 上 CPU のみ）。このユースケース向けに PocketPal AI または Maid と 7B GGUF を使用。Pixel 9 Pro 上でリアルタイム会話速度向けに Phi-4 Mini（3.8B、~14 tokens/sec）で留まってください。',
+            a: 'はい、Pixel 9 Pro は 16 GB RAM を持ち—7B Q4_K_M モデル（~4.7 GB モデルウェイト）を実行するための十分なヘッドルームがあり、システム RAM がまだ利用可能。速度はこのサイズで ~8–10 tokens/sec（Tensor G4 上 CPU のみ）。このユースケース向けに PocketPal AI または Maid と 7B GGUF を使用。Pixel 9 Pro 上でリアルタイム会話速度向けに Phi-4 Mini（3.8B、~10–18 tokens/sec）で留まってください。',
           },
           {
             q: 'これらのアプリは Snapdragon NPU を利用しますか?',
-            a: 'MLC Chat のみが Snapdragon Hexagon NPU を利用し、Snapdragon 8 Elite デバイス（Galaxy S25 シリーズ、OnePlus 13）上のみ。他の 5 つのアプリは CPU または Vulkan GPU を使用。Hexagon NPU は同じハードウェア上で CPU パスと比較して MLC Chat で 2–3 倍速い推論を提供。',
+            a: 'いいえ。ここで扱う6つのアプリはどれも NPU を使いません。MLC Chat はモバイル GPU で実行し（MLC の Android ドキュメントによる）、Maid と PocketPal AI は Vulkan GPU か CPU、残りは CPU を使います。',
           },
           {
             q: 'Samsung Galaxy S22 上でローカル AI を実行できますか?',
-            a: 'はい、8 GB RAM バリアント上。Galaxy S22 は Snapdragon 8 Gen 1（またはいくつかの地域で Exynos 2200）を実行。PocketPal AI と Maid は Qwen3 1.7B または SmolLM2 1.7B で ~8–12 tokens/sec で動作。Phi-4 Mini（3.8B）は 8 GB RAM では可能ですが タイト—最初に他のアプリを閉じてください。MLC NPU パスは Snapdragon 8 Gen 1 上で検証されていません。',
+            a: 'はい、8 GB RAM バリアント上。Galaxy S22 は Snapdragon 8 Gen 1（またはいくつかの地域で Exynos 2200）を実行。PocketPal AI と Maid は Qwen3 1.7B または SmolLM2 1.7B で ~8–12 tokens/sec で動作。Phi-4 Mini（3.8B）は 8 GB RAM では可能ですが タイト—最初に他のアプリを閉じてください。MLC のデモ APK は Snapdragon 8 Gen 2 向けのため、MLC Chat は Snapdragon 8 Gen 1 では未検証です。',
           },
           {
             q: 'ローカル AI 向けに自分のフォンをルート化する必要がありますか?',
@@ -3644,7 +3624,7 @@ snippetBlocks: [
           },
           {
             q: '複数のモデルを同時に実行できますか?',
-            a: 'デバイスが両方のモデル + Android OS オーバーヘッド向けに十分 RAM を持つ場合のみ。16 GB Pixel 9 Pro 上：2 つの Phi-4 Mini モデル（各 2.7 GB）はオペレーティングシステム向けに ~10 GB を残す—技術的に実行可能ですが非常にタイト。実際、1 つを閉じてから他を開いてください。Ollama via Termux は単一の `ollama serve` プロセスでモデル切り替えサポート、各モデルを一度にロード。',
+            a: 'デバイスが両方のモデル + Android OS オーバーヘッド向けに十分 RAM を持つ場合のみ。16 GB Pixel 9 Pro 上：2 つの Phi-4 Mini モデル（各 2.7 GB）はAndroid と他のアプリ向けに約10 GB が残るため収まりますが、バックグラウンドのアプリが終了されることはあります。実際、1 つを閉じてから他を開いてください。Ollama via Termux は単一の `ollama serve` プロセスでモデル切り替えサポート、各モデルを一度にロード。',
           },
           {
             q: 'Android 上のローカル LLM アプリで日本の法律を考える必要がありますか?',
@@ -3658,7 +3638,7 @@ snippetBlocks: [
             q: 'MLC Chat は公式アプリですか? Play Store の偽クローンはどう見分けますか?',
             a: 'Android 向けの公式 MLC Chat アプリは、MLC AI チームが MLC の Android ドキュメント（[llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)）で APK として配布しており、ソースコードは [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) にあります。ドキュメントに Google Play のリンクはないため、同じ名前や似た名前の Play Store 掲載を公式とみなさないでください。このアプリは 2024年9月26日以降更新がありません。本ガイドのうち Google Play にあるアプリは、表示されている開発者がプロジェクトと一致しているか確認してください——PocketPal AI のソースコードは [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)、Maid のソースコードは [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid) にあります。',
           },
-            { q: 'スマホでローカルLLMを動かすのにおすすめのアプリは？', a: 'MLC Chat が最速です。Galaxy S25 Ultra や OnePlus 13 の Snapdragon Hexagon NPU を使い、Qwen3 1.7B で 約 40 tokens/sec に達します。ただし多くの人には PocketPal AI のほうが扱いやすく、使い方も簡単で、対応モデルの幅が広いためバランスが取れています。どちらもスマホ内で完結し、通信を切っても動作します。スマホのローカル AI とローカル LLM は同じものを指します。' },
+            { q: 'スマホでローカルLLMを動かすのにおすすめのアプリは？', a: 'MLC Chat が最速です。Galaxy S25 Ultra や OnePlus 13 の Snapdragon GPU を使い、Qwen3 1.7B で 約 40 tokens/sec に達します。ただし多くの人には PocketPal AI のほうが扱いやすく、使い方も簡単で、対応モデルの幅が広いためバランスが取れています。どちらもスマホ内で完結し、通信を切っても動作します。スマホのローカル AI とローカル LLM は同じものを指します。' },
         ],
       },
       countrySpecific: {
@@ -3728,14 +3708,13 @@ snippetBlocks: [
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
     title: '2026年安卓最佳本地LLM应用：6款应用真机对比',
-    seoTitle: 'Android 本地 LLM 运行 2026：速度、NPU 与配置深度指南',
+    seoTitle: 'Android 本地 LLM 运行 2026：速度、GPU 与配置深度指南',
     intro:
-      '**在我们的 Galaxy S25 Ultra 测试中，MLC Chat 是最快的安卓本地LLM应用——它在 Galaxy S25 Ultra 和 OnePlus 13 上借助 Snapdragon Hexagon NPU，运行 Qwen3 1.7B 可达约40 token/秒，而同一设备上仅用 CPU 的应用只有8–12 token/秒。不过它的安卓 APK 自2024年9月26日起未更新，更适合当作追求速度的选择，而不是全能之选。PocketPal AI 是多数用户的最佳均衡之选：支持任意 GGUF 模型，原生界面完善，并能正确处理安卓存储。Ollama via Termux 是高级用户路线——在手机上获得完整的 Ollama 生态（全部模型、兼容 OpenAI 的 API、工具调用），代价是需要终端配置。Maid 是开源纯粹主义者的选择：通过 F-Droid 分发、完全离线、不依赖 Play Store，可直接导入 GGUF。Layla 是对初学者友好的选项，提供精选模型。Private AI 面向重视隐私的用户，配置简单、无需技术背景。与 iPhone 相比，安卓用户有一项关键优势：侧载、Termux 和 F-Droid 安装让您能用到 iOS 上根本没有的工具。 本页列出的应用并非全部免费（Laria 是付费应用），多数模型是在手机上运行的开放权重模型；部分应用还可以连接云端服务。2026年有6款安卓应用可以完全离线运行大型语言模型：MLC Chat、Maid、Layla、Ollama via Termux、Private AI 和 PocketPal AI。它们在 NPU 利用率、模型库广度和安卓系统集成方面各不相同——最佳选择取决于您更看重速度（MLC Chat 搭配 Hexagon NPU）、最大的模型灵活性（Ollama via Termux），还是精致的原生界面（Layla 或 PocketPal AI）。本指南在 Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G5）和 OnePlus 13（Snapdragon 8 Elite）上对这6款应用逐一对比，涵盖 Snapdragon Hexagon NPU、MediaTek APU 与 Tensor G5 的推理差异、安卓碎片化的现实，以及每款应用如何处理存储、后台限制和安卓分享菜单。MemoryAI 是在主要对比之后加入的,未做实测。Laria、Mobile LM Server 和 On Device LLM 是后来加入的,同样未做实测。',
+      '**在我们的 Galaxy S25 Ultra 测试中，MLC Chat 是最快的安卓本地LLM应用——它在 Galaxy S25 Ultra 和 OnePlus 13 上在移动 GPU 上运行 Qwen3 1.7B 可达约40 token/秒，而同一设备上仅用 CPU 的应用只有8–16 token/秒。不过它的安卓 APK 自2024年9月26日起未更新，更适合当作追求速度的选择，而不是全能之选。PocketPal AI 是多数用户的最佳均衡之选：支持任意 GGUF 模型，原生界面完善，并能正确处理安卓存储。Ollama via Termux 是高级用户路线——在手机上获得完整的 Ollama 生态（全部模型、兼容 OpenAI 的 API、工具调用），代价是需要终端配置。Maid 是开源纯粹主义者的选择：通过 F-Droid 分发、完全离线、不依赖 Play Store，可直接导入 GGUF。Layla 是对初学者友好的选项，提供精选模型。Private AI 面向重视隐私的用户，配置简单、无需技术背景。与 iPhone 相比，安卓用户有一项关键优势：侧载、Termux 和 F-Droid 安装让您能用到 iOS 上根本没有的工具。 本页列出的应用并非全部免费（Laria 是付费应用），多数模型是在手机上运行的开放权重模型；部分应用还可以连接云端服务。2026年有6款安卓应用可以完全离线运行大型语言模型：MLC Chat、Maid、Layla、Ollama via Termux、Private AI 和 PocketPal AI。它们在 GPU 使用、模型库广度和安卓系统集成方面各不相同——最佳选择取决于您更看重速度（在 GPU 上运行的 MLC Chat）、最大的模型灵活性（Ollama via Termux），还是精致的原生界面（Layla 或 PocketPal AI）。本指南在 Samsung Galaxy S25 Ultra（Snapdragon 8 Elite）、Pixel 9 Pro（Tensor G4）和 OnePlus 13（Snapdragon 8 Elite）上对这6款应用逐一对比，涵盖 Snapdragon、MediaTek 与 Tensor G4 的推理差异、安卓碎片化的现实，以及每款应用如何处理存储、后台限制和安卓分享菜单。MemoryAI 是在主要对比之后加入的,未做实测。Laria、Mobile LM Server 和 On Device LLM 是后来加入的,同样未做实测。',
     metaDescription:
-      'Android 上本地 LLM 的实际运行情况 2026 — S25 Ultra、Pixel 9 Pro、OnePlus 13 真机基准测试。NPU 速度、GGUF 支持、RAM 限制。6 款应用对比。',
-    heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-zh.webp',
+      'Android 上本地 LLM 的实际运行情况 2026 — S25 Ultra、Pixel 9 Pro、OnePlus 13 真机基准测试。GPU 速度、GGUF 支持、RAM 限制。6 款应用对比。',
     twitterDescription:
-      '2026年安卓本地AI：MLC Chat 借助 Snapdragon Hexagon NPU 可达约40 token/秒。Maid 提供完整 GGUF 访问。Ollama via Termux 是高级用户之选。在 S25 Ultra、Pixel 9 Pro、OnePlus 13 上完整对比6款应用。',
+      '2026年安卓本地AI：MLC Chat 在 Snapdragon GPU 上可达约40 token/秒。Maid 提供完整 GGUF 访问。Ollama via Termux 是高级用户之选。在 S25 Ultra、Pixel 9 Pro、OnePlus 13 上完整对比6款应用。',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -3747,10 +3726,10 @@ snippetBlocks: [
     ],
     current_hardware_mentioned: [
       'Samsung Galaxy S25 Ultra (Snapdragon 8 Elite)',
-      'Pixel 9 Pro (Tensor G5)',
+      'Pixel 9 Pro (Tensor G4)',
       'OnePlus 13 (Snapdragon 8 Elite)',
-      'Snapdragon 8 Elite Hexagon NPU',
-      'Google Tensor G5',
+      'Snapdragon 8 Elite (Adreno GPU)',
+      'Google Tensor G4',
       'MediaTek Dimensity 9400 APU',
     ],
     audience:
@@ -3767,23 +3746,23 @@ snippetBlocks: [
       '离线ai安卓无网络',
     ],
     leadAnswerBlock:
-      '**⚠️ 警告：MLC Chat 应用自2024年9月26日起（已超过一年）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。**',
+      '**对大多数安卓用户来说，PocketPal AI 是最合适的本地LLM应用：支持任意 GGUF 模型、界面精致、存储处理得当。在我们的 Snapdragon 8 Elite 测试中 MLC Chat 最快，但 ⚠️ 它自2024年9月26日起（已超过两年）没有更新，可能已无人维护，依赖它之前请先确认（据 MLC 文档，仅提供 APK）。本文在真机上对比了6款应用；下文列出的其他应用未做测试。**',
     quickAnswerTop: {
       zh: {
         question: '2026年在安卓上运行本地AI的最佳应用是什么？',
         answer:
-          '在我们的测试中，MLC Chat 在 Snapdragon 8 Elite 设备（S25 Ultra、OnePlus 13）上速度最快，得益于 Hexagon NPU 支持（运行 Qwen3 1.7B 可达约40 token/秒），但其安卓 APK 自2024年9月26日起未更新。PocketPal AI 是多数用户的最佳综合之选：GGUF 支持广泛、界面完善，并能正确处理安卓存储。Ollama via Termux 提供完整的 Ollama 生态，包括工具调用和兼容 OpenAI 的 API。在 Pixel 9 Pro（Tensor G5）上，第三方应用能用的 NPU 支持有限——MLC Chat 和 PocketPal AI 在那里都只能用 CPU 运行，运行 Phi-4 Mini 约12–18 token/秒。',
+          '在我们的测试中，MLC Chat 在 Snapdragon 8 Elite 设备（S25 Ultra、OnePlus 13）上速度最快，得益于 GPU 运行（运行 Qwen3 1.7B 可达约40 token/秒），但其安卓 APK 自2024年9月26日起未更新。PocketPal AI 是多数用户的最佳综合之选：GGUF 支持广泛、界面完善，并能正确处理安卓存储。Ollama via Termux 提供完整的 Ollama 生态，包括工具调用和兼容 OpenAI 的 API。在 Pixel 9 Pro（Tensor G4）上，第三方应用在这里没有 NPU 路径——MLC Chat 和 PocketPal AI 在那里都只能用 CPU 运行，运行 Phi-4 Mini 约10–18 token/秒。',
         bullets: [
-          'MLC Chat——在我们的测试中 Snapdragon 8 Elite 上最快，通过 Hexagon NPU：在 Galaxy S25 Ultra 上约40 token/秒（Qwen3 1.7B）。仅提供 APK，应用自2024年9月26日起未更新。',
+          'MLC Chat——在我们的测试中 Snapdragon 8 Elite 上最快，在 GPU 上运行：在 Galaxy S25 Ultra 上约40 token/秒（Qwen3 1.7B）。仅提供 APK，应用自2024年9月26日起未更新。',
           'PocketPal AI——综合最佳：支持 GGUF、界面完善、正确处理安卓存储、集成 Hugging Face。',
           'Ollama via Termux——最适合高级用户：完整 Ollama 生态、工具调用、设备端兼容 OpenAI 的 API。',
           'Maid——最佳开源之选：通过 F-Droid 分发、不依赖 Google Play、可通过文件管理器直接导入 GGUF。',
           'Layla——最适合初学者：精选模型下载、上手简单、无需终端。',
           'Private AI——面向重视隐私的用户：设备端聊天，配置简单。',
-          '在 Tensor G5（Pixel 9）上：NPU 不向第三方应用开放——6款应用都只能用 CPU 运行，运行 Phi-4 Mini 为10–18 token/秒。',
+          '在 Tensor G4（Pixel 9）上：NPU 不向第三方应用开放——6款应用都只能用 CPU 运行，运行 Phi-4 Mini 为10–18 token/秒。',
           '安卓的优势：Termux、F-Droid 和侧载解锁了 iOS 上没有的工具——Ollama via Termux 在 iPhone 上无法实现。',
         ],
-        updatedDate: '2026-05-08',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
@@ -3822,16 +3801,16 @@ snippetBlocks: [
       { label: '相关阅读', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: '幻灯片涵盖：在3部真机（Galaxy S25 Ultra、Pixel 9 Pro、OnePlus 13）上对比的6款安卓本地LLM应用，速度对比表（MLC Chat 借助 Snapdragon Hexagon NPU 约40 token/秒，PocketPal AI 约16 token/秒），芯片组对比（Snapdragon 8 Elite vs Tensor G5 vs MediaTek Dimensity 9400），按使用场景划分的应用选择指南，安卓后台查杀的应对办法，以及6个需要避开的常见错误。可将 PDF 下载为安卓本地AI参考卡。',
+    gammaDescription: '幻灯片涵盖：在3部真机（Galaxy S25 Ultra、Pixel 9 Pro、OnePlus 13）上对比的6款安卓本地LLM应用，速度对比表（MLC Chat 在 Snapdragon GPU 上约40 token/秒，PocketPal AI 约16 token/秒），芯片组对比（Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400），按使用场景划分的应用选择指南，安卓后台查杀的应对办法，以及6个需要避开的常见错误。可将 PDF 下载为安卓本地AI参考卡。',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**在我们的 Snapdragon 8 Elite 测试中，MLC Chat 是速度王者。** 在 Galaxy S25 Ultra 上，Hexagon NPU 运行 Qwen3 1.7B 约40 token/秒、运行 Phi-4 Mini 约22 token/秒——比同一硬件上仅用 CPU 的应用快3–4倍。该应用本身自2024年9月26日起未更新。',
+          '**在我们的 Snapdragon 8 Elite 测试中，MLC Chat 是速度王者。** 在 Galaxy S25 Ultra 上，GPU 运行 Qwen3 1.7B 约40 token/秒、运行 Phi-4 Mini 约22 token/秒——在 Phi-4 Mini 上约为同一硬件仅用 CPU 应用的1.6–2.2倍。该应用本身自2024年9月26日起未更新。',
           '**PocketPal AI 是多数安卓用户的最佳全能之选。** 它支持完整的 GGUF 生态，集成 Hugging Face 下载模型，能正确处理安卓存储，并拥有这6款应用中最精致的移动原生界面。',
           '**Ollama via Termux 把完整的 Ollama 生态和兼容 OpenAI 的本地 API 带到安卓上。** 它并非这里唯一提供本地 API 的应用（Mobile LM Server 和 On Device LLM 也标明提供），但它能使用完整的 Ollama 模型库和工具调用。',
-          '**Tensor G5（Pixel 9 Pro）不向第三方应用开放其 NPU。** 6款应用在 Pixel 9 Pro 上都只能用 CPU 运行，运行 Phi-4 Mini 为10–18 token/秒——比 Snapdragon 8 Elite 上的对应结果更慢。',
+          '**Tensor G4（Pixel 9 Pro）不向第三方应用开放其 NPU。** 6款应用在 Pixel 9 Pro 上都只能用 CPU 运行，运行 Phi-4 Mini 为10–18 token/秒——比 Snapdragon 8 Elite 上的对应结果更慢。',
           '**Maid 是 F-Droid / 去 Google 化的首选。** 不依赖 Play Store，无需 Google 账户，可从文件管理器直接导入 GGUF。对避开 Google 服务的安卓用户来说是最佳选择。',
           '**MemoryAI 适合文档、可编辑记忆,或孩子使用手机的场景(在基准测试之后加入,因此这里没有实测)。** 它免费且可离线使用,带 PIN 锁定的儿童模式和 GGUF 导入;闭源,Google Play 列出的版本为 1.0.89。',
           '**Laria 是想在一款应用里同时使用本地模型和云端接口时的付费选择(在基准测试之后加入,因此这里没有实测)。** 它是闭源的,2026 年 12 月 13 日美国商店定价 3.99 美元,开发者页面上有露骨的示例内容。',
@@ -3846,12 +3825,12 @@ snippetBlocks: [
         id: 'quick-facts',
         title: '快速事实',
         items: [
-          '**测试设备：** Samsung Galaxy S25 Ultra（Snapdragon 8 Elite，12 GB RAM）、Google Pixel 9 Pro（Tensor G5，16 GB RAM）、OnePlus 13（Snapdragon 8 Elite，16 GB RAM）。',
-          '**测试的芯片组系列：** Snapdragon 8 Elite（Hexagon NPU）、Tensor G5（NPU 不向第三方应用开放）、MediaTek Dimensity 9400（涵盖 APU 规格，非测试设备）。',
+          '**测试设备：** Samsung Galaxy S25 Ultra（Snapdragon 8 Elite，12 GB RAM）、Google Pixel 9 Pro（Tensor G4，16 GB RAM）、OnePlus 13（Snapdragon 8 Elite，16 GB RAM）。',
+          '**测试的芯片组系列：** Snapdragon 8 Elite、Tensor G4（NPU 不向第三方应用开放）、MediaTek Dimensity 9400（涵盖 APU 规格，非测试设备）。',
           '**12 GB 安卓的最佳模型：** Phi-4 Mini（3.8B，Q4_K_M 约2.7 GB）——6款应用在全部3部测试手机上都能运行。',
           '**8 GB 安卓的最佳模型：** Qwen3 1.7B 或 SmolLM2 1.7B——所有应用都能运行；内存非常受限的设备用 Gemma 3 1B。',
           '**运行 3B 模型的最低 RAM：** 6 GB 设备内存。低于 6 GB 时，请使用 1.7B 模型。',
-          '**S25 Ultra 上的 token/秒（Phi-4 Mini）：** MLC Chat 约22 token/秒（NPU）、PocketPal AI 约16 token/秒（CPU/Vulkan）、Maid 约18 token/秒（Vulkan）、Layla 约14 token/秒（CPU）、Private AI 约13 token/秒（CPU）、Ollama Termux 约10 token/秒（CPU）。',
+          '**S25 Ultra 上的 token/秒（Phi-4 Mini）：** MLC Chat 约22 token/秒（GPU）、PocketPal AI 约16 token/秒（CPU/Vulkan）、Maid 约18 token/秒（Vulkan）、Layla 约14 token/秒（CPU）、Private AI 约13 token/秒（CPU）、Ollama Termux 约10 token/秒（CPU）。',
           '**Play Store vs F-Droid：** Layla、PocketPal AI 和 Private AI 在 Google Play 上架。MLC Chat 需从 MLC 的 Android 文档下载 APK。Maid 主要在 F-Droid。Ollama via Termux 需要从 F-Droid 安装 Termux。',
           '**分享菜单集成（安卓）：** 只有 PocketPal AI 和 Layla 原生支持接收安卓分享菜单的文本。',
           '**只想快速知道该装哪款应用？** 请看[安卓本地LLM快速推荐](/zh/prompt-bites/best-local-llm-apps-android)——不含基准测试，直接对比 MLC Chat、Pocketpal 和 Termux + Ollama。',
@@ -3861,27 +3840,25 @@ snippetBlocks: [
         id: 'comparison-table',
         title: '对比表',
         content:
-          '**Token 速度在 Samsung Galaxy S25 Ultra（Snapdragon 8 Elite，12 GB RAM）上测得，运行 Q4_K_M 量化的 Phi-4 Mini。** NPU 利用情况因应用而异——MLC Chat 是唯一经过验证支持 Hexagon NPU 的应用。',
-        image: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-zh.webp',
-        imageCaption: 'MLC Chat 通过骁龙 Hexagon NPU 在 Phi-4 Mini 上达到22 token/秒，是所测试的6款安卓LLM应用中最快的。',
+          '**Token 速度在 Samsung Galaxy S25 Ultra（Snapdragon 8 Elite，12 GB RAM）上测得，运行 Q4_K_M 量化的 Phi-4 Mini。** 这6款应用都不使用 NPU；MLC 的安卓文档说明 MLC Chat 在 GPU 上运行。',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '在我们的 S25 Ultra 测试中，MLC Chat 凭借 Snapdragon Hexagon NPU 支持在安卓本地LLM速度上领先：在 Galaxy S25 Ultra 上运行 Phi-4 Mini 约22 token/秒、运行 Qwen3 1.7B 约40 token/秒——比同一硬件上仅用 CPU 的方案快2–3倍，但其安卓 APK 自2024年9月26日起未更新。',
+            text: '在我们的 S25 Ultra 测试中，MLC Chat 凭借在 Snapdragon GPU 上运行在安卓本地LLM速度上领先：在 Galaxy S25 Ultra 上运行 Phi-4 Mini 约22 token/秒、运行 Qwen3 1.7B 约40 token/秒——在 Phi-4 Mini 上约为同一硬件仅用 CPU 方案的1.6–2.2倍，但其安卓 APK 自2024年9月26日起未更新。',
           },
         ],
         columns: ['应用', 'Phi-4 Mini 速度（S25 Ultra）', 'NPU 支持', '最适合'],
         rows: [
           {
             '应用': '[MLC Chat](https://llm.mlc.ai)',
-            'Phi-4 Mini 速度（S25 Ultra）': '约22 token/秒（NPU 路径）',
-            'NPU 支持': '是——Snapdragon 8 Elite 的 Hexagon NPU',
+            'Phi-4 Mini 速度（S25 Ultra）': '约22 token/秒（GPU）',
+            'NPU 支持': '否（GPU）',
             '最适合': 'Snapdragon 手机上速度优先的用户',
           },
           {
             '应用': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
             'Phi-4 Mini 速度（S25 Ultra）': '约18 token/秒（Vulkan GPU）',
-            'NPU 支持': '部分——Vulkan GPU，无专用 NPU 路径',
+            'NPU 支持': '否（通过 Vulkan 使用 GPU）',
             '最适合': '开源 / F-Droid 用户，完整 GGUF 访问',
           },
           {
@@ -3905,7 +3882,7 @@ snippetBlocks: [
           {
             '应用': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
             'Phi-4 Mini 速度（S25 Ultra）': '约16 token/秒（CPU/Vulkan）',
-            'NPU 支持': '部分——兼容设备上用 Vulkan GPU',
+            'NPU 支持': '否（通过 Vulkan 使用 GPU）',
             '最适合': '多数用户——最佳界面 + 完整 GGUF 生态',
           },
           {
@@ -3936,7 +3913,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: '在 Pixel 9 Pro（Tensor G5）上，请把 MLC Chat 从榜首拿掉——6款应用在那里都只能用 CPU 运行，PocketPal AI 和 Maid 凭界面质量胜出。对第三方推理应用来说，NPU 优势在 Tensor G5 上完全消失。',
+            text: '在 Pixel 9 Pro（Tensor G4）上，请把 MLC Chat 从榜首拿掉——6款应用在那里都只能用 CPU 运行，PocketPal AI 和 Maid 凭界面质量胜出。按我们的数据，MLC Chat 的速度优势在 Tensor G4 上并不成立。',
           },
           {
             type: 'warning',
@@ -3957,8 +3934,8 @@ snippetBlocks: [
         ],
         items: [
           '**Snapdragon 8 Elite 手机（S25 Ultra、OnePlus 13）：** 只有在接受手动安装自2024年9月起未更新的 APK 时才从 MLC Chat 开始，否则从 PocketPal AI 开始。如果您需要 MLC Chat 模型库中没有的模型，再加装 PocketPal AI 作为第二款应用——它通过 Vulkan 加速推理，涵盖完整的 GGUF 生态。',
-          '**Pixel 9 Pro（Tensor G5）：** NPU 优势消失——PocketPal AI 在界面质量和模型广度上是首选。MLC Chat 在 Tensor G5 上退回仅用 CPU，失去速度优势。',
-          '**任意安卓手机，定制优先：** Ollama via Termux + 聊天前端（Alpaca，或在 Chrome 中使用 Open WebUI）是功能最强的组合。需要约30分钟的终端操作，但可获得兼容 OpenAI 的 API、工具调用，以及完整的 Ollama 模型库。',
+          '**Pixel 9 Pro（Tensor G4）：** MLC Chat 的速度优势消失——PocketPal AI 在界面质量和模型广度上是首选。MLC Chat 在 Tensor G4 上退回仅用 CPU，失去速度优势。',
+          '**任意安卓手机，定制优先：** Ollama via Termux + 可连接本地 Ollama 服务器的聊天前端是功能最强的组合。需要约30分钟的终端操作，但可获得兼容 OpenAI 的 API、工具调用，以及完整的 Ollama 模型库。',
           '**去 Google 化 / 隐私手机：** 从 F-Droid 安装 Maid。可在 GrapheneOS、CalyxOS 及其他去 Google 化的系统上运行，不依赖 Play Services。',
           '**文档、可编辑记忆,或孩子使用手机:** MemoryAI(基准测试之后加入,此处未实测)。免费、可离线,带 PIN 锁定的儿童模式;应用商店标注需要 4 GB 以上内存。',
           '**一款付费应用里同时有本地模型和云端接口:** Laria(基准测试之后加入,此处未实测)。请先阅读其内容和年龄分级说明。',
@@ -3978,13 +3955,11 @@ snippetBlocks: [
         id: 'chipsets',
         title: '芯片组对比：Snapdragon vs MediaTek vs Tensor',
         content:
-          '**Snapdragon 8 Elite 是2026年安卓上本地LLM推理能力最强的芯片组——它的 Hexagon NPU 是 MLC Chat 中唯一经过验证支持的移动端 NPU。** Tensor G5 和 MediaTek Dimensity 9400 运行这6款应用时，只能使用 CPU 或 Vulkan GPU 模式。',
-        image: '/images/best-local-llm-apps-android-2026-chipset-npu-hero-zh.webp',
-        imageCaption: '骁龙8至尊版开放的 Hexagon NPU 让 Phi-4 Mini 达到22 token/秒；Tensor G5 仅用 CPU 的路径为10-18。',
+          '**Snapdragon 8 Elite 是2026年安卓上本地LLM推理能力最强的芯片组——在其 GPU 上运行的 MLC Chat 是我们测试中最快的结果。** Tensor G4 和 MediaTek Dimensity 9400 运行这6款应用时，只能使用 CPU 或 Vulkan GPU 模式。',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '2026年，Snapdragon 8 Elite 的 Hexagon NPU 在安卓上的推理速度比仅用 CPU 快2–3倍，但只有 MLC Chat 利用了这一优势——其他应用在所有芯片组上都退回 CPU 或 Vulkan GPU。',
+            text: '在 Snapdragon 8 Elite 上，GPU 上运行的 MLC Chat 在 Phi-4 Mini 上约为仅用 CPU 应用的1.6–2.2倍；这6款应用都不使用 NPU。',
           },
         ],
         columns: ['芯片组', '搭载机型', '第三方应用 NPU', '最佳推理路径', 'Phi-4 Mini 速度（估算）'],
@@ -3992,16 +3967,16 @@ snippetBlocks: [
           {
             '芯片组': 'Snapdragon 8 Elite',
             '搭载机型': 'Galaxy S25 系列、OnePlus 13、Xiaomi 15 Pro',
-            '第三方应用 NPU': '是——通过 MLCC 使用 Hexagon NPU（仅 MLC Chat）',
-            '最佳推理路径': 'Hexagon NPU（MLC Chat）或 Vulkan GPU（Maid、PocketPal）',
-            'Phi-4 Mini 速度（估算）': '约22 token/秒（NPU）/ 约16–18 token/秒（Vulkan）',
+            '第三方应用 NPU': '6款应用均未使用',
+            '最佳推理路径': 'GPU（MLC Chat）或 Vulkan GPU（Maid、PocketPal）',
+            'Phi-4 Mini 速度（估算）': '约22 token/秒（MLC Chat，GPU）/ 约16–18 token/秒（Vulkan）',
           },
           {
-            '芯片组': 'Google Tensor G5',
+            '芯片组': 'Google Tensor G4',
             '搭载机型': 'Pixel 9 系列',
             '第三方应用 NPU': '否——Google 将 NPU 保留给自家应用',
             '最佳推理路径': 'CPU（所有应用仅用 CPU 运行）',
-            'Phi-4 Mini 速度（估算）': '约12–15 token/秒（CPU）',
+            'Phi-4 Mini 速度（估算）': '约10–18 token/秒（CPU）',
           },
           {
             '芯片组': 'MediaTek Dimensity 9400',
@@ -4013,7 +3988,7 @@ snippetBlocks: [
           {
             '芯片组': 'Snapdragon 8 Gen 3',
             '搭载机型': 'Galaxy S24 系列、OnePlus 12',
-            '第三方应用 NPU': '部分——Hexagon 为较旧一代，MLC Chat 支持有限',
+            '第三方应用 NPU': '6款应用均未使用',
             '最佳推理路径': 'Vulkan GPU 或 CPU',
             'Phi-4 Mini 速度（估算）': '约12–15 token/秒（Vulkan）',
           },
@@ -4021,7 +3996,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: '不要以为 Google Tensor G5 的 NPU 能让本地LLM应用受益。Google 的 NPU 保留给自家的机器学习服务（Google 翻译、录音机、照片处理）。包括本指南中全部6款在内的第三方推理应用，在每一部 Pixel 手机上都只能用 CPU 运行。Pixel 9 Pro 真正的优势是16 GB RAM——能容纳更大的模型，而不是推理更快。',
+            text: '不要以为 Google Tensor G4 的 NPU 能让本地LLM应用受益。Google 的 NPU 保留给自家的机器学习服务（Google 翻译、录音机、照片处理）。包括本指南中全部6款在内的第三方推理应用，在每一部 Pixel 手机上都只能用 CPU 运行。Pixel 9 Pro 真正的优势是16 GB RAM——能容纳更大的模型，而不是推理更快。',
           },
           {
             type: 'tip',
@@ -4033,10 +4008,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ 警告：MLC Chat 应用自2024年9月26日起（已超过一年）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。** **MLC Chat（Machine Learning Compilation Chat）是我们在 Snapdragon 8 Elite 测试中最快的安卓本地LLM应用。** 它由 MLC AI 团队开发，使用 MLCC 框架编译模型，可直接调用 Snapdragon Hexagon NPU——这是使用 llama.cpp 或通用 Vulkan 后端的应用无法走的优化路径。',
+          '**⚠️ 警告：MLC Chat 应用自2024年9月26日起（已超过两年）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。** **MLC Chat（Machine Learning Compilation Chat）是我们在 Snapdragon 8 Elite 测试中最快的安卓本地LLM应用。** 它由 MLC AI 团队开发，使用 MLCC 框架编译模型，并在手机 GPU 上运行；其安卓文档未提及使用 NPU。',
         items: [
           '**模型库：** 精选——MLC Chat 自带一组为移动端优化的预编译模型（Qwen3 1.7B、Phi-4 Mini、Gemma 3 1B、Llama 3.2 1B）。可以导入自定义模型，但需要 MLC 编译工具链——不是随手一点就能完成的过程。',
-          '**NPU 利用：** 在 Snapdragon 8 Elite（Galaxy S25 Ultra、OnePlus 13）上经过验证的 Hexagon NPU 支持。在 S25 Ultra 上测得 Qwen3 1.7B 约40 token/秒、Phi-4 Mini 约22 token/秒——同一硬件上仅用 CPU 为约12–16 token/秒。',
+          '**GPU 使用：** 据 MLC 安卓文档，在移动 GPU 上运行；没有记载 NPU 路径。在 S25 Ultra 上测得 Qwen3 1.7B 约40 token/秒、Phi-4 Mini 约22 token/秒——同一硬件上仅用 CPU 为约8–16 token/秒。',
           '**界面质量：** 简洁、实用、极简。只有聊天界面——没有系统提示词编辑器、角色卡或多模型切换。适合专注的聊天任务，而不是高级用户的深度配置。',
           '**安卓分享菜单：** 不支持。无法通过标准分享菜单接收其他应用的文本。',
           '**离线可靠性：** 优秀。模型编译并缓存后，MLC Chat 聊天时无需网络连接。与部分基于 llama.cpp 的应用相比，后台进程更稳定。',
@@ -4057,7 +4032,7 @@ snippetBlocks: [
           '**Maid 是完全开源、F-Droid 优先的安卓本地LLM应用——基于 Flutter 构建，以 llama.cpp 作为推理后端，分发时不依赖 Google Play。** 它支持从文件管理器直接导入 GGUF，在兼容设备上支持 Vulkan GPU 加速，并可在去 Google 化的安卓系统（GrapheneOS、CalyxOS）上运行。',
         items: [
           '**模型库：** 不设限。任何 GGUF 模型文件都可以通过安卓文件管理器导入，或通过 URL 下载。这包括不在 Hugging Face 上、或不在精选应用库中的模型。',
-          '**NPU 利用：** 在兼容设备上走 Vulkan GPU 路径——不是专用 NPU。在 Snapdragon 8 Elite 上，Vulkan 运行 Phi-4 Mini 约18 token/秒，而 MLC Chat 的 NPU 路径约22 token/秒。无法使用 Hexagon NPU。',
+          '**NPU 利用：** 在兼容设备上走 Vulkan GPU 路径——不是 NPU。在 Snapdragon 8 Elite 上，Vulkan 运行 Phi-4 Mini 约18 token/秒，而 MLC Chat 约22 token/秒。',
           '**界面质量：** 实用，但不如 PocketPal AI 或 Layla 精致。具备系统提示词编辑器、温度控制和基础的聊天记录管理。对角色卡的支持有限。',
           '**安卓分享菜单：** 不支持。',
           '**离线可靠性：** 优秀——基于 llama.cpp 的推理很稳定。OEM 系统（Samsung、OnePlus）的后台限制依然适用。',
@@ -4078,7 +4053,7 @@ snippetBlocks: [
           '**Layla 是对初学者最友好的安卓本地LLM应用——它把模型管理藏在精选的下载流程之后，无需终端，聊天界面精致，且不会把推理设置摆到您面前。** 代价是模型选择较少，且只能用 CPU 推理。',
         items: [
           '**模型库：** 精选，规模较小。Layla 提供托管式下载体验——在应用内模型库中选一个模型，它会自动下载并配置。自定义 GGUF 导入不是主要功能。',
-          '**NPU 利用：** 仅走 CPU 路径——不支持 Vulkan GPU 或 Hexagon NPU。这使 Layla 在 Snapdragon 8 Elite 上成为6款应用中最慢的（Phi-4 Mini 约14 token/秒），但在所有安卓芯片组上表现一致。',
+          '**NPU 利用：** 仅走 CPU 路径——不使用 GPU 或 NPU。因此在 Snapdragon 8 Elite 上，Layla 慢于使用 GPU 的应用（Phi-4 Mini 约14 token/秒），但快于 Private AI 和 Ollama，并且在各安卓芯片组上表现一致。',
           '**界面质量：** 对首次使用者来说是6款应用中最好的。以聊天为中心，对话管理清晰，没有繁杂的设置，模型切换流畅。',
           '**安卓分享菜单：** 支持——Layla 可以通过安卓分享菜单接收其他应用的文本，是本指南中仅有的两款融入标准安卓分享流程的应用之一。',
           '**离线可靠性：** 良好。模型下载后完全离线。由于不运行本地服务器进程（与 Ollama via Termux 不同），较不容易被后台查杀。',
@@ -4107,11 +4082,11 @@ snippetBlocks: [
         ],
         items: [
           '**模型库：** 无限制——完整的 Ollama 模型库都可通过 `ollama pull [model-name]` 获取。这是本指南所有应用中模型访问范围最广的。',
-          '**NPU 利用：** 标准 Ollama ARM64 版本仅用 CPU。标准 Termux 配置下不支持 Vulkan GPU 或 Hexagon NPU。这使 Ollama 的原始 token/秒最慢（在 S25 Ultra 上运行 Phi-4 Mini 约10 token/秒）。',
+          '**NPU 利用：** 标准 Ollama ARM64 版本仅用 CPU。标准 Termux 配置下不使用 GPU 或 NPU。这使 Ollama 的原始 token/秒最慢（在 S25 Ultra 上运行 Phi-4 Mini 约10 token/秒）。',
           '**工具调用与函数调用：** 支持——Ollama 在安卓上处理工具调用的方式与桌面端相同。可将任何支持工具调用的前端连接到 localhost:11434。',
           '**安卓分享菜单：** 不直接支持。变通办法：使用 Termux:Widget 快捷方式，把剪贴板内容通过管道传给 `ollama run [model]`。',
           '**后台可靠性：** 在 Samsung 和 OnePlus 上，若不加入电池优化白名单就会出问题。为 `ollama serve` 创建一个 Termux:Widget 快捷方式，并在最近任务列表中锁定 Termux。Samsung One UI 需要明确关闭 Termux 的“休眠应用”设置。',
-          '**安装途径：** 从 F-Droid 安装 Termux，然后通过 curl 运行 Ollama 安装脚本。',
+          '**安装途径：** 从 F-Droid 安装 Termux，然后运行 `pkg install ollama`。',
         ],
         callouts: [
           {
@@ -4152,7 +4127,7 @@ snippetBlocks: [
           '**PocketPal AI 是2026年多数用户的最佳全能安卓本地LLM应用。** 它兼具完整的 GGUF 模型生态（Hugging Face 上的任何模型）、Vulkan GPU 加速、6款应用中最精致的原生移动界面、对安卓分享菜单的直接支持，以及对安卓存储的正确处理——本指南中没有任何其他单一应用能同时做到这些。',
         items: [
           '**模型库：** 完整的 GGUF 生态——可在应用内直接浏览并下载 Hugging Face 上的模型，或导入本地 GGUF 文件。覆盖范围与 Maid 相当，同时增加了精选的发现界面。',
-          '**NPU 利用：** 在兼容设备上走 Vulkan GPU 路径。在 Snapdragon 8 Elite 上运行 Phi-4 Mini 约16 token/秒——落后于 MLC Chat 的 NPU 路径（约22 token/秒），但领先于同一设备上所有仅用 CPU 的应用。',
+          '**NPU 利用：** 在兼容设备上走 Vulkan GPU 路径。在 Snapdragon 8 Elite 上运行 Phi-4 Mini 约16 token/秒——落后于 MLC Chat（约22 token/秒），但领先于同一设备上所有仅用 CPU 的应用。',
           '**界面质量：** 6款应用中最好的原生移动界面。手势导航、对话管理、系统提示词编辑器、模型基准测试，以及按模型划分的设置面板。基于 React Native + llama.rn 构建。',
           '**安卓分享菜单：** 支持——PocketPal AI 和 Layla 是本指南中仅有的两款融入安卓分享菜单的应用。在任意应用中选中文本 → 分享 → PocketPal AI。',
           '**离线可靠性：** 优秀。没有后台服务器进程（与 Ollama via Termux 不同）——推理在进程内运行，避免了影响服务器式方案的安卓后台查杀问题。',
@@ -4287,7 +4262,7 @@ snippetBlocks: [
           '**Prefy是一款多模型智能体工作区，除Mac、Windows和Linux应用外，Android版以已签名APK或Chrome网页版的形式提供。**它是在主体对比之后加入的，因此不在对比表中，也未参与我们的测试。',
         items: [
           '**功能：**据开发方称，智能体共享一份可编辑的记忆、40多个连接器，并在发送、预订或付款之前设有审批步骤，与桌面应用和Telegram机器人同步。以上我们均未核实。',
-          '**模型：**手机应用是该工作区的客户端。开发方列出Claude、Codex、Gemini、Grok、Cursor和本地Ollama作为提供商，Ollama是针对桌面和Linux环境介绍的，因此在手机本机上运行模型并无文档说明。',
+          '**模型：**手机应用是该工作区的客户端。开发方列出Claude、Codex、Gemini、Grok、Cursor（现更名为Grok Build）和本地Ollama作为提供商，Ollama是针对桌面和Linux环境介绍的，因此在手机本机上运行模型并无文档说明。',
           '**要求与价格：**据开发方称需要Android 11或更高（包名com.prefy.app）。Prefy处于封闭测试阶段，含100条起始消息；公开价格在测试结束后公布。',
           '**隐私与许可：**隐私政策列出爱沙尼亚的Dear Innovations OÜ，并称提示词会发送给你所选的AI提供商。我们没有找到应用的公开源代码（GitHub上的MIT仓库只含参考文档），发给本地模型的提示词是否经过Prefy的服务器，没有说明。',
           '**安装途径：**从prefy.com/download/android下载已签名APK，或使用cloud.prefy.com的网页版；下载页没有链接Google Play商店页面。更新日志的最新条目日期为2026年12月13日。',
@@ -4515,10 +4490,10 @@ snippetBlocks: [
         title: '常见错误',
         content: '**安卓本地LLM应用的多数故障，都来自四个本可避免的错误。**',
         items: [
-          '**从 Play Store 安装 Termux。** Play Store 版本的 Termux 已经过时（Termux 在2020年停止更新该版本）。目前维护中的版本在 F-Droid。`pkg install curl` 和 Ollama 安装脚本在 Play Store 版 Termux 上都会失败。',
-          '**在 Pixel 手机上期待 NPU 速度。** Google Tensor G5 的 NPU 无法被第三方应用访问。6款应用在每一款 Pixel 机型上都只能用 CPU 运行。MLC Chat 的 NPU 优势只适用于 Snapdragon 8 Elite，无法迁移到 Pixel。',
+          '**从 Play Store 安装 Termux。** Play Store 版本的 Termux 已经过时（Termux 在2020年停止更新该版本）。目前维护中的版本在 F-Droid。`pkg install curl` 和 `pkg install ollama` 在 Play Store 版 Termux 上都会失败。',
+          '**在 Pixel 手机上期待 Snapdragon 的速度。** Google Tensor G4 的 NPU 无法被第三方应用访问。6款应用在每一款 Pixel 机型上都只能用 CPU 运行。MLC Chat 的速度优势是在 Snapdragon 8 Elite 上测得的，并不适用于 Pixel。',
           '**在 Samsung 上跳过电池优化白名单。** Galaxy 手机会积极结束后台进程。除非明确将 Termux 或LLM应用加入白名单，否则超过90秒的生成很可能被后台查杀策略打断。',
-          '**下载对设备来说过大的模型。** 7B Q4_K_M 模型（约4.7 GB）需要约6 GB 可用 RAM。在12 GB 手机上，再加上系统开销，已经很紧张。在8 GB 手机上，应用会在生成中途因内存不足被结束。8–10 GB 的设备请使用 Phi-4 Mini（3.8B，约2.7 GB），更低配置请使用 Qwen3 1.7B（约1.1 GB）。',
+          '**下载对设备来说过大的模型。** 7B Q4_K_M 模型（约4.7 GB）需要约6 GB 可用 RAM。在12 GB 手机上，再加上系统开销，已经很紧张。在8 GB 手机上，应用会在生成中途因内存不足被结束。10–12 GB 的设备请使用 Phi-4 Mini（3.8B，约2.7 GB）；8 GB 会很吃紧，因此 8 GB 及以下请使用 Qwen3 1.7B（约1.1 GB）。',
           '**以为存放在“下载”文件夹的模型可以被访问。** 多数本地LLM应用把模型文件存放在私有应用存储中（`/data/user/0/[app-package]/`），不获取 root 权限就无法从文件管理器浏览。如果您把 GGUF 下载到“下载”文件夹并指望应用自己找到，它是找不到的——请使用应用内置的导入功能，或在设置中指向正确的路径。',
           '**同时运行两个推理应用。** 每个应用都会把模型加载到内存中。12 GB 手机上两个 3B 模型只给系统留下约5 GB，会触发查杀。如果您同时使用 MLC Chat 和 PocketPal AI，请先关闭其中一个再打开另一个。',
         ],
@@ -4532,9 +4507,9 @@ snippetBlocks: [
           'PocketPal AI GitHub——[github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)',
           'Ollama 官方文档——[ollama.com](https://ollama.com)',
           'Termux 官方文档——[wiki.termux.com](https://wiki.termux.com)',
-          'Snapdragon 8 Elite Hexagon NPU 技术文档——Qualcomm 开发者网络',
+          'Snapdragon 8 Elite 技术文档——Qualcomm 开发者网络',
           'MediaTek Dimensity 9400 APU 规格——MediaTek 产品页面',
-          'Google Tensor G5 芯片概览——Google 硬件文档',
+          'Google Tensor G4 芯片概览——Google 硬件文档',
           '安卓电池优化与后台进程限制——Android 开发者文档',
         ],
       },
@@ -4544,15 +4519,15 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Pixel 9 Pro 能运行 7B 模型吗？',
-            a: '可以，Pixel 9 Pro 有16 GB RAM——足以运行 7B Q4_K_M 模型（模型权重约4.7 GB），且系统内存仍有余量。该规模下速度约为8–10 token/秒（Tensor G5 仅用 CPU）。这种用法请用 PocketPal AI 或 Maid 搭配 7B GGUF。若想要实时对话的速度，在 Pixel 9 Pro 上请坚持使用 Phi-4 Mini（3.8B，约14 token/秒）。',
+            a: '可以，Pixel 9 Pro 有16 GB RAM——足以运行 7B Q4_K_M 模型（模型权重约4.7 GB），且系统内存仍有余量。该规模下速度约为8–10 token/秒（Tensor G4 仅用 CPU）。这种用法请用 PocketPal AI 或 Maid 搭配 7B GGUF。若想要实时对话的速度，在 Pixel 9 Pro 上请坚持使用 Phi-4 Mini（3.8B，约10–18 token/秒）。',
           },
           {
             q: '这些应用会使用 Snapdragon NPU 吗？',
-            a: '只有 MLC Chat 使用 Snapdragon Hexagon NPU，且仅限 Snapdragon 8 Elite 设备（Galaxy S25 系列、OnePlus 13）。其他5款应用使用 CPU 或 Vulkan GPU。在 MLC Chat 中，Hexagon NPU 的推理速度比同一设备上的 CPU 路径快2–3倍。',
+            a: '不使用。这里的6款应用都不使用 NPU。MLC Chat 在移动 GPU 上运行（据 MLC 安卓文档），Maid 和 PocketPal AI 使用 Vulkan GPU 或 CPU，其余使用 CPU。',
           },
           {
             q: '我能在 Samsung Galaxy S22 上运行本地AI吗？',
-            a: '可以，8 GB RAM 版本即可。Galaxy S22 搭载 Snapdragon 8 Gen 1（部分地区为 Exynos 2200）。PocketPal AI 和 Maid 搭配 Qwen3 1.7B 或 SmolLM2 1.7B 可达约8–12 token/秒。Phi-4 Mini（3.8B）可行，但在 8 GB RAM 上比较吃紧——请先关闭所有其他应用。MLC Chat 的 NPU 路径在 Snapdragon 8 Gen 1 上未经验证。',
+            a: '可以，8 GB RAM 版本即可。Galaxy S22 搭载 Snapdragon 8 Gen 1（部分地区为 Exynos 2200）。PocketPal AI 和 Maid 搭配 Qwen3 1.7B 或 SmolLM2 1.7B 可达约8–12 token/秒。Phi-4 Mini（3.8B）可行，但在 8 GB RAM 上比较吃紧——请先关闭所有其他应用。MLC 的演示 APK 是为 Snapdragon 8 Gen 2 构建的，因此 MLC Chat 在 Snapdragon 8 Gen 1 上未经验证。',
           },
           {
             q: '运行本地AI需要给手机 root 吗？',
@@ -4580,7 +4555,7 @@ snippetBlocks: [
           },
           {
             q: '我能同时运行多个模型吗？',
-            a: '只有当您的设备有足够的 RAM 同时容纳两个模型和安卓系统开销时才行。在16 GB 的 Pixel 9 Pro 上：两个 Phi-4 Mini 模型（每个2.7 GB）给系统留下约10 GB——理论上可行，但非常吃紧。实际使用中，请先关闭一个应用再启动另一个。Ollama via Termux 通过单个 `ollama serve` 进程支持模型切换，一次加载一个模型。',
+            a: '只有当您的设备有足够的 RAM 同时容纳两个模型和安卓系统开销时才行。在16 GB 的 Pixel 9 Pro 上：两个 Phi-4 Mini 模型（每个2.7 GB）给安卓和其他应用留下约10 GB，可以容纳，但安卓仍可能结束后台应用。实际使用中，请先关闭一个应用再启动另一个。Ollama via Termux 通过单个 `ollama serve` 进程支持模型切换，一次加载一个模型。',
           },
           {
             q: '这些应用中有能在 iPhone 上使用的吗？',
@@ -4644,14 +4619,13 @@ snippetBlocks: [
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
     title: 'Las mejores apps de LLM local para Android en 2026: 6 apps comparadas en teléfonos reales',
-    seoTitle: 'LLMs Locales en Android 2026: Velocidad, NPU y Configuración',
+    seoTitle: 'LLMs Locales en Android 2026: Velocidad, GPU y Configuración',
     intro:
-      '**En nuestra prueba con el Galaxy S25 Ultra, MLC Chat fue la app de LLM local más rápida para Android — usa el NPU Hexagon de Snapdragon en el Galaxy S25 Ultra y OnePlus 13 para alcanzar ~40 tokens/seg en Qwen3 1.7B, frente a 8–12 tokens/seg de las apps solo-CPU en el mismo dispositivo. Su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024, así que considérala una opción de velocidad y no una app para todo. PocketPal AI es la mejor opción equilibrada para la mayoría de usuarios: soporta cualquier modelo GGUF, tiene una interfaz nativa pulida y gestiona correctamente el almacenamiento de Android. Ollama via Termux es el camino para usuarios avanzados — el ecosistema completo de Ollama (todos los modelos, API compatible con OpenAI, uso de herramientas) en tu teléfono, a costa de una configuración por terminal. Maid es la opción purista de código abierto: distribuida por F-Droid, completamente sin conexión, sin dependencia de Play Store e importación directa de GGUF. Layla es la opción amigable para principiantes con una selección curada de modelos. Private AI está pensada para quienes priorizan la privacidad, con una configuración sencilla y no técnica. Los usuarios de Android tienen una ventaja crítica sobre iPhone: el sideloading, Termux y la capacidad de instalar desde F-Droid dan acceso a herramientas que simplemente no están disponibles en iOS.** Seis apps de Android ejecutan modelos de lenguaje grandes completamente sin conexión en 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI y PocketPal AI. Difieren en la utilización del NPU, la amplitud de la biblioteca de modelos y la integración con Android — y la mejor opción depende de si quieres velocidad (MLC Chat con NPU Hexagon), máxima flexibilidad de modelos (Ollama via Termux) o una interfaz nativa pulida (Layla o PocketPal AI). Esta guía compara las seis en el Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) y OnePlus 13 (Snapdragon 8 Elite), cubriendo la inferencia de Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5, las realidades de la fragmentación de Android y cómo cada app gestiona el almacenamiento, los límites en segundo plano y el panel compartir de Android. MemoryAI se añadió después de la comparación principal y no se ha medido. Laria, Mobile LM Server y On Device LLM se añadieron más tarde y tampoco se han medido.',
+      '**En nuestra prueba con el Galaxy S25 Ultra, MLC Chat fue la app de LLM local más rápida para Android — se ejecuta en la GPU móvil del Galaxy S25 Ultra y del OnePlus 13 para alcanzar ~40 tokens/seg en Qwen3 1.7B, frente a 8–16 tokens/seg de las apps solo-CPU en el mismo dispositivo. Su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024, así que considérala una opción de velocidad y no una app para todo. PocketPal AI es la mejor opción equilibrada para la mayoría de usuarios: soporta cualquier modelo GGUF, tiene una interfaz nativa pulida y gestiona correctamente el almacenamiento de Android. Ollama via Termux es el camino para usuarios avanzados — el ecosistema completo de Ollama (todos los modelos, API compatible con OpenAI, uso de herramientas) en tu teléfono, a costa de una configuración por terminal. Maid es la opción purista de código abierto: distribuida por F-Droid, completamente sin conexión, sin dependencia de Play Store e importación directa de GGUF. Layla es la opción amigable para principiantes con una selección curada de modelos. Private AI está pensada para quienes priorizan la privacidad, con una configuración sencilla y no técnica. Los usuarios de Android tienen una ventaja crítica sobre iPhone: el sideloading, Termux y la capacidad de instalar desde F-Droid dan acceso a herramientas que simplemente no están disponibles en iOS.** Seis apps de Android ejecutan modelos de lenguaje grandes completamente sin conexión en 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI y PocketPal AI. Difieren en el uso de la GPU, la amplitud de la biblioteca de modelos y la integración con Android — y la mejor opción depende de si quieres velocidad (MLC Chat en la GPU), máxima flexibilidad de modelos (Ollama via Termux) o una interfaz nativa pulida (Layla o PocketPal AI). Esta guía compara las seis en el Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4) y OnePlus 13 (Snapdragon 8 Elite), cubriendo la inferencia de Snapdragon vs MediaTek vs Tensor G4, las realidades de la fragmentación de Android y cómo cada app gestiona el almacenamiento, los límites en segundo plano y el panel compartir de Android. MemoryAI se añadió después de la comparación principal y no se ha medido. Laria, Mobile LM Server y On Device LLM se añadieron más tarde y tampoco se han medido.',
     metaDescription:
-      'Cómo funcionan los LLMs locales en Android 2026 — benchmarks en S25 Ultra, Pixel 9 Pro y OnePlus 13. Velocidades NPU, soporte GGUF, límites RAM. 6 apps comparadas.',
-    heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-es.webp',
+      'Cómo funcionan los LLMs locales en Android 2026 — benchmarks en S25 Ultra, Pixel 9 Pro y OnePlus 13. Velocidades GPU, soporte GGUF, límites RAM. 6 apps comparadas.',
     twitterDescription:
-      'IA local en Android en 2026: MLC Chat alcanza ~40 tok/seg con NPU Hexagon de Snapdragon. Maid da acceso GGUF completo. Ollama via Termux es el camino para usuarios avanzados. Comparación completa de 6 apps en S25 Ultra, Pixel 9 Pro, OnePlus 13.',
+      'IA local en Android en 2026: MLC Chat alcanza ~40 tok/seg en la GPU de Snapdragon. Maid da acceso GGUF completo. Ollama via Termux es el camino para usuarios avanzados. Comparación completa de 6 apps en S25 Ultra, Pixel 9 Pro, OnePlus 13.',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -4663,10 +4637,10 @@ snippetBlocks: [
     ],
     current_hardware_mentioned: [
       'Samsung Galaxy S25 Ultra (Snapdragon 8 Elite)',
-      'Pixel 9 Pro (Tensor G5)',
+      'Pixel 9 Pro (Tensor G4)',
       'OnePlus 13 (Snapdragon 8 Elite)',
-      'Snapdragon 8 Elite Hexagon NPU',
-      'Google Tensor G5',
+      'Snapdragon 8 Elite (Adreno GPU)',
+      'Google Tensor G4',
       'MediaTek Dimensity 9400 APU',
     ],
     audience:
@@ -4683,23 +4657,23 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 26 de septiembre de 2024 (hace más de un año), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.**',
+      '**PocketPal AI es la mejor app de LLM local para la mayoría de usuarios de Android: cualquier modelo GGUF, una interfaz pulida y una gestión correcta del almacenamiento. MLC Chat fue la más rápida en nuestra prueba con Snapdragon 8 Elite, pero ⚠️ no recibe actualizaciones desde el 26 de septiembre de 2024 (más de dos años), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella (solo APK, según la documentación de MLC). Se comparan seis apps en móviles reales; las demás apps que aparecen más abajo no se han medido.**',
     quickAnswerTop: {
       es: {
         question: '¿Cuál es la mejor app para ejecutar IA local en Android en 2026?',
         answer:
-          'En nuestras pruebas, MLC Chat fue la más rápida en dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) gracias al soporte NPU Hexagon (~40 tokens/seg en Qwen3 1.7B), pero su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024. PocketPal AI es la mejor opción general para la mayoría de usuarios: amplio soporte GGUF, interfaz pulida y correcta gestión del almacenamiento de Android. Ollama via Termux ofrece el ecosistema Ollama completo incluyendo uso de herramientas y una API compatible con OpenAI. En Pixel 9 Pro (Tensor G5), el soporte NPU es limitado para apps de terceros — MLC Chat y PocketPal AI ambas solo-CPU ahí, entregando ~12–18 tokens/seg en Phi-4 Mini.',
+          'En nuestras pruebas, MLC Chat fue la más rápida en dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) al ejecutarse en la GPU (~40 tokens/seg en Qwen3 1.7B), pero su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024. PocketPal AI es la mejor opción general para la mayoría de usuarios: amplio soporte GGUF, interfaz pulida y correcta gestión del almacenamiento de Android. Ollama via Termux ofrece el ecosistema Ollama completo incluyendo uso de herramientas y una API compatible con OpenAI. En Pixel 9 Pro (Tensor G4), las apps de terceros no tienen aquí una ruta NPU — MLC Chat y PocketPal AI ambas solo-CPU ahí, entregando ~10–18 tokens/seg en Phi-4 Mini.',
         bullets: [
-          'MLC Chat — la más rápida en nuestra prueba con Snapdragon 8 Elite via NPU Hexagon: ~40 tok/seg (Qwen3 1.7B) en Galaxy S25 Ultra. Solo en APK, sin actualizaciones de la app desde el 26 de septiembre de 2024.',
+          'MLC Chat — la más rápida en nuestra prueba con Snapdragon 8 Elite en la GPU: ~40 tok/seg (Qwen3 1.7B) en Galaxy S25 Ultra. Solo en APK, sin actualizaciones de la app desde el 26 de septiembre de 2024.',
           'PocketPal AI — la mejor en general: soporte GGUF, interfaz pulida, almacenamiento Android correcto, integración con Hugging Face.',
           'Ollama via Termux — la mejor para usuarios avanzados: ecosistema Ollama completo, uso de herramientas, API compatible con OpenAI en el dispositivo.',
           'Maid — la mejor opción de código abierto: distribución F-Droid, sin dependencia de Google Play, importación GGUF directa via gestor de archivos.',
           'Layla — la mejor para principiantes: descargas de modelos curados, incorporación sencilla, sin terminal requerido.',
           'Private AI — pensada para usuarios que priorizan la privacidad: chat en el dispositivo y configuración sencilla.',
-          'En Tensor G5 (Pixel 9): el NPU no está expuesto a apps de terceros — las seis apps corren solo-CPU, entregando 10–18 tok/seg en Phi-4 Mini.',
+          'En Tensor G4 (Pixel 9): el NPU no está expuesto a apps de terceros — las seis apps corren solo-CPU, entregando 10–18 tok/seg en Phi-4 Mini.',
           'Ventaja Android: Termux, F-Droid y sideloading desbloquean herramientas no disponibles en iOS — Ollama via Termux no tiene equivalente en iPhone.',
         ],
-        updatedDate: '2026-05-08',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
@@ -4738,16 +4712,16 @@ snippetBlocks: [
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'La presentación cubre: 6 apps de LLM local para Android comparadas en 3 teléfonos reales (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), tabla de velocidades (MLC Chat ~40 tok/seg con NPU Hexagon de Snapdragon, PocketPal AI ~16 tok/seg), comparativa de chipsets (Snapdragon 8 Elite vs Tensor G5 vs MediaTek Dimensity 9400), guía de selección de app por caso de uso, soluciones a los límites en segundo plano de Android y 6 errores comunes a evitar. Descarga el PDF como tarjeta de referencia de IA local para Android.',
+    gammaDescription: 'La presentación cubre: 6 apps de LLM local para Android comparadas en 3 teléfonos reales (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), tabla de velocidades (MLC Chat ~40 tok/seg en la GPU de Snapdragon, PocketPal AI ~16 tok/seg), comparativa de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guía de selección de app por caso de uso, soluciones a los límites en segundo plano de Android y 6 errores comunes a evitar. Descarga el PDF como tarjeta de referencia de IA local para Android.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MLC Chat fue el líder en velocidad en nuestra prueba con Snapdragon 8 Elite.** El NPU Hexagon entrega ~40 tok/seg en Qwen3 1.7B y ~22 tok/seg en Phi-4 Mini en el Galaxy S25 Ultra — 3–4× más rápido que las apps solo-CPU en el mismo hardware. La propia app no recibe actualizaciones desde el 26 de septiembre de 2024.',
+          '**MLC Chat fue el líder en velocidad en nuestra prueba con Snapdragon 8 Elite.** En la GPU entrega ~40 tok/seg en Qwen3 1.7B y ~22 tok/seg en Phi-4 Mini en el Galaxy S25 Ultra — en Phi-4 Mini, unas 1,6 a 2,2 veces la velocidad de las apps solo-CPU en el mismo hardware. La propia app no recibe actualizaciones desde el 26 de septiembre de 2024.',
           '**PocketPal AI es la mejor opción general para la mayoría de usuarios de Android.** Soporta el ecosistema GGUF completo, se integra con Hugging Face para descargar modelos, gestiona correctamente el almacenamiento de Android y tiene la interfaz nativa móvil más pulida de las seis apps.',
           '**Ollama via Termux lleva a Android el ecosistema completo de Ollama y una API local compatible con OpenAI.** No es la única app de aquí con API local (Mobile LM Server y On Device LLM también anuncian una), pero es la vía a toda la biblioteca de modelos de Ollama y al uso de herramientas.',
-          '**Tensor G5 (Pixel 9 Pro) no expone su NPU a apps de terceros.** Las seis apps corren solo-CPU en Pixel 9 Pro, entregando 10–18 tok/seg en Phi-4 Mini — más lento que el resultado equivalente en Snapdragon 8 Elite.',
+          '**Tensor G4 (Pixel 9 Pro) no expone su NPU a apps de terceros.** Las seis apps corren solo-CPU en Pixel 9 Pro, entregando 10–18 tok/seg en Phi-4 Mini — más lento que el resultado equivalente en Snapdragon 8 Elite.',
           '**Maid es la opción F-Droid / sin Google.** Sin dependencia de Play Store, sin cuenta de Google requerida e importación GGUF directa desde el gestor de archivos. La mejor opción para usuarios de Android que evitan los servicios de Google.',
           '**MemoryAI es la opción para documentos, una memoria editable o un niño que usa el teléfono (añadida después de las pruebas, por lo que no se midió aquí).** Es gratuita y offline, añade un Kid Mode con PIN e importación GGUF, es de código cerrado y Google Play lista la compilación 1.0.89.',
           '**Laria es la opción de pago para tener modelos locales y endpoints en la nube en una sola app (añadida después de las pruebas, por lo que no se midió aquí).** Es de código cerrado, cuesta 3,99 $ en la tienda de EE. UU. (13 de diciembre de 2026) y la página del desarrollador muestra contenido de ejemplo explícito.',
@@ -4762,12 +4736,12 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'Datos rápidos',
         items: [
-          '**Dispositivos de prueba:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G5, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Familias de chipsets probadas:** Snapdragon 8 Elite (NPU Hexagon), Tensor G5 (NPU no expuesto a apps de terceros), MediaTek Dimensity 9400 (especificaciones APU cubiertas; no es un dispositivo de prueba).',
+          '**Dispositivos de prueba:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
+          '**Familias de chipsets probadas:** Snapdragon 8 Elite, Tensor G4 (NPU no expuesto a apps de terceros), MediaTek Dimensity 9400 (especificaciones APU cubiertas; no es un dispositivo de prueba).',
           '**Mejor modelo para Android de 12 GB:** Phi-4 Mini (3.8B, ~2.7 GB en Q4_K_M) — funciona en las seis apps en los tres teléfonos de prueba.',
           '**Mejor modelo para Android de 8 GB:** Qwen3 1.7B o SmolLM2 1.7B — funciona en todas las apps; Gemma 3 1B para dispositivos muy limitados.',
           '**RAM mínima para modelos 3B:** 6 GB de RAM del dispositivo. Por debajo de 6 GB, usa modelos de 1.7B.',
-          '**Tokens/seg en S25 Ultra (Phi-4 Mini):** MLC Chat ~22 tok/seg (NPU), PocketPal AI ~16 tok/seg (CPU/Vulkan), Maid ~18 tok/seg (Vulkan), Layla ~14 tok/seg (CPU), Private AI ~13 tok/seg (CPU), Ollama Termux ~10 tok/seg (CPU).',
+          '**Tokens/seg en S25 Ultra (Phi-4 Mini):** MLC Chat ~22 tok/seg (GPU), PocketPal AI ~16 tok/seg (CPU/Vulkan), Maid ~18 tok/seg (Vulkan), Layla ~14 tok/seg (CPU), Private AI ~13 tok/seg (CPU), Ollama Termux ~10 tok/seg (CPU).',
           '**Play Store vs F-Droid:** Layla, PocketPal AI y Private AI están en Google Play. MLC Chat se descarga como APK desde la documentación de Android de MLC. Maid está principalmente en F-Droid. Ollama via Termux requiere Termux desde F-Droid.',
           '**Integración con el panel compartir (Android):** Solo PocketPal AI y Layla gestionan la entrada del panel compartir de Android de forma nativa a partir de mayo de 2026.',
         ],
@@ -4776,27 +4750,25 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'Tabla comparativa',
         content:
-          '**Velocidades de tokens medidas en Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) ejecutando Phi-4 Mini con cuantización Q4_K_M.** La utilización del NPU varía según la app — MLC Chat es la única app con soporte verificado de NPU Hexagon a partir de mayo de 2026.',
-                  image: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-es.webp',
-          imageCaption: 'MLC Chat alcanza 22 tok/seg en Phi-4 Mini vía Snapdragon Hexagon NPU, la más rápida de 6 apps Android probadas.',
+          '**Velocidades de tokens medidas en Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) ejecutando Phi-4 Mini con cuantización Q4_K_M.** Ninguna de las seis apps usa el NPU; la documentación de Android de MLC describe la ejecución en GPU para MLC Chat.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'En nuestra prueba con el S25 Ultra, MLC Chat lideró la velocidad de LLM local en Android gracias al soporte del NPU Hexagon de Snapdragon, alcanzando ~22 tok/seg en Phi-4 Mini y ~40 tok/seg en Qwen3 1.7B en el Galaxy S25 Ultra — 2–3× más rápido que las alternativas solo-CPU en el mismo hardware, aunque su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024.',
+            text: 'En nuestra prueba con el S25 Ultra, MLC Chat lideró la velocidad de LLM local en Android ejecutándose en la GPU de Snapdragon, alcanzando ~22 tok/seg en Phi-4 Mini y ~40 tok/seg en Qwen3 1.7B en el Galaxy S25 Ultra — unas 1,6 a 2,2 veces la velocidad en Phi-4 Mini de las apps solo-CPU en el mismo hardware, aunque su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024.',
           },
         ],
         columns: ['App', 'Tokens/seg (S25 Ultra, Phi-4 Mini)', 'Soporte NPU', 'Ideal para'],
         rows: [
           {
             'App': '[MLC Chat](https://llm.mlc.ai)',
-            'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~22 tok/seg (ruta NPU)',
-            'Soporte NPU': 'Sí — NPU Hexagon en Snapdragon 8 Elite',
+            'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~22 tok/seg (GPU)',
+            'Soporte NPU': 'No (GPU)',
             'Ideal para': 'Usuarios que priorizan la velocidad en teléfonos Snapdragon',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
             'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~18 tok/seg (GPU Vulkan)',
-            'Soporte NPU': 'Parcial — GPU Vulkan, sin ruta NPU dedicada',
+            'Soporte NPU': 'No (GPU vía Vulkan)',
             'Ideal para': 'Usuarios de código abierto / F-Droid, acceso GGUF completo',
           },
           {
@@ -4820,7 +4792,7 @@ snippetBlocks: [
           {
             'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
             'Tokens/seg (S25 Ultra, Phi-4 Mini)': '~16 tok/seg (CPU/Vulkan)',
-            'Soporte NPU': 'Parcial — GPU Vulkan en dispositivos compatibles',
+            'Soporte NPU': 'No (GPU vía Vulkan)',
             'Ideal para': 'La mayoría de usuarios — mejor interfaz + ecosistema GGUF completo',
           },
           {
@@ -4851,7 +4823,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'En Pixel 9 Pro (Tensor G5), elimina MLC Chat del primer puesto — las seis apps corren solo-CPU ahí, y PocketPal AI y Maid destacan por calidad de interfaz. La ventaja del NPU desaparece por completo en Tensor G5 para apps de inferencia de terceros.',
+            text: 'En Pixel 9 Pro (Tensor G4), elimina MLC Chat del primer puesto — las seis apps corren solo-CPU ahí, y PocketPal AI y Maid destacan por calidad de interfaz. La ventaja de velocidad de MLC Chat no se traslada a Tensor G4 en nuestras cifras.',
           },
           {
             type: 'warning',
@@ -4872,8 +4844,8 @@ snippetBlocks: [
         ],
         items: [
           '**Teléfono Snapdragon 8 Elite (S25 Ultra, OnePlus 13):** Empieza con MLC Chat solo si aceptas instalar a mano un APK sin actualizaciones desde septiembre de 2024; si no, empieza con PocketPal AI. Si necesitas modelos que no están en la biblioteca de MLC Chat, añade PocketPal AI como tu segunda app — cubre el ecosistema GGUF completo con inferencia acelerada por Vulkan.',
-          '**Pixel 9 Pro (Tensor G5):** La ventaja del NPU desaparece — PocketPal AI es la mejor opción por calidad de interfaz y amplitud de modelos. MLC Chat pasa a solo-CPU en Tensor G5, perdiendo su ventaja de velocidad.',
-          '**Cualquier Android, personalización primero:** Ollama via Termux + un front-end de chat (Alpaca, Open WebUI en Chrome) es la configuración más capaz. Requiere ~30 minutos de trabajo en terminal pero da acceso a API compatible con OpenAI, uso de herramientas y toda la biblioteca de modelos de Ollama.',
+          '**Pixel 9 Pro (Tensor G4):** La ventaja de velocidad de MLC Chat desaparece — PocketPal AI es la mejor opción por calidad de interfaz y amplitud de modelos. MLC Chat pasa a solo-CPU en Tensor G4, perdiendo su ventaja de velocidad.',
+          '**Cualquier Android, personalización primero:** Ollama via Termux + un front-end de chat conectado al servidor Ollama local es la configuración más capaz. Requiere ~30 minutos de trabajo en terminal pero da acceso a API compatible con OpenAI, uso de herramientas y toda la biblioteca de modelos de Ollama.',
           '**Teléfono sin Google / privacidad:** Maid desde F-Droid. Funciona en GrapheneOS, CalyxOS y otras versiones sin Google. Sin dependencia de Play Services.',
           '**Documentos, una memoria editable o un niño que usa el teléfono:** MemoryAI (añadida después de las pruebas, no medida aquí). Gratuita y offline, con Kid Mode protegido con PIN; las tiendas indican 4 GB de RAM o más.',
           '**Modelos locales y endpoints en la nube en una app de pago:** Laria (añadida después de las pruebas, no medida aquí). Lee antes las notas sobre contenido y clasificación por edad.',
@@ -4893,13 +4865,11 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Comparativa de chipsets: Snapdragon vs MediaTek vs Tensor',
         content:
-          '**Snapdragon 8 Elite es el chipset más capaz para inferencia de LLM local en Android en 2026 — su NPU Hexagon es el único NPU móvil con soporte verificado en MLC Chat.** Tensor G5 y MediaTek Dimensity 9400 ejecutan las seis apps solo en modo CPU o GPU Vulkan.',
-                  image: '/images/best-local-llm-apps-android-2026-chipset-npu-hero-es.webp',
-          imageCaption: 'El Hexagon NPU expuesto del Snapdragon 8 Elite ejecuta Phi-4 Mini a 22 tok/seg; la ruta solo-CPU del Tensor G5 llega a 10-18.',
+          '**Snapdragon 8 Elite es el chipset más capaz para inferencia de LLM local en Android en 2026 — MLC Chat en su GPU dio el resultado más rápido de nuestra prueba.** Tensor G4 y MediaTek Dimensity 9400 ejecutan las seis apps solo en modo CPU o GPU Vulkan.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'El NPU Hexagon del Snapdragon 8 Elite entrega una inferencia 2–3× más rápida que la ejecución solo-CPU en Android en 2026, pero solo MLC Chat expone esta ventaja — todas las demás apps caen a CPU o GPU Vulkan en todos los chipsets.',
+            text: 'En el Snapdragon 8 Elite, MLC Chat en la GPU alcanzó en Phi-4 Mini unas 1,6 a 2,2 veces la velocidad de las apps solo-CPU; ninguna de las seis apps usa el NPU.',
           },
         ],
         columns: ['Chipset', 'Se encuentra en', 'NPU para apps de terceros', 'Mejor ruta de inferencia', 'Velocidad Phi-4 Mini (est.)'],
@@ -4907,16 +4877,16 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Se encuentra en': 'Galaxy S25 series, OnePlus 13, Xiaomi 15 Pro',
-            'NPU para apps de terceros': 'Sí — NPU Hexagon via MLCC (solo MLC Chat)',
-            'Mejor ruta de inferencia': 'NPU Hexagon (MLC Chat) o GPU Vulkan (Maid, PocketPal)',
-            'Velocidad Phi-4 Mini (est.)': '~22 tok/seg (NPU) / ~16–18 tok/seg (Vulkan)',
+            'NPU para apps de terceros': 'No lo usan las seis apps',
+            'Mejor ruta de inferencia': 'GPU (MLC Chat) o GPU Vulkan (Maid, PocketPal)',
+            'Velocidad Phi-4 Mini (est.)': '~22 tok/seg (MLC Chat, GPU) / ~16–18 tok/seg (Vulkan)',
           },
           {
-            'Chipset': 'Google Tensor G5',
+            'Chipset': 'Google Tensor G4',
             'Se encuentra en': 'Serie Pixel 9',
             'NPU para apps de terceros': 'No — Google reserva el NPU para sus propias apps',
             'Mejor ruta de inferencia': 'CPU (todas las apps corren solo-CPU)',
-            'Velocidad Phi-4 Mini (est.)': '~12–15 tok/seg (CPU)',
+            'Velocidad Phi-4 Mini (est.)': '~10–18 tok/seg (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
@@ -4928,7 +4898,7 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Se encuentra en': 'Serie Galaxy S24, OnePlus 12',
-            'NPU para apps de terceros': 'Parcial — Hexagon de generación anterior, soporte limitado en MLC Chat',
+            'NPU para apps de terceros': 'No lo usan las seis apps',
             'Mejor ruta de inferencia': 'GPU Vulkan o CPU',
             'Velocidad Phi-4 Mini (est.)': '~12–15 tok/seg (Vulkan)',
           },
@@ -4936,7 +4906,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'No asumas que el NPU Tensor G5 de Google beneficia a las apps de LLM local. El NPU de Google está reservado para servicios ML de primera parte (Google Translate, Grabadora, procesamiento de fotos). Las apps de inferencia de terceros, incluidas las seis de esta guía, corren solo-CPU en todos los teléfonos Pixel. Los 16 GB de RAM del Pixel 9 Pro son su verdadera ventaja — más margen para modelos más grandes, no inferencia más rápida.',
+            text: 'No asumas que el NPU Tensor G4 de Google beneficia a las apps de LLM local. El NPU de Google está reservado para servicios ML de primera parte (Google Translate, Grabadora, procesamiento de fotos). Las apps de inferencia de terceros, incluidas las seis de esta guía, corren solo-CPU en todos los teléfonos Pixel. Los 16 GB de RAM del Pixel 9 Pro son su verdadera ventaja — más margen para modelos más grandes, no inferencia más rápida.',
           },
           {
             type: 'tip',
@@ -4948,10 +4918,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 26 de septiembre de 2024 (hace más de un año), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.** **MLC Chat (Machine Learning Compilation Chat) fue la app de LLM local más rápida para Android en nuestra prueba con dispositivos Snapdragon 8 Elite.** Desarrollada por el equipo de MLC AI, compila modelos usando el framework MLCC que se dirige directamente al NPU Hexagon de Snapdragon — una ruta de optimización no disponible para apps que usan llama.cpp o backends Vulkan genéricos.',
+          '**⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 26 de septiembre de 2024 (hace más de dos años), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.** **MLC Chat (Machine Learning Compilation Chat) fue la app de LLM local más rápida para Android en nuestra prueba con dispositivos Snapdragon 8 Elite.** Desarrollada por el equipo de MLC AI, compila modelos usando el framework MLCC y los ejecuta en la GPU del móvil; su documentación de Android no describe uso del NPU.',
         items: [
           '**Biblioteca de modelos:** Curada — MLC Chat incluye un conjunto de modelos precompilados optimizados para móvil (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). La importación de modelos personalizados está disponible pero requiere la cadena de herramientas de compilación de MLC — no es un proceso de un solo toque.',
-          '**Utilización del NPU:** Soporte verificado del NPU Hexagon en Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Medido en ~40 tok/seg para Qwen3 1.7B y ~22 tok/seg para Phi-4 Mini en el S25 Ultra — frente a ~12–16 tok/seg solo-CPU en el mismo hardware.',
+          '**Uso de la GPU:** se ejecuta en la GPU móvil según la documentación de Android de MLC; no hay ninguna ruta NPU documentada. Medido en ~40 tok/seg para Qwen3 1.7B y ~22 tok/seg para Phi-4 Mini en el S25 Ultra — frente a ~8–16 tok/seg solo-CPU en el mismo hardware.',
           '**Calidad de interfaz:** Limpia, funcional, mínima. Solo interfaz de chat — sin editor de prompts del sistema, sin tarjetas de personaje, sin cambio de modelo múltiple. Adecuada para tareas de chat enfocadas, no para configuración de usuarios avanzados.',
           '**Panel compartir de Android:** No soportado a partir de mayo de 2026. No puede recibir texto de otras apps via el panel compartir estándar.',
           '**Fiabilidad sin conexión:** Excelente. Una vez que un modelo está compilado y en caché, MLC Chat no necesita conexión de red para chatear. El proceso en segundo plano es estable en comparación con algunas apps basadas en llama.cpp.',
@@ -4972,7 +4942,7 @@ snippetBlocks: [
           '**Maid es la app de LLM local para Android completamente de código abierto, con distribución prioritaria en F-Droid — construida con Flutter, usando llama.cpp como backend de inferencia y distribuida sin dependencia de Google Play.** Soporta importación directa de GGUF desde el gestor de archivos, aceleración GPU Vulkan en dispositivos compatibles y funciona en versiones de Android sin Google (GrapheneOS, CalyxOS).',
         items: [
           '**Biblioteca de modelos:** Sin restricciones. Cualquier archivo de modelo GGUF puede importarse via el gestor de archivos de Android o descargarse via URL. Esto incluye modelos que no están en Hugging Face o en bibliotecas curadas de apps.',
-          '**Utilización del NPU:** Ruta GPU Vulkan en dispositivos compatibles — no NPU dedicado. En Snapdragon 8 Elite, Vulkan entrega ~18 tok/seg para Phi-4 Mini, frente a ~22 tok/seg con la ruta NPU de MLC Chat. Sin acceso al NPU Hexagon.',
+          '**Utilización del NPU:** Ruta GPU Vulkan en dispositivos compatibles — sin NPU. En Snapdragon 8 Elite, Vulkan entrega ~18 tok/seg para Phi-4 Mini, frente a ~22 tok/seg con MLC Chat.',
           '**Calidad de interfaz:** Funcional pero menos pulida que PocketPal AI o Layla. Editor de prompts del sistema, controles de temperatura y gestión básica del historial de chat presentes. El soporte de tarjetas de personaje es limitado.',
           '**Panel compartir de Android:** No soportado a partir de mayo de 2026.',
           '**Fiabilidad sin conexión:** Excelente — la inferencia basada en llama.cpp es estable. Los límites en segundo plano de ROMs de fabricantes (Samsung, OnePlus) siguen aplicando.',
@@ -4993,7 +4963,7 @@ snippetBlocks: [
           '**Layla es la app de LLM local para Android más accesible para principiantes — abstrae la gestión de modelos detrás de un flujo de descarga curado, no requiere terminal y presenta una interfaz de chat pulida sin exponer la configuración de inferencia.** La contrapartida es una selección de modelos más pequeña e inferencia solo-CPU.',
         items: [
           '**Biblioteca de modelos:** Curada, conjunto más pequeño. Layla ofrece una experiencia de descarga gestionada — selecciona un modelo de la biblioteca en la app y se descarga y configura automáticamente. La importación de GGUF personalizado no es una función principal.',
-          '**Utilización del NPU:** Solo ruta CPU — sin GPU Vulkan ni NPU Hexagon. Esto hace de Layla la más lenta de las seis en Snapdragon 8 Elite (~14 tok/seg para Phi-4 Mini) pero consistente en todos los chipsets de Android.',
+          '**Utilización del NPU:** Solo ruta CPU — sin GPU ni NPU. Así Layla queda por detrás de las apps con GPU en Snapdragon 8 Elite (~14 tok/seg para Phi-4 Mini), aunque por delante de Private AI y Ollama, y es consistente en todos los chipsets de Android.',
           '**Calidad de interfaz:** La más alta de las seis apps para usuarios primerizos. Interfaz centrada en el chat con gestión clara de conversaciones, sin sobrecarga de ajustes y cambio de modelo fluido.',
           '**Panel compartir de Android:** Soportado — Layla puede recibir texto de otras apps via el panel compartir de Android, convirtiéndola en una de las dos apps de esta guía que se integran en el flujo estándar de compartir de Android.',
           '**Fiabilidad sin conexión:** Buena. Completamente sin conexión una vez descargado el modelo. Menos susceptible a eliminaciones en segundo plano porque no ejecuta un proceso de servidor local (a diferencia de Ollama via Termux).',
@@ -5022,11 +4992,11 @@ snippetBlocks: [
         ],
         items: [
           '**Biblioteca de modelos:** Ilimitada — la biblioteca completa de modelos de Ollama está disponible via `ollama pull [nombre-del-modelo]`. Este es el acceso más amplio a modelos de cualquier app de esta guía.',
-          '**Utilización del NPU:** Solo CPU en la compilación estándar de Ollama ARM64. Sin soporte de GPU Vulkan ni NPU Hexagon en la configuración estándar de Termux a partir de mayo de 2026. Esto hace de Ollama el más lento en tok/seg brutos (~10 tok/seg para Phi-4 Mini en S25 Ultra).',
+          '**Utilización del NPU:** Solo CPU en la compilación estándar de Ollama ARM64. Sin soporte de GPU Vulkan ni NPU en la configuración estándar de Termux a partir de mayo de 2026. Esto hace de Ollama el más lento en tok/seg brutos (~10 tok/seg para Phi-4 Mini en S25 Ultra).',
           '**Uso de herramientas y llamadas a funciones:** Soportado — Ollama en Android gestiona el uso de herramientas de la misma manera que en escritorio. Conecta cualquier frontend capaz de uso de herramientas a localhost:11434.',
           '**Panel compartir de Android:** No soportado directamente. Solución: usa un acceso directo de Termux:Widget para enviar el contenido del portapapeles a `ollama run [modelo]`.',
           '**Fiabilidad en segundo plano:** Problemática en Samsung y OnePlus sin lista blanca de optimización de batería. Crea un acceso directo de Termux:Widget para `ollama serve` y fija Termux en la bandeja de recientes. Samsung One UI requiere deshabilitar explícitamente "Apps en modo sueño" para Termux.',
-          '**Ruta de instalación:** Termux desde F-Droid, luego el script de instalación de Ollama via curl.',
+          '**Ruta de instalación:** Termux desde F-Droid, luego `pkg install ollama`.',
         ],
         callouts: [
           {
@@ -5067,7 +5037,7 @@ snippetBlocks: [
           '**PocketPal AI es la mejor app de LLM local para Android en general para la mayoría de usuarios en 2026.** Combina el ecosistema completo de modelos GGUF (cualquier modelo de Hugging Face), aceleración GPU Vulkan, la interfaz nativa móvil más pulida de las seis apps, soporte directo del panel compartir de Android y correcta gestión del almacenamiento de Android — una combinación que ninguna otra app de esta guía iguala.',
         items: [
           '**Biblioteca de modelos:** Ecosistema GGUF completo — navega y descarga directamente desde Hugging Face dentro de la app, o importa archivos GGUF locales. Cubre la misma amplitud que Maid añadiendo una interfaz de descubrimiento curada.',
-          '**Utilización del NPU:** Ruta GPU Vulkan en dispositivos compatibles. En Snapdragon 8 Elite, entrega ~16 tok/seg en Phi-4 Mini — por detrás de la ruta NPU de MLC Chat (~22 tok/seg) pero por delante de todas las apps solo-CPU en el mismo dispositivo.',
+          '**Utilización del NPU:** Ruta GPU Vulkan en dispositivos compatibles. En Snapdragon 8 Elite, entrega ~16 tok/seg en Phi-4 Mini — por detrás de MLC Chat (~22 tok/seg) pero por delante de todas las apps solo-CPU en el mismo dispositivo.',
           '**Calidad de interfaz:** La mejor interfaz nativa móvil de las seis apps. Navegación por gestos, gestión de conversaciones, editor de prompts del sistema, benchmarking de modelos y un panel de ajustes por modelo. Construida con React Native + llama.rn.',
           '**Panel compartir de Android:** Soportado — PocketPal AI y Layla son las únicas dos apps de esta guía que se integran en el panel compartir de Android. Selecciona texto en cualquier app → Compartir → PocketPal AI.',
           '**Fiabilidad sin conexión:** Excelente. Sin proceso de servidor en segundo plano (a diferencia de Ollama via Termux) — la inferencia corre en proceso, evitando los problemas de eliminación en segundo plano de Android que afectan a los enfoques basados en servidor.',
@@ -5202,7 +5172,7 @@ snippetBlocks: [
           '**Prefy es un espacio de agentes multimodelo cuya versión de Android es un APK firmado o una app web en Chrome, además de apps para Mac, Windows y Linux.** Se añadió después de la comparación principal, así que no está en la tabla comparativa y no formó parte de nuestras pruebas.',
         items: [
           '**Qué hace:** El fabricante describe agentes que comparten una memoria editable, más de 40 conectores y pasos de aprobación antes de enviar, reservar o pagar, sincronizados con las apps de escritorio y un bot de Telegram. No verificamos nada de esto.',
-          '**Modelos:** La app móvil es un cliente del espacio de trabajo. El fabricante cita Claude, Codex, Gemini, Grok, Cursor y Ollama local como proveedores y describe Ollama para configuraciones de escritorio y Linux, por lo que ejecutar un modelo en el propio móvil no está documentado.',
+          '**Modelos:** La app móvil es un cliente del espacio de trabajo. El fabricante cita Claude, Codex, Gemini, Grok, Cursor (renombrado Grok Build) y Ollama local como proveedores y describe Ollama para configuraciones de escritorio y Linux, por lo que ejecutar un modelo en el propio móvil no está documentado.',
           '**Requisitos y precio:** Android 11 o posterior según el fabricante (paquete com.prefy.app). Prefy está en beta cerrada con 100 mensajes iniciales; los precios públicos llegarán tras la beta.',
           '**Privacidad y licencia:** La política de privacidad nombra a Dear Innovations OÜ, en Estonia, y dice que los prompts van al proveedor de IA que elijas. No se encontró código fuente público de la app (el repositorio MIT de GitHub contiene documentos de referencia) y no se indica si los prompts para modelos locales pasan por los servidores de Prefy.',
           '**Instalación:** APK firmado desde prefy.com/download/android o la app web en cloud.prefy.com; la página de descarga no enlaza ninguna ficha de Google Play. La entrada más reciente del registro de cambios es del 13 de diciembre de 2026.',
@@ -5430,10 +5400,10 @@ snippetBlocks: [
         title: 'Errores comunes',
         content: '**La mayoría de fallos con apps de LLM local en Android provienen de cuatro errores evitables.**',
         items: [
-          '**Instalar Termux desde Play Store.** La versión de Play Store de Termux está desactualizada (Termux dejó de actualizarla en 2020). La compilación actual mantenida está en F-Droid. `pkg install curl` y el script de instalación de Ollama fallan en la versión de Termux de Play Store.',
-          '**Esperar velocidad NPU en un teléfono Pixel.** El NPU Tensor G5 de Google no es accesible para apps de terceros. Las seis apps corren solo-CPU en todos los modelos Pixel. La ventaja NPU de MLC Chat aplica solo en Snapdragon 8 Elite y no se transfiere a Pixel.',
+          '**Instalar Termux desde Play Store.** La versión de Play Store de Termux está desactualizada (Termux dejó de actualizarla en 2020). La compilación actual mantenida está en F-Droid. `pkg install curl` y `pkg install ollama` fallan en la versión de Termux de Play Store.',
+          '**Esperar las velocidades de Snapdragon en un teléfono Pixel.** El NPU Tensor G4 de Google no es accesible para apps de terceros. Las seis apps corren solo-CPU en todos los modelos Pixel. La ventaja de velocidad de MLC Chat se midió en Snapdragon 8 Elite y no se traslada a Pixel.',
           '**Omitir la lista blanca de optimización de batería en Samsung.** Los teléfonos Galaxy eliminan los procesos en segundo plano agresivamente. Una generación que dure más de 90 segundos probablemente será interrumpida por la política de eliminación en segundo plano a menos que Termux o la app de LLM estén explícitamente en la lista blanca.',
-          '**Descargar modelos demasiado grandes para el dispositivo.** Un modelo 7B Q4_K_M (~4.7 GB) requiere ~6 GB de RAM disponible. En un teléfono de 12 GB con la sobrecarga del sistema, esto es ajustado. En un teléfono de 8 GB, hará que la app falle por OOM a mitad de la generación. Usa Phi-4 Mini (3.8B, ~2.7 GB) para dispositivos de 8–10 GB y Qwen3 1.7B (~1.1 GB) para todo lo que esté por debajo.',
+          '**Descargar modelos demasiado grandes para el dispositivo.** Un modelo 7B Q4_K_M (~4.7 GB) requiere ~6 GB de RAM disponible. En un teléfono de 12 GB con la sobrecarga del sistema, esto es ajustado. En un teléfono de 8 GB, hará que la app falle por OOM a mitad de la generación. Usa Phi-4 Mini (3.8B, ~2.7 GB) en dispositivos de 10–12 GB; con 8 GB queda justo, así que usa ahí y por debajo Qwen3 1.7B (~1.1 GB).',
           '**Asumir que el almacenamiento en Descargas es accesible.** La mayoría de apps de LLM local almacenan archivos de modelos en almacenamiento privado de la app (`/data/user/0/[paquete-de-la-app]/`), que no es navegable desde el gestor de archivos sin root. Si descargas un GGUF a la carpeta de Descargas esperando que la app lo encuentre, no lo hará — usa la función de importación integrada de la app o apunta a la ruta correcta en los ajustes.',
           '**Ejecutar dos apps de inferencia simultáneamente.** Cada app carga el modelo en RAM. Dos modelos de 3B en un teléfono de 12 GB dejan ~5 GB para el sistema operativo, lo que desencadena eliminaciones. Si usas tanto MLC Chat como PocketPal AI, cierra uno antes de abrir el otro.',
         ],
@@ -5447,9 +5417,9 @@ snippetBlocks: [
           'PocketPal AI GitHub — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)',
           'Documentación oficial de Ollama — [ollama.com](https://ollama.com)',
           'Documentación oficial de Termux — [wiki.termux.com](https://wiki.termux.com)',
-          'Documentación técnica del NPU Hexagon del Snapdragon 8 Elite — Qualcomm Developer Network',
+          'Documentación técnica del Snapdragon 8 Elite — Qualcomm Developer Network',
           'Especificaciones de la APU MediaTek Dimensity 9400 — página de producto de MediaTek',
-          'Resumen del chip Google Tensor G5 — documentación de hardware de Google',
+          'Resumen del chip Google Tensor G4 — documentación de hardware de Google',
           'Optimización de batería y límites de procesos en segundo plano de Android — documentación para desarrolladores de Android',
         ],
       },
@@ -5459,15 +5429,15 @@ snippetBlocks: [
         faqs: [
           {
             q: '¿Puede un Pixel 9 Pro ejecutar un modelo de 7B?',
-            a: 'Sí, el Pixel 9 Pro tiene 16 GB de RAM — margen suficiente para ejecutar un modelo 7B Q4_K_M (~4.7 GB de peso del modelo) con RAM del sistema aún disponible. La velocidad es ~8–10 tok/seg en ese tamaño (solo-CPU en Tensor G5). Usa PocketPal AI o Maid con un GGUF de 7B para este caso de uso. Para velocidad de conversación en tiempo real, quédate con Phi-4 Mini (3.8B, ~14 tok/seg) en el Pixel 9 Pro.',
+            a: 'Sí, el Pixel 9 Pro tiene 16 GB de RAM — margen suficiente para ejecutar un modelo 7B Q4_K_M (~4.7 GB de peso del modelo) con RAM del sistema aún disponible. La velocidad es ~8–10 tok/seg en ese tamaño (solo-CPU en Tensor G4). Usa PocketPal AI o Maid con un GGUF de 7B para este caso de uso. Para velocidad de conversación en tiempo real, quédate con Phi-4 Mini (3.8B, ~10–18 tok/seg) en el Pixel 9 Pro.',
           },
           {
             q: '¿Estas apps usan el NPU de Snapdragon?',
-            a: 'Solo MLC Chat usa el NPU Hexagon de Snapdragon, y solo en dispositivos Snapdragon 8 Elite (serie Galaxy S25, OnePlus 13). Las otras cinco apps usan CPU o GPU Vulkan. El NPU Hexagon entrega una inferencia 2–3× más rápida en MLC Chat en comparación con la ruta CPU en el mismo dispositivo.',
+            a: 'No. Aquí ninguna de las seis apps usa el NPU. MLC Chat se ejecuta en la GPU móvil (según la documentación de Android de MLC), Maid y PocketPal AI usan la GPU Vulkan o la CPU, y el resto la CPU.',
           },
           {
             q: '¿Puedo ejecutar IA local en un Samsung Galaxy S22?',
-            a: 'Sí, en variantes con 8 GB de RAM. El Galaxy S22 ejecuta Snapdragon 8 Gen 1 (o Exynos 2200 en algunas regiones). PocketPal AI y Maid con Qwen3 1.7B o SmolLM2 1.7B funcionan a ~8–12 tok/seg. Phi-4 Mini (3.8B) es factible pero ajustado con 8 GB de RAM — cierra todas las demás apps primero. La ruta NPU de MLC Chat no está verificada en Snapdragon 8 Gen 1.',
+            a: 'Sí, en variantes con 8 GB de RAM. El Galaxy S22 ejecuta Snapdragon 8 Gen 1 (o Exynos 2200 en algunas regiones). PocketPal AI y Maid con Qwen3 1.7B o SmolLM2 1.7B funcionan a ~8–12 tok/seg. Phi-4 Mini (3.8B) es factible pero ajustado con 8 GB de RAM — cierra todas las demás apps primero. El APK de demostración de MLC está compilado para Snapdragon 8 Gen 2, así que MLC Chat no está verificado en Snapdragon 8 Gen 1.',
           },
           {
             q: '¿Necesito rootear mi teléfono para IA local?',
@@ -5495,7 +5465,7 @@ snippetBlocks: [
           },
           {
             q: '¿Puedo ejecutar varios modelos simultáneamente?',
-            a: 'Solo si tu dispositivo tiene suficiente RAM para ambos modelos más la sobrecarga del sistema operativo Android. En un Pixel 9 Pro de 16 GB: dos modelos Phi-4 Mini (2.7 GB cada uno) dejan ~10 GB para el sistema operativo — técnicamente factible pero muy ajustado. En la práctica, cierra una app antes de abrir la otra. Ollama via Termux soporta el cambio de modelos con un único proceso `ollama serve`, cargando un modelo a la vez.',
+            a: 'Solo si tu dispositivo tiene suficiente RAM para ambos modelos más la sobrecarga del sistema operativo Android. En un Pixel 9 Pro de 16 GB: dos modelos Phi-4 Mini (2.7 GB cada uno) dejan unos 10 GB para Android y las demás apps: caben, aunque Android aún puede cerrar apps en segundo plano. En la práctica, cierra una app antes de abrir la otra. Ollama via Termux soporta el cambio de modelos con un único proceso `ollama serve`, cargando un modelo a la vez.',
           },
           {
             q: '¿Alguna de estas apps funciona también en iPhone?',
@@ -5559,14 +5529,13 @@ snippetBlocks: [
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
     title: 'Os melhores apps de LLM local para Android em 2026: 6 apps comparados em celulares reais',
-    seoTitle: 'LLMs Locais no Android 2026: Velocidade, NPU e Configuração',
+    seoTitle: 'LLMs Locais no Android 2026: Velocidade, GPU e Configuração',
     intro:
-      '**No nosso teste com o Galaxy S25 Ultra, o MLC Chat foi o app de LLM local mais rápido para Android — ele usa o NPU Hexagon da Snapdragon no Galaxy S25 Ultra e no OnePlus 13 para alcançar ~40 tokens/seg no Qwen3 1.7B, frente a 8–12 tokens/seg dos apps apenas-CPU no mesmo dispositivo. O APK dele para Android não recebe atualização desde 26 de setembro de 2024, então trate-o como uma escolha de velocidade, não como um app para tudo. O PocketPal AI é o app mais equilibrado para a maioria dos usuários: suporta qualquer modelo GGUF, tem uma interface nativa refinada e gerencia o armazenamento do Android corretamente. Ollama via Termux é o caminho para usuários avançados — o ecossistema Ollama completo (todos os modelos, API compatível com OpenAI, uso de ferramentas) no seu celular, ao custo de uma configuração por terminal. Maid é a escolha purista de código aberto: distribuído pelo F-Droid, totalmente offline, sem dependência da Play Store e com importação direta de GGUF. Layla é a opção amigável para iniciantes com uma seleção curada de modelos. Private AI é voltado a quem prioriza a privacidade, com uma configuração simples e não técnica. Os usuários de Android têm uma vantagem crítica sobre o iPhone: o sideloading, o Termux e a capacidade de instalar pelo F-Droid dão acesso a ferramentas que simplesmente não estão disponíveis no iOS.** Seis apps de Android executam modelos de linguagem grandes totalmente offline em 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI e PocketPal AI. Eles diferem na utilização do NPU, na amplitude da biblioteca de modelos e na integração com o Android — e a melhor opção depende de você querer velocidade (MLC Chat com NPU Hexagon), máxima flexibilidade de modelos (Ollama via Termux) ou uma interface nativa refinada (Layla ou PocketPal AI). Este guia compara os seis no Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G5) e OnePlus 13 (Snapdragon 8 Elite), cobrindo a inferência do Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5, as realidades da fragmentação do Android e como cada app gerencia o armazenamento, os limites em segundo plano e o painel de compartilhamento do Android. O MemoryAI foi adicionado depois da comparação principal e não foi medido. Laria, Mobile LM Server e On Device LLM foram adicionados depois e também não foram medidos.',
+      '**No nosso teste com o Galaxy S25 Ultra, o MLC Chat foi o app de LLM local mais rápido para Android — ele roda na GPU móvel do Galaxy S25 Ultra e do OnePlus 13 para alcançar ~40 tokens/seg no Qwen3 1.7B, frente a 8–16 tokens/seg dos apps apenas-CPU no mesmo dispositivo. O APK dele para Android não recebe atualização desde 26 de setembro de 2024, então trate-o como uma escolha de velocidade, não como um app para tudo. O PocketPal AI é o app mais equilibrado para a maioria dos usuários: suporta qualquer modelo GGUF, tem uma interface nativa refinada e gerencia o armazenamento do Android corretamente. Ollama via Termux é o caminho para usuários avançados — o ecossistema Ollama completo (todos os modelos, API compatível com OpenAI, uso de ferramentas) no seu celular, ao custo de uma configuração por terminal. Maid é a escolha purista de código aberto: distribuído pelo F-Droid, totalmente offline, sem dependência da Play Store e com importação direta de GGUF. Layla é a opção amigável para iniciantes com uma seleção curada de modelos. Private AI é voltado a quem prioriza a privacidade, com uma configuração simples e não técnica. Os usuários de Android têm uma vantagem crítica sobre o iPhone: o sideloading, o Termux e a capacidade de instalar pelo F-Droid dão acesso a ferramentas que simplesmente não estão disponíveis no iOS.** Seis apps de Android executam modelos de linguagem grandes totalmente offline em 2026: MLC Chat, Maid, Layla, Ollama via Termux, Private AI e PocketPal AI. Eles diferem no uso da GPU, na amplitude da biblioteca de modelos e na integração com o Android — e a melhor opção depende de você querer velocidade (MLC Chat na GPU), máxima flexibilidade de modelos (Ollama via Termux) ou uma interface nativa refinada (Layla ou PocketPal AI). Este guia compara os seis no Samsung Galaxy S25 Ultra (Snapdragon 8 Elite), Pixel 9 Pro (Tensor G4) e OnePlus 13 (Snapdragon 8 Elite), cobrindo a inferência Snapdragon vs MediaTek vs Tensor G4, as realidades da fragmentação do Android e como cada app gerencia o armazenamento, os limites em segundo plano e o painel de compartilhamento do Android. O MemoryAI foi adicionado depois da comparação principal e não foi medido. Laria, Mobile LM Server e On Device LLM foram adicionados depois e também não foram medidos.',
     metaDescription:
-      'Como os LLMs locais rodam no Android 2026 — benchmarks no S25 Ultra, Pixel 9 Pro e OnePlus 13. Velocidades NPU, suporte GGUF, limites de RAM. 6 apps comparados.',
-    heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-pt.webp',
+      'Como os LLMs locais rodam no Android 2026 — benchmarks no S25 Ultra, Pixel 9 Pro e OnePlus 13. Velocidades GPU, suporte GGUF, limites de RAM. 6 apps comparados.',
     twitterDescription:
-      'IA local no Android em 2026: MLC Chat atinge ~40 tok/seg com NPU Hexagon da Snapdragon. Maid dá acesso GGUF completo. Ollama via Termux é o caminho para usuários avançados. Comparação completa de 6 apps no S25 Ultra, Pixel 9 Pro, OnePlus 13.',
+      'IA local no Android em 2026: MLC Chat atinge ~40 tok/seg na GPU da Snapdragon. Maid dá acesso GGUF completo. Ollama via Termux é o caminho para usuários avançados. Comparação completa de 6 apps no S25 Ultra, Pixel 9 Pro, OnePlus 13.',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -5578,10 +5547,10 @@ snippetBlocks: [
     ],
     current_hardware_mentioned: [
       'Samsung Galaxy S25 Ultra (Snapdragon 8 Elite)',
-      'Pixel 9 Pro (Tensor G5)',
+      'Pixel 9 Pro (Tensor G4)',
       'OnePlus 13 (Snapdragon 8 Elite)',
-      'Snapdragon 8 Elite Hexagon NPU',
-      'Google Tensor G5',
+      'Snapdragon 8 Elite (Adreno GPU)',
+      'Google Tensor G4',
       'MediaTek Dimensity 9400 APU',
     ],
     audience:
@@ -5598,23 +5567,23 @@ snippetBlocks: [
       'offline ai android no internet',
     ],
     leadAnswerBlock:
-      '**⚠️ Aviso: o app MLC Chat não recebe atualizações desde 26 de setembro de 2024 (há mais de um ano) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.**',
+      '**O PocketPal AI é o melhor app de LLM local para a maioria dos usuários de Android: qualquer modelo GGUF, interface bem acabada e gerenciamento correto do armazenamento. O MLC Chat foi o mais rápido no nosso teste com Snapdragon 8 Elite, mas ⚠️ não recebe atualizações desde 26 de setembro de 2024 (há mais de dois anos) e pode estar sem manutenção; verifique antes de depender dele (apenas APK, segundo a documentação da MLC). Seis apps são comparados em celulares reais; os demais apps mais abaixo não foram medidos.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor app para executar IA local no Android em 2026?',
         answer:
-          'Em nossos testes, o MLC Chat foi o mais rápido em dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) graças ao suporte ao NPU Hexagon (~40 tokens/seg no Qwen3 1.7B), mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024. O PocketPal AI é a melhor escolha geral para a maioria dos usuários: amplo suporte a GGUF, interface refinada e correto gerenciamento do armazenamento do Android. Ollama via Termux dá o ecossistema Ollama completo, incluindo uso de ferramentas e uma API compatível com OpenAI. No Pixel 9 Pro (Tensor G5), o suporte a NPU é limitado para apps de terceiros — MLC Chat e PocketPal AI rodam ambos apenas-CPU ali, entregando ~12–18 tokens/seg no Phi-4 Mini.',
+          'Em nossos testes, o MLC Chat foi o mais rápido em dispositivos Snapdragon 8 Elite (S25 Ultra, OnePlus 13) ao rodar na GPU (~40 tokens/seg no Qwen3 1.7B), mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024. O PocketPal AI é a melhor escolha geral para a maioria dos usuários: amplo suporte a GGUF, interface refinada e correto gerenciamento do armazenamento do Android. Ollama via Termux dá o ecossistema Ollama completo, incluindo uso de ferramentas e uma API compatível com OpenAI. No Pixel 9 Pro (Tensor G4), apps de terceiros não têm aqui um caminho NPU — MLC Chat e PocketPal AI rodam ambos apenas-CPU ali, entregando ~10–18 tokens/seg no Phi-4 Mini.',
         bullets: [
-          'MLC Chat — o mais rápido no nosso teste com Snapdragon 8 Elite via NPU Hexagon: ~40 tok/seg (Qwen3 1.7B) no Galaxy S25 Ultra. Apenas em APK, sem atualização do app desde 26 de setembro de 2024.',
+          'MLC Chat — o mais rápido no nosso teste com Snapdragon 8 Elite na GPU: ~40 tok/seg (Qwen3 1.7B) no Galaxy S25 Ultra. Apenas em APK, sem atualização do app desde 26 de setembro de 2024.',
           'PocketPal AI — o melhor no geral: suporte a GGUF, interface refinada, armazenamento Android correto, integração com Hugging Face.',
           'Ollama via Termux — o melhor para usuários avançados: ecossistema Ollama completo, uso de ferramentas, API compatível com OpenAI no dispositivo.',
           'Maid — a melhor escolha de código aberto: distribuição F-Droid, sem dependência do Google Play, importação GGUF direta via gerenciador de arquivos.',
           'Layla — o melhor para iniciantes: downloads de modelos curados, integração simples, sem terminal necessário.',
           'Private AI — voltado a quem prioriza a privacidade: chat no dispositivo e configuração simples.',
-          'No Tensor G5 (Pixel 9): o NPU não é exposto a apps de terceiros — os seis apps rodam apenas-CPU, entregando 10–18 tok/seg no Phi-4 Mini.',
+          'No Tensor G4 (Pixel 9): o NPU não é exposto a apps de terceiros — os seis apps rodam apenas-CPU, entregando 10–18 tok/seg no Phi-4 Mini.',
           'Vantagem do Android: Termux, F-Droid e sideloading desbloqueiam ferramentas indisponíveis no iOS — Ollama via Termux não tem equivalente no iPhone.',
         ],
-        updatedDate: '2026-05-08',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
@@ -5653,16 +5622,16 @@ snippetBlocks: [
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'A apresentação cobre: 6 apps de LLM local para Android comparados em 3 celulares reais (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), tabela de velocidades (MLC Chat ~40 tok/seg com NPU Hexagon da Snapdragon, PocketPal AI ~16 tok/seg), comparativo de chipsets (Snapdragon 8 Elite vs Tensor G5 vs MediaTek Dimensity 9400), guia de seleção de app por caso de uso, soluções para os limites em segundo plano do Android e 6 erros comuns a evitar. Baixe o PDF como cartão de referência de IA local para Android.',
+    gammaDescription: 'A apresentação cobre: 6 apps de LLM local para Android comparados em 3 celulares reais (Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13), tabela de velocidades (MLC Chat ~40 tok/seg na GPU da Snapdragon, PocketPal AI ~16 tok/seg), comparativo de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guia de seleção de app por caso de uso, soluções para os limites em segundo plano do Android e 6 erros comuns a evitar. Baixe o PDF como cartão de referência de IA local para Android.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**O MLC Chat foi o líder em velocidade no nosso teste com Snapdragon 8 Elite.** O NPU Hexagon entrega ~40 tok/seg no Qwen3 1.7B e ~22 tok/seg no Phi-4 Mini no Galaxy S25 Ultra — 3–4× mais rápido que os apps apenas-CPU no mesmo hardware. O próprio app não recebe atualização desde 26 de setembro de 2024.',
+          '**O MLC Chat foi o líder em velocidade no nosso teste com Snapdragon 8 Elite.** Na GPU, ele entrega ~40 tok/seg no Qwen3 1.7B e ~22 tok/seg no Phi-4 Mini no Galaxy S25 Ultra — no Phi-4 Mini, cerca de 1,6 a 2,2 vezes a velocidade dos apps apenas-CPU no mesmo hardware. O próprio app não recebe atualização desde 26 de setembro de 2024.',
           '**O PocketPal AI é a melhor escolha geral para a maioria dos usuários de Android.** Ele suporta o ecossistema GGUF completo, integra-se com o Hugging Face para downloads de modelos, gerencia o armazenamento do Android corretamente e tem a interface nativa móvel mais refinada dos seis apps.',
           '**Ollama via Termux leva ao Android o ecossistema Ollama completo e uma API local compatível com OpenAI.** Não é o único app aqui com API local (Mobile LM Server e On Device LLM também anunciam uma), mas é o caminho para toda a biblioteca de modelos do Ollama e o uso de ferramentas.',
-          '**O Tensor G5 (Pixel 9 Pro) não expõe seu NPU para apps de terceiros.** Os seis apps rodam apenas-CPU no Pixel 9 Pro, entregando 10–18 tok/seg no Phi-4 Mini — mais lento que o resultado equivalente no Snapdragon 8 Elite.',
+          '**O Tensor G4 (Pixel 9 Pro) não expõe seu NPU para apps de terceiros.** Os seis apps rodam apenas-CPU no Pixel 9 Pro, entregando 10–18 tok/seg no Phi-4 Mini — mais lento que o resultado equivalente no Snapdragon 8 Elite.',
           '**Maid é a escolha F-Droid / sem Google.** Sem dependência da Play Store, sem conta Google necessária e com importação GGUF direta do gerenciador de arquivos. A melhor opção para usuários de Android que evitam os serviços do Google.',
           '**O MemoryAI é a escolha para documentos, uma memória editável ou uma criança usando o celular (adicionado depois dos benchmarks, por isso não medido aqui).** É gratuito e offline, traz Modo Criança com PIN e importação de GGUF, é de código fechado e o Google Play lista a versão 1.0.89.',
           '**O Laria é a opção paga para ter modelos locais e endpoints na nuvem em um só app (adicionado depois dos benchmarks, por isso não medido aqui).** É de código fechado, custa US$ 3,99 na loja dos EUA (13 de dezembro de 2026), e a página do desenvolvedor mostra conteúdo de exemplo explícito.',
@@ -5677,12 +5646,12 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'Fatos rápidos',
         items: [
-          '**Dispositivos de teste:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G5, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
-          '**Famílias de chipsets testadas:** Snapdragon 8 Elite (NPU Hexagon), Tensor G5 (NPU não exposto a apps de terceiros), MediaTek Dimensity 9400 (especificações da APU cobertas; não é um dispositivo de teste).',
+          '**Dispositivos de teste:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro (Tensor G4, 16 GB RAM), OnePlus 13 (Snapdragon 8 Elite, 16 GB RAM).',
+          '**Famílias de chipsets testadas:** Snapdragon 8 Elite, Tensor G4 (NPU não exposto a apps de terceiros), MediaTek Dimensity 9400 (especificações da APU cobertas; não é um dispositivo de teste).',
           '**Melhor modelo para Android de 12 GB:** Phi-4 Mini (3.8B, ~2.7 GB em Q4_K_M) — roda nos seis apps nos três celulares de teste.',
           '**Melhor modelo para Android de 8 GB:** Qwen3 1.7B ou SmolLM2 1.7B — roda em todos os apps; Gemma 3 1B para dispositivos muito limitados.',
           '**RAM mínima para modelos 3B:** 6 GB de RAM do dispositivo. Abaixo de 6 GB, use modelos de 1.7B.',
-          '**Tokens/seg no S25 Ultra (Phi-4 Mini):** MLC Chat ~22 tok/seg (NPU), PocketPal AI ~16 tok/seg (CPU/Vulkan), Maid ~18 tok/seg (Vulkan), Layla ~14 tok/seg (CPU), Private AI ~13 tok/seg (CPU), Ollama Termux ~10 tok/seg (CPU).',
+          '**Tokens/seg no S25 Ultra (Phi-4 Mini):** MLC Chat ~22 tok/seg (GPU), PocketPal AI ~16 tok/seg (CPU/Vulkan), Maid ~18 tok/seg (Vulkan), Layla ~14 tok/seg (CPU), Private AI ~13 tok/seg (CPU), Ollama Termux ~10 tok/seg (CPU).',
           '**Play Store vs F-Droid:** Layla, PocketPal AI e Private AI estão no Google Play. O MLC Chat é baixado como APK pela documentação Android da MLC. Maid está principalmente no F-Droid. Ollama via Termux requer o Termux do F-Droid.',
           '**Integração com o painel de compartilhamento (Android):** Apenas PocketPal AI e Layla gerenciam a entrada do painel de compartilhamento do Android nativamente em maio de 2026.',
         ],
@@ -5691,27 +5660,25 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'Tabela comparativa',
         content:
-          '**Velocidades de token medidas no Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) executando o Phi-4 Mini com quantização Q4_K_M.** A utilização do NPU varia conforme o app — o MLC Chat é o único app com suporte verificado ao NPU Hexagon em maio de 2026.',
-                  image: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-pt.webp',
-          imageCaption: 'O MLC Chat atinge 22 tok/seg no Phi-4 Mini via Snapdragon Hexagon NPU, o mais rápido entre 6 apps Android testados.',
+          '**Velocidades de token medidas no Samsung Galaxy S25 Ultra (Snapdragon 8 Elite, 12 GB RAM) executando o Phi-4 Mini com quantização Q4_K_M.** Nenhum dos seis apps usa o NPU; a documentação Android da MLC descreve execução em GPU para o MLC Chat.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'No nosso teste com o S25 Ultra, o MLC Chat liderou a velocidade de LLM local no Android graças ao suporte ao NPU Hexagon da Snapdragon, alcançando ~22 tok/seg no Phi-4 Mini e ~40 tok/seg no Qwen3 1.7B no Galaxy S25 Ultra — 2–3× mais rápido que as alternativas apenas-CPU no mesmo hardware, mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024.',
+            text: 'No nosso teste com o S25 Ultra, o MLC Chat liderou a velocidade de LLM local no Android rodando na GPU da Snapdragon, alcançando ~22 tok/seg no Phi-4 Mini e ~40 tok/seg no Qwen3 1.7B no Galaxy S25 Ultra — cerca de 1,6 a 2,2 vezes a velocidade no Phi-4 Mini dos apps apenas-CPU no mesmo hardware, mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024.',
           },
         ],
         columns: ['App', 'Tokens/sec (S25 Ultra, Phi-4 Mini)', 'NPU support', 'Best for'],
         rows: [
           {
             'App': '[MLC Chat](https://llm.mlc.ai)',
-            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~22 tok/seg (caminho NPU)',
-            'NPU support': 'Sim — NPU Hexagon no Snapdragon 8 Elite',
+            'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~22 tok/seg (GPU)',
+            'NPU support': 'Não (GPU)',
             'Best for': 'Usuários que priorizam a velocidade em celulares Snapdragon',
           },
           {
             'App': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
             'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~18 tok/seg (GPU Vulkan)',
-            'NPU support': 'Parcial — GPU Vulkan, sem caminho NPU dedicado',
+            'NPU support': 'Não (GPU via Vulkan)',
             'Best for': 'Usuários de código aberto / F-Droid, acesso GGUF completo',
           },
           {
@@ -5735,7 +5702,7 @@ snippetBlocks: [
           {
             'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
             'Tokens/sec (S25 Ultra, Phi-4 Mini)': '~16 tok/seg (CPU/Vulkan)',
-            'NPU support': 'Parcial — GPU Vulkan em dispositivos compatíveis',
+            'NPU support': 'Não (GPU via Vulkan)',
             'Best for': 'A maioria dos usuários — melhor interface + ecossistema GGUF completo',
           },
           {
@@ -5766,7 +5733,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'No Pixel 9 Pro (Tensor G5), remova o MLC Chat do primeiro lugar — os seis apps rodam apenas-CPU ali, e PocketPal AI e Maid se destacam pela qualidade da interface. A vantagem do NPU desaparece por completo no Tensor G5 para apps de inferência de terceiros.',
+            text: 'No Pixel 9 Pro (Tensor G4), remova o MLC Chat do primeiro lugar — os seis apps rodam apenas-CPU ali, e PocketPal AI e Maid se destacam pela qualidade da interface. A vantagem de velocidade do MLC Chat não se repete no Tensor G4 nos nossos números.',
           },
           {
             type: 'warning',
@@ -5787,8 +5754,8 @@ snippetBlocks: [
         ],
         items: [
           '**Celular Snapdragon 8 Elite (S25 Ultra, OnePlus 13):** Comece com o MLC Chat somente se aceitar instalar manualmente um APK sem atualização desde setembro de 2024; caso contrário, comece com o PocketPal AI. Se você precisa de modelos que não estão na biblioteca do MLC Chat, adicione o PocketPal AI como seu segundo app — ele cobre o ecossistema GGUF completo com inferência acelerada por Vulkan.',
-          '**Pixel 9 Pro (Tensor G5):** A vantagem do NPU desaparece — o PocketPal AI é a melhor escolha pela qualidade da interface e amplitude de modelos. O MLC Chat passa para apenas-CPU no Tensor G5, perdendo sua vantagem de velocidade.',
-          '**Qualquer Android, personalização em primeiro lugar:** Ollama via Termux + um front-end de chat (Alpaca, Open WebUI no Chrome) é a configuração mais capaz. Requer ~30 minutos de trabalho no terminal, mas dá acesso a API compatível com OpenAI, uso de ferramentas e toda a biblioteca de modelos do Ollama.',
+          '**Pixel 9 Pro (Tensor G4):** A vantagem de velocidade do MLC Chat desaparece — o PocketPal AI é a melhor escolha pela qualidade da interface e amplitude de modelos. O MLC Chat passa para apenas-CPU no Tensor G4, perdendo sua vantagem de velocidade.',
+          '**Qualquer Android, personalização em primeiro lugar:** Ollama via Termux + um front-end de chat conectado ao servidor Ollama local é a configuração mais capaz. Requer ~30 minutos de trabalho no terminal, mas dá acesso a API compatível com OpenAI, uso de ferramentas e toda a biblioteca de modelos do Ollama.',
           '**Celular sem Google / privacidade:** Maid pelo F-Droid. Funciona no GrapheneOS, CalyxOS e outras versões sem Google. Sem dependência do Play Services.',
           '**Documentos, uma memória editável ou uma criança usando o celular:** MemoryAI (adicionado depois dos benchmarks, não medido aqui). Gratuito e offline, com Modo Criança protegido por PIN; as lojas indicam 4 GB de RAM ou mais.',
           '**Modelos locais e endpoints na nuvem em um app pago:** Laria (adicionado depois dos benchmarks, não medido aqui). Leia antes as notas sobre conteúdo e classificação etária.',
@@ -5808,13 +5775,11 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'Comparativo de chipsets: Snapdragon vs MediaTek vs Tensor',
         content:
-          '**O Snapdragon 8 Elite é o chipset mais capaz para inferência de LLM local no Android em 2026 — seu NPU Hexagon é o único NPU móvel com suporte verificado no MLC Chat.** O Tensor G5 e o MediaTek Dimensity 9400 executam os seis apps apenas em modo CPU ou GPU Vulkan.',
-                  image: '/images/best-local-llm-apps-android-2026-chipset-npu-hero-pt.webp',
-          imageCaption: 'O Hexagon NPU exposto do Snapdragon 8 Elite roda o Phi-4 Mini a 22 tok/seg; o caminho somente CPU do Tensor G5 atinge 10-18.',
+          '**O Snapdragon 8 Elite é o chipset mais capaz para inferência de LLM local no Android em 2026 — o MLC Chat na GPU dele deu o resultado mais rápido do nosso teste.** O Tensor G4 e o MediaTek Dimensity 9400 executam os seis apps apenas em modo CPU ou GPU Vulkan.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O NPU Hexagon do Snapdragon 8 Elite entrega uma inferência 2–3× mais rápida que a execução apenas-CPU no Android em 2026, mas apenas o MLC Chat expõe essa vantagem — todos os outros apps recorrem à CPU ou GPU Vulkan em todos os chipsets.',
+            text: 'No Snapdragon 8 Elite, o MLC Chat na GPU alcançou no Phi-4 Mini cerca de 1,6 a 2,2 vezes a velocidade dos apps apenas-CPU; nenhum dos seis apps usa o NPU.',
           },
         ],
         columns: ['Chipset', 'Found in', 'NPU for third-party apps', 'Best inference path', 'Phi-4 Mini speed (est.)'],
@@ -5822,16 +5787,16 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Elite',
             'Found in': 'Galaxy S25 series, OnePlus 13, Xiaomi 15 Pro',
-            'NPU for third-party apps': 'Sim — NPU Hexagon via MLCC (apenas MLC Chat)',
-            'Best inference path': 'NPU Hexagon (MLC Chat) ou GPU Vulkan (Maid, PocketPal)',
-            'Phi-4 Mini speed (est.)': '~22 tok/seg (NPU) / ~16–18 tok/seg (Vulkan)',
+            'NPU for third-party apps': 'Não usado pelos seis apps',
+            'Best inference path': 'GPU (MLC Chat) ou GPU Vulkan (Maid, PocketPal)',
+            'Phi-4 Mini speed (est.)': '~22 tok/seg (MLC Chat, GPU) / ~16–18 tok/seg (Vulkan)',
           },
           {
-            'Chipset': 'Google Tensor G5',
+            'Chipset': 'Google Tensor G4',
             'Found in': 'Série Pixel 9',
             'NPU for third-party apps': 'Não — o Google reserva o NPU para seus próprios apps',
             'Best inference path': 'CPU (todos os apps rodam apenas-CPU)',
-            'Phi-4 Mini speed (est.)': '~12–15 tok/seg (CPU)',
+            'Phi-4 Mini speed (est.)': '~10–18 tok/seg (CPU)',
           },
           {
             'Chipset': 'MediaTek Dimensity 9400',
@@ -5843,7 +5808,7 @@ snippetBlocks: [
           {
             'Chipset': 'Snapdragon 8 Gen 3',
             'Found in': 'Série Galaxy S24, OnePlus 12',
-            'NPU for third-party apps': 'Parcial — Hexagon de geração anterior, suporte limitado no MLC Chat',
+            'NPU for third-party apps': 'Não usado pelos seis apps',
             'Best inference path': 'GPU Vulkan ou CPU',
             'Phi-4 Mini speed (est.)': '~12–15 tok/seg (Vulkan)',
           },
@@ -5851,7 +5816,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Não presuma que o NPU Tensor G5 do Google beneficia os apps de LLM local. O NPU do Google é reservado para serviços de ML de primeira parte (Google Tradutor, Gravador, processamento de fotos). Os apps de inferência de terceiros, incluindo os seis deste guia, rodam apenas-CPU em todos os celulares Pixel. Os 16 GB de RAM do Pixel 9 Pro são sua verdadeira vantagem — mais margem para modelos maiores, não inferência mais rápida.',
+            text: 'Não presuma que o NPU Tensor G4 do Google beneficia os apps de LLM local. O NPU do Google é reservado para serviços de ML de primeira parte (Google Tradutor, Gravador, processamento de fotos). Os apps de inferência de terceiros, incluindo os seis deste guia, rodam apenas-CPU em todos os celulares Pixel. Os 16 GB de RAM do Pixel 9 Pro são sua verdadeira vantagem — mais margem para modelos maiores, não inferência mais rápida.',
           },
           {
             type: 'tip',
@@ -5863,10 +5828,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ Aviso: o app MLC Chat não recebe atualizações desde 26 de setembro de 2024 (há mais de um ano) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.** **O MLC Chat (Machine Learning Compilation Chat) foi o app de LLM local mais rápido para Android no nosso teste com dispositivos Snapdragon 8 Elite.** Desenvolvido pela equipe da MLC AI, ele compila modelos usando o framework MLCC, que mira diretamente o NPU Hexagon da Snapdragon — um caminho de otimização indisponível para apps que usam llama.cpp ou backends Vulkan genéricos.',
+          '**⚠️ Aviso: o app MLC Chat não recebe atualizações desde 26 de setembro de 2024 (há mais de dois anos) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.** **O MLC Chat (Machine Learning Compilation Chat) foi o app de LLM local mais rápido para Android no nosso teste com dispositivos Snapdragon 8 Elite.** Desenvolvido pela equipe da MLC AI, ele compila modelos usando o framework MLCC, e os executa na GPU do celular; a documentação Android não descreve uso do NPU.',
         items: [
           '**Biblioteca de modelos:** Curada — o MLC Chat inclui um conjunto de modelos pré-compilados otimizados para celular (Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). A importação de modelos personalizados está disponível, mas requer a cadeia de ferramentas de compilação do MLC — não é um processo de um único toque.',
-          '**Utilização do NPU:** Suporte verificado ao NPU Hexagon no Snapdragon 8 Elite (Galaxy S25 Ultra, OnePlus 13). Medido em ~40 tok/seg para o Qwen3 1.7B e ~22 tok/seg para o Phi-4 Mini no S25 Ultra — frente a ~12–16 tok/seg apenas-CPU no mesmo hardware.',
+          '**Uso da GPU:** roda na GPU móvel, segundo a documentação Android da MLC; nenhum caminho NPU está documentado. Medido em ~40 tok/seg para o Qwen3 1.7B e ~22 tok/seg para o Phi-4 Mini no S25 Ultra — frente a ~8–16 tok/seg apenas-CPU no mesmo hardware.',
           '**Qualidade da interface:** Limpa, funcional, mínima. Apenas interface de chat — sem editor de prompt do sistema, sem cartões de personagem, sem troca de múltiplos modelos. Adequada para tarefas de chat focadas, não para configuração de usuários avançados.',
           '**Painel de compartilhamento do Android:** Não suportado em maio de 2026. Não pode receber texto de outros apps via o painel de compartilhamento padrão.',
           '**Confiabilidade offline:** Excelente. Depois que um modelo é compilado e armazenado em cache, o MLC Chat não precisa de conexão de rede para conversar. O processo em segundo plano é estável em comparação com alguns apps baseados em llama.cpp.',
@@ -5887,7 +5852,7 @@ snippetBlocks: [
           '**Maid é o app de LLM local para Android totalmente de código aberto, com distribuição prioritária no F-Droid — construído com Flutter, usando llama.cpp como backend de inferência e distribuído sem dependência do Google Play.** Ele suporta importação direta de GGUF do gerenciador de arquivos, aceleração GPU Vulkan em dispositivos compatíveis e funciona em versões de Android sem Google (GrapheneOS, CalyxOS).',
         items: [
           '**Biblioteca de modelos:** Sem restrições. Qualquer arquivo de modelo GGUF pode ser importado via o gerenciador de arquivos do Android ou baixado via URL. Isso inclui modelos que não estão no Hugging Face ou em bibliotecas curadas de apps.',
-          '**Utilização do NPU:** Caminho GPU Vulkan em dispositivos compatíveis — não NPU dedicado. No Snapdragon 8 Elite, o Vulkan entrega ~18 tok/seg para o Phi-4 Mini, frente a ~22 tok/seg com o caminho NPU do MLC Chat. Sem acesso ao NPU Hexagon.',
+          '**Utilização do NPU:** Caminho GPU Vulkan em dispositivos compatíveis — sem NPU. No Snapdragon 8 Elite, o Vulkan entrega ~18 tok/seg para o Phi-4 Mini, frente a ~22 tok/seg com o MLC Chat.',
           '**Qualidade da interface:** Funcional, mas menos refinada que o PocketPal AI ou a Layla. Editor de prompt do sistema, controles de temperatura e gerenciamento básico do histórico de chat estão presentes. O suporte a cartões de personagem é limitado.',
           '**Painel de compartilhamento do Android:** Não suportado em maio de 2026.',
           '**Confiabilidade offline:** Excelente — a inferência baseada em llama.cpp é estável. Os limites em segundo plano de ROMs de fabricantes (Samsung, OnePlus) ainda se aplicam.',
@@ -5908,7 +5873,7 @@ snippetBlocks: [
           '**Layla é o app de LLM local para Android mais acessível para iniciantes — abstrai o gerenciamento de modelos por trás de um fluxo de download curado, não requer terminal e apresenta uma interface de chat refinada sem expor as configurações de inferência.** A contrapartida é uma seleção de modelos menor e inferência apenas-CPU.',
         items: [
           '**Biblioteca de modelos:** Curada, conjunto menor. A Layla oferece uma experiência de download gerenciada — selecione um modelo da biblioteca no app e ele baixa e configura automaticamente. A importação de GGUF personalizado não é um recurso principal.',
-          '**Utilização do NPU:** Apenas caminho CPU — sem GPU Vulkan nem NPU Hexagon. Isso faz da Layla a mais lenta dos seis no Snapdragon 8 Elite (~14 tok/seg para o Phi-4 Mini), mas consistente em todos os chipsets de Android.',
+          '**Utilização do NPU:** Apenas caminho CPU — sem GPU nem NPU. Assim, a Layla fica atrás dos apps com GPU no Snapdragon 8 Elite (~14 tok/seg para o Phi-4 Mini), mas à frente do Private AI e do Ollama, e é consistente em todos os chipsets de Android.',
           '**Qualidade da interface:** A mais alta dos seis apps para usuários de primeira viagem. Interface centrada no chat com gerenciamento claro de conversas, sem sobrecarga de configurações e troca de modelo fluida.',
           '**Painel de compartilhamento do Android:** Suportado — a Layla pode receber texto de outros apps via o painel de compartilhamento do Android, tornando-a um dos dois apps deste guia que se integram ao fluxo padrão de compartilhamento do Android.',
           '**Confiabilidade offline:** Boa. Totalmente offline depois que o modelo é baixado. Menos suscetível a encerramentos em segundo plano porque não executa um processo de servidor local (diferente do Ollama via Termux).',
@@ -5937,11 +5902,11 @@ snippetBlocks: [
         ],
         items: [
           '**Biblioteca de modelos:** Ilimitada — a biblioteca completa de modelos do Ollama está disponível via `ollama pull [nome-do-modelo]`. Este é o acesso a modelos mais amplo de qualquer app deste guia.',
-          '**Utilização do NPU:** Apenas CPU na compilação padrão do Ollama ARM64. Sem suporte a GPU Vulkan nem NPU Hexagon na configuração padrão do Termux em maio de 2026. Isso faz do Ollama o mais lento em tok/seg brutos (~10 tok/seg para o Phi-4 Mini no S25 Ultra).',
+          '**Utilização do NPU:** Apenas CPU na compilação padrão do Ollama ARM64. Sem suporte a GPU Vulkan nem NPU na configuração padrão do Termux em maio de 2026. Isso faz do Ollama o mais lento em tok/seg brutos (~10 tok/seg para o Phi-4 Mini no S25 Ultra).',
           '**Uso de ferramentas e chamadas de funções:** Suportado — o Ollama no Android gerencia o uso de ferramentas da mesma maneira que no desktop. Conecte qualquer frontend capaz de uso de ferramentas a localhost:11434.',
           '**Painel de compartilhamento do Android:** Não suportado diretamente. Solução: use um atalho do Termux:Widget para enviar o conteúdo da área de transferência para `ollama run [modelo]`.',
           '**Confiabilidade em segundo plano:** Problemática na Samsung e na OnePlus sem lista de exceções de otimização de bateria. Crie um atalho do Termux:Widget para `ollama serve` e fixe o Termux na bandeja de recentes. O Samsung One UI requer desativar explicitamente "Apps em modo de suspensão" para o Termux.',
-          '**Caminho de instalação:** Termux pelo F-Droid, depois o script de instalação do Ollama via curl.',
+          '**Caminho de instalação:** Termux pelo F-Droid, depois `pkg install ollama`.',
         ],
         callouts: [
           {
@@ -5982,7 +5947,7 @@ snippetBlocks: [
           '**O PocketPal AI é o melhor app de LLM local para Android no geral para a maioria dos usuários em 2026.** Ele combina o ecossistema completo de modelos GGUF (qualquer modelo do Hugging Face), aceleração GPU Vulkan, a interface nativa móvel mais refinada dos seis apps, suporte direto ao painel de compartilhamento do Android e correto gerenciamento do armazenamento do Android — uma combinação que nenhum outro app deste guia iguala.',
         items: [
           '**Biblioteca de modelos:** Ecossistema GGUF completo — navegue e baixe diretamente do Hugging Face dentro do app, ou importe arquivos GGUF locais. Isso cobre a mesma amplitude do Maid adicionando uma interface de descoberta curada.',
-          '**Utilização do NPU:** Caminho GPU Vulkan em dispositivos compatíveis. No Snapdragon 8 Elite, entrega ~16 tok/seg no Phi-4 Mini — atrás do caminho NPU do MLC Chat (~22 tok/seg), mas à frente de todos os apps apenas-CPU no mesmo dispositivo.',
+          '**Utilização do NPU:** Caminho GPU Vulkan em dispositivos compatíveis. No Snapdragon 8 Elite, entrega ~16 tok/seg no Phi-4 Mini — atrás do MLC Chat (~22 tok/seg), mas à frente de todos os apps apenas-CPU no mesmo dispositivo.',
           '**Qualidade da interface:** A melhor interface nativa móvel dos seis apps. Navegação por gestos, gerenciamento de conversas, editor de prompt do sistema, benchmarking de modelos e um painel de configurações por modelo. Construído com React Native + llama.rn.',
           '**Painel de compartilhamento do Android:** Suportado — PocketPal AI e Layla são os únicos dois apps deste guia que se integram ao painel de compartilhamento do Android. Selecione texto em qualquer app → Compartilhar → PocketPal AI.',
           '**Confiabilidade offline:** Excelente. Sem processo de servidor em segundo plano (diferente do Ollama via Termux) — a inferência roda em processo, evitando os problemas de encerramento em segundo plano do Android que afetam as abordagens baseadas em servidor.',
@@ -6117,7 +6082,7 @@ snippetBlocks: [
           '**O Prefy é um espaço de agentes multimodelo cuja versão para Android é um APK assinado ou um app web no Chrome, além de apps para Mac, Windows e Linux.** Foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não fez parte dos nossos testes.',
         items: [
           '**O que faz:** O fabricante descreve agentes que compartilham uma memória editável, mais de 40 conectores e etapas de aprovação antes de enviar, reservar ou pagar, sincronizados com os apps de desktop e um bot do Telegram. Não verificamos nada disso.',
-          '**Modelos:** O app para celular é um cliente do espaço de trabalho. O fabricante cita Claude, Codex, Gemini, Grok, Cursor e Ollama local como provedores e descreve o Ollama para configurações de desktop e Linux; rodar um modelo no próprio celular não está documentado.',
+          '**Modelos:** O app para celular é um cliente do espaço de trabalho. O fabricante cita Claude, Codex, Gemini, Grok, Cursor (renomeado Grok Build) e Ollama local como provedores e descreve o Ollama para configurações de desktop e Linux; rodar um modelo no próprio celular não está documentado.',
           '**Requisitos e preço:** Android 11 ou superior segundo o fabricante (pacote com.prefy.app). O Prefy está em beta fechado com 100 mensagens iniciais; os preços públicos vêm depois do beta.',
           '**Privacidade e licença:** A política de privacidade nomeia a Dear Innovations OÜ, na Estônia, e diz que os prompts vão ao provedor de IA escolhido. Não foi encontrado código-fonte público do app (o repositório MIT no GitHub contém documentos de referência) e não se informa se os prompts para modelos locais passam pelos servidores do Prefy.',
           '**Instalação:** APK assinado em prefy.com/download/android ou o app web em cloud.prefy.com; a página de download não traz link para uma página no Google Play. A entrada mais recente do registro de mudanças é de 13 de dezembro de 2026.',
@@ -6345,10 +6310,10 @@ snippetBlocks: [
         title: 'Erros comuns',
         content: '**A maioria das falhas com apps de LLM local no Android vem de quatro erros evitáveis.**',
         items: [
-          '**Instalar o Termux pela Play Store.** A versão da Play Store do Termux está desatualizada (o Termux parou de atualizá-la em 2020). A compilação atual mantida está no F-Droid. `pkg install curl` e o script de instalação do Ollama falham na versão do Termux da Play Store.',
-          '**Esperar velocidade de NPU em um celular Pixel.** O NPU Tensor G5 do Google não é acessível a apps de terceiros. Os seis apps rodam apenas-CPU em todos os modelos Pixel. A vantagem de NPU do MLC Chat aplica-se apenas no Snapdragon 8 Elite e não se transfere para o Pixel.',
+          '**Instalar o Termux pela Play Store.** A versão da Play Store do Termux está desatualizada (o Termux parou de atualizá-la em 2020). A compilação atual mantida está no F-Droid. `pkg install curl` e `pkg install ollama` falham na versão do Termux da Play Store.',
+          '**Esperar velocidades de Snapdragon em um celular Pixel.** O NPU Tensor G4 do Google não é acessível a apps de terceiros. Os seis apps rodam apenas-CPU em todos os modelos Pixel. A vantagem de velocidade do MLC Chat foi medida no Snapdragon 8 Elite e não se transfere para o Pixel.',
           '**Pular a lista de exceções de otimização de bateria na Samsung.** Os celulares Galaxy encerram os processos em segundo plano agressivamente. Uma geração que dure mais de 90 segundos provavelmente será interrompida pela política de encerramento em segundo plano a menos que o Termux ou o app de LLM estejam explicitamente na lista de exceções.',
-          '**Baixar modelos grandes demais para o dispositivo.** Um modelo 7B Q4_K_M (~4.7 GB) requer ~6 GB de RAM disponível. Em um celular de 12 GB com a sobrecarga do sistema, isso é apertado. Em um celular de 8 GB, ele encerrará o app por OOM no meio da geração. Use o Phi-4 Mini (3.8B, ~2.7 GB) para dispositivos de 8–10 GB e o Qwen3 1.7B (~1.1 GB) para qualquer coisa abaixo disso.',
+          '**Baixar modelos grandes demais para o dispositivo.** Um modelo 7B Q4_K_M (~4.7 GB) requer ~6 GB de RAM disponível. Em um celular de 12 GB com a sobrecarga do sistema, isso é apertado. Em um celular de 8 GB, ele encerrará o app por OOM no meio da geração. Use o Phi-4 Mini (3.8B, ~2.7 GB) em dispositivos de 10–12 GB; com 8 GB fica apertado, então use ali e abaixo o Qwen3 1.7B (~1.1 GB).',
           '**Presumir que o armazenamento em Downloads é acessível.** A maioria dos apps de LLM local armazena arquivos de modelos em armazenamento privado do app (`/data/user/0/[pacote-do-app]/`), que não é navegável pelo gerenciador de arquivos sem root. Se você baixar um GGUF para a pasta Downloads esperando que o app o encontre, ele não o fará — use a função de importação integrada do app ou aponte para o caminho correto nas configurações.',
           '**Executar dois apps de inferência simultaneamente.** Cada app carrega o modelo na RAM. Dois modelos de 3B em um celular de 12 GB deixam ~5 GB para o sistema operacional, o que dispara encerramentos. Se você usa tanto o MLC Chat quanto o PocketPal AI, feche um antes de abrir o outro.',
         ],
@@ -6362,9 +6327,9 @@ snippetBlocks: [
           'PocketPal AI GitHub — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)',
           'Documentação oficial do Ollama — [ollama.com](https://ollama.com)',
           'Documentação oficial do Termux — [wiki.termux.com](https://wiki.termux.com)',
-          'Documentação técnica do NPU Hexagon do Snapdragon 8 Elite — Qualcomm Developer Network',
+          'Documentação técnica do Snapdragon 8 Elite — Qualcomm Developer Network',
           'Especificações da APU MediaTek Dimensity 9400 — página de produto da MediaTek',
-          'Resumo do chip Google Tensor G5 — documentação de hardware do Google',
+          'Resumo do chip Google Tensor G4 — documentação de hardware do Google',
           'Otimização de bateria e limites de processos em segundo plano do Android — documentação para desenvolvedores do Android',
         ],
       },
@@ -6374,15 +6339,15 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Um Pixel 9 Pro consegue executar um modelo de 7B?',
-            a: 'Sim, o Pixel 9 Pro tem 16 GB de RAM — margem suficiente para executar um modelo 7B Q4_K_M (~4.7 GB de peso do modelo) com RAM do sistema ainda disponível. A velocidade é ~8–10 tok/seg nesse tamanho (apenas-CPU no Tensor G5). Use o PocketPal AI ou o Maid com um GGUF de 7B para este caso de uso. Para velocidade de conversa em tempo real, fique com o Phi-4 Mini (3.8B, ~14 tok/seg) no Pixel 9 Pro.',
+            a: 'Sim, o Pixel 9 Pro tem 16 GB de RAM — margem suficiente para executar um modelo 7B Q4_K_M (~4.7 GB de peso do modelo) com RAM do sistema ainda disponível. A velocidade é ~8–10 tok/seg nesse tamanho (apenas-CPU no Tensor G4). Use o PocketPal AI ou o Maid com um GGUF de 7B para este caso de uso. Para velocidade de conversa em tempo real, fique com o Phi-4 Mini (3.8B, ~10–18 tok/seg) no Pixel 9 Pro.',
           },
           {
             q: 'Esses apps usam o NPU da Snapdragon?',
-            a: 'Apenas o MLC Chat usa o NPU Hexagon da Snapdragon, e somente em dispositivos Snapdragon 8 Elite (série Galaxy S25, OnePlus 13). Os outros cinco apps usam CPU ou GPU Vulkan. O NPU Hexagon entrega uma inferência 2–3× mais rápida no MLC Chat em comparação com o caminho CPU no mesmo dispositivo.',
+            a: 'Não. Aqui nenhum dos seis apps usa o NPU. O MLC Chat roda na GPU móvel (segundo a documentação Android da MLC), Maid e PocketPal AI usam a GPU Vulkan ou a CPU, e os demais a CPU.',
           },
           {
             q: 'Posso executar IA local em um Samsung Galaxy S22?',
-            a: 'Sim, em variantes com 8 GB de RAM. O Galaxy S22 roda o Snapdragon 8 Gen 1 (ou Exynos 2200 em algumas regiões). PocketPal AI e Maid com Qwen3 1.7B ou SmolLM2 1.7B funcionam a ~8–12 tok/seg. O Phi-4 Mini (3.8B) é viável, mas apertado com 8 GB de RAM — feche todos os outros apps primeiro. O caminho NPU do MLC Chat não é verificado no Snapdragon 8 Gen 1.',
+            a: 'Sim, em variantes com 8 GB de RAM. O Galaxy S22 roda o Snapdragon 8 Gen 1 (ou Exynos 2200 em algumas regiões). PocketPal AI e Maid com Qwen3 1.7B ou SmolLM2 1.7B funcionam a ~8–12 tok/seg. O Phi-4 Mini (3.8B) é viável, mas apertado com 8 GB de RAM — feche todos os outros apps primeiro. O APK de demonstração da MLC é compilado para o Snapdragon 8 Gen 2, então o MLC Chat não é verificado no Snapdragon 8 Gen 1.',
           },
           {
             q: 'Preciso fazer root no meu celular para IA local?',
@@ -6410,7 +6375,7 @@ snippetBlocks: [
           },
           {
             q: 'Posso executar vários modelos simultaneamente?',
-            a: 'Só se o seu dispositivo tiver RAM suficiente para ambos os modelos mais a sobrecarga do sistema operacional Android. Em um Pixel 9 Pro de 16 GB: dois modelos Phi-4 Mini (2.7 GB cada) deixam ~10 GB para o sistema operacional — tecnicamente viável, mas muito apertado. Na prática, feche um app antes de abrir o outro. Ollama via Termux suporta a troca de modelos com um único processo `ollama serve`, carregando um modelo de cada vez.',
+            a: 'Só se o seu dispositivo tiver RAM suficiente para ambos os modelos mais a sobrecarga do sistema operacional Android. Em um Pixel 9 Pro de 16 GB: dois modelos Phi-4 Mini (2.7 GB cada) deixam cerca de 10 GB para o Android e os demais apps: cabe, embora o Android ainda possa encerrar apps em segundo plano. Na prática, feche um app antes de abrir o outro. Ollama via Termux suporta a troca de modelos com um único processo `ollama serve`, carregando um modelo de cada vez.',
           },
           {
             q: 'Algum desses apps funciona também no iPhone?',
@@ -6474,14 +6439,13 @@ snippetBlocks: [
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
     title: 'أفضل تطبيقات النماذج اللغوية المحلية لنظام ⁨Android⁩ في ⁨2026⁩: مقارنة ⁨6⁩ تطبيقات على هواتف حقيقية',
-    seoTitle: '⁨LLMs⁩ محلية على ⁨Android 2026⁩: الأداء و⁨NPU⁩ والإعداد',
+    seoTitle: '⁨LLMs⁩ محلية على ⁨Android 2026⁩: الأداء و⁨GPU⁩ والإعداد',
     intro:
-      '**في اختبارنا على Galaxy S25 Ultra كان MLC Chat أسرع تطبيق LLM محلي لنظام Android — إذ يستخدم NPU Hexagon من Snapdragon على Galaxy S25 Ultra وOnePlus 13 ليصل إلى ~40 رمز/ث على Qwen3 1.7B، مقارنةً بـ 8–12 رمز/ث للتطبيقات المعتمدة على المعالج فقط على الجهاز ذاته. غير أنّ ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024، لذا يُفضَّل اعتباره خيارًا للسرعة لا تطبيقًا شاملًا. يُعدّ PocketPal AI أفضل تطبيق متوازن لمعظم المستخدمين: يدعم أي نموذج GGUF، ويمتلك واجهة مستخدم أصلية مصقولة، ويتعامل مع تخزين Android بشكل صحيح. برنامج Ollama عبر Termux هو مسار المستخدمين المتقدمين — المنظومة الكاملة لـ Ollama (جميع النماذج، وواجهة برمجية متوافقة مع OpenAI، واستخدام الأدوات) على هاتفك، بتكلفة إعداد عبر الطرفية. Maid هو الخيار المفضل لمحبي المصدر المفتوح: موزَّع عبر F-Droid، يعمل دون اتصال كامل، بلا اعتماد على Play Store، ويدعم استيراد GGUF مباشرة. Layla هو الخيار الملائم للمبتدئين مع مجموعة نماذج منتقاة. يستهدف Private AI المهتمين بالخصوصية بإعداد بسيط غير تقني. يمتلك مستخدمو Android ميزة حاسمة على iPhone: التحميل الجانبي وTermux والقدرة على التثبيت من F-Droid تتيح الوصول إلى أدوات غير متاحة على نظام iOS.** ستة تطبيقات Android تشغّل النماذج اللغوية الكبيرة بالكامل دون اتصال بالإنترنت في 2026: MLC Chat وMaid وLayla وOllama عبر Termux وPrivate AI وPocketPal AI. تتفاوت هذه التطبيقات في استخدام وحدة المعالجة العصبية (NPU) واتساع مكتبة النماذج والتكامل مع Android — ويعتمد الاختيار الأمثل على أولويتك: السرعة (MLC Chat مع NPU Hexagon) أو أقصى مرونة في النماذج (Ollama عبر Termux) أو واجهة مستخدم أصلية مصقولة (Layla أو PocketPal AI). يقارن هذا الدليل التطبيقات الستة على Samsung Galaxy S25 Ultra (Snapdragon 8 Elite) وPixel 9 Pro (Tensor G5) وOnePlus 13 (Snapdragon 8 Elite)، مع تغطية الاستدلال عبر Snapdragon Hexagon NPU مقابل MediaTek APU مقابل Tensor G5، وواقع تشرذم Android، وكيفية تعامل كل تطبيق مع التخزين وحدود الخلفية وقائمة المشاركة في Android. أُضيف MemoryAI بعد المقارنة الرئيسية ولم يُقَس. أُضيفت Laria وMobile LM Server وOn Device LLM لاحقاً ولم تُقَس هي الأخرى.',
+      '**في اختبارنا على Galaxy S25 Ultra كان MLC Chat أسرع تطبيق LLM محلي لنظام Android — إذ يعمل على وحدة معالجة الرسوميات (GPU) في Galaxy S25 Ultra وOnePlus 13 ليصل إلى ~40 رمز/ث على Qwen3 1.7B، مقارنةً بـ 8–16 رمز/ث للتطبيقات المعتمدة على المعالج فقط على الجهاز ذاته. غير أنّ ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024، لذا يُفضَّل اعتباره خيارًا للسرعة لا تطبيقًا شاملًا. يُعدّ PocketPal AI أفضل تطبيق متوازن لمعظم المستخدمين: يدعم أي نموذج GGUF، ويمتلك واجهة مستخدم أصلية مصقولة، ويتعامل مع تخزين Android بشكل صحيح. برنامج Ollama عبر Termux هو مسار المستخدمين المتقدمين — المنظومة الكاملة لـ Ollama (جميع النماذج، وواجهة برمجية متوافقة مع OpenAI، واستخدام الأدوات) على هاتفك، بتكلفة إعداد عبر الطرفية. Maid هو الخيار المفضل لمحبي المصدر المفتوح: موزَّع عبر F-Droid، يعمل دون اتصال كامل، بلا اعتماد على Play Store، ويدعم استيراد GGUF مباشرة. Layla هو الخيار الملائم للمبتدئين مع مجموعة نماذج منتقاة. يستهدف Private AI المهتمين بالخصوصية بإعداد بسيط غير تقني. يمتلك مستخدمو Android ميزة حاسمة على iPhone: التحميل الجانبي وTermux والقدرة على التثبيت من F-Droid تتيح الوصول إلى أدوات غير متاحة على نظام iOS.** ستة تطبيقات Android تشغّل النماذج اللغوية الكبيرة بالكامل دون اتصال بالإنترنت في 2026: MLC Chat وMaid وLayla وOllama عبر Termux وPrivate AI وPocketPal AI. تتفاوت هذه التطبيقات في استخدام وحدة معالجة الرسوميات (GPU) واتساع مكتبة النماذج والتكامل مع Android — ويعتمد الاختيار الأمثل على أولويتك: السرعة (MLC Chat على GPU) أو أقصى مرونة في النماذج (Ollama عبر Termux) أو واجهة مستخدم أصلية مصقولة (Layla أو PocketPal AI). يقارن هذا الدليل التطبيقات الستة على Samsung Galaxy S25 Ultra (Snapdragon 8 Elite) وPixel 9 Pro (Tensor G4) وOnePlus 13 (Snapdragon 8 Elite)، مع تغطية الاستدلال على Snapdragon مقابل MediaTek مقابل Tensor G4، وواقع تشرذم Android، وكيفية تعامل كل تطبيق مع التخزين وحدود الخلفية وقائمة المشاركة في Android. أُضيف MemoryAI بعد المقارنة الرئيسية ولم يُقَس. أُضيفت Laria وMobile LM Server وOn Device LLM لاحقاً ولم تُقَس هي الأخرى.',
     metaDescription:
-      'أداء النماذج اللغوية المحلية فعلياً على Android 2026: قياسات على S25 Ultra وPixel 9 Pro. سرعات NPU ودعم GGUF وحدود RAM. 6 تطبيقات.',
-    heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-ar.webp',
+      'أداء النماذج اللغوية المحلية فعلياً على Android 2026: قياسات على S25 Ultra وPixel 9 Pro. سرعات GPU ودعم GGUF وحدود RAM. 6 تطبيقات.',
     twitterDescription:
-      'الذكاء الاصطناعي المحلي على Android في 2026: يبلغ MLC Chat ~40 رمز/ث مع NPU Hexagon من Snapdragon. يوفر Maid وصولاً كاملاً إلى GGUF. برنامج Ollama عبر Termux هو مسار المستخدمين المتقدمين. مقارنة كاملة لـ 6 تطبيقات على S25 Ultra وPixel 9 Pro وOnePlus 13.',
+      'الذكاء الاصطناعي المحلي على Android في 2026: يبلغ MLC Chat ~40 رمز/ث على GPU من Snapdragon. يوفر Maid وصولاً كاملاً إلى GGUF. برنامج Ollama عبر Termux هو مسار المستخدمين المتقدمين. مقارنة كاملة لـ 6 تطبيقات على S25 Ultra وPixel 9 Pro وOnePlus 13.',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -6493,10 +6457,10 @@ snippetBlocks: [
     ],
     current_hardware_mentioned: [
       'Samsung Galaxy S25 Ultra (Snapdragon 8 Elite)',
-      'Pixel 9 Pro (Tensor G5)',
+      'Pixel 9 Pro (Tensor G4)',
       'OnePlus 13 (Snapdragon 8 Elite)',
-      'Snapdragon 8 Elite Hexagon NPU',
-      'Google Tensor G5',
+      'Snapdragon 8 Elite (Adreno GPU)',
+      'Google Tensor G4',
       'MediaTek Dimensity 9400 APU',
     ],
     audience:
@@ -6513,23 +6477,23 @@ snippetBlocks: [
       'ذكاء اصطناعي دون إنترنت Android',
     ],
     leadAnswerBlock:
-      '**⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عام)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.**',
+      '**PocketPal AI هو أفضل تطبيق LLM محلي لمعظم مستخدمي Android: أي نموذج GGUF وواجهة مصقولة وتعامل سليم مع التخزين. كان MLC Chat الأسرع في اختبارنا على Snapdragon 8 Elite، لكن ⚠️ التطبيق لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عامين) وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه (متاح كملف APK فقط بحسب وثائق MLC). تُقارَن ستة تطبيقات على هواتف حقيقية؛ أما التطبيقات الأخرى المذكورة أدناه فلم تُقَس.**',
     quickAnswerTop: {
       ar: {
         question: 'ما هو أفضل تطبيق لتشغيل الذكاء الاصطناعي المحلي على Android في 2026؟',
         answer:
-          'في اختباراتنا كان MLC Chat الأسرع على أجهزة Snapdragon 8 Elite (S25 Ultra وOnePlus 13) بفضل دعم NPU Hexagon (~40 رمز/ث على Qwen3 1.7B)، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024. PocketPal AI هو الخيار الأفضل بشكل عام لمعظم المستخدمين: دعم واسع لـ GGUF وواجهة مصقولة وإدارة صحيحة لتخزين Android. برنامج Ollama عبر Termux يوفر المنظومة الكاملة لـ Ollama بما في ذلك استخدام الأدوات وواجهة برمجية متوافقة مع OpenAI. على Pixel 9 Pro (Tensor G5)، دعم NPU محدود للتطبيقات الخارجية — يعمل MLC Chat وPocketPal AI كلاهما بالمعالج فقط هناك، بسرعة ~12–18 رمز/ث على Phi-4 Mini.',
+          'في اختباراتنا كان MLC Chat الأسرع على أجهزة Snapdragon 8 Elite (S25 Ultra وOnePlus 13) بتشغيله على GPU (~40 رمز/ث على Qwen3 1.7B)، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024. PocketPal AI هو الخيار الأفضل بشكل عام لمعظم المستخدمين: دعم واسع لـ GGUF وواجهة مصقولة وإدارة صحيحة لتخزين Android. برنامج Ollama عبر Termux يوفر المنظومة الكاملة لـ Ollama بما في ذلك استخدام الأدوات وواجهة برمجية متوافقة مع OpenAI. على Pixel 9 Pro (Tensor G4)، لا يوجد هنا مسار NPU للتطبيقات الخارجية — يعمل MLC Chat وPocketPal AI كلاهما بالمعالج فقط هناك، بسرعة ~10–18 رمز/ث على Phi-4 Mini.',
         bullets: [
-          'MLC Chat — الأسرع في اختبارنا على Snapdragon 8 Elite عبر NPU Hexagon: ~40 رمز/ث (Qwen3 1.7B) على Galaxy S25 Ultra. متاح كملف APK فقط، دون تحديث للتطبيق منذ 26 سبتمبر 2024.',
+          'MLC Chat — الأسرع في اختبارنا على Snapdragon 8 Elite على GPU: ~40 رمز/ث (Qwen3 1.7B) على Galaxy S25 Ultra. متاح كملف APK فقط، دون تحديث للتطبيق منذ 26 سبتمبر 2024.',
           'PocketPal AI — الأفضل عموماً: دعم GGUF وواجهة مصقولة وتخزين Android صحيح وتكامل مع Hugging Face.',
           'Ollama عبر Termux — الأفضل للمستخدمين المتقدمين: منظومة Ollama الكاملة واستخدام الأدوات وواجهة برمجية متوافقة مع OpenAI على الجهاز.',
           'Maid — الخيار الأمثل للمصدر المفتوح: توزيع F-Droid، بلا اعتماد على Google Play، استيراد GGUF مباشر عبر مدير الملفات.',
           'Layla — الأفضل للمبتدئين: تنزيل نماذج منتقاة وإعداد بسيط بلا طرفية.',
           'Private AI — موجّه للمهتمين بالخصوصية: دردشة على الجهاز وإعداد بسيط.',
-          'على Tensor G5 (Pixel 9): NPU غير مكشوف للتطبيقات الخارجية — التطبيقات الستة تعمل بالمعالج فقط بسرعة 10–18 رمز/ث على Phi-4 Mini.',
+          'على Tensor G4 (Pixel 9): NPU غير مكشوف للتطبيقات الخارجية — التطبيقات الستة تعمل بالمعالج فقط بسرعة 10–18 رمز/ث على Phi-4 Mini.',
           'ميزة Android: Termux وF-Droid والتحميل الجانبي تفتح أدوات غير متاحة على iOS — برنامج Ollama عبر Termux لا مكافئ له على iPhone.',
         ],
-        updatedDate: '2026-05-08',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
@@ -6568,16 +6532,16 @@ snippetBlocks: [
       { label: 'قراءات ذات صلة', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: 'يتناول عرض الشرائح أدناه: مقارنة 6 تطبيقات LLM محلية لنظام Android على 3 هواتف حقيقية (Galaxy S25 Ultra وPixel 9 Pro وOnePlus 13)، وجدول سرعات (MLC Chat ~40 رمز/ث مع NPU Hexagon من Snapdragon، وPocketPal AI ~16 رمز/ث)، ومقارنة الشرائح (Snapdragon 8 Elite مقابل Tensor G5 مقابل MediaTek Dimensity 9400)، ودليل اختيار التطبيق حسب حالة الاستخدام، وحلول لحدود الخلفية في Android، و6 أخطاء شائعة يجب تجنبها. نزّل ملف PDF كبطاقة مرجعية للذكاء الاصطناعي المحلي على Android.',
+    gammaDescription: 'يتناول عرض الشرائح أدناه: مقارنة 6 تطبيقات LLM محلية لنظام Android على 3 هواتف حقيقية (Galaxy S25 Ultra وPixel 9 Pro وOnePlus 13)، وجدول سرعات (MLC Chat ~40 رمز/ث على GPU من Snapdragon، وPocketPal AI ~16 رمز/ث)، ومقارنة الشرائح (Snapdragon 8 Elite مقابل Tensor G4 مقابل MediaTek Dimensity 9400)، ودليل اختيار التطبيق حسب حالة الاستخدام، وحلول لحدود الخلفية في Android، و6 أخطاء شائعة يجب تجنبها. نزّل ملف PDF كبطاقة مرجعية للذكاء الاصطناعي المحلي على Android.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**كان MLC Chat الرائد في السرعة في اختبارنا على Snapdragon 8 Elite.** يوفر NPU Hexagon ~40 رمز/ث على Qwen3 1.7B و~22 رمز/ث على Phi-4 Mini على Galaxy S25 Ultra — أسرع بـ 3–4 أضعاف من التطبيقات المعتمدة على المعالج فقط على الجهاز ذاته. ولم يتلقَّ التطبيق نفسه أي تحديث منذ 26 سبتمبر 2024.',
+          '**كان MLC Chat الرائد في السرعة في اختبارنا على Snapdragon 8 Elite.** يوفر التشغيل على GPU ‏~40 رمز/ث على Qwen3 1.7B و~22 رمز/ث على Phi-4 Mini على Galaxy S25 Ultra — أي نحو 1.6 إلى 2.2 ضعف سرعة تطبيقات المعالج فقط على Phi-4 Mini على الجهاز ذاته. ولم يتلقَّ التطبيق نفسه أي تحديث منذ 26 سبتمبر 2024.',
           '**PocketPal AI هو الخيار الأفضل بشكل عام لمعظم مستخدمي Android.** يدعم منظومة GGUF الكاملة، ويتكامل مع Hugging Face لتنزيل النماذج، ويدير تخزين Android بشكل صحيح، ويمتلك أكثر واجهات المستخدم الأصلية للهاتف صقلاً بين التطبيقات الستة.',
           '**يوفّر Ollama عبر Termux على Android منظومة Ollama الكاملة وواجهة برمجية محلية متوافقة مع OpenAI.** وهو ليس التطبيق الوحيد هنا الذي يقدّم واجهة محلية (يذكر Mobile LM Server وOn Device LLM واجهة أيضاً)، لكنه الطريق إلى مكتبة نماذج Ollama كاملة واستخدام الأدوات.',
-          '**Tensor G5 (Pixel 9 Pro) لا يكشف NPU للتطبيقات الخارجية.** التطبيقات الستة تعمل بالمعالج فقط على Pixel 9 Pro بسرعة 10–18 رمز/ث على Phi-4 Mini — أبطأ من النتيجة المكافئة على Snapdragon 8 Elite.',
+          '**Tensor G4 (Pixel 9 Pro) لا يكشف NPU للتطبيقات الخارجية.** التطبيقات الستة تعمل بالمعالج فقط على Pixel 9 Pro بسرعة 10–18 رمز/ث على Phi-4 Mini — أبطأ من النتيجة المكافئة على Snapdragon 8 Elite.',
           '**Maid هو الخيار الأمثل لمستخدمي F-Droid / بلا Google.** لا اعتماد على Play Store، ولا حاجة لحساب Google، واستيراد GGUF مباشر من مدير الملفات. الخيار الأنسب لمستخدمي Android الذين يتجنبون خدمات Google.',
           '**MemoryAI خيار للمستندات أو لذاكرة قابلة للتعديل أو لطفل يستخدم الهاتف (أُضيف بعد اختبارات الأداء، لذلك لم يُقَس هنا).** وهو مجاني ويعمل دون اتصال، ويضيف وضع أطفال برمز PIN واستيراد GGUF، ومغلق المصدر، وتُدرج Google Play الإصدار 1.0.89.',
           '**Laria هو الخيار المدفوع لمن يريد نماذج محلية ونقاط نهاية سحابية في تطبيق واحد (أُضيف بعد اختبارات الأداء، لذلك لم يُقَس هنا).** وهو مغلق المصدر ويكلّف 3.99 دولار في المتجر الأمريكي (13 ديسمبر 2026)، وتعرض صفحة المطوّر محتوى نموذجياً صريحاً.',
@@ -6592,12 +6556,12 @@ snippetBlocks: [
         id: 'quick-facts',
         title: 'حقائق سريعة',
         items: [
-          '**أجهزة الاختبار:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite، 12 غيغابايت RAM)، وGoogle Pixel 9 Pro (Tensor G5، 16 غيغابايت RAM)، وOnePlus 13 (Snapdragon 8 Elite، 16 غيغابايت RAM).',
-          '**عائلات الشرائح المختبرة:** Snapdragon 8 Elite (NPU Hexagon)، وTensor G5 (NPU غير مكشوف للتطبيقات الخارجية)، وMediaTek Dimensity 9400 (مواصفات APU مشمولة؛ ليس جهاز اختبار).',
+          '**أجهزة الاختبار:** Samsung Galaxy S25 Ultra (Snapdragon 8 Elite، 12 غيغابايت RAM)، وGoogle Pixel 9 Pro (Tensor G4، 16 غيغابايت RAM)، وOnePlus 13 (Snapdragon 8 Elite، 16 غيغابايت RAM).',
+          '**عائلات الشرائح المختبرة:** Snapdragon 8 Elite، وTensor G4 (NPU غير مكشوف للتطبيقات الخارجية)، وMediaTek Dimensity 9400 (مواصفات APU مشمولة؛ ليس جهاز اختبار).',
           '**أفضل نموذج لنظام Android بذاكرة 12 غيغابايت:** Phi-4 Mini (3.8B، ~2.7 غيغابايت بتكميم Q4_K_M) — يعمل على التطبيقات الستة جميعها على الهواتف الثلاثة المختبرة.',
           '**أفضل نموذج لنظام Android بذاكرة 8 غيغابايت:** Qwen3 1.7B أو SmolLM2 1.7B — يعمل على جميع التطبيقات؛ Gemma 3 1B للأجهزة المحدودة جداً.',
           '**الحد الأدنى للذاكرة لنماذج 3B:** 6 غيغابايت RAM للجهاز. أقل من 6 غيغابايت، استخدم نماذج 1.7B.',
-          '**الرموز/الثانية على S25 Ultra (Phi-4 Mini):** MLC Chat ~22 رمز/ث (NPU)، وPocketPal AI ~16 رمز/ث (CPU/Vulkan)، وMaid ~18 رمز/ث (Vulkan)، وLayla ~14 رمز/ث (CPU)، وPrivate AI ~13 رمز/ث (CPU)، وOllama عبر Termux ~10 رمز/ث (CPU).',
+          '**الرموز/الثانية على S25 Ultra (Phi-4 Mini):** MLC Chat ~22 رمز/ث (GPU)، وPocketPal AI ~16 رمز/ث (CPU/Vulkan)، وMaid ~18 رمز/ث (Vulkan)، وLayla ~14 رمز/ث (CPU)، وPrivate AI ~13 رمز/ث (CPU)، وOllama عبر Termux ~10 رمز/ث (CPU).',
           '**Play Store مقابل F-Droid:** Layla وPocketPal AI وPrivate AI متاحة على Google Play. أما MLC Chat فيُنزَّل كملف APK من وثائق Android الخاصة بـ MLC. Maid متاح أساساً على F-Droid. برنامج Ollama عبر Termux يتطلب Termux من F-Droid.',
           '**التكامل مع قائمة المشاركة (Android):** يدير كلٌّ من PocketPal AI وLayla فحسب إدخال قائمة المشاركة في Android بصورة أصلية اعتباراً من مايو 2026.',
         ],
@@ -6606,27 +6570,25 @@ snippetBlocks: [
         id: 'comparison-table',
         title: 'جدول المقارنة',
         content:
-          '**قيست سرعات الرموز على Samsung Galaxy S25 Ultra (Snapdragon 8 Elite، 12 غيغابايت RAM) مع تشغيل Phi-4 Mini بتكميم Q4_K_M.** يتفاوت استخدام NPU حسب التطبيق — MLC Chat هو التطبيق الوحيد بدعم موثّق لـ NPU Hexagon اعتباراً من مايو 2026.',
-                  image: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-ar.webp',
-          imageCaption: 'يحقق MLC Chat سرعة 22 tok/sec في Phi-4 Mini عبر Hexagon NPU من Snapdragon، وهو الأسرع بين 6 تطبيقات أندرويد تم اختبارها.',
+          '**قيست سرعات الرموز على Samsung Galaxy S25 Ultra (Snapdragon 8 Elite، 12 غيغابايت RAM) مع تشغيل Phi-4 Mini بتكميم Q4_K_M.** لا يستخدم أي من التطبيقات الستة وحدة NPU؛ وتصف وثائق Android من MLC تشغيل MLC Chat على GPU.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'في اختبارنا على S25 Ultra تصدّر MLC Chat سرعة LLM المحلي على Android بفضل دعم NPU Hexagon من Snapdragon، محققاً ~22 رمز/ث على Phi-4 Mini و~40 رمز/ث على Qwen3 1.7B على Galaxy S25 Ultra — أسرع بـ 2–3 أضعاف من البدائل المعتمدة على المعالج فقط على الجهاز ذاته، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024.',
+            text: 'في اختبارنا على S25 Ultra تصدّر MLC Chat سرعة LLM المحلي على Android بتشغيله على GPU من Snapdragon، محققاً ~22 رمز/ث على Phi-4 Mini و~40 رمز/ث على Qwen3 1.7B على Galaxy S25 Ultra — أي نحو 1.6 إلى 2.2 ضعف سرعة تطبيقات المعالج فقط على Phi-4 Mini على الجهاز ذاته، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024.',
           },
         ],
         columns: ['التطبيق', 'الرموز/ث (S25 Ultra، Phi-4 Mini)', 'دعم NPU', 'الأنسب لـ'],
         rows: [
           {
             'التطبيق': '[MLC Chat](https://llm.mlc.ai)',
-            'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~22 رمز/ث (مسار NPU)',
-            'دعم NPU': 'نعم — NPU Hexagon على Snapdragon 8 Elite',
+            'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~22 رمز/ث (GPU)',
+            'دعم NPU': 'لا (GPU)',
             'الأنسب لـ': 'المستخدمون الذين يُولون الأولوية للسرعة على هواتف Snapdragon',
           },
           {
             'التطبيق': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
             'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~18 رمز/ث (GPU Vulkan)',
-            'دعم NPU': 'جزئي — GPU Vulkan بلا مسار NPU مخصص',
+            'دعم NPU': 'لا (GPU عبر Vulkan)',
             'الأنسب لـ': 'مستخدمو المصدر المفتوح / F-Droid، وصول GGUF كامل',
           },
           {
@@ -6650,7 +6612,7 @@ snippetBlocks: [
           {
             'التطبيق': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
             'الرموز/ث (S25 Ultra، Phi-4 Mini)': '~16 رمز/ث (CPU/Vulkan)',
-            'دعم NPU': 'جزئي — GPU Vulkan على الأجهزة المدعومة',
+            'دعم NPU': 'لا (GPU عبر Vulkan)',
             'الأنسب لـ': 'معظم المستخدمين — أفضل واجهة + منظومة GGUF كاملة',
           },
           {
@@ -6681,7 +6643,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'على Pixel 9 Pro (Tensor G5)، يفقد MLC Chat مكانته الأولى — التطبيقات الستة تعمل بالمعالج فقط هناك، ويتميز PocketPal AI وMaid بجودة الواجهة. تختفي ميزة NPU كلياً على Tensor G5 لتطبيقات الاستدلال الخارجية.',
+            text: 'على Pixel 9 Pro (Tensor G4)، يفقد MLC Chat مكانته الأولى — التطبيقات الستة تعمل بالمعالج فقط هناك، ويتميز PocketPal AI وMaid بجودة الواجهة. لا تنتقل أفضلية السرعة في MLC Chat إلى Tensor G4 في أرقامنا.',
           },
           {
             type: 'warning',
@@ -6702,8 +6664,8 @@ snippetBlocks: [
         ],
         items: [
           '**هاتف Snapdragon 8 Elite (S25 Ultra وOnePlus 13):** لا تبدأ بـ MLC Chat إلا إذا قبلت تثبيت ملف APK يدويًا لم يُحدَّث منذ سبتمبر 2024، وإلا فابدأ بـ PocketPal AI. إن احتجت نماذج غير موجودة في مكتبة MLC Chat، أضف PocketPal AI تطبيقاً ثانياً — يغطي منظومة GGUF الكاملة مع تسريع Vulkan.',
-          '**Pixel 9 Pro (Tensor G5):** تختفي ميزة NPU — PocketPal AI هو الخيار الأمثل لجودة الواجهة واتساع النماذج. يتحول MLC Chat إلى CPU فقط على Tensor G5 فيفقد ميزة السرعة.',
-          '**أي Android، التخصيص أولاً:** برنامج Ollama عبر Termux + واجهة دردشة أمامية (Alpaca أو Open WebUI في Chrome) هي الإعداد الأكثر قدرة. تستغرق ~30 دقيقة عمل في الطرفية لكنها تتيح واجهة برمجية متوافقة مع OpenAI واستخدام الأدوات وكامل مكتبة نماذج Ollama.',
+          '**Pixel 9 Pro (Tensor G4):** تختفي أفضلية السرعة في MLC Chat — PocketPal AI هو الخيار الأمثل لجودة الواجهة واتساع النماذج. يتحول MLC Chat إلى CPU فقط على Tensor G4 فيفقد ميزة السرعة.',
+          '**أي Android، التخصيص أولاً:** برنامج Ollama عبر Termux + واجهة دردشة أمامية تتصل بخادم Ollama المحلي هي الإعداد الأكثر قدرة. تستغرق ~30 دقيقة عمل في الطرفية لكنها تتيح واجهة برمجية متوافقة مع OpenAI واستخدام الأدوات وكامل مكتبة نماذج Ollama.',
           '**هاتف بلا Google / للخصوصية:** Maid من F-Droid. يعمل على GrapheneOS وCalyxOS وغيرهما من نسخ Android الخالية من Google. بلا اعتماد على Play Services.',
           '**المستندات أو ذاكرة قابلة للتعديل أو طفل يستخدم الهاتف:** MemoryAI (أُضيف بعد اختبارات الأداء ولم يُقَس هنا). مجاني ويعمل دون اتصال، مع وضع أطفال برمز PIN؛ وتذكر المتاجر ذاكرة وصول عشوائي 4 جيجابايت أو أكثر.',
           '**نماذج محلية ونقاط نهاية سحابية في تطبيق مدفوع واحد:** Laria (أُضيف بعد اختبارات الأداء ولم يُقَس هنا). اقرأ أولاً ملاحظات المحتوى والتصنيف العمري.',
@@ -6723,13 +6685,11 @@ snippetBlocks: [
         id: 'chipsets',
         title: 'مقارنة الشرائح: Snapdragon مقابل MediaTek مقابل Tensor',
         content:
-          '**Snapdragon 8 Elite هو الشريحة الأكثر قدرة على الاستدلال المحلي لـ LLM على Android في 2026 — NPU Hexagon فيه هو NPU المحمول الوحيد بدعم موثّق في MLC Chat.** يشغّل Tensor G5 وMediaTek Dimensity 9400 التطبيقات الستة بوضع CPU أو GPU Vulkan فحسب.',
-                  image: '/images/best-local-llm-apps-android-2026-chipset-npu-hero-ar.webp',
-          imageCaption: 'يشغّل Hexagon NPU المكشوف في Snapdragon 8 Elite نموذج Phi-4 Mini بسرعة 22 tok/sec؛ بينما يصل مسار المعالج فقط في Tensor G5 إلى 10-18.',
+          '**Snapdragon 8 Elite هو الشريحة الأكثر قدرة على الاستدلال المحلي لـ LLM على Android في 2026 — وقد حقق MLC Chat على وحدة GPU فيه أسرع نتيجة في اختبارنا.** يشغّل Tensor G4 وMediaTek Dimensity 9400 التطبيقات الستة بوضع CPU أو GPU Vulkan فحسب.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'يوفر NPU Hexagon في Snapdragon 8 Elite استدلالاً أسرع بـ 2–3 أضعاف من التشغيل بالمعالج فقط على Android في 2026، لكن MLC Chat وحده يكشف هذه الميزة — تنتقل جميع التطبيقات الأخرى إلى CPU أو GPU Vulkan على جميع الشرائح.',
+            text: 'على Snapdragon 8 Elite بلغ MLC Chat العامل على GPU نحو 1.6 إلى 2.2 ضعف سرعة تطبيقات المعالج فقط على Phi-4 Mini؛ ولا يستخدم أي من التطبيقات الستة وحدة NPU.',
           },
         ],
         columns: ['الشريحة', 'تتوفر في', 'NPU للتطبيقات الخارجية', 'أفضل مسار استدلال', 'سرعة Phi-4 Mini (تقديرية)'],
@@ -6737,16 +6697,16 @@ snippetBlocks: [
           {
             'الشريحة': 'Snapdragon 8 Elite',
             'تتوفر في': 'Galaxy S25 series وOnePlus 13 وXiaomi 15 Pro',
-            'NPU للتطبيقات الخارجية': 'نعم — NPU Hexagon عبر MLCC (MLC Chat فقط)',
-            'أفضل مسار استدلال': 'NPU Hexagon (MLC Chat) أو GPU Vulkan (Maid وPocketPal)',
-            'سرعة Phi-4 Mini (تقديرية)': '~22 رمز/ث (NPU) / ~16–18 رمز/ث (Vulkan)',
+            'NPU للتطبيقات الخارجية': 'لا تستخدمه التطبيقات الستة',
+            'أفضل مسار استدلال': 'GPU (MLC Chat) أو GPU Vulkan (Maid وPocketPal)',
+            'سرعة Phi-4 Mini (تقديرية)': '~22 رمز/ث (MLC Chat، GPU) / ~16–18 رمز/ث (Vulkan)',
           },
           {
-            'الشريحة': 'Google Tensor G5',
+            'الشريحة': 'Google Tensor G4',
             'تتوفر في': 'سلسلة Pixel 9',
             'NPU للتطبيقات الخارجية': 'لا — Google تحجز NPU لتطبيقاتها الأولى',
             'أفضل مسار استدلال': 'CPU (جميع التطبيقات تعمل بالمعالج فقط)',
-            'سرعة Phi-4 Mini (تقديرية)': '~12–15 رمز/ث (CPU)',
+            'سرعة Phi-4 Mini (تقديرية)': '~10–18 رمز/ث (CPU)',
           },
           {
             'الشريحة': 'MediaTek Dimensity 9400',
@@ -6758,7 +6718,7 @@ snippetBlocks: [
           {
             'الشريحة': 'Snapdragon 8 Gen 3',
             'تتوفر في': 'سلسلة Galaxy S24 وOnePlus 12',
-            'NPU للتطبيقات الخارجية': 'جزئي — Hexagon الجيل السابق، دعم محدود في MLC Chat',
+            'NPU للتطبيقات الخارجية': 'لا تستخدمه التطبيقات الستة',
             'أفضل مسار استدلال': 'GPU Vulkan أو CPU',
             'سرعة Phi-4 Mini (تقديرية)': '~12–15 رمز/ث (Vulkan)',
           },
@@ -6766,7 +6726,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'لا تفترض أن NPU Tensor G5 من Google يفيد تطبيقات LLM المحلية. NPU من Google محجوز لخدمات التعلم الآلي الأولية (Google Translate والمسجّل ومعالجة الصور). تطبيقات الاستدلال الخارجية، بما فيها التطبيقات الستة في هذا الدليل، تعمل بالمعالج فقط على جميع هواتف Pixel. ذاكرة 16 غيغابايت في Pixel 9 Pro هي ميزته الحقيقية — مساحة أكبر للنماذج الأضخم، لا استدلال أسرع.',
+            text: 'لا تفترض أن NPU Tensor G4 من Google يفيد تطبيقات LLM المحلية. NPU من Google محجوز لخدمات التعلم الآلي الأولية (Google Translate والمسجّل ومعالجة الصور). تطبيقات الاستدلال الخارجية، بما فيها التطبيقات الستة في هذا الدليل، تعمل بالمعالج فقط على جميع هواتف Pixel. ذاكرة 16 غيغابايت في Pixel 9 Pro هي ميزته الحقيقية — مساحة أكبر للنماذج الأضخم، لا استدلال أسرع.',
           },
           {
             type: 'tip',
@@ -6778,10 +6738,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عام)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.** **MLC Chat (Machine Learning Compilation Chat) كان أسرع تطبيق LLM محلي لنظام Android في اختبارنا على أجهزة Snapdragon 8 Elite.** طوّره فريق MLC AI، ويُجمّع النماذج باستخدام إطار عمل MLCC الذي يستهدف NPU Hexagon من Snapdragon مباشرة — مسار تحسين غير متاح للتطبيقات التي تستخدم llama.cpp أو خلفيات Vulkan العامة.',
+          '**⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عامين)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.** **MLC Chat (Machine Learning Compilation Chat) كان أسرع تطبيق LLM محلي لنظام Android في اختبارنا على أجهزة Snapdragon 8 Elite.** طوّره فريق MLC AI، ويُجمّع النماذج باستخدام إطار عمل MLCC ويشغّلها على GPU الهاتف؛ ولا تذكر وثائق Android استخدام NPU.',
         items: [
           '**مكتبة النماذج:** منتقاة — يتضمن MLC Chat مجموعة من النماذج المُجمَّعة مسبقاً والمُحسَّنة للهاتف المحمول (Qwen3 1.7B وPhi-4 Mini وGemma 3 1B وLlama 3.2 1B). استيراد النماذج المخصصة متاح لكنه يتطلب سلسلة أدوات تجميع MLC — وليس عملية بنقرة واحدة.',
-          '**استخدام NPU:** دعم موثّق لـ NPU Hexagon على Snapdragon 8 Elite (Galaxy S25 Ultra وOnePlus 13). قيس بـ ~40 رمز/ث على Qwen3 1.7B و~22 رمز/ث على Phi-4 Mini على S25 Ultra — مقابل ~12–16 رمز/ث بالمعالج فقط على الجهاز ذاته.',
+          '**استخدام GPU:** يعمل على GPU الهاتف بحسب وثائق Android من MLC؛ ولا يوجد مسار NPU موثّق. قيس بـ ~40 رمز/ث على Qwen3 1.7B و~22 رمز/ث على Phi-4 Mini على S25 Ultra — مقابل ~8–16 رمز/ث بالمعالج فقط على الجهاز ذاته.',
           '**جودة الواجهة:** نظيفة ووظيفية وبسيطة. واجهة دردشة فقط — بلا محرر موجّه النظام وبلا بطاقات شخصية وبلا تبديل بين نماذج متعددة. مناسبة للمهام المحورية على الدردشة، لا لإعداد المستخدمين المتقدمين.',
           '**قائمة المشاركة في Android:** غير مدعوم اعتباراً من مايو 2026. لا يستطيع استقبال النص من تطبيقات أخرى عبر قائمة المشاركة القياسية.',
           '**الموثوقية دون اتصال:** ممتازة. بمجرد تجميع النموذج وتخزينه مؤقتاً، لا يحتاج MLC Chat إلى اتصال بالشبكة للدردشة. العملية الخلفية مستقرة مقارنةً ببعض التطبيقات المبنية على llama.cpp.',
@@ -6802,7 +6762,7 @@ snippetBlocks: [
           '**Maid هو تطبيق LLM المحلي لنظام Android مفتوح المصدر بالكامل، مع توزيع F-Droid كأولوية — مبني بـ Flutter مستخدماً llama.cpp كخلفية استدلال وموزَّع بلا اعتماد على Google Play.** يدعم الاستيراد المباشر لـ GGUF من مدير الملفات وتسريع GPU Vulkan على الأجهزة المدعومة ويعمل على نسخ Android الخالية من Google (GrapheneOS وCalyxOS).',
         items: [
           '**مكتبة النماذج:** بلا قيود. يمكن استيراد أي ملف نموذج GGUF عبر مدير ملفات Android أو تنزيله عبر رابط URL. يشمل ذلك نماذج غير موجودة على Hugging Face أو في مكتبات التطبيقات المنتقاة.',
-          '**استخدام NPU:** مسار GPU Vulkan على الأجهزة المدعومة — لا NPU مخصص. على Snapdragon 8 Elite، يوفر Vulkan ~18 رمز/ث على Phi-4 Mini، مقابل ~22 رمز/ث بمسار NPU في MLC Chat. بلا وصول إلى NPU Hexagon.',
+          '**استخدام NPU:** مسار GPU Vulkan على الأجهزة المدعومة — لا NPU. على Snapdragon 8 Elite، يوفر Vulkan ~18 رمز/ث على Phi-4 Mini، مقابل ~22 رمز/ث في MLC Chat.',
           '**جودة الواجهة:** وظيفية لكن أقل صقلاً من PocketPal AI أو Layla. محرر موجّه النظام وضوابط درجة الحرارة وإدارة أساسية لسجل الدردشة متوفرة. دعم بطاقات الشخصية محدود.',
           '**قائمة المشاركة في Android:** غير مدعوم اعتباراً من مايو 2026.',
           '**الموثوقية دون اتصال:** ممتازة — الاستدلال المبني على llama.cpp مستقر. حدود الخلفية في نسخ المصنّعين (Samsung وOnePlus) لا تزال سارية.',
@@ -6823,7 +6783,7 @@ snippetBlocks: [
           '**Layla هو أكثر تطبيقات LLM المحلية لنظام Android ملاءمةً للمبتدئين — يُجرّد إدارة النماذج خلف تدفق تنزيل منتقى، ولا يتطلب طرفية، ويقدم واجهة دردشة مصقولة دون كشف إعدادات الاستدلال.** المقايضة هي مجموعة نماذج أصغر واستدلال بالمعالج فقط.',
         items: [
           '**مكتبة النماذج:** منتقاة ومجموعة أصغر. تقدم Layla تجربة تنزيل مُدارة — اختر نموذجاً من المكتبة داخل التطبيق فيُنزَّل ويُهيَّأ تلقائياً. استيراد GGUF المخصص ليس ميزة رئيسية.',
-          '**استخدام NPU:** مسار CPU فقط — بلا GPU Vulkan ولا NPU Hexagon. هذا يجعل Layla أبطأ التطبيقات الستة على Snapdragon 8 Elite (~14 رمز/ث على Phi-4 Mini) لكنها متسقة عبر جميع شرائح Android.',
+          '**استخدام NPU:** مسار CPU فقط — بلا GPU ولا NPU. وبذلك يأتي Layla خلف التطبيقات العاملة على GPU على Snapdragon 8 Elite (~14 رمز/ث على Phi-4 Mini) لكنه يسبق Private AI وOllama، وهو متسق عبر جميع شرائح Android.',
           '**جودة الواجهة:** الأعلى بين التطبيقات الستة للمستخدمين الجدد. واجهة تركّز على الدردشة مع إدارة واضحة للمحادثات وبلا تعقيد الإعدادات وتبديل سلس بين النماذج.',
           '**قائمة المشاركة في Android:** مدعوم — يستطيع Layla استقبال النص من تطبيقات أخرى عبر قائمة المشاركة في Android، مما يجعله أحد تطبيقين فقط في هذا الدليل يتكاملان مع تدفق المشاركة القياسي في Android.',
           '**الموثوقية دون اتصال:** جيدة. يعمل دون اتصال بالكامل بعد تنزيل النموذج. أقل عرضة للإنهاء الخلفي لأنه لا يشغّل عملية خادم محلية (خلافاً لـ Ollama عبر Termux).',
@@ -6852,11 +6812,11 @@ snippetBlocks: [
         ],
         items: [
           '**مكتبة النماذج:** غير محدودة — مكتبة نماذج Ollama الكاملة متاحة عبر `ollama pull [اسم-النموذج]`. هذا أوسع وصول للنماذج بين جميع التطبيقات في هذا الدليل.',
-          '**استخدام NPU:** CPU فقط في بناء Ollama ARM64 القياسي. بلا دعم GPU Vulkan أو NPU Hexagon في الإعداد القياسي لـ Termux اعتباراً من مايو 2026. هذا يجعل برنامج Ollama الأبطأ في رموز/ث الخام (~10 رموز/ث على Phi-4 Mini على S25 Ultra).',
+          '**استخدام NPU:** CPU فقط في بناء Ollama ARM64 القياسي. بلا دعم GPU Vulkan أو NPU في الإعداد القياسي لـ Termux اعتباراً من مايو 2026. هذا يجعل برنامج Ollama الأبطأ في رموز/ث الخام (~10 رموز/ث على Phi-4 Mini على S25 Ultra).',
           '**استخدام الأدوات واستدعاء الدوال:** مدعوم — يعالج Ollama على Android استخدام الأدوات بالطريقة ذاتها كما على سطح المكتب. وصّل أي واجهة أمامية قادرة على استخدام الأدوات بـ localhost:11434.',
           '**قائمة المشاركة في Android:** غير مدعوم مباشرة. الحل: استخدم اختصار Termux:Widget لإرسال محتوى الحافظة إلى `ollama run [نموذج]`.',
           '**موثوقية الخلفية:** إشكالية على Samsung وOnePlus بلا قائمة استثناءات تحسين البطارية. أنشئ اختصار Termux:Widget لـ `ollama serve` وثبّت Termux في درج التطبيقات الأخيرة. تتطلب Samsung One UI تعطيل "التطبيقات في وضع السكون" صراحةً لـ Termux.',
-          '**مسار التثبيت:** Termux من F-Droid، ثم سكريبت تثبيت Ollama عبر curl.',
+          '**مسار التثبيت:** Termux من F-Droid، ثم `pkg install ollama`.',
         ],
         callouts: [
           {
@@ -6897,7 +6857,7 @@ snippetBlocks: [
           '**PocketPal AI هو أفضل تطبيق LLM محلي لنظام Android عموماً لمعظم المستخدمين في 2026.** يجمع بين منظومة نماذج GGUF الكاملة (أي نموذج من Hugging Face) وتسريع GPU Vulkan وأكثر واجهات المستخدم الأصلية للهاتف صقلاً بين التطبيقات الستة ودعم مباشر لقائمة المشاركة في Android وإدارة صحيحة لتخزين Android — تركيبة لا يُضاهيها أي تطبيق آخر في هذا الدليل.',
         items: [
           '**مكتبة النماذج:** منظومة GGUF الكاملة — تصفح ونزّل مباشرة من Hugging Face داخل التطبيق، أو استورد ملفات GGUF محلية. يغطي الاتساع ذاته الذي يغطيه Maid مضيفاً واجهة اكتشاف منتقاة.',
-          '**استخدام NPU:** مسار GPU Vulkan على الأجهزة المدعومة. على Snapdragon 8 Elite يوفر ~16 رمز/ث على Phi-4 Mini — خلف مسار NPU في MLC Chat (~22 رمز/ث) لكن أمام جميع التطبيقات بالمعالج فقط على الجهاز ذاته.',
+          '**استخدام NPU:** مسار GPU Vulkan على الأجهزة المدعومة. على Snapdragon 8 Elite يوفر ~16 رمز/ث على Phi-4 Mini — خلف MLC Chat (~22 رمز/ث) لكن أمام جميع التطبيقات بالمعالج فقط على الجهاز ذاته.',
           '**جودة الواجهة:** أفضل واجهة مستخدم أصلية للهاتف بين التطبيقات الستة. تنقل بالإيماءات وإدارة المحادثات ومحرر موجّه النظام ومعيارة النماذج ولوحة إعدادات لكل نموذج. مبني بـ React Native + llama.rn.',
           '**قائمة المشاركة في Android:** مدعوم — PocketPal AI وLayla هما التطبيقان الوحيدان في هذا الدليل المتكاملان مع قائمة المشاركة في Android. اختر نصاً في أي تطبيق ← مشاركة ← PocketPal AI.',
           '**الموثوقية دون اتصال:** ممتازة. بلا عملية خادم خلفية (خلافاً لـ Ollama عبر Termux) — يعمل الاستدلال داخل العملية، متجنباً مشكلات إنهاء الخلفية في Android التي تؤثر على الأساليب القائمة على الخادم.',
@@ -7032,7 +6992,7 @@ snippetBlocks: [
           '**Prefy مساحة وكلاء متعددة النماذج، وإصدار Android منها ملف APK موقّع أو تطبيق ويب في Chrome، إلى جانب تطبيقات Mac وWindows وLinux.** أُضيف بعد المقارنة الرئيسية، لذلك ليس في جدول المقارنة ولم يكن جزءًا من اختباراتنا.',
         items: [
           '**ما يفعله:** يصف المطوّر وكلاء يتشاركون ذاكرة واحدة قابلة للتعديل وأكثر من 40 موصّلًا وخطوات موافقة قبل الإرسال أو الحجز أو الدفع، مع مزامنة مع تطبيقات سطح المكتب وروبوت Telegram. لم نتحقق من شيء من ذلك.',
-          '**النماذج:** تطبيق الهاتف عميل لمساحة العمل. يذكر المطوّر Claude وCodex وGemini وGrok وCursor وOllama المحلي كمزوّدين ويصف Ollama لإعدادات سطح المكتب وLinux، لذلك لا يوجد توثيق لتشغيل نموذج على الهاتف نفسه.',
+          '**النماذج:** تطبيق الهاتف عميل لمساحة العمل. يذكر المطوّر Claude وCodex وGemini وGrok وCursor (أصبح اسمه Grok Build) وOllama المحلي كمزوّدين ويصف Ollama لإعدادات سطح المكتب وLinux، لذلك لا يوجد توثيق لتشغيل نموذج على الهاتف نفسه.',
           '**المتطلبات والسعر:** Android 11 أو أحدث بحسب المطوّر (الحزمة com.prefy.app). Prefy في نسخة تجريبية مغلقة مع 100 رسالة ابتدائية؛ وتُنشر الأسعار العامة بعد انتهائها.',
           '**الخصوصية والترخيص:** تذكر سياسة الخصوصية شركة Dear Innovations OÜ في إستونيا وتقول إن الطلبات تذهب إلى مزوّد الذكاء الاصطناعي الذي تختاره. لم نعثر على شيفرة مصدرية عامة للتطبيق (ومستودع MIT على GitHub يضم وثائق مرجعية)، ولم يُذكر ما إذا كانت الطلبات الموجهة إلى النماذج المحلية تمر عبر خوادم Prefy.',
           '**طريقة التثبيت:** ملف APK موقّع من prefy.com/download/android أو تطبيق الويب على cloud.prefy.com؛ ولا تربط صفحة التنزيل بصفحة على Google Play. أحدث إدخال في سجل التغييرات بتاريخ 13 ديسمبر 2026.',
@@ -7260,10 +7220,10 @@ snippetBlocks: [
         title: 'الأخطاء الشائعة',
         content: '**معظم الإخفاقات مع تطبيقات LLM المحلية على Android تنشأ من أربعة أخطاء يمكن تفاديها.**',
         items: [
-          '**تثبيت Termux من Play Store.** نسخة Play Store من Termux قديمة (توقف Termux عن تحديثها عام 2020). البناء المُحدَّث الحالي موجود على F-Droid. يفشل `pkg install curl` وسكريبت تثبيت Ollama على نسخة Termux من Play Store.',
-          '**توقع سرعة NPU على هاتف Pixel.** NPU Tensor G5 من Google غير متاح لتطبيقات الطرف الثالث. التطبيقات الستة تعمل بالمعالج فقط على جميع طرازات Pixel. ميزة NPU في MLC Chat تنطبق على Snapdragon 8 Elite فقط ولا تنتقل إلى Pixel.',
+          '**تثبيت Termux من Play Store.** نسخة Play Store من Termux قديمة (توقف Termux عن تحديثها عام 2020). البناء المُحدَّث الحالي موجود على F-Droid. يفشل `pkg install curl` و`pkg install ollama` على نسخة Termux من Play Store.',
+          '**توقع سرعات Snapdragon على هاتف Pixel.** NPU Tensor G4 من Google غير متاح لتطبيقات الطرف الثالث. التطبيقات الستة تعمل بالمعالج فقط على جميع طرازات Pixel. قيست أفضلية السرعة في MLC Chat على Snapdragon 8 Elite ولا تنتقل إلى Pixel.',
           '**تخطي قائمة استثناءات تحسين البطارية على Samsung.** هواتف Galaxy تُنهي عمليات الخلفية بعدوانية. التوليد الذي يمتد أكثر من 90 ثانية سيُقطَع على الأرجح بسياسة إنهاء الخلفية ما لم يكن Termux أو تطبيق LLM في قائمة الاستثناءات صراحةً.',
-          '**تنزيل نماذج أكبر مما يتحمله الجهاز.** نموذج 7B Q4_K_M (~4.7 غيغابايت) يتطلب ~6 غيغابايت RAM متاحة. على هاتف 12 غيغابايت مع عبء النظام، هذا ضيّق. على هاتف 8 غيغابايت، سيُغلق التطبيق بسبب OOM في منتصف التوليد. استخدم Phi-4 Mini (3.8B، ~2.7 غيغابايت) للأجهزة بـ 8–10 غيغابايت وQwen3 1.7B (~1.1 غيغابايت) لكل ما دون ذلك.',
+          '**تنزيل نماذج أكبر مما يتحمله الجهاز.** نموذج 7B Q4_K_M (~4.7 غيغابايت) يتطلب ~6 غيغابايت RAM متاحة. على هاتف 12 غيغابايت مع عبء النظام، هذا ضيّق. على هاتف 8 غيغابايت، سيُغلق التطبيق بسبب OOM في منتصف التوليد. استخدم Phi-4 Mini (3.8B، ~2.7 غيغابايت) على أجهزة 10–12 غيغابايت؛ أما على 8 غيغابايت فالهامش ضيق، لذا استخدم Qwen3 1.7B (~1.1 غيغابايت) هناك وما دونه.',
           '**افتراض أن التخزين في "التنزيلات" متاح.** تخزّن معظم تطبيقات LLM المحلية ملفات النماذج في التخزين الخاص بالتطبيق (`/data/user/0/[حزمة-التطبيق]/`)، غير القابل للتصفح من مدير الملفات بلا root. إن نزّلت GGUF إلى مجلد التنزيلات متوقعاً أن يجده التطبيق، لن يجده — استخدم وظيفة الاستيراد المدمجة في التطبيق أو أشر إلى المسار الصحيح في الإعدادات.',
           '**تشغيل تطبيقَي استدلال في آن واحد.** كل تطبيق يحمّل النموذج في RAM. نموذجان 3B على هاتف 12 غيغابايت يتركان ~5 غيغابايت لنظام التشغيل، مما يُفعّل عمليات الإنهاء. إن كنت تستخدم MLC Chat وPocketPal AI كلاهما، أغلق أحدهما قبل فتح الآخر.',
         ],
@@ -7277,9 +7237,9 @@ snippetBlocks: [
           'PocketPal AI على GitHub — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)',
           'الوثائق الرسمية لـ Ollama — [ollama.com](https://ollama.com)',
           'الوثائق الرسمية لـ Termux — [wiki.termux.com](https://wiki.termux.com)',
-          'التوثيق التقني لـ NPU Hexagon في Snapdragon 8 Elite — شبكة مطوري Qualcomm',
+          'التوثيق التقني لـ Snapdragon 8 Elite — شبكة مطوري Qualcomm',
           'مواصفات APU في MediaTek Dimensity 9400 — صفحة المنتج على موقع MediaTek',
-          'ملخص شريحة Google Tensor G5 — وثائق أجهزة Google',
+          'ملخص شريحة Google Tensor G4 — وثائق أجهزة Google',
           'تحسين البطارية وحدود العمليات الخلفية في Android — وثائق مطوري Android',
         ],
       },
@@ -7289,15 +7249,15 @@ snippetBlocks: [
         faqs: [
           {
             q: 'هل يستطيع Pixel 9 Pro تشغيل نموذج 7B؟',
-            a: 'نعم، يمتلك Pixel 9 Pro ذاكرة 16 غيغابايت RAM — هامش كافٍ لتشغيل نموذج 7B Q4_K_M (~4.7 غيغابايت من أوزان النموذج) مع بقاء RAM النظام متاحةً. السرعة ~8–10 رموز/ث بذلك الحجم (CPU فقط على Tensor G5). استخدم PocketPal AI أو Maid مع GGUF بحجم 7B لهذه الحالة. لسرعة محادثة فورية، التزم بـ Phi-4 Mini (3.8B، ~14 رمز/ث) على Pixel 9 Pro.',
+            a: 'نعم، يمتلك Pixel 9 Pro ذاكرة 16 غيغابايت RAM — هامش كافٍ لتشغيل نموذج 7B Q4_K_M (~4.7 غيغابايت من أوزان النموذج) مع بقاء RAM النظام متاحةً. السرعة ~8–10 رموز/ث بذلك الحجم (CPU فقط على Tensor G4). استخدم PocketPal AI أو Maid مع GGUF بحجم 7B لهذه الحالة. لسرعة محادثة فورية، التزم بـ Phi-4 Mini (3.8B، ~10–18 رمز/ث) على Pixel 9 Pro.',
           },
           {
             q: 'هل تستخدم هذه التطبيقات NPU من Snapdragon؟',
-            a: 'MLC Chat وحده يستخدم NPU Hexagon من Snapdragon، وعلى أجهزة Snapdragon 8 Elite فقط (سلسلة Galaxy S25 وOnePlus 13). التطبيقات الخمسة الأخرى تستخدم CPU أو GPU Vulkan. NPU Hexagon يوفر استدلالاً أسرع بـ 2–3 أضعاف في MLC Chat مقارنةً بمسار CPU على الجهاز ذاته.',
+            a: 'لا. لا يستخدم أي من التطبيقات الستة هنا وحدة NPU. يعمل MLC Chat على GPU الهاتف (بحسب وثائق Android من MLC)، ويستخدم Maid وPocketPal AI وحدة GPU عبر Vulkan أو المعالج، والبقية المعالج.',
           },
           {
             q: 'هل أستطيع تشغيل ذكاء اصطناعي محلي على Samsung Galaxy S22؟',
-            a: 'نعم، على الطرازات بذاكرة 8 غيغابايت RAM. يعمل Galaxy S22 بـ Snapdragon 8 Gen 1 (أو Exynos 2200 في بعض المناطق). يعمل PocketPal AI وMaid مع Qwen3 1.7B أو SmolLM2 1.7B بسرعة ~8–12 رمز/ث. Phi-4 Mini (3.8B) ممكن لكن ضيّق بـ 8 غيغابايت RAM — أغلق جميع التطبيقات الأخرى أولاً. مسار NPU في MLC Chat غير موثّق على Snapdragon 8 Gen 1.',
+            a: 'نعم، على الطرازات بذاكرة 8 غيغابايت RAM. يعمل Galaxy S22 بـ Snapdragon 8 Gen 1 (أو Exynos 2200 في بعض المناطق). يعمل PocketPal AI وMaid مع Qwen3 1.7B أو SmolLM2 1.7B بسرعة ~8–12 رمز/ث. Phi-4 Mini (3.8B) ممكن لكن ضيّق بـ 8 غيغابايت RAM — أغلق جميع التطبيقات الأخرى أولاً. ملف APK التجريبي من MLC مبني لـ Snapdragon 8 Gen 2، لذا فإن MLC Chat غير موثّق على Snapdragon 8 Gen 1.',
           },
           {
             q: 'هل أحتاج لعمل root على هاتفي للذكاء الاصطناعي المحلي؟',
@@ -7389,14 +7349,13 @@ snippetBlocks: [
     next_refresh_due: '2026-11-08',
     theme: 'Mobile & Edge LLMs',
     title: '2026년 Android용 최고의 로컬 LLM 앱: 실제 스마트폰으로 비교한 6가지 앱',
-    seoTitle: 'Android 로컬 LLM 실행 2026: 속도, NPU 및 설정 가이드',
+    seoTitle: 'Android 로컬 LLM 실행 2026: 속도, GPU 및 설정 가이드',
     intro:
-      '**저희 테스트에서 MLC Chat은 Android에서 가장 빠른 로컬 LLM 앱이었습니다 — Galaxy S25 Ultra와 OnePlus 13에서 Snapdragon의 Hexagon NPU를 활용해 Qwen3 1.7B 기준 ~40 tokens/s를 달성하며, 동일 기기에서 CPU 전용 앱의 8–12 tokens/s를 크게 앞섭니다. 다만 Android용 APK는 2024년 9월 26일 이후 업데이트가 없으므로, 만능 앱이 아니라 속도 위주의 선택지로 보시기 바랍니다. PocketPal AI는 대부분의 사용자에게 최고의 균형 잡힌 선택입니다: 모든 GGUF 모델 지원, 세련된 네이티브 인터페이스, Android 스토리지 올바른 처리를 갖추고 있습니다. Ollama via Termux는 고급 사용자를 위한 경로입니다 — 전체 Ollama 생태계(모든 모델, OpenAI 호환 API, 도구 사용)를 스마트폰에서 이용할 수 있으며, 터미널 설정이 필요합니다. Maid는 순수 오픈소스 선택지입니다: F-Droid 배포, Play Store 의존 없음, 파일 관리자에서 직접 GGUF 가져오기. Layla는 초보자 친화적인 앱으로 엄선된 모델 다운로드를 제공합니다. Private AI는 프라이버시를 중시하는 사용자를 위한 앱이며 설정이 간단합니다. Android 사용자는 iPhone보다 결정적인 이점을 가집니다: 사이드로딩, Termux, F-Droid 설치 기능이 iOS에서는 불가능한 도구를 제공합니다.** 2026년에 6가지 Android 앱이 인터넷 연결 없이 대형 언어 모델을 완전히 오프라인으로 실행합니다: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, PocketPal AI. 각 앱은 NPU 활용 방식, 모델 라이브러리의 폭, Android 통합 수준에서 차이가 있습니다 — 최적의 선택은 속도(MLC Chat의 Hexagon NPU), 최대 모델 유연성(Ollama via Termux), 또는 세련된 네이티브 인터페이스(Layla 또는 PocketPal AI) 중 무엇을 원하느냐에 달려 있습니다. 이 가이드는 Samsung Galaxy S25 Ultra(Snapdragon 8 Elite), Pixel 9 Pro(Tensor G5), OnePlus 13(Snapdragon 8 Elite)에서 여섯 앱을 비교하며, Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5의 추론 성능, Android 파편화의 현실, 각 앱의 스토리지·백그라운드 제한·Android 공유 패널 처리 방식을 다룹니다. MemoryAI는 주요 비교 이후에 추가되었으며 측정하지 않았습니다. Laria, Mobile LM Server, On Device LLM은 나중에 추가되었으며 이들도 측정하지 않았습니다.',
+      '**저희 테스트에서 MLC Chat은 Android에서 가장 빠른 로컬 LLM 앱이었습니다 — Galaxy S25 Ultra와 OnePlus 13에서 모바일 GPU에서 실행되어 Qwen3 1.7B 기준 ~40 tokens/s를 달성하며, 동일 기기에서 CPU 전용 앱의 8–16 tokens/s를 크게 앞섭니다. 다만 Android용 APK는 2024년 9월 26일 이후 업데이트가 없으므로, 만능 앱이 아니라 속도 위주의 선택지로 보시기 바랍니다. PocketPal AI는 대부분의 사용자에게 최고의 균형 잡힌 선택입니다: 모든 GGUF 모델 지원, 세련된 네이티브 인터페이스, Android 스토리지 올바른 처리를 갖추고 있습니다. Ollama via Termux는 고급 사용자를 위한 경로입니다 — 전체 Ollama 생태계(모든 모델, OpenAI 호환 API, 도구 사용)를 스마트폰에서 이용할 수 있으며, 터미널 설정이 필요합니다. Maid는 순수 오픈소스 선택지입니다: F-Droid 배포, Play Store 의존 없음, 파일 관리자에서 직접 GGUF 가져오기. Layla는 초보자 친화적인 앱으로 엄선된 모델 다운로드를 제공합니다. Private AI는 프라이버시를 중시하는 사용자를 위한 앱이며 설정이 간단합니다. Android 사용자는 iPhone보다 결정적인 이점을 가집니다: 사이드로딩, Termux, F-Droid 설치 기능이 iOS에서는 불가능한 도구를 제공합니다.** 2026년에 6가지 Android 앱이 인터넷 연결 없이 대형 언어 모델을 완전히 오프라인으로 실행합니다: MLC Chat, Maid, Layla, Ollama via Termux, Private AI, PocketPal AI. 각 앱은 GPU 활용 방식, 모델 라이브러리의 폭, Android 통합 수준에서 차이가 있습니다 — 최적의 선택은 속도(GPU에서 실행되는 MLC Chat), 최대 모델 유연성(Ollama via Termux), 또는 세련된 네이티브 인터페이스(Layla 또는 PocketPal AI) 중 무엇을 원하느냐에 달려 있습니다. 이 가이드는 Samsung Galaxy S25 Ultra(Snapdragon 8 Elite), Pixel 9 Pro(Tensor G4), OnePlus 13(Snapdragon 8 Elite)에서 여섯 앱을 비교하며, Snapdragon vs MediaTek vs Tensor G4의 추론 성능, Android 파편화의 현실, 각 앱의 스토리지·백그라운드 제한·Android 공유 패널 처리 방식을 다룹니다. MemoryAI는 주요 비교 이후에 추가되었으며 측정하지 않았습니다. Laria, Mobile LM Server, On Device LLM은 나중에 추가되었으며 이들도 측정하지 않았습니다.',
     metaDescription:
-      'Android에서 로컬 LLM이 실제로 작동하는 방식 2026 — S25 Ultra, Pixel 9 Pro, OnePlus 13에서 실제 벤치마크. NPU 속도, GGUF 지원, RAM 한계. 6개 앱 비교.',
-    heroImage: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-ko.webp',
+      'Android에서 로컬 LLM이 실제로 작동하는 방식 2026 — S25 Ultra, Pixel 9 Pro, OnePlus 13에서 실제 벤치마크. GPU 속도, GGUF 지원, RAM 한계. 6개 앱 비교.',
     twitterDescription:
-      '2026년 Android 로컬 AI: MLC Chat은 Snapdragon의 Hexagon NPU로 ~40 tok/s 달성. Maid는 전체 GGUF 접근 제공. Ollama via Termux는 고급 사용자의 선택. S25 Ultra, Pixel 9 Pro, OnePlus 13에서 6개 앱 전체 비교.',
+      '2026년 Android 로컬 AI: MLC Chat은 Snapdragon GPU에서 ~40 tok/s 달성. Maid는 전체 GGUF 접근 제공. Ollama via Termux는 고급 사용자의 선택. S25 Ultra, Pixel 9 Pro, OnePlus 13에서 6개 앱 전체 비교.',
     current_models_mentioned: [
       'Phi-4 Mini',
       'Qwen3 1.7B',
@@ -7408,10 +7367,10 @@ snippetBlocks: [
     ],
     current_hardware_mentioned: [
       'Samsung Galaxy S25 Ultra (Snapdragon 8 Elite)',
-      'Pixel 9 Pro (Tensor G5)',
+      'Pixel 9 Pro (Tensor G4)',
       'OnePlus 13 (Snapdragon 8 Elite)',
-      'Snapdragon 8 Elite Hexagon NPU',
-      'Google Tensor G5',
+      'Snapdragon 8 Elite (Adreno GPU)',
+      'Google Tensor G4',
       'MediaTek Dimensity 9400 APU',
     ],
     audience:
@@ -7428,23 +7387,23 @@ snippetBlocks: [
       '오프라인 ai 안드로이드 인터넷 없이',
     ],
     leadAnswerBlock:
-      '**⚠️ 경고: MLC Chat 앱은 2024년 9월 26일 이후(1년 이상 전) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서는 Google Play가 아니라 APK로만 제공합니다.**',
+      '**대부분의 Android 사용자에게는 PocketPal AI가 가장 적합한 로컬 LLM 앱입니다. 모든 GGUF 모델을 지원하고 인터페이스가 세련되며 저장 공간 처리도 올바릅니다. 저희 Snapdragon 8 Elite 테스트에서는 MLC Chat이 가장 빨랐지만 ⚠️ 2024년 9월 26일 이후(2년 이상) 업데이트가 없어 유지보수가 중단되었을 수 있으니 사용 전에 확인하십시오(MLC 문서 기준 APK로만 제공). 실제 기기에서 비교한 앱은 6개이며, 아래에 소개하는 다른 앱은 측정하지 않았습니다.**',
     quickAnswerTop: {
       ko: {
         question: '2026년 Android에서 로컬 AI를 실행하기 가장 좋은 앱은 무엇입니까?',
         answer:
-          '저희 테스트에서 MLC Chat은 Hexagon NPU 지원 덕분에 Snapdragon 8 Elite 기기(S25 Ultra, OnePlus 13)에서 가장 빨랐습니다(Qwen3 1.7B 기준 ~40 tokens/s). 다만 Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다. PocketPal AI는 광범위한 GGUF 지원, 세련된 인터페이스, Android 스토리지 올바른 처리로 대부분의 사용자에게 최고의 전반적 선택입니다. Ollama via Termux는 도구 사용과 OpenAI 호환 API를 포함한 완전한 Ollama 생태계를 제공합니다. Pixel 9 Pro(Tensor G5)에서는 타사 앱에 NPU 지원이 제한됩니다 — MLC Chat과 PocketPal AI 모두 CPU 전용으로 작동하며 Phi-4 Mini 기준 ~12–18 tokens/s를 제공합니다.',
+          '저희 테스트에서 MLC Chat은 GPU 실행 덕분에 Snapdragon 8 Elite 기기(S25 Ultra, OnePlus 13)에서 가장 빨랐습니다(Qwen3 1.7B 기준 ~40 tokens/s). 다만 Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다. PocketPal AI는 광범위한 GGUF 지원, 세련된 인터페이스, Android 스토리지 올바른 처리로 대부분의 사용자에게 최고의 전반적 선택입니다. Ollama via Termux는 도구 사용과 OpenAI 호환 API를 포함한 완전한 Ollama 생태계를 제공합니다. Pixel 9 Pro(Tensor G4)에서는 타사 앱이 쓸 수 있는 NPU 경로가 여기에는 없습니다 — MLC Chat과 PocketPal AI 모두 CPU 전용으로 작동하며 Phi-4 Mini 기준 ~10–18 tokens/s를 제공합니다.',
         bullets: [
-          'MLC Chat — 저희 테스트에서 Snapdragon 8 Elite의 Hexagon NPU로 가장 빠름: Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s. APK로만 제공되며, 2024년 9월 26일 이후 앱 업데이트가 없습니다.',
+          'MLC Chat — 저희 테스트에서 Snapdragon 8 Elite의 GPU 실행으로 가장 빠름: Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s. APK로만 제공되며, 2024년 9월 26일 이후 앱 업데이트가 없습니다.',
           'PocketPal AI — 전반적으로 최고: GGUF 지원, 세련된 인터페이스, Android 스토리지 올바른 처리, Hugging Face 통합.',
           'Ollama via Termux — 고급 사용자에게 최고: 완전한 Ollama 생태계, 도구 사용, 기기 내 OpenAI 호환 API.',
           'Maid — 최고의 오픈소스 선택: F-Droid 배포, Google Play 의존 없음, 파일 관리자에서 직접 GGUF 가져오기.',
           'Layla — 초보자에게 최고: 엄선된 모델 다운로드, 간단한 온보딩, 터미널 불필요.',
           'Private AI — 프라이버시를 중시하는 사용자용: 기기 내 채팅과 간단한 설정.',
-          'Tensor G5(Pixel 9): NPU가 타사 앱에 노출되지 않음 — 6개 앱 모두 CPU 전용으로 실행, Phi-4 Mini 기준 10–18 tok/s.',
+          'Tensor G4(Pixel 9): NPU가 타사 앱에 노출되지 않음 — 6개 앱 모두 CPU 전용으로 실행, Phi-4 Mini 기준 10–18 tok/s.',
           'Android의 이점: Termux, F-Droid, 사이드로딩으로 iOS에서 불가능한 도구 사용 가능 — Ollama via Termux는 iPhone에서 구현 불가.',
         ],
-        updatedDate: '2026-05-08',
+        updatedDate: '2026-12-22',
       },
     },
     toc: [
@@ -7483,16 +7442,16 @@ snippetBlocks: [
       { label: '관련 읽을거리', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/best-local-llm-apps-android-2026-static.html',
-    gammaDescription: '이 프레젠테이션은 다음을 다룹니다: 3대의 실제 스마트폰(Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13)에서 비교한 Android용 로컬 LLM 앱 6종, 속도 표(MLC Chat ~40 tok/s with Snapdragon Hexagon NPU, PocketPal AI ~16 tok/s), 칩셋 비교(Snapdragon 8 Elite vs Tensor G5 vs MediaTek Dimensity 9400), 사용 사례별 앱 선택 가이드, Android 백그라운드 제한 해결책, 피해야 할 6가지 흔한 실수. PDF를 Android 로컬 AI 참조 카드로 다운로드하십시오.',
+    gammaDescription: '이 프레젠테이션은 다음을 다룹니다: 3대의 실제 스마트폰(Galaxy S25 Ultra, Pixel 9 Pro, OnePlus 13)에서 비교한 Android용 로컬 LLM 앱 6종, 속도 표(MLC Chat ~40 tok/s Snapdragon GPU, PocketPal AI ~16 tok/s), 칩셋 비교(Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), 사용 사례별 앱 선택 가이드, Android 백그라운드 제한 해결책, 피해야 할 6가지 흔한 실수. PDF를 Android 로컬 AI 참조 카드로 다운로드하십시오.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**저희 Snapdragon 8 Elite 테스트에서 MLC Chat은 속도 우위를 보였습니다.** Hexagon NPU는 Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s, Phi-4 Mini 기준 ~22 tok/s를 제공합니다 — 동일 하드웨어에서 CPU 전용 앱보다 3–4배 빠릅니다. 앱 자체는 2024년 9월 26일 이후 업데이트가 없습니다.',
+          '**저희 Snapdragon 8 Elite 테스트에서 MLC Chat은 속도 우위를 보였습니다.** GPU 실행으로 Galaxy S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s, Phi-4 Mini 기준 ~22 tok/s를 제공합니다 — Phi-4 Mini에서는 동일 하드웨어의 CPU 전용 앱 대비 약 1.6–2.2배 속도입니다. 앱 자체는 2024년 9월 26일 이후 업데이트가 없습니다.',
           '**PocketPal AI는 대부분의 Android 사용자에게 최고의 전반적 선택입니다.** 전체 GGUF 생태계를 지원하고, 모델 다운로드를 위한 Hugging Face 통합, Android 스토리지 올바른 처리, 6개 앱 중 가장 세련된 모바일 네이티브 인터페이스를 갖추고 있습니다.',
           '**Ollama via Termux는 Android에서 전체 Ollama 생태계와 OpenAI 호환 로컬 API를 제공합니다.** 여기서 로컬 API를 제공하는 유일한 앱은 아니지만(Mobile LM Server와 On Device LLM도 API를 안내합니다), 전체 Ollama 모델 라이브러리와 도구 사용을 쓸 수 있는 방법입니다.',
-          '**Tensor G5(Pixel 9 Pro)는 타사 앱에 NPU를 노출하지 않습니다.** 6개 앱 모두 Pixel 9 Pro에서 CPU 전용으로 실행되며 Phi-4 Mini 기준 10–18 tok/s를 제공합니다 — Snapdragon 8 Elite 기기의 동등한 결과보다 느립니다.',
+          '**Tensor G4(Pixel 9 Pro)는 타사 앱에 NPU를 노출하지 않습니다.** 6개 앱 모두 Pixel 9 Pro에서 CPU 전용으로 실행되며 Phi-4 Mini 기준 10–18 tok/s를 제공합니다 — Snapdragon 8 Elite 기기의 동등한 결과보다 느립니다.',
           '**Maid는 F-Droid / Google 없는 선택입니다.** Play Store 의존 없음, Google 계정 불필요, 파일 관리자에서 직접 GGUF 가져오기. Google 서비스를 피하는 Android 사용자에게 최적입니다.',
           '**MemoryAI는 문서, 편집 가능한 메모리, 또는 아이가 휴대폰을 쓰는 경우에 맞는 선택입니다(벤치마크 이후 추가되어 여기서는 측정하지 않았습니다).** 무료이며 오프라인으로 동작하고, PIN 잠금 키즈 모드와 GGUF 가져오기를 갖췄습니다. 클로즈드 소스이며 Google Play에는 1.0.89이 게재되어 있습니다.',
           '**Laria는 로컬 모델과 클라우드 엔드포인트를 앱 하나에서 쓰고 싶을 때의 유료 선택지입니다(벤치마크 이후 추가되어 여기서는 측정하지 않았습니다).** 클로즈드 소스이고 미국 스토어에서 3.99달러(2026년 12월 13일 기준)이며, 개발자 페이지에는 노골적인 예시 콘텐츠가 있습니다.',
@@ -7507,12 +7466,12 @@ snippetBlocks: [
         id: 'quick-facts',
         title: '빠른 사실',
         items: [
-          '**테스트 기기:** Samsung Galaxy S25 Ultra(Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro(Tensor G5, 16 GB RAM), OnePlus 13(Snapdragon 8 Elite, 16 GB RAM).',
-          '**테스트된 칩셋 계열:** Snapdragon 8 Elite(Hexagon NPU), Tensor G5(NPU가 타사 앱에 노출되지 않음), MediaTek Dimensity 9400(APU 사양 포함; 테스트 기기 아님).',
+          '**테스트 기기:** Samsung Galaxy S25 Ultra(Snapdragon 8 Elite, 12 GB RAM), Google Pixel 9 Pro(Tensor G4, 16 GB RAM), OnePlus 13(Snapdragon 8 Elite, 16 GB RAM).',
+          '**테스트된 칩셋 계열:** Snapdragon 8 Elite, Tensor G4(NPU가 타사 앱에 노출되지 않음), MediaTek Dimensity 9400(APU 사양 포함; 테스트 기기 아님).',
           '**12 GB Android 기기 최적 모델:** Phi-4 Mini(3.8B, Q4_K_M에서 ~2.7 GB) — 3대의 테스트 스마트폰 모두에서 6개 앱 전체에서 작동합니다.',
           '**8 GB Android 기기 최적 모델:** Qwen3 1.7B 또는 SmolLM2 1.7B — 모든 앱에서 작동; 매우 제한된 기기에는 Gemma 3 1B.',
           '**3B 모델 최소 RAM:** 기기 RAM 6 GB. 6 GB 미만은 1.7B 모델 사용.',
-          '**S25 Ultra에서 tok/s(Phi-4 Mini):** MLC Chat ~22 tok/s(NPU 경로), PocketPal AI ~16 tok/s(CPU/Vulkan), Maid ~18 tok/s(Vulkan), Layla ~14 tok/s(CPU), Private AI ~13 tok/s(CPU), Ollama Termux ~10 tok/s(CPU).',
+          '**S25 Ultra에서 tok/s(Phi-4 Mini):** MLC Chat ~22 tok/s(GPU), PocketPal AI ~16 tok/s(CPU/Vulkan), Maid ~18 tok/s(Vulkan), Layla ~14 tok/s(CPU), Private AI ~13 tok/s(CPU), Ollama Termux ~10 tok/s(CPU).',
           '**Play Store vs F-Droid:** Layla, PocketPal AI, Private AI는 Google Play에 있습니다. MLC Chat은 MLC의 Android 문서에서 APK로 내려받습니다. Maid는 주로 F-Droid에 있습니다. Ollama via Termux는 F-Droid의 Termux가 필요합니다.',
           '**Android 공유 패널 통합:** 2026년 5월 기준 PocketPal AI와 Layla만 Android 공유 패널 입력을 네이티브로 처리합니다.',
         ],
@@ -7521,13 +7480,11 @@ snippetBlocks: [
         id: 'comparison-table',
         title: '비교 표',
         content:
-          '**토큰 속도는 Samsung Galaxy S25 Ultra(Snapdragon 8 Elite, 12 GB RAM)에서 Q4_K_M 양자화로 Phi-4 Mini를 실행하여 측정되었습니다.** NPU 활용은 앱에 따라 다릅니다 — MLC Chat은 2026년 5월 기준 검증된 Hexagon NPU 지원을 가진 유일한 앱입니다.',
-                  image: '/images/best-local-llm-apps-android-2026-speed-comparison-hero-ko.webp',
-          imageCaption: 'MLC Chat는 Snapdragon Hexagon NPU를 통해 Phi-4 Mini에서 22 tok/sec를 기록하며, 테스트한 6개 안드로이드 앱 중 가장 빠릅니다.',
+          '**토큰 속도는 Samsung Galaxy S25 Ultra(Snapdragon 8 Elite, 12 GB RAM)에서 Q4_K_M 양자화로 Phi-4 Mini를 실행하여 측정되었습니다.** 6개 앱 모두 NPU를 사용하지 않습니다. MLC의 Android 문서는 MLC Chat이 GPU에서 실행된다고 설명합니다.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '저희 S25 Ultra 테스트에서 MLC Chat은 Snapdragon의 Hexagon NPU 지원 덕분에 Android 로컬 LLM 속도에서 선두를 차지했습니다 — Galaxy S25 Ultra에서 Phi-4 Mini 기준 ~22 tok/s, Qwen3 1.7B 기준 ~40 tok/s를 달성하며, 동일 하드웨어의 CPU 전용 대안보다 2–3배 빨랐으나, Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다.',
+            text: '저희 S25 Ultra 테스트에서 MLC Chat은 Snapdragon GPU 실행 덕분에 Android 로컬 LLM 속도에서 선두를 차지했습니다 — Galaxy S25 Ultra에서 Phi-4 Mini 기준 ~22 tok/s, Qwen3 1.7B 기준 ~40 tok/s를 달성하며, Phi-4 Mini에서는 동일 하드웨어의 CPU 전용 앱 대비 약 1.6–2.2배 속도였으나, Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다.',
           },
           {
             type: 'plain-terms',
@@ -7538,14 +7495,14 @@ snippetBlocks: [
         rows: [
           {
             '앱': '[MLC Chat](https://llm.mlc.ai)',
-            'tok/s(S25 Ultra, Phi-4 Mini)': '~22 tok/s(NPU 경로)',
-            'NPU 지원': '예 — Snapdragon 8 Elite에서 Hexagon NPU',
+            'tok/s(S25 Ultra, Phi-4 Mini)': '~22 tok/s(GPU)',
+            'NPU 지원': '아니오(GPU)',
             '최적 사용 사례': 'Snapdragon 스마트폰에서 속도를 우선시하는 사용자',
           },
           {
             '앱': '[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)',
             'tok/s(S25 Ultra, Phi-4 Mini)': '~18 tok/s(GPU Vulkan)',
-            'NPU 지원': '부분 — GPU Vulkan, 전용 NPU 경로 없음',
+            'NPU 지원': '아니오(Vulkan GPU)',
             '최적 사용 사례': '오픈소스/F-Droid 사용자, 전체 GGUF 접근',
           },
           {
@@ -7569,7 +7526,7 @@ snippetBlocks: [
           {
             '앱': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)',
             'tok/s(S25 Ultra, Phi-4 Mini)': '~16 tok/s(CPU/Vulkan)',
-            'NPU 지원': '부분 — 지원 기기에서 GPU Vulkan',
+            'NPU 지원': '아니오(Vulkan GPU)',
             '최적 사용 사례': '대부분의 사용자 — 최고의 인터페이스 + 전체 GGUF 생태계',
           },
           {
@@ -7600,7 +7557,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'tip',
-            text: 'Pixel 9 Pro(Tensor G5)에서는 MLC Chat이 1위 자리를 내려놓습니다 — 6개 앱 모두 거기서 CPU 전용으로 실행되며, PocketPal AI와 Maid가 인터페이스 품질로 두각을 나타냅니다. Tensor G5에서는 타사 추론 앱에 대한 NPU 이점이 완전히 사라집니다.',
+            text: 'Pixel 9 Pro(Tensor G4)에서는 MLC Chat이 1위 자리를 내려놓습니다 — 6개 앱 모두 거기서 CPU 전용으로 실행되며, PocketPal AI와 Maid가 인터페이스 품질로 두각을 나타냅니다. 저희 수치에서 MLC Chat의 속도 우위는 Tensor G4에는 적용되지 않습니다.',
           },
           {
             type: 'warning',
@@ -7621,8 +7578,8 @@ snippetBlocks: [
         ],
         items: [
           '**Snapdragon 8 Elite 스마트폰(S25 Ultra, OnePlus 13):** 2024년 9월 이후 업데이트가 없는 APK를 직접 설치할 수 있는 경우에만 MLC Chat으로 시작하고, 그렇지 않으면 PocketPal AI로 시작하십시오. MLC Chat 라이브러리에 없는 모델이 필요하다면 PocketPal AI를 두 번째 앱으로 추가하십시오 — Vulkan 가속 추론으로 전체 GGUF 생태계를 커버합니다.',
-          '**Pixel 9 Pro(Tensor G5):** NPU 이점이 사라집니다 — PocketPal AI가 인터페이스 품질과 모델 폭으로 최고의 선택입니다. MLC Chat은 Tensor G5에서 CPU 전용으로 전환되어 속도 이점을 잃습니다.',
-          '**모든 Android, 커스터마이징 우선:** Ollama via Termux + 채팅 프론트엔드(Alpaca, Chrome의 Open WebUI)가 가장 유능한 설정입니다. 약 30분의 터미널 작업이 필요하지만 OpenAI 호환 API 접근, 도구 사용, 전체 Ollama 모델 라이브러리를 제공합니다.',
+          '**Pixel 9 Pro(Tensor G4):** MLC Chat의 속도 우위가 사라집니다 — PocketPal AI가 인터페이스 품질과 모델 폭으로 최고의 선택입니다. MLC Chat은 Tensor G4에서 CPU 전용으로 전환되어 속도 이점을 잃습니다.',
+          '**모든 Android, 커스터마이징 우선:** Ollama via Termux + 로컬 Ollama 서버에 연결하는 채팅 프론트엔드가 가장 유능한 설정입니다. 약 30분의 터미널 작업이 필요하지만 OpenAI 호환 API 접근, 도구 사용, 전체 Ollama 모델 라이브러리를 제공합니다.',
           '**Google 없는 스마트폰/프라이버시:** F-Droid의 Maid. GrapheneOS, CalyxOS, 기타 Google 없는 빌드에서 작동합니다. Play Services 의존 없음.',
           '**문서, 편집 가능한 메모리, 또는 아이가 휴대폰을 쓰는 경우:** MemoryAI(벤치마크 이후 추가, 여기서는 측정하지 않음). 무료이며 오프라인으로 동작하고 PIN 잠금 키즈 모드를 갖췄습니다. 스토어에는 RAM 4GB 이상으로 표기되어 있습니다.',
           '**로컬 모델과 클라우드 엔드포인트를 유료 앱 하나에서:** Laria(벤치마크 이후 추가, 여기서는 측정하지 않음). 먼저 콘텐츠와 연령 등급 안내를 읽어 보세요.',
@@ -7642,13 +7599,11 @@ snippetBlocks: [
         id: 'chipsets',
         title: '칩셋 비교: Snapdragon vs MediaTek vs Tensor',
         content:
-          '**Snapdragon 8 Elite는 2026년 Android에서 로컬 LLM 추론을 위해 가장 유능한 칩셋입니다 — Hexagon NPU는 MLC Chat에서 검증된 지원을 받는 유일한 모바일 NPU입니다.** Tensor G5와 MediaTek Dimensity 9400은 6개 앱 모두를 CPU 전용 또는 GPU Vulkan 모드로만 실행합니다.',
-                  image: '/images/best-local-llm-apps-android-2026-chipset-npu-hero-ko.webp',
-          imageCaption: 'Snapdragon 8 Elite의 개방된 Hexagon NPU는 Phi-4 Mini를 22 tok/sec로 구동하며, Tensor G5의 CPU 전용 경로는 10-18에 그칩니다.',
+          '**Snapdragon 8 Elite는 2026년 Android에서 로컬 LLM 추론을 위해 가장 유능한 칩셋입니다 — 이 칩의 GPU에서 실행한 MLC Chat이 저희 테스트에서 가장 빠른 결과를 냈습니다.** Tensor G4와 MediaTek Dimensity 9400은 6개 앱 모두를 CPU 전용 또는 GPU Vulkan 모드로만 실행합니다.',
 snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Snapdragon 8 Elite의 Hexagon NPU는 2026년 Android에서 CPU 전용 실행보다 2–3배 빠른 추론을 제공합니다. 단, MLC Chat만이 이 이점을 노출하며 — 다른 모든 앱은 모든 칩셋에서 CPU 또는 GPU Vulkan으로 폴백합니다.',
+            text: 'Snapdragon 8 Elite에서 GPU로 실행한 MLC Chat은 Phi-4 Mini에서 CPU 전용 앱의 약 1.6–2.2배 속도를 냈습니다. 6개 앱 모두 NPU를 사용하지 않습니다.',
           },
         ],
         columns: ['칩셋', '탑재 기기', '타사 앱용 NPU', '최선의 추론 경로', 'Phi-4 Mini 속도(추정)'],
@@ -7656,16 +7611,16 @@ snippetBlocks: [
           {
             '칩셋': 'Snapdragon 8 Elite',
             '탑재 기기': 'Galaxy S25 시리즈, OnePlus 13, Xiaomi 15 Pro',
-            '타사 앱용 NPU': '예 — MLCC를 통한 Hexagon NPU(MLC Chat 전용)',
-            '최선의 추론 경로': 'Hexagon NPU(MLC Chat) 또는 GPU Vulkan(Maid, PocketPal)',
-            'Phi-4 Mini 속도(추정)': '~22 tok/s(NPU) / ~16–18 tok/s(Vulkan)',
+            '타사 앱용 NPU': '6개 앱에서 사용하지 않음',
+            '최선의 추론 경로': 'GPU(MLC Chat) 또는 GPU Vulkan(Maid, PocketPal)',
+            'Phi-4 Mini 속도(추정)': '~22 tok/s(MLC Chat, GPU) / ~16–18 tok/s(Vulkan)',
           },
           {
-            '칩셋': 'Google Tensor G5',
+            '칩셋': 'Google Tensor G4',
             '탑재 기기': 'Pixel 9 시리즈',
             '타사 앱용 NPU': '아니오 — Google이 자사 앱을 위해 NPU 예약',
             '최선의 추론 경로': 'CPU(모든 앱이 CPU 전용으로 실행)',
-            'Phi-4 Mini 속도(추정)': '~12–15 tok/s(CPU)',
+            'Phi-4 Mini 속도(추정)': '~10–18 tok/s(CPU)',
           },
           {
             '칩셋': 'MediaTek Dimensity 9400',
@@ -7677,7 +7632,7 @@ snippetBlocks: [
           {
             '칩셋': 'Snapdragon 8 Gen 3',
             '탑재 기기': 'Galaxy S24 시리즈, OnePlus 12',
-            '타사 앱용 NPU': '부분 — 이전 세대 Hexagon, MLC Chat에서 제한적 지원',
+            '타사 앱용 NPU': '6개 앱에서 사용하지 않음',
             '최선의 추론 경로': 'GPU Vulkan 또는 CPU',
             'Phi-4 Mini 속도(추정)': '~12–15 tok/s(Vulkan)',
           },
@@ -7685,7 +7640,7 @@ snippetBlocks: [
         callouts: [
           {
             type: 'warning',
-            text: 'Google의 Tensor G5 NPU가 로컬 LLM 앱에 도움이 된다고 가정하지 마십시오. Google의 NPU는 자사 ML 서비스(Google 번역, 녹음기, 사진 처리)를 위해 예약되어 있습니다. 이 가이드의 6개 앱을 포함한 타사 추론 앱은 모든 Pixel 스마트폰에서 CPU 전용으로 실행됩니다. Pixel 9 Pro의 16 GB RAM이 실제 이점입니다 — 더 빠른 추론이 아니라 더 큰 모델을 위한 더 많은 공간.',
+            text: 'Google의 Tensor G4 NPU가 로컬 LLM 앱에 도움이 된다고 가정하지 마십시오. Google의 NPU는 자사 ML 서비스(Google 번역, 녹음기, 사진 처리)를 위해 예약되어 있습니다. 이 가이드의 6개 앱을 포함한 타사 추론 앱은 모든 Pixel 스마트폰에서 CPU 전용으로 실행됩니다. Pixel 9 Pro의 16 GB RAM이 실제 이점입니다 — 더 빠른 추론이 아니라 더 큰 모델을 위한 더 많은 공간.',
           },
           {
             type: 'tip',
@@ -7697,10 +7652,10 @@ snippetBlocks: [
         id: 'mlc-chat',
         title: 'MLC Chat',
         content:
-          '**⚠️ 경고: MLC Chat 앱은 2024년 9월 26일 이후(1년 이상 전) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서는 Google Play가 아니라 APK로만 제공합니다.** **MLC Chat(Machine Learning Compilation Chat)은 저희 Snapdragon 8 Elite 테스트에서 Android용 가장 빠른 로컬 LLM 앱이었습니다.** MLC AI 팀이 개발했으며, MLCC 프레임워크를 사용하여 Snapdragon의 Hexagon NPU를 직접 대상으로 모델을 컴파일합니다 — llama.cpp 또는 일반 Vulkan 백엔드를 사용하는 앱에서는 불가능한 최적화 경로입니다.',
+          '**⚠️ 경고: MLC Chat 앱은 2024년 9월 26일 이후(2년 이상 전) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서는 Google Play가 아니라 APK로만 제공합니다.** **MLC Chat(Machine Learning Compilation Chat)은 저희 Snapdragon 8 Elite 테스트에서 Android용 가장 빠른 로컬 LLM 앱이었습니다.** MLC AI 팀이 개발했으며, MLCC 프레임워크를 사용하여 모델을 컴파일해 휴대폰 GPU에서 실행합니다. Android 문서에는 NPU 사용에 대한 설명이 없습니다.',
         items: [
           '**모델 라이브러리:** 엄선됨 — MLC Chat은 모바일 최적화 사전 컴파일 모델 세트를 포함합니다(Qwen3 1.7B, Phi-4 Mini, Gemma 3 1B, Llama 3.2 1B). 커스텀 모델 가져오기는 가능하지만 MLC 컴파일 도구 체인이 필요합니다 — 원클릭 프로세스가 아닙니다.',
-          '**NPU 활용:** Snapdragon 8 Elite(Galaxy S25 Ultra, OnePlus 13)에서 Hexagon NPU 지원 검증됨. S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s, Phi-4 Mini 기준 ~22 tok/s로 측정됨 — 동일 하드웨어에서 CPU 전용 ~12–16 tok/s 대비.',
+          '**GPU 활용:** MLC의 Android 문서에 따르면 모바일 GPU에서 실행됩니다. 문서화된 NPU 경로는 없습니다. S25 Ultra에서 Qwen3 1.7B 기준 ~40 tok/s, Phi-4 Mini 기준 ~22 tok/s로 측정됨 — 동일 하드웨어에서 CPU 전용 ~8–16 tok/s 대비.',
           '**인터페이스 품질:** 깔끔하고 기능적이며 미니멀함. 채팅 인터페이스만 — 시스템 프롬프트 편집기 없음, 캐릭터 카드 없음, 다중 모델 전환 없음. 집중된 채팅 작업에 적합하며 고급 사용자 설정에는 적합하지 않습니다.',
           '**Android 공유 패널:** 2026년 5월 기준 지원되지 않습니다. 표준 공유 패널을 통해 다른 앱에서 텍스트를 받을 수 없습니다.',
           '**오프라인 신뢰성:** 우수함. 모델이 컴파일되고 캐시되면 MLC Chat은 채팅에 네트워크 연결이 필요하지 않습니다. 백그라운드 프로세스는 일부 llama.cpp 기반 앱에 비해 안정적입니다.',
@@ -7721,7 +7676,7 @@ snippetBlocks: [
           '**Maid는 F-Droid 우선 배포 방식의 완전한 오픈소스 Android 로컬 LLM 앱입니다 — Flutter로 빌드되었으며, llama.cpp를 추론 백엔드로 사용하고, Google Play 의존 없이 배포됩니다.** 파일 관리자에서 직접 GGUF 가져오기, 지원 기기에서 GPU Vulkan 가속, Google 없는 Android 버전(GrapheneOS, CalyxOS)에서 작동을 지원합니다.',
         items: [
           '**모델 라이브러리:** 제한 없음. 모든 GGUF 모델 파일을 Android 파일 관리자 또는 URL 다운로드로 가져올 수 있습니다. Hugging Face나 앱 엄선 라이브러리에 없는 모델도 포함됩니다.',
-          '**NPU 활용:** 지원 기기에서 GPU Vulkan 경로 — 전용 NPU 없음. Snapdragon 8 Elite에서 Vulkan은 Phi-4 Mini 기준 ~18 tok/s를 제공합니다 — MLC Chat의 NPU 경로 ~22 tok/s 대비. Hexagon NPU 접근 없음.',
+          '**NPU 활용:** 지원 기기에서 GPU Vulkan 경로 — NPU 아님. Snapdragon 8 Elite에서 Vulkan은 Phi-4 Mini 기준 ~18 tok/s를 제공합니다 — MLC Chat의 ~22 tok/s 대비.',
           '**인터페이스 품질:** 기능적이지만 PocketPal AI나 Layla보다 덜 세련됨. 시스템 프롬프트 편집기, 온도 조절, 기본 채팅 기록 관리 있음. 캐릭터 카드 지원은 제한적.',
           '**Android 공유 패널:** 2026년 5월 기준 지원되지 않습니다.',
           '**오프라인 신뢰성:** 우수 — llama.cpp 기반 추론은 안정적입니다. 제조사 ROM(Samsung, OnePlus)의 백그라운드 제한은 여전히 적용됩니다.',
@@ -7742,7 +7697,7 @@ snippetBlocks: [
           '**Layla는 Android 로컬 LLM 앱 중 초보자에게 가장 접근하기 쉬운 앱입니다 — 엄선된 다운로드 흐름 뒤에 모델 관리를 추상화하고, 터미널이 필요 없으며, 추론 설정을 노출하지 않고 세련된 채팅 인터페이스를 제공합니다.** 트레이드오프는 더 작은 모델 선택과 CPU 전용 추론입니다.',
         items: [
           '**모델 라이브러리:** 엄선됨, 더 작은 세트. Layla는 관리형 다운로드 경험을 제공합니다 — 앱 내 라이브러리에서 모델을 선택하면 자동으로 다운로드되고 설정됩니다. 커스텀 GGUF 가져오기는 주요 기능이 아닙니다.',
-          '**NPU 활용:** CPU 전용 경로 — GPU Vulkan이나 Hexagon NPU 없음. 이로 인해 Layla는 Snapdragon 8 Elite에서 6개 중 가장 느립니다(Phi-4 Mini 기준 ~14 tok/s). 단, 모든 Android 칩셋에서 일관됩니다.',
+          '**NPU 활용:** CPU 전용 경로 — GPU나 NPU를 쓰지 않습니다. 이 때문에 Layla는 Snapdragon 8 Elite에서 GPU를 쓰는 앱보다 느리지만(Phi-4 Mini 기준 ~14 tok/s) Private AI와 Ollama보다는 빠릅니다. 단, 모든 Android 칩셋에서 일관됩니다.',
           '**인터페이스 품질:** 6개 앱 중 처음 사용자에게 가장 높음. 명확한 대화 관리, 설정 오버헤드 없음, 원활한 모델 전환이 있는 채팅 중심 인터페이스.',
           '**Android 공유 패널:** 지원됨 — Layla는 Android 공유 패널을 통해 다른 앱에서 텍스트를 받을 수 있으며, 이 가이드에서 표준 Android 공유 흐름에 통합된 두 앱 중 하나입니다.',
           '**오프라인 신뢰성:** 양호. 모델 다운로드 후 완전히 오프라인. 로컬 서버 프로세스를 실행하지 않기 때문에 백그라운드 종료에 덜 취약합니다(Ollama via Termux와 달리).',
@@ -7771,11 +7726,11 @@ snippetBlocks: [
         ],
         items: [
           '**모델 라이브러리:** 무제한 — `ollama pull [모델명]`을 통해 전체 Ollama 모델 라이브러리 사용 가능. 이 가이드의 앱 중 가장 넓은 모델 접근.',
-          '**NPU 활용:** 표준 Ollama ARM64 빌드에서 CPU 전용. 2026년 5월 기준 표준 Termux 설정에서 GPU Vulkan 또는 Hexagon NPU 지원 없음. 이로 인해 Ollama는 원시 tok/s에서 가장 느립니다(S25 Ultra에서 Phi-4 Mini 기준 ~10 tok/s).',
+          '**NPU 활용:** 표준 Ollama ARM64 빌드에서 CPU 전용. 2026년 5월 기준 표준 Termux 설정에서 GPU Vulkan 또는 NPU 지원 없음. 이로 인해 Ollama는 원시 tok/s에서 가장 느립니다(S25 Ultra에서 Phi-4 Mini 기준 ~10 tok/s).',
           '**도구 사용 및 함수 호출:** 지원됨 — Android의 Ollama는 데스크톱과 동일한 방식으로 도구 사용을 처리합니다. 도구 사용 가능 프론트엔드를 localhost:11434에 연결하십시오.',
           '**Android 공유 패널:** 직접 지원되지 않습니다. 해결책: Termux:Widget 단축키를 사용하여 클립보드 내용을 `ollama run [모델]`에 보내십시오.',
           '**백그라운드 신뢰성:** 배터리 최적화 화이트리스트 없이는 Samsung과 OnePlus에서 문제 있음. Termux:Widget 단축키를 `ollama serve`용으로 만들고 최근 앱 트레이에 Termux를 고정하십시오. Samsung One UI는 Termux에 대해 "절전 모드 앱"을 명시적으로 비활성화해야 합니다.',
-          '**설치 경로:** F-Droid에서 Termux, 그 후 curl을 통한 Ollama 설치 스크립트.',
+          '**설치 경로:** F-Droid에서 Termux, 그 후 `pkg install ollama`.',
         ],
         callouts: [
           {
@@ -7816,7 +7771,7 @@ snippetBlocks: [
           '**PocketPal AI는 2026년 대부분의 사용자에게 Android용 최고의 전반적 로컬 LLM 앱입니다.** 전체 GGUF 모델 생태계(Hugging Face의 모든 모델), GPU Vulkan 가속, 6개 앱 중 가장 세련된 모바일 네이티브 인터페이스, Android 공유 패널 직접 지원, 올바른 Android 스토리지 처리를 결합합니다 — 이 가이드의 다른 어떤 앱도 이 조합을 갖추지 못했습니다.',
         items: [
           '**모델 라이브러리:** 전체 GGUF 생태계 — 앱 내에서 직접 Hugging Face에서 탐색 및 다운로드, 또는 로컬 GGUF 파일 가져오기. Maid와 동일한 폭을 커버하되 엄선된 검색 인터페이스 추가.',
-          '**NPU 활용:** 지원 기기에서 GPU Vulkan 경로. Snapdragon 8 Elite에서 Phi-4 Mini 기준 ~16 tok/s 제공 — MLC Chat의 NPU 경로(~22 tok/s) 대비 뒤지지만 동일 기기의 모든 CPU 전용 앱보다 앞섭니다.',
+          '**NPU 활용:** 지원 기기에서 GPU Vulkan 경로. Snapdragon 8 Elite에서 Phi-4 Mini 기준 ~16 tok/s 제공 — MLC Chat(~22 tok/s) 대비 뒤지지만 동일 기기의 모든 CPU 전용 앱보다 앞섭니다.',
           '**인터페이스 품질:** 6개 앱 중 최고의 모바일 네이티브 인터페이스. 제스처 탐색, 대화 관리, 시스템 프롬프트 편집기, 모델 벤치마킹, 모델별 설정 패널. React Native + llama.rn으로 빌드됨.',
           '**Android 공유 패널:** 지원됨 — PocketPal AI와 Layla는 이 가이드에서 Android 공유 패널에 통합된 유일한 두 앱입니다. 모든 앱에서 텍스트 선택 → 공유 → PocketPal AI.',
           '**오프라인 신뢰성:** 우수함. 백그라운드 서버 프로세스 없음(Ollama via Termux와 달리) — 추론이 프로세스 내에서 실행되어 서버 기반 접근을 괴롭히는 Android 백그라운드 종료 문제를 피합니다.',
@@ -7951,7 +7906,7 @@ snippetBlocks: [
           '**Prefy는 Mac·Windows·Linux 앱과 함께 Android 버전을 서명된 APK 또는 Chrome 웹 앱으로 제공하는 멀티 모델 에이전트 작업 공간입니다.** 주요 비교 이후에 추가되어 비교표에 없으며 저희 테스트 대상도 아니었습니다.',
         items: [
           '**기능:** 개발사는 에이전트들이 편집 가능한 하나의 메모리, 40개 이상의 커넥터, 전송·예약·결제 전 승인 단계를 공유하며 데스크톱 앱 및 Telegram 봇과 동기화된다고 설명합니다. 이 중 어느 것도 확인하지 않았습니다.',
-          '**모델:** 휴대폰 앱은 작업 공간의 클라이언트입니다. 개발사는 제공업체로 Claude, Codex, Gemini, Grok, Cursor, 로컬 Ollama를 꼽고 Ollama는 데스크톱과 Linux 구성에서 설명하므로, 휴대폰 자체에서 모델을 실행하는 방법은 문서화되어 있지 않습니다.',
+          '**모델:** 휴대폰 앱은 작업 공간의 클라이언트입니다. 개발사는 제공업체로 Claude, Codex, Gemini, Grok, Cursor(Grok Build로 개칭), 로컬 Ollama를 꼽고 Ollama는 데스크톱과 Linux 구성에서 설명하므로, 휴대폰 자체에서 모델을 실행하는 방법은 문서화되어 있지 않습니다.',
           '**요구 사항과 가격:** 개발사에 따르면 Android 11 이상(패키지 com.prefy.app). Prefy는 시작 메시지 100개가 포함된 비공개 베타이며, 공개 가격은 베타 종료 후 발표됩니다.',
           '**개인정보와 라이선스:** 개인정보 처리방침은 에스토니아의 Dear Innovations OÜ를 명시하고 프롬프트가 선택한 AI 제공업체로 전달된다고 밝힙니다. 앱의 공개 소스 코드는 찾지 못했습니다(GitHub의 MIT 저장소에는 참고 문서가 있습니다). 로컬 모델용 프롬프트가 Prefy 서버를 거치는지는 명시되어 있지 않습니다.',
           '**설치 경로:** prefy.com/download/android의 서명된 APK 또는 cloud.prefy.com의 웹 앱. 다운로드 페이지에는 Google Play 등록 정보 링크가 없습니다. 변경 내역의 최신 항목은 2026년 12월 13일자입니다.',
@@ -8179,10 +8134,10 @@ snippetBlocks: [
         title: '흔한 실수',
         content: '**Android에서 로컬 LLM 앱의 대부분의 실패는 피할 수 있는 네 가지 실수에서 비롯됩니다.**',
         items: [
-          '**Play Store에서 Termux 설치.** Play Store 버전의 Termux는 오래되었습니다(Termux는 2020년에 업데이트를 중단했습니다). 현재 유지 관리되는 빌드는 F-Droid에 있습니다. `pkg install curl`과 Ollama 설치 스크립트는 Play Store 버전의 Termux에서 실패합니다.',
-          '**Pixel 스마트폰에서 NPU 속도 기대.** Google의 Tensor G5 NPU는 타사 앱에서 접근 불가합니다. 6개 앱 모두 모든 Pixel 모델에서 CPU 전용으로 실행됩니다. MLC Chat의 NPU 이점은 Snapdragon 8 Elite에서만 적용되며 Pixel로는 이전되지 않습니다.',
+          '**Play Store에서 Termux 설치.** Play Store 버전의 Termux는 오래되었습니다(Termux는 2020년에 업데이트를 중단했습니다). 현재 유지 관리되는 빌드는 F-Droid에 있습니다. `pkg install curl`과 `pkg install ollama`는 Play Store 버전의 Termux에서 실패합니다.',
+          '**Pixel 스마트폰에서 Snapdragon 속도 기대.** Google의 Tensor G4 NPU는 타사 앱에서 접근 불가합니다. 6개 앱 모두 모든 Pixel 모델에서 CPU 전용으로 실행됩니다. MLC Chat의 속도 우위는 Snapdragon 8 Elite에서 측정한 것이며 Pixel에는 적용되지 않습니다.',
           '**Samsung에서 배터리 최적화 화이트리스트 건너뜀.** Galaxy 스마트폰은 백그라운드 프로세스를 공격적으로 종료합니다. 90초 이상 지속되는 생성은 Termux나 LLM 앱이 명시적으로 화이트리스트에 없으면 백그라운드 종료 정책에 의해 중단될 가능성이 높습니다.',
-          '**기기에 비해 너무 큰 모델 다운로드.** 7B Q4_K_M 모델(~4.7 GB)은 ~6 GB의 사용 가능 RAM이 필요합니다. 시스템 오버헤드가 있는 12 GB 스마트폰에서는 빡빡합니다. 8 GB 스마트폰에서는 생성 도중 OOM으로 앱이 충돌합니다. 8–10 GB 기기에는 Phi-4 Mini(3.8B, ~2.7 GB), 그 이하에는 Qwen3 1.7B(~1.1 GB)를 사용하십시오.',
+          '**기기에 비해 너무 큰 모델 다운로드.** 7B Q4_K_M 모델(~4.7 GB)은 ~6 GB의 사용 가능 RAM이 필요합니다. 시스템 오버헤드가 있는 12 GB 스마트폰에서는 빡빡합니다. 8 GB 스마트폰에서는 생성 도중 OOM으로 앱이 충돌합니다. 10–12 GB 기기에는 Phi-4 Mini(3.8B, ~2.7 GB)를 사용하십시오. 8 GB에서는 빠듯하므로 8 GB 이하에서는 Qwen3 1.7B(~1.1 GB)를 사용하십시오.',
           '**다운로드 폴더의 스토리지가 접근 가능하다고 가정.** 대부분의 로컬 LLM 앱은 앱 프라이빗 스토리지(`/data/user/0/[앱패키지]/`)에 모델 파일을 저장하는데, 이는 루트 없이 파일 관리자에서 탐색할 수 없습니다. GGUF를 다운로드 폴더에 다운로드하고 앱이 찾을 것이라 기대한다면 찾지 못할 것입니다 — 앱의 내장 가져오기 기능을 사용하거나 설정에서 올바른 경로를 가리키십시오.',
           '**두 추론 앱을 동시에 실행.** 각 앱은 모델을 RAM에 로드합니다. 12 GB 스마트폰에서 두 개의 3B 모델은 운영 체제에 ~5 GB를 남겨 종료를 유발합니다. MLC Chat과 PocketPal AI를 모두 사용한다면 다른 앱을 열기 전에 하나를 닫으십시오.',
         ],
@@ -8196,9 +8151,9 @@ snippetBlocks: [
           'PocketPal AI GitHub — [github.com/a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)',
           'Ollama 공식 문서 — [ollama.com](https://ollama.com)',
           'Termux 공식 문서 — [wiki.termux.com](https://wiki.termux.com)',
-          'Snapdragon 8 Elite Hexagon NPU 기술 문서 — Qualcomm Developer Network',
+          'Snapdragon 8 Elite 기술 문서 — Qualcomm Developer Network',
           'MediaTek Dimensity 9400 APU 사양 — MediaTek 제품 페이지',
-          'Google Tensor G5 칩 개요 — Google 하드웨어 문서',
+          'Google Tensor G4 칩 개요 — Google 하드웨어 문서',
           'Android 배터리 최적화 및 백그라운드 프로세스 제한 — Android 개발자 문서',
         ],
       },
@@ -8208,15 +8163,15 @@ snippetBlocks: [
         faqs: [
           {
             q: 'Pixel 9 Pro에서 7B 모델을 실행할 수 있습니까?',
-            a: '예, Pixel 9 Pro에는 16 GB RAM이 있습니다 — 7B Q4_K_M 모델(~4.7 GB 모델 가중치)을 시스템 RAM이 남은 상태로 실행하기에 충분합니다. 해당 크기에서 속도는 ~8–10 tok/s입니다(Tensor G5에서 CPU 전용). 이 사용 사례에는 PocketPal AI나 Maid를 7B GGUF와 함께 사용하십시오. Pixel 9 Pro에서 실시간 대화 속도를 원한다면 Phi-4 Mini(3.8B, ~14 tok/s)를 고수하십시오.',
+            a: '예, Pixel 9 Pro에는 16 GB RAM이 있습니다 — 7B Q4_K_M 모델(~4.7 GB 모델 가중치)을 시스템 RAM이 남은 상태로 실행하기에 충분합니다. 해당 크기에서 속도는 ~8–10 tok/s입니다(Tensor G4에서 CPU 전용). 이 사용 사례에는 PocketPal AI나 Maid를 7B GGUF와 함께 사용하십시오. Pixel 9 Pro에서 실시간 대화 속도를 원한다면 Phi-4 Mini(3.8B, ~10–18 tok/s)를 고수하십시오.',
           },
           {
             q: '이 앱들이 Snapdragon NPU를 사용합니까?',
-            a: 'MLC Chat만 Snapdragon NPU를 사용하며, Snapdragon 8 Elite 기기(Galaxy S25 시리즈, OnePlus 13)에서만 Hexagon NPU를 사용합니다. 다른 5개 앱은 CPU 또는 GPU Vulkan을 사용합니다. Hexagon NPU는 동일 기기의 CPU 경로 대비 MLC Chat에서 2–3배 빠른 추론을 제공합니다.',
+            a: '아니오. 여기서 다루는 6개 앱은 모두 NPU를 사용하지 않습니다. MLC Chat은 모바일 GPU에서 실행되고(MLC의 Android 문서 기준), Maid와 PocketPal AI는 Vulkan GPU 또는 CPU를, 나머지는 CPU를 사용합니다.',
           },
           {
             q: 'Samsung Galaxy S22에서 로컬 AI를 실행할 수 있습니까?',
-            a: '예, 8 GB RAM 변형에서 가능합니다. Galaxy S22는 Snapdragon 8 Gen 1(또는 일부 지역에서 Exynos 2200)을 실행합니다. PocketPal AI와 Maid는 Qwen3 1.7B 또는 SmolLM2 1.7B와 함께 ~8–12 tok/s로 작동합니다. Phi-4 Mini(3.8B)는 8 GB RAM에서 가능하지만 빡빡합니다 — 먼저 다른 모든 앱을 닫으십시오. MLC Chat의 NPU 경로는 Snapdragon 8 Gen 1에서 검증되지 않았습니다.',
+            a: '예, 8 GB RAM 변형에서 가능합니다. Galaxy S22는 Snapdragon 8 Gen 1(또는 일부 지역에서 Exynos 2200)을 실행합니다. PocketPal AI와 Maid는 Qwen3 1.7B 또는 SmolLM2 1.7B와 함께 ~8–12 tok/s로 작동합니다. Phi-4 Mini(3.8B)는 8 GB RAM에서 가능하지만 빡빡합니다 — 먼저 다른 모든 앱을 닫으십시오. MLC의 데모 APK는 Snapdragon 8 Gen 2용으로 빌드되어, MLC Chat은 Snapdragon 8 Gen 1에서 검증되지 않았습니다.',
           },
           {
             q: '로컬 AI를 위해 스마트폰을 루팅해야 합니까?',
@@ -8244,7 +8199,7 @@ snippetBlocks: [
           },
           {
             q: '여러 모델을 동시에 실행할 수 있습니까?',
-            a: '두 모델과 Android 운영 체제 오버헤드를 위한 충분한 RAM이 기기에 있는 경우에만 가능합니다. Pixel 9 Pro(16 GB)에서: 두 개의 Phi-4 Mini 모델(각 2.7 GB)은 운영 체제에 ~10 GB를 남겨줍니다 — 기술적으로 가능하지만 매우 빡빡합니다. 실제로는 다른 앱을 열기 전에 한 앱을 닫으십시오. Ollama via Termux는 단일 `ollama serve` 프로세스로 모델 전환을 지원하며, 한 번에 하나의 모델을 로드합니다.',
+            a: '두 모델과 Android 운영 체제 오버헤드를 위한 충분한 RAM이 기기에 있는 경우에만 가능합니다. Pixel 9 Pro(16 GB)에서: 두 개의 Phi-4 Mini 모델(각 2.7 GB)은 Android와 다른 앱에 약 10 GB가 남으므로 들어가지만, Android가 백그라운드 앱을 종료할 수는 있습니다. 실제로는 다른 앱을 열기 전에 한 앱을 닫으십시오. Ollama via Termux는 단일 `ollama serve` 프로세스로 모델 전환을 지원하며, 한 번에 하나의 모델을 로드합니다.',
           },
           {
             q: '이 앱 중 iPhone에서도 작동하는 것이 있습니까?',

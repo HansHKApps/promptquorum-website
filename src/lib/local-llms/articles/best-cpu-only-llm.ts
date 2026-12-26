@@ -66,7 +66,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           answer: 'はい。ここで比較したモデルのうち、**Phi-4 Mini**（3.8B、ファイル 2.5 GB）が CPU のみで使える総合的な最有力候補で、デュアルチャネルの DDR4/DDR5 RAM で推定 15～32 トークン/秒、8～16 GB でのリアルタイムチャットやコーディング支援に十分です。**Qwen3 8B**（Q4_K_M、5.2 GB）は 16 GB RAM 向けの品質重視の選択肢で、推定 8～15 トークン/秒です。速度は PromptQuorum がメモリ帯域から導いた推定値であり、実験室での測定値ではありません。',
           bullets: [
             'Phi-4 Mini（3.8B、ファイル 2.5 GB）— 総合的な最有力候補、デュアルチャネル DDR4/DDR5 で推定 15～32 トークン/秒',
-            'Llama 3.2 3B（ファイル 2.0 GB）— ここで最小のファイル、デュアルチャネル RAM で推定 18～30 トークン/秒',
+            'Llama 3.2 3B（ファイル 2.0 GB）— ここで最小のファイル、デュアルチャネル RAM で推定 19～45 トークン/秒',
             'Gemma 4 E2B（ダウンロード 4.6 GB）— 128K コンテキストと画像入力に対応、ただし Phi-4 Mini よりファイルが大きく推定 8～14 トークン/秒',
             'Qwen3 8B（ファイル 5.2 GB）— 16 GB RAM 向けの品質重視の選択肢、推定 8～15 トークン/秒',
             'CPU のみの実行は `CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1`、`OLLAMA_VULKAN=0`、または llama.cpp の `--n-gpu-layers 0` で強制できます',
@@ -124,11 +124,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'can-cpus-run-llms',
           title: 'Can CPUs Run LLMs?',
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Modern CPUs can run 3B–8B LLMs at an estimated 8–30 tokens per second using Q4_K_M quantization and llama.cpp or Ollama, depending on RAM speed and model size.' },
+            { type: 'one-sentence', text: 'Modern CPUs can run 3B–8B LLMs at an estimated 8–45 tokens per second using Q4_K_M quantization and llama.cpp or Ollama, depending on RAM speed and model size.' },
             { type: 'plain-terms', text: 'Yes. A typical laptop or desktop with enough RAM can run a small AI model locally without a GPU. It will be slower than a GPU, but fast enough for tasks where you are not waiting in real time.' },
           ],
           content: [
-            '**Yes, modern CPUs (for example Intel Core 10th gen or newer, AMD Ryzen 5000 or newer, Apple M-series) can run 3–8B models at an estimated 8–30 tokens/second on dual-channel RAM.** That is typically 5–10× slower than a discrete GPU or more, but it needs no VRAM. A PC with 8–32 GB of system RAM can run models that would otherwise call for a dedicated graphics card.',
+            '**Yes, modern CPUs (for example Intel Core 10th gen or newer, AMD Ryzen 5000 or newer, Apple M-series) can run 3–8B models at an estimated 8–45 tokens/second on dual-channel RAM.** That is typically 5–10× slower than a discrete GPU or more, but it needs no VRAM. A PC with 8–32 GB of system RAM can run models that would otherwise call for a dedicated graphics card.',
             'CPU inference trades speed for accessibility: no GPU driver setup and no VRAM limit, only system RAM. For casual use cases (a chatbot for one user, offline document processing), CPU-only is practical.',
             'Speed is set by memory bandwidth, not clock speed: generating each token reads the whole model file from RAM once, so tokens per second ≈ memory bandwidth ÷ file size (a ceiling; real speed is lower). llama.cpp, which Ollama builds on, also uses CPU vector instructions such as AVX2 or ARM NEON where the processor supports them.',
           ],
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'What are the security risks of CPU-only inference?', a: 'Running locally means prompts do not have to leave your machine, which can remove the transmission step to a cloud API. The remaining risks are those of any local software: keep the operating system patched and the machine physically secured, because sensitive data can still sit unencrypted on disk.' },
             { q: 'Is there a speed difference between Ollama and llama.cpp for CPU inference?', a: 'PromptQuorum has not measured it. Ollama builds on llama.cpp, so both rely on the same kind of CPU optimizations, and any gap comes mainly from thread handling and default settings. Start with Ollama\'s defaults, and use llama.cpp if you need finer-grained flags such as `-t`. Compare the two on your own machine with `ollama run <model> --verbose`.' },
             { q: 'Is CPU-only inference practical on an old laptop with 8–10 GB of RAM?', a: 'Yes, with a small model. Llama 3.2 3B (2.0 GB) or Phi-4 Mini (2.5 GB) fit within 8–10 GB of RAM. On a single-channel DDR4-3200 laptop the ceiling is about 10 tok/s for Phi-4 Mini, so expect an estimated 5–10 tok/s: fine for a lightweight chatbot or batch work, slow for fast back-and-forth chat.' },
-            { q: 'Can CPUs run LLMs?', a: 'Yes. Modern CPUs (for example Intel Core 10th gen or newer, AMD Ryzen 5000 or newer) can run 3–8B models at an estimated 8–30 tok/s on dual-channel RAM, depending on model size. That is typically 5–10× slower than a discrete GPU or more, but it requires no dedicated VRAM.' },
+            { q: 'Can CPUs run LLMs?', a: 'Yes. Modern CPUs (for example Intel Core 10th gen or newer, AMD Ryzen 5000 or newer) can run 3–8B models at an estimated 8–45 tok/s on dual-channel RAM, depending on model size. That is typically 5–10× slower than a discrete GPU or more, but it requires no dedicated VRAM.' },
             { q: 'What is the best CPU-only LLM?', a: 'Among the models compared here, Phi-4 Mini (3.8B, 2.5 GB file) is the best all-round pick at an estimated 15–32 tok/s. For the smallest file, Llama 3.2 3B (2.0 GB, est. 19–45 tok/s). For quality on 16 GB RAM, Qwen3 8B (5.2 GB, est. 8–15 tok/s). Gemma 4 E2B has a 4.6 GB download, so it is not the speed pick.' },
             { q: 'How much RAM do I need for CPU-only inference?', a: 'Use the rule: model file size + about 500 MB overhead, plus more for a long context. Phi-4 Mini (2.5 GB) needs about 3 GB, Llama 3.2 3B (2.0 GB) about 2.5–3 GB, Gemma 4 E2B (4.6 GB) about 5–6 GB, and Qwen3 8B (5.2 GB) about 6 GB.' },
             { q: 'How do I enable CPU-only mode?', a: 'In Ollama, run `ollama run phi4-mini`; it uses the CPU when no supported GPU is found. To force CPU on a machine with a GPU, set `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` or `OLLAMA_VULKAN=0`. In llama.cpp, use `--n-gpu-layers 0`. In LM Studio, set GPU offload to 0 layers. Confirm with `ollama ps`.' },
@@ -331,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: 'Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed',
         description: 'Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-32 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included.',
         url: 'https://www.promptquorum.com/local-llms/best-cpu-only-llm',
-        datePublished: '2026-04-01',
+        datePublished: '2026-05-07',
         dateModified: '2026-12-23',
         inLanguage: 'en',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/', url: 'https://www.promptquorum.com' },
@@ -464,7 +464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Can CPUs run LLMs?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. Modern CPUs (for example Intel Core 10th gen or newer, AMD Ryzen 5000 or newer) can run 3–8B models at an estimated 8–30 tok/s on dual-channel RAM, depending on model size. That is typically 5–10× slower than a discrete GPU or more, but it requires no dedicated VRAM.',
+              'text': 'Yes. Modern CPUs (for example Intel Core 10th gen or newer, AMD Ryzen 5000 or newer) can run 3–8B models at an estimated 8–45 tok/s on dual-channel RAM, depending on model size. That is typically 5–10× slower than a discrete GPU or more, but it requires no dedicated VRAM.',
             },
           },
           {
@@ -593,11 +593,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'can-cpus-run-llms',
           title: '¿Pueden las CPU ejecutar LLM?',
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Las CPU modernas pueden ejecutar LLM de 3B–8B a unos 8–30 tokens por segundo estimados con cuantización Q4_K_M y llama.cpp u Ollama, según la velocidad de la RAM y el tamaño del modelo.' },
+            { type: 'one-sentence', text: 'Las CPU modernas pueden ejecutar LLM de 3B–8B a unos 8–45 tokens por segundo estimados con cuantización Q4_K_M y llama.cpp u Ollama, según la velocidad de la RAM y el tamaño del modelo.' },
             { type: 'plain-terms', text: 'Sí. Una laptop o un PC de escritorio típico con suficiente RAM puede ejecutar localmente un modelo de IA pequeño sin GPU. Será más lento que con una GPU, pero lo bastante rápido para tareas en las que no esperas la respuesta en tiempo real.' },
           ],
           content: [
-            '**Sí, las CPU modernas (por ejemplo Intel Core de 10.ª gen o posterior, AMD Ryzen 5000 o posterior, Apple serie M) pueden ejecutar modelos de 3–8B a unos 8–30 tokens por segundo estimados con RAM de doble canal.** Eso suele ser 5–10× más lento que una GPU dedicada, o más, pero no necesita VRAM. Un PC con 8–32 GB de RAM del sistema puede ejecutar modelos que de otro modo exigirían una tarjeta gráfica dedicada.',
+            '**Sí, las CPU modernas (por ejemplo Intel Core de 10.ª gen o posterior, AMD Ryzen 5000 o posterior, Apple serie M) pueden ejecutar modelos de 3–8B a unos 8–45 tokens por segundo estimados con RAM de doble canal.** Eso suele ser 5–10× más lento que una GPU dedicada, o más, pero no necesita VRAM. Un PC con 8–32 GB de RAM del sistema puede ejecutar modelos que de otro modo exigirían una tarjeta gráfica dedicada.',
             'La inferencia en CPU cambia velocidad por accesibilidad: sin configurar controladores de GPU y sin límite de VRAM, solo RAM del sistema. Para usos ocasionales (un chatbot para un solo usuario, procesamiento de documentos sin conexión), el modo solo CPU es práctico.',
             'La velocidad depende del ancho de banda de memoria, no de la frecuencia del reloj: para generar cada token se lee el archivo completo del modelo desde la RAM una vez, así que tokens por segundo ≈ ancho de banda de memoria ÷ tamaño del archivo (un techo; la velocidad real es menor). llama.cpp, en el que se basa Ollama, también usa instrucciones vectoriales de la CPU como AVX2 o ARM NEON cuando el procesador las admite.',
           ],
@@ -710,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '¿Cuáles son los riesgos de seguridad de la inferencia solo CPU?', a: 'Ejecutar en local significa que los prompts no tienen por qué salir de tu equipo, lo que puede eliminar el paso de transmisión a una API en la nube. Los riesgos restantes son los de cualquier software local: mantén el sistema operativo actualizado y el equipo protegido físicamente, porque los datos sensibles pueden seguir sin cifrar en el disco.' },
             { q: '¿Hay diferencia de velocidad entre Ollama y llama.cpp en inferencia con CPU?', a: 'PromptQuorum no lo ha medido. Ollama se basa en llama.cpp, así que ambos dependen del mismo tipo de optimizaciones de CPU, y cualquier diferencia viene sobre todo de la gestión de hilos y de los ajustes predeterminados. Empieza con los valores predeterminados de Ollama y usa llama.cpp si necesitas opciones más detalladas como `-t`. Compara ambos en tu propio equipo con `ollama run <model> --verbose`.' },
             { q: '¿Es práctica la inferencia solo CPU en una laptop antigua con 8–10 GB de RAM?', a: 'Sí, con un modelo pequeño. Llama 3.2 3B (2,0 GB) o Phi-4 Mini (2,5 GB) caben en 8–10 GB de RAM. En una laptop con DDR4-3200 de canal simple, el techo es de unos 10 tok/s para Phi-4 Mini, así que espera unos 5–10 tok/s estimados: bien para un chatbot ligero o trabajo por lotes, lento para un chat de ida y vuelta rápido.' },
-            { q: '¿Pueden las CPU ejecutar LLM?', a: 'Sí. Las CPU modernas (por ejemplo Intel Core de 10.ª gen o posterior, AMD Ryzen 5000 o posterior) pueden ejecutar modelos de 3–8B a unos 8–30 tok/s estimados con RAM de doble canal, según el tamaño del modelo. Eso suele ser 5–10× más lento que una GPU dedicada, o más, pero no requiere VRAM dedicada.' },
+            { q: '¿Pueden las CPU ejecutar LLM?', a: 'Sí. Las CPU modernas (por ejemplo Intel Core de 10.ª gen o posterior, AMD Ryzen 5000 o posterior) pueden ejecutar modelos de 3–8B a unos 8–45 tok/s estimados con RAM de doble canal, según el tamaño del modelo. Eso suele ser 5–10× más lento que una GPU dedicada, o más, pero no requiere VRAM dedicada.' },
             { q: '¿Cuál es el mejor LLM solo CPU?', a: 'Entre los modelos comparados aquí, Phi-4 Mini (3,8B, archivo de 2,5 GB) es la mejor opción general, con unos 15–32 tok/s estimados. Para el archivo más pequeño, Llama 3.2 3B (2,0 GB, est. 19–45 tok/s). Para calidad con 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B tiene una descarga de 4,6 GB, así que no es la opción de velocidad.' },
             { q: '¿Cuánta RAM necesito para la inferencia solo CPU?', a: 'Usa la regla: tamaño del archivo del modelo + unos 500 MB de sobrecarga, y más si el contexto es largo. Phi-4 Mini (2,5 GB) necesita unos 3 GB, Llama 3.2 3B (2,0 GB) unos 2,5–3 GB, Gemma 4 E2B (4,6 GB) unos 5–6 GB y Qwen3 8B (5,2 GB) unos 6 GB.' },
             { q: '¿Cómo activo el modo solo CPU?', a: 'En Ollama, ejecuta `ollama run phi4-mini`; usa la CPU cuando no encuentra una GPU compatible. Para forzar la CPU en un equipo con GPU, configura `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` o `OLLAMA_VULKAN=0`. En llama.cpp, usa `--n-gpu-layers 0`. En LM Studio, pon la descarga a GPU en 0 capas. Confírmalo con `ollama ps`.' },
@@ -913,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Pueden las CPU ejecutar LLM?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Sí. Las CPU modernas (por ejemplo Intel Core de 10.ª gen o posterior, AMD Ryzen 5000 o posterior) pueden ejecutar modelos de 3–8B a unos 8–30 tok/s estimados con RAM de doble canal, según el tamaño del modelo. Eso suele ser 5–10× más lento que una GPU dedicada, o más, pero no requiere VRAM dedicada.',
+              'text': 'Sí. Las CPU modernas (por ejemplo Intel Core de 10.ª gen o posterior, AMD Ryzen 5000 o posterior) pueden ejecutar modelos de 3–8B a unos 8–45 tok/s estimados con RAM de doble canal, según el tamaño del modelo. Eso suele ser 5–10× más lento que una GPU dedicada, o más, pero no requiere VRAM dedicada.',
             },
           },
           {
@@ -1042,11 +1042,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'can-cpus-run-llms',
           title: 'هل تستطيع وحدات CPU تشغيل LLM؟',
           snippetBlocks: [
-            { type: 'one-sentence', text: 'تستطيع وحدات CPU الحديثة تشغيل نماذج LLM بحجم 3B–8B بسرعة مقدّرة 8–30 رمزًا في الثانية باستخدام تكميم Q4_K_M وllama.cpp أو Ollama، بحسب سرعة الذاكرة وحجم النموذج.' },
+            { type: 'one-sentence', text: 'تستطيع وحدات CPU الحديثة تشغيل نماذج LLM بحجم 3B–8B بسرعة مقدّرة 8–45 رمزًا في الثانية باستخدام تكميم Q4_K_M وllama.cpp أو Ollama، بحسب سرعة الذاكرة وحجم النموذج.' },
             { type: 'plain-terms', text: 'نعم. يستطيع حاسوب محمول أو مكتبي عادي بذاكرة RAM كافية تشغيل نموذج ذكاء اصطناعي صغير محليًا دون GPU. سيكون أبطأ من GPU، لكنه سريع بما يكفي للمهام التي لا تنتظر فيها الرد لحظيًا.' },
           ],
           content: [
-            '**نعم، تستطيع وحدات CPU الحديثة (مثل Intel Core الجيل العاشر فأحدث، وAMD Ryzen 5000 فأحدث، ومعالجات Apple M-series) تشغيل نماذج 3–8B بسرعة مقدّرة 8–30 رمزًا في الثانية على ذاكرة ثنائية القناة.** هذا عادةً أبطأ بمقدار 5–10× أو أكثر من GPU منفصل، لكنه لا يحتاج إلى VRAM. يستطيع حاسوب بذاكرة نظام 8–32 GB تشغيل نماذج كانت ستتطلب لولا ذلك بطاقة رسومات مخصصة.',
+            '**نعم، تستطيع وحدات CPU الحديثة (مثل Intel Core الجيل العاشر فأحدث، وAMD Ryzen 5000 فأحدث، ومعالجات Apple M-series) تشغيل نماذج 3–8B بسرعة مقدّرة 8–45 رمزًا في الثانية على ذاكرة ثنائية القناة.** هذا عادةً أبطأ بمقدار 5–10× أو أكثر من GPU منفصل، لكنه لا يحتاج إلى VRAM. يستطيع حاسوب بذاكرة نظام 8–32 GB تشغيل نماذج كانت ستتطلب لولا ذلك بطاقة رسومات مخصصة.',
             'يقايض الاستدلال على CPU السرعة بسهولة الوصول: لا إعداد لتعريفات GPU ولا حد لـ VRAM، بل ذاكرة النظام فقط. وفي الاستخدامات العرضية (روبوت دردشة لمستخدم واحد، أو معالجة مستندات دون اتصال) يكون وضع CPU فقط عمليًا.',
             'تحدد عرض النطاق الترددي للذاكرة السرعة، لا تردد المعالج: فتوليد كل رمز يقرأ ملف النموذج كاملًا من الذاكرة مرة واحدة، فيكون عدد الرموز في الثانية ≈ عرض النطاق ÷ حجم الملف (وهو حد أقصى؛ السرعة الفعلية أقل). كما يستخدم llama.cpp، الذي يُبنى عليه Ollama، تعليمات المتجهات في CPU مثل AVX2 أو ARM NEON حيث يدعمها المعالج.',
           ],
@@ -1159,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'ما المخاطر الأمنية للاستدلال على CPU فقط؟', a: 'التشغيل المحلي يعني أن المُدخلات لا يلزم أن تغادر جهازك، وهذا قد يزيل خطوة النقل إلى واجهات API السحابية. المخاطر المتبقية هي مخاطر أي برنامج محلي: أبقِ نظام التشغيل محدّثًا وأمّن الجهاز ماديًا، لأن البيانات الحساسة قد تبقى غير مشفّرة على القرص.' },
             { q: 'هل يوجد فرق في السرعة بين Ollama وllama.cpp للاستدلال على CPU؟', a: 'لم تقِس PromptQuorum ذلك. يُبنى Ollama على llama.cpp، فكلاهما يعتمد على النوع نفسه من تحسينات CPU، وأي فرق يأتي أساسًا من إدارة الخيوط والإعدادات الافتراضية. ابدأ بإعدادات Ollama الافتراضية، واستخدم llama.cpp إذا احتجت إلى أعلام أدق مثل `-t`. قارن بينهما على جهازك عبر `ollama run <model> --verbose`.' },
             { q: 'هل الاستدلال على CPU فقط عملي على حاسوب محمول قديم بذاكرة 8–10 GB؟', a: 'نعم، مع نموذج صغير. يتسع Llama 3.2 3B (2.0 GB) أو Phi-4 Mini (2.5 GB) ضمن 8–10 GB من الذاكرة. على حاسوب محمول بذاكرة DDR4-3200 أحادية القناة يبلغ الحد الأقصى نحو 10 tok/s لـ Phi-4 Mini، فتوقّع سرعة مقدّرة 5–10 tok/s: مناسبة لروبوت دردشة خفيف أو عمل دفعي، وبطيئة للدردشة السريعة المتبادلة.' },
-            { q: 'هل تستطيع وحدات CPU تشغيل LLM؟', a: 'نعم. تستطيع وحدات CPU الحديثة (مثل Intel Core الجيل العاشر فأحدث، وAMD Ryzen 5000 فأحدث) تشغيل نماذج 3–8B بسرعة مقدّرة 8–30 tok/s على ذاكرة ثنائية القناة، بحسب حجم النموذج. هذا عادةً أبطأ بمقدار 5–10× أو أكثر من GPU منفصل، لكنه لا يتطلب VRAM مخصصة.' },
+            { q: 'هل تستطيع وحدات CPU تشغيل LLM؟', a: 'نعم. تستطيع وحدات CPU الحديثة (مثل Intel Core الجيل العاشر فأحدث، وAMD Ryzen 5000 فأحدث) تشغيل نماذج 3–8B بسرعة مقدّرة 8–45 tok/s على ذاكرة ثنائية القناة، بحسب حجم النموذج. هذا عادةً أبطأ بمقدار 5–10× أو أكثر من GPU منفصل، لكنه لا يتطلب VRAM مخصصة.' },
             { q: 'ما أفضل LLM على CPU فقط؟', a: 'من بين النماذج المقارَنة هنا، يُعد Phi-4 Mini (3.8B، ملف 2.5 GB) الخيار العام الأفضل بسرعة مقدّرة 15–32 tok/s. وللملف الأصغر: Llama 3.2 3B (2.0 GB، سرعة مقدّرة 19–45 tok/s). وللجودة على ذاكرة 16 GB: Qwen3 8B (5.2 GB، سرعة مقدّرة 8–15 tok/s). أما Gemma 4 E2B فتنزيله 4.6 GB، فليس خيار السرعة.' },
             { q: 'كم RAM أحتاج للاستدلال على CPU فقط؟', a: 'استخدم القاعدة: حجم ملف النموذج + نحو 500 MB عبء، ويزيد ذلك مع السياق الطويل. يحتاج Phi-4 Mini (2.5 GB) إلى نحو 3 GB، وLlama 3.2 3B (2.0 GB) إلى نحو 2.5–3 GB، وGemma 4 E2B (4.6 GB) إلى نحو 5–6 GB، وQwen3 8B (5.2 GB) إلى نحو 6 GB.' },
             { q: 'كيف أفعّل وضع CPU فقط؟', a: 'في Ollama شغّل `ollama run phi4-mini`؛ فهو يستخدم المعالج عندما لا يجد GPU مدعومة. ولفرض CPU على جهاز يحتوي GPU، اضبط `CUDA_VISIBLE_DEVICES=-1`، `ROCR_VISIBLE_DEVICES=-1` أو `OLLAMA_VULKAN=0`. وفي llama.cpp استخدم `--n-gpu-layers 0`. وفي LM Studio اضبط GPU offload على 0 طبقة. وتأكد عبر `ollama ps`.' },
@@ -1362,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'هل تستطيع وحدات CPU تشغيل LLM؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'نعم. تستطيع وحدات CPU الحديثة (مثل Intel Core الجيل العاشر فأحدث، وAMD Ryzen 5000 فأحدث) تشغيل نماذج 3–8B بسرعة مقدّرة 8–30 tok/s على ذاكرة ثنائية القناة، بحسب حجم النموذج. هذا عادةً أبطأ بمقدار 5–10× أو أكثر من GPU منفصل، لكنه لا يتطلب VRAM مخصصة.',
+              'text': 'نعم. تستطيع وحدات CPU الحديثة (مثل Intel Core الجيل العاشر فأحدث، وAMD Ryzen 5000 فأحدث) تشغيل نماذج 3–8B بسرعة مقدّرة 8–45 tok/s على ذاكرة ثنائية القناة، بحسب حجم النموذج. هذا عادةً أبطأ بمقدار 5–10× أو أكثر من GPU منفصل، لكنه لا يتطلب VRAM مخصصة.',
             },
           },
           {
@@ -1491,11 +1491,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'can-cpus-run-llms',
           title: 'As CPUs conseguem rodar LLMs?',
           snippetBlocks: [
-            { type: 'one-sentence', text: 'CPUs modernas conseguem rodar LLMs de 3B–8B a cerca de 8–30 tokens por segundo estimados, usando quantização Q4_K_M e llama.cpp ou Ollama, dependendo da velocidade da RAM e do tamanho do modelo.' },
+            { type: 'one-sentence', text: 'CPUs modernas conseguem rodar LLMs de 3B–8B a cerca de 8–45 tokens por segundo estimados, usando quantização Q4_K_M e llama.cpp ou Ollama, dependendo da velocidade da RAM e do tamanho do modelo.' },
             { type: 'plain-terms', text: 'Sim. Um notebook ou desktop comum com RAM suficiente consegue rodar um modelo de IA pequeno localmente, sem GPU. Será mais lento que numa GPU, mas rápido o bastante para tarefas em que você não fica esperando em tempo real.' },
           ],
           content: [
-            '**Sim, CPUs modernas (por exemplo Intel Core de 10.ª geração ou mais nova, AMD Ryzen 5000 ou mais nova, Apple M-series) conseguem rodar modelos de 3–8B a cerca de 8–30 tokens/segundo estimados em RAM dual-channel.** Isso costuma ser 5–10× mais lento que uma GPU dedicada ou mais, mas não precisa de VRAM. Um PC com 8–32 GB de RAM do sistema roda modelos que, de outra forma, pediriam uma placa de vídeo dedicada.',
+            '**Sim, CPUs modernas (por exemplo Intel Core de 10.ª geração ou mais nova, AMD Ryzen 5000 ou mais nova, Apple M-series) conseguem rodar modelos de 3–8B a cerca de 8–45 tokens/segundo estimados em RAM dual-channel.** Isso costuma ser 5–10× mais lento que uma GPU dedicada ou mais, mas não precisa de VRAM. Um PC com 8–32 GB de RAM do sistema roda modelos que, de outra forma, pediriam uma placa de vídeo dedicada.',
             'A inferência na CPU troca velocidade por acessibilidade: sem configurar driver de GPU e sem limite de VRAM, só RAM do sistema. Para usos casuais (um chatbot para um usuário, processamento de documentos offline), rodar só na CPU é prático.',
             'A velocidade é definida pela largura de banda da memória, não pelo clock: para gerar cada token, a CPU lê o arquivo inteiro do modelo da RAM uma vez, então tokens por segundo ≈ largura de banda da memória ÷ tamanho do arquivo (um teto; a velocidade real é menor). O llama.cpp, no qual o Ollama se baseia, também usa instruções vetoriais da CPU, como AVX2 ou ARM NEON, quando o processador as suporta.',
           ],
@@ -1608,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Quais são os riscos de segurança da inferência só com CPU?', a: 'Rodar localmente significa que os prompts não precisam sair da sua máquina, o que pode eliminar a etapa de transmissão para uma API na nuvem. Os riscos que restam são os de qualquer software local: mantenha o sistema operacional atualizado e a máquina fisicamente protegida, porque dados sensíveis ainda podem ficar sem criptografia no disco.' },
             { q: 'Há diferença de velocidade entre Ollama e llama.cpp na inferência em CPU?', a: 'A PromptQuorum não mediu isso. O Ollama se baseia no llama.cpp, então ambos usam o mesmo tipo de otimização de CPU, e qualquer diferença vem principalmente do tratamento de threads e das configurações padrão. Comece com os padrões do Ollama e use o llama.cpp se precisar de flags mais detalhadas, como `-t`. Compare os dois na sua própria máquina com `ollama run <model> --verbose`.' },
             { q: 'A inferência só com CPU é viável em um notebook antigo com 8–10 GB de RAM?', a: 'Sim, com um modelo pequeno. O Llama 3.2 3B (2,0 GB) ou o Phi-4 Mini (2,5 GB) cabem em 8–10 GB de RAM. Em um notebook DDR4-3200 single-channel, o teto é de cerca de 10 tok/s para o Phi-4 Mini, então espere 5–10 tok/s estimados: bom para um chatbot leve ou trabalho em lote, lento para um chat de respostas rápidas.' },
-            { q: 'As CPUs conseguem rodar LLMs?', a: 'Sim. CPUs modernas (por exemplo Intel Core de 10.ª geração ou mais nova, AMD Ryzen 5000 ou mais nova) conseguem rodar modelos de 3–8B a cerca de 8–30 tok/s estimados em RAM dual-channel, dependendo do tamanho do modelo. Isso costuma ser 5–10× mais lento que uma GPU dedicada ou mais, mas não exige VRAM dedicada.' },
+            { q: 'As CPUs conseguem rodar LLMs?', a: 'Sim. CPUs modernas (por exemplo Intel Core de 10.ª geração ou mais nova, AMD Ryzen 5000 ou mais nova) conseguem rodar modelos de 3–8B a cerca de 8–45 tok/s estimados em RAM dual-channel, dependendo do tamanho do modelo. Isso costuma ser 5–10× mais lento que uma GPU dedicada ou mais, mas não exige VRAM dedicada.' },
             { q: 'Qual é o melhor LLM só com CPU?', a: 'Entre os modelos comparados aqui, o Phi-4 Mini (3,8B, arquivo de 2,5 GB) é a melhor escolha geral, a cerca de 15–32 tok/s estimados. Para o menor arquivo, o Llama 3.2 3B (2,0 GB, est. 19–45 tok/s). Para qualidade com 16 GB de RAM, o Qwen3 8B (5,2 GB, est. 8–15 tok/s). O Gemma 4 E2B tem um download de 4,6 GB, então não é a escolha para velocidade.' },
             { q: 'De quanta RAM preciso para a inferência só com CPU?', a: 'Use a regra: tamanho do arquivo do modelo + cerca de 500 MB de overhead, mais um pouco para um contexto longo. O Phi-4 Mini (2,5 GB) precisa de cerca de 3 GB, o Llama 3.2 3B (2,0 GB) de cerca de 2,5–3 GB, o Gemma 4 E2B (4,6 GB) de cerca de 5–6 GB e o Qwen3 8B (5,2 GB) de cerca de 6 GB.' },
             { q: 'Como ativo o modo só CPU?', a: 'No Ollama, execute `ollama run phi4-mini`; ele usa a CPU quando não encontra uma GPU compatível. Para forçar a CPU em uma máquina com GPU, defina `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. No llama.cpp, use `--n-gpu-layers 0`. No LM Studio, ajuste o GPU offload para 0 camadas. Confirme com `ollama ps`.' },
@@ -1811,7 +1811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'As CPUs conseguem rodar LLMs?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Sim. CPUs modernas (por exemplo Intel Core de 10.ª geração ou mais nova, AMD Ryzen 5000 ou mais nova) conseguem rodar modelos de 3–8B a cerca de 8–30 tok/s estimados em RAM dual-channel, dependendo do tamanho do modelo. Isso costuma ser 5–10× mais lento que uma GPU dedicada ou mais, mas não exige VRAM dedicada.',
+              'text': 'Sim. CPUs modernas (por exemplo Intel Core de 10.ª geração ou mais nova, AMD Ryzen 5000 ou mais nova) conseguem rodar modelos de 3–8B a cerca de 8–45 tok/s estimados em RAM dual-channel, dependendo do tamanho do modelo. Isso costuma ser 5–10× mais lento que uma GPU dedicada ou mais, mas não exige VRAM dedicada.',
             },
           },
           {
@@ -1926,11 +1926,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'can-cpus-run-llms',
           title: 'Können CPUs LLMs ausführen?',
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Moderne CPUs können 3B–8B-LLMs mit Q4_K_M-Quantisierung und llama.cpp oder Ollama je nach RAM-Geschwindigkeit und Modellgröße mit geschätzt 8–30 Token pro Sekunde ausführen.' },
+            { type: 'one-sentence', text: 'Moderne CPUs können 3B–8B-LLMs mit Q4_K_M-Quantisierung und llama.cpp oder Ollama je nach RAM-Geschwindigkeit und Modellgröße mit geschätzt 8–45 Token pro Sekunde ausführen.' },
             { type: 'plain-terms', text: 'Ja. Ein typischer Laptop oder Desktop-PC mit genug RAM kann ein kleines KI-Modell lokal ohne GPU ausführen. Es ist langsamer als mit einer GPU, aber schnell genug für Aufgaben, bei denen Sie nicht in Echtzeit warten müssen.' },
           ],
           content: [
-            '**Ja, moderne CPUs (zum Beispiel Intel Core der 10. Generation oder neuer, AMD Ryzen 5000 oder neuer, Apple M-Serie) können 3–8B-Modelle mit geschätzt 8–30 Token/Sekunde bei Dual-Channel-RAM ausführen.** Das ist typischerweise 5–10-mal langsamer als eine dedizierte GPU oder mehr, braucht aber kein VRAM. Ein PC mit 8–32 GB Arbeitsspeicher kann Modelle ausführen, für die sonst eine dedizierte Grafikkarte nötig wäre.',
+            '**Ja, moderne CPUs (zum Beispiel Intel Core der 10. Generation oder neuer, AMD Ryzen 5000 oder neuer, Apple M-Serie) können 3–8B-Modelle mit geschätzt 8–45 Token/Sekunde bei Dual-Channel-RAM ausführen.** Das ist typischerweise 5–10-mal langsamer als eine dedizierte GPU oder mehr, braucht aber kein VRAM. Ein PC mit 8–32 GB Arbeitsspeicher kann Modelle ausführen, für die sonst eine dedizierte Grafikkarte nötig wäre.',
             'CPU-Inferenz tauscht Geschwindigkeit gegen Zugänglichkeit: keine GPU-Treiberinstallation und keine VRAM-Grenze, nur Arbeitsspeicher. Für alltägliche Einsatzfälle (ein Chatbot für einen Nutzer, Offline-Dokumentenverarbeitung) ist der reine CPU-Betrieb praxistauglich.',
             'Die Geschwindigkeit wird von der Speicherbandbreite bestimmt, nicht vom Takt: Für jedes erzeugte Token wird die gesamte Modelldatei einmal aus dem RAM gelesen, also Token pro Sekunde ≈ Speicherbandbreite ÷ Dateigröße (eine Obergrenze; die reale Geschwindigkeit liegt darunter). llama.cpp, auf dem Ollama aufbaut, nutzt zudem CPU-Vektorbefehle wie AVX2 oder ARM NEON, sofern der Prozessor sie unterstützt.',
           ],
@@ -2043,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Welche Sicherheitsrisiken hat reine CPU-Inferenz?', a: 'Lokaler Betrieb bedeutet, dass Prompts Ihren Rechner nicht verlassen müssen, was den Übertragungsschritt zu einer Cloud-API entfallen lassen kann. Die verbleibenden Risiken sind die jeder lokalen Software: Halten Sie das Betriebssystem aktuell und den Rechner physisch gesichert, denn sensible Daten können weiterhin unverschlüsselt auf der Festplatte liegen.' },
             { q: 'Gibt es bei der CPU-Inferenz einen Geschwindigkeitsunterschied zwischen Ollama und llama.cpp?', a: 'PromptQuorum hat dazu keine eigenen Zahlen erhoben. Ollama baut auf llama.cpp auf, beide nutzen also dieselbe Art von CPU-Optimierungen, und ein Unterschied entsteht vor allem durch Thread-Verwaltung und Standardeinstellungen. Beginnen Sie mit den Ollama-Standardwerten und nutzen Sie llama.cpp, wenn Sie feinere Flags wie `-t` brauchen. Vergleichen Sie beide auf Ihrem eigenen Rechner mit `ollama run <model> --verbose`.' },
             { q: 'Ist reine CPU-Inferenz auf einem alten Laptop mit 8–10 GB RAM praxistauglich?', a: 'Ja, mit einem kleinen Modell. Llama 3.2 3B (2,0 GB) oder Phi-4 Mini (2,5 GB) passen in 8–10 GB RAM. Auf einem Single-Channel-DDR4-3200-Laptop liegt die Obergrenze bei etwa 10 Tok/s für Phi-4 Mini, rechnen Sie also mit geschätzt 5–10 Tok/s: gut für einen schlanken Chatbot oder Stapelarbeit, zu langsam für schnellen Chat im Wechsel.' },
-            { q: 'Können CPUs LLMs ausführen?', a: 'Ja. Moderne CPUs (zum Beispiel Intel Core der 10. Generation oder neuer, AMD Ryzen 5000 oder neuer) können 3–8B-Modelle je nach Modellgröße mit geschätzt 8–30 Tok/s bei Dual-Channel-RAM ausführen. Das ist typischerweise 5–10-mal langsamer als eine dedizierte GPU oder mehr, braucht aber kein dediziertes VRAM.' },
+            { q: 'Können CPUs LLMs ausführen?', a: 'Ja. Moderne CPUs (zum Beispiel Intel Core der 10. Generation oder neuer, AMD Ryzen 5000 oder neuer) können 3–8B-Modelle je nach Modellgröße mit geschätzt 8–45 Tok/s bei Dual-Channel-RAM ausführen. Das ist typischerweise 5–10-mal langsamer als eine dedizierte GPU oder mehr, braucht aber kein dediziertes VRAM.' },
             { q: 'Was ist das beste reine CPU-LLM?', a: 'Unter den hier verglichenen Modellen ist Phi-4 Mini (3,8B, 2,5 GB Datei) mit geschätzt 15–32 Tok/s die beste Allround-Wahl. Für die kleinste Datei Llama 3.2 3B (2,0 GB, geschätzt 19–45 Tok/s). Für Qualität mit 16 GB RAM Qwen3 8B (5,2 GB, geschätzt 8–15 Tok/s). Gemma 4 E2B hat einen 4,6-GB-Download und ist daher nicht die Tempo-Wahl.' },
             { q: 'Wie viel RAM brauche ich für reine CPU-Inferenz?', a: 'Nutzen Sie die Regel: Modelldateigröße + etwa 500 MB Overhead, plus mehr bei langem Kontext. Phi-4 Mini (2,5 GB) braucht etwa 3 GB, Llama 3.2 3B (2,0 GB) etwa 2,5–3 GB, Gemma 4 E2B (4,6 GB) etwa 5–6 GB und Qwen3 8B (5,2 GB) etwa 6 GB.' },
             { q: 'Wie aktiviere ich den CPU-only-Modus?', a: 'Führen Sie in Ollama `ollama run phi4-mini` aus; es nutzt die CPU, wenn keine unterstützte GPU gefunden wird. Um die CPU auf einem Rechner mit GPU zu erzwingen, setzen Sie `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` oder `OLLAMA_VULKAN=0`. In llama.cpp verwenden Sie `--n-gpu-layers 0`. In LM Studio stellen Sie den GPU-Offload auf 0 Layer. Bestätigen Sie mit `ollama ps`.' },
@@ -2246,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Können CPUs LLMs ausführen?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ja. Moderne CPUs (zum Beispiel Intel Core der 10. Generation oder neuer, AMD Ryzen 5000 oder neuer) können 3–8B-Modelle je nach Modellgröße mit geschätzt 8–30 Tok/s bei Dual-Channel-RAM ausführen. Das ist typischerweise 5–10-mal langsamer als eine dedizierte GPU oder mehr, braucht aber kein dediziertes VRAM.',
+              'text': 'Ja. Moderne CPUs (zum Beispiel Intel Core der 10. Generation oder neuer, AMD Ryzen 5000 oder neuer) können 3–8B-Modelle je nach Modellgröße mit geschätzt 8–45 Tok/s bei Dual-Channel-RAM ausführen. Das ist typischerweise 5–10-mal langsamer als eine dedizierte GPU oder mehr, braucht aber kein dediziertes VRAM.',
             },
           },
           {
@@ -2361,11 +2361,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'can-cpus-run-llms',
           title: 'Un CPU peut-il exécuter un LLM ?',
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Les CPU modernes peuvent exécuter des LLM de 3B à 8B à environ 8–30 tokens par seconde estimés avec la quantification Q4_K_M et llama.cpp ou Ollama, selon la vitesse de la RAM et la taille du modèle.' },
+            { type: 'one-sentence', text: 'Les CPU modernes peuvent exécuter des LLM de 3B à 8B à environ 8–45 tokens par seconde estimés avec la quantification Q4_K_M et llama.cpp ou Ollama, selon la vitesse de la RAM et la taille du modèle.' },
             { type: 'plain-terms', text: 'Oui. Un portable ou un PC de bureau ordinaire avec assez de RAM peut exécuter localement un petit modèle d\'IA sans GPU. Ce sera plus lent qu\'avec un GPU, mais assez rapide pour les tâches où vous n\'attendez pas la réponse en temps réel.' },
           ],
           content: [
-            '**Oui, les CPU modernes (par exemple Intel Core de 10e génération ou plus récent, AMD Ryzen 5000 ou plus récent, Apple série M) peuvent exécuter des modèles de 3–8B à environ 8–30 tokens par seconde estimés avec une RAM double canal.** C\'est généralement 5–10× plus lent qu\'un GPU dédié, voire davantage, mais cela n\'exige aucune VRAM. Un PC avec 8–32 GB de RAM système peut exécuter des modèles qui demanderaient autrement une carte graphique dédiée.',
+            '**Oui, les CPU modernes (par exemple Intel Core de 10e génération ou plus récent, AMD Ryzen 5000 ou plus récent, Apple série M) peuvent exécuter des modèles de 3–8B à environ 8–45 tokens par seconde estimés avec une RAM double canal.** C\'est généralement 5–10× plus lent qu\'un GPU dédié, voire davantage, mais cela n\'exige aucune VRAM. Un PC avec 8–32 GB de RAM système peut exécuter des modèles qui demanderaient autrement une carte graphique dédiée.',
             'L\'inférence sur CPU échange de la vitesse contre de l\'accessibilité : aucun pilote GPU à configurer et aucune limite de VRAM, seulement la RAM système. Pour les usages occasionnels (un chatbot pour un seul utilisateur, le traitement de documents hors ligne), le mode CPU seul est praticable.',
             'La vitesse dépend de la bande passante mémoire, pas de la fréquence du processeur : chaque token généré lit une fois tout le fichier du modèle en RAM, donc tokens par seconde ≈ bande passante mémoire ÷ taille du fichier (un plafond ; la vitesse réelle est inférieure). llama.cpp, sur lequel repose Ollama, utilise aussi les instructions vectorielles du CPU comme AVX2 ou ARM NEON lorsque le processeur les prend en charge.',
           ],
@@ -2478,7 +2478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Quels sont les risques de sécurité de l\'inférence sur CPU seul ?', a: 'L\'exécution locale signifie que vos prompts n\'ont pas à quitter votre machine, ce qui peut supprimer l\'étape de transmission vers une API cloud. Les risques restants sont ceux de tout logiciel local : gardez le système d\'exploitation à jour et la machine physiquement sécurisée, car des données sensibles peuvent toujours se trouver non chiffrées sur le disque.' },
             { q: 'Y a-t-il une différence de vitesse entre Ollama et llama.cpp sur CPU ?', a: 'PromptQuorum ne l\'a pas mesurée. Ollama repose sur llama.cpp, donc les deux s\'appuient sur le même type d\'optimisations CPU, et tout écart vient surtout de la gestion des threads et des réglages par défaut. Commencez avec les réglages par défaut d\'Ollama et utilisez llama.cpp si vous avez besoin d\'options plus fines comme `-t`. Comparez les deux sur votre propre machine avec `ollama run <model> --verbose`.' },
             { q: 'L\'inférence sur CPU seul est-elle praticable sur un vieux portable avec 8–10 GB de RAM ?', a: 'Oui, avec un petit modèle. Llama 3.2 3B (2,0 GB) ou Phi-4 Mini (2,5 GB) tiennent dans 8–10 GB de RAM. Sur un portable DDR4-3200 simple canal, le plafond est d\'environ 10 tok/s pour Phi-4 Mini ; attendez-vous donc à environ 5–10 tok/s estimés : suffisant pour un chatbot léger ou du traitement par lots, lent pour un échange rapide en chat.' },
-            { q: 'Les CPU peuvent-ils exécuter des LLM ?', a: 'Oui. Les CPU modernes (par exemple Intel Core de 10e génération ou plus récent, AMD Ryzen 5000 ou plus récent) peuvent exécuter des modèles de 3–8B à environ 8–30 tok/s estimés avec une RAM double canal, selon la taille du modèle. C\'est généralement 5–10× plus lent qu\'un GPU dédié, voire davantage, mais cela n\'exige aucune VRAM dédiée.' },
+            { q: 'Les CPU peuvent-ils exécuter des LLM ?', a: 'Oui. Les CPU modernes (par exemple Intel Core de 10e génération ou plus récent, AMD Ryzen 5000 ou plus récent) peuvent exécuter des modèles de 3–8B à environ 8–45 tok/s estimés avec une RAM double canal, selon la taille du modèle. C\'est généralement 5–10× plus lent qu\'un GPU dédié, voire davantage, mais cela n\'exige aucune VRAM dédiée.' },
             { q: 'Quel est le meilleur LLM sur CPU seul ?', a: 'Parmi les modèles comparés ici, Phi-4 Mini (3,8B, fichier de 2,5 GB) est le meilleur choix polyvalent, à environ 15–32 tok/s estimés. Pour le fichier le plus petit, Llama 3.2 3B (2,0 GB, est. 19–45 tok/s). Pour la qualité avec 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B représente un téléchargement de 4,6 GB : ce n\'est donc pas le choix de la vitesse.' },
             { q: 'De combien de RAM ai-je besoin pour l\'inférence sur CPU seul ?', a: 'Appliquez la règle : taille du fichier du modèle + environ 500 MB de surcharge, plus davantage pour un long contexte. Phi-4 Mini (2,5 GB) demande environ 3 GB, Llama 3.2 3B (2,0 GB) environ 2,5–3 GB, Gemma 4 E2B (4,6 GB) environ 5–6 GB et Qwen3 8B (5,2 GB) environ 6 GB.' },
             { q: 'Comment activer le mode CPU seul ?', a: 'Dans Ollama, lancez `ollama run phi4-mini` ; il utilise le CPU lorsqu\'aucun GPU pris en charge n\'est trouvé. Pour forcer le CPU sur une machine équipée d\'un GPU, définissez `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. Dans llama.cpp, utilisez `--n-gpu-layers 0`. Dans LM Studio, réglez le GPU offload sur 0 couche. Confirmez avec `ollama ps`.' },
@@ -2681,7 +2681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Les CPU peuvent-ils exécuter des LLM ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Oui. Les CPU modernes (par exemple Intel Core de 10e génération ou plus récent, AMD Ryzen 5000 ou plus récent) peuvent exécuter des modèles de 3–8B à environ 8–30 tok/s estimés avec une RAM double canal, selon la taille du modèle. C\'est généralement 5–10× plus lent qu\'un GPU dédié, voire davantage, mais cela n\'exige aucune VRAM dédiée.',
+              'text': 'Oui. Les CPU modernes (par exemple Intel Core de 10e génération ou plus récent, AMD Ryzen 5000 ou plus récent) peuvent exécuter des modèles de 3–8B à environ 8–45 tok/s estimés avec une RAM double canal, selon la taille du modèle. C\'est généralement 5–10× plus lent qu\'un GPU dédié, voire davantage, mais cela n\'exige aucune VRAM dédiée.',
             },
           },
           {
@@ -2750,7 +2750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       theme: 'Best Models',
       title: 'CPU のみで動く最適なローカル LLM 2026：GPU 不要の 5 モデル',
       seoTitle: 'CPU専用LLM：Phi-4 Mini推定15～32トークン/秒',
-      intro: 'CPU のみの推論は、8～32 GB RAM を搭載した最近の PC 上で 3～8B モデルなら実用的です。ここで比較する 5 モデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）はデュアルチャネルの DDR4/DDR5 RAM で推定 15～32 トークン/秒、Llama 3.2 3B（2.0 GB）は推定 18～30 トークン/秒、Qwen3 8B（5.2 GB）は推定 8～15 トークン/秒で動作します。これらは PromptQuorum がメモリ帯域から導いた推定値であり、実験室での測定値ではありません。Ollama、LM Studio、llama.cpp のいずれかを使えば、GPU なしで実行できます。',
+      intro: 'CPU のみの推論は、8～32 GB RAM を搭載した最近の PC 上で 3～8B モデルなら実用的です。ここで比較する 5 モデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）はデュアルチャネルの DDR4/DDR5 RAM で推定 15～32 トークン/秒、Llama 3.2 3B（2.0 GB）は推定 19～45 トークン/秒、Qwen3 8B（5.2 GB）は推定 8～15 トークン/秒で動作します。これらは PromptQuorum がメモリ帯域から導いた推定値であり、実験室での測定値ではありません。Ollama、LM Studio、llama.cpp のいずれかを使えば、GPU なしで実行できます。',
       metaDescription: 'GPU不要のCPU専用LLMを比較。Phi-4 Miniは推定15～32トークン/秒。Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B、DeepSeek-R1 7Bも掲載し、必要なRAMも示します。',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-ja.webp',
       publishDate: '2026-05-07',
@@ -2785,7 +2785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             'CPU のみの推論は、8～32 GB RAM を搭載した最近の PC 上で 3～8B モデルに対応します。',
-            'ここでの CPU 向けおすすめ：Phi-4 Mini（3.8B、ファイル 2.5 GB、推定 15～32 トークン/秒）、Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）。速度はすべて、デュアルチャネル DDR4-3200 から DDR5-5600 の RAM を想定した PromptQuorum の推定値であり、実験室での測定値ではありません。',
+            'ここでの CPU 向けおすすめ：Phi-4 Mini（3.8B、ファイル 2.5 GB、推定 15～32 トークン/秒）、Llama 3.2 3B（2.0 GB、推定 19～45 トークン/秒）、Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）。速度はすべて、デュアルチャネル DDR4-3200 から DDR5-5600 の RAM を想定した PromptQuorum の推定値であり、実験室での測定値ではありません。',
             '速度の目安：トークン/秒の上限は「メモリ帯域 ÷ モデルのファイルサイズ」です。デュアルチャネル DDR4-3200 は 51.2 GB/s、デュアルチャネル DDR5-5600 は 89.6 GB/s で、シングルチャネル RAM では半分になります。',
             '単体 GPU のメモリ帯域は、デュアルチャネル DDR4-3200 の 7～20 倍あります（RTX 3060：360 GB/s、RTX 4090：1,008 GB/s）。そのため通常 5～10 倍以上高速ですが、CPU 推論に VRAM は不要で、必要なのはシステム RAM だけです。',
             'CPU のみの実行は、Ollama では `CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1` または `OLLAMA_VULKAN=0`、llama.cpp では `--n-gpu-layers 0` で強制できます。',
@@ -2796,11 +2796,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'can-cpus-run-llms',
           title: 'CPU で LLM は動きますか？',
           snippetBlocks: [
-            { type: 'one-sentence', text: '最近の CPU は、Q4_K_M 量子化と llama.cpp または Ollama を使えば、RAM の速度とモデルサイズに応じて、3B～8B の LLM を推定 8～30 トークン/秒で実行できます。' },
+            { type: 'one-sentence', text: '最近の CPU は、Q4_K_M 量子化と llama.cpp または Ollama を使えば、RAM の速度とモデルサイズに応じて、3B～8B の LLM を推定 8～45 トークン/秒で実行できます。' },
             { type: 'plain-terms', text: 'はい。十分な RAM を備えた一般的なノート PC やデスクトップ PC なら、GPU なしで小さな AI モデルをローカルで実行できます。GPU より遅くなりますが、リアルタイムで待つ必要のない作業には十分な速さです。' },
           ],
           content: [
-            '**はい。最近の CPU（たとえば Intel Core 第 10 世代以降、AMD Ryzen 5000 以降、Apple M シリーズ）は、デュアルチャネル RAM で 3～8B モデルを推定 8～30 トークン/秒で実行できます。** 単体 GPU より通常 5～10 倍以上遅くなりますが、VRAM は不要です。8～32 GB のシステム RAM を搭載した PC なら、本来は専用のグラフィックスカードが必要なモデルも動かせます。',
+            '**はい。最近の CPU（たとえば Intel Core 第 10 世代以降、AMD Ryzen 5000 以降、Apple M シリーズ）は、デュアルチャネル RAM で 3～8B モデルを推定 8～45 トークン/秒で実行できます。** 単体 GPU より通常 5～10 倍以上遅くなりますが、VRAM は不要です。8～32 GB のシステム RAM を搭載した PC なら、本来は専用のグラフィックスカードが必要なモデルも動かせます。',
             'CPU 推論は速度を犠牲にして手軽さを得る方法です。GPU ドライバーの設定も VRAM の制限もなく、必要なのはシステム RAM だけです。1 人用のチャットボットやオフラインでの文書処理といった気軽な用途なら、CPU のみで実用的です。',
             '速度を決めるのはクロック周波数ではなくメモリ帯域です。トークンを 1 つ生成するたびにモデルファイル全体を RAM から 1 回読み出すため、トークン/秒 ≈ メモリ帯域 ÷ ファイルサイズ となります（これは上限で、実際の速度はそれより低くなります）。Ollama の基盤である llama.cpp は、プロセッサが対応していれば AVX2 や ARM NEON などの CPU ベクター命令も利用します。',
           ],
@@ -2811,7 +2811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: '**ここで比較する 5 モデルのうち、Phi-4 Mini（3.8B、Q4_K_M）は 2026 年の CPU のみで使える総合的な最有力候補で、2.5 GB のファイルからデュアルチャネルの DDR4/DDR5 RAM で推定 15～32 トークン/秒です。** 表は 5 モデルを、ファイルサイズ、必要 RAM、推定速度の順に並べています。速度は PromptQuorum 独自の推定値で、メモリ帯域の上限（デュアルチャネル DDR4-3200 = 51.2 GB/s、DDR5-5600 = 89.6 GB/s を Ollama のファイルサイズで割った値）から、16 GB のデュアルチャネル デスクトップ PC を想定して導いたものであり、実験室での測定値ではありません。シングルチャネル RAM では半分になります。Gemma 4 E2B はファイルの一部が埋め込みテーブルであるため推定の確度が最も低く、4.6 GB という数値は `gemma4:e2b-it-q4_K_M` タグのものです。Ollama は通常の `gemma4:e2b` タグを 4.6～7.5 GB と記載しているため（2026年12月23日に読み取った）、実際にダウンロードするサイズを確認してください。DeepSeek-R1 7B と Qwen3 8B は回答の前に推論の過程を出力することがあり、そのトークンはすべて CPU の時間を使います。実際の速度は `ollama run <model> --verbose` でご自身の環境で確認してください。',
           rows: [
             { 'モデル': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'パラメータ数': '3.8B', 'ファイル（Ollama）': '2.5 GB', '最小 RAM': '3 GB', '推定トークン/秒': '15～32', '用途': '一般チャット、コード支援' },
-            { 'モデル': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', 'パラメータ数': '3B', 'ファイル（Ollama）': '2.0 GB', '最小 RAM': '2.5～3 GB', '推定トークン/秒': '18～30', '用途': '最小ファイル、バランス型' },
+            { 'モデル': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', 'パラメータ数': '3B', 'ファイル（Ollama）': '2.0 GB', '最小 RAM': '2.5～3 GB', '推定トークン/秒': '19～45', '用途': '最小ファイル、バランス型' },
             { 'モデル': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', 'パラメータ数': '実効 2.3B / 総計 5.1B', 'ファイル（Ollama）': '4.6 GB', '最小 RAM': '5～6 GB', '推定トークン/秒': '8～14', '用途': '128K コンテキスト、画像入力' },
             { 'モデル': '[Qwen3 8B](https://ollama.com/library/qwen3)', 'パラメータ数': '8B', 'ファイル（Ollama）': '5.2 GB', '最小 RAM': '6 GB', '推定トークン/秒': '8～15', '用途': '高品質、16 GB RAM 向け' },
             { 'モデル': '[DeepSeek-R1 7B](https://ollama.com/library/deepseek-r1)', 'パラメータ数': '7B（Qwen 蒸留）', 'ファイル（Ollama）': '4.7 GB', '最小 RAM': '6 GB', '推定トークン/秒': '8～14', '用途': '推論、数学' },
@@ -2913,8 +2913,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'CPU のみの推論にセキュリティ上のリスクはありますか？', a: 'ローカルで実行すれば、プロンプトがマシンの外に出る必要はなく、クラウド API への送信という段階をなくせる場合があります。残るリスクは、あらゆるローカルソフトウェアと同じです。機密データが暗号化されないままディスクに残ることがあるため、OS を最新に保ち、マシンを物理的に保護してください。' },
             { q: 'CPU 推論で Ollama と llama.cpp に速度差はありますか？', a: 'PromptQuorum では計測していません。Ollama は llama.cpp を基盤としており、どちらも同じ種類の CPU 最適化に依存するため、差が出るとしても主にスレッドの扱いと既定の設定によるものです。まず Ollama の既定値で始め、`-t` のような細かいフラグが必要なら llama.cpp を使ってください。2 つの比較は、ご自身のマシンで `ollama run <model> --verbose` を使って行えます。' },
             { q: 'RAM が 8～10 GB の古いノート PC でも CPU のみの推論は実用的ですか？', a: 'はい、小さいモデルなら実用的です。Llama 3.2 3B（2.0 GB）や Phi-4 Mini（2.5 GB）は 8～10 GB の RAM に収まります。シングルチャネル DDR4-3200 のノート PC では Phi-4 Mini の上限が約 10 トークン/秒のため、推定 5～10 トークン/秒を見込んでください。軽量なチャットボットやバッチ処理には十分ですが、テンポの速い対話には遅く感じます。' },
-            { q: 'CPU で LLM は動きますか？', a: 'はい。最近の CPU（たとえば Intel Core 第 10 世代以降、AMD Ryzen 5000 以降）は、モデルサイズに応じて、デュアルチャネル RAM で 3～8B モデルを推定 8～30 トークン/秒で実行できます。単体 GPU より通常 5～10 倍以上遅くなりますが、専用 VRAM は不要です。' },
-            { q: 'CPU のみで動く最適な LLM は何ですか？', a: 'ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～32 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あたり約 1～3 トークンと記載され、Core i7-1265U（RAM 32 GB）の llama.cpp で Llama 3 ELYZA JP 8B が約 7.4 トークン/秒、ピークメモリ約 8 GB で、執筆者は ELYZA の日本語の要約と文章生成が自然で安定していたと報告しています。これは 1 台の環境での結果で、PromptQuorum の測定値ではありません。' },
+            { q: 'CPU で LLM は動きますか？', a: 'はい。最近の CPU（たとえば Intel Core 第 10 世代以降、AMD Ryzen 5000 以降）は、モデルサイズに応じて、デュアルチャネル RAM で 3～8B モデルを推定 8～45 トークン/秒で実行できます。単体 GPU より通常 5～10 倍以上遅くなりますが、専用 VRAM は不要です。' },
+            { q: 'CPU のみで動く最適な LLM は何ですか？', a: 'ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～32 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 19～45 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あたり約 1～3 トークンと記載され、Core i7-1265U（RAM 32 GB）の llama.cpp で Llama 3 ELYZA JP 8B が約 7.4 トークン/秒、ピークメモリ約 8 GB で、執筆者は ELYZA の日本語の要約と文章生成が自然で安定していたと報告しています。これは 1 台の環境での結果で、PromptQuorum の測定値ではありません。' },
             { q: 'CPU のみの推論にはどのくらいの RAM が必要ですか？', a: '「モデルのファイルサイズ + 約 500 MB のオーバーヘッド」を目安にし、長いコンテキストを使う場合はさらに加えてください。Phi-4 Mini（2.5 GB）は約 3 GB、Llama 3.2 3B（2.0 GB）は約 2.5～3 GB、Gemma 4 E2B（4.6 GB）は約 5～6 GB、Qwen3 8B（5.2 GB）は約 6 GB です。' },
             { q: 'CPU のみのモードを有効にするにはどうすればよいですか？', a: 'Ollama では `ollama run phi4-mini` を実行します。対応する GPU が見つからない場合は CPU を使います。GPU のあるマシンで CPU を強制するには、`CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1` または `OLLAMA_VULKAN=0` を設定します。llama.cpp では `--n-gpu-layers 0` を使い、LM Studio では GPU オフロードを 0 レイヤーにします。`ollama ps` で確認してください。' },
             { q: 'CPU 推論は本番環境で実用的ですか？', a: 'はい、リアルタイムの遅延が不要であれば実用的です。バッチ処理、非同期 API、オフラインのワークフローは CPU で動作します。CPU は 1 人のユーザーに低速で応答するため、遅延 1 秒未満の対話型チャットや多数の同時ユーザーには GPU を使ってください。' },
@@ -3007,7 +3007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'numberOfItems': 5,
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — 比較した 5 モデルの中で総合的に最有力（3.8B、2.5 GB、推定 15～32 トークン/秒）' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — ここで最小のファイル（2.0 GB、推定 18～30 トークン/秒）' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — ここで最小のファイル（2.0 GB、推定 19～45 トークン/秒）' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — 128K コンテキストと画像入力（4.6 GB、推定 8～14 トークン/秒）' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — 16 GB RAM 向けの品質重視の選択肢（5.2 GB、推定 8～15 トークン/秒）' },
           { '@type': 'ListItem', 'position': 5, 'name': 'DeepSeek-R1 7B — 推論と数学（4.7 GB、推定 8～14 トークン/秒）' },
@@ -3118,7 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU で LLM は動きますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'はい。最近の CPU（たとえば Intel Core 第 10 世代以降、AMD Ryzen 5000 以降）は、モデルサイズに応じて、デュアルチャネル RAM で 3～8B モデルを推定 8～30 トークン/秒で実行できます。単体 GPU より通常 5～10 倍以上遅くなりますが、専用 VRAM は不要です。',
+              'text': 'はい。最近の CPU（たとえば Intel Core 第 10 世代以降、AMD Ryzen 5000 以降）は、モデルサイズに応じて、デュアルチャネル RAM で 3～8B モデルを推定 8～45 トークン/秒で実行できます。単体 GPU より通常 5～10 倍以上遅くなりますが、専用 VRAM は不要です。',
             },
           },
           {
@@ -3126,7 +3126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU のみで動く最適な LLM は何ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～32 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あたり約 1～3 トークンと記載され、Core i7-1265U（RAM 32 GB）の llama.cpp で Llama 3 ELYZA JP 8B が約 7.4 トークン/秒、ピークメモリ約 8 GB で、執筆者は ELYZA の日本語の要約と文章生成が自然で安定していたと報告しています。これは 1 台の環境での結果で、PromptQuorum の測定値ではありません。',
+              'text': 'ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～32 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 19～45 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あたり約 1～3 トークンと記載され、Core i7-1265U（RAM 32 GB）の llama.cpp で Llama 3 ELYZA JP 8B が約 7.4 トークン/秒、ピークメモリ約 8 GB で、執筆者は ELYZA の日本語の要約と文章生成が自然で安定していたと報告しています。これは 1 台の環境での結果で、PromptQuorum の測定値ではありません。',
             },
           },
           {
@@ -3233,11 +3233,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'can-cpus-run-llms',
           title: 'CPU 能运行 LLM 吗？',
           snippetBlocks: [
-            { type: 'one-sentence', text: '现代 CPU 使用 Q4_K_M 量化以及 llama.cpp 或 Ollama，可以运行 3B–8B 的 LLM，估算每秒 8–30 个 token，具体取决于内存速度和模型大小。' },
+            { type: 'one-sentence', text: '现代 CPU 使用 Q4_K_M 量化以及 llama.cpp 或 Ollama，可以运行 3B–8B 的 LLM，估算每秒 8–45 个 token，具体取决于内存速度和模型大小。' },
             { type: 'plain-terms', text: '可以。内存足够的普通笔记本或台式机，无需 GPU 就能在本地运行小型 AI 模型。它比 GPU 慢，但对不需要实时等待结果的任务已经够快。' },
           ],
           content: [
-            '**可以，现代 CPU（例如 Intel Core 第 10 代或更新、AMD Ryzen 5000 或更新、Apple M 系列）在双通道内存下，可以运行 3–8B 模型，估算 8–30 token/秒。** 这通常比独立 GPU 慢 5–10 倍甚至更多，但不需要显存。一台配备 8–32 GB 系统内存的电脑，就能运行原本需要独立显卡的模型。',
+            '**可以，现代 CPU（例如 Intel Core 第 10 代或更新、AMD Ryzen 5000 或更新、Apple M 系列）在双通道内存下，可以运行 3–8B 模型，估算 8–45 token/秒。** 这通常比独立 GPU 慢 5–10 倍甚至更多，但不需要显存。一台配备 8–32 GB 系统内存的电脑，就能运行原本需要独立显卡的模型。',
             'CPU 推理用速度换取易用性：无需配置 GPU 驱动，也没有显存限制，只需系统内存。对于个人聊天机器人、离线文档处理这类日常用途，纯 CPU 完全够用。',
             '决定速度的是内存带宽，而不是时钟频率：生成每个 token 都要从内存中读取一遍整个模型文件，所以 token 每秒数 ≈ 内存带宽 ÷ 文件大小（这是上限，实际速度更低）。Ollama 所基于的 llama.cpp 还会在处理器支持时使用 AVX2 或 ARM NEON 等 CPU 向量指令。',
           ],
@@ -3350,7 +3350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '纯 CPU 推理有哪些安全风险？', a: '本地运行意味着提示词不必离开你的机器，从而可以省去向云端 API 传输的环节。剩下的风险与任何本地软件相同：保持操作系统及时更新，并确保机器的物理安全，因为敏感数据仍可能未加密地存放在磁盘上。' },
             { q: 'Ollama 和 llama.cpp 在 CPU 推理上有速度差异吗？', a: 'PromptQuorum 没有对这两者做过速度对比。Ollama 基于 llama.cpp，两者依赖同类的 CPU 优化，差距主要来自线程处理和默认设置。建议先使用 Ollama 的默认设置；如果需要更细的参数（如 `-t`），再改用 llama.cpp。你可以用 `ollama run <model> --verbose` 在自己的机器上对比两者。' },
             { q: '在只有 8–10 GB 内存的旧笔记本上，纯 CPU 推理实用吗？', a: '实用，但要选小模型。Llama 3.2 3B（2.0 GB）或 Phi-4 Mini（2.5 GB）都能装进 8–10 GB 内存。在单通道 DDR4-3200 笔记本上，Phi-4 Mini 的上限约为 10 tok/s，因此预计估算为 5–10 tok/s：适合轻量聊天机器人或批处理，但不适合快速来回的对话。' },
-            { q: 'CPU 能运行 LLM 吗？', a: '可以。现代 CPU（例如 Intel Core 第 10 代或更新、AMD Ryzen 5000 或更新）在双通道内存下可以运行 3–8B 模型，估算 8–30 tok/s，具体取决于模型大小。这通常比独立 GPU 慢 5–10 倍甚至更多，但不需要专用显存。' },
+            { q: 'CPU 能运行 LLM 吗？', a: '可以。现代 CPU（例如 Intel Core 第 10 代或更新、AMD Ryzen 5000 或更新）在双通道内存下可以运行 3–8B 模型，估算 8–45 tok/s，具体取决于模型大小。这通常比独立 GPU 慢 5–10 倍甚至更多，但不需要专用显存。' },
             { q: '最好的纯 CPU LLM 是哪个？', a: '在这里比较的模型中，Phi-4 Mini（3.8B，文件 2.5 GB）是最均衡的选择，估算 15–32 tok/s。要最小的文件，选 Llama 3.2 3B（2.0 GB，估算 19–45 tok/s）。要在 16 GB 内存上追求质量，选 Qwen3 8B（5.2 GB，估算 8–15 tok/s）。Gemma 4 E2B 的下载大小为 4.6 GB，因此不是追求速度的选择。' },
             { q: '纯 CPU 推理需要多少内存？', a: '按这条规则估算：模型文件大小 + 约 500 MB 开销，长上下文还需要更多。Phi-4 Mini（2.5 GB）约需 3 GB，Llama 3.2 3B（2.0 GB）约需 2.5–3 GB，Gemma 4 E2B（4.6 GB）约需 5–6 GB，Qwen3 8B（5.2 GB）约需 6 GB。' },
             { q: '如何启用纯 CPU 模式？', a: '在 Ollama 中运行 `ollama run phi4-mini`；找不到受支持的 GPU 时它会使用 CPU。若要在带 GPU 的机器上强制使用 CPU，请设置 `CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1` 或 `OLLAMA_VULKAN=0`。在 llama.cpp 中使用 `--n-gpu-layers 0`。在 LM Studio 中，将 GPU 卸载设为 0 层。用 `ollama ps` 确认。' },
@@ -3553,7 +3553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU 能运行 LLM 吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '可以。现代 CPU（例如 Intel Core 第 10 代或更新、AMD Ryzen 5000 或更新）在双通道内存下可以运行 3–8B 模型，估算 8–30 tok/s，具体取决于模型大小。这通常比独立 GPU 慢 5–10 倍甚至更多，但不需要专用显存。',
+              'text': '可以。现代 CPU（例如 Intel Core 第 10 代或更新、AMD Ryzen 5000 或更新）在双通道内存下可以运行 3–8B 模型，估算 8–45 tok/s，具体取决于模型大小。这通常比独立 GPU 慢 5–10 倍甚至更多，但不需要专用显存。',
             },
           },
           {
@@ -3682,11 +3682,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'can-cpus-run-llms',
           title: 'CPU로 LLM을 실행할 수 있습니까?',
           snippetBlocks: [
-            { type: 'one-sentence', text: '최신 CPU는 Q4_K_M 양자화와 llama.cpp 또는 Ollama를 사용해 3B~8B LLM을 RAM 속도와 모델 크기에 따라 추정 초당 8–30 토큰으로 실행할 수 있습니다.' },
+            { type: 'one-sentence', text: '최신 CPU는 Q4_K_M 양자화와 llama.cpp 또는 Ollama를 사용해 3B~8B LLM을 RAM 속도와 모델 크기에 따라 추정 초당 8–45 토큰으로 실행할 수 있습니다.' },
             { type: 'plain-terms', text: '예. RAM이 충분한 일반 노트북이나 데스크톱이라면 GPU 없이도 작은 AI 모델을 로컬에서 실행할 수 있습니다. GPU보다는 느리지만, 실시간으로 기다리지 않아도 되는 작업에는 충분히 빠릅니다.' },
           ],
           content: [
-            '**예, 최신 CPU(예: Intel Core 10세대 이상, AMD Ryzen 5000 이상, Apple M 시리즈)는 듀얼 채널 RAM에서 3~8B 모델을 추정 초당 8–30 토큰으로 실행할 수 있습니다.** 외장 GPU보다 보통 5–10배 이상 느리지만 VRAM은 필요하지 않습니다. 시스템 RAM 8~32 GB를 갖춘 PC라면 원래 전용 그래픽카드가 필요한 모델도 실행할 수 있습니다.',
+            '**예, 최신 CPU(예: Intel Core 10세대 이상, AMD Ryzen 5000 이상, Apple M 시리즈)는 듀얼 채널 RAM에서 3~8B 모델을 추정 초당 8–45 토큰으로 실행할 수 있습니다.** 외장 GPU보다 보통 5–10배 이상 느리지만 VRAM은 필요하지 않습니다. 시스템 RAM 8~32 GB를 갖춘 PC라면 원래 전용 그래픽카드가 필요한 모델도 실행할 수 있습니다.',
             'CPU 추론은 속도를 내주고 접근성을 얻는 방식입니다. GPU 드라이버 설정이 없고 VRAM 한도도 없으며 시스템 RAM만 있으면 됩니다. 사용자 한 명을 위한 챗봇, 오프라인 문서 처리 같은 일상적인 용도에서는 CPU 전용도 실용적입니다.',
             '속도를 정하는 것은 클럭 속도가 아니라 메모리 대역폭입니다. 토큰을 하나 생성할 때마다 모델 파일 전체를 RAM에서 한 번 읽으므로 초당 토큰 수 ≈ 메모리 대역폭 ÷ 파일 크기입니다(상한이며 실제 속도는 더 낮습니다). Ollama의 기반인 llama.cpp는 프로세서가 지원하는 경우 AVX2나 ARM NEON 같은 CPU 벡터 명령어도 활용합니다.',
           ],
@@ -3799,7 +3799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'CPU 전용 추론의 보안 위험은 무엇입니까?', a: '로컬에서 실행하면 프롬프트가 기기를 떠날 필요가 없으므로 클라우드 API로 전송하는 단계를 없앨 수 있습니다. 남는 위험은 모든 로컬 소프트웨어와 같습니다. 민감한 데이터가 암호화되지 않은 채 디스크에 남아 있을 수 있으므로 운영체제를 최신 상태로 유지하고 기기를 물리적으로 보호하십시오.' },
             { q: 'CPU 추론에서 Ollama와 llama.cpp 사이에 속도 차이가 있습니까?', a: 'PromptQuorum은 두 도구의 속도 차이를 따로 확인한 수치가 없습니다. Ollama는 llama.cpp를 기반으로 하므로 둘 다 같은 종류의 CPU 최적화를 사용하며, 차이가 있다면 주로 스레드 처리와 기본 설정에서 비롯됩니다. Ollama의 기본 설정으로 시작하고, `-t` 같은 세부 플래그가 필요하면 llama.cpp를 사용하십시오. 두 도구는 `ollama run <model> --verbose`로 직접 비교해 보십시오.' },
             { q: 'RAM이 8~10 GB인 오래된 노트북에서도 CPU 전용 추론이 실용적입니까?', a: '예, 작은 모델이라면 가능합니다. Llama 3.2 3B(2.0 GB) 또는 Phi-4 Mini(2.5 GB)는 8~10 GB RAM 안에 들어갑니다. 단일 채널 DDR4-3200 노트북에서 Phi-4 Mini의 상한은 약 10 tok/s이므로 추정 5–10 tok/s를 예상하십시오. 가벼운 챗봇이나 배치 작업에는 괜찮지만 빠르게 주고받는 채팅에는 느립니다.' },
-            { q: 'CPU로 LLM을 실행할 수 있습니까?', a: '예. 최신 CPU(예: Intel Core 10세대 이상, AMD Ryzen 5000 이상)는 모델 크기에 따라 듀얼 채널 RAM에서 3~8B 모델을 추정 8–30 tok/s로 실행할 수 있습니다. 외장 GPU보다 보통 5–10배 이상 느리지만 전용 VRAM은 필요하지 않습니다.' },
+            { q: 'CPU로 LLM을 실행할 수 있습니까?', a: '예. 최신 CPU(예: Intel Core 10세대 이상, AMD Ryzen 5000 이상)는 모델 크기에 따라 듀얼 채널 RAM에서 3~8B 모델을 추정 8–45 tok/s로 실행할 수 있습니다. 외장 GPU보다 보통 5–10배 이상 느리지만 전용 VRAM은 필요하지 않습니다.' },
             { q: '최고의 CPU 전용 LLM은 무엇입니까?', a: '여기서 비교한 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)가 추정 15–32 tok/s로 가장 균형 잡힌 선택입니다. 가장 작은 파일은 Llama 3.2 3B(2.0 GB, 추정 19–45 tok/s)입니다. 16 GB RAM에서의 품질은 Qwen3 8B(5.2 GB, 추정 8–15 tok/s)입니다. Gemma 4 E2B는 다운로드가 4.6 GB이므로 속도 중심 선택은 아닙니다. 한국어 중심으로 쓴다면 Ollama 라이브러리(2026년 12월 23일에 읽은 내용)에 LG AI Research가 개발한 영어·한국어 이중언어 모델 EXAONE 3.5가 2.4B(파일 1.6 GB)와 7.8B(파일 4.8 GB)로 올라와 있습니다. PromptQuorum은 이 모델의 CPU 속도를 측정하지 않았으며, 상업적으로 사용하기 전에 라이선스 조건을 확인하십시오.' },
             { q: 'CPU 전용 추론에는 RAM이 얼마나 필요합니까?', a: '모델 파일 크기 + 약 500 MB 오버헤드를 기준으로 하고, 컨텍스트가 길면 더 필요합니다. Phi-4 Mini(2.5 GB)는 약 3 GB, Llama 3.2 3B(2.0 GB)는 약 2.5–3 GB, Gemma 4 E2B(4.6 GB)는 약 5–6 GB, Qwen3 8B(5.2 GB)는 약 6 GB가 필요합니다.' },
             { q: 'CPU 전용 모드를 어떻게 활성화합니까?', a: 'Ollama에서는 `ollama run phi4-mini`를 실행하면 지원되는 GPU가 없을 때 CPU를 사용합니다. GPU가 있는 머신에서 CPU를 강제하려면 `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` 또는 `OLLAMA_VULKAN=0`을 설정하십시오. llama.cpp에서는 `--n-gpu-layers 0`을 사용하고, LM Studio에서는 GPU 오프로드를 0 레이어로 설정합니다. `ollama ps`로 확인하십시오.' },
@@ -4003,7 +4003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU로 LLM을 실행할 수 있습니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '예. 최신 CPU(예: Intel Core 10세대 이상, AMD Ryzen 5000 이상)는 모델 크기에 따라 듀얼 채널 RAM에서 3~8B 모델을 추정 8–30 tok/s로 실행할 수 있습니다. 외장 GPU보다 보통 5–10배 이상 느리지만 전용 VRAM은 필요하지 않습니다.',
+              'text': '예. 최신 CPU(예: Intel Core 10세대 이상, AMD Ryzen 5000 이상)는 모델 크기에 따라 듀얼 채널 RAM에서 3~8B 모델을 추정 8–45 tok/s로 실행할 수 있습니다. 외장 GPU보다 보통 5–10배 이상 느리지만 전용 VRAM은 필요하지 않습니다.',
             },
           },
           {

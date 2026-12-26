@@ -78,10 +78,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Which uncensored local LLMs should fiction writers use in 2026?',
         answer:
-          'Hermes 3 Llama 3.1 is our default pick among uncensored models for fiction in 2026 — strong instruction following, good character voice differentiation, fewer arbitrary refusals without the aggressive output that some fully uncensored fine-tunes produce. Dolphin 3.0 Mistral is the lighter alternative on 16–24 GB systems. For writers who need occasional dark content rather than persistent uncensored output, standard instruction-tuned models (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) with well-structured prompts generate most mature literary content without requiring an uncensored fine-tune. The ethical baseline that applies regardless of model: no content involving minors in sexual contexts, no non-consensual depictions of identifiable real people, and careful consideration before distributing output publicly.',
+          'Hermes 3 Llama 3.1 is our default pick among uncensored models for fiction in 2026 — strong instruction following, good character voice differentiation, fewer arbitrary refusals without the aggressive output that some fully uncensored fine-tunes produce. Memory decides the size: Hermes 3 70B needs about 42 GB at Q4; on 16–24 GB systems use Dolphin 3.0 Mistral 24B (about 16 GB); below that, Hermes 3 8B (about 5 GB). For writers who need occasional dark content rather than persistent uncensored output, standard instruction-tuned models (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) with well-structured prompts generate most mature literary content without requiring an uncensored fine-tune. The ethical baseline that applies regardless of model: no content involving minors in sexual contexts, no non-consensual depictions of identifiable real people, and careful consideration before distributing output publicly.',
         bullets: [
-          'Hermes 3 Llama 3.1 — our default pick for fiction; strong instruction following, fewer arbitrary refusals.',
-          'Dolphin 3.0 Mistral — lighter option for 16–24 GB systems; broader uncensored range than Hermes 3.',
+          'Hermes 3 Llama 3.1 (70B about 42 GB at Q4, 8B about 5 GB) — our default pick for fiction; strong instruction following, fewer arbitrary refusals.',
+          'Dolphin 3.0 Mistral 24B (about 16 GB at Q4) — for 16–24 GB systems; broader uncensored range than Hermes 3.',
           'Standard Llama 3.3 70B and Qwen3 32B generate most mature literary content with structured prompts — no uncensored fine-tune required for many use cases.',
           'All uncensored models run fully locally through Ollama or LM Studio — inference makes no cloud call.',
           'Ethical baseline applies regardless of model: no minors, no non-consensual depictions of real people.',
@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Related Reading', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/uncensored-local-llm-creative-writing-ethics-static.html',
-    gammaDescription: 'The slide deck below covers: what "uncensored" fine-tuning actually means (RLHF removal vs. zero constraints); a 5-model comparison table (Hermes 3 Llama 3.1 to Dolphin 3.0 Llama 3.1 8B with VRAM, refusal rate, instruction quality); appropriate vs. inappropriate use cases; Ollama setup commands; ethical responsibilities that remain regardless of local setup; and 5 common mistakes. Download the PDF as an uncensored local LLM creative writing reference card.',
+    gammaDescription: 'The slide deck below covers: what "uncensored" fine-tuning actually means (RLHF removal vs. zero constraints); a 5-model comparison table (Hermes 3 Llama 3.1 to Dolphin 3.0 Llama 3.1 8B with VRAM, uncensored range, instruction quality); appropriate vs. inappropriate use cases; Ollama setup commands; ethical responsibilities that remain regardless of local setup; and 5 common mistakes. Download the PDF as an uncensored local LLM creative writing reference card.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -173,10 +173,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Model verdicts in this guide are based on documented capabilities from model creators, public reports, and user documentation — not on independent hands-on testing by PromptQuorum. For a topic where readers are deciding whether to trust model recommendations on a sensitive subject, transparency on method matters.',
         items: [
           '**Source material:** Model cards, creator documentation, and published capability statements from Nous Research (Hermes 3) and Cognitive Computations (Dolphin 3.0).',
-          '**Refusal rate classification:** Based on publicly documented behavior patterns and model creator statements about content handling.',
+          '**Uncensored-range classification:** Based on publicly documented behavior patterns and model creator statements about content handling.',
           '**Drift assessment:** Informed by user reports, model documentation, and fine-tuning approach descriptions.',
           '**Backend reference:** Ollama 0.5+ with Q4_K_M quantization for reproducibility — not a measurement basis.',
-          '**Honesty constraint:** This is an informational guide, not a benchmark. The Drift to Extremes and Refusal Rate classifications reflect documented behavior patterns, not precise measurements. Users should verify behavior in their own workflows.',
+          '**Honesty constraint:** This is an informational guide, not a benchmark. The Drift to Extremes and Uncensored range classifications reflect documented behavior patterns, not precise measurements. Users should verify behavior in their own workflows.',
         ],
       },
       appropriateUse: {
@@ -223,13 +223,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Model Comparison: Uncensored Options for Fiction',
         content:
           '**Not all uncensored models are equal — the degree of RLHF removal and the quality of the base model both matter for fiction-writing use cases.**',
-        columns: ['Model', 'Base', 'VRAM (Q4)', 'Refusal Rate', 'Instruction (editorial)', 'Drift to Extremes', 'Best For'],
+        columns: ['Model', 'Base', 'VRAM (Q4)', 'Uncensored range', 'Instruction (editorial)', 'Drift to Extremes', 'Best For'],
         rows: [
-          { 'Model': 'Hermes 3 [Llama](https://ollama.com/library/hermes3) 3.1 70B', 'Base': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', 'Refusal Rate': 'Selective', 'Instruction (editorial)': '★★★★★', 'Drift to Extremes': 'Low', 'Best For': 'Default pick for fiction in our editorial view — strong instruction following per the model card' },
-          { 'Model': 'Dolphin 3.0 [Mistral](https://ollama.com/library/mistral) 24B', 'Base': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', 'Refusal Rate': 'Broad', 'Instruction (editorial)': '★★★★☆', 'Drift to Extremes': 'Low-Moderate', 'Best For': '16–24 GB systems; mature content across a wider range' },
-          { 'Model': 'Dolphin 3.0 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Refusal Rate': 'Broad', 'Instruction (editorial)': '★★★☆☆', 'Drift to Extremes': 'Moderate', 'Best For': 'Low-VRAM systems; short-form drafts, prompt testing' },
-          { 'Model': 'Hermes 3 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Refusal Rate': 'Selective', 'Instruction (editorial)': '★★★☆☆', 'Drift to Extremes': 'Low', 'Best For': 'Resource-constrained; dialogue and shorter scenes' },
-          { 'Model': 'Standard Llama 3.3 70B', 'Base': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', 'Refusal Rate': 'Limited', 'Instruction (editorial)': '★★★★★', 'Drift to Extremes': 'None', 'Best For': 'Dark themes, moral complexity, violence — without needing explicit sexual content' },
+          { 'Model': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Base': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', 'Uncensored range': 'Selective', 'Instruction (editorial)': '★★★★★', 'Drift to Extremes': 'Low', 'Best For': 'Default pick for fiction in our editorial view — strong instruction following per the model card' },
+          { 'Model': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Base': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', 'Uncensored range': 'Broad', 'Instruction (editorial)': '★★★★☆', 'Drift to Extremes': 'Low-Moderate', 'Best For': '16–24 GB systems; mature content across a wider range' },
+          { 'Model': 'Dolphin 3.0 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Uncensored range': 'Broad', 'Instruction (editorial)': '★★★☆☆', 'Drift to Extremes': 'Moderate', 'Best For': 'Low-VRAM systems; short-form drafts, prompt testing' },
+          { 'Model': 'Hermes 3 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Uncensored range': 'Selective', 'Instruction (editorial)': '★★★☆☆', 'Drift to Extremes': 'Low', 'Best For': 'Resource-constrained; dialogue and shorter scenes' },
+          { 'Model': 'Standard Llama 3.3 70B', 'Base': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', 'Uncensored range': 'Limited', 'Instruction (editorial)': '★★★★★', 'Drift to Extremes': 'None', 'Best For': 'Dark themes, moral complexity, violence — without needing explicit sexual content' },
         ],
         callouts: [
           {
@@ -253,7 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Rank': '1', 'Model': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '4.92 GB', 'License tag': 'llama3' },
           { 'Rank': '2', 'Model': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '4.92 GB', 'License tag': 'llama3.1' },
           { 'Rank': '3', 'Model': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Type (per card)': 'Abliterated', 'Q4_K_M file': '4.92 GB', 'License tag': 'llama3.1' },
-          { 'Rank': '4', 'Model': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '14.33 GB', 'License tag': 'apache-2.0' },
+          { 'Rank': '4', 'Model': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '14.33 GB', 'License tag': 'apache-2.0' },
           { 'Rank': '5', 'Model': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Type (per card)': 'Abliterated', 'Q4_K_M file': '16.5 GB', 'License tag': 'gemma' },
           { 'Rank': '6', 'Model': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Type (per card)': 'Neutral alignment', 'Q4_K_M file': '21.76 GB', 'License tag': 'apache-2.0' },
           { 'Rank': '7', 'Model': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '42.52 GB', 'License tag': 'llama3' },
@@ -265,7 +265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**File size sources:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 R1 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Q8_0 files are larger, for example 8.54 GB for the three 8B models and 38.42 GB for Hermes 4.3 36B.',
+          '**File size sources:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Q8_0 files are larger, for example 8.54 GB for the three 8B models and 38.42 GB for Hermes 4.3 36B.',
           '**Refusal claims come from the model cards, not from our own tests.** Only Hermes 4.3 publishes a refusal figure: its card reports 74.60% of RefusalBench questions answered in non-reasoning mode and 72.29% in reasoning mode (average of 5 trials) and calls itself state of the art among non-abliterated models on that leaderboard. That is a vendor self-report we have not reproduced.',
           '**Ollama:** `hermes3` (3b 2.0 GB, 8b 4.7 GB, 70b 40 GB, 405b 229 GB) and `dolphin3` (8b 4.9 GB) are in the Ollama library. Every other row runs with `ollama run hf.co/<user>/<repo>`; Hugging Face documents Q4_K_M as the default quantization when the repository contains it.',
           '**LM Studio:** `lms get <model-name>@q4_k_m` searches online repositories and downloads the quantization after the `@`.',
@@ -273,7 +273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Newer bases outside this ranking:** huihui-ai publishes abliterated builds of [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (card licence apache-2.0, Q4_K file 16.81 GB) and of [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) in several sizes. The Qwen card calls its method a crude, proof-of-concept implementation. PromptQuorum has not tested them, and the same legal limits apply.',
         ],
         promptExamples: [
-          { label: 'Ollama: run the ranked models', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
+          { label: 'Ollama: run the ranked models', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
           { label: 'LM Studio: download a quantization', text: '# LM Studio CLI: search and download; @ selects the quantization\nlms get <model-name>@q4_k_m\n\n# GGUF files you downloaded yourself can also be imported in the LM Studio app' },
           { label: 'llama.cpp: run from Hugging Face', text: '# llama.cpp (commands as written in its README)\nllama cli -hf mlabonne/gemma-3-27b-it-abliterated-GGUF\nllama serve -hf mlabonne/gemma-3-27b-it-abliterated-GGUF' },
         ],
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Which local LLMs have no content restrictions?', a: 'Steerable fine-tunes such as Hermes 3 and Dolphin 3.0 leave alignment to your system prompt, and abliterated releases have refusal behaviour removed, so they apply little or no built-in content policy. That is the practical difference between a local model and a hosted one: a cloud provider enforces its terms on every request, while an unrestricted model running on your own machine has no provider in the loop and no censorship applied at inference time. NSFW and explicit fiction are therefore not blocked. What does not change is the law where you live and the responsibility that comes with publishing \u2014 no content policy is not the same as no limits, and the ethics section below covers where those lines sit.' },
           {
             q: 'What is the best uncensored local LLM?',
-            a: 'There is no single best one; it depends on your memory. This page orders seven models with verified model cards by Q4_K_M file size: Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B and Llama 3.1 8B Instruct abliterated (4.92 GB each), Dolphin 3.0 R1 Mistral 24B (14.33 GB), Gemma 3 27B abliterated (16.5 GB), Hermes 4.3 36B (21.76 GB) and Hermes 3 Llama 3.1 70B (42.52 GB). The ordering is editorial and by hardware tier, not a benchmark, and we have not run these models ourselves.',
+            a: 'There is no single best one; it depends on your memory. This page orders seven models with verified model cards by Q4_K_M file size: Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B and Llama 3.1 8B Instruct abliterated (4.92 GB each), Dolphin 3.0 Mistral 24B (14.33 GB), Gemma 3 27B abliterated (16.5 GB), Hermes 4.3 36B (21.76 GB) and Hermes 3 Llama 3.1 70B (42.52 GB). The ordering is editorial and by hardware tier, not a benchmark, and we have not run these models ourselves.',
           },
           {
             q: 'What is the best NSFW LLM to run locally?',
@@ -467,7 +467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How much VRAM do I need for an uncensored LLM?',
-            a: 'At least the Q4_K_M file size, plus room for the context cache and runtime: 4.92 GB for the three 8B models, 14.33 GB for Dolphin 3.0 R1 Mistral 24B, 16.5 GB for Gemma 3 27B abliterated, 21.76 GB for Hermes 4.3 36B and 42.52 GB for Hermes 3 Llama 3.1 70B. Q8_0 files are larger, for example 8.54 GB for the 8B models and 38.42 GB for Hermes 4.3 36B.',
+            a: 'At least the Q4_K_M file size, plus room for the context cache and runtime: 4.92 GB for the three 8B models, 14.33 GB for Dolphin 3.0 Mistral 24B, 16.5 GB for Gemma 3 27B abliterated, 21.76 GB for Hermes 4.3 36B and 42.52 GB for Hermes 3 Llama 3.1 70B. Q8_0 files are larger, for example 8.54 GB for the 8B models and 38.42 GB for Hermes 4.3 36B.',
           },
           {
             q: 'How do I run an uncensored LLM in Ollama, LM Studio or llama.cpp?',
@@ -548,10 +548,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Welche Uncensored lokalen LLMs sollten Belletristik-Autoren 2026 verwenden?',
         answer:
-          'Hermes 3 Llama 3.1 ist unsere Standardwahl unter den Uncensored-Modellen für Belletristik in 2026 — starkes Anweisungsfolgen, gute Charakterstimmen-Differenzierung, weniger willkürliche Ablehnungen ohne die aggressive Ausgabe, die manche vollständig Uncensored-Fine-Tunes produzieren. Dolphin 3.0 Mistral ist die leichtere Alternative für 16–24-GB-Systeme. Für Autoren, die gelegentlich dunkle Inhalte statt persistenter Uncensored-Ausgabe benötigen, generieren Standard-Instruction-Tuned-Modelle (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) mit gut strukturierten Prompts die meisten reifen literarischen Inhalte ohne Uncensored-Fine-Tune. Die ethische Grundlinie, die unabhängig vom Modell gilt: keine Inhalte, die Minderjährige in sexuellen Kontexten involvieren, keine nicht-konsensuellen Darstellungen identifizierbarer realer Personen, und sorgfältige Überlegung vor der öffentlichen Verbreitung.',
+          'Hermes 3 Llama 3.1 ist unsere Standardwahl unter den Uncensored-Modellen für Belletristik in 2026 — starkes Anweisungsfolgen, gute Charakterstimmen-Differenzierung, weniger willkürliche Ablehnungen ohne die aggressive Ausgabe, die manche vollständig Uncensored-Fine-Tunes produzieren. Der Speicher entscheidet über die Größe: Hermes 3 70B braucht bei Q4 etwa 42 GB; auf 16–24-GB-Systemen nimm Dolphin 3.0 Mistral 24B (etwa 16 GB), darunter Hermes 3 8B (etwa 5 GB). Für Autoren, die gelegentlich dunkle Inhalte statt persistenter Uncensored-Ausgabe benötigen, generieren Standard-Instruction-Tuned-Modelle (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) mit gut strukturierten Prompts die meisten reifen literarischen Inhalte ohne Uncensored-Fine-Tune. Die ethische Grundlinie, die unabhängig vom Modell gilt: keine Inhalte, die Minderjährige in sexuellen Kontexten involvieren, keine nicht-konsensuellen Darstellungen identifizierbarer realer Personen, und sorgfältige Überlegung vor der öffentlichen Verbreitung.',
         bullets: [
-          'Hermes 3 Llama 3.1 — unsere Standardwahl für Belletristik; starkes Anweisungsfolgen, weniger willkürliche Ablehnungen.',
-          'Dolphin 3.0 Mistral — leichtere Option für 16–24-GB-Systeme; breiteres Uncensored-Spektrum als Hermes 3.',
+          'Hermes 3 Llama 3.1 (70B bei Q4 etwa 42 GB, 8B etwa 5 GB) — unsere Standardwahl für Belletristik; starkes Anweisungsfolgen, weniger willkürliche Ablehnungen.',
+          'Dolphin 3.0 Mistral 24B (bei Q4 etwa 16 GB) — für 16–24-GB-Systeme; breiteres Uncensored-Spektrum als Hermes 3.',
           'Standard Llama 3.3 70B und Qwen3 32B generieren die meisten reifen literarischen Inhalte mit strukturierten Prompts — für viele Anwendungsfälle ist kein Uncensored-Fine-Tune erforderlich.',
           'Alle Uncensored-Modelle laufen vollständig lokal über Ollama oder LM Studio — die Inferenz ruft keine Cloud auf.',
           'Ethische Grundlinie gilt unabhängig vom Modell: keine Minderjährigen, keine nicht-konsensuellen Darstellungen realer Personen.',
@@ -580,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Weiterführende Literatur', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/uncensored-local-llm-creative-writing-ethics-static.html',
-    gammaDescription: 'Die Präsentation zeigt: was „Uncensored"-Fine-Tuning wirklich bedeutet (RLHF-Entfernung vs. null Einschränkungen); eine 5-Modell-Vergleichstabelle (Hermes 3 Llama 3.1 bis Dolphin 3.0 Llama 3.1 8B mit VRAM, Ablehnungsrate, Anweisungsqualität); geeignete und ungeeignete Anwendungsfälle; Ollama-Einrichtungsbefehle; bleibende ethische Verantwortlichkeiten; und 5 häufige Fehler. Als PDF-Referenzkarte für Uncensored-LLM-Kreativschreiben herunterladen.',
+    gammaDescription: 'Die Präsentation zeigt: was „Uncensored"-Fine-Tuning wirklich bedeutet (RLHF-Entfernung vs. null Einschränkungen); eine 5-Modell-Vergleichstabelle (Hermes 3 Llama 3.1 bis Dolphin 3.0 Llama 3.1 8B mit VRAM, Uncensored-Spektrum, Anweisungsqualität); geeignete und ungeeignete Anwendungsfälle; Ollama-Einrichtungsbefehle; bleibende ethische Verantwortlichkeiten; und 5 häufige Fehler. Als PDF-Referenzkarte für Uncensored-LLM-Kreativschreiben herunterladen.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -643,10 +643,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die Modellbewertungen in diesem Leitfaden basieren auf dokumentierten Fähigkeiten von Modellschöpfern, öffentlichen Berichten und Benutzerdokumentation — nicht auf unabhängigen praktischen Tests durch PromptQuorum. Für ein Thema, bei dem Leser entscheiden, ob sie Modellempfehlungen zu einem sensiblen Thema vertrauen sollen, ist Transparenz zur Methode wichtig.',
         items: [
           '**Quellenmaterial:** Modellkarten, Creator-Dokumentation und veröffentlichte Fähigkeitsaussagen von Nous Research (Hermes 3) und Cognitive Computations (Dolphin 3.0).',
-          '**Ablehnungsrate-Klassifizierung:** Basierend auf dokumentierten Verhaltensmustern und Aussagen der Modellersteller zur Inhaltsbehandlung.',
+          '**Einstufung des Uncensored-Spektrums:** Basierend auf dokumentierten Verhaltensmustern und Aussagen der Modellersteller zur Inhaltsbehandlung.',
           '**Drift-Bewertung:** Basierend auf Benutzerberichten, Modelldokumentation und Beschreibungen des Fine-Tuning-Ansatzes.',
           '**Backend-Referenz:** Ollama 0.5+ mit Q4_K_M-Quantisierung für Reproduzierbarkeit — nicht als Messgrundelage.',
-          '**Ehrlichkeitseinschränkung:** Dies ist ein Informationsleitfaden, kein Benchmark. Die Drift-zu-Extremen- und Ablehnungsrate-Klassifizierungen spiegeln dokumentierte Verhaltensmuster wider, keine präzisen Messungen. Benutzer sollten das Verhalten in ihren eigenen Workflows überprüfen.',
+          '**Ehrlichkeitseinschränkung:** Dies ist ein Informationsleitfaden, kein Benchmark. Die Einstufungen zu Drift zu Extremen und Uncensored-Spektrum spiegeln dokumentierte Verhaltensmuster wider, keine präzisen Messungen. Benutzer sollten das Verhalten in ihren eigenen Workflows überprüfen.',
         ],
       },
       appropriateUse: {
@@ -693,13 +693,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modellvergleich: Uncensored-Optionen für Belletristik',
         content:
           '**Nicht alle Uncensored-Modelle sind gleich — der Grad der RLHF-Entfernung und die Qualität des Basismodells sind beide relevant für Belletristik-Anwendungsfälle.**',
-        columns: ['Modell', 'Basis', 'VRAM (Q4)', 'Ablehnungsrate', 'Anweisung (redaktionell)', 'Tendenz zu Extremen', 'Bestes Einsatzgebiet'],
+        columns: ['Modell', 'Basis', 'VRAM (Q4)', 'Uncensored-Spektrum', 'Anweisung (redaktionell)', 'Tendenz zu Extremen', 'Bestes Einsatzgebiet'],
         rows: [
-          { 'Modell': 'Hermes 3 [Llama](https://ollama.com/library/hermes3) 3.1 70B', 'Basis': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', 'Ablehnungsrate': 'Selektiv', 'Anweisung (redaktionell)': '★★★★★', 'Tendenz zu Extremen': 'Gering', 'Bestes Einsatzgebiet': 'Standardwahl für Belletristik aus redaktioneller Sicht — starkes Anweisungsfolgen laut Modellkarte' },
-          { 'Modell': 'Dolphin 3.0 [Mistral](https://ollama.com/library/mistral) 24B', 'Basis': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', 'Ablehnungsrate': 'Breit', 'Anweisung (redaktionell)': '★★★★☆', 'Tendenz zu Extremen': 'Gering-Mittel', 'Bestes Einsatzgebiet': '16–24-GB-Systeme; reife Inhalte über eine breitere Spanne' },
-          { 'Modell': 'Dolphin 3.0 Llama 3.1 8B', 'Basis': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Ablehnungsrate': 'Breit', 'Anweisung (redaktionell)': '★★★☆☆', 'Tendenz zu Extremen': 'Mittel', 'Bestes Einsatzgebiet': 'VRAM-arme Systeme; Kurzentwürfe, Prompt-Tests' },
-          { 'Modell': 'Hermes 3 Llama 3.1 8B', 'Basis': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Ablehnungsrate': 'Selektiv', 'Anweisung (redaktionell)': '★★★☆☆', 'Tendenz zu Extremen': 'Gering', 'Bestes Einsatzgebiet': 'Ressourcenbegrenzte Systeme; Dialog und kürzere Szenen' },
-          { 'Modell': 'Standard Llama 3.3 70B', 'Basis': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', 'Ablehnungsrate': 'Begrenzt', 'Anweisung (redaktionell)': '★★★★★', 'Tendenz zu Extremen': 'Keine', 'Bestes Einsatzgebiet': 'Dunkle Themen, moralische Komplexität, Gewalt — ohne explizit sexuellen Inhalt' },
+          { 'Modell': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Basis': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', 'Uncensored-Spektrum': 'Selektiv', 'Anweisung (redaktionell)': '★★★★★', 'Tendenz zu Extremen': 'Gering', 'Bestes Einsatzgebiet': 'Standardwahl für Belletristik aus redaktioneller Sicht — starkes Anweisungsfolgen laut Modellkarte' },
+          { 'Modell': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Basis': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', 'Uncensored-Spektrum': 'Breit', 'Anweisung (redaktionell)': '★★★★☆', 'Tendenz zu Extremen': 'Gering-Mittel', 'Bestes Einsatzgebiet': '16–24-GB-Systeme; reife Inhalte über eine breitere Spanne' },
+          { 'Modell': 'Dolphin 3.0 Llama 3.1 8B', 'Basis': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Uncensored-Spektrum': 'Breit', 'Anweisung (redaktionell)': '★★★☆☆', 'Tendenz zu Extremen': 'Mittel', 'Bestes Einsatzgebiet': 'VRAM-arme Systeme; Kurzentwürfe, Prompt-Tests' },
+          { 'Modell': 'Hermes 3 Llama 3.1 8B', 'Basis': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Uncensored-Spektrum': 'Selektiv', 'Anweisung (redaktionell)': '★★★☆☆', 'Tendenz zu Extremen': 'Gering', 'Bestes Einsatzgebiet': 'Ressourcenbegrenzte Systeme; Dialog und kürzere Szenen' },
+          { 'Modell': 'Standard Llama 3.3 70B', 'Basis': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', 'Uncensored-Spektrum': 'Begrenzt', 'Anweisung (redaktionell)': '★★★★★', 'Tendenz zu Extremen': 'Keine', 'Bestes Einsatzgebiet': 'Dunkle Themen, moralische Komplexität, Gewalt — ohne explizit sexuellen Inhalt' },
         ],
         callouts: [
           {
@@ -723,7 +723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Rang': '1', 'Modell': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '4,92 GB', 'Lizenz-Tag': 'llama3' },
           { 'Rang': '2', 'Modell': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '4,92 GB', 'Lizenz-Tag': 'llama3.1' },
           { 'Rang': '3', 'Modell': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Typ (laut Karte)': 'Abliteriert', 'Q4_K_M-Datei': '4,92 GB', 'Lizenz-Tag': 'llama3.1' },
-          { 'Rang': '4', 'Modell': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '14,33 GB', 'Lizenz-Tag': 'apache-2.0' },
+          { 'Rang': '4', 'Modell': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '14,33 GB', 'Lizenz-Tag': 'apache-2.0' },
           { 'Rang': '5', 'Modell': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Typ (laut Karte)': 'Abliteriert', 'Q4_K_M-Datei': '16,5 GB', 'Lizenz-Tag': 'gemma' },
           { 'Rang': '6', 'Modell': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Typ (laut Karte)': 'Neutrale Ausrichtung', 'Q4_K_M-Datei': '21,76 GB', 'Lizenz-Tag': 'apache-2.0' },
           { 'Rang': '7', 'Modell': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '42,52 GB', 'Lizenz-Tag': 'llama3' },
@@ -735,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Quellen der Dateigrößen:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 R1 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Q8_0-Dateien sind größer, etwa 8,54 GB bei den drei 8B-Modellen und 38,42 GB bei Hermes 4.3 36B.',
+          '**Quellen der Dateigrößen:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Q8_0-Dateien sind größer, etwa 8,54 GB bei den drei 8B-Modellen und 38,42 GB bei Hermes 4.3 36B.',
           '**Aussagen zu Verweigerungen stammen aus den Modellkarten, nicht aus eigenen Tests.** Nur Hermes 4.3 nennt eine Zahl: Laut Karte beantwortet es 74,60 % der RefusalBench-Fragen im Nicht-Reasoning-Modus und 72,29 % im Reasoning-Modus (Mittel aus 5 Läufen) und bezeichnet sich als führend unter nicht abliterierten Modellen in der RefusalBench-Bestenliste. Das ist eine Herstellerangabe, die wir nicht nachgeprüft haben.',
           '**Ollama:** `hermes3` (3b 2,0 GB, 8b 4,7 GB, 70b 40 GB, 405b 229 GB) und `dolphin3` (8b 4,9 GB) liegen in der Ollama-Bibliothek. Alle anderen Zeilen laufen mit `ollama run hf.co/<user>/<repo>`; laut Hugging Face-Dokumentation ist Q4_K_M die Standard-Quantisierung, wenn das Repository sie enthält.',
           '**LM Studio:** `lms get <model-name>@q4_k_m` durchsucht Online-Repositories und lädt die Quantisierung hinter dem `@` herunter.',
@@ -743,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Neuere Basismodelle außerhalb dieser Rangfolge:** huihui-ai veröffentlicht abliterierte Varianten von [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (Lizenz laut Karte apache-2.0, Q4_K-Datei 16,81 GB) und von [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) in mehreren Größen. Die Qwen-Karte nennt ihr Verfahren eine grobe Proof-of-Concept-Umsetzung. PromptQuorum hat sie nicht getestet, und dieselben rechtlichen Grenzen gelten.',
         ],
         promptExamples: [
-          { label: 'Ollama: die Modelle der Rangliste starten', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
+          { label: 'Ollama: die Modelle der Rangliste starten', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
           { label: 'LM Studio: eine Quantisierung herunterladen', text: '# LM Studio CLI: search and download; @ selects the quantization\nlms get <model-name>@q4_k_m\n\n# GGUF files you downloaded yourself can also be imported in the LM Studio app' },
           { label: 'llama.cpp: direkt von Hugging Face starten', text: '# llama.cpp (commands as written in its README)\nllama cli -hf mlabonne/gemma-3-27b-it-abliterated-GGUF\nllama serve -hf mlabonne/gemma-3-27b-it-abliterated-GGUF' },
         ],
@@ -936,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist das beste unzensierte lokale LLM?',
-            a: 'Ein einzelnes bestes gibt es nicht, es hängt von deinem Speicher ab. Diese Seite ordnet sieben Modelle mit geprüften Modellkarten nach Größe der Q4_K_M-Datei: Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B und Llama 3.1 8B Instruct abliterated (je 4,92 GB), Dolphin 3.0 R1 Mistral 24B (14,33 GB), Gemma 3 27B abliterated (16,5 GB), Hermes 4.3 36B (21,76 GB) und Hermes 3 Llama 3.1 70B (42,52 GB). Die Reihenfolge ist redaktionell und nach Hardware-Stufe, kein Benchmark, und wir haben diese Modelle nicht selbst ausgeführt.',
+            a: 'Ein einzelnes bestes gibt es nicht, es hängt von deinem Speicher ab. Diese Seite ordnet sieben Modelle mit geprüften Modellkarten nach Größe der Q4_K_M-Datei: Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B und Llama 3.1 8B Instruct abliterated (je 4,92 GB), Dolphin 3.0 Mistral 24B (14,33 GB), Gemma 3 27B abliterated (16,5 GB), Hermes 4.3 36B (21,76 GB) und Hermes 3 Llama 3.1 70B (42,52 GB). Die Reihenfolge ist redaktionell und nach Hardware-Stufe, kein Benchmark, und wir haben diese Modelle nicht selbst ausgeführt.',
           },
           {
             q: 'Welches ist das beste NSFW-LLM für den lokalen Einsatz?',
@@ -948,7 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie viel VRAM brauche ich für ein unzensiertes LLM?',
-            a: 'Mindestens die Größe der Q4_K_M-Datei plus Platz für Kontext-Cache und Laufzeit: 4,92 GB für die drei 8B-Modelle, 14,33 GB für Dolphin 3.0 R1 Mistral 24B, 16,5 GB für Gemma 3 27B abliterated, 21,76 GB für Hermes 4.3 36B und 42,52 GB für Hermes 3 Llama 3.1 70B. Q8_0-Dateien sind größer, etwa 8,54 GB bei den 8B-Modellen und 38,42 GB bei Hermes 4.3 36B.',
+            a: 'Mindestens die Größe der Q4_K_M-Datei plus Platz für Kontext-Cache und Laufzeit: 4,92 GB für die drei 8B-Modelle, 14,33 GB für Dolphin 3.0 Mistral 24B, 16,5 GB für Gemma 3 27B abliterated, 21,76 GB für Hermes 4.3 36B und 42,52 GB für Hermes 3 Llama 3.1 70B. Q8_0-Dateien sind größer, etwa 8,54 GB bei den 8B-Modellen und 38,42 GB bei Hermes 4.3 36B.',
           },
           {
             q: 'Wie starte ich ein unzensiertes LLM in Ollama, LM Studio oder llama.cpp?',
@@ -1029,10 +1029,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Quels LLM locaux non censurés les auteurs de fiction doivent-ils utiliser en 2026 ?',
         answer:
-          'Hermes 3 Llama 3.1 est notre choix par défaut parmi les modèles non censurés pour la fiction en 2026 — bonne qualité d\'instruction, bonne différenciation des voix de personnages, moins de refus arbitraires sans la tendance agressive que produisent certains modèles entièrement non censurés. Dolphin 3.0 Mistral est l\'alternative légère pour les systèmes 16–24 Go. Pour les auteurs qui ont besoin de contenu sombre occasionnel plutôt que d\'une sortie non censurée persistante, les modèles instruction-tuned standard (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) avec des prompts bien structurés génèrent la plupart des contenus littéraires matures sans nécessiter de fine-tune non censuré. La ligne éthique de base qui s\'applique indépendamment du modèle : aucun contenu impliquant des mineurs dans des contextes sexuels, aucune représentation non consentie de personnes réelles identifiables, et une réflexion approfondie avant de distribuer publiquement.',
+          'Hermes 3 Llama 3.1 est notre choix par défaut parmi les modèles non censurés pour la fiction en 2026 — bonne qualité d\'instruction, bonne différenciation des voix de personnages, moins de refus arbitraires sans la tendance agressive que produisent certains modèles entièrement non censurés. La mémoire décide de la taille : Hermes 3 70B demande environ 42 Go en Q4 ; sur un système 16–24 Go, prenez Dolphin 3.0 Mistral 24B (environ 16 Go) ; en dessous, Hermes 3 8B (environ 5 Go). Pour les auteurs qui ont besoin de contenu sombre occasionnel plutôt que d\'une sortie non censurée persistante, les modèles instruction-tuned standard (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) avec des prompts bien structurés génèrent la plupart des contenus littéraires matures sans nécessiter de fine-tune non censuré. La ligne éthique de base qui s\'applique indépendamment du modèle : aucun contenu impliquant des mineurs dans des contextes sexuels, aucune représentation non consentie de personnes réelles identifiables, et une réflexion approfondie avant de distribuer publiquement.',
         bullets: [
-          'Hermes 3 Llama 3.1 — notre choix par défaut pour la fiction ; bonne qualité d\'instruction, moins de refus arbitraires.',
-          'Dolphin 3.0 Mistral — option légère pour les systèmes 16–24 Go ; plage non censurée plus large qu\'Hermes 3.',
+          'Hermes 3 Llama 3.1 (70B environ 42 Go en Q4, 8B environ 5 Go) — notre choix par défaut pour la fiction ; bonne qualité d\'instruction, moins de refus arbitraires.',
+          'Dolphin 3.0 Mistral 24B (environ 16 Go en Q4) — pour les systèmes 16–24 Go ; plage non censurée plus large qu\'Hermes 3.',
           'Les modèles standard Llama 3.3 70B et Qwen3 32B génèrent la plupart des contenus littéraires matures avec des prompts structurés — aucun fine-tune non censuré requis pour de nombreux cas d\'usage.',
           'Tous les modèles non censurés fonctionnent entièrement en local via Ollama ou LM Studio — l\'inférence n\'appelle aucun service cloud.',
           'La ligne éthique de base s\'applique quel que soit le modèle : aucun mineur, aucune représentation non consentie de personnes réelles.',
@@ -1061,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lectures complémentaires', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/uncensored-local-llm-creative-writing-ethics-static.html',
-    gammaDescription: 'La présentation ci-dessous couvre : ce que signifie réellement le fine-tuning « non censuré » (suppression du RLHF vs. zéro contrainte) ; un tableau de comparaison de 5 modèles (Hermes 3 Llama 3.1 à Dolphin 3.0 Llama 3.1 8B avec VRAM, taux de refus, qualité d\'instruction) ; cas d\'usage appropriés et inappropriés ; commandes de configuration Ollama ; responsabilités éthiques qui subsistent ; et 5 erreurs courantes. Téléchargez le PDF comme carte de référence pour l\'écriture créative avec LLM non censuré.',
+    gammaDescription: 'La présentation ci-dessous couvre : ce que signifie réellement le fine-tuning « non censuré » (suppression du RLHF vs. zéro contrainte) ; un tableau de comparaison de 5 modèles (Hermes 3 Llama 3.1 à Dolphin 3.0 Llama 3.1 8B avec VRAM, portée non censurée, qualité d\'instruction) ; cas d\'usage appropriés et inappropriés ; commandes de configuration Ollama ; responsabilités éthiques qui subsistent ; et 5 erreurs courantes. Téléchargez le PDF comme carte de référence pour l\'écriture créative avec LLM non censuré.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1124,10 +1124,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les verdicts sur les modèles dans ce guide sont basés sur les capacités documentées des créateurs de modèles, les rapports publics et la documentation utilisateur — et non sur des tests pratiques indépendants réalisés par PromptQuorum. Pour un sujet où les lecteurs décident s\'ils peuvent faire confiance aux recommandations de modèles sur un sujet sensible, la transparence sur la méthode compte.',
         items: [
           '**Matériel source :** Fiches de modèles, documentation des créateurs et déclarations de capacités publiées par Nous Research (Hermes 3) et Cognitive Computations (Dolphin 3.0).',
-          '**Classification du taux de refus :** Basée sur les modes de comportement documentés et les déclarations des créateurs de modèles sur le traitement du contenu.',
+          '**Classification de la portée non censurée :** Basée sur les modes de comportement documentés et les déclarations des créateurs de modèles sur le traitement du contenu.',
           '**Évaluation de dérive :** Informée par les rapports d\'utilisateurs, la documentation du modèle et les descriptions de l\'approche de fine-tuning.',
           '**Référence backend :** Ollama 0.5+ avec quantification Q4_K_M pour la reproductibilité — pas comme base de mesure.',
-          '**Contrainte d\'honnêteté :** Ceci est un guide informatif, pas un benchmark. Les classifications de dérive vers l\'extrême et de taux de refus reflètent les modes de comportement documentés, pas les mesures précises. Les utilisateurs doivent vérifier le comportement dans leurs propres workflows.',
+          '**Contrainte d\'honnêteté :** Ceci est un guide informatif, pas un benchmark. Les classifications de dérive vers l\'extrême et de portée non censurée reflètent les modes de comportement documentés, pas les mesures précises. Les utilisateurs doivent vérifier le comportement dans leurs propres workflows.',
         ],
       },
       appropriateUse: {
@@ -1174,13 +1174,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comparaison des modèles : options non censurées pour la fiction',
         content:
           '**Tous les modèles non censurés ne se valent pas — le degré de suppression RLHF et la qualité du modèle de base comptent tous deux pour les cas d\'usage d\'écriture fictionnelle.**',
-        columns: ['Modèle', 'Base', 'VRAM (Q4)', 'Taux de refus', 'Instructions (éditorial)', 'Dérive vers l\'extrême', 'Idéal pour'],
+        columns: ['Modèle', 'Base', 'VRAM (Q4)', 'Portée non censurée', 'Instructions (éditorial)', 'Dérive vers l\'extrême', 'Idéal pour'],
         rows: [
-          { 'Modèle': 'Hermes 3 [Llama](https://ollama.com/library/hermes3) 3.1 70B', 'Base': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 Go', 'Taux de refus': 'Sélectif', 'Instructions (éditorial)': '★★★★★', 'Dérive vers l\'extrême': 'Faible', 'Idéal pour': 'Choix par défaut pour la fiction (avis éditorial) — bon suivi d\'instructions selon la fiche du modèle' },
-          { 'Modèle': 'Dolphin 3.0 [Mistral](https://ollama.com/library/mistral) 24B', 'Base': 'Mistral 24B', 'VRAM (Q4)': '~16 Go', 'Taux de refus': 'Large', 'Instructions (éditorial)': '★★★★☆', 'Dérive vers l\'extrême': 'Faible à modérée', 'Idéal pour': 'Systèmes 16–24 Go ; contenu mature sur une plus large plage' },
-          { 'Modèle': 'Dolphin 3.0 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 Go', 'Taux de refus': 'Large', 'Instructions (éditorial)': '★★★☆☆', 'Dérive vers l\'extrême': 'Modérée', 'Idéal pour': 'Systèmes à VRAM limitée ; ébauches courtes, test de prompts' },
-          { 'Modèle': 'Hermes 3 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 Go', 'Taux de refus': 'Sélectif', 'Instructions (éditorial)': '★★★☆☆', 'Dérive vers l\'extrême': 'Faible', 'Idéal pour': 'Ressources limitées ; dialogues et scènes courtes' },
-          { 'Modèle': 'Standard Llama 3.3 70B', 'Base': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 Go', 'Taux de refus': 'Limité', 'Instructions (éditorial)': '★★★★★', 'Dérive vers l\'extrême': 'Aucune', 'Idéal pour': 'Thèmes sombres, complexité morale, violence — sans contenu sexuel explicite' },
+          { 'Modèle': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Base': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 Go', 'Portée non censurée': 'Sélectif', 'Instructions (éditorial)': '★★★★★', 'Dérive vers l\'extrême': 'Faible', 'Idéal pour': 'Choix par défaut pour la fiction (avis éditorial) — bon suivi d\'instructions selon la fiche du modèle' },
+          { 'Modèle': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Base': 'Mistral 24B', 'VRAM (Q4)': '~16 Go', 'Portée non censurée': 'Large', 'Instructions (éditorial)': '★★★★☆', 'Dérive vers l\'extrême': 'Faible à modérée', 'Idéal pour': 'Systèmes 16–24 Go ; contenu mature sur une plus large plage' },
+          { 'Modèle': 'Dolphin 3.0 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 Go', 'Portée non censurée': 'Large', 'Instructions (éditorial)': '★★★☆☆', 'Dérive vers l\'extrême': 'Modérée', 'Idéal pour': 'Systèmes à VRAM limitée ; ébauches courtes, test de prompts' },
+          { 'Modèle': 'Hermes 3 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 Go', 'Portée non censurée': 'Sélectif', 'Instructions (éditorial)': '★★★☆☆', 'Dérive vers l\'extrême': 'Faible', 'Idéal pour': 'Ressources limitées ; dialogues et scènes courtes' },
+          { 'Modèle': 'Standard Llama 3.3 70B', 'Base': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 Go', 'Portée non censurée': 'Limité', 'Instructions (éditorial)': '★★★★★', 'Dérive vers l\'extrême': 'Aucune', 'Idéal pour': 'Thèmes sombres, complexité morale, violence — sans contenu sexuel explicite' },
         ],
         callouts: [
           {
@@ -1204,7 +1204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Rang': '1', 'Modèle': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '4,92 Go', 'Licence (tag)': 'llama3' },
           { 'Rang': '2', 'Modèle': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '4,92 Go', 'Licence (tag)': 'llama3.1' },
           { 'Rang': '3', 'Modèle': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Type (selon la fiche)': 'Abliteré', 'Fichier Q4_K_M': '4,92 Go', 'Licence (tag)': 'llama3.1' },
-          { 'Rang': '4', 'Modèle': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '14,33 Go', 'Licence (tag)': 'apache-2.0' },
+          { 'Rang': '4', 'Modèle': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '14,33 Go', 'Licence (tag)': 'apache-2.0' },
           { 'Rang': '5', 'Modèle': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Type (selon la fiche)': 'Abliteré', 'Fichier Q4_K_M': '16,5 Go', 'Licence (tag)': 'gemma' },
           { 'Rang': '6', 'Modèle': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Type (selon la fiche)': 'Alignement neutre', 'Fichier Q4_K_M': '21,76 Go', 'Licence (tag)': 'apache-2.0' },
           { 'Rang': '7', 'Modèle': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '42,52 Go', 'Licence (tag)': 'llama3' },
@@ -1216,7 +1216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Sources des tailles de fichier :** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 R1 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Les fichiers Q8_0 sont plus gros, par exemple 8,54 Go pour les trois modèles 8B et 38,42 Go pour Hermes 4.3 36B.',
+          '**Sources des tailles de fichier :** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Les fichiers Q8_0 sont plus gros, par exemple 8,54 Go pour les trois modèles 8B et 38,42 Go pour Hermes 4.3 36B.',
           '**Les affirmations sur les refus viennent des fiches de modèle, pas de nos propres tests.** Seul Hermes 4.3 publie un chiffre : sa fiche indique 74,60 % de réponses aux questions de RefusalBench en mode sans raisonnement et 72,29 % en mode raisonnement (moyenne de 5 essais), et se présente comme l\'état de l\'art parmi les modèles non abliterés du classement RefusalBench. C\'est une déclaration du fournisseur que nous n\'avons pas reproduite.',
           '**Ollama :** `hermes3` (3b 2,0 Go, 8b 4,7 Go, 70b 40 Go, 405b 229 Go) et `dolphin3` (8b 4,9 Go) figurent dans la bibliothèque Ollama. Toutes les autres lignes se lancent avec `ollama run hf.co/<user>/<repo>` ; la documentation de Hugging Face indique Q4_K_M comme quantification par défaut quand le dépôt la contient.',
           '**LM Studio :** `lms get <model-name>@q4_k_m` recherche dans les dépôts en ligne et télécharge la quantification indiquée après le `@`.',
@@ -1224,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bases plus récentes hors classement :** huihui-ai publie des versions abliterées de [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (licence apache-2.0 selon la fiche, fichier Q4_K 16,81 Go) et de [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) en plusieurs tailles. La fiche Qwen qualifie sa méthode d\'implémentation rudimentaire, à titre de preuve de concept. PromptQuorum ne les a pas testées, et les mêmes limites légales s\'appliquent.',
         ],
         promptExamples: [
-          { label: 'Ollama : lancer les modèles du classement', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
+          { label: 'Ollama : lancer les modèles du classement', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
           { label: 'LM Studio : télécharger une quantification', text: '# LM Studio CLI: search and download; @ selects the quantization\nlms get <model-name>@q4_k_m\n\n# GGUF files you downloaded yourself can also be imported in the LM Studio app' },
           { label: 'llama.cpp : lancer depuis Hugging Face', text: '# llama.cpp (commands as written in its README)\nllama cli -hf mlabonne/gemma-3-27b-it-abliterated-GGUF\nllama serve -hf mlabonne/gemma-3-27b-it-abliterated-GGUF' },
         ],
@@ -1417,7 +1417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel est le meilleur LLM local non censuré ?',
-            a: 'Il n\'y a pas de meilleur modèle unique : cela dépend de votre mémoire. Cette page classe sept modèles aux fiches vérifiées par taille de fichier Q4_K_M : Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B et Llama 3.1 8B Instruct abliterated (4,92 Go chacun), Dolphin 3.0 R1 Mistral 24B (14,33 Go), Gemma 3 27B abliterated (16,5 Go), Hermes 4.3 36B (21,76 Go) et Hermes 3 Llama 3.1 70B (42,52 Go). L\'ordre est éditorial, par palier matériel, ce n\'est pas un benchmark, et nous n\'avons pas exécuté ces modèles nous-mêmes.',
+            a: 'Il n\'y a pas de meilleur modèle unique : cela dépend de votre mémoire. Cette page classe sept modèles aux fiches vérifiées par taille de fichier Q4_K_M : Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B et Llama 3.1 8B Instruct abliterated (4,92 Go chacun), Dolphin 3.0 Mistral 24B (14,33 Go), Gemma 3 27B abliterated (16,5 Go), Hermes 4.3 36B (21,76 Go) et Hermes 3 Llama 3.1 70B (42,52 Go). L\'ordre est éditorial, par palier matériel, ce n\'est pas un benchmark, et nous n\'avons pas exécuté ces modèles nous-mêmes.',
           },
           {
             q: 'Quel est le meilleur LLM NSFW à exécuter en local ?',
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'De combien de VRAM ai-je besoin pour un LLM non censuré ?',
-            a: 'Au minimum la taille du fichier Q4_K_M, plus de la place pour le cache de contexte et l\'exécution : 4,92 Go pour les trois modèles 8B, 14,33 Go pour Dolphin 3.0 R1 Mistral 24B, 16,5 Go pour Gemma 3 27B abliterated, 21,76 Go pour Hermes 4.3 36B et 42,52 Go pour Hermes 3 Llama 3.1 70B. Les fichiers Q8_0 sont plus gros, par exemple 8,54 Go pour les modèles 8B et 38,42 Go pour Hermes 4.3 36B.',
+            a: 'Au minimum la taille du fichier Q4_K_M, plus de la place pour le cache de contexte et l\'exécution : 4,92 Go pour les trois modèles 8B, 14,33 Go pour Dolphin 3.0 Mistral 24B, 16,5 Go pour Gemma 3 27B abliterated, 21,76 Go pour Hermes 4.3 36B et 42,52 Go pour Hermes 3 Llama 3.1 70B. Les fichiers Q8_0 sont plus gros, par exemple 8,54 Go pour les modèles 8B et 38,42 Go pour Hermes 4.3 36B.',
           },
           {
             q: 'Comment exécuter un LLM non censuré avec Ollama, LM Studio ou llama.cpp ?',
@@ -1510,10 +1510,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: '2026年にフィクション作家が使うべき無検閲ローカルLLMは？',
         answer:
-          'Hermes 3 Llama 3.1は2026年のフィクション向けに当サイトが標準として選ぶ無検閲モデルです――強力な指示追従性、良好なキャラクターボイス分化、一部の完全無検閲ファインチューンが生成するような攻撃的な出力を伴わない少ない任意拒否。Dolphin 3.0 Mistralは16〜24 GBシステム向けの軽量な代替です。永続的な無検閲出力ではなく、時折ダークなコンテンツが必要な作家向けには、標準命令チューニングモデル（Llama 3.3 70B、[Qwen3](https://ollama.com/library/qwen3) 32B）が適切に構造化されたプロンプトで無検閲ファインチューンなしに大半の成人向け文学コンテンツを生成します。モデルに関わらず適用される倫理的基準：性的文脈での未成年者を含むコンテンツなし、識別可能な実在人物の非合意的描写なし、公開配布前の慎重な検討。',
+          'Hermes 3 Llama 3.1は2026年のフィクション向けに当サイトが標準として選ぶ無検閲モデルです――強力な指示追従性、良好なキャラクターボイス分化、一部の完全無検閲ファインチューンが生成するような攻撃的な出力を伴わない少ない任意拒否。サイズはメモリで決まります。Hermes 3 70BはQ4で約42 GB必要です。16〜24 GBのシステムではDolphin 3.0 Mistral 24B（約16 GB）、それより少ない場合はHermes 3 8B（約5 GB）を選びます。永続的な無検閲出力ではなく、時折ダークなコンテンツが必要な作家向けには、標準命令チューニングモデル（Llama 3.3 70B、[Qwen3](https://ollama.com/library/qwen3) 32B）が適切に構造化されたプロンプトで無検閲ファインチューンなしに大半の成人向け文学コンテンツを生成します。モデルに関わらず適用される倫理的基準：性的文脈での未成年者を含むコンテンツなし、識別可能な実在人物の非合意的描写なし、公開配布前の慎重な検討。',
         bullets: [
-          'Hermes 3 Llama 3.1 ― フィクション向けの当サイトの標準選択。強力な指示追従性、任意拒否が少ない。',
-          'Dolphin 3.0 Mistral ― 16〜24 GBシステム向け軽量選択肢。Hermes 3より広い無検閲範囲。',
+          'Hermes 3 Llama 3.1（70BはQ4で約42 GB、8Bは約5 GB）― フィクション向けの当サイトの標準選択。強力な指示追従性、任意拒否が少ない。',
+          'Dolphin 3.0 Mistral 24B（Q4で約16 GB）― 16〜24 GBシステム向け。Hermes 3より広い無検閲範囲。',
           'Standard Llama 3.3 70BとQwen3 32Bは構造化プロンプトで大半の成人向け文学コンテンツを生成 ― 多くのユースケースで無検閲ファインチューン不要。',
           'すべての無検閲モデルはOllamaまたはLM Studio経由で完全ローカル動作 ― 推論はクラウドを呼び出さない。',
           'モデルに関わらず倫理的基準が適用：未成年者なし、実在人物の非合意的描写なし。',
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '関連読み物', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/uncensored-local-llm-creative-writing-ethics-static.html',
-    gammaDescription: '以下のスライドデッキでは：「無検閲」ファインチューニングが実際に意味すること（RLHF除去対ゼロ制約）；5モデル比較表（Hermes 3 Llama 3.1からDolphin 3.0 Llama 3.1 8BまでのVRAM、拒否率、指示品質）；適切・不適切なユースケース；Ollamaセットアップコマンド；ローカルセットアップに関わらず残る倫理的責任；5つのよくある間違いを掲載。PDFを無検閲ローカルLLM創作活動リファレンスカードとしてダウンロードしてください。',
+    gammaDescription: '以下のスライドデッキでは：「無検閲」ファインチューニングが実際に意味すること（RLHF除去対ゼロ制約）；5モデル比較表（Hermes 3 Llama 3.1からDolphin 3.0 Llama 3.1 8BまでのVRAM、無検閲の範囲、指示品質）；適切・不適切なユースケース；Ollamaセットアップコマンド；ローカルセットアップに関わらず残る倫理的責任；5つのよくある間違いを掲載。PDFを無検閲ローカルLLM創作活動リファレンスカードとしてダウンロードしてください。',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1607,9 +1607,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'このガイドのモデル評価は、モデル作成者の公開ドキュメント、公開レポート、ユーザー向け資料に基づくもので、PromptQuorumによる独自の実機テストではありません。センシティブなテーマのモデル推奨を信頼するかどうかを判断する読者のために、方法論の透明性が重要です。',
         items: [
           '**ソース資料：** Nous Research (Hermes 3) と Cognitive Computations (Dolphin 3.0) からのモデルカード、クリエイタードキュメント、公開キャパビリティステートメント。',
-          '**拒否率分類：** 文書化されたビヘイビアパターンおよびモデルクリエイターのコンテンツ処理に関する声明に基づく。',
+          '**無検閲の範囲の分類：** 文書化されたビヘイビアパターンおよびモデルクリエイターのコンテンツ処理に関する声明に基づく。',
           '**ドリフト評価：** ユーザーレポート、モデルドキュメント、ファインチューニングアプローチの説明により知らされている。',
-          '**誠実さの制約：** これは情報ガイドであり、ベンチマークではありません。ドリフトと拒否率の分類は文書化されたビヘイビアパターンを反映しており、正確な測定ではありません。ユーザーは自分のワークフローで動作を確認すべき。',
+          '**誠実さの制約：** これは情報ガイドであり、ベンチマークではありません。ドリフトと無検閲の範囲の分類は文書化されたビヘイビアパターンを反映しており、正確な測定ではありません。ユーザーは自分のワークフローで動作を確認すべき。',
         ],
       },
       appropriateUse: {
@@ -1656,13 +1656,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'モデル比較：フィクション向けの無検閲オプション',
         content:
           '**すべての無検閲モデルが同等ではありません――RLHF除去の度合いとベースモデルの品質の両方が、フィクション執筆ユースケースに重要です。**',
-        columns: ['モデル', 'ベース', 'VRAM (Q4)', '拒否率', '指示追従（編集部評価）', '極端化傾向', '最適用途'],
+        columns: ['モデル', 'ベース', 'VRAM (Q4)', '無検閲の範囲', '指示追従（編集部評価）', '極端化傾向', '最適用途'],
         rows: [
-          { 'モデル': 'Hermes 3 [Llama](https://ollama.com/library/hermes3) 3.1 70B', 'ベース': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', '拒否率': '選択的', '指示追従（編集部評価）': '★★★★★', '極端化傾向': '低', '最適用途': '編集部の見解ではフィクションのデフォルト選択 ― モデルカード上、指示追従性が高い' },
-          { 'モデル': 'Dolphin 3.0 [Mistral](https://ollama.com/library/mistral) 24B', 'ベース': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', '拒否率': '広範', '指示追従（編集部評価）': '★★★★☆', '極端化傾向': '低〜中', '最適用途': '16〜24 GBシステム；広い範囲での成人向けコンテンツ' },
-          { 'モデル': 'Dolphin 3.0 Llama 3.1 8B', 'ベース': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '拒否率': '広範', '指示追従（編集部評価）': '★★★☆☆', '極端化傾向': '中', '最適用途': '低VRAMシステム；短編草稿、プロンプトテスト' },
-          { 'モデル': 'Hermes 3 Llama 3.1 8B', 'ベース': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '拒否率': '選択的', '指示追従（編集部評価）': '★★★☆☆', '極端化傾向': '低', '最適用途': 'リソース制限環境；対話と短い場面' },
-          { 'モデル': 'Standard Llama 3.3 70B', 'ベース': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', '拒否率': '限定的', '指示追従（編集部評価）': '★★★★★', '極端化傾向': 'なし', '最適用途': 'ダークなテーマ、道徳的複雑性、暴力 ― 明示的な性的コンテンツ不要の場合' },
+          { 'モデル': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'ベース': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', '無検閲の範囲': '選択的', '指示追従（編集部評価）': '★★★★★', '極端化傾向': '低', '最適用途': '編集部の見解ではフィクションのデフォルト選択 ― モデルカード上、指示追従性が高い' },
+          { 'モデル': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'ベース': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', '無検閲の範囲': '広範', '指示追従（編集部評価）': '★★★★☆', '極端化傾向': '低〜中', '最適用途': '16〜24 GBシステム；広い範囲での成人向けコンテンツ' },
+          { 'モデル': 'Dolphin 3.0 Llama 3.1 8B', 'ベース': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '無検閲の範囲': '広範', '指示追従（編集部評価）': '★★★☆☆', '極端化傾向': '中', '最適用途': '低VRAMシステム；短編草稿、プロンプトテスト' },
+          { 'モデル': 'Hermes 3 Llama 3.1 8B', 'ベース': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '無検閲の範囲': '選択的', '指示追従（編集部評価）': '★★★☆☆', '極端化傾向': '低', '最適用途': 'リソース制限環境；対話と短い場面' },
+          { 'モデル': 'Standard Llama 3.3 70B', 'ベース': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', '無検閲の範囲': '限定的', '指示追従（編集部評価）': '★★★★★', '極端化傾向': 'なし', '最適用途': 'ダークなテーマ、道徳的複雑性、暴力 ― 明示的な性的コンテンツ不要の場合' },
         ],
         callouts: [
           {
@@ -1713,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '順位': '1', 'モデル': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '4.92 GB', 'ライセンスtag': 'llama3' },
           { '順位': '2', 'モデル': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '4.92 GB', 'ライセンスtag': 'llama3.1' },
           { '順位': '3', 'モデル': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', '種類（カード記載）': 'アブリテレーション済み', 'Q4_K_Mファイル': '4.92 GB', 'ライセンスtag': 'llama3.1' },
-          { '順位': '4', 'モデル': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '14.33 GB', 'ライセンスtag': 'apache-2.0' },
+          { '順位': '4', 'モデル': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '14.33 GB', 'ライセンスtag': 'apache-2.0' },
           { '順位': '5', 'モデル': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', '種類（カード記載）': 'アブリテレーション済み', 'Q4_K_Mファイル': '16.5 GB', 'ライセンスtag': 'gemma' },
           { '順位': '6', 'モデル': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', '種類（カード記載）': '中立的なアライメント', 'Q4_K_Mファイル': '21.76 GB', 'ライセンスtag': 'apache-2.0' },
           { '順位': '7', 'モデル': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '42.52 GB', 'ライセンスtag': 'llama3' },
@@ -1725,7 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**ファイルサイズの出典：** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 R1 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF)。Q8_0ファイルはさらに大きく、たとえば8Bの3モデルは8.54 GB、Hermes 4.3 36Bは38.42 GBです。',
+          '**ファイルサイズの出典：** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF)。Q8_0ファイルはさらに大きく、たとえば8Bの3モデルは8.54 GB、Hermes 4.3 36Bは38.42 GBです。',
           '**拒否に関する記述はモデルカードに基づくもので、当社の検証ではありません。** 拒否の数値を公表しているのはHermes 4.3だけです。カードによると、RefusalBenchの質問に非推論モードで74.60%、推論モードで72.29%回答し（5回の平均）、そのリーダーボードの非アブリテレーションモデルでは最先端だとしています。これは提供元の自己申告で、当社は再現していません。',
           '**Ollama：** `hermes3`（3b 2.0 GB、8b 4.7 GB、70b 40 GB、405b 229 GB）と`dolphin3`（8b 4.9 GB）はOllamaライブラリにあります。ほかの行は`ollama run hf.co/<user>/<repo>`で実行します。Hugging Faceのドキュメントでは、リポジトリにQ4_K_Mがあればそれが既定の量子化です。',
           '**LM Studio：** `lms get <model-name>@q4_k_m`はオンラインのリポジトリを検索し、`@`以降で指定した量子化をダウンロードします。',
@@ -1733,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ランキング外の新しいベース：** huihui-aiは[Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF)のabliterated版（カード記載のライセンスはapache-2.0、Q4_Kファイル16.81 GB）と、複数サイズの[Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated)版を公開しています。Qwenのカードは手法を粗い概念実証の実装と説明しています。PromptQuorumはこれらを未検証で、同じ法的な制限が適用されます。',
         ],
         promptExamples: [
-          { label: 'Ollama：ランキングのモデルを実行', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
+          { label: 'Ollama：ランキングのモデルを実行', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
           { label: 'LM Studio：量子化をダウンロード', text: '# LM Studio CLI: search and download; @ selects the quantization\nlms get <model-name>@q4_k_m\n\n# GGUF files you downloaded yourself can also be imported in the LM Studio app' },
           { label: 'llama.cpp：Hugging Faceから実行', text: '# llama.cpp (commands as written in its README)\nllama cli -hf mlabonne/gemma-3-27b-it-abliterated-GGUF\nllama serve -hf mlabonne/gemma-3-27b-it-abliterated-GGUF' },
         ],
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'おすすめの無検閲ローカルLLMは？',
-            a: '唯一の最良モデルはなく、お使いのメモリ次第です。このページでは、モデルカードを確認できた7モデルをQ4_K_Mのファイルサイズ順に並べています。Hermes 3 Llama 3.1 8B、Dolphin 3.0 Llama 3.1 8B、Llama 3.1 8B Instruct abliterated（各4.92 GB）、Dolphin 3.0 R1 Mistral 24B（14.33 GB）、Gemma 3 27B abliterated（16.5 GB）、Hermes 4.3 36B（21.76 GB）、Hermes 3 Llama 3.1 70B（42.52 GB）です。順序は編集部によるハードウェア段階別でベンチマークではなく、当社がこれらのモデルを実行したわけでもありません。',
+            a: '唯一の最良モデルはなく、お使いのメモリ次第です。このページでは、モデルカードを確認できた7モデルをQ4_K_Mのファイルサイズ順に並べています。Hermes 3 Llama 3.1 8B、Dolphin 3.0 Llama 3.1 8B、Llama 3.1 8B Instruct abliterated（各4.92 GB）、Dolphin 3.0 Mistral 24B（14.33 GB）、Gemma 3 27B abliterated（16.5 GB）、Hermes 4.3 36B（21.76 GB）、Hermes 3 Llama 3.1 70B（42.52 GB）です。順序は編集部によるハードウェア段階別でベンチマークではなく、当社がこれらのモデルを実行したわけでもありません。',
           },
           {
             q: 'ローカルで動かせるおすすめのNSFW LLMは？',
@@ -1955,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '無検閲LLMにはどれくらいのVRAMが必要ですか？',
-            a: '最低でもQ4_K_Mのファイルサイズに加え、コンテキストキャッシュと実行環境の分が必要です。8Bの3モデルは4.92 GB、Dolphin 3.0 R1 Mistral 24Bは14.33 GB、Gemma 3 27B abliteratedは16.5 GB、Hermes 4.3 36Bは21.76 GB、Hermes 3 Llama 3.1 70Bは42.52 GBです。Q8_0はさらに大きく、8Bモデルで8.54 GB、Hermes 4.3 36Bで38.42 GBです。',
+            a: '最低でもQ4_K_Mのファイルサイズに加え、コンテキストキャッシュと実行環境の分が必要です。8Bの3モデルは4.92 GB、Dolphin 3.0 Mistral 24Bは14.33 GB、Gemma 3 27B abliteratedは16.5 GB、Hermes 4.3 36Bは21.76 GB、Hermes 3 Llama 3.1 70Bは42.52 GBです。Q8_0はさらに大きく、8Bモデルで8.54 GB、Hermes 4.3 36Bで38.42 GBです。',
           },
           {
             q: '無検閲LLMをOllama、LM Studio、llama.cppで動かすには？',
@@ -2036,10 +2036,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '2026年小说作家应使用哪些无审查本地LLM？',
         answer:
-          'Hermes 3 Llama 3.1是我们在2026年小说创作中的默认首选无审查模型——强大的指令遵循性、良好的角色声音分化、较少的任意拒绝，且不会出现某些完全无审查微调模型产生的激进输出。Dolphin 3.0 Mistral是16至24 GB系统的轻量级替代选项。对于只需偶尔使用黑暗内容而非持续无审查输出的作家，标准指令调优模型（Llama 3.3 70B、[Qwen3](https://ollama.com/library/qwen3) 32B）配合结构良好的提示词可以在无需无审查微调的情况下生成大多数成人向文学内容。无论使用何种模型，伦理底线始终适用：不得生成涉及未成年人的性内容，不得非合意描绘可识别的真实人物，公开分发前需谨慎考虑。',
+          'Hermes 3 Llama 3.1是我们在2026年小说创作中的默认首选无审查模型——强大的指令遵循性、良好的角色声音分化、较少的任意拒绝，且不会出现某些完全无审查微调模型产生的激进输出。具体尺寸取决于内存：Hermes 3 70B在Q4下约需42 GB；16至24 GB系统请用Dolphin 3.0 Mistral 24B（约16 GB）；内存更小则用Hermes 3 8B（约5 GB）。对于只需偶尔使用黑暗内容而非持续无审查输出的作家，标准指令调优模型（Llama 3.3 70B、[Qwen3](https://ollama.com/library/qwen3) 32B）配合结构良好的提示词可以在无需无审查微调的情况下生成大多数成人向文学内容。无论使用何种模型，伦理底线始终适用：不得生成涉及未成年人的性内容，不得非合意描绘可识别的真实人物，公开分发前需谨慎考虑。',
         bullets: [
-          'Hermes 3 Llama 3.1 ― 我们的小说创作默认首选，指令遵循性强，任意拒绝少。',
-          'Dolphin 3.0 Mistral ― 16至24 GB系统的轻量选项，无审查范围比Hermes 3更广。',
+          'Hermes 3 Llama 3.1（70B在Q4下约42 GB，8B约5 GB）― 我们的小说创作默认首选，指令遵循性强，任意拒绝少。',
+          'Dolphin 3.0 Mistral 24B（Q4约16 GB）― 适合16至24 GB系统，无审查范围比Hermes 3更广。',
           'Standard Llama 3.3 70B和Qwen3 32B配合结构化提示词可生成大多数成人向文学内容——许多场景无需无审查微调。',
           '所有无审查模型均可通过Ollama或LM Studio完全本地运行——推理不调用云服务。',
           '无论使用何种模型，伦理底线均适用：不涉及未成年人，不非合意描绘真实人物。',
@@ -2068,7 +2068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '延伸阅读', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/uncensored-local-llm-creative-writing-ethics-static.html',
-    gammaDescription: '以下幻灯片包含：「无审查」微调的真实含义（RLHF移除对比零约束）；5模型对比表（Hermes 3 Llama 3.1至Dolphin 3.0 Llama 3.1 8B，含VRAM、拒绝率、指令质量）；适用与不适用场景；Ollama配置命令；无论本地配置如何仍需承担的伦理责任；以及5个常见错误。将PDF作为无审查本地LLM创意写作参考卡下载。',
+    gammaDescription: '以下幻灯片包含：「无审查」微调的真实含义（RLHF移除对比零约束）；5模型对比表（Hermes 3 Llama 3.1至Dolphin 3.0 Llama 3.1 8B，含VRAM、无审查范围、指令质量）；适用与不适用场景；Ollama配置命令；无论本地配置如何仍需承担的伦理责任；以及5个常见错误。将PDF作为无审查本地LLM创意写作参考卡下载。',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -2131,9 +2131,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '本指南对模型的评价基于模型作者发布的模型卡、官方文档和公开报告，并非PromptQuorum独立进行的实测。对于读者需要决定是否信任某敏感主题模型推荐的话题，方法论的透明度至关重要。',
         items: [
           '**资料来源：** Nous Research（Hermes 3）和Cognitive Computations（Dolphin 3.0）发布的模型卡、创作者文档和公开的能力说明。',
-          '**拒绝率分类：** 依据公开记录的行为模式以及模型创作者关于内容处理的说明。',
+          '**无审查范围分类：** 依据公开记录的行为模式以及模型创作者关于内容处理的说明。',
           '**漂移评估：** 参考用户报告、模型文档和微调方法说明。',
-          '**诚实约束：** 本文是信息性指南，不是基准测试。极端化漂移和拒绝率分类反映的是文档记录的行为模式，而非精确测量。请用户在自己的工作流程中验证实际行为。',
+          '**诚实约束：** 本文是信息性指南，不是基准测试。极端化漂移和无审查范围分类反映的是文档记录的行为模式，而非精确测量。请用户在自己的工作流程中验证实际行为。',
         ],
       },
       appropriateUse: {
@@ -2180,13 +2180,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '模型对比：小说创作的无审查选项',
         content:
           '**并非所有无审查模型都相同——RLHF移除程度和基础模型质量对小说写作场景都很重要。**',
-        columns: ['模型', '基础', 'VRAM (Q4)', '拒绝率', '指令遵循（编辑评级）', '极端化倾向', '最适用于'],
+        columns: ['模型', '基础', 'VRAM (Q4)', '无审查范围', '指令遵循（编辑评级）', '极端化倾向', '最适用于'],
         rows: [
-          { '模型': 'Hermes 3 [Llama](https://ollama.com/library/hermes3) 3.1 70B', '基础': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', '拒绝率': '选择性', '指令遵循（编辑评级）': '★★★★★', '极端化倾向': '低', '最适用于': '编辑观点下的小说默认选择——据模型卡指令遵循能力强' },
-          { '模型': 'Dolphin 3.0 [Mistral](https://ollama.com/library/mistral) 24B', '基础': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', '拒绝率': '广泛', '指令遵循（编辑评级）': '★★★★☆', '极端化倾向': '低至中', '最适用于': '16至24 GB系统；更广范围的成人内容' },
-          { '模型': 'Dolphin 3.0 Llama 3.1 8B', '基础': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '拒绝率': '广泛', '指令遵循（编辑评级）': '★★★☆☆', '极端化倾向': '中', '最适用于': '低VRAM系统；短篇草稿、提示词测试' },
-          { '模型': 'Hermes 3 Llama 3.1 8B', '基础': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '拒绝率': '选择性', '指令遵循（编辑评级）': '★★★☆☆', '极端化倾向': '低', '最适用于': '资源受限环境；对话和较短场景' },
-          { '模型': 'Standard Llama 3.3 70B', '基础': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', '拒绝率': '有限', '指令遵循（编辑评级）': '★★★★★', '极端化倾向': '无', '最适用于': '黑暗主题、道德复杂性、暴力——不需要明确性内容的场景' },
+          { '模型': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', '基础': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', '无审查范围': '选择性', '指令遵循（编辑评级）': '★★★★★', '极端化倾向': '低', '最适用于': '编辑观点下的小说默认选择——据模型卡指令遵循能力强' },
+          { '模型': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', '基础': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', '无审查范围': '广泛', '指令遵循（编辑评级）': '★★★★☆', '极端化倾向': '低至中', '最适用于': '16至24 GB系统；更广范围的成人内容' },
+          { '模型': 'Dolphin 3.0 Llama 3.1 8B', '基础': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '无审查范围': '广泛', '指令遵循（编辑评级）': '★★★☆☆', '极端化倾向': '中', '最适用于': '低VRAM系统；短篇草稿、提示词测试' },
+          { '模型': 'Hermes 3 Llama 3.1 8B', '基础': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '无审查范围': '选择性', '指令遵循（编辑评级）': '★★★☆☆', '极端化倾向': '低', '最适用于': '资源受限环境；对话和较短场景' },
+          { '模型': 'Standard Llama 3.3 70B', '基础': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', '无审查范围': '有限', '指令遵循（编辑评级）': '★★★★★', '极端化倾向': '无', '最适用于': '黑暗主题、道德复杂性、暴力——不需要明确性内容的场景' },
         ],
         callouts: [
           {
@@ -2210,7 +2210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '排名': '1', '模型': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '4.92 GB', '许可证标签': 'llama3' },
           { '排名': '2', '模型': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '4.92 GB', '许可证标签': 'llama3.1' },
           { '排名': '3', '模型': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', '类型（据模型卡）': '已abliterate', 'Q4_K_M文件': '4.92 GB', '许可证标签': 'llama3.1' },
-          { '排名': '4', '模型': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '14.33 GB', '许可证标签': 'apache-2.0' },
+          { '排名': '4', '模型': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '14.33 GB', '许可证标签': 'apache-2.0' },
           { '排名': '5', '模型': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', '类型（据模型卡）': '已abliterate', 'Q4_K_M文件': '16.5 GB', '许可证标签': 'gemma' },
           { '排名': '6', '模型': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', '类型（据模型卡）': '中立对齐', 'Q4_K_M文件': '21.76 GB', '许可证标签': 'apache-2.0' },
           { '排名': '7', '模型': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '42.52 GB', '许可证标签': 'llama3' },
@@ -2222,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**文件大小来源：** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 R1 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF)。Q8_0文件更大，例如三个8B模型为8.54 GB，Hermes 4.3 36B为38.42 GB。',
+          '**文件大小来源：** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF)。Q8_0文件更大，例如三个8B模型为8.54 GB，Hermes 4.3 36B为38.42 GB。',
           '**关于拒答的说法来自模型卡，而非我们自己的测试。** 只有Hermes 4.3公布了拒答数据：其模型卡称在RefusalBench上，非推理模式回答了74.60%的问题，推理模式为72.29%（5次平均），并称在该榜单的非abliterated模型中处于领先水平。这是厂商自述，我们没有复现。',
           '**Ollama：** `hermes3`（3b 2.0 GB、8b 4.7 GB、70b 40 GB、405b 229 GB）和`dolphin3`（8b 4.9 GB）在Ollama库中。其余各行用`ollama run hf.co/<user>/<repo>`运行；Hugging Face文档说明，仓库包含Q4_K_M时默认使用它。',
           '**LM Studio：** `lms get <model-name>@q4_k_m`会搜索在线仓库，并下载`@`之后指定的量化版本。',
@@ -2230,7 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**排名之外的较新基础模型：** huihui-ai发布了[Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF)的abliterated版本（模型卡标注许可证为apache-2.0，Q4_K文件16.81 GB）以及多个尺寸的[Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated)版本。Qwen模型卡称其方法是一个粗略的概念验证实现。PromptQuorum未测试过这些版本，同样的法律限制依然适用。',
         ],
         promptExamples: [
-          { label: 'Ollama：运行排名中的模型', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
+          { label: 'Ollama：运行排名中的模型', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
           { label: 'LM Studio：下载某个量化版本', text: '# LM Studio CLI: search and download; @ selects the quantization\nlms get <model-name>@q4_k_m\n\n# GGUF files you downloaded yourself can also be imported in the LM Studio app' },
           { label: 'llama.cpp：直接从Hugging Face运行', text: '# llama.cpp (commands as written in its README)\nllama cli -hf mlabonne/gemma-3-27b-it-abliterated-GGUF\nllama serve -hf mlabonne/gemma-3-27b-it-abliterated-GGUF' },
         ],
@@ -2416,7 +2416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '最好的无审查本地LLM是哪个？',
-            a: '没有唯一的最佳选择，取决于你的内存。本页按Q4_K_M文件大小排列了7个已核对模型卡的模型：Hermes 3 Llama 3.1 8B、Dolphin 3.0 Llama 3.1 8B和Llama 3.1 8B Instruct abliterated（各4.92 GB），Dolphin 3.0 R1 Mistral 24B（14.33 GB），Gemma 3 27B abliterated（16.5 GB），Hermes 4.3 36B（21.76 GB）以及Hermes 3 Llama 3.1 70B（42.52 GB）。排序由编辑部按硬件档位给出，并非基准测试，我们也没有亲自运行过这些模型。',
+            a: '没有唯一的最佳选择，取决于你的内存。本页按Q4_K_M文件大小排列了7个已核对模型卡的模型：Hermes 3 Llama 3.1 8B、Dolphin 3.0 Llama 3.1 8B和Llama 3.1 8B Instruct abliterated（各4.92 GB），Dolphin 3.0 Mistral 24B（14.33 GB），Gemma 3 27B abliterated（16.5 GB），Hermes 4.3 36B（21.76 GB）以及Hermes 3 Llama 3.1 70B（42.52 GB）。排序由编辑部按硬件档位给出，并非基准测试，我们也没有亲自运行过这些模型。',
           },
           {
             q: '本地运行最好的NSFW LLM是哪个？',
@@ -2428,7 +2428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '运行无审查LLM需要多少显存？',
-            a: '至少是Q4_K_M文件的大小，再加上上下文缓存和运行时所需的空间：三个8B模型为4.92 GB，Dolphin 3.0 R1 Mistral 24B为14.33 GB，Gemma 3 27B abliterated为16.5 GB，Hermes 4.3 36B为21.76 GB，Hermes 3 Llama 3.1 70B为42.52 GB。Q8_0文件更大，例如8B模型为8.54 GB，Hermes 4.3 36B为38.42 GB。',
+            a: '至少是Q4_K_M文件的大小，再加上上下文缓存和运行时所需的空间：三个8B模型为4.92 GB，Dolphin 3.0 Mistral 24B为14.33 GB，Gemma 3 27B abliterated为16.5 GB，Hermes 4.3 36B为21.76 GB，Hermes 3 Llama 3.1 70B为42.52 GB。Q8_0文件更大，例如8B模型为8.54 GB，Hermes 4.3 36B为38.42 GB。',
           },
           {
             q: '如何在Ollama、LM Studio或llama.cpp中运行无审查LLM？',
@@ -2509,10 +2509,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Qué LLMs locales sin censura deben usar los escritores de ficción en 2026?',
         answer:
-          'Hermes 3 Llama 3.1 es nuestra opción por defecto entre los modelos sin censura para ficción en 2026 — fuerte seguimiento de instrucciones, buena diferenciación de voz de personajes, menos rechazos arbitrarios sin la tendencia agresiva que producen algunos fine-tunes completamente sin censura. Dolphin 3.0 Mistral es la alternativa más ligera para sistemas de 16–24 GB. Para escritores que necesitan contenido oscuro ocasional en lugar de salida sin censura persistente, los modelos estándar con ajuste de instrucciones (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) con prompts bien estructurados generan la mayoría del contenido literario adulto sin requerir un fine-tune sin censura. La línea ética de base que aplica independientemente del modelo: sin contenido que involucre a menores en contextos sexuales, sin representaciones no consentidas de personas reales identificables, y consideración cuidadosa antes de distribuir públicamente.',
+          'Hermes 3 Llama 3.1 es nuestra opción por defecto entre los modelos sin censura para ficción en 2026 — fuerte seguimiento de instrucciones, buena diferenciación de voz de personajes, menos rechazos arbitrarios sin la tendencia agresiva que producen algunos fine-tunes completamente sin censura. La memoria decide el tamaño: Hermes 3 70B necesita unos 42 GB en Q4; en sistemas de 16–24 GB usa Dolphin 3.0 Mistral 24B (unos 16 GB); por debajo, Hermes 3 8B (unos 5 GB). Para escritores que necesitan contenido oscuro ocasional en lugar de salida sin censura persistente, los modelos estándar con ajuste de instrucciones (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) con prompts bien estructurados generan la mayoría del contenido literario adulto sin requerir un fine-tune sin censura. La línea ética de base que aplica independientemente del modelo: sin contenido que involucre a menores en contextos sexuales, sin representaciones no consentidas de personas reales identificables, y consideración cuidadosa antes de distribuir públicamente.',
         bullets: [
-          'Hermes 3 Llama 3.1 — nuestra opción por defecto para ficción; fuerte seguimiento de instrucciones, menos rechazos arbitrarios.',
-          'Dolphin 3.0 Mistral — opción más ligera para sistemas de 16–24 GB; rango sin censura más amplio que Hermes 3.',
+          'Hermes 3 Llama 3.1 (70B unos 42 GB en Q4, 8B unos 5 GB) — nuestra opción por defecto para ficción; fuerte seguimiento de instrucciones, menos rechazos arbitrarios.',
+          'Dolphin 3.0 Mistral 24B (unos 16 GB en Q4) — para sistemas de 16–24 GB; rango sin censura más amplio que Hermes 3.',
           'Los modelos estándar Llama 3.3 70B y Qwen3 32B generan la mayoría del contenido literario adulto con prompts estructurados — no se requiere fine-tune sin censura para muchos casos de uso.',
           'Todos los modelos sin censura se ejecutan completamente en local a través de Ollama o LM Studio — la inferencia no llama a ningún servicio en la nube.',
           'La línea ética de base aplica independientemente del modelo: sin menores, sin representaciones no consentidas de personas reales.',
@@ -2541,7 +2541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/uncensored-local-llm-creative-writing-ethics-static.html',
-    gammaDescription: 'La presentación a continuación cubre: qué significa realmente el fine-tuning "sin censura" (eliminación de RLHF frente a cero restricciones); una tabla comparativa de 5 modelos (de Hermes 3 Llama 3.1 a Dolphin 3.0 Llama 3.1 8B con VRAM, tasa de rechazo y calidad de instrucciones); casos de uso apropiados e inapropiados; comandos de configuración de Ollama; responsabilidades éticas que permanecen independientemente de la configuración local; y 5 errores comunes. Descarga el PDF como tarjeta de referencia para escritura creativa con LLM sin censura.',
+    gammaDescription: 'La presentación a continuación cubre: qué significa realmente el fine-tuning "sin censura" (eliminación de RLHF frente a cero restricciones); una tabla comparativa de 5 modelos (de Hermes 3 Llama 3.1 a Dolphin 3.0 Llama 3.1 8B con VRAM, alcance sin censura y calidad de instrucciones); casos de uso apropiados e inapropiados; comandos de configuración de Ollama; responsabilidades éticas que permanecen independientemente de la configuración local; y 5 errores comunes. Descarga el PDF como tarjeta de referencia para escritura creativa con LLM sin censura.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -2604,9 +2604,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los veredictos sobre los modelos en esta guía se basan en las capacidades documentadas por sus creadores, informes públicos y documentación de usuario, no en pruebas prácticas independientes de PromptQuorum. Para un tema donde los lectores deciden si confiar en las recomendaciones de modelos sobre un asunto sensible, la transparencia sobre el método es importante.',
         items: [
           '**Material de origen:** fichas de modelo, documentación de los creadores y declaraciones públicas de capacidades de Nous Research (Hermes 3) y Cognitive Computations (Dolphin 3.0).',
-          '**Clasificación de la tasa de rechazo:** basada en patrones de comportamiento documentados públicamente y en declaraciones de los creadores del modelo sobre el tratamiento del contenido.',
+          '**Clasificación del alcance sin censura:** basada en patrones de comportamiento documentados públicamente y en declaraciones de los creadores del modelo sobre el tratamiento del contenido.',
           '**Evaluación de la deriva:** basada en informes de usuarios, documentación de los modelos y descripciones del enfoque de fine-tuning.',
-          '**Restricción de honestidad:** esta es una guía informativa, no un benchmark. Las clasificaciones de Deriva hacia lo Extremo y Tasa de Rechazo reflejan patrones de comportamiento documentados, no mediciones precisas. Verifica el comportamiento en tus propios flujos de trabajo.',
+          '**Restricción de honestidad:** esta es una guía informativa, no un benchmark. Las clasificaciones de Deriva hacia lo Extremo y Alcance sin censura reflejan patrones de comportamiento documentados, no mediciones precisas. Verifica el comportamiento en tus propios flujos de trabajo.',
         ],
       },
       appropriateUse: {
@@ -2653,13 +2653,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comparación de modelos: opciones sin censura para ficción',
         content:
           '**No todos los modelos sin censura son iguales — el grado de eliminación de RLHF y la calidad del modelo base importan para los casos de uso de escritura de ficción.**',
-        columns: ['Modelo', 'Base', 'VRAM (Q4)', 'Tasa de rechazo', 'Instrucciones (editorial)', 'Deriva hacia lo extremo', 'Ideal para'],
+        columns: ['Modelo', 'Base', 'VRAM (Q4)', 'Alcance sin censura', 'Instrucciones (editorial)', 'Deriva hacia lo extremo', 'Ideal para'],
         rows: [
-          { 'Modelo': 'Hermes 3 [Llama](https://ollama.com/library/hermes3) 3.1 70B', 'Base': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', 'Tasa de rechazo': 'Selectiva', 'Instrucciones (editorial)': '★★★★★', 'Deriva hacia lo extremo': 'Baja', 'Ideal para': 'Opción por defecto para ficción (criterio editorial) — buen seguimiento de instrucciones según la ficha' },
-          { 'Modelo': 'Dolphin 3.0 [Mistral](https://ollama.com/library/mistral) 24B', 'Base': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', 'Tasa de rechazo': 'Amplia', 'Instrucciones (editorial)': '★★★★☆', 'Deriva hacia lo extremo': 'Baja-moderada', 'Ideal para': 'Sistemas de 16–24 GB; contenido adulto en un rango más amplio' },
-          { 'Modelo': 'Dolphin 3.0 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Tasa de rechazo': 'Amplia', 'Instrucciones (editorial)': '★★★☆☆', 'Deriva hacia lo extremo': 'Moderada', 'Ideal para': 'Sistemas con poca VRAM; borradores cortos, pruebas de prompts' },
-          { 'Modelo': 'Hermes 3 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Tasa de rechazo': 'Selectiva', 'Instrucciones (editorial)': '★★★☆☆', 'Deriva hacia lo extremo': 'Baja', 'Ideal para': 'Recursos limitados; diálogos y escenas más cortas' },
-          { 'Modelo': 'Standard Llama 3.3 70B', 'Base': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', 'Tasa de rechazo': 'Limitada', 'Instrucciones (editorial)': '★★★★★', 'Deriva hacia lo extremo': 'Ninguna', 'Ideal para': 'Temas oscuros, complejidad moral, violencia — sin necesitar contenido sexual explícito' },
+          { 'Modelo': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Base': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', 'Alcance sin censura': 'Selectiva', 'Instrucciones (editorial)': '★★★★★', 'Deriva hacia lo extremo': 'Baja', 'Ideal para': 'Opción por defecto para ficción (criterio editorial) — buen seguimiento de instrucciones según la ficha' },
+          { 'Modelo': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Base': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', 'Alcance sin censura': 'Amplia', 'Instrucciones (editorial)': '★★★★☆', 'Deriva hacia lo extremo': 'Baja-moderada', 'Ideal para': 'Sistemas de 16–24 GB; contenido adulto en un rango más amplio' },
+          { 'Modelo': 'Dolphin 3.0 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Alcance sin censura': 'Amplia', 'Instrucciones (editorial)': '★★★☆☆', 'Deriva hacia lo extremo': 'Moderada', 'Ideal para': 'Sistemas con poca VRAM; borradores cortos, pruebas de prompts' },
+          { 'Modelo': 'Hermes 3 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Alcance sin censura': 'Selectiva', 'Instrucciones (editorial)': '★★★☆☆', 'Deriva hacia lo extremo': 'Baja', 'Ideal para': 'Recursos limitados; diálogos y escenas más cortas' },
+          { 'Modelo': 'Standard Llama 3.3 70B', 'Base': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', 'Alcance sin censura': 'Limitada', 'Instrucciones (editorial)': '★★★★★', 'Deriva hacia lo extremo': 'Ninguna', 'Ideal para': 'Temas oscuros, complejidad moral, violencia — sin necesitar contenido sexual explícito' },
         ],
         callouts: [
           {
@@ -2683,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Puesto': '1', 'Modelo': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '4,92 GB', 'Licencia (tag)': 'llama3' },
           { 'Puesto': '2', 'Modelo': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '4,92 GB', 'Licencia (tag)': 'llama3.1' },
           { 'Puesto': '3', 'Modelo': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Tipo (según la ficha)': 'Abliterado', 'Archivo Q4_K_M': '4,92 GB', 'Licencia (tag)': 'llama3.1' },
-          { 'Puesto': '4', 'Modelo': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '14,33 GB', 'Licencia (tag)': 'apache-2.0' },
+          { 'Puesto': '4', 'Modelo': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '14,33 GB', 'Licencia (tag)': 'apache-2.0' },
           { 'Puesto': '5', 'Modelo': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Tipo (según la ficha)': 'Abliterado', 'Archivo Q4_K_M': '16,5 GB', 'Licencia (tag)': 'gemma' },
           { 'Puesto': '6', 'Modelo': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Tipo (según la ficha)': 'Alineación neutral', 'Archivo Q4_K_M': '21,76 GB', 'Licencia (tag)': 'apache-2.0' },
           { 'Puesto': '7', 'Modelo': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '42,52 GB', 'Licencia (tag)': 'llama3' },
@@ -2695,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Fuentes de los tamaños de archivo:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 R1 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Los archivos Q8_0 son mayores, por ejemplo 8,54 GB en los tres modelos de 8B y 38,42 GB en Hermes 4.3 36B.',
+          '**Fuentes de los tamaños de archivo:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Los archivos Q8_0 son mayores, por ejemplo 8,54 GB en los tres modelos de 8B y 38,42 GB en Hermes 4.3 36B.',
           '**Las afirmaciones sobre rechazos proceden de las fichas de los modelos, no de pruebas propias.** Solo Hermes 4.3 publica una cifra: su ficha indica que responde el 74,60 % de las preguntas de RefusalBench en modo sin razonamiento y el 72,29 % en modo de razonamiento (media de 5 pruebas), y se presenta como estado del arte entre los modelos no abliterados de la clasificación de RefusalBench. Es una declaración del proveedor que no hemos reproducido.',
           '**Ollama:** `hermes3` (3b 2,0 GB, 8b 4,7 GB, 70b 40 GB, 405b 229 GB) y `dolphin3` (8b 4,9 GB) están en la biblioteca de Ollama. Las demás filas se ejecutan con `ollama run hf.co/<user>/<repo>`; la documentación de Hugging Face indica Q4_K_M como cuantización por defecto cuando el repositorio la incluye.',
           '**LM Studio:** `lms get <model-name>@q4_k_m` busca en repositorios en línea y descarga la cuantización indicada tras la `@`.',
@@ -2703,7 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bases más nuevas fuera de la clasificación:** huihui-ai publica versiones abliteradas de [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (licencia apache-2.0 según la ficha, archivo Q4_K de 16,81 GB) y de [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) en varios tamaños. La ficha de Qwen describe su método como una implementación rudimentaria de prueba de concepto. PromptQuorum no las ha probado y se aplican los mismos límites legales.',
         ],
         promptExamples: [
-          { label: 'Ollama: ejecutar los modelos del ranking', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
+          { label: 'Ollama: ejecutar los modelos del ranking', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
           { label: 'LM Studio: descargar una cuantización', text: '# LM Studio CLI: search and download; @ selects the quantization\nlms get <model-name>@q4_k_m\n\n# GGUF files you downloaded yourself can also be imported in the LM Studio app' },
           { label: 'llama.cpp: ejecutar desde Hugging Face', text: '# llama.cpp (commands as written in its README)\nllama cli -hf mlabonne/gemma-3-27b-it-abliterated-GGUF\nllama serve -hf mlabonne/gemma-3-27b-it-abliterated-GGUF' },
         ],
@@ -2888,7 +2888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es el mejor LLM local sin censura?',
-            a: 'No hay un único mejor; depende de tu memoria. Esta página ordena siete modelos con fichas verificadas por tamaño del archivo Q4_K_M: Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B y Llama 3.1 8B Instruct abliterated (4,92 GB cada uno), Dolphin 3.0 R1 Mistral 24B (14,33 GB), Gemma 3 27B abliterated (16,5 GB), Hermes 4.3 36B (21,76 GB) y Hermes 3 Llama 3.1 70B (42,52 GB). El orden es editorial y por nivel de hardware, no un benchmark, y no hemos ejecutado estos modelos nosotros mismos.',
+            a: 'No hay un único mejor; depende de tu memoria. Esta página ordena siete modelos con fichas verificadas por tamaño del archivo Q4_K_M: Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B y Llama 3.1 8B Instruct abliterated (4,92 GB cada uno), Dolphin 3.0 Mistral 24B (14,33 GB), Gemma 3 27B abliterated (16,5 GB), Hermes 4.3 36B (21,76 GB) y Hermes 3 Llama 3.1 70B (42,52 GB). El orden es editorial y por nivel de hardware, no un benchmark, y no hemos ejecutado estos modelos nosotros mismos.',
           },
           {
             q: '¿Cuál es el mejor LLM NSFW para ejecutar en local?',
@@ -2900,7 +2900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuánta VRAM necesito para un LLM sin censura?',
-            a: 'Como mínimo el tamaño del archivo Q4_K_M, más espacio para la caché de contexto y el entorno de ejecución: 4,92 GB para los tres modelos de 8B, 14,33 GB para Dolphin 3.0 R1 Mistral 24B, 16,5 GB para Gemma 3 27B abliterated, 21,76 GB para Hermes 4.3 36B y 42,52 GB para Hermes 3 Llama 3.1 70B. Los archivos Q8_0 son mayores, por ejemplo 8,54 GB en los modelos de 8B y 38,42 GB en Hermes 4.3 36B.',
+            a: 'Como mínimo el tamaño del archivo Q4_K_M, más espacio para la caché de contexto y el entorno de ejecución: 4,92 GB para los tres modelos de 8B, 14,33 GB para Dolphin 3.0 Mistral 24B, 16,5 GB para Gemma 3 27B abliterated, 21,76 GB para Hermes 4.3 36B y 42,52 GB para Hermes 3 Llama 3.1 70B. Los archivos Q8_0 son mayores, por ejemplo 8,54 GB en los modelos de 8B y 38,42 GB en Hermes 4.3 36B.',
           },
           {
             q: '¿Cómo ejecuto un LLM sin censura en Ollama, LM Studio o llama.cpp?',
@@ -2992,10 +2992,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '2026년 픽션 작가는 어떤 무검열 로컬 LLM을 사용해야 합니까?',
         answer:
-          'Hermes 3 Llama 3.1은 2026년 픽션용으로 저희가 기본으로 추천하는 무검열 모델입니다 — 강력한 지시 따르기, 좋은 캐릭터 목소리 차별화, 일부 완전 무검열 파인튜닝이 생성하는 공격적 성향 없이 적은 임의적 거부. Dolphin 3.0 Mistral은 16–24GB 시스템을 위한 더 가벼운 대안입니다. 지속적인 무검열 출력 대신 가끔 어두운 콘텐츠가 필요한 작가의 경우, 잘 구조화된 프롬프트가 있는 표준 인스트럭트 모델(Llama 3.3 70B, Qwen3 32B)이 무검열 파인튜닝 없이도 대부분의 성인 문학 콘텐츠를 생성합니다. 모델에 관계없이 적용되는 기본 윤리 한계: 성적 맥락에서 미성년자가 포함된 콘텐츠 없음, 식별 가능한 실제 인물의 비동의적 성적 묘사 없음, 배포 전 신중한 고려.',
+          'Hermes 3 Llama 3.1은 2026년 픽션용으로 저희가 기본으로 추천하는 무검열 모델입니다 — 강력한 지시 따르기, 좋은 캐릭터 목소리 차별화, 일부 완전 무검열 파인튜닝이 생성하는 공격적 성향 없이 적은 임의적 거부. 크기는 메모리에 따라 정합니다. Hermes 3 70B는 Q4에서 약 42GB가 필요합니다. 16–24GB 시스템에서는 Dolphin 3.0 Mistral 24B(약 16GB)를, 그보다 적으면 Hermes 3 8B(약 5GB)를 사용하십시오. 지속적인 무검열 출력 대신 가끔 어두운 콘텐츠가 필요한 작가의 경우, 잘 구조화된 프롬프트가 있는 표준 인스트럭트 모델(Llama 3.3 70B, Qwen3 32B)이 무검열 파인튜닝 없이도 대부분의 성인 문학 콘텐츠를 생성합니다. 모델에 관계없이 적용되는 기본 윤리 한계: 성적 맥락에서 미성년자가 포함된 콘텐츠 없음, 식별 가능한 실제 인물의 비동의적 성적 묘사 없음, 배포 전 신중한 고려.',
         bullets: [
-          'Hermes 3 Llama 3.1 — 픽션용 기본 추천 모델; 강력한 지시 따르기, 적은 임의적 거부.',
-          'Dolphin 3.0 Mistral — 16–24GB 시스템을 위한 더 가벼운 옵션; Hermes 3보다 더 넓은 무검열 범위.',
+          'Hermes 3 Llama 3.1(70B는 Q4 약 42GB, 8B는 약 5GB) — 픽션용 기본 추천 모델; 강력한 지시 따르기, 적은 임의적 거부.',
+          'Dolphin 3.0 Mistral 24B(Q4 약 16GB) — 16–24GB 시스템용; Hermes 3보다 더 넓은 무검열 범위.',
           '표준 Llama 3.3 70B와 Qwen3 32B는 구조화된 프롬프트로 대부분의 성인 문학 콘텐츠 생성 — 많은 사용 사례에서 무검열 파인튜닝 불필요.',
           '모든 무검열 모델은 Ollama 또는 LM Studio를 통해 완전히 로컬로 실행됩니다 — 추론이 클라우드를 호출하지 않음.',
           '기본 윤리 한계는 모델에 관계없이 적용됩니다: 미성년자 없음, 실제 인물의 비동의적 묘사 없음.',
@@ -3024,7 +3024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '관련 읽을거리', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/uncensored-local-llm-creative-writing-ethics-static.html',
-    gammaDescription: '아래 프레젠테이션은 다음을 다룹니다: "무검열" 파인튜닝이 실제로 의미하는 것(RLHF 제거 대 제로 제한); 5개 모델 비교표(Hermes 3 Llama 3.1부터 Dolphin 3.0 Llama 3.1 8B까지 VRAM, 거부율, 지시 품질); 적합한 사용 사례와 부적합한 사용 사례; Ollama 설정 명령어; 로컬 설정과 무관하게 적용되는 윤리적 책임; 5가지 흔한 실수. PDF를 무검열 LLM 창의적 글쓰기 참조 카드로 다운로드하십시오.',
+    gammaDescription: '아래 프레젠테이션은 다음을 다룹니다: "무검열" 파인튜닝이 실제로 의미하는 것(RLHF 제거 대 제로 제한); 5개 모델 비교표(Hermes 3 Llama 3.1부터 Dolphin 3.0 Llama 3.1 8B까지 VRAM, 무검열 범위, 지시 품질); 적합한 사용 사례와 부적합한 사용 사례; Ollama 설정 명령어; 로컬 설정과 무관하게 적용되는 윤리적 책임; 5가지 흔한 실수. PDF를 무검열 LLM 창의적 글쓰기 참조 카드로 다운로드하십시오.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -3087,9 +3087,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이 가이드의 모델 판단은 모델 제작자의 문서, 공개 보고서, 사용자 문서에 근거하며 PromptQuorum의 독자적인 실제 테스트에 근거한 것이 아닙니다. 독자가 민감한 문제에 대한 모델 추천을 신뢰할지 결정하는 주제에서, 방법에 대한 투명성이 중요합니다.',
         items: [
           '**출처 자료:** Nous Research(Hermes 3)와 Cognitive Computations(Dolphin 3.0)의 모델 카드, 제작자 문서, 공개된 기능 설명.',
-          '**거부율 분류:** 공개적으로 문서화된 행동 패턴과 콘텐츠 처리에 관한 모델 제작자의 설명에 근거합니다.',
+          '**무검열 범위 분류:** 공개적으로 문서화된 행동 패턴과 콘텐츠 처리에 관한 모델 제작자의 설명에 근거합니다.',
           '**표류 평가:** 사용자 보고서, 모델 문서, 파인튜닝 방식 설명을 참고했습니다.',
-          '**정직성 제한:** 이 글은 정보 제공용 가이드이며 벤치마크가 아닙니다. 극단적 표류와 거부율 분류는 문서화된 행동 패턴을 반영하며 정밀한 측정이 아닙니다. 독자 여러분의 워크플로에서 직접 동작을 확인하십시오.',
+          '**정직성 제한:** 이 글은 정보 제공용 가이드이며 벤치마크가 아닙니다. 극단적 표류와 무검열 범위 분류는 문서화된 행동 패턴을 반영하며 정밀한 측정이 아닙니다. 독자 여러분의 워크플로에서 직접 동작을 확인하십시오.',
         ],
       },
       appropriateUse: {
@@ -3136,13 +3136,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '모델 비교: 픽션을 위한 무검열 옵션',
         content:
           '**모든 무검열 모델이 동등하지 않습니다 — RLHF 제거 정도와 기본 모델 품질이 픽션 글쓰기 사용 사례에서 중요합니다.**',
-        columns: ['모델', '기반', 'VRAM (Q4)', '거부율', '지시 따르기(편집 평가)', '극단적 표류', '최적'],
+        columns: ['모델', '기반', 'VRAM (Q4)', '무검열 범위', '지시 따르기(편집 평가)', '극단적 표류', '최적'],
         rows: [
-          { '모델': 'Hermes 3 Llama 3.1 70B', '기반': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', '거부율': '선택적', '지시 따르기(편집 평가)': '★★★★★', '극단적 표류': '낮음', '최적': '편집부 관점에서 픽션의 기본 옵션 — 모델 카드상 지시 따르기 우수' },
-          { '모델': 'Dolphin 3.0 Mistral 24B', '기반': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', '거부율': '광범위', '지시 따르기(편집 평가)': '★★★★☆', '극단적 표류': '낮음-보통', '최적': '16–24GB 시스템; 더 넓은 범위의 성인 콘텐츠' },
-          { '모델': 'Dolphin 3.0 Llama 3.1 8B', '기반': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '거부율': '광범위', '지시 따르기(편집 평가)': '★★★☆☆', '극단적 표류': '보통', '최적': '낮은 VRAM 시스템; 단편 초안, 프롬프트 테스트' },
-          { '모델': 'Hermes 3 Llama 3.1 8B', '기반': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '거부율': '선택적', '지시 따르기(편집 평가)': '★★★☆☆', '극단적 표류': '낮음', '최적': '제한된 자원; 대화와 더 짧은 장면' },
-          { '모델': 'Standard Llama 3.3 70B', '기반': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', '거부율': '제한적', '지시 따르기(편집 평가)': '★★★★★', '극단적 표류': '없음', '최적': '어두운 테마, 도덕적 복잡성, 폭력 — 노골적인 성적 콘텐츠 없이' },
+          { '모델': 'Hermes 3 Llama 3.1 70B', '기반': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', '무검열 범위': '선택적', '지시 따르기(편집 평가)': '★★★★★', '극단적 표류': '낮음', '최적': '편집부 관점에서 픽션의 기본 옵션 — 모델 카드상 지시 따르기 우수' },
+          { '모델': 'Dolphin 3.0 Mistral 24B', '기반': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', '무검열 범위': '광범위', '지시 따르기(편집 평가)': '★★★★☆', '극단적 표류': '낮음-보통', '최적': '16–24GB 시스템; 더 넓은 범위의 성인 콘텐츠' },
+          { '모델': 'Dolphin 3.0 Llama 3.1 8B', '기반': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '무검열 범위': '광범위', '지시 따르기(편집 평가)': '★★★☆☆', '극단적 표류': '보통', '최적': '낮은 VRAM 시스템; 단편 초안, 프롬프트 테스트' },
+          { '모델': 'Hermes 3 Llama 3.1 8B', '기반': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', '무검열 범위': '선택적', '지시 따르기(편집 평가)': '★★★☆☆', '극단적 표류': '낮음', '최적': '제한된 자원; 대화와 더 짧은 장면' },
+          { '모델': 'Standard Llama 3.3 70B', '기반': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', '무검열 범위': '제한적', '지시 따르기(편집 평가)': '★★★★★', '극단적 표류': '없음', '최적': '어두운 테마, 도덕적 복잡성, 폭력 — 노골적인 성적 콘텐츠 없이' },
         ],
         callouts: [
           {
@@ -3166,7 +3166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '순위': '1', '모델': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '4.92 GB', '라이선스 태그': 'llama3' },
           { '순위': '2', '모델': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '4.92 GB', '라이선스 태그': 'llama3.1' },
           { '순위': '3', '모델': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', '유형(모델 카드 기준)': 'Abliteration 적용', 'Q4_K_M 파일': '4.92 GB', '라이선스 태그': 'llama3.1' },
-          { '순위': '4', '모델': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '14.33 GB', '라이선스 태그': 'apache-2.0' },
+          { '순위': '4', '모델': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '14.33 GB', '라이선스 태그': 'apache-2.0' },
           { '순위': '5', '모델': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', '유형(모델 카드 기준)': 'Abliteration 적용', 'Q4_K_M 파일': '16.5 GB', '라이선스 태그': 'gemma' },
           { '순위': '6', '모델': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', '유형(모델 카드 기준)': '중립적 정렬', 'Q4_K_M 파일': '21.76 GB', '라이선스 태그': 'apache-2.0' },
           { '순위': '7', '모델': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '42.52 GB', '라이선스 태그': 'llama3' },
@@ -3178,7 +3178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**파일 크기 출처:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 R1 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Q8_0 파일은 더 커서, 예를 들어 8B 모델 3종은 8.54 GB, Hermes 4.3 36B는 38.42 GB입니다.',
+          '**파일 크기 출처:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Q8_0 파일은 더 커서, 예를 들어 8B 모델 3종은 8.54 GB, Hermes 4.3 36B는 38.42 GB입니다.',
           '**거부 관련 설명은 모델 카드에 근거하며 자체 테스트가 아닙니다.** 거부 수치를 공개한 모델은 Hermes 4.3뿐입니다. 카드에 따르면 RefusalBench 질문 중 비추론 모드에서 74.60%, 추론 모드에서 72.29%에 답했고(5회 평균), 해당 리더보드의 abliteration 미적용 모델 중 최고 수준이라고 밝힙니다. 이는 제작사의 자체 보고이며 저희가 재현하지 않았습니다.',
           '**Ollama:** `hermes3`(3b 2.0 GB, 8b 4.7 GB, 70b 40 GB, 405b 229 GB)와 `dolphin3`(8b 4.9 GB)는 Ollama 라이브러리에 있습니다. 나머지 행은 `ollama run hf.co/<user>/<repo>`로 실행하며, Hugging Face 문서에 따르면 저장소에 Q4_K_M이 있을 때 기본 양자화로 쓰입니다.',
           '**LM Studio:** `lms get <model-name>@q4_k_m`은 온라인 저장소를 검색하고 `@` 뒤에 지정한 양자화를 내려받습니다.',
@@ -3186,7 +3186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**순위 밖의 최신 베이스 모델:** huihui-ai는 [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF)의 abliterated 빌드(모델 카드의 라이선스 apache-2.0, Q4_K 파일 16.81 GB)와 여러 크기의 [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) 빌드를 공개합니다. Qwen 카드는 해당 방식을 거친 개념 증명 구현이라고 설명합니다. PromptQuorum은 이를 테스트하지 않았으며 동일한 법적 한계가 적용됩니다.',
         ],
         promptExamples: [
-          { label: 'Ollama: 순위의 모델 실행', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
+          { label: 'Ollama: 순위의 모델 실행', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
           { label: 'LM Studio: 양자화 파일 내려받기', text: '# LM Studio CLI: search and download; @ selects the quantization\nlms get <model-name>@q4_k_m\n\n# GGUF files you downloaded yourself can also be imported in the LM Studio app' },
           { label: 'llama.cpp: Hugging Face에서 바로 실행', text: '# llama.cpp (commands as written in its README)\nllama cli -hf mlabonne/gemma-3-27b-it-abliterated-GGUF\nllama serve -hf mlabonne/gemma-3-27b-it-abliterated-GGUF' },
         ],
@@ -3371,7 +3371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '가장 좋은 무검열 로컬 LLM은 무엇인가요?',
-            a: '하나의 최고 모델은 없으며 보유한 메모리에 따라 다릅니다. 이 페이지는 모델 카드를 확인한 7개 모델을 Q4_K_M 파일 크기순으로 나열합니다. Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B, Llama 3.1 8B Instruct abliterated(각 4.92 GB), Dolphin 3.0 R1 Mistral 24B(14.33 GB), Gemma 3 27B abliterated(16.5 GB), Hermes 4.3 36B(21.76 GB), Hermes 3 Llama 3.1 70B(42.52 GB)입니다. 순서는 편집팀의 하드웨어 단계별 구분이며 벤치마크가 아니고, 저희가 이 모델들을 직접 실행한 것도 아닙니다.',
+            a: '하나의 최고 모델은 없으며 보유한 메모리에 따라 다릅니다. 이 페이지는 모델 카드를 확인한 7개 모델을 Q4_K_M 파일 크기순으로 나열합니다. Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B, Llama 3.1 8B Instruct abliterated(각 4.92 GB), Dolphin 3.0 Mistral 24B(14.33 GB), Gemma 3 27B abliterated(16.5 GB), Hermes 4.3 36B(21.76 GB), Hermes 3 Llama 3.1 70B(42.52 GB)입니다. 순서는 편집팀의 하드웨어 단계별 구분이며 벤치마크가 아니고, 저희가 이 모델들을 직접 실행한 것도 아닙니다.',
           },
           {
             q: '로컬에서 쓸 최고의 NSFW LLM은 무엇인가요?',
@@ -3383,7 +3383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '무검열 LLM에는 VRAM이 얼마나 필요한가요?',
-            a: '최소한 Q4_K_M 파일 크기에 컨텍스트 캐시와 런타임 공간을 더한 만큼 필요합니다. 8B 모델 3종은 4.92 GB, Dolphin 3.0 R1 Mistral 24B는 14.33 GB, Gemma 3 27B abliterated는 16.5 GB, Hermes 4.3 36B는 21.76 GB, Hermes 3 Llama 3.1 70B는 42.52 GB입니다. Q8_0 파일은 더 커서 8B 모델은 8.54 GB, Hermes 4.3 36B는 38.42 GB입니다.',
+            a: '최소한 Q4_K_M 파일 크기에 컨텍스트 캐시와 런타임 공간을 더한 만큼 필요합니다. 8B 모델 3종은 4.92 GB, Dolphin 3.0 Mistral 24B는 14.33 GB, Gemma 3 27B abliterated는 16.5 GB, Hermes 4.3 36B는 21.76 GB, Hermes 3 Llama 3.1 70B는 42.52 GB입니다. Q8_0 파일은 더 커서 8B 모델은 8.54 GB, Hermes 4.3 36B는 38.42 GB입니다.',
           },
           {
             q: 'Ollama, LM Studio, llama.cpp에서 무검열 LLM을 어떻게 실행하나요?',
@@ -3475,10 +3475,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Quais LLMs locais sem censura os escritores de ficção devem usar em 2026?',
         answer:
-          'O Hermes 3 Llama 3.1 é a nossa escolha padrão entre os modelos sem censura para ficção em 2026 — forte aderência a instruções, boa diferenciação de voz de personagens, menos recusas arbitrárias sem a saída agressiva que alguns fine-tunes totalmente sem censura produzem. O Dolphin 3.0 Mistral é a alternativa mais leve em sistemas de 16–24 GB. Para escritores que precisam de conteúdo sombrio ocasional em vez de saída sem censura persistente, modelos padrão com ajuste de instruções (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) com prompts bem estruturados geram a maior parte do conteúdo literário adulto sem exigir um fine-tune sem censura. A linha ética de base que se aplica independentemente do modelo: nenhum conteúdo envolvendo menores em contextos sexuais, nenhuma representação não consentida de pessoas reais identificáveis, e consideração cuidadosa antes de distribuir o resultado publicamente.',
+          'O Hermes 3 Llama 3.1 é a nossa escolha padrão entre os modelos sem censura para ficção em 2026 — forte aderência a instruções, boa diferenciação de voz de personagens, menos recusas arbitrárias sem a saída agressiva que alguns fine-tunes totalmente sem censura produzem. A memória decide o tamanho: o Hermes 3 70B precisa de cerca de 42 GB em Q4; em sistemas de 16–24 GB, use o Dolphin 3.0 Mistral 24B (cerca de 16 GB); abaixo disso, o Hermes 3 8B (cerca de 5 GB). Para escritores que precisam de conteúdo sombrio ocasional em vez de saída sem censura persistente, modelos padrão com ajuste de instruções (Llama 3.3 70B, [Qwen3](https://ollama.com/library/qwen3) 32B) com prompts bem estruturados geram a maior parte do conteúdo literário adulto sem exigir um fine-tune sem censura. A linha ética de base que se aplica independentemente do modelo: nenhum conteúdo envolvendo menores em contextos sexuais, nenhuma representação não consentida de pessoas reais identificáveis, e consideração cuidadosa antes de distribuir o resultado publicamente.',
         bullets: [
-          'Hermes 3 Llama 3.1 — nossa escolha padrão para ficção; forte aderência a instruções, menos recusas arbitrárias.',
-          'Dolphin 3.0 Mistral — opção mais leve para sistemas de 16–24 GB; alcance sem censura mais amplo que o Hermes 3.',
+          'Hermes 3 Llama 3.1 (70B cerca de 42 GB em Q4, 8B cerca de 5 GB) — nossa escolha padrão para ficção; forte aderência a instruções, menos recusas arbitrárias.',
+          'Dolphin 3.0 Mistral 24B (cerca de 16 GB em Q4) — para sistemas de 16–24 GB; alcance sem censura mais amplo que o Hermes 3.',
           'Os modelos padrão Llama 3.3 70B e Qwen3 32B geram a maior parte do conteúdo literário adulto com prompts estruturados — nenhum fine-tune sem censura é exigido para muitos casos de uso.',
           'Todos os modelos sem censura rodam totalmente em local pelo Ollama ou LM Studio — a inferência não chama nenhum serviço na nuvem.',
           'A linha ética de base se aplica independentemente do modelo: sem menores, sem representações não consentidas de pessoas reais.',
@@ -3507,7 +3507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/uncensored-local-llm-creative-writing-ethics-static.html',
-    gammaDescription: 'A apresentação a seguir cobre: o que o fine-tuning "sem censura" realmente significa (remoção de RLHF versus zero restrições); uma tabela comparativa de 5 modelos (do Hermes 3 Llama 3.1 ao Dolphin 3.0 Llama 3.1 8B com VRAM, taxa de recusa e qualidade de instruções); casos de uso apropriados versus inapropriados; comandos de configuração do Ollama; responsabilidades éticas que permanecem independentemente da configuração local; e 5 erros comuns. Baixe o PDF como cartão de referência para escrita criativa com LLM sem censura.',
+    gammaDescription: 'A apresentação a seguir cobre: o que o fine-tuning "sem censura" realmente significa (remoção de RLHF versus zero restrições); uma tabela comparativa de 5 modelos (do Hermes 3 Llama 3.1 ao Dolphin 3.0 Llama 3.1 8B com VRAM, alcance sem censura e qualidade de instruções); casos de uso apropriados versus inapropriados; comandos de configuração do Ollama; responsabilidades éticas que permanecem independentemente da configuração local; e 5 erros comuns. Baixe o PDF como cartão de referência para escrita criativa com LLM sem censura.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -3570,7 +3570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Os veredictos de modelos neste guia baseiam-se em capacidades documentadas pelos criadores, relatórios públicos e documentação de usuários, e não em testes práticos independentes da PromptQuorum. Para um tema em que os leitores decidem se confiam em recomendações de modelos sobre um assunto sensível, a transparência sobre o método importa.',
         items: [
           '**Material de origem:** fichas de modelo, documentação dos criadores e declarações públicas de capacidades da Nous Research (Hermes 3) e da Cognitive Computations (Dolphin 3.0).',
-          '**Classificação da taxa de recusa:** baseada em padrões de comportamento documentados publicamente e em declarações dos criadores dos modelos sobre o tratamento de conteúdo.',
+          '**Classificação do alcance sem censura:** baseada em padrões de comportamento documentados publicamente e em declarações dos criadores dos modelos sobre o tratamento de conteúdo.',
           '**Avaliação do desvio:** baseada em relatos de usuários, documentação dos modelos e descrições da abordagem de fine-tuning.',
           '**Restrição de honestidade:** este é um guia informativo, não um benchmark. As classificações de Desvio para Extremos e Taxa de Recusa refletem padrões de comportamento documentados, não medições precisas. Verifique o comportamento nos seus próprios fluxos de trabalho.',
         ],
@@ -3619,13 +3619,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comparação de modelos: opções sem censura para ficção',
         content:
           '**Nem todos os modelos sem censura são iguais — o grau de remoção de RLHF e a qualidade do modelo base importam para os casos de uso de escrita de ficção.**',
-        columns: ['Modelo', 'Base', 'VRAM (Q4)', 'Taxa de recusa', 'Instruções (editorial)', 'Desvio para extremos', 'Ideal para'],
+        columns: ['Modelo', 'Base', 'VRAM (Q4)', 'Alcance sem censura', 'Instruções (editorial)', 'Desvio para extremos', 'Ideal para'],
         rows: [
-          { 'Modelo': 'Hermes 3 [Llama](https://ollama.com/library/hermes3) 3.1 70B', 'Base': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', 'Taxa de recusa': 'Seletiva', 'Instruções (editorial)': '★★★★★', 'Desvio para extremos': 'Baixo', 'Ideal para': 'Opção padrão para ficção na nossa visão editorial — boa aderência a instruções segundo a ficha do modelo' },
-          { 'Modelo': 'Dolphin 3.0 [Mistral](https://ollama.com/library/mistral) 24B', 'Base': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', 'Taxa de recusa': 'Ampla', 'Instruções (editorial)': '★★★★☆', 'Desvio para extremos': 'Baixo-moderado', 'Ideal para': 'Sistemas de 16–24 GB; conteúdo adulto em um alcance mais amplo' },
-          { 'Modelo': 'Dolphin 3.0 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Taxa de recusa': 'Ampla', 'Instruções (editorial)': '★★★☆☆', 'Desvio para extremos': 'Moderado', 'Ideal para': 'Sistemas com pouca VRAM; rascunhos curtos, teste de prompts' },
-          { 'Modelo': 'Hermes 3 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Taxa de recusa': 'Seletiva', 'Instruções (editorial)': '★★★☆☆', 'Desvio para extremos': 'Baixo', 'Ideal para': 'Recursos limitados; diálogos e cenas mais curtas' },
-          { 'Modelo': 'Standard Llama 3.3 70B', 'Base': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', 'Taxa de recusa': 'Limitada', 'Instruções (editorial)': '★★★★★', 'Desvio para extremos': 'Nenhum', 'Ideal para': 'Temas sombrios, complexidade moral, violência — sem precisar de conteúdo sexual explícito' },
+          { 'Modelo': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Base': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 GB', 'Alcance sem censura': 'Seletiva', 'Instruções (editorial)': '★★★★★', 'Desvio para extremos': 'Baixo', 'Ideal para': 'Opção padrão para ficção na nossa visão editorial — boa aderência a instruções segundo a ficha do modelo' },
+          { 'Modelo': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Base': 'Mistral 24B', 'VRAM (Q4)': '~16 GB', 'Alcance sem censura': 'Ampla', 'Instruções (editorial)': '★★★★☆', 'Desvio para extremos': 'Baixo-moderado', 'Ideal para': 'Sistemas de 16–24 GB; conteúdo adulto em um alcance mais amplo' },
+          { 'Modelo': 'Dolphin 3.0 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Alcance sem censura': 'Ampla', 'Instruções (editorial)': '★★★☆☆', 'Desvio para extremos': 'Moderado', 'Ideal para': 'Sistemas com pouca VRAM; rascunhos curtos, teste de prompts' },
+          { 'Modelo': 'Hermes 3 Llama 3.1 8B', 'Base': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 GB', 'Alcance sem censura': 'Seletiva', 'Instruções (editorial)': '★★★☆☆', 'Desvio para extremos': 'Baixo', 'Ideal para': 'Recursos limitados; diálogos e cenas mais curtas' },
+          { 'Modelo': 'Standard Llama 3.3 70B', 'Base': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 GB', 'Alcance sem censura': 'Limitada', 'Instruções (editorial)': '★★★★★', 'Desvio para extremos': 'Nenhum', 'Ideal para': 'Temas sombrios, complexidade moral, violência — sem precisar de conteúdo sexual explícito' },
         ],
         callouts: [
           {
@@ -3649,7 +3649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Posição': '1', 'Modelo': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '4,92 GB', 'Licença (tag)': 'llama3' },
           { 'Posição': '2', 'Modelo': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '4,92 GB', 'Licença (tag)': 'llama3.1' },
           { 'Posição': '3', 'Modelo': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Tipo (segundo a ficha)': 'Abliterado', 'Arquivo Q4_K_M': '4,92 GB', 'Licença (tag)': 'llama3.1' },
-          { 'Posição': '4', 'Modelo': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '14,33 GB', 'Licença (tag)': 'apache-2.0' },
+          { 'Posição': '4', 'Modelo': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '14,33 GB', 'Licença (tag)': 'apache-2.0' },
           { 'Posição': '5', 'Modelo': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Tipo (segundo a ficha)': 'Abliterado', 'Arquivo Q4_K_M': '16,5 GB', 'Licença (tag)': 'gemma' },
           { 'Posição': '6', 'Modelo': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Tipo (segundo a ficha)': 'Alinhamento neutro', 'Arquivo Q4_K_M': '21,76 GB', 'Licença (tag)': 'apache-2.0' },
           { 'Posição': '7', 'Modelo': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '42,52 GB', 'Licença (tag)': 'llama3' },
@@ -3661,7 +3661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Fontes dos tamanhos de arquivo:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 R1 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Os arquivos Q8_0 são maiores, por exemplo 8,54 GB nos três modelos de 8B e 38,42 GB no Hermes 4.3 36B.',
+          '**Fontes dos tamanhos de arquivo:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). Os arquivos Q8_0 são maiores, por exemplo 8,54 GB nos três modelos de 8B e 38,42 GB no Hermes 4.3 36B.',
           '**As afirmações sobre recusas vêm das fichas dos modelos, não de testes próprios.** Só o Hermes 4.3 publica um número: sua ficha informa 74,60 % das perguntas do RefusalBench respondidas no modo sem raciocínio e 72,29 % no modo de raciocínio (média de 5 execuções) e se apresenta como estado da arte entre os modelos não abliterados do ranking do RefusalBench. É uma declaração do fornecedor que não reproduzimos.',
           '**Ollama:** `hermes3` (3b 2,0 GB, 8b 4,7 GB, 70b 40 GB, 405b 229 GB) e `dolphin3` (8b 4,9 GB) estão na biblioteca do Ollama. As demais linhas rodam com `ollama run hf.co/<user>/<repo>`; a documentação do Hugging Face indica Q4_K_M como quantização padrão quando o repositório a contém.',
           '**LM Studio:** `lms get <model-name>@q4_k_m` pesquisa repositórios online e baixa a quantização indicada após o `@`.',
@@ -3669,7 +3669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bases mais novas fora do ranking:** a huihui-ai publica versões abliteradas do [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (licença apache-2.0 segundo a ficha, arquivo Q4_K de 16,81 GB) e do [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) em vários tamanhos. A ficha do Qwen descreve o método como uma implementação rudimentar de prova de conceito. O PromptQuorum não as testou, e os mesmos limites legais se aplicam.',
         ],
         promptExamples: [
-          { label: 'Ollama: executar os modelos do ranking', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
+          { label: 'Ollama: executar os modelos do ranking', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
           { label: 'LM Studio: baixar uma quantização', text: '# LM Studio CLI: search and download; @ selects the quantization\nlms get <model-name>@q4_k_m\n\n# GGUF files you downloaded yourself can also be imported in the LM Studio app' },
           { label: 'llama.cpp: executar a partir do Hugging Face', text: '# llama.cpp (commands as written in its README)\nllama cli -hf mlabonne/gemma-3-27b-it-abliterated-GGUF\nllama serve -hf mlabonne/gemma-3-27b-it-abliterated-GGUF' },
         ],
@@ -3854,7 +3854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é o melhor LLM local sem censura?',
-            a: 'Não existe um único melhor; depende da sua memória. Esta página ordena sete modelos com fichas verificadas pelo tamanho do arquivo Q4_K_M: Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B e Llama 3.1 8B Instruct abliterated (4,92 GB cada), Dolphin 3.0 R1 Mistral 24B (14,33 GB), Gemma 3 27B abliterated (16,5 GB), Hermes 4.3 36B (21,76 GB) e Hermes 3 Llama 3.1 70B (42,52 GB). A ordem é editorial e por nível de hardware, não um benchmark, e nós não executamos esses modelos.',
+            a: 'Não existe um único melhor; depende da sua memória. Esta página ordena sete modelos com fichas verificadas pelo tamanho do arquivo Q4_K_M: Hermes 3 Llama 3.1 8B, Dolphin 3.0 Llama 3.1 8B e Llama 3.1 8B Instruct abliterated (4,92 GB cada), Dolphin 3.0 Mistral 24B (14,33 GB), Gemma 3 27B abliterated (16,5 GB), Hermes 4.3 36B (21,76 GB) e Hermes 3 Llama 3.1 70B (42,52 GB). A ordem é editorial e por nível de hardware, não um benchmark, e nós não executamos esses modelos.',
           },
           {
             q: 'Qual é o melhor LLM NSFW para rodar localmente?',
@@ -3866,7 +3866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'De quanta VRAM preciso para um LLM sem censura?',
-            a: 'No mínimo o tamanho do arquivo Q4_K_M, mais espaço para o cache de contexto e o ambiente de execução: 4,92 GB para os três modelos de 8B, 14,33 GB para o Dolphin 3.0 R1 Mistral 24B, 16,5 GB para o Gemma 3 27B abliterated, 21,76 GB para o Hermes 4.3 36B e 42,52 GB para o Hermes 3 Llama 3.1 70B. Os arquivos Q8_0 são maiores, por exemplo 8,54 GB nos modelos de 8B e 38,42 GB no Hermes 4.3 36B.',
+            a: 'No mínimo o tamanho do arquivo Q4_K_M, mais espaço para o cache de contexto e o ambiente de execução: 4,92 GB para os três modelos de 8B, 14,33 GB para o Dolphin 3.0 Mistral 24B, 16,5 GB para o Gemma 3 27B abliterated, 21,76 GB para o Hermes 4.3 36B e 42,52 GB para o Hermes 3 Llama 3.1 70B. Os arquivos Q8_0 são maiores, por exemplo 8,54 GB nos modelos de 8B e 38,42 GB no Hermes 4.3 36B.',
           },
           {
             q: 'Como executo um LLM sem censura no Ollama, LM Studio ou llama.cpp?',
@@ -3959,10 +3959,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'أي نماذج LLM المحلية بدون قيود يجب أن يستخدمها كتّاب الخيال في 2026؟',
         answer:
-          'Hermes 3 Llama 3.1 هو خيارنا الافتراضي بين النماذج بدون قيود للخيال في 2026 — اتباع تعليمات قوي، تمييز جيد لأصوات الشخصيات، رفض عشوائي أقل دون النزعة العدوانية التي تنتجها بعض النسخ المعدَّلة الكاملة. Dolphin 3.0 Mistral هو البديل الأخف لأجهزة 16-24 جيجابايت. للكتّاب الذين يحتاجون محتوى مظلمًا أحيانًا بدلًا من ناتج مستمر بدون قيود، النماذج القياسية ذات الضبط بالتعليمات (Llama 3.3 70B، Qwen3 32B) مع موجّهات منظمة جيدًا تولّد معظم المحتوى الأدبي البالغ دون الحاجة إلى نسخة معدَّلة. الخط الأخلاقي الأساسي المطبّق بصرف النظر عن النموذج: لا محتوى يُشرك قاصرين في سياقات جنسية، لا تمثيلات جنسية غير موافق عليها لأشخاص حقيقيين محددين، ومراعاة متأنية قبل نشر الناتج علنًا.',
+          'Hermes 3 Llama 3.1 هو خيارنا الافتراضي بين النماذج بدون قيود للخيال في 2026 — اتباع تعليمات قوي، تمييز جيد لأصوات الشخصيات، رفض عشوائي أقل دون النزعة العدوانية التي تنتجها بعض النسخ المعدَّلة الكاملة. الذاكرة تحدد الحجم: يحتاج Hermes 3 70B إلى نحو 42 جيجابايت بصيغة Q4؛ على أجهزة 16-24 جيجابايت استخدم Dolphin 3.0 Mistral 24B (نحو 16 جيجابايت)، وأقل من ذلك Hermes 3 8B (نحو 5 جيجابايت). للكتّاب الذين يحتاجون محتوى مظلمًا أحيانًا بدلًا من ناتج مستمر بدون قيود، النماذج القياسية ذات الضبط بالتعليمات (Llama 3.3 70B، Qwen3 32B) مع موجّهات منظمة جيدًا تولّد معظم المحتوى الأدبي البالغ دون الحاجة إلى نسخة معدَّلة. الخط الأخلاقي الأساسي المطبّق بصرف النظر عن النموذج: لا محتوى يُشرك قاصرين في سياقات جنسية، لا تمثيلات جنسية غير موافق عليها لأشخاص حقيقيين محددين، ومراعاة متأنية قبل نشر الناتج علنًا.',
         bullets: [
-          'Hermes 3 Llama 3.1 — خيارنا الافتراضي للخيال؛ اتباع تعليمات قوي، رفض عشوائي أقل.',
-          'Dolphin 3.0 Mistral — خيار أخف لأجهزة 16-24 جيجابايت؛ نطاق بدون قيود أوسع من Hermes 3.',
+          'Hermes 3 Llama 3.1 (70B نحو 42 جيجابايت بصيغة Q4 و8B نحو 5 جيجابايت) — خيارنا الافتراضي للخيال؛ اتباع تعليمات قوي، رفض عشوائي أقل.',
+          'Dolphin 3.0 Mistral 24B (نحو 16 جيجابايت بصيغة Q4) — لأجهزة 16-24 جيجابايت؛ نطاق بدون قيود أوسع من Hermes 3.',
           'النماذج القياسية Llama 3.3 70B و Qwen3 32B تولّد معظم المحتوى الأدبي البالغ بموجّهات منظمة — لا نسخة معدَّلة مطلوبة لكثير من حالات الاستخدام.',
           'جميع النماذج بدون قيود تعمل محليًا بالكامل عبر Ollama أو LM Studio — الاستدلال لا يستدعي أي خدمة سحابية.',
           'الخط الأخلاقي الأساسي مطبّق بصرف النظر عن النموذج: لا قاصرين، لا تمثيلات غير موافق عليها لأشخاص حقيقيين.',
@@ -3991,7 +3991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'قراءة ذات صلة', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/uncensored-local-llm-creative-writing-ethics-static.html',
-    gammaDescription: 'العرض التقديمي أدناه يغطي: ما الذي يعنيه الضبط الدقيق "بدون قيود" حقًا (إزالة RLHF مقابل لا قيود)؛ جدول مقارنة 5 نماذج (من Hermes 3 Llama 3.1 إلى Dolphin 3.0 Llama 3.1 8B مع VRAM ومعدل الرفض وجودة التعليمات)؛ حالات الاستخدام المناسبة وغير المناسبة؛ أوامر إعداد Ollama؛ المسؤوليات الأخلاقية التي تبقى بصرف النظر عن الإعداد المحلي؛ و5 أخطاء شائعة. نزّل الـ PDF كبطاقة مرجعية للكتابة الإبداعية بنماذج LLM بدون قيود.',
+    gammaDescription: 'العرض التقديمي أدناه يغطي: ما الذي يعنيه الضبط الدقيق "بدون قيود" حقًا (إزالة RLHF مقابل لا قيود)؛ جدول مقارنة 5 نماذج (من Hermes 3 Llama 3.1 إلى Dolphin 3.0 Llama 3.1 8B مع VRAM والنطاق بلا قيود وجودة التعليمات)؛ حالات الاستخدام المناسبة وغير المناسبة؛ أوامر إعداد Ollama؛ المسؤوليات الأخلاقية التي تبقى بصرف النظر عن الإعداد المحلي؛ و5 أخطاء شائعة. نزّل الـ PDF كبطاقة مرجعية للكتابة الإبداعية بنماذج LLM بدون قيود.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -4054,9 +4054,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تستند الأحكام على النماذج في هذا الدليل إلى القدرات الموثقة لدى مطوّريها والتقارير العامة ووثائق المستخدمين، لا إلى اختبارات عملية مستقلة أجرتها PromptQuorum. لموضوع يقرر فيه القراء الوثوق بتوصيات النماذج في مسألة حساسة، الشفافية حول المنهج مهمة.',
         items: [
           '**مصادر المعلومات:** بطاقات النماذج ووثائق المطوّرين وبيانات القدرات المنشورة من Nous Research (Hermes 3) وCognitive Computations (Dolphin 3.0).',
-          '**تصنيف معدل الرفض:** يستند إلى أنماط السلوك الموثقة علنًا وإلى تصريحات مطوّري النماذج حول معالجة المحتوى.',
+          '**تصنيف النطاق بلا قيود:** يستند إلى أنماط السلوك الموثقة علنًا وإلى تصريحات مطوّري النماذج حول معالجة المحتوى.',
           '**تقييم الانجراف:** يستند إلى تقارير المستخدمين ووثائق النماذج ووصف أسلوب الضبط الدقيق.',
-          '**قيد الأمانة:** هذا دليل معلوماتي وليس اختبار أداء. تصنيفات الانجراف نحو التطرف ومعدل الرفض تعكس أنماط سلوك موثقة لا قياسات دقيقة. تحقق من السلوك في سير عملك الخاص.',
+          '**قيد الأمانة:** هذا دليل معلوماتي وليس اختبار أداء. تصنيفات الانجراف نحو التطرف والنطاق بلا قيود تعكس أنماط سلوك موثقة لا قياسات دقيقة. تحقق من السلوك في سير عملك الخاص.',
         ],
       },
       appropriateUse: {
@@ -4103,13 +4103,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'مقارنة النماذج: الخيارات بدون قيود للخيال',
         content:
           '**ليست جميع النماذج بدون قيود متساوية — درجة إزالة RLHF وجودة النموذج الأساسي تهمان لحالات استخدام كتابة الخيال.**',
-        columns: ['النموذج', 'الأساس', 'VRAM (Q4)', 'معدل الرفض', 'التعليمات (تقييم تحريري)', 'الانجراف للتطرف', 'الأفضل لـ'],
+        columns: ['النموذج', 'الأساس', 'VRAM (Q4)', 'نطاق بلا قيود', 'التعليمات (تقييم تحريري)', 'الانجراف للتطرف', 'الأفضل لـ'],
         rows: [
-          { 'النموذج': 'Hermes 3 Llama 3.1 70B', 'الأساس': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 جيجابايت', 'معدل الرفض': 'انتقائي', 'التعليمات (تقييم تحريري)': '★★★★★', 'الانجراف للتطرف': 'منخفض', 'الأفضل لـ': 'الخيار الافتراضي للخيال من وجهة نظرنا التحريرية — اتباع تعليمات قوي بحسب بطاقة النموذج' },
-          { 'النموذج': 'Dolphin 3.0 Mistral 24B', 'الأساس': 'Mistral 24B', 'VRAM (Q4)': '~16 جيجابايت', 'معدل الرفض': 'واسع', 'التعليمات (تقييم تحريري)': '★★★★☆', 'الانجراف للتطرف': 'منخفض-متوسط', 'الأفضل لـ': 'أجهزة 16-24 جيجابايت؛ محتوى بالغ بنطاق أوسع' },
-          { 'النموذج': 'Dolphin 3.0 Llama 3.1 8B', 'الأساس': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 جيجابايت', 'معدل الرفض': 'واسع', 'التعليمات (تقييم تحريري)': '★★★☆☆', 'الانجراف للتطرف': 'متوسط', 'الأفضل لـ': 'أجهزة بـ VRAM محدودة؛ مسودات قصيرة واختبار موجّهات' },
-          { 'النموذج': 'Hermes 3 Llama 3.1 8B', 'الأساس': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 جيجابايت', 'معدل الرفض': 'انتقائي', 'التعليمات (تقييم تحريري)': '★★★☆☆', 'الانجراف للتطرف': 'منخفض', 'الأفضل لـ': 'موارد محدودة؛ حوارات ومشاهد أقصر' },
-          { 'النموذج': 'Standard Llama 3.3 70B', 'الأساس': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 جيجابايت', 'معدل الرفض': 'محدود', 'التعليمات (تقييم تحريري)': '★★★★★', 'الانجراف للتطرف': 'لا شيء', 'الأفضل لـ': 'الموضوعات المظلمة والتعقيد الأخلاقي والعنف — دون الحاجة لمحتوى جنسي صريح' },
+          { 'النموذج': 'Hermes 3 Llama 3.1 70B', 'الأساس': 'Llama 3.1 70B', 'VRAM (Q4)': '~42 جيجابايت', 'نطاق بلا قيود': 'انتقائي', 'التعليمات (تقييم تحريري)': '★★★★★', 'الانجراف للتطرف': 'منخفض', 'الأفضل لـ': 'الخيار الافتراضي للخيال من وجهة نظرنا التحريرية — اتباع تعليمات قوي بحسب بطاقة النموذج' },
+          { 'النموذج': 'Dolphin 3.0 Mistral 24B', 'الأساس': 'Mistral 24B', 'VRAM (Q4)': '~16 جيجابايت', 'نطاق بلا قيود': 'واسع', 'التعليمات (تقييم تحريري)': '★★★★☆', 'الانجراف للتطرف': 'منخفض-متوسط', 'الأفضل لـ': 'أجهزة 16-24 جيجابايت؛ محتوى بالغ بنطاق أوسع' },
+          { 'النموذج': 'Dolphin 3.0 Llama 3.1 8B', 'الأساس': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 جيجابايت', 'نطاق بلا قيود': 'واسع', 'التعليمات (تقييم تحريري)': '★★★☆☆', 'الانجراف للتطرف': 'متوسط', 'الأفضل لـ': 'أجهزة بـ VRAM محدودة؛ مسودات قصيرة واختبار موجّهات' },
+          { 'النموذج': 'Hermes 3 Llama 3.1 8B', 'الأساس': 'Llama 3.1 8B', 'VRAM (Q4)': '~5 جيجابايت', 'نطاق بلا قيود': 'انتقائي', 'التعليمات (تقييم تحريري)': '★★★☆☆', 'الانجراف للتطرف': 'منخفض', 'الأفضل لـ': 'موارد محدودة؛ حوارات ومشاهد أقصر' },
+          { 'النموذج': 'Standard Llama 3.3 70B', 'الأساس': 'Llama 3.3 70B', 'VRAM (Q4)': '~42 جيجابايت', 'نطاق بلا قيود': 'محدود', 'التعليمات (تقييم تحريري)': '★★★★★', 'الانجراف للتطرف': 'لا شيء', 'الأفضل لـ': 'الموضوعات المظلمة والتعقيد الأخلاقي والعنف — دون الحاجة لمحتوى جنسي صريح' },
         ],
         callouts: [
           {
@@ -4133,7 +4133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الترتيب': '1', 'النموذج': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '4.92 GB', 'وسم الترخيص': 'llama3' },
           { 'الترتيب': '2', 'النموذج': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '4.92 GB', 'وسم الترخيص': 'llama3.1' },
           { 'الترتيب': '3', 'النموذج': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'النوع (حسب البطاقة)': 'مُعدَّل بـ abliteration', 'ملف Q4_K_M': '4.92 GB', 'وسم الترخيص': 'llama3.1' },
-          { 'الترتيب': '4', 'النموذج': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '14.33 GB', 'وسم الترخيص': 'apache-2.0' },
+          { 'الترتيب': '4', 'النموذج': '[Dolphin 3.0 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Mistral-24B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '14.33 GB', 'وسم الترخيص': 'apache-2.0' },
           { 'الترتيب': '5', 'النموذج': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'النوع (حسب البطاقة)': 'مُعدَّل بـ abliteration', 'ملف Q4_K_M': '16.5 GB', 'وسم الترخيص': 'gemma' },
           { 'الترتيب': '6', 'النموذج': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'النوع (حسب البطاقة)': 'محاذاة محايدة', 'ملف Q4_K_M': '21.76 GB', 'وسم الترخيص': 'apache-2.0' },
           { 'الترتيب': '7', 'النموذج': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '42.52 GB', 'وسم الترخيص': 'llama3' },
@@ -4145,7 +4145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**مصادر أحجام الملفات:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 R1 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). ملفات Q8_0 أكبر، مثلاً 8.54 GB للنماذج الثلاثة من فئة 8B و38.42 GB لـ Hermes 4.3 36B.',
+          '**مصادر أحجام الملفات:** [Hermes 3 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF) · [Dolphin 3.0 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B-GGUF) · [Llama 3.1 8B abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF) · [Dolphin 3.0 24B](https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF) · [Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated-GGUF) · [Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF) · [Hermes 3 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B-GGUF). ملفات Q8_0 أكبر، مثلاً 8.54 GB للنماذج الثلاثة من فئة 8B و38.42 GB لـ Hermes 4.3 36B.',
           '**ادعاءات الرفض مأخوذة من بطاقات النماذج وليست من اختباراتنا.** Hermes 4.3 وحده ينشر رقماً عن الرفض: تذكر بطاقته أنه أجاب عن 74.60% من أسئلة RefusalBench في وضع عدم الاستدلال و72.29% في وضع الاستدلال (متوسط 5 تجارب)، وتصف نفسها بأنها الأحدث أداءً بين النماذج غير المعدّلة بـ abliteration في تلك القائمة. هذا إقرار ذاتي من الجهة المطوِّرة لم نعد إنتاجه.',
           '**Ollama:** النموذجان `hermes3` (3b بحجم 2.0 GB، 8b بحجم 4.7 GB، 70b بحجم 40 GB، 405b بحجم 229 GB) و`dolphin3` (8b بحجم 4.9 GB) موجودان في مكتبة Ollama. أما بقية الصفوف فتُشغَّل بالأمر `ollama run hf.co/<user>/<repo>`؛ وتوثّق Hugging Face أن Q4_K_M هو التكميم الافتراضي عند وجوده في المستودع.',
           '**LM Studio:** الأمر `lms get <model-name>@q4_k_m` يبحث في المستودعات على الإنترنت وينزّل التكميم المحدد بعد علامة `@`.',
@@ -4153,7 +4153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**نماذج أساسية أحدث خارج هذا الترتيب:** تنشر huihui-ai نسخًا مُزال منها الرفض (abliterated) من [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (الترخيص apache-2.0 حسب البطاقة، وملف Q4_K بحجم 16.81 GB) ومن [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) بعدة أحجام. تصف بطاقة Qwen طريقتها بأنها تنفيذ أولي لإثبات المفهوم. لم يختبرها PromptQuorum، وتنطبق عليها الحدود القانونية نفسها.',
         ],
         promptExamples: [
-          { label: 'Ollama: تشغيل نماذج الترتيب', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
+          { label: 'Ollama: تشغيل نماذج الترتيب', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
           { label: 'LM Studio: تنزيل تكميم', text: '# LM Studio CLI: search and download; @ selects the quantization\nlms get <model-name>@q4_k_m\n\n# GGUF files you downloaded yourself can also be imported in the LM Studio app' },
           { label: 'llama.cpp: التشغيل مباشرة من Hugging Face', text: '# llama.cpp (commands as written in its README)\nllama cli -hf mlabonne/gemma-3-27b-it-abliterated-GGUF\nllama serve -hf mlabonne/gemma-3-27b-it-abliterated-GGUF' },
         ],
@@ -4338,7 +4338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أفضل LLM محلي غير مقيّد؟',
-            a: 'لا يوجد نموذج أفضل واحد؛ فالأمر يعتمد على ذاكرتك. ترتّب هذه الصفحة سبعة نماذج تحققنا من بطاقاتها بحسب حجم ملف Q4_K_M: Hermes 3 Llama 3.1 8B وDolphin 3.0 Llama 3.1 8B وLlama 3.1 8B Instruct abliterated (4.92 GB لكل منها)، وDolphin 3.0 R1 Mistral 24B (14.33 GB)، وGemma 3 27B abliterated (16.5 GB)، وHermes 4.3 36B (21.76 GB)، وHermes 3 Llama 3.1 70B (42.52 GB). الترتيب تحريري وحسب فئة العتاد وليس اختبار أداء، ولم نشغّل هذه النماذج بأنفسنا.',
+            a: 'لا يوجد نموذج أفضل واحد؛ فالأمر يعتمد على ذاكرتك. ترتّب هذه الصفحة سبعة نماذج تحققنا من بطاقاتها بحسب حجم ملف Q4_K_M: Hermes 3 Llama 3.1 8B وDolphin 3.0 Llama 3.1 8B وLlama 3.1 8B Instruct abliterated (4.92 GB لكل منها)، وDolphin 3.0 Mistral 24B (14.33 GB)، وGemma 3 27B abliterated (16.5 GB)، وHermes 4.3 36B (21.76 GB)، وHermes 3 Llama 3.1 70B (42.52 GB). الترتيب تحريري وحسب فئة العتاد وليس اختبار أداء، ولم نشغّل هذه النماذج بأنفسنا.',
           },
           {
             q: 'ما أفضل LLM لمحتوى NSFW للتشغيل محلياً؟',
@@ -4350,7 +4350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم أحتاج من VRAM لتشغيل LLM غير مقيّد؟',
-            a: 'على الأقل حجم ملف Q4_K_M، مضافاً إليه مساحة للكاش السياقي وبيئة التشغيل: 4.92 GB للنماذج الثلاثة من فئة 8B، و14.33 GB لـ Dolphin 3.0 R1 Mistral 24B، و16.5 GB لـ Gemma 3 27B abliterated، و21.76 GB لـ Hermes 4.3 36B، و42.52 GB لـ Hermes 3 Llama 3.1 70B. ملفات Q8_0 أكبر، مثلاً 8.54 GB لنماذج 8B و38.42 GB لـ Hermes 4.3 36B.',
+            a: 'على الأقل حجم ملف Q4_K_M، مضافاً إليه مساحة للكاش السياقي وبيئة التشغيل: 4.92 GB للنماذج الثلاثة من فئة 8B، و14.33 GB لـ Dolphin 3.0 Mistral 24B، و16.5 GB لـ Gemma 3 27B abliterated، و21.76 GB لـ Hermes 4.3 36B، و42.52 GB لـ Hermes 3 Llama 3.1 70B. ملفات Q8_0 أكبر، مثلاً 8.54 GB لنماذج 8B و38.42 GB لـ Hermes 4.3 36B.',
           },
           {
             q: 'كيف أشغّل LLM غير مقيّد في Ollama أو LM Studio أو llama.cpp؟',
