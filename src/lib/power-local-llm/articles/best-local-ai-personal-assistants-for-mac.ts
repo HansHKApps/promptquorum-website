@@ -1039,7 +1039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Commencez par Arden : cet assistant open source et gratuit pour les Mac Apple silicon s’ouvre par un raccourci clavier au-dessus de n’importe quelle app et travaille dans vos fichiers, apps et comptes. Prenez Sentient OS pour Apple Mail, Calendrier et Notes, ou LocalMCP si vous utilisez déjà un client d’IA.**`,
+    leadAnswerBlock: `**Commencez par Arden : cet assistant open source et gratuit pour Mac Apple silicon s’ouvre par raccourci clavier au-dessus de toute app et travaille dans vos fichiers, apps et comptes. Prenez Sentient OS pour Apple Mail, Calendrier et Notes, ou LocalMCP si vous utilisez déjà un client d’IA.**`,
     quickAnswerTop: {
       fr: {
         question: `Quel est le meilleur assistant personnel d’IA locale pour Mac ?`,
@@ -1873,7 +1873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Empieza por Arden: es un asistente gratuito y de código abierto para Mac con Apple silicon que se abre con un atajo de teclado sobre cualquier app y trabaja en tus archivos, apps y cuentas. Elige Sentient OS para Apple Mail, Calendario y Notas, o LocalMCP si ya usas un cliente de IA.**`,
+    leadAnswerBlock: `**Empieza por Arden: asistente gratuito, de código abierto, para Mac Apple silicon que se abre con atajo de teclado sobre cualquier app y trabaja en tus archivos, apps y cuentas. Elige Sentient OS para Apple Mail, Calendario y Notas, o LocalMCP si ya usas un cliente de IA.**`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es el mejor asistente personal de IA local para Mac?`,
@@ -2151,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Comece pelo Arden: um assistente gratuito e de código aberto para Macs com Apple silicon que abre por atalho sobre qualquer app e trabalha nos seus arquivos, apps e contas. Escolha o Sentient OS para Apple Mail, Calendário e Notas, ou o LocalMCP se você já usa um cliente de IA.**`,
+    leadAnswerBlock: `**Comece pelo Arden: assistente gratuito e de código aberto para Macs com Apple silicon que abre por atalho sobre qualquer app e trabalha nos seus arquivos, apps e contas. Escolha Sentient OS para Apple Mail, Calendário e Notas, ou LocalMCP se você já usa um cliente de IA.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor assistente pessoal de IA local para Mac?`,

@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de leitura',
   primaryTerm: 'apps de ditado por voz offline para Windows',
   targetKeywords: ['ditado por voz windows offline', 'app de ditado por voz windows grátis', 'programa de ditado windows', 'digitar com a voz no windows sem internet', 'ditado por voz local windows', 'ditado por voz código aberto windows', 'alternativa ao ditado por voz do windows', 'ditar no pc sem internet'],
-  leadAnswerBlock: '**Para a maioria dos PCs com Windows, comece pelo Handy: é gratuito, tem licença MIT e cola o que você diz no app que está usando. O Murmure serve para um PC sem placa de vídeo, o Talk DAT! se instala pela Microsoft Store e o SpeechPulse se compra uma única vez.**',
+  leadAnswerBlock: '**Para a maioria dos PCs Windows, comece pelo Handy: é gratuito, tem licença MIT e cola o que você diz no app que está usando. Murmure serve para um PC sem placa de vídeo, Talk DAT! se instala pela Microsoft Store e SpeechPulse se compra uma única vez.**',
   quickAnswer: {
     question: 'Qual é o melhor app de ditado por voz offline para Windows?',
     answer: 'O Handy é a escolha gratuita e versátil: mantenha um atalho pressionado, fale e o texto é colado onde está o cursor. O Murmure é para um PC sem placa de vídeo, o Talk DAT! se instala pela Microsoft Store e o SpeechPulse é o app pago que se compra uma vez.',

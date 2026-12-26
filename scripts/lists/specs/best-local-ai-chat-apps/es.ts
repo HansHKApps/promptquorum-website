@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de lectura',
   primaryTerm: 'apps de chat con IA local',
   targetKeywords: ['app de chat ia local', 'mejores apps de chat con ia local', 'chatbot ia local', 'alternativa a chatgpt local', 'chat ia sin conexión', 'app de chat ia código abierto', 'chat ia autoalojado', 'ia local para chatear'],
-  leadAnswerBlock: '**Para la mayoría de las personas, empieza con Jan: es gratuita, de código abierto y funciona en Mac, Windows y Linux. Elige Msty para modelos locales y en la nube en una sola ventana, Ensu para un móvil, Chatbox para la misma app en todos tus dispositivos, Page Assist para el navegador y Open WebUI o LibreChat para una interfaz web en tu propio servidor.**',
+  leadAnswerBlock: '**Para la mayoría, empieza con Jan: gratuita, de código abierto, para Mac, Windows y Linux. Elige Msty para combinar modelos locales y en la nube, Ensu para un móvil, Chatbox para cada dispositivo, Page Assist para el navegador y Open WebUI o LibreChat para una interfaz web autoalojada.**',
   quickAnswer: {
     question: '¿Cuál es la mejor app de chat con IA local?',
     answer: 'Depende de dónde quieras chatear y de cuánta configuración aceptes. Jan es el punto de partida versátil en el escritorio, Msty y Cherry Studio añaden comodidad y funciones, y Ensu ejecuta modelos en un móvil. Chatbox, Page Assist, Open WebUI y LibreChat se conectan sobre todo a un servidor de modelos como Ollama o a un modelo alojado.',

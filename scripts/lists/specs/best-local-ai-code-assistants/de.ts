@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'beste lokale KI-Code-Assistenten',
   targetKeywords: ['lokaler ki code assistent', 'lokale ki zum programmieren', 'lokale copilot alternative', 'code assistent jetbrains lokal', 'ollama code assistent', 'offline code vervollständigung', 'neovim lokales llm plugin', 'lokaler coding assistent'],
-  leadAnswerBlock: '**Wählen Sie nach Ihrem Editor: Twinny für Code-Vervollständigung und Chat in VS Code, Cline oder Kilo Code, wenn Sie einen Agenten wollen, der Dateien bearbeitet, DevoxxGenie für IntelliJ IDEA, Inferpal für Visual Studio, CodeCompanion.nvim für Neovim und ECA für Emacs oder mehrere Editoren. Nehmen Sie Zed, wenn Sie lieber den Editor wechseln als ein Plugin ergänzen.**',
+  leadAnswerBlock: '**Wählen Sie nach Ihrem Editor: Twinny für Code-Vervollständigung und Chat in VS Code, Cline oder Kilo Code für Agenten, die Dateien bearbeiten, DevoxxGenie für IntelliJ IDEA, Inferpal für Visual Studio, CodeCompanion.nvim für Neovim, ECA für Emacs oder mehrere Editoren. Oder wählen Sie den Editor Zed statt eines Plugins.**',
   quickAnswer: {
     question: 'Welchen lokalen KI-Code-Assistenten sollte ich wählen?',
     answer: 'Das hängt von Ihrem Editor ab, denn jedes Plugin ist für andere Editoren gebaut. Wählen Sie das Werkzeug für Ihren Editor, verbinden Sie es mit einem Modell-Server wie Ollama oder LM Studio und lassen Sie die Freigabe vor dem Schreiben eingeschaltet. Agenten, die Dateien ändern und Befehle ausführen, verlangen dem Modell mehr ab als die Code-Vervollständigung: Die Dokumentation von Twinny, Kilo Code und CodeCompanion.nvim warnt jeweils, dass kleine lokale Modelle Werkzeuge schlecht aufrufen oder auf halber Strecke aufhören können.',

@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'beste lokale KI-Bildgenerator-Apps',
   targetKeywords: ['lokale ki bildgenerator', 'ki bilder lokal erzeugen', 'stable diffusion app', 'flux lokal ausführen', 'offline ki bildgenerator', 'bildgenerator für pc', 'bildgenerator mac', 'lokale bildgenerierung software'],
-  leadAnswerBlock: '**Wählen Sie nach Ihrem Computer: Amuse auf einem Windows-PC, DiffusionBear oder Radiant Canvas auf einem Mac mit Apple Silicon und Easy Diffusion für einen Start mit einem Klick auf jedem System. ComfyUI eignet sich für Node-Workflows, Invoke für eine Arbeitsfläche mit Ebenen, das Plug-in Krita AI Diffusion, wenn Sie in Krita malen, und Stability Matrix, um mehrere Oberflächen zu installieren und zu wechseln.**',
+  leadAnswerBlock: '**Wählen Sie nach Ihrem Computer: Amuse unter Windows, DiffusionBear oder Radiant Canvas für Apple-Silicon-Macs, Easy Diffusion für den Ein-Klick-Start auf jedem System. Nehmen Sie ComfyUI für Node-Workflows, Invoke für eine Arbeitsfläche mit Ebenen, Krita AI Diffusion in Krita, Stability Matrix zum Installieren und Wechseln von Oberflächen.**',
   quickAnswer: {
     question: 'Welche App sollte ich wählen, um Bilder auf meinem eigenen Computer zu erzeugen?',
     answer: 'Das hängt von Ihrem Computer ab und davon, wie viel Einrichtung Sie in Kauf nehmen. Amuse ist die Wahl für Windows mit NVIDIA-, AMD- und Intel-Grafikkarten, DiffusionBear und Radiant Canvas sind die Mac-Empfehlungen, und Easy Diffusion startet auf jedem System mit einem Klick. ComfyUI, Invoke und Krita AI Diffusion bieten Node-Graphen, eine Arbeitsfläche mit Ebenen und Malen in Krita, und Stability Matrix installiert mehrere Oberflächen für Sie.',

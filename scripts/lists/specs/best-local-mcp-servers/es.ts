@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '9 min de lectura',
   primaryTerm: 'mejores servidores MCP para IA local',
   targetKeywords: ['mejores servidores mcp', 'servidores mcp para ia local', 'servidor mcp local', 'servidor mcp ollama', 'servidor mcp claude code', 'seguridad de skills de agentes', 'lista de servidores mcp'],
-  leadAnswerBlock: '**Elige según lo que tu herramienta de IA local necesita alcanzar: QMD para tus notas y documentos, LocalMCP para el correo y el calendario del Mac, Codanna para el código, Basic Memory para una memoria entre sesiones y Browser MCP para tu navegador con sesión iniciada. Ejecuta los servidores de terceros en contenedores con ToolHive y analiza los skills con SkillSpector antes de instalarlos, aunque un análisis no es un entorno aislado.**',
+  leadAnswerBlock: '**Elige según el acceso que necesites: QMD para notas y documentos, LocalMCP para correo y calendario del Mac, Codanna para código, Basic Memory para memoria, Browser MCP para tu navegador con sesión iniciada. ToolHive ejecuta servidores en contenedores. Analizar skills con SkillSpector no es un entorno aislado.**',
   quickAnswer: {
     question: '¿Qué servidores MCP elegir para IA local?',
     answer: 'No hay un único mejor servidor, porque cada uno alcanza algo distinto. Empieza por el que coincida con lo que tu herramienta de IA debe leer o hacer, dale el acceso más estrecho que baste y añade un segundo solo cuando lo necesites. ToolHive y SkillSpector no son fuentes de datos: te ayudan a ejecutar servidores y skills con más cuidado.',

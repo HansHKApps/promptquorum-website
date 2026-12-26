@@ -21,7 +21,7 @@ export const en: ListCopy = {
   readTime: '8 min read',
   primaryTerm: 'local ai chat apps',
   targetKeywords: ['local ai chat app', 'best local ai chat apps', 'local llm chat app', 'best local ai chatbot', 'offline ai chat app', 'open source ai chat app', 'self-hosted ai chat', 'chatgpt alternative that runs locally'],
-  leadAnswerBlock: '**For most people, start with Jan: it is free, open source and runs models on a Mac, Windows or Linux computer. Pick Msty for local and cloud models in one window, Ensu for a phone, Chatbox for the same app on every device, Page Assist for your browser, and Open WebUI or LibreChat for a web interface on your own server.**',
+  leadAnswerBlock: '**For most people, start with Jan: free, open source, for Mac, Windows and Linux. Pick Msty for local and cloud models together, Ensu for a phone, Chatbox for every device, Page Assist for a browser, and Open WebUI or LibreChat for a self-hosted web interface.**',
   quickAnswer: {
     question: 'What is the best local AI chat app?',
     answer: 'It depends on where you want to chat and how much setup you accept. Jan is the all-round desktop start, Msty and Cherry Studio add polish and features, and Ensu runs models on a phone. Chatbox, Page Assist, Open WebUI and LibreChat mostly connect to a model server such as Ollama or to a hosted model.',

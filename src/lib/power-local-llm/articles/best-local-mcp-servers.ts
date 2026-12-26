@@ -482,7 +482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pick by what your local AI tool needs to reach: QMD for your notes and documents, LocalMCP for Mac Mail and Calendar, Codanna for code, Basic Memory for memory between sessions and Browser MCP for your signed-in browser. Run third-party servers in containers with ToolHive, and scan skills with SkillSpector before you install them, though a scan is not a sandbox.**`,
+    leadAnswerBlock: `**Pick by the access you need: QMD for notes and documents, LocalMCP for Mac mail and calendar, Codanna for code, Basic Memory for memory, Browser MCP for your signed-in browser. ToolHive runs servers in containers. Scanning skills with SkillSpector is not a sandbox.**`,
     quickAnswerTop: {
       en: {
         question: `Which MCP servers should I pick for local AI?`,
@@ -755,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Wählen Sie danach, worauf Ihr lokales KI-Werkzeug zugreifen soll: QMD für Notizen und Dokumente, LocalMCP für Mail und Kalender auf dem Mac, Codanna für Code, Basic Memory für ein Gedächtnis über Sitzungen hinweg und Browser MCP für Ihren angemeldeten Browser. Betreiben Sie fremde Server mit ToolHive in Containern und prüfen Sie Skills mit SkillSpector, bevor Sie sie installieren, auch wenn ein Scan keine Sandbox ist.**`,
+    leadAnswerBlock: `**Wählen Sie nach dem benötigten Zugriff: QMD für Notizen und Dokumente, LocalMCP für Mail und Kalender auf dem Mac, Codanna für Code, Basic Memory für ein Gedächtnis, Browser MCP für Ihren angemeldeten Browser. ToolHive führt Server in Containern aus. Skills mit SkillSpector zu prüfen ist keine Sandbox.**`,
     quickAnswerTop: {
       de: {
         question: `Welche MCP-Server sollte ich für lokale KI wählen?`,
@@ -1028,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Choisissez selon ce que votre outil d’IA locale doit atteindre : QMD pour vos notes et documents, LocalMCP pour le courrier et l’agenda du Mac, Codanna pour le code, Basic Memory pour une mémoire d’une session à l’autre et Browser MCP pour votre navigateur connecté. Faites tourner les serveurs tiers dans des conteneurs avec ToolHive, et analysez les skills avec SkillSpector avant de les installer, même si une analyse n’est pas un bac à sable.**`,
+    leadAnswerBlock: `**Choisissez selon l’accès voulu : QMD pour notes et documents, LocalMCP pour courrier et agenda du Mac, Codanna pour le code, Basic Memory pour la mémoire, Browser MCP pour votre navigateur connecté. ToolHive exécute les serveurs en conteneurs. Analyser des skills avec SkillSpector n’est pas un bac à sable.**`,
     quickAnswerTop: {
       fr: {
         question: `Quels serveurs MCP choisir pour l’IA locale ?`,
@@ -1847,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Elige según lo que tu herramienta de IA local necesita alcanzar: QMD para tus notas y documentos, LocalMCP para el correo y el calendario del Mac, Codanna para el código, Basic Memory para una memoria entre sesiones y Browser MCP para tu navegador con sesión iniciada. Ejecuta los servidores de terceros en contenedores con ToolHive y analiza los skills con SkillSpector antes de instalarlos, aunque un análisis no es un entorno aislado.**`,
+    leadAnswerBlock: `**Elige según el acceso que necesites: QMD para notas y documentos, LocalMCP para correo y calendario del Mac, Codanna para código, Basic Memory para memoria, Browser MCP para tu navegador con sesión iniciada. ToolHive ejecuta servidores en contenedores. Analizar skills con SkillSpector no es un entorno aislado.**`,
     quickAnswerTop: {
       es: {
         question: `¿Qué servidores MCP elegir para IA local?`,
@@ -2120,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Escolha conforme o que sua ferramenta de IA local precisa alcançar: QMD para suas notas e documentos, LocalMCP para e-mail e agenda do Mac, Codanna para código, Basic Memory para memória entre sessões e Browser MCP para o seu navegador com login feito. Rode servidores de terceiros em contêineres com o ToolHive e analise os skills com o SkillSpector antes de instalá-los, embora essa verificação não seja uma sandbox.**`,
+    leadAnswerBlock: `**Escolha pelo acesso de que precisa: QMD para notas e documentos, LocalMCP para e-mail e agenda do Mac, Codanna para código, Basic Memory para memória, Browser MCP para o navegador com login feito. O ToolHive roda servidores em contêineres. Analisar skills com o SkillSpector não é uma sandbox.**`,
     quickAnswerTop: {
       pt: {
         question: `Quais servidores MCP escolher para IA local?`,

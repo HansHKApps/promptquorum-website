@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de lectura',
   primaryTerm: 'asistentes personales de IA local para Mac',
   targetKeywords: ['asistente ia local mac', 'asistente de ia sin conexión mac', 'asistente personal ia mac', 'asistente ia de código abierto mac', 'asistente ia apple silicon', 'mejor asistente ia para macos', 'app ia local mac', 'asistente ia barra de menús mac'],
-  leadAnswerBlock: '**Empieza por Arden: es un asistente gratuito y de código abierto para Mac con Apple silicon que se abre con un atajo de teclado sobre cualquier app y trabaja en tus archivos, apps y cuentas. Elige Sentient OS para Apple Mail, Calendario y Notas, o LocalMCP si ya usas un cliente de IA.**',
+  leadAnswerBlock: '**Empieza por Arden: asistente gratuito, de código abierto, para Mac Apple silicon que se abre con atajo de teclado sobre cualquier app y trabaja en tus archivos, apps y cuentas. Elige Sentient OS para Apple Mail, Calendario y Notas, o LocalMCP si ya usas un cliente de IA.**',
   quickAnswer: {
     question: '¿Cuál es el mejor asistente personal de IA local para Mac?',
     answer: 'Depende del chip de tu Mac, de cómo quieras iniciar el asistente y de lo que deba leer. Arden es la opción gratuita y de código abierto para Apple silicon, Sentient OS lee Apple Mail, Calendario y Notas, LocalMCP es el puente de la Mac App Store para tu propio cliente de IA, y Kerlig funciona con un atajo de teclado en cualquier app.',

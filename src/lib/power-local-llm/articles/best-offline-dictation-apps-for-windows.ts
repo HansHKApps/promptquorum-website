@@ -2145,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para a maioria dos PCs com Windows, comece pelo Handy: é gratuito, tem licença MIT e cola o que você diz no app que está usando. O Murmure serve para um PC sem placa de vídeo, o Talk DAT! se instala pela Microsoft Store e o SpeechPulse se compra uma única vez.**`,
+    leadAnswerBlock: `**Para a maioria dos PCs Windows, comece pelo Handy: é gratuito, tem licença MIT e cola o que você diz no app que está usando. Murmure serve para um PC sem placa de vídeo, Talk DAT! se instala pela Microsoft Store e SpeechPulse se compra uma única vez.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app de ditado por voz offline para Windows?`,

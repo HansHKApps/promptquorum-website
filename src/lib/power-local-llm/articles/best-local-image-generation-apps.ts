@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pick by your computer: Amuse on a Windows PC, DiffusionBear or Radiant Canvas on an Apple silicon Mac, and Easy Diffusion for a one-click start on any system. Choose ComfyUI for node workflows, Invoke for a canvas with layers, the Krita AI Diffusion plugin if you paint in Krita, and Stability Matrix to install and switch between several interfaces.**`,
+    leadAnswerBlock: `**Pick by your computer: Amuse on Windows, DiffusionBear or Radiant Canvas on an Apple silicon Mac, Easy Diffusion for a one-click start on any system. Choose ComfyUI for node workflows, Invoke for a layered canvas, Krita AI Diffusion inside Krita, Stability Matrix to install and switch interfaces.**`,
     quickAnswerTop: {
       en: {
         question: `Which app should I pick to generate images on my own computer?`,
@@ -762,7 +762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Wählen Sie nach Ihrem Computer: Amuse auf einem Windows-PC, DiffusionBear oder Radiant Canvas auf einem Mac mit Apple Silicon und Easy Diffusion für einen Start mit einem Klick auf jedem System. ComfyUI eignet sich für Node-Workflows, Invoke für eine Arbeitsfläche mit Ebenen, das Plug-in Krita AI Diffusion, wenn Sie in Krita malen, und Stability Matrix, um mehrere Oberflächen zu installieren und zu wechseln.**`,
+    leadAnswerBlock: `**Wählen Sie nach Ihrem Computer: Amuse unter Windows, DiffusionBear oder Radiant Canvas für Apple-Silicon-Macs, Easy Diffusion für den Ein-Klick-Start auf jedem System. Nehmen Sie ComfyUI für Node-Workflows, Invoke für eine Arbeitsfläche mit Ebenen, Krita AI Diffusion in Krita, Stability Matrix zum Installieren und Wechseln von Oberflächen.**`,
     quickAnswerTop: {
       de: {
         question: `Welche App sollte ich wählen, um Bilder auf meinem eigenen Computer zu erzeugen?`,
@@ -1041,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Choisissez selon votre ordinateur : Amuse sur un PC Windows, DiffusionBear ou Radiant Canvas sur un Mac avec puce Apple, et Easy Diffusion pour démarrer en un clic sur n’importe quel système. Prenez ComfyUI pour les flux de nœuds, Invoke pour un canevas avec calques, le plug-in Krita AI Diffusion si vous peignez dans Krita, et Stability Matrix pour installer plusieurs interfaces et passer de l’une à l’autre.**`,
+    leadAnswerBlock: `**Choisissez selon votre ordinateur : Amuse sur Windows, DiffusionBear ou Radiant Canvas sur Mac Apple silicon, Easy Diffusion pour démarrer d’un clic, tous systèmes. Prenez ComfyUI pour les flux de nœuds, Invoke pour un canevas à calques, Krita AI Diffusion dans Krita, Stability Matrix pour gérer plusieurs interfaces.**`,
     quickAnswerTop: {
       fr: {
         question: `Quelle application choisir pour générer des images sur mon propre ordinateur ?`,
@@ -1878,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Elige según tu ordenador: Amuse en un PC con Windows, DiffusionBear o Radiant Canvas en un Mac con Apple silicon y Easy Diffusion para empezar con un clic en cualquier sistema. Usa ComfyUI para flujos de nodos, Invoke para un lienzo con capas, el plugin Krita AI Diffusion si pintas en Krita y Stability Matrix para instalar y cambiar entre varias interfaces.**`,
+    leadAnswerBlock: `**Elige según tu ordenador: Amuse en Windows, DiffusionBear o Radiant Canvas en Mac Apple silicon, Easy Diffusion para empezar con un clic en cualquier sistema. Usa ComfyUI para flujos de nodos, Invoke para un lienzo con capas, Krita AI Diffusion en Krita, Stability Matrix para gestionar varias interfaces.**`,
     quickAnswerTop: {
       es: {
         question: `¿Qué app elijo para generar imágenes en mi propio ordenador?`,
@@ -2157,7 +2157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Escolha pelo seu computador: Amuse em um PC com Windows, DiffusionBear ou Radiant Canvas em um Mac com Apple silicon e Easy Diffusion para começar com um clique em qualquer sistema. Use o ComfyUI para fluxos de nós, o Invoke para uma tela com camadas, o plugin Krita AI Diffusion se você pinta no Krita e o Stability Matrix para instalar e alternar entre várias interfaces.**`,
+    leadAnswerBlock: `**Escolha pelo seu computador: Amuse no Windows, DiffusionBear ou Radiant Canvas em Mac Apple silicon, Easy Diffusion para começar com um clique em qualquer sistema. Use ComfyUI para fluxos de nós, Invoke para uma tela com camadas, Krita AI Diffusion no Krita, Stability Matrix para gerenciar várias interfaces.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual app devo escolher para gerar imagens no meu próprio computador?`,

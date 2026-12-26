@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**For most people, start with Jan: it is free, open source and runs models on a Mac, Windows or Linux computer. Pick Msty for local and cloud models in one window, Ensu for a phone, Chatbox for the same app on every device, Page Assist for your browser, and Open WebUI or LibreChat for a web interface on your own server.**`,
+    leadAnswerBlock: `**For most people, start with Jan: free, open source, for Mac, Windows and Linux. Pick Msty for local and cloud models together, Ensu for a phone, Chatbox for every device, Page Assist for a browser, and Open WebUI or LibreChat for a self-hosted web interface.**`,
     quickAnswerTop: {
       en: {
         question: `What is the best local AI chat app?`,
@@ -754,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Für die meisten Menschen ist Jan der passende Einstieg: kostenlos, Open Source und lauffähig auf Mac, Windows und Linux. Msty passt zu lokalen und Cloud-Modellen in einem Fenster, Ensu zum Smartphone, Chatbox zur gleichen App auf jedem Gerät, Page Assist zum Browser und Open WebUI oder LibreChat zu einer Weboberfläche auf Ihrem eigenen Server.**`,
+    leadAnswerBlock: `**Starten Sie für die meisten Menschen mit Jan: kostenlos, Open Source, für Mac, Windows und Linux. Wählen Sie Msty für lokale und Cloud-Modelle zusammen, Ensu für ein Smartphone, Chatbox für jedes Gerät, Page Assist für den Browser und Open WebUI oder LibreChat für eine selbst gehostete Weboberfläche.**`,
     quickAnswerTop: {
       de: {
         question: `Welche ist die beste lokale KI-Chat-App?`,
@@ -1025,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pour la plupart des gens, commencez par Jan : gratuit, open source, il tourne sur Mac, Windows et Linux. Choisissez Msty pour des modèles locaux et cloud dans une seule fenêtre, Ensu pour un téléphone, Chatbox pour la même appli sur tous vos appareils, Page Assist pour le navigateur, et Open WebUI ou LibreChat pour une interface web sur votre propre serveur.**`,
+    leadAnswerBlock: `**Pour la plupart des gens, commencez par Jan : gratuit, open source, pour Mac, Windows et Linux. Choisissez Msty pour combiner modèles locaux et cloud, Ensu pour un téléphone, Chatbox pour chaque appareil, Page Assist pour le navigateur, et Open WebUI ou LibreChat pour une interface web auto-hébergée.**`,
     quickAnswerTop: {
       fr: {
         question: `Quelle est la meilleure application de chat IA locale ?`,
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para la mayoría de las personas, empieza con Jan: es gratuita, de código abierto y funciona en Mac, Windows y Linux. Elige Msty para modelos locales y en la nube en una sola ventana, Ensu para un móvil, Chatbox para la misma app en todos tus dispositivos, Page Assist para el navegador y Open WebUI o LibreChat para una interfaz web en tu propio servidor.**`,
+    leadAnswerBlock: `**Para la mayoría, empieza con Jan: gratuita, de código abierto, para Mac, Windows y Linux. Elige Msty para combinar modelos locales y en la nube, Ensu para un móvil, Chatbox para cada dispositivo, Page Assist para el navegador y Open WebUI o LibreChat para una interfaz web autoalojada.**`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es la mejor app de chat con IA local?`,
@@ -2109,7 +2109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para a maioria das pessoas, comece pelo Jan: é gratuito, de código aberto e roda em Mac, Windows e Linux. Escolha o Msty para modelos locais e na nuvem em uma só janela, o Ensu para o celular, o Chatbox para o mesmo app em todos os dispositivos, o Page Assist para o navegador e o Open WebUI ou o LibreChat para uma interface web no seu próprio servidor.**`,
+    leadAnswerBlock: `**Para a maioria, comece pelo Jan: gratuito, de código aberto, para Mac, Windows e Linux. Escolha Msty para combinar modelos locais e na nuvem, Ensu para um celular, Chatbox para cada dispositivo, Page Assist para o navegador e Open WebUI ou LibreChat para uma interface web auto-hospedada.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app de chat com IA local?`,

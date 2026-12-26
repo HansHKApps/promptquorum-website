@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de leitura',
   primaryTerm: 'apps de notas com IA local para Mac',
   targetKeywords: ['app de notas com ia mac', 'app de anotações ia local mac', 'anotações mac offline ia', 'notas markdown mac ollama', 'melhor app de notas para mac', 'alternativa ao obsidian mac', 'app de notas privado mac', 'ia local notas mac'],
-  leadAnswerBlock: '**Se o seu Mac usa macOS 26, comece pelo Local AI Notes: um app gratuito da Mac App Store cujo fabricante diz que os modelos rodam no Mac. Com um macOS mais antigo, escolha o SoloMD (grátis, MIT, a partir do macOS 10.15) ou o Knovum (grátis, MIT, a partir do macOS 14).**',
+  leadAnswerBlock: '**Se seu Mac usa macOS 26, comece pelo Local AI Notes: app gratuito da Mac App Store cujo fabricante diz que os modelos rodam no Mac. Com macOS mais antigo, escolha SoloMD (grátis, MIT, a partir do macOS 10.15) ou Knovum (grátis, MIT, a partir do macOS 14).**',
   quickAnswer: {
     question: 'Qual é o melhor app de notas com IA local para Mac?',
     answer: 'Depende da sua versão do macOS e de você querer o modelo incluído ou não. O Local AI Notes é a opção gratuita com modelos no Mac, mas exige macOS 26; o SoloMD funciona em versões mais antigas do macOS com um servidor de modelos que você mesmo roda; o Knovum reúne notas, PDFs e gravações numa biblioteca; e o Smart Second Brain combina com um vault do Obsidian.',

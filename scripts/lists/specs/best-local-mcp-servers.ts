@@ -20,7 +20,7 @@ export const en: ListCopy = {
   readTime: '9 min read',
   primaryTerm: 'best mcp servers for local ai',
   targetKeywords: ['best mcp servers', 'mcp servers for local ai', 'local mcp servers', 'mcp servers for ollama', 'mcp server for claude code', 'agent skills security', 'mcp server list'],
-  leadAnswerBlock: '**Pick by what your local AI tool needs to reach: QMD for your notes and documents, LocalMCP for Mac Mail and Calendar, Codanna for code, Basic Memory for memory between sessions and Browser MCP for your signed-in browser. Run third-party servers in containers with ToolHive, and scan skills with SkillSpector before you install them, though a scan is not a sandbox.**',
+  leadAnswerBlock: '**Pick by the access you need: QMD for notes and documents, LocalMCP for Mac mail and calendar, Codanna for code, Basic Memory for memory, Browser MCP for your signed-in browser. ToolHive runs servers in containers. Scanning skills with SkillSpector is not a sandbox.**',
   quickAnswer: {
     question: 'Which MCP servers should I pick for local AI?',
     answer: 'There is no single best server, because each one reaches something different. Start with the one that matches what your AI tool needs to read or do, give it the narrowest access that works, and add a second only when you need it. ToolHive and SkillSpector are not data sources: they help you run servers and skills more carefully.',

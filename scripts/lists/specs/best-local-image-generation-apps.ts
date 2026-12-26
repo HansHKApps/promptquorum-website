@@ -20,7 +20,7 @@ export const en: ListCopy = {
   readTime: '9 min read',
   primaryTerm: 'best local ai image generator',
   targetKeywords: ['best local ai image generator', 'local ai image generator', 'stable diffusion app', 'run flux locally', 'offline ai image generator', 'ai image generator for pc', 'ai image generator mac', 'local image generation software'],
-  leadAnswerBlock: '**Pick by your computer: Amuse on a Windows PC, DiffusionBear or Radiant Canvas on an Apple silicon Mac, and Easy Diffusion for a one-click start on any system. Choose ComfyUI for node workflows, Invoke for a canvas with layers, the Krita AI Diffusion plugin if you paint in Krita, and Stability Matrix to install and switch between several interfaces.**',
+  leadAnswerBlock: '**Pick by your computer: Amuse on Windows, DiffusionBear or Radiant Canvas on an Apple silicon Mac, Easy Diffusion for a one-click start on any system. Choose ComfyUI for node workflows, Invoke for a layered canvas, Krita AI Diffusion inside Krita, Stability Matrix to install and switch interfaces.**',
   quickAnswer: {
     question: 'Which app should I pick to generate images on my own computer?',
     answer: 'It depends on your computer and on how much setup you accept. Amuse is the Windows pick for NVIDIA, AMD and Intel graphics cards, DiffusionBear and Radiant Canvas are the Mac picks, and Easy Diffusion is a one-click start on any system. ComfyUI, Invoke and Krita AI Diffusion add node graphs, a layered canvas and painting, and Stability Matrix installs several interfaces for you.',

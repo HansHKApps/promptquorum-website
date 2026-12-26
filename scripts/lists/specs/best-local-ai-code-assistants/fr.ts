@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '9 min de lecture',
   primaryTerm: 'meilleurs assistants de code IA locaux',
   targetKeywords: ['assistant de code ia local', 'assistant de code local', 'alternative locale à copilot', 'assistant de code jetbrains local', 'assistant de code ollama', 'autocomplétion de code hors ligne', 'plugin neovim llm local', 'assistant de programmation local'],
-  leadAnswerBlock: '**Choisissez selon votre éditeur : Twinny pour l’autocomplétion et le chat dans VS Code, Cline ou Kilo Code si vous voulez un agent qui modifie des fichiers, DevoxxGenie pour IntelliJ IDEA, Inferpal pour Visual Studio, CodeCompanion.nvim pour Neovim et ECA pour Emacs ou plusieurs éditeurs. Prenez Zed si vous préférez changer d’éditeur plutôt qu’ajouter un plugin.**',
+  leadAnswerBlock: '**Choisissez selon votre éditeur : Twinny pour l’autocomplétion et le chat dans VS Code, Cline ou Kilo Code pour des agents qui modifient des fichiers, DevoxxGenie pour IntelliJ IDEA, Inferpal pour Visual Studio, CodeCompanion.nvim pour Neovim, ECA pour Emacs ou plusieurs éditeurs. Ou l’éditeur Zed plutôt qu’un plugin.**',
   quickAnswer: {
     question: 'Quel assistant de code IA local choisir ?',
     answer: 'Cela dépend de votre éditeur, car chaque plugin est conçu pour des éditeurs différents. Prenez l’outil fait pour votre éditeur, reliez-le à un serveur de modèles comme Ollama ou LM Studio et gardez la validation avant écriture activée. Les agents qui modifient des fichiers et lancent des commandes sollicitent davantage le modèle que l’autocomplétion : la documentation de Twinny, de Kilo Code et de CodeCompanion.nvim avertit chacune que les petits modèles locaux peuvent mal appeler les outils ou s’arrêter en route.',

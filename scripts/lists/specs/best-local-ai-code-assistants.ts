@@ -21,7 +21,7 @@ export const en: ListCopy = {
   readTime: '9 min read',
   primaryTerm: 'best local ai code assistant',
   targetKeywords: ['best local ai code assistant', 'local ai coding assistant', 'local copilot alternative', 'local code assistant for jetbrains', 'ollama code assistant', 'offline code completion', 'neovim local llm plugin', 'local llm coding assistant'],
-  leadAnswerBlock: '**Pick by the editor you use: Twinny for completion and chat in VS Code, Cline or Kilo Code if you want an agent that edits files, DevoxxGenie for IntelliJ IDEA, Inferpal for Visual Studio, CodeCompanion.nvim for Neovim and ECA for Emacs or several editors. Choose Zed if you would rather switch editors than add a plugin.**',
+  leadAnswerBlock: '**Pick by your editor: Twinny for completion and chat in VS Code, Cline or Kilo Code for file-editing agents, DevoxxGenie for IntelliJ IDEA, Inferpal for Visual Studio, CodeCompanion.nvim for Neovim, ECA for Emacs or several editors. Or choose the Zed editor instead of a plugin.**',
   quickAnswer: {
     question: 'Which local AI code assistant should I pick?',
     answer: 'It depends on your editor, because each plugin is built for different ones. Pick the tool made for your editor, point it at a model server such as Ollama or LM Studio, and keep write approvals on. Agents that edit files and run commands lean harder on the model than completion does: the Twinny, Kilo Code and CodeCompanion.nvim documentation each warn that small local models can call tools badly or stop partway.',

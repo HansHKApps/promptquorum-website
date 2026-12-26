@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Chat-Apps',
   targetKeywords: ['lokale ki chat app', 'beste lokale ki chat apps', 'lokaler ki chatbot', 'chatgpt alternative lokal', 'ki chat offline app', 'open source ki chat app', 'ki chat selbst hosten', 'lokale ki app'],
-  leadAnswerBlock: '**Für die meisten Menschen ist Jan der passende Einstieg: kostenlos, Open Source und lauffähig auf Mac, Windows und Linux. Msty passt zu lokalen und Cloud-Modellen in einem Fenster, Ensu zum Smartphone, Chatbox zur gleichen App auf jedem Gerät, Page Assist zum Browser und Open WebUI oder LibreChat zu einer Weboberfläche auf Ihrem eigenen Server.**',
+  leadAnswerBlock: '**Starten Sie für die meisten Menschen mit Jan: kostenlos, Open Source, für Mac, Windows und Linux. Wählen Sie Msty für lokale und Cloud-Modelle zusammen, Ensu für ein Smartphone, Chatbox für jedes Gerät, Page Assist für den Browser und Open WebUI oder LibreChat für eine selbst gehostete Weboberfläche.**',
   quickAnswer: {
     question: 'Welche ist die beste lokale KI-Chat-App?',
     answer: 'Das hängt davon ab, wo Sie chatten möchten und wie viel Einrichtung Sie in Kauf nehmen. Jan ist der Allround-Einstieg am Desktop, Msty und Cherry Studio bieten mehr Komfort und Funktionen, und Ensu führt Modelle auf dem Smartphone aus. Chatbox, Page Assist, Open WebUI und LibreChat verbinden sich meist mit einem Modellserver wie Ollama oder mit einem gehosteten Modell.',

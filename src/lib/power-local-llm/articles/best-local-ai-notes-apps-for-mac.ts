@@ -2139,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Se o seu Mac usa macOS 26, comece pelo Local AI Notes: um app gratuito da Mac App Store cujo fabricante diz que os modelos rodam no Mac. Com um macOS mais antigo, escolha o SoloMD (grátis, MIT, a partir do macOS 10.15) ou o Knovum (grátis, MIT, a partir do macOS 14).**`,
+    leadAnswerBlock: `**Se seu Mac usa macOS 26, comece pelo Local AI Notes: app gratuito da Mac App Store cujo fabricante diz que os modelos rodam no Mac. Com macOS mais antigo, escolha SoloMD (grátis, MIT, a partir do macOS 10.15) ou Knovum (grátis, MIT, a partir do macOS 14).**`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app de notas com IA local para Mac?`,

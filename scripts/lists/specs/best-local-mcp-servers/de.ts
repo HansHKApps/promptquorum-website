@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'beste MCP-Server für lokale KI',
   targetKeywords: ['beste mcp server', 'mcp server für lokale ki', 'lokaler mcp server', 'mcp server ollama', 'mcp server claude code', 'agent skills sicherheit', 'mcp server liste'],
-  leadAnswerBlock: '**Wählen Sie danach, worauf Ihr lokales KI-Werkzeug zugreifen soll: QMD für Notizen und Dokumente, LocalMCP für Mail und Kalender auf dem Mac, Codanna für Code, Basic Memory für ein Gedächtnis über Sitzungen hinweg und Browser MCP für Ihren angemeldeten Browser. Betreiben Sie fremde Server mit ToolHive in Containern und prüfen Sie Skills mit SkillSpector, bevor Sie sie installieren, auch wenn ein Scan keine Sandbox ist.**',
+  leadAnswerBlock: '**Wählen Sie nach dem benötigten Zugriff: QMD für Notizen und Dokumente, LocalMCP für Mail und Kalender auf dem Mac, Codanna für Code, Basic Memory für ein Gedächtnis, Browser MCP für Ihren angemeldeten Browser. ToolHive führt Server in Containern aus. Skills mit SkillSpector zu prüfen ist keine Sandbox.**',
   quickAnswer: {
     question: 'Welche MCP-Server sollte ich für lokale KI wählen?',
     answer: 'Den einen besten Server gibt es nicht, weil jeder etwas anderes erreicht. Beginnen Sie mit dem Server, der zu dem passt, was Ihr KI-Werkzeug lesen oder tun soll, geben Sie ihm den engsten Zugriff, der genügt, und ergänzen Sie einen zweiten erst bei Bedarf. ToolHive und SkillSpector sind keine Datenquellen: Sie helfen, Server und Skills vorsichtiger zu betreiben.',

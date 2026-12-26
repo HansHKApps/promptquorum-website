@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8 min de leitura',
   primaryTerm: 'apps de IA local para iPad',
   targetKeywords: ['ia local ipad', 'apps de ia local para ipad', 'ia offline no ipad', 'llm local ipad', 'melhores apps de ia para ipad', 'rodar ia no ipad sem internet', 'ia local no ipad'],
-  leadAnswerBlock: '**Instale o Pocketbot para conversar no iPad, o Reins para um modelo no seu Mac ou PC, o Aiko para transcrição, o LocalBrief para reuniões e o Local AI Notes para notas e documentos. Acrescente o Conjure para imagens, o Pixelmator Pro para editar fotos e o Sandbook para leitura em voz alta.**',
+  leadAnswerBlock: '**Instale Pocketbot para conversar no iPad, Reins para um modelo no seu Mac ou PC, Aiko para transcrição, LocalBrief para reuniões e Local AI Notes para notas e documentos. Acrescente Conjure para imagens, Pixelmator Pro para editar fotos e Sandbook para leitura em voz alta.**',
   quickAnswer: {
     question: 'Quais apps de IA local devo instalar no iPad?',
     answer: 'Escolha por tarefa em vez de procurar um app que faça tudo. O Pocketbot executa modelos de chat no próprio iPad, o Reins fala com um modelo no seu computador, o Aiko transforma gravações em texto e o Local AI Notes responde a partir das suas notas e documentos. LocalBrief, Conjure, Pixelmator Pro e Sandbook cobrem notas de reuniões, imagens, edição de fotos e leitura em voz alta.',

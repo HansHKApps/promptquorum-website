@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pick by the editor you use: Twinny for completion and chat in VS Code, Cline or Kilo Code if you want an agent that edits files, DevoxxGenie for IntelliJ IDEA, Inferpal for Visual Studio, CodeCompanion.nvim for Neovim and ECA for Emacs or several editors. Choose Zed if you would rather switch editors than add a plugin.**`,
+    leadAnswerBlock: `**Pick by your editor: Twinny for completion and chat in VS Code, Cline or Kilo Code for file-editing agents, DevoxxGenie for IntelliJ IDEA, Inferpal for Visual Studio, CodeCompanion.nvim for Neovim, ECA for Emacs or several editors. Or choose the Zed editor instead of a plugin.**`,
     quickAnswerTop: {
       en: {
         question: `Which local AI code assistant should I pick?`,
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Wählen Sie nach Ihrem Editor: Twinny für Code-Vervollständigung und Chat in VS Code, Cline oder Kilo Code, wenn Sie einen Agenten wollen, der Dateien bearbeitet, DevoxxGenie für IntelliJ IDEA, Inferpal für Visual Studio, CodeCompanion.nvim für Neovim und ECA für Emacs oder mehrere Editoren. Nehmen Sie Zed, wenn Sie lieber den Editor wechseln als ein Plugin ergänzen.**`,
+    leadAnswerBlock: `**Wählen Sie nach Ihrem Editor: Twinny für Code-Vervollständigung und Chat in VS Code, Cline oder Kilo Code für Agenten, die Dateien bearbeiten, DevoxxGenie für IntelliJ IDEA, Inferpal für Visual Studio, CodeCompanion.nvim für Neovim, ECA für Emacs oder mehrere Editoren. Oder wählen Sie den Editor Zed statt eines Plugins.**`,
     quickAnswerTop: {
       de: {
         question: `Welchen lokalen KI-Code-Assistenten sollte ich wählen?`,
@@ -1045,7 +1045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Choisissez selon votre éditeur : Twinny pour l’autocomplétion et le chat dans VS Code, Cline ou Kilo Code si vous voulez un agent qui modifie des fichiers, DevoxxGenie pour IntelliJ IDEA, Inferpal pour Visual Studio, CodeCompanion.nvim pour Neovim et ECA pour Emacs ou plusieurs éditeurs. Prenez Zed si vous préférez changer d’éditeur plutôt qu’ajouter un plugin.**`,
+    leadAnswerBlock: `**Choisissez selon votre éditeur : Twinny pour l’autocomplétion et le chat dans VS Code, Cline ou Kilo Code pour des agents qui modifient des fichiers, DevoxxGenie pour IntelliJ IDEA, Inferpal pour Visual Studio, CodeCompanion.nvim pour Neovim, ECA pour Emacs ou plusieurs éditeurs. Ou l’éditeur Zed plutôt qu’un plugin.**`,
     quickAnswerTop: {
       fr: {
         question: `Quel assistant de code IA local choisir ?`,
@@ -1888,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Elige según tu editor: Twinny para autocompletado y chat en VS Code, Cline o Kilo Code si quieres un agente que edite archivos, DevoxxGenie para IntelliJ IDEA, Inferpal para Visual Studio, CodeCompanion.nvim para Neovim y ECA para Emacs o varios editores. Elige Zed si prefieres cambiar de editor en vez de añadir un plugin.**`,
+    leadAnswerBlock: `**Elige según tu editor: Twinny para autocompletado y chat en VS Code, Cline o Kilo Code para agentes que editan archivos, DevoxxGenie para IntelliJ IDEA, Inferpal para Visual Studio, CodeCompanion.nvim para Neovim, ECA para Emacs o varios editores. O el editor Zed, en vez de un plugin.**`,
     quickAnswerTop: {
       es: {
         question: `¿Qué asistente de código con IA local debería elegir?`,
@@ -2169,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Escolha pelo seu editor: Twinny para autocompletar e chat no VS Code, Cline ou Kilo Code se você quer um agente que edita arquivos, DevoxxGenie para o IntelliJ IDEA, Inferpal para o Visual Studio, CodeCompanion.nvim para o Neovim e ECA para Emacs ou vários editores. Escolha o Zed se prefere trocar de editor em vez de adicionar um plugin.**`,
+    leadAnswerBlock: `**Escolha pelo seu editor: Twinny para autocompletar e chat no VS Code, Cline ou Kilo Code para agentes que editam arquivos, DevoxxGenie para IntelliJ IDEA, Inferpal para Visual Studio, CodeCompanion.nvim para Neovim, ECA para Emacs ou vários editores. Ou o editor Zed em vez de um plugin.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual assistente de código com IA local devo escolher?`,

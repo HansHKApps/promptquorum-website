@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '9 min de lecture',
   primaryTerm: 'meilleur générateur d’images IA local',
   targetKeywords: ['générateur d’images ia local', 'générer des images ia en local', 'application stable diffusion', 'flux en local', 'générateur d’images ia hors ligne', 'générateur d’images ia pc', 'générateur d’images ia mac', 'logiciel de génération d’images local'],
-  leadAnswerBlock: '**Choisissez selon votre ordinateur : Amuse sur un PC Windows, DiffusionBear ou Radiant Canvas sur un Mac avec puce Apple, et Easy Diffusion pour démarrer en un clic sur n’importe quel système. Prenez ComfyUI pour les flux de nœuds, Invoke pour un canevas avec calques, le plug-in Krita AI Diffusion si vous peignez dans Krita, et Stability Matrix pour installer plusieurs interfaces et passer de l’une à l’autre.**',
+  leadAnswerBlock: '**Choisissez selon votre ordinateur : Amuse sur Windows, DiffusionBear ou Radiant Canvas sur Mac Apple silicon, Easy Diffusion pour démarrer d’un clic, tous systèmes. Prenez ComfyUI pour les flux de nœuds, Invoke pour un canevas à calques, Krita AI Diffusion dans Krita, Stability Matrix pour gérer plusieurs interfaces.**',
   quickAnswer: {
     question: 'Quelle application choisir pour générer des images sur mon propre ordinateur ?',
     answer: 'Cela dépend de votre ordinateur et du temps de configuration que vous acceptez. Amuse est le choix pour Windows avec des cartes NVIDIA, AMD et Intel, DiffusionBear et Radiant Canvas sont les choix pour Mac, et Easy Diffusion démarre en un clic sur n’importe quel système. ComfyUI, Invoke et Krita AI Diffusion apportent graphes de nœuds, canevas avec calques et peinture, et Stability Matrix installe plusieurs interfaces à votre place.',

@@ -2138,7 +2138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Instale o Pocketbot para conversar no iPad, o Reins para um modelo no seu Mac ou PC, o Aiko para transcrição, o LocalBrief para reuniões e o Local AI Notes para notas e documentos. Acrescente o Conjure para imagens, o Pixelmator Pro para editar fotos e o Sandbook para leitura em voz alta.**`,
+    leadAnswerBlock: `**Instale Pocketbot para conversar no iPad, Reins para um modelo no seu Mac ou PC, Aiko para transcrição, LocalBrief para reuniões e Local AI Notes para notas e documentos. Acrescente Conjure para imagens, Pixelmator Pro para editar fotos e Sandbook para leitura em voz alta.**`,
     quickAnswerTop: {
       pt: {
         question: `Quais apps de IA local devo instalar no iPad?`,
