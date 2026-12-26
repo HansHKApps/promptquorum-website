@@ -858,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Stromverbrauch: Apples veröffentlichter Höchstwert ist niedriger',
-        content: 'Apple veröffentlicht an der Steckdose gemessene [Leerlauf- und Höchstwerte](https://support.apple.com/en-us/102027) für den Mac Studio: maximal 200 W beim getesteten M5-Max-Modell, gegenüber 450 W Board-Leistung allein für eine RTX-4090-Karte. Bei 8 Stunden täglich und $0,15/kWh entspräche der Betrieb an diesen Höchstwerten während dieser 8 Stunden etwa $88 vs. $197 im Jahr, ohne den restlichen PC.',
+        content: 'Apple veröffentlicht an der Steckdose gemessene [Leerlauf- und Höchstwerte](https://support.apple.com/en-us/102027) für den Mac Studio: maximal 200 W beim getesteten M5-Max-Modell, gegenüber 450 W Board-Leistung allein für eine RTX-4090-Karte. Bei 8 Stunden täglich und $0,15/kWh entspräche der Betrieb an diesen Höchstwerten während dieser 8 Stunden etwa $88 vs. $197 im Jahr, ohne den restlichen PC. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Die veröffentlichten Höchstwerte sind 200 W für den gesamten Mac Studio M5 Max und 450 W allein für eine RTX-4090-Karte; bei 8 Stunden täglich und $0,15/kWh sind das etwa $88 vs. $197 im Jahr (450 W × 2.920 h = 1.314 kWh × $0,15).' },
           { type: 'plain-terms', text: 'Das sind Obergrenzen. Beim Ausführen eines LLM kann die Aufnahme bei beiden Systemen deutlich niedriger sein; wir haben sie nicht gemessen.' },
@@ -1350,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Consommation : le maximum publié par Apple est plus bas',
-        content: 'Apple publie les [puissances au repos et maximales](https://support.apple.com/en-us/102027) du Mac Studio, mesurées à la prise : 200 W au maximum pour le modèle M5 Max testé, contre 450 W de puissance de carte pour une RTX 4090 seule. À 8 heures par jour et $0.15/kWh, un fonctionnement à ces maximums pendant ces 8 heures coûterait environ $88 contre $197 par an, sans le reste du PC.',
+        content: 'Apple publie les [puissances au repos et maximales](https://support.apple.com/en-us/102027) du Mac Studio, mesurées à la prise : 200 W au maximum pour le modèle M5 Max testé, contre 450 W de puissance de carte pour une RTX 4090 seule. À 8 heures par jour et $0.15/kWh, un fonctionnement à ces maximums pendant ces 8 heures coûterait environ $88 contre $197 par an, sans le reste du PC. Prix en dollars US ; les prix en France peuvent varier.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Les maximums publiés sont de 200 W pour tout le Mac Studio M5 Max et de 450 W pour une carte RTX 4090 seule ; à 8 heures par jour et $0.15/kWh, cela fait environ $88 contre $197 par an (450 W × 2 920 h = 1 314 kWh × $0.15).' },
           { type: 'plain-terms', text: 'Ce sont des plafonds. La consommation réelle pendant l\'exécution d\'un LLM peut être bien plus basse sur les deux systèmes ; nous ne l\'avons pas mesurée.' },
@@ -1919,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: '消費電力：Appleの公表最大値のほうが低い',
-        content: 'AppleはMac Studioのコンセント実測の[アイドル時と最大消費電力](https://support.apple.com/en-us/102027)を公開しています。テストされたM5 Maxモデルは最大200 W、RTX 4090はカード単体のボード電力が450 Wです。1日8時間、$0.15/kWhでこの8時間を最大値で動かすと、年間約$88と$197になります（PCの他の部品は含みません）。',
+        content: 'AppleはMac Studioのコンセント実測の[アイドル時と最大消費電力](https://support.apple.com/en-us/102027)を公開しています。テストされたM5 Maxモデルは最大200 W、RTX 4090はカード単体のボード電力が450 Wです。1日8時間、$0.15/kWhでこの8時間を最大値で動かすと、年間約$88と$197になります（PCの他の部品は含みません）。価格は米ドル表記です。価格は地域や販売店により異なります。',
         snippetBlocks: [
           { type: 'one-sentence', text: '公表最大値はMac Studio M5 Max全体で200 W、RTX 4090カード単体で450 Wです。1日8時間、$0.15/kWhでは年間約$88対$197です（450 W × 2,920 h = 1,314 kWh × $0.15）。' },
           { type: 'plain-terms', text: 'これは上限値です。LLM実行中の実際の消費電力はどちらもずっと低い可能性があり、当サイトでは計測していません。' },
@@ -3093,7 +3093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Consumo eléctrico: el máximo publicado por Apple es menor',
-        content: 'Apple publica el [consumo en reposo y máximo](https://support.apple.com/en-us/102027) del Mac Studio medido en el enchufe: 200 W como máximo en el modelo M5 Max probado, frente a 450 W de potencia de placa de una sola tarjeta RTX 4090. A 8 horas al día y $0.15/kWh, funcionar a esos máximos durante esas 8 horas costaría unos $88 vs $197 al año, sin contar el resto del PC.',
+        content: 'Apple publica el [consumo en reposo y máximo](https://support.apple.com/en-us/102027) del Mac Studio medido en el enchufe: 200 W como máximo en el modelo M5 Max probado, frente a 450 W de potencia de placa de una sola tarjeta RTX 4090. A 8 horas al día y $0.15/kWh, funcionar a esos máximos durante esas 8 horas costaría unos $88 vs $197 al año, sin contar el resto del PC. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Los máximos publicados son 200 W para todo el Mac Studio M5 Max y 450 W para una tarjeta RTX 4090 sola; a 8 horas al día y $0.15/kWh son unos $88 vs $197 al año (450 W × 2,920 h = 1,314 kWh × $0.15).' },
           { type: 'plain-terms', text: 'Son límites superiores. El consumo real al ejecutar un LLM puede ser bastante menor en ambos sistemas, y no lo hemos medido.' },
@@ -4924,7 +4924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: '전력 소비: Apple이 공개한 최대값이 더 낮음',
-        content: 'Apple은 콘센트에서 측정한 Mac Studio의 [유휴 및 최대 소비전력](https://support.apple.com/en-us/102027)을 공개합니다. 테스트한 M5 Max 모델은 최대 200 W이고, RTX 4090은 카드 단독 보드 전력이 450 W입니다. 하루 8시간, $0.15/kWh로 그 8시간 동안 이 최대값으로 실행하면 연간 약 $88 대 $197이며, 나머지 PC 부품은 제외한 값입니다.',
+        content: 'Apple은 콘센트에서 측정한 Mac Studio의 [유휴 및 최대 소비전력](https://support.apple.com/en-us/102027)을 공개합니다. 테스트한 M5 Max 모델은 최대 200 W이고, RTX 4090은 카드 단독 보드 전력이 450 W입니다. 하루 8시간, $0.15/kWh로 그 8시간 동안 이 최대값으로 실행하면 연간 약 $88 대 $197이며, 나머지 PC 부품은 제외한 값입니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         snippetBlocks: [
           { type: 'one-sentence', text: '공개된 최대값은 Mac Studio M5 Max 전체 200 W, RTX 4090 카드 단독 450 W입니다. 하루 8시간, $0.15/kWh 기준 연간 약 $88 대 $197입니다(450 W × 2,920 h = 1,314 kWh × $0.15).' },
           { type: 'plain-terms', text: '이는 상한값입니다. LLM 실행 중 실제 소비전력은 두 시스템 모두 훨씬 낮을 수 있으며, 저희는 측정하지 않았습니다.' },

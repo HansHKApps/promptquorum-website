@@ -682,7 +682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'Käuferkontext: Zölle & Verfügbarkeit (2026)',
         content:
-          '**Prüfen Sie vor dem Kauf den aktuellen Preis beim Händler.** Die US-Seite von Minisforum zeigte am 12. Dezember 2026 439,90 $ (Barebone); die Preise der Konfigurationen wurden am 25. Oktober 2026 erfasst. Zölle und Steuern können hinzukommen.',
+          '**Prüfen Sie vor dem Kauf den aktuellen Preis beim Händler.** Die US-Seite von Minisforum zeigte am 12. Dezember 2026 439,90 $ (Barebone); die Preise der Konfigurationen wurden am 25. Oktober 2026 erfasst. Zölle und Steuern können hinzukommen. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         items: [
           'Offizielle Store-Listenpreise: 439,90 $ als Barebone, 823,90 $ mit 32 GB + 1 TB und 999,90 $ mit 64 GB + 1 TB (US-Preise).',
           'Einfuhrabgaben, Zölle und Steuern hängen von Ihrem Land und vom Versandort des Händlers ab und können die Endkosten verändern.',
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whichConfig: {
         id: 'which-config',
         title: 'Quelle configuration choisir ?',
-        content: 'Le UM890 Pro est vendu en plusieurs variantes. Voici comment choisir en fonction de votre charge de travail. **Les prix ci-dessous sont des prix catalogue du magasin officiel en USD ( ; les prix en France diffèrent)** — consultez le revendeur pour les tarifs actuels.',
+        content: 'Le UM890 Pro est vendu en plusieurs variantes. Voici comment choisir en fonction de votre charge de travail. **Les prix ci-dessous sont des prix catalogue du magasin officiel en USD ; les prix en France diffèrent)** — consultez le revendeur pour les tarifs actuels.',
         columns: ['Configuration', 'Utilisation type', 'Prix catalogue', 'Modèle max recommandé'],
         rows: [
           {
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whichConfig: {
         id: 'which-config',
         title: 'どの構成を選ぶ?',
-        content: 'UM890 Proはいくつかのバリエーションで販売されています。ワークロードに応じて選ぶ方法を以下に示します。**以下の価格は公式ストアの米国USD定価です（、日本での価格は異なります）** — 現在の価格についてはリテーラーに確認してください。',
+        content: 'UM890 Proはいくつかのバリエーションで販売されています。ワークロードに応じて選ぶ方法を以下に示します。**以下の価格は公式ストアの米国USD定価です（日本での価格は異なります）** — 現在の価格についてはリテーラーに確認してください。',
         columns: ['構成', '理想的', '公式定価', '最大推奨モデル'],
         rows: [
           {
@@ -2579,7 +2579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: '가격, 배송 및 이용 가능성(2026)',
         content:
-          '**구매 전 판매점에서 현재 가격을 확인하십시오.** Minisforum 미국 페이지는 2026년 12월 12일 $439.90(베어본)를 표시했습니다. 구성 모델 가격은 2026년 10월 25일에 기록한 값입니다. 관세와 세금이 추가될 수 있습니다.',
+          '**구매 전 판매점에서 현재 가격을 확인하십시오.** Minisforum 미국 페이지는 2026년 12월 12일 $439.90(베어본)를 표시했습니다. 구성 모델 가격은 2026년 10월 25일에 기록한 값입니다. 관세와 세금이 추가될 수 있습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         items: [
           '공식 스토어 정가(미국): 베어본 $439.90, 32 GB + 1 TB $823.90, 64 GB + 1 TB $999.90.',
           '관세와 세금은 거주 국가와 판매자 발송지에 따라 달라 최종 비용이 바뀔 수 있습니다.',

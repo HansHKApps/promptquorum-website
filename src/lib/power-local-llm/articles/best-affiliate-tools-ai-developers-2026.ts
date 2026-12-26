@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Best AI Coding Tools Comparison (2026)](/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot, and Continue.dev with feature and pricing comparisons.',
+          '[Best AI Coding Tools Comparison (2026)](/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot, and Continue.dev (discontinued) with feature and pricing comparisons.',
           '[Best AI Courses and Certifications (2026)](/power-local-llm/best-ai-courses-certifications) — Courses that also have affiliate programs.',
           '[Best VPN for AI Privacy and Local LLMs (2026)](/power-local-llm/best-vpn-ai-privacy-local-llm) — NordVPN, ProtonVPN, and Mullvad compared for AI developer use.',
           '[Cloud GPU Rental Guide (2026)](/power-local-llm/best-cloud-gpu-providers) — Runpod, Vast.ai, Clore.ai, Novita AI and more compared.',
@@ -536,7 +536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Vergleich der besten KI-Coding-Tools (2026)](/de/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot und Continue.dev mit Funktions- und Preisvergleichen.',
+          '[Vergleich der besten KI-Coding-Tools (2026)](/de/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot und Continue.dev (eingestellt) mit Funktions- und Preisvergleichen.',
           '[Beste KI-Kurse und Zertifizierungen (2026)](/de/power-local-llm/best-ai-courses-certifications) — Kurse, zu denen es ebenfalls Affiliate-Programme gibt.',
           '[Bestes VPN für KI-Datenschutz und lokale LLMs (2026)](/de/power-local-llm/best-vpn-ai-privacy-local-llm) — NordVPN, ProtonVPN und Mullvad im Vergleich für KI-Entwickler.',
           '[Cloud-GPU-Mietführer (2026)](/de/power-local-llm/best-cloud-gpu-providers) — Runpod, Vast.ai, Clore.ai, Novita AI und weitere im Vergleich.',
@@ -812,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Comparatif des meilleurs outils de code IA (2026)](/fr/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot et Continue.dev avec comparaisons de fonctions et de prix.',
+          '[Comparatif des meilleurs outils de code IA (2026)](/fr/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot et Continue.dev (abandonné) avec comparaisons de fonctions et de prix.',
           '[Meilleures formations et certifications IA (2026)](/fr/power-local-llm/best-ai-courses-certifications) — Des cours qui disposent aussi de programmes d\'affiliation.',
           '[Meilleur VPN pour la confidentialité IA et les LLM locaux (2026)](/fr/power-local-llm/best-vpn-ai-privacy-local-llm) — NordVPN, ProtonVPN et Mullvad comparés pour les développeurs IA.',
           '[Guide de location GPU cloud (2026)](/fr/power-local-llm/best-cloud-gpu-providers) — Runpod, Vast.ai, Clore.ai, Novita AI et d\'autres comparés.',
@@ -1086,7 +1086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[AIコーディングツール比較（2026年）](/ja/power-local-llm/best-ai-coding-tools-comparison) — Cursor、Copilot、Continue.devの機能と価格の比較。',
+          '[AIコーディングツール比較（2026年）](/ja/power-local-llm/best-ai-coding-tools-comparison) — Cursor、Copilot、Continue.dev（開発終了）の機能と価格の比較。',
           '[おすすめAIコース・資格（2026年）](/ja/power-local-llm/best-ai-courses-certifications) — アフィリエイトプログラムのあるコースも紹介します。',
           '[AIプライバシーとローカルLLM向けVPNおすすめ（2026年）](/ja/power-local-llm/best-vpn-ai-privacy-local-llm) — AIデベロッパー向けにNordVPN、ProtonVPN、Mullvadを比較。',
           '[クラウドGPUレンタルガイド（2026年）](/ja/power-local-llm/best-cloud-gpu-providers) — Runpod、Vast.ai、Clore.ai、Novita AIなどの比較。',
@@ -1362,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[最佳AI代码工具对比（2026）](/zh/power-local-llm/best-ai-coding-tools-comparison) — Cursor、Copilot和Continue.dev的功能与价格对比。',
+          '[最佳AI代码工具对比（2026）](/zh/power-local-llm/best-ai-coding-tools-comparison) — Cursor、Copilot和Continue.dev（已停止开发）的功能与价格对比。',
           '[最佳AI课程与认证（2026）](/zh/power-local-llm/best-ai-courses-certifications) — 同样设有联盟计划的课程。',
           '[AI隐私与本地LLM最佳VPN（2026）](/zh/power-local-llm/best-vpn-ai-privacy-local-llm) — 面向AI开发者的NordVPN、ProtonVPN和Mullvad对比。',
           '[云GPU租用指南（2026）](/zh/power-local-llm/best-cloud-gpu-providers) — Runpod、Vast.ai、Clore.ai、Novita AI等的对比。',
@@ -1641,7 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Comparativa de las mejores herramientas de código IA (2026)](/es/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot y Continue.dev con comparativas de funciones y precios.',
+          '[Comparativa de las mejores herramientas de código IA (2026)](/es/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot y Continue.dev (descontinuado) con comparativas de funciones y precios.',
           '[Mejores cursos y certificaciones de IA (2026)](/es/power-local-llm/best-ai-courses-certifications) — Cursos que también tienen programas de afiliados.',
           '[Mejor VPN para privacidad con IA y LLMs locales (2026)](/es/power-local-llm/best-vpn-ai-privacy-local-llm) — NordVPN, ProtonVPN y Mullvad comparados para desarrolladores de IA.',
           '[Guía de alquiler de GPU en la nube (2026)](/es/power-local-llm/best-cloud-gpu-providers) — Runpod, Vast.ai, Clore.ai, Novita AI y más comparados.',
@@ -1919,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Comparativo das melhores ferramentas de código IA (2026)](/pt/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot e Continue.dev com comparações de recursos e preços.',
+          '[Comparativo das melhores ferramentas de código IA (2026)](/pt/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot e Continue.dev (descontinuado) com comparações de recursos e preços.',
           '[Melhores cursos e certificações de IA (2026)](/pt/power-local-llm/best-ai-courses-certifications) — Cursos que também têm programas de afiliados.',
           '[Melhor VPN para privacidade com IA e LLMs locais (2026)](/pt/power-local-llm/best-vpn-ai-privacy-local-llm) — NordVPN, ProtonVPN e Mullvad comparados para desenvolvedores de IA.',
           '[Guia de aluguel de GPU na nuvem (2026)](/pt/power-local-llm/best-cloud-gpu-providers) — Runpod, Vast.ai, Clore.ai, Novita AI e mais comparados.',
@@ -2195,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مقارنة أفضل أدوات برمجة الذكاء الاصطناعي (2026)](/ar/power-local-llm/best-ai-coding-tools-comparison) — Cursor وCopilot وContinue.dev مع مقارنات الميزات والأسعار.',
+          '[مقارنة أفضل أدوات برمجة الذكاء الاصطناعي (2026)](/ar/power-local-llm/best-ai-coding-tools-comparison) — Cursor وCopilot وContinue.dev (متوقف) مع مقارنات الميزات والأسعار.',
           '[أفضل الدورات وشهادات الذكاء الاصطناعي (2026)](/ar/power-local-llm/best-ai-courses-certifications) — دورات لها برامج شراكة أيضاً.',
           '[أفضل شبكة VPN للخصوصية مع الذكاء الاصطناعي ونماذج اللغة المحلية (2026)](/ar/power-local-llm/best-vpn-ai-privacy-local-llm) — مقارنة NordVPN وProtonVPN وMullvad لمطوّري الذكاء الاصطناعي.',
           '[دليل تأجير GPU السحابي (2026)](/ar/power-local-llm/best-cloud-gpu-providers) — مقارنة Runpod وVast.ai وClore.ai وNovita AI وغيرها.',
@@ -2471,7 +2471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
-          '[최고의 AI 코드 도구 비교 (2026)](/ko/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot, Continue.dev의 기능과 가격 비교.',
+          '[최고의 AI 코드 도구 비교 (2026)](/ko/power-local-llm/best-ai-coding-tools-comparison) — Cursor, Copilot, Continue.dev(개발 중단)의 기능과 가격 비교.',
           '[최고의 AI 강좌 및 자격증 (2026)](/ko/power-local-llm/best-ai-courses-certifications) — 제휴 프로그램이 있는 강좌도 소개합니다.',
           '[AI 개인 정보 보호 및 로컬 LLM을 위한 최고의 VPN (2026)](/ko/power-local-llm/best-vpn-ai-privacy-local-llm) — AI 개발자를 위한 NordVPN, ProtonVPN, Mullvad 비교.',
           '[클라우드 GPU 임대 가이드 (2026)](/ko/power-local-llm/best-cloud-gpu-providers) — Runpod, Vast.ai, Clore.ai, Novita AI 등 비교.',

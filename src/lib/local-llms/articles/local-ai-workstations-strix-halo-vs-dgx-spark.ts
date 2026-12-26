@@ -1375,7 +1375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Minisforum MS-S1 MAX',
             tagline: 'ワークステーション志向の設計',
             verdict:
-              'Ryzen AI Max+ 395に128GBのLPDDR5x-8000、デュアル10GbE、USB4 v2、PCIe x16拡張スロットを備え、2Uラックマウントにも対応します。2026年12月13日時点で、米国ストアは128GB/2TBモデルを$3,959のセール価格で掲載していました。192GBのMS-S1 MAX-P495は売り切れと表示されていました。',
+              'Ryzen AI Max+ 395に128GBのLPDDR5x-8000、デュアル10GbE、USB4 v2、PCIe x16拡張スロットを備え、2Uラックマウントにも対応します。2026年12月13日時点で、米国ストアは128GB/2TBモデルを$3,959のセール価格で掲載していました。192GBのMS-S1 MAX-P495は売り切れと表示されていました。価格は米ドル表記です。価格は地域や販売店により異なります。',
             pros: [
               'このクラスでは珍しい、デュアル10GbEと拡張スロット',
               'オフィスやラボ向けのラックマウント対応',
@@ -3340,7 +3340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Minisforum MS-S1 MAX',
             tagline: '워크스테이션 지향 설계',
             verdict:
-              'LPDDR5x-8000 128GB를 탑재한 Ryzen AI Max+ 395 기기로, 듀얼 10GbE, USB4 v2, PCIe x16 확장 슬롯을 갖추었고 2U 랙 마운트를 지원합니다. 2026년 12월 13일 미국 스토어는 128GB / 2TB 모델을 $3,959에 할인 판매했습니다. 192GB MS-S1 MAX-P495는 품절로 표시되었습니다.',
+              'LPDDR5x-8000 128GB를 탑재한 Ryzen AI Max+ 395 기기로, 듀얼 10GbE, USB4 v2, PCIe x16 확장 슬롯을 갖추었고 2U 랙 마운트를 지원합니다. 2026년 12월 13일 미국 스토어는 128GB / 2TB 모델을 $3,959에 할인 판매했습니다. 192GB MS-S1 MAX-P495는 품절로 표시되었습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
             pros: [
               '이 범주에서는 드문 듀얼 10GbE와 확장 슬롯',
               '사무실이나 연구실용 랙 마운트 옵션',

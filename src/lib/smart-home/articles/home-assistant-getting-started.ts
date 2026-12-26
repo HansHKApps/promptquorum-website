@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'macOS: VirtualBox 같은 하이퍼바이저를 사용하고(Apple 실리콘은 ARM 64비트 옵션 선택) 같은 브리지 네트워크 설정을 합니다.',
           'Linux: VM(예: KVM)에서 HAOS를 실행하거나 Docker Compose로 Container 설치를 사용합니다. Container에는 앱(구 애드온)이 없으므로 Thread와 Z-Wave는 별도 설정이 필요합니다.',
           'VM이 부팅되면 아무 브라우저에서 homeassistant.local을 엽니다(열리지 않으면 :8123 포트를 붙이거나 VM의 IP 주소를 사용합니다). 브라우저로 제어하므로 어떤 데스크톱 운영체제에서도 사용할 수 있습니다.',
-          '상시 운영에는 전용 기기를 선택하는 것이 좋습니다. Home Assistant Green(권장 가격 199달러, 지역별 가격은 다를 수 있음, RAM 4 GB, 저장공간 32 GB) 또는 RAM 2 GB 이상의 Raspberry Pi 4/5라면 PC가 절전 모드가 되어도 허브가 계속 동작합니다. [공식 설치 가이드](https://www.home-assistant.io/installation/)를 참고하십시오.',
+          '상시 운영에는 전용 기기를 선택하는 것이 좋습니다. Home Assistant Green(권장 가격 199달러, 지역별 가격은 다를 수 있음, RAM 4 GB, 저장공간 32 GB) 또는 RAM 2 GB 이상의 Raspberry Pi 4/5라면 PC가 절전 모드가 되어도 허브가 계속 동작합니다. [공식 설치 가이드](https://www.home-assistant.io/installation/)를 참고하십시오. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         ],
       },
       firstStart: {

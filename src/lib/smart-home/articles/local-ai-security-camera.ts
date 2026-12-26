@@ -701,7 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'frigate-plus',
         title: 'Was kostet Frigate?',
         content:
-          '**Frigate selbst ist kostenlos und quelloffen; Frigate+, ein optionaler Modelldienst für 50 $ pro Jahr, ist das kostenpflichtige Zusatzangebot auf der Projektseite.** Sie können Frigate komplett ohne Abonnement betreiben.',
+          '**Frigate selbst ist kostenlos und quelloffen; Frigate+, ein optionaler Modelldienst für 50 $ pro Jahr, ist das kostenpflichtige Zusatzangebot auf der Projektseite.** Sie können Frigate komplett ohne Abonnement betreiben. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         items: [
           '**Frigate:** kostenlose Software, keine Gebühren pro Kamera oder Funktion.',
           '**[Frigate+](https://frigate.video/plus/):** 50 $ pro Jahr für bis zu 12 feinabgestimmte Modelle aus von Ihnen hochgeladenen Bildern; jede zusätzliche Feinabstimmung kostet 5 $.',
@@ -961,7 +961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'frigate-plus',
         title: '¿Cuánto cuesta Frigate?',
         content:
-          '**Frigate es gratuito y de código abierto; Frigate+, un servicio opcional de modelos a 50 $ al año, es el complemento de pago que ofrece en su sitio.** Puedes usar Frigate sin ninguna suscripción.',
+          '**Frigate es gratuito y de código abierto; Frigate+, un servicio opcional de modelos a 50 $ al año, es el complemento de pago que ofrece en su sitio.** Puedes usar Frigate sin ninguna suscripción. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         items: [
           '**Frigate:** software gratuito, sin cuotas por cámara ni por función.',
           '**[Frigate+](https://frigate.video/plus/):** 50 $ al año para hasta 12 modelos afinados a partir de las imágenes que subas; cada ajuste adicional cuesta 5 $.',
@@ -1221,7 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'frigate-plus',
         title: 'Frigate 비용은 얼마인가요?',
         content:
-          '**Frigate 자체는 무료 오픈소스이며, 연 $50의 선택형 모델 서비스 Frigate+는 공식 사이트에 안내된 유료 부가 서비스입니다.** 구독 없이도 Frigate를 사용할 수 있습니다.',
+          '**Frigate 자체는 무료 오픈소스이며, 연 $50의 선택형 모델 서비스 Frigate+는 공식 사이트에 안내된 유료 부가 서비스입니다.** 구독 없이도 Frigate를 사용할 수 있습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         items: [
           '**Frigate:** 무료 소프트웨어이며 카메라별·기능별 요금이 없습니다.',
           '**[Frigate+](https://frigate.video/plus/):** 연 $50로, 직접 업로드한 이미지로 만든 최대 12개의 미세 조정 모델을 제공합니다. 추가 미세 조정은 건당 $5입니다.',
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'frigate-plus',
         title: 'Combien coûte Frigate ?',
         content:
-          '**Frigate est gratuit et open source ; Frigate+, un service de modèles optionnel à 50 $ par an, est le complément payant proposé sur son site.** Vous pouvez utiliser Frigate sans aucun abonnement.',
+          '**Frigate est gratuit et open source ; Frigate+, un service de modèles optionnel à 50 $ par an, est le complément payant proposé sur son site.** Vous pouvez utiliser Frigate sans aucun abonnement. Prix en dollars US ; les prix en France peuvent varier.',
         items: [
           '**Frigate :** logiciel gratuit, sans frais par caméra ni par fonction.',
           '**[Frigate+](https://frigate.video/plus/) :** 50 $ par an pour jusqu\'à 12 modèles affinés à partir des images que vous téléversez ; chaque affinage supplémentaire coûte 5 $.',
@@ -1741,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'frigate-plus',
         title: 'Frigate の費用はいくら？',
         content:
-          '**Frigate 自体は無料のオープンソースで、年額$50の任意のモデルサービス Frigate+ が、公式サイトに掲載された有料アドオンです。** サブスクなしで Frigate を使えます。',
+          '**Frigate 自体は無料のオープンソースで、年額$50の任意のモデルサービス Frigate+ が、公式サイトに掲載された有料アドオンです。** サブスクなしで Frigate を使えます。価格は米ドル表記です。価格は地域や販売店により異なります。',
         items: [
           '**Frigate：** 無料のソフトウェアで、カメラ数や機能ごとの料金はありません。',
           '**[Frigate+](https://frigate.video/plus/)：** 年額$50で、アップロードした画像から作る最大12個のファインチューニング済みモデルを利用可能。追加のファインチューニングは1回$5です。',
@@ -2001,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'frigate-plus',
         title: 'Quanto custa o Frigate?',
         content:
-          '**O Frigate é gratuito e de código aberto; o Frigate+, um serviço opcional de modelos por US$ 50 ao ano, é o complemento pago oferecido no site.** Você pode usar o Frigate sem nenhuma assinatura.',
+          '**O Frigate é gratuito e de código aberto; o Frigate+, um serviço opcional de modelos por US$ 50 ao ano, é o complemento pago oferecido no site.** Você pode usar o Frigate sem nenhuma assinatura. Preços em dólares; os preços no Brasil podem variar.',
         items: [
           '**Frigate:** software gratuito, sem taxas por câmera ou por recurso.',
           '**[Frigate+](https://frigate.video/plus/):** US$ 50 por ano para até 12 modelos ajustados a partir das imagens que você enviar; cada ajuste extra custa US$ 5.',

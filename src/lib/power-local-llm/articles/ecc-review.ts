@@ -396,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jährliche Abrechnung spart laut Preisseite etwa 17 Prozent bei Pro',
           'Pro bietet optional abgerechnete Mehrnutzung für höheren Bedarf; der Free-Tarif braucht keine Kreditkarte',
         ],
-        note: 'Aktuelle Beträge stehen im Checkout; dieser Review hat keinen Tarif gekauft.',
+        note: 'Aktuelle Beträge stehen im Checkout; dieser Review hat keinen Tarif gekauft. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
       },
       notVerified: {
         id: 'not-verified',
@@ -631,7 +631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La facturación anual ahorra alrededor de un 17 % en Pro, según la página de precios',
           'Pro ofrece un exceso medido opcional para un uso más intenso; el plan Free no requiere tarjeta de crédito',
         ],
-        note: 'Consulta las cifras actuales en el pago; esta reseña no contrató ningún plan.',
+        note: 'Consulta las cifras actuales en el pago; esta reseña no contrató ningún plan. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
       },
       notVerified: {
         id: 'not-verified',
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La facturation annuelle fait économiser environ 17 % sur Pro, selon la page des tarifs',
           'Pro propose un dépassement facturé à l\'usage pour les besoins plus lourds ; l\'offre Free ne demande pas de carte bancaire',
         ],
-        note: 'Vérifiez les montants actuels à l\'étape de paiement ; ce test n\'a acheté aucune offre.',
+        note: 'Vérifiez les montants actuels à l\'étape de paiement ; ce test n\'a acheté aucune offre. Prix en dollars US ; les prix en France peuvent varier.',
       },
       notVerified: {
         id: 'not-verified',
@@ -1090,7 +1090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecc-pricing',
         title: 'ECCの料金',
         itemHeadings: true,
-        content: '**ECCのツールキットはMITライセンスで無料で、有料プランがあるのはGitHubアプリだけです。** 以下の料金は[ecc.tools/pricing](https://ecc.tools/pricing)によるもので、米ドルのみで表示されています。',
+        content: '**ECCのツールキットはMITライセンスで無料で、有料プランがあるのはGitHubアプリだけです。** 以下の料金は[ecc.tools/pricing](https://ecc.tools/pricing)によるもので、米ドルのみで表示されています。価格は米ドル表記です。価格は地域や販売店により異なります。',
         columns: ['プラン', '価格', '内容'],
         rows: [
           { 'プラン': 'Free', '価格': '$0', '内容': '公開リポジトリのみ、月10回の分析、1回の実行あたり200コミット' },
@@ -1571,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A cobrança anual economiza cerca de 17% no Pro, segundo a página de preços',
           'O Pro oferece excedente medido opcional para uso mais intenso; o plano Free não exige cartão de crédito',
         ],
-        note: 'Confira os valores atuais no checkout; esta análise não contratou nenhum plano.',
+        note: 'Confira os valores atuais no checkout; esta análise não contratou nenhum plano. Preços em dólares; os preços no Brasil podem variar.',
       },
       notVerified: {
         id: 'not-verified',
@@ -2030,7 +2030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecc-pricing',
         title: 'ECC 요금',
         itemHeadings: true,
-        content: '**ECC 툴킷은 MIT 라이선스로 무료이며, 유료 요금제가 있는 것은 GitHub 앱뿐입니다.** 아래 가격은 [ecc.tools/pricing](https://ecc.tools/pricing)에서 가져왔으며 미국 달러로만 표기됩니다.',
+        content: '**ECC 툴킷은 MIT 라이선스로 무료이며, 유료 요금제가 있는 것은 GitHub 앱뿐입니다.** 아래 가격은 [ecc.tools/pricing](https://ecc.tools/pricing)에서 가져왔으며 미국 달러로만 표기됩니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         columns: ['요금제', '가격', '포함 내용'],
         rows: [
           { '요금제': 'Free', '가격': '$0', '포함 내용': '공개 저장소만, 월 10회 분석, 실행당 커밋 200개' },

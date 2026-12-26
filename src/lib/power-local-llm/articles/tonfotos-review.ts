@@ -404,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Hersteller: Andrey Isaev, laut Datenschutzerklärung als Einzelunternehmer in Eriwan, Armenien, registriert.',
-          'Kosten: eine kostenlose Lizenz ohne Zeitlimit für höchstens 12 getaggte Personen, dazu zwei unbefristete Bezahllizenzen (Personal 59 US-Dollar, Family 159 US-Dollar).',
+          'Kosten: eine kostenlose Lizenz ohne Zeitlimit für höchstens 12 getaggte Personen, dazu zwei unbefristete Bezahllizenzen (Personal 59 US-Dollar, Family 159 US-Dollar). Preise in US-Dollar; die Preise in Deutschland können abweichen.',
           'Einrichtung: gewöhnliche Installationsprogramme für jedes Betriebssystem; ein Terminal ist nicht nötig.',
           'Umfang: Verwaltung von Foto- und Videoarchiven mit Gesichtserkennung; ein Chat-Assistent oder Sprachmodell wird nicht beschrieben.',
           'Pflege: Der Entwickler hat am 9. Dezember 2026 Version 1.17.3 angekündigt; die Download-Seite selbst zeigt weiterhin eine Platzhalter-Versionsnummer.',
@@ -683,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Fabricante: Andrey Isaev, empresario individual registrado en Ereván, Armenia, según la política de privacidad.',
-          'Coste: una licencia gratuita sin límite de tiempo, con un máximo de 12 personas etiquetadas, y dos licencias de pago perpetuas (Personal 59 USD, Family 159 USD).',
+          'Coste: una licencia gratuita sin límite de tiempo, con un máximo de 12 personas etiquetadas, y dos licencias de pago perpetuas (Personal 59 USD, Family 159 USD). Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
           'Instalación: instaladores normales para cada sistema operativo; no hace falta terminal.',
           'Alcance: gestión de archivos de fotos y vídeos con reconocimiento facial; no se describe ningún asistente de chat ni modelo de lenguaje.',
           'Mantenimiento: el desarrollador anunció la versión 1.17.3 el 9 de diciembre de 2026; la página de descarga sigue mostrando un número de versión provisional.',
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Éditeur : Andrey Isaev, entrepreneur individuel enregistré à Erevan, en Arménie, d’après la politique de confidentialité.',
-          'Coût : une licence gratuite sans limite de durée, plafonnée à 12 personnes identifiées, et deux licences payantes perpétuelles (Personal 59 $US, Family 159 $US).',
+          'Coût : une licence gratuite sans limite de durée, plafonnée à 12 personnes identifiées, et deux licences payantes perpétuelles (Personal 59 $US, Family 159 $US). Prix en dollars US ; les prix en France peuvent varier.',
           'Installation : des installateurs ordinaires pour chaque système d’exploitation ; aucun terminal n’est nécessaire.',
           'Périmètre : gestion d’archives photo et vidéo avec reconnaissance faciale ; aucun assistant de chat ni modèle de langage n’est décrit.',
           'Maintenance : le développeur a annoncé la version 1.17.3 le 9 décembre 2026 ; la page de téléchargement affiche toujours un numéro de version provisoire.',
@@ -1281,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'プライバシーポリシー', '入手方法': '[Tonfotosのプライバシーポリシー](https://tonfotos.com/legal/privacy-policy/)（2024年9月11日公開）' },
           { '項目': 'ソースコード', '入手方法': 'なし：プロプライエタリソフトウェア' },
         ],
-        note: '対象バージョン：1.17.3（macOS Intel版・Windows版・Linux版インストーラーは2026年12月9日付。Apple silicon版は2026年11月12日付の1.17.2のままでした）。ダウンロードページは仮の表示「Version 0.0.0」です。価格はトップページと購入ページに米ドルで記載されており、チェックアウトの通貨はPromptQuorumでは確認していません。Windowsでは、GPUによる顔検出にCUDA対応のグラフィックスカードと別のプラグインインストーラー（TonfotosCudaPlugin.msi）が必要です。',
+        note: '対象バージョン：1.17.3（macOS Intel版・Windows版・Linux版インストーラーは2026年12月9日付。Apple silicon版は2026年11月12日付の1.17.2のままでした）。ダウンロードページは仮の表示「Version 0.0.0」です。価格はトップページと購入ページに米ドルで記載されており、チェックアウトの通貨はPromptQuorumでは確認していません。Windowsでは、GPUによる顔検出にCUDA対応のグラフィックスカードと別のプラグインインストーラー（TonfotosCudaPlugin.msi）が必要です。価格は米ドル表記です。価格は地域や販売店により異なります。',
       },
       features: {
         id: 'key-features',
@@ -1520,7 +1520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Fabricante: Andrey Isaev, empreendedor individual registrado em Erevan, na Armênia, segundo a política de privacidade.',
-          'Custo: uma licença gratuita sem limite de tempo, limitada a 12 pessoas marcadas, e duas licenças pagas perpétuas (Personal US$ 59, Family US$ 159).',
+          'Custo: uma licença gratuita sem limite de tempo, limitada a 12 pessoas marcadas, e duas licenças pagas perpétuas (Personal US$ 59, Family US$ 159). Preços em dólares; os preços no Brasil podem variar.',
           'Instalação: instaladores comuns para cada sistema operacional; não é preciso terminal.',
           'Escopo: gerenciamento de arquivos de fotos e vídeos com reconhecimento facial; nenhum assistente de chat nem modelo de linguagem é descrito.',
           'Manutenção: o desenvolvedor anunciou a versão 1.17.3 em 9 de dezembro de 2026; a página de download ainda mostra um número de versão provisório.',
@@ -2357,7 +2357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '개발자: Andrey Isaev. 개인정보 처리방침에 따르면 아르메니아 예레반에 등록된 개인 사업자입니다.',
-          '비용: 기간 제한이 없고 태그 인원이 12명까지인 무료 라이선스와 영구 유료 라이선스 두 가지(Personal 59달러, Family 159달러, 미국 달러)가 있습니다.',
+          '비용: 기간 제한이 없고 태그 인원이 12명까지인 무료 라이선스와 영구 유료 라이선스 두 가지(Personal 59달러, Family 159달러, 미국 달러)가 있습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
           '설치: 운영 체제별 일반 설치 프로그램이며 터미널이 필요 없습니다.',
           '범위: 얼굴 인식을 갖춘 사진·동영상 아카이브 관리이며, 채팅 어시스턴트나 언어 모델은 설명되어 있지 않습니다.',
           '유지 관리: 개발자는 2026년 12월 9일에 버전 1.17.3을 공지했습니다. 다운로드 페이지에는 여전히 임시 버전 번호가 표시됩니다.',
