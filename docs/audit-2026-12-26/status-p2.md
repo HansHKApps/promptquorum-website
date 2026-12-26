@@ -105,3 +105,12 @@ F0159 FIXED (two dated community reports from the project benchmarks file, label
 F0160 FIXED (seoTitle changed, 9 langs)
 F0161 FIXED
 F0162 FIXED (2,023 replaced by 1,766 open issues without PRs, GitHub API 2026-12-26)
+F0163 FIXED (Daring Fireball 30 Oct 2026: 16-inch $4,400 36GB, $5,400 64GB, $7,000 128GB)
+F0164 FIXED
+F0165 FIXED
+F0166 FIXED
+F0167 FIXED ($3,099-$5,099 for the 614 GB/s tier; 70B stated from 64GB)
+F0168 FIXED (update block removed, 9 langs)
+F0169 FIXED
+F0170 FIXED
+F0171 FIXED
