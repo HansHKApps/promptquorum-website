@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Dateien, Mails und Chats über einen Such-Agenten:** {app:autorag}; laut ihrer [Website](https://dazziapp.com/) gehen Ihre Anfrage und die gefundenen Auszüge an den Modellanbieter Ihrer Wahl, der auch ein lokaler Ollama-Endpunkt sein kann.',
       '**Die Arbeits-Apps eines Teams wie Slack und Drive:** {app:onyx}. **Ein Android-Smartphone:** {app:media-search}.',
       '**Mit wenigen Dokumenten chatten, statt eine ganze Bibliothek zu durchsuchen:** siehe [Lokale KI: Chat mit Ihren Daten im Vergleich](/power-local-llm/local-ai-chat-with-data-compared). **Den Bildschirmverlauf durchsuchen:** {app:screenpipe} und {app:screenmind} führen einen durchsuchbaren Verlauf Ihres Bildschirms, das ist eine andere Aufgabe.',
+      '**Eine engere Liste:** Für [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows) und [Open-Source-Apps](/power-local-llm/best-local-ai-search-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -170,6 +171,10 @@ export const copy: ListCopy = {
       '[Lokale KI: Chat mit Ihren Daten im Vergleich](/power-local-llm/local-ai-chat-with-data-compared): die Seite zum Chat mit wenigen Dokumenten.',
       '[Lokale KI-Apps mit eingebautem RAG](/power-local-llm/local-ai-app-with-built-in-rag): Apps, mit denen Sie ohne Einrichtung mit Ihren Dateien chatten.',
       '[Persönliche Wissensdatenbank mit lokaler KI aufbauen](/power-local-llm/local-llm-personal-knowledge-base): ein Stack-Leitfaden für Notizen und Dokumente.',
+      '[Lokale KI-Suchapps im Vergleich: Arten, Plattformen und Lizenzen](/power-local-llm/local-ai-search-apps-compared): der Leitfaden, der Arten, Plattformen und Lizenzen lokaler KI-Suchapps nebeneinanderstellt.',
+      '[Beste lokale KI-Suchapps für den Mac](/power-local-llm/best-local-ai-search-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale KI-Suchapps für Windows](/power-local-llm/best-local-ai-search-apps-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
+      '[Beste Open-Source-Apps für lokale KI-Suche](/power-local-llm/best-local-ai-search-apps-open-source): eine eigene Liste für Open-Source-Apps mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

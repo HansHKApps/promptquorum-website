@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**ファイル、メール、チャットを1つの検索エージェントで：**{app:autorag}。[公式サイト](https://dazziapp.com/)によると、クエリと取得した抜粋は選んだモデル提供元に送られ、ローカルのOllamaエンドポイントも選べます。',
       '**SlackやDriveなどチームの業務アプリ：**{app:onyx}。**Androidスマートフォン：**{app:media-search}。',
       '**ライブラリ全体の検索ではなく、少数の文書とのチャット：**[ローカルAIでデータとチャット：アプリ比較](/power-local-llm/local-ai-chat-with-data-compared)を参照してください。**画面の履歴を検索する：**{app:screenpipe}と{app:screenmind}は画面の検索可能な履歴を残すもので、別の仕事です。',
+      '**さらに絞り込むなら：**[Mac](/power-local-llm/best-local-ai-search-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-search-apps-for-windows)、[オープンソース](/power-local-llm/best-local-ai-search-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -170,6 +171,10 @@ export const copy: ListCopy = {
       '[ローカルAIでデータとチャット：アプリ比較](/power-local-llm/local-ai-chat-with-data-compared)：少数の文書とチャットするためのページです。',
       '[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)：設定なしで自分のファイルとチャットできるアプリです。',
       '[ローカルAIで個人用ナレッジベースを作る](/power-local-llm/local-llm-personal-knowledge-base)：ノートと文書のための構成ガイドです。',
+      '[ローカルAI検索アプリ比較：種類・対応環境・ライセンスの違い](/power-local-llm/local-ai-search-apps-compared)：ローカルAI検索アプリの種類、対応環境、ライセンスを並べて比較するガイドです。',
+      '[Mac向けローカルAI検索アプリおすすめ](/power-local-llm/best-local-ai-search-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルAI検索アプリおすすめ](/power-local-llm/best-local-ai-search-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
+      '[オープンソースのローカルAI検索アプリおすすめ](/power-local-llm/best-local-ai-search-apps-open-source)：オープンソースのアプリ向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Arquivos, e-mails e chats com um único agente de busca:** {app:autorag}; segundo o [site](https://dazziapp.com/) dele, sua consulta e os trechos recuperados vão para o provedor de modelo que você escolher, que pode ser um endpoint local do Ollama.',
       '**Os apps de trabalho de uma equipe, como Slack e Drive:** {app:onyx}. **Um celular Android:** {app:media-search}.',
       '**Conversar com poucos documentos, em vez de buscar em uma biblioteca inteira:** veja [IA local para conversar com seus dados: apps comparados](/power-local-llm/local-ai-chat-with-data-compared). **Buscar no histórico da sua tela:** {app:screenpipe} e {app:screenmind} mantêm um histórico pesquisável da sua tela, o que é outra tarefa.',
+      '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-ai-search-apps-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,10 @@ export const copy: ListCopy = {
       '[IA local para conversar com seus dados: apps comparados](/power-local-llm/local-ai-chat-with-data-compared): a página para conversar com poucos documentos.',
       '[Apps de IA local com RAG integrado](/power-local-llm/local-ai-app-with-built-in-rag): apps para conversar com seus arquivos sem configuração.',
       '[Monte uma base de conhecimento pessoal com IA local](/power-local-llm/local-llm-personal-knowledge-base): um guia de ferramentas para notas e documentos.',
+      '[Apps de busca com IA local comparados: tipos, plataformas e licenças](/power-local-llm/local-ai-search-apps-compared): o guia que compara lado a lado os tipos, as plataformas e as licenças dos apps de busca com IA local.',
+      '[Melhores apps de busca com IA local para Mac](/power-local-llm/best-local-ai-search-apps-for-mac): uma lista separada para Mac, com opções próprias.',
+      '[Melhores apps de busca com IA local para Windows](/power-local-llm/best-local-ai-search-apps-for-windows): uma lista separada para Windows, com opções próprias.',
+      '[Melhores apps de busca com IA local de código aberto](/power-local-llm/best-local-ai-search-apps-open-source): uma lista separada para apps de código aberto, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

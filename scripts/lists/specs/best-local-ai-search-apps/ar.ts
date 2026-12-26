@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**الملفات والبريد والمحادثات عبر وكيل بحث واحد:** {app:autorag}؛ وبحسب [موقعه](https://dazziapp.com/) يذهب استعلامك والمقتطفات المسترجعة إلى مزوّد النماذج الذي تختاره، ويمكن أن يكون نقطة Ollama محلية.',
       '**تطبيقات العمل لدى فريق مثل Slack وDrive:** {app:onyx}. **هاتف Android:** {app:media-search}.',
       '**الدردشة مع عدد قليل من المستندات بدلًا من البحث في مكتبة كاملة:** راجع [الدردشة مع بياناتك بالذكاء الاصطناعي المحلي: مقارنة التطبيقات](/power-local-llm/local-ai-chat-with-data-compared). **البحث في سجل شاشتك:** يحتفظ {app:screenpipe} و{app:screenmind} بسجل قابل للبحث لشاشتك، وهذه مهمة مختلفة.',
+      '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-ai-search-apps-for-mac) و[Windows](/power-local-llm/best-local-ai-search-apps-for-windows) و[التطبيقات مفتوحة المصدر](/power-local-llm/best-local-ai-search-apps-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,10 @@ export const copy: ListCopy = {
       '[الدردشة مع بياناتك بالذكاء الاصطناعي المحلي: مقارنة التطبيقات](/power-local-llm/local-ai-chat-with-data-compared): الصفحة المخصصة للدردشة مع عدد قليل من المستندات.',
       '[تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/power-local-llm/local-ai-app-with-built-in-rag): تطبيقات تتيح لك الدردشة مع ملفاتك دون إعداد.',
       '[أنشئ قاعدة معرفة شخصية بالذكاء الاصطناعي المحلي](/power-local-llm/local-llm-personal-knowledge-base): دليل لمكوّنات النظام للملاحظات والمستندات.',
+      '[مقارنة تطبيقات البحث بالذكاء الاصطناعي المحلي: الأنواع والمنصات والتراخيص](/power-local-llm/local-ai-search-apps-compared): الدليل الذي يقارن أنواع تطبيقات البحث بالذكاء الاصطناعي المحلي ومنصاتها وتراخيصها جنبًا إلى جنب.',
+      '[أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي لـ Mac](/power-local-llm/best-local-ai-search-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي لـ Windows](/power-local-llm/best-local-ai-search-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي مفتوحة المصدر](/power-local-llm/best-local-ai-search-apps-open-source): قائمة منفصلة للتطبيقات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

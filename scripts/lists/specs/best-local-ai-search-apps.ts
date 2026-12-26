@@ -54,6 +54,7 @@ export const en: ListCopy = {
       '**Files, mail and chats through one search agent:** {app:autorag}; its [site](https://dazziapp.com/) says your query and the retrieved excerpts go to the model provider you choose, which can be a local Ollama endpoint.',
       '**A team’s work apps such as Slack and Drive:** {app:onyx}. **An Android phone:** {app:media-search}.',
       '**Chatting with a few documents, not searching a whole library:** see [Local AI Chat With Your Data: Apps Compared](/power-local-llm/local-ai-chat-with-data-compared). **Searching your screen history:** {app:screenpipe} and {app:screenmind} keep a searchable history of your screen, which is a different job.',
+      '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows) and [open-source apps](/power-local-llm/best-local-ai-search-apps-open-source).',
     ],
   },
   picks: [
@@ -180,6 +181,10 @@ export const en: ListCopy = {
       '[Local AI Chat With Your Data: Apps Compared](/power-local-llm/local-ai-chat-with-data-compared): the page for chatting with a few documents.',
       '[Local AI Apps With Built-In RAG](/power-local-llm/local-ai-app-with-built-in-rag): apps that let you chat with your files with no setup.',
       '[Build a Personal Knowledge Base With Local AI](/power-local-llm/local-llm-personal-knowledge-base): a stack guide for notes and documents.',
+      '[Local AI Search Apps Compared: Kinds, Platforms and Licences](/power-local-llm/local-ai-search-apps-compared): the topic guide that compares the kinds, platforms and licences of local AI search apps side by side.',
+      '[Best Local AI Search Apps for Mac](/power-local-llm/best-local-ai-search-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local AI Search Apps for Windows](/power-local-llm/best-local-ai-search-apps-for-windows): a separate list for Windows with its own picks.',
+      '[Best Open-Source Local AI Search Apps](/power-local-llm/best-local-ai-search-apps-open-source): a separate list for open-source apps with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

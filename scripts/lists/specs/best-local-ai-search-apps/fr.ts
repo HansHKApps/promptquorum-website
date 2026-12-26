@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Fichiers, courriels et discussions via un seul agent de recherche :** {app:autorag} ; selon son [site](https://dazziapp.com/), votre requête et les extraits retrouvés partent vers le fournisseur de modèle que vous choisissez, qui peut être un point d’accès Ollama local.',
       '**Les applications de travail d’une équipe, comme Slack et Drive :** {app:onyx}. **Un téléphone Android :** {app:media-search}.',
       '**Discuter avec quelques documents plutôt que chercher dans toute une bibliothèque :** voir [Discuter avec vos données en IA locale : applications comparées](/power-local-llm/local-ai-chat-with-data-compared). **Chercher dans l’historique de votre écran :** {app:screenpipe} et {app:screenmind} tiennent un historique consultable de votre écran, ce qui est une autre tâche.',
+      '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows) et [les applications open source](/power-local-llm/best-local-ai-search-apps-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,10 @@ export const copy: ListCopy = {
       '[Discuter avec vos données en IA locale : applications comparées](/power-local-llm/local-ai-chat-with-data-compared) : la page pour discuter avec quelques documents.',
       '[Applications d’IA locale avec RAG intégré](/power-local-llm/local-ai-app-with-built-in-rag) : des applications pour discuter avec vos fichiers sans configuration.',
       '[Créer une base de connaissances personnelle avec une IA locale](/power-local-llm/local-llm-personal-knowledge-base) : un guide de pile pour notes et documents.',
+      '[Applications de recherche IA locales comparées : types, plateformes et licences](/power-local-llm/local-ai-search-apps-compared) : le guide qui compare les types, les plateformes et les licences des applications de recherche IA locales.',
+      '[Meilleures applications de recherche IA locale pour Mac](/power-local-llm/best-local-ai-search-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications de recherche IA locale pour Windows](/power-local-llm/best-local-ai-search-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
+      '[Meilleures applis open source de recherche IA locale](/power-local-llm/best-local-ai-search-apps-open-source) : une liste distincte pour les applications open source, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

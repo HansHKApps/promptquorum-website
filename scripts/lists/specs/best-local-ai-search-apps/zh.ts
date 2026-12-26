@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**用一个搜索智能体查文件、邮件和聊天：**{app:autorag}；据其[官网](https://dazziapp.com/)，你的查询和检索到的片段会发送给你选择的模型提供方，也可以是本地的 Ollama 端点。',
       '**团队的工作应用，如 Slack 和 Drive：**{app:onyx}。**Android 手机：**{app:media-search}。',
       '**与少量文档聊天，而不是搜索整个资料库：**见 [本地 AI 与数据聊天：应用对比](/power-local-llm/local-ai-chat-with-data-compared)。**搜索屏幕历史：**{app:screenpipe} 和 {app:screenmind} 会保存可搜索的屏幕历史，属于另一类任务。',
+      '**想缩小范围：**[Mac](/power-local-llm/best-local-ai-search-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-search-apps-for-windows) 和[开源应用](/power-local-llm/best-local-ai-search-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -170,6 +171,10 @@ export const copy: ListCopy = {
       '[本地 AI 与数据聊天：应用对比](/power-local-llm/local-ai-chat-with-data-compared)：与少量文档聊天的页面。',
       '[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)：无需配置就能与自己的文件聊天的应用。',
       '[用本地 AI 搭建个人知识库](/power-local-llm/local-llm-personal-knowledge-base)：面向笔记和文档的技术栈指南。',
+      '[本地 AI 搜索应用对比：类型、平台与许可证](/power-local-llm/local-ai-search-apps-compared)：并排比较本地 AI 搜索应用的类型、平台和许可证的指南。',
+      '[Mac 本地 AI 搜索应用推荐](/power-local-llm/best-local-ai-search-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 本地 AI 搜索应用推荐](/power-local-llm/best-local-ai-search-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
+      '[开源本地 AI 搜索应用推荐](/power-local-llm/best-local-ai-search-apps-open-source)：单独的开源应用列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

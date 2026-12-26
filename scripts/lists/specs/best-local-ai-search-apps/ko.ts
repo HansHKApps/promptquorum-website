@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**파일, 메일, 채팅을 하나의 검색 에이전트로:** {app:autorag}. [공식 사이트](https://dazziapp.com/)에 따르면 질의와 찾은 발췌문은 내가 고른 모델 제공업체로 전달되며, 로컬 Ollama 엔드포인트도 고를 수 있습니다.',
       '**Slack, Drive 같은 팀의 업무 앱:** {app:onyx}. **Android 스마트폰:** {app:media-search}.',
       '**라이브러리 전체를 검색하는 대신 소수의 문서와 대화하기:** [로컬 AI로 내 데이터와 채팅: 앱 비교](/power-local-llm/local-ai-chat-with-data-compared)를 보십시오. **화면 기록 검색:** {app:screenpipe}와 {app:screenmind}는 검색할 수 있는 화면 기록을 남기며, 다른 용도입니다.',
+      '**범위를 좁히려면:** [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-ai-search-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -170,6 +171,10 @@ export const copy: ListCopy = {
       '[로컬 AI로 내 데이터와 채팅: 앱 비교](/power-local-llm/local-ai-chat-with-data-compared): 소수의 문서와 대화하는 페이지입니다.',
       '[RAG 내장 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag): 설정 없이 내 파일과 채팅하는 앱입니다.',
       '[로컬 AI로 개인 지식 베이스 만들기](/power-local-llm/local-llm-personal-knowledge-base): 노트와 문서를 위한 구성 가이드입니다.',
+      '[로컬 AI 검색 앱 비교: 종류, 플랫폼, 라이선스](/power-local-llm/local-ai-search-apps-compared): 로컬 AI 검색 앱의 종류, 플랫폼, 라이선스를 나란히 비교한 가이드입니다.',
+      '[Mac용 로컬 AI 검색 앱 추천](/power-local-llm/best-local-ai-search-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 AI 검색 앱 추천](/power-local-llm/best-local-ai-search-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 로컬 AI 검색 앱 추천](/power-local-llm/best-local-ai-search-apps-open-source): 오픈소스 앱용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',
