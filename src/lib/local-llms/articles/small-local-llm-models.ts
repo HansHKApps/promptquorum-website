@@ -124,7 +124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'What is the best small LLM to run locally?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'For most people with 8 GB of RAM or more, the best small local LLM in 2026 is Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): on Qwen\'s own model card it reports MMLU-Pro 79.1 and GPQA Diamond 76.2, ahead of Gemma 4 E4B (69.4 / 58.6) and Phi-4 Mini (52.8 / 25.2). On a 4 GB machine, step down to Qwen3.5 2B or Phi-4 Mini. These are vendor-reported figures with different evaluation setups, so treat the gaps as directional rather than exact.',
+              text: 'For most people with 8 GB of RAM or more, the best small local LLM in 2026 is Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): on Qwen\'s own model card it reports MMLU-Pro 79.1 and GPQA Diamond 76.2, ahead of Gemma 4 E4B (69.4 / 58.6) and Phi-4 Mini (52.8 / 25.2). On a 4 GB machine, step down to Qwen3.5 2B. These are vendor-reported figures with different evaluation setups, so treat the gaps as directional rather than exact.',
             },
           },
           {
@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'How much faster is a 2B model than a 7B model on the same hardware?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Meaningfully faster on CPU, though the multiple depends heavily on hardware and quantization -- Google\'s own figures for Gemma 4 E2B show ~7.6 tok/sec decode on a Raspberry Pi 5, while independent x86 CPU reports range 8-48 tok/sec depending on quantization level. On a GPU, the speed advantage narrows because GPU throughput is less constrained by model size. Check current benchmarks for your specific hardware rather than assuming a fixed multiplier.',
+              text: 'By arithmetic, a 2B model at Q4_K_M has about 1.2 GB of weights against about 4.3 GB for a 7B, so where memory bandwidth is the limit it can be up to roughly 3.5 times faster (estimate, not measured). On CPU it is meaningfully faster, though the multiple depends heavily on hardware and quantization -- Google\'s own figures for Gemma 4 E2B show ~7.6 tok/sec decode on a Raspberry Pi 5, while independent x86 CPU reports range 8-48 tok/sec depending on quantization level. On a GPU, the speed advantage narrows because GPU throughput is less constrained by model size. Check current benchmarks for your specific hardware rather than assuming a fixed multiplier.',
             },
           },
           {
@@ -236,7 +236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'What is the best small LLM for coding?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'For 4-6 GB RAM, the pick on this page for English reasoning and coding help is Phi-4 Mini 3.8B (`ollama run phi4-mini`). Models around 4B handle basic coding and code explanations; large-scale or nuanced code generation is noticeably weaker than with 7-9B models. For bigger tasks see [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding).',
+              text: 'For 6 GB RAM, the pick on this page for English reasoning and coding help is Phi-4 Mini 3.8B (`ollama run phi4-mini`). Models around 4B handle basic coding and code explanations; large-scale or nuanced code generation is noticeably weaker than with 7-9B models. For bigger tasks see [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding).',
             },
           },
           {
@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**8 GB RAM or more, want the best quality:** Qwen3.5 4B (`ollama run qwen3.5:4b`).',
             '**Want images and text in one model, and have 12 GB+:** Gemma 4 E4B (`ollama pull gemma4:e4b`).',
-            '**4-6 GB RAM, English reasoning or coding help:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
+            '**6 GB RAM, English reasoning or coding help:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
             '**4 GB RAM, or non-English text:** Qwen3.5 2B (`ollama run qwen3.5:2b`).',
             '**Under 3 GB RAM free, or a Raspberry Pi-class device:** Qwen3.5 0.8B (`ollama run qwen3.5:0.8b`), accepting its limits.',
           ],
@@ -348,7 +348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Phi-4 Mini 3.8B -- Lightest 4B-Class Model (2.5 GB)',
           content: [
             '**Microsoft Phi-4 Mini scores 67.3% on MMLU and 52.8% on MMLU-Pro per its model card, in a 2.5 GB download -- the smallest footprint of any 4B-class model here.** It is MIT-licensed, has a 128K context window, and was trained on curated synthetic data focused on reasoning.',
-            'It trails Qwen3.5 4B and Gemma 4 E4B on reasoning benchmarks (GPQA 25.2 vs 76.2 and 58.6), so choose it when memory is the constraint -- 4-6 GB machines -- or when you want the permissive MIT license.',
+            'It trails Qwen3.5 4B and Gemma 4 E4B on reasoning benchmarks (GPQA 25.2 vs 76.2 and 58.6), so choose it when memory is the constraint -- 6 GB machines -- or when you want the permissive MIT license.',
           ],
           rows: [
             { Spec: 'MMLU (5-shot)', Value: '67.3%' },
@@ -479,7 +479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'What Are the Common Mistakes When Running Small Local LLMs?',
           items: [
             '**Leaving thinking mode on for simple tasks:** Qwen3.5 models think by default, spending many extra tokens before answering. For chat and extraction on CPU, disable it (`--think=false` in Ollama) and keep it for math and logic.',
-            '**Using Q8_0 quantization instead of Q4_K_M:** Q8_0 requires nearly double the RAM of Q4_K_M for minimal quality improvement at small scale. On a 4 GB machine, Q8_0 can trigger swap and make inference several times slower. Use Q4_K_M as the default for small models.',
+            '**Using Q8_0 quantization instead of Q4_K_M:** Q8_0 requires roughly 1.7 times the RAM of Q4_K_M for minimal quality improvement at small scale. On a 4 GB machine, Q8_0 can trigger swap and make inference several times slower. Use Q4_K_M as the default for small models.',
             '**Running a base model instead of the instruct variant:** Base models are pre-fine-tuning checkpoints that predict the next token and do not follow instructions. Ask one "What is 2+2?" and it may continue the sentence as a quiz instead of answering "4". Use the default tags shown on this page, which are instruction-tuned.',
             '**Judging Gemma 4 by its "E2B/E4B" name:** The effective-parameter label understates the download. Gemma 4 E4B is 6.6-9.5 GB on Ollama; check the listed size before pulling it onto an 8 GB machine.',
             '**Expecting 7B-and-up quality from a small model:** Small models handle short, well-defined tasks. Long reasoning chains, long-form writing, and nuanced code generation are noticeably weaker than 7-9B models. If output quality is insufficient, move up to Qwen3.5 9B (6.6-7.6 GB on Ollama).',
@@ -488,8 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         quantizationGuide: {
           id: 'quantization-guide',
           title: 'Understanding Quantization: RAM vs Quality Trade-off',
-          image: '/images/small-local-llm-models-quantization-tradeoff-hero-en.webp',
-          imageCaption: 'Quantization trade-off, illustrated for a 3B-class model: Q4_K_M (2.5 GB, -0.5% quality) is the recommended default. Q8_0 uses 3.8 GB with no meaningful quality gain. Q3_K_M (1.8 GB, -1.8% loss) is for extreme RAM constraints.',
+          content: 'At about 4.9 bits per weight (Q4_K_M), a 3B model needs about 1.8 GB for its weights; Q8_0 (about 8.5 bits) needs about 3.2 GB and Q3_K_M (about 3.9 bits) about 1.5 GB. These are estimates from the formula, not measurements; context cache and runtime come on top. Q4_K_M is the recommended default.',
         },
         relatedReading: {
           id: 'related-reading',
@@ -511,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'What is the best small LLM to run locally?',
-              a: 'For most people with 8 GB of RAM or more, the best small local LLM in 2026 is Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): on Qwen\'s own model card it reports MMLU-Pro 79.1 and GPQA Diamond 76.2, ahead of Gemma 4 E4B (69.4 / 58.6) and Phi-4 Mini (52.8 / 25.2). On a 4 GB machine, step down to Qwen3.5 2B or Phi-4 Mini. These are vendor-reported figures with different evaluation setups, so treat the gaps as directional rather than exact.',
+              a: 'For most people with 8 GB of RAM or more, the best small local LLM in 2026 is Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): on Qwen\'s own model card it reports MMLU-Pro 79.1 and GPQA Diamond 76.2, ahead of Gemma 4 E4B (69.4 / 58.6) and Phi-4 Mini (52.8 / 25.2). On a 4 GB machine, step down to Qwen3.5 2B. These are vendor-reported figures with different evaluation setups, so treat the gaps as directional rather than exact.',
             },
             {
               q: 'What is the best 4B model?',
@@ -535,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'How much faster is a 2B model than a 7B model on the same hardware?',
-              a: 'Meaningfully faster on CPU, though the multiple depends heavily on hardware and quantization -- Google\'s own figures for Gemma 4 E2B show ~7.6 tok/sec decode on a Raspberry Pi 5, while independent x86 CPU reports range 8-48 tok/sec depending on quantization level. On a GPU, the speed advantage narrows because GPU throughput is less constrained by model size. Check current benchmarks for your specific hardware rather than assuming a fixed multiplier.',
+              a: 'By arithmetic, a 2B model at Q4_K_M has about 1.2 GB of weights against about 4.3 GB for a 7B, so where memory bandwidth is the limit it can be up to roughly 3.5 times faster (estimate, not measured). On CPU it is meaningfully faster, though the multiple depends heavily on hardware and quantization -- Google\'s own figures for Gemma 4 E2B show ~7.6 tok/sec decode on a Raspberry Pi 5, while independent x86 CPU reports range 8-48 tok/sec depending on quantization level. On a GPU, the speed advantage narrows because GPU throughput is less constrained by model size. Check current benchmarks for your specific hardware rather than assuming a fixed multiplier.',
             },
             {
               q: 'Do small models support function calling?',
@@ -567,7 +566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'What is the best small LLM for coding?',
-              a: 'For 4-6 GB RAM, the pick on this page for English reasoning and coding help is Phi-4 Mini 3.8B (`ollama run phi4-mini`). Models around 4B handle basic coding and code explanations; large-scale or nuanced code generation is noticeably weaker than with 7-9B models. For bigger tasks see [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding).',
+              a: 'For 6 GB RAM, the pick on this page for English reasoning and coding help is Phi-4 Mini 3.8B (`ollama run phi4-mini`). Models around 4B handle basic coding and code explanations; large-scale or nuanced code generation is noticeably weaker than with 7-9B models. For bigger tasks see [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding).',
             },
             {
               q: 'Is there a Qwen4 small model for 8 GB machines yet?',
@@ -678,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Cuál es el mejor LLM pequeño para ejecutar en local?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Para la mayoría de las personas con 8 GB de RAM o más, el mejor LLM local pequeño en 2026 es Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): en la ficha oficial de Qwen reporta MMLU-Pro 79.1 y GPQA Diamond 76.2, por delante de Gemma 4 E4B (69.4 / 58.6) y Phi-4 Mini (52.8 / 25.2). En un equipo de 4 GB, baja a Qwen3.5 2B o a Phi-4 Mini. Son cifras reportadas por los propios proveedores con configuraciones de evaluación distintas, así que toma las diferencias como orientativas y no como exactas.',
+              'text': 'Para la mayoría de las personas con 8 GB de RAM o más, el mejor LLM local pequeño en 2026 es Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): en la ficha oficial de Qwen reporta MMLU-Pro 79.1 y GPQA Diamond 76.2, por delante de Gemma 4 E4B (69.4 / 58.6) y Phi-4 Mini (52.8 / 25.2). En un equipo de 4 GB, baja a Qwen3.5 2B. Son cifras reportadas por los propios proveedores con configuraciones de evaluación distintas, así que toma las diferencias como orientativas y no como exactas.',
             },
           },
           {
@@ -726,7 +725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Cuánto más rápido es un modelo de 2B que uno de 7B con el mismo hardware?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Notablemente más rápido en CPU, aunque la proporción depende mucho del hardware y de la cuantización: las cifras de Google para Gemma 4 E2B muestran ~7.6 tok/seg de decodificación en una Raspberry Pi 5, mientras que los informes independientes en CPU x86 van de 8 a 48 tok/seg según el nivel de cuantización. En una GPU, la ventaja de velocidad se reduce porque el rendimiento de la GPU depende menos del tamaño del modelo. Consulta benchmarks actuales para tu hardware concreto en lugar de asumir un multiplicador fijo.',
+              'text': 'Por cálculo, un modelo 2B en Q4_K_M tiene unos 1.2 GB de pesos frente a unos 4.3 GB de uno de 7B, así que cuando el límite es el ancho de banda de memoria puede ser hasta unas 3,5 veces más rápido (estimación, no medición). En CPU es notablemente más rápido, aunque la proporción depende mucho del hardware y de la cuantización: las cifras de Google para Gemma 4 E2B muestran ~7.6 tok/seg de decodificación en una Raspberry Pi 5, mientras que los informes independientes en CPU x86 van de 8 a 48 tok/seg según el nivel de cuantización. En una GPU, la ventaja de velocidad se reduce porque el rendimiento de la GPU depende menos del tamaño del modelo. Consulta benchmarks actuales para tu hardware concreto en lugar de asumir un multiplicador fijo.',
             },
           },
           {
@@ -790,7 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '¿Cuál es el mejor LLM pequeño para programar?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Para 4-6 GB de RAM, la elección de esta página para razonamiento en inglés y ayuda con código es Phi-4 Mini 3.8B (`ollama run phi4-mini`). Los modelos de unos 4B sirven para código básico y para explicar fragmentos; la generación de código extensa o matizada es claramente más débil que con modelos de 7-9B. Para tareas mayores, consulta [los mejores LLM locales para programar](/es/local-llms/best-local-llms-for-coding).',
+              text: 'Para 6 GB de RAM, la elección de esta página para razonamiento en inglés y ayuda con código es Phi-4 Mini 3.8B (`ollama run phi4-mini`). Los modelos de unos 4B sirven para código básico y para explicar fragmentos; la generación de código extensa o matizada es claramente más débil que con modelos de 7-9B. Para tareas mayores, consulta [los mejores LLM locales para programar](/es/local-llms/best-local-llms-for-coding).',
             },
           },
           {
@@ -856,7 +855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**8 GB de RAM o más y quieres la mejor calidad:** Qwen3.5 4B (`ollama run qwen3.5:4b`).',
             '**Quieres imágenes y texto en un solo modelo y tienes 12 GB o más:** Gemma 4 E4B (`ollama pull gemma4:e4b`).',
-            '**4-6 GB de RAM, ayuda con razonamiento o código en inglés:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
+            '**6 GB de RAM, ayuda con razonamiento o código en inglés:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
             '**4 GB de RAM, o texto en otros idiomas:** Qwen3.5 2B (`ollama run qwen3.5:2b`).',
             '**Menos de 3 GB de RAM libres, o un dispositivo del tipo Raspberry Pi:** Qwen3.5 0.8B (`ollama run qwen3.5:0.8b`), asumiendo sus límites.',
           ],
@@ -902,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Phi-4 Mini 3.8B -- El modelo más ligero de la clase 4B (2.5 GB)',
           content: [
             '**Microsoft Phi-4 Mini obtiene 67.3% en MMLU y 52.8% en MMLU-Pro según su ficha del modelo, en una descarga de 2.5 GB: la huella más pequeña de todos los modelos de la clase 4B de esta lista.** Tiene licencia MIT, una ventana de contexto de 128K y fue entrenado con datos sintéticos seleccionados y centrados en el razonamiento.',
-            'Queda por detrás de Qwen3.5 4B y Gemma 4 E4B en los benchmarks de razonamiento (GPQA 25.2 frente a 76.2 y 58.6), así que elígelo cuando la memoria sea la limitación (equipos de 4-6 GB) o cuando quieras la licencia permisiva MIT.',
+            'Queda por detrás de Qwen3.5 4B y Gemma 4 E4B en los benchmarks de razonamiento (GPQA 25.2 frente a 76.2 y 58.6), así que elígelo cuando la memoria sea la limitación (equipos de 6 GB) o cuando quieras la licencia permisiva MIT.',
           ],
           rows: [
             { 'Especificación': 'MMLU (5-shot)', 'Valor': '67.3%' },
@@ -991,7 +990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '¿Cuáles son los errores comunes al ejecutar LLM locales pequeños?',
           items: [
             '**Dejar el modo de razonamiento activado en tareas simples:** los modelos Qwen3.5 razonan por defecto y gastan muchos tokens extra antes de responder. Para chat y extracción en CPU, desactívalo (`--think=false` en Ollama) y resérvalo para matemáticas y lógica.',
-            '**Usar la cuantización Q8_0 en lugar de Q4_K_M:** Q8_0 requiere casi el doble de RAM que Q4_K_M para una mejora de calidad mínima a escala pequeña. En un equipo de 4 GB, Q8_0 puede provocar swap y hacer la inferencia varias veces más lenta. Usa Q4_K_M como valor predeterminado para los modelos pequeños.',
+            '**Usar la cuantización Q8_0 en lugar de Q4_K_M:** Q8_0 requiere unas 1,7 veces la RAM de Q4_K_M para una mejora de calidad mínima a escala pequeña. En un equipo de 4 GB, Q8_0 puede provocar swap y hacer la inferencia varias veces más lenta. Usa Q4_K_M como valor predeterminado para los modelos pequeños.',
             '**Ejecutar un modelo base en lugar de la variante instruct:** los modelos base son checkpoints previos al fine-tuning que predicen el siguiente token y no siguen instrucciones. Si le preguntas "¿Cuánto es 2+2?", puede continuar la frase como un cuestionario en lugar de responder "4". Usa las etiquetas predeterminadas que se muestran en esta página, que están ajustadas para instrucciones.',
             '**Juzgar Gemma 4 por su nombre "E2B/E4B":** la etiqueta de parámetros efectivos subestima la descarga. Gemma 4 E4B ocupa 6.6-9.5 GB en Ollama; revisa el tamaño listado antes de descargarlo en un equipo de 8 GB.',
             '**Esperar la calidad de un modelo de 7B o más de uno pequeño:** los modelos pequeños manejan tareas cortas y bien definidas. Las cadenas largas de razonamiento, la redacción extensa y la generación de código matizada son notablemente más débiles que en los modelos de 7-9B. Si la calidad de la salida no es suficiente, sube a Qwen3.5 9B (6.6-7.6 GB en Ollama).',
@@ -1000,8 +999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         quantizationGuide: {
           id: 'quantization-guide',
           title: 'Entendiendo la cuantización: equilibrio entre RAM y calidad',
-          image: '/images/small-local-llm-models-quantization-tradeoff-hero-es.webp',
-          imageCaption: 'Equilibrio de cuantización, ilustrado para un modelo de clase 3B: Q4_K_M (2.5 GB, -0.5% de calidad) es el valor predeterminado recomendado. Q8_0 usa 3.8 GB sin una mejora de calidad significativa. Q3_K_M (1.8 GB, -1.8% de pérdida) es para restricciones extremas de RAM.',
+          content: 'Con unos 4.9 bits por peso (Q4_K_M), un modelo de 3B necesita unos 1.8 GB para sus pesos; Q8_0 (unos 8.5 bits) necesita unos 3.2 GB y Q3_K_M (unos 3.9 bits) unos 1.5 GB. Son estimaciones calculadas con la fórmula, no mediciones; la caché de contexto y el entorno de ejecución se suman aparte. Q4_K_M es la opción recomendada por defecto.',
         },
         relatedReading: {
           id: 'related-reading',
@@ -1023,7 +1021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: '¿Cuál es el mejor LLM pequeño para ejecutar en local?',
-              a: 'Para la mayoría de las personas con 8 GB de RAM o más, el mejor LLM local pequeño en 2026 es Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): en la ficha oficial de Qwen reporta MMLU-Pro 79.1 y GPQA Diamond 76.2, por delante de Gemma 4 E4B (69.4 / 58.6) y Phi-4 Mini (52.8 / 25.2). En un equipo de 4 GB, baja a Qwen3.5 2B o a Phi-4 Mini. Son cifras reportadas por los propios proveedores con configuraciones de evaluación distintas, así que toma las diferencias como orientativas y no como exactas.',
+              a: 'Para la mayoría de las personas con 8 GB de RAM o más, el mejor LLM local pequeño en 2026 es Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): en la ficha oficial de Qwen reporta MMLU-Pro 79.1 y GPQA Diamond 76.2, por delante de Gemma 4 E4B (69.4 / 58.6) y Phi-4 Mini (52.8 / 25.2). En un equipo de 4 GB, baja a Qwen3.5 2B. Son cifras reportadas por los propios proveedores con configuraciones de evaluación distintas, así que toma las diferencias como orientativas y no como exactas.',
             },
             {
               q: '¿Cuál es el mejor modelo de 4B?',
@@ -1047,7 +1045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '¿Cuánto más rápido es un modelo de 2B que uno de 7B con el mismo hardware?',
-              a: 'Notablemente más rápido en CPU, aunque la proporción depende mucho del hardware y de la cuantización: las cifras de Google para Gemma 4 E2B muestran ~7.6 tok/seg de decodificación en una Raspberry Pi 5, mientras que los informes independientes en CPU x86 van de 8 a 48 tok/seg según el nivel de cuantización. En una GPU, la ventaja de velocidad se reduce porque el rendimiento de la GPU depende menos del tamaño del modelo. Consulta benchmarks actuales para tu hardware concreto en lugar de asumir un multiplicador fijo.',
+              a: 'Por cálculo, un modelo 2B en Q4_K_M tiene unos 1.2 GB de pesos frente a unos 4.3 GB de uno de 7B, así que cuando el límite es el ancho de banda de memoria puede ser hasta unas 3,5 veces más rápido (estimación, no medición). En CPU es notablemente más rápido, aunque la proporción depende mucho del hardware y de la cuantización: las cifras de Google para Gemma 4 E2B muestran ~7.6 tok/seg de decodificación en una Raspberry Pi 5, mientras que los informes independientes en CPU x86 van de 8 a 48 tok/seg según el nivel de cuantización. En una GPU, la ventaja de velocidad se reduce porque el rendimiento de la GPU depende menos del tamaño del modelo. Consulta benchmarks actuales para tu hardware concreto en lugar de asumir un multiplicador fijo.',
             },
             {
               q: '¿Los modelos pequeños admiten llamadas a funciones?',
@@ -1079,7 +1077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '¿Cuál es el mejor LLM pequeño para programar?',
-              a: 'Para 4-6 GB de RAM, la elección de esta página para razonamiento en inglés y ayuda con código es Phi-4 Mini 3.8B (`ollama run phi4-mini`). Los modelos de unos 4B sirven para código básico y para explicar fragmentos; la generación de código extensa o matizada es claramente más débil que con modelos de 7-9B. Para tareas mayores, consulta [los mejores LLM locales para programar](/es/local-llms/best-local-llms-for-coding).',
+              a: 'Para 6 GB de RAM, la elección de esta página para razonamiento en inglés y ayuda con código es Phi-4 Mini 3.8B (`ollama run phi4-mini`). Los modelos de unos 4B sirven para código básico y para explicar fragmentos; la generación de código extensa o matizada es claramente más débil que con modelos de 7-9B. Para tareas mayores, consulta [los mejores LLM locales para programar](/es/local-llms/best-local-llms-for-coding).',
             },
             {
               q: '¿Existe ya un modelo pequeño de Qwen4 para equipos de 8 GB?',
@@ -1192,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'ما أفضل نموذج LLM صغير للتشغيل محليًا؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'لمعظم المستخدمين الذين تبلغ ذاكرتهم RAM سعة 8 GB أو أكثر، أفضل نموذج LLM محلي صغير في 2026 هو Qwen3.5 4B (Apache 2.0، `ollama run qwen3.5:4b`): فبحسب بطاقة النموذج الرسمية من Qwen يسجّل MMLU-Pro 79.1 وGPQA Diamond 76.2، متقدمًا على Gemma 4 E4B (69.4 / 58.6) وPhi-4 Mini (52.8 / 25.2). وعلى جهاز بذاكرة 4 GB انتقل إلى Qwen3.5 2B أو Phi-4 Mini. هذه أرقام مُبلَّغ عنها من الجهات المطوّرة وبإعدادات تقييم مختلفة، لذا اعتبر الفروق استرشادية لا دقيقة.',
+              'text': 'لمعظم المستخدمين الذين تبلغ ذاكرتهم RAM سعة 8 GB أو أكثر، أفضل نموذج LLM محلي صغير في 2026 هو Qwen3.5 4B (Apache 2.0، `ollama run qwen3.5:4b`): فبحسب بطاقة النموذج الرسمية من Qwen يسجّل MMLU-Pro 79.1 وGPQA Diamond 76.2، متقدمًا على Gemma 4 E4B (69.4 / 58.6) وPhi-4 Mini (52.8 / 25.2). وعلى جهاز بذاكرة 4 GB انتقل إلى Qwen3.5 2B. هذه أرقام مُبلَّغ عنها من الجهات المطوّرة وبإعدادات تقييم مختلفة، لذا اعتبر الفروق استرشادية لا دقيقة.',
             },
           },
           {
@@ -1240,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'كم أسرع نموذج 2B من نموذج 7B على العتاد نفسه؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'أسرع بشكل ملحوظ على CPU، لكن النسبة تعتمد بشدة على العتاد والتكميم -- فأرقام Google نفسها لـ Gemma 4 E2B تُظهر نحو 7.6 tok/ثانية (فك الترميز) على Raspberry Pi 5، بينما تتراوح تقارير مستقلة على معالجات x86 بين 8 و48 tok/ثانية بحسب مستوى التكميم. وعلى GPU يتقلّص فارق السرعة لأن أداء GPU أقل تقييدًا بحجم النموذج. راجع اختبارات الأداء الحالية لعتادك تحديدًا بدلًا من افتراض مضاعف ثابت.',
+              'text': 'حسابيًا، تبلغ أوزان نموذج 2B بصيغة Q4_K_M نحو 1.2 GB مقابل نحو 4.3 GB لنموذج 7B، لذا حين يكون عرض نطاق الذاكرة هو القيد قد يكون أسرع بما يصل إلى نحو 3.5 مرات (تقدير وليس قياسًا). أسرع بشكل ملحوظ على CPU، لكن النسبة تعتمد بشدة على العتاد والتكميم -- فأرقام Google نفسها لـ Gemma 4 E2B تُظهر نحو 7.6 tok/ثانية (فك الترميز) على Raspberry Pi 5، بينما تتراوح تقارير مستقلة على معالجات x86 بين 8 و48 tok/ثانية بحسب مستوى التكميم. وعلى GPU يتقلّص فارق السرعة لأن أداء GPU أقل تقييدًا بحجم النموذج. راجع اختبارات الأداء الحالية لعتادك تحديدًا بدلًا من افتراض مضاعف ثابت.',
             },
           },
           {
@@ -1304,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'ما أفضل نموذج لغوي صغير للبرمجة؟',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'لذاكرة 4-6 GB، اختيار هذه الصفحة للاستدلال بالإنجليزية والمساعدة في البرمجة هو Phi-4 Mini 3.8B (`ollama run phi4-mini`). تتولى النماذج بحجم 4B تقريباً البرمجة الأساسية وشرح المقاطع البرمجية، أما توليد الشيفرة الواسع أو الدقيق فأضعف بوضوح من نماذج 7-9B. للمهام الأكبر راجع [أفضل النماذج المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding).',
+              text: 'لذاكرة 6 GB، اختيار هذه الصفحة للاستدلال بالإنجليزية والمساعدة في البرمجة هو Phi-4 Mini 3.8B (`ollama run phi4-mini`). تتولى النماذج بحجم 4B تقريباً البرمجة الأساسية وشرح المقاطع البرمجية، أما توليد الشيفرة الواسع أو الدقيق فأضعف بوضوح من نماذج 7-9B. للمهام الأكبر راجع [أفضل النماذج المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding).',
             },
           },
           {
@@ -1364,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**8 GB RAM أو أكثر وتريد أفضل جودة:** Qwen3.5 4B (`ollama run qwen3.5:4b`).',
             '**تريد الصور والنص في نموذج واحد ولديك 12 GB أو أكثر:** Gemma 4 E4B (`ollama pull gemma4:e4b`).',
-            '**4-6 GB RAM ومساعدة في الاستدلال أو البرمجة بالإنجليزية:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
+            '**6 GB RAM ومساعدة في الاستدلال أو البرمجة بالإنجليزية:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
             '**4 GB RAM، أو نصوص بغير الإنجليزية:** Qwen3.5 2B (`ollama run qwen3.5:2b`).',
             '**أقل من 3 GB RAM متاحة، أو جهاز من فئة Raspberry Pi:** Qwen3.5 0.8B (`ollama run qwen3.5:0.8b`) مع قبول حدوده.',
           ],
@@ -1410,7 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Phi-4 Mini 3.8B -- الأخف في فئة 4B (2.5 GB)',
           content: [
             '**يسجّل Microsoft Phi-4 Mini نسبة 67.3% في MMLU و52.8% في MMLU-Pro بحسب بطاقة نموذجه، في تنزيل بحجم 2.5 GB -- أصغر بصمة بين نماذج فئة 4B هنا.** ترخيصه MIT، وله نافذة سياق 128K، وقد دُرِّب على بيانات اصطناعية منتقاة تركّز على الاستدلال.',
-            'يتأخر عن Qwen3.5 4B وGemma 4 E4B في معايير الاستدلال (GPQA 25.2 مقابل 76.2 و58.6)، لذا اخترْه عندما تكون الذاكرة هي القيد -- أجهزة 4-6 GB -- أو عندما تريد ترخيص MIT المتساهل.',
+            'يتأخر عن Qwen3.5 4B وGemma 4 E4B في معايير الاستدلال (GPQA 25.2 مقابل 76.2 و58.6)، لذا اخترْه عندما تكون الذاكرة هي القيد -- أجهزة 6 GB -- أو عندما تريد ترخيص MIT المتساهل.',
           ],
           rows: [
             { 'المواصفة': 'MMLU (5-shot)', 'القيمة': '67.3%' },
@@ -1499,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'ما هي الأخطاء الشائعة عند تشغيل نماذج LLM المحلية الصغيرة؟',
           items: [
             '**ترك وضع التفكير مفعّلًا للمهام البسيطة:** تفكّر نماذج Qwen3.5 افتراضيًا، فتستهلك token إضافية كثيرة قبل الإجابة. للدردشة والاستخراج على CPU، أوقفه (`--think=false` في Ollama) واحتفظ به للرياضيات والمنطق.',
-            '**استخدام تكميم Q8_0 بدلًا من Q4_K_M:** يتطلب Q8_0 ضعف RAM تقريبًا مقارنة بـ Q4_K_M مع تحسّن جودة ضئيل على النطاق الصغير. وعلى جهاز بذاكرة 4 GB قد يُفعّل Q8_0 استخدام swap ويجعل الاستدلال أبطأ بعدة أضعاف. استخدم Q4_K_M كقيمة افتراضية للنماذج الصغيرة.',
+            '**استخدام تكميم Q8_0 بدلًا من Q4_K_M:** يتطلب Q8_0 نحو 1.7 ضعف RAM مقارنة بـ Q4_K_M مع تحسّن جودة ضئيل على النطاق الصغير. وعلى جهاز بذاكرة 4 GB قد يُفعّل Q8_0 استخدام swap ويجعل الاستدلال أبطأ بعدة أضعاف. استخدم Q4_K_M كقيمة افتراضية للنماذج الصغيرة.',
             '**تشغيل نموذج أساسي بدلًا من نسخة instruct:** النماذج الأساسية نقاط تحقق قبل الضبط الدقيق، تتنبأ بالـ token التالي ولا تتبع التعليمات. اسأل أحدها "كم 2+2؟" وقد يكمل الجملة كاختبار بدلًا من الإجابة بـ "4". استخدم الوسوم الافتراضية الموضحة في هذه الصفحة، فهي مضبوطة على التعليمات.',
             '**الحكم على Gemma 4 من اسمه "E2B/E4B":** تسمية المعاملات الفعّالة تقلّل من حجم التنزيل الحقيقي. يبلغ Gemma 4 E4B ما بين 6.6 و9.5 GB على Ollama؛ تحقق من الحجم المُدرج قبل سحبه على جهاز بذاكرة 8 GB.',
             '**توقّع جودة نموذج 7B فما فوق من نموذج صغير:** تتعامل النماذج الصغيرة مع المهام القصيرة المحددة جيدًا. أما سلاسل الاستدلال الطويلة والكتابة المطوّلة وتوليد الشيفرة الدقيق فهي أضعف بوضوح من نماذج 7-9B. إذا كانت جودة المخرجات غير كافية، فانتقل إلى Qwen3.5 9B (6.6-7.6 GB على Ollama).',
@@ -1508,8 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         quantizationGuide: {
           id: 'quantization-guide',
           title: 'فهم التكميم: الموازنة بين RAM والجودة',
-          image: '/images/small-local-llm-models-quantization-tradeoff-hero-ar.webp',
-          imageCaption: 'موازنة التكميم، موضَّحة لنموذج من فئة 3B: Q4_K_M (2.5 GB، -0.5% جودة) هو الافتراضي الموصى به. يستخدم Q8_0 مساحة 3.8 GB دون مكسب ملموس في الجودة. Q3_K_M (1.8 GB، -1.8% فقدان) لقيود RAM القصوى.',
+          content: 'بنحو 4.9 بت لكل وزن (Q4_K_M) يحتاج نموذج 3B إلى نحو 1.8 GB لأوزانه؛ ويحتاج Q8_0 (نحو 8.5 بت) إلى نحو 3.2 GB، وQ3_K_M (نحو 3.9 بت) إلى نحو 1.5 GB. هذه تقديرات محسوبة بالمعادلة وليست قياسات، ويُضاف إليها كاش السياق وبيئة التشغيل. Q4_K_M هو الخيار الافتراضي الموصى به.',
         },
         relatedReading: {
           id: 'related-reading',
@@ -1531,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'ما أفضل نموذج LLM صغير للتشغيل محليًا؟',
-              a: 'لمعظم المستخدمين الذين تبلغ ذاكرتهم RAM سعة 8 GB أو أكثر، أفضل نموذج LLM محلي صغير في 2026 هو Qwen3.5 4B (Apache 2.0، `ollama run qwen3.5:4b`): فبحسب بطاقة النموذج الرسمية من Qwen يسجّل MMLU-Pro 79.1 وGPQA Diamond 76.2، متقدمًا على Gemma 4 E4B (69.4 / 58.6) وPhi-4 Mini (52.8 / 25.2). وعلى جهاز بذاكرة 4 GB انتقل إلى Qwen3.5 2B أو Phi-4 Mini. هذه أرقام مُبلَّغ عنها من الجهات المطوّرة وبإعدادات تقييم مختلفة، لذا اعتبر الفروق استرشادية لا دقيقة.',
+              a: 'لمعظم المستخدمين الذين تبلغ ذاكرتهم RAM سعة 8 GB أو أكثر، أفضل نموذج LLM محلي صغير في 2026 هو Qwen3.5 4B (Apache 2.0، `ollama run qwen3.5:4b`): فبحسب بطاقة النموذج الرسمية من Qwen يسجّل MMLU-Pro 79.1 وGPQA Diamond 76.2، متقدمًا على Gemma 4 E4B (69.4 / 58.6) وPhi-4 Mini (52.8 / 25.2). وعلى جهاز بذاكرة 4 GB انتقل إلى Qwen3.5 2B. هذه أرقام مُبلَّغ عنها من الجهات المطوّرة وبإعدادات تقييم مختلفة، لذا اعتبر الفروق استرشادية لا دقيقة.',
             },
             {
               q: 'ما أفضل نموذج 4B؟',
@@ -1555,7 +1552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'كم أسرع نموذج 2B من نموذج 7B على العتاد نفسه؟',
-              a: 'أسرع بشكل ملحوظ على CPU، لكن النسبة تعتمد بشدة على العتاد والتكميم -- فأرقام Google نفسها لـ Gemma 4 E2B تُظهر نحو 7.6 tok/ثانية (فك الترميز) على Raspberry Pi 5، بينما تتراوح تقارير مستقلة على معالجات x86 بين 8 و48 tok/ثانية بحسب مستوى التكميم. وعلى GPU يتقلّص فارق السرعة لأن أداء GPU أقل تقييدًا بحجم النموذج. راجع اختبارات الأداء الحالية لعتادك تحديدًا بدلًا من افتراض مضاعف ثابت.',
+              a: 'حسابيًا، تبلغ أوزان نموذج 2B بصيغة Q4_K_M نحو 1.2 GB مقابل نحو 4.3 GB لنموذج 7B، لذا حين يكون عرض نطاق الذاكرة هو القيد قد يكون أسرع بما يصل إلى نحو 3.5 مرات (تقدير وليس قياسًا). أسرع بشكل ملحوظ على CPU، لكن النسبة تعتمد بشدة على العتاد والتكميم -- فأرقام Google نفسها لـ Gemma 4 E2B تُظهر نحو 7.6 tok/ثانية (فك الترميز) على Raspberry Pi 5، بينما تتراوح تقارير مستقلة على معالجات x86 بين 8 و48 tok/ثانية بحسب مستوى التكميم. وعلى GPU يتقلّص فارق السرعة لأن أداء GPU أقل تقييدًا بحجم النموذج. راجع اختبارات الأداء الحالية لعتادك تحديدًا بدلًا من افتراض مضاعف ثابت.',
             },
             {
               q: 'هل تدعم النماذج الصغيرة استدعاء الدوال؟',
@@ -1587,7 +1584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'ما أفضل نموذج لغوي صغير للبرمجة؟',
-              a: 'لذاكرة 4-6 GB، اختيار هذه الصفحة للاستدلال بالإنجليزية والمساعدة في البرمجة هو Phi-4 Mini 3.8B (`ollama run phi4-mini`). تتولى النماذج بحجم 4B تقريباً البرمجة الأساسية وشرح المقاطع البرمجية، أما توليد الشيفرة الواسع أو الدقيق فأضعف بوضوح من نماذج 7-9B. للمهام الأكبر راجع [أفضل النماذج المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding).',
+              a: 'لذاكرة 6 GB، اختيار هذه الصفحة للاستدلال بالإنجليزية والمساعدة في البرمجة هو Phi-4 Mini 3.8B (`ollama run phi4-mini`). تتولى النماذج بحجم 4B تقريباً البرمجة الأساسية وشرح المقاطع البرمجية، أما توليد الشيفرة الواسع أو الدقيق فأضعف بوضوح من نماذج 7-9B. للمهام الأكبر راجع [أفضل النماذج المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding).',
             },
             {
               q: 'هل يوجد نموذج Qwen4 صغير لأجهزة 8 GB حتى الآن؟',
@@ -1698,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Qual é o melhor LLM pequeno para rodar localmente?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Para a maioria das pessoas com 8 GB de RAM ou mais, o melhor LLM local pequeno em 2026 é o Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): na própria ficha do modelo da Qwen, ele informa MMLU-Pro 79,1 e GPQA Diamond 76,2, à frente do Gemma 4 E4B (69,4 / 58,6) e do Phi-4 Mini (52,8 / 25,2). Em uma máquina de 4 GB, desça para o Qwen3.5 2B ou o Phi-4 Mini. São números informados pelos fabricantes, com configurações de avaliação diferentes, então trate as diferenças como indicativas, não exatas.',
+              'text': 'Para a maioria das pessoas com 8 GB de RAM ou mais, o melhor LLM local pequeno em 2026 é o Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): na própria ficha do modelo da Qwen, ele informa MMLU-Pro 79,1 e GPQA Diamond 76,2, à frente do Gemma 4 E4B (69,4 / 58,6) e do Phi-4 Mini (52,8 / 25,2). Em uma máquina de 4 GB, desça para o Qwen3.5 2B. São números informados pelos fabricantes, com configurações de avaliação diferentes, então trate as diferenças como indicativas, não exatas.',
             },
           },
           {
@@ -1746,7 +1743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Quanto mais rápido é um modelo 2B que um modelo 7B no mesmo hardware?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Bem mais rápido na CPU, embora o múltiplo dependa muito do hardware e da quantização -- os números do próprio Google para o Gemma 4 E2B mostram ~7,6 tok/seg de decodificação em um Raspberry Pi 5, enquanto relatos independentes em CPUs x86 variam de 8 a 48 tok/seg conforme o nível de quantização. Em uma GPU, a vantagem de velocidade diminui porque a vazão da GPU é menos limitada pelo tamanho do modelo. Consulte benchmarks atuais para o seu hardware em vez de presumir um múltiplo fixo.',
+              'text': 'Pela conta, um modelo 2B em Q4_K_M tem cerca de 1,2 GB de pesos contra cerca de 4,3 GB de um 7B; quando o limite é a largura de banda da memória, ele pode ser até cerca de 3,5 vezes mais rápido (estimativa, não medição). Bem mais rápido na CPU, embora o múltiplo dependa muito do hardware e da quantização -- os números do próprio Google para o Gemma 4 E2B mostram ~7,6 tok/seg de decodificação em um Raspberry Pi 5, enquanto relatos independentes em CPUs x86 variam de 8 a 48 tok/seg conforme o nível de quantização. Em uma GPU, a vantagem de velocidade diminui porque a vazão da GPU é menos limitada pelo tamanho do modelo. Consulte benchmarks atuais para o seu hardware em vez de presumir um múltiplo fixo.',
             },
           },
           {
@@ -1810,7 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Qual é o melhor LLM pequeno para programação?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Para 4-6 GB de RAM, a escolha desta página para raciocínio em inglês e ajuda com código é o Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelos de cerca de 4B dão conta de código básico e de explicar trechos; a geração de código extensa ou sutil é visivelmente mais fraca do que com modelos de 7-9B. Para tarefas maiores, veja [os melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding).',
+              text: 'Para 6 GB de RAM, a escolha desta página para raciocínio em inglês e ajuda com código é o Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelos de cerca de 4B dão conta de código básico e de explicar trechos; a geração de código extensa ou sutil é visivelmente mais fraca do que com modelos de 7-9B. Para tarefas maiores, veja [os melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding).',
             },
           },
           {
@@ -1876,7 +1873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**8 GB de RAM ou mais, quer a melhor qualidade:** Qwen3.5 4B (`ollama run qwen3.5:4b`).',
             '**Quer imagens e texto em um só modelo e tem 12 GB ou mais:** Gemma 4 E4B (`ollama pull gemma4:e4b`).',
-            '**4-6 GB de RAM, ajuda com raciocínio em inglês ou código:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
+            '**6 GB de RAM, ajuda com raciocínio em inglês ou código:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
             '**4 GB de RAM, ou texto em outros idiomas:** Qwen3.5 2B (`ollama run qwen3.5:2b`).',
             '**Menos de 3 GB de RAM livres, ou um dispositivo da classe Raspberry Pi:** Qwen3.5 0.8B (`ollama run qwen3.5:0.8b`), aceitando as limitações.',
           ],
@@ -1922,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Phi-4 Mini 3.8B -- Modelo mais leve da classe 4B (2,5 GB)',
           content: [
             '**O Microsoft Phi-4 Mini obtém 67,3% no MMLU e 52,8% no MMLU-Pro segundo a ficha do modelo, em um download de 2,5 GB -- a menor pegada entre os modelos da classe 4B aqui.** Tem licença MIT, janela de contexto de 128K e foi treinado com dados sintéticos curados, com foco em raciocínio.',
-            'Ele fica atrás do Qwen3.5 4B e do Gemma 4 E4B nos benchmarks de raciocínio (GPQA 25,2 vs 76,2 e 58,6), então escolha-o quando a memória for a restrição -- máquinas de 4-6 GB -- ou quando quiser a licença permissiva MIT.',
+            'Ele fica atrás do Qwen3.5 4B e do Gemma 4 E4B nos benchmarks de raciocínio (GPQA 25,2 vs 76,2 e 58,6), então escolha-o quando a memória for a restrição -- máquinas de 6 GB -- ou quando quiser a licença permissiva MIT.',
           ],
           rows: [
             { 'Especificação': 'MMLU (5-shot)', 'Valor': '67,3%' },
@@ -2053,7 +2050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Quais são os erros comuns ao rodar LLMs locais pequenos?',
           items: [
             '**Deixar o modo de raciocínio ligado em tarefas simples:** Os modelos Qwen3.5 raciocinam por padrão e gastam muitos tokens extras antes de responder. Para chat e extração na CPU, desative-o (`--think=false` no Ollama) e reserve-o para matemática e lógica.',
-            '**Usar quantização Q8_0 em vez de Q4_K_M:** O Q8_0 exige quase o dobro de RAM do Q4_K_M para uma melhora mínima de qualidade em pequena escala. Em uma máquina de 4 GB, o Q8_0 pode acionar o uso de swap e deixar a inferência várias vezes mais lenta. Use o Q4_K_M como padrão para modelos pequenos.',
+            '**Usar quantização Q8_0 em vez de Q4_K_M:** O Q8_0 exige cerca de 1,7 vez a RAM do Q4_K_M para uma melhora mínima de qualidade em pequena escala. Em uma máquina de 4 GB, o Q8_0 pode acionar o uso de swap e deixar a inferência várias vezes mais lenta. Use o Q4_K_M como padrão para modelos pequenos.',
             '**Rodar um modelo base em vez da variante instruct:** Os modelos base são checkpoints anteriores ao fine-tuning, que preveem o próximo token e não seguem instruções. Pergunte "Quanto é 2+2?" a um deles e ele pode continuar a frase como um quiz em vez de responder "4". Use as tags padrão mostradas nesta página, que são ajustadas para instruções.',
             '**Julgar o Gemma 4 pelo nome "E2B/E4B":** O rótulo de parâmetros efetivos subestima o download. O Gemma 4 E4B tem 6,6-9,5 GB no Ollama; confira o tamanho listado antes de baixá-lo em uma máquina de 8 GB.',
             '**Esperar qualidade de modelo 7B ou maior de um modelo pequeno:** Os modelos pequenos dão conta de tarefas curtas e bem definidas. Cadeias longas de raciocínio, redação longa e geração de código sofisticado são nitidamente mais fracas que nos modelos de 7-9B. Se a qualidade da saída for insuficiente, suba para o Qwen3.5 9B (6,6-7,6 GB no Ollama).',
@@ -2062,8 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         quantizationGuide: {
           id: 'quantization-guide',
           title: 'Entendendo a quantização: equilíbrio entre RAM e qualidade',
-          image: '/images/small-local-llm-models-quantization-tradeoff-hero-pt.webp',
-          imageCaption: 'Equilíbrio de quantização, ilustrado para um modelo da classe 3B: Q4_K_M (2,5 GB, -0,5% de qualidade) é o padrão recomendado. O Q8_0 usa 3,8 GB sem ganho de qualidade relevante. O Q3_K_M (1,8 GB, -1,8% de perda) serve para restrições extremas de RAM.',
+          content: 'Com cerca de 4,9 bits por peso (Q4_K_M), um modelo 3B precisa de cerca de 1,8 GB para os pesos; o Q8_0 (cerca de 8,5 bits) precisa de cerca de 3,2 GB e o Q3_K_M (cerca de 3,9 bits), de cerca de 1,5 GB. São estimativas calculadas pela fórmula, não medições; o cache de contexto e o ambiente de execução entram por fora. Q4_K_M é o padrão recomendado.',
         },
         relatedReading: {
           id: 'related-reading',
@@ -2083,13 +2079,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: 'Perguntas comuns sobre os modelos LLM locais pequenos',
           faqs: [
-            { q: 'Qual é o melhor LLM pequeno para rodar localmente?', a: 'Para a maioria das pessoas com 8 GB de RAM ou mais, o melhor LLM local pequeno em 2026 é o Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): na própria ficha do modelo da Qwen, ele informa MMLU-Pro 79,1 e GPQA Diamond 76,2, à frente do Gemma 4 E4B (69,4 / 58,6) e do Phi-4 Mini (52,8 / 25,2). Em uma máquina de 4 GB, desça para o Qwen3.5 2B ou o Phi-4 Mini. São números informados pelos fabricantes, com configurações de avaliação diferentes, então trate as diferenças como indicativas, não exatas.' },
+            { q: 'Qual é o melhor LLM pequeno para rodar localmente?', a: 'Para a maioria das pessoas com 8 GB de RAM ou mais, o melhor LLM local pequeno em 2026 é o Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): na própria ficha do modelo da Qwen, ele informa MMLU-Pro 79,1 e GPQA Diamond 76,2, à frente do Gemma 4 E4B (69,4 / 58,6) e do Phi-4 Mini (52,8 / 25,2). Em uma máquina de 4 GB, desça para o Qwen3.5 2B. São números informados pelos fabricantes, com configurações de avaliação diferentes, então trate as diferenças como indicativas, não exatas.' },
             { q: 'Qual é o melhor modelo de 4B?', a: 'O Qwen3.5 4B é o modelo mais forte da classe 4B nesta comparação, segundo os benchmarks de raciocínio informados pelo fabricante, e ainda tem janela de contexto de 256K e um download de cerca de 3,3-4,0 GB no Ollama. O Gemma 4 E4B (4,5B de parâmetros efetivos, cerca de 8B contando os embeddings) é o rival mais próximo e a melhor escolha se você quer o ecossistema do Google, mas o download no Ollama é de 6,6-9,5 GB. O Phi-4 Mini 3.8B é o mais leve, com 2,5 GB e licença MIT, mas fica atrás dos dois em benchmarks de raciocínio.' },
             { q: 'Qual é o menor LLM que você pode rodar localmente?', a: 'Entre os modelos que valem a pena rodar, o Qwen3.5 0.8B é o menor desta comparação -- um download de 1,2-1,3 GB no Ollama, com janela de contexto de 256K. Serve para classificação, extração de palavras-chave e reescritas curtas, mas o MMLU-Pro de 29,7 informado pelo fabricante (sem raciocínio) mostra que ele falha em qualquer tarefa de várias etapas. Existem modelos ainda menores, mas abaixo de cerca de 1B de parâmetros o texto deixa de se sustentar depois de poucas frases, então funcionam melhor como autocompletar do que como assistente.' },
             { q: 'Qual é o menor LLM local que produz resultados úteis?', a: 'Em torno de 2B de parâmetros é onde a saída se torna confiável para resumo, perguntas e respostas simples e reescrita. O Qwen3.5 2B (download de 2,7-3,1 GB) é o menor modelo aqui que usaríamos para trabalho de verdade; o Qwen3.5 0.8B é o piso em termos de hardware, não de qualidade. Se você puder dispor de 4 GB ou mais, um modelo de 4B é um grande salto em coerência por pouca memória adicional.' },
             { q: 'Um modelo pequeno pode rodar em um celular?', a: 'Sim. A Qwen descreve os modelos Qwen3.5 de 0.8B e 2B como feitos para dispositivos de borda, e o Google posiciona o Gemma 4 E2B e o E4B para celulares e notebooks. O Ollama e o LM Studio não rodam em iOS nem Android, então o mobile exige um aplicativo ou framework à parte, e a velocidade real depende muito do chip do celular e do runtime. Confira a lista de modelos do próprio aplicativo antes de baixar.' },
             { q: 'Os modelos pequenos são bons para resumo?', a: 'Sim -- o resumo é um dos casos de uso mais fortes deles. Todos os seis modelos aqui têm janela de contexto de 128K tokens ou mais, então o tamanho do documento raramente é o limite; o limite é o quanto o modelo segue instruções ao longo de uma entrada longa. O Qwen3.5 4B e o Gemma 4 E4B são os mais confiáveis; com modelos de 0.8B, mantenha as entradas curtas e as saídas simples.' },
-            { q: 'Quanto mais rápido é um modelo 2B que um modelo 7B no mesmo hardware?', a: 'Bem mais rápido na CPU, embora o múltiplo dependa muito do hardware e da quantização -- os números do próprio Google para o Gemma 4 E2B mostram ~7,6 tok/seg de decodificação em um Raspberry Pi 5, enquanto relatos independentes em CPUs x86 variam de 8 a 48 tok/seg conforme o nível de quantização. Em uma GPU, a vantagem de velocidade diminui porque a vazão da GPU é menos limitada pelo tamanho do modelo. Consulte benchmarks atuais para o seu hardware em vez de presumir um múltiplo fixo.' },
+            { q: 'Quanto mais rápido é um modelo 2B que um modelo 7B no mesmo hardware?', a: 'Pela conta, um modelo 2B em Q4_K_M tem cerca de 1,2 GB de pesos contra cerca de 4,3 GB de um 7B; quando o limite é a largura de banda da memória, ele pode ser até cerca de 3,5 vezes mais rápido (estimativa, não medição). Bem mais rápido na CPU, embora o múltiplo dependa muito do hardware e da quantização -- os números do próprio Google para o Gemma 4 E2B mostram ~7,6 tok/seg de decodificação em um Raspberry Pi 5, enquanto relatos independentes em CPUs x86 variam de 8 a 48 tok/seg conforme o nível de quantização. Em uma GPU, a vantagem de velocidade diminui porque a vazão da GPU é menos limitada pelo tamanho do modelo. Consulte benchmarks atuais para o seu hardware em vez de presumir um múltiplo fixo.' },
             { q: 'Os modelos pequenos suportam chamadas de função?', a: 'Alguns sim. A ficha do modelo Qwen3.5 diz que a família se destaca em chamadas de ferramentas, e o Gemma 4 E4B informa 42,2% no Tau2 (avaliação agêntica) na ficha do Google (E2B: 24,5%), então o E4B é a escolha mais segura dos dois para uso de ferramentas. Consulte a documentação de cada modelo antes de criar um pipeline que dependa de saída estruturada, pois o suporte varia conforme a versão e o runtime.' },
             { q: 'Qual modelo pequeno é melhor para idiomas diferentes do inglês?', a: 'O Qwen3.5 4B e o Gemma 4 E4B estão praticamente empatados no benchmark multilíngue MMMLU (76,1 vs 76,6 nas respectivas fichas), e ambos estão claramente acima dos modelos da classe 2B. Para chinês, japonês, coreano ou árabe em uma máquina de 4 GB, o Qwen3.5 2B é a escolha prática. Consulte a [comparação multilíngue Qwen vs Llama vs Mistral](/pt/local-llms/qwen-vs-llama-vs-mistral) para uma comparação de idiomas mais ampla.' },
             { q: 'Devo usar o modo de raciocínio em um modelo pequeno?', a: 'Em geral, não para tarefas simples. Os modelos Qwen3.5 raciocinam por padrão, o que gasta muitos tokens extras antes de responder e parece lento na CPU. Para chat, reescrita e extração, desative o raciocínio (no Ollama: `ollama run qwen3.5:4b --think=false`); ative apenas para matemática, lógica ou problemas de várias etapas em que a precisão importa mais que a velocidade.' },
@@ -2099,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Os modelos pequenos funcionam para RAG (geração aumentada por recuperação)?', a: 'Sim, para RAG simples. O Qwen3.5 4B e o Phi-4 Mini conseguem responder de forma confiável a perguntas sobre fragmentos de documentos recuperados. Para RAG sobre grandes bases de conhecimento que exigem raciocínio de múltiplos saltos, os modelos de 7B ou mais rendem de forma mais consistente. O recurso LocalDocs do GPT4All roda um modelo pequeno para perguntas e respostas sobre documentos e funciona bem para coleções pessoais de arquivos.' },
             {
               q: 'Qual é o melhor LLM pequeno para programação?',
-              a: 'Para 4-6 GB de RAM, a escolha desta página para raciocínio em inglês e ajuda com código é o Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelos de cerca de 4B dão conta de código básico e de explicar trechos; a geração de código extensa ou sutil é visivelmente mais fraca do que com modelos de 7-9B. Para tarefas maiores, veja [os melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding).',
+              a: 'Para 6 GB de RAM, a escolha desta página para raciocínio em inglês e ajuda com código é o Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelos de cerca de 4B dão conta de código básico e de explicar trechos; a geração de código extensa ou sutil é visivelmente mais fraca do que com modelos de 7-9B. Para tarefas maiores, veja [os melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding).',
             },
             {
               q: 'Já existe um modelo pequeno do Qwen4 para máquinas de 8 GB?',
@@ -2247,7 +2243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Was ist das beste kleine LLM für den lokalen Betrieb?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Für die meisten Nutzer mit 8 GB RAM oder mehr ist das beste kleine lokale LLM 2026 Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): Auf der eigenen Modellkarte von Qwen werden MMLU-Pro 79,1 und GPQA Diamond 76,2 angegeben, vor Gemma 4 E4B (69,4 / 58,6) und Phi-4 Mini (52,8 / 25,2). Auf einem Rechner mit 4 GB weichen Sie auf Qwen3.5 2B oder Phi-4 Mini aus. Es handelt sich um Herstellerangaben mit unterschiedlichen Testaufbauten; die Abstände sind daher als Richtwerte zu verstehen, nicht als exakte Werte.',
+              text: 'Für die meisten Nutzer mit 8 GB RAM oder mehr ist das beste kleine lokale LLM 2026 Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): Auf der eigenen Modellkarte von Qwen werden MMLU-Pro 79,1 und GPQA Diamond 76,2 angegeben, vor Gemma 4 E4B (69,4 / 58,6) und Phi-4 Mini (52,8 / 25,2). Auf einem Rechner mit 4 GB weichen Sie auf Qwen3.5 2B aus. Es handelt sich um Herstellerangaben mit unterschiedlichen Testaufbauten; die Abstände sind daher als Richtwerte zu verstehen, nicht als exakte Werte.',
             },
           },
           {
@@ -2295,7 +2291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Wie viel schneller ist ein 2B-Modell als ein 7B-Modell auf derselben Hardware?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Auf der CPU spürbar schneller, wobei der Faktor stark von Hardware und Quantisierung abhängt -- Googles eigene Angaben für Gemma 4 E2B nennen ~7,6 Token/Sek. beim Decodieren auf einem Raspberry Pi 5, während unabhängige Berichte zu x86-CPUs je nach Quantisierungsstufe 8-48 Token/Sek. nennen. Auf einer GPU schrumpft der Geschwindigkeitsvorteil, weil der GPU-Durchsatz weniger stark von der Modellgröße begrenzt wird. Prüfen Sie aktuelle Benchmarks für Ihre konkrete Hardware, statt von einem festen Faktor auszugehen.',
+              text: 'Rechnerisch hat ein 2B-Modell in Q4_K_M rund 1,2 GB Gewichte, ein 7B-Modell rund 4,3 GB; wo die Speicherbandbreite begrenzt, kann es damit bis zu etwa 3,5-mal so schnell sein (Schätzung, nicht gemessen). Auf der CPU spürbar schneller, wobei der Faktor stark von Hardware und Quantisierung abhängt -- Googles eigene Angaben für Gemma 4 E2B nennen ~7,6 Token/Sek. beim Decodieren auf einem Raspberry Pi 5, während unabhängige Berichte zu x86-CPUs je nach Quantisierungsstufe 8-48 Token/Sek. nennen. Auf einer GPU schrumpft der Geschwindigkeitsvorteil, weil der GPU-Durchsatz weniger stark von der Modellgröße begrenzt wird. Prüfen Sie aktuelle Benchmarks für Ihre konkrete Hardware, statt von einem festen Faktor auszugehen.',
             },
           },
           {
@@ -2359,7 +2355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Welches kleine LLM ist am besten zum Programmieren?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Für 4-6 GB RAM ist die Wahl dieser Seite für englisches Reasoning und Programmierhilfe Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelle um 4B bewältigen einfachen Code und Code-Erklärungen; umfangreiche oder anspruchsvolle Codegenerierung ist deutlich schwächer als mit 7-9B-Modellen. Für größere Aufgaben siehe [die besten lokalen LLMs zum Programmieren](/de/local-llms/best-local-llms-for-coding).',
+              text: 'Für 6 GB RAM ist die Wahl dieser Seite für englisches Reasoning und Programmierhilfe Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelle um 4B bewältigen einfachen Code und Code-Erklärungen; umfangreiche oder anspruchsvolle Codegenerierung ist deutlich schwächer als mit 7-9B-Modellen. Für größere Aufgaben siehe [die besten lokalen LLMs zum Programmieren](/de/local-llms/best-local-llms-for-coding).',
             },
           },
           {
@@ -2425,7 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**8 GB RAM oder mehr, beste Qualität gewünscht:** Qwen3.5 4B (`ollama run qwen3.5:4b`).',
             '**Bilder und Text in einem Modell, und Sie haben 12 GB oder mehr:** Gemma 4 E4B (`ollama pull gemma4:e4b`).',
-            '**4-6 GB RAM, Hilfe bei englischem Reasoning oder Programmierung:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
+            '**6 GB RAM, Hilfe bei englischem Reasoning oder Programmierung:** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
             '**4 GB RAM oder nicht-englische Texte:** Qwen3.5 2B (`ollama run qwen3.5:2b`).',
             '**Unter 3 GB freier RAM oder ein Gerät der Raspberry-Pi-Klasse:** Qwen3.5 0.8B (`ollama run qwen3.5:0.8b`), mit Kenntnis seiner Grenzen.',
           ],
@@ -2471,7 +2467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Phi-4 Mini 3.8B -- Leichtestes Modell der 4B-Klasse (2,5 GB)',
           content: [
             '**Microsoft Phi-4 Mini erreicht laut Modellkarte 67,3 % bei MMLU und 52,8 % bei MMLU-Pro, bei einem Download von 2,5 GB -- der kleinste Speicherbedarf aller 4B-Modelle hier.** Es steht unter der MIT-Lizenz, hat ein Kontextfenster von 128K und wurde mit kuratierten synthetischen Daten trainiert, die auf Reasoning ausgerichtet sind.',
-            'Bei den Reasoning-Benchmarks liegt es hinter Qwen3.5 4B und Gemma 4 E4B (GPQA 25,2 gegenüber 76,2 und 58,6). Wählen Sie es daher, wenn der Speicher die Grenze setzt -- Rechner mit 4-6 GB -- oder wenn Sie die freizügige MIT-Lizenz wünschen.',
+            'Bei den Reasoning-Benchmarks liegt es hinter Qwen3.5 4B und Gemma 4 E4B (GPQA 25,2 gegenüber 76,2 und 58,6). Wählen Sie es daher, wenn der Speicher die Grenze setzt -- Rechner mit 6 GB -- oder wenn Sie die freizügige MIT-Lizenz wünschen.',
           ],
           rows: [
             { Eigenschaft: 'MMLU (5-shot)', Wert: '67,3 %' },
@@ -2602,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Welche typischen Fehler passieren beim Betrieb kleiner lokaler LLMs?',
           items: [
             '**Thinking-Modus bei einfachen Aufgaben angelassen:** Qwen3.5-Modelle denken standardmäßig und verbrauchen vor der Antwort viele zusätzliche Token. Schalten Sie es für Chat und Extraktion auf der CPU aus (`--think=false` in Ollama) und heben Sie es sich für Mathematik und Logik auf.',
-            '**Q8_0-Quantisierung statt Q4_K_M:** Q8_0 benötigt fast doppelt so viel RAM wie Q4_K_M bei minimalem Qualitätsgewinn im kleinen Maßstab. Auf einem Rechner mit 4 GB kann Q8_0 Auslagerung (Swap) auslösen und die Inferenz um ein Mehrfaches verlangsamen. Verwenden Sie Q4_K_M als Standard für kleine Modelle.',
+            '**Q8_0-Quantisierung statt Q4_K_M:** Q8_0 benötigt etwa 1,7-mal so viel RAM wie Q4_K_M bei minimalem Qualitätsgewinn im kleinen Maßstab. Auf einem Rechner mit 4 GB kann Q8_0 Auslagerung (Swap) auslösen und die Inferenz um ein Mehrfaches verlangsamen. Verwenden Sie Q4_K_M als Standard für kleine Modelle.',
             '**Basismodell statt Instruct-Variante:** Basismodelle sind Checkpoints vor dem Fine-Tuning, die das nächste Token vorhersagen und keine Anweisungen befolgen. Fragen Sie eines „Was ist 2+2?", setzt es den Satz womöglich als Quiz fort, statt „4" zu antworten. Verwenden Sie die auf dieser Seite gezeigten Standard-Tags, die instruktionsoptimiert sind.',
             '**Gemma 4 nach seinem Namenszusatz „E2B/E4B" beurteilen:** Die Angabe der effektiven Parameter untertreibt die Download-Größe. Gemma 4 E4B umfasst bei Ollama 6,6-9,5 GB; prüfen Sie die angegebene Größe, bevor Sie es auf einen Rechner mit 8 GB laden.',
             '**Qualität von 7B und mehr von einem kleinen Modell erwarten:** Kleine Modelle bewältigen kurze, klar umrissene Aufgaben. Lange Argumentationsketten, Langtexte und anspruchsvolle Code-Generierung fallen gegenüber 7-9B-Modellen spürbar ab. Reicht die Ausgabequalität nicht, wechseln Sie zu Qwen3.5 9B (6,6-7,6 GB bei Ollama).',
@@ -2611,8 +2607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         quantizationGuide: {
           id: 'quantization-guide',
           title: 'Quantisierung verstehen: RAM gegen Qualität abwägen',
-          image: '/images/small-local-llm-models-quantization-tradeoff-hero-de.webp',
-          imageCaption: 'Abwägung bei der Quantisierung, dargestellt für ein Modell der 3B-Klasse: Q4_K_M (2,5 GB, -0,5 % Qualität) ist der empfohlene Standard. Q8_0 belegt 3,8 GB ohne nennenswerten Qualitätsgewinn. Q3_K_M (1,8 GB, -1,8 % Verlust) ist für extreme RAM-Knappheit gedacht.',
+          content: 'Bei rund 4,9 Bit pro Gewicht (Q4_K_M) braucht ein 3B-Modell etwa 1,8 GB für seine Gewichte; Q8_0 (rund 8,5 Bit) braucht etwa 3,2 GB und Q3_K_M (rund 3,9 Bit) etwa 1,5 GB. Das sind aus der Formel berechnete Schätzwerte, keine Messungen; Kontext-Cache und Laufzeit kommen hinzu. Q4_K_M ist die empfohlene Standardwahl.',
         },
         relatedReading: {
           id: 'related-reading',
@@ -2634,7 +2629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'Was ist das beste kleine LLM für den lokalen Betrieb?',
-              a: 'Für die meisten Nutzer mit 8 GB RAM oder mehr ist das beste kleine lokale LLM 2026 Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): Auf der eigenen Modellkarte von Qwen werden MMLU-Pro 79,1 und GPQA Diamond 76,2 angegeben, vor Gemma 4 E4B (69,4 / 58,6) und Phi-4 Mini (52,8 / 25,2). Auf einem Rechner mit 4 GB weichen Sie auf Qwen3.5 2B oder Phi-4 Mini aus. Es handelt sich um Herstellerangaben mit unterschiedlichen Testaufbauten; die Abstände sind daher als Richtwerte zu verstehen, nicht als exakte Werte.',
+              a: 'Für die meisten Nutzer mit 8 GB RAM oder mehr ist das beste kleine lokale LLM 2026 Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`): Auf der eigenen Modellkarte von Qwen werden MMLU-Pro 79,1 und GPQA Diamond 76,2 angegeben, vor Gemma 4 E4B (69,4 / 58,6) und Phi-4 Mini (52,8 / 25,2). Auf einem Rechner mit 4 GB weichen Sie auf Qwen3.5 2B aus. Es handelt sich um Herstellerangaben mit unterschiedlichen Testaufbauten; die Abstände sind daher als Richtwerte zu verstehen, nicht als exakte Werte.',
             },
             {
               q: 'Was ist das beste 4B-Modell?',
@@ -2658,7 +2653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Wie viel schneller ist ein 2B-Modell als ein 7B-Modell auf derselben Hardware?',
-              a: 'Auf der CPU spürbar schneller, wobei der Faktor stark von Hardware und Quantisierung abhängt -- Googles eigene Angaben für Gemma 4 E2B nennen ~7,6 Token/Sek. beim Decodieren auf einem Raspberry Pi 5, während unabhängige Berichte zu x86-CPUs je nach Quantisierungsstufe 8-48 Token/Sek. nennen. Auf einer GPU schrumpft der Geschwindigkeitsvorteil, weil der GPU-Durchsatz weniger stark von der Modellgröße begrenzt wird. Prüfen Sie aktuelle Benchmarks für Ihre konkrete Hardware, statt von einem festen Faktor auszugehen.',
+              a: 'Rechnerisch hat ein 2B-Modell in Q4_K_M rund 1,2 GB Gewichte, ein 7B-Modell rund 4,3 GB; wo die Speicherbandbreite begrenzt, kann es damit bis zu etwa 3,5-mal so schnell sein (Schätzung, nicht gemessen). Auf der CPU spürbar schneller, wobei der Faktor stark von Hardware und Quantisierung abhängt -- Googles eigene Angaben für Gemma 4 E2B nennen ~7,6 Token/Sek. beim Decodieren auf einem Raspberry Pi 5, während unabhängige Berichte zu x86-CPUs je nach Quantisierungsstufe 8-48 Token/Sek. nennen. Auf einer GPU schrumpft der Geschwindigkeitsvorteil, weil der GPU-Durchsatz weniger stark von der Modellgröße begrenzt wird. Prüfen Sie aktuelle Benchmarks für Ihre konkrete Hardware, statt von einem festen Faktor auszugehen.',
             },
             {
               q: 'Unterstützen kleine Modelle Function Calling?',
@@ -2690,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Welches kleine LLM ist am besten zum Programmieren?',
-              a: 'Für 4-6 GB RAM ist die Wahl dieser Seite für englisches Reasoning und Programmierhilfe Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelle um 4B bewältigen einfachen Code und Code-Erklärungen; umfangreiche oder anspruchsvolle Codegenerierung ist deutlich schwächer als mit 7-9B-Modellen. Für größere Aufgaben siehe [die besten lokalen LLMs zum Programmieren](/de/local-llms/best-local-llms-for-coding).',
+              a: 'Für 6 GB RAM ist die Wahl dieser Seite für englisches Reasoning und Programmierhilfe Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelle um 4B bewältigen einfachen Code und Code-Erklärungen; umfangreiche oder anspruchsvolle Codegenerierung ist deutlich schwächer als mit 7-9B-Modellen. Für größere Aufgaben siehe [die besten lokalen LLMs zum Programmieren](/de/local-llms/best-local-llms-for-coding).',
             },
             {
               q: 'Gibt es schon ein kleines Qwen4-Modell für Rechner mit 8 GB?',
@@ -2839,7 +2834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Quel est le meilleur petit LLM à exécuter en local ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Pour la plupart des utilisateurs disposant de 8 Go de RAM ou plus, le meilleur petit LLM local en 2026 est Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`) : sur sa propre fiche de modèle, Qwen annonce MMLU-Pro 79.1 et GPQA Diamond 76.2, devant Gemma 4 E4B (69.4 / 58.6) et Phi-4 Mini (52.8 / 25.2). Sur une machine de 4 Go, rabattez-vous sur Qwen3.5 2B ou Phi-4 Mini. Ces chiffres sont annoncés par les éditeurs et reposent sur des protocoles d\'évaluation différents : considérez les écarts comme indicatifs plutôt qu\'exacts.',
+              text: 'Pour la plupart des utilisateurs disposant de 8 Go de RAM ou plus, le meilleur petit LLM local en 2026 est Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`) : sur sa propre fiche de modèle, Qwen annonce MMLU-Pro 79.1 et GPQA Diamond 76.2, devant Gemma 4 E4B (69.4 / 58.6) et Phi-4 Mini (52.8 / 25.2). Sur une machine de 4 Go, rabattez-vous sur Qwen3.5 2B. Ces chiffres sont annoncés par les éditeurs et reposent sur des protocoles d\'évaluation différents : considérez les écarts comme indicatifs plutôt qu\'exacts.',
             },
           },
           {
@@ -2887,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Un modèle 2B est-il beaucoup plus rapide qu\'un modèle 7B sur le même matériel ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Nettement plus rapide sur CPU, même si le rapport dépend beaucoup du matériel et de la quantification -- les chiffres de Google pour Gemma 4 E2B indiquent environ 7.6 tok/s en décodage sur un Raspberry Pi 5, tandis que des mesures indépendantes sur CPU x86 vont de 8 à 48 tok/s selon le niveau de quantification. Sur GPU, l\'avantage de vitesse se réduit, car le débit d\'un GPU dépend moins de la taille du modèle. Consultez des benchmarks récents pour votre matériel précis plutôt que de supposer un facteur fixe.',
+              text: 'Par le calcul, un modèle 2B en Q4_K_M a environ 1,2 Go de poids contre environ 4,3 Go pour un 7B ; quand la bande passante mémoire est la limite, il peut être jusqu\'à environ 3,5 fois plus rapide (estimation, non mesurée). Nettement plus rapide sur CPU, même si le rapport dépend beaucoup du matériel et de la quantification -- les chiffres de Google pour Gemma 4 E2B indiquent environ 7.6 tok/s en décodage sur un Raspberry Pi 5, tandis que des mesures indépendantes sur CPU x86 vont de 8 à 48 tok/s selon le niveau de quantification. Sur GPU, l\'avantage de vitesse se réduit, car le débit d\'un GPU dépend moins de la taille du modèle. Consultez des benchmarks récents pour votre matériel précis plutôt que de supposer un facteur fixe.',
             },
           },
           {
@@ -2951,7 +2946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Quel est le meilleur petit LLM pour coder ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Pour 4-6 GB de RAM, le choix de cette page pour le raisonnement en anglais et l\'aide au code est Phi-4 Mini 3.8B (`ollama run phi4-mini`). Les modèles d\'environ 4B gèrent le code de base et l\'explication d\'extraits ; la génération de code volumineuse ou subtile est nettement plus faible qu\'avec des modèles de 7-9B. Pour des tâches plus lourdes, voyez [les meilleurs LLM locaux pour le code](/fr/local-llms/best-local-llms-for-coding).',
+              text: 'Pour 6 GB de RAM, le choix de cette page pour le raisonnement en anglais et l\'aide au code est Phi-4 Mini 3.8B (`ollama run phi4-mini`). Les modèles d\'environ 4B gèrent le code de base et l\'explication d\'extraits ; la génération de code volumineuse ou subtile est nettement plus faible qu\'avec des modèles de 7-9B. Pour des tâches plus lourdes, voyez [les meilleurs LLM locaux pour le code](/fr/local-llms/best-local-llms-for-coding).',
             },
           },
           {
@@ -3017,7 +3012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**8 Go de RAM ou plus, meilleure qualité recherchée :** Qwen3.5 4B (`ollama run qwen3.5:4b`).',
             '**Images et texte dans un seul modèle, avec 12 Go ou plus :** Gemma 4 E4B (`ollama pull gemma4:e4b`).',
-            '**4-6 Go de RAM, aide au raisonnement en anglais ou au code :** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
+            '**6 Go de RAM, aide au raisonnement en anglais ou au code :** Phi-4 Mini 3.8B (`ollama run phi4-mini`).',
             '**4 Go de RAM, ou texte non anglophone :** Qwen3.5 2B (`ollama run qwen3.5:2b`).',
             '**Moins de 3 Go de RAM libre, ou appareil de type Raspberry Pi :** Qwen3.5 0.8B (`ollama run qwen3.5:0.8b`), en acceptant ses limites.',
           ],
@@ -3063,7 +3058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Phi-4 Mini 3.8B -- Le plus léger de la classe 4B (2.5 Go)',
           content: [
             '**Microsoft Phi-4 Mini obtient 67.3 % sur MMLU et 52.8 % sur MMLU-Pro selon sa fiche de modèle, pour un téléchargement de 2.5 Go -- l\'empreinte la plus réduite de tous les modèles de classe 4B présentés ici.** Il est sous licence MIT, dispose d\'une fenêtre de contexte de 128K et a été entraîné sur des données synthétiques sélectionnées, axées sur le raisonnement.',
-            'Il est en retrait de Qwen3.5 4B et de Gemma 4 E4B sur les benchmarks de raisonnement (GPQA 25.2 contre 76.2 et 58.6) : choisissez-le donc quand la mémoire est la contrainte -- machines de 4-6 Go -- ou quand vous souhaitez la licence permissive MIT.',
+            'Il est en retrait de Qwen3.5 4B et de Gemma 4 E4B sur les benchmarks de raisonnement (GPQA 25.2 contre 76.2 et 58.6) : choisissez-le donc quand la mémoire est la contrainte -- machines de 6 Go -- ou quand vous souhaitez la licence permissive MIT.',
           ],
           rows: [
             { Spécification: 'MMLU (5-shot)', Valeur: '67.3%' },
@@ -3194,7 +3189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Quelles sont les erreurs courantes avec les petits LLM locaux ?',
           items: [
             '**Laisser le mode réflexion activé pour des tâches simples :** les modèles Qwen3.5 réfléchissent par défaut et dépensent beaucoup de tokens avant de répondre. Pour la conversation et l\'extraction sur CPU, désactivez-le (`--think=false` dans Ollama) et gardez-le pour les mathématiques et la logique.',
-            '**Utiliser la quantification Q8_0 plutôt que Q4_K_M :** Q8_0 exige presque le double de RAM par rapport à Q4_K_M pour une amélioration de qualité minime à petite échelle. Sur une machine de 4 Go, Q8_0 peut déclencher le swap et rendre l\'inférence plusieurs fois plus lente. Utilisez Q4_K_M par défaut pour les petits modèles.',
+            '**Utiliser la quantification Q8_0 plutôt que Q4_K_M :** Q8_0 exige environ 1,7 fois la RAM de Q4_K_M pour une amélioration de qualité minime à petite échelle. Sur une machine de 4 Go, Q8_0 peut déclencher le swap et rendre l\'inférence plusieurs fois plus lente. Utilisez Q4_K_M par défaut pour les petits modèles.',
             '**Exécuter un modèle de base au lieu de la variante instruct :** les modèles de base sont des checkpoints antérieurs au fine-tuning qui prédisent le token suivant et ne suivent pas les instructions. Demandez-lui « Combien font 2+2 ? » : il peut continuer la phrase comme un quiz au lieu de répondre « 4 ». Utilisez les tags par défaut indiqués sur cette page, qui sont adaptés aux instructions.',
             '**Juger Gemma 4 d\'après son nom « E2B/E4B » :** l\'étiquette de paramètres effectifs sous-estime la taille de téléchargement. Gemma 4 E4B pèse 6.6-9.5 Go sur Ollama ; vérifiez la taille affichée avant de le télécharger sur une machine de 8 Go.',
             '**Attendre d\'un petit modèle la qualité d\'un 7B et plus :** les petits modèles traitent des tâches courtes et bien définies. Les longues chaînes de raisonnement, la rédaction longue et la génération de code nuancée sont nettement plus faibles que sur les modèles de 7-9B. Si la qualité de sortie est insuffisante, passez à Qwen3.5 9B (6.6-7.6 Go sur Ollama).',
@@ -3203,8 +3198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         quantizationGuide: {
           id: 'quantization-guide',
           title: 'Comprendre la quantification : compromis entre RAM et qualité',
-          image: '/images/small-local-llm-models-quantization-tradeoff-hero-fr.webp',
-          imageCaption: 'Compromis de quantification, illustré pour un modèle de classe 3B : Q4_K_M (2.5 Go, -0.5 % de qualité) est le choix par défaut recommandé. Q8_0 occupe 3.8 Go sans gain de qualité significatif. Q3_K_M (1.8 Go, -1.8 % de perte) est réservé aux contraintes de RAM extrêmes.',
+          content: 'À environ 4,9 bits par poids (Q4_K_M), un modèle 3B demande environ 1,8 Go pour ses poids ; Q8_0 (environ 8,5 bits) demande environ 3,2 Go et Q3_K_M (environ 3,9 bits) environ 1,5 Go. Ce sont des estimations issues de la formule, pas des mesures ; le cache de contexte et l\'exécution s\'ajoutent. Q4_K_M est le choix par défaut recommandé.',
         },
         relatedReading: {
           id: 'related-reading',
@@ -3226,7 +3220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'Quel est le meilleur petit LLM à exécuter en local ?',
-              a: 'Pour la plupart des utilisateurs disposant de 8 Go de RAM ou plus, le meilleur petit LLM local en 2026 est Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`) : sur sa propre fiche de modèle, Qwen annonce MMLU-Pro 79.1 et GPQA Diamond 76.2, devant Gemma 4 E4B (69.4 / 58.6) et Phi-4 Mini (52.8 / 25.2). Sur une machine de 4 Go, rabattez-vous sur Qwen3.5 2B ou Phi-4 Mini. Ces chiffres sont annoncés par les éditeurs et reposent sur des protocoles d\'évaluation différents : considérez les écarts comme indicatifs plutôt qu\'exacts.',
+              a: 'Pour la plupart des utilisateurs disposant de 8 Go de RAM ou plus, le meilleur petit LLM local en 2026 est Qwen3.5 4B (Apache 2.0, `ollama run qwen3.5:4b`) : sur sa propre fiche de modèle, Qwen annonce MMLU-Pro 79.1 et GPQA Diamond 76.2, devant Gemma 4 E4B (69.4 / 58.6) et Phi-4 Mini (52.8 / 25.2). Sur une machine de 4 Go, rabattez-vous sur Qwen3.5 2B. Ces chiffres sont annoncés par les éditeurs et reposent sur des protocoles d\'évaluation différents : considérez les écarts comme indicatifs plutôt qu\'exacts.',
             },
             {
               q: 'Quel est le meilleur modèle 4B ?',
@@ -3250,7 +3244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Un modèle 2B est-il beaucoup plus rapide qu\'un modèle 7B sur le même matériel ?',
-              a: 'Nettement plus rapide sur CPU, même si le rapport dépend beaucoup du matériel et de la quantification -- les chiffres de Google pour Gemma 4 E2B indiquent environ 7.6 tok/s en décodage sur un Raspberry Pi 5, tandis que des mesures indépendantes sur CPU x86 vont de 8 à 48 tok/s selon le niveau de quantification. Sur GPU, l\'avantage de vitesse se réduit, car le débit d\'un GPU dépend moins de la taille du modèle. Consultez des benchmarks récents pour votre matériel précis plutôt que de supposer un facteur fixe.',
+              a: 'Par le calcul, un modèle 2B en Q4_K_M a environ 1,2 Go de poids contre environ 4,3 Go pour un 7B ; quand la bande passante mémoire est la limite, il peut être jusqu\'à environ 3,5 fois plus rapide (estimation, non mesurée). Nettement plus rapide sur CPU, même si le rapport dépend beaucoup du matériel et de la quantification -- les chiffres de Google pour Gemma 4 E2B indiquent environ 7.6 tok/s en décodage sur un Raspberry Pi 5, tandis que des mesures indépendantes sur CPU x86 vont de 8 à 48 tok/s selon le niveau de quantification. Sur GPU, l\'avantage de vitesse se réduit, car le débit d\'un GPU dépend moins de la taille du modèle. Consultez des benchmarks récents pour votre matériel précis plutôt que de supposer un facteur fixe.',
             },
             {
               q: 'Les petits modèles prennent-ils en charge l\'appel de fonctions ?',
@@ -3282,7 +3276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Quel est le meilleur petit LLM pour coder ?',
-              a: 'Pour 4-6 GB de RAM, le choix de cette page pour le raisonnement en anglais et l\'aide au code est Phi-4 Mini 3.8B (`ollama run phi4-mini`). Les modèles d\'environ 4B gèrent le code de base et l\'explication d\'extraits ; la génération de code volumineuse ou subtile est nettement plus faible qu\'avec des modèles de 7-9B. Pour des tâches plus lourdes, voyez [les meilleurs LLM locaux pour le code](/fr/local-llms/best-local-llms-for-coding).',
+              a: 'Pour 6 GB de RAM, le choix de cette page pour le raisonnement en anglais et l\'aide au code est Phi-4 Mini 3.8B (`ollama run phi4-mini`). Les modèles d\'environ 4B gèrent le code de base et l\'explication d\'extraits ; la génération de code volumineuse ou subtile est nettement plus faible qu\'avec des modèles de 7-9B. Pour des tâches plus lourdes, voyez [les meilleurs LLM locaux pour le code](/fr/local-llms/best-local-llms-for-coding).',
             },
             {
               q: 'Existe-t-il déjà un petit modèle Qwen4 pour les machines de 8 GB ?',
@@ -3434,7 +3428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'ローカルで動かせる最高の小型LLMは？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'RAM 8 GB以上のほとんどの方にとって、2026年の最高の小型ローカルLLMはQwen3.5 4B（Apache 2.0、`ollama run qwen3.5:4b`）です。Qwen自身のモデルカードではMMLU-Pro 79.1、GPQA Diamond 76.2と報告されており、Gemma 4 E4B（69.4 / 58.6）やPhi-4 Mini（52.8 / 25.2）を上回っています。4 GBのマシンでは、Qwen3.5 2BかPhi-4 Miniに切り替えてください。これらはベンダー報告値で評価条件も異なるため、差は正確な値ではなく目安として捉えてください。',
+              text: 'RAM 8 GB以上のほとんどの方にとって、2026年の最高の小型ローカルLLMはQwen3.5 4B（Apache 2.0、`ollama run qwen3.5:4b`）です。Qwen自身のモデルカードではMMLU-Pro 79.1、GPQA Diamond 76.2と報告されており、Gemma 4 E4B（69.4 / 58.6）やPhi-4 Mini（52.8 / 25.2）を上回っています。4 GBのマシンでは、Qwen3.5 2Bに切り替えてください。これらはベンダー報告値で評価条件も異なるため、差は正確な値ではなく目安として捉えてください。',
             },
           },
           {
@@ -3482,7 +3476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '同じハードウェアで2Bモデルは7Bモデルよりどのくらい高速ですか？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'CPUでは明確に速くなりますが、倍率はハードウェアと量子化に大きく左右されます。Google自身の数値ではGemma 4 E2Bのデコード速度はRaspberry Pi 5で約7.6トークン/秒、独立したx86 CPUの報告では量子化レベルによって8〜48トークン/秒と幅があります。GPUではスループットがモデルサイズに制約されにくいため、速度面の優位は小さくなります。固定の倍率を当てにせず、お使いのハードウェアの最新ベンチマークを確認してください。',
+              text: '計算上、Q4_K_Mの2Bモデルの重みは約1.2 GB、7Bは約4.3 GBです。メモリ帯域が律速になる場合、最大で約3.5倍速くなる可能性があります（推定値であり、測定値ではありません）。CPUでは明確に速くなりますが、倍率はハードウェアと量子化に大きく左右されます。Google自身の数値ではGemma 4 E2Bのデコード速度はRaspberry Pi 5で約7.6トークン/秒、独立したx86 CPUの報告では量子化レベルによって8〜48トークン/秒と幅があります。GPUではスループットがモデルサイズに制約されにくいため、速度面の優位は小さくなります。固定の倍率を当てにせず、お使いのハードウェアの最新ベンチマークを確認してください。',
             },
           },
           {
@@ -3546,7 +3540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'コーディングに最適な小型LLMは何ですか？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'RAMが4〜6 GBの場合、英語での推論とコーディング支援には、このページではPhi-4 Mini 3.8B（`ollama run phi4-mini`）を選んでいます。4B前後のモデルは基本的なコーディングやコード断片の説明には対応できますが、大規模または繊細なコード生成は7〜9Bモデルより明らかに弱くなります。より大きな作業は[コーディング向けのおすすめローカルLLM](/ja/local-llms/best-local-llms-for-coding)をご覧ください。',
+              text: 'RAMが6 GBの場合、英語での推論とコーディング支援には、このページではPhi-4 Mini 3.8B（`ollama run phi4-mini`）を選んでいます。4B前後のモデルは基本的なコーディングやコード断片の説明には対応できますが、大規模または繊細なコード生成は7〜9Bモデルより明らかに弱くなります。より大きな作業は[コーディング向けのおすすめローカルLLM](/ja/local-llms/best-local-llms-for-coding)をご覧ください。',
             },
           },
           {
@@ -3612,7 +3606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**RAM 8 GB以上で最高の品質がほしい場合：** Qwen3.5 4B（`ollama run qwen3.5:4b`）。',
             '**画像とテキストを1つのモデルで扱いたく、12 GB以上ある場合：** Gemma 4 E4B（`ollama pull gemma4:e4b`）。',
-            '**RAM 4〜6 GBで、英語の推論やコーディング支援がほしい場合：** Phi-4 Mini 3.8B（`ollama run phi4-mini`）。',
+            '**RAM 6 GBで、英語の推論やコーディング支援がほしい場合：** Phi-4 Mini 3.8B（`ollama run phi4-mini`）。',
             '**RAM 4 GB、または英語以外のテキストを扱う場合：** Qwen3.5 2B（`ollama run qwen3.5:2b`）。',
             '**空きRAMが3 GB未満、またはRaspberry Piクラスの機器の場合：** Qwen3.5 0.8B（`ollama run qwen3.5:0.8b`）。性能の限界を踏まえてお使いください。',
           ],
@@ -3658,7 +3652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Phi-4 Mini 3.8B -- 最も軽い4Bクラスモデル（2.5 GB）',
           content: [
             '**Microsoft Phi-4 Miniは、モデルカードによるとMMLU 67.3%、MMLU-Pro 52.8%を記録しながら、ダウンロードは2.5 GBです。ここで紹介する4Bクラスのモデルの中で最小の容量です。** MITライセンスで、128Kのコンテキストウィンドウを備え、推論に重点を置いた厳選された合成データで学習されています。',
-            '推論ベンチマークではQwen3.5 4BやGemma 4 E4Bに及びません（GPQA 25.2に対して76.2と58.6）。そのため、メモリが制約となる4〜6 GBのマシンや、寛容なMITライセンスを重視する場合に選んでください。',
+            '推論ベンチマークではQwen3.5 4BやGemma 4 E4Bに及びません（GPQA 25.2に対して76.2と58.6）。そのため、メモリが制約となる6 GBのマシンや、寛容なMITライセンスを重視する場合に選んでください。',
           ],
           rows: [
             { 'スペック': 'MMLU（5-shot）', '値': '67.3%' },
@@ -3747,7 +3741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '小型ローカルLLMを動かすときのよくある間違いは？',
           items: [
             '**単純なタスクで思考モードをオンのままにする：** Qwen3.5モデルは既定で思考し、回答の前に多くの余分なトークンを消費します。CPUでのチャットや抽出ではオフにし（Ollamaでは`--think=false`）、数学や論理のためにとっておいてください。',
-            '**Q4_K_Mではなく、Q8_0量子化を使う：** Q8_0はQ4_K_Mのほぼ2倍のRAMを必要とするのに、小型モデルでは品質の向上はわずかです。4 GBのマシンではQ8_0がスワップを引き起こし、推論が数倍遅くなることがあります。小型モデルでは、Q4_K_Mを既定にしてください。',
+            '**Q4_K_Mではなく、Q8_0量子化を使う：** Q8_0はQ4_K_Mの約1.7倍のRAMを必要とするのに、小型モデルでは品質の向上はわずかです。4 GBのマシンではQ8_0がスワップを引き起こし、推論が数倍遅くなることがあります。小型モデルでは、Q4_K_Mを既定にしてください。',
             '**instruct版ではなく、ベースモデルを動かす：** ベースモデルはファインチューニング前のチェックポイントで、次のトークンを予測するだけで指示には従いません。「2+2は？」と尋ねると、「4」と答える代わりに、クイズの続きのように文を続けることがあります。このページに示した既定のタグは、いずれもinstruct版（指示チューニング済み）です。',
             '**Gemma 4を「E2B/E4B」という名前だけで判断する：** 実効パラメータという表記は、ダウンロードサイズを過小に見せます。Gemma 4 E4BはOllamaで6.6〜9.5 GBあるため、8 GBのマシンに取得する前に掲載サイズを確認してください。',
             '**小型モデルに7B以上の品質を期待する：** 小型モデルが得意なのは、短く明確に定義されたタスクです。長い推論の連鎖、長文の執筆、繊細なコード生成は、7〜9Bモデルより明らかに弱くなります。出力品質が足りない場合は、Qwen3.5 9B（Ollamaで6.6〜7.6 GB）にステップアップしてください。',
@@ -3756,8 +3750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         quantizationGuide: {
           id: 'quantization-guide',
           title: '量子化を理解する：RAMと品質のトレードオフ',
-          image: '/images/small-local-llm-models-quantization-tradeoff-hero-ja.webp',
-          imageCaption: '3Bクラスのモデルを例にした量子化のトレードオフ：Q4_K_M（2.5 GB、品質-0.5%）が推奨の既定値です。Q8_0は3.8 GBを使いますが、意味のある品質向上はありません。Q3_K_M（1.8 GB、品質-1.8%の低下）は、極端なRAM制約向けです。',
+          content: '重み1つあたり約4.9ビット（Q4_K_M）の場合、3Bモデルの重みには約1.8 GBが必要です。Q8_0（約8.5ビット）では約3.2 GB、Q3_K_M（約3.9ビット）では約1.5 GBです。これらは計算式による推定値で、測定値ではありません。コンテキストキャッシュと実行環境の分が別途必要です。推奨の標準はQ4_K_Mです。',
         },
         relatedReading: {
           id: 'related-reading',
@@ -3779,7 +3772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'ローカルで動かせる最高の小型LLMは？',
-              a: 'RAM 8 GB以上のほとんどの方にとって、2026年の最高の小型ローカルLLMはQwen3.5 4B（Apache 2.0、`ollama run qwen3.5:4b`）です。Qwen自身のモデルカードではMMLU-Pro 79.1、GPQA Diamond 76.2と報告されており、Gemma 4 E4B（69.4 / 58.6）やPhi-4 Mini（52.8 / 25.2）を上回っています。4 GBのマシンでは、Qwen3.5 2BかPhi-4 Miniに切り替えてください。これらはベンダー報告値で評価条件も異なるため、差は正確な値ではなく目安として捉えてください。',
+              a: 'RAM 8 GB以上のほとんどの方にとって、2026年の最高の小型ローカルLLMはQwen3.5 4B（Apache 2.0、`ollama run qwen3.5:4b`）です。Qwen自身のモデルカードではMMLU-Pro 79.1、GPQA Diamond 76.2と報告されており、Gemma 4 E4B（69.4 / 58.6）やPhi-4 Mini（52.8 / 25.2）を上回っています。4 GBのマシンでは、Qwen3.5 2Bに切り替えてください。これらはベンダー報告値で評価条件も異なるため、差は正確な値ではなく目安として捉えてください。',
             },
             {
               q: '最高の4Bモデルはどれですか？',
@@ -3803,7 +3796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '同じハードウェアで2Bモデルは7Bモデルよりどのくらい高速ですか？',
-              a: 'CPUでは明確に速くなりますが、倍率はハードウェアと量子化に大きく左右されます。Google自身の数値ではGemma 4 E2Bのデコード速度はRaspberry Pi 5で約7.6トークン/秒、独立したx86 CPUの報告では量子化レベルによって8〜48トークン/秒と幅があります。GPUではスループットがモデルサイズに制約されにくいため、速度面の優位は小さくなります。固定の倍率を当てにせず、お使いのハードウェアの最新ベンチマークを確認してください。',
+              a: '計算上、Q4_K_Mの2Bモデルの重みは約1.2 GB、7Bは約4.3 GBです。メモリ帯域が律速になる場合、最大で約3.5倍速くなる可能性があります（推定値であり、測定値ではありません）。CPUでは明確に速くなりますが、倍率はハードウェアと量子化に大きく左右されます。Google自身の数値ではGemma 4 E2Bのデコード速度はRaspberry Pi 5で約7.6トークン/秒、独立したx86 CPUの報告では量子化レベルによって8〜48トークン/秒と幅があります。GPUではスループットがモデルサイズに制約されにくいため、速度面の優位は小さくなります。固定の倍率を当てにせず、お使いのハードウェアの最新ベンチマークを確認してください。',
             },
             {
               q: '小型モデルは関数呼び出し（ファンクションコーリング）に対応していますか？',
@@ -3835,7 +3828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'コーディングに最適な小型LLMは何ですか？',
-              a: 'RAMが4〜6 GBの場合、英語での推論とコーディング支援には、このページではPhi-4 Mini 3.8B（`ollama run phi4-mini`）を選んでいます。4B前後のモデルは基本的なコーディングやコード断片の説明には対応できますが、大規模または繊細なコード生成は7〜9Bモデルより明らかに弱くなります。より大きな作業は[コーディング向けのおすすめローカルLLM](/ja/local-llms/best-local-llms-for-coding)をご覧ください。',
+              a: 'RAMが6 GBの場合、英語での推論とコーディング支援には、このページではPhi-4 Mini 3.8B（`ollama run phi4-mini`）を選んでいます。4B前後のモデルは基本的なコーディングやコード断片の説明には対応できますが、大規模または繊細なコード生成は7〜9Bモデルより明らかに弱くなります。より大きな作業は[コーディング向けのおすすめローカルLLM](/ja/local-llms/best-local-llms-for-coding)をご覧ください。',
             },
             {
               q: '8GBのマシン向けの小型Qwen4モデルはもうありますか？',
@@ -3984,7 +3977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '最适合在本地运行的小型LLM是哪个？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '对大多数拥有8 GB及以上内存的人来说，2026年最佳小型本地LLM是Qwen3.5 4B（Apache 2.0，`ollama run qwen3.5:4b`）：据Qwen自己的模型卡，它的MMLU-Pro为79.1、GPQA Diamond为76.2，领先于Gemma 4 E4B（69.4 / 58.6）和Phi-4 Mini（52.8 / 25.2）。如果只有4 GB内存，请降级到Qwen3.5 2B或Phi-4 Mini。这些都是厂商自报的数据，评测设置各不相同，因此差距只能当作方向性参考，而非精确数值。',
+              text: '对大多数拥有8 GB及以上内存的人来说，2026年最佳小型本地LLM是Qwen3.5 4B（Apache 2.0，`ollama run qwen3.5:4b`）：据Qwen自己的模型卡，它的MMLU-Pro为79.1、GPQA Diamond为76.2，领先于Gemma 4 E4B（69.4 / 58.6）和Phi-4 Mini（52.8 / 25.2）。如果只有4 GB内存，请降级到Qwen3.5 2B。这些都是厂商自报的数据，评测设置各不相同，因此差距只能当作方向性参考，而非精确数值。',
             },
           },
           {
@@ -4032,7 +4025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '在同样的硬件上，2B模型比7B模型快多少？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '在CPU上明显更快，不过具体倍数在很大程度上取决于硬件和量化——Google自己公布的Gemma 4 E2B数据显示在树莓派5上解码速度约为7.6 tok/sec，而独立的x86 CPU报告则根据量化等级在8-48 tok/sec之间。在GPU上，速度优势会缩小，因为GPU吞吐量受模型大小的限制较小。请针对你的具体硬件查看最新的基准测试，而不要假定一个固定倍数。',
+              text: '按计算，Q4_K_M的2B模型权重约1.2 GB，7B约4.3 GB；当内存带宽是瓶颈时，速度最多可快约3.5倍（估算值，非实测）。在CPU上明显更快，不过具体倍数在很大程度上取决于硬件和量化——Google自己公布的Gemma 4 E2B数据显示在树莓派5上解码速度约为7.6 tok/sec，而独立的x86 CPU报告则根据量化等级在8-48 tok/sec之间。在GPU上，速度优势会缩小，因为GPU吞吐量受模型大小的限制较小。请针对你的具体硬件查看最新的基准测试，而不要假定一个固定倍数。',
             },
           },
           {
@@ -4096,7 +4089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '哪个小型LLM最适合编程？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '对于4-6 GB内存，本页在英语推理和编程辅助方面的选择是Phi-4 Mini 3.8B（`ollama run phi4-mini`）。4B左右的模型能胜任基础编程和代码片段讲解；大规模或细致的代码生成明显弱于7-9B模型。更大的任务请看[最适合编程的本地LLM](/zh/local-llms/best-local-llms-for-coding)。',
+              text: '对于6 GB内存，本页在英语推理和编程辅助方面的选择是Phi-4 Mini 3.8B（`ollama run phi4-mini`）。4B左右的模型能胜任基础编程和代码片段讲解；大规模或细致的代码生成明显弱于7-9B模型。更大的任务请看[最适合编程的本地LLM](/zh/local-llms/best-local-llms-for-coding)。',
             },
           },
           {
@@ -4162,7 +4155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**8 GB及以上内存，追求最佳质量：** Qwen3.5 4B（`ollama run qwen3.5:4b`）。',
             '**想用一个模型同时处理图像和文本，且有12 GB以上内存：** Gemma 4 E4B（`ollama pull gemma4:e4b`）。',
-            '**4-6 GB内存，需要英文推理或编程帮助：** Phi-4 Mini 3.8B（`ollama run phi4-mini`）。',
+            '**6 GB内存，需要英文推理或编程帮助：** Phi-4 Mini 3.8B（`ollama run phi4-mini`）。',
             '**4 GB内存，或处理非英文文本：** Qwen3.5 2B（`ollama run qwen3.5:2b`）。',
             '**可用内存不足3 GB，或树莓派级别设备：** Qwen3.5 0.8B（`ollama run qwen3.5:0.8b`），并接受其能力上的局限。',
           ],
@@ -4208,7 +4201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Phi-4 Mini 3.8B -- 最轻量的4B级模型（2.5 GB）',
           content: [
             '**据其模型卡，Microsoft Phi-4 Mini在MMLU上得分67.3%，MMLU-Pro为52.8%，下载体积仅2.5 GB——是本文所列4B级模型中占用最小的。** 它采用MIT许可证，上下文窗口为128K，并使用以推理为重点的精选合成数据训练。',
-            '在推理基准上它落后于Qwen3.5 4B和Gemma 4 E4B（GPQA 25.2，对比76.2和58.6），因此当内存是限制因素时（4-6 GB的机器），或者你看重宽松的MIT许可证时，再选择它。',
+            '在推理基准上它落后于Qwen3.5 4B和Gemma 4 E4B（GPQA 25.2，对比76.2和58.6），因此当内存是限制因素时（6 GB的机器），或者你看重宽松的MIT许可证时，再选择它。',
           ],
           rows: [
             { '规格': 'MMLU（5-shot）', '数值': '67.3%' },
@@ -4306,8 +4299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         quantizationGuide: {
           id: 'quantization-guide',
           title: '理解量化：内存与质量的权衡',
-          image: '/images/small-local-llm-models-quantization-tradeoff-hero-zh.webp',
-          imageCaption: '以3B级模型为例的量化权衡：Q4_K_M（2.5 GB，质量下降0.5%）是推荐的默认选项。Q8_0占用3.8 GB，但没有明显的质量提升。Q3_K_M（1.8 GB，质量损失1.8%）适用于内存极度受限的情况。',
+          content: '按每个权重约4.9比特（Q4_K_M）计算，3B模型的权重约需1.8 GB；Q8_0（约8.5比特）约需3.2 GB，Q3_K_M（约3.9比特）约需1.5 GB。这些是按公式估算的数值，并非实测；上下文缓存和运行时还需另外占用内存。推荐默认使用Q4_K_M。',
         },
         relatedReading: {
           id: 'related-reading',
@@ -4329,7 +4321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: '最适合在本地运行的小型LLM是哪个？',
-              a: '对大多数拥有8 GB及以上内存的人来说，2026年最佳小型本地LLM是Qwen3.5 4B（Apache 2.0，`ollama run qwen3.5:4b`）：据Qwen自己的模型卡，它的MMLU-Pro为79.1、GPQA Diamond为76.2，领先于Gemma 4 E4B（69.4 / 58.6）和Phi-4 Mini（52.8 / 25.2）。如果只有4 GB内存，请降级到Qwen3.5 2B或Phi-4 Mini。这些都是厂商自报的数据，评测设置各不相同，因此差距只能当作方向性参考，而非精确数值。',
+              a: '对大多数拥有8 GB及以上内存的人来说，2026年最佳小型本地LLM是Qwen3.5 4B（Apache 2.0，`ollama run qwen3.5:4b`）：据Qwen自己的模型卡，它的MMLU-Pro为79.1、GPQA Diamond为76.2，领先于Gemma 4 E4B（69.4 / 58.6）和Phi-4 Mini（52.8 / 25.2）。如果只有4 GB内存，请降级到Qwen3.5 2B。这些都是厂商自报的数据，评测设置各不相同，因此差距只能当作方向性参考，而非精确数值。',
             },
             {
               q: '最好的4B模型是哪个？',
@@ -4353,7 +4345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '在同样的硬件上，2B模型比7B模型快多少？',
-              a: '在CPU上明显更快，不过具体倍数在很大程度上取决于硬件和量化——Google自己公布的Gemma 4 E2B数据显示在树莓派5上解码速度约为7.6 tok/sec，而独立的x86 CPU报告则根据量化等级在8-48 tok/sec之间。在GPU上，速度优势会缩小，因为GPU吞吐量受模型大小的限制较小。请针对你的具体硬件查看最新的基准测试，而不要假定一个固定倍数。',
+              a: '按计算，Q4_K_M的2B模型权重约1.2 GB，7B约4.3 GB；当内存带宽是瓶颈时，速度最多可快约3.5倍（估算值，非实测）。在CPU上明显更快，不过具体倍数在很大程度上取决于硬件和量化——Google自己公布的Gemma 4 E2B数据显示在树莓派5上解码速度约为7.6 tok/sec，而独立的x86 CPU报告则根据量化等级在8-48 tok/sec之间。在GPU上，速度优势会缩小，因为GPU吞吐量受模型大小的限制较小。请针对你的具体硬件查看最新的基准测试，而不要假定一个固定倍数。',
             },
             {
               q: '小型模型支持函数调用吗？',
@@ -4385,7 +4377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '哪个小型LLM最适合编程？',
-              a: '对于4-6 GB内存，本页在英语推理和编程辅助方面的选择是Phi-4 Mini 3.8B（`ollama run phi4-mini`）。4B左右的模型能胜任基础编程和代码片段讲解；大规模或细致的代码生成明显弱于7-9B模型。更大的任务请看[最适合编程的本地LLM](/zh/local-llms/best-local-llms-for-coding)。',
+              a: '对于6 GB内存，本页在英语推理和编程辅助方面的选择是Phi-4 Mini 3.8B（`ollama run phi4-mini`）。4B左右的模型能胜任基础编程和代码片段讲解；大规模或细致的代码生成明显弱于7-9B模型。更大的任务请看[最适合编程的本地LLM](/zh/local-llms/best-local-llms-for-coding)。',
             },
             {
               q: '现在有适合8GB机器的Qwen4小模型吗？',
@@ -4603,7 +4595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '로컬에서 실행하기 가장 좋은 소형 LLM은 무엇입니까?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'RAM 8 GB 이상인 대부분의 사용자에게 2026년 최고의 소형 로컬 LLM은 Qwen3.5 4B(Apache 2.0, `ollama run qwen3.5:4b`)입니다. Qwen 자체 모델 카드에는 MMLU-Pro 79.1, GPQA Diamond 76.2로 보고되어 있으며, 이는 Gemma 4 E4B(69.4 / 58.6)와 Phi-4 Mini(52.8 / 25.2)보다 높은 수치입니다. RAM 4 GB 기기에서는 Qwen3.5 2B 또는 Phi-4 Mini로 낮추십시오. 이 수치는 벤더가 직접 보고한 값이며 평가 방식이 서로 다르므로, 격차는 정확한 값이 아니라 대략적인 방향성으로 해석하십시오.',
+              text: 'RAM 8 GB 이상인 대부분의 사용자에게 2026년 최고의 소형 로컬 LLM은 Qwen3.5 4B(Apache 2.0, `ollama run qwen3.5:4b`)입니다. Qwen 자체 모델 카드에는 MMLU-Pro 79.1, GPQA Diamond 76.2로 보고되어 있으며, 이는 Gemma 4 E4B(69.4 / 58.6)와 Phi-4 Mini(52.8 / 25.2)보다 높은 수치입니다. RAM 4 GB 기기에서는 Qwen3.5 2B로 낮추십시오. 이 수치는 벤더가 직접 보고한 값이며 평가 방식이 서로 다르므로, 격차는 정확한 값이 아니라 대략적인 방향성으로 해석하십시오.',
             },
           },
           {
@@ -4651,7 +4643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '동일한 하드웨어에서 2B 모델은 7B 모델보다 얼마나 빠릅니까?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'CPU에서는 눈에 띄게 빠르지만, 그 배율은 하드웨어와 양자화에 따라 크게 달라집니다. Google이 직접 밝힌 수치로 Gemma 4 E2B는 Raspberry Pi 5에서 디코딩 약 7.6 tok/sec이며, 독립적인 x86 CPU 측정 결과는 양자화 수준에 따라 8-48 tok/sec 범위입니다. GPU에서는 처리량이 모델 크기의 제약을 덜 받기 때문에 속도 이점이 줄어듭니다. 고정된 배율을 가정하지 말고 사용 중인 하드웨어에 맞는 최신 벤치마크를 확인하십시오.',
+              text: '계산상 Q4_K_M 2B 모델의 가중치는 약 1.2 GB, 7B는 약 4.3 GB입니다. 메모리 대역폭이 병목이면 최대 약 3.5배까지 빨라질 수 있습니다(추정치이며 측정값이 아닙니다). CPU에서는 눈에 띄게 빠르지만, 그 배율은 하드웨어와 양자화에 따라 크게 달라집니다. Google이 직접 밝힌 수치로 Gemma 4 E2B는 Raspberry Pi 5에서 디코딩 약 7.6 tok/sec이며, 독립적인 x86 CPU 측정 결과는 양자화 수준에 따라 8-48 tok/sec 범위입니다. GPU에서는 처리량이 모델 크기의 제약을 덜 받기 때문에 속도 이점이 줄어듭니다. 고정된 배율을 가정하지 말고 사용 중인 하드웨어에 맞는 최신 벤치마크를 확인하십시오.',
             },
           },
           {
@@ -4715,7 +4707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '코딩에 가장 좋은 소형 LLM은 무엇입니까?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'RAM이 4-6 GB라면 영어 추론과 코딩 지원용으로 이 페이지가 고른 모델은 Phi-4 Mini 3.8B(`ollama run phi4-mini`)입니다. 4B 안팎의 모델은 기본 코딩과 코드 설명은 처리하지만, 대규모이거나 세밀한 코드 생성은 7-9B 모델보다 눈에 띄게 약합니다. 더 큰 작업은 [코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding)을 참고하십시오.',
+              text: 'RAM이 6 GB라면 영어 추론과 코딩 지원용으로 이 페이지가 고른 모델은 Phi-4 Mini 3.8B(`ollama run phi4-mini`)입니다. 4B 안팎의 모델은 기본 코딩과 코드 설명은 처리하지만, 대규모이거나 세밀한 코드 생성은 7-9B 모델보다 눈에 띄게 약합니다. 더 큰 작업은 [코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding)을 참고하십시오.',
             },
           },
           {
@@ -4781,7 +4773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**RAM 8 GB 이상, 최고 품질을 원하는 경우:** Qwen3.5 4B(`ollama run qwen3.5:4b`).',
             '**이미지와 텍스트를 하나의 모델로 다루고 싶고 12 GB 이상인 경우:** Gemma 4 E4B(`ollama pull gemma4:e4b`).',
-            '**RAM 4-6 GB, 영어 추론이나 코딩 지원이 필요한 경우:** Phi-4 Mini 3.8B(`ollama run phi4-mini`).',
+            '**RAM 6 GB, 영어 추론이나 코딩 지원이 필요한 경우:** Phi-4 Mini 3.8B(`ollama run phi4-mini`).',
             '**RAM 4 GB이거나 영어 이외의 텍스트를 다루는 경우:** Qwen3.5 2B(`ollama run qwen3.5:2b`).',
             '**여유 RAM이 3 GB 미만이거나 Raspberry Pi급 기기인 경우:** Qwen3.5 0.8B(`ollama run qwen3.5:0.8b`), 한계를 감안하고 사용하십시오.',
           ],
@@ -4875,7 +4867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Phi-4 Mini 3.8B -- 가장 가벼운 4B급 모델(2.5 GB)',
           content: [
             '**Microsoft Phi-4 Mini는 모델 카드 기준 MMLU 67.3%, MMLU-Pro 52.8%를 기록하며, 다운로드 크기는 2.5 GB로 여기 소개한 4B급 모델 중 가장 작은 용량입니다.** MIT 라이선스이고 128K 컨텍스트 윈도우를 갖추었으며, 추론에 초점을 맞춘 엄선된 합성 데이터로 학습되었습니다.',
-            '추론 벤치마크에서는 Qwen3.5 4B와 Gemma 4 E4B에 뒤처지므로(GPQA 25.2 대 76.2 및 58.6), 메모리가 제약인 4-6 GB 기기이거나 관대한 MIT 라이선스를 원할 때 선택하십시오.',
+            '추론 벤치마크에서는 Qwen3.5 4B와 Gemma 4 E4B에 뒤처지므로(GPQA 25.2 대 76.2 및 58.6), 메모리가 제약인 6 GB 기기이거나 관대한 MIT 라이선스를 원할 때 선택하십시오.',
           ],
           rows: [
             {
@@ -5100,7 +5092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '소형 로컬 LLM을 실행할 때 흔히 하는 실수는 무엇입니까?',
           items: [
             '**간단한 작업에서 사고 모드를 켜 두는 것:** Qwen3.5 모델은 기본적으로 사고 모드로 동작하여 답변 전에 많은 추가 토큰을 소모합니다. CPU에서의 대화와 정보 추출에는 사고를 끄고(Ollama에서 `--think=false`), 수학과 논리 문제에만 사용하십시오.',
-            '**Q4_K_M 대신 Q8_0 양자화를 사용하는 것:** 소형 모델에서 Q8_0은 품질 향상이 미미한 데 비해 Q4_K_M의 거의 두 배에 가까운 RAM이 필요합니다. RAM 4 GB 기기에서는 Q8_0이 스왑을 일으켜 추론 속도가 몇 배 느려질 수 있습니다. 소형 모델에는 Q4_K_M을 기본값으로 사용하십시오.',
+            '**Q4_K_M 대신 Q8_0 양자화를 사용하는 것:** 소형 모델에서 Q8_0은 품질 향상이 미미한 데 비해 Q4_K_M의 약 1.7배 RAM이 필요합니다. RAM 4 GB 기기에서는 Q8_0이 스왑을 일으켜 추론 속도가 몇 배 느려질 수 있습니다. 소형 모델에는 Q4_K_M을 기본값으로 사용하십시오.',
             '**instruct 버전 대신 베이스 모델을 실행하는 것:** 베이스 모델은 파인튜닝 이전의 체크포인트로, 다음 토큰을 예측할 뿐 지시를 따르지 않습니다. "2+2는 무엇입니까?"라고 물으면 "4"라고 답하는 대신 퀴즈처럼 문장을 이어 갈 수 있습니다. 이 페이지에 표시된 기본 태그는 지시 튜닝(instruction-tuned)된 버전이므로 그대로 사용하십시오.',
             '**Gemma 4를 "E2B/E4B"라는 이름만 보고 판단하는 것:** 유효 파라미터 표기는 다운로드 크기를 실제보다 작아 보이게 합니다. Gemma 4 E4B는 Ollama 기준 6.6-9.5 GB이므로, RAM 8 GB 기기에 받기 전에 표기된 크기를 확인하십시오.',
             '**소형 모델에 7B 이상의 품질을 기대하는 것:** 소형 모델은 짧고 명확한 작업을 처리합니다. 긴 추론 과정, 장문 작성, 섬세한 코드 생성은 7-9B 모델보다 눈에 띄게 약합니다. 출력 품질이 부족하다면 Qwen3.5 9B(Ollama 6.6-7.6 GB)로 올리십시오.',
@@ -5109,8 +5101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         quantizationGuide: {
           id: 'quantization-guide',
           title: '양자화 이해: RAM과 품질의 트레이드오프',
-          image: '/images/small-local-llm-models-quantization-tradeoff-hero-ko.webp',
-          imageCaption: '3B급 모델을 예로 든 양자화 트레이드오프: Q4_K_M(2.5 GB, 품질 -0.5%)이 권장 기본값입니다. Q8_0은 3.8 GB를 사용하지만 의미 있는 품질 향상은 없습니다. Q3_K_M(1.8 GB, 품질 손실 -1.8%)은 RAM이 극도로 제한된 경우에 사용합니다.',
+          content: '가중치당 약 4.9비트(Q4_K_M)라면 3B 모델의 가중치에는 약 1.8 GB가 필요합니다. Q8_0(약 8.5비트)은 약 3.2 GB, Q3_K_M(약 3.9비트)은 약 1.5 GB입니다. 이는 공식으로 계산한 추정치이며 측정값이 아닙니다. 컨텍스트 캐시와 런타임 메모리는 별도입니다. 기본값으로는 Q4_K_M을 권장합니다.',
         },
         relatedReading: {
           id: 'related-reading',
@@ -5132,7 +5123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: '로컬에서 실행하기 가장 좋은 소형 LLM은 무엇입니까?',
-              a: 'RAM 8 GB 이상인 대부분의 사용자에게 2026년 최고의 소형 로컬 LLM은 Qwen3.5 4B(Apache 2.0, `ollama run qwen3.5:4b`)입니다. Qwen 자체 모델 카드에는 MMLU-Pro 79.1, GPQA Diamond 76.2로 보고되어 있으며, 이는 Gemma 4 E4B(69.4 / 58.6)와 Phi-4 Mini(52.8 / 25.2)보다 높은 수치입니다. RAM 4 GB 기기에서는 Qwen3.5 2B 또는 Phi-4 Mini로 낮추십시오. 이 수치는 벤더가 직접 보고한 값이며 평가 방식이 서로 다르므로, 격차는 정확한 값이 아니라 대략적인 방향성으로 해석하십시오.',
+              a: 'RAM 8 GB 이상인 대부분의 사용자에게 2026년 최고의 소형 로컬 LLM은 Qwen3.5 4B(Apache 2.0, `ollama run qwen3.5:4b`)입니다. Qwen 자체 모델 카드에는 MMLU-Pro 79.1, GPQA Diamond 76.2로 보고되어 있으며, 이는 Gemma 4 E4B(69.4 / 58.6)와 Phi-4 Mini(52.8 / 25.2)보다 높은 수치입니다. RAM 4 GB 기기에서는 Qwen3.5 2B로 낮추십시오. 이 수치는 벤더가 직접 보고한 값이며 평가 방식이 서로 다르므로, 격차는 정확한 값이 아니라 대략적인 방향성으로 해석하십시오.',
             },
             {
               q: '가장 좋은 4B 모델은 무엇입니까?',
@@ -5156,7 +5147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '동일한 하드웨어에서 2B 모델은 7B 모델보다 얼마나 빠릅니까?',
-              a: 'CPU에서는 눈에 띄게 빠르지만, 그 배율은 하드웨어와 양자화에 따라 크게 달라집니다. Google이 직접 밝힌 수치로 Gemma 4 E2B는 Raspberry Pi 5에서 디코딩 약 7.6 tok/sec이며, 독립적인 x86 CPU 측정 결과는 양자화 수준에 따라 8-48 tok/sec 범위입니다. GPU에서는 처리량이 모델 크기의 제약을 덜 받기 때문에 속도 이점이 줄어듭니다. 고정된 배율을 가정하지 말고 사용 중인 하드웨어에 맞는 최신 벤치마크를 확인하십시오.',
+              a: '계산상 Q4_K_M 2B 모델의 가중치는 약 1.2 GB, 7B는 약 4.3 GB입니다. 메모리 대역폭이 병목이면 최대 약 3.5배까지 빨라질 수 있습니다(추정치이며 측정값이 아닙니다). CPU에서는 눈에 띄게 빠르지만, 그 배율은 하드웨어와 양자화에 따라 크게 달라집니다. Google이 직접 밝힌 수치로 Gemma 4 E2B는 Raspberry Pi 5에서 디코딩 약 7.6 tok/sec이며, 독립적인 x86 CPU 측정 결과는 양자화 수준에 따라 8-48 tok/sec 범위입니다. GPU에서는 처리량이 모델 크기의 제약을 덜 받기 때문에 속도 이점이 줄어듭니다. 고정된 배율을 가정하지 말고 사용 중인 하드웨어에 맞는 최신 벤치마크를 확인하십시오.',
             },
             {
               q: '소형 모델은 함수 호출(function calling)을 지원합니까?',
@@ -5188,7 +5179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '코딩에 가장 좋은 소형 LLM은 무엇입니까?',
-              a: 'RAM이 4-6 GB라면 영어 추론과 코딩 지원용으로 이 페이지가 고른 모델은 Phi-4 Mini 3.8B(`ollama run phi4-mini`)입니다. 4B 안팎의 모델은 기본 코딩과 코드 설명은 처리하지만, 대규모이거나 세밀한 코드 생성은 7-9B 모델보다 눈에 띄게 약합니다. 더 큰 작업은 [코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding)을 참고하십시오.',
+              a: 'RAM이 6 GB라면 영어 추론과 코딩 지원용으로 이 페이지가 고른 모델은 Phi-4 Mini 3.8B(`ollama run phi4-mini`)입니다. 4B 안팎의 모델은 기본 코딩과 코드 설명은 처리하지만, 대규모이거나 세밀한 코드 생성은 7-9B 모델보다 눈에 띄게 약합니다. 더 큰 작업은 [코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding)을 참고하십시오.',
             },
             {
               q: '8GB 기기용 Qwen4 소형 모델이 벌써 나왔습니까?',
